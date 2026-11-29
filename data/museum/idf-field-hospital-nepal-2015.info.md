@@ -12,9 +12,6 @@
 - **c3** לפי Times of Israel, רעידת האדמה בעוצמה 7.8 הרגה לפחות 5,000 בני אדם והותירה כ-8,000 פצועים.
   - ציטוט: „magnitude-7.8 earthquake that devastated large swaths of the mountainous country, killing at least 5,000 and leaving some 8,000 wounded“
   - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 6 · confirmed
-- **c29** הצוות יצא ביום שני בבוקר.
-  - ציטוט: „The team left on Monday morning, less than 30 hours after learning of the quake.“
-  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 29 · confirmed
 - **c19** בית החולים בן 60 המיטות הוקם בקטמנדו במתחם הצבא הנפאלי, לאחר רעידה שלפי הדיווח הרגה למעלה מ-7,900 איש ופצעה יותר מ-16,000.
   - ציטוט: „The 60-bed field hospital was based in the Nepali capital, Kathmandu, in its army's cantonment compound following the earthquake that killed over 7,900 people and injured more than 16,000.“
   - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 29 · confirmed
@@ -228,6 +225,9 @@
 - **c-audit-3** לפי ג'רוזלם פוסט, הרעידה אירעה בשבת, 25 באפריל, והצוות יצא ביום שני בבוקר.
   - ציטוט: „on Shabbat, April 25, soon after the earthquake occurred ... The team left on Monday morning“
   - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · audit 27.11 · confirmed
+- **c-aud-20261129-1** לפי Hadassah Magazine, ביום שני בבוקר, 30 שעות אחרי האסון, המריא מטוס 747 מתל אביב.
+  - ציטוט: „On Monday morning, 30 hours after the catastrophe, a 747 airplane left Tel Aviv“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · audit 2026-11-29 · confirmed
 
 ## מקורות (10)
 
@@ -337,6 +337,7 @@
 
 ## הערות מהדרך
 
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://embassies.gov.il/kathmandu/NewsAndEvents/Pages/israelifieldhospitalclosed.aspx
 - המקור לא נפתח בהורדה: https://www.algemeiner.com/2015/04/28/idf-sets-up-field-hospital-to-treat-nepal-earthquake
 - מחלוקת שנרשמה במחקר: מספר המטופלים משתנה בין המקורות: 1,427 לפי Jewish Virtual Library, יותר מ-1,000 לפי רויטרס דרך ג'רוזלם פוסט, ו-1,600 לפי Hadassah Magazine.

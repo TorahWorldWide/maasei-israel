@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (72)
+## עובדות (73)
 
 - **c1** איזידור רבי נולד ב-29 ביולי 1898 ברימנוב, אוסטריה-הונגריה (כיום פולין).
   - ציטוט: „Born: 29 July 1898, Rymanow, Austria-Hungary (now Poland)“
@@ -222,8 +222,11 @@
 - **c-aud-20261127-4** רבי החליף את אופנהיימר כיושב ראש הוועדה המייעצת הכללית של ועדת האנרגיה האטומית.
   - ציטוט: „Rabi, Chair, General Advisory Committee“
   - [National Security Archive (GWU), I.I. Rabi, Chair, General Advisory Committee to the AEC, to Lewis Strauss, Chair, AEC, 3 June 1954](https://nsarchive.gwu.edu/document/31279-document-33-ii-rabi-chair-general-advisory-committee-atomic-energy-commission-lewis) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי האנציקלופדיה, רבי המציא את שיטת התהודה המגנטית בעת תכנון הניסוי השלישי שלו על איזוטופי המימן, ב-1939; במקום אחר באותו ערך היא נותנת את השנה 1938.
+  - ציטוט: „During the planning for the third experiment in 1939, Rabi invented the magnetic resonance method“
+  - [Encyclopedia.com, Complete Dictionary of Scientific Biography, "Rabi, Isidor Isaac"](https://www.encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · audit 2026-11-29 · confirmed
 
-## מקורות (12)
+## מקורות (13)
 
 - **src1** Nobel Foundation, Isidor Isaac Rabi – Facts · official · https://www.nobelprize.org/prizes/physics/1944/rabi/facts/
 - **src2** Nobel Foundation, Rabi – Biographical · official · https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/
@@ -237,6 +240,7 @@
 - **src10** Atomic Heritage Foundation, Isidor I. Rabi profile · organisation · https://ahf.nuclearmuseum.org/profile/isidor-i-rabi
 - **src9001** Universität Hamburg, Namensgeber Otto Stern, 2019 · organisation · https://www.uni-hamburg.de/newsroom/19neunzehn/2019/1015-namensgeber-otto-stern.html
 - **src9002** National Security Archive (GWU), I.I. Rabi, Chair, General Advisory Committee to the AEC, to Lewis Strauss, Chair, AEC, 3 June 1954 · other · https://nsarchive.gwu.edu/document/31279-document-33-ii-rabi-chair-general-advisory-committee-atomic-energy-commission-lewis
+- **src9003** Encyclopedia.com, Complete Dictionary of Scientific Biography, "Rabi, Isidor Isaac" · reference · https://www.encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi
 
 ## תמונות (21)
 
@@ -301,7 +305,7 @@
   - לפי האנציקלופדיה, שיינדל ‹c32›
 - באיזו שנה המציא רבי את שיטת התהודה?
   - לפי אתר פרס נובל, ב-1938, כשהעביר קרן מולקולות דרך שדה מגנטי ‹c8›
-  - לפי האנציקלופדיה, רבי גילה את שיטת התהודה המגנטית ב-1938, בעת תכנון הניסוי השלישי שלו על איזוטופי המימן. ‹c40, c-aud-20261127-1›
+  - לפי האנציקלופדיה, רבי המציא את שיטת התהודה המגנטית בעת תכנון הניסוי השלישי שלו על איזוטופי המימן, ב-1939; במקום אחר באותו ערך היא נותנת את השנה 1938. ‹c40, c-aud-20261127-1, c-aud-20261129-1›
 - באילו שנים עמד רבי בראש המחלקה לפיזיקה בקולומביה?
   - לפי ג'ואייג', בשנים 1945 עד 1949, תקופה שבה שהו במחלקה שני זוכי נובל ‹c28›
   - לפי האנציקלופדיה, בשנים 1945 עד 1948 שימש רבי כמנהל (executive officer) של המחלקה לפיזיקה באוניברסיטת קולומביה, ובתקופה זו חיזק אותה. ‹c58›
@@ -314,7 +318,7 @@
 
 - מחלוקת d4 יושבה (settle 24.11): באיזו שנה הוקמה מעבדת ברוקהייבן? · https://www.bnl.gov/about/history/
 - מחלוקת d6 יושבה (settle 24.11): איזה גוף ניהל רבי, ועדת האנרגיה האטומית או הוועדה המייעצת שלה? · https://ahf.nuclearmuseum.org/profile/isidor-i-rabi
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://en.wikipedia.org/wiki/Isidor_Isaac_Rabi
 - מחלוקת שנרשמה במחקר: Britannica מתארית את שיטת התהודה בקרן אטומית ומולקולרית ל-1937, ומקורות אחרים ל-1938.
 - מחלוקת שנרשמה במחקר: פרס נובל ניתן 'על שיטת התהודה למדידת תכונות מגנטיות של גרעינים' בקרן מולקולרית ולא על NMR בחומר מעובה. את זה פיתחו בלוך ופרסל (נובל 1952), ולכן הניסוח 'המצאת NMR' מדויק פחות.

@@ -521,7 +521,6 @@
     "m3"
    ],
    "disagreements": [
-    "d9001",
     "d9002"
    ]
   },
@@ -808,24 +807,6 @@
       "c26",
       "c39",
       "c70"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9001",
-   "question": "כמה בדיקות מעבדה בוצעו בבית החולים?",
-   "versions": [
-    {
-     "says": "ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים",
-     "claims": [
-      "c-aud-20261128-3"
-     ]
-    },
-    {
-     "says": "המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות",
-     "claims": [
-      "c-aud-20261128-5"
      ]
     }
    ]
@@ -1520,15 +1501,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261128-5",
-   "text": "המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות",
-   "source": "src3",
-   "quote": "995 patients had laboratory tests",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
   },
   {
    "id": "c-aud-20261128-6",

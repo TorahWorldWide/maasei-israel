@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (89)
+## עובדות (88)
 
 - **c40** לפי ישראל היום מ-22.3.2022, בית החולים הוא מאמץ משותף של משרדי הבריאות והחוץ ושל שיבא, שמפעיל אותו.
   - ציטוט: „The Shining Star facility is a collaborative effort of the Health and Foreign Ministries, and Sheba Medical Center, the latter of which is operating the hospital.“
@@ -252,9 +252,6 @@
 - **c-aud-20261128-3** ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים
   - ציטוט: „performed 16,000 lab tests“
   - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-5** המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות
-  - ציטוט: „995 patients had laboratory tests“
-  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · audit 2026-11-28 · confirmed
 - **c-aud-20261128-6** CBN: 10 טון תרופות, ובנוסף מיטות וציוד
   - ציטוט: „Israel sent 10 tons of medicine plus beds, equipment and more than 60 workers.“
   - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · audit 2026-11-28 · confirmed
@@ -320,7 +317,7 @@
 - **m5** שר החוץ יאיר לפיד בטקס הוקרה למשתתפי בית החולים השדה "כוכב מאיר", 29.5.22. · https://www.youtube.com/watch?v=3K2BVw2-OPk · יאיר לפיד
 - **m6** סרט של מרכז שיבא על עצמו, על משלחת בית החולים השדה "כוכב מאיר" באוקראינה. · https://www.youtube.com/watch?v=-SJVeXpKqdw · המרכז הרפואי שיבא, תל השומר Sheba Medical Center
 
-## מחלוקות (9)
+## מחלוקות (8)
 
 - כמה עלה בית החולים?
   - Algemeiner: 6.4 מיליון דולר ‹c35›
@@ -351,9 +348,6 @@
   - שר החוץ לפיד: המדינה היחידה ששלחה בית חולים שלם לאוקראינה ‹c78›
   - Euronews, ישראל היום ולפיד ב-JNS: המדינה הראשונה שהקימה בית חולים שדה בתוך אוקראינה ‹c26, c39, c70›
 - כמה בדיקות מעבדה בוצעו בבית החולים?
-  - ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים ‹c-aud-20261128-3›
-  - המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות ‹c-aud-20261128-5›
-- כמה בדיקות מעבדה בוצעו בבית החולים?
   - ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים ‹c-aud-20261128-2›
   - ישראל21c, בסיכום שישה שבועות: 21,000 בדיקות מעבדה בכל התקופה ‹c-aud-20261128-3›
   - המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות ‹c-aud-20261128-4›
@@ -364,7 +358,7 @@
 
 ## הערות מהדרך
 
-- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://embassies.gov.il/eu/NewsAndEvents/Pages/Opening-ceremony-of-the-“Shining-Star”-hos
 - מחלוקת שנרשמה במחקר: שם בית החולים: 'כוכב מאיר' בעברית ו'Shining Star' באנגלית
 - מחלוקת שנרשמה במחקר: מספר המיטות: 66 לפי Euronews, וייתכנו הבדלים במקורות אחרים

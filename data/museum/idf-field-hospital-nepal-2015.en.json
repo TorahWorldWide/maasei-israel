@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "idf-field-hospital-nepal-2015",
- "deed": "צהל מקים בית חולים שדה בנפאל — ומטפל באלף וארבע מאות פצועים",
+ "deed": "The IDF sets up a field hospital in Nepal — and treats more than a thousand patients",
  "canonical_type": "rescue-operation",
  "year": "2015",
  "title": "The IDF set up a field hospital in Kathmandu after the earthquake in Nepal and treated more than a thousand patients",
@@ -157,11 +157,12 @@
       ]
      },
      {
-      "text": "According to Hadassah Magazine, on Monday morning, two days after the disaster, a 747 airplane took off from Tel Aviv.",
+      "text": "According to Hadassah Magazine, on Monday morning, 30 hours after the disaster, a 747 airplane took off from Tel Aviv.",
       "claims": [
        "c42",
        "c-audit-2",
-       "c-audit-3"
+       "c-audit-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -838,14 +839,6 @@
    "locator": "שורה 6"
   },
   {
-   "id": "c29",
-   "text": "הצוות יצא ביום שני בבוקר.",
-   "source": "src3",
-   "quote": "The team left on Monday morning, less than 30 hours after learning of the quake.",
-   "status": "confirmed",
-   "locator": "שורה 29"
-  },
-  {
    "id": "c19",
    "text": "בית החולים בן 60 המיטות הוקם בקטמנדו במתחם הצבא הנפאלי, לאחר רעידה שלפי הדיווח הרגה למעלה מ-7,900 איש ופצעה יותר מ-16,000.",
    "source": "src4",
@@ -1412,6 +1405,15 @@
    "quote": "on Shabbat, April 25, soon after the earthquake occurred ... The team left on Monday morning",
    "status": "confirmed",
    "locator": "audit 27.11"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי Hadassah Magazine, ביום שני בבוקר, 30 שעות אחרי האסון, המריא מטוס 747 מתל אביב.",
+   "source": "src1",
+   "quote": "On Monday morning, 30 hours after the catastrophe, a 747 airplane left Tel Aviv",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

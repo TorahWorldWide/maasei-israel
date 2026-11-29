@@ -668,10 +668,11 @@
      ]
     },
     {
-     "says": "לפי האנציקלופדיה, רבי גילה את שיטת התהודה המגנטית ב-1938, בעת תכנון הניסוי השלישי שלו על איזוטופי המימן.",
+     "says": "לפי האנציקלופדיה, רבי המציא את שיטת התהודה המגנטית בעת תכנון הניסוי השלישי שלו על איזוטופי המימן, ב-1939; במקום אחר באותו ערך היא נותנת את השנה 1938.",
      "claims": [
       "c40",
-      "c-aud-20261127-1"
+      "c-aud-20261127-1",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1283,6 +1284,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי האנציקלופדיה, רבי המציא את שיטת התהודה המגנטית בעת תכנון הניסוי השלישי שלו על איזוטופי המימן, ב-1939; במקום אחר באותו ערך היא נותנת את השנה 1938.",
+   "source": "src9003",
+   "quote": "During the planning for the third experiment in 1939, Rabi invented the magnetic resonance method",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1359,6 +1369,13 @@
    "url": "https://nsarchive.gwu.edu/document/31279-document-33-ii-rabi-chair-general-advisory-committee-atomic-energy-commission-lewis",
    "kind": "other",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9003",
+   "label": "Encyclopedia.com, Complete Dictionary of Scientific Biography, \"Rabi, Isidor Isaac\"",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi",
+   "kind": "reference",
+   "date": "2026-11-29"
   }
  ],
  "media": [

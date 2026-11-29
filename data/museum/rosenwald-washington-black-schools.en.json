@@ -390,9 +390,10 @@
     ],
     [
      {
-      "text": "According to Britannica: $4.7 million, more than the fund's $4.3 million",
+      "text": "According to the National Trust for Historic Preservation, African American communities raised more than $4.7 million, while according to Humanities magazine the fund itself donated $4.3 million to construction.",
       "claims": [
-       "c29"
+       "c29",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1388,6 +1389,15 @@
    "quote": "In 2002, the National Trust named Rosenwald Schools to its list of America’s 11 Most Endangered Historic Places.",
    "status": "confirmed",
    "locator": "שורה 7"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הנאמנות הלאומית לשימור היסטורי, הקהילות האפרו-אמריקאיות גייסו יותר מ-4.7 מיליון דולר, ולפי מגזין Humanities הקרן עצמה תרמה 4.3 מיליון דולר לבנייה.",
+   "source": "src16",
+   "quote": "African American communities raised more than $4.7 million.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

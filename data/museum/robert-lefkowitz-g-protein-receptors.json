@@ -586,10 +586,11 @@
     ],
     [
      {
-      "text": "לפי דיוק, נכון לאוקטובר 2012 העביר לפקוביץ את כל 39 שנות הקריירה המחקרית שלו במרכז הרפואי של דיוק.",
+      "text": "לפי דיוק, נכון לאוקטובר 2012 עבד לפקוביץ כבר 39 שנה במרכז הרפואי של דיוק.",
       "claims": [
        "c52",
-       "c-aud-20261127-3"
+       "c-aud-20261127-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -624,14 +625,6 @@
       "text": "לפי הקרן הלאומית למדע (NSF), מדליית המדע הלאומית הוענקה ללפקוביץ מידי הנשיא ג'ורג' בוש באולם המזרחי של הבית הלבן ב-29 בספטמבר 2008.",
       "claims": [
        "c84"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "לפקוביץ, באוטוביוגרפיה שלו: ב-2010",
-      "claims": [
-       "c51"
       ]
      }
     ]
@@ -1403,6 +1396,15 @@
    "source": "src5",
    "quote": "has spent his entire 39-year research career at the Duke University Medical Center",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי דיוק, נכון לאוקטובר 2012 עבד לפקוביץ כבר 39 שנה במרכז הרפואי של דיוק.",
+   "source": "src5",
+   "quote": "39-year research career at the Duke University Medical Center",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "robert-furchgott-nitric-oxide-signal",
- "deed": "Robert Furchgott discovered that nitric oxide is a transient chemical signal in mammalian body cells",
+ "deed": "Robert Furchgott discovered that nitric oxide is a signalling molecule in the cardiovascular system",
  "canonical_type": "scientific-discovery",
  "year": "1980",
  "title": "Robert Furchgott discovered that blood vessel cells release a substance that widens them: nitric oxide",
@@ -238,9 +238,10 @@
       ]
      },
      {
-      "text": "Furchgott also described the relaxation of aortic strips by light as an accidental discovery that arose from an observation in one experiment.",
+      "text": "Already in 1955, before his move to Brooklyn, Furchgott reported the relaxation of aortic strips by light, an accidental discovery that arose from an observation in one experiment.",
       "claims": [
-       "c50"
+       "c50",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1103,6 +1104,15 @@
    "source": "src9001",
    "quote": "In 1982, I resigned from the chairmanship of the Department of Pharmacology at the SUNY Downstate Medical Center, but continued as a professor. In 1989, I retired from my professorship (receiving emeritus status)",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "כבר ב-1955, לפני המעבר לברוקלין, דיווח פורצגוט על הרפיה של רצועות אבי העורקים באור, גילוי מקרי שנולד מתצפית בניסוי אחד.",
+   "source": "src6",
+   "quote": "In the review of 1955, I also briefly reported on a newly discovered phenomenon",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

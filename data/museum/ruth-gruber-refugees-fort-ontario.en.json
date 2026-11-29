@@ -343,9 +343,10 @@
     ],
     [
      {
-      "text": "According to Consider the Source, two weeks",
+      "text": "According to Consider the Source, the ocean crossing aboard the troop transport USS Henry Gibbins took two weeks, under the constant threat of German U-boats.",
       "claims": [
-       "c33"
+       "c33",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -494,10 +495,11 @@
       ]
      },
      {
-      "text": "According to My Jewish Learning, Dr. Alex Margulis, born in Belgrade, Yugoslavia (1921), helped develop the CAT scan and the MRI.",
+      "text": "According to My Jewish Learning, one of the refugees, Dr. Alex Margulies, who came from Yugoslavia, helped develop the CAT scan and the MRI.",
       "claims": [
        "c58",
-       "c-aud-20261127-4"
+       "c-aud-20261127-4",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -523,9 +525,10 @@
       ]
      },
      {
-      "text": "The story was adapted into a television film titled Haven, which CBS aired in 2001.",
+      "text": "According to The Jewish Press, in 2001 the book Haven was made into a two-part CBS miniseries.",
       "claims": [
-       "c78"
+       "c78",
+       "c-aud-20261129-3"
       ]
      },
      {
@@ -1370,6 +1373,33 @@
    "source": "src9",
    "quote": "The captain of the Henry Gibbins released black smoke to act as a camouflage",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי Consider the Source, חציית האוקיינוס על סיפון אוניית החיילים הנרי גיבינס נמשכה שבועיים, תחת איום מתמיד של צוללות גרמניות.",
+   "source": "src10",
+   "quote": "The ocean crossing aboard the USS Henry Gibbins, a troop transport ship, took two weeks, under the constant threat of German U-boats.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי My Jewish Learning, אחד הפליטים, ד\"ר אלכס מרגוליס, שהגיע מיוגוסלביה, סייע בפיתוח ה-CAT וה-MRI.",
+   "source": "src13",
+   "quote": "One, Dr. Alex Margulies, who came as a teenager from Yugoslavia, helped develop the CAT-scan and the MRI.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי The Jewish Press, ב-2001 עובד הספר Haven למיני-סדרה בת שני חלקים ברשת CBS.",
+   "source": "src14",
+   "quote": "In 2001, the book was made into a two-part CBS mini-series",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

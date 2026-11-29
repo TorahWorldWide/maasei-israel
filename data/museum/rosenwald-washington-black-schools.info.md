@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (75)
+## עובדות (76)
 
 - **c7** שירות הפארקים הלאומיים מתאר את רוזנוולד כיהודי אמריקאי שגדל בצלו של אברהם לינקולן והיה לנשיא סירס, רובק ושות'.
   - ציטוט: „The Jewish American man who grew up in the shadow of Abraham Lincoln became the president of Sears, Roebuck and Company“
@@ -231,6 +231,9 @@
 - **c86** לפי הקרן הלאומית לשימור היסטורי (National Trust for Historic Preservation), ב-2002 נכללו בתי הספר של רוזנוולד ברשימת 11 האתרים ההיסטוריים בסכנה הגדולה ביותר באמריקה.
   - ציטוט: „In 2002, the National Trust named Rosenwald Schools to its list of America’s 11 Most Endangered Historic Places.“
   - [National Trust for Historic Preservation, Historic Schoolhouses of the South, Celebrated](https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated) · שורה 7 · confirmed
+- **c-aud-20261129-1** לפי הנאמנות הלאומית לשימור היסטורי, הקהילות האפרו-אמריקאיות גייסו יותר מ-4.7 מיליון דולר, ולפי מגזין Humanities הקרן עצמה תרמה 4.3 מיליון דולר לבנייה.
+  - ציטוט: „African American communities raised more than $4.7 million.“
+  - [National Trust for Historic Preservation, Historic Schoolhouses of the South, Celebrated](https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -331,6 +334,7 @@
 
 - מחלוקת d2 יושבה (settle 24.11): עד איזו שנה היה רוזנוולד נשיא סירס? · https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/julius-rosenwald
 - מחלוקת d8 יושבה (settle 24.11): באיזו שנה נכנסו בתי הספר לרשימת האתרים בסכנה? · https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - מחלוקת שנרשמה במחקר: מספר בתי הספר: כ-5,000 לפי Britannica ומקורות אחרים, ו-4,978 לפי Google Arts & Culture; יש מקורות שמביאים מספרים מעט שונים.
 - מחלוקת שנרשמה במחקר: הרעיון נזקף לוושינגטון לפי הארכיון הלאומי, ואילו מקורות אחרים מציגים אותו כמיזם משותף.

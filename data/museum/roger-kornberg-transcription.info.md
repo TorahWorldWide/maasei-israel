@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (73)
+## עובדות (74)
 
 - **c13** לפי Nature, אביו ארתור קורנברג זכה בנובל לרפואה ב-1959, ופול ברג, שהיה שותף למאמר, זכה בנובל לכימיה ב-1980.
   - ציטוט: „Kornberg senior won a medical Nobel in 1959 (for discovering the mechanisms behind DNA and RNA synthesis), Berg took the chemistry prize in 1980“
@@ -225,6 +225,9 @@
 - **c50** לפי ג'רוזלם פוסט, קורנברג פרסם את ממצאיו בכתב העת Science בשנת 2000, והיה הראשון שיצר תמונה ממשית של אופן פעולת השעתוק ברמה המולקולרית באאוקריוטים.
   - ציטוט: „Kornberg, who published his findings in the journal Science in 2000, was the first to create an actual picture of how transcription works at a molecular level“
   - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 133 · confirmed
+- **c-aud-20261129-1** לפי Jewish Journal, קורנברג נשוי למדענית ישראלית, יהלי לורך, פרופסורית לביולוגיה מבנית בסטנפורד.
+  - ציטוט: „Roger married an Israeli scientist, Yahli Lorch, a Stanford professor of structural biology“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · audit 2026-11-29 · confirmed
 
 ## מקורות (8)
 
@@ -298,6 +301,7 @@
 
 ## הערות מהדרך
 
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/chemistry/2006/summary/
 - המקור לא נפתח בהורדה: https://chemistryworld.com/news/good-year-for-rna/3001844.article
 - המקור לא נפתח בהורדה: https://phys.org/news/2006-10-scientist-roger-kornberg-nobel-years.html

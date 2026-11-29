@@ -586,10 +586,11 @@
     ],
     [
      {
-      "text": "According to Duke, as of October 2012 Lefkowitz had spent his entire 39-year research career at the Duke University Medical Center.",
+      "text": "According to Duke, as of October 2012 Lefkowitz had worked for 39 years at the Duke University Medical Center.",
       "claims": [
        "c52",
-       "c-aud-20261127-3"
+       "c-aud-20261127-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -624,14 +625,6 @@
       "text": "According to the National Science Foundation (NSF), the National Medal of Science was presented to Lefkowitz by President George Bush in the East Room of the White House on September 29, 2008.",
       "claims": [
        "c84"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Lefkowitz, in his autobiography: in 2010",
-      "claims": [
-       "c51"
       ]
      }
     ]
@@ -1403,6 +1396,15 @@
    "source": "src5",
    "quote": "has spent his entire 39-year research career at the Duke University Medical Center",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי דיוק, נכון לאוקטובר 2012 עבד לפקוביץ כבר 39 שנה במרכז הרפואי של דיוק.",
+   "source": "src5",
+   "quote": "39-year research career at the Duke University Medical Center",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

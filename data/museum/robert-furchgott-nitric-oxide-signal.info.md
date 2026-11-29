@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (58)
+## עובדות (59)
 
 - **c51** בריטניקה מתארת את פורצגוט כפרמקולוג אמריקאי שזכה בנובל 1998 יחד עם איגנרו ומוראד.
   - ציטוט: „was an American pharmacologist who, along with Louis J. Ignarro and Ferid Murad, was co-awarded the 1998 Nobel Prize“
@@ -180,6 +180,9 @@
 - **c-aud-20261127-5** לפי האוטוביוגרפיה שלו, ב-1982 עזב את ראשות המחלקה אך המשיך בה כפרופסור, וב-1989 פרש כפרופסור אמריטוס
   - ציטוט: „In 1982, I resigned from the chairmanship of the Department of Pharmacology at the SUNY Downstate Medical Center, but continued as a professor. In 1989, I retired from my professorship (receiving emeritus status)“
   - [NobelPrize.org, Robert F. Furchgott – Biographical, 1998](https://www.nobelprize.org/prizes/medicine/1998/furchgott/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** כבר ב-1955, לפני המעבר לברוקלין, דיווח פורצגוט על הרפיה של רצועות אבי העורקים באור, גילוי מקרי שנולד מתצפית בניסוי אחד.
+  - ציטוט: „In the review of 1955, I also briefly reported on a newly discovered phenomenon“
+  - [NobelPrize.org, האוטוביוגרפיה של פורצגוט](https://www.nobelprize.org/prizes/medicine/1998/furchgott/auto-biography/) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -242,7 +245,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבל פורצגוט את פרס נובל? · https://www.downstate.edu/education-training/college-of-medicine/about/dr-furchgott.html
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/medicine/1998/7543-the-nobel-prize-in-physiology-or-medi
 - המקור לא נפתח בהורדה: https://www.nobelprize.org/nobel_prizes/medicine/laureates/1998/illpres/index.html

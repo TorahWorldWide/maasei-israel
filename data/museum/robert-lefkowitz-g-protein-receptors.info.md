@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (81)
+## עובדות (82)
 
 - **c11** לפקוביץ הוא אזרח ארה"ב, יליד 1943 בניו יורק, שקיבל תואר דוקטור לרפואה מאוניברסיטת קולומביה ב-1966.
   - ציטוט: „Robert J. Lefkowitz, U.S. citizen. Born 1943 in New York, NY, USA. M.D. 1966 from Columbia University“
@@ -249,6 +249,9 @@
 - **c-aud-20261127-3** לפי דיוק, נכון לאוקטובר 2012 העביר לפקוביץ את כל 39 שנות הקריירה המחקרית שלו במרכז הרפואי של דיוק.
   - ציטוט: „has spent his entire 39-year research career at the Duke University Medical Center“
   - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי דיוק, נכון לאוקטובר 2012 עבד לפקוביץ כבר 39 שנה במרכז הרפואי של דיוק.
+  - ציטוט: „39-year research career at the Duke University Medical Center“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -332,7 +335,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבל לפקוביץ את מדליית המדע הלאומית? · https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-j-lefkowitz
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://www.iucr.org/people/nobel-prize/lefkowitz
 - מחלוקת שנרשמה במחקר: המקורות לא חולקים על עיקרי העובדות. עם זאת, לפקוביץ הוא אמריקאי יהודי ולא ישראלי, ולכן הכללתו באתר נשענת על מוצאו היהודי. הפרס נחלק שווה בשווה בינו לבין בריאן קובילקה, ויש להקפיד לא לייחס לו את כל הגילוי.

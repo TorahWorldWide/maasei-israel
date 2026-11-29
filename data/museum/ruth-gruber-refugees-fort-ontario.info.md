@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (74)
+## עובדות (77)
 
 - **c3** לפי ה-Forward, רות גרובר הייתה עיתונאית וצלמת יהודייה אמריקנית שמתה ב-17 בנובמבר 2016 בגיל 105.
   - ציטוט: „The American Jewish journalist and photographer Ruth Gruber, who died on Thursday, November 17 at age 105“
@@ -228,6 +228,15 @@
 - **c-aud-20261127-7** לפי Aish, הקברניט של הנרי גיבינס שחרר עשן שחור כדי להסוות את האונייה, והיא לא הותקפה.
   - ציטוט: „The captain of the Henry Gibbins released black smoke to act as a camouflage“
   - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי Consider the Source, חציית האוקיינוס על סיפון אוניית החיילים הנרי גיבינס נמשכה שבועיים, תחת איום מתמיד של צוללות גרמניות.
+  - ציטוט: „The ocean crossing aboard the USS Henry Gibbins, a troop transport ship, took two weeks, under the constant threat of German U-boats.“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי My Jewish Learning, אחד הפליטים, ד"ר אלכס מרגוליס, שהגיע מיוגוסלביה, סייע בפיתוח ה-CAT וה-MRI.
+  - ציטוט: „One, Dr. Alex Margulies, who came as a teenager from Yugoslavia, helped develop the CAT-scan and the MRI.“
+  - [My Jewish Learning, Ruth Gruber](https://www.myjewishlearning.com/article/ruth-gruber/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי The Jewish Press, ב-2001 עובד הספר Haven למיני-סדרה בת שני חלקים ברשת CBS.
+  - ציטוט: „In 2001, the book was made into a two-part CBS mini-series“
+  - [The Jewish Press: Holding Their Hands](https://jewishpress.com/holding-their-hands/) · audit 2026-11-29 · confirmed
 
 ## מקורות (17)
 
@@ -323,7 +332,7 @@
 ## הערות מהדרך
 
 - מחלוקת d4 יושבה (settle 24.11): מאיזה נמל הפליגו? · https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years
-- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
 - מחלוקת שנרשמה במחקר: שם האונייה: Henry Gibbins או Henry Gibbons
 - מחלוקת שנרשמה במחקר: נמל היציאה: נאפולי, ברי או אברסה

@@ -501,9 +501,10 @@
       ]
      },
      {
-      "text": "לפי Jewish Journal, היא פרופסורית לביולוגיה מבנית בסטנפורד.",
+      "text": "לפי Jewish Journal, קורנברג נשוי למדענית ישראלית, יהלי לורך, פרופסורית לביולוגיה מבנית בסטנפורד.",
       "claims": [
-       "c61"
+       "c61",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1288,6 +1289,15 @@
    "quote": "Kornberg, who published his findings in the journal Science in 2000, was the first to create an actual picture of how transcription works at a molecular level",
    "status": "confirmed",
    "locator": "שורה 133"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי Jewish Journal, קורנברג נשוי למדענית ישראלית, יהלי לורך, פרופסורית לביולוגיה מבנית בסטנפורד.",
+   "source": "src4",
+   "quote": "Roger married an Israeli scientist, Yahli Lorch, a Stanford professor of structural biology",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

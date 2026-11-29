@@ -478,10 +478,11 @@
       ]
      },
      {
-      "text": "He was elected a Fellow of the Royal Society.",
+      "text": "According to NobelPrize.org, he was elected a Fellow of the Royal Society in 1949.",
       "claims": [
        "c57",
-       "c73"
+       "c73",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -502,14 +503,6 @@
       "text": "Chain died on August 12, 1979.",
       "claims": [
        "c64"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to NobelPrize.org, in 1949",
-      "claims": [
-       "c57"
       ]
      }
     ]
@@ -1209,6 +1202,15 @@
    "source": "src9001",
    "quote": "Six patients altogether were selected for treatment and four made a complete recovery.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי NobelPrize.org, הוא נבחר לעמית החברה המלכותית ב-1949.",
+   "source": "src7",
+   "quote": "Fellow of the Royal Society in 1949",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

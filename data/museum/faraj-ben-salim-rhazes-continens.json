@@ -281,9 +281,10 @@
       ]
      },
      {
-      "text": "הדיוקן צויר לצד דיוקנו של המלך בידי הנזיר ג'ובאני ממונטה קאסינו, שתואר כמאייר הגדול של זמנו.",
+      "text": "המלך הורה שהדיוקן יצויר לצד דיוקנו שלו בידי הנזיר ג'ובאני ממונטה קאסינו, שתואר כמאייר הגדול של זמנו.",
       "claims": [
-       "c7"
+       "c7",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -715,6 +716,15 @@
    "quote": "FARAJ (Moses) BEN SOLOMON DA AGRIGENTO (Girgenti), also known as Ferragut and Faraj ben Salim (13th century)",
    "status": "confirmed",
    "locator": "שורה 6"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "המלך הורה שהדיוקן יצויר לצד דיוקנו שלו בידי הנזיר ג'ובאני ממונטה קאסינו, שתואר כמאייר הגדול של זמנו.",
+   "source": "src4",
+   "quote": "by Friar Giovanni of Monte Cassino, the greatest illuminator of his time",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (71)
+## עובדות (72)
 
 - **c1** פרדיננד יוליוס כהן (1828–1898) מוכר כאחד ממייסדי הבקטריולוגיה המודרנית.
   - ציטוט: „Ferdinand Julius Cohn (1828-1898) is recognized as one of the founders of modern bacteriology.“
@@ -219,6 +219,9 @@
 - **c-aud-20261128-1** הוא נבחר לחבר במוסדות ובאגודות מדעיות, ובהם האקדמיה לאופולדינה (ב-1849) והאקדמיה המלכותית למדעים של ברלין.
   - ציטוט: „Mitglied, Matrikelnummer 1595, 1849-“
   - [Deutsches Literaturarchiv Marbach, authority record Cohn, Ferdinand (1828-1898)](https://www.dla-marbach.de/en/catalogue/find/opac/id/PE00523693/) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** ב-1876 תיעד כהן שהחיידק שנודע לימים בשם Bacillus subtilis יוצר נבגים עמידים מאוד.
+  - ציטוט: „his most famous discovery, documented in 1876, concerned the bacterium later known as Bacillus subtilis“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · audit 2026-11-29 · confirmed
 
 ## מקורות (9)
 
@@ -291,7 +294,7 @@
 
 - מחלוקת d10 יושבה (settle 24.11): מתי נפטר כהן? · https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn
 - אזהרת מקורות: only 1 official/court/press/book sources
-- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.zobodat.at/pdf/Beitr-Biologie-Pflanzen_1_2_0127-0224.pdf
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Ferdinand-Cohn
 - המקור לא נפתח בהורדה: https://victorianweb.org/science/biology/bacteriology/cohn.html

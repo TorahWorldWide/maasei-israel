@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "francois-jacob-gene-regulation",
- "deed": "פרנסואה זאקוב וויסות הגנים בתא",
+ "deed": "פרנסואה ז'קוב וויסות הגנים בתא",
  "canonical_type": "scientific-discovery",
  "year": "1958",
  "title": "פרנסואה ז'קוב גילה עם ז'אק מונו איך התא מדליק ומכבה גנים, וזכה בפרס נובל",
@@ -377,18 +377,10 @@
     ],
     [
      {
-      "text": "כשניסה לשרטט את רעיונותיו לאשתו, הוא התאכזב.",
+      "text": "לפי נשיונל ג'יאוגרפיק, כשניסה לשרטט את רעיונותיו לאשתו הוא התאכזב: היא השיבה שהדבר ידוע כבר מזמן, כי הרעיון היה פשוט כל כך שנראה מובן מאליו לכל מי שאינו ביולוג.",
       "claims": [
-       "c37"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "נשיונל ג'יאוגרפיק והכולז' דה פרנס: ז'קוב",
-      "claims": [
-       "c33",
-       "c36"
+       "c37",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1546,6 +1538,15 @@
    "source": "src9003",
    "quote": "Sorti de l'hôpital du Val-de-Grâce le 30 janvier 1945 après six mois de soins",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי נשיונל ג'יאוגרפיק, כשניסה לשרטט את רעיונותיו לאשתו הוא התאכזב: היא השיבה שהדבר ידוע כבר מזמן, כי הרעיון היה פשוט כל כך שנראה מובן מאליו לכל מי שאינו ביולוג.",
+   "source": "src5",
+   "quote": "seemed obvious to anyone other than a biologist",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

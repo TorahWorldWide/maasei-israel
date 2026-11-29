@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (90)
+## עובדות (91)
 
 - **c3** לפי אנציקלופדיה בריטניקה, ז'קוב נולד ב-17 ביוני 1920 בנאנסי ומת ב-19 באפריל 2013 בפריז; הוא ביולוג צרפתי.
   - ציטוט: „François Jacob, (born June 17, 1920, Nancy, France—died April 19, 2013, Paris), French biologist“
@@ -276,6 +276,9 @@
 - **c-aud-20261127-9** מסדר השחרור: יצא מבית החולים ואל-דה-גראס ב-30 בינואר 1945, אחרי שישה חודשי טיפול
   - ציטוט: „Sorti de l'hôpital du Val-de-Grâce le 30 janvier 1945 après six mois de soins“
   - [Ordre de la Libération, François Jacob](https://www.ordredelaliberation.fr/fr/compagnons/francois-jacob) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי נשיונל ג'יאוגרפיק, כשניסה לשרטט את רעיונותיו לאשתו הוא התאכזב: היא השיבה שהדבר ידוע כבר מזמן, כי הרעיון היה פשוט כל כך שנראה מובן מאליו לכל מי שאינו ביולוג.
+  - ציטוט: „seemed obvious to anyone other than a biologist“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -360,7 +363,7 @@
 ## הערות מהדרך
 
 - מחלוקת d6 יושבה (settle 24.11): באיזו שנה קיבל ז'קוב את פרס לואיס תומאס? · https://www.rockefeller.edu/news/4737-french-nobelist-author-to-receive-1994-lewis-thomas-prize-from-rockefeller-university/
-- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://nobelprize.org/prizes/medicine/1965/monod/documentary
 - מחלוקת שנרשמה במחקר: תאריך מותו: רוב המקורות 19.4.2013, ביוגרפיית Collège de France מציינת 20.4.2013

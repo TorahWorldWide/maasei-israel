@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (65)
+## עובדות (66)
 
 - **c8** צ׳יין היה יהודי יליד ברלין, והבין עם עליית היטלר לשלטון שימיו בגרמניה ספורים.
   - ציטוט: „Chain was Jewish, born in Berlin, and he sensed, when Hitler came to power, that his days in Germany were numbered.“
@@ -201,6 +201,9 @@
 - **c-aud-20261127-1** לפי Oxfordshire Blue Plaques, בניסוי הראשון נבחרו שישה חולים, וארבעה מהם החלימו לגמרי; השוטר אלברט אלכסנדר, החולה הראשון, נסוג כשהפניצילין המטוהר לא הספיק, ומת ב-15 במרץ 1941
   - ציטוט: „Six patients altogether were selected for treatment and four made a complete recovery.“
   - [Oxfordshire Blue Plaques Board, Penicillin – Radcliffe Infirmary](https://www.oxonblueplaques.org.uk/plaques/penicillin_infirmary.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי NobelPrize.org, הוא נבחר לעמית החברה המלכותית ב-1949.
+  - ציטוט: „Fellow of the Royal Society in 1949“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · audit 2026-11-29 · confirmed
 
 ## מקורות (14)
 
@@ -289,7 +292,7 @@
 
 ## הערות מהדרך
 
-- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://jewishcurrents.org/june-19-ernst-boris-chain-and-the-uses-of-penicillin
 - מחלוקת שנרשמה במחקר: חלוקת הקרדיט בין פלמינג, פלורי וצ'יין, ובין הצוות באוקספורד, ובהם נורמן היטלי שלא זכה בפרס
 - מחלוקת שנרשמה במחקר: שנת הבחירה ל-Royal Society מופיעה כ-1948 או כ-1949 בהתאם למקור

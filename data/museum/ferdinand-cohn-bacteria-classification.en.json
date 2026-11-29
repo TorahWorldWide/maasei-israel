@@ -459,9 +459,10 @@
       ]
      },
      {
-      "text": "He recognized that the bacterium produces highly resistant spores.",
+      "text": "In 1876 he documented that the bacterium later known as Bacillus subtilis produces highly resistant spores.",
       "claims": [
-       "c72"
+       "c72",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1358,6 +1359,15 @@
    "source": "src9001",
    "quote": "Mitglied, Matrikelnummer 1595, 1849-",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ב-1876 תיעד כהן שהחיידק שנודע לימים בשם Bacillus subtilis יוצר נבגים עמידים מאוד.",
+   "source": "src4",
+   "quote": "his most famous discovery, documented in 1876, concerned the bacterium later known as Bacillus subtilis",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

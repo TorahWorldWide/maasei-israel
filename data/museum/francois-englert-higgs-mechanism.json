@@ -591,9 +591,10 @@
     ],
     [
      {
-      "text": "פרנסואה אנגלר מת ב-18 ביוני בעיר אוקל שבאזור בריסל, בגיל 93..",
+      "text": "פרנסואה אנגלר מת ב-18 ביוני 2026 בעיר אוקל שבאזור בריסל, בגיל 93.",
       "claims": [
-       "c63"
+       "c63",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1356,6 +1357,15 @@
    "source": "src14",
    "quote": "has been affiliated with the Raymond and Beverly Sackler School of Physics and Astronomy since 1984",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "פרנסואה אנגלר מת ב-18 ביוני 2026 בעיר אוקל שבאזור בריסל, בגיל 93.",
+   "source": "src9",
+   "quote": "Died: 18 June 2026, Uccle, Belgium",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

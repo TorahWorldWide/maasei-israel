@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (33)
+## עובדות (34)
 
 - **c13** לפי אנציקלופדיה יודאיקה, פרג' היה הרופא האישי והמתרגם הרשמי של קרל הראשון מאנז'ו, מלך סיציליה, ותרגם עבורו חיבורים רפואיים מערבית ללטינית.
   - ציטוט: „Faraj was personal physician and official translator to Charles I of Anjou, king of Sicily, for whom he translated several medical treatises from Arabic into Latin.“
@@ -105,6 +105,9 @@
 - **c2026112816** לפי אנציקלופדיה יודאיקה, הוא היה מאגריג'נטו (ג'ירג'נטי)
   - ציטוט: „FARAJ (Moses) BEN SOLOMON DA AGRIGENTO (Girgenti), also known as Ferragut and Faraj ben Salim (13th century)“
   - [Encyclopaedia Judaica (Encyclopedia.com), ערך Faraj (Moses) ben Solomon da Agrigento](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/faraj-moses-ben-solomon-da-agrigento) · שורה 6 · confirmed
+- **c-aud-20261129-1** המלך הורה שהדיוקן יצויר לצד דיוקנו שלו בידי הנזיר ג'ובאני ממונטה קאסינו, שתואר כמאייר הגדול של זמנו.
+  - ציטוט: „by Friar Giovanni of Monte Cassino, the greatest illuminator of his time“
+  - [Jewish Encyclopedia, 1901, ערך Faraj ben Salim](https://jewishencyclopedia.com/articles/6015-faraj-ben-salim) · audit 2026-11-29 · confirmed
 
 ## מקורות (5)
 
@@ -169,7 +172,7 @@
 
 - אזהרת מקורות: only 4 sources used
 - אזהרת מקורות: only 1 official/court/press/book sources
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&query=Continens
 - מחלוקת שנרשמה במחקר: האנציקלופדיה היהודית (1901) והאנציקלופדיה יודאיקה מתארות את היצירה בחלקים שונים (20 לעומת 25 כרכים בוויקיפדיה).
 - מחלוקת שנרשמה במחקר: יש הצעה של שטיינשניידר לייחס לו גם תרגום לטיני של מסאוויה על כירורגיה (BnF 7131), אך זה לא ודאי.

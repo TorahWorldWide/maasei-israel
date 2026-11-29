@@ -558,9 +558,10 @@
    "paragraphs": [
     [
      {
-      "text": "ה-FDA דחה את התרופה שנה לפני האישור, וביקש מהחברות נתונים נוספים.",
+      "text": "ה-FDA דחה את התרופה בשנה הקודמת, וביקש מהחברות נתונים נוספים.",
       "claims": [
-       "c41"
+       "c41",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -641,6 +642,30 @@
      "says": "לפי GlobalData, ססרזים מיוצרת בתאי שחלה של אוגר סיני, וויפריב בקו תאי פיברובלסט אנושי",
      "claims": [
       "c66"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9001",
+   "question": "באיזה יום פורסם אישור ה-FDA?",
+   "versions": [
+    {
+     "says": "לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי",
+     "claims": [
+      "c-aud-20261129-2"
+     ]
+    },
+    {
+     "says": "לפי Drug Store News, פייזר ופרוטליקס הודיעו על האישור ביום רביעי",
+     "claims": [
+      "c-aud-20261129-3"
      ]
     }
    ]
@@ -1208,6 +1233,42 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי",
+   "source": "src7",
+   "quote": "U.S. drug regulators gave the nod on Tuesday to Protalix Biotherapeutics Inc and Pfizer Inc's experimental biotech drug",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי",
+   "source": "src9005",
+   "quote": "New York, NY/Carmiel, Israel, May 1, 2012",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי Drug Store News, פייזר ופרוטליקס הודיעו על האישור ביום רביעי",
+   "source": "src2",
+   "quote": "Pfizer and Protalix BioTherapeutics announced Wednesday the approval of Elelyso (taliglucerase alfa)",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ה-FDA דחה את התרופה בשנה הקודמת, וביקש מהחברות נתונים נוספים.",
+   "source": "src7",
+   "quote": "after rejecting it last year and asking the companies for more data",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1286,6 +1347,13 @@
    "url": "https://www.biospace.com/protalix-sells-back-elelyso-rights-to-pfizer-for-46-million",
    "kind": "press",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9005",
+   "label": "SEC, Protalix 8-K Exhibit 99.1, 1 May 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm",
+   "kind": "official",
+   "date": "2026-11-29"
   }
  ],
  "media": [

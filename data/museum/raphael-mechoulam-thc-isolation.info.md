@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (64)
+## עובדות (65)
 
 - **c2** לפי החברה הבינלאומית למחקר קנבינואידים, משולם היה כימאי וחוקר ישראלי בולט, הידוע בעיקר בזכות עבודתו החלוצית במחקר הקנאביס.
   - ציטוט: „Dr. Mechoulam was a preeminent Israeli chemist and researcher, best known for his pioneering work in the field of Cannabis research.“
@@ -198,6 +198,9 @@
 - **c-aud-20261127-1** יום הולדתו ה-90 צוין ב-2021 באירוע הסיום של הסימפוזיון הבינלאומי ה-31 לחקר קנבינואידים, שנערך באופן מקוון.
   - ציטוט: „led the organizers to hold it virtually this year, also for the first time“
   - [The Jerusalem Post, Father of cannabis celebrates 90th birthday at int'l cannabis conference, 2021-06-24](https://www.jpost.com/israel-news/father-of-cannabis-celebrates-90th-birthday-at-intl-cannabis-conference-671941) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי מוזיאון עולם הקנאביס, ב-1963 בודד הצוות את ה-CBD ומיפה את המבנה המולקולרי שלו, ובשנה שאחר כך הצליח לראשונה לבודד את ה-THC ולמפות את המבנה שלו, בעזרת ספקטרומטר תהודה מגנטית גרעינית.
+  - ציטוט: „First, in 1963, they isolated CBD and mapped its molecular structure.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -258,7 +261,7 @@
 ## הערות מהדרך
 
 - מחלוקת d4 יושבה (settle 24.11): מי בודד לראשונה את ה-CBD? · https://pmc.ncbi.nlm.nih.gov/articles/PMC7891190
-- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.chemistry.org.il/wp-content/uploads/2023/03/Raphael-Mechoulam-ZL.pdf
 - המקור לא נפתח בהורדה: https://www.bfhu.org/2023/03/14/hebrew-universitys-father-of-cannabis-research-dies-at-92/
 - המקור לא נפתח בהורדה: https://www.worldofcannabis.museum/amp/tdich-4-1-1964-thc-discovery

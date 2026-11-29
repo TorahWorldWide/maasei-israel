@@ -241,9 +241,10 @@
     ],
     [
      {
-      "text": "בשנה שאחרי בידוד ה-CBD הצליח הצוות לבודד את ה-THC ולמפות את המבנה שלו, בעזרת ספקטרומטר תהודה מגנטית גרעינית.",
+      "text": "לפי מוזיאון עולם הקנאביס, ב-1963 בודד הצוות את ה-CBD ומיפה את המבנה המולקולרי שלו, ובשנה שאחר כך הצליח לראשונה לבודד את ה-THC ולמפות את המבנה שלו, בעזרת ספקטרומטר תהודה מגנטית גרעינית.",
       "claims": [
-       "c23"
+       "c23",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1122,6 +1123,15 @@
    "source": "src9001",
    "quote": "led the organizers to hold it virtually this year, also for the first time",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי מוזיאון עולם הקנאביס, ב-1963 בודד הצוות את ה-CBD ומיפה את המבנה המולקולרי שלו, ובשנה שאחר כך הצליח לראשונה לבודד את ה-THC ולמפות את המבנה שלו, בעזרת ספקטרומטר תהודה מגנטית גרעינית.",
+   "source": "src3",
+   "quote": "First, in 1963, they isolated CBD and mapped its molecular structure.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

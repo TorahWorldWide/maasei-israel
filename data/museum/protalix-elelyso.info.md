@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (69)
+## עובדות (73)
 
 - **c19** מדענים בחברה הביוטכנולוגית הישראלית פרוטליקס פיתחו שיטה ליצור בתאי גזר את האנזים האנושי החסר לחולים, על ידי החדרת הגן המקודד לחלבון לתאים.
   - ציטוט: „Scientists at the Israeli biotechnology company Protalix Biotherapeutics developed a method to create the human enzyme that these patients lack in carrot cells, by inserting a gene that encodes the protein into the cells.“
@@ -213,8 +213,20 @@
 - **c-aud-20261127-9** אביעזר היה אופטימי לגבי תרופות נוספות מגזר שהיו אז בפיתוח בחברה.
   - ציטוט: „is quite optimistic about the other carrot-made drugs in the company’s pipeline“
   - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי
+  - ציטוט: „U.S. drug regulators gave the nod on Tuesday to Protalix Biotherapeutics Inc and Pfizer Inc's experimental biotech drug“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי
+  - ציטוט: „New York, NY/Carmiel, Israel, May 1, 2012“
+  - [SEC, Protalix 8-K Exhibit 99.1, 1 May 2012](https://www.sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי Drug Store News, פייזר ופרוטליקס הודיעו על האישור ביום רביעי
+  - ציטוט: „Pfizer and Protalix BioTherapeutics announced Wednesday the approval of Elelyso (taliglucerase alfa)“
+  - [Drug Store News, 2012](https://drugstorenews.com/pharmacy/fda-approves-pfizer-protalix-drug-gaucher-disease) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** ה-FDA דחה את התרופה בשנה הקודמת, וביקש מהחברות נתונים נוספים.
+  - ציטוט: „after rejecting it last year and asking the companies for more data“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · audit 2026-11-29 · confirmed
 
-## מקורות (12)
+## מקורות (13)
 
 - **src1** Nature blog, 2012 · press · https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/
 - **src2** Drug Store News, 2012 · press · https://drugstorenews.com/pharmacy/fda-approves-pfizer-protalix-drug-gaucher-disease
@@ -228,6 +240,7 @@
 - **src9002** BioSpace, Protalix appoints Moshe Manor as President and CEO, Sept 2014 · press · https://www.biospace.com/protalix-biotherapeutics-inc-appoints-b-moshe-manor-b-as-president-and-ceo
 - **src9003** SEC, Protalix BioTherapeutics Form 10-K FY2020 · official · https://www.sec.gov/Archives/edgar/data/1006281/000155837021003681/plx-20201231x10k.htm
 - **src9004** BioSpace, Protalix Sells Back ELELYSO Rights to Pfizer for $46 Million, Oct 2015 · press · https://www.biospace.com/protalix-sells-back-elelyso-rights-to-pfizer-for-46-million
+- **src9005** SEC, Protalix 8-K Exhibit 99.1, 1 May 2012 · official · https://www.sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm
 
 ## תמונות (16)
 
@@ -271,7 +284,7 @@
 - **m7** ראיון של Rare Disease Report עם בכיר בפייזר על מחויבות החברה לחולי גושה. · https://www.youtube.com/watch?v=o110UDehqHU · Rare Disease Report
 - **m8** הרצאה על בטיחות ויעילות ארוכות טווח של טליגלוצראז אלפא בילדים עם גושה. · https://www.youtube.com/watch?v=Mq4DkYGRGAQ · SERGG Southeast Regional Genetics Group
 
-## מחלוקות (3)
+## מחלוקות (4)
 
 - באיזה יום פורסם אישור ה-FDA?
   - לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי ‹c63›
@@ -282,6 +295,10 @@
 - באילו תאים מיוצרות התרופות הקיימות לגושה?
   - לפי Nature, ג'נזיים ושייר מייצרות את האנזימים בתאי יונקים ‹c65›
   - לפי GlobalData, ססרזים מיוצרת בתאי שחלה של אוגר סיני, וויפריב בקו תאי פיברובלסט אנושי ‹c66›
+- באיזה יום פורסם אישור ה-FDA?
+  - לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי ‹c-aud-20261129-1›
+  - לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי ‹c-aud-20261129-2›
+  - לפי Drug Store News, פייזר ופרוטליקס הודיעו על האישור ביום רביעי ‹c-aud-20261129-3›
 
 ## מה לא נמצא
 
@@ -289,7 +306,7 @@
 
 ## הערות מהדרך
 
-- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://protalixbiotherapeutics.gcs-web.com/node/6561
 - המקור לא נפתח בהורדה: https://europeanpharmaceuticalreview.com/?p=12622
 - המקור לא נפתח בהורדה: https://genengnews.com/gen-news-highlights/protalix-pfizer-report-fda-approval-of-plant-de

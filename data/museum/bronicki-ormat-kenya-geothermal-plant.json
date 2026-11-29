@@ -596,9 +596,10 @@
       ]
      },
      {
-      "text": "בעת השלמת השלב השני של אולקריה III (48 מגהוואט), לוסיאן ברוניצקי היה יושב הראש והמנהל הטכנולוגי הראשי של אורמט, שמושבה ביבנה.",
+      "text": "בעת השלמת השלב השני של אולקריה III (48 מגהוואט), יהודה (לוסיאן) ברוניצקי היה יושב הראש והמנהל הטכנולוגי הראשי של אורמט, שמושבה ביבנה.",
       "claims": [
-       "c13"
+       "c13",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1381,6 +1382,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בעת השלמת השלב השני של אולקריה III (48 מגהוואט), יהודה (לוסיאן) ברוניצקי היה יושב הראש והמנהל הטכנולוגי הראשי של אורמט, שמושבה ביבנה.",
+   "source": "src9005",
+   "quote": "Judith and Yehuda (Lucien) Bronicki",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1471,6 +1481,13 @@
    "url": "https://www.power-eng.com/renewables/geothermal/geothermal-power-plant-in-kenya-begins-operations/",
    "kind": "press",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9005",
+   "label": "Globes, The Bronickis contemplate letting Ormat go",
+   "url": "https://en.globes.co.il/en/article-1000662002",
+   "kind": "press",
+   "date": "2026-11-29"
   }
  ],
  "media": [

@@ -14,10 +14,12 @@
    ]
   },
   {
-   "text": "In 1914, Britain was in desperate need of large amounts of acetone, which was used to pre-treat gunpowder, and because of the war its supply to Britain from Germany, Russia and Finland was completely stopped.",
+   "text": "In 1914, Britain was in desperate need of large amounts of acetone, which was used to pre-treat gunpowder. According to the Weizmann Institute, because of the war its supply to Britain from Germany, Russia and Finland was completely stopped.",
    "claims": [
     "c16",
-    "c17"
+    "c17",
+    "c-aud-20261129-1",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -152,7 +154,8 @@
    ],
    "disagreements": [
     "d9001",
-    "d9003"
+    "d9003",
+    "d9005"
    ]
   },
   {
@@ -837,6 +840,24 @@
      ]
     }
    ]
+  },
+  {
+   "id": "d9005",
+   "question": "Where did Britain's acetone come from before the war?",
+   "versions": [
+    {
+     "says": "Weizmann Institute: acetone was produced in Germany, Russia and Finland, and because of the war its supply to Britain stopped completely",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "UK Parliament (1912): about 47% of the acetone the War Office bought was made in the UK, most of the rest came from Canada, and none came from Germany",
+     "claims": [
+      "c-aud-20261129-2"
+     ]
+    }
+   ]
   }
  ],
  "unknowns": [
@@ -1452,6 +1473,24 @@
    "source": "src3",
    "quote": "Balfour hired Dr. Weizmann as a paid advisor on the subject of acetone",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "מכון ויצמן: אצטון יוצר בגרמניה, ברוסיה ובפינלנד, ובגלל המלחמה נפסקה לגמרי אספקתו לבריטניה",
+   "source": "src3",
+   "quote": "acetone was produced in Germany, Russia, and Finland",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "הפרלמנט הבריטי (1912): כ-47% מהאצטון שקנה משרד המלחמה יוצרו בבריטניה, רוב השאר הגיע מקנדה, ולא הגיע אצטון מגרמניה",
+   "source": "src9004",
+   "quote": "the bulk has been obtained from Canada, and none from Germany",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

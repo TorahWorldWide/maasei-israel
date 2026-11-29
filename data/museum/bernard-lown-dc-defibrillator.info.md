@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (72)
+## עובדות (74)
 
 - **c1** לפי הספד ב-New York Times, ד"ר ברנרד לאון, קרדיולוג מהרווארד, המציא את הדפיברילטור היעיל הראשון.
   - ציטוט: „Dr. Bernard Lown, the Harvard cardiologist who invented the first effective heart defibrillator and was one of a group of co-founders of an international organization“
@@ -222,6 +222,12 @@
 - **c-aud-20261127-3** IPPNW, הארגון עצמו: 100 מיליון צופים סובייטים
   - ציטוט: „Seen by 100 million Soviet viewers, the program is later broadcast in the US.“
   - [IPPNW: IPPNW World Congresses](https://www.ippnw.org/ippnw-milestones) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי מכון לאון, המקובל אז היה להחזיק חולי התקף לב במנוחה במיטה במשך 4–6 שבועות, ולאון החל מחקר שערער על כך.
+  - ציטוט: „challenging the conventional wisdom of keeping heart attack patients on bed rest for 4-6 weeks“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** בניסויים בבעלי חיים מצאו לאון והמהנדס ברוך ברקוביץ' מחברת American Optical שזרם חילופין גורם לכוויות בשריר השלד ובשריר הלב.
+  - ציטוט: „found that AC caused burns to skeletal and heart muscle“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · audit 2026-11-29 · confirmed
 
 ## מקורות (16)
 
@@ -332,7 +338,7 @@
 
 ## הערות מהדרך
 
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.hsph.harvard.edu/news/magazine/lown-new-pathways/
 - המקור לא נפתח בהורדה: https://www.beckershospitalreview.com/uncategorized/dr-bernard-lown-creator-of-1st-effecti
 - המקור לא נפתח בהורדה: https://wsbtv.com/news/trending/bernard-lown-harvard-cardiologist-antiwar-activist-dead-99

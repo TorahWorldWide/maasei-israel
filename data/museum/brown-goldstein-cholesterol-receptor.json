@@ -266,15 +266,17 @@
     ],
     [
      {
-      "text": "בראון וגולדשטיין בחרו בדרך אחרת.",
+      "text": "בראון וגולדשטיין בחרו בדרך אחרת: הם חקרו את המחלה בתרביות של תאי עור.",
       "claims": [
-       "c44"
+       "c44",
+       "c-aud-20261129-1"
       ]
      },
      {
-      "text": "גולדשטיין תיאר את הבחירה הזאת כ\"כמעט כפירה\".",
+      "text": "גולדשטיין תיאר את הבחירה הזאת כ\"כפירה במידה מסוימת\".",
       "claims": [
-       "c44"
+       "c44",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -381,15 +383,17 @@
    "paragraphs": [
     [
      {
-      "text": "החוקר אנדו ועמיתיו גידלו ובדקו יותר מ-3,800 סוגי פטריות כדי למצוא חומר שמעכב את האנזים HMG-CoA רדוקטאז.",
+      "text": "הביוכימאי היפני אקירה אנדו, שעבד במעבדות המחקר של חברת סנקיו בטוקיו, גידל ובדק עם עמיתיו יותר מ-3,800 סוגי פטריות כדי למצוא חומר שמעכב את האנזים HMG-CoA רדוקטאז.",
       "claims": [
-       "c49"
+       "c49",
+       "c-aud-20261129-3"
       ]
      },
      {
-      "text": "אנדו חבר לגולדשטיין, לבראון ולחוקרים נוספים כדי לאשר שהחומר קומפקטין מעכב את האנזים בתאים אנושיים.",
+      "text": "ב-1973 זיהו אנדו ועמיתיו חומר כזה, בשם קומפקטין, ואנדו חבר לגולדשטיין, לבראון ולחוקרים נוספים כדי לאשר שהקומפקטין מעכב את האנזים בתאים אנושיים.",
       "claims": [
-       "c50"
+       "c50",
+       "c-aud-20261129-4"
       ]
      }
     ],
@@ -470,9 +474,10 @@
     ],
     [
      {
-      "text": "ילדה בת שש, חולה קשה שכבר עברה כמה התקפי לב, קיבלה כבד ולב חדשים בבת אחת.",
+      "text": "לפי ההודעה, בצורה ההומוזיגוטית הקשה של FH תרופות אינן עוזרות, ולכן ניסו השתלת כבד: ילדה אחרת, בת שש, חולה קשה שכבר עברה כמה התקפי לב, קיבלה כבד ולב חדשים בבת אחת.",
       "claims": [
-       "c10"
+       "c10",
+       "c-aud-20261129-5"
       ]
      },
      {
@@ -1088,6 +1093,51 @@
    "quote": "One in 500 people is estimated to have this condition.",
    "status": "confirmed",
    "locator": "שורה 9"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בראון וגולדשטיין בחרו בדרך אחרת: הם חקרו את המחלה בתרביות של תאי עור.",
+   "source": "src3",
+   "quote": "they decided to investigate the disease in cultures of skin cells",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "גולדשטיין תיאר את הבחירה הזאת כ\"כפירה במידה מסוימת\".",
+   "source": "src3",
+   "quote": "what Goldstein has described as a “somewhat heretical” choice",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "הביוכימאי היפני אקירה אנדו, שעבד במעבדות המחקר של חברת סנקיו בטוקיו, גידל ובדק עם עמיתיו יותר מ-3,800 סוגי פטריות כדי למצוא חומר שמעכב את האנזים HMG-CoA רדוקטאז.",
+   "source": "src3",
+   "quote": "working at the Sankyo Research Laboratories in Tokyo in 1968",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "ב-1973 זיהו אנדו ועמיתיו חומר כזה, בשם קומפקטין, ואנדו חבר לגולדשטיין, לבראון ולחוקרים נוספים כדי לאשר שהקומפקטין מעכב את האנזים בתאים אנושיים.",
+   "source": "src3",
+   "quote": "In 1973 they identified an inhibitor, called compactin",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-5",
+   "text": "לפי ההודעה, בצורה ההומוזיגוטית הקשה של FH תרופות אינן עוזרות, ולכן ניסו השתלת כבד: ילדה אחרת, בת שש, חולה קשה שכבר עברה כמה התקפי לב, קיבלה כבד ולב חדשים בבת אחת.",
+   "source": "src9001",
+   "quote": "medication is no therapeutic alternative. There liver transplantation has been tried.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1144,6 +1194,13 @@
    "label": "Encyclopedia.com, Cholesterol and Heart Disease",
    "url": "https://encyclopedia.com/science/medical-magazines/cholesterol-and-heart-disease",
    "kind": "reference"
+  },
+  {
+   "id": "src9001",
+   "label": "Nobel Assembly at Karolinska Institutet, Press release: The Nobel Prize in Physiology or Medicine 1985",
+   "url": "https://www.nobelprize.org/prizes/medicine/1985/press-release/",
+   "kind": "official",
+   "date": "2026-11-29"
   }
  ],
  "media": [

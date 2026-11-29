@@ -336,10 +336,12 @@
       ]
      },
      {
-      "text": "גלפרה החליף את נגיף סנדאי בפוליאתילן גליקול (PEG) כחומר היתוך, וכך שיפר את התהליך והפך אותו לאמין יותר.",
+      "text": "לפי מכון MRC, גלפרה שיפר את תהליך ההיתוך והפך אותו לאמין יותר כשהכניס את נגיף סנדאי כחומר היתוך; לעומת זאת, בפטנט שרשמו גלפרה ומילשטיין נכתב שחומר ההיתוך המועדף הוא פוליאתילן גליקול (PEG).",
       "claims": [
        "c20",
-       "c-aud-20261127-1"
+       "c-aud-20261127-1",
+       "c-aud-20261129-1",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -403,7 +405,8 @@
     "m24"
    ],
    "disagreements": [
-    "d9001"
+    "d9001",
+    "d9002"
    ]
   },
   {
@@ -431,9 +434,10 @@
       ]
      },
      {
-      "text": "לפי AAI, קֶהלר היה בעבר עמיתו של מילשטיין לפוסט-דוקטורט.",
+      "text": "לפי AAI, קֶהלר עבד בעבר כחוקר בתר-דוקטורט במעבדתו של מילשטיין.",
       "claims": [
-       "c49"
+       "c49",
+       "c-aud-20261129-3"
       ]
      }
     ],
@@ -521,9 +525,10 @@
     ],
     [
      {
-      "text": "מילשטיין מת ב-24 במרץ, בגיל 74.",
+      "text": "מילשטיין מת ב-24 במרץ 2002 בקיימברידג', בגיל 74.",
       "claims": [
-       "c37"
+       "c37",
+       "c-aud-20261129-4"
       ]
      },
      {
@@ -653,6 +658,24 @@
      "says": "Encyclopedia.com: נוגדן חד-שבטי מעכבר, מורומונאב-CD3, אושר על ידי ה-FDA לשימוש בבני אדם כבר בסוף 1986",
      "claims": [
       "c-aud-20261127-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "איזה חומר היתוך הכניס גלפרה לשיטת ההיברידומה?",
+   "versions": [
+    {
+     "says": "מכון MRC LMB: גלפרה הכניס את נגיף סנדאי כחומר היתוך",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "פטנט אמריקאי 4350683 (הממציאים: גלפרה, מילשטיין ורייט): חומר ההיתוך המועדף הוא פוליאתילן גליקול",
+     "claims": [
+      "c-aud-20261129-2"
      ]
     }
    ]
@@ -1150,6 +1173,42 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "מכון MRC LMB: גלפרה הכניס את נגיף סנדאי כחומר היתוך",
+   "source": "src9004",
+   "quote": "by introducing Sendai virus as the fusing agent",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "פטנט אמריקאי 4350683 (הממציאים: גלפרה, מילשטיין ורייט): חומר ההיתוך המועדף הוא פוליאתילן גליקול",
+   "source": "src9005",
+   "quote": "polyethylene glycol is preferred",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי AAI, קֶהלר עבד בעבר כחוקר בתר-דוקטורט במעבדתו של מילשטיין.",
+   "source": "src3",
+   "quote": "jointly with his former postdoctoral fellow",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "מילשטיין מת ב-24 במרץ 2002 בקיימברידג', בגיל 74.",
+   "source": "src5",
+   "quote": "Died: 24 March 2002, Cambridge, United Kingdom",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1239,6 +1298,20 @@
    "url": "https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/muromonab-cd3",
    "kind": "reference",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9004",
+   "label": "MRC Laboratory of Molecular Biology, César Milstein (1927 - 2002)",
+   "url": "https://mrclmb.ac.uk/news-events/articles/cesar-milstein-1927-2002/",
+   "kind": "organisation",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "src9005",
+   "label": "US Patent 4350683 (Google Patents), Antibody production from hybrid cell line, Galfre, Milstein, Wright",
+   "url": "https://patents.google.com/patent/US4350683A/en",
+   "kind": "official",
+   "date": "2026-11-29"
   }
  ],
  "media": [

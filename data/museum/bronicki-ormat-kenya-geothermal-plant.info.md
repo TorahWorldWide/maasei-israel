@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (70)
+## עובדות (71)
 
 - **c6** ב-1965 מכרו בני הזוג את דירתם בירושלים, הקימו את אורמט טורבינות ורכשו בתל אביב סדנה קטנה עם שלושה עובדים.
   - ציטוט: „In 1965, they sold their apartment in Jerusalem and set up Ormat Turbines Ltd. (later Ormat Industries) and acquired a small workshop in Tel Aviv with three employees.“
@@ -216,8 +216,11 @@
 - **c-aud-20261127-6** לפי Power Engineering, תחנה 2 מומנה מחלק ממסגרת חוב של 265 מיליון דולר מ-OPIC, ו-OPIC אמורה הייתה לממן את התחנה השלישית ב-45 מיליון דולר נוספים
   - ציטוט: „OPIC will also finance the construction of the third plant with another $45 million debt facility.“
   - [Power Engineering, Geothermal power plant in Kenya begins operations, 3.5.2013](https://www.power-eng.com/renewables/geothermal/geothermal-power-plant-in-kenya-begins-operations/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** בעת השלמת השלב השני של אולקריה III (48 מגהוואט), יהודה (לוסיאן) ברוניצקי היה יושב הראש והמנהל הטכנולוגי הראשי של אורמט, שמושבה ביבנה.
+  - ציטוט: „Judith and Yehuda (Lucien) Bronicki“
+  - [Globes, The Bronickis contemplate letting Ormat go](https://en.globes.co.il/en/article-1000662002) · audit 2026-11-29 · confirmed
 
-## מקורות (14)
+## מקורות (15)
 
 - **src1** מכון ויצמן, Weizmann Compass · official · https://www.weizmann.ac.il/WeizmannCompass/node/3286
 - **src2** Climate Investment Funds, Olkaria III case study, 2015 · press · https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf
@@ -233,6 +236,7 @@
 - **src9002** Ormat Technologies, Form 10-K for FY2025 (filed 26.2.2026), via BoardroomAlpha SEC mirror · official · https://www.boardroomalpha.com/sec/ora-10-k-2026-02-26-0001296445-26-000006
 - **src9003** World Bank, World Development Indicators, EG.ELC.ACCS.ZS (Kenya) · official · https://api.worldbank.org/v2/country/KEN/indicator/EG.ELC.ACCS.ZS?format=json&date=2010:2014
 - **src9004** Power Engineering, Geothermal power plant in Kenya begins operations, 3.5.2013 · press · https://www.power-eng.com/renewables/geothermal/geothermal-power-plant-in-kenya-begins-operations/
+- **src9005** Globes, The Bronickis contemplate letting Ormat go · press · https://en.globes.co.il/en/article-1000662002
 
 ## תמונות (30)
 
@@ -332,7 +336,7 @@
 
 ## הערות מהדרך
 
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.thinkgeoenergy.com/ormat-completes-olkaria-iii-expansion-to-110-mw-total-capac
 - המקור לא נפתח בהורדה: https://www.thinkgeoenergy.com/ormat-signs-310m-long-term-debt-financing-for-olkaria-iii-p
 - המקור לא נפתח בהורדה: https://www.weizmann.ac.il/sites/scientific-council/honorary-phd/yehudit-dita-bronicki-isr

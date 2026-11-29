@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (61)
+## עובדות (65)
 
 - **c1** מילשטיין נולד ב-8 באוקטובר 1927 בבאיה בלנקה שבארגנטינה, האמצעי משלושה בנים לאב מהגר יהודי ולאם מורה.
   - ציטוט: „He was born on October 8th, 1927, in Bahía Blanca, Argentina, the middle of three sons of a Jewish immigrant father“
@@ -189,8 +189,20 @@
 - **c-aud-20261127-3** Encyclopedia.com: נוגדן חד-שבטי מעכבר, מורומונאב-CD3, אושר על ידי ה-FDA לשימוש בבני אדם כבר בסוף 1986
   - ציטוט: „In late 1986 Muromonab-CD3 was the first monoclonal antibody approved for use by the FDA“
   - [Encyclopedia.com, Muromonab-CD3](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/muromonab-cd3) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** מכון MRC LMB: גלפרה הכניס את נגיף סנדאי כחומר היתוך
+  - ציטוט: „by introducing Sendai virus as the fusing agent“
+  - [MRC Laboratory of Molecular Biology, César Milstein (1927 - 2002)](https://mrclmb.ac.uk/news-events/articles/cesar-milstein-1927-2002/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** פטנט אמריקאי 4350683 (הממציאים: גלפרה, מילשטיין ורייט): חומר ההיתוך המועדף הוא פוליאתילן גליקול
+  - ציטוט: „polyethylene glycol is preferred“
+  - [US Patent 4350683 (Google Patents), Antibody production from hybrid cell line, Galfre, Milstein, Wright](https://patents.google.com/patent/US4350683A/en) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי AAI, קֶהלר עבד בעבר כחוקר בתר-דוקטורט במעבדתו של מילשטיין.
+  - ציטוט: „jointly with his former postdoctoral fellow“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-4** מילשטיין מת ב-24 במרץ 2002 בקיימברידג', בגיל 74.
+  - ציטוט: „Died: 24 March 2002, Cambridge, United Kingdom“
+  - [NobelPrize.org, עמוד עובדות על מילשטיין, פרס נובל 1984](https://www.nobelprize.org/nobel_prizes/medicine/laureates/1984/milstein-facts.html) · audit 2026-11-29 · confirmed
 
-## מקורות (14)
+## מקורות (16)
 
 - **src1** The Irish Times, הספד על מילשטיין, 2002 · press · https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712
 - **src2** NobelPrize.org, סיכום פרס נובל לרפואה 1984 · official · https://www.nobelprize.org/prizes/medicine/1984/summary/
@@ -206,6 +218,8 @@
 - **src9001** US Patent 4690893 (Google Patents), Hybridoma cell lines producing monoclonal antibodies which specifically bind to mouse interleukin-2, citing Galfre & Milstein, Meth. Enzym. 73 (1981) · other · https://patents.google.com/patent/US4690893A/en
 - **src9002** MRC Laboratory of Molecular Biology, 1984: César Milstein & Georges Köhler · organisation · https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1984-cesar-milstein-georges-kohler/
 - **src9003** Encyclopedia.com, Muromonab-CD3 · reference · https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/muromonab-cd3
+- **src9004** MRC Laboratory of Molecular Biology, César Milstein (1927 - 2002) · organisation · https://mrclmb.ac.uk/news-events/articles/cesar-milstein-1927-2002/
+- **src9005** US Patent 4350683 (Google Patents), Antibody production from hybrid cell line, Galfre, Milstein, Wright · official · https://patents.google.com/patent/US4350683A/en
 
 ## תמונות (16)
 
@@ -250,7 +264,7 @@
 - **m8** סיקור טלוויזיוני של ביקור מילשטיין בארגנטינה ב-1997, לרגל חגיגות 50 שנה. · https://www.youtube.com/watch?v=4DV00IseCC4 · Argentina Sociedad Anonima
 - **m9** פרופ' אלן בילט מאוניברסיטת נוטינגהאם טרנט מסבירה מדוע מילשטיין הוא המדען האהוב עליה ומה חשובה תרומתו. · https://www.youtube.com/watch?v=L6K0Z-T0yxU · FavScientist
 
-## מחלוקות (4)
+## מחלוקות (5)
 
 - מתי סיים את לימודיו הראשונים בבואנוס איירס?
   - לפי ה-Irish Times, סיים תואר בכימיה באוניברסיטת בואנוס איירס ב-1945 ‹c61›
@@ -264,6 +278,9 @@
 - כמה זמן עבר עד שנוגדנים חד-שבטיים שימשו לטיפול בבני אדם?
   - מכון LMB: כ-20 שנה, בעקבות מחקר בהובלת גרג וינטר ומייקל נויברגר ‹c-aud-20261127-2›
   - Encyclopedia.com: נוגדן חד-שבטי מעכבר, מורומונאב-CD3, אושר על ידי ה-FDA לשימוש בבני אדם כבר בסוף 1986 ‹c-aud-20261127-3›
+- איזה חומר היתוך הכניס גלפרה לשיטת ההיברידומה?
+  - מכון MRC LMB: גלפרה הכניס את נגיף סנדאי כחומר היתוך ‹c-aud-20261129-1›
+  - פטנט אמריקאי 4350683 (הממציאים: גלפרה, מילשטיין ורייט): חומר ההיתוך המועדף הוא פוליאתילן גליקול ‹c-aud-20261129-2›
 
 ## מה לא נמצא
 
@@ -272,7 +289,7 @@
 ## הערות מהדרך
 
 - מחלוקת d4 יושבה (settle 24.11): האם נרשם פטנט על ייצור הנוגדנים החד-שבטיים? · https://historyandpolicy.org/opinion-articles/articles/overlooked-scientific-innovation-reaps-rewards-40-years-on/
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: מילשטיין יהודי ממוצא מזרח-אירופי, יליד ארגנטינה ואזרח בריטי; אינו ישראלי, ולכן ההתאמה לאתר היא דרך היהדות בלבד.
 - מחלוקת שנרשמה במחקר: הפרס חולק עם גאורג קוהלר ועם ניילס ירנה; מילשטיין וקוהלר פיתחו יחד את השיטה, וירנה זכה על תיאוריות במערכת החיסון.
 - מחלוקת שנרשמה במחקר: הטענה שלא רשם פטנט כי ראה בגילוי קניין של האנושות מופיעה במקור מראה אחד של ויקיפדיה, וצריך לאמת אותה.

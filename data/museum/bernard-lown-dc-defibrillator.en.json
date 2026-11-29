@@ -201,9 +201,10 @@
     ],
     [
      {
-      "text": "According to the Lown Institute, 4–6 weeks",
+      "text": "According to the Lown Institute, the accepted practice then was to keep heart attack patients on bed rest for 4–6 weeks, and Lown began a study that challenged it.",
       "claims": [
-       "c39"
+       "c39",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -252,9 +253,10 @@
       ]
      },
      {
-      "text": "In 1959, in animal experiments, the two found that alternating current caused burns to skeletal muscle and heart muscle.",
+      "text": "In animal experiments, Lown and the engineer Barouh Berkovits of American Optical found that alternating current caused burns to skeletal muscle and heart muscle.",
       "claims": [
-       "c15"
+       "c15",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1339,6 +1341,24 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי מכון לאון, המקובל אז היה להחזיק חולי התקף לב במנוחה במיטה במשך 4–6 שבועות, ולאון החל מחקר שערער על כך.",
+   "source": "src7",
+   "quote": "challenging the conventional wisdom of keeping heart attack patients on bed rest for 4-6 weeks",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "בניסויים בבעלי חיים מצאו לאון והמהנדס ברוך ברקוביץ' מחברת American Optical שזרם חילופין גורם לכוויות בשריר השלד ובשריר הלב.",
+   "source": "src6",
+   "quote": "found that AC caused burns to skeletal and heart muscle",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

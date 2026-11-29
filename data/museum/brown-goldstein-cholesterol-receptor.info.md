@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (56)
+## עובדות (61)
 
 - **c1** פרס נובל לפיזיולוגיה או לרפואה לשנת 1985 הוענק במשותף למייקל בראון וליוסף גולדשטיין.
   - ציטוט: „was awarded jointly to Michael S. Brown and Joseph L. Goldstein“
@@ -174,8 +174,23 @@
 - **c16** לפי קרן לסקר, מוערך שאחד מכל 500 אנשים לוקה בהיפרכולסטרולמיה המשפחתית.
   - ציטוט: „One in 500 people is estimated to have this condition.“
   - [Lasker Foundation, Receptors that control cholesterol, פרס לסקר 1985](https://laskerfoundation.org/winners/receptors-that-control-cholesterol/) · שורה 9 · confirmed
+- **c-aud-20261129-1** בראון וגולדשטיין בחרו בדרך אחרת: הם חקרו את המחלה בתרביות של תאי עור.
+  - ציטוט: „they decided to investigate the disease in cultures of skin cells“
+  - [Lasker Foundation, Getting to the heart of cardiovascular disease](https://laskerfoundation.org/getting-to-the-heart-of-cardiovascular-disease/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** גולדשטיין תיאר את הבחירה הזאת כ"כפירה במידה מסוימת".
+  - ציטוט: „what Goldstein has described as a “somewhat heretical” choice“
+  - [Lasker Foundation, Getting to the heart of cardiovascular disease](https://laskerfoundation.org/getting-to-the-heart-of-cardiovascular-disease/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** הביוכימאי היפני אקירה אנדו, שעבד במעבדות המחקר של חברת סנקיו בטוקיו, גידל ובדק עם עמיתיו יותר מ-3,800 סוגי פטריות כדי למצוא חומר שמעכב את האנזים HMG-CoA רדוקטאז.
+  - ציטוט: „working at the Sankyo Research Laboratories in Tokyo in 1968“
+  - [Lasker Foundation, Getting to the heart of cardiovascular disease](https://laskerfoundation.org/getting-to-the-heart-of-cardiovascular-disease/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-4** ב-1973 זיהו אנדו ועמיתיו חומר כזה, בשם קומפקטין, ואנדו חבר לגולדשטיין, לבראון ולחוקרים נוספים כדי לאשר שהקומפקטין מעכב את האנזים בתאים אנושיים.
+  - ציטוט: „In 1973 they identified an inhibitor, called compactin“
+  - [Lasker Foundation, Getting to the heart of cardiovascular disease](https://laskerfoundation.org/getting-to-the-heart-of-cardiovascular-disease/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-5** לפי ההודעה, בצורה ההומוזיגוטית הקשה של FH תרופות אינן עוזרות, ולכן ניסו השתלת כבד: ילדה אחרת, בת שש, חולה קשה שכבר עברה כמה התקפי לב, קיבלה כבד ולב חדשים בבת אחת.
+  - ציטוט: „medication is no therapeutic alternative. There liver transplantation has been tried.“
+  - [Nobel Assembly at Karolinska Institutet, Press release: The Nobel Prize in Physiology or Medicine 1985](https://www.nobelprize.org/prizes/medicine/1985/press-release/) · audit 2026-11-29 · confirmed
 
-## מקורות (9)
+## מקורות (10)
 
 - **src1** NobelPrize.org, סיכום פרס נובל ברפואה 1985 · official · https://www.nobelprize.org/prizes/medicine/1985/summary/
 - **src2** JTA, 3 U.S. Jewish scientists awarded Nobel Prizes for 1985, 1985 · press · https://www.jta.org/archive/3-u-s-jewish-scientists-awarded-nobel-prizes-for-1985
@@ -186,6 +201,7 @@
 - **src7** Lasker Foundation, Receptors that control cholesterol, פרס לסקר 1985 · official · https://laskerfoundation.org/winners/receptors-that-control-cholesterol/
 - **src8** Royal Society, פרופיל · organisation · https://royalsociety.org/people/11147/
 - **src9** Encyclopedia.com, Cholesterol and Heart Disease · reference · https://encyclopedia.com/science/medical-magazines/cholesterol-and-heart-disease
+- **src9001** Nobel Assembly at Karolinska Institutet, Press release: The Nobel Prize in Physiology or Medicine 1985 · official · https://www.nobelprize.org/prizes/medicine/1985/press-release/
 
 ## תמונות (12)
 
@@ -234,6 +250,7 @@
 
 ## הערות מהדרך
 
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://cavac.at/cavacopedia/Michael%20Stuart%20Brown
 - המקור לא נפתח בהורדה: https://www.rockefeller.edu/events-and-lectures/convocation/joseph-l-goldstein/
 - המקור לא נפתח בהורדה: https://www.britannica.com/EBchecked/topic/81588/Michael-S-Brown

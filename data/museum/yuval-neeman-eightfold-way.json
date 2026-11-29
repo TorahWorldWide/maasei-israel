@@ -587,9 +587,10 @@
     ],
     [
      {
-      "text": "לפי אתר אוניברסיטת טקסס, ב-1982",
+      "text": "לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.",
       "claims": [
-       "c60"
+       "c60",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1316,6 +1317,15 @@
    "source": "src8",
    "quote": "The remarkable coincidence of him simultaneously suggesting the same SU(3) classification scheme helped Yuval initially.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.",
+   "source": "src3",
+   "quote": "the Wigner Medal (Istanbul-Austin, 1982)",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

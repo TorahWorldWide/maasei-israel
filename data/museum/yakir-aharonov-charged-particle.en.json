@@ -15,9 +15,10 @@
    ]
   },
   {
-   "text": "In 1959, during his PhD studies in Bristol, he and the American theorist David Bohm showed a new phenomenon theoretically.",
+   "text": "In 1959, during his PhD studies in Bristol, he and the American theorist David Bohm showed theoretically a quantum phenomenon now known as the Aharonov-Bohm effect.",
    "claims": [
-    "c18"
+    "c18",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -172,9 +173,10 @@
       ]
      },
      {
-      "text": "The central result: in quantum theory an electron can be influenced by the potentials even when all the field regions are away from it.",
+      "text": "The central result: in quantum theory an electron can be influenced by the potentials even when all the field regions are excluded from it, so that it never enters them.",
       "claims": [
-       "c4"
+       "c4",
+       "c-aud-20261129-3"
       ]
      }
     ],
@@ -332,9 +334,10 @@
       ]
      },
      {
-      "text": "New Scientist magazine chose it as one of the \"seven wonders of the quantum world\".",
+      "text": "New Scientist magazine called the Aharonov-Bohm effect one of the \"seven wonders of the quantum world\".",
       "claims": [
-       "c66"
+       "c66",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1099,6 +1102,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "המגזין New Scientist כינה את אפקט אהרונוב-בוהם אחד מ\"שבעת פלאי העולם הקוונטי\".",
+   "source": "src13",
+   "quote": "seven wonders of the quantum world",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "ב-1959, בזמן לימודי הדוקטורט שלו בבריסטול, הוא והתאורטיקן האמריקאי דיוויד בוהם הראו תאורטית תופעה קוונטית, שנקראת היום אפקט אהרונוב-בוהם.",
+   "source": "src1",
+   "quote": "theoretical discovery of a quantum phenomenon now known as the Aharonov–Bohm effect",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "התוצאה המרכזית: בתורת הקוונטים אלקטרון יכול להיות מושפע מהפוטנציאלים גם כשהוא לא נכנס לאף אחד מאזורי השדה.",
+   "source": "src3",
+   "quote": "can be influenced by the potentials even if all the field regions are excluded from it",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

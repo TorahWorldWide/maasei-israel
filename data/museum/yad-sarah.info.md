@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (66)
+## עובדות (67)
 
 - **c1111** בחורף ירושלמי קשה דפקו בערבים בדלתו של אורי לופוליאנסקי ושאלו אם יש לו מכשיר אינהלציה.
   - ציטוט: „כמעט כל ערב מישהו דפק מהר, אם יש אינלציה, כי הרופא אמר, אם יש אינלציה, אז אפשר להשאיר אותה בבת, אם לא, מיד לקחת אותה לבית חולים.“
@@ -204,6 +204,9 @@
 - **c-aud-20261127-1** לפי JTA בדצמבר 2008, ארגון הידידים האמריקני של יד שרה החזיק ב-2006 השקעה של 1.5 מיליון דולר בקרן Ascot Partners של עזרא מרקין, שאיבדה את כל נכסיה בפרשת ברני מיידוף; יד שרה עדיין בדקה אז את העניין.
   - ציטוט: „had $1.5 million invested with J. Ezra Merkin's Ascot Partners“
   - [JTA, Jacob Berkman, "Yad Sarah lost $1.5 million in Madoff scandal", 16.12.2008](https://www.jta.org/?p=456768) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** בכתבה מ-2013 נכתב שהציוד מושאל בחינם, ולעיתים קרובות נדרש פיקדון קטן.
+  - ציטוט: „free of charge (though a small security deposit is often required)“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · audit 2026-11-29 · confirmed
 
 ## מקורות (24)
 
@@ -318,4 +321,4 @@
 
 ## הערות מהדרך
 
-- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור

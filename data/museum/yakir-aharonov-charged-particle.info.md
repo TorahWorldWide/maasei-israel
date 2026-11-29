@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (62)
+## עובדות (65)
 
 - **c16** יקיר אהרונוב הוא פיזיקאי ישראלי יליד 1932, שקריירה בתורת הקוונטים שלו נמשכת כשמונה עשורים.
   - ציטוט: „Yakir Aharonov is an Israeli physicist born in 1932, with a career in quantum theory now spanning eight decades.“
@@ -192,6 +192,15 @@
 - **c-aud-20261127-2** ב-2009 כללה תומסון רויטרס את אהרונוב, יחד עם מייקל ברי, ברשימת המועמדים הצפויים לנובל לפיזיקה.
   - ציטוט: „Sir Michael appears alongside Yakir Aharonov“
   - [Times Higher Education, Brits tipped for Nobel glory, September 2009](https://www.timeshighereducation.com/cn/news/brits-tipped-for-nobel-glory/408316.article) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** המגזין New Scientist כינה את אפקט אהרונוב-בוהם אחד מ"שבעת פלאי העולם הקוונטי".
+  - ציטוט: „seven wonders of the quantum world“
+  - [The Wire: The Story of the Electron That Was Affected by Fields That Weren't There](https://science.thewire.in/the-sciences/aharonov-bohm-effect-non-abelian-symmetry-electromagnetic-gauge-potential/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** ב-1959, בזמן לימודי הדוקטורט שלו בבריסטול, הוא והתאורטיקן האמריקאי דיוויד בוהם הראו תאורטית תופעה קוונטית, שנקראת היום אפקט אהרונוב-בוהם.
+  - ציטוט: „theoretical discovery of a quantum phenomenon now known as the Aharonov–Bohm effect“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** התוצאה המרכזית: בתורת הקוונטים אלקטרון יכול להיות מושפע מהפוטנציאלים גם כשהוא לא נכנס לאף אחד מאזורי השדה.
+  - ציטוט: „can be influenced by the potentials even if all the field regions are excluded from it“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · audit 2026-11-29 · confirmed
 
 ## מקורות (19)
 
@@ -251,7 +260,7 @@
 
 ## הערות מהדרך
 
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://ui.adsabs.harvard.edu/abs/1959PhRv..115..485A/abstract
 - המקור לא נפתח בהורדה: https://fi.edu/laureates/yakir-aharonov
 - המקור לא נפתח בהורדה: https://history.aip.org/phn/11408012.html

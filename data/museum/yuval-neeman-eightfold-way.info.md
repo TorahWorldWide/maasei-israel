@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (68)
+## עובדות (69)
 
 - **c1** יובל נאמן היה פיזיקאי תאורטי, חייל, פוליטיקאי, נשיא אוניברסיטה ושר המדע של ישראל, ונפטר ב-26 באפריל 2006 בתל אביב.
   - ציטוט: „distinguished theoretical physicist, soldier, politician, university president, and Israeli minister of science, died on 26 April 2006 in Tel Aviv, Israel.“
@@ -210,6 +210,9 @@
 - **c-aud-20261127-2** במקביל לנאמן ובאופן עצמאי, הגיע מארי גל-מן לאותו גילוי.
   - ציטוט: „The remarkable coincidence of him simultaneously suggesting the same SU(3) classification scheme helped Yuval initially.“
   - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.
+  - ציטוט: „the Wigner Medal (Istanbul-Austin, 1982)“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -284,7 +287,7 @@
 - מחלוקת d1 יושבה (settle 24.11): באיזו שנה מונה נאמן לנספח צבאי בלונדון? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
 - מחלוקת d2 יושבה (settle 24.11): מתי עזב נאמן את הצבא? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
 - מחלוקת d6 יושבה (settle 24.11): עד מתי היה נאמן נשיא אוניברסיטת תל אביב? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.science.co.il/people/Yuval-Neeman/Yuval-Neeman.pdf
 - מחלוקת שנרשמה במחקר: מי קדם: נאמן וגל-מאן הציעו את שיטת השמיניות באופן עצמאי ובערך באותו זמן (1961). גל-מאן נתן לה את שמה ובמאמרו הזכיר את נאמן בהערת שוליים.
 - מחלוקת שנרשמה במחקר: נאמן הציע גם ב-1962 את מבנה-המשנה שהפך למודל הקוורקים, אך גל-מאן וצוויג זכו לקרדיט. גל-מאן קיבל פרס נובל ב-1969 ונאמן לא קיבל.

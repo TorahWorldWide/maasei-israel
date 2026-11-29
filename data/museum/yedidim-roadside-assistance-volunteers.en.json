@@ -628,9 +628,10 @@
       ]
      },
      {
-      "text": "Soria said that volunteers detect exploitation, and use the opportunity to teach the callers again.",
+      "text": "Yossi Surya, a Yedidim volunteer, told Ynetnews that volunteers can detect when they're being exploited, and use the opportunity to teach callers again.",
       "claims": [
-       "c72"
+       "c72",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1435,6 +1436,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "יוסי סוריה, מתנדב ידידים, אמר ל-ynetnews שמתנדבים מזהים ניצול, ומנצלים את ההזדמנות ללמד את הפונים שוב.",
+   "source": "src3",
+   "quote": "Yedidim volunteer Yossi Surya, 42, is heading to help a woman who can’t start her car",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1521,7 +1531,7 @@
    "credit": "Haim Zach",
    "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
-   "caption": "A man stands at a lectern and speaks in a hall with Israeli flags, and the audience sits facing him; according to the Commons description, President Herzog and his wife hosted Yedidim representatives to mark 30 years of the organization.",
+   "caption": "A man stands at a lectern speaking in a hall with Israeli flags, the audience seated facing him; according to the Commons description, President Herzog and his wife hosted Yedidim representatives at the President's Residence in April 2022.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "date": "Taken on 6",

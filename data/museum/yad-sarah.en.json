@@ -196,9 +196,10 @@
       ]
      },
      {
-      "text": "A 2013 article states that the equipment is lent free of charge, and that a small deposit is usually required.",
+      "text": "A 2013 article states that the equipment is lent free of charge, though a small deposit is often required.",
       "claims": [
-       "c140"
+       "c140",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1196,6 +1197,15 @@
    "source": "src9001",
    "quote": "had $1.5 million invested with J. Ezra Merkin's Ascot Partners",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בכתבה מ-2013 נכתב שהציוד מושאל בחינם, ולעיתים קרובות נדרש פיקדון קטן.",
+   "source": "src7",
+   "quote": "free of charge (though a small security deposit is often required)",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -462,12 +462,13 @@
       ]
      },
      {
-      "text": "According to the Nobel press release, it was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep, but the origin of the disease is still disputed.",
+      "text": "According to the Nobel press release, it was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep.",
       "claims": [
        "c14",
        "c-aud-20261127-1",
        "c-aud-20261127-2",
-       "c-aud-20261127-3"
+       "c-aud-20261127-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1404,6 +1405,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הודעת הנובל, היא עברה לפרות דרך מספוא שהועשר בפסולת מכבשים שנדבקו בסקרפי.",
+   "source": "src1",
+   "quote": "In England BSE was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

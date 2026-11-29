@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (83)
+## עובדות (84)
 
 - **c1** האסיפה הנובליסטית של מכון קרולינסקה הכריזה ב-6 באוקטובר 1997 על הענקת פרס נובל לפיזיולוגיה או לרפואה לשנת 1997 לסטנלי פרוזינר.
   - ציטוט: „The Nobel Assembly at the Karolinska Institute has today decided to award the Nobel Prize in Physiology or Medicine for 1997 to“
@@ -255,6 +255,9 @@
 - **c-aud-20261127-5** עיתון J. כתב שפרס וולף היה בסך 100,000 דולר.
   - ציטוט: „has been awarded the $100,000 Wolf Prize.“
   - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי הודעת הנובל, היא עברה לפרות דרך מספוא שהועשר בפסולת מכבשים שנדבקו בסקרפי.
+  - ציטוט: „In England BSE was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · audit 2026-11-29 · confirmed
 
 ## מקורות (14)
 
@@ -333,7 +336,7 @@
 ## הערות מהדרך
 
 - מחלוקת d2 יושבה (settle 24.11): איזה שיעור ממקרי קרויצפלד-יעקב מופיע באופן ספונטני? · https://www.cdc.gov/creutzfeldt-jakob/about/index.html
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/medicine/1997/7834-the-nobel-prize-in-physiology-or-medi
 - המקור לא נפתח בהורדה: https://www.britannica.com/print/article/480887
 - בחילוץ: 1 מתוך 80 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (65)
+## עובדות (68)
 
 - **c1** לפי האנציקלופדיה היהודית, רס"ג נולד בדילאץ' שבמצרים העליונה בשנת 892 ומת בסורא בשנת 942.
   - ציטוט: „born in Dilaẓ, Upper Egypt, 892; died at Sura 942.“
@@ -201,6 +201,15 @@
 - **c-aud-20261128-6** פולנדט: בשליש הראשון של המאה העשירית
   - ציטוט: „which was produced in the first third of the tenth century initially as part of a commentary“
   - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי האנציקלופדיה היהודית, סעדיה עצמו אמר שבתוך מאה וחמישים שנה הכתה הקראות שורשים עמוקים, ושהיהדות הרבנית, שישיבות בבל שעמדו בראשה החלו לאבד ממעמדן, הייתה בסכנה להיות מוכרעת בידי תעמולת הקראים.
+  - ציטוט: „Karaism had within a century and a half become deeply rooted“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי האנציקלופדיה היהודית הוא נולד במצרים, ובשנתו העשרים ושלוש עזב אותה כדי להשתקע בארץ ישראל; לימים הגיע לבבל, מרכז היצירה היהודית באותם ימים, כדברי אליעזר שלוסברג.
+  - ציטוט: „In the same year he left Egypt and went to settle permanently in Palestine“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי אליעזר שלוסברג, הוא עזב את מצרים מסיבות לא ידועות ופנה לבבל; לפי האנציקלופדיה היהודית, הוא עבר תחילה להשתקע בארץ ישראל.
+  - ציטוט: „In the same year he left Egypt and went to settle permanently in Palestine“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -218,7 +227,7 @@
 
 ## תמונות (2)
 
-- **m1** כתב יד ערבי פתוח, עם כותרות מזמורים בכתב ערבי בולט; לפי תיאור Commons הוא שייך לאוספי הלובר אבו דאבי, והקטגוריות שלו קושרות אותו לרס"ג ולספרי המקרא.
+- **m1** כתב יד ערבי פתוח, עם כותרות מזמורים בכתב ערבי בולט: תנ"ך בערבית מהשנים 1584–1585 מאוספי הספרייה הלאומית של צרפת, שהספרייה מונה את רס"ג בין מתרגמיו.
   - מקור: https://commons.wikimedia.org/wiki/File:Egitto%2C_bibbia%2C_tradotta_in_arabo_da_saadia_ben_joseph_gaon%2C_1584-85_ca._%28bnf%29.jpg · Wikimedia Commons · קרדיט: Francesco Bini · רישיון: CC BY-SA 4.0
 - **m2** עמוד שער של עבודת דוקטורט בגרמנית מ-1934 על התרגום הערבי של סעדיה אל-פיומי לתהילים 90–106 ועל פירושו.
   - מקור: https://commons.wikimedia.org/wiki/File:Ernst_Eisen_Sa%27adja_al-Fajj%C3%BBmi_1934_Titel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
@@ -258,7 +267,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזו שנה נולד רס"ג? · https://plato.stanford.edu/entries/saadya/
-- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 16 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Saadia-ben-Joseph
 - המקור לא נפתח בהורדה: https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc06-1codex-levy-6.pdf
 - מחלוקת שנרשמה במחקר: שנת הלידה: בריטניקה 882, האנציקלופדיה היהודית 892

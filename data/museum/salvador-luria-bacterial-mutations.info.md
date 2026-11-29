@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (71)
+## עובדות (75)
 
 - **c1** סלבדור לוריה היה ביולוג איטלקי-אמריקאי שזכה ב-1969, יחד עם מקס דלבריק ואלפרד הרשי, בפרס נובל לפיזיולוגיה או רפואה על מחקר בבקטריופאגים.
   - ציטוט: „was an Italian-born American biologist who, along with Max Delbrück and Alfred Day Hershey, won the Nobel Prize for Physiology or Medicine in 1969“
@@ -219,6 +219,18 @@
 - **c-aud-20261127-6** ב-1991, לאחר מותו, הוענקה לו מדליית המדע הלאומית.
   - ציטוט: „Posthumous award.“
   - [National Science Foundation, National Medal of Science recipients: Salvador E. Luria](https://www.nsf.gov/honorary-awards/national-medal-science/recipients/salvador-e-luria) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** תלמיד המחקר הראשון של לוריה לתואר מתקדם היה ג'יימס ווטסון.
+  - ציטוט: „his first graduate student was James D. Watson“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985
+  - ציטוט: „he directed from its opening in 1973 until 1985“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי איגוד האימונולוגים האמריקאי, ב-1972, כמנהל המייסד של המרכז
+  - ציטוט: „founding director of the Center for Cancer Research in 1972“
+  - [American Association of Immunologists, Salvador E. Luria](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/SalvadorELuria) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-4** לפי אנציקלופדיה דיסקברי, מ-1974 עד 1985
+  - ציטוט: „Luria was director of the Center for Cancer Research at MIT from 1974 to 1985“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -277,11 +289,15 @@
 - **m15** שיחה עם רנה סליה, מחברת הביוגרפיה של לוריה, על חייו כביולוג מהגר באמריקה של המלחמה הקרה. · https://www.youtube.com/watch?v=fCN0WE8-VPg · Perspectives on Sci Tech Med
 - **m16** הסבר על ניסוי לוריה-דלבריק שהראה שמוטציות חדשות בחיידקים מתרחשות באופן ספונטני. · https://www.youtube.com/watch?v=slfLeKqE3Bg · The Explorer's Guide to Biology
 
-## מחלוקות (1)
+## מחלוקות (2)
 
 - מתי הפך לוריה למנהל מרכז הסרטן ב-MIT?
   - לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985 ‹c53›
   - לפי בריטניקה, ב-1974 ‹c54›
+- מתי הפך לוריה למנהל מרכז הסרטן ב-MIT?
+  - לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985 ‹c-aud-20261129-2›
+  - לפי איגוד האימונולוגים האמריקאי, ב-1972, כמנהל המייסד של המרכז ‹c-aud-20261129-3›
+  - לפי אנציקלופדיה דיסקברי, מ-1974 עד 1985 ‹c-aud-20261129-4›
 
 ## מה לא נמצא
 
@@ -289,7 +305,7 @@
 
 ## הערות מהדרך
 
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - מחלוקת שנרשמה במחקר: השם: Salvatore (ויקיפדיה) לעומת Salvador (אתר נובל, בריטניקה)
 - מחלוקת שנרשמה במחקר: ניסוי לוריה–דלבריק הוטל בספק על ידי קיירנס ואחרים (מוטציות אדפטיביות), אך מתנגדים טוענים שהממצאים עומדים

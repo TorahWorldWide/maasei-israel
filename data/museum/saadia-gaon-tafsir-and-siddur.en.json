@@ -1,16 +1,17 @@
 {
  "schema": "maasei-museum/1",
  "slug": "saadia-gaon-tafsir-and-siddur",
- "deed": "רב סעדיה גאון תרגם את התורה לערבית ועיצב את סידור התפילה",
+ "deed": "Saadia Gaon translated the Torah into Arabic and composed a prayer book",
  "canonical_type": "historical-figure",
  "year": "בקירוב 918",
  "title": "Saadia Gaon translated the Torah into Arabic and composed a prayer book, and his translation spread among the Jewish communities of the East",
  "trailer": [
   {
-   "text": "According to the Jewish Encyclopedia, he was born in Egypt; according to Eliezer Schlossberg, he moved from there to Babylonia, the center of Jewish creativity in those days.",
+   "text": "According to the Jewish Encyclopedia, he was born in Egypt and in his twenty-third year left it to settle in the Land of Israel; he later came to Babylonia, in Eliezer Schlossberg's words the center of Jewish creativity in those days.",
    "claims": [
     "c1",
-    "c10"
+    "c10",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -99,9 +100,10 @@
     ],
     [
      {
-      "text": "According to Eliezer Schlossberg, he left Egypt for unknown reasons and turned to Babylonia.",
+      "text": "According to Eliezer Schlossberg, he left Egypt for unknown reasons and turned to Babylonia; according to the Jewish Encyclopedia, he first went to settle in the Land of Israel.",
       "claims": [
-       "c10"
+       "c10",
+       "c-aud-20261129-3"
       ]
      },
      {
@@ -393,9 +395,10 @@
     ],
     [
      {
-      "text": "According to the Jewish Encyclopedia, Karaism, which had begun to take root about one hundred and fifty years earlier, threatened, according to Saadia, to overcome Rabbinic Judaism, whose Babylonian academies had begun to lose their standing.",
+      "text": "According to the Jewish Encyclopedia, Saadia himself declared that within a century and a half Karaism had become deeply rooted, and that Rabbinic Judaism, whose heads, the academies of Babylonia, had begun to lose their importance, was in danger of being overwhelmed by Karaite propaganda.",
       "claims": [
-       "c52"
+       "c52",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1149,6 +1152,33 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי האנציקלופדיה היהודית, סעדיה עצמו אמר שבתוך מאה וחמישים שנה הכתה הקראות שורשים עמוקים, ושהיהדות הרבנית, שישיבות בבל שעמדו בראשה החלו לאבד ממעמדן, הייתה בסכנה להיות מוכרעת בידי תעמולת הקראים.",
+   "source": "src3",
+   "quote": "Karaism had within a century and a half become deeply rooted",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי האנציקלופדיה היהודית הוא נולד במצרים, ובשנתו העשרים ושלוש עזב אותה כדי להשתקע בארץ ישראל; לימים הגיע לבבל, מרכז היצירה היהודית באותם ימים, כדברי אליעזר שלוסברג.",
+   "source": "src3",
+   "quote": "In the same year he left Egypt and went to settle permanently in Palestine",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי אליעזר שלוסברג, הוא עזב את מצרים מסיבות לא ידועות ופנה לבבל; לפי האנציקלופדיה היהודית, הוא עבר תחילה להשתקע בארץ ישראל.",
+   "source": "src3",
+   "quote": "In the same year he left Egypt and went to settle permanently in Palestine",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1230,7 +1260,7 @@
    "credit": "Francesco Bini",
    "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
-   "caption": "An open Arabic manuscript, with psalm headings in prominent Arabic script; according to the Commons description it belongs to the collections of the Louvre Abu Dhabi, and its categories link it to Saadia Gaon and to the books of the Bible.",
+   "caption": "An open Arabic manuscript, with psalm headings in prominent Arabic script: an Arabic Bible of 1584–1585 from the collections of the Bibliothèque nationale de France, which lists Saadia Gaon among its translators.",
    "illustrates": [
     "c26"
    ],

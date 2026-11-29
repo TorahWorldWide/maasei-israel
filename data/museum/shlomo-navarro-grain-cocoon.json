@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "shlomo-navarro-grain-cocoon",
- "deed": "האנטומולוג שלמה נברו פיתח שק אטום שמציל יבולי דגן",
+ "deed": "המדען שלמה נברו פיתח שק אטום שמציל יבולי דגן",
  "canonical_type": "team-invention",
  "year": "1968",
  "title": "המדען הישראלי שלמה נברו פיתח שק אטום ששומר על תבואה בלי חומרי הדברה",
@@ -32,9 +32,10 @@
    ]
   },
   {
-   "text": "היום החברה האמריקנית GrainPro מוכרת את המוצר בשם GrainPro Cocoon, והוא עוזר לאנשים באפריקה, בדרום אמריקה ובאסיה להציל תבואה.",
+   "text": "לפי כתבה משנת 2011, החברה האמריקנית GrainPro מכרה אז את המוצר בשם GrainPro Cocoon, והוא עזר לאנשים באפריקה, בדרום אמריקה ובאסיה להציל תבואה.",
    "claims": [
-    "c6"
+    "c6",
+    "c-aud-20261129-1"
    ]
   }
  ],
@@ -154,9 +155,10 @@
    "paragraphs": [
     [
      {
-      "text": "שלמה נברו היה מדען ראשי במחלקה למדעי המזון של הארגון הישראלי למחקר חקלאי, מרכז וולקני.",
+      "text": "שלמה נברו היה מדען בכיר (principal scientist) במחלקה למדעי המזון של הארגון הישראלי למחקר חקלאי, מרכז וולקני.",
       "claims": [
-       "c21"
+       "c21",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -850,6 +852,24 @@
    "source": "src2",
    "quote": "Nearly 45 million people live on the brink of famine.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כתבה משנת 2011, החברה האמריקנית GrainPro מכרה אז את המוצר בשם GrainPro Cocoon, והוא עזר לאנשים באפריקה, בדרום אמריקה ובאסיה להציל תבואה.",
+   "source": "src1",
+   "quote": "now owned and sold by the American company GrainPro as GrainPro Cocoon",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "שלמה נברו היה מדען בכיר (principal scientist) במחלקה למדעי המזון של הארגון הישראלי למחקר חקלאי, מרכז וולקני.",
+   "source": "src3",
+   "quote": "Professor Navarro was previously a Principal Scientist in the Department of Food Science",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (44)
+## עובדות (46)
 
 - **c2** פרופ' שלמה נברו מתואר כמומחה ישראלי למזון וסביבה.
   - ציטוט: „Prof. Shlomo Navarro, an Israeli environmental food specialist, is taking the same approach today.“
@@ -138,6 +138,12 @@
 - **c-aud-20261127-5** לפי אתר GrainPro, כמעט 45 מיליון בני אדם חיים על סף רעב.
   - ציטוט: „Nearly 45 million people live on the brink of famine.“
   - [GrainPro, שיחה עם המייסד Laurence Simon](https://www.grainpro.com/a-conversation-with-grainpro-founder-laurence-simon) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי כתבה משנת 2011, החברה האמריקנית GrainPro מכרה אז את המוצר בשם GrainPro Cocoon, והוא עזר לאנשים באפריקה, בדרום אמריקה ובאסיה להציל תבואה.
+  - ציטוט: „now owned and sold by the American company GrainPro as GrainPro Cocoon“
+  - [Israel Trade (אוסטרליה), 27.11.2011, Saving grain in a cocoon](https://israeltrade.org.au/2011/11/27/saving-grain-in-a-cocoon/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** שלמה נברו היה מדען בכיר (principal scientist) במחלקה למדעי המזון של הארגון הישראלי למחקר חקלאי, מרכז וולקני.
+  - ציטוט: „Professor Navarro was previously a Principal Scientist in the Department of Food Science“
+  - [Fable, פרופיל Prof. Shlomo Navarro](https://fable.co/author/prof-shlomo-navarro) · audit 2026-11-29 · confirmed
 
 ## מקורות (8)
 
@@ -203,7 +209,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: only 5 sources used
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://blogs.timesofisrael.com/putting-a-ziploc-on-world-hunger/
 - המקור לא נפתח בהורדה: https://www.thetower.org/?p=124373
 - המקור לא נפתח בהורדה: https://agris.fao.org/search/en/records/685178c4aab9439e79fcc780

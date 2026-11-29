@@ -466,9 +466,10 @@
    "paragraphs": [
     [
      {
-      "text": "הסטודנט הראשון של לוריה היה ג'יימס ווטסון.",
+      "text": "תלמיד המחקר הראשון של לוריה לתואר מתקדם היה ג'יימס ווטסון.",
       "claims": [
-       "c46"
+       "c46",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -520,7 +521,8 @@
     "m13"
    ],
    "disagreements": [
-    "d3"
+    "d3",
+    "d9001"
    ]
   },
   {
@@ -613,6 +615,30 @@
      "says": "לפי בריטניקה, ב-1974",
      "claims": [
       "c54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9001",
+   "question": "מתי הפך לוריה למנהל מרכז הסרטן ב-MIT?",
+   "versions": [
+    {
+     "says": "לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985",
+     "claims": [
+      "c-aud-20261129-2"
+     ]
+    },
+    {
+     "says": "לפי איגוד האימונולוגים האמריקאי, ב-1972, כמנהל המייסד של המרכז",
+     "claims": [
+      "c-aud-20261129-3"
+     ]
+    },
+    {
+     "says": "לפי אנציקלופדיה דיסקברי, מ-1974 עד 1985",
+     "claims": [
+      "c-aud-20261129-4"
      ]
     }
    ]
@@ -1191,6 +1217,42 @@
    "source": "src9003",
    "quote": "Posthumous award.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "תלמיד המחקר הראשון של לוריה לתואר מתקדם היה ג'יימס ווטסון.",
+   "source": "src5",
+   "quote": "his first graduate student was James D. Watson",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985",
+   "source": "src3",
+   "quote": "he directed from its opening in 1973 until 1985",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי איגוד האימונולוגים האמריקאי, ב-1972, כמנהל המייסד של המרכז",
+   "source": "src2",
+   "quote": "founding director of the Center for Cancer Research in 1972",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "לפי אנציקלופדיה דיסקברי, מ-1974 עד 1985",
+   "source": "src5",
+   "quote": "Luria was director of the Center for Cancer Research at MIT from 1974 to 1985",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

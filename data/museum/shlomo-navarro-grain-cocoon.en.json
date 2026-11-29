@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "shlomo-navarro-grain-cocoon",
- "deed": "האנטומולוג שלמה נברו פיתח שק אטום שמציל יבולי דגן",
+ "deed": "Scientist Shlomo Navarro developed an airtight bag that saves grain harvests",
  "canonical_type": "team-invention",
  "year": "1968",
  "title": "Israeli scientist Shlomo Navarro developed an airtight bag that protects grain without pesticides",
@@ -32,9 +32,10 @@
    ]
   },
   {
-   "text": "Today the American company GrainPro sells the product under the name GrainPro Cocoon, and it helps people in Africa, South America and Asia save grain.",
+   "text": "According to a 2011 article, the American company GrainPro was then selling the product under the name GrainPro Cocoon, and it was helping people in Africa, South America and Asia save grain.",
    "claims": [
-    "c6"
+    "c6",
+    "c-aud-20261129-1"
    ]
   }
  ],
@@ -156,7 +157,8 @@
      {
       "text": "Shlomo Navarro was a principal scientist in the Department of Food Science of the Israel Agricultural Research Organization, Volcani Center.",
       "claims": [
-       "c21"
+       "c21",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -850,6 +852,24 @@
    "source": "src2",
    "quote": "Nearly 45 million people live on the brink of famine.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כתבה משנת 2011, החברה האמריקנית GrainPro מכרה אז את המוצר בשם GrainPro Cocoon, והוא עזר לאנשים באפריקה, בדרום אמריקה ובאסיה להציל תבואה.",
+   "source": "src1",
+   "quote": "now owned and sold by the American company GrainPro as GrainPro Cocoon",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "שלמה נברו היה מדען בכיר (principal scientist) במחלקה למדעי המזון של הארגון הישראלי למחקר חקלאי, מרכז וולקני.",
+   "source": "src3",
+   "quote": "Professor Navarro was previously a Principal Scientist in the Department of Food Science",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

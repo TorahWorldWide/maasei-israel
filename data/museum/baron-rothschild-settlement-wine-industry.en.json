@@ -110,10 +110,11 @@
    "paragraphs": [
     [
      {
-      "text": "According to JTA, the riots in Southern Russia, which broke out in 1881, brought many refugees to Constantinople and aroused the Baron's interest in the Land of Israel.",
+      "text": "According to JTA, the pogroms in Southern Russia in 1880, which brought large numbers of refugees to Constantinople, roused the Baron's interest in the Land of Israel.",
       "claims": [
        "c3",
-       "c-aud-20261127-1"
+       "c-aud-20261127-1",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1561,6 +1562,15 @@
    "source": "src15",
    "quote": "Carmel Wine Company was started in 1895",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי JTA, הפרעות בדרום רוסיה ב-1880, שבעקבותיהן הגיעו פליטים רבים לקושטא, עוררו את התעניינותו של הברון בארץ ישראל.",
+   "source": "src7",
+   "quote": "He was roused by the pogroms in Southern Russia in 1880, when large numbers of refugees came to Constantinople",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (84)
+## עובדות (85)
 
 - **c2** לפי הקרן, הברון היה אחד מיהודי צרפת העשירים ביותר באותם ימים.
   - ציטוט: „one of the wealthiest French Jews of those days“
@@ -258,6 +258,9 @@
 - **c-aud-20261127-13** eTurboNews: החברה החלה לפעול ב-1895
   - ציטוט: „Carmel Wine Company was started in 1895“
   - [eTurboNews: Carmel Winery article](https://eturbonews.com/?p=3094607) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי JTA, הפרעות בדרום רוסיה ב-1880, שבעקבותיהן הגיעו פליטים רבים לקושטא, עוררו את התעניינותו של הברון בארץ ישראל.
+  - ציטוט: „He was roused by the pogroms in Southern Russia in 1880, when large numbers of refugees came to Constantinople“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · audit 2026-11-29 · confirmed
 
 ## מקורות (18)
 
@@ -403,7 +406,7 @@
 ## הערות מהדרך
 
 - מחלוקת d10 יושבה (settle 24.11): מתי ביקר הברון בארץ בפעם הראשונה? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de
-- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 14 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: תאריך הקמת יקב כרמל: 1882 (ויקיפדיה), 1889-1890 (ראשון לציון), 1891-1892 (זכרון יעקב), ושם המותג 'כרמל' רק מ-1896
 - מחלוקת שנרשמה במחקר: מועד העברת היקבים לאגודת הכורמים: 1906 לעומת 1957
 - מחלוקת שנרשמה במחקר: תאריך הקמת PICA: 1923 או 1924

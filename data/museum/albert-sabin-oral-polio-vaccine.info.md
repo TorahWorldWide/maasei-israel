@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (86)
+## עובדות (88)
 
 - **c2** סבין נולד להורים יהודים בפולין ב-1906.
   - ציטוט: „Albert Bruce Sabin was born to Jewish parents in Poland in 1906 and came to the United States in 1921“
@@ -264,6 +264,12 @@
 - **c-aud-20261127-11** ב-1971 העניק לו הנשיא ניקסון את מדליית המדע הלאומית לשנת 1970.
   - ציטוט: „culminating in the development of the vaccine which has eliminated poliomyelitis as a major threat to human health“
   - [The American Presidency Project, Remarks Presenting the National Medal of Science Awards for 1970, May 21, 1971](https://www.presidency.ucsb.edu/documents/remarks-presenting-the-national-medal-science-awards-for-1970) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** דרך הפה, בסדרה ראשונית של שלוש מנות
+  - ציטוט: „The primary series consists of three doses of vaccine“
+  - [CDC MMWR (ACIP), Poliomyelitis Prevention in the United States](https://www.cdc.gov/mmwr/preview/mmwrhtml/00046568.htm) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק ב-1940, בנתיחות שערכו סבין ועוזריו בחדרי מתים באוהיו, באינדיאנה ובמערב וירג'יניה, אישרו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף
+  - ציטוט: „personally travelled to morgues in Ohio, Indiana, and West Virginia during an epidemic in 1940“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · audit 2026-11-29 · confirmed
 
 ## מקורות (17)
 
@@ -372,7 +378,7 @@
   - לפי JTA בנובמבר 1972, הוא פרש מהנשיאות ב-1 בינואר 1973, אחרי כשלוש שנים בתפקיד ‹c70, c-aud-20261127-2›
 - מי גילה שנגיף הפוליו אינו נכנס לגוף דרך האף, ומתי?
   - ציר הזמן של אוניברסיטת סינסינטי: סבין ופיטר אוליצקי, במחקרם המשותף בשנים 1934–1937 ‹c-aud-20261127-4›
-  - AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק בנתיחות בסינסינטי ב-1940 אישרו סבין ועוזריו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף ‹c-aud-20261127-5›
+  - AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק ב-1940, בנתיחות שערכו סבין ועוזריו בחדרי מתים באוהיו, באינדיאנה ובמערב וירג'יניה, אישרו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף ‹c-aud-20261127-5, c-aud-20261129-1›
 
 ## מה לא נמצא
 
@@ -380,7 +386,7 @@
 
 ## הערות מהדרך
 
-- 11 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.britannica.com/biography/Albert-Bruce-Sabin
 - מחלוקת שנרשמה במחקר: שנת ההגירה לארה"ב: 1921 לעומת 1922 לפי מקורות שונים
 - מחלוקת שנרשמה במחקר: תחילת נשיאות מכון ויצמן: 1969 לעומת 1970

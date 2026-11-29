@@ -231,9 +231,10 @@
       ]
      },
      {
-      "text": "According to HaMichlol, applying crystallography to ribosomes was considered difficult and even impossible.",
+      "text": "According to i24NEWS, when Yonath began her research, most scientists believed it was impossible to make crystals from a structure as complex and unstable as the ribosome.",
       "claims": [
-       "c85"
+       "c85",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -444,10 +445,11 @@
     ],
     [
      {
-      "text": "According to HaMichlol, in 2012 Yonath expressed concern that pharmaceutical companies would not invest in developing new antibiotics for economic reasons.",
+      "text": "According to Hayadan, in 2012, at a conference in Vilnius, Lithuania, Yonath said that pharmaceutical companies do not like to invest in developing new antibiotics, partly for economic reasons.",
       "claims": [
        "c88",
-       "c89"
+       "c89",
+       "c-aud-20261129-2"
       ]
      }
     ]
@@ -726,9 +728,10 @@
      ]
     },
     {
-     "says": "Venkatraman Ramakrishnan in his Nobel lecture: Hakon Hope developed the method in 1988, and he and Yonath collaborated to apply it to ribosome crystals",
+     "says": "Venkatraman Ramakrishnan in his Nobel lecture: Hakon Hope and Yonath collaborated to show that the method allowed data collection from crystals of ribosomal subunits",
      "claims": [
-      "c-aud-20261127-3"
+      "c-aud-20261127-3",
+      "c-aud-20261129-3"
      ]
     }
    ]
@@ -1344,6 +1347,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי i24NEWS, כשיונת החלה במחקר, מרבית המדענים סברו שאי אפשר ליצור גבישים ממבנה מורכב ולא יציב כמו הריבוזום.",
+   "source": "src13",
+   "quote": "מרבית המדענים סברו כי לא ניתן ליצור גבישים ממבנה כה מורכב ובלתי יציב כמו הריבוזום",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי הידען, ב-2012, בכנס בווילנה שבליטא, אמרה יונת שחברות התרופות לא אוהבות להשקיע בפיתוח אנטיביוטיקה חדשה, בין השאר מסיבות כלכליות.",
+   "source": "src9004",
+   "quote": "חברות התרופות לא אוהבות להשקיע במחקר ופיתוח של אנטיביוטיקת חדשות",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ ויונת שיתפו פעולה והראו שהשיטה מאפשרת לאסוף נתונים מגבישים של תת-יחידות הריבוזום",
+   "source": "src9003",
+   "quote": "he and Yonath collaborated to show that this method allowed data collection from crystals of ribosomal subunits",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1451,6 +1481,13 @@
    "url": "https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf",
    "kind": "official",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9004",
+   "label": "הידען, חוסר הרצון של חברות התרופות לפתח אנטיביוטיות חדשות מסיבות כלכליות..., 13.9.2012",
+   "url": "https://www.hayadan.org.il/ada-yonath-vilnius-130912",
+   "kind": "press",
+   "date": "2026-11-29"
   }
  ],
  "media": [

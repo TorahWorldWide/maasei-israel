@@ -73,9 +73,10 @@
   },
   {
    "label": "The vaccine",
-   "value": "By mouth, no follow-up doses",
+   "value": "By mouth, in a primary series of three doses",
    "claims": [
-    "c44"
+    "c44",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -813,9 +814,10 @@
      ]
     },
     {
-     "says": "AAI: the 1936 experiment with Olitsky seemed to confirm polio was a disease of the nervous system only; only in the 1940 Cincinnati autopsies did Sabin and his assistants confirm entry via the digestive tract rather than the nose",
+     "says": "AAI: the 1936 experiment with Olitsky seemed to confirm polio was a disease of the nervous system only; only in 1940, in autopsies Sabin and his assistants performed in morgues in Ohio, Indiana and West Virginia, did they confirm entry via the digestive tract rather than the nose",
      "claims": [
-      "c-aud-20261127-5"
+      "c-aud-20261127-5",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1519,6 +1521,24 @@
    "source": "src9004",
    "quote": "culminating in the development of the vaccine which has eliminated poliomyelitis as a major threat to human health",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "דרך הפה, בסדרה ראשונית של שלוש מנות",
+   "source": "src9001",
+   "quote": "The primary series consists of three doses of vaccine",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק ב-1940, בנתיחות שערכו סבין ועוזריו בחדרי מתים באוהיו, באינדיאנה ובמערב וירג'יניה, אישרו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף",
+   "source": "src8",
+   "quote": "personally travelled to morgues in Ohio, Indiana, and West Virginia during an epidemic in 1940",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (74)
+## עובדות (77)
 
 - **c53** לפי אתר פרס נובל, יונת זכתה בפרס נובל בכימיה ב-2009 יחד עם ונקטרמן רמאקרישנן ותומס שטייץ.
   - ציטוט: „Yonath was awarded the Nobel Prize in Chemistry in 2009, along with crystallographers Venkatraman Ramakrishnan and Thomas A. Steitz.“
@@ -228,8 +228,17 @@
 - **c-aud-20261127-4** יונת מספרת שבסוף שנות ה-90 שברו את מחסום הרזולוציה היא וגם מי שהשתמשו במערכות הניסוי שלה, בזכות שיפורים בגבישים, במתקנים לגילוי עקיפת קרני רנטגן ובדרכים לקביעת הפאזות.
   - ציטוט: „we as well as those who used our experimental systems succeeded in breaking the resolution barrier“
   - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי i24NEWS, כשיונת החלה במחקר, מרבית המדענים סברו שאי אפשר ליצור גבישים ממבנה מורכב ולא יציב כמו הריבוזום.
+  - ציטוט: „מרבית המדענים סברו כי לא ניתן ליצור גבישים ממבנה כה מורכב ובלתי יציב כמו הריבוזום“
+  - [i24NEWS: כתבה על פטירתה של עדה יונת](https://www.i24news.co.il/news/science-and-technology/artc-a4cd34d0) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי הידען, ב-2012, בכנס בווילנה שבליטא, אמרה יונת שחברות התרופות לא אוהבות להשקיע בפיתוח אנטיביוטיקה חדשה, בין השאר מסיבות כלכליות.
+  - ציטוט: „חברות התרופות לא אוהבות להשקיע במחקר ופיתוח של אנטיביוטיקת חדשות“
+  - [הידען, חוסר הרצון של חברות התרופות לפתח אנטיביוטיות חדשות מסיבות כלכליות..., 13.9.2012](https://www.hayadan.org.il/ada-yonath-vilnius-130912) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ ויונת שיתפו פעולה והראו שהשיטה מאפשרת לאסוף נתונים מגבישים של תת-יחידות הריבוזום
+  - ציטוט: „he and Yonath collaborated to show that this method allowed data collection from crystals of ribosomal subunits“
+  - [NobelPrize.org, V. Ramakrishnan, Nobel Lecture, 2009](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf) · audit 2026-11-29 · confirmed
 
-## מקורות (17)
+## מקורות (18)
 
 - **src2** NobelPrize.org, Women Who Changed Science: Ada Yonath · official · https://nobelprize.org/womenwhochangedscience/stories/ada-yonath
 - **src3** NobelPrize.org, אוטוביוגרפיה של עדה יונת · official · https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/
@@ -248,6 +257,7 @@
 - **src9001** Max Planck Institute for Molecular Genetics, History · organisation · https://www.molgen.mpg.de/history
 - **src9002** NobelPrize.org, Women who changed science: Ada Yonath · official · https://www.nobelprize.org/womenwhochangedscience/stories/ada-yonath
 - **src9003** NobelPrize.org, V. Ramakrishnan, Nobel Lecture, 2009 · official · https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf
+- **src9004** הידען, חוסר הרצון של חברות התרופות לפתח אנטיביוטיות חדשות מסיבות כלכליות..., 13.9.2012 · press · https://www.hayadan.org.il/ada-yonath-vilnius-130912
 
 ## תמונות (21)
 
@@ -324,7 +334,7 @@
   - אנציקלופדיה יודאיקה: יותר מתריסר משפחות של אנטיביוטיקה ‹c47›
 - מי פיתח את שיטת הקריו-קריסטלוגרפיה ששימשה לגבישי הריבוזום?
   - אתר פרס נובל: יונת פיתחה את שיטת הקריו-ביו-קריסטלוגרפיה ‹c-aud-20261127-2›
-  - ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ פיתח את השיטה ב-1988, והוא ויונת שיתפו פעולה כדי ליישם אותה על גבישי ריבוזום ‹c-aud-20261127-3›
+  - ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ ויונת שיתפו פעולה והראו שהשיטה מאפשרת לאסוף נתונים מגבישים של תת-יחידות הריבוזום ‹c-aud-20261127-3, c-aud-20261129-3›
 
 ## מה לא נמצא
 
@@ -334,7 +344,7 @@
 ## הערות מהדרך
 
 - מחלוקת d7 יושבה (settle 24.11): באיזו שנה זכתה בפרס דרמשטטר? · https://www.uni-frankfurt.de/96892529/Preistr%C3%A4ger_2007?locale=en
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - מחלוקת שנרשמה במחקר: הביטוי 'שוטת הכפר' לא נמצא באף מקור שנבדק; יש לאתר מקור לספקנות כלפיה או להסיר את הניסוח מהכותרת.
 - מחלוקת שנרשמה במחקר: דף Jewish Virtual Library מציין שנות חיים 1932–2026 ופטירה ב-31.8.2026, בעוד נובל, Britannica וויקיפדיה מציינים לידה ב-22.6.1939; ידיעת הפטירה (i24 ו-Jewish Virtual Library) לא אומתה במקור נוסף.

@@ -458,12 +458,7 @@
     "m4"
    ],
    "disagreements": [
-    "d9001",
-    "d9002",
-    "d9003",
-    "d9004",
-    "d9005",
-    "d9006"
+    "d9001"
    ]
   },
   {
@@ -699,99 +694,10 @@
      ]
     },
     {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
+     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא; לדבריו, יש מעט מאוד ראיות לחלקים הטובים ביותר בסיפור",
      "claims": [
-      "c-aud-20261128-2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9002",
-   "question": "האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?",
-   "versions": [
-    {
-     "says": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-     "claims": [
-      "c-aud-20261128-3"
-     ]
-    },
-    {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
-     "claims": [
-      "c-aud-20261128-4"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9003",
-   "question": "האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?",
-   "versions": [
-    {
-     "says": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-     "claims": [
-      "c-aud-20261128-7"
-     ]
-    },
-    {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
-     "claims": [
-      "c-aud-20261128-8"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9004",
-   "question": "האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?",
-   "versions": [
-    {
-     "says": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-     "claims": [
-      "c-aud-20261128-1"
-     ]
-    },
-    {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
-     "claims": [
-      "c-aud-20261128-2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9005",
-   "question": "האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?",
-   "versions": [
-    {
-     "says": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-     "claims": [
-      "c-aud-20261128-3"
-     ]
-    },
-    {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
-     "claims": [
-      "c-aud-20261128-4"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9006",
-   "question": "האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?",
-   "versions": [
-    {
-     "says": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-     "claims": [
-      "c-aud-20261128-5"
-     ]
-    },
-    {
-     "says": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
-     "claims": [
-      "c-aud-20261128-6"
+      "c-aud-20261128-2",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1368,46 +1274,10 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
-   "id": "c-aud-20261128-3",
-   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-   "source": "src5",
-   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261128-4",
-   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
-   "source": "src4",
-   "quote": "Military decisions were made by the military.",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
    "id": "c-aud-20261128-5",
    "text": "לפי קסלמן, וולד, כיהודי, היה בר מזל שהצליח לעבור לארצות הברית, כמו אחרים במצבו.",
    "source": "src4",
    "quote": "like others in his situation was lucky to be able to move to the United States",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261128-7",
-   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-   "source": "src5",
-   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261128-8",
-   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
-   "source": "src4",
-   "quote": "Wald says nothing about what the military should do to improve things",
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
@@ -1440,24 +1310,6 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
-   "id": "c-aud-20261128-3",
-   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
-   "source": "src5",
-   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261128-4",
-   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
-   "source": "src4",
-   "quote": "Military decisions were made by the military.",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
    "id": "c-aud-20261128-5",
    "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
    "source": "src5",
@@ -1467,11 +1319,11 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
-   "id": "c-aud-20261128-6",
-   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
-   "source": "src4",
-   "quote": "Wald says nothing about what the military should do to improve things",
-   "locator": "audit 2026-11-28",
+   "id": "c-aud-20261129-1",
+   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא; לדבריו, יש מעט מאוד ראיות לחלקים הטובים ביותר בסיפור",
+   "source": "src9001",
+   "quote": "Military decisions were made by the military.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }
@@ -1524,6 +1376,13 @@
    "label": "War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'",
    "url": "https://www.warhistoryonline.com/war-articles/abraham-wald.html",
    "kind": "press"
+  },
+  {
+   "id": "src9001",
+   "label": "American Mathematical Society, Bill Casselman, Feature Column: The Legend of Abraham Wald, June 2016",
+   "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-06",
+   "kind": "organisation",
+   "date": "2026-11-29"
   }
  ],
  "media": [

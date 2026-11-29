@@ -1,10 +1,10 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-jacobi-pediatrics-founder",
- "deed": "Abraham Jacobi opens the first children's clinic in the US and founds the field of pediatrics",
+ "deed": "Abraham Jacobi opens the first free children's clinic in the US and founds the field of pediatrics",
  "canonical_type": "historical-figure",
  "year": "1860",
- "title": "Abraham Jacobi opened the first children's clinic in the US and became known as the Father of American Pediatrics",
+ "title": "Abraham Jacobi opened the first free children's clinic in the US and became known as the Father of American Pediatrics",
  "trailer": [
   {
    "text": "Abraham Jacobi, a German-born physician, is regarded as the Father of American Pediatrics.",
@@ -495,9 +495,10 @@
     ],
     [
      {
-      "text": "According to the biographical encyclopedia, the fire consumed the records of his life, including diaries, notes and letters.",
+      "text": "According to the biographical encyclopedia, when he was in his 80s a fire at his home consumed the records of his life, including diaries, notes and letters.",
       "claims": [
-       "c17"
+       "c17",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1227,6 +1228,15 @@
    "source": "src9002",
    "quote": "Though we began with just 12 beds and a dispensary",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי אנציקלופדיה ביוגרפית, כשהיה בשנות השמונים לחייו פרצה שרפה בביתו וכילתה את רשומות חייו, כולל יומנים, הערות ומכתבים.",
+   "source": "src5",
+   "quote": "the fire at his home that burned his life's records, including diaries, notes, and letters, when he was in his 80s",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

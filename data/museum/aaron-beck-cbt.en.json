@@ -7,11 +7,12 @@
  "title": "Aaron Beck, the son of Jewish immigrants, developed cognitive behavioral therapy for depression and anxiety",
  "trailer": [
   {
-   "text": "Dr. Aaron Beck, the son of Jewish immigrants from Providence, revolutionized psychiatry when he developed cognitive behavioral therapy.",
+   "text": "Dr. Aaron Beck, a native of Providence and the son of Jewish immigrants, revolutionized psychiatry when he developed cognitive behavioral therapy.",
    "claims": [
     "c1",
     "c4",
-    "c5"
+    "c5",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -1394,6 +1395,15 @@
    "quote": "Aaron T. Beck was born in Providence, Rhode Island, on July 18, 1921",
    "status": "confirmed",
    "locator": "שורה 19"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ד״ר אהרן בק, יליד פרובידנס ובן למהגרים יהודים, חולל מהפכה בפסיכיאטריה כשפיתח את הטיפול הקוגניטיבי-התנהגותי.",
+   "source": "src1",
+   "quote": "A native of Providence, Rhode Island, Beck was the child of Russian Jewish immigrants.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (58)
+## עובדות (60)
 
 - **c7** לפי האנציקלופדיה היהודית, זקות היה אסטרונום, מתמטיקאי והיסטוריון ספרדי, נולד בסלמנקה בסביבות 1450 ונפטר בטורקיה אחרי 1510.
   - ציטוט: „Spanish astronomer mathematician, and historian; born at Salamanca about 1450; died in Turkey after 1510.“
@@ -180,6 +180,12 @@
 - **c-aud-20261128-3** לפי מילון הביוגרפיה המדעית, המלך ז'ואאו השני התעניין בפיתוח אמנות הניווט, והפיק במהירות תועלת מנוכחותו של זקות.
   - ציטוט: „Zacuto went ot Portugal whree he wsa welcomed by John II (1492).“
   - [Complete Dictionary of Scientific Biography via Encyclopedia.com: Zacuto (or Zacut), Abaham Bar Samuel Bar Abraham (L. de Albuquerque)](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/zacuto-or-zacut-abaham-bar-samuel-bar-abraham) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס
+  - ציטוט: „Ortas, Abraham ben Samuel d', activo 1492-1496 (impresor)“
+  - [Biblioteca Virtual Miguel de Cervantes: Almanach perpetuum](https://cervantesvirtual.com/obra/almanach-perpetuum--2/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** המילון הביוגרפי הספרדי: S. d'Ortas
+  - ציטוט: „una en castellano en Leiría por S. d’Ortas“
+  - [Real Academia de la Historia, Diccionario Biográfico Español: Abraham Zacuto](https://dbe.rah.es/biografias/8666/abraham-zacuto) · audit 2026-11-29 · confirmed
 
 ## מקורות (7)
 
@@ -204,7 +210,7 @@
 - **m5** סרטון על חייו ועל תרומתו של זקות לאסטרונומיה בסוף המאה ה-15. · https://www.youtube.com/watch?v=EjHkqEaQXjk · Essai
 - **m6** סרטון על חייו ומורשתו של זקות, האסטרונום היהודי שהדריך את קולומבוס. · https://www.youtube.com/watch?v=xUCqcDhbAZc · MATEMÁTICO 1O
 
-## מחלוקות (5)
+## מחלוקות (6)
 
 - באיזו שנה נולד זקות?
   - האנציקלופדיה היהודית: בסביבות 1450 ‹c7›
@@ -225,6 +231,9 @@
 - כמה גרסאות של הספר הודפסו בליריה ב-1496?
   - מילון הביוגרפיה המדעית: שתי מהדורות ‹c24›
   - המילון הביוגרפי הספרדי: שלוש גרסאות, שתיים עם הכללים בלטינית ואחת בקסטיליאנית ‹c56›
+- מי הדפיס את הספר בליריה?
+  - קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס ‹c-aud-20261129-1›
+  - המילון הביוגרפי הספרדי: S. d'Ortas ‹c-aud-20261129-2›
 
 ## מה לא נמצא
 
@@ -233,7 +242,7 @@
 
 ## הערות מהדרך
 
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://data.cerl.org/istc/iz00014000
 - המקור לא נפתח בהורדה: https://gredos.usal.es/xmlui/handle/10366/115746
 - המקור לא נפתח בהורדה: https://islamsci.mcgill.ca/RASI/BEA/Zacut_BEA.pdf

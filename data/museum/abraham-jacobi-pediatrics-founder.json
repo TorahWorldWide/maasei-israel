@@ -1,10 +1,10 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-jacobi-pediatrics-founder",
- "deed": "אברהם יעקבי פותח את מרפאת הילדים הראשונה בארה״ב ומייסד את רפואת הילדים האמריקנית",
+ "deed": "אברהם יעקבי פותח את מרפאת הילדים החינמית הראשונה בארה״ב ומייסד את רפואת הילדים האמריקנית",
  "canonical_type": "historical-figure",
  "year": "1860",
- "title": "אברהם יעקבי פתח את מרפאת הילדים הראשונה בארה״ב ונודע כאבי רפואת הילדים האמריקנית",
+ "title": "אברהם יעקבי פתח את מרפאת הילדים החינמית הראשונה בארה״ב ונודע כאבי רפואת הילדים האמריקנית",
  "trailer": [
   {
    "text": "אברהם יעקבי, רופא יליד גרמניה, נחשב לאבי רפואת הילדים האמריקנית.",
@@ -495,9 +495,10 @@
     ],
     [
      {
-      "text": "לפי אנציקלופדיה ביוגרפית, השרפה כילתה את רשומות חייו, כולל יומנים, הערות ומכתבים.",
+      "text": "לפי אנציקלופדיה ביוגרפית, כשהיה בשנות השמונים לחייו פרצה שרפה בביתו וכילתה את רשומות חייו, כולל יומנים, הערות ומכתבים.",
       "claims": [
-       "c17"
+       "c17",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1227,6 +1228,15 @@
    "source": "src9002",
    "quote": "Though we began with just 12 beds and a dispensary",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי אנציקלופדיה ביוגרפית, כשהיה בשנות השמונים לחייו פרצה שרפה בביתו וכילתה את רשומות חייו, כולל יומנים, הערות ומכתבים.",
+   "source": "src5",
+   "quote": "the fire at his home that burned his life's records, including diaries, notes, and letters, when he was in his 80s",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

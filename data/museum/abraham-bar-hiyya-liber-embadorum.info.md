@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (72)
+## עובדות (73)
 
 - **c56** לפי המאמר מחיפה, בר חייא היה מתמטיקאי, אסטרונום ופילוסוף יהודי שחי ופעל בספרד.
   - ציטוט: „אברהם בר חייא הנשיא היה מתמטיקאי , אסטרונום ופילוסוף יהודי שחי ופעל בספרד .“
@@ -222,6 +222,9 @@
 - **c-aud-20261128-2** DSB: החיבור הגיאומטרי העברי המוקדם ביותר שידוע הוא משנת המידות (בערך 150 לספירה)
   - ציטוט: „the earliest known Hebrew geometry, the Mishnat ha-Middot“
   - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** הוא כתב בעברית את "חיבור המשיחה והתשבורת"; לפי קורצה, בהקדמה המקורית, שהמתרגם ללטינית השמיט, נאמר שהיא פנתה ליהודי צרפת ושבר חייא כתב את החיבור לשימושם.
+  - ציטוט: „Deshalb habe er das Werk zu ihrem Gebrauche geschrieben.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · audit 2026-11-29 · confirmed
 
 ## מקורות (8)
 
@@ -299,7 +302,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: only 2 official/court/press/book sources
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/EBchecked/topic/1572/Abraham-bar-Hiyya
 - המקור לא נפתח בהורדה: https://islamsci.mcgill.ca/RASI/BEA/Bar_Hiyya_BEA.pdf
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%91%D7%A8_%D7%97%D7%99%D7%99%D7%90

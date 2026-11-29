@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (74)
+## עובדות (75)
 
 - **c1** ד״ר אהרן בק, שחולל מהפכה בפסיכיאטריה בפיתוח הטיפול הקוגניטיבי-התנהגותי, מת ב-1 בנובמבר בביתו בפילדלפיה.
   - ציטוט: „Dr. Aaron T. Beck, who revolutionized psychiatry by developing the field of cognitive behavioral therapy, died on Nov. 1 at his home in Philadelphia.“
@@ -228,6 +228,9 @@
 - **c77** לפי Encyclopedia.com, אהרן בק נולד בפרובידנס שברוד איילנד ב-18 ביולי 1921.
   - ציטוט: „Aaron T. Beck was born in Providence, Rhode Island, on July 18, 1921“
   - [Encyclopedia.com, Beck, Aaron Temkin](https://www.encyclopedia.com/psychology/arts-construction-medicine-science-and-technology-magazines/beck-aaron-temkin) · שורה 19 · confirmed
+- **c-aud-20261129-1** ד״ר אהרן בק, יליד פרובידנס ובן למהגרים יהודים, חולל מהפכה בפסיכיאטריה כשפיתח את הטיפול הקוגניטיבי-התנהגותי.
+  - ציטוט: „A native of Providence, Rhode Island, Beck was the child of Russian Jewish immigrants.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -305,6 +308,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזה יום נולד בק? · https://www.encyclopedia.com/psychology/arts-construction-medicine-science-and-technology-magazines/beck-aaron-temkin
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.timesofisrael.com/aaron-beck-father-of-cognitive-therapy-dies-at-100/
 - המקור לא נפתח בהורדה: https://laskerfoundation.org/in-memoriam-aaron-beck/
 - מחלוקת שנרשמה במחקר: Times of Israel מתאר את הוריו כיהודים מהגרים מרוסיה, ואילו ההספד ב-Cambridge מתאר אותם כמהגרים מאוקראינה; ייתכן ששניהם נכונים, כי אוקראינה הייתה חלק מהאימפריה הרוסית.

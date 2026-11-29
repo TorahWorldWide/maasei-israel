@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (81)
+## עובדות (75)
 
 - **c40** לפי ה-Deutsche Biographie, וולד היה מתמטיקאי וסטטיסטיקאי יהודי שנולד ב-31.10.1902 בקלוז' ומת בהתרסקות מטוס ב-13.12.1950 בטראוונקור שבהודו.
   - ציטוט: „Mathematiker, Statistiker, * 31.10.1902 Klausenburg (Kolozsvár, Cluj-Napoca, Siebenbürgen), † (Flugzeugabsturz) 13. 12. 1950 Travancore (Kerala, Indien). (jüdisch)“
@@ -213,20 +213,8 @@
 - **c-aud-20261128-2** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
   - ציטוט: „Wald says nothing about what the military should do to improve things“
   - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-3** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
-  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
-  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-4** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא
-  - ציטוט: „Military decisions were made by the military.“
-  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
 - **c-aud-20261128-5** לפי קסלמן, וולד, כיהודי, היה בר מזל שהצליח לעבור לארצות הברית, כמו אחרים במצבו.
   - ציטוט: „like others in his situation was lucky to be able to move to the United States“
-  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-7** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
-  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
-  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-8** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
-  - ציטוט: „Wald says nothing about what the military should do to improve things“
   - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
 - **c-aud-20261128-9** לפי We Are The Mighty, בהסתמך על ג'ורדן אלנברג, בקבוצה רווחה בדיחה שלפיה מזכירותיו נאלצו לתלוש מידיו דפים שכתב, כי לא היה לו אישור לקרוא את עבודתו שלו.
   - ציטוט: „there was a running joke in the Statistical Research Group involving Wald“
@@ -237,20 +225,14 @@
 - **c-aud-20261128-2** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
   - ציטוט: „Wald says nothing about what the military should do to improve things“
   - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-3** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
-  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
-  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-4** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא
-  - ציטוט: „Military decisions were made by the military.“
-  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
 - **c-aud-20261128-5** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
   - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
   - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-6** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
-  - ציטוט: „Wald says nothing about what the military should do to improve things“
-  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא; לדבריו, יש מעט מאוד ראיות לחלקים הטובים ביותר בסיפור
+  - ציטוט: „Military decisions were made by the military.“
+  - [American Mathematical Society, Bill Casselman, Feature Column: The Legend of Abraham Wald, June 2016](https://www.ams.org/publicoutreach/feature-column/fc-2016-06) · audit 2026-11-29 · confirmed
 
-## מקורות (8)
+## מקורות (9)
 
 - **src1** Deutsche Biographie, 'Wald, Abraham' · reference · https://www.deutsche-biographie.de/101966598.html
 - **src2** Encyclopedia.com, Complete Dictionary of Scientific Biography, 'Wald, Abraham' · reference · https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wald-abraham
@@ -260,6 +242,7 @@
 - **src6** We Are The Mighty, 'Abraham Wald survivor bias WWII' · press · https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2
 - **src7** Outlook India, 'A World War II Puzzle' · press · https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404
 - **src8** War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives' · press · https://www.warhistoryonline.com/war-articles/abraham-wald.html
+- **src9001** American Mathematical Society, Bill Casselman, Feature Column: The Legend of Abraham Wald, June 2016 · organisation · https://www.ams.org/publicoutreach/feature-column/fc-2016-06
 
 ## תמונות (2)
 
@@ -276,7 +259,7 @@
 - **m6** סרט של Footnote Documentary על קבוצת מתמטיקאים בניו יורק ב-1943 ועל השאלה היכן להוסיף שריון. · https://www.youtube.com/watch?v=AkqtMgPGIj4 · Footnote Documentary
 - **m7** סרטון של Curious Atlas על מיפוי הפגיעות במפציצי B-17 חוזרים ב-1943 ועל התובנה של ולד. · https://www.youtube.com/watch?v=Rzoa5FkPC1M · CURIOUS ATLAS
 
-## מחלוקות (10)
+## מחלוקות (5)
 
 - של מי היו המפציצים שנפגעו?
   - Outlook India מספר על הפצצות של חיל האוויר המלכותי הבריטי (RAF) בגרמניה ב-1943 ‹c72›
@@ -294,22 +277,7 @@
   - לפי War History Online, ב-1928 ‹c45›
 - האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
   - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-1›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-2›
-- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
-  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-3›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא ‹c-aud-20261128-4›
-- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
-  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-7›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-8›
-- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
-  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-1›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-2›
-- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
-  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-3›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא ‹c-aud-20261128-4›
-- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
-  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-5›
-  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-6›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא; לדבריו, יש מעט מאוד ראיות לחלקים הטובים ביותר בסיפור ‹c-aud-20261128-2, c-aud-20261129-1›
 
 ## מה לא נמצא
 
@@ -318,7 +286,7 @@
 
 ## הערות מהדרך
 
-- 14 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://apps.dtic.mil/sti/pdfs/ADA091073.pdf
 - המקור לא נפתח בהורדה: https://cna.org/reports/1980/a-method-of-estimating-plane-vulnerability
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%95%D7%9C%D7%93

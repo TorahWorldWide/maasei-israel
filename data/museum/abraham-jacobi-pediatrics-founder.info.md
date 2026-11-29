@@ -1,10 +1,10 @@
-# דף מידע: אברהם יעקבי פתח את מרפאת הילדים הראשונה בארה״ב ונודע כאבי רפואת הילדים האמריקנית
+# דף מידע: אברהם יעקבי פתח את מרפאת הילדים החינמית הראשונה בארה״ב ונודע כאבי רפואת הילדים האמריקנית
 
 `abraham-jacobi-pediatrics-founder` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (64)
+## עובדות (65)
 
 - **c1** לפי אנציקלופדיה בריטניקה, יעקבי היה רופא יליד גרמניה שייסד את המרפאה הראשונה למחלות ילדים בארצות הברית (1860).
   - ציטוט: „was a German-born physician who established the first clinic for diseases of children in the“
@@ -198,6 +198,9 @@
 - **c-aud-20261127-6** בית החולים לילדים של פילדלפיה: בית החולים, הראשון לילדים בארצות הברית, נפתח ב-1855 עם 12 מיטות ומרפאה (dispensary)
   - ציטוט: „Though we began with just 12 beds and a dispensary“
   - [Children's Hospital of Philadelphia, Our history](https://www.chop.edu/about-us/our-history) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי אנציקלופדיה ביוגרפית, כשהיה בשנות השמונים לחייו פרצה שרפה בביתו וכילתה את רשומות חייו, כולל יומנים, הערות ומכתבים.
+  - ציטוט: „the fire at his home that burned his life's records, including diaries, notes, and letters, when he was in his 80s“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · audit 2026-11-29 · confirmed
 
 ## מקורות (16)
 
@@ -302,7 +305,7 @@
 
 - מחלוקת d3 יושבה (settle 24.11): באיזו שנה נולד יעקבי? · https://www.jewishencyclopedia.com/articles/8468-jacobi-abraham
 - אזהרת מקורות: only 2 official/court/press/book sources
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi
 - המקור לא נפתח בהורדה: https://sites.americanjewisharchives.org/media/docs/posters/abrahamJacobi.pdf

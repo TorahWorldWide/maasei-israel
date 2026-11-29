@@ -14,9 +14,10 @@
    ]
   },
   {
-   "text": "He wrote Hibbur ha-Meshihah ve-ha-Tishboret in Hebrew; according to Curtze, the original introduction, which the Latin translator omitted, is reported to have addressed the Jews of France, and in it he said that he had written the work for their use ‹c50›.",
+   "text": "He wrote Hibbur ha-Meshihah ve-ha-Tishboret in Hebrew; according to Curtze, the original introduction, which the Latin translator omitted, is reported to have addressed the Jews of France, and in it he said that he had written the work for their use.",
    "claims": [
-    "c25"
+    "c25",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -1253,6 +1254,15 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "הוא כתב בעברית את \"חיבור המשיחה והתשבורת\"; לפי קורצה, בהקדמה המקורית, שהמתרגם ללטינית השמיט, נאמר שהיא פנתה ליהודי צרפת ושבר חייא כתב את החיבור לשימושם.",
+   "source": "src3",
+   "quote": "Deshalb habe er das Werk zu ihrem Gebrauche geschrieben.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

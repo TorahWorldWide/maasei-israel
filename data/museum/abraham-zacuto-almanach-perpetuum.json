@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-zacuto-almanach-perpetuum",
- "deed": "אברהם זכות פרסם בליריה את לוחות הכוכבים שהדריכו את מגלי הארצות הפורטוגזים",
+ "deed": "לוחות הכוכבים של אברהם זקות, שהדריכו את מגלי הארצות הפורטוגזים, יצאו לאור בליריה בתרגום ללטינית",
  "canonical_type": "scientific-discovery",
  "year": "1473",
  "title": "אברהם זקות כתב לוחות כוכבים בעברית, ובעזרתם חושבו לוחות הניווט למסע ואסקו דה גמה",
@@ -368,9 +368,11 @@
    "paragraphs": [
     [
      {
-      "text": "את הספר הדפיס אברהם בן שמואל ד'אורטאס.",
+      "text": "לפי קטלוג סרוונטס, את הספר הדפיס אברהם בן שמואל ד'אורטאס.",
       "claims": [
-       "c2"
+       "c2",
+       "c-aud-20261129-1",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -413,7 +415,8 @@
     "m1"
    ],
    "disagreements": [
-    "d5"
+    "d5",
+    "d9001"
    ]
   },
   {
@@ -702,6 +705,24 @@
      "says": "המילון הביוגרפי הספרדי: שלוש גרסאות, שתיים עם הכללים בלטינית ואחת בקסטיליאנית",
      "claims": [
       "c56"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9001",
+   "question": "מי הדפיס את הספר בליריה?",
+   "versions": [
+    {
+     "says": "קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "המילון הביוגרפי הספרדי: S. d'Ortas",
+     "claims": [
+      "c-aud-20261129-2"
      ]
     }
    ]
@@ -1189,6 +1210,24 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס",
+   "source": "src5",
+   "quote": "Ortas, Abraham ben Samuel d', activo 1492-1496 (impresor)",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "המילון הביוגרפי הספרדי: S. d'Ortas",
+   "source": "src4",
+   "quote": "una en castellano en Leiría por S. d’Ortas",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

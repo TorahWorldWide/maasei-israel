@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "israel-wounded-syrians-hospitals",
- "deed": "ישראל פותחת שעריה לסורים פצועים — ארבעת אלפים אזרחים מחלימים בבתי החולים הישראליים",
+ "deed": "Israel opens its gates to wounded Syrians — according to the IDF, more than four thousand Syrians were brought to Israel for medical treatment",
  "canonical_type": "ongoing-charity",
  "year": "2013",
  "title": "Operation “Good Neighbor”: the IDF brought thousands of wounded and sick Syrians to Israel for treatment",
@@ -448,10 +448,11 @@
       ]
      },
      {
-      "text": "The announcement was made on September 13, 2018.",
+      "text": "According to the Jerusalem Post, the announcement was made on Thursday evening, September 13, 2018.",
       "claims": [
        "c92",
-       "c93"
+       "c93",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1583,6 +1584,15 @@
    "quote": "Mazor Ladach treated some 6,800 Syrians.",
    "status": "confirmed",
    "locator": "שורה 2"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ה-Jerusalem Post, ההודעה ניתנה ביום חמישי בערב, 13 בספטמבר 2018.",
+   "source": "src12",
+   "quote": "SEPTEMBER 13, 2018",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

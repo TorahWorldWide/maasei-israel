@@ -311,9 +311,10 @@
     ],
     [
      {
-      "text": "Ashkenazi told ynet that he pointed a flashlight at a pair of red eyes in the dark, and Shiran recoiled and crawled backward in fear.",
+      "text": "Ashkenazi told ynet that he pointed the flashlight on his helmet and saw a pair of red eyes glowing in the dark, and he recoiled. When he reached his hand toward Shiran, she took fright and crawled backward.",
       "claims": [
-       "c42"
+       "c42",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1233,6 +1234,15 @@
    "quote": "Shiran Franco, who miraculously survived of the 1999 Turkey earthquake which claimed over 18,000 lives",
    "status": "confirmed",
    "locator": "שורה 41"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "אשכנזי סיפר ל-ynet שכיוון את הפנס שבקסדתו וראה זוג עיניים אדומות בוהקות בחושך, ונרתע. כשהושיט את ידו אל שירן, היא נבהלה וזחלה לאחור.",
+   "source": "src7",
+   "quote": "ראיתי זוג עיניים אדומות, בוהקות בחושך. נרתעתי. גם את פחדת ממני. הושטתי את היד שלי לעברך וזחלת לאחור",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

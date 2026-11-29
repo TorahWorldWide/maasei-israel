@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (55)
+## עובדות (58)
 
 - **c47** לפי Borgen Project, IsraAID שלחה את משלחתה הראשונה לפיליפינים אחרי הטייפון קטסנה ב-2009.
   - ציטוט: „IsraAID sent its first mission to the Philippines after Typhoon Ketsana in 2009.“
@@ -171,8 +171,17 @@
 - **c-aud-20261127-4** לפי ISRAEL21c, זהבי הסתמך אז על תרומות מחוץ לישראל כדי לממן ציוד וכרטיסי טיסה.
   - ציטוט: „relies on donations from outside Israel to help buy supplies and plane tickets“
   - [ISRAEL21c, 2009](https://archive.israel21c.org/israel-provides-medical-aid-after-typhoon-parma/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** שחר זהבי, מולי דור ומאירה אבולעפיה
+  - ציטוט: „IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia“
+  - [ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel](https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** ורדית אלוני, חברה במשלחת הישראלית השנייה, כבר השתתפה בעבר במשימות הצלה בחו"ל: בטורקיה ב-1999, ובפרו אחרי רעידת אדמה.
+  - ציטוט: „Vardit Aloni, a member of the second party, told Ynet“
+  - [Ynetnews](https://www.ynetnews.com/article/3787287) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** לפי ISRAEL21c, בשבת פגע בצפון המדינה ובמרכזה טייפון פפנג; לפי ה-Philippine Star, זהו השם הפיליפיני של טייפון פרמה.
+  - ציטוט: „(international name: Parma)“
+  - [Philippine Star, Typhoon Pepeng hits Philippine coast, 3 Oct 2009](https://www.philstar.com/headlines/2009/10/03/510504/typhoon-pepeng-hits-philippine-coast) · audit 2026-11-29 · confirmed
 
-## מקורות (9)
+## מקורות (10)
 
 - **src2** Borgen Project · press · https://borgenproject.org/the-good-news-israaid-responds-to-global-crises
 - **src3** ISRAEL21c, 2009 · press · https://archive.israel21c.org/israel-provides-medical-aid-after-typhoon-parma/
@@ -183,6 +192,7 @@
 - **src8** ISRAEL21c: Explore the progress of 6 Humanitarian Aid Organizations in Israel · press · https://archive.israel21c.org/?p=112674
 - **src9** CBN News: Israeli Doctors Aid Philippines · press · https://cbn.com/article/not-selected/israeli-doctors-aid-philippines
 - **src9001** Philippine Star, Typhoon Pepeng hits Philippine coast, 3 Oct 2009 · press · https://www.philstar.com/headlines/2009/10/03/510504/typhoon-pepeng-hits-philippine-coast
+- **src9002** ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel · press · https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/
 
 ## תמונות (14)
 
@@ -241,7 +251,7 @@
 
 ## הערות מהדרך
 
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.gmanetwork.com/news/topstories/content/176954/rp-fetes-israeli-team-for-ondoy-
 - מחלוקת שנרשמה במחקר: מספר חברי הצוות: ששה לפי ג'רוזלם פוסט, שבעה לפי ISRAEL21c ו-Jewish Virtual Library
 - מחלוקת שנרשמה במחקר: מספר המתים בשני הטייפונים: יותר מ-650 לפי מקור אחד, לפחות 930 לפי אחר

@@ -43,9 +43,10 @@
  "glance": [
   {
    "label": "מייסדים",
-   "value": "שחר זהבי ומולי דור",
+   "value": "שחר זהבי, מולי דור ומאירה אבולעפיה",
    "claims": [
-    "c57"
+    "c57",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -193,9 +194,10 @@
     ],
     [
      {
-      "text": "ורדית אלוני כבר השתתפה בעבר במשימות הצלה בחו\"ל: בטורקיה ב-1999, ובפרו אחרי רעידת אדמה.",
+      "text": "ורדית אלוני, חברה במשלחת הישראלית השנייה, כבר השתתפה בעבר במשימות הצלה בחו\"ל: בטורקיה ב-1999, ובפרו אחרי רעידת אדמה.",
       "claims": [
-       "c45"
+       "c45",
+       "c-aud-20261129-2"
       ]
      }
     ]
@@ -282,10 +284,11 @@
    "paragraphs": [
     [
      {
-      "text": "לפי ISRAEL21c, בשבת פגע בצפון המדינה ובמרכזה טייפון פפנג, השם הפיליפיני של טייפון פרמה.",
+      "text": "לפי ISRAEL21c, בשבת פגע בצפון המדינה ובמרכזה טייפון פפנג; לפי ה-Philippine Star, זהו השם הפיליפיני של טייפון פרמה.",
       "claims": [
        "c12",
-       "c-aud-20261127-1"
+       "c-aud-20261127-1",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1024,6 +1027,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "שחר זהבי, מולי דור ומאירה אבולעפיה",
+   "source": "src9002",
+   "quote": "IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "ורדית אלוני, חברה במשלחת הישראלית השנייה, כבר השתתפה בעבר במשימות הצלה בחו\"ל: בטורקיה ב-1999, ובפרו אחרי רעידת אדמה.",
+   "source": "src6",
+   "quote": "Vardit Aloni, a member of the second party, told Ynet",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ISRAEL21c, בשבת פגע בצפון המדינה ובמרכזה טייפון פפנג; לפי ה-Philippine Star, זהו השם הפיליפיני של טייפון פרמה.",
+   "source": "src9001",
+   "quote": "(international name: Parma)",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1081,6 +1111,13 @@
    "url": "https://www.philstar.com/headlines/2009/10/03/510504/typhoon-pepeng-hits-philippine-coast",
    "kind": "press",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9002",
+   "label": "ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel",
+   "url": "https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/",
+   "kind": "press",
+   "date": "2026-11-29"
   }
  ],
  "media": [

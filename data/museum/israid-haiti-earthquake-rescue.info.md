@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (67)
+## עובדות (69)
 
 - **c1** שחר זהבי הוא יושב ראש איסראייד, גוף מתאם של 17 ארגונים הומניטריים ישראליים ויהודיים.
   - ציטוט: „chairman of IsraAid, a coordinating organization for 17 Israeli and Jewish humanitarian groups“
@@ -207,8 +207,14 @@
 - **c76** בפברואר פתחה איסראייד, יחד עם גופים אחרים כמו Operation Blessing, מרכז חינוך לילדים במחנה פטיון-וויל, מחנה הפליטים הגדול באזור פורט-או-פרנס.
   - ציטוט: „the largest refugee camp in Port-au-Prince“
   - [ISRAEL21c: “The resilience of the people is stronger than we expected”](https://archive.israel21c.org/?p=5891) · שורה 23 · confirmed
+- **c-aud-20261129-1** איסראייד היא ארגון לא ממשלתי מבוסס ישראל שמגיב לחירום ברחבי העולם, ומקימיו הם שחר זהבי, מולי דור ומאירה אבולעפיה.
+  - ציטוט: „IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia“
+  - [ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel](https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** שחר זהבי, מולי דור ומאירה אבולעפיה
+  - ציטוט: „IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia“
+  - [ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel](https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/) · audit 2026-11-29 · confirmed
 
-## מקורות (11)
+## מקורות (12)
 
 - **src2** JTA, ינואר 2010 · press · https://www.jta.org/?p=433764
 - **src3** The Media Line · press · https://themedialine.org/headlines/israeli-ngo-sending-response-team-to-haiti-in-wake-of-earthquake/
@@ -221,6 +227,7 @@
 - **src10** Israel21c, The Israeli changing lives in quake-torn Haiti · press · https://archive.israel21c.org/?p=115638
 - **src11** ISRAEL21c: Explore the progress of 6 Humanitarian Aid Organizations in Israel · press · https://archive.israel21c.org/?p=112674
 - **src12** ISRAEL21c: “The resilience of the people is stronger than we expected” · press · https://archive.israel21c.org/?p=5891
+- **src9001** ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel · press · https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/
 
 ## תמונות (51)
 
@@ -356,6 +363,7 @@
 
 ## הערות מהדרך
 
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.jcrcny.org/2010/01/israeli-aid-effort-helps-haitians-and-israels-image-jta/
 - המקור לא נפתח בהורדה: https://www.thetower.org/?p=52568
 - מחלוקת שנרשמה במחקר: גודל צוות איסראייד: ויקיפדיה מציינת צוות חילוץ של 15 איש, ודיווחים מינואר 2010 מציינים 12 איש.

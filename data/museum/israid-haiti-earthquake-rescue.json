@@ -1,15 +1,16 @@
 {
  "schema": "maasei-museum/1",
  "slug": "israid-haiti-earthquake-rescue",
- "deed": "ארגון איסראייד שולח צוות חילוץ ורפואה לחלץ ולטפל בפצועי רעידת האדמה בהאיטי",
+ "deed": "ארגון איסראייד שולח צוות רפואה ולוגיסטיקה לטפל בפצועי רעידת האדמה בהאיטי",
  "canonical_type": "rescue-operation",
  "year": "2010",
  "title": "איסראייד שלחה 15 מתנדבים לטפל בפצועי רעידת האדמה בהאיטי, ונשארה לעבוד שם עד 2018",
  "trailer": [
   {
-   "text": "איסראייד היא ארגון לא ממשלתי מבוסס ישראל שמגיב לחירום ברחבי העולם, ומקימיו הם שחר זהבי ומולי דור.",
+   "text": "איסראייד היא ארגון לא ממשלתי מבוסס ישראל שמגיב לחירום ברחבי העולם, ומקימיו הם שחר זהבי, מולי דור ומאירה אבולעפיה.",
    "claims": [
-    "c67"
+    "c67",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -55,9 +56,10 @@
  "glance": [
   {
    "label": "מייסדים",
-   "value": "שחר זהבי ומולי דור",
+   "value": "שחר זהבי, מולי דור ומאירה אבולעפיה",
    "claims": [
-    "c70"
+    "c70",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -1263,6 +1265,24 @@
    "quote": "the largest refugee camp in Port-au-Prince",
    "status": "confirmed",
    "locator": "שורה 23"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "איסראייד היא ארגון לא ממשלתי מבוסס ישראל שמגיב לחירום ברחבי העולם, ומקימיו הם שחר זהבי, מולי דור ומאירה אבולעפיה.",
+   "source": "src9001",
+   "quote": "IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "שחר זהבי, מולי דור ומאירה אבולעפיה",
+   "source": "src9001",
+   "quote": "IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1331,6 +1351,13 @@
    "label": "ISRAEL21c: “The resilience of the people is stronger than we expected”",
    "url": "https://archive.israel21c.org/?p=5891",
    "kind": "press"
+  },
+  {
+   "id": "src9001",
+   "label": "ISRAEL21c, Explore the progress of 6 Humanitarian Aid Organizations in Israel",
+   "url": "https://archive.israel21c.org/explore-the-progress-of-6-humanitarian-aid-organizations-in-israel/",
+   "kind": "press",
+   "date": "2026-11-29"
   }
  ],
  "media": [

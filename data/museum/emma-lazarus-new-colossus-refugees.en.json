@@ -423,9 +423,10 @@
       ]
      },
      {
-      "text": "According to the University of Houston, the placement took two years of red tape and was completed thanks to the persistence of Schuyler and Gilder.",
+      "text": "According to the University of Houston, Schuyler asked Richard Watson Gilder, Lazarus's editor and friend, for help. The placement took two years of red tape and was completed thanks to the persistence of Schuyler and Gilder.",
       "claims": [
-       "c58"
+       "c58",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1238,6 +1239,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי אוניברסיטת יוסטון, סקיילר פנתה לעזרה לריצ'רד ווטסון גילדר, העורך והחבר של לזרוס. ההצבה נמשכה שנתיים של ביורוקרטיה, והושלמה בזכות ההתמדה של סקיילר וגילדר.",
+   "source": "src8",
+   "quote": "Emma's editor and friend",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

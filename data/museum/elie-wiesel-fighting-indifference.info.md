@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (81)
+## עובדות (82)
 
 - **c1** אלי ויזל היה סופר יהודי יליד רומניה, שיצירותיו הן עדות מפוכחת ונלהבת להשמדת יהדות אירופה במלחמת העולם השנייה.
   - ציטוט: „Romanian-born Jewish writer, whose works provide a sober yet passionate testament of the destruction of European Jewry during World War II“
@@ -249,6 +249,9 @@
 - **c-aud-20261127-3** הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, ורבים מהם נרצחו בקמניץ-פודולסק, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.
   - ציטוט: „In July–August 1941, hundreds of Jews from Sighet were deported from Hungary.“
   - [USHMM Holocaust Encyclopedia, Sighet](https://encyclopedia.ushmm.org/content/en/article/sighet) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.
+  - ציטוט: „In July–August 1941, hundreds of Jews from Sighet were deported from Hungary.“
+  - [USHMM Holocaust Encyclopedia, Sighet](https://encyclopedia.ushmm.org/content/en/article/sighet) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -350,7 +353,7 @@
 - מחלוקת d2 יושבה (settle 24.11): איפה ובאילו נסיבות מת אביו של ויזל? · https://encyclopedia.ushmm.org/index.php/content/en/article/elie-wiesel
 - מחלוקת d7 יושבה (settle 24.11): באיזו שנה הוקמה קרן אלי ויזל לאנושות? · https://eliewieselfoundation.org/about-the-foundation/
 - מחלוקת d9 יושבה (settle 24.11): מתי קיבל ויזל את מדליית הקונגרס מרייגן? · https://www.reaganlibrary.gov/research/speeches/41985a
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://www.nobelprize.org/nobel_prizes/peace/laureates/1986/press.html
 - המקור לא נפתח בהורדה: https://www.pbs.org/eliewiesel/nobel/presentation.html

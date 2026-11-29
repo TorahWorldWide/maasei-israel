@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (60)
+## עובדות (62)
 
 - **c1** לפי האנציקלופדיה היהודית, אליעזר בן יצחק (אשכנזי) היה מדפיס עברי צ'כי מהמאה ה-16 שנולד בפראג.
   - ציטוט: „ELIEZER BEN ISAAC (Ashkenazi ; 16th century), Czech Hebrew printer. Eliezer was born in Prague.“
@@ -186,6 +186,12 @@
 - **c-aud-20261128-4** הבלוג בטיימס אוף ישראל: אחרי 1638
   - ציטוט: „c. 1558–after 1638“
   - [Times of Israel blogs, Shlomo Pereira, R. Yom Tov Tzahalon and the first book printed in the Land of Israel](https://blogs.timesofisrael.com/1577-r-yom-tov-tzahalon-and-the-first-book-ever-printed-in-the-land-of-israel/) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי הלר, בקושטא נכנס אליעזר לשותפות עם דוד בן אליהו קשטי, כי לא היה לו כסף לקנות נייר.
+  - ציטוט: „both alone and with David ben Elijah Kashti“
+  - [Academia.edu, Marvin J. Heller, Early Hebrew Printing from Lublin to Safed (Jewish Culture and History, 2001)](https://www.academia.edu/4619862) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי הלר, קשטי מימן סידור תפילה בנוסח רומניא בשני כרכים, שהדפסתו התחילה בבית הדפוס של האחים שלמה ויוסף יבץ, המדפיסים הוותיקים בקושטא; קשטי לא היה מרוצה מהם, ולכן מסר לאליעזר להדפיס את הכרך השני.
+  - ציטוט: „of the Jabez brothers, Solomon and Joseph, active from 1559 to 1593.“
+  - [Academia.edu, Marvin J. Heller, Early Hebrew Printing from Lublin to Safed (Jewish Culture and History, 2001)](https://www.academia.edu/4619862) · audit 2026-11-29 · confirmed
 
 ## מקורות (7)
 
@@ -234,7 +240,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: only 5 sources used
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://historyofinformation.com/detail.php?id=357
 - המקור לא נפתח בהורדה: https://blogs.timesofisrael.com/1577-an-itinerant-rabbi-brings-the-hebrew-printing-press-t
 - המקור לא נפתח בהורדה: https://cojs.org/?p=36593

@@ -145,9 +145,10 @@
    "paragraphs": [
     [
      {
-      "text": "According to Heller, Eliezer entered into partnership with Kashti because he did not have the money to buy paper.",
+      "text": "According to Heller, in Constantinople Eliezer entered into partnership with David ben Elijah Kashti, because he did not have the money to buy paper.",
       "claims": [
-       "c38"
+       "c38",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -174,9 +175,10 @@
     ],
     [
      {
-      "text": "According to Heller, Kashti, dissatisfied with the Jabez brothers, gave Eliezer the second volume of the mahzor to print.",
+      "text": "According to Heller, Kashti sponsored a two-volume Romaniot-rite prayer book whose printing began at the press of the brothers Solomon and Joseph Jabez, the established printers in Constantinople; dissatisfied with them, Kashti gave Eliezer the second volume to print.",
       "claims": [
-       "c41"
+       "c41",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1057,6 +1059,24 @@
    "source": "src3",
    "quote": "c. 1558–after 1638",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הלר, בקושטא נכנס אליעזר לשותפות עם דוד בן אליהו קשטי, כי לא היה לו כסף לקנות נייר.",
+   "source": "src2",
+   "quote": "both alone and with David ben Elijah Kashti",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי הלר, קשטי מימן סידור תפילה בנוסח רומניא בשני כרכים, שהדפסתו התחילה בבית הדפוס של האחים שלמה ויוסף יבץ, המדפיסים הוותיקים בקושטא; קשטי לא היה מרוצה מהם, ולכן מסר לאליעזר להדפיס את הכרך השני.",
+   "source": "src2",
+   "quote": "of the Jabez brothers, Solomon and Joseph, active from 1559 to 1593.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }

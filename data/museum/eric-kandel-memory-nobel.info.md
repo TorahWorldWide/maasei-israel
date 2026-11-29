@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (62)
+## עובדות (64)
 
 - **c2** לפי אנציקלופדיה בריטניקה, קנדל הוא נוירוביולוג אמריקאי יליד אוסטריה, שזכה בפרס נובל לרפואה בשנת 2000 יחד עם קרלסון וגרינגארד.
   - ציטוט: „is an Austrian-born American neurobiologist who, with Arvid Carlsson and Paul Greengard, was awarded the Nobel Prize for Physiology or Medicine in 2000“
@@ -192,6 +192,12 @@
 - **c77** אחיו נקרא לודוויג, והיה בן 14 כשהפליגו לארצות הברית
   - ציטוט: „Eric and his brother Ludwig, who was 14 years old at the time,“
   - [Leo Baeck Institute: Eric Kandel, biographical record](https://www.lbi.org/griffinger/record/5573649) · שורה 32 · confirmed
+- **c-aud-20261129-1** קנדל סיפר שהיהודים פונו אז זמנית מבתיהם כדי ששכניהם יבזזו אותם, וכשהמשפחה חזרה לדירה כעבור כשבוע, כל מה שהיה שווה ערך נעלם, כולל הצעצועים שלו.
+  - ציטוט: „temporarily evicted from their homes so that both could be looted by their neighbors“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** קנדל סיפר שבליל הבדולח, שהיה אכזרי במיוחד בווינה, נעצר אביו בידי המשטרה יחד עם מאות גברים יהודים אחרים.
+  - ציטוט: „the destructiveness in Vienna on Kristallnacht was particularly wanton“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · audit 2026-11-29 · confirmed
 
 ## מקורות (18)
 
@@ -295,6 +301,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזה תאריך התרחש ליל הבדולח? · https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - מחלוקת שנרשמה במחקר: תאריך ליל הבדולח: Columbia Magazine מציב אותו יומיים אחרי יום הולדתו התשיעי (7.11.1938), ו-Scientific American מציין 9.11.1938, והסיכום שנמצא בחיפוש נתן 7.11.
 - מחלוקת שנרשמה במחקר: קנדל עצמו דחה את ההגדרה "זוכה נובל אוסטרי" וטען שמדובר בפרס "אמריקאי-יהודי", בעוד התקשורת והפוליטיקאים בווינה ביקשו לתאר אותו כאוסטרי.

@@ -116,10 +116,11 @@
     ],
     [
      {
-      "text": "הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, ורבים מהם נרצחו בקמניץ-פודולסק, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.",
+      "text": "הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.",
       "claims": [
        "c5",
-       "c-aud-20261127-3"
+       "c-aud-20261127-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1417,6 +1418,15 @@
    "source": "src9002",
    "quote": "In July–August 1941, hundreds of Jews from Sighet were deported from Hungary.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.",
+   "source": "src9002",
+   "quote": "In July–August 1941, hundreds of Jews from Sighet were deported from Hungary.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

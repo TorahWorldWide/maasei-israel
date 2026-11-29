@@ -130,9 +130,10 @@
     ],
     [
      {
-      "text": "קנדל סיפר שאביו נעצר בידי המשטרה יחד עם מאות גברים יהודים אחרים.",
+      "text": "קנדל סיפר שבליל הבדולח, שהיה אכזרי במיוחד בווינה, נעצר אביו בידי המשטרה יחד עם מאות גברים יהודים אחרים.",
       "claims": [
-       "c12"
+       "c12",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -142,9 +143,10 @@
       ]
      },
      {
-      "text": "קנדל סיפר שכשהמשפחה חזרה לדירה כעבור כשבוע, כל מה שהיה שווה ערך נעלם, כולל הצעצועים שלו.",
+      "text": "קנדל סיפר שהיהודים פונו אז זמנית מבתיהם כדי ששכניהם יבזזו אותם, וכשהמשפחה חזרה לדירה כעבור כשבוע, כל מה שהיה שווה ערך נעלם, כולל הצעצועים שלו.",
       "claims": [
-       "c14"
+       "c14",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1136,6 +1138,24 @@
    "quote": "Eric and his brother Ludwig, who was 14 years old at the time,",
    "status": "confirmed",
    "locator": "שורה 32"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "קנדל סיפר שהיהודים פונו אז זמנית מבתיהם כדי ששכניהם יבזזו אותם, וכשהמשפחה חזרה לדירה כעבור כשבוע, כל מה שהיה שווה ערך נעלם, כולל הצעצועים שלו.",
+   "source": "src5",
+   "quote": "temporarily evicted from their homes so that both could be looted by their neighbors",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "קנדל סיפר שבליל הבדולח, שהיה אכזרי במיוחד בווינה, נעצר אביו בידי המשטרה יחד עם מאות גברים יהודים אחרים.",
+   "source": "src5",
+   "quote": "the destructiveness in Vienna on Kristallnacht was particularly wanton",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

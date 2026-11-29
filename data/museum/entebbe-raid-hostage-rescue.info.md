@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (80)
+## עובדות (81)
 
 - **c36** לפי JNS, יוני נתניהו, בן 30, אחיו הבכור של ראש הממשלה בנימין נתניהו, פיקד על סיירת מטכ"ל והיה החייל הישראלי היחיד שנהרג במבצע.
   - ציטוט: „was the commander of the Israel Defense Forces’ elite Sayeret Matkal (General Staff Reconnaissance) unit and the only Israeli soldier killed in the operation.“
@@ -240,12 +240,15 @@
 - **c-aud-20261128-1** לפי Air & Space Forces Magazine, כוח הפריצה של יוני נתניהו, שפשט על הבניין שבו הוחזקו בני הערובה, מנה 29 לוחמים.
   - ציטוט: „Yoni and his assault force of 29 would be on the first C-130.“
   - [Air & Space Forces Magazine, Entebbe, December 2010](https://www.airandspaceforces.com/article/1210entebbe/) · audit 2026-11-28 · confirmed
-- **c-aud-20261128-2** שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה
-  - ציטוט: „three Zionist Israeli transport planes landed by surprise“
-  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · audit 2026-11-28 · confirmed
 - **c-aud-20261128-3** Ynetnews: ארבעה מטוסי הרקולס
   - ציטוט: „four Hercules planes took off from the Sharm El-Sheikh Airport“
   - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** My Jewish Learning: ארבעה מטוסי תובלה
+  - ציטוט: „In the meantime, the other three transport planes landed“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי Ynetnews, המתחם הצבאי ליד נמל התעופה בן גוריון, שבו חיכו קרובי בני הערובה לנחיתת מטוסי ההרקולס, הפך לרחבת ריקודים ענקית, ומאות אנשים רקדו שם במעגלים ונופפו בדגלי ישראל.
+  - ציטוט: „The military compound near Ben Gurion Airport turned into a giant dance floor“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -313,7 +316,7 @@
   - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XX.jpg · Wikimedia Commons · קרדיט: נועם ערמון - Bamahane photographer · רישיון: CC BY-SA 3.0
 - **m31** בנימין נתניהו רכון אל סורין הרשקו, אחד מפצועי המבצע, בקבלת הפנים בבית הנשיא.
   - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XXI.jpg · Wikimedia Commons · קרדיט: נועם ערמון - Bamahane photographer · רישיון: CC BY-SA 3.0
-- **m32** בני משפחתה של דורה בלוך, שנהרגה באנטבה, בביקור ליד קברה.
+- **m32** בני משפחתה של דורה בלוך, שנרצחה בבית חולים באוגנדה, בביקור ליד קברה.
   - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Dora_Bloch%27s_Family_Pays_Last_Respects.jpg · Wikimedia Commons · קרדיט: Nino Herman · רישיון: CC BY-SA 3.0
 - **m33** אילן הר טוב, בנה של דורה בלוך, אחת מבני הערובה שנרצחו באוגנדה.
   - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Ilan_Har_Tuv.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: CC BY-SA 3.0
@@ -336,7 +339,7 @@
 - **m14** ראיון עם שלמה עובדיה, הנווט המוביל במבצע אנטבה, מטייסות חיל האוויר. · https://www.youtube.com/watch?v=1HFgVqxVe8g · Yakov Horin
 - **m15** כאן חינוכית מספרת על יוני נתניהו, מפקד סיירת מטכ"ל שפיקד על כוח החילוץ באנטבה. · https://www.youtube.com/watch?v=iW0PVTlFjYg · כאן חינוכית
 
-## מחלוקות (10)
+## מחלוקות (9)
 
 - כמה נוסעים היו על המטוס החטוף?
   - JNS: 248 נוסעים ‹c2›
@@ -375,10 +378,7 @@
   - ארה"ב, לפי Daily Monitor: דרישות הזכות להגן על אזרחים התקיימו בבירור באנטבה ‹c68›
 - כמה מטוסי תובלה ישראליים נחתו באנטבה?
   - שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה ‹c-aud-20261128-5›
-  - Ynetnews: ארבעה מטוסי הרקולס ‹c-aud-20261128-6›
-- כמה מטוסי תובלה ישראליים נחתו באנטבה?
-  - שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה ‹c-aud-20261128-2›
-  - Ynetnews: ארבעה מטוסי הרקולס ‹c-aud-20261128-3›
+  - My Jewish Learning: ארבעה מטוסי תובלה ‹c-aud-20261128-6, c-aud-20261129-1›
 
 ## מה לא נמצא
 
@@ -387,7 +387,7 @@
 
 ## הערות מהדרך
 
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.nli.org.il/en/discover/history/events-israeli-history/operation-entebbe
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/event/Entebbe-raid
 - מחלוקת שנרשמה במחקר: Number of hostages: sources give 102 rescued, but the total held varies (103 to 106) depending on who is counted (the crew, and the hostages released before the raid).

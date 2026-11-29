@@ -339,8 +339,7 @@
     "m36"
    ],
    "disagreements": [
-    "d9001",
-    "d9002"
+    "d9001"
    ]
   },
   {
@@ -431,9 +430,10 @@
       ]
      },
      {
-      "text": "לפי Ynetnews, כשבני הערובה הגיעו לישראל, מאות אנשים רקדו במעגלים במרכז הכיכר ונופפו בדגלי ישראל.",
+      "text": "לפי Ynetnews, המתחם הצבאי ליד נמל התעופה בן גוריון, שבו חיכו קרובי בני הערובה לנחיתת מטוסי ההרקולס, הפך לרחבת ריקודים ענקית, ומאות אנשים רקדו שם במעגלים ונופפו בדגלי ישראל.",
       "claims": [
-       "c42"
+       "c42",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -828,27 +828,10 @@
      ]
     },
     {
-     "says": "Ynetnews: ארבעה מטוסי הרקולס",
+     "says": "My Jewish Learning: ארבעה מטוסי תובלה",
      "claims": [
-      "c-aud-20261128-6"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9002",
-   "question": "כמה מטוסי תובלה ישראליים נחתו באנטבה?",
-   "versions": [
-    {
-     "says": "שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה",
-     "claims": [
-      "c-aud-20261128-2"
-     ]
-    },
-    {
-     "says": "Ynetnews: ארבעה מטוסי הרקולס",
-     "claims": [
-      "c-aud-20261128-3"
+      "c-aud-20261128-6",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1498,20 +1481,29 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
-   "id": "c-aud-20261128-2",
-   "text": "שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה",
-   "source": "src7",
-   "quote": "three Zionist Israeli transport planes landed by surprise",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
    "id": "c-aud-20261128-3",
    "text": "Ynetnews: ארבעה מטוסי הרקולס",
    "source": "src5",
    "quote": "four Hercules planes took off from the Sharm El-Sheikh Airport",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "My Jewish Learning: ארבעה מטוסי תובלה",
+   "source": "src4",
+   "quote": "In the meantime, the other three transport planes landed",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי Ynetnews, המתחם הצבאי ליד נמל התעופה בן גוריון, שבו חיכו קרובי בני הערובה לנחיתת מטוסי ההרקולס, הפך לרחבת ריקודים ענקית, ומאות אנשים רקדו שם במעגלים ונופפו בדגלי ישראל.",
+   "source": "src5",
+   "quote": "The military compound near Ben Gurion Airport turned into a giant dance floor",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }
@@ -2112,7 +2104,7 @@
    "credit": "Nino Herman",
    "licence": "CC BY-SA 3.0",
    "hosting": "hotlink",
-   "caption": "בני משפחתה של דורה בלוך, שנהרגה באנטבה, בביקור ליד קברה.",
+   "caption": "בני משפחתה של דורה בלוך, שנרצחה בבית חולים באוגנדה, בביקור ליד קברה.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "date": "1979-05-06",

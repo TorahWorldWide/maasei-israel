@@ -385,9 +385,10 @@
       ]
      },
      {
-      "text": "According to the Jerusalem Post, the El Al flight to London that the association organized for a week-long vacation carried 130 Israeli children fighting cancer and another 110 accompanying volunteers.",
+      "text": "On a separate trip in summer 2019, the association flew children with cancer to London for a week-long vacation. According to the Jerusalem Post, the El Al flight carried 130 Israeli children fighting cancer and another 110 accompanying volunteers.",
       "claims": [
-       "c35"
+       "c35",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1112,6 +1113,15 @@
    "source": "src11",
    "quote": "Four months later, the couple founded the Zichron Menachem charity.",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בנסיעה נפרדת, בקיץ 2019, הטיסה העמותה ללונדון ילדים חולי סרטן לחופשה בת שבוע. לפי ג'רוזלם פוסט, בטיסת אל על היו 130 ילדים ישראלים שנלחמים בסרטן ועוד 110 מתנדבים מלווים.",
+   "source": "src11",
+   "quote": "this summer will bring from Israel 130 children and young people with cancer",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

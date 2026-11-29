@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (74)
+## עובדות (75)
 
 - **c7** לפי TPS, משלחת של 150 אנשי חירום ישראלים נמצאת בטורקיה ומסייעת במאמצי חיפוש והצלה.
   - ציטוט: „A delegation of 150 Israeli emergency workers are in Turkey assisting in search and rescue efforts.“
@@ -228,6 +228,9 @@
 - **c74** לפי המכון הגאולוגי של ארצות הברית (USGS), רצף רעידות האדמה בקהרמנמרש היה בעוצמה של 7.8 וב-7.5, והוא פקד את האזור שליד נורדאגי שבטורקיה ב-6 בפברואר 2023.
   - ציטוט: „The M7.8 and M7.5 Kahramanmaraş Earthquake Sequence struck near Nurdağı, Turkey (Türkiye) on February 6, 2023.“
   - [USGS, Magnitude 7.8 Earthquake near Nurdağı, Turkey](https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-nurdagi-turkey) · שורה 3 · confirmed
+- **c-aud-20261129-1** לפי JDN, יהודי מהקהילה הביא לכוח שתי מגילות אסתר עתיקות מבית הכנסת. מפקד צוות זק"א, חיים אוטמזגין, סיפר שמיד אחרי שחזר לישראל הוא עצמו מסר אותן לנציג הקהילה היהודית באיסטנבול.
+  - ציטוט: „מיד לאחר חזרתנו ארצה פגשתי בנציג הקהילה היהודית באיסטנבול“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -346,6 +349,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): מה הייתה עוצמת הרעידה? · https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-nurdagi-turkey
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://zakaworld.org/turkey-earthquake-2023/
 - המקור לא נפתח בהורדה: https://www.dailyalert.org/rss/Mainissues.php?id=85654
 - מחלוקת שנרשמה במחקר: הדיווחים אינם אחידים לגבי משך הדרך (שלושה ימים) ותאריכי ההגעה המדויקים; המקורות שנמצאו מדברים על יציאה בלילה מנבטים, נחיתה באדנה ביום שלישי ודרכים חסומות ומושלגות. יש לאמת את 'שלושת הימים' מול מקור ראשוני.

@@ -1,0 +1,375 @@
+# דף מידע: מנשה בן ישראל, רב מאמסטרדם, פנה לקרומוול, ויהודים חזרו לחיות בגלוי באנגליה
+
+`menasseh-ben-israel-readmission-england` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (89)
+
+- **c6** מנשה בן ישראל (1604–1657) היה רב יהודי, חוקר, פילוסוף, דיפלומט ומדפיס עברית.
+  - ציטוט: „Menasseh ben Israel, rabbi, scholar, philosopher, diplomat and Hebrew printer, 1604-1657“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 9 · confirmed
+- **c7** לפי לורנס ראבון, מנשה בן ישראל נמלט מהאינקוויזיציה בפורטוגל בנעוריו, התיישב באמסטרדם והקדיש את שארית חייו להוראת היהדות.
+  - ציטוט: „Having escaped the furnace of the Inquisition in Portugal in his youth, he settled in Amsterdam and spent the rest of his life teaching Judaism.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 2 · confirmed
+- **c2** ב-18 ביולי 1290 הוצא צו הגירוש של היהודים מאנגליה.
+  - ציטוט: „On July 18, 1290, the Edict of Expulsion was issued.“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 10 · confirmed
+- **c25** לפי ספריית אוניברסיטת לידס, ב-1651 פתח מנשה בקמפיין להחזרת היהודים לאנגליה במכתב פתוח לאוליבר קרומוול.
+  - ציטוט: „1651: Menasseh initiates his campaign for the re-admission of the Jews to England by writing an open letter to Oliver Cromwell.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 55 · confirmed
+- **c32** ב-1655 יצא מנשה לאנגליה כדי לטעון להכרה רשמית בהתיישבות יהודית שם.
+  - ציטוט: „1655: He departs for England, to argue his case for the formal recognition of Jewish resettlement in England.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 56 · confirmed
+- **c73** לפי אגודת קרומוול, לא התקבלה החלטה רשמית להתיר את החזרה, אך התברר במהרה שנוכחות היהודים תיסבל בגלוי יותר.
+  - ציטוט: „There was no formal decision to allow readmission but it was soon evident that the presence of Jews would be more openly tolerated.“
+  - [Cromwell Association, Cromwell and the Jews](https://www.olivercromwell.org/wordpress/?p=1906) · שורה 8 · confirmed
+- **c62** לפי ראבון, עד דצמבר 1656 הוקם בית כנסת בבית ברחוב קרי-צ'רץ' ובית הקברות הספרדי במייל אנד נפתח ב-1657.
+  - ציטוט: „Nevertheless, by December 1656, a synagogue was established in a house in Cree-Church Lane and the Sephardi Velho cemetery opened on Mile End Road in 1657.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c9** לפי ראבון, מנשה נולד ב-1604 בליסבון ונטבל בשם הנוצרי מנואל דיאס סוארו.
+  - ציטוט: „Menasseh ben Israel was born in 1604 in Lisbon. He was baptised and given the Christian name Manoel“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 2 · confirmed
+- **c37** לפי ראבון, ב-31 באוקטובר 1655 הציג מנשה את חיבורו "Humble Addresses" באופן אישי בפני מועצת המדינה בווייטהול.
+  - ציטוט: „on 31 October 1655, he presented this pamphlet in person to the Council of State at Whitehall.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 12 · confirmed
+- **c1** לפי לוסיאן וולף (1901), במשך שתי מאות שנה אחרי הגירוש הגדול בידי אדוארד הראשון הייתה אנגליה בעיני העם היהודי כמעט רק זיכרון מר.
+  - ציטוט: „for two centuries after the Great Expulsion by Edward I., little more than a bitter memory to the Jewish people“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 51 · confirmed
+- **c3** לפי הרב ג'רמי גורדון, היהודים מעולם לא עזבו לגמרי: בעקבות הגירושים מספרד ופורטוגל הגיעו ללונדון לסחור כמה מאות קונברסוס.
+  - ציטוט: „In truth, however, Jews had never entirely left. In the aftermath of expulsions from Spain and Portugal several hundred conversos (New Christians) came to trade in London.“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 4 · confirmed
+- **c4** לפי אגודת קרומוול, קיימת עדות לקהילה יהודית מבוססת בלונדון עוד לפני 1655, שחיה כסוחרים ספרדים מחשש לרדיפה.
+  - ציטוט: „there is evidence of an established Jewish community in London before 1655. Fearful of persecution they did not declare their identity, living as Spanish merchants.“
+  - [Cromwell Association, Cromwell and the Jews](https://www.olivercromwell.org/wordpress/?p=1906) · שורה 3 · confirmed
+- **c8** לפי וולף, מנשה היה בנו של מראנו מליסבון שסבל מידי האינקוויזיציה ובעקבות זאת השתקע באמסטרדם.
+  - ציטוט: „Menasseh ben Israel was the son of a Marrano of Lisbon, who had suffered at the hands of the Inquisition, and had, as a result, taken up his abode in Amsterdam.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 66 · confirmed
+- **c10** לפי ראבון, מנשה הגיע לאמסטרדם ב-1613 או ב-1614.
+  - ציטוט: „Finally, in 1613 or 1614, Menasseh arrived in Amsterdam“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 2 · confirmed
+- **c11** לפי ראבון, אחרי מות הרב יצחק אוזיאל (1622) מונה מנשה לרב בית הכנסת נווה שלום, אף שהיה כבן שמונה עשרה בלבד.
+  - ציטוט: „Following the death of the Spanish Talmudist Isaac Uziel (d. 1622), Menasseh was appointed rabbi of the Neveh Shalom synagogue, despite being only around eighteen years of age.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 4 · confirmed
+- **c12** לפי ה-Jewish Press, החכם אוזיאל מת ב-1620, ומנשה הוכרז אז כרב הקהילה הספרדית בגיל 18.
+  - ציטוט: „When Chacham Uziel died in 1620, R’ Menashe was proclaimed rabbi of the Sephardic community at the astonishingly young age of 18“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 15 · confirmed
+- **c13** ב-1626/7 הקים מנשה בית דפוס משלו, והיה היהודי הראשון שהדפיס ספרים בעברית באמסטרדם.
+  - ציטוט: „1626/7: He starts his own printing press, and is the first Jewish person to print Hebrew books in Amsterdam.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 45 · confirmed
+- **c14** לפי ה-Jewish Press, ספרו "אל קונסיליאדור" (1632) היה בין הראשונים שנכתבו בידי יהודי בשפה מודרנית ועניין גם קוראים נוצרים.
+  - ציטוט: „The book was among the first written by a Jew in a modern language that also was of interest to Christian readers.“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 18 · confirmed
+- **c15** לפי ה-Jewish Press, בין מכריו ומתכתביו הלא-יהודים של מנשה היו המלכה כריסטינה משבדיה, הצייר רמברנדט והמדינאי הוגו גרוטיוס.
+  - ציטוט: „Queen Christina of Sweden, the painter Rembrandt, and the statesman and philosopher Hugo Grotius were among his non-Jewish correspondents and friends.“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 19 · confirmed
+- **c16** ב-1642 נשא מנשה נאום קבלת פנים בעת ביקורם של נסיך אורנז' והנרייטה מריה, מלכת אנגליה, בבית הכנסת באמסטרדם.
+  - ציטוט: „He delivers a welcome speech during the visit of Frederik Hendrik, the Prince of Orange, and Henrietta Mary, Queen of England, to the synagogue at the Houtgracht.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 53 · confirmed
+- **c17** לפי וולף, ב-1642 שיבח מנשה בנאום את מלכת צ'ארלס הראשון, ובתחילה נטה כנראה לצד המלוכנים.
+  - ציטוט: „for in 1642 we find him extolling the queen of Charles I. in an oration.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 67 · confirmed
+- **c18** ב-1644 העיד אנטוניו דה מונטזינוס, מראנו שחזר מקיטו, בשבועה בפני מנשה שפגש ישראלים משבט ראובן; מנשה השתכנע, והדיון הציבורי שנוצר הכניס אותו לאנגליה.
+  - ציטוט: „Antonio de Montezinos, a marrano who had recently returned from Quito, testified under oath before Menasseh ben Israel that he had met Israelites of the tribe of Reuben“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 18 · confirmed
+- **c20** לפי ראבון, מנשה נדרש לכתוב את "מקוה ישראל" בעקבות שני מכתבים שקיבל בסוף 1648 מהמילנריסט ג'ון דיורי.
+  - ציטוט: „Menasseh was inspired to write The Hope of Israel because of two letters he received late in 1648 from the millenarian John Dury“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 8 · confirmed
+- **c21** לפי וולף, בסתיו 1649 הציע לו מכתב מג'ון דיורי, פוריטן אנגלי מוכר, דרך פעולה.
+  - ציטוט: „In the autumn of 1649 a method of action was suggested to him by a letter he received from the well-known English Puritan, John Dury“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 67 · confirmed
+- **c76** לפי וולף, בינואר 1649 הוגשה ללורד פיירפקס ולמועצת הקצינים עצומה של בפטיסטים מאמסטרדם, יוהנה ואבנזר קרטרייט, לבטל את חוק הגירוש.
+  - ציטוט: „two Baptists of Amsterdam, Johanna Cartwright and her son Ebenezer, were encouraged to present a petition to Lord Fairfax and the General Council of Officers“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 62 · confirmed
+- **c19** ב-1650 פרסם מנשה את "מקוה ישראל" (The Hope of Israel), שיצא בו-זמנית באנגלית ובלטינית, בעיקר לקהל לא-יהודי.
+  - ציטוט: „Later, in 1650, he published another book, primarily for a Gentile audience. The Hope of Israel was published simultaneously in English and Latin, under the title Spes Israelis.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 8 · confirmed
+- **c22** מנשה כתב ב-1656 שהקדיש את ספרו "מקוה ישראל" לפרלמנט הראשון ולמועצת המדינה.
+  - ציטוט: „And I entituled my book named The Hope of Israel, to the first Parliament, and the Council of State.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c23** לפי וולף, החיבור עשה רושם עמוק ברחבי אנגליה, ופוריטנים התלהבו מכך שרב יהודי נכבד מברך את הממשלה הרפובליקנית.
+  - ציטוט: „The tract produced a profound impression throughout England. That an eminent Jewish Rabbi should bless the new Republican Government“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 71 · confirmed
+- **c26** לפי ספריית לידס, עצומתו של מנשה פורסמה לראשונה באמסטרדם ב-1651 והודפסה מחדש בלונדון ב-1655.
+  - ציטוט: „petition was originally published in Amsterdam in 1651. It was then reprinted in London in 1655.“
+  - [Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter](https://library.leeds.ac.uk/special-collections/view/1205) · שורה 118 · confirmed
+- **c27** לפי ספריית לידס, מנשה האמין ששלטון הפוריטנים מאפשר הזדמנות ייחודית לבטל את גירוש היהודים מאנגליה.
+  - ציטוט: „Menasseh believed that the rule of the Puritans gave a unique opportunity to reverse the expulsion of the Jews from England.“
+  - [Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter](https://library.leeds.ac.uk/special-collections/view/1205) · שורה 120 · confirmed
+- **c28** לפי ספריית לידס, מנשה ניסה לשכנע את קרומוול שהתיישבות היהודים תחיש גאולה אוניברסלית.
+  - ציטוט: „Menasseh sought to convince Cromwell that a resettlement of the Jews would hasten universal redemption.“
+  - [Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter](https://library.leeds.ac.uk/special-collections/view/1205) · שורה 122 · confirmed
+- **c30** מנשה כתב שהבין את הכתוב "מקצה הארץ ועד קצה הארץ" כך שקצה הארץ הוא האי הבריטי.
+  - ציטוט: „I conceived that by the end of the earth might be understood this Island.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c29** מנשה כתב ב-10 באפריל 1656 שבמשך שבע שנים פעל ללא הפסקה במכתבים ובאמצעים אחרים למען הכנסת היהודים לאנגליה.
+  - ציטוט: „For, for seven yeares on this behalf, I have endeavoured and sollicited it, by letters and other means, without any intervall.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c33** מנהיגי הקהילה הספרדית באמסטרדם ניסו להניא את מנשה ממסעו, וכשיצא בכל זאת הדיחו אותו מתפקידו.
+  - ציטוט: „The lay leaders of the united Sephardi congregation in Amsterdam try to dissuade him from his mission; when he undertakes it nevertheless, they remove him from office.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 57 · confirmed
+- **c31** מנשה כתב שנפרד מביתו, מידידיו ומקרוביו ויצא בדרכו לאנגליה.
+  - ציטוט: „I parted with them all, and took my voyage for England“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c36** לפי אגודת קרומוול, בספטמבר 1655 הגיע מנשה ללונדון עם משלחת ובני משפחה ופנה בעצמו לקרומוול בבקשה להחזיר את היהודים.
+  - ציטוט: „In September 1655 Menasseh ben Israel arrived in London with a delegation and members of his family and personally petitioned Cromwell for the readmission of the Jews“
+  - [Cromwell Association, Cromwell and the Jews](https://www.olivercromwell.org/wordpress/?p=1906) · שורה 7 · confirmed
+- **c38** לפי אגודת קרומוול, העצומה ביקשה אזרחות, חופש פולחן, בתי קברות, חופש מסחר וביטול כל החוקים נגד היהודים.
+  - ציטוט: „The petition requested citizenship, freedom of worship, burial grounds, freedom to trade and the withdrawal of all laws against Jews.“
+  - [Cromwell Association, Cromwell and the Jews](https://www.olivercromwell.org/wordpress/?p=1906) · שורה 7 · confirmed
+- **c39** לפי הרב גורדון, מנשה העלה גם טיעונים פחות רוחניים, והקדיש עמודים רבים לתועלת הכלכלית שביהודים.
+  - ציטוט: „Menasseh also marshals less spiritual arguments, devoting several pages to a survey of the profitability of“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 8 · confirmed
+- **c40** לפי האנציקלופדיה היהודית, קרומוול שלח להביא את מנשה בן ישראל, ובשנת 1655 הוגשה הצעה במועצה בעניין קבלת היהודים.
+  - ציטוט: „Cromwell then sent for Manasseh ben Israel, and a motion was introduced in the Council in 1655“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 4 · confirmed
+- **c41** לפי האנציקלופדיה היהודית, קרומוול תמך בקבלת היהודים בין היתר בתקווה לקיים נבואה משיחית, ובעיקר משום שסייעו לו.
+  - ציטוט: „Cromwell favored readmission of the Jews into England, partly in the hope of thereby fulfilling the Messianic prophecy, but mainly because they had aided him as“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 4 · confirmed
+- **c42** לפי ה-Jewish Press, קרומוול היה אוהד את העניין היהודי בגלל השקפתו הפוריטנית, נטייתו הסובלנית והבנתו שסוחרים יהודים יועילו למסחר האנגלי.
+  - ציטוט: „Cromwell was especially sympathetic to the Jewish cause due to his Puritan views, more tolerant leanings, and pragmatic view that the Jewish merchant would benefit English commerce.“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 30 · confirmed
+- **c43** ב-4 בדצמבר 1655 פתח קרומוול את ועידת וייטהול.
+  - ציטוט: „On 4 December 1655, Oliver Cromwell opened a conference summoned“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 3 · confirmed
+- **c77** מנשה כתב ב-1656 שקרומוול כינס אסיפה בווייטהול של אנשי דת, משפטנים וסוחרים בעלי דעות שונות.
+  - ציטוט: „Whereupon it pleased His Highnesse to convene an Assembly at Whitehall, of Divines, Lawyers, and Merchants, of different persuasions, and opinions.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c44** לפי האנציקלופדיה היהודית, בוועידה השתתפו נציגי הצבא, המשפט והמסחר ושישה עשר אנשי דת.
+  - ציטוט: „It consisted of representatives of the army, the law, the trading interests, and sixteen divines“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 4 · confirmed
+- **c45** לפי בלייר וורדן, במהלך השבועיים שלאחר מכן התקיימו חמש ישיבות, האחרונה פתוחה לציבור, ואז הוועידה נדחתה.
+  - ציטוט: „During the next fortnight five meetings were held, the last of them open to the public, before the convention was adjourned.“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 3 · confirmed
+- **c47** לפי ראבון, עורכי הדין בוועידה לא ראו כל סיבה משפטית למנוע התיישבות יהודים באנגליה.
+  - ציטוט: „The lawyers saw no legal reason why Jews could not settle in England.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c46** לפי האנציקלופדיה היהודית, הוועידה קבעה שהגירוש של 1290 מעולם לא היה תקף.
+  - ציטוט: „this was settled by the decision that the expulsion of 1290 had never been valid.“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 5 · confirmed
+- **c48** לפי ראבון, הסוחרים התנגדו ברובם לקבלת היהודים, ואנשי הדת היו חלוקים.
+  - ציטוט: „By contrast, the merchants were largely opposed to readmission, whilst the clergy were divided on the merits of readmission.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c52** לפי הרב גורדון, מתנגדים הפיצו שמועות על רצח ילדים, כלומר עלילות הדם החוזרות.
+  - ציטוט: „Others spread rumours of child-murder, the recurring blood libel accusations.“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 9 · confirmed
+- **c49** לפי האנציקלופדיה היהודית, ב-18 בדצמבר פרץ לאולם המועצה המון עוין.
+  - ציטוט: „Finally, on Dec. 18, a hostile crowd thronged into the Council Chamber“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 5 · confirmed
+- **c50** לפי האנציקלופדיה היהודית, קרומוול עזב את הכיסא וסיים את הדיונים, והוועידה התפזרה ללא מחאה.
+  - ציטוט: „he vacated the chair and brought the proceedings to a close. The conference was cowed, and dissolved without a word of protest.“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 6 · confirmed
+- **c51** לפי הרב גורדון, קרומוול פיזר את הוועידה לפני שהספיקה להגיש דוח.
+  - ציטוט: „Cromwell disbanded the conference before it could report.“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 9 · confirmed
+- **c53** לפי ספריית לידס, הוועידה הסיקה שהתיישבות יהודית חוקית, אך לא ניתנה הצהרה רשמית או זכות התיישבות.
+  - ציטוט: „It concludes that Jewish settlement is legally admissible, but no official declaration or settlement privilege is issued.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 56 · confirmed
+- **c54** ג'ון אבלין רשם ביומנו ב-14 בדצמבר 1655 שהיהודים התקבלו.
+  - ציטוט: „John Evelyn even entered in his diary under the date December 14, 1655“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 34 · confirmed
+- **c55** לפי וורדן, ההתנגדות בוועידה לא מנעה מקרוממל להעלים עין מנוכחותם הגלויה של יהודים באנגליה.
+  - ציטוט: „it did not prevent Cromwell from conniving at the open presence of Jews in England“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 4 · confirmed
+- **c57** לפי האנציקלופדיה היהודית, ב-1656, לאחר פרוץ המלחמה עם ספרד, זרקו המראנוס את המסווה והופיעו בגלוי כיהודים.
+  - ציטוט: „in 1656, relying upon the decision that the expulsion of 1290 was no longer valid, they openly threw off their disguise and assumed the position of Jews.“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 7 · confirmed
+- **c58** לפי הרב גורדון, ב-1656 נעצר הסוחר אנטוניו רודריגס רובלס כפאפיסט, ונמלט מעונש כשטען שהוא יהודי; קרומוול התערב.
+  - ציטוט: „Robles was threatened with sequestration of his considerable assets and only escaped punishment when he claimed that, rather than being a papist, he was actually Jewish.“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 10 · confirmed
+- **c59** לפי ה-Jewish Press, רכושו של רובלס הוחרם כרכוש של נתין אויב עם פרוץ המלחמה בספרד ב-1656, והוא זכה בפטור בטענה שהוא פורטוגלי ולא ספרדי.
+  - ציטוט: „When his property was seized as that of an enemy alien after the outbreak of war with Spain in 1656, he successfully obtained an exemption“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 37 · confirmed
+- **c60** לפי ה-Jewish Press, ב-1656 ניתן הבטחה בעל פה מקרומוול, בגיבוי מועצת המדינה במקרה רובלס, לאפשר ליהודים לחזור ולקיים את דתם בחופשיות.
+  - ציטוט: „in 1656 a verbal promise from Cromwell, backed by the Council of State in the Robles case, to allow Jews to return to England and freely practice their faith“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · שורה 40 · confirmed
+- **c61** לפי האנציקלופדיה היהודית, קרומוול העניק למנשה בן ישראל מענק של 100 לירות.
+  - ציטוט: „He had previously made a grant of £100 to Manasseh ben Israel.“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 8 · confirmed
+- **c56** לפי הרב גורדון, לא קיים חוק של הפרלמנט שקיבל רשמית את היהודים בחזרה.
+  - ציטוט: „There is no Act of Parliament officially welcoming them back.“
+  - [Masorti Judaism UK, Menasseh ben Israel](https://masorti.org.uk/articles/menasseh-ben-israel/) · שורה 2 · confirmed
+- **c78** מנשה כתב באפריל 1656 שעדיין לא התקבלה החלטה סופית מהוד רוממותו.
+  - ציטוט: „Insomuch, that as yet, we have had no finall determination from his most Serene Highnesse.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 57 · confirmed
+- **c66** ב-1656 מת באנגליה בנו של מנשה, שמואל, ונקבר במידלבורג.
+  - ציטוט: „His son Samuel dies in England, and is buried in Middelburg.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 58 · confirmed
+- **c74** לפי וורדן, מנשה, שגייס תמיכה מאמסטרדם שמונה שנים, נשבר מכישלונה הנראה של שליחותו.
+  - ציטוט: „Menasseh ben Israel, who from his base in Amsterdam had for eight years been mobilising support for the readmission of the Jews to England, was broken by the apparent failure of his mission.“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 3 · confirmed
+- **c67** לפי ראבון, מנשה מת ב-20 בנובמבר 1657 במידלבורג וגופתו הובאה לאמסטרדם ונקברה בבית הקברות היהודי באודרקרק.
+  - ציטוט: „He died on 20 November 1657 in Middleburg. His body was subsequently brought to Amsterdam and he was buried in the Jewish cemetery at Ouderkerk.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c68** לפי ראבון, מנשה לא זכה לראות הכרזה רשמית על קבלת היהודים.
+  - ציטוט: „Menasseh never lived to see a formal declaration of readmission.“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c69** לפי וולף (1901), שמו של מנשה יישאר תמיד במקום הראשון בדפי ההיסטוריה של הקהילה האנגלו-יהודית.
+  - ציטוט: „whose name must always hold the chief place on the first page of the history of the present Anglo-Jewish community.“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 6 · confirmed
+- **c70** לפי ראבון, השפעתו של מנשה על העולם הנוצרי הייתה גדולה מהשפעתו על העולם היהודי.
+  - ציטוט: „It is noteworthy that he had more of an impact on the Gentile world than the Jewish world“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c63** ויליאם פרין פרסם בתגובה את החיבור העוין "Short Demurrer".
+  - ציטוט: „William Prynne issues his hostile Short Demurrer in response.“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · שורה 55 · confirmed
+- **c64** לפי ספריית לידס, פרין היה עורך דין פוריטני שמרן ויריב של קרומוול, שערבב בחיבורו לימוד עם סטריאוטיפים גסים.
+  - ציטוט: „Prynne, a conservative Puritan lawyer and opponent of Cromwell, mixed his learning with gross stereotypes.“
+  - [Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter](https://library.leeds.ac.uk/special-collections/view/1205) · שורה 123 · confirmed
+- **c65** ב-1656 פרסם מנשה באנגלית את "Vindiciae Judaeorum" והפריך בו שישה מיתוסים אנטי-יהודיים, ובהם עלילת הדם והטענה שהיהודים עובדי אלילים.
+  - ציטוט: „Written in English, Menasseh confuted six anti-Jewish myths: the blood libel; the charge that Jews are idolaters“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 16 · confirmed
+- **c24** לפי וולף, חבר הפרלמנט סר אדוארד ספנסר הסכים לקבלת היהודים בתנאי שנועדו לחזק את אלה שדרשו גם המרתם לנצרות.
+  - ציטוט: „he expressed his readiness to agree to the admission of the Jews on twelve conditions artfully designed to strengthen the hands of the sectaries“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 71 · confirmed
+- **c71** לפי וולף, קרומוול היה הכוח המניע של כל המהלך ומנשה היה בובה בידיו.
+  - ציטוט: „there is ample evidence that he was the mainspring of the whole movement, and that Menasseh was but a puppet in his hands“
+  - [Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg)](https://gutenberg.org/files/62562/62562-h/62562-h.htm) · שורה 76 · confirmed
+- **c72** לפי אגודת קרומוול, חשיבות שליחותו של מנשה להשגת רמת הסובלנות ב-1656 היא עדיין נושא לדיון.
+  - ציטוט: „The significance of the mission by Menasseh ben Israel in achieving the level of toleration reached in 1656 is a continuing discussion.“
+  - [Cromwell Association, Cromwell and the Jews](https://www.olivercromwell.org/wordpress/?p=1906) · שורה 9 · confirmed
+- **c34** לפי ראבון, מנשה הגיע ללונדון בספטמבר 1655, סמוך לראש השנה.
+  - ציטוט: „Menasseh arrived in London just before Rosh Hashanah in September 1655“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · שורה 12 · confirmed
+- **c75** לפי וורדן, הקמפיין להחזרת היהודים החל ברצינות ב-1649 והגיע לשיאו בחודש האחרון של 1655.
+  - ציטוט: „It was no coincidence that the campaign for Jewish readmission, which began in earnest in 1649, reached its peak in the last month of 1655.“
+  - [London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England](https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears) · שורה 12 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, ב-1653 חיו באנגליה כעשרים משפחות מראנוס שברחו מספרד מחשש לאינקוויזיציה.
+  - ציטוט: „There were at this time (1653) about twenty Marano families settled in England, who had fled from Spain through fear of the Inquisition.“
+  - [Jewish Encyclopedia, Cromwell, Oliver](https://jewishencyclopedia.com/articles/4772-cromwell-oliver) · שורה 4 · confirmed
+- **c-aud-20261128-8** לפי ראבון: אחרי מות אוזיאל ב-1622 מונה לרב בית הכנסת, כבן שמונה עשרה
+  - ציטוט: „Menasseh was appointed rabbi of the Neveh Shalom synagogue, despite being only around eighteen years of age“
+  - [Lawrence Rabone, Menasseh ben Israel, CDAMM](https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** לפי ספריית לידס: מונה לדרשן (פרדיקדור) ב-1628, ולחכם (רב) רק ב-1631
+  - ציטוט: „having been appointed predicador (preacher) there in 1628“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** בספטמבר 1657 מת באנגליה שמואל, בנו של מנשה, ונקבר במידלבורג.
+  - ציטוט: „In September 1657 his only son Samuel died.“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** לפי ההיסטוריון אריאל חסיון, קרומוול העניק למנשה קצבה ממלכתית של 100 לירות לשנה.
+  - ציטוט: „He was granted a state pension of £100 per annum“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** לפי ראבון: אחרי מות אוזיאל ב-1622 מונה לרב בית הכנסת, כבן שמונה עשרה
+  - ציטוט: „Menasseh was appointed rabbi of the Neveh Shalom synagogue, despite being only around eighteen years of age“
+  - [Lawrence Rabone, Menasseh ben Israel, CDAMM](https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי ספריית לידס: מונה לדרשן (פרדיקדור) ב-1628, ולחכם (רב) רק ב-1631
+  - ציטוט: „having been appointed predicador (preacher) there in 1628“
+  - [Leeds University Library Special Collections, The life of Menasseh ben Israel](https://library.leeds.ac.uk/special-collections/view/1197) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** לפי ראבון: עד דצמבר 1656 כבר הוקם בית כנסת בבית ברחוב קרי-צ'רץ'
+  - ציטוט: „by December 1656, a synagogue was established in a house in Cree-Church Lane“
+  - [Lawrence Rabone, Menasseh ben Israel, CDAMM](https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** לפי ההיסטוריון אריאל חסיון: ב-19 בדצמבר 1656 נחתם חוזה שכירות על הבית, ועד מרץ 1657 הוא הוסב לבית כנסת
+  - ציטוט: „which by March 1657 was being converted into a synagogue“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** לפי ראבון: בליסבון, ב-1604
+  - ציטוט: „Menasseh ben Israel was born in 1604 in Lisbon“
+  - [Lawrence Rabone, Menasseh ben Israel, CDAMM](https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** לפי האנציקלופדיה יודאיקה: בליסבון או בלה רושל; לפי מסמך לא אמין של האינקוויזיציה, במדירה
+  - ציטוט: „born a Marrano in Lisbon or La Rochelle“
+  - [Encyclopaedia Judaica, Manasseh (Menasseh) ben Israel, via Encyclopedia.com](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/manasseh-ben-israel) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול
+  - ציטוט: „he presented this pamphlet in person to the Council of State at Whitehall“
+  - [Lawrence Rabone, Menasseh ben Israel, CDAMM](https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, ושר בפטיסטי יצא לקבל ממנו את הספרים
+  - ציטוט: „At the end of October Menasseh waited outside the door as the Council of State“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-28 · confirmed
+
+## מקורות (12)
+
+- **src1** Leeds University Library Special Collections, The life of Menasseh ben Israel · organisation · https://library.leeds.ac.uk/special-collections/view/1197
+- **src2** CDAMM, Menasseh ben Israel · reference · https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf
+- **src3** The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews · press · https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/
+- **src4** Cromwell Association, Cromwell and the Jews · organisation · https://www.olivercromwell.org/wordpress/?p=1906
+- **src5** Lucien Wolf, Menasseh ben Israel's Mission to Oliver Cromwell, 1901 (Project Gutenberg) · book · https://gutenberg.org/files/62562/62562-h/62562-h.htm
+- **src6** Masorti Judaism UK, Menasseh ben Israel · organisation · https://masorti.org.uk/articles/menasseh-ben-israel/
+- **src7** London Review of Books, Blair Worden, Philo-Semitism and the Readmission of the Jews to England · press · https://lrb.co.uk/the-paper/v04/n09/blair-worden/hebrew-without-tears
+- **src8** Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter · organisation · https://library.leeds.ac.uk/special-collections/view/1205
+- **src9** Jewish Encyclopedia, Cromwell, Oliver · reference · https://jewishencyclopedia.com/articles/4772-cromwell-oliver
+- **src9003** Lawrence Rabone, Menasseh ben Israel, CDAMM · other · https://cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf
+- **src9004** Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006 · other · https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm
+- **src9005** Encyclopaedia Judaica, Manasseh (Menasseh) ben Israel, via Encyclopedia.com · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/manasseh-ben-israel
+
+## תמונות (13)
+
+- **m1** עמוד השער של הספר "מקוה ישראל" מאת מנשה בן ישראל, אמסטרדם, 1650.
+  - מקור: https://commons.wikimedia.org/wiki/File:Menasseh_ben_Israel_-_Mikveh_Yisra%E2%80%99el_Esto_es%2C_Esperan%C3%A7a_de_Israel._Amsterdam_-_Semuel_Ben_Israel_Soreiro%2C_A%C3%B1o_5410%2C_1650.jpg · Wikimedia Commons · קרדיט: Menasseh ben Israel Menasseh Ben Israel (1604 - 1657) · רישיון: Public domain
+- **m2** ספר "Thesovro dos dinim" של מנשה בן ישראל, אמסטרדם 1645: עמוד השער, הכריכה ועמוד תוכן העניינים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Menasseh_ben_Israel_-_Thesovro_dos_dinim_que_a_Povo_de_Israel_%C3%A8_obrigado_a_saber_e_observar_-_Amsterdam%2C_1645.jpg · Wikimedia Commons · קרדיט: Menasseh Ben Israel (1604 - 1657) · רישיון: Public domain
+- **m3** תחריט דיוקן של מנשה בן ישראל בגלימה כהה ובצווארון לבן, בתוך מסגרת סגלגלה עם כיתוב בלטינית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Menasseh_Ben_Isra%C3%ABl%2C_RP-P-1935-502.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m4** עותק נוסף של תחריט דיוקנו של מנשה בן ישראל במסגרת סגלגלה עם כיתוב בלטינית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Menasseh_Ben_Isra%C3%ABl%2C_RP-P-1882-A-5911.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m5** תחריט של סולם יעקב: מלאכים סביב איש ישן על מדרגות. אחד מארבעה איורים לספר "פיידרה גלוריוסה" של מנשה בן ישראל, 1655.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jakobs_ladder_Vier_illustraties_voor_Menasseh_Ben_Israel%2C_Piedra_Gloriosa%2C_1655_%28serietitel%29%2C_RP-P-OB-12.299.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m6** תחריט של חזון דניאל על ארבע החיות: דמות על ענן מתחת לקרני אור, וחיות מפלצתיות למטה. איור לספר "פיידרה גלוריוסה" של מנשה בן ישראל, 1655.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dani%C3%ABls_visioen_van_de_vier_beesten_Vier_illustraties_voor_Menasseh_Ben_Israel%2C_Piedra_Gloriosa%2C_1655_%28serietitel%29%2C_RP-P-OB-12.301.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m7** פרט מחתוך של ספר "Thesovro dos dinim" של מנשה בן ישראל, 1645: עמוד השער, הכריכה ועמוד התוכן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Menasseh_ben_Israel_-_Thesovro_dos_dinim_que_a_Povo_de_Israel_%C3%A8_obrigado_a_saber_e_observar_-_Amsterdam%2C_1645_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Menasseh Ben Israel (1604 - 1657) · רישיון: Public domain
+- **m8** תחריט של פסל מחלומו של נבוכדנצר, עם שמות ממלכות כתובים על איברי הגוף. איור לספר "פיידרה גלוריוסה" של מנשה בן ישראל, 1655.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beeld_uit_de_droom_van_Nebukadnezar_II_Vier_illustraties_voor_Menasseh_Ben_Israel%2C_Piedra_Gloriosa%2C_1655_%28serietitel%29%2C_RP-P-OB-12.298.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m9** תחריט של דוד וגלית: נער מול לוחם ענק בשריון. איור לספר "פיידרה גלוריוסה" של מנשה בן ישראל, 1655.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_en_Goliath_Vier_illustraties_voor_Menasseh_Ben_Israel%2C_Piedra_Gloriosa%2C_1655_%28serietitel%29%2C_RP-P-OB-12.300.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m10** תחריט של רמברנדט משנת 1636: דיוקן גבר בכובע רחב שוליים, שלפי הכותרת הוא מנשה בן ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Manasseh_Ben_Isra%C3%ABl_%28Bartsch_269%29%2C_GDUT7954.jpg · Wikimedia Commons · קרדיט: Rembrandt (Rembrandt Harmensz Van Rijn, dit) (Leyde (Leiden), 15–07–1606 - Amsterdam, 04–10–1669), aquafortiste · רישיון: CC0
+- **m11** דיוקן שמן של אוליבר קרומוול בשריון, ונער לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Oliver_Cromwell_in_armour_%28by_Robert_Walker%29.jpg · Wikimedia Commons · קרדיט: Robert Walker · רישיון: Public domain
+- **m12** דיוקן של אוליבר קרומוול בשריון מאת רוברט ווקר, בערך 1649. לצדו נער.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Walker_-_Portrait_of_Oliver_Cromwell_%28c._1649%29.jpg · Wikimedia Commons · קרדיט: Robert Walker · רישיון: Public domain
+- **m13** דיוקן של אוליבר קרומוול בשריון מאת רוברט ווקר, ונער לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_by_Robert_Walker.jpg · Wikimedia Commons · קרדיט: Robert Walker · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m14** סרטון הבוחן אם מנשה בן ישראל סייע להחזרת היהודים לאנגליה. · https://www.youtube.com/watch?v=i20F5ETVyeA · YouTube
+- **m15** סרטון על מנשה בן ישראל, הרב מאמסטרדם שפתח מחדש את שערי אנגליה ליהודים. · https://www.youtube.com/watch?v=OVUWmsos33M · YouTube
+- **m16** סרטון על הרב מאמסטרדם ששכנע את אוליבר קרומוול. · https://www.youtube.com/watch?v=f_GWNkrWc_I · YouTube
+- **m17** סרטון על המהפכה הפרוטסטנטית באנגליה ועל פתיחת אנגליה מחדש ליהודים. · https://www.youtube.com/watch?v=yQPHH28eUdQ · YouTube
+
+## מחלוקות (10)
+
+- מתי הגיעו מכתבי ג'ון דיורי?
+  - לפי ראבון: שני מכתבים הגיעו בסוף 1648 ‹c20›
+  - לפי וולף: המכתב הגיע בסתיו 1649 ‹c21›
+- באיזו שנה הגיע מנשה ללונדון?
+  - לפי ראבון: בספטמבר 1655, סמוך לראש השנה ‹c34›
+  - לפי אגודת קרומוול: בספטמבר 1655, עם משלחת ובני משפחה ‹c36›
+- עד כמה היה מנשה הגורם המכריע בהחזרה?
+  - לפי וולף: קרומוול היה הכוח המניע של כל המהלך, ומנשה היה בובה בידיו ‹c71›
+  - לפי אגודת קרומוול: חשיבות שליחותו של מנשה להשגת הסובלנות ב-1656 היא עדיין נושא לדיון ‹c72›
+- מתי התחיל הקמפיין להחזרת היהודים?
+  - לפי וורדן: הקמפיין החל ברצינות ב-1649 ‹c75›
+  - מנשה עצמו כתב באפריל 1656 שפעל שבע שנים ללא הפסקה ‹c29›
+  - לפי וורדן: מנשה גייס תמיכה מאמסטרדם שמונה שנים ‹c74›
+- כמה יהודים חיו באנגליה לפני החזרה?
+  - לפי הרב גורדון: כמה מאות קונברסוס שהגיעו ללונדון לסחור ‹c3›
+  - לפי האנציקלופדיה היהודית: ב-1653 חיו באנגליה כעשרים משפחות מראנוס ‹c5›
+- מתי ובאיזה תפקיד מונה מנשה בבית הכנסת נווה שלום?
+  - לפי ראבון: אחרי מות אוזיאל ב-1622 מונה לרב בית הכנסת, כבן שמונה עשרה ‹c-aud-20261128-8›
+  - לפי ספריית לידס: מונה לדרשן (פרדיקדור) ב-1628, ולחכם (רב) רק ב-1631 ‹c-aud-20261128-9›
+- מתי ובאיזה תפקיד מונה מנשה בבית הכנסת נווה שלום?
+  - לפי ראבון: אחרי מות אוזיאל ב-1622 מונה לרב בית הכנסת, כבן שמונה עשרה ‹c-aud-20261128-3›
+  - לפי ספריית לידס: מונה לדרשן (פרדיקדור) ב-1628, ולחכם (רב) רק ב-1631 ‹c-aud-20261128-4›
+- מתי פעל בית הכנסת ברחוב קרי-צ'רץ'?
+  - לפי ראבון: עד דצמבר 1656 כבר הוקם בית כנסת בבית ברחוב קרי-צ'רץ' ‹c-aud-20261128-5›
+  - לפי ההיסטוריון אריאל חסיון: ב-19 בדצמבר 1656 נחתם חוזה שכירות על הבית, ועד מרץ 1657 הוא הוסב לבית כנסת ‹c-aud-20261128-6›
+- היכן נולד מנשה בן ישראל?
+  - לפי ראבון: בליסבון, ב-1604 ‹c-aud-20261128-7›
+  - לפי האנציקלופדיה יודאיקה: בליסבון או בלה רושל; לפי מסמך לא אמין של האינקוויזיציה, במדירה ‹c-aud-20261128-8›
+- האם מנשה הציג בעצמו את "Humble Addresses" בפני מועצת המדינה בסוף אוקטובר 1655?
+  - לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול ‹c-aud-20261128-9›
+  - לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, ושר בפטיסטי יצא לקבל ממנו את הספרים ‹c-aud-20261128-10›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 12 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Menasseh_ben_Israel
+- המקור לא נפתח בהורדה: https://oajournals.fupress.net/index.php/cromohs/article/download/16492/14952?inline=1
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%A8%D7%91%D7%99_%D7%9E%D7%A0%D7%A9%D7%94_%D7%91%D7%9F_%D7%99%D7%A9%D7%A8%D7%90%D7%9C
+- מחלוקת שנרשמה במחקר: ועידת ווייטהול של דצמבר 1655 לא הגיעה להחלטה פורמלית, וקרומוול העדיף הסדר בלתי רשמי. אין חוק או צו רשמי שהתיר את חזרת היהודים.
+- מחלוקת שנרשמה במחקר: היסטוריונים חלוקים בשאלה כמה זכות יש למנשה בן ישראל ולקרומוול ביחס לסובלנות בפועל של 1656.
+- מחלוקת שנרשמה במחקר: מקורות חלוקים בתאריכי ההגעה והקבלה (למשל ספטמבר מול נובמבר 1655), ויש לאמת אותם במקורות הראשוניים.
+- מחלוקת שנרשמה במחקר: הפנסיה של 100 לירות מתוארת בפברואר 1657 בלבד באחד המקורות, ויש לאמת את תאריך מתן הפנסיה.

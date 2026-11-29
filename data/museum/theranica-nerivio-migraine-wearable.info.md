@@ -1,0 +1,279 @@
+# דף מידע: חברת תרניקה מנתניה פיתחה מכשיר לזרוע שמקל על מיגרנה בלי תרופות, גם לילדים
+
+`theranica-nerivio-migraine-wearable` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c1** חברת Theranica היא חברה מבוססת ישראל לטכנולוגיה ביו-רפואית, המפתחת אלקטרו-צבטיקה (electroceuticals) חדשנית למיגרנה ולמחלות שכיחות אחרות.
+  - ציטוט: „an Israel-based biomedical technology company focused on developing advanced electroceuticals for migraine and other prevalent diseases“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 5 · confirmed
+- **c2** החברה, שיושבת בנתניה, נוסדה ב-2016 על ידי המנכ"ל אלון אירוני, רונן ג'שק, סלבה ברבש והיו"ר ד"ר שמעון אקהאוז.
+  - ציטוט: „The Netanya-based company was founded in 2016 by CEO Alon Ironi, Ronen Jashek, Slava Barabash and chairman Dr. Shimon Eckhouse“
+  - [Globes, גיוס 45 מיליון דולר, 29.8.2022](https://en.globes.co.il/en/article-1001422847) · שורה 44 · confirmed
+- **c6** המכשיר ממוקם על הזרוע העליונה (לא על הראש או הצוואר) ומשתמש בפולסים חשמליים הנשלטים מסמארטפון כדי ליצור תגובת Conditioned Pain Modulation.
+  - ציטוט: „is placed on the upper arm (not the head or neck) and uses smartphone-controlled electronic pulses to create a Conditioned Pain Modulation (CPM) response“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 8 · confirmed
+- **c36** לפי Theranica, המכשיר נשלט באמצעות אפליקציה בסמארטפון, מופעל עצמאית ונכרך סביב הזרוע העליונה.
+  - ציטוט: „Controlled by a smartphone app and self-administered, the Nerivio REN wearable is a complete migraine care treatment that wraps around the upper arm“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 12 · confirmed
+- **c8** מחקר האישור כלל 252 מטופלים מ-12 מרפאות שהשתמשו במכשיר הלביש הלא פולשני לטיפול בהתקפי המיגרנה שלהם.
+  - ציטוט: „where 252 patients from 12 clinics used the non-invasive wearable to treat their migraine attacks“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 6 · confirmed
+- **c10** המחקר נערך ב-7 אתרים בארצות הברית וב-5 אתרים בישראל.
+  - ציטוט: „We conducted the study at 7 sites in the United States and 5 sites in Israel.“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 58 · confirmed
+- **c13** גירוי פעיל היה יעיל יותר מגירוי מדומה בהקלה בכאב: 66.7% לעומת 38.8%, רווח טיפולי של 27.9%.
+  - ציטוט: „Active stimulation was more effective than sham stimulation in achieving pain relief (66.7% [66/99] vs 38.8% [40/103]; therapeutic gain of 27.9%“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 22 · confirmed
+- **c39** בינואר 2021 הודיעה Theranica כי ה-FDA אישר הרחבת התוויה לבני 12 ומעלה עם מיגרנה אפיזודית או כרונית.
+  - ציטוט: „the FDA has cleared an expanded indication of its remote electrical neuromodulation (REN) Nerivio migraine device for acute treatment of episodic or chronic migraine in adolescents aged 12 years and older“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 9 · confirmed
+- **c46** בנובמבר 2024 קיבל Nerivio מה-FDA הרחבת התוויה למטופלים מגיל שמונה ומעלה.
+  - ציטוט: „the Nerivio® REN wearable received an expanded age indication from the FDA for use in patients aged eight and above“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 2 · confirmed
+- **c53** לפי Theranica, Nerivio שימש ביותר ממיליון טיפולי מיגרנה בארה"ב, כולל בני נוער ולוחמים משוחררים.
+  - ציטוט: „Nerivio has been used in more than 1 million migraine treatments in the U.S., including by adolescents and veterans.“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 14 · confirmed
+- **c45** Nerivio נבחר לרשימת 100 ההמצאות הטובות ביותר השנתית של מגזין TIME.
+  - ציטוט: „after it was named to TIME Magazine’s annual list of top 100 best inventions“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 26 · confirmed
+- **c32** לפי Theranica, מיגרנה היא מחלה נוירולוגית מתישה ללא מרפא, המשפיעה על מיליארד איש בעולם, כולל אחד מכל עשרה ילדים.
+  - ציטוט: „Migraine is a debilitating neurological disease that has no cure and affects one billion people worldwide, including one in 10 children.“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 5 · confirmed
+- **c33** לפי JNS, בארצות הברית מיגרנות פוגעות ב-12 אחוז מהאוכלוסייה.
+  - ציטוט: „In the United States, migraines impact 12 percent of the population (18 percent of women, 6 percent of men).“
+  - [JNS, סיקור של המכשיר](https://www.jns.org/u.s.-news/can-israeli-companys-electronic-patch-reduce-migraine-pain) · שורה 15 · confirmed
+- **c29** אלון אירוני הוא המנכ"ל ושותף מייסד של Theranica.
+  - ציטוט: „said Alon Ironi, CEO and co-founder of Theranica in a statement“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 12 · confirmed
+- **c30** לדברי אירוני, למרות עשרות שנות תרופות חדשות, מיליוני אנשים עדיין סובלים מהתקפי מיגרנה תכופים ומתישים.
+  - ציטוט: „In spite of several decades of new medications, millions of individuals still suffer from frequent debilitating migraine headaches.“
+  - [Globes, גיוס 45 מיליון דולר, 29.8.2022](https://en.globes.co.il/en/article-1001422847) · שורה 45 · confirmed
+- **c31** לדברי אקהאוז, יותר ממחצית מ-40 מיליון האמריקאים החיים עם מיגרנה אינם מרוצים מהטיפולים הנוכחיים.
+  - ציטוט: „More than half of the 40 million Americans who live with migraines are unsatisfied with their current treatments.“
+  - [Globes, גיוס 45 מיליון דולר, 29.8.2022](https://en.globes.co.il/en/article-1001422847) · שורה 48 · confirmed
+- **c28** פרופ' סטיבן סילברשטיין מג'פרסון בפילדלפיה הוא חבר בוועדה הרפואית המייעצת של Theranica.
+  - ציטוט: „Prof. Stephen Silberstein, director of the Headache Centre at the Jefferson University Hospital in Philadelphia, a member of the medical advisory board of Theranica“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 14 · confirmed
+- **c22** לדברי פרופ' סילברשטיין, קיים צורך גדול שלא נענה בטיפולים חדשים כשהתרופות הקיימות אינן יעילות.
+  - ציטוט: „There is a large unmet need for new treatments in this population when these medications are not effective“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 15 · confirmed
+- **c23** לדברי סילברשטיין, טריפטנים ורוב תרופות המיגרנה החריפה הנוכחיות, כולל תרופות ללא מרשם, קשורות לכאב ראש משימוש יתר בתרופות.
+  - ציטוט: „triptans and most current acute migraine medications, including over-the-counter drugs indicated for migraine, are associated with medication-overuse headache (MOH)“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 15 · confirmed
+- **c21** לפי המאמר, רק 15.9% מהאוכלוסייה האמריקאית עם מיגרנה משתמשת בטריפטנים.
+  - ציטוט: „Only 15.9% of the U.S. population with migraine use triptans“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 52 · confirmed
+- **c24** לדברי ירניצקי, רוב החולים הן נשים בגיל הפוריות, ותרופות עלולות להיות בעיה בהיריון בלתי צפוי.
+  - ציטוט: „most of the patients are females in the reproductive stage, and drugs could be a problem with unexpected pregnancy.“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 9 · confirmed
+- **c25** פרופ' דוד ירניצקי, מחבר ראשון של המחקר, מנהל המחלקה הנוירולוגית ברמב"ם וראש מעבדה בטכניון.
+  - ציטוט: „David Yarnitsky, MD, director, Department of Neurology, Rambam Health Care Campus, and head, Laboratory of Clinical Neurophysiology, Technion-Israel Institute of Technology“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 7 · confirmed
+- **c26** לפי ירניצקי, המחקר נבע מעבודתו על עיכוב כאב באמצעות conditioned pain modulation.
+  - ציטוט: „the study was prompted by his work on pain inhibition with conditioned pain modulation [CPM]“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 8 · confirmed
+- **c37** כל טיפול נמשך 45 דקות, ומופעל כל יומיים למניעה או בתחילת התקף לטיפול חד.
+  - ציטוט: „Each treatment lasts 45 minutes and is applied every other day for prevention or at the start of a migraine attack for acute treatment.“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 12 · confirmed
+- **c38** כל מכשיר Nerivio מתאים ל-12 טיפולים, ולאחריהם ניתן לספק מכשיר חדש לפי מרשם.
+  - ציטוט: „Each Nerivio device is good to use for 12 treatments, after which a newly dispensed device can be given to fill prescriptions.“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 24 · confirmed
+- **c35** לפי החוקרים, למיטב ידיעתם זה הניסיון הראשון לנצל CPM לטיפול בכאב באופן לא תרופתי ולא פולשני.
+  - ציטוט: „this is, to their knowledge, the first time that exploitation of CPM for non-pharmacologic, non-invasive treatment of pain has been attempted“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 16 · confirmed
+- **c34** לפי המחברים, הטיפול דיסקרטי, מעשי ונוח, ומאפשר למטופלים להמשיך בפעילות היומיומית.
+  - ציטוט: „This is a discreet, practical, and convenient treatment that enables patients to continue with daily activities.“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 276 · confirmed
+- **c9** האישור התבסס על מחקר מכריע פרוספקטיבי, אקראי, כפול סמיות, מבוקר פלצבו ורב-מרכזי.
+  - ציטוט: „The FDA market authorisation is based on the results of a prospective, randomised, double-blind, placebo-controlled, multi-center pivotal study“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 6 · confirmed
+- **c12** 126 משתתפים הוקצו לקבוצה הפעילה ו-126 לקבוצת הפלצבו.
+  - ציטוט: „126 were assigned to active group, and 126 to sham group“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 75 · confirmed
+- **c11** המטופל הראשון גויס בדצמבר 2017 והאחרון סיים את השלב הכפול-סמיות באוקטובר 2018.
+  - ציטוט: „The first patient was enrolled in December 2017, and the last patient completed the“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 58 · confirmed
+- **c27** ד"ר בריאן גרוסברג מהרטפורד הלת'קר בקונטיקט שימש חוקר ראשי במחקר.
+  - ציטוט: „Dr. Brian Grosberg, MD, director of the Hartford Healthcare Headache Centre in Connecticut, who served as the lead Principal Investigator (PI) of the study“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 7 · confirmed
+- **c17** העדיפות על פני הטיפול המדומה נשמרה 48 שעות לאחר הגירוי.
+  - ציטוט: „Additionally, superiority over the sham treatment was sustained at 48 hours after stimulation.“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 5 · confirmed
+- **c18** הקלה בתסמין המטריד ביותר לאחר שעתיים הושגה ב-46.3% בקבוצה הפעילה לעומת 22.2% בקבוצת הפלצבו.
+  - ציטוט: „the active arm achieved this at 2 hours at a rate of 46.3% (44 of 95 patients; 95% CI, 36.02 to 56.85) compared to 22.2%“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 14 · confirmed
+- **c15** תופעות לוואי הקשורות למכשיר הופיעו אצל 4.8% (6 מתוך 126) בקבוצה הפעילה ו-2.4% (3 מתוך 126) בקבוצת הפלצבו.
+  - ציטוט: „occurring at a rate of 4.8% (6 of 126 patients) and 2.4% (3 of 126 patients) in the active and sham groups, respectively“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 6 · confirmed
+- **c16** תופעות הלוואי הקשורות למכשיר היו קלות, חלפו תוך 24 שעות ולא דרשו טיפול רפואי.
+  - ציטוט: „were mild, resolved within 24 hours and did not require medical treatment“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 223 · confirmed
+- **c19** לפי המאמר, הרווח הטיפולי של המכשיר בהקלה בכאב לאחר שעתיים (27.9%) גבוה מזה של גירוי מגנטי טרנסקרניאלי (5.0%) ושל גירוי עצב הוואגוס (13.2%).
+  - ציטוט: „with a 2 hours pain relief therapeutic gain of 27.9% compared to 5.0% of single transcranial magnetic stimulation and 13.2%“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 277 · confirmed
+- **c20** לדברי פרופ' ירניצקי, ההפתעה הגדולה היא שהמכשיר משיג הקלה בכאב דומה לטריפטנים, אך הוא אינו בטוח שקיים מנגנון משותף.
+  - ציטוט: „the device achieves a similar extent of pain relief as the triptans, suggesting some common mechanism, but I am not sure if such mechanism exists“
+  - [NeurologyLive, ניתוח הניסוי המרכזי](https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · שורה 8 · confirmed
+- **c69** לדברי רונן ג'שק, מייסד שותף וסמנכ"ל התפעול, בערך שני שלישים מהמטופלים קיבלו הקלה משמעותית בכאב.
+  - ציטוט: „Around two-thirds of patients got significant pain relief,” said Theranica co-founder and COO Ronen Jashek“
+  - [JNS, סיקור של המכשיר](https://www.jns.org/u.s.-news/can-israeli-companys-electronic-patch-reduce-migraine-pain) · שורה 11 · confirmed
+- **c3** ב-28 במאי הודיעה החברה כי ה-FDA האמריקאי אישר בבקשת De Novo את Nerivio Migra.
+  - ציטוט: „announced on May 28 that the U.S. Food and Drug Administration (FDA) granted a De Novo request“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 5 · confirmed
+- **c7** האישור הראשוני התייחס לטיפול חד במיגרנה עם או בלי הילה אצל מבוגרים שאין להם מיגרנה כרונית.
+  - ציטוט: „Nerivio Migra is indicated for acute treatment of migraine with or without aura in adult patients who do not have chronic migraine.“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 8 · confirmed
+- **c72** אירוני אמר ב-2019 שהחברה מתכוננת להשיק את Nerivio Migra בארה"ב בהמשך השנה במחיר סביר.
+  - ציטוט: „preparing to launch the Nerivio Migra in the United States market later this year at an affordable price“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 12 · confirmed
+- **c73** אירוני הצהיר ב-2019 כי זוהו לפחות שבעה מצבי כאב שייתכן שהטכנולוגיה הלא פולשנית וללא תרופות תקל עליהם לאחר פיתוח קליני מתאים.
+  - ציטוט: „We have identified at least 7 different painful conditions that may be relieved by this non-invasive, drug-free technology after appropriate clinical development.“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 13 · confirmed
+- **c40** מחקר הנוער כלל 45 משתתפים עם מיגרנה אפיזודית וכרונית שסיימו טיפול ניסיוני.
+  - ציטוט: „The study included 45 participants with episodic and chronic migraine who completed a test treatment with the REN“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 12 · confirmed
+- **c41** במחקר הנוער, הקלה בכאב לאחר שעתיים הושגה אצל 71% והיעדר כאב אצל 35% מהמשתתפים.
+  - ציטוט: „pain relief and pain freedom at 2 hours were achieved by 71% (28 of 39 participants) and 35% (14 of 39) of participants, respectively“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 16 · confirmed
+- **c44** לפי הצהרת Theranica, 37% מילדי בית הספר מתפקדים גרוע בלימודים בגלל כאבי ראש, והדבר פוגע גם בחייהם החברתיים.
+  - ציטוט: „Some 37% of school-age children find that they do poorly in school due to headaches, which also negatively impact their social lives, according to a statement from Theranica.“
+  - [Jerusalem Post, אישור ה-FDA לבני נוער (2021)](https://jpost.com/health-science/fda-approves-israeli-migraine-relief-patch-for-adolescents-656774) · שורה 44 · confirmed
+- **c54** באוקטובר 2022 דיווחה Theranica על תוצאות חיוביות בניסוי מכריע למניעת מיגרנה.
+  - ציטוט: „NETANYA, Israel and MONTCLAIR, N.J., Oct. 18, 2022 /PRNewswire/ -- Theranica Bio-electronics, a prescribed digital therapeutics company developing advanced digitally connected neuromodulation devices“
+  - [BioSpace / Theranica, ניסוי מניעה](https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine) · שורה 10 · confirmed
+- **c55** במחקר המניעה, משתמשים כל יומיים חוו ירידה של 4.0 ימי מיגרנה בחודש לעומת 1.3 בקבוצת הפלצבו.
+  - ציטוט: „Subjects who used Nerivio® every other day experienced a reduction of 4.0 migraine days per month from baseline, compared to a reduction of 1.3 days in the placebo group“
+  - [BioSpace / Theranica, ניסוי מניעה](https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine) · שורה 11 · confirmed
+- **c56** במחקר המניעה דווחה תופעת לוואי אחת בלבד הקשורה למכשיר, קלה, בקבוצת הפלצבו.
+  - ציטוט: „Only one, mild device-related adverse event was reported in the study, which occurred in the placebo group“
+  - [BioSpace / Theranica, ניסוי מניעה](https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine) · שורה 13 · confirmed
+- **c58** לפי MobiHealthNews, Theranica קיבלה אישור 510(k) לשימוש ב-Nerivio למניעת מיגרנה בני 12 ומעלה.
+  - ציטוט: „has received FDA 510(k) clearance to use its Nerivio device for migraine prevention in patients 12 and older“
+  - [MobiHealthNews, אישור 510(k) למניעת מיגרנה](https://mobihealthnews.com/news/theranica-receives-fda-510k-migraine-prevention-device) · שורה 3 · confirmed
+- **c60** Theranica גייסה בעבר 35 מיליון דולר בסבב B ב-2019.
+  - ציטוט: „It previously raised $35 million in a Series B round in 2019.“
+  - [MobiHealthNews, אישור 510(k) למניעת מיגרנה](https://mobihealthnews.com/news/theranica-receives-fda-510k-migraine-prevention-device) · שורה 9 · confirmed
+- **c61** לפי Globes, החברה הודיעה על סגירה ראשונה של 45 מיליון דולר בסבב C בהובלת New Rhein Healthcare Investors.
+  - ציטוט: „today announced the first closing of $45 million in its Series C financing round led by New Rhein Healthcare Investors“
+  - [Globes, גיוס 45 מיליון דולר, 29.8.2022](https://en.globes.co.il/en/article-1001422847) · שורה 42 · confirmed
+- **c62** הסכום שהשקיעה Omron Ventures לא נחשף.
+  - ציטוט: „The investment sum by Omron Ventures has not been disclosed.“
+  - [MobiHealthNews, אישור De Novo של ה-FDA (2019)](https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device) · שורה 10 · confirmed
+- **c71** לפי Globes, ניסויים קליניים ומחקרי עולם אמיתי הראו ש-Nerivio דומה לאפשרויות תרופתיות סטנדרטיות.
+  - ציטוט: „Multiple clinical trials, and several real-world evidence studies with thousands of patients, have shown Nerivio to be comparable to standard of care pharmacological options“
+  - [Globes, גיוס 45 מיליון דולר, 29.8.2022](https://en.globes.co.il/en/article-1001422847) · שורה 47 · confirmed
+- **c47** ההודעה לעיתונות של Theranica על ההרחבה פורסמה ב-14 בנובמבר 2024.
+  - ציטוט: „Nov. 14, 2024 /PRNewswire/ -- Theranica, a prescribed neuromodulation therapeutics company, today announced“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 2 · confirmed
+- **c48** ההרחבה באה אחרי מחקר שהראה בנתוני עולם אמיתי בטיחות ויעילות של הטיפול בילדים בני 6 עד 11.
+  - ציטוט: „Real-world data demonstrated the safety and efficacy of remote electrical neuromodulation (REN) for migraine treatment in children aged six to 11.“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 8 · confirmed
+- **c49** במחקר שפורסם ב-Annals of the Child Neurology Society השתתפו 293 ילדים (73.7% בנות) בגיל חציוני 11.
+  - ציטוט: „there were 293 children (73.7% girls) in the study with a median age of 11 years“
+  - [Contemporary Pediatrics, 2024](https://contemporarypediatrics.com/view/nerivio-ren-wearable-now-fda-cleared-to-treat-migraines-in-children-8-years-and-up) · שורה 9 · confirmed
+- **c50** במחקר זה 72.2% מהמטופלים דיווחו על הקלה בכאב, 36% על היעדר כאב ו-83.3% על הקלה בנכות התפקודית.
+  - ציטוט: „In all, 72.2% of patients reported pain relief, 36% reported pain freedom, 83.3% reported functional disability relief“
+  - [Contemporary Pediatrics, 2024](https://contemporarypediatrics.com/view/nerivio-ren-wearable-now-fda-cleared-to-treat-migraines-in-children-8-years-and-up) · שורה 11 · confirmed
+- **c51** לדברי אירוני, האפשרויות לטיפול במיגרנה בילדים מתחת לגיל 12 היו מוגבלות מאוד עד כה.
+  - ציטוט: „The options for treating migraine in children under 12, especially ones that are safe, drug-free, and can be used for both acute and preventive treatment have been very limited until now.“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 4 · confirmed
+- **c52** לדברי ד"ר דניאל לקס, החלטת ה-FDA עשויה לפתוח פתח לשקול את הטיפול כקו ראשון לילדים ונוער.
+  - ציטוט: „this FDA decision should open the door for considering this therapy as a first-line treatment for children and adolescents“
+  - [Theranica, הודעה לעיתונות, 2024](https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html) · שורה 9 · confirmed
+- **c57** לפי Theranica, Nerivio משרת כבר מעל 35,000 אנשים עם מיגרנה בארה"ב, כולל בני נוער ולוחמים משוחררים.
+  - ציטוט: „already serves over 35,000 people with migraine in the USA, including adolescents and veterans“
+  - [BioSpace / Theranica, ניסוי מניעה](https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine) · שורה 18 · confirmed
+- **c68** לפי JNS, הכאב חוזר בסופו של דבר כי הטיפול אינו מרפא.
+  - ציטוט: „The pain does come back eventually because this is not a cure.“
+  - [JNS, סיקור של המכשיר](https://www.jns.org/u.s.-news/can-israeli-companys-electronic-patch-reduce-migraine-pain) · שורה 12 · confirmed
+- **c63** החוקרים ציינו כי בחירת מכשיר פלצבו מתאים להסוואה בניסויי נוירומודולציה למיגרנה היא אתגר גדול.
+  - ציטוט: „Finally, selecting an appropriate sham device for successful blinding in neuromodulation studies in migraine is a great challenge.“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 280 · confirmed
+- **c64** המחברים ציינו כמגבלה שיעור נמוך של כאב בסיס חמור ושיעור גבוה של כאב קל, כנראה בגלל טיפול מוקדם.
+  - ציטוט: „First, there was a low rate of severe baseline pain intensity and high rate of mild pain intensity, presumably due to the early treatment.“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 280 · confirmed
+- **c65** המחברים ציינו שההשוואות לטריפטנים ולמכשירים אחרים אינן מחקרי ראש בראש עם REN.
+  - ציטוט: „Limitations of these comparisons are that they are not a head to head trials with REN“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 277 · confirmed
+- **c66** אלון אירוני, דגן האריס ותמר לין הם עובדי Theranica.
+  - ציטוט: „Alon Ironi, Dagan Harris and Tamar Lin are employees of Theranica Ltd.“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 307 · confirmed
+- **c67** דוד ירניצקי מכהן בוועדה הרפואית המייעצת של Theranica.
+  - ציטוט: „David Yarnitsky serves on the Medical Advisory Board of Theranica Ltd“
+  - [מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146) · שורה 307 · confirmed
+- **c42** לפי NeurologyLive, במחקר הנוער נמצאה תופעת לוואי אחת הקשורה למכשיר (2%): תחושת כאב זמנית בזרוע.
+  - ציטוט: „found there to be only 1 device-related adverse event (AE; 2%) which was a temporary feeling of pain in the arm“
+  - [NeurologyLive, אישור ה-FDA לבני נוער (2021)](https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents) · שורה 12 · confirmed
+- **c43** לפי ה-Jerusalem Post, במחקר הנוער לא דווחו תופעות לוואי מזיקות.
+  - ציטוט: „No harmful side effects were reported in the study.“
+  - [Jerusalem Post, אישור ה-FDA לבני נוער (2021)](https://jpost.com/health-science/fda-approves-israeli-migraine-relief-patch-for-adolescents-656774) · שורה 48 · confirmed
+- **c59** MobiHealthNews דיווח כי Theranica נוסדה ב-2016 וקיבלה 45 מיליון דולר במימון סבב C באוגוסט.
+  - ציטוט: „Founded in 2016, Theranica announced it had received $45 million in Series C funding in August.“
+  - [MobiHealthNews, אישור 510(k) למניעת מיגרנה](https://mobihealthnews.com/news/theranica-receives-fda-510k-migraine-prevention-device) · שורה 9 · confirmed
+- **c-aud-20261127-1** באוקטובר 2024 הרחיב ה-FDA את האישור לילדים מגיל שמונה ומעלה.
+  - ציטוט: „10/08/2024“
+  - [U.S. FDA, 510(k) database, K241756 Nerivio; NerivioInfinity](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241756) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ה-FDA הרחיב את האישור לבני 12 ומעלה בינואר 2021, ובאוקטובר 2024 גם לילדים מגיל שמונה.
+  - ציטוט: „10/08/2024“
+  - [U.S. FDA, 510(k) database, K241756 Nerivio; NerivioInfinity](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241756) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** בזמן המחקר ניהל פרופ' דוד ירניצקי את המחלקה הנוירולוגית ברמב"ם ועמד בראש מעבדה בטכניון.
+  - ציטוט: „David Yarnitsky, MD, director, Department of Neurology, Rambam Health Care Campus, and head, Laboratory of Clinical Neurophysiology, Technion-Israel Institute of Technology“
+  - [NeurologyLive, Remote Electrical Neuromodulation Effective for Acute Migraine Treatment, 2019](https://www.neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** MobiHealthNews, אישור De Novo של ה-FDA (2019) · press · https://www.mobihealthnews.com/news/fda-grants-de-novo-clearance-smartphone-controlled-acute-migraine-relief-device
+- **src2** Globes, גיוס 45 מיליון דולר, 29.8.2022 · press · https://en.globes.co.il/en/article-1001422847
+- **src3** Theranica, הודעה לעיתונות, 2024 · organisation · https://prnewswire.com/news-releases/fda-expands-the-age-indication-for-nerivio-as-the-first-and-only-ren-wearable-for-migraine-treatment-for-children-aged-eight-and-above-302305131.html
+- **src4** מאמר מחקר בכתב העת Headache, 2019 (פורסם ב-PMC) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC6767146
+- **src5** NeurologyLive, אישור ה-FDA לבני נוער (2021) · press · https://neurologylive.com/view/fda-approves-nerivio-migraine-device-in-adolescents
+- **src6** JNS, סיקור של המכשיר · press · https://www.jns.org/u.s.-news/can-israeli-companys-electronic-patch-reduce-migraine-pain
+- **src7** NeurologyLive, ניתוח הניסוי המרכזי · press · https://neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment
+- **src8** Jerusalem Post, אישור ה-FDA לבני נוער (2021) · press · https://jpost.com/health-science/fda-approves-israeli-migraine-relief-patch-for-adolescents-656774
+- **src9** BioSpace / Theranica, ניסוי מניעה · organisation · https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine
+- **src10** MobiHealthNews, אישור 510(k) למניעת מיגרנה · press · https://mobihealthnews.com/news/theranica-receives-fda-510k-migraine-prevention-device
+- **src11** Contemporary Pediatrics, 2024 · press · https://contemporarypediatrics.com/view/nerivio-ren-wearable-now-fda-cleared-to-treat-migraines-in-children-8-years-and-up
+- **src9001** U.S. FDA, 510(k) database, K241756 Nerivio; NerivioInfinity · official · https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241756
+- **src9002** NeurologyLive, Remote Electrical Neuromodulation Effective for Acute Migraine Treatment, 2019 · press · https://www.neurologylive.com/view/remote-electrical-neuromodulation-effective-acute-migraine-treatment
+
+## תמונות (2)
+
+- **m6** קו הרקיע של נתניה עם מגדלי מגורים ועגורני בנייה בשעת בין ערביים
+  - מקור: https://commons.wikimedia.org/wiki/File:Iryamim.jpg · Wikimedia Commons · קרדיט: Ariel12345 · רישיון: CC BY-SA 4.0
+- **m7** מבט על בנייני נתניה ועגורן בנייה, מבעד לעצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Netanya01.jpg · Wikimedia Commons · קרדיט: hoyasmeg · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m1** כתבה של CBS פילדלפיה על Nerivio, מכשיר לביש ללא תרופות לטיפול ולמניעה של מיגרנה, שאושר על ידי ה-FDA לשימוש בילדים. · https://www.youtube.com/watch?v=Ybs7bmsTBqA · CBS Philadelphia
+- **m2** סרט של הארגון על עצמו: הסבר על מנגנון הפעולה של Nerivio ועל האופן שבו גירוי חשמלי מרחוק (REN) מקל על כאב מיגרנה. · https://www.youtube.com/watch?v=4mNTn-FfmMY · Nerivio by Theranica
+- **m3** סרט של הארגון על עצמו: ד"ר בלומנפלד מסביר את מנגנון הפעולה של המכשיר הלביש Nerivio למיגרנה. · https://www.youtube.com/watch?v=c47MrL4a87U · Nerivio by Theranica
+- **m4** סרט של הארגון על עצמו: ד"ר טורפי מציג את Nerivio כאפשרות קו ראשון לטיפול במיגרנה בילדים מגיל 8 ומעלה. · https://www.youtube.com/watch?v=_abha6Ou8dE · Nerivio by Theranica
+- **m5** סרט של הארגון על עצמו: Nerivio לטיפול ולמניעה של מיגרנה, שתוכנן מתוך מחשבה על ילדים ובני נוער. · https://www.youtube.com/watch?v=8VTakIMNwCE · Nerivio by Theranica
+
+## מחלוקות (2)
+
+- האם היו תופעות לוואי במחקר הנוער?
+  - לפי NeurologyLive, הייתה תופעת לוואי אחת שקשורה למכשיר (2%): כאב זמני בזרוע ‹c42›
+  - לפי ה-Jerusalem Post, לא דווחו תופעות לוואי מזיקות ‹c43›
+- האם גיוס 45 מיליון הדולר הושלם?
+  - לפי MobiHealthNews, החברה קיבלה 45 מיליון דולר בסבב C באוגוסט ‹c59›
+  - לפי Globes, החברה הודיעה על סגירה ראשונה של 45 מיליון דולר בסבב C ‹c61›
+
+## מה לא נמצא
+
+- לא ידוע אם המכשיר פועל באותו מנגנון כמו הטריפטנים
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.drugs.com/news/fda-approves-nerivio-migraine-children-aged-8-years-and-older-1
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/34538078/
+- המקור לא נפתח בהורדה: https://nocamels.com/?p=97860
+- מחלוקת שנרשמה במחקר: תגובת הפלצבו בניסוי המרכזי הייתה גבוהה מהרגיל בניסויי תרופות (NeurologyLive).
+- מחלוקת שנרשמה במחקר: האישור לבני 12 ומעלה התבסס על מחקר חד-זרועי ללא קבוצת ביקורת. האישור לגילאי 8 ומעלה התבסס על נתוני עולם אמיתי של ילדים בני 6 עד 11.
+- מחלוקת שנרשמה במחקר: חלק גדול מהמקורות הם הודעות לעיתונות של החברה. ההיקף של "מאות אלפי טיפולים" הוא נתון של החברה בלבד.
+- מחלוקת שנרשמה במחקר: מקור אחד מתארך את האישור לילדים לאוקטובר 2024, ומקור אחר לנובמבר 2024.

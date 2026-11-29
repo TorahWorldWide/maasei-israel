@@ -1,0 +1,426 @@
+# דף מידע: אורט: מ-1880 בסנקט פטרבורג, הכשרה מקצועית ליהודים שהפכה לרשת חינוך עולמית
+
+`ort-vocational-training-since-1880` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c69** אורט מגדירה את עצמה רשת חינוך עולמית המונחית על ידי ערכים יהודיים.
+  - ציטוט: „ORT is a global education network driven by Jewish values.“
+  - [ORT.org, About ORT](https://ort.org/about-ort/) · שורה 38 · confirmed
+- **c2** אורט הוקמה בסנקט פטרבורג שברוסיה הצארית ב-1880 כדי להקנות מיומנויות תעסוקה ליהודי רוסיה העניים.
+  - ציטוט: „ORT was founded in St. Petersburg, Tsarist Russia, in 1880 to provide employable skills for Russia’s impoverished Jews.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 39 · confirmed
+- **c87** לפי אתר אורט, המייסדים היו ניקולאי בקסט, הברון הוראס גינצבורג ושמואל פוליאקוב.
+  - ציטוט: „Our founders were Nikolai Bakst, Baron Horace Gunzburg, and Samuel Poliakov.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 40 · confirmed
+- **c9** בקסט שכנע את שמואל פוליאקוב, יזם רכבות יהודי, בחשיבות רעיונו.
+  - ציטוט: „persuaded Samuel Poliakov (1837-1888), a Jewish railroad entrepreneur, of the importance of his idea.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 12 · confirmed
+- **c64** לפי האנציקלופדיה היהודית, מאז 1880 סיימו תוכניות אורט יותר משלושה מיליון איש.
+  - ציטוט: „Since its inception in 1880, more than 3,000,000 people have graduated from ort programs worldwide.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 49 · confirmed
+- **c51** לפי אורט, לאחר הקמת מדינת ישראל הפכה אורט למרכיב מרכזי במערכת החינוך במדינה.
+  - ציטוט: „after the founding of the State of Israel, ORT became a key feature in the country’s education system“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 50 · confirmed
+- **c56** מאז ביצעה אורט למעלה מ-350 פרויקטים של פיתוח כלכלי וחברתי ביותר מ-90 מדינות.
+  - ציטוט: „Since that time, ort has carried out over 350 economic and social development projects in more than 90 countries“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 38 · confirmed
+- **c80** ב-2007 הוענק פרס הנשיא, אות ההצטיינות הרוסי הגבוה בחינוך, לבית הספר דה גינצבורג של אורט בסנקט פטרבורג.
+  - ציטוט: „Presidents Prize for ORT St Petersburg Russias highest award for innovation and excellence in education has been presented to the ORT de Gunzburg School in St Petersburg.“
+  - [ORT.org, Milestones in the History of ORT](https://ort.org/?p=6219) · שורה 38 · confirmed
+- **c3** ב-1794 גזרה קתרין הגדולה שרוב היהודים יוגבלו לאזור שנודע כ"תחום המושב".
+  - ציטוט: „In 1794 a decree by Catherine the Great restricted the majority of Jews to an area known as the“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 3 · confirmed
+- **c4** ליהודים נאסר לעזוב את תחום המושב ולהחזיק קרקע מחוצה לו.
+  - ציטוט: „Jews were not allowed to leave the Pale nor to own land outside it“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 3 · confirmed
+- **c5** סוחרים יהודים נוצלו במס כבד פי שניים מזה של לא-יהודים, וצעירים גויסו לצבא לתקופות ארוכות במיוחד.
+  - ציטוט: „Jewish merchants were taxed twice as heavily as non-Jews. Young men were conscripted into the army for excessively long terms.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 3 · confirmed
+- **c24** לפי S1, התנאים הצפופים והחסמים החוקיים הביאו לעוני מעמיק בקרב ארבעה מיליון תושבי תחום המושב.
+  - ציטוט: „Crowded conditions and legal barriers to many kinds of work brought deepening poverty to the four million inhabitants“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 3 · confirmed
+- **c7** הייצור הקפיטליסטי החדש דרש פועלי מפעל ובעלי מלאכה מיומנים, אך ליהודים לא היו הכישורים כי הוחרגו בחוק ממקצועות רבים.
+  - ציטוט: „New capitalist production needed factory workers and skilled craftsmen, but Jews did not have the necessary skills, having been excluded by law from many occupations.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 5 · confirmed
+- **c6** לפי הערכה, כרבע מהיהודים בגיל עבודה לא היה להם מקצוע כלל.
+  - ציטוט: „It has been estimated that about a quarter of the Jewish population of working age had no profession at all.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 6 · confirmed
+- **c8** ניקולאי בקסט, פרופסור לפיזיולוגיה, האמין בתוקף שחינוך והכשרה למקצועות מעשיים הם המפתח להישרדות יהדות רוסיה.
+  - ציטוט: „believed strongly that education and training for practical occupations were the key to the survival of Russian Jewry“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 11 · confirmed
+- **c10** הברון הוראס גינצבורג היה מנהיג נדיב ומכובד של יהדות רוסיה, מייסד הקהילה היהודית בסנקט פטרבורג, ובנה בית כנסת בבירה.
+  - ציטוט: „Baron Horace Gunzburg (1833-1909), a generous and respected leader of Russian Jewry and founder of the St Petersburg Jewish community, who built a synagogue in the capital.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 12 · confirmed
+- **c12** ב-19 בפברואר 1880 פנה שמואל פוליאקוב בעתירה לצאר אלכסנדר השני לרגל 25 שנה לשלטונו.
+  - ציטוט: „On February 19, 1880, Samuel Poliakov addressed a petition to Tsar Alexander II, on the occasion of the 25th anniversary of his reign“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 14 · confirmed
+- **c13** ההיתר להקים ועדה זמנית של אורט ולאסוף כסף ניתן ב-22 במרס.
+  - ציטוט: „Permission for creating an ORT Provisional Committee and to collect money for this purpose was granted on March 22nd.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 14 · confirmed
+- **c14** ב-10 באפריל נשלח מכתב חוזר לקהילות ברחבי רוסיה שהודיע על הקמת הקרן החדשה.
+  - ציטוט: „was sent to communities throughout Russia announcing the establishment of the new fund“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 16 · confirmed
+- **c88** גינצבורג תרם 25,000 רובל משלו לקרן.
+  - ציטוט: „To this, Baron Horace Gunzburg added his own donation of 25,000 roubles.“
+  - [ORT.org, The Origins of ORT](https://ort.org/?p=6283) · שורה 38 · confirmed
+- **c16** לפי S1, תוך חודשיים שלחו 12,457 תורמים ב-40 ערים וכפרים 204,000 רובל.
+  - ציטוט: „In a matter of two months, 12,457 donors in 40 towns and villages had sent in 204,000 roubles“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 16 · confirmed
+- **c17** לפי S5, סך התגובה עמד על 204,000 רובל עד אוקטובר 1880 מ-407 יישובים באימפריה הרוסית.
+  - ציטוט: „bringing the total response of 204,000 roubles by October 1880 from 407 localities in the Russian Empire.“
+  - [ORT.org, The Origins of ORT](https://ort.org/?p=6283) · שורה 38 · confirmed
+- **c19** לפי S13, באיסוף הראשון נצברו בסך הכול 500,000 רובל.
+  - ציטוט: „Bei dieser ersten Sammelaktion kamen insgesamt 500 000 Rubel zusammen.“
+  - [bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe'](https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/) · שורה 5 · confirmed
+- **c11** כוונת המייסדים הייתה לארגן חינוך מקצועי ליהודים ולסייע לבעלי מלאכה בהשגת כלים וחומרים ובפתיחת בתי מלאכה.
+  - ציטוט: „to organise vocational education for Jews, aiding craftsmen in procuring tools and materials and opening workshops“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 13 · confirmed
+- **c20** הוועדה הראשונה של אורט חילקה כסף לבתי ספר יהודיים להכשרה חדשה במלאכה ובחקלאות.
+  - ציטוט: „The first ORT committee distributed money to Jewish schools for new handicraft and agricultural training.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 17 · confirmed
+- **c21** אורט העניקה הלוואות לאומנים ורכשה חלקות קרקע קטנות לעיבוד על ידי משפחות.
+  - ציטוט: „It provided loans to artisans and purchased small tracts of farmland for families to work.“
+  - [World ORT Archive, 'The Birth of ORT'](https://ortarchive.ort.org/establishment) · שורה 17 · confirmed
+- **c22** לפי אתר אורט, בין 1881 ל-1906 גייסה אורט למעלה ממיליון רובל והעניקה הכשרה ידנית ל-25,000 יהודים ב-350 ערים באימפריה הרוסית.
+  - ציטוט: „ORT raises over a million rubles and provides manual training to 25,000 Jews in 350 towns of the Russian Empire“
+  - [ORT.org, Milestones in the History of ORT](https://ort.org/?p=6219) · שורה 38 · confirmed
+- **c25** רק ב-1906 קיבלה אורט אישור חוקי רגיל.
+  - ציטוט: „It was not until 1906 that it received regular legal authorization.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 6 · confirmed
+- **c29** בין 1914 ל-1916 הופעל מבצע רחב היקף שסייע ליהודים נזקקים שגורשו מבתיהם בזמן המלחמה למצוא תעסוקה.
+  - ציטוט: „was launched between 1914 and 1916, helping needy Jews who had been driven out of their homes in wartime to find employment“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 9 · confirmed
+- **c28** במהלך מלחמת העולם הראשונה ואחריה הצילו בתי המלאכה ולשכות האשראי והעבודה של אורט אלפים מרעב ומאבטלה.
+  - ציטוט: „During and after World War I, ORT’s workshops, credit and labour offices saved thousands from starvation and unemployment.“
+  - [World ORT Archive, 'ORT in Russia'](https://ortarchive.ort.org/browse-regions/eastern-europe/russia) · שורה 5 · confirmed
+- **c26** הסכום שנאסף אבד במהפכה של 1917.
+  - ציטוט: „The sum was lost in the 1917 Revolution.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 6 · confirmed
+- **c30** ב-1921 הוקמה אורט בברלין כארגון בינלאומי בשם איחוד אורט העולמי.
+  - ציטוט: „In 1921 ort was established in Berlin as an international organization with the name World ort Union.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 11 · confirmed
+- **c31** ב-1921 הוקם איחוד אורט כדי לתאם גיוס כספים ולפקח על פעילות אורט הגדלה באירופה ומחוצה לה.
+  - ציטוט: „In 1921, the ORT Union (today’s World ORT) was created to coordinate fundraising efforts and to oversee ORT’s growing activities in Europe and elsewhere.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 44 · confirmed
+- **c83** בפולין נאלצו כ-100,000 בעלי מלאכה דוברי יידיש להיבחן בפולנית בלבד, ואורט סיפקה להם קורסים מזורזים.
+  - ציטוט: „ORT sorgte in Schnellkursen für eine fortbildende Berufsausbildung der Betroffenen“
+  - [bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe'](https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/) · שורה 26 · confirmed
+- **c32** אורט הייתה הארגון הראשון בברית המועצות שסייע, החל ב-1922, בשיקום חקלאים יהודים באוקראינה.
+  - ציטוט: „ort was the first organization in the Soviet Union to assist (from 1922) in the rehabilitation of Jewish farmers in the Ukraine“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 12 · confirmed
+- **c33** לפי דוח מ-1934, בברית המועצות הפעילה אורט 67 מושבות חקלאיות עם 3,100 משפחות, כמעט 10,000 איש.
+  - ציטוט: „A report of 1934 shows that in the Soviet Union ort operated 67 agricultural colonies, with 3,100 families or almost 10,000 persons“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 13 · confirmed
+- **c89** בשנות ה-30 עסקה אורט בהתיישבות יהודים באזור האוטונומי היהודי בבירובידזן.
+  - ציטוט: „In the 1930s ORT was involved in the resettlement of Jews in the Jewish Autonomous Region in Birobidzhan.“
+  - [World ORT Archive, 'ORT in Russia'](https://ortarchive.ort.org/browse-regions/eastern-europe/russia) · שורה 10 · confirmed
+- **c34** לפי S2, ב-1938 פג תוקפו של הסכם שיתוף הפעולה של אורט עם השלטונות הסובייטיים ולא חודש.
+  - ציטוט: „In 1938 ORT’s cooperation agreement with the Soviet authorities expired and was not renewed.“
+  - [World ORT Archive, 'ORT in Russia'](https://ortarchive.ort.org/browse-regions/eastern-europe/russia) · שורה 14 · confirmed
+- **c35** לפי S4, הטיהורים של סטלין שמו קץ לפעילות אורט בברית המועצות ב-1938.
+  - ציטוט: „1938 Stalins purges end ORT operations in the Soviet Union.“
+  - [ORT.org, Milestones in the History of ORT](https://ort.org/?p=6219) · שורה 38 · confirmed
+- **c36** לפי S13, סטלין אסר ב-1938 את אורט והגלה את מנהיגיה לסיביר.
+  - ציטוט: „Als Stalin 1938 die ORT-Ge-Seilschaft verbot und ihre Führer nach Sibirien verschleppen ließ“
+  - [bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe'](https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/) · שורה 24 · confirmed
+- **c37** באוקטובר 1933 הועבר משרד אורט לפריז, שהפכה למרכז פליטים לאלפי יהודים גרמנים.
+  - ציטוט: „In October 1933 the office was transferred to Paris, which had become a refugee center for thousands of German Jews.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 16 · confirmed
+- **c90** בשנות ה-30 סייעו קורסי אורט לפליטים יהודים שנמלטו מהנאציזם להתכונן לחיים במדינות אחרות.
+  - ציטוט: „In the 1930s, ORT courses helped Jewish refugees fleeing the rise of Nazism to prepare for life in other countries.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 45 · confirmed
+- **c40** ערב המלחמה ב-1939 הועברו לאנגליה למעלה ממאה תלמידים ושמונה מדריכים של בית הספר להנדסה של אורט בברלין.
+  - ציטוט: „over a hundred pupils and eight instructors of the ORT Berlin Engineer School were transferred to England“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 5 · confirmed
+- **c45** לפי S13, כוח SS פשט על בית הספר של אורט בברלין ב-1943 ורוב הנוכחים גורשו לאושוויץ.
+  - ציטוט: „Der Rest wurde sofort nach Auschwitz deportiert.“
+  - [bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe'](https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/) · שורה 40 · confirmed
+- **c91** בנוסף לזמן מכן, בגטאות פעלה אורט בעיקר בוורשה שבפולין ובקובנה שבליטא.
+  - ציטוט: „The two where ORT was the most active were Warsaw in Poland and Kovno in Lithuania.“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 9 · confirmed
+- **c44** בגטו ורשה, לפי עדות איש צוות של אורט, התאמנו כארבעת אלפים וחמש מאות תלמידים בגילאי 16 עד 60.
+  - ציטוט: „four and a half thousand ORT pupils between the ages of 16 and 60“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 11 · confirmed
+- **c42** בתי המלאכה של אורט בגטו ורשה פעלו עד 18 באפריל 1943, היום שלפני פרוץ מרד גטו ורשה.
+  - ציטוט: „The workshops continued to work until 4pm April 18 1943, the last day before the heroic Warsaw ghetto uprising started“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 12 · confirmed
+- **c41** יעקב אולייסקי, ראש אורט ליטא, הקים בגטו קובנה בית ספר מקצועי לארבעים ילדי הגטו.
+  - ציטוט: „Jacob Oleisky, the head of ORT Lithuania, established a trade school for forty of ghetto’s children.“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 13 · confirmed
+- **c39** בתקופת השואה, לפי אורט, מתאמנים בגטאות קיבלו מנות מזון נוספות ונבחרו לעבודות.
+  - ציטוט: „as our trainees in ghettos received extra food rations and were selected for labor details“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 49 · confirmed
+- **c43** יותר מ-3,000 פליטים יהודים קיבלו הכשרה בבית הספר של אורט בשנגחאי.
+  - ציטוט: „More than 3,000 Jewish refugees obtained training in the ORT school in Shanghai.“
+  - [ORT, DP camps site: ORT's work during WWII](https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/) · שורה 7 · confirmed
+- **c50** באוגוסט 1945 נפתח בית הספר הראשון של אורט במחנה העקורים לנדסברג שבגרמניה.
+  - ציטוט: „In August 1945, the first ORT school was opened in Landsberg DP camp in Germany.“
+  - [USHMM collections, ORT](https://collections.ushmm.org/search/catalog/irn631121) · שורה 38 · confirmed
+- **c47** לפי S11, כרבע מכל העקורים היהודים, כ-80,000 איש, עברו במרכזי ההכשרה של אורט.
+  - ציטוט: „It is estimated that a quarter of all Jewish dps – some 80,000 people – had passed through ort's vocational centers“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 22 · confirmed
+- **c49** לפי S15, אורט הכשירה למעלה מ-80,000 יהודים במחנות עקורים.
+  - ציטוט: „ORT opened vocational schools in several DP camps, training over 80,000 Jews.“
+  - [USHMM collections, ORT](https://collections.ushmm.org/search/catalog/irn631121) · שורה 38 · confirmed
+- **c54** אחרי מלחמת העולם השנייה פנתה אורט לקהילות יהודיות בצפון אפריקה, באיראן ובהודו, שלא יכלו לרכוש מיומנויות לשיפור מצבן.
+  - ציטוט: „Jews in these countries earned a meager living as peddlers and semi-skilled artisans, but had no way of acquiring the necessary skills to improve their situation.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 24 · confirmed
+- **c57** באתיופיה קיבלה אורט ב-1977 אישור לפעול במחוז גונדר.
+  - ציטוט: „In Ethiopia, ORT received permission to operate in the Gondar province in 1977.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 55 · confirmed
+- **c55** ב-1960 ביקשה סוכנות הפיתוח של ארה"ב מאורט העולמית לבצע תוכניות הכשרה טכנית באפריקה.
+  - ציטוט: „in 1960 World ort was asked by the U.S. Agency for International Development (usaid) to undertake technical training programs in Africa.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 37 · confirmed
+- **c58** לפי S2, אורט חזרה לרוסיה ב-1990.
+  - ציטוט: „ORT returned to Russia in 1990“
+  - [World ORT Archive, 'ORT in Russia'](https://ortarchive.ort.org/browse-regions/eastern-europe/russia) · שורה 15 · confirmed
+- **c59** לפי S11, ב-1991, לאחר היעדרות כפויה של 53 שנה, חזרה אורט למולדתה.
+  - ציטוט: „In 1991, after an enforced absence of 53 years, ort was able to return to the country of its birth.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 43 · confirmed
+- **c60** לפי S4, ב-1990 חזרה אורט לרוסיה לאחר היעדרות של 52 שנה, עם חתימה על הסכם עם האקדמיה למדעים ומשרד החינוך.
+  - ציטוט: „1990 ORT returns to Russia after a 52-year absence with the signing of an agreement with the Academy of Sciences and Ministry of Education“
+  - [ORT.org, Milestones in the History of ORT](https://ort.org/?p=6219) · שורה 38 · confirmed
+- **c61** לפי S11, עד 2005 היו 58 בתי ספר ומוסדות חינוך של אורט במדינות חבר העמים והבלטיות, ובהם יותר מ-25,000 תלמידים בשנה.
+  - ציטוט: „By 2005, there were 58 ort schools and educational institutions in the cis and Baltic States serving more than 25,000 students each year“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 44 · confirmed
+- **c75** לפי אורט, מאות מורי אורט אוקראינה המשיכו להעניק שירותי חינוך ליותר מ-3,800 תלמידים בזמן המלחמה.
+  - ציטוט: „Hundreds of dedicated ORT Ukraine teachers continued to provide educational services for more than 3,800 students despite the most challenging circumstances.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 64 · confirmed
+- **c53** לפי האנציקלופדיה היהודית, אורט ישראל היא ארגון ההכשרה המקצועית הגדול בישראל.
+  - ציטוט: „Today, ort Israel is the country's largest vocational training organization“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 29 · confirmed
+- **c63** לפי האנציקלופדיה היהודית, בוגרי אורט מהווים 25 אחוזים מכוח העבודה ההיי-טקי בישראל.
+  - ציטוט: „ort graduates comprise 25 percent of Israel's high-tech workforce.“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 46 · confirmed
+- **c72** מאז 2007 פועלת אורט העולמית בישראל כקדימה מדע ומקדמת הוראת STEM בקהילות מוחלשות בפריפריה הצפונית והדרומית.
+  - ציטוט: „Since 2007, World ORT has operated in Israel as World ORT Kadima Mada“
+  - [ORT.org, Israel page](https://www.ort.org/en/countries/israel/) · שורה 2 · confirmed
+- **c73** אורט העולמית לקחה בעלות על כפר סילבר ב-2016.
+  - ציטוט: „Since World ORT took ownership of the village and its operations in 2016“
+  - [ORT.org, Israel page](https://www.ort.org/en/countries/israel/) · שורה 42 · confirmed
+- **c74** בדימונה הפיקו תלמידי תוכנית הרובוטיקה FIRST הנתמכת על ידי אורט קבוצות זוכות שזכו בפרסים ראשונים בתחרויות בינלאומיות.
+  - ציטוט: „students have embraced the ORT-supported FIRST robotics program and produced winning teams that have taken top prizes at international competitions.“
+  - [ORT.org, Israel page](https://www.ort.org/en/countries/israel/) · שורה 48 · confirmed
+- **c77** בעקבות הטרור ב-7 באוקטובר 2023 תלמידים, מורים ועובדים רבים של קדימה מדע נעקרו מבתיהם בצפון ובדרום.
+  - ציטוט: „meant many World ORT Kadima Mada students, teachers and staff were displaced from their homes in the north and south.“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 66 · confirmed
+- **c65** לפי אורט, ב-2025 היא מציינת 145 שנה כרשת בינלאומית שמהנה יותר מ-350,000 איש.
+  - ציטוט: „ORT celebrates its 145th birthday as an international network of schools, colleges, vocational training programs, and other activities benefitting more than 350,000 people“
+  - [ORT.org, Our History](https://ort.org/about-ort/our-history/) · שורה 67 · confirmed
+- **c67** לפי S9, אורט מחברת תלמידים ב-36 מדינות וב-5 יבשות.
+  - ציטוט: „Today, ORT connects students across 36 countries and 5 continents“
+  - [ORT.org, merger of World ORT and ORT America](https://ort.org/merger) · שורה 38 · confirmed
+- **c78** ב-12 במאי 2021 התחברו אלפי תלמידים ברחבי העולם ביום אורט העולמי.
+  - ציטוט: „On May 12, thousands of students connected online and in their classrooms to mark World ORT Day“
+  - [Jerusalem Post, ORT Day 2021](https://www.jpost.com/diaspora/thousands-of-students-worldwide-connect-on-ort-day-2021-668515) · שורה 3 · confirmed
+- **c82** אלברט איינשטיין כתב שעבודת אורט היא מפעל חיוני להמשך קיום העם היהודי.
+  - ציטוט: „Die Arbeit des ORT bedeutet ein für die Fortexistenz des jüdischen Volkes lebenswichtiges Unternehmen“
+  - [bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe'](https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/) · שורה 30 · confirmed
+- **c23** לפי S4, קבוצה קטנה של יהודים רוסים בולטים ביקשה מהצאר רשות להקים קרן שתסייע להוציא חמישה מיליון יהודים מעוני מחפיר.
+  - ציטוט: „petition Tzar Alexander II for permission to start a fund to help lift Russias five million Jews out of crushing poverty“
+  - [ORT.org, Milestones in the History of ORT](https://ort.org/?p=6219) · שורה 38 · confirmed
+- **c86** לפי S5, חמשת החותמים על המכתב הם שהפכו למייסדים האמיתיים של אורט.
+  - ציטוט: „Those signatories, then, became the real founders of ORT.“
+  - [ORT.org, The Origins of ORT](https://ort.org/?p=6283) · שורה 38 · confirmed
+- **c76** לפי אתר אורט, אורט אוקראינה תומכת ביותר מ-7,000 תלמידים בחמישה בתי ספר של אורט.
+  - ציטוט: „ORT Ukraine supports more than 7,000 students across five ORT schools“
+  - [ORT.org, Where we are](https://ort.org/where-we-are/) · שורה 132 · confirmed
+- **c66** לפי S7, אורט שואפת להבטיח הזדמנות לחיים מלאים ל-84,000 תלמידים ב-47 בתי ספר, אוניברסיטאות ותוכניות הכשרה.
+  - ציטוט: „our 84,000 students in 47 schools, universities, and vocational training programs“
+  - [ORT.org, About ORT](https://ort.org/about-ort/) · שורה 39 · confirmed
+- **c68** לפי האנציקלופדיה היהודית, לאורט גוף תלמידים של כ-270,000 בשנה.
+  - ציטוט: „It has a student body of some 270,000 each year worldwide“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · שורה 49 · confirmed
+- **c93** ב-1937 הותר לסניף הבריטי של אורט לפתוח בית ספר בברלין, אחרי שהובטח שהבוגרים יעזבו את גרמניה.
+  - ציטוט: „That was in April 1937, only after ORT had promised that all the school's graduates would leave Germany“
+  - [World ORT: The last Jewish school in Berlin](https://ort.org/news/the-last-jewish-school-in-berlin/) · שורה 51 · confirmed
+- **c94** ב-1937 הותר לסניף הבריטי של אורט לפתוח בית ספר בברלין, אחרי שהובטח שהבוגרים יעזבו את גרמניה.
+  - ציטוט: „The fact that it was a British-owned school gave ORT Berlin a certain degree of immunity.“
+  - [World ORT: The last Jewish school in Berlin](https://ort.org/news/the-last-jewish-school-in-berlin/) · שורה 52 · confirmed
+- **c97** אורט העולמית רשומה בשווייץ, אבל היא פועלת ממשרדים בלונדון.
+  - ציטוט: „In 1979 ORT moved its administrative office to London, but the headquarters formally remain in Geneva.“
+  - [World ORT Archive: WO Archive document collection](https://ortarchive.ort.org/media-resources/research-guides/wo-archive-document-collection) · שורה 10 · confirmed
+- **c98** כמעט 85,000 איש
+  - ציטוט: „serving approximately 85,000 people in 78 DP camps in Germany.“
+  - [Azrieli Foundation: The Holocaust Survivor Memoirs Program, Displaced Persons Camps](https://memoirs.azrielifoundation.org/exhibits/education-disrupted/displaced-persons-camps/) · שורה 88 · confirmed
+- **c-aud-20261127-1** ב-1961 שלחה אורט צוותים לסקור את החינוך המקצועי באפריקה, בחוזה עם מינהל שיתוף הפעולה הבין-לאומי של ממשלת ארה"ב.
+  - ציטוט: „The surveys have been organized under terms of a contract between ORT and the International Cooperation Administration“
+  - [JTA, American ORT Sends Teams to Africa to Survey Vocational Education, 19 September 1961](https://www.jta.org/archive/american-ort-sends-teams-to-africa-to-survey-vocational-education) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בגזרות מ-1791 ומ-1794 קבעה קתרין הגדולה שרוב היהודים יחיו באזור אחד, שנודע בשם "תחום המושב".
+  - ציטוט: „Most of Western historians (mainly Anglo-Saxon) but also Polish ones refer to December 23rd 1791 as its issue date.“
+  - [Jewish Historical Institute (Warsaw), Anniversary of the Pale of Settlement decree](https://www.jhi.pl/en/articles/anniversary-of-the-pale-settlement-decree,243) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי האנציקלופדיה היהודית, עד 2005 פעלו במדינות חבר העמים ובמדינות הבלטיות 58 בתי ספר ומוסדות של אורט, ולמדו בהם יותר מ-25,000 תלמידים בשנה
+  - ציטוט: „By 2005, there were 58 ort schools and educational institutions in the cis and Baltic States serving more than 25,000 students each year“
+  - [Encyclopedia.com, ORT (Encyclopaedia Judaica)](https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי דף המיזוג באתר אורט: תלמידים ב-36 מדינות וב-5 יבשות
+  - ציטוט: „Today, ORT connects students across 36 countries and 5 continents“
+  - [ORT.org, merger of World ORT and ORT America](https://ort.org/merger) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי דף 'איפה אנחנו' באתר אורט: יותר מ-350,000 איש בשנה ביותר מ-40 מדינות
+  - ציטוט: „benefit more than 350,000 people every year in more than 40 countries“
+  - [ORT.org, Where we are](https://ort.org/where-we-are/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי קרן עזריאלי, כ-85,000 איש ב-78 מחנות עקורים בגרמניה
+  - ציטוט: „serving approximately 85,000 people in 78 DP camps in Germany“
+  - [Azrieli Foundation: The Holocaust Survivor Memoirs Program, Displaced Persons Camps](https://memoirs.azrielifoundation.org/exhibits/education-disrupted/displaced-persons-camps/) · audit 2026-11-27 · confirmed
+
+## מקורות (19)
+
+- **src1** ORT.org, About ORT · organisation · https://ort.org/about-ort/
+- **src2** ORT.org, Our History · organisation · https://ort.org/about-ort/our-history/
+- **src3** World ORT Archive, 'The Birth of ORT' · organisation · https://ortarchive.ort.org/establishment
+- **src4** Encyclopedia.com, ORT (Encyclopaedia Judaica) · reference · https://www.encyclopedia.com/humanities/dictionaries-thesauruses-pictures-and-press-releases/ort
+- **src5** ORT.org, Milestones in the History of ORT · organisation · https://ort.org/?p=6219
+- **src6** ORT.org, The Origins of ORT · organisation · https://ort.org/?p=6283
+- **src7** bpb (Aus Politik und Zeitgeschichte), 'ORT – Hilfe zur Selbsthilfe' · press · https://www.bpb.de/shop/zeitschriften/apuz/archiv/532299/ort-hilfe-zur-selbsthilfe/
+- **src8** World ORT Archive, 'ORT in Russia' · organisation · https://ortarchive.ort.org/browse-regions/eastern-europe/russia
+- **src10** ORT, DP camps site: ORT's work during WWII · organisation · https://dpcamps.ort.org/history/orts-work-during-the-second-world-war/
+- **src11** USHMM collections, ORT · reference · https://collections.ushmm.org/search/catalog/irn631121
+- **src12** ORT.org, Israel page · organisation · https://www.ort.org/en/countries/israel/
+- **src13** ORT.org, merger of World ORT and ORT America · organisation · https://ort.org/merger
+- **src14** Jerusalem Post, ORT Day 2021 · press · https://www.jpost.com/diaspora/thousands-of-students-worldwide-connect-on-ort-day-2021-668515
+- **src15** ORT.org, Where we are · organisation · https://ort.org/where-we-are/
+- **src16** World ORT: The last Jewish school in Berlin · organisation · https://ort.org/news/the-last-jewish-school-in-berlin/
+- **src17** World ORT Archive: WO Archive document collection · organisation · https://ortarchive.ort.org/media-resources/research-guides/wo-archive-document-collection
+- **src18** Azrieli Foundation: The Holocaust Survivor Memoirs Program, Displaced Persons Camps · organisation · https://memoirs.azrielifoundation.org/exhibits/education-disrupted/displaced-persons-camps/
+- **src9001** JTA, American ORT Sends Teams to Africa to Survey Vocational Education, 19 September 1961 · press · https://www.jta.org/archive/american-ort-sends-teams-to-africa-to-survey-vocational-education
+- **src9002** Jewish Historical Institute (Warsaw), Anniversary of the Pale of Settlement decree · organisation · https://www.jhi.pl/en/articles/anniversary-of-the-pale-settlement-decree,243
+
+## תמונות (40)
+
+- **m1** שתי חזיתות של מבנה בבואנוס איירס; על האחת השלט "Asociación ORT Argentina" ועל המגדל הלוגו של ORT.
+  - מקור: https://commons.wikimedia.org/wiki/File:ImagenORT.jpg · Wikimedia Commons · קרדיט: Glutzky · רישיון: CC BY-SA 4.0
+- **m2** צילום ישן בשחור-לבן של בית מלאכה לנגרות בבית הספר של אורט בסוואלקי, ואנשים עומדים ליד שולחנות עבודה.
+  - מקור: https://commons.wikimedia.org/wiki/File:ORT_School._Carpentry_shop_under_the_direction_of_Maftali_Kramarsk.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** מלחי הצי האמריקאי ותלמידים משחקים כדורסל באולם הספורט של בית הספר הימי של אורט באשדוד, 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_05.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m4** תלמידים ומלחים עומדים לתצלום קבוצתי באולם ספורט, ולפניהם צלם; ברקע דגלי ישראל וארה"ב.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_08.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m5** קפיצת פתיחה במשחק כדורסל בין מלחים לתלמידים באולם של בית הספר הימי של אורט באשדוד; ברקע שלט "Welcome".
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_06.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m6** מלחים בחולצות צהובות צובעים משוטים בפרויקט קהילתי בבית הספר הימי של אורט באשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_02.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m7** מלחים ותלמידים יושבים לצד המגרש וצופים במשחק הכדורסל בבית הספר הימי של אורט באשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_04.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m8** צילום ישן בשחור-לבן של בניין בית הספר של אורט בסוואלקי בחורף, ואנשים עומדים ליד הכניסה.
+  - מקור: https://commons.wikimedia.org/wiki/File:ORT_School.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m9** מלח בחולצה צהובה מגרד צבע ממשוט בבית הספר הימי של אורט באשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_01.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m10** מלח ותלמיד נאבקים על הכדור במשחק כדורסל בבית הספר הימי של אורט באשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_07.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m11** מלחים ותלמידים שותלים שתילי ירק בערוגות בפרויקט קהילתי בבית הספר הימי של אורט באשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:USS_Ross_%28DDG_71%29_sailors_visit_the_ORT_Ashdod_Nautical_High_School%2C_2018_03.jpg · Wikimedia Commons · קרדיט: Commander, U.S. Naval Forces Europe-Africa/U.S. 6th Fleet · רישיון: Public domain
+- **m12** מסדרון עם לוקרים ולוחות מודעות בבית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283064295872%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m13** ספרייה עם מדפי ספרים ושולחנות קריאה בבית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283064312294%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m20** בניין לבנים בברוקלין עם שלט Bramson ORT College
+  - מקור: https://commons.wikimedia.org/wiki/File:Bramson_ORT_8105_Bay_Pkwy_Bensonhurst_jeh.jpg · Wikimedia Commons · קרדיט: Jim.henderson · רישיון: CC0
+- **m21** לוח זיכרון בברלין-שרלוטנבורג לציון המשרד הראשון של אורט בבית זה משנת 1921
+  - מקור: https://commons.wikimedia.org/wiki/File:Gedenktafel_Bleibtreustr_34-35_%28Charl%29_ORT.JPG · Wikimedia Commons · קרדיט: OTFW, Berlin · רישיון: CC BY-SA 3.0
+- **m22** הכניסה ל'Home Laure Weil' ולשלט ORT בשטרסבורג, מקום קליטה לנערות יהודיות בשנות ה-30
+  - מקור: https://commons.wikimedia.org/wiki/File:Home_Laure_Weil_%2845534258192%29.jpg · Wikimedia Commons · קרדיט: Valentin R. from France · רישיון: CC0
+- **m24** בניין בשטרסבורג, מבנה בית הספר של אורט, ששימש בעבר מטה של הגסטאפו
+  - מקור: https://commons.wikimedia.org/wiki/File:Strasbourg%2C_11_rue_Sell%C3%A9nick.jpg · Wikimedia Commons · קרדיט: Claude TRUONG-NGOC · רישיון: CC BY-SA 3.0
+- **m25** חזית בית הספר של אורט ברחוב סלניק 14 בשטרסבורג
+  - מקור: https://commons.wikimedia.org/wiki/File:Strasbourg%2C_14_rue_Sell%C3%A9nick.jpg · Wikimedia Commons · קרדיט: Claude TRUONG-NGOC · רישיון: CC BY-SA 3.0
+- **m27** תלמידי אורט עם חולצות World ORT באקדמיית קיץ למיומנויות דיגיטליות בבולגריה, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Summer_school_skills_for_wiki.jpg · Wikimedia Commons · קרדיט: Mhd2883 · רישיון: CC BY-SA 4.0
+- **m28** תעודת סיום קורס מקצועי של אורט בתפירת מחוכים, ז'נבה, 1945
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%94%D7%9B%D7%A9%D7%A8%D7%94_%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99%D7%AA_%D7%9E%D7%98%D7%A2%D7%9D_%D7%A8%D7%A9%D7%AA_%D7%90%D7%95%D7%A8%D7%98%2C_1945.jpg · Wikimedia Commons · קרדיט: Ehud Amir · רישיון: CC BY-SA 4.0
+- **m30** כיתת מחשבים בבית הספר הטכני של אורט, מתחם בלגרנו, בואנוס איירס
+  - מקור: https://commons.wikimedia.org/wiki/File:Aula_%28Orientacion_TIC%29_de_Escuelas_Tecnicas_ORT%2C_sede_Belgrano._Bs_As%2C_Argentina..jpeg · Wikimedia Commons · קרדיט: Florrossetti · רישיון: CC BY-SA 4.0
+- **m31** כיתת ביולוגיה בבית הספר הטכני של אורט, מתחם בלגרנו, עם ציורי קיר של לאמה ופינגווינים
+  - מקור: https://commons.wikimedia.org/wiki/File:Aula_de_Biolog%C3%ADa%2C_Escuela_T%C3%A9cnica_ORT.jpg · Wikimedia Commons · קרדיט: Fscapparone · רישיון: CC BY-SA 4.0
+- **m32** כיתת עיצוב בבית הספר הטכני של אורט, מתחם בלגרנו, עם שולחנות ארוכים וכיסאות אדומים
+  - מקור: https://commons.wikimedia.org/wiki/File:Aula_de_Dise%C3%B1o%2C_Escuela_T%C3%A9cnica_ORT.jpg · Wikimedia Commons · קרדיט: Fscapparone · רישיון: CC BY-SA 4.0
+- **m33** חצר בית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל, ומאחוריה מדבר יהודה
+  - מקור: https://commons.wikimedia.org/wiki/File:MaaleAdeomim_241108_053_%283063486323%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m34** בית הכנסת בבית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283063447139%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m35** חזית המכללה הטכנולוגית לתעופה וחלל של אורט במעלה אדומים
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283063480633%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m36** לובי בבית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל, עם ציורי מטוסים על הקיר
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283064277150%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m37** חצר הכניסה של בית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283064288878%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m38** תלמיד יושב ליד מחשב בחדר מחשבים בבית הספר התיכון של אורט לטכנולוגיית אווירונאוטיקה וחלל
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort_High_School_for_Aviation_Technology_and_Space_%283064294418%29.jpg · Wikimedia Commons · קרדיט: RonAlmog from Israel (ישראל) · רישיון: CC BY 2.0
+- **m39** סטודנטים יושבים בחצר בית הספר לעיצוב של אוניברסיטת ORT אורוגוואי, מונטווידאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Escuela_de_Dise%C3%B1o%2C_Facultad_de_Comunicaci%C3%B3n_y_Dise%C3%B1o%2C_Universidad_ORT_Uruguay.jpg · Wikimedia Commons · קרדיט: Haro-universidad-ort-uruguay · רישיון: CC BY-SA 4.0
+- **m40** דוברת ליד דוכן מול קהל באולם עם שלט ORT, אוניברסיטת ORT אורוגוואי
+  - מקור: https://commons.wikimedia.org/wiki/File:Julissa_Reynoso_en_Uruguay_%2816040886511%29.jpg · Wikimedia Commons · קרדיט: Embajada de los Estados Unidos en Uruguay from Montevideo, Uruguay · רישיון: CC0
+- **m42** בניין אוניברסיטת ORT אורוגוואי בשעת ערב, מואר בין עצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Universidad-ort-uruguay.jpg · Wikimedia Commons · קרדיט: Sebas.mvd · רישיון: CC0
+- **m43** בניין תיכון אורט בערד, ששימש בעבר את חטיבת הביניים ע"ש יגאל אלון
+  - מקור: https://commons.wikimedia.org/wiki/File:Alon_Pano.jpg · Wikimedia Commons · קרדיט: Ynhockey · רישיון: CC BY-SA 3.0
+- **m47** מרכז המו"פ של אורט ע"ש מושינסקי, 2015
+  - מקור: https://commons.wikimedia.org/wiki/File:MoshiBuilding2015.jpg · Wikimedia Commons · קרדיט: Bfweiss · רישיון: CC BY-SA 4.0
+- **m48** המבנה המקורי של תיכון אורט בערד, ומדרגות לכניסה
+  - מקור: https://commons.wikimedia.org/wiki/File:ORT_Arad.jpg · Wikimedia Commons · קרדיט: Ynhockey · רישיון: CC BY-SA 3.0
+- **m49** שלט אורט עם כרזות לשחרור החטופים בהתקנה של אורט בכיכר החטופים, תל אביב, ינואר 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort%27s_installation_in_Hostages_Square_-_Israel%2C_January_2024_01.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m50** כיכר החטופים בתל אביב ובה לוח הכרזות של התקנת אורט, ינואר 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort%27s_installation_in_Hostages_Square_-_Israel%2C_January_2024_07.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m51** לוח הכרזות של תלמידי אורט ISTEAM בכיכר החטופים, תל אביב, ינואר 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Ort%27s_installation_in_Hostages_Square_-_Israel%2C_January_2024_10.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m52** נשים ליד מייבשי שיער בכיתת הכשרה מקצועית של אורט, צילום ישן בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_47044_Ort_vocational_training.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m54** תלמידים מכינים ניסוי למעבורת קולומביה STS-107; על החולצות סמל אורט ישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:STS-107-Students.jpg · Wikimedia Commons · קרדיט: NASA · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m14** סרט של אורט העולמית על עצמה, העוקב אחר 140 שנות חינוך והכשרה ברחבי העולם. · https://www.youtube.com/watch?v=yy49ihS0Yf4 · World ORT
+- **m15** סרט תדמית על רשת בתי הספר אורט בישראל. · https://www.youtube.com/watch?v=bzft3Q1vpCU · Aitsik Tzur - TS productions
+- **m16** קמפיין "דקה לשמונה" של אורט ישראל, שמציג את הרשת כסטארטאפ חינוך בעולם ההייטק. · https://www.youtube.com/watch?v=BES_VHyKA5Y · דקה לשמונה Grey Content
+- **m17** קמפיין "דקה לשמונה" של אורט ישראל על הכשרת עובדים ועובדות לתעשיית המחשוב. · https://www.youtube.com/watch?v=lQSyJrfCRlU · דקה לשמונה Grey Content
+- **m18** סטודנטים במכללת אורט סינגאלובסקי מספרים על הלימודים בה. · https://www.youtube.com/watch?v=QOyLZvtdO6w · לימודים בישראל
+
+## מחלוקות (9)
+
+- כמה יהודים חיו בעוני ברוסיה כשאורט הוקמה?
+  - לפי ארכיון אורט העולמית, העוני העמיק בקרב ארבעה מיליון תושבי תחום המושב ‹c24›
+  - לפי אתר אורט, המייסדים ביקשו לעזור לחמישה מיליון יהודים לצאת מעוני קשה ‹c23›
+- מי היו מייסדי אורט?
+  - לפי אתר אורט (עמוד ראשית אורט), חמשת החותמים על המכתב הם המייסדים האמיתיים ‹c86›
+  - לפי אתר אורט (עמוד ההיסטוריה), המייסדים היו בקסט, גינצבורג ופוליאקוב ‹c87›
+- כמה נאסף במגבית הראשונה ב-1880?
+  - לפי ארכיון אורט העולמית, תוך חודשיים שלחו 12,457 תורמים ב-40 ערים וכפרים 204,000 רובל ‹c16›
+  - לפי אתר אורט, עד אוקטובר 1880 נאספו 204,000 רובל מ-407 יישובים באימפריה הרוסית ‹c17›
+  - לפי מאמר של bpb, במגבית הראשונה נאספו 500,000 רובל ‹c19›
+- למה הסתיימה פעילות אורט בברית המועצות ב-1938?
+  - לפי ארכיון אורט העולמית, הסכם שיתוף הפעולה עם השלטונות פג ולא חודש ‹c34›
+  - לפי אתר אורט, הטיהורים של סטלין שמו קץ לפעילות ‹c35›
+  - לפי מאמר של bpb, סטלין אסר את אורט והגלה את מנהיגיה לסיביר ‹c36›
+- כמה ניצולים הוכשרו במחנות העקורים?
+  - לפי האנציקלופדיה היהודית, כ-80,000 איש, כרבע מכל העקורים היהודים ‹c47›
+  - לפי קרן עזריאלי, כ-85,000 איש ב-78 מחנות עקורים בגרמניה ‹c98, c-aud-20261127-6›
+  - לפי מוזיאון השואה האמריקאי, יותר מ-80,000 יהודים ‹c49›
+- מתי חזרה אורט לרוסיה, ואחרי כמה שנים?
+  - לפי ארכיון אורט העולמית, ב-1990 ‹c58›
+  - לפי האנציקלופדיה היהודית, ב-1991, אחרי 53 שנות היעדרות כפויה ‹c59›
+  - לפי אתר אורט, ב-1990, אחרי 52 שנות היעדרות, בהסכם עם האקדמיה למדעים ומשרד החינוך ‹c60›
+- כמה תלמידים משרתת אורט אוקראינה?
+  - לפי אורט, יותר מ-3,800 תלמידים בזמן המלחמה ‹c75›
+  - לפי אתר אורט, אורט אוקראינה תומכת ביותר מ-7,000 תלמידים בחמישה בתי ספר של אורט, בשני בתי ספר מסונפים לאורט ובשמונה מוסדות לא-יהודיים ברחבי המדינה. ‹c76›
+- כמה תלמידים יש לרשת אורט היום?
+  - לפי אורט, ב-2025 נהנים מהרשת יותר מ-350,000 איש ‹c65›
+  - לפי אתר אורט, 84,000 תלמידים ב-47 בתי ספר, אוניברסיטאות ותוכניות הכשרה ‹c66›
+  - לפי האנציקלופדיה היהודית, כ-270,000 תלמידים בשנה ‹c68›
+- בכמה מדינות פועלת אורט היום?
+  - לפי דף המיזוג באתר אורט: תלמידים ב-36 מדינות וב-5 יבשות ‹c-aud-20261127-4›
+  - לפי דף 'איפה אנחנו' באתר אורט: יותר מ-350,000 איש בשנה ביותר מ-40 מדינות ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הטענה 'ביותר ממאה מדינות' מתייחסת כנראה למצטבר היסטורי; דפי אורט הנוכחיים מציינים כ-36 עד 40 ומעלה מדינות, ולכן צריך לאמת את הנתון מול מקור
+- מחלוקת שנרשמה במחקר: המייסדים: מקורות מונים את בקסט, גינצבורג ופוליאקוב, ואחרים מדגישים בעיקר את פוליאקוב; ההגשה לצאר ב-1880 והאישור החוקי הרגיל רק ב-1906
+- מחלוקת שנרשמה במחקר: נתוני מספר התלמידים והמדינות משתנים בין דפי אורט (36 מדינות / 40+ מדינות / 47 מוסדות)

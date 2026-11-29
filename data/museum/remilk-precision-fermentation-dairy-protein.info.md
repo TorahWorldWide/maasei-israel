@@ -1,0 +1,330 @@
+# דף מידע: רמילק הישראלית מייצרת חלבון חלב אמיתי בשמרים, בלי פרות, והביאה אותו לבתי קפה ומדפים
+
+`remilk-precision-fermentation-dairy-protein` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c1** רמילק נוסדה על ידי המנכ"ל אביב וולף, יזם שעומד מאחורי כמה יוזמות עסקיות וחברתיות, ועל ידי סמנכ"ל הטכנולוגיות אורי כהבי, בעל דוקטורט בביוכימיה.
+  - ציטוט: „The company was founded by CEO Aviv Wolff, an entrepreneur behind several business and social initiatives, and CTO Ori Cohavi, PhD in Biochemistry“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 13 · confirmed
+- **c6** חוקרים לוקחים את רצף הגנים שמכיל את ההוראות לייצור בטא-לקטוגלובולין, חלבון מי גבינה עיקרי, ומחדירים אותו לשמרים.
+  - ציטוט: „Researchers take the genetic sequence containing the instructions for producing beta-lactoglobulin, a major whey protein, and introduce it into yeast.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 54 · confirmed
+- **c7** במיכלי התסיסה השמרים מקבלים סוכר וחומרים מזינים והם מייצרים את החלבון.
+  - ציטוט: „Inside fermentation tanks, where the yeast is supplied with sugar and nutrients, it produces the protein.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 54 · confirmed
+- **c23** ב-27 באפריל 2023 רמילק קיבלה ממשרד הבריאות הישראלי אישור ראשון מסוגו, שאפשר שיווק מוצרי חלב לא-מן-החי בישראל.
+  - ציטוט: „TEL AVIV, Israel, April 27, 2023 /PRNewswire/ -- Remilk, a global leader in the development and production of animal-free dairy protein“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 3 · confirmed
+- **c54** לפי Times of Israel, רמילק קיבלה מרשויות הבריאות בסינגפור ובארה"ב אישורים לייצר ולמכור מוצרי חלב ללא פרות.
+  - ציטוט: „Remilk has received regulatory approvals to produce and sell cow-free milk products from health authorities in Singapore and the United States.“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 34 · confirmed
+- **c58** רמילק היא חברת תסיסה מדויקת ישראלית שמייצרת חלבוני חלב בלי בעלי חיים, והשיקה את New Milk עם גד מחלבות.
+  - ציטוט: „Remilk, an Israel-based precision fermentation company producing dairy proteins without animals, has partnered with Gad Dairies to launch The New Milk“
+  - [FoodBev, Remilk and Gad Dairies launch New Milk in Israel](https://www.foodbev.com/post301/remilk-and-gad-dairies-launch-precision-fermented-new-milk-in-israel) · שורה 2 · confirmed
+- **c59** New Milk הוא חלב דל סוכר וללא לקטוז עם חלבוני חלב רקומביננטיים שיוצרו במיכלי תסיסה ולא מפרות.
+  - ציטוט: „Israeli startup Remilk has partnered with family-owned dairy firm Gad Dairies to launch New Milk, a low-sugar, lactose-free milk featuring recombinant dairy proteins made in fermentation tanks“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 2 · confirmed
+- **c67** לפי Ynet, עד יוני 2026 נמכרו כ-600 אלף בקבוקים בהכנסות של כ-7 מיליון שקל.
+  - ציטוט: „By June 2026, approximately 600,000 bottles had already been sold, generating around NIS 7 million in revenue“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 60 · confirmed
+- **c4** לפי Times of Israel, רמילק מייצרת חלבוני חלב בתהליך תסיסה מבוסס שמרים.
+  - ציטוט: „Founded in 2019, Remilk produces milk proteins via a yeast-based fermentation process that renders them“
+  - [Times of Israel, אישור משרד הבריאות לרמילק, 2023](https://www.timesofisrael.com/israels-remilk-gets-first-regulatory-permit-in-israel-to-sell-cow-free-milk/) · שורה 9 · confirmed
+- **c69** וולף נכנס ליזמות אחרי שמונה שנות שירות כקצין ביחידה צבאית מובחרת וקריירה בסייבר.
+  - ציטוט: „Wolff entered entrepreneurship after eight years of service as an officer in an elite military unit and a career in cybersecurity“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 47 · confirmed
+- **c70** לוולף יש קשר אישי לחלב: סבו היה מגדל פרות חלב.
+  - ציטוט: „Milk also had a personal connection for him: his grandfather was a dairy farmer“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 47 · confirmed
+- **c71** וולף וכהבי היו בקבוצה הראשונה של תוכנית האקסלרטור JumpTAU במרכז היזמות של אוניברסיטת תל אביב.
+  - ציטוט: „The two joined the first cohort of the JumpTAU accelerator program at Tel Aviv University“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 51 · confirmed
+- **c72** וולף הציב מטרה שאפתנית: אם החברה תשחזר טעם, ערך תזונתי ותפקוד במחיר סביר, השימוש בפרה ייגמר.
+  - ציטוט: „he was already setting a far more ambitious goal: if the company could reproduce taste, nutritional value and functionality at an affordable price“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 53 · confirmed
+- **c40** לפי Green Queen, האמריקאים שותים כיום כ-40% פחות חלב מאשר בשנות ה-70.
+  - ציטוט: „Americans drink nearly 40 percent less milk today than they did in the 1970s.“
+  - [Green Queen, Remilk second to earn US GRAS status](https://www.greenqueen.com.hk/remilk-u-s-gras-status/) · שורה 14 · confirmed
+- **c41** לפי Green Queen, אי-סבילות ללקטוז נפוצה במיוחד בקהילות שחורות ואסייתיות וכן אצל יהודים אשכנזים.
+  - ציטוט: „One of the biggest reasons for the shift is lactose intolerance, which is extremely common in Black and Asian communities as well for Ashkenazi Jews, among other groups.“
+  - [Green Queen, Remilk second to earn US GRAS status](https://www.greenqueen.com.hk/remilk-u-s-gras-status/) · שורה 14 · confirmed
+- **c33** לפי רמילק, המוצרים הם חלב אמיתי שנוצר בלי פרות וללא לקטוז, כולסטרול, אנטיביוטיקה והורמוני גדילה.
+  - ציטוט: „real dairy made without cows and free of lactose, cholesterol, antibiotics and growth hormones“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 3 · confirmed
+- **c44** לפי רמילק, התהליך שלה מפיק 97% פחות פליטות, דורש אחוז אחד מהקרקע, ארבעה אחוזים מהמזון לבעלי חיים ופחות מעשרה אחוזים מהמים.
+  - ציטוט: „Remilk says its dairy produces 97 percent fewer emissions than conventional, requires only one percent of the land, four percent of the feedstock, and less than ten percent of the water.“
+  - [Green Queen, Remilk second to earn US GRAS status](https://www.greenqueen.com.hk/remilk-u-s-gras-status/) · שורה 18 · confirmed
+- **c5** רמילק יוצרת מחדש את חלבוני החלב בכך שהיא לוקחת את הגנים שמקודדים להם ומחדירה אותם למיקרוב חד-תאי.
+  - ציטוט: „Remilk recreates the milk proteins by taking the genes that encode them and inserting them into a single-cell microbe“
+  - [Times of Israel, אישור משרד הבריאות לרמילק, 2023](https://www.timesofisrael.com/israels-remilk-gets-first-regulatory-permit-in-israel-to-sell-cow-free-milk/) · שורה 9 · confirmed
+- **c10** לפי מכתב ה-FDA, זן השמרים הונדס באמצעות קסטת ביטוי עם רצף גן מסונתז שמקודד לבטא-לקטוגלובולין זהה לזה של פרה ביתית.
+  - ציטוט: „an expression cassette carrying a de novo synthesized, codon-optimized gene sequence that encodes β-lactoglobulin identical to bovine β-lactoglobulin from domestic cow (Bos taurus)“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 6 · confirmed
+- **c9** לפי מכתב ה-FDA, החלבון מופרש למצע התסיסה ואז מופרד מהביומסה בסדרת שלבי סינון.
+  - ציטוט: „The β-lactoglobulin is secreted into the fermentation medium and then separated from the biomass by series of filtration steps“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 6 · confirmed
+- **c8** את החלבון מפרידים מהשמרים, מסננים ומייבשים לאבקה שאפשר להשתמש בה לגיבוש מגוון מוצרים.
+  - ציטוט: „The protein is then separated from the yeast, filtered and dried into a powder that can be used to formulate a variety of products.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 54 · confirmed
+- **c30** לדברי כהבי, הישג צוות המחקר של רמילק הוא הפיכת טכנולוגיה שמשמשת עשורים לייצור כמויות קטנות של רכיבי מזון כמו ויטמינים ואנזימים לייצור בקנה מידה גדול.
+  - ציטוט: „converting a technology that has been used for decades to create components for the food industry such as vitamins and enzymes in small quantities“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 10 · confirmed
+- **c77** לפי Green Queen, סבב סדרה B של 120 מיליון דולר התקיים בינואר.
+  - ציטוט: „The news followed its $120 million Series B raise in January.“
+  - [Green Queen, Remilk second to earn US GRAS status](https://www.greenqueen.com.hk/remilk-u-s-gras-status/) · שורה 5 · confirmed
+- **c27** לפי AgFunderNews, רמילק גייסה 150 מיליון דולר, תכננה במקור מתקן תסיסה גדול בדנמרק וכעת עובדת עם יצרני חוזה בצפון אמריקה ובאסיה.
+  - ציטוט: „The firm—which has raised $150 million to date—had originally planned to build its own large-scale precision fermentation facility in Denmark“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 10 · confirmed
+- **c64** לפי Ynet, התוכנית למתקן הענק בדנמרק הוקפאה והחברה העדיפה להשתמש בקיבולת ייצור קיימת באירופה.
+  - ציטוט: „but that plan was put on hold and the company opted instead to use existing production capacity in Europe“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 58 · confirmed
+- **c65** לפי Ynet, החלבון מיוצר אצל יצרן צד שלישי בספרד וההפצה בישראל נשענת על התשתית של גד.
+  - ציטוט: „with the protein manufactured through a third-party producer in Spain and distribution in Israel relying on Gad’s infrastructure“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 59 · confirmed
+- **c17** ה-FDA קיבל את הבקשה מטעם רמילק ב-8 במרץ 2022 ורשם אותה ב-30 ביוני 2022.
+  - ציטוט: „We received the notice that you submitted on behalf of Remilk Ltd. (Remilk) on March 8, 2022, and filed it on June 30, 2022.“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 2 · confirmed
+- **c14** הבקשה לרשות ה-FDA התייחסה לשימוש בחלבון כמקור חלבון ברמות של 5 עד 35% במזון.
+  - ציטוט: „as a source of protein at levels ranging from 5 to 35% in food“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 2 · confirmed
+- **c16** רמילק הגישה ל-FDA תוצאות ניתוח של שלוש אצוות לא עוקבות כדי להראות שאפשר לייצר חלבון העומד במפרטים.
+  - ציטוט: „Remilk provides the results from the analyses of three non-consecutive batches“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 6 · confirmed
+- **c11** לפי רמילק כפי שצוטטה במכתב ה-FDA, אורגניזם הייצור אינו מכיל גנים לעמידות לאנטיביוטיקה או אלמנטים גנטיים ניידים.
+  - ציטוט: „Remilk states that the production organism does not contain any antibiotic resistance genes or mobile genetic elements“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 6 · confirmed
+- **c12** לפי רמילק, כל חלבוני השמרים נמצאים במוצר הסופי בכמויות נמוכות (פחות מ-0.15%) ואין סבירות שיסכנו צרכנים.
+  - ציטוט: „Remilk states that all of the yeast proteins are present in low amounts (<0.15%) and are unlikely to pose a risk to consumers.“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 8 · confirmed
+- **c18** ה-FDA כתב שאין לו שאלות בשלב זה בנוגע למסקנת רמילק.
+  - ציטוט: „we have no questions at this time regarding Remilk“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 12 · confirmed
+- **c46** שנתיים לפני כן, פרפקט דיי הקליפורנית הייתה הראשונה שקיבלה מעמד GRAS לבטא-לקטוגלובולין מתסיסה מדויקת.
+  - ציטוט: „Two years after California-based Perfect Day became the first company to earn GRAS status for its precision fermentation β-lactoglobulin“
+  - [Green Queen, Remilk second to earn US GRAS status](https://www.greenqueen.com.hk/remilk-u-s-gras-status/) · שורה 3 · confirmed
+- **c20** לפי גלובס, רמילק היא החברה הישראלית הראשונה במגזר תחליפי החלב שקיבלה אישור FDA.
+  - ציטוט: „Remilk produces animal-free dairy-identical milk proteins through precision fermentation and is the first Israeli company in the dairy alternatives sector to obtain FDA approval.“
+  - [Globes, אישור FDA לרמילק, 2023](https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-wins-fda-approval-1001414484) · שורה 41 · confirmed
+- **c31** לדברי אביב וולף, האישור הוא רגע מכונן לרמילק, לתעשיית החלבונים החלופיים ולמדינת ישראל.
+  - ציטוט: „This is a defining moment, not only for Remilk, but for the entire global alternative protein industry and the state of Israel, one of the first in the world to recognize the significance of precision fermentation“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 9 · confirmed
+- **c32** ראש הממשלה נתניהו אמר בהודעה שפיתוח הטכנולוגיה יוביל לחיזוק כלכלי, ביטחון תזונתי, התמודדות עם משבר האקלים ורווחת בעלי חיים.
+  - ציטוט: „The development of this technology will lead to the economic strengthening of Israel, food security, better dealing with climate change and the welfare of animals“
+  - [Times of Israel, אישור משרד הבריאות לרמילק, 2023](https://www.timesofisrael.com/israels-remilk-gets-first-regulatory-permit-in-israel-to-sell-cow-free-milk/) · שורה 26 · confirmed
+- **c28** רמילק הכריזה על הסכם מסחרי רחב היקף עם החברה המרכזית להפצת משקאות (CBC), הזכיינית הבלעדית של קוקה-קולה בישראל.
+  - ציטוט: „announced a large-scale commercial agreement with the Central Bottling Company (CBC Group), the exclusive Israeli franchisee of Coca-Cola, and one of the largest food companies in Israel“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 8 · confirmed
+- **c29** לפי FoodNavigator, ההסכם עם CBC הוכרז ביולי 2022.
+  - ציטוט: „The agreement with CBC Group was announced in July 2022“
+  - [FoodNavigator, 28.4.2023](https://www.foodnavigator.com/Article/2023/04/28/a-defining-moment-remilk-s-cow-free-milk-protein-secures-israeli-approval/) · שורה 9 · confirmed
+- **c48** רמילק הודיעה על שותפות עם גד מחלבות להכנסת מוצריה למדפים.
+  - ציטוט: „it had partnered with Gad Dairies to start putting its products on shelves“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 7 · confirmed
+- **c50** לפי Times of Israel, המוצרים מכילים 75% פחות סוכר מחלב רגיל ומועשרים בסידן ובוויטמינים.
+  - ציטוט: „The products contain 75% less sugar than regular cow-produced milk and are fortified with calcium and vitamins.“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 23 · confirmed
+- **c60** ל-New Milk יש פחות חלבון מחלב רגיל והוא ללא קזאין.
+  - ציטוט: „While New Milk has less protein than regular milk (and no casein)“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 7 · confirmed
+- **c57** המוצר יצא לדרך בבתי קפה, מסעדות ומלונות בישראל, עם השקות קמעונאיות שנקבעו לינואר 2026.
+  - ציטוט: „The product is rolling out this week across cafés, restaurants and hotels in Israel, with retail launches scheduled for January 2026.“
+  - [FoodBev, Remilk and Gad Dairies launch New Milk in Israel](https://www.foodbev.com/post301/remilk-and-gad-dairies-launch-precision-fermented-new-milk-in-israel) · שורה 11 · confirmed
+- **c61** לפי AgFunderNews, New Milk יימכר במחיר פרמיה בדומה לתחליפי חלב צמחיים או למוצרי חלב פרימיום כמו Fairlife.
+  - ציטוט: „New Milk will sell at a premium that puts it on par with alt-dairy products such as plant-based milks or premium dairy products such as Fairlife.“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 18 · confirmed
+- **c52** הסקר מצא ש-66% מהישראלים שומרים על הפרדה בין בשר לחלב, בהתאם לדיני הכשרות.
+  - ציטוט: „found that 66% of Israelis maintain separation between meat and dairy (in accordance with kosher dietary laws)“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 31 · confirmed
+- **c53** לדברי אביב וולף, המוצרים הם בשורה לצרכנים שומרי כשרות שיכולים לשתות קפה עם חלב פרווה אחרי ארוחה בשרית.
+  - ציטוט: „Our new milk products are good news for many consumers who keep kosher and can now drink coffee with parve milk after a meat meal“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 33 · confirmed
+- **c39** לפי FoodNavigator, המכשולים בדרך לתיעוש הם גיוס השקעות, הגדלת הייצור וקבלת אישורים רגולטוריים.
+  - ציטוט: „One is investment; another is finding a way to scale production up, and a third is gaining regulatory approvals.“
+  - [FoodNavigator, 28.4.2023](https://www.foodnavigator.com/Article/2023/04/28/a-defining-moment-remilk-s-cow-free-milk-protein-secures-israeli-approval/) · שורה 5 · confirmed
+- **c63** לפי AgFunderNews, קרנות הון סיכון היססו לממן פרויקטים גדולים ובנקים לא רצו לממן טכנולוגיה שטרם הוכחה בשוק.
+  - ציטוט: „VC funds have proved reluctant to fund large-scale capex projects and banks have been unwilling to finance technology that has not yet been proven in the marketplace“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 26 · confirmed
+- **c66** לפי Ynet, שותפות מתוכננת עם חברת החלב הישראלית טרה לא יצאה בסופו של דבר אל הפועל.
+  - ציטוט: „A planned partnership with Israeli dairy company Tara also ultimately did not move forward.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 59 · confirmed
+- **c56** החברה מנהלת מגעים להתחיל למכור בארה"ב.
+  - ציטוט: „The company is also in talks to begin selling in the US.“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 10 · confirmed
+- **c68** לפי Ynet, נכון לאוגוסט 2026 טרם הוכרזה השקה מסחרית מלאה בארה"ב.
+  - ציטוט: „As of August 2026, a full commercial launch in the United States has yet to be announced.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 61 · confirmed
+- **c62** לדברי וולף, גם לפני הגעה להיקף ייצור גדול החברה רואה מרווחי גידול חיוביים בגלל יעילות התהליך.
+  - ציטוט: „But even before this scale, we are seeing high positive growth margins with products that are very competitively priced because of the high efficiency of our process.“
+  - [AgFunderNews, New Milk signals new phase for recombinant dairy](https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product) · שורה 13 · confirmed
+- **c73** לפי Ynet, כיוון שזה חלבון חלב אמיתי, המוצרים אינם מתאימים לאלרגיים לחלב, אף שהם נטולי לקטוז ובעלי תעודת כשרות פרווה.
+  - ציטוט: „because this is real milk protein, the products are not suitable for people with milk allergies, even though they are lactose-free and have received pareve kosher certification“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl) · שורה 57 · confirmed
+- **c74** לדברי דוברת רמילק ברברה מרקס, המוצר בטוח לאי-סבילים ללקטוז אך אינו מתאים לאלרגיים לחלב.
+  - ציטוט: „According to spokeswoman Barbara Marks, Remilk is safe for people who are lactose intolerant but it is not for people who are allergic to dairy.“
+  - [JNS, 'Cowless' Remilk gets Health Ministry approval, 2023](https://www.jns.org/cowless-remilk-gets-health-ministry-approval/) · שורה 22 · confirmed
+- **c13** לפי ה-FDA, החלבון מחייב סימון אלרגן על התווית משום שהוא מכיל חלבון שמקורו בחלב.
+  - ציטוט: „requires labeling under the FD&C Act because it contains protein derived from milk“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 10 · confirmed
+- **c15** לפי רמילק, החלבון אינו מיועד לשימוש בפורמולה לתינוקות או במוצרים שבסמכות משרד החקלאות האמריקאי.
+  - ציטוט: „is not intended for use in infant formula or in any products under the jurisdiction of the U.S. Department of Agriculture“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 2 · confirmed
+- **c80** ה-FDA ציין שלא בחן אם סעיף 301(ll) לחוק או פטורים ממנו חלים על מזונות עם החלבון.
+  - ציטוט: „we did not consider whether section 301(ll) or any of its exemptions apply to foods containing β-lactoglobulin“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 10 · confirmed
+- **c25** לפי רמילק, החברה גייסה עד כה יותר מ-130 מיליון דולר.
+  - ציטוט: „Remilk has raised more than $130M to date and signed deals with leading players in the global food industry.“
+  - [Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023](https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel) · שורה 8 · confirmed
+- **c26** לפי אורי כהבי, הפיתוח במעבדה בישראל דרש חמש שנים ו-150 מיליון דולר השקעה.
+  - ציטוט: „which is something that required five years of developing at our R&D lab in Israel and $150 million in investment“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 21 · confirmed
+- **c21** לפי גלובס ביוני 2022, רמילק קיבלה מה-FDA אישור GRAS עצמי המאפשר לה לשווק בארה"ב.
+  - ציטוט: „has received self-affirmed GRAS (generally recognized as safe) approval from the US Food and Drug Administration (FDA), allowing it to market its products in the US“
+  - [Globes, אישור FDA לרמילק, 2023](https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-wins-fda-approval-1001414484) · שורה 41 · confirmed
+- **c19** מכתב ה-FDA נושא חתימה דיגיטלית של סוזן קרלסון עם תאריך 15 בפברואר 2023.
+  - ציטוט: „Digitally signed by Susan J. Carlson -5 Date: 2023.02.1511:14:37“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · שורה 12 · confirmed
+- **c78** לפי Times of Israel, רמילק יושבת בנס ציונה.
+  - ציטוט: „Founded in 2019, Ness Ziona-based Remilk produces animal-free milk proteins via a yeast-based fermentation process“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 24 · confirmed
+- **c79** לפי JNS, רמילק יושבת ברחובות.
+  - ציטוט: „The Rehovot-based Remilk company, a prominent player in developing and manufacturing dairy protein without animal involvement“
+  - [JNS, 'Cowless' Remilk gets Health Ministry approval, 2023](https://www.jns.org/cowless-remilk-gets-health-ministry-approval/) · שורה 7 · confirmed
+- **c37** לפי Research and Markets כפי שצוטטה ב-Times of Israel ב-2023, שוק תחליפי החלב צפוי לגדול מכ-26 מיליארד דולר ב-2022 ל-66.9 מיליארד דולר עד 2030.
+  - ציטוט: „Remilk operates in the dairy alternatives market, which is expected to grow from about $26 billion in 2022 to $66.9 billion by 2030, according to a“
+  - [Times of Israel, אישור משרד הבריאות לרמילק, 2023](https://www.timesofisrael.com/israels-remilk-gets-first-regulatory-permit-in-israel-to-sell-cow-free-milk/) · שורה 21 · confirmed
+- **c38** לפי Research and Markets כפי שצוטטה ב-Times of Israel בהמשך, שוק תחליפי החלב צפוי לגדול מכ-32 מיליארד דולר ב-2024 ל-57 מיליארד דולר עד 2030.
+  - ציטוט: „The dairy alternative market is expected to grow from about $32 billion in 2024 to $57 billion by 2030, according to a“
+  - [Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל](https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/) · שורה 37 · confirmed
+- **c81** רמילק היא חברה ישראלית שנוסדה ב-2019 על ידי היזם אביב וולף והביוכימאי ד"ר אורי כהבי.
+  - ציטוט: „Founded in 2019, Remilk produces milk proteins via a yeast-based fermentation process.“
+  - [The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark](https://www.timesofisrael.com/israels-remilk-to-open-worlds-largest-facility-for-cow-free-milk-in-denmark/) · שורה 8 · confirmed
+- **c82** רמילק היא חברה ישראלית שנוסדה ב-2019 על ידי היזם אביב וולף והביוכימאי ד"ר אורי כהבי.
+  - ציטוט: „His partner Cohavi has a PhD in protein biochemistry from the Weizmann Institute of Science.“
+  - [The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark](https://www.timesofisrael.com/dont-have-a-cow-israels-remilk-serves-up-dairy-products-made-without-animals/) · שורה 29 · confirmed
+- **c83** מאז: 2019
+  - ציטוט: „Founded in 2019, Remilk produces milk proteins via a yeast-based fermentation process.“
+  - [The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark](https://www.timesofisrael.com/israels-remilk-to-open-worlds-largest-facility-for-cow-free-milk-in-denmark/) · שורה 8 · confirmed
+- **c84** אישורים: ארה"ב, סינגפור, ישראל, קנדה
+  - ציטוט: „similar permits from health authorities in Israel, Singapore and the United States“
+  - [The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada](https://www.timesofisrael.com/israels-remilk-secures-regulatory-nod-for-sale-of-cow-free-dairy-in-canada/) · שורה 7 · confirmed
+- **c85** אישורים: ארה"ב, סינגפור, ישראל, קנדה
+  - ציטוט: „Health Canada has notified Remilk that it has no objection to the food use of β-lactoglobulin protein“
+  - [The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/b-lactoglobulin-protein-komagataella-phaffii-yrmk-66/document.html) · שורה 16 · confirmed
+- **c86** ב-2019 הם הקימו את רמילק.
+  - ציטוט: „Founded in 2019, Remilk produces milk proteins via a yeast-based fermentation process.“
+  - [The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark](https://www.timesofisrael.com/israels-remilk-to-open-worlds-largest-facility-for-cow-free-milk-in-denmark/) · שורה 8 · confirmed
+- **c87** רמילק גם מעריכה שהתהליך שלה משתמש בחלק קטן בלבד מהקרקע, מהמים ומהפליטות של חלב רגיל.
+  - ציטוט: „Remilk estimates its process uses one percent of the land, four percent of the greenhouse gas emissions,“
+  - [VegNews: The World's Largest Animal-Free Dairy Factory Will Make As Much Milk Protein as 50,000 Cows](https://vegnews.com/animal-free-dairy-factory-remilk) · שורה 6 · confirmed
+- **c90** בתחילת 2024 הגיע אישור גם מ-Health Canada.
+  - ציטוט: „announced today it has received Health Canada's "Letter of No Objection"“
+  - [Remilk via Canada Newswire: Remilk makes history as first animal-free milk protein greenlit for use in Canada (Feb. 5, 2024)](https://www.newswire.ca/news-releases/remilk-makes-history-as-first-animal-free-milk-protein-greenlit-for-use-in-canada-892703460.html) · שורה 2 · confirmed
+- **c91** בתחילת 2024 הגיע אישור גם מ-Health Canada.
+  - ציטוט: „Health Canada has notified Remilk that it has no objection to the food use of β-lactoglobulin protein“
+  - [The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/b-lactoglobulin-protein-komagataella-phaffii-yrmk-66/document.html) · שורה 16 · confirmed
+- **c92** לפי הערכת רמילק: 1% מהקרקע, 4% מהפליטות ו-5% מהמים
+  - ציטוט: „its process uses one percent of the land, four percent of the greenhouse gas emissions, and five percent of the water“
+  - [VegNews: The World's Largest Animal-Free Dairy Factory Will Make As Much Milk Protein as 50,000 Cows](https://vegnews.com/animal-free-dairy-factory-remilk) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי מכתב ה-FDA, הוא כבר השיב ב-25 במרץ 2020 שאין לו שאלות על הודעת GRAS קודמת לבטא-לקטוגלובולין מתסיסה, של פרפקט דיי הקליפורנית, כמעט שלוש שנים לפני המכתב לרמילק.
+  - ציטוט: „responded in a letter dated March 25, 2020“
+  - [FDA, GRAS Notice GRN 001056, מכתב 'No Questions'](https://www.fda.gov/media/168464/download) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ביוני 2022 הודיעה רמילק שקיבלה מעמד GRAS עצמי (self-affirmed), כלומר קביעה של החברה עצמה ולא אישור של ה-FDA.
+  - ציטוט: „has obtained self-affirmed GRAS“
+  - [Remilk via PR Newswire, Remilk Secures Self-Affirmed GRAS for Non-Animal, Real Dairy Protein, June 7, 2022](https://www.prnewswire.com/news-releases/remilk-secures-self-affirmed-gras-for-non-animal-real-dairy-protein-301563065.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** בינואר 2022 השלימה רמילק סבב סדרה B של 120 מיליון דולר.
+  - ציטוט: „has completed a $120 million Series B financing round“
+  - [Globes, Israeli cultivated dairy co Remilk raises $120m, January 6, 2022](https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-raises-120m-1001397611) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** במיכלי התסיסה השמרים גדלים, ולפי Health Canada מוסיפים להם מתנול וגליצרול כדי שייצרו את החלבון ויפרישו אותו.
+  - ציטוט: „Methanol and glycerol are added to induce“
+  - [The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada](https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/b-lactoglobulin-protein-komagataella-phaffii-yrmk-66/document.html) · audit 2026-11-27 · confirmed
+
+## מקורות (19)
+
+- **src1** Remilk, אתר החברה, הודעה על אישור משרד הבריאות, 2023 · organisation · https://www.remilk.com/newsroom/historic-achievement-remilk-becomes-first-company-to-secure-regulatory-approval-for-animal-free-proteins-in-israel
+- **src3** Ynetnews, פריצות דרך · press · https://www.ynetnews.com/tech-and-digital/article/sy004t29ogl
+- **src4** Times of Israel, חלב מהמעבדה מגיע למדפים ולבתי קפה בישראל · press · https://www.timesofisrael.com/lab-grown-milk-set-to-start-pouring-into-israeli-dairy-aisles-cafes/
+- **src5** FoodBev, Remilk and Gad Dairies launch New Milk in Israel · press · https://www.foodbev.com/post301/remilk-and-gad-dairies-launch-precision-fermented-new-milk-in-israel
+- **src6** AgFunderNews, New Milk signals new phase for recombinant dairy · press · https://agfundernews.com/new-milk-signals-new-phase-for-recombinant-dairy-says-remilk-it-doesnt-look-like-another-alternative-product
+- **src7** Times of Israel, אישור משרד הבריאות לרמילק, 2023 · press · https://www.timesofisrael.com/israels-remilk-gets-first-regulatory-permit-in-israel-to-sell-cow-free-milk/
+- **src8** Green Queen, Remilk second to earn US GRAS status · press · https://www.greenqueen.com.hk/remilk-u-s-gras-status/
+- **src9** FDA, GRAS Notice GRN 001056, מכתב 'No Questions' · official · https://www.fda.gov/media/168464/download
+- **src10** Globes, אישור FDA לרמילק, 2023 · press · https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-wins-fda-approval-1001414484
+- **src11** FoodNavigator, 28.4.2023 · press · https://www.foodnavigator.com/Article/2023/04/28/a-defining-moment-remilk-s-cow-free-milk-protein-secures-israeli-approval/
+- **src12** JNS, 'Cowless' Remilk gets Health Ministry approval, 2023 · press · https://www.jns.org/cowless-remilk-gets-health-ministry-approval/
+- **src13** The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark · press · https://www.timesofisrael.com/israels-remilk-to-open-worlds-largest-facility-for-cow-free-milk-in-denmark/
+- **src14** The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark · press · https://www.timesofisrael.com/dont-have-a-cow-israels-remilk-serves-up-dairy-products-made-without-animals/
+- **src15** The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada · press · https://www.timesofisrael.com/israels-remilk-secures-regulatory-nod-for-sale-of-cow-free-dairy-in-canada/
+- **src16** The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada · press · https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/b-lactoglobulin-protein-komagataella-phaffii-yrmk-66/document.html
+- **src17** VegNews: The World's Largest Animal-Free Dairy Factory Will Make As Much Milk Protein as 50,000 Cows · press · https://vegnews.com/animal-free-dairy-factory-remilk
+- **src18** Remilk via Canada Newswire: Remilk makes history as first animal-free milk protein greenlit for use in Canada (Feb. 5, 2024) · press · https://www.newswire.ca/news-releases/remilk-makes-history-as-first-animal-free-milk-protein-greenlit-for-use-in-canada-892703460.html
+- **src9001** Remilk via PR Newswire, Remilk Secures Self-Affirmed GRAS for Non-Animal, Real Dairy Protein, June 7, 2022 · organisation · https://www.prnewswire.com/news-releases/remilk-secures-self-affirmed-gras-for-non-animal-real-dairy-protein-301563065.html
+- **src9002** Globes, Israeli cultivated dairy co Remilk raises $120m, January 6, 2022 · press · https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-raises-120m-1001397611
+
+## תמונות (10)
+
+- **m6** מפה עולמית של התפלגות אי-סבילות ללקטוז; כהה יותר מציין שכיחות גבוהה יותר
+  - מקור: https://commons.wikimedia.org/wiki/File:Laktoseintoleranz.png · Wikimedia Commons · קרדיט: w:de:User:Rainer Zenz · רישיון: Public domain
+- **m7** בקבוק חלב נטול לקטוז של מייג'י בטעם שוקולד מריר, כפי שנמכר בבנגקוק
+  - מקור: https://commons.wikimedia.org/wiki/File:Lactose-free_milk%2C_BKK%2C_2021-09-30.jpg · Wikimedia Commons · קרדיט: 21janvier1793 · רישיון: CC0
+- **m8** מכלי חלב נטול לקטוז של מייג'י על מדף בבנגקוק, תאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Lactose-free_milk%2C_BKK%2C_2021-10-01.jpg · Wikimedia Commons · קרדיט: 21janvier1793 · רישיון: CC0
+- **m9** מוצרי מחלבות גד על מדף קירור בחנות
+  - מקור: https://commons.wikimedia.org/wiki/File:Gad_dairies_products.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m10** משאית חלוקה של מחלבות גד ברחוב
+  - מקור: https://commons.wikimedia.org/wiki/File:Gad_delivery_truck.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m11** משאית קוקה-קולה של החברה המרכזית להפצת משקאות פורקת סחורה באשדוד, יולי 2025
+  - מקור: https://commons.wikimedia.org/wiki/File:Central_Bottling_Company_truck_unloading_at_Ilan_Ramon_Square%2C_Ashdod%2C_July_2025_01.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m12** משאית הפצה של קוקה-קולה עם דלתות פתוחות ברחוב בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:CocaCola7856.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+- **m14** פרת הולשטיין מציצה מבין סורגי האבוס בחווה בפנסילבניה, וציפורים אוכלות לצדה
+  - מקור: https://commons.wikimedia.org/wiki/File:20180124-OSEC-PJK-1132_TONED_%2839891696481%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of Agriculture Preston Keres/Office of Communications-Photography Services Center · רישיון: Public domain
+- **m15** פרת הולשטיין על גדת תעלה מתחת לשמיים כחולים, מזרח פריזלנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Altes_Greetsieler_Sieltief_6125.jpg · Wikimedia Commons · קרדיט: Ein Dahmer · רישיון: CC BY-SA 4.0
+- **m16** צילום ישן של פרת הולשטיין, "פרות הולשטיין זוכות פרסים בירידי המדינה 1907"
+  - מקור: https://commons.wikimedia.org/wiki/File:Annual_report_of_the_Illinois_State_Dairymen%27s_Association%22_%2819178361549%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+
+## סרטונים (5)
+
+- **m1** וובינר של ScienceAbroad שבו גלית קוזניץ, ראש מחלקת המיקרוביולוגיה ברימילק, מסבירה על מוצרי חלב ללא פרה בעזרת תסיסה מיקרוביאלית. · https://www.youtube.com/watch?v=Oza1wP6ivrs · ScienceAbroad
+- **m2** הלל פולד מראיין את אביב וולף, מנכ"ל רימילק. · https://www.youtube.com/watch?v=QSrFkWVIwXg · Amir Weitmann
+- **m3** הודעת BusinessWire על השקת "החלב החדש", חלב בלי פרות, בשיתוף רימילק וגד מחלבות. · https://www.youtube.com/watch?v=ebOkC__xcA4 · BusinessWire
+- **m4** פרק בפודקאסט של גיא קצוביץ' על החלב של רימילק, הגיוס של כ-200 מיליון דולר והכעס של מגדלי הפרות. · https://www.youtube.com/watch?v=J3js08n57fM · הפודקאסט של גיא קצוביץ'
+- **m5** היכרות עם רימילק בערוץ Impact Nation: חלבוני חלב טהורים בתהליך תסיסה מדויקת, בלי פרות. · https://www.youtube.com/watch?v=1JQ1pczABq8 · Impact Nation
+
+## מחלוקות (6)
+
+- כמה כסף גייסה רמילק?
+  - לפי רמילק ב-2023, יותר מ-130 מיליון דולר ‹c25›
+  - לפי אורי כהבי, הפיתוח במעבדה דרש חמש שנים ו-150 מיליון דולר ‹c26›
+  - לפי AgFunderNews, 150 מיליון דולר ‹c27›
+- מתי ומה היה אישור ה-FDA?
+  - לפי גלובס, ביוני 2022 קיבלה רמילק אישור GRAS עצמי לשיווק בארה"ב ‹c21›
+  - מכתב ה-FDA נושא חתימה דיגיטלית מ-15 בפברואר 2023 ‹c19›
+- כמה משאבים דורש הייצור לעומת חלב רגיל?
+  - לפי רמילק ב-Green Queen: 97% פחות פליטות, 1% מהקרקע, 4% מהמזון לבעלי חיים ופחות מ-10% מהמים ‹c44›
+  - לפי הערכת רמילק: 1% מהקרקע, 4% מהפליטות ו-5% מהמים ‹c92›
+- היכן מיוצר החלבון?
+  - לפי AgFunderNews, אצל יצרני חוזה בצפון אמריקה ובאסיה ‹c27›
+  - לפי Ynet, בקיבולת ייצור קיימת באירופה, אצל יצרן חיצוני בספרד ‹c64, c65›
+- היכן יושבת רמילק?
+  - לפי Times of Israel, בנס ציונה ‹c78›
+  - לפי JNS, ברחובות ‹c79›
+- כמה יהיה שווה שוק תחליפי החלב ב-2030?
+  - לפי Research and Markets ב-Times of Israel ב-2023: מכ-26 מיליארד דולר ב-2022 ל-66.9 מיליארד דולר ‹c37›
+  - לפי Research and Markets ב-Times of Israel בהמשך: מכ-32 מיליארד דולר ב-2024 ל-57 מיליארד דולר ‹c38›
+
+## מה לא נמצא
+
+- הדף לא יודע מתי יתחילו מכירות מלאות של המוצר בארה"ב
+- לפי הודעת רמילק מאפריל 2023, החברה גייסה עד אז יותר מ-130 מיליון דולר, ולפי AgFunderNews היא גייסה עד כה 150 מיליון דולר.
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: החברה טוענת שהחלבון 'זהה' לחלבון הפרה, ורוב המקורות חוזרים על הטענה בלי אימות עצמאי
+- מחלוקת שנרשמה במחקר: מקורות שונים מתארים את האישור הישראלי באופן שונה (חלבון צמחי, ללא בעלי חיים, מבוסס מיקרואורגניזמים)
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שנותן את חודש ההשקה המדויק (נובמבר 2025 לשירותי מזון, ינואר 2026 לקמעונאות) או את היקף המכירות
+- מחלוקת שנרשמה במחקר: דף הוויקיפדיה נושא הערת ניגוד עניינים

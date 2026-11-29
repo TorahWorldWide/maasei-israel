@@ -1,0 +1,348 @@
+# דף מידע: משה סחייק מת בלי תורם מתאים, ובעקבותיו הקימה עזר מציון מאגר תורמי מח עצם
+
+`ezer-mizion-bone-marrow-registry` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c56** לפי ynet ב-2023, עזר מציון היא ארגון ישראלי שהציל כמעט 5,000 חיים באמצעות מאגר תורמים יהודי של למעלה מ-1.2 מיליון תורמים פוטנציאליים.
+  - ציטוט: „Israeli organization Ezer Mizion has already saved almost 5,000 lives through their Jewish bone marrow database of over 1.2 million potential donors“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 37 · confirmed
+- **c28** לפי ישראל היום (בשיתוף עזר מציון), ב-1996 אובחן הנער משה (מושיקו) סחייק כחולה בלוקמיה ונזקק להשתלת מח עצם.
+  - ציטוט: „בשנת 1996 אובחן הנער משה (מושיקו) סחייק ז"ל כחולה בלוקמיה ונזקק להשתלת מח עצם“
+  - [Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת](https://www.israelhayom.co.il/you-may-find-interesting/article/14490266) · שורה 20 · confirmed
+- **c21** לפי ישראל היום (בשיתוף עזר מציון), המשפחה ערכה שני מבצעי איסוף ובכ-6,000 הדגימות שנאספו לא נמצאה התאמה, ומשה נפטר.
+  - ציטוט: „מול שעון החיים ההולך ואוזל הם ערכו שני מבצעי איסוף דגימות, אולם למרבה הצער, בכל כ-6,000 הדגימות שנאספו במבצעים אלו לא נמצאה ההתאמה המיוחלת, ומשה נפטר.“
+  - [Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת](https://www.israelhayom.co.il/you-may-find-interesting/article/14490266) · שורה 20 · confirmed
+- **c4** המקרה הוביל להקמת מאגר תורמי מח העצם הבינלאומי של עזר מציון.
+  - ציטוט: „This led to the establishment of Ezer Mizion’s International Bone Marrow Donor Registry.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 4 · confirmed
+- **c5** ב-1998, לפי ynet, ד"ר זיסר ועזר מציון יצרו את מאגר התורמים היהודי הראשון בישראל, כדי לסייע לחולים יהודים בעולם.
+  - ציטוט: „In 1998, Dr. Zisser and Ezer Mizion created the first Jewish database of donors in Israel to assist Jewish individuals in need internationally“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 64 · confirmed
+- **c30** לפי כיפה, שנתיים אחרי כן פתחו מוטי וברכה זיסר יחד עם עזר מציון את המאגר הלאומי לתורמי מח עצם, במטרה להגדיל את מאגר התורמים היהודיים.
+  - ציטוט: „יחד עם עזר מציון את המאגר הלאומי לתורמי מח עצם, מתוך מטרה להגדיל את מאגר התורמים הפוטנציאליים היהודיים“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 2 · confirmed
+- **c54** לפי Jerusalem Post, ברכה זיסר הקימה את המאגר ב-1998 עם בעלה, איש העסקים והפילנתרופ מוטי זיסר, שנפטר מסרטן שלושה חודשים לפני הכתבה.
+  - ציטוט: „Bracha Zisser established the registry in 1998 with her husband, international businessman and mega-philanthropist Moti Zisser, who succumbed to cancer three months ago.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 14 · confirmed
+- **c6** לפי עזר מציון, מאז הקמתו ב-1998 טיפל המאגר באלפי בקשות חיפוש ממרכזי השתלות ב-50 מדינות (נכון לנתוני העמוד ב-2026).
+  - ציטוט: „Since the establishment in 1998, Ezer Mizion’s Bone Marrow Donor Registry has handled thousands of search requests from dozens of transplant centers in 50 countries around the world.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 6 · confirmed
+- **c41** לפי כיפה, בקיץ 2005 נחתם ההסכם עם צה"ל, ומאז כל מתגייס יכול להצטרף למאגר.
+  - ציטוט: „בקיץ 2005 נחתם ההסכם עם צה"ל, ומאז כל מתגייס יכול להצטרף למאגר“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 10 · confirmed
+- **c52** לפי Jerusalem Post, אירוע בבית הנשיא ציין 10 שנות שותפות מצילת חיים בין עזר מציון לצה"ל.
+  - ציטוט: „The occasion was the 10th anniversary of a life-saving partnership between Ezer Mizion and the Israel Defense Forces.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 25 · confirmed
+- **c10** לפי דוד סחייק, הוא ורעייתו נקראו לשיחה עם רופא בבית החולים העמק ביום רצח רבין, ובה נמסר להם על מחלת בנם.
+  - ציטוט: „It was the very day Yitzhak Rabin was assassinated“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 15 · confirmed
+- **c11** לפי דוד סחייק, הרופא אמר שבנם חולה בסרטן דם, לוקמיה, בצורה שתוארה כקלה יותר.
+  - ציטוט: „Our son had blood cancer, leukemia, what they described as a milder form.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 16 · confirmed
+- **c12** לפי דוד סחייק, היו לו ולרעייתו עוד ארבעה ילדים בבית, והצעיר שבהם בן שנתיים וחצי.
+  - ציטוט: „We had four other children at home, the youngest just two and a half years old at the time.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 19 · confirmed
+- **c13** לפי דוד סחייק, הרופאים אמרו שרק השתלת מח עצם יכולה להציל את חיי בנו, ושקודם צריך למצוא תורם מתאים.
+  - ציטוט: „They told us only a bone marrow transplant could save his life, and that first a suitable donor would need to be found.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 22 · confirmed
+- **c76** לפי דוד סחייק, בתקופת מחלת בנו כמעט לא הייתה מודעות ציבורית לתרומת מח עצם.
+  - ציטוט: „At that time, there was virtually no public awareness of bone marrow donation“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 28 · confirmed
+- **c1** ב-1996 פנה משה סחייק, צעיר שהיה זקוק בדחיפות להשתלת מח עצם, לעזר מציון בבקשה לעזרה באיתור תורם מתאים (לפי עזר מציון).
+  - ציטוט: „In 1996, Moshe Schayek, a young man desperate for a bone marrow transplant, turned to Ezer Mizion for assistance in finding a matching donor.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 4 · confirmed
+- **c14** לפי דוד סחייק, בית החולים הדסה, המקום היחיד בישראל שביצע אז בדיקות התאמה, יכול היה לבצע רק שלושים בדיקות בשבוע.
+  - ציטוט: „They explained that matching was done through blood tests, but that Hadassah Hospital, the only place in Israel performing them at the time, could conduct only thirty compatibility tests per week.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 23 · confirmed
+- **c15** לפי דוד סחייק, הוא גילה מעבדה בצפון קרוליינה המסוגלת לעבד 3,000 בדיקות בשבוע.
+  - ציטוט: „David began researching options abroad and discovered a laboratory in North Carolina capable of processing 3,000 tests per week.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 27 · confirmed
+- **c16** לפי דוד סחייק, הוא התמקד בביקור בישיבות ובדיבור אל התלמידים במסגרת מסע הסברה ארצי.
+  - ציטוט: „I focused on visiting yeshivot, speaking to the students.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 31 · confirmed
+- **c17** מגן דוד אדום הצטרף למאמץ והקים תחנות לבדיקת דם ברחבי הארץ (לפי הכתבה ב-Hidabroot).
+  - ציטוט: „Magen David Adom joined the effort, setting up blood-testing stations nationwide.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 33 · confirmed
+- **c18** לפי דוד סחייק, אל על כיסתה את כל עלות משלוח הדגימות לצפון קרוליינה ודאגה להעברתן במהירות.
+  - ציטוט: „They covered the entire cost and personally ensured the samples were transferred efficiently from Israel to North Carolina within the limited time frame.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 34 · confirmed
+- **c2** מחלקת התמיכה בחולי סרטן של עזר מציון סייעה למשפחתו לארגן מבצע דגימות מח עצם, אך לא נמצאה התאמה בקרב 5,000 המשתתפים (לפי עזר מציון).
+  - ציטוט: „Ezer Mizion’s Cancer Support Division helped his family coordinate a bone marrow drive, but no match was found among the 5,000 people who participated in the drive.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 4 · confirmed
+- **c19** במבצע הראשון נאספו 2,500 דגימות, ולפי דוד סחייק המעבדה הודיעה שאף אחת מהן אינה התאמה.
+  - ציטוט: „In the end, they collected 2,500 samples. “We were overjoyed when we heard they arrived safely,” David says.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 35 · confirmed
+- **c20** לפי הכתבה, חבריו של משה ממדרשיית נועם התעקשו לארגן מבצע נוסף.
+  - ציטוט: „Despite this, Moshe’s friends from Midrashiyat Noam insisted on organizing another campaign.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 39 · confirmed
+- **c22** לפי דוד סחייק, משה נפטר ב-23 בחשוון.
+  - ציטוט: „Moshe passed away on the 23rd of Cheshvan.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 46 · confirmed
+- **c23** לפי דוד סחייק, אחרי מות משה נותרו בידו 6,000 דגימות, והוא ידע שאסור לבזבז אותן.
+  - ציטוט: „I had 6,000 samples. I knew they couldn’t be wasted.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 48 · confirmed
+- **c24** לפי דוד סחייק, כשבתי החולים גילו עניין מועט הוא החליט להקים את מאגר מח העצם היהודי הגדול בעולם.
+  - ציטוט: „I resolved to establish the largest Jewish bone marrow registry in the world.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 49 · confirmed
+- **c25** דוד סחייק פנה לד"ר ברכה זיסר, שתמכה במשפחה לאורך מחלת משה.
+  - ציטוט: „He turned to Dr. Bracha Zisser, who had supported the family throughout Moshe’s illness.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 50 · confirmed
+- **c27** לפי ישראל היום (בשיתוף עזר מציון), חודשים אחרי מותו ביקשו הורי משה ממוטי וברכה זיסר ומעזר מציון שהדגימות ישמשו בסיס למאגר לאומי ישראלי.
+  - ציטוט: „וביקשו שהדגימות שנאספו ונבדקו לא ילכו לאבדון אלא ישמשו בסיס להקמת מאגר לאומי ישראלי לתורמי מח עצם פוטנציאליים“
+  - [Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת](https://www.israelhayom.co.il/you-may-find-interesting/article/14490266) · שורה 20 · confirmed
+- **c3** הצעיר נפטר, אך השאיר מורשת שאפשרה לעשרות חולים יהודים אחרים לחיות (לפי עזר מציון).
+  - ציטוט: „Sadly, the young man died, but he left a legacy that has enabled dozens of other sick Jews to live.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 4 · confirmed
+- **c7** לפי Times of Israel, ב-1998, אחרי ניסיון כושל למצוא התאמה למשה סחייק מעפולה, ברכה זיסר ובעלה מוטי, בעלים של אלביט הדמיה, ייסדו את מאגר מח העצם של עזר מציון.
+  - ציטוט: „In 1998, after trying unsuccessfully to find a match for Moshe Schayek, a young man from Afula in northern Israel, Zisser and her husband Moti, owner of Elbit Imaging Ltd., founded the Ezer Mizion Bone Marrow Registry.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 19 · confirmed
+- **c35** לפי ynet, מסעה של ד"ר זיסר החל מחוויה אישית: בעלה מרדכי חלה ב-1991 בלוקמיה.
+  - ציטוט: „Dr. Zisser’s journey began from a personal experience when her husband Mordechai became ill in 1991 with“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 61 · confirmed
+- **c31** לפי כיפה, רק 30% מהחולים מצליחים למצוא תורם מתאים בקרב בני משפחתם.
+  - ציטוט: „30% בלבד מהחולים מצליחים למצוא תורם מתאים בקרב בני המשפחה שלהם.“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 5 · confirmed
+- **c32** לפי כיפה, העם היהודי התבדל במשך הדורות ובכך שימר דמיון גנטי, ולכן סיכויי ההתאמה בין יהודים גבוהים יותר.
+  - ציטוט: „למזלנו, העם היהודי התבדל במשך הדורות, ובכך שימר את הדמיון הגנטי.“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 7 · confirmed
+- **c33** לפי ynet, במאגר הבינלאומי יש 44 מיליון תורמים פוטנציאליים אך מעט מאוד מהם יהודים.
+  - ציטוט: „Globally, there are 44 million potential donors in the global bone marrow donor registry, but there are very few Jewish donors.“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 58 · confirmed
+- **c34** לפי Times of Israel, לפני צירוף עזר מציון היה אחוז הדגימות היהודיות במאגר הבינלאומי בלייד שבהולנד קטן להחריד.
+  - ציטוט: „And the percentage of Jewish samples in the Leyden registry was, prior to Ezer Mizion’s inclusion, frighteningly small.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 10 · confirmed
+- **c8** לפי Times of Israel, הזוג ערך מבצעי דגימות המוניים, לעיתים עד 60,000 דגימות לחולה אחד, אך הרגיש שאינו מגיע לאוכלוסיות מסוימות.
+  - ציטוט: „They conducted mass drives, at times collecting upwards of 60,000 samples for a single patient, but still felt that they were unable to reach certain populations.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 19 · confirmed
+- **c65** לפי עזר מציון, המאגר קשור לתוכנית NMDP האמריקנית וחבר מוסמך בארגון WMDA.
+  - ציטוט: „Ezer Mizion’s bone marrow registry is affiliated with the National Marrow Donor Program (NMDP, USA) and is an accredited member of World Marrow Donors Association (WMDA)“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 8 · confirmed
+- **c78** לפי Times of Israel, בעבר ההליך היה כואב ונעשה בהרדמה כללית.
+  - ציטוט: „In the past, the procedure was painful and performed under general anesthesia.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 40 · confirmed
+- **c26** לפי הכתבה, הם הרחיבו יחד את המאגר ופעלו מול צה"ל כדי שכל מתגייס חדש יוכל להצטרף אוטומטית.
+  - ציטוט: „Together, they expanded the registry and worked with the IDF so that every new recruit could join automatically.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 51 · confirmed
+- **c72** לפי ynet, ד"ר זיסר הייתה זו שהגתה את הרעיון לשתף פעולה עם צה"ל כך שכל חייל בריא יוכל להצטרף כתורם בדגימה.
+  - ציטוט: „Dr. Zisser had the idea to work with the Israel Defense Forces to give each incoming healthy soldier the option to become a donor by simply taking a swab to be added to the database.“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 65 · confirmed
+- **c36** לפי ברכה זיסר, היא שוטטה ארבע שנים במסדרונות הצבא ותמיד נתקלה בגורם משפטי שהסביר שזה בלתי אפשרי.
+  - ציטוט: „I bounced around the halls of the army for four years, dozens of offices, and in the end I always landed across the desk from some legal authority who explained to me why it was impossible“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 21 · confirmed
+- **c37** לפי Times of Israel, עד קיץ 2005 זיסר כבר ויתרה, ואז חבר פנה לאלעזר שטרן, ראש אגף כוח האדם בצה"ל.
+  - ציטוט: „By the summer of 2005 she’d given up hope. Then a friend contacted Maj.-Gen. Elazar Stern, the head of IDF Manpower at the time.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 22 · confirmed
+- **c38** לפי Times of Israel, אחרי שעמד ליד מיטתו של ילד ישראלי שמת, החליט שטרן להזמין את זיסר למשרדו.
+  - ציטוט: „After standing by the bedside of an Israeli boy, the son of a noncommissioned officer, who slowly expired right before his eyes, Stern decided to invite Zisser to his office.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 26 · confirmed
+- **c39** לפי שטרן, אחד מבכירי הצבא טען שחיילים בעת הגיוס נתונים ללחץ רב מדי ואינם מבחינים בין פקודה לבקשה.
+  - ציטוט: „One contended that soldiers at the time of induction were under too much stress to discern between orders and requests.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 27 · confirmed
+- **c40** לפי Times of Israel, שטרן אמר לבכירים שהתהליך יתחיל בעוד שלושה חודשים וציפה שיגנו עליו בבית משפט במידת הצורך.
+  - ציטוט: „Stern thanked them and told them that the process would begin in three months’ time, and that if need be he expected them to be able to defend him in a court of law.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 28 · confirmed
+- **c42** לפי Jerusalem Post, השותפות בין עזר מציון לצה"ל סוכמה בין הזוג זיסר לאלוף אלעזר שטרן.
+  - ציטוט: „The partnership between Ezer Mizion and the IDF was agreed upon between the Zissers and Maj.-Gen.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 36 · confirmed
+- **c69** לפי Times of Israel, הדגימה ותרומה עתידית וולונטריות ואינן חלק חובה מהגיוס.
+  - ציטוט: „onation are voluntary and not a mandatory part of the draft.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 37 · confirmed
+- **c44** לפי Times of Israel, כמעט שבעים אחוז מהמתגייסים מסכימים למסור דגימה.
+  - ציטוט: „Nearly seventy percent of draftees agree to provide a sample.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 7 · confirmed
+- **c74** לפי דורית חזן, מנהלת תחנת עזר מציון בצה"ל, מועמדי בית הספר לטיסה הסכימו לתרום ב-94 אחוז.
+  - ציטוט: „A few weeks ago we had flight school candidates in here and 94 percent of them consented.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 33 · confirmed
+- **c68** לפי ynet, ב-2009 במקרה של עמית קדוש בת השש גדל המאגר במבצע של 62,000 תרומות.
+  - ציטוט: „In 2009, with the case of 6-year-old Israeli Amit Kadosh, the database again saw substantial growth with a drive of 62,000 donations.“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 69 · confirmed
+- **c61** לפי דוד סחייק בינואר 2026, 611,957 מהדגימות נתרמו על ידי מתגייסי צה"ל ביום הגיוס הראשון.
+  - ציטוט: „Of those, 611,957 were donated by IDF recruits on their very first day of enlistment.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 11 · confirmed
+- **c45** לפי Times of Israel, שיתוף הפעולה בין צה"ל למאגר עזר מציון דחף את ישראל לשיעור הרישום לנפש הגבוה בעולם.
+  - ציטוט: „The collaboration between the IDF and the Ezer Mizion Bone Marrow Registry has recently pushed Israel to the highest per capita registry rate in the world.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 7 · confirmed
+- **c46** לפי Times of Israel, נראה שחיילים מתאימים כתורמים בסבירות גבוהה פי אחד וחצי בערך מתורמים ישראלים אחרים, אך המספרים טרם נותחו במלואם.
+  - ציטוט: „soldiers appear to be roughly one and a half times as likely as other Israeli donors to be suitable matches for those in need.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 7 · confirmed
+- **c75** לפי כיפה, בשנה האחרונה לפני הפרסום ניצלו חייהם של 243 נפשות בזכות השתלה מהמאגר.
+  - ציטוט: „בשנה האחרונה לבדה ניצלו חייהם של 243 נפשות בזכות ההשתלה“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 8 · confirmed
+- **c62** לפי עזר מציון, המאגר שלה הוא המאגר היהודי הגדול בעולם (בעמוד שנתוניו מ-2026).
+  - ציטוט: „Today, Ezer Mizion’s Bone Marrow Registry is the largest Jewish registry in the world.“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 7 · confirmed
+- **c70** לפי Jerusalem Post, אלוף חגי טופולנסקי, ראש אגף כוח האדם בצה"ל, קיבל מדליה על מעורבותו בשותפות להצלת חיים.
+  - ציטוט: „Hagai Topolanski, received a medal for his personal involvement in the Saving a Life Partnership, and for encouraging IDF recruits to give something of themselves, and in that way, restore a whole world.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 54 · confirmed
+- **c43** לפי Jerusalem Post, שטרן היה אז ראש אגף כוח האדם בצבא וכיום הוא חבר כנסת.
+  - ציטוט: „Elazar Stern, who was then head of the Manpower Directorate in the army, and who is now a Knesset member.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 37 · confirmed
+- **c49** לפי Times of Israel, במלחמת לבנון השנייה נמצא טייס F-16 כמתאים לילדה בת שנתיים חולת לוקמיה.
+  - ציטוט: „In fact, during the Second Lebanon War an F-16 pilot was found to be a match for a two-year-old girl with leukemia“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 30 · confirmed
+- **c50** לפי Times of Israel, צבי לוקס, חייל בחטיבת כפיר, קיבל טלפון מעזר מציון ארבעה חודשים אחרי הגיוס.
+  - ציטוט: „Four months later, while on leave from basic training, the half-Brazilian, half-Israeli infantryman received a call from Ezer Mizion.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 39 · confirmed
+- **c51** לפי Times of Israel, לוקס היה התאמה מושלמת לילד חולה.
+  - ציטוט: „He was a perfect match for a sick young child.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 39 · confirmed
+- **c55** לפי Jerusalem Post, ארז רסלבסקי, חולה לוקמיה, קיבל השתלת מח עצם מחייל שמעולם לא פגש.
+  - ציטוט: „The upshot was that he received a bone marrow transplant from a soldier whom he had never met, but to whom he now owed his life.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 17 · confirmed
+- **c73** לפי עזר מציון, ד"ר ברכה זיסר מנהלת את שירותי התמיכה בחולי סרטן בארגון ואופרה קוניקוף היא רכזת ההשתלות הראשית.
+  - ציטוט: „Under the direction of Dr. Bracha Zisser, Director of Ezer Mizion’s cancer support services and Ofra Konikoff, Chief Transplant Coordinator“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 9 · confirmed
+- **c77** לפי דוד סחייק, מדי שנה הוא עורך אזכרה למשה ב-23 בחשוון.
+  - ציטוט: „Each year, David holds a memorial for Moshe on the 23rd of Cheshvan.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 53 · confirmed
+- **c66** לפי כיפה, אף שהמאגר מוגדר לאומי, השתתפות המדינה בו מזערית.
+  - ציטוט: „למרות שהמאגר מוגדר כמאגר לאומי של מדינת ישראל, ההשתתפות של המדינה היא מזערית“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 11 · confirmed
+- **c67** לפי ישראל היום (בשיתוף עזר מציון), דגימות הרוק נשלחות לארצות הברית לפענוח, ועלות פענוח כל בדיקה היא 180 שקלים.
+  - ציטוט: „מכאן הן נשלחות לארצות הברית כדי לעבור פיענוח ולהצטרף למאגר“
+  - [Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת](https://www.israelhayom.co.il/you-may-find-interesting/article/14490266) · שורה 27 · confirmed
+- **c29** לפי כיפה, במבצע מיוחד נאספו 5,000 דגימות דם, לא נמצאה התאמה והנער נפטר.
+  - ציטוט: „במבצע מיוחד נאספו 5,000 דגימות דם. למרבה הצער, לא נמצאה ההתאמה המיוחלת, והנער הלך לעולמו.“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 1 · confirmed
+- **c71** לפי Times of Israel, אלעזר שטרן הוא הקצין שיזם את התוכנית עם צה"ל.
+  - ציטוט: „said Maj. Gen. (res) Elazar Stern, the officer who initiated the program.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 16 · confirmed
+- **c57** לפי עזר מציון, נכון ל-1 בנובמבר 2026 כולל המאגר יותר מ-1,315,627 תורמים פוטנציאליים.
+  - ציטוט: „As of November 1, 2026, the Bone Marrow Registry has grown to include more than 1,315,627 potential donors!“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 5 · confirmed
+- **c60** לפי דוד סחייק בינואר 2026, המאגר כולל 1,480,210 דגימות.
+  - ציטוט: „According to David, the registry, now recognized as the Jewish global bone marrow database, currently includes 1,480,210 samples.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 11 · confirmed
+- **c9** דוד סחייק, אביו של משה, אמר בראיון מינואר 2026 ל-Hidabroot ש-3,765 אנשים חיים כיום בזכות המאגר שהוקם.
+  - ציטוט: „Three thousand seven hundred and sixty-five people are alive today thanks to the bone marrow registry we established.“
+  - [Hidabroot, A Son's Legacy: Building a Lifeline for Thousands](https://www.hidabroot.com/article/17022) · שורה 10 · confirmed
+- **c58** לפי עזר מציון, המאגר סייע ב-6,819 השתלות מצילות חיים (בעמוד שנתוניו מנובמבר 2026).
+  - ציטוט: „Ezer Mizion’s Bone Marrow Registry has facilitated 6,819 lifesaving transplants, saving the lives of patients throughout the world“
+  - [Ezer Mizion, The World's Largest Jewish Bone Marrow Registry](https://ezermizion.org/?p=12686) · שורה 6 · confirmed
+- **c59** לפי עזר מציון, נכון ל-1 בדצמבר 2021 המאגר סייע ב-4,227 השתלות תאי גזע.
+  - ציטוט: „Ezer Mizion’s Bone Marrow Registry has facilitated 4,227 stem cell transplants, saving the lives of patients throughout the world“
+  - [Ezer Mizion, related topics page](https://ezermizion.org/?p=20690) · שורה 5 · confirmed
+- **c53** לפי הרב חנניה חולק, מייסד עזר מציון, המאגר סייע להציל 2,200 חיים, מהם 1,100 בזכות תרומות חיילי צה"ל.
+  - ציטוט: „The Ezer Mizion bone marrow registry has been instrumental in saving 2,200 lives, of which 1,100 were saved through IDF donations, said Ezer Mizion founder Rabbi Chananya Chollak.“
+  - [Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership](https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282) · שורה 52 · confirmed
+- **c63** לפי כיפה, המאגר הוא השישי בגודלו בעולם והמאגר היהודי הגדול ביותר בעולם.
+  - ציטוט: „ומדובר במאגר השישי(!) בגודלו בעולם, ובמאגר היהודי הגדול ביותר בעולם“
+  - [Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון?](https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/) · שורה 8 · confirmed
+- **c64** לפי ישראל היום (בשיתוף עזר מציון), המאגר הוא החמישי בגודלו בעולם והמאגר היהודי הגדול בעולם.
+  - ציטוט: „הוא החמישי בגודלו בעולם והמאגר היהודי הגדול בעולם“
+  - [Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת](https://www.israelhayom.co.il/you-may-find-interesting/article/14490266) · שורה 21 · confirmed
+- **c47** לפי Times of Israel, 40 אחוז מתרומות מח העצם דרך עזר מציון הלכו ליהודים בחו"ל.
+  - ציטוט: „Currently 40 percent of all bone marrow donations given through Ezer Mizion go to Jews living abroad.“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · שורה 15 · confirmed
+- **c48** לפי ד"ר זיסר בכתבת ynet מ-2023, 60% מההתאמות הן עם חולה מחוץ לישראל ו-40% בתוך ישראל.
+  - ציטוט: „60% are matched with a patient outside of Israel.“
+  - [Ynetnews, Israel's science of saving lives](https://www.ynetnews.com/health_science/article/rkfv5cbz2) · שורה 74 · confirmed
+- **c-aud-20261127-1** לפי ynet, ב-1998 יצרו ד"ר זיסר ועזר מציון את מאגר התורמים, כדי לעזור לחולים יהודים בעולם. מאגר תורמי מח העצם הראשון בישראל נפתח עוד ב-1987 בהדסה.
+  - ציטוט: „In 1987, it opened Israel's first Bone Marrow Donor Registry“
+  - [Hadassah Magazine, Medicine: Equality in Marrow, June 2012](https://www.hadassahmagazine.org/2012/06/03/medicine-equality-marrow/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי Times of Israel (2012), ישראל, בזכות שיתוף הפעולה עם צה"ל
+  - ציטוט: „has recently pushed Israel to the highest per capita registry rate in the world“
+  - [Times of Israel, The army confronts a new kind of enemy](https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי Cyprus Mail (2019), קפריסין: מאגר קרייסקקיו, עם יותר מ-170,000 תורמים, הוא הגדול בעולם ביחס לאוכלוסייה
+  - ציטוט: „making it the largest one in the world in terms of population“
+  - [Cyprus Mail, 8 Sep 2019](https://archive.cyprus-mail.com/?p=265018) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src1** Ynetnews, Israel's science of saving lives · press · https://www.ynetnews.com/health_science/article/rkfv5cbz2
+- **src2** Israel Hayom, חייהם של עשרות בני אדם ניצלו בזכות שיחת טלפון אחת · press · https://www.israelhayom.co.il/you-may-find-interesting/article/14490266
+- **src3** Ezer Mizion, The World's Largest Jewish Bone Marrow Registry · organisation · https://ezermizion.org/?p=12686
+- **src4** Kipa, אז מה זה בעצם המאגר הלאומי למח עצם של עזר מציון? · press · https://www.kipa.co.il/הורים-וילדים/1099841-אז-מה-זה-בעצם-המאגר-הלאומי-למח-עצם-של-עזר-מציון/
+- **src5** Jerusalem Post, Ezer Mizion and the IDF mark a decade of partnership · press · https://m.jpost.com/business-and-innovation/health-and-science/ezer-mizion-idf-mark-a-decade-of-partnership-468282
+- **src6** Hidabroot, A Son's Legacy: Building a Lifeline for Thousands · press · https://www.hidabroot.com/article/17022
+- **src7** Times of Israel, The army confronts a new kind of enemy · press · https://www.timesofisrael.com/army-confronts-new-kind-of-enemy/
+- **src8** Ezer Mizion, related topics page · organisation · https://ezermizion.org/?p=20690
+- **src9001** Hadassah Magazine, Medicine: Equality in Marrow, June 2012 · organisation · https://www.hadassahmagazine.org/2012/06/03/medicine-equality-marrow/
+- **src9002** Cyprus Mail, 8 Sep 2019 · press · https://archive.cyprus-mail.com/?p=265018
+
+## תמונות (13)
+
+- **m1** בניין המטה של עזר מציון בבני ברק, בשעת ערב, ועליו שלט הארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ezer_Mizion_Building.jpg · Wikimedia Commons · קרדיט: יעלי 1 · רישיון: CC BY-SA 4.0
+- **m2** חזית מבנה עזר מציון בפתח תקווה, ועליה שלט "בית אורנית והמאגר הלאומי לתורמי מח עצם".
+  - מקור: https://commons.wikimedia.org/wiki/File:Ezer_Mizion_Petah_Tikva.jpg · Wikimedia Commons · קרדיט: Nizzan Cohen · רישיון: CC BY 4.0
+- **m3** פסיפס צבעוני על חזית בית אורנית של עזר מציון בפתח תקווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hagar_Chefetz_Ezer_Mizion_002.jpg · Wikimedia Commons · קרדיט: BAswim · רישיון: CC BY-SA 4.0
+- **m4** חזית בית אורנית בפתח תקווה, עם שלט "מרכז תמיכה בחולי סרטן" ו"המאגר הלאומי לתורמי מח עצם" ופסיפס מתחתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hagar_Chefetz_Ezer_Mizion_001.jpg · Wikimedia Commons · קרדיט: BAswim · רישיון: CC BY-SA 4.0
+- **m5** פסיפס בחזית בית אורנית של עזר מציון, בתקריב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hagar_Chefetz_Ezer_Mizion_003.jpg · Wikimedia Commons · קרדיט: BAswim · רישיון: CC BY-SA 4.0
+- **m6** ברכה זיסר, מייסדת ומנהלת מאגר מוח העצם של עזר מציון, בדיוקן בחוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bracha_Zisser_1.jpg · Wikimedia Commons · קרדיט: עזר מציון Ezer Mizion · רישיון: CC BY-SA 3.0
+- **m7** דיוקן של ברכה זיסר, מייסדת ומנהלת מאגר מוח העצם של עזר מציון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bracha_Zisser.jpg · Wikimedia Commons · קרדיט: עזר מציון Ezer Mizion · רישיון: CC BY-SA 3.0
+- **m8** בית ההחלמה "אורנית" לצעירים חולי סרטן בפתח תקווה, עם שלט בעברית ובאנגלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Oranit_recovery_house_for_young_cancer_patients_in_Petah_Tikva.JPG · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY 3.0
+- **m9** הלוגו של עמותת עזר מציון: כוכב אדום ולצידו שם הארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9C%D7%95%D7%92%D7%95-%D7%A2%D7%96%D7%A8_%D7%9E%D7%A6%D7%99%D7%95%D7%9F_%D7%9B%D7%9C%D7%9C%D7%99_2025.png · Wikimedia Commons · קרדיט: אוהבת מילים · רישיון: CC0
+- **m13** אמבולנס של עזר מציון מוריד נוסע בכיסא גלגלים ליד בית החולים ביקור חולים בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Ezer_Mizion_ambulance.jpg · Wikimedia Commons · קרדיט: Yoninah · רישיון: CC BY-SA 3.0
+- **m14** אמבולנס של עזר מציון בשדרות הרצל בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Ezermizion1980.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+- **m15** שלט של עזר מציון, "מערך תמיכה רפואית", בבית החולים וולפסון בחולון
+  - מקור: https://commons.wikimedia.org/wiki/File:Signs_in_Edith_Wolfson_Medical_Center%2C_February_2024_09.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m16** חבר הכנסת אורי מקלב מקבל אות הוקרה של עזר מציון מידי יו"ר הארגון, בנוכחות ילד
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%22%D7%9B_%D7%9E%D7%A7%D7%9C%D7%91_%D7%9E%D7%A7%D7%91%D7%9C_%D7%90%D7%AA_%D7%90%D7%95%D7%AA_%D7%94%D7%94%D7%95%D7%A7%D7%A8%D7%94_%D7%A9%D7%9C_%D7%A2%D7%96%D7%A8_%D7%9E%D7%A6%D7%99%D7%95%D7%9F.jpg · Wikimedia Commons · קרדיט: דוד וורצמן · רישיון: CC BY-SA 4.0
+
+## סרטונים (3)
+
+- **m10** סרט קצר של הארגון על עצמו, על מאגר מח העצם של עזר מציון. · https://www.youtube.com/watch?v=jPwfGsD8HaU · Ezer Mizion
+- **m11** פגישה על במת AIPAC בין סטיב ארנו, שקיבל תרומה, לבין התורם גב בלאו, במאגר עזר מציון. · https://www.youtube.com/watch?v=XxwKYBhw86I · AIPAC
+- **m12** סרט של הארגון על עצמו, מיום תרומת מח העצם העולמי 2019 בעזר מציון, המאגר הלאומי של ישראל. · https://www.youtube.com/watch?v=DiYtwxWYf0I · Ezer Mizion English
+
+## מחלוקות (8)
+
+- כמה דגימות נאספו למען משה?
+  - לפי כיפה, 5,000 דגימות דם במבצע מיוחד ‹c29›
+  - לפי עזר מציון, 5,000 משתתפים ‹c2›
+  - לפי ישראל היום, כ-6,000 דגימות בשני מבצעים ‹c21›
+  - לפי דוד סחייק, 2,500 במבצע הראשון, ואחרי מות משה נותרו בידו 6,000 ‹c19, c23›
+- מי הקים את המאגר ומה הניע אותו?
+  - לפי Times of Israel, ברכה ומוטי זיסר, אחרי הניסיון הכושל למצוא התאמה למשה ‹c7›
+  - לפי דוד סחייק, הוא החליט להקים את המאגר כשבתי החולים גילו עניין מועט ‹c24›
+  - לפי ynet, הדרך של ד"ר זיסר התחילה ממחלת בעלה ב-1991 ‹c35›
+- מי יזם את שיתוף הפעולה עם צה"ל?
+  - לפי Times of Israel, אלעזר שטרן הוא הקצין שיזם את התוכנית ‹c71›
+  - לפי ynet, ד"ר זיסר הגתה את הרעיון ‹c72›
+- מה גודל המאגר ב-2026?
+  - לפי עזר מציון, יותר מ-1,315,627 תורמים פוטנציאליים, נכון ל-1 בנובמבר 2026 ‹c57›
+  - לפי דוד סחייק בינואר 2026, 1,480,210 דגימות ‹c60›
+- כמה חיים הציל המאגר?
+  - לפי דוד סחייק בינואר 2026, 3,765 אנשים חיים בזכותו ‹c9›
+  - לפי עזר מציון ב-2026, 6,819 השתלות מצילות חיים ‹c58›
+  - לפי עזר מציון, 4,227 השתלות נכון ל-1 בדצמבר 2021 ‹c59›
+  - לפי הרב חנניה חולק, מייסד עזר מציון, 2,200 חיים, מהם 1,100 בזכות חיילי צה"ל ‹c53›
+  - לפי ynet ב-2023, כמעט 5,000 חיים ‹c56›
+- באיזה מקום בגודלו בעולם נמצא המאגר?
+  - לפי כיפה, השישי בגודלו בעולם ‹c63›
+  - לפי ישראל היום, החמישי בגודלו בעולם ‹c64›
+- איזה חלק מהתרומות הולך לחולים מחוץ לישראל?
+  - לפי Times of Israel, 40 אחוז מהתרומות הלכו ליהודים בחו"ל ‹c47›
+  - לפי ד"ר זיסר ב-2023, 60% מההתאמות הן עם חולה מחוץ לישראל ‹c48›
+- באיזו מדינה שיעור הרישום לנפש למאגר מח עצם הוא הגבוה בעולם?
+  - לפי Times of Israel (2012), ישראל, בזכות שיתוף הפעולה עם צה"ל ‹c-aud-20261127-2›
+  - לפי Cyprus Mail (2019), קפריסין: מאגר קרייסקקיו, עם יותר מ-170,000 תורמים, הוא הגדול בעולם ביחס לאוכלוסייה ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- באיזו שנה לועזית נפטר משה: ידוע רק התאריך העברי, 23 בחשוון
+- אם הושלם הניתוח של הסיכוי שחיילים יתאימו כתורמים
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.israel21c.org/?p=3525
+- מחלוקת שנרשמה במחקר: Number of people in the drives for Schayek: 5,000 (blog, Times of Israel) against 6,000 (registry FAQ). Israel21c says 3,000 samples and then 2,500 more.
+- מחלוקת שנרשמה במחקר: The spelling of his name varies: Schayek, Shayek, Schachak, סחייק.
+- מחלוקת שנרשמה במחקר: Registry size and transplant counts differ by page and date (for example 5,333 against 6,652 transplants), because the pages were written at different times.
+- מחלוקת שנרשמה במחקר: Some of the Hebrew coverage was written in partnership with Ezer Mizion, so its figures need checking against an independent source.
+- מחלוקת שנרשמה במחקר: Sources differ on who 'established' the registry: Ezer Mizion as an organisation, or Bracha and Moti Zisser together with Ezer Mizion in 1998.
+- מחלוקת שנרשמה במחקר: I did not find a primary record from the registry or the health ministry for the 1998 founding date or for the number of transplants. The WMDA page may fill that gap.

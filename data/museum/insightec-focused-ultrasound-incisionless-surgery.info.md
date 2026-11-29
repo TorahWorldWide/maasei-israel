@@ -1,0 +1,302 @@
+# דף מידע: חברת אינסייטק מטירת הכרמל פיתחה טיפול באולטרסאונד ממוקד לרעד חיוני, בלי חתך ובלי שתל
+
+`insightec-focused-ultrasound-incisionless-surgery` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c4** לפי MedCity News, אינסייטק היא חברה שבסיסה בטירת הכרמל, ישראל, והיא מפתחת את מכשיר האולטרסאונד הממוקד Exablate Neuro.
+  - ציטוט: „Tirat Carmel, Israel-based company Insightec is making that scenario a reality with its Exablate Neuro focused ultrasound device“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 5 · confirmed
+- **c5** אינסייטק נוסדה ב-1999 ביוזמת קובי וורטמן, יזם בתחום הבריאות ומומחה להדמיה רפואית.
+  - ציטוט: „Insightec was founded back in 1999, the brainchild of Kobi Vortman, a healthcare entrepreneur and expert in medical imaging.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 7 · confirmed
+- **c20** לפי אינסייטק, Exablate Neuro משתמש בגלי אולטרסאונד ממוקדים כדי לכוון ולהרוס רקמה עמוק במוח ללא חתכים או שתלים.
+  - ציטוט: „Exablate Neuro uses focused ultrasound waves to precisely target and ablate tissue deep within the brain with no incisions or implants.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 4 · confirmed
+- **c66** לפי MedCity News, אינסייטק קיבלה אישור FDA ל-Exablate Neuro לרעד חיוני ב-2016.
+  - ציטוט: „Insightec received FDA approval for its Exablate Neuro device to treat essential tremor in 2016.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 23 · confirmed
+- **c44** לפי MedCity News ב-2019, Exablate Neuro טיפל בכ-2,000 מטופלי רעד והוא מוצע ב-16 אתרים בארה"ב.
+  - ציטוט: „So far, Exablate Neuro has treated around 2,000 tremor patients and is currently offered at 16 sites around the U.S.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 22 · confirmed
+- **c73** Exablate Neuro זכה בפרס Prix Galien ב-2017 כמוצר הטכנולוגיה הרפואית הטוב ביותר, לפי אתר החברה.
+  - ציטוט: „PRIX GALIEN2017Exablate Neuro Wins Best Medical Technology Product“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 102 · confirmed
+- **c13** לפי אינסייטק, רעד חיוני הוא הפרעת התנועה הנפוצה ביותר ופוגע ביותר מ-5 מיליון בני אדם בארצות הברית.
+  - ציטוט: „Essential tremor is the most common movement disorder, affecting more than 5 million people in the United States, and millions more worldwide.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 5 · confirmed
+- **c15** לפי אינסייטק, עבור החולים האלה ביצוע משימות יומיומיות הוא אתגר ופוגע באיכות חייהם.
+  - ציטוט: „For these patients, performing everyday tasks presents a challenge and impacts their quality of life.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 5 · confirmed
+- **c10** לפי MedCity News, תרופות קיימות לטיפול ברעד, אך הן בעיקר לא יעילות במקרים חמורים יותר.
+  - ציטוט: „Medications exist to treat the issue, but are largely ineffective for more severe cases.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 2 · confirmed
+- **c11** במקרים כאלה הטיפול הסטנדרטי הוא גירוי מוחי עמוק, שכולל ניתוח מורכב להצבת אלקטרודות סמוך למרכז המוח.
+  - ציטוט: „the standard of care is deep brain stimulation (DBS), which involves an intensive surgery to apply electrodes near the center of the brain“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 2 · confirmed
+- **c12** לפי MDDI, תלמוטומיה היא גישה ניתוחית מסוכנת יותר שהורסת חלק מהתלמוס כדי לבלום את הרעד.
+  - ציטוט: „A riskier approach is thalamotomy, a surgical procedure that destroys part of the thalamus in order to stem the tremors.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 12 · confirmed
+- **c7** קובי וורטמן קיבל דוקטורט באלקטרו-אופטיקה ותואר ראשון בהנדסת חשמל מהטכניון בחיפה.
+  - ציטוט: „Kobi Vortman received his PhD in Electro Optics and a BSc in Electrical Engineering from the Technion, Israel Institute of Technology in Haifa.“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 55 · confirmed
+- **c8** הטכנולוגיה שהקים וורטמן באלביט הדמיה רפואית הובילה להקמת אינסייטק ב-1999 במאמץ משותף של אלביט וג'י אי הלת'קר.
+  - ציטוט: „It was this technology that launched Insightec in 1999 as part of a joint effort by Elbit and GE Healthcare.“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 5 · confirmed
+- **c9** לפי אייל זדיקריו, החזון של וורטמן שאולטרסאונד ממוקד יכול לשנות את חייהם של מיליונים היה שנוי מאוד במחלוקת בשנים הראשונות.
+  - ציטוט: „has the potential to transform the lives of millions was very controversial in the early years“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 6 · confirmed
+- **c56** לפי MDDI, אינסייטק מוחזקת באופן פרטי בידי כמה משקיעים, ובהם GE Healthcare ואלביט, שהשקיעו 300 מיליון דולר בטכנולוגיה.
+  - ציטוט: „Insightec is privately held by GE Healthcare, Elbit Imaging, York Capital Management, GEOC Hentong Investment Limited Partnership, and MediTech Advisors, who have invested $300 million“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 19 · confirmed
+- **c3** לפי MDDI, החברה שוכנת בישראל ויש לה משרדים בארה"ב בדאלאס ובמיאמי.
+  - ציטוט: „The company, which is based in Israel and has U.S. offices in Dallas and Miami“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 11 · confirmed
+- **c19** לפי MedCity News, אולטרסאונד ממוקד פועל בריכוז גלי קול רבים בעוצמה גבוהה בעזרת עדשה אקוסטית וכיוון האנרגיה בעזרת הדמיה רפואית.
+  - ציטוט: „Focused ultrasound works by concentrating multiple high intensity sound waves using an acoustic lens and targeting that energy source with medical imaging technology.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 6 · confirmed
+- **c21** הטיפול מתבצע בהנחיית MRI לניטור בזמן אמת.
+  - ציטוט: „The treatment is done under Magnetic Resonance Imaging (MRI) guidance for real time treatment monitoring.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 4 · confirmed
+- **c16** לפי פרה, כדי להגיע למוח האולטרסאונד חייב לעבור דרך עצם, שבולעת ומפזרת אנרגיה.
+  - ציטוט: „In order to reach the brain, ultrasound must first travel through bone, which absorbs and diffuses energy.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 13 · confirmed
+- **c51** לפי MedCity News, הדירקטוריון מינה את מוריס פרה למנכ"ל ב-2014, והוא התמקד בנוירולוגיה.
+  - ציטוט: „chief executive back in 2014, who refocused on Insightec“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 11 · confirmed
+- **c17** לפי MDDI, כשהקרניים מגיעות למוח הן צריכות להתיישר כך שיפגעו רק ברקמה המיועדת.
+  - ציטוט: „Upon reaching the brain, ultrasound beams need to align in a way that targets only the intended tissue.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 13 · confirmed
+- **c18** לפי פרה, הטכנולוגיה שמיישרת את קרני האולטרסאונד דומה לטכנולוגיה שישראל משתמשת בה במערכת כיפת ברזל.
+  - ציטוט: „The technology that aligns the ultrasound beams is similar to the technology that Israel uses for its iron dome defense system“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 13 · confirmed
+- **c22** לפי MDDI, במהלך ההליך שנמשך שלוש עד ארבע שעות המטופל ער לגמרי ועונד כובע קירור.
+  - ציטוט: „During the three to four hour procedure, the fully-conscious patient wears a cooling cap.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 13 · confirmed
+- **c23** לפי MDDI, מטופלים עשויים להרגיש כאבי ראש, סחרחורת ונימול בחלקי גוף בכל פולס אולטרסאונד של 10-15 שניות.
+  - ציטוט: „Patients may feel headaches, dizziness, and numbness in parts of the body with each 10-15 second pulse of ultrasound.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 15 · confirmed
+- **c24** לפי אינסייטק, הטיפול דורש מפגש אחד בלי הרדמה, וכך המטופלים חוזרים במהירות לפעילות רגילה.
+  - ציטוט: „The treatment requires a single session with no anesthesia, allowing patients to quickly return to normal activity.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 4 · confirmed
+- **c35** לפי MDDI, אינסייטק בחנה את הטכנולוגיה במשך שלוש שנים בניסוי אקראי עם הליך דמה בקרב 76 מטופלים שלא הגיבו לתרופות.
+  - ציטוט: „Insightec studied its technology for three years in a randomized and sham-controlled clinical trial involving 76 patients who did not respond to drug therapy.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 14 · confirmed
+- **c28** לפי אינסייטק, במחקר נרשמו 76 מטופלים, ו-56 מהם חולקו אקראית לטיפול ו-20 להליך דמה.
+  - ציטוט: „A total of 76 patients were enrolled in the study and randomly assigned to receive the Exablate treatment (56 patients) or the sham procedure (20 patients)“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 6 · confirmed
+- **c31** לפי אינסייטק, שנה אחרי ההליך נשמר אצל מטופלי Exablate Neuro שיפור של 40% לעומת הבסיס.
+  - ציטוט: „A year following the procedure, the patients who underwent the Exablate Neuro procedure retained a 40% improvement in these scores compared to baseline.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 6 · confirmed
+- **c32** לפי אינסייטק, בקבוצת הביקורת לא נרשם שיפור, ויש שחוו החמרה קלה לאחר הליך הדמה.
+  - ציטוט: „Patients in the control group had no improvement, and some experienced a slight worsening after the sham procedure before they crossed over into the treatment group.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 6 · confirmed
+- **c25** לפי MassDevice, אינסייטק הגישה בקשה לאישור טרום-שיווק ל-Exablate Neuro באוקטובר 2015.
+  - ציטוט: „Insightec applied for pre-market approval for the Exablate Neuro treatment in October 2015.“
+  - [MassDevice, FDA approves Insightec's Exablate Neuro, 2016](https://www.massdevice.com/fda-approves-insightecs-exablate-neuro-focused-ultrasound-device/) · שורה 4 · confirmed
+- **c27** לפי MDDI, ה-FDA העניק ל-Exablate Neuro אישור טרום-שיווק ביולי, ונתן למנתחים גישה חדשה לגמרי לטיפול ברעד.
+  - ציטוט: „FDA granted Exablate Neuro premarket approval in July, giving surgeons a completely new approach for treating tremors.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 9 · confirmed
+- **c26** לפי אינסייטק, ה-FDA אישר את מערכת Exablate Neuro לטיפול לא פולשני ברעד חיוני בחולים שלא הגיבו לתרופות.
+  - ציטוט: „announced today that the FDA has approved its Exablate Neuro system for the non-invasive treatment of essential tremor (ET) in patients who have not responded to medication.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 3 · confirmed
+- **c34** לפי MDDI, אישור ה-FDA מחייב את אינסייטק לבצע מחקרי מעקב שנתיים במשך חמש שנים אחרי הטיפול.
+  - ציטוט: „requires Insightec to conduct follow up studies evaluating patients from the clinical trial each year through five years following treatment“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 14 · confirmed
+- **c60** ב-2004 מערכת Exablate הייתה מכשיר האולטרסאונד הממוקד הראשון שאושר בידי ה-FDA לטיפול בפיברואידים ברחם.
+  - ציטוט: „Exablate system was the first focused ultrasound device to be approved by the US Food and Drug Administration for the treatment of uterine fibroids.“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 7 · confirmed
+- **c61** לפי MedCity News, החברה קיבלה אישור FDA ב-2004 לטיפול בפיברואידים וב-2012 לטיפול בכאב מסרטן עצמות.
+  - ציטוט: „The company received FDA approval in 2004 for the use of its technology in treating uterine fibroids, followed by another approval in 2012 as a pain treatment for bone cancers“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 8 · confirmed
+- **c64** לפי MassDevice, Exablate Neuro קיבל אישור ממשרד הבריאות של קנדה במאי.
+  - ציטוט: „Exablate Neuro won a nod from Health Canada in May.“
+  - [MassDevice, FDA approves Insightec's Exablate Neuro, 2016](https://www.massdevice.com/fda-approves-insightecs-exablate-neuro-focused-ultrasound-device/) · שורה 7 · confirmed
+- **c65** לפי MDDI, לטכנולוגיה יש אישור רגולטורי גם בקנדה, קוריאה וישראל.
+  - ציטוט: „The technology also has the regulatory nod in Canada, Korea, and Israel.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 18 · confirmed
+- **c36** ד"ר ג'פרי אליאס אמר שהמטופלים מראים שליטה מיידית ברעד ויכולים לחזור לבצע משימות יומיומיות כמו אכילה וכתיבה.
+  - ציטוט: „The patients we have treated show immediate tremor control, allowing them to regain ability to perform daily tasks such as eating and writing“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 7 · confirmed
+- **c46** פרה סיפר בראיון טלפוני שהטיפול איפשר למטופלים ליהנות מתחביביהם או להאריך את הקריירה המקצועית שלהם.
+  - ציטוט: „In a phone interview, Ferré said the treatment has enabled patients to enjoy their hobbies or extend their professional careers.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 15 · confirmed
+- **c43** לפי MDDI ב-2016, אינסייטק ספרה כ-500 הליכי מוח בעזרת הטכנולוגיה ב-30 מרכזים רפואיים בעולם.
+  - ציטוט: „To date, InSightec counts about 500 brain procedures that have been performed with its technology at 30 medical centers around the world.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 18 · confirmed
+- **c47** לפי MedCity News, אינסייטק זכתה לכיסוי מ-18 תוכניות Blue בארה"ב, המקבילות לכ-50 מיליון מבוטחים.
+  - ציטוט: „Insightec has also won coverage from 18 Blue plans around the country, equivalent to around 50 million covered lives.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 24 · confirmed
+- **c48** לפי MedCity News, הטיפול מאושר כהטבה מכוסה במדיקר ב-38 מדינות בארה"ב.
+  - ציטוט: „Insightec has finally made strides in its reimbursement strategy and is currently approved as a Medicare covered benefit in 38 states.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 24 · confirmed
+- **c76** לפי MedCity News, בעתיד הקרוב אינסייטק צפויה לטפל בכאב נוירופתי, שאושר לה באירופה, ברוסיה ובקוריאה.
+  - ציטוט: „In the near future, Insightec is likely to tackle neuropathic pain, an indication for which it has already received approval in Europe, Russia and Korea.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 36 · confirmed
+- **c77** לפי MDDI, ביישום נוסף משתמשים באולטרסאונד כדי לפתוח זמנית את מחסום הדם-מוח להעברת תרופות ממוקדת למוח.
+  - ציטוט: „In one of them, ultrasound is used to temporarily open the blood brain barrier for targeted drug delivery to the brain.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 20 · confirmed
+- **c79** לפי MedCity News, מספר היצרנים בתחום האולטרסאונד הממוקד זינק לכמעט 50 חברות.
+  - ציטוט: „Additionally, the number of manufacturers working in the space have ballooned to nearly 50 companies.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 32 · confirmed
+- **c74** Exablate Neuro זכה ב-2018 בפרס אדיסון בקטגוריית החדשנות הרפואית, לפי אתר החברה.
+  - ציטוט: „EDISON AWARD2018Exablate Neuro Takes Top Honor in Medical Innovations Category“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 99 · confirmed
+- **c75** לפי אתר החברה, ב-2018 פאסט קומפני דירגה את אינסייטק כחברה החדשנית מספר 1 במגזר הישראלי.
+  - ציטוט: „FAST COMPANY2018INSIGHTEC Named #1 Innovative Company, Israel Sector“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 96 · confirmed
+- **c53** לפי MassDevice, בינואר אינסייטק גייסה 22 מיליון דולר ומינתה את פרה, וקובי וורטמן, המנכ"ל לשעבר, פרש והצטרף לדירקטוריון.
+  - ציטוט: „In January Insightec pulled down a $22 million funding round and tapped Ferré, with former CEO Kobi Vortman stepping down and taking a seat on the board.“
+  - [MassDevice, FDA approves Insightec's Exablate Neuro, 2016](https://www.massdevice.com/fda-approves-insightecs-exablate-neuro-focused-ultrasound-device/) · שורה 11 · confirmed
+- **c57** לפי MedCity News, ב-2017 החברה גייסה סבב E של 150 מיליון דולר בהובלת Koch Disruptive Technologies בשווי של 610 מיליון דולר.
+  - ציטוט: „a $150 million Series E round led by Koch Disruptive Technologies in 2017 at a post-money valuation of $610 million.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 13 · confirmed
+- **c78** לפי MedCity News, פרה מקווה להתקין 300 מערכות או יותר בארה"ב בעשור הקרוב.
+  - ציטוט: „with the hope to install 300 or more systems in the U.S. over the next decade.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 25 · confirmed
+- **c58** לפי אתר החברה, לאינסייטק 400 עובדים במשרדים בחיפה, מיאמי, דאלאס, שנגחאי וטוקיו.
+  - ציטוט: „400 strong at offices in Haifa, Israel, Miami, Dallas, Shanghai, and Tokyo“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 24 · confirmed
+- **c70** לפי קרן האולטרסאונד הממוקד, קובי וורטמן עצמו הפך למטופל.
+  - ציטוט: „Now, in a unique turn of events, he has become a patient himself“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 3 · confirmed
+- **c71** לפי בניו של וורטמן, הטיפול הפחית מאוד רעד וקשיחות והביא לשיפור בתנוחת גופו ובמרחק ההליכה שלו.
+  - ציטוט: „He had much less tremors and stiffness, which led to an improvement in his posture and how far he can walk.“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 18 · confirmed
+- **c72** לפי בניו של וורטמן, הרופא שלו ד"ר ליאור לב-טוב ברמב"ם מעוניין בטיפולים חדשניים.
+  - ציטוט: „We were fortunate that his physician, Dr. Lior Lev-Tov at Rambam Hospital, is interested in trying new, innovative treatments.“
+  - [Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman](https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/) · שורה 14 · confirmed
+- **c37** קרלוס פניה מה-FDA אמר שהמכשיר החדש אינו מרפא אך יכול לסייע למטופלים ליהנות מאיכות חיים טובה יותר.
+  - ציטוט: „this new device is not a cure but could help patients enjoy a better quality of life.“
+  - [MassDevice, FDA approves Insightec's Exablate Neuro, 2016](https://www.massdevice.com/fda-approves-insightecs-exablate-neuro-focused-ultrasound-device/) · שורה 5 · confirmed
+- **c33** לפי Practical Neurology, בקבוצת Exablate Neuro דווחו 184 אירועים שליליים, מהם 137 קלים ו-46 בינוניים.
+  - ציטוט: „184 adverse events (AEs) were reported in the Exablate Neuro group (137 mild AEs and 46 moderate AEs).“
+  - [Practical Neurology, The FDA Has Approved a Focused Ultrasound Device for Essential Tremor](https://practicalneurology.com/news/the-fda-has-approved-a-focused-ultrasound-device-for-essential-tremor/2475661/) · שורה 8 · confirmed
+- **c38** לפי ד"ר קרישנה, אולטרסאונד ממוקד הוא חלופה לגירוי מוחי עמוק ולא תחליף, ולחלק מהמטופלים יש גולגולת עבה מדי.
+  - ציטוט: „But Krishna added that focused ultrasound offers an alternative to deep brain stimulation, not a replacement. Some patients have skulls too thick for ultrasound.“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 17 · confirmed
+- **c42** לפי MedCity News, לאולטרסאונד ממוקד סיכון נמוך לזיהום או דימום והחלמה מהירה בהרבה, של שעות או ימים.
+  - ציטוט: „Focused ultrasound, on the other hand, has little risk of infection or bleeding and a much faster recovery time of hours or days, rather than weeks.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 20 · confirmed
+- **c45** לפי MedCity News, ציוד Exablate Neuro עולה כ-2 מיליון דולר וההליך האמבולטורי נמשך שעתיים עד ארבע.
+  - ציטוט: „The cost of the Exablate Neuro equipment is around $2 million and the outpatient procedure takes between two and four hours.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 22 · confirmed
+- **c49** לפי MedCity News, למרות האישורים וההשקעות, החזר כספי ושוק אמריקאי בר-קיימא לטכנולוגיה לא התממשו.
+  - ציטוט: „But, the approval and investments notwithstanding, reimbursement and a viable U.S. market for the technology failed to materialize.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 8 · confirmed
+- **c50** לפי MedCity News, אחת הסיבות לכישלון מוצר הפיברואידים של אינסייטק הייתה הסטטוס קוו: העסק המשתלם של ספקים רבים בביצוע כריתות רחם.
+  - ציטוט: „the status quo: the lucrative business many providers had in performing hysterectomies.“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 30 · confirmed
+- **c14** לפי המכונים הלאומיים לבריאות של ארה"ב, כפי שדווח ב-MDDI, עד 10 מיליון בני אדם בארצות הברית סובלים מרעד חיוני.
+  - ציטוט: „According to the National Institutes of Health, as many as 10 million people in the United States suffer from essential tremor“
+  - [MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment](https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment) · שורה 12 · confirmed
+- **c29** לפי אינסייטק, מטופלי Exablate Neuro הראו שיפור של כמעט 50% ברעד ובתפקוד המוטורי שלושה חודשים אחרי הטיפול לעומת הבסיס.
+  - ציטוט: „Patients treated with the Exablate Neuro showed nearly a 50% improvement in their tremors and motor function three months after treatment compared to their baseline score.“
+  - [InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016](https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/) · שורה 6 · confirmed
+- **c30** לפי Practical Neurology, אחרי שלושה חודשים נרשם שיפור של 46.9% בציון CRST לעומת הבסיס אצל המטופלים.
+  - ציטוט: „After 3 months, participants treated with Exablate Neuro showed a 46.9% improvement from baseline in CRST score“
+  - [Practical Neurology, The FDA Has Approved a Focused Ultrasound Device for Essential Tremor](https://practicalneurology.com/news/the-fda-has-approved-a-focused-ultrasound-device-for-essential-tremor/2475661/) · שורה 6 · confirmed
+- **c67** לפי MedCity News, ב-2018 הרגולטורים הרחיבו את האינדיקציה לפרקינסון עם רעד דומיננטי.
+  - ציטוט: „That was followed up with an expanded indication from regulators in 2018 for the treatment of with tremor-dominant“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 23 · confirmed
+- **c68** לפי Practical Neurology, המכשיר אושר קודם ב-2021 לטיפול בחולי פרקינסון עמיד לתרופות עם בעיות ניידות, קשיחות או דיסקינזיה.
+  - ציטוט: „The device was previously approved in 2021 for the treatment of people with drug-refractory Parkinson disease (PD) with mobility, rigidity, or dyskinesia symptoms.“
+  - [Practical Neurology, The FDA Has Approved a Focused Ultrasound Device for Essential Tremor](https://practicalneurology.com/news/the-fda-has-approved-a-focused-ultrasound-device-for-essential-tremor/2475661/) · שורה 4 · confirmed
+- **c80** לפי הודעת סטרייקר, חברת Mako Surgical נרכשה תמורת 30 דולר למניה, במחיר רכישה כולל של כ-1.65 מיליארד דולר.
+  - ציטוט: „for $30.00 per share with an aggregate purchase price of approximately $1.65 billion.“
+  - [Stryker Investor Relations, Stryker Announces Definitive Agreement to Acquire MAKO Surgical Corp. for $1.65 Billion (2013)](https://investors.stryker.com/press-releases/news-details/2013/Stryker-Announces-Definitive-Agreement-to-Acquire-MAKO-Surgical-Corp-for-165-Billion/default.aspx) · שורה 4 · confirmed
+- **c81** אינסייטק היא חברה ישראלית פרטית לציוד רפואי מטירת הכרמל, שמוכרת ציוד אולטרסאונד ממוקד בהנחיית MR.
+  - ציטוט: „Insightec was founded in 1999 and has its corporate headquarters in Tirat Carmel, Israel, with global offices“
+  - [The Times of Israel: Israeli startup uses ultrasound waves to reduce Parkinson's tremors](https://www.timesofisrael.com/israeli-startup-uses-ultrasound-waves-to-reduce-parkinsons-tremors/) · שורה 47 · confirmed
+- **c82** אינסייטק היא חברה ישראלית פרטית לציוד רפואי מטירת הכרמל, שמוכרת ציוד אולטרסאונד ממוקד בהנחיית MR.
+  - ציטוט: „InSightec Ltd. is privately held by Elbit Imaging, General Electric, and MediTech Advisors.“
+  - [The Times of Israel: Israeli startup uses ultrasound waves to reduce Parkinson's tremors](https://www.prnewswire.com/news-releases/insightecs-exablate-neuro-system-awarded-european-ce-mark-for-non-invasive-treatment-of-neurological-disorders-in-the-brain-181981381.html) · שורה 10 · confirmed
+- **c83** מייסד: קובי וורטמן, וגם אודד תמיר
+  - ציטוט: „שני מייסדיה, ד"ר קובי וורטמן המכהן כנשיא ומנכ"ל החברה, ועודד טמיר שאחראי על ענייני הכספים והתפעול“
+  - [וואלה! (מתוך הארץ): כתבה על אינסייטק, 2002](https://finance.walla.co.il/item/171051) · שורה 6 · confirmed
+- **c84** מייסד: קובי וורטמן, וגם אודד תמיר
+  - ציטוט: „Kobi founded the company in 1999.“
+  - [InSightec, About us](https://insightec.com/about-us/) · שורה 50 · confirmed
+- **c85** מאז: 1999
+  - ציטוט: „Insightec was founded in 1999 and has its corporate headquarters in Tirat Carmel, Israel, with global offices“
+  - [The Times of Israel: Israeli startup uses ultrasound waves to reduce Parkinson's tremors](https://www.timesofisrael.com/israeli-startup-uses-ultrasound-waves-to-reduce-parkinsons-tremors/) · שורה 47 · confirmed
+- **c88** פרה הוא מייסד ומנכ"ל לשעבר של Mako Surgical.
+  - ציטוט: „Prior to INSIGHTEC, Ferré served as CEO and Chairman of the Board of MAKO Surgical Corp.,“
+  - [Globes: Insightec CEO confident of $30-50 billion exit](https://insightec.com/team/maurice-r-ferre-md) · שורה 9 · confirmed
+- **c89** בטירת הכרמל
+  - ציטוט: „Tirat Carmel, Israel-based company Insightec“
+  - [MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019](https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/) · שורה 5 · confirmed
+- **c-aud-20261127-1** לפי MedCity News, ב-2019 כיסו את הטיפול 18 תוכניות Blue בארה"ב, המקבילות לכ-50 מיליון מבוטחים, ומדיקר כיסה אותו ב-38 מדינות; לפי אינסייטק, ביולי 2020 הושלם כיסוי מדיקר בכל 50 המדינות.
+  - ציטוט: „complete Medicare coverage across all 50 states“
+  - [Insightec, Medicare coverage for essential tremor across all 50 states, July 13, 2020](https://www.insightec.com/news/medicare-coverage-essential-tremor/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src2** MedCity News, Insightec wants to usher in a new era of incisionless surgery, 7.2019 · press · https://medcitynews.com/2019/07/insightec-wants-to-usher-in-a-new-era-of-incisionless-surgery/
+- **src3** InSightec, הודעת אישור FDA ל-Exablate Neuro, 2016 · organisation · https://insightec.com/global/news-global/fda-approves-exablate-neuro-focused-ultrasound/
+- **src4** InSightec, About us · organisation · https://insightec.com/about-us/
+- **src5** MDDI Online, Insightec's Ultrasound Tech Wins FDA Nod as Essential Tremor Treatment · press · https://www.mddionline.com/business/insightecs-ultrasound-tech-wins-fda-nod-essential-tremor-treatment
+- **src6** Focused Ultrasound Foundation, פרופיל Jacob (Kobi) Vortman · organisation · https://www.fusfoundation.org/profiles/jacob-kobi-vortman-phd/
+- **src7** MassDevice, FDA approves Insightec's Exablate Neuro, 2016 · press · https://www.massdevice.com/fda-approves-insightecs-exablate-neuro-focused-ultrasound-device/
+- **src8** Practical Neurology, The FDA Has Approved a Focused Ultrasound Device for Essential Tremor · press · https://practicalneurology.com/news/the-fda-has-approved-a-focused-ultrasound-device-for-essential-tremor/2475661/
+- **src9** Stryker Investor Relations, Stryker Announces Definitive Agreement to Acquire MAKO Surgical Corp. for $1.65 Billion (2013) · official · https://investors.stryker.com/press-releases/news-details/2013/Stryker-Announces-Definitive-Agreement-to-Acquire-MAKO-Surgical-Corp-for-165-Billion/default.aspx
+- **src10** The Times of Israel: Israeli startup uses ultrasound waves to reduce Parkinson's tremors · press · https://www.timesofisrael.com/israeli-startup-uses-ultrasound-waves-to-reduce-parkinsons-tremors/
+- **src11** The Times of Israel: Israeli startup uses ultrasound waves to reduce Parkinson's tremors · press · https://www.prnewswire.com/news-releases/insightecs-exablate-neuro-system-awarded-european-ce-mark-for-non-invasive-treatment-of-neurological-disorders-in-the-brain-181981381.html
+- **src12** וואלה! (מתוך הארץ): כתבה על אינסייטק, 2002 · press · https://finance.walla.co.il/item/171051
+- **src13** Globes: Insightec CEO confident of $30-50 billion exit · press · https://insightec.com/team/maurice-r-ferre-md
+- **src9001** Insightec, Medicare coverage for essential tremor across all 50 states, July 13, 2020 · organisation · https://www.insightec.com/news/medicare-coverage-essential-tremor/
+
+## תמונות (6)
+
+- **m1** הלוגו של חברת INSIGHTEC באותיות אפורות, עם קו ירוק וקו כחול בתוך האות H.
+  - מקור: https://commons.wikimedia.org/wiki/File:INSIGHTEC_LOGO_FINAL_RGB.jpg · Wikimedia Commons · קרדיט: Xenmen · רישיון: CC BY-SA 4.0
+- **m2** צילום MRI לרוחב של ראש, ארבעה ימים אחרי טיפול באולטרסאונד ממוקד בהנחיית MRI לרעד חיוני, כשהנקודה שטופלה בתלמוס מסומנת בעיגול אדום. התיאור ב-Commons לא מציין שהטיפול נעשה בציוד של אינסייטק.
+  - מקור: https://commons.wikimedia.org/wiki/File:MRI-guided_HIFU%2C_essential_tremor%2C_02-14_165%2C_pointed.png · Wikimedia Commons · קרדיט: Jmarchn · רישיון: CC BY-SA 3.0
+- **m8** מבט מדניה בחיפה על טירת כרמל, עם שכונות מגורים ואזור תעשייה ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:NeotCarmel3997.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m10** אזור התעשייה המערבי של טירת כרמל, בצילום מדניה בחיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:TiratCarmelWestIndustrialZone4001.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m11** אזור התעשייה המזרחי של טירת כרמל, בצילום מדניה בחיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:TiratHacarmelEasthIdndustrialZone3996.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m13** צילום אוויר של טירת כרמל, עם חממות בחזית והר הכרמל מאחור
+  - מקור: https://commons.wikimedia.org/wiki/File:WikiAir_Flight_IL-13-02_1209.JPG · Wikimedia Commons · קרדיט: Meronim · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m3** ראיון עם קובי וורטמן, נשיא אינסייטק ומנכ"ל החברה. · https://www.youtube.com/watch?v=BG_-7Tc0wuo · YouTube
+- **m4** סרטון שמסביר מהו הטיפול באולטרסאונד ממוקד של אינסייטק. · https://www.youtube.com/watch?v=z3wHE76ghjI · YouTube
+- **m5** הדמיית תלת-ממד של פלטפורמת Exablate Neuro של אינסייטק לטיפול ברעד חיוני. · https://www.youtube.com/watch?v=AS-yWnlG4cw · YouTube
+- **m6** סרט של הארגון על עצמו: מנתח מוח מסביר את הטיפול באולטרסאונד ממוקד ברעד חיוני ובפרקינסון. · https://www.youtube.com/watch?v=w-PbeFG4i7Y · YouTube
+- **m7** סרט של הארגון על עצמו: עדות מונפשת של מטופל עם רעד פרקינסוני על חוויית הטיפול באולטרסאונד ממוקד. · https://www.youtube.com/watch?v=D-3ygRxS_dg · INSIGHTEC
+
+## מחלוקות (4)
+
+- כמה אנשים בארה"ב סובלים מרעד חיוני?
+  - לפי אינסייטק, יותר מ-5 מיליון ‹c13›
+  - לפי המכונים הלאומיים לבריאות של ארה"ב, כפי שדווח ב-MDDI, עד 10 מיליון ‹c14›
+- היכן נמצא מטה אינסייטק בישראל?
+  - בטירת הכרמל ‹c4, c89›
+  - לפי אתר החברה, המשרדים בחיפה, מיאמי, דאלאס, שנגחאי וטוקיו ‹c58›
+- כמה היה השיפור ברעד אחרי שלושה חודשים?
+  - לפי אינסייטק, כמעט 50% ברעד ובתפקוד המוטורי ‹c29›
+  - לפי Practical Neurology, 46.9% בציון CRST ‹c30›
+- מתי אושר Exablate לפרקינסון?
+  - לפי MedCity News, ב-2018 הורחבה האינדיקציה לפרקינסון עם רעד דומיננטי ‹c67›
+  - לפי Practical Neurology, ב-2021 לפרקינסון עמיד לתרופות עם בעיות ניידות, קשיחות או דיסקינזיה ‹c68›
+
+## מה לא נמצא
+
+- הדף לא יודע מה העלו מחקרי המעקב של חמש השנים שה-FDA דרש
+- הדף לא יודע כמה מערכות הותקנו בארה"ב בפועל מאז 2019
+
+## הערות מהדרך
+
+- מחלוקת d6 יושבה (settle 24.11): בכמה נמכרה Mako Surgical לסטרייקר? · https://investors.stryker.com/press-releases/news-details/2013/Stryker-Announces-Definitive-Agreement-to-Acquire-MAKO-Surgical-Corp-for-165-Billion/default.aspx
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.fusfoundation.org/the-technology/timeline-of-focused-ultrasound/essential-trem
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/27557301/
+- מחלוקת שנרשמה במחקר: תאריך האישור: רוב המקורות אומרים 16.7.2016, ובמקורות אחרים מופיעים תאריכים מאוחרים יותר שנראים כהודעות או עדכוני תווית (למשל 2018 ו-2025).
+- מחלוקת שנרשמה במחקר: מייסדים: ויקיפדיה מציינת את Vortman ואת Oded Tamir, ומקורות אחרים מציינים רק את Vortman.
+- מחלוקת שנרשמה במחקר: נתון השיפור של 73% אחרי 5 שנים מגיע מהחברה עצמה.

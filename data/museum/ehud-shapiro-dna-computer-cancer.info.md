@@ -1,0 +1,266 @@
+# דף מידע: אהוד שפירא וצוותו במכון ויצמן בנו מחשב זעיר מ-DNA שזיהה במבחנה סימני סרטן
+
+`ehud-shapiro-dna-computer-cancer` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c21** פרופ' אהוד שפירא וחוקרים ממכון ויצמן הישראלי בנו לפני כמה שנים את המחשב הביו-מולקולרי הקטן בעולם.
+  - ציטוט: „Professor Ehud Shapiro and researchers at Israel’s Weizmann Institute constructed the world’s smallest biomolecular computer a few years ago.“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 5 · confirmed
+- **c23** המחשב הזעיר כה קטן שטריליון מהם נכנסים בטיפת מים, וקלטו, פלטו ותוכנתו עשויים ממולקולות DNA.
+  - ציטוט: „The microscopic computer is so minuscule a trillion could fit in a drop of water.“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 9 · confirmed
+- **c17** ב-28 באפריל 2004 דיווחו שפירא ועמיתיו ממכון ויצמן ב-Nature על יצירת המחשב המולקולרי הראשון שעשוי להיות בעל שימוש רפואי.
+  - ציטוט: „On 28th April 2004, Ehud Shapiro and colleagues, from the Weizmann Institute, reported online in Nature the creation of the first molecular computer that could have medical use.“
+  - [Nature Reviews Genetics, 2004](https://www.nature.com/articles/nrg1369) · שורה 2 · confirmed
+- **c8** בסדרת ניסויי מבחנה תכנת הצוות את המחשב לזהות מולקולות RNA המצביעות על סרטן הערמונית ובעקבות אבחנה נכונה לשחרר גדילי DNA קצרים שנועדו להרוג תאי סרטן.
+  - ציטוט: „the team programmed the computer to identify RNA molecules that indicate the presence of prostate cancer and, following a correct diagnosis, to release the short DNA strands designed to kill cancer cells.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 3 · confirmed
+- **c9** הצוות הצליח לזהות במבחנה גם סימנים של סוג אחד של סרטן ריאות.
+  - ציטוט: „they were able to identify, in the test tube, the signs of one form of lung cancer.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 3 · confirmed
+- **c10** החוקרים מקווים ליצור יום אחד "רופא בתא" שיפעל בתוך גוף חי, יזהה מחלה ויטפל בה לפני שיופיעו תסמינים חיצוניים.
+  - ציטוט: „which will be able to operate inside a living body, spot disease and apply the necessary treatment before external symptoms even appear.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 3 · confirmed
+- **c2** את הצוות הוביל פרופ' אהוד שפירא, והוא כלל את הסטודנטים למחקר יעקב בנבנישתי, בנימין גיל, אורי בן-דור ואת ד"ר רבקה אדר.
+  - ציטוט: „Headed by Prof. Ehud Shapiro, of the Departments of Computer Sciences and Applied Mathematics, and Biological Chemistry, the team included research students Yaakov Benenson, Binyamin Gil, Uri Ben-Dor and Dr. Rivka Adar.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 1 · confirmed
+- **c1** צוות ממכון ויצמן למדע שפיתח את המחשב פרסם את התוצאות בכתב העת Nature.
+  - ציטוט: „The Weizmann Institute of Science team that developed the computer published these results today in Nature.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 1 · confirmed
+- **c16** מכון ויצמן למדע ברחובות, ישראל, הוא אחד ממוסדות המחקר הרב-תחומיים המובילים בעולם.
+  - ציטוט: „The Weizmann Institute of Science in Rehovot, Israel, is one of the world's top-ranking multidisciplinary research institutions.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 7 · confirmed
+- **c11** הגרסה המקורית של המחשב הביו-מולקולרי, שביצעה חישובים מתמטיים פשוטים במבחנה, הוצגה על ידי שפירא ועמיתיו ב-2001.
+  - ציטוט: „The original version of the biomolecular computer (also created in a test tube) capable of performing simple mathematical calculations, was introduced by Shapiro and colleagues in 2001.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 4 · confirmed
+- **c12** מערכת משופרת שמשתמשת במולקולת הקלט כמקור האנרגיה היחיד דווחה ב-2003 ונכללה בספר השיאים של גינס 2004 כהתקן החישוב הביולוגי הקטן ביותר.
+  - ציטוט: „An improved system, which uses its input DNA molecule as its sole source of energy, was reported in 2003 and was listed in the 2004 Guinness Book of World Records as the smallest biological computing device.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 4 · confirmed
+- **c32** לפני עשור הדגים המדען ליאונרד אדלמן את החישוב הראשון מבוסס ה-DNA, והפתיע את העולם.
+  - ציטוט: „Ten years ago, computer scientist Leonard Adleman surprised the world by demonstrating the first DNA-based computation.“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 3 · confirmed
+- **c33** החישוב הראשון של אדלמן היה הוכחת היתכנות בלבד, משימה פשוטה שדרשה כמות עצומה של עבודת שולחן מעבדה.
+  - ציטוט: „While his first calculation was a only a proof of principle - a simple task performed with an inordinate amount of benchwork“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 3 · confirmed
+- **c4** במחשבים ביולוגיים קודמים ממעבדתו של שפירא, הקלט, הפלט והתוכנה מורכבים מ-DNA ואנזימים המשמשים כחומרה.
+  - ציטוט: „are all composed of DNA, the material of genes, while DNA-manipulating enzymes are used as“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 2 · confirmed
+- **c46** כשנה קודם לכן זכה שפירא לכותרות בינלאומיות על מכונת חישוב מולקולרית ניתנת לתכנות המורכבת מאנזימים ומולקולות DNA.
+  - ציטוט: „Around a year ago, Prof. Ehud Shapiro of the Weizmann Institute made international headlines for devising a programmable molecular computing machine composed of enzymes and DNA molecules.“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 11 · confirmed
+- **c47** בגרסת 2003 מולקולת ה-DNA היחידה שמספקת את נתוני הקלט מספקת גם את כל הדלק הדרוש.
+  - ציטוט: „the single DNA molecule that provides the computer with the input data also provides all the necessary fuel.“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 11 · confirmed
+- **c48** המכשיר המחודש שובר שני קשרים במולקולת הקלט ומשחרר את האנרגיה שבהם כחום.
+  - ציטוט: „It breaks two bonds in the DNA input molecule, releasing the energy stored in these bonds as heat.“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 12 · confirmed
+- **c43** לפי גינס, ניסויים הראו שמיקרוליטר של תמיסת מלח עם 3 טריליון התקני DNA מבצע 66 מיליארד פעולות בשנייה.
+  - ציטוט: „Experiments have shown that a microlitre of salt solution, containing 3 trillion self-contained DNA computing devices can perform 66 billion operations per second“
+  - [Guinness World Records, 20.2.2003](https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device) · שורה 17 · confirmed
+- **c49** לפי ההודעה, כפית של 'מרק מחשבים' יכולה להכיל 15,000 טריליון מחשבים כאלה המבצעים יחד 330 טריליון פעולות בשנייה בדיוק של 99.9% לצעד.
+  - ציטוט: „can contain 15,000 trillion such computers, together performing 330 trillion operations per second with 99.9% accuracy per step.“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 13 · confirmed
+- **c44** לפי גינס, תוצאות המחקר הוכרזו ב-24 בפברואר 2003 בכתב העת PNAS.
+  - ציטוט: „The results were announced on 24 February 2003 in the Proceedings of the National Academy of Sciences.“
+  - [Guinness World Records, 20.2.2003](https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device) · שורה 17 · confirmed
+- **c51** המחקר של 2003 נעשה על ידי בנבנישתי, אדר, פז-אליצור, לבנה ושפירא ממחלקות הכימיה הביולוגית ומדעי המחשב ומתמטיקה שימושית במכון ויצמן.
+  - ציטוט: „The study was carried out by Yaakov Benenson, Dr. Rivka Adar, Dr. Tamar Paz-Elizur, Prof. Zvi Livneh and Prof. Ehud Shapiro“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 15 · confirmed
+- **c45** לפי גינס, חברי הצוות של 2003 היו בנבנישתי, אדר, פז-אליצור, לבנה ושפירא, כולם מישראל.
+  - ציטוט: „The team consisted of Yaakov Benenson, Rivka Adar, Tamar Paz-Elizur, Zvi Livneh, and Ehud Shapiro (all Israel).“
+  - [Guinness World Records, 20.2.2003](https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device) · שורה 17 · confirmed
+- **c50** ההתקן זכה לאחרונה בשיא גינס על 'התקן החישוב הביולוגי הקטן ביותר'.
+  - ציטוט: „The device was recently awarded the Guinness World Record for“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 14 · confirmed
+- **c22** שפירא אמר שהחוקרים הוסיפו למחשב המולקולרי הקודם מודול קלט ומודול פלט.
+  - ציטוט: „We have taken our earlier molecular computer and augmented it with an input and output module.“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 7 · confirmed
+- **c5** מנגנון הקלט בגרסה החדשה נועד להעריך ריכוזים של מולקולות RNA מסוימות, שעשויות להיות מיוצרות ביתר או בחסר, בהתאם לסוג הסרטן.
+  - ציטוט: „The newest version's input apparatus is designed to assess concentrations of specific RNA molecules, which may be overproduced or under produced, depending on the type of cancer.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 2 · confirmed
+- **c6** המחשב מאבחן על סמך רמות ה-RNA שזוהו, בעזרת ידע רפואי שתוכנת מראש.
+  - ציטוט: „Using pre-programmed medical knowledge, the computer then makes its diagnosis based on the detected RNA levels.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 2 · confirmed
+- **c18** המחשב מנצל את תכונות זיווג הבסיסים של DNA כדי לזהות mRNA המעידים על מחלה, ואז משמיד אותם בשחרור מולקולות DNA אנטי-סנס.
+  - ציטוט: „This computer exploits the base-pairing properties of DNA to detect mRNAs that are diagnostic for disease and then destroys them by releasing antisense DNA molecules.“
+  - [Nature Reviews Genetics, 2004](https://www.nature.com/articles/nrg1369) · שורה 2 · confirmed
+- **c36** המחשב המולקולרי הוא סיכת ראש ארוכה של DNA שמכילה בכיפופה את מולקולת התרופה, גדיל DNA קצר המפריע לוויסות גנים.
+  - ציטוט: „The molecular computer is a long DNA hairpin containing the drug molecule (a short strand of DNA that interferes with gene regulation) in its bend.“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 5 · confirmed
+- **c34** קבוצת שפירא תכננה מולקולת DNA חישובית שמתמודדת עם חמש שאלות כן/לא כדי לקבוע אם סמני סרטן הערמונית הטיפוסיים קיימים.
+  - ציטוט: „designed a computational DNA molecule that can deal with a series of five yes/no questions in order to establish whether the typical markers of prostate cancer are present or not.“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 4 · confirmed
+- **c35** המחשב המולקולרי זקוק לחמש תשובות חיוביות כדי לשחרר את התרופה.
+  - ציטוט: „Essentially, the molecular computer needs five positive replies“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 4 · confirmed
+- **c37** כאשר כל חמש המנעולים נפתחו, התרופה משתחררת.
+  - ציטוט: „When all five locks have been broken, the drug is released.“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 5 · confirmed
+- **c7** בתגובה לאבחנת סרטן, יחידת הפלט יכולה להתחיל שחרור מבוקר של מולקולת DNA חד-גדילית שידוע שהיא מפריעה לפעילות תא הסרטן וגורמת לו להשמיד את עצמו.
+  - ציטוט: „the output unit of the computer can initiate the controlled release of a single-stranded DNA molecule that is known to interfere with the cancer cell's activities, causing it to self-destruct.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 2 · confirmed
+- **c38** החוקרים הפעילו בהצלחה את האוטומט על מערכת בדיקה שמדמה in vitro את החתימות המולקולריות הטיפוסיות של סרטן הערמונית.
+  - ציטוט: „The researchers successfully applied this automaton to a test system that recreates the typical molecular signatures of prostate cancer in vitro“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 6 · confirmed
+- **c31** לפי Chemistry World, קבוצתו של שפירא במכון ויצמן בישראל טוענת שיצרה אוטומט DNA שיכול 'לאבחן' תסמיני סרטן ו'לטפל' בהם, לפחות במבחנה.
+  - ציטוט: „claims to have created a DNA automaton that can“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 3 · confirmed
+- **c3** שפירא הציג את ממצאי הצוות בסימפוזיון בבריסל.
+  - ציטוט: „Shapiro presented the team's findings today at the Brussels symposium“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 1 · confirmed
+- **c25** הממצאים פורסמו ברשת ב-Nature והוצגו בסימפוזיון בבריסל.
+  - ציטוט: „The findings, which are published online by the science journal Nature and were presented at a symposium in Brussels“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 11 · confirmed
+- **c24** שפירא אמר שהעבודה היא ההוכחה הראשונה לישימות הרעיון וההדגמה הראשונה ליישום אפשרי בחיים האמיתיים של מחשב מסוג זה.
+  - ציטוט: „Our work represents the first actual proof of concept and the first actual demonstration of a possible real-life application for this kind of computer“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 10 · confirmed
+- **c14** שפירא אמר שלפני שנתיים בלבד הערכו שיידרשו עוד 10 שנים להגיע לנקודה שאליה הגיעו.
+  - ציטוט: „only two years ago we predicted that it would take another 10 years to reach the point we have reached today.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 5 · confirmed
+- **c41** לפי Chemistry World, העבודה מחזירה את היישומים הלא-טבעיים של DNA, שהיו עד כה בגדר גן שעשועים מולקולרי, אל העולם האמיתי.
+  - ציטוט: „This work takes the non-natural applications of DNA, which have been more like a molecular playground for the past 10 years, back to the real world“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 7 · confirmed
+- **c20** החזון של צוות מולקולרי רפואי שיוזרק לחולה, יזהה מחלה ויטפל בה התקרב צעד למציאות, כך ציטטה הביקורת את AFP.
+  - ציטוט: „The sci-fi vision of a molecular medical team that can be injected into a patient, coursing through his bloodstream to diagnose a disease and treat it, has taken a step nearer to reality“
+  - [Nature Reviews Genetics, 2004](https://www.nature.com/articles/nrg1369) · שורה 1 · confirmed
+- **c58** לרגל שנת המאה לטיורינג פנתה האקדמיה המלכותית הבריטית לשפירא להשתתף בפרסום מדעי מיוחד.
+  - ציטוט: „לרגל שנת המאה לטיורינג - שתיאר מכונה שמוזנת במידע, מעבדת אותו ומפיקה פלט - פנתה האקדמיה המלכותית הבריטית לפרופ' שפירא“
+  - [מקור ראשון, 2012](https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html) · שורה 99 · confirmed
+- **c27** שפירא אמר שיום אחד המחשב הרפואי עשוי להינתן כתרופה, להתפזר בגוף בזרם הדם ולזהות סמני מחלה בכל תא באופן אוטונומי.
+  - ציטוט: „Our medical computer might one day be administered as a drug, and be distributed throughout the body by the bloodstream to detect disease markers autonomously and independently in every cell“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 14 · confirmed
+- **c26** במקום ביופסיות שמנתחים במעבדה, מחשב ה-DNA עשוי לאבחן את המחלה ברקמה בתוך הגוף.
+  - ציטוט: „Instead of biopsies to remove cancerous tissue, which then must be analyzed in the laboratory, the DNA computer could potentially diagnose the disease within the tissue in the body.“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 13 · confirmed
+- **c28** לפי הדיווח, המחשב עשוי לאפשר לרופאים לטפל בסרטן בשלביו המוקדמים, לפני היווצרות גידולים, ולהעביר תרופות לתאים שקשה להגיע אליהם.
+  - ציטוט: „It could enable doctors to treat cancer in its earliest stages before tumours have formed and to deliver drugs to hard-to-reach cells if the disease has spread to other parts of the body.“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 15 · confirmed
+- **c59** בהרצאה ב-2011 תיאר שפירא שהכימותרפיה אינה סלקטיבית והורגת את כל התאים שמתחלקים מהר.
+  - ציטוט: „הכימותרפיה לא סלקטיבית.היא הורגת את כל התאים שמתחלקים מהר“
+  - [מכון ויצמן, הרצאה פופולרית של שפירא, 16.2.2011](https://www.weizmann.ac.il/popular_lectures/sites/popular_lectures/files/16.2.11_hvd_shpyr_.pdf) · שורה 6 · confirmed
+- **c54** שפירא אמר ש'תרופה טיפשה' כיום פועלת בגוף בכל מקום ובכל זמן, גם כשאין בה צורך.
+  - ציטוט: „כמו אלו שאנחנו צורכים היום, פועלת למעשה בתוך הגוף בכל מקום וכל הזמן, גם אם פעולתה אינה נדרשת“
+  - [מקור ראשון, 2012](https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html) · שורה 99 · confirmed
+- **c55** שפירא אמר שתרופות ניתנות לתכנות יוכלו להיות חזקות יותר מתרופות קיימות כי תופעות הלוואי שלהן יהיו פחותות.
+  - ציטוט: „החזון בנושא הזה הוא שתרופות אכן ניתנות לתכנות ואז הן יוכלו להיות חזקות הרבה יותר מתרופות קיימות, כי תופעות הלוואי שלהן יהיו פחותות“
+  - [מקור ראשון, 2012](https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html) · שורה 99 · confirmed
+- **c56** לפי הכתבה, בתנאי מעבדה הננו-מחשבים פועלים היטב: נכנסים לתא חי, מזהים מבחוץ מצב שמחייב תגובה ומשחררים תרופה.
+  - ציטוט: „בתנאי מעבדה הם פועלים היטב: נכנסים לתוך תא חי, מזהים מבחוץ מצב שמחייב תגובה“
+  - [מקור ראשון, 2012](https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html) · שורה 99 · confirmed
+- **c15** מחקרו של שפירא נתמך, בין השאר, על ידי מכון מורוס לחקר הסרטן וקרן סמואל ר. דוויק.
+  - ציטוט: „Prof. Ehud Shapiro's research is supported by the M.D. Moross Institute for Cancer Research, the Samuel R. Dweck Foundation“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 6 · confirmed
+- **c52** מחקרו של שפירא ב-2003 נתמך בין השאר על ידי מרכז דולפי ולולה אבנר, יד הנדיב וקרן רוברט ריס.
+  - ציטוט: „Prof. Ehud Shapiro's research is supported by the Dolfi and Lola Ebner Center for Biomedical Research, Yad Hanadiv, the Robert Rees Fund for Applied Research and the Samuel R. Dweck Foundation.“
+  - [ScienceDaily, 27.2.2003](https://www.sciencedaily.com/releases/2003/02/030227074409.htm) · שורה 16 · confirmed
+- **c29** שפירא הודה שיש מכשולים רבים מאוד ושהדבר עשוי לקחת עשרות שנים.
+  - ציטוט: „There are many, many hurdles. It could take decades,“
+  - [Al Jazeera, 2.5.2004](https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor) · שורה 17 · confirmed
+- **c39** לפי Chemistry World, נוסף על השאלה עד כמה המחשב ישרוד בגוף, יש לשקול בזהירות את עצם החדרת החומר הגנטי לאדם שאולי בריא.
+  - ציטוט: „Apart from the concern of how well the molecular computer would survive in the body, the very process of introducing genetic material into a (possibly healthy) person would need to be considered carefully.“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 6 · confirmed
+- **c40** בניגוד למבחנה, הגוף עשוי להכיל mRNA ערוכים או גורמי חלבון הנקשרים למחשב ה-DNA בדרכים שקשה לחזות.
+  - ציטוט: „Unlike the test tube with the cancer models, the body may contain edited mRNAs or protein factors that bind to the DNA computer in ways that cannot easily be predicted“
+  - [Chemistry World, 2004](https://chemistryworld.com/news/dna-computers-go-medical/3001282.article) · שורה 6 · confirmed
+- **c13** שפירא אמר כי ייתכן שיעברו עשרות שנים עד שמערכת כזו תפעל בתוך גוף האדם.
+  - ציטוט: „it may take decades before such a system operating inside the human body becomes reality.“
+  - [EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004](https://www.eurekalert.org/news-releases/555589) · שורה 5 · confirmed
+- **c57** לפי הכתבה, השלב הבא ייעשה בעכברים ולא במבחנה, והערכה זהירה היא שבתוך 5 עד 10 שנים יהיה ננו-רובוט ביולוגי ראשון לשימוש.
+  - ציטוט: „השלב הבא יבוצע בעכברים ולא במבחנה. הערכה זהירה: בתוך 10-5 שנים יהיה ננו-רובוט ביולוגי ראשון לשימוש“
+  - [מקור ראשון, 2012](https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html) · שורה 100 · confirmed
+- **c67** לפי אתר שיאי גינס, השיא של "ההתקן החישובי הביולוגי הקטן ביותר" נקבע ב-20 בפברואר 2003.
+  - ציטוט: „20 February 2003“
+  - [Guinness World Records, 20.2.2003](https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device) · שורה 16 · confirmed
+- **c70** הכרה: שיא גינס, Scientific American 50
+  - ציטוט: „A team of scientists led by Ehud Shapiro of the Weizmann Istitute of Science“
+  - [Guinness World Records, 20.2.2003](https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device) · שורה 11 · confirmed
+- **c71** הכרה: שיא גינס, Scientific American 50
+  - ציטוט: „Ehud Shapiro's research group is known for having developed the world's smallest biological computing device“
+  - [Guinness World Records: Smallest biological computing device](http://www.scientificamerican.com/article/the-2004-scientific-american-50-award-research-leaders-2004-11-11/) · שורה 27 · confirmed
+- **c72** שפירא היה טירון בביולוגיה כשמימש תכנון ראשון למחשב מולקולרי, כהתקן מכני דמוי לגו. התכנון נרשם כפטנט עם שובו למכון ויצמן ב-1998.
+  - ציטוט: „Shapiro realized his first design for a molecular computer as a LEGO-like mechanical device“
+  - [Bach Cantatas Website: Ehud Shapiro (Bass) - Short Biography](https://bach-cantatas.com/Bio/Shapiro-Ehud.htm) · שורה 42 · confirmed
+- **c73** שפירא היה טירון בביולוגיה כשמימש תכנון ראשון למחשב מולקולרי, כהתקן מכני דמוי לגו. התכנון נרשם כפטנט עם שובו למכון ויצמן ב-1998.
+  - ציטוט: „which was patented upon his return to Weizmann in 1998.“
+  - [Bach Cantatas Website: Ehud Shapiro (Bass) - Short Biography](https://bach-cantatas.com/Bio/Shapiro-Ehud.htm) · שורה 42 · confirmed
+- **c74** במחקר המשך יצרו בננסון וצוותו מחשב מולקולרי שמרפא סוג מסוים של סרטן בעכברים.
+  - ציטוט: „Once the team had designed the biomolecular computer, they tested it on mice with liver cancer.“
+  - [STAT: Biological computer targets cancer, spares healthy cells](https://www.statnews.com/2021/12/22/biological-computer-target-cancer-spare-healthy-cells/) · שורה 19 · confirmed
+- **c75** במחקר המשך יצרו בננסון וצוותו מחשב מולקולרי שמרפא סוג מסוים של סרטן בעכברים.
+  - ציטוט: „the mice who received the full computer both saw their tumors disappear and were spared from the toxicity.“
+  - [STAT: Biological computer targets cancer, spares healthy cells](https://www.statnews.com/2021/12/22/biological-computer-target-cancer-spare-healthy-cells/) · שורה 19 · confirmed
+- **c-aud-20261127-1** המחשב בודק ארבעה גנים שפעילותם חריגה בסרטן הערמונית, כדי לקבוע אם סמני המחלה הטיפוסיים קיימים.
+  - ציטוט: „For each cancer, the team targeted four genes that become either overactive or underactive in people with the disease.“
+  - [Science News, Injectable medibots: programmable DNA could diagnose and treat cancer, 2004](https://www.sciencenews.org/article/injectable-medibots-programmable-dna-could-diagnose-and-treat-cancer) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** רק אם כל ארבעת הגנים פעילים באופן חריג, התרופה משתחררת.
+  - ציטוט: „analyzes whether all four genes are abnormally active“
+  - [Scientific American, The 2004 Scientific American 50: Research Leaders, 11.11.2004](https://www.scientificamerican.com/article/the-2004-scientific-american-50-award-research-leaders-2004-11-11/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-2021 דיווחו בננסון ועמיתיו ב-ETH ציריך על מחשב ביולוגי אחר: מעגל גנטי שאפשר לתכנת, שמוחדר לתאים בתוך נגיף מהונדס. בניסוי בעכברים עם סרטן כבד נעלמו הגידולים אצל העכברים שקיבלו את המחשב המלא.
+  - ציטוט: „the mice who received the full computer both saw their tumors disappear“
+  - [STAT: Biological computer targets cancer, spares healthy cells](https://www.statnews.com/2021/12/22/biological-computer-target-cancer-spare-healthy-cells/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src2** Al Jazeera, 2.5.2004 · press · https://www.aljazeera.com/news/2004/5/2/dna-computer-may-be-a-future-doctor
+- **src3** Nature Reviews Genetics, 2004 · reference · https://www.nature.com/articles/nrg1369
+- **src4** EurekAlert, הודעה לעיתונות של מכון ויצמן, 2004 · official · https://www.eurekalert.org/news-releases/555589
+- **src5** Chemistry World, 2004 · press · https://chemistryworld.com/news/dna-computers-go-medical/3001282.article
+- **src6** ScienceDaily, 27.2.2003 · press · https://www.sciencedaily.com/releases/2003/02/030227074409.htm
+- **src7** Guinness World Records, 20.2.2003 · official · https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device
+- **src8** מקור ראשון, 2012 · press · https://www.makorrishon.co.il/nrg/online/1/ART2/349/666.html
+- **src9** מכון ויצמן, הרצאה פופולרית של שפירא, 16.2.2011 · organisation · https://www.weizmann.ac.il/popular_lectures/sites/popular_lectures/files/16.2.11_hvd_shpyr_.pdf
+- **src10** Guinness World Records: Smallest biological computing device · organisation · http://www.scientificamerican.com/article/the-2004-scientific-american-50-award-research-leaders-2004-11-11/
+- **src11** Bach Cantatas Website: Ehud Shapiro (Bass) - Short Biography · reference · https://bach-cantatas.com/Bio/Shapiro-Ehud.htm
+- **src12** STAT: Biological computer targets cancer, spares healthy cells · press · https://www.statnews.com/2021/12/22/biological-computer-target-cancer-spare-healthy-cells/
+- **src9001** Science News, Injectable medibots: programmable DNA could diagnose and treat cancer, 2004 · press · https://www.sciencenews.org/article/injectable-medibots-programmable-dna-could-diagnose-and-treat-cancer
+- **src9002** Scientific American, The 2004 Scientific American 50: Research Leaders, 11.11.2004 · press · https://www.scientificamerican.com/article/the-2004-scientific-american-50-award-research-leaders-2004-11-11/
+
+## תמונות (10)
+
+- **m1** אדם בחולצה תכלכלת יושב ומרצה בפני קהל בבר, ולפניו מחשב לוח על כן; הצילום מאירוע "מדע על הבר" 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%93%D7%A2_%D7%A2%D7%9C_%D7%94%D7%91%D7%A8_2019_3.jpg · Wikimedia Commons · קרדיט: The Weizmann Institute of Science · רישיון: CC BY-SA 4.0
+- **m2** אדם בחולצה תכלכלת יושב מול מיקרופון ומדבר בידיים מורמות, ולצדו מחשב לוח על כן; הצילום מאירוע "מדע על הבר" 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%93%D7%A2_%D7%A2%D7%9C_%D7%94%D7%91%D7%A8_2019_1.jpg · Wikimedia Commons · קרדיט: The Weizmann Institute of Science · רישיון: CC BY-SA 4.0
+- **m3** דיוקן של פרופ' אהוד שפירא על רקע כתום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ehud_Shapiro.jpg · Wikimedia Commons · קרדיט: Elias Hassos for DLD Media · רישיון: CC BY 3.0
+- **m7** יומן מחקר פתוח עם תמונות ואיורים בתצוגה במרכז המבקרים של מכון ויצמן
+  - מקור: https://commons.wikimedia.org/wiki/File:120308_weizmann_institute_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m8** אולם התצוגה במרכז המבקרים של מכון ויצמן, עם שולחנות מגע ומסכים מוארים
+  - מקור: https://commons.wikimedia.org/wiki/File:120309_weizmann_institute_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m9** בניין ארנולד ב. מאייר למדעים ביולוגיים בקמפוס מכון ויצמן, רחובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Arnold_B._Meyer_Building_of_Biological_Sciences.jpg · Wikimedia Commons · קרדיט: יובל מדר · רישיון: CC BY-SA 3.0
+- **m10** הכניסה למכון ארתור ורושל בלפר למתמטיקה ולמדעי המחשב במכון ויצמן
+  - מקור: https://commons.wikimedia.org/wiki/File:Arthur_and_Rochelle_Belfer_Institute_of_Mathematics_and_Computer_Science.jpg · Wikimedia Commons · קרדיט: יובל מדר · רישיון: CC BY-SA 3.0
+- **m11** מזרקה וברכה בין הבניינים בקמפוס מכון ויצמן
+  - מקור: https://commons.wikimedia.org/wiki/File:Fontaine_at_Weizmann_Institute.jpg · Wikimedia Commons · קרדיט: Ofrashay · רישיון: CC BY-SA 4.0
+- **m12** בניין ואזור דשא בקמפוס מכון ויצמן ברחובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8811.JPG · Wikimedia Commons · קרדיט: Deror_avi · רישיון: CC BY-SA 4.0
+- **m13** שביל, גינה ומבנים בקמפוס מכון ויצמן ברחובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8939.JPG · Wikimedia Commons · קרדיט: Deror_avi · רישיון: CC BY-SA 4.0
+
+## סרטונים (2)
+
+- **m4** סרט של מכון ויצמן על עצמו: קבוצת מדענים בראשות פרופ' אהוד שפירא יצרה מחשב ממולקולות ביולוגיות. · https://www.youtube.com/watch?v=gOIAKYwxfSU · Weizmann Institute of Science
+- **m5** הרצאה של פרופ' אהוד שפירא ממכון ויצמן על מחשוב ביולוגי, מתוך כנס "חישוב על – טכנולוגיות מחשוב". · https://www.youtube.com/watch?v=PtPSlb58f7A · TAUVOD
+
+## מחלוקות (1)
+
+- כמה זמן ייקח עד שמערכת כזו תפעל בגוף?
+  - שפירא ב-2004: ייתכן שיעברו עשרות שנים ‹c13, c29›
+  - מקור ראשון ב-2012: לפי הערכה זהירה, בתוך 5 עד 10 שנים יהיה ננו-רובוט ביולוגי ראשון לשימוש ‹c57›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה נכנס ההתקן לספר השיאים של גינס? · https://www.guinnessworldrecords.com/world-records/smallest-biological-computing-device
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הגדרת "הקטן בעולם": שיא גינס ניתן לגרסת 2003 ולא למחשב שאבחן סרטן ב-2004.
+- מחלוקת שנרשמה במחקר: נתוני הביצועים של גרסת 2003 שונים בין גינס להודעת מכון ויצמן: 3 טריליון התקנים ל-66 מיליארד פעולות בשנייה במיקרוליטר, לעומת 15,000 טריליון ו-330 טריליון פעולות בכפית.
+- מחלוקת שנרשמה במחקר: האבחון נעשה במבחנה בלבד ולא בתאים חיים או בבני אדם, ושפירא עצמו אמר שאפשר שיידרשו עשורים עד לגרסה בגוף. מספר הגנים שנבדקו שונה בין הדיווחים: חמישה או ארבעה.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שקובע במפורש שהוא יהודי; הישראליות שלו מתועדת היטב.

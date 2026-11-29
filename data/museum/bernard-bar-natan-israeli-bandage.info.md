@@ -1,0 +1,348 @@
+# דף מידע: החובש ברנרד בר-נתן החליף את תחבושת מלחמת העולם השנייה, והיא נכנסה לצבאות העולם
+
+`bernard-bar-natan-israeli-bandage` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c12** בר-נתן היה יהודי קוסמופוליטי מברוקלין, ואילו היִיב היה מוסלמי שגדל בפינה כפרית נידחת הידועה לשמצה בפשע ובכנופיות.
+  - ציטוט: „Bar-Natan was a cosmopolitan Jew from Brooklyn, while Heib was a Muslim who grew up in a rural backwater, infamous for its crime and gangs.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 25 · confirmed
+- **c47** בר-נתן, ברוקלינאי בהגדרתו, בן לניצולי שואה, עלה לישראל ב-1979 וגויס לצבא ב-1983.
+  - ציטוט: „The inventor of the pad, Bernard Bar-Natan, is a self-described Brooklyn boy, a son of Holocaust survivors who immigrated to Israel in 1979 and was drafted into the military in 1983“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 12 · confirmed
+- **c3** כשהתגייס לחיל הרפואה של צה"ל, נדהם בר-נתן לגלות שהתחבושות הסטנדרטיות של הצבא יוצרו בערך בתקופת מלחמת העולם השנייה ולא שונו מאז.
+  - ציטוט: „he was shocked to learn that the army's standard bandages were made around World War II and had not been modified since then.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 14 · confirmed
+- **c4** לבר-נתן לימדו לקחת אבן ולהוסיף תחבושות נוספות מעל פצע כדי לעצור את זרימת הדם.
+  - ציטוט: „Bar-Natan was taught to grab a stone and add additional bandages over a wound to quell the flow of blood.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 15 · confirmed
+- **c6** בר-נתן המציא תחבושת עם ידית מובנית, תחליף לאבן, שיכולה להפעיל עד כ-30 פאונד של לחץ כדי לעצור דימום, גם בפציעות ראש טראומטיות.
+  - ציטוט: „a bandage with a built-in handlebar (a substitute for a stone) that can provide up to 30 pounds of pressure to stanch bleeding, even with traumatic head injuries.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 17 · confirmed
+- **c1** לפי מאמר ב-Jerusalem Post, אחת הדוגמאות הבולטות לגיוון בישראל היא שותפות בין חובש ישראלי יהודי שיצר תחבושת מהפכנית לבין בעל מפעל ישראלי בדואי שמעסיק נשים לייצורה.
+  - ציטוט: „a partnership between a Jewish Israeli medic who created a revolutionary bandage and a Bedouin Israeli factory owner who employs women to manufacture it“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 12 · confirmed
+- **c11** בר-נתן חיפש יצרן לתחבושת שלו, ולאחמד היִיב היה מפעל.
+  - ציטוט: „Bar-Natan needed a manufacturer for his bandage, and Heib owned a factory.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 23 · confirmed
+- **c19** התחבושת היא גם ציוד סטנדרטי של צה"ל ושל צבאות ארצות הברית ובריטניה.
+  - ציטוט: „It's also standard issue for the IDF and US and British armies.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 44 · confirmed
+- **c20** התחבושת משמשת גם גורמי חירום ובתי חולים ברחבי העולם.
+  - ציטוט: „it is used by emergency responders and in hospitals around the world.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 45 · confirmed
+- **c46** לפי JTA, מאז המצאתה ב-1993 הפכה התחבושת לציוד סטנדרטי בצבאות ברחבי העולם, וצבא ארה"ב הפך אותה לסטנדרטית ב-2003.
+  - ציטוט: „Since its 1993 invention, the Israeli bandage has become standard issue in militaries throughout the world. The U.S. military made it standard issue in 2003, in time for the Iraq War.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 11 · confirmed
+- **c13** היִיב עבד בתחילה עם בר-נתן ממפעלו הקטן בקומה הראשונה של ביתו בטובא-זנגריה, עיירה של כ-6,000 תושבים.
+  - ציטוט: „Heib initially worked with Bar-Natan through his small factory on the first floor of his house in Tuba-Zanghariya, a town of roughly 6,000“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 29 · confirmed
+- **c2** ברנרד בר-נתן התחיל לחשוב על תחבושות בשנות ה-80, כמה שנים לאחר שעלה לישראל מברוקלין.
+  - ציטוט: „Bernard Bar-Natan first started thinking about bandages in the 1980s, a few years after he moved to Israel from Brooklyn.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 13 · confirmed
+- **c49** בר-נתן התעצבן על כך שלתחבושות הזמינות היה תאריך ייצור מוקדם עד 1942 או מאוחר עד החודש הקודם, ובכל זאת הן נותרו כמעט ללא שינוי.
+  - ציטוט: „The bandages available might have manufacture dates as early as 1942 or as late as the previous month, yet they remained essentially unchanged.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 14 · confirmed
+- **c51** בר-נתן אמר ל-JTA שהנשק והמטוסים השתפרו, אבל התחבושות נשארו אותו דבר.
+  - ציטוט: „The guns we used had improved, the planes flying above us had improved, but the bandages were the same“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 15 · confirmed
+- **c26** עופר מולד מספר שהוא וחבריו לשירות בצה"ל היו עוטפים סלע בתחבושת כדי לשמור על הלחץ הנכון.
+  - ציטוט: „remembers how he and fellow soldiers serving in the Israel Defense Force (IDF), would wrap a rock into the bandage to maintain the right pressure.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 8 · confirmed
+- **c50** חובשים בשטח נאלצו לאלתר מכשירי לחץ ממגזינים, סלעים וקנקני מים.
+  - ציטוט: „Medics in the field were required to improvise pressure applicators — magazines, rocks, canteens, whatever was handy.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 14 · confirmed
+- **c5** לפי המאמר, השיטות הללו לא היו היגייניות והצריכו מחובשים לשאת מספר גדול של תחבושות.
+  - ציטוט: „Not only were these methods unsanitary, they required medics to carry large numbers of bandages.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 16 · confirmed
+- **c25** בעבר נדרשו חובשים וחיילים להשתמש בשלוש או ארבע חבישות שונות כדי לחבוש פצע.
+  - ציטוט: „In the past, soldiers or medics treating wounds would have to use three or four different dressings to bandage a wound.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 7 · confirmed
+- **c21** לפי Israel21c, במלחמת המפרץ בתחילת שנות ה-90 חיילים אמריקאים השתמשו לעיתים בתחבושות מתקופת מלחמת העולם השנייה.
+  - ציטוט: „In the Gulf War in the early 1990s, US soldiers fighting on the Middle Eastern battlefield sometimes found themselves using dressings dated from World War II to patch up their wounds.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 4 · confirmed
+- **c7** בר-נתן המציא גם טכניקת "עטיפה הפוכה" שמפעילה יותר לחץ בלי תחבושות נוספות.
+  - ציטוט: „He also invented a “reverse wrap” technique to exert more pressure without additional bandages.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 18 · confirmed
+- **c27** לתחבושת יש מוט לחץ מובנה המאפשר לסובב אותה סביב הפצע ואז לשנות כיוון ולעטוף את האיבר.
+  - ציטוט: „The bandage has a built-in pressure bar, which allows the soldier to twist the bandage around the wound once, and then change the direction of the bandage“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 9 · confirmed
+- **c45** מתקן מובנה מפעיל לחץ השווה לעד 30 פאונד על הפד, על ידי עטיפה בכיוון ההפוך לעטיפה הראשונית.
+  - ציטוט: „a built-in applicator applies the equivalent of up to 30 pounds of pressure over the pad by wrapping it in the opposite direction of the initial wrap.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 9 · confirmed
+- **c58** תחבושת ישראלית אחת עם הבד האלסטי מספיקה לפצע ראש, ועצם העטיפה סביב הראש מפעילה לחץ.
+  - ציטוט: „One Israeli bandage, with its elasticized cloth, is enough for a head wound, and the very act of wrapping it around the head applies pressure to the wound.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=89101) · שורה 274 · confirmed
+- **c28** אפשר להניח את התחבושת ביד אחת, כפי שמולד מדגים.
+  - ציטוט: „The bandage can be put on with one hand, as Molad deftly demonstrates.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 11 · confirmed
+- **c59** דגם אחד של התחבושת מכסה גם פצעי כניסה וגם פצעי יציאה, ואלה פצעים שגיפורדס ידועה כמי שסבלה מהם.
+  - ציטוט: „One model covers both entry and exit wounds, which Giffords is known to have sustained.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=89101) · שורה 272 · confirmed
+- **c8** בבר-נתן היה אב-טיפוס של התחבושת עד תחילת שנות ה-90.
+  - ציטוט: „By the early 1990s, Bar-Natan had a prototype.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 19 · confirmed
+- **c52** בתחילת שנות ה-90 עודדה ממשלת ישראל סטארט-אפים בהלוואות בריבית נמוכה, מה שעודד את בר-נתן.
+  - ציטוט: „In the early 1990s, the Israeli government was encouraging startups by providing them with low-interest loans.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=89101) · שורה 280 · confirmed
+- **c9** בעזרת מענק ממשלתי ותוכנית האצה ישראלית הקים בר-נתן את עסקו, אך חסר לו אמצעי לייצור המוני של התחבושת.
+  - ציטוט: „With the help of an Israeli government grant and accelerator program, he launched his business, but he lacked a way to mass-produce his Emergency Bandage“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 20 · confirmed
+- **c22** התחבושת האמרגנסית פותחה על ידי First Care Products, חברת סטארט-אפ ירושלמית זעירה בת ארבעה אנשים.
+  - ציטוט: „The new bandage, called the Emergency Bandage, was developed by First Care Products, a tiny four-man Jerusalem start-up.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 5 · confirmed
+- **c54** חברתו First Care מכרה את התחבושת ליחידות עילית, ובהן ה-75th Rangers וה-101st Airborne.
+  - ציטוט: „Soon his company, First Care, was selling the bandage for use by elite units, including the 75th Rangers and the 101st Airborne.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 17 · confirmed
+- **c32** סך ההשקעה בחברה הגיע ל-900,000 דולר, מתוכם 300,000 דולר שהושקעו בתחילה על ידי לשכת המדען הראשי.
+  - ציטוט: „bringing the total investment in the company to $900,000, with the $300,000 invested initially by the Office of the Chief Scientist.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 15 · confirmed
+- **c31** ב-1997 מולד ביקר בחממה הירושלמית לחפש טכנולוגיות תוכנה, וגילה במקום את התחבושת.
+  - ציטוט: „In 1997, Molad, who is also the president and CEO of Performance Systems, a US company that markets innovative Israeli technologies, was on a visit to JSI“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 14 · confirmed
+- **c10** מכר בענף הלבשה הציג בפניהם זה את זה מתוך מחשבה שהשניים יוכלו לעזור זה לזה.
+  - ציטוט: „An acquaintance in the garment industry made the introduction, thinking the two could help each other.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 22 · confirmed
+- **c14** ככל ששיתפו פעולה, התפתחה ביניהם ידידות, במיוחד לאחר ששני ילדים של היִיב מתו בלידה.
+  - ציטוט: „The more Bar-Natan and Heib worked together, the more they developed a friendship – especially after two of Heib's children died at birth.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 30 · confirmed
+- **c15** היִיב הרחיב את מפעלו לשלוש קומות המסוגלות לייצר מיליוני תחבושות בשנה.
+  - ציטוט: „He expanded his factory to three floors capable of producing millions of bandages a year.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 36 · confirmed
+- **c16** היִיב אמר שאילולא המפעל, הנשים הללו לא היו עובדות.
+  - ציטוט: „I know that if I didn't have this factory here, these women would not be working,“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 38 · confirmed
+- **c17** עריג' כביסי, אישה דרוזית האחראית על בקרת האיכות במפעל של היִיב, אסירת תודה על העבודה וגאה בתפקידה.
+  - ציטוט: „Arij Kabishi, a Druze woman in charge of quality control at Heib's factory, is grateful for the work and proud of her role.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 40 · confirmed
+- **c35** ההזדמנות הראשונה של החברה הגיעה ב-2000, כשרוברט מילר, חובש ומאמן ביחידת 75th Ranger Regiment, גילה עניין פעיל במוצר.
+  - ציטוט: „the four-man company got its first break in 2000, when Robert Miller, a medic and trainer for the elite 75th Ranger Regiment, based in Ft. Benning, Georgia, took an active interest in the product.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 17 · confirmed
+- **c36** באותה שנה לקח מילר את התחבושות לבוסניה והחל להשתמש בהן בשדה הקרב.
+  - ציטוט: „The same year, Miller took the bandages to Bosnia and began using them on the battlefield.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 18 · confirmed
+- **c53** ב-2000 הביא בר-נתן את התחבושת לפורט סם יוסטון בסן אנטוניו, שם צבא ארה"ב מכשיר חובשים.
+  - ציטוט: „In 2000, he took the bandage to Fort Sam Houston in San Antonio, Texas, where the U.S. military trains medics.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 17 · confirmed
+- **c30** חיילים אמריקאים כינו אותה "התחבושת הישראלית"; היא נוצרה בידי האמריקאי-ישראלי ברנרד בן-נתן, חובש קרבי לשעבר בצה"ל.
+  - ציטוט: „created by American-Israeli Bernard Ben-Natan, a former combat medic in the IDF, who was located for some time at the Jerusalem Software Incubator (JSI)“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 13 · confirmed
+- **c18** לפי המאמר, צבא אוסטרליה, צבא ניו זילנד ורוב מדינות נאט"ו אימצו את התחבושת.
+  - ציטוט: „Today, the Australian military, the New Zealand military and most NATO countries have adopted it.“
+  - [Jerusalem Post, United colors of bandages](https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334) · שורה 43 · confirmed
+- **c38** החברה מוכרת לארגונים צבאיים וממשלתיים בעולם, ובהם הכוחות הקנדיים, הצבא הצרפתי והצבא הבלגי.
+  - ציטוט: „today First Care sells its bandages to military and government organizations worldwide, including the Canadian forces, the French Army, and the Belgium Army.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 22 · confirmed
+- **c29** בשנה שעברה רכש צבא ארה"ב כמעט 200,000 תחבושות, ובשנה הנוכחית 800,000.
+  - ציטוט: „Last year, the US Army purchased nearly 200,000 bandages for its troops. This year, the US Army purchased 800,000.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 12 · confirmed
+- **c40** כ-90 אחוז ממכירות החברה הם לארה"ב ו-10 אחוז לשאר העולם.
+  - ציטוט: „Some 90 percent of sales are to the US, and 10% to the rest of the world.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 27 · confirmed
+- **c39** החברה צפתה לסגור את 2004 במכירות של כ-2.5 עד 3 מיליון דולר, שנה רווחית ראשונה.
+  - ציטוט: „First Care expects to close 2004 with about $2.5-3 million in sales. This will be the company’s first profitable year.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 23 · confirmed
+- **c23** לפי הכתבה, התחבושת היא השינוי המשמעותי הראשון בחבישות שדה מאז שנות ה-40.
+  - ציטוט: „The bandage marks the first major alteration to field dressings since the 1940s, and has already established its worth.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 5 · confirmed
+- **c41** לפי JTA, נפגעי הירי בטוסון ב-8 בינואר ניצלו בין השאר בזכות תחבושת ישראלית שהמציא מהגר מברוקלין בתקופת שירותו בצבא הישראלי.
+  - ציטוט: „Victims of the Jan. 8 Tucson shooting were saved thanks in part to an Israeli bandage invented by an immigrant from Brooklyn during his time serving in the Israeli army.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 2 · confirmed
+- **c42** גורמי הצלה זקפו לזכות "התחבושת הישראלית" הצלת חיים לאחר הירי בטוסון שבו נהרגו שישה ונפצעו 13.
+  - ציטוט: „First responders credited the emergency bandage colloquially known as “the Israeli bandage” with saving lives in the aftermath of the shooting in Tucson, Ariz., that left six dead and 13 wounded.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 5 · confirmed
+- **c43** ד"ר קתרין הילר, שטיפלה בפצועים, אמרה ל-Los Angeles Times שבלי הטיפול הזה המצב היה שונה בהחלט.
+  - ציטוט: „Without this care it would have definitely been a different situation,” Dr. Katherine Hiller, who had attended the wounded at University Medical Center, told The Los Angeles Times.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 7 · confirmed
+- **c57** פקידי מחוז פימה הציגו את הערכה במסיבת עיתונאים בטוסון ב-21 בינואר.
+  - ציטוט: „Pima County officials displayed the kit at a Jan. 21 news conference in Tucson“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=89101) · שורה 270 · confirmed
+- **c44** לא ברור אם התחבושת הישראלית הונחה על גבריאל גיפורדס, כי פרטי היום אבדו בכאוס.
+  - ציטוט: „It is not clear if the Israeli bandage was applied to Giffords — the details of the day were lost in the chaos“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 8 · confirmed
+- **c56** שגריר ישראל בוושינגטון מייקל אורן אמר שלדעת על תפקיד התחבושת בהצלת חיים בטוסון היה לשיא בכהונתו.
+  - ציטוט: „Michael Oren, Israel’s ambassador to Washington, told the conservative Daily Caller website recently that learning of the bandage’s role in saving lives in Tucson has been a highlight of his stint as ambassador.“
+  - [JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jta.org/?p=438533) · שורה 22 · confirmed
+- **c33** לחברה נאמר שצבא ארה"ב רוכש מוצרים חדשים רק אחת לארבע שנים, והוא בדיוק סיים תהליך כזה.
+  - ציטוט: „First Care was told that the US Army procures new products only once every four years, and it had just completed this process.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 16 · confirmed
+- **c34** בשוק האזרחי החברה לא יכלה להתחרות כי התחבושת יקרה מרוב האפשרויות הקיימות.
+  - ציטוט: „First Care could not compete because the Emergency Bandage is more expensive than most existing options.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 16 · confirmed
+- **c37** לפי Israel21c, בדצמבר 2002 הפכה התחבושת לציוד סטנדרטי בערכת החירום של כל רנג'ר.
+  - ציטוט: „in December 2002, it became standard for every ranger to receive his own Emergency Bandage in his emergency kit.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 19 · confirmed
+- **c24** בווייטנאם אחד מכל ארבעה חיילים מת מדימום או מפציעות בגפיים, ואילו במלחמת עיראק רק אחד מכל עשרה מקרי מוות נובע מכך.
+  - ציטוט: „In the Vietnam war, for example, one in four soldiers died from hemorrhage bleeding or injuries to their extremities. In the current Iraqi war, only one in 10 deaths are attributable to this.“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 6 · confirmed
+- **c73** ברנרד בר-נתן, אמריקאי-ישראלי וחובש קרבי לשעבר בצה"ל, הוא ממציא תחבושת החירום המכונה "התחבושת הישראלית".
+  - ציטוט: „was created by American-Israeli Bernard Ben-Natan, a former combat medic in the IDF“
+  - [Israel21c](https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/) · שורה 13 · confirmed
+- **c74** ברנרד בר-נתן, יהודי מברוקלין ובן לניצולי שואה, עלה לישראל ב-1979 והיה חובש בצבא הישראלי.
+  - ציטוט: „is a self-described Brooklyn boy, a son of Holocaust survivors who immigrated to Israel in 1979“
+  - [The Jewish Standard (JTA): Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jewishstandard.timesofisrael.com/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-backstory/) · שורה 12 · confirmed
+- **c75** ברנרד בר-נתן, יהודי מברוקלין ובן לניצולי שואה, עלה לישראל ב-1979 והיה חובש בצבא הישראלי.
+  - ציטוט: „One of the few specialties available at that level is medic.“
+  - [The Jewish Standard (JTA): Bandage that helped save lives in Giffords shooting has Israeli backstory](https://jewishstandard.timesofisrael.com/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-backstory/) · שורה 13 · confirmed
+- **c80** דייוויד קליינמן, חובש צוות SWAT שתכנן ערכת עזרה ראשונה, אמר שבירי בטוסון השריפים הושיטו יד לתחבושת שוב ושוב.
+  - ציטוט: „but deputies reached for one “over and over at the scene,” Kleinman said.“
+  - [VIN News: Arizona first aid kits credited with saving lives in Tucson shooting](https://vinnews.com/2011/01/22/arizona-first-aid-kits-credited-with-saving-lives-in-tucson-shooting/) · שורה 9 · confirmed
+- **c81** דייוויד קליינמן, חובש צוות SWAT שתכנן ערכת עזרה ראשונה, אמר שבירי בטוסון השריפים הושיטו יד לתחבושת שוב ושוב.
+  - ציטוט: „without a small brown kit devised by David Kleinman, a SWAT team medic who had become concerned about rising violence.“
+  - [VIN News: Arizona first aid kits credited with saving lives in Tucson shooting](https://vinnews.com/2011/01/22/arizona-first-aid-kits-credited-with-saving-lives-in-tucson-shooting/) · שורה 7 · confirmed
+- **c-aud-20261127-1** JTA: התחבושת הומצאה ב-1993
+  - ציטוט: „Since its 1993 invention“
+  - [JTA, Israeli bandage helped save lives in Tucson shooting, 2011](https://www.jta.org/2011/01/31/united-states/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-roots) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992
+  - ציטוט: „In 1992, he registered his first Patent.“
+  - [Globes, interview with Bernard Bar-Natan, 2005](https://en.globes.co.il/en/article-935385) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991
+  - ציטוט: „Aug. 30, 1991“
+  - [US Patent 5,628,723, Emergency bandage (Google Patents)](https://patents.google.com/patent/US5628723A/en) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** JTA: התחבושת הומצאה ב-1993
+  - ציטוט: „Since its 1993 invention“
+  - [JTA, Israeli bandage helped save lives in Tucson shooting, 2011](https://www.jta.org/2011/01/31/united-states/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-roots) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992
+  - ציטוט: „In 1992, he registered his first Patent.“
+  - [Globes, interview with Bernard Bar-Natan, 2005](https://en.globes.co.il/en/article-935385) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991
+  - ציטוט: „Aug. 30, 1991“
+  - [US Patent 5,628,723, Emergency bandage (Google Patents)](https://patents.google.com/patent/US5628723A/en) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** JTA: התחבושת הומצאה ב-1993
+  - ציטוט: „Since its 1993 invention“
+  - [JTA, Israeli bandage helped save lives in Tucson shooting, 2011](https://www.jta.org/2011/01/31/united-states/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-roots) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992
+  - ציטוט: „In 1992, he registered his first Patent.“
+  - [Globes, interview with Bernard Bar-Natan, 2005](https://en.globes.co.il/en/article-935385) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991
+  - ציטוט: „Aug. 30, 1991“
+  - [US Patent 5,628,723, Emergency bandage (Google Patents)](https://patents.google.com/patent/US5628723A/en) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-10** באותה שנה לקח מילר את התחבושות לבוסניה, שבה שירתו כוחות נאט"ו, והתחיל להשתמש בהן שם.
+  - ציטוט: „The baptism of fire for the bandage was with NATO forces in Bosnia“
+  - [Globes, interview with Bernard Bar-Natan, 2005](https://en.globes.co.il/en/article-935385) · audit 2026-11-27 · confirmed
+
+## מקורות (9)
+
+- **src1** Jerusalem Post, United colors of bandages · press · https://m.jpost.com/opinion/united-colors-of-bandages-israels-secret-sauce-587334
+- **src2** JTA, Bandage that helped save lives in Giffords shooting has Israeli backstory · press · https://jta.org/?p=438533
+- **src4** Israel21c · press · https://archive.israel21c.org/israeli-innovative-bandages-saving-american-lives-in-iraq/
+- **src5** J. The Jewish News of Northern California · press · https://jweekly.com/?p=89101
+- **src6** The Jewish Standard (JTA): Bandage that helped save lives in Giffords shooting has Israeli backstory · press · https://jewishstandard.timesofisrael.com/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-backstory/
+- **src7** VIN News: Arizona first aid kits credited with saving lives in Tucson shooting · press · https://vinnews.com/2011/01/22/arizona-first-aid-kits-credited-with-saving-lives-in-tucson-shooting/
+- **src9001** JTA, Israeli bandage helped save lives in Tucson shooting, 2011 · press · https://www.jta.org/2011/01/31/united-states/bandage-that-helped-save-lives-in-giffords-shooting-has-israeli-roots
+- **src9002** Globes, interview with Bernard Bar-Natan, 2005 · press · https://en.globes.co.il/en/article-935385
+- **src9003** US Patent 5,628,723, Emergency bandage (Google Patents) · official · https://patents.google.com/patent/US5628723A/en
+
+## תמונות (34)
+
+- **m1** שלוש תחבושות חירום באריזות שונות על רקע כהה; על האחת כתוב "The Emergency Bandage".
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Emergency_Bandage_in_different_forms_of_packaging.jpg · Wikimedia Commons · קרדיט: Struppig taucher · רישיון: CC BY 4.0
+- **m2** תחבושות מתקופת מלחמת העולם השנייה, אמריקאית וגרמנית, באריזות נייר וקרטון עם כיתובים בגרמנית ובאנגלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:WWII_bandages_01.jpg · Wikimedia Commons · קרדיט: RomanM82 · רישיון: CC BY-SA 3.0
+- **m3** תחבושת גרמנית וקופסת תחבושת אמריקאית מתקופת מלחמת העולם השנייה, עם הוראות שימוש מודפסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:WWII_bandages_02.jpg · Wikimedia Commons · קרדיט: RomanM82 · רישיון: CC BY-SA 3.0
+- **m4** תחבושת גרמנית מתקופת מלחמת העולם השנייה, עטופה בבד וקשורה בחוט, עם כיתוב מודפס.
+  - מקור: https://commons.wikimedia.org/wiki/File:WWII_bandages_03.JPG · Wikimedia Commons · קרדיט: Cherubino · רישיון: CC BY-SA 3.0
+- **m10** קופסת קרטון של תחבושת גזה דחוסה אמריקאית מימי מלחמת העולם השנייה (1941–1945)
+  - מקור: https://commons.wikimedia.org/wiki/File:%28US%29_1_BANDAGE%2C_GAUZE%2C_COMPRESSED%2C_2001.201.jpg · Wikimedia Commons · קרדיט: A. E. Halperin Co. Inc., fabricant · רישיון: CC0
+- **m12** אריזת תחבושת דחוסה אמריקאית מ-1 בספטמבר 1942, מבט מלפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:%28US%29_BANDAGE_COMPRESS_4_INCH_Sterilized%2C_2012.0.16%282%29.jpg · Wikimedia Commons · קרדיט: Handy Pad Supply Company (Worcester, Mass.), fabricant · רישיון: CC0
+- **m14** חבישת עזרה ראשונה גדולה של צבא ארה"ב, דגם קרלייל, מבט מלפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:%28US%29_LARGE_FIRST_AID_DRESSING._U._S._ARMY_CARLISLE_MODEL_STERILIZED%2C_2001.200%282%29.jpg · Wikimedia Commons · קרדיט: Anonyme · רישיון: CC0
+- **m15** חבילת גזה ישנה בעטיפת נייר, מאוסף של תחבושות בריטיות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage_%28AM_1980.282-1%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m19** אריזת תחבושת דחוסה מהודו, מתקופת מלחמת העולם השנייה, מבט מלפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_compressed_%28AM_2015.20.23-1%29.jpg · Wikimedia Commons · קרדיט: H. R. Pasricha &amp; Co. · רישיון: CC BY 4.0
+- **m20** חבילת תחבושת הולנדית באריזת נייר עם הדפס של הצלב האדום
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_Dutch.JPG · Wikimedia Commons · קרדיט: KingaNBM · רישיון: CC BY-SA 4.0
+- **m22** תחבושת שדה ראשונה של הצבא ההודי עם הוראות שימוש מודפסות, מימי מלחמת העולם השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_field_dressing_%28AM_2015.20.20-1%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m24** תחבושת שדה ראשונה מ-1917, מימי מלחמת העולם הראשונה, בעטיפת בד עם תווית הוראות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_packet_%28AM_2014.69.22-1%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m25** מגוון חבישות, תחבושות ובדים מתקופת מלחמת העולם הראשונה, מסודרים על רקע לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandages_%2841%29_%28AM_650760-1%29.jpg · Wikimedia Commons · קרדיט: German military, WW1 · רישיון: CC BY 4.0
+- **m26** חבילת צמר גפן של הצלב האדום האיטלקי, עטופה בנייר וקשורה בחוט
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandages_%2841%29_%28AM_650760-2%29.jpg · Wikimedia Commons · קרדיט: German military, WW1 · רישיון: CC BY 4.0
+- **m27** שלוש חבילות חבישה מתקופת מלחמת העולם הראשונה, מגרמניה, איטליה והולנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandages_%2841%29_%28AM_650760-27%29.jpg · Wikimedia Commons · קרדיט: German military, WW1 · רישיון: CC BY 4.0
+- **m29** אריזת גזה עוצרת דימום מדגם QuikClot Combat Gauze על רקע כחול
+  - מקור: https://commons.wikimedia.org/wiki/File:BOJOV%C3%81_G%C3%81ZA.jpg · Wikimedia Commons · קרדיט: Hanzys · רישיון: CC BY-SA 4.0
+- **m30** תחבושת שדה ראשונה בריטית מימי מלחמת העולם השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_field_%28AM_1980.282%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m31** תחבושת שדה ראשונה מאוסף ניו זילנדי, תוצרת הַאל, בריטניה, 1942
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_field_%28AM_2007.78.12%29.jpg · Wikimedia Commons · קרדיט: TJ Smith &amp; Nephew Ltd · רישיון: CC BY 4.0
+- **m32** תחבושת שדה ראשונה של משרד המלחמה הבריטי, ינואר 1915, מימי מלחמת העולם הראשונה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_field_%28AM_2007.85.1-3%29.jpg · Wikimedia Commons · קרדיט: The Liverpool Lint Company; Medical Division, War Office · רישיון: CC BY 4.0
+- **m33** קופסת קרטון של חבישת עזרה ראשונה אמריקאית לחייל, בצבע הסוואה, תוצרת ניוארק
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_First-Aid_Dressing%2C_Guild_Products_Corporation%2C_Newark%2C_N.J.jpg · Wikimedia Commons · קרדיט: Alfvanbeem · רישיון: CC0
+- **m34** תחבושת שדה ראשונה בריטית מימי מלחמת העולם הראשונה, בעטיפת בד חאקי עם הוראות שימוש
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_medical_%28AM_614891-1%29.jpg · Wikimedia Commons · קרדיט: Darton Gibbs Co.; Medical Division, War Office · רישיון: CC BY 4.0
+- **m35** תחבושת פגזים בריטית בעטיפת בד, עם הוראות שימוש מודפסות, ינואר 1942
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_shell_%28AM_1979.60-1%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m37** תחבושת שדה ראשונה מימי מלחמת העולם הראשונה, שנישאה בחזית המערבית
+  - מקור: https://commons.wikimedia.org/wiki/File:Field_dressing_%28AM_2007.55.2-1%29.jpg · Wikimedia Commons · קרדיט: Southall Brothers &amp; Barclay Ltd; 1NZEF · רישיון: CC BY 4.0
+- **m38** קופסת קרטון ישנה של תחבושות מהמותג Absorba, עם כיתוב בהולנדית
+  - מקור: https://commons.wikimedia.org/wiki/File:Absorba_verpakking_pic2.JPG · Wikimedia Commons · קרדיט: Alf van Beem · רישיון: Public domain
+- **m39** חבילת תחבושת בריטית עטופה בנייר דק, מתקופת מלחמת העולם השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage_%28AM_1980.282-2%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m40** תחבושת שדה ראשונה של ג'ונסון את' ג'ונסון סידני, 1941, עטופה בבד עם הוראות שימוש מודפסות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage_%28AM_2001.25.1273-1%29.jpg · Wikimedia Commons · קרדיט: Johnson &amp; Johnson Pty Ltd · רישיון: CC BY 4.0
+- **m42** חבילת תחבושת דחוסה מלאהור, הודו, עם תווית מיולי 1940
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_compressed_%28AM_2015.20.22-1%29.jpg · Wikimedia Commons · קרדיט: H. R. Pasricha &amp; Co. · רישיון: CC BY 4.0
+- **m43** תחבושת שדה ראשונה של הצבא ההודי בעטיפת בד, עם הוראות שימוש מודפסות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_field_dressing_%28AM_2015.20.19-1%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m46** אריזת קרטון של תחבושת גזה אמריקאית מבוסטון, מסצ'וסטס, בתצוגה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_Gauze%2C_Compress%2C_A.E._Halperin_Co.%2C_Inc%2C_Boston%2C_Mass.jpg · Wikimedia Commons · קרדיט: Alfvanbeem · רישיון: CC0
+- **m47** תחבושת שדה ראשונה מינואר 1917, מימי מלחמת העולם הראשונה, עם תווית הוראות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandage%2C_packet_%28AM_2014.69.22-4%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m48** חבילת צמר גפן הולנדית מאמסטרדם, עם סמל צלב אדום וירוק
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandages_%2841%29_%28AM_650760-28%29.jpg · Wikimedia Commons · קרדיט: German military, WW1 · רישיון: CC BY 4.0
+- **m49** חבילת צמר גפן של הצלב האדום האיטלקי, עטופה בנייר וקשורה בחוט
+  - מקור: https://commons.wikimedia.org/wiki/File:Bandages_%2841%29_%28AM_650760-3%29.jpg · Wikimedia Commons · קרדיט: German military, WW1 · רישיון: CC BY 4.0
+- **m51** תחבושת שדה ראשונה מימי מלחמת העולם הראשונה, עם הוראות שימוש מודפסות על הבד
+  - מקור: https://commons.wikimedia.org/wiki/File:Dressing%2C_medical_%28AM_614891-3%29.jpg · Wikimedia Commons · קרדיט: Darton Gibbs Co.; Medical Division, War Office · רישיון: CC BY 4.0
+- **m53** אריזת קרטון של גזה לחבישה של הצלב האדום הגרמני, עם כיתוב אדום בגרמנית
+  - מקור: https://commons.wikimedia.org/wiki/File:DRK_Verbandsmull.jpg · Wikimedia Commons · קרדיט: Superbass · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m5** סרטון של PerSys Medical, החברה שמשווקת את התחבושת, המציג את "התחבושת האמרגנסית" (התחבושת הישראלית) לכוחות הצלה. · https://www.youtube.com/watch?v=S2_EU1T-o-g · PerSys Medical
+- **m6** ITS Tactical מדגימים את הנחת התחבושת הישראלית. · https://www.youtube.com/watch?v=wNR8rRFgwNk · ITS Tactical / Imminent Threat Solutions
+- **m7** SkinnyMedic מסביר על התחבושת הישראלית ועל מקומה בערכת טראומה. · https://www.youtube.com/watch?v=LuElqgoIYio · SkinnyMedic
+- **m8** שירות האמבולנסים של קווינסלנד מדגים הנחה של התחבושת האמרגנסית. · https://www.youtube.com/watch?v=v6n-mDTsNg8 · Queensland Ambulance Service
+- **m9** סרטון הדרכה של Real Response המציג את התחבושת הישראלית, הנקראת גם Emergency Bandage, ושיטות הנחתה. · https://www.youtube.com/watch?v=1OZoCufx1XM · Real Response
+
+## מחלוקות (4)
+
+- מתי נכנסה התחבושת לציוד הסטנדרטי של צבא ארה"ב?
+  - Israel21c: בדצמבר 2002, בערכת החירום של כל רנג'ר ‹c37›
+  - JTA: צבא ארה"ב הפך אותה לציוד סטנדרטי ב-2003 ‹c46›
+- מתי הומצאה התחבושת?
+  - JTA: התחבושת הומצאה ב-1993 ‹c-aud-20261127-1›
+  - Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992 ‹c-aud-20261127-2›
+  - רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991 ‹c-aud-20261127-3›
+- מתי הומצאה התחבושת?
+  - JTA: התחבושת הומצאה ב-1993 ‹c-aud-20261127-4›
+  - Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992 ‹c-aud-20261127-5›
+  - רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991 ‹c-aud-20261127-6›
+- מתי הומצאה התחבושת?
+  - JTA: התחבושת הומצאה ב-1993 ‹c-aud-20261127-7›
+  - Globes (ראיון עם בר-נתן): הוא רשם את הפטנט הראשון ב-1992 ‹c-aud-20261127-8›
+  - רישום הפטנט האמריקאי: בקשת הפטנט הראשונה על התחבושת הוגשה ב-30 באוגוסט 1991 ‹c-aud-20261127-9›
+
+## מה לא נמצא
+
+- לא ידוע אם התחבושת הונחה על גבריאל גיפורדס עצמה
+- המקורות מביאים מספרים על מקרי מוות מדימום בווייטנאם ובעיראק, אבל לא אומרים כמה מההבדל קשור לתחבושת
+- לא ידוע לאילו שנים בדיוק מתייחסות רכישות צבא ארה"ב, כמעט 200,000 ואחר כך 800,000 תחבושות
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 5 sources used
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: בוויקיפדיה הכינוי 'התחבושת הישראלית' מיוחס לחיילים אמריקאים, ובמקורות אחרים הוא מוצג כשם מוצר
+- מחלוקת שנרשמה במחקר: בר-נתן עצמו אומר שאי אפשר לקבוע בוודאות שהתחבושת הצילה את חיי גיפורדס
+- מחלוקת שנרשמה במחקר: המקורות נבדלים בשנת הגיוס: 1983 או 1984
+- מחלוקת שנרשמה במחקר: לא אומת שהתחבושת לא השתנתה מאז מלחמת העולם השנייה: המקורות מזכירים רק תחבושת עם תאריך ייצור 1942

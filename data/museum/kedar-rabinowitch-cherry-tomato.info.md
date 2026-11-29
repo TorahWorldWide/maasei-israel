@@ -1,0 +1,338 @@
+# דף מידע: פרופ' קידר ורבינוביץ מהאוניברסיטה העברית טיפחו עגבניית שרי שאפשר לשלוח ולמכור בעולם
+
+`kedar-rabinowitch-cherry-tomato` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (54)
+
+- **c1** רבינוביץ אמר שעגבניות שרי היו חסרות טעם וחיי מדף, ולכן לא ניתן היה להפוך אותן לסחורה עד שהוא וקידר הכניסו טיפוח טוב יותר לטעם ולחיי מדף ארוכים.
+  - ציטוט: „Cherry tomatoes were tasteless and had no shelf life, so they couldn’t be made into a commodity until Nachum Kedar and I introduced better breeding for flavor and long shelf life“
+  - [Sufresca, Is there any truth to the cliché that Israel invented the cherry tomato?](https://sufresca.com/?p=157) · שורה 6 · confirmed
+- **c12** לפי My Jewish Learning, הפרופסורים קידר ורבינוביץ מהפקולטה לחקלאות באוניברסיטה העברית פיתחו עגבניות שרי שהבשילו לאט, נשלחו טוב יותר וצמחו בשורות מסודרות.
+  - ציטוט: „Professors Nachum Kedar and Haim Rabinowich from the Hebrew University’s Faculty of Agriculture got involved and developed cherry tomatoes that ripened slowly, shipped better and grew in neat rows“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 13 · confirmed
+- **c5** לפי ישראל21c, פריצת הדרך הזו הפכה את עגבניית השרי לניתנת לשיווק המוני בעולם המערבי לראשונה בהיסטוריה.
+  - ציטוט: „This breakthrough made the cherry tomato mass-marketable in the Western world for the first time in history.“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 19 · confirmed
+- **c50** לפי R&D World, יצוא זרעי עגבניות, בצל ושאלוט שפיתחו רבינוביץ וצוותו מכניס כ-50 מיליון דולר בשנה.
+  - ציטוט: „The export of tomato, onion and shallot seeds developed by Prof. Rabinowitch and his research team bring in about $50 million annually“
+  - [R&D World, Kaye awards for Hebrew University faculty](https://www.rdworldonline.com/three-senior-hebrew-university-faculty-members-receive-kaye-awards-for-innovations/) · שורה 4 · confirmed
+- **c24** לפי סמיתסוניאן, בשנות ה-70 בעל מרקס אנד ספנסר פנה למגדלים מקומיים ולמדעני מזון ישראלים כדי לפתח עגבניית שרי מתוקה ועמידה על המדף.
+  - ציטוט: „So, he reached out to his local growers as well as Israeli food scientists to develop a new, shelf-stable cherry tomato that would be sweeter than the standard ones found in supermarkets.“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 9 · confirmed
+- **c17** לפי My Jewish Learning, עגבניית השרי המקורית, בגודל אפונה, הייתה בר ונמצאה בפרו, באקוודור ובצפון צ'ילה.
+  - ציטוט: „the original cherry tomato, about the size of a pea, was wild and found in Peru, Ecuador and northern Chile“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 9 · confirmed
+- **c4** לפי ישראל21c, השניים כיוונו את מבטם אל עגבניית השרי בגודל מטבע, שמקורה בעשב בר דרום אמריקאי.
+  - ציטוט: „they set their sights on the coin-sized cherry tomato, originally a South American weed“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 17 · confirmed
+- **c27** לפי קרנוקופיה, בשנות ה-60 כמעט אי אפשר היה למצוא עגבניות שרי בחנויות, ועד שנות ה-90 קשה היה להשיג סלט בלעדיהן.
+  - ציטוט: „In the 1960s, cherry tomatoes were nearly impossible to find in the grocery store. By the 1990s, it was hard to get a salad without them.“
+  - [Cornucopia Institute, Who Invented the Cherry Tomato? (2016)](https://www.cornucopia.org/2016/06/invented-cherry-tomato/) · שורה 7 · confirmed
+- **c3** לפי ישראל21c, השניים השתמשו בידע גנטי כדי להחזיר לעגבניות את הטעם והארומה שאבדו בתוכניות טיפוח קודמות לעמידות למחלות ולתכונות זני סבתא.
+  - ציטוט: „they used genetic knowhow to reinfuse the wonderful flavor and aroma of tomatoes that had been lost through earlier breeding programs for disease resistance and heirloom traits“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 16 · confirmed
+- **c46** בפרופיל האוניברסיטה העברית נמסר שרבינוביץ עסק בין היתר בפיזיולוגיה, גנטיקה וטיפוח עגבניות ובצל לתפוקה, עמידות למחלות, איכות, טעם וחיי מדף ארוכים.
+  - ציטוט: „Physiology, genetics and breeding for yield, disease resistance, quality, flavor and long-shelf-life in tomatoes and in short-day onions.“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ](https://plantscience.agri.huji.ac.il/node/78200) · שורה 2 · confirmed
+- **c15** לפי My Jewish Learning, מרקס אנד ספנסר שלחה שליח לאוניברסיטה העברית בירושלים כדי לבדוק אם מדעניה החקלאיים יוכלו לסייע בעידון עגבנייה טעימה וניתנת למשלוח.
+  - ציטוט: „They also sent an emissary to Hebrew University in Jerusalem to see if their agrarian scientists could help refine a tasty, shippable tomato.“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 13 · confirmed
+- **c21** לפי סמיתסוניאן, מדענים ישראלים טיפחו את הזרעים כך שיגדלו בשורות אחידות ויחזיקו מעמד זמן רב יותר על המדפים.
+  - ציטוט: „Israeli scientists bred the seeds to grow in uniform rows and last longer on shelves“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 10 · confirmed
+- **c47** בפרופיל רבינוביץ מצוין שהוא פיתח יחד עם נ' קידר וצוות הטיפוח זני עגבניות עם תפוקה, איכות ויכולת שימור בתנאי סביבה.
+  - ציטוט: „yield, quality, and keeping-ability under ambient conditions (Jointly with N. Kedar and our breeding team)“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ](https://plantscience.agri.huji.ac.il/node/78200) · שורה 19 · confirmed
+- **c11** רבינוביץ אמר שבכל העגבניות כיום משלבים שמונה עד עשרה גנים שונים היוצרים מנגנון עמידות מובנה, כך שאין צורך להילחם בפתוגנים בכימיקלים.
+  - ציטוט: „We incorporate eight to 10 different genes in all today’s tomatoes that give them a built-in resistance mechanism so you don’t have to control the pathogens with chemicals“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 46 · confirmed
+- **c2** לפי ישראל21c, בשנות ה-70 וה-80 רבינוביץ והפרופ' נחום קידר חוללו מהפכה עולמית עם עגבניות חיי המדף המוארכים הראשונות.
+  - ציטוט: „In the 1970s and 1980s, Rabinowitch and Prof. Nachum Kedar (now deceased) caused a global revolution with the very first extended shelf-life tomatoes.“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 16 · confirmed
+- **c14** לפי My Jewish Learning, מכירות של מיליארדי דולרים בזרעים שפיתחו הן הוכחה להצלחת המיזם שלהם.
+  - ציטוט: „the billions of dollars of sales of the seeds they developed are proof of the success of their venture“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 13 · confirmed
+- **c10** רבינוביץ אמר שהם מפתחים זרעים שעולים לאונקיה יותר מזהב ושהם תלויים בידע מקומי.
+  - ציטוט: „We develop seeds that cost more per ounce than gold, and they depend on local knowledge“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 10 · confirmed
+- **c9** לפי ישראל21c, בשנת 2013 ייצרה ישראל 421 אלף טון עגבניות.
+  - ציטוט: „In 2013 (the latest year for which figures are available), Israel produced 421,000 tons of tomatoes.“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 9 · confirmed
+- **c51** לפי R&D World, פרסי קיי נוסדו ב-1994 בידי אייזק קיי מאנגליה כדי לעודד פיתוח שיטות והמצאות חדשניות באוניברסיטה.
+  - ציטוט: „The prizes were established in 1994 by Isaac Kaye of England, a prominent industrialist in the pharmaceutical industry“
+  - [R&D World, Kaye awards for Hebrew University faculty](https://www.rdworldonline.com/three-senior-hebrew-university-faculty-members-receive-kaye-awards-for-innovations/) · שורה 8 · confirmed
+- **c49** לפי R&D World, רבינוביץ זכה בפרס הראשון בפרסי קיי על חידושיו בטכנולוגיות גנטיקה וטיפוח.
+  - ציטוט: „Prof. Haim Rabinowitch of the Robert H. Smith Faculty of Agriculture, Food and Environment at the Hebrew University of Jerusalem, has been named winner of the first prize.“
+  - [R&D World, Kaye awards for Hebrew University faculty](https://www.rdworldonline.com/three-senior-hebrew-university-faculty-members-receive-kaye-awards-for-innovations/) · שורה 3 · confirmed
+- **c45** בפרופיל האוניברסיטה העברית נמסר שרבינוביץ זכה ב-1994 בפרס קיי של האוניברסיטה העברית על פיתוח עגבניות חיי מדף ארוכים.
+  - ציטוט: „1994 -Recipient of the Hebrew University Kaye Prize for Innovative Developments for the Development of Long-Shelf-Life Tomatoes“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ](https://plantscience.agri.huji.ac.il/node/78200) · שורה 12 · confirmed
+- **c52** לפי אתר ידידי האוניברסיטה העברית, פרס רוטשילד לחקלאות לשנת 2002 הוענק לפרופ' נחום קידר ולפרופ' חיים רבינוביץ.
+  - ציטוט: „2002 Prof. Nachum Kedar, Agriculture Prof. Haim D. Rabinowitch, Agriculture“
+  - [ידידי האוניברסיטה העברית באירופה, פרסי רוטשילד](https://europeanfriends.huji.ac.il/node/3096777) · שורה 12 · confirmed
+- **c53** פרס רוטשילד נוסד ב-1959 בידי יד הנדיב, קרן פילנתרופית הפועלת מטעם משפחת רוטשילד בישראל.
+  - ציטוט: „The Rothschild Prize was established in 1959 by Yad Hanadiv, a philanthropic foundation acting on behalf of the Rothschild family in Israel.“
+  - [ידידי האוניברסיטה העברית באירופה, פרסי רוטשילד](https://europeanfriends.huji.ac.il/node/3096777) · שורה 1 · confirmed
+- **c48** בפרופיל רבינוביץ מצוין שבשנת 1998 קיבל את פרס משוב על תרומה מצטיינת לחקלאות הישראלית.
+  - ציטוט: „1998 -Recipient of the Mashov Award for Distinguished contribution to Israeli Agriculture“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ](https://plantscience.agri.huji.ac.il/node/78200) · שורה 13 · confirmed
+- **c7** ישראל21c מציג את רבינוביץ מהאוניברסיטה העברית כמי שמוכר כאחד מ"אבות" עגבניית השרי.
+  - ציטוט: „the man known as one of the “fathers” of the cherry tomato: the aforementioned Prof. Rabinowitch of Hebrew University“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 15 · confirmed
+- **c18** לפי סמיתסוניאן, ממשלת ישראל טוענת כבר עשרות שנים שמגדלים ישראלים המציאו את עגבניית השרי.
+  - ציטוט: „Meanwhile, the Israeli government has claimed for decades that Israeli growers invented the cherry tomato.“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 8 · confirmed
+- **c25** ממאמר של קרנוקופיה, חוברת בשם "Explaining Israel" נועדה לספק לישראלים נקודות דיבור חיוביות לשיפור תדמית המדינה בחו"ל.
+  - ציטוט: „the brochure was designed to provide Israelis with positive talking points to boost the country’s reputation overseas“
+  - [Cornucopia Institute, Who Invented the Cherry Tomato? (2016)](https://www.cornucopia.org/2016/06/invented-cherry-tomato/) · שורה 8 · confirmed
+- **c26** לפי קרנוקופיה, בחוברת הממשלתית נכללה עגבניית השרי ברשימת ההמצאות הישראליות לצד השקיה בטפטוף.
+  - ציטוט: „There, alongside drip irrigation and the Epilady (a torturous hair removal device), was the cherry tomato.“
+  - [Cornucopia Institute, Who Invented the Cherry Tomato? (2016)](https://www.cornucopia.org/2016/06/invented-cherry-tomato/) · שורה 8 · confirmed
+- **c20** לפי סמיתסוניאן, הטענה הישראלית נכונה בחציה.
+  - ציטוט: „Still, as it turns out, Israel’s claim is half-right.“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 8 · confirmed
+- **c19** לפי סמיתסוניאן, עגבניית השרי כפי שאנו מכירים אותה הפכה פופולרית לפני שמדענים ישראלים גילו איך לטפח זן שאפשר לארוז, לשלוח ולמכור לפני שיתקלקל.
+  - ציטוט: „the cherry tomato, as we know it today, became popular before Israeli scientists figured out how to breed a variety that could be packed, shipped, and sold before they spoiled“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 8 · confirmed
+- **c13** לפי My Jewish Learning, פרופסורי האוניברסיטה העברית לא המציאו את עגבניית השרי, אך סייעו לבצע בה את השינויים שהפכו אותה לפריט שיווקי.
+  - ציטוט: „So, while the Hebrew University professors did not actually invent the cherry tomato, they helped make the modifications to it that made it the marketable item that it is today.“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 13 · confirmed
+- **c54** My Jewish Learning כותב שהכותבת למדה שעגבניות השרי פותחו בישראל בידי שני מדענים באוניברסיטה העברית, אך התברר לה שההיסטוריה שלהן ארוכה יותר.
+  - ציטוט: „when I learned that they were developed in Israel, by two scientists at Hebrew University, I was delighted“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 8 · confirmed
+- **c22** לפי סמיתסוניאן, המסחור וההפצה של עגבניית השרי הם בזכות מרקס אנד ספנסר, רשת בריטית המשלבת מכולות וחנויות בגדים.
+  - ציטוט: „its commercialization and popularization is thanks to Marks & Spencer, a British chain that combines grocery markets with clothing stores“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 9 · confirmed
+- **c16** לפי My Jewish Learning, ברנרד ספארקס אחראי לפיתוח עגבניית שרי מסחרית שהופיעה לראשונה במרקס אנד ספנסר בתחילת שנות ה-80.
+  - ציטוט: „Bernard Sparkes, who was responsible for developing a commercial cherry tomato that made its debut at Marks and Spencer’s in the early 1980s“
+  - [My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots](https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/) · שורה 12 · confirmed
+- **c28** לפי קרנוקופיה, ספארקס אחראי בשנות ה-70 לברירה השיבוטית של Gardener's Delight, זן שרי שפותח במקור במזרח גרמניה.
+  - ציטוט: „he was responsible for the clonal selection of Gardener’s Delight, a cherry tomato variety originally developed in East Germany“
+  - [Cornucopia Institute, Who Invented the Cherry Tomato? (2016)](https://www.cornucopia.org/2016/06/invented-cherry-tomato/) · שורה 17 · confirmed
+- **c6** לפי ישראל21c, המדענים הישראלים הציגו גם עגבניות שרי באשכולות, כי קטיפה של שרי בודדות איטית, יקרה ועתירת עבודה.
+  - ציטוט: „These Israeli scientists also introduced cluster cherry tomatoes that are picked like bunches of grapes, because picking single cherry tomatoes is slow, expensive and labor-intensive“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 20 · confirmed
+- **c23** לפי סמיתסוניאן, עגבניית השרי לא הפכה לנפוצה בארוחות מערביות עד שנות ה-80.
+  - ציטוט: „it didn't become a popular feature in Western meals until the 1980s“
+  - [Smithsonian Magazine, The Contentious History of the Cherry Tomato](https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/) · שורה 2 · confirmed
+- **c56** מפתחים: פרופ' נחום קידר ופרופ' חיים רבינוביץ
+  - ציטוט: „The late Prof. Nachum Kedar (pictured) and Prof. Haim D. Rabinowitch of the Hebrew University established the foundations“
+  - [Israel21c, 6 top tomato innovations from Israeli experts](https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/) · שורה 13 · confirmed
+- **c59** לפי המכלול, משרד החוץ שלח אותו לסייע בגידול ירקות במדינות מתפתחות, ובעקבות כך החל לחקור את חיי המדף של ירקות.
+  - ציטוט: „לאורך השנים נשלח קידר על ידי משרד החוץ לסיוע בגידול ירקות במדינות מתפתחות“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · שורה 3 · confirmed
+- **c60** לפי המכלול, משרד החוץ שלח אותו לסייע בגידול ירקות במדינות מתפתחות, ובעקבות כך החל לחקור את חיי המדף של ירקות.
+  - ציטוט: „בעקבות התנסויות אלו החל בחקר חיי המדף של ירקות“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · שורה 3 · confirmed
+- **c61** לפי המכלול, העבודה הזו הובילה לזני בצל חדשים ולעגבניות שאפשר לקטוף ולאחסן לפני שהן מבשילות.
+  - ציטוט: „עבודתו זו ההביאה לפיתוח זני בצל חדשים ופיתוח זן עגבניות שניתנות לקטיפה ואחסון טרם הבשלתן.“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · שורה 3 · confirmed
+- **c62** לפי המכלול, הפיתוח נעשה בידי צוות פיתוח שקידר הקים בפקולטה.
+  - ציטוט: „עבודה זו נעשתה על ידי צוות פיתוח שהקים בפקולטה והיוותה הצלחה מחקרית ומסחרית“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · שורה 3 · confirmed
+- **c63** לפי המכלול, העבודה הייתה הצלחה מחקרית ומסחרית.
+  - ציטוט: „עבודה זו נעשתה על ידי צוות פיתוח שהקים בפקולטה והיוותה הצלחה מחקרית ומסחרית“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · שורה 3 · confirmed
+- **c64** פרס רוטשילד בחקלאות לשנת 2002 הוענק לפרופ' קידר ולפרופ' רבינוביץ.
+  - ציטוט: „Prof. Nachum Kedar“
+  - [Yad Hanadiv: The Rothschild Prize (list of recipients, 2002, Agriculture)](https://www.yadhanadiv.org.il/the-rothschild-prize/) · שורה 293 · confirmed
+- **c65** פרס רוטשילד בחקלאות לשנת 2002 הוענק לפרופ' קידר ולפרופ' רבינוביץ.
+  - ציטוט: „Prof. Haim D. Rabinowitch“
+  - [Yad Hanadiv: The Rothschild Prize (list of recipients, 2002, Agriculture)](https://www.yadhanadiv.org.il/the-rothschild-prize/) · שורה 296 · confirmed
+- **c66** פרס רוטשילד בחקלאות לשנת 2002 הוענק לפרופ' קידר ולפרופ' רבינוביץ.
+  - ציטוט: „2002 -Recipient of the Rothschild Prize“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ](https://plantscience.agri.huji.ac.il/node/78200) · שורה 14 · confirmed
+- **c67** לפי המכלול, קידר קיבל ב-2006 את פרס ישראל לחקלאות.
+  - ציטוט: „The 2006 Israel Prize for Agriculture Research will go to Nahum Keidar“
+  - [JTA: The Israeli inventor of the cherry tomato will receive the Israel Prize](https://www.jta.org/archive/the-israeli-inventor-of-the-cherry-tomato-will) · שורה 2 · confirmed
+- **c68** לפי המכלול, קידר קיבל ב-2006 את פרס ישראל לחקלאות.
+  - ציטוט: „המנוח היה חתן פרס ישראל בחקלאות לשנת תשס"ו.“
+  - [JTA: The Israeli inventor of the cherry tomato will receive the Israel Prize](https://www.avelim.co.il/פרופ-נחום-קידר-זל) · שורה 7 · confirmed
+- **c69** לפי המכלול, קידר נפטר ב-2015.
+  - ציטוט: „ההלוויה תתקיים ביום ד' ה- 15.04.15, בשעה 16.00, בית עלמין קרית טבעון, חלקת מנוחה נכונה.“
+  - [אבלים (avelim.co.il): מודעת אבל – פרופ' נחום קידר ז"ל](http://www.avelim.co.il/פרופ-נחום-קידר-זל) · שורה 7 · confirmed
+- **c70** הוא הותיר אישה, שני ילדים ונכדים.
+  - ציטוט: „אבלים: אשתו: קטי קידר, בתו ובעלה: אורנית ויעקב אושמן, בנו: אלון קידר, נכדיו: רותם, תומר ורעייתו: מירית“
+  - [אבלים (avelim.co.il): מודעת אבל – פרופ' נחום קידר ז"ל](http://www.avelim.co.il/פרופ-נחום-קידר-זל) · שורה 7 · confirmed
+- **c71** לפי המכלול, קידר חי בשנים 1920–2015
+  - ציטוט: „IN MEMORY OF Prof. Nachum Kedar 1920 - 2015“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות: Israel Prize – Prof. Nachum Kedar](https://en.hafakulta.agri.huji.ac.il/people/prizes/israel-prize) · שורה 90 · confirmed
+- **c72** לפי המכלול, הוא נפטר ב-2015.
+  - ציטוט: „ההלוויה תתקיים ביום ד' ה- 15.04.15, בשעה 16.00, בית עלמין קרית טבעון, חלקת מנוחה נכונה.“
+  - [אבלים (avelim.co.il): מודעת אבל – פרופ' נחום קידר ז"ל](http://www.avelim.co.il/פרופ-נחום-קידר-זל) · שורה 7 · confirmed
+- **c-aud-20261127-1** לפי R&D World, ב-2011 זכה רבינוביץ במקום הראשון בפרסי קיי לחדשנות, על חידושיו ארוכי השנים בטכנולוגיות גנטיקה וטיפוח.
+  - ציטוט: „The presentation this year was on June 21.“
+  - [EurekAlert! / Hebrew University news release, Kaye Innovation Awards, June 22, 2011](https://www.eurekalert.org/news-releases/651095) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, משרד החוץ שלח את נחום קידר לסייע בגידול ירקות במדינות מתפתחות, ובעקבות כך החל לחקור את חיי המדף של ירקות.
+  - ציטוט: „לאורך השנים נשלח קידר על ידי משרד החוץ לסיוע בגידול ירקות במדינות מתפתחות“
+  - [האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר](https://hafakulta.agri.huji.ac.il/people/nachum-kedar) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src2** Israel21c, 6 top tomato innovations from Israeli experts · press · https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/
+- **src3** Sufresca, Is there any truth to the cliché that Israel invented the cherry tomato? · organisation · https://sufresca.com/?p=157
+- **src4** My Jewish Learning, The Nosher, Cherry Tomatoes Have Surprising Israeli Roots · press · https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/
+- **src5** R&D World, Kaye awards for Hebrew University faculty · press · https://www.rdworldonline.com/three-senior-hebrew-university-faculty-members-receive-kaye-awards-for-innovations/
+- **src7** Smithsonian Magazine, The Contentious History of the Cherry Tomato · press · https://www.smithsonianmag.com/smart-news/contentious-history-cherry-tomato-180959420/
+- **src8** Cornucopia Institute, Who Invented the Cherry Tomato? (2016) · press · https://www.cornucopia.org/2016/06/invented-cherry-tomato/
+- **src9** האוניברסיטה העברית, הפקולטה לחקלאות, דף הפרופיל של פרופ' חיים רבינוביץ · official · https://plantscience.agri.huji.ac.il/node/78200
+- **src10** ידידי האוניברסיטה העברית באירופה, פרסי רוטשילד · official · https://europeanfriends.huji.ac.il/node/3096777
+- **src11** האוניברסיטה העברית, הפקולטה לחקלאות, מזון וסביבה: פרופ' נחום קידר · official · https://hafakulta.agri.huji.ac.il/people/nachum-kedar
+- **src12** Yad Hanadiv: The Rothschild Prize (list of recipients, 2002, Agriculture) · organisation · https://www.yadhanadiv.org.il/the-rothschild-prize/
+- **src13** JTA: The Israeli inventor of the cherry tomato will receive the Israel Prize · press · https://www.jta.org/archive/the-israeli-inventor-of-the-cherry-tomato-will
+- **src14** JTA: The Israeli inventor of the cherry tomato will receive the Israel Prize · press · https://www.avelim.co.il/פרופ-נחום-קידר-זל
+- **src15** אבלים (avelim.co.il): מודעת אבל – פרופ' נחום קידר ז"ל · other · http://www.avelim.co.il/פרופ-נחום-קידר-זל
+- **src16** האוניברסיטה העברית, הפקולטה לחקלאות: Israel Prize – Prof. Nachum Kedar · official · https://en.hafakulta.agri.huji.ac.il/people/prizes/israel-prize
+- **src9001** EurekAlert! / Hebrew University news release, Kaye Innovation Awards, June 22, 2011 · organisation · https://www.eurekalert.org/news-releases/651095
+
+## תמונות (56)
+
+- **m4** עגבניות שרי אדומות וירוקות על הצמח בעציץ
+  - מקור: https://commons.wikimedia.org/wiki/File:1_domates_%C3%A7eri.JPG · Wikimedia Commons · קרדיט: Vikiçizer · רישיון: CC BY-SA 4.0
+- **m5** אשכול עגבניות שרי בשלות וירוקות על הענף
+  - מקור: https://commons.wikimedia.org/wiki/File:2012_07_26_016_Cocktailtomaten.jpg · Wikimedia Commons · קרדיט: Friedrich Haag · רישיון: CC BY-SA 4.0
+- **m6** שתיל עגבניות שרי עם פירות ירוקים בארגז נטיעה, נורתרפס, נורפוק, אנגליה, 2018
+  - מקור: https://commons.wikimedia.org/wiki/File:2018-04-10_Cherry_tomato_plant%2C_%28Solanum_lycopersicum_var._cerasiforme%29%2C_Northrepps%2C_Cromer.JPG · Wikimedia Commons · קרדיט: Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik · רישיון: CC BY-SA 4.0
+- **m7** עגבניות שרי צהבהבות וירוקות לפני הבשלה בחווה בברוקלין, ניו יורק, 2018
+  - מקור: https://commons.wikimedia.org/wiki/File:20180816-OC-PJK-794_TONED_%2844141991041%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of Agriculture Preston Keres/Office of Communications-Photography Services Center · רישיון: Public domain
+- **m8** אשכול עגבניות שרי ירוקות בצילום תקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_tomato_green_cluster_2009_16x9.jpg · Wikimedia Commons · קרדיט: WikiPedant · רישיון: CC BY-SA 3.0
+- **m9** מבוך עגבניות שרי בחווה: שורות צמחים על יתדות
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomato_Maze_%283686089310%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m10** מבוך עגבניות שרי בחווה בשלב השתילה, 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomato_Maze_2010_%284654430506%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m11** עגבנייה אדומה על הצמח, ליד יתד
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomato_on_Vine.JPG · Wikimedia Commons · קרדיט: JS · רישיון: CC BY-SA 3.0
+- **m12** עגבניות שרי אדומות על הענף בצילום תקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_tomatoes_%281%29.jpg · Wikimedia Commons · קרדיט: Jon Sullivan · רישיון: Public domain
+- **m13** שיח עגבניות שרי עמוס פירות כתומים, מזן סאן גולד
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_%281077068258%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m14** פרחים צהובים של צמח עגבנייה בצילום תקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_%283686090792%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m15** עגבניות שרי כתומות וירוקות על הצמח, הומבולדט, צפון קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_From_The_Garden_%28120856443%29.jpeg · Wikimedia Commons · קרדיט: Rob Bertholf · רישיון: CC BY 3.0
+- **m16** עגבניות שרי כתומות על ענף, הומבולדט, צפון קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_From_The_Garden_%28120856445%29.jpeg · Wikimedia Commons · קרדיט: Rob Bertholf · רישיון: CC BY 3.0
+- **m17** אשכול עגבניות שרי כתומות על הענף, הומבולדט, צפון קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_From_The_Garden_%28120856449%29.jpeg · Wikimedia Commons · קרדיט: Rob Bertholf · רישיון: CC BY 3.0
+- **m18** עגבניות שרי ירוקות על ענף לפני הבשלה, הומבולדט, צפון קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_From_The_Garden_%28120856451%29.jpeg · Wikimedia Commons · קרדיט: Rob Bertholf · רישיון: CC BY 3.0
+- **m19** אשכול עגבניות שרי כתומות וירוקות ליד יתד, הומבולדט, צפון קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_Tomatoes_From_The_Garden_%28120856521%29.jpeg · Wikimedia Commons · קרדיט: Rob Bertholf · רישיון: CC BY 3.0
+- **m22** עגבניות שרי רטובות מגשם על הצמח בגינת בית ספר
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_tomatoes_in_the_school_garden_%2821232228746%29.jpg · Wikimedia Commons · קרדיט: Ruth Hartnup from Vancouver, Canada · רישיון: CC BY 2.0
+- **m23** עגבנייה אדומה לצד פרי ירוק בתקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherry_tomatoes_plant.jpg · Wikimedia Commons · קרדיט: Leon Brooks · רישיון: Public domain
+- **m24** עגבנייה אדומה לצד פרי ירוק על הצמח
+  - מקור: https://commons.wikimedia.org/wiki/File:Cherrytomato.jpg · Wikimedia Commons · קרדיט: Thegreenj · רישיון: CC BY-SA 3.0
+- **m25** אשכול עגבניות שרי אדומות על הצמח בשטח פתוח
+  - מקור: https://commons.wikimedia.org/wiki/File:CherryTomato.JPG · Wikimedia Commons · קרדיט: Aruna at ml.wikipedia · רישיון: CC BY-SA 3.0
+- **m26** צמח עגבניות שרי נמוך עם פירות ירוקים ואחד אדום, על רקע קיר לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Cocktailtomaten.JPG · Wikimedia Commons · קרדיט: Lesekreis · רישיון: CC0
+- **m27** קוטפת עגבניות שרי בחממת מנהרה בסנטה פה, ניו מקסיקו
+  - מקור: https://commons.wikimedia.org/wiki/File:Freshies_2.jpg · Wikimedia Commons · קרדיט: U.S. Department of Agriculture · רישיון: CC BY 2.0
+- **m28** שורות צמחי עגבניות שרי על יתדות, עמוסות פירות כתומים
+  - מקור: https://commons.wikimedia.org/wiki/File:Good_year_for_cherry_tomatoes_%284866974531%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m29** עגבניות שרי ירוקות על הענף לפני הבשלה
+  - מקור: https://commons.wikimedia.org/wiki/File:Green_cherry_tomatoes_on_vine.JPG · Wikimedia Commons · קרדיט: Theopolisme · רישיון: CC BY-SA 3.0
+- **m30** עגבניות שרי ירוקות על הצמח, יוסטון, טקסס
+  - מקור: https://commons.wikimedia.org/wiki/File:Green_cherry_tomatoes.JPG · Wikimedia Commons · קרדיט: Sueska152 · רישיון: Public domain
+- **m31** עגבניות שרי אדומות וירוקות על הצמח בחממה
+  - מקור: https://commons.wikimedia.org/wiki/File:Kirschtomaten_am_Strauch_01.jpg · Wikimedia Commons · קרדיט: Schwäbin · רישיון: CC BY-SA 3.0 de
+- **m32** מבוך עגבניות שרי של 2011: כ-285 צמחים מ-23 זנים בשלב השתילה
+  - מקור: https://commons.wikimedia.org/wiki/File:Maze_2011_%285788298028%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m33** מבוך עגבניות שרי המשמש גם חלקת ניסוי לזנים שונים, מבט מלמעלה
+  - מקור: https://commons.wikimedia.org/wiki/File:New%21_Improved%21_Tomato_Maze_%283557441141%29.jpg · Wikimedia Commons · קרדיט: Dwight Sipler from Stow, MA, USA · רישיון: CC BY 2.0
+- **m34** עגבניית שרי כתומה שהתאזרחה בהר גארוסו שבמוזמביק
+  - מקור: https://commons.wikimedia.org/wiki/File:Orange_tomato_%286951843461%29.jpg · Wikimedia Commons · קרדיט: Ton Rulkens from Mozambique · רישיון: CC BY-SA 2.0
+- **m35** צמחי עגבניות שרי בחממה, מתוך פרויקט פיקיוויקי על החקלאות בישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_12329_Greenhouse_tomatoes.jpg · Wikimedia Commons · קרדיט: ליליק זקס · רישיון: CC BY 2.5
+- **m36** שורות צמחי עגבניות עמוסים פירות בשדה עם יריעות כיסוי, מתוך פיקיוויקי ישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_35423_Nature_and_Colors.JPG · Wikimedia Commons · קרדיט: Yehudit Garinkol · רישיון: CC BY 2.5
+- **m37** אשכולות עגבניות שרי כתומות וצהובות על שיחים, מתוך פיקיוויקי ישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_35424_Nature_and_Colors.JPG · Wikimedia Commons · קרדיט: Yehudit Garinkol · רישיון: CC BY 2.5
+- **m38** אשכול עגבניות מסוג צ'ליג'ינו, אדומות וירוקות, על הצמח
+  - מקור: https://commons.wikimedia.org/wiki/File:Pomodoro_cigliegino_01.jpg · Wikimedia Commons · קרדיט: Alessio Sbarbaro User_talk:Yoggysot · רישיון: CC BY-SA 3.0
+- **m39** אשכול עגבניות צ'ליג'ינו בדרגות הבשלה שונות
+  - מקור: https://commons.wikimedia.org/wiki/File:Pomodoro_cigliegino_grappolo_01.jpg · Wikimedia Commons · קרדיט: Alessio Sbarbaro User_talk:Yoggysot · רישיון: CC BY-SA 3.0
+- **m40** אשכול עגבניות שרי מסוג פאקינו, שגודל בטיצ'ינו שבשווייץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Pomodoro_ciliegino.jpg · Wikimedia Commons · קרדיט: VIDITI Sito web dell'autore · רישיון: CC BY-SA 3.0
+- **m41** עגבניית שרי אדומה שהתאזרחה בהר גארוסו שבמוזמביק
+  - מקור: https://commons.wikimedia.org/wiki/File:Red_tomato_%286951842889%29.jpg · Wikimedia Commons · קרדיט: Ton Rulkens from Mozambique · רישיון: CC BY-SA 2.0
+- **m42** שיח עגבניות שרי עם פרחים צהובים בסנטוריני, 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Santorini_Cherry_Tomato_Plant_%284567151555%29.jpg · Wikimedia Commons · קרדיט: Klearchos Kapoutsis from Santorini, Greece · רישיון: CC BY 2.0
+- **m43** עגבניות שרי בעקרוטירי שבסנטוריני
+  - מקור: https://commons.wikimedia.org/wiki/File:Santorinis_Cherry_Tomatoes_%28754575817%29.jpg · Wikimedia Commons · קרדיט: Klearchos Kapoutsis from Santorini, Greece · רישיון: CC BY 2.0
+- **m44** צמח עגבניות שרי עם פירות ירוקים ואחד צהוב
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_01.jpg · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m45** אשכול עגבניות שרי אדומות על ענף שעיר
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_01a.JPG · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m46** עגבניות שרי ירוקות וצהבהבות על הצמח
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_02.jpg · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m47** עגבניות שרי אדומות בצילום תקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_02a.JPG · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m48** עגבניות שרי ירוקות ואחת כתומה-חומה על הענף
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_03.jpg · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m49** יד מחזיקה אשכול עגבניות שרי אדומות קטנות
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_03a.JPG · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m50** אשכול פירות אדומים קטנים של עגבניית שרי בתקריב
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_cerasiforme_04.JPG · Wikimedia Commons · קרדיט: Vinayaraj · רישיון: CC BY-SA 3.0
+- **m51** פרח צהוב של צמח עגבנייה מהצד, גינה משפחתית בשצ'צין, פולין, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_var._cerasiforme_2019-08-11_3651.jpg · Wikimedia Commons · קרדיט: Salicyna · רישיון: CC BY-SA 4.0
+- **m52** פרח צהוב של צמח עגבנייה בתקריב, גינה משפחתית בשצ'צין, פולין, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_var._cerasiforme_2019-08-11_3653.jpg · Wikimedia Commons · קרדיט: Salicyna · רישיון: CC BY-SA 4.0
+- **m53** פרי ירוק קטן בראשית התפתחותו ליד פרח, שצ'צין, פולין, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_var._cerasiforme_2019-08-11_3656.jpg · Wikimedia Commons · קרדיט: Salicyna · רישיון: CC BY-SA 4.0
+- **m54** עגבנייה צהובה עם טיפות מים על הצמח
+  - מקור: https://commons.wikimedia.org/wiki/File:-365_cherry_tomatoes_%2827870505105%29.jpg · Wikimedia Commons · קרדיט: terri_bateman · רישיון: CC0
+- **m55** ערימה של עגבניות שרי אדומות
+  - מקור: https://commons.wikimedia.org/wiki/File:2010-07-18_Cherry_tomato.jpg · Wikimedia Commons · קרדיט: Tamaki Sono · רישיון: CC BY 2.0
+- **m56** שתי עגבניות שרי אדומות על משטח עץ
+  - מקור: https://commons.wikimedia.org/wiki/File:2010-365-247_Two_Volunteers_%284958882611%29.jpg · Wikimedia Commons · קרדיט: cogdogblog · רישיון: CC BY 2.0
+- **m57** עגבניות שרי אדומות מסודרות בשורות
+  - מקור: https://commons.wikimedia.org/wiki/File:2012_08_05_030_Tomaten.jpg · Wikimedia Commons · קרדיט: Friedrich Haag · רישיון: CC BY-SA 4.0
+- **m58** ידיים קוטפות עגבניות שרי בחוות מייז פלאוורס בסנגר, קליפורניה, 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:20130829-OC-RBN-3629_%289669122545%29.jpg · Wikimedia Commons · קרדיט: USDAgov · רישיון: Public domain
+- **m60** עגבניות שרי על הצמח בחוות מייז פלאוורס בסנגר, קליפורניה, 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:20130829-OC-RBN-3671_%289669122131%29.jpg · Wikimedia Commons · קרדיט: USDAgov · רישיון: Public domain
+- **m61** דוכן פירות בברודסטרס, קנט, אנגליה, ובו קופסאות עגבניות שרי למכירה
+  - מקור: https://commons.wikimedia.org/wiki/File:Apricots_Oranges_and_Saturn_Peaches_at_Broadstairs_Kent_England.jpg · Wikimedia Commons · קרדיט: Acabashi · רישיון: CC BY-SA 4.0
+- **m62** ערימת עגבניות שרי כתומות וצהובות ועגבנייה אדומה גדולה אחת
+  - מקור: https://commons.wikimedia.org/wiki/File:Assorted_Tomatoes_%2815932484353%29.jpg · Wikimedia Commons · קרדיט: daryl_mitchell from Saskatoon, Saskatchewan, Canada · רישיון: CC BY-SA 2.0
+
+## סרטונים (3)
+
+- **m1** כתבה של כאן חינוכית בסדרה "האורגינלים" על עגבניות השרי כפיתוח ישראלי, הכוללת פגישה עם אחד ממפתחיו. · https://www.youtube.com/watch?v=pXTnCPIWXjc · כאן חינוכית
+- **m2** הרצאה של מדענים בסדרת "מדענים על הפסים" של רכבת ישראל, לרגל יום המדע הבינלאומי, בשאלה מי המציא את עגבניות השרי. · https://www.youtube.com/watch?v=HsiR9hxnh3A · רכבת ישראל
+- **m3** סרטון קצר המבוסס על המאמר "Seeding Controversy: Did Israel Invent the Cherry Tomato?" מ-Gastronomica, הבוחן אם ישראל המציאה את עגבניית השרי. · https://www.youtube.com/watch?v=wxeL3RSLHW8 · Jeffrey Rubel
+
+## מחלוקות (4)
+
+- איך גדלו העגבניות החדשות: באשכולות או בשורות?
+  - לפי ישראל21c, המדענים הישראלים הציגו עגבניות שרי באשכולות, כי קטיפה של שרי בודדות איטית ויקרה ‹c6›
+  - לפי My Jewish Learning, העגבניות שפיתחו צמחו בשורות מסודרות ‹c12›
+  - לפי סמיתסוניאן, הזרעים טופחו כך שיגדלו בשורות אחידות ‹c21›
+- האם ישראל המציאה את עגבניית השרי, או רק שכללה אותה?
+  - לפי סמיתסוניאן, ממשלת ישראל טוענת שמגדלים ישראלים המציאו אותה ‹c18›
+  - לפי סמיתסוניאן, הטענה נכונה בחציה ‹c20›
+  - לפי My Jewish Learning, החוקרים לא המציאו אותה אלא סייעו להפוך אותה לפריט שיווקי ‹c13›
+- בן כמה היה נחום קידר כשנפטר?
+  - לפי המכלול, קידר חי בשנים 1920–2015 ‹c71›
+  - לפי המכלול, הוא נפטר ב-2015. ‹c72›
+- מתי עגבניית השרי נעשתה נפוצה במערב?
+  - לפי סמיתסוניאן, היא לא הפכה לנפוצה בארוחות מערביות עד שנות ה-80 ‹c23›
+  - לפי קרנוקופיה, עד שנות ה-90 כבר קשה היה להשיג סלט בלעדיהן. ‹c27›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: עגבניית השרי היא זן קדום ולא המצאה ישראלית, והחוקרים עצמם אומרים שהם שיפרו אותה ולא המציאו אותה (רבינוביץ)
+- מחלוקת שנרשמה במחקר: יש מחלוקת על תרומות נוספות, כמו Bernard Sparkes הבריטי והזן Gardener's Delight, ומקור מזרח-גרמני
+- מחלוקת שנרשמה במחקר: טענות על מכירות שיא ב-1992 ועל הכנסות האוניברסיטה מגיעות ממקור משני ולא אומתו
+- מחלוקת שנרשמה במחקר: לא אומת שקדר עצמו קיבל את פרס קיי 1994; בפרופיל של רבינוביץ מופיע הפרס, ובמכלול כתוב שקדר קיבל אותו

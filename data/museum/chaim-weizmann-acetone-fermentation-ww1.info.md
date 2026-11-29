@@ -1,0 +1,311 @@
+# דף מידע: חיים ויצמן פיתח תסיסה שהפכה תירס לאצטון לחומר הנפץ של בריטניה במלחמת העולם הראשונה
+
+`chaim-weizmann-acetone-fermentation-ww1` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c44** ויצמן זכה לכהן כנשיא הראשון של מדינת ישראל.
+  - ציטוט: „earning the honor of serving as the first President of the State of Israel“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 85 · confirmed
+- **c37** ב-1 בספטמבר 1915 מונה ויצמן, כימאי במנצ'סטר, ליועץ טכני כבוד לאספקת אצטון לאדמירליות הבריטית.
+  - ציטוט: „is appointed as an honorary technical adviser on acetone supplies to the British Admiralty while working as a chemist in Manchester, England“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 2 · confirmed
+- **c16** ב-1914 נזקקה בריטניה נואשות לכמויות גדולות של אצטון, ששימש לטיפול מקדים באבק שריפה.
+  - ציטוט: „In 1914, Britain was in desperate need of large amounts of acetone, which was used to pre-treat gunpowder“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 7 · confirmed
+- **c17** אצטון יוצר אז בגרמניה, ברוסיה ובפינלנד, ובגלל המלחמה נפסקה לגמרי אספקתו לבריטניה.
+  - ציטוט: „In those years, acetone was produced in Germany, Russia, and Finland, but because of the war, acetone supplies to Britain were completely stopped.“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 7 · confirmed
+- **c1** ב-1915, לפי מכון ויצמן, פיתח ד"ר חיים ויצמן, מרצה בכיר לביוכימיה באוניברסיטת מנצ'סטר, תהליך תסיסה שהפך עמילן לאצטון ולבוטיל אלכוהול.
+  - ציטוט: „a senior lecturer in biochemistry at the University of Manchester named Dr. Chaim Weizmann invented a fermentation process that converted starch“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 4 · confirmed
+- **c2** התסיסה נעשתה בעזרת החיידק Clostridium acetobutylicum, שוויצמן בודד קודם לכן.
+  - ציטוט: „facilitated by a bacteria, Clostridium acetobutylicum, that Dr. Weizmann had previously isolated.“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 4 · confirmed
+- **c42** ביוני 1916, לאחר ניסויים מוצלחים, החל ייצור אצטון בתהליך ויצמן עבור המשרד במפעל בקינגס לין.
+  - ציטוט: „the production of acetone for the ministry via the Weizmann process begins in June 1916 at a factory at King“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 10 · confirmed
+- **c30** בחלק המאוחר של 1915 הוצעה האפשרות של מפעל בטורונטו, ובמאי 1916 החלה העבודה על המפעל הקנדי.
+  - ציטוט: „The offer of the Toronto plant was made in the latter part of 1915, and in May 1916 work began on the British Acetone Toronto plant.“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 15 · confirmed
+- **c4** אצטון היה מרכיב מפתח בייצור אבק השריפה חסר העשן (קורדיט) ששימשו בעלות הברית במלחמת העולם הראשונה.
+  - ציטוט: „acetone was a key component in the production of the smokeless gunpowder (cordite) used by the Allies in World War I“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 6 · confirmed
+- **c29** במפעל טורונטו, שפעל 27 חודשים, יוצרו לפי Microbiology Society 2,450 טונות אצטון ו-4.900 טונות בוטנול, הרבה מעבר ל-225 הטונות לשנה שנדרשו.
+  - ציטוט: „In the 27 months that the plant was active, it produced 2,450 tonnes of acetone and 4.900 tonnes of butanol“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 15 · confirmed
+- **c31** כשארצות הברית הצטרפה למלחמה החליט צבא ארה"ב להסב שתי מבשלות בטר הוט, אינדיאנה, למפעלי אצטון.
+  - ציטוט: „the US Army decided to convert two distilleries in Terre Haute, Indiana, into acetone plants“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 16 · confirmed
+- **c3** שיטה חדשנית זו לייצור אצטון נודעה בשם "תהליך ויצמן".
+  - ציטוט: „This novel method of acetone production became known as“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 5 · confirmed
+- **c25** לפי Microbiology Society, ב-1914 החליט ויצמן לבודד חיידקים מפרקי עמילן מקמח תירס, ובמרץ 1915 רשם פטנט על הזן שהשיג באמצעות אבולוציה מעבדתית של 100 עד 150 תת-תרביות.
+  - ציטוט: „he decided to try to isolate starch-degrading bacteria from maize meal, and in March 1915 he patented the strain he had obtained by adaptive laboratory evolution using 100 to 150 subcultures“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 14 · confirmed
+- **c59** לפי מאמר ב-FEMS, פרוץ מלחמת העולם הראשונה יצר ביקוש גבוה לאצטון לייצור אבק שריפה חסר עשן והסיט את העניין מבוטנול לאצטון.
+  - ציטוט: „The outbreak of WWI led to a high demand of acetone for smokeless powder production, shifting the interest from butanol as a product to acetone.“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 12 · confirmed
+- **c5** לפי מכון ויצמן, אצטון יוצר בעבר מסידן אצטט שיובא מגרמניה, וכשבעלות הברית נלחמו בגרמניה הדבר לא התאפשר עוד.
+  - ציטוט: „Acetone had previously been made from calcium acetate imported from Germany, but since the Allies were at war with Germany, this was no longer possible“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 6 · confirmed
+- **c18** שיטת הייצור הקיימת הייתה איטית ובלתי יעילה וחייבה טונות של עץ.
+  - ציטוט: „the existing production method was slow and inefficient, requiring tons of wood“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 7 · confirmed
+- **c47** לפי ynetnews, לפני מלחמת העולם הראשונה לא הייתה שיטה תעשייתית יעילה לייצור אצטון.
+  - ציטוט: „Prior to World War I there was no efficient industrial method for producing acetone“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 65 · confirmed
+- **c43** לפי ynetnews, ויצמן נולד ב-27 בנובמבר 1874 למשפחה יהודית גדולה ופשוטה בעיירה מוטול שבתחום המושב.
+  - ציטוט: „He was born on November 27, 1874, into a simple, large Jewish family in the small town of Motol“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 49 · confirmed
+- **c66** לפי McGill, ויצמן היה כימאי יליד רוסיה שלמד בגרמניה ובשווייץ לפני שהגיע לאוניברסיטת מנצ'סטר.
+  - ציטוט: „Weizmann was a Russian born chemist who had studied in Germany and Switzerland before coming to England for a post at the University of Manchester.“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · שורה 8 · confirmed
+- **c36** פרקין שכר את ויצמן, שלימים נעשה הנשיא הראשון של ישראל, בקבוצת סטריינג' לייצור גומי סינתטי.
+  - ציטוט: „they hired Chaim Weizmann (who subsequently became the first president of Israel; Fig. 1) and Auguste Fernbach“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 8 · confirmed
+- **c24** לפי Microbiology Society, בקיץ 1912 פיטר פרקין את ויצמן בשל חילוקי דעות על שכר, אך ויצמן המשיך לעבוד על ייצור בוטנול מעמילן.
+  - ציטוט: „In the summer of 1912, Weizmann had been dismissed by Perkin over salary disagreements but he continued to work on butanol production from starch.“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 14 · confirmed
+- **c65** לפי מאמר ב-FEMS, ויצמן היה כימאי במקצועו והכשיר את עצמו להיות מיקרוביולוג לפי הצורך.
+  - ציטוט: „Weizmann was a chemist by training and he set about training himself to become a microbiologist as necessary“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 11 · confirmed
+- **c62** בפטנט האמריקאי של ויצמן מתוארים חיידקים עמידי חום שהופכים את רוב עמילן התירס או דגנים אחרים לאצטון ולבוטיל אלכוהול.
+  - ציטוט: „heat-resisting bacteria which are identified by the fact that they will convert the greater part of maize or other grain starch into acetone and butyl alcohol“
+  - [Google Patents, US1315585A, Charles Weizmann, 'Production of acetone and butyl alcohol by fermentation'](https://patents.google.com/patent/US1315585A) · שורה 101 · confirmed
+- **c64** לפי הפטנט, תמיסת התירס עוברת עיקור של שלוש עד ארבע שעות בחום של 130 עד 140 מעלות ובלחץ של 2 עד 3 אטמוספירות.
+  - ציטוט: „which has been previously sterilized for three to four hours at a temperature of 130 C. to 140 C., and a pressure of 2 to 3 atmospheres.“
+  - [Google Patents, US1315585A, Charles Weizmann, 'Production of acetone and butyl alcohol by fermentation'](https://patents.google.com/patent/US1315585A) · שורה 106 · confirmed
+- **c63** לפי הפטנט, התסיסה נמשכת בעוצמה כ-36 שעות ומסתיימת לאחר כ-48 שעות.
+  - ציטוט: „the fermentation proceeds vigorously for about 36 hours, falling off rapidly after this period, and is completed after a period of about 48 hours.“
+  - [Google Patents, US1315585A, Charles Weizmann, 'Production of acetone and butyl alcohol by fermentation'](https://patents.google.com/patent/US1315585A) · שורה 108 · confirmed
+- **c19** ויצמן כתב לשלטונות הבריטיים על מערכת התסיסה שלו; הם באו לראות אותה והוא הדגים אותה בפניהם.
+  - ציטוט: „Dr. Weizmann wrote to the British authorities about his fermentation system; they came to see it, and he demonstrated it to them.“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 8 · confirmed
+- **c38** בפברואר 1915, לפי ליאונרד שטיין, הדגים ויצמן לד"ר ויליאם רינטול מחברת Nobel's Explosives תהליך שהמציא לייצור מהיר וחסכוני יותר של אצטון.
+  - ציטוט: „Weizmann demonstrated a process he had invented for the speedier and more economical production of acetone“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 5 · confirmed
+- **c51** לפי McGill, ב-1915 הכיר עורך המנצ'סטר גרדיאן סי.פי. סקוט את ויצמן ללויד ג'ורג', אז שר התחמושת.
+  - ציטוט: „David Lloyd George, the Minister of Munitions at the time, was introduced to Chaim Weizmann by C.P. Scott, the editor of the Manchester Guardian.“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · שורה 7 · confirmed
+- **c6** לפי מכון ויצמן, וינסטון צ'רצ'יל, אז הלורד הראשון של האדמירליות, ביקש שבתהליך ויצמן ישתמשו.
+  - ציטוט: „Winston Churchill, then First Lord of the Admiralty, requested that the“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 6 · confirmed
+- **c45** לפי ynetnews, צ'רצ'יל זימן במהירות את ויצמן ללשכתו בלונדון והטיל עליו משימה חיונית.
+  - ציטוט: „Churchill quickly summoned Weizmann to his office in London, and entrusted him with a crucial mission“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 71 · confirmed
+- **c41** במשרד התחמושת, שבראשו עמד לויד ג'ורג', מונה ויצמן בספטמבר 1915 ליועץ כימי לאספקת אצטון.
+  - ציטוט: „who had taken charge of the recently established Ministry of Munitions, which in September 1915 appoints Weizmann a chemical adviser on acetone supplies“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 9 · confirmed
+- **c20** מתוך פטריוטיות סירב ויצמן לקבל תשלום על הפטנט עד תום המלחמה, כדי שלא ייראה כמרוויח מצורכי המלחמה.
+  - ציטוט: „In a gesture of patriotism, Dr. Weizmann declined to receive compensation for the patent until the end of the war, so as not to appear to profit from wartime needs.“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 8 · confirmed
+- **c21** לפי מכון ויצמן, בלפור שכר את ויצמן כיועץ בשכר בנושא האצטון.
+  - ציטוט: „Balfour hired Dr. Weizmann as a paid advisor on the subject of acetone“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 8 · confirmed
+- **c27** בתחילת 1916 הורחב תהליך ויצמן לקנה מידה של 7,000 גלון במפעל הקורדיט הימי בהולטון הית' שבדורסט.
+  - ציטוט: „The continuing need for acetone production led to the scale-up of the Weizmann process to a 7,000 gallon scale at a plant in the Naval Cordite site in Holton Heath, Dorset, in early 1916.“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 15 · confirmed
+- **c28** ההרחבה בהולטון הית' לא הצליחה מיד: שבע מתוך עשר תסיסות נכשלו.
+  - ציטוט: „This move was not immediately successful as seven out of ten fermentations were failures“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 15 · confirmed
+- **c40** ב-1916 בנתה האדמירליות בפול שליד וורהאם מפעל לייצור אצטון בתהליך ויצמן, והוא החל לפעול בהצלחה בתחילת 1917.
+  - ציטוט: „The factory, under the general leadership of Royal Navy Capt. Arthur Desborough, the superintendent of the Holton Heath establishment, begins successful operations in early 1917.“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 8 · confirmed
+- **c26** לפי Microbiology Society, המפעל בקינגס לין עבר באמצע 1916 לזן ויצמן ופעל ברציפות על תירס עד דצמבר 1916.
+  - ציטוט: „switched to the Weizmann strain in the middle of 1916 and the plant ran continuously on maize until December 1916“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 14 · confirmed
+- **c52** לפי McGill, ויצמן התבקש להרחיב את התהליך, ותוך זמן קצר הסב מזקקת ג'ין לייצור התערובת שלו.
+  - ציטוט: „Weizmann was asked to scale up his experimental process and within a short time had converted a gin distillery to the production of his mixture.“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · שורה 9 · confirmed
+- **c46** לפי ynetnews, מבשלות רבות באנגליה ובארצות הברית הוסבו למפעלי ייצור אצטון.
+  - ציטוט: „Many breweries in England and the United States were converted into acetone production plants“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 72 · confirmed
+- **c8** ההרחבה המהירה של התהליך בזמן המלחמה, ממעבדה לקנה מידה תעשייתי, הייתה יוצאת דופן בין תהליכים מיקרוביולוגיים בתעשייה.
+  - ציטוט: „The rapid wartime expansion of this process, from laboratory to industrial scale, was not only unusual among microbiological processes used in industry“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 7 · confirmed
+- **c58** לפי מאמר ב-FEMS, הייצור התעשייתי בקנה מידה גדול החל ב-1916.
+  - ציטוט: „and industrial production on large scale commenced in 1916“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 12 · confirmed
+- **c60** לפי מאמר ב-FEMS, בזמן המלחמה הצטבר בוטנול כתוצר לוואי לא רצוי של התסיסה ואוחסן.
+  - ציטוט: „the requirement for acetone resulted in the accumulation of butanol as an unwanted by-product of the fermentation which was stored“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 12 · confirmed
+- **c67** לפי McGill, ויצמן היה ציוני מוצהר שביקש סיוע בריטי להקמת מולדת לעמו.
+  - ציטוט: „Dr. Weizmann was an avowed Zionist and asked for British help in establishing a homeland for his people.“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · שורה 12 · confirmed
+- **c10** לפי מכון ויצמן, שר החוץ הבריטי ארתור בלפור שאל את ויצמן מה הוא רוצה לקבל תמורת תרומתו למאמץ המלחמתי.
+  - ציטוט: „When asked by UK Foreign Secretary Arthur Balfour what he wished to receive in return for his contribution to the war effort“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 10 · confirmed
+- **c53** לפי McGill, כשלויד ג'ורג' נעשה ראש ממשלה הוא שאל את ויצמן כיצד היה רוצה להיות מתוגמל.
+  - ציטוט: „When he became prime minister he asked Weizmann how he would like to be rewarded.“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · שורה 12 · confirmed
+- **c23** ב-2 בנובמבר 1917 כתב בלפור את מה שנודע כהצהרת בלפור.
+  - ציטוט: „on November 2 of that year, Balfour penned what became known as the Balfour Declaration“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 9 · confirmed
+- **c11** לפי מכון ויצמן, לורד בלפור פרסם ב-1917 את הצהרת בלפור, שהתחייבה להקמת בית לאומי לעם היהודי בפלסטין.
+  - ציטוט: „Lord Balfour issued the famous Balfour Declaration of 1917 committing the British government to the establishment of a national home for the Jewish people“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 10 · confirmed
+- **c39** באיזו מידה תפקיד ויצמן באדמירליות השפיע על הצהרת בלפור שנוי במחלוקת, אך מעברו ללונדון קירב אותו לבכירים הבריטיים.
+  - ציטוט: „remains a matter of debate, but his move to London puts him in closer contact with the leading British officials“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · שורה 3 · confirmed
+- **c57** לפי מאמר ב-FEMS, בראשית המאה ה-20 הייתה תסיסת האצטון-בוטנול התסיסה השנייה בגודלה, אחרי תסיסת האתנול.
+  - ציטוט: „During the first part of the 20th century, it was indeed the second largest fermentation process, superseded in importance only by the ethanol fermentation.“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 7 · confirmed
+- **c61** לפי מאמר ב-FEMS, חשיבות התהליכים המיקרוביאליים לייצור אצטון ובוטנול ירדה במהירות אחרי מלחמת העולם השנייה.
+  - ציטוט: „The importance of microbial processes for acetone and butanol production declined rapidly after the war.“
+  - [PubMed Central, מאמר מדעי על תסיסת ABE](https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279) · שורה 12 · confirmed
+- **c9** לפי מכון ויצמן, תהליך תסיסת האצטון-בוטנול-אתנול (ABE), שנהנה כיום מתחייה תעשייתית, מבוסס על תהליך ויצמן.
+  - ציטוט: „the acetonebutanol- ethanol (ABE) fermentation process currently enjoying an industrial renaissance is based on“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 9 · confirmed
+- **c68** לפי ynetnews, החיידק שגילה ויצמן עדיין בשימוש כיום כמקור לאנרגיה חלופית נקייה ובת קיימא.
+  - ציטוט: „Even the bacterium discovered by Weizmann remains in use today, as a source of clean, sustainable alternative energy.“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 91 · confirmed
+- **c12** לפי מכון ויצמן, ויצמן רשם 110 פטנטים והיה ממציא ויזם מתמיד.
+  - ציטוט: „Dr. Weizmann held a total of 110 patents and was a perennial inventor and entrepreneur“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 12 · confirmed
+- **c13** לפי ynetnews, במהלך חייו נרשמו על שמו למעלה מ-120 פטנטים.
+  - ציטוט: „Throughout his lifetime, over 120 patents were registered in his name, an extraordinary achievement“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 54 · confirmed
+- **c14** לפי מכון ויצמן, ויצמן הקים את מכון דניאל זיף ב-1934, והוא שונה למכון ויצמן ב-1949.
+  - ציטוט: „After his establishment of the Daniel Sieff Institute in 1934 (which was renamed the Weizmann Institute in 1949)“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · שורה 14 · confirmed
+- **c15** לפי מכון ויצמן (מאמר אחר), ויצמן הגיע לפלסטין ב-1933 והקים את מכון דניאל זיף למחקר מדעי, וב-1949 נעשה לנשיא הראשון של ישראל.
+  - ציטוט: „Dr. Weizmann came to Palestine in 1933 and established the Daniel Sieff Institute for Scientific Research and in 1949 became“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 10 · confirmed
+- **c49** לפי ynetnews, ויצמן ספג ביקורת משמעותית מיהודים בארץ ישראל ובעולם על שיתוף הפעולה עם הבריטים.
+  - ציטוט: „He faced significant criticism from Jews both in the land of Israel and around the world for his collaboration with the British“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 82 · confirmed
+- **c50** לפי ynetnews, היו לוויצמן עימותים מתמשכים עם מנהיגים אחרים, ובהם דוד בן-גוריון, על הדרך להגשים את החזון הציוני.
+  - ציטוט: „He had persistent conflicts with other leaders, including David Ben-Gurion, over the right approach to realizing the Zionist vision.“
+  - [Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday'](https://www.ynetnews.com/health_science/article/bj5tictqjg) · שורה 85 · confirmed
+- **c32** ב-1923 הושב מפעל קינגס לין לחברת Synthetic Products, שהפעילה אותו מחדש עם זן ויצמן ונתבעה על הפרת פטנט על ידי בעלי פטנט ויצמן, Commercial Solvent Corporation.
+  - ציטוט: „were subsequently sued for patent infringement by the owners of the Weizmann patent, the Commercial Solvent Corporation“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 18 · confirmed
+- **c34** לפי Microbiology Society, מר קיין ממפעל ריינהאם בודד לפי הדיווחים זנים חדשים מייצרי אצטון ובוטנול, וב-1912 בודד את 'זן 160' משעורה.
+  - ציטוט: „Mr Kane was not only involved in the acetone process development, but he reportedly isolated novel acetone- and butanol-producing strains“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 12 · confirmed
+- **c33** במשפט העיד המיקרוביולוג סר פרדריק אנדרוס והסיק שזן 160 נראה זהה לזן ויצמן.
+  - ציטוט: „Sir Frederick Andrews testified in the trial and concluded that strain 160 seemed to be identical to the Weizmann strain“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 18 · confirmed
+- **c35** הוצע במשפט שתרביות זן 160 זוהמו בזן ויצמן, ששימש רבות בקינגס לין במלחמה.
+  - ציטוט: „It was suggested that the 160 cultures had become contaminated with the Weizmann strain“
+  - [Microbiology Society, 'Acetone production during the First World War', 29.5.2014](https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html) · שורה 18 · confirmed
+- **c22** לפי מכון ויצמן (מאמר אחר), צ'רצ'יל כבר פרש לאחרונה מתפקיד הלורד הראשון של האדמירליות, ובלפור החליף אותו.
+  - ציטוט: „It was a gesture that reached the ears of Winston Churchill, who had recently stepped down as First Lord of the Admiralty, to be replaced by Lord Balfour.“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · שורה 8 · confirmed
+- **c-aud-20261128-1** מכון ויצמן: הוא יוצר מסידן אצטט שיובא מגרמניה
+  - ציטוט: „Acetone had previously been made from calcium acetate imported from Germany“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** McGill: הוא הופק מזיקוק עץ, והעץ הטוב ביותר לכך הגיע מיערות אירופה
+  - ציטוט: „The best wood for this purpose came from the forests of Europe“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** ליאונרד שטיין: הוא מונה ליועץ טכני של כבוד לאספקת אצטון
+  - ציטוט: „Weizmann's appointment as honorary technical adviser on acetone supplies September 1, 1915“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** מכון ויצמן: בלפור שכר אותו כיועץ בשכר בנושא האצטון
+  - ציטוט: „Balfour hired Dr. Weizmann as a paid advisor on the subject of acetone“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-12** בעלי פטנט ויצמן, Commercial Solvents Corporation, תבעו את החברה על הפרת פטנט.
+  - ציטוט: „Commercial Solvents Corporation“
+  - [Jewish Telegraphic Agency, Weizmann Wins Law Suit in Chemical Discovery, 1 April 1926](https://www.jta.org/archive/weizmann-wins-law-suit-in-chemical-discovery) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** מכון ויצמן: הוא יוצר מסידן אצטט שיובא מגרמניה
+  - ציטוט: „Acetone had previously been made from calcium acetate imported from Germany“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/307) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** הפרלמנט הבריטי (1912): כ-47% יוצרו בבריטניה, רוב השאר הגיע מקנדה ולא מגרמניה
+  - ציטוט: „the bulk has been obtained from Canada“
+  - [Hansard, Written Answers, Cordite Manufacture (Acetone), 26 March 1912](https://api.parliament.uk/historic-hansard/written-answers/1912/mar/26/cordite-manufacture-acetone) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** McGill: הוא הופק מזיקוק עץ, והעץ הטוב ביותר לכך הגיע מיערות אירופה
+  - ציטוט: „The best wood for this purpose came from the forests of Europe“
+  - [McGill Office for Science and Society](https://www.mcgill.ca/oss/node/9904) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** ליאונרד שטיין: הוא מונה ליועץ טכני של כבוד לאספקת אצטון
+  - ציטוט: „Weizmann's appointment as honorary technical adviser on acetone supplies September 1, 1915“
+  - [Israel Education Network, 'Chaim Weizmann Joins British Admiralty'](https://israeled.org/chaim-weizmann-joins-british-admiralty) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** מכון ויצמן: בלפור שכר אותו כיועץ בשכר בנושא האצטון
+  - ציטוט: „Balfour hired Dr. Weizmann as a paid advisor on the subject of acetone“
+  - [מכון ויצמן למדע, WeizmannCompass](https://www.weizmann.ac.il/WeizmannCompass/node/541) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** Ynetnews, 'From science to statehood: Celebrating Chaim Weizmann's 150th birthday' · press · https://www.ynetnews.com/health_science/article/bj5tictqjg
+- **src2** Israel Education Network, 'Chaim Weizmann Joins British Admiralty' · press · https://israeled.org/chaim-weizmann-joins-british-admiralty
+- **src3** מכון ויצמן למדע, WeizmannCompass · organisation · https://www.weizmann.ac.il/WeizmannCompass/node/541
+- **src4** מכון ויצמן למדע, WeizmannCompass · organisation · https://www.weizmann.ac.il/WeizmannCompass/node/307
+- **src5** Microbiology Society, 'Acetone production during the First World War', 29.5.2014 · organisation · https://microbiologysociety.org/resource/acetone-production-during-the-first-world-war.html
+- **src6** PubMed Central, מאמר מדעי על תסיסת ABE · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC4894279
+- **src7** McGill Office for Science and Society · organisation · https://www.mcgill.ca/oss/node/9904
+- **src8** Google Patents, US1315585A, Charles Weizmann, 'Production of acetone and butyl alcohol by fermentation' · official · https://patents.google.com/patent/US1315585A
+- **src9003** Jewish Telegraphic Agency, Weizmann Wins Law Suit in Chemical Discovery, 1 April 1926 · press · https://www.jta.org/archive/weizmann-wins-law-suit-in-chemical-discovery
+- **src9004** Hansard, Written Answers, Cordite Manufacture (Acetone), 26 March 1912 · official · https://api.parliament.uk/historic-hansard/written-answers/1912/mar/26/cordite-manufacture-acetone
+
+## תמונות (4)
+
+- **m1** דיוקן בשחור-לבן של חיים ויצמן בכובע ובמשקפיים עגולים, מחייך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_President_Chaim_Weizmann.jpg · Wikimedia Commons · קרדיט: Hugo Mendelson · רישיון: CC BY-SA 3.0
+- **m2** דיוקן של חיים ויצמן מ-1948, צילום של לוטה יעקובי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Chaim_Weizmann_1948_by_Lotte_Jacobi.jpg · Wikimedia Commons · קרדיט: Lotte Jacobi · רישיון: Public domain
+- **m3** לוח כחול של מועצת לונדון רבתי לזכר חיים ויצמן, מדען ומדינאי, נשיאה הראשון של מדינת ישראל, שגר במקום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Chaim_Weizmann_plaque.jpg · Wikimedia Commons · קרדיט: Megalit · רישיון: CC BY-SA 4.0
+- **m4** צילום אוויר בשחור-לבן של מפעל הקורדיט של הצי המלכותי בהולטון הית'.
+  - מקור: https://commons.wikimedia.org/wiki/File:Holton_Heath_RN_Cordite_Factory.jpg · Wikimedia Commons · קרדיט: German Luftwaffe, Luftflotte Kommando 3. · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m5** כתבה של i24NEWS על ויצמן ועל התגובה הכימית שסיפקה אצטון לבריטניה, שהייתה על סף קריסה במלחמת העולם הראשונה. · https://www.youtube.com/watch?v=AuFJikdaI7Q · i24NEWS עברית
+- **m6** סרט ביוגרפי מ-1963 על חזונו של חיים ויצמן, מארכיון הסרטים היהודי ע"ש שפילברג באוניברסיטה העברית. · https://www.youtube.com/watch?v=NIXlNX2IWu8 · Hebrew University of Jerusalem
+- **m7** סרט תיעודי על חיים ויצמן, מילדותו בכפר בבלארוס ועד תרומתו במלחמת העולם הראשונה. · https://www.youtube.com/watch?v=FaP6mbsuiPk · Era Shapers
+- **m8** פודקאסט היסטוריה על דרכו של ויצמן מכימאי לנשיא, ובו פרק על חשיבות האצטון ותרומתו של ויצמן. · https://www.youtube.com/watch?v=pK-QBWWQBq4 · History Podcast
+
+## מחלוקות (10)
+
+- מי הניע את אימוץ תהליך ויצמן?
+  - מכון ויצמן: וינסטון צ'רצ'יל, הלורד הראשון של האדמירליות, ביקש שישתמשו בתהליך ‹c6›
+  - ynetnews: צ'רצ'יל זימן את ויצמן ללשכתו בלונדון והטיל עליו משימה חיונית ‹c45›
+  - ליאונרד שטיין: ויצמן הדגים את התהליך לד"ר ויליאם רינטול מחברת Nobel's Explosives ‹c38›
+  - לפי McGill, ב-1915 הכיר עורך המנצ'סטר גרדיאן סי.פי. סקוט את ויצמן ללויד ג'ורג', אז שר התחמושת. ‹c51›
+- האם צ'רצ'יל עדיין היה הלורד הראשון של האדמירליות כשהתהליך אומץ?
+  - מכון ויצמן: כן, צ'רצ'יל ביקש את התהליך כשהיה הלורד הראשון של האדמירליות ‹c6›
+  - מאמר אחר של מכון ויצמן: צ'רצ'יל כבר פרש מהתפקיד, ובלפור החליף אותו ‹c22›
+- מי שאל את ויצמן מה הוא רוצה בתמורה?
+  - מכון ויצמן: שר החוץ ארתור בלפור ‹c10›
+  - McGill: לויד ג'ורג', כשנעשה ראש ממשלה ‹c53›
+- כמה פטנטים רשם ויצמן?
+  - מכון ויצמן: 110 פטנטים ‹c12›
+  - ynetnews: יותר מ-120 פטנטים ‹c13›
+- באיזו שנה הוקם מכון דניאל זיף?
+  - מכון ויצמן: ב-1934 ‹c14›
+  - מאמר אחר של מכון ויצמן: ויצמן הגיע ב-1933 והקים את המכון ‹c15›
+- האם זן 160 של קיין היה שונה מזן ויצמן?
+  - Microbiology Society: קיין בודד את זן 160 משעורה ב-1912 ‹c34›
+  - סר פרדריק אנדרוס במשפט: זן 160 נראה זהה לזן ויצמן ‹c33›
+  - הצעה שעלתה במשפט: תרביות זן 160 זוהמו בזן ויצמן ‹c35›
+- מאין הגיע האצטון של בריטניה לפני המלחמה?
+  - מכון ויצמן: הוא יוצר מסידן אצטט שיובא מגרמניה ‹c-aud-20261128-1›
+  - McGill: הוא הופק מזיקוק עץ, והעץ הטוב ביותר לכך הגיע מיערות אירופה ‹c-aud-20261128-3›
+- האם תפקידו של ויצמן כיועץ לאדמירליות בנושא האצטון היה בשכר?
+  - ליאונרד שטיין: הוא מונה ליועץ טכני של כבוד לאספקת אצטון ‹c-aud-20261128-10›
+  - מכון ויצמן: בלפור שכר אותו כיועץ בשכר בנושא האצטון ‹c-aud-20261128-11›
+- מאין הגיע האצטון של בריטניה לפני המלחמה?
+  - מכון ויצמן: הוא יוצר מסידן אצטט שיובא מגרמניה ‹c-aud-20261128-1›
+  - הפרלמנט הבריטי (1912): כ-47% יוצרו בבריטניה, רוב השאר הגיע מקנדה ולא מגרמניה ‹c-aud-20261128-2›
+  - McGill: הוא הופק מזיקוק עץ, והעץ הטוב ביותר לכך הגיע מיערות אירופה ‹c-aud-20261128-3›
+- האם תפקידו של ויצמן כיועץ לאדמירליות בנושא האצטון היה בשכר?
+  - ליאונרד שטיין: הוא מונה ליועץ טכני של כבוד לאספקת אצטון ‹c-aud-20261128-4›
+  - מכון ויצמן: בלפור שכר אותו כיועץ בשכר בנושא האצטון ‹c-aud-20261128-5›
+
+## מה לא נמצא
+
+- הדף לא יודע אם ויצמן קיבל בסוף תשלום על הפטנט אחרי המלחמה
+- הדף לא יודע איך הסתיים המשפט על זן 160
+- הדף יודע כמה אצטון יוצר בטורונטו, אבל לא כמה יוצר בתהליך ויצמן בסך הכול
+
+## הערות מהדרך
+
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://chemistryworld.com/opinion/the-weizmann-contribution/3007435.article
+- מחלוקת שנרשמה במחקר: תאריך הגילוי: Chemistry World מציין 1912, ואילו מכון ויצמן ומקורות אחרים מציינים 1915 לפיתוח התהליך ולהצטרפות לאדמירליות.
+- מחלוקת שנרשמה במחקר: מספר הפטנט ותאריכו: US1315585 (אמריקאי) לעומת פטנט בריטי 4845 ממרץ 1915, ועל כן יש לבדוק את רשומת הפטנט עצמה.
+- מחלוקת שנרשמה במחקר: זהות הזן: קיימת אי-בהירות לגבי סיווג החיידק של ויצמן (Clostridium acetobutylicum) ולגבי הקשר לזנים של פרנבך ושטרנג.
+- מחלוקת שנרשמה במחקר: הקדימות: אוגוסט פרנבך ואחרים פיתחו תהליכים דומים קודם, וויצמן הוא שהביא את התהליך לייצור תעשייתי.
+- מחלוקת שנרשמה במחקר: השפעה על הצהרת בלפור: מידת ההשפעה של תרומת ויצמן לאדמירליות על הצהרת בלפור שנויה במחלוקת היסטורית.

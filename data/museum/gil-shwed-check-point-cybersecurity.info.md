@@ -1,0 +1,305 @@
+# דף מידע: גיל שוד מייסד צ'ק פוינט
+
+`gil-shwed-check-point-cybersecurity` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (59)
+
+- **c42** שוד יקבל את פרס ישראל למפעל חיים בתחום טכנולוגיה וחדשנות יישומית.
+  - ציטוט: „יקבל את פרס ישראל למפעל חיים בתחום טכנולוגיה וחדשנות יישומית“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 74 · confirmed
+- **c6** שלושת החברים הקימו את צ'ק פוינט ביולי 1993.
+  - ציטוט: „The three friends started Check Point Software in July 1993, just a few months later.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 10 · confirmed
+- **c61** לפי CIO, בתחילת שנות ה-2000 שכנה צ'ק פוינט ברמת גן שבישראל וברדווד סיטי בקליפורניה, ושוד ראה בה חברה גלובלית.
+  - ציטוט: „Shwed sees Check Point, headquartered in Ramat Gan, Israel, and Redwood City, Calif., as a global company.“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 6 · confirmed
+- **c25** לפי סרוגים, שויד נולד בירושלים והחל את דרכו בעולם הטכנולוגיה בגיל 13.
+  - ציטוט: „שויד נולד בירושלים והחל את דרכו בעולם הטכנולוגיה כבר בגיל 13“
+  - [סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018](https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה) · שורה 10 · confirmed
+- **c23** בגיל 10 החל שוד ללמוד מחשבים אחת לשבוע בעיר הולדתו ירושלים.
+  - ציטוט: „At the tender age of 10, Shwed began taking weekly computer classes in his home town of Jerusalem“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 6 · confirmed
+- **c26** לפי שוד, בגיל 14 כשעוד למד בבית הספר החל לעבוד כמעט במשרה מלאה כמנהל מערכות באוניברסיטה העברית.
+  - ציטוט: „While still at school at age 14, Shwed says he started an almost full-time job as a system administrator at Hebrew University in Jerusalem.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 7 · confirmed
+- **c27** לפי דיווחים, שוד שירת באמ"ן ביחידה 8200, שם בנה רשתות מחשבים צבאיות.
+  - ציטוט: „Shwed reportedly joined the IDF's Intelligence Corps (Unit 8200) where he put together military computer networks“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 8 · confirmed
+- **c28** הרעיון ל-stateful inspection עלה לשוד לראשונה במהלך ארבע שנות שירותו בצה"ל.
+  - ציטוט: „It was during Shwed’s four years in the Israeli Defense Forces that he first had the idea for stateful inspection“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 6 · confirmed
+- **c5** אחרי הצבא הצטרף שוד לחברה הישראלית אופטרוטק כמפתח תוכנה, ושם הכיר את מריוס נכט.
+  - ציטוט: „After the army, Shwed joined the Israeli startup company Optrotech as a software developer, where he met Marius Nacht.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 9 · confirmed
+- **c8** באותה תקופה מעטים ידעו מהו האינטרנט, ופחות מכך שהוא יוצר סיכון אבטחה שצריך להגן מפניו.
+  - ציטוט: „few people knew what the internet was - much less that it posed a network security risk that needed guarding.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 12 · confirmed
+- **c59** שוד אמר שבתחילת דרכו נאלץ לשכנע אנשים שיש שוק לאינטרנט.
+  - ציטוט: „But when I first started out I had to persuade people there was a market for the internet, so at least there's not that problem.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 23 · confirmed
+- **c9** השלושה הבינו שעסקים שיתחברו לאינטרנט יזדקקו להגנות, וכך נוצר שוק ליכולות חסימה ובקרת פרוטוקולים.
+  - ציטוט: „businesses that connected themselves to the internet would need safeguards, creating a market for the port control protocol and blocking capabilities“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 11 · confirmed
+- **c7** הרעיון שהתפתח בהמשך ל-FireWall-1 פותח לראשונה באפריל 1993.
+  - ציטוט: „The idea that would eventually evolve into FireWall-1 was first developed in April 1993.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 10 · confirmed
+- **c10** שוד, קרמר ונכט עבדו שנה בדירה של קרוב משפחה, ותכנתו 12 עד 14 שעות ביום.
+  - ציטוט: „worked in a relative’s apartment for a year, programming for 12-14 hours a day“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 13 · confirmed
+- **c12** FireWall-1 הוצג לראשונה לציבור בתערוכת NetWorld Interop בלאס וגאס ב-1994.
+  - ציטוט: „The team gave FireWall-1 first public debut at the 1994 NetWorld Interop show in Las Vegas.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 14 · confirmed
+- **c11** FireWall-1 זכה בפרס המוצר הטוב ביותר בתערוכה, מה שסייע להבאת צ'ק פוינט לאור הזרקורים.
+  - ציטוט: „FireWall-1 ended up winning the best-in-show award, helping to propel Check Point into the limelight.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 14 · confirmed
+- **c39** לפי CIO, FireWall-1 הוא חומת האש הראשונה לשוק ההמונים, והוצג ב-1993 בדיוק כשהאינטרנט החל להתפשט.
+  - ציטוט: „Check Point FireWall-1, the first mass-market firewall that made its debut just as the Internet was taking off in 1993.“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 5 · confirmed
+- **c19** הייחוד של צ'ק פוינט היה העברת הטכנולוגיה ממערכות יוניקס לסביבת ה-PC.
+  - ציטוט: „the uniqueness of Check Point was that it transferred the technology used in UNIX to the PC environment.“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 7 · confirmed
+- **c13** ב-1994 חתמה צ'ק פוינט על הסכם OEM עם סאן מיקרוסיסטמס, ושנה לאחר מכן על עסקה עם HP.
+  - ציטוט: „In 1994 Check Point signed an OEM agreement with Sun Microsystems. It followed this up with a deal with HP a year later.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 15 · confirmed
+- **c22** השותפות עם סאן מיקרוסיסטמס הפכה את צ'ק פוינט מחברה חסרת חשיבות למובילת שוק.
+  - ציטוט: „The partnership with Sun Microsystems turned Check Point from an insignificant company into a market leader.“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 12 · confirmed
+- **c14** צ'ק פוינט הונפקה בשנת 1996.
+  - ציטוט: „The firm went public a year after that, in 1996.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 15 · confirmed
+- **c18** באותה תקופה קמו כארבעים חברות חומת אש שהתחרו בשוק אבטחת התקשורת באינטרנט.
+  - ציטוט: „About forty different Firewall companies sprung up in that period, competing on the Internet communications network security market.“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 8 · confirmed
+- **c20** בשנתיים שקדמו ל-1999 נאלץ שוד להתמודד עם הערכות אנליסטים שלפיהן שוק חומות האש עומד להיעלם.
+  - ציטוט: „Shwed has had to face analysts' estimates that the Firewall market is on the verge of disappearing“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 11 · confirmed
+- **c17** לפי גלובס ב-1999, צ'ק פוינט שולטת ללא עוררין בשוק העולמי ומשמשת מילה נרדפת לכל התחום.
+  - ציטוט: „Check Point is the Firewall. The company undisputedly controls the global market, and serves as the synonym for the entire sector.“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 8 · confirmed
+- **c21** לפי גלובס ב-1999, שוד הקים חברה השולטת בשוק העולמי ושווייה עולה על 5 מיליארד דולר.
+  - ציטוט: „He set up a company that controls the global market, and that is listed at more than $5 billion company value.“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 9 · confirmed
+- **c15** לפי החברה, FireWall-1 מותקן בכל חברה מרשימת פורצ'ן 100.
+  - ציטוט: „whose FireWall-1 software, according to the firm, is installed at every Fortune 100 company.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 5 · confirmed
+- **c16** צ'ק פוינט טוענת ש-FireWall-1 מעולם לא נפרץ.
+  - ציטוט: „Check Point claims FireWall-1 has never been breached.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 5 · confirmed
+- **c29** טכנולוגיית stateful inspection שפיתח ופטנט שוד עדיין בשימוש בחומות אש מודרניות.
+  - ציטוט: „The stateful inspection* technology Shwed developed and patented is still in use in modern firewalls“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 11 · confirmed
+- **c62** מוצרי צ'ק פוינט כוללים חומות אש, מכשירי UTM ואבטחת נקודות קצה.
+  - ציטוט: „Check Point's range of software products includes firewalls, UTM appliances, endpoint security (partly through the Zone Alarms acquisition)“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 16 · confirmed
+- **c4** כלכליסט כתב שצ'ק פוינט נחשבת כיום לחברה הישראלית הגדולה ביותר, לאחר ירידת מעמדה של טבע.
+  - ציטוט: „כיום החברה נחשבת לחברה הישראלית הגדולה ביותר לאחר ירידת מעמדה של טבע“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 84 · confirmed
+- **c40** שוד אמר שהחברה רואה עצמה חברת טכנולוגיה ולא חברה צבאית או ישראלית.
+  - ציטוט: „We look at ourselves as a technology company, not as a military company or as an Israeli company.“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 6 · confirmed
+- **c41** שוד אמר שהוא גאה בהיותו ישראלי אך מכיר במגבלות, כי הלקוח האמריקאי רוצה מודל אמריקאי.
+  - ציטוט: „אני גאה בזה שאני ישראלי, אבל מכיר במגבלות שלנו. הלקוח האמריקאי רוצה לראות מודל אמריקאי, ואני לא כזה.“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 86 · confirmed
+- **c63** שוד מתח ביקורת על ריבוי הסטארט-אפים ועל תכנון הקמת חברה במטרה למכור אותה, ואמר שחברה היא כמו ילד.
+  - ציטוט: „How can anyone plan setting up a company in order to sell it?“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · שורה 9 · confirmed
+- **c57** שוד אמר שהוא אוהב את מה שהוא עושה, ושהסיכוי להקים חברה נוספת מעניינת ומצליחה כל כך אינו גבוה.
+  - ציטוט: „I like it, so why should I do something else? The chances of founding another firm that's as interesting and successful aren't high,“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 19 · confirmed
+- **c58** שוד אמר שאבטחת מידע תחרותית הרבה יותר היום וקשה לפתח בה דבר חדש לגמרי.
+  - ציטוט: „information security is much more competitive; it's hard to develop something completely new.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 22 · confirmed
+- **c43** הפרס מוענק לראשונה בתחום זה, וחתן הפרס נבחר בידי ועדה בראשות שלמה דוברת.
+  - ציטוט: „חתן הפרס - שמוענק לראשונה בתחום זה - נבחר בידי יו"ר ועדת הפרס שלמה דוברת כשלצדו רן מידן ואילון תירוש“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 74 · confirmed
+- **c49** בנט יזם את הקטגוריה החדשה בפרס ישראל לרגל חגיגות ה-70 למדינה.
+  - ציטוט: „שר החינוך, נפתלי בנט שיזם את הקטגוריה בפרס ישראל לרגל חגיגות ה70 למדינת ישראל“
+  - [סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018](https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה) · שורה 5 · confirmed
+- **c44** לפי ועדת הפרס, תרומתו של שויד לפיתוח תעשיית ההייטק הישראלית נמשכת כבר כמעט 25 שנה.
+  - ציטוט: „תרומתו של שויד למדינת ישראל משמעותית בפיתוחה של תעשיית ההייטק כבר קרוב ל-25 שנה“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 78 · confirmed
+- **c45** הוועדה ציינה את יצירת אלפי מקומות העבודה ואת ייצוג המצוינות וההון האנושי של ישראל בעולם.
+  - ציטוט: „יצירת אלפי מקומות עבודה וייצוג מצוינות וההון האנושי של ישראל בעולם“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 78 · confirmed
+- **c48** שר החינוך בנט כתב בטוויטר ששויד הוא חלוץ ה-Start Up Nation וסיפורו הוא סיפור ההייטק הישראלי.
+  - ציטוט: „גיל שויד הוא חלוץ ה-Start Up Nation סיפורו הוא סיפור ההייטק הישראלי.“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 79 · confirmed
+- **c47** שוד אמר שהפרס מגיע לכל עובדי צ'ק פוינט ב-25 השנים האחרונות.
+  - ציטוט: „הפרס אולי ניתן לי אך הוא מגיע לכל עובדות ועובדי צ'ק פוינט ב-25 השנים האחרונות“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 82 · confirmed
+- **c31** לפי סרוגים, רבים רואים בשויד את אבי חומת האש המודרנית.
+  - ציטוט: „ונחשב על ידי רבים לאבי חומת האש המודרנית“
+  - [סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018](https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה) · שורה 10 · confirmed
+- **c38** שוד הופיע ב-2002 ברשימת פורבס של מתחת לגיל 35, וכונה בישראל "הביל גייטס של ישראל".
+  - ציטוט: „His appearance on Forbes’ 2002 list of under-35“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 4 · confirmed
+- **c55** שוד חבר בוועד הנאמנים של אוניברסיטת תל אביב ויו"ר ועד הנאמנים של האוניברסיטה לנוער באוניברסיטת תל אביב.
+  - ציטוט: „Shwed is a member of the board of trustees of Tel Aviv University and the chairman of the board of trustees of the Youth University of Tel Aviv University.“
+  - [The Register, פרופיל של גיל שוד, 23.4.2013](https://www.theregister.co.uk/2013/04/23/check_point_profile/) · שורה 18 · confirmed
+- **c46** הוועדה ציינה את פעילותו הציבורית של שויד בקידום מנהיגות ומצוינות בקרב בני נוער מוכשרים.
+  - ציטוט: „שוויד עוסק בפעילות ציבורית משמעותית ונרחבת בסיוע לקידום מנהיגות ומצוינות בקרב בני נוער מוכשרים“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 81 · confirmed
+- **c50** לפי סרוגים, הונו האישי של שויד נאמד בכ-2 מיליארד דולר.
+  - ציטוט: „הונו האישי נאמד בכ-2 מיליארד דולרים, והוא מאנשי העסקים העשירים בישראל.“
+  - [סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018](https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה) · שורה 12 · confirmed
+- **c36** לפי הספר, ב-1991 היה שוד בן 22 וישר אחרי הצבא.
+  - ציטוט: „Aged 22 and fresh out of the army, back in 1991, Shwed“
+  - [The Battle for the Cybersecurity Industry, פרק 5: The Pioneer—The Story of Check Point](https://www.oreilly.com/library/view/the-battle-for/9781394174157/c05.xhtml) · שורה 27 · confirmed
+- **c37** לפי CIO, שוד היה כמעט בן 25 כשהוא ושני עמיתים הקימו את צ'ק פוינט.
+  - ציטוט: „He was just shy of 25 when he and two colleagues started Check Point Software.“
+  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 4 · confirmed
+- **c35** לפי כלכליסט, שוויד מכהן כמנכ"ל צ'ק פוינט מאז הקמתה.
+  - ציטוט: „שוויד מכהן כמנכ"ל צ'ק פוינט מאז הקמתה; כיום החברה נחשבת לחברה הישראלית“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 84 · confirmed
+- **c71** צ'ק פוינט היא חברת הסייבר הטהורה הגדולה בעולם.
+  - ציטוט: „Check Point Software Technologies Ltd. (Nasdaq: CHKP), the largest pure-play security vendor globally,“
+  - [Check Point: IDC names Check Point leader in worldwide firewall and UTM appliance market (press release)](https://www.checkpoint.com/fr/press-releases/idc-names-check-point-leader-worldwide-firewall-utm-appliance-market/) · שורה 3 · confirmed
+- **c72** מייסדים: גיל שוד, שלמה קרמר ומריוס נכט
+  - ציטוט: „Shwed, Nacht and another friend, Shlomo Kramer, who had served with Shwed in the IDF,“
+  - [The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz](https://www.theregister.com/2013/04/23/check_point_profile/) · שורה 10 · confirmed
+- **c73** מייסדים: גיל שוד, שלמה קרמר ומריוס נכט
+  - ציטוט: „The three friends started Check Point Software in July 1993, just a few months later.“
+  - [The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz](https://www.theregister.com/2013/04/23/check_point_profile/) · שורה 10 · confirmed
+- **c76** ביולי 1993 הקימו השלושה את צ'ק פוינט.
+  - ציטוט: „The three friends started Check Point Software in July 1993, just a few months later.“
+  - [The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz](https://www.theregister.com/2013/04/23/check_point_profile/) · שורה 10 · confirmed
+- **c78** גלובס הכתיר אותו "איש השנה" ב-2014.
+  - ציטוט: „Shwed was named "Globes" Person of the Year for 2014.“
+  - [Globes: "Globes" names Gil Shwed "Person of the Year"](https://en.globes.co.il/en/article-globes-names-gil-shwed-person-of-the-year-1000991417) · שורה 41 · confirmed
+- **c79** על ההון האישי שלו יש כמה הערכות שונות.
+  - ציטוט: „Check Point co-founder and CEO Gil Shwed owns 19.1% of the company, worth $3.4 billion.“
+  - [Globes: Check Point to give Shwed options worth $144m](https://en.globes.co.il/en/article-check-point-to-give-shwed-options-worth-$144m-1001246880) · שורה 40 · confirmed
+- **c80** על ההון האישי שלו יש כמה הערכות שונות.
+  - ציטוט: „Shwed's current stake is worth $3.2 billion.“
+  - [Globes: Check Point to give Shwed options worth $144m](https://en.globes.co.il/en/article-gil-shweds-check-point-stake-down-in-2018-1001271914) · שורה 45 · confirmed
+- **c81** הגרסה הראשונה יצאה ב-1994
+  - ציטוט: „The team gave FireWall-1 first public debut at the 1994 NetWorld Interop show in Las Vegas.“
+  - [The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz](https://www.theregister.com/2013/04/23/check_point_profile/) · שורה 14 · confirmed
+- **c82** ב-2018 החזיק ב-19.1% ממניות צ'ק פוינט, בשווי משוער של 3.4 מיליארד דולר
+  - ציטוט: „Check Point co-founder and CEO Gil Shwed owns 19.1% of the company, worth $3.4 billion.“
+  - [Globes: Check Point to give Shwed options worth $144m](https://en.globes.co.il/en/article-check-point-to-give-shwed-options-worth-$144m-1001246880) · שורה 40 · confirmed
+- **c-audit-1** לפי הדוח השנתי של צ'ק פוינט לרשות ניירות הערך האמריקאית, נכון ל-31 בדצמבר 2022 החברה מחזיקה במטה משלה בתל אביב.
+  - ציטוט: „As of December 31, 2022, we own our headquarters located in Tel Aviv, Israel“
+  - [Check Point Software, Form 20-F FY2022 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1015922/000119312523122355/d473301d20f.htm) · audit 27.11 · confirmed
+
+## מקורות (12)
+
+- **src2** כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018 · press · https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html
+- **src3** The Register, פרופיל של גיל שוד, 23.4.2013 · press · https://www.theregister.co.uk/2013/04/23/check_point_profile/
+- **src4** CIO, פרופיל של גיל שוד · press · https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html
+- **src5** סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018 · press · https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה
+- **src6** Globes, Gil Shwed - Check Point · press · https://en.globes.co.il/en/article-380714
+- **src7** The Battle for the Cybersecurity Industry, פרק 5: The Pioneer—The Story of Check Point · book · https://www.oreilly.com/library/view/the-battle-for/9781394174157/c05.xhtml
+- **src8** Check Point: IDC names Check Point leader in worldwide firewall and UTM appliance market (press release) · official · https://www.checkpoint.com/fr/press-releases/idc-names-check-point-leader-worldwide-firewall-utm-appliance-market/
+- **src9** The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz · press · https://www.theregister.com/2013/04/23/check_point_profile/
+- **src10** Globes: "Globes" names Gil Shwed "Person of the Year" · press · https://en.globes.co.il/en/article-globes-names-gil-shwed-person-of-the-year-1000991417
+- **src11** Globes: Check Point to give Shwed options worth $144m · press · https://en.globes.co.il/en/article-check-point-to-give-shwed-options-worth-$144m-1001246880
+- **src12** Globes: Check Point to give Shwed options worth $144m · press · https://en.globes.co.il/en/article-gil-shweds-check-point-stake-down-in-2018-1001271914
+- **src9001** Check Point Software, Form 20-F FY2022 (SEC EDGAR) · official · https://www.sec.gov/Archives/edgar/data/1015922/000119312523122355/d473301d20f.htm
+
+## תמונות (32)
+
+- **m1** מבט מלמעלה על בניין המשרדים של צ'ק פוינט בתל אביב, עם שלט החברה על גג הכנף הימנית.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_32378_Top_View_of_Tel_Aviv.jpg · Wikimedia Commons · קרדיט: shaula haitner · רישיון: CC BY 2.5
+- **m2** בניין זכוכית רב־קומות עם שלט צ'ק פוינט בראשו, בתל אביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_building.jpg · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY-SA 4.0
+- **m3** בניין משרדי צ'ק פוינט בתל אביב, עם הלוגו בראשו וקירות ירוקים מצמחייה בחזיתו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_offices.jpg · Wikimedia Commons · קרדיט: Petr Cícha · רישיון: CC BY-SA 4.0
+- **m4** מבט מגובה, מבעד לזכוכית, על בניין צ'ק פוינט בתל אביב ועל הרחובות שסביבו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_headquarters.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 3.0
+- **m5** תקריב של שלט צ'ק פוינט בעברית ובאנגלית על גג הבניין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point-Tel_Aviv.jpg · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY-SA 4.0
+- **m6** בניין צ'ק פוינט בתל אביב מרחוק, בין מגדל מגורים לאתרי בנייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_point_hq.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 3.0
+- **m7** חזית ירוקה מכוסה צמחייה באגף החדש של מטה צ'ק פוינט בתל אביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_HQ_new_wing.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m8** מבט מהרחוב על מבנה המטה של צ'ק פוינט בתל אביב, לצד מגדל מגורים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_point_hq_2.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m9** שלט צ'ק פוינט בעברית ובאנגלית על גג בניין זכוכית בתל אביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Chkpnt.JPG · Wikimedia Commons · קרדיט: Gilabrand · רישיון: CC BY-SA 3.0
+- **m15** מכשיר אבטחת רשת של צ'ק פוינט עם יציאות רשת, שהוצג בתערוכה בבודפשט ב-2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Checkpoint_switch.jpg · Wikimedia Commons · קרדיט: Christo · רישיון: CC BY-SA 4.0
+- **m16** בניין צ'ק פוינט בשכונת ביצרון בתל אביב, עם חזית ירוקה ושלט החברה בראשו
+  - מקור: https://commons.wikimedia.org/wiki/File:139718_tel_aviv_checkpoint_building_in_the_bitzaron_neigh_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m17** פינת בניין צ'ק פוינט בתל אביב, מצולמת מלמטה, עם שלט החברה בקצה הגג
+  - מקור: https://commons.wikimedia.org/wiki/File:139719_tel_aviv_checkpoint_building_in_the_bitzaron_neigh_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m18** החזית הירוקה של בניין צ'ק פוינט בתל אביב, מבט מהרחוב
+  - מקור: https://commons.wikimedia.org/wiki/File:139721_tel_aviv_checkpoint_building_in_the_bitzaron_neigh_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m19** כניסה לבניין צ'ק פוינט בתל אביב, בין מעלית זכוכית לחזית מכוסה צמחייה
+  - מקור: https://commons.wikimedia.org/wiki/File:139722_tel_aviv_checkpoint_building_in_the_bitzaron_neigh_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m20** בניין צ'ק פוינט בקמפוס אוניברסיטת תל אביב, בית הספר למדעי המחשב, מול בניין ישן יותר
+  - מקור: https://commons.wikimedia.org/wiki/File:Blavatnik7712.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m21** כניסה לבניין למדעי המחשב באוניברסיטת תל אביב, מתחת לחזית רבועים לבנה
+  - מקור: https://commons.wikimedia.org/wiki/File:Blavatnik7716.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m22** בניין צ'ק פוינט באוניברסיטת תל אביב בשעת בין ערביים, עם חלונות מוארים בחזית
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_Building_in_Tel_Aviv_University_.jpg · Wikimedia Commons · קרדיט: Tomer T · רישיון: CC BY-SA 4.0
+- **m23** בניין צ'ק פוינט בקמפוס אוניברסיטת תל אביב, עם השלט על חזיתו
+  - מקור: https://commons.wikimedia.org/wiki/File:Check_Point_Building%2C_Tel_Aviv_University3969.jpg · Wikimedia Commons · קרדיט: יעקב · רישיון: CC0
+- **m25** בניין צ'ק פוינט באוניברסיטת תל אביב באור שקיעה, עם דשא ואנשים בקדמת התמונה
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_56327_check_point_house_-_computer_science.jpg · Wikimedia Commons · קרדיט: שאולה הייטנר · רישיון: CC BY 2.5
+- **m26** חלל פנים עם גרם מדרגות לבן בבית צ'ק פוינט למדעי המחשב באוניברסיטת תל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_56328_check_point_house_-_computer_science.jpg · Wikimedia Commons · קרדיט: שאולה הייטנר · רישיון: CC BY 2.5
+- **m27** אטריום בן כמה קומות עם פינות ישיבה, בבית צ'ק פוינט למדעי המחשב באוניברסיטת תל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_56329_check_point_house_-_computer_science.jpg · Wikimedia Commons · קרדיט: שאולה הייטנר · רישיון: CC BY 2.5
+- **m28** הרמטכ"ל חיים בר לב עם סגל בכיר ביחידה 8200, כשנקראה עוד 848, בצילום משנת 1970
+  - מקור: https://commons.wikimedia.org/wiki/File:BarLevSharoni878-1970.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m29** בסיס של יחידה 848, לימים 8200, על הר אום־חשיבה בסיני, עם צלחות קליטה וקשתות אנטנות
+  - מקור: https://commons.wikimedia.org/wiki/File:Base_of_Unit_8200_in_Sinai_1.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m30** חיילים על מתקן של צלחת אנטנה ענקית בבסיס האזנה של יחידה 848 בסיני
+  - מקור: https://commons.wikimedia.org/wiki/File:Base_of_Unit_8200_in_Sinai_10.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m32** מסוק מתקרב לרחבת נחיתה בפסגת הר, בבסיס של יחידה 8200 בסיני
+  - מקור: https://commons.wikimedia.org/wiki/File:Base_of_Unit_8200_in_Sinai_3.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m33** מחנה צריפים במדבר, עם מגדל מים ובלון באוויר, בבסיס של יחידה 8200 בסיני
+  - מקור: https://commons.wikimedia.org/wiki/File:Base_of_Unit_8200_in_Sinai_6.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m34** חיילים מול קירות של ציוד קשר והאזנה בבסיס של יחידה 8200 בסיני
+  - מקור: https://commons.wikimedia.org/wiki/File:Base_of_Unit_8200_in_Sinai_8.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m35** מפגש פרידה מראש אמ"ן שלמה גזית ביחידה 8200, 1979
+  - מקור: https://commons.wikimedia.org/wiki/File:GazitLeaving8200-1979.jpg · Wikimedia Commons · קרדיט: אפרים לפיד · רישיון: CC BY-SA 3.0
+- **m36** בסיס של יחידה 8200 על הר אביטל ברמת הגולן, עם צלחות קליטה ואנטנות על הפסגה
+  - מקור: https://commons.wikimedia.org/wiki/File:Har_Avital.jpg · Wikimedia Commons · קרדיט: Marion Doss · רישיון: CC BY-SA 2.0
+- **m37** טקס החלפת מפקד ביחידה 8200, 2021: דגל היחידה וקצינים על במה
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_8200_change_of_command_ceremony%2C_2021.png · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m38** מבנה אבן בירושלים, תחנה בסיור על תחילת ההאזנה ביחידה 8200
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%A8_%D7%95%D7%99%D7%A7%D7%99%D7%A4%D7%93%D7%99%D7%94_126_%D7%91%D7%A2%D7%A7%D7%91%D7%95%D7%AA_8200_%D7%90_1.jpg · Wikimedia Commons · קרדיט: Yoavd · רישיון: CC0
+- **m39** הרמטכ"ל דוד אלעזר מבקר בבסיס האזנה של יחידה 8200 בסיני, 1972
+  - מקור: https://commons.wikimedia.org/wiki/File:Dadovisit8200Sinai1972.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m10** ראיון של כאן חדשות עם גיל שוויד, מייסד צ'ק פוינט וזוכה פרס ישראל, על הדרך מהדירה של סבתא להצלחה של מיליארדי דולרים. · https://www.youtube.com/watch?v=jg-5VvN8gJo · כאן | חדשות - תאגיד השידור הישראלי
+- **m11** פרק בסדרת ScaleUP Nation על גיל שויד, מייסד צ'ק פוינט והמנכ"ל הוותיק בנאסד"ק, מילד מחשבים ירושלמי בן 14 באוניברסיטה ועד המצאת חומת האש. · https://www.youtube.com/watch?v=QzpXcXXARUQ · ScaleUP Nation
+- **m12** ראיון מליאה עם גיל שויד, מייסד ומנכ"ל צ'ק פוינט, בכנס IsraelClouds בהנחיית אביב פרנקל. · https://www.youtube.com/watch?v=wRKukfeR38Q · IsraelClouds
+- **m13** ראיון של CNBC עם מנכ"ל צ'ק פוינט גיל שויד על איומי סייבר ועל שוק הפשע המקוון. · https://www.youtube.com/watch?v=VnmCu-2F_Xo · CNBC Television
+- **m14** ראיון עם גיל שויד על בניית צ'ק פוינט לחברת סייבר של 20 מיליארד דולר, החל מפגם אבטחה שזיהה כמתכנת. · https://www.youtube.com/watch?v=f0auHjT5s9g · Ilana Golan - Leap Academy | Career Reinvention
+
+## מחלוקות (4)
+
+- באיזה גיל התחיל שוד עם מחשבים?
+  - The Register: בגיל 10 החל ללמוד מחשבים פעם בשבוע בירושלים ‹c23›
+  - סרוגים: החל את דרכו בעולם הטכנולוגיה בגיל 13 ‹c25›
+- באיזו שנה הוצג FireWall-1 לראשונה?
+  - The Register: הוצג לראשונה לציבור בלאס וגאס ב-1994 ‹c12›
+  - הגרסה הראשונה יצאה ב-1994 ‹c81›
+  - CIO: הוצג ב-1993 ‹c39›
+- בן כמה היה שוד כשהקים את צ'ק פוינט?
+  - הספר The Battle for the Cybersecurity Industry: ב-1991 היה בן 22, ישר אחרי הצבא ‹c36›
+  - CIO: היה כמעט בן 25 כשהקים את החברה עם שני עמיתים ‹c37›
+- מה שווי ההון של שוד?
+  - סרוגים: כ-2 מיליארד דולר ‹c50›
+  - ב-2018 החזיק ב-19.1% ממניות צ'ק פוינט, בשווי משוער של 3.4 מיליארד דולר ‹c82›
+
+## מה לא נמצא
+
+- הדף לא יודע כמה אנשים עובדים בצ'ק פוינט; ועדת הפרס מדברת רק על "אלפי מקומות עבודה"
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://innovationisrael.org.il/press_release/ברכתו-של-מנכל-רשות-החדשנות-אהרון-אהרון/
+- המקור לא נפתח בהורדה: https://www.israel21c.org/?p=3026
+- מחלוקת שנרשמה במחקר: תאריך הרעיון ל-FireWall-1: אפריל 1993 לפי מקור אחד, והקמת החברה ביולי 1993 לפי אחר.
+- מחלוקת שנרשמה במחקר: סיפור היזם הבודד פשוט מדי: שוד ייסד את החברה עם שלמה קרמר ומריוס נכט.
+- מחלוקת שנרשמה במחקר: פורבס ב-2002 ציין שתקופה של ארבע שנים כמעט לא מוזכרת בביוגרפיה הרשמית של שוד.
+- מחלוקת שנרשמה במחקר: איות שמו בעברית משתנה בין שוד, שויד ושוויד.
+- מחלוקת שנרשמה במחקר: הטענה 'הגדולה בעולם' תלויה בהגדרה של חברת אבטחה טהורה; לא בדקתי נתוני נתח שוק עדכניים.

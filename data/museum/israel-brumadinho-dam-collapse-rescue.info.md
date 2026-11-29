@@ -1,0 +1,370 @@
+# דף מידע: כ-130 מחלצים מצה"ל טסו לברזיל אחרי קריסת סכר ברומדיניו וחיפשו נעדרים בבוץ
+
+`israel-brumadinho-dam-collapse-rescue` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c26** לפי ג'רוזלם פוסט, חטיבת החילוץ של פיקוד העורף התקבלה בנובמבר כחברה בקבוצת היעוץ הבינלאומית לחיפוש והצלה של האו"ם.
+  - ציטוט: „In November, the Home Front Command's Search and Rescue Brigade was accepted as a member of the UN's International Search and Rescue Advisory Group.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 42 · confirmed
+- **c3** לפי אתר צה"ל, הסכר בברומדיניו קרס בשבת, 26 בינואר 2019, ושטחים נרחבים כוסו בבוץ והוצפו במים.
+  - ציטוט: „On Saturday, January 26th, 2019, the Brumadinho dam burst, vast areas were covered in mud and became submerged in water.“
+  - [אתר צה"ל, IDF Aid Mission to Brazil](https://www.idf.il/45800/) · שורה 7 · confirmed
+- **c1** לפי אתר צה"ל, צה"ל שלח משלחת סיוע של 130 חיילים כדי לסייע בחילוץ תושבי ברומדיניו בדרום-מזרח ברזיל, שם קריסת סכר הותירה מאות נעדרים.
+  - ציטוט: „The Israel Defense Forces (IDF) sent a 130-soldier aid delegation to help rescue the people of Brumadinho (southeast Brazil), where a dam collapse left hundreds missing.“
+  - [אתר צה"ל, IDF Aid Mission to Brazil](https://www.idf.il/45800/) · שורה 4 · confirmed
+- **c25** לפי ג'רוזלם פוסט, נתניהו אמר בשבת בערב שדיבר עם בולסונרו והסכים לשלוח משלחת וציוד חילוץ תוך 24 שעות.
+  - ציטוט: „Prime Minister Benjamin Netanyahu said on Saturday evening that he had spoken with Brazilian President Jair Bolsonaro and agreed to send a delegation and rescue equipment within 24 hours.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 30 · confirmed
+- **c9** לפי טיימס אוף ישראל, משלחת של כ-130 חיילים ישראלים, סדירים ומילואימניקים, המריאה לברזיל ביום ראשון בבוקר כדי לסייע בחיפוש אחר מאות הנעדרים.
+  - ציטוט: „A delegation of some 130 Israeli conscripted and reservist soldiers took off for Brazil on Sunday morning to assist the South American country in the search for the hundreds still missing“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 12 · confirmed
+- **c51** לפי JNS, למעלה מ-100 חיילי פיקוד העורף צפויים לחזור הביתה בתוך 48 שעות לאחר שאיתרו לפחות 20 גופות ולא מצאו ניצולים.
+  - ציטוט: „will be returning home within the next 48 hours, having recovered at least 20 bodies, but finding no survivors.“
+  - [JNS, 2019](https://www.jns.org/israeli-rescue-team-in-brazil-finds-bodies-after-dam-rupture-but-no-survivors/) · שורה 7 · confirmed
+- **c24** לפי ג'רוזלם פוסט, נציגי משרד החוץ, שגריר ישראל בברזיל יוסי שלי ואנשי זק"א הצטרפו למשלחת.
+  - ציטוט: „Foreign Ministry representatives, Israeli Ambassador to Brazil Yossi Shelly and ZAKA rescue services personnel also joined the delegation.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 29 · confirmed
+- **c18** לפי טיימס אוף ישראל, בולסונרו נראה כמודה לצה"ל על שליחת המשלחת בטוויטר.
+  - ציטוט: „Bolsonaro appeared to thank the IDF for sending the delegation on Twitter“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 33 · confirmed
+- **c10** לפי טיימס אוף ישראל, הסכר נקרע ביום שישי ושלח מיליוני טונות של בוץ במורד הנהר וכיסה את העיר ברומדיניו.
+  - ציטוט: „ruptured Friday, sending millions of tons of sludge downstream, covering the city of Brumadinho.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 14 · confirmed
+- **c11** לפי טיימס אוף ישראל, הסכר היה באתר כרייה שמפעילה חברת הכרייה הברזילאית ואלי בדרום-מערב המדינה.
+  - ציטוט: „operated by the Brazilian mining company Vale in the country’s southwest“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 14 · confirmed
+- **c19** לפי טיימס אוף ישראל ואלי, רבים מקורבנות האסון היו עובדי ואלי, ומאות מהם עבדו באזור בזמן קריסת הסכר.
+  - ציטוט: „Many of the victims of the disaster were Vale employees, hundreds of whom were working in the area at the time the dam burst, the company said.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 47 · confirmed
+- **c32** לפי ג'ואיש ניוז, ביום ראשון בבוקר דווח שסכר שני בסיכון להתפרק.
+  - ציטוט: „On Sunday morning a second dam was said to be at risk of breaking.“
+  - [Jewish News / Times of Israel, 2019](https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/) · שורה 8 · confirmed
+- **c16** לפי טיימס אוף ישראל, ההכנות לנסיעה החלו בשבת בעקבות שיחה בין ראש הממשלה נתניהו לנשיא ברזיל בולסונרו.
+  - ציטוט: „Preparations for the trip began on Saturday, following a conversation between Prime Minister Benjamin Netanyahu and Brazilian President Jair Bolsonaro.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 23 · confirmed
+- **c4** לפי אתר צה"ל, צה"ל שלח את המשלחת בהתאם להנחיות ממשלת ישראל ובתיאום הדוק עם ממשלת ברזיל.
+  - ציטוט: „The IDF, in accordance with Israeli Government directives and in close coordination with the Brazilian Government, sent a search and rescue delegation with special teams to assist in the rescue effort.“
+  - [אתר צה"ל, IDF Aid Mission to Brazil](https://www.idf.il/45800/) · שורה 7 · confirmed
+- **c22** לפי ג'רוזלם פוסט, אל"מ (מיל') גולן וach ביצע הערכת מצב מיד לפני העלייה למטוס אל על לברזיל.
+  - ציטוט: „(res.) Golan Vach, who conducted a situational assessment immediately before boarding the El Al plane to Brazil.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 26 · confirmed
+- **c15** לפי טיימס אוף ישראל, הטיסה לברזיל ארכה 14 שעות במטוס אל על שכור שהמריא מנמל התעופה בן גוריון ביום ראשון בבוקר.
+  - ציטוט: „The 14-hour flight to Brazil was made via a chartered El Al airplane, which took off from Ben Gurion International Airport on Sunday morning.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 23 · confirmed
+- **c17** לפי טיימס אוף ישראל, ישראל מציעה באופן קבוע סיוע וחילוץ למדינות ידידותיות ועוינות, אך נראה שזו הייתה משלחת הסיוע הראשונה אי פעם לברזיל.
+  - ציטוט: „Israel regularly offers aid and search and rescue help to countries both friendly and hostile, though this appeared to be the first-ever aid delegation to Brazil.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 32 · confirmed
+- **c6** לפי אתר צה"ל, המשלחת כוללת מומחי הנדסה, רופאים, צוותי חיפוש והצלה ולוחמי אש משירותי הכבאות וההצלה של ישראל.
+  - ציטוט: „The 130-soldier delegation consists of engineering experts, doctors, search and rescue teams, firefighters from the Israel Fire and Rescue Services“
+  - [אתר צה"ל, IDF Aid Mission to Brazil](https://www.idf.il/45800/) · שורה 13 · confirmed
+- **c30** לפי יו"ר זק"א, הארגון, שהוא ארגון מתנדבים בינלאומי המוכר על ידי האו"ם, רואה חובה מוסרית להושיט עזרה לכל נזקק ללא הבדל דת, גזע או אמונה.
+  - ציטוט: „ZAKA, as a UN-recognized international humanitarian volunteer organization, considers it a moral obligation to offer help and assistance to all those in need, regardless of religion, race or creed“
+  - [Jewish News / Times of Israel, 2019](https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/) · שורה 11 · confirmed
+- **c62** לפי מאמר המערכת, זו המשימה הראשונה של חטיבת החילוץ של פיקוד העורף כחברה בקבוצת היעוץ הבינלאומית לחיפוש והצלה של האו"ם.
+  - ציטוט: „This is the IDF Home Front Command's Search and Rescue Brigade's first mission as a member of the United Nations' International Search and Rescue Advisory Group.“
+  - [Jerusalem Post, מאמר דעה Rescue Nation, 2019](https://www.jpost.com/opinion/rescue-nation-578851) · שורה 36 · confirmed
+- **c52** לפי JNS, מושל מינאסז'ראיס רומיו זמה קיבל את פני המשלחת בנמל התעופה של בלו הוריזונטה.
+  - ציטוט: „Romeu Zema, the governor of Minas Gerais where the Brumadinho dam is located, greeted the delegation“
+  - [JNS, 2019](https://www.jns.org/israeli-emergency-rescue-team-arrives-in-brazil-in-wake-of-dam-collapse/) · שורה 8 · confirmed
+- **c74** לפי הודעת זק"א, הגישה לאתר אפשרית רק במסוקים שסיפק צבא ברזיל למשלחת.
+  - ציטוט: „access to the site is possible only by helicopters provided to the delegation by the Brazilian army.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 35 · confirmed
+- **c13** לפי הודעת צה"ל, לאחר הערכת מצב ושיחות עם גורמים מקומיים התברר שחיפוש והצלה הם הצורך העיקרי באתר האסון.
+  - ציטוט: „it emerged that search and rescue is the main need at the Brazilian disaster site“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 17 · confirmed
+- **c37** לפי ynetnews, המשלחת הישראלית הייתה משלחת החיפוש וההצלה הזרה היחידה שסייעה לצבא ברזיל לאחר הקריסה, שהרגה לפחות 84 בני אדם.
+  - ציטוט: „The only foreign search and rescue delegation to assist Brazilian military in the wake of the dam collapse that killed at least 84 people“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 37 · confirmed
+- **c65** לפי ג'רוזלם פוסט, המשלחת הביאה 16 טונות ציוד מתקדם, כולל מערכת לאיתור אותות סלולריים, סונאר תת-ימי, גלאי קול והד ורחפנים.
+  - ציטוט: „The Israeli delegation brought with them 16 tons of advanced equipment including a mobile signal localization system, high-quality submarine sonar, voice/echo detectors and drones.“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 63 · confirmed
+- **c45** לפי ynet, הצוותים הישראלים משתמשים ברחפנים ובמכשיר לגילוי אותות סלולריים ממכשירים ניידים קבורים כדי לסמן את המרחב הבוצי.
+  - ציטוט: „במשימה זו משתמשים הצוותים הישראלים ברחפנים ובמכשיר לגילוי אותות סלולאריים ממכשירים ניידים שקבורים בתוך האדמה.“
+  - [ynet, תיעוד משלחת צה"ל לברזיל, 2019](https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html) · שורה 8 · confirmed
+- **c27** לפי ג'רוזלם פוסט, זק"א מביאה ציוד מתקדם, כולל מכשיר סונאר שנרכש לאחרונה בידי הארגון למשימות דומות.
+  - ציטוט: „ZAKA is also bringing state-of-the-art equipment, including a sonar device that was recently purchased by the organization to assist in similar missions.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 37 · confirmed
+- **c46** לפי ynet, שישה צוותי לוחמות מיחידת עוקץ עם כלבים המומחים באיתור גופות סורקים את השטח.
+  - ציטוט: „לאחר מכן, שישה צוותים של לוחמות מיחידת עוקץ עם כלביהן שמומחים באיתור גופות בהריסות או מתחת לאדמה, סורקים את השטח.“
+  - [ynet, תיעוד משלחת צה"ל לברזיל, 2019](https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html) · שורה 9 · confirmed
+- **c40** לפי ynetnews, הכוחות הישראליים פעלו בעיקר בארבעה מוקדים: מסעדה עם לפחות 140 סועדים, אוטובוס עם לפחות 40 נוסעים, מיניבוס ואכסנייה.
+  - ציטוט: „a restaurant filled with at least 140 diners, a bus with at least 40 passengers, a minibus and a hostel“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 56 · confirmed
+- **c42** לפי סא"ל שגיא ברוך, לישראל מעולם לא הייתה משימת חילוץ בתנאי בוץ כאלה.
+  - ציטוט: „We have never had to carry out a rescue mission in such muddy conditions“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 52 · confirmed
+- **c48** לפי ynet, חלק מהגופות אותרו במצב קשה בעומק של 3–4 מטרים באדמה.
+  - ציטוט: „חלק מהגופות אותרו במצב קשה בעומק של 4-3 מטרים בתוך האדמה.“
+  - [ynet, תיעוד משלחת צה"ל לברזיל, 2019](https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html) · שורה 7 · confirmed
+- **c41** לפי ynetnews, פסיכולוג צבאי מלווה את החיילים ומשוחח איתם מדי ערב כדי לסייע בהתמודדות עם הטראומה של מראות ההרס והמוות.
+  - ציטוט: „Israeli soldiers are also accompanied by an army psychologist who talks with the troops every evening to help with the trauma of encountering the horrifying sights of destruction and death.“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 62 · confirmed
+- **c47** לפי ynet, שני קצינים איתרו תליון צלב מזהב בבוץ עם שם של נעדרת שנמצאה ללא רוח חיים בקרבת מקום.
+  - ציטוט: „שניים מהם איתרו תליון צלב מזהב בין רגבי הבוץ, עם שם של נעדרת שאותרה ללא רוח חיים בקרבת מקום.“
+  - [ynet, תיעוד משלחת צה"ל לברזיל, 2019](https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html) · שורה 11 · confirmed
+- **c66** לפי גולן וach, הצוות איתר 35 גופות תוך 48 שעות בעזרת זבובים, כלבים ויצירתיות אנושית.
+  - ציטוט: „Vach said, adding that the team found 35 bodies in 48 hours from flies, dogs and human creativity.“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 65 · confirmed
+- **c28** לפי ג'רוזלם פוסט, אדוארדו בולסונרו, בנו של הנשיא, כתב שישראל עושה זאת כי היא מדינה ידידותית.
+  - ציטוט: „Israel does this because it is a friendly country.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 47 · confirmed
+- **c35** לפי ג'ואיש ניוז, בולסונרו, פוליטיקאי נוצרי התומך בישראל בלהט, הדגיש את הסיוע ההומניטרי הישראלי בתקשורת המקומית וברשתות החברתיות.
+  - ציטוט: „who is an ardently pro-Israel Christian politician, highlighted the Israeli humanitarian aid to local media and though social media channels.“
+  - [Jewish News / Times of Israel, 2019](https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/) · שורה 4 · confirmed
+- **c43** לפי סא"ל ברוך, מאמצי המשלחת זכו להערכה רבה מצד האוכלוסייה המקומית.
+  - ציטוט: „Our efforts have been greatly appreciated by the local population.“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 59 · confirmed
+- **c76** לפי יו"ר זק"א, שירותי החירום בברזיל מספקים למשלחת משוב מצוין על מקצועיותה באתר האסון.
+  - ציטוט: „from the emergency services in Brazil about the professionalism of the delegation at the disaster site.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 47 · confirmed
+- **c33** לפי ג'ואיש ניוז, קהילות יהודיות בברזיל בריו, בלו הוריזונטה וסאו פאולו מתגייסות לאסוף תרומות לקורבנות ולסייע לעובדים הישראלים.
+  - ציטוט: „Brazilian Jewish communities in Rio, Belo Horizonte and Sao Paulo also are mobilizing to gather donations for victims of the dam breach and to help the Israeli workers.“
+  - [Jewish News / Times of Israel, 2019](https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/) · שורה 12 · confirmed
+- **c68** לפי ג'רוזלם פוסט, מאז האסון צה"ל שלח לברזיל משלחות פעמיים נוספות.
+  - ציטוט: „Since the tragedy, the IDF has sent delegations twice to Brazil.“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 74 · confirmed
+- **c69** לפי גולן וach, זו הייתה תחילתו של שיתוף פעולה גדול בין שתי המדינות.
+  - ציטוט: „It was the beginning of great cooperation between our two countries“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 76 · confirmed
+- **c75** לפי דיווח של חדשות 13, המשלחת הביאה ציוד שלא התאים לתנאים המקומיים.
+  - ציטוט: „Early on, the Israelis ran into a challenge, according to a report by Channel 13: The rescue mission brought equipment that was ill-suited for local conditions.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 38 · confirmed
+- **c70** לפי אלון אומינר, חברי משלחת, יש מי שאמרו שהמשלחת הייתה פוליטית, אך הוא לא רואה זאת כך.
+  - ציטוט: „Some people said the delegation was political, but I don't see it that way“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 83 · confirmed
+- **c56** לפי ישראל היום, המושל זמה אמר שבמתחם הכרייה כל ההיתרים היו בסדר ולא ברור מה גרם לקריסת הסכר, שלא היה פעיל שנים.
+  - ציטוט: „Zema said the mining complex had all its permits in order and it was unclear what caused the collapse of the dam, which had been inactive for years.“
+  - [Israel Hayom, 27.1.2019](https://www.israelhayom.com/2019/01/27/israel-sending-search-and-rescue-team-to-brazil-after-mudslide/) · שורה 50 · confirmed
+- **c57** לפי ישראל היום, מבקרת TUV SUD הגרמנית אמרה שבדקה את הסכר בספטמבר האחרון ומצאה שהוא פועל היטב.
+  - ציטוט: „German auditor TUV SUD said on Saturday it had inspected the tailings dam last September and found it to be operating well.“
+  - [Israel Hayom, 27.1.2019](https://www.israelhayom.com/2019/01/27/israel-sending-search-and-rescue-team-to-brazil-after-mudslide/) · שורה 51 · confirmed
+- **c58** לפי ישראל היום, מנכ"ל ואלי אמר שלא הייתה בנייה אחרונה סביב הסכר והתנצל בלי ליטול אחריות.
+  - ציטוט: „Vale Chief Executive Fabio Schvartsman said there had not been any recent construction around the dam and apologized without taking responsibility in a television interview.“
+  - [Israel Hayom, 27.1.2019](https://www.israelhayom.com/2019/01/27/israel-sending-search-and-rescue-team-to-brazil-after-mudslide/) · שורה 52 · confirmed
+- **c77** לפי תובעים במדינה, שלושה עובדי ואלי ושני מהנדסים שעבדו מטעם החברה נעצרו.
+  - ציטוט: „three employees of Brazilian mining company Vale SA and two other engineers working on behalf of the company were arrested, state prosecutors said“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 49 · confirmed
+- **c78** לפי החלטת השופט, חוקרי מינאס ז'ראיס הוציאו חמישה צווי מעצר ושבעה צווי חיפוש בחשד לרצח, זיוף מסמכים ופשעי סביבה.
+  - ציטוט: „Minas Gerais state investigators issued a total of five arrest warrants and seven search warrants on suspicion of murder, falsification of documents, and environmental crimes“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 55 · confirmed
+- **c80** לפי ג'רוזלם פוסט, התובע הבכיר ביותר בברזיל אמר שיש להעמיד את החברה לדין פלילי ולהטיל אחריות אישית על מנהלים.
+  - ציטוט: „Brazil's top prosecutor said the company should be criminally prosecuted and executives held personally responsible.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 65 · confirmed
+- **c20** לפי טיימס אוף ישראל, ארגוני סביבה ופעילים אמרו שהדליפה האחרונה מדגישה היעדר רגולציה.
+  - ציטוט: „Environmental groups and activists said the latest spill underscored a lack of regulation.“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 53 · confirmed
+- **c64** לפי ג'רוזלם פוסט שנה לאחר מכן, מספר ההרוגים הרשמי הוא 259, וכבאים עדיין מחפשים גופות של 11 נעדרים.
+  - ציטוט: „While the official death toll is 259, firefighters are still picking through the dried mud for the bodies of 11 people“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 35 · confirmed
+- **c2** לפי אתר צה"ל, בהתאם לרשויות ברזיל לפחות 34 בני אדם מתו ומאות עדיין נעדרים.
+  - ציטוט: „According to Brazilian authorities, at least 34 people have died and hundreds are still missing.“
+  - [אתר צה"ל, IDF Aid Mission to Brazil](https://www.idf.il/45800/) · שורה 7 · confirmed
+- **c55** לפי ישראל היום ומכבי האש של מינאס ז'ראיס, לפחות 34 אושרו כהרוגים וכ-250 נותרו נעדרים ביום ראשון.
+  - ציטוט: „At least 34 people have been confirmed killed. Some 250 people were still missing as of Sunday, according to the Minas Gerais fire department.“
+  - [Israel Hayom, 27.1.2019](https://www.israelhayom.com/2019/01/27/israel-sending-search-and-rescue-team-to-brazil-after-mudslide/) · שורה 42 · confirmed
+- **c12** לפי טיימס אוף ישראל ובהתאם לגורמים ברזילאיים, לפחות 37 בני אדם אושרו כהרוגים ומאות נוספים נעדרים ומוערכים כמתים.
+  - ציטוט: „At least 37 people have been confirmed killed by the dam burst, with hundreds more still unaccounted for and presumed dead“
+  - [Times of Israel, 27.1.2019](https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/) · שורה 15 · confirmed
+- **c21** לפי ג'רוזלם פוסט, משלחת צה"ל יצאה לברזיל לאחר קריסת סכר שהרג לפחות 40 והותיר לפחות 200 נעדרים.
+  - ציטוט: „An IDF delegation took off for Brazil to help with rescue efforts following the collapse of a dam that killed at least 40 and left at least 200 missing.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 24 · confirmed
+- **c31** לפי ג'ואיש ניוז, לפחות 40 בני אדם מתו ועד 300 נעדרים בבוץ ובפסולת הכרייה.
+  - ציטוט: „At least 40 are dead and up to 300 missing amid the mud and mine waste that has buried everything for miles around the mine.“
+  - [Jewish News / Times of Israel, 2019](https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/) · שורה 8 · confirmed
+- **c53** לפי JNS, לפחות 58 בני אדם אושרו כהרוגים באסון, והמספר נראה כגדל.
+  - ציטוט: „At least 58 people have been confirmed dead in the disaster, though the number seems to be growing.“
+  - [JNS, 2019](https://www.jns.org/israeli-emergency-rescue-team-arrives-in-brazil-in-wake-of-dam-collapse/) · שורה 11 · confirmed
+- **c71** לפי ג'רוזלם פוסט, על פי כבאים 65 מקרי מוות אושרו עד כה.
+  - ציטוט: „So far, 65 deaths have been confirmed, according to firefighters.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 28 · confirmed
+- **c38** לפי ynetnews, חיילי צה"ל איתרו לפחות 20 גופות בשכונות המוצפות בבוץ בברומדיניו, כשמעל 270 עדיין נעדרים.
+  - ציטוט: „have recovered at least 20 bodies from the mud-filled neighborhoods of Brumadinho after a dam collapse killed at least 84 people, with over 270 still missing.“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 44 · confirmed
+- **c72** לפי ג'רוזלם פוסט, 279 עובדים, קבלנים ותושבים נוספים נעדרים ומוערכים כמתים.
+  - ציטוט: „Another 279 employees, contractors and residents are missing and presumed dead.“
+  - [Jerusalem Post, 2019](https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054) · שורה 29 · confirmed
+- **c23** לפי ג'רוזלם פוסט, המשלחת כוללת כ-130 חיילים וקצינים בשירות סדיר ו-70 מילואימניקים מפיקוד העורף, ובהם מומחי הנדסה, רופאים, אנשי חיפוש והצלה ולוחמי אש.
+  - ציטוט: „The delegation includes about 130 soldiers and officers in active service as well as 70 reservists from the Home Front Command, among them engineering experts, doctors, search and rescue personnel and firefighters.“
+  - [Jerusalem Post, 27.1.2019](https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798) · שורה 27 · confirmed
+- **c44** לפי ynet, המשלחת, שמונה כ-100 חברים, איתרה עד כה כ-20 גופות שנקברו תחת הבוץ.
+  - ציטוט: „עד כה איתרה המשלחת, שמונה כ-100 חברים, כ-20 גופות שנקברו תחת הבוץ“
+  - [ynet, תיעוד משלחת צה"ל לברזיל, 2019](https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html) · שורה 3 · confirmed
+- **c67** לפי ג'רוזלם פוסט, הטיסה מישראל לברזיל ארכה 15 שעות.
+  - ציטוט: „After the 15-hour-long flight from Israel to Brazil and then to the site itself“
+  - [Jerusalem Post, 2020](https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295) · שורה 43 · confirmed
+- **c54** לפי JNS, המשלחת נחתה בטיסת אל על שכורה בברזיל מאוחר ביום ראשון כדי להצטרף לצוותי חילוץ מקומיים.
+  - ציטוט: „landed on a specially chartered emergency El Al flight in South Western Brazil late Sunday to join local rescue crews in the search for hundreds of people“
+  - [JNS, 2019](https://www.jns.org/israeli-emergency-rescue-team-arrives-in-brazil-in-wake-of-dam-collapse/) · שורה 7 · confirmed
+- **c39** לפי ynetnews, יותר מ-100 חיילים ישראלים מפיקוד העורף ואחרים הגיעו לברזיל ביום שני, כ-60 שעות לאחר הקריסה.
+  - ציטוט: „More than 100 Israeli soldiers from the Home Front Command and other personnel arrived in Brazil on Monday—some 60 hours after the collapse“
+  - [Ynetnews, 2019](https://www.ynetnews.com/article/5455171) · שורה 48 · confirmed
+- **c81** לפי אתר חברת וייל, הכשל בסכר I במכרה קורגו דו פייז'אאו התרחש ב-25 בינואר 2019.
+  - ציטוט: „The failure of Dam I at the Córrego do Feijão mine on January 25, 2019 resulted in irreparable loss of life and suffering.“
+  - [Vale, Brumadinho](https://vale.com/esg/brumadinho) · שורה 2 · confirmed
+
+## מקורות (13)
+
+- **src1** Jerusalem Post, 27.1.2019 · press · https://jpost.com/israel-news/idf-delegation-takes-off-for-brazil-search-and-rescue-mission-578798
+- **src2** אתר צה"ל, IDF Aid Mission to Brazil · official · https://www.idf.il/45800/
+- **src3** Times of Israel, 27.1.2019 · press · https://www.timesofisrael.com/idf-delegation-takes-off-for-brazil-to-search-for-missing-in-dam-collapse/
+- **src4** JNS, 2019 · press · https://www.jns.org/israeli-rescue-team-in-brazil-finds-bodies-after-dam-rupture-but-no-survivors/
+- **src5** Jewish News / Times of Israel, 2019 · press · https://jewishnews.timesofisrael.com/israel-send-help-as-hundreds-feared-dead-in-brazil-dam-collapse/
+- **src6** Jerusalem Post, מאמר דעה Rescue Nation, 2019 · press · https://www.jpost.com/opinion/rescue-nation-578851
+- **src7** JNS, 2019 · press · https://www.jns.org/israeli-emergency-rescue-team-arrives-in-brazil-in-wake-of-dam-collapse/
+- **src8** Jerusalem Post, 2019 · press · https://www.jpost.com/Breaking-News/Five-arrested-including-three-Vale-staff-after-Brazil-dam-disaster-579054
+- **src9** Ynetnews, 2019 · press · https://www.ynetnews.com/article/5455171
+- **src10** Jerusalem Post, 2020 · press · https://jpost.com/Israel-News/A-year-after-the-Brumadinho-disaster-in-Brazil-memories-are-still-fresh-615295
+- **src11** ynet, תיעוד משלחת צה"ל לברזיל, 2019 · press · https://www.ynet.co.il/articles/mobile/0,7340,L-5454884,00.html
+- **src12** Israel Hayom, 27.1.2019 · press · https://www.israelhayom.com/2019/01/27/israel-sending-search-and-rescue-team-to-brazil-after-mudslide/
+- **src13** Vale, Brumadinho · organisation · https://vale.com/esg/brumadinho
+
+## תמונות (46)
+
+- **m1** מבט אווירי על עמק מכוסה בוץ חום וקרקע הרוסה בין גבעות ירוקות באזור האסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho%2C_Minas_Gerais_%2847021723582%29.jpg · Wikimedia Commons · קרדיט: Ibama from Brasil · רישיון: CC BY-SA 2.0
+- **m2** תרשים חתך של סכר הזנבות בברומדיניו: סכר ראשוני והגבהות לאורך השנים מעל קרקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_dam_-_cross_section_-_en.png · Wikimedia Commons · קרדיט: Agricolax · רישיון: CC BY-SA 4.0
+- **m3** מפה טופוגרפית של אזור ברומדיניו, ובה מסומן באדום השטח שכוסה בבוץ ובפסולת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_dam_catastrophy_2.jpg · Wikimedia Commons · קרדיט: ESA / Copernicus Sentinel-2A-L1C Satellite and OpenStreetMap.org contributors · רישיון: CC BY-SA 3.0 igo
+- **m4** צילום אווירי של נהר מכוסה בוץ חום ושני גשרים לידו, באזור שנפגע מקריסת הסכר.
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_aid_mission_lands_in_Brazil_%2832182656707%29.jpg · Wikimedia Commons · קרדיט: Eric Marmor / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m5** צוות מחלצים בבגדים אדומים וקסדות צועד בשטח בוצי ומחזיק מקלות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_15.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m6** שלושה אנשים במדים עומדים בשטח חפור ואדמדם ליד מוט עם דגל ברזיל ודגל נוסף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_31.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m7** שטח רחב של בוץ יבש ומסדוק, עם גבעות ירוקות ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_17.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m8** אדם בחולצה אדומה, מצולם מאחור, מביט אל שטח הבוץ וההרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_35.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m9** מחלצים מלוכלכים בבוץ יושבים ומשוחחים, ועל אחד מהם כתוב CBMMG.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_36.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m10** דגל ברזיל ודגל נוסף משתקפים במים אדמדמים לצד גוש אדמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_32.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m11** מחלצים מכוסי בוץ עומדים בשטח פתוח, ומאחוריהם צוותים נוספים סורקים את הקרקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brumadinho_By_Diego_Baravelli_37.jpg · Wikimedia Commons · קרדיט: Diego Baravelli · רישיון: CC BY-SA 4.0
+- **m17** נהר בצבע חום-אדמדם בין עצים ירוקים באזור ברומדיניו, 30 בינואר 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_002_Romerito_Pontes_%2846151220155%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m18** נהר רחב בצבע אדמדם בין גבעות מיוערות, צילום מגשר
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_006_Romerito_Pontes_%2833189679788%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m20** שני גברים מביטים מגשר תלוי אל נהר אדמדם
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_009_Romerito_Pontes_%2847012576772%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m21** גשר תלוי מעל נהר אדמדם, ועליו כמה אנשים
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_010_Romerito_Pontes_%2833189669818%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m22** מסוק צבאי ירוק-אפור נוחת על מגרש ספורט, ובו שער כדורגל, מעל העיר
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_011_Romerito_Pontes_%2840099948313%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m23** נער בכובע לבן מציץ דרך גדר רשת אל מסוק על מגרש
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_012_Romerito_Pontes_%2847064798601%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m24** אישה וילד מביטים דרך גדר רשת אל מסוק שעומד על מגרש ספורט
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_013_Romerito_Pontes_%2840099943773%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m25** מסוק צבאי בתעופה נמוכה מעל צמרות עצים
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_014_Romerito_Pontes_%2840099941403%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m26** מסוק של הצי הברזילאי ועליו הסימון N-7202 על מגרש, וחייל בחלון
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_015_Romerito_Pontes_%2847064792101%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m28** מסוק צבאי בתעופה נמוכה מאחורי גדר תיל, ועליו אנשים בדלת
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_017_Romerito_Pontes_%2840099933453%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m29** מסוק צבאי מצולם מלמטה מעל צמרות עצים
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_018_Romerito_Pontes_%2847064787771%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m31** גבר מדבר מול צוותי חדשות, מיקרופונים ומצלמות
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_020_Romerito_Pontes_%2846151167355%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m32** פרחים על הדשא וליד גדר רשת, ועליה שלט בכתב יד: "פרחים לברומדיניו"
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_021_Romerito_Pontes_%2840099923463%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m34** זר פרחים אדום ועליו פתק בכתב יד
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_023_Romerito_Pontes_%2840099916943%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m35** פרחים על הדשא וליד שלט הכוונה לבלו הוריזונטה, ושלט "פרחים לברומדיניו" על הגדר
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_024_Romerito_Pontes_%2846151155205%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m36** שלט "ברוכים הבאים לברומדיניו" מעל רחוב, ומתחתיו טרקטור צהוב ועובדים
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_025_Romerito_Pontes_%2832123060197%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m37** מחלצים במדים וקסדות צועדים בדרך אבן, ובאופק שטח בוץ
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_035_Romerito_Pontes_%2846151132405%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m38** מחלצים עם מקלות צועדים ברחוב, ותושבים עומדים בצדו
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_036_Romerito_Pontes_%2846151129935%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m39** שטח רחב של בוץ ופסולת בקצה רחוב, וחיילים עומדים בצד
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_037_Romerito_Pontes_%2846151126745%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m41** מסוק אדום ומחלץ תלוי מחבל מתחתיו, בשמיים כחולים
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_039_Romerito_Pontes_%2833189623218%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m42** שטח בוץ אדום עם גזעים ושרידי צמחייה לפני יער צפוף, 30 בינואר 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_040_Romerito_Pontes_%2846151118435%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m43** גזעי עצים שוכבים על בוץ, ומאחוריהם שטח בוץ ויער
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_041_Romerito_Pontes_%2833189619688%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m44** שטח רחב של בוץ אדום ופסולת בין גבעות ירוקות
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_042_Romerito_Pontes_%2846151112135%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m45** אנשים עומדים על גבעה ומצלמים בטלפונים שטח בוץ רחב
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_043_Romerito_Pontes_%2846340912674%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m47** קבוצת אנשים ומצלמה על חצובה לפני שטח בוץ אדום
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_045_Romerito_Pontes_%2846340906134%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m48** בוץ אדום עם גושים וענפים לפני גבעה ירוקה
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_046_Romerito_Pontes_%2846340901504%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m49** גזע עץ מכוסה אזוב על רקע שטח בוץ ויער
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_048_Romerito_Pontes_%2846151101325%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m50** גבר בחולצה כחולה עומד בשטח בוץ אדום
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_049_Romerito_Pontes_%2840099862373%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m51** גבר בכובע לבן מביט אל שטח בוץ אדום
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_050_Romerito_Pontes_%2846151093745%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m53** גבר בכובע לבן מצלם בטלפון, ומסוק מעל שטח בוץ
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_053_Romerito_Pontes_%2840100475433%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m54** מסוק כהה בתעופה נמוכה מעל יער ושטח בוץ אדום
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_054_Romerito_Pontes_%2847065314321%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m56** שני מחלצים בקסדות בצל עלים על אדמה חשופה
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_056_Romerito_Pontes_%2847065311321%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m57** מחלצים בקסדות ובידיהם מקלות בין עצים ואדמה בוצית
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_057_Romerito_Pontes_%2846341488754%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m59** שני מחלצים בקסדות עומדים בין עצים על אדמה בוצית
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_059_Romerito_Pontes_%2846151778855%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+- **m60** מחלץ בקסדה צהובה, פניו ומדיו מוכתמים בבוץ
+  - מקור: https://commons.wikimedia.org/wiki/File:-2019-01-30-_Brumadinho_060_Romerito_Pontes_%2833190202088%29.jpg · Wikimedia Commons · קרדיט: Romerito Pontes from São Carlos · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m12** סרט של צה"ל על עצמו על משלחת החילוץ לברזיל, שנשלחה אחרי קריסת הסכר ליד ברומדיניו. · https://www.youtube.com/watch?v=EbNMDJnEE5s · Israel Defense Forces
+- **m13** ג'רוזלם פוסט מדווח על המשלחת הישראלית בברזיל, כ-130 חיילים וקצינים בשירות סדיר ועוד מילואימניקים. · https://www.youtube.com/watch?v=1lg6uyxtMKI · The Jerusalem Post
+- **m14** דיווח של AP מ-28 בינואר 2019 על מומחים צבאיים ישראליים עם ציוד חילוץ מתקדם שהגיעו לברומדיניו. · https://www.youtube.com/watch?v=U48tSPDvdVQ · AP Archive
+- **m15** דיווח של AP מ-30 בינואר 2019 על מסיבת עיתונאים של משלחת החילוץ הישראלית בברזיל. · https://www.youtube.com/watch?v=OqR5A3LXibQ · AP Archive
+- **m16** דיווח של The Star על נחיתת צוות חילוץ ישראלי במינאס ז'ראיס ביום ראשון, לחיפוש אחר ניצולים. · https://www.youtube.com/watch?v=2mVnioPCm0Y · The Star
+
+## מחלוקות (6)
+
+- כמה בני אדם מתו באסון?
+  - אתר צה"ל, לפי רשויות ברזיל: לפחות 34 ‹c2›
+  - טיימס אוף ישראל, לפי גורמים ברזילאיים: לפחות 37 ‹c12›
+  - ג'רוזלם פוסט וג'ואיש ניוז: לפחות 40 ‹c21, c31›
+  - JNS: לפחות 58, והמספר עולה ‹c53›
+  - ג'רוזלם פוסט, לפי כבאים: 65 ‹c71›
+  - ynetnews: לפחות 84 ‹c37›
+  - ג'רוזלם פוסט שנה אחר כך: 259, מספר רשמי ‹c64›
+- כמה נעדרים היו?
+  - ג'רוזלם פוסט: לפחות 200 ‹c21›
+  - ישראל היום: כ-250 ‹c55›
+  - ynetnews: מעל 270 ‹c38›
+  - ג'רוזלם פוסט: 279 ‹c72›
+  - ג'ואיש ניוז: עד 300 ‹c31›
+- כמה אנשים היו במשלחת?
+  - אתר צה"ל: 130 חיילים ‹c1›
+  - טיימס אוף ישראל: כ-130 חיילים, סדירים ומילואימניקים ‹c9›
+  - ג'רוזלם פוסט: כ-130 בשירות סדיר ועוד 70 מילואימניקים ‹c23›
+  - ynet: כ-100 ‹c44›
+  - JNS: למעלה מ-100 חיילי פיקוד העורף ‹c51›
+- כמה זמן נמשכה הטיסה?
+  - טיימס אוף ישראל: 14 שעות ‹c15›
+  - ג'רוזלם פוסט: 15 שעות ‹c67›
+- מתי הגיעה המשלחת?
+  - JNS: מאוחר ביום ראשון ‹c54›
+  - ynetnews: ביום שני, כ-60 שעות אחרי הקריסה ‹c39›
+- כמה גופות איתרה המשלחת?
+  - ynetnews: לפחות 20 ‹c38›
+  - ynet: כ-20 ‹c44›
+  - גולן ואך: 35 בתוך 48 שעות ‹c66›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d5 יושבה (settle 24.11): באיזה יום קרס הסכר? · https://vale.com/esg/brumadinho
+- המקור לא נפתח בהורדה: https://www.maariv.co.il/news/world/Article-682976
+- מחלוקת שנרשמה במחקר: המספרים משתנים בין הדיווחים: כ-130 חיילים וקצינים בשירות סדיר ועוד כ-70 אנשי מילואים, ולפי חלק מהדיווחים כ-130 בסך הכול או כ-120. יש לוודא מול אתר צה"ל.
+- מחלוקת שנרשמה במחקר: הטענה ש"ישראל הייתה המדינה היחידה ששלחה משלחת רשמית" מבוססת על דברי קצינים ועל דיווחים בעיתונות, ולא אומתה במקור עצמאי.
+- מחלוקת שנרשמה במחקר: לא נמצאו ניצולים. התוצאה העיקרית היא איתור גופות ועזרה לכוחות ברזיל, ויש דיווחים שונים על מספר הגופות שאותרו (לפחות 20 לפי JPost).

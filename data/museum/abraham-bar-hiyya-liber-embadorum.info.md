@@ -1,0 +1,309 @@
+# דף מידע: אברהם בר חייא כתב בעברית ספר מדידה, ואירופה למדה ממנו לפתור משוואות ריבועיות
+
+`abraham-bar-hiyya-liber-embadorum` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c56** לפי המאמר מחיפה, בר חייא היה מתמטיקאי, אסטרונום ופילוסוף יהודי שחי ופעל בספרד.
+  - ציטוט: „אברהם בר חייא הנשיא היה מתמטיקאי , אסטרונום ופילוסוף יהודי שחי ופעל בספרד .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c2** בעברית של זמנו 'הנשיא' פירושו 'המנהיג', והוא מוכר גם בשם הלטיני סבסורדה.
+  - ציטוט: „In the Hebrew of his time 'Ha-Nasi' meant 'the leader' but he is also known by the Latin name“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 14 · confirmed
+- **c50** לפי אוניברסיטת חיפה, ר' אברהם בר חייא התפרסם בזכות 'חיבור המשיחה והתשבורת' שפורסם בשנת 1116.
+  - ציטוט: „אברהם בר חייא התפרסם הודות לספרו החשוב הכתוב בעברית ' חיבור המשיחה והתשבורת ' שראה אור בשנת 1116 .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c25** לפי קורצה, בר חייא כתב את החיבור לשימושם של יהודי צרפת.
+  - ציטוט: „und deshalb falsche Rechnungen ausführten. Deshalb habe er das Werk zu ihrem Gebrauche geschrieben.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c13** החיבור העברי של סבסורדה בגיאומטריה מעשית תורגם ללטינית בידי פלאטו מטיבולי בשם Liber embadorum, ולפי DSB הוא תופס מקום חריג בתולדות המתמטיקה.
+  - ציטוט: „Translated into Latin as Liber embadorum by Plato of Tivoli, the work holds an unusual position in the history of mathematics.“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 8 · confirmed
+- **c4** לפי MacTutor, החיבור הוא האלגברה הערבית המוקדמת ביותר שנכתבה באירופה והוא כולל פתרון מלא של המשוואה הריבועית הכללית.
+  - ציטוט: „This book is the earliest Arab algebra written in Europe. It contains the complete solution of the general“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 24 · confirmed
+- **c5** לפי MacTutor, החיבור הוא הטקסט הראשון באירופה שנתן פתרון כזה למשוואה הריבועית.
+  - ציטוט: „and is the first text in Europe to give such a solution. Rather strangely, however,“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 26 · confirmed
+- **c15** לפי DSB, פיבונאצ'י הושפע מסבסורדה והקדיש פרק שלם בספרו Practica geometriae לחלוקת צורות.
+  - ציטוט: „Leonardo Fibonacci was influenced by Savasorda and devoted an entire section of his Practica geometriae to division of figures.“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 9 · confirmed
+- **c1** לפי MacTutor, אברהם בר חייא היה מתמטיקאי ואסטרונום יהודי ספרדי, וכתב את הספר הראשון שהכניס לאירופה את האלגברה האסלאמית.
+  - ציטוט: „was a Spanish Jewish mathematician and astronomer. He wrote the first book to introduce Islamic algebra to Europe.“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 11 · confirmed
+- **c17** לפי DSB, סבסורדה בילה את רוב חייו בברצלונה, אזור של למידה ערבית ונוצרית, ופעל בתרגום יצירות מופת של המדע הערבי.
+  - ציטוט: „He spent most of his life in Barcelona, an area of both Arab and Christian learning, and was active in translating the masterpieces of Arab science“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 12 · confirmed
+- **c38** לפי המילון הספרדי, בר חייא חי בברצלונה ומילא תפקיד ציבורי רם בחצר רוזני ברצלונה.
+  - ציטוט: „En esta ciudad vivió y ocupó un elevado cargo público en la corte de los Condes de Barcelona“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 2 · confirmed
+- **c27** לפי קורצה, פיבונאצ'י לקח את חיבורו של סבסורדה דגם לכתיבת Practica Geometriae.
+  - ציטוט: „Das Werk Savasorda's ist von Leonardo Pisano bei Abfassung seiner Practica Geometriae zum Vorbilde genommen worden.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c20** לפי שטיינשניידר, כפי שמצטט קורצה, אברהם בר חייא הנשיא חי בסוף המאה ה-11 ובתחילת ה-12 בעיקר בברצלונה.
+  - ציטוט: „Danach lebte A braham BAR (Sohn des) Chijja Ha N asi (der Fürst) am Ende des XI. und Anfänge des XII. Jahrhunderts meist zu Barcelona“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c3** השם סבסורדה נובע, לפי MacTutor, מ'תיאור התפקיד' שלו, המעיד שמילא תפקיד רשמי במנהל בברצלונה.
+  - ציטוט: „which comes from his 'job description' showing that he held an official position in the administration in Barcelona.“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 16 · confirmed
+- **c58** לפי המאמר מחיפה, התואר 'סבסורדה' מעיד על תפקיד ציבורי-משפטי רם שמילא בחצר המלכות של ברצלונה.
+  - ציטוט: „תואר זה מעיד על תפקיד ציבורי- משפטי רם שבר חייא מילא בחצר המלכות של ברצלונה .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c22** לפי קורצה, מגורם בכיר הוענק לו תואר הכבוד 'ראש משמר', ושמו של מתרגמו פלאטו מטיבולי עיוות אותו ל'סבסורדה'.
+  - ציטוט: „Von hoher Stelle war ihm der Ehrentitel Sahih al Scliorta, d. h. Oberst der Leibwache, verliehen“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c21** לפי קורצה, בר חייא שהה רק זמנית בפרובנס ובדרום צרפת.
+  - ציטוט: „und hielt sich nur vorübergehend in der Provence und dem südlichen Frankreich auf.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c37** לפי המילון הספרדי, ככל הנראה בר חייא עזר לרוזני ברצלונה לחלק שטחים, כפי שנראה שעולה מחיבורו בתורת המדידה.
+  - ציטוט: „parece que ayudó a los Condes de Barcelona a dividir territorios, según parece deducirse de un tratado suyo de agrimensura“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 3 · confirmed
+- **c43** בר חייא כתב, לפי המילון הספרדי, שאין בכל ארץ צרפת ספר עברי בנושאים אלה ולכן תרגם אותו מספרים ערביים.
+  - ציטוט: „porque no hay en toda la tierra de Ṣafrat ningún libro en hebreo que trate de estas ciencias y por ello lo he traducido de los libros árabes“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 4 · confirmed
+- **c24** לפי קורצה, ההקדמה המקורית פנתה ליהודי צרפת והאשימה אותם שאינם מכירים כראוי את כללי הגיאומטריה ולכן מחשבים חישובים שגויים.
+  - ציטוט: „Die Einleitung soll sich an die französischen Juden wenden and ihnen vorwerfen, dass sie die Eegeln der Geometrie nicht richtig kennten, und deshalb falsche Rechnungen ausführten.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c18** לפי DSB, סבסורדה הצר על חוסר הידע במדע הערבי ובשפה הערבית בקרב תושבי פרובנס.
+  - ציטוט: „he deplored the lack of knowledge of Arab science and language among the people of Provence.“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 12 · confirmed
+- **c49** לפי שפרינגר, בעקבות בקשות של יהודים בפרובנס יצר בר חייא סדרת טקסטים עברית באסטרונומיה ובמתמטיקה.
+  - ציטוט: „In response to requests from his Jewish coreligionists in Provence, Bar Ḥiyya produced a series of Hebrew texts in astronomy and mathematics“
+  - [Springer, Biographical Encyclopedia of Astronomers, entry on Abraham bar Hiyya](https://link.springer.com/referenceworkentry/10.1007/978-1-4419-9917-7_109) · שורה 8 · confirmed
+- **c63** לפי המאמר מחיפה, הספר מתחלק לארבעה שערים, והראשון מכיל הגדרות של מושגי יסוד בגיאומטריה ובחשבון ומשפטים עיקריים.
+  - ציטוט: „הספר מתחלק לארבעה שערים . השער הראשון מכיל הגדרות של מושגי יסוד ב גיאומטריה ו חשבון ומשפטים עיקריים“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 6 · confirmed
+- **c64** לפי המאמר מחיפה, השער השלישי בספר עוסק בחלוקת שטחים והרביעי בחישוב נפחים.
+  - ציטוט: „השער השלישי עוסק בחלוקת השטחים , והרביעי בחישוב הנפחים .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 8 · confirmed
+- **c32** לפי קורצה, הפרק השלישי בחיבור עוסק בחלוקת שדות לצורכי דיני הירושה של הערבים.
+  - ציטוט: „Das dritte Kapitel unseres Liher emhadomm handelt von den bei dem Erbrechte der Araber nothwendigen Aufgaben über Feldertheilung.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 34 · confirmed
+- **c28** לפי קורצה, סבסורדה פותר בחיבור שאלות על שטח וסכום צלעות של ריבוע או מלבן, שהן פתרונות של משוואות ממעלה שנייה.
+  - ציטוט: „Es sind das die Lösungen der Gleichungen zweiten Grades“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 32 · confirmed
+- **c29** לפי קורצה, סבסורדה יודע שלמשוואה השלישית יש שני פתרונות ומוכיח את כל המקרים גאומטרית מתוך ספר ב' של אוקלידס.
+  - ציטוט: „dass die dritte zwei verschiedene Lösungen besitzt, und beweist alle Fälle geometrisch aus den Sätzen des 2. Buches“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 32 · confirmed
+- **c30** לפי קורצה, סבסורדה מניח שהקורא כבר יודע לחלץ שורש ריבועי.
+  - ציטוט: „Letzterer nimmt eben die Kenntnis der Quadratwurzelausziehung als bekannt an.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 32 · confirmed
+- **c66** לפי המאמר מחיפה, בר חייא קיבל כפתרון רק את הערך החיובי, כי בתקופתו לא הייתה משמעות למספרים שליליים.
+  - ציטוט: „בר חייא קיבל כ פתרון רק את הערך החיובי , כי בתקופתו לא הייתה משמעות למספרים שליליים .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 8 · confirmed
+- **c65** לפי המאמר מחיפה, בר חייא תיאר נוסחאות ושרטוטים בהסברים מילוליים בלבד, בבהירות ובדיוק.
+  - ציטוט: „בר חייא הצליח בצורה ברורה ומדויקת לתאר נוסחאות ולהציג שרטוטים בעזרת הסברים מילוליים בלבד .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 8 · confirmed
+- **c67** לפי המאמר מחיפה, בר חייא השתמש בערכים המספריים של האותיות העבריות לסימון מספרים.
+  - ציטוט: „כפי שאנו רואים בר חייא השתמש בערכים המספריים של האותיות העבריות לסימון מספרים“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 8 · confirmed
+- **c68** לפי המאמר מחיפה, לחישוב שטח עיגול חילק בר חייא את העיגול לרצועות דקות, יישר אותן והניח אותן זו על זו עד שקיבל משולש.
+  - ציטוט: „הוא מחלק את העיגול לרצועות דקות , מיישר אותן , מניח אותן זו על גבי זו ומקבל משולש“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 12 · confirmed
+- **c69** לפי המאמר מחיפה, בר חייא כתב כי שטח העיגול הוא מחצית הקוטר כפול מחצית ההיקף.
+  - ציטוט: „ואחר כך הוי מרבע את מחצית הקוטר במחצית הקו הסובב ותמצא תשבורת העגול“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 12 · confirmed
+- **c23** לפי קורצה, פלאטו מטיבולי, המתרגם המתמטי הוותיק ביותר מערבית שידוע, שימש לסבסורדה מתורגמן.
+  - ציטוט: „Dieser älteste bekannte Übersetzer mathematischer Werke aus dem Arabischen diente Savasorda dabei als Dolmetscher.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c45** לפי DSB, פלאטו מטיבולי היה הראשון שהוציא לאור את תלמי בלטינית ועזר לתרגם את החיבור העברי החשוב ביותר בגיאומטריה.
+  - ציטוט: „he was the first to edit Ptolemy in Latin and to help in the translation of the most important Hebrew treatise on geometry“
+  - [Encyclopedia.com, Plato of Tivoli](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/plato-tivoli) · שורה 8 · confirmed
+- **c19** לפי DSB, סבסורדה כתב את חיבוריו בעברית אך סייע לתרגם יצירות ללטינית.
+  - ציטוט: „He wrote his own works in Hebrew, but he helped translate the following works into Latin“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 12 · confirmed
+- **c47** לפי DSB, תרגומיו של פלאטו נעשו בשיתוף עם המתמטיקאי היהודי אברהם בר חייא הנשיא (סבסורדה).
+  - ציטוט: „as an editor of translations made in collaboration with the Jewish mathematician and polymath Abraham bar H?iyya ha-Nasi (Savasorda).“
+  - [Encyclopedia.com, Plato of Tivoli](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/plato-tivoli) · שורה 8 · confirmed
+- **c14** לפי DSB, ב-1145, השנה שבה תורגם החיבור, תורגמה גם אלגברת אל-חוארזמי בידי רוברט מצ'סטר.
+  - ציטוט: „The year the ?ibb?r was translated (1145) also saw the Robert of Chester translation of“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 9 · confirmed
+- **c6** לפי MacTutor, ב-1145 תורגמה גם אלגברת אל-חוארזמי בידי רוברט מצ'סטר, וכך הצטרף במהירות לחיבורו של בר חייא טקסט שני עם פתרון מלא למשוואה הריבועית.
+  - ציטוט: „algebra book was translated by Robert of Chester so Abraham bar Hiyya's work was rapidly joined by a second text giving the complete solution“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 30 · confirmed
+- **c33** קורצה הוציא לאור את התרגום הלטיני על סמך שני כתבי יד של הספרייה הלאומית בפריז.
+  - ציטוט: „Der Text der nadifolgenden Ausgabe ist zwei Handschriften der Pariser Nationalbibliothek entnommen“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 24 · confirmed
+- **c34** קורצה דוחה את הטענה שתרגומו של פלאטו פגום: לדבריו כמעט אין בו שגיאה בהוכחות.
+  - ציטוט: „Wie der Leser sich überzeugen wird, findet sich in demselben kaum ein Fehler in den Deduktionen.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 30 · confirmed
+- **c12** לפי מילון הביוגרפיה המדעית, זו ההצגה המוקדמת ביותר של האלגברה הערבית שנכתבה באירופה והיא כוללת את הפתרון השלם הראשון באירופה של המשוואה הריבועית.
+  - ציטוט: „It is the earliest exposition of Arab algebra written in Europe, and it contains the first complete solution in Europe of the quadratic equation“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 8 · confirmed
+- **c46** לפי DSB, התרגום היה החיבור הראשון שהכניס ללימוד המתמטיקה הלטיני את הפתרונות של משוואות ריבועיות.
+  - ציטוט: „In particular it was the first work to introduce into the Latin study of mathematics the solutions of quadratic equations“
+  - [Encyclopedia.com, Plato of Tivoli](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/plato-tivoli) · שורה 23 · confirmed
+- **c36** לפי המילון הספרדי, נאמר על החיבור שבזכותו למדה אירופה גיאומטריה וטריגונומטריה.
+  - ציטוט: „y del que se ha dicho que sirvió para que Europa aprendiera geometría y trigonometría“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 3 · confirmed
+- **c53** לפי המאמר מחיפה, הספר הוא הראשון בעולם המערבי שהכיל ידיעות על טריגונומטריה ועל תורת המדידות הערבית.
+  - ציטוט: „הספר מכיל הדרכה במדידות ולמעשה הוא הספר הראשון בעולם המערבי שמכיל ידיעות על הטריגונומטריה ועל תורת המדידות שהייתה ידועה לערבים .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c51** לפי המאמר מאוניברסיטת חיפה, הספר תורגם ללטינית ב-1145 בידי פלאטו מטיבולי ושימש מאות שנים ספר לימוד למודדי קרקעות.
+  - ציטוט: „הספר תורגם ללטינית בשנת 1145 על- ידי פלאטו מטיבולי ושימש במשך מאות שנים ספר לימוד למודדי קרקעות .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c31** לפי קורצה, אצל סבסורדה נמצאת טבלת המיתרים הלטינית העתיקה ביותר, כפי שהוכיח קורצה במקום אחר.
+  - ציטוט: „Dass aber bei Savasorda hier die älteste Sehnentafel in lateinischer Sprache vorhanden ist, habe ich schon in der BihliotJieca Mathematica lg, S. 330 nachgewiesen.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 34 · confirmed
+- **c16** לפי DSB, סבסורדה חידש כשכלל חלוקת צורות גיאומטריות בחיבור מעשי.
+  - ציטוט: „Savasorda made a novel contribution when he included the division of geometric figures in a practical treatise.“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · שורה 9 · confirmed
+- **c54** לפי המאמר מחיפה, מתמטיקאים רבים, ביניהם פיבונאצ'י, הושפעו עמוקות מהספר.
+  - ציטוט: „מתמטיקאים רבים , ביניהם לאונרדו פיזנו ) פיבונצ ( י' הושפעו עמוקות מהספר .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c59** לפי המאמר מחיפה, מקוריות הספר היא בכך שהוא הראשון שנכתב בעברית ועוסק במתמטיקה ובאסטרונומיה.
+  - ציטוט: „מקוריותו של הספר מתבטאת בכך שזהו הספר הראשון שנכתב בעברית ודן בענייני מתמטיקה ותכונה ) אסטרונומיה (.“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 6 · confirmed
+- **c48** לפי אנציקלופדיית האסטרונומים של שפרינגר, בר חייא נחשב כותב היצירות הראשונות בעברית באסטרונומיה ובמתמטיקה.
+  - ציטוט: „Bar Ḥiyya is credited with writing the first works in Hebrew on astronomy and mathematics.“
+  - [Springer, Biographical Encyclopedia of Astronomers, entry on Abraham bar Hiyya](https://link.springer.com/referenceworkentry/10.1007/978-1-4419-9917-7_109) · שורה 8 · confirmed
+- **c60** לפי המאמר מחיפה, בר חייא חידש לא רק מילים בודדות אלא מערכות שלמות של מילים ומונחים מדעיים בעברית.
+  - ציטוט: „הוא חידש לא רק מילים בודדות , אלא מערכות שלמות של מילים ושל מונחים מדעיים“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 6 · confirmed
+- **c70** המאמר מחיפה מצטט את גד בן-עמי צרפתי, שלפיו בר חייא היה הראשון שהרחיב באופן שיטתי את גבולות הלשון העברית והנחיל לה מינוח מדעי.
+  - ציטוט: „הוא האומן הראשון אשר הרחיב בשיטתיות את גבולות הלשון העברית , והנחיל לה מינוח מדעי“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 12 · confirmed
+- **c7** לפי MacTutor, 'יסוד התבונה ומגדל האמונה' של בר חייא הוא אנציקלופדיה של מתמטיקה, אסטרונומיה, אופטיקה ומוזיקה, והאנציקלופדיה הראשונה בעברית.
+  - ציטוט: „This work is an encyclopaedia of mathematics, astronomy, optics and music. It is the first encyclopaedia in the Hebrew language.“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 55 · confirmed
+- **c8** ספר העיבור, שנכתב ב-1122, הוא לפי MacTutor החיבור העברי הראשון שהוקדש כולו ללוח השנה.
+  - ציטוט: „is the first Hebrew work devoted exclusively to a study of the calendar.“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 68 · confirmed
+- **c10** לפי MacTutor, עבודתו יחד עם זו של אבן עזרא מסמנת את תחילת המחקר המתמטי העברי המלומד.
+  - ציטוט: „marks the beginning of Hebrew scholarly study of mathematics“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 79 · confirmed
+- **c9** לפי MacTutor, עבודתו של בר חייא נראית כמי שעוררה עניין במתמטיקה ערבית.
+  - ציטוט: „it appears to have stimulated an interest in Arabic mathematics and, together with the work of“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 77 · confirmed
+- **c11** לפי MacTutor, בר חייא חשוב משום שיצר הצלבה של רעיונות בין תרבויות שונות.
+  - ציטוט: „It may indeed be for just that reason that he is important since he produced a cross-fertilisation of ideas between these cultures.“
+  - [MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi](https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html) · שורה 84 · confirmed
+- **c42** לפי המילון הספרדי, בר חייא היה בין המתווכים העיקריים בין המדע שהתפתח בעולם הערבי לבין אירופה הנוצרית.
+  - ציטוט: „Fue así uno de los principales intermediarios entre la ciencia que se había desarrollado en el mundo árabe y la Europa cristiana“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 6 · confirmed
+- **c61** לפי המאמר מחיפה, במונחי חשבון מסוימים נהג בר חייא בחוסר עקביות והשתמש במילים שונות למושג מתמטי אחד.
+  - ציטוט: „לגבי חלק ממו נחי החשבון נהג בר חייא בחוסר עקביות , הוא השתמש במילים שונות עבור מושג מתמטי אחד“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 6 · confirmed
+- **c62** לפי המאמר מחיפה, בהגדרת אלכסון העיגול חסר הציון ההכרחי שהוא עובר דרך המרכז.
+  - ציטוט: „ואילו בהגדרת אלכסון העיגול חסר הציון ההכרחי שהוא עובר דרך המרכז“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 6 · confirmed
+- **c26** לפי קורצה, על פי כתבי היד התרגום הסתיים ב-30 ביוני 1116.
+  - ציטוט: „da nach den Handschriften die Übersetzung am 15. Tage des Monats Saphar im Jahre DX der Araber, d. h. am 30. Juni 1116 beendet ist.“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · שורה 28 · confirmed
+- **c44** לפי DSB (פלאטו מטיבולי), החיבור תורגם מעברית ב-1145; כתבי היד נותנים את התאריך הנכון בלוח הנוצרי אך שנת הג'רה שגויה (510/1116 במקום 540/1145).
+  - ציטוט: „translated from the Hebrew in 1145 [the manuscripts give the right astronomical equivalent of this date but the wrong Hegira year, 510/1116 instead of 540/1145]“
+  - [Encyclopedia.com, Plato of Tivoli](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/plato-tivoli) · שורה 10 · confirmed
+- **c35** לפי המילון הביוגרפי הספרדי, החיבור תורגם ללטינית בידי פלאטו מטיבולי ב-1145 בשם Liber embadorum, ספר האלגברה הערבית העתיק ביותר שנכתב באירופה, ובו ניתן לראשונה פתרון למשוואות ריבועיות.
+  - ציטוט: „traducido al latín por Platón de Tívoli en 1145 con el título de Liber embadorum, el más antiguo libro de álgebra árabe escrito en Europa, en el que se ofrece por vez primera una solución a las ecuaciones cuadráticas“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 3 · confirmed
+- **c39** לפי המילון הספרדי, בין המומחים יש ויכוח על מועד מותו, ותאריך 1136 התקבל באופן מסורתי.
+  - ציטוט: „En cuanto a la fecha de su muerte hay discusión entre los especialistas. Tradicionalmente se ha aceptado la fecha de 1136“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 5 · confirmed
+- **c55** לפי המאמר מחיפה, על פי השערות חי בר חייא בין 1065 ל-1136, אך יש הסוברים שעדיין חי ב-1145.
+  - ציטוט: „לפי השערות אלה חי אברהם בר חייא בין השנים 1065 ל- 1136 , אך יש אומרים כי עדיין חי בשנת 1145 .“
+  - [University of Haifa, mathematics history PDF (ale33-3)](https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf) · שורה 4 · confirmed
+- **c40** לפי המילון הספרדי, יש ספק רציני אם בר חייא תרגם יחד עם פלאטו, כי היו כמה מתרגמים יהודים בשם אברהם במאה ה-12.
+  - ציטוט: „existen serias dudas sobre este particular, porque se conoce de la existencia de varios traductores judíos de nombre Abraham, que trabajaron en el siglo XII“
+  - [Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya](https://dbe.rah.es/biografias/7500/abraham-bar-hiyya) · שורה 4 · confirmed
+- **c-aud-20261128-1** אנציקלופדיית האסטרונומים של שפרינגר (לנגרמן): לבר חייא מיוחסת כתיבת היצירות הראשונות בעברית באסטרונומיה ובמתמטיקה
+  - ציטוט: „Bar Ḥiyya is credited with writing the first works in Hebrew on astronomy and mathematics“
+  - [Y. Tzvi Langermann, Biographical Encyclopedia of Astronomers (Springer, 2007), Bar Hiyya](https://islamsci.mcgill.ca/RASI/BEA/Bar_Hiyya_BEA.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** DSB: החיבור הגיאומטרי העברי המוקדם ביותר שידוע הוא משנת המידות (בערך 150 לספירה)
+  - ציטוט: „the earliest known Hebrew geometry, the Mishnat ha-Middot“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** לפי קורצה, פלאטו מטיבולי שימש לסבסורדה מתורגמן.
+  - ציטוט: „diente Savasorda dabei als Dolmetscher“
+  - [Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902](https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** אנציקלופדיית האסטרונומים של שפרינגר (לנגרמן): לבר חייא מיוחסת כתיבת היצירות הראשונות בעברית באסטרונומיה ובמתמטיקה
+  - ציטוט: „Bar Ḥiyya is credited with writing the first works in Hebrew on astronomy and mathematics“
+  - [Y. Tzvi Langermann, Biographical Encyclopedia of Astronomers (Springer, 2007), Bar Hiyya](https://islamsci.mcgill.ca/RASI/BEA/Bar_Hiyya_BEA.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** DSB: החיבור הגיאומטרי העברי המוקדם ביותר שידוע הוא משנת המידות (בערך 150 לספירה)
+  - ציטוט: „the earliest known Hebrew geometry, the Mishnat ha-Middot“
+  - [Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi](https://www.encyclopedia.com/doc/1G2-2830900023.html) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** University of Haifa, mathematics history PDF (ale33-3) · press · https://newhighmath.haifa.ac.il/images/data2/alle33/ale33-3.pdf
+- **src2** MacTutor, University of St Andrews, biography of Abraham bar Hiyya Ha-Nasi · reference · https://mathshistory.st-andrews.ac.uk/Biographies/Abraham.html
+- **src3** Maximilian Curtze, Urkunden zur Geschichte der Mathematik im Mittelalter und der Renaissance, Teubner, Leipzig, 1902 · book · https://www.wilbourhall.org/pdfs/collection/Curtze_M_1902_Urkunden_S.pdf
+- **src4** Encyclopedia.com (Dictionary of Scientific Biography), Abraham Bar Ḥiyya Ha-Nasi · reference · https://www.encyclopedia.com/doc/1G2-2830900023.html
+- **src5** Real Academia de la Historia, Diccionario Biográfico Español, Abraham bar Hiyya · reference · https://dbe.rah.es/biografias/7500/abraham-bar-hiyya
+- **src6** Springer, Biographical Encyclopedia of Astronomers, entry on Abraham bar Hiyya · reference · https://link.springer.com/referenceworkentry/10.1007/978-1-4419-9917-7_109
+- **src7** Encyclopedia.com, Plato of Tivoli · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/plato-tivoli
+- **src9001** Y. Tzvi Langermann, Biographical Encyclopedia of Astronomers (Springer, 2007), Bar Hiyya · reference · https://islamsci.mcgill.ca/RASI/BEA/Bar_Hiyya_BEA.pdf
+
+## תמונות (13)
+
+- **m1** עמוד מודפס מ"ספר צורת הארץ" של אברהם בר חייא (באזל, 1546): איור של ליקוי חמה, ולצדו טקסט עברי וטקסט לטיני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sefer_tzuret%2C_abraham_bar.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m2** דפי כתב יד עברי משני עמודים פתוחים, מתוך כתב יד שתיאורו בקומונס מייחס לאברהם בר חייא את "ספר חשבון מהלכות הכוכבים".
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28256_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m3** שני עמודים פתוחים של כתב יד עברי, עם כותרת בראש העמוד הימני והערות בשוליים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28129_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m4** שני עמודים פתוחים של כתב יד עברי בכתב מרובע, מתוך אותו קובץ כתבי יד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28229_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m5** שני עמודים פתוחים של כתב יד עברי, עם כותרת גדולה בראש העמוד השמאלי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28033_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m6** שני עמודים פתוחים של כתב יד עברי, שורות צפופות של טקסט ללא איורים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28059_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m7** שני עמודים פתוחים של כתב יד עברי, עם כותרת בראש העמוד הימני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28231_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m8** שני עמודים פתוחים של כתב יד עברי, טקסט רציף בשתי עמודות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28162_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m9** שני עמודים פתוחים של כתב יד עברי, עם כותרת באמצע העמוד השמאלי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28139_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m10** שני עמודים פתוחים של כתב יד עברי, עם הערות קצרות בשוליים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28020_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m11** שני עמודים פתוחים של כתב יד עברי, טקסט צפוף בשורות ישרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28077_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m12** שני עמודים פתוחים של כתב יד עברי, עם טקסט בשורות ישרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28152_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+- **m13** שני עמודים פתוחים של כתב יד עברי, ובעמוד הימני תרשים עגול עם מעגלים קטנים וקווים וכיתובים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Recueil_de_tait%C3%A9s_d%27astronomie_et_d%27astrologie_-_btv1b90646520_%28106_of_261%29.jpg · Wikimedia Commons · קרדיט: Abraham Hispanus filius Haijae (1065?-1136?). Auteur du texte Abraham ibn ʿEzraʾ (1089?-1164). Auteur du texte · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m14** הרצאה של פרופ' ליאו קורי באוניברסיטה הפתוחה, שעוסקת בין היתר באברהם בר חייא ובחישוב π במקורות יהודיים. · https://www.youtube.com/watch?v=6f7Y9BeM3vo · The Open University of Israel
+- **m15** הרצאה של פרופ' ליאו קורי באוניברסיטה הפתוחה על מתמטיקה בימי הביניים, כרקע לפעילותו של בר חייא. · https://www.youtube.com/watch?v=kP7AYBiuxcU · The Open University of Israel
+- **m16** סקירה ביוגרפית ומדעית של חייו ופעילותו של אברהם בר חייא הנשיא, מתמטיקאי, אסטרונום ופילוסוף. · https://www.youtube.com/watch?v=DTLxE2BwKww · אברהם גולדשטיין
+- **m17** גרסה באנגלית של אותה סקירה על אברהם בר חייא, מתמטיקאי, אסטרונום ופילוסוף. · https://www.youtube.com/watch?v=iVENNe_01H8 · אברהם גולדשטיין
+- **m18** סרטון לימודי על המשוואה הריבועית, שמזכיר את בר חייא (סבסורדה) ואת ספרו Liber embadorum. · https://www.youtube.com/watch?v=CruOddB8rAQ · Topper's guide
+
+## מחלוקות (5)
+
+- מתי הושלם התרגום ללטינית?
+  - קורצה: לפי כתבי היד, התרגום הסתיים ב-30 ביוני 1116 ‹c26›
+  - DSB (ערך פלאטו מטיבולי): התרגום נעשה ב-1145, ושנת הג'רה בכתבי היד שגויה (510/1116 במקום 540/1145) ‹c44›
+  - המילון הספרדי והמאמר מאוניברסיטת חיפה: התרגום נעשה ב-1145 ‹c35, c51›
+- מתי נפטר אברהם בר חייא?
+  - המילון הספרדי: יש ויכוח בין המומחים, ותאריך 1136 התקבל באופן מסורתי ‹c39›
+  - המאמר מאוניברסיטת חיפה: על פי השערות חי בין 1065 ל-1136, אך יש הסוברים שעדיין חי ב-1145 ‹c55›
+- האם בר חייא תרגם יחד עם פלאטו מטיבולי?
+  - DSB: הוא סייע לתרגם ללטינית שלושה חיבורים, וייתכן שעבד עם פלאטו על תרגומים נוספים; התרגומים מיוחסים לפלאטו עם שמו של בר חייא או בלעדיו. ‹c19, c47›
+  - המילון הספרדי: יש ספק רציני בכך, כי היו כמה מתרגמים יהודים בשם אברהם במאה ה-12 ‹c40›
+- האם חיבוריו של בר חייא היו החיבורים המתמטיים הראשונים בעברית?
+  - אנציקלופדיית האסטרונומים של שפרינגר (לנגרמן): לבר חייא מיוחסת כתיבת היצירות הראשונות בעברית באסטרונומיה ובמתמטיקה ‹c-aud-20261128-1›
+  - DSB: החיבור הגיאומטרי העברי המוקדם ביותר שידוע הוא משנת המידות (בערך 150 לספירה) ‹c-aud-20261128-2›
+- האם חיבוריו של בר חייא היו החיבורים המתמטיים הראשונים בעברית?
+  - אנציקלופדיית האסטרונומים של שפרינגר (לנגרמן): לבר חייא מיוחסת כתיבת היצירות הראשונות בעברית באסטרונומיה ובמתמטיקה ‹c-aud-20261128-1›
+  - DSB: החיבור הגיאומטרי העברי המוקדם ביותר שידוע הוא משנת המידות (בערך 150 לספירה) ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- אין תאריך ודאי למותו של בר חייא
+- לא ידוע בוודאות אם בר חייא עצמו תרגם יחד עם פלאטו מטיבולי
+- לא ברור אם עזר לרוזני ברצלונה לחלק שטחים; המילון הספרדי כותב "ככל הנראה"
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/EBchecked/topic/1572/Abraham-bar-Hiyya
+- המקור לא נפתח בהורדה: https://islamsci.mcgill.ca/RASI/BEA/Bar_Hiyya_BEA.pdf
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%91%D7%A8_%D7%97%D7%99%D7%99%D7%90
+- מחלוקת שנרשמה במחקר: His birth year is given as c. 1065, 1070 or 1063, and his death year as c. 1136 or 1145.
+- מחלוקת שנרשמה במחקר: The 1145 translation date is commonly cited, but the manuscript dating is not fully settled.
+- מחלוקת שנרשמה במחקר: The claim that this is the first complete solution of the quadratic equation in Europe is disputed. Robert of Chester's Latin translation of al-Khwarizmi's algebra also dates to 1145.
+- מחלוקת שנרשמה במחקר: One source says the treatise may originally have been part of a larger work of his.

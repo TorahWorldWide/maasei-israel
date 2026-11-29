@@ -1,0 +1,278 @@
+# דף מידע: ססר מילשטיין, בן למהגר יהודי, מצא דרך לייצר נוגדנים בכמויות וזכה בנובל לרפואה
+
+`cesar-milstein-monoclonal-antibodies` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (61)
+
+- **c1** מילשטיין נולד ב-8 באוקטובר 1927 בבאיה בלנקה שבארגנטינה, האמצעי משלושה בנים לאב מהגר יהודי ולאם מורה.
+  - ציטוט: „He was born on October 8th, 1927, in Bahía Blanca, Argentina, the middle of three sons of a Jewish immigrant father“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 5 · confirmed
+- **c5** פרס נובל לפיזיולוגיה או רפואה לשנת 1984 הוענק במשותף לניילס ינה, גאורג קֶהלר וססר מילשטיין.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1984 was awarded jointly to Niels K. Jerne, Georges J.F. Köhler and César Milstein“
+  - [NobelPrize.org, סיכום פרס נובל לרפואה 1984](https://www.nobelprize.org/prizes/medicine/1984/summary/) · שורה 13 · confirmed
+- **c7** לפני השיטה, מדענים התקשו לייצר כמויות גדולות של שבטים של נוגדן יחיד בגלל הקושי לגדל בתרבית תאי B המייצרים נוגדנים.
+  - ציטוט: „Prior to the development of Milstein and Köhler's hybridoma technique, scientists had struggled to produce large amounts of single antibody clones because of the difficulty of growing antibody-producing B cells in culture.“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 18 · confirmed
+- **c15** קֶהלר הגיע לקיימברידג' ב-1974, ובעבודה משותפת עם מילשטיין ביקשו להשתמש בהיתוך תאים כדי ליצור קו תאים מפריש נוגדנים.
+  - ציטוט: „Georges arrived in Cambridge in 1974 and, working closely with César, the pair sought to use cell fusion to produce their own antibody-secreting cell line.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 8 · confirmed
+- **c16** ב-1975 פיתחו מילשטיין וקֶהלר שיטה לשילוב תאי גידול עם תאים החסינים לאנטיגן מסוים, כדי לייצר נוגדנים מאותו סוג.
+  - ציטוט: „In 1975 Cesar Milstein and George Köhler developed a method for combining such tumor cells with cells that are immune to a certain antigen“
+  - [NobelPrize.org, עמוד עובדות על מילשטיין, פרס נובל 1984](https://www.nobelprize.org/nobel_prizes/medicine/laureates/1984/milstein-facts.html) · שורה 9 · confirmed
+- **c12** התא המשולב, שנקרא היברידומה, זכה לחיי נצח ויכול היה לייצר נוגדנים ברציפות.
+  - ציטוט: „They found that the combination they created, called a hybridoma, possessed the property of infinite life and could continuously synthesise antibodies.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 10 · confirmed
+- **c22** ייצור נוגדנים חד-שבטיים היה אחד הכוחות המניעים בהקמת תעשיית הביוטכנולוגיה.
+  - ציטוט: „Monoclonal antibody production was one of the principal driving forces in the creation of the biotechnology industry.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 4 · confirmed
+- **c23** לפי מכון MRC, היום נוגדנים חד-שבטיים מהווים לפחות שליש מכלל הטיפולים החדשים נגד מגוון מחלות.
+  - ציטוט: „Today, monoclonal antibodies account for at least a third of all new treatments against a range of conditions.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 13 · confirmed
+- **c17** לפי המחלקה לביוכימיה בקיימברידג', ב-1975 פיתחו מילשטיין וקֶהלר את טכניקת ההיברידומה לייצור נוגדנים חד-שבטיים.
+  - ציטוט: „In 1975 Milstein and Georges Köhler developed the hybridoma technique for the production of monoclonal antibodies“
+  - [Cambridge Department of Biochemistry, César Milstein](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/cesar-milstein) · שורה 4 · confirmed
+- **c42** ב-1958 נסע לבריטניה לעבוד במחלקה לביוכימיה באוניברסיטת קיימברידג'.
+  - ציטוט: „In 1958, César travelled to the UK to work in the University of Cambridge Biochemistry Department“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 5 · confirmed
+- **c2** אביו, מהגר יהודי, הגיע מאוקראינה לארגנטינה לבדו כנער.
+  - ציטוט: „His father, a Jewish immigrant who made the journey from Ukraine to Argentina by himself as a teenager“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 7 · confirmed
+- **c48** כילד בארגנטינה נמשך מילשטיין למדע לאחר שקרא על ציידי חיידקים כמו ואן לבנהוק ופסטר.
+  - ציטוט: „as a schoolboy in Argentina, he was attracted to science after reading about early microbe hunters like Antoni van Leeuwenhoek and Louis Pasteur“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 16 · confirmed
+- **c41** מילשטיין נולד בבאיה בלנקה ולמד באוניברסיטת בואנוס איירס, ושם סיים דוקטורט באנזים אלדהיד דהידרוגנאז.
+  - ציטוט: „César Milstein was born in Bahía Blanca, Argentina and studied at the University of Buenos Aires, completing a PhD on the enzyme aldehyde dehydrogenase.“
+  - [Cambridge Department of Biochemistry, César Milstein](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/cesar-milstein) · שורה 3 · confirmed
+- **c46** אשתו של מילשטיין, סליה, נישאה לו ב-1953 והייתה גם היא אימונולוגית.
+  - ציטוט: „César Milstein's wife, Celia, whom he married in 1953 and who survives him, was also an immunologist“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 18 · confirmed
+- **c3** מילשטיין היה גאה במורשתו היהודית.
+  - ציטוט: „Proud of his Jewish heritage and always up for adventure and activism, Milstein fondly recalled his“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 8 · confirmed
+- **c59** לפי המחלקה לביוכימיה בקיימברידג', הדוקטורט בקיימברידג' הוענק ב-1961.
+  - ציטוט: „Department of Biochemistry PhD student (1958-1961, PhD awarded 1961).“
+  - [Cambridge Department of Biochemistry, César Milstein](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/cesar-milstein) · שורה 2 · confirmed
+- **c60** לפי AAI, מילשטיין סיים את הדוקטורט השני בקיימברידג' ב-1960.
+  - ציטוט: „completed a second dissertation, a study of the enzyme phosphoglucomutase, earning his Ph.D. in 1960 and joining the scientific staff“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 7 · confirmed
+- **c43** לפי ה-Irish Times, אחרי הפיכה צבאית בארגנטינה פוטרו עשרות חברי סגל, ומילשטיין התפטר וחזר לקיימברידג'.
+  - ציטוט: „when dozens of faculty members were dismissed following the military coup, he resigned his job and went back to Cambridge“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 6 · confirmed
+- **c44** לפי AAI, מילשטיין, מתוסכל מהתערבות פוליטית במעבדתו לאחר ההפיכה ב-1962, חזר לקיימברידג' ב-1963.
+  - ציטוט: „Frustrated with the political interference in his laboratory that followed the 1962 military coup in Argentina, he returned to Cambridge in 1963“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 7 · confirmed
+- **c18** לפי הצעתו של פרדריק סנגר עבר מילשטיין מחקר אנזימים לאימונולוגיה.
+  - ציטוט: „It was at Sanger's suggestion that Milstein turned his attention from enzymology to immunology.“
+  - [Cambridge Department of Biochemistry, César Milstein](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/cesar-milstein) · שורה 4 · confirmed
+- **c56** מערכת החיסון האנושית מסוגלת לייצר יותר משני מיליון נוגדנים שונים.
+  - ציטוט: „The human immune system can produce more than two million different antibodies“
+  - [MRC LMB, Nobel Prize in Physiology or Medicine 1984](https://mrclmb.ac.uk/?p=980) · שורה 28 · confirmed
+- **c10** לפי מכון MRC, היה קשה לייצר במעבדה כמויות גדולות של נוגדנים ספציפיים, אף שיכולת הנוגדנים להיקשר באופן ספציפי שימושית מאוד למחקר רפואי.
+  - ציטוט: „The ability of antibodies to bind specifically to substances is very useful in medical research, but it was difficult to produce large quantities of specific antibodies in the laboratory.“
+  - [MRC LMB, Nobel Prize in Physiology or Medicine 1984](https://mrclmb.ac.uk/?p=980) · שורה 28 · confirmed
+- **c8** תאים מייצרי נוגדנים נקצרו בקלות מטחולי עכברים, אך גדלו רק זמן קצר בתרבית מעבדתית.
+  - ציטוט: „They knew that antibody-producing cells could be harvested easily from the spleens of mice that had been exposed to a known protein, but these cells would grow only briefly in laboratory cultures.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 8 · confirmed
+- **c9** היו בידם תאי מיאלומה, סרטן שגדל ללא הגבלה במעבדה ומייצר אימונוגלובולין.
+  - ציטוט: „They also had available cells of a cancer called myeloma that would grow indefinitely in the laboratory and would produce immunoglobulin“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 9 · confirmed
+- **c11** לפי ה-Irish Times, מילשטיין וקֶהלר החליטו להתיך תאי גידול של מערכת החיסון (מיאלומות) עם תאי B המייצרים נוגדנים.
+  - ציטוט: „César Milstein and Kohler decided to fuse cells from tumours of the immune system (myelomas) with antibody-producing B lymphocyte of cells.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 10 · confirmed
+- **c13** לפי מכון MRC, התאים המותכים, שנקראו מאוחר יותר היברידומות, נאספו ושובטו.
+  - ציטוט: „The fused cells, which were later named hybridomas, were collected and cloned.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 9 · confirmed
+- **c14** המאמר שתיאר את השיטה פורסם ב-Nature ב-1975, ותשע שנים אחר כך הוענק לשניים פרס נובל.
+  - ציטוט: „paper describing this technique was published in Nature in 1975 and, nine years later, the pair were awarded the Nobel Prize in Physiology or Medicine“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 9 · confirmed
+- **c19** לאחר הפרסום חזר קֶהלר לבאזל, ומילשטיין עבד שנים אחדות עם ג'ובאני גלפרה להדגמת ישימות הנוגדנים החד-שבטיים.
+  - ציטוט: „Following publication, Georges returned to Basel and César spent the next few years working with Giovanni Galfré to demonstrate the applicability of monoclonal antibodies.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 11 · confirmed
+- **c20** גלפרה שיפר את תהליך ההיברידיזציה והגביר את אמינותו בכך שהכניס נגיף סנדאי כחומר היתוך.
+  - ציטוט: „Giovanni optimised the hybridisation process and increased its reliability by introducing Sendai virus as the fusing agent.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 11 · confirmed
+- **c21** הטכניקה התפשטה במהירות למכוני מחקר ברחבי העולם ושימשה, בין היתר, לקביעת סוגי דם.
+  - ציטוט: „The technique quickly spread to research institutes across the world and proved integral to a wide variety of applications including grouping blood types“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 11 · confirmed
+- **c45** לפי מכון MRC, עבודתו של מילשטיין שינתה את תחום האימונולוגיה וחשפה תובנות חדשות על מבנה, תפקוד ומגוון הנוגדנים.
+  - ציטוט: „his work transformed the field of immunology, providing previously unknown insights into the structure, function and diversity of antibodies.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 2 · confirmed
+- **c55** מילשטיין פתר את חידת הבשלת הזיקה, התהליך שבו נוגדנים משנים את רצפיהם כדי לשפר את יעילותם.
+  - ציטוט: „solving the puzzle of affinity maturation, the process by which antibodies adapt their sequences to improve their efficacy“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 15 · confirmed
+- **c26** השימושים הטיפוליים הראשונים היו מוגבלים משום שהנוגדנים עוררו תגובה חיסונית בין-מינית.
+  - ציטוט: „Though quickly effective in clinical diagnostics, therapeutic uses of monoclonal antibodies were limited as they inspired a cross-species immune response.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 12 · confirmed
+- **c54** לפי מכון LMB, חלפו כ-20 שנה עד שהגישה יושמה בבני אדם, בעקבות מחקר בהובלת גרג וינטר ומייקל נויברגר.
+  - ציטוט: „it would take 20 years before this approach could be applied to humans, following research led by Greg Winter and Michael Neuberger at the LMB“
+  - [MRC LMB, Nobel Prize in Physiology or Medicine 1984](https://mrclmb.ac.uk/?p=980) · שורה 30 · confirmed
+- **c24** הומירה, התרופה הראשונה מנוגדן חד-שבטי אנושי לחלוטין, הושקה ב-2003 לטיפול בדלקת מפרקים שגרונתית.
+  - ציטוט: „the first fully human monoclonal antibody drug, which was launched in 2003 to treat rheumatoid arthritis“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 13 · confirmed
+- **c25** נוגדנים חד-שבטיים משמשים כיום לטיפול במחלות כגון דלקת מפרקים שגרונתית, טרשת נפוצה, סוגי סרטן מסוימים וזיהומים ויראליים.
+  - ציטוט: „Monoclonal antibodies are now also used for therapies to treat diseases including rheumatoid arthritis, multiple sclerosis, some forms of cancer and viral infections.“
+  - [MRC LMB, Nobel Prize in Physiology or Medicine 1984](https://mrclmb.ac.uk/?p=980) · שורה 31 · confirmed
+- **c51** לפי AAI, ההשפעה הגדולה ביותר היא באונקולוגיה, שם מפתחים נוגדנים חד-שבטיים הנקשרים לגידולים.
+  - ציטוט: „Nowhere has the impact been greater than in the field of oncology, where researchers are developing monoclonal antibodies that can bind to tumors“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 17 · confirmed
+- **c6** הפרס ניתן על תיאוריות בדבר הייחודיות בהתפתחות ובבקרה של מערכת החיסון ועל גילוי העיקרון לייצור נוגדנים חד-שבטיים.
+  - ציטוט: „for theories concerning the specificity in development and control of the immune system and the discovery of the principle for production of monoclonal antibodies“
+  - [NobelPrize.org, עמוד עובדות על מילשטיין, פרס נובל 1984](https://www.nobelprize.org/nobel_prizes/medicine/laureates/1984/milstein-facts.html) · שורה 6 · confirmed
+- **c50** נילס ינה, מדען דני, פיתח את התיאוריות על מערכת החיסון שמילשטיין וקֶהלר המשיכו לפתח.
+  - ציטוט: „Niels Kaj Jerne, a Danish scientist: it was his theories of the immune system that the two researchers developed in their research.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 13 · confirmed
+- **c49** לפי AAI, מילשטיין חלק את פרס נובל עם עמיתו הקודם לפוסט-דוקטורט קֶהלר ועם ינה.
+  - ציטוט: „César Milstein was awarded the 1984 Nobel Prize in Physiology or Medicine jointly with his former postdoctoral fellow“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 17 · confirmed
+- **c30** בנאום הקבלה הדגיש מילשטיין שטכנולוגיית ההיברידומה הייתה תוצר לוואי בלתי צפוי של מחקר בסיסי להבנת מערכת החיסון.
+  - ציטוט: „César Milstein stressed that the hybridoma technology was an unexpected by-product of basic research to understand the immune system.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 14 · confirmed
+- **c31** אברהם קרפס כתב כי תרומתו של מילשטיין היא ההתקדמות האימונולוגית החשובה ביותר של המאה.
+  - ציטוט: „It is not an exaggeration to describe César Milstein's contribution to science and medicine as the most important immunological advance of the century,“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 19 · confirmed
+- **c32** מילשטיין זכה ב-1984 בפרס לסקר על יצירת ההיברידומות הראשונות.
+  - ציטוט: „for his superb achievement in creating the first hybridomas, a powerful new scientific too“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 13 · confirmed
+- **c35** מלבד נובל זכה בפרס וולף ברפואה ובפרס לואיזה גרוס הורוביץ מאוניברסיטת קולומביה.
+  - ציטוט: „In addition to the Nobel Prize, he received the Wolf Prize in Medicine, the Louisa Gross Horwitz Prize from Columbia University“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 17 · confirmed
+- **c33** מילשטיין נבחר לחבר החברה המלכותית ב-1975 וקיבל את מדליית קופלי ב-1989.
+  - ציטוט: „César was elected a Fellow of the Royal Society in 1975, and received the Royal Society Copley Medal in 1989.“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 16 · confirmed
+- **c34** ב-1995 הפך לאביר הכבוד (Companion of Honour), וב-2000 קיבל את מדליית הכבוד הנשיאותית של ארגנטינה.
+  - ציטוט: „In 1995, César became a Companion of Honour and in 2000 received the Presidential Medal of Merit for Scientific Excellence from Argentina“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 16 · confirmed
+- **c58** לפי AAI, ב-1983 מונה לראש חטיבת הכימיה של חלבונים וחומצות גרעין ב-MRC והחזיק בתפקיד עד פרישתו ב-1995.
+  - ציטוט: „In 1983, he was named head of the Protein and Nucleic Acid Chemistry Division of the MRC, a position he held until his retirement in 1995.“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 7 · confirmed
+- **c57** לפי מכון MRC, מילשטיין פרש רשמית ב-1994.
+  - ציטוט: „He officially retired in 1994, though he maintained an active interest in the“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 15 · confirmed
+- **c37** מילשטיין מת ב-24 במרץ בגיל 74.
+  - ציטוט: „who died on March 24th aged 74, won a Nobel Prize for medicine in 1984“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 1 · confirmed
+- **c39** ב-2003 ערך מכון LMB את כנס הזיכרון על שם מילשטיין.
+  - ציטוט: „In 2003, the LMB celebrated his impact by hosting the Milstein Memorial Meeting“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 17 · confirmed
+- **c40** מלגת מילשטיין מממנת סטודנטים ארגנטינאים לדוקטורט להשלמת לימודיהם ב-LMB.
+  - ציטוט: „through the Milstein Studentship which provides funding for Argentinian Ph.D. students to complete their studies at the LMB“
+  - [MRC LMB, César Milstein (1927–2002)](https://mrclmb.ac.uk/?p=9475) · שורה 17 · confirmed
+- **c28** לפי ה-Irish Times, הייתה חרטה בשנות ה-80 כשנודע שהחברה הבריטית NRDC החליטה לא לנסות לרשום פטנט על טכנולוגיית ההיברידומה.
+  - ציטוט: „There was some regret in the 1980s when it was found that the British government's National Research Development Corporation had decided not to attempt to patent the hybridoma technology.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 15 · confirmed
+- **c61** לפי ה-Irish Times, מילשטיין סיים תואר בכימיה באוניברסיטת בואנוס איירס ב-1945.
+  - ציטוט: „After graduating from Buenos Aires University in chemistry in 1945, he started his research career there in enzymology.“
+  - [The Irish Times, הספד על מילשטיין, 2002](https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712) · שורה 5 · confirmed
+- **c62** לפי AAI, מילשטיין קיבל תואר ראשון בביוכימיה באוניברסיטת בואנוס איירס ב-1952.
+  - ציטוט: „Milstein earned his B.S. in biochemistry at the National University of Buenos Aries in 1952.“
+  - [American Association of Immunologists, Cesar Milstein](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein) · שורה 7 · confirmed
+- **c63** לפי אתר History & Policy, ה-NRDC סירבה לרשום פטנט על העבודה לאחר שמילשטיין הגיש אותה לבחינה.
+  - ציטוט: „who declined to patent the work after Milstein submitted it for consideration.“
+  - [History & Policy, Lara Marks, overlooked scientific innovation reaps rewards 40 years on](https://historyandpolicy.org/opinion-articles/articles/overlooked-scientific-innovation-reaps-rewards-40-years-on/) · שורה 6 · confirmed
+- **c65** הוא קיבל אזרחות בריטית והיה בעל אזרחות כפולה, בריטית וארגנטינאית.
+  - ציטוט: „holding dual Argentine-British citizenship.“
+  - [Duke University Department of Immunology: IIB Celebrates Hispanic Heritage Month - César Milstein](https://immunobiology.duke.edu/news/iib-celebrates-hispanic-heritage-month-cesar-milstein) · שורה 9 · confirmed
+- **c66** הוא סייע למדע ולמדענים במדינות מתפתחות.
+  - ציטוט: „encouraging and supporting the development of young scientists in less developed countries.“
+  - [University of Cambridge: César Milstein (1927-2002)](https://www.cam.ac.uk/news/cesar-milstein-1927-2002) · שורה 20 · confirmed
+- **c67** ב-2010 יצא סרט דוקומנטרי על חייו.
+  - ציטוט: „A documentary film that pays tribute to Cesar Milstein, last Argentine Nobel Prize.“
+  - [Box Office Mojo (IMDbPro): Un fueguito. La historia de César Milstein](https://www.boxofficemojo.com/release/rl906462465) · שורה 2 · confirmed
+- **c-aud-20261127-1** גלפרה החליף את נגיף סנדאי בפוליאתילן גליקול (PEG) כחומר היתוך, וכך שיפר את התהליך והפך אותו לאמין יותר.
+  - ציטוט: „the easier and safer polyethylene glycol fusion treatment was substituted for the viral fusion“
+  - [US Patent 4690893 (Google Patents), Hybridoma cell lines producing monoclonal antibodies which specifically bind to mouse interleukin-2, citing Galfre & Milstein, Meth. Enzym. 73 (1981)](https://patents.google.com/patent/US4690893A/en) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מכון LMB: כ-20 שנה, בעקבות מחקר בהובלת גרג וינטר ומייקל נויברגר
+  - ציטוט: „it would take 20 years before this approach could be applied to humans“
+  - [MRC Laboratory of Molecular Biology, 1984: César Milstein & Georges Köhler](https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1984-cesar-milstein-georges-kohler/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** Encyclopedia.com: נוגדן חד-שבטי מעכבר, מורומונאב-CD3, אושר על ידי ה-FDA לשימוש בבני אדם כבר בסוף 1986
+  - ציטוט: „In late 1986 Muromonab-CD3 was the first monoclonal antibody approved for use by the FDA“
+  - [Encyclopedia.com, Muromonab-CD3](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/muromonab-cd3) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** The Irish Times, הספד על מילשטיין, 2002 · press · https://www.irishtimes.com/news/won-the-nobel-prize-for-research-on-immune-system-1.1086712
+- **src2** NobelPrize.org, סיכום פרס נובל לרפואה 1984 · official · https://www.nobelprize.org/prizes/medicine/1984/summary/
+- **src3** American Association of Immunologists, Cesar Milstein · organisation · https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/Cesar-Milstein
+- **src4** MRC LMB, César Milstein (1927–2002) · organisation · https://mrclmb.ac.uk/?p=9475
+- **src5** NobelPrize.org, עמוד עובדות על מילשטיין, פרס נובל 1984 · official · https://www.nobelprize.org/nobel_prizes/medicine/laureates/1984/milstein-facts.html
+- **src6** Cambridge Department of Biochemistry, César Milstein · organisation · https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/cesar-milstein
+- **src7** MRC LMB, Nobel Prize in Physiology or Medicine 1984 · organisation · https://mrclmb.ac.uk/?p=980
+- **src9** History & Policy, Lara Marks, overlooked scientific innovation reaps rewards 40 years on · organisation · https://historyandpolicy.org/opinion-articles/articles/overlooked-scientific-innovation-reaps-rewards-40-years-on/
+- **src10** Duke University Department of Immunology: IIB Celebrates Hispanic Heritage Month - César Milstein · organisation · https://immunobiology.duke.edu/news/iib-celebrates-hispanic-heritage-month-cesar-milstein
+- **src11** University of Cambridge: César Milstein (1927-2002) · organisation · https://www.cam.ac.uk/news/cesar-milstein-1927-2002
+- **src12** Box Office Mojo (IMDbPro): Un fueguito. La historia de César Milstein · reference · https://www.boxofficemojo.com/release/rl906462465
+- **src9001** US Patent 4690893 (Google Patents), Hybridoma cell lines producing monoclonal antibodies which specifically bind to mouse interleukin-2, citing Galfre & Milstein, Meth. Enzym. 73 (1981) · other · https://patents.google.com/patent/US4690893A/en
+- **src9002** MRC Laboratory of Molecular Biology, 1984: César Milstein & Georges Köhler · organisation · https://mrclmb.ac.uk/achievements/awards-and-prizes/nobel-prizes/1984-cesar-milstein-georges-kohler/
+- **src9003** Encyclopedia.com, Muromonab-CD3 · reference · https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/muromonab-cd3
+
+## תמונות (16)
+
+- **m1** אנשים יושבים לאורך שולחן ישיבות עם שלטי שם, ובהם "Dr C Milstein" ו-"Dr G Kohler", בסמינר עדים על נוגדנים חד-שבטיים ב-1993.
+  - מקור: https://commons.wikimedia.org/wiki/File:EWS01a.01.jpg · Wikimedia Commons · קרדיט: History of Modern Biomedicine Research Group · רישיון: CC BY-SA 4.0
+- **m2** תרשים בשלבים של ייצור נוגדנים חד-שבטיים בטכנולוגיית היברידומה, עם עכברים, תאים ומבחנות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hybridoma_technology.png · Wikimedia Commons · קרדיט: Hybridomtechnik.png: Martin Brändli derivative work: ἀνυπόδητος (talk) · רישיון: CC BY-SA 2.5
+- **m3** מבנה המעבדה החדש של מכון MRC לביולוגיה מולקולרית, שנראה מרחוק מעבר לשדה ולגדר.
+  - מקור: https://commons.wikimedia.org/wiki/File:New_MRC_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_2551572.jpg · Wikimedia Commons · קרדיט: Keith Edkins · רישיון: CC BY-SA 2.0
+- **m11** פרופ' גאורג קֶהלר בכנס בגרמניה, 1990, צילום בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:40._Tagung_1990_Mediziner_Portraits%3B_Prof._K%C3%B6hler_%28Freiburg%29_-_W134Nr.126381c_-_Willy_Pragher.jpg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 3.0 de
+- **m14** גאורג קֶהלר (מימין) בטקס חנוכת המכון למקס פלנק לאימונוביולוגיה, 1990
+  - מקור: https://commons.wikimedia.org/wiki/File:Einweihung_des_Max-Planck-Institutes_f%C3%BCr_Immunbiologie_%281990%29.jpg · Wikimedia Commons · קרדיט: Marlis Decker · רישיון: CC BY 3.0 de
+- **m15** אולם הכניסה של הבניין החדש של המעבדה לביולוגיה מולקולרית בקיימברידג', 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Cmglee_Cambridge_LMB_atrium.jpg · Wikimedia Commons · קרדיט: Cmglee · רישיון: CC BY-SA 3.0
+- **m16** מעבדה ומסדרון בבניין החדש של המעבדה לביולוגיה מולקולרית בקיימברידג', 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Cmglee_Cambridge_LMB_lab.jpg · Wikimedia Commons · קרדיט: Cmglee · רישיון: CC BY-SA 3.0
+- **m17** הרצאה פומבית בבניין החדש של המעבדה לביולוגיה מולקולרית בקיימברידג', 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Cmglee_Cambridge_LMB_lecture.jpg · Wikimedia Commons · קרדיט: Cmglee · רישיון: CC BY-SA 3.0
+- **m18** אינקובטור מעבדה סגור ופתוח, מכשיר שבו מגדלים תאים
+  - מקור: https://commons.wikimedia.org/wiki/File:Inkubator.png · Wikimedia Commons · קרדיט: Matylda Sękpl commons: Cygaretka · רישיון: CC BY-SA 3.0
+- **m19** בניין לבנים של המעבדה לביולוגיה מולקולרית בקיימברידג' ובחזיתו אולם מעוגל, ואופניים חונים
+  - מקור: https://commons.wikimedia.org/wiki/File:LMB_Building_-_panoramio.jpg · Wikimedia Commons · קרדיט: Jynto · רישיון: CC BY 3.0
+- **m20** הבניין החדש של מכון MRC לביולוגיה מולקולרית, עם ארובות האוורור, בקיימברידג'
+  - מקור: https://commons.wikimedia.org/wiki/File:MRC_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_6522141.jpg · Wikimedia Commons · קרדיט: N Chadwick · רישיון: CC BY-SA 2.0
+- **m21** הבניין החדש של המעבדה לביולוגיה מולקולרית בקיימברידג' בשלג
+  - מקור: https://commons.wikimedia.org/wiki/File:Snow_and_the_Laboratory_of_Molecular_Biology_-_geograph.org.uk_-_7363366.jpg · Wikimedia Commons · קרדיט: John Sutton · רישיון: CC BY-SA 2.0
+- **m22** תרשים של שיטות שונות לייצור נוגדנים חד-שבטיים, ביניהן היברידומה בעכבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Approaches_for_the_development_of_therapeutic_antibodies.webp · Wikimedia Commons · קרדיט: Ruei-Min Lu · רישיון: CC BY 4.0
+- **m23** מודל ממוחשב של מולקולת נוגדן חד-שבטי טיפולי (סרטוליזומאב פגול)
+  - מקור: https://commons.wikimedia.org/wiki/File:CertolizumaB_5WUV.png · Wikimedia Commons · קרדיט: Fvasconcellos (talk · contribs) · רישיון: Public domain
+- **m24** מודל ממוחשב של שלושה קטעי נוגדן חד-שבטי טיפולי הקשורים לחלבון TNF-אלפא
+  - מקור: https://commons.wikimedia.org/wiki/File:Certolizumab_binding_TNF-alpha_homotrimer_5WUX.png · Wikimedia Commons · קרדיט: Fvasconcellos (talk · contribs) · רישיון: Public domain
+- **m25** שרטוט ביד: תאי טחול ותאי מיאלומה מותכים לתאי היברידומה שמייצרים נוגדנים חד-שבטיים
+  - מקור: https://commons.wikimedia.org/wiki/File:How_to_obtain_monoclonal_antibodies.jpg · Wikimedia Commons · קרדיט: L1vuong · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m5** הרצאה של מילשטיין עצמו, חתן פרס נובל, על נוגדנים חד-שבטיים והסקרנות כמקור לעושר, שהוקלטה בסוף 1999 ופורסמה בערוץ הפקולטה למדעים מדויקים באוניברסיטת בואנוס איירס. · https://www.youtube.com/watch?v=2zK4LVLolN0 · ExactasUBAoficial
+- **m6** ראיון מלא עם מילשטיין מ-1993, לרגל קבלת פרס קונקס, בערוץ של קרן קונקס. · https://www.youtube.com/watch?v=5mCvO1Y_KVk · Fundación Konex
+- **m7** סרט של מוזיאון בבאיה בלנקה על המדען הארגנטינאי יליד העיר שזכה בפרס נובל לרפואה ב-1984. · https://www.youtube.com/watch?v=UMtOMI1Te1E · Museo y Archivo Histórico Bahía Blanca
+- **m8** סיקור טלוויזיוני של ביקור מילשטיין בארגנטינה ב-1997, לרגל חגיגות 50 שנה. · https://www.youtube.com/watch?v=4DV00IseCC4 · Argentina Sociedad Anonima
+- **m9** פרופ' אלן בילט מאוניברסיטת נוטינגהאם טרנט מסבירה מדוע מילשטיין הוא המדען האהוב עליה ומה חשובה תרומתו. · https://www.youtube.com/watch?v=L6K0Z-T0yxU · FavScientist
+
+## מחלוקות (4)
+
+- מתי סיים את לימודיו הראשונים בבואנוס איירס?
+  - לפי ה-Irish Times, סיים תואר בכימיה באוניברסיטת בואנוס איירס ב-1945 ‹c61›
+  - לפי AAI, קיבל תואר ראשון בביוכימיה באוניברסיטת בואנוס איירס ב-1952 ‹c62›
+- באיזו שנה קיבל את הדוקטורט בקיימברידג'?
+  - לפי המחלקה לביוכימיה בקיימברידג', ב-1961 ‹c59›
+  - לפי AAI, ב-1960 ‹c60›
+- באיזו שנה פרש?
+  - לפי מכון MRC, ב-1994 ‹c57›
+  - לפי AAI, ב-1995 ‹c58›
+- כמה זמן עבר עד שנוגדנים חד-שבטיים שימשו לטיפול בבני אדם?
+  - מכון LMB: כ-20 שנה, בעקבות מחקר בהובלת גרג וינטר ומייקל נויברגר ‹c-aud-20261127-2›
+  - Encyclopedia.com: נוגדן חד-שבטי מעכבר, מורומונאב-CD3, אושר על ידי ה-FDA לשימוש בבני אדם כבר בסוף 1986 ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d4 יושבה (settle 24.11): האם נרשם פטנט על ייצור הנוגדנים החד-שבטיים? · https://historyandpolicy.org/opinion-articles/articles/overlooked-scientific-innovation-reaps-rewards-40-years-on/
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מילשטיין יהודי ממוצא מזרח-אירופי, יליד ארגנטינה ואזרח בריטי; אינו ישראלי, ולכן ההתאמה לאתר היא דרך היהדות בלבד.
+- מחלוקת שנרשמה במחקר: הפרס חולק עם גאורג קוהלר ועם ניילס ירנה; מילשטיין וקוהלר פיתחו יחד את השיטה, וירנה זכה על תיאוריות במערכת החיסון.
+- מחלוקת שנרשמה במחקר: הטענה שלא רשם פטנט כי ראה בגילוי קניין של האנושות מופיעה במקור מראה אחד של ויקיפדיה, וצריך לאמת אותה.

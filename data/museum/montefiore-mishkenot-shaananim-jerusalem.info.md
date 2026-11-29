@@ -1,0 +1,313 @@
+# דף מידע: משה מונטיפיורי בנה את משכנות שאננים ושילם ליהודים כדי שיגורו מחוץ לחומות ירושלים
+
+`montefiore-mishkenot-shaananim-jerusalem` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c39** לפי Hadassah Magazine, משה מונטיפיורי היה בנקאי ופילנתרופ יהודי בריטי נודע, שפעל עם רעייתו יהודית להקלת מצוקת היהודים בעולם באמצע המאה ה-19.
+  - ציטוט: „In the mid-19th century, renowned British Jewish banker and philanthropist Moses Montefiore and his wife, Judith, were working to alleviate the distress of the Jewish people worldwide.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 13 · confirmed
+- **c6** לפי האיחוד האורתודוקסי (OU), מונטיפיורי קנה ב-1855 קרקע מחוץ לחומות העיר העתיקה ובשנת 1860 הקים שם את משכנות שאננים, האזור המגורים היהודי הראשון מחוץ לחומות.
+  - ציטוט: „In 1855 he bought a plot of land outside the walls of the Old City of Jerusalem and in 1860 he established “Mishkenot Sha’ananim,” the first residential Jewish area outside the walls, there.“
+  - [Orthodox Union, Sir Moses Montefiore](https://ou.org/judaism-101/bios/leaders-in-the-history-of-the-state-of-israel/sir-moses-montefiore) · שורה 10 · confirmed
+- **c43** לפי ה-Jewish Chronicle, מונטיפיורי, יהודי בריטי, היה היהודי הזר הראשון שקנה קרקע בפלשתינה בעת החדשה, והבתים נבנו בכסף שתרם האמריקאי יהודה טורו.
+  - ציטוט: „Their founder, the great philanthropist Sir Moses Montefiore, was the first foreign Jew to buy land in Palestine in modern times.“
+  - [The Jewish Chronicle, How the holy city was regenerated](https://www.thejc.com/life/books/how-the-holy-city-was-regenerated-s8rhhva0) · שורה 1 · confirmed
+- **c63** לפי אתר Beinharim Tours, הבנייה מומנה מעזבון יהודה טורו, סוחר יהודי מניו אורלינס, בסיוע גרשום קורשידט, נאמן הצוואה.
+  - ציטוט: „Construction was paid for by the estate of Judah Touro, a successful Jewish businessman from New Orleans, with the help of Gershom Kursheedt, a trustee of Touro’s will.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 283 · confirmed
+- **c9** לפי Hadassah Magazine, יהודים היססו לעבור אל מחוץ לחומות מחשש להתקפות של שודדים וחיות פראיות.
+  - ציטוט: „a crucial element since Jews were reluctant to move for fear of attacks by marauders as well as wild animals.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 9 · confirmed
+- **c1** לפי Hadassah Magazine, בשל החשש מהתקפות מחוץ לחומות העיר מונטיפיורי שילם לתושבים כדי שיעברו לגור במשכנות שאננים.
+  - ציטוט: „Despite these efficiencies, fear of attacks outside the city walls persisted, so Montefiore paid residents to move in.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 14 · confirmed
+- **c29** לפי Times of Israel, אחרי שקבוצה קטנה של יהודים עברה לבתים מחוץ לעיר העתיקה הצפופה, צצו שכונות נוספות.
+  - ציטוט: „After this small group of Jews moved into houses outside the congested Old City, more neighborhoods appeared.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 28 · confirmed
+- **c14** לפי Hadassah Magazine, בעזרת הורשה של 50,000 דולר מיהודה טורו רכשו מונטיפיורי ורעייתו ב-1856 חלקת אדמה מול הר ציון.
+  - ציטוט: „With a $50,000 bequest from American philanthropist Judah Touro, the couple purchased a plot of land in 1856 across from Mount Zion.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 13 · confirmed
+- **c22** לפי Hadassah Magazine, משכנות שאננים, שקלטה את תושביה הראשונים ב-1860, תוכננה כבית מחסה לעניים עם 16 יחידות מגורים ושני בתי כנסת, אשכנזי וספרדי.
+  - ציטוט: „was designed as an almshouse, topped by crenellation, with 16 living units and two synagogues—one Ashkenazi, one Sephardi.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 14 · confirmed
+- **c30** לפי Hadassah Magazine, משכנות שאננים קבעה ב-1860 תקדים להתרחבות יהודית, ואחריה הוקמו ארבע שכונות יהודיות נוספות במשך 14 השנים הבאות.
+  - ציטוט: „The precedent for Jewish expansion was set in 1860, with Mishkenot Sha’ananim, followed by four other Jewish neighborhoods established over the next 14 years.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 6 · confirmed
+- **c50** לפי Times of Israel, מונטיפיורי הוכתר לאביר בידי המלכה ויקטוריה ב-1838 וקיבל תואר ברון שמונה שנים אחר כך, לאות הוקרה על שירותיו ההומניטריים.
+  - ציטוט: „Montefiore, who was knighted by Queen Victoria in 1838, was granted a baronetcy eight years later in recognition of his humanitarian services.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 11 · confirmed
+- **c11** לפי אתר All About Jerusalem, ירושלים הייתה עיר מבוצרת וצפופה בשטח של קמ"ר אחד ובה כ-25,000 תושבים.
+  - ציטוט: „Jerusalem was a fortified, one square Km, cramped city with about 25,000 people.“
+  - [All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim](https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/) · שורה 3 · confirmed
+- **c7** לפי Hadassah Magazine, ב-1860 חיו בעיר העתיקה בירושלים כ-18,000 איש: כ-8,000 יהודים, 6,000 מוסלמים ו-4,000 נוצרים.
+  - ציטוט: „By 1860, approximately 18,000 people lived in Jerusalem’s Old City—around 8,000 Jews, 6,000 Muslims and 4,000 Christians.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 5 · confirmed
+- **c8** לפי Hadassah Magazine, תנאי הצפיפות בעיר העתיקה היו קשים: תושבים רבים חיו בעוני, התברואה הייתה לקויה ותמותת הילדים גבוהה.
+  - ציטוט: „Many residents lived in poverty, sanitation was poor and child mortality was high.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 5 · confirmed
+- **c10** לפי בלוג ב-Times of Israel, באמצע המאה ה-19 חצי מאוכלוסיית ירושלים היה יהודי, עני מאוד וסבל מתנאי תברואה גרועים ביותר.
+  - ציטוט: „Half the Jerusalem population then was Jewish, very poor and suffering from appalling sanitary conditions.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 10 · confirmed
+- **c44** לפי ה-Jewish Chronicle, מונטיפיורי הבחין בעוני הנורא של קהילה שהייתה תלויה מדי בתרומות מהתפוצות, והחליט לעשות משהו בנדון.
+  - ציטוט: „And Montefiore noted the terrible poverty of a community too dependent on diaspora hand-outs, consumed by a life of learning and prayer.“
+  - [The Jewish Chronicle, How the holy city was regenerated](https://www.thejc.com/life/books/how-the-holy-city-was-regenerated-s8rhhva0) · שורה 8 · confirmed
+- **c48** לפי Aish, יהודה טורו מת בניו אורלינס ב-18 בינואר 1854, שבועיים אחרי שכתב את צוואתו.
+  - ציטוט: „Judah Touro died two weeks after writing his will in New Orleans on January 18, 1854 (18 Tevet).“
+  - [Aish, The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 51 · confirmed
+- **c47** לפי Aish, הורשותיו של טורו היו באותה עת הגדולות ביותר שהותיר אזרח אמריקאי למוסדות צדקה.
+  - ציטוט: „Touro's bequests were, at that time, the largest ever left by an American citizen to charitable institutions.“
+  - [Aish, The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 43 · confirmed
+- **c15** לפי Aish, טורו ייעד 50,000 דולר ליהודים עניים בארץ ישראל ומינה את גרשום קורשידט למנהל משותף של הכסף יחד עם סר משה מונטיפיורי.
+  - ציטוט: „Touro earmarked $50,000 for poor Jews in Palestine and assigned Kursheedt co-executor with Sir Moses Montefiore of this bequest.“
+  - [Aish, The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 46 · confirmed
+- **c41** לפי Aish, כמנהל צוואתו של יהודה טורו החליט מונטיפיורי להשתמש בעזבון למימון פרויקטים של יישוב יהודי למגורים בארץ ישראל.
+  - ציטוט: „As the designated executor of Judah Touro’s will, he decided to use the estate to fund projects of Jewish residential settlement in Eretz Yisrael.“
+  - [Aish, Sir Moses Montefiore: A Brief History](https://aish.com/sir-moses-montefiore-a-brief-history/) · שורה 28 · confirmed
+- **c66** לפי Times of Israel, ב-1855 ערך מונטיפיורי את ביקורו הרביעי בירושלים, ובכסף שהותיר טורו החל לחפש קרקע לבית חולים ליהודי ירושלים.
+  - ציטוט: „In 1855, he paid his fourth visit to Jerusalem, traveling in a large black carriage and setting up his tent near the Old City Walls“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 19 · confirmed
+- **c19** לפי Aish, השניים תכננו תחילה לבנות בית חולים, אך כשחזרו ב-1857 גילו שמשפחת רוטשילד כבר בנתה אחד, והחליטו לבנות דיור לעניי ירושלים.
+  - ציטוט: „Initially, they had planned to use the funds to build a hospital, but upon returning to Israel in 1857, they discovered that the Rothschild family had already constructed one.“
+  - [Aish, The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 46 · confirmed
+- **c17** לפי בלוג ב-Times of Israel, מונטיפיורי רכש את הקרקע ממערב לעיר העתיקה תמורת 1,000 סובריינים אנגליים מזהב מאחמד דוז'דר אגא.
+  - ציטוט: „to purchase land for 1000 Gold English Sovereigns from Ahmed Duzhdar Aga whom he had known for many years, just to the west of the Old City.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 9 · confirmed
+- **c18** לפי אתר Beinharim Tours, מונטיפיורי קנה את הקרקע ב-1855 ממושל ירושלים העות'מאני אחמד אגא דיזדר.
+  - ציטוט: „Montefiore bought the land from the Ottoman Governor of Jerusalem, Ahmad Agha Dizdar in 1855.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 283 · confirmed
+- **c20** לפי Times of Israel, בית החולים לא נבנה מעולם, והקרקע הפכה למקום השכונה היהודית המודרנית הראשונה מחוץ לחומות העיר העתיקה.
+  - ציטוט: „Although the hospital was never built, the land became the locale for the first modern Jewish neighborhood outside of the Old City walls.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 19 · confirmed
+- **c21** לפי Times of Israel, מונטיפיורי הניח ב-1857 את אבן הפינה למשכנות שאננים.
+  - ציטוט: „Montefiore laid the cornerstone for this neighborhood — Mishkenot Sha’ananim — in 1857.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 20 · confirmed
+- **c23** לפי Times of Israel, עד 1860 הושלם המבנה הראשון במשכנות שאננים, ובו 28 דירות בנות חדר וחצי.
+  - ציטוט: „By 1860, the first structure in Mishkenot Sha’ananim was complete. It contained 28 one-and-a-half room apartments.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 23 · confirmed
+- **c25** לפי Hadassah Magazine, השכונה כללה חומה מגינה, מקווה ותברואה מהפכנית לזמנה: בור מים עם משאבת ברזל ושירותים משותפים.
+  - ציטוט: „The neighborhood included a protective wall, mikveh and, for that time, revolutionary sanitation consisting of a water cistern with an iron water pump and communal outhouses.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 14 · confirmed
+- **c26** לפי אתר Beinharim Tours, מונטיפיורי בנה סביב משכנות שאננים חומה שאפשר היה לנעול בלילה.
+  - ציטוט: „Montefiore had a wall built around Mishkenot Shaananim, that could be locked at night.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 283 · confirmed
+- **c4** לפי אתר All About Jerusalem, מונטיפיורי לא רצה להשאיר את ההשקעה ריקה, ולכן שילם ליהודים שהסכימו לגור בשכונה ובנה שער חזק למתחם.
+  - ציטוט: „Montefiore, not wanting to leave his investment empty was left with one option; pay off the Jews that were willing to come and live in the neighborhood and build a strong gate for the compound.“
+  - [All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim](https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/) · שורה 5 · confirmed
+- **c45** לפי אתר Beinharim Tours, התושבים הראשונים של משכנות שאננים היו יהודים עניים ושומרי מצוות.
+  - ציטוט: „At first, the inhabitants were poor, religiously observant Jews.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 283 · confirmed
+- **c46** לפי אתר All About Jerusalem, על התושבים הוטלו כללים, ובהם אמירת תפילות יומיות לטובת הנדיב יהודה טורו ושמירה על כללי היגיינה מוגדרים.
+  - ציטוט: „The dwellers in return had rules and regulations like having to recite daily prayers for their benefactor, Judah Touro, and had to keep specific hygiene rules.“
+  - [All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim](https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/) · שורה 6 · confirmed
+- **c12** לפי אתר All About Jerusalem, מונטיפיורי חיכה לשווא שיהודים יעברו לשכונה, כי היהודים היססו וראו בה ניסיון התאבדות.
+  - ציטוט: „Montefiore waited in vain since the Jews were reluctant to move in and saw the neighborhood as a suicide attempt!“
+  - [All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim](https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/) · שורה 4 · confirmed
+- **c3** לפי אתר Beinharim Tours, כדי לעודד התיישבות שילמו לאנשים כדי שיעברו לגור במשכנות שאננים.
+  - ציטוט: „To encourage resettlement, people were even paid to move into Mishkenot Shaananim.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 283 · confirmed
+- **c2** לפי בלוג ב-Times of Israel, התושבים היססו לעבור לשם, אף שסר משה מונטיפיורי הציע להם לירה שטרלינג כדי שייכנסו.
+  - ציטוט: „They were initially reluctant even though Sir Moses offered them a pound sterling to move in!“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 10 · confirmed
+- **c62** לפי Hadassah Magazine, אישים דתיים וחזוניים עודדו את התושבים לצאת מהחומות כדי לשפר את תנאי החיים ובעיקר כדי להחיש את הגאולה.
+  - ציטוט: „Visionaries and religious figures encouraged residents to move outside the walls of the Old City to improve living conditions and, above all, to hasten the geulah“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 6 · confirmed
+- **c27** לפי Hadassah Magazine, בזמן מגפת הכולרה ב-1865 תושבי משכנות שאננים לא נדבקו, בזכות התנאים התברואתיים הטובים יותר והריחוק היחסי.
+  - ציטוט: „During the 1865 cholera pandemic, residents of Mishkenot Sha’ananim did not contract the disease because of the more sanitary conditions and relative remoteness.“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 15 · confirmed
+- **c28** לפי Times of Israel, ב-1866, בעת מגפת כולרה בעיר העתיקה, התושבים החליטו ששודדים וחיות פראיות פחות מסוכנים מהכולרה, והחלו לגור במשכנות שאננים באופן קבוע.
+  - ציטוט: „But that year, the residents apparently decided that robbers and wild animals were less menacing than the deadly cholera, and finally began to reside full time outside the Old City walls.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 27 · confirmed
+- **c31** לפי בלוג ב-Times of Israel, מונטיפיורי החליט לאפשר ליהודים לטחון תבואה ולייצר קמח משלהם בעזרת טחנת רוח שנבנתה מכספי עזבון טורו.
+  - ציטוט: „Sir Moses also decided to enable the Jews to grind grain and produce their own flour by building a windmill using money from the Touro bequest.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 11 · confirmed
+- **c69** לפי Times of Israel, מונטיפיורי הקים טחנת רוח מודרנית בגובה 18 מטרים לטחינת תבואה לקמח.
+  - ציטוט: „Afterwards, Montefiore erected an 18-meter-high ultra-modern windmill for grinding grain into flour.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 22 · confirmed
+- **c33** לפי בלוג ב-Times of Israel, מונטיפיורי שכר ב-1855 את חברת הנגרים-בוני הטחנות האחים הולמן מקנטרברי לתכנן ולבנות את הטחנה בסגנון קנטי תמורת 1,450 לירות שטרלינג.
+  - ציטוט: „In 1855 Sir Moses appointed the specialist mill-wright firm of Holman Brothers of Canterbury, Kent (previously of Ramsgate) to design and build the windmill in the style of Kentish mills for the sum of £1450.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 12 · confirmed
+- **c32** לפי בלוג ב-Times of Israel, אבן הפינה לבניית מגדל הטחנה הונחה ב-5 במאי 1857.
+  - ציטוט: „Construction of the mill tower started and the first stone was laid on 5th May 1857.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 12 · confirmed
+- **c37** לפי בלוג ב-Times of Israel, הטחנה גרמה לצרות עם התושבים המקומיים, משום שעד אז ייצור הקמח היה מונופול ערבי בטחנות המונעות בסוסים.
+  - ציטוט: „The mill caused some trouble with the locals as until then flour production was an Arab monopoly using horse-powered mills.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 15 · confirmed
+- **c67** לפי אתר All About Jerusalem, הטחנה התקלקלה במהרה ואיש לא טרח לתקנה, מאחר שמנוע הקיטור שהגיע לירושלים היה יעיל בהרבה.
+  - ציטוט: „But the machine soon broke down and no one bothered to fix it since the steam engine arrived in Jerusalem and it was much more productive.“
+  - [All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim](https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/) · שורה 7 · confirmed
+- **c68** לפי בלוג ב-Times of Israel, ערב עזיבת הבריטים ב-1948 הקימה ההגנה עמדה צבאית עם צלפים ומקלע בראש הטחנה.
+  - ציטוט: „The Hagana (Jewish defence force) installed a military post with snipers and a machine gun at the top of the mill.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 18 · confirmed
+- **c38** לפי בלוג ב-Times of Israel, בין 2008 ל-2012 שיקם קרן ירושלים את טחנת הרוח לפעולה מלאה, בשיתוף ארגון "נוצרים למען ישראל" ההולנדי.
+  - ציטוט: „Between 2008- 2012, in association with the Dutch-based “Christians for Israel” (C4I) charity, the Jerusalem Foundation restored the windmill to full working order“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 24 · confirmed
+- **c49** לפי בלוג ב-Times of Israel, טחנת מונטיפיורי הפכה עם הזמן לאייקון היסטורי ואמנותי, המופיע בסיפורים ובשירה ובשטרות, מטבעות ובולים ישראליים.
+  - ציטוט: „it has gradually morphed into a valued historical and artistic icon. It features in stories and poetry and provides images for Israeli banknotes, coins, and stamps.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 19 · confirmed
+- **c53** לפי Times of Israel, ב-1892 נוספו בנייני מגורים למתחם, שנקרא ימין משה לכבוד מונטיפיורי.
+  - ציטוט: „In 1892, more buildings were added to the property in a complex that was named Yemin Moshe in honor of the great man.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 29 · confirmed
+- **c55** לפי Hadassah Magazine, התושבים נשארו במשכנות שאננים יותר מ-80 שנה ועזבו רק ב-1948, עם פרוץ מלחמת העצמאות.
+  - ציטוט: „They remained for more than 80 years, only abandoning the area in 1948 after the start of the War of Independence“
+  - [Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026](https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/) · שורה 15 · confirmed
+- **c59** לפי אתר Beinharim Tours, אחרי מלחמת ששת הימים שיקמה ממשלת ישראל את המבנים ההיסטוריים של השכונה.
+  - ציטוט: „After several years, the Israeli government restored the neighborhood’s historic buildings and rehabilitated Mishkenot Shaananim.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 287 · confirmed
+- **c60** לפי אתר Beinharim Tours, ב-1973 שופץ המבנה הגדול ונפתח כבית הארחה לאמנים, סופרים ומוזיקאים.
+  - ציטוט: „In 1973, the larger Mishkenot Shaananim building was renovated and opened as a guesthouse for artists, authors, and musicians.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 289 · confirmed
+- **c40** לפי Times of Israel, מונטיפיורי צבר הון בבורסה הבריטית בעודו צעיר מאוד.
+  - ציטוט: „Tall and dignified, Montefiore made a fortune in the British stock market while still a very young man.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 10 · confirmed
+- **c51** לפי האיחוד האורתודוקסי, יום הולדתו ה-100 של מונטיפיורי צוין כחג בקהילות רבות.
+  - ציטוט: „His100th birthday was observed as a holiday in many communities.“
+  - [Orthodox Union, Sir Moses Montefiore](https://ou.org/judaism-101/bios/leaders-in-the-history-of-the-state-of-israel/sir-moses-montefiore) · שורה 14 · confirmed
+- **c52** לפי בלוג ב-Times of Israel, נראה שיהודה טורו עצמו לא הונצח כראוי.
+  - ציטוט: „Judah Touro himself does not seem to have been commemorated adequately.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 9 · confirmed
+- **c54** לפי Times of Israel, בפברואר 1948 תקפו כוחות ערביים את השכונה בהתקפה גדולה; ההתקפה נהדפה, אך רוב התושבים נטשו את בתיהם.
+  - ציטוט: „Indeed, in February of 1948, Arab forces staged a massive attack on the neighborhood. Although the Arabs were repulsed, most of the inhabitants abandoned their homes and moved to safer ground.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 32 · confirmed
+- **c56** לפי Times of Israel, אחרי 1948 תנאי המחיה בשכונה הידרדרו במהירות, ובשל צלפים ירדנים היא הפכה לשכונת עוני.
+  - ציטוט: „Living conditions deteriorated rapidly, and, with Jordanian snipers constantly menacing the neighborhood, Yemin Moshe turned into a slum.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 34 · confirmed
+- **c57** לפי Times of Israel, העולים מטורקיה ומעירק שהוכנסו לשכונה אחרי 1967 לא קנו את הבתים ולא נרשמו כבעליהם.
+  - ציטוט: „Unfortunately, as newcomers to the country, the Turkish and Iraqi immigrants had been naive; they had neither bought the houses nor registered themselves as owners.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 35 · confirmed
+- **c58** לפי Times of Israel, בשל כך הוצע לתושבים הללו פיצוי נמוך להחריד והם נשלחו לאזורים פחות רצויים בעיר.
+  - ציטוט: „As a result, they were offered pitifully low compensation and sent to other far less desirable areas the city.“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · שורה 35 · confirmed
+- **c24** לפי אתר Rosen Hebrew School, משכנות שאננים כללה 20 יחידות מגורים ושני בתי כנסת.
+  - ציטוט: „Mishkenot Sha’ananim consisted of 20 residential units and two synagogues.“
+  - [Rosen Hebrew School, The first Jewish Neighborhood](https://rosenhebrewschool.com/articles/the-first-jewish-neighborhood/) · שורה 6 · confirmed
+- **c34** לפי בלוג ב-Times of Israel, הטחנה פעלה כ-16 שנים עד שחדלה לפעול בסביבות 1876.
+  - ציטוט: „The mill operated for about 16 years until it ceased to function around 1876.“
+  - [Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story](https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/) · שורה 16 · confirmed
+- **c35** לפי Aish, טחנת הרוח פעלה כ-19 שנים והיא היום ציון דרך אהוב.
+  - ציטוט: „It operated for about nineteen years and is today a beloved landmark.“
+  - [Aish, Sir Moses Montefiore: A Brief History](https://aish.com/sir-moses-montefiore-a-brief-history/) · שורה 28 · confirmed
+- **c36** לפי אתר Beinharim Tours, טחנת הרוח פעלה מ-1857 עד 1878 ואז הוזנחה ונעזבה.
+  - ציטוט: „The windmill operated from 1857 until 1878 before being neglected and abandoned.“
+  - [Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim](https://www.beinharimtours.com/mishkenot-shaananim/) · שורה 289 · confirmed
+- **c42** לפי Aish, מונטיפיורי מימן את היישוב היהודי הראשון למגורים מחוץ לחומות ירושלים, משכנות שאננים.
+  - ציטוט: „He funded the very first Jewish residential settlement outside the walled city in Jerusalem, known as Mishkenot Sha’ananim.“
+  - [Aish, Sir Moses Montefiore: A Brief History](https://aish.com/sir-moses-montefiore-a-brief-history/) · שורה 28 · confirmed
+- **c-aud-20261127-1** Times of Israel: 18 מטרים
+  - ציטוט: „Montefiore erected an 18-meter-high ultra-modern windmill“
+  - [Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim](https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** האיחוד האורתודוקסי: 15 מטרים
+  - ציטוט: „Fifteen meters high, the windmill was the tallest structure in Jerusalem“
+  - [Orthodox Union, Wind in the Sails](https://www.ou.org/life/israel/wind-in-the-sails/) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Hadassah Magazine, The First Jewish Neighborhoods Beyond the Old City, 27.4.2026 · press · https://www.hadassahmagazine.org/2026/04/27/the-first-jewish-neighborhoods-beyond-the-old-city/
+- **src2** Orthodox Union, Sir Moses Montefiore · organisation · https://ou.org/judaism-101/bios/leaders-in-the-history-of-the-state-of-israel/sir-moses-montefiore
+- **src3** The Jewish Chronicle, How the holy city was regenerated · press · https://www.thejc.com/life/books/how-the-holy-city-was-regenerated-s8rhhva0
+- **src4** Beinharim Tours, The Historic Neighborhood of Mishkenot Sha'ananim · press · https://www.beinharimtours.com/mishkenot-shaananim/
+- **src5** Times of Israel, Tranquil dwellings: The story of Mishkenot Sha'ananim · press · https://www.timesofisrael.com/tranquil-dwellings-the-story-of-mishkenot-shaananim/
+- **src6** All About Jerusalem, The Peaceful Habitation: Mishkenot Sha'ananim · press · https://allaboutjerusalem.com/the-peaceful-habitation-mishkenot-shaananim/
+- **src7** Times of Israel blogs, Montefiore's Jerusalem Windmill - the full story · press · https://blogs.timesofisrael.com/montefiores-jerusalem-windmill-the-full-story/
+- **src8** Aish, The Unknown Story of Judah Touro · press · https://aish.com/the-unknown-story-of-judah-touro/
+- **src9** Aish, Sir Moses Montefiore: A Brief History · press · https://aish.com/sir-moses-montefiore-a-brief-history/
+- **src10** Rosen Hebrew School, The first Jewish Neighborhood · press · https://rosenhebrewschool.com/articles/the-first-jewish-neighborhood/
+- **src9001** Orthodox Union, Wind in the Sails · organisation · https://www.ou.org/life/israel/wind-in-the-sails/
+
+## תמונות (22)
+
+- **m1** מבט על מבנה משכנות שאננים: גג שטוח עם מעקה מסוייף וגינה בחזית, ושכונות ירושלים ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240020.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m2** עמוד ברזל יצוק עם כיתוב באנגלית על היצרן, מפרטי המבנה של משכנות שאננים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240026.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m3** מעקה מסוייף של מבנה משכנות שאננים, ומאחוריו נראית כנסיית הדורמיציון על הר ציון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240018.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m4** שלט אבן בצורת מגן דוד עם כתובת בעברית, "משכנות שאננים", על קיר המבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_1001.JPG · Wikimedia Commons · קרדיט: Sir kiss · רישיון: Public domain
+- **m5** אכסדרה מקורה עם עמודי ברזל יצוק וקשתות מעוטרות לאורך קיר אבן עם חלונות מקומרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240024.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m6** חזית אבן עם ארבע דלתות עץ כהות ומעקה מתכת במדרגות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240023.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m7** דלת עץ מקומרת בקיר אבן, ולצדה עמוד ברזל מעוטר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240028.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m9** חזית אבן עם חלונות מקומרים ומסורגים, ומעליה מעקה מסוייף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_P5240027.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m10** מבט מרחוק על בתי השכונה ועל טחנת הרוח בין עצי ברוש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Sha%27ananim_DSCN0756a.JPG · Wikimedia Commons · קרדיט: Meir Feder · רישיון: CC BY-SA 3.0
+- **m11** חומת משכנות שאננים מוארת בלילה, עם מעקה מסוייף ושלט בצורת מגן דוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishkenot_Shaananim_Night.jpg · Wikimedia Commons · קרדיט: Ariel Gera אריאל גרא · רישיון: CC BY-SA 4.0
+- **m17** דיוקן של משה מונטיפיורי בפרופיל, בתוך מסגרת סגלגלה עם סמל משפחתי וחתימתו
+  - מקור: https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Jewish_Encyclopedia_e11_271-0.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m19** איור של מונטיפיורי הזקן יושב בכורסה בחדרו
+  - מקור: https://commons.wikimedia.org/wiki/File:Il_filantropo_centenario_Mos%C3%A8_Montefiore.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m20** הדפס דיוקן של משה מונטיפיורי עם כיתוב בעברית וחתימתו
+  - מקור: https://commons.wikimedia.org/wiki/File:JMS_149.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 4.0
+- **m22** דף הוקרה מודפס עם דיוקנו של מונטיפיורי ופסוקי ברכה בעברית, מ-1863
+  - מקור: https://commons.wikimedia.org/wiki/File:Montefiore_eml%C3%A9klap_a_pesti_zsid%C3%B3_Muzeum_birtok%C3%A1ban_%281863%29.jpg · Wikimedia Commons · קרדיט: UnknownUnknown , הק' יצחק בן הישיש ר' מרדכי לייב ליק..בער מפאפא · רישיון: Public domain
+- **m23** סמל משפחת מונטיפיורי על לוחית מצוירת: אריה, צבי וסיסמה באנגלית
+  - מקור: https://commons.wikimedia.org/wiki/File:Montefiore%27s_flag.JPG · Wikimedia Commons · קרדיט: Sir kiss · רישיון: Public domain
+- **m25** דיוקן שמן של משה מונטיפיורי הקשיש בכובע שחור, 1881
+  - מקור: https://commons.wikimedia.org/wiki/File:Moses_Montefiore_1881.jpg · Wikimedia Commons · קרדיט: Henry Weigall · רישיון: Public domain
+- **m26** דיוקן של מונטיפיורי בפרופיל בגיל מבוגר, בגוון חום
+  - מקור: https://commons.wikimedia.org/wiki/File:Moses_Montefiore_in_the_age_of_86.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m29** שער שכונת אוהל משה בירושלים, עם לוחות אבן וכתובת הוקרה למונטיפיורי
+  - מקור: https://commons.wikimedia.org/wiki/File:Sign_at_the_entrance_gate_to_the_Ohel_Moshe_neighborhood_in_Jerusalem.jpg · Wikimedia Commons · קרדיט: Korenn · רישיון: CC BY-SA 4.0
+- **m30** תחריט של מונטיפיורי הזקן יושב בכיסא, מתוך ספר משנת 1886
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Jews_in_ancient%2C_mediaeval_and_modern_times_%281886%29_%2814758926436%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+- **m32** טחנת הרוח של מונטיפיורי בירושלים מקרוב, עם כנפיים לבנות וגוף אבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Montefiore_windmill_%2814312817413%29.jpg · Wikimedia Commons · קרדיט: Russ · רישיון: CC BY 2.0
+- **m33** טחנת הרוח בירושלים מלמטה, בין עצי ברוש, אחרי השחזור של 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Windmill_2012-3.jpg · Wikimedia Commons · קרדיט: User:Ranbar · רישיון: CC BY-SA 3.0
+- **m36** טחנת הרוח מבעד לעצי ברוש וזית, ושביל מרוצף בחזית
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem%2C_Israel_-_panoramio.jpg · Wikimedia Commons · קרדיט: Валерий Дед · רישיון: CC BY 3.0
+
+## סרטונים (5)
+
+- **m12** סרוגים מספרים על החומות, העוני ומונטיפיורי ועל השכונה הראשונה מחוץ לחומות ירושלים. · https://www.youtube.com/watch?v=xi_C9CALHGI · סרוגים
+- **m13** KolHaMakom מספרים איך משכנות שאננים הפכה מאזור עוני מבודד לאתר יוקרתי בירושלים. · https://www.youtube.com/watch?v=CYUjoU1v0oI · KolHaMakom
+- **m14** פרק על משכנות שאננים, מחזונו של משה מונטיפיורי ועד שכונת יוקרה. · https://www.youtube.com/watch?v=FEac-B-x8aY · Oren Gutman
+- **m15** סיור של Israel is Beautiful בקהילה היהודית הראשונה של ירושלים מחוץ לחומות העיר העתיקה. · https://www.youtube.com/watch?v=ATOISp08n3Y · Israel is Beautiful
+- **m16** סיפורה של משכנות שאננים, השכונה היהודית הראשונה מחוץ לחומות ירושלים. · https://www.youtube.com/watch?v=eMyRTOiN2xA · The Holy Land, by Zahi Shaked
+
+## מחלוקות (7)
+
+- כמה אנשים חיו בירושלים?
+  - Hadassah Magazine: ב-1860 חיו בעיר העתיקה כ-18,000 איש ‹c7›
+  - All About Jerusalem: בעיר חיו כ-25,000 תושבים ‹c11›
+- באיזו שנה נרכשה הקרקע?
+  - האיחוד האורתודוקסי ו-Beinharim Tours: ב-1855 ‹c6, c18›
+  - Hadassah Magazine: ב-1856 ‹c14›
+- כמה יחידות מגורים היו בשכונה?
+  - Hadassah Magazine: 16 יחידות מגורים ‹c22›
+  - Rosen Hebrew School: 20 יחידות מגורים ‹c24›
+  - Times of Israel: 28 דירות בנות חדר וחצי במבנה הראשון ‹c23›
+- באיזו שנה הייתה מגפת הכולרה?
+  - Hadassah Magazine: ב-1865 ‹c27›
+  - Times of Israel: ב-1866 ‹c28›
+- כמה זמן פעלה טחנת הרוח?
+  - בלוג ב-Times of Israel: כ-16 שנים, עד סביבות 1876 ‹c34›
+  - Aish: כ-19 שנים ‹c35›
+  - Beinharim Tours: מ-1857 עד 1878 ‹c36›
+- מי מימן את השכונה?
+  - לפי Aish, מונטיפיורי מימן את משכנות שאננים, היישוב היהודי הראשון למגורים מחוץ לחומות ירושלים. ‹c42›
+  - ה-Jewish Chronicle ו-Beinharim Tours: הבתים נבנו מכספי עזבון יהודה טורו ‹c43, c63›
+- מה גובהה של טחנת הרוח?
+  - Times of Israel: 18 מטרים ‹c-aud-20261127-1›
+  - האיחוד האורתודוקסי: 15 מטרים ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- המקורות לא מפרטים כמה תושבים קיבלו תשלום ולכמה זמן
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): עד איזו שנה ביקר מונטיפיורי בארץ? · https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montefiore,_Sir_Moses_Haim
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://israeled.org/timeline/the-mishkenot-shaananim-neighborhood-of-jerusalem-is-develop
+- מחלוקת שנרשמה במחקר: מספר יחידות הדיור: 16 לפי חלק מהמקורות, 20 לפי אחרים ו-28 דירות של חדר וחצי לפי אחרים.
+- מחלוקת שנרשמה במחקר: סכום עיזבון טורו מדווח כ-50,000 או 60,000 דולר.
+- מחלוקת שנרשמה במחקר: המקורות חלוקים בשאלה כמה קרדיט מגיע לטורו ולקורשיד לעומת מונטיפיורי.
+- מחלוקת שנרשמה במחקר: לא נמצאו בתוצאות סכומי התשלום או מספר מי שקיבלו אותו; גם אישור ראשוני (מכתבי מונטיפיורי או יומניו) לא נמצא.
+- מחלוקת שנרשמה במחקר: מקורות מציינים שהמתחם התמלא לגמרי רק בסביבות 1866, לאחר מגפה בעיר העתיקה.

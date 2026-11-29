@@ -1,0 +1,363 @@
+# דף מידע: חיסוני הכולרה והדבר של האפקין בהודו
+
+`waldemar-haffkine-cholera-plague-vaccines` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (88)
+
+- **c1** ולדמר מרדכי האפקין נולד באודסה שבאוקראינה ב-15 במרץ 1860 לאהרון ולרוזלי (לבית לנדסברג) חבקין.
+  - ציטוט: „Waldemar Mordecai Wolff Haffkine (Russian name Chavkin) was born in Odessa, Ukraine on 15 March 1860 to Aaron and Rosalie (born Landsberg) Chavkin“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 2 · confirmed
+- **c2** משפחת חבקין הייתה משפחה יהודית של סוחרים, משכילה בתרבות המערב.
+  - ציטוט: „The Chavkin family were Jewish merchants, educated in Western culture.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 2 · confirmed
+- **c67** ב-1925, כהוקרה, ממשלת בומביי שינתה את שם המעבדה למכון האפקין.
+  - ציטוט: „In 1925 in tribute to the great bacteriologist, the Bombay Government renamed the laboratory as the Haffkine Institute.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 2 · confirmed
+- **c10** ב-9 ביולי 1892 דיווח האפקין באגודת הביולוגיה בפריז שהזרקת חיידקי כולרה מוחלשים ואחריה מוגברים חיסנה שרקנים מפני הכולרה.
+  - ציטוט: „an inoculation of attenuated cholera vibrios, followed later by exalted cholera vibrios, immunized guinea pigs against a lethal attack of Asiatic cholera“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 4 · confirmed
+- **c11** החסינות שנצפתה בבעלי חיים שונים נתנה להאפקין סיבה להאמין שהחיסונים יהיו יעילים בבני אדם, והוא התחסן בעצמו.
+  - ציטוט: „The immunity acquired by animals of different genera and species gave Haffkine the reason to believe that his vaccines would be effective in man. He proceeded to be inoculated.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 4 · confirmed
+- **c16** האפקין הגיע להודו במרץ 1893; הוא קיווה להתחיל בקלקוטה, אך הכולרה לא הייתה שם בעיה באותה עת והוא נתקל בהתנגדות מקומית.
+  - ציטוט: „Waldemar Haffkine arrived in India in March 1893. He had hoped to start his inoculations in Calcutta; cholera was not a problem at the time and he met local opposition to his plans.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 6 · confirmed
+- **c26** האפקין דיווח שחיסן יותר מ-42,000 איש בהודו בין אפריל 1893 לסוף יולי 1895.
+  - ציטוט: „he had inoculated over 42,000 persons; detailed records had been made.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c29** בסוף ספטמבר 1896 הגיעה מגפת הדבר לבומביי.
+  - ציטוט: „In late September 1896, the plague reached Bombay. Haffkine was now back in Calcutta“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c30** ממשלת הודו, שהתרשמה מחיסון הכולרה, ביקשה מהאפקין לנסוע לבומביי ולפתח חיסון דומה נגד הדבר.
+  - ציטוט: „the Government of India, impressed by the anticholera vaccine, requested Haffkine to go to Bombay to devise, if possible, a similar vaccine“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c68** בין 1897 ל-1925 נשלחו מבומביי 26 מיליון מנות מחיסון הדבר של האפקין.
+  - ציטוט: „Between 1897 and 1925, 26 million doses of Haffkine's anti-plague vaccine were sent out from Bombay.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 56 · confirmed
+- **c3** בימי אי-שקט פוליטי, דיכוי ופוגרומים אנטישמיים, האפקין הפך לפעיל פוליטי וחבר בליגת ההגנה העצמית של אודסה.
+  - ציטוט: „These were times of political unrest leading to repression and antisemitic pogroms. Haffkine became a political activist and member of the Odessa League of Self Defence.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 2 · confirmed
+- **c5** כשסיים לימודי זואולוגיה באוניברסיטת אודסה ב-1884, נמנעה ממנו משרת פרופסור משום שהיה יהודי.
+  - ציטוט: „his reward was to be barred from taking up a professorship there because he was a Jew“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 19 · confirmed
+- **c4** הוצעה לו משרת הוראה באוניברסיטה בתנאי שיתנצר לכנסייה הרוסית-אורתודוקסית, והוא סירב.
+  - ציטוט: „Haffkine was then offered a teaching position at the university on the condition that he convert to the Russian Orthodox Church, which he refused to do.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 9 · confirmed
+- **c6** ב-1889 מצ'ניקוב, שעבד במכון פסטר, הציע לו את המשרה הפנויה היחידה שם, ספרן.
+  - ציטוט: „In 1889 Metchnikoff, who was working at the Pasteur Institute, offered him the only position vacant there—that of librarian.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 9 · confirmed
+- **c7** ניסיון החיסון נגד כולרה של פראן בברצלונה לא אומץ במדינות אחרות והופסק בספרד.
+  - ציטוט: „The procedure was therefore not adopted in other countries and was discontinued in Spain.“
+  - [Wellcome Collection / Internet Archive, כתב עת או ספר מן התקופה על האפקין](https://archive.org/download/b3134995x/b3134995x.pdf) · שורה 46 · confirmed
+- **c8** האפקין התעניין בפיתוח חיסון יעיל נגד כולרה אסיאתית בבני אדם.
+  - ציטוט: „Haffkine became interested in developing an effective vaccine against Asiatic cholera in man.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 4 · confirmed
+- **c9** האפקין גילה שבמעברים חוזרים של חיידקי הכולרה דרך חלל הצפק של שרקנים אפשר לקבל תרבית בעלת אלימות מוגברת.
+  - ציטוט: „Haffkine discovered that by repeated passages of Asiatic cholera bacilli through the peritoneal cavity of guinea pigs, he could obtain a culture of bacilli of an increased (exalted) virulence“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 4 · confirmed
+- **c12** לפי ה-BBC, ב-18 ביולי 1892 סיכן האפקין את חייו והזריק לעצמו כולרה מוחלשת.
+  - ציטוט: „On 18 July 1892, Haffkine risked his life by injecting himself with attenuated cholera.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 24 · confirmed
+- **c13** ב-1893 לורד דאפרין, שגריר בריטניה בפריז ולשעבר המשנה למלך הודו, הציע להאפקין לנסוע לבנגל.
+  - ציטוט: „Lord Frederick Dufferin, then the British ambassador in Paris and a former Viceroy of India, heard of Haffkine's situation and suggested he go to Bengal.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 25 · confirmed
+- **c14** לפי מילון הביוגרפיה המדעית, האפקין רצה תחילה לבחון את החיסון בתנאי מגפה בסיאם.
+  - ציטוט: „Haffkine then sought to test the vaccine under epidemic conditions and decided to go to Siam.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 11 · confirmed
+- **c15** מזכיר המדינה להודו אישר להאפקין לבקר בכל חלקי הודו, בתנאי שכל ההזרקות יהיו מרצון.
+  - ציטוט: „to test the value of his anticholera vaccine with the stipulation that all inoculations were to be voluntary“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 4 · confirmed
+- **c17** חלק מהקהילה הרפואית האמין שאי אפשר להשיג חסינות למחלה של מערכת העיכול באמצעות זריקה תת-עורית של חיידקים אלימים.
+  - ציטוט: „there was a body of medical opinion that believed it was impossible to obtain immunity to an intestinal- based disease by giving a subcutaneous injection of virulent microbes“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 6 · confirmed
+- **c22** לפי מילון הביוגרפיה המדעית, כשהמון זרק אבנים, האפקין הרים את חולצתו ואיפשר לרופא אחר להחדיר מזרק לצדו.
+  - ציטוט: „Haffkine quickly pulled up his shirt and allowed another doctor to plunge a hypodermic into his side.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 11 · confirmed
+- **c24** האפקין בחר לעבוד עם צוות של רופאים ועוזרים הודים ולא עם בריטים.
+  - ציטוט: „Haffkine's solution was to work with a team of Indian doctors and assistants, rather than the British“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 13 · confirmed
+- **c20** בשכונת קטאל באגאן בקלקוטה חיסן האפקין 116 מתוך כ-200 תושבים.
+  - ציטוט: „Haffkine travelled to the bustee and inoculated 116 of the 200 or so inhabitants.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 11 · confirmed
+- **c21** לאחר מכן צפה הצוות ב-10 מקרים נוספים באותה שכונה, שבעה מהם קטלניים, וכולם בקרב מי שלא חוסנו.
+  - ציטוט: „Afterwards, his small team observed 10 further cases there, seven fatal - all among the uninoculated.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 11 · confirmed
+- **c23** בניסוי בקלקוטה היו בקרב 335 בלתי מחוסנים 45 חולים ו-39 מתים, ובקרב 181 מחוסנים ארבעה חולים וארבעה מתים.
+  - ציטוט: „in 335 uninoculated there were 45 cases and 39 deaths; in 181 inoculated there were four cases and four deaths“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 6 · confirmed
+- **c25** לדברי פרופ' צ'קרבארטי, לאחר ההתנגדות הראשונית אנשים החלו לעמוד בתור בשכונות העוני של קלקוטה לחיסון, ועמדו ביום שלם.
+  - ציטוט: „after the initial resistance people began to queue in the slums in Calcutta for Haffkine's cholera vaccine, they queued for the whole day“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 14 · confirmed
+- **c18** עד סוף השנה הראשונה חוסנו כ-10,000 חיילים בריטים והודים.
+  - ציטוט: „By the end of the year, about 10,000 British and Indian troops“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 6 · confirmed
+- **c19** לפי רישומיו של האפקין, הוא חיסן כ-23,000 איש בצפון הודו באותה שנה.
+  - ציטוט: „Haffkine inoculated about 23,000 people that year in northern India, according to his own records“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 8 · confirmed
+- **c28** הסטטיסטיקאים גרינווד ויול מצאו ב-1915 שבשלוש תוצאות הירידה במספר המקרים בקרב המחוסנים תמכה בחיסון של האפקין.
+  - ציטוט: „They concluded that, in three results, the reduction in number of attacks in the inoculated relative to those in the uninoculated“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c31** בתחילה הממשלה הבריטית הקטינה את חומרת התפרצות הדבר, כדי לשמור על נמל חשוב פתוח לעסקים.
+  - ציטוט: „At first, the British government underplayed the severity of the outbreak, keen to keep a key port city open for business.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 29 · confirmed
+- **c32** הדבר השתולל בשכונות העוני הצפופות של בומביי, ושיעור התמותה ממנו היה כמעט כפול משל הכולרה.
+  - ציטוט: „the disease tore through Bombay's tightly-packed slums - its mortality rate nearly twice that of cholera - and the number of dead soared“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 29 · confirmed
+- **c33** האפקין קיבל חדר קטן ומסדרון, פקיד אחד ושלושה עוזרים בלתי מאומנים.
+  - ציטוט: „Haffkine travelled to Bombay, where he was set up in one small room and a corridor, with one clerk and three untrained assistants“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 29 · confirmed
+- **c34** ב-10 בינואר 1897 הזריק האפקין לעצמו 10 סמ"ק מהתכשיר, מנה גבוהה משמעותית מ-3 הסמ"ק שתוכננו לשימוש רחב.
+  - ציטוט: „On 10 January 1897, Haffkine injected himself with 10cc of his preparation - a significantly higher dose than the 3cc he planned to use in wider testing.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 33 · confirmed
+- **c80** המעבדה בת שני החדרים שבה פיתח האפקין לראשונה את חיסון הדבר היא כיום חלק מבית החולים KEM במומבאי.
+  - ציטוט: „The two-room lab where Haffkine first developed his plague vaccine is now part of the KEM Hospital, Mumbai.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 59 · confirmed
+- **c37** לפי ה-BBC, בקרב הלא-מטופלים היו 12 מקרים ושישה מתים, ובקרב המטופלים שני מקרים וללא מתים.
+  - ציטוט: „There were 12 cases and six deaths among the untreated and just two cases and no deaths among the treated.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 34 · confirmed
+- **c40** בניסוי בכפר אונדרה נפגעו 28 משפחות: בין 71 מחוסנים היו שמונה חולים ושלושה מתים, ובין 64 בלתי מחוסנים 27 חולים ו-26 מתים.
+  - ציטוט: „28 families had been affected: 71 of the inoculated suffered eight attacks with three deaths, while 64 untreated persons suffered 27 attacks with 26 deaths.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c39** האגא חאן, מנהיג רוחני, העמיד לרשות האפקין אכסניה והתנדב יחד עם אלפי בני קהילתו להתחסן.
+  - ציטוט: „a large lodge owned by the spiritual leader the Aga Khan, who also volunteered himself and thousands of members of his Khoja Mussulman community for inoculation“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 35 · confirmed
+- **c38** בשלושת החודשים שלאחר מכן חוסנו מעל 11,000 איש באזורים הנגועים.
+  - ציטוט: „Over 11,000 indivi- duals in the infected areas were inoculated in the next three months.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c43** ב-1897 המלכה ויקטוריה מינתה את האפקין לבן לוויה של מסדר האימפריה ההודית, וב-1899 קיבל אזרחות בריטית.
+  - ציטוט: „In 1897 Queen Victoria named him Companion of the Order of the Indian Empire, and in 1899 he applied for and was granted British citizenship.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 14 · confirmed
+- **c42** לפי אתר, ב-10 באוגוסט 1899 נמסר להאפקין באופן רשמי האחוזה בפראל שהייתה פעם מעון מושל בומביי.
+  - ציטוט: „On the 10th of August 1899, the present mansion, which was at one time the residence of the Governor of Bombay, was formally handed over to Dr. Haffkine“
+  - [Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים](https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/) · שורה 20 · confirmed
+- **c41** בדצמבר 1901 מונה האפקין למנהל הראשי של המעבדה לחקר הדבר, עם צוות של 53 איש.
+  - ציטוט: „In December 1901 Waldemar Haffkine was appointed Director-in-Chief with a staff of 53 persons.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c69** בדיקות יעילות הראו ירידה של 50% עד 85% בתמותה בקרב מחוסנים בחיסון הדבר.
+  - ציטוט: „Tests of the vaccine's efficacy showed between a 50% and 85% reduction in mortality.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 56 · confirmed
+- **c45** ב-1900 העניקה אוניברסיטת אדינבורו להאפקין את פרס קמרון בתרפיה מעשית.
+  - ציטוט: „In 1900 the University of Edinburgh, in their award of the prestigious Cameron Prize in Practical Therapeutics“
+  - [Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים](https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/) · שורה 14 · confirmed
+- **c46** ב-1909 העניק לו מכון צרפת את פרס בריאן, ההוקרה הגבוהה ביותר שלו.
+  - ציטוט: „The Institut de France awarded him the Prix Briant, its highest honor, in 1909“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 17 · confirmed
+- **c72** ב-16 במרץ 1964 הודיע משרד הדואר של ממשלת הודו על הוצאת בול הנצחה לזכר האפקין.
+  - ציטוט: „On Mar 16, 1964 The Posts & Telegraphs Department of the Government of India announced that it is a great privilege to honour the memory of this great bacteriologist“
+  - [Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים](https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/) · שורה 22 · confirmed
+- **c70** לדברי פרופ' צ'קרבארטי, האפקין היה הראשון שהביא רפואת מעבדה כזו למדינה טרופית כמו הודו.
+  - ציטוט: „Haffkine was the first person who brought that kind of laboratory medicine into a tropical country like India“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 17 · confirmed
+- **c71** לדברי האפידמיולוג לאהריה, אסור לשכוח שהאפקין יצר חיסון בר-קיימא במעבדה בת שני חדרים עם צוות קטן מאוד.
+  - ציטוט: „We should never forget that Haffkine made a viable vaccine in a two-room lab with a very small team. It is almost unbelievable.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 60 · confirmed
+- **c73** האפקין, יהודי שומר מצוות רוב חייו, הקים ב-1929 את קרן האפקין בלוזאן והוריש לה הון של 500,000 דולר.
+  - ציטוט: „in 1929 he created the Haffkine Foundation in Lausanne, bequeathing to it his fortune of $500,000“
+  - [Encyclopedia Judaica via Encyclopedia.com: Haffkine, Waldemar Mordecai](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haffkine-waldemar-mordecai) · שורה 9 · confirmed
+- **c75** האפקין השתתף באופן פעיל במאמצי ארגונים יהודיים להקים מדינה יהודית עצמאית בפלשתינה.
+  - ציטוט: „he participated actively in various Jewish organizations' efforts to create an independent Jewish state in Palestine.“
+  - [Encyclopedia Judaica via Encyclopedia.com: Haffkine, Waldemar Mordecai](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haffkine-waldemar-mordecai) · שורה 8 · confirmed
+- **c74** לפי אתר, האפקין תרם את כל רכושו וכן 300,000 דולר לקרן לעידוד כישרונות צעירים בבתי ספר דתיים יהודיים במזרח אירופה.
+  - ציטוט: „He donated all his property, as well as $ 300,000, to the Foundation for the Promotion of Young Talents of the Jewish Religious Schools of Eastern Europe.“
+  - [Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים](https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/) · שורה 17 · confirmed
+- **c78** לפי מילון הביוגרפיה המדעית, האפקין מת בלוזאן ב-25 באוקטובר 1930.
+  - ציטוט: „(b. Odessa, Russia, 15 March 1860; d. Lausanne, Switzerland, 25 October 1930)“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 5 · confirmed
+- **c79** לפי קייב פוסט, האפקין מת בלוזאן ב-26 באוקטובר 1930 בחדר מלון.
+  - ציטוט: „so a year later he moved to Lausanne, where he died on October 26, 1930, in a hotel room“
+  - [Kyiv Post, (Un)celebrated Ukrainians Who Changed the Course of History: Waldemar Haffkine](https://www.kyivpost.com/post/20498) · שורה 40 · confirmed
+- **c48** לפי ה-BBC, במרץ 1902 מתו במולקוואל 19 איש מטטנוס לאחר החיסון.
+  - ציטוט: „In March 1902, in the village of Mulkowel in Punjab, 19 people died from tetanus after being inoculated with Haffkine's vaccine.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 38 · confirmed
+- **c49** לפי הוגוד, כל המתים קיבלו חיסון מבקבוק אחד, 53N, שיצא ממעבדת בומביי 26 יום קודם.
+  - ציטוט: „all the dead had received vaccine from one bottle labelled 53N, issued from the Plague laboratory in Bombay 26 days previously“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c51** 88 האנשים האחרים שקיבלו חיסון מבקבוקים אחרים לא נפגעו.
+  - ציטוט: „and that the other 88 people who had received vaccine from other bottles were unaffected“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c61** לפי מילון הביוגרפיה המדעית, האפקין הושעה ללא שכר עוד לפני שהחלו חקירות מסודרות.
+  - ציטוט: „Haffkine was suspended without pay before proper investigations were even begun.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 15 · confirmed
+- **c62** ועדת החקירה בראשות הנשיא ג'נקינס לא כללה בקטריולוגים כלל.
+  - ציטוט: „A Commission of Inquiry was appointed, headed by Sir Lawrence Jenkins, chief justice of Bombay. None of its members were bacteriologists.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 15 · confirmed
+- **c52** הוועדה גילתה שהאפקין שינה את נוהלי הייצור שנבדקו ואושרו בעבר על ידי ועדת הדבר.
+  - ציטוט: „the Commission became aware that Haffkine had changed the production procedures that had been examined and approved by the Plague Commis- sion“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c53** הוועדה ראתה בהשמטת החומצה הקרבולית חומרה קיצונית.
+  - ציטוט: „The Commission viewed the omission of carbolic acid with extreme gravity“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 10 · confirmed
+- **c56** עוזר המזריק במולקוואל הפיל את המלקחיים על הקרקע ולא עיקר אותם כהלכה לפני פתיחת הבקבוק.
+  - ציטוט: „Narindar Singh, the assistant who opened the vaccine bottles, dropped the forceps on the ground as the stopper moved in the bottle“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 12 · confirmed
+- **c57** רונלד רוס יחד עם סימפסון פתחו בקמפיין לטהר את האפקין מאשמה באסון.
+  - ציטוט: „Ross, together with Simpson, commenced a campaign to exonerate Haffkine from blame for the disaster.“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 14 · confirmed
+- **c58** שיא הקמפיין היה מכתב ל'טיימס' ב-29 ביולי 1907, עליו חתמו עשרה בקטריולוגים בולטים.
+  - ציטוט: „The climax of the campaign to exonerate Haffkine came in a letter to The Times published on 29 July 1907 that was signed by 10 distinguished bacter- iologists“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 14 · confirmed
+- **c60** רוס כתב ב'נייצ'ר' ב-1907 שהאשמת המעבדה גרמה לדחיית החיסון בידי העם, ואולי לאובדן אלפי חיים מהדבר.
+  - ציטוט: „caused, I have been told, a sudden and wholesale rejection of the invaluable vaccine by the people, with the probable result that thousands of lives may have been lost from plague“
+  - [Nature, מכתב, 1907](https://www.nature.com/articles/075486c0) · שורה 2 · confirmed
+- **c59** רוס כתב שאם המצב לא יתוקן, הדבר יוכיח את אדישות הודו ושליטיה למדע ואת כפיות הטובה כלפי אחד מגדולי מיטיביהם.
+  - ציטוט: „it will convict India and her rulers of indifference to science, stupidity, injustice, and gross ingratitude to one of their greatest benefactors“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 14 · confirmed
+- **c63** לאחר טיהורו חזר האפקין להודו כמנהל ראשי של המעבדה הביולוגית בקלקוטה.
+  - ציטוט: „he gladly returned as director in chief of the Calcutta Biological Laboratory“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 52 · confirmed
+- **c64** לאחר חזרתו נאסר עליו לבצע ניסויים, והוא הוגבל למחקר תיאורטי.
+  - ציטוט: „he was barred from carrying out any trials, limiting him to theoretical research“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 52 · confirmed
+- **c65** לפי ה-BBC, ב-1914 בגיל 55 פרש האפקין מהשירות האזרחי ההודי ועזב את המדינה.
+  - ציטוט: „In 1914, aged 55, Haffkine retired from the Indian Civil Service and left the country.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 53 · confirmed
+- **c66** לפי מילון הביוגרפיה המדעית, ב-1915 הגיע לגיל פרישת חובה ועזב את הודו.
+  - ציטוט: „In 1915 he reached compulsory retirement age and left India“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 17 · confirmed
+- **c76** לפי אתר, האפקין היה קורבן לאנטישמיות מספר פעמים בחייו, מרוסיה הצארית ועד עבודתו בהודו הבריטית.
+  - ציטוט: „Haffkine was a victim of anti-Semitism several times in his life, from his early days in Tsarist Russia to his days of work“
+  - [Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים](https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/) · שורה 16 · confirmed
+- **c77** לפי אלי צ'רנין, לא ניכר מהארכיונים שהאפקין היה קורבן גלוי לאנטישמיות.
+  - ציטוט: „was not evident from the archives that Haffkine was overtly victimized by anti-Semitism“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 42 · confirmed
+- **c27** לפי מילון הביוגרפיה המדעית, בתוך שנתיים חוסנו 45,000 איש והתמותה מכולרה ירדה ב-70 אחוזים.
+  - ציטוט: „Within the two years 45,000 persons were inoculated, most of them twice, and the death rate from cholera was reduced by 70 percent.“
+  - [Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe) · שורה 11 · confirmed
+- **c35** לפי המאמר של הוגוד, בבית הכלא בביקולה חוסנו 154 אסירים שהתנדבו.
+  - ציטוט: „Haffkine arranged to inoculate 154 prison- ers who volunteered. Three of the inoculated men died that day“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · שורה 8 · confirmed
+- **c36** לפי ה-BBC, בבית הכלא בביקולה חיסן האפקין 147 אסירים והשאיר 172 ללא טיפול.
+  - ציטוט: „He inoculated 147 prisoners and left 172 untreated.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 34 · confirmed
+- **c50** לפי ה-BBC, בקבוק 53N הוכן 41 יום קודם במעבדת פראל.
+  - ציטוט: „All the evidence appeared to point to a fatal contamination of bottle 53N - prepared 41 days earlier at the Parel lab.“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · שורה 38 · confirmed
+- **c-aud-20261127-1** ניסיון קודם של פראן בוולנסיה לחסן נגד כולרה לא אומץ במדינות אחרות, והופסק בספרד.
+  - ציטוט: „el microbiólogo Jaime Ferrán utilizó en Valencia por vez primera en el mundo una vacuna“
+  - [Universitat de València, Exposición de medicina: microbiología (J. L. Fresquet)](https://www.uv.es/fresquet/Expo_medicina/Patologia_XIX/microbiologia.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הטענות אינן אומרות שהאפקין היה הראשון בעולם שפיתח חיסון נגד כולרה; ידוע רק שניסיון קודם של פראן בוולנסיה לא אומץ
+  - ציטוט: „el microbiólogo Jaime Ferrán utilizó en Valencia por vez primera en el mundo una vacuna“
+  - [Universitat de València, Exposición de medicina: microbiología (J. L. Fresquet)](https://www.uv.es/fresquet/Expo_medicina/Patologia_XIX/microbiologia.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** בוועדת החקירה, שבראשה עמד סר לורנס ג'נקינס, השופט הראשי של בומביי, ישב גם מייג'ור דיוויד סמפל, מנהל מכון פסטר בקסאולי.
+  - ציטוט: „and Major David Semple, RAMC, Director of the Pasteur Institute at Kasauli“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** במולקוואל שבפונג'אב מתו 19 איש מטטנוס אחרי שחוסנו נגד הדבר ב-30 באוקטובר 1902.
+  - ציטוט: „on October 30, 1902, nineteen persons were inoculated from a single bottle“
+  - [Nature, מכתב, 1907](https://www.nature.com/articles/075486c0) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** במרץ 1915, כשהגיע לגיל הפרישה, 55, עזב את השירות האזרחי ההודי ואת הודו.
+  - ציטוט: „In March 1915, having reached the minimum retirement age of 55 years“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** את עבודתו התחיל בחדר במעבדת פטיט של המכללה הרפואית גרנט בבומביי.
+  - ציטוט: „began work in a room in the Petit Laboratory of Grant Medical College“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** ב-1909 העניקה לו האקדמיה הצרפתית למדעים את פרס בריאן על הישגיו בחיסון מונע נגד כולרה ודבר.
+  - ציטוט: „In 1909 the French Academy of Sciences awarded Waldemar Haffkine“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** לפי ערך האנציקלופדיה יודאיקה שכתבה אדית לוצקר: הוא היה יהודי שומר מצוות רוב חייו
+  - ציטוט: „An observant Jew most of his life“
+  - [Encyclopedia Judaica via Encyclopedia.com: Haffkine, Waldemar Mordecai](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haffkine-waldemar-mordecai) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** לפי מאמרה של הוגוד: הוא גדל כמעט בלי חינוך דתי, ורק במרוצת השנים התמסר יותר ויותר לדת היהודית
+  - ציטוט: „His upbringing had been without much religious training but increasingly he became devoted to the Jewish religion“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-10** לפי ה-BBC: בשנותיו המאוחרות התמסר לאמונתו ונעשה אורתודוקסי יותר ויותר
+  - ציטוט: „devoted his later life to his faith, becoming increasingly orthodox“
+  - [Jagonews24, The vaccine pioneer the world forgot](https://www.jagonews24.com/en/sci-tech/news/53469) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-11** לפי ערך האנציקלופדיה יודאיקה שכתבה אדית לוצקר: הוא היה יהודי שומר מצוות רוב חייו
+  - ציטוט: „An observant Jew most of his life“
+  - [Encyclopedia Judaica via Encyclopedia.com: Haffkine, Waldemar Mordecai](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haffkine-waldemar-mordecai) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-12** לפי מאמרה של הוגוד: הוא גדל כמעט בלי חינוך דתי, ורק במרוצת השנים התמסר יותר ויותר לדת היהודית
+  - ציטוט: „His upbringing had been without much religious training but increasingly he became devoted to the Jewish religion“
+  - [James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו](https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf) · audit 2026-11-27 · confirmed
+
+## מקורות (9)
+
+- **src1** James Lind Library, מאמר על האפקין ועל ניסויי החיסון שלו · reference · https://www.jameslindlibrary.org/wp-data/uploads/2011/08/HaffkinePublished.pdf
+- **src2** Jagonews24, The vaccine pioneer the world forgot · press · https://www.jagonews24.com/en/sci-tech/news/53469
+- **src3** Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe · reference · https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe
+- **src4** Wellcome Collection / Internet Archive, כתב עת או ספר מן התקופה על האפקין · book · https://archive.org/download/b3134995x/b3134995x.pdf
+- **src5** Times of Israel Blogs, Arunansh B Goswami, האפקין, ציוני ומושיעם של הודים · press · https://blogs.timesofisrael.com/indias-haffkine-zionist-saviour-of-indians/
+- **src6** Encyclopedia Judaica via Encyclopedia.com: Haffkine, Waldemar Mordecai · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/haffkine-waldemar-mordecai
+- **src7** Kyiv Post, (Un)celebrated Ukrainians Who Changed the Course of History: Waldemar Haffkine · press · https://www.kyivpost.com/post/20498
+- **src8** Nature, מכתב, 1907 · press · https://www.nature.com/articles/075486c0
+- **src9001** Universitat de València, Exposición de medicina: microbiología (J. L. Fresquet) · organisation · https://www.uv.es/fresquet/Expo_medicina/Patologia_XIX/microbiologia.html
+
+## תמונות (12)
+
+- **m3** דיוקן צילום של ולדמר האפקין בחליפה כהה על רקע כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waldemar_Haffkine._Photograph._Wellcome_M0010975.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m5** שלט זיכרון מפליז לעילוי נשמת פרופ' ד"ר ולדמר האפקין בישיבת קול תורה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A9%D7%9C%D7%98_%D7%96%D7%9B%D7%A8%D7%95%D7%9F.jpg · Wikimedia Commons · קרדיט: אייל · רישיון: CC0
+- **m7** גלויה ישנה של מקדש ואגם עם חבצלות בבודהגאיה, מתוך קבוצת צילומים שחתם האפקין על חיסוני כולרה ודבר בהודו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaya_Haffkine_02.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m8** גלויה ישנה של גאיה במבט מנהר פלגו, מתוך קבוצת צילומים שחתם האפקין על חיסוני כולרה ודבר בהודו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaya_Haffkine_03.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m9** עמוד מודפס בכותרת "The Plague Prophylactic" המתאר הכנת חיסון נגד הדבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:W.M._Haffkine%2C_text_%22The_plague_prophylactic%22_Wellcome_L0016613.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m10** כריכת הדו"ח של האפקין על חיסון נגד כולרה, שהוגש לממשלת הודו וראה אור בקלקוטה ב-1895.
+  - מקור: https://commons.wikimedia.org/wiki/File:Book_cover%2C_Anti-Cholera_Inoculation%2C_Haffkine%2C_1895_Wellcome_L0037330.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m11** גלויה ישנה של פסל בודהה מתחת לעץ מקודש בבודהגאיה, מתוך קבוצת צילומים שחתם האפקין על חיסוני כולרה ודבר בהודו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bodhi_Tree_Haffkine.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m17** האפקין (יושב במרכז) מחסן קהילה נגד כולרה בקלקוטה, מרץ 1894
+  - מקור: https://commons.wikimedia.org/wiki/File:Anti-cholera_inoculation%2C_Calcutta%2C_1894_Wellcome_L0037329.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m18** גלויה ישנה: מבט על העיר גאיה מנהר פלגו, הודו
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaya_Haffkine01.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m19** גלויה ישנה: פתח מקדש מהבודהי בבודהגאיה ופסל בודהה בפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Mahabodhi_Temple_Haffkine.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m20** גלויה ישנה: מגדלי מקדש וישנו בגאיה, הודו
+  - מקור: https://commons.wikimedia.org/wiki/File:Vishnupad_Temple_Haffkine.jpg · Wikimedia Commons · קרדיט: Waldemar Haffkine · רישיון: Public domain
+- **m23** תחריט של בית הממשלה בבומביי, מתוך ספר אגדות הודיות
+  - מקור: https://commons.wikimedia.org/wiki/File:Page_xxxii_illustration_in_Old_Deccan_Days.png · Wikimedia Commons · קרדיט: Catherine Frances Frere (d. 1921), in a book by Mary Eliza Isabella Frere (1845–1911) · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m12** סרט של אגף הסרטים של ממשלת הודו, שהועלה בידי קרן האפקין, על סיפורו של האפקין ועל מכון האפקין במלאות 75 שנה לייסודו. · https://www.youtube.com/watch?v=SbOWtMx-5UY · Mahatma Haffkine Foundation
+- **m13** פודקאסט של ה-Hindu על האפקין, יליד אודסה שסייע בהצלת הודו מכולרה ומדבר. · https://www.youtube.com/watch?v=eEx_kXhZEvE · The Hindu Originals and The Hindu
+- **m14** וובינר של מכון EEDI על סיפורו של האפקין, בשיתוף הקונסוליה האוקראינית במומבאי ומכון האפקין. · https://www.youtube.com/watch?v=LQOwpnewGfQ · East European Development Institute EEDI-Ukraine
+- **m15** סרטון של קרן האפקין לציון 120 שנה למכון האפקין בהודו ב-10 באוגוסט 2019. · https://www.youtube.com/watch?v=f37hzLZa918 · Mahatma Haffkine Foundation
+- **m16** פרק פודקאסט בגרמנית על האפקין, שפיתח בבומביי ב-1896 את חיסון הדבר הראשון ונשכח. · https://www.youtube.com/watch?v=kJIo0pmvKaA · Pandemia. Der True Keim Podcast
+
+## מחלוקות (8)
+
+- האם האפקין נפגע מאנטישמיות?
+  - לפי אתר, הוא היה קורבן לאנטישמיות כמה פעמים, מרוסיה הצארית ועד הודו הבריטית ‹c76›
+  - לפי אלי צ'רנין, לא ניכר מהארכיונים שהאפקין היה קורבן גלוי לאנטישמיות, אך לדבריו יהיה זה תמים לחשוב שהבירוקרטיה האדוארדיאנית לא הושפעה כלל מהיותו יהודי. ‹c77›
+- כמה אנשים חיסן האפקין נגד כולרה?
+  - האפקין דיווח שחיסן יותר מ-42,000 איש בין אפריל 1893 לסוף יולי 1895 ‹c26›
+  - לפי מילון הביוגרפיה המדעית, בתוך שנתיים חוסנו 45,000 איש והתמותה מכולרה ירדה ב-70 אחוזים ‹c27›
+- כמה אסירים חוסנו בכלא ביקולה?
+  - לפי המאמר של הוגוד, חוסנו 154 אסירים שהתנדבו ‹c35›
+  - לפי ה-BBC, חוסנו 147 אסירים ו-172 נשארו ללא טיפול ‹c36›
+- כמה כסף נתן האפקין לקרן?
+  - לפי האנציקלופדיה יודאיקה, הוא הוריש לקרן 500,000 דולר ‹c73›
+  - לפי אתר, הוא תרם את כל רכושו וגם 300,000 דולר ‹c74›
+- באיזה תאריך מת האפקין?
+  - לפי מילון הביוגרפיה המדעית, ב-25 באוקטובר 1930 ‹c78›
+  - לפי קייב פוסט, ב-26 באוקטובר 1930, בחדר מלון ‹c79›
+- כמה ימים עברו בין הכנת בקבוק 53N לשימוש בו?
+  - לפי הוגוד, הבקבוק יצא ממעבדת בומביי 26 יום קודם ‹c49›
+  - לפי ה-BBC, הבקבוק הוכן 41 יום קודם במעבדת פראל ‹c50›
+- האם האפקין היה שומר מצוות כל חייו, או שחזר לדת רק בשלב מאוחר?
+  - לפי ערך האנציקלופדיה יודאיקה שכתבה אדית לוצקר: הוא היה יהודי שומר מצוות רוב חייו ‹c-aud-20261127-8›
+  - לפי מאמרה של הוגוד: הוא גדל כמעט בלי חינוך דתי, ורק במרוצת השנים התמסר יותר ויותר לדת היהודית ‹c-aud-20261127-9›
+  - לפי ה-BBC: בשנותיו המאוחרות התמסר לאמונתו ונעשה אורתודוקסי יותר ויותר ‹c-aud-20261127-10›
+- האם האפקין היה שומר מצוות כל חייו, או שחזר לדת רק בשלב מאוחר?
+  - לפי ערך האנציקלופדיה יודאיקה שכתבה אדית לוצקר: הוא היה יהודי שומר מצוות רוב חייו ‹c-aud-20261127-11›
+  - לפי מאמרה של הוגוד: הוא גדל כמעט בלי חינוך דתי, ורק במרוצת השנים התמסר יותר ויותר לדת היהודית ‹c-aud-20261127-12›
+
+## מה לא נמצא
+
+- הטענות אינן אומרות שהאפקין היה הראשון בעולם שפיתח חיסון נגד כולרה; ידוע רק שניסיון קודם של פראן בוולנסיה לא אומץ
+- לא ידוע כמה חיים ניצלו בסך הכול בזכות החיסונים; ידועים רק מספרי מחוסנים ותוצאות של ניסויים מסוימים
+
+## הערות מהדרך
+
+- 12 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://api.parliament.uk/historic-hansard/lords/1897/feb/15/india-bubonic-fever-inoculati
+- מחלוקת שנרשמה במחקר: תאריך תקרית מולקוואל: 30.10.1902 לפי Nature וויקיפדיה, ואילו ערך אחר מציין מרץ 1902
+- מחלוקת שנרשמה במחקר: תאריך הפטירה: 20.10.1930 לפי TIFR, או 26.10.1930 לפי ויקיפדיה
+- מחלוקת שנרשמה במחקר: תאריך הניסוי העצמי בחיסון הדבר והניסויים הראשונים ב-1897 (ינואר או פברואר) משתנה בין המקורות
+- מחלוקת שנרשמה במחקר: יעילות חיסון הכולרה: ייתכן שהפחית תחלואה אך לא תמותה, ובדיקת יעילותו התקשתה מפני שלא פרצה כולרה בקרב המחוסנים
+- מחלוקת שנרשמה במחקר: מספר המחוסנים (42,000 בכולרה, 4 מיליון בשנות ה-1900 בדבר) מבוסס על רישומי האפקין עצמו, בין היתר
+- מחלוקת שנרשמה במחקר: הקרדיט להאפקין כ'הראשון': הטענה 'חיסון כולרה יעיל ראשון' נתמכת במקורות, אבל קיימים ניסיונות מוקדמים אחרים (למשל פרן), יש לבדוק

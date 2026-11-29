@@ -1,0 +1,305 @@
+# דף מידע: אדולף קרמייה, שר המשפטים היהודי של צרפת, העניק ב-1870 אזרחות צרפתית ליהודי אלג'יריה
+
+`cremieux-decree-algerian-jews-1870` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c40** לפי הקונגרס היהודי האירופי, הצו נקרא על שם עורך הדין היהודי-הצרפתי ושר המשפטים אדולף קרמייה, שייסד את כל ישראל חברים (Alliance Israélite Universelle).
+  - ציטוט: „named after French-Jewish lawyer and Minister of Justice Adolphe Crémieux, who had founded the Alliance Israélite Universelle.“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 4 · confirmed
+- **c27** לפי האנציקלופדיה, מאז הכיבוש הצרפתי ב-1830 האלג'יראים היו נתינים צרפתים אך לא אזרחים.
+  - ציטוט: „Since the French occupation in 1830, Algerians had been French subjects but not French citizens.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 7 · confirmed
+- **c1** לפי נוסח הצו, יהודי אלג'יריה ("ישראלים") ילידי המחוזות באלג'יריה הוכרזו אזרחים צרפתים, ומעמדם הממוני והאישי הוסדר מיום פרסום הצו לפי החוק הצרפתי.
+  - ציטוט: „The Israelites native to the departments of Algeria are declared French citizens; consequently, their real status and their personal status shall be, dating from the promulgation of the present decree, regulated by French law“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 6 · confirmed
+- **c39** לפי הקונגרס היהודי האירופי, הצו נחתם על ידי ממשלת ההגנה הלאומית ב-24 באוקטובר 1870 בזמן המלחמה הצרפתית-פרוסית.
+  - ציטוט: „The decree, signed by the Government of National Defense on 24 October 1870 during the Franco-Prussian War“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 4 · confirmed
+- **c26** לפי האנציקלופדיה, הצו נקרא על שם אדולף קרמייה, שר המשפטים של צרפת, והוא אחד מסדרת צווים בעניין אלג'יריה שהוציאה הרפובליקה הצרפתית ב-24 באוקטובר 1870.
+  - ציטוט: „Named for Adolphe Crémieux, France's minister of justice, the Crémieux Decree was one of a series of acts affecting the political organization of Algeria“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 7 · confirmed
+- **c58** לפי JTA, הצו בא אחרי מאבק ארוך ונחשב להכרזת האמנציפציה של יהודי אלג'יריה.
+  - ציטוט: „Issuance of the law followed a long struggle and it was considered as the emancipation proclamation of the Algerian Jews.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 8 · confirmed
+- **c37** לפי האנציקלופדיה, הוראות הצו הוחזרו אחרי המלחמה ונשארו בתוקף עד סוף השלטון הצרפתי באלג'יריה ב-1962.
+  - ציטוט: „but the provisions were reinstated after the war and remained in effect until the end of French rule in Algeria, in 1962.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 11 · confirmed
+- **c25** לפי האנציקלופדיה, צו קרמייה היה חקיקה צרפתית שהעניקה אזרחות צרפתית מלאה ליהודי אלג'יריה הקולוניאלית.
+  - ציטוט: „french legislation that granted full french citizenship to the jews of french colonial algeria.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 6 · confirmed
+- **c4** הצו נחתם על ידי אדולף קרמייה, לאון גמבטה, גלה-בואזן ופורישון, חברי ממשלת ההגנה הלאומית.
+  - ציטוט: „Signed: Ad. Crémieux, L. Gambetta, Al. Glais-Bisoin, L. Fourichin“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 9 · confirmed
+- **c41** לפי הקונגרס היהודי האירופי, כשהצבא הצרפתי נחת בסידי-פרוג' ביוני 1830 חיו באלג'יריה 25,000 יהודים.
+  - ציטוט: „when the French troops of King Charles X landed in the bay of Sidi-Ferruch, located about thirty kilometers west of Algiers, in June 1830, there were 25,000 Jews in Algeria.“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 5 · confirmed
+- **c42** לפי הקונגרס היהודי האירופי, יהודי אלג'יריה ערב הכיבוש הצרפתי היו בעיקר בעלי מלאכה קטנים, סוחרים ומעט בורגנים שהתעשרו מסחר.
+  - ציטוט: „They are essentially small artisans, tailors, shoemakers, carpenters, shopkeepers, hawkers and a few bourgeois enriched by trade.“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 5 · confirmed
+- **c43** לפי הקונגרס היהודי האירופי, הממשל הטורקי בצפון אלג'יריה כפה על היהודים מעמד של דהימים (נתינים מוגנים).
+  - ציטוט: „an autonomous state of the Ottoman Empire, has been established in northern Algeria and imposed the status of dhimmis“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 6 · confirmed
+- **c44** לפי הקונגרס היהודי האירופי, תחת השלטון הטורקי נאסר על היהודים ללבוש ירוק, לשאת נשק וליהנות מזכויות נוספות.
+  - ציטוט: „They were not allowed to wear green, the color reserved for Muslims, but only black; not allowed to own weapons“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 7 · confirmed
+- **c9** לפי מאמר ב-Marxists Internet Archive, כיבוש אלג'יריה בידי צרפת ב-1830 נתקל בהתנגדות המוסלמים, אך נתמך ברובו על ידי היהודים.
+  - ציטוט: „The French conquest of Algeria in 1830, while opposed by the Muslims, was in large part supported by the Jews.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 11 · confirmed
+- **c10** לפי אותו מאמר, הצרפתים הביאו עמם שחרור ליהודים, שכבר לא היו דהימים, קהילה מוגנת אך מוגבלת.
+  - ציטוט: „No longer dhimmis, a protected but restricted community, the French colonizers, following in the footsteps of the Revolution and Bonaparte in Egypt, brought with them emancipation for the Jews.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 11 · confirmed
+- **c28** לפי האנציקלופדיה, רק קומץ ביקש התאזרחות, בעיקר כי הדבר חייב להכיר בעליונות החוק הצרפתי ולוותר על שיפוט לפי חוקי הדת, צעד שכמעט אף מוסלמי ומעטים מהיהודים היו מוכנים לו.
+  - ציטוט: „Only a handful had applied for naturalization, primarily because doing so necessitated acknowledging the primacy of French law and renouncing the right to be judged in accordance with religious statutes“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 7 · confirmed
+- **c59** לפי JTA, קרמייה היה אחד מגדולי יהודי צרפת במאה ה-19, לוחם ידוע לזכויות יהודים ומייסד כל ישראל חברים.
+  - ציטוט: „Cremieux, one of the outstanding French Jews of the 19th Century was a famous fighter for Jewish rights and founder of the Alliance Israelite Universelle.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 8 · confirmed
+- **c11** לפי המאמר, אדולף קרמייה, הכוח המניע מאחורי הצו, היה בעבר ראש הקונסיסטואר המרכזי, הגוף המייצג של יהדות צרפת.
+  - ציטוט: „Adolphe Crémieux, the motive force behind the decree, was the former head of the Consistoire Central, the representative body of French Jewry“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 12 · confirmed
+- **c12** לפי המאמר, קרמייה נאלץ להתפטר מתפקידו בקונסיסטואר כשאשתו ובתו המירו דת לקתוליות.
+  - ציטוט: „a position he had had to resign from when his wife and daughter converted to Catholicism.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 12 · confirmed
+- **c66** לפי רבינוביץ', המלך לואי-פיליפ, לואי נפוליאון בונפרטה ושרים ופקידים רבים התלבטו כולם בשאלה אם וכיצד להתאזרח את תושבי השטח כאזרחים צרפתים.
+  - ציטוט: „all faced the question of how and if to naturalize the territory's inhabitants as French citizens.“
+  - [Law and History Review (Cambridge), מאמר על הגדרת ה-Israelite בבתי המשפט הצרפתיים באלג'יריה](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D664678C0B5D369D9EBF95944B8B4A0E/S0738248018000408a.pdf/quality_of_being_french_versus_the_quality_of_being_jewish_defining_the_israelite_in_french_courts_in_algeria_and_the_metropole.pdf) · שורה 30 · confirmed
+- **c47** לפי Hérodote.net, בשנות ה-60 של המאה ה-19 נפוליאון השלישי המליץ על ממלכה ערבית תחת חסות צרפתית.
+  - ציטוט: „Dans les années 1860, prenant acte de la fin de la conquête de l'Algérie, Napoléon III préconise l'instauration d'un royaume arabe sous protectorat français“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 5 · confirmed
+- **c48** לפי Hérodote.net, הפרויקט של נפוליאון השלישי נתקל בהתנגדות אלימה של המתיישבים האירופים.
+  - ציטוט: „Le projet se heurte à l'opposition violente des colons européens.“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 7 · confirmed
+- **c64** לפי מאמר ב-Law and History Review מ-2018 של סיימון רבינוביץ', תיקים בבתי משפט באלג'יריה ובצרפת שהדגישו את מעמד היהודים החריג הובילו בסופו של דבר להתאזרחות יהודית, ולא מוסלמית, בצו ב-1870.
+  - ציטוט: „cases in the Algerian and French courts highlighting the anomalous legal status of Algerian Jews eventually led to Jewish, but not Muslim, naturalization by decree in 1870.“
+  - [Law and History Review (Cambridge), מאמר על הגדרת ה-Israelite בבתי המשפט הצרפתיים באלג'יריה](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D664678C0B5D369D9EBF95944B8B4A0E/S0738248018000408a.pdf/quality_of_being_french_versus_the_quality_of_being_jewish_defining_the_israelite_in_french_courts_in_algeria_and_the_metropole.pdf) · שורה 32 · confirmed
+- **c2** לפי נוסח הצו, כל הזכויות שנרכשו עד אותו היום נשארו בלתי ניתנות לפגיעה.
+  - ציטוט: „regulated by French law, with all rights acquired until this day inviolable.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 6 · confirmed
+- **c3** לפי נוסח הצו, כל ההוראות החקיקתיות, הצווים וההחלטות הסותרים בוטלו.
+  - ציטוט: „All contrary legislative dispositions, senatus-consults, decrees, rulings, or ordinances are abolished.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 7 · confirmed
+- **c57** לפי JTA, חוק קרמייה הוצא ב-24 באוקטובר 1870 בידי שר המשפטים הצרפתי איזיק אדולף קרמייה, סיים את האוטונומיה של האוכלוסייה היהודית באלג'יריה, שמנתה אז 38,000, והעניק לה אזרחות צרפתית.
+  - ציטוט: „ending the autonomy of the Jewish population of Algeria, which then numbered 38,000, and granting them French citizenship instead.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 8 · confirmed
+- **c38** לפי מאמר הקונגרס היהודי האירופי מנובמבר 2020, הצו העניק אזרחות צרפתית לרוב האוכלוסייה היהודית באלג'יריה הצרפתית.
+  - ציטוט: „the law that granted French citizenship to the majority of the Jewish population in French Algeria.“
+  - [European Jewish Congress, 150 שנה לצו קרמייה](https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/) · שורה 3 · confirmed
+- **c14** לפי המאמר, בתוך כמה עשורים כל ילדי היהודים באלג'יריה למדו בבית ספר, בעוד רק מיעוט קטן מהמוסלמים למד.
+  - ציטוט: „within a few decades, while only a small minority of Muslim attended school, 100% of Jewish children did.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 12 · confirmed
+- **c19** לפי המאמר, הודות להגנת ממשלת צרפת יהודי אלג'יריה נשארו בטוחים, מה שקשר אותם עוד יותר לשלטון הקולוניאלי.
+  - ציטוט: „Thanks to the protection of the French government the Jews of Algeria remained safe, which tied them even more tightly to support of the colonialist government“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 13 · confirmed
+- **c35** לפי האנציקלופדיה, הממשלה שקלה לבטל את הצו אך נמנעה מכך כדי לא להרגיז אנשי כספים יהודים אירופים שתמיכתם נדרשה לה מאוד.
+  - ציטוט: „the government did consider withdrawing the decree, but refrained from doing so to avoid antagonizing European Jewish financiers whose support it badly needed.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 10 · confirmed
+- **c36** לפי האנציקלופדיה, ב-1940 ממשלת וישי הצרפתית בחסות גרמניה ביטלה את הצו עם השתלטותה על אלג'יריה.
+  - ציטוט: „In 1940, during World War II, the German-sponsored French Vichy government abolished the Crémieux Decree when it took control of Algeria“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 11 · confirmed
+- **c52** ב-1940, לפי JTA, ממשלת פטן פרסמה צו המבטל את חוק קרמייה, ויותר מ-60,000 יהודי אלג'יריה איבדו את אזרחותם הצרפתית.
+  - ציטוט: „More than 60,000 Algerian Jews lost their French citizenship today when the Petain Government published a decree abrogating the Cremieux Law of 1870“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 2 · confirmed
+- **c54** לפי JTA, רוב 60,000 היהודים ירשו את אזרחותם מסביהם, וכ-15,000 מהם חיו בצרפת המטרופולינית.
+  - ציטוט: „The 60,000 Jews in most cases had inherited French citizenship from their grand parents. Fifteen thousand of them live in metropolitan France.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 4 · confirmed
+- **c55** לפי JTA, בעקבות הביטול עורכי דין יהודים ממוצא אלג'יראי איבדו את זכות הופעתם, ורופאים את הזכות לעסוק ברפואה.
+  - ציטוט: „Jewish lawyers of Algerian origin lose their barristers’ rights, although they include many prominent attorneys; physicians lose the right to practice medicine“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 5 · confirmed
+- **c56** לפי JTA, יהודי אלג'יריה יכלו לבקש אזרחות רק כיחידים, ופטור מהביטול ניתן ליהודים שהשתתפו במלחמות 1914-1918 ו-1939-1940 וקיבלו עיטורים.
+  - ציטוט: „Exemption from the decree is provided for Jews who served in the 1914-1918 and 1939-1940 wars and obtained the Legion of Honor, the Military Medal or the War Cross.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 7 · confirmed
+- **c53** לפי JTA, חוגים יהודיים מיודעים אמרו שהביטול היה המכה הקשה ביותר ליהודי צרפת בהיסטוריה האחרונה.
+  - ציטוט: „Informed Jewish circles said the action was the heaviest blow to the French Jews in recent history.“
+  - [JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940](https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law) · שורה 3 · confirmed
+- **c61** לפי JTA, הצו בוטל ב-1941 על ידי ממשלת וישי של המרשל פטן ואחר כך על ידי הגנרל אנרי ז'ירו.
+  - ציטוט: „which was abrogated in 1941 by the Vichy government of Marshal Petain and later by Gen. Henri Giraud“
+  - [JTA, החזרת צו קרמייה ל-140,000 יהודים באלג'יריה, 1943](https://www.jta.org/archive/cremieux-decree-restored-140000-jews-in-algeria-restored-to-french-citizenship) · שורה 2 · confirmed
+- **c63** לפי JTA, וישי ביטלה את הצו בלחץ גרמני, וז'ירו הסביר את הביטול ברצון להשאיר את יהודי אלג'יריה באותו מעמד כמוסלמים.
+  - ציטוט: „Gen. Giraud explained his repeal of the decree as motivated by a desire to keep the Jews of Algeria on the same status as the Moslems there“
+  - [JTA, החזרת צו קרמייה ל-140,000 יהודים באלג'יריה, 1943](https://www.jta.org/archive/cremieux-decree-restored-140000-jews-in-algeria-restored-to-french-citizenship) · שורה 4 · confirmed
+- **c60** לפי JTA, צו קרמייה הוחזר לתוקף בידי הוועדה הצרפתית לשחרור לאומי, ו-140,000 יהודים ילידי אלג'יריה קיבלו חזרה את זכויותיהם.
+  - ציטוט: „was today reinstated by the French Committee for National Liberation, it was reported here from Algiers.“
+  - [JTA, החזרת צו קרמייה ל-140,000 יהודים באלג'יריה, 1943](https://www.jta.org/archive/cremieux-decree-restored-140000-jews-in-algeria-restored-to-french-citizenship) · שורה 2 · confirmed
+- **c62** לפי JTA, החזרת הצו באה בלחץ גורמים ליברליים, בהם הגנרל דה גול, שראה בביטול צעד אנטי-יהודי הנוגד את עקרונות צרפת דמוקרטית.
+  - ציטוט: „liberal elements, including Gen. de Gaulle, who considered repeal of the decrees to be an anti-Jewish measure contrary to the principles of a democratic France.“
+  - [JTA, החזרת צו קרמייה ל-140,000 יהודים באלג'יריה, 1943](https://www.jta.org/archive/cremieux-decree-restored-140000-jews-in-algeria-restored-to-french-citizenship) · שורה 3 · confirmed
+- **c21** לפי המאמר, תבוסת צרפת במלחמת העולם השנייה הובילה לביטול הצו ב-1940, והוא הוחזר רק ב-1943 לא בלי היסוס.
+  - ציטוט: „The French defeat in World War II finally led to the decree’s abrogation in 1940, which was only reversed in 1943, though not without hesitation.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 15 · confirmed
+- **c22** לפי המאמר, ג'ירו, הנציב העליון הצרפתי, היסס להחזיר את הצו לתוקף.
+  - ציטוט: „Giraud, the French High Commissioner, was reluctant to put the act back in vigor, since in his eyes, it“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 15 · confirmed
+- **c5** צו נפרד, מס' 137, מאותו תאריך, 24 באוקטובר 1870, שנחתם בטור (Tours) על ידי אותם חותמים, עסק בהתאזרחות של מוסלמים ילידים וזרים באלג'יריה.
+  - ציטוט: „Fait à Tours, en Conseil de Gouvernement, le 24 octobre 1870. Signé AD. CRÉMIEUX, L. GAMBETTA, AI. GLAIS-BIZOIN, L. FOURICHON.“
+  - [אוניברסיטת לאבאל (CEFAN), צו מס' 137 מ-24.10.1870 על התאזרחות המוסלמים](https://axl.cefan.ulaval.ca/afrique/algerie_france-decret137.htm) · שורה 17 · confirmed
+- **c7** לפי צו 137, מוסלמי ילידי שרצה בזכויות אזרח צרפתי נדרש להתייצב אישית בפני ראש הלשכה הערבית במחוז מגוריו ולהגיש בקשה.
+  - ציטוט: „doit se présenter en personne devant le chef du bureau arabe de la circonscription dans laquelle il réside, à l'effet de former sa demande“
+  - [אוניברסיטת לאבאל (CEFAN), צו מס' 137 מ-24.10.1870 על התאזרחות המוסלמים](https://axl.cefan.ulaval.ca/afrique/algerie_france-decret137.htm) · שורה 11 · confirmed
+- **c8** לפי צו 137, המושל הכללי האזרחי הוא שהכריע בבקשות ההתאזרחות, על פי חוות דעת של ועדה מייעצת.
+  - ציטוט: „Le gouverneur général civil prononce sur les demandes en naturalisation, sur l'avis du comité consultatif.“
+  - [אוניברסיטת לאבאל (CEFAN), צו מס' 137 מ-24.10.1870 על התאזרחות המוסלמים](https://axl.cefan.ulaval.ca/afrique/algerie_france-decret137.htm) · שורה 15 · confirmed
+- **c6** לפי צו 137, אזרחות צרפתית לפי סנאטוס-קונסולט של 14 ביולי 1865 ניתנה רק מגיל עשרים ואחת מלאות.
+  - ציטוט: „La qualité de citoyen français, réclamée en conformité des articles 1er et 3 du sénatus-consulte du 14 juillet 1865, ne peut être obtenue qu'à l'âge de vingt et un ans accomplis.“
+  - [אוניברסיטת לאבאל (CEFAN), צו מס' 137 מ-24.10.1870 על התאזרחות המוסלמים](https://axl.cefan.ulaval.ca/afrique/algerie_france-decret137.htm) · שורה 7 · confirmed
+- **c29** לפי האנציקלופדיה, הצו הכעיס את המוסלמים באלג'יריה משום שהעניק ליהודים, מיעוט דתי, זכות שנשללה מהרוב הדתי.
+  - ציטוט: „Because the Crémieux Decree accorded Jews—a religious minority in Algeria—a right denied to the country's religious majority, it angered Algerian Muslims.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 8 · confirmed
+- **c46** לפי Hérodote.net, המוסלמים באלג'יריה נשארו במעמד של ילידים, וזה תחילתו של שבר כואב בין שתי הקהילות.
+  - ציטוט: „Quant aux musulmans d'Algérie, ils sont maintenus dans le statut d'indigène.“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 4 · confirmed
+- **c49** לפי Hérodote.net, הרפובליקה השלישית יצרה בצו קרמייה אפליה חסרת תקדים בין היהודים, שהועלו לדרגת אזרחים צרפתים, לבין המוסלמים.
+  - ציטוט: „elle établit une discrimination inédite entre les juifs, élevés au rang de citoyens français, et les musulmans.“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 8 · confirmed
+- **c15** לפי המאמר, יהודי אלג'יריה הפכו לאזרחים צרפתים בעוד המוסלמים הילידים נשארו נתינים, והפער בין הקהילות לא נסגר עוד.
+  - ציטוט: „while the Jews of Algeria were made French citizens, the Muslim natives of Algeria remained subjects, and the gap between the two communities was never again to be bridged.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 10 · confirmed
+- **c31** לפי האנציקלופדיה, רבים מההתיישבים האירופים התנגדו לצו משום שאיפשר ליהודים להצביע איתם לפקידים מקומיים ולמושבי אלג'יריה בפרלמנט הצרפתי.
+  - ציטוט: „many of the European settlers in Algeria were opposed to the decree, because it permitted Algerian Jews to vote with them for local officials“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 8 · confirmed
+- **c16** לפי המאמר, הקהילה האירופית באלג'יריה לא קיבלה בברכה את האזרחים החדשים, שנאה והתנגדה לצו, ובסופו של דבר גלשה לאנטישמיות קיצונית.
+  - ציטוט: „The European community in Algeria was far from welcoming of its new fellow-citizens, detesting and opposing the decree“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 13 · confirmed
+- **c18** לפי המאמר, ביטול צו קרמייה היה במשך עשורים מטרה של הימין הצרפתי-אלג'ירי והצרפתי.
+  - ציטוט: „the abrogation of the Crémieux decree was a goal of the French-Algerian (and French) right for decades.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 13 · confirmed
+- **c32** לפי האנציקלופדיה, זמן קצר אחרי הצו פרצו מרידות באזורים הכפריים באלג'יריה, בעת שחלק מצבא צרפת נסוג לשירות במלחמה הצרפתית-פרוסית.
+  - ציטוט: „Shortly after the passage of the Crémieux Decree, revolts erupted in the Algerian countryside, which threatened French settlers“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 9 · confirmed
+- **c20** לפי המאמר, מעמדם המיוחס של היהודים וריחוקם מהמאבקים סביבם הפכו אותם לאובייקט שנאה של הערבים, עד מהומות דמים בקונסטנטין ב-1934.
+  - ציטוט: „the Jews became figures of particular hatred to the Arabs, leading ultimately to bloody riots in Constantine in 1934.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 14 · confirmed
+- **c23** לפי המאמר, הצו תרם בטווח הארוך להיעלמות הקהילה היהודית העתיקה כשאלג'יריה קיבלה עצמאות ב-1962, שכן רוב היהודים תמכו נלהבות באלג'יריה הצרפתית.
+  - ציטוט: „the Crémieux decree in the long run was to be a major factor in the disappearance of an ancient community when Algeria obtained its independence in 1962“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 16 · confirmed
+- **c24** לפי המאמר, כמעט כל הקהילה היהודית עזבה לצרפת בתוך חודשים מהעצמאות.
+  - ציטוט: „Virtually the entire community had departed for France within months of independence.“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · שורה 16 · confirmed
+- **c45** לפי אתר Hérodote.net, צו נתן ב-24 באוקטובר 1870 אזרחות צרפתית ל-37,000 יהודי אלג'יריה.
+  - ציטוט: „Le 24 octobre 1870, un décret donne la citoyenneté française aux 37 000 juifs d'Algérie.“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 3 · confirmed
+- **c30** לפי האנציקלופדיה, הצו הוחל אוטומטית על כל הקהילה היהודית, ללא תנאי של קבלת המערכת המשפטית הצרפתית, וכך הרחיק עוד את המוסלמים.
+  - ציטוט: „Further alienating Muslims was the decree's automatic application to the entire Jewish community, without conditions concerning their acceptance of the French legal system.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 8 · confirmed
+- **c50** לפי Hérodote.net, הצו העניק ליהודי אלג'יריה אזרחות מלאה בתנאי שיוותרו על החוק המשה ועל הוראותיו הסותרות את המשפט האזרחי בענייני נישואין.
+  - ציטוט: „Le décret Crémieux offre la citoyenneté pleine et entière aux juifs d'Algérie sous réserve du renoncement à la loi mosaique“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 9 · confirmed
+- **c51** לפי Hérodote.net, ויתור כזה כבר אושר בתקופת האימפריה הראשונה על ידי הקונסיסטוארים במטרופולין.
+  - ציטוט: „ce renoncement avait déjà été entériné sous le Premier Empire par les consistoires métropolitains“
+  - [Hérodote.net, 24 octobre 1870](https://www.herodote.net/24_octobre_1870-evenement-18701024.php) · שורה 9 · confirmed
+- **c33** לפי האנציקלופדיה, התיישבים רבים טענו שכעס המוסלמים על הצו היה הגורם הישיר למרידות ודרשו לבטלו.
+  - ציטוט: „Asserting that Muslim anger over the Crémieux Decree had directly inspired these challenges to French authority, many settlers demanded its abrogation before it caused further troubles.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 9 · confirmed
+- **c34** לפי האנציקלופדיה, ראיות מאוחרות הראו שלצו היה תפקיד קטן, אם בכלל, בהצתת המרידות.
+  - ציטוט: „It became clear in the light of subsequent evidence that the decree had played little, if any, role in sparking the rebellions.“
+  - [Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree) · שורה 10 · confirmed
+- **c-aud-20261128-7** הצו בוטל ב-1940 והוחזר לתוקף ב-1943, ולפי האנציקלופדיה הוראותיו נשארו בתוקף עד סוף השלטון הצרפתי באלג'יריה ב-1962.
+  - ציטוט: „abrogation in 1940, which was only reversed in 1943“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** עד סוף השלטון הצרפתי ב-1962 (מלבד ביטולו בשנים 1940–1943)
+  - ציטוט: „abrogation in 1940, which was only reversed in 1943“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** אדולף קרמייה היה עורך דין יהודי-צרפתי ושר המשפטים של צרפת, והוא עמד בראש ארגון כל ישראל חברים.
+  - ציטוט: „In 1864 he was elected president of the Alliance Israélite Universelle“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Isaac Adolphe Crémieux](https://www.jewishvirtuallibrary.org/isaac-adolphe-crmieux) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** הוא היה עורך דין ושר המשפטים של צרפת, והוא עמד בראש כל ישראל חברים.
+  - ציטוט: „from 1863 to 1867 by Adolphe Crémieux“
+  - [Jewish Encyclopedia, Alliance Israélite Universelle, 1906](https://www.jewishencyclopedia.com/articles/1264-alliance-israelite-universelle) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** מאמר ב-Marxists Internet Archive: אשתו ובתו המירו את דתן לקתוליות
+  - ציטוט: „when his wife and daughter converted to Catholicism“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** האנציקלופדיה יודאיקה: ב-1845 נודע שהרשה לאשתו להטביל את ילדיהם
+  - ציטוט: „he had allowed his wife to have their children baptized“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Isaac Adolphe Crémieux](https://www.jewishvirtuallibrary.org/isaac-adolphe-crmieux) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** מאמר ב-Marxists Internet Archive: אשתו ובתו המירו את דתן לקתוליות
+  - ציטוט: „when his wife and daughter converted to Catholicism“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** האנציקלופדיה יודאיקה: ב-1845 נודע שהרשה לאשתו להטביל את ילדיהם
+  - ציטוט: „he had allowed his wife to have their children baptized“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Isaac Adolphe Crémieux](https://www.jewishvirtuallibrary.org/isaac-adolphe-crmieux) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** עד סוף השלטון הצרפתי ב-1962 (מלבד ביטולו בשנים 1940–1943)
+  - ציטוט: „abrogation in 1940, which was only reversed in 1943“
+  - [Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870](https://www.marxists.org/history/algeria/1870/decree-jews.htm) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** European Jewish Congress, 150 שנה לצו קרמייה · organisation · https://eurojewcong.org/news/communities-news/france/150-years-of-the-cremieux-decree_/
+- **src2** Encyclopedia.com, Crémieux Decree (מתוך Encyclopaedia Judaica) · reference · https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cremieux-decree
+- **src3** Marxists Internet Archive, Algerian History, נוסח הצו של 24.10.1870 · official · https://www.marxists.org/history/algeria/1870/decree-jews.htm
+- **src4** JTA, צרפת שוללת זכויות מ-60,000 יהודי אלג'יריה בביטול חוק קרמייה, 1940 · press · https://www.jta.org/archive/france-disenfranchises-60000-algerian-jews-revoking-cremieux-law
+- **src5** Law and History Review (Cambridge), מאמר על הגדרת ה-Israelite בבתי המשפט הצרפתיים באלג'יריה · court · https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D664678C0B5D369D9EBF95944B8B4A0E/S0738248018000408a.pdf/quality_of_being_french_versus_the_quality_of_being_jewish_defining_the_israelite_in_french_courts_in_algeria_and_the_metropole.pdf
+- **src6** Hérodote.net, 24 octobre 1870 · reference · https://www.herodote.net/24_octobre_1870-evenement-18701024.php
+- **src7** JTA, החזרת צו קרמייה ל-140,000 יהודים באלג'יריה, 1943 · press · https://www.jta.org/archive/cremieux-decree-restored-140000-jews-in-algeria-restored-to-french-citizenship
+- **src8** אוניברסיטת לאבאל (CEFAN), צו מס' 137 מ-24.10.1870 על התאזרחות המוסלמים · official · https://axl.cefan.ulaval.ca/afrique/algerie_france-decret137.htm
+- **src9001** Jewish Virtual Library (Encyclopaedia Judaica), Isaac Adolphe Crémieux · reference · https://www.jewishvirtuallibrary.org/isaac-adolphe-crmieux
+- **src9002** Jewish Encyclopedia, Alliance Israélite Universelle, 1906 · reference · https://www.jewishencyclopedia.com/articles/1264-alliance-israelite-universelle
+
+## תמונות (10)
+
+- **m1** דיוקן שמן של אדולף קרמייה, ישוב ליד שולחן עם נוצת כתיבה ומסמכים, ועל הציור כתוב שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_by_Lecomte_du_Nouy.jpg · Wikimedia Commons · קרדיט: Jean-Jules-Antoine Lecomte du Nouÿ · רישיון: Public domain
+- **m2** דיוקן צילום בגוון חום של אדולף קרמייה בתוך מסגרת אליפטית, מתוך הדפס מלח משנת 1856.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_by_Nadar%2C_1856.png · Wikimedia Commons · קרדיט: Nadar · רישיון: Public domain
+- **m3** דיוקן צילום של אדולף קרמייה בשיער לבן ובמעיל כהה, בהדפס פוטוגליפטי של פרדיננד מולנייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_-_Photographie_Ferdinand_Mulnier.jpg · Wikimedia Commons · קרדיט: Ferdinand Mulnier · רישיון: Public domain
+- **m4** הדפס פוטוגליפטי של פרדיננד מולנייה ובו דיוקן של קרמייה, והחתימה "Crémieux" כתובה מתחתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_-_Photo_Ferdinand_Mulnier.png · Wikimedia Commons · קרדיט: Ferdinand Mulnier · רישיון: Public domain
+- **m5** דיוקן חרוט של אדולף קרמייה מתוך הספר "פנתיאון האישים הצרפתיים במאה ה-19".
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_-_Panth%C3%A9on_des_illustrations_fran%C3%A7aises.jpg · Wikimedia Commons · קרדיט: Mayer et Pierson photographes [2] · רישיון: Public domain
+- **m6** דיוקן צילום ישן של גבר מבוגר בשיער מתולתל, שנשמר בוויקימדיה קומונס כדיוקן של אדולף קרמייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cremieux.jpg · Wikimedia Commons · קרדיט: Charles Reutlinger · רישיון: Public domain
+- **m7** דיוקן מודפס של קרמייה על מניפה, בין דיוקנים נוספים, ושמו מודפס מתחתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_sur_un_%C3%A9ventail.jpg · Wikimedia Commons · קרדיט: Renhour48 · רישיון: CC0
+- **m8** קריקטורה של קרמייה מאת הונורה דומייה: דמות גבוהה ורזה עם שיער פרוע ותיק מתחת לזרוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier%2C_Adolphe_Cr%C3%A9mieux%2C_19th_century%2C_NGA_196593.jpg · Wikimedia Commons · קרדיט: Honoré Daumier · רישיון: CC0
+- **m9** עמוד באלבום "פריז-פורטרה" ובו צילום של קרמייה בתוך מסגרת מעוטרת, ומתחתיו שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Adolphe_Cr%C3%A9mieux_Cr%C3%A9mieux_%28titel_op_object%29%2C_RP-F-F25478-AO.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m10** מדליית מתכת עגולה ועליה הכיתוב "האזרח קרמייה, שר המשפטים, 1848" וסמל מאזניים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_ministre_de_la_Justice%2C_1848%2C_ND3757.jpg · Wikimedia Commons · קרדיט: Anonyme, graveur en médailles - Médailleur · רישיון: CC0
+
+## סרטונים (5)
+
+- **m11** דיווח של Radio J במלאות 150 שנה לצו קרמייה מ-24 באוקטובר 1870, שהעניק אזרחות צרפתית ליהודי אלג'יריה. · https://www.youtube.com/watch?v=QRVkcn2WFjs · Radio J
+- **m12** פרק מ-i24NEWS על 24 באוקטובר 1870, היום שבו צו קרמייה העניק אזרחות צרפתית ליהודי אלג'יריה. · https://www.youtube.com/watch?v=3nHveBVISZU · Joanna Binder
+- **m13** שיעור היסטוריה לכיתה ט על יהודי אלג'יריה תחת השלטון הצרפתי ועל צו קרמייה. · https://www.youtube.com/watch?v=TVCksmxK0B4 · לומדים בקלות
+- **m14** סרטון לימודי באנגלית על צו קרמייה ויהודי אלג'יריה, מערוץ של נחמיה ווייס. · https://www.youtube.com/watch?v=OhOyem-pdS4 · נחמיה ווייס: היסטוריה ללמוד ולעשות
+- **m15** הרצאה של דידייה נבו על 2,000 שנות היסטוריה של יהודי אלג'יריה, ובהן צו קרמייה מ-1870. · https://www.youtube.com/watch?v=xjThRGFsPxo · JIMENAMEDIA
+
+## מחלוקות (6)
+
+- כמה יהודים קיבלו אזרחות ב-1870?
+  - Hérodote.net: 37,000 יהודים ‹c45›
+  - JTA: הקהילה מנתה אז 38,000 ‹c57›
+- האם האזרחות ניתנה בלי תנאי?
+  - האנציקלופדיה: הצו הוחל על כל הקהילה היהודית אוטומטית, בלי תנאי של קבלת המשפט הצרפתי ‹c30›
+  - Hérodote.net: האזרחות ניתנה בתנאי שיוותרו על דין משה בכל מה שסותר את המשפט האזרחי בענייני נישואין, כמו שעשו הקונסיסטוארים בצרפת עוד בתקופת האימפריה הראשונה ‹c50, c51›
+- בכמה יהודים מדובר בביטול ובהחזרה?
+  - JTA ב-1940: יותר מ-60,000 יהודים איבדו את האזרחות ‹c52›
+  - JTA ב-1943: 140,000 יהודים ילידי אלג'יריה קיבלו חזרה את זכויותיהם ‹c60›
+- האם הצו גרם למרידות?
+  - מתיישבים רבים טענו שכעס המוסלמים על הצו גרם ישירות למרידות, ודרשו לבטל אותו ‹c33›
+  - לפי האנציקלופדיה, ראיות מאוחרות יותר הראו שלצו היה תפקיד קטן במרידות, אם בכלל ‹c34›
+- מי מבני משפחתו של קרמייה המיר את דתו, וגרם להתפטרותו מהקונסיסטואר?
+  - מאמר ב-Marxists Internet Archive: אשתו ובתו המירו את דתן לקתוליות ‹c-aud-20261128-3›
+  - האנציקלופדיה יודאיקה: ב-1845 נודע שהרשה לאשתו להטביל את ילדיהם ‹c-aud-20261128-4›
+- מי מבני משפחתו של קרמייה המיר את דתו, וגרם להתפטרותו מהקונסיסטואר?
+  - מאמר ב-Marxists Internet Archive: אשתו ובתו המירו את דתן לקתוליות ‹c-aud-20261128-5›
+  - האנציקלופדיה יודאיקה: ב-1845 נודע שהרשה לאשתו להטביל את ילדיהם ‹c-aud-20261128-6›
+
+## מה לא נמצא
+
+- לפי המאמר, אדולף קרמייה היה הכוח המניע מאחורי הצו, ובעבר עמד בראש הקונסיסטואר המרכזי, הגוף המייצג של יהדות צרפת.
+
+## הערות מהדרך
+
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://fondationshoah.org/sites/default/files/1-enseignement/CNRD%202024-2025%20D%C3%A9cr
+- המקור לא נפתח בהורדה: https://halshs.archives-ouvertes.fr/halshs-00599296v1/file/art.deI_cretCREI_MIEUX.pdf
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%A6%D7%95_%D7%9B%D7%A8%D7%9E%D7%99%D7%94
+- מחלוקת שנרשמה במחקר: מספר היהודים שהצו כלל: כ-35,000 לפי חלק מהמקורות, 37,000–38,000 לפי JVL ו-JTA.
+- מחלוקת שנרשמה במחקר: תאריך החזרת הצו אחרי וישי: 14.3.1943 (ג'ירו), 21 או 22.10.1943 (הוועד הצרפתי לשחרור לאומי), לפי מקורות שונים.
+- מחלוקת שנרשמה במחקר: יהודי המזאב (Mzab) לא נכללו בצו וקיבלו אזרחות רק ב-1961.
+- מחלוקת שנרשמה במחקר: הצו הוצג כשחרור של יהודי אלג'יריה, אך חוקרים רואים בו גם כלי של היררכיה קולוניאלית, מפני שהמוסלמים לא נכללו בו.
+- מחלוקת שנרשמה במחקר: ויקיפדיה ומקורות אחרים מציינים שהצו נחתם בידי כמה חברי ממשלה, ולכן יש להימנע מייחוס מלא לקרמייה לבדו.

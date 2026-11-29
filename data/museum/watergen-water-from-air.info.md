@@ -1,0 +1,462 @@
+# דף מידע: ווטרגן הישראלית מפיקה מי שתייה מהאוויר: מחיילים בחזית ועד בית חולים בעזה
+
+`watergen-water-from-air` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (117)
+
+- **c11** CBN News מתארת את ווטרגן כחברה ישראלית שהפכה למובילה עולמית בטכנולוגיית הפקת מים מאוויר.
+  - ציטוט: „Making water out of air seems farfetched but the Israeli company Watergen has become a world leader in this groundbreaking technology.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-company-makes-water-out-air-worldwide-friends-out-enemies-middle-east) · שורה 3 · confirmed
+- **c24** לפי AFP, המכונה אוספת לחות, מעבה אותה למים ומסננת אותם למי שתייה מיידיים.
+  - ציטוט: „After capturing humidity, the machine condenses it into water and then filters it into instantly drinkable water.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 39 · confirmed
+- **c8** לפי AFP, הפרויקט בעזה הוא פרי יוזמתו של המיליארדר הרוסי-ישראלי מיכאל מירילשוילי.
+  - ציטוט: „Unusually, the project operating in the Islamist-run Palestinian enclave, which has been blockaded by Israel since 2007, is the brainchild of a Russian-Israeli billionaire, Michael Mirilashvili.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 9 · confirmed
+- **c10** לפי AFP, מירילשוילי הוא אזרח ישראלי ויהודי שומר מצוות.
+  - ציטוט: „Mirilashvili said he did not believe Gazans see Watergen as a gift from him, an Israeli citizen and observant Jew.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 46 · confirmed
+- **c18** לפי AFP, מירילשוילי רכש את ווטרגן לאחר שעבר לישראל ב-2009.
+  - ציטוט: „Mirilashvili bought Watergen after moving to Israel in 2009“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 27 · confirmed
+- **c60** לפי JNS, ווטרגן סיפקה מי שתייה ליותר מ-120 ילדים בבית יתומים בבוכרה שבאוזבקיסטן.
+  - ציטוט: „Watergen, an Israel-based company that creates clean water out of air, is now providing a source of fresh water for more than 120 children in an orphanage in Bukhara, Uzbekistan.“
+  - [Israel Hayom, 20.5.2019](https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan) · שורה 44 · confirmed
+- **c51** לפי Dezeen, ווטרגן סייעה ב-2017 בסיוע לאחר ההוריקנים אירמה והארווי בארה"ב והפעילה בניו דלהי תוכנית בת חודש שסיפקה מים חינם ל-2,000 איש ביום.
+  - ציטוט: „This year Water-gen assisted in the relief effort in the aftermath of hurricanes Irma and Harvey in the USA, and ran a month-long programme in New Dehli, India, delivering free water to 2,000 people a day.“
+  - [Dezeen, 21.12.2017](https://www.dezeen.com/2017/12/21/watergen-machine-extracts-water-from-air-used-humanitarian-efforts-technology-design/amp/) · שורה 123 · confirmed
+- **c33** לפי Euronews, למירילשוילי לקח שנה להשיג אישור להכניס שלוש מכונות לעזה במהלך 2020, והוא הצליח.
+  - ציטוט: „It took Mirilashvili a year to get permission to deliver three machines to Gaza over the course of 2020, but he achieved it.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 263 · confirmed
+- **c39** לדברי חאלד, חלק מהמים נשתים בידי עובדי העירייה וחלק מועבר לבית חולים מקומי לחולי כליות.
+  - ציטוט: „Some of the water is consumed by city hall employees and some transported to a local hospital for patients with kidney problems, Khalil said.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 42 · confirmed
+- **c12** לפי ג'רוזלם פוסט, ווטרגן הוקמה ב-2009 ומשכנה בראשון לציון.
+  - ציטוט: „Established in 2009, Rishon Lezion-based Watergen is the ambitious company behind the development, tapping into atmospheric water to produce safe water wherever it is most needed.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 10 · confirmed
+- **c19** לפי AFP, החברה ייצאה מאז את מכונותיהליותר מ-80 מדינות.
+  - ציטוט: „the company has since exported its machines to more than 80 countries“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 27 · confirmed
+- **c20** לפי Euronews, ווטרגן פרסה את מכונותיה בלמעלה מ-60 מדינות.
+  - ציטוט: „Watergen has deployed its machines in over 60 countries.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 269 · confirmed
+- **c82** לפי CBN News, ווטרגן הציבה בעזה מכונות המופעלות בפאנלים סולאריים, והיא פועלת בלמעלה מ-80 מדינות.
+  - ציטוט: „Already in more than 80 countries, Watergen has also placed machines in the Gaza Strip, powered by solar panels.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-company-makes-water-out-air-worldwide-friends-out-enemies-middle-east) · שורה 28 · confirmed
+- **c75** לפי אתר ווטרגן, מערכת ה-GENNY של החברה נבחרה בידי מגזין TIME לאחת ההמצאות הטובות של 2019.
+  - ציטוט: „GENNY named one of TIME’s Best Inventions of 2019.“
+  - [Watergen, אודות](https://watergen.com/about/) · שורה 26 · confirmed
+- **c16** לפי Dezeen, בשירותו בצה"ל הבחין כוהבי שחיילים בקו החזית נשארים לעיתים בלי מים כשהשיירות נהרסות, ולכן תכנן התקן להפקת מי שתייה באזורי לחימה.
+  - ציטוט: „During his time serving in the Israeli Defence Forces, Kohavi had observed that front-line soldiers would often run out of water when conveys were destroyed, so he designed a device to produce drinking water in conflict zones.“
+  - [Dezeen, 21.12.2017](https://www.dezeen.com/2017/12/21/watergen-machine-extracts-water-from-air-used-humanitarian-efforts-technology-design/amp/) · שורה 115 · confirmed
+- **c21** לפי ג'רוזלם פוסט, מייסדי החברה הישראלים התכוונו תחילה להשתמש בטכנולוגיה להפחתת צריכת החשמל של מכשירי חשמל ביתיים.
+  - ציטוט: „Prior to Mirilashvili's arrival at the company, its Israeli founders initially aimed to use the technology to reduce home appliance power consumption.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 39 · confirmed
+- **c30** לפי מירילשוילי, המטרה הייתה לספק מי שתייה לכל אדם על פני כדור הארץ, ומיד התברר שיש לעזור קודם לשכנים.
+  - ציטוט: „“Our goal was that everyone on Earth could be supplied with drinkable water… It was immediately clear that we had to help our neighbors first.”“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 30 · confirmed
+- **c74** מירילשוילי, נשיא ווטרגן, אמר שהחברה יכולה לא רק להציל מיליונים אלא גם לשפר את חייהם של מיליארדים.
+  - ציטוט: „We can not only save millions — but improve the lives of billions.“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 25 · confirmed
+- **c25** לפי ג'רוזלם פוסט, האוויר מועבר בתהליך חילוף החום והקירור GENius ומעובה למים.
+  - ציטוט: „Once clean, the air is directed through the GENius heat exchange and cooling process, and condensed into water.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 19 · confirmed
+- **c23** לפי Euronews, המחוללים פועלים כמו מכשירי ייבוש לחות ומפיקים 5,000 עד 6,000 ליטר מי שתייה ביום, בהתאם ללחות האוויר, ומתאימים מכפרים מרוחקים ועד בתים פרטיים בעיר.
+  - ציטוט: „These produce 5,000 to 6,000 litres of drinking water per day, depending on the air's humidity, and can help anyone from remote rural village communities to private homes in the city.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 260 · confirmed
+- **c27** לפי AFP, המחוללים של ווטרגן מפיקים 5,000 עד 6,000 ליטר מי שתייה ביום, בהתאם ללחות האוויר.
+  - ציטוט: „The company he heads, Watergen, has developed the atmospheric water generators that can produce 5,000 to 6,000 litres (1,300 to more than 1,500 gallons) of drinking water per day, depending on the air’s humidity.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 11 · confirmed
+- **c59** לפי Dezeen, המודולים הגדולים מספקים עד 6,000 ליטר מי שתייה, די לבתי חולים, בתי ספר ואף כפר שלם.
+  - ציטוט: „The Large Scale modules can provide up to 6,000 litres of drinking water – enough to supply hospitals, schools or even an entire village.“
+  - [Dezeen, 21.12.2017](https://www.dezeen.com/2017/12/21/watergen-machine-extracts-water-from-air-used-humanitarian-efforts-technology-design/amp/) · שורה 121 · confirmed
+- **c26** לפי ג'רוזלם פוסט, המחולל הגדול של החברה מפיק עד 5,000 ליטר מים ביום ואינו דורש תשתית מלבד אספקת חשמל רגילה.
+  - ציטוט: „The company's large-scale generator can produce up to 5,000 liters of clean water every day, requiring no infrastructure other than a standard electricity supply.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 22 · confirmed
+- **c1** Euronews כתבה שהטכנולוגיה החדשה מבקשת לפתור את משבר המים הכרוני ברצועת עזה.
+  - ציטוט: „New, innovative technology is looking to solve the chronic water crisis on the Gaza strip.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 255 · confirmed
+- **c4** לפי האו"ם, רק שלושה אחוזים מהמים של עזה עומדים בתקנים בינלאומיים.
+  - ציטוט: „Only three percent of Gaza’s own water meets international standards, according to the United Nations“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 21 · confirmed
+- **c5** מאגר המים התת-קרקעי של עזה, שנוצל יתר על המידה, ניזוק מחדירת מי ים ומזיהום, ולכן רוב המים הזמינים מלוחים ומסוכנים לשתייה והדבר מאלץ יבוא של מים בבקבוקים.
+  - ציטוט: „Its overused aquifer has been degraded by saltwater intrusion and contaminated by pollutants, making most available water salty and dangerous to drink and forcing the import of bottled water.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 19 · confirmed
+- **c6** מחקרים רבים קישרו עלייה בשיעורי אבנים בכליות ושכיחות גבוהה של שלשולים בעזה לצריכת מים באיכות נמוכה.
+  - ציטוט: „Multiple studies have linked rising rates of kidney stones and high incidence of diarrhea in Gaza to the consumption of sub-standard water.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 22 · confirmed
+- **c2** לפי Euronews, בעקבות השתלטות חמאס ב-2007 ננקטה חסימת גבול ישראלית, והפסקות חשמל כרוניות הגבירו את זיהום המים, ולכן התושבים נשענים על מוכרים מקומיים.
+  - ציטוט: „Chronic power cuts have led to increased water contamination and so people rely on local vendors who pump water from the ground and desalinate it before selling.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 261 · confirmed
+- **c3** לפי הערכת אונר"ף (UNICEF), שני שלישים מהמים הללו כבר מזוהמים עד שהם מגיעים לצרכן.
+  - ציטוט: „However, UNICEF estimates two-thirds of this water is already contaminated by the time it is delivered.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 262 · confirmed
+- **c7** גורמים רבים פועלים לפתרון מחסור המים בעזה, ובהם האיחוד האירופי שתומך במתקן ענק להתפלת מי ים.
+  - ציטוט: „Several players are working to solve the water shortage, including the European Union, which is supporting a massive seawater desalination plant.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 24 · confirmed
+- **c9** מירילשוילי הוא יהודי דתי, ולדבריו כשלמד על משבר המים בעזה רצה מיד לסייע.
+  - ציטוט: „A religious Jew with a picture of a prominent Orthodox rabbi on his office wall, Mirilashvili told AFP that when he learnt about Gaza’s water crisis, he immediately wanted to help.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 29 · confirmed
+- **c29** לפי AFP, הטכנולוגיה של ווטרגן מתאימה לעזה כי היא פועלת על פאנלים סולאריים, בעוד תחנת הכוח היחידה שם אינה עונה על הביקוש.
+  - ציטוט: „Watergen’s technology is suited to Gaza because it runs on solar panels, an asset in the enclave where the one power plant, which requires imported fuel, lacks the capacity to meet demand.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 33 · confirmed
+- **c31** לפי AFP, ישראל שולטת בהדוק ביבוא לעזה, ומירילשוילי אישר שאישור המכונות "לקח זמן".
+  - ציטוט: „Israel tightly controls imports to Gaza and Mirilashvili acknowledged that getting his machines approved “took some time”.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 31 · confirmed
+- **c32** לדברי מירילשוילי, צבא ישראל "אהב את הרעיון" אך נזקק לבדוק את הציוד.
+  - ציטוט: „Israel’s army “liked the idea, but needed to check the equipment,” he said.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 32 · confirmed
+- **c34** לפי AFP, ווטרגן תרמה לעזה שתי מכונות שעלותן 61 אלף דולר כל אחת.
+  - ציטוט: „Watergen has donated two machines, which cost $61,000 each, to Gaza.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 36 · confirmed
+- **c35** לפי AFP, מכונה שלישית נשלחה לרצועה בידי מכון ערבה ללימודי הסביבה, שבקיבוץ בדרום ישראל.
+  - ציטוט: „A third machine was sent to the strip by the Arava Institute for Environmental Research, based on a kibbutz in southern Israel.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 37 · confirmed
+- **c37** לפי AFP, ארגון דמור הפלסטיני מפעיל את אחת המכונות כי חברות ישראליות אינן יכולות לפעול בעזה.
+  - ציטוט: „said Fathi Sheikh Khalil, an engineer with the Palestinian civil society group Damour, which operates one of the machines because Israeli firms cannot work in Gaza.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 17 · confirmed
+- **c36** לפי Euronews, המחוללים הותקנו בבתי חולים ובמרחבים ציבוריים לנזקקים בשטחים הפלסטיניים ומופעלים בידי ארגון החברה האזרחית דמור.
+  - ציטוט: „The generators have been installed in hospitals and public spaces for people in need in the Palestinian territories and are operated by the civil society group Damour.“
+  - [Euronews, 6.1.2021](https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza) · שורה 264 · confirmed
+- **c38** אחת המכונות ממוקמת בבניין העירייה בחאן יונס שבדרום עזה.
+  - ציטוט: „One of the machines, a metal cube that roars as it runs, is located at the town hall in Khan Yunis in southern Gaza.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 38 · confirmed
+- **c48** לפי AFP, המהנדסת נאדיה טובייל בדקה מסננים במחולל מים סולארי בחאן יונס ב-16 בנובמבר 2020.
+  - ציטוט: „Engineer Nadia Tubail checks filters on a solar-powered water extractor in Khan Yunis, Gaza Strip, on Nov. 16 last year.“
+  - [Taipei Times (סוכנות ידיעות), 6.1.2021](https://www.taipeitimes.com/News/world/archives/2021/01/06/2003750047) · שורה 21 · confirmed
+- **c42** כשנשאל על עבודה עם חברה ישראלית, אמר חאלד שהם מקבלים עזרה מכל מי שרוצה לעזור.
+  - ציטוט: „Asked about working with a company based in Israel, which has fought three wars with Hamas since 2008, Khalil said“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 44 · confirmed
+- **c45** לדברי מירילשוילי, המים הם מתנה מאלוהים והעזתים הבינו שכשאלוהים נותן משהו צריך לקבל אותו.
+  - ציטוט: „This is a present from God. They understood that when God gives you something, you need to accept it.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 50 · confirmed
+- **c62** לפי JNS, אספקת המים בבוכרה נקטעה כמעט יומיים, העיר נותרה בלי מי שתייה, וכיום מובילים אליה מים מסמרקנד.
+  - ציטוט: „Earlier this month, the water supply was disrupted for almost two days. The entire city of Bukhara was left without drinking water, including several busy hotels.“
+  - [Israel Hayom, 20.5.2019](https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan) · שורה 49 · confirmed
+- **c63** לדברי מירילשוילי, אף שלחות האוויר בבוכרה רק 20 אחוזים, ה-GEN-350 הפיק מאות ליטרים של מי שתייה איכותיים.
+  - ציטוט: „Although there is only 20% humidity in the air of Bukhara, the GEN-350 was still able to generate hundreds of liters of high-quality drinking water.“
+  - [Israel Hayom, 20.5.2019](https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan) · שורה 50 · confirmed
+- **c66** לדברי מיכאל רוטמן מווטרגן, הילדים התרגשו מאוד לשתות את המים האיכותיים.
+  - ציטוט: „Michael Rutman, Watergen's vice president of sales and marketing, said the children were "very excited to drink the high-quality water."“
+  - [Israel Hayom, 20.5.2019](https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan) · שורה 52 · confirmed
+- **c67** לפי Times of Central Asia, ב-29 באוקטובר 2019 נחתם בין ממשלת אוזבקיסטן לווטרגן הישראלית מזכר הבנות להפקת מים מאוויר.
+  - ציטוט: „The agreement was signed on October 29 by Uzbekistan’s Minister of Innovation, Mr. Ibrohim Abdurakhmonov and Watergen’s Vice-President of marketing and sales, Mr. Michael Rutman, the Israeli company said.“
+  - [Times of Central Asia, 2019](https://timesca.com/israel-s-watergen-to-help-uzbekistan-fight-water-shortage/) · שורה 4 · confirmed
+- **c68** לפי מזכר ההבנות, אלפי מחוללי GEN-M יישלחו לערים ועיירות באוזבקיסטן הסובלות ממחסור במים, ובהן בוכרה וסמרקנד.
+  - ציטוט: „thousands of GEN-M atmospheric water generators (AWGs) produced by Watergen will be dispatched to different towns and cities in the country facing major water shortages including in Bukhara and Samarkand.“
+  - [Times of Central Asia, 2019](https://timesca.com/israel-s-watergen-to-help-uzbekistan-fight-water-shortage/) · שורה 5 · confirmed
+- **c69** סגן ראש ממשלת אוזבקיסטן אמר שאוזבקיסטן זקוקה נואשות לטכנולוגיה כמו של ווטרגן כדי לשפר את מגזר המים.
+  - ציטוט: „In light of Uzbekistan’s water shortage, Uzbekistan desperately needs technology such as that provided by Watergen in order to improve its water sector“
+  - [Times of Central Asia, 2019](https://timesca.com/israel-s-watergen-to-help-uzbekistan-fight-water-shortage/) · שורה 8 · confirmed
+- **c50** לפי ג'רוזלם פוסט, המערכת סייעה בהצלה ובשיקום בשריפות קליפורניה ב-2018 וסיפקה מים לתושבי טקסס ופלורידה אחרי הוריקנים הארווי ואירמה.
+  - ציטוט: „It has also assisted rescue and recovery efforts during the 2018 California wildfires and provided clean water to the residents of Texas and Florida in the aftermath of the devastation caused by Hurricanes Harvey and Irma.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 13 · confirmed
+- **c70** לפי אתר ווטרגן, בקרלה שבהודו, אחרי שיטפונות 2018, מחולל גדול שהגיע דרך קרן טאטא מספק מים ל-200 עד 300 איש מדי יום.
+  - ציטוט: „When the 2018 floods contaminated the sources around Parumala Seminary, a large-scale unit arrived through the TATA Trust — and 200 to 300 people have drawn water from it daily ever since.“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 65 · confirmed
+- **c52** לפי ג'רוזלם פוסט, בינואר 2019 ווטרגן הודיעה על שיתוף פעולה עם הצלב האדום לפיתוח רכב חירום שיספק מים לאזורי אסון קשים.
+  - ציטוט: „In January 2019, Watergen announced that it had partnered with the Red Cross to develop a new Emergency Response Vehicle (ERV) for providing fresh water to even the most challenging disaster zones.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 31 · confirmed
+- **c71** לפי אתר ווטרגן, בקמבודיה מחוללי GEN-M פועלים בבתי חולים ומספקים עד 800 ליטר מי שתייה ביום כל אחד.
+  - ציטוט: „GEN-M units stand at Calmette Hospital and at Kantha Bopha, Cambodia’s largest public children’s hospital — each providing up to 800 liters of drinking water a day.“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 60 · confirmed
+- **c72** לפי אתר ווטרגן, בקולומביה שתי יחידות מספקות מי שתייה ל-1,500 תלמידי וואיו בפנימייה.
+  - ציטוט: „In Colombia’s driest department, two GEN-M units supply the San Antonio de Aremasain boarding school with clean drinking water for 1,500 Wayuu students“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 70 · confirmed
+- **c73** לפי אתר ווטרגן, בדרום אפריקה ארגון וורלד ויז'ן מפעיל מחולל GEN-M על נגרר, כנקודת מים ניידת שמגיעה אל האנשים.
+  - ציטוט: „In an underserved district of Port Elizabeth, where the few clean sources are overstressed, World Vision South Africa runs a trailer-mounted GEN-M“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 50 · confirmed
+- **c78** לפי CBN News, אחרי חתימת הסכמי אברהם הגיע מירילשוילי לאבו דאבי, ולדבריו מכונות החברה מותקנות בכל רחבי העיר.
+  - ציטוט: „We started here, almost six months ago, and today, our machines are installed all over Abu Dhabi“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-company-makes-water-out-air-worldwide-friends-out-enemies-middle-east) · שורה 9 · confirmed
+- **c80** לפי CBN News, הונחה אבן פינה למפעל ייצור של ווטרגן באיחוד האמירויות.
+  - ציטוט: „Another major announcement came with laying the cornerstone for a Watergen production facility in the UAE.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-company-makes-water-out-air-worldwide-friends-out-enemies-middle-east) · שורה 17 · confirmed
+- **c76** לפי אתר ווטרגן, החברה נבחרה ב-2018 לחלוצת טכנולוגיה של הפורום הכלכלי העולמי.
+  - ציטוט: „Watergen selected as a World Economic Forum Technology Pioneer.“
+  - [Watergen, אודות](https://watergen.com/about/) · שורה 29 · confirmed
+- **c77** לפי אתר ווטרגן, החברה נבחרה בידי Frost & Sullivan לאחת מ-50 החברות החדשניות בעולם.
+  - ציטוט: „Watergen named among the World’s 50 Most Innovative Companies by Frost & Sullivan.“
+  - [Watergen, אודות](https://watergen.com/about/) · שורה 47 · confirmed
+- **c40** AFP כתבה שבעזה פועלות רק מעט מכונות, ולכן ווטרגן רחוקה מלענות על הביקוש של שני מיליון תושבים.
+  - ציטוט: „With just a few machines operating in Gaza, Watergen is far from meeting demand for the two million people who live in the crowded coastal enclave wedged between Israel, Egypt and the Mediterranean Sea.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 16 · confirmed
+- **c41** חאלד אמר ל-AFP שמכונה או שתיים לא ישנו דבר, אך הן מראות שיש פתרון.
+  - ציטוט: „One or two machines won’t change anything,” he told AFP. But “it shows there is a solution”.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 43 · confirmed
+- **c44** מירילשוילי התלונן שאינו יכול לראות את מכונותיו בפעולה, כי ישראלים אסורים בכניסה לרצועה.
+  - ציטוט: „Mirilashvili lamented that he cannot see his machines at work, as Israelis are forbidden from entering the strip.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 34 · confirmed
+- **c43** לפי AFP, חמאס לא הגיב מיד לבקשת תגובה.
+  - ציטוט: „Hamas did not immediately respond to a request for comment.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 45 · confirmed
+- **c57** לפי ג'רוזלם פוסט, מירילשוילי אמר שהבעיה הגדולה ביותר היא שהחברה אינה מצליחה לספק את הביקוש הגדל.
+  - ציטוט: „Our greatest problem is that we cannot supply the growing demand,” said Mirilashvili.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 26 · confirmed
+- **c22** לפי AFP, מנכ"ל ווטרגן ריצה זמן בכלא רוסי בעקבות הרשעה בחטיפה, במשפט שבית הדין האירופי לצדק מצא אחר כך שהיה פגום.
+  - ציטוט: „The company CEO and president has a colorful personal history, including time spent in a Russian prison following a kidnapping conviction in a trial the European Court of Justice later found was flawed.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 28 · confirmed
+- **c13** לפי כיתוב תמונה של AFP, מירילשוילי נפגש עם AFP במשרדיו בפתח תקווה.
+  - ציטוט: „talks to AFP at his offices in the Israeli city of Petah Tikva, on November 17, 2020.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 7 · confirmed
+- **c14** לפי AFP, משרדי ווטרגן נמצאים במגדל זכוכית בתל אביב, כ-80 ק"מ צפונית לעזה.
+  - ציטוט: „Watergen’s offices are located in a glass tower in Tel Aviv, some 80 kilometers (50 miles) north of Gaza.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 26 · confirmed
+- **c64** לפי JNS, ה-GEN-350 שוקל 780 ק"ג וניתן להתקנה בקלות.
+  - ציטוט: „With a weight of just 780 kg. (1,700 pounds), the GEN-350 is transportable and can be installed easily.“
+  - [Israel Hayom, 20.5.2019](https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan) · שורה 46 · confirmed
+- **c65** לפי אלגמיינר/JNS, ה-GEN-350 שוקל 800 ק"ג וניתן להתקנה בקלות.
+  - ציטוט: „With a weight of just 800 kilograms, the GEN-350 is transportable and can be installed easily.“
+  - [Algemeiner, 2019](https://www.algemeiner.com/?p=475093) · שורה 6 · confirmed
+- **c53** לפי ג'רוזלם פוסט, ווטרגן מפיקה מי שתייה ב-250 ואט-שעה לליטר בלבד, כשני עד ארבעה סנט לליטר.
+  - ציטוט: „Watergen produces safe drinking water at only 250Wh/L – or, in financial terms, a mere two to four cents per liter.“
+  - [Jerusalem Post](https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328) · שורה 46 · confirmed
+- **c54** לפי CleanTechnica, יחידות ווטרגן צורכות 200 ואט-שעה לליטר מים.
+  - ציטוט: „Watergen’s units consume 200 watt-hours per liter of water generated or 1 kilowatt-hours of power for 5 liters of water.“
+  - [CleanTechnica, 14.2.2019](https://cleantechnica.com/2019/02/14/watergens-atmospheric-water-generators-pull-water-from-thin-air/) · שורה 9 · confirmed
+- **c46** לפי אתר ווטרגן, בדצמבר 2019 נחנך מחולל GEN-M בבניין העירייה בעבסאן אל-כבירה, מחולל המים מאוויר הראשון בעזה, שהוצג בשיתוף מכון ערבה ושותפים פלסטינים.
+  - ציטוט: „In December 2019, a GEN-M was inaugurated in the town’s municipal building — the first atmospheric water generator in Gaza, introduced with the Arava Institute and its Palestinian partners.“
+  - [Watergen, עמוד פעילות הומניטרית](https://watergen.com/humanitarian/) · שורה 55 · confirmed
+- **c28** לפי חאלד מארגון דמור, כשלחות האוויר מעל 65 אחוזים המכונות מפיקות כ-5,000 ליטר ביום.
+  - ציטוט: „When the air’s humidity level is above 65 percent, Watergen’s machines can produce about 5,000 liters of drinking water per day, said Khalil of the Palestinian group Damour.“
+  - [Inquirer (סוכנות ידיעות), ינואר 2021](https://newsinfo.inquirer.net/?p=1379604) · שורה 40 · confirmed
+- **c56** לפי מיכאל רוטמן מווטרגן, בתי חולים פונים יותר ויותר לחברה בגלל המים המושלמים שהמכונות מפיקות.
+  - ציטוט: „Michael shared that hospitals are increasingly coming to Watergen for their products because of the perfect water they generate.“
+  - [CleanTechnica, 14.2.2019](https://cleantechnica.com/2019/02/14/watergens-atmospheric-water-generators-pull-water-from-thin-air/) · שורה 16 · confirmed
+- **c86** מאז: 2009
+  - ציטוט: „The innovation—and the company—dates to 2009“
+  - [Hadassah Magazine: Israeli Scene (Watergen)](https://www.hadassahmagazine.org/?p=25154) · שורה 6 · confirmed
+- **c87** בעלים: מיכאל מירילשוילי
+  - ציטוט: „which was acquired by Israeli-Georgian businessman Michael Mirilashvili in 2016“
+  - [Hadassah Magazine: Israeli Scene (Watergen)](https://www.hadassahmagazine.org/?p=25154) · שורה 7 · confirmed
+- **cm82** לפי AP, בשנות ה-2000 ישב מירילשווילי שמונה שנים בכלא ברוסיה באשמות חטיפה שלדבריו הן מפוברקות.
+  - ציטוט: „In the 2000s, he spent eight years behind bars in Russia on kidnapping charges he dismissed as fabricated.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 117 · confirmed
+- **cm70** לפי Israel Hayom, Watergen ומכון ערבה בקשר עם גופי מימון בינלאומיים והציעו תוכנית לאספקת מאות מחוללים לעזה.
+  - ציטוט: „Watergen and the Arava Institute are in contact with international funding agencies and have proposed a plan for providing hundreds of AWGs to Gaza“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 52 · confirmed
+- **cm47** לפי Israel Hayom, המחולל החדש מומן על ידי ג'פרי אברמסון וקרנותיו, ועדת הסיוע ההומניטרי של נווה שלום-ואחת אל-סלאם ועמותות ידידים, וריצ'רד ונאנסי מוסקוביץ.
+  - ציטוט: „The new water generator has been funded by Jeffrey Abramson and his foundations; the Humanitarian Aid Committee of Neve Shalom-Wahat al-Salam and Friends Associations; and Richard and Nancy Moskowitz.“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 55 · confirmed
+- **cm66** יו"ר Watergen מקסים פסיק אמר שבשל החמרת משבר מי השתייה והקורונה הפוגעת בבעלי מערכת חיסון מוחלשת, הצורך בגישה חדשנית ברור מתמיד.
+  - ציטוט: „“With the drinking water crisis becoming worse every day, and the coronavirus plaguing those with compromised immune systems, the need for an innovative approach to addressing this issue has never been clearer,”“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 18 · confirmed
+- **cm68** לפי AP, מירילשווילי רוצה לספק מאות מחוללים שמפיקים מי שתייה מאוויר, וחברתו Watergen שלחה מכונה לבית חולים בעזה בשבוע שקדם לכתבה, במקרה נדיר של שיתוף פעולה ישראלי-פלסטיני.
+  - ציטוט: „Michael Mirilashvili wants to deliver hundreds of generators that produce drinking water out of thin air.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 46 · confirmed
+- **cm71** לפי AP, Watergen תרמה את המכונה לבית החולים ומוכנה למכור מכשירים נוספים לעזה ב"הנחה משמעותית".
+  - ציטוט: „Watergen, which donated the new machine to the hospital, said it is prepared to sell additional devices to Gaza at a “substantial discount.”“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 116 · confirmed
+- **cm45** לפי Israel Hayom, בדיקות מים שנעשו בפיילוט הראשון הראו שאיכות מי השתייה היא הטובה ביותר שנראתה ברצועת עזה בשנים האחרונות.
+  - ציטוט: „Recent water tests produced by the first pilot show that the quality of the drinking water is the best seen in the Gaza Strip in years.“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 51 · confirmed
+- **cm63** ד"ר מוחמד אבו נאדה, ראש המחלקה האונקולוגית בבית החולים א-רנתיסי, אמר שמטופליו זקוקים למים נקיים, אך המכונה אינה פועלת ברציפות כי היא תלויה בחשמל לא יציב.
+  - ציטוט: „Dr Muhammad Abu Nada, head of the oncology department at Al-Rantisi Hospital, said his patients need clean water “with sodium beneficial to the body.” However, the machine does not run constantly because it depends on unreliable utility power.“
+  - [Al Jazeera, 30.1.2021](https://aljazeera.com/news/2021/1/30/high-technology-assists-gazas-contaminated-water-emergency) · שורה 29 · confirmed
+- **cm51** נשיא Watergen מיכאל מירילשווילי נחוש היה לעזור לאחר שפאיז חוסייני מחברת מאיית אל-אהל, חברה פלסטינית שמקדמת פרויקטי מים וחשמל בעזה, סיפר לו על המצוקה בבית החולים.
+  - ציטוט: „Watergen President Michael Mirilashvili was determined to help once he found out about the hospital’s dire need from Fayez Husseini of Mayet Al Ahel“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 8 · confirmed
+- **cm44** פרויקט הפיילוט בעבסאן אל-כביראה היה מאמץ משותף של Watergen, מכון ערבה ללימודי סביבה, המנהל לתיאום ולקישור לרצועת עזה ועוד גורמים.
+  - ציטוט: „This pilot project was a cooperative effort involving Watergen, Israel’s Arava Institute for Environmental Studies, the Coordination and Liaison Administration (CLA) to the Gaza Strip“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 22 · confirmed
+- **cm55** מירילשווילי אמר לאל-ג'זירה שמשבר מי השתייה בעזה השפיע עליו אישית ושהוא רוצה שלכל ילד שם תהיה גישה למי שתייה באיכות הטובה ביותר.
+  - ציטוט: „“We want every child there to have access to the best-quality drinking water,” he said.“
+  - [Al Jazeera, 30.1.2021](https://aljazeera.com/news/2021/1/30/high-technology-assists-gazas-contaminated-water-emergency) · שורה 15 · confirmed
+- **cm41** לפי הערכות האו"ם שצוטטו ב-AP, מחסור בחשמל מונע טיפול תקין בשפכים, ויותר מ-100 אלף מ"ק שפכים מטופלים בצורה לקויה זורמים מדי יום לים התיכון.
+  - ציטוט: „Electricity shortages prevent proper sewage treatment, forcing the strip to spew over 100,000 cubic meters (3.5 million cubic feet) of poorly treated sewage into the Mediterranean each day, according to UN estimates.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 52 · confirmed
+- **cm59** לפי AP, אחת ממכונות מירילשווילי הותקנה על גג המרכז הרפואי א-רנתיסי בעיר עזה.
+  - ציטוט: „He spoke days after one of his machines was installed on the roof of the Al-Rantisi Medical Center in Gaza City.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 95 · confirmed
+- **cm65** לפי AP, בשל הפסקות חשמל תכופות המכונה תחובר בקרוב ללוחות סולאריים.
+  - ציטוט: „But because of frequent power outages, the machine will soon be connected to solar panels.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 103 · confirmed
+- **cm75** לפי AP, מירילשווילי נולד בג'ורג'יה, שולט באימפריה עסקית שכללה קזינואים, מלונות, נפט, נדל"ן והרשת החברתית הגדולה ברוסיה, ומבלה זמן רב בישראל שבה הוא פילנתרופ בולט.
+  - ציטוט: „He now spends much of his time in Israel, where he is a prominent philanthropist.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 119 · confirmed
+- **cm77** לפי Israel21c, דגם GENNY הביתי מפיק עד 30 ליטר ביום, GEN-M הבינוני עד 800 ליטר ו-GEN-L התעשייתי עד 5,000 ליטר ביום.
+  - ציטוט: „The home-scale GENNY can produce up to 30 liters of water per day, the medium-scale GEN-M produces up to 800 liters and the industrial GEN-L can make as many as 5,000 liters of water per day.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 32 · confirmed
+- **cm64** לפי Israel21c, המחולל על גג בית החולים מופעל מרשת החשמל של בית החולים ובקרוב יחובר ללוחות סולאריים, והוא מסוגל להפיק עד 800 ליטר מים נקיים בכל שעות היממה.
+  - ציטוט: „The AWG on the roof of the hospital is powered by the hospital’s electricity grid but will soon be connected to solar panels. It can produce up to 800 liters of clean water 24/7.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 15 · confirmed
+- **cm78** לפי Israel21c, מכשיר GENNY של Watergen היה אחד מתשעה מוצרים ישראליים ברשימת 100 ההמצאות המובילות של TIME לשנת 2019 וזכה בפרס ראשון ב-CES 2020 ליעילות חשמלית.
+  - ציטוט: „Watergen’s GENNY was one of nine Israeli products to make TIME’s Top 100 Inventions of 2019 list and won first prize at CES 2020 for electrical efficiency.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 33 · confirmed
+- **cm60** לפי AP, יום אחד לאחר המסירה החלה המכונה, קוביה כחולה בגודל מכונת מכירה, להפיק מים קרים ונקיים למחלקה האונקולוגית לילדים בבית החולים.
+  - ציטוט: „Just a day after delivery, the generator, a large blue cube roughly the size of a vending machine, began producing cold, clean water for the hospital’s pediatric cancer ward.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 96 · confirmed
+- **cm72** דיוויד להרר, מנהל מכון ערבה, אמר שהכנסת Watergen לעזה היא הוכחה שפלסטינים וישראלים יכולים לעשות יותר מאשר לשגר התקפות זה על זה.
+  - ציטוט: „“The introduction of Watergen into Gaza is not only a proof of concept for a cutting-edge technology but a proof of concept that Palestinians and Israelis can do more than launch attacks at each other,”“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 29 · confirmed
+- **cm52** חוסייני אמר שבחן אפשרויות שונות והגיע למסקנה שמכונת Watergen היא הפתרון המהיר והפשוט ביותר.
+  - ציטוט: „He said he looked at various options and concluded the Watergen machine provided the fastest and simplest solution.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 124 · confirmed
+- **cm50** לפי AP, מירילשווילי תרם את המחולל לאחר שפנה אליו פאיז חוסייני, איש עסקים פלסטיני מירושלים ומנכ"ל לשעבר של חברת הסלולר הפלסטינית ווטניה.
+  - ציטוט: „Mirilashvili donated the generator to the hospital after he was approached by Jerusalem-based Palestinian businessman Fayez Husseini, a former chief executive of Palestinian mobile phone company Wataniya.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 121 · confirmed
+- **cm43** לפי Israel21c, מחולל GEN-M התקין קודם במבנה העירייה בשכונת עבסאן אל-כביראה בעזה, בחסות קרן קנדי ליי, כפי שדווח בפברואר 2020.
+  - ציטוט: „As we reported in February, the Kennedy Leigh Foundation sponsored the installation of a GEN-M machine at the municipal building in the Gazan neighborhood of Abasan al-Kabira.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 21 · confirmed
+- **cm76** לפי AP, הטכנולוגיה של Watergen פותחה במקור לשימוש צבאי ב-2009 ועברה לשוק האזרחי לאחר שמירילשווילי רכש את החברה ב-2017.
+  - ציטוט: „Watergen’s technology was initially developed for military use in 2009, but it shifted gears to civilian markets after Mirilashvili bought the company in 2017.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 109 · confirmed
+- **cm42** לפי Israel Hayom, המחולל הראשון נמסר לעיריית עבסאן אל-כביראה בדצמבר 2019 ונחנך בפברואר 2020, והשני הותקן במרכז הרפואי א-רנתיסי כחודשיים לפני פרסום הכתבה.
+  - ציטוט: „Israeli-Palestinian cooperation, including with the Watergen Company, the Arava Institute for Environmental Studies, and Palestinian partners, delivered its first generator, which produces clean drinking water from the atmosphere, to the Municipality of Abasan Al-Kabir“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 45 · confirmed
+- **cm80** לפי אל-ג'זירה (ינואר 2021), הלוחות הסולאריים הקטנים מסוגלים להפעיל את המכשירים רק חמש שעות ביום.
+  - ציטוט: „Unfortunately, the small solar-energy panels can only keep the devices running for five hours a day.“
+  - [Al Jazeera, 30.1.2021](https://aljazeera.com/news/2021/1/30/high-technology-assists-gazas-contaminated-water-emergency) · שורה 27 · confirmed
+- **cm61** לפי Israel21c (מאי 2020), ילדי בית החולים לסרטן ילדים היחיד בעזה וצוותו קיבלו גישה למי שתייה בטוחים הודות למחולל מים אטמוספרי של חברת Watergen הישראלית.
+  - ציטוט: „Children and staff at Gaza’s only pediatric cancer hospital now have access to safe drinking water thanks to an atmospheric water generator (AWG) from Israel’s Watergen.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 5 · confirmed
+- **cm67** מירילשווילי אמר בראיון ל-AP שהוא רוצה לשלוח לעזה עוד מחוללי מים כי הם שכניו וחבל לראות אותם סובלים ממחסור חמור במים.
+  - ציטוט: „In an interview, Mirilashvili said he wants to send more water generators to Gaza “because they are our neighbors and it’s a great pity to look at them suffering from such severe water shortages.”“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 54 · confirmed
+- **cm81** לפי The Times of Israel (נובמבר 2023), בית החולים הילדים א-רנתיסי נסגר בתחילת החודש לאחר אזהרות חוזרות של צה"ל לפנות אותו.
+  - ציטוט: „The hospital closed earlier this month after repeated warnings from the IDF to evacuate.“
+  - [The Water Network, נובמבר 2023](https://thewaternetwork.com/water-news-post-TFp/goZXLgYI1LGdmEwanZ0V0A) · שורה 24 · confirmed
+- **cm62** נימה עשור מקרן הסעד לילדי פלסטין (PCRF), ארגון צדקה אמריקאי שמפעיל את המחלקה, אמרה שילדים בטיפול בסרטן זקוקים למזון ומים נקיים כי מערכת החיסון שלהם נפגעה.
+  - ציטוט: „The children undergoing cancer treatment at the Gaza hospital need clean food and water because their immune system has been compromised, said Nima Ashour of the Palestine Children's Relief Fund, a U.S.-based charity that runs the pediatric department.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 100 · confirmed
+- **cm53** לפי Israel21c, מירילשווילי וחברת מאיית אל-אהל החליטו לתרום את המכונה בגלל דחיפות המצב.
+  - ציטוט: „Mirilashvili and Mayet Al Ahel decided to donate the machine due to the urgency of the situation.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 13 · confirmed
+- **cm58** חוסייני סיפר שהם פגשו את Watergen ושבועיים לאחר מכן המכונה כבר הייתה בעזה.
+  - ציטוט: „We met Watergen and two weeks later the machine was in Gaza.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 11 · confirmed
+- **cm57** חוסייני אמר שלפרויקט זה הרשויות הישראליות נתנו אישור מהיר להעברת המחולל דרך הגבול, ושלא היו מגעים עם שלטונות חמאס בעזה.
+  - ציטוט: „Husseini said for this project, Israeli authorities gave quick approval to move the generator across the border.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 127 · confirmed
+- **cm74** באסם נעים, בכיר בחמאס שלא הכיר את הפרויקט, אמר שלדעתו אין בעיה בשיתוף פעולה עם ישראל בענייני הומניטריים שנוגעים לחיי תושבי עזה.
+  - ציטוט: „Bassem Naim, a Hamas official who was not familiar with the project, said he believes it’s all right to cooperate with Israel in humanitarian matters that affect the life of Gazans.“
+  - [Asharq Al-Awsat (AFP)](https://english.aawsat.com/home/article/2271786/israeli-billionaire-hopes-bring-water-parched-gaza) · שורה 26 · confirmed
+- **cm79** לפי AP, Watergen פרסה את מכונותיה ביותר מ-60 מדינות, בהן הודו, אוזבקיסטן וקליפורניה.
+  - ציטוט: „Watergen has deployed its machines in over 60 countries, both developing countries lacking water infrastructure, such as India and Uzbekistan, and in areas of developed countries suffering from drought, such as California.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 120 · confirmed
+- **cm49** לפי The Times of Israel, מירילשווילי סבסד מחצית מעלות כל מכונה, וידידי מכון ערבה גייסו את היתר ורכשו את הלוחות הסולאריים.
+  - ציטוט: „Watergen is owned by billionaire Michael Mirilashvili, who subsidized half the cost of each machine, with the Friends of the Arava Institute raising the rest of the funds, and buying the solar panels.“
+  - [The Water Network, נובמבר 2023](https://thewaternetwork.com/water-news-post-TFp/goZXLgYI1LGdmEwanZ0V0A) · שורה 21 · confirmed
+- **cm73** חוסייני אמר שלדעתו שני הצדדים צריכים להוריד חשמל ומי שתייה מהשולחן ושזה לא צריך להיות חלק מהפוליטיקה.
+  - ציטוט: „“I think both sides need to take electricity and drinking water off the table,” he said.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 129 · confirmed
+- **cm69** לפי AP, לאחר אישור מהיר לפרויקט בית החולים מירילשווילי מאמין שהתהליך יהיה קל יותר ושבתוך שנה יוכל לספק מספיק מחוללים לצורכי מי השתייה היומיים של הרצועה.
+  - ציטוט: „After winning swift permission for the hospital project, Mirilashvili believes the procedure will now get easier and that he could deliver enough water generators to meet the territory’s daily drinking water needs within a year.“
+  - [Ynetnews, מתוך דיווח ה-New York Times](https://www.ynetnews.com/magazine/article/Bk4OzWgcL) · שורה 114 · confirmed
+- **cm54** לפי אל-ג'זירה (ינואר 2021), מיליארדר רוסי-ישראלי שנחרד מתמונות ילדים ממלאים מים במיכלי פלסטיק מרוכל רחוב החליט לפעול.
+  - ציטוט: „A Russian-Israeli billionaire – shocked by images of children filling water in plastic containers from a street vendor – decided to act.“
+  - [Al Jazeera, 30.1.2021](https://aljazeera.com/news/2021/1/30/high-technology-assists-gazas-contaminated-water-emergency) · שורה 12 · confirmed
+- **cm46** לפי Israel Hayom, המחולל השלישי הוא הגדול ביותר של Watergen עד כה, מפיק 5,000 ליטר ביום ומיועד למרכז הרפואי נאסר בחאן יונס, בית החולים השני בגודלו בעזה.
+  - ציטוט: „The unit donated through this collaborative philanthropic effort is the largest Watergen generator to date.“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 48 · confirmed
+- **cm56** מכונת ה-GEN-M ששקלה 780 ק"ג הועברה לעיר עזה מישראל דרך מעבר כרם שלום.
+  - ציטוט: „And so was getting the 780-kilo GEN-M machine to Gaza City from Israel via the Kerem Shalom border crossing.“
+  - [Israel21c, מאי 2020](https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/) · שורה 6 · confirmed
+- **cm48** לפי Israel Hayom, הפרויקט הוא חלק מפורום הסביבה Track II הממומן על ידי האיחוד האירופי.
+  - ציטוט: „The project is part of the Track II Environmental Forum funded by the European Union.“
+  - [Israel Hayom, 29.7.2020](https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/) · שורה 54 · confirmed
+
+## מקורות (19)
+
+- **src1** CBN News · press · https://www2.cbn.com/news/news/israeli-company-makes-water-out-air-worldwide-friends-out-enemies-middle-east
+- **src2** Inquirer (סוכנות ידיעות), ינואר 2021 · press · https://newsinfo.inquirer.net/?p=1379604
+- **src4** Israel Hayom, 20.5.2019 · press · https://www.israelhayom.com/2019/05/20/israeli-tech-provides-fresh-water-to-120-orphans-in-uzbekistan
+- **src5** Dezeen, 21.12.2017 · press · https://www.dezeen.com/2017/12/21/watergen-machine-extracts-water-from-air-used-humanitarian-efforts-technology-design/amp/
+- **src6** Euronews, 6.1.2021 · press · https://www.euronews.com/green/2021/01/06/tech-firm-extracts-thousands-of-litres-of-drinking-water-from-the-air-in-gaza
+- **src7** Jerusalem Post · press · https://jpost.com/israel-news/israeli-company-creating-water-from-plain-air-eyes-global-expansion-582328
+- **src8** Watergen, אודות · organisation · https://watergen.com/about/
+- **src9** Watergen, עמוד פעילות הומניטרית · organisation · https://watergen.com/humanitarian/
+- **src10** Taipei Times (סוכנות ידיעות), 6.1.2021 · press · https://www.taipeitimes.com/News/world/archives/2021/01/06/2003750047
+- **src11** Times of Central Asia, 2019 · press · https://timesca.com/israel-s-watergen-to-help-uzbekistan-fight-water-shortage/
+- **src12** CleanTechnica, 14.2.2019 · press · https://cleantechnica.com/2019/02/14/watergens-atmospheric-water-generators-pull-water-from-thin-air/
+- **src13** Algemeiner, 2019 · press · https://www.algemeiner.com/?p=475093
+- **src14** Hadassah Magazine: Israeli Scene (Watergen) · press · https://www.hadassahmagazine.org/?p=25154
+- **src9002** Ynetnews, מתוך דיווח ה-New York Times · press · https://www.ynetnews.com/magazine/article/Bk4OzWgcL
+- **src9003** Israel Hayom, 29.7.2020 · press · https://www.israelhayom.com/2020/07/29/israel-donates-3rd-water-generator-to-gaza-strip/
+- **src9004** Israel21c, מאי 2020 · press · https://archive.israel21c.org/israeli-drinking-water-generator-donated-to-gaza-hospital/
+- **src9005** Al Jazeera, 30.1.2021 · press · https://aljazeera.com/news/2021/1/30/high-technology-assists-gazas-contaminated-water-emergency
+- **src9006** The Water Network, נובמבר 2023 · press · https://thewaternetwork.com/water-news-post-TFp/goZXLgYI1LGdmEwanZ0V0A
+- **src9007** Asharq Al-Awsat (AFP) · press · https://english.aawsat.com/home/article/2271786/israeli-billionaire-hopes-bring-water-parched-gaza
+
+## תמונות (14)
+
+- **m1** שני עמודי מי שתייה לבנים עם הלוגו של ווטרגן ועם ברזים מכרום, מונחים ליד קיר עץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Watergen_cooler.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m2** אנשים מרימים כוסות מים מול שלטי "Creating Water from Air" של ווטרגן, באירוע בבית הנשיא באוקטובר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Beit_HaNassi%2C_October_2021_%28ABG_8578%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m3** הלוגו של ווטרגן: האותיות באנגלית בשחור, ו-g כחולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:WaterGen_Logo_HIRES.jpg · Wikimedia Commons · קרדיט: Water-Gen · רישיון: Public domain
+- **m4** אזרח וחיילים אמריקאים עומדים ליד מכשיר שחור עם כוסות חד-פעמיות. לפי תיאור התמונה, זו יחידת WaterGen 250G שמוצגת בתערוכה בקנדהאר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Warrior_expo_shows_off_new_equipment_DVIDS644243.jpg · Wikimedia Commons · קרדיט: Sgt. Gregory Williams · רישיון: Public domain
+- **m10** מיכאל מירילשוילי מרים כוס מים באירוע באוקטובר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mikhael_Mirilashvili%2C_October_2021_%28ABG_8578%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m11** אדם במעיל אדום ליד ספינת מטען עם סמלי הסהר האדום הטורקי, במשלוח סיוע לעזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alper_Kucuk_Gaza_Shipment.jpg · Wikimedia Commons · קרדיט: TurkishRC · רישיון: CC BY 4.0
+- **m12** חייל צה"ל שותה ממימייה בחמסין בעזה, צילום ארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:An_IDF_soldier_takes_a_drink_in_the_%22Hamsin%22_hot_weather_in_Gaza_%28FL45746770%29.jpg · Wikimedia Commons · קרדיט: Uzi Keren · רישיון: CC BY 4.0
+- **m13** אוהל מעון יום ברצועת עזה עם ציורי ילדים על הקירות, אפריל 2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Day_care_centre_gaza_strip_april_2009.jpg · Wikimedia Commons · קרדיט: Marius Arnesen · רישיון: CC BY-SA 3.0
+- **m14** אתר בנייה גדול בעיר ברצועת עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaza_%2819104682242%29.jpg · Wikimedia Commons · קרדיט: Heinrich Böll Foundation Palestine &amp; Jordan from Ramallah, Palestine · רישיון: CC BY 2.0
+- **m15** עדר כבשים באחו וחומה לבנה עם מגדל שמירה ברקע, ברצועת עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaza_%2819112099742%29.jpg · Wikimedia Commons · קרדיט: Heinrich Böll Foundation Palestine &amp; Jordan from Ramallah, Palestine · רישיון: CC BY 2.0
+- **m16** מעבר הליכה מקורה וגדור בין שתי גדרות ברצועת עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaza_-_19117908235.jpg · Wikimedia Commons · קרדיט: Heinrich Böll Foundation Palestine &amp; Jordan · רישיון: CC BY 2.0
+- **m901** חוף הים בעיר עזה: מתרחצים, דוכנים ושמשיות על החול
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg · Wikimedia Commons · קרדיט: Gus at Dutch Wikipedia · רישיון: Public domain
+- **m902** מבט על עיר עזה מגובה, עם הים באופק
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_75660_view_of_gaza_city.jpg · Wikimedia Commons · קרדיט: רוני קניגסברג · רישיון: CC BY 2.5
+- **m905** גגות בנייני מגורים ומסגד בעיר עזה
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaza_Strip_-_Palestine.JPG · Wikimedia Commons · קרדיט: Al Mogheer shurrab · רישיון: CC BY-SA 3.0
+
+## סרטונים (9)
+
+- **m5** סרט של החברה על התקנת מחולל מים מאוויר בבית החולים היחיד לילדים חולי סרטן בעזה. · https://www.youtube.com/watch?v=SN4KEQ5y0g8 · Watergen
+- **m6** סרט של החברה על מחולל מים מאוויר שסופק למתקן רפואי בעיר רקה שבסוריה, לפליטים סורים. · https://www.youtube.com/watch?v=p0SAw2wY2ns · Watergen
+- **m7** כתבה של i24NEWS English על ווטרגן, חברה ישראלית שהופכת לחות באוויר למי שתייה. · https://www.youtube.com/watch?v=4_MID_spQ8E · i24NEWS English
+- **m8** קטע תיעודי של חדשות כאן על הטכנולוגיה של ווטרגן, כפי שהחברה העלתה אותו לערוץ שלה. · https://www.youtube.com/watch?v=dtIsbLo1o3I · Watergen
+- **m9** כתבה של Business Today על Genny, מכשיר ישראלי שהופך אוויר למי שתייה. · https://www.youtube.com/watch?v=jnJNNS3TAng · Business Today
+- **m900** כתבה של אל אספקטדור על Watergen, החברה הישראלית שהופכת את האוויר בעזה למי שתייה. · https://www.youtube.com/watch?v=Kwa-IrfAsNw · YouTube
+- **m903** דיווח של AFP על חברה ישראלית שמפיקה מי שתייה מאוויר בעזה. · https://www.youtube.com/watch?v=DEp7tdbV374 · YouTube
+- **m904** דיווח של AP Archive (מאי 2020): מחולל מים חדש עשוי להיות פתרון למשבר המים ברצועת עזה. · https://www.youtube.com/watch?v=652ORkAPm7o · AP Archive
+- **m906** סרט של Watergen: פנייה של החברה הישראלית למזכ"ל האו"ם לשתף פעולה בפתרון מחסור המים בעזה. · https://www.youtube.com/watch?v=Yqsf_NRnHAo · Watergen
+
+## מחלוקות (6)
+
+- איפה יושבת ווטרגן?
+  - ג'רוזלם פוסט: בראשון לציון ‹c12›
+  - כיתוב תמונה של AFP: מירילשוילי נפגש עם AFP במשרדיו בפתח תקווה ‹c13›
+  - AFP: במגדל זכוכית בתל אביב, כ-80 ק"מ צפונית לעזה ‹c14›
+- בכמה מדינות פועלות המכונות?
+  - AFP: ביותר מ-80 מדינות ‹c19›
+  - Euronews: בלמעלה מ-60 מדינות ‹c20›
+  - CBN News: בלמעלה מ-80 מדינות ‹c82›
+- כמה שוקלת מכונת GEN-350?
+  - JNS בישראל היום: 780 ק"ג ‹c64›
+  - אלגמיינר/JNS: 800 ק"ג ‹c65›
+- כמה אנרגיה צריך לליטר מים?
+  - ג'רוזלם פוסט: 250 ואט-שעה לליטר, כשניים עד ארבעה סנט לליטר ‹c53›
+  - CleanTechnica: 200 ואט-שעה לליטר ‹c54›
+- מתי הותקנה המכונה הראשונה בעזה?
+  - אתר ווטרגן: בדצמבר 2019, בבניין העירייה בעבסאן אל-כבירה, עם מכון ערבה ושותפים פלסטינים ‹c46›
+  - Euronews: שלוש המכונות נכנסו לעזה במהלך 2020 ‹c33›
+- כמה מים מפיק המחולל הגדול ביום?
+  - ג'רוזלם פוסט: עד 5,000 ליטר ‹c26›
+  - AFP ו-Euronews: 5,000 עד 6,000 ליטר, לפי לחות האוויר ‹c27, c23›
+  - Dezeen: עד 6,000 ליטר ‹c59›
+  - ח'ליל מארגון דמור: כ-5,000 ליטר ביום, כשהלחות מעל 65 אחוזים. ‹c28›
+
+## מה לא נמצא
+
+- לפי AFP, מנכ"ל ונשיא ווטרגן, מירילשוילי, ריצה זמן בכלא רוסי בעקבות הרשעה בחטיפה, במשפט שבית דין אירופי מצא אחר כך שהיה פגום.
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://watergen.com/case-studies/watergen-provides-water-from-air-solutions-to-uzbekistan
+- מחלוקת שנרשמה במחקר: קיבולת ה-GEN-L מצוינת בין 4,800 ל-6,000 ליטר ביום, לפי המקור
+- מחלוקת שנרשמה במחקר: קיבולת ה-GEN-350 מצוינת בין 800 ל-900 ליטר ביום
+- מחלוקת שנרשמה במחקר: רוב הנתונים על מספר המדינות והיקף ההתקנות (מעל 60 מדינות) מגיעים מהחברה עצמה ולא אומתו באופן עצמאי
+- מחלוקת שנרשמה במחקר: GENNY הוא מכשיר ביתי קטן (כ-26–30 ליטר ביום); מי שמספקים כפרים ובתי חולים הם בעיקר הדגמים GEN-M ו-GEN-L
+- מחלוקת שנרשמה במחקר: מייסד החברה אריה כוהבי; ב-2016 נרכשה על ידי מיכאל מירילשווילי, והחברה מצוינת כישראלית, אך הבעלות היא של איש עסקים גאורגי-ישראלי

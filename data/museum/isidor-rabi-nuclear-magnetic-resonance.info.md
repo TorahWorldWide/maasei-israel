@@ -1,0 +1,321 @@
+# דף מידע: איזידור רבי מדד את המגנטים הזעירים שבגרעין האטום, ושיטתו הובילה ל-MRI
+
+`isidor-rabi-nuclear-magnetic-resonance` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c1** איזידור רבי נולד ב-29 ביולי 1898 ברימנוב, אוסטריה-הונגריה (כיום פולין).
+  - ציטוט: „Born: 29 July 1898, Rymanow, Austria-Hungary (now Poland)“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 3 · confirmed
+- **c2** פרס נובל לפיזיקה לשנת 1944 ניתן לרבי על שיטת התהודה שלו לרישום התכונות המגנטיות של גרעיני אטומים.
+  - ציטוט: „for his resonance method for recording the magnetic properties of atomic nuclei“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 6 · confirmed
+- **c3** רבי נולד למשפחה יהודית באוסטריה דאז, והמשפחה היגרה לארצות הברית כשהיה בן שנה.
+  - ציטוט: „was born into a Jewish family in what was then Austria, but the family emigrated to the U.S. when he was one year old“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 9 · confirmed
+- **c14** ב-1930 החל רבי לחקור את התכונות המגנטיות של גרעיני אטומים.
+  - ציטוט: „In 1930 he began studying the magnetic properties of atomic nuclei“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 3 · confirmed
+- **c7** פרוטונים וניטרונים בגרעינים פועלים כמגנטים קטנים מסתובבים.
+  - ציטוט: „Protons and neutrons in nuclei act like small, rotating magnets.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 11 · confirmed
+- **c15** באמצעות יישום מחוכם של עקרון התהודה הצליח רבי לזהות ולמדוד מצבי סיבוב בודדים של אטומים ומולקולות.
+  - ציטוט: „By an ingenious application of the resonance principle he succeeded in detecting and measuring single states of rotation of atoms and molecules“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 3 · confirmed
+- **c47** שיטת רבי הייתה הבסיס לתהודה מגנטית גרעינית (NMR), שהתגלתה באופן עצמאי בידי פרסל ובלוך ב-1945 וב-1946.
+  - ציטוט: „This method became the basis for nuclear magnetic resonance (NMR), discovered independently by Edward Purcell and Felix Bloch in 1945 and 1946.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 44 · confirmed
+- **c65** בשנות ה-80, כשנלחם בסרטן, בדקו אותו רופאיו במכשיר MRI שצמח ממחקרו המוקדם.
+  - ציטוט: „In the 1980s when he was fighting cancer, his doctors examined him using an MRI (magnetic resonance imaging) machine“
+  - [US National Park Service, Manhattan Project scientists: Isidor Isaac Rabi](https://www.nps.gov/people/manhattan-project-scientists-isidor-isaac-rabi.htm) · שורה 5 · confirmed
+- **c12** עם שובו ב-1929 מונה רבי למרצה לפיזיקה עיונית באוניברסיטת קולומביה, ובשנת 1937 הפך לפרופסור.
+  - ציטוט: „On his return in 1929 he was appointed lecturer in Theoretical Physics at Columbia University, and after promotion through the various grades became professor in 1937.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 1 · confirmed
+- **c17** ב-1959 מונה רבי לחבר מועצת הנגידים של מכון ויצמן למדע ברחובות, ישראל.
+  - ציטוט: „In 1959 he was appointed a member of the Board of Governors of the Weizmann Institute of Science, Rehovoth, Israel.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 6 · confirmed
+- **c24** רבי נולד למשפחה יהודית מסורתית ברימנוב שבגליציה.
+  - ציטוט: „Rabi was born into a traditional Jewish family in Rymanów, Galicia, Austria-Hungary (now Poland)“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 16 · confirmed
+- **c18** לפי הביוגרפיה של האקדמיה הלאומית למדעים, הוריו היו יהודים אורתודוקסים שקראו לו ישראל יצחק רבי.
+  - ציטוט: „His parents were Orthodox Jews who gave their son the name Israel Isaac Rabi.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 8 · confirmed
+- **c32** אביו של רבי שלח להביא אליו את בנו ואשתו, שנקראה שיינדל, זמן קצר אחרי שהגיע לארצות הברית.
+  - ציטוט: „and within a few months, he sent for Rabi and his mother, Sheindel.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 9 · confirmed
+- **c19** בית משפחת רבי היה בגטו יהודי בשכונות העוני של מנהטן.
+  - ציטוט: „The Rabi home was in a Jewish ghetto in the Manhattan slums.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 9 · confirmed
+- **c20** לפי זיכרונות האקדמיה הלאומית, אביו עבד ביום במפעל סחטני עבודה לבגדי נשים, ובלילה ניהל מכולת קטנה שלא הצליחה.
+  - ציטוט: „His father worked in a sweatshop making women's clothes by day, and at night he operated a small but unsuccessful grocery store“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 9 · confirmed
+- **c56** לפי האנציקלופדיה, אביו של רבי עסק בנדל"ן בניו יורק.
+  - ציטוט: „As an infant, he was brought to the United States, where his father engaged in the real estate business in New York City.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 96 · confirmed
+- **c34** רגע מכריע בחייו של רבי הגיע בגיל שתים עשרה בערך, כשגילה את הספרייה הציבורית.
+  - ציטוט: „A defining moment came, however, when Rabi, at about age twelve, discovered the public library.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 12 · confirmed
+- **c21** רבי היה קורא להוט, ורכש חלק גדול מהשכלתו והתעניינותו במדע מספרים שהשאיל מהספרייה הציבורית.
+  - ציטוט: „Rabi was an avid reader and gained much of his education and interest in science through books borrowed from the public library.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 10 · confirmed
+- **c22** המאמר המדעי הראשון של רבי, שנכתב בעוד הוא בבית ספר יסודי, עסק בתכנון קבל רדיו.
+  - ציטוט: „His first scientific paper, written while he was still in elementary school, was on the design of a radio condenser“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 10 · confirmed
+- **c35** הוריו רצו שילמד בישיבה, אך רבי סירב, ולא רצה גם בתיכון הנחשב שאליו הלכו הנערים היהודים המוכשרים.
+  - ציטוט: „but Rabi refused. Nor did he wish to go to Boys High, where all the smart Jewish boys typically went.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 13 · confirmed
+- **c64** לפי שירות הפארקים האמריקאי, רבי סיפר שאמו עשתה אותו למדען בלי שהתכוונה לכך.
+  - ציטוט: „My mother made me a scientist without ever intending to.“
+  - [US National Park Service, Manhattan Project scientists: Isidor Isaac Rabi](https://www.nps.gov/people/manhattan-project-scientists-isidor-isaac-rabi.htm) · שורה 4 · confirmed
+- **c10** ב-1927 קיבל רבי תואר דוקטור על עבודה בנושא התכונות המגנטיות של גבישים.
+  - ציטוט: „In 1927 he received his Ph.D. degree for work on the magnetic properties of crystals.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 1 · confirmed
+- **c11** בעזרת מלגות שהה רבי שנתיים באירופה ועבד בזמנים שונים עם זומרפלד, בוהר, פאולי, שטרן והייזנברג.
+  - ציטוט: „Aided by fellowships, he spent two years in Europe, working at different times with Sommerfeld, Bohr, Pauli, Stern, and Heisenberg.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 1 · confirmed
+- **c36** ב-1929 התקשו חוקרים יהודים למצוא משרות פרופסור, ולכן רבי לא ציפה לקבל משרה אקדמית.
+  - ציטוט: „In 1929 Jewish scholars had great difficulty finding positions as university professors, and because of this, Rabi did not expect to get a faculty position.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 20 · confirmed
+- **c37** הייזנברג המליץ בחום על רבי לקולומביה.
+  - ציטוט: „Heisenberg strongly recommended Rabi.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 20 · confirmed
+- **c60** רבי קיבל משרה בקולומביה בתקופה שבה היה קשה ליהודים לקבל מינויים אקדמיים, הודות להמלצה מצוינת של הייזנברג.
+  - ציטוט: „He had obtained a post there during a time period when it was difficult for Jews to attain academic appointments“
+  - [National MagLab, Isidor Isaac Rabi](https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/isidor-isaac-rabi/) · שורה 7 · confirmed
+- **c42** ב-1933 הורו השלטונות הגרמניים לאוטו שטרן, יהודי, לעזוב את משרתו באוניברסיטת המבורג, דבר שהטריד את רבי.
+  - ציטוט: „In 1933 Otto Stern, a Jew, was ordered by the German authorities to leave his faculty position at the University of Hamburg.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 37 · confirmed
+- **c38** ב-1933 זיהו כהן ורבי ארבע קרניות בגלאי, ומכך הסיקו שספין הגרעין של נתרן הוא 3/2.
+  - ציטוט: „In 1933 Cohen and Rabi detected four distinct beamlets reaching the detector, and from this they could infer unequivocally that the nuclear spin of sodium is 3/2.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 28 · confirmed
+- **c8** לפי אתר פרס נובל, ב-1938 העביר רבי קרן מולקולות דרך שדה מגנטי.
+  - ציטוט: „In 1938, Isaac Isidor Rabi passed a beam of molecules through a magnetic field.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 11 · confirmed
+- **c9** כשהקרן נחשפה לגלי רדיו, כיוון הסיבוב יכול היה להשתנות, אך רק בשלבים מסוימים בהתאם למכניקת הקוואנטים.
+  - ציטוט: „When the beam was exposed to radio waves, the direction of rotation could be changed, but only in certain stages, in accordance with quantum mechanics.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 11 · confirmed
+- **c39** בניסוי השלישי ב-1939 הוחלף שדה T הסטטי בשדה חלש שהתנדנד בתדר רדיו מתכוונן.
+  - ציטוט: „The new feature of this experiment was that the static T-field was replaced by a weak field that oscillated at an adjustable radio frequency.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 34 · confirmed
+- **c23** לפי נורמן רמזי, רבי המציא את שיטת התהודה המגנטית בקרן מולקולרית, ששימשה אותו ואת עמיתיו למדוד מומנטים מגנטיים ומומנטי רבעון חשמליים של גרעינים רבים.
+  - ציטוט: „including the invention of the molecular beam magnetic resonance method, which he and his associates used to measure magnetic moments and electric quadrupole moments of many atomic nuclei“
+  - [National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993](https://nap.nationalacademies.org/read/2201/chapter/65) · שורה 6 · confirmed
+- **c41** ניתוח נתוני הדאוטריום חשף שלדאוטרון יש מומנט רבעון חשמלי לא ידוע בנוסף למומנט המגנטי.
+  - ציטוט: „The analysis of the deuterium data revealed that the deuteron had, in addition to the known magnetic moment, an unknown electric quadrupole moment.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 35 · confirmed
+- **c59** הטכניקה של רבי אפשרה מדידות מדויקות של מומנטים מגנטיים גרעיניים יותר מכל מה שהיה אפשרי קודם.
+  - ציטוט: „it enabled more precise measurements of nuclear magnetic moments than had ever been previously possible“
+  - [National MagLab, Isidor Isaac Rabi](https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/isidor-isaac-rabi/) · שורה 4 · confirmed
+- **c63** פרס נובל לפיזיקה לשנת 1952 הוענק לפליקס בלוך ולאדוארד פרסל על שיטות חדשות למדידות מגנטיות גרעיניות מדויקות.
+  - ציטוט: „The Nobel Prize in Physics 1952 was awarded jointly to Felix Bloch and Edward Mills Purcell“
+  - [Nobel Foundation, Physics 1952 (Bloch and Purcell)](https://www.nobelprize.org/prizes/physics/1952/summary/) · שורה 9 · confirmed
+- **c27** אחרי המלחמה המשיך רבי במחקרו, שתרם להמצאת הלייזר והשעון האטומי.
+  - ציטוט: „After the war he continued his research, which contributed to the inventions of the laser and the atomic clock.“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 20 · confirmed
+- **c62** קרוב למותו נעזרו הרופאים בדימות תהודה מגנטית כדי לאבחן את רבי, פרי מעשי של עבודתו.
+  - ציטוט: „Shortly before his death, Rabi experienced first-hand the practical offspring of his magnetic resonance work when doctors used MRI to aid in his diagnosis.“
+  - [National MagLab, Isidor Isaac Rabi](https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/isidor-isaac-rabi/) · שורה 12 · confirmed
+- **c55** רבי מת ב-11 בינואר 1988 בניו יורק אחרי מחלה ממושכת.
+  - ציטוט: „Rabi died of a long-term illness on January 11, 1988 in New York City.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 106 · confirmed
+- **c57** רבי נבחר לאקדמיה הלאומית למדעים ב-1940 וקיבל את פרס נובל ב-1944 על עבודתו בקרניים אטומיות ומולקולריות ועל גילוי שיטת התהודה.
+  - ציטוט: „Rabi was elected to the National Academy of Sciences in 1940 and received the 1944 Nobel Prize.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 100 · confirmed
+- **c16** רבי קיבל ב-1948 את מדליית ההצטיינות, שנחשבה לעיטור האזרחי הגבוה ביותר במלחמת העולם השנייה.
+  - ציטוט: „He was awarded the Medal for Merit, the highest civilian award in World War II, in 1948“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 4 · confirmed
+- **c31** לפי האנציקלופדיה, פיזיקאים רבים כינו את רבי "דיקן הפיזיקה העולמית" כשמת, ושמו יצא גם כאדם קשוח שהוערץ בכל זאת.
+  - ציטוט: „Rabi could be tough, and his toughness sometimes made people angry; however, even at such times, he was universally admired.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 8 · confirmed
+- **c13** ב-1940 קיבל רבי חופשה מקולומביה כדי לעבוד כסגן מנהל מעבדת הקרינה ב-MIT על פיתוח מכ"ם ופצצת האטום.
+  - ציטוט: „In 1940 he was granted leave from Columbia to work as Associate Director of the Radiation Laboratory at the Massachusetts Institute of Technology on the development of radar and the atomic bomb.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 2 · confirmed
+- **c43** שבעה ימים אחר כך עזב רבי את מעבדתו, תלמידיו וביתו בניו יורק כדי להצטרף למעבדת הקרינה של MIT בקיימברידג'.
+  - ציטוט: „Seven days later, he left his Columbia laboratory, left his students, left his home, and left his beloved New York City to join the MIT Radiation Laboratory in Cambridge, Massachusetts.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 39 · confirmed
+- **c61** במעבדת הקרינה רבי עמד תחילה בראש חטיבת המחקר ואחר כך הפך לסגן מנהל המעבדה.
+  - ציטוט: „Rabi initially headed the research division and later became the associate director of the lab.“
+  - [National MagLab, Isidor Isaac Rabi](https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/isidor-isaac-rabi/) · שורה 9 · confirmed
+- **c44** רבי יצא מיד לסיבוב הרצאות כדי לגייס פיזיקאים למעבדת הקרינה.
+  - ציטוט: „Rabi immediately went on a lecture tour to recruit physicists for the Radiation Laboratory.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 40 · confirmed
+- **c48** פרויקט הכתיבה שארגן רבי במעבדת הקרינה הניב את סדרת מעבדת הקרינה של MIT בעשרים ושמונה כרכים.
+  - ציטוט: „The result of this effort was the twenty-eight-volume MIT Radiation Laboratory Series.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 45 · confirmed
+- **c45** רבי, מנהל משא ומתן קשוח, סירב לעבוד עם הצבא בלי לדעת כיצד ישמשו המכשירים שביקשו.
+  - ציטוט: „Rabi, a tough negotiator, refused to work on that basis because he linked the design of apparatus to its use.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 42 · confirmed
+- **c46** אופנהיימר ביקש מרבי להצטרף ללוס אלמוס כסגן מנהל פרויקט מנהטן, אך רבי סירב.
+  - ציטוט: „Oppenheimer first asked Rabi to join him at Los Alamos as the associate director of the Manhattan Project, but Rabi refused“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 43 · confirmed
+- **c5** אחרי המלחמה רבי קידם שלום והגבלת נשק גרעיני.
+  - ציטוט: „After the war he promoted peace and the limiting of nuclear weapons.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 9 · confirmed
+- **c49** רבי ואנריקו פרמי כתבו דוח מיעוט שהתנגד לפצצת המימין מטעמים אתיים.
+  - ציטוט: „Rabi and Enrico Fermi wrote a minority report in which they opposed the fusion weapon on ethical grounds“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 49 · confirmed
+- **c66** לפי שירות הפארקים, רבי החליף את אופנהיימר כיושב ראש ועדת האנרגיה האטומית בשנים 1952 עד 1957.
+  - ציטוט: „He followed Oppenheimer as chair of the Atomic Energy Commission, 1952-1957“
+  - [US National Park Service, Manhattan Project scientists: Isidor Isaac Rabi](https://www.nps.gov/people/manhattan-project-scientists-isidor-isaac-rabi.htm) · שורה 5 · confirmed
+- **c67** לפי האנציקלופדיה, רבי היה יושב ראש הוועדה המייעצת הכללית של ועדת האנרגיה האטומית.
+  - ציטוט: „He was the chairman of the General Advisory Committee of the Atomic Energy Commission“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 103 · confirmed
+- **c6** רבי מילא תפקיד משמעותי בהקמת מעבדות מחקר גדולות בברוקהייבן וב-CERN.
+  - ציטוט: „He also played a significant role in establishing major research laboratories in Brookhaven and CERN.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 9 · confirmed
+- **c53** ב-1950 הציג רבי ביוונסקו החלטה להקים באירופה מעבדת מאיצים, והיא התקבלה והובילה להקמת CERN בז'נבה.
+  - ציטוט: „The resolution passed, and the establishment of CERN (Conseil Européen pour la Recherche Nucleaire) in Geneva, Switzerland, was the eventual result.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 52 · confirmed
+- **c51** לפי האנציקלופדיה, מעבדת ברוקהייבן הוקמה ב-1947.
+  - ציטוט: „The first, the Brookhaven National Laboratory on Long Island, was established in 1947.“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 51 · confirmed
+- **c52** לפי מקור אחר, רבי היה גורם מכריע בהקמת מעבדת ברוקהייבן ב-1945.
+  - ציטוט: „He was also instrumental in establishing the Brookhaven National Laboratory on Long Island in 1945“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 103 · confirmed
+- **c28** רבי עמד בראש המחלקה לפיזיקה בקולומביה בשנים 1945 עד 1949, תקופה שבה שהו בה שני זוכי נובל.
+  - ציטוט: „Rabi chaired Columbia's physics department from 1945 to 1949, a period during which it was home to two Nobel Laureates“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 22 · confirmed
+- **c58** רבי היה קצין מבצע של המחלקה לפיזיקה בקולומביה בשנים 1945 עד 1948 וחיזק אותה.
+  - ציטוט: „Rabi was executive officer of the physics department at Columbia (1945-1948), during which time he increased the strength of the department“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 103 · confirmed
+- **c30** רבי היה הראשון שקיבל ב-1964 את הדרגה של פרופסור אוניברסיטאי בקולומביה, והוא פרש מההוראה ב-1967.
+  - ציטוט: „When Columbia created the rank of University Professor in 1964, Rabi was the first to receive such a chair.“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 22 · confirmed
+- **c54** רבי פרש ב-1967 כפרופסור האוניברסיטאי הראשון בקולומביה.
+  - ציטוט: „Rabi retired in 1967 as the first university professor at Columbia University“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 54 · confirmed
+- **c4** במלחמת העולם השנייה רבי השתתף בפיתוח פצצת האטום.
+  - ציטוט: „During World War II, Rabi took part in development of the atomic bomb.“
+  - [Nobel Foundation, Isidor Isaac Rabi – Facts](https://www.nobelprize.org/prizes/physics/1944/rabi/facts/) · שורה 9 · confirmed
+- **c26** רבי העיד לטובת אופנהיימר בשימוע שנוי במחלוקת של ועדת האנרגיה האטומית ב-1954.
+  - ציטוט: „Rabi testified on Oppenheimer's behalf at a controversial United States Atomic Energy Commission hearing in 1954“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 21 · confirmed
+- **c50** בשימוע ב-1954 שבו נשלל אישור הביטחון של אופנהיימר, רבי היה אחד העדים היעילים ביותר לטובתו.
+  - ציטוט: „Rabi was one of the most effective witnesses on Oppenheimer“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 50 · confirmed
+- **c29** לפי אתר ג'ואייג', רבי אמר שהעולם היה טוב יותר בלי אדוארד טלר.
+  - ציטוט: „the world would be better without an Edward Teller“
+  - [Jewage, Isidor Isaac Rabi – Biography](https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography) · שורה 24 · confirmed
+- **c33** לפי מקור זה, אמו של רבי נקראה ג'נט טייג.
+  - ציטוט: „Isidor Isaac Rabi was born in Raymanov, Austria, on July 29, 1898, the son of David Rabi and Janet Teig.“
+  - [Nobel Foundation, Rabi – Biographical](https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/) · שורה 1 · confirmed
+- **c40** לפי האנציקלופדיה, רבי המציא את שיטת התהודה המגנטית בעת תכנון הניסוי השלישי ב-1939.
+  - ציטוט: „During the planning for the third experiment in 1939, Rabi invented the magnetic resonance method“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · שורה 34 · confirmed
+- **c68** לפי אתר מעבדת ברוקהייבן, המעבדה הוקמה ב-1947.
+  - ציטוט: „Brookhaven National Laboratory was established in 1947“
+  - [Brookhaven National Laboratory, About / History](https://www.bnl.gov/about/history/) · שורה 49 · confirmed
+- **c69** לפי קרן המורשת האטומית, רבי עמד בראש הוועדה המייעצת הכללית של ועדת האנרגיה האטומית.
+  - ציטוט: „Rabi would also serve as head of the General Advisory Committee of the Atomic Energy Commission“
+  - [Atomic Heritage Foundation, Isidor I. Rabi profile](https://ahf.nuclearmuseum.org/profile/isidor-i-rabi) · שורה 7 · confirmed
+- **c-aud-20261127-1** לפי האנציקלופדיה, רבי גילה את שיטת התהודה המגנטית ב-1938, בעת תכנון הניסוי השלישי שלו על איזוטופי המימן.
+  - ציטוט: „In 1938 Rabi discovered the magnetic resonance method“
+  - [Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography)](https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-1940 קיבל רבי חופשה מקולומביה כדי לעבוד במעבדת הקרינה ב-MIT, על פיתוח מכ"ם.
+  - ציטוט: „In 1940 he became associate director of the Rad Lab at MIT, working with radar.“
+  - [US National Park Service, Manhattan Project scientists: Isidor Isaac Rabi](https://www.nps.gov/people/manhattan-project-scientists-isidor-isaac-rabi.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-1933, כשעמד להיות מפוטר משום שהיה יהודי, ביקש אוטו שטרן להשתחרר ממשרתו באוניברסיטת המבורג, והדבר הטריד את רבי.
+  - ציטוט: „Am 30. Juni bat er per Telegramm um seine Entlassung.“
+  - [Universität Hamburg, Namensgeber Otto Stern, 2019](https://www.uni-hamburg.de/newsroom/19neunzehn/2019/1015-namensgeber-otto-stern.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** רבי החליף את אופנהיימר כיושב ראש הוועדה המייעצת הכללית של ועדת האנרגיה האטומית.
+  - ציטוט: „Rabi, Chair, General Advisory Committee“
+  - [National Security Archive (GWU), I.I. Rabi, Chair, General Advisory Committee to the AEC, to Lewis Strauss, Chair, AEC, 3 June 1954](https://nsarchive.gwu.edu/document/31279-document-33-ii-rabi-chair-general-advisory-committee-atomic-energy-commission-lewis) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** Nobel Foundation, Isidor Isaac Rabi – Facts · official · https://www.nobelprize.org/prizes/physics/1944/rabi/facts/
+- **src2** Nobel Foundation, Rabi – Biographical · official · https://www.nobelprize.org/prizes/physics/1944/rabi/biographical/
+- **src3** Encyclopedia.com, Rabi, Isidor Isaac (Complete Dictionary of Scientific Biography) · reference · https://encyclopedia.com/people/science-and-technology/physics-biographies/isidor-isaac-rabi
+- **src4** US National Park Service, Manhattan Project scientists: Isidor Isaac Rabi · official · https://www.nps.gov/people/manhattan-project-scientists-isidor-isaac-rabi.htm
+- **src5** Jewage, Isidor Isaac Rabi – Biography · reference · https://www.jewage.org/wiki/en/Article:Isidor_Isaac_Rabi_-_Biography
+- **src6** National Academy of Sciences, Biographical Memoirs vol. 62, Norman F. Ramsey, 1993 · reference · https://nap.nationalacademies.org/read/2201/chapter/65
+- **src7** National MagLab, Isidor Isaac Rabi · organisation · https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/isidor-isaac-rabi/
+- **src8** Nobel Foundation, Physics 1952 (Bloch and Purcell) · official · https://www.nobelprize.org/prizes/physics/1952/summary/
+- **src9** Brookhaven National Laboratory, About / History · organisation · https://www.bnl.gov/about/history/
+- **src10** Atomic Heritage Foundation, Isidor I. Rabi profile · organisation · https://ahf.nuclearmuseum.org/profile/isidor-i-rabi
+- **src9001** Universität Hamburg, Namensgeber Otto Stern, 2019 · organisation · https://www.uni-hamburg.de/newsroom/19neunzehn/2019/1015-namensgeber-otto-stern.html
+- **src9002** National Security Archive (GWU), I.I. Rabi, Chair, General Advisory Committee to the AEC, to Lewis Strauss, Chair, AEC, 3 June 1954 · other · https://nsarchive.gwu.edu/document/31279-document-33-ii-rabi-chair-general-advisory-committee-atomic-energy-commission-lewis
+
+## תמונות (21)
+
+- **m1** דיוקן שחור-לבן של איזידור רבי, עם משקפיים עגולים, חליפה ועניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:II_Rabi.jpg · Wikimedia Commons · קרדיט: Nobel Foundation · רישיון: Public domain
+- **m2** חתימתו של איזידור רבי בכתב יד: "I. I. Rabi".
+  - מקור: https://commons.wikimedia.org/wiki/File:I._I._Rabi_signature.jpg · Wikimedia Commons · קרדיט: Isidor Isaac Rabi · רישיון: Public domain
+- **m3** איזידור רבי יושב ליד שולחן במשרדו במעבדת הקרינה של MIT.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isidor_I._Rabi_Rad_Lab_Office_GCP-00020880.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** רבי, קשיש עם משקפיים כהים, עומד בין אישה לגבר בחליפה באירוע חוצות. לפי התיאור בוויקישיתוף, האישה היא גברת ג'יוור והגבר איוור ג'יוור.
+  - מקור: https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik%3B_Maik%C3%A4ferrede_Frau_Giaever%2C_Isidor_I._Rabi%2C_Ivar_Giaever_-_W134Nr.113951e_-_Willy_Pragher.jpg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 3.0 de
+- **m5** רבי משוחח עם אישה וגבר בחליפה באירוע חוצות. לפי התיאור בוויקישיתוף, הם גברת ג'יוור ואיוור ג'יוור.
+  - מקור: https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik%3B_Maik%C3%A4ferrede_Frau_Giaever%2C_Isidor_I._Rabi%2C_Ivar_Giaever_-_W134Nr.113951c_-_Willy_Pragher.jpg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 3.0 de
+- **m7** דיוקן שחור-לבן של רבי המבוגר, עם שיער לבן ומשקפי מסגרת כהים. לפי התיאור בוויקישיתוף זהו צילום של האו"ם מ-1958.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isidor_Isaac_Rabi_%281958_UN_photo%29.jpg · Wikimedia Commons · קרדיט: United Nations · רישיון: Public domain
+- **m8** שלושה גברים מדברים וצוחקים ליד קיר לבן שעליו תלוי תוף. לפי התיאור בוויקישיתוף, הם לורנס, פרמי ורבי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Atomic_physicists_Ernest_O._Lawrence%2C_Enrico_Fermi%2C_and_Isidor_Rabi_-_NARA_-_558595.tif · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m9** רבי יושב בחליפה ובפפיון באולם, ומשוחח עם שני גברים לצדו. לפי התיאור בוויקישיתוף, הם ג'ון ברדין וורנר הייזנברג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bardeen%2C_Rabi%2C_Heisenberg_1962.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0 nl
+- **m11** שלושה גברים יושבים ומשוחחים ליד קמין בחדר שקיר לבן בו ותוף תלוי מעליהם. לפי התיאור בוויקישיתוף, הם לורנס, פרמי ורבי באוגוסט 1946.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ernest_Lawrence%2C_Enrico_Fermi%2C_and_Isadore_I._Rabi.jpg · Wikimedia Commons · קרדיט: Los Alamos Laboratory · רישיון: Attribution
+- **m18** רבי מצלם דרך מצלמה קטנה בכינוס חתני נובל, 1962
+  - מקור: https://commons.wikimedia.org/wiki/File:12._Tagung_1962_Physik%3B_Bayrisches_Fr%C3%BChst%C3%BCck-_Isidor_I._Rabi_fotografierend_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._069601a.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m19** רבי יושב ומשוחח עם אישה וגבר צעיר; לפי התיאור בארכיון, ג'יין ורוברט ווילסון ורבי
+  - מקור: https://commons.wikimedia.org/wiki/File:HD.4G.040_%2810537699686%29.jpg · Wikimedia Commons · קרדיט: ENERGY.GOV · רישיון: Public domain
+- **m20** רבי עומד מאחורי נילס בוהר, ג'יימס פרנק ואלברט איינשטיין היושבים על ספה, אוקטובר 1954
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Albert_Einstein%2C_Niels_Bohr%2C_James_Franck_and_Rabi.jpg · Wikimedia Commons · קרדיט: Smithsonian Institution from United States · רישיון: No restrictions
+- **m22** תצלום קבוצתי נוסף של פיזיקאים ובני זוגם בקופנהגן, יולי 1963, אחרי מותו של בוהר
+  - מקור: https://commons.wikimedia.org/wiki/File:Physiker_Kopenhagen_Juli_1963.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m23** רבי המבוגר משוחח עם איוור ג'יוור בכינוס חתני נובל בלינדאו, 1979
+  - מקור: https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik%3B_Maik%C3%A4ferrede_Isidor_I._Rabi%2C_Ivar_Giaever_-_W134Nr.113951a_-_Willy_Pragher.jpg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 3.0 de
+- **m24** חתני נובל בפיזיקה: יושבים צ'ן-נינג יאנג ואיזידור רבי; עומדים ואל פיץ', ג'יימס קרונין וסמואל טינג
+  - מקור: https://commons.wikimedia.org/wiki/File:HD.3F.010_%2811086446676%29.jpg · Wikimedia Commons · קרדיט: ENERGY.GOV · רישיון: Public domain
+- **m25** בביתו של אופנהיימר בלוס אלמוס, 1944; לפי התיאור, רבי, דורותי מקיבין, אופנהיימר וויסקופף
+  - מקור: https://commons.wikimedia.org/wiki/File:HD.4G.026_%2810537567494%29.jpg · Wikimedia Commons · קרדיט: ENERGY.GOV · רישיון: Public domain
+- **m26** חברי הוועדה המייעצת של ועדת האנרגיה האטומית מגיעים לשדה התעופה בסנטה פה, 3 באפריל 1947
+  - מקור: https://commons.wikimedia.org/wiki/File:HD.4G.039_%2810537699636%29.jpg · Wikimedia Commons · קרדיט: ENERGY.GOV · רישיון: Public domain
+- **m27** הנשיא קנדי ואחרים במשרד הסגלגל בטקס השבעה של חברי הוועדה המייעצת של סוכנות פיקוח הנשק וההשבתה
+  - מקור: https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_and_Others_at_Swearing-In_Ceremony_for_General_Advisory_Committee_of_the_Arms_Control_and_Disarmament_Agency.jpg · Wikimedia Commons · קרדיט: Rowe, Abbie, 1905-1967 · רישיון: Public domain
+- **m29** ג'ון ארצ'יבלד ויילר, איזידור רבי ויוג'ין ויגנר יושבים ליד שולחן
+  - מקור: https://commons.wikimedia.org/wiki/File:Wheeler_Rabi_Wigner.jpg · Wikimedia Commons · קרדיט: AIP Emilio Segrè Visual Archives, Wheeler Collection · רישיון: Attribution
+- **m30** פנורמה היסטורית של הקמפוס של קולומביה קולג' בניו יורק, תצלום ארכיון בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Columbia_University%2C_New_York_City_LCCN2007661253.tif · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m31** אולם הכניסה של ג'ון ג'יי הול באוניברסיטת קולומביה, 1927
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Jay_lobby.jpg · Wikimedia Commons · קרדיט: Alphalfalfa · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m12** שיחה שבה סאפי בהכל מסביר למה רבי זכה בפרס נובל בפיזיקה על גילוי התהודה המגנטית הגרעינית. · https://www.youtube.com/watch?v=l5NC4aUIWdI · Freedom Pact | Joseph & Lewis
+- **m13** הרצאה של דניאל קלפנר על חייו של רבי, ממוצא עני לפרס נובל. · https://www.youtube.com/watch?v=ZA6uNSg32kg · trueimagesphoto
+- **m14** ארכיון CBS News: רבי חוזר ללוס אלמוס ב-1983, במלאת 40 שנה למעבדה, ומדבר על צערו על קיומה. · https://www.youtube.com/watch?v=Lm412GwSkIM · CBS News
+- **m15** ג'רמי ברנשטיין מספר על רבי, בסדרת ראיונות של Web of Stories. · https://www.youtube.com/watch?v=0NUvx93e92g · Web of Stories - Life Stories of Remarkable People
+- **m16** הנס בטה מספר על ביקור אצל רבי, בסדרת ראיונות של Web of Stories. · https://www.youtube.com/watch?v=gOE3cn96Gz0 · Web of Stories - Life Stories of Remarkable People
+
+## מחלוקות (4)
+
+- במה עסק אביו של רבי?
+  - לפי זיכרונות האקדמיה הלאומית למדעים, ביום עבד במפעל סחטני עבודה לבגדי נשים, ובלילה ניהל מכולת קטנה שלא הצליחה ‹c20›
+  - לפי האנציקלופדיה, עסק בנדל"ן בניו יורק ‹c56›
+- מה היה שם אמו של רבי?
+  - לפי אתר פרס נובל, ג'נט טייג ‹c33›
+  - לפי האנציקלופדיה, שיינדל ‹c32›
+- באיזו שנה המציא רבי את שיטת התהודה?
+  - לפי אתר פרס נובל, ב-1938, כשהעביר קרן מולקולות דרך שדה מגנטי ‹c8›
+  - לפי האנציקלופדיה, רבי גילה את שיטת התהודה המגנטית ב-1938, בעת תכנון הניסוי השלישי שלו על איזוטופי המימן. ‹c40, c-aud-20261127-1›
+- באילו שנים עמד רבי בראש המחלקה לפיזיקה בקולומביה?
+  - לפי ג'ואייג', בשנים 1945 עד 1949, תקופה שבה שהו במחלקה שני זוכי נובל ‹c28›
+  - לפי האנציקלופדיה, בשנים 1945 עד 1948 שימש רבי כמנהל (executive officer) של המחלקה לפיזיקה באוניברסיטת קולומביה, ובתקופה זו חיזק אותה. ‹c58›
+
+## מה לא נמצא
+
+- המקורות אינם מספרים מה עשה רבי בפועל במועצת הנגידים של מכון ויצמן
+
+## הערות מהדרך
+
+- מחלוקת d4 יושבה (settle 24.11): באיזו שנה הוקמה מעבדת ברוקהייבן? · https://www.bnl.gov/about/history/
+- מחלוקת d6 יושבה (settle 24.11): איזה גוף ניהל רבי, ועדת האנרגיה האטומית או הוועדה המייעצת שלה? · https://ahf.nuclearmuseum.org/profile/isidor-i-rabi
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://en.wikipedia.org/wiki/Isidor_Isaac_Rabi
+- מחלוקת שנרשמה במחקר: Britannica מתארית את שיטת התהודה בקרן אטומית ומולקולרית ל-1937, ומקורות אחרים ל-1938.
+- מחלוקת שנרשמה במחקר: פרס נובל ניתן 'על שיטת התהודה למדידת תכונות מגנטיות של גרעינים' בקרן מולקולרית ולא על NMR בחומר מעובה. את זה פיתחו בלוך ופרסל (נובל 1952), ולכן הניסוח 'המצאת NMR' מדויק פחות.
+- מחלוקת שנרשמה במחקר: רבי היה אמריקאי יליד גליציה ולא ישראלי. הצדקת ההכללה היא היותו יהודי.

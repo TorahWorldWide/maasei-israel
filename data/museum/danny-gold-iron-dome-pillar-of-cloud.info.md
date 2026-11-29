@@ -1,0 +1,332 @@
+# דף מידע: דני גולד הגה את כיפת ברזל, והיא יירטה יותר מ-400 רקטות במבצע עמוד ענן
+
+`danny-gold-iron-dome-pillar-of-cloud` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c74** לפי האלגמיינר, גולד, תא"ל ישראלי, המציא וניהל את כיפת ברזל וקיבל פרסים רבים על עבודתו.
+  - ציטוט: „Israeli Brig. Gen. Daniel Gold who invented and managed Iron Dome, has already received numerous awards for his crucial work“
+  - [Algemeiner, Jewish 100 2014: Daniel Gold](https://www.algemeiner.com/2015/02/05/jewish-100-2014-daniel-gold-innovation-and-activism/) · שורה 47 · confirmed
+- **c62** לפי 'בחדרי חרדים', גולד נולד וגדל בתל אביב וסיים הנדסת אלקטרוניקה במסלול עתודאי.
+  - ציטוט: „גולד נולד וגדל בתל אביב, סיים את לימודי הנדסת אלקטרוניקה במסלול עתודאי.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 18 · confirmed
+- **c44** לפי Ynet ב-2021, בקיץ 2005 ראש מחקר ופיתוח במפא"ת, תא"ל ד"ר דני גולד, החליט על הפרויקט שנקרא בתחילה "אנטי-קסאם".
+  - ציטוט: „בקיץ 2005 ראש מחקר ופיתוח, תא"ל ד"ר דני גולד החליט על הפרויקט, שבכלל נקרא בהתחלה בשם היצירתי "אנטי-קסאם".“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 30 · confirmed
+- **c23** בראיון ל-JNS בכנס איפא"ק 2013 תואר תא"ל ד"ר דני גולד כמי שהיה לו הרעיון הראשוני לכיפת ברזל.
+  - ציטוט: „IDF Brig. Gen. Dr. Danny Gold, who had the initial idea for the Iron Dome, said in an interview with JNS.org at the 2013 American Israel Public Affairs Committee (AIPAC) conference.“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 7 · confirmed
+- **c46** לפי Ynet ב-2021, כשהקסאם הראשון נפל בישראל לא היה לצה"ל שום כלי בארסנל להתמודד איתו.
+  - ציטוט: „האמת העצובה הייתה שלצה"ל הגדול לא היה שום כלי בארסנל שיתמודד עם תוצר פרימיטיבי להחריד.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 29 · confirmed
+- **c2** לפי דובר צה"ל, יותר מ-900 רקטות פגעו בישראל ויותר מ-400 יורטו על ידי סוללות כיפת ברזל, שהצילו חיי אזרחים רבים.
+  - ציטוט: „More than 900 rockets hit Israel and over 400 others were intercepted by the Iron Dome batteries, which saved the lives of a large number of Israeli civilians.“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 18 · confirmed
+- **c4** לפי דובר צה"ל, ישראל פתחה במבצע עמוד ענן ב-14 בנובמבר 2012 כדי לצמצם את מתקפות הרקטות של ארגוני הטרור מעזה נגד אזרחים ישראלים.
+  - ציטוט: „Israel launched Operation Pillar of Defense on November 14, 2012, to reduce rocket attacks from terrorist organizations in Gaza against Israeli civilians.“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 40 · confirmed
+- **c29** בעיתון ישראל היום דווח ב-2012 כי הנשיא שמעון פרס העניק את פרס ביטחון ישראל לשנת 2012 למפתחי כיפת ברזל.
+  - ציטוט: „President Shimon Peres on Monday awarded the Israel Defense Prize for 2012 to developers of the Iron Dome anti-rocket defense system.“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 7 · confirmed
+- **c40** לפי Ynet ב-2012, המערכת נולדה בקיץ 2004 לאחר שהילד אפיק זהבי-אוחיון נהרג מפגיעת רקטה בשדרות.
+  - ציטוט: „מערכת "כיפת ברזל" נולדה בקיץ 2004, לאחר שהילד אפיק זהבי-אוחיון נהרג מפגיעת רקטה בשדרות.“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 12 · confirmed
+- **c17** לפי מכון וושינגטון, הסוללה המבצעית הראשונה הוצבה באפריל 2011; ישראל מימנה את שתי הסוללות הראשונות וארצות הברית מימנה את הייצור שאחריהן.
+  - ציטוט: „The first operational battery was fielded in April 2011; the costs of developing and producing the first two batteries were paid by Israel, but the United States financed subsequent production.“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 13 · confirmed
+- **c48** דני גולד סיפר ל-Ynet שבמלחמת המפרץ היה קצין זוטר וראה את הסקאדים שנפלו ואת הפטריוט, וזה נצרב בו.
+  - ציטוט: „במלחמת המפרץ הייתי קצין זוטר וראיתי את הסקאדים שנפלו והפטריוט“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 32 · confirmed
+- **c61** גולד סיפר ב-2014 שבמלחמת המפרץ שירת כקצין בלוחמה אלקטרונית בחיל האוויר ונקלע לתל אביב כשטילי סקאד חלפו מעליו.
+  - ציטוט: „אני אז שירתתי כקצין ביחידה ללוחמה אלקטרונית של חיל האויר ונקלעתי לתל אביב יחד עם אחי ועצרנו בתחנת דלק כדי לתדלק את רכבינו.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 15 · confirmed
+- **c45** לפי Ynet ב-2021, ביוני 2004 קסאם שנפל בשדרות גרם לשני ההרוגים הראשונים מטיל, והסערה הציבורית הובילה לחיפוש פתרון מבצעי.
+  - ציטוט: „אירע ביוני 2004. קסאם שנפל בשדרות גרם לשני ההרוגים הראשונים מהטיל“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 30 · confirmed
+- **c49** גולד סיפר שהתנגדות בכירי הצבא לפרויקט נבעה משלוש סיבות: חוסר אמונה שהרקטות איום אסטרטגי, ספק בישימות, ותפיסה שזה פרויקט יקר וארוך.
+  - ציטוט: „ההתנגדות הייתה בעיקר משלוש סיבות: לא חשבו שהרקטות הולכות להיות איום אסטרטגי, לא האמינו שזה ניתן לביצוע, וחשבו שזה עוד פרויקט, מיליוני דולרים, 20 שנה, נעזוב.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 33 · confirmed
+- **c50** גולד סיפר שצוותו פסל את כל החלופות שנבדקו והרכיב בעצמו את המערכת מגופים שונים, דבר נדיר.
+  - ציטוט: „היה שם הכל: לייזר, פגזים, טילים אבל פסלנו את הכל. שום דבר לא היה מתאים. ואז הרכבנו לבד, שזה נדיר.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 34 · confirmed
+- **c63** לפי 'בחדרי חרדים', מערכת הלייזר נאוטילוס נפסלה בין היתר כי לא יכלה לעבור דרך עננים ולא פעלה בכל תנאי מזג אוויר.
+  - ציטוט: „היא לא הייתה מסוגלת לעבור דרך עננים ולכן לא פעלה בכל תנאי מזג האוויר“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 21 · confirmed
+- **c69** גולד אמר ב-2014 שבמלחמת לבנון השנייה נורו כ-4,000 רקטות לעבר ישראל וכ-1,000 מהן פגעו באזורים מיושבים.
+  - ציטוט: „במלחמת לבנון השנייה נורו כ-4,000 רקטות לעבר ישראל, כ-1,000 מהן פגעו באזורים מיושבים.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 37 · confirmed
+- **c15** לפי מכון וושינגטון, במלחמת לבנון השנייה נרשם הרוג ישראלי אחד על כל 75 רקטות שנורו.
+  - ציטוט: „In the 2006 Lebanon war, Israel experienced one fatality for every 75 rockets fired.“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 15 · confirmed
+- **c41** לפי Ynet ב-2012, שר הביטחון עמיר פרץ דחק ב-2006 להפוך את התוכנית למבצעית כדי לסיים את הפיתוח וההצטיידות תוך שנה.
+  - ציטוט: „שר הביטחון דאז, עמיר פרץ, דחק ב-2006 להפוך את התוכנית למבצעית, על מנת לסיים תוך שנה את הפיתוח וההצטיידות.“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 12 · confirmed
+- **c67** לפי 'בחדרי חרדים', רק ב-2007 התקבל האישור להמשיך בפרויקט, שנתיים אחרי שגולד הפעיל את הצוותים, בזכות תמיכת עמיר פרץ ואהוד ברק.
+  - ציטוט: „רק בשנת 2007, שנתיים אחרי שגולד כבר הפעיל את הצוותים בפיתוח כיפת הברזל, התקבל האישור להמשיך להתקדם עם הפרוייקט“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 30 · confirmed
+- **c52** לפי גולד ב-Ynet, לאחר שמשרד הביטחון וצה"ל התרצו קיבל הפרויקט סכום ראשוני של 800 מיליון לשתי סוללות וכמות מכובדת של טילים.
+  - ציטוט: „אבל אז משרד הביטחון וצה"ל התרצו, והוא קיבל את הסכום הראשוני: 800 מיליון לשתי סוללות וכמות מכובדת של טילים.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 35 · confirmed
+- **c51** גולד סיפר שרפאל תפתח את הטילים, אלתא את החיישנים, וחברה קטנה ואיכותית תעשה את השליטה והבקרה.
+  - ציטוט: „אמרנו שרפאל תעשה את הטילים, חיישנים יעשו תעשייה אווירית אלתא, בחרנו חברה קטנה ואיכותית שתעשה את השליטה והבקרה של המידע.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 34 · confirmed
+- **c60** גולד אמר ב-2014 שהצוות עבד קשה שלוש שנים רצופות כי ידעו עד כמה המערכת חיונית.
+  - ציטוט: „אלא שלוש שנים רצופות עבדנו קשה מאוד, כי ידענו עד כמה המערכת הזו חיונית וחשובה“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 14 · confirmed
+- **c42** לפי Ynet ב-2012, בתחילת אפריל 2011 נרשם היירוט הראשון וההיסטורי של המערכת, חודשיים אחרי הניסוי המוצלח הראשון בחיל האוויר.
+  - ציטוט: „חודשיים בלבד לאחר מכן, בתחילת חודש אפריל, נרשם היירוט הראשון וההיסטורי של המערכת.“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 14 · confirmed
+- **c25** לפי JNS, ארצות הברית תרמה עד אז 275 מיליון דולר למערכת.
+  - ציטוט: „the $275 million that the U.S. has contributed so far to the system“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 10 · confirmed
+- **c36** לפי ישראל היום, מפא"ת ורפאל סיפקו לצה"ל עד אז ארבע סוללות כיפת ברזל.
+  - ציטוט: „Maf'at and Rafael have supplied the IDF with four Iron Dome batteries so far“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 18 · confirmed
+- **c35** לפי ישראל היום, ב-2012 המערכת הפכה למבצעית ב-2011 אחרי שלוש שנות פיתוח, ועד אז יירטה יותר מ-100 רקטות מעזה.
+  - ציטוט: „The system became operational in 2011 after three years of development.“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 17 · confirmed
+- **c43** לפי Ynet ב-2012, פיקוד דרום נכנס לסבב הלחימה האחרון עד אז לראשונה עם ארבע סוללות, ואחת מהן נפרסה לראשונה באזור נתיבות.
+  - ציטוט: „לסבב האחרון נכנס פיקוד דרום לראשונה עם ארבע סוללות, אחת מהן נפרסה לראשונה באזור נתיבות.“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 15 · confirmed
+- **c32** לפי Times of Israel ב-2012, כיפת ברזל הוצגה כמערכת ההגנה מפני רקטות הראשונה והיחידה שהייתה מבצעית ויכולה לאתר וליירט רקטות קצרות טווח.
+  - ציטוט: „is the first and only operational rocket-defense system that can target and intercept short-range rockets.“
+  - [Times of Israel, מפתחי כיפת ברזל יקבלו את פרס ביטחון ישראל, יוני 2012](https://www.timesofisrael.com/iron-dome-developers-to-receive-security-prize/) · שורה 12 · confirmed
+- **c5** לפי דובר צה"ל, המבצע נפתח בחיסול אחמד ג'עברי, ראש הזרוע הצבאית של חמאס ברצועת עזה.
+  - ציטוט: „The operation began with the elimination of Ahmed Jabari, head of the Hamas military branch in the Gaza Strip.“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 4 · confirmed
+- **c6** לפי דובר צה"ל, במהלך המבצע ירו חמאס וארגוני טרור נוספים רקטות לטווח ארוך, כמו פג'ר-5 איראניות, לעבר תל אביב וירושלים לראשונה.
+  - ציטוט: „Hamas and other terrorist organizations fired long-range rockets, such as the Iranian-made Fajr-5s, into Tel Aviv and Jerusalem for the first time.“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 14 · confirmed
+- **c28** לפי JNS, במבצע נובמבר 2012 הופעלה אזעקה בתל אביב לראשונה מאז מלחמת המפרץ, ובירושלים לראשונה אי פעם.
+  - ציטוט: „It marked the first time a rocket alarm was sounded in Tel Aviv since the Gulf War in the early 1990s, and the first time such an alarm was ever sounded in Jerusalem.“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 15 · confirmed
+- **c3** לפי דובר צה"ל, במהלך מבצע עמוד ענן נורו מרצועת עזה בסך הכול 1,506 רקטות.
+  - ציטוט: „Total number of rockets fired from the Gaza Strip: 1506“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 30 · confirmed
+- **c13** לפי מכון וושינגטון, ארבע סוללות פעלו לפני הלחימה וחמישית נוספה במהלכה כדי להגן על תל אביב.
+  - ציטוט: „Four batteries were operational before the fighting, with a fifth added during the conflict to defend Tel Aviv.“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 14 · confirmed
+- **c27** לפי JNS, סוללת כיפת ברזל חמישית הוצבה ליד תל אביב לפני המועד המתוכנן, בעקבות הירי לעבר העיר במבצע.
+  - ציטוט: „As a result, the fifth Iron Dome battery was installed near Tel Aviv ahead of schedule.“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 16 · confirmed
+- **c16** לפי מכון וושינגטון, במלחמת נובמבר 2012 השתמשה ישראל בהגנות אקטיביות נגד טילים בהיקף נרחב לראשונה.
+  - ציטוט: „while Israel employed active missile defenses on a widespread basis for the first time“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 5 · confirmed
+- **c9** לפי הצבא, כפי שדווח ברויטרס, חמש סוללות כיפת ברזל יירטו 421 מתוך כ-1,500 רקטות שנורו מעזה בין 14 בנובמבר להפסקת האש בתיווך מצרים.
+  - ציטוט: „five truck-towed Iron Dome batteries shot down 421 of some 1,500 rockets launched from the Gaza Strip“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 5 · confirmed
+- **c12** לפי ניתוח של מכון וושינגטון, חמש הסוללות הרסו 421 רקטות (84 אחוז מהאיומים שבהם עסקו) תוך שימוש ב-500 מיירטים בלבד.
+  - ציטוט: „These five batteries destroyed 421 rockets (or 84 percent of engaged threats) using only 500 interceptors, for a very efficient 1.2 interceptors per rocket“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 14 · confirmed
+- **c18** לפי מכון וושינגטון, מרבית 479 הרקטות שלא נפלו בשטח פתוח ולא ירדו בדרך היו פוגעות באזורי מגורים אילולא יורטו, כ-32 אחוז מכלל הרקטות שנורו.
+  - ציטוט: „most of the remaining 479, or about 32 percent of total rockets fired, would have struck residential areas had they not been intercepted.“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 9 · confirmed
+- **c7** לפי דובר צה"ל, ארבעה אזרחים ישראלים נהרגו מרקטות מעזה ו-112 נפצעו במהלך המבצע.
+  - ציטוט: „four Israeli civilians were killed by rockets from Gaza, and 112 others were wounded“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 19 · confirmed
+- **c77** לפי רויטרס, ישראל אמרה שהיא זקוקה ל-13 סוללות להגנה ארצית משביעת רצון, ומקור בתעשייה הביטחונית העריך את עלות יחידה בכ-50 מיליון דולר.
+  - ציטוט: „Israel says it needs 13 batteries for satisfactory nationwide defence. A defence industry source put the unit cost for Israel at around $50 million.“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 10 · confirmed
+- **c24** דני גולד אמר ב-2013 שכיפת ברזל עזרה לישראל ככל הנראה למנוע מבצע קרקעי רחב ומלחמה, אך היא אינה לבדה.
+  - ציטוט: „So [the Iron Dome] helped Israel to probably prevent a massive ground operation and war, but it’s not alone.“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 7 · confirmed
+- **c38** לפי Ynet ב-2012, ועדה חיצונית במשרד הביטחון המליצה להעניק את פרס ביטחון ישראל למפתחי כיפת ברזל, וברק ושני אישרו.
+  - ציטוט: „ההמלצות הועברו לשר הביטחון אהוד ברק ולמנכ"ל משרדו, אלוף (מיל') אודי שני והשניים אישרו את הענקת הפרס.“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 3 · confirmed
+- **c30** לפי Times of Israel, שר הביטחון אהוד ברק ומנכ"ל משרדו אהוד שני החליטו להעניק את פרס ביטחון ישראל 2012 למפתחי כיפת ברזל.
+  - ציטוט: „The Israel Defense Prize of 2012 will be awarded to the developers of the Iron Dome missile defense system, Defense Minister Ehud Barak and the director general of his office, Ehud Shani, decided on Sunday.“
+  - [Times of Israel, מפתחי כיפת ברזל יקבלו את פרס ביטחון ישראל, יוני 2012](https://www.timesofisrael.com/iron-dome-developers-to-receive-security-prize/) · שורה 6 · confirmed
+- **c33** לפי ישראל היום, הפרס חולק בין עובדי מפא"ת, רפא"ל, אמפרסט וחיל האוויר, וההחלטה להעניק אותו התקבלה ב-24 ביוני.
+  - ציטוט: „Defense Minister Ehud Barak and Defense Ministry Director-General Maj. Gen. (res.) Udi Shani decided to award the Israel Defense Prize for 2012 to the eight Iron Dome development engineers on June 24“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 15 · confirmed
+- **c31** לפי Times of Israel, פרס ביטחון ישראל נקרא על שם אליהו גולומב וניתן מדי שנה מאז 1958.
+  - ציטוט: „The Israel Defense Prize, named after Hagganah chief Eliyahu Golomb, has been awarded annually since 1958.“
+  - [Times of Israel, מפתחי כיפת ברזל יקבלו את פרס ביטחון ישראל, יוני 2012](https://www.timesofisrael.com/iron-dome-developers-to-receive-security-prize/) · שורה 9 · confirmed
+- **c34** לפי ישראל היום, משרד הביטחון מסר שהפרס מוגבל לשמונה אנשים אך שייך בפועל לרבים נוספים בתעשיות הביטחוניות.
+  - ציטוט: „although the prize may be granted only to a maximum of eight people who were involved in the project, it in fact belongs to many others in the defense industry who worked on the system's development.“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 16 · confirmed
+- **c37** לפי ישראל היום, קצין דרוזי בדרגת רס"ן שהשתתף בפיתוח וקיבל את הפרס היה הדרוזי הראשון שמונה למפא"ת.
+  - ציטוט: „M. was the first Druze to be appointed to Maf'at, which is considered an elite department within the Defense Ministry's weapons technology division.“
+  - [ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012](https://www.israelhayom.co.il/article/55647) · שורה 8 · confirmed
+- **c47** לפי Ynet ב-2021, גולד, ראש מפא"ת, קיבל את פרס ביטחון ישראל על פיתוח כיפת ברזל.
+  - ציטוט: „ראש מפא"ת (המנהל למחקר פיתוח אמל"ח ותשתית טכנולוגית), מי שקיבל את פרס ביטחון ישראל על פיתוח הכיפה“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 32 · confirmed
+- **c26** סגן נשיא ארה"ב ג'ו ביידן אמר שהעולם ראה ממקור ראשון, במבצע עמוד ענן, מדוע כיפת ברזל חיונית.
+  - ציטוט: „The world saw firsthand why it was and remains so critical“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 12 · confirmed
+- **c20** לפי מכון וושינגטון, תוצאות המלחמה ביססו הגנה אקטיבית כעמוד תווך ביכולת ישראל לנצח בעימותים עתידיים.
+  - ציטוט: „the outcome established active defense as a central pillar of Israel's ability to prevail in future conflicts“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 16 · confirmed
+- **c73** האלגמיינר כינה את דניאל גולד "תא"ל לשעבר בצה"ל ומי שהמציא את כיפת ברזל" בדירוג Jewish 100 לשנת 2014.
+  - ציטוט: „Former IDF Brigadier General and inventor of Iron Dome“
+  - [Algemeiner, Jewish 100 2014: Daniel Gold](https://www.algemeiner.com/2015/02/05/jewish-100-2014-daniel-gold-innovation-and-activism/) · שורה 46 · confirmed
+- **c75** לפי האלגמיינר, תחת הנהגת גולד זכתה יחידת המחקר והפיתוח של צה"ל בפרס ביטחון ישראל כמה פעמים.
+  - ציטוט: „under his leadership, the Israel Defense Forces research and development unit received the Israel Defense Prize several times.“
+  - [Algemeiner, Jewish 100 2014: Daniel Gold](https://www.algemeiner.com/2015/02/05/jewish-100-2014-daniel-gold-innovation-and-activism/) · שורה 47 · confirmed
+- **c72** גולד אמר ב-2014 שדרום קוריאה, המאוימת מצפון קוריאה, מתעניינת ברכישת המערכת.
+  - ציטוט: „דרום קוריאה המאוימת מצידה של צפון קוריאה ואשר מתעניינת ברכישת מערכת כזו“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 45 · confirmed
+- **c71** גולד, תושב תל אביב, אמר שבמלחמת 2014 מצא את עצמו ואת משפחתו מאוימים על ידי אותה רקטה שנגדה נבנתה המערכת.
+  - ציטוט: „אני גר בתל אביב, והיה מעניין למצוא את עצמי רץ למרחב המוגן כאשר מעלינו מתנהלת מלחמת כוכבים.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 12 · confirmed
+- **c70** גולד אמר ב-2014 שהוא עצמו רץ למרחב המוגן, כי ההצלחה היא של תשעים אחוז ולא מאה.
+  - ציטוט: „קודם כל מדובר בהצלחה של תשעים אחוז ולא מאה אחוז.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 56 · confirmed
+- **c58** גדי ירקוני, ראש מועצת אשכול, אמר ב-2021 שלפני עשור הייתה אזעקה כל יום, ואילו היום גדל מספר התושבים במועצה בכמה אלפים, נתון שהוא מייחס לשקט היחסי.
+  - ציטוט: „לפני עשור זה היה הביטחון: הרקטות, המנהרות, הפצמ"רים. כל יום הייתה פה אזעקה.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 103 · confirmed
+- **c59** ד"ר דני גולד מכונה 'אבי כיפת הברזל' אך הדגיש שאין זה קרדיט לאיש אחד או שניים ושקדו על המערכת מאות אנשים.
+  - ציטוט: „לא מדובר בקרדיט לאיש אחד או שניים, כדי לפתח את המערכת שקדו מאות איש על כל אחד מחלקיה“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 13 · confirmed
+- **c64** לפי 'בחדרי חרדים', מבקר המדינה כתב בדו"ח חריף שמפא"ת התחילה לפתח את המערכת לפני שצה"ל קבע דרישות מבצעיות.
+  - ציטוט: „לפיו מפא"ת כבר התחילה לפתח באופן מלא את המערכת - עוד לפני שצה"ל קבע את הדרישות המבצעיות ממערכות להגנה אקטיבית מפני רקטות“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 24 · confirmed
+- **c65** לפי 'בחדרי חרדים', מבקר המדינה כתב על גולד שנטל לעצמו סמכויות של הרמטכ"ל, שר הביטחון והממשלה לפני אישורם את הפרויקט.
+  - ציטוט: „נטל לעצמו סמכויות של הרמטכ״ל, שר הביטחון וממשלת ישראל, בטרם אישרו גורמים מוסמכים אלה את הפרויקט“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 24 · confirmed
+- **c66** גולד השיב למבקר המדינה שפעל במסגרת סמכויותיו כראש המחקר והפיתוח, וחשב שעשה את הדברים הנכונים.
+  - ציטוט: „עשיתי מה שעשיתי במסגרת סמכויותיי כראש המחקר והפיתוח זה מה שהייתי אמור לעשות והתחלתי לעבוד.“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 26 · confirmed
+- **c68** ד"ר מרדכי שפר, מהנדס בכיר ברפא"ל וזוכה פרס ביטחון ישראל, טען שכיפת ברזל אינה מיירטת דבר; גולד השיב שהוא לא מכיר אותו ולא מבין מדוע הוא אומר זאת.
+  - ציטוט: „אני לא מכיר את האיש ואני לא מבין מדוע ולמה הוא אומר את מה שהוא אומר“
+  - [בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל](https://www.bhol.co.il/news/148537) · שורה 31 · confirmed
+- **c39** לפי Ynet ב-2012, חיים ילין, ראש מועצת אשכול, התנגד במידה מסוימת למועמדות והמליץ להעניק את הפרס לרפא"ל, והזכיר שהמערכת אינה מגנה מפני קסאמים ופצצות מרגמה.
+  - ציטוט: „ילין שיבח את מפתחי המערכת והדגיש את תמיכת תושבי עוטף עזה בתהליך הקמתה, אך הזכיר שהיא לא מגנה מפני ירי קצר טווח של קסאמים ופצצות מרגמה“
+  - [Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012](https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html) · שורה 6 · confirmed
+- **c79** לפי רויטרס, שלושה בני אדם נהרגו באשדוד ביום שבו רפאל, יצרנית המערכת בבעלות המדינה, אמרה שהמערכת סבלה מתקלה.
+  - ציטוט: „Three died in coastal Ashdod on a day when Rafael Advanced Defence Systems Ltd, Iron Dome’s state-owned manufacturer, said the system had suffered a malfunction.“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 7 · confirmed
+- **c53** לפי Ynet ב-2021, עמיר פרץ, גבי אשכנזי, אהוד אולמרט ואהוד ברק עדיין חלוקים ביניהם על הקרדיט לכיפת ברזל.
+  - ציטוט: „עמיר פרץ, גבי אשכנזי, אהוד אולמרט ואהוד ברק עדיין רבים על הקרדיט.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 5 · confirmed
+- **c54** עמיר פרץ אמר ל-Ynet שאולמרט וברק המשיכו את הפרויקט ולא נתנו לו למות, אף שלא תמכו בו בתחילת הדרך.
+  - ציטוט: „אולמרט וברק המשיכו את החלום שלי ולא נתנו לו למות.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 45 · confirmed
+- **c55** אהוד אולמרט אמר ל-Ynet שהוא הנחה את מערכת הביטחון למצוא פתרון לרקטות.
+  - ציטוט: „אני הנחיתי את מערכת הביטחון למצוא פתרון לרקטות.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 46 · confirmed
+- **c56** אהוד ברק אמר ל-Ynet שכשהגיע למשרד הביטחון ביוני 2007 החליט לאשר את הפרויקט שנעצר.
+  - ציטוט: „החלטתי לאשר את זה. אמרתי שאם נגיד לצבא מעכשיו לעכשיו לממן את זה הוא לא ימצא.“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 55 · confirmed
+- **c19** לפי מכון וושינגטון, כיפת ברזל פותחה בזמן שיא לאחר מלחמת לבנון השנייה, בארבע שנים בלבד.
+  - ציטוט: „Iron Dome, which was developed in record time after the 2006 Lebanon war -- in just four years.“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 13 · confirmed
+- **c1** לפי דובר צה"ל, במבצע עמוד ענן יורטו על ידי כיפת ברזל 421 רקטות.
+  - ציטוט: „Number of rockets intercepted by the Iron Dome: 421“
+  - [דובר צה"ל, מבצע עמוד ענן](https://www.idf.il/27298) · שורה 33 · confirmed
+- **c57** לפי Ynet ב-2021, במהלך מבצע עמוד ענן יירטו סוללות כיפת ברזל 428 רקטות.
+  - ציטוט: „במהלך המבצע יירטו סוללות כיפת ברזל 428 רקטות“
+  - [Ynet, דני גולד וראשית פרויקט כיפת ברזל](https://www.ynet.co.il/news/article/5904007) · שורה 66 · confirmed
+- **c22** לפי JNS, כיפת ברזל יירטה כמעט 400 רקטות מעזה בנובמבר 2012 בלבד, בשיעור הצלחה של 85 אחוז, במהלך מבצע עמוד ענן.
+  - ציטוט: „Israel’s Iron Dome missile defense system intercepted nearly 400 Gaza rockets last November alone, with an 85 percent success rate“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · שורה 6 · confirmed
+- **c10** לפי דיווח רויטרס, הצבא העמיד את שיעור ההצלחה של כיפת ברזל על 90 אחוז.
+  - ציטוט: „It put Iron Dome’s success rate at 90 percent.“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 6 · confirmed
+- **c8** לפי דיווח רויטרס, שציטט את המשטרה, חמש בני אדם נהרגו בישראל מהרקטות במהלך העימות ועשרות נפצעו.
+  - ציטוט: „Rockets killed 5 people in Israel and wounded dozens during the conflict, police said.“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 7 · confirmed
+- **c11** לפי דיווח רויטרס, הממשלה אמרה שיירוטי כיפת ברזל במהלך שמונת ימי הלחימה בעזה עלו 25 עד 30 מיליון דולר.
+  - ציטוט: „Israel’s Iron Dome interceptions of Palestinian rockets during eight days of Gaza fighting cost $25 million to $30 million, the government said on Thursday“
+  - [Forward, Iron Dome rocket shoot-downs cost $30m, 2012](https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m) · שורה 3 · confirmed
+- **c14** לפי מכון וושינגטון, 500 המיירטים שנוצלו עלו 25 מיליון דולר והגנו כראוי מפני 1,500 רקטות.
+  - ציטוט: „the 500 expended interceptors cost $25 million and were able to adequately defend against 1,500 rockets“
+  - [מכון וושינגטון, ניתוח הרקטות וכיפת ברזל](https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war) · שורה 15 · confirmed
+- **c-aud-20261128-3** לפי JNS, בתל אביב הופעלה אזעקה לראשונה מאז מלחמת המפרץ.
+  - ציטוט: „It marked the first time a rocket alarm was sounded in Tel Aviv since the Gulf War in the early 1990s“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי JNS, עד כנס איפא"ק ב-2013 תרמה ארצות הברית למערכת 275 מיליון דולר.
+  - ציטוט: „the $275 million that the U.S. has contributed so far to the system“
+  - [JNS, Brains behind Israel's Iron Dome](https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** Algemeiner, Jewish 100 2014: Daniel Gold · press · https://www.algemeiner.com/2015/02/05/jewish-100-2014-daniel-gold-innovation-and-activism/
+- **src2** בחדרי חרדים, איש הברזל: ד"ר דני גולד וסיפורה של כיפת ברזל · press · https://www.bhol.co.il/news/148537
+- **src3** Ynet, דני גולד וראשית פרויקט כיפת ברזל · press · https://www.ynet.co.il/news/article/5904007
+- **src4** JNS, Brains behind Israel's Iron Dome · press · https://www.jns.org/brains-behind-israels-iron-dome-not-putting-all-the-eggs-in-one-system/
+- **src5** דובר צה"ל, מבצע עמוד ענן · official · https://www.idf.il/27298
+- **src6** ישראל היום, Iron Dome developers awarded Israel Defense Prize, 2012 · press · https://www.israelhayom.co.il/article/55647
+- **src7** Ynet, אהוד ברק אישר: פרס ביטחון ישראל ל'כיפת ברזל', 2012 · press · https://www.ynet.co.il/articles/mobile/0,7340,L-4246584,00.html
+- **src8** מכון וושינגטון, ניתוח הרקטות וכיפת ברזל · press · https://www.washingtoninstitute.org/policy-analysis/palestinian-rockets-versus-israeli-missiles-second-gaza-war
+- **src9** Times of Israel, מפתחי כיפת ברזל יקבלו את פרס ביטחון ישראל, יוני 2012 · press · https://www.timesofisrael.com/iron-dome-developers-to-receive-security-prize/
+- **src10** Forward, Iron Dome rocket shoot-downs cost $30m, 2012 · press · https://forward.com/news/breaking-news/166560/iron-dome-rocket-shoot-downs-cost-30m
+
+## תמונות (10)
+
+- **m1** משגר כיפת ברזל על שטח פתוח, לפי תיאור הצילום סוללה שנפרסה ליד אשקלון באפריל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Iron_Dome_Battery_Deployed_Near_Ashkelon.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m2** שיגור יירוט של כיפת ברזל בלילה, עם עמוד עשן ועיר ברקע. לפי התיאור, הצילום הוא ממבצע צוק איתן ב-2014 ומראה יירוט רקטות מעזה מעל אשדוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron_Dome_in_Operation_Protective_Edge.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces from Israel · רישיון: CC BY 2.0
+- **m3** משגר כיפת ברזל משגר טיל יירוט, ומאחוריו קיר בטון. לפי התיאור, הצילום הוא משנת 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_Iron_Dome_2021.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m4** סוללת כיפת ברזל מקרוב, עם משגר מוטה וצבע חולי. לפי התיאור, הסוללה נפרסה ליד אשקלון באפריל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron_Dome_Battery_Deployed_Near_Ashkelon.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m5** משגר כיפת ברזל בשדה, וחייל עומד לידו. לפי התיאור, הצילום ליד שדרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron_Dome_near_Sderot.jpg · Wikimedia Commons · קרדיט: NatanFlayer · רישיון: CC BY-SA 3.0
+- **m6** קופסת השיגור של כיפת ברזל מקרוב, עם הכיתוב רפאל. לפי התיאור, הצילום מתערוכה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron-Dome--Our-IDF-2018-IZE-159.jpg · Wikimedia Commons · קרדיט: Dr. Zachi Evenor and User:MathKnight · רישיון: CC BY 2.0
+- **m7** שני עננים קטנים בשמים כחולים בין עצי דקל ובניינים. לפי התיאור, אלה שרידי יירוט של כיפת ברזל מעל תל אביב ב-24 ביולי 2014, במבצע צוק איתן.
+  - מקור: https://commons.wikimedia.org/wiki/File:IronDome-intercepted-rockets-over-Tel-Aviv-2014-07-24.jpg · Wikimedia Commons · קרדיט: MathKnight-at-TAU · רישיון: CC BY 4.0
+- **m8** מערכת כיפת ברזל על משאית בתצוגה חיצונית. לפי התיאור, הצילום מתערוכת האוויר של פריז ב-2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron_Dome_at_Paris_Air_Show_2013.jpg · Wikimedia Commons · קרדיט: Tangopaso · רישיון: CC BY-SA 3.0
+- **m9** טיל יירוט של כיפת ברזל לבן עם הכיתוב "כיפת ברזל" ו"רפאל", על רקע אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Iron_Dome%2C_March_2018_%285343%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m10** משגר כיפת ברזל בתצוגה בשטח פתוח, ודגל חיל האוויר מתנוסס לידו. לפי התיאור, הצילום מתערוכה בבסיס רמת דוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:RamatDavid_020517_Iron_Dome_01.jpg · Wikimedia Commons · קרדיט: Oren Rozen · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m11** לקט יירוטים של כיפת ברזל ביום השני של מבצע עמוד ענן ב-2012. · https://www.youtube.com/watch?v=t7WDG9-RUYU · ZiVSO
+- **m12** תיעוד יירוט של טילי גראד בידי כיפת ברזל באשדוד, בבוקר ה-15 בנובמבר 2012, במבצע עמוד ענן. · https://www.youtube.com/watch?v=c5NPG1QKo_o · BSD Productions
+- **m13** סרט של חיל האוויר על עצמו: סיכום פעילותו במבצע עמוד ענן, כולל הצבת סוללת כיפת ברזל חמישית. · https://www.youtube.com/watch?v=q7X6W8fq18s · Israeli Air Force | חיל־האוויר
+- **m14** ראיון בתוכנית "העולם הבוקר" ברשת 13 עם דני גולד, האיש שהמציא את כיפת ברזל. · https://www.youtube.com/watch?v=Fb5PL4y7i8I · רשת 13
+- **m15** ראיון בערוץ הכנסת עם ד"ר דני גולד, מפתח כיפת ברזל, על ההתנגדויות לפרויקט בראשיתו. · https://www.youtube.com/watch?v=D-0gx5hXx5s · ערוץ כנסת 99
+
+## מחלוקות (7)
+
+- מתי ובעקבות מה התחיל הפרויקט?
+  - Ynet ב-2012: המערכת נולדה בקיץ 2004, אחרי שהילד אפיק זהבי-אוחיון נהרג מרקטה בשדרות ‹c40›
+  - Ynet ב-2021: בקיץ 2005 החליט דני גולד על הפרויקט "אנטי-קסאם" ‹c44›
+- מי החליט על הפרויקט ומי הציל אותו?
+  - Ynet: דני גולד, ראש המחקר והפיתוח במפא"ת, החליט על הפרויקט בקיץ 2005 ‹c44›
+  - עמיר פרץ: אולמרט וברק המשיכו את הפרויקט ולא נתנו לו למות, אף שלא תמכו בו בתחילת הדרך ‹c54›
+  - אהוד אולמרט: הוא הנחה את מערכת הביטחון למצוא פתרון לרקטות ‹c55›
+  - אהוד ברק: כשהגיע למשרד הביטחון ביוני 2007 החליט לאשר את הפרויקט שנעצר ‹c56›
+- כמה זמן נמשך הפיתוח?
+  - ישראל היום: המערכת הפכה למבצעית ב-2011 אחרי שלוש שנות פיתוח ‹c35›
+  - מכון וושינגטון: המערכת פותחה בזמן שיא, בארבע שנים בלבד ‹c19›
+- כמה רקטות יירטה כיפת ברזל במבצע עמוד ענן?
+  - דובר צה"ל: 421 רקטות ‹c1›
+  - Ynet ב-2021: 428 רקטות ‹c57›
+  - JNS: כמעט 400 רקטות ‹c22›
+- מה היה שיעור ההצלחה במבצע?
+  - הצבא, לפי רויטרס: 90 אחוז ‹c10›
+  - מכון וושינגטון: 84 אחוז מהאיומים שבהם עסקו הסוללות ‹c12›
+  - JNS: 85 אחוז ‹c22›
+- כמה בני אדם נהרגו בישראל מהרקטות במבצע?
+  - דובר צה"ל: ארבעה אזרחים ישראלים נהרגו ו-112 נפצעו ‹c7›
+  - רויטרס, בציטוט המשטרה: חמישה בני אדם נהרגו ועשרות נפצעו ‹c8›
+- כמה עלו היירוטים במבצע?
+  - הממשלה, לפי רויטרס: 25 עד 30 מיליון דולר בשמונת ימי הלחימה ‹c11›
+  - מכון וושינגטון: 500 המיירטים עלו 25 מיליון דולר ‹c14›
+
+## מה לא נמצא
+
+- הסכום הראשוני של 800 מיליון לשתי הסוללות נמסר בלי ציון המטבע
+- שמות שמונת זוכי פרס ביטחון ישראל אינם ידועים לדף
+- שמו של הקצין הדרוזי שזכה בפרס אינו ידוע לדף
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.kikar.co.il/security-news/97862
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%93%D7%A0%D7%99_%D7%92%D7%95%D7%9C%D7%93
+- מחלוקת שנרשמה במחקר: מספר הרקטות שנורו במבצע: 1,456 לפי חלק מהמקורות ו-1,506 לפי נתוני צה"ל
+- מחלוקת שנרשמה במחקר: אחוז ההצלחה נע בין 84% ל-90% ויותר, לפי המקור ולפי שיטת החישוב (רק רקטות שאיימו על אזורים מאוכלסים)
+- מחלוקת שנרשמה במחקר: רק מקור אחד שנמצא (ישראל היום) מציג את גולד כראש הצוות שזכה בפרס, והמקורות חלוקים בשיוך הזוכים (mPrest או חיל האוויר)
+- מחלוקת שנרשמה במחקר: גולד עצמו מדגיש שהפיתוח היה מאמץ של מאות אנשים, ולא הישג שלו לבדו
+- מחלוקת שנרשמה במחקר: מבקר המדינה ביקר את גולד על קידום הפיתוח לפני אישור הפרויקט על ידי הגורמים המוסמכים
+- מחלוקת שנרשמה במחקר: תאריך טקס הפרס אינו ברור: סתיו 2012 לפי חלק מהמקורות; ההחלטה עצמה התקבלה ביוני 2012

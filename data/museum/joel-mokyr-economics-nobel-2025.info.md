@@ -1,0 +1,336 @@
+# דף מידע: יואל מוקיר, שגדל בחיפה, הסביר מה מניע צמיחה מתמשכת וזכה בנובל לכלכלה 2025
+
+`joel-mokyr-economics-nobel-2025` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c31** טיימס אוף ישראל תיאר את מוקיר ככלכלן ישראלי-אמריקאי שנבחר עם שניים נוספים לפרס נובל בכלכלה.
+  - ציטוט: „Israeli-American economist Joel Mokyr was named Monday as one of a trio of researchers awarded the Nobel prize in economics“
+  - [Times of Israel, 10.2025](https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/) · שורה 6 · confirmed
+- **c12** מוקיר הוא פרופסור לכלכלה ולהיסטוריה באוניברסיטת נורת'ווסטרן, ומחזיק בקתדרת רוברט סטרוץ.
+  - ציטוט: „Joel Mokyr, the Robert H. Strotz Professor of Arts and Sciences and professor of economics and history in the Weinberg College of Arts and Sciences at Northwestern University“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 6 · confirmed
+- **c30** מוקיר נולד בלידן שבהולנד למשפחה יהודית-הולנדית ששרדה את השואה, והתחנך בחיפה.
+  - ציטוט: „Born in Leiden in the Netherlands to a Dutch-Jewish family that survived the Holocaust, Mokyr was raised in Haifa.“
+  - [Times of Israel, 10.2025](https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/) · שורה 8 · confirmed
+- **c27** מוקיר תיאר את מחקרו כחקירה של השאלה מדוע אנו עשירים וחיים טוב בהרבה מאבות אבות אבותינו.
+  - ציטוט: „why we are so much richer and live so much better than our great-great-grandfathers“
+  - [Tel Aviv University, 10.2025](https://english.tau.ac.il/news/joel-mokyr-awarded-nobel-prize) · שורה 7 · confirmed
+- **c3** בעבר שררה לעיתים קרובות קיפאון, ובשנות ה-90 מוקיר השתמש במקורות היסטוריים כדי לחשוף את הגורמים לצמיחה המתמשכת.
+  - ציטוט: „in the past there was often stagnation. In the 1990s Joel Mokyr used historical sources as one means to uncover the causes of this sustained growth.“
+  - [NobelPrize.org, Joel Mokyr facts, 2025](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts) · שורה 8 · confirmed
+- **c4** מוקיר הראה שכדי שחידושים יתחלפו זה בזה בתהליך מתחדש מעצמו, נדרשים הסברים מדעיים לכך שהחידושים עובדים.
+  - ציטוט: „He demonstrated that if innovations are to succeed one another in a self-generating process, scientific explanations for why innovations work are needed.“
+  - [NobelPrize.org, Joel Mokyr facts, 2025](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts) · שורה 8 · confirmed
+- **c5** מוקיר הדגיש גם את חשיבות הפתיחות של החברה לרעיונות חדשים ולשינוי.
+  - ציטוט: „Mokyr also emphasised the importance of society being open to new ideas and allowing change.“
+  - [NobelPrize.org, Joel Mokyr facts, 2025](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts) · שורה 8 · confirmed
+- **c6** מוקיר מקבל מחצית מהפרס על פיתוח תיאוריה של צמיחה כלכלית מתמשכת.
+  - ציטוט: „Mokyr receives half of the prize for his development of a theory for sustained economic growth.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 7 · confirmed
+- **c35** לפי JNS, מוקיר הוא אזרח כפול של ישראל וארצות הברית וזכה בפרס נובל לכלכלה 2025.
+  - ציטוט: „Joel Mokyr, a Tel Aviv University scientist and dual citizen of Israel and the United States, on Monday won the 2025 Nobel Memorial Prize in Economic Sciences“
+  - [JNS, 10.2025](https://www.jns.org/israel-news/tel-aviv-university-economist-among-3-nobel-prize-laureates) · שורה 7 · confirmed
+- **c40** לפי גלובס, מוקיר נולד בהולנד וגדל בחיפה שבישראל.
+  - ציטוט: „Prof. Mokyr was born in the Netherlands and raised in Israel in Haifa.“
+  - [Globes, 10.2025](https://en.globes.co.il/en/article-1001523654) · שורה 7 · confirmed
+- **c24** מוקיר קיבל תואר ראשון בכלכלה והיסטוריה מהאוניברסיטה העברית ב-1968.
+  - ציטוט: „in economics and history from Hebrew University of Jerusalem in 1968“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 31 · confirmed
+- **c11** מוקיר מומחה להיסטוריה הכלכלית של אירופה, ומתמחה בתקופה 1750–1914.
+  - ציטוט: „Mokyr is an expert on the economic history of Europe, specializing in the period 1750-1914.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 10 · confirmed
+- **c82** לפי CEPR, מוקיר כתב שלושה עשר ספרים, אנציקלופדיה בחמישה כרכים ויותר ממאה מאמרים.
+  - ציטוט: „In his thirteen books (with two more forthcoming), a five-volume encyclopedia, and more than one hundred articles“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 7 · confirmed
+- **c47** מוקיר נולד בלידן שבהולנד למשפחה של יהודים הולנדים ששרדו את השואה.
+  - ציטוט: „מוקיר נולד בלידן שבהולנד, למשפחה של יהודים הולנדים ששרדו את השואה“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 79 · confirmed
+- **c48** כשהיה בן שנה אביו נפטר מסרטן, ואמו עלתה איתו לישראל וגידלה אותו בחיפה.
+  - ציטוט: „כשהיה בן שנה בלבד, אביו, שעבד כפקיד ממשלתי, נפטר ממחלת הסרטן ואמו עלתה איתו לישראל וגידלה אותו בחיפה“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 79 · confirmed
+- **c55** מוקיר נולד בהולנד להורים ניצולי שואה ועלה לישראל עם אמו לאחר מות אביו.
+  - ציטוט: „מוקיר, היסטוריון כלכלי בן 79, נולד בהולנד להורים ניצולי שואה, עלה לישראל עם אמו לאחר מות אביו“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 21 · confirmed
+- **c56** מוקיר סיים תואר ראשון בהצטיינות בכלכלה ובהיסטוריה באוניברסיטה העברית.
+  - ציטוט: „ולמד באוניברסיטה העברית, שם השלים תואר ראשון בהצטיינות בכלכלה ובהיסטוריה“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 21 · confirmed
+- **c75** מוקיר למד בייל בתחילת שנות ה-70 תחת הנחייתו של ויליאם פרקר.
+  - ציטוט: „where he was Ph.D. student in the early 1970s under the mentorship of the late William Parker“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 1 · confirmed
+- **c77** ריצ'רד לוין, חברו לתוכנית הדוקטורט, אמר שמוקיר הגיע כבר נחוש להיות היסטוריון כלכלי.
+  - ציטוט: „he arrived already quite determined to be an economic historian“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 7 · confirmed
+- **c76** עבודת הדוקטורט של מוקיר עסקה בתיעוש ובפיתוח כלכלי בהולנד ובלגיה בשנים 1800–1850.
+  - ציטוט: „His dissertation focused on industrialization and economic development in the Netherlands and Belgium from 1800 to 1850“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 11 · confirmed
+- **c49** עבודת הדוקטורט של מוקיר עסקה בצמיחה תעשייתית וקיפאון בארצות השפלה.
+  - ציטוט: „כשעבודת הדוקטורט שלו עסקה בצמיחה תעשייתית וקיפאון בארצות השפלה“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 79 · confirmed
+- **c25** מוקיר קיבל דוקטורט בכלכלה מייל ב-1974.
+  - ציטוט: „and a Ph.D. in economics from Yale in 1974“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 31 · confirmed
+- **c15** יו"ר המחלקה לכלכלה בנורת'ווסטרן אמר שמוקיר שוהה במוסד יותר מ-50 שנה.
+  - ציטוט: „the institution where Joel Mokyr has spent over 50 years advancing the very Enlightenment ideals he studies“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 18 · confirmed
+- **c32** מ-2001 מוקיר הוא גם עמית מחקר של משפחת סאקלר בבית הספר לכלכלה ע"ש איתן ברגלס בתל אביב.
+  - ציטוט: „Since 2001, he has also been a Sackler research fellow at the Eitan Berglas School of Economics at Tel Aviv University.“
+  - [Times of Israel, 10.2025](https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/) · שורה 17 · confirmed
+- **c28** דיקאן הפקולטה למדעי החברה בתל אביב אמר שמוקיר מלמד באופן קבוע כמרצה אורח בבית הספר לכלכלה ע"ש איתן ברגלס.
+  - ציטוט: „Prof. Mokyr regularly teaches as a visiting lecturer at the Eitan Berglas School of Economics at Tel Aviv University“
+  - [Tel Aviv University, 10.2025](https://english.tau.ac.il/news/joel-mokyr-awarded-nobel-prize) · שורה 11 · confirmed
+- **c2** בשני הדורות האחרונים העולם חווה צמיחה כלכלית מתמשכת, אבל זה לא תמיד היה כך.
+  - ציטוט: „Over the last two centuries, the world has seen sustained economic growth. However, this was not always the case.“
+  - [NobelPrize.org, Joel Mokyr facts, 2025](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts) · שורה 8 · confirmed
+- **c54** לפי ועדת הפרס, קיפאון כלכלי ולא צמיחה היה הנורמה ברוב ההיסטוריה האנושית.
+  - ציטוט: „קיפאון כלכלי, ולא צמיחה, היה הנורמה ברוב ההיסטוריה האנושית“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 19 · confirmed
+- **c87** לפי NPR, הצמיחה הכלכלית היתה שטוחה במשך אלפי שנים ואז, סביב 1800, זינקה כלפי מעלה.
+  - ציטוט: „economic growth was pretty flat for millennia, and then, around 1800, it points upward toward the sky“
+  - [NPR, 14.10.2025](https://www.npr.org/2025/10/14/g-s1-93307/a-nobel-prize-for-explaining-when-technology-leads-to-growth) · שורה 4 · confirmed
+- **c45** מוקיר אמר שלפני 150 שנה תוחלת החיים היתה פחות מ-40.
+  - ציטוט: „Life expectancy, that is, the number of years you could expect to live the day you were born, was less than 40, 150 years ago.“
+  - [Globes, 10.2025](https://en.globes.co.il/en/article-1001523654) · שורה 13 · confirmed
+- **c18** מוקיר אמר שתוחלת החיים בעולם היא 73 לנשים ו-68 לגברים, לעומת שנות ה-30 המאוחרות בשנות ה-1870.
+  - ציטוט: „The average life expectancy in the world today is 73 for women and 68 for men. In the 1870s it was in the upper 30s.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 24 · confirmed
+- **c81** לפי CEPR, בשני הדורות האחרונים חידושים הוציאו מיליארדים מעוני.
+  - ציטוט: „Over the past two centuries, billions have been lifted out of poverty by innovations that increased living standards“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 5 · confirmed
+- **c70** מוקיר הסביר שחסרו הסברים מדעיים בהמצאות שקדמו למהפכה הטכנולוגית, ושבלעדיהם קשה לשכפל חדשנות.
+  - ציטוט: „We need to understand scientifically why technology works. In the inventions that preceded the technological revolution, there were no such explanations.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 83 · confirmed
+- **c63** לפי mako, לפני המהפכה התעשייתית, בלי הסברים מדעיים, אנשים התקשו לבנות על גילויים קודמים.
+  - ציטוט: „בתקופות שלפני המהפכה התעשייתית, כשחסרו הסברים מדעיים, אנשים התקשו לבנות על גילויים קודמים ולפתח המצאות חדשות“
+  - [mako, 10.2025](https://www.mako.co.il/finances-news/Article-e9f0459dd1dd991026.htm) · שורה 10 · confirmed
+- **c7** מוקיר זיהה שלושה תנאים חשובים לצמיחה: ידע שימושי, יכולת מכנית ומוסדות התומכים בקידמה טכנולוגית.
+  - ציטוט: „Mokyr identified three important requisites for growth: useful knowledge, mechanical competence and institutions conducive to technological progress.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 7 · confirmed
+- **c78** לפי ייל, מוקיר פיתח את התזה שצמיחה מתמשכת דורשת ידע שימושי, יכולת מכנית ומוסדות התומכים בקידמה טכנולוגית.
+  - ציטוט: „From there, and through a number of books, Mokyr developed his broad thesis that sustained economic growth requires useful knowledge, mechanical competence, and institutions conducive to technological progress.“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 12 · confirmed
+- **c51** מחקריו של מוקיר הראו כיצד תרבות, ידע ומוסדות יוצרים קרקע פורייה לחדשנות.
+  - ציטוט: „מחקריו הראו כיצד תרבות, ידע ומוסדות יוצרים קרקע פורייה לחדשנות“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 84 · confirmed
+- **c83** מוקיר מתאר את המהפכה התעשייתית כצביר של המצאות מאקרו שהובילו להאצה של המצאות מיקרו.
+  - ציטוט: „Mokyr describes the Industrial Revolution as a clustering of macro-inventions leading to an acceleration of micro-inventions.“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 14 · confirmed
+- **c84** לפי CEPR, פיצול פוליטי באירופה פגע ביכולת של שליטים סמכותניים לדכא רעיונות.
+  - ציטוט: „which undermined the ability of authoritarian figures to suppress ideas that might threaten their power“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 31 · confirmed
+- **c85** לפי CEPR, האחדות הפוליטית הנוקשה של סין חנקה את השינוי הטכנולוגי ולעיתים אף היפכה אותו.
+  - ציטוט: „While the rigid political unitarianism of China stifled, and at times even reversed, technical change“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 32 · confirmed
+- **c89** לפי NPR, מחקרו של מוקיר מראה שבריטניה היתה שונה כי הבריטים יישמו את הנאורות בכלכלה הממשית יותר ממדינות אחרות.
+  - ציטוט: „Britain was different because, essentially, the Brits operationalized the Enlightenment in the real economy more than other nations“
+  - [NPR, 14.10.2025](https://www.npr.org/2025/10/14/g-s1-93307/a-nobel-prize-for-explaining-when-technology-leads-to-growth) · שורה 11 · confirmed
+- **c14** ספרו "A Culture of Growth" שואל מה איפשר את המהפכה התעשייתית ואיך תרבות השפיעה עליה.
+  - ציטוט: „questions the factors that made the Industrial Revolution possible and how culture“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 16 · confirmed
+- **c17** ספרו האחרון על תרבות ומוסדות בסין ובאירופה אמור לצאת בנובמבר 2025 בהוצאת פרינסטון.
+  - ציטוט: „is set to be published in November 2025 by Princeton University Press“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 21 · confirmed
+- **c46** האקדמיה המלכותית השבדית הודיעה שהפרס הוענק לישראלי-אמריקני יואל מוקיר ולשני חוקרים נוספים.
+  - ציטוט: „האקדמיה המלכותית השבדית למדעים הודיעה כי הפרס הוענק לישראלי-אמריקני יואל מוקיר“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 71 · confirmed
+- **c8** המחצית השנייה של הפרס ניתנה לפיליפ אגיון ולפיטר הוויט על יצירת מודל מתמטי.
+  - ציטוט: „Philippe Aghion of the Collège de France and the London School of Economics and Peter Howitt of Brown University for their creation of a mathematical model“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 8 · confirmed
+- **c34** אגיון והוויט בנו במאמר מ-1992 מודל מתמטי להרס יצירתי.
+  - ציטוט: „including in a 1992 article in which they constructed a mathematical model for what is called creative destruction“
+  - [Times of Israel, 10.2025](https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/) · שורה 21 · confirmed
+- **c37** לפי JNS, מוקיר היה בבית הנופש שלו במערב מישיגן כשקיבל את הבשורה.
+  - ציטוט: „Mokyr was at his vacation home in Western Michigan when he got the news of his prize“
+  - [JNS, 10.2025](https://www.jns.org/israel-news/tel-aviv-university-economist-among-3-nobel-prize-laureates) · שורה 9 · confirmed
+- **c10** מוקיר סיפר שהיתה שיחה שלא נענתה בטלפון שלו משבדיה.
+  - ציטוט: „Then there was a missed call on my phone from Sweden.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 9 · confirmed
+- **c9** מוקיר סיפר שהוא ניגש למחשב לראות מי זכה בנובל מתוך סקרנות, ואז גילה הודעת ברכה.
+  - ציטוט: „I actually went to my computer to see who won the Nobel Prize this year, out of curiosity“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 9 · confirmed
+- **c64** מוקיר אמר שהיתה לו רשימה ארוכה של אנשים שהיו ראויים לזכות.
+  - ציטוט: „I had a long list of people who deserved to win.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 66 · confirmed
+- **c38** מוקיר אמר שהיה עסוק בחדשות על שחרור החטופים הישראלים.
+  - ציטוט: „he was preoccupied by the news of Israeli hostages being released, he told the newspaper.“
+  - [JNS, 10.2025](https://www.jns.org/israel-news/tel-aviv-university-economist-among-3-nobel-prize-laureates) · שורה 9 · confirmed
+- **c66** מוקיר אמר שליבו פועם משמחה על שובם של החטופים.
+  - ציטוט: „My heart beats with joy that the hostages are back.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 78 · confirmed
+- **c65** מוקיר אמר שיש לו דרכון ישראלי, שלב ישראלי פועם בו ושהפרס אומר משהו גם על ישראל.
+  - ציטוט: „I have an Israeli passport; an Israeli heart beats in me, and this award also says something about Israel.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 80 · confirmed
+- **c1** נימוק הפרס: על כך שזיהה את התנאים המקדימים לצמיחה מתמשכת באמצעות התקדמות טכנולוגית.
+  - ציטוט: „for having identified the prerequisites for sustained growth through technological progress“
+  - [NobelPrize.org, Joel Mokyr facts, 2025](https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts) · שורה 5 · confirmed
+- **c29** לפי אוניברסיטת תל אביב, האקדמיה השוודית הדגישה שאין לראות בהתקדמות כזו דבר מובן מאליו.
+  - ציטוט: „The Academy also emphasized that such progress cannot be taken for granted.“
+  - [Tel Aviv University, 10.2025](https://english.tau.ac.il/news/joel-mokyr-awarded-nobel-prize) · שורה 5 · confirmed
+- **c33** יו"ר ועדת הפרס אמר שצמיחה כלכלית אינה מובנת מאליה ושיש לשמור על המנגנונים של הרס יצירתי כדי לא לחזור לקיפאון.
+  - ציטוט: „economic growth cannot be taken for granted. We must uphold the mechanisms that underlie creative destruction, so that we do not fall back into stagnation“
+  - [Times of Israel, 10.2025](https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/) · שורה 22 · confirmed
+- **c79** מוקיר הוא הזוכה הרביעי בנובל בכלכלה בארבע השנים האחרונות שהוכשר בייל.
+  - ציטוט: „Mokyr is the fourth Yale-trained Nobel laureate in economics in the past four years“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 13 · confirmed
+- **c22** מוקיר זכה ב-2006 בפרס היינקן להיסטוריה של האקדמיה המלכותית ההולנדית למדעים.
+  - ציטוט: „He was the 2006 winner of the biennial Heineken Award for History offered by the Royal Dutch Academy of Sciences.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 28 · confirmed
+- **c21** מוקיר זכה בפרס בלזן הבינלאומי ב-2015 על עבודתו בהיסטוריה הכלכלית של אירופה.
+  - ציטוט: „He was awarded the prestigious International Balzan Prize for his groundbreaking work on the economic history of Europe and roots of technological change in 2015.“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 28 · confirmed
+- **c19** ב-2018 מוקיר מונה לעמית מכובד של האגודה הכלכלית האמריקנית.
+  - ציטוט: „In 2018, Mokyr was named a Distinguished Fellow of the American Economic Association“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 26 · confirmed
+- **c20** מוקיר זכה בפרס אלינור אוסטרום לשנת 2018 על מאמר שכתב עם אבנר גרייף.
+  - ציטוט: „Mokyr was awarded the 2018 Elinor Ostrom Prize for the paper“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 27 · confirmed
+- **c60** לפי mako, מוקיר זכה בעבר בפרס בלצן.
+  - ציטוט: „הוא גם זכה בעבר בפרס בלצן, המוענק מדי שנה למצטיינים יוצאי דופן במדעי הרוח, הטבע והתרבות“
+  - [mako, 10.2025](https://www.mako.co.il/finances-news/Article-e9f0459dd1dd991026.htm) · שורה 8 · confirmed
+- **c23** כל זוכה בפרס בלזן קיבל כ-750,000 פרנק שוויצרי.
+  - ציטוט: „Each prize winner was awarded approximately 750,000 Swiss Francs (approximately $770,000).“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 28 · confirmed
+- **c86** לפי CEPR, למוקיר יותר מ-60 דוקטורנטים, רבים מהם מנהיגים אינטלקטואליים בזכות עצמם.
+  - ציטוט: „has come through his more than 60 doctoral students, many of whom have become intellectual leaders in their own right“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · שורה 37 · confirmed
+- **c80** תלמיד לשעבר אמר שלא היה מצליח בלי מוקיר, ושמקרהו אינו חריג.
+  - ציטוט: „It is not an exaggeration to say that I could not have done it without Joel“
+  - [Yale News, 16.10.2025](https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale) · שורה 19 · confirmed
+- **c59** אורי כץ, שלמד אצל מוקיר, אמר שהוא אחד המרצים הטובים ביותר ששמע.
+  - ציטוט: „יואל מוקיר היה אחר, הוא באמת אחד המרצים הכי טובים שיצא לי לשמוע“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 48 · confirmed
+- **c57** הכלכלן אורי כץ אמר שמוקיר שייך לדור חדש שהכניס לכלכלה גורמים תרבותיים ומוסדיים.
+  - ציטוט: „מוקיר, לעומת זאת, שייך לדור חדש שהכניס לתוך הכלכלה גורמים תרבותיים ומוסדיים“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 27 · confirmed
+- **c58** לדברי אורי כץ, המהפכה התעשייתית קרתה באירופה בגלל תחרות בין המדינות שמנעה מקבוצות לחץ לעצור את הקדמה.
+  - ציטוט: „המהפכה התעשייתית קרתה באירופה מפני שבין המדינות שם התקיימה תחרות בלתי פוסקת, שלא אפשרה לקבוצות לחץ לעצור את הקדמה“
+  - [מעריב, 10.2025](https://www.maariv.co.il/economy/israel/article-1241240) · שורה 40 · confirmed
+- **c13** נשיא נורת'ווסטרן אמר שלמוקיר היתה השפעה עמוקה על ההבנה של כלכלה והיסטוריה, בכך ששילב תרבות בניתוח הצמיחה הכלכלית.
+  - ציטוט: „he has had a profound impact on our understanding of both economics and history by incorporating culture into the analysis of economic growth“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 11 · confirmed
+- **c53** דיקאן הפקולטה למדעי החברה בתל אביב אמר שהזכייה היא עדות נוספת ליוקרת המחקר הישראלי בעולם.
+  - ציטוט: „זו עדות נוספת ליוקרתו של המחקר הישראלי בעולם ולמעמדו הרם של בית הספר לכלכלה“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 90 · confirmed
+- **c16** נורת'ווסטרן מסרה שהתפיסות האופטימיות של מוקיר מצוטטות רבות בתקשורת הגדולה.
+  - ציטוט: „his optimistic perspectives have been widely cited by major media outlets“
+  - [Northwestern University News, 10.2025](https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics) · שורה 19 · confirmed
+- **c39** מוקיר אמר שהוא אופטימי לגבי המשך הצמיחה בגלל יכולת האדם לרתום את כוחות הטבע לצרכיו.
+  - ציטוט: „human capability of manipulating and harnessing the forces of nature to its own needs“
+  - [JNS, 10.2025](https://www.jns.org/israel-news/tel-aviv-university-economist-among-3-nobel-prize-laureates) · שורה 14 · confirmed
+- **c42** בראיון לגלובס ב-2018 אמר מוקיר שרוב החברות האנושיות לא האמינו בקידמה.
+  - ציטוט: „Most human societies that have ever existed did not believe in progress“
+  - [Globes, 10.2025](https://en.globes.co.il/en/article-1001523654) · שורה 10 · confirmed
+- **c43** מוקיר אמר ב-2018 שיש תחושה רחבה שהשיפורים הטכנולוגיים משרתים קבוצה קטנה על חשבון השאר.
+  - ציטוט: „There is a feeling among very broad strata that technological improvements serve a small group, which is getting richer and stronger at the expense of the rest“
+  - [Globes, 10.2025](https://en.globes.co.il/en/article-1001523654) · שורה 12 · confirmed
+- **c44** מוקיר אמר ב-2018 שהוא פחות אופטימי לגבי הישרדות הדמוקרטיה והמוסדות הפתוחים.
+  - ציטוט: „Today I am starting to think that I am right about technologies, and less optimistic about the survival of democracy and open institutions, including globalization.“
+  - [Globes, 10.2025](https://en.globes.co.il/en/article-1001523654) · שורה 16 · confirmed
+- **c74** בראיון בינואר 2024 אמר מוקיר שהקידמה המוסדית לא הדביקה את הקידמה הטכנולוגית ושלא למדנו להימנע ממלחמות.
+  - ציטוט: „The problem is that with technological progress, institutional progress has not followed. We have failed to teach ourselves how to avoid wars.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 89 · confirmed
+- **c67** מוקיר היה בין הכלכלנים שחתמו על מכתבים שהזהירו מהשלכות כלכליות של המהפכה המשפטית של 2023.
+  - ציטוט: „Prof. Mokyr was among the economists who signed the letters warning of the economic consequences of the judicial reform the government began promoting in 2023.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 81 · confirmed
+- **c72** לפי כלכליסט, מוקיר הנחה כ-40 דוקטורנטים.
+  - ציטוט: „He has supervised around 40 doctoral students, and his relationships with them are known to be close and ongoing.“
+  - [Calcalist / CTech, 10.2025](https://www.calcalistech.com/ctechnews/article/olw4noui4) · שורה 85 · confirmed
+- **c50** לפי ynet, מוקיר הנחה או הנחה במשותף יותר מ-50 דוקטורנטים.
+  - ציטוט: „במהלך הקריירה שלו הנחה או היה שותף בהנחיית יותר מ-50 סטודנטים לדוקטורט“
+  - [ynet, 10.2025](https://www.ynet.co.il/economy/article/rjuypmktgx) · שורה 83 · confirmed
+- **c61** mako כינה אותו "הישראלי לשעבר" יואל מוקיר.
+  - ציטוט: „הישראלי לשעבר יואל מוקיר זכה בפרס נובל לכלכלה לשנת 2025“
+  - [mako, 10.2025](https://www.mako.co.il/finances-news/Article-e9f0459dd1dd991026.htm) · שורה 1 · confirmed
+- **c90** לפי האקדמיה המלכותית השוודית למדעים, סכום הפרס בכלכלה לשנת 2025 הוא 11 מיליון קרונות שוודיות, ומחציתו ניתנה ליואל מוקיר.
+  - ציטוט: „Prize amount: 11 million Swedish kronor“
+  - [Royal Swedish Academy of Sciences, The Prize in Economic Sciences 2025](https://www.kva.se/en/news/the-prize-in-economic-sciences-2025/) · שורה 22 · confirmed
+- **c91** לפי המחלקה לכלכלה באוניברסיטת נורת'ווסטרן, מוקיר חבר במחלקה מאז 1974.
+  - ציטוט: „Mokyr has been with the Department of Economics since 1974.“
+  - [Northwestern University Department of Economics, Feature: Prof. Joel Mokyr wins the Nobel Prize](https://economics.northwestern.edu/about/news/2025-2026/feature-prof-joel-mokyr-wins-the-nobel-prize-in-economic-sciences.html) · שורה 3 · confirmed
+- **c-aud-20261127-1** ספרו האחרון, שכתב עם אבנר גרייף וגידו טבליני, על תרבות ומוסדות בסין ובאירופה, יצא בנובמבר 2025 בהוצאת פרינסטון.
+  - ציטוט: „Avner Greif, Joel Mokyr, and Guido Tabellini“
+  - [Princeton University Press, Two Paths to Prosperity (book page), 2025](https://press.princeton.edu/books/hardcover/9780691265940/two-paths-to-prosperity) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי CEPR, מוקיר כתב שלושה עשר ספרים ויותר ממאה מאמרים, וערך אנציקלופדיה בחמישה כרכים.
+  - ציטוט: „The Oxford Encyclopedia of Economic History“
+  - [CEPR VoxEU, 2025](https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** Times of Israel, 10.2025 · press · https://www.timesofisrael.com/israeli-american-among-three-awarded-nobel-prize-in-economics/
+- **src2** Northwestern University News, 10.2025 · organisation · https://news.northwestern.edu/stories/2025/10/joel-mokyr-wins-nobel-prize-in-economics
+- **src3** Tel Aviv University, 10.2025 · organisation · https://english.tau.ac.il/news/joel-mokyr-awarded-nobel-prize
+- **src4** NobelPrize.org, Joel Mokyr facts, 2025 · official · https://www.nobelprize.org/prizes/economic-sciences/2025/mokyr/facts
+- **src5** JNS, 10.2025 · press · https://www.jns.org/israel-news/tel-aviv-university-economist-among-3-nobel-prize-laureates
+- **src6** Globes, 10.2025 · press · https://en.globes.co.il/en/article-1001523654
+- **src7** CEPR VoxEU, 2025 · press · https://cepr.org/index%2Ephp/voxeu/columns/knowledge-technology-and-growth-joel-mokyr-nobel-laureate
+- **src8** ynet, 10.2025 · press · https://www.ynet.co.il/economy/article/rjuypmktgx
+- **src9** מעריב, 10.2025 · press · https://www.maariv.co.il/economy/israel/article-1241240
+- **src10** Yale News, 16.10.2025 · organisation · https://news.yale.edu/2025/10/16/preeminent-economic-historian-road-nobel-began-yale
+- **src11** NPR, 14.10.2025 · press · https://www.npr.org/2025/10/14/g-s1-93307/a-nobel-prize-for-explaining-when-technology-leads-to-growth
+- **src12** Calcalist / CTech, 10.2025 · press · https://www.calcalistech.com/ctechnews/article/olw4noui4
+- **src13** mako, 10.2025 · press · https://www.mako.co.il/finances-news/Article-e9f0459dd1dd991026.htm
+- **src14** Royal Swedish Academy of Sciences, The Prize in Economic Sciences 2025 · organisation · https://www.kva.se/en/news/the-prize-in-economic-sciences-2025/
+- **src15** Northwestern University Department of Economics, Feature: Prof. Joel Mokyr wins the Nobel Prize · organisation · https://economics.northwestern.edu/about/news/2025-2026/feature-prof-joel-mokyr-wins-the-nobel-prize-in-economic-sciences.html
+- **src9001** Princeton University Press, Two Paths to Prosperity (book page), 2025 · official · https://press.princeton.edu/books/hardcover/9780691265940/two-paths-to-prosperity
+
+## תמונות (13)
+
+- **m1** גבר מבוגר ממחיש בידו תוך כדי הרצאה, ליד דוכן עם שלט האקדמיה המלכותית השוודית למדעים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr%2C_American_and_Israeli_economic_historian.jpg · Wikimedia Commons · קרדיט: Karen Zhou · רישיון: CC BY-SA 4.0
+- **m2** גבר בחליפה עומד ליד שולחן הרצאה ומרצה לפני קהל, ומאחוריו מסך עם סמל אוניברסיטת נורת'ווסטרן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr%2C_2025_Nobel_laureate_in_economic_sciences.jpg · Wikimedia Commons · קרדיט: Karen Zhou · רישיון: CC BY-SA 4.0
+- **m3** מוקיר מרצה בפני קהל סטודנטים באולם; לפי תיאור הקובץ, ההרצאה באוניברסיטת רנמין בבייג'ינג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr_20251027_112212.jpg · Wikimedia Commons · קרדיט: Auongkinghe · רישיון: CC BY-SA 4.0
+- **m4** תקריב של גבר מחייך בחליפה כהה וחולצה צהובה, על רקע קיר בגוון זהב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr_20251027_100302.jpg · Wikimedia Commons · קרדיט: Auongkinghe · רישיון: CC BY-SA 4.0
+- **m6** גבר בחליפה מדבר ומניף יד, כשלפניו מחשב נייד וספל על השולחן; לפי תיאור הקובץ, זו הרצאה באוניברסיטת רנמין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr20251027_111537.jpg · Wikimedia Commons · קרדיט: Auongkinghe · רישיון: CC BY-SA 4.0
+- **m7** מונטז' של שני פורטרטים: משמאל פיליפ אגיון, מימין יואל מוקיר, שניהם זוכי פרס נובל לכלכלה 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_in_Economics_2025_laureates.jpg · Wikimedia Commons · קרדיט: From a variety of images credited above. · רישיון: CC BY 4.0
+- **m8** שלושה גברים בחליפות מתחבקים וצוחקים על במה; לפי תיאור הקובץ, זוכי נובל לכלכלה 2025 בהרצאות הנובל באוניברסיטת שטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:2025_Nobel_laureates_in_economic_sciences_at_2025_Nobel_lectures.jpg · Wikimedia Commons · קרדיט: Karen Zhou · רישיון: CC BY-SA 4.0
+- **m9** כיסא שחור שעל תחתיתו חתימות בכתב זהוב: פיליפ אגיון, פיטר האוויט ויואל מוקיר, עם הכיתוב 2025 Economics.
+  - מקור: https://commons.wikimedia.org/wiki/File:2025_Nobel_laureates_in_economic_sciences_autographed_chair.jpg · Wikimedia Commons · קרדיט: Karen Zhou · רישיון: CC BY-SA 4.0
+- **m10** שלושת זוכי הנובל לכלכלה 2025 יושבים ליד שולחן במסיבת עיתונאים של האקדמיה המלכותית השוודית, עם שלטי שמות: מוקיר, אגיון והאוויט.
+  - מקור: https://commons.wikimedia.org/wiki/File:2025_Nobel_laurates_in_economic_sciences.jpg · Wikimedia Commons · קרדיט: Karen Zhou · רישיון: CC BY-SA 4.0
+- **m17** יואל מוקיר בחליפה ועניבה, תמונה מתוך ראיון מוסרט משנת 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joel_Mokyr_-_2012.jpg · Wikimedia Commons · קרדיט: MeJudice · רישיון: CC BY 3.0
+- **m18** בניין אבן עם מגדלי קרנלציה בקמפוס ייל בניו הייבן, בצילום שחור-לבן מסביבות 1901.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alumni_Hall_%28Yale_University%2C_New_Haven%2C_CT%29.jpg · Wikimedia Commons · קרדיט: William Henry Jackson · רישיון: Public domain
+- **m19** חזית אבן עם חלון עגול בקפלת באטל בקמפוס אוניברסיטת ייל בניו הייבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Battell_Chapel_rose-window_facade%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m20** מגדל הרקנס בקמפוס אוניברסיטת ייל, נראה מלמטה מבין העצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harkness_Tower_at_Yale.jpg · Wikimedia Commons · קרדיט: Wiki538 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m12** ראיון מלא עם פרופ' יואל מוקיר בתוכנית "סוגרים שוק" של ערוץ 10, שבו הוא מדבר בכנות על האתגרים שעומדים בפני הכלכלה. · https://www.youtube.com/watch?v=AlD7wDo6fVw · ערוץ 10
+- **m13** ראיון של רועי כ"ץ בערוץ הכלכלה עם מוקיר, שמדבר בו גם על החשש מדיבורים על ספרטה ועל המשטר הפוליטי בישראל. · https://www.youtube.com/watch?v=p0Chj_6y-Kw · Roy Katz רועי כ"ץ
+- **m14** ראיון הטלפון הראשון עם מוקיר מטעם ערוץ פרס נובל, שבו הוא מספר שהיתה לו רשימה של אנשים שחשב שיזכו ושהוא לא היה בה. · https://www.youtube.com/watch?v=AQDCzTNBb2E · Nobel Prize
+- **m15** הראיון הרשמי של פרס נובל עם מוקיר, שנערך בשבוע הנובל בשטוקהולם ב-6 בדצמבר 2025. · https://www.youtube.com/watch?v=_FUeJocE4pY · Nobel Prize
+- **m16** הרצאת הפרס של מוקיר, "העבר והעתיד של החדשנות: האם אפשר לקיים התקדמות?", שנישאה בשטוקהולם ב-8 בדצמבר 2025. · https://www.youtube.com/watch?v=tGFJUV7nQIE · Nobel Prize
+
+## מחלוקות (2)
+
+- כמה דוקטורנטים הנחה מוקיר?
+  - לפי כלכליסט, כ-40 ‹c72›
+  - לפי ynet, יותר מ-50, בהנחיה לבד או במשותף ‹c50›
+  - לפי CEPR, יותר מ-60 ‹c86›
+- ישראלי או ישראלי לשעבר?
+  - לפי JNS, הוא אזרח כפול של ישראל ושל ארצות הברית ‹c35›
+  - מוקיר עצמו אמר שיש לו דרכון ישראלי ושלב ישראלי פועם בו ‹c65›
+  - mako כינה אותו "הישראלי לשעבר" ‹c61›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): מה סכום הפרס? · https://www.kva.se/en/news/the-prize-in-economic-sciences-2025/
+- מחלוקת d2 יושבה (settle 24.11): מתי החל מוקיר ללמד בנורת'ווסטרן? · https://economics.northwestern.edu/about/news/2025-2026/feature-prof-joel-mokyr-wins-the-nobel-prize-in-economic-sciences.html
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מקורות מתארים את מעמדו בתל אביב בצורה שונה: פרופסור אורח או מרצה אורח לעומת פרופסור ע"ש סאקלר. האוניברסיטה הראשית שלו היא נורת'ווסטרן.
+- מחלוקת שנרשמה במחקר: המונח 'ישראלי-אמריקאי' מבוסס על אזרחות כפולה ועל ילדותו בחיפה. הוא נולד בהולנד, והקשר המוסדי הנוכחי שלו לישראל הוא תפקיד אורח.

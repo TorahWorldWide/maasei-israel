@@ -1,0 +1,286 @@
+# דף מידע: רוברט אומן מירושלים ניתח בתורת המשחקים סכסוך ושיתוף פעולה, וזכה בנובל לכלכלה
+
+`robert-aumann-game-theory-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c42** אומן הוא פרופסור אמריטוס במכון למתמטיקה באוניברסיטה העברית וחבר במרכז הבין-תחומי לחקר הרציונליות.
+  - ציטוט: „Aumann is a professor emeritus in the Institute of Mathematics at the Hebrew University and a member of the university's interdisciplinary Center for the Study of Rationality“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 5 · confirmed
+- **c11** אומן נולד ב-1930 בפרנקפורט שבגרמניה, והוא בעל אזרחות ישראלית ואמריקאית (נכון לשנת 2005, בגיל 75).
+  - ציטוט: „Robert J. Aumann, born 1930 (75 years) in Frankfurt, Germany (Israeli and US citizen).“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 18 · confirmed
+- **c13** אומן נולד בפרנקפורט שבגרמניה למשפחה יהודית אורתודוקסית.
+  - ציטוט: „Robert Aumann was born in Frankfurt-am-Main, Germany, to an orthodox Jewish family.“
+  - [nobelprize.org, Aumann – Facts (כתובת נוספת)](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/) · שורה 31 · confirmed
+- **c14** ב-1938 היגרה משפחתו לניו יורק בגלל רדיפת היהודים בידי הנאצים.
+  - ציטוט: „In 1938, the family emigrated to New York, USA, due to the Nazi persecution of Jews.“
+  - [nobelprize.org, Aumann – Facts (כתובת נוספת)](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/) · שורה 31 · confirmed
+- **c15** לאחר שעלה לישראל ב-1956 היה אומן חבר בפקולטה למתמטיקה באוניברסיטה העברית בירושלים.
+  - ציטוט: „After moving to Israel in 1956, he was a member of the mathematics faculty at the Hebrew University of Jerusalem.“
+  - [nobelprize.org, Aumann – Facts (כתובת נוספת)](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/) · שורה 33 · confirmed
+- **c27** אומן סיפר שבסתיו 1956 החל לעבוד כמרצה למתמטיקה באוניברסיטה העברית בירושלים, ושם הוא נמצא מאז.
+  - ציטוט: „In the fall of 1956 I took up a position as instructor of mathematics at the Hebrew University of Jerusalem, and have been there ever since.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 9 · confirmed
+- **c6** לפי האקדמיה, רוברט אומן היה הראשון שערך ניתוח פורמלי מלא של משחקים חוזרים אינסופית.
+  - ציטוט: „Robert Aumann was the first to conduct a full-fledged formal analysis of so-called infinitely repeated games.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 12 · confirmed
+- **c7** לפי האקדמיה, מחקרו של אומן קבע במדויק אילו תוצאות ניתן לקיים לאורך זמן ביחסים ארוכי טווח.
+  - ציטוט: „His research identified exactly what outcomes can be upheld over time in long-run relations.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 12 · confirmed
+- **c1** האקדמיה המלכותית השוודית למדעים הודיעה ב-10 באוקטובר 2005 על הענקת פרס הבנק של שוודיה לכלכלה לזכר אלפרד נובל לשנת 2005.
+  - ציטוט: „The Royal Swedish Academy of Sciences has decided to award the Bank of Sweden Prize in Economic Sciences in Memory of Alfred Nobel, 2005, jointly to“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 2 · confirmed
+- **c2** הפרס ניתן במשותף לרוברט י' אומן, מהמרכז לחקר הרציונליות באוניברסיטה העברית בירושלים, ישראל, ולתומאס שלינג.
+  - ציטוט: „Robert J. Aumann Center for Rationality, Hebrew University of Jerusalem, Israel and“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 3 · confirmed
+- **c3** נימוק הפרס: על כך שהעמיקו את ההבנה של סכסוך ושיתוף פעולה באמצעות ניתוח בתורת המשחקים.
+  - ציטוט: „for having enhanced our understanding of conflict and cooperation through game-theory analysis“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 5 · confirmed
+- **c41** האוניברסיטה העברית הודיעה ב-10 באוקטובר 2005 שפרופ' אמריטוס רוברט י' (ישראל) אומן הוכרז כזוכה במשותף בפרס נובל לכלכלה לשנת 2005.
+  - ציטוט: „Prof. Emeritus Robert J. (Yisrael) Aumann of the Hebrew University of Jerusalem was named today as the co-winner of the Nobel Prize in Economics for 2005.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 2 · confirmed
+- **c51** לפי האוניברסיטה העברית, אומן זכה בפרס ישראל ובכבודות רבות נוספות.
+  - ציטוט: „He has won the Israel Prize, and many other honors.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 12 · confirmed
+- **c31** אומן סיפר שהעבודה שלו שהוועדה הזכירה בולט ביותר בעת ההכרזה הייתה מאמרו מ-1959 "Acceptable Points in General Cooperative n-Person Games".
+  - ציטוט: „When the Prize was announced, the work of mine most prominently mentioned by the Committee was my 1959 paper“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 10 · confirmed
+- **c17** אומן סיפר שאביו היה סוחר טקסטיל סיטונאי במצב כלכלי נוח, ושמשפחתו חיה בגרמניה מאות שנים.
+  - ציטוט: „father was a wholesale textile merchant, financially comfortable, whose family had lived in Germany for centuries“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 3 · confirmed
+- **c18** אומן סיפר שהמשטר הנאצי בשנות השלושים הקשה מאוד על חיי היהודים בגרמניה.
+  - ציטוט: „The Nazi regime in the thirties made life very difficult for Jews in Germany“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 3 · confirmed
+- **c67** לפי MIT, אומן ברח עם משפחתו לניו יורק ב-1938 כדי להימלט מרדיפת הנאצים.
+  - ציטוט: „fled with his family to New York in 1938 to escape Nazi persecution“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 9 · confirmed
+- **c63** לפי ה-Forward, אומן נולד ב-1930 בפרנקפורט, ובגיל 8 נמלט עם הוריו לארצות הברית.
+  - ציטוט: „Aumann was born in 1930, in Frankfurt, Germany. When he was 8, he escaped to the United States with his parents.“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 7 · confirmed
+- **c19** אומן סיפר שבמסע להגירה איבדו הוריו את כל רכושם ונאלצו לעבוד קשה לפרנסתם.
+  - ציטוט: „In that passage my parents lost all their assets, and had to work very hard to make a living“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 3 · confirmed
+- **c20** אומן סיפר שהוא ואחיו למדו בבתי ספר יהודיים וקיבלו תארים ראשונים מהקולג' העירוני של ניו יורק.
+  - ציטוט: „We attended Jewish parochial schools, and obtained bachelor’s degrees at the City College of New York.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 3 · confirmed
+- **c21** אומן סיפר שבתיכון היה לו מורה יוצא דופן למתמטיקה, אברהם גנסלר, שלימד אותו לאהוב את המקצוע.
+  - ציטוט: „In high school I had an extraordinary teacher of mathematics, Abraham Gansler, who taught me to love the subject.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 4 · confirmed
+- **c48** לפי האוניברסיטה העברית, אומן קיבל תואר ראשון מהקולג' העירוני של ניו יורק ב-1950.
+  - ציטוט: „He received his Bachelor of Science degree from City College, New York, in 1950“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 11 · confirmed
+- **c22** אומן סיפר שב-MIT החליט לעשות דוקטורט אצל וייטהד בתורת הקשרים, ענף בטופולוגיה אלגברית.
+  - ציטוט: „I decided to do a Ph.D. with Whitehead in knot theory, a branch of algebraic topology that deals with the properties of knots“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 6 · confirmed
+- **c23** אומן סיפר שהתזה שלו פורסמה ב-Annals of Mathematics ב-1956.
+  - ציטוט: „My thesis was published in the Annals of Mathematics in 1956.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 7 · confirmed
+- **c24** אומן סיפר שאחרי הדוקטורט עבד בחברת ייעוץ לחקר ביצועים הקשורה לאוניברסיטת פרינסטון, ושם הוטלה עליו בעיה של הגנה על עיר מפני טייסת מטוסים, שמקצתם נושאים נשק גרעיני ורובם פתיינים.
+  - ציטוט: „One of the problems that I was assigned had to do with defending a city from attack by a squadron of aircraft, a few of which are carrying nuclear weapons, but most of which are decoys.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 8 · confirmed
+- **c25** אומן סיפר שכשקיבל את בעיית הפתיינים נזכר בשיחות עם ג'ון נאש וסבר שתורת המשחקים היא הכלי הנכון לבעיה.
+  - ציטוט: „when I was assigned the problem about the decoys, I remembered the conversations with Nash, and figured that game theory had to be the right tool to attack this problem.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 8 · confirmed
+- **c26** אומן סיפר שכשהוקמה מדינת ישראל ב-1948, הוא ואחיו החליטו להקים את חייהם בה.
+  - ציטוט: „So when the state of Israel was established in 1948, my brother and I made a determination eventually to make our lives there.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 9 · confirmed
+- **c49** לפי האוניברסיטה העברית, אומן עלה לישראל ב-1956, התמנה למרצה באוניברסיטה העברית, הפך לפרופסור מן המניין ב-1968 ולפרופסור אמריטוס ב-2000.
+  - ציטוט: „He immigrated to Israel in 1956, becoming an instructor at the Hebrew University, rising to the rank of full professor in 1968 and professor emeritus in 2000.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 12 · confirmed
+- **c43** לפי האוניברסיטה העברית, אומן החזיק בעבר בקתדרה לכלכלה מתמטית על שם ש.א. שונברון.
+  - ציטוט: „He previously occupied the S.A. Schonbrunn Chair of Mathematical Economics.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 5 · confirmed
+- **c4** לפי האקדמיה, השאלה שעמדה ברקע העבודה: מדוע קבוצות, ארגונים ומדינות מסוימים מצליחים לקדם שיתוף פעולה ואחרים סובלים מסכסוך.
+  - ציטוט: „Why do some groups of individuals, organizations and countries succeed in promoting cooperation while others suffer from conflict?“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 7 · confirmed
+- **c5** לפי האקדמיה, במצבים רבים בעולם האמיתי קל יותר לקיים שיתוף פעולה ביחסים ארוכי טווח מאשר במפגש בודד, ולכן ניתוח משחקים קצרי טווח מגביל מדי.
+  - ציטוט: „In many real-world situations, cooperation may be easier to sustain in a long-term relationship than in a single encounter.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 12 · confirmed
+- **c65** לפי MIT, אומן הראה ששיתוף פעולה גובר כשמצבים אסטרטגיים חוזרים על עצמם.
+  - ציטוט: „he showed that cooperation increases when strategic situations are repeated“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 5 · confirmed
+- **c9** לפי האקדמיה, שיתוף פעולה קשה יותר כשיש משתתפים רבים, כשהמגעים נדירים, כשהקשר עלול להיפסק או כשאופק הזמן קצר.
+  - ציטוט: „Why it is more difficult when there are many participants, when they interact infrequently, when interaction is likely to be broken off, when the time horizon is short“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 13 · confirmed
+- **c8** לפי האקדמיה, התובנות מתורת המשחקים החוזרים מסבירות סכסוכים כלכליים כמו מלחמות מחירים ומלחמות סחר, ומדוע קהילות מסוימות מנהלות משאבים משותפים בהצלחה רבה יותר.
+  - ציטוט: „Insights into these issues help explain economic conflicts such as price wars and trade wars, as well as why some communities are more successful than others in managing common-pool resources.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 13 · confirmed
+- **c10** לפי האקדמיה, גישת המשחקים החוזרים מבהירה את הטעם בקיומם של מוסדות רבים, מגילדות סוחרים וארגוני פשע ועד משאים ומתנים על שכר והסכמי סחר בינלאומיים.
+  - ציטוט: „The repeated-games approach clarifies the raison d’être of many institutions, ranging from merchant guilds and organized crime to wage negotiations and international trade agreements.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 13 · confirmed
+- **c32** אומן סיפר שממצא המאמר הוא שתשלומי שיווי משקל חזק של משחק חוזר חופפים לליבה של המשחק החד-פעמי.
+  - ציטוט: „the strong equilibrium payoffs of a repeated game coincide with the core“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 10 · confirmed
+- **c66** לפי MIT, אחת מתרומותיו הגדולות של אומן היא שיווי המשקל המתואם, מושג שמרחיב את שיווי המשקל של נאש.
+  - ציטוט: „a concept that builds on and broadens the Nash equilibrium“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 8 · confirmed
+- **c59** לפי ה-Forward, אומן פיתח כלים לניתוח מערכות כלכליות שבהן לקבוצות שחקנים יש השפעה רבה על התוצאה הסופית.
+  - ציטוט: „Aumann developed tools for accurate analysis of economic systems in which player groups have great influence over the final result“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 3 · confirmed
+- **c36** אומן סיפר שעבודתו על משחקים חוזרים עם מידע חסר החלה כחלק מפרויקט של סוכנות הפיקוח על נשק והפירוק שלו בארה"ב באמצע שנות השישים, כדי לסייע בעיצוב מדיניות בשיחות על בקרת נשק עם ברית המועצות.
+  - ציטוט: „This began as part of a project initiated by the United States Arms Control and Disarmament Agency (ACDA) in the mid1960s, to help shape United States policy in the arms control negotiations“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 13 · confirmed
+- **c38** אומן סיפר שב-1995 פורסמו הדוחות המקוריים כספר בהוצאת MIT Press, והספר זכה בפרס לנצ'סטר כספר המחקר הטוב ביותר בחקר ביצועים ב-1995.
+  - ציטוט: „This book was awarded the Lanchester Prize of the Operations Research (OR) Society of America for the best OR book in 1995.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 14 · confirmed
+- **c33** אומן סיפר ששאלה ששאל אותו מיכאל משלר אחרי הרצאה באוניברסיטה העברית הובילה לשותפות מדעית לכל החיים.
+  - ציטוט: „This question led to a lifelong scientific partnership with Maschler.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 11 · confirmed
+- **c34** אומן סיפר ששאלתו של משלר הובילה למאמרם המשותף מ-1964 על קבוצת המיקוח במשחקים קואליציוניים.
+  - ציטוט: „The specific question that Maschler asked led eventually to our 1964 joint paper on the bargaining set for coalitional“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 12 · confirmed
+- **c35** אומן סיפר שמאמרו המשותף עם משלר מ-1985 מסביר סוגיה קשה בתלמוד הבבלי (כתובות צ"ג ע"א) באמצעות הנוקלאולוס של שמיידלר.
+  - ציטוט: „it is an explanation of a difficult passage in the Babylonian Talmud (Ketubot 93a), the key to which was Schmeidler’s nucleolus“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 12 · confirmed
+- **c39** אומן סיפר שיחד עם לוידד שפלי כתב ב-1974 את הספר Values of Non-Atomic Games.
+  - ציטוט: „Prominent among them is Lloyd Shapley, with whom I coauthored the 1974 book Values of Non-Atomic Games“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 15 · confirmed
+- **c12** סכום הפרס, 10 מיליון כתר שוודי, חולק שווה בשווה בין שני הזוכים.
+  - ציטוט: „The Prize amount: SEK 10 million, will be shared equally between the Laureates.“
+  - [הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005](https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/) · שורה 20 · confirmed
+- **c64** לפי MIT, הפרס שווה 1.3 מיליון דולר, ואומן הוא הזוכה השלישי בנובל הקשור ל-MIT בתחום תורת המשחקים.
+  - ציטוט: „whose models for understanding conflict and decision-making -- known as game theory -- have been recognized with the famed $1.3 million prize.“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 2 · confirmed
+- **c53** לפי גלובס, הפרס יוענק ב-10 בדצמבר, יום הולדתו של אלפרד נובל.
+  - ציטוט: „The prize will be awarded on December 10, the birthday of Alfred Nobel, the inventor of dynamite.“
+  - [Globes, Prof. Robert Aumann of Hebrew University shares Nobel Prize for Economics, 2005](https://en.globes.co.il/en/article-1000019467) · שורה 8 · confirmed
+- **c45** לפי האוניברסיטה העברית, אומן הוא חבר הסגל הראשון המשויך כיום לאוניברסיטה שזוכה בפרס נובל.
+  - ציטוט: „Prof. Aumann is the first currently affiliated faculty member of the University to receive a Nobel Prize.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 8 · confirmed
+- **c44** נשיא האוניברסיטה, פרופ' מנחם מגידור, אמר שההכרזה הביאה גאווה ושמחה לאוניברסיטה, למדינת ישראל ולכל האקדמיה הישראלית.
+  - ציטוט: „has brought pride and happiness to the university, to the State of Israel and to all of Israeli academia“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 6 · confirmed
+- **c54** לפי גלובס, אומן הוא הישראלי השני שזוכה בפרס נובל לכלכלה, אחרי דניאל כהנמן.
+  - ציטוט: „Aumann, a professor emeritus in the Hebrew University Institute of Mathematics, is the second Israeli to win the Nobel Prize for Economics.“
+  - [Globes, Prof. Robert Aumann of Hebrew University shares Nobel Prize for Economics, 2005](https://en.globes.co.il/en/article-1000019467) · שורה 9 · confirmed
+- **c46** דניאל כהנמן, לשעבר חבר סגל באוניברסיטה העברית ובהמשך בפרינסטון, זכה בפרס נובל לכלכלה ב-2002.
+  - ציטוט: „Prof. Daniel Kahneman, formerly a faculty member of the Hebrew University and now at Princeton University, also won the Nobel Prize in Economics in 2002“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 8 · confirmed
+- **c47** אומן אמר במסיבת העיתונאים שהפרס הוא פרס לקהילת תורת המשחקים העולמית.
+  - ציטוט: „This is a prize for the world game theory community“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 9 · confirmed
+- **c40** אומן סיפר שראה את דגל ישראל מתנופף ליד דגל שוודיה על גג הגראנד הוטל בשטוקהולם.
+  - ציטוט: „Seeing the flag of Israel fluttering in the wind, right next to that of Sweden, from the roof of the Grand Hotel in Stockholm.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 22 · confirmed
+- **c16** אומן תיאר את הזכייה בפרס נובל כחוויה אגדית, אך כזו שאינה מאפשרת מחקר, כתיבה או הוראה רגילים.
+  - ציטוט: „Being awarded the Prize in Economic Sciences in Memory of Alfred Nobel is a beautiful, fairy-tale experience, from beginning to end.“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 1 · confirmed
+- **c70** לפי MIT, אומן חבר באקדמיות הלאומיות למדעים של ארה"ב ושל ישראל, באקדמיה האמריקאית לאמנויות ולמדעים ובאקדמיה הבריטית.
+  - ציטוט: „Aumann is a member of the (U.S.) National Academy of Sciences, the American Academy of Arts and Sciences, the Israel Academy of Sciences and Humanities and the British Academy.“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 12 · confirmed
+- **c71** לפי MIT, אומן מחזיק בתארי דוקטור כבוד מאוניברסיטאות בון, לובן ושיקגו.
+  - ציטוט: „He holds honorary doctorates from the Universities of Bonn, Louvain and Chicago.“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 12 · confirmed
+- **c28** אומן סיפר שבנו הבכור שלמה נהרג בקרב ב-1982 בשירותו בצבא הישראלי במלחמת של"ג.
+  - ציטוט: „the oldest, Shlomo, was killed in action in 1982, while serving in the Israeli Army in“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 9 · confirmed
+- **c52** לפי האוניברסיטה העברית, אומן אב לחמישה וסב ל-18.
+  - ציטוט: „He is the father of five and the grandfather of 18.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 12 · confirmed
+- **c60** לפי ה-Forward, עמיתים אמרו על אומן שהוא אדם סובלני ותמיד מוכן להקשיב לדעות אחרות.
+  - ציטוט: „is a tolerant person and is always ready to listen to other opinions“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 4 · confirmed
+- **c57** לפי ה-Forward, אומן אמר שיש לו הסבר מתורת המשחקים לכישלון הסכמי אוסלו.
+  - ציטוט: „Aumann said that he has an explanation from game theory for the failure of the Oslo agreements“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 2 · confirmed
+- **c58** לפי ה-Forward, אומן אמר שאותם כלים מסייעים לו להסביר מדוע ישראל חייבת להמשיך במרוץ החימוש ולהחזיק בנשק גרעיני.
+  - ציטוט: „the same tools help him explain why Israel must continue the arms race and hold on to nuclear weapons.“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 2 · confirmed
+- **c61** לפי ה-Forward, אומן חבר ותיק בצוות החשיבה הימני "פרופסורים למען ישראל חזקה" והתנגד להתנתקות מעזה.
+  - ציטוט: „Aumann is a veteran member of right-wing think tank Professors for a Strong Israel, and he opposed the Gaza pullout.“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 5 · confirmed
+- **c62** אומן אמר על ההתנתקות מעזה, במובחן מתורת המשחקים, שלדעתו הייתה בלתי מוסרית, בלתי אנושית וטיפשית.
+  - ציטוט: „Irrespective of game theory, I think it was immoral, inhuman, and stupid“
+  - [The Forward, Game Theorist Wins Nobel Prize, 2005](https://forward.com/news/2068/game-theorist-wins-nobel-prize/) · שורה 6 · confirmed
+- **c37** אומן סיפר שהוא מפקפק אם לעבודה זו הייתה השפעה מעשית רבה על המדיניות, אם כי אי אפשר לדעת.
+  - ציטוט: „I doubt that this work did indeed have much practical influence on policy, though one can never know“
+  - [nobelprize.org, Robert J. Aumann – Biographical](https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · שורה 13 · confirmed
+- **c50** לפי האוניברסיטה העברית, אומן כתב כמעט 100 מאמרים מדעיים ושישה ספרים.
+  - ציטוט: „He is the author nearly 100 scientific papers and six books.“
+  - [האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005](https://eurekalert.org/news-releases/502022) · שורה 12 · confirmed
+- **c69** לפי MIT, אומן פרסם חמישה ספרים ויותר מ-70 מאמרים מדעיים.
+  - ציטוט: „Aumann has published five books and more than 70 scientific papers.“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 11 · confirmed
+- **c68** לפי MIT, התעניינותו של אומן בתורת המשחקים החלה ב-1956, עם הצטרפותו למכון למתמטיקה באוניברסיטה העברית.
+  - ציטוט: „His interest turned to game theory in 1956, when he joined the Mathematics Institute at Jerusalem's Hebrew University, where he has been ever since.“
+  - [MIT News, Nobel alumnus, 2005](https://news.mit.edu/index.php/2005/nobel-alumnus) · שורה 10 · confirmed
+- **c-aud-20261128-1** בסתיו 1956 החל לעבוד כמדריך למתמטיקה באוניברסיטה העברית, ולדבריו הוא נמצא שם מאז.
+  - ציטוט: „In the fall of 1956 I took up a position as instructor of mathematics at the Hebrew University of Jerusalem“
+  - [NobelPrize.org, Robert J. Aumann – Biographical, 2006](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** באוטוביוגרפיה שכתב לקרן נובל אחרי טקס הפרס סיפר שראה את דגל ישראל מתנופף ליד דגל שוודיה על גג הגראנד הוטל בשטוקהולם.
+  - ציטוט: „Seeing the flag of Israel fluttering in the wind, right next to that of Sweden, from the roof of the Grand Hotel in Stockholm.“
+  - [NobelPrize.org, Robert J. Aumann – Biographical, 2006](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** לדבריו, אביו היה סוחר טקסטיל סיטונאי במצב כלכלי נוח, ומשפחת אביו חיה בגרמניה מאות שנים.
+  - ציטוט: „My father was a wholesale textile merchant, financially comfortable, whose family had lived in Germany for centuries“
+  - [NobelPrize.org, Robert J. Aumann – Biographical, 2006](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לדבריו, עם לויד שפלי כתב ב-1974 את הספר Values of Non-Atomic Games.
+  - ציטוט: „Prominent among them is Lloyd Shapley, with whom I coauthored the 1974 book Values of Non-Atomic Games“
+  - [NobelPrize.org, Robert J. Aumann – Biographical, 2006](https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** האוניברסיטה העברית (דרך EurekAlert), הודעה לעיתונות, 10.10.2005 · organisation · https://eurekalert.org/news-releases/502022
+- **src2** הוועדה למדעי הכלכלה של האקדמיה המלכותית השוודית, הודעה לעיתונות, 10.10.2005 · official · https://www.nobelprize.org/prizes/economic-sciences/2005/press-release/
+- **src3** nobelprize.org, Aumann – Facts (כתובת נוספת) · official · https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/facts/
+- **src4** nobelprize.org, Robert J. Aumann – Biographical · official · https://nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/
+- **src5** MIT News, Nobel alumnus, 2005 · press · https://news.mit.edu/index.php/2005/nobel-alumnus
+- **src6** The Forward, Game Theorist Wins Nobel Prize, 2005 · press · https://forward.com/news/2068/game-theorist-wins-nobel-prize/
+- **src7** Globes, Prof. Robert Aumann of Hebrew University shares Nobel Prize for Economics, 2005 · press · https://en.globes.co.il/en/article-1000019467
+- **src9001** NobelPrize.org, Robert J. Aumann – Biographical, 2006 · official · https://www.nobelprize.org/prizes/economic-sciences/2005/aumann/biographical/
+
+## תמונות (11)
+
+- **m1** דיוקן מקרוב של רוברט אומן: איש מבוגר עם זקן לבן ארוך וחיוך רחב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Aumann_2010.jpg · Wikimedia Commons · קרדיט: DMY · רישיון: Attribution
+- **m2** רוברט אומן, חבוש כיפה ולבוש חליפה, יושב באולם ומחייך. לפי תיאור הקובץ, התמונה צולמה ביום המחקר ב-EPFL.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aumann-1080.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 2.0 fr
+- **m3** רוברט אומן מחייך מאחורי דוכן הנואמים בסימפוזיון סנט גאלן ה-39.
+  - מקור: https://commons.wikimedia.org/wiki/File:39._St.Gallen_Symposium-Robert_John_Aumann-HSGN_028-01947.JPG · Wikimedia Commons · קרדיט: St. Gallen Symposium · רישיון: CC BY-SA 4.0
+- **m4** רוברט אומן בפרופיל, חבוש כיפה ולבוש ז'קט אפור, על רקע קיר אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aumann%2C_Robert_%281930%29.jpg · Wikimedia Commons · קרדיט: David Orban · רישיון: CC BY 2.0
+- **m5** דיוקן של פרופ' ישראל אומן, חתן פרס נובל לכלכלה, בירושלים. התמונה היא של לשכת העיתונות הממשלתית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Nobel_Laureate_Yisrael_Aumann.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m6** רוברט אומן בפרופיל, מבט כלפי מטה, חבוש כיפה ולבוש ז'קט אפור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aumann%2C_Robert_%281930%292.jpg · Wikimedia Commons · קרדיט: David Orban · רישיון: CC BY 2.0
+- **m7** אומן, בכיפה ובזקן לבן, לוחץ ידיים עם אדם בחליפה באירוע במרכז בגין בירושלים ביוני 2011. לפי תיאור הקובץ, האיש הוא מייק אוונס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Michael_D._Evans_Welcoming_Robert_John_Aumann_and_Party_%285870751097%29.jpg · Wikimedia Commons · קרדיט: Dr Michael D Evans from USA · רישיון: CC BY-SA 2.0
+- **m8** רוברט אומן נואם מאחורי דוכן עם סמל סימפוזיון סנט גאלן. לפי תיאור הקובץ, זה היה במאי 2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aumann_logo-I.png · Wikimedia Commons · קרדיט: International Students’ Committee · רישיון: CC BY-SA 3.0
+- **m9** רוברט אומן, חבוש כיפה, יושב באולם ומחייך, בצילום חד-גוני בגוון ספיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aumann-1080b.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 2.0 fr
+- **m10** קבוצת גברים עם תעודות בידיהם בטקס הענקת תואר פרופסור כבוד באוניברסיטת צ'ינגדאו ב-2002. לפי תיאור הקובץ, בהם אומן, שפלי, נאש וזלטן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Aumann%2C_Lloyd_Shapley%2C_Michael_Maschler%2C_John_Nash%2C_Leon_Petrosyan%2C_Dov_Samet%2C_Reinhard_Selten_and_David_Yeung_%28Qingdao_University%29.jpg · Wikimedia Commons · קרדיט: Leon petrosyan · רישיון: CC BY-SA 4.0
+- **m11** ג'ון נאש ורוברט אומן עומדים זה לצד זה, ואומן מחייך.
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Forbes_Nash%2C_Jr._and_Robert_Aumann.jpg · Wikimedia Commons · קרדיט: David Orban · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m12** סרטון קצר של האוניברסיטה העברית על זכייתו של פרופ' ישראל אומן בפרס נובל לכלכלה ב-2005, סרט של הארגון על עצמו. · https://www.youtube.com/watch?v=Aye6-k5leyc · Hebrew University of Jerusalem
+- **m13** האוניברסיטה העברית מברכת את פרופ' אומן על זכייתו בפרס נובל לכלכלה ב-2005, סרט של הארגון על עצמו. · https://www.youtube.com/watch?v=N5386MNsPVw · Hebrew University of Jerusalem
+- **m14** ראיון "אחד על אחד" עם פרופ' ישראל אומן, חתן פרס נובל לכלכלה. · https://www.youtube.com/watch?v=TRm0mA7YCIM · יהודה גרובייס
+- **m15** ראיון של האקדמיה הלאומית למדעים עם פרופ' ישראל אומן, חבר האקדמיה, בהשתתפות פרופ' סרג'יו הרט, פרופ' מנחם יערי ופרופ' גיל קלעי. · https://www.youtube.com/watch?v=fNYm62IcJpY · The Israel Academy of Sciences and Humanities
+- **m16** ראיון באנגלית עם פרופ' רוברט אומן, חתן פרס נובל לכלכלה לשנת 2005, בבית הספר למנהל עסקים של אוניברסיטת ג'ג'יאנג. · https://www.youtube.com/watch?v=4gPI6RN8ojU · Zhejiang University International Business School
+
+## מחלוקות (2)
+
+- כמה מאמרים וספרים פרסם?
+  - האוניברסיטה העברית: כמעט 100 מאמרים מדעיים ושישה ספרים ‹c50›
+  - MIT: חמישה ספרים ויותר מ-70 מאמרים מדעיים ‹c69›
+- מתי ואיפה החל להתעניין בתורת המשחקים?
+  - אומן: בחברת הייעוץ הקשורה לפרינסטון אחרי הדוקטורט, כשנזכר בשיחות עם ג'ון נאש ‹c24, c25›
+  - MIT: ב-1956, עם הצטרפותו למכון למתמטיקה באוניברסיטה העברית ‹c68›
+
+## מה לא נמצא
+
+- הדף אינו יודע באיזו שנה קיבל אומן את פרס ישראל
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://ma.huji.ac.il/raumann/Bio.htm
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/print/article/43210
+- מחלוקת שנרשמה במחקר: מספר המאמרים והספרים משתנה בין מקורות: "יותר משמונים" לעומת "יותר מתשעים" מאמרים, שישה לעומת שבעה ספרים.
+- מחלוקת שנרשמה במחקר: הפרס הוא רשמית Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel ולא פרס נובל מקורי, ובעיתונות מכנים אותו "נובל לכלכלה".

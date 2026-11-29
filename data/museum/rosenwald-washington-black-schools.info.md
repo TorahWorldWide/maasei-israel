@@ -1,0 +1,338 @@
+# דף מידע: ג'וליוס רוזנוולד ובוקר ט' וושינגטון בנו אלפי בתי ספר לילדים שחורים בדרום ארה"ב
+
+`rosenwald-washington-black-schools` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c7** שירות הפארקים הלאומיים מתאר את רוזנוולד כיהודי אמריקאי שגדל בצלו של אברהם לינקולן והיה לנשיא סירס, רובק ושות'.
+  - ציטוט: „The Jewish American man who grew up in the shadow of Abraham Lincoln became the president of Sears, Roebuck and Company“
+  - [National Park Service, Julius Rosenwald](https://home.nps.gov/people/julius-rosenwald.htm) · שורה 4 · confirmed
+- **c10** לפי אנדרו פיילר ב-The Forward, רוזנוולד היה בנם של מהגרים יהודים שברחו מרדיפה דתית בגרמניה, והפך את סירס לקמעונאי הגדול באמריקה.
+  - ציטוט: „Julius Rosenwald, the son of Jewish immigrants who fled religious persecution in Germany, turned Sears, Roebuck & Co. into America’s largest retailer.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 3 · confirmed
+- **c14** וושינגטון נולד לעבדות בסביבות 1856 בווירג'יניה.
+  - ציטוט: „Washington was born into slavery around 1856 in Virginia.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 20 · confirmed
+- **c15** ב-1912 העניק רוזנוולד למכון טסקיגי מענק קטן כדי שיוכל לבנות שישה בתי ספר לתלמידים שחורים.
+  - ציטוט: „In 1912, Rosenwald gave a small grant to the Tuskegee Institute so it could build six schools for Black students.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 22 · confirmed
+- **c17** לפי בריטניקה, רוזנוולד הסכים לתמוך בבניית בתי הספר בתנאי שכל קהילה תגייס כספים מקבילים.
+  - ציטוט: „Rosenwald agreed on the condition that each community had to raise matching funds.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 9 · confirmed
+- **c22** לפי בריטניקה, הקהילות המקומיות היו המניעות העיקריות בבניית בתי הספר, והקרן באה לסייע למאמציהן.
+  - ציטוט: „However, individual communities tended to be the primary drivers in the construction of these buildings“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 10 · confirmed
+- **c65** לפי שירות הפארקים הלאומיים, הפגישה בין השניים התרחשה ב-1912, ואז בנו אלפי בתי ספר לתלמידים שחורים ב-15 מדינות.
+  - ציטוט: „After meeting in 1912, the two men built thousands of schools for black students in 15 states.“
+  - [National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South](https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm) · שורה 4 · confirmed
+- **c31** לפי שירות הפארקים הלאומיים, למעלה מ-600,000 תלמידים למדו בבתי ספר של רוזנוולד מהעשור הראשון של המאה ה-20 ועד שנות ה-60.
+  - ציטוט: „Over 600,000 students went to Rosenwald schools from the 1910s until the 1960s.“
+  - [National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South](https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm) · שורה 68 · confirmed
+- **c25** לפי פיילר, השותפות הובילה ליצירת 4,978 בתי ספר לילדים אפרו-אמריקאים ב-15 מדינות דרומיות וגבוליות.
+  - ציטוט: „Their groundbreaking partnership in the early decades of the 20th century led to a transformative initiative: the creation of 4,978 schools for African American children in 15 Southern and border states.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 4 · confirmed
+- **c29** לפי בריטניקה, הקרן תרמה 4.3 מיליון דולר, וקהילות שחורות תרמו יותר ממנה, 4.7 מיליון דולר.
+  - ציטוט: „The fund itself had contributed $4.3 million, which was surpassed by donations from Black communities totaling $4.7 million.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 13 · confirmed
+- **c38** בין בוגרי בתי הספר של רוזנוולד נמנים מאיה אנג'לו, מדגר אוורס וג'ון לואיס.
+  - ציטוט: „Notable alumni from Rosenwald schools include Maya Angelou, Medgar Evers, and John Lewis.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 14 · confirmed
+- **c1** לפי שירות הפארקים הלאומיים, לפני האמנציפציה היה אסור על רוב העבדים בחלקים נרחבים של ארצות הברית ללמוד קרוא או ללכת לבית ספר.
+  - ציטוט: „Before emancipation, it was illegal for most enslaved people in much of the United States to learn how to read or to go to school.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 15 · confirmed
+- **c3** תלמידים שחורים רבים למדו בכנסיות, בבתים פרטיים ובשדות, משום שהוצאו מבתי הספר הציבוריים הקיימים.
+  - ציטוט: „Many Black students attended school in churches, private homes, and fields because they were excluded from existing public schools.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 17 · confirmed
+- **c2** ב-1909 במחוז לאונדס שבאלבמה קיבלו בתי ספר לבנים 20 דולר לתלמיד, ובתי ספר שחורים רק 0.67 דולר לתלמיד.
+  - ציטוט: „In 1909, in Lowndes County, Alabama, white schools received $20 per student while Black schools only received $0.67 per student.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 17 · confirmed
+- **c4** במחוז מייקון, שבו נמצא מכון טסקיגי, הוצאו 14 דולר על חינוכו של כל ילד לבן ורק 20 סנט על כל ילד שחור.
+  - ציטוט: „Macon County, home of the Tuskegee Institute, spent $14 on each white child’s education but just 20 cents on each black child.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 8 · confirmed
+- **c5** לפי אנציקלופדיה בריטניקה, בשנים 1900–01 בתי הספר באלבמה הוציאו בממוצע רק 3.10 דולר לכל ילד.
+  - ציטוט: „Alabama schools spent an average of only $3.10 for each child attending school“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 4 · confirmed
+- **c6** ב-1912 כתב בוקר ט' וושינגטון לרוזנוולד שרבים ממקומות הלימוד בדרום גרועים כמו אורוות ושהמורה אינו יכול לעבוד בהם ביעילות.
+  - ציטוט: „Many of the places in the South where the schools are now taught are as bad as stables, and it is impossible for the teacher to do efficient work in such places.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 7 · confirmed
+- **c8** ג'וליוס רוזנוולד נולד בספרינגפילד שבאילינוי ב-12 באוגוסט 1862, בעת שלינקולן היה נשיא ארצות הברית.
+  - ציטוט: „Julius Rosenwald was born in Springfield, Illinois on August 12, 1862, while Abraham Lincoln was president of the United States.“
+  - [National Park Service, Julius Rosenwald](https://home.nps.gov/people/julius-rosenwald.htm) · שורה 6 · confirmed
+- **c11** לפי אנציקלופדיה בריטניקה, רוזנוולד, בנו של מהגר יהודי גרמני, חי בשיקגו ושימש נשיא סירס, רובק ושות'.
+  - ציטוט: „Rosenwald, the son of a German Jewish immigrant, lived in Chicago, where he served as president of Sears, Roebuck, and Company.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 7 · confirmed
+- **c12** לפי הארכיון הלאומי, כבן להורים מהגרים יהודים חווה רוזנוולד בעצמו את עוקצם של דעות קדומות ואפליה.
+  - ציטוט: „As the son of Jewish immigrants who rose to substantial financial success, Rosenwald had personally experienced the barbs of prejudice and discrimination“
+  - [US National Archives, Rediscovering Black History, 14.10.2020](https://rediscovering-black-history.blogs.archives.gov/2020/10/14/rosenwald-schools-nrhp/) · שורה 7 · confirmed
+- **c69** לפי NPR ודויטש, מהומות גזע ב-1908 בעיר הולדתו ספרינגפילד גרמו לרוזנוולד לחשוב מחדש על היחס לאפרו-אמריקאים.
+  - ציטוט: „a 1908 race riot in Rosenwald's hometown of Springfield, Ill., made him think twice about the treatment of African-Americans in the United States.“
+  - [NPR, 11.3.2012](https://www.npr.org/2012/03/11/148066822) · שורה 22 · confirmed
+- **c68** לפי פיילר, כשנשאל מדוע הוא תומך כל כך באפרו-אמריקאים אמר שהוא מעוניין באמריקה ושאינו רואה איך תתקדם אם חלק מעמה נשאר מאחור.
+  - ציטוט: „I am interested in America. I do not see how America can go ahead if part of its people are left behind.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 16 · confirmed
+- **c13** רוזנוולד נפגש עם וושינגטון בשיקגו ב-1911 באירוע גיוס כספים.
+  - ציטוט: „Rosenwald met Washington in Chicago in 1911 at a fundraiser.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 21 · confirmed
+- **c75** לפי גוגל ארטס, רוזנוולד ווושינגטון יצרו אחד משיתופי הפעולה המוקדמים בין יהודים לאפרו-אמריקאים.
+  - ציטוט: „Rosenwald and Washington, forging one of the earliest collaborations between Jews and African Americans“
+  - [Google Arts & Culture, Rosenwald Schools](https://artsandculture.google.com/story/BgVRRIDI9mSAcQ) · שורה 8 · confirmed
+- **c16** ב-15 ביולי 1912 שאל רוזנוולד במכתב את וושינגטון איך יחלק 25,000 דולר בין מוסדות הדומים לטסקיגי.
+  - ציטוט: „If you had $25,000 to distribute among institutions which were offshoots of Tuskegee or doing similar works to Tuskegee, how would you divide it?“
+  - [Library of Congress blog, If You Build It, They Will Learn, 2013](https://blogs.loc.gov/loc/2013/09/if-you-build-it-they-will-learn/) · שורה 7 · confirmed
+- **c61** לפי בריטניקה, רוזנוולד נתן לוושינגטון ב-1912 סכום של 25,000 דולר לסיוע למכללות ולמוסדות הכנה שחורים.
+  - ציטוט: „In 1912 Rosenwald gave Washington $25,000 to aid Black colleges and preparatory academies.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 9 · confirmed
+- **c62** לפי האנציקלופדיה של ג'ורג'יה, וושינגטון שכנע את רוזנוולד להקצות כ-2,000 דולר מהסכום להתחלת ניסוי בניית בתי ספר יסודיים בקהילות כפריות.
+  - ציטוט: „Washington persuaded Rosenwald to use approximately $2,000 of this money to begin an experiment in building elementary schools for Blacks in rural communities.“
+  - [New Georgia Encyclopedia, Rosenwald Schools](https://www.georgiaencyclopedia.org/articles/education/rosenwald-schools) · שורה 5 · confirmed
+- **c60** לפי גוגל ארטס, בית הספר הראשון שנפתח היה בית הספר לואצ'אפוקה במחוז לי באלבמה.
+  - ציטוט: „The very first Rosenwald School to open was the Loachapoka School in Lee County, Alabama.“
+  - [Google Arts & Culture, Rosenwald Schools](https://artsandculture.google.com/story/BgVRRIDI9mSAcQ) · שורה 19 · confirmed
+- **c18** ב-1914 תרם רוזנוולד 30,000 דולר למאה בתי ספר באלבמה.
+  - ציטוט: „Rosenwald donated more money for building schools in Alabama in 1914. He gave $30,000 for one hundred schools.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 23 · confirmed
+- **c19** רוזנוולד הקים את קרן רוזנוולד ב-1917 כדי לנהל את תוכנית בניית בתי הספר שהלכה וגדלה.
+  - ציטוט: „Julius Rosenwald created the Rosenwald Fund in 1917 to manage his growing school building program.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 24 · confirmed
+- **c50** לפי מגזין Humanities, כל בית ספר קיבל כסף התחלתי בלבד, כשליש מעלות הבנייה.
+  - ציטוט: „So each school received only seed money, about one third of the building cost.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 9 · confirmed
+- **c51** תנאי נוסף למימון היה שמועצות בתי הספר במחוז יקבלו בעלות על הנכס ויתחזקו אותו כחלק ממערכת החינוך הציבורית.
+  - ציטוט: „Another condition for funding was that county school boards had to take ownership of the new school property and maintain it as part of the public school system.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 12 · confirmed
+- **c49** מתוך עלות של 950 דולר לבית הספר במדיסון פארק, 500 דולר גויסו בקהילה השחורה, 200 מפקידים לבנים ו-250 מרוזנוולד.
+  - ציטוט: „Of the $950 cost of the Madison Park school, $500 was raised by the black community, $200 by white officials and $250 by Rosenwald.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 20 · confirmed
+- **c48** לפי הכתוב, בית הספר מאונט ציון במארס בלאף שבדרום קרוליינה עלה 3,850 דולר.
+  - ציטוט: „For Mt. Zion School built in Mars Bluff, South Carolina, the cost was $3,850.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 11 · confirmed
+- **c21** קהילות שחורות ערכו גם ארוחות דגים, מכירות אפייה ואירועים נוספים כדי לגייס כסף.
+  - ציטוט: „Black communities also held fish fries, bake sales, and other events to raise money.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 24 · confirmed
+- **c47** לפי בריטניקה, תושבים שחורים הופיעו בישיבות ועדות בתי הספר, דרשו פגישות עם מפקחים והפעילו קשרים פוליטיים כדי להקים את בתי הספר.
+  - ציטוט: „They appeared at school-board meetings, demanded meetings with school superintendents, worked whatever political connections they had“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 10 · confirmed
+- **c46** לפי האנציקלופדיה של ג'ורג'יה, תושבים שחורים נאלצו להשתמש במשאביהם המוגבלים לתמיכה בחינוך משום שכספי ציבור הוסטו לבתי ספר לבנים.
+  - ציטוט: „Because public monies were so often diverted to white schools, Black residents were forced to draw from their own limited resources to support African American education“
+  - [New Georgia Encyclopedia, Rosenwald Schools](https://www.georgiaencyclopedia.org/articles/education/rosenwald-schools) · שורה 9 · confirmed
+- **c52** לפי בריטניקה, לרוב הבניינים היו שניים עד ארבעה חדרי כיתה והם תוכננו לנצל אור טבעי, כי רובם היו ללא חשמל.
+  - ציטוט: „Most buildings had two, three, or four classrooms and were designed to maximize the use of natural light since most of them lacked electricity.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 11 · confirmed
+- **c54** לפי The 74, מיקום החלונות והשולחנות תוכנן כך שאור יפול על הכתף השמאלית של התלמידים והיד הכותבת לא תטיל צל.
+  - ציטוט: „the placement of the Rosenwald schools’ trademark windows and pupils’ desks was configured to cast sunlight over students’ left shoulders“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 32 · confirmed
+- **c53** הקרן שכרה את האדריכל הלבן פלטשר דרסלר לתכנן תוכניות בנייה חדשות כשעברה לנאשוויל.
+  - ציטוט: „When the Fund moved to Nashville, it hired white architect Fletcher Dresslar to design new school building plans.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 25 · confirmed
+- **c55** הקרן בנתה 217 בתי מורים ברחבי הדרום.
+  - ציטוט: „The Fund built 217 teacherages across the South.“
+  - [National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South](https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm) · שורה 65 · confirmed
+- **c59** הקרן העניקה מענק לשכר מורים כדי שימשיכו לעבוד זמן ארוך יותר.
+  - ציטוט: „It provided a grant for teachers’ pay to keep them working longer.“
+  - [National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South](https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm) · שורה 68 · confirmed
+- **c58** לפי שירות הפארקים הלאומיים, עד 1929 הציעה הקרן אוטובוסים להסעות.
+  - ציטוט: „By 1929, the fund offered buses for transportation.“
+  - [National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South](https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm) · שורה 68 · confirmed
+- **c28** לפי בריטניקה, כאחד מכל חמישה בתי ספר בדרום היה בית ספר של רוזנוולד בסיום התוכנית.
+  - ציטוט: „One out of every five schools in the South was a Rosenwald school at that point.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 13 · confirmed
+- **c35** חוקרי הפדרל ריזרב העריכו כי החשיפה לבתי הספר העלתה את השכר היחסי של שחורים שנשארו בדרום בכ-35 אחוזים.
+  - ציטוט: „Ultimately, we estimate that exposure to Rosenwald schools increased relative wages of blacks that remained in the South by around 35 percent“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 47 · confirmed
+- **c36** לפי החוקרים, שחורים בני 12 עד 16 ב-1935 שנחשפו לבתי הספר היו בסבירות גבוהה בכ-65 אחוזים להגר לצפון עד 1940.
+  - ציטוט: „We estimate that Southern blacks who were between the ages of 12 and 16 in 1935 were about 65 percent more likely to migrate to the North by 1940 if they were exposed to Rosenwald schools.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 48 · confirmed
+- **c37** לפי פיילר, כלכלני הפדרל ריזרב קבעו שבתי הספר היו הגורם המשמעותי ביותר בצמצום פער ההשכלה הגזעי בדרום בין שתי מלחמות העולם.
+  - ציטוט: „Economists at the Federal Reserve said the Rosenwald Schools were the most significant factor in the narrowing of the South’s racial education gap between World War I and II.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 5 · confirmed
+- **c40** לפי טרייסי הייז מהנאמנות הלאומית לשימור היסטורי, תוכנית בתי הספר הייתה התורם הגדול ביותר לחינוך האפרו-אמריקאים בדרום בתחילת המאה ה-20.
+  - ציטוט: „The Rosenwald School building program was the single greatest contributor to education of African Americans across the South in the early twentieth century“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 19 · confirmed
+- **c39** לפי פיילר, אלפי בוגרים נוספים הפכו למורים, לכמרים, לחקלאים, לבעלי מקצוע ולאנשי עסקים.
+  - ציטוט: „Thousands of others became teachers, preachers, farmers, tradespeople, and businesspeople“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 25 · confirmed
+- **c77** לפי גוגל ארטס, ובסטר ווילר חזר מדטרויט לאחר ששמע שעיר הולדתו קיבלה מענק של רוזנוולד ובנה את בית הספר החדש.
+  - ציטוט: „Upon hearing that his hometown had been awarded a Rosenwald grant, he returned and built the new school.“
+  - [Google Arts & Culture, Rosenwald Schools](https://artsandculture.google.com/story/BgVRRIDI9mSAcQ) · שורה 43 · confirmed
+- **c78** וורנון דהמר למד בבית הספר ביי ספרינגס, נעשה ראש ה-NAACP במחוז פורסט, ולאחר סגירת בית הספר הפך אותו למרכז פעילות זכויות אזרח; בהמשך נרצח בידי הקו קלוקס קלאן.
+  - ציטוט: „He became the head of the NAACP in Forrest County, and when the school closed, Dahmer turned the building into a center for civil-rights activism.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 39 · confirmed
+- **c73** רוזנוולד נהג שלא לציין את שמו על הפרויקטים שמימן, וזה תרם לכך שהוא כמעט לא מוכר כיום.
+  - ציטוט: „His practice of keeping his name off the projects he funded“
+  - [National Park Service, Julius Rosenwald](https://home.nps.gov/people/julius-rosenwald.htm) · שורה 16 · confirmed
+- **c72** בהתאם לרצונו של רוזנוולד, שמת ב-1932, קרן רוזנוולד הייתה הקרן הראשונה שהוציאה במכוון את כל ההון שלה.
+  - ציטוט: „the Julius Rosenwald Fund became the first foundation to deliberately spend all of its endowment“
+  - [My Jewish Learning, Julius Rosenwald](https://www.myjewishlearning.com/article/julius-rosenwald-hot-topic/) · שורה 34 · confirmed
+- **c79** לפי שירות הפארקים הלאומיים, בתי ספר רבים של רוזנוולד נסגרו כשמדינות ביטלו את ההפרדה בשנות ה-50 וה-60.
+  - ציטוט: „Many Rosenwald schools closed when the states desegregated public schools in the 1950s and 1960s.“
+  - [National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools](https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm) · שורה 27 · confirmed
+- **c41** לפי בריטניקה, בתי הספר לא אתגרו את ההפרדה הגזעית ובדרך כלל הפסיקו ללמד אחרי כיתה ח'.
+  - ציטוט: „The schools did not challenge segregation, and they generally stopped educating students after eighth grade.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 13 · confirmed
+- **c42** ההיסטוריון תומס הנצ'ט אמר שבתי הספר חינכו את התלמידים להיות חקלאים טובים ולא העניקו להם יכולת לעזוב את החיים הכפריים.
+  - ציטוט: „Rosenwald schools educated students to be good farmers, instead of giving them the capability to leave rural life.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 13 · confirmed
+- **c43** לפי The 74, ההכשרה המקצועית בבתי הספר התיכוניים נבחרה במכוון כך שלא תאיים על שליטת הלבנים בהיררכיה הכלכלית.
+  - ציטוט: „Job training at the new high schools included farming, home economics and shop skills — trades deliberately chosen to not threaten white domination of the economic hierarchy.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 40 · confirmed
+- **c44** לפי The 74, עם הגירת שחורים רבים צפונה, לבנים מקומיים קיוו לעיתים לשמור על כוח עבודה שחור בקהילה.
+  - ציטוט: „With many blacks joining the Great Migration, local whites often hoped to keep black labor in the community.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 38 · confirmed
+- **c45** לפי פיילר, העיצוב הצנוע נועד בחלקו לשלוט בעלויות ובחלקו להימנע מתגובת נגד, ובעיקר הצתות, מצד הלבנים המקומיים.
+  - ציטוט: „Such humility was in part to control costs and in part to avoid provoking a backlash, specifically arson, from the local white citizenry.“
+  - [The Forward, Inside the hidden history of Rosenwald schools](https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools) · שורה 35 · confirmed
+- **c71** לפי The 74, רוזנוולד חשש מההתחלה שהפילנתרופיה תהפוך למנגנון שבו פקידים לבנים מסיטים משאבים מבתי ספר שחורים.
+  - ציטוט: „From the start, Rosenwald was concerned that philanthropy not become a mechanism for white officials to divert resources from black schools.“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 42 · confirmed
+- **c63** לפי שירות הפארקים הלאומיים, האנציקלופדיה של בריטניקה: כשוושינגטון מת ב-1915 העניק רוזנוולד מענקים תואמים לכ-80 בתי ספר שחורים בשלוש מדינות.
+  - ציטוט: „By the time of Washington’s death, in 1915, Rosenwald had given matching grants for some 80 Black schools in three states.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 9 · confirmed
+- **c64** לפי האנציקלופדיה של ג'ורג'יה, במהלך ארבע שנים רוזנוולד מימן בנייה של יותר מ-300 בתי ספר כפריים.
+  - ציטוט: „over the next four years Rosenwald contributed private funds for the construction of more than 300 rural school buildings in southern states“
+  - [New Georgia Encyclopedia, Rosenwald Schools](https://www.georgiaencyclopedia.org/articles/education/rosenwald-schools) · שורה 5 · confirmed
+- **c56** לפי הארכיון הלאומי, מענקי רוזנוולד שימשו לבניית 217 בתי מורים ו-16 מבני סדנה מקצועיים.
+  - ציטוט: „Grants from Rosenwald were also used to build 217 houses for teachers, 16 vocational shop buildings, and several libraries“
+  - [US National Archives, Rediscovering Black History, 14.10.2020](https://rediscovering-black-history.blogs.archives.gov/2020/10/14/rosenwald-schools-nrhp/) · שורה 15 · confirmed
+- **c57** לפי ספריית הקונגרס, בסיום התוכנית ב-1932 נבנו 4,977 בתי ספר, 217 בתי מורים ו-163 מבני סדנה.
+  - ציטוט: „it had produced 4,977 new schools, 217 teachers’ homes, and 163 shop buildings.“
+  - [Library of Congress blog, If You Build It, They Will Learn, 2013](https://blogs.loc.gov/loc/2013/09/if-you-build-it-they-will-learn/) · שורה 15 · confirmed
+- **c23** לפי בריטניקה, עד 1932 הוביל המפעל לבניית 4,977 בתי ספר ב-15 מדינות.
+  - ציטוט: „By 1932, when the building program ended, it had been responsible for the construction of 4,977 schools spanning 15 states.“
+  - [Encyclopaedia Britannica, Rosenwald School](https://www.britannica.com:443/print/article/2240240) · שורה 13 · confirmed
+- **c24** לפי הארכיון הלאומי, עד סיום התוכנית ב-1932 נבנו בדרום האמריקאי למעלה מ-5,300 בתי ספר.
+  - ציטוט: „By the time the program ended in 1932, over 5,300 schools had been constructed across the American south.“
+  - [US National Archives, Rediscovering Black History, 14.10.2020](https://rediscovering-black-history.blogs.archives.gov/2020/10/14/rosenwald-schools-nrhp/) · שורה 17 · confirmed
+- **c26** לפי The 74, המפעל סייע ליצור 5,357 בתי ספר ומבנים נלווים ב-883 מחוזות.
+  - ציטוט: „it had helped to create 5,357 schools and associated buildings in 883 counties that educated 663,615 students“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 11 · confirmed
+- **c32** לפי The 74, בתי הספר חינכו 663,615 תלמידים, יותר מרבע מהילדים השחורים בדרום.
+  - ציטוט: „more than a fourth of black children in the South“
+  - [The 74 Million, Photo History](https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/) · שורה 11 · confirmed
+- **c33** לפי הארכיון הלאומי, עד סיום התוכנית חונך שליש מהילדים השחורים באמריקה בבית ספר של רוזנוולד.
+  - ציטוט: „one-third of black children in America overall were educated within a Rosenwald School“
+  - [US National Archives, Rediscovering Black History, 14.10.2020](https://rediscovering-black-history.blogs.archives.gov/2020/10/14/rosenwald-schools-nrhp/) · שורה 17 · confirmed
+- **c34** לפי מגזין Humanities, עד 1928 למד שליש מכלל הילדים השחורים הכפריים בחמש עשרה מדינות דרומיות בבתי ספר של רוזנוולד.
+  - ציטוט: „By 1928, one-third of all rural black children in fifteen Southern states attended Rosenwald schools.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 12 · confirmed
+- **c82** לפי מגזין Humanities, לפי סקרים כשמונה מאות בתי ספר עדיין עומדים.
+  - ציטוט: „Survey data estimates that about eight hundred are still standing.“
+  - [National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010](https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south) · שורה 16 · confirmed
+- **c83** לפי גוגל ארטס, מתוך 4,978 בתי הספר המקוריים כ-500 שרדו.
+  - ציטוט: „Of the original 4,978 Rosenwald Schools, about 500 survive.“
+  - [Google Arts & Culture, Rosenwald Schools](https://artsandculture.google.com/story/BgVRRIDI9mSAcQ) · שורה 48 · confirmed
+- **c76** לפי גוגל ארטס, כשהמימון הסופי לבית ספר במחוז מריוות'ר חסר 1,000 דולר, רוזוולט כתב צ'ק אישי לסגירת הפער.
+  - ציטוט: „When the final funding came up $1,000 short, Roosevelt wrote a personal check to close the gap.“
+  - [Google Arts & Culture, Rosenwald Schools](https://artsandculture.google.com/story/BgVRRIDI9mSAcQ) · שורה 47 · confirmed
+- **c85** לפי Encyclopedia.com, רוזנוולד סיים את כהונתו כנשיא סירס ב-1924 והיה ליו"ר הדירקטוריון, תפקיד שמילא עד מותו.
+  - ציטוט: „He ended his term as president in 1924 and became chairman of the board of directors, a position he held until he died.“
+  - [Encyclopedia.com, Julius Rosenwald](https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/julius-rosenwald) · שורה 10 · confirmed
+- **c86** לפי הקרן הלאומית לשימור היסטורי (National Trust for Historic Preservation), ב-2002 נכללו בתי הספר של רוזנוולד ברשימת 11 האתרים ההיסטוריים בסכנה הגדולה ביותר באמריקה.
+  - ציטוט: „In 2002, the National Trust named Rosenwald Schools to its list of America’s 11 Most Endangered Historic Places.“
+  - [National Trust for Historic Preservation, Historic Schoolhouses of the South, Celebrated](https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated) · שורה 7 · confirmed
+
+## מקורות (15)
+
+- **src1** National Park Service, Julius Rosenwald · official · https://home.nps.gov/people/julius-rosenwald.htm
+- **src2** The Forward, Inside the hidden history of Rosenwald schools · press · https://forward.com/culture/468839/inside-the-hidden-history-of-rosenwald-schools
+- **src3** National Park Service, Our History Lesson: Booker T. Washington, Julius Rosenwald and Modernized Schools · official · https://www.nps.gov/articles/000/-h-our-history-lesson-booker-t-washington-julius-rosenwald-and-modernized-schools.htm
+- **src4** Encyclopaedia Britannica, Rosenwald School · reference · https://www.britannica.com:443/print/article/2240240 · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src5** National Park Service, The Rosenwald Schools: Progressive Era Philanthropy in the Segregated South · official · https://home.nps.gov/articles/the-rosenwald-schools-progressive-era-philanthropy-in-the-segregated-south-teaching-with-historic-places.htm
+- **src6** The 74 Million, Photo History · press · https://www.the74million.org/article/photo-history-the-incredible-true-story-of-how-booker-t-washington-the-president-of-sears-built-5000-schools-for-generations-of-southern-black-students/
+- **src7** National Endowment for the Humanities, Humanities magazine, Nov-Dec 2010 · official · https://www.neh.gov/humanities/2010/novemberdecember/statement/schools-the-south
+- **src8** US National Archives, Rediscovering Black History, 14.10.2020 · official · https://rediscovering-black-history.blogs.archives.gov/2020/10/14/rosenwald-schools-nrhp/
+- **src9** NPR, 11.3.2012 · press · https://www.npr.org/2012/03/11/148066822
+- **src10** Google Arts & Culture, Rosenwald Schools · press · https://artsandculture.google.com/story/BgVRRIDI9mSAcQ
+- **src11** Library of Congress blog, If You Build It, They Will Learn, 2013 · official · https://blogs.loc.gov/loc/2013/09/if-you-build-it-they-will-learn/
+- **src12** New Georgia Encyclopedia, Rosenwald Schools · reference · https://www.georgiaencyclopedia.org/articles/education/rosenwald-schools
+- **src13** My Jewish Learning, Julius Rosenwald · press · https://www.myjewishlearning.com/article/julius-rosenwald-hot-topic/
+- **src15** Encyclopedia.com, Julius Rosenwald · reference · https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/julius-rosenwald
+- **src16** National Trust for Historic Preservation, Historic Schoolhouses of the South, Celebrated · organisation · https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated
+
+## תמונות (19)
+
+- **m1** בית ספר לבן מעץ עם גג מתכת, חלונות גבוהים ושלט הסבר בחזיתו; לפי תיאור Commons זהו בית הספר רוזנוולד לונגסטריט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Longstreet_Rosenwald_School_2012.JPG · Wikimedia Commons · קרדיט: Lblokker · רישיון: CC BY-SA 3.0
+- **m2** מבנה עץ לבן ישן עם מרפסת מקורה ושלט "Rosenwald Community Center" בחזיתו, בין עצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rosenwald_School%2C_Delight%2C_Arkansas.jpg · Wikimedia Commons · קרדיט: Valis55 · רישיון: CC BY-SA 4.0
+- **m3** בית ספר כפרי קטן מעץ לבן עם חלונות רבים ושלט הסבר לצדו; לפי תיאור Commons זהו בית הספר רוזנוולד בקהיירו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cairo_Rosenwald_School.jpg · Wikimedia Commons · קרדיט: rossograph · רישיון: CC BY-SA 4.0
+- **m4** בית ספר לבן מעץ אחרי שיפוץ, עם גג מתכת ושלט הסבר בחזיתו; לפי תיאור Commons זהו בית הספר רוזנוולד ניו הופ.
+  - מקור: https://commons.wikimedia.org/wiki/File:New_Hope_Rosenwald_School_after_Restoration.jpg · Wikimedia Commons · קרדיט: Cyntata2672 · רישיון: CC BY-SA 4.0
+- **m5** צילום ישן בשחור-לבן של שמונה גברים שעומדים ויושבים מול בניין, ומעליהם שלט "Agents of Rosenwald Rural Schools".
+  - מקור: https://commons.wikimedia.org/wiki/File:Teachers_at_Rosenwald_rural_schools%2C_1916.tif · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m6** בית ספר לבן משוחזר מעץ עם שורת חלונות גבוהים ומדרגות עץ; לפי תיאור Commons זהו בית הספר רוזנוולד ריטריט ליד וסטמינסטר שבדרום קרוליינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Restored_Retreat_Rosenwald_School.jpg · Wikimedia Commons · קרדיט: Cyntata2672 · רישיון: CC BY-SA 4.0
+- **m7** בניין עץ ישן ומתקלף עם גג חלוד ושלט "Pleasant Hill Community Center"; לפי תיאור Commons זהו בית הספר רוזנוולד ריטריט בווסטמינסטר שבדרום קרוליינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Retreat_Rosenwald_School%2C_150_Pleasant_Circle%2C_Westminster_%28Oconee_County%2C_South_Carolina%29.JPG · Wikimedia Commons · קרדיט: KudzuVine · רישיון: Public domain
+- **m8** בניין אפור עם דגל אמריקאי ושלט "Freetown Improvement Association" מעל הכניסה; לפי תיאור Commons זהו בית הספר רוזנוולד פריטאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Freetown_Rosenwald_School_Dec_09.JPG · Wikimedia Commons · קרדיט: Pubdog (talk) · רישיון: Public domain
+- **m9** בניין לבן נמוך עם ארובת לבנים ושלג על הקרקע; לפי תיאור Commons זהו בית הספר רוזנוולד קווינסטאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Queenstown_Rosenwald_School_Dec_09.JPG · Wikimedia Commons · קרדיט: Pubdog (talk) · רישיון: Public domain
+- **m10** בית ספר לבן מעץ עם שורות חלונות ארוכות על עמודי לבנים, מוקף עצים; לפי תיאור Commons זהו בית הספר רוזנוולד מארס היל אנדרסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mars_Hill_Anderson_Rosenwald_School%2C_Mars_Hill%2C_NC.jpg · Wikimedia Commons · קרדיט: Warren LeMay · רישיון: CC BY-SA 4.0
+- **m11** בניין עץ לבן ישן ומתקלף עם מרפסת קטנה וגג מתכת, ועליו שלט שמתחיל ב-"Rosen"; לפי תיאור Commons זהו בית הספר רוזנוולד ביגלו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bigelow_Rosenwald_School.JPG · Wikimedia Commons · קרדיט: Valis55 · רישיון: CC BY-SA 3.0
+- **m12** בניין עץ לבן ארוך תחת עצים עתיקים, ובקרבתו אנשים וכיסאות שהוצבו לאירוע בחוץ; לפי תיאור Commons זהו בית הספר רוזנוולד אוקהומפקה בפלורידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Okahumpka_Rosenwald_School.jpg · Wikimedia Commons · קרדיט: Jrryjude · רישיון: CC BY-SA 4.0
+- **m18** ג'וליוס רוזנוולד ואשתו על סיפון ספינה, צילום שחור-לבן ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Rosenwald_%26_wife_LCCN2014719342.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m19** ג'וליוס רוזנוולד ב-1918, צילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Rosenwald_in_1918.jpg · Wikimedia Commons · קרדיט: Bain · רישיון: Public domain
+- **m20** ג'וליוס רוזנוולד המבוגר בחליפת טוויד ובמשקפיים, צילום דיוקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Rosenwald_in_front_of_the_Clinton_Inn_%28now_Eagle_Tavern%29_at_the_Light%27s_Golden_Jubilee_celebration_in_Greenfield_Village._%2828e723d2-dd8e-46f4-b976-272164af1728%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m21** ג'וליוס רוזנוולד בכובע ובמעיל מחוץ לבית הלבן, צילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Rosenwald_of_Chicago%2C_President_of_Sears%2C_Roebuck_and_Co.%2C_half-length_portrait%2C_standing_outside_the_White_House%2C_facing_left_LCCN94509159.jpg · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m22** מצבת הקבר של ג'וליוס רוזנוולד בבית הקברות רוזהיל בשיקגו, עם התאריכים 12 באוגוסט 1862 – 6 בינואר 1932.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Rosenwald%27s_grave_at_Rosehill_Cemetery%2C_Chicago_1.jpg · Wikimedia Commons · קרדיט: Nick Number · רישיון: CC BY 4.0
+- **m24** שלושה דיוקנאות מודפסים: ר' וו' סירס, א' א' נוסבאום וג' וליוס רוזנוולד, סגן נשיא, בחברת סירס.
+  - מקור: https://commons.wikimedia.org/wiki/File:R.W._Sears%2C_president_-_A.E._Nusbaum%2C_treas._and_gen%27l._manager_-_J._Rosenwald%2C_vice_president_LCCN2015645507.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m27** בית אפור דו-קומתי עם גדר לבנה, ובו התגורר ג'וליוס רוזנוולד כילד בין 1869 ל-1879.
+  - מקור: https://commons.wikimedia.org/wiki/File:Noted_businessman_and_philanthropist_Julius_Rosenwald_%281862-1932%29_lived_in_this_house_as_a_boy_between_1869_and_1879._Rosenwald_%2821e79726-68f2-487a-83d3-1a92fb745299%29.JPG · Wikimedia Commons · קרדיט: NPS · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m13** קטע מהסדרה "Black and Jewish America" של הנרי לואיס גייטס, שבו נבחנת השותפות בין בוקר ט' וושינגטון לג'וליוס רוזנוולד בבניית בתי ספר לילדים שחורים. · https://www.youtube.com/watch?v=7E89y5ZBwg8 · Henry Louis Gates, Jr.
+- **m14** סרטון של ה-Charlotte Observer על תולדות בתי הספר של רוזנוולד בתקופת ג'ים קרואו, מהתוכנית שהגו בוקר ט' וושינגטון וצוות מכון טסקיגי. · https://www.youtube.com/watch?v=8bwlSjBBJP4 · The Charlotte Observer
+- **m15** כתבה של CBS Mornings על ההשפעה של בתי הספר של רוזנוולד, שפעלו בין 1912 ל-1973, ועל חייהם של אמריקאים שחורים. · https://www.youtube.com/watch?v=dVg-xOBw8kY · CBS Mornings
+- **m16** קדימון של הסרט התיעודי "Rosenwald" של אביבה קמפנר, על ג'וליוס רוזנוולד, סרט של יוצרי הסרט על עצמו. · https://www.youtube.com/watch?v=yl65yZe-P80 · rosenwaldschoolsfilm
+- **m17** סרטון של מרכז וודסון על בוקר ט' וושינגטון ועל בתי הספר של רוזנוולד. · https://www.youtube.com/watch?v=mS7sJMamtZw · Woodson Center
+
+## מחלוקות (6)
+
+- באיזו שנה נפגשו רוזנוולד ווושינגטון?
+  - שירות הפארקים הלאומיים, בדף אחד: ב-1911, בשיקגו, באירוע גיוס כספים ‹c13›
+  - שירות הפארקים הלאומיים, בדף אחר: ב-1912 ‹c65›
+- כמה בתי ספר מומנו עד מותו של וושינגטון?
+  - לפי בריטניקה: כשוושינגטון מת ב-1915 העניק רוזנוולד מענקים תואמים לכ-80 בתי ספר בשלוש מדינות ‹c63›
+  - לפי האנציקלופדיה של ג'ורג'יה: בתוך ארבע שנים מימן רוזנוולד בנייה של יותר מ-300 בתי ספר כפריים ‹c64›
+- כמה מבני סדנה נבנו?
+  - לפי הארכיון הלאומי: 16 מבני סדנה מקצועיים, ולצדם 217 בתי מורים ‹c56›
+  - לפי ספריית הקונגרס: 163 מבני סדנה, ולצדם 217 בתי מורים ‹c57›
+- כמה בתי ספר נבנו בסך הכול?
+  - לפי בריטניקה: 4,977 בתי ספר ב-15 מדינות, עד 1932 ‹c23›
+  - לפי הארכיון הלאומי: למעלה מ-5,300 בתי ספר, עד סיום התוכנית ב-1932 ‹c24›
+  - לפי פיילר: 4,978 בתי ספר ב-15 מדינות דרומיות וגבוליות ‹c25›
+  - לפי The 74: 5,357 בתי ספר ומבנים נלווים ב-883 מחוזות ‹c26›
+- איזה חלק מהילדים השחורים למד בבתי הספר?
+  - לפי The 74: 663,615 תלמידים, יותר מרבע מהילדים השחורים בדרום ‹c32›
+  - לפי הארכיון הלאומי: שליש מהילדים השחורים באמריקה, עד סיום התוכנית ‹c33›
+  - לפי מגזין Humanities: שליש מהילדים השחורים הכפריים ב-15 מדינות דרומיות, עד 1928 ‹c34›
+- כמה בתי ספר שרדו עד היום?
+  - לפי מגזין Humanities, על פי סקרים: כשמונה מאות ‹c82›
+  - לפי גוגל ארטס: כ-500 מתוך 4,978 ‹c83›
+
+## מה לא נמצא
+
+- גוגל ארטס מספרת שכשלבית ספר במחוז מריוות'ר חסרו 1,000 דולר במימון הסופי, פרנקלין רוזוולט כתב צ'ק אישי לסגירת הפער.
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): עד איזו שנה היה רוזנוולד נשיא סירס? · https://www.encyclopedia.com/people/social-sciences-and-law/business-leaders/julius-rosenwald
+- מחלוקת d8 יושבה (settle 24.11): באיזו שנה נכנסו בתי הספר לרשימת האתרים בסכנה? · https://savingplaces.org/press-center/media-resources/historic-schoolhouses-of-the-south-celebrated
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: מספר בתי הספר: כ-5,000 לפי Britannica ומקורות אחרים, ו-4,978 לפי Google Arts & Culture; יש מקורות שמביאים מספרים מעט שונים.
+- מחלוקת שנרשמה במחקר: הרעיון נזקף לוושינגטון לפי הארכיון הלאומי, ואילו מקורות אחרים מציגים אותו כמיזם משותף.
+- מחלוקת שנרשמה במחקר: רוזנוולד לא בנה את בתי הספר לבדו: הוא נתן חלק מהעלות ונדרשו תרומות תואמות מהקהילה השחורית והרשויות המקומיות.
+- מחלוקת שנרשמה במחקר: וושינגטון מת ב-1915, לפני שהתוכנית הגיעה לשיאה.

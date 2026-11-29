@@ -1,0 +1,327 @@
+# דף מידע: סאיקי הישראלית פיתחה משאף שנותן קנאביס רפואי במנה מדויקת, ונוסה ברמב"ם
+
+`syqe-medical-cannabis-inhaler` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c11** סאיקי היא חברה ישראלית; מרכז הפיתוח שלה ביפו והמשאף והמחסניות מיוצרים בטבריה.
+  - ציטוט: „סאיקי היא חברה ישראלית, שמרכז הפיתוח שלה נמצא ביפו והייצור של המשאף והמחסניות נעשה בטבריה.“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · שורה 83 · confirmed
+- **c1** המחקר קובע שמינון מדויק של טיפול בקנאביס נותר אתגר מרכזי, והוא גורם לרופאים להסס לרשום קנאביס רפואי.
+  - ציטוט: „Precise cannabis treatment dosing remains a major challenge, leading to physicians’ reluctance to prescribe medical cannabis.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 16 · confirmed
+- **c2** לפי המחקר, דרכי מתן הקנאבינואידים הנהוגות היום מספקות מינונים לא ידועים, ולכן אי אפשר ליישם תוכנית טיפול תרופתית סטנדרטית.
+  - ציטוט: „currently used routes of cannabinoids delivery provide unknown doses, making it impossible to implement a pharmaceutical standard treatment plan“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 27 · confirmed
+- **c14** המשאף של סייקי מיועד להפיכת מנות מרובות של צמח גולמי גרוע לאירוסול בדיוק.
+  - ציטוט: „designed to precisely aerosolize multiple doses of granulated raw plants“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 39 · confirmed
+- **c15** המכשיר כולל בקרי חום וזרימה אוטומטיים שמבטיחים אספקת אירוסול קנאבינואידים לריאות, ללא תלות בדפוס השאיפה של המטופל.
+  - ציטוט: „The device engages automatic thermal and flow controllers that ensure the delivery of cannabinoid aerosol to the lungs, independent of the inhalation pattern of the individual patient.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 39 · confirmed
+- **c18** הניסוי האקראי נערך ביחידה לחקר הכאב במרכז הרפואי רמב"ם בחיפה בין מרץ 2016 ליולי 2017.
+  - ציטוט: „was conducted at the Pain Research Unit of Rambam Health Care Campus (Haifa, Israel) between March 2016 and July 2017“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 35 · confirmed
+- **c20** בכל ביקור קיבלו המטופלים שאיפה בודדת של אחד משלושה מינונים: 0.5 או 1.0 מ"ג THC או פלצבו, בסדר אקראי.
+  - ציטוט: „patients were assigned to receive a single inhalation of one of three doses: 0.5, 1.0 mg THC or placebo at random order“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 37 · confirmed
+- **c21** הירידה המרבית הממוצעת בכאב הייתה 1.95 נקודות (24.97%) במינון 0.5 מ"ג ו-2.95 נקודות (39.42%) במינון 1.0 מ"ג.
+  - ציטוט: „The mean maximum drop from baseline in the VAS pain score was 1.95 points (24.97%) in the 0.5 mg dose and 2.95 points (39.42%) in the 1.0 mg dose.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 167 · confirmed
+- **c72** לפי וואלה, המשאף מאושר לשימוש על ידי משרד הבריאות בישראל.
+  - ציטוט: „המשאף מאושר לשימוש על ידי משרד הבריאות בישראל“
+  - [וואלה! כלכלה, כתבה נוספת על סייקי](https://finance.walla.co.il/item/3459628) · שורה 9 · confirmed
+- **c12** סאיקי מדיקל הישראלית קיבלה מרשויות הבריאות הקנדיות אישור משולב להתקן רפואי (MDL).
+  - ציטוט: „סאיקי מדיקל הישראלית קיבלה אישור Medical Device License (MDL) משולב מרשויות הבריאות הקנדיות“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · שורה 121 · confirmed
+- **c13** לפי כלכליסט, סאיקי מדיקל נוסדה ב-2011 ומרכז המחקר והפיתוח שלה נמצא ביפו.
+  - ציטוט: „סאיקי מדיקל נוסדה ב- 2011, מרכז המחקר והפיתוח של החברה נמצא ביפו“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · שורה 131 · confirmed
+- **c42** בנקודת ניתוח הנתונים (אוקטובר 2020) נרשמו 215 מטופלים והחלו טיפול במשאף של סייקי.
+  - ציטוט: „215 patients were enrolled and initiated treatment with MC using the Syqe Inhaler“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 51 · confirmed
+- **c57** לפי מאמר הפיילוט, גרסה ביתית של המשאף אושרה על ידי משרד הבריאות ונמצאת בשימוש בישראל.
+  - ציטוט: „a home version of the Syqe inhaler has been authorized by the MoH and is now in use in Israel“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 118 · confirmed
+- **c10** לפי כתבה ב-ynet, בישראל יש קרוב ל-110 אלף בעלי רישיון לקנאביס רפואי, ויותר מ-80% מהם צורכים אותו בעישון או באידוי של תפרחות.
+  - ציטוט: „כיום, יש בישראל קרוב ל-110 אלף בעלי רישיונות לקנאביס רפואי, יותר מ-80% מהם צורכים אותו באמצעות תפרחות בעישון או באידוי.“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · שורה 73 · confirmed
+- **c9** לפי המאמר, כאב כרוני פוגע בערך באחד מכל חמישה מבוגרים במדינות מפותחות.
+  - ציטוט: „Chronic pain affects approximately one in every five adults in developed countries“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 62 · confirmed
+- **c5** לפי ג'רוזלם פוסט, אף אחת מדרכי המתן הקודמות של קנאביס רפואי (מאכלים, עישון, משאפים מסחריים) לא מספקת מינונים אמינים או מדויקים.
+  - ציטוט: „None of those, however, provide reliable or accurate doses.“
+  - [Jerusalem Post, Israeli researchers provide evidence microdosing cannabis relieves pain](https://www.jpost.com/health-science/israeli-researchers-provide-evidence-microdosing-cannabis-relieves-pain-633593) · שורה 41 · confirmed
+- **c8** לפי מאמר הפיילוט, אף אחד ממכשירי האידוי הזמינים אינו מסוגל לתת קנאביס במינונים מדויקים וקבועים לפי פרמטרים פרמצבטיים סטנדרטיים.
+  - ציטוט: „none of the currently available vaporizer devices can administer cannabis under standard pharmaceutical parameters in precise and constant doses“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 65 · confirmed
+- **c4** לפי כלכליסט, בהיעדר מינון מדויק לא ניתן היה עד כה להתייחס לקנאביס רפואי כאל טיפול מן המניין.
+  - ציטוט: „בהיעדר מינון מדויק, לא ניתן היה עד כה להתייחס לקנאביס רפואי כטיפול מן המניין“
+  - [כלכליסט, כתבה על המשאף ואישור הרגולטור הקנדי](https://www.calcalist.co.il/articles/0,7340,L-3702713,00.html) · שורה 19 · confirmed
+- **c6** פרופ' אייזנברג סיפר שהדבר הראשון שהטריד את הרופאים היה שאנשים צורכים קנאביס בעישון, ושקשה להם כרופאים להמליץ לחולים לעשן.
+  - ציטוט: „הדבר הראשון שהטריד אותנו הוא שאנשים לוקחים את הקנביס בצורת עישון. כרופאים, קשה לנו להמליץ לחולים לעשן“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 27 · confirmed
+- **c35** החוקר הראשי פרופ' אלון אייזנברג אמר שניתן להסיק ממחקר שמינונים נמוכים של קנאביס עשויים לתת אפקטים רצויים תוך הימנעות מפגיעה קוגניטיבית.
+  - ציטוט: „We can conclude from the study results that low doses of cannabis may provide desirable effects while avoiding cognitive debilitations“
+  - [Jerusalem Post, Israeli researchers provide evidence microdosing cannabis relieves pain](https://www.jpost.com/health-science/israeli-researchers-provide-evidence-microdosing-cannabis-relieves-pain-633593) · שורה 44 · confirmed
+- **c3** לפי המחקר, עישון אינו מקובל למטרות טיפוליות בעיקר בגלל הסיכון הבריאותי ממוצרי פירוליזה מזיקים.
+  - ציטוט: „Besides, smoking is not acceptable for therapeutic purposes, mainly because of the health risk caused by noxious pyrolytic“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 30 · confirmed
+- **c7** לדברי אייזנברג, המחקרים על קנאביס אינם עולים מעל רף איכותי מסוים משום שלא ברור מה בדיוק החולים מקבלים.
+  - ציטוט: „המחקרים שיש לנו לגבי קנביס לא מצליחים לעלות מעל רף איכותי מסוים, פשוט מפני שאנחנו לא בטוחים מה אנשים מקבלים“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 27 · confirmed
+- **c16** לפי בחדרי חרדים (2016), כל מנה במחסנית מכילה 15 מיליגרם קנביס דחוס.
+  - ציטוט: „15 מיליגרמים של קנביס דחוס להפליא שלכודים בין שתי רשתות צפופות“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 14 · confirmed
+- **c38** במחקר המעקב ארוך הטווח, המחסנית הכילה 60 יחידות VC טעונות מראש.
+  - ציטוט: „The Syqe Inhaler 1.1 (Fig. 1) consists of a cartridge containing 60 preloaded VCs“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 32 · confirmed
+- **c37** במחקר האשפוז, המחסנית הכילה 18 VaporChips.
+  - ציטוט: „The inhaler comprises a cartridge containing 18 VaporChips, a dose counter, an indication light, and a power switch.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 79 · confirmed
+- **c39** לפי בחדרי חרדים (2016), במחסנית יש 75 מנות.
+  - ציטוט: „יש בה 75 מנות שמסודרות זו לצד זו על גבי משטחונים“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 13 · confirmed
+- **c40** במחקר האשפוז, כל VaporChip נטען מראש ב-16.0 ± 0.5 מ"ג פרחי קנאביס מגורענים.
+  - ציטוט: „In the current study, each VaporChip was preloaded with 16.0 ± 0.5 mg of granulated flos“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 79 · confirmed
+- **c41** במחקר המעקב ארוך הטווח, כל VC נטען מראש ב-13.5 ± 0.9 מ"ג פרחי קנאביס מעובדים בדרגה פרמצבטית.
+  - ציטוט: „Each VC was preloaded with 13.5 ± 0.9 mg processed granulated pharmaceutical grade cannabis flowers“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 37 · confirmed
+- **c71** אייזנברג סיפר שהסיבות הללו גרמו לו לשתף פעולה עם סאיקי ולהכניס את המכשיר לניסוי במחלקת הכאב.
+  - ציטוט: „הסיבות הללו גרמו לאייזנברג לשתף פעולה עם סאיקי ולהכניס את המכשיר לניסוי במחלקת הכאב“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 28 · confirmed
+- **c19** משתתפי הניסוי נדרשו להיות בעלי רישיון ממשרד הבריאות הישראלי.
+  - ציטוט: „and licensed by the Israeli Ministry of Health to receive“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 35 · confirmed
+- **c17** בין מרץ 2016 לאפריל 2017 נמצאו 27 מטופלים מתאימים לניסוי.
+  - ציטוט: „Between March 2016 and April 2017, a total of 27 patients were found eligible to participate in the current study“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 61 · confirmed
+- **c22** הפחתת הכאב במינון 1.0 מ"ג הייתה גדולה במובהק סטטיסטית מזו שבפלצבו ומזו שבמינון 0.5 מ"ג.
+  - ציטוט: „The reduction in VAS score was statistically significantly larger in the 1.0 mg compared to the placebo and the 0.5 mg dose“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 167 · confirmed
+- **c23** הכפלת מינון ה-THC הביאה כמעט להכפלת ה-Cmax וה-AUC של ה-THC בפלזמה.
+  - ציטוט: „Doubling the labelled THC dose resulted in nearly doubling the C max and AUC of plasma THC“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 162 · confirmed
+- **c25** לא נמצאה עדות לפגיעה עקבית בתפקוד הקוגניטיבי של נבדקים שטופלו ב-THC באירוסול במינונים שנבדקו.
+  - ציטוט: „There was no evidence of any consistent impairment in performance in subjects treated with aerosolized THC in the studied doses.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 231 · confirmed
+- **c26** החוקרים כותבים שלמיטב ידיעתם זו הפעם הראשונה שמתן מינונים בודדים, נמוכים ומדויקים של THC בשאיפה הראה אפקט משכך כאב.
+  - ציטוט: „To the best of our knowledge, it is the first time that the delivery of selective, significantly low, and precise therapeutic single doses of inhaled THC demonstrates an analgesic effect.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 244 · confirmed
+- **c73** לפי ynet, המשאף הוא תוצר של מחקרים קליניים שנערכו במרכז הרפואי רמב"ם.
+  - ציטוט: „המשאף הרפואי של סאיקי, הוא תוצר של מחקרים קליניים, שנערכו במרכז הרפואי“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · שורה 77 · confirmed
+- **c74** במחקר הפיילוט גויסו מאושפזים ברמב"ם בחיפה שהחזיקו ברישיון לקנאביס רפואי ממשרד הבריאות הישראלי.
+  - ציטוט: „hospitalized patients at the Rambam Health Care Campus (Haifa, Israel) holding a valid license to consume MC from the Israeli Ministry of Health (MoH)“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 74 · confirmed
+- **c55** במחקר האשפוז כל המשתתפים הודרכו בקלות לשימוש במשאף ולא נרשמו תקלות במכשיר.
+  - ציטוט: „All participants were easily trained to use the inhaler and no device malfunctions were noted.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 103 · confirmed
+- **c52** במחקר האשפוז כל המשתתפים דיווחו על הפחתה בכאב, ו-50% (6/12) הראו הפחתה של 20% ויותר.
+  - ציטוט: „All participants reported reduction in pain, and 50% (6/12) demonstrated pain reduction of 20% or higher.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 114 · confirmed
+- **c36** לפי מחקר הפיילוט, השימוש במשאף במהלך אשפוז הניב שביעות רצון גבוהה של מטופלים וצוות ללא סיבוכים.
+  - ציטוט: „The use of Syqe Inhaler during hospitalization yielded high levels of patients and staff satisfaction with no complications.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 50 · confirmed
+- **c43** בקרב 138 מטופלים עם כאב כרוני ירדה עוצמת הכאב ב-1.62 נקודות לפי סולם NPS.
+  - ציטוט: „Among the 138 patients who had chronic pain, pain intensity measured by the NPS decreased by 1.62 points“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 65 · confirmed
+- **c44** מבין 43 מטופלים שדיווחו על שימוש באופיואידים בתחילת הטיפול, 25 (58%) דיווחו על הפחתת מינון האופיואידים אחרי 120 יום.
+  - ציטוט: „Of 43 patients who reported opioid use at baseline, 25 patients (58%) reported reduced opioid doses at 120 days after initiating treatment with the inhaler.“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 66 · confirmed
+- **c45** מבין מי שדירגו את איכות חייהם, 9% דיווחו על אין שינוי, 59% על שיפור ו-33% על שיפור רב.
+  - ציטוט: „Nine percent reported “no change,” 59% reported “better,” and 33% reported “much better” QoL.“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 70 · confirmed
+- **c46** שיעור תופעות הלוואי עם המשאף היה נמוך ב-35% משיעורן בדרכי מתן אחרות (41% לעומת 76%).
+  - ציטוט: „was 35% lower than the rate of AEs reported when using MC by other administration routes (41% vs 76%)“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 125 · confirmed
+- **c68** לפי המאמר, כמות הקנאביס הממוצעת שנרשמה לחולה בישראל (אמצע 2021) הייתה כ-30 גרם בחודש, כגרם ליום.
+  - ציטוט: „the mean monthly amount of MC prescribed per patient in Israel (as of mid-2021) was about 30 gr, which equals about 1 gram per day.“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 131 · confirmed
+- **c60** בנובמבר 2016 דווח שטבע ישראל תהיה המשווקת והמפיצה הבלעדית בישראל של משאף Syqe.
+  - ציטוט: „טבע ישראל תהיה המשווקת והמפיצה הבלעדית בישראל של משאף Syqe למתן קנאביס רפואי“
+  - [כלכליסט, כתבה על המשאף ואישור הרגולטור הקנדי](https://www.calcalist.co.il/articles/0,7340,L-3702713,00.html) · שורה 8 · confirmed
+- **c61** לפי וואלה, רוכשים בסופר-פארם נהנים מהנחה של 300 שקל ומחיר המשאף עומד על 1,650 שקל.
+  - ציטוט: „מטופלים שירכשו את המשאף והמחסניות בסניפי הרשת, יהיו זכאים להנחה בגין המשאף בסך 300 שקל ומחירו יעמוד על סכום של 1,650 שקל“
+  - [וואלה! כלכלה, כתבה נוספת על סייקי](https://finance.walla.co.il/item/3459628) · שורה 3 · confirmed
+- **c58** לפי כלכליסט, סייקי קיבלה כמה חודשים קודם לכן תו תקן אירופי CE.
+  - ציטוט: „אישור זה מצטרף לתו תקן רגולטורי אירופאי (CE), שהתקבל לפני מספר חודשים“
+  - [ice.co.il, כתבה על סייקי מדיקל](https://www.ice.co.il/finance/news/article/818135) · שורה 11 · confirmed
+- **c59** לפי כלכליסט, האישור בקנדה הוא הראשון שניתן על ידי רגולטור בינלאומי לשיווק משאף קנאביס מדיד כמוצר רפואי.
+  - ציטוט: „זהו האישור הראשון שניתן על ידי רשות רגולטורית בינלאומית לשיווק משאף קנאביס מדיד כמוצר רפואי“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · שורה 121 · confirmed
+- **c62** רוני גולדנברג, מטופלת, סיפרה שלפני הקנאביס צרכה אופיאטים ברמה הגבוהה ביותר ושהגיעה לשלב שבו הייתה חייבת לעצור.
+  - ציטוט: „לפני הקנאביס צרכתי אופיאטים ברמה הכי גבוהה שיש. הגיע שלב שהייתי חייבת לעצור“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · שורה 87 · confirmed
+- **c63** רוני גולדנברג סיפרה שדיוק המכשיר גורם לה להשתמש בקנאביס בצורה מבוקרת ולהפחית את ההשפעה הפסיכואקטיבית.
+  - ציטוט: „רמת הדיוק של המכשיר גורמת לי להשתמש בצורה מבוקרת בקנאביס ובכך בעצם, להפחית את ההשפעה הפסיכואקטיבית“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · שורה 91 · confirmed
+- **c64** הדס אבשלום סיפרה שהפכה לחולה הראשונה שטסה עם המשאף ויכלה להשתמש בו בכל מקום בלי להסתתר.
+  - ציטוט: „והפכתי לחולה הראשונה שטסה עם המכשיר ויכולתי להשתמש בו בכל מקום בלי שאני אצטרך להסתתר“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 36 · confirmed
+- **c65** הדס אבשלום סיפרה שעם המשאף צרכה רק שלוש מנות ביום והרגישה חיונית.
+  - ציטוט: „עם המכשיר, זה אחרת. קודם כול, צרכתי רק שלוש מנות ביום והרגשתי חיונית“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · שורה 37 · confirmed
+- **c34** מנכ"ל סייקי מדיקל פרי דוידסון אמר שאם אפשר לטפל במטופלים בדיוק גבוה יותר, יידרשו כמויות תרופה קטנות יותר וצפויות פחות תופעות לוואי.
+  - ציטוט: „if we can treat patients with much higher precision, lower quantities of drug will be needed, resulting in fewer side effects and an overall more effective treatment“
+  - [Jerusalem Post, Israeli researchers provide evidence microdosing cannabis relieves pain](https://www.jpost.com/health-science/israeli-researchers-provide-evidence-microdosing-cannabis-relieves-pain-633593) · שורה 36 · confirmed
+- **c30** חלק ממחברי המחקר הם עובדי סייקי מדיקל, ואחרים קיבלו ממנה תמיכה במחקר.
+  - ציטוט: „Dr. Hayon, Mrs. Ogintz, Mrs. Abalia, and Mr. Lupo are employees of Syqe Medical; Dr. Vulfsons and Prof. Eisenberg received research support from Syqe Medical.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 246 · confirmed
+- **c51** שניים ממחברי מחקר המעקב מועסקים בסייקי מדיקל, ואייזנברג מועסק בה כיועץ חיצוני.
+  - ציטוט: „J. Aviram and D. Atzmony are employed by Syqe Medical LTD. E. Eisenberg is employed by Syqe Medical Ltd as an external consultant.“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 138 · confirmed
+- **c54** מחקר האשפוז מומן על ידי סייקי מדיקל, שפיתחה את המשאף ומחזיקה בקניינו הרוחני.
+  - ציטוט: „Funding to conduct this study was provided by Syqe Medical Ltd., which developed the Syqe Inhaler device and holds its intellectual property.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 126 · confirmed
+- **c28** המחקר לא נרשם באתר ClinicalTrials.gov של ה-NIH בגלל טעות אדמיניסטרטיבית.
+  - ציטוט: „Due to an administrative error, the study was not registered at the NIH ClinicalTrail.gov website.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 35 · confirmed
+- **c29** החוקרים מציינים כמגבלה שלא נשאלו המטופלים איזה טיפול לדעתם קיבלו, ולכן אי אפשר להיות בטוחים שהעיוורון היה מלא.
+  - ציטוט: „Fourth, patients were not asked at the end of each session what treatment they felt they had received, so we cannot be sure that patients were fully blinded to treatment arms.“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 242 · confirmed
+- **c53** מחבריו מציינים שמחקר האשפוז היה ללא פלצבו ולכן יש לפרש את תוצאותיו בזהירות.
+  - ציטוט: „because no placebo was provided, results should be interpreted with caution“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 117 · confirmed
+- **c50** החוקרים מציינים שהמדגם במחקר ארוך הטווח קטן יחסית ושהיה נשירה של 19.5%.
+  - ציטוט: „First, the sample is relatively small. Second, because of the ongoing nature of the study design and the 19.5% attrition rate“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 134 · confirmed
+- **c70** במהלך המעקב נשרו 28 מטופלים (19.5%) מתוכנית התמיכה.
+  - ציטוט: „28 patients (19.5%) dropped out from the PSP for the following reasons“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 53 · confirmed
+- **c49** במחקר ארוך הטווח, 17% מהמטופלים דיווחו על אי ירידה בכאב ו-7% על החמרתו, אך בחרו להמשיך להשתמש במשאף.
+  - ציטוט: „Although 17% of the patients in the current study reported no decrease in pain intensity at the end of the titration phase and 7% reported worsening of pain, these patients elected to continue using the inhaler.“
+  - [Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/) · שורה 128 · confirmed
+- **c24** רוב תופעות הלוואי (95%) סווגו כקלות, ו-80% נחשבו קשורות להתערבות המחקרית.
+  - ציטוט: „Most of the AEs were classified as mild (95%) and were considered related to the study intervention (80%).“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 172 · confirmed
+- **c67** במינון 1.0 מ"ג נמצאה עלייה מובהקת בדופק 15 דקות אחרי השאיפה.
+  - ציטוט: „However, a significant increase in heart rate was noticed in the 1.0 mg dose 15 min following inhalation“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · שורה 228 · confirmed
+- **c56** שלושה משתתפים דיווחו על שיעול קל מיד לאחר השאיפה, שחלף מעצמו בתוך דקה.
+  - ציטוט: „Three participants reported a mild cough immediately following inhalation, which resolved spontaneously within a minute.“
+  - [Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים](https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader) · שורה 107 · confirmed
+- **c32** לפי הצהרה של פלטפורמת ההשקעות OurCrowd, המחקר מראה שהמינון היעיל האופטימלי להקלת כאב הוא 500 מיקרוגרם THC בלבד.
+  - ציטוט: „The study shows that an optimally effective dose to relieve pain is just 500 micrograms of THC.“
+  - [Jerusalem Post, Israeli researchers provide evidence microdosing cannabis relieves pain](https://www.jpost.com/health-science/israeli-researchers-provide-evidence-microdosing-cannabis-relieves-pain-633593) · שורה 28 · confirmed
+- **c48** ד"ר איתן חי-עם, יו"ר סייקי, אמר שנתוני המטופלים בישראל מראים הפחתה של כ-90% בתופעות הלוואי בהשוואה לדרכי שימוש אחרות.
+  - ציטוט: „נתוני האמת של המטופלים בישראל מראים הפחתה של כ-90% מתופעות הלוואי בהשוואה לתצורות שימוש אחרות“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · שורה 130 · confirmed
+- **c66** לפי כלכליסט, ההסכם עם פיליפ מוריס אינו נוגע לפעילות סייקי בתחום הקנאביס.
+  - ציטוט: „ההסכם עם חברת פיליפ מוריס אינו נוגע לפעילותה של חברת סאיקי מדיקל בתחום הקנאביס“
+  - [כלכליסט, כתבה על המשאף ואישור הרגולטור הקנדי](https://www.calcalist.co.il/articles/0,7340,L-3702713,00.html) · שורה 16 · confirmed
+- **c-aud-20261127-1** לפי הודעת סאיקי, שפורסמה בכלכליסט, זה האישור הראשון שנתן רגולטור בינלאומי לשיווק משאף קנאביס מדיד כמוצר רפואי.
+  - ציטוט: „זהו האישור הראשון שניתן על ידי רשות רגולטורית בינלאומית לשיווק משאף קנאביס מדיד כמוצר רפואי“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** באפריל 2021 קיבלה סאיקי מרשויות הבריאות בקנדה אישור משולב להתקן רפואי.
+  - ציטוט: „סאיקי מדיקל הישראלית קיבלה אישור Medical Device License (MDL) משולב מרשויות הבריאות הקנדיות“
+  - [כלכליסט, כתבה על סייקי מדיקל](https://www.calcalist.co.il/local_news/article/rky7vRUwO) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי כתבה שיווקית מטעם סאיקי שפורסמה ב-ynet בינואר 2022, בישראל היו אז קרוב ל-110 אלף בעלי רישיון לקנאביס רפואי.
+  - ציטוט: „מוגש מטעם סאיקי“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אותה כתבה, יותר מ-80% מהם צרכו אותו בעישון או באידוי של תפרחות.
+  - ציטוט: „יותר מ-80% מהם צורכים אותו באמצעות תפרחות בעישון או באידוי“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי כתבה שיווקית מטעם סאיקי ב-ynet, המשאף הוא תוצר של מחקרים קליניים שנערכו ברמב"ם.
+  - ציטוט: „המשאף הרפואי של סאיקי, הוא תוצר של מחקרים קליניים“
+  - [Ynet, כתבה על סייקי מדיקל והמשאף](https://www.ynet.co.il/article/hknmb0q0f) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי בחדרי חרדים, הבעיות האלה גרמו לאייזנברג לשתף פעולה עם סאיקי ולהכניס את המכשיר ב-2014 לניסוי ראשון במחלקת הכאב ברמב"ם, שבדק אם המכשיר אמין.
+  - ציטוט: „הסיבות הללו גרמו לאייזנברג לשתף פעולה עם סאיקי ולהכניס את המכשיר לניסוי במחלקת הכאב ברמב"ם ב-2014“
+  - [בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי](https://www.bhol.co.il/news/764369) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי כלכליסט, ב-2016 הסכם הרישוי של סאיקי עם פיליפ מוריס לא נגע לפעילותה בתחום הקנאביס; ביולי 2023 דווח בכלכליסט שפיליפ מוריס רוכשת את סאיקי בעסקה שעשויה להגיע ל-650 מיליון דולר.
+  - ציטוט: „פיליפ מוריס, ענקית הטבק הבינלאומית, רוכשת את סאיקי מדיקל“
+  - [Calcalist, פיליפ מוריס רוכשת את סאיקי מדיקל, 18.07.2023](https://www.calcalist.co.il/market/article/hjcpwzxq2) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** לפי וואלה, כשהחלה סופר-פארם לשווק את המשאף ב-2021, רוכשים ברשת היו זכאים להנחה של 300 שקל, ואחריה מחירו עמד על 1,650 שקל.
+  - ציטוט: „יהיו זכאים להנחה בגין המשאף בסך 300 שקל ומחירו יעמוד על סכום של 1,650 שקל“
+  - [וואלה! כלכלה, כתבה נוספת על סייקי](https://finance.walla.co.il/item/3459628) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** כשהכפילו את המינון, רמת ה-THC המרבית בדם עלתה בממוצע מ-14.3 ל-33.8 ננוגרם למ"ל.
+  - ציטוט: „14.3 ± 7.7 and 33.8 ± 25.7 ng/ml“
+  - [מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Ynet, כתבה על סייקי מדיקל והמשאף · press · https://www.ynet.co.il/article/hknmb0q0f
+- **src2** מאמר מחקר שפורסם ב-PMC, ניסוי אקראי מבוקר פלצבו במשאף Syqe, 2020 · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC7496774/
+- **src3** וואלה! כלכלה, כתבה נוספת על סייקי · press · https://finance.walla.co.il/item/3459628
+- **src4** כלכליסט, כתבה על סייקי מדיקל · press · https://www.calcalist.co.il/local_news/article/rky7vRUwO
+- **src5** Pain Reports, Long-term effectiveness and safety of medical cannabis administered through the metered-dose Syqe Inhaler, 2022 · reference · https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9116950/
+- **src6** Cambridge Core, מחקר פיילוט על משאף Syqe בחולים מאושפזים · reference · https://www.cambridge.org/core/product/0C1940413E704A7EADCB949F5F49603A/core-reader
+- **src7** Jerusalem Post, Israeli researchers provide evidence microdosing cannabis relieves pain · press · https://www.jpost.com/health-science/israeli-researchers-provide-evidence-microdosing-cannabis-relieves-pain-633593
+- **src8** כלכליסט, כתבה על המשאף ואישור הרגולטור הקנדי · press · https://www.calcalist.co.il/articles/0,7340,L-3702713,00.html
+- **src9** בחדרי חרדים, הכירו: הפיתרון המושלם לעישון קנאביס רפואי · press · https://www.bhol.co.il/news/764369
+- **src10** ice.co.il, כתבה על סייקי מדיקל · press · https://www.ice.co.il/finance/news/article/818135
+- **src9001** Calcalist, פיליפ מוריס רוכשת את סאיקי מדיקל, 18.07.2023 · press · https://www.calcalist.co.il/market/article/hjcpwzxq2
+
+## תמונות (16)
+
+- **m1** משאף של סאיקי ולצידו המחסנית העגולה שלו; על מסך המשאף מופיע המינון 500 מקג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Syqe_inhaler_and_the_cartridge.jpg · Wikimedia Commons · קרדיט: Geva Rosenthal-Kaplan (גבע רוזנטל קפלן) · רישיון: CC BY-SA 3.0
+- **m2** משאף SyqeAir ולצידו מחסנית עגולה הנושאת את השם Syqe medical; על המסך מוצג המינון 500 מקג.
+  - מקור: https://commons.wikimedia.org/wiki/File:SyqeAir_Inhaler_and_Cartridge.png · Wikimedia Commons · קרדיט: מיכל אלמוג · רישיון: CC BY-SA 4.0
+- **m8** מחלקת אשפוז תת-קרקעית בבית החולים רמב"ם בחיפה, 7.8.2006, בזמן מלחמת לבנון השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:2nd_Lebanese_War%2C_Rambam_hospital%27s_patients_relocated_to_hspital_shelter.jpg · Wikimedia Commons · קרדיט: פיוטר פליטר -צלם ביה"ח · רישיון: CC BY-SA 4.0
+- **m11** מגדל תגליות הבריאות ע"ש הלמסלי ברמב"ם, ועליו שלט עם דגל ישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:Helmsley_Tower_01.jpg · Wikimedia Commons · קרדיט: Ynhockey · רישיון: CC BY-SA 4.0
+- **m12** נשיא המדינה יצחק הרצוג מבקר מטופל בחדר אשפוז ברמב"ם, דצמבר 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Haifa%2C_December_2023_%28GPOHZ0_8056%29.jpg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m13** מבט מגבוה על בת גלים בחיפה, ובו בית החולים רמב"ם
+  - מקור: https://commons.wikimedia.org/wiki/File:Israel_-_Haifa_-_view_001.jpg · Wikimedia Commons · קרדיט: User:EdoM · רישיון: Public domain
+- **m14** תבליט של הרמב"ם, שעל שמו נקרא בית החולים, בקמפוס רמב"ם בחיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonides%2C_at_Rambam_Medical_Center.jpg · Wikimedia Commons · קרדיט: David Shay · רישיון: CC BY-SA 3.0
+- **m15** האדריכל אריה שרון מציג את דגם המבנה החדש בטקס הנחת אבן הפינה, נובמבר 1966
+  - מקור: https://commons.wikimedia.org/wiki/File:New_building_corner_stone_laying_ceremony.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0
+- **m16** טקס פתיחת בית החולים, 22.12.1938
+  - מקור: https://commons.wikimedia.org/wiki/File:Opening_ceremony_of_the_hospital_22.12.1938.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m17** הדמיית טיפול בחדר טראומה במרכז הרפואי רמב"ם
+  - מקור: https://commons.wikimedia.org/wiki/File:Practicing.JPG · Wikimedia Commons · קרדיט: hospital photographer Pioter Fliter · רישיון: CC0
+- **m18** בית החולים רמב"ם ובית הספר לרפואה בחיפה, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_Hospital_2017.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m19** מבנה בטון של בית החולים רמב"ם בחיפה, בצילום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_Hospital_Haifa.jpg · Wikimedia Commons · קרדיט: Kgiora · רישיון: CC BY-SA 3.0
+- **m20** דגם של קמפוס בית החולים רמב"ם
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_Hospital_West_Campus_Architectual_Model.jpg · Wikimedia Commons · קרדיט: המודל :ראובן גנדלמן-דגמים הצלם:אלי גרוס · רישיון: CC BY-SA 4.0
+- **m21** צוות בחליפות מגן במחלקת קורונה צבאית ברמב"ם, אוקטובר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Aviv_Kochavi_visit_to_Keter_Department%2C_October_2020._II.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m22** צוות בחליפות מגן סביב מיטת מטופל במחלקת קורונה ברמב"ם, אוקטובר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Aviv_Kochavi_visit_to_Keter_Department%2C_October_2020._III.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m23** אחות מול מסכי ניטור בעמדת מחלקה ברמב"ם, אוקטובר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Inauguration_ceremony_of_the_military_corona_wards_at_Rambam_Hospital%2C_October_2020._VI.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m3** סרט של סאיקי על עצמה: מבט אל הטכנולוגיה שהופכת צמח טבעי עם מאות חומרים פעילים למנה מדידה של אירוסול לשאיפה. · https://www.youtube.com/watch?v=45ed9NRQKD8 · Syqe Medical
+- **m4** סרט של סאיקי על עצמה: הטכנולוגיה שפיתחה למתן מינון מדויק ונמוך של קנאביס בשאיפה להפחתת כאב עצבי כרוני. · https://www.youtube.com/watch?v=P7-a2CkIaKE · Syqe Medical
+- **m5** סרט של סאיקי על עצמה: פתרון בשאיפה להפחתת כאב עצבי כרוני באמצעות קנאביס רפואי במינון מדיד. · https://www.youtube.com/watch?v=kFx_XeKqht0 · Syqe Medical
+- **m6** סרט קצר של סאיקי על עצמה: הצגת הטכנולוגיה של משאף SyqeAir אחרי עשר שנות מחקר ופיתוח. · https://www.youtube.com/watch?v=4rrt6KIZYQs · Syqe Medical
+- **m7** ד"ר ורד סימוביץ', מומחית לטיפול בכאב, מסבירה בסרטון של סאיקי למה היא ממליצה על טיפול במשאף SyqeAir. · https://www.youtube.com/watch?v=dE7wW-7aHl8 · Syqe Medical
+
+## מחלוקות (4)
+
+- כמה קנאביס יש בכל מנה?
+  - מחקר האשפוז: 16.0 ± 0.5 מ"ג פרחי קנאביס מגורענים ‹c40›
+  - מחקר המעקב ארוך הטווח: 13.5 ± 0.9 מ"ג פרחי קנאביס בדרגה פרמצבטית ‹c41›
+- כמה מנות יש במחסנית?
+  - מחקר האשפוז: 18 מנות ‹c37›
+  - מחקר המעקב ארוך הטווח: 60 מנות ‹c38›
+- מה המינון הטוב ביותר לכאב?
+  - לפי הצהרה של OurCrowd: 500 מיקרוגרם THC בלבד ‹c32›
+  - לפי מאמר הניסוי: במינון 1.0 מ"ג הכאב ירד במובהק יותר מאשר במינון 0.5 מ"ג ‹c22›
+- בכמה פחתו תופעות הלוואי לעומת דרכים אחרות?
+  - מחקר המעקב: 41% לעומת 76%, ירידה של 35% ‹c46›
+  - ד"ר איתן חי-עם, יו"ר סאיקי: ירידה של כ-90% לפי נתוני המטופלים בישראל ‹c48›
+
+## מה לא נמצא
+
+- לפי כלכליסט, ב-2016 הסכם הרישוי של סאיקי עם פיליפ מוריס לא נגע לפעילותה בתחום הקנאביס; ביולי 2023 דווח בכלכליסט שפיליפ מוריס רוכשת את סאיקי בעסקה שעשויה להגיע ל-650 מיליון דולר.
+
+## הערות מהדרך
+
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://bedrocan.com/metered-dose-inhaler-enables-precise-cannabis-treatment
+- המקור לא נפתח בהורדה: https://finance.walla.co.il/item/3497927
+- מחלוקת שנרשמה במחקר: רוב המחקרים קטנים ובחלקם החברה מעורבת או תומכת, ולכן קשה להפריד בין עדויות לטענות שיווק
+- מחלוקת שנרשמה במחקר: המקורות העיתונאיים בעברית חלקם ישנים (2016–2018) ולא ברור מהם הסטטוס הרגולטורי העדכני, למשל בארה"ב או בסל הבריאות
+- מחלוקת שנרשמה במחקר: הכותרת קובעת שהמשאף הוא הראשון בעולם: תיאור זה נשען בעיקר על הצהרות החברה ועל האישור הקנדי כ'ראשון' למשאף קנאביס מדיד, ויש מכשירים אחרים עם מינון מדוד

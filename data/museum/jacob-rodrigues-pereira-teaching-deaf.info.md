@@ -1,0 +1,337 @@
+# דף מידע: יעקב רודריגס פריירה, בן למרנוסים, לימד חירשים לדבר והציג את שיטתו לפני מלך צרפת
+
+`jacob-rodrigues-pereira-teaching-deaf` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c1** לפי האנציקלופדיה היהודית (1906), יעקב רודריגס פריירה היה המורה הראשון לחירשים בצרפת; הוא נולד בברלנגה שבספרד ב-11 באפריל 1715 ונפטר בפריז ב-15 בספטמבר 1780.
+  - ציטוט: „First teacher of deaf-mutes in France; born at Berlanga, Spain, April 11, 1715; died at Paris Sept. 15, 1780.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c67** לפי JTA, פריירה היה בן למרנוסים שברח מפורטוגל ב-1741 כדי לחיות בגלוי כיהודי בצרפת.
+  - ציטוט: „The son of Marranos, he fled Portugal in 1741 to live openly as a Jew in France.“
+  - [JTA](https://jta.org/?p=1801110) · שורה 10 · confirmed
+- **c9** לפי Jewish Currents, לפריירה הייתה אחות חירשת-אילמת, ובכדי לתקשר איתה המציא סימנים למספרים ולפיסוק.
+  - ציטוט: „Péreire had a deaf and mute sister. To communicate with her, he formulated signs for numbers and punctuation.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c13** לפי Jewish Currents, ב-1746 לימד פריירה בשיטת איות האצבעות (דקטילולוגיה) לדבר את בנה החירש-אילם של משפחה צרפתית עשירה.
+  - ציטוט: „In 1746, he used his method of finger-spelling (dactylology) to teach the deaf and mute son of a wealthy French family to speak“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c23** לפי האנציקלופדיה היהודית, ב-1749 הציג פריירה את שיטתו בזיכרון לפני האקדמיה המלכותית למדעים בפריז.
+  - ציטוט: „In 1749 he set forth his system in a memoir before the Royal Academy of Sciences at Paris.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c28** לפי האנציקלופדיה היהודית, בשנה שלאחר מכן העניק לואי ה-15 לפריירה 800 לירות כאות הערכה.
+  - ציטוט: „In the following year Louis XV. granted him 800 pounds as a mark of esteem.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c11** לפי הרלן ליין, בבורדו פתח פריירה בית ספר קטן והחל ללמד דיבור את תלמידו החירש הראשון, אחותו.
+  - ציטוט: „Pereire opened a little school and set to work to teach speech to his first deaf pupil—his sister.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 29 · confirmed
+- **c16** לפי הרלן ליין, באבטיה בנורמנדי מצא פריירה נער נבון בן שמונה עשרה, בנו של ד'טביני, שידע לקרוא, לכתוב ולסמן אך לא לדבר.
+  - ציטוט: „Pereire, however, went to the abbey, where he found an intelligent eighteen-year-old who could read, write, and sign, but not speak“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 34 · confirmed
+- **c24** לפי הרלן ליין, כשנה אחרי שובו לנורמנדי בתחילת 1748 הביא פריירה את תלמידו לפריז והציג אותו לפני גוף המלומדים היוקרתי ביותר בצרפת, האקדמיה למדעים.
+  - ציטוט: „A year later, Pereire took his pupil to Paris to live,46 and within a month had arranged to display him not before some provincial academy but before the most prestigious scholarly body in the land“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 37 · confirmed
+- **c33** לפי הרלן ליין, אף אחד מתלמידיו המאוחרים של פריירה לא היה מזהיר כמו סבורו, שהפך לדובר נלהב של שיטתו.
+  - ציטוט: „none would prove as brilliant as Saboureux, who became his outspoken exponent“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 50 · confirmed
+- **c35** לפי הרלן ליין, מארי מרואה הייתה אילמת ומסמנת כשהגיעה לפריירה, ובמהלך שנותיה אצלו למדה לדבר רהוט, לכתוב מכתבים נכונים ולקרוא בקלות.
+  - ציטוט: „When she came to Pereire, Marie Marois was mute, a signer. In the course of her years with him she came to speak fluently, to compose letters correctly, to read easily.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 25 · confirmed
+- **c43** לפי הרלן ליין, תלמידו השני של פריירה היה אהרון בומרין, שוליית חייט בן שלוש עשרה שנולד חירש עמוק.
+  - ציטוט: „His name was Aaron Beaumarin, apprentice tailor, age thirteen; he was born profoundly deaf.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 30 · confirmed
+- **c65** לפי אתר JDCC, פריירה הונצח במטבע פורטוגלי מ-1981 לרגל שנת האו"ם הבינלאומית לאנשים עם מוגבלות.
+  - ציטוט: „He was commemorated on a 1981 International Year of Disabled Persons (IYDP) coin from Portugal.“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 11 · confirmed
+- **c3** לפי אנציקלופדיה יודאיקה, פריירה נולד למשפחת מרנוסים בברלנגה שבספרד.
+  - ציטוט: „Péreire was born into a Marrano family in Berlanga, Spain.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, פריירה עצמו הוטבל בשם פרנסיסקו אנטוניו רודריגס, ובשם זה חתם מאוחר יותר על חוברות מסוימות בספרד.
+  - ציטוט: „Jacob himself was baptized with the name of Francisco Antonio Rodrigues, which he later signed to certain pamphlets in Spain.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c6** לפי האנציקלופדיה היהודית, אחרי מות האב ברחה האם עם בנה מפורטוגל כדי להימנע מהאשמה שחזרה לכפירה, וסביב 1741 השתקעה בבורדו.
+  - ציטוט: „his mother fled with her son from Portugal to escape the charge that she had relapsed into heresy, and about 1741 she settled at Bordeaux.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c42** לפי הרלן ליין, ב-1741 הגיעה משפחת פריירה לבטחה בבורדו שבצרפת, שם הותר למושבת מרנוסים גדולה לחיות בגלוי ולהחזיק בזכויות מלאות תמורת תשלום של 110,000 ליברות לכתר.
+  - ציטוט: „Finally, in 1741, they reached safety in France, in Bordeaux, where a large colony of Marranos was allowed to live openly and enjoy full rights on payment to the crown of 110, 000 livres“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 29 · confirmed
+- **c26** לפי הרלן ליין, בעידן הנאורות חירשים נחשבו כמי שאין להם שפה, ולכן היוו מבוכה להגדרת האדם כיצור בעל שפה.
+  - ציטוט: „Deaf children and wild children were, however, an embarrassment for this definition of man, since the deaf were thought to have no language“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 39 · confirmed
+- **c77** לפי JTA, התלמוד קבע שחירשים יהודים נכללים יחד עם מוגבלי שכל כפטורים ממצוות.
+  - ציטוט: „Deaf Jews, for example, were grouped together in the Talmud with the mentally retarded as exempted from religious obligations.“
+  - [JTA](https://jta.org/?p=1801110) · שורה 6 · confirmed
+- **c40** לפי הרלן ליין, העניין של פריירה בחירשים, שליווה אותו בקריירת הוראה בת ארבעים וארבע שנים, התגלה לראשונה כשהיה נער בן תשע עשרה.
+  - ציטוט: „The first recorded sign of the interest in the deaf that would sustain Pereire through a teaching career of forty-four years came when he was a youth of nineteen.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 28 · confirmed
+- **c10** לפי אתר History-Computer, על פי האגדה אחת מאחיותיו של פריירה הייתה חירשת-אילמת, ובניסיון לתקשר איתה המציא סימנים למספרים ולפיסוק.
+  - ציטוט: „According to the legend, one of the sisters of Jacob-Rodrigues Pereire was deaf and dumb, and trying to communicate with her, he formulated signs for numbers and punctuation.“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 7 · confirmed
+- **c44** לפי הרלן ליין, במאה שיעורים לאורך שנה לימד פריירה את בומרין להגות את כל צלילי הדיבור הבסיסיים ועוד כמה מילים.
+  - ציטוט: „In one hundred lessons extending over a year, Pereire taught him to articulate all the basic speech sounds plus several words“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 30 · confirmed
+- **c14** לפי אתר History-Computer, פריירה לימד את הנער, בנם של בני משפחת ד'טביני העשירה, לדבר בשיטת איות האצבעות שלו, הנקראת דקטילולוגיה.
+  - ציטוט: „He taught the boy to speak through his method of finger-spelling, called dactylology.“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 8 · confirmed
+- **c20** לפי הרלן ליין, החוזה שאבי התלמיד הכתיב לפריירה היה מחמיר ובלתי נוח עד כדי כך שאף מורה לחירשים מאז לא קיבל חוזה כזה.
+  - ציטוט: „No teacher of the deaf since has ever had such a stringent and unfavorable contract.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 33 · confirmed
+- **c21** לפי הרלן ליין, אבי התלמיד חייב את פריירה לעזוב את משפחתו ולהסתגר עם הנער באבטיה, לצד הפריור.
+  - ציטוט: „he required the teacher to leave his family and closet himself with the boy at the abbey, to work alongside the prior“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 33 · confirmed
+- **c17** לפי הרלן ליין, כעבור ארבעה חודשי לימוד כינס הפריור את האקדמיה המלכותית לספרות בקאן כדי שתעיד על התקדמות התלמיד.
+  - ציטוט: „the prior convened the Royal Academy of Letters at Caen (of which he was a member) to bear witness.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 34 · confirmed
+- **c15** לפי האנציקלופדיה היהודית, אחרי עשר שנות לימוד אנטומיה ופיזיולוגיה וניסויים רבים בחירשים מלידה, קיבל פריירה ב-19 בינואר 1747 את התעודה הראשונה על עבודתו מהאקדמיה המלכותית לספרות יפה בקאן.
+  - ציטוט: „After ten years of study of anatomy and physiology and numerous experiments on congenital deaf-mutes, Pereire received on Jan. 19, 1747, the first testimonial for his labors from the Royal Academy of Belles-Lettres of Caen.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c18** לפי הרלן ליין, אחרי אחד עשר חודשים, על פי תעודה כתובה, דיבר התלמיד 1,300 מילים שהבין ומשפטים רבים.
+  - ציטוט: „The pupil continued to make progress until, after eleven months, according to a written testimonial,43 he spoke 1, 300 words that he understood, and many sentences.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 36 · confirmed
+- **c12** לפי Jewish Currents, פריירה הרחיב את האלפבית הידני של חואן פבלו בונט בהוספת 30 צורות יד, שכל אחת מהן מתאימה לצליל ולא לאות.
+  - ציטוט: „by adding 30 hand shapes, each corresponding to a sound instead of to a letter.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c38** לפי הרלן ליין, פריירה נתן שיעורים קצרים ותכופים והשתמש באלפבית אצבעות מיוחד.
+  - ציטוט: „He gave frequent short lessons, made use of a special finger alphabet.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 26 · confirmed
+- **c37** לפי הרלן ליין, פריירה היה מורה שאינו יודע ליאות: הוא צעד הלוך ושוב, הקיף את תלמידיו וסידר ידנית את איברי הדיבור שלהם.
+  - ציטוט: „Pereire was a tireless teacher; extremely animated, he strode back and forth and circled around his pupils, manually arranged their speech organs.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 26 · confirmed
+- **c46** לפי אנציקלופדיה יודאיקה, פריירה השתדל לחנך תלמידים, בלי קשר למעמדם החברתי, עד לרמת היכולת המרבית ביחס לעתידם הסביר.
+  - ציטוט: „He strove to educate pupils, regardless of their social class, to the maximum level of ability in relation to their probable future.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c25** לפי הרלן ליין, בין חברי הוועדה שמינתה האקדמיה להערכת התלמיד היה ז'ורז' בופון, שכתב אז את 'ההיסטוריה הטבעית של האדם' והכניס אליה שבח לפריירה ולשיטתו.
+  - ציטוט: „Georges Buffon, who was then writing his monumental Natural History of Man, in which he would insert praise of Pereire and his method“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 38 · confirmed
+- **c27** לפי הרלן ליין, הוועדה קבעה שאמנות הוראת הקריאה והדיבור לאילמים כפי שפריירה מימש אותה היא ממולחת, רבת תועלת לציבור וראויה לעידוד החזק ביותר.
+  - ציטוט: „In sum, the commission found that the art of teaching the mute to read and speak as Pereire practiced it was ingenious, very much in the public interest, and worthy of the strongest encouragement.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 42 · confirmed
+- **c29** לפי הרלן ליין, בפגישה עם המלך, כפי שתיאר אחי פריירה במכתב, הופעת התלמיד נמשכה יותר מחצי שעה לפני שהמלך עזב.
+  - ציטוט: „After more than a half hour, His Majesty left and many knights leaving and following the king said“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 48 · confirmed
+- **c30** לפי הרלן ליין, למחרת הוזמנו פריירה ותלמידו שוב כדי שגבירות החצר, שהדופן הביא מוורסאי מאוחר מדי, יראו את האילם המדבר.
+  - ציטוט: „They were called back the next day so that the ladies of the court, whom the Dauphin had fetched from Versailles too late to catch the performance, might see the marvel of the talking mute.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 49 · confirmed
+- **c34** לפי הרלן ליין, הוועדה מצאה שסבורו הגה בבירור את כל צלילי הצרפתית, הבין ביטויים והוראות נפוצים בכתב וקרא בקול.
+  - ציטוט: „They found that Saboureux pronounced distinctly all the sounds of French, understood many common expressions and instructions in writing, read aloud“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 53 · confirmed
+- **c36** לפי הרלן ליין, ב-1777 ביקר יוסף השני, הקיסר הרומי הקדוש, בפריז, ובין השאר ביקש להכיר את פריירה ואת תלמידתו הטובה ביותר, מארי מרואה.
+  - ציטוט: „he also asked to meet Pereire and his best pupil, and she was presented.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 19 · confirmed
+- **c39** לפי הרלן ליין, סמוך למותו הפקיד פריירה בידי מארי מרואה את שיטתו הסודית והשביע אותה לגלות אותה רק לבנו יצחק, שהיה אז ילד.
+  - ציטוט: „Pereire made Marie Marois the repository of his secret method and swore her to reveal it only to his son, Isaac, who was then a child.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 26 · confirmed
+- **c57** לפי אתר History-Computer, פריירה לקח את שיטתו אתו לקבר כשמת ב-1780.
+  - ציטוט: „Pereira took his method with him to the grave when he died in 1780.“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 10 · confirmed
+- **c59** לפי האנציקלופדיה היהודית, שיטתו של פריירה הייתה הבסיס לכל השיפורים המודרניים, והוחזרה לשימוש בדור הנוכחי של כותבי הערך.
+  - ציטוט: „His method has been the foundation for all modern improvement, and has been reintroduced during the present generation“
+  - [Jewish Encyclopedia, 'Deaf-Mutism'](https://www.jewishencyclopedia.com/articles/5017-deaf-mutism) · שורה 36 · confirmed
+- **c68** לפי JTA, בהסתמך על כתב העת The Jewish Deaf, חינוך החירשים השתפר בעשורים האחרונים במידה רבה בזכות חלוצים יהודים כמו יעקב רודריגס פריירה.
+  - ציטוט: „education of the deaf improved in recent centuries in large part because of Jewish pioneers like Jacob Rodrigues Pereira“
+  - [JTA](https://jta.org/?p=1801110) · שורה 10 · confirmed
+- **c66** לפי Jewish Currents, בעיר בורדו יש רחוב הקרוי על שמו של פריירה.
+  - ציטוט: „The city of Bordeaux has a street named in his honor.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c41** לפי הרלן ליין, פריירה ידע גם עברית, פורטוגזית, ספרדית ואיטלקית.
+  - ציטוט: „He also knew Hebrew, Portuguese, Spanish, and Italian.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 28 · confirmed
+- **c56** לפי Jewish Currents, פריירה שלט היטב בשפות עתיקות ומודרניות, בכספים, במתמטיקה ובפיזיקה, ותכנן וייצר מכונת חישוב מוקדמת.
+  - ציטוט: „Péreire was also well-versed in ancient and modern languages, in finance, and in mathematics and physics, and designed and manufactured an early calculating machine.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c55** לפי אנציקלופדיה יודאיקה, המצאה מתמטית זיכתה את פריירה בפנסיה שנתית, וב-1753 הצעותיו להגברת מהירות ספינות מפרשים זכו לאזכור לשבח.
+  - ציטוט: „A mathematical invention won him an annual pension and in 1753 his proposals for increasing the speed of sailing vessels received honorable mention.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c79** לפי אתר History-Computer, ב-1772 פרסם פריירה אוצר מילים טהיטי עבור מסעו של לואי-אנטואן דה בוגנוויל.
+  - ציטוט: „In 1772, he published a Tahitian vocabulary for Louis-Antoine de Bougainville“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 12 · confirmed
+- **c48** לפי האנציקלופדיה היהודית, ב-1760 הפכה החברה המלכותית של לונדון את פריירה לחבר, וב-1765 מונה למתורגמן המלכותי לספרדית ופורטוגזית.
+  - ציטוט: „In 1760 the Royal Society of London made Pereire a member, and in 1765 he was appointed royal interpreter for Spanish and Portuguese.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c53** לפי Jewish Currents, כדיפלומט לא רשמי הבטיח פריירה ליהודים מפורטוגל את הזכות להתיישב בצרפת ב-1777.
+  - ציטוט: „As an unofficial diplomat, he secured the right for Jews from Portugal to settle in France in 1777.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c69** לפי הרלן ליין, רק בשנים האחרונות לחייו אישר פריירה מחדש את יהדותו, למשל במשא ומתן עם הממשלה להקמת בית הקברות היהודי הראשון בצרפת.
+  - ציטוט: „It is only in the last few years of his life that we find Pereire reaffirming his Judaism, negotiating with the government, for example, to establish the first Jewish cemetery in France.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 29 · confirmed
+- **c74** לפי אתר History-Computer, ב-5 בנובמבר 1766 נשא פריירה לאישה את קרובתו מרים לופס דיאס, שהייתה אז בת 19 בלבד.
+  - ציטוט: „On 5 November 1766, Pereira married his kinswoman Miryam Lopes Dias, then only 19 years old.“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 11 · confirmed
+- **c75** לפי האנציקלופדיה היהודית, יצחק פריירה, פיננסיסט צרפתי שנולד ב-1806 בבורדו ונפטר ב-1880, היה נכדו של יעקב רודריגס פריירה.
+  - ציטוט: „French financier; born Nov. 25, 1806, at Bordeaux; died July 12, 1880, at Armanvilliers; grandson of Jacob Rodrigues Pereire.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 15 · confirmed
+- **c76** לפי האנציקלופדיה היהודית, ב-1835 בנו יצחק פריירה ואחיו אמיל את מסילת הברזל הראשונה בצרפת, מפריז לסן-ז'רמן.
+  - ציטוט: „In 1835, amid great financial difficulties, Pereire and his brother Emile built the first railway in France, that from Paris to St.-Germain“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 16 · confirmed
+- **c78** לפי אתר History-Computer, פריירה נקבר בבית הקברות דה לה וילט, ובשנת 1876 הועברו עצמותיו לבית הקברות מונמרטר.
+  - ציטוט: „was buried in Cimetière de la Villette (in 1876 his remains were transferred to the cemetery of Montmartre)“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 13 · confirmed
+- **c8** לפי האנציקלופדיה היהודית, לידתו בחו"ל, אמונתו היהודית ומידה של ביישנות פעלו כולן לרעתו.
+  - ציטוט: „His foreign birth, his Jewish faith, and a certain timidity of character, however, all conspired against Pereire“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 23 · confirmed
+- **c31** לפי הרלן ליין, הדוכס קיווה שייווצר לפריירה קתדרה בקולג' המלכותי להכשרת תלמידים, אך התוכנית לא התממשה.
+  - ציטוט: „or that a chair might be created for him at the Royal College where he could train disciples. Neither plan was realized.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 49 · confirmed
+- **c54** לפי האנציקלופדיה היהודית, ב-21 בנובמבר 1778 העביר המועצה צו שהעמיד את בית הספר לחירשים של האב דה לפה תחת חסותו של לואי ה-16, לטובת יריבו של פריירה.
+  - ציטוט: „in whose favor the council passed a decree (Nov. 21, 1778) which placed the school of deaf-mutes, founded by the abbé, under the protection of Louis XVI.“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 23 · confirmed
+- **c22** לפי הרלן ליין, אבי הנער בחר שלא למסור לפריירה את בנו, אולי מחמת העלות או החשש למסור את חינוכו ליהודי, ובמקום זאת השיג עותק של חיבורו של אמן.
+  - ציטוט: „daunted perhaps by the cost or fearful of entrusting his education to a Jew“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 32 · confirmed
+- **c71** בספרו של הרלן ליין, שנכתב בקולו של אדם חירש, פריירה מתואר כאורליסט המוביל של המאה הקודמת שאתגר את האב דה לפה.
+  - ציטוט: „Yet even as Jacob Pereire, the leading oralist of the last century, challenged the great Epée“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 8 · confirmed
+- **c72** לפי הרלן ליין, פריירה היה 'מוציא האילמים מאילמותם' הגדול ביותר, נחגג בידי מדענים ומלכים, והוא האורליסט שהניע את האב דה לפה לפרסם.
+  - ציטוט: „The greatest demutiser of them all, celebrated by scientists and kings, the oralist who provoked Epée into publishing, was Jacob Rodrigues Pereire.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 18 · confirmed
+- **c19** לפי הרלן ליין, הדיבור של התלמיד נסוג כשפריירה לא נכח לצידו, וזה לדבריו סימן היכר של חינוך אוראלי לחירשים מלידה: יש להמשיך בו ללא הפסקה או שהדיבור מתדרדר.
+  - ציטוט: „This is, alas, one of the hallmarks of the oral education of those born profoundly deaf: it must be sustained indefinitely or the speech degenerates.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 36 · confirmed
+- **c73** הרלן ליין טוען שאף אדם שנולד חירש לא החליף אי פעם דיבור באופן קבוע במקום סימנים.
+  - ציטוט: „not one person born deaf has ever permanently supplanted his sign with speech“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 8 · confirmed
+- **c70** הרלן ליין כתב באירוניה, בתיאור מורים אוראליים בכלל, שככל שהשיטה נשמרת בסוד כך יאמינו אנשים יותר בכוחה.
+  - ציטוט: „Swear your pupils to secrecy; permit no one to observe you; the more you make your method a secret, the more people will believe in its power.“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 15 · confirmed
+- **c2** לפי אתר JDCC (מתורגם מפורטוגזית), פריירה נולד בפניישה למשפחה יהודית ששורשיה בצ'אסים, והיגר לצרפת בילדותו בהנהגת הוריו.
+  - ציטוט: „Born in Peniche within a Jewish family with roots in Chacim, Macedo de Cavaleiros, emigrated to France as a child led by parents“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 4 · confirmed
+- **c4** לפי אנציקלופדיה יודאיקה, אחרי מות אביו אמו לקחה אותו לצרפת, והם חזרו ליהדות.
+  - ציטוט: „Péreire was taken by his mother to France, and they returned to Judaism.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c45** לפי אנציקלופדיה יודאיקה, פריירה לימד חירשים לתקשר בהגיית צלילים ובקריאת שפתיים ולא בשימוש בסימנים.
+  - ציטוט: „He taught deaf-mutes to communicate by articulating sounds and lip-reading rather than by the use of signs.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c47** לפי הרלן ליין, פריירה גילה מעט על שיטתו, אך ציין שהיא כללה שפת סימנים ואלפבית ידני ספרדי.
+  - ציטוט: „Pereire told little about his method but did mention that it included sign language and a Spanish manual alphabet“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · שורה 37 · confirmed
+- **c49** לפי Jewish Currents, ב-1759 הוא נעשה חבר החברה המלכותית של לונדון.
+  - ציטוט: „In 1759, he was made a member of the Royal Society of London.“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · שורה 12 · confirmed
+- **c50** לפי אנציקלופדיה יודאיקה, ב-1749 החל פריירה לשמש יועץ מתנדב של הקהילה הספרדית בפריז, וב-1761 מונה לתפקיד רשמית.
+  - ציטוט: „In 1749 he became the voluntary counselor of the Sephardi community in Paris, and in 1761 was appointed officially to the position.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c51** לפי אתר History-Computer, ב-1753 נבחר פריירה לסוכן יהודי פורטוגל בבורדו, וב-1760 לסוכן יהודי פורטוגל בפריז.
+  - ציטוט: „In 1753 Pereira was chosen for Agent of the Portuguese Jews of Bordeaux, and in 1760 for Agent of the Portuguese Jews of Paris.“
+  - [History-Computer, 'Jacob-Rodrigues Pereire'](https://history-computer.com/People/PereireBio.html) · שורה 6 · confirmed
+- **c61** לפי אתר JDCC, מחקרו 'Observations sur les sourds muets' פורסם בפריז ב-1762, נחשב לחיבור המדעי הראשון על חירשים והקנה לו קצבה שנתית מלואי ה-15.
+  - ציטוט: „published Paris in 1762, is considered the first scientific work ever written about deaf people and earned him an annuity granted by King Louis XV.“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 7 · confirmed
+- **c62** לפי אנציקלופדיה יודאיקה, החיבור 'Observations sur les Sourds et Muets' פורסם בידי האקדמיה המלכותית למדעים ב-1778.
+  - ציטוט: „Observations sur les Sourds et Muets, published by the Académie Royale des Sciences in 1778.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c32** לפי האנציקלופדיה היהודית, זיכרון על מכונת חישוב שהמציא פריירה הקנה לו ב-26 באוקטובר 1751 פנסיה שנתית של 800 לירות מהמלך.
+  - ציטוט: „A memoir read before the Academy on an arithmetical machine which he had invented brought him a pension of 800 pounds annually from the king (Oct. 26, 1751)“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · שורה 22 · confirmed
+- **c64** לפי אתר JDCC, שמו של פריירה כמעט אינו מוכר בפורטוגל, כמו שמות יהודים פורטוגזים אחרים שנאלצו לגלות.
+  - ציטוט: „Like other Portuguese Jews forced into exile, the name of Jacob Rodrigues Pereira is virtually unknown in Portugal.“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 8 · confirmed
+- **c-aud-20261128-3** Jewish Currents מתאר את פריירה כדיפלומט לא רשמי של יהודי פורטוגל בצרפת.
+  - ציטוט: „As an unofficial diplomat“
+  - [Jewish Currents, 'April 11: Teacher of the Deaf'](https://jewishcurrents.org/april-11-teacher-of-the-deaf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** בורדו, מנזר בנדיקטיני בנורמנדי, פריז
+  - ציטוט: „attending school in a Benedictine abbey in Normandy“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** האב חייב את פריירה לעזוב את משפחתו ולהסתגר עם הנער במנזר, לצד הפריור.
+  - ציטוט: „closet himself with the boy at the abbey“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** ליין מספר שהדיבור של התלמיד מהמנזר שבנורמנדי נסוג כשפריירה לא היה לצידו.
+  - ציטוט: „withdrew him from the abbey in Normandy“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** לפי הרלן ליין, במנזר בנדיקטיני בנורמנדי מצא פריירה נער בן שמונה עשרה, בנו של ד'טביני.
+  - ציטוט: „went to the abbey, where he found an intelligent eighteen-year-old“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** לפי ליין, ד'טביני, אבי תלמידו, בחר תחילה שלא למסור לפריירה את בנו, אולי בגלל העלות או מחשש למסור את חינוכו ליהודי, והשיג עותק של חיבורו של אמן; רק אחרי שנה בלי התקדמות התפשר וחתם עם פריירה על חוזה.
+  - ציטוט: „After a year, the prior reported no significant progress“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+- **c2026112813** הוא היה מחנך יהודי פורטוגזי-צרפתי,
+  - ציטוט: „Jacob Rodrigues Pereira (1715-1780), educator and researcher, Portuguese Jew of the eighteenth century,“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 3 · confirmed
+- **c2026112814** הוא היה מחנך יהודי פורטוגזי-צרפתי,
+  - ציטוט: „Péreire (Pereira), Jacob Rodrigues (1715–1780), French educator of deaf-mutes and communal leader.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c2026112815** מי: מחנך יהודי פורטוגזי-צרפתי
+  - ציטוט: „Jacob Rodrigues Pereira (1715-1780), educator and researcher, Portuguese Jew of the eighteenth century,“
+  - [JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century'](https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/) · שורה 3 · confirmed
+- **c2026112816** מי: מחנך יהודי פורטוגזי-צרפתי
+  - ציטוט: „Péreire (Pereira), Jacob Rodrigues (1715–1780), French educator of deaf-mutes and communal leader.“
+  - [Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues) · שורה 6 · confirmed
+- **c-aud-20261128-1** האנציקלופדיה היהודית: יעקב רודריגס פריירה
+  - ציטוט: „First teacher of deaf-mutes in France“
+  - [Jewish Encyclopedia, 'Pereire', 1906](https://www.jewishencyclopedia.com/articles/12022-pereire) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** הרלן ליין: הנזיר החירש אטיין דפה במנזר סן-ז'אן באמיין, שלימד גם את תלמידו של פריירה לפניו
+  - ציטוט: „the first recorded teacher of the deaf in France“
+  - [Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6](https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** Jewish Encyclopedia, 'Pereire', 1906 · reference · https://www.jewishencyclopedia.com/articles/12022-pereire
+- **src3** JTA · press · https://jta.org/?p=1801110
+- **src4** Jewish Currents, 'April 11: Teacher of the Deaf' · press · https://jewishcurrents.org/april-11-teacher-of-the-deaf
+- **src5** Harlan Lane, 'When the Mind Hears: A History of the Deaf', פרק 6 · book · https://erenow.org/common/when-mind-hears-history-of-the-deaf/6.php
+- **src6** JDCC, 'Jacob Rodrigues Pereira: a Portugal Jew in 18th Century' · organisation · https://jdcc.org/jacob-rodrigues-pereira-a-portugal-jew-in-18th-century/
+- **src7** Encyclopaedia Judaica, 'Péreire (Pereira), Jacob Rodrigues', באתר encyclopedia.com · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pereire-pereira-jacob-rodrigues
+- **src8** History-Computer, 'Jacob-Rodrigues Pereire' · press · https://history-computer.com/People/PereireBio.html
+- **src9** Jewish Encyclopedia, 'Deaf-Mutism' · reference · https://www.jewishencyclopedia.com/articles/5017-deaf-mutism
+
+## תמונות (3)
+
+- **m1** ציור שמן של גבר בפיאה לבנה ובמעיל בורדו, ולצידו ילדה שמניחה את ידיה על פניו וצווארו; הכתובת בראש הציור מציינת את יעקב רודריגס פריירה, 'המורה הראשון לחירשים-אילמים בצרפת', ובתיאור ב-Commons נאמר שהילדה היא תלמידתו מארי דרואה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacob_Rodrigue_P%C3%A9reire.JPG · Wikimedia Commons · קרדיט: Heral · רישיון: Public domain
+- **m2** ציור של גבר מבוגר בפיאה לבנה ובמעיל בורדו, וילדה מניחה את ידיה על פניו; הכתובת בראש הציור מציינת את יעקב רודריגס פריירה כמורה הראשון לחירשים-אילמים בצרפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacob_Rodrigues_Pereira.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** רישום בגרפיט ובדיו של אלפרדו רוקה גמייר, 'יעקב רודריגס פריירה מלמד חירש-אילם': גבר יושב מדבר אל נער שניצב לידו ואוחז בסנטרו, ועל הקיר מאחוריהם מצוירים סימני ידיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacob_Rodrigues_Pereira_ensinando_um_surdo-mudo%2C_Alfredo_Roque_Gameiro%2C_Casa_Roque_Gameiro_01.jpg · Wikimedia Commons · קרדיט: GualdimG · רישיון: CC BY-SA 4.0
+
+## סרטונים (3)
+
+- **m4** הנרי אברמסון מציג בסדרה 'השבוע בהיסטוריה היהודית' את יעקב רודריגס פריירה (1715–1780), מורה יהודי לחירשים-אילמים שהמציא שיטת דקטילולוגיה ללימוד תקשורת. · https://www.youtube.com/watch?v=vqlrMXJwS8M · Henry Abramson
+- **m5** סרטון מסדרת 'History Makers' של יוס תרשיש על פריירה, הפליט היהודי שבצרפת של המאה ה-18 שינה את חינוך החירשים. · https://www.youtube.com/watch?v=GnWCPMWqwVo · Yos Tarshish
+- **m6** הנרי אברמסון מתאר מפגש בין רב ידוע, החיד"א, לבין פריירה מבורדו, חלוץ החינוך לחירשים-אילמים. · https://www.youtube.com/watch?v=JQlZKCtug4c · Henry Abramson
+
+## מחלוקות (9)
+
+- איפה נולד פריירה?
+  - האנציקלופדיה היהודית ואנציקלופדיה יודאיקה: בברלנגה שבספרד ‹c1, c3›
+  - אתר JDCC: בפניישה, למשפחה יהודית ששורשיה בצ'אסים ‹c2›
+- מתי עברה המשפחה לצרפת?
+  - אתר JDCC: בילדותו, בהנהגת הוריו ‹c2›
+  - האנציקלופדיה היהודית והרלן ליין: סביב 1741, אז השתקעו בבורדו ‹c6, c42›
+- מתי חזר פריירה ליהדות?
+  - אנציקלופדיה יודאיקה: אחרי שאמו לקחה אותו לצרפת, הם חזרו ליהדות ‹c4›
+  - הרלן ליין: רק בשנים האחרונות לחייו אישר מחדש את יהדותו ‹c69›
+- האם השיטה נמנעה מסימנים?
+  - אנציקלופדיה יודאיקה: הוא לימד הגיית צלילים וקריאת שפתיים, ולא סימנים ‹c45›
+  - הרלן ליין: פריירה גילה מעט על שיטתו, אך ציין שהיא כללה שפת סימנים ואלפבית ידני ספרדי ‹c47›
+- מתי התקבל לחברה המלכותית של לונדון?
+  - האנציקלופדיה היהודית: ב-1760 ‹c48›
+  - Jewish Currents: ב-1759 ‹c49›
+- מתי התמנה לייצג את יהודי פורטוגל?
+  - אנציקלופדיה יודאיקה: יועץ מתנדב של הקהילה הספרדית בפריז מ-1749, ובתפקיד רשמי מ-1761 ‹c50›
+  - History-Computer: סוכן יהודי פורטוגל בבורדו מ-1753, ובפריז מ-1760 ‹c51›
+- מתי פורסם "Observations sur les sourds et muets"?
+  - אתר JDCC: בפריז ב-1762, ונחשב לחיבור המדעי הראשון על חירשים ‹c61›
+  - אנציקלופדיה יודאיקה: בידי האקדמיה המלכותית למדעים ב-1778 ‹c62›
+- על מה קיבל קצבה שנתית מהמלך?
+  - האנציקלופדיה היהודית ואנציקלופדיה יודאיקה: על המצאה מתמטית, זיכרון על מכונת חישוב, ב-26 באוקטובר 1751 ‹c32, c55›
+  - אתר JDCC: על מחקרו "Observations sur les sourds muets" ‹c61›
+- מי היה המורה הראשון לחירשים בצרפת?
+  - האנציקלופדיה היהודית: יעקב רודריגס פריירה ‹c-aud-20261128-1›
+  - הרלן ליין: הנזיר החירש אטיין דפה במנזר סן-ז'אן באמיין, שלימד גם את תלמידו של פריירה לפניו ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא ידוע איך בדיוק עבדה שיטתו, כי הוא גילה עליה מעט ושמר אותה בסוד
+- לפי הרלן ליין, אביו של אזי ד'טביני בחר שלא למסור לפריירה את בנו החירש, אולי מחמת העלות או החשש למסור את חינוכו ליהודי, ובמקום זאת השיג עותק של חיבורו של אמן.
+- לפי JDCC, שמו כמעט אינו מוכר בפורטוגל
+
+## הערות מהדרך
+
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://loebjewishportraits.com/biography/jacob-rodrigues-pereyra/
+- מחלוקת שנרשמה במחקר: מקום הלידה: ברלנגה שבספרד לפי רוב המקורות, או פניצ'ה שבפורטוגל לפי מקורות אחרים.
+- מחלוקת שנרשמה במחקר: הטענה שהוא 'הראשון': מקורות מייחסים את ההוראה הראשונה לחירשים לפדרו פונסה דה לאון במאה ה-16, ויש טענה שפריירה למד מהנזיר החירש אטיין דה פיי.
+- מחלוקת שנרשמה במחקר: שיטתו מבוססת על דיבור וקריאת שפתיים ולא על סימנים, והיא נבדלת משיטת הסימנים של דה לאפה. המקורות חלוקים בשאלה כמה מהאלפבית הידני הוא המציא בעצמו.
+- מחלוקת שנרשמה במחקר: פריירה נולד כנוצרי חדש, והוטבל בילדותו בכפייה. המשפחה חזרה ליהדות בבורדו בסביבות 1741, ולכן אין כאן המרה החוצה מהיהדות.

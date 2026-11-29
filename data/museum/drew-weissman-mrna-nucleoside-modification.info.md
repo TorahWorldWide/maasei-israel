@@ -1,0 +1,319 @@
+# דף מידע: דרו וייסמן וקטלין קריקו שינו את אבני הבניין של ה-mRNA, ועל זה נשענו חיסוני ה-mRNA נגד הקורונה
+
+`drew-weissman-mrna-nucleoside-modification` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c1** ועדת נובל הכריזה על הענקת פרס נובל לפיזיולוגיה או לרפואה לשנת 2023 במשותף לקטלין קריקו ולדרו וייסמן, על גילויים בנוגע לשינויים בבסיסי נוקלאוזידים שאפשרו פיתוח חיסוני mRNA יעילים נגד קוביד-19.
+  - ציטוט: „for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 9 · confirmed
+- **c7** קריקו, ביוכימאית הונגרייה, נשארה נאמנה לחזון שלה לפתח mRNA כטיפול למרות קושי לשכנע גורמים מממנים בחשיבות הפרויקט.
+  - ציטוט: „she remained true to her vision of realizing mRNA as a therapeutic despite encountering difficulties in convincing research funders of the significance of her project.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 18 · confirmed
+- **c8** וייסמן, אימונולוג, היה קולגה חדש של קריקו באוניברסיטת פנסילבניה.
+  - ציטוט: „A new colleague of Karikó at her university was the immunologist Drew Weissman.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 18 · confirmed
+- **c42** הג'רוזלם פוסט מגדיר את וייסמן כמדען יהודי-אמריקאי שתרם רבות לפיתוח חיסוני ה-mRNA.
+  - ציטוט: „Drew Weissman, a Jewish-American scientist who contributed heavily to the development of effective COVID mRNA vaccines“
+  - [Jerusalem Post, 2.10.2023](https://www.jpost.com/breaking-news/article-761306) · שורה 3 · confirmed
+- **c5** mRNA שהופק מחוץ לתא גרם לתגובות דלקתיות.
+  - ציטוט: „Moreover, in vitro-produced mRNA gave rise to inflammatory reactions.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 17 · confirmed
+- **c6** בגלל המכשולים האלה ההתלהבות מפיתוח טכנולוגיית ה-mRNA לשימוש קליני הייתה בתחילה מוגבלת.
+  - ציטוט: „Enthusiasm for developing the mRNA technology for clinical purposes was, therefore, initially limited.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 17 · confirmed
+- **c18** אתר נובל מסכם כי ב-2005 גילו וייסמן וקריקו ששינויים מסוימים באבני הבניין של ה-RNA מונעים תגובות דלקתיות לא רצויות ומגבירים ייצור חלבונים רצויים.
+  - ציטוט: „In 2005, Drew Weissman and Katalin Karikó discovered that certain modifications of the building blocks of RNA prevented unwanted inflammatory reactions and increased the production of desired proteins.“
+  - [nobelprize.org, דרו וייסמן, עובדות ביוגרפיות](https://www.nobelprize.org/prizes/medicine/2023/weissman/facts/) · שורה 8 · confirmed
+- **c60** לפי אתר Penn, חיסוני פייזר/ביונטק ומודרנה השתמשו בטכנולוגיה של קריקו ווייסמן כרכיב מפתח.
+  - ציטוט: „Both Pfizer/BioNTech and Moderna utilized Karikó and Weissman’s technology as a key component of their highly effective vaccines“
+  - [Penn Institute for RNA Innovation / Penn Medicine, 2023](https://pci.upenn.edu/?p=17345) · שורה 8 · confirmed
+- **c15** לפי הוועדה, החיסונים הצילו מיליוני חיים ומנעו מחלה קשה אצל רבים נוספים, ואפשרו לחברות להיפתח ולחזור לתנאים רגילים.
+  - ציטוט: „The vaccines have saved millions of lives and prevented severe disease in many more, allowing societies to open and return to normal conditions.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 27 · confirmed
+- **c17** ב-1997 הקים וייסמן את קבוצת המחקר שלו בבית הספר לרפואה פרלמן באוניברסיטת פנסילבניה.
+  - ציטוט: „In 1997, Weissman established his research group at the Perelman School of Medicine at the University of Pennsylvania.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 35 · confirmed
+- **c11** התוצאות פורסמו ב-2005, חמש עשרה שנים לפני מגפת הקורונה.
+  - ציטוט: „These seminal results were published in 2005, fifteen years before the COVID-19 pandemic.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 21 · confirmed
+- **c3** חיסונים שבוססו על וירוסים שלמים, על חלבונים או על וקטורים דרשו תרבית תאים בקנה מידה גדול, תהליך שמגביל ייצור מהיר של חיסונים בזמן התפרצויות ומגפות.
+  - ציטוט: „This resource-intensive process limits the possibilities for rapid vaccine production in response to outbreaks and pandemics.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 14 · confirmed
+- **c4** mRNA שהופק במבחנה נחשב בלתי יציב וקשה להעברה, ולכן נדרשה פיתוח של מערכות שומנים מורכבות שיעטפו אותו.
+  - ציטוט: „In vitro transcribed mRNA was considered unstable and challenging to deliver, requiring the development of sophisticated carrier lipid systems to encapsulate the mRNA.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 17 · confirmed
+- **c19** לפי הרקע המדעי של הוועדה, לפני מגפת הקורונה לא אושר לשימוש בבני אדם אף חיסון מבוסס mRNA.
+  - ציטוט: „No mRNA-based vaccine had been approved for human use before.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 5 · confirmed
+- **c16** דרו וייסמן נולד ב-1959 בלקסינגטון, מסצ'וסטס, ארצות הברית.
+  - ציטוט: „Drew Weissman was born in 1959 in Lexington, Massachusetts, USA.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 35 · confirmed
+- **c20** וייסמן קיבל תארי MD ו-PhD באימונולוגיה ומיקרוביולוגיה מאוניברסיטת בוסטון ב-1987.
+  - ציטוט: „Weissman had received his MD and PhD degrees from Boston University in immunology and microbiology in 1987.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 25 · confirmed
+- **c21** בהמשך הדרך הצטרף וייסמן לקבוצתו של אנתוני פאוצ'י ב-NIH לפוסט-דוקטורט, שבו חקר כיצד נגיף ה-HIV מתקשר לקולטנים בתאי מערכת החיסון.
+  - ציטוט: „for a post-doctoral fellowship to investigate how the human immunodeficiency virus type 1 (HIV-1) interacts with target receptors on different types of immune cells.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 25 · confirmed
+- **c22** מטרה מרכזית של וייסמן הייתה לפתח חיסון נגד HIV-1, נגיף הגורם לזיהומים כרוניים.
+  - ציטוט: „A major goal of Weissman was to develop a vaccine against HIV-1, a virus that causes chronic infections.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 26 · confirmed
+- **c49** קריקו ווייסמן נפגשו ליד מכונת צילום בפנסילבניה בסוף שנות ה-90 (לפי אתר Penn).
+  - ציטוט: „Karikó and Weissman first met at a copy machine at Penn during the late 1990s, while waiting to make copies of scientific journal articles.“
+  - [Penn Institute for RNA Innovation / Penn Medicine, 2023](https://pci.upenn.edu/?p=17345) · שורה 7 · confirmed
+- **c50** לפי ה-JTA, השניים נפגשו בעת צילום מאמרים ב-1998 וגילו שהם עוסקים בנושאים קרובים.
+  - ציטוט: „The pair first encountered each other while photocopying research papers in 1998 and realized they were working on related topics.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 5 · confirmed
+- **c33** וייסמן סיפר ל-Scientific American שקריקו הורדה שוב ושוב בדרגה ודחקו אותה החוצה.
+  - ציטוט: „Kati [Karikó] kept getting demoted and pushed out. It was very difficult to do this research“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 17 · confirmed
+- **c32** וייסמן, לדבריו, עבד מול קושי של ספקנות ומימון, כפי שדווח ב-Scientific American: קריקו ווייסמן המשיכו לחפש פתרונות למרות מכשולים מדעיים, ספקנות וקשיי מימון.
+  - ציטוט: „Despite these scientific roadblocks, skepticism and difficulties with funding, Karikó and Weissman continued to search for solutions.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 16 · confirmed
+- **c34** וייסמן סיפר שהם ראו מוקדם את הפוטנציאל ואת חשיבות ה-RNA, וזה שמר אותם בתנועה.
+  - ציטוט: „It was very difficult to do this research, but we saw early on the potential and how important RNA was likely to be.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 17 · confirmed
+- **c9** קריקו ווייסמן הבחינו שתאים דנדריטיים מזהים mRNA שהופק במבחנה כחומר זר, מה שמוביל להפעלתם ולשחרור מולקולות איתות דלקתיות.
+  - ציטוט: „Karikó and Weissman noticed that dendritic cells recognize in vitro transcribed mRNA as a foreign substance, which leads to their activation and the release of inflammatory signaling molecules.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 20 · confirmed
+- **c10** כשהוכנסו שינויים בבסיסים ל-mRNA, התגובה הדלקתית כמעט נעלמה, ולפי הוועדה זה היה שינוי פרדיגמה בהבנת האופן שבו תאים מזהים צורות שונות של mRNA.
+  - ציטוט: „The results were striking: The inflammatory response was almost abolished when base modifications were included in the mRNA.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 21 · confirmed
+- **c23** מחקר הפריצה של 2005 הראה שרק שינויים באוראסיל (m5U, s2U ו-ψ) ביטלו את הפעלת התאים הדנדריטיים.
+  - ציטוט: „Importantly, only modifications of uridines (m5U, s2U and ψ) abolished DC activation (Figure 2).“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 30 · confirmed
+- **c35** לפי Scientific American, הצוות שינה את ה-mRNA כך שיהיה פחות דלקתי, בהחלפת אוראסיל במולקולה דומה בשם פסאודואורידין.
+  - ציטוט: „replacing uridine, one of its building block molecules, with a similar molecule called pseudouridine“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 18 · confirmed
+- **c25** לפי הוועדה, מאמר 2005 של קריקו ווייסמן זכה לתשומת לב מועטה בזמנו, אך הניח את היסוד להתפתחויות חשובות מאוד.
+  - ציטוט: „The results published by Karikó and Weissman in their seminal 2005 paper received little attention at the time“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 52 · confirmed
+- **c53** לפי בריטניקה, וייסמן וקריקו רשמו פטנט ב-2005 על RNA מותאם בנוקלאוזידים שאינו מעורר תגובה חיסונית.
+  - ציטוט: „The technology became known as non-immunogenic, nucleoside-modified RNA, which Weissman and Karikó patented in 2005.“
+  - [Encyclopaedia Britannica, דרו וייסמן](https://www.britannica.com/biography/Drew-Weissman) · שורה 19 · confirmed
+- **c12** במחקרים נוספים שפורסמו ב-2008 וב-2010 הראו קריקו ווייסמן ש-mRNA עם שינויי בסיסים מגביר באופן ניכר את ייצור החלבון בהשוואה ל-mRNA לא מותאם.
+  - ציטוט: „In further studies published in 2008 and 2010, Karikó and Weissman showed that the delivery of mRNA generated with base modifications markedly increased protein production compared to unmodified mRNA.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 23 · confirmed
+- **c36** לפי Scientific American, פותחה גם מערכת העברה יעילה יותר שמשתמשת בננו-חלקיקי שומנים כדי להגן על ה-mRNA ולסייע לו להיכנס לתאים.
+  - ציטוט: „They also developed a more efficient delivery system that used lipid nanoparticles to protect the mRNA and help it to enter cells for protein production.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 18 · confirmed
+- **c37** החל מתחילת שנות ה-2000 ערכו קריקו ווייסמן ניסויים בבעלי חיים בחיסוני mRNA נגד פתוגנים שונים, ובהם זיקה, שפעת ו-HIV.
+  - ציטוט: „Starting in the early 2000s, Karikó and Weissman conducted several animal trials with mRNA vaccines for a variety of different pathogens such as Zika, influenza and HIV.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 20 · confirmed
+- **c54** לפי בריטניקה, השניים רשמו את הטכנולוגיה ברישיון לחברות מודרנה וביונטק.
+  - ציטוט: „They successfully licensed the technology to the biotechnology companies Moderna and BioNTech.“
+  - [Encyclopaedia Britannica, דרו וייסמן](https://www.britannica.com/biography/Drew-Weissman) · שורה 20 · confirmed
+- **c38** וייסמן אמר שמרגע פרסום רצף הנגיף חלפו חודשיים עד שהמטופלים הראשונים קיבלו את החיסון.
+  - ציטוט: „It was two months from the sequence being released to the first patients getting the vaccine.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 23 · confirmed
+- **c27** בניסויי שלב 3 נמצאה יעילות גבוהה נגד קוביד-19 סימפטומטי, 95% לחיסון של פייזר/ביונטק.
+  - ציטוט: „showed that the level of protection against symptomatic COVID-19 was very high, 95% efficacy for Pfizer/BioNTech“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 45 · confirmed
+- **c28** לפי הוועדה, תופעות לוואי חמורות של שני חיסוני ה-mRNA המורשים היו נדירות ביותר.
+  - ציטוט: „shows that serious adverse effects to the two licensed mRNA vaccines were exceptionally rare“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 46 · confirmed
+- **c29** בהשוואה לחיסון של קיורווק, שהשתמש במינון נמוך יותר, התוצאות תומכות לפי הוועדה בכך ששינויי בסיסים היו קריטיים לפיתוח חיסוני mRNA במינון גבוה דיו.
+  - ציטוט: „However, the results support that the use of base-modifications in in vitro transcribed mRNA encoding the SARS-CoV-2 spike was critical for the development of mRNA-vaccines“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 49 · confirmed
+- **c30** הוועדה מציינת גם שהשוואה סופית בין חיסוני ה-mRNA מוגבלת, כי בזמן הניסוי של קיורווק כבר נפוצו זנים עמידים יותר לנטרול.
+  - ציטוט: „A definitive comparison of the different mRNA vaccines is confounded by the fact that more neutralization-resistant variants were circulating by the time Curevac ran its phase 3 trial.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 49 · confirmed
+- **c31** לפי הוועדה, קיימות גישות נוספות ל-mRNA בלי בסיסים מותאמים: בניסויים בסרטן נעשה שימוש ב-mRNA עם בסיסים לא מותאמים אך עם שינויים בזנב ה-poly(A).
+  - ציטוט: „The mRNA used in these trials used unmodified bases but included modifications to the poly(A) tail described to increase mRNA stability and translational efficiency“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 50 · confirmed
+- **c14** לפי הוועדה, ניתנו בעולם יותר מ-13 מיליארד מנות חיסון נגד קוביד-19 (מכלל סוגי החיסונים).
+  - ציטוט: „more than 13 billion COVID-19 vaccine doses have been given globally“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 27 · confirmed
+- **c61** לפי אתר Penn, המחקר של השניים שם הוביל לחיסוני mRNA מותאמים שניתנו למיליארדי אנשים בעולם.
+  - ציטוט: „played a vital role in the development of modified mRNA-based COVID-19 vaccines that have been administered to billions of individuals globally“
+  - [Penn Institute for RNA Innovation / Penn Medicine, 2023](https://pci.upenn.edu/?p=17345) · שורה 6 · confirmed
+- **c2** ההכרזה והודעת הנובל פורסמו ב-2 באוקטובר 2023; לפי אוניברסיטת פנסילבניה, נציגי קרן נובל יצרו קשר עם קריקו ווייסמן בבוקר אותו יום.
+  - ציטוט: „Nobel Foundation prize administrators reached out to Karikó and Weissman on the morning of October 02, 2023 to formally notify them of the news of their award.“
+  - [Penn Institute for RNA Innovation / Penn Medicine, 2023](https://pci.upenn.edu/?p=17345) · שורה 9 · confirmed
+- **c63** הפרס כולל 11 מיליון כתרים שוודיים (כמיליון דולר).
+  - ציטוט: „also comes with 11 million Swedish crowns (about $1 million)“
+  - [Jerusalem Post, 2.10.2023](https://www.jpost.com/breaking-news/article-761306) · שורה 4 · confirmed
+- **c64** המלך השוודי יעניק את הפרסים בטקס בשטוקהולם ב-10 בדצמבר.
+  - ציטוט: „The Swedish king will present the prizes at a ceremony in Stockholm on December 10“
+  - [Jerusalem Post, 2.10.2023](https://www.jpost.com/breaking-news/article-761306) · שורה 14 · confirmed
+- **c65** קריקו היא אחת מ-61 נשים בלבד שזכו בנובל והאישה ה-13 בלבד בפרס לפיזיולוגיה או לרפואה.
+  - ציטוט: „Karikó is one of just 61 women to become a Nobel Laureate and only the 13th woman to be awarded the Nobel Prize in Physiology or Medicine.“
+  - [Penn Institute for RNA Innovation / Penn Medicine, 2023](https://pci.upenn.edu/?p=17345) · שורה 9 · confirmed
+- **c67** לפי בריטניקה, וייסמן וקריקו זכו גם בפרס רוזנסטיל (2020), בפרס לואיזה גרוס הורוביץ (2021) ובפרס לסקר-דבייקי (2021).
+  - ציטוט: „Notably, together with Karikó, he was a recipient of the Rosenstiel Award (2020), the Louisa Gross Horwitz Prize (2021), and the Lasker-DeBakey Clinical Medical Research Award (2021).“
+  - [Encyclopaedia Britannica, דרו וייסמן](https://www.britannica.com/biography/Drew-Weissman) · שורה 24 · confirmed
+- **c66** וייסמן וקריקו נבחרו לאקדמיה הלאומית לרפואה של ארה"ב ב-2022.
+  - ציטוט: „Karikó and Weissman were elected to the National Academy of Medicine (NAM) in 2022.“
+  - [National Academy of Medicine, 2023](https://nam.edu/news-and-insights/nam-members-katalin-kariko-and-drew-weissman-receive-nobel-prize-in-medicine/) · שורה 17 · confirmed
+- **c40** קתלין נויזיל, פרופסורית לחיסונים, אמרה שהפרס הוא ניצחון לחיסונים ולפוטנציאל שלהם לקדם בריאות ושוויון.
+  - ציטוט: „The award, to me, is really a victory for vaccines and the potential for vaccines to advance health and improve equity“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 15 · confirmed
+- **c41** לפי ה-JTA/Forward, דרו וייסמן הוא מדען יהודי שזיהה את הטכנולוגיה שאפשרה את חיסוני ה-mRNA נגד קוביד-19 וזכה בפרס נובל ברפואה 2023.
+  - ציטוט: „Drew Weissman, a Jewish scientist who identified the technology that made possible the mRNA vaccines against COVID-19, has won the 2023 Nobel Prize in medicine.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 3 · confirmed
+- **c43** וייסמן הוא בן לאב יהודי ולאם לא יהודייה, וגדל בחגיגת חגי ישראל בבית, כך סיפר לשבועון Philadelphia Jewish Exponent ב-2021.
+  - ציטוט: „Weissman is the son of a Jewish father and non-Jewish mother who grew up celebrating Jewish holidays at home“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 8 · confirmed
+- **c47** וייסמן אמר ל-Exponent שהתפיסה הדתית האישית שלו אינה יהודית דווקא.
+  - ציטוט: „Drew Weissman told the Exponent that his personal religious outlook was not specifically Jewish.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 9 · confirmed
+- **c45** וייסמן ואשתו שלחו את ילדיהם לבית ספר עברי בבית כנסת קונסרבטיבי בפרוורי פילדלפיה.
+  - ציטוט: „he sent his children to Hebrew school at Temple Beth Hillel/Beth El, a Conservative synagogue in suburban Philadelphia.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 8 · confirmed
+- **c46** אשתו של וייסמן, מרי אלן, מעורבת מאוד בארגון Momentum שמקרב נשים יהודיות לישראל, והזוג תרם לארגון.
+  - ציטוט: „Mary Ellen Weissman is heavily involved in Momentum, which seeks to engage Jewish women with Israel, and together with her husband has spoken to and donated to the organization.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 8 · confirmed
+- **c48** לפי אתר Jinfo, כמעט 40% מזוכי נובל האמריקאים ברפואה היו יהודים.
+  - ציטוט: „says that nearly 40% of U.S. Nobel laureates in medicine have been Jewish.“
+  - [The Forward / JTA, 2.10.2023](https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/) · שורה 10 · confirmed
+- **c39** וייסמן מקווה שטיפול mRNA יהיה זמין לחולי אנמיה חרמשית בעוד שנה וחצי.
+  - ציטוט: „Weissman hopes that the mRNA treatment will be available to sickle cell anemia patients in a year and a half.“
+  - [Scientific American, 2.10.2023](https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/) · שורה 31 · confirmed
+- **c51** לפי ישראל נשיונל ניוז, וייסמן פגש את קריקו בחנות צילום ב-1997, והשניים שיתפו תסכול על מחסור במימון למחקר RNA למחלות נוירולוגיות.
+  - ציטוט: „He met Karikó in a photography shop in 1997, the two shared their frustration over the lack of funding for RNA research for neurological illnesses.“
+  - [Arutz Sheva / Israel National News, 2023](https://www.israelnationalnews.com/news/377765) · שורה 11 · confirmed
+- **c58** לפי הרקע המדעי של נובל, שיפור מרכזי נוסף בהעברה נעשה במעבדתו של פיטר קאליס באוניברסיטת קולומביה הבריטית, עם שומנים קטיוניים ניתנים ליינון.
+  - ציטוט: „A second major improvement was made in the lab of Pieter Cullis at the University of British Columbia with the development of ionizable cationic lipids.“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · שורה 21 · confirmed
+- **c13** שני חיסוני mRNA עם בסיסים מותאמים פותחו בקצב שיא; דווחה הגנה של כ-95%, ושניהם אושרו כבר בדצמבר 2020.
+  - ציטוט: „Protective effects of around 95% were reported, and both vaccines were approved as early as December 2020.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · שורה 25 · confirmed
+- **c59** לפי בריטניקה, חיסוני ה-mRNA הראשונים נגד SARS-CoV-2 פותחו ב-2021.
+  - ציטוט: „The team’s discoveries enabled the development in 2021 of the first mRNA vaccines, which were targeted against SARS-CoV-2“
+  - [Encyclopaedia Britannica, דרו וייסמן](https://www.britannica.com/biography/Drew-Weissman) · שורה 13 · confirmed
+- **c71** ב-2006 הם הקימו את RNARx כדי לפתח טיפולי RNA חדשים.
+  - ציטוט: „The pair founded RNARx, a company focused on developing mRNA therapeutics for a wide range of diseases, in 2006.“
+  - [ASBMB Today: The perfect storm](https://asbmb.org/asbmb-today/science/120623/the-perfect-storm) · שורה 18 · confirmed
+- **c74** ב-2021 זכה וייסמן בפרס נסיכת אסטוריאס למחקר מדעי.
+  - ציטוט: „with the 2021 Princess of Asturias Award for Technical & Scientific Research, the past 23rd June 2021.“
+  - [Princess of Asturias Foundation: Katalin Karikó and Drew Weissman, 2021 Princess of Asturias Award for Technical & Scientific Research, win the Nobel Prize of Physiology or Medicine](https://fpa.es/en/area-of-communication-and-media/press-releases/katalin-kariko-and-drew-weissman-2021-princess-of-asturias-award-for-technical-scientific-research-win-the-nobel-prize-of-physiology-or-medicine) · שורה 8 · confirmed
+- **c77** אמו לא המירה את דתה, אך הוא גדל בחגיגת כל החגים היהודיים.
+  - ציטוט: „While his mother did not convert to Judaism, he said, he grew up celebrating all the Jewish holidays.“
+  - [The Times of Israel: Drew Weissman, Katalin Karikó win Nobel in medicine for enabling mRNA COVID vaccines](https://www.timesofisrael.com/drew-weissman-katalin-kariko-win-nobel-in-medicine-for-enabling-mrna-vaccines/) · שורה 18 · confirmed
+- **c78** וייסמן מקבל דואר מעריצים מכל העולם מאנשים שמודים לו על עבודתו.
+  - ציטוט: „For months, the postcards and letters have flowed in from across the world,“
+  - [The Washington Post (via Yahoo News): A scientific hunch. Then silence. Until the world needed a lifesaving vaccine](https://www.yahoo.com/news/scientific-hunch-then-silence-until-134722502.html) · שורה 2 · confirmed
+- **c-aud-20261127-1** וייסמן וקריקו, עמיתים באוניברסיטת פנסילבניה, גילו ב-2005 ששינויים מסוימים באבני הבניין של ה-RNA מונעים תגובות דלקתיות לא רצויות, ובמחקרים מ-2008 ומ-2010 הראו שהם גם מגבירים ייצור חלבונים רצויים.
+  - ציטוט: „In further studies published in 2008 and 2010, Karikó and Weissman showed that the delivery of mRNA generated with base modifications markedly increased protein production“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023](https://www.nobelprize.org/prizes/medicine/2023/press-release/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הפטנטים היו של אוניברסיטת פנסילבניה, שהעניקה ב-2010 רישיון בלעדי לחברת mRNA RiboTherapeutics, וזו העבירה אותו לחברה הקשורה Cellscript, שחתמה ב-2017 על הסכמים עם מודרנה וביונטק.
+  - ציטוט: „In 2010, Penn followed a common practice of exclusively licensing the patent based on the original discovery“
+  - [The Philadelphia Inquirer, Research behind COVID-19 vaccines reaps close to $1 billion in royalties for Penn, 2022](https://www.inquirer.com/business/penn-covid-vaccine-technology-mrna-royalties-revenue-20220605.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי הרקע המדעי של ועדת נובל, ב-2017 דיווחו נורברט פרדי ווייסמן על תוצאות פרה-קליניות מבטיחות של חיסוני mRNA עם בסיסים מותאמים נגד נגיף הזיקה.
+  - ציטוט: „In 2017, promising pre-clinical results of mRNA-based Zika virus vaccines that used modified bases were reported by Norbert Pardi and Weissman“
+  - [nobelprize.org, מידע מדעי מתקדם, 2023](https://www.nobelprize.org/prizes/medicine/2023/advanced-information/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אתר Penn, בעת זכייתה ב-2023 הייתה קריקו אחת מ-61 נשים בלבד שזכו בנובל עד אז, והאישה ה-13 בלבד בפרס לפיזיולוגיה או לרפואה.
+  - ציטוט: „one of just 61 women“
+  - [Penn Center for Innovation, Karikó and Weissman Nobel Prize news, 10 Oct 2023](https://pci.upenn.edu/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי אוניברסיטת פנסילבניה, צוות נובל התקשר לקריקו לפנות בוקר אותו יום, אך לא הצליח להשיג את וייסמן כי היה בידיו מספר שגוי, וקריקו היא שבישרה לו.
+  - ציטוט: „Karikó told Weissman the Nobel team couldn't reach him because they had the wrong number for him.“
+  - [Penn Today, A wrong number, a cryptic message, and a big win: Nobel for Weissman and Karikó, Oct 2023](https://penntoday.upenn.edu/news/wrong-number-cryptic-message-and-big-win-nobel-weissman-kariko) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי הוושינגטון פוסט ב-2021, וייסמן קיבל במשך חודשים דואר מעריצים מכל העולם מאנשים שהודו לו על עבודתו.
+  - ציטוט: „For months, the postcards and letters have flowed in from across the world“
+  - [The Washington Post (via Yahoo News): A scientific hunch. Then silence. Until the world needed a lifesaving vaccine](https://www.yahoo.com/news/scientific-hunch-then-silence-until-134722502.html) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src1** Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 2.10.2023 · official · https://www.nobelprize.org/prizes/medicine/2023/press-release/
+- **src2** Jerusalem Post, 2.10.2023 · press · https://www.jpost.com/breaking-news/article-761306
+- **src3** nobelprize.org, דרו וייסמן, עובדות ביוגרפיות · official · https://www.nobelprize.org/prizes/medicine/2023/weissman/facts/
+- **src4** Penn Institute for RNA Innovation / Penn Medicine, 2023 · organisation · https://pci.upenn.edu/?p=17345
+- **src5** nobelprize.org, מידע מדעי מתקדם, 2023 · official · https://www.nobelprize.org/prizes/medicine/2023/advanced-information/
+- **src6** The Forward / JTA, 2.10.2023 · press · https://forward.com/fast-forward/562669/drew-weissman-jewish-immunologist-wins-nobel-prize-for-his-work-on-covid-vaccines/
+- **src7** Scientific American, 2.10.2023 · press · https://www.scientificamerican.com/article/nobel-prize-medicine-2023-mrna-vaccine-tech/
+- **src9** Encyclopaedia Britannica, דרו וייסמן · reference · https://www.britannica.com/biography/Drew-Weissman · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src10** National Academy of Medicine, 2023 · organisation · https://nam.edu/news-and-insights/nam-members-katalin-kariko-and-drew-weissman-receive-nobel-prize-in-medicine/
+- **src11** Arutz Sheva / Israel National News, 2023 · press · https://www.israelnationalnews.com/news/377765
+- **src12** ASBMB Today: The perfect storm · organisation · https://asbmb.org/asbmb-today/science/120623/the-perfect-storm
+- **src13** Princess of Asturias Foundation: Katalin Karikó and Drew Weissman, 2021 Princess of Asturias Award for Technical & Scientific Research, win the Nobel Prize of Physiology or Medicine · organisation · https://fpa.es/en/area-of-communication-and-media/press-releases/katalin-kariko-and-drew-weissman-2021-princess-of-asturias-award-for-technical-scientific-research-win-the-nobel-prize-of-physiology-or-medicine
+- **src14** The Times of Israel: Drew Weissman, Katalin Karikó win Nobel in medicine for enabling mRNA COVID vaccines · press · https://www.timesofisrael.com/drew-weissman-katalin-kariko-win-nobel-in-medicine-for-enabling-mrna-vaccines/
+- **src15** The Washington Post (via Yahoo News): A scientific hunch. Then silence. Until the world needed a lifesaving vaccine · press · https://www.yahoo.com/news/scientific-hunch-then-silence-until-134722502.html
+- **src9001** The Philadelphia Inquirer, Research behind COVID-19 vaccines reaps close to $1 billion in royalties for Penn, 2022 · press · https://www.inquirer.com/business/penn-covid-vaccine-technology-mrna-royalties-revenue-20220605.html
+- **src9002** Penn Center for Innovation, Karikó and Weissman Nobel Prize news, 10 Oct 2023 · organisation · https://pci.upenn.edu/
+- **src9003** Penn Today, A wrong number, a cryptic message, and a big win: Nobel for Weissman and Karikó, Oct 2023 · organisation · https://penntoday.upenn.edu/news/wrong-number-cryptic-message-and-big-win-nobel-weissman-kariko
+
+## תמונות (25)
+
+- **m1** דרו וייסמן יושב על במה עם מיקרופון אוזן, בסוודר כחול-חום, בכנס Nobel Week Dialogue בשטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_6.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m2** דרו וייסמן עומד על הבמה ומדבר, עם מיקרופון אוזן, בכנס Nobel Week Dialogue בשטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_4.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m3** דרו וייסמן יושב על כיסא על במה, רגל על רגל ומביט הצידה, בכנס Nobel Week Dialogue בשטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_2.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m4** תקריב של דרו וייסמן בפרופיל, יושב ומאזין על הבמה בכנס Nobel Week Dialogue.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_3.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m6** דרו וייסמן עומד על הבמה בידיים שלובות, בכנס Nobel Week Dialogue בשטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_5.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m7** תקריב של פניו של דרו וייסמן בזמן דיבור, עם מיקרופון אוזן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_%28cropped%29.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m8** תקריב של דרו וייסמן מדבר, מצולם מהצד, עם מיקרופון אוזן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_4_%28cropped%29.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m9** תקריב של פניו של דרו וייסמן, מביט אל המצלמה, עם מיקרופון אוזן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman%2C_2023_Nobel_Laureate_in_Medicine_6_%28cropped%29.jpg · Wikimedia Commons · קרדיט: John Sears · רישיון: CC BY-SA 4.0
+- **m10** דרו וייסמן משוחח עם שני צעירים באירוע קבלה, ליד יצירות אמנות על הקיר, בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_%2853390424959%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m11** דרו וייסמן מחייך בין אורחים עם כוסות שמפניה, בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_%2853390115176%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m12** קבוצת אנשים עומדת ליד עץ אשוח מקושט בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה; בתיאור התמונה מופיעים בין היתר דרו וייסמן וקטלין קריקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_%2853389192872%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m18** דרו וייסמן וקטלין קריקו הולכים יחד במסדרון; לפי התיאור, זוכי מדליית בנג'מין פרנקלין במדעי החיים לשנת 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Drew_Weissman_and_Katalin_Karik%C3%B3_Life_Science_Medalists.jpg · Wikimedia Commons · קרדיט: Thorne Media at 0:08 and 0:28, cropped, brightened · רישיון: CC BY 3.0
+- **m19** אחד הנואמים מחזיק דף ומיקרופון בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה, 2023, מול אורחים ועץ אשוח מקושט.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_%2853390303358%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m21** שבעה אנשים עומדים בשורה על רצפת פסיפס, בהם דרו וייסמן וקטלין קריקו, בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה, 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_2023_Nobel_Reception_%2853397721779%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m24** בקבוקון הדמיה עם תווית "mRNA Vaccine" על בד לבן; אינו חיסון אמיתי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Solo-mrna-vaccine-2.jpg · Wikimedia Commons · קרדיט: Spencerbdavis · רישיון: CC BY 4.0
+- **m28** בקבוקון חיסון קוביד-19 של מודרנה לצד מזרק; לפי התיאור, צולם ב-RAF אלקונברי באנגליה, 28 בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:201228-F-VS137-1002.jpg · Wikimedia Commons · קרדיט: Senior Airman Eugene Oliver · רישיון: Public domain
+- **m29** בקבוקון חיסון קוביד-19 של מודרנה מונח על אריזת הקרטון שלו, עם הנחיות האחסון בהקפאה.
+  - מקור: https://commons.wikimedia.org/wiki/File:201228-F-VS137-1009.jpg · Wikimedia Commons · קרדיט: Senior Airman Eugene Oliver · רישיון: Public domain
+- **m30** יד בכפפה מסדרת בקבוקוני חיסון של מודרנה במגש ליד מזרקים; לפי התיאור, צוותים רפואיים בבסיס אושן בדרום קוריאה, 29 בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:201229-F-WQ860-1005.jpg · Wikimedia Commons · קרדיט: Staff Sgt. Betty Chevalier · רישיון: Public domain
+- **m33** בקבוקון חיסון קוביד-19 של פייזר/ביונטק ליד מזרק; לפי התיאור, במרכז הרפואי הצבאי וולטר ריד בבת'סדה, 21 בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:201221-D-WD757-1248_%2850745582317%29_%28cropped%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Chairman of the Joint Chiefs of Staff from Washington D.C, United States · רישיון: CC BY 2.0
+- **m34** שורת בקבוקוני חיסון קוביד-19 של פייזר/ביונטק עם פקקים סגולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:201228-O-YB478-140.jpg · Wikimedia Commons · קרדיט: Mark DePass · רישיון: Public domain
+- **m36** ידיים בכפפות כחולות שואבות חיסון מבקבוקון למזרק; לפי התיאור, בית חולים של משרד הוותיקים בבאי פיינס, פלורידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:201228-O-YB478-551.jpg · Wikimedia Commons · קרדיט: Mark DePass · רישיון: Public domain
+- **m37** דלת חדר "Karikó Katalin" במחלקה לפרמקולוגיה ופרמקותרפיה באוניברסיטת סמלווייס, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:%27Karik%C3%B3_Katalin%27_L_4_Zimmer%2C_Nagyv%C3%A1radplatz_4%2C_2024_J%C3%B3zsefv%C3%A1ros.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m39** קטלין קריקו עומדת ליד פסל הארד של אלברט סנט-גיורגי באוניברסיטת סגד, 21 במאי 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karik%C3%B3_Katalin.jpg · Wikimedia Commons · קרדיט: Szegedi Tudományegyetem · רישיון: CC BY-SA 4.0
+- **m40** תקריב של קטלין קריקו בצעיף אדום בקבלת זוכי נובל האמריקאים בשגרירות ארצות הברית בשוודיה, 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_at_the_United_States_Embassy_Sweden%2C_2023_Nobel_Reception_%28cropped%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m41** קטלין קריקו מצולמת בדיוקן, ראשה נשען על ידה ורקע שחור, 2024, צילום כריסטופר מישל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m13** ראיון הטלפון הראשון עם דרו וייסמן, מערוץ פרס נובל, עם תגובתו לאחר ששותפתו קטלין קריקו התקשרה לבשר לו על הזכייה. · https://www.youtube.com/watch?v=3kdvi6TmKDw · Nobel Prize
+- **m14** ראיון רשמי של פרס נובל עם דרו וייסמן, זוכה פרס נובל לפיזיולוגיה או לרפואה 2023, שהוקלט בשטוקהולם. · https://www.youtube.com/watch?v=F71WwJxucT0 · Nobel Prize
+- **m15** הרצאת הפרס של דרו וייסמן בנושא טיפולי mRNA-LNP עם נוקלאוזידים מותאמים, מערוץ פרס נובל. · https://www.youtube.com/watch?v=XQDzAfe7qAs · Nobel Prize
+- **m16** סרטון של Penn Medicine, בית הספר לרפואה שבו עבד וייסמן, על סיפורם של קריקו ווייסמן כחלוצי חיסוני ה-mRNA. · https://www.youtube.com/watch?v=-3x4IMdeFdI · Penn Medicine
+- **m17** הרצאת TEDxPenn של דרו וייסמן על המזל במחקר מדעי ועל טכנולוגיית ה-mRNA, עם סיפור מכונת הצילום. · https://www.youtube.com/watch?v=t4q-rjWX2SA · TEDx Talks
+
+## מחלוקות (2)
+
+- מתי ואיפה נפגשו קריקו ווייסמן לראשונה?
+  - אתר Penn: ליד מכונת צילום בפנסילבניה, בסוף שנות ה-90 ‹c49›
+  - ה-JTA: בזמן צילום מאמרים, ב-1998 ‹c50›
+  - ישראל נשיונל ניוז: בחנות צילום, ב-1997, כשהשניים שיתפו תסכול על מחסור במימון למחקר RNA למחלות נוירולוגיות ‹c51›
+- מתי פותחו או אושרו חיסוני ה-mRNA הראשונים נגד קוביד-19?
+  - ועדת נובל: שני חיסוני mRNA עם בסיסים מותאמים אושרו כבר בדצמבר 2020 ‹c13›
+  - בריטניקה: חיסוני ה-mRNA הראשונים נגד SARS-CoV-2 פותחו ב-2021 ‹c59›
+
+## מה לא נמצא
+
+- הדף לא יודע כמה ממנות החיסון שניתנו בעולם היו של חיסוני mRNA, כי המספר שבידינו כולל את כל סוגי החיסונים
+- הדף לא יודע אם טיפול ה-mRNA לחולי אנמיה חרמשית אכן הגיע לחולים
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: וייסמן אמר ל-Philadelphia Jewish Exponent שהשקפתו הדתית אינה יהודית דווקא; הוא יהודי מצד האב והאם לא התגיירה.
+- מחלוקת שנרשמה במחקר: יש מחלוקת על חלקם היחסי של וייסמן וקריקו בגילוי, ועל תרומת חוקרים אחרים ושל החברות מודרנה ו-BioNTech להפיכתו לחיסון.
+- מחלוקת שנרשמה במחקר: הרקע היהודי מופיע בעיקר בעיתונות היהודית; וייסמן הוא אמריקאי ולא ישראלי.

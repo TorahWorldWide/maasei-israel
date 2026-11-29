@@ -1,0 +1,300 @@
+# דף מידע: HIAS נוסד בניו יורק כדי לעזור לפליטים יהודים, והיום עוזר לפליטים מכל דת ולאום
+
+`hias-jewish-refugee-aid-all-faiths` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c6** HIAS מגדירה את עצמה ארגון הומניטרי יהודי בינלאומי שהתמודד עם אתגרים קשים רבים העומדים בפני עקורים לאורך תולדותיה.
+  - ציטוט: „We’re an international Jewish humanitarian organization that has confronted and overcome many formidable challenges facing displaced people throughout our history.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 32 · confirmed
+- **c7** לפי HIAS, הקהילה היהודית ייסדה את הארגון בשנות ה-80 של המאה ה-19 בעיר ניו יורק, שער ההגירה לאמריקה.
+  - ציטוט: „In the 1880s, the Jewish community founded HIAS (originally the Hebrew Immigrant Aid Society) in New York City, the immigrant gateway to America.“
+  - [HIAS, Who We Are](https://hias.org/who/) · שורה 10 · confirmed
+- **c8** לפי הערכת HIAS, היא סייעה ליותר מ-4.5 מיליון בני אדם להימלט מרדיפות.
+  - ציטוט: „HIAS estimates that it has helped more than 4.5 million people escape persecution.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 9 · confirmed
+- **c2** לפי HIAS, כיום היא מסייעת לפליטים ולעקורים ברחבי העולם בלי קשר לדתם, ללאומיותם או למוצאם האתני.
+  - ציטוט: „HIAS now helps refugees and displaced people around the world, regardless of their religion, nationality, or ethnicity.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 3 · confirmed
+- **c3** לפי HIAS, דרך הפעולה שלה היא לסייע לפליטים לא משום שהם יהודים אלא משום ש-HIAS היא יהודית.
+  - ציטוט: „This became HIAS’ way of working; assisting refugees not because they are Jewish, but because HIAS is Jewish.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 21 · confirmed
+- **c49** לפי HIAS, רשת ההושבה שלה בארצות הברית כוללת 30 אזורי מטרופולין, ויותר מ-475 בתי כנסת ברשת שלה.
+  - ציטוט: „In the United States, our refugee resettlement network grew to include 30 metropolitan areas across the country.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 29 · confirmed
+- **c10** לפי אנציקלופדיית השואה, HIAS נוסדה בניו יורק, בלואר איסט סייד של מנהטן, ב-1881.
+  - ציטוט: „HIAS has been one of the most influential aid organizations for immigrants and refugees since its founding in New York City, on the Lower East Side of Manhattan, in 1881.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 9 · confirmed
+- **c17** לפי הטפילד, ב-1881 נרצח הצאר אלכסנדר השני, דבר שהוביל לגל אנטישמיות ולהגירת יהודים רבים לארצות הברית.
+  - ציטוט: „1881 was also the year that Russia's Tsar Alexander II was assassinated, which led to a surge of anti-semitism and resulted in many Jews crossing the Atlantic“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · שורה 4 · confirmed
+- **c16** לפי יודאיקה, הארגון נוסד בניו יורק ב-1881 כאשר ועדה זמנית לסיוע למהגרים רוסים, שנועדה לעזור ליהודים הנמלטים מרוסיה הצארית, הקימה את האגודה העברית לסיוע למהגרים.
+  - ציטוט: „hias was founded in New York City in 1881, when the Russian Emigrant Relief Committee, a temporary body established to help Jews escaping Czarist Russia“
+  - [Encyclopedia.com, Hebrew Immigrant Aid Society](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hebrew-immigrant-aid-society) · שורה 6 · confirmed
+- **c69** לפי HIAS, ב-1902 התכנסו אנשי קהילה בחנות בלואר איסט סייד והקימו קבוצה שנודעה בהמשך בשם Hebrew Immigrant Aid Society.
+  - ציטוט: „In 1902, community members gathered in a shop on the Lower East Side and started a group that would come to be known as the Hebrew Immigrant Aid Society.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 6 · confirmed
+- **c14** לפי מרכז ההיסטוריה היהודית, ב-3 בדצמבר 1902 אורגנה אגודת עזרה הדדית בחנותו של מקס מאיירסון, ושמה שונה במהרה ל-Hebrew Immigrant Aid Society.
+  - ציטוט: „was organized in the store of Max Meyerson. The name was soon changed to Hebrew Immigrant Aid Society, known as HIAS“
+  - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · שורה 40 · confirmed
+- **c11** לפי HIAS, הארגון התאגד רשמית כ-Hebrew Immigrant Aid Society ב-1903, כהמשך לארגונים קודמים שפעלו בשנות ה-80 וה-90 של המאה ה-19.
+  - ציטוט: „Though the organization was formally incorporated as the Hebrew Immigrant Aid Society in 1903, that founding moment represented a continuation of several predecessor organizations“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 4 · confirmed
+- **c68** לפי HIAS, ב-1904 הוקמה לשכה באליס איילנד שסייעה לבאים חדשים בתרגום, בבדיקות רפואיות ובמניעת גירושים.
+  - ציטוט: „Organizers set up a bureau on Ellis Island in 1904 to assist new arrivals, providing translation services, guiding immigrants through medical screenings“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 7 · confirmed
+- **c62** לפי מרכז ההיסטוריה היהודית, בסביבות 1910 פתחה HIAS מטבח כשר באליס איילנד.
+  - ציטוט: „Circa 1910, HIAS opens kosher kitchen on Ellis Island.“
+  - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · שורה 49 · confirmed
+- **c63** לפי הטפילד, ב-1911 הקימה HIAS מטבח כשר באליס איילנד, שהחזיקה לאורך תולדותיה.
+  - ציטוט: „So, in 1911, HIAS set up a kosher kitchen on Ellis Island, which it maintained throughout its history.“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · שורה 6 · confirmed
+- **c23** לפי אנציקלופדיית השואה, HIAS פגשה ספינות פליטים בנמלי הכניסה לארצות הברית וסייעה למי שחיפשו קרובים או חברים.
+  - ציטוט: „HIAS met their ships at ports of entry and assisted those who were seeking relatives or friends.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 17 · confirmed
+- **c64** לפי הטפילד, HIAS סייעה לכולם בלי קשר ללאום או לדת בקרב ניצולי הטיטניק.
+  - ציטוט: „Of course, HIAS helped everyone regardless of their nationality or faith.“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · שורה 10 · confirmed
+- **c18** לפי HIAS, חוק המכסות החירום של 1921 וחוק המוצא הלאומי של 1924 גרמו לכך שרק מעט פליטים יהודים התקבלו לארצות הברית.
+  - ציטוט: „Because of the Emergency Quota Act of 1921 and the subsequent National Origins Act of 1924, few Jewish refugees were admitted to the United States.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 9 · confirmed
+- **c19** לפי HIAS, בתגובה למכסות היא החליטה לפעול בשותפות עם ארגונים נוספים כדי להקים זרוע אירופית בשם HICEM.
+  - ציטוט: „HIAS made the bold decision to work in partnership with several other organizations to open a European arm, known as HICEM“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 10 · confirmed
+- **c26** לפי אנציקלופדיית השואה, בקיץ 1943 השיקה HIAS תוכנית רישום קרובי פליטים שסייעה לאמריקנים לברר את גורל קרוביהם.
+  - ציטוט: „in summer 1943, as mass murder of Europe’s Jews continued at a rapid pace, HIAS launched a “Refugee Relative Registration” program.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 18 · confirmed
+- **c27** לפי HIAS, לאחר המלחמה היא סייעה בפינוי מחנות העקורים באירופה ובהשבת כ-150,000 איש ל-330 קהילות.
+  - ציטוט: „After the war, HIAS was instrumental in evacuating the Displaced Persons camps in Europe and aiding in the resettlement of some 150,000 people to 330 communities“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 11 · confirmed
+- **c28** לפי אנציקלופדיית השואה, בשנים שלאחר מלחמת העולם השנייה HIAS השיבה יותר מ-150,000 עקורים בארצות הברית, קנדה, אוסטרליה ודרום אמריקה.
+  - ציטוט: „HIAS resettled more than 150,000 displaced persons in the United States, Canada, Australia, and South America.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 21 · confirmed
+- **c30** לפי HIAS, ב-24 באוגוסט 1954 התמזגה HIAS עם USNA ועם שירות ההגירה של הג'וינט כדי למנוע כפילות במאמצי הקהילה היהודית.
+  - ציטוט: „On August 24, 1954, seeking to avoid duplication within the Jewish community’s efforts for displaced persons, HIAS, the United Service for New Americans (USNA)“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 13 · confirmed
+- **c31** לפי HIAS, ב-1965, בזכות שדולה חזקה שלה ושל אחרים, החליפו המחוקקים האמריקנים את חוק המוצא הלאומי בחקיקה חדשה.
+  - ציטוט: „In 1965, thanks to the strong advocacy of HIAS and others, U.S. lawmakers replaced the National Origins Act with new legislation“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 14 · confirmed
+- **c32** לפי מרכז ההיסטוריה היהודית, ב-1975, לבקשת מחלקת המדינה, מצאה HIAS בית חדש ל-3,600 פליטים בדרום־מזרח אסיה ב-150 קהילות ב-38 מדינות.
+  - ציטוט: „That year, HIAS found new homes for 3,600 in 150 communities in 38 states.“
+  - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · שורה 152 · confirmed
+- **c34** לפי HIAS, למעלה מ-400,000 יהודי ברית המועצות לשעבר היגרו בסיועה דרך וינה ורומא.
+  - ציטוט: „with over 400,000 migrating with HIAS assistance through Vienna and Rome to the United States, Canada, Australia, New Zealand, and elsewhere.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 17 · confirmed
+- **c38** לפי HIAS, ב-1977 היא סייעה בפינוי יהודי אתיופיה, שהגיע לשיאו בכמה גשרים אוויריים דרמטיים לישראל.
+  - ציטוט: „In 1977, HIAS helped evacuate the Jews of Ethiopia, which culminated in several dramatic airlifts to Israel.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 15 · confirmed
+- **c4** על פי אנציקלופדיית השואה, נאמר: פעם קיבלנו פליטים בגלל שהיו יהודים, והיום HIAS מקבלת פליטים בגלל שאנחנו יהודים.
+  - ציטוט: „We used to welcome refugees because they were Jewish. Today HIAS welcomes refugees because we are Jewish.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 25 · confirmed
+- **c39** לפי הטפילד, עד ראשית המאה ה-21 הוסרו מגבלות על יהודים והוקמה מדינת ישראל, ולכן HIAS יכלה לעבוד עם נציבות הפליטים ושותפים אחרים להגנה על כל בני האדם בלי קשר לאתניות או לדת.
+  - ציטוט: „These developments freed HIAS to work with UNHCR and other partners to protect all members of humanity, regardless of their ethnicity or religion.“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · שורה 13 · confirmed
+- **c66** לפי HIAS, משימתה היא לספק שירותים חיוניים לפליטים ולמבקשי מקלט ולקדם את זכויותיהם, תוך הישענות על ערכים והיסטוריה יהודיים.
+  - ציטוט: „Drawing on our Jewish values and history, and working with host communities, HIAS provides vital services to refugees, asylum seekers, and other forcibly displaced and stateless persons around the world“
+  - [HIAS, Who We Are](https://hias.org/who/) · שורה 8 · confirmed
+- **c43** לפי HIAS, ב-2003 היא פתחה משרד באקוואדור והתרחבה לאמריקה הלטינית ולקריביים בעקבות משבר הפליטים שגרם הסכסוך בקולומביה.
+  - ציטוט: „In 2003, HIAS expanded into the Latin American and Caribbean region with the opening of its office in Ecuador“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 22 · confirmed
+- **c44** לפי HIAS, ב-2005 היא הרחיבה את פעילותה לצ'אד בתגובה לרצח העם בדארפור, ובמשך שני עשורים סייעה למאות אלפי פליטים.
+  - ציטוט: „In 2005, HIAS expanded its operations to Chad in response to the genocide in Darfur in neighboring Sudan.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 23 · confirmed
+- **c45** לפי HIAS, ב-2016 היא פתחה משרד באי לסבוס ביוון כדי לענות על צורכי פליטים בעקבות מלחמת האזרחים בסוריה.
+  - ציטוט: „HIAS opened an office on the island of Lesvos in Greece in 2016 to respond to the needs of refugees.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 24 · confirmed
+- **c46** לפי HIAS, בעקבות נפילת קאבול באוגוסט 2021 והפלישה הרוסית לאוקראינה בפברואר 2022 היא גייסה את רשתותיה כדי להושיב אפגנים ולספק סיוע הומניטרי לפליטים אוקראינים.
+  - ציטוט: „mobilizing its national and international networks to resettle Afghans and provide humanitarian aid to refugees from Ukraine in several neighboring countries“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 26 · confirmed
+- **c48** לפי HIAS, בעקבות ההתקפה ב-7 באוקטובר 2023 והמלחמה בעזה גייסה HIAS ישראל תמיכה למאות אלפי עקורים, כולל הגנה חירום, מחסה, סיוע כספי וטיפול נפשי.
+  - ציטוט: „HIAS Israel mobilized to support hundreds of thousands of displaced people, providing emergency protection services, shelter access, cash assistance, food and household items, and mental health care.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 28 · confirmed
+- **c59** לפי יודאיקה, כ-30 אחוז מתקציב HIAS מגיעים ממחלקת המדינה האמריקנית והשאר מתרומות פרטיות.
+  - ציטוט: „Today about 30 percent of hias's budget comes from the U.S. Department of State; the remainder comes from private donations.“
+  - [Encyclopedia.com, Hebrew Immigrant Aid Society](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hebrew-immigrant-aid-society) · שורה 8 · confirmed
+- **c60** לפי אנציקלופדיית השואה, ב-2018 הייתה HIAS אחת משמונה־תשע סוכנויות שמחלקת המדינה התקשרה איתן לסיוע לפליטים: תשע סוכנויות בסך הכול.
+  - ציטוט: „In 2018, HIAS was one of nine agencies contracted by the US State Department to assist refugees.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 24 · confirmed
+- **c50** לפי HIAS, ב-2025 נותרו 117 מיליון בני אדם עקורים ברחבי העולם.
+  - ציטוט: „In 2025, 117 million people remained displaced around the world.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 30 · confirmed
+- **c54** לפי Religion News Service, כמעט 300 בתי כנסת בארצות הברית ובקנדה השתתפו בשבת הפליטים הלאומית ב-19–20 באוקטובר.
+  - ציטוט: „Nearly 300 synagogues in the U.S. and Canada took part in the Oct. 19-20 observance intended to raise awareness of the worldwide refugee crisis.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 5 · confirmed
+- **c55** לפי ביל סווארסי מ-HIAS, כ-425 קהילות חתמו על התחייבות לסייע לפליטים בדרך כלשהי.
+  - ציטוט: „said about 425 congregations signed a commitment to help refugees, one way or another.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 27 · confirmed
+- **c52** לפי אנציקלופדיית השואה, ב-27 באוקטובר 2018, אחרי שפרסם שקרים ברשתות על עבודת HIAS למען פליטים, פרסם עליון לבן רצח 11 יהודים בבית הכנסת עץ החיים.
+  - ציטוט: „On October 27, 2018, after posting lies on social media about HIAS’s work on behalf of refugees, a white supremacist murdered 11 Jewish people at the Tree of Life Synagogue in Pittsburgh, Pennsylvania.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 26 · confirmed
+- **c51** לפי HIAS, היורה שרצח 11 מתפללים בבית הכנסת עץ החיים בפיטסבורג ב-2018 תקף בפוסטים ברשת את תמיכתה של HIAS בפליטים.
+  - ציטוט: „the gunman who murdered 11 worshippers at Pittsburgh’s Tree of Life synagogue attacked HIAS’ support for refugees in online posts just before the shootings.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 25 · confirmed
+- **c53** לפי Religion News Service, בפוסטים ברשת כתב לכאורה בואורס שהוא 'מעריך' את רשימת בתי הכנסת ש-HIAS פרסמה כמשתתפים באירוע.
+  - ציטוט: „In social media posts, Bowers allegedly wrote that he “appreciated” the list of synagogues HIAS posted of congregations participating in the event.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 3 · confirmed
+- **c56** לפי Religion News Service, בואורס הואשם ב-29 סעיפים, כולל הפרעה לחופש הדת, פשע שנאה שעלול לגרור עונש מוות.
+  - ציטוט: „Bowers has been charged with 29 criminal counts, including obstructing the free exercise of religious beliefs — a hate crime, which can carry the death penalty.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 15 · confirmed
+- **c57** לפי Religion News Service, טאקר קרלסון טוען מאז 2014 לפחות שלפליטים אין זכות מוסרית לכספי מס אמריקנים ושזה 'מקומם' שקבוצות דת משתמשות בכסף פדרלי להושיבם.
+  - ציטוט: „Carlson has argued since at least 2014 that refugees “don’t have a moral right to American tax dollars” and that it’s “appalling” faith groups use federal money to resettle them.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 22 · confirmed
+- **c58** לפי Religion News Service, קבוצות כמו Refugee Resettlement Watch הקדישו שנים להתקפות על הגירה, והמרכז למען החוק הדרומי מסווג אותה כקבוצת שנאה אנטי־מוסלמית.
+  - ציטוט: „Groups such as Refugee Resettlement Watch, which runs a blog founded in 2007 that claims 6 million readers, have spent years railing against immigration.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 17 · confirmed
+- **c36** לפי יודאיקה, בשנות ה-80 היו מתיחויות בין HIAS לממשלת ישראל בשאלה אם לסייע ליהודי ברית המועצות להגר למדינות שאינן ישראל.
+  - ציטוט: „During the 1980s there were tensions between hias, representing the American Jewish community along with some of the Soviet Jewry movement's agencies, and the Israeli government“
+  - [Encyclopedia.com, Hebrew Immigrant Aid Society](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hebrew-immigrant-aid-society) · שורה 9 · confirmed
+- **c12** לפי ארכיוני HIAS, 1882 הוא תאריך ההקמה המדויק ביותר של הארגון.
+  - ציטוט: „Through our research, we determined that 1882 is the most accurate date of the organization’s founding“
+  - [Center for Jewish History blog, 14.9.2017](https://blog.cjh.org/index.php/2017/09/14/the-hebrew-immigrant-aid-society-its/) · שורה 7 · confirmed
+- **c15** לפי האגודה ההיסטורית היהודית האמריקנית, התאריכים המוקדמים (1870–1884) מתייחסים לארגונים דומים שלא היו קודמים אמיתיים של HIAS.
+  - ציטוט: „We believe these early dates, in particular 1870-1884, refer to organizations with similar names and missions as HIAS, but which were not true predecessors of HIAS.“
+  - [American Jewish Historical Society, HIAS timeline](https://ajhs.org/hias-timeline) · שורה 3 · confirmed
+- **c20** לפי HIAS, HICEM סייעה ל-250,000 גברים, נשים וילדים להימלט מרדיפות הנאצים.
+  - ציטוט: „In the years to come, HICEM would help 250,000 men, women, and children escape Nazi persecution.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 10 · confirmed
+- **c21** לפי אנציקלופדיית השואה, HIAS דיווחה ב-1944 שסייעה ל-250,000 גברים, נשים וילדים להימלט מרדיפות הנאצים.
+  - ציטוט: „In 1944, one year before the end of the war, HIAS reported that it had helped 250,000 men, women, and children escape Nazi persecution.“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 16 · confirmed
+- **c25** לפי מארק הטפילד, 22 עובדי HIAS נהרגו במהלך המלחמה במילוי תפקידם.
+  - ציטוט: „Twenty-two HIAS employees perished during the war in the line of duty.“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · שורה 11 · confirmed
+- **c67** לפי HIAS, החל בשנות ה-90 היא הרחיבה את הושבת הפליטים גם לפליטים לא יהודים מיוגוסלביה לשעבר, מזרח אפריקה, דרום־מזרח אסיה והמזרח התיכון.
+  - ציטוט: „HIAS expanded its resettlement work to include assistance to non-Jewish refugees from the former Yugoslavia, East Africa, southeast Asia, and the Middle East.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 18 · confirmed
+- **c40** לפי Religion News Service, עד ראשית המאה ה-21 משימתה העיקרית של HIAS הייתה לסייע ליהודים נזקקים.
+  - ציטוט: „Until the beginning of the 21st century, its main task had been to assist Jews in need.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · שורה 11 · confirmed
+- **c42** לפי HIAS, בשנה שלאחר פתיחת פעילותה בקניה היא יצרה את שותפותה הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע לפליטים מאוקראינה.
+  - ציטוט: „The following year, HIAS entered into its first partnership in decades with the UN High Commissioner for Refugees, to assist asylum seekers from Ukraine.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 21 · confirmed
+- **c47** לפי HIAS, מאז אפריל 2023 יותר מ-12 מיליון איש עקורים בעקבות מלחמת האזרחים בסודאן, ויותר ממיליון סודאנים חצו לצ'אד.
+  - ציטוט: „More than 12 million people have been displaced, and more than a million Sudanese have crossed into Chad.“
+  - [HIAS, Our History](https://www.hias.org/history) · שורה 27 · confirmed
+- **c86** המטרה הייתה לעזור ליהודים ממזרח אירופה שברחו מרדיפות אנטישמיות.
+  - ציטוט: „A wave of eastern European Jewish immigration began in 1881, as Russian Jews fled pogroms“
+  - [US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS](https://encyclopedia.ushmm.org/content/en/article/hias) · שורה 11 · confirmed
+- **c87** בין מקבלי הסיוע של HIAS היה סרגיי ברין, לימים ממייסדי גוגל, שהיגר בגיל שש עם משפחתו מברית המועצות לארצות הברית.
+  - ציטוט: „HIAS was one of the groups that helped Brin's family when it fled the Soviet Union 30 years ago.“
+  - [JTA: Google’s Brin gives $1 million to HIAS](https://www.jta.org/2009/10/25/lifestyle/googles-brin-gives-1-million-to-hias) · שורה 4 · confirmed
+- **c88** בין מקבלי הסיוע של HIAS היה סרגיי ברין, לימים ממייסדי גוגל, שהיגר בגיל שש עם משפחתו מברית המועצות לארצות הברית.
+  - ציטוט: „Brin was 6 when his family left in 1976.“
+  - [JTA: Google’s Brin gives $1 million to HIAS](https://www.jta.org/2009/10/25/lifestyle/googles-brin-gives-1-million-to-hias) · שורה 7 · confirmed
+- **c90** ב-1981 תפסה הליגה להגנה יהודית את המשרדים הראשיים של HIAS במנהטן.
+  - ציטוט: „Some 30 members of the Jewish Defense League took over the main offices of HIAS this afternoon“
+  - [JTA: JDL stages protests at HIAS, Jewish Agency offices claiming lack of action to rescue Falashas (9 September 1981)](https://www.jta.org/archive/jdl-stages-protests-at-hias-jewish-agency-offices-claiming-lack-of-action-to-rescue-falashas) · שורה 2 · confirmed
+- **c91** היא מחתה על "חוסר פעולה" בהצלת יהודי אתיופיה.
+  - ציטוט: „were taken to protest "lack of action" to rescue Ethiopian Jews, Falashas“
+  - [JTA: JDL stages protests at HIAS, Jewish Agency offices claiming lack of action to rescue Falashas (9 September 1981)](https://www.jta.org/archive/jdl-stages-protests-at-hias-jewish-agency-offices-claiming-lack-of-action-to-rescue-falashas) · שורה 2 · confirmed
+- **c-aud-20261127-1** לפי יודאיקה, באותה שנה הקימה בניו יורק ועדה זמנית לסיוע למהגרים רוסים את האגודה העברית לסיוע למהגרים (Hebrew Emigrant Aid Society).
+  - ציטוט: „formed the Hebrew Emigrant Aid Society“
+  - [Encyclopedia.com, Hebrew Immigrant Aid Society](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hebrew-immigrant-aid-society) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** HIAS: בהמשך לפעילותה בשנות ה-90 הרחיבה את ההושבה גם לפליטים לא יהודים
+  - ציטוט: „Continuing from its work in the 1990s, HIAS expanded its resettlement work to include assistance to non-Jewish refugees“
+  - [HIAS, Our History](https://www.hias.org/history) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** מרכז ההיסטוריה היהודית: ב-1975 יישבה HIAS פליטים מווייטנאם, קמבודיה ולאוס, ולא הייתה זו הפעם הראשונה שסייעה בהושבת לא יהודים (כבר ב-1972 עזרה לפנות אסייתים מאוגנדה)
+  - ציטוט: „While not the first time HIAS had assisted in the resettlement of non-Jews“
+  - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** Religion News Service: עד ראשית המאה ה-21, המשימה העיקרית הייתה לעזור ליהודים
+  - ציטוט: „Until the beginning of the 21st century, its main task had been to assist Jews in need.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע למבקשי מקלט באוקראינה.
+  - ציטוט: „legal and consultation assistance to refugees and asylum seekers in Ukraine“
+  - [HIAS, Moving Towards Refugee Inclusion in Ukraine](https://hias.org/?p=19843) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי אותו מקור, קבוצות כמו Refugee Resettlement Watch תוקפות הגירה כבר שנים, וה-Southern Poverty Law Center מסווג את Refugee Resettlement Watch כקבוצת שנאה אנטי־מוסלמית.
+  - ציטוט: „The Southern Poverty Law Center lists Refugee Resettlement Watch as an anti-Muslim hate group.“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** הם התיישבו ב-150 קהילות ב-38 מדינות בארצות הברית.
+  - ציטוט: „HIAS found new homes for 3,600 in 150 communities in 38 states.“
+  - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** HIAS, Our History · organisation · https://www.hias.org/history
+- **src2** HIAS, Who We Are · organisation · https://hias.org/who/
+- **src4** US Holocaust Memorial Museum, Holocaust Encyclopedia, HIAS · reference · https://encyclopedia.ushmm.org/content/en/article/hias
+- **src5** Center for Jewish History, HIAS Timeline · reference · https://libguides.cjh.org/HIAS/Timeline
+- **src6** UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011 · official · https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html
+- **src7** Encyclopedia.com, Hebrew Immigrant Aid Society · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hebrew-immigrant-aid-society
+- **src8** Religion News Service, 29.10.2018 · press · https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/
+- **src9** Center for Jewish History blog, 14.9.2017 · reference · https://blog.cjh.org/index.php/2017/09/14/the-hebrew-immigrant-aid-society-its/
+- **src10** American Jewish Historical Society, HIAS timeline · reference · https://ajhs.org/hias-timeline
+- **src11** JTA: Google’s Brin gives $1 million to HIAS · press · https://www.jta.org/2009/10/25/lifestyle/googles-brin-gives-1-million-to-hias
+- **src12** JTA: JDL stages protests at HIAS, Jewish Agency offices claiming lack of action to rescue Falashas (9 September 1981) · press · https://www.jta.org/archive/jdl-stages-protests-at-hias-jewish-agency-offices-claiming-lack-of-action-to-rescue-falashas
+- **src9001** HIAS, Moving Towards Refugee Inclusion in Ukraine · organisation · https://hias.org/?p=19843
+
+## תמונות (11)
+
+- **m1** כותרת נייר מכתבים של HIAS משנת 1925, עם שמות נושאי תפקידים וכתובת המטה בניו יורק.
+  - מקור: https://commons.wikimedia.org/wiki/File:HIAS_Hebrew_Immigrant_Aid_Society_1925.jpg · Wikimedia Commons · קרדיט: Jewish Community Bielsko Biala Poland · רישיון: CC BY-SA 4.0
+- **m2** דף עם תצלומי חברי הנהלת HIAS, מסומן 1922, ומתחת לכל תצלום שמו של האיש.
+  - מקור: https://commons.wikimedia.org/wiki/File:HIAS_Board_of_Directors_1922.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** תצלום דיוקן מודפס של הארי פישל, שמתחתיו הכיתוב "גזבר", מתוך דף הנהלת HIAS מ-1922.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harry_Fischel_1922.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** תצלום דיוקן מודפס של אדולף הלד, מתוך דף הנהלת HIAS מ-1922.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolph_Held_1922.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m11** אלכסנדר קאהן, מתוך דף הנהלת HIAS משנת 1922
+  - מקור: https://commons.wikimedia.org/wiki/File:Alexander_Kahn_1922.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m12** רחוב לאפייט בניו יורק ובו בניין ספריית אסטור, צילום מסביבות 1870
+  - מקור: https://commons.wikimedia.org/wiki/File:Astor_Library_circa_1870.jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m13** איור של אולם הקריאה בספריית אסטור בניו יורק, קוראים סביב שולחן גדול
+  - מקור: https://commons.wikimedia.org/wiki/File:Astor_Library_South_Hall.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m16** אגף של תחנת ההגירה באליס איילנד, ובמרחק קו הרקיע של ניו יורק, בין 1902 ל-1913
+  - מקור: https://commons.wikimedia.org/wiki/File:%28View_of_one_wing_of_the_Immigration_Station%2C_Ellis_Island%2C_-_%283110154450%29.jpg · Wikimedia Commons · קרדיט: New York Public Library · רישיון: No restrictions
+- **m17** מפת ניו יורק וברוקלין מ-1847, עם דרום מנהטן והנהרות סביבה
+  - מקור: https://commons.wikimedia.org/wiki/File:1847_Lower_Manhattan_map.jpg · Wikimedia Commons · קרדיט: W. Williams · רישיון: Public domain
+- **m19** אם ותשעה ילדיה בחדר באליס איילנד, בכיתוב על התצלום: Polish
+  - מקור: https://commons.wikimedia.org/wiki/File:A_Polish_mother_and_her_nine_children_%28657d7e93-155d-451f-67be-7ebd6f7b0ad7%29.jpg · Wikimedia Commons · קרדיט: NPS Photo · רישיון: Public domain
+- **m20** נציג חברה לחלוקת תנ"כים מגיש ספרים למהגרים על רציף באליס איילנד, תצלום סטריאוסקופי
+  - מקור: https://commons.wikimedia.org/wiki/File:A_representative_of_the_New_York_Bible_Society_distributing_bibles_and_religious_literature_to_the_emigrants_at_Ellis_Island%2C_New_York_City_LCCN2012646348.jpg · Wikimedia Commons · קרדיט: Underwood &amp; Underwood, copyright claimant · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m6** מארק הטפילד, נשיא HIAS, מתראיין ב-MSNBC ב-29 בינואר 2017 על איסור הפליטים של ממשל טראמפ. · https://www.youtube.com/watch?v=8Gx9XNdAMas · HIAS
+- **m7** מארק הטפילד, נשיא HIAS, מתראיין בתוכנית של טאקר קרלסון בפוקס ניוז על איסור הפליטים של ממשל טראמפ. · https://www.youtube.com/watch?v=wLyfrJ4uPkc · HIAS
+- **m8** סרט המותג של HIAS, "For the Refugee", סרט אנימציה שהוזמן עבור הארגון. · https://www.youtube.com/watch?v=B7KPBj5KFo4 · Paul Wolfe
+- **m9** טריילר של סרט של הארגון על עצמו, על שותפות בין-דתית שמסייעת לפליטים ביוון לקבל הגנה משפטית. · https://www.youtube.com/watch?v=hMRya3h6Dw0 · HIAS
+- **m10** סרט של הארגון על עצמו, על מבקשי המקלט בישראל, שרובם נכנסו דרך סיני. · https://www.youtube.com/watch?v=fxiQaMJpFfU · HIAS
+
+## מחלוקות (6)
+
+- באיזו שנה נוסדה HIAS?
+  - אנציקלופדיית השואה: ב-1881, בלואר איסט סייד ‹c10›
+  - ארכיוני HIAS: 1882 הוא התאריך המדויק ביותר ‹c12›
+  - מרכז ההיסטוריה היהודית: ב-3 בדצמבר 1902, בחנות של מקס מאיירסון ‹c14›
+  - HIAS: הקבוצה קמה ב-1902 והתאגדה רשמית ב-1903, כהמשך לארגונים משנות ה-80 וה-90 של המאה ה-19 ‹c69, c11›
+  - האגודה ההיסטורית היהודית האמריקנית: התאריכים המוקדמים (1870–1884) שייכים לארגונים דומים שלא היו קודמים אמיתיים של HIAS ‹c15›
+- כמה אנשים ניצלו בעזרת HICEM ו-HIAS בזמן השואה?
+  - HIAS: ‏HICEM עזרה ל-250,000 גברים, נשים וילדים להימלט מהנאצים ‹c20›
+  - אנציקלופדיית השואה: HIAS דיווחה ב-1944 על 250,000 ‹c21›
+- כמה עקורים עזרה HIAS ליישב אחרי מלחמת העולם השנייה?
+  - HIAS: כ-150,000 איש, ב-330 קהילות ‹c27›
+  - אנציקלופדיית השואה: יותר מ-150,000 ‹c28›
+- מתי נפתח המטבח הכשר באליס איילנד?
+  - מרכז ההיסטוריה היהודית: בסביבות 1910 ‹c62›
+  - מארק הטפילד: ב-1911 ‹c63›
+- מתי התחילה HIAS לעזור לפליטים מכל הדתות?
+  - HIAS: בהמשך לפעילותה בשנות ה-90 הרחיבה את ההושבה גם לפליטים לא יהודים מיוגוסלביה לשעבר, מזרח אפריקה, דרום־מזרח אסיה והמזרח התיכון ‹c67, c-aud-20261127-2, c-aud-20261127-3, c-aud-20261127-4›
+  - Religion News Service: עד ראשית המאה ה-21, המשימה העיקרית הייתה לעזור ליהודים ‹c40›
+- מתי התחילה HIAS לעזור לפליטים מכל הדתות?
+  - HIAS: בהמשך לפעילותה בשנות ה-90 הרחיבה את ההושבה גם לפליטים לא יהודים ‹c-aud-20261127-2›
+  - מרכז ההיסטוריה היהודית: ב-1975 יישבה HIAS פליטים מווייטנאם, קמבודיה ולאוס, ולא הייתה זו הפעם הראשונה שסייעה בהושבת לא יהודים (כבר ב-1972 עזרה לפנות אסייתים מאוגנדה) ‹c-aud-20261127-3›
+  - Religion News Service: עד ראשית המאה ה-21, המשימה העיקרית הייתה לעזור ליהודים ‹c-aud-20261127-4›
+
+## מה לא נמצא
+
+- לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע למבקשי מקלט באוקראינה.
+- לפי HIAS, מאז אפריל 2023 חצו יותר ממיליון סודאנים לצ'אד, ו-HIAS ממשיכה לספק שירותים לפליטים ברחבי המדינה.
+
+## הערות מהדרך
+
+- הערת האתר בדף: HIAS נוסד בניו יורק ב-1881 כדי לעזור ליהודים שברחו מפוגרומים ומעוני במזרח אירופה. היום אותו ארגון עוזר לפליטים בלי קשר לדת, ללאום או למוצא. בשנת 2025 קלט בארה"ב 3,729 פליטים, ובהם 1,545 מאפגניסטן. ב-2019 תבע HIAS, יחד עם שני ארגוני קליטה נוספים, את ממשל טראמפ על צו נשיאותי 13888, שנתן למדינות ולרשויות מקומיות זכות וטו על קליטת פליטים. בינואר 2020 שופט פדרלי במרילנד עצר את הצו. מהימין תוקפים את הארגון בגלל זה. ב-2024 אמר סטיב באנון, לשעבר יועץ של טראמפ, שארגונים כמו HIAS נמצאים שם כדי להחריף את "הפלישה" בגבול הדרומי. הצלת היהודים מהפוגרומים היא המעשה שבגללו הארגון באתר. הפעילות הפוליטית שלו היום שנויה במחלוקת, ואנחנו לא מאמצים אותה.
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.philanthropyroundtable.org/almanac/rescuing-refugees/
+- מחלוקת שנרשמה במחקר: תאריך ההקמה: HIAS מציג 1881, ואילו חוקרים מצביעים על ארגוני קודמים, והתאגדות רשמית ב-1902–1903 לפי חלק מהמקורות.
+- מחלוקת שנרשמה במחקר: Hebrew Emigrant Aid Society הוא ארגון נפרד שהוקם גם הוא ב-27.11.1881, ואין לבלבל בינו לבין HIAS.
+- מחלוקת שנרשמה במחקר: פיגוע פיטסבורג (2018): הרוצח הזכיר את HIAS, אבל ה-FBI לא קבע מניע יחיד, והמקורות חלוקים בכמה משקל לתת לכך.

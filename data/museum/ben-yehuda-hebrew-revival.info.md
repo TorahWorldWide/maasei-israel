@@ -1,0 +1,325 @@
+# דף מידע: אליעזר בן-יהודה הקים בית שדיבר רק עברית וחיבר מילון שהושלם ב-17 כרכים
+
+`ben-yehuda-hebrew-revival` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c4** לפי אנציקלופדיה יודאיקה, בן-יהודה היה סופר עברי ולקסיקוגרף, הנחשב בדרך כלל לאבי העברית המודרנית ולאחד ממנהיגי הציונות הפעילים הראשונים.
+  - ציטוט: „Hebrew writer and lexicographer, generally considered the father of modern Hebrew, and one of the first active Zionist leaders“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 6 · confirmed
+- **c2** לפי MyJewishLearning, אליעזר בן-יהודה נולד בשם אליעזר פרלמן בלוז'קי שבליטא ב-1858.
+  - ציטוט: „Eliezer Ben-Yehuda was born Eliezer Perelman in Luzhky, Lithuania, in 1858.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 14 · confirmed
+- **c3** לפי MyJewishLearning, בן-יהודה היה בנו של חסיד חב"ד וקיבל חינוך דתי מסורתי בישיבה מקומית.
+  - ציטוט: „The son of a Chabad Hasid, Ben-Yehuda was given a traditional religious education at a local yeshiva.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 14 · confirmed
+- **c13** לפי אנציקלופדיה יודאיקה, באוקטובר 1881 הגיעו בן-יהודה ואשתו ליפו, ושם הודיע לה שמעתה ידברו ביניהם רק עברית.
+  - ציטוט: „In October 1881, they arrived in Jaffa where Ben-Yehuda informed his wife that henceforth they would converse only in Hebrew.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 8 · confirmed
+- **c14** לפי אנציקלופדיה יודאיקה, משפחת בן-יהודה הייתה הבית הראשון דובר העברית בפלשתינה, ובנו הבכור בן-ציון (לימים איתמר בן-אבי) היה הילד הראשון בעת החדשה שדיבר עברית.
+  - ציטוט: „The Ben-Yehuda household thus was the first Hebrew-speaking home established in Palestine, and his first son, Ben-Zion (later called Ithamar *Ben-Avi), the first modern Hebrew-speaking child.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 8 · confirmed
+- **c28** לפי MyJewishLearning, בן-יהודה החל לאסוף חומר למילון עברי מודרני כשהגיע לארץ, ועבד לעיתים 18 שעות ביום בחידוש מילים ובכתיבת מאמרים.
+  - ציטוט: „Ben-Yehuda began collecting material for the creation of a Modern Hebrew dictionary when he arrived in Israel, and never ceased expanding the language, frequently spending 18-hour workdays developing new words and writing articles.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 26 · confirmed
+- **c33** לפי אנציקלופדיה יודאיקה, אחרי מותו המשיכו אלמנתו ובנו אהוד את הפרסום, והמילון (17 כרכים) הושלם ב-1959.
+  - ציטוט: „after his death, his widow and his son Ehud continued his publication which was completed in 1959 (17 vols.)“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 12 · confirmed
+- **c46** לפי אנציקלופדיה יודאיקה, ב-1890 הקים בן-יהודה יחד עם דוד ילין, אהרן מזי"א ואחרים את ועד הלשון, ועמד בראשו עד מותו.
+  - ציטוט: „In 1890, together with David Yellin, Aaron Masie, and others, Ben-Yehuda founded the Va'ad ha-Lashon over which he presided until his death.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 13 · confirmed
+- **c66** לפי ערוץ 7, הכנסת קבעה את יום הולדתו של בן-יהודה, כ"א בטבת, כיום הלשון העברית.
+  - ציטוט: „הכנסת קבעה את יום הולדתו של בן יהודה, כא' טבת, כיום הלשון העברית.“
+  - [ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה](https://www.inn.co.il/news/622636) · שורה 6 · confirmed
+- **c1** לפי מעריב, אליעזר בן-יהודה (פרלמן) נולד ב-1858 בתחום המושב ליטא, ואביו מת כשהיה בן 5.
+  - ציטוט: „אליעזר בן־יהודה הכהן פרלמן נולד בתחום המושב ליטא, תרי"ח - 1858, לציפורה־פייגה ויהודה־לייב, והתייתם מאביו בהיותו בן 5.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 128 · confirmed
+- **c7** לפי אנציקלופדיה יודאיקה, בן-יהודה החליט להתיישב בארץ ישראל וב-1878 נסע לפריז ללמוד רפואה כדי שיהיה לו מקצוע לפרנסתו.
+  - ציטוט: „He determined to settle in Ere? Israel, and in 1878 went to Paris to study medicine so that he might have a profession to sustain himself.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 7 · confirmed
+- **c30** לפי "המבוא הגדול" של בן-יהודה, כשהגיע לפריז ללמוד רפואה התקשה לנהל שיחות בעברית עם מכריו בגלל חוסר במילים רבות.
+  - ציטוט: „כשהגיע לפריז ללמוד רפואה התקשה לנהל שיחות בעברית עם מכריו בשל חסרונן“
+  - [קשר 59, יעקב שביט (PDF)](https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf) · שורה 8 · confirmed
+- **c8** לפי אנציקלופדיה יודאיקה, בחורף 1878 חלה בן-יהודה בשחפת והחליט להפסיק את לימודי הרפואה ולהשתקע באקלים הנוח יותר של ארץ ישראל.
+  - ציטוט: „When Ben-Yehuda contracted tuberculosis in the winter of 1878, he decided to discontinue his medical studies and make his home in the more favorable climate of Ere? Israel.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 8 · confirmed
+- **c10** לפי MyJewishLearning, בן-יהודה ראה בלאומיות יהודית גם שיבה למולדת ההיסטורית בארץ ישראל וגם תחייה של השפה העברית.
+  - ציטוט: „Ben-Yehuda conceived of Jewish nationalism as both the return to the historical homeland in the land of Israel, as well as the revival of the Hebrew language.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 12 · confirmed
+- **c5** לפי MyJewishLearning, כשהגיע בן-יהודה לפלשתינה ב-1881 העברית לא הייתה שפה מדוברת של העם היהודי מאז תקופת המקרא.
+  - ציטוט: „When Eliezer Ben-Yehuda arrived in Palestine in 1881, Hebrew had not been the spoken language of the Jewish people since the time of the Bible.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 11 · confirmed
+- **c6** לפי MyJewishLearning, בירושלים דיברו היהודים ביומיום יידיש, צרפתית או ערבית.
+  - ציטוט: „In Jerusalem, for example, Jews spoke Yiddish, French, or Arabic colloquially.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 18 · confirmed
+- **c12** לפי מעריב, כשנה אחרי 1880 נפגשו בן-יהודה ודבורה יונאס בווינה, המשיכו לקהיר, שם נישאו, ועלו לארץ.
+  - ציטוט: „כשנה לאחר מכן נפגשו השניים בווינה, המשיכו לקהיר, שבה נישאו, ועלו לארץ.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 150 · confirmed
+- **c15** לפי Aish, בנם בן-ציון נולד ב-1882.
+  - ציטוט: „Their son, Ben Tzion (son of Zion) was born in 1882.“
+  - [Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew](https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/) · שורה 18 · confirmed
+- **c79** לפי מעריב, דבורה מתה משחפת בשנת תרנ"א (1890).
+  - ציטוט: „בשנת תרנ"א 1890 מתה דבורה משחפת. על מצבתה נכתב:“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 48 · confirmed
+- **c77** לפי מעריב, שנה אחרי מות דבורה הגיעה ארצה אחותה ביילה (חמדה) ונישאה לבן-יהודה באותה שנה.
+  - ציטוט: „שנה לאחר מכן הגיעה ארצה אחותה של דבורה, ביילה, שעוד באותה שנה נישאה לבן־יהודה.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 229 · confirmed
+- **c48** לפי אנציקלופדיה יודאיקה, כבר ב-1881 ייסד בן-יהודה עם אחרים את האגודה "תחיית ישראל".
+  - ציטוט: „As early as 1881 Ben-Yehuda, together with Y.M. *Pines, D. *Yellin, Y. *Meyu?as, and A. Masie, founded the society Te?iyyat Israel“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 10 · confirmed
+- **c49** לפי אנציקלופדיה יודאיקה, בן-יהודה לימד בבית הספר של אליאנס בירושלים רק לאחר שהותר לו ללמד בעברית בלבד את כל המקצועות היהודיים.
+  - ציטוט: „he taught in the Jerusalem Alliance school, which post he accepted only after he was permitted to use Hebrew exclusively as the language of instruction in all Jewish subjects“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 10 · confirmed
+- **c51** לפי מעריב, באוקטובר 1884 החל בן-יהודה לכהן כעורך העיתון הצבי, שפעל תחת רישיון הרב חיים הירשנזון.
+  - ציטוט: „באוקטובר 1884 החל בתפקידו כעורך בעיתון "הצבי", שפעל תחת הרישיון של הרב חיים הירשנזון.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 162 · confirmed
+- **c52** לפי אנציקלופדיה יודאיקה, לקראת סוף 1884 ייסד בן-יהודה שבועון בשם הצבי, שהפך לדו-שבועון בשם האור.
+  - ציטוט: „Toward the end of 1884, he founded a weekly, Ha-?evi, which later became a biweekly, under the new name, Ha-Or.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 10 · confirmed
+- **c50** לפי אנציקלופדיה יודאיקה, עיתונו של בן-יהודה היה העיתון העברי הראשון שעמד בסטנדרטים אירופיים, למרות ליקוייו.
+  - ציטוט: „Despite all its defects, however, Ben-Yehuda's periodical was the first in Hebrew to meet European standards.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 10 · confirmed
+- **c47** לפי ד"ר ראובן גפני, ועד הלשון שהקים בן-יהודה הפך לגוף משמעותי ועם הזמן לאקדמיה ללשון.
+  - ציטוט: „וועד הלשון הפך לגוף משמעותי והפך לימים לאקדמיה ללשון“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 275 · confirmed
+- **c53** לפי MyJewishLearning, בן-יהודה זכה לתמיכת מחנכים שהיו לאומיים יהודים נלהבים וגילו הזדהות עם מפעלו.
+  - ציטוט: „Ben-Yehuda gained the support of educators who were enthusiastic Jewish nationalists and identified with his project.“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 25 · confirmed
+- **c76** לפי ד"ר נטע דן, בן-יהודה לא הקים בעצמו את רוב מוסדות החינוך העבריים, אך מייסדיהם שאבו השראה ממרצו וחזונו.
+  - ציטוט: „אף שבן־יהודה לא עסק בפועל בהקמה של רוב המוסדות הללו, מייסדיהם שאבו השראה ממרצו ומחזונו“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 160 · confirmed
+- **c75** לפי מעריב, בתקופת העלייה השנייה (1904–1914) החלה העברית להיות שגורה בגנים ובבתי הספר, בעיקר במושבות.
+  - ציטוט: „ובתקופת העלייה השנייה (1904־1914) החלה העברית להיות שגורה בגנים ובבתי הספר, בפרט במושבות.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 64 · confirmed
+- **c29** לפי עדותו של בן-יהודה, מה שהניע אותו תחילה לעבוד על המילון היה הצורך הדוחק בדיבור בעברית.
+  - ציטוט: „לפי עדותו, מה שהניע אותו תחילה לעבוד על המילון היה הצורך הדוחק בדיבור בעברית.“
+  - [קשר 59, יעקב שביט (PDF)](https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf) · שורה 8 · confirmed
+- **c31** לפי זהר שביט, התוכנית המקורית של בן-יהודה הייתה מילון כיס שימושי, שהתגלגלה למילון שימושי בשלושה או ארבעה כרכים ובסוף למילון היסטורי-מדעי.
+  - ציטוט: „הנסיבות שגרמו לבן־יהודה לשנות את תוכניתו המקורית לכתוב מילון כיס שימושי, שהתגלגלה לתוכנית לכתוב מילון שימושי בשלושה או בארבעה כרכים“
+  - [קשר 59, יעקב שביט (PDF)](https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf) · שורה 2 · confirmed
+- **c35** לפי מכתבו של בן-יהודה ב-1906, בלי עוזר ובמצוקה גדולה הוא העתיק בעצמו כמויות אדירות של חומר, ויש לו חצי מיליון כרטיסיות.
+  - ציטוט: „ובהיותי במצוקה גדולה, העתקתי בעצמי כמויות אדירות של חומרים )יש לי עכשיו חצי מיליון כרטיסיות(“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 10 · confirmed
+- **c34** לפי מעריב, בן-יהודה נאלץ לחדש מילים כי לא היו קיימות בעברית המקרא והמשנה, ובחייו זכה לראות חמישה כרכים מהמילון.
+  - ציטוט: „כיוון שלא היו קיימות בעברית המקרא והמשנה. בחייו זכה לראות חמישה כרכים מהמילון.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 44 · confirmed
+- **c59** לפי אנציקלופדיה יודאיקה, בן-יהודה היה הראשון שעסק בטבעת מילים עבריות באופן קבוע ושיטתי.
+  - ציטוט: „Ben-Yehuda was the first to make a regular and systematic practice of coining Hebrew words.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 16 · confirmed
+- **c54** לפי ערוץ 7, מספר המילים שחידש בן-יהודה אינו עולה על 300, ובהן מדרכה, מברשת, רכבת, הצהרה, זהות וחביתה.
+  - ציטוט: „מספר המילים שחידש בן-יהודה אינו עולה על 300, ובהן נכללות: מדרכה, מברשת, רכבת, הצהרה, זהות, חביתה, חידק“
+  - [ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה](https://www.inn.co.il/news/622636) · שורה 6 · confirmed
+- **c57** לפי Aish, בן-יהודה חידש מילים לחפצים כגון בובה, גלידה, מגבת ואופניים, ועוד מאות.
+  - ציטוט: „New words were coined by Ben-Yehuda for objects such as doll, ice cream, towel, bicycle, and hundreds more.“
+  - [Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew](https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/) · שורה 18 · confirmed
+- **c58** לפי מעריב, בין חידושיו של בן-יהודה היו אדיב, הגירה, זהות, משטרה, פצצה, תכשיר ותפנית.
+  - ציטוט: „היו בהן: אדיב, הגירה, זהות, משטרה, פצצה, תכשיר, תפנית, ועוד רבות־רבות“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 81 · confirmed
+- **c36** לפי המאמר האקדמי, כשהגה בן-יהודה את המילון השימושי ניסה לקבל תמיכה ממוסדות ציוניים אך לא קיבל מהם תמיכה ולא עידוד.
+  - ציטוט: „כבר כשהגה את הרעיון לחבר מילון שימושי ניסה בן יהודה לזכות בתמיכה מצד כמה מוסדות ציוניים אך לא קיבל מהם לא תמיכה ולא עידוד.“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 2 · confirmed
+- **c37** לפי המאמר האקדמי, בן-יהודה פנה בלית ברירה למוסדות לא ציוניים, ובראשם חברת כי"ח (אליאנס).
+  - ציטוט: „בצר לו פנה לכמה מוסדות לא ציוניים, ובראשם לחברת כי"ח.“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 2 · confirmed
+- **c38** לפי המאמר האקדמי, המוסדות הלא ציוניים הסכימו לתמוך בתנאי שמלומדים בכירים יחוו דעה, והמלומדים קבעו שהמילון צריך להיות היסטורי-מדעי.
+  - ציטוט: „אלה היו נכונים לתמוך במילון בתנאי שמלומדים מן השורה הראשונה יחוו דעתם על המילון, והמלומדים האלה קבעו שעל המילון להיות מילון היסטורי־מדעי.“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 2 · confirmed
+- **c41** לפי המאמר האקדמי, בן-יהודה ורעייתו פנו לחוקרים בכירים (גולדציהר, בכר, דלמן ובלאו), והם אישרו בהתלהבות את הערך המדעי של המילון.
+  - ציטוט: „ואכן, בן יהודה ורעייתו פנו לשורה של חוקרים מהשורה הראשונה, ובהם הפרופסורים גולדציהר, בכר, דלמן ובלאו, שאישרו בהתלהבות את ערכו המדעי של המילון.“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 10 · confirmed
+- **c42** לפי המאמר האקדמי, ב-4 באוקטובר 1897 קיבל בן-יהודה מכי"ח הלוואה חריגה של 5,000 פרנק, פי מאה ממשכורתו החודשית כמורה בבית ספר של כי"ח.
+  - ציטוט: „קיבל בן יהודה מכי"ח הלוואה בסך5000 פרנק, סכום עתק שהיה פי מאה ממשכורתו החודשית כמורה בבית־ספר של כי"ח“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 6 · confirmed
+- **c43** לפי מעריב, בן-יהודה קיבל קצבה קבועה מהברון רוטשילד והפך למעשה לפקיד הברון.
+  - ציטוט: „לאחר שובו, זכה בן־יהודה לקצבה קבועה מהברון רוטשילד ובכך הפך למעשה לפקיד הברון.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 192 · confirmed
+- **c44** לפי המאמר האקדמי, הכרך הראשון של המילון הוקדש לברון דה רוטשילד, שתרם בנדיבות לעבודתו של בן-יהודה שנים רבות.
+  - ציטוט: „הכרך הראשון הוקדש לברון דה רוטשילד שתרם בנדיבות לעבודתו של בן יהודה במשך שנים רבות“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 12 · confirmed
+- **c32** לפי אנציקלופדיה יודאיקה, ב-1910 החל בן-יהודה, בסיוע מממנים שונים, לפרסם את מילונו כרך אחר כרך.
+  - ציטוט: „In 1910, assisted by various sponsors, he began to publish his Complete Dictionary of Ancient and Modern Hebrew volume by volume“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 12 · confirmed
+- **c45** לפי המאמר האקדמי, מלחמת העולם הראשונה שיבשה את התוכניות, ובני הזוג נאלצו שוב לחפש נדבנים שימממנו את הוצאת כרכי המילון.
+  - ציטוט: „אבל מלחמת העולם הראשונה שיבשה את התוכניות ובני הזוג מצאו עצמם שוב במירוץ אחר נדבנים שיממנו את ההוצאה לאור של כרכי המילון“
+  - [אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF)](https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf) · שורה 12 · confirmed
+- **c60** לפי אנציקלופדיה יודאיקה, בן-יהודה ואוסישקין שכנעו את הנציב העליון הרברט סמואל להכריז על העברית כאחת משלוש השפות הרשמיות של הארץ.
+  - ציטוט: „Together with M. *Ussishkin, he prevailed upon Herbert *Samuel, the British high commissioner, to declare Hebrew one of the three official languages of the country.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 15 · confirmed
+- **c62** לפי Aish, ב-1922 הכירה ממשלת המנדט הבריטי בעברית כאחת משלוש השפות הרשמיות של הארץ.
+  - ציטוט: „In 1922, the British Mandate of Palestine recognized Hebrew as one of the“
+  - [Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew](https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/) · שורה 26 · confirmed
+- **c63** לפי מעריב, בן-יהודה נפטר בביתו בגיל 66 ביום שבת, ואחד העם שלח למשפחה מילות ניחומים.
+  - ציטוט: „אליעזר בן־יהודה נפטר בביתו בגיל 66 ביום שבת. אחד העם שיגר מילות ניחומים למשפחה“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 94 · confirmed
+- **c64** לפי ערוץ 7, בהלוויתו של בן-יהודה השתתפו כ-35% מבני היישוב היהודי בארץ באותם ימים.
+  - ציטוט: „בהלוויתו השתתפו כ-35% מבני היישוב היהודי בארץ באותם הימים.“
+  - [ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה](https://www.inn.co.il/news/622636) · שורה 6 · confirmed
+- **c67** לפי מעריב, אחד העם כתב למשפחה שהמפעל הגדול שבן-יהודה הקדיש לו את חייו יהיה לו מצבת כבוד בעמו עד עולם.
+  - ציטוט: „המפעל הגדול אשר לו הקדיש את חייו בהתמכרות שאין דומה לה, יהיה לו כמצבת כבוד בעמו עד עולם“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 94 · confirmed
+- **c68** לפי מעריב, מרדכי בן הלל כתב בהארץ יומיים אחרי מות בן-יהודה ששמו יתנוסס כאחד מגיבורי האומה הישראלית.
+  - ציטוט: „שמו יתנוסס כאחד מגיבורי האומה הישראלית, גיבורי הרוח אשר קמו בתוכנו“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 116 · confirmed
+- **c69** לפי Aish, ההיסטוריון הבריטי ססיל רות אמר שלפני בן-יהודה יהודים יכלו לדבר עברית, ואחריו דיברו אותה.
+  - ציטוט: „Before Ben-Yehuda, Jews could speak Hebrew, after him, they did.“
+  - [Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew](https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/) · שורה 27 · confirmed
+- **c16** לפי MyJewishLearning, בן-יהודה נקט אמצעים קיצוניים: ניסה למנוע מבנו לשחק עם ילדים אחרים ולשמוע שפות אחרות.
+  - ציטוט: „This required extreme measures on the part of Ben-Yehuda, who tried to prevent his son from playing with other children and from hearing other languages spoken“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · שורה 23 · confirmed
+- **c17** לפי ספרה של דבורה עומר, כפי שמובא במעריב, נאסר על אשתו של בן-יהודה להביא חברים לילד, כי היה עליו לשמוע רק עברית, ושפת אמה הייתה יידיש ורוסית.
+  - ציטוט: „אסור היה לה לרעייתו של בן־יהודה להביא חברים לילד, כי הוא צריך לשמוע רק עברית, בשעה ששפת אמה הייתה יידיש ורוסית.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 170 · confirmed
+- **c18** לפי ערוץ 7, עד גיל 3 איתמר לא דיבר, ויש שטענו כלפי בן-יהודה שהניסיון לגדל ילד שידבר רק עברית אינו עובד.
+  - ציטוט: „עד גיל 3 איתמר לא הוציא מילה מפיו והיו שטענו כלפי אליעזר שזה פשוט לא עובד.“
+  - [ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה](https://www.inn.co.il/news/622636) · שורה 6 · confirmed
+- **c80** לפי ד"ר נטע דן, בשנים הראשונות לעלייתו ספג בן-יהודה יחס של חשדנות ופקפוק.
+  - ציטוט: „בשנים הראשונות הוא ספג יחס של חשדנות ושל פקפוק“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 156 · confirmed
+- **c21** לפי אנציקלופדיה יודאיקה, בתחילה אימץ בן-יהודה את מנהגי היהודים האורתודוקסים כדי להתקרב אליהם.
+  - ציטוט: „To ingratiate himself with the Orthodox Jews who knew written Hebrew and could, therefore, readily learn to speak the language, Ben Yehuda at first adopted their customs.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 9 · confirmed
+- **c22** לפי אנציקלופדיה יודאיקה, האורתודוקסים חשדו בו, ובן-יהודה הפך לקיצוני בעמדתו האנטי-דתית.
+  - ציטוט: „They began to suspect him, and Ben-Yehuda became an extremist in his antireligious attitude.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 9 · confirmed
+- **c74** לפי ד"ר גפני, בן-יהודה יצא נגד היישוב הישן ונגד כספי החלוקה, כספי הצדקה שהקהילות האשכנזיות התבססו עליהם.
+  - ציטוט: „הוא יצא נגד היישוב הישן ונגד כספי החלוקה, כלומר כספי הצדקה שהקהילות האשכנזיות היו מושתתות עליהם“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 124 · confirmed
+- **c20** לפי מעריב, בן-יהודה תקף במאמריו את אנשי הכולל הפרושים והוחרם על ידם.
+  - ציטוט: „במאמריו, הוא הצליף באנשי הכולל הפרושים ובתגובה הוחרם על ידיהם.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 166 · confirmed
+- **c65** לפי ערוץ 7, החברא קדישא התנגדו לקבור את בן-יהודה בהר הזיתים בגלל כפירתו, אך הרב יצחק אריאלי פסק שה"אולי" שאמר לרב קוק הוא הרהור תשובה והתיר את הקבורה.
+  - ציטוט: „החברא קדישא התנגדו לקוברו בהר הזיתים בגלל כפירתו, אבל הרב יצחק אריאלי שהיה נוכח במפגש של בן יהודה עם הרב קוק פסק שה'אולי' כמוהו כהרהור תשובה והתיר לקוברו בהר הזיתים“
+  - [ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה](https://www.inn.co.il/news/622636) · שורה 6 · confirmed
+- **c23** לפי מעריב, בחנוכה תרנ"ד (1893) פרסם בן-יהודה בהצבי מאמר שכתב חותנו יונאס, שקרא לאיחוד כוחות ולהחייאת כבוד העם.
+  - ציטוט: „בחנוכה תרנ"ד 1893 פרסם בן־יהודה ב"הצבי" מאמר שכתב חותנו יונאס, שבו קרא לאיחוד כוחות ולהחייאת כבוד העם.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 197 · confirmed
+- **c25** לפי מעריב, בן-יהודה הוכרז "מורד מלכות" בעקבות הלשנה לשלטונות הטורקיים, רבני העדות הסירו אחריות מהמאמר, והוא נשפט ונידון לשנת מאסר.
+  - ציטוט: „בן־יהודה הוכרז כ"מורד מלכות", רבני העדות הספרדית והאשכנזית הסירו את אחריותם מהמאמר, והוא נשפט ונידון למאסר למשך שנה.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 201 · confirmed
+- **c26** לפי מעריב, בן-יהודה שוחרר כעבור עשרה ימים, ובלחץ הברון ואנשי ציבור נערך משפט חוזר.
+  - ציטוט: „כעבור עשרה ימים שוחרר ובלחץ הברון ואנשי ציבור נערך משפט חוזר.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 202 · confirmed
+- **c27** לפי אנציקלופדיה יודאיקה, בעקבות החמרת הצנזורה הטורקית על הצבי התרכז בן-יהודה יותר בשאלות לשון שהצנזורים לא יכלו להתנגד להן.
+  - ציטוט: „As a result, Ben-Yehuda began to concentrate more on linguistic questions to which the censors could make no objection.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 12 · confirmed
+- **c39** לפי זהר שביט, רוב הגופים הציוניים גילו חוסר עניין, אדישות ואף עוינות כלפי מפעל המילון ההיסטורי של בן-יהודה.
+  - ציטוט: „למרבה ההפתעה מתברר שרוב הגופים הציוניים גילו חוסר עניין, אדישות ואפילו עוינות למפעל המילון ההיסטורי“
+  - [קשר 59, יעקב שביט (PDF)](https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf) · שורה 22 · confirmed
+- **c40** לפי זהר שביט, חיים נחמן ביאליק היה מי שקבע יותר מכל את היחס הקריר, האדיש ואף העוין של ההנהגה הציונית למפעלו של בן-יהודה.
+  - ציטוט: „מי שקבע יותר מכול את ההתייחסות הקרירה, האדישה ואפילו העוינת של ההנהגה למפעלו של בן־יהודה, היה חיים נחמן ביאליק.“
+  - [קשר 59, יעקב שביט (PDF)](https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf) · שורה 24 · confirmed
+- **c70** לפי ד"ר גפני, אנשי לשון וספרות, ביניהם ביאליק ועגנון, ביקרו את בן-יהודה על כך שהוא "בית חרושת של מילים".
+  - ציטוט: „היו אנשי לשון וספרות שביקרו אותו - ביאליק, עגנון, על כך שהוא בית חרושת של מילים.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 66 · confirmed
+- **c71** לפי ד"ר גפני, עגנון מתח ב"כנגן המנגן" ביקורת חריפה על מיתוס בן-יהודה וטען שלא המציא דבר.
+  - ציטוט: „ב'כנגן המנגן' עגנון מתח ביקורת חריפה מאוד על מיתוס בן־יהודה, וטען שלא המציא דבר.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 286 · confirmed
+- **c72** לפי פרופ' צוקרמן, בן-יהודה וחסידיו לא הצליחו לשחרר את העברית המתהווה מכבלי היידיש, שפת אמם.
+  - ציטוט: „צחוק הגורל הוא שבן־יהודה וחסידיו לא הצליחו לשחרר את השפה המתהווה מכבלי היידיש, שפת אמם חרף סלידתם ממנה.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 85 · confirmed
+- **c24** לפי אנציקלופדיה יודאיקה, אויבי בן-יהודה מצאו עילה לנקמה במאמר של יונאס בגיליון חנוכה 1894 של הצבי.
+  - ציטוט: „they found it in an article by Jonas in the 1894 ?anukkah number of Ha-?evi, which contained the phrase“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 11 · confirmed
+- **c78** לפי אנציקלופדיה יודאיקה, אשתו של בן-יהודה מתה ב-1891, וכחצי שנה אחר כך נשא את אחותה הצעירה.
+  - ציטוט: „In 1891, Ben-Yehuda's wife died, and about six months later he married her younger sister.“
+  - [Encyclopedia.com, Ben-Yehuda, Eliezer](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer) · שורה 11 · confirmed
+- **c61** לפי מעריב, עם שובו לירושלים ב-1919 היה בן-יהודה בין מי שהשפיעו על הרברט סמואל להכריז על העברית כאחת משלוש השפות הרשמיות.
+  - ציטוט: „עם שובו לירושלים ב־1919 היה בין הדמויות שהשפיעו על הנציב הבריטי הראשון, הרברט סמואל, להכריז על העברית כאחת משלוש השפות הרשמיות בארץ.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 268 · confirmed
+- **c55** לפי Aish, בן-יהודה יצר מעל 300 מילים עבריות חדשות מתוך המבנים של העברית העתיקה.
+  - ציטוט: „He fashioned over 300 new Hebrew words out of the ancient Hebrew structures.“
+  - [Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew](https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/) · שורה 24 · confirmed
+- **c56** לפי ד"ר נטע דן מהאקדמיה ללשון העברית, בן-יהודה שקע בחקר העברית לדורותיה וחידש בעצמו כ-220 מילים.
+  - ציטוט: „ולשם כך שקע בחקר הלשון העברית לדורותיה ואף חידש בעצמו כ־220 מילים.“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · שורה 82 · confirmed
+- **c-aud-20261128-2** לפי מעריב, בן-יהודה נפטר בביתו ביום שבת, ואחד העם שלח למשפחה מילות ניחומים.
+  - ציטוט: „אחד העם שיגר מילות ניחומים למשפחה“
+  - [מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה](https://www.maariv.co.il/news/israel/Article-965665) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי MyJewishLearning, במשך מאות שנים שימשה העברית רק ללימוד, ולא כשפה מדוברת.
+  - ציטוט: „Hebrew, which for centuries had been used only in study“
+  - [MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew](https://www.myjewishlearning.com/article/eliezer-ben-yehuda/) · audit 2026-11-28 · confirmed
+
+## מקורות (7)
+
+- **src1** Encyclopedia.com, Ben-Yehuda, Eliezer · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-yehuda-eliezer
+- **src2** MyJewishLearning, Eliezer Ben-Yehuda and the Making of Modern Hebrew · press · https://www.myjewishlearning.com/article/eliezer-ben-yehuda/
+- **src3** ערוץ 7, לא פחד מהדתה. אליעזר בן יהודה · press · https://www.inn.co.il/news/622636
+- **src4** מעריב, במלאת מאה שנה למותו: מסע בעקבות סיפורו ומפעל חייו של אליעזר בן־יהודה · press · https://www.maariv.co.il/news/israel/Article-965665
+- **src5** קשר 59, יעקב שביט (PDF) · press · https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel abraham/kesher/59/Kesher59_5_Shavit.pdf
+- **src6** Aish, Eliezer Ben-Yehuda: Father of Modern-Day Hebrew · press · https://aish.com/eliezer-ben-yehuda-father-of-modern-day-hebrew/
+- **src7** אוניברסיטת תל אביב, מאמר אקדמי על בן-יהודה (PDF) · press · https://en-humanities.tau.ac.il/sites/personal.tau.ac.il/files/media_server/561/benyehudaimyamut.pdf
+
+## תמונות (14)
+
+- **m1** דיוקן צילום בשחור-לבן של אליעזר בן-יהודה: גבר מזוקן עם משקפי פרנסנה ובגד משובץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Eliezer_Ben-Yehuda_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Ya'ackov Ben-Dov · רישיון: Public domain
+- **m2** דיוקן פרופיל של אליעזר בן-יהודה, מודפס בעיתון ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda_profile.jpg · Wikimedia Commons · קרדיט: unknown (uncredited in the book) · רישיון: Public domain
+- **m3** אליעזר בן-יהודה רכון אל שולחן עמוס בספרים פתוחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda_at_his_desk_in_Jerusalem_-_c1912.jpg · Wikimedia Commons · קרדיט: Shlomo Narinsky (died 1960), first published 1918 in Jerusalem (see talk) · רישיון: Public domain
+- **m4** דיוקן של אליעזר בן-יהודה משנת 1905: גבר עם משקפי פרנסנה ועניבת פפיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda.1905_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Jewish National Fund Photographers (Israeli) · רישיון: Public domain
+- **m5** דיוקן של אליעזר בן-יהודה משנת 1905, בחליפה ובעניבת פפיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda.1905.jpg · Wikimedia Commons · קרדיט: Jewish National Fund Photographers (Israeli) · רישיון: Public domain
+- **m6** ציור בעיפרון של אליעזר בן-יהודה, מתוך עיזבונו; לפי תיאור הקובץ הוא תלוי היום בחדר בן-יהודה לצד חפצים אישיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Picture_of_Eliezer_ben_Yehuda.jpg · Wikimedia Commons · קרדיט: Nettadi · רישיון: CC BY-SA 4.0
+- **m7** אליעזר בן-יהודה ואשתו השנייה חמדה, בצילום בחוץ ליד עץ זית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda_with_his_second_wife_Hemda.jpg · Wikimedia Commons · קרדיט: Jewish National Fund Photographer (Israeli) · רישיון: Public domain
+- **m8** אליעזר בן-יהודה ואשתו חמדה בביקור ברוטרדם ב-1921, בחדר עם גבר נוסף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli%C3%ABzer_Ben-Jehoeda_Ben-Yehuda_%281858-1922%29_Joods_hebra%C3%AFst_en_grondlegger_van_het_moderne%2C_SFA022001739.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m9** אליעזר בן-יהודה כותב בעמידה ליד שולחן כתיבה, וסביבו מדפי ספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_in_his_house_in_Talpiot_neighbourhood_%28id.34235242%29.jpg · Wikimedia Commons · קרדיט: Ya'ackov Ben-Dov · רישיון: Public domain
+- **m10** דיוקן צילום בשחור-לבן של אליעזר בן-יהודה במשקפי פרנסנה ובחליפה משובצת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Eliezer_Ben-Yehuda_%28cropped%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Ya'ackov Ben-Dov · רישיון: Public domain
+- **m11** דיוקן של אליעזר בן-יהודה בחליפה משובצת על רקע אפור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Eliezer_Ben-Yehuda_%28id.34235240%29.jpg · Wikimedia Commons · קרדיט: Ya'ackov Ben-Dov · רישיון: Public domain
+- **m12** ציור של אליעזר בן-יהודה עם הכיתוב "מחיה לשוננו" והקדשה בכתב יד.
+  - מקור: https://commons.wikimedia.org/wiki/File:ELIEZER_BEN_YEHUDA._%D7%A4%D7%95%D7%A1%D7%98%D7%A8_%D7%A9%D7%9C_%D7%9E%D7%97%D7%99%D7%99%D7%94_%D7%94%D7%A9%D7%A4%D7%94_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%2C_%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%91%D7%9F_%D7%99%D7%94%D7%95%D7%93%D7%94.D22-080.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m13** אליעזר בן-יהודה על ערש דווי, מכוסה בטלית, עם הכיתוב "אליעזר בן-יהודה".
+  - מקור: https://commons.wikimedia.org/wiki/File:Eliezer_Ben-Yehuda_death_bed._1922_%28id.34235241%29.jpg · Wikimedia Commons · קרדיט: Ya'ackov Ben-Dov · רישיון: Public domain
+- **m14** שורת כרכים של מילון בן-יהודה על מדף.
+  - מקור: https://commons.wikimedia.org/wiki/File:BYdict.jpg · Wikimedia Commons · קרדיט: User:Scarlight · רישיון: CC BY-SA 2.5
+
+## סרטונים (5)
+
+- **m15** כאן חינוכית מגישה מהדורת חדשות מדומיינת מהעבר על אליעזר בן-יהודה, תחיית השפה העברית וחידוש המילים. · https://www.youtube.com/watch?v=lzGD14XEMl4 · כאן חינוכית
+- **m16** האקדמיה ללשון העברית מציגה סרט נדיר המתעד את בן-יהודה, שהתגורר בירושלים מאז עלייתו ב-1881. · https://www.youtube.com/watch?v=8WX25WbBGZA · האקדמיה ללשון העברית
+- **m17** כאן 11 (רשות השידור לשעבר) בפרק מהסדרה "היהודים באים" על אליעזר בן-יהודה והעברית. · https://www.youtube.com/watch?v=oFZaY5LVBGk · כאן 11 - תאגיד השידור הישראלי
+- **m18** סרט על חייו ומורשתו של בן-יהודה, מהעלייה מליטא ועד תחיית העברית. · https://www.youtube.com/watch?v=DP2iWPEyMes · האקדמיה ללשון העברית
+- **m19** MyJewishLearning מציג את בן-יהודה כמי שהפך את העברית לשפה מדוברת מודרנית. · https://www.youtube.com/watch?v=dHWr8r-8QWY · myjewishlearning
+
+## מחלוקות (5)
+
+- באיזו שנה התפרסם מאמר החנוכה?
+  - מעריב: בחנוכה תרנ"ד, 1893 ‹c23›
+  - אנציקלופדיה יודאיקה: בגיליון חנוכה 1894 ‹c24›
+- האם ייסד את הצבי או ערך עיתון קיים?
+  - מעריב: באוקטובר 1884 החל לערוך את הצבי, שפעל ברישיון הרב חיים הירשנזון ‹c51›
+  - אנציקלופדיה יודאיקה: בסוף 1884 ייסד את השבועון הצבי, שהפך לדו-שבועון האור ‹c52›
+- מתי מתה דבורה, ומתי נישא לחמדה?
+  - מעריב: דבורה מתה ב-1890, וחמדה נישאה לו שנה אחר כך ‹c79, c77›
+  - אנציקלופדיה יודאיקה: אשתו מתה ב-1891, והוא נשא את אחותה כחצי שנה אחר כך ‹c78›
+- מתי הוכרזה העברית שפה רשמית?
+  - מעריב: עם שובו לירושלים ב-1919 היה בין מי שהשפיעו על הרברט סמואל ‹c61›
+  - Aish: ב-1922 הכירה בה ממשלת המנדט ‹c62›
+- כמה מילים חידש?
+  - ערוץ 7: לא יותר מ-300 ‹c54›
+  - Aish: יותר מ-300 ‹c55›
+  - ד"ר נטע דן מהאקדמיה ללשון: כ-220 ‹c56›
+
+## מה לא נמצא
+
+- לפי מעריב, בן-יהודה נפטר בביתו ביום שבת, ואחד העם שלח למשפחה מילות ניחומים.
+- לפי מעריב, בן-יהודה שוחרר כעבור עשרה ימים, ובמשפט החוזר שנערך בלחץ הברון ואנשי ציבור נמצא זכאי.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://meyda.education.gov.il/files/Pop/0files/ivrit_migzar_arvi/Yesodi/meyda-eliezer-ben
+- המקור לא נפתח בהורדה: https://benyehuda.org/lexicon/03009-files/03009205.pdf
+- מחלוקת שנרשמה במחקר: שם אשתו הראשונה מופיע בצורות שונות: דבורה יונס או דבורה ג'ונאס, ובמקורות אחרים בשם פולה שהפכה לחמדה. כנראה יש כאן בלבול עם אשתו השנייה.
+- מחלוקת שנרשמה במחקר: יש מחלוקת על מידת התפקיד של בן-יהודה בתחיית העברית ועל המיתוס שנוצר סביבו: נסמך על מחקרים שלא נבדקו, ויש לבדוק את הדבר לפני ציטוט.
+- מחלוקת שנרשמה במחקר: לא ברור איזה בית נחשב ל'בית העברי הראשון': הבית ברחוב החבשים בירושלים או הבית בטלפיות.
+- מחלוקת שנרשמה במחקר: המילון יצא בכרכים מ-1908 עד 1958, ולכן הכותרת 'החל לחבר' מדויקת יותר מ'חיבר'. יש מקורות שמציינים מספר כרכים שונה.

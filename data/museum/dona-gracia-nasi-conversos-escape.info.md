@@ -1,0 +1,384 @@
+# דף מידע: דונה גרציה נשיא הבריחה אנוסים מהאינקוויזיציה בין התבלינים על ספינות הסוחר שלה
+
+`dona-gracia-nasi-conversos-escape` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c78** לפי האנציקלופדיה לנשים, גרציה נשיא הייתה אשת העסקים המובילה בדורה.
+  - ציטוט: „Gracia Nasi was the preeminent business-woman of her day.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 40 · confirmed
+- **c25** לפי הספרייה הלאומית, היא נחשבה לאישה העשירה בעולם במאה ה-16.
+  - ציטוט: „was considered the richest woman in the world in the 16th century.“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 1 · confirmed
+- **c3** לפי Aish, היא נולדה ב-1510 במשפחה יהודית סודית בפורטוגל וקיבלה את השם ביאטריס דה לונה כשמה החוקי.
+  - ציטוט: „She was born into a secret Jewish family in Portugal in 1510 and given the royal-sounding name of Beatrice de Luna as her legal name“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 14 · confirmed
+- **c12** לפי My Jewish Learning, ביאטריס יצרה רשת סודית שאפשרה לאנוסים לעזוב את פורטוגל ולהעביר את כספם בשטרות חליפין.
+  - ציטוט: „Beatrice created a secret network, enabling Jewish conversosto leave Portugal, transferring their money through bills of exchange“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · שורה 13 · confirmed
+- **c14** לפי Aish, בזמן שסחרה בתבלינים ובאבני חן, סוכניה הבריחו יהודים סודיים מעבר לגבולות יחד עם הסחורה.
+  - ציטוט: „While she traded spices and gems, her business agents also ferried secret Jews across borders along with this merchandise.“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 21 · confirmed
+- **c15** לפי הידברות, יהודים הוחבאו כנוסעים סמויים על ספינות הסוחר שלה.
+  - ציטוט: „על ספינות הסוחר שלה הוחבאו יהודים כנוסעים סמויים, כאשר עובדיה“
+  - [Hidabroot, history and archaeology article on Doña Gracia](https://www.hidabroot.org/article/1198831) · שורה 12 · confirmed
+- **c43** לפי האנציקלופדיה היהודית (1906), ב-1552 התיישבה גרציה עם בתה ריינה בקושטא והודתה שם בגלוי ביהדותה.
+  - ציטוט: „In 1552 she settled with her daughter Reyna at Constantinople and there also openly confessed Judaism.“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 9 · confirmed
+- **c1** לפי האנציקלופדיה היהודית (1906), גרציה, פילנתרופית ממשפחת בנבנישתי הספרדית, נולדה בסביבות 1510, כנראה בפורטוגל, ומתה בקושטא ב-1569.
+  - ציטוט: „Philanthropist; born about 1510, probably in Portugal; died at Constantinople 1569; member of the Spanish family of Benveniste.“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 6 · confirmed
+- **c8** לפי האנציקלופדיה לנשים, ב-1536 הוקם משרד אינקוויזיציה בליסבון ובאותה שנה מת פרנסיסקו מנדס בפתאומיות והותיר אותה אלמנה.
+  - ציטוט: „On May 23, an office of the Holy Inquisition was established in Lisbon. As well, Francisco Mendes died suddenly, leaving her a widow.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 14 · confirmed
+- **c10** לפי Halakha of the Day, ב-1536 גברה הלחץ האפיפיורי ובית הדין של האינקוויזיציה הוקם בליסבון.
+  - ציטוט: „finally, in 1536 the papal pressure prevailed and the dreaded court was installed in Lisboa.“
+  - [Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1](https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/) · שורה 18 · confirmed
+- **c11** לפי האנציקלופדיה היהודית (1906), היא ברחה ב-1536 עם בתה היחידה ריינה וכמה קרובים לאנטוורפן, שבה שהו אז אנוסים רבים.
+  - ציטוט: „together with her only daughter Reyna and several relatives, she fled in 1536 to Antwerp, where many Maranos were then sojourning“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 6 · confirmed
+- **c28** לפי הספרייה הלאומית, גרציה נסעה ביבשה מאנטוורפן לוונציה בראש שיירה גדולה, באישור רשמי של המלכה מרי.
+  - ציטוט: „Thus was Dona Gracia able to travel overland from Antwerp to Venice at the head of a large convoy, with official permission granted by Queen Mary herself.“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 19 · confirmed
+- **c40** לפי האנציקלופדיה היהודית (1906), גרציה שוחררה בסביבות 1550 ויצאה מיד לפרארה, שם הודתה שהיא יהודייה.
+  - ציטוט: „Meanwhile Gracia was liberated (c. 1550) and immediately went to Ferrara, where she acknowledged herself to be a Jewess.“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 9 · confirmed
+- **c61** לפי My Jewish Learning, גרציה שכרה את הקרקע בטבריה בשכר גבוה ששילמה בעצמה, והפכה את העיר לזמן קצר לעיר יהודית משגשגת.
+  - ציטוט: „leased the land for a high yearly rental that she paid herself, and briefly turned Tiberius into a thriving Jewish city.“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · שורה 25 · confirmed
+- **c73** לפי Jewish Currents, ניו יורק הכריזה ביוני 2010 על יום דונה גרציה ופילדלפיה הלכה בעקבותיה שנה אחר כך.
+  - ציטוט: „New York City designated a Dona Gracia Day in June 2010, and Philadelphia followed suit a year later.“
+  - [Jewish Currents, Gracia Mendes Nasi](https://jewishcurrents.org/april-13-gracia-mendes-nasi) · שורה 12 · confirmed
+- **c6** לפי My Jewish Learning, ביאטריס נישאה לאנוס אחר, פרנסיסקו מנדס, סוחר עשיר באבנים יקרות ובתבלינים.
+  - ציטוט: „Beatrice married another converso, Francisco Mendes, a wealthy trader in gems and spices.“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · שורה 10 · confirmed
+- **c9** לפי Halakha of the Day, פרנסיסקו מנדס מת ב-1538 והוריש את מעמדו ואת הונו לאשתו.
+  - ציטוט: „In 1538 Francisco Mendes passed away, and he left his position and his fortune to his wife Beatriz.“
+  - [Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1](https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/) · שורה 20 · confirmed
+- **c13** לפי האנציקלופדיה לנשים, גרציה וגיסה ארגנו באמצעות קשריהם העסקיים מחתרת יהודית באנטוורפן.
+  - ציטוט: „Using their extensive business connections, Gracia and her brother-in-law organized a Jewish underground.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 16 · confirmed
+- **c19** לפי אהרוני-רגב ב-Ynet, גרציה הבריחה יהודים באמצעות שורת שוחדות לבעלי פונדקים, למנזרים, לאנשי נמל ולקברניטי ספינות.
+  - ציטוט: „Then, using a long succession of bribes to inn-keepers, monasteries, port personnel, ship workers and captains,“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 69 · confirmed
+- **c16** לפי הידברות, רשת נפרדת עסקה בהוצאת רכושם של היהודים אל מחוץ לספרד ולפורטוגל באמצעים מתוחכמים.
+  - ציטוט: „רשת נפרדת עסקה בהוצאת רכושם של היהודים אל מחוץ לספרד ולפורטוגל, באמצעים מתוחכמים של הלבנת הון“
+  - [Hidabroot, history and archaeology article on Doña Gracia](https://www.hidabroot.org/article/1198831) · שורה 12 · confirmed
+- **c17** לפי Halakha of the Day, חברתה קנתה ומכרה נכסים של אנוסים בפורטוגל לפני שהאינקוויזיציה החרימה אותם, והכסף הועבר לבעליהם דרך בנק מנדס.
+  - ציטוט: „was buying and selling the properties and assets of Anusim Jews in Portugal before they were confiscated by the Inquisition“
+  - [Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1](https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/) · שורה 21 · confirmed
+- **c18** לפי הסופרת מיכל אהרוני-רגב, כפי שצוטטה ב-Ynet, גרציה שלחה סוכנים עם שטרות חוב בשווי רכושם של הנמלטים.
+  - ציטוט: „Doña Gracia would send her agents with promissory notes to the value of the property.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 68 · confirmed
+- **c24** לפי Aish, ההיסטוריון ססיל רות' כתב ב-1946 שגרציה הייתה 'המוח' שמאחורי הארגון המשוכלל.
+  - ציטוט: „Writing in 1946, the British historian Cecil Roth noted that Gracia was the “brains behind the whole of this elaborate organization”“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 25 · confirmed
+- **c26** לפי הספרייה הלאומית, קרל החמישי הציע להשיא את ריינה בת ה-15 לדוכס פרננדו דה ארגון.
+  - ציטוט: „He told her of his proposal to marry off the 15-year-old Reyna to Duke Fernando de Aragón.“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 7 · confirmed
+- **c27** לפי הספרייה הלאומית, גרציה הכריזה שבתה ריינה נחטפה בידי בן דודה שאהב אותה, כחלק מתוכנית להימלט.
+  - ציטוט: „declared that her daughter Reyna had been kidnapped by her cousin who had fallen in love with her and could not control his passions“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 16 · confirmed
+- **c29** לפי הספרייה הלאומית, המאבק המשפטי עם קרל החמישי הסתיים כשגרציה הסכימה להעניק לו הלוואה ללא ריבית לשנתיים.
+  - ציטוט: „This legal-religious-romantic saga finally came to a close when Dona Gracia agreed to compensate Emperor Charles V by granting him an interest-free loan for two years“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 24 · confirmed
+- **c30** לפי האנציקלופדיה לנשים, ב-1543 החליטה גרציה לעזוב את אנטוורפן, אך תוכניתה סוכלה במות דיוגו באותה שנה.
+  - ציטוט: „In 1543, Nasi decided to leave Antwerp and relocate elsewhere. Her plans were foiled, however, by the untimely death of Diogo that year.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 17 · confirmed
+- **c31** לפי האנציקלופדיה היהודית (1906), דיוגו, גיסה, מת בסביבות 1545 לפני שיצאה מאנטוורפן.
+  - ציטוט: „All preparations had been made for departure, when her brother-in-law Diogo, who had married her younger sister, died (c. 1545).“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 7 · confirmed
+- **c35** לפי האנציקלופדיה היהודית (1906), אחותה הצעירה הלשינה עליה לשלטונות ונציה כיהודייה סודית שמתכוונת לברוח לטורקיה עם רכושה.
+  - ציטוט: „betrayed the latter as a secret Jewess to the Venetian authorities, alleging that she intended to flee with her wealth to Turkey“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 8 · confirmed
+- **c36** לפי האנציקלופדיה לנשים, בריאנדה מנדס הלשינה בפומבי על גרציה כיהודייה.
+  - ציטוט: „Brianda Mendes publicly denounced her sister-in-law as a Jew.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 19 · confirmed
+- **c37** לפי האנציקלופדיה היהודית (1906), מלך צרפת וסנאט ונציה החרימו את רכוש משפחת מנדס ואסרו את גרציה בוונציה כדי למנוע את בריחתה.
+  - ציטוט: „the King of France as well as the Senate of Venice confiscated the property of the Mendes family, and imprisoned Gracia at Venice in order to prevent her flight“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 8 · confirmed
+- **c38** לפי האנציקלופדיה היהודית (1906), משה האמון, רופא הסולטן, נרתם לעניין בתקווה שיורשת גרציה תינשא לבנו.
+  - ציטוט: „Moses Hamon, physician to the sultan, also took the matter up, hoping that the heiress of the wealthy Gracia would marry his son.“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 8 · confirmed
+- **c39** לפי האנציקלופדיה לנשים, יוסף האמון, רופא סולימאן ומיודד עם משפחת מנדס, שכנע את הסולטן להתערב למענה.
+  - ציטוט: „Joseph Hamon, Suleiman the Magnificent's Jewish physician and a friend of the Mendes family, persuaded the sultan to intervene“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 20 · confirmed
+- **c41** לפי האנציקלופדיה לנשים, מחאות עות'מאניות ושוחדות רבים הביאו לשחרורה ב-1549.
+  - ציטוט: „Ottoman protests and numerous bribes, however, did secure the release of Nasi in 1549.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 23 · confirmed
+- **c42** לפי האנציקלופדיה לנשים, בפרארה הסירה גרציה את מסווה הנצרות והכריזה על אמונתה ביהדות.
+  - ציטוט: „Like many of her compatriots, she shed her Christian guise and proclaimed her faith in Judaism.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 25 · confirmed
+- **c44** לפי האנציקלופדיה לנשים, ב-1553 הגיעה גרציה לאיסטנבול, הוכרה כמנהיגת הקהילה היהודית והתיישבה בשכונת גלאטה.
+  - ציטוט: „In 1553, when Nasi reached Istanbul, she was acknowledged as the leader of the Jewish community there and settled in the exclusive district of Galata“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 29 · confirmed
+- **c45** לפי האנציקלופדיה לנשים, גרציה ארגנה באיסטנבול קונסורציום של מוסלמים ויהודים לסחר בתבלינים, חיטה וצמר.
+  - ציטוט: „Nasi also organized a consortium of Muslims and Jews in Istanbul to trade in such varied commodities as spices, wheat, and wool.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 29 · confirmed
+- **c46** לפי האנציקלופדיה לנשים, גרציה מימנה בתי חולים ובתי ספר יהודיים, תמכה בסטודנטים יהודים ומימנה תרגום והדפסה של ספרים יהודיים.
+  - ציטוט: „she undertook the funding of Jewish hospitals and schools, the subsidy of Jewish students, and the translation and printing of Jewish texts“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 29 · confirmed
+- **c47** לפי Aish, מדי יום נכנסו 80 עניים לארמונה לקבל ארוחות חינם.
+  - ציטוט: „Each day, 80 poor people entered her grand palace to receive free meals.“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 31 · confirmed
+- **c48** לפי הידברות, בחורף הקשה של 1567 קנתה גרציה בגדים ועצי הסקה לעניים.
+  - ציטוט: „בחורף הקשה של שנת 1567 היא קנתה המוני בגדים ועצי הסקה עבור העניים“
+  - [Hidabroot, history and archaeology article on Doña Gracia](https://www.hidabroot.org/article/1198831) · שורה 15 · confirmed
+- **c49** לפי Aish, ב-1559 ייסדה גרציה בית כנסת בסלוניקי, עיר שבה מצאו מקלט אנוסים רבים מספרד.
+  - ציטוט: „In 1559, Gracia established a synagogue in Salonika, in Greece, a city in which many secret Jews from Spain were finding refuge.“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 34 · confirmed
+- **c50** לפי My Jewish Learning, ב-1553 תורגם התנ"ך לספרדית ופורסם בשתי מהדורות, ונקרא תנ"ך פרארה.
+  - ציטוט: „In 1553 the Hebrew Bible was translated into Spanish and published in two editions, one for Christians and one for Jews.“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · שורה 21 · confirmed
+- **c51** לפי הספרייה הלאומית, גרציה תרמה סכום משמעותי למימון הדפסת תנ"ך האנוסים בידי אברהם אושקי ויום טוב אטיאס.
+  - ציטוט: „Dona Gracia donated a significant sum of money to fund the efforts of Abraham Usque and Yom Tob Atias, who sought to print a converso bible.“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · שורה 33 · confirmed
+- **c52** לפי האנציקלופדיה לנשים, ב-1555 נשרפו באנקונה 24 יהודים בהמלצת האינקוויזיציה ו-100 נוספים נאסרו.
+  - ציטוט: „At the instigation of the Inquisition, 24 Jews were burned to death in Ancona, while 100 more were imprisoned.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 31 · confirmed
+- **c54** לפי האנציקלופדיה לנשים, גרציה ארגנה חרם בינלאומי על נמל אנקונה.
+  - ציטוט: „Nasi undertook the organization of an international boycott against Ancona“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 35 · confirmed
+- **c58** לפי האנציקלופדיה לנשים, גרציה גייסה את סולימאן ואף הכתיבה את המכתב החריף ששלח לאפיפיור.
+  - ציטוט: „She recruited Suleiman to assist her, and even dictated the stern letter which he dispatched to the pope.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 32 · confirmed
+- **c55** לפי האנציקלופדיה לנשים, בתחילה הורגש החרם בעוצמה באנקונה: סוחרים נוצרים רבים פשטו רגל והייתה מחסור חמור בסחורות טורקיות.
+  - ציטוט: „Initially, the boycott was strongly felt in Ancona. Many bankruptcies occurred among Christian merchants, and there was a severe shortage of Turkish goods.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 36 · confirmed
+- **c80** לפי האנציקלופדיה לנשים, החרם על אנקונה קרס, אך סחורה של משפחת מנדס לא עברה עוד בנמל אנקונה.
+  - ציטוט: „The measure proved ineffective, and at length the boycott collapsed. No cargo owned by the Mendes family, however, ever passed through the port of Ancona again.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 36 · confirmed
+- **c59** לפי הידברות, ב-1561 קיבלה גרציה אישור מהסולטן סולימאן לבנות מחדש את טבריה תמורת אלף דוקטים לשנה.
+  - ציטוט: „בשנת 1561 היא קיבלה אישור מהסולטן סולימן לבנות מחדש את העיר טבריה, תמורת אלף דוקטי זהב לשנה.“
+  - [Hidabroot, history and archaeology article on Doña Gracia](https://www.hidabroot.org/article/1198831) · שורה 16 · confirmed
+- **c62** לפי Ynet, גרציה וחתנה שלחו כסף לאזור, בנו בתים, חנכו בית כנסת והחלו לבנות חומה סביב העיר.
+  - ציטוט: „Doña Gracia and her son-in-law sent money to the region, built homes, inaugurated a synagogue, and start building a wall around the developing city.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 98 · confirmed
+- **c65** לפי Ynet, היא מילאה את צוואת בעלה והעבירה את שרידיו מליסבון להר הזיתים בירושלים.
+  - ציטוט: „reinterring his remains, from a church cemetery in Lisbon, to Jerusalem’s Mount of Olives“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 57 · confirmed
+- **c64** לפי Aish, גרציה הוציאה את גופת בעלה מבית קברות בליסבון והביאה אותו לקבורה מחדש בטבריה.
+  - ציטוט: „Now, with great difficulty, she had his body removed from the church graveyard in Lisbon where it was interred and brought to Israel, where he was reburied in Tiberias.“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 37 · confirmed
+- **c66** לפי האנציקלופדיה לנשים, גופת בעלה הועלתה מליסבון ונקברה בעמק יהושפט מחוץ לירושלים.
+  - ציטוט: „his body was exhumed and transported to Palestine, where it was interred in the Jehoshaphat Valley, outside of Jerusalem.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 29 · confirmed
+- **c67** לפי הידברות, דונה גרציה נפטרה ב-1569 לא רחוק מקושטא, בטרם הגשימה את חלומה לעלות לארץ ישראל.
+  - ציטוט: „אולם ב-1569 נפטרה דונה גרציה לא רחוק מקושטא, בטרם הגשימה את חלומה לעלות לארץ ישראל.“
+  - [Hidabroot, history and archaeology article on Doña Gracia](https://www.hidabroot.org/article/1198831) · שורה 16 · confirmed
+- **c72** לפי Ynet, אחדות משערת שגרציה אולי הורעלה, ומאמינה שהאפיפיור פאולוס הרביעי אחראי למותה.
+  - ציטוט: „Although Gracia lived to 59, considered advanced at the time, Ahdoot proposes she may have been poisoned“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 105 · confirmed
+- **c79** לפי האנציקלופדיה היהודית (1906), היא עשתה הקרבות גדולות כדי למנוע הכנסת האינקוויזיציה לפורטוגל והייתה 'המלאך השומר' של האנוסים.
+  - ציטוט: „She made great sacrifices to prevent the introduction of the Inquisition into Portugal, and was the guardian angel of the Maranos.“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 10 · confirmed
+- **c74** לפי ערוץ 7, נשיא המדינה שמעון פרס ציין במשכן הנשיא 500 שנה להולדתה של דונה גרציה.
+  - ציטוט: „נשיא המדינה שמעון פרס ציין היום במשכן הנשיא 500 להולדתה של אשת העסקים דונה גרציה“
+  - [Arutz Sheva (inn.co.il), article on Doña Gracia](https://www.inn.co.il/news/210654) · שורה 3 · confirmed
+- **c75** לפי ערוץ 7, פרס אמר שכשהחליטה גרציה לשוב למולדת העתיקה היא הייתה לציונית הראשונה.
+  - ציטוט: „כשהחליטה לשוב למולדת העתיקה ולחדש המורשת הגדולה, היא הייתה לציונית הראשונה“
+  - [Arutz Sheva (inn.co.il), article on Doña Gracia](https://www.inn.co.il/news/210654) · שורה 6 · confirmed
+- **c76** ב-2010 פורסם בגיליון 213 של 'עת-מול' מאמר לציון 500 שנה להולדת דונה גרציה נשיא.
+  - ציטוט: „יהודים ואנוסים, בסתר ובגלוי - 500 שנה להולדת דונה גרציה נשיא“
+  - [Hebrew University research record, Jews and Conversos, Hidden and Open: 500 Years Since the Birth of Doña Gracia Nasi](https://cris.huji.ac.il/en/publications/%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D-%D7%95%D7%90%D7%A0%D7%95%D7%A1%D7%99%D7%9D-%D7%91%D7%A1%D7%AA%D7%A8-%D7%95%D7%91%D7%92%D7%9C%D7%95%D7%99-500-%D7%A9%D7%A0%D7%94-%D7%9C%D7%94%D7%95%D7%9C%D7%93%D7%AA-%D7%93%D7%95%D7%A0%D7%94-%D7%92%D7%A8%D7%A6%D7%99%D7%94-%D7%A0%D7%A9%D7%99%D7%90/) · שורה 1 · confirmed
+- **c77** לפי Ynet, גרציה לא נכנסה לזיכרון הקולקטיבי הישראלי.
+  - ציטוט: „Sadly, this formidable woman never made it into the Israeli collective memory.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 107 · confirmed
+- **c56** לפי האנציקלופדיה לנשים, יהודים רבים הטילו ספק אם החרם אינו פוגע דווקא ביהודי אנקונה שאותם ביקשו להגן עליהם.
+  - ציטוט: „Many Jews, both inside the Ottoman Empire and without, wondered aloud whether they were not merely hurting those they sought to protect“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 35 · confirmed
+- **c57** לפי Ynet, רבנים רבים תמכו בצעד, אך יהודים רבים באנקונה, מחשש לפרנסתם, התנגדו לו.
+  - ציטוט: „Numerous rabbis supported the daring step, but many Jews in Ancona, fearing for their own livelihoods, were against it.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 81 · confirmed
+- **c32** לפי My Jewish Learning, מינוי גרציה למנהלת חלקה של דיוגו גרם לריב מר בינה לבין בריאנדה, שהשפעותיו נמשכו שנים.
+  - ציטוט: „This assignment caused a bitter fight between Beatrice and Brianda that had ramifications for many years afterward.“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · שורה 16 · confirmed
+- **c63** לפי Ynet, היהודים לא נענו בהתלהבות לקריאותיה להתיישב בארץ.
+  - ציטוט: „The Jews did not respond enthusiastically to her calls.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 101 · confirmed
+- **c4** לפי Ynet, אביה, אלברו דה לונה, היה רופא ואמה, פליפה, הייתה ממשפחת בנבנישתי העשירה.
+  - ציטוט: „Her father, Álvaro de Luna, was a doctor and her mother, Felipa, hailed from the wealthy Benveniste family.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 50 · confirmed
+- **c5** לפי האנציקלופדיה לנשים בהיסטוריה העולמית, הוריה אינם ידועים.
+  - ציטוט: „Born Beatrice de Luna in Portugal in 1510; died in 1569 in Istanbul, Turkey; buried in Jehoshaphat Valley, Palestine; though parents unknown“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 5 · confirmed
+- **c23** לפי Jewish Currents, היא פיתחה רשת בריחה למאות אנוסים שנמלטו מספרד ומפורטוגל לאנטוורפן.
+  - ציטוט: „had developed an escape network for hundreds of conversos fleeing Spain and Portugal to Antwerp“
+  - [Jewish Currents, Gracia Mendes Nasi](https://jewishcurrents.org/april-13-gracia-mendes-nasi) · שורה 12 · confirmed
+- **c20** לפי Aish, גרציה נשיא התריסה נגד האינקוויזיציה הספרדית והעבירה אלפי יהודים למקום מבטחים.
+  - ציטוט: „Gracia Nasi defied the Spanish Inquisition to ferry thousands of Jews to safety.“
+  - [Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad](https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/) · שורה 12 · confirmed
+- **c21** לפי Halakha of the Day, גרציה הצילה ממוות, מעוני ומעבדות עשרות אלפי אנוסים.
+  - ציטוט: „to rescue and save from death, misery, and slavery tens of thousands of“
+  - [Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1](https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/) · שורה 6 · confirmed
+- **c22** לפי Ynet, היא הייתה האישה העשירה בעולם וסייעה למאות אלפי יהודים.
+  - ציטוט: „was the richest woman in the world who helped hundreds of thousands of Jews against the leader of the Christian world“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 37 · confirmed
+- **c33** לפי האנציקלופדיה לנשים, ב-1545 נאסרה גרציה בידי השלטונות בוונציה ונכסי משפחת מנדס הוקפאו.
+  - ציטוט: „In 1545, Nasi was imprisoned by Venetian authorities, and all of the Mendes family assets were frozen.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 19 · confirmed
+- **c34** לפי האנציקלופדיה היהודית (1906), רק ב-1549 הצליחה גרציה לנסוע עם בתה ואחותה האלמנה לוונציה.
+  - ציטוט: „It was not until 1549 that she was able to go with her daughter, her widowed sister, and the latter“
+  - [Jewish Encyclopedia (1906), entry on Mendesia, Gracia](https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html) · שורה 8 · confirmed
+- **c53** לפי Jewish Currents, 25 אנוסים נשרפו על המוקד באנקונה ב-1556.
+  - ציטוט: „Twenty-five crypto-Jews were burned at the stake in Ancona, Italy on this date in 1556.“
+  - [Jewish Currents, Gracia Mendes Nasi](https://jewishcurrents.org/april-13-gracia-mendes-nasi) · שורה 12 · confirmed
+- **c60** לפי האנציקלופדיה לנשים, ב-1565 קיבלה גרציה אישור מסולימאן להקים יישוב יהודי חדש בטבריה.
+  - ציטוט: „In 1565, Nasi obtained special permission from Suleiman to build a new Jewish settlement at Tiberias, in Palestine.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 37 · confirmed
+- **c68** לפי Halakha of the Day, שנות חייה היו 1510-1568.
+  - ציטוט: „Doña Gracias Mendes (1510-1568), also known as Doña Gracia Nasí, was probably the woman who did the most for the Jewish people“
+  - [Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1](https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/) · שורה 6 · confirmed
+- **c69** לפי האנציקלופדיה לנשים, לבקשתה נקברה גרציה ליד בעלה בעמק יהושפט.
+  - ציטוט: „At her request, she was buried beside her husband in the Jehoshaphat Valley of Palestine.“
+  - [Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569) · שורה 37 · confirmed
+- **c70** לפי Ynet, מקום קבורתה של גרציה אינו ידוע עד היום.
+  - ציטוט: „Her own burial site is unknown to this day.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 57 · confirmed
+- **c71** לפי אירית אחדות, כפי שצוטטה ב-Ynet, מקום קבורתה הוסתר במכוון.
+  - ציטוט: „Her final resting place was deliberately made to disappear.“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · שורה 104 · confirmed
+- **c-aud-20261128-1** הספרייה הלאומית: הדוכס פרננדו דה ארגון, וריינה הייתה אז בת 15
+  - ציטוט: „marry off the 15-year-old Reyna to Duke Fernando de Aragón“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** My Jewish Learning: האציל הקתולי דון פרנסיסקו ד'ארגון, ב-1536
+  - ציטוט: „a Catholic nobleman, Don Francisco d’Aragon, sought Reyna’s hand in marriage“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** לפי Ynet, אירית אחדות משערת שגרציה אולי הורעלה.
+  - ציטוט: „Ahdoot proposes she may have been poisoned“
+  - [Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia?](https://www.ynetnews.com/magazine/article/sy8jmbp113) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** הספרייה הלאומית: הדוכס פרננדו דה ארגון, וריינה הייתה אז בת 15
+  - ציטוט: „marry off the 15-year-old Reyna to Duke Fernando de Aragón“
+  - [National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V](https://blog.nli.org.il/en/dona_gracia) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** My Jewish Learning: האציל הקתולי דון פרנסיסקו ד'ארגון, ב-1536
+  - ציטוט: „a Catholic nobleman, Don Francisco d’Aragon, sought Reyna’s hand in marriage“
+  - [My Jewish Learning, Doña Gracia Nasi](https://www.myjewishlearning.com/article/dona-gracia-nasi/) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** Encyclopedia.com, Nasi, Gracia Mendes (1510–1569), women's encyclopedia · reference · https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nasi-gracia-mendes-1510-1569
+- **src2** National Library of Israel blog, The Jewish Mother Who Defeated Emperor Charles V · organisation · https://blog.nli.org.il/en/dona_gracia
+- **src3** Aish.com, Dona Gracia Nasi & the Spanish Inquisition's Underground Railroad · press · https://aish.com/dona-gracia-nasi-the-spanish-inquisitions-underground-railroad/
+- **src4** My Jewish Learning, Doña Gracia Nasi · press · https://www.myjewishlearning.com/article/dona-gracia-nasi/
+- **src5** Hidabroot, history and archaeology article on Doña Gracia · press · https://www.hidabroot.org/article/1198831
+- **src6** Jewish Encyclopedia (1906), entry on Mendesia, Gracia · reference · https://www.jewishencyclopedia.com/articles/10674-mendesia-gracia.html
+- **src7** Halakha of the Day, Dona Gracia Mendes (1510–1569): From Lisbon to Tiberias, part 1 · press · https://halakhaoftheday.org/2022/06/24/dona-gracia-mendes-1510-1569-from-lisbon-to-tiberias-part-1/
+- **src8** Jewish Currents, Gracia Mendes Nasi · press · https://jewishcurrents.org/april-13-gracia-mendes-nasi
+- **src9** Ynetnews, The Jewish woman who fought the pope: What happened to the empire of Doña Gracia? · press · https://www.ynetnews.com/magazine/article/sy8jmbp113
+- **src10** Arutz Sheva (inn.co.il), article on Doña Gracia · press · https://www.inn.co.il/news/210654
+- **src11** Hebrew University research record, Jews and Conversos, Hidden and Open: 500 Years Since the Birth of Doña Gracia Nasi · reference · https://cris.huji.ac.il/en/publications/%D7%99%D7%94%D7%95%D7%93%D7%99%D7%9D-%D7%95%D7%90%D7%A0%D7%95%D7%A1%D7%99%D7%9D-%D7%91%D7%A1%D7%AA%D7%A8-%D7%95%D7%91%D7%92%D7%9C%D7%95%D7%99-500-%D7%A9%D7%A0%D7%94-%D7%9C%D7%94%D7%95%D7%9C%D7%93%D7%AA-%D7%93%D7%95%D7%A0%D7%94-%D7%92%D7%A8%D7%A6%D7%99%D7%94-%D7%A0%D7%A9%D7%99%D7%90/
+
+## תמונות (19)
+
+- **m1** מדליית ברונזה עם פרופיל של אישה עטורת כיסוי ראש, ועליה כתובת עברית; לפי הספרייה הלאומית זו מדליה לכבוד גרציה נשיא הצעירה, אחייניתה של דונה גרציה, ולא דונה גרציה עצמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gracianasimedal.jpg · Wikimedia Commons · קרדיט: Pastorino di Giovan Michele de' Pastorini · רישיון: Public domain
+- **m2** ציור דיגיטלי מודרני של אישה עם כיסוי ראש כחול ותליון חמסה; לפי תיאור Commons זהו דיוקן של דונה גרציה מנדס נשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Do%C3%B1a_Gracia_Mendes_Nasi.png · Wikimedia Commons · קרדיט: Rubyleah · רישיון: CC BY-SA 4.0
+- **m3** תצוגת דמויות במוזיאון: נשים בכובעים צהובים ובבגדי חרפה לפני נזיר שכותב בספר, בתערוכה על האינקוויזיציה והיהודים במוזיאון בית דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Inquisition_and_the_Jews_Tiberias.JPG · Wikimedia Commons · קרדיט: Team Venture · רישיון: CC BY-SA 4.0
+- **m4** דיוקן ממוסגר של אישה על קיר במוזיאון, ולידו קטע כתובת עברית מעוטרת; לפי תיאור Commons זה המוזיאון הספרדי בטולדו והדיוקן מוצג כדיוקן של דונה גרציה מנדס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Museo_Sefard%C3%AD_de_Toledo._Retrato_de_Do%C3%B1a_Gracia_Mendes_%28Hanah_Nas%C3%AD%29.jpg · Wikimedia Commons · קרדיט: Encina waslala · רישיון: CC BY-SA 4.0
+- **m5** מבנה עץ גבוה עם סורגים מעוצבים בלובי של מלון ומוזיאון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_01.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m6** דגם של חצר בנויה אבן מאחורי זכוכית וקשת, בתערוכת מלון ומוזיאון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_07.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m7** דיוקן עגול של אישה בפרופיל על קיר עץ, ולצדו כלי נגינה בויטרינה, בלובי מלון ומוזיאון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_06.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m8** כניסת מלון דונה גרציה בטבריה, עם שלט בעברית ובאנגלית ועם סמל מדליה של המוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_22.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m9** חפצי נחושת, כלי תצוגה ושלטי מידע על בית נשיא בתערוכה של מלון ומוזיאון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_03.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m15** גומחת עץ מגולפת עם כלי חרסינה ושרפרפים בלובי מלון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dona_Gracia_Hotel_and_Museum_Tiberias_02.jpg · Wikimedia Commons · קרדיט: Hoshvilim · רישיון: CC BY-SA 4.0
+- **m17** בניין מלון דונה גרציה בטבריה, עם שלט בעברית ובאנגלית ודגלים בחזית.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%9E%D7%9C%D7%95%D7%9F_%D7%93%D7%95%D7%A0%D7%94_%D7%92%D7%A8%D7%A6%D7%99%D7%94_%D7%98%D7%91%D7%A8%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: Diana2200 · רישיון: CC BY-SA 4.0
+- **m18** דלת כניסה מגולפת עם חלון מניפה, בכניסה למלון דונה גרציה בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%93%D7%9C%D7%AA_%D7%9B%D7%A0%D7%99%D7%A1%D7%94_%D7%93%D7%95%D7%A0%D7%94_%D7%92%D7%A8%D7%A6%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: Diana2200 · רישיון: CC BY-SA 4.0
+- **m19** לובי מלון דונה גרציה בטבריה: עמודי עץ, שולחנות וכיסאות.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%94%D7%9C%D7%95%D7%91%D7%99_%D7%93%D7%95%D7%A0%D7%94_%D7%92%D7%A8%D7%A6%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: Diana2200 · רישיון: CC BY-SA 4.0
+- **m20** לובי מלון דונה גרציה בטבריה, עם ריהוט מעוטר ושטיחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%94%D7%9C%D7%95%D7%91%D7%99_%D7%A9%D7%9C_%D7%93%D7%95%D7%A0%D7%94_%D7%92%D7%A8%D7%A6%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: Diana2200 · רישיון: CC BY-SA 4.0
+- **m21** חצר אבן עם קשתות ושלט GRAZIA מעל אחד הפתחים, בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A6%D7%A8%D7%95%D7%AA_%D7%95%D7%92%D7%9C%D7%A8%D7%99%D7%95%D7%AA.JPG · Wikimedia Commons · קרדיט: Mariamit · רישיון: CC BY-SA 3.0
+- **m23** אבן זיכרון "מצפה דונה גרציה", 500 להולדתה, 1510–2010, ומאחוריה הכינרת.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_11851_dona_gracia_lookout_tiberias.jpg · Wikimedia Commons · קרדיט: ד"ר אבישי טייכר · רישיון: CC BY 2.5
+- **m25** בתים לחוף הכינרת בטבריה, צילום שחור-לבן ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:120031_tiberias_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ארכיון זאב וילנאי · רישיון: Public domain
+- **m26** מסגד ומינרט ברחוב בטבריה, צילום שחור-לבן ישן של פרנק שולטן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Al-Amari_mosque_and_the_street_next_to_it%2C_NINO_F_Scholten_Tiberiade_01.tiff · Wikimedia Commons · קרדיט: Frank Scholten · רישיון: Public domain
+- **m27** גדות הכינרת בדרך מטבריה לכפר נחום, צילום ישן עם אנשים וחמור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fotografi_fr%C3%A5n_sj%C3%B6n_Tiberias_-_Hallwylska_museet_-_104247.tif · Wikimedia Commons · קרדיט: Jenny Bergensten · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m10** סרטון של כאן חינוכית על דונה גרציה, בת אנוסים מפורטוגל שהפכה לאחת הנשים העשירות במאה ה-16. · https://www.youtube.com/watch?v=ERygnoZ2oDg · כאן חינוכית
+- **m11** סרטון של מוזיאון המורשת היהודית על דונה גרציה מנדס נשיא, שנולדה ב-1510 בפורטוגל והייתה אחת הנשים העשירות בעולם. · https://www.youtube.com/watch?v=Rq30Ikq4S20 · Museum of Jewish Heritage
+- **m12** סרטון מפרויקט הגיבורים של בית התפוצות על דונה גרציה, אלמנה יהודייה שהניעה תבלינים וצבאות של סולטנים ומלכים. · https://www.youtube.com/watch?v=_xUu2MZkRcg · Pitchi Poy
+- **m13** פרק בפודקאסט על דונה גרציה, מילדות במשפחת אנוסים בפורטוגל ועד קושטא, ועל עמידתה מול מלכים, אפיפיורים וסולטנים. · https://www.youtube.com/watch?v=7E_xavxvk3k · Noam Eshkoli
+- **m14** פרק של קול המקום על האימפריה הכלכלית של דונה גרציה, מאשת עסקים אנוסה ועד שיקום טבריה. · https://www.youtube.com/watch?v=PEl1GZv2a60 · KolHaMakom
+
+## מחלוקות (14)
+
+- האם הוריה של גרציה ידועים?
+  - Ynet: אביה, אלברו דה לונה, היה רופא, ואמה, פליפה, הייתה ממשפחת בנבנישתי העשירה ‹c4›
+  - האנציקלופדיה לנשים: הוריה אינם ידועים ‹c5›
+- באיזו שנה מת פרנסיסקו מנדס?
+  - האנציקלופדיה לנשים: ב-1536, בפתאומיות ‹c8›
+  - Halakha of the Day: ב-1538 ‹c9›
+- כמה אנשים הצילה גרציה?
+  - Jewish Currents: מאות אנוסים שנמלטו מספרד ומפורטוגל לאנטוורפן ‹c23›
+  - Aish: אלפי יהודים ‹c20›
+  - Halakha of the Day: עשרות אלפי אנוסים, ממוות, מעוני ומעבדות ‹c21›
+  - לפי כותרת המשנה של Ynet, היא סייעה למאות אלפי יהודים, אך בגוף אותה כתבה נאמר שהצילה אלפי יהודים. ‹c22›
+- מתי מת דיוגו מנדס?
+  - האנציקלופדיה לנשים: ב-1543 ‹c30›
+  - האנציקלופדיה היהודית: בסביבות 1545 ‹c31›
+- מתי הגיעה גרציה לוונציה ונאסרה שם?
+  - האנציקלופדיה לנשים: ב-1545 נאסרה בוונציה, ונכסי משפחת מנדס הוקפאו ‹c33›
+  - האנציקלופדיה היהודית: רק ב-1549 הצליחה לנסוע לוונציה עם בתה ועם אחותה האלמנה ‹c34›
+- מתי שוחררה גרציה מהכלא בוונציה?
+  - האנציקלופדיה היהודית: בסביבות 1550 ‹c40›
+  - האנציקלופדיה לנשים: ב-1549 ‹c41›
+- באיזו שנה התיישבה גרציה בקושטא?
+  - האנציקלופדיה היהודית: ב-1552 ‹c43›
+  - האנציקלופדיה לנשים: ב-1553 ‹c44›
+- כמה יהודים נשרפו באנקונה, ובאיזו שנה?
+  - האנציקלופדיה לנשים: 24 יהודים ב-1555, ועוד 100 נאסרו ‹c52›
+  - Jewish Currents: 25 אנוסים ב-1556 ‹c53›
+- באיזו שנה קיבלה גרציה אישור לטבריה?
+  - הידברות: ב-1561, לבנות מחדש את העיר ‹c59›
+  - לפי האנציקלופדיה לנשים, בתיאור קורות חייה, ב-1565 קיבלה גרציה אישור מיוחד מסולימאן להקים יישוב יהודי חדש בטבריה. ‹c60›
+- היכן נקבר מחדש פרנסיסקו מנדס?
+  - Aish: בטבריה ‹c64›
+  - Ynet: בהר הזיתים בירושלים ‹c65›
+  - האנציקלופדיה לנשים: בעמק יהושפט מחוץ לירושלים ‹c66›
+- באיזו שנה מתה גרציה?
+  - הידברות והאנציקלופדיה היהודית: ב-1569 ‹c67, c1›
+  - לפי Halakha of the Day, בגוף המאמר מצוינות שנות חייה 1510–1568. ‹c68›
+- האם מקום קבורתה של גרציה ידוע?
+  - האנציקלופדיה לנשים: לבקשתה נקברה ליד בעלה בעמק יהושפט ‹c69›
+  - Ynet: מקום קבורתה אינו ידוע עד היום ‹c70›
+  - אירית אחדות, כפי שצוטטה ב-Ynet: מקום קבורתה הוסתר במכוון ‹c71›
+- מה היה שמו של האציל שביקש לשאת את ריינה?
+  - הספרייה הלאומית: הדוכס פרננדו דה ארגון, וריינה הייתה אז בת 15 ‹c-aud-20261128-1›
+  - My Jewish Learning: האציל הקתולי דון פרנסיסקו ד'ארגון, ב-1536 ‹c-aud-20261128-2›
+- מה היה שמו של האציל שביקש לשאת את ריינה?
+  - הספרייה הלאומית: הדוכס פרננדו דה ארגון, וריינה הייתה אז בת 15 ‹c-aud-20261128-1›
+  - My Jewish Learning: האציל הקתולי דון פרנסיסקו ד'ארגון, ב-1536 ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא ידוע כמה אנשים בדיוק עברו ברשת הבריחה; המקורות נותנים מספרים רחוקים מאוד זה מזה
+- לא ידוע היכן נקברה גרציה
+- לא ידוע כמה זמן החזיקה העיר היהודית בטבריה מעמד; נאמר רק שזה היה לזמן קצר
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://cdn.jwa.org/encyclopedia/article/nasi-dona-gracia
+- מחלוקת שנרשמה במחקר: The number of people rescued is given as hundreds in popular sources. No primary source gives a precise figure.
+- מחלוקת שנרשמה במחקר: The spice-ship and England route details come mainly from popular outlets such as Aish. Scholarly sources stress the overland network from Antwerp and Venice, so check the ship details against Bodian and other academic work.
+- מחלוקת שנרשמה במחקר: Some sources say her escape network ran mainly through Antwerp, Venice and Ferrara, not directly on her own ships.
+- מחלוקת שנרשמה במחקר: The sources use different names and spellings: Beatriz de Luna, Gracia Mendes, Gracia Nasi, Doña Gracia.

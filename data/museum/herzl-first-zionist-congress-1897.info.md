@@ -1,0 +1,323 @@
+# דף מידע: הרצל כינס בבאזל את הקונגרס הציוני הראשון, והקים את ההסתדרות הציונית
+
+`herzl-first-zionist-congress-1897` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (82)
+
+- **c55** בנימין זאב (תיאודור) הרצל, איש וינה, הוא מי שהוביל את הקונגרס, לפי מקור ראשון.
+  - ציטוט: „קשה למצוא אדם ראוי לשני הכתרים הללו כבנימין זאב (תיאודור) הרצל.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 2 · confirmed
+- **c20** הרצל, עיתונאי ומחזאי בעל דוקטורט במשפטים, סיקר ב-1894 את משפט דרייפוס.
+  - ציטוט: „an Austro-Austrian journalist and playwright with a doctorate in law covered Captain Alfred Dreyfus“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 7 · confirmed
+- **c1** האנציקלופדיה היהודית: הקונגרס הציוני הבינלאומי התכנס בבאזל ב-29, 30 ו-31 באוגוסט 1897 בקזינו העירוני (Stadt Casino) ונקרא ביוזמת ד"ר תיאודור הרצל.
+  - ציטוט: „An international Zionist convention held at Basel on Aug. 29, 30, and 31, 1897, in the Stadt Casino, and which was called at the instance of Dr. Theodore Herzl.“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 3 · confirmed
+- **c3** לפי האנציקלופדיה היהודית, בקונגרס השתתפו יהודים מכל חלקי העולם.
+  - ציטוט: „It was attended by Jews from all parts of the world“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 3 · confirmed
+- **c16** הצירים ניסחו הצהרת יעדים ועקרונות, תוכנית באזל, שהפכה למצע ההסתדרות הציונית שהוקמה בקונגרס.
+  - ציטוט: „The delegates formulated a statement of goals and principles, known as the Basel Program, which became the platform of the Zionist Organization founded at the congress.“
+  - [Posen Library, The First Zionist Congress](https://www.posenlibrary.com/node/7954) · שורה 2 · confirmed
+- **c11** לפי נוסח התוכנית, מטרת הציונות היא ליצור לעם היהודי בית בפלשתינה המובטח על פי המשפט הציבורי.
+  - ציטוט: „The aim of Zionism is to create for the Jewish people a home in Palestine secured by public law.“
+  - [Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme'](https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7) · שורה 6 · confirmed
+- **c17** הקונגרס הציוני הראשון בחר בהרצל לנשיא ההסתדרות הציונית.
+  - ציטוט: „The First Zionist Congress also elected Herzl president of the Zionist Organization“
+  - [Posen Library, The First Zionist Congress](https://www.posenlibrary.com/node/7954) · שורה 2 · confirmed
+- **c18** הקונגרס אימץ את "התקווה" כהמנון הארגון, והיא אומצה מאוחר יותר כהמנון הלאומי של מדינת ישראל.
+  - ציטוט: „adopted “Hatikvah” as the organization’s anthem (later adopted by the State of Israel as its national anthem)“
+  - [Posen Library, The First Zionist Congress](https://www.posenlibrary.com/node/7954) · שורה 2 · confirmed
+- **c43** ב-2022, במלאת 125 שנה לקונגרס, כינסה ההסתדרות הציונית העולמית קונגרס יובל שבו השתתפו אלפים.
+  - ציטוט: „This year marks the 125th anniversary of the Congress, and the WZO is convening an anniversary Congress with thousands attending“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 24 · confirmed
+- **c57** הקונגרס הציוני הראשון התקיים בבזל באוגוסט 1897, ובו הוקמה ההסתדרות הציונית העולמית.
+  - ציטוט: „היה בבחינת תסריט לקונגרס הציוני הראשון שהתקיים בבזל באוגוסט 1897, ושבו הוקמה ההסתדרות הציונית העולמית.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 2 · confirmed
+- **c21** ב-1894 כתב הרצל מחזה שבו נאמר שהוא כבר אינו מאמין שהתבוללות תסיים את האנטישמיות, ושהפתרון היחיד הוא מולדת ליהודים.
+  - ציטוט: „outlining that he no longer believed assimilation would end antisemitism; the only solution was a homeland for Jews.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 7 · confirmed
+- **c23** לפי הבלוג, הרצל כתב את "מדינת היהודים" ב-1896.
+  - ציטוט: „Herzl wrote “Der Judenstaat” (The Jewish State, 1896), his grand manifesto outlining his plans for political Zionism“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 7 · confirmed
+- **c73** לפי מקור ראשון, פעילותו הציונית הציבורית של הרצל נמשכה מהפגישה עם הברון הירש ופרסום "מדינת היהודים" ביוני 1895 ועד מותו ביולי 1904.
+  - ציטוט: „מאז הפגישה עם הברון הירש ופרסום "מדינת היהודים" ביוני 1895, ועד מותו ביולי 1904“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 26 · confirmed
+- **c22** לפי הבלוג, עם אמונתו בציונות ותפקיד ההנהגה החל הרצל לאמץ את זהותו היהודית.
+  - ציטוט: „However, with his belief in Zionism and leadership role, he began to embrace his Jewish identity“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 7 · confirmed
+- **c56** הרצל הקים בעצמו את השבועון "די וולט", ביטאון התנועה הציונית.
+  - ציטוט: „הקים בעצמו עיתון (השבועון "די וולט", ביטאון התנועה הציונית)“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 2 · confirmed
+- **c52** שנה לפני הקונגרס לעג לרעיון הציוני של הרצל העיתון האוסטרי "וינר אלגמיינה צייטונג", בבעלות יהודית, שפרסם תיאור משעשע של המכבים בורחים בבהלה.
+  - ציטוט: „Even a year before the Congress, Herzl was mocked by Jewish-owned Austrian newspaper Wiener Allgemine Zeitung, which reacted to his Zionist idea by publishing a humorous depiction of the Maccabees running away in a panic.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 84 · confirmed
+- **c24** הרצל נתקל בהתנגדות רבה לקונגרס מצד רבים בקהילה היהודית.
+  - ציטוט: „Herzl faced opposition after opposition to his Congress from many within the Jewish community.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 8 · confirmed
+- **c25** הרצל רצה לקיים את הקונגרס במינכן, בשל מרכזיותה והזמינות של מזון כשר.
+  - ציטוט: „Additionally, Herzl wanted the Congress held in Munich, Germany, because of its centrality and access to kosher food.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 9 · confirmed
+- **c26** הרצל בחר בבאזל, כי בעיירה הקטנה לא היו קונפליקטים סביב אירוח הקונגרס.
+  - ציטוט: „Herzl decided on having the Congress in Basal, Switzerland because the small town had no conflicts with hosting the Congress.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 9 · confirmed
+- **c27** בשווייץ לא הותרה שחיטה כשרה, אך ניתן היה להביא בשר מגרמניה.
+  - ציטוט: „However, there was no kosher slaughtering allowed in the country, but they could bring meat from Germany.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 9 · confirmed
+- **c60** ד"ר דוד פרבשטיין מציריך שכר מרתף בירה עם בימת קברט, והרצל ביטל זאת והעביר את הקונגרס לאולמי הקזינו העירוני.
+  - ציטוט: „שכר לתומו מרתף בירה זול עם בימת קברט זעירה שהתאימה לבידור קל של בית קפה. הרצל ביטל מיד את העסקה והעביר את הקונגרס לאולמי הקזינו העירוני“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 8 · confirmed
+- **c28** המארגנים שכרו את הקזינו העירוני, שכלל אולם קונצרטים.
+  - ציטוט: „They rented the City Casino, which had a concert hall.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 9 · confirmed
+- **c59** משרדי הנהלת הקונגרס שהעמידה העירייה הוקמו בחנות של חייט שזה עתה התרוקנה מבעליה.
+  - ציטוט: „המשרדים מוקמו בחנותו של חייט שזה עתה התרוקנה מבעליה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 7 · confirmed
+- **c58** הרצל השתקע בבזל במלון "שלושת המלכים" (Trois Rois).
+  - ציטוט: „הרצל השתקע במלון Trois Rois (שלושת המלכים). מתחת לחלונותיו זרמו מימיו האפרוריים של הריין.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 7 · confirmed
+- **c64** בהזמנות לקונגרס ציין הרצל שחליפה שחורה רשמית ועניבת פרפר לבנה הן חובה בישיבת הפתיחה החגיגית.
+  - ציטוט: „חליפה רשמית שחורה ועניבת פרפר לבנה הם חובה בישיבת הפתיחה החגיגית“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 15 · confirmed
+- **c67** העיתון "נויה פרייה פרסה", שבו עבד הרצל, החרים את הקונגרס, אך הרצל גייס 26 כתבים של עיתונים אירופיים חשובים.
+  - ציטוט: „העיתון שבו עבד הרצל, החרים את הקונגרס, אך הוא הצליח לקבץ 26 כתבים של עיתונים אירופיים חשובים“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 18 · confirmed
+- **c75** לפי מקור ראשון, הרצל הפיק וביים את הקונגרס בקפדנות ובכישרון תיאטרלי, וקבע את כל פרטיו.
+  - ציטוט: „והוא שימש מפה ומצפן להקמת מדינת היהודים. מי שהפיק וביים אותו בקפדנות ובכישרון תיאטרלי, תוך עמידה על כל פרט עד האחרון שבהם, היה הרצל.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 6 · confirmed
+- **c19** לפי בלוג ב-Times of Israel, ב-29–31 באוגוסט 1897 כינס הרצל את הקונגרס הציוני הראשון בבאזל, והוא היה המפגש החילוני הראשון על יצירת מדינה יהודית.
+  - ציטוט: „Theodor Herzl convenes the First Zionist Congress in Basel, Switzerland, the first secular meeting about creating a Jewish state.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 6 · confirmed
+- **c45** הצירים נכנסו לאולם הקונצרטים של הקזינו העירוני, שעוטר בדגלים כחולים-לבנים לכבוד האירוע.
+  - ציטוט: „Dressed in festive formal attire, the delegates entered the municipal casino concert hall, which was decorated with blue and white flags for the occasion.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 26 · confirmed
+- **c61** מעל פתח הכניסה לאולם נתלה דגל כחול-לבן, על פי הרעיון של דוד וולפסון.
+  - ציטוט: „מעל פתח הכניסה תלו דגל כחול־לבן, על פי הרעיון של דוד וולפסון.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 8 · confirmed
+- **c46** הזקן שבצירים, ד"ר קרפל ליפה, כיסה את ראשו וברך "שהחיינו" לדמעות הצירים.
+  - ציטוט: „He covered his head, and to the tears of the delegates, recited the sheheheyanu blessing, thanking God for bringing the Jews to this time.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 29 · confirmed
+- **c4** ד"ר קרפל ליפה מיאסי שברומניה, שנודע בעבודתו בתנועת ההתיישבות היהודית ברומניה, שימש נשיא כבוד של הקונגרס הראשון.
+  - ציטוט: „Dr. Karpel Lippe of Jassy, Rumania, well known by his work in the Jewish colonization movement in Rumania, acted as honorary president of the first Congress“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 4 · confirmed
+- **c68** ד"ר קרפל ליפה נאם שלושים דקות במקום עשר הדקות שהקצה לו הרצל.
+  - ציטוט: „ד"ר ליפא האריך בדבריו מעבר למוסכם ונאם שלושים דקות במקום עשר שהקצה לו הרצל.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 20 · confirmed
+- **c69** כשהרצל עלה לבמה הגיב הקהל בתשואות, ברקיעות רגליים, בנפנוף מטפחות ובקריאות הידד.
+  - ציטוט: „הקהל הנרעש הגיב בתשואות גוברות, רקיעות רגליים על רצפת העץ, נפנוף מטפחות וקריאות הידד.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 21 · confirmed
+- **c70** בנאומו אמר הרצל שאומה חייבת לעזור לעצמה ושאחרים לא יעזרו לה.
+  - ציטוט: „יהודי שידע לגאול את עצמו. אומה חייבת לעזור לעצמה, אחרים לא יעזרו לה“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 23 · confirmed
+- **c35** אזכור ההתיישבות בפלשתינה בנאום הפתיחה של הרצל עורר מחיאות כפיים סוערות באולם, שנמשכו רבע שעה.
+  - ציטוט: „Herzl was relaxed in his tone, but the mention of settling in Palestine led to loud applause in the hall; the raucous lasted a quarter of an hour.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 12 · confirmed
+- **c47** מרדכי בן-עמי תיאר את התגובה לנאום הפתיחה של הרצל: הרגשה שחלום העם בן אלפיים השנה נפתר ושלפניהם עומד משיח בן דוד.
+  - ציטוט: „It felt as if the great dream of our nation, of 2,000 years, was now solved, and in front us stood Mashiach Ben-David.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 41 · confirmed
+- **c34** הרצל איפשר לארון מרכוס, יהודי חסידי, לנאום בישיבת הפתיחה ולהופיע בלבוש המסורתי שלו.
+  - ציטוט: „He allowed Aron Marcus, a Hasidic Jews, to address the opening session and wear his traditional garb“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 11 · confirmed
+- **c65** מקס נורדאו, שהופיע בחליפה רגילה וסירב ללבוש פראק, קיבל עליו את הדין והחליף לפראק כעבור רבע שעה.
+  - ציטוט: „נורדאו קיבל עליו את הדין. כעבור רבע שעה הוא חזר לבוש פראק.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 15 · confirmed
+- **c33** בשבת הלך הרצל לבית כנסת ועלה לתורה.
+  - ציטוט: „On Shabbat, he attended a synagogue and had a Torah aliyah, where he said the blessing.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 11 · confirmed
+- **c48** הצייר ישראל זנגוויל אמר: על נהר באזל אנו יושבים ומחליטים שלא נבכה עוד.
+  - ציטוט: „On the river of Basel we now sit and resolve: We will weep no more.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 45 · confirmed
+- **c62** הצירים באו מאירופה, מארץ ישראל, מצפון אפריקה ומאמריקה, ורובם היו צעירים ממזרח אירופה.
+  - ציטוט: „הצירים, משתתפי הקונגרס, באו מכל חלקי אירופה, מארץ ישראל, מצפון אפריקה ומאמריקה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 9 · confirmed
+- **c50** בקונגרס נפגשו יהודים מתבוללים מאנגליה, יהודים דתיים דוברי יידיש מכפרי פולין ואינטלקטואלים רוסים מאודסה.
+  - ציטוט: „Assimilated Jews from England alongside religious Yiddish-speaking Jews from small villages in Poland and intellectual Russians from Odessa.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 62 · confirmed
+- **c6** לפי האנציקלופדיה היהודית, בקונגרס הראשון השתתפו כמאה וחמישים צירים, ובשני ובשלישי כמאתיים וחמישים כל אחד.
+  - ציטוט: „The Congress was attended by about one hundred and fifty delegates; the second and the third each by about two hundred and fifty.“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 5 · confirmed
+- **c15** לפי ספריית פוזן, הקונגרס הציוני הראשון אורגן על ידי תיאודור הרצל, ובו השתתפו כמאתיים צירים משבע-עשרה מדינות.
+  - ציטוט: „Organized by the founding figure of political Zionism Theodor Herzl, the congress, in which some two hundred delegates from seventeen countries took part“
+  - [Posen Library, The First Zionist Congress](https://www.posenlibrary.com/node/7954) · שורה 2 · confirmed
+- **c66** לפי מקור ראשון, בפתיחת הקונגרס נכחו באולם 208 צירים מ-16 ארצות.
+  - ציטוט: „הציפיות הרקיעו שחקים. באולם נכחו 208 צירים מ־16 ארצות.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 18 · confirmed
+- **c30** לפי הבלוג, הצירים לא נבחרו, אך ייצגו גורמים שונים בקהילה היהודית משבע-עשרה מדינות.
+  - ציטוט: „The delegates were not elected but did represent different elements within the Jewish community, including seventeen countries.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 10 · confirmed
+- **c31** לפי ההיסטוריון דרק פנסלר, כשבעים צירים ייצגו קהילות או ארגונים יהודיים, והשאר, ובהם עשרה אוהדים לא יהודים, הוזמנו על ידי הרצל עצמו.
+  - ציטוט: „About seventy represented Jewish communities or organizations, and the rest, including ten non-Jewish sympathizers, were invited by Herzl himself.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 10 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, מכיוון שרוב הצירים נשלחו על ידי יותר מקבוצה אחת, ייצגו הם יהודים מכל רחבי העולם, אירוע יחיד במינו בתולדות התפוצה היהודית.
+  - ציטוט: „As most of the delegates were commissioned by more than one group, it may be said that they represented Jews from all parts of the globe, a unique occurrence in the history of the Jewish Diaspora.“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 5 · confirmed
+- **c49** הרצל דיווח לצירים שהתקבלו מעל 550 מברקים, מכתבי תמיכה והצעות.
+  - ציטוט: „There are over 550 telegrams, support letters, suggestions and the like.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 57 · confirmed
+- **c8** לפי האנציקלופדיה היהודית, תושבי באזל קיבלו את הצירים בצורה מצוינת מכל הבחינות.
+  - ציטוט: „The reception given them by the inhabitants of Basel was in every respect excellent.“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 5 · confirmed
+- **c2** לפי האנציקלופדיה היהודית, מטרת הקונגרס הייתה לשקול כיצד לשפר את מצוקת היהודים, ובעיקר יהודי מזרח אירופה, רוסיה, רומניה וגליציה.
+  - ציטוט: „its purpose being to consider how best to relieve the misery of the Jews, particularly those of eastern Europe, Russia, Rumania, and Galicia“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 3 · confirmed
+- **c10** הקונגרס שכינס ד"ר תיאודור הרצל בבאזל באוגוסט 1897 אימץ את תוכנית באזל.
+  - ציטוט: „The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme.“
+  - [Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme'](https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7) · שורה 5 · confirmed
+- **c12** האמצעי הראשון בתוכנית: עידוד התיישבות של עובדי אדמה, בעלי מלאכה וסוחרים יהודים בפלשתינה.
+  - ציטוט: „The Congress contemplates the following means to the attainment of this end: 1. The promotion on suitable lines, of the settlement of Palestine by Jewish“
+  - [Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme'](https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7) · שורה 7 · confirmed
+- **c13** בתוכנית נכללו גם מוסדות מתאימים, מקומיים וכלליים, לפי חוקי כל מדינה, וחיזוק הרגש היהודי והתודעה הלאומית.
+  - ציטוט: „appropriate institutions, local and general, in accordance with the laws of each country. 3. The strengthening of Jewish sentiment and national consciousness.“
+  - [Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme'](https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7) · שורה 9 · confirmed
+- **c14** האמצעי הרביעי בתוכנית: צעדי הכנה להשגת הסכמת ממשלות במידת הצורך.
+  - ציטוט: „4. Preparatory steps towards obtaining government consent as are necessary, for the“
+  - [Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme'](https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7) · שורה 9 · confirmed
+- **c39** הרצל לא רצה להצהיר על מדינה כמטרה, כדי לשמור על מרב היכולת לנהל משא ומתן.
+  - ציטוט: „Herzl did not want to declare statehood as their goal to allow the maximum amount of ability to negotiate“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 15 · confirmed
+- **c51** לפי ג'רוזלם פוסט, הישג הקונגרס החשוב ביותר היה ניסוח ואישור תוכנית באזל, תוכנית להקמת בית יהודי בארץ האבות.
+  - ציטוט: „most importantly, the crafting and approval of the Basel Program, a detailed plan for the establishment of a Jewish home in their ancestral land.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 76 · confirmed
+- **c38** הרצל נבחר לנשיא הקונגרס ולנשיא ההסתדרות הציונית.
+  - ציטוט: „Herzl was elected the president of the Congress and the Zionist Organization“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 14 · confirmed
+- **c53** בסיום הקונגרס הבטיח הרצל שהציונות אינה מתכוונת לפגוע באמונה הדתית של שום זרם ביהדות, וההצהרה זכתה לתשואות עומדות.
+  - ציטוט: „I can assure you that Zionism is not intending to do anything that would harm the religious belief of any aspect that is within Judaism.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 97 · confirmed
+- **c54** מקס בודנהיימר תיאר שסיום הקונגרס שחרר התלהבות שהייתה כבושה עד אז.
+  - ציטוט: „The conclusion of the Congress unleashed an explosion of enthusiasm that was contained until then“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 99 · confirmed
+- **c71** בסיום הקונגרס רשם הרצל ביומנו שבבזל ייסד את מדינת היהודים, ושאילו אמר זאת בפומבי היו צוחקים.
+  - ציטוט: „בבזל ייסדתי את מדינת היהודים. לו אמרתי זאת היום בפומבי, הייתה התשובה צחוק מכל עבר.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 24 · confirmed
+- **c37** ראובן אשר בראודס מהעיתון העברי "המגיד" כתב שדי לעם לדעת שיש לו כעת במה לקוות, שעדיין יש לו רצון לחיות ושהוא לקח את עתידו בידיו.
+  - ציטוט: „It is enough for our people to know that it now has something to hope for, that it still has the will to live, that it has taken its future into its hands.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 13 · confirmed
+- **c41** עד 1901 כינסו הרצל וההסתדרות הציונית את הקונגרס מדי שנה.
+  - ציטוט: „Until 1901, Herzl and the Zionist Organization held the Congress every year“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 24 · confirmed
+- **c5** הרצל נבחר פה אחד ליושב ראש בכל אחד מהקונגרסים הראשונים.
+  - ציטוט: „while Dr. Theodore Herzl was on each occasion unanimously elected as chairman“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 4 · confirmed
+- **c9** לפי תקנון הארגון שאושר בקונגרס השלישי, כל מאה משלמי שקל זכאים לנציג אחד.
+  - ציטוט: „This statute provides that every hundred contributors of one shekel are entitled to one representative.“
+  - [Jewish Encyclopedia, Basel Congress](https://www.jewishencyclopedia.com/articles/2610) · שורה 5 · confirmed
+- **c32** בקונגרס הראשון לא הייתה לנשים זכות הצבעה, והן קיבלו אותה בקונגרס השני ב-1898.
+  - ציטוט: „In the first year of the Congress, women did not have voting rights, only obtaining them at the second Congress, held the following year in 1898.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 10 · confirmed
+- **c42** ב-14 במאי 1948 הכריזה ממשלת ישראל הזמנית על הקמת המדינה.
+  - ציטוט: „on May 14, 1948, the Provisional Government of Israel created the modern State of with a formal declaration of Independence.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 24 · confirmed
+- **c72** לפי מקור ראשון, לאחר חמישים שנה התגשמה נבואת הרצל ומדינת היהודים קמה.
+  - ציטוט: „ואכן, לאחר יובל שנים הנבואה הזו התגשמה ומדינת היהודים קמה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 24 · confirmed
+- **c74** ברל כצנלסון כתב ב-1934 שהדור שחי את הרצל נושא את דמותו בליבו, אך יש לחשוש שהדורות הבאים לא ידעו אותו.
+  - ציטוט: „הדור הזה נושא בליבו את דמותו ויונק מזיוו, אך יש לחשוש שהדורות הבאים לא ידעו את הרצל“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 28 · confirmed
+- **c36** לא כולם התרשמו מהרצל: אחד העם כינה אותו נביא שקר.
+  - ציטוט: „Not everyone was impressed with Herzl; Ahad Ha-am called Herzl a false prophet.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 12 · confirmed
+- **c63** הרצל קבע סדר יום נוקשה ודרש מהנואמים לא לחרוג מהזמן, נוהל שעורר מחלוקות קשות, ובסופו של דבר ידו הייתה על העליונה.
+  - ציטוט: „נוהל זה עורר מחלוקות קשות. הרצל נאבק על דעתו, ולבסוף יצא כשידו על העליונה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · שורה 13 · confirmed
+- **c40** לפי פנסלר, הרצל טען לסמכות לפעול בשם העם היהודי כולו והקים את ההסתדרות הציונית כשהוא ראשה המכוון בעצמו, ללא אפשרות להדיחו.
+  - ציטוט: „He claimed authority to act as an agent on behalf of the entire Jewish people and created the Zionist Organization with himself as its self-appointed head, not subject to recall.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 22 · confirmed
+- **c44** לפי ג'רוזלם פוסט (2017), בסוף אוגוסט 1897 הגיעו לבאזל כ-200 יהודים מ-17 מדינות.
+  - ציטוט: „In late August 1897, some 200 Jews from 17 countries arrived in Basel, Switzerland.“
+  - [Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress](https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910) · שורה 25 · confirmed
+- **c29** לפי הבלוג, 250 צירים יצרו ואימצו את תוכנית באזל.
+  - ציטוט: „At the Congress, the 250 delegates present created and adopted the Basel Program.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · שורה 10 · confirmed
+- **c76** לפי האנציקלופדיה Encyclopedia.com, הספר "מדינת היהודים" פורסם לראשונה בשנת 1896.
+  - ציטוט: „Originally published as Das Judenstaat in 1896.“
+  - [Encyclopedia.com, The Jewish State](https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/jewish-state) · שורה 6 · confirmed
+- **c-aud-20261128-3** לפי מקור ראשון, הרצל לא יכול היה להתחיל בנאומו, כי סערת התשואות התחדשה בכל פעם שפתח את פיו, ונמשכה כחמש-עשרה דקות.
+  - ציטוט: „כל אימת שפתח את פיו התחדשה וגברה סערת התשואות, שנמשכו כחמש־עשרה דקות“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** מקור ראשון: רובם היו צעירים ממזרח אירופה
+  - ציטוט: „רובם היו צעירים ממזרח אירופה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** ההיסטוריון דרק פנסלר: רק כשליש באו ממזרח אירופה, וגרמניה ושווייץ היו מיוצגות ביתר
+  - ציטוט: „About one-third of the attendees were from eastern Europe.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ב-14 במאי 1948 הכריזה מועצת העם על הקמת המדינה.
+  - ציטוט: „ACCORDINGLY WE, MEMBERS OF THE PEOPLE'S COUNCIL, REPRESENTATIVES OF THE JEWISH COMMUNITY OF ERETZ-ISRAEL“
+  - [Yale Law School Avalon Project, Declaration of Establishment of State of Israel, 14 May 1948](https://avalon.law.yale.edu/20th_century/israel.asp) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** מקור ראשון: רובם היו צעירים ממזרח אירופה
+  - ציטוט: „רובם היו צעירים ממזרח אירופה.“
+  - [מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית](https://www.makorrishon.co.il/culture/508421/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ההיסטוריון דרק פנסלר: רק כשליש באו ממזרח אירופה, וגרמניה ושווייץ היו מיוצגות ביתר
+  - ציטוט: „About one-third of the attendees were from eastern Europe.“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** מקור ראשון, בנימין זאב הרצל: הבמאי והמפיק של הדרמה הציונית · press · https://www.makorrishon.co.il/culture/508421/
+- **src2** Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later · press · https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/
+- **src3** Jewish Encyclopedia, Basel Congress · reference · https://www.jewishencyclopedia.com/articles/2610
+- **src4** Posen Library, The First Zionist Congress · reference · https://www.posenlibrary.com/node/7954
+- **src5** Taylor & Francis, 'The Congress, convened in Basle by Dr Theodor Herzl in August 1897, adopted the following programme' · book · https://www.taylorfrancis.com/books/9781135356460/chapters/10.4324/9780203403037-7
+- **src6** Jerusalem Post, Coming home: the 120th anniversary of the First Zionist Congress · press · https://jpost.com/jerusalem/coming-home-the-120th-anniversary-of-the-first-zionist-congress-503910
+- **src7** Encyclopedia.com, The Jewish State · reference · https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/jewish-state
+- **src9001** Yale Law School Avalon Project, Declaration of Establishment of State of Israel, 14 May 1948 · official · https://avalon.law.yale.edu/20th_century/israel.asp
+
+## תמונות (4)
+
+- **m1** צילום שחור-לבן של אולם הקונגרס בבאזל: ציר אחד עומד מול קהל צפוף, ומאחוריו דגל עם מגן דוד תלוי על הקיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:THEODOR_HERZL_AT_THE_FIRST_ZIONIST_CONGRESS_IN_BASEL_ON_25.8.1897._%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8_%D7%94%D7%A8%D7%A6%D7%9C_%D7%91%D7%A7%D7%95%D7%A0%D7%92%D7%A8%D7%A1_%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%99_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F_-_1897.8.25.jpg · Wikimedia Commons · קרדיט: Government Press Office · רישיון: Public domain
+- **m2** קולאז' של דיוקני הצירים בקונגרס הציוני בבאזל, 29–31 באוגוסט 1897, ובמרכזו דיוקן גדול של הרצל.
+  - מקור: https://commons.wikimedia.org/wiki/File:First_World_Zionist_Congress_delegates.jpg · Wikimedia Commons · קרדיט: taken from: Meyer W. Weisgal (editor), Theodor Herzl: A Memorial, New York: The New Palestine, 1929. · רישיון: Public domain
+- **m3** ציור של אולם הקונגרס: גברים בלבוש רשמי עומדים צפופים מתחת למרפסת, ואחד מהם מחזיק ספר.
+  - מקור: https://commons.wikimedia.org/wiki/File:THEODOR_HERZL_AT_THE_FIRST_ZIONIST_CONGRESS_IN_BASEL_ON_25.8.1897._%D7%AA%D7%90%D7%95%D7%93%D7%95%D7%A8_%D7%94%D7%A8%D7%A6%D7%9C_%D7%91%D7%A7%D7%95%D7%A0%D7%92%D7%A8%D7%A1_%D7%94%D7%A6%D7%99%D7%95%D7%A0%D7%99_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F_-_1897.8.25D443-027.jpg · Wikimedia Commons · קרדיט: לשכת העיתונות הממשלתית · רישיון: Public domain
+- **m4** מסמך בכתב יד בגרמנית, "Programm", עם ארבעת סעיפי תוכנית באזל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Basel_program.png · Wikimedia Commons · קרדיט: Max Nordau · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m5** פרק בסדרה "תריץ אחורה" של כאן חינוכית על הקונגרס הציוני הראשון ועל חזון הרצל להקים מדינה ליהודים. · https://www.youtube.com/watch?v=gIa0DSlFaes · כאן חינוכית
+- **m6** "חדשות מהעבר" של כאן חינוכית: מהדורה מבוימת על הרצל, הקונגרס הציוני ותוכנית אוגנדה. · https://www.youtube.com/watch?v=KEDK61TknUM · כאן חינוכית
+- **m7** פרק שלישי בסדרה Herzl Explained של הארגון CIJA, העוסק בקונגרס הציוני הראשון. · https://www.youtube.com/watch?v=VNf6A8Gf2Uk · The Centre for Israel and Jewish Affairs
+- **m8** הסבר על נאום הפתיחה של הרצל בקונגרס הציוני הראשון בבאזל ועל התפיסה החדשה שהציג בו. · https://www.youtube.com/watch?v=Rpo7z8__hi8 · Noam Ziv נועם זיו
+- **m9** אירוע חגיגי של ההסתדרות הציונית ב-29 באוגוסט 2022, בקזינו של באזל, במלאת 125 שנה לקונגרס הראשון. · https://www.youtube.com/watch?v=GIkUIczDBdk · JBS
+
+## מחלוקות (4)
+
+- כמה צירים השתתפו בקונגרס הראשון?
+  - האנציקלופדיה היהודית: כמאה וחמישים צירים ‹c6›
+  - ספריית פוזן: כמאתיים צירים ‹c15›
+  - ג'רוזלם פוסט: כ-200 יהודים ‹c44›
+  - מקור ראשון: 208 צירים בפתיחה ‹c66›
+  - בלוג ב-Times of Israel: 250 צירים ‹c29›
+- מכמה ארצות הגיעו הצירים?
+  - ספריית פוזן: משבע-עשרה מדינות ‹c15›
+  - בלוג ב-Times of Israel: משבע-עשרה מדינות ‹c30›
+  - ג'רוזלם פוסט: מ-17 מדינות ‹c44›
+  - מקור ראשון: מ-16 ארצות ‹c66›
+- האם רוב הצירים בקונגרס הראשון באו ממזרח אירופה?
+  - מקור ראשון: רובם היו צעירים ממזרח אירופה ‹c-aud-20261128-7›
+  - ההיסטוריון דרק פנסלר: רק כשליש באו ממזרח אירופה, וגרמניה ושווייץ היו מיוצגות ביתר ‹c-aud-20261128-8›
+- האם רוב הצירים בקונגרס הראשון באו ממזרח אירופה?
+  - מקור ראשון: רובם היו צעירים ממזרח אירופה ‹c-aud-20261128-2›
+  - ההיסטוריון דרק פנסלר: רק כשליש באו ממזרח אירופה, וגרמניה ושווייץ היו מיוצגות ביתר ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- הדף אינו יודע אם הבשר הכשר אכן הובא מגרמניה לקונגרס
+- הדף אינו יודע מה אמר ארון מרכוס בנאומו בישיבת הפתיחה
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): מתי פורסם "מדינת היהודים"? · https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/jewish-state
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://publish.iupress.indiana.edu/read/negotiating-arab-israeli-peace-third-edition-appe
+- המקור לא נפתח בהורדה: https://israeled.org/timeline/the-first-world-zionist-congress/
+- המקור לא נפתח בהורדה: https://historycentral.com/Israel/1887FirstZionistCong.html
+- המקור לא נפתח בהורדה: https://herzl.haifa.ac.il/images/Item_31267259_20240903103323.pdf
+- מחלוקת שנרשמה במחקר: מספר הצירים: כ-200, בין 197 ל-208 לפי המקור.
+- מחלוקת שנרשמה במחקר: התוכנית נוסחה ב-27–30 באוגוסט ואומצה ב-29 או ב-30 באוגוסט, בהתאם למקור.
+- מחלוקת שנרשמה במחקר: המשפט ביומנו של הרצל על כך שבבאזל הקים את מדינת היהודים: היסטוריונים חלוקים אם הכוונה ממשית או מליצית.
+- מחלוקת שנרשמה במחקר: הקונגרס תוכנן במקור למינכן והועבר לבאזל בגלל התנגדות יהודית מקומית.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור ראשוני ממוסד, כמו הארכיון הציוני המרכזי או פרוטוקול הקונגרס המקורי. אפשר לחפש אותו לפני השימוש.

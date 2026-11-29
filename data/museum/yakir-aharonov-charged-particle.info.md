@@ -1,0 +1,262 @@
+# דף מידע: הפיזיקאי הישראלי יקיר אהרונוב הראה שאלקטרון מושפע מפוטנציאל גם באזור בלי שדה
+
+`yakir-aharonov-charged-particle` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (62)
+
+- **c16** יקיר אהרונוב הוא פיזיקאי ישראלי יליד 1932, שקריירה בתורת הקוונטים שלו נמשכת כשמונה עשורים.
+  - ציטוט: „Yakir Aharonov is an Israeli physicist born in 1932, with a career in quantum theory now spanning eight decades.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 95 · confirmed
+- **c34** אהרונוב קיבל פרס ישראל בפיזיקה ב-1989.
+  - ציטוט: „In 1989 he was awarded the Israel Prize in physics.“
+  - [Encyclopedia.com (Encyclopaedia Judaica), Aharonov, Yakir](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aharonov-yakir) · שורה 6 · confirmed
+- **c35** לפי האנציקלופדיה, פרסיו של אהרונוב כוללים את פרס רוטשילד בפיזיקה (1984), מדליית אליוט קרסון (1991) ופרס וולף בפיזיקה (1998).
+  - ציטוט: „Prizes and awards include the Rothschild Prize in physics (1984), the Elliot Cresson Medal (1991), and the Wolf Prize in physics (1998).“
+  - [Encyclopedia.com (Encyclopaedia Judaica), Aharonov, Yakir](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aharonov-yakir) · שורה 6 · confirmed
+- **c18** אפקט אהרונוב-בוהם התגלה תאורטית ב-1959 בזמן לימודי הדוקטורט של אהרונוב בבריסטול עם התאורטיקן האמריקאי דיוויד בוהם.
+  - ציטוט: „made in 1959 during his PhD studies with American theorist David Bohm at the University of Bristol.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 95 · confirmed
+- **c4** התוצאה המרכזית של המאמר: בתורת הקוונטים אלקטרון יכול להיות מושפע מהפוטנציאלים גם כשכל אזורי השדה מוחרגים ממנו.
+  - ציטוט: „an electron (for example) can be influenced by the potentials even if all the field regions are excluded from it.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 12 · confirmed
+- **c21** ההוכחה הניסויית הגיעה ב-1986 במחקרים פורצי דרך בהובלת הפיזיקאי היפני אקירה טונומורה.
+  - ציטוט: „Experimental proof came in 1986 through groundbreaking studies led by Japanese physicist Akira Tonomura“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 98 · confirmed
+- **c22** המאמר המקורי זכה לכמעט 10,000 ציטוטים והשפיע על תחומים מיישומים בהם מיקרוסקופיית אלקטרונים ועד דיונים יסודיים בתורת המדידה (gauge).
+  - ציטוט: „with close to 10,000 citations, it has influenced areas ranging from practical applications in electron microscopy to fundamental discussions of gauge theory.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 98 · confirmed
+- **c1** המאמר המקורי של אהרונוב ובוהם נכתב במעבדת H. H. Wills לפיזיקה באוניברסיטת בריסטול באנגליה, ולפי הכיתוב התקבל ב-28 במאי 1959 וגרסתו המתוקנת ב-16 ביוני 1959.
+  - ציטוט: „H. II. Wills Physics Laboratory, University of Bristol, Bristol, England (Received May 28, 1959;revised manuscript received June 16, 1959)“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 2 · confirmed
+- **c39** אהרונוב קיבל את מדליית המדע הלאומית של ארצות הברית מהנשיא אובמה ב-2010.
+  - ציטוט: „Receiving the National Medal of Science, USA from president Obama, 2010“
+  - [אוניברסיטת תל אביב, פרופיל יקיר אהרונוב](https://en-exact-sciences.tau.ac.il/profile/yakir) · שורה 143 · confirmed
+- **c28** אהרונוב נולד ב-1932 בישראל, סיים תואר ראשון בטכניון בחיפה ב-1956 ועבר לבריסטול עם מנחהו בוהם.
+  - ציטוט: „completed his undergraduate education at the Technion – Israel Institute of Technology in Haifa, earning a BSc in 1956.“
+  - [קרן וולף, יקיר אהרונוב](https://wolffund.org.il/yakir-aharonov/) · שורה 12 · confirmed
+- **c32** האנציקלופדיה היהודית מגדירה את אהרונוב כפיזיקאי ישראלי שנולד בקריית חיים שליד חיפה.
+  - ציטוט: „AHARONOV, YAKIR (1932– ), Israeli physicist. Aharonov was born in the Haifa suburb of Kiryat ?ayyim“
+  - [Encyclopedia.com (Encyclopaedia Judaica), Aharonov, Yakir](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aharonov-yakir) · שורה 6 · confirmed
+- **c3** במכניקה הקלאסית ראו בפוטנציאלים עזרים מתמטיים בלבד, ורק לשדות יוחסה משמעות פיזיקלית ישירה.
+  - ציטוט: „For this reason, the potentials have been regarded as purely mathematical auxiliaries, while only the field quantities were thought to have a direct physical meaning.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 12 · confirmed
+- **c44** לפי הידען, אהרונוב הגה את הרעיון ומנחהו דיוויד בוהם סייע לו לנסח אותו.
+  - ציטוט: „It was Aaronov who came up with the idea, and his mentor, physicist David Bohm, helped him put it down.“
+  - [הידען, סיכויי אהרונוב לזכות בפרס נובל](https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098) · שורה 9 · confirmed
+- **c2** המאמר טוען שבניגוד למסקנות המכניקה הקלאסית, פוטנציאלים משפיעים על חלקיקים טעונים גם באזור שבו כל השדות (ולכן גם הכוחות) מתאפסים.
+  - ציטוט: „contrary to the conclusions of classical mechanics, there exist effects of poten- tials on charged particles, even in the region where all the fields“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 2 · confirmed
+- **c12** המאמר מציע שבמכניקה הקוונטית הישויות הפיזיקליות היסודיות הן הפוטנציאלים, ואילו השדות נגזרים מהם בדיפרנציאציה.
+  - ציטוט: „It would therefore seem natural at this point to propose that, in quantum mechanics, the fundamental physical entities are the potentials, while the fields are derived from them by differentiations.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 12 · confirmed
+- **c13** אחד משני הכיוונים שהמאמר מציע להמשך הוא ניסוח תאוריה לא-מקומית שבה האלקטרון יכול לקיים אינטראקציה עם שדה הנמצא במרחק סופי ממנו.
+  - ציטוט: „First, we may try to formulate a nonlocal theory in which, for example, the electron could interact with a field that was a finite distance away.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 12 · confirmed
+- **c5** בניסוי המחשבתי הראשון קרן אלקטרונים קוהרנטית אחת מפוצלת לשני חלקים, וכל חלק נכנס לצינור מתכת גלילי ארוך.
+  - ציטוט: „Now consider a more complex experiment in which a single coherent electron beam is split into two parts and each part is then allowed to enter a long cylindrical metal tube“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 2 · confirmed
+- **c6** המטרה בסידור הצינורות היא להבטיח שהאלקטרון נמצא בפוטנציאל המשתנה בזמן מבלי להימצא אי פעם בשדה.
+  - ציטוט: „to ensure that the electron is in a time-varying potential without ever being in a fmld“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 4 · confirmed
+- **c7** בניסוי עם סולנואיד הקרן מפוצלת לשני חלקים, שכל אחד מהם עובר בצד אחר של הסולנואיד ונמנע ממנו.
+  - ציטוט: „The beam is split into two parts, each going on opposite sides of the solenoid, but avoiding it.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 4 · confirmed
+- **c8** לפי המאמר, ההשפעה תתקיים גם כשאין כוחות מגנטיים הפועלים במקומות שבהם עוברת קרן האלקטרונים.
+  - ציטוט: „This eGect will exist, even though there are no magnetic forces acting in the places where the electron beam passes.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 6 · confirmed
+- **c11** המאמר מציע לבדוק את התופעה על ידי שינוי השטף המגנטי תוך כדי חשיפה, מה שישנה את חדות פסי ההתאבכות וצורתם הכללית.
+  - ציטוט: „Such a variation would, according to our previous discussion, alter the sharpness and the general form of the interference bands.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 6 · confirmed
+- **c9** המאמר מציין שנכון לזמן כתיבתו לא בוצעו ניסויים ישירים שאישרו את השפעת הפוטנציאלים במקום שבו אין שדה.
+  - ציטוט: „As yet no direct experiments have been carried out which confirm the effect of potentials where there is no Geld.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 6 · confirmed
+- **c10** לפי המאמר, ניסויים אחרונים הצליחו להפיק התאבכות מקרני אלקטרונים שהופרדו במקרה אחד במרחק של עד 0.8 מ"מ.
+  - ציטוט: „have succeeded in obtaining interference from electron beams that have been separated in one case by as much as 0.8 mm.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 6 · confirmed
+- **c14** המחברים הודו לפרופסור פרייס על דיונים מועילים רבים.
+  - ציטוט: „We are indebted to Professor M. H. I. Pryce for many helpful discussions.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 14 · confirmed
+- **c15** המחברים הודו לד"ר צ'יימברס על דיונים רבים בנוגע להיבט הניסויי של הבעיה.
+  - ציטוט: „Ke wish to thank Dr. Chambers for many discussions connected with the experimental side of the problem.“
+  - [Aharonov & Bohm, Physical Review 115, 485, 1959](https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf) · שורה 14 · confirmed
+- **c24** הוכחתו הניסויית של טונומורה הסדירה את השאלה אם האפקט קיים, אך הדיונים על פרשנותו נמשכים עד היום.
+  - ציטוט: „discussions over its interpretation – the deeper meaning of how and why it arises – have remained active to this day.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 99 · confirmed
+- **c31** לפי קרן וולף, הפאזות הגאומטריות והטופולוגיות הפכו למרכיבים חיוניים ביישומים מעשיים כמו התקנים אלקטרוניים בגודל מיקרון והתקני התאבכות קוונטיים מוליכי-על (SQUID).
+  - ציטוט: „they have become essential ingredients in the development of practical applications like micron sized electronic devices and superconducting quantum interference devices (SQUIDS).“
+  - [קרן וולף, יקיר אהרונוב](https://wolffund.org.il/yakir-aharonov/) · שורה 16 · confirmed
+- **c38** לפי אוניברסיטת תל אביב, גילוייו של אהרונוב הובילו למחקר תאורטי וניסויי פורה ברחבי העולם.
+  - ציטוט: „His discoveries have led to fruitful theoretical and experimental research worldwide.“
+  - [אוניברסיטת תל אביב, פרופיל יקיר אהרונוב](https://en-exact-sciences.tau.ac.il/profile/yakir) · שורה 116 · confirmed
+- **c46** מאמר מ-2023 של אהרונוב ועמיתיו בוחן גרסה של אפקט אהרונוב-בוהם שלכאורה מאתגרת את הדרישה שהאלקטרון יסגור את הלולאה כדי ליצור אפקט נצפה.
+  - ציטוט: „Its topological nature commonly implies that an electron encircling a magnetic flux source in a field-free region must close the loop in order to generate an observable effect.“
+  - [arXiv 2303.00701](https://arxiv.org/abs/2303.00701v1) · שורה 17 · confirmed
+- **c27** אהרונוב זכה בפרס וולף בפיזיקה על גילוי הפאזות הטופולוגיות והגאומטריות הקוונטיות, ובהן אפקט אהרונוב-בוהם ופאזת ברי.
+  - ציטוט: „for the discovery of quantum topological and geometrical phases, specifically the Aharonov-Bohm effect, the Berry phase, and their incorporation into many fields of physics“
+  - [קרן וולף, יקיר אהרונוב](https://wolffund.org.il/yakir-aharonov/) · שורה 8 · confirmed
+- **c17** אהרונוב ממשיך לעבוד כפרופסור לפיזיקה תאורטית באוניברסיטת צ'פמן בקליפורניה, ובשנת 2024 נבחר לחברות ב-Royal Society של לונדון.
+  - ציטוט: „He continues to work as a Professor of Theoretical Physics at Chapman University in California, and in 2024 was elected to the Royal Society of London.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 95 · confirmed
+- **c41** לפי הידען, מועמדותו של אהרונוב לנובל הומלצה כבר ב-1992 על ידי עורך כתב העת Nature.
+  - ציטוט: „His candidacy was recommended back in 1992 by the editor of Nature.“
+  - [הידען, סיכויי אהרונוב לזכות בפרס נובל](https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098) · שורה 5 · confirmed
+- **c42** לפי הידען, ג'ון מדוקס, עורך Nature, כתב במאמר מערכת בדצמבר 1992 שאהרונוב ראוי לפרס נובל בפיזיקה על גילויו.
+  - ציטוט: „John Maddox, the editor of the journal Nature, wrote in an editorial in December 1992 that Aaronov deserved the Nobel Prize in Physics for his discovery.“
+  - [הידען, סיכויי אהרונוב לזכות בפרס נובל](https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098) · שורה 9 · confirmed
+- **c40** אתר הידען מדווח שאהרונוב דורג בראש רשימת המועמדים הצפויים לזכות בנובל לפיזיקה לשנת 2009, לפי רשימה של תומסון רויטרס.
+  - ציטוט: „ranked at the top of the list of candidates expected to win the Nobel Prize in Physics for 2009.“
+  - [הידען, סיכויי אהרונוב לזכות בפרס נובל](https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098) · שורה 7 · confirmed
+- **c45** הידען מדווח על כנס מדעי באוניברסיטת תל אביב, בין 11 ל-14 באוקטובר, לכבוד 50 שנה לעבודתו פורצת הדרך של אהרונוב.
+  - ציטוט: „a scientific conference will be held at Tel Aviv University in honor of the 50th anniversary of Prof. Aharonov's groundbreaking work.“
+  - [הידען, סיכויי אהרונוב לזכות בפרס נובל](https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098) · שורה 13 · confirmed
+- **c36** אהרונוב לימד באוניברסיטת ברנדייס ב-1960–1961 ובאוניברסיטת ישיבה ב-1964–1967.
+  - ציטוט: „he taught at Brandeis University (1960–61) and Yeshiva University (1964–67) in the U.S.“
+  - [Encyclopedia.com (Encyclopaedia Judaica), Aharonov, Yakir](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aharonov-yakir) · שורה 6 · confirmed
+- **c37** לפי פרופיל אוניברסיטת תל אביב, תרומותיו העיקריות של אהרונוב הן גילוי אפקט אהרונוב-בוהם יחד עם בוהם, ומדידות חלשות יחד עם לב ויידמן ודיוויד אלברט.
+  - ציטוט: „His main contributions are believed to be the discovery of Aharonov-Bohm effect (together with David Bohm) and weak measurements (together with Lev Vaidman and David Albert).“
+  - [אוניברסיטת תל אביב, פרופיל יקיר אהרונוב](https://en-exact-sciences.tau.ac.il/profile/yakir) · שורה 116 · confirmed
+- **c19** גיא הצרוני מהאוניברסיטה הפתוחה בישראל פרסם ראיון בעל-פה עם אהרונוב בכתב העת EPJ H.
+  - ציטוט: „Guy Hetzroni at the Open University of Israel presents an oral interview with Aharonov.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 96 · confirmed
+- **c26** הראיון מציג את נקודת מבטו של אהרונוב על גילוי האפקט ב-1959 בבריסטול עם בוהם, על קבלתו ועל הוויכוחים בדבר קיומו ופרשנותו.
+  - ציטוט: „the theoretical discovery of the Aharonov-Bohm effect in 1959, during his PhD studies in Bristol with David Bohm“
+  - [EPJ H, 2025, ראיון עם אהרונוב (ג'י הצרוני, האוניברסיטה הפתוחה)](https://epjh.epj.org/articles/epjh/abs/2025/01/13129_2025_Article_107/13129_2025_Article_107.html) · שורה 24 · confirmed
+- **c25** בראיון אהרונוב משתף זיכרונות מפגישות ושיחות עם פיזיקאים מובילים, ובהם הייזנברג, פיינמן וצ'ן-נינג יאנג.
+  - ציטוט: „He also shares personal memories of meetings and conversations with many leading physicists, including Werner Heisenberg, Richard Feynman, and Chen-Ning Yang“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 100 · confirmed
+- **c23** לפי אהרונוב, המחלוקות סביב הרעיונות שלו ושל בוהם עוררו ויכוחים ארוכי טווח בקהילת הפיזיקה.
+  - ציטוט: „how controversies surrounding his and Bohm’s ideas sparked long-standing debates in the physics community.“
+  - [EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025](https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect) · שורה 99 · confirmed
+- **c30** לפי קרן וולף, קיום אפקט אהרונוב-בוהם, המבוסס על אי-המקומיות של מכניקת הקוונטים, מחייב שינוי מטריד ברעיונות קלאסיים, ועליו עדיין מתנהל דיון רב.
+  - ציטוט: „The existence of the Aharonov-Bohm effect, which is based on the non-locality of quantum mechanics, therefore requires an unsettling revision of classical ideas about which there is still much discussion.“
+  - [קרן וולף, יקיר אהרונוב](https://wolffund.org.il/yakir-aharonov/) · שורה 14 · confirmed
+- **c59** ב-1986 הפיזיקאי היפני אקירה טונומורה וצוותו צפו באפקט בניסוי.
+  - ציטוט: „In 1986, Tonomura and his colleagues fabricated a doughnut-shaped (toroidal) ferromagnet six micrometers in diameter“
+  - [Hitachi: Aharonov-Bohm effect (Tonomura's experiments)](https://www.hitachi.com/rd/research/materials/quantum/aharonov-bohm/index.html) · שורה 18 · confirmed
+- **c60** חוקרים מאוחרים יותר הטילו ספק בכמה מהתוצאות המוקדמות, כי ייתכן שהאלקטרונים לא היו מוגנים לגמרי מהשדות.
+  - ציטוט: „Many experimental papers from the 1960s highlighted leakage concerns, sought to minimize it and to measure its influence.“
+  - [arXiv (Aharonov & Hetzroni): Theoretical Discovery, Experiment, and Controversy in the Aharonov-Bohm Effect: An Oral History Interview](https://arxiv.org/html/2508.08105) · שורה 75 · confirmed
+- **c61** חוקרים מאוחרים יותר הטילו ספק בכמה מהתוצאות המוקדמות, כי ייתכן שהאלקטרונים לא היו מוגנים לגמרי מהשדות.
+  - ציטוט: „Unfortunately, because it was finite, that whisker had leakage, so there was some magnetic field outside.“
+  - [arXiv (Aharonov & Hetzroni): Theoretical Discovery, Experiment, and Controversy in the Aharonov-Bohm Effect: An Oral History Interview](https://arxiv.org/html/2508.08105) · שורה 70 · confirmed
+- **c62** ב-1986 צפו אקירה טונומורה וצוותו באפקט בלי עמימות.
+  - ציטוט: „In 1986, Tonomura and his colleagues fabricated a doughnut-shaped (toroidal) ferromagnet six micrometers in diameter“
+  - [Hitachi: Aharonov-Bohm effect (Tonomura's experiments)](https://www.hitachi.com/rd/research/materials/quantum/aharonov-bohm/index.html) · שורה 18 · confirmed
+- **c63** ב-1986 צפו אקירה טונומורה וצוותו באפקט בלי עמימות.
+  - ציטוט: „Its excellent agreement with the AB prediction answers all objections about stray fields and un-physical geometries.“
+  - [Hitachi: Aharonov-Bohm effect (Tonomura's experiments)](https://physicstoday.aip.org/features/the-aharonov-bohm-effects-variations-on-a-subtle-theme) · שורה 23 · confirmed
+- **c64** הם הרחיקו לגמרי את השדה המגנטי מנתיב האלקטרונים בעזרת שכבת מוליך-על.
+  - ציטוט: „covered it with a niobium superconductor to completely confine the magnetic field within the doughnut“
+  - [Hitachi: Aharonov-Bohm effect (Tonomura's experiments)](https://www.hitachi.com/rd/research/materials/quantum/aharonov-bohm/index.html) · שורה 18 · confirmed
+- **c65** הם הרחיקו לגמרי את השדה המגנטי מנתיב האלקטרונים בעזרת שכבת מוליך-על.
+  - ציטוט: „The magnet's superconducting niobium cladding excluded any stray fields in that experiment.“
+  - [Hitachi: Aharonov-Bohm effect (Tonomura's experiments)](https://physicstoday.aip.org/features/the-aharonov-bohm-effects-variations-on-a-subtle-theme) · שורה 23 · confirmed
+- **c66** המגזין New Scientist בחר בו כאחד מ"שבעת פלאי העולם הקוונטי".
+  - ציטוט: „This is why the Aharonov-Bohm effect has been called one of the "seven wonders of the quantum world" by New Scientist magazine“
+  - [The Wire: The Story of the Electron That Was Affected by Fields That Weren't There](https://science.thewire.in/the-sciences/aharonov-bohm-effect-non-abelian-symmetry-electromagnetic-gauge-potential/) · שורה 3 · confirmed
+- **c67** הרעיון ממשיך להתפתח.
+  - ציטוט: „Kasevich and colleagues launched rubidium atoms inside a 10-meter-tall vacuum chamber“
+  - [Science News: Quantum particles can feel the influence of gravitational fields they never touch](https://www.sciencenews.org/article/quantum-particles-gravity-spacetime-aharonov-bohm-effect) · שורה 13 · confirmed
+- **c70** לב ויידמן חלק על הפירוש המקובל.
+  - ציטוט: „in the framework of quantum theory, the Aharonov-Bohm effect can be explained without the notion of potentials.“
+  - [arXiv (L. Vaidman): On the role of potentials in the Aharonov-Bohm effect](https://arxiv.org/abs/1110.6169) · שורה 15 · confirmed
+- **c71** לטענתו, אפשר להסביר את האפקט בלי פוטנציאלים, אם מטפלים קוונטית מלאה במטענים שיוצרים את השדה.
+  - ציטוט: „in the framework of quantum theory, the Aharonov-Bohm effect can be explained without the notion of potentials.“
+  - [arXiv (L. Vaidman): On the role of potentials in the Aharonov-Bohm effect](https://arxiv.org/abs/1110.6169) · שורה 15 · confirmed
+- **c72** לטענתו, אפשר להסביר את האפקט בלי פוטנציאלים, אם מטפלים קוונטית מלאה במטענים שיוצרים את השדה.
+  - ציטוט: „It is explained by local action of the field of the electron on the source of the potential.“
+  - [arXiv (L. Vaidman): On the role of potentials in the Aharonov-Bohm effect](https://arxiv.org/abs/1110.6169) · שורה 15 · confirmed
+- **c74** ורנר ארנברג ורי"מונד סידיי ניבאו את האפקט כבר ב-1949.
+  - ציטוט: „It reappeared in a paper in 1949, ten years before the defining paper appeared.“
+  - [B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect](https://ar5iv.labs.arxiv.org/html/1304.4736) · שורה 2 · confirmed
+- **c75** ורנר ארנברג ורי"מונד סידיי ניבאו את האפקט כבר ב-1949.
+  - ציטוט: „The magnetic version of the effects commonly attributed to Aharonov and Bohm had been published ten years earlier“
+  - [B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect](https://arxiv.org/abs/0910.2202) · שורה 13 · confirmed
+- **c78** האפקט החשמלי המקורי, התלוי בזמן, עוד לא אומת בניסוי.
+  - ציטוט: „Despite its fundamental character, this archetypal electric Aharonov-Bohm effect has evidently never been observed.“
+  - [arXiv (Bachlechner & Kleban): abstract on the archetypal electric Aharonov-Bohm effect](https://arxiv.org/abs/1909.11668) · שורה 14 · confirmed
+- **c79** האישור הראשון הנטען היה של רוברט צ'יימברס ב-1960
+  - ציטוט: „Aharonov and Bohm were rather fortunate in that an experimentalist, Robert Chambers at Bristol University where they were working,“
+  - [B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect](https://ar5iv.labs.arxiv.org/html/1304.4736) · שורה 78 · confirmed
+- **c80** האישור הראשון הנטען היה של רוברט צ'יימברס ב-1960
+  - ציטוט: „[5] Chambers, R. G. Shift of an electron interference pattern by enclosed magnetic flux, Phys. Rev. Lett, 5, (1960) 3-5.“
+  - [B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect](https://ar5iv.labs.arxiv.org/html/1304.4736) · שורה 90 · confirmed
+- **c81** חוקרים מאוחרים יותר הטילו ספק בכמה מהתוצאות המוקדמות
+  - ציטוט: „Unfortunately, because it was finite, that whisker had leakage, so there was some magnetic field outside.“
+  - [arXiv: Theoretical Discovery, Experiment, and Controversy in the Aharonov-Bohm Effect: An Oral History Interview (Aharonov)](https://arxiv.org/html/2508.08105v1) · שורה 70 · confirmed
+- **c-aud-20261127-1** אחרי בריסטול היה אהרונוב חוקר באוניברסיטת ברנדייס ב-1960–1961, ומ-1961 עד 1973 לימד באוניברסיטת ישיבה.
+  - ציטוט: „Assistant Professor, Yeshiva University, USA, 1961-1964“
+  - [אוניברסיטת תל אביב, פרופיל יקיר אהרונוב](https://en-exact-sciences.tau.ac.il/profile/yakir) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-2009 כללה תומסון רויטרס את אהרונוב, יחד עם מייקל ברי, ברשימת המועמדים הצפויים לנובל לפיזיקה.
+  - ציטוט: „Sir Michael appears alongside Yakir Aharonov“
+  - [Times Higher Education, Brits tipped for Nobel glory, September 2009](https://www.timeshighereducation.com/cn/news/brits-tipped-for-nobel-glory/408316.article) · audit 2026-11-27 · confirmed
+
+## מקורות (19)
+
+- **src1** EPJ H Highlight, ראיון עם יקיר אהרונוב, 2025 · press · https://www.epj.org/epjh-news/2930-epjh-highlight-an-interview-with-yakir-aharonov-reflections-on-the-origins-and-impacts-of-the-aharonov-bohm-effect
+- **src2** Encyclopedia.com (Encyclopaedia Judaica), Aharonov, Yakir · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/aharonov-yakir
+- **src3** Aharonov & Bohm, Physical Review 115, 485, 1959 · press · https://docente.unife.it/guido.zavattini/allegati/aharonov-bohm-physrev-115-485.pdf
+- **src5** אוניברסיטת תל אביב, פרופיל יקיר אהרונוב · organisation · https://en-exact-sciences.tau.ac.il/profile/yakir
+- **src6** קרן וולף, יקיר אהרונוב · official · https://wolffund.org.il/yakir-aharonov/
+- **src7** הידען, סיכויי אהרונוב לזכות בפרס נובל · press · https://hayadan.com/chance-of-winning-nobel-prize-to-yakir-aharonov-0410098
+- **src8** arXiv 2303.00701 · press · https://arxiv.org/abs/2303.00701v1
+- **src9** EPJ H, 2025, ראיון עם אהרונוב (ג'י הצרוני, האוניברסיטה הפתוחה) · press · https://epjh.epj.org/articles/epjh/abs/2025/01/13129_2025_Article_107/13129_2025_Article_107.html
+- **src10** Hitachi: Aharonov-Bohm effect (Tonomura's experiments) · organisation · https://www.hitachi.com/rd/research/materials/quantum/aharonov-bohm/index.html
+- **src11** arXiv (Aharonov & Hetzroni): Theoretical Discovery, Experiment, and Controversy in the Aharonov-Bohm Effect: An Oral History Interview · other · https://arxiv.org/html/2508.08105
+- **src12** Hitachi: Aharonov-Bohm effect (Tonomura's experiments) · organisation · https://physicstoday.aip.org/features/the-aharonov-bohm-effects-variations-on-a-subtle-theme
+- **src13** The Wire: The Story of the Electron That Was Affected by Fields That Weren't There · press · https://science.thewire.in/the-sciences/aharonov-bohm-effect-non-abelian-symmetry-electromagnetic-gauge-potential/
+- **src14** Science News: Quantum particles can feel the influence of gravitational fields they never touch · press · https://www.sciencenews.org/article/quantum-particles-gravity-spacetime-aharonov-bohm-effect
+- **src15** arXiv (L. Vaidman): On the role of potentials in the Aharonov-Bohm effect · press · https://arxiv.org/abs/1110.6169
+- **src16** B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect · press · https://ar5iv.labs.arxiv.org/html/1304.4736
+- **src17** B. J. Hiley (arXiv): The Early History of the Aharonov-Bohm Effect · press · https://arxiv.org/abs/0910.2202
+- **src18** arXiv (Bachlechner & Kleban): abstract on the archetypal electric Aharonov-Bohm effect · press · https://arxiv.org/abs/1909.11668
+- **src19** arXiv: Theoretical Discovery, Experiment, and Controversy in the Aharonov-Bohm Effect: An Oral History Interview (Aharonov) · press · https://arxiv.org/html/2508.08105v1
+- **src9001** Times Higher Education, Brits tipped for Nobel glory, September 2009 · press · https://www.timeshighereducation.com/cn/news/brits-tipped-for-nobel-glory/408316.article
+
+## תמונות (6)
+
+- **m1** תרשים של האפקט החשמלי של אהרונוב-בוהם: אלקטרון מתפצל לשתי נתיבים במעין אינטרפרומטר, ומטענים Q מתקרבים למראה העליונה ומתרחקים ממנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:ElectricAB.png · Wikimedia Commons · קרדיט: AlexDFischer · רישיון: CC BY-SA 4.0
+- **m2** תרשים של האפקט הכבידתי של אהרונוב-בוהם: חלקיק בעל מסה m מתפצל לשני נתיבים, ומסות M מתקרבות למראה העליונה ומתרחקות ממנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:GravAB.png · Wikimedia Commons · קרדיט: AlexDFischer · רישיון: CC BY-SA 4.0
+- **m3** דיוקן של גבר עם משקפיים וז'קט אפור, בחוץ; לפי תיאור ויקישיתוף זהו אקירה טונומורה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Akira_Tonomura_2009c.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m9** הדמיית מסלולי אלקטרונים בניסוי שתי הסדקים, בפירוש של בוהם – לא ניסוי אהרונוב-בוהם עצמו
+  - מקור: https://commons.wikimedia.org/wiki/File:100_trajectories_guided_by_the_wave_function.png · Wikimedia Commons · קרדיט: Alexandre Gondran · רישיון: CC BY-SA 4.0
+- **m12** החצר הפנימית של בניין הפיזיקה H.H. Wills בבריסטול, עם המגדל ושער הקיסוס, בחורף
+  - מקור: https://commons.wikimedia.org/wiki/File:H.H._Wills_Physics_Building_and_Ivy_Gate_in_winter.jpg · Wikimedia Commons · קרדיט: ArticCynda · רישיון: CC BY-SA 4.0
+- **m13** מגדל בניין הפיזיקה H.H. Wills של אוניברסיטת בריסטול בשלג
+  - מקור: https://commons.wikimedia.org/wiki/File:H.H._Wills_Physics_Building_Tower.jpg · Wikimedia Commons · קרדיט: ArticCynda · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m4** ראיון של רינו צרור עם פרופ' יקיר אהרונוב בערוץ כאן חינוכית, בתוכנית "חוצה ישראל". · https://www.youtube.com/watch?v=azjpTeHi7kU · כאן חינוכית
+- **m5** ראיון של פרופ' עדיאל שטרן עם פרופ' יקיר אהרונוב, חבר האקדמיה הלאומית הישראלית למדעים, מ-2021. · https://www.youtube.com/watch?v=AiYdhFrQB04 · The Israel Academy of Sciences and Humanities
+- **m6** שיחה של פרופ' יוסף בן-שלמה עם פרופ' יקיר אהרונוב בסדרה "שיחות ברוח" של כאן חינוכית. · https://www.youtube.com/watch?v=mWL69Mo7c00 · כאן חינוכית
+- **m7** ראיון של העיתונאי ג'ורג' מוסר עם אהרונוב, שבו הוא מסביר את עבודתו בפיזיקה קוונטית. · https://www.youtube.com/watch?v=oGdHLlPW9ps · George Musser
+- **m8** הרצאה של מיכאיל קטאנייב בכנס של הקרן הישראלית למדע לציון 50 שנה לאפקט אהרונוב-בוהם, על פרשנותו הגאומטרית ועל פאזת ברי. · https://www.youtube.com/watch?v=qbMd8yGECIs · TAUVOD
+
+## מחלוקות (1)
+
+- מי אישר ראשון את האפקט בניסוי, ועד כמה זה משכנע?
+  - האישור הראשון הנטען היה של רוברט צ'יימברס ב-1960 ‹c79, c80›
+  - חוקרים מאוחרים יותר הטילו ספק בכמה מהתוצאות המוקדמות ‹c81›
+  - לפי הראיון ב-EPJ H, ההוכחה הניסויית הגיעה ב-1986 במחקרים של אקירה טונומורה ‹c21›
+
+## מה לא נמצא
+
+- לפי הידען, הכנס המדעי באוניברסיטת תל אביב לכבוד 50 שנה לעבודתו פורצת הדרך של אהרונוב תוכנן ל-11 עד 14 באוקטובר 2009.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://ui.adsabs.harvard.edu/abs/1959PhRv..115..485A/abstract
+- המקור לא נפתח בהורדה: https://fi.edu/laureates/yakir-aharonov
+- המקור לא נפתח בהורדה: https://history.aip.org/phn/11408012.html
+- מחלוקת שנרשמה במחקר: קדימות: ארנברג וסידיי ניבאו אפקט דומה ב-1949, ולכן יש הקוראים לו אפקט ארנברג-סידיי-אהרונוב-בוהם
+- מחלוקת שנרשמה במחקר: האם הפוטנציאלים הם ישויות פיזיקליות או שאפשר להסביר את האפקט בלעדיהם (ויידמן)
+- מחלוקת שנרשמה במחקר: ניסויי האישוש הראשונים היו שנויים במחלוקת, והאישוש המכריע הגיע מניסוי טונומורה ב-1986
+- מחלוקת שנרשמה במחקר: מקור אחד מציין בטעות את ברנדייס כמקום העבודה, אך המאמר המקורי מציין את בריסטול
+- מחלוקת שנרשמה במחקר: אחד המקורות מציין פרס ישראל ב-1984 ומקור אחר פרס ויצמן, יש לאמת

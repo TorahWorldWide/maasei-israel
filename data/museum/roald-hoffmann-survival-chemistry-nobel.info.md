@@ -1,0 +1,351 @@
+# דף מידע: רואלד הופמן: ילד יהודי שהוסתר בבית ספר בכפר אוקראיני, וזכה בנובל לכימיה
+
+`roald-hoffmann-survival-chemistry-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c1** רואלד הופמן נולד ב-18 ביולי 1937 בזלוצ'וב שבפולין (כיום באוקראינה).
+  - ציטוט: „Born: 18 July 1937, Zloczov, Poland (now Ukraine)“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 3 · confirmed
+- **c2** הופמן נולד למשפחה יהודית בזלוצ'וב, פולין (כיום אוקראינה).
+  - ציטוט: „Roald Hoffmann was born into a Jewish family in Złoczów, Poland (now Ukraine).“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 8 · confirmed
+- **c43** פרס נובל לכימיה 1981 ניתן 'על התיאוריות שלהם, שפותחו באופן עצמאי, בנוגע למהלך התגובות הכימיות'.
+  - ציטוט: „for their theories, developed independently, concerning the course of chemical reactions“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 5 · confirmed
+- **c62** לפי סיינטיפיק אמריקן, הופמן היה פיינליסט בתחרות וסטינגהאוס ב-1955 וזכה בנובל 26 שנה אחר כך.
+  - ציטוט: „A 1955 Westinghouse finalist wins a Nobel Prize in chemistry 26 years later, then turns his attention to poetry“
+  - [Scientific American, The Watcher: Roald Hoffmann](https://www.scientificamerican.com/article/the-watcher-roald-hoffmann/) · שורה 4 · confirmed
+- **c13** לפי יד ושם, מיקולה דיוק היה מורה ומנהל בית הספר בכפר אוניוב וגר בבית הספר.
+  - ציטוט: „Dyuk was a teacher and the Principal of the school in Uniow (now Univ), and lived in the schoolhouse“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 6 · confirmed
+- **c14** לפי יד ושם, מורה הכפר הסתיר את המשפחה היהודית בבניין בית הספר.
+  - ציטוט: „It was in this building that the village teacher hid the Jewish family.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 6 · confirmed
+- **c19** לפי יד ושם, למשפחת דיוק היו שלושה ילדים קטנים, ובהסתרת היהודים חשפו מיקולה ומריה את כל משפחתם לסכנה גדולה.
+  - ציטוט: „They had three little children, and by hiding Jews in their schoolhouse, Mykola and Maria Dyuk exposed the entire family to great danger.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 11 · confirmed
+- **c22** לפי יד ושם, אחרי המלחמה נישאה קלרה לניצול שואה אחר, נפתלי מרגוליס, ששינה את שמו להופמן.
+  - ציטוט: „Clara Safran remarried another Holocaust survivor, Naftali Margulies, who later changed his name to Hoffmann“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 12 · confirmed
+- **c18** לפי יד ושם, איש בכפר לא ידע על קיומם.
+  - ציטוט: „No one in the village knew about their existence.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 11 · confirmed
+- **c21** לפי יד ושם, מיקולה שכנע אותה להסכים, והיא טיפלה ביהודים והכינה להם אוכל.
+  - ציטוט: „But Mykola convinced her to go along, and she cared for the Jews and prepared their food.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 11 · confirmed
+- **c65** לפי קרנגי, אחרי המלחמה שהה הופמן כמה שנים במחנות עקורים לפני שהגיע לארצות הברית בגיל 11.
+  - ציטוט: „After the war, Hoffmann spent several years in displaced persons’ camps before coming to the United States at the age of 11.“
+  - [Carnegie Corporation, Roald Hoffmann](https://carnegie.org/?p=36320) · שורה 7 · confirmed
+- **c41** לפי אתר פרס נובל, הופמן למד בתיכון סטויבסנט ובקולג' קולומביה וקיבל דוקטורט מהרווארד ב-1962.
+  - ציטוט: „Roald Hoffmann went to Stuyvesant High School, Columbia College and received his doctorate at Harvard University in 1962.“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 8 · confirmed
+- **c26** לפי יד ושם, רק רואלד ואחותו אלינור פנו ב-2007 ליד ושם וביקשו להכיר במצילים כחסידי אומות העולם.
+  - ציטוט: „It was only her son, Roald, and his sister Elinor, who in 2007 turned to Yad Vashem and asked to recognize the rescuers“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 14 · confirmed
+- **c24** לפי יד ושם, ב-23 בספטמבר 2007 הוענק למיקולה ומריה דיוק התואר חסידי אומות העולם.
+  - ציטוט: „On 23 September 2007, the commission for the Designation of the Righteous conferred upon Mykola and Maria Dyuk the title of Righteous Among the Nations.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 15 · confirmed
+- **c17** לפי יד ושם, הם שהו במסתור 15 חודשים, מינואר 1943 עד יוני 1944.
+  - ציטוט: „They remained in hiding for 15 months – from January 1943 until June 1944.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 11 · confirmed
+- **c42** לדברי הופמן, ב-1965 הגיע לקורנל ונשאר שם מאז.
+  - ציטוט: „In 1965 I came to Cornell where I have been ever since.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 11 · confirmed
+- **c6** לדברי הופמן, אביו הבריח אותו ואת אמו מהמחנה בתחילת 1943.
+  - ציטוט: „My father smuggled my mother and me out of the camp in early 1943“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 2 · confirmed
+- **c3** לפי אתר פרס נובל, אביו הילל סאפראן היה מהנדס אזרחי ואמו קלרה הילל הייתה מורה.
+  - ציטוט: „His father Hillel Safran was a civil engineer and his mother Clara Hillel a teacher.“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 8 · confirmed
+- **c10** לפי יד ושם, ביולי 1941, כשרואלד היה בן ארבע, כבש הצבא הגרמני את זלוצ'וב.
+  - ציטוט: „In July 1941, when Roald was four years old, the German army conquered Zlochow.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 5 · confirmed
+- **c11** לפי יד ושם, זמן קצר אחר כך נרצחו סבו של רואלד וקרובים נוספים בידי האיינזצגרופן.
+  - ציטוט: „Soon afterwards, Roald’s grandfather and some other relatives were murdered by the Einsatzgruppen“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 5 · confirmed
+- **c12** לפי יד ושם, בתחילת 1942 נלקחו משפחת סאפראן וקרובים נוספים למחנה עבודה כפויה.
+  - ציטוט: „At the beginning of 1942 the Safran family and other relatives were taken to a forced labor camp.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 5 · confirmed
+- **c31** לפי תקציר הראיון, אביו שיחד את השומרים כדי שרואלד, אמו וקרובים נוספים יצאו, אך הוא עצמו הוצא להורג זמן קצר אחר כך.
+  - ציטוט: „His father bribed the guards to allow Roald, his mother, and several other family members to leave, but was himself executed soon after for leading a plot“
+  - [Science History Institute, תמלול ראיון עם הופמן (PDF)](https://digital.sciencehistory.org/downloads/orig/pdf/yew5xt3) · שורה 16 · confirmed
+- **c8** לדברי הופמן, אביו ארגן ניסיון בריחה מהמחנה שהתגלה, והוא נהרג בידי הנאצים ועוזריהם ביוני 1943.
+  - ציטוט: „He organized a breakout attempt which was discovered. Hillel Safran was killed by the Nazis and their helpers in June 1943.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 2 · confirmed
+- **c33** לדברי הופמן, דוד שהיה בפרטיזנים ביער הבריח נשק למחנה לקראת הבריחה.
+  - ציטוט: „One uncle who was in the forest in a partisan group smuggled weapons into the camp to prepare for the breakout.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 8 · confirmed
+- **c32** לפי יד ושם, ניסיון הבריחה מהמחנה נחשף בבגידה והוביל לרצח מארגנו.
+  - ציטוט: „an attempt that was betrayed and led to the murder of its organizer.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 7 · confirmed
+- **c15** לפי יד ושם, דיוק החביא את המשפחה תחילה בעליית הגג, שבה היה חלון שדרכו רואלד צפה בילדים משחקים.
+  - ציטוט: „At first Dyuk hid the family in the attic. It had a window, from which Roald would watch the children play.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 9 · confirmed
+- **c30** לדברי הופמן, בין הילדים ששיחקו שם היו שלושה ילדים יהודים.
+  - ציטוט: „Among the children playing are three Jewish children.“
+  - [Science History Institute, תמלול ראיון עם הופמן (PDF)](https://digital.sciencehistory.org/downloads/orig/pdf/yew5xt3) · שורה 38 · confirmed
+- **c29** הופמן מספר שהוא עדיין חש את הכאב של ראיית ילדים חופשיים לנוע בעוד הוא לא יכול לצאת.
+  - ציטוט: „the pain of seeing these children being free to move and I couldn't move out“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 17 · confirmed
+- **c16** לפי יד ושם, גג עליית הגג היה סדוק וחשוף למזג האוויר, ולכן הועברה המשפחה לחדר אחסון בלי חלונות.
+  - ציטוט: „The attic roof had cracks and the place was exposed to the weather. The hiding family was therefore moved to a windowless storage room.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 10 · confirmed
+- **c35** לדברי הופמן, בחדר האחסון חפרו מקלט מתחת לרצפה.
+  - ציטוט: „In that storeroom we dug out a bunker underneath“
+  - [Science History Institute, תמלול ראיון עם הופמן (PDF)](https://digital.sciencehistory.org/downloads/orig/pdf/yew5xt3) · שורה 38 · confirmed
+- **c27** לפי עדותו של הופמן, אמו המציאה משחקים כדי לשעשע אותו במשך 15 חודשים במסתור.
+  - ציטוט: „she kept inventing games to play with me for 15 months“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 18 · confirmed
+- **c28** הופמן מספר שהמשחקים שזכר הכי טוב היו משחקי גיאוגרפיה, שבהם נדרש לתאר איך יגיע מזלוצ'וב לסן פרנסיסקו.
+  - ציטוט: „my mother would specify some spot around the world like San Francisco, and I would have to say how I would get from Zloczów to San Francisco“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 19 · confirmed
+- **c20** לפי יד ושם, קלרה סיפרה אחרי המלחמה שמריה דיוק התנגדה בתחילה להסתיר את המשפחה היהודית.
+  - ציטוט: „related how Maria Dyuk was at first opposed to sheltering the Jewish family.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 11 · confirmed
+- **c64** הופמן אמר, לפי קרנגי, ששרדו בזכות עזרתו של אדם טוב אחד.
+  - ציטוט: „And because we were helped by one good man.“
+  - [Carnegie Corporation, Roald Hoffmann](https://carnegie.org/?p=36320) · שורה 6 · confirmed
+- **c72** הופמן אמר שבכל זאת אנשים טובים החליטו להציל יהודים, ומיקולה דיוק היה אחד מהם.
+  - ציטוט: „І все ж тоді деякі хороші люди вирішували рятувати євреїв. І Микола Дюк був такою людиною.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 22 · confirmed
+- **c9** לדברי הופמן, הוא ואמו שוחררו בידי הצבא האדום ביוני 1944.
+  - ציטוט: „We were freed by the Red Army in June 1944.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 2 · confirmed
+- **c39** לדברי הופמן, ב-1946 עזבו את פולין לצ'כוסלובקיה ומשם עברו למחנה עקורים בבינדרמיכל שבאוסטריה.
+  - ציטוט: „In 1946 we left Poland for Czechoslovakia. From there we moved to a displaced persons’ camp, Bindermichl, near Linz, in Austria.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 3 · confirmed
+- **c38** לדברי הופמן, המשפחה הגיעה לארצות הברית ביום הולדתו של וושינגטון ב-1949.
+  - ציטוט: „On Washington’s Birthday 1949 we came to the United States.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 3 · confirmed
+- **c66** הופמן אמר בהרצאה באיתקה קולג' שהמשפחה הגיעה לארצות הברית עם ניירות ומסמכים מזויפים.
+  - ציטוט: „we came here on forged papers and documents“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 6 · confirmed
+- **c23** לדברי הופמן, אמו נישאה בשנית ופול הופמן היה לו אב טוב ועדין.
+  - ציטוט: „My mother remarried, and Paul Hoffmann was a kind and gentle father to me until his death“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 2 · confirmed
+- **c61** לדברי הופמן, הוא פגש את אווה בורייסון בבית ספר קיץ בשוודיה והשניים נישאו בשנה שלאחר מכן.
+  - ציטוט: „I met Eva Börjesson who had a summer job as a receptionist at the school, and we were married the following year.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 6 · confirmed
+- **c46** לפי בריטניקה, המחקר החל כשהופמן ווודוורד ביקשו להסביר מהלך בלתי צפוי של תגובה שנועדה לסינתזה של ויטמין B12.
+  - ציטוט: „when he and Woodward sought an explanation of the unexpected course taken by a reaction that Woodward and his colleagues had hoped to use in the synthesis“
+  - [Encyclopaedia Britannica, ערך על רואלד הופמן](https://www.britannica.com/EBchecked/topic/268734) · שורה 9 · confirmed
+- **c45** לפי אנציקלופדיה בריטניקה, הופמן וודוורד גילו שתגובות רבות של יצירה או שבירה של טבעות אטומים תלויות בסימטריה מזוהה.
+  - ציטוט: „Hoffmann and Woodward discovered that many reactions involving the formation or breaking of rings of atoms take courses that depend on an identifiable symmetry“
+  - [Encyclopaedia Britannica, ערך על רואלד הופמן](https://www.britannica.com/EBchecked/topic/268734) · שורה 9 · confirmed
+- **c47** לפי מכון ההיסטוריה של המדע, כללי וודוורד-הופמן מאפשרים לחזות אילו תוצרים ייווצרו כששתי תרכובות מופעלות בחום.
+  - ציטוט: „These rules permit chemists to predict, for example, the products that form when two compounds are activated by heat“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 11 · confirmed
+- **c44** לפי אתר פרס נובל, הופמן ופוקוי הראו, כל אחד בנפרד, כיצד התכונות הסימטריות של אורביטלים אלקטרוניים מסבירות את מהלך התגובות הכימיות.
+  - ציטוט: „Independently of one another, Hoffmann and Fukui both demonstrated how the symmetrical properties of electron orbitals explain the course of chemical reactions.“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 10 · confirmed
+- **c48** לפי מכון ההיסטוריה של המדע, מותו של וודוורד לפני הענקת הפרס מנע את בחירתו לאחד הזוכים.
+  - ציטוט: „Woodward’s death before the prize was awarded prevented him from being named as one of the recipients.“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 12 · confirmed
+- **c50** לפי מכון ההיסטוריה של המדע, הופמן קיבל את המדליה הלאומית למדע ופרסים של האגודה האמריקאית לכימיה.
+  - ציטוט: „He has also received the National Medal of Science and several awards from the American Chemical Society“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 17 · confirmed
+- **c52** לפי מכון ההיסטוריה של המדע, הופמן פרסם יותר מ-450 מאמרים מדעיים.
+  - ציטוט: „He has published more than 450 scientific articles.“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 18 · confirmed
+- **c51** לפי מכון ההיסטוריה של המדע, להופמן יותר מ-25 תארי כבוד.
+  - ציטוט: „Award in Inorganic Chemistry. He holds more than 25 honorary degrees.“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 17 · confirmed
+- **c57** לפי מכון ההיסטוריה של המדע, פרסומיו של הופמן כוללים שני קבצי שירה מוכרים.
+  - ציטוט: „Hoffmann’s publications include two well-known collections of poetry, The Metamict State and Gaps and Verges.“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 14 · confirmed
+- **c55** לפי מכון ההיסטוריה של המדע, ההצגה 'חמצן' שכתבו הופמן וקרל ג'רסי הוצגה לראשונה בארצות הברית ב-2001.
+  - ציטוט: „Oxygen, a play written by Hoffmann and Carl Djerassi, premiered in the United States at the San Diego Repertory Theatre in 2001“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 15 · confirmed
+- **c56** לדברי הופמן, הוא המגיש של סדרת טלוויזיה בת 26 פרקים בשם 'עולם הכימיה'.
+  - ציטוט: „is a series of 26 half-hour episodes developed at the University of Maryland“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 19 · confirmed
+- **c58** הופמן כותב על עצמו שהוא מורה וגאה בכך.
+  - ציטוט: „I am a teacher, and I am proud of it.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 15 · confirmed
+- **c36** לפי אוניברסיטת איתקה קולג', ב-2006 ביקר הופמן באוקראינה ופגש את צאצאי מיקולה ומריה דיוק.
+  - ציטוט: „And the photos of his 2006 visit to Ukraine to meet with the descendants of Mykola and Maria Dyuk“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 6 · confirmed
+- **c25** לפי יד ושם, שגרירת ישראל בקייב, זינה קלייטמן, העניקה את המדליה והתעודה לבנם של בני הזוג דיוק בטקס רשמי.
+  - ציטוט: „Israeli ambassador in Kiev, Zina Kleitman, presented the medal and certificate to the Dyuks’ son at an official ceremony.“
+  - [יד ושם, סיפור משפחת דיוק (חסידי אומות העולם)](https://yadvashem.org/righteous/stories/dyuk) · שורה 15 · confirmed
+- **c67** הופמן הסביר שהוא מרצה כי יש לספר על הטוב שאנשים עשו, אפילו במחיר חייהם.
+  - ציטוט: „We must tell the stories of the good that people did, possibly at the cost of their lives.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 13 · confirmed
+- **c68** הופמן אמר שהוא רוצה ללמד צעירים את ערך הצלת החיים והטוב לזולת גם כשיש סיכון.
+  - ציטוט: „I would like to teach young people the value of saving lives and being good to others even when there is risk.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 13 · confirmed
+- **c69** הופמן אמר שהוא שמח לדבר לקהל מגוון על דבר יהודי באופן מובהק ולא לחשוש מכך.
+  - ציטוט: „So I’m glad to speak to a diverse audience yet about something recognizably Jewish and not to be afraid of it.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 13 · confirmed
+- **c70** הופמן אמר בראיון שישראל הייתה חלומם הציוני של הוריו, ושהקמתה הגשימה חלום בן אלפיים שנה.
+  - ציטוט: „Ізраїль був сіоністською мрією моїх батьків. І створення Держави Ізраїль було втіленням такої 2000-річної мрії.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 54 · confirmed
+- **c71** הופמן אמר בראיון שלדעתו מידת שיתוף הפעולה האוקראיני עם הנאצים במלחמה הייתה גבוהה.
+  - ציטוט: „Ступінь української колаборації з нацистами під час війни була, по-моєму, високою.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 22 · confirmed
+- **c75** הופמן אמר שיש להכיר בתמונה מאוזנת של מעשי האוקראינים במלחמה, כולל שיתוף פעולה נרחב עם הנאצים.
+  - ציטוט: „Має бути визнана зважена картина українських дій у Другій Світовій війні“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 34 · confirmed
+- **c74** בשאלה שהופנתה להופמן נאמר שבפוגרום ב-3–5 ביולי 1941 נהרגו 3,000 יהודים מקומיים ושאיש אינו רוצה לדבר עליו.
+  - ציטוט: „ніхто не хоче говорити про погром 3-5 липня 1941 року, в якому було вбито 3000 місцевих євреїв.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 26 · confirmed
+- **c73** הופמן אמר שלא ידע על רצח מאות אוקראינים בידי ה-NKVD בכלא טירת זלוצ'וב ימים לפני הכיבוש הנאצי.
+  - ציטוט: „Я не знав про вбивство сотень українців від рук НКВС у в'язниці Золочівського замку“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 21 · confirmed
+- **c76** הופמן אמר שמעשיו של המטרופוליט אנדריי שפטיצקי ראויים לתואר חסיד אומות העולם מטעם יד ושם.
+  - ציטוט: „Дії митрополита Андрея Шептицького заслуговують присвоєння йому звання «Праведника народів світу» від імені «Яд Вашем».“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 31 · confirmed
+- **c5** לפי אתר פרס נובל, רואלד ואמו שרדו גטו, מחנה עבודה ו-15 חודשי הסתתרות, ואילו אביו נהרג בידי הנאצים.
+  - ציטוט: „Roald and his mother survived the ghetto, a labor camp and 15 months in hiding but his father was killed by the Nazis.“
+  - [NobelPrize.org, עמוד עובדות על הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/) · שורה 8 · confirmed
+- **c77** לפי מכון ההיסטוריה של המדע, הופמן שרד את השואה בהסתתרות של 18 חודשים בעליית גג ובחדר אחסון של בית ספר.
+  - ציטוט: „As a small child he survived the Holocaust by hiding for 18 months with family members in the attic and storeroom of a local schoolhouse.“
+  - [Science History Institute, ביוגרפיה מדעית](https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/) · שורה 6 · confirmed
+- **c79** לפי אתר אוניברסיטת איתקה קולג', הופמן הסתתר בעליית גג ומתחת לקרשי רצפה כמעט שנתיים.
+  - ציטוט: „The photos of the schoolhouse where he hid from the Nazis in an attic and under floorboards for nearly two years.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 6 · confirmed
+- **c4** באוטוביוגרפיה שלו הופמן כותב שנולד לקלרה (לבית רוזן) ולהילל סאפראן.
+  - ציטוט: „On July 18, 1937 I was born to Clara (née Rosen) and Hillel Safran in Zloczow, Poland.“
+  - [NobelPrize.org, אוטוביוגרפיית הופמן](https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/) · שורה 1 · confirmed
+- **c80** לפי אתר אוניברסיטת איתקה קולג', הופמן ואמו הצליחו לברוח אחרי שנה ונקלטו אצל משפחת דיוק.
+  - ציטוט: „He and his mother were able to escape after a year and were taken in by the Dyuks“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 8 · confirmed
+- **c34** לדברי הופמן, אביו נבגד בידי יהודי אחר ובמהלך יוני 1943 נעצר, עונה ונהרג.
+  - ציטוט: „My father was betrayed by a fellow Jew, and in June 1943 he was arrested, tortured, and with another leader of the attempt was killed.“
+  - [Ithaca College News, Holocaust Survivor Brings History to Life](https://www.ithaca.edu/news/holocaust-survivor-brings-history-life) · שורה 8 · confirmed
+- **c81** לפי ראיון באתר Zaxid.net, אביו של הופמן, הילל סאפראן, מראשי קבוצת המחתרת היהודית במחנה, נורה בידי הגרמנים.
+  - ציטוט: „Батько Роальда – Гілель Сафран, один із керівників єврейської підпільної групи у таборі примусової праці, був застрелений гітлерівцями.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · שורה 9 · confirmed
+- **c83** ב-2023 הכירה בו קרנגי קורפוריישן כאחד מזוכי פרס "מהגרים גדולים".
+  - ציטוט: „2023 Great Immigrants“
+  - [Carnegie Corporation of New York: Great Immigrants Awards – Roald Hoffmann](https://www.carnegie.org/awards/honoree/roald-hoffmann/) · שורה 1 · confirmed
+- **c-aud-20261127-1** הופמן אמר שבעבר לא ידע על רצח מאות אוקראינים בידי ה-NKVD בכלא טירת זלוצ'וב, ימים לפני הכיבוש הנאצי, ושלמד על כך מהמשורר וההיסטוריון האוקראיני מרקו צרינניק מקנדה.
+  - ציטוט: „Я дізнався про це від українського поета та історика Марка Царинника з Канади.“
+  - [Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה](https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הופמן בתולדות בעל-פה: ביוני 1944
+  - ציטוט: „In June '44, I was almost seven, when we came out.“
+  - [Science History Institute, Roald Hoffmann oral history](https://digital.sciencehistory.org/works/c27a8s8) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** האנציקלופדיה יודאיקה: הכוחות הסובייטיים נכנסו שוב לזלוצ'וב ב-13 ביולי 1944
+  - ציטוט: „Soviet forces reentered Zolochev on July 13, 1944.“
+  - [Encyclopaedia Judaica via Jewish Virtual Library, Zolochev](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0021_0_21611.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ב-1 ביולי 1941, כשרואלד היה כמעט בן ארבע, נכנס הצבא הגרמני לזלוצ'וב.
+  - ציטוט: „German forces reached Zolochev on July 1.“
+  - [Encyclopaedia Judaica via Jewish Virtual Library, Zolochev](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0021_0_21611.html) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** NobelPrize.org, עמוד עובדות על הופמן · official · https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/facts/
+- **src2** Scientific American, The Watcher: Roald Hoffmann · press · https://www.scientificamerican.com/article/the-watcher-roald-hoffmann/
+- **src3** יד ושם, סיפור משפחת דיוק (חסידי אומות העולם) · organisation · https://yadvashem.org/righteous/stories/dyuk
+- **src4** Carnegie Corporation, Roald Hoffmann · organisation · https://carnegie.org/?p=36320
+- **src5** NobelPrize.org, אוטוביוגרפיית הופמן · official · https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/auto-biography/
+- **src6** Science History Institute, תמלול ראיון עם הופמן (PDF) · press · https://digital.sciencehistory.org/downloads/orig/pdf/yew5xt3
+- **src7** Ithaca College News, Holocaust Survivor Brings History to Life · press · https://www.ithaca.edu/news/holocaust-survivor-brings-history-life
+- **src8** Zaxid.net, ראיון עם זוכה הנובל על ההצלה באוקראינה · press · https://zaxid.net/amerikanskiy_nobelivskiy_laureat_pro_poryatunok_pid_chas_golokostu_v_ukrayini_n1404371
+- **src9** Encyclopaedia Britannica, ערך על רואלד הופמן · reference · https://www.britannica.com/EBchecked/topic/268734 · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src10** Science History Institute, ביוגרפיה מדעית · organisation · https://www.sciencehistory.org/education/scientific-biographies/roald-hoffmann/
+- **src12** Carnegie Corporation of New York: Great Immigrants Awards – Roald Hoffmann · organisation · https://www.carnegie.org/awards/honoree/roald-hoffmann/
+- **src9001** Science History Institute, Roald Hoffmann oral history · organisation · https://digital.sciencehistory.org/works/c27a8s8
+- **src9002** Encyclopaedia Judaica via Jewish Virtual Library, Zolochev · reference · https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0021_0_21611.html
+
+## תמונות (25)
+
+- **m1** רואלד הופמן מחייך ומחזיק בידיו מודל מולקולרי של כדורים ומוטות, לפני מדפי ספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann.jpg · Wikimedia Commons · קרדיט: . The original uploader was Xtreambar at English Wikipedia. · רישיון: Public domain
+- **m2** רואלד הופמן עומד בספרייה ועל צווארו מדליית הזהב של מכון הכימאים האמריקאי משנת 2006, בצילום במכון המורשת הכימית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_HD2006_AIC_Gold_Medal.JPG · Wikimedia Commons · קרדיט: Douglas A. Lockard · רישיון: CC BY-SA 3.0
+- **m3** דיוקן קרוב של רואלד הופמן מחייך, בדרמשטט לפני הרצאה באוניברסיטה הטכנית ב-27 בינואר 2015.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_05.jpg · Wikimedia Commons · קרדיט: Kuebi = Armin Kübelbeck · רישיון: CC BY-SA 3.0
+- **m4** דיוקן קרוב של רואלד הופמן מחייך במשקפיים, בדרמשטט לפני הרצאה באוניברסיטה הטכנית ב-27 בינואר 2015.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_02.jpg · Wikimedia Commons · קרדיט: Kuebi = Armin Kübelbeck · רישיון: CC BY-SA 3.0
+- **m6** דיוקן קרוב של רואלד הופמן במשקפיים ובז'קט טוויד, בדרמשטט לפני הרצאה ב-27 בינואר 2015.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_04.jpg · Wikimedia Commons · קרדיט: Kuebi = Armin Kübelbeck · רישיון: CC BY-SA 3.0
+- **m7** רואלד הופמן מביט אל הצד, בדרמשטט לפני הרצאה באוניברסיטה הטכנית ב-27 בינואר 2015.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_06.jpg · Wikimedia Commons · קרדיט: Kuebi = Armin Kübelbeck · רישיון: CC BY-SA 3.0
+- **m8** רואלד הופמן נואם ליד דוכן הרצאה ומחזיק שלט להחלפת שקופיות, ועל דש הז'קט תג שם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmanne_01.jpg · Wikimedia Commons · קרדיט: Kuebi = Armin Kübelbeck · רישיון: CC BY-SA 3.0
+- **m9** רואלד הופמן מדבר ליד דוכן הרצאה, בצילום במכון המורשת הכימית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman-2019-011.jpg · Wikimedia Commons · קרדיט: Staff photographer · רישיון: CC BY-SA 3.0
+- **m10** רואלד הופמן בגיל מבוגר יושב בחדר חשוך ליד שולחן ועליו מודלים מולקולריים וקופסת עץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman-2019-016.jpg · Wikimedia Commons · קרדיט: Staff photographer · רישיון: CC BY-SA 3.0
+- **m11** רואלד הופמן בגיל מבוגר מחזיק מודל מולקולרי ומחייך אל המצלמה, בצילום משנת 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman_in_2025_06.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+- **m12** רואלד הופמן בגיל מבוגר יושב בחדר חשוך, ליד השולחן מודל מולקולרי וקופסת עץ, בצילום משנת 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman_in_2025_01.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+- **m13** רואלד הופמן מחזיק מודל מולקולרי ומחייך, בצילום שחור-לבן משנת 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman_in_2025_07.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+- **m19** רואלד הופמן בגיל מבוגר עומד לפני לוח שחור ועליו ציורי אורביטלים, בצילום משנת 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffman_in_2025_08.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+- **m20** בול אוקראיני משנת 2017 מסדרת חתני פרס נובל, ועליו דיוקנו של רואלד הופמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roald_Hoffmann_2017_stamp_of_Ukraine.jpg · Wikimedia Commons · קרדיט: Ukraine Post · רישיון: Public domain
+- **m21** מפה של מחוז לבוב באוקראינה, ובאדום נפת זלוצ'וב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Map_of_Lviv_Oblast_highlighting_Zolochivskyi_Raion.png · Wikimedia Commons · קרדיט: Olegzima · רישיון: Public domain
+- **m24** שרידי קורבנות יהודים שנרצחו בידי הנאצים ליד זלוצ'וב, לפי תיאור הארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nazi_Holocaust_by_bullets_-_Jewish_mass_grave_near_Zolochiv%2C_west_Ukraine.jpg · Wikimedia Commons · קרדיט: Unknown Gestapo photographer · רישיון: Public domain
+- **m25** מודל של טירת זלוצ'וב והעיר בימי יאן סובייסקי, המאה ה-17.
+  - מקור: https://commons.wikimedia.org/wiki/File:Model_zamku_i_miasta_Z%C5%82ocz%C3%B3w_epoki_Jana_Sobieskiego_wykonany_przez_I._Kaczora.jpg · Wikimedia Commons · קרדיט: Яким Крохмальний) · רישיון: CC BY-SA 3.0
+- **m26** גלויה צבעונית של קמפוס אוניברסיטת קורנל באיתקה, בערך 1915.
+  - מקור: https://commons.wikimedia.org/wiki/File:1915-09-01_General_view_of_campus%2C_Cornell_University_Ithaca_NY_A.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m27** גלויה ישנה של מכללות הווטרינריה והחקלאות באוניברסיטת קורנל באיתקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cornell_University_-_Veterinary_and_Agricultural_Colleges.jpg · Wikimedia Commons · קרדיט: Cornell Co-operative Society, Ithaca · רישיון: Public domain
+- **m28** מבט על כפר בנפת זלוצ'וב שבמחוז לבוב, אוקראינה, עם שדות וגבעות ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hon4arivka.jpg · Wikimedia Commons · קרדיט: Андрій Угрин · רישיון: CC BY-SA 4.0
+- **m30** נוף כפרי של שדות וגבעות תחת עננים כבדים, בנפת זלוצ'וב שבמחוז לבוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Zolochivs%27kyi_district%2C_Lviv_Oblast%2C_Ukraine_-_panoramio_%281%29.jpg · Wikimedia Commons · קרדיט: grohmartin · רישיון: CC BY 3.0
+- **m33** שדרות הקמפוס החקלאי של אוניברסיטת קורנל באיתקה, בצילום מאפריל 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ag_Quad_at_Cornell_University.jpg · Wikimedia Commons · קרדיט: Tomwsulcer · רישיון: CC0
+- **m35** מבט אווירי על קמפוס קורנל באיתקה, עם מגרשי ספורט ואצטדיון, בגלויה משנת 1958 בערך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cornell_University_-_Aerial_view%2C_ca._1958.jpg · Wikimedia Commons · קרדיט: William Jubb Co., Syracuse (publisher) · רישיון: Public domain
+- **m36** בנייני המכללה לחקלאות של אוניברסיטת קורנל באיתקה, בגלויה מתחילת המאה ה-20.
+  - מקור: https://commons.wikimedia.org/wiki/File:East_Ag_Campus_College_Ag.jpg · Wikimedia Commons · קרדיט: Unknown, 1905. · רישיון: Public domain
+- **m37** בוגרי אוניברסיטת קורנל בגלימות צועדים בקמפוס לקראת טקס הסיום, 1987.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cornell_University_1987_Commencement.jpg · Wikimedia Commons · קרדיט: Kenneth C. Zirkel · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m14** ראיון עם רואלד הופמן, ניצול שואה וכימאי זוכה נובל, בארכיון מכון שואה של USC, על ילדותו בזלוצ'וב ועל שרידותו. · https://www.youtube.com/watch?v=5_1q2alQihQ · USC Shoah Foundation
+- **m15** ראיון עם הופמן (חלק א') על פרס הנובל, על ההצלה במלחמה ועל יופיה של הכימיה. · https://www.youtube.com/watch?v=7D1ZviPYjBM · ChemU
+- **m16** ראיון עם הופמן על המעבר משרידות במלחמת העולם לזכייה בפרס נובל במדעים. · https://www.youtube.com/watch?v=UN931kAomcI · CMB Chemistry
+- **m17** ראיון רשמי של אתר פרס נובל עם הופמן, זוכה פרס נובל לכימיה 1981, מינואר 2005. · https://www.youtube.com/watch?v=EaN6oafrumg · Nobel Prize
+- **m18** הרצאתו של הופמן בטכניון בינואר 2013, שתועדה על ידי הטכניון. · https://www.youtube.com/watch?v=Uy1Gnl6rBw8 · הטכניון - מכון טכנולוגי לישראל
+
+## מחלוקות (6)
+
+- כמה זמן הם הסתתרו?
+  - אתר פרס נובל: 15 חודשי הסתתרות ‹c5›
+  - יד ושם: 15 חודשים, מינואר 1943 עד יוני 1944 ‹c17›
+  - מכון ההיסטוריה של המדע: 18 חודשים בעליית גג ובחדר אחסון ‹c77›
+  - איתקה קולג': כמעט שנתיים בעליית גג ומתחת לקרשי רצפה ‹c79›
+- מה היה שמו של בעלה השני של קלרה?
+  - יד ושם: ניצול השואה נפתלי מרגוליס, ששינה את שמו להופמן ‹c22›
+  - הופמן באוטוביוגרפיה: פול הופמן ‹c23›
+- מה היה שמה של אמו של הופמן?
+  - אתר פרס נובל: קלרה הילל ‹c3›
+  - הופמן באוטוביוגרפיה: קלרה, לבית רוזן ‹c4›
+- מתי ברחו הופמן ואמו מהמחנה?
+  - הופמן באוטוביוגרפיה: בתחילת 1943 ‹c6›
+  - איתקה קולג': אחרי שנה במחנה ‹c80›
+- איך נהרג אביו של הופמן?
+  - הופמן באוטוביוגרפיה: בידי הנאצים ועוזריהם, ביוני 1943 ‹c8›
+  - הופמן באיתקה קולג': נבגד בידי יהודי אחר, נעצר, עונה ונהרג ביוני 1943 ‹c34›
+  - Zaxid.net: הוא היה מראשי המחתרת היהודית במחנה ונורה בידי הגרמנים ‹c81›
+- מתי שוחררו הופמן ואמו בידי הצבא האדום?
+  - הופמן בתולדות בעל-פה: ביוני 1944 ‹c-aud-20261127-2›
+  - האנציקלופדיה יודאיקה: הכוחות הסובייטיים נכנסו שוב לזלוצ'וב ב-13 ביולי 1944 ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לדברי הופמן, בין הילדים ששיחקו ליד בית הספר היו שלושה ילדים יהודים.
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: משך ההסתתרות: מקורות נובל מדברים על 15 חודשים, מקורות אחרים על 18 חודשים, ובתיאורו של הופמן על כשנתיים
+- מחלוקת שנרשמה במחקר: מקום המסתור: חלק מהמקורות מציינים עליית גג של בית ספר, יד ושם מציין עליית גג וחדר אחסון אצל משפחת דיוק; פרט בית הספר נשען על מקור בודד
+- מחלוקת שנרשמה במחקר: אינדקס עדות USC Shoah Foundation מציין את אונייוב כמקום המסתור, מה שאינו תואם ויש לוודא שמדובר באותו אדם
+- מחלוקת שנרשמה במחקר: הופמן אינו ישראלי; הוא יהודי יליד פולין ואזרח ארה"ב
+- מחלוקת שנרשמה במחקר: מספר התארים הכבודיים שלו מדווח כיותר מ-25 או יותר מ-30

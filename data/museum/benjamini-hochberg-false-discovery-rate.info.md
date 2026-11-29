@@ -1,0 +1,290 @@
+# דף מידע: יואב בנימיני ויוסף הוכברג הציגו את ה-FDR, שיטה שמסננת תגליות שווא במדע
+
+`benjamini-hochberg-false-discovery-rate` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c55** בנימיני הוא חתן פרס ישראל בכלכלה וסטטיסטיקה ופרס קרל פירסון של המכון הבינלאומי לסטטיסטיקה.
+  - ציטוט: „Recipient of The Israel Prize in Economics & Statistics and The Karl Pearson Prize of the International Statistical Inst.“
+  - [דף אישי של יואב בנימיני, אוניברסיטת תל אביב](https://www.math.tau.ac.il/~ybenja/) · שורה 14 · confirmed
+- **c3** בנימיני והמנוח פרופ' יוסף הוכברג הציגו לראשונה את קריטריון שיעור התגליות השגויות (FDR), ביטאו אותו מתמטית והציעו שיטה לזיהוי מספר מרבי של תגליות תוך שמירה על FDR רצוי.
+  - ציטוט: „Prof. Yoav Benjamini and the late Prof. Yosef Hochberg first presented the FDR criterion, expressed it mathematically, and proposed a method for identifying a maximum number of discoveries while maintaining a desirable FDR.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 4 · confirmed
+- **c21** המאמר של בנימיני והוכברג מ-1995 נכתב באוניברסיטת תל אביב בישראל; הוא התקבל בינואר 1993 ותוקן במרץ 1994.
+  - ציטוט: „By YOAV BENJAMINIt and YOSEF HOCHBERG Tel Aviv University, Israel [Received January 1993. Revised March 1994]“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 2 · confirmed
+- **c4** בזמנו המאמר עמד בסתירה לקריטריונים מקובלים, ולכן פרסומו נדחה במשך שנים.
+  - ציטוט: „At the time, this paper conflicted with widely accepted criteria, and consequently, its publication was delayed for years.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 4 · confirmed
+- **c5** כיום המאמר הוא אחד המאמרים המצוטטים ביותר בעולם המדע.
+  - ציטוט: „Today, however, it is one of the most highly cited papers in the scientific world.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 4 · confirmed
+- **c1** קרן המלך בודואן העניקה את פרס רוסו היוקרתי לסטטיסטיקה לפרופ' יואב בנימיני, פרופ' דניאל יקותיאלי ופרופ' רות הלר.
+  - ציטוט: „The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini, Prof. Daniel Yekutieli, and Prof. Ruth Heller“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 3 · confirmed
+- **c2** הפרס, בסך מיליון דולר, נוסד ב-2022, ניתן אחת לשנתיים בשנים זוגיות ומוענק על חידושים בולטים במחקר סטטיסטי בעלי השפעה עמוקה על החברה.
+  - ציטוט: „The biennial $1m prize, inaugurated in 2022 and awarded in even years, honors outstanding innovations in statistical research that profoundly impact society.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 3 · confirmed
+- **c52** לפי בנימיני, הפרס ניתן על הצגת ה-FDR עם הוכברג המנוח ועל הרחבות נוספות עם תלמידיו לשעבר יקותיאלי והלר.
+  - ציטוט: „Recipient of the The Rausseeuw Prize in Statistics for introducing the FDR with the late Prof. Hochberg and for further expansions of surrounding work together with my ex-students Prof. Daniel Yekutieli and Prof. Ruth Heller.“
+  - [דף אישי של יואב בנימיני, אוניברסיטת תל אביב](https://www.math.tau.ac.il/~ybenja/) · שורה 13 · confirmed
+- **c8** לדברי בנימיני, רעיון ה-FDR נולד מצורך במחקר רפואי, במחקרים שבוחנים מספר רב של מדדי הצלחה להערכת טיפולים חדשים.
+  - ציטוט: „The concept of FDR was born from a need in medical research, specifically studies examining large numbers of success parameters to evaluate new treatments.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 6 · confirmed
+- **c24** לפי המאמר, מחקרים שבדקו דוחות מחקר במגזינים רפואיים מובילים מצאו שחוקרים מתעלמים מסוגי ריבוי שונים, ולכן הדיווח נוטה להפריז בהבדלי טיפול.
+  - ציטוט: „They found that researchers overlook various kinds of multiplicity, and as a result reporting tends to exaggerate treatment differences“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 2 · confirmed
+- **c25** המאמר מציין שנבדקו דוחות של מחקרים השוואתיים בכתבי עת רפואיים מרכזיים.
+  - ציטוט: „In medical research, for example, Godfrey (1985), Pocock et al. (1987) and Smith et al. (1987) examined samples of reports of comparative studies from major medical journals.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 2 · confirmed
+- **c22** לפי המאמר, הגישה הנפוצה לבעיית הריבוי דורשת לשלוט בשיעור השגיאה המשפחתי (FWER), וגישה זו לוקה בפגמים.
+  - ציטוט: „The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 2 · confirmed
+- **c29** המאמר נותן כדוגמה לבעיית סינון את סינון של חומרים כימיים שונים לפיתוח תרופות.
+  - ציטוט: „One example is screening of various chemicals for potential drug development.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 8 · confirmed
+- **c27** המחברים הציעו כקריטריון רצוי לשלוט בשיעור הצפוי של טעויות בקרב ההשערות שנדחו, ואותו כינו שיעור התגליות השגויות (FDR).
+  - ציטוט: „From this point of view, a desirable error rate to control may be the expected proportion of errors among the rejected hypotheses, which we term the false discovery rate (FDR).“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 4 · confirmed
+- **c23** המאמר מציג גישה שונה, המבקשת לשלוט בשיעור הצפוי של השערות שנדחו בטעות, הוא שיעור התגליות השגויות.
+  - ציטוט: „It calls for controlling the expected proportion of falsely rejected hypotheses—the false discovery rate.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 2 · confirmed
+- **c28** המחברים אימצו את המונח FDR בעקבות Soric (1989), שזיהה השערה שנדחתה עם 'תגלית סטטיסטית'.
+  - ציטוט: „We use the term FDR after Soric (1989), who identified a rejected hypothesis with a 'statistical discovery'.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 4 · confirmed
+- **c20** המאמר המקורי התנגש בקריטריונים השלטים ונותר ללא פרסום שנים, אך כיום הוא בין המצוטטים ביותר במדע.
+  - ציטוט: „Initially clashing with prevailing criteria, their paper remained unpublished for years, but today it is among the most cited papers in science.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 5 · confirmed
+- **c30** כדוגמה יישומית נבחן מחקר רב-מרכזי אקראי בקרב 421 חולי אוטם חריף בשריר הלב.
+  - ציטוט: „in a randomized multicentre trial in 421 patients with acute myocardial infarction.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 12 · confirmed
+- **c31** בדוגמה זו גישת בונפרוני ברמת 0.05 דוחה רק שלוש השערות עם ערכי p הקטנים ביותר.
+  - ציטוט: „Controlling the FWER at 0.05, the Bonferroni approach, using 0.05/15 = 0.0033, rejects the three hypotheses corresponding to the smallest p-values.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 14 · confirmed
+- **c32** לפי המאמר, מנקודת המבט הקלאסית ההצהרה על הפחתה מובהקת בתמותה אינה מוצדקת.
+  - ציטוט: „Thus the statement about a significant reduction in mortality is unjustified from the classical point of view.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 14 · confirmed
+- **c33** בעזרת נוהל ה-FDR נדחו ארבע השערות, ובכללן ההשערה על ירידה בתמותה.
+  - ציטוט: „Thus we reject the four hypotheses having p-values which are less than or equal to 0.013.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 14 · confirmed
+- **c34** המחברים בדקו את העוצמה בסימולציה גדולה של m משתנים נורמליים בלתי תלויים.
+  - ציטוט: „We studied this question by using a large simulation study, where the family of hypotheses is the expectations of m independent normally distributed random variables being equal to 0.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 16 · confirmed
+- **c35** לפי תוצאות הסימולציה, עוצמת שיטת השליטה ב-FDR גדולה באופן אחיד מזו של שאר השיטות.
+  - ציטוט: „(c) The power of the FDR controlling method is uniformly larger than that of the other methods.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 18 · confirmed
+- **c36** בבדיקת 32 השערות העוצמה של בונפרוני הייתה 0.42 ואילו השיטה המוצעת העלתה אותה ל-0.65.
+  - ציטוט: „the power of the Bonferroni method is 0.42. The procedure suggested increases the power to 0.65“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 20 · confirmed
+- **c37** לפי המאמר, בחלק מההגדרות עד מחצית ההשערות הלא-אפסיות שבונפרוני לא דחה נדחות בשיטת ה-FDR.
+  - ציטוט: „up to half the non-null hypotheses which were not rejected by the Bonferroni procedure are now rejected by the FDR controlling method“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 20 · confirmed
+- **c38** המחברים מסיקים שהמחיר של שליטה בריבוי אינו חייב להיות גדול.
+  - ציטוט: „Thus the cost paid for the control of multiplicity need not be large.“
+  - [Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995](https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf) · שורה 20 · confirmed
+- **c10** לדברי בנימיני, בתחומים רבים משותף הצורך לסרוק כמויות עצומות של תוצאות אפשריות ולמצוא תגליות אמיתיות בהרי נתונים.
+  - ציטוט: „All these fields share a need to scan enormous quantities of possible results and ultimately find real discoveries in mountains of data“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 6 · confirmed
+- **c9** לדברי בנימיני, שיטות FDR מיושמות כיום בשלל תחומים, ובהם גנומיקה.
+  - ציטוט: „Today FDR methods are applied in a wide variety of fields, such as genomics“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 6 · confirmed
+- **c69** לדברי בנימיני, שיטות FDR מיושמות כיום בתחומים מגוונים, ובהם גנומיקה.
+  - ציטוט: „Indeed, FDR methods are now widely applied in diverse fields such as genomics“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 6 · confirmed
+- **c53** בנימיני כותב שתוצאות של מחקרים שזוכים לכותרות לא פעם אינן ניתנות לשחזור בידי חוקרים אחרים.
+  - ציטוט: „Often, the results of studies gaining headlines cannot be replicated by other experimenters.“
+  - [דף אישי של יואב בנימיני, אוניברסיטת תל אביב](https://www.math.tau.ac.il/~ybenja/) · שורה 10 · confirmed
+- **c54** לדברי בנימיני, חלק מהבעיה הוא שימוש בכלים סטטיסטיים שאינם מתמודדים עם האתגר של הסקה סלקטיבית.
+  - ציטוט: „Part of the problem is the use of statistical tools that fail to address the challenge of selective inference.“
+  - [דף אישי של יואב בנימיני, אוניברסיטת תל אביב](https://www.math.tau.ac.il/~ybenja/) · שורה 10 · confirmed
+- **c6** תלמידיו של בנימיני, יקותיאלי והלר, המשיכו בדרכו, ביחד ולחוד, והוסיפו חידושים לתיאוריית ה-FDR.
+  - ציטוט: „Prof. Benjamini was joined by his students Profs. Yekutieli and Heller who continued in his footsteps both together and separately, adding further innovations to the theory of FDR.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 5 · confirmed
+- **c7** עבודתם הרחיבה את השימושים בשיטת בנימיני-הוכברג לאתגרים בגנומיקה ובמדעי המוח, והציעה שיטות להערכת יכולת השחזור של ממצאים מדעיים.
+  - ציטוט: „applying it to challenges in genomics and neuroscience and proposing methods for assessing the reproducibility of scientific findings.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 5 · confirmed
+- **c19** יקותיאלי והלר, תלמידיו לשעבר של בנימיני, המשיכו לחדש ולהרחיב את שיטת ה-FDR, לחוד וביחד.
+  - ציטוט: „Prof. Yekutieli and Prof. Heller, former students of Prof. Benjamini, have continued to innovate and expand the FDR methodology independently and collaboratively.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 5 · confirmed
+- **c67** מוסד הבית של הפרס הוא קרן המלך בודואן בבלגיה, שממנה את חבר השופטים הבינלאומי ומבצעת את הליך הבחירה.
+  - ציטוט: „The home institution of the prize, initiated two years ago, is the King Baudouin Foundation in Belgium, which appoints the international jury and carries out the selection procedure.“
+  - [Tel Aviv University Safra Center, 8.2024](https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics) · שורה 72 · confirmed
+- **c14** הפרס, בסך מיליון דולר, נוסד כמקבילה לפרס נובל, שאינו כולל תחומים מתמטיים.
+  - ציטוט: „The $1 million prize, established as an equivalent of the Nobel Prize which does not include mathematical disciplines“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 3 · confirmed
+- **c66** פרס רוסו ניתן אחת לשנתיים בשנים זוגיות וכולל מדליה, תעודה ופרס כספי של מיליון דולר.
+  - ציטוט: „This prize is awarded in even years, and includes a medal, a certificate, and a monetary reward of $1,000,000, similar to the Nobel Prize in other disciplines.“
+  - [Tel Aviv University Safra Center, 8.2024](https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics) · שורה 72 · confirmed
+- **c15** הטקס נערך באוניברסיטה הקתולית של לבן, שבה מחאות של סטודנטים וחברי סגל קראו לחרם אקדמי מלא על אוניברסיטאות ישראליות.
+  - ציטוט: „The ceremony was held at the Catholic University of Leuven, where protests by students and faculty members have called for a full academic boycott of Israeli universities.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 4 · confirmed
+- **c16** מחוץ לבניין הטקס חילקו סטודנטים עלונים הקוראים לחרם מקיף.
+  - ציטוט: „Outside the building where the ceremony took place, students distributed flyers advocating for a comprehensive boycott“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 4 · confirmed
+- **c17** בנאומו בטקס קרא בנימיני לשמור על שיתופי פעולה מדעיים, להימנע מחרמות ולהגן על המדע מהתערבות פוליטית.
+  - ציטוט: „He called for the preservation of scientific collaborations, avoidance of boycotts, and protection of science from political interference.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 4 · confirmed
+- **c18** בנאומו סיפר בנימיני על החטיפה והרצח האכזריים של כרמל גת, ידידת המשפחה.
+  - ציטוט: „He also shared the story of the brutal kidnapping and murder of family friend Carmel Gat“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 4 · confirmed
+- **c11** בנימיני אמר שהזכייה בפרס רוסו היא פרי תהליך ארוך שנזרע וטופח בישראל שנים רבות.
+  - ציטוט: „Winning the Rousseeuw Prize is the outcome of a long process, planted and cultivated in Israel for many years, in a fertile academic substrate“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 7 · confirmed
+- **c12** בנימיני אמר שהוא מקווה שגם בימים הקשים לישראל ולאזור החברות יאפשרו לאקדמיה לשמור על סביבה פתוחה ובריאה.
+  - ציטוט: „I hope that even in these difficult times for Israel and the region, our societies will allow academia to sustain an open and healthy environment“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 7 · confirmed
+- **c13** ב-3 בדצמבר העניקה קרן המלך בודואן בבלגיה את פרס רוסו לבנימיני ולעמיתיו.
+  - ציטוט: „On Dec. 3 the King Baudouin Foundation in Belgium awarded the prestigious Rousseeuw Prize in Statistics to Prof. Yoav Benjamini“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3697) · שורה 3 · confirmed
+- **c68** מרכז אדמונד י. ספרא בדיווח באוגוסט 2024 מסר שבנימיני, יקותיאלי והלר זכו בפרס רוסו 2024 לסטטיסטיקה.
+  - ציטוט: „Prof. Yoav Benjamini, Edmond J. Safra member, Prof. Daniel Yekutieli, and Prof. Ruth Heller (Statistics) won the prestigious 2024 Rousseeuw Prize for Statistics“
+  - [Tel Aviv University Safra Center, 8.2024](https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics) · שורה 71 · confirmed
+- **c70** יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.
+  - ציטוט: „יואב בנימיני נולד בישראל, בן ליוסף וטובה.“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 35 · confirmed
+- **c71** יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.
+  - ציטוט: „Professor of Applied Statistics (Emeritus)“
+  - [דף אישי של יואב בנימיני, אוניברסיטת תל אביב](https://www.math.tau.ac.il/~ybenja/) · שורה 8 · confirmed
+- **c72** פורסם: 1995
+  - ציטוט: „מדובר באחד המאמרים הצעירים ביותר ברשימה (פורסם ב-1995)“
+  - [אוניברסיטת תל אביב: מאמר של הפרופסורים בנימיני והוכברג דורג בין 100 המאמרים המדעיים המצוטטים בכל הזמנים](https://goodtoknow.tau.ac.il/news_benjamini_hochberg) · שורה 7 · confirmed
+- **c73** פורסם: 1995
+  - ציטוט: „In 1995, Benjamini and Hochberg published a mathematical formulation of the False Discovery Rate (FDR) criterion“
+  - [אוניברסיטת תל אביב: מאמר של הפרופסורים בנימיני והוכברג דורג בין 100 המאמרים המדעיים המצוטטים בכל הזמנים](https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded) · שורה 4 · confirmed
+- **c74** הכרה: פרס ישראל 2012, פרס רוסו 2024
+  - ציטוט: „מקבל פרס ישראל לשנת תשע"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 6 · confirmed
+- **c75** הכרה: פרס ישראל 2012, פרס רוסו 2024
+  - ציטוט: „has won the 2024 Rousseeuw Prize“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://statistics.berkeley.edu/about/news/former-visiting-professor-benjamini-wins-rousseeuw-prize) · שורה 2 · confirmed
+- **c76** הכרה: פרס ישראל 2012, פרס רוסו 2024
+  - ציטוט: „The laureates of the prize are Yoav Benjamini, Daniel Yekutieli, and Ruth Heller from Tel Aviv University.“
+  - [אוניברסיטת תל אביב: מאמר של הפרופסורים בנימיני והוכברג דורג בין 100 המאמרים המדעיים המצוטטים בכל הזמנים](https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded) · שורה 1 · confirmed
+- **c77** לפי נימוקי ועדת פרס ישראל, הגישה החדשה נתקלה בחשדנות בתחילת דרכה.
+  - ציטוט: „ואף שהיא נתקלה בחשדנות בתחילת דרכה, השיטה הפכה למקובלת ביותר לניתוח השערות מורכבות בתחומי מדע נרחבים.“
+  - [ynet: פרס ישראל בתחום חקר הכלכלה והסטטיסטיקה יוענק ליואב בנימיני](https://www.ynet.co.il/articles/0,7340,L-4187746,00.html) · שורה 2 · confirmed
+- **c78** הוא פורסם ב-1995.
+  - ציטוט: „Journal of the Royal Statistical Society: Series B (Methodological), Volume 57, Issue 1, January 1995, Pages 289–300“
+  - [Oxford Academic (JRSS-B): Benjamini & Hochberg, Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://academic.oup.com/jrsssb/article/57/1/289/7035855) · שורה 17 · confirmed
+- **c80** טכנולוגיית המיקרו-מערכים, למשל, אפשרה לבדוק בו-זמנית אלפי גנים.
+  - ציטוט: „monitoring expression levels of thousands of genes simultaneously“
+  - [Reiner, Yekutieli & Benjamini, Bioinformatics 2003 (abstract, via Ben-Gurion University): Identifying differentially expressed genes using false discovery rate controlling procedures](https://www.bgu.ac.il/en/researcher/anat-reiner-benaim/publications/327279644/) · שורה 141 · confirmed
+- **c81** נוהל בנימיני-יקותיאלי שולט בשיעור התגליות השגויות גם תחת הנחות תלות שרירותיות.
+  - ציטוט: „which guarantees FDR control under any type of dependence among the p-values.“
+  - [arXiv (Döhler): A discrete modification of the Benjamini-Yekutieli procedure](https://ar5iv.labs.arxiv.org/html/1612.04838) · שורה 4 · confirmed
+- **c82** ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.
+  - ציטוט: „מקבל פרס ישראל לשנת תשע"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 6 · confirmed
+- **c83** ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.
+  - ציטוט: „2012 Recipient of the Israel Prize for Research in Statistics and Economics.“
+  - [משרד החינוך, פרסי ישראל: פרופ' יואב בנימיני](https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html) · שורה 15 · confirmed
+- **c84** ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.
+  - ציטוט: „2015 Elected member of the Israeli Academy of Sciences and Humanities.“
+  - [משרד החינוך, פרסי ישראל: פרופ' יואב בנימיני](https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html) · שורה 15 · confirmed
+- **c85** ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.
+  - ציטוט: „2020 Elected International Member of the US National Academy of Science.“
+  - [משרד החינוך, פרסי ישראל: פרופ' יואב בנימיני](https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html) · שורה 15 · confirmed
+- **c86** ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.
+  - ציטוט: „The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini,“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 3 · confirmed
+- **c87** ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.
+  - ציטוט: „Prof. Daniel Yekutieli, and Prof. Ruth Heller from the Department of Statistics and Operations Research at Tel Aviv University.“
+  - [Tel Aviv University, 2024](https://english.tau.ac.il/node/3629) · שורה 3 · confirmed
+- **c88** יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.
+  - ציטוט: „יואב בנימיני נולד בישראל, בן ליוסף וטובה.“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 35 · confirmed
+- **c89** יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.
+  - ציטוט: „Born on 5.1.1949 in Israel.“
+  - [משרד החינוך, פרסי ישראל: פרופ' יואב בנימיני](https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html) · שורה 9 · confirmed
+- **c90** הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.
+  - ציטוט: „1973 תואר בוגר בפיסיקה ובמתמטיקה (בהצטיינות), האוניברסיטה העברית בירושלים“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 25 · confirmed
+- **c91** הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.
+  - ציטוט: „לאחר שסיים את בית הספר הריאלי בחיפה“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 35 · confirmed
+- **c92** הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.
+  - ציטוט: „1976 תואר מוסמך במתמטיקה, האוניברסיטה העברית בירושלים“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 25 · confirmed
+- **c93** ב-1981 הצטרף לחוג לסטטיסטיקה וחקר ביצועים באוניברסיטת תל אביב, וב-2000 קודם לפרופסור מן המניין.
+  - ציטוט: „1981– חבר בסגל החוג לסטטיסטיקה וחקר ביצועים, אוניברסיטת תל אביב (מ-2000 פרופסור מן המניין)“
+  - [פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני](https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/) · שורה 27 · confirmed
+- **c94** נהלי FDR שולטים בשגיאות מסוג I באופן פחות מחמיר מנהלי FWER.
+  - ציטוט: „This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise.“
+  - [Oxford Academic (JRSS-B): Benjamini & Hochberg, Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing](https://academic.oup.com/jrsssb/article/57/1/289/7035855) · שורה 75 · confirmed
+- **c96** לפי המכלול, השיטה פותחה ב-1989
+  - ציטוט: „So, a month later we submitted the paper that was 1989.“
+  - [Stats + Stories podcast, Episode 108: The False Discovery Rate (interview with Yoav Benjamini)](https://statsandstories.net/methods/the-false-discovery-rate) · שורה 16 · confirmed
+- **c-aud-20261127-1** לדברי בנימיני, המאמר הוגש לראשונה ב-1989, ועבר שלושה כתבי עת במשך כמעט חמש שנים עד שפורסם
+  - ציטוט: „So, a month later we submitted the paper that was 1989. And as you mentioned it took us three journals and almost five years“
+  - [Stats + Stories podcast, Episode 108: The False Discovery Rate (interview with Yoav Benjamini)](https://statsandstories.net/methods/the-false-discovery-rate) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src2** דף אישי של יואב בנימיני, אוניברסיטת תל אביב · organisation · https://www.math.tau.ac.il/~ybenja/
+- **src3** Tel Aviv University, 2024 · organisation · https://english.tau.ac.il/node/3629
+- **src4** Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995 · press · https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf
+- **src6** Tel Aviv University, 2024 · organisation · https://english.tau.ac.il/node/3697
+- **src7** Tel Aviv University Safra Center, 8.2024 · organisation · https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics
+- **src8** פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני · official · https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/
+- **src9** אוניברסיטת תל אביב: מאמר של הפרופסורים בנימיני והוכברג דורג בין 100 המאמרים המדעיים המצוטטים בכל הזמנים · official · https://goodtoknow.tau.ac.il/news_benjamini_hochberg
+- **src10** אוניברסיטת תל אביב: מאמר של הפרופסורים בנימיני והוכברג דורג בין 100 המאמרים המדעיים המצוטטים בכל הזמנים · official · https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded
+- **src11** פרסי ישראל (משרד החינוך): פרופ' יואב בנימיני · official · https://statistics.berkeley.edu/about/news/former-visiting-professor-benjamini-wins-rousseeuw-prize
+- **src12** ynet: פרס ישראל בתחום חקר הכלכלה והסטטיסטיקה יוענק ליואב בנימיני · press · https://www.ynet.co.il/articles/0,7340,L-4187746,00.html
+- **src13** Oxford Academic (JRSS-B): Benjamini & Hochberg, Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing · reference · https://academic.oup.com/jrsssb/article/57/1/289/7035855
+- **src14** Reiner, Yekutieli & Benjamini, Bioinformatics 2003 (abstract, via Ben-Gurion University): Identifying differentially expressed genes using false discovery rate controlling procedures · reference · https://www.bgu.ac.il/en/researcher/anat-reiner-benaim/publications/327279644/
+- **src15** arXiv (Döhler): A discrete modification of the Benjamini-Yekutieli procedure · reference · https://ar5iv.labs.arxiv.org/html/1612.04838
+- **src16** משרד החינוך, פרסי ישראל: פרופ' יואב בנימיני · official · https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html
+- **src17** Stats + Stories podcast, Episode 108: The False Discovery Rate (interview with Yoav Benjamini) · press · https://statsandstories.net/methods/the-false-discovery-rate
+
+## תמונות (7)
+
+- **m1** דיוקן של יואב בנימיני, בחוץ, בשטח פתוח עם צמחייה ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yoav_Benjamini.jpg · Wikimedia Commons · קרדיט: ayeletb · רישיון: CC BY-SA 1.0
+- **m2** חמישה אנשים עומדים מול שלט של פרס רוסו לסטטיסטיקה, ואחד מהם מחזיק תעודת פרס מוסגרת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yoav_Benjamini_Prize.jpg · Wikimedia Commons · קרדיט: Joebande123 · רישיון: CC BY-SA 4.0
+- **m16** שר החינוך יגאל אלון פותח את טקס פרס ישראל באולם וייז באוניברסיטה העברית בירושלים, 1971
+  - מקור: https://commons.wikimedia.org/wiki/File:1971_ISRAEL_PRIZE_AWARD_CEREMONY_D508-069.jpg · Wikimedia Commons · קרדיט: COHEN FRITZ · רישיון: Public domain
+- **m17** שר החינוך גדעון סער מעניק את פרס ישראל לפרופ' פנינה קליין בטקס, 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Gideon_Saar_giving_Israel_Prize_to_Pnina_Klein_D1139-119.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: CC BY-SA 3.0
+- **m21** דגל ישראל על קיר בניין באוניברסיטת תל אביב, בלילה
+  - מקור: https://commons.wikimedia.org/wiki/File:151122_tel_aviv_-_university_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m25** אולם בר-שירה באוניברסיטת תל אביב בכנס, עם פאנל על הבמה וקהל באולם
+  - מקור: https://commons.wikimedia.org/wiki/File:Conference_of_Former_Ministers_of_Justice_in_Memory_of_Shmuel_Tamir.jpg · Wikimedia Commons · קרדיט: GurevichItay · רישיון: CC0
+- **m26** דיוקן צד של סטודנטית באוניברסיטת תל אביב, צילום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_%28990048235530205171%29.jpg · Wikimedia Commons · קרדיט: Israel Press and Photo Agency (I.P.P.A.) photographer · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m3** טרבור הסטי ורוב טיבשירני מראיינים את יואב בנימיני על עבודתו בנושא בדיקת השערות מרובות ושיעור התגליות השגויות. · https://www.youtube.com/watch?v=ZGU4SlE9Pu8 · Leda Liang
+- **m4** זוכי פרס רוסו, בנימיני, הלר ויקותיאלי, מציגים סקירה מעמיקה של מחקרם על שיעור התגליות השגויות. · https://www.youtube.com/watch?v=bV4OIv7hUWI · Rousseeuw Prize for Statistics
+- **m5** תיעוד של טקס הענקת פרס רוסו לסטטיסטיקה ב-2024 בלבן, בלגיה. · https://www.youtube.com/watch?v=q4CYEqr5md4 · Rousseeuw Prize for Statistics
+- **m6** בנימיני נואם בטקס לכבוד קבלת פרס רוסו באוניברסיטת תל אביב ב-1.1.2025. · https://www.youtube.com/watch?v=ACGjlREqHPc · Ayelet Benjamini
+- **m7** ראיון עם יואב בנימיני בכנס האגודה הסטטיסטית המלכותית באדינבורו ב-2009. · https://www.youtube.com/watch?v=8EWnB_ZKRc4 · RoyalStatSoc
+
+## מחלוקות (2)
+
+- מתי נולדה השיטה?
+  - לדברי בנימיני, המאמר הוגש לראשונה ב-1989, ועבר שלושה כתבי עת במשך כמעט חמש שנים עד שפורסם ‹c96, c-aud-20261127-1›
+  - לפי המאמר עצמו, הוא הגיע למערכת כתב העת בינואר 1993, ונוסח מתוקן שלו הוגש במרץ 1994. ‹c21›
+- מתי הוענק פרס רוסו 2024?
+  - לפי אוניברסיטת תל אביב, הפרס הוענק ב-3 בדצמבר ‹c13›
+  - מרכז אדמונד י. ספרא דיווח על הזכייה כבר באוגוסט 2024 ‹c68›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 1 official/court/press/book sources
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded
+- המקור לא נפתח בהורדה: https://imstat.org/?p=21010
+- המקור לא נפתח בהורדה: https://statistics.berkeley.edu/about/news/former-visiting-professor-benjamini-wins-rousse
+- המקור לא נפתח בהורדה: https://tau.ac.il/~ybenja/YoavBenjaminiLongCV.html
+- מחלוקת שנרשמה במחקר: הפרסומים שונים בתאריך הפיתוח: ב-1989 לפי המכלול, ופרסום המאמר ב-1995
+- מחלוקת שנרשמה במחקר: יוסף הוכברג הלך לעולמו ולכן לא נמנה עם זוכי פרס רוזיו 2024; הפרס הוענק לבנימיני, יקותיאלי והלר
+- מחלוקת שנרשמה במחקר: לא אומת בחיפוש שפרס ישראל ניתן במפורש על עבודת ה-FDR
+- מחלוקת שנרשמה במחקר: אתר מראה ציין 2021 כשנת פרס ישראל, בניגוד למקורות אחרים שציינו 2012

@@ -1,0 +1,282 @@
+# דף מידע: איסראייד מסייעת לפליטי אוקראינה בתמיכה נפשית ובמים נקיים
+
+`israaid-ukraine-refugees-support` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (70)
+
+- **c1** ארגון IsraAID מתואר בעיתון ג'רוזלם פוסט כארגון עולמי שמבוסס בישראל ומסייע לאנשים במצוקה ברחבי העולם.
+  - ציטוט: „a global organization based in Israel that helps distressed people worldwide“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 5 · confirmed
+- **c52** לפי ג'רוזלם פוסט, IsraAID פועלת מעל שני עשורים ב-56 מדינות.
+  - ציטוט: „IsraAID has worked in 56 countries for over two decades“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 6 · confirmed
+- **c3** לפי IsraAID, עם תחילת הפלישה הרוסית בפברואר 2022 הארגון הגיע למולדובה ותוך ימים הקים שירותים חיוניים בגבול עבור פליטים נמלטים.
+  - ציטוט: „IsraAID deploys to Moldova and, within days, sets up essential services at the border for fleeing refugees.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 15 · confirmed
+- **c16** לפי IsraAID, אחרי כארבעה חודשים בגבולות מולדובה ורומניה הארגון הרחיב את פעילותו לתוך אוקראינה עצמה ביוני 2022.
+  - ציטוט: „After nearly four months on the borders with Moldova and Romania, IsraAID expands its operations into Ukraine itself.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 25 · confirmed
+- **c9** לפי מיכל בר, IsraAID עבדה עם העירייה באיתור מי תהום ובהספקת ארבע מכונות אוסמוזה הפוכה למי שתייה לעיר מיקולאיב.
+  - ציטוט: „IsraAID worked with the municipality on locating groundwater and providing four reverse osmosis machines to provide drinking water to the city“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 19 · confirmed
+- **c46** לפי דוח IsraAID מינואר 2026, רשת של יותר מ-100 פסיכולוגים מוכשרים מספקת תמיכת בריאות נפש בבתי חולים ברחבי אוקראינה.
+  - ציטוט: „our network of over 100 trained psychologists continues to provide critical mental health support in hospitals across the country“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 6 · confirmed
+- **c55** יותם פוליצר מתואר בג'רוזלם פוסט כמנכ"ל IsraAID בן 38.
+  - ציטוט: „Yotam Polizer is the organization’s 38-year-old CEO. Here is his story, and that of IsraAID“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 10 · confirmed
+- **c41** לפי IsraAID בפברואר 2023, הצוותים באוקראינה, מולדובה ורומניה הגיעו ליותר מ-330,000 איש יחד עם רשת של 100+ שותפים.
+  - ציטוט: „Since the launch of IsraAID’s emergency response, our teams in Ukraine, Moldova, and Romania have reached more than 330,000 people, together with a trusted network of 100+ partners.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 53 · confirmed
+- **c11** לפי IsraAID (פברואר 2023), תחנות האוסמוזה ההפוכה במיקולאיב עיבדו וחילקו חינם יותר מ-600,000 ליטר מים לתושבי העיר.
+  - ציטוט: „So far, 600,000+ liters have been processed and dispensed for free to residents across the city.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 29 · confirmed
+- **c5** לפי Israel21c מאוגוסט 2022, בששת החודשים מאז הפלישה נהרגו כ-5,000 אזרחים אוקראינים ו-12.5 מיליון עקורים.
+  - ציטוט: „In the six months since then, some 5,000 Ukrainian civilians have been killed and 12.5 million displaced“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 8 · confirmed
+- **c6** מיכל בר, מנהלת תוכניות החירום והפעילות של IsraAID, אמרה שרואים את מספר הפליטים הגבוה ביותר מאז מלחמת העולם השנייה.
+  - ציטוט: „We’re seeing the highest number of refugees since the Second World War. This is unprecedented“
+  - [JNS, סיוע ישראלי לאוקראינה](https://www.jns.org/israel-steps-up-humanitarian-aid-as-ukraine-war-intensifies/) · שורה 9 · confirmed
+- **c2** לפי JNS, אנשי הסיוע של העמותה הישראלית IsraAID רגילים לאסונות, אך הם מודים שמה שקורה באוקראינה חריג.
+  - ציטוט: „The humanitarian aid experts at Israeli nonprofit IsraAID are used to disasters, but even they admit that what is happening in Ukraine is exceptional.“
+  - [JNS, סיוע ישראלי לאוקראינה](https://www.jns.org/israel-steps-up-humanitarian-aid-as-ukraine-war-intensifies/) · שורה 7 · confirmed
+- **c53** פוליצר סיפר שבתחילה הארגון אמר שיש להגיב אך לא לשלוח צוותים לאזור מלחמה פעיל.
+  - ציטוט: „And we said that we obviously have to respond, but we're not going to send our teams to an active war zone.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 109 · confirmed
+- **c28** פוליצר סיפר שביום שבת, 26 בפברואר 2022, יצא צוות IsraAID מישראל.
+  - ציטוט: „So we organized a team and already on that Saturday, February 26, the team left Israel.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 116 · confirmed
+- **c29** פוליצר הסביר שמולדובה נבחרה בין היתר כי היא המדינה השכנה היחידה שאינה חברה באיחוד האירופי או בנאט"ו.
+  - ציטוט: „we knew that compared to the other countries, it is the only neighboring country not part of the European Union or NATO“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 117 · confirmed
+- **c51** לפי PhotoIsrael, כש-IsraAID הגיעה לגבול אוקראינה בפברואר 2022 המשימה הראשונה הייתה להקים מרחב בטוח לאמהות וילדים.
+  - ציטוט: „When IsraAID arrived on the Ukrainian border in February 2022, the first task was setting up a safe space for mothers and children who were fleeing to neighboring countries.“
+  - [PhotoIsrael, Finding Safe Space, IsraAID](https://photoisrael.org/en/exhibitions/finding-safe-space-israaid/) · שורה 13 · confirmed
+- **c30** לפי פוליצר, האוהל של IsraAID בגבול היה מרחב בטוח שבו אמהות נחו וילדים שיחקו.
+  - ציטוט: „So this tent that we set up was a safe space for the mothers to rest and relax and for the children to play, and just be kids on the border.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 134 · confirmed
+- **c65** פוליצר סיפר שבמרחבים הידידותיים לילדים נערכו פעילויות דמויי גן ילדים למשחק, למידה והפגת לחץ לילדים ולמנוחה לאמהות.
+  - ציטוט: „mainly we were setting up these child-friendly spaces, which are like kindergartens“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 137 · confirmed
+- **c31** פוליצר סיפר ש-IsraAID חילקה שמיכות termיות לאלפי פליטים.
+  - ציטוט: „We've distributed thermal blankets to thousands of refugees.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 126 · confirmed
+- **c33** לפי פוליצר, IsraAID גייסה מספר גדול של ישראלים דוברי רוסית בעלי ניסיון בעבודה סוציאלית ופסיכולוגיה.
+  - ציטוט: „We've recruited very large numbers of Russian-speaking Israelis, people with experience in social work and psychology“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 140 · confirmed
+- **c34** לפי פוליצר, כ-35 אנשי IsraAID עבדו אז בשטח במולדובה.
+  - ציטוט: „There are now about 35 people there on the ground right now, working.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 149 · confirmed
+- **c4** לפי IsraAID, בשלושת החודשים הראשונים במולדובה הארגון שירת 4,000 אנשים ישירות בגבול ובמקלטים ברחבי המדינה.
+  - ציטוט: „In the first three months in Moldova, we served 4,000 people directly at the border and in shelters across the country.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 15 · confirmed
+- **c36** לפי IsraAID, במאי 2022 כ-670 ילדים ואמהות עדיין השתתפו מדי שבוע בפעילות בריאות הנפש.
+  - ציטוט: „Some 670 children and mothers still attend weekly.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 23 · confirmed
+- **c15** לפי IsraAID, במרץ 2022 הארגון פתח את מרכז הלוגיסטיקה ההומניטרי בטולצ'ה ברומניה בעבודה עם שותפים מקומיים ובינלאומיים ומתנדבים אוקראינים.
+  - ציטוט: „IsraAID opens the Tulcea Humanitarian Logistics Hub in Romania, working with local and international partners and Ukrainian volunteers.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 21 · confirmed
+- **c59** לפי IsraAID, המרכז בטולצ'ה השתמש בטכנולוגיה של החברה הישראלית Monday.com למעקב אחר משלוחי סיוע ללא GPS.
+  - ציטוט: „utilizing technology from Israeli company Monday.com to track aid deliveries without GPS“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 21 · confirmed
+- **c40** לפי IsraAID, היא הקימה מרכז לוגיסטי באודסה כדי לחזק את שרשרת האספקה ממרכז טולצ'ה לערים באוקראינה.
+  - ציטוט: „IsraAID establishes the Odesa Humanitarian Logistics Hub, strengthening the supply chain from the Tulcea hub in Romania to cities across Ukraine.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 40 · confirmed
+- **c60** לפי IsraAID, הארגון הגיע ליותר מ-30 אזורים עם יותר מ-3,000 טון פריטים חיוניים, כולל מעל 5.6 מיליון מנות מזון.
+  - ציטוט: „We expand to reach 30+ affected regions with more than 3000 tons of critical items, including over 5.6 million food rations.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 21 · confirmed
+- **c63** לפי eJewishPhilanthropy, היוזמות באוקראינה צמחו מתוך חשש שאוקראינים בתוך המדינה נשארים מאחור במאמצי הסיוע.
+  - ציטוט: „Those initiatives have grown out of a concern that Ukrainians in the country are being left behind by aid efforts.“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 11 · confirmed
+- **c66** לפי eJewishPhilanthropy, ביולי 2022 צוות IsraAID אחד כבר פעל באודסה.
+  - ציטוט: „At the moment, one IsraAid team is already deployed in Odesa.“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 14 · confirmed
+- **c62** לפי IsraAID, ביוני 2022 הוכשרו פסיכולוגים ועובדים סוציאליים באירפין ובבוצ'ה בתמיכה נפשית ופסיכו-סוציאלית.
+  - ציטוט: „mental health and psychosocial support training for psychologists and social workers in Irpin and Bucha“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 25 · confirmed
+- **c19** בביקור בבוצ'ה ביולי 2022 התכנסו עובדים סוציאליים וחיילים אוקראינים ללמוד מומחה של IsraAID תרגילי נשימה ותרגילים גופניים להפחתת דחק פוסט-טראומטי.
+  - ציטוט: „Ukrainian social workers and soldiers gathered to learn breathing and physical exercises, which are designed to reduce post-traumatic stress“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 8 · confirmed
+- **c20** יותם פוליצר, מנכ"ל IsraAID, סיפר שרבים מהמשתתפים בסדנה בבוצ'ה אמרו שזו הפעם הראשונה שהצליחו לנשום ולהקל על הלחץ.
+  - ציטוט: „Many of them said… that it was the first time they could breathe [and] relieve their stress.“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 9 · confirmed
+- **c58** לפי eJewishPhilanthropy, IsraAID צברה מומחיות בייעוץ טראומה בשיטות שפותחו בערים ישראליות כמו שדרות וקריית שמונה.
+  - ציטוט: „IsraAid has gained widespread expertise in trauma counseling, using methods developed in Israeli cities like Sderot and Kiryat Shmona“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 13 · confirmed
+- **c21** הגברת הראשונה של אוקראינה, אולנה זלנסקה, הפכה את הגישה לטיפול נפשי לעדיפות לאומית.
+  - ציטוט: „Ukrainian First Lady Olena Zelenska has been making Ukrainian access to mental health care a national priority“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 12 · confirmed
+- **c23** פוליצר הופתע מכך שהממשלה האוקראינית נותנת עדיפות לטיפול בטראומה, ואמר שהוא עוסק בעבודה זו 15 שנה.
+  - ציטוט: „and I’ve been doing this work for 15 years“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 15 · confirmed
+- **c22** לפי eJewishPhilanthropy (יולי 2022), IsraAID תשלח צוותי מומחי טראומה ישראלים לאוקראינה לכמה שבועות בכל פעם ותציב שם 10 עד 15 עובדי סיוע במשרה מלאה.
+  - ציטוט: „IsraAid will send teams of Israeli trauma specialists to Ukraine for several weeks at a time, while also stationing 10 to 15 aid workers in the country full-time.“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 14 · confirmed
+- **c25** פוליצר העריך ביולי 2022 שהמאמצים החדשים באוקראינה ידרשו ל-IsraAID יותר מ-10 מיליון דולר נוספים.
+  - ציטוט: „Polizer predicts IsraAid will need more than $10 million“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 19 · confirmed
+- **c12** מהנדס המים של IsraAID באוקראינה, פאבלו דידניק, סיפר שבמיקולאיב לא הייתה אספקת מים כלל במשך יותר מחודש.
+  - ציטוט: „The city had no water supply whatsoever for over a month.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 31 · confirmed
+- **c24** לפי eJewishPhilanthropy, IsraAID עובדת עם פקידי עירייה להבאת מערכות סינון מים תעשייתיות למיקולאיב ושכרה מהנדס מים מקומי.
+  - ציטוט: „IsraAid is working with municipal officials to bring industrial water filtration systems to the city and has hired a local water engineer“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 18 · confirmed
+- **c10** IsraAID שיתפה פעולה עם מאשב ועם השגרירות הישראלית באוקראינה כדי להביא מים ראויים לשתייה למיקולאיב.
+  - ציטוט: „partnered with MASHAV, (Israel’s Agency for International Development Cooperation) and the Israeli Embassy in Ukraine to bring potable water to Mykolaiv, near Odessa“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 17 · confirmed
+- **c45** לפי דוח IsraAID מינואר 2026, הארגון התקין עד היום יותר מ-100 יחידות אספקה וטיפול במים ושיקם עשרות קידוחים.
+  - ציטוט: „To date, we have installed more than 100 water supply and treatment units and rehabilitated dozens of boreholes“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 6 · confirmed
+- **c57** Jewish Press מתאר את IsraAID כארגון הסיוע ההומניטרי הלא-ממשלתי הישראלי שמסייע לאוקראינה לבנות תשתית בריאות נפש.
+  - ציטוט: „The Israeli non-governmental humanitarian aid organization IsraAID is helping Ukraine build a mental health infrastructure“
+  - [Jewish Press, ארגונים ישראלים ואוקראינים בשיתוף בתשתית בריאות הנפש, 21.9.2022](https://jewishpress.com/news/breaking-news/israeli-ukraine-ngos-partner-on-mental-health-infrastructure/2022/09/21) · שורה 3 · confirmed
+- **c18** לפי Jewish Press, היוזמה כוללת מימון והכשרה של פסיכולוגים, עובדים סוציאליים וגורמי בריאות נפש אחרים שיופנו לבתי חולים בערים באוקראינה.
+  - ציטוט: „The initiative includes funding and training psychologists, social workers and other mental health providers who will then be deployed to hospitals in Ukrainian cities.“
+  - [Jewish Press, ארגונים ישראלים ואוקראינים בשיתוף בתשתית בריאות הנפש, 21.9.2022](https://jewishpress.com/news/breaking-news/israeli-ukraine-ngos-partner-on-mental-health-infrastructure/2022/09/21) · שורה 5 · confirmed
+- **c17** לפי IsraAID, בספטמבר 2022 הארגון גייס והכשיר 60 פסיכולוגים והציב אותם בבתי חולים בקייב, בדניפרו ובווינציה.
+  - ציטוט: „we hire and train 60 psychologists and place them in hospitals across Kyiv, Dnipro, and Vinnytsia“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 34 · confirmed
+- **c61** לפי IsraAID, מומחי ההגנה שלה הכשירו אנשי מפתח במשרד הבריאות בהתמודדות עם שחיקה, טיפול עצמי ועזרה ראשונה פסיכולוגית.
+  - ציטוט: „IsraAID’s protection specialists also train key staff at the Ministry of Health in burnout prevention, self-care, and Psychological First Aid.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 34 · confirmed
+- **c43** לפי IsraAID, בינואר 2023 פסיכולוגים שלה בבתי חולים באזורי דניפרו וקייב סיפקו תמיכה נפשית דחופה וחינמית למשפחות נפגעים ולכוחות ראשונים.
+  - ציטוט: „IsraAID’s psychologists, based in hospitals in Dnipro and Kyiv regions, provide urgent, free psychological support to affected families and first responders.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 48 · confirmed
+- **c49** לפי IsraAID, בהתקפה ב-17 באפריל 2025 פסיכולוגים שהוכשרו על ידה כבר היו בבתי חולים ברחבי המדינה ותמכו בחולים, במשפחות וברופאים.
+  - ציטוט: „IsraAID-trained psychologists were already embedded in hospitals across the country and ready to offer immediate support to patients, families, and doctors.“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 20 · confirmed
+- **c50** לפי IsraAID, במחזור רביעי של התוכנית "רופא, פסיכולוג, מטופל" החלו 30 פסיכולוגים קליניים נוספים בהכשרה מתקדמת.
+  - ציטוט: „with 30 more clinical psychologists starting advanced training to deliver practical psychosocial care in hospitals“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 24 · confirmed
+- **c38** לפי IsraAID, כשחרסון שוחררה בנובמבר 2022 הארגון היה בין הראשונים שהגיעו אליה עם ציוד רפואי בשווי מעל 2 מיליון דולר לשלושת בתי החולים.
+  - ציטוט: „IsraAID is among the first to arrive with over $2 million of medical supplies for the city’s three hospitals.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 38 · confirmed
+- **c39** לפי IsraAID, בדצמבר 2022 היא חילקה שמיכות, גנרטורים ולבוש תרמי ושמרה על חום ליותר מ-17,500 אנשים פגיעים.
+  - ציטוט: „IsraAID distributes blankets, generators, and thermal clothing - keeping over 17,500 vulnerable elderly people, children, and others warm.“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 40 · confirmed
+- **c37** לפי IsraAID (פברואר 2023), באמצעות מרפאות ניידות וחלוקת תרופות לבתי חולים הגיעה לתמיכה רפואית ליותר מ-40,000 איש.
+  - ציטוט: „we have reached more than 40,000 people with medical support“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 36 · confirmed
+- **c56** לפי JNS באוגוסט 2022, IsraAID העריכה ש-16 מיליון אוקראינים נזקקים לסיוע הומניטרי והודיעה על תוכנית חמש שנים להרחבת תוכניות שם.
+  - ציטוט: „Estimating that 16 million Ukrainians are now in desperate need of humanitarian assistance, IsraAID has announced a five-year plan to continue and expand multiple programs there.“
+  - [JNS, סיוע ישראלי לאוקראינה](https://www.jns.org/israel-steps-up-humanitarian-aid-as-ukraine-war-intensifies/) · שורה 13 · confirmed
+- **c64** פוליצר אמר שפרויקט ממוצע של IsraAID נמשך חמש עד שבע שנים באותו מקום.
+  - ציטוט: „For us an average project is five to seven years in a place.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 24 · confirmed
+- **c48** לפי IsraAID בספטמבר 2025, הארגון הכשיר כמעט 300 אנשי צוות מ-17 בתי ספר, ו-31 מוסדות חינוך משתתפים בתוכנית.
+  - ציטוט: „We've already trained nearly 300 staff members from 17 schools, with 31 educational institutions now participating in the program.“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 13 · confirmed
+- **c47** לפי IsraAID בינואר 2026, הארגון סיים יוזמה גדולה להכשרת 760 עובדי רכבת בתשעה מחוזות בעזרה ראשונה מצילת חיים.
+  - ציטוט: „we recently completed a major initiative training 760 railway workers across nine provinces in life-saving first aid.“
+  - [GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders](https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/) · שורה 5 · confirmed
+- **c26** לפי פוליצר, ב-5 החודשים הראשונים של הפלישה IsraAID קיבלה מישראלים תמיכה רבה יותר מאי פעם בהיסטוריה של הארגון.
+  - ציטוט: „IsraAid has received more support from Israelis over the past five months than at any previous time in the history of the organization“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · שורה 20 · confirmed
+- **c27** פוליצר אמר לג'רוזלם פוסט שבמשבר אוקראינה IsraAID קיבלה מתורמים ישראלים יותר ממיליון דולר, בערך כמו בכל 20 השנים הקודמות יחד.
+  - ציטוט: „we received over a million dollars from Israeli donors for this crisis specifically, which is more or less what we received from Israeli donors in the last 20 years combined“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 157 · confirmed
+- **c7** לפי Israel21c באוגוסט 2022, כ-560,000 אוקראינים, בעיקר נשים וילדים, נמלטו למולדובה בתחילת המלחמה וכ-100,000 נותרו שם.
+  - ציטוט: „Some 560,000 Ukrainians, mainly women and children, fled to Moldova at the start of the war.“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 15 · confirmed
+- **c35** פוליצר אמר שיותר מ-400,000 איש חצו למולדובה.
+  - ציטוט: „More than 400,000 people have crossed through to Moldova, and some are continuing to Western Europe, but many are staying.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 121 · confirmed
+- **c8** לפי Israel21c באוגוסט 2022, IsraAID ושותפים מקומיים מפעילים במולדובה חמישה מרכזי קהילה עם מעון יום, תמיכה פסיכו-סוציאלית ופעילויות לבניית חוסן.
+  - ציטוט: „IsraAID and local partners run five community centers in Moldova providing daycare, psychosocial support, recreation and resilience-building activities.“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 16 · confirmed
+- **c32** פוליצר אמר (בערך במאי 2022) ש-IsraAID הקימה שבעה מרכזים לנשים וילדים שעדיין פועלים.
+  - ציטוט: „We've started seven of these centers for women and children so far that we're still operating.“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · שורה 141 · confirmed
+- **c13** לפי Israel21c באוגוסט 2022, דרך מרכז לוגיסטי שהקימה IsraAID בטולצ'ה ברומניה נשלחו עד אז מזון וציוד רפואי והיגייני בשווי כ-30 מיליון דולר.
+  - ציטוט: „IsraAID established a logistics hub in Tulcea, Romania, through which about $30 million worth of food and medical and hygiene supplies have so far been shipped“
+  - [Israel21c, סיוע ישראלי לאוקראינה](https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/) · שורה 20 · confirmed
+- **c14** לפי Jewish Press בספטמבר 2022, IsraAID העבירה עד אז סיוע חיוני בשווי של יותר מ-35 מיליון דולר.
+  - ציטוט: „IsraAID has delivered over $35 million worth of essential aid“
+  - [Jewish Press, ארגונים ישראלים ואוקראינים בשיתוף בתשתית בריאות הנפש, 21.9.2022](https://jewishpress.com/news/breaking-news/israeli-ukraine-ngos-partner-on-mental-health-infrastructure/2022/09/21) · שורה 8 · confirmed
+- **c42** לפי IsraAID בפברואר 2023, 17.7 מיליון אוקראינים עדיין נזקקו לסיוע הומניטרי.
+  - ציטוט: „as we mark one year of conflict, 17.7 million Ukrainians still need humanitarian support“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · שורה 53 · confirmed
+- **c-aud-20261127-1** IsraAID (ציר הזמן לשנה למלחמה): ביוני 2022, עם הכניסה לאוקראינה, הוכשרו פסיכולוגים ועובדים סוציאליים באירפין ובבוצ'ה
+  - ציטוט: „mental health and psychosocial support training for psychologists and social workers in Irpin and Bucha“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** eJewishPhilanthropy (יולי 2022): בתחילת יוני רק פנה הארגון לממשלת אוקראינה. המפגש הראשון בבוצ'ה היה פיילוט לא מתוכנן בביקורו של פוליצר בתחילת יולי
+  - ציטוט: „the post-trauma program accidentally piloted in Bucha“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** הוא הסביר שמולדובה נבחרה בין היתר כי, בהשוואה למדינות האחרות שקלטו פליטים, היא המדינה השכנה היחידה שאינה חברה באיחוד האירופי או בנאט"ו.
+  - ציטוט: „compared to the other countries, it is the only neighboring country not part of the European Union or NATO“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** פוליצר לג'רוזלם פוסט: הוא עוסק בעבודה הזו 14 שנה
+  - ציטוט: „doing this work for 14 years“
+  - [Jerusalem Post, IsraAID: Israel's beacon of light](https://jpost.com/jerusalem-report/article-707103) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-1** IsraAID (ציר הזמן לשנה למלחמה): ביוני 2022, עם הכניסה לאוקראינה, הוכשרו פסיכולוגים ועובדים סוציאליים באירפין ובבוצ'ה
+  - ציטוט: „mental health and psychosocial support training for psychologists and social workers in Irpin and Bucha“
+  - [IsraAID, עמוד אוקראינה](https://www.israaid.org/ukraine/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** eJewishPhilanthropy (יולי 2022): בתחילת יוני רק פנה הארגון לממשלת אוקראינה. המפגש הראשון בבוצ'ה היה פיילוט לא מתוכנן בביקורו של פוליצר בתחילת יולי
+  - ציטוט: „the post-trauma program accidentally piloted in Bucha“
+  - [eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה](https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/) · audit 2026-11-27 · confirmed
+
+## מקורות (8)
+
+- **src1** Jerusalem Post, IsraAID: Israel's beacon of light · press · https://jpost.com/jerusalem-report/article-707103
+- **src2** IsraAID, עמוד אוקראינה · organisation · https://www.israaid.org/ukraine/
+- **src3** Israel21c, סיוע ישראלי לאוקראינה · press · https://archive.israel21c.org/israel-steps-up-humanitarian-aid-as-ukrainian-war-intensifies/
+- **src4** GlobalGiving, דוחות פרויקט Supporting refugees on Ukrainian borders · organisation · https://www.globalgiving.org/projects/supporting-refugees-on-ukrainian-borders/reports/
+- **src5** JNS, סיוע ישראלי לאוקראינה · press · https://www.jns.org/israel-steps-up-humanitarian-aid-as-ukraine-war-intensifies/
+- **src6** PhotoIsrael, Finding Safe Space, IsraAID · press · https://photoisrael.org/en/exhibitions/finding-safe-space-israaid/
+- **src7** eJewishPhilanthropy, IsraAID בתוך אוקראינה בשיתוף הגברת הראשונה · press · https://ejewishphilanthropy.com/an-israeli-aid-group-is-now-working-inside-ukraines-borders-in-partnership-with-the-first-lady/
+- **src8** Jewish Press, ארגונים ישראלים ואוקראינים בשיתוף בתשתית בריאות הנפש, 21.9.2022 · press · https://jewishpress.com/news/breaking-news/israeli-ukraine-ngos-partner-on-mental-health-infrastructure/2022/09/21
+
+## תמונות (3)
+
+- **m1** תושבי מיקולאיב ממלאים בקבוקי מים גדולים מברז בחוץ, בין עלים שנושרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mykolaiv_after_battle_%282022-11-17%29_01.jpg · Wikimedia Commons · קרדיט: Віталій Носач / РБК-Україна · רישיון: CC BY 4.0
+- **m2** שני עובדים מרתכים צינור גדול בתיקון קו המים של מיקולאיב, לפי תיאור הקובץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mykolaiv_Oblast_after_battle_%282022-11-23%29_04.jpg · Wikimedia Commons · קרדיט: Віталій Носач / РБК-Україна · רישיון: CC BY 4.0
+- **m3** נשיאת מולדובה מאיה סנדו מדברת עם שני גברים בגבול עם אוקראינה, שם התקבלו פליטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_president_of_Moldova_is_on_the_border_with_Ukraine_to_receive_refugees.jpg · Wikimedia Commons · קרדיט: Сергей Васильевич Дейнеко · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m4** דיווח של ערוץ טלוויזיה אוקראיני על ארבע מערכות אוסמוזה הפוכה חדשות שקיבלה מיקולאיב מ-IsraAID, לצורך מי שתייה לתושבים. · https://www.youtube.com/watch?v=h6-mXBvVe4A · TPK MAPT
+- **m5** דיווח של Suspilne Mykolaiv על תחנה ניידת לטיהור מים שהביאה IsraAID לכפר במחוז מיקולאיב. · https://www.youtube.com/watch?v=rQdZMzfCEQI · Суспільне Миколаїв
+- **m6** כתבה של חדשות 13 מ-19 במרץ 2022 על פעילות IsraAID עם פליטים אוקראינים במולדובה, עם כתוביות באנגלית. · https://www.youtube.com/watch?v=FLqZeeTKi6g · IsraAID
+- **m7** סרט של הארגון על עצמו, במלאת שנה לפלישה, עם קולות של צוות IsraAID ושל אוקראינים על התגובה לחירום. · https://www.youtube.com/watch?v=0zZ2TKcB06U · IsraAID
+- **m8** שחר מאי מ-IsraAID מתראיין בשידור חי ל-i24NEWS על תגובת החירום של הארגון בדניפרו אחרי ההתקפה האחרונה. · https://www.youtube.com/watch?v=g6JZoUCaDYU · IsraAID
+
+## מחלוקות (7)
+
+- כמה פליטים חצו למולדובה?
+  - Israel21c (אוגוסט 2022): כ-560,000 אוקראינים, בעיקר נשים וילדים, נמלטו למולדובה בתחילת המלחמה, וכ-100,000 נותרו שם ‹c7›
+  - יותם פוליצר: יותר מ-400,000 איש חצו למולדובה ‹c35›
+- כמה מרכזים לנשים וילדים פעלו במולדובה?
+  - Israel21c (אוגוסט 2022): IsraAID ושותפים מקומיים מפעילים חמישה מרכזי קהילה עם מעון יום, תמיכה פסיכו-סוציאלית ופעילויות לבניית חוסן ‹c8›
+  - יותם פוליצר (בערך במאי 2022): הארגון הקים שבעה מרכזים לנשים וילדים שעדיין פועלים ‹c32›
+- מה שווי הסיוע שהועבר?
+  - Israel21c (אוגוסט 2022): דרך מרכז טולצ'ה נשלחו עד אז מזון וציוד רפואי והיגייני בשווי כ-30 מיליון דולר ‹c13›
+  - לפי Jewish Press (ספטמבר 2022), IsraAID העבירה עד אז, יחד עם שותפים בינלאומיים, סיוע חיוני בשווי של יותר מ-35 מיליון דולר. ‹c14›
+- כמה שנים נמשכת העבודה ההומניטרית?
+  - פוליצר ל-eJewishPhilanthropy: הוא עוסק בעבודה הזו 15 שנה ‹c23›
+  - פוליצר לג'רוזלם פוסט: הוא עוסק בעבודה הזו 14 שנה ‹c27, c-aud-20261127-5›
+- כמה אוקראינים נזקקים לסיוע הומניטרי?
+  - JNS (אוגוסט 2022): IsraAID העריך ש-16 מיליון אוקראינים נזקקים לסיוע ‹c56›
+  - IsraAID (פברואר 2023): 17.7 מיליון אוקראינים עדיין נזקקו לסיוע ‹c42›
+- מתי התחילה IsraAID להכשיר אנשי טיפול בבוצ'ה?
+  - IsraAID (ציר הזמן לשנה למלחמה): ביוני 2022, עם הכניסה לאוקראינה, הוכשרו פסיכולוגים ועובדים סוציאליים באירפין ובבוצ'ה ‹c-aud-20261127-1›
+  - eJewishPhilanthropy (יולי 2022): בתחילת יוני רק פנה הארגון לממשלת אוקראינה. המפגש הראשון בבוצ'ה היה פיילוט לא מתוכנן בביקורו של פוליצר בתחילת יולי ‹c-aud-20261127-2›
+- מתי התחילה IsraAID להכשיר אנשי טיפול בבוצ'ה?
+  - IsraAID (ציר הזמן לשנה למלחמה): ביוני 2022, עם הכניסה לאוקראינה, הוכשרו פסיכולוגים ועובדים סוציאליים באירפין ובבוצ'ה ‹c-aud-20261127-1›
+  - eJewishPhilanthropy (יולי 2022): בתחילת יוני רק פנה הארגון לממשלת אוקראינה. המפגש הראשון בבוצ'ה היה פיילוט לא מתוכנן בביקורו של פוליצר בתחילת יולי ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://koret.org/?p=3654
+- מחלוקת שנרשמה במחקר: רוב המספרים (יחידות מים, פסיכולוגים) מדווחים בידי הארגון עצמו ולא אומתו באופן עצמאי.
+- מחלוקת שנרשמה במחקר: לא אושרה פעילות ישירה של IsraAID בפולין. הסיוע הנפשי שם יוחס בתוצאות לארגון NATAN.
+- מחלוקת שנרשמה במחקר: מקורות ה-GlobalGiving ו-JPost 820885 לא נקראו במלואם, ויש לאמת אותם בהורדה.

@@ -1,0 +1,379 @@
+# דף מידע: UBQ הישראלית הופכת אשפה ביתית לחומר פלסטי, וממנו נוצרים חלקי מרצדס ומגשי מקדונלד'ס
+
+`ubq-materials-household-waste-thermoplastics` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (84)
+
+- **c6** ג'ק (טאטו) ביביו עלה לישראל מפרו ב-1984.
+  - ציטוט: „Bigio, who immigrated to Israel from Peru in 1984“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 11 · confirmed
+- **c8** ביביו הקים את UBQ ב-2012 עם שותפים, ובמשך ארבע שנים קבוצה קטנה של כימאים ומהנדסים עבדה על הבעיה.
+  - ציטוט: „In 2012, Bigio founded UBQ with partners, and for four years a small group of chemists and engineers worked on tackling the problem.“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 12 · confirmed
+- **c2** לפי Globes, UBQ Materials מצאה דרך להפוך פסולת ביתית לפלסטיק אורגני.
+  - ציטוט: „has found a way to turn household waste into organic plastic (also known as alternative plastic)“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 5 · confirmed
+- **c36** לפי ג'רוזלם פוסט, UBQ ממוקמת בקיבוץ צאלים ויצאה ממצב חשאי כדי לחשוף פתרון להפיכת פסולת ביתית לא ממוינת לתרמופלסטיק.
+  - ציטוט: „UBQ, based in Kibbutz Tze'elim, emerged last year from stealth mode to unveil its solution of converting unsorted household waste“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 30 · confirmed
+- **c21** לפי כלכליסט, דיימלר הגרמנית מייצרת מהחומר של UBQ את התושבת של הסוללה במכוניות החשמליות החדשות של מרצדס.
+  - ציטוט: „דיימלר הגרמנית שמייצרת מהחומר של UBQ את התושבת שמכילה את הסוללה של המכוניות החשמליות החדשות של מרצדס“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 81 · confirmed
+- **c11** לפי Globes, UBQ גייסה עד כה 250 מיליון דולר ויש לה לקוחות מוכרים בישראל ובעולם.
+  - ציטוט: „UBQ, which has raised $250 million to date, has well-known clients both in Israel and globally“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 15 · confirmed
+- **c1** לפי Globes, בישראל יותר מ-90% מהאשפה מגיעים להטמנה ולא למיחזור.
+  - ציטוט: „a country where more than 90% of the garbage goes to landfill, not to recycling“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 5 · confirmed
+- **c56** לפי הפורום הכלכלי העולמי, כמעט 70% מהפסולת הביתית מוטמנים או מושלכים בשטח פתוח.
+  - ציטוט: „Almost 70% of it is sent to landfill or openly dumped.“
+  - [World Economic Forum, This start-up can turn dirty nappies into sustainable plastics, 7.2021](https://weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics) · שורה 5 · confirmed
+- **c18** לפי כלכליסט, 60% מהפסולת הביתית מורכבים מחומרים אורגניים, בעיקר שאריות מזון.
+  - ציטוט: „60% מכל הפסולת הביתית מורכבים מחומרים אורגניים, בעיקר שאריות מזון לסוגיהם“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 76 · confirmed
+- **c4** לדברי ביביו, אשפה מעורבת מגיעה להטמנה או לשריפה, ולכך יש תופעות לוואי חמורות.
+  - ציטוט: „This garbage goes to the landfill or to incineration, and the side effects are terrible.“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 9 · confirmed
+- **c5** לדברי ביביו, האשפה מתפרקת בסופו של דבר לגז מתאן רעיל.
+  - ציטוט: „The garbage eventually breaks down into methane gas, which is toxic.“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 9 · confirmed
+- **c19** לפי כלכליסט, מטמנות אחראיות לזיהום מים ואוויר בשל גז המתאן שנפלט מהן.
+  - ציטוט: „מטמנות הפסולת, מעבר לקרקע הרבה שהן גוזלות ומטרד הריח הלא נעים, אחראיות גם לזיהום מים ובעיקר אוויר בשל גז המתאן שנפלט מהן“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 78 · confirmed
+- **c43** לפי Algemeiner, היוזמה הוצעה גם על ידי המשרד להגנת הסביבה, שקרא להפחית ב-20% את הפסולת הנקברת.
+  - ציטוט: „their initiative was also proposed by the Environmental Ministry, which called to cut down the amount of waste buried underground by 20%.“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · שורה 4 · confirmed
+- **c49** ביביו, יליד פרו, הגיע לישראל ב-1984 בגיל 18 ללמוד באוניברסיטה העברית.
+  - ציטוט: „Originally from Peru, Bigio came to Israel in 1984, when he was 18, to attend the Hebrew University of Jerusalem.“
+  - [Jewish Independent, כתבה על Tato Bigio ומפעל צאלים](https://jewishindependent.ca/?p=36072) · שורה 4 · confirmed
+- **c7** ביביו סיפר שב-2010, בשנת "פגרה" שבה ייעץ לסטארט-אפים, פגש חברה שהשרתה עליו השראה.
+  - ציטוט: „in 2010, he encountered a company that inspired him“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 11 · confirmed
+- **c3** ביביו סיפר שאמרו לו שהמשימה בלתי אפשרית: להפוך זבל לחומר אחד הומוגני שעומד בתקני איכות מחמירים ומתומחר באופן אטרקטיבי לצרכן.
+  - ציטוט: „How can garbage be turned into a single material that will also be homogeneous, meet strict quality standards, and be attractively priced for the consumer?“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 7 · confirmed
+- **c9** ביביו נפגש עם פרופ' עודד שוסיוב מהאוניברסיטה העברית, שאמר שהרעיון אפשרי ברמה הכימית.
+  - ציטוט: „Bigio met with renowned inventor and professor of biotechnology at the Hebrew University, Oded Shoseyov“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 12 · confirmed
+- **c42** לפי Algemeiner, מייסדי UBQ ב-2012 הם יהודה פרל, עו"ד וטייס אל על ארן לב וג'ק ביביו.
+  - ציטוט: „When UBQ Materials started out in 2012, its founders Yehuda Pearl (co-founder of American-Israeli hummus brand Sabra), lawyer and El Al pilot Eran Lev, and serial climatech entrepreneur Jack (Tato) Bigio“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · שורה 3 · confirmed
+- **c10** אלברט דואר, איש כספים יהודי-קולומביאני, הוא דמות מפתח בחברה.
+  - ציטוט: „A key figure in the company is Albert Douer, a Jewish-Colombian financier (who now lives in Panama).“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 14 · confirmed
+- **c39** בין המשקיעים המובילים ב-UBQ: מייסד סברה יהודה פרל, אלברט דואר ושותף ב-Battery Ventures סקוט טובין.
+  - ציטוט: „founder Yehuda Pearl; Ajover Group CEO Albert Douer, the owner of 16 plastic factories in eight countries; and Battery Ventures general partner Scott Tobin.“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 54 · confirmed
+- **c31** לפי כלכליסט, המשקיע היהודי-אמריקאי יהודה פרל, המשקיע העיקרי ב-UBQ, רכש את הקניין הרוחני של נובה ארנה.
+  - ציטוט: „נרכש הקניין הרוחני שלה על ידי המשקיע היהודי־אמריקאי יהודה פרל“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 91 · confirmed
+- **c54** לפי Jewish News, UBQ ביצעה כמעט שבע שנות בדיקות במצב חשאי.
+  - ציטוט: „UBQ carried out nearly seven years of stealth mode testing, earning certifications and credentials“
+  - [Jewish News (UK), The company turning waste into car parts](https://www.jewishnews.co.uk/the-company-turning-waste-into-car-parts/amp/) · שורה 9 · confirmed
+- **c27** לפי כלכליסט, התערובת מועברת לראקטור שמפעיל לחצים פיזיקליים ובונה מטריצה.
+  - ציטוט: „התערובת מועברת לראקטור שמפעיל לחצים פיזיקליים על החומר האורגני, ובונה מטריצה שהיא מעין שלד“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 87 · confirmed
+- **c50** לדברי ביביו, UBQ פועלת ב-200 מעלות צלזיוס, ואילו פלסטיק מנפט בין 800 ל-1200 מעלות.
+  - ציטוט: „We work at 200°C; regular plastic made out of oil is between 800 to 1200°C.“
+  - [Jewish Independent, כתבה על Tato Bigio ומפעל צאלים](https://jewishindependent.ca/?p=36072) · שורה 17 · confirmed
+- **c30** לפי UBQ, כל טונה של חומר מוגמר דורשת 1.45 טונות פסולת גולמית.
+  - ציטוט: „עבור כל טונה של חומר מוגמר שיוצא מהמפעל שלהם נדרשות 1.45 טונות פסולת גולמית“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 89 · confirmed
+- **c63** לדברי דואר, יש מגבלת צבע שמונעת ממוצרי UBQ להיות לבנים או שקופים.
+  - ציטוט: „there is a color limitation that bars products with UBQ from being white or transparent“
+  - [PackagingInsights, Enter the matrix: Inside Israeli UBQ Materials](https://www.packaginginsights.com/news/enter-the-matrix-inside-israeli-ubq-materials-scientific-breakthrough-for-waste-management.html) · שורה 223 · confirmed
+- **c67** לדברי ביביו, מוצרים חדשים מ-UBQ יכילו בין 15% ל-60% מהחומר.
+  - ציטוט: „New products made out of UBQ will include between 15% and 60% of the bio-friendly material, Bigio said.“
+  - [Jerusalem Post, Keter and UBQ partnership](https://jpost.com/jpost-tech/israeli-plastic-giant-thermoplastic-firm-to-make-eco-friendly-products-665618) · שורה 28 · confirmed
+- **c55** לפי Jewish News, החומר אינו מאושר למגע ישיר עם מזון, אך יש לו שימושים רבים בתעשיית המזון.
+  - ציטוט: „While UBQ is not approved for direct food contact, it has a wide array of uses in the food industry“
+  - [Jewish News (UK), The company turning waste into car parts](https://www.jewishnews.co.uk/the-company-turning-waste-into-car-parts/amp/) · שורה 11 · confirmed
+- **c53** לפי Jewish News, חברה ישראלית לטכנולוגיה נקייה שותפה למרצדס-בנץ ליצירת חלקים לרכבים.
+  - ציטוט: „An Israeli clean technology company that turns household waste into eco-friendly material has partnered with Mercedes-Benz“
+  - [Jewish News (UK), The company turning waste into car parts](https://www.jewishnews.co.uk/the-company-turning-waste-into-car-parts/amp/) · שורה 3 · confirmed
+- **c59** לפי ג'רוזלם פוסט, UBQ התקשרה עם ארקוס דוראדוס, זכיינית מקדונלד'ס הגדולה בעולם עם 2,200 מסעדות.
+  - ציטוט: „UBQ, the cleantech company, teamed up with Arcos Dorados, the world's largest McDonald's franchise, which runs 2,200 restaurants.“
+  - [Jerusalem Post, UBQ and McDonald's South America](https://www.jpost.com/HEALTH-SCIENCE/Israeli-cleantech-brings-recycled-plastic-to-McDonalds-in-South-America-610063) · שורה 26 · confirmed
+- **c23** לדברי ביביו, מקדונלד'ס החלה בהחלפת המגשים ב-30 סניפים מרכזיים בברזיל ואחר כך יורחב המהלך.
+  - ציטוט: „החלה את מהלך החלפת המגשים ב־30 סניפים מרכזיים בברזיל“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 83 · confirmed
+- **c25** לפי ביביו, UBQ מספקת למיינטי האיטלקית קונטיינרים של החומר שממנו היא מייצרת קולבים אקולוגיים.
+  - ציטוט: „היום אנחנו מספקים לה קונטיינרים של UBQ שאיתם היא מייצרת קולבים אקולוגיים“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 85 · confirmed
+- **c40** לפי ג'רוזלם פוסט, רשות הפסולת של מרכז וירג'יניה תחלק הזמנה ראשונה של 2,000 פחי מיחזור מחומר UBQ.
+  - ציטוט: „the Central Virginia Waste Management Authority will distribute an initial order of 2,000 recycling bins to citizens, all made out of UBQ's recycled material.“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 58 · confirmed
+- **c45** לפי Algemeiner, בישראל UBQ עובדת עם קבוצת כתר ועם כרמל אולפינים מקבוצת בז"ן.
+  - ציטוט: „In Israel, UBQ works with the Keter Group and Carmel Olefins Ltd. from the Bazan Group.“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · שורה 6 · confirmed
+- **c41** לדברי מנהל הקיימות של UBQ, החומר זול יותר מפלסטיק מבוסס נפט.
+  - ציטוט: „less expensive than plastics that come from oil“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 47 · confirmed
+- **c44** לפי Algemeiner, UBQ מוכרת את החומר בתעשיות שונות במחיר דומה לפלסטיק מסורתי.
+  - ציטוט: „It then sells this version to a variety of industries at a price similar to traditional plastic that is made from fossil fuels byproducts.“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · שורה 5 · confirmed
+- **c35** לפי כלכליסט, UBQ רכשה קרקע ליד אמסטרדם להקמת מפעל שירכז אשפה מאירופה.
+  - ציטוט: „החברה רכשה קרקע ליד אמסטרדם להקמת מפעל שירכז אשפה ממדינות אירופה ויפיץ פלסטיק לכל העולם“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 93 · confirmed
+- **c52** לפי Jewish Independent, UBQ פתחה מפעל שני וגדול בהרבה בהולנד.
+  - ציטוט: „UBQ opened a second and much bigger plant in the Netherlands“
+  - [Jewish Independent, כתבה על Tato Bigio ומפעל צאלים](https://jewishindependent.ca/?p=36072) · שורה 19 · confirmed
+- **c74** לפי ERM, UBQ חנכה מפעל תעשייתי בברחן אופ זום בהולנד בתחילת 2024.
+  - ציטוט: „UBQ inaugurated an industrial-scale factory in Bergen op Zoom Netherlands in early 2024“
+  - [ERM, Summary report LCA for UBQ, 9.2024](https://www.ubqmaterials.com/wp-content/uploads/2024/10/Summary-report-ERM-for-UBQ-LCA-September2024.pdf) · שורה 6 · confirmed
+- **c69** לפי ג'רוזלם פוסט, UBQ משלשת את כוח העבודה ב-140 עובדים במשרה מלאה.
+  - ציטוט: „Israeli climate-tech start-up UBQ Materials is tripling its workforce by hiring 140 full-time employees, 80 of whom will serve in operating roles“
+  - [Jerusalem Post, UBQ triples workforce in advance of Netherlands facility launch, 2023](https://www.jpost.com/business-and-innovation/article-735460) · שורה 3 · confirmed
+- **c77** לפי ChemAnalyst, UBQ צופה ליצור עד 2025 כ-140 משרות חדשות, כולל לבעלי מוגבלויות.
+  - ציטוט: „By 2025, UBQ expects to create 140 new jobs in the local economy, including positions for individuals with physical and speech disabilities.“
+  - [ChemAnalyst, UBQ Materials to Get €5M in EU Funding, 2024](https://www.chemanalyst.com/NewsAndDeals/NewsDetails/ubq-materials-to-get-5m-in-eu-funding-30544) · שורה 14 · confirmed
+- **c76** UBQ הודיעה ב-30 בספטמבר 2024 שקיבלה מענק של 5 מיליון אירו מהקרן למעבר צודק של האיחוד האירופי.
+  - ציטוט: „announced on September 30, 2024, that it has secured a €5 million grant from the Just Transition Fund (JTF)“
+  - [ChemAnalyst, UBQ Materials to Get €5M in EU Funding, 2024](https://www.chemanalyst.com/NewsAndDeals/NewsDetails/ubq-materials-to-get-5m-in-eu-funding-30544) · שורה 11 · confirmed
+- **c71** חברת Quantis השוויצרית ערכה עבור UBQ ניתוח מחזור חיים שמצביע על חיוב אקלימי.
+  - ציטוט: „A new LCA study conducted for UBQ by Switzerland-based sustainability consulting firm Quantis illustrates the climate-positive environmental footprint“
+  - [UBQ Materials, Full Life Cycle Assessment Report (Quantis)](https://www.ubqmaterials.com/full-life-cycle-assessment-report/) · שורה 16 · confirmed
+- **c37** חברת Quantis כינתה את החומר "החומר החיובי ביותר לאקלים בכדור הארץ".
+  - ציטוט: „Dubbed as “the most climate-positive material on the planet” by sustainability strategists Quantis International“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 31 · confirmed
+- **c73** לפי ERM, טביעת הרגל הפחמנית של UBQ מנמל ללא שער היא מינוס 1.02 ק"ג CO2eq לק"ג.
+  - ציטוט: „Total GWP (kg CO2eq) -1.02 Fossil fuel only GWP (kg CO2eq) 0.147 Biogenic GWP (kg CO2eq) -1.17“
+  - [ERM, Summary report LCA for UBQ, 9.2024](https://www.ubqmaterials.com/wp-content/uploads/2024/10/Summary-report-ERM-for-UBQ-LCA-September2024.pdf) · שורה 10 · confirmed
+- **c72** ניתוח מחזור חיים של ERM אומת על ידי מומחה עצמאי, ד"ר מאט פישוויק.
+  - ציטוט: „The LCA was conducted by ERM, a leading sustainability advisory firm, and underwent third-party verification by Dr. Matt Fishwick, an independent expert.“
+  - [ERM, Summary report LCA for UBQ, 9.2024](https://www.ubqmaterials.com/wp-content/uploads/2024/10/Summary-report-ERM-for-UBQ-LCA-September2024.pdf) · שורה 6 · confirmed
+- **c46** לפי Algemeiner, כל טון פלסטיק UBQ מפחית 12 טונות פחמן דו-חמצני לאורך 20 שנה.
+  - ציטוט: „Each ton of UBQ plastic reduces 12 tons of carbon dioxide emissions over a 20-year period“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · שורה 8 · confirmed
+- **c38** לפי ג'רוזלם פוסט, מפעל תעשייתי של UBQ בהיקף 80,000 טונות בשנה שקול להסרת יותר מ-565,000 מכוניות מהכביש לשנה.
+  - ציטוט: „One industrial-level operational UBQ facility, with a capacity of producing 80,000 tons per year, is equivalent to taking over 565,000 cars off the road for a single year.“
+  - [Jerusalem Post, Israeli recycling technology aims to revolutionize global waste](https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012) · שורה 42 · confirmed
+- **c14** לפי Globes, רוב העובדים במפעל UBQ בצאלים גרים לאורך רצועת עזה.
+  - ציטוט: „Most of the workers at the UBQ plant in Ze’elim reside along the Gaza Strip“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 18 · confirmed
+- **c51** לדברי ביביו, ב-UBQ עובדים יחד בדואים, רוסים וישראלים.
+  - ציטוט: „Today, we have Bedouins, Russians and Israelis working together at UBQ.“
+  - [Jewish Independent, כתבה על Tato Bigio ומפעל צאלים](https://jewishindependent.ca/?p=36072) · שורה 14 · confirmed
+- **c20** לפי כלכליסט, UBQ מעסיקה 35 עובדים שפזורים בין המפעל בצאלים למשרדים בתל אביב.
+  - ציטוט: „UBQ מעסיקה 35 עובדים שפזורים בין המפעל בצאלים למשרדים בתל אביב.“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 81 · confirmed
+- **c17** לפי כלכליסט, למפעל בצאלים מגיעות רק שתי משאיות פסולת בשבוע, שמספקות לו 5,000 טונות בשנה.
+  - ציטוט: „מגיעות רק שתי משאיות כאלו בשבוע, שמספקות למפעל המיחזור הקטן 5,000 טונות בשנה“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 72 · confirmed
+- **c15** לפי Globes, שני עובדים בכירים של UBQ, סגנית מנהל חשבונות ומהנדס ראשי, נרצחו ב-7 באוקטובר בכפר עזה.
+  - ציטוט: „two of the senior workers - assistant controller Hadar Rosenfeld-Berdicheskey, and chief engineer Uri Russo - were murdered on October 7 at Kfar Azza“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 18 · confirmed
+- **c16** ביביו סיפר שהחברה חזרה לעבוד שלושה שבועות אחרי 7 באוקטובר.
+  - ציטוט: „We went back to work three weeks after that horrible day“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 20 · confirmed
+- **c13** ביביו אמר שהוא רוצה ש-UBQ תהיה חברה ישראלית גלובלית, כמו טבע או נטפים.
+  - ציטוט: „I want UBQ to be a global Israeli company, like Teva or Netafim.“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · שורה 17 · confirmed
+- **c28** פרופ' אופירה אילון מהטכניון נותרה, לטענתה, עם ספקות רבים לגבי הטכנולוגיה אחרי ביקור במפעל.
+  - ציטוט: „שאחרי ביקור במפעל UBQ נותרה, לטענתה, עם ספקות רבים לגבי הטכנולוגיה“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 88 · confirmed
+- **c29** לפי כלכליסט, UBQ שוללת שימוש בחומרים מקשרים.
+  - ציטוט: „ב־UBQ שוללים את הטענות על שימוש בחומרים מקשרים ומדווחים שעבור כל טונה“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 89 · confirmed
+- **c24** לפי כלכליסט, הפלסטיק של UBQ עדיין לא יכול לשמש לאריזות ומכלים לאחסון מזון.
+  - ציטוט: „הפלסטיק החדש הזה עדיין לא יכול לשמש לייצור אריזות ומכלים לאחסון מזון“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 81 · confirmed
+- **c32** לפי כלכליסט, יובל תמיר החל לפני כ-15 שנה לפתח טכנולוגיה להפיכת בוצת הקישון לחומר פלסטי.
+  - ציטוט: „החל לפני כ־15 שנה בפיתוח של טכנולוגיה חדשנית שתאפשר להפוך את הבוצה הרעילה שבקרקעית הקישון לחומר פלסטי“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 91 · confirmed
+- **c33** UBQ מאשרת שרכשה פטנטים מיובל תמיר, אך מדגישה שהחומר והטכנולוגיה שלה שונים.
+  - ציטוט: „בחברה מאשרים שאכן רכשו פטנטים מיובל תמיר, אך מדגישים שהחומר והטכנולוגיה שלהם שונים“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 92 · confirmed
+- **c34** לפי כלכליסט, UBQ טוענת שהטכנולוגיה פותחה במשך שבע שנים על ידי צוות מדענים יועצים.
+  - ציטוט: „ב־UBQ טוענים שהטכנולוגיה שלהם פותחה במשך שבע שנים על ידי צוות של מדענים שיעצו לחברה“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 92 · confirmed
+- **c48** לפי Jewish Independent, החברה הושקה ב-2018 אחרי שש שנות מחקר.
+  - ציטוט: „The company launched in 2018, after six years of research.“
+  - [Jewish Independent, כתבה על Tato Bigio ומפעל צאלים](https://jewishindependent.ca/?p=36072) · שורה 3 · confirmed
+- **c22** לפי כלכליסט, המגשים בכל סניפי מקדונלד'ס באמריקה הלטינית הוחלפו במגשים מהחומר שמיוצר בצאלים.
+  - ציטוט: „המגשים בכל סניפי מקדונלד'ס באמריקה הלטינית הוחלפו במגשים מהחומר שמיוצר בצאלים“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · שורה 81 · confirmed
+- **c57** לפי הפורום הכלכלי העולמי, ב-20 ערי בירה בברזיל 30 מסעדות מקדונלד'ס החליפו מגשים ב-7,200 מגשים מ-UBQ.
+  - ציטוט: „In 20 Brazilian state capitals, 30 McDonald’s restaurants replaced old plastic trays with 7,200 serving trays made with UBQ.“
+  - [World Economic Forum, This start-up can turn dirty nappies into sustainable plastics, 7.2021](https://weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics) · שורה 32 · confirmed
+- **c58** לפי הפורום הכלכלי העולמי, UBQ בונה מפעל מלא ראשון בהולנד, שעם סיומו ב-2022 אמור לייצר 70,000 טונות בשנה.
+  - ציטוט: „UBQ is building its first full-scale production facility in the Netherlands. When this is complete in 2022, it hopes to produce 70,000 tons“
+  - [World Economic Forum, This start-up can turn dirty nappies into sustainable plastics, 7.2021](https://weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics) · שורה 34 · confirmed
+- **c61** לפי PackagingInsights, המפעל בהולנד אמור להתחיל לפעול ב-2022 עם תפוקה שנתית של 80,000 טונות.
+  - ציטוט: „The factory is set to begin operations in 2022, with an annual output of 80,000 metric tons of UBQ.“
+  - [PackagingInsights, Enter the matrix: Inside Israeli UBQ Materials](https://www.packaginginsights.com/news/enter-the-matrix-inside-israeli-ubq-materials-scientific-breakthrough-for-waste-management.html) · שורה 218 · confirmed
+- **c65** לפי ג'רוזלם פוסט, המתקן החדש בהולנד אמור לייצר כ-72,000 טונות בשנה.
+  - ציטוט: „which will produce an estimated 72,000 tons of UBQ annually.“
+  - [Jerusalem Post, Keter and UBQ partnership](https://jpost.com/jpost-tech/israeli-plastic-giant-thermoplastic-firm-to-make-eco-friendly-products-665618) · שורה 35 · confirmed
+- **c68** לפי ג'רוזלם פוסט, המתקן בברחן אופ זום בהולנד אמור לפעול ב-2023.
+  - ציטוט: „is located in the Dutch city of Bergen op Zoom, in the Brabant province. It is expected to produce up to 80,000 tons of UBQ per year, diverting 104,600 metric tons of annual waste.“
+  - [Jerusalem Post, UBQ triples workforce in advance of Netherlands facility launch, 2023](https://www.jpost.com/business-and-innovation/article-735460) · שורה 7 · confirmed
+- **c64** לדברי דואר, התהליך פועל בלי פליטות, פסולת, שפכים או שימוש במים.
+  - ציטוט: „With a relatively small amount of energy, no emissions, waste, effluents or use of water“
+  - [PackagingInsights, Enter the matrix: Inside Israeli UBQ Materials](https://www.packaginginsights.com/news/enter-the-matrix-inside-israeli-ubq-materials-scientific-breakthrough-for-waste-management.html) · שורה 214 · confirmed
+- **c84** ב-2024 פתחה החברה מתקן ייצור מלא בברחן אופ זום שבהולנד.
+  - ציטוט: „first full-scale production facility in Bergen op Zoom“
+  - [UBQ Materials: About us](https://www.ubqmaterials.com/about/) · שורה 21 · confirmed
+- **c85** מייסדים: ג'ק ביביו, יהודה פרל, ארן לב
+  - ציטוט: „founded in 2012 by Yehuda Pearl, Jack "Tato" Bigio, and Eran Lev.“
+  - [UBQ Materials: About us](https://www.ubqmaterials.com/about/) · שורה 10 · confirmed
+- **c86** מאז: 2012
+  - ציטוט: „founded in 2012“
+  - [UBQ Materials: About us](https://www.ubqmaterials.com/about/) · שורה 10 · confirmed
+- **c87** איפה: קיבוץ צאלים, וברחן אופ זום בהולנד
+  - ציטוט: „first full-scale production facility in Bergen op Zoom“
+  - [UBQ Materials: About us](https://www.ubqmaterials.com/about/) · שורה 21 · confirmed
+- **c88** הכרה: רשימת ההמצאות הטובות של טיים, 2023
+  - ציטוט: „has been honored in TIME“
+  - [PR Newswire (UBQ Materials): UBQ Materials Named to TIME's List of the Best Inventions of 2023](https://www.prnewswire.com/news-releases/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023-301965869.html) · שורה 1 · confirmed
+- **c89** UBQ נוסדה ב-2012 על ידי יהודה פרל, ג'ק ביביו וארן לב.
+  - ציטוט: „founded in 2012 by Yehuda Pearl, Jack "Tato" Bigio, and Eran Lev.“
+  - [UBQ Materials: About us](https://www.ubqmaterials.com/about/) · שורה 10 · confirmed
+- **c90** ב-2023 נכללה UBQ ברשימת ההמצאות הטובות של מגזין טיים.
+  - ציטוט: „UBQ Materials Named to Time’s List of The Best Inventions Of 2023“
+  - [UBQ Materials: UBQ Materials Named to Time’s List of The Best Inventions Of 2023](https://www.ubqmaterials.com/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023/) · שורה 2 · confirmed
+- **c92** כל ק"ג טבליות UBQ המיוצרות בברגן אופ זום מסיט 1.5 ק"ג פסולת מהטמנה ומשריפה.
+  - ציטוט: „Every kilogram of UBQ™ produced in Bergen op Zoom, the Netherlands, diverts 1.5 kilograms of waste“
+  - [UBQ Materials: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials](https://www.ubqmaterials.com/iso-14001/) · שורה 37 · confirmed
+- **c93** נפתח ב-2024
+  - ציטוט: „2024 saw the much-heralded opening of our industrial-scale facility in Bergen op Zoom“
+  - [UBQ Materials: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025](https://www.ubqmaterials.com/how-ubq-is-reshaping-sustainability-and-whats-next-for-2025/) · שורה 22 · confirmed
+- **c-aud-20261127-1** לפי ה-OECD, בישראל כ-80% מהפסולת העירונית מגיעים להטמנה, ורק כ-20% מושבים.
+  - ציטוט: „the shares of both landfilling (80%) and recovery (20%) have remained stable“
+  - [The Jerusalem Post, Israel not on track to meet its climate ambitions, OECD warns, 31 May 2023](https://www.jpost.com/environment-and-climate-change/article-744686) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי מרצדס-בנץ, ב-2022 הודיעה החברה שבסדרת פיילוט יותקנו במכוניות החשמליות EQS ו-EQE תעלות כבלים מהחומר הזה.
+  - ציטוט: „cable ducts made from UBQ“
+  - [Mercedes-Benz press release via Automotive World, Luxury of the future: Mercedes-Benz conserves resources and uses sustainable materials, 16 March 2022](https://www.automotiveworld.com/news-releases/luxury-of-the-future-mercedes-benz-conserves-resources-and-uses-sustainable-materials/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי מרצדס-בנץ, ב-2022 הודיעה החברה שבסדרת פיילוט יותקנו במכוניות החשמליות EQS ו-EQE תעלות כבלים מהחומר של UBQ.
+  - ציטוט: „cable ducts made from UBQ“
+  - [Mercedes-Benz press release via Automotive World, Luxury of the future: Mercedes-Benz conserves resources and uses sustainable materials, 16 March 2022](https://www.automotiveworld.com/news-releases/luxury-of-the-future-mercedes-benz-conserves-resources-and-uses-sustainable-materials/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** Algemeiner (2022): כל טון מפחית 12 טונות פחמן דו-חמצני לאורך 20 שנה
+  - ציטוט: „Each ton of UBQ plastic reduces 12 tons of carbon dioxide emissions over a 20-year period“
+  - [Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022](https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** UBQ (לפי מחקר ERM): עד 7.6 ק"ג CO2eq שנחסכים לכל ק"ג חומר, לאורך 20 שנה
+  - ציטוט: „as much as 7.6kg of CO2 equivalent emissions per kg of UBQ used in a 20-year horizon“
+  - [UBQ Materials: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025](https://www.ubqmaterials.com/how-ubq-is-reshaping-sustainability-and-whats-next-for-2025/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** Carbon Herald (2026): מקדם ההימנעות מפליטות שנקבע לקרדיטים הפחמניים הוא 2.155 טונות CO2 לכל טון UBQ
+  - ציטוט: „emissions avoidance factor of 2.155 metric tons of carbon dioxide (CO2)“
+  - [Carbon Herald, UBQ Materials launches carbon credits tied to waste-based plastics, 28 April 2026](https://carbonherald.com/ubq-materials-launches-carbon-credits-tied-to-waste-based-plastics/) · audit 2026-11-27 · confirmed
+
+## מקורות (22)
+
+- **src1** Globes, UBQ turns household waste into organic plastic · press · https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267
+- **src2** Jerusalem Post, Israeli recycling technology aims to revolutionize global waste · press · https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012
+- **src3** כלכליסט, כתבה בעברית על UBQ ומפעל צאלים · press · https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html
+- **src5** World Economic Forum, This start-up can turn dirty nappies into sustainable plastics, 7.2021 · press · https://weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics
+- **src6** Algemeiner, The Israeli Alchemists Turning Waste Into Reusable Plastic, 18.4.2022 · press · https://www.algemeiner.com/2022/04/18/the-israeli-alchemists-turning-waste-into-reusable-plastic/
+- **src7** Jewish Independent, כתבה על Tato Bigio ומפעל צאלים · press · https://jewishindependent.ca/?p=36072
+- **src8** Jewish News (UK), The company turning waste into car parts · press · https://www.jewishnews.co.uk/the-company-turning-waste-into-car-parts/amp/
+- **src9** PackagingInsights, Enter the matrix: Inside Israeli UBQ Materials · press · https://www.packaginginsights.com/news/enter-the-matrix-inside-israeli-ubq-materials-scientific-breakthrough-for-waste-management.html
+- **src10** Jerusalem Post, Keter and UBQ partnership · press · https://jpost.com/jpost-tech/israeli-plastic-giant-thermoplastic-firm-to-make-eco-friendly-products-665618
+- **src11** Jerusalem Post, UBQ and McDonald's South America · press · https://www.jpost.com/HEALTH-SCIENCE/Israeli-cleantech-brings-recycled-plastic-to-McDonalds-in-South-America-610063
+- **src12** ERM, Summary report LCA for UBQ, 9.2024 · press · https://www.ubqmaterials.com/wp-content/uploads/2024/10/Summary-report-ERM-for-UBQ-LCA-September2024.pdf
+- **src13** Jerusalem Post, UBQ triples workforce in advance of Netherlands facility launch, 2023 · press · https://www.jpost.com/business-and-innovation/article-735460
+- **src14** ChemAnalyst, UBQ Materials to Get €5M in EU Funding, 2024 · press · https://www.chemanalyst.com/NewsAndDeals/NewsDetails/ubq-materials-to-get-5m-in-eu-funding-30544
+- **src15** UBQ Materials, Full Life Cycle Assessment Report (Quantis) · organisation · https://www.ubqmaterials.com/full-life-cycle-assessment-report/
+- **src16** UBQ Materials: About us · official · https://www.ubqmaterials.com/about/
+- **src17** PR Newswire (UBQ Materials): UBQ Materials Named to TIME's List of the Best Inventions of 2023 · press · https://www.prnewswire.com/news-releases/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023-301965869.html
+- **src18** UBQ Materials: UBQ Materials Named to Time’s List of The Best Inventions Of 2023 · official · https://www.ubqmaterials.com/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023/
+- **src19** UBQ Materials: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials · official · https://www.ubqmaterials.com/iso-14001/
+- **src20** UBQ Materials: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025 · official · https://www.ubqmaterials.com/how-ubq-is-reshaping-sustainability-and-whats-next-for-2025/
+- **src9001** The Jerusalem Post, Israel not on track to meet its climate ambitions, OECD warns, 31 May 2023 · press · https://www.jpost.com/environment-and-climate-change/article-744686
+- **src9002** Mercedes-Benz press release via Automotive World, Luxury of the future: Mercedes-Benz conserves resources and uses sustainable materials, 16 March 2022 · official · https://www.automotiveworld.com/news-releases/luxury-of-the-future-mercedes-benz-conserves-resources-and-uses-sustainable-materials/
+- **src9003** Carbon Herald, UBQ Materials launches carbon credits tied to waste-based plastics, 28 April 2026 · press · https://carbonherald.com/ubq-materials-launches-carbon-credits-tied-to-waste-based-plastics/
+
+## תמונות (20)
+
+- **m1** הלוגו הכחול של UBQ Materials: האותיות ubq באותיות קטנות על רקע לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:UBQ_Logo_72_dpi_RGB.png · Wikimedia Commons · קרדיט: Ori Prescher · רישיון: CC BY-SA 4.0
+- **m7** מרצדס EQV 300, רכב חשמלי, 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:2021_Mercedes_EQV_300_Sport_Premium_1.jpg · Wikimedia Commons · קרדיט: Calreyn88 · רישיון: CC BY-SA 4.0
+- **m8** מרצדס EQC, מכונית חשמלית מדגם 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Mercedes_EQC.jpg · Wikimedia Commons · קרדיט: Calreyn88 · רישיון: CC BY-SA 4.0
+- **m9** מרצדס EQE 300, מכונית חשמלית מדגם 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Mercedes_EQE_300_AMG_Line_Premium.jpg · Wikimedia Commons · קרדיט: Calreyn88 · רישיון: CC BY-SA 4.0
+- **m10** מנוע ומערכת הנעה חשמלית של מרצדס בתצוגה בתערוכת IAA במינכן, 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:IAA_2021%2C_Munich_%28IAA10148%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m12** מגדלי המשרדים של דיימלר בוואנגג'ינג, בייג'ין, עם סמל מרצדס על הגג
+  - מקור: https://commons.wikimedia.org/wiki/File:Daimler_at_Wangjing.jpg · Wikimedia Commons · קרדיט: 钉钉 · רישיון: CC BY-SA 4.0
+- **m13** שער הכניסה למטה דיימלר בשטוטגרט-אונטרטירקהיים
+  - מקור: https://commons.wikimedia.org/wiki/File:Landappbw_450185_1823_Haupttor_Daimler-Zentrale.jpg · Wikimedia Commons · קרדיט: Werner Schüle · רישיון: CC0
+- **m14** מבט אווירי על הר אשפה ומתקני מטמנה בישראל, ובמרחק שדות ועיר
+  - מקור: https://commons.wikimedia.org/wiki/File:Hiria.jpg · Wikimedia Commons · קרדיט: The original uploader was דובב at Hebrew Wikipedia. · רישיון: CC BY 2.5
+- **m15** להקות עופות מעל מזבלת עירונית, ובולדוזר עובד בין האשפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Thousands_of_birds_find_food_when_the_bulldozer_passes_over_the_garbage_%28FL45823175%29.jpg · Wikimedia Commons · קרדיט: Dan Hadani · רישיון: CC BY 4.0
+- **m16** משאיות אשפה ודחפורים על ערימות פסולת באתר הטמנה, מזבלת-מטמנת אל מיניה
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%96%D7%91%D7%9C%D7%AA-%D7%9E%D7%98%D7%9E%D7%A0%D7%AA_%D7%90%D7%9C_%D7%9E%D7%99%D7%A0%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: StealthREL · רישיון: CC BY-SA 4.0
+- **m17** מכבשי אשפה צהובים עובדים בגומחת הטמנה, מעליה גבעות חול
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3867_Ganey_Hadas.jpg · Wikimedia Commons · קרדיט: אילנה שקוליק · רישיון: CC BY 2.5
+- **m18** יריעת איטום שחורה עם צנרת וצמיגים מעל שטח הטמנה
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3868_Ganey_Hadas.jpg · Wikimedia Commons · קרדיט: אילנה שקוליק · רישיון: CC BY 2.5
+- **m19** משאית אשפה ומכבשים בשטח הטמנה, ומאחוריהם יריעות איטום אפורות
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3869_Ganey_Hadas.jpg · Wikimedia Commons · קרדיט: אילנה שקוליק · רישיון: CC BY 2.5
+- **m20** מכבש אשפה צהוב ומשאית פורקת פסולת ביתית על מדרון הטמנה
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3870_Ganey_Hadas.jpg · Wikimedia Commons · קרדיט: אילנה שקוליק · רישיון: CC BY 2.5
+- **m21** אתר הטמנת הפסולת דודאים בנגב, מבט אווירי
+  - מקור: https://commons.wikimedia.org/wiki/File:Dudaim_Site_020.jpg · Wikimedia Commons · קרדיט: אלי שני (שנילי). Original uploader was שנילי at he.wikipedia · רישיון: CC BY-SA 3.0
+- **m22** אתר דודאים בנגב: הר פסולת, מכולות ולהקת עופות באוויר
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53211_the_dudaim_site_in_the_negev.jpg · Wikimedia Commons · קרדיט: דר' אבישי טייכר · רישיון: CC BY 2.5
+- **m23** משאיות מובילות פסולת בשטח אתר דודאים בנגב
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53213_the_dudaim_site_in_the_negev.jpg · Wikimedia Commons · קרדיט: דר' אבישי טייכר · רישיון: CC BY 2.5
+- **m24** שלט הסבר על תאי הטמנה במצפור באתר דודאים בנגב
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53215_the_dudaim_site_in_the_negev.jpg · Wikimedia Commons · קרדיט: דר' אבישי טייכר · רישיון: CC BY 2.5
+- **m25** שלדת רכב חשמלי של מרצדס-EQ בתצוגה בתערוכת הרכב בז'נבה, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Mercedes-Benz%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS1271%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m27** שורת מכוניות מרצדס EQC חשמליות חונות מול בניין שדה התעופה טמפלהוף בברלין, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Berlin%2C_Flughafen_Tempelhof%2C_Mercedes-Benz_EQ_--_2019_--_4341.jpg · Wikimedia Commons · קרדיט: Dietmar Rabich · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m2** ראיון עם טאטו ביביו, מייסד UBQ, על חברה שהופכת אשפה ביתית, כולל שאריות מזון וחיתולים, לפלסטיק. · https://www.youtube.com/watch?v=3V43v4ri0Yk · מעלה Maala VOD
+- **m3** ג'ק (טאטו) ביביו, מנכ"ל UBQ ומייסדה, מדבר עם CTech של כלכליסט בכנס על פסולת מזון וקיימות בתל אביב על הצורך בטכנולוגיות חלופיות להטמנה. · https://www.youtube.com/watch?v=3a5D0y8RP_8 · CTech by Calcalist
+- **m4** וובינר שבו מנהלת הקיימות הגלובלית של UBQ מספרת את סיפורה של הסטארט-אפ מקיבוץ צאלים. · https://www.youtube.com/watch?v=PDiWcUWHcVc · Eilat Eilot RE
+- **m5** סרט של הארגון על עצמו: ביביו, מנכ"ל משותף ומייסד, מסביר מהו חומר UBQ ומה מבדיל אותו מחומרים אחרים. · https://www.youtube.com/watch?v=e5za_Nwh168 · UBQ Materials
+- **m6** סרט של החברה: "החברה הזו החליפה פלסטיק מבוסס נפט באשפה ביתית". · https://www.youtube.com/watch?v=HsRDG_wwCWY · UBQ Materials
+
+## מחלוקות (7)
+
+- יהודה פרל: מייסד או משקיע?
+  - לפי Algemeiner, הוא אחד ממייסדי החברה ב-2012 ‹c42›
+  - לפי כלכליסט, הוא המשקיע העיקרי בחברה ‹c31›
+- כמה שנים נמשך הפיתוח לפני הכניסה לשוק?
+  - לפי Jewish Independent: שש שנות מחקר, והשקה ב-2018 ‹c48›
+  - לפי Jewish News: כמעט שבע שנות בדיקות במצב חשאי ‹c54›
+  - לפי UBQ בכלכליסט: שבע שנים של פיתוח ‹c34›
+- כמה פסולת צריך לכל יחידה של חומר מוגמר?
+  - לפי UBQ: 1.45 טונות פסולת לכל טונה של חומר ‹c30›
+  - כל ק"ג טבליות UBQ המיוצרות בברגן אופ זום מסיט 1.5 ק"ג פסולת מהטמנה ומשריפה. ‹c92›
+- כמה מגשים הוחלפו במקדונלד'ס?
+  - לפי כלכליסט: המגשים בכל סניפי מקדונלד'ס באמריקה הלטינית ‹c22›
+  - לפי ביביו: 30 סניפים מרכזיים בברזיל, ובהמשך המהלך יורחב ‹c23›
+  - לפי הפורום הכלכלי העולמי: 7,200 מגשים ב-30 מסעדות ב-20 ערי בירה בברזיל ‹c57›
+- מתי, ובאיזו תפוקה, פועל המפעל בהולנד?
+  - הפורום הכלכלי העולמי: ייגמר ב-2022, ויפיק 70,000 טונות בשנה ‹c58›
+  - PackagingInsights: יתחיל לפעול ב-2022, ויפיק 80,000 טונות בשנה ‹c61›
+  - ג'רוזלם פוסט: יפיק כ-72,000 טונות בשנה ‹c65›
+  - ג'רוזלם פוסט: אמור לפעול ב-2023 ‹c68›
+  - ERM: נחנך בתחילת 2024 ‹c74›
+  - נפתח ב-2024 ‹c93›
+- האם התהליך באמת נקי?
+  - לדברי דואר, התהליך פועל בלי פליטות, בלי פסולת, בלי שפכים ובלי שימוש במים ‹c64›
+  - פרופ' אופירה אילון אומרת שיצאה מהביקור במפעל עם ספקות רבים לגבי הטכנולוגיה ‹c28›
+- כמה פחמן דו-חמצני חוסך כל טון של חומר UBQ?
+  - Algemeiner (2022): כל טון מפחית 12 טונות פחמן דו-חמצני לאורך 20 שנה ‹c-aud-20261127-4›
+  - UBQ (לפי מחקר ERM): עד 7.6 ק"ג CO2eq שנחסכים לכל ק"ג חומר, לאורך 20 שנה ‹c-aud-20261127-5›
+  - Carbon Herald (2026): מקדם ההימנעות מפליטות שנקבע לקרדיטים הפחמניים הוא 2.155 טונות CO2 לכל טון UBQ ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- לפי כלכליסט, אחרי שנסגרה נובה ארנה רכש את הקניין הרוחני שלה המשקיע היהודי-אמריקאי יהודה פרל, המשקיע העיקרי ב-UBQ.
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: שנת פתיחת המפעל בהולנד: מקורות מציינים סוף 2023 ואחרים 2024
+- מחלוקת שנרשמה במחקר: מקורות שונים מתארים את התהליך כמיחזור או כהמרה: החברה מדגישה שאינו מיחזור, ולכן הטענות על ההשפעה הסביבתית מגיעות בעיקר מהחברה ומהערכות מחזור חיים שהיא הזמינה
+- מחלוקת שנרשמה במחקר: הטענה לחומר 'חיובי אקלימית' מבוססת על הערכות שהחברה הזמינה, ואין אישור חיצוני עצמאי נוסף
+- מחלוקת שנרשמה במחקר: מיקום המפעל בישראל: קיבוץ צאלים בנגב, ולא בית קמה

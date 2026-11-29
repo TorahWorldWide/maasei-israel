@@ -1,0 +1,360 @@
+# דף מידע: דיפדאב הישראלית מדבבת סרטים וסדרות בבינה מלאכותית, בקול השחקנים המקוריים
+
+`deepdub-ai-dubbing-languages` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c3** דיפדאב היא סטארטאפ שבסיסו בישראל, שפיתח טכנולוגיית דיבוב והתאמת שפה מבוססת בינה מלאכותית.
+  - ציטוט: „Israel-based start-up Deepdub, which has developed AI-driven audiovisual dubbing and language localization technology“
+  - [Jerusalem Post, 2023](https://jpost.com/business-and-innovation/tech-and-start-ups/article-742738) · שורה 3 · confirmed
+- **c4** החברה נוסדה ב-2019 על ידי האחים אופיר וניר קרקובסקי, שרקעם כולל מומחיות בלמידת מכונה ובינה מלאכותית.
+  - ציטוט: „The company was founded in 2019 by two brothers, Ofir and Nir Krakowski, whose backgrounds included machine learning and AI expertise.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 5 · confirmed
+- **c77** מטה החברה נמצא בתל אביב ושם מרוכזת פעילות המחקר והפיתוח.
+  - ציטוט: „מטה החברה ממוקם בתל אביב ובו מרוכזת פעילות המחקר והפיתוח.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 18 · confirmed
+- **c10** דיפדאב היא סטארט-אפ ישראלי שפיתח טכנולוגיית בינה מלאכותית לדיבוב סרטים, סדרות ומשחקים, והשלים סבב גיוס A של 20 מיליון דולר.
+  - ציטוט: „הסטארט-אפ הישראלי Deepdub (דיפדאב), שפיתח טכנולוגיית AI לדיבוב סרטים, סדרות ומשחקים, השלים סבב גיוס A בסך 20 מיליון דולר.“
+  - [ביזפורטל, 2022](https://www.bizportal.co.il/BizTech/news/article/801365) · שורה 4 · confirmed
+- **c20** לפי TechCrunch, דיפדאב לוקחת שתיים עד שלוש דקות של נתוני קול של השחקנים המקוריים ובונה מהן מודל שמתרגם את מאפייני הקולות לשפת היעד.
+  - ציטוט: „Deepdub first takes two to three minutes of the original actors’ voice data and uses that to create a model that translates the characteristics of the original voices into the target language.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 11 · confirmed
+- **c21** לפי ההודעה, הפלטפורמה מאפשרת לשכפל את קול השחקנים משפת המקור לשפת היעד באמצעות דגימת קול של שתי דקות בלבד.
+  - ציטוט: „הפלטפורמה מאפשרת לשכפל את הקול של השחקנים מתוכן המקור לשפת היעד, דרך דגימת קול של שתי דקות בלבד.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 20 · confirmed
+- **c18** לפי TechCrunch, דיבוב מסורתי של סרט בן שעתיים יכול לקחת 15 עד 20 שבועות, ודיפדאב משלימה אותו בכארבעה שבועות.
+  - ציטוט: „Where a traditional dubbing process may take 15 to 20 weeks to convert a two-hour movie into another language, Deepdub can wrap the same project in just about four weeks.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 11 · confirmed
+- **c60** דיפדאב השיקה את Deepdub GO, פלטפורמה חדשה מבוססת בינה מלאכותית ללוקליזציה ויצירה של אודיו-וידאו לעסקים, סוכנויות פרסום, פלטפורמות למידה ויוצרי תוכן.
+  - ציטוט: „Deepdub has launched Deepdub GO, a new AI-powered audio-video localization and creation platform for businesses, advertising agencies, online learning platforms, and content creators.“
+  - [TV Technology](https://tvtechnology.com/news/deepdub-launches-deepdub-go) · שורה 6 · confirmed
+- **c61** Deepdub GO מאפשרת ליוצרים להשתמש בקולם שלהם לדיבוב ב-65 שפות.
+  - ציטוט: „Deepdub GO lets creators use their own voice for dubbing in 65 languages.“
+  - [TV Technology](https://tvtechnology.com/news/deepdub-launches-deepdub-go) · שורה 8 · confirmed
+- **c8** דיפדאב הוקמה ב-2019 על ידי האחים אופיר קרקובסקי, מנכ"ל החברה, וניר קרקובסקי, סמנכ"ל הטכנולוגיות.
+  - ציטוט: „Deepdub הוקמה בשנת 2019 על ידי האחים אופיר קרקובסקי, מנכ"ל החברה, וניר קרקובסקי, סמנכ"ל הטכנולוגיות.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 16 · confirmed
+- **c74** לפי החברה, היא מספקת פתרון קול מקצה לקצה ביותר מ-130 שפות ומבטאים.
+  - ציטוט: „deliver an end-to-end voice solution that preserves the emotional and cultural integrity of original content in more than 130 languages and dialects.“
+  - [הודעה לעיתונות, 2026](https://www.bolsamania.com/nota-de-prensa/mercados/deepdub-introduces-the-worlds-first-agentic-dubbing-co-worker--22301138.html) · שורה 11 · confirmed
+- **c69** דיפדאב קיבלה הסמכה מרשת השותפים המהימנים (TPN) של איגוד הקולנוע האמריקאי, והיא פתרון הדיבוב הראשון מבוסס בינה מלאכותית שהתקבל כספק שירות מהימן בתעשיית הבידור.
+  - ציטוט: „has received certification from the Motion Picture Association’s Trusted Partner Network (TPN), making it the first AI-powered dubbing solution to be accepted as a trusted service provider in the entertainment industry.“
+  - [Jerusalem Post, 2023](https://jpost.com/business-and-innovation/tech-and-start-ups/article-742738) · שורה 3 · confirmed
+- **c11** לפי הידיעה, תהליך הדיבוב של סרטים וסדרות נמשך כיום מספר חודשים ודורש השקעה כספית גדולה, כוח אדם ומשאבים.
+  - ציטוט: „תהליך הדיבוב של סרטים וסדרות אורך כיום מספר חודשים ודורש השקעה כספית רבה, כוח אדם ומשאבים.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 20 · confirmed
+- **c12** בדיבוב מסורתי יכולה לקחת שעה של זמן אולפן הקלטה עבור חמש דקות של קריינות.
+  - ציטוט: „On average, it can take an hour of recording studio time for five minutes of narration“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 2 · confirmed
+- **c13** לפי מחשבון אחד, המחיר של דיבוב אפילו סרטון פשוט הוא 75 דולר לדקה.
+  - ציטוט: „One calculator pegs the price at $75 per minute for even a simple video.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 2 · confirmed
+- **c14** בדיבוב לעיתים צריך למתוח או לקצר קטעים בעזרת מילים וביטויים אחרים כדי להתאים לתנועת הפה של השחקן, וזה יכול לשנות מעט את המשמעות.
+  - ציטוט: „Some dubs have to be stretched out or cut shorter using different words and phrases so that the dubbed speech is in line with the actor’s mouth movement“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 16 · confirmed
+- **c15** יוצר "שחקן הדיונון" המליץ לצופים לצפות דווקא בגרסה עם הכתוביות.
+  - ציטוט: „Even “Squid Game’s” creator recommended that viewers watch the subtitled version instead.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 15 · confirmed
+- **c52** הביקוש לתוכן מדובב גדל ככל שענף הסטרימינג הופך תחרותי יותר.
+  - ציטוט: „the demand for dubbed content is growing as the streaming industry becomes more competitive.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 19 · confirmed
+- **c51** נטפליקס דיבבה כ-5 מיליון דקות תוכן ב-2021 וכתיבה כ-7 מיליון, לפי גרג פיטרס מנטפליקס.
+  - ציטוט: „the streamer had dubbed some 5 million run-time minutes of content in 2021 and had subtitled 7 million.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 20 · confirmed
+- **c53** לפי Statista, 59% מהמבוגרים בארה"ב אמרו שהם מעדיפים לצפות בסרטים בשפה זרה מדובבים לאנגלית ולא במקור עם כתוביות.
+  - ציטוט: „59% of U.S. adults said that they'd prefer to watch foreign language films dubbed into English than see the original feature with subtitles.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 11 · confirmed
+- **c16** לפי Slator, מחסור בכישרונות ובקיבולת, שהחריף עקב גידול בהיקפי התוכן ובכיסוי שפות, הפך לאתגר משמעותי ללקוחות ולספקים בתחום הלוקליזציה.
+  - ציטוט: „the talent and capacity shortage, exacerbated by growth in content volumes and broader language coverage, has become a significant challenge for both localization customers and suppliers.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 19 · confirmed
+- **c9** אופיר שירת במגוון תפקידים ביחידה הטכנולוגית אופק 324 של חיל האוויר, וניר היה ממקימי יחידת הסייבר בשב"כ.
+  - ציטוט: „אופיר שירת במגוון תפקידים ביחידה הטכנולוגית "אופק 324" של חיל האוויר וניר היה ממקימי יחידת הסייבר בשב"כ.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 16 · confirmed
+- **c2** דיפדאב היא חברה ישראלית שמטרתה לגשר על מחסום השפה והפער התרבותי בחוויות בידור לקהלים בינלאומיים.
+  - ציטוט: „Deepdub is an Israeli startup company that aims to bridge the language barrier and cultural gap of entertainment experiences to international audiences“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 9 · confirmed
+- **c76** לפי מייסדי דיפדאב, המטרה היא לחולל מהפכה בצריכת התוכן ולאפשר למיליארדי אנשים לחוות כל תוכן בשפתם.
+  - ציטוט: „במטרה לחולל מהפכה בתחום צריכת התוכן ולאפשר למיליארדי אנשים ברחבי העולם לחוות לראשונה כל תוכן בשפתם“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 24 · confirmed
+- **c59** לפי Slator, החברה הודיעה על יציאתה ממצב חשאי בדצמבר 2020.
+  - ציטוט: „the company announced its emergence out of stealth in December 2020“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 7 · confirmed
+- **c58** לפי Slator, קרקובסקי הבחין בזינוק בביקוש לדיבוב מכונה בתקופת המגפה.
+  - ציטוט: „Krakowski also observed a spike in demand for machine dubbing during the pandemic.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 14 · confirmed
+- **c25** לפי VentureBeat, החברה מפעילה רשתות עצביות שמפרידות ומבודדות קולות ומחליפות אותם בערוצי השמע המקוריים.
+  - ציטוט: „The company provides AI-powered dubbing services for film, TV, gaming, and advertising, powered by neural networks that split and isolate voices and replace them in the original tracks.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 5 · confirmed
+- **c23** דיפדאב אינה רק פלטפורמת בינה מלאכותית אלא עסק שלם הכולל מומחים אנושיים בכל שלב, שמפקחים על העבודה ומתקנים לפי הצורך.
+  - ציטוט: „it’s not just an AI platform, it’s a full business that includes human experts at every step along the way to help oversee the work and make corrections, as needed.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 9 · confirmed
+- **c24** לפי אופיר קרקובסקי ל-Slator, החברה מציעה פתרון מקצה לקצה הכולל תמלול, תרגום, התאמה וכתוביות.
+  - ציטוט: „the company acts as an end-to-end solution for customers, handling transcription, translation, adaption, and subtitling.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 26 · confirmed
+- **c26** לפי VentureBeat, האלגוריתמים של החברה עדיין אינם מדבבים בזמן אמת, אך משתלבים במערכות פוסט-פרודקשן.
+  - ציטוט: „which can't yet dub voices in real time, but plug into post-production systems“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 6 · confirmed
+- **c19** לפי ההודעה, החברה מאפשרת ללקוחותיה להשלים דיבוב של סרט מלא תוך ארבעה שבועות, לעומת 15-20 שבועות בפתרונות הקיימים.
+  - ציטוט: „כיום החברה מאפשרת ללקוחותיה להשלים דיבוב לסרט מלא תוך ארבעה שבועות בלבד, לעומת 15-20 שבועות באמצעות הפתרונות הקיימים.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 21 · confirmed
+- **c28** פרטי התהליך הם הסוד של החברה, והיא אומרת רק שהיא הקדימה את המחקר האקדמי שפורסם בנושא.
+  - ציטוט: „they’re not saying, beyond noting they’ve jumped ahead of the published academic research on the matter.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 13 · confirmed
+- **c5** לפי אחיו הצעיר עוז קרקובסקי, אופיר הקים בעצם את חטיבת למידת המכונה של חיל האוויר הישראלי.
+  - ציטוט: „basically founded the machine learning division of the Israeli Air Force“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 6 · confirmed
+- **c38** לפי Slator, דיפדאב הודיעה באוקטובר 2021 על תפקידה בסרט העלילתי הראשון שדובב כולו על ידי בינה מלאכותית, Every Time I Die.
+  - ציטוט: „announcing its role in “the first-ever feature-length film dubbed entirely by AI,” Every Time I Die, in October 2021.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 11 · confirmed
+- **c32** לפי VentureBeat, הסרט Every Time I Die משנת 2019 דובב על ידי החברה לספרדית ולפורטוגזית.
+  - ציטוט: „a 2019 English-language thriller that the startup dubbed into Spanish and Portuguese.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 8 · confirmed
+- **c34** לפי ההודעה, הטכנולוגיה של החברה שימשה עד היום לדיבוב עשרות כותרים.
+  - ציטוט: „הטכנולוגיה של החברה שימשה עד היום לדיבוב עשרות כותרים“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 16 · confirmed
+- **c29** לפי ההודעה, הפלטפורמה זמינה כיום במספר שפות, בהן אנגלית, ספרדית ופורטוגזית, וצפויה להתרחב לשפות נוספות.
+  - ציטוט: „הפלטפורמה זמינה כיום במספר שפות שונות, בהן אנגלית, ספרדית ופורטוגזית, וצפויה להתרחב לשפות נוספות בהמשך.“
+  - [ICE, 2022](https://www.ice.co.il/finance/news/article/843504) · שורה 21 · confirmed
+- **c35** דיפדאב נכנסה לשותפות רב-סדרתית עם שירות הסטרימינג Topic.com לדיבוב קטלוג תוכניות הטלוויזיה הזרות שלו לאנגלית.
+  - ציטוט: „Deepdub recently entered into a multi-series partnership with streaming service Topic.com to dub their catalog of foreign TV shows into English.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 14 · confirmed
+- **c36** לפי Slator, דיפדאב חתמה עם Topic.com בדצמבר 2021 על לוקליזציה לאנגלית של הקטלוג הזר שלה.
+  - ציטוט: „with which Deepdub signed a deal for into-English localization of their foreign-language catalog in December 2021.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 3 · confirmed
+- **c62** דיפדאב שיתפה פעולה עם אולפני הוליווד בעשרות פרויקטים של קולנוע וטלוויזיה, כולל תוכניות שמוצגות כיום ב-Hulu וב-Amazon Prime.
+  - ציטוט: „has collaborated with Hollywood studios on dozens of film and television projects, including shows that are currently streaming on Hulu and Amazon Prime.“
+  - [TV Technology](https://tvtechnology.com/news/deepdub-launches-deepdub-go) · שורה 7 · confirmed
+- **c70** לפי ג'רוזלם פוסט, דיפדאב תרמה לדיבוב של כמה סרטים שמוקרנים כיום בבתי קולנוע ברחבי העולם.
+  - ציטוט: „has already contributed to the dubbing of several movies currently being screened in theaters worldwide.“
+  - [Jerusalem Post, 2023](https://jpost.com/business-and-innovation/tech-and-start-ups/article-742738) · שורה 10 · confirmed
+- **c65** דיפדאב מעבדת שיתוף פעולה עם רשת 13, אחת משדרניות הטלוויזיה המובילות בישראל.
+  - ציטוט: „Deepdub, a provider of AI-based audiovisual dubbing and language localization services, has announced it is working with Reshet 13, one of Israel's leading broadcasters.“
+  - [TV Technology](https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform) · שורה 6 · confirmed
+- **c66** רשת תשתמש בפלטפורמת Deepdub GO כדי לדבב את פריטי החדשות שלה, החל מספרדית ואנגלית.
+  - ציטוט: „Reshet will utilize the Deepdub GO Platform to dub its news items, starting with Spanish and English.“
+  - [TV Technology](https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform) · שורה 7 · confirmed
+- **c67** רשת תוכל להעלות במהירות תוכן חדשות מותאם לערוץ ה-FAST החדש שלה ביוטיוב.
+  - ציטוט: „Reshet will be able to quickly upload localized news content onto its newly created YouTube FAST channel, the companies said.“
+  - [TV Technology](https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform) · שורה 8 · confirmed
+- **c68** מנכ"ל רשת, אמיליאנו קלמזוק, אמר שהטכנולוגיה החדשה מרחיבה את קהל החדשות הפוטנציאלי של רשת בעולם.
+  - ציטוט: „said Reshet CEO Emiliano Calemzuk. “This amazing new technology expands our potential worldwide news audience“
+  - [TV Technology](https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform) · שורה 10 · confirmed
+- **c64** משתמשים מעלים סרטונים ל-Deepdub GO, בוחרים סגנון ושפות, והסרטון זמין להורדה זמן קצר לאחר מכן.
+  - ציטוט: „Users simply upload their videos to the Deepdub GO platform, choose the video style and desired languages, and the video is available for download shortly.“
+  - [TV Technology](https://tvtechnology.com/news/deepdub-launches-deepdub-go) · שורה 14 · confirmed
+- **c63** ב-Deepdub GO משתמשים יכולים לספק הקלטת קול שתשמש מדריך לביטוי הרגשי הרצוי של האודיו שנוצר בבינה מלאכותית.
+  - ציטוט: „Users can provide a voice recording to act as a guide for the desired emotional expressivity of the AI-generated audio“
+  - [TV Technology](https://tvtechnology.com/news/deepdub-launches-deepdub-go) · שורה 11 · confirmed
+- **c71** דיפדאב וחברת התמלול Verbit הודיעו על שותפות לאוטומציה של דיבוב רב-לשוני בקנה מידה רחב.
+  - ציטוט: „Voice AI company Deepdub and AI-powered transcription provider Verbit announced this week a partnership to streamline and automate multilingual dubbing at scale“
+  - [Ynetnews](https://www.ynetnews.com/business/article/symdp4bclg) · שורה 44 · confirmed
+- **c72** לפי החברות, ההצעה המשותפת מקצרת את לוחות הזמנים המסורתיים של דיבוב בימים ומאחדת נגישות ולוקליזציה בתהליך אחד.
+  - ציטוט: „The companies say the offering reduces traditional dubbing timelines by days and brings accessibility and localization into a single workflow.“
+  - [Ynetnews](https://www.ynetnews.com/business/article/symdp4bclg) · שורה 45 · confirmed
+- **c73** באפריל 2026 דיפדאב, חברת בינה מלאכותית קולית, השיקה את מה שהיא מכנה העמית הראשון לדיבוב מבוסס סוכן בינה מלאכותית.
+  - ציטוט: „Deepdub, a foundational voice AI company, has launched the first Agentic Dubbing Co-Worker.“
+  - [הודעה לעיתונות, 2026](https://www.bolsamania.com/nota-de-prensa/mercados/deepdub-introduces-the-worlds-first-agentic-dubbing-co-worker--22301138.html) · שורה 2 · confirmed
+- **c75** לפי מנכ"לית Love TV Channels, דיפדאב אפשרה להביא תוכן למיליוני צופים בערוצי ה-FAST האירופיים בספרדית, איטלקית וצרפתית לראשונה.
+  - ציטוט: „Deepdub has already enabled us to bring content to millions of viewers across our European FAST channels in Spanish, Italian, and French for the first time.“
+  - [הודעה לעיתונות, 2026](https://www.bolsamania.com/nota-de-prensa/mercados/deepdub-introduces-the-worlds-first-agentic-dubbing-co-worker--22301138.html) · שורה 7 · confirmed
+- **c1** סטארטאפ תל אביבי בשם דיפדאב סגר סבב גיוס סדרה A בסך 20 מיליון דולר בהובלת חברת ההשקעות Insight Partners מניו יורק.
+  - ציטוט: „The Tel Aviv startup has now closed on $20 million in Series A funding for its efforts, led by New York-based investment firm Insight Partners.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 3 · confirmed
+- **c39** משקיעות קיימות, Booster Ventures ו-Stardom Ventures, השתתפו בסבב יחד עם משקיעה חדשה, Swift VC.
+  - ציטוט: „Existing investors Booster Ventures and Stardom Ventures also participated in the round, alongside new investors at Swift VC.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 4 · confirmed
+- **c40** בין משקיעי האנג'ל בסבב היו אמיליאנו קלמזוק, לשעבר נשיא Fox Television Studios, וקווין ריילי, לשעבר מנהל התוכן הראשי של HBO Max.
+  - ציטוט: „Angel investors joining this round include Emiliano Calemzuk former President of Fox Television Studios, Kevin Reilly former CCO of HBO Max“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 2 · confirmed
+- **c41** לפי Slator, הסבב הביא את סך הכספים שגייסה דיפדאב ל-26 מיליון דולר.
+  - ציטוט: „On February 10, 2022, machine dubbing company Deepdub announced it had raised USD 20m in series A funding, taking total funds raised to USD 26m.“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 1 · confirmed
+- **c46** הכספים ישמשו להרחבת צוותי המכירות והאספקה של החברה בעולם.
+  - ציטוט: „The funds will be used to expand the global reach of the company's sales and delivery teams“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 3 · confirmed
+- **c47** ג'ורג' מתיו מ-Insight Partners אמר שהוא מאמין שדיפדאב מייצגת את הקפיצה הגדולה הבאה בהפצת תוכן עולמית, במעורבות ובצריכה.
+  - ציטוט: „We believe Deepdub represents the next great leap forward in global content distribution, engagement and consumption.“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 6 · confirmed
+- **c49** ניר קרקובסקי, מנהל הטכנולוגיות, אמר שהסבב הוא הכרה בטכנולוגיה המהפכנית שהחברה בנתה, בתעשייה שבה כל פיקסל וכל גל קול נבחנים בקפדנות.
+  - ציטוט: „This funding round is an acknowledgement of the revolutionary technology that we have built, taking generative AI to an industry where every pixel and every sound wave is rigorously examined.“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 8 · confirmed
+- **c50** לדברי ניר קרקובסקי, האתגר כעת הוא להמשיך לייעל ולהרחיב תהליך שמקיף אקסה-בייטים של וידאו, אודיו, שפה וטקסט.
+  - ציטוט: „The challenge now is to continue optimizing and scaling a process that spans exabytes of video, audio, language and text.“
+  - [Insight Partners, 2022](https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/) · שורה 8 · confirmed
+- **c54** דיבוב בבינה מלאכותית מעורר שאלות אתיות, למשל האם לשחזר את קולו של אדם שנפטר.
+  - ציטוט: „AI dubs pose ethical questions, like whether to recreate the voice of a person who's passed away.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 13 · confirmed
+- **c55** אולפנים מוסיפים יותר ויותר סעיפים בחוזים שמבקשים להשתמש בקולות סינתטיים במקום שחקנים.
+  - ציטוט: „studios are increasingly adding provisions in contracts that seek to use synthetic voices in place of performers“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 14 · confirmed
+- **c56** לפי VentureBeat, דיפדאב אומרת שהיא אינה עוסקת ביצירת דיפפייקס ועובדת עם שחקנים כדי שיבינו כיצד משתמשים בקולותיהם.
+  - ציטוט: „Deepdub says that it's not engaged in creating "deepfakes" and works with performers to ensure that they understand how their voices are being used.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 15 · confirmed
+- **c57** לפי העיתון וושינגטון פוסט, תוכן מדובב בבינה מלאכותית בלי תשומת לב לפרטים עלול לאבד את ה"טעם המקומי" שלו.
+  - ציטוט: „AI-dubbed content without attention to detail could lose its "local flavor."“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 13 · confirmed
+- **c17** לקוחות קולנוע וטלוויזיה גילו חוסר נכונות לנטוש את שיטות העבודה המוכרות של אולפני דיבוב מסורתיים.
+  - ציטוט: „Film and TV customers have proven reluctant to abandon the trusted work practices of brick-and-mortar dubbing studios“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 13 · confirmed
+- **c22** ניר קרקובסקי אמר ל-VentureBeat שמודלי הבינה המלאכותית מאפשרים לשכפל מאפייני קול באמצעות לא יותר משלוש דקות של נתוני קול.
+  - ציטוט: „[Our] AI models enable replication of voice characteristics using not more than three minutes of voice data.“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · שורה 7 · confirmed
+- **c42** לפי TechCrunch, הסטארטאפ יכפיל את צוותו הנוכחי של 30 עובדים במשרה מלאה, רובם בתל אביב.
+  - ציטוט: „The startup said it will use the funds to double its current team of 30 full-time employees, most of whom are based in Tel Aviv.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 22 · confirmed
+- **c43** לפי CTech, החברה מעסיקה 30 עובדים ומתכננת לגייס עשרות נוספים בישראל ובארה"ב.
+  - ציטוט: „Deepdub currently employs 30 people and intends to recruit dozens more in Israel and the U.S.“
+  - [Calcalist / CTech, 2022](https://www.calcalistech.com/ctech/articles/0,7340,L-3929183,00.html) · שורה 29 · confirmed
+- **c44** לפי Slator, החברה מעסיקה כעת יותר מ-30 אנשים, לעומת שבעה בתחילת 2021.
+  - ציטוט: „the company now employs more than 30 people — up from seven at the start of 2021“
+  - [Slator, 2022](https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/) · שורה 2 · confirmed
+- **c31** לפי TechCrunch, דיפדאב הפכה לחברה הראשונה שדיבבה סרט באורך מלא שלם לספרדית לטינו-אמריקנית באמצעות קולות בינה מלאכותית.
+  - ציטוט: „Deepdub also became the first company to dub an entire feature-length film into Latin American Spanish utilizing AI voices“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 14 · confirmed
+- **c33** Every Time I Die, הסרט הראשון בעולם שדובב על ידי בינה מלאכותית, הוצג בנטפליקס באנגלית.
+  - ציטוט: „Every Time I Die, הסרט הראשון בעולם שדובב על ידי בינה מלאכותית והוצג בנטפליקס באנגלית.“
+  - [ביזפורטל, 2022](https://www.bizportal.co.il/BizTech/news/article/801365) · שורה 5 · confirmed
+- **c6** לפי גלובס-כלכליסט (CTech), אופיר שירת ביחידת אופק 324 של חיל האוויר, וניר היה בין מקימי היחידה הסייברית של השב"כ.
+  - ציטוט: „Ofir, the CEO, served in the Israel Air Force’s Ofek 324 technology unit while Nir was one of the founders of the Shin Bet’s cyber unit.“
+  - [Calcalist / CTech, 2022](https://www.calcalistech.com/ctech/articles/0,7340,L-3929183,00.html) · שורה 26 · confirmed
+- **c7** ניר קרקובסקי הקים בעבר יחד עם אחרים את Metapacket, שער רשת שנתמך על ידי Y Combinator.
+  - ציטוט: „had previously co-founded the Y Combinator-backed web gateway Metapacket.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 7 · confirmed
+- **c37** לפי TechCrunch, דיפדאב אומרת שהיא עובדת עם אולפני הוליווד קטנים וגדולים, אך אינה יכולה לנקוב בשמותיהם בגלל הסכמי סודיות.
+  - ציטוט: „Deepdub says it’s working with both small and large Hollywood studios on projects, but isn’t able to say which ones due to non-disclosure agreements.“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · שורה 14 · confirmed
+- **c-aud-20261127-1** לפי VentureBeat, ב-2022 המערכת עוד לא דיבבה בזמן אמת, אבל השתלבה בעבודת הפוסט-פרודקשן. באפריל 2025 השיקה החברה את Deepdub Live, לדיבוב בזמן אמת.
+  - ציטוט: „a game-changing real-time multilingual dubbing solution“
+  - [Deepdub via PR Newswire, Deepdub Launches Deepdub Live, 3 April 2025](https://www.prnewswire.com/news-releases/deepdub-launches-deepdub-live-bringing-real-time-emotive-dubbing-to-global-live-events-302419874.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי גרג פיטרס, שהיה אז סמנכ"ל התפעול ומנהל המוצר הראשי של נטפליקס, נטפליקס עצמה דיבבה ב-2021 כ-5 מיליון דקות תוכן.
+  - ציטוט: „Netflix COO and Chief Product Officer Greg Peters noted the streamer had dubbed some 5 million run-time minutes of content in 2021“
+  - [TechCrunch, 10.2.2022](https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** VentureBeat, בהסתמך על Statista: 59% מהמבוגרים בארה"ב מעדיפים סרטים זרים מדובבים לאנגלית
+  - ציטוט: „59% of U.S. adults said that they'd prefer to watch foreign language films dubbed into English“
+  - [VentureBeat, 2022](https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** YouGov: ‏41% מהאמריקאים מעדיפים כתוביות בתוכן בשפה שאינם מדברים, ו-17% מעדיפים דיבוב
+  - ציטוט: „When it comes to TV in a language they don't speak, 41% of Americans prefer to read subtitles.“
+  - [YouGov, American adults under 30 watching TV with subtitles, 11 Aug 2023](https://yougov.com/en-us/articles/45987-american-adults-under-30-watching-tv-subtitles) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** מי שהיה אז מנכ"ל רשת, אמיליאנו קלמזוק, אמר שהטכנולוגיה מרחיבה את קהל החדשות הפוטנציאלי של רשת בעולם.
+  - ציטוט: „אלרום מחליף בתפקיד את אמיליאנו קלמזוק“
+  - [Bizportal, Idan Elrom appointed acting CEO of Reshet 13, 19 May 2026](https://www.bizportal.co.il/advertismentandmarketing/news/article/20032339) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** החברה עבדה גם עם רשת 13, אחת משדרניות הטלוויזיה המובילות בישראל.
+  - ציטוט: „has announced it is working with Reshet 13, one of Israel's leading broadcasters“
+  - [TV Technology](https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי ג'רוזלם פוסט, ב-2023 כבר תרמה דיפדאב לדיבוב של כמה סרטים שהוקרנו אז בבתי קולנוע ברחבי העולם.
+  - ציטוט: „has already contributed to the dubbing of several movies currently being screened in theaters worldwide.“
+  - [Jerusalem Post, 2023](https://jpost.com/business-and-innovation/tech-and-start-ups/article-742738) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Jerusalem Post, 2023 · press · https://jpost.com/business-and-innovation/tech-and-start-ups/article-742738
+- **src2** TechCrunch, 10.2.2022 · press · https://techcrunch.com/2022/02/10/deepdub-raises-20m-for-a-i-powered-dubbing-that-uses-actors-original-voices/
+- **src3** ICE, 2022 · press · https://www.ice.co.il/finance/news/article/843504
+- **src4** ביזפורטל, 2022 · press · https://www.bizportal.co.il/BizTech/news/article/801365
+- **src5** TV Technology · press · https://tvtechnology.com/news/deepdub-launches-deepdub-go
+- **src6** הודעה לעיתונות, 2026 · press · https://www.bolsamania.com/nota-de-prensa/mercados/deepdub-introduces-the-worlds-first-agentic-dubbing-co-worker--22301138.html
+- **src7** VentureBeat, 2022 · press · https://venturebeat.com/ai/deepdub-closes-fresh-financing-round-for-ai-that-dubs-movies-shows-and-games
+- **src8** Slator, 2022 · press · https://slator.com/machine-dubbing-startup-deepdub-raises-usd-20m/
+- **src9** Insight Partners, 2022 · organisation · https://www.insightpartners.com/ideas/deepdub-raises-20-million-in-series-a-funding-led-by-insight-partners-to-bring-ai-based-dubbing-global/
+- **src10** TV Technology · press · https://www.tvtechnology.com/news/israels-reshet-13-deploys-deepdubs-ai-based-deepdub-go-platform
+- **src11** Ynetnews · press · https://www.ynetnews.com/business/article/symdp4bclg
+- **src12** Calcalist / CTech, 2022 · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3929183,00.html
+- **src9001** Deepdub via PR Newswire, Deepdub Launches Deepdub Live, 3 April 2025 · organisation · https://www.prnewswire.com/news-releases/deepdub-launches-deepdub-live-bringing-real-time-emotive-dubbing-to-global-live-events-302419874.html
+- **src9002** YouGov, American adults under 30 watching TV with subtitles, 11 Aug 2023 · organisation · https://yougov.com/en-us/articles/45987-american-adults-under-30-watching-tv-subtitles
+- **src9003** Bizportal, Idan Elrom appointed acting CEO of Reshet 13, 19 May 2026 · press · https://www.bizportal.co.il/advertismentandmarketing/news/article/20032339
+
+## תמונות (22)
+
+- **m6** מפת אירופה לפי שיטות הדיבוב והכתוביות בכל מדינה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dubbing_films_in_Europe.png · Wikimedia Commons · קרדיט: Häsk (talk). · רישיון: CC BY-SA 3.0
+- **m8** מבנה אולפן הדיבוב TV+Synchron בברלין-אדלרסהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:Adlershof_Am_Studio.jpg · Wikimedia Commons · קרדיט: Fridolin freudenfett (Peter Kuley) · רישיון: CC BY-SA 3.0
+- **m9** חדר בקרה בולט עם חלון זכוכית לתא ההקלטה באולפן דיבוב, והמסך מציג סצנת אנימציה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cabin_dubbing.jpg · Wikimedia Commons · קרדיט: arceus555 · רישיון: CC BY-SA 2.0
+- **m10** שני אנשים מדבבים בתא זכוכית מול מסך טלוויזיה, בין קהל בתערוכה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cabina_de_doblaje.jpg · Wikimedia Commons · קרדיט: laap mx · רישיון: CC BY 2.0
+- **m11** שחקן קול מחייך מול מיקרופון באולפן הקלטה
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Santana_doblaje.jpg · Wikimedia Commons · קרדיט: King7717 · רישיון: CC BY-SA 4.0
+- **m12** הבמאי אריק דין הורדס עם השחקן הלמוט קראוס בעבודת סינכרון, 2018
+  - מקור: https://commons.wikimedia.org/wiki/File:Eric_Dean_Hordes_und_Helmut_Krauss.png · Wikimedia Commons · קרדיט: Chakotay23 · רישיון: CC BY-SA 4.0
+- **m14** שחקן קול עם אוזניות ומיקרופון בהקלטת סינכרון באולפן
+  - מקור: https://commons.wikimedia.org/wiki/File:George_Liratsis.jpg · Wikimedia Commons · קרדיט: Hordes · רישיון: CC BY-SA 4.0
+- **m15** שחקן מדבב מול מיקרופון ומסך בבודקה ההקלטה באולפן, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:Ill%C3%A9s_Horv%C3%A1th_-_dubbing_-_by_%C3%81d%C3%A1m_Jasinka.jpg · Wikimedia Commons · קרדיט: Jasinka Ádám/MűsorVízió · רישיון: CC BY-SA 4.0
+- **m16** שחקן קול מבעד לזכוכית התא, עם אוזניות ומיקרופון
+  - מקור: https://commons.wikimedia.org/wiki/File:Karlo_Hackenberger.jpg · Wikimedia Commons · קרדיט: Eric Hordes · רישיון: Public domain
+- **m17** הפרס הגרמני לדיבוב (Deutscher Synchronpreis)
+  - מקור: https://commons.wikimedia.org/wiki/File:Deutscher_Preis_f%C3%BCr_Synchron.JPG · Wikimedia Commons · קרדיט: Helen Krüger · רישיון: CC BY-SA 3.0
+- **m18** פסלון פרס הכבוד של הפרס הגרמני לדיבוב, שהוענק ב-15 בספטמבר 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:Deutscher_Synchronpreis_2021_%28Ehrenpreis%29.jpg · Wikimedia Commons · קרדיט: IvaBerlin · רישיון: CC BY-SA 3.0
+- **m19** סטודנט מדבב מול מיקרופון באוניברסיטת וילנה
+  - מקור: https://commons.wikimedia.org/wiki/File:Lithuanian_dubbing.jpg · Wikimedia Commons · קרדיט: Adas Viliušis · רישיון: Public domain
+- **m20** מרקו אנטונינו קליני מדבב באולפן, עם אוזניות ומיקרופון
+  - מקור: https://commons.wikimedia.org/wiki/File:Marco_Clini.jpg · Wikimedia Commons · קרדיט: Amelia Anna Rita De Cristofaro · רישיון: CC BY-SA 4.0
+- **m21** מטאוס מדבב בתא הקלטה, מול מיקרופון ועמדת טקסט
+  - מקור: https://commons.wikimedia.org/wiki/File:Mateus_Dublagem.jpg · Wikimedia Commons · קרדיט: Mantoraia · רישיון: CC BY-SA 4.0
+- **m22** שחקן קול מדבב סצנת אנימציה של רכבות מול מסך ומיקרופון
+  - מקור: https://commons.wikimedia.org/wiki/File:Peter_de_Kroon_Voice-over.jpg · Wikimedia Commons · קרדיט: Zingezang · רישיון: CC BY-SA 4.0
+- **m24** חזית אולפן הדיבוב TV+Synchron בברלין-אדלרסהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:TV%2BSynchron%2C_Berlin-Adlershof%2C_2026-01-19.jpeg · Wikimedia Commons · קרדיט: Nylki · רישיון: CC0
+- **m26** אובה קרפה מדבב באולפן, מול מיקרופון
+  - מקור: https://commons.wikimedia.org/wiki/File:Uwe_Karpa.JPG · Wikimedia Commons · קרדיט: Eric Hordes · רישיון: Public domain
+- **m27** וולפגנג וולץ מדבב את הסרט "המייסד", ברקע הלמוט קראוס
+  - מקור: https://commons.wikimedia.org/wiki/File:V%C3%B6lz.jpg · Wikimedia Commons · קרדיט: Eric Hordes · רישיון: Public domain
+- **m28** חדר הבקרה של הבמאים והמפיקים באולפן הקלטות, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%90%D7%95%D7%9C%D7%A4%D7%9F_%D7%94%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%91%D7%9E%D7%90%D7%99%D7%9D_%D7%95%D7%94%D7%9E%D7%A4%D7%99%D7%A7%D7%99%D7%9D_2017.jpg · Wikimedia Commons · קרדיט: Tamirsofer · רישיון: CC BY-SA 4.0
+- **m29** תא ההקלטה של המדבבים עם מיקרופון, מסך ושולחן, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%93%D7%A8_%D7%94%D7%A7%D7%9C%D7%98%D7%95%D7%AA_%D7%A9%D7%9C_%D7%94%D7%9E%D7%93%D7%91%D7%91%D7%99%D7%9D_2017.jpg · Wikimedia Commons · קרדיט: Tamirsofer · רישיון: CC BY-SA 4.0
+- **m30** שולחן מיקס גדול באולפן הקלטות
+  - מקור: https://commons.wikimedia.org/wiki/File:Dublav%C3%ADdeo%2C_S%C3%A3o_Paulo.jpg · Wikimedia Commons · קרדיט: EuLan (Eu - Lan) · רישיון: CC BY 3.0
+- **m31** מבנה הראשי של Berliner Synchron בברלין-לנקוויץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Lankwitz_BSG.jpg · Wikimedia Commons · קרדיט: Zona · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m1** ראיון בפודקאסט SlatorPod עם אופיר קרקובסקי, מייסד ומנכ"ל דיפדאב, על פלטפורמת הדיבוב בבינה מלאכותית. · https://www.youtube.com/watch?v=CDWWJcFQnBQ · Slator
+- **m2** ראיון של AWS Partner Network עם עוז קרקובסקי, מנהל פיתוח עסקי בדיפדאב, על לוקליזציה ודיבוב מבוססי בינה מלאכותית. · https://www.youtube.com/watch?v=KZxR_YSNG94 · AWS Partner Network
+- **m3** טריילר של הסרט Every Time I Die בגרסה הספרדית, שדובבה בטכנולוגיית דיפדאב (סרט של הארגון על עצמו). · https://www.youtube.com/watch?v=JQpBYDS2BIw · Deepdub
+- **m4** סרט של הארגון על עצמו: הצגת Deepdub GO, פלטפורמת הלוקליזציה החדשה של דיפדאב למקצוענים. · https://www.youtube.com/watch?v=e9Fb2dve9W8 · Deepdub
+- **m5** סרט של הארגון על עצמו: מאיה, במאית דיבוב בדיפדאב, מציגה את "עמית הדיבוב" מבוסס סוכן הבינה המלאכותית. · https://www.youtube.com/watch?v=wsWbf2o6mWY · Deepdub
+
+## מחלוקות (6)
+
+- כמה דקות של קול צריך כדי לשכפל אותו?
+  - לפי TechCrunch, שתיים עד שלוש דקות של נתוני קול ‹c20›
+  - לפי ICE, דגימת קול של שתי דקות בלבד ‹c21›
+  - ניר קרקובסקי אמר ל-VentureBeat: לא יותר משלוש דקות ‹c22›
+- כמה עובדים יש בחברה?
+  - לפי TechCrunch, 30 עובדים במשרה מלאה, רובם בתל אביב, והחברה תכפיל את הצוות ‹c42›
+  - לפי CTech, 30 עובדים, ובתכנון גיוס של עשרות נוספים בישראל ובארה"ב ‹c43›
+  - לפי Slator, יותר מ-30, לעומת שבעה בתחילת 2021 ‹c44›
+- לאילו שפות דובב Every Time I Die, ובמה הוא היה ראשון?
+  - לפי TechCrunch, דיפדאב הייתה הראשונה שדיבבה סרט באורך מלא לספרדית לטינו-אמריקנית בקולות בינה מלאכותית ‹c31›
+  - לפי VentureBeat, הסרט דובב לספרדית ולפורטוגזית ‹c32›
+  - לפי ביזפורטל, זה הסרט הראשון בעולם שדובב בבינה מלאכותית, והוא הוצג בנטפליקס באנגלית ‹c33›
+- מה עשה אופיר קרקובסקי בצבא?
+  - לפי אחיו עוז, אופיר הקים בעצם את חטיבת למידת המכונה של חיל האוויר ‹c5›
+  - לפי CTech, אופיר שירת ביחידת אופק 324 של חיל האוויר ‹c6›
+- מה הרקע של ניר קרקובסקי?
+  - לפי CTech, ניר היה בין מקימי היחידה הסייברית של השב"כ ‹c6›
+  - לפי TechCrunch, ניר הקים עם אחרים את Metapacket, שער רשת שנתמך על ידי Y Combinator ‹c7›
+- האם רוב האמריקאים מעדיפים דיבוב או כתוביות בתוכן בשפה זרה?
+  - VentureBeat, בהסתמך על Statista: 59% מהמבוגרים בארה"ב מעדיפים סרטים זרים מדובבים לאנגלית ‹c-aud-20261127-3›
+  - YouGov: ‏41% מהאמריקאים מעדיפים כתוביות בתוכן בשפה שאינם מדברים, ו-17% מעדיפים דיבוב ‹c-aud-20261127-4›
+
+## מה לא נמצא
+
+- איך בדיוק עובד התהליך: החברה שומרת אותו בסוד
+- עם אילו אולפני הוליווד היא עובדת: החברה לא חושפת את שמותיהם בגלל הסכמי סודיות
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://nocamels.com/2023/07/ai-dubbing-startup-makes-your-favorite-movie-stars-multilingu
+- המקור לא נפתח בהורדה: https://nocamels.com/2024/09/ai-dubbing-startup-launches-api-integration-singing-feature/
+- מחלוקת שנרשמה במחקר: הטענה ש-Every Time I Die הוא הסרט הראשון בעולם שדובב בבינה מלאכותית מגיעה ממקור משני ולא אומתה
+- מחלוקת שנרשמה במחקר: מספר השפות משתנה בין מקורות: 65, 130 ויותר, או עשרות
+- מחלוקת שנרשמה במחקר: הלקוחות ההוליוודיים בדרך כלל חסויים, ורשימות לקוחות באתרי מאגרים לא אומתו
+- מחלוקת שנרשמה במחקר: חשש בתעשייה ובקרב שחקני קול מפני פגיעה בפרנסה, לא נבדק במקורות

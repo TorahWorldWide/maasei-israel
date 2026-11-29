@@ -1,0 +1,344 @@
+# דף מידע: רחה פריאר ייסדה את עליית הנוער ביום עליית היטלר, והארגון הוציא אלפי בני נוער מגרמניה
+
+`recha-freier-youth-aliyah-founding` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c4** לפי אנציקלופדיית הנשים היהודיות, רחה פריאר, פעילה חברתית ומוזיקאית שנולדה בגרמניה, ייסדה את עליית הנוער ב-1933, בדיוק כשהיטלר עלה לשלטון.
+  - ציטוט: „A social activist and musician, German-born Recha Freier founded Youth Aliyah in 1933, just as Hitler came to power.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 6 · confirmed
+- **c9** לפי אנציקלופדיית הנשים היהודיות, ב-1932 בעלה של פריאר ביקש ממנה לעזור לחמישה נערים שלא מצאו עבודה כי היו יהודים.
+  - ציטוט: „That year her husband had asked her to help five teenage boys who complained that they could not find any work because they were Jews.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 14 · confirmed
+- **c11** לפי אנציקלופדיית הנשים היהודיות, באחד הלילות עלה בדעתה של פריאר הרעיון שהנערים ייסעו לפלשתינה ויוכשרו בהתיישבויות עובדים כחלוצים חקלאיים.
+  - ציטוט: „One night an idea came to her: the boys should go to Palestine to be trained in workers’ settlements as agricultural pioneers.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 14 · confirmed
+- **c1** לפי אנציקלופדיה Women in World History, ב-30 בינואר 1933, היום שבו מונה אדולף היטלר לקנצלר גרמניה, הכריזה רחה פריאר על הקמתה הרשמית של האגודה לעליית הנוער.
+  - ציטוט: „On January 30, 1933, the day that Adolf Hitler was appointed chancellor of Germany, Freier announced the official establishment of the Society for Youth Aliyah.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 10 · confirmed
+- **c56** לפי אנציקלופדיה Women in World History, פריאר הייתה מנהיגה ציונית ישראלית שנולדה בגרמניה והצילה אלפי יהודים צעירים מגרמניה הנאצית כמייסדת עליית הנוער.
+  - ציטוט: „German-born Israeli Zionist leader, teacher, and writer who, as the founder of Youth Aliyah, rescued thousands of young Jews from Nazi Germany.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 5 · confirmed
+- **c3** לפי Jewish Currents, עליית הנוער, שנקראה במקור הוועדה לסיוע לנוער יהודי, פתחה את משרדה בברלין ב-30 בינואר 1933, היום שבו היטלר עלה לשלטון כקנצלר.
+  - ציטוט: „opened its office in Berlin on this date in 1933“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c71** לפי מכון לאו בק, מיד לאחר עליית הנאצים לשלטון, ב-30 בינואר 1933, ייסדה פריאר בברלין את הוועדה לסיוע לנוער יהודי, שנודעה בהמשך כ"יוגנד-עליה".
+  - ציטוט: „Immediately after the Nazis seized power, on January 30, 1933, Berlin-based Recha Freier founded the Jüdische Jugendhilfe“
+  - [Leo Baeck Institute, 1938 Projekt, Youth Aliyah](https://www.lbi.org/1938projekt/topics/youth-aliyah) · שורה 116 · confirmed
+- **c49** לפי אנציקלופדיית הנשים היהודיות, ב-1981 קיבלה פריאר את פרס ישראל על זכויותיה המיוחדות.
+  - ציטוט: „In 1981 she received the Israel Prize in acknowledgement of her special merits.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 32 · confirmed
+- **c50** לפי Jewish Currents, ארגון עליית הנוער קיבל את פרס ישראל ב-1958 ופריאר קיבלה אותו ב-1981, שלוש שנים לפני מותה.
+  - ציטוט: „Youth Aliyah received the Israel Prize in 1958, and Freier received it in 1981, three years before her death.“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c48** לפי אנציקלופדיית הנשים היהודיות, רק ב-1975, בגיל שמונים ושלוש, הוכרה עבודתה של פריאר בתואר דוקטור לשם כבוד מהאוניברסיטה העברית.
+  - ציטוט: „It was not until 1975, when she was eighty-three, that her work was acknowledged by the award of an honorary doctorate from the Hebrew University of Jerusalem“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 32 · confirmed
+- **c57** לפי אנציקלופדיית הנשים היהודיות, רחה שווייצר נולדה בנורדן שבפריזלנד המזרחית ב-29 באוקטובר 1892 להורים אורתודוקסים.
+  - ציטוט: „Recha Schweitzer was born in Norden (East Friesland), a small town in northeast Germany, on October 29, 1892, to Orthodox parents“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 9 · confirmed
+- **c61** לפי אנציקלופדיית הנשים היהודיות, בילדותה נתקלה רחה באנטישמיות בעיר הולדתה, בצורת שלט בפארק המקומי.
+  - ציטוט: „encountered antisemitism in her hometown, in the form of a notice in the local park“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 10 · confirmed
+- **c58** לפי האנציקלופדיה היהודית, פריאר נולדה ב"נורדני" שבגרמניה והייתה מורה וחוקרת פולקלור.
+  - ציטוט: „Recha Freier was born in Nordeney, Germany, and became a teacher and scholar of folklore.“
+  - [Encyclopedia Judaica via Encyclopedia.com, Freier (née Schweitzer), Recha](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/freier-nee-schweitzer-recha) · שורה 6 · confirmed
+- **c59** לפי אנציקלופדיית הנשים היהודיות, ב-1919 נישאה רחה לרב ד"ר מוריץ פריאר.
+  - ציטוט: „In 1919 Recha married Rabbi Dr. Moritz Freier“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 12 · confirmed
+- **c60** לפי IFCJ, רחה נישאה לרב משה פריאר, והם גידלו יחד שלושה בנים בגרמניה.
+  - ציטוט: „Recha married Rabbi Moshe Freier, and together they raised three sons in Germany.“
+  - [IFCJ, Recha Freier: The Mother of Youth Aliyah](https://www.ifcj.org/news/fellowship-blog/recha-freier-the-mother-of-youth-aliyah) · שורה 7 · confirmed
+- **c8** לפי אנציקלופדיה Women in World History, בראשית שנות ה-30 רבים מיהודי גרמניה שהיו מבוססים בעבר התקשו או היו מחוסרי עבודה, וסיכויי הנוער היהודי למצוא עבודה היו קלושים.
+  - ציטוט: „many Jews who had once been prosperous were now struggling or out of work. For Jewish youth, prospects of finding jobs were dim.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 6 · confirmed
+- **c10** לפי אנציקלופדיה Women in World History, בפברואר 1932 נתן הוכסטר בן ה-16, מנהיג חמישה חברים בתנועת נוער ציונית בברלין, פנה לפריאר בבקשה שתעזור להם למצוא עבודה.
+  - ציטוט: „when 16-year-old Nathan Höxter, acting as the leader of five friends in one of Berlin's Zionist youth groups, appealed to Freier to help them find work.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 7 · confirmed
+- **c12** פריאר אמרה ב-1952, לפי Jewish Currents, שבשנים 1932–1933 צעירים שהכירה איבדו את עבודתם ואת כל עתידם בגרמניה בגלל היותם יהודים, ולכן עלה בדעתה לקחת אותם לארץ ולהכשיר אותם לעתיד על האדמה.
+  - ציטוט: „So I had the idea of taking them to Israel and training them there to have a future on the land.“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 14 · confirmed
+- **c13** לפי Jewish Currents, פריאר כתבה שחוסר התוחלת המוחלט של החיים היהודיים בגולה עמד לנגד עיניה.
+  - ציטוט: „The utter senselessness of Jewish life in the Diaspora stood palpably before my eyes“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c18** לפי Israeled, הרעיון נולד ב-1932, כשפריאר שלחה להנרייטה סולד מכתב עם תוכנית להביא נוער יהודי מגרמניה לפלשתינה, וסולד דחתה את ההצעה.
+  - ציטוט: „Szold, preoccupied with the social and financial problems in the Yishuv, was reluctant to take on new projects and rejected the proposal.“
+  - [Israeled, Recha Freier Establishes Foundations of Youth Aliyah](https://israeled.org/recha-freier-establishes-youth-aliyah) · שורה 3 · confirmed
+- **c14** לפי אנציקלופדיית הנשים היהודיות, ארגונים יהודיים והורים התייחסו בספקנות לתוכנית לשלוח ילדים לבדם למדינה רחוקה.
+  - ציטוט: „Both Jewish organizations and parents were skeptical about the plan to send children alone to a distant country.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 15 · confirmed
+- **c15** לפי אנציקלופדיה Women in World History, הורים יהודים רבים היו ספקנים מאוד לגבי תוכנית לשלוח את בניהם ובנותיהם בני 14–17 לארץ מדברית רחוקה.
+  - ציטוט: „Many Jewish parents were extremely skeptical of a plan to send their young sons and daughters, aged 14 to 17, to a far-off desert territory“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 9 · confirmed
+- **c66** לפי מכללת קניון, פריאר נתקלה בהתנגדות ניכרת מצד הקהילה היהודית בגרמניה, שראתה בשיטותיה בלתי חוקיות או התנגדה להפרדת ילדים מהוריהם.
+  - ציטוט: „Freier would experience significant opposition from the German Jewish community who thought her methods illegal, or were opposed to separating children from their parents“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 4 · confirmed
+- **c16** לפי אנציקלופדיה Women in World History, כשפריאר גילתה חוזר של ההסתדרות הציונית שהזהיר מפני תוכניתה, היא החביאה את כל ההדפסה בתיקה וזרקה אותה לפח בדרך הביתה.
+  - ציטוט: „Freier slipped the entire printing of the circular into her handbag, then triumphantly dumped them into a garbage pail on her way home.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 8 · confirmed
+- **c21** לפי Israeled, מאחר שסולד המשיכה לסרב לספק אישורי עלייה, הקימה פריאר ב-30 בינואר 1933 ארגון משלה כדי ללחוץ ישירות על ממשלת המנדט.
+  - ציטוט: „With Szold still refusing to provide immigration certificates, Freier sets up her own organization January 30, 1933, so she can directly lobby the Mandatory government for the certificates.“
+  - [Israeled, Recha Freier Establishes Foundations of Youth Aliyah](https://israeled.org/recha-freier-establishes-youth-aliyah) · שורה 6 · confirmed
+- **c7** לפי המוזיאון היהודי בברלין, עבור המייסדת רחה פריאר ההקמה ביום עליית היטלר הייתה תוצאה הגיונית של מחויבותה הציונית הארוכה לעידוד העלייה לפלשתינה.
+  - ציטוט: „For the founder Recha Freier, though, it was a logical consequence of her long, Zionist-inspired commitment to promoting immigration to Palestine.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 3 · confirmed
+- **c22** לפי המוזיאון היהודי בברלין, הסיוע לנוער יהודי העלה את הרעיון להכשיר צעירים מהגרים לא בגרמניה אלא בהתיישבויות בפלשתינה.
+  - ציטוט: „The Jewish Youth Aid came up with the idea of training young immigrants not in Germany but in the settlements in Palestine.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 4 · confirmed
+- **c23** לפי המוזיאון היהודי בברלין, אישורי כניסה היו קלים יותר להשגה לתלמידים בני 14 עד 17, וזה שירת את גישת עליית הנוער.
+  - ציטוט: „entry certificates were easier to obtain for school students aged fourteen to seventeen“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 4 · confirmed
+- **c17** לפי אנציקלופדיית הנשים היהודיות, בינואר 1933 בברלין ייסדה פריאר את הוועדה לסיוע לנוער יהודי, שסיפקה את הארגון והתמיכה להגשמת עליית הנוער מגרמניה.
+  - ציטוט: „in January 1933, in Berlin, Recha Freier founded the Committee for the Assistance of Jewish Youth (Hilfskomitee für Jüdische Jugend)“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 15 · confirmed
+- **c19** לפי Israeled, פריאר גייסה כספים והחלה לשלוח את הנוער הראשון באוקטובר 1932.
+  - ציטוט: „She set about to raise funds and began sending the first youths in October 1932.“
+  - [Israeled, Recha Freier Establishes Foundations of Youth Aliyah](https://israeled.org/recha-freier-establishes-youth-aliyah) · שורה 4 · confirmed
+- **c20** לפי אנציקלופדיה Women in World History, הנוער הראשון, נתן הוכסטר וחבורתו, הגיע ליפו ב-2 בדצמבר 1932.
+  - ציטוט: „arrived in Jaffa, Palestine, on December 2, 1932.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 9 · confirmed
+- **c24** לפי המוזיאון היהודי בברלין, במאי 1933 חתם הארגון על חוזי מגורים והכשרה מפורטים לקבוצה הראשונה עם קיבוץ עין חרוד.
+  - ציטוט: „In May 1933 the organization signed detailed housing and training contracts for the first group of young people with the Ein Harod kibbutz, located south of Nazareth.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 5 · confirmed
+- **c25** לפי אנציקלופדיה Women in World History, במאי 1933 נסעה פריאר לפלשתינה כדי לשכנע את הנרייטה סולד, האישה החזקה ביותר בתנועה הציונית, בתוכניתה.
+  - ציטוט: „she traveled to Palestine in May 1933 in an attempt to win over for her plans the most powerful woman in the Zionist movement, American-born Henrietta Szold“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 10 · confirmed
+- **c26** לפי אנציקלופדיה Women in World History, סולד הפכה ב-27 בנובמבר 1933 למנהלת ארגון עליית הנוער בפלשתינה, שעדיין היה תיאורטי ברובו.
+  - ציטוט: „she became director of a still largely theoretical Youth Aliyah organization in Palestine on November 27, 1933.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 10 · confirmed
+- **c29** לפי אנציקלופדיה Women in World History, ב-19 בפברואר 1934 הגיעה לנמל חיפה על סיפון האונייה מרתה וושינגטון הקבוצה המאורגנת הראשונה של מהגרים צעירים מגרמניה.
+  - ציטוט: „on February 19, 1934, the first organized group of young emigrants from Germany arrived in Haifa harbor on board the S.S. Martha Washington.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 11 · confirmed
+- **c67** לפי מכללת קניון, בן שמן קלט כ-100 ילדי עליית הנוער ב-1934.
+  - ציטוט: „Ben Shemen took approximately 100 Youth Aliyah children in 1934.“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 4 · confirmed
+- **c31** לפי אנציקלופדיה Women in World History, בשנתיים הראשונות של התוכנית הגיעו לפלשתינה 363 עולים ב-1934 ו-550 ב-1935, מספר צנוע יחסית.
+  - ציטוט: „The number of emigrants who were able to gain entrance to Palestine during the first two years of the Youth Aliyah program was relatively modest: 363 in 1934, increasing to 550 in 1935.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 13 · confirmed
+- **c33** לפי אנציקלופדיה Women in World History, עליית הנוער הביאה לפלשתינה בסך הכול 30,353 בני נוער בין 1934 ל-1948, והיא נחשבת למיזם ההצלה המוצלח ביותר של צעירים יהודים בתקופת השואה.
+  - ציטוט: „Having been responsible for the emigration to Palestine of a total of 30,353 from 1934 to 1948, by any criterion Youth Aliyah must be recognized as the most successful rescue project of young Jews during the entire Holocaust period.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 13 · confirmed
+- **c32** לפי אנציקלופדיה Women in World History, עד פרוץ מלחמת העולם השנייה בספטמבר 1939 עלו לפלשתינה 5,012 בני נוער.
+  - ציטוט: „By the outbreak of World War II in September 1939, 5,012 had been able to immigrate to Palestine“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 13 · confirmed
+- **c34** לפי Jewish Currents, לפני פרוץ המלחמה ב-1939 פריאר הייתה אחראית להצלת לפחות 7,000 ילדים יהודים ואוסטרים באמצעות העברתם.
+  - ציטוט: „Before the war broke out in 1939, Freier was responsible for saving at least 7,000 Jewish and Austrian children by arranging their transport, both legal and illegal“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c35** לפי Israeled, התוכנית, שנקראה אחר כך עליית הנוער, הצילה יותר מ-11,000 ילדים יהודים במהלך מלחמת העולם השנייה.
+  - ציטוט: „rescues more than 11,000 Jewish children during World War II“
+  - [Israeled, Recha Freier Establishes Foundations of Youth Aliyah](https://israeled.org/recha-freier-establishes-youth-aliyah) · שורה 2 · confirmed
+- **c36** לפי מכללת קניון, פריאר סייעה ליותר מ-5,000 ילדים יהודים להימלט מגרמניה.
+  - ציטוט: „she helped more than 5,000 Jewish children escape from Germany.“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 60 · confirmed
+- **c37** לפי מידע שמסר מייקל בולמש באוסף של מכללת קניון, עליית הנוער שייסדה פריאר הצילה 30,000 ילדים יהודים מאירופה הנאצית.
+  - ציטוט: „the organization founded by Recha Freier responsible for rescuing 30,000 Jewish children from Nazi Europe.“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 14 · confirmed
+- **c38** לפי המוזיאון היהודי בברלין, הארגון הציל יותר מעשרים ואחד אלף צעירים יהודים מגרמניה.
+  - ציטוט: „marked the start of the rescue of more than twenty-one thousand young German Jews by the organization.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 6 · confirmed
+- **c70** לפי Jewish Currents, הארגון היה מעורב בהבאת כ-300,000 צעירים לישראל מצפון אפריקה, אירופה, אמריקה הלטינית, ברית המועצות ואתיופיה.
+  - ציטוט: „The organization has been involved in bringing some 300,000 young people to Israel from North Africa, Central and Eastern Europe, Latin America, the USSR, and Ethiopia.“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c30** לפי אנציקלופדיה Women in World History, בקונגרס הציוני העולמי בלוצרן ב-1935 הכירה סולד בפומבי בפריאר כמנהיגת תנועת עליית הנוער.
+  - ציטוט: „World Zionist Congress held in Lucerne, Switzerland, in 1935 when Szold publicly acknowledged her as leader of the Youth Aliyah movement.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 12 · confirmed
+- **c51** לפי Israeled, רק לקראת סוף חייה זכתה פריאר להכרה כמייסדת עליית הנוער, ב-1981 הוענק לה פרס ישראל והיא מתה ב-2 באפריל 1984 בירושלים.
+  - ציטוט: „Only toward the end of her life does Freier receive recognition as the founder of Youth Aliyah. In 1981 she is awarded the Israel Prize. She dies April 2, 1984, in Jerusalem.“
+  - [Israeled, Recha Freier Establishes Foundations of Youth Aliyah](https://israeled.org/recha-freier-establishes-youth-aliyah) · שורה 8 · confirmed
+- **c52** לפי אנציקלופדיית הנשים היהודיות, בנובמבר 1984 הצמידה מועצת העיר ברלין-שרלוטנבורג לוח זיכרון במרכז הקהילה היהודית ברחוב פזאנן לכבוד מייסדת עליית הנוער.
+  - ציטוט: „In November of that year the City Council of Berlin-Charlottenburg affixed a commemorative plaque at the Jewish Community Center in Fasanen Street“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 33 · confirmed
+- **c53** לפי אנציקלופדיה Women in World History, באפריל 1990 נכחו שגריר מערב גרמניה בישראל וראש עיריית מזרח ברלין בטקס הנחת אבן הפינה למרכז החינוכי על שם רחה פריאר בקיבוץ יקום.
+  - ציטוט: „In April 1990, the West German ambassador to Israel and the mayor of what was then still East Berlin attended the cornerstone laying ceremony for the Recha Freier Educational Center at Kibbutz Yakum near Herzliya.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 18 · confirmed
+- **c54** לפי מכללת קניון, בולו דואר ישראלי הונפק לכבודה של פריאר ב-2018.
+  - ציטוט: „An Israeli postage stamp was issued in her honor in 2018.“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 6 · confirmed
+- **c68** לפי האנציקלופדיה היהודית, ב-1958 ייסדה פריאר את קרן המלחינים הישראלית לעידוד יצירה מוזיקלית מקורית.
+  - ציטוט: „She founded the Israel Composers' Fund in 1958 to foster original musical compositions“
+  - [Encyclopedia Judaica via Encyclopedia.com, Freier (née Schweitzer), Recha](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/freier-nee-schweitzer-recha) · שורה 6 · confirmed
+- **c69** לפי אנציקלופדיית הנשים היהודיות, ב-1966 ייסדה פריאר את "טסטימוניום" יחד עם המלחין רומן האובנשטוק-רמאטי.
+  - ציטוט: „In 1966 she founded the Testimonium, together with the avant-garde composer Roman Haubenstock-Ramati“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 28 · confirmed
+- **c62** לפי אנציקלופדיית הנשים היהודיות, לאחר ספטמבר 1939 פריאר הצליחה, באמצעים בלתי חוקיים, להוציא יהודים פולנים ממחנות ריכוז ולסייע להם להמשיך לפלשתינה.
+  - ציטוט: „Unafraid of using illegal means to help the Polish men, she succeeded in getting some of them out of the concentration camps, helping them to go on to Palestine.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 20 · confirmed
+- **c63** לפי אנציקלופדיית הנשים היהודיות, בעקבות הסכסוך סביב פעולתה זו הושעתה פריאר מכל תפקידיה בעליית הנוער.
+  - ציטוט: „Eventually she was suspended from all her functions in the Youth Aliyah.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 20 · confirmed
+- **c64** לפי IFCJ, פריאר גנבה 100 אישורים שהנפיקו הנאצים והשתמשה בהם כדי לשחרר אסירי מחנות ולשלחם לארץ, ובגלל זה נדחקה מהנהגת התנועה הציונית בברלין.
+  - ציטוט: „At one point, Recha swiped 100 permits issued by the Nazis and used them to free camp prisoners awaiting death, sending them to the Holy Land.“
+  - [IFCJ, Recha Freier: The Mother of Youth Aliyah](https://www.ifcj.org/news/fellowship-blog/recha-freier-the-mother-of-youth-aliyah) · שורה 12 · confirmed
+- **c39** לפי אנציקלופדיית הנשים היהודיות, ב-1940, אחרי שמשרד ארץ ישראל של עליית הנוער הרחיק אותה, נאלצה פריאר לעזוב את גרמניה הנאצית.
+  - ציטוט: „After she was banned by the Palestine office of Youth Aliyah in 1940, Recha Freier had to leave Nazi Germany.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 22 · confirmed
+- **c40** לפי אנציקלופדיית הנשים היהודיות, בשבועות שלאחר מכן הגיעו ליוגוסלביה מאה ועשרים ילדים ובני נוער מגרמניה.
+  - ציטוט: „In the next few weeks one hundred and twenty children and teenagers arrived.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 23 · confirmed
+- **c65** פריאר סיפרה, לפי אנציקלופדיית הנשים היהודיות, ששלחה מיוגוסלביה מברק לברלין ואיימה בשערורייה עולמית אם הילדים לא יגיעו.
+  - ציטוט: „Hundreds of immigration certificates lay here and if the children do not come, I will make a world-wide scandal of the situation.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 23 · confirmed
+- **c45** לפי אנציקלופדיית הנשים היהודיות, פריאר וביתה המשיכו לסוריה והגיעו לפלשתינה במרץ 1941.
+  - ציטוט: „They then proceeded to Syria and arrived in Palestine in March 1941.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 26 · confirmed
+- **c46** לפי אנציקלופדיית הנשים היהודיות, סולד אמרה לפריאר שאין לה תפקיד פנוי בשום מקום בארגון בפלשתינה, וההבדלים ביניהן מנעו ממנה להמשיך בעבודתה בעליית הנוער.
+  - ציטוט: „Szold told her that there was no position open for her anywhere within the organization in Palestine.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 26 · confirmed
+- **c47** לפי אנציקלופדיה Women in World History, בתערוכה של הסוכנות היהודית ב-1944, שצוינה בה עשור של עליית הנוער, לא הוזכרו מאמצי ההצלה של פריאר בלב גרמניה הנאצית.
+  - ציטוט: „a Jewish Agency exhibition in 1944 in which a decade of Youth Aliyah work was commemorated without a single mention of her rescue efforts in the heart of Nazi Germany.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 16 · confirmed
+- **c73** לפי אנציקלופדיה Women in World History, בשנים הקשות בפלשתינה פריאר סבלה לעיתים קרובות מדיכאון ולעיתים מנטיות אובדניות.
+  - ציטוט: „During these difficult years, she was often depressed and at times suicidal.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 16 · confirmed
+- **c27** לפי אנציקלופדיית הנשים היהודיות, סולד הוחזקה לעתים קרובות, בטעות, למייסדת עליית הנוער.
+  - ציטוט: „As a result, she was frequently (and incorrectly) assumed to be the founder of the Youth Aliyah.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 16 · confirmed
+- **c72** לפי אנציקלופדיית הנשים היהודיות, ברוב תיאורי השואה פריאר זכתה להערכת חסר או לא הוזכרה כלל.
+  - ציטוט: „However, in most accounts of the Holocaust she has either been underestimated or totally unacknowledged.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 7 · confirmed
+- **c55** לפי אנציקלופדיית הנשים היהודיות, בשנותיה המאוחרות פריאר חשה מרירות על כך שעבודתה בעליית הנוער לא זכתה להכרה ראויה ושסולד נחשבה בטעות למייסדת.
+  - ציטוט: „In her later years Freier occasionally felt bitter that her earlier work for the Youth Aliyah was never properly recognized and that Henrietta Szold was mistakenly considered its founder.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 32 · confirmed
+- **c5** הערך באנציקלופדיית הנשים היהודיות מציין בנקודה אחת שפריאר ייסדה את עליית הנוער בברלין ב-1932.
+  - ציטוט: „By founding the Youth Aliyah (Jugend-Alijah) in Berlin, Germany in 1932, Recha Freier saved thousands of Jewish lives.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 7 · confirmed
+- **c6** לפי מוזיאון היהודי בברלין, ב-30 בינואר 1933 אדם סימונסון ייסד את הסיוע לנוער יהודי יחד עם שישה פעילים נוספים.
+  - ציטוט: „On 30 January 1933 Adam Simonson founded the Jewish Youth Aid together with six other activists.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 23 · confirmed
+- **c28** לפי המוזיאון היהודי בברלין, הצעירים עזבו את אירופה בפברואר 1934, ועד אז מספר העולים המתוכנן, שישים, צנח לארבעים ושלושה.
+  - ציטוט: „The young people left Europe in February 1934. By that time the originally planned number of sixty emigrants had dwindled to forty-three.“
+  - [Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג](https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php) · שורה 6 · confirmed
+- **c41** לפי אנציקלופדיית הנשים היהודיות, אחרי שהגיעו שמונים אישורי עלייה נסעו שמונים ילדים לפלשתינה, וארבעים הנותרים הגיעו בסופו של דבר לשווייץ.
+  - ציטוט: „After eighty certificates arrived, eighty children traveled to Palestine. The remaining forty eventually reached Switzerland, where they remained till the end of the war.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier](https://jwa.org/comment/1118) · שורה 24 · confirmed
+- **c42** לפי אנציקלופדיה Women in World History, עד התקפת גרמניה על יוגוסלביה באפריל 1941 הצליחה פריאר להבטיח מעבר לעצמה, לבתה ול-90 מילדיה.
+  - ציטוט: „she had been able to secure passage for herself, her daughter, and 90 of her brood.“
+  - [Encyclopedia.com, Women in World History, Freier, Recha (1892–1984)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984) · שורה 15 · confirmed
+- **c43** לפי מכללת קניון, פריאר התיישבה לצמיתות בפלשתינה ב-1941 וקבוצה של 40 בני נוער הצטרפה אליה.
+  - ציטוט: „Freier herself would eventually take up permanent residence in Palestine in 1941, taking a group of 40 teenagers with her.“
+  - [Kenyon College, Bulmash exhibit on Freier](https://digital.kenyon.edu/bulmash_freier/) · שורה 5 · confirmed
+- **c44** לפי Jewish Currents, פריאר עזבה את גרמניה רק ב-1940, ובדרכה לפלשתינה ארגנה מעבר לשמונים צעירים ביוגוסלביה.
+  - ציטוט: „She did not leave Germany until 1940; en route to Palestine, she arranged transit for eighty young people in Yugoslavia.“
+  - [Jewish Currents, Recha Freier and Youth Aliyah](https://jewishcurrents.org/recha-freier-and-youth-aliyah) · שורה 13 · confirmed
+- **c-aud-20261127-1** לפי אנציקלופדיית הנשים היהודיות, ב-1919 נישאה רחה לרב ד"ר מוריץ פריאר, ונולדו להם שלושה בנים ובת.
+  - ציטוט: „In 1929 the couple welcomed a daughter, Ma’ayan.“
+  - [Jewish Women's Archive, Encyclopedia, "Recha Freier"](https://jwa.org/encyclopedia/article/freier-recha) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src1** Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, ערך Recha Freier · reference · https://jwa.org/comment/1118
+- **src2** Encyclopedia.com, Women in World History, Freier, Recha (1892–1984) · reference · https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/freier-recha-1892-1984
+- **src3** Jewish Currents, Recha Freier and Youth Aliyah · press · https://jewishcurrents.org/recha-freier-and-youth-aliyah
+- **src4** Leo Baeck Institute, 1938 Projekt, Youth Aliyah · organisation · https://www.lbi.org/1938projekt/topics/youth-aliyah
+- **src5** Encyclopedia Judaica via Encyclopedia.com, Freier (née Schweitzer), Recha · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/freier-nee-schweitzer-recha
+- **src6** IFCJ, Recha Freier: The Mother of Youth Aliyah · organisation · https://www.ifcj.org/news/fellowship-blog/recha-freier-the-mother-of-youth-aliyah
+- **src7** Israeled, Recha Freier Establishes Foundations of Youth Aliyah · press · https://israeled.org/recha-freier-establishes-youth-aliyah
+- **src8** Kenyon College, Bulmash exhibit on Freier · press · https://digital.kenyon.edu/bulmash_freier/
+- **src9** Jewish Museum Berlin, 1933 project, מכתב מאדם סימונסון לארון זיסלינג · press · https://jmberlin.de/1933/en/12_15_letter-from-adam-simonson-to-aron-zisling.php
+- **src9001** Jewish Women's Archive, Encyclopedia, "Recha Freier" · reference · https://jwa.org/encyclopedia/article/freier-recha
+
+## תמונות (21)
+
+- **m1** תצלום שחור-לבן של רחה פריאר בפרופיל, בשנת 1964.
+  - מקור: https://commons.wikimedia.org/wiki/File:RehaFreier1964.jpg · Wikimedia Commons · קרדיט: Etan J. Tal · רישיון: CC BY-SA 3.0
+- **m2** לוח זיכרון ברלינאי בגרמנית לרחה פריאר (1892–1984), מייסדת "יוגנד-עליה", ברחוב פזאנן בברלין-שרלוטנבורג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gedenktafel_Fasanenstr_79-80_%28Charl%29_Recha_Freier.jpg · Wikimedia Commons · קרדיט: OTFW, Berlin · רישיון: CC BY-SA 3.0
+- **m8** אבן זיכרון בכיכר רחה פריאר בשכונת קטמון בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Katamon_PC280029.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m9** בית המורה בשביל בית הכנסת 3 בנורדן, מזרח פריזלנד, שבו נולדה רחה פריאר
+  - מקור: https://commons.wikimedia.org/wiki/File:Recha_Freier-2024-msu-6499-.jpg · Wikimedia Commons · קרדיט: Matthias Süßen · רישיון: CC BY-SA 4.0
+- **m10** לוחית על בית הולדתה של רחה פריאר בנורדן: נבנה ב-1891 עבור המורה והחזן של הקהילה היהודית
+  - מקור: https://commons.wikimedia.org/wiki/File:Recha_Freier-2024-msu-6508-.jpg · Wikimedia Commons · קרדיט: Matthias Süßen · רישיון: CC BY-SA 4.0
+- **m11** שמות ראשי הקהילה חרוטים בלבנים בקיר בית המורה בנורדן, ובהם החזן מ' שווייצר, אביה של פריאר
+  - מקור: https://commons.wikimedia.org/wiki/File:Recha_Freier-2024-msu-6511-.jpg · Wikimedia Commons · קרדיט: Matthias Süßen · רישיון: CC BY-SA 4.0
+- **m14** תצלום של רחה פריאר ולצדו לוח זיכרון על קיר באולם על שמה בקיבוץ יקום
+  - מקור: https://commons.wikimedia.org/wiki/File:129375_beit_recha_freier_in_kibbutz_yakum_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: דר' אבישי טייכר · רישיון: CC BY 2.5
+- **m15** אולם התרבות "יד רחה פריאר" בקיבוץ יקום; לפי Women in World History, אבן הפינה למרכז על שם פריאר בקיבוץ הונחה באפריל 1990
+  - מקור: https://commons.wikimedia.org/wiki/File:145066_kibbutz_yakum_cultural_hall_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m16** תבליט קרמי על חזית אולם התרבות על שם רחה פריאר בקיבוץ יקום
+  - מקור: https://commons.wikimedia.org/wiki/File:145074_kibbutz_yakum_cultural_hall_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m17** קבוצת נוער מעליית הנוער בקיבוץ עין הנציב, תצלום קבוצתי
+  - מקור: https://commons.wikimedia.org/wiki/File:107207_kibbutz_ein_hanatziv_-_aliyat_hanoar_group_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m18** חבר עליית הנוער רועה את צאנו ליד היישוב אלונים
+  - מקור: https://commons.wikimedia.org/wiki/File:A_%22YOUTH_ALIYA%22_MEMBER_GRAZING_HIS_FLOCK_NEAR_THE_SETTLEMENT_ALONIM._%D7%97%D7%91%D7%A8_%22%D7%A2%D7%9C%D7%99%D7%99%D7%AA_%D7%94%D7%A0%D7%95%D7%A2%D7%A8%22_%D7%A8%D7%95%D7%A2%D7%94_%D7%90%D7%AA_%D7%A6%D7%90%D7%A0%D7%95_%D7%9C%D7%99%D7%93_%D7%94%D7%99%D7%99%D7%A9%D7%95%D7%91_%D7%90%D7%9C%D7%95%D7%A0%D7%99%D7%9D.D31-028.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m31** הקבוצה הראשונה של עליית הנוער מגרמניה, אחרי הירידה מהאונייה בנמל חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_D842-063.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m32** שני נערים מעליית הנוער בגרמניה ברכבת מנמל חיפה לקיבוץ עין חרוד
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_D842-064.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m33** חברי קבוצת עליית הנוער הראשונה מגרמניה בונים בתים ביישוב הקבע שלהם, קיבוץ אלונים
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_group_from_germany_building_new_houses_2.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+- **m35** חברי קיבוץ עין חרוד ממתינים בתחנת הרכבת בעפולה לקבוצה הראשונה של ילדי עליית הנוער מגרמניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_KIBBUTZ_EIN_HAROD.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+- **m37** קבוצת בני נוער מעליית הנוער לפני אימון במסגרת ההגנה, 4 באפריל 1948
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_TRAINING_FOR_THE_HAGANA.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m38** בני נוער מעליית הנוער בקיבוץ מעברות יושבים על הדשא
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_YOUNGSTERS_AT_KIBBUTZ_MAABAROT.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+- **m39** בני נוער מעליית הנוער בהרצאה מחוץ לספרייה בקיבוץ קבוצת שילר, 30 באפריל 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_YOUNGSTERS_ATTENDING_A_LECTURE.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m40** בני נוער מעליית הנוער בגרמניה על עגלה בדרכם לקיבוץ עין חרוד, 19 בפברואר 1934
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_YOUNGSTERS_FROM_GERMANY.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+- **m41** בני נוער מעליית הנוער לומדים בכיתה בבית הספר החקלאי עיינות ליד נס ציונה, ושקי חול מול החלונות
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_YOUTH_ALIYA_YOUNGSTERS_STUDYING.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+- **m42** נוער מטורקיה בשיעור עברית בקיבוץ מעברות
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_YOUTH_FROM_TURKEY_DURING_A_HEBREW_LESSON.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m3** סרטון קצר של מכון ליאו בק ירושלים על רחה פריאר, המייסדת האמיתית של עליית הנוער. · https://www.youtube.com/watch?v=igwXfG27TJQ · מכון ליאו בק ירושלים - Leo Baeck Institute Jerusalem
+- **m4** הרצאתה של תמר ג'ורדני בכנס חקר עיר דוד 2021 על חייה ופועלה של רחה פריאר, מייסדת עליית הנוער. · https://www.youtube.com/watch?v=EXzAhW0vaQM · Megalim Institute | מכון מגלי"ם
+- **m5** ראיון היסטוריה בעל פה עם רחה פריאר עצמה, שערכה רות זריז. · https://www.youtube.com/watch?v=eH6-5vz-Xj4 · OralHistoryDiv
+- **m6** פודקאסט "כך היינו", חלק ב' על סיפורה של רחה פריאר, כולל העימות עם אדולף אייכמן. · https://www.youtube.com/watch?v=EAGRkjpVj8U · פודקאסט כך היינו
+- **m7** פודקאסט "כך היינו", חלק ג' על סיפורה של רחה פריאר ועל המאבק בעליית הנוער. · https://www.youtube.com/watch?v=EdBgZ3Z0nL4 · פודקאסט כך היינו
+
+## מחלוקות (7)
+
+- באיזו שנה הוקמה עליית הנוער?
+  - Women in World History: ב-30 בינואר 1933 ‹c1›
+  - אנציקלופדיית הנשים היהודיות, בנקודה אחת בערך: בברלין ב-1932 ‹c5›
+- מי ייסד את הסיוע לנוער יהודי?
+  - המוזיאון היהודי בברלין: אדם סימונסון ייסד אותו ב-30 בינואר 1933 יחד עם שישה פעילים נוספים ‹c6›
+  - המוזיאון היהודי בברלין: רחה פריאר היא המייסדת ‹c7›
+- מתי יצא או הגיע הנוער הראשון?
+  - Israeled: פריאר החלה לשלוח את הנוער הראשון באוקטובר 1932 ‹c19›
+  - Women in World History: הוכסטר וחבורתו הגיעו ליפו ב-2 בדצמבר 1932 ‹c20›
+  - המוזיאון היהודי בברלין: הצעירים עזבו את אירופה בפברואר 1934, ומספרם צנח עד אז מ-60 מתוכננים ל-43 ‹c28›
+  - Women in World History: הקבוצה המאורגנת הראשונה הגיעה לחיפה ב-19 בפברואר 1934 ‹c29›
+- כמה ילדים הציל הארגון?
+  - Women in World History: 5,012 בני נוער עלו עד ספטמבר 1939 ‹c32›
+  - Women in World History: 30,353 בני נוער בין 1934 ל-1948 ‹c33›
+  - Jewish Currents: פריאר הצילה לפחות 7,000 ילדים יהודים ואוסטרים לפני המלחמה ‹c34›
+  - Israeled: יותר מ-11,000 ילדים במהלך מלחמת העולם השנייה ‹c35›
+  - מכללת קניון: פריאר סייעה ליותר מ-5,000 ילדים להימלט מגרמניה ‹c36›
+  - מייקל בולמש, באוסף מכללת קניון: 30,000 ילדים מאירופה הנאצית ‹c37›
+  - המוזיאון היהודי בברלין: יותר מעשרים ואחד אלף צעירים מגרמניה ‹c38›
+- כמה ילדים יצאו מיוגוסלביה עם פריאר או בעזרתה?
+  - אנציקלופדיית הנשים היהודיות: שמונים נסעו לפלשתינה וארבעים הגיעו לשווייץ ‹c41›
+  - Women in World History: פריאר הבטיחה מעבר לעצמה, לבתה ול-90 מילדיה ‹c42›
+  - מכללת קניון: קבוצה של 40 בני נוער הצטרפה אליה כשהתיישבה בפלשתינה ב-1941 ‹c43›
+  - Jewish Currents: היא ארגנה מעבר לשמונים צעירים ביוגוסלביה ‹c44›
+- היכן נולדה פריאר?
+  - אנציקלופדיית הנשים היהודיות: בנורדן שבפריזלנד המזרחית ‹c57›
+  - האנציקלופדיה היהודית: ב"נורדני" שבגרמניה ‹c58›
+- מה היה שמו הפרטי של בעלה?
+  - אנציקלופדיית הנשים היהודיות: ב-1919 נישאה לרב ד"ר מוריץ פריאר ‹c59›
+  - IFCJ: נישאה לרב משה פריאר, והם גידלו שלושה בנים בגרמניה ‹c60›
+
+## מה לא נמצא
+
+- הדף לא יודע מאין בדיוק גייסה פריאר את הכספים לשליחת הנוער הראשון
+- הדף לא יודע אם פריאר וסולד התפייסו בהמשך
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/units/il-002798-p_1
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_cb-1052
+- המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%A8%D7%97%D7%94_%D7%A4%D7%A8%D7%90%D7%99%D7%99%D7%A8
+- מחלוקת שנרשמה במחקר: תאריך ההקמה: מקורות רבים אומרים 30 בינואר 1933, אבל מסמך של יד ושם ומקטע אחד ב־JWA מציינים 1932. ההתחלה בגרמניה אינה ההתחלה בארץ ישראל, שכן הקבוצה הראשונה הגיעה בפברואר 1934.
+- מחלוקת שנרשמה במחקר: הקשר ליום עליית היטלר: נמצא בעיקר במקורות משניים, ולא אותרה עדות ראשונית על כך שההכרזה נעשתה דווקא ב־30 בינואר.
+- מחלוקת שנרשמה במחקר: מספר הילדים שהוצלו נע בין יותר מ־5,000, דרך 7,000 ו־11,000, ועד 30,000 לפי מקור אחד. נראה שהמספר הגבוה חריג.
+- מחלוקת שנרשמה במחקר: מי ייחשב המייסד: יש מתח בין פריאר להנרייטה סולד, ופריאר פרשה מהארגון ב־1941. הכרה רשמית בפריאר הגיעה רק ב־1975.
+- מחלוקת שנרשמה במחקר: פרס ישראל ב־1981 אומת רק במקור משני (המכלול ו־IFCJ), ולא באתר פרס ישראל עצמו.

@@ -1,0 +1,364 @@
+# דף מידע: חנה סנש, צנחנית יהודייה מהיישוב, צנחה לאירופה הכבושה כדי להציל את אחיה היהודים
+
+`hannah-szenes` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c18** חנה סנש הייתה אישה יהודייה צעירה ילידת הונגריה, אחת מ-32 צנחנים יהודים מתנדבים מפלשתינה ששלח הצבא הבריטי מאחורי קווי האויב.
+  - ציטוט: „Hannah Szenes (Senesh) was a young Hungarian-born Jewish woman. She was one of 32 Jewish volunteer parachutists from Palestine that the British Army sent behind German lines for resistance and rescue efforts.“
+  - [USHMM Holocaust Encyclopedia: Hannah Szenes](https://encyclopedia.ushmm.org/narrative/5666/en) · שורה 18 · confirmed
+- **c65** שמה ושירתה של חנה מוכרים כמעט לכל ילד בישראל, ורחובות רבים נקראים על שמה.
+  - ציטוט: „Her name and poetry are known to almost every school child in Israel, where several streets are also named after her.“
+  - [Museum of Tolerance / Jewish Press (motl.org): 80 years since the loss of Hannah Senesh](https://motl.org/marking-80-years-since-the-loss-of-one-of-jewish-historys-greatest-heroines-hannah-senesh/) · שורה 17 · confirmed
+- **c1** חנה סנש נולדה ב-1921 בבודפשט למשפחה מתבוללת שהייתה שקועה בתרבות ההונגרית.
+  - ציטוט: „Hannah-Anna (Aniko) Szenes was born in 1921 in Budapest, to an assimilated family steeped in Hungarian culture.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 22 · confirmed
+- **c3** ב-1939 עלתה חנה לארץ ישראל, למדה שנתיים בבית הספר החקלאי בנהלל והצטרפה ב-1941 לקיבוץ שדות ים.
+  - ציטוט: „In 1939, Hannah immigrated to Eretz Israel. She attended the agricultural school in Nahalal for two years, and joined Kibbutz Sedot Yam in 1941.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 24 · confirmed
+- **c4** ב-1943 התגייסה חנה מרצון לצבא הבריטי, עברה אימוני צניחה והייתה אחד מ-37 צנחנים מתנדבים מהיישוב בצבא הבריטי.
+  - ציטוט: „In 1943, she enlisted voluntarily in the British Army. She underwent parachute training, becoming one of 37 volunteer paratroopers from the Yishuv in the British Army“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 24 · confirmed
+- **c6** במרץ 1944, כשבוע לפני הכיבוש הגרמני של הונגריה, צנחה חנה ליוגוסלביה עם שלושה צנחנים נוספים מהיישוב: אבא ברדיצ'ב, ראובן דפני ויונה רוזן.
+  - ציטוט: „In March 1944, approximately one week before the German occupation of Hungary, Hannah was parachuted into Yugoslavia, together with another 3 Yishuv paratroopers, Abba Berdichev, Reuven Dafni and Yona Rosen.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 25 · confirmed
+- **c5** היא הייתה אחת משלוש נשים שביקשו לצנוח לאירופה הכבושה כדי לעזור לאחיהן היהודים.
+  - ציטוט: „one of 3 women who requested to parachute into occupied Europe in order to help their Jewish brethren.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 24 · confirmed
+- **c9** בתחילת יוני 1944 חצתה חנה את הגבול להונגריה ונתפסה כמה שעות אחר כך כשברשותה משדר.
+  - ציטוט: „In early June, 1944, Hannah crossed the border into Hungary, and was caught several hours later in the possession of a transmitter.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 33 · confirmed
+- **c10** לפי יד ושם, חנה עברה עינויים קשים ואיומים על חיי אמה, אך לא חשפה את צפני האלחוט.
+  - ציטוט: „She was subjected to horrific torture and threats on her mother's life, but she did not reveal the radio codes.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 37 · confirmed
+- **c11** ב-7 בנובמבר 1944 הוצאה חנה סנש להורג בירי, לאחר שנמצאה אשמה בבגידה בהונגריה, והייתה בת 23.
+  - ציטוט: „On 7 November 1944, Hannah Szenes was executed by firing squad, having been found guilty of treason against Hungary. She was 23 years old.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 55 · confirmed
+- **c12** ב-1950 הובאו עצמותיה לישראל ונקברו בהר הרצל, והיישוב יד חנה הוקם על שמה.
+  - ציטוט: „In 1950, her remains were brought to Israel and buried on Mount Herzl, and the settlement Yad Hannah was established in her name.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 60 · confirmed
+- **c2** אביה, בלה, היה עיתונאי, סופר ומחזאי, ונפטר כשחנה הייתה בת שש.
+  - ציטוט: „Her father Bela was a journalist, author and playwright, who passed away when Hannah was six years old.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 22 · confirmed
+- **c21** לאחר שחוותה אנטישמיות בלימודיה הפכה חנה לציונית והיגרה לפלשתינה ב-1939.
+  - ציטוט: „After experiencing antisemitism during her secular education, she became a Zionist and emigrated to Mandate Palestine in 1939.“
+  - [AboutHolocaust.org: Who was Hannah Szenes and why did she parachute into occupied Europe](https://aboutholocaust.org/en/facts/who-was-hannah-szenes-and-why-did-she-parachute-into-occupied-europe) · שורה 3 · confirmed
+- **c37** בגיל 17, בהונגריה, כתבה חנה ביומנה שהיא ציונית גאה ביהדותה ומטרתה לעלות לארץ ישראל ולהשתתף בבניינה.
+  - ציטוט: „אני מרגישה שעכשיו אני יהודייה בעלת הכרה, ובכל מאודי. אני מתגאה ביהדותי, ומטרתי לעלות לארץ ישראל ולהשתתף בבניינה“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 6 · confirmed
+- **c38** בעקבות הידיעות מאירופה ב-1942 ביקשה הסוכנות היהודית לשלב שליחים יהודים בפעולות מאחורי קווי האויב.
+  - ציטוט: „בעקבות הידיעות שהחלו להגיע מאירופה ב-1942, ביקשה הסוכנות היהודית לשלב שליחים יהודים בפעולות מאחורי קווי האויב בארצות הכבושות.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 25 · confirmed
+- **c22** ב-1943 פנו אליה נציגי הסוכנות היהודית כדי שתסייע לתנועות התנגדות באירופה.
+  - ציטוט: „In 1943 she was approached by Jewish Agency officials to aid resistance movements in Europe.“
+  - [AboutHolocaust.org: Who was Hannah Szenes and why did she parachute into occupied Europe](https://aboutholocaust.org/en/facts/who-was-hannah-szenes-and-why-did-she-parachute-into-occupied-europe) · שורה 4 · confirmed
+- **c39** לפי ערוץ 7, 240 נבחרו להכין עצמם לשליחות באירופה ועברו קורסי צניחה, נשק, אלחוט וחבלה.
+  - ציטוט: „240 נבחרו להכין עצמם לשליחות באירופה ועברו קורסי צניחה, נשק, אלחוט, חבלה ועוד.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 25 · confirmed
+- **c68** חנה החליטה לנסוע להונגריה, להוציא את אמה ולארגן עליית נוער לפלשתינה.
+  - ציטוט: „She resolved to go to Hungary, bring her mother out, and organize youth emigration to Palestine.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 15 · confirmed
+- **c51** חברים של חנה דחקו בה שלא ללכת, בטענה שנערה בת 22 לא תעמוד בחקירת הגסטאפו.
+  - ציטוט: „Her friends urged her not to go. They were convinced that a 22-year-old girl, formerly from a comfortable home in Hungary, could not withstand interrogation by the Gestapo.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 19 · confirmed
+- **c49** לפי אנציקלופדיה.קום, בליל 13 במרץ 1944 המריאה חנה מברינדיזי ליוגוסלביה.
+  - ציטוט: „On the night of March 13, 1944, they flew out from Brindisi and headed for Yugoslavia.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 25 · confirmed
+- **c20** לפי AboutHolocaust, חנה סנש הייתה אישה יהודייה הונגרית שהתנדבה לצנוח לאירופה הכבושה במרץ 1944 כדי לסייע בארגון התנגדות מזוינת.
+  - ציטוט: „Hannah Szenes (often anglicised as Senesh) was a Hungarian Jewish woman who volunteered to parachute into occupied Europe in March 1944 to help organise armed resistance.“
+  - [AboutHolocaust.org: Who was Hannah Szenes and why did she parachute into occupied Europe](https://aboutholocaust.org/en/facts/who-was-hannah-szenes-and-why-did-she-parachute-into-occupied-europe) · שורה 2 · confirmed
+- **c52** כששמעה על כיבוש הונגריה שאלה חנה מה יעשו הנאצים למיליון היהודים שם.
+  - ציטוט: „What are the Nazis going to do to the one million Jews there?“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 26 · confirmed
+- **c53** באפריל נכלאו כל יהודי הפרובינציות במחנות ובמאי החלו גירושים לאושוויץ.
+  - ציטוט: „By April, all the Jews in the provinces were forced into detention camps; in May, deportations to Auschwitz began“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 27 · confirmed
+- **c7** חנה חיה עם הפרטיזנים של טיטו כשלושה חודשים וניסתה בלי הרף להגיע להונגריה בעזרתם.
+  - ציטוט: „Hannah lived with Tito's partisans for about 3 months, trying relentlessly to reach Hungary with their assistance.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 29 · confirmed
+- **c8** לפי דפני, חנה אמרה לו שגם אם תיתפס, היהודים יקבלו הודעה ויידעו שלפחות אדם אחד ניסה להגיע אליהם.
+  - ציטוט: „Even if they catch me – the Jews will be notified. They will know that at least one person tried to reach them.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 30 · confirmed
+- **c15** בפרידה, ערב חציית הגבול, מסרה חנה לראובן דפני את שירה האחרון בעברית.
+  - ציטוט: „She gave Reuven Dafni the poem when they parted, on the eve of her border crossing into Hungary.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 62 · confirmed
+- **c43** לפי ערוץ 7, בלילה שבין 9 ל-10 ביוני 1944 חצתה חנה את הגבול עם שלושה מלווים.
+  - ציטוט: „בלילה שבין התשעה לעשרה ביוני 1944 חצתה סנש, בלוויית שלושה מלווים, את הגבול.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 33 · confirmed
+- **c54** לפי יואל פלגי, החוקרים שאלו אותה דבר אחד בלבד: מהו צופן האלחוט שלה.
+  - ציטוט: „They asked her one thing, only one thing: what is your radio code.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 36 · confirmed
+- **c55** לפי אנציקלופדיה.קום, נתנו לחנה שלוש שעות למסור את הצופן או שאמה תמות.
+  - ציטוט: „Hannah was given three hours to divulge the cipher or her mother would die.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 39 · confirmed
+- **c16** בכלא הייתה חנה מכינה בובות מנייר ומסמרטוטים, לפי עדותה של צפורה הברוני-רזי.
+  - ציטוט: „She would make dolls out of paper and all kinds of rags.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 48 · confirmed
+- **c27** לפי Ynet, עורך דינה לא הורשה לייצג אותה בבית המשפט.
+  - ציטוט: „Her lawyer was not allowed to represent her in court.“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 69 · confirmed
+- **c26** לפי Ynet, מומחה מטעם התביעה העיד שהמשדר שנמצא ברשותה מתקדם טכנולוגית ויכול לקלוט למרחקים, מה שלדבריו הוכיח שהיא מרגלת ובוגדת.
+  - ציטוט: „the transmitter that was found in Szenes's possession was of advanced technology and could be received at a long distance“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 82 · confirmed
+- **c24** לפי Ynet, בבית המשפט אמרה חנה שלא בגדה בארצה ושבאה בשם מולדתה האמיתית, ארץ ישראל.
+  - ציטוט: „I did not betray my country. I came here on behalf of my one and only true homeland, the land of Israel“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 72 · confirmed
+- **c25** לפי Ynet, אמרה בבית המשפט שבאה להציל את אחיה היהודים ושאינה בוגדת בעמה.
+  - ציטוט: „But fighting alongside the Nazis was not enough for you and you turned your mallice toward my people, so I came to save my Jewish brethren.“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 75 · confirmed
+- **c23** חנה נידונה למוות וסירבה להזדמנות ברגע האחרון לבקש רחמים.
+  - ציטוט: „She was sentenced to death and refused a last-minute opportunity to beg for clemency.“
+  - [AboutHolocaust.org: Who was Hannah Szenes and why did she parachute into occupied Europe](https://aboutholocaust.org/en/facts/who-was-hannah-szenes-and-why-did-she-parachute-into-occupied-europe) · שורה 4 · confirmed
+- **c28** לפי Ynet ועדי ראייה, גם ברגע ההוצאה להורג חנה לא התמוטטה, לא פרצה בבכי ולא התחננה על חייה.
+  - ציטוט: „According to eyewitness accounts even at that moment, Hannah did not break down, did not burst into tears, and did not plead for her life.“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 92 · confirmed
+- **c13** ב-1993 בית המשפט העליון הצבאי של הונגריה פסק לטהר את שמה של חנה ולבטל את הרשעתה בבגידה ואת גזר דין המוות.
+  - ציטוט: „In 1993, the Hungarian military supreme court made a ruling clearing Hannah Szenes's name, and repealing her conviction for treason and death sentence.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 61 · confirmed
+- **c14** חנה הונצחה בידי סופרים ומחזאים והפכה לסמל של אומץ, נחישות גאה ויושרה.
+  - ציטוט: „Hannah Szenes has been memorialized by authors and playwrights, and became a symbol of courage, proud determination and integrity.“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 60 · confirmed
+- **c41** לפי ערוץ 7, יש מי שמבקרים בדיעבד את המבצע כולו בטענה שנדון מראש לכישלון.
+  - ציטוט: „בדיעבד יש המותחים ביקורת על כל המבצע, בטענה שהוא נדון מראש לכישלון.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 26 · confirmed
+- **c42** ההיסטוריון מאיר פעיל סבור שרוב הצנחנים נשארו בחיים והביאו לבריטים מודיעין טוב ומידע חשוב על גורל יהודי אירופה.
+  - ציטוט: „רוב הצנחנים נשארו בחיים, הביאו מודיעין טוב לבריטים ומידע חשוב על גורל היהודים באירופה“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 26 · confirmed
+- **c58** פיטר היי מבקר שהבריטים ששלחו אותה לא הפציצו את פסי הרכבת לאושוויץ.
+  - ציטוט: „the symbol of a young woman dangling alone from a parachute in the dark night of Europe, while the British who sent her would not bomb the railway lines to Auschwitz, is disturbing.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 46 · confirmed
+- **c57** השופט הצבאי ההונגרי ג'וליאן סימון אמר שנים אחר כך שהיה גוזר עליה שוב מוות.
+  - ציטוט: „If I were to start my life over, I would have chosen again to become a military judge and would have sentenced her to death again.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 43 · confirmed
+- **c32** לפי סרוגים, הדעות על ישראל קסטנר חלוקות: האם הציל יהודים ברכבת ההצלה או שיש לבקר בחריפות את שיתוף הפעולה שלו עם הנאצים.
+  - ציטוט: „הדעות החלוקות לגביו: אם הושיע דרך רכבת ההצלה את היהודים ממוות, או ביקורת חריפה על שיתוף הפעולה שלו עם הנאצים“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 12 · confirmed
+- **c33** לפי פסק דינו של השופט הלוי, קסטנר לא פעל לשחרורה של חנה ואף מנע מאחרים לטפל בשחרורה.
+  - ציטוט: „מסיבות אלה לא פעל קסטנר למען שחרורה של חנה סנש ואף מנע מאחרים מלטפל בשחרורה“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 34 · confirmed
+- **c34** סרוגים מסכם שלפי פסק הדין המחוזי קסטנר יכול היה להציל את חנה מהוצאה להורג אך לא עשה דבר כדי לא לפגוע בשיתוף הפעולה עם הנאצים.
+  - ציטוט: „בפסק הדין המחוזי מסכם הלוי על פי העדויות כי קסטנר היה יכול להציל את חנה סנש מהוצאתה להורג אך לא עשה לשם כך דבר כדי לא לפגוע בשיתוף הפעולה עם הנאצים.“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 35 · confirmed
+- **c35** בסרט על משפט קסטנר, קסטנר שואל אם היה בסדר להקריב כמה אלפי יהודים כדי להציל את חנה.
+  - ציטוט: „לו הייתי מקריב כמה אלפי יהודים כדי להציל אותה – זה היה בסדר?“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 16 · confirmed
+- **c45** בדוקודרמה על משפט קסטנר טען קסטנר שחנה היא שהסגירה את פלגי וגולדשטיין למשטרה ההונגרית.
+  - ציטוט: „באחת הסצנות דוחה קסטנר את הטענה כי בגללו נתפסו פלגי וגולדשטיין, וטוען כי חנה סנש היא זו שהסגירה אותם למשטרה ההונגרית.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 36 · confirmed
+- **c46** בדיון בבג"ץ הודה כותב הסדרה מוטי לרנר שמדובר בשקר היסטורי גמור.
+  - ציטוט: „בדיון הודה כותב הסדרה, מוטי לרנר, שזה שקר היסטורי גמור.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 36 · confirmed
+- **c47** בג"ץ פסק ברוב של שניים מול אחד, בשם חופש הביטוי, שניתן להקרין את הסרט כפי שהוא.
+  - ציטוט: „אלא שבית-המשפט פסק, ברוב של שניים מול אחד ובשם חופש הביטוי, שניתן להקרין את הסרט כפי שהוא.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 37 · confirmed
+- **c66** פרץ גולדשטיין נשלח למחנה אורניינבורג ונרצח שם, ויואל פלגי שרד וחזר לארץ ישראל.
+  - ציטוט: „Peretz was sent to the Oranienburg camp and murdered there. Yoel survived, and returned to Eretz Israel (Mandatory Palestine).“
+  - [יד ושם, מתוך האוספים שלנו: Hannah Szenes](https://yadvashem.org/from-our-collections/hannah-szenes.html) · שורה 16 · confirmed
+- **c48** איתן סנש, אחיינה של חנה, סבור שבשנות החמישים חיפשה האווירה הציבורית דמויות של גיבורים, ושלא פעם נעשה שימוש ציני בדמותה.
+  - ציטוט: „בשנות החמישים האווירה הציבורית חיפשה דמויות של גיבורים, ואכן היא היתה כזו, ללא ספק“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 13 · confirmed
+- **c17** לפי ה-USHMM, מבין 250 מתנדבים מקוריים עברו 110 הכשרה, ו-32 צנחו בסופו של דבר לאירופה.
+  - ציטוט: „Of the 250 original volunteers, 110 underwent training. Thirty-two eventually parachuted into Europe and five infiltrated the target countries by other routes.“
+  - [USHMM Holocaust Encyclopedia: Hannah Szenes](https://encyclopedia.ushmm.org/narrative/5666/en) · שורה 13 · confirmed
+- **c40** לפי ערוץ 7, רק כשלושים צנחנים, ובהם שלוש נשים, הוצנחו מעבר לקווי האויב.
+  - ציטוט: „בסופו של דבר רק כשלושים צנחנים, בתוכם שלוש נשים, הוצנחו מעבר לקווי האויב.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 25 · confirmed
+- **c64** לפי המוזיאון לסובלנות, חנה הייתה האישה היחידה ביחידה שנצנחה ליוגוסלביה כדי להציל יהודי הונגריה.
+  - ציטוט: „Senesh was the only woman in the unit, which was dropped into Yugoslavia in mid-March 1944, to rescue Hungarian Jews“
+  - [Museum of Tolerance / Jewish Press (motl.org): 80 years since the loss of Hannah Senesh](https://motl.org/marking-80-years-since-the-loss-of-one-of-jewish-historys-greatest-heroines-hannah-senesh/) · שורה 9 · confirmed
+- **c30** לפי סרוגים, ב-15 במרץ 1944 צנחה חנה ליד הגבול ההונגרי עם דפני, רוזן וברדיצ'ב.
+  - ציטוט: „בתאריך 15 במרץ 1944, צנחה חנה סנש ליד הגבול ההונגרי יחד עם ראובן דפני, יונה רוזן ואבא ברדיצב'“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 6 · confirmed
+- **c19** לפי ה-USHMM, ב-7 ביוני 1944 ניסתה חנה לחדור להונגריה הכבושה.
+  - ציטוט: „On June 7, 1944, Szenes tried to infiltrate German-occupied Hungary.“
+  - [USHMM Holocaust Encyclopedia: Hannah Szenes](https://encyclopedia.ushmm.org/narrative/5666/en) · שורה 18 · confirmed
+- **c31** לפי סרוגים, ב-9 ביוני חצתה חנה את הגבול להונגריה עם שלושה מלווים ונתפסה מיד בידי חיילים הונגרים.
+  - ציטוט: „שלושה חודשים בלבד, לאחר מכן, ב-9.6, חצתה סנש את הגבול להונגריה יחד עם שלושה מלווים, ונתפסה מייד על ידי החיילים ההונגרים“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · שורה 7 · confirmed
+- **c50** לפי אנציקלופדיה.קום, ב-9 ביוני, מעבר לגבול, נעצרו שניים מהחבורה בכפר בידי גרמנים, וחנה נתפסה.
+  - ציטוט: „The next morning, June 9, just across the border, two of them went into a village and were stopped by Germans“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 34 · confirmed
+- **c69** לפי המוזיאון לסובלנות, זמן קצר אחרי חציית הגבול נעצרה חנה בידי ז'נדרמים הונגרים.
+  - ציטוט: „Shortly after crossing the border, Senesh was arrested by Hungarian gendarmes.“
+  - [Museum of Tolerance / Jewish Press (motl.org): 80 years since the loss of Hannah Senesh](https://motl.org/marking-80-years-since-the-loss-of-one-of-jewish-historys-greatest-heroines-hannah-senesh/) · שורה 10 · confirmed
+- **c29** לפי Ynet, פסק הדין נדחה עד ה-4 בנובמבר 1944.
+  - ציטוט: „Although she was periodically interrupted by the prosecutor, most of her speech was heard in silence and surprisingly, no verdict was delivered then but was postponed until November 4, 1944.“
+  - [Ynetnews: Hannah Szenes, a story of integrity and valor](https://ynetnews.com/article/r1h9dtyfn) · שורה 79 · confirmed
+- **c56** לפי אנציקלופדיה.קום, השופטים הודיעו שידחו את גזר הדין בשמונה ימים ואז ברחו מהמדינה.
+  - ציטוט: „So the judges announced that they were postponing the sentencing for eight more days, then fled the country.“
+  - [Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · שורה 42 · confirmed
+- **c44** לפי ערוץ 7, זיכויה של חנה בהונגריה ביולי 1993 נעשה בעקבות בקשה רשמית של ממשלת ישראל.
+  - ציטוט: „ביולי 1993, בעקבות בקשה רשמית של ממשלת ישראל, התכנס בית-הדין העליון של צבא הונגריה וזיכה את חנה סנש מכל אשמה.“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · שורה 36 · confirmed
+- **c-aud-20261127-1** באפריל החלו השלטונות לרכז את יהודי הפרובינציות בגטאות.
+  - ציטוט: „Beginning in April 1944, Hungarian authorities set up transit ghettos in towns and cities.“
+  - [USHMM Holocaust Encyclopedia, The Holocaust in Hungary](https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הוא נפטר במאי 1927, כשחנה הייתה כמעט בת שש.
+  - ציטוט: „In May 1927, six years after Hannah's birth, he died of heart failure in his sleep.“
+  - [Encyclopedia.com, Women in World History: Senesh, Hannah (1921–1944)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** יד ושם: היא הוצאה להורג לאחר שנמצאה אשמה בבגידה בהונגריה
+  - ציטוט: „having been found guilty of treason against Hungary“
+  - [Yad Vashem, From Our Collections: Hannah Szenes](https://www.yadvashem.org/from-our-collections/hannah-szenes.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** סרוגים: היא הוצאה להורג עוד לפני הכרעת הדין
+  - ציטוט: „ועוד לפני הכרעת הדין הוצאה להורג“
+  - [סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל](https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** Ynetnews (מתוך ספרו של אילן כפיר): המשפט לא הגיע לסיום רשמי, וגזר הדין הוחלט שלא בנוכחותה
+  - ציטוט: „The trial never reached an official end.“
+  - [Ynetnews, Hannah Szenes, a story of integrity and valor](https://www.ynetnews.com/jewish-world/article/r1h9dtyfn) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ערוץ 7: בעקבות בקשה רשמית של ממשלת ישראל
+  - ציטוט: „בעקבות בקשה רשמית של ממשלת ישראל, התכנס בית-הדין העליון של צבא הונגריה“
+  - [ערוץ 7 (inn.co.il), כתבה על חנה סנש](https://www.inn.co.il/news/557858) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** Ynet, לפי טומי לפיד: הוא טען בפני שר המשפטים ההונגרי שהעוול לא תוקן, וממשלת הונגריה הנחתה את בית המשפט לפעול
+  - ציטוט: „ממשלת הונגריה הנחתה את בית המשפט העליון של הצבא ההונגרי לפעול בעניין“
+  - [Ynet, מסמכים: חנה סנש גססה שעות ארוכות לפני מותה](https://www.ynet.co.il/articles/0,7340,L-2617174,00.html) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** USHMM Holocaust Encyclopedia: Hannah Szenes · reference · https://encyclopedia.ushmm.org/narrative/5666/en
+- **src2** Museum of Tolerance / Jewish Press (motl.org): 80 years since the loss of Hannah Senesh · organisation · https://motl.org/marking-80-years-since-the-loss-of-one-of-jewish-historys-greatest-heroines-hannah-senesh/
+- **src3** יד ושם, מתוך האוספים שלנו: Hannah Szenes · official · https://yadvashem.org/from-our-collections/hannah-szenes.html
+- **src5** AboutHolocaust.org: Who was Hannah Szenes and why did she parachute into occupied Europe · reference · https://aboutholocaust.org/en/facts/who-was-hannah-szenes-and-why-did-she-parachute-into-occupied-europe
+- **src6** ערוץ 7 (inn.co.il), כתבה על חנה סנש · press · https://www.inn.co.il/news/557858
+- **src7** Encyclopedia.com: Senesh, Hannah (1921–1944), Jewish Women: A Comprehensive Historical Encyclopedia · reference · https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944
+- **src8** Ynetnews: Hannah Szenes, a story of integrity and valor · press · https://ynetnews.com/article/r1h9dtyfn
+- **src9** סרוגים: 75 שנה לחנה סנש, האם קסטנר היה יכול להציל · press · https://www.srugim.co.il/387144-75-שנה-לחנה-סנש-האם-קסטנר-היה-יכול-להציל
+- **src9001** USHMM Holocaust Encyclopedia, The Holocaust in Hungary · official · https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary
+- **src9002** Encyclopedia.com, Women in World History: Senesh, Hannah (1921–1944) · reference · https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/senesh-hannah-1921-1944
+- **src9003** Yad Vashem, From Our Collections: Hannah Szenes · official · https://www.yadvashem.org/from-our-collections/hannah-szenes.html
+- **src9004** Ynetnews, Hannah Szenes, a story of integrity and valor · press · https://www.ynetnews.com/jewish-world/article/r1h9dtyfn
+- **src9005** Ynet, מסמכים: חנה סנש גססה שעות ארוכות לפני מותה · press · https://www.ynet.co.il/articles/0,7340,L-2617174,00.html
+
+## תמונות (37)
+
+- **m1** דיוקן צד של נערה בכיתוב תמונה: חנה סנש בגיל 16, בתלבושת בית ספר עם צווארון לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7706_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m2** קבוצת צעירים וצעירות יושבים ועומדים בשטח פתוח; לפי תיאור התמונה, חנה סנש עם חברי קיבוץ שדות ים (רביעית משמאל).
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** צילום סטודיו ישן של ילדה עם צמות וילד ליד ספר; לפי התיאור, חנה סנש ואחיה בבודפשט.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7713_Hannah_Senesh_and_her_brother.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m4** צעירה בשמלה לבנה ארוכה מרימה את שולי השמלה בחדר, ומאחוריה שידה וציורים; לפי התיאור, חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7710_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m5** צעירה יושבת על סלעים ליד הים, סנטרה על ידה; לפי התיאור, חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7704_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m6** פסלון ארד קטן על סלע לבן בגדר גן ציבורי בבודפשט, לפי התיאור פסלה של חנה סנש בלבוש צנחנית מאת מיהאיי קולודקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes_von_Mih%C3%A1ly_Kolodko%2C_Szenes_Hanna_Park%2C_2023_Erzs%C3%A9betv%C3%A1ros.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m7** תקריב של פסלון ארד ירקרק של דמות בכובע טייס היושבת על סלע; לפי התיאור, חנה סנש בלבוש צנחנית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes_Statue%2C_2023_Erzs%C3%A9betv%C3%A1ros.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m8** פסל חזה מארד של דמות בכובע טייס ומשקפי טיסה על בסיס אבן שנכתב עליו SZENES HANNA, ולידו פרחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bust_of_Hannah_Szenes_in_Budapest_%282%29.jpg · Wikimedia Commons · קרדיט: Fekist · רישיון: CC BY-SA 4.0
+- **m9** פסל חזה מארד של דמות בכובע טייס עם עיניים עצומות, על בסיס אבן שנכתב עליו SZENES HANNA.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bust_of_Hannah_Szenes_in_Budapest_%281%29.jpg · Wikimedia Commons · קרדיט: Fekist · רישיון: CC BY-SA 4.0
+- **m10** פסלון ארד ירקרק של דמות בכובע טייס המורכב על סלע לבן בצורת מפה; לפי התיאור, צללית הונגריה חצובה מאחוריו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes_Statue%2C_%27Stein_Ungarn%27%2C_2023_Erzs%C3%A9betv%C3%A1ros.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m11** פסלון ארד של דמות בכובע טייס בתנוחה כפופה, מוצמד לסלע ברחוב בבודפשט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes_von_Mih%C3%A1ly_Kolodko%2C_2023_Erzs%C3%A9betv%C3%A1ros.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m12** מבנה לבן עם גינה מדושאת; לפי תיאור התמונה, בית חנה סנש בקיבוץ שדות ים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hannah_Szenes_Museum_-_Sdot_Yam_5.jpg · Wikimedia Commons · קרדיט: Danny Gershoni · רישיון: CC BY-SA 4.0
+- **m13** תבליט אבן של דמות עומדת עם יד מורמת מעל הראש, ומתחתיה כתובת בעברית; לפי התיאור, תבליט של חנה סנש בקיבוץ שדות ים.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_33311_A_Relief_of_Hannah_Szenes_in_Kibbutz_Sdot_Yam.JPG · Wikimedia Commons · קרדיט: Dr. Avishai Teicher · רישיון: CC BY 2.5
+- **m14** צעירה מחייכת בשמלה מודפסת בשדה; לפי התיאור, חנה סנש בקיבוץ שדות ים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hanna_Senesh_at_kibbutz_Sdot_Yam.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m20** שני ילדים צמודים זה לזה בצילום ישן; לפי תיאור הארכיון, חנה סנש ואחיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7718_Hannah_Senesh_and_her_brother.JPG · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m21** צעירה מחייכת בשמלה משובצת יושבת על כיסא בגינה ליד שולחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7708_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m22** צעירה במכנסי עבודה ובמגפיים עומדת ליד פרה; לפי תיאור הארכיון, חנה סנש בבית הספר החקלאי בנהלל.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7707_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m23** צעירה ושני גברים על קומבין בשדה קציר; לפי תיאור הארכיון, חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7712_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m24** צעירה במדים לצד גבר בחליפה ברחוב עירוני; לפי תיאור הארכיון, חנה סנש ואחיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7705_Hannah_Senesh_and_her_brother.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m25** כניסת מוזיאון מרתף השואה ברחוב וסלני בבודפשט, ומעל הדלת סמל הצנחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Entrance_to_The_Shoah_Cellar_Museum.jpg · Wikimedia Commons · קרדיט: Michael Sagatis · רישיון: CC BY-SA 4.0
+- **m27** צעירה מחייכת בחולצה לבנה על רקע קיר עץ; לפי תיאור הארכיון, חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7716_Hannah_Senesh.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m28** גברים ואישה בכובעים עומדים ליד אנדרטה ופרחים בבית הקברות היהודי ברחוב קוזמה בבודפשט, במקום קברה לשעבר של חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Szenes_Hanna_fortepan_114385.jpg · Wikimedia Commons · קרדיט: FOTO:Fortepan — ID 114385: Adományozó/Donor: Sándor Bauer. · רישיון: CC BY-SA 3.0
+- **m29** שייט על הירדן עם חברים, בצילום ישן; חנה סנש משמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9_-_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%A4%D7%95%D7%A2%D7%9C%D7%95%D7%AA_-_%D7%A0%D7%94%D7%9C%D7%9C_-_%D7%A9%D7%99%D7%99%D7%98_%D7%A2%D7%9C_%D7%94%D7%99%D7%A8%D7%93%D7%9F_%D7%A2%D7%9D_%D7%97%D7%91%D7%A8%D7%99%D7%9D._%D7%9E%D7%A9%D7%9E%D7%90%D7%9C-_%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9-154232.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m30** קבוצת צעירות יושבות על הדשא במשק הפועלות בנהלל; חנה סנש שנייה מימין.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9_-_%D7%91%D7%9E%D7%A9%D7%A7_%D7%94%D7%A4%D7%95%D7%A2%D7%9C%D7%95%D7%AA_-_%D7%A0%D7%94%D7%9C%D7%9C_-_%D7%AA%D7%9E%D7%95%D7%A0%D7%94_%D7%A7%D7%91%D7%95%D7%A6%D7%AA%D7%99%D7%AA._%D7%A9%D7%A0%D7%99%D7%99%D7%94_%D7%9E%D7%99%D7%9E%D7%99%D7%9F-_%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9-154233.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m31** אישה במטפחת ובבגדי עבודה עומדת בפתח ומחזיקה פחיות; חנה סנש בתפקיד האקונומית בקיבוץ שדות ים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9_-_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%A9%D7%93%D7%95%D7%AA_%D7%99%D7%9D_-_%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94_-_%D7%91%D7%AA%D7%A4%D7%A7%D7%99%D7%93_%D7%94%D7%90%D7%A7%D7%95%D7%A0%D7%95%D7%9E%D7%99%D7%AA._%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9-154238.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m32** דן שולם, חנה סנש ואליעזר ברקוביץ ליד אוהל המגורים בשדות ים-קריית חיים, 1942.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A0%D7%94_%D7%A1%D7%A0%D7%A9_-_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%A9%D7%93%D7%95%D7%AA_%D7%99%D7%9D_-_%D7%A7%D7%99%D7%A1%D7%A8%D7%99%D7%94_-_%D7%9C%D7%A4%D7%A0%D7%99_%D7%90%D7%95%D7%94%D7%9C_%D7%94%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D_%D7%91%D7%A7%D7%A8%D7%99%D7%99%D7%AA_%D7%97%D7%99%D7%99%D7%9D_-_%D7%9E%D7%A7%D7%95%D7%9D_%D7%91%D7%95_%D7%94%D7%99%D7%99%D7%AA%D7%94-154236.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m33** קבוצת נוער ליד פסל אלכסנדר זייד, בצילום שלפי תיאור הארכיון צילמה חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:123757_hannah_senesh_a_photo_she_took_in_israel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: חנה סנש · רישיון: Public domain
+- **m34** מבט על נהלל ממגדל המים, בצילום שלפי תיאור הארכיון צילמה חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:123758_hannah_senesh_a_photo_she_took_in_israel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: חנה סנש · רישיון: Public domain
+- **m35** רחוב בעיר התחתית בחיפה עם מכוניות חונות, בצילום שלפי תיאור הארכיון צילמה חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:123759_hannah_senesh_a_photo_she_took_in_israel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: חנה סנש · רישיון: Public domain
+- **m36** מפרץ חיפה ובתי העיר, בצילום שלפי תיאור הארכיון צילמה חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:123760_hannah_senesh_a_photo_she_took_in_israel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: חנה סנש · רישיון: Public domain
+- **m37** מלון המלך דוד בירושלים, בצילום שלפי תיאור הארכיון צילמה חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:123761_King_David_Hotel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: חנה סנש · רישיון: Public domain
+- **m38** אופנוען משטרה צבאית מוביל שיירת רכבים ברחוב בפתח תקווה; לפי תיאור הארכיון, מסע הלווייתה של חנה סנש בדרך לירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:106472_petah_tikva_-_the_mother_of_the_colonies_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: פריץ כהן · רישיון: Public domain
+- **m43** ארון מכוסה זרים ודגלים באולם פתוח, ואנשים עומדים סביבו; לפי תיאור הארכיון, לוויית חנה סנש.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7709_Hannah_Senesh_funeral.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m44** לוח אבן על קברה של חנה סנש בהר הרצל, ובו סמל צניחה, שם ופרטי חייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:121945_jerusalem_mount_herzl_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m45** קברה של חנה סנש בהר הרצל, עם אבנים, פרח וזר, ערב יום הזיכרון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Chana_Senesh_grave.JPG · Wikimedia Commons · קרדיט: en:User:Valley2city · רישיון: CC BY-SA 3.0
+- **m48** מתקן תצוגה בצורת מצנח בבית חנה סנש, מעל לוח עם תמונות הצנחנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:151035_hannah_senesh_house_museum_items_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: יהודית גרעין-כל · רישיון: CC BY 2.5
+- **m49** אנדרטת אבן בשדות ים עם התאריכים 1921–1944 וכתובת בעברית ובהונגרית על הבאת העצמות לישראל ב-1950.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_74879_hannah_szenes_monument_in_sdot_yam.jpg · Wikimedia Commons · קרדיט: israel zeller · רישיון: CC BY 2.5
+
+## סרטונים (5)
+
+- **m15** כתבה של כאן חדשות על יומניה, טיוטות שיריה ומחברותיה של חנה סנש, הצנחנית והמשוררת שהוצאה להורג בהונגריה. · https://www.youtube.com/watch?v=7dZRFhSPRYw · כאן | חדשות - תאגיד השידור הישראלי
+- **m16** תוכנית של כאן חינוכית שבה מודי בר און עוקב אחר חנה סנש לפני נסיעתה לאירופה ובוחן את זהותה כנערה בין הונגריה לארץ ישראל. · https://www.youtube.com/watch?v=blAifBSkY3E · כאן חינוכית
+- **m17** פרק של כאן חינוכית על חנה סנש, צנחנית ולוחמת, על רקע המתרחש בארץ ישראל בזמן השואה. · https://www.youtube.com/watch?v=LVAnHOaXDAQ · כאן חינוכית
+- **m18** סרט של חיל החינוך והנוער בצה"ל לציון 100 שנים להולדתה, על סיפור חייה של חנה סנש. · https://www.youtube.com/watch?v=mkzZSQwCc-g · חיל החינוך והנוער
+- **m19** הרצאת אוצר במוזיאון המורשת היהודית על התערוכה הראשונה שהוקדשה לחנה סנש. · https://www.youtube.com/watch?v=FOocLM2SNCg · Museum of Jewish Heritage
+
+## מחלוקות (8)
+
+- כמה צנחנים יהודים מהיישוב יצאו לאירופה הכבושה?
+  - יד ושם: חנה הייתה אחת מ-37 צנחנים מתנדבים מהיישוב בצבא הבריטי ‹c4›
+  - USHMM: מבין 250 מתנדבים עברו 110 הכשרה, ו-32 צנחו בסופו של דבר ‹c17, c18›
+  - ערוץ 7: רק כשלושים צנחנים הוצנחו מעבר לקווי האויב ‹c40›
+- האם חנה הייתה האישה היחידה, או אחת משלוש נשים?
+  - יד ושם: אחת משלוש נשים שביקשו לצנוח לאירופה הכבושה ‹c5›
+  - ערוץ 7: בין הצנחנים שהוצנחו היו שלוש נשים ‹c40›
+  - המוזיאון לסובלנות: האישה היחידה ביחידה שנצנחה ליוגוסלביה ‹c64›
+- באיזה תאריך צנחה חנה ליוגוסלביה?
+  - אנציקלופדיה.קום: בליל 13 במרץ 1944 המריאה מברינדיזי ליוגוסלביה ‹c49›
+  - סרוגים: ב-15 במרץ 1944 צנחה ליד הגבול ההונגרי ‹c30›
+- באיזה תאריך חצתה חנה את הגבול להונגריה?
+  - USHMM: ב-7 ביוני 1944 ניסתה לחדור להונגריה ‹c19›
+  - סרוגים ואנציקלופדיה.קום: ב-9 ביוני ‹c31, c50›
+  - ערוץ 7: בלילה שבין 9 ל-10 ביוני 1944 ‹c43›
+- מי תפס את חנה?
+  - המוזיאון לסובלנות: ז'נדרמים הונגרים ‹c69›
+  - סרוגים: חיילים הונגרים, מיד אחרי חציית הגבול ‹c31›
+  - אנציקלופדיה.קום: שניים מהחבורה נעצרו בכפר בידי גרמנים, וחנה נתפסה ‹c50›
+- עד מתי נדחה גזר הדין?
+  - Ynet: פסק הדין נדחה עד ה-4 בנובמבר 1944 ‹c29›
+  - אנציקלופדיה.קום: השופטים הודיעו שידחו את גזר הדין בשמונה ימים, ואז ברחו מהמדינה ‹c56›
+- האם ניתנה הכרעת דין רשמית בעניינה של חנה לפני שהוצאה להורג?
+  - יד ושם: היא הוצאה להורג לאחר שנמצאה אשמה בבגידה בהונגריה ‹c-aud-20261127-3›
+  - סרוגים: היא הוצאה להורג עוד לפני הכרעת הדין ‹c-aud-20261127-4›
+  - Ynetnews (מתוך ספרו של אילן כפיר): המשפט לא הגיע לסיום רשמי, וגזר הדין הוחלט שלא בנוכחותה ‹c-aud-20261127-5›
+- ביוזמת מי התכנס ב-1993 בית המשפט הצבאי ההונגרי לטהר את שמה של חנה?
+  - ערוץ 7: בעקבות בקשה רשמית של ממשלת ישראל ‹c-aud-20261127-6›
+  - Ynet, לפי טומי לפיד: הוא טען בפני שר המשפטים ההונגרי שהעוול לא תוקן, וממשלת הונגריה הנחתה את בית המשפט לפעול ‹c-aud-20261127-7›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
+- המקור לא נפתח בהורדה: https://nli.org.il/en/discover/israel/figures/hannah-szenes
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_pers-000400
+- מחלוקת שנרשמה במחקר: תאריך הצניחה ליוגוסלביה: 14 במרץ 1944 לפי רוב המקורות, 15 במרץ לפי המכלול וסרוגים, ו-4 במרץ בבלוג אחד שאינו נתמך
+- מחלוקת שנרשמה במחקר: מקום הכליאה וההוצאה להורג: מקור ראשון מציין את בית הכלא מרגוט קלאט, ואילו מקורות אחרים מזכירים רק את בודפשט
+- מחלוקת שנרשמה במחקר: משך הזמן שבין הצניחה לחציית הגבול להונגריה, והאם ההחלטה לחצות הייתה נכונה, שנויים במחלוקת
+- מחלוקת שנרשמה במחקר: השאלה אם המשימה הצילה יהודים בפועל: היא נעצרה לפני שהשיגה את מטרתה, ולכן התרומה היא בעיקר סמלית והשראתית
+- מחלוקת שנרשמה במחקר: פולמוס קסטנר, שעולה בסרוגים: האם אפשר היה להציל אותה

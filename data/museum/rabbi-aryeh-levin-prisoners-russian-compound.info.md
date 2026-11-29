@@ -1,0 +1,364 @@
+# דף מידע: הרב אריה לוין הלך בכל שבת לאסירי המחתרת בכלא, והם קראו לו "אבי האסירים"
+
+`rabbi-aryeh-levin-prisoners-russian-compound` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c17** לפי Jewishmag, כבר ב-1927 החל ר' אריה לבקר אסירים יהודים שהורשעו בעבירות פוליטיות כמו החזקת נשק או הברחה.
+  - ציטוט: „AS EARLY as 1927, Rav Aryeh Levin began visiting Jewish prisoners who had been found guilty of political crimes like possessing a weapon or smuggling contraband into the country.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 11 · confirmed
+- **c24** לפי הביוגרפיה של המוזיאון, ר' אריה העריך מאוד את אסירי המחתרות, כי נרדפו בידי הבריטים והיו בדעת מיעוט ביישוב.
+  - ציטוט: „כי נרדפו בידי הבריטים והיו בדעת מיעוט ביישוב“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c29** בשנות הארבעים נערך המפגש עם הרב בתוך הכלא בחדר שהוסב לבית כנסת.
+  - ציטוט: „בשנות הארבעים של המאה הקודמת נערך המפגש עם הרב בתוך הכלא בחדר כנסת“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c22** לפי הביוגרפיה של המוזיאון, ר' אריה אהב את האסירים כבנים והם החזירו לו אהבה וראו בו אב.
+  - ציטוט: „הוא אהב את האסירים כבנים והם החזירו לו אהבה וראו בו אב“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 8 · confirmed
+- **c59** לפי JTA, כ-1,000 אסירים לשעבר של הבריטים חתמו על מגילה לכבוד הרב באירוע התייחדות בכלא לשעבר.
+  - ציטוט: „he was presented with a scroll, signed by some 1,000 former prisoners of the British during the Mandate days, paying tribute to him“
+  - [JTA – Prison chaplain under mandatory regime honored by ex-prisoners](https://www.jta.org/archive/prison-chaplain-under-mandatory-regime-honored-by-ex-prisoners) · שורה 2 · confirmed
+- **c14** לפי הביוגרפיה של המוזיאון, בעקבות פנייה לרבנות הראשית הרב קוק המליץ על ר' אריה, והוא הסכים לתפקיד בתנאי שלא יקבל שכר.
+  - ציטוט: „המליץ הרב הראשי קוק על ר' אריה. כאשר הבריטים ביקשו את הסכמתו הוא נאות לקבל את התפקיד ובתנאי שלא יקבל שכר“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 8 · confirmed
+- **c16** לפי DailyZohar, ב-1931 לבקשת שלטון המנדט הרב קוק מינה את ר' אריה לכומר היהודי הרשמי של הכלא, תפקיד שמילא באופן לא רשמי מ-1927.
+  - ציטוט: „Chief Rabbi Abraham Isaac Kook appointed Reb Aryeh Levin the official Jewish Prison Chaplain“
+  - [DailyZohar – Rabbi Aryeh Levin](https://dailyzohar.com/tzadikim/323-Rabbi-Aryeh-Levin) · שורה 13 · confirmed
+- **c3** לפי האנציקלופדיה יודאיקה, אריה לוין נולד באורלה שליד גרודנו בבלארוס להורים עניים, והוא הדמות הקדושה ביותר בישראל המודרנית.
+  - ציטוט: „the most saintly figure in modern Israel. Aryeh Levin was born in Orla, near Grodno, Belorussia, to poverty-stricken parents.“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · שורה 6 · confirmed
+- **c5** לפי הביוגרפיה של המוזיאון, ר' אריה נולד בפולין וידע מילדותו עוני ומחסור.
+  - ציטוט: „בפולין ומילדותו ידע עוני ומחסור. בגיל צעיר עזב“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 4 · confirmed
+- **c6** לפי אתר לח"י, ר' אריה החליט לעלות לארץ והגיע ליפו ב-1905, שם פגש את הרב קוק.
+  - ציטוט: „he decided to make aliyah, making his way to Jaffa in 1905, where he met Rabbi A.Y. Kook“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 5 · confirmed
+- **c7** לפי אתר לח"י, ר' אריה נישא לצפורה חנה, בתו של הרב שפירא מקובנה, ונולדו להם שבעה ילדים.
+  - ציטוט: „In 5665, Rabbi Levin married Zipporah Hannah, daughter of Rabbi Shapiro of Kovno, and they had seven children“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 8 · confirmed
+- **c11** חייו של ר' אריה היו קשים: בימי מלחמת העולם הראשונה משפחתו כמעט גוועה ברעב.
+  - ציטוט: „מלחמת העולם הראשונה, כרבים אחרים מבני היישוב היהודי בארץ, משפחתו כמעט גוועה ברעב“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 6 · confirmed
+- **c12** גם כשהמצב הכלכלי בארץ השתפר, ר' אריה המשיך לגור בשני חדרים דלים בדירתו הצנועה בשכונת משכנות ישראל.
+  - ציטוט: „הוא הוסיף לגור בשני חדרים דלים בדירתו הצנועה שבשכונת משכנות“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 6 · confirmed
+- **c8** לפי הביוגרפיה של המוזיאון, משנת 1917 ועד מותו שימש ר' אריה כמשגיח בתלמוד תורה עץ חיים בירושלים.
+  - ציטוט: „ועד יום מותו שימש 1917 משנת כמשגיח בתלמוד תורה“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 4 · confirmed
+- **c9** לפי האנציקלופדיה יודאיקה, מ-1915 ועד ימיו האחרונים תפקידו הרשמי היה המשגיח הרוחני בתלמוד התורה של ישיבת עץ חיים.
+  - ציטוט: „From 1915 until his last days his official position was spiritual mentor“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · שורה 6 · confirmed
+- **c23** לפי הביוגרפיה של המוזיאון, בתחילת שנות העשרים אסירי המחתרות היו בודדים ומספרם גדל מאז המרד הערבי.
+  - ציטוט: „בתחילת שנות העשרים היו אסירי המחתרות בודדים. מספרם גדל החל“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 8 · confirmed
+- **c19** לפי נכדו, ר' אריה שמע ששני בחורים מישיבת מרכז הרב נכלאו במגרש הרוסים והלך לבקרם.
+  - ציטוט: „סבא שמע ששני חבר'ה מישיבת מרכז הרב נכלאו במגרש הרוסים והוא הלך לבקר אותם“
+  - [ישראל היום – ראיון עם נכד הרב אריה לוין](https://www.israelhayom.co.il/article/666981) · שורה 15 · confirmed
+- **c20** לפי נכדו, ר' אריה גילה שלאסירים המוסלמים יש קאדי ולנוצרים כומר ורק ליהודים אין מי שידאג להם.
+  - ציטוט: „כשהגיע לשם הוא גילה שלאסירים המוסלמים יש קאדי ולנוצרים יש כומר, ורק ליהודים אין מי שידאג“
+  - [ישראל היום – ראיון עם נכד הרב אריה לוין](https://www.israelhayom.co.il/article/666981) · שורה 15 · confirmed
+- **c13** לפי הביוגרפיה של המוזיאון, הבריטים התקשו למצוא רב שיגיע לכלא בכל שבת וחג להתפלל עם האסירים.
+  - ציטוט: „התקשו למצוא רב שיגיע לכלא בכל שבת וחג להתפלל עם האסירים“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 8 · confirmed
+- **c57** לפי הביוגרפיה של המוזיאון, הרב קוק אמר שלטיפול בפושעים נדרשת רוחב לב, אורך רוח ואהבת חסד, ולכן ר' אריה מתאים.
+  - ציטוט: „בשביל לטפל ברוך ובסבלנות בחוטאים ופושעים, צריך מידה גדולה של רוחב לב, של אורך רוח, של אהבת חסד“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 16 · confirmed
+- **c58** לפי הביוגרפיה של המוזיאון, אחד מקנאי ירושלים העליב את ר' אריה בפומבי בגלל קרבתו לרב קוק, והוא הבליג.
+  - ציטוט: „כשאחד מקנאי ירושלים פגע בר' אריה לוין והעליבו בפומבי, לא ענהו ר' אריה, אלא הבליג ונשא עלבונו“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 8 · confirmed
+- **c27** גם אסירים שלא היו דתיים השתתפו בתפילת השבת, כי ליבם נשבה בטוב ליבו וצדיקותו.
+  - ציטוט: „גם האסירים שלא היו דתיים היו משתתפים בתפילת השבת, כי ליבם הלך שבי אחר טוב ליבו וצדיקותו“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c62** לפי נכדו, האסירים היהודים, גם חרדים וגם אנטי-דתיים, באו לתפילה לכבודו.
+  - ציטוט: „כל האסירים היהודים היו באים לתפילה לכבודו, גם החרדים“
+  - [ישראל היום – ראיון עם נכד הרב אריה לוין](https://www.israelhayom.co.il/article/666981) · שורה 15 · confirmed
+- **c28** לפי הביוגרפיה של המוזיאון, בזכות יחסו האבהי החזיר ר' אריה למוטב פושעים קשוחים רבים.
+  - ציטוט: „בזכות יחסו האבהי החזיר למוטב פושעים קשוחים רבים“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c39** לפי גאולה כהן, אסירת לח"י, ר' אריה לא הוציא אותם מבין החומות אך הכניס להם את החופש בין החומות.
+  - ציטוט: „הוא פשוט הכניס לנו את החופש אל בין החומות“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 12 · confirmed
+- **c31** גם אחרי יציאת השבת לא חזר הרב הביתה אלא רק לאחר שביקר את המשפחות המודאגות ומסר להן דרישות שלום מיקיריהן.
+  - ציטוט: „מספרים שגם בצאת השבת לא היה הרב חוזר לביתו, אלא רק לאחר שסיים את מסלול ביקורי המשפחות המודאגות ומוסר להן דרישות שלום מיקיריהן“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c34** לפי אתר לח"י, הבריטים לא ידעו שהרב מעביר מכתבים בין האסירים למשפחותיהם ולחברי מחתרת חופשיים.
+  - ציטוט: „The British did not know that the rabbi was also passing letters between the prisoners and their families, as well as free members of the underground.“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 7 · confirmed
+- **c32** בזכות פעילותו הנמרצת של הרב הוקם בכלא מטבח כשר.
+  - ציטוט: „הרב אף דאג לכך שהאסירים היהודים יוכלו לממש בכלא את אמונתם הדתית. בזכות פעילותו הנמרצת הוקם בכלא מטבח כשר“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 12 · confirmed
+- **c33** לפי אתר לח"י, כשמספר האסירים הפוליטיים היהודים גדל, ר' אריה החל במאבק להפרידם מהאסירים הערבים.
+  - ציטוט: „Starting in 5699, as the number of Jewish political prisoners increased, Rabbi Levin began the struggle to separate them from Arab prisoners.“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 6 · confirmed
+- **c40** לפי הביוגרפיה של המוזיאון, הרב ביקר כמה פעמים גם בבית הסוהר לנשים בבית לחם.
+  - ציטוט: „הרב ביקר גם כמה פעמים בבית הסוהר לנשים שבבית לחם“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 12 · confirmed
+- **c64** לפי נכדו, שולמית שמיר שבתה רעב בכלא נשים בבית לחם כדי לראות את בנה.
+  - ציטוט: „פתחה בשביתת רעב והודיעה כי לא תחדול ממנה עד שתראה את בנה“
+  - [כיפה – 57 שנים לפטירתו: על דמותו של הרב אריה לוין](https://www.kipa.co.il/1221902-0) · שורה 6 · confirmed
+- **c65** לפי נכדו, משפחתה של שולמית שמיר פנתה לר' אריה, והוא שוחח עמה והיא חדלה משביתת הרעב.
+  - ציטוט: „ר' אריה, אכן נחפז מיד לבית הסוהר ושוחח עמה ארוכות, לאחר שיחתם, חדלה משביתתה“
+  - [כיפה – 57 שנים לפטירתו: על דמותו של הרב אריה לוין](https://www.kipa.co.il/1221902-0) · שורה 7 · confirmed
+- **c43** לפי הביוגרפיה של המוזיאון, הרב ביקר את החולים בבית החולים למצורעים בטלביה, ושם אמרו לו שזו הפעם הראשונה שמישהו מבקר אותם.
+  - ציטוט: „הרב ביקר את הבן, ושאר החולים אמרו לו שזו פעם ראשונה שמישהו מבקר אותם“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 16 · confirmed
+- **c44** לפי הביוגרפיה של המוזיאון, חותנו של ר' אריה הזעיק אותו בשבת מהכלא לבית החולים שערי חסד, שם מצא את בתו משותקת.
+  - ציטוט: „אסירי המחתרות בכלא בירושלים התעניינו בכל יום לשלומה, ובשבת שלאחר מכן“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c45** לפי הביוגרפיה של המוזיאון, בשבת שלאחר מכן כל אסיר שעלה לתורה הודיע שהוא מנדב שנים מחייו להצלת חיי בתו של הרב.
+  - ציטוט: „כל מי מהאסירים שהיה בבית הכנסת עלה לתורה והודיע שהוא מנדב כך וכך שנים מחייו להצלת חיי בתי“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 10 · confirmed
+- **c46** לפי Jewishmag, הראשון נדב יום מחייו, השני שבוע והשלישי חודש, והשביעי, דב תמרי, שלימים הפך לפרופסור בטכניון, נדב את כל ימיו.
+  - ציטוט: „At last it was the turn of the seventh man, Dov Tamari, who later became a professor at the Technion in Haifa.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 35 · confirmed
+- **c47** לפי Jewishmag, כעבור כמה ימים בריאות בתו של הרב חזרה במלואה, בניגוד לתחזית הרפואית.
+  - ציטוט: „A few days went by, and her health returned completely, in utter contradiction to the medical prognosis“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 38 · confirmed
+- **c49** לפי הביוגרפיה של המוזיאון, יהושע זטלר, מפקד לח"י בירושלים, בא לביתו של ר' אריה ערב ההוצאה להורג ושאל את דעתו על התוכנית.
+  - ציטוט: „הגיע לביתו של ר' אריה ערב ההוצאה להורג ושאל את דעתו ביחס לתוכנית“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c53** ר' אריה השתתף בהלוויית משה ברזני ומאיר פיינשטיין בהר הזיתים, אף שהתנגד למעשיהם.
+  - ציטוט: „למרות התנגדותו למעשה הוא השתתף בהלווייתם בהר הזיתים“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c48** לפי הביוגרפיה של המוזיאון, הרב היה נתון בסערת רגשות אך התנגד במפורש לתוכנית שמשה ומאיר ייקחו את חייהם.
+  - ציטוט: „הרב היה נתון בסערת רגשות, אך התנגד לזה מפורשות“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c54** לפי הביוגרפיה של המוזיאון, ר' אריה שוחח בבית הכלא בעכו עם דב גרונר ושלושת נידוני ליל ההלקאות יום לפני העלאתם לגרדום.
+  - ציטוט: „בשיחה בבית הכלא בעכו עם עולי הגרדום דב גרונר ושלושת נידוני ליל ההלקאות“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c55** לפי הביוגרפיה של המוזיאון, בעקבות בקשת משפחות ר' אריה ערך בביתו במשכנות ישראל את גורל הגר"א לזיהוי חללי הל"ה.
+  - ציטוט: „בעליית הגג שבביתו של הרב לוין בשכונת משכנות ישראל“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c60** לפי Jewishmag, ב-1965, ליום הולדתו ה-80, כיבדו אותו לוחמי מחתרות ותיקים בטקס בחצר הכלא המרכזי.
+  - ציטוט: „In 1965 (5725), Rav Levin was honored at a ceremony assembled by the veteran underground resistance fighters from the Mandate period.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 23 · confirmed
+- **c61** לפי Jewishmag, בטקס ביקש הרב מהנוכחים לספר לילדיהם שהיה יהודי זקן בירושלים שאהב אותם מאוד, ופרץ בבכי.
+  - ציטוט: „Tell your children: There was an old Jew in Jerusalem who loved us so very much!“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 25 · confirmed
+- **c63** לפי נכדו, בין ר' אריה למנחם בגין היה קשר מיוחד.
+  - ציטוט: „בין ר' אריה למנחם בגין, ראש הממשלה המנוח, היה קשר מיוחד“
+  - [ישראל היום – ראיון עם נכד הרב אריה לוין](https://www.israelhayom.co.il/article/666981) · שורה 14 · confirmed
+- **c66** לפי נכדו, ר' אריה ערך את חופתו של יצחק שמיר, לימים מפקד לח"י וראש ממשלה.
+  - ציטוט: „אחר שר' אריה היה זה שאף התכבד לערוך את חופתו של יצחק שמיר“
+  - [כיפה – 57 שנים לפטירתו: על דמותו של הרב אריה לוין](https://www.kipa.co.il/1221902-0) · שורה 7 · confirmed
+- **c67** לפי האנציקלופדיה יודאיקה, ר' אריה סירב לכל כבוד, כולל חירות ירושלים, ולא עבר משכונת משכנות העניה.
+  - ציטוט: „Reb Aryeh refused all honors, including the Freedom of Jerusalem, and never moved out of the poor quarter of Mishkenot in Jerusalem.“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · שורה 8 · confirmed
+- **c70** לפי אתר לח"י, ר' אריה נפטר ב-26 במאי 1969 ונקבר בסנהדריה ליד אשתו.
+  - ציטוט: „He passed away on May 26, 1969 and was buried in the Sanehdria Cemetery, alongside his wife.“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 9 · confirmed
+- **c71** לפי DailyZohar, ר' אריה נולד ב-22 במרץ 1885 ונפטר ב-28 במרץ 1969.
+  - ציטוט: „Rabbi Aryeh Levin, (March 22, 1885 - March 28, 1969), known as Reb Aryeh, was an Orthodox rabbi dubbed the“
+  - [DailyZohar – Rabbi Aryeh Levin](https://dailyzohar.com/tzadikim/323-Rabbi-Aryeh-Levin) · שורה 9 · confirmed
+- **c68** לפי האנציקלופדיה יודאיקה, עשרות אלפים, כולל אישים בולטים, השתתפו בהלוויתו.
+  - ציטוט: „Tens of thousands, including the most notable personalities in the country, attended his funeral.“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · שורה 9 · confirmed
+- **c73** לאחר מותו נקרא על שמו הרחוב שבו התגורר והונפקה לזכרו מדליה על ידי החברה הממשלתית למדליות.
+  - ציטוט: „בקיץ לפני שנה, הנפיקה החברה הממשלתית למדליות מדליה לזכרו“
+  - [ערוץ 7 – הרב אריה לוין](https://www.inn.co.il/news/145148) · שורה 13 · confirmed
+- **c2** המוזיאון שהפיק את הביוגרפיה, מוזיאון אסירי המחתרות בירושלים, פועל במסגרת משרד הביטחון של מדינת ישראל.
+  - ציטוט: „אגף משפחות, הנצחה ומורשת- משרד הביטחון יחידת המורשת והמוזיאונים“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 2 · confirmed
+- **c10** לפי DailyZohar, ב-1925 מונה ר' אריה למשגיח בישיבת עץ חיים כשהרב איסר זלמן מלצר מונה לעמוד בראשה.
+  - ציטוט: „In 1925, Rabbi Isser Zalman Meltzer was appointed to lead the Etz Chaim Yeshiva and Rabbi Aryeh Levin was made the Mashgiach (spiritual advisor).“
+  - [DailyZohar – Rabbi Aryeh Levin](https://dailyzohar.com/tzadikim/323-Rabbi-Aryeh-Levin) · שורה 29 · confirmed
+- **c18** לפי Jewishmag, בשנת 1931 ביקשו השלטונות הבריטיים מהרב הראשי למנות כומר כלא שיבקר את האסירים בשבת, והרב קוק פנה לר' אריה.
+  - ציטוט: „In 1931 the British authorities requested that the Chief Rabbi appoint a prison chaplain who would visit the captives on Shabbos.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 12 · confirmed
+- **c21** לפי אתר לח"י, ר' אריה היה כומר הכלא המרכזי בירושלים, ומאחר שאיש לא רצה בתפקיד, הרב קוק ביקש ממנו והוא הסכים מיד.
+  - ציטוט: „Since no one wanted this role, Rabbi Kook asked Rabbi Levin, who immediately responded in the affirmative.“
+  - [אתר לח"י – Levin, Rabbi Aryeh](https://lehi.org.il/?p=14562) · שורה 6 · confirmed
+- **c15** לפי JTA, ר' אריה מעולם לא מונה רשמית לכומר הכלא, אך הקדיש שלושים שנה מחייו לביקור האסירים ולנחמתם.
+  - ציטוט: „who had never been officially appointed chaplain, but devoted thirty years of his life to visiting the prisoners and comforting them“
+  - [JTA – Prison chaplain under mandatory regime honored by ex-prisoners](https://www.jta.org/archive/prison-chaplain-under-mandatory-regime-honored-by-ex-prisoners) · שורה 3 · confirmed
+- **c51** לפי האנציקלופדיה יודאיקה, ר' אריה ראה בייעודו המיוחד לטפל באסירים פוליטיים יהודים, בעיקר הנידונים למוות, ולהתלוות אליהם ברגעיהם האחרונים.
+  - ציטוט: „acting as a go-between between them and their families and accompanying them in their last moments.“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · שורה 8 · confirmed
+- **c50** לפי הביוגרפיה של המוזיאון, מתוך תפיסתו לא היה לר' אריה טעם להיות עם משה ומאיר ברגעי חייהם האחרונים.
+  - ציטוט: „ולכן לא היה טעם שיהיה איתם ברגעי חייהם האחרונים“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · שורה 14 · confirmed
+- **c72** לפי ערוץ 7, ר' אריה נפטר בתשיעי בניסן.
+  - ציטוט: „שנפטר בט' בניסן, לפני 37 שנה“
+  - [ערוץ 7 – הרב אריה לוין](https://www.inn.co.il/news/145148) · שורה 2 · confirmed
+- **c78** במשך 25 שנה הוא בא לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר.
+  - ציטוט: „Every Shabbat and Yom Tov morning, regardless of heat or cold, he would walk to the prison to daven with them.“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/) · שורה 22 · confirmed
+- **c79** במשך 25 שנה הוא בא לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר.
+  - ציטוט: „for his 25 years of visiting Jewish inmates“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://www.hidabroot.com/article/9684) · שורה 12 · confirmed
+- **c80** במשך 25 שנה הוא בא לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר.
+  - ציטוט: „Rav Aryeh accepted, on the condition that he would not receive any compensation for his time.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 5 · confirmed
+- **c81** איפה: הכלא המרכזי הבריטי, מגרש הרוסים, ירושלים
+  - ציטוט: „When the British captured Palestine from the Ottoman's in 1917, they converted the Russian Compound in downtown Jerusalem into an administrative headquarters, and part of it became a central prison.“
+  - [iTravelJerusalem: Museum of Underground Prisoners](https://www.itraveljerusalem.com/ent/museum-of-underground-prisoners/) · שורה 2 · confirmed
+- **c82** כמה זמן: כ-25 שנה, בכל שבת וחג
+  - ציטוט: „for his 25 years of visiting Jewish inmates“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://www.hidabroot.com/article/9684) · שורה 12 · confirmed
+- **c83** כמה זמן: כ-25 שנה, בכל שבת וחג
+  - ציטוט: „Every Shabbat and Yom Tov morning, regardless of heat or cold, he would walk to the prison to daven with them.“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/) · שורה 22 · confirmed
+- **c84** שכר: ללא שכר
+  - ציטוט: „Rav Aryeh accepted, on the condition that he would not receive any compensation for his time.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 5 · confirmed
+- **c85** במשך 25 שנה בא הרב לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר או משכורת.
+  - ציטוט: „את הכינוי 'רב האסירים' קיבל לאחר שבמשך 25 שנים נהג לבקר בבתי הכלא אצל האסירים היהודיים.“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 15 · confirmed
+- **c86** במשך 25 שנה בא הרב לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר או משכורת.
+  - ציטוט: „Every Shabbat and Yom Tov morning, regardless of heat or cold, he would walk to the prison to daven with them.“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/) · שורה 22 · confirmed
+- **c87** במשך 25 שנה בא הרב לכלא בכל שבת וחג, בכל מזג אוויר, ללא שכר או משכורת.
+  - ציטוט: „Rav Aryeh accepted, on the condition that he would not receive any compensation for his time.“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · שורה 5 · confirmed
+- **c88** גם אחרי צאת השבת הרב לא חזר הביתה, עד שביקר את המשפחות המודאגות ומסר להן דרישות שלום מיקיריהן.
+  - ציטוט: „From the prison he would hurry to the families of various prisoners to bring them news of their loved ones.“
+  - [Melava Malka Stories: All About Rabbi Aryeh Levin](https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/) · שורה 22 · confirmed
+- **c90** בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.
+  - ציטוט: „The night before their scheduled execution, Rav Yaakov Goldman came to comfort the young fighters.“
+  - [Vision Magazine: A Grenade Between Two Hearts](https://visionmag.org/?p=8453) · שורה 25 · confirmed
+- **c91** בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.
+  - ציטוט: „After many hours together, Rav Goldman insisted that he return the following day to be present at their execution.“
+  - [Vision Magazine: A Grenade Between Two Hearts](https://visionmag.org/?p=8453) · שורה 26 · confirmed
+- **c-aud-20261127-1** לפי Jewishmag, בשבת אחת, כשקרא בתורה עם האסירים, קראו לו לצאת, ובשער הכלא חיכה לו חתנו. הם הלכו ברגל לשכונת שערי חסד, שבה גרה בתו הנשואה, ושם נודע לו שהיא משותקת.
+  - ציטוט: „he saw his son-in-law waiting for him at the prison entrance“
+  - [Jewishmag – Arye Levin, Father of the Jewish Prisoners](https://jewishmag.com/18mag/levin/levin.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** כבר עשר שנים קודם לכן, באפריל 1955, לפי JTA, הוגשה לרב מגילה לכבודו, חתומה בידי כ-1,000 אסירים לשעבר של הבריטים מימי המנדט, במפגש מחודש של האסירים לשעבר שנערך בכלא המרכזי לשעבר.
+  - ציטוט: „signed by some 1,000 former prisoners of the British during the Mandate days“
+  - [JTA – Prison chaplain under mandatory regime honored by ex-prisoners](https://www.jta.org/archive/prison-chaplain-under-mandatory-regime-honored-by-ex-prisoners) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** האנציקלופדיה יודאיקה: באורלה שליד גרודנו
+  - ציטוט: „Aryeh Levin was born in Orla, near Grodno“
+  - [Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אתר לח"י, ר' אריה נישא בשנת תרס"ה לצפורה חנה, בתו של הרב שפירא מקובנה. לפי הביוגרפיה של המוזיאון, ארבעה מ-11 ילדיו מתו בעודם קטנים.
+  - ציטוט: „ילדיו מתו בעודם“
+  - [מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין](https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf) · audit 2026-11-27 · confirmed
+- **c202611275** הרב אריה לייב לוין היה תלמיד חכם וצדיק ירושלמי נודע, שהתפרסם בעיקר בזכות פעולות החסד הרבות שעשה.
+  - ציטוט: „רבי אריה היה תלמיד חכם וצדיק ירושלמי נודע“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 10 · confirmed
+- **c202611276** הרב אריה לייב לוין היה תלמיד חכם וצדיק ירושלמי נודע, שהתפרסם בעיקר בזכות פעולות החסד הרבות שעשה.
+  - ציטוט: „שהתפרסם בעיקר בזכות ליבו הרחום ופעולות החסד הרבות שעשה“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 10 · confirmed
+- **c202611277** בתקופת המנדט הבריטי הוא הלך לבקר אסירים יהודים בבתי הכלא, ובהם אסירי המחתרות.
+  - ציטוט: „בתקופת המנדט הגיע לבקר את אסירי המחתרות, לעודד את רוחם ולכתוב למענם מכתבים ופניות.“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 15 · confirmed
+- **c202611278** בתקופת המנדט הבריטי הוא הלך לבקר אסירים יהודים בבתי הכלא, ובהם אסירי המחתרות.
+  - ציטוט: „מפני שהיה נוהג במשך כעשרים וחמש שנה ללכת לאסירים בבתי הכלא“
+  - [ערוץ 7 – הרב אריה לוין](https://www.inn.co.il/news/145148) · שורה 9 · confirmed
+- **c202611279** מי: צדיק ירושלמי, תלמיד חכם
+  - ציטוט: „רבי אריה היה תלמיד חכם וצדיק ירושלמי נודע“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 10 · confirmed
+- **c202611280** כמה זמן: כ-25 שנה, בכל שבת וחג
+  - ציטוט: „גם בשבתות וחגים נהג ללכת רגלית אל בית הכלא לבקר את האסירים.“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 15 · confirmed
+- **c202611281** כמה זמן: כ-25 שנה, בכל שבת וחג
+  - ציטוט: „במשך 25 שנים נהג לבקר בבתי הכלא אצל האסירים היהודיים“
+  - [הידברות: דמויות ביהדות (הרב אריה לוין)](https://www.hidabroot.org/article/210192) · שורה 15 · confirmed
+
+## מקורות (14)
+
+- **src2** Jewishmag – Arye Levin, Father of the Jewish Prisoners · press · https://jewishmag.com/18mag/levin/levin.htm
+- **src3** מוזיאון אסירי המחתרות, משרד הביטחון – ביוגרפיה של הרב אריה לוין · official · https://museums.mod.gov.il:443/sites/Jerusalem/Documents/arie%20levin.pdf
+- **src5** JTA – Prison chaplain under mandatory regime honored by ex-prisoners · press · https://www.jta.org/archive/prison-chaplain-under-mandatory-regime-honored-by-ex-prisoners
+- **src6** DailyZohar – Rabbi Aryeh Levin · press · https://dailyzohar.com/tzadikim/323-Rabbi-Aryeh-Levin
+- **src7** Encyclopedia.com – Levin, Aryeh (Encyclopaedia Judaica) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levin-aryeh
+- **src8** אתר לח"י – Levin, Rabbi Aryeh · organisation · https://lehi.org.il/?p=14562
+- **src9** ישראל היום – ראיון עם נכד הרב אריה לוין · press · https://www.israelhayom.co.il/article/666981
+- **src10** כיפה – 57 שנים לפטירתו: על דמותו של הרב אריה לוין · press · https://www.kipa.co.il/1221902-0
+- **src11** ערוץ 7 – הרב אריה לוין · press · https://www.inn.co.il/news/145148
+- **src12** Melava Malka Stories: All About Rabbi Aryeh Levin · other · https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/
+- **src13** Melava Malka Stories: All About Rabbi Aryeh Levin · other · https://www.hidabroot.com/article/9684
+- **src14** iTravelJerusalem: Museum of Underground Prisoners · other · https://www.itraveljerusalem.com/ent/museum-of-underground-prisoners/
+- **src15** הידברות: דמויות ביהדות (הרב אריה לוין) · press · https://www.hidabroot.org/article/210192
+- **src16** Vision Magazine: A Grenade Between Two Hearts · press · https://visionmag.org/?p=8453
+
+## תמונות (20)
+
+- **m1** פתח בית בסמטה ירושלמית, ולצדו שלט כחול של מועצה לשימור אתרים; לפי תיאור הקובץ זה ביתו של הרב אריה לוין.
+  - מקור: https://commons.wikimedia.org/wiki/File:130691_jerusalem_-_house_of_rabbi_aryeh_levin_-_rabbi_of_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m2** שלט כחול 'בית הרב אריה לוין זצ"ל', שמספר בין היתר שבתקופת המנדט הלך הרב בשבתות לבקר את אסירי המחתרות בבית הכלא.
+  - מקור: https://commons.wikimedia.org/wiki/File:130690_jerusalem_-_house_of_rabbi_aryeh_levin_-_rabbi_of_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m3** דלת מסורגת וחלון תריסים בבית אבן, ומעליהם שלט הרחוב 'רבי אריה'; לפי תיאור הקובץ זה ביתו של הרב אריה לוין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rabbi_Aryeh_Levin%27s_House_P2080019.JPG · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m4** מצבת קברו של הרב אריה לוין בבית הקברות סנהדריה, מכוסה באבנים ובפתקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_rav_Aryeh_01.JPG · Wikimedia Commons · קרדיט: Bachrach44 · רישיון: CC BY-SA 3.0
+- **m5** קברי הרב אריה לוין ואשתו זה לצד זה בבית הקברות סנהדריה, מכוסים באבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_rav_Aryeh_and_wife.JPG · Wikimedia Commons · קרדיט: Bachrach44 · רישיון: CC BY-SA 3.0
+- **m6** תצלום שחור-לבן של הרב אריה לוין, 'אבי האסירים', יושב לצד שמחה הולצברג, 'אבי הפצועים'.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A2%D7%9D_%D7%A8_%D7%90%D7%A8%D7%99%D7%94_%D7%9C%D7%95%D7%99%D7%9F.jpg · Wikimedia Commons · קרדיט: נווהשאנן · רישיון: Public domain
+- **m14** סמטת אבן עם קשת בנחלאות, ירושלים, ברחוב רבי אריה לוין
+  - מקור: https://commons.wikimedia.org/wiki/File:130677_jerusalem-nahlaot_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m16** סמטה צרה עם קשת אבן ברחוב רבי אריה לוין, נחלאות
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Nahlaot_P1060249.JPG · Wikimedia Commons · קרדיט: Utilisateur:Djampa · רישיון: CC BY-SA 4.0
+- **m17** שלט הרחוב 'אריה לוין 9' בנחלאות, ירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Nahlaot_P1060257.JPG · Wikimedia Commons · קרדיט: Utilisateur:Djampa · רישיון: CC BY-SA 4.0
+- **m18** שער אבן וקשת בכניסה לחצר ברחוב רבי אריה לוין 9, נחלאות, בתצלום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:May_Michaely%2C_9_Rabbi_Aryeh_Levin_street%2C_Nahlaot%2C_Jerusalem.jpg · Wikimedia Commons · קרדיט: May Michaely · רישיון: CC BY 4.0
+- **m20** סמטה ומרפסות מסורתיות בנחלאות, ירושלים, ובה עוברים אנשים
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_29902_Cities_in_Israel.JPG · Wikimedia Commons · קרדיט: נויפלד שמעון · רישיון: CC BY 2.5
+- **m21** שלט תיעוד על אכסניית הגברים הרוסית 'חצר אליזבת' במגרש הרוסים, ירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:A_memorial_plaque_to_Elizabeth%27s_hostel_building_for_men_in_the_Russian_compound_in_Jerusalem.jpg · Wikimedia Commons · קרדיט: Korenn · רישיון: CC BY-SA 4.0
+- **m22** בניין המטה של משטרת החקירות הבריטית בירושלים אחרי פיצוץ, 1945–1947
+  - מקור: https://commons.wikimedia.org/wiki/File:British_Forces_in_the_Middle_East%2C_1945-1947_E31604.jpg · Wikimedia Commons · קרדיט: No 1 Army Film &amp; Photographic Unit, Gregory R W (Sergeant) · רישיון: Public domain
+- **m23** קתדרלת השילוש הקדוש במגרש הרוסים, ירושלים, בתצלום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Russian_Compound_by_ArmAg_%285%29.jpg · Wikimedia Commons · קרדיט: Armineaghayan · רישיון: CC BY-SA 4.0
+- **m24** מגרש הרוסים בירושלים בשלג: חומה וגדר, ומאחוריהן קתדרלת השילוש הקדוש
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%91%D7%A0%D7%99%D7%9D_%D7%A8%D7%95%D7%A1%D7%99%D7%9D_%D7%95%D7%94%D7%9B%D7%A0%D7%A1%D7%99%D7%99%D7%94_%D7%91%D7%9E%D7%92%D7%A8%D7%A9_%D7%94%D7%A8%D7%95%D7%A1%D7%99%D7%9D.jpg · Wikimedia Commons · קרדיט: Yehuda asulin · רישיון: CC BY-SA 3.0
+- **m25** רחוב במגרש הרוסים בירושלים, ובקצהו קתדרלת השילוש הקדוש
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem._DSC06538_%2828077457732%29.jpg · Wikimedia Commons · קרדיט: eugene_o · רישיון: CC BY 2.0
+- **m26** שער הכניסה למגרש הרוסים בירושלים, ומאחוריו הקתדרלה
+  - מקור: https://commons.wikimedia.org/wiki/File:JerusalemMunicipalityP4190045.JPG · Wikimedia Commons · קרדיט: Deror · רישיון: Attribution
+- **m27** אכסניית הנשים במגרש הרוסים, ירושלים, שלימים שימשה בית הכלא המרכזי
+  - מקור: https://commons.wikimedia.org/wiki/File:Russian_Compound%2C_Jerusalem%2C_Israel_%D7%90%D7%9B%D7%A1%D7%A0%D7%99%D7%99%D7%AA_%D7%94%D7%A0%D7%A9%D7%99%D7%9D_%D7%95%D7%90%D7%97%D7%9B_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%9C%D7%90_%D7%94%D7%9E%D7%A8%D7%9B%D7%96%D7%99%2C_%D7%9E%D7%92%D7%A8%D7%A9_%D7%94%D7%A8%D7%95%D7%A1%D7%99%D7%9D%2C_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_panoramio.jpg · Wikimedia Commons · קרדיט: ekeidar · רישיון: CC BY-SA 3.0
+- **m28** רכב משוריין מוצג בחצר ליד אכסניית הנשים ובית הכלא המרכזי לשעבר, מגרש הרוסים
+  - מקור: https://commons.wikimedia.org/wiki/File:Women%27s_Hostel_and_Ex-Central_Prison%2C_Russian_Compound%2C_Jerusalem%2C_Israel_%D7%90%D7%9B%D7%A1%D7%A0%D7%99%D7%99%D7%AA_%D7%94%D7%A0%D7%A9%D7%99%D7%9D_%D7%95%D7%90%D7%97%D7%9B_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%9C%D7%90_%D7%94%D7%9E%D7%A8%D7%9B%D7%96%D7%99%2C_%D7%9E%D7%92%D7%A8%D7%A9_%D7%94%D7%A8%D7%95%D7%A1%D7%99%D7%9D%2C_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_panoramio.jpg · Wikimedia Commons · קרדיט: ekeidar · רישיון: CC BY-SA 3.0
+- **m29** רישום של חצר אליזבת במגרש הרוסים, ירושלים, שבתקופת המנדט שימשה את המשטרה
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%95%D0%BB%D0%B8%D0%B7%D0%B0%D0%B2%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9F%D0%BE%D0%B4%D0%B2%D0%BE%D1%80%D1%8C%D1%8F_%D0%B2_%D0%98%D0%B5%D1%80%D1%83%D1%81%D0%B0%D0%BB%D0%B8%D0%BC%D0%B5%2C_%D1%80%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA.jpg · Wikimedia Commons · קרדיט: Alx. Morozov · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m7** הרצאה של מכון ז'בוטינסקי בהשתתפות מנהל מוזיאון אסירי המחתרות יורם תמיר ונכדו של הרב, על דרכו של 'אבי האסירים'. · https://www.youtube.com/watch?v=AF2U9Zat2PU · מכון ז'בוטינסקי בישראל Jabotinsky Institute in Israel
+- **m8** סרטון על הקשר בין הרב אריה לוין, 'אבי האסירים', לבין אסירי המחתרות. · https://www.youtube.com/watch?v=p3gH__r5CKg · YouTube
+- **m9** חבר הכנסת משה אבוטבול מספר בכנסת סיפור על 'אבי האסירים', הרב אריה לוין. · https://www.youtube.com/watch?v=99VkqM_GNsk · ח״כ משה אבוטבול ש״ס - סגן שר החקלאות
+- **m10** ערב זיכרון ל'אבי האסירים' הרב אריה לוין במלאות 55 שנה לפטירתו. · https://www.youtube.com/watch?v=g7bLJeQEFCE · YouTube
+- **m11** סרטון על הרב אריה לוין, 'אבי האסירים' והצדיק של ירושלים. · https://www.youtube.com/watch?v=wcJxuOK2dE4 · YouTube
+
+## מחלוקות (7)
+
+- היכן נולד ר' אריה?
+  - האנציקלופדיה יודאיקה: באורלה שליד גרודנו ‹c3, c-aud-20261127-3›
+  - הביוגרפיה של המוזיאון: בפולין ‹c5›
+- מאיזו שנה שימש משגיח בעץ חיים?
+  - הביוגרפיה של המוזיאון: משנת 1917 ‹c8›
+  - האנציקלופדיה יודאיקה: מ-1915 ‹c9›
+  - DailyZohar: מ-1925, כשהרב איסר זלמן מלצר מונה לעמוד בראש הישיבה ‹c10›
+- איך התחילו הביקורים בכלא?
+  - נכדו: הוא שמע ששני בחורים מישיבת מרכז הרב נכלאו והלך לבקרם ‹c19›
+  - הביוגרפיה של המוזיאון: אחרי פנייה לרבנות הראשית, הרב קוק המליץ עליו ‹c14›
+  - Jewishmag: ב-1931 ביקשו הבריטים מהרב הראשי למנות כומר כלא, והרב קוק פנה לר' אריה ‹c18›
+  - אתר לח"י: איש לא רצה בתפקיד, הרב קוק ביקש ממנו והוא הסכים מיד ‹c21›
+- האם מונה רשמית לכומר הכלא?
+  - JTA: הוא מעולם לא מונה רשמית ‹c15›
+  - DailyZohar: ב-1931 מינה אותו הרב קוק לכומר היהודי הרשמי, אחרי שמילא את התפקיד באופן לא רשמי מ-1927 ‹c16›
+- כמה זמן נדבו האסירים מחייהם?
+  - הביוגרפיה של המוזיאון: כל אסיר שעלה לתורה נדב שנים מחייו ‹c45›
+  - Jewishmag: הראשון נדב יום, השני שבוע, השלישי חודש, והשביעי, דב תמרי, את כל ימיו ‹c46›
+- האם ליווה את הנידונים למוות ברגעיהם האחרונים?
+  - לפי האנציקלופדיה יודאיקה, ר' אריה ראה את ייעודו המיוחד בדאגה לצורכי האסירים הפוליטיים היהודים שכלא שלטון המנדט הבריטי, ובמיוחד לנידונים למוות: הוא תיווך בינם לבין משפחותיהם וליווה אותם ברגעיהם האחרונים. ‹c51›
+  - הביוגרפיה של המוזיאון: מתוך תפיסתו, לא היה לו טעם להיות עם משה ומאיר ברגעי חייהם האחרונים ‹c50›
+- מתי נפטר?
+  - DailyZohar: ב-28 במרץ 1969 ‹c71›
+  - לפי ערוץ 7, ר' אריה נפטר בט' בניסן. ‹c72›
+
+## מה לא נמצא
+
+- לפי אתר לח"י, ר' אריה הצליח במאבק להפריד בין האסירים הפוליטיים היהודים לאסירים הערבים, ולאחר מכן ביקש מטבח כשר נפרד.
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- בחילוץ: 3 מתוך 77 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: תאריך פטירה: בדרך כלל 1969; Jewish Press מציין 1971; אתר לח"י מציין 26.5.1969, ואילו ויקיפדיה מציינת 28.3.1969
+- מחלוקת שנרשמה במחקר: רבים מהסיפורים מבוססים על ספרי שמחה רז, על משפחה ותלמידים, ולא על מחקר היסטורי עצמאי
+- מחלוקת שנרשמה במחקר: התאריך המדויק של כל ביקור במגרש הרוסים לא נמצא; לא ברור מתי בדיוק החל תפקידו הרשמי (1927 באופן לא רשמי, 1931 מינוי רשמי)

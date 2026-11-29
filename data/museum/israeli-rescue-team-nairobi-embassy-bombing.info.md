@@ -1,0 +1,297 @@
+# דף מידע: חילוץ הלכודים מההריסות ליד שגרירות ארה"ב בניירובי
+
+`israeli-rescue-team-nairobi-embassy-bombing` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (64)
+
+- **c6** אנשי היחידה מגויסים מכל זרועות הצבא בשנה האחרונה של שירותם הסדיר בן שלוש השנים, ומתאמנים באתרי אסון מדומים.
+  - ציטוט: „They are recruited from all branches of the armed forces during the last year of their three-year compulsory service and trained on simulated disaster sites.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 17 · confirmed
+- **c45** ב-2006, לפי ג'רוזלם פוסט, צוין ששיגרה ישראל לניירובי ב-1998 צוות דומה של יחידת ההצלה של פיקוד העורף אחרי הפיצוץ בשגרירות ארה"ב.
+  - ציטוט: „Israel dispatched a similar team from the Home Front's rescue unit to Nairobi in 1998 after the terrorist bombing there of the US embassy.“
+  - [Jerusalem Post, IDF sends rescue team to Kenya](https://jpost.com/Israel/IDF-sends-rescue-team-to-Kenya) · שורה 19 · confirmed
+- **c2** ביום שישי אחר הצהריים, שעות ספורות אחרי הפיצוצים בשגרירויות ארה"ב בקניה ובטנזניה, קיבל סמל ראשון אילן קרייטון את הקריאה שציפה לה.
+  - ציטוט: „On Friday afternoon, just a few hours after two horrific explosions rocked the American embassies in Kenya and Tanzania, First Sgt. Ilan Cryton received the call he had been expecting.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 2 · confirmed
+- **c4** לפי JTA, עד שבת בבוקר הגיעו לניירובי קרייטון ו-150 חיילים, רופאים ומומחי חילוץ וטראומה ישראלים נוספים, והמהרו לאתר הפיצוץ.
+  - ציטוט: „By Saturday morning, Cryton and 150 other Israeli soldiers, physicians and rescue and trauma specialists arrived in Nairobi, the Kenyan capital, and rushed to the bomb site.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 4 · confirmed
+- **c1** לפי CBS News, לאחר הפצצת שגרירות ארה"ב בקניה הגיעה מישראל אחת מהסיוע הראשון, והיא בעלת הברית האמריקנית הקרובה ביותר גיאוגרפית שהייתה מסוגלת לסייע.
+  - ציטוט: „After the bombing of the American embassy in Kenya, among the first assistance came from Israel, geographically the closest American ally able to help.“
+  - [CBS News, A Bond Forged By Bombs](https://www.cbsnews.com/news/a-bond-forged-by-bombs) · שורה 1 · confirmed
+- **c8** כלבי גישוש ישראליים, שענדו תגי בד עם מגן דוד, גילו קנייתי חי מתחת להריסות.
+  - ציטוט: „Israeli sniffer dogs, wearing Star of David cloth tags, discovered a Kenyan man alive under the rubble.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 5 · confirmed
+- **c9** לפי JTA, אחרי כמה שעות חפירה הישראלים הוציאו את סמי נגנגה ממשרד בקומת הקרקע של גייטווי האוס, הסמוך לשגרירות.
+  - ציטוט: „After several hours of digging, the Israelis brought out Sammy Nganga from a first-floor office of Gateway House neighboring the embassy“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 5 · confirmed
+- **c17** לפי CBS News, ביום ראשון חולצו על ידי צוות חיפוש ישראלי אם ובנה מקומה גבוהה בבניין בן 22 קומות ליד שגרירות ניירובי.
+  - ציטוט: „An Israeli search team rescued a mother and her son from an upper floor in a 22-story building near the Nairobi embassy.“
+  - [CBS News, FBI seeks clues in embassy rubble](https://www.cbsnews.com/news/fbi-seeks-clues-in-embassy-rubble) · שורה 1 · confirmed
+- **c37** לפי מחלקת המדינה האמריקנית, ב-7 באוגוסט 1998 בשעה 10:30 התפוצצו משאיות תופת בשגרירויות ארה"ב בקניה ובטנזניה, ויותר מ-200 בני אדם נהרגו ויותר מ-4,000 נפצעו.
+  - ציטוט: „On August 7, 1998, at 10:30 am, truck bombs exploded at U.S. embassies in Kenya and Tanzania, killing more than 200 people and wounding more than 4,000.“
+  - [US State Department, The August 7, 1998 East Africa Embassy Bombings](https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings) · שורה 3 · confirmed
+- **c5** לפי ה-Jewish Journal (אוגוסט 1998), רוב 170 הקצינים והחיילים המיומנים שטסו לניירובי תוך 24 שעות מהפיצוץ הם אנשי מילואים.
+  - ציטוט: „most of the 170 skilled officers and men who flew to the Kenyan capital within 24 hours of the explosion that wrecked the U.S. Embassy are reservists“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 17 · confirmed
+- **c34** אהוד ברק, בזמן הכתבה ראש האופוזיציה מטעם העבודה, פיקד על כוח התמיכה בניירובי.
+  - ציטוט: „Ehud Barak, now leader of the Labor opposition, commanded the Nairobi backup group.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 23 · confirmed
+- **c38** לפי מחלקת המדינה, בשגרירות ארה"ב בניירובי נהרגו כ-212 בני אדם ונפצעו כ-4,000.
+  - ציטוט: „At the U.S. Embassy in Nairobi, Kenya, approximately 212 people were killed and an estimated 4,000 wounded.“
+  - [US State Department, The August 7, 1998 East Africa Embassy Bombings](https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings) · שורה 4 · confirmed
+- **c52** לפי מחלקת המדינה, בשגרירות ארה"ב בדאר א-סלאם שבטנזניה נהרגו 11 בני אדם ונפצעו יותר מ-85.
+  - ציטוט: „At the U.S. Embassy in Dar es Salaam, Tanzania, 11 people were killed and over 85 people injured.“
+  - [US State Department, The August 7, 1998 East Africa Embassy Bombings](https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings) · שורה 4 · confirmed
+- **c40** לפי מחלקת המדינה, בגלל ההרס והבלבול מגיבים מקומיים ראשונים לא הצליחו להגיע מיד לאתר השגרירות שהופצצה בניירובי.
+  - ציטוט: „Due to the destruction and confusion, local first responders were not able to immediately access the bombed embassy site in Nairobi.“
+  - [US State Department, The August 7, 1998 East Africa Embassy Bombings](https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings) · שורה 22 · confirmed
+- **c43** לפי CBS News, קבוצה שנקראת "הצבא האיסלאמי לשחרור המקומות הקדושים" לקחה אחריות על הפיגועים, ולסוכני מודיעין ישראלים אין היכרות איתה.
+  - ציטוט: „the group which has claimed responsibility -- the self styled Islamic Army for the Liberation of Holy Places“
+  - [CBS News, A Bond Forged By Bombs](https://www.cbsnews.com/news/a-bond-forged-by-bombs) · שורה 5 · confirmed
+- **c53** בנובמבר 1998 האשימה ארה"ב את אוסאמה בן לאדן ו-21 חברי אל-קאעדה אחרים בפיגועים ובקשירת קשר לפיגועים נוספים.
+  - ציטוט: „In November 1998, the United States indicted Osama bin Laden and 21 other members of the al-Qaeda terrorist group for the bombings and conspiring to commit other acts of terrorism.“
+  - [US State Department, The August 7, 1998 East Africa Embassy Bombings](https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings) · שורה 6 · confirmed
+- **c30** קניה הצטרפה לרוב מדינות אפריקה בניתוק יחסים דיפלומטיים עם ישראל אחרי שישראל פלשה למצרים במלחמת יום הכיפורים ב-1973.
+  - ציטוט: „Kenya joined most African states in cutting diplomatic relations with Israel after it invaded Egypt, a fellow African country, during the 1973 Yom Kippur War.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 22 · confirmed
+- **c31** קניה שמרה על קשרים כלכליים הדוקים עם המדינה היהודית (ישראל).
+  - ציטוט: „But Kenya maintained close economic links with the Jewish state.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 22 · confirmed
+- **c32** מאות מומחים ישראלים עבדו בקניה בפרויקטי פיתוח תעשייתיים וחקלאיים.
+  - ציטוט: „Hundreds of Israeli specialists worked on industrial and agricultural development projects there.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 22 · confirmed
+- **c33** ביולי 1976 איפשרה קניה בחשאי למטוסי תובלה ישראליים לתדלק בניירובי אחרי חילוץ החטופים באנטבה.
+  - ציטוט: „In July 1976, Kenya secretly allowed Israeli transport planes to refuel in Nairobi after their epic rescue of hijacked airline passengers from neighboring Entebbe.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 23 · confirmed
+- **c29** לפי ה-Jewish Journal, בכירים במשרד הביטחון בתל אביב הגדירו את משימת ניירובי חוב כבוד.
+  - ציטוט: „Defense Ministry officials in Tel Aviv hailed the Nairobi mission as a debt of honor.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 22 · confirmed
+- **c3** קרייטון סיפר שהיו לו שעתיים להתכונן, ושמזלו שהוא גר קרוב לבסיס.
+  - ציטוט: „I had two hours to get ready, but luckily I live close to the base.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 3 · confirmed
+- **c7** הישראלים השתמשו בציוד שהביאו מישראל, ובמקרים מסוימים בידיים חשופות, והצטרפו לחיילים קנייתים בחיפוש אחר לכודים.
+  - ציטוט: „Using machinery they had brought from Israel, and in some cases their bare hands, the Israelis joined Kenyan soldiers“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 5 · confirmed
+- **c20** בניירובי השתמשו המחלצים הישראלים במנוף בגובה 150 רגל, במקדחות ובמבערי ריתוך כדי לסרוק את ההריסות.
+  - ציטוט: „In the Nairobi disaster, Israeli rescuers used a 150-foot crane, drills and blowtorches to scour the wreckage looking for survivors.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 13 · confirmed
+- **c19** קרייטון סיפר שהוא וצוות קטן עלו במדרגות חירום של בניין שפנימו נהרס כליל.
+  - ציטוט: „Recalling how he and a small team of soldiers climbed the emergency stairs of a building whose interior had been completely blown out“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 6 · confirmed
+- **c13** מפקד הצוות התעקש שיעבדו רק מהצד וממעל, מחשש שמיהור ההצלה יפיל טונות של הריסות על המחולץ ועל המחלצים.
+  - ציטוט: „Their commander insisted that they work only from the side and above.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 19 · confirmed
+- **c35** לפי ה-Jewish Journal, אנשי הצוות ציפו להוציא יותר מתים מחיים.
+  - ציטוט: „They expect to bring out more dead than alive.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 24 · confirmed
+- **c49** לפי CBS News, 64 מומחים ממחלקת הכבאות של מחוז פיירפקס בווירג'יניה הובאו לבצע חיפוש בניירובי.
+  - ציטוט: „Sixty-four specialists from Virginia's Fairfax County Fire Department brought in to do the job“
+  - [CBS News, FBI seeks clues in embassy rubble](https://www.cbsnews.com/news/fbi-seeks-clues-in-embassy-rubble) · שורה 4 · confirmed
+- **c14** הניצול, סמי נגאנה לפי ה-Jewish Journal, סבל כאב כה רב עד שהתחנן בפני הישראלים שיניחו לו למות.
+  - ציטוט: „During that first rescue, the survivor, Sammy Ngana, was suffering so much pain that he begged the Israelis to let him die.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 25 · confirmed
+- **c10** גיל וינר הוא החייל שגרר החוצה את הניצול הראשון מפיצוץ ניירובי שנחלץ בידי חוליית הכלבים הישראלית, בסוף השבוע שקדם לכתבה.
+  - ציטוט: „Gil Wiener, the husky soldier who dragged out the first survivor of the Nairobi bombing to be saved by the Israeli dog squad last weekend“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 16 · confirmed
+- **c12** וינר וצוותו שמרו על הניצול הקנייתי בשיחה במשך שש שעות עד שחילצו אותו ממלכודת הפלדה והבטון.
+  - ציטוט: „Gil Wiener and his team kept their Kenyan survivor talking for six hours before they got him out of his steel-and-concrete trap.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 19 · confirmed
+- **c15** סגן נחום נשר, רופא וחבר בצוות, אמר לניצול שהוא לא ייתן לו למות.
+  - ציטוט: „said Lt. Nahum Nesher, one of the team“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 25 · confirmed
+- **c18** לפי CBS News, הישראלים שעבדו על ההריסות ליד השגרירות הוציאו גם גופות של קורבנות קנייתים של פצצה שכוונה לאמריקנים.
+  - ציטוט: „every time the Israelis working on the ruins next door pull out the body of a Kenyan victim of a bomb aimed at Americans“
+  - [CBS News, FBI seeks clues in embassy rubble](https://www.cbsnews.com/news/fbi-seeks-clues-in-embassy-rubble) · שורה 12 · confirmed
+- **c44** קרייטון אמר שהוא רואה הבזקים של גופות וחלקי גופות, אך גם גאה ביחידתו.
+  - ציטוט: „I see flashes of bodies and body parts“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 22 · confirmed
+- **c16** כשהקהל בניירובי שיבח את גיל וינר במוצאי שבת, הוא מחה ואמר שהוא לא גיבור.
+  - ציטוט: „When the Nairobi crowd lauded Gil Wiener on Saturday night, he remonstrated“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 25 · confirmed
+- **c41** לפי CBS News, כשהצוות הישראלי חזר לתל אביב ב-13 באוגוסט, ראש הממשלה נתניהו הציע שנוצרה כעת קשר בין קורבנות.
+  - ציטוט: „when the Israeli team returned to Tel Aviv Aug. 13, Prime Minister Netanyahu suggested there was now a bonding of victims.“
+  - [CBS News, A Bond Forged By Bombs](https://www.cbsnews.com/news/a-bond-forged-by-bombs) · שורה 3 · confirmed
+- **c42** נתניהו אמר: "אנחנו נלחמים בקרב משותף נגד הטרור הבינלאומי".
+  - ציטוט: „We're fighting a common battle against international terrorism“
+  - [CBS News, A Bond Forged By Bombs](https://www.cbsnews.com/news/a-bond-forged-by-bombs) · שורה 4 · confirmed
+- **c46** JTA דיווחה בכתבה ללא תאריך בארכיון שישראל עוזרת לקניה לבנות מרכז תגובה לאסונות.
+  - ציטוט: „Israel is helping Kenya build a disaster response center.“
+  - [JTA, Israel is helping Kenya build a disaster response](https://www.jta.org/archive/israel-is-helping-kenya-build-a-disaster-response) · שורה 2 · confirmed
+- **c47** שגריר ישראל בקניה, עמנואל סרי, הודיע על כך בניירובי, לפי JTA.
+  - ציטוט: „Emmanuel Seri, made the announcement last week in Nairobi“
+  - [JTA, Israel is helping Kenya build a disaster response](https://www.jta.org/archive/israel-is-helping-kenya-build-a-disaster-response) · שורה 2 · confirmed
+- **c11** גיל וינר הוא בן 29, סטודנט לארכיטקטורה שעובד כמציל בבריכת האוניברסיטה העברית בירושלים כדי לממן את לימודיו.
+  - ציטוט: „is a 29-year-old architecture student working his way through college as a lifeguard at the Hebrew University swimming pool in Jerusalem“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 16 · confirmed
+- **c21** לפי JTA, יחידת ההצלה מורכבת מ-400 מהנדסים, אנשי רפואה ומומחי סיוע באסונות.
+  - ציטוט: „is comprised of 400 engineers, medical personnel and other disaster relief experts“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 13 · confirmed
+- **c55** לפי JTA, היחידה הוקמה ב-1982 אחרי הפצצת מפקדת צה"ל בצור במלחמת לבנון.
+  - ציטוט: „Since 1982, when the IDF Rescue Unit was established after the bombing of the IDF Command in Tyre during the Lebanon War“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 11 · confirmed
+- **c22** לפי ה-Jewish Journal, יחידת החירום הוקמה במהלך הפלישה הישראלית ללבנון ב-1982, אחרי פיצוץ במבנה צבאי בצור שהרג 89 חיילים ואנשי שירותי ביטחון.
+  - ציטוט: „The emergency unit was established during the 1982 Israeli invasion of Lebanon after an explosion demolished an army administrative block in the port city of Tyre, killing 89 soldiers and secret service agents.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 20 · confirmed
+- **c23** לפי JTA, היחידה צברה חלק גדול מניסיונה המקצועי במלחמת המפרץ ב-1991, כשטילי סקאד עיראקיים פגעו במרכזי אוכלוסייה ישראליים.
+  - ציטוט: „The unit accumulated much of its professional experience during the 1991 Persian Gulf war, when Iraqi Scud missiles hit Israeli population centers.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 14 · confirmed
+- **c24** לפי ה-Jewish Journal, ב-1994 חילצה היחידה הרוגים ופצועים מבניין שגרירות ישראל בבואנוס איירס, שפוצץ בידי קנאים איסלאמיים.
+  - ציטוט: „In 1994, the unit extricated dead and wounded from the four-story Israeli Embassy building blown up by Islamic fanatics in Buenos Aires.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 21 · confirmed
+- **c25** לפי JTA, חברי היחידה סייעו ל"שלהם" אחרי פיצוץ שגרירות ישראל בבואנוס איירס במרס 1992.
+  - ציטוט: „after the March 1992 bomb blast that rocked the Israeli embassy building in Buenos Aires, Argentina“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 15 · confirmed
+- **c26** לפי ה-Jewish Journal, באמצע ובסוף שנות ה-80 הצטרפה היחידה לחיפוש ניצולים ברעידות אדמה גדולות במקסיקו ובארמניה והטיסה מזון, אוהלים וציוד רפואי.
+  - ציטוט: „In the mid and late 1980s, it joined the hunt for survivors of massive earthquakes in Mexico and Armenia and flew in food, tents and medical supplies.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 21 · confirmed
+- **c54** לפי JTA, ביוני 1994 הטיס צה"ל לרואנדה צוות רפואי עם ציוד, מזון ובגדים לסיוע לפליטים.
+  - ציטוט: „In June 1994, the IDF flew a medical team of doctors and medical staff with medical supplies, food and clothing to Rwanda“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 16 · confirmed
+- **c51** לפי ה-Jewish Journal, היחידה פעלה מאז הקמתה בארץ ובמשימות הומניטריות בשלוש יבשות.
+  - ציטוט: „Since then, it has seen service at home and on humanitarian missions on three continents.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 20 · confirmed
+- **c50** לפי ה-Jewish Journal, חלק מהצוות ששב לניירובי בסוף השבוע הם ותיקי המבצעים בבואנוס איירס ובארמניה.
+  - ציטוט: „Some of the team sent back to the Kenyan capital this weekend are veterans of the Buenos Aires and Armenian operations.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · שורה 24 · confirmed
+- **c27** לפי JTA, היחידה מיהרה למקסיקו סיטי בספטמבר 1995 אחרי רעידות אדמה שהותירו אלפים לכודים.
+  - ציטוט: „rushed to Mexico City in September 1995, after earthquakes left thousands of people trapped under collapsed buildings“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 12 · confirmed
+- **c28** לפי JTA, היחידה ביצעה משימה דומה בארמניה בדצמבר 1988 אחרי רעידת אדמה עזה שהותירה עשרות אלפי הרוגים ופצועים.
+  - ציטוט: „It performed the same mission in December 1988, when a powerful earthquake hit Armenia, leaving tens of thousands dead or injured.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 12 · confirmed
+- **c36** לפי JTA, לפחות 250 בני אדם נהרגו ויותר מ-5,000 נפצעו בשני הפיגועים.
+  - ציטוט: „At least 250 were killed and more than 5,000 injured in the two attacks.“
+  - [JTA, Israel Rescues Lives](https://jta.org/?p=1792776) · שורה 10 · confirmed
+- **c39** לפי CBS News, ביום ראשון עלה מספר ההרוגים בשני הפיגועים ל-210, מהם 12 אמריקנים, ויותר מ-5,000 נפצעו.
+  - ציטוט: „the death toll from both terrorist bombings rose to 210 Sunday. Twelve of the victims were Americans and more than 5,000 were injured by the blasts.“
+  - [CBS News, FBI seeks clues in embassy rubble](https://www.cbsnews.com/news/fbi-seeks-clues-in-embassy-rubble) · שורה 2 · confirmed
+- **c-aud-20261128-5** לפי ה-Jewish Journal, בחילוץ הניצול הקנייתי התעקש מפקד הצוות של גיל וינר שיעבדו רק מהצד ומלמעלה, מחשש שחיפזון יפיל טונות של הריסות על הלכוד ועל המחלצים.
+  - ציטוט: „Their commander insisted that they work only from the side and above.“
+  - [Jewish Journal](https://jewishjournal.com/old_stories/1046/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ועדת הבדיקה של משרד החוץ האמריקני: יותר מ-220 הרוגים ויותר מ-4,000 פצועים
+  - ציטוט: „costing the lives of over 220 persons and wounding more than 4,000 others“
+  - [US Department of State, Accountability Review Boards report (overview), Jan 1999](https://irp.fas.org/threat/arb/board_overview.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** סוכנות המידע האמריקנית (USIA): תריסר אמריקאים ו-237 קנייתים נהרגו, וכ-5,000 נפצעו
+  - ציטוט: „a dozen Americans and 237 Kenyans“
+  - [USIA, Criticism of Marines actions in Kenya bombing said unfortunate, 13 Aug 1998](https://irp.fas.org/news/1998/08/98081303_apo.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** JTA: לפחות 250 הרוגים ויותר מ-5,000 פצועים
+  - ציטוט: „At least 250 were killed and more than 5,000 injured“
+  - [JTA, Israel Rescues Lives, Image, 14 Aug 1998](https://www.jta.org/1998/08/14/ny/israel-rescues-lives-image) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** JTA: עד שבת בבוקר
+  - ציטוט: „By Saturday morning, Cryton and 150 other Israeli soldiers“
+  - [JTA, Israel Rescues Lives, Image, 14 Aug 1998](https://www.jta.org/1998/08/14/ny/israel-rescues-lives-image) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** Jewish Virtual Library, בציטוט הניו יורק טיימס: בארבע אחר הצהריים
+  - ציטוט: „Before the arrival of the Israeli experts at 4 P.M.“
+  - [Jewish Virtual Library, IDF Terror Relief Efforts in Kenya](https://www.jewishvirtuallibrary.org/idf-terror-relief-efforts-in-kenya) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** J. Weekly: 89 הרוגים, מהם 76 ישראלים
+  - ציטוט: „the final death toll reached 89. Of those, 76 were Israelis.“
+  - [J. Weekly, 14 Aug 1998](https://jweekly.com/1998/08/14/the-positive-outgrowth-of-lebanon-israeli-unit-stems-from-1982-tragedy/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** ארכיון משרד הביטחון: 76 ישראלים ו-14 עצירים לבנונים, 90 בסך הכול
+  - ציטוט: „76 Israelis and 14 Lebanese detainees were killed in the disaster.“
+  - [Israel Ministry of Defense Archive, The first disaster in Tyre](https://archives.mod.gov.il/sites/English/Exhibitions/Pages/The-first-disaster-in-Tyre.aspx) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** Jewish Virtual Library: שלושה
+  - ציטוט: „save three people trapped alive in the ruins“
+  - [Jewish Virtual Library, IDF Terror Relief Efforts in Kenya](https://www.jewishvirtuallibrary.org/idf-terror-relief-efforts-in-kenya) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** J. Weekly: ארבעה – פרנסיס נגנגה, אישה ממבנה המשרדים, וגרייס אורדינדו ובנה גבריאל
+  - ציטוט: „a 45-year-old businessman, Francis Nganga, and a woman from the office building“
+  - [J. Weekly, 14 Aug 1998](https://jweekly.com/1998/08/14/the-positive-outgrowth-of-lebanon-israeli-unit-stems-from-1982-tragedy/) · audit 2026-11-28 · confirmed
+
+## מקורות (13)
+
+- **src1** Jewish Journal · press · https://jewishjournal.com/old_stories/1046/
+- **src2** Jerusalem Post, IDF sends rescue team to Kenya · press · https://jpost.com/Israel/IDF-sends-rescue-team-to-Kenya
+- **src3** JTA, Israel Rescues Lives · press · https://jta.org/?p=1792776
+- **src4** CBS News, A Bond Forged By Bombs · press · https://www.cbsnews.com/news/a-bond-forged-by-bombs
+- **src5** CBS News, FBI seeks clues in embassy rubble · press · https://www.cbsnews.com/news/fbi-seeks-clues-in-embassy-rubble
+- **src6** US State Department, The August 7, 1998 East Africa Embassy Bombings · official · https://diplomacy.state.gov/the-august-7-1998-east-africa-embassy-bombings
+- **src7** JTA, Israel is helping Kenya build a disaster response · press · https://www.jta.org/archive/israel-is-helping-kenya-build-a-disaster-response
+- **src9001** US Department of State, Accountability Review Boards report (overview), Jan 1999 · official · https://irp.fas.org/threat/arb/board_overview.html
+- **src9002** USIA, Criticism of Marines actions in Kenya bombing said unfortunate, 13 Aug 1998 · official · https://irp.fas.org/news/1998/08/98081303_apo.html
+- **src9003** JTA, Israel Rescues Lives, Image, 14 Aug 1998 · press · https://www.jta.org/1998/08/14/ny/israel-rescues-lives-image
+- **src9004** Jewish Virtual Library, IDF Terror Relief Efforts in Kenya · reference · https://www.jewishvirtuallibrary.org/idf-terror-relief-efforts-in-kenya
+- **src9005** J. Weekly, 14 Aug 1998 · press · https://jweekly.com/1998/08/14/the-positive-outgrowth-of-lebanon-israeli-unit-stems-from-1982-tragedy/
+- **src9006** Israel Ministry of Defense Archive, The first disaster in Tyre · official · https://archives.mod.gov.il/sites/English/Exhibitions/Pages/The-first-disaster-in-Tyre.aspx
+
+## תמונות (14)
+
+- **m6** שגרירות ארה"ב בדאר א-סלאם, טנזניה, לאחר הפיצוץ של אוגוסט 1998; לא השגרירות בניירובי
+  - מקור: https://commons.wikimedia.org/wiki/File:The_U.S._Embassy_in_Dar_es_Salaam%2C_Tanzania%2C_in_the_aftermath_of_the_August_7%2C_1998%2C_al-Qaida_suicide_bombing.jpg · Wikimedia Commons · קרדיט: DS Records · רישיון: Public domain
+- **m7** פארק האנדרטה ב-7 באוגוסט בניירובי, במקום שבו עמדה שגרירות ארה"ב
+  - מקור: https://commons.wikimedia.org/wiki/File:Lascar_August_7th_Memorial_Park_%284540184755%29.jpg · Wikimedia Commons · קרדיט: Jorge Láscar from Australia · רישיון: CC BY 2.0
+- **m8** אנדרטת הנרצחים בפארק על אדמת שגרירות ארה"ב הישנה בניירובי
+  - מקור: https://commons.wikimedia.org/wiki/File:Nairobi_bombing_memorial.jpg · Wikimedia Commons · קרדיט: Originally uploaded by EODfelix · רישיון: Public domain
+- **m9** מזכיר המדינה ג'ון קרי נושא דברים ליד קיר השמות באנדרטה בניירובי, 4 במאי 2015
+  - מקור: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_at_a_Wreath-Laying_Ceremony_at_the_August_7_Memorial_Park_in_Nairobi_%2816744398044%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m10** זר פרחים ליד לוחות השמות באנדרטה בפארק ב-7 באוגוסט בניירובי, מאי 2015
+  - מקור: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Participates_in_a_Wreath-Laying_Ceremony_at_the_August_7_Memorial_Park_in_Nairobi_%2816746633853%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m11** חיילי צוות החילוץ של צה"ל מבקרים בבית חולים בניירובי אצל אדם שמצאו בהריסות השגרירות המופצצת
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_I.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m12** שתי לוחמות בקסדות צהובות עם הכיתוב "ישראל" מפנות הריסות בניירובי
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_II.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m13** אנשי צוות החילוץ הישראלי עם כלבי גישוש, מול קהל וכוחות מקומיים ליד אתר ההריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_III.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m14** חיילים ישראלים עם כלבי גישוש בתגי מגן דוד ליד ההריסות בניירובי
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_IV.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m15** חייל ישראלי וכלב גישוש עם תג מגן דוד מחפשים ניצולים בין ההריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_IX.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m16** כלב גישוש עם תג מגן דוד על ערימת הריסות, ולצדו חייל בקסדה צהובה
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_V.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m17** אנשי צוות החילוץ מחזיקים את קסדותיהם, עם כלביהם, לפני היציאה לחפש בהריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_VI.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m18** מבט מלמעלה על אנשי החילוץ על גבי הריסות הבניינים בניירובי, עם מנוף ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_VII.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m19** חיילים ישראלים וחיילים קנייתים נושאים פצוע על אלונקה מההריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_VIII.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+
+## סרטונים (4)
+
+- **m1** דיווח של AP מ-8 באוגוסט 1998: צוות חילוץ של צבא ישראל הגיע לניירובי ומיד החל לסרוק את ההריסות. · https://www.youtube.com/watch?v=e6pr1bYA2dM · AP Archive
+- **m2** דיווח של AP מ-8 באוגוסט 1998: ישראל מצטרפת למאמץ הבינלאומי ושולחת סיוע רפואי לנפגעי הפיגוע בשגרירות ארה"ב בניירובי. · https://www.youtube.com/watch?v=7LM_EhGOLio · AP Archive
+- **m3** העלאה של ערוץ קנייתי, ללא מקור חדשותי רשמי, שמתעדת את הגעת הצוות הישראלי לקניה אחרי הפיצוץ בשגרירות ארה"ב ב-7 באוגוסט 1998. · https://www.youtube.com/watch?v=vn8QGt8pRTQ · AZ Photography KE
+- **m4** דיווח של AP מ-13 באוגוסט 1998: ישראל קיבלה בחזרה את אנשי צוות החילוץ שחזרו ממשימה בת חמישה ימים בניירובי. · https://www.youtube.com/watch?v=9uv3H2uYDBs · AP Archive
+
+## מחלוקות (7)
+
+- כמה ישראלים הגיעו לניירובי, ומתי?
+  - לפי JTA, עד שבת בבוקר הגיעו קרייטון ועוד 150 חיילים, רופאים ומומחי חילוץ ‹c4›
+  - לפי ה-Jewish Journal, 170 קצינים וחיילים טסו לניירובי בתוך 24 שעות מהפיצוץ ‹c5›
+- מתי פעלה היחידה במקסיקו ובארמניה?
+  - לפי ה-Jewish Journal, באמצע שנות ה-80 ובסופן ‹c26›
+  - לפי JTA, היחידה מיהרה למקסיקו סיטי בספטמבר 1995 (כך במקור), אחרי רעידות אדמה שהותירו אלפי אנשים לכודים תחת בניינים שקרסו. ‹c27›
+  - לפי JTA, בארמניה בדצמבר 1988 ‹c28›
+- כמה נהרגו ונפצעו בפיגועים?
+  - לפי JTA, לפחות 250 הרוגים ויותר מ-5,000 פצועים בשני הפיגועים ‹c36›
+  - לפי מחלקת המדינה, יותר מ-200 הרוגים ויותר מ-4,000 פצועים בשני הפיגועים ‹c37›
+  - לפי מחלקת המדינה, בניירובי לבדה כ-212 הרוגים וכ-4,000 פצועים ‹c38›
+  - לפי CBS News, ביום ראשון עמד מספר ההרוגים בשני הפיגועים על 210, מהם 12 אמריקנים, ויותר מ-5,000 נפצעו ‹c39›
+- כמה נהרגו ונפצעו בשני הפיגועים?
+  - ועדת הבדיקה של משרד החוץ האמריקני: יותר מ-220 הרוגים ויותר מ-4,000 פצועים ‹c-aud-20261128-1›
+  - סוכנות המידע האמריקנית (USIA): תריסר אמריקאים ו-237 קנייתים נהרגו, וכ-5,000 נפצעו ‹c-aud-20261128-2›
+  - JTA: לפחות 250 הרוגים ויותר מ-5,000 פצועים ‹c-aud-20261128-3›
+- מתי הגיע הצוות הישראלי לאתר הפיצוץ?
+  - JTA: עד שבת בבוקר ‹c-aud-20261128-4›
+  - Jewish Virtual Library, בציטוט הניו יורק טיימס: בארבע אחר הצהריים ‹c-aud-20261128-5›
+- כמה נהרגו באסון צור הראשון ב-1982?
+  - J. Weekly: 89 הרוגים, מהם 76 ישראלים ‹c-aud-20261128-6›
+  - ארכיון משרד הביטחון: 76 ישראלים ו-14 עצירים לבנונים, 90 בסך הכול ‹c-aud-20261128-7›
+- כמה לכודים חיים חילץ הצוות הישראלי?
+  - Jewish Virtual Library: שלושה ‹c-aud-20261128-8›
+  - J. Weekly: ארבעה – פרנסיס נגנגה, אישה ממבנה המשרדים, וגרייס אורדינדו ובנה גבריאל ‹c-aud-20261128-9›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://irp.fas.org/news/1998/08/98081303_apo.html
+- המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20090114211315/http:/www.defenselink.mil/news/n
+- המקור לא נפתח בהורדה: https://www.jewishvirtuallibrary.org/search-and-rescue-unit
+- מחלוקת שנרשמה במחקר: הטענה שהצוות הישראלי הגיע "ראשון" לא אומתה במקור ראשוני. צוותים אמריקאיים וקנייתים פעלו גם הם, ויש לבדוק זאת מול מקורות אמריקאיים וקנייתיים.
+- מחלוקת שנרשמה במחקר: מספר הלכודים שחולצו בחיים (שלושה) מופיע בעיקר במקורות משניים. במקורות נוספים מוזכרת הצלת אם ובנה מבניין סמוך, ויש לבדוק אם הם בין השלושה.
+- מחלוקת שנרשמה במחקר: מספר חברי המשלחת משתנה בין המקורות (בדיווח אחד 150 חיילים, רופאים ואנשי חילוץ וטראומה).
+- מחלוקת שנרשמה במחקר: לא נמצא מקור ראשוני ישראלי, כמו דובר צה"ל או משרד החוץ, ולא נמצא כיסוי בעברית.

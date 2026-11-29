@@ -1,0 +1,292 @@
+# דף מידע: יובל נאמן, קצין צה"ל שנעשה פיזיקאי, סידר את חלקיקי היסוד בטבלה שחזתה חלקיק חדש
+
+`yuval-neeman-eightfold-way` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c1** יובל נאמן היה פיזיקאי תאורטי, חייל, פוליטיקאי, נשיא אוניברסיטה ושר המדע של ישראל, ונפטר ב-26 באפריל 2006 בתל אביב.
+  - ציטוט: „distinguished theoretical physicist, soldier, politician, university president, and Israeli minister of science, died on 26 April 2006 in Tel Aviv, Israel.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 3 · confirmed
+- **c2** נאמן נולד בתל אביב ב-1925, וצאצאי משפחות שהגיעו לאזור במאה ה-19 היו הוריו.
+  - ציטוט: „Yuval was born in Tel Aviv in 1925; his parents descended from families that in the 19th century arrived in that part of the Ottoman Empire that later became Israel.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 4 · confirmed
+- **c6** אחרי המלחמה התקדם נאמן בצבא עד דרגת אלוף משנה, עמד בראש התכנון הצבאי ומאוחר יותר קודם לסגן ראש המודיעין הצבאי.
+  - ציטוט: „After the war ended, he advanced in the military, reaching the rank of colonel, and was put in charge of military planning and later promoted to deputy head of military intelligence.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 5 · confirmed
+- **c9** משה דיין, אז הרמטכ"ל, הציע לנאמן לממש את מטרתו המדעית דרך תפקיד נספח צבאי בלונדון.
+  - ציטוט: „Moshe Dayan, then army chief of staff, suggested that he could pursue his goal by becoming defense attaché in London“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 58 · confirmed
+- **c12** הדיפלומט העסוק הזדמן ללימודי סימטריות בפיזיקת חלקיקים באימפריאל קולג', שבו הוביל עבדוס סלאם.
+  - ציטוט: „the busy diplomat had the opportunity to attend classes on symmetries in particle physics, dominated at Imperial by Abdus Salam“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 7 · confirmed
+- **c14** בראשית שנות השישים התגלו חלקיקים חדשים ומספר החלקיקים האלמנטריים השונים התקרב ל-100.
+  - ציטוט: „In the early sixties, new particles were being discovered and the number of different elementary particles was nearing one hundred.“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 12 · confirmed
+- **c25** מיון SU(3) של נאמן הושווה לטבלה המחזורית של מנדלייב.
+  - ציטוט: „his SU(3) classification (also known as the "Eightfold Way") has been compared with Mendeleyev's Periodic Chart of the Chemical Elements.“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 12 · confirmed
+- **c23** זמן קצר אחרי פרסום נאמן פרסם מארי גל-מן באופן עצמאי את אותו גילוי SU(3) וטבע את השם 'הדרך המשולשת'.
+  - ציטוט: „independently published the same SU(3) discovery, coining the term The Eightfold Way.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 45 · confirmed
+- **c24** גילוי חלקיק אומגה-מינוס ב-1964 עם התכונות החזויות אישר את סכמת SU(3).
+  - ציטוט: „Its discovery in 1964 with the predicted properties provided a triumphant validation of the SU(3) classification scheme and particle physicists then rushed to study group theory.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 60 · confirmed
+- **c3** נאמן נולד ב-14 במאי 1925 בתל אביב למשפחה שחיה בארץ מאז 1803.
+  - ציטוט: „Yuval was born on 14 May 1925 in Tel Aviv to a family that had lived in the country since 1803.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 57 · confirmed
+- **c59** נאמן קיבל את פרס ישראל ב-1969, את פרס אמ"ת ב-2003 ואת מדליית איינשטיין ב-1969, לפי האנציקלופדיה יודאיקה.
+  - ציטוט: „Ne'eman received the Israel Prize in 1969 and the emet Prize in 2003 as well as the Albert Einstein Medal in 1969 and other international awards.“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 10 · confirmed
+- **c45** תלמידיו של נאמן הקימו קבוצות לפיזיקת חלקיקים במוסדות ישראליים נוספים, וכך נוצרה נוכחות בולטת של תאורטיקנים ישראלים בעולם.
+  - ציטוט: „As his students started particle-physics groups in other Israeli institutions, a remarkable presence of Israeli theorists emerged on the global scene starting in the late 1960s.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 12 · confirmed
+- **c19** לפי CERN Courier, עד אוקטובר 1960 השיג נאמן את הישגו הגדול הראשון: גילוי "הדרך המשולשת" ('אייטפולד ווי'), בעזרת חבורת SU(3) כסימטריית מיון להדרונים.
+  - ציטוט: „By October he had achieved his first major result: the discovery of the "eightfold way", utilizing the adjoint representation of the SU(3) group as a classifying symmetry of hadrons.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 59 · confirmed
+- **c21** לפי הידען, ב-1962 הראה נאמן, במקביל לגל-מן ובאופן בלתי תלוי, שאפשר להסביר חלקיקים תת-אטומיים בעזרת מודל SU(3).
+  - ציטוט: „In 1962 Naman dispelled the heavy fog of the origin of a new order in the world of elementary particles“
+  - [הידען, מחווה ליובל נאמן](https://hayadan.com/tribute-to-yuval-neeman-120606) · שורה 16 · confirmed
+- **c7** האהבה האינטלקטואלית האמיתית של נאמן הייתה פיזיקה, והוא למד הנדסה בעיקר כדי להשביע את רצון המשפחה להמשיך לייצר משאבות מים.
+  - ציטוט: „His true intellectual passion was always physics. He studied engineering primarily to satisfy the family wish of continuing to produce water pumps for most of the Jewish and Arab farmers in the country.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 6 · confirmed
+- **c4** בגיל 15 התגייס נאמן להגנה, הארגון המחתרתי היהודי שהפך מאוחר יותר לצבא ישראל.
+  - ציטוט: „At age 15 he also enlisted in the Haganah, the Jewish underground organization that later became the Israeli army.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 5 · confirmed
+- **c5** כשישראל הכריזה על עצמאות, ביום הולדתו ה-23, היה נאמן קצין חי"ר שלחם בצבא המצרי הפולש.
+  - ציטוט: „When Israel declared its independence on his 23rd birthday, Yuval was an infantry officer fighting the invading Egyptian army.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 5 · confirmed
+- **c71** לפי האנציקלופדיה יודאיקה, נאמן זוכה לקרדיט על ניסוח הדוקטרינה האסטרטגית והארגונית של צה"ל.
+  - ציטוט: „he is credited with the elaboration of the idf's fundamental strategic and organizational doctrine, followed until after the Six-Day War.“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 6 · confirmed
+- **c8** המפגש עם תרגום עברי של ספרו של ארתור אדינגטון הצית מחדש את אהבתו של נאמן לפיזיקה תאורטית.
+  - ציטוט: „But an encounter with a Hebrew translation of Arthur Eddington's book The Nature of the Physical World (Cambridge U. Press, 1928) re-ignited his never-ending love affair with theoretical physics.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 42 · confirmed
+- **c13** לפי גל-מן, נאמן למד באימפריאל קולג' כי השגרירות בקנסינגטון הייתה קרובה אליו, ולכן עסק בפיזיקת חלקיקים ולא ביחסות כללית.
+  - ציטוט: „since the embassy is in Kensington he found that the journey by tube was just too long and so he studied at Imperial College instead, right nearby in South Kensington, working with Abdus Salam.“
+  - [Web of Stories, Yuval Ne'eman (ראיון)](https://www.webofstories.com/play/10650) · שורה 45 · confirmed
+- **c17** לפי CERN Courier, במאי 1960, בגיל 35, עזב נאמן את הצבא והפך לסטודנט מן המניין.
+  - ציטוט: „in May 1960, at the age of 35, Yuval chose to quit the army and become a full-time graduate student.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 59 · confirmed
+- **c15** לפי האנציקלופדיה יודאיקה, כמעט 100 חלקיקים התגלו ויצרו בלבול.
+  - ציטוט: „nearly 100 particles had been discovered, forming a confusing jumble for“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 6 · confirmed
+- **c16** לפי הספד בעברית, תרומתו של נאמן הייתה סידור החלקיקים במעין מערכה מחזורית שהכניסה סדר ואיפשרה לנבא חלקיקים נוספים.
+  - ציטוט: „שהכניסה סדר והגיון בתכונותיהם ואיפשרה לנבא את קיומם של חלקיקים נוספים“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 75 · confirmed
+- **c22** נאמן השלים את עבודת הדוקטורט ב-1961 בגיל 36.
+  - ציטוט: „His thesis, which he completed in 1961 at age 36, provides anecdotal evidence that the prominence of extremely young theoretical physicists relates to their scientific, not biological, age.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 8 · confirmed
+- **c26** לפי הידען, חלקיק אומגה-מינוס התגלה בפברואר 1964 בתא הבועות בברוקהייבן.
+  - ציטוט: „The particle called omega minus was indeed discovered in February 1964 in the Brookhaven bubble chamber“
+  - [הידען, מחווה ליובל נאמן](https://hayadan.com/tribute-to-yuval-neeman-120606) · שורה 16 · confirmed
+- **c27** לפי אתר אוניברסיטת טקסס, נאמן היה הראשון שהציע שחלקיקים כמו פרוטונים וניוטרונים מורכבים משלושה 'לבנים' יסודיים.
+  - ציטוט: „Ne'eman was also the first to suggest that particles experiencing the Strong Nuclear Force, such as protons or neutrons, are composite and are made of three fundamental“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 12 · confirmed
+- **c28** לפי ניסינוב, נאמן וגולדברג הציגו ב-1962 ישויות בעלות מספר בריוני 1/3 בייצוג המשולש של SU(3).
+  - ציטוט: „entities carrying 1/3 baryon number belonging in the fundamental triplet representation of SU(3).“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 62 · confirmed
+- **c29** לפי CERN Courier, מאמר ב-1963 עם גולדברג-אופיר היה הראשון שהציע שאופרטור בעל מספר בריוני 1/3 חיוני לבניית ייצוגי הדרונים.
+  - ציטוט: „A prescient paper in Nuovo Cimento in 1963 with H. Goldberg-Ophir was the first to suggest that an operator with baryon number 1/3 plays an essential role in constructing hadron representations.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 62 · confirmed
+- **c31** מאמרם של גל-מן וצווייג נחשב לרוב כהצגת רעיון הקווארקים.
+  - ציטוט: „Gell-Mann and George Zweig's clear statement of the theory of quarks, which came later, is widely considered to be the introduction of the idea of quarks“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 47 · confirmed
+- **c36** הטכניון זקף לזכות נאמן את גילוי עקרונות הקווארקים, אף שמדען אחר קיבל את פרס נובל.
+  - ציטוט: „The Technion credited Neeman with discovering the principles of tiny atomic particles called quarks, although another scientist received the Nobel Prize for the find.“
+  - [NBC News/AP, Founder of Israeli space program dies, 2006](https://www.nbcnews.com/news/amp/wbna12501985) · שורה 22 · confirmed
+- **c39** לפי פיזיקס טודיי, ב-1965 חזר נאמן לישראל כדי להקים את המחלקה לפיזיקה באוניברסיטת תל אביב החדשה.
+  - ציטוט: „Yuval again returned to Israel in 1965 to create the physics department at the new Tel Aviv University.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 12 · confirmed
+- **c38** אחרי חזרתו לישראל נתן נאמן סדרת הרצאות שמשכה לפיזיקת חלקיקים פיזיקאים בכירים וסטודנטים צעירים.
+  - ציטוט: „he began a series of lectures that attracted to particle physics a group of senior physicists, including Harry Lipkin and Sydney Meshkov, and young students“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 10 · confirmed
+- **c76** לפי ניסינוב, תלמידיו של נאמן ותלמידיהם מהווים חלק כמעט דומיננטי מפיזיקאי האנרגיות הגבוהות הישראלים.
+  - ציטוט: „constitute a major almost dominant part of Israeli high energy physicists in Israel and abroad.“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 63 · confirmed
+- **c44** נאמן הקים את קבוצת המחקר הראשונה באסטרופיזיקה בישראל והקים את מצפה הכוכבים ויז בנגב ב-1971.
+  - ציטוט: „started the first astrophysics research group in Israel and created the Wise Observatory in the Negev in 1971.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 64 · confirmed
+- **c42** לפי ג'רוזלם פוסט, נאמן היה נשיא אוניברסיטת תל אביב בשנים 1971 עד 1975.
+  - ציטוט: „Ne'eman was founder and director of TAU's School of Physics and Astronomy from 1965 to 1972, president of TAU from 1971 to 1975“
+  - [Jerusalem Post, כתבה על יובל נאמן](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109) · שורה 42 · confirmed
+- **c48** נאמן הקים ב-1983 את סוכנות החלל הישראלית וכיהן כיושב ראשה כמעט עד מותו.
+  - ציטוט: „Ne'eman founded the Israel Space Agency in 1983 and chaired it almost until his death.“
+  - [Jerusalem Post, כתבה על יובל נאמן](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109) · שורה 44 · confirmed
+- **c49** ב-1988 שיגרה ישראל את לווייניה הראשון בעת שנאמן היה מנהל סוכנות החלל.
+  - ציטוט: „In 1988, Israel launched its first satellite into space while he was director of the Israel Space Agency.“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 7 · confirmed
+- **c51** נאמן כיהן כחבר כנסת מ-1981 עד 1990 ובחלק מהתקופה היה שר המדע.
+  - ציטוט: „He served as a member of parliament from 1981 to 1990, spending part of that time as minister of science.“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 14 · confirmed
+- **c72** נאמן היה השר הישראלי הראשון שנפגש עם נשיא ברית המועצות גורבצ'וב.
+  - ציטוט: „he was the first Israeli minister to meet Soviet President Mikhail Gorbachev“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 9 · confirmed
+- **c56** לפי AP, נאמן נחשב לבעל חלק חשוב בתוכנית הגרעין של ישראל.
+  - ציטוט: „it is thought to have a large number of nuclear weapons developed at its reactors, and Neeman was said to have played an important part in the program.“
+  - [NBC News/AP, Founder of Israeli space program dies, 2006](https://www.nbcnews.com/news/amp/wbna12501985) · שורה 6 · confirmed
+- **c46** נאמן היה מעורב עמוקות במאבק של מדענים יהודים בברית המועצות על הזכות להגר.
+  - ציטוט: „Yuval was deeply involved in the struggle of Jewish scientists in USSR for the right to emigrate.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 65 · confirmed
+- **c47** לפי ניסינוב, נאמן העניק לסרבנים משרות באוניברסיטת תל אביב עוד בהיותם ברוסיה וקיים איתם סמינרים משותפים בטלפון.
+  - ציטוט: „Yuval granted them positions at TAU even while in Russia and conducted famous joint seminars by telephone.“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 65 · confirmed
+- **c37** לפי ניסינוב, בישראל הפך נאמן לגיבור לאומי ופרסומים פופולריים הסבירו את חשיבות הגילוי.
+  - ציטוט: „In Israel he became a national hero and many popular articles explained to the layman“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 55 · confirmed
+- **c60** לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.
+  - ציטוט: „the Wigner Medal (Istanbul-Austin, 1982), the Birla Science Award (Hyderabad, 1998), the EMET Science Prize (Jerusalem, 2003)“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 12 · confirmed
+- **c63** לפי אתר אוניברסיטת טקסס, נאמן פרסם מעל 300 מאמרים ו-15 ספרים.
+  - ציטוט: „he published over 300 papers and 15 books. He was a Foreign Associate of the U.S. National Academy of Sciences“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 8 · confirmed
+- **c64** לפי אתר Israel Science and Technology, נאמן פרסם מעל 350 מאמרים מדעיים ועשרים ספרים.
+  - ציטוט: „Ne'eman published over three hundred and fifty scientific papers and twenty books.“
+  - [University of Texas, Physics History, Yuval Ne'eman](https://utphysicshistory.net/YuvalNeeman.html) · שורה 12 · confirmed
+- **c65** לפי האנציקלופדיה יודאיקה, נאמן פרסם כ-400 מאמרי מחקר וכ-20 ספרים.
+  - ציטוט: „Altogether, he published some 400 research articles and some 20 books in the physics of particles and fields“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 10 · confirmed
+- **c68** נאמן תואר כפיזיקאי מוערך בעולם וכאחד המדענים הבולטים בישראל וכאידאולוג ימני.
+  - ציטוט: „Yuval Ne'eman, 80, a world-acclaimed physicist, multi-talented academic, one of Israel's most prominent scientists and a right-wing ideologue, died on Wednesday“
+  - [Jerusalem Post, כתבה על יובל נאמן](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109) · שורה 24 · confirmed
+- **c69** לפי הררי, נאמן היה אדם עדין וטוב לב מאוד, בניגוד לדימוי הצפוי של קצין ופוליטיקאי.
+  - ציטוט: „he was an exceptionally kind and gentle person, good hearted“
+  - [Physics Today, Haim Harari, הספד ליובל נאמן, 2006](https://physicstoday.aip.org/obituaries/yuval-neeman) · שורה 15 · confirmed
+- **c70** נאמן הותיר אישה, דבורה, בן ובת ואחות, רות בן-ישראל.
+  - ציטוט: „He leaves a wife, Dvora, a son and daughter, and a sister, Ruth Ben-Yisrael.“
+  - [Jerusalem Post, כתבה על יובל נאמן](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109) · שורה 29 · confirmed
+- **c32** לפי ניסינוב, גל-מן קיבל את מרב הקרדיט וב-1969 זכה לבדו בפרס נובל.
+  - ציטוט: „However Gell-Mann got most of the credit and in 1969 a Nobel Prize all by himself.“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 56 · confirmed
+- **c30** לפי הררי, העובדה שגל-מן וצווייג נחשבים למציגי רעיון הקווארקים הטרידה מאוד את נאמן, שחש שחלק גדול מהרעיון כבר נכלל בעבודתו עם גולדברג.
+  - ציטוט: „a fact that always bothered Yuval, who felt that much of the idea had already been included in his work with Goldberg.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 47 · confirmed
+- **c33** נאמן סיפר שחש תסכול רב מכך שלגל-מן עמד מאחוריו ממסד שלם ולו היה רק עצמו.
+  - ציטוט: „I felt great frustration that Gal-Mann had an entire establishment standing behind him and I only had myself.“
+  - [הידען, יובל נאמן מת, 26.4.2006](https://hayadan.com/yuval-neeman-died-2604061) · שורה 15 · confirmed
+- **c35** לפי ניסינוב, החלטת ועדת נובל הושפעה מכך שגל-מן ואוקובו מצאו יחס מסות בתוך מולטיפלטים של SU(3).
+  - ציטוט: „that Gell-Mann (and also Sossumo Okubo from Rochester) found a relation between masses in SU(3) multiplets embodying a simple pattern of symmetry breaking“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · שורה 57 · confirmed
+- **c75** נאמן התפטר מתפקיד היועץ הבכיר במשרד הביטחון במחאה על ויתור על שדות הנפט בסיני בהסכם הביניים עם מצרים.
+  - ציטוט: „he resigned as senior advisor in protest over the surrender of the Sinai (Abu Rudeis) oilfields in the Interim Agreement with Egypt“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 8 · confirmed
+- **c40** לפי CERN Courier, נאמן ייסד את המחלקה לפיזיקה באוניברסיטת תל אביב ב-1963.
+  - ציטוט: „Yuval set up theoretical high energy physics in Israel, founded the physics department at Tel Aviv University in 1963, started the first astrophysics research group in Israel and created the Wise Observatory in the Negev in 1971.“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 64 · confirmed
+- **c66** לפי הידען, נאמן נפטר בגיל 81.
+  - ציטוט: „Prof. Yuval Naman, 81 years old, passed away“
+  - [הידען, יובל נאמן מת, 26.4.2006](https://hayadan.com/yuval-neeman-died-2604061) · שורה 1 · confirmed
+- **c67** לפי ג'רוזלם פוסט, נאמן נפטר בגיל 80.
+  - ציטוט: „Yuval Ne'eman, dean of Israeli scientists, dies at 80“
+  - [Jerusalem Post, כתבה על יובל נאמן](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109) · שורה 1 · confirmed
+- **c77** לפי האנציקלופדיה יודאיקה, ב-1958 מונה נאמן לנספח הביטחון בבריטניה ובמדינות סקנדינביה.
+  - ציטוט: „In 1958 he was appointed defense attaché to the uk and the Scandinavian countries.“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 6 · confirmed
+- **c78** לפי האנציקלופדיה יודאיקה, נאמן המשיך לשרת בצה"ל עד 1960.
+  - ציטוט: „staying on in the idf until 1960.“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 6 · confirmed
+- **c79** לפי האנציקלופדיה יודאיקה, נאמן התפטר מנשיאות אוניברסיטת תל אביב ב-1975.
+  - ציטוט: „resigned in 1975“
+  - [Encyclopaedia Judaica, Ne'eman, Yuval](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval) · שורה 8 · confirmed
+- **c80** מ-1971 הוא היה נשיא אוניברסיטת תל אביב.
+  - ציטוט: „He served as president of Tel Aviv University (1971-75)“
+  - [אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן](https://physics.tau.ac.il/in_memoriam_neeman_obituary) · שורה 66 · confirmed
+- **c82** נאמן ייסד את התחייה, מפלגה שפרשה מהליכוד.
+  - ציטוט: „established in 1979 by Knesset members who had broken away from the Likud“
+  - [Israel Democracy Institute: Tehiya](https://en.idi.org.il/israeli-elections-and-parties/parties/tehiya/) · שורה 2 · confirmed
+- **c83** נאמן ייסד את התחייה, מפלגה שפרשה מהליכוד.
+  - ציטוט: „ב-1979 הקים יחד עם גאולה כהן את תנועת "התחייה" ונבחר לעמוד בראשה.“
+  - [Israel Democracy Institute: Tehiya](https://www.walla.co.il/news/israel/896711) · שורה 11 · confirmed
+- **c85** ב-1992 החזיר את פרס ישראל במחאה על הענקתו לאמיל חביבי.
+  - ציטוט: „rose from the audience, announced he was returning the Israel Prize for physics“
+  - [JTA: Israeli Arab accepts Israel Prize; Tehiya leader Ne'eman stalks out (12 May 1992)](https://www.jta.org/archive/israeli-arab-accepts-israel-prize-tehiya-leader-neeman-stalks-out) · שורה 4 · confirmed
+- **c86** ב-1992 החזיר את פרס ישראל במחאה על הענקתו לאמיל חביבי.
+  - ציטוט: „the 1992 Israel Prize for Arabic literature“
+  - [JTA: Israeli Arab accepts Israel Prize; Tehiya leader Ne'eman stalks out (12 May 1992)](https://www.jta.org/archive/israeli-arab-accepts-israel-prize-tehiya-leader-neeman-stalks-out) · שורה 3 · confirmed
+- **c-aud-20261127-1** מארי גל-מן הגיע לאותו גילוי במקביל ובאופן עצמאי. ב-1964 התגלה חלקיק אומגה-מינוס עם התכונות החזויות, והגילוי אישר את הסכמה.
+  - ציטוט: „The remarkable coincidence of him simultaneously suggesting the same SU(3) classification scheme helped Yuval initially.“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** במקביל לנאמן ובאופן עצמאי, הגיע מארי גל-מן לאותו גילוי.
+  - ציטוט: „The remarkable coincidence of him simultaneously suggesting the same SU(3) classification scheme helped Yuval initially.“
+  - [arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career](https://ar5iv.arxiv.org/html/0907.2404) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Physics Today, Haim Harari, הספד ליובל נאמן, 2006 · press · https://physicstoday.aip.org/obituaries/yuval-neeman
+- **src2** אוניברסיטת תל אביב, בית הספר לפיזיקה, הספד לפרופ' יובל נאמן · organisation · https://physics.tau.ac.il/in_memoriam_neeman_obituary
+- **src3** University of Texas, Physics History, Yuval Ne'eman · organisation · https://utphysicshistory.net/YuvalNeeman.html
+- **src4** Encyclopaedia Judaica, Ne'eman, Yuval · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
+- **src6** הידען, מחווה ליובל נאמן · press · https://hayadan.com/tribute-to-yuval-neeman-120606
+- **src7** Web of Stories, Yuval Ne'eman (ראיון) · press · https://www.webofstories.com/play/10650
+- **src8** arXiv 0907.2404, Yuval Ne'eman and How He Influenced My Life and Career · press · https://ar5iv.arxiv.org/html/0907.2404
+- **src9** NBC News/AP, Founder of Israeli space program dies, 2006 · press · https://www.nbcnews.com/news/amp/wbna12501985
+- **src10** Jerusalem Post, כתבה על יובל נאמן · press · https://www.jpost.com/health-and-sci-tech/science-and-environment/article-20109
+- **src12** הידען, יובל נאמן מת, 26.4.2006 · press · https://hayadan.com/yuval-neeman-died-2604061
+- **src13** Israel Democracy Institute: Tehiya · organisation · https://en.idi.org.il/israeli-elections-and-parties/parties/tehiya/
+- **src14** Israel Democracy Institute: Tehiya · organisation · https://www.walla.co.il/news/israel/896711
+- **src15** JTA: Israeli Arab accepts Israel Prize; Tehiya leader Ne'eman stalks out (12 May 1992) · press · https://www.jta.org/archive/israeli-arab-accepts-israel-prize-tehiya-leader-neeman-stalks-out
+
+## תמונות (9)
+
+- **m1** דיוקן של פרופ' יובל נאמן: גבר מבוגר במשקפיים וחליפה בורדו, מחייך ונשען על ידיו משולבות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yuval_neeman.jpg · Wikimedia Commons · קרדיט: צלם קובי קלמנוביץ · רישיון: CC BY-SA 3.0
+- **m2** מצבת קברו של יובל נאמן בבית הקברות טרומפלדור, עם כתובת בעברית ואבנים קטנות שהונחו עליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_Yuval_Ne%27eman_in_Trumpeldor_cemetery.JPG · Wikimedia Commons · קרדיט: Avi1111 · רישיון: CC BY-SA 4.0
+- **m3** יובל נאמן עומד בין גבר ואישה מחוץ לבניין, בצילום ישן בצבע. לפי התיאור, בצילום גם הווארד גריף ואשתו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yuval_Neeman_Howard_Grief.jpg · Wikimedia Commons · קרדיט: Wm2022wm · רישיון: CC BY-SA 4.0
+- **m4** שלושה פיזיקאים בגן עם עצי דקל. לפי התיאור, מרקוס מושינסקי וקורט ברנרדו וולף עם יובל נאמן, בכנס בקוקויוק שבמקסיקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Marcos_Moshinsky%2C_Kurt_Bernardo_Wolf%2C_Yuval_Neeman.jpg · Wikimedia Commons · קרדיט: Gwolf · רישיון: CC BY-SA 4.0
+- **m5** דיון בכיתה ליד לוח מלא נוסחאות. לפי התיאור, מימין לשמאל בצילום מבית הספר לפיזיקה בלה אוש ב-1972: יובל נאמן, בראיס דה-ויט וקיפת'ורן.
+  - מקור: https://commons.wikimedia.org/wiki/File:%C3%89cole_de_Physique_des_Houches_%28Les_Houches_Physics_School%29_main_lecture_hall_1972.jpg · Wikimedia Commons · קרדיט: A. T. Service · רישיון: CC BY-SA 3.0
+- **m6** מצבת קבר בבית הקברות טרומפלדור עם שתי לוחות שיש וכתובות בעברית. לפי התיאור, קברם של יובל ודבורה נאמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ne%27eman%27s_grave.jpg · Wikimedia Commons · קרדיט: יודוקוליס · רישיון: CC BY 4.0
+- **m7** צילום בשחור-לבן של יובל נאמן עומד באולם מליאת הכנסת, לצד שולחנות עם קופסאות מסמכים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Knesset_held_the_first_session_on_the_budget_for_the_next_year_%28FL45739541%29.jpg · Wikimedia Commons · קרדיט: Zeev Ackerman · רישיון: CC BY 4.0
+- **m13** יובל נאמן, חבר הכנסת בשנים 1981–1990, בדיוקן בשחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yuval_Ne%27eman_%2800340473%29.jpg · Wikimedia Commons · קרדיט: Knesset photographer · רישיון: CC BY-SA 4.0
+- **m19** בניין סוכנות החלל הישראלית בלילה, בצילום מהשנים האחרונות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Israeli_space_agency_night_view.jpg · Wikimedia Commons · קרדיט: Sir Shurf · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m8** מארי גל-מן מספר, בסדרת ראיונות Web of Stories, על יובל נאמן ועל עבודתם המקבילה על סיווג החלקיקים. · https://www.youtube.com/watch?v=DmyK9xpSx-E · Web of Stories - Life Stories of Remarkable People
+- **m9** גל-מן מספר על שובו לקאלטק ועל בחינת רעיון השלישיות, ומזכיר שנאמן היה שם ושהשניים דנו בכך יחד. · https://www.youtube.com/watch?v=-kDL8exXVL0 · Web of Stories - Life Stories of Remarkable People
+- **m10** ארכיון כאן: יובל נאמן מראיין את פרופ' אמיליו סגרה, חתן פרס נובל, על דרכו של מדען. · https://www.youtube.com/watch?v=b87pBu64N7o · כאן ארכיון | אוצרות השידור הישראלי
+- **m11** דברי פתיחה של דיקן הפקולטה למדעים מדויקים באוניברסיטת תל אביב בקולוקוויום לזכר פרופ' יובל נאמן. · https://www.youtube.com/watch?v=8tZKwGcrUTQ · TAUVOD
+- **m12** אורי אבנרי מספר בראיון Web of Stories על גדוד 51, שמפקדו היה יובל נאמן, ועל היכרותם בקרב לטרון. · https://www.youtube.com/watch?v=dd4kAcZMA7g · Web of Stories - Life Stories of Remarkable People
+
+## מחלוקות (5)
+
+- באיזו שנה גילה נאמן את מיון SU(3)?
+  - לפי CERN Courier, עד אוקטובר 1960 ‹c19›
+  - לפי הידען, ב-1962, במקביל לגל-מן ‹c21›
+- באיזו שנה פורסם המאמר של נאמן וגולדברג על מספר בריוני 1/3?
+  - לפי ניסינוב, ב-1962 ‹c28›
+  - לפי CERN Courier, ב-1963 ‹c29›
+- מתי הוקמה המחלקה לפיזיקה באוניברסיטת תל אביב?
+  - לפי פיזיקס טודיי, נאמן חזר לישראל להקים אותה ב-1965 ‹c39›
+  - לפי CERN Courier, נאמן ייסד אותה ב-1963 ‹c40›
+- כמה מאמרים וספרים פרסם נאמן?
+  - לפי אתר אוניברסיטת טקסס, יותר מ-300 מאמרים ו-15 ספרים ‹c63›
+  - לפי אתר Israel Science and Technology, יותר מ-350 מאמרים מדעיים ועשרים ספרים ‹c64›
+  - לפי האנציקלופדיה יודאיקה, כ-400 מאמרי מחקר וכ-20 ספרים ‹c65›
+- באיזה גיל נפטר נאמן?
+  - לפי הידען, בגיל 81 ‹c66›
+  - לפי ג'רוזלם פוסט, בגיל 80 ‹c67›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה מונה נאמן לנספח צבאי בלונדון? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
+- מחלוקת d2 יושבה (settle 24.11): מתי עזב נאמן את הצבא? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
+- מחלוקת d6 יושבה (settle 24.11): עד מתי היה נאמן נשיא אוניברסיטת תל אביב? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/neeman-yuval
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.science.co.il/people/Yuval-Neeman/Yuval-Neeman.pdf
+- מחלוקת שנרשמה במחקר: מי קדם: נאמן וגל-מאן הציעו את שיטת השמיניות באופן עצמאי ובערך באותו זמן (1961). גל-מאן נתן לה את שמה ובמאמרו הזכיר את נאמן בהערת שוליים.
+- מחלוקת שנרשמה במחקר: נאמן הציע גם ב-1962 את מבנה-המשנה שהפך למודל הקוורקים, אך גל-מאן וצוויג זכו לקרדיט. גל-מאן קיבל פרס נובל ב-1969 ונאמן לא קיבל.
+- מחלוקת שנרשמה במחקר: המקורות לא תמיד מציינים את הדרגה במדויק. ההמכלול מציין קולונל ושחרור ב-1961, ונאמן עצמו מזכיר את התואר Colonel בלונדון.
+- מחלוקת שנרשמה במחקר: תיאור פרס ישראל והחזרתו ב-1992 במחאה על פרס לאמיל חביבי עלה רק בסיכום חיפוש. צריך לאמת אותו במקור לפני שימוש.

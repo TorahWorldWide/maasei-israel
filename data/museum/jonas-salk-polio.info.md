@@ -1,0 +1,436 @@
+# דף מידע: יונאס סאלק, בן למשפחת מהגרים יהודים, פיתח את חיסון הפוליו ומסר אותו לעולם בלי פטנט
+
+`jonas-salk-polio` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (87)
+
+- **c2** סאלק נולד ב-28 באוקטובר 1914 בניו יורק ונפטר ב-23 ביוני 1995 בלה חויה, קליפורניה.
+  - ציטוט: „(b. 28 October 1914 in New York City; d. 23 June 1995 in La Jolla, California)“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 5 · confirmed
+- **c4** לפי מילון Whonamedit, סאלק נולד בניו יורק ב-28 באוקטובר 1914 לדניאל ולדורה סאלק, מהגרים יהודים אשכנזים מפולין.
+  - ציטוט: „born in New York City on October 28, 1914 to Daniel and Dora Salk, Ashkenazi Jewish immigrants from Poland“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 8 · confirmed
+- **c15** ב-1947 עבר סאלק לניהול מעבדת חקר הנגיפים באוניברסיטת פיטסבורג.
+  - ציטוט: „In 1947 Salk left Ann Arbor to direct the Virus Research Laboratory at the University of Pittsburgh.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 11 · confirmed
+- **c1** לפי אנציקלופדיה, יונאס סאלק היה חוקר רפואי שהפך לגיבור בינלאומי ב-12 באפריל 1955, כשהוכרז שהוא וצוותו פיתחו את החיסון המוצלח הראשון נגד פוליו.
+  - ציטוט: „medical researcher who became an international hero on 12 April 1955, when it was announced that he and his staff had developed the first successful vaccine against polio.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 5 · confirmed
+- **c32** ב-12 באפריל 1955 הכריז תומס פרנסיס שהחיסון של סאלק יעיל עד 90% במניעת פוליו משתק.
+  - ציטוט: „announced to the world that the Salk polio vaccine was up to 90% effective in preventing paralytic polio“
+  - [University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement](https://sph.umich.edu/polio) · שורה 3 · confirmed
+- **c39** בראיון בטלוויזיה שאל אדוארד מארו את סאלק של מי הפטנט על החיסון, וסאלק השיב שהוא של העם ושאי אפשר לרשום פטנט על השמש.
+  - ציטוט: „Well, the people, I would say. There is no patent. Could you patent the sun?“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 16 · confirmed
+- **c28** הניסויים כללו כ-1.8 מיליון ילדים מארצות הברית, קנדה ופינלנד ולא היה להם תקדים בהיקפם.
+  - ציטוט: „Unprecedented in their scope and size, the trials involve around 1.8 million children from the United States, Canada and Finland.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 35 · confirmed
+- **c61** סאלק זכה במדליית החירות הנשיאותית ב-1977.
+  - ציטוט: „Among many other honours, Salk was awarded the Presidential Medal of Freedom in 1977.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 24 · confirmed
+- **c16** לפי פיטר סאלק, אביו הקים ב-1947 מעבדה משלו באוניברסיטת פיטסבורג וגייס צוות חזק לעבודה על חיסון פוליו.
+  - ציטוט: „In 1947, my father started his own lab at the University of Pittsburgh, gathering a strong team to work toward a polio vaccine.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 12 · confirmed
+- **c3** סאלק היה הבכור משלושה בנים של דניאל סאלק ודוריס פרס, וגדל במזרח הארלם שבמנהטן ובשכונת קרוטונה שבברונקס.
+  - ציטוט: „The oldest of three sons of Daniel B. Salk and Doris Press was raised in East Harlem in Manhattan, and the Crotona section of the Bronx“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 6 · confirmed
+- **c5** לפי הפורוורד, הוריו של סאלק היו מהגרים יהודים אשכנזים עם השכלה פורמלית מועטה, שרצו לראות את ילדיהם מצליחים.
+  - ציטוט: „His parents, Jewish Ashkenazi immigrants with little formal education, were eager to see their children succeed.“
+  - [The Forward, Celebrating 100 Years of Jonas Salk, 2014](https://forward.com/schmooze/208052/celebrating-100-years-of-jonas-salk) · שורה 6 · confirmed
+- **c7** אחרי הסטאז' שלו התקשה סאלק למצוא התמחות או מלגת מחקר מתאימה, בין היתר בגלל האנטישמיות ששררה במרכזים רפואיים ומדעיים רבים.
+  - ציטוט: „Salk had difficulty finding an acceptable residency or research fellowship, partly because of the anti-Semitism that still pervaded many medical and scientific centers“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 9 · confirmed
+- **c8** לפי Mental Floss, סאלק נדחה ממעבדות רבות, אולי בגלל מכסות שהפלו יהודים.
+  - ציטוט: „Although he was rejected from multiple labs, perhaps due to quotas that discriminated against Jewish people,“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 8 · confirmed
+- **c10** ב-1952 דווחו בארצות הברית 57,628 מקרי פוליו, מגפת הפוליו הגרועה ביותר שתועדה בארה"ב.
+  - ציטוט: „1952 The United States reports 57,628 polio cases -- the worst U.S. epidemic on record.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 33 · confirmed
+- **c11** לפי Whonamedit, מגפת 1952 הייתה החמורה בתולדות המדינה: מתוך כ-58,000 מקרים מתו 3,145 ו-21,269 נותרו משותקים.
+  - ציטוט: „The 1952 U.S. epidemic was the worst outbreak in the nation's history. Of nearly 58,000 cases reported that year, 3,145 people died and 21,269 were left with mild to disabling paralysis.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 14 · confirmed
+- **c9** לפי פיטר סאלק, ב-1952 חלו בפוליו כ-58,000 ילדים אמריקאים, יותר מ-21,000 סבלו משיתוק וכ-3,000 מתו.
+  - ציטוט: „In 1952, around 58,000 American children contracted polio. More than 21,000 were paralyzed and 3,000 died.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 4 · confirmed
+- **c14** לפי בנו פיטר, סאלק עבד על חיסון שיכול למנוע מגפת פוליו לחלוטין.
+  - ציטוט: „He was working on a vaccine that could keep a polio epidemic from ever happening again.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 5 · confirmed
+- **c12** פחות מעשרה אחוזים מהחולים מתו, אך רבים יותר שותקו ולא יכלו להזיז ידיים ורגליים או לנשום ללא עזרת מכשירים.
+  - ציטוט: „many more were paralyzed, unable to move their arms or legs or to breathe without the help of artificial respirators called“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 12 · confirmed
+- **c17** בשנות ה-30 הושלך צל על תוכניות חיסון לפוליו, כשני ניסיונות ליצור חיסון נכשלו ביצירת חסינות.
+  - ציטוט: „A pall had been cast over such programs in the 1930s, when two attempts to create a polio vaccine failed to produce immunity.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 12 · confirmed
+- **c19** ב-1949 פיתחו אנדרס, רובינס וולר דרך לגדל נגיף פוליו בתרבית רקמה, פריצת דרך שסייעה ליצירת החיסון.
+  - ציטוט: „Dr. John Enders, Dr. Frederick Robbins and Dr. Thomas Weller develop a way to grow poliovirus in tissue culture, a breakthrough that aided in the creation of the polio vaccine.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 32 · confirmed
+- **c18** אלסי וורד וג'וליוס יאנגנר מצוות סאלק המציאו דרך מהירה לבדוק אם נשארו נגיפי פוליו חיים בדגימות.
+  - ציטוט: „Two members of the team, Elsie Ward and Julius Youngner, came up with a clever way to quickly establish whether live polioviruses were still present in test samples“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 13 · confirmed
+- **c20** לפי Jewish Journal, סאלק פעל נגד הקונצנזוס המדעי שלפיו רק נגיפים חיים יכולים לייצר חיסון יעיל.
+  - ציטוט: „Salk was eschewing the prevailing scientific consensus, which was that only live viruses could produce an effective vaccine.“
+  - [Jewish Journal, Jewish medical researchers saved millions of lives](https://jewishjournal.com/jewish-contributions-to-humanity/315405/jewish-medical-researchers-saved-millions-of-lives/) · שורה 8 · confirmed
+- **c21** ב-2 ביולי 1952 הזריק סאלק את החיסון מנגיף מומת ל-43 ילדים, בסיוע צוות בית ווטסון לילדים נכים.
+  - ציטוט: „On July 2, 1952, assisted by the staff at the D.T. Watson Home for Crippled Children, Jonas Salk injected 43 children with his killed-virus vaccine.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 21 · confirmed
+- **c24** ב-1952 קיבלו כ-15,000 נבדקים באזור פיטסבורג, רובם ילדים, את החיסון בניסויי פיילוט.
+  - ציטוט: „Nearly 15,000 Pittsburgh-area subjects, mostly children, receive the vaccine in pilot trials.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 34 · confirmed
+- **c22** סאלק הודיע שאשתו ושלושת בניו היו בין המתנדבים הראשונים שחוסנו בחיסון שלו.
+  - ציטוט: „He announced that his wife and three sons had been among the first volunteers to be inoculated with his vaccine.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 21 · confirmed
+- **c23** לפי פיטר סאלק, אביו הביא חיסון הביתה, עיקר את המזרקים והמחטים בהרתחה על הכיריים וחיסן את ילדיו.
+  - ציטוט: „My father brought some vaccine home and sterilized the syringes and needles by boiling them on the stove. Then he lined us up.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 7 · confirmed
+- **c13** עד 1953, אחרי קיץ עם 58,000 מקרי פוליו בארצות הברית, מנהל הקרן הלאומית הסכים להשקיע מיליוני דולרים בייצור ובבדיקת החיסון של סאלק.
+  - ציטוט: „By 1953, after a summer of 58,000 cases of polio in the United States,“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 13 · confirmed
+- **c29** הניסויים וההערכה מומנו במענקים בסך 7,500,000 דולר מכספי מצעד הדולרים (March of Dimes) של הקרן הלאומית.
+  - ציטוט: „The field trials and the evaluation were made possible by grants totalling $7,500,000 in March of Dimes Funds from the National Foundation for Infantile Paralysis.“
+  - [University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement](https://sph.umich.edu/polio) · שורה 30 · confirmed
+- **c71** לפי פיטר סאלק, מאה מיליון אמריקאים תרמו למאמץ.
+  - ציטוט: „A hundred million Americans across the country had contributed to the effort.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 21 · confirmed
+- **c25** בין אפריל ליולי 1954 השתתפו בניסוי השדה הלאומי יותר מ-1.8 מיליון תלמידים.
+  - ציטוט: „Between April and July 1954 more than 1.8 million schoolchildren participated in the national field trial of what became known as the Salk polio vaccine.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 14 · confirmed
+- **c27** בניסוי אחד מחצית הילדים קיבלה חיסון והמחצית השנייה פלסבו, ואף רופא או משפחה לא ידעו מי קיבל מה.
+  - ציטוט: „Half of the children received the vaccine while the other half received a placebo injection, and neither the doctors nor the families knew which group the children were in.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 18 · confirmed
+- **c31** לפי האנציקלופדיה, לילדים הצטרפו כ-20,000 רופאים, 40,000 אחיות, 14,000 מנהלי בתי ספר, 50,000 מורים ו-200,000 מתנדבים.
+  - ציטוט: „Added to these young volunteers were some 20,000 doctors; 40,000 nurses; 14,000 school principals; 50,000 teachers; and 200,000 lay volunteers“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 14 · confirmed
+- **c34** ב-12 באפריל 1955 חזר סאלק עם משפחתו לאן ארבור לאסיפה ציבורית גדולה להכרזת התוצאות.
+  - ציטוט: „On 12 April 1955 Salk returned to Ann Arbor with his family for a large public meeting convened to announce the results.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 16 · confirmed
+- **c37** באזורי הפלסבו 33 ילדים מחוסנים שיתקו, לעומת 115 ילדים שלא חוסנו.
+  - ציטוט: „Specifically, 33 inoculated children receaving the complete vaccination series became paralyzed in the placebo areas. This is opposed to 115 uninoculated children.“
+  - [University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement](https://sph.umich.edu/polio) · שורה 21 · confirmed
+- **c38** מבין 233 ילדים מחוסנים חלה אחד בלבד בחשיפה משפחתית, לעומת 8 מתוך 244 ילדים שקיבלו פלסבו.
+  - ציטוט: „Only 1 out of 233 inoculated children developed the disease, while 8 out of 244 children receiving placebo contracted the disease from family contact.“
+  - [University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement](https://sph.umich.edu/polio) · שורה 28 · confirmed
+- **c35** אחרי שפרנסיס הכריז על החיסון כבטוח, יעיל וחזק, הוא קיבל מיד רישיון להפצה מסחרית ממשרד הבריאות, החינוך והרווחה.
+  - ציטוט: „After Francis declared the Salk vaccine safe, effective, and potent, it was immediately licensed for commercial distribution by the Department of Health, Education, and Welfare.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 16 · confirmed
+- **c36** מצעד הדולרים הוציא 9 מיליון דולר כדי להבטיח אספקה מספקת של חיסון בימים שאחרי ההכרזה.
+  - ציטוט: „conducted and financed by the March of Dimes, which also spent $9 million to guarantee adequate vaccine supplies in the days just after the announcement“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 16 · confirmed
+- **c70** לפי הפורוורד, 12 באפריל 1955 כמעט הוכרז כחג לאומי.
+  - ציטוט: „In fact, April 12, 1955 almost became a national holiday“
+  - [The Forward, Celebrating 100 Years of Jonas Salk, 2014](https://forward.com/schmooze/208052/celebrating-100-years-of-jonas-salk) · שורה 9 · confirmed
+- **c54** סאלק הוזמן לבית הלבן, שם הודה לו הנשיא אייזנהאואר בפומבי בשם ההורים והסבים בעולם.
+  - ציטוט: „including a trip to the White House to be publicly thanked by President Dwight D. Eisenhower on behalf of all the parents and grandparents of the world“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 17 · confirmed
+- **c41** לפי סרט של Retro Report, סאלק התנגד בפומבי לרעיון לרשום פטנט על התגלית ולהרוויח ממנה.
+  - ציטוט: „He famously opposed the idea of patenting and profiting off the discovery.“
+  - [Retro Report, Could You Patent the Sun?](https://retroreport.org/?p=7419) · שורה 12 · confirmed
+- **c40** לדברי בנו פיטר, סאלק ראה בכך התפתחות טבעית של המדע, והתוצאות שייכות לעם.
+  - ציטוט: „He just saw this as, this was just a natural evolution of science. The results belong to the people.“
+  - [Retro Report, Could You Patent the Sun?](https://retroreport.org/?p=7419) · שורה 32 · confirmed
+- **c42** לפי Whonamedit, מטרתו היחידה של סאלק הייתה לפתח חיסון בטוח ויעיל במהירות האפשרית, בלי עניין ברווח אישי.
+  - ציטוט: „His sole focus had been to develop a safe and effective vaccine as rapidly as possible, with no interest in personal profit.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 25 · confirmed
+- **c43** לפי Jewish Journal, סאלק סירב לרשום פטנט ובכך ויתר למעשה על הון.
+  - ציטוט: „Remarkably, he declined to patent the disease, effectively turning down the fortune that“
+  - [Jewish Journal, Jewish medical researchers saved millions of lives](https://jewishjournal.com/jewish-contributions-to-humanity/315405/jewish-medical-researchers-saved-millions-of-lives/) · שורה 8 · confirmed
+- **c48** לפי הערכת פורבס, אילו היה סאלק מחזיק בפטנט הוא היה יכול להרוויח 7 מיליארד דולר.
+  - ציטוט: „Forbes estimates that had he owned the patent, Salk could have earned $7 billion.“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 18 · confirmed
+- **c44** לפי בריאן פאלמר, היה קונסנזוס בארגון שהציבור כבר שילם על החיסון בתרומותיו, ופטנט למטרות רווח היה גבייה כפולה.
+  - ציטוט: „There was near unanimity within the organization that the public had already paid for the polio vaccine through their donations“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 22 · confirmed
+- **c46** לפי פאלמר, הארגון כבר התחייב למסור את הנוסחה ותהליכי הייצור של החיסון לכמה חברות תרופות בחינם.
+  - ציטוט: „the organization had already committed to give the formulation and production processes for the vaccine to several pharmaceutical companies for free“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 23 · confirmed
+- **c47** לדברי רוברט קוק-דיגן, הקרן הלאומית הייתה פעילות מחקר ופיתוח מרוכזת ולא למטרות רווח.
+  - ציטוט: „The National Foundation for Infantile Paralysis was a nonprofit, centralized research and development operation“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 24 · confirmed
+- **c51** לדברי מרשיה אנג'ל, בימים ההם היו מדענים שסברו שאפשר להצליח או לעשות טוב, אבל קשה לעשות את שניהם.
+  - ציטוט: „Scientists had the view that you could either do well or do good but that it was tough to do both.“
+  - [Retro Report, Could You Patent the Sun?](https://retroreport.org/?p=7419) · שורה 33 · confirmed
+- **c57** לפי פיטר סאלק, תוך שבע שנים ירד שיעור הפוליו בארצות הברית ב-97 אחוזים.
+  - ציטוט: „Within seven years, enough children were inoculated that the incidence of polio in the U.S. dropped by 97 percent.“
+  - [Smithsonian Magazine, When Fear of Polio Gripped the World](https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/) · שורה 19 · confirmed
+- **c75** לפי NPR, אלברט סאבין פיתח חיסון פומי נגד פוליו ב-1961.
+  - ציטוט: „1961 Dr. Albert Sabin develops an oral polio vaccine.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 38 · confirmed
+- **c76** לפי Whonamedit, סאבין פיתח ב-1960 חיסון מנגיף חי.
+  - ציטוט: „In 1960 the American microbiologist Albert Bruce Sabin developed a vaccine based on live virus.“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 24 · confirmed
+- **c77** לפי Mental Floss, סאבין הציג ב-1962 חיסון פומי בקוביית סוכר מנגיף חי.
+  - ציטוט: „In 1962, Sabin introduced an oral (sugar cube) polio vaccine that contained a live (rather than killed) virus“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 15 · confirmed
+- **c67** בינואר 2000 המליץ ה-CDC להפסיק בהדרגה את השימוש בחיסון הפומי.
+  - ציטוט: „In January 2000 the Centers for Disease Control and Prevention recommended that use of the oral vaccine be phased out“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 20 · confirmed
+- **c62** ב-1956 זכה סאלק בפרס לסקר, ודגל בחיסון חובה.
+  - ציטוט: „In 1956 Salk won the Lasker award. He campaigned for mandatory vaccination, claiming that public health should be considered a“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 25 · confirmed
+- **c68** מכון סאלק נוסד ב-1960 ונפתח רשמית ב-1963, בעיקר במימון מצעד הדולרים.
+  - ציטוט: „Financed largely by the March of Dimes, which insisted on naming the center after its most famous grantee, the Salk Institute was founded in 1960 and formally opened in 1963“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 21 · confirmed
+- **c52** בהמשך חייו רצה סאלק לפתח חיסון לאיידס, ופנה אליו איש הון סיכון שביקש ממנו להקים חברת ביוטכנולוגיה.
+  - ציטוט: „Jonas Salk was interested in trying to develop an AIDS vaccine when he was approached by a venture capitalist and asked to collaborate and form a biotech company.“
+  - [Retro Report, Could You Patent the Sun?](https://retroreport.org/?p=7419) · שורה 42 · confirmed
+- **c69** ב-1987 חזר סאלק למחקר נגיפים והיה ממייסדי Immune Response Corporation לגישה חדשנית לטיפול באיידס.
+  - ציטוט: „he returned to virus research in 1987, when he cofounded the Immune Response Corporation to pursue a typically novel approach to managing AIDS“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 24 · confirmed
+- **c55** שגיאת ייצור במעבדות קאטר השאירה נגיף חי בחלק מהחיסון, וגרמה ל-204 מקרי פוליו הקשורים לחיסון ולאחד-עשר מקרי מוות.
+  - ציטוט: „causing 204 cases of vaccine-associated poliomyelitis, most of them paralytic, as well as eleven deaths“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 17 · confirmed
+- **c63** אלברט סאבין, יריבו המדעי העיקרי של סאלק, פעל בראשית שנות ה-50 לדחות ולהכשיל את ניסוי השדה של חיסון סאלק, אף שהצטרף אחר כך לוועדה שהמליצה על מתן הרישיון.
+  - ציטוט: „In the early 1950s he worked tirelessly to postpone and discredit the field trial of the Salk vaccine, although he later served on the committee that recommended licensing in 1955.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 19 · confirmed
+- **c64** לפי Mental Floss, סאבין מתח ביקורת קולנית על סאלק, כינה אותו "כימאי מטבח" וניסה לפסול את השימוש בנגיף מומת.
+  - ציטוט: „Polish-American scientist Albert Sabin loudly criticized Salk, calling him a kitchen chemist and trying to discredit his choice to use a killed polio virus“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 14 · confirmed
+- **c66** לפי Mental Floss, מדענים אחרים התרעמו על סאלק על שהצליח מחוץ לממסד הרפואי ועל שקיבל את כל ההוקרה.
+  - ציטוט: „Other scientists resented Salk for succeeding outside the medical establishment and for getting all the accolades when he was just one of many researchers working on polio.“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 14 · confirmed
+- **c65** לפי NPR, יאנגנר, אז בן 84, אמר שסאלק פגע בחלק מעמיתיו בכך שסירב לתת קרדיט לתרומתם לפיתוח החיסון.
+  - ציטוט: „Now 84 and a professor emeritus at the University of Pittsburgh, Youngner says Salk offended some of his colleagues by refusing to credit their contributions to the development of the polio vaccine.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 13 · confirmed
+- **c60** סאלק לא נבחר לאקדמיה הלאומית למדעים ולא זכה בפרס נובל, כיבודים שנדונו רבות אחרי 1955.
+  - ציטוט: „he was never elected to the National Academy of Sciences or awarded the Nobel Prize, two honors that were much discussed in the triumphant period after 1955“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 18 · confirmed
+- **c45** לפי פאלמר, עורכי דין של הקרן בדקו לפני הראיון אפשרות לפטנט ומצאו שהחיסון אינו עומד בדרישת החידוש ושהבקשה תיכשל.
+  - ציטוט: „The attorneys concluded that the vaccine didn't meet the novelty requirements for a patent, and the application would fail.“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 23 · confirmed
+- **c50** לפי פאלמר, תשובתו של סאלק למארו היא "משאבת אינטואיציה מסוכנת".
+  - ציטוט: „In fact, Salk's three-sentence response to Murrow is a dangerous intuition pump“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 15 · confirmed
+- **c49** לפי Mental Floss, חוקרים מבקרים את סאלק על שהציג עצמו כאלטרואיסט כשסביר שהיה מודע לכך שהחיסון.
+  - ציטוט: „so some scholars criticize Salk for presenting himself as an altruistic person when he was probably aware that the vaccine“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · שורה 18 · confirmed
+- **c53** לפי פאלמר, חברת סאלק פעלה לרשום פטנט על חיסון האיידס כבר בימיו הראשונים של הפרויקט.
+  - ציטוט: „Although the vaccine eventually failed, Salk's company moved to patent it in its early days of promise.“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 31 · confirmed
+- **c26** לפי האנציקלופדיה, כמעט 450,000 ילדים בכיתות א' עד ג' קיבלו את החיסון בניסוי.
+  - ציטוט: „Almost 450,000 children in the first, second, and third grades received vaccines.“
+  - [Encyclopedia.com, Salk, Jonas Edward](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward) · שורה 14 · confirmed
+- **c73** לפי פאלמר, יותר מ-650,000 ילדים חוסנו.
+  - ציטוט: „More than 650,000 children were vaccinated. Their doctors had to submit forms, and public health officials tracked the information.“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 20 · confirmed
+- **c74** לפי הפורוורד, יותר מ-600,000 תלמידים הוזרקו בחיסון או בפלסבו, ועוד מיליון שימשו קבוצת ביקורת.
+  - ציטוט: „The field trial for the vaccine was one of the largest of its kind, with over 600,000 schoolchildren injected with the vaccine or a placebo, and a million more serving as“
+  - [The Forward, Celebrating 100 Years of Jonas Salk, 2014](https://forward.com/schmooze/208052/celebrating-100-years-of-jonas-salk) · שורה 6 · confirmed
+- **c30** לפי Whonamedit, בניסוי השתתפו 20,000 רופאים ופקידי בריאות הציבור, 64,000 אנשי בתי ספר ו-220,000 מתנדבים.
+  - ציטוט: „involving 20,000 physicians and public health officers, 64,000 school personnel, and 220,000 volunteers“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · שורה 18 · confirmed
+- **c72** לפי פאלמר, בשנה אחת שבה נחשף החיסון תרמו 80 מיליון איש לקרן הלאומית לשיתוק ילדים.
+  - ציטוט: „In the single year that the polio vaccine was unveiled, 80 million people donated money to the National Foundation for Infantile Paralysis“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 21 · confirmed
+- **c59** בראשית שנות ה-50 היו בארה"ב כ-20,000 מקרי פוליו בשנה, ועד 1960 המספר ירד לכ-3,000 בשנה.
+  - ציטוט: „In the early '50s, the U.S. had some 20,000 polio cases a year. Following the introduction of the vaccine in 1955, that figure dropped, falling to about 3,000 per year by 1960.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 9 · confirmed
+- **c78** לפי הפורוורד, בשנות ה-50 אובחנו בארצות הברית בין 25,000 ל-50,000 מקרי פוליו חדשים בשנה.
+  - ציטוט: „In the 1950s, between 25,000 and 50,000 new cases of polio were diagnosed every year in the United States alone.“
+  - [The Forward, Celebrating 100 Years of Jonas Salk, 2014](https://forward.com/schmooze/208052/celebrating-100-years-of-jonas-salk) · שורה 9 · confirmed
+- **c79** לפי פאלמר, בשנים האחרונות שלפני החיסון שיתק הפוליו בין 13,000 ל-20,000 ילדים בשנה.
+  - ציטוט: „Polio paralyzed between 13,000 and 20,000 children annually in the last pre-vaccine years“
+  - [SBS News, Jonas Salk: good at virology, bad at economics](https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3) · שורה 13 · confirmed
+- **c33** בהודעה לעיתונות של אוניברסיטת מישיגן נאמר שהחיסון הוכח כיעיל בשיעור של עד 80-90 אחוזים במניעת פוליו משתק.
+  - ציטוט: „has been proved to be up to 80-90 percent effective in preventing paralytic polio“
+  - [University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement](https://sph.umich.edu/polio) · שורה 9 · confirmed
+- **c58** לפי NPR, עם זמינות החיסון ירד מספר מקרי הפוליו בארצות הברית ב-85-90 אחוזים.
+  - ציטוט: „Once the vaccine becomes available, U.S. polio cases drop by 85-90 percent.“
+  - [NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease](https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease) · שורה 37 · confirmed
+- **c80** לפי מכון סאלק, יונאס סאלק נולד למהגרים יהודים מרוסיה, דניאל ודורה סאלק.
+  - ציטוט: „to Russian-Jewish immigrants Daniel and Dora Salk.“
+  - [Salk Institute, History of Salk](https://www.salk.edu/about/jonas-salk/) · שורה 1 · confirmed
+- **c-aud-20261127-1** הוא היה הבכור משלושה בנים של דניאל סאלק ודורה פרס.
+  - ציטוט: „the eldest of three sons to Russian-Jewish immigrants Daniel and Dora Salk“
+  - [Salk Institute, History of Salk](https://www.salk.edu/about/jonas-salk/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מכון סאלק: מהגרים יהודים מרוסיה
+  - ציטוט: „Russian-Jewish immigrants Daniel and Dora Salk“
+  - [Salk Institute, History of Salk](https://www.salk.edu/about/jonas-salk/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** Whonamedit: מהגרים יהודים אשכנזים מפולין
+  - ציטוט: „to Daniel and Dora Salk, Ashkenazi Jewish immigrants from Poland“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** Mental Floss: אמו דורה עזבה את רוסיה ב-1901; אביו דניאל היה בן למהגרים ממזרח אירופה
+  - ציטוט: „Salk’s mother, Dora, left Russia for the U.S. in 1901“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://www.mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** מכון סאלק: מהגרים יהודים מרוסיה
+  - ציטוט: „Russian-Jewish immigrants Daniel and Dora Salk“
+  - [Salk Institute, History of Salk](https://www.salk.edu/about/jonas-salk/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** Whonamedit: מהגרים יהודים אשכנזים מפולין
+  - ציטוט: „Ashkenazi Jewish immigrants from Poland“
+  - [Whonamedit, מילון שמות רפואיים: Jonas Salk](https://www.whonamedit.com/doctor.cfm/3642.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** מכון סאלק: שני ההורים, דניאל ודורה, היו מהגרים יהודים מרוסיה
+  - ציטוט: „Russian-Jewish immigrants Daniel and Dora Salk“
+  - [Salk Institute, History of Salk](https://www.salk.edu/about/jonas-salk/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** Mental Floss: האב דניאל היה בן למהגרים יהודים ממזרח אירופה; האם דורה היגרה מרוסיה
+  - ציטוט: „Salk’s father, Daniel, was the son of Jewish immigrants who came to America from Eastern Europe“
+  - [Mental Floss, 12 Innocuous Facts About Jonas Salk](https://www.mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** ב-1986 היה סאלק ממייסדי Immune Response Corporation, לגישה חדשנית לטיפול באיידס.
+  - ציטוט: „We were founded in 1986.“
+  - [The Immune Response Corporation, Form 10-K, SEC EDGAR, 2006](https://www.sec.gov/Archives/edgar/data/817785/000093639206000276/a18941e10vk.htm) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Encyclopedia.com, Salk, Jonas Edward · reference · https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/salk-jonas-edward
+- **src2** Whonamedit, מילון שמות רפואיים: Jonas Salk · reference · https://www.whonamedit.com/doctor.cfm/3642.html
+- **src3** University of Michigan School of Public Health, 1955 Polio Vaccine Trial Announcement · organisation · https://sph.umich.edu/polio
+- **src4** NPR, 12.4.2005, Salk Polio Vaccine Conquered Terrifying Disease · press · https://www.npr.org/2005/04/12/4585992/salk-polio-vaccine-conquered-terrifying-disease
+- **src5** Smithsonian Magazine, When Fear of Polio Gripped the World · press · https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/
+- **src6** The Forward, Celebrating 100 Years of Jonas Salk, 2014 · press · https://forward.com/schmooze/208052/celebrating-100-years-of-jonas-salk
+- **src7** Mental Floss, 12 Innocuous Facts About Jonas Salk · press · https://mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk
+- **src8** Jewish Journal, Jewish medical researchers saved millions of lives · press · https://jewishjournal.com/jewish-contributions-to-humanity/315405/jewish-medical-researchers-saved-millions-of-lives/
+- **src9** Retro Report, Could You Patent the Sun? · press · https://retroreport.org/?p=7419
+- **src10** SBS News, Jonas Salk: good at virology, bad at economics · press · https://www.sbs.com.au/news/article/jonas-salk-good-at-virology-bad-at-economics/6puek2wd3
+- **src11** Salk Institute, History of Salk · organisation · https://www.salk.edu/about/jonas-salk/
+- **src9001** Mental Floss, 12 Innocuous Facts About Jonas Salk · press · https://www.mentalfloss.com/article/87578/12-innocuous-facts-about-jonas-salk
+- **src9002** The Immune Response Corporation, Form 10-K, SEC EDGAR, 2006 · official · https://www.sec.gov/Archives/edgar/data/817785/000093639206000276/a18941e10vk.htm
+
+## תמונות (43)
+
+- **m2** סאלק עומד ליד דוכן עם הכיתוב CDC ומחזיק מיקרופון, בביקורו ב-CDC ב-1988.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jonas_Salk_1988.jpg · Wikimedia Commons · קרדיט: CDC · רישיון: Public domain
+- **m4** שלט זיכרון על קיר בליון, בצרפתית, לכבוד ד"ר יונאס סאלק, שמו של החיסון המוזרק נגד פוליו, בנוכחות ידידו ד"ר שארל מרייה ב-12 בנובמבר 1996.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Rue_Jonas_Salk%2C_plaque_en_hommage_au_Dr._Jonas_Salk.jpg · Wikimedia Commons · קרדיט: Romainbehar · רישיון: CC0
+- **m5** תקריב של שלט הזיכרון בליון לכבוד סאלק, שנחשף ב-12 בנובמבר 1996 בנוכחות ד"ר שארל מרייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Plaque_Jonas_Salk_%C3%A0_Lyon_%28Gerland%29.JPG · Wikimedia Commons · קרדיט: Benoît Prieur · רישיון: CC0
+- **m12** יונאס סאלק משוחח עם דוד בן גוריון בירושלים, 1 במאי 1959.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Gurion_-_Jonas_Salk_-_Jerusalem_1959.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m13** ד"ר יונאס סאלק בשדה התעופה של קופנהגן, על רקע מטוסי SAS.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Jonas_Edward_Salk%2C_creator_of_Salk_polio_vaccine%2C_at_Copenhagen_Airport.jpg · Wikimedia Commons · קרדיט: SAS Scandinavian Airlines · רישיון: Public domain
+- **m14** קטעי ראיון טלוויזיה עם סאלק, בכתוביות בקוריאנית: השאלה של מי הפטנט על החיסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Salk_interview.JPG · Wikimedia Commons · קרדיט: Kenneth.jh.han · רישיון: CC BY-SA 3.0
+- **m15** סאלק, אלינור רוזוולט, אלברט סאבין ובייסיל או'קונור ואחרים מול קיר פסלי חזה בהיכל התהילה של שיתוק הילדים, וורם ספרינגס, ג'ורג'יה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt%2C_Albert_Sabin%2C_Jonas_Salk%2C_and_Basil_O%27Connor_at_The_Infantile_Paralysis_Hall_of_Fame_in_Warm..._-_NARA_-_196188.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m16** סאלק, אלינור רוזוולט ובייסיל או'קונור מול קיר פסלי חזה בהיכל התהילה של שיתוק הילדים, וורם ספרינגס, ג'ורג'יה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt%2C_Jonas_Salk%2C_and_Basil_O%27Connor_at_The_Infantile_Paralysis_Hall_of_Fame_in_Warm_Springs%2C_Georgia_-_NARA_-_196184.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m17** פסל חזה של יונאס סאלק בתצוגה במכון בוטנטן, סאו פאולו, ברזיל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Instituto_Butantan_2016_084_-_Jonas_Salk.jpg · Wikimedia Commons · קרדיט: Photograph by Mike Peel (www.mikepeel.net). · רישיון: CC BY-SA 4.0
+- **m18** לוחית הנצחה למגוריו של סאלק ברחוב אלסמיר 853 בברונקס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jonas_Salk_plaque_by_Historic_Landmarks_Preservation_Center_01.jpg · Wikimedia Commons · קרדיט: CmdrDan · רישיון: CC BY-SA 4.0
+- **m19** הכניסה לבניין ברחוב אלסמיר 853 בברונקס, ולצדה לוחית ההנצחה האדומה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jonas_Salk_plaque_by_Historic_Landmarks_Preservation_Center_02.jpg · Wikimedia Commons · קרדיט: CmdrDan · רישיון: CC BY-SA 4.0
+- **m20** מעבר צר בין בנייני לבנים מוביל לבניין שבו התגורר סאלק בברונקס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jonas_Salk_plaque_by_Historic_Landmarks_Preservation_Center_03.jpg · Wikimedia Commons · קרדיט: CmdrDan · רישיון: CC BY-SA 4.0
+- **m21** בנייני לבנים ברחוב אלסמיר בברונקס, ובמעבר ביניהם הבניין שבו התגורר סאלק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jonas_Salk_plaque_by_Historic_Landmarks_Preservation_Center_04.jpg · Wikimedia Commons · קרדיט: CmdrDan · רישיון: CC BY-SA 4.0
+- **m22** מצבת קברו של יונאס סאלק, 28 באוקטובר 1914 – 23 ביוני 1995.
+  - מקור: https://commons.wikimedia.org/wiki/File:JonasSalkgrave.jpg · Wikimedia Commons · קרדיט: Alan Brownsten · רישיון: Public domain
+- **m23** לוחית הוקרה לד"ר יונאס סאלק על קיר בפארק דה ז'רלנד בליון, צרפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Parc_de_Gerland%2C_plaque_en_hommage_au_Dr_Jonas_Salk.jpg · Wikimedia Commons · קרדיט: Romainbehar · רישיון: CC0
+- **m24** שלט היסטורי באוניברסיטת פיטסבורג על מעבדת חקר הנגיפים שבה פותח חיסון הפוליו של סאלק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Salk_Polio_Vaccine_plaque_-_University_of_Pittsburgh_-_IMG_1435.JPG · Wikimedia Commons · קרדיט: Daderot · רישיון: Public domain
+- **m25** אנשי צי ארה"ב וצלב אדום מוסרים חיסוני פוליו לילדים קובנים בגואנטנמו, מרץ 1961.
+  - מקור: https://commons.wikimedia.org/wiki/File:330-PSA-52-61_%28USN_710875%29_%2821277725399%29.jpg · Wikimedia Commons · קרדיט: National Museum of the U.S. Navy · רישיון: Public domain
+- **m26** טפטוף חיסון על קוביות סוכר במשרד הבריאות בבון, גרמניה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025952-0015%2C_Bonn%2C_Gesundheitsamt%2C_Schutzimpfung.jpg · Wikimedia Commons · קרדיט: Jens Gathmann · רישיון: CC BY-SA 3.0 de
+- **m27** משלוח חיסון הפוליו של סאלק מגיע לשדה התעופה סכיפהול, הולנד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eerste_salk-vaccin_voor_polio_arriveert_op_Schiphol%2C_Bestanddeelnr_908-9046.jpg · Wikimedia Commons · קרדיט: Harry Pot / Anefo · רישיון: CC0
+- **m28** מסירת ארגז "Polio Vaccine Rush" עם חיסון סאלק בשדה התעופה סכיפהול, הולנד, 1957.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eerste_salk-vaccin_voor_polio_arriveert_op_Schiphol._Van_links_naar_rechts_W._va%2C_Bestanddeelnr_908-9050.jpg · Wikimedia Commons · קרדיט: Harry Pot / Anefo · רישיון: CC0
+- **m29** אחות עם ילדים ואמהות בחדר המתנה במרפאת חיסוני פוליו, 1956.
+  - מקור: https://commons.wikimedia.org/wiki/File:Polio_vaccine_clinics%2C_1956_%2816429691147%29.jpg · Wikimedia Commons · קרדיט: Mississippi Department of Archives and History · רישיון: No restrictions
+- **m30** אחיות במרפאת חיסוני פוליו, 1956.
+  - מקור: https://commons.wikimedia.org/wiki/File:Polio_vaccine_clinics%2C_1956_%2816450810479%29.jpg · Wikimedia Commons · קרדיט: Mississippi Department of Archives and History · רישיון: No restrictions
+- **m31** כרזה מ-1963 של ה-CDC: הדבורה "וולבי" מעודדת לקחת חיסון פוליו דרך הפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Polio_vaccine_poster.jpg · Wikimedia Commons · קרדיט: Photo Credit: Content Providers(s): CDC/ Mary Hilpertshauser · רישיון: Public domain
+- **m32** ילדים ואמהות ממתינים בחדר במרפאת חיסוני פוליו, 1956.
+  - מקור: https://commons.wikimedia.org/wiki/File:Polio_vaccine%2C_1956_%2816449579590%29.jpg · Wikimedia Commons · קרדיט: Mississippi Department of Archives and History · רישיון: No restrictions
+- **m33** הנשיא ג'רלד פורד מכריז על תוכנית החיסון הלאומית נגד שפעת החזירים; ד"ר יונאס סאלק עומד משמאלו.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Ford_announces_the_National_Swine_Flu_Immunization_Program_-_NARA_-_7064710.jpg · Wikimedia Commons · קרדיט: Ricardo Thomas · רישיון: Public domain
+- **m34** ישיבה בבית הלבן בהשתתפות הנשיא פורד וד"ר יונאס סאלק, בנושא חיסון כלל האמריקאים נגד שפעת החזירים.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Ford_discusses_the_swine_flu_influenza_-_NARA_-_7064712.jpg · Wikimedia Commons · קרדיט: Karl Schumacher · רישיון: Public domain
+- **m35** חיסון משולב מודרני במזרק מוכן, הכולל רכיב נגד פוליו מומת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Boostrix-IPV_vaccine.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m37** אריזת החיסון המשולב Infanrix hexa, הכולל רכיב נגד פוליו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Infanrix_hexa_%28gsk%29.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m52** שלט רחוב יונאס סאלק בליון, צילום מ-2026.
+  - מקור: https://commons.wikimedia.org/wiki/File:Plaque_Rue_Jonas_Salk_-_Lyon_VII_%28FR69%29_-_2026-03-07_-_1.jpg · Wikimedia Commons · קרדיט: Chabe01 · רישיון: CC BY-SA 4.0
+- **m53** קריקטורה מימי מלחמת העולם השנייה: "שיתוק ילדים" אוחז ברגל ילדה, עם קריאה להצטרף למצעד הדולרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22HELP_ME_WIN_MY_VICTORY%5E%5E-_JOIN_THE_MARCH_OF_DIMES%22_-_NARA_-_535617.jpg · Wikimedia Commons · קרדיט: Charles Alston · רישיון: Public domain
+- **m54** ארבעה אנשים מול שלט של מטה מצעד הדולרים לציון יום ההולדת של הנשיא, להילחם בשיתוק ילדים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%28left_to_right%29_Morris_Fishbein_%281889-1976%29%3B_Felix_Joel_Underwood_%281882-1959%29%3B_Anna_Mantel_Fishbein%2C_wife_of_Morris_Fishbein%3B_and_Keith_Morgan_%285493776939%29.jpg · Wikimedia Commons · קרדיט: Smithsonian Institution from United States · רישיון: No restrictions
+- **m55** עובדת בבית הלבן ממיינת ערימות מכתבים עם תרומות של 10 סנט לקרן הלאומית לשיתוק ילדים, 28 בינואר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dimes_for_Infantile_Paralysis_Foundation_flow_into_White_House_for_president._Washington%2C_D.C.%2C_Jan._28._Official_mail_was_nearly_forgotten_today_at_the_White_House_as_letters_containing_LCCN2016872958.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m57** הנשיא רוזוולט רוכש תעודה שמסמנת אותו כ"מייסד" הקרן הלאומית לשיתוק ילדים, 1938.
+  - מקור: https://commons.wikimedia.org/wiki/File:FDR-Enrolled-Founder-1938.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m59** מזכירת הנשיא בערימת מכתבים עם מטבעות של 10 סנט לקרן הלאומית לשיתוק ילדים, 1938.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huge_task_for_Presidential_Secretary._Washington%2C_D.C.%2C_Jan._28._The_White_House_was_virtually_swamped_today_with_letters_containing_10-cent_contributions_to_National_Foundation_for_LCCN2016872960.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m60** ריאת ברזל לתינוקות לצד כרזת "הצטרפו למצעד הדולרים", במוזיאון להיסטוריה רפואית באינדיאנפוליס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Infant_iron_lung.png · Wikimedia Commons · קרדיט: Huw Williams (Huwmanbeing) · רישיון: Public domain
+- **m61** ריקוד במסגרת מצעד הדולרים בניהאלם, וושינגטון, 1954.
+  - מקור: https://commons.wikimedia.org/wiki/File:March_of_Dimes_dance_at_Newhalem%2C_Washington%2C_1954.jpg · Wikimedia Commons · קרדיט: Seattle Municipal Archives · רישיון: CC BY 2.0
+- **m62** מזכירת הנשיא רוזוולט עם הדואר שהגיע לבית הלבן בעקבות קריאה לתרום מטבעות נגד שיתוק ילדים, 1938.
+  - מקור: https://commons.wikimedia.org/wiki/File:March-of-Dimes-Missy-LeHand-1938.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m64** נשים משדרות מהבית הלבן למען הקרן הלאומית לשיתוק ילדים, ליד מיקרופונים של CBS ו-WTOP.
+  - מקור: https://commons.wikimedia.org/wiki/File:Margaret_Truman_in_a_White_House_broadcast_for_the_National_Foundation_for_Infantile_Paralysis_%28March_of_Dimes%29...._-_NARA_-_199642.jpg · Wikimedia Commons · קרדיט: Abbie Rowe · רישיון: Public domain
+- **m65** מוחמד עלי וילדה בכתר, עם כפפת אגרוף שעליה "Join March of Dimes", יוסטון, 1967.
+  - מקור: https://commons.wikimedia.org/wiki/File:Muhammad_Ali_March_of_Dimes_1967.jpg · Wikimedia Commons · קרדיט: Blair Pittman · רישיון: Public domain
+- **m66** בס טרומן ומרגרט טרומן מטילות מטבע לבקבוק בקמפיין תרומות ברחוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Photograph_of_Bess_Truman_and_Margaret_Truman_preparing_to_drop_coins_in_a_bottle_marked_%22Mo.%22_as_part_of_a_public..._-_NARA_-_199309.jpg · Wikimedia Commons · קרדיט: Abbie Rowe · רישיון: Public domain
+- **m67** מיקי רוני, ג'ק בני ואורסון וולס לפני שידור כוכבים שפתח את מערכת התרומות של מצעד הדולרים, ינואר 1940.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rooney_Benny_Welles_January_1940.jpg · Wikimedia Commons · קרדיט: Macfadden Publications, Inc.; photograph by Hyman Fink · רישיון: Public domain
+- **m68** הנשיא רוזוולט, שחלה בעצמו בפוליו, נפגש עם בייסיל או'קונור ממצעד הדולרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roosevelt_OConnor.jpg · Wikimedia Commons · קרדיט: March of Dimes Birth Defects Foundation · רישיון: Public domain
+- **m69** אדם מחזיק כרזת "הצטרפו למצעד הדולרים" עם ריאת ברזל, הופוול, וירג'יניה, ינואר 1951.
+  - מקור: https://commons.wikimedia.org/wiki/File:W.H._Howell%2C_March_of_Dimes_campaign_%286070183056%29.jpg · Wikimedia Commons · קרדיט: The Library of Virginia from USA · רישיון: No restrictions
+
+## סרטונים (5)
+
+- **m7** כתבה של Retro Report על התנגדותו של סאלק לרשום פטנט על חיסון הפוליו, ועל השאלה מה השתנה מאז בתעשיית התרופות. · https://www.youtube.com/watch?v=279IFDWbVPc · RETRO REPORT
+- **m8** סרטון של Global Citizen על תשובתו המפורסמת של סאלק לשאלה של מי הפטנט על החיסון: "של העם". · https://www.youtube.com/watch?v=erHXKP386Nk · Global Citizen
+- **m9** סיפור מצויר בנייר חתוך על ההכרזה ב-12 באפריל 1955 ועל החיסון החינמי של סאלק, תחת השאלה "אפשר לרשום פטנט על השמש?". · https://www.youtube.com/watch?v=Kv5agTWbuT4 · Wholesome True Stories
+- **m10** סרטון שמספר את סיפור החיסון, את מצעד הדולרים ואת הרווח שאבד משום שהחיסון לא נרשם בפטנט ב-1955. · https://www.youtube.com/watch?v=C16qumNraXg · Wait what?
+- **m11** סרטון של אנציקלופדיה בריטניקה עם תיעוד ארכיוני של ילדים חולי פוליו, של סאלק מזריק חיסון ושל בקבוקוני חיסון. · https://www.youtube.com/watch?v=EPXMRZzaZtQ · Encyclopaedia Britannica
+
+## מחלוקות (10)
+
+- כמה ילדים חוסנו בפועל בניסוי השדה?
+  - האנציקלופדיה: כמעט 450,000 ילדים בכיתות א' עד ג' ‹c26›
+  - בריאן פאלמר: יותר מ-650,000 ילדים ‹c73›
+  - הפורוורד: יותר מ-600,000 תלמידים הוזרקו בחיסון או בפלסבו, ועוד מיליון שימשו קבוצת ביקורת ‹c74›
+- כמה אנשים עזרו לארגן את הניסוי, מלבד הילדים?
+  - Whonamedit: 20,000 רופאים ופקידי בריאות הציבור, 64,000 אנשי בתי ספר ו-220,000 מתנדבים ‹c30›
+  - האנציקלופדיה: כ-20,000 רופאים, 40,000 אחיות, 14,000 מנהלי בתי ספר, 50,000 מורים ו-200,000 מתנדבים ‹c31›
+- כמה אנשים תרמו למאמץ נגד הפוליו?
+  - פיטר סאלק: מאה מיליון אמריקאים ‹c71›
+  - בריאן פאלמר: 80 מיליון איש בשנה שבה נחשף החיסון ‹c72›
+- באיזו שנה פותח או הוצג חיסון סאבין?
+  - NPR: ב-1961, חיסון פומי ‹c75›
+  - Whonamedit: ב-1960, חיסון מנגיף חי ‹c76›
+  - Mental Floss: ב-1962, חיסון פומי בקוביית סוכר ‹c77›
+- כמה מקרי פוליו היו בארצות הברית בשנה לפני החיסון?
+  - NPR: כ-20,000 מקרים בשנה בראשית שנות ה-50 ‹c59›
+  - הפורוורד: בין 25,000 ל-50,000 מקרים חדשים בשנה בשנות ה-50 ‹c78›
+  - בריאן פאלמר: בין 13,000 ל-20,000 ילדים משותקים בשנה ‹c79›
+- עד כמה היה החיסון יעיל?
+  - תומס פרנסיס בהכרזה: עד 90% במניעת פוליו משתק ‹c32›
+  - ההודעה לעיתונות של אוניברסיטת מישיגן: עד 80-90 אחוזים במניעת פוליו משתק ‹c33›
+- בכמה ירדו מקרי הפוליו אחרי החיסון?
+  - פיטר סאלק: ירידה של 97 אחוזים תוך שבע שנים ‹c57›
+  - NPR: ירידה של 85-90 אחוזים במקרי הפוליו בארצות הברית בשנים 1955–1957. ‹c58›
+  - NPR: מכ-20,000 מקרים בשנה בראשית שנות ה-50 לכ-3,000 בשנה עד 1960 ‹c59›
+- מאיפה היגרו הוריו של סאלק?
+  - מכון סאלק: מהגרים יהודים מרוסיה ‹c-aud-20261127-2›
+  - Whonamedit: מהגרים יהודים אשכנזים מפולין ‹c-aud-20261127-3›
+  - Mental Floss: אמו דורה עזבה את רוסיה ב-1901; אביו דניאל היה בן למהגרים ממזרח אירופה ‹c-aud-20261127-4›
+- מאיפה היגרו הוריו של סאלק?
+  - מכון סאלק: מהגרים יהודים מרוסיה ‹c-aud-20261127-5›
+  - Whonamedit: מהגרים יהודים אשכנזים מפולין ‹c-aud-20261127-6›
+- האם אביו של סאלק היה מהגר בעצמו?
+  - מכון סאלק: שני ההורים, דניאל ודורה, היו מהגרים יהודים מרוסיה ‹c-aud-20261127-7›
+  - Mental Floss: האב דניאל היה בן למהגרים יהודים ממזרח אירופה; האם דורה היגרה מרוסיה ‹c-aud-20261127-8›
+
+## מה לא נמצא
+
+- לפי Mental Floss, חוקרים אחדים מבקרים את סאלק על שהציג את עצמו כאלטרואיסט, כשכנראה היה מודע לכך שאי אפשר לרשום פטנט על החיסון.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): מה היה שם אמו של סאלק? · https://www.salk.edu/about/jonas-salk/
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.jewishvirtuallibrary.org/jonas-e-salk
+- המקור לא נפתח בהורדה: https://ous.wisc.edu/2015/05/07/jonas-salk-this-weeks-profile-in-jewish-american-heritage/
+- מחלוקת שנרשמה במחקר: האם סאלק "ויתר" על פטנט: עורכי הדין של הקרן הלאומית לשיתוק ילדים (NFIP) סברו שהחיסון אינו ניתן לפטנט בגלל ידע קודם, ולכן ייתכן שלא הייתה אפשרות אמיתית לרשום אותו. בכל זאת תשובתו "אין פטנט" בראיון עם Murrow מצוטטת כהצהרה עקרונית.
+- מחלוקת שנרשמה במחקר: אומדן ה-7 מיליארד דולר שסאלק 'הפסיד' הוא הערכה ספקולטיבית של Forbes ולא עובדה מתועדת.
+- מחלוקת שנרשמה במחקר: מימון המחקר והייצור היה של הקרן הלאומית (March of Dimes) ושל הציבור, והקרן עצמה לא רשמה פטנט. ההחלטה לא הייתה של סאלק לבדו.
+- מחלוקת שנרשמה במחקר: סאלק אינו ישראלי. הוא יהודי אמריקאי, ויש לציין זאת בתוכן. חיסון הפה של אלברט סאבין (גם הוא יהודי) הוא חיסון נפרד שנהג מאוחר יותר.
+- מחלוקת שנרשמה במחקר: מקורות שונים נותנים שנים שונות לפיתוח החיסון (1952, 1953, 1955). שנת 1955 היא שנת ההכרזה על בטיחותו ויעילותו.

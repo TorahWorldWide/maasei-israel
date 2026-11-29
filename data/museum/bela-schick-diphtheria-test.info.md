@@ -1,0 +1,295 @@
+# דף מידע: בלה שיק פיתח בדיקה פשוטה שגילתה אילו ילדים פגיעים לדיפתריה ועזרה להציל אותם
+
+`bela-schick-diphtheria-test` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (63)
+
+- **c10** לפי ג'ושוע סינגר ב-Jewish Press, תיאורים ביוגרפיים מדגישים ששיק גדל במשפחה יהודית ושיהדותו עיצבה את שפתו המוסרית מגיל צעיר.
+  - ציטוט: „Biographical accounts emphasize that Schick grew up in a Jewish family and that his Judaism shaped his moral vocabulary from an early age.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 19 · confirmed
+- **c4** דיפתריה הייתה מחלה נפוצה בתחילת המאה ה-20 ופגעה באלפי ילדים בכל עיר בעולם.
+  - ציטוט: „Diphtheria was a common disease in the early twentieth century and afflicted thousands of children in every city throughout the world.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 11 · confirmed
+- **c14** ב-1913 פיתח שיק, בהסתמך על עבודתו של בהרינג בנוגדנים לרעלן, בדיקה שמראה עד כמה אדם רגיש להידבקות בדיפתריה.
+  - ציטוט: „In 1913, Schick used Behring’s work with antitoxins to develop a test that would show how susceptible a person was to catching diphtheria.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 26 · confirmed
+- **c21** הבדיקה איפשרה לרשויות הבריאות לזהות אילו ילדים חסרי חסינות וזקוקים בדחיפות לחיסון או לטיפול בסרום.
+  - ציטוט: „The test allowed public-health authorities to identify which children lacked immunity and therefore most urgently required immunization or serum therapy“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 2 · confirmed
+- **c23** לפי EBSCO, הבדיקה של שיק הצילה אלפי חיים, בעיקר של ילדים, הנוטים להיות רגישים לדיפתריה.
+  - ציטוט: „His test saved thousands of lives, especially among children, who tend to be susceptible to diphtheria.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 29 · confirmed
+- **c33** שיק הקדיש את מרצו להוראה, למחקר ולרפואה באוניברסיטת וינה, שבה שירת בין 1902 ל-1923.
+  - ציטוט: „he devoted his ample energies to teaching, research, and medical practice at the University of Vienna, where he served from 1902 to 1923“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 8 · confirmed
+- **c34** ב-1923 עזב שיק את וינה והפך לרופא הילדים הראשי בבית החולים הר סיני בניו יורק.
+  - ציטוט: „Schick left Vienna in 1923 to become pediatrician-in-chief at Mt. Sinai Hospital in New York City.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 13 · confirmed
+- **c37** שיק זכה בהוקרות רבות, ובהן מדליית האקדמיה לרפואה של ניו יורק ומדליית הזהב של אדינגהם הבריטית.
+  - ציטוט: „Schick received many honors for his work, including the Medal of the New York Academy of Medicine and the Addingham Gold Medal, a British award.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 7 · confirmed
+- **c19** הבדיקה, שהוכרזה ב-1913, הייתה פשוטה להפליא ויכלה לומר אם אדם פגיע למחלה.
+  - ציטוט: „The test, announced in 1913, was a remarkably simple one that could tell whether a person was vulnerable to the disease.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 10 · confirmed
+- **c1** דיפתריה היא זיהום חיידקי חמור הנגרם מהחיידק Corynebacterium diphtheriae ופוגע בעיקר בדרכי הנשימה העליונות.
+  - ציטוט: „Diphtheria is a serious bacterial infection caused by Corynebacterium diphtheriae, primarily affecting the upper respiratory tract.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 3 · confirmed
+- **c2** החולה בדיפתריה עלול לסבול מחום, מכאבי גרון ומכאבים בכל הגוף.
+  - ציטוט: „The person with this disease may have a fever, a sore throat, and pain all over the body.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 20 · confirmed
+- **c3** לפי טיים, מעטות המחלות שהיו מפחידות כמו דיפתריה, בין היתר משום שהיא קטלנית במיוחד לילדים בני שנתיים עד חמש.
+  - ציטוט: „Few diseases have been so dreaded as diphtheria, partly because it is especially deadly for children in the tender two-to-five age bracket.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 20 · confirmed
+- **c7** בשני העשורים הראשונים של המאה ה-20, לפני הבדיקה והחיסון, נרשמו בארצות הברית לבדה 150,000 עד 200,000 מקרי דיפתריה בשנה.
+  - ציטוט: „the United States alone saw between 150,000 and 200,000 diphtheria cases every year.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 30 · confirmed
+- **c61** לפי Jewish Press, מחקר בניו יורק בתחילת המאה ה-20 הראה שבקרב ילדים יהודים צעירים שכיחות הדיפתריה הייתה נמוכה יותר.
+  - ציטוט: „Research at the beginning of the 20th century in New York showed that young Jewish children exhibited lower incidence of diphtheria.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 8 · confirmed
+- **c5** נגד הדיפתריה פותח סרום סוסים, אך תופעות הלוואי שלו היו רבות עד שרופאים נמנעו לתת אותו אלא אם המטופל היה בסכנה חמורה.
+  - ציטוט: „But the serum had so many side effects that doctors were unwilling to prescribe it unless they knew a patient was seriously in danger of catching diphtheria.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 11 · confirmed
+- **c6** רופאים היו זקוקים לבדיקה שתראה אם מטופל רכש חסינות לדיפתריה.
+  - ציטוט: „They needed a test to show whether a patient had acquired immunity to diphtheria.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 21 · confirmed
+- **c8** בלה שיק נולד ב-16 ביולי 1877 בבוגלאר שבהונגריה, בן לג'ייקוב שיק, סוחר תבואה, וליוהנה פיכלר שיק.
+  - ציטוט: „Schick was born on July 16, 1877 in Boglar, Hungary, the child of Jacob Schick, a grain merchant, and Johanna Pichler Schick.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 8 · confirmed
+- **c9** שיק הצעיר ציטט את התלמוד כדי לשכנע את אביו לאפשר לו להמשיך ללמוד פדיאטריה ולא להצטרף לעסק התבואה המשפחתי בגראץ שבאוסטריה.
+  - ציטוט: „to help persuade his father to allow him to pursue continued education in pediatrics, rather than to join the family grain merchant business in Graz, Austria.“
+  - [Jewish-American Hall of Fame, Béla Schick](https://amuseum.org/jahf/virtour/page18.html) · שורה 7 · confirmed
+- **c55** ב-1908 הפך שיק, רופא ילדים ומיקרוביולוג מבוגלאר שבהונגריה, לעוזרו של תיאודור אשריך באוניברסיטת וינה.
+  - ציטוט: „In 1908, Béla Schick, a pediatrician and microbiologist from Boglár, Hungary, became an assistant to Theodor Escherich at the University of Vienna, Austria.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 26 · confirmed
+- **c12** כרופא צעיר בווינה עבד שיק עם קלמנס פון פירקה על מחלת סרום ורגישויות דומות.
+  - ציטוט: „As a young doctor in Vienna, Schick worked with Clemens von Pirquet on serum sickness and similar sensitivities.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 22 · confirmed
+- **c13** לפי טיים, פון פירקה המציא את בדיקת הטוברקולין, ושיק חשב שאפשר ליישם את אותו רעיון על מחלות אחרות.
+  - ציטוט: „Von Pirquet hit upon the tuberculin test, which shows whether the subject has (or has ever had) tuberculosis, and Schick thought the same idea might be applied to other diseases.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 22 · confirmed
+- **c22** שיק, שהיה רופא ילדים, פתח את חקר הדיפתריה בכך שציין שזו בעיקר מחלת ילדים ושמבוגרים רגישים לה רק לעתים נדירות.
+  - ציטוט: „he began his analysis of diphtheria by noting that it was primarily a disease of children and that adults were only rarely susceptible to it“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 8 · confirmed
+- **c15** בבדיקה מוזרק כ-0.1 מיליליטר של תמיסת רעלן מוחלשת מתחת לעור בתוך הזרוע של המטופל.
+  - ציטוט: „About 0.1 milliliter of a weakened toxin solution is injected just under the skin inside a patient’s arm.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 26 · confirmed
+- **c16** אם המטופל רגיש לדיפתריה, יופיע תוך כמה ימים פריחה אדומה ונפוחה סביב מקום ההזרקה.
+  - ציטוט: „If the patient is susceptible to diphtheria, a reddened, swollen rash (caused by damaged skin cells) will appear around the injection site within a few days.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 26 · confirmed
+- **c17** מי שתוצאת בדיקת שיק שלהם חיובית צריכים להתחסן.
+  - ציטוט: „Those with positive results on the Schick test should be immunized.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 27 · confirmed
+- **c20** גילויו של שיק איפשר לרופאים לטפל ביתר קלות באלה שהיו הפגיעים ביותר.
+  - ציטוט: „Thus, Schick's discovery made it easier for them to treat those who were the most vulnerable.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 11 · confirmed
+- **c30** לפי טיים, ברוב ארצות הברית ובמדינות רבות אחרות התינוקות מקבלים את זריקת ההגנה הראשונה עד גיל שנה.
+  - ציטוט: „Nowadays, throughout most of the U.S. and in many another country, babies get their first protective shot by the time they are a year old.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 23 · confirmed
+- **c31** שנים אחרי הזריקה הראשונה, בדיקת שיק מראה אם החסינות נשמרה או שצריך לחדשה.
+  - ציטוט: „Years after the first shot, the Schick test (two injections, one in each arm) shows whether the immunity has lasted or needs renewing.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 23 · confirmed
+- **c27** במסגרת קמפיין של חמש שנים שאותו תיאם, חילקה חברת מטרופוליטן לייף 85 מיליון פריטי הסברה להורים.
+  - ציטוט: „As part of a five-year campaign that he coordinated, 85 million pieces of literature were distributed by the Metropolitan Life Insurance Company“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 6 · confirmed
+- **c24** לפי אנציקלופדיה יודאיקה, הבדיקה איפשרה אבחון וטיפול מוקדמים וכך אפשרה להציל אלפי חיים.
+  - ציטוט: „This test enabled early diagnosis and treatment and thus made it possible to save thousands of lives.“
+  - [Encyclopedia.com, Schick, Bela (ערך יהודי, מבוסס על Kagan, Jewish Medicine)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/schick-bela) · שורה 6 · confirmed
+- **c54** שיק כתב ב-1964 שהכנסת הבדיקה לשימוש האיצה מאוד את האפשרות למגר את הדיפתריה.
+  - ציטוט: „Putting this test into practice greatly hastened the possibility of wiping out the disease Diphtheria.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 15 · confirmed
+- **c28** לפי Jewish Press, ב-1927 לבדה פגעה הדיפתריה ביותר מ-100,000 אמריקאים וגרמה ליותר מ-10,000 מקרי מוות.
+  - ציטוט: „which, in 1927 alone, attacked over 100,000 Americans and caused over 10,000 deaths.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 6 · confirmed
+- **c60** לפי טיים, שיק הכריז על הבדיקה ב-1913, ותוך עשור חומר חיסון בטוח בהרבה (טוקסואיד) הפחית את רוב הסיכון באמצעי המניעה.
+  - ציטוט: „Schick announced the test in 1913 Within ten years, a new and far safer immunizing substance (toxoid) took most of the risk out of preventive measures.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 23 · confirmed
+- **c25** באמצע עד סוף שנות ה-20, כשהיה זמין חיסון הטוקסואיד המוצלח הראשון, ירד מספר מקרי הדיפתריה בעולם בחדות.
+  - ציטוט: „In the mid- to late 1920’s, when the first successful toxoid vaccine was available, the number of cases of diphtheria around the world dropped dramatically.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 29 · confirmed
+- **c26** עד שנות ה-70 ירד מספר מקרי הדיפתריה בארצות הברית לכ-10 בשנה.
+  - ציטוט: „By the 1970’s, the number of diphtheria cases in the United States had dropped to roughly 10 per year.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 30 · confirmed
+- **c35** לפי EBSCO, כתוצאה מעבודתו מונה שיק ב-1918 לפרופסור יוצא דופן למחלות ילדים באוניברסיטת וינה.
+  - ציטוט: „As a result of his work, Schick was named Extraordinary Professor of Children’s Diseases at the University of Vienna in 1918.“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 29 · confirmed
+- **c39** מדליית הזהב של אגודת Phi Lambda Kappa הוענקה לד"ר בלה שיק, רופא ילדים בבית החולים הר סיני.
+  - ציטוט: „has been awarded to Dr. Bela Schick, pediatrician at the Mount Sinai Hospital.“
+  - [JTA, Dr. Bela Schick gets award of medical society](https://www.jta.org/archive/dr-bela-schick-gets-award-of-medical-society) · שורה 2 · confirmed
+- **c40** בגיל 75 קיבל שיק תואר דוקטור כבוד מאוניברסיטת ישיבה.
+  - ציטוט: „Dr. Schick, who is celebrating his 75th birthday, received an honorary degree of Doctor of Humane Letters conferred by Yeshiva University.“
+  - [JTA, Yeshiva University to establish Schick medical dept](https://www.jta.org/archive/yeshiva-university-to-establish-1000000-schick-medical-dept) · שורה 3 · confirmed
+- **c41** חברים ועמיתים של שיק יזמו קרן של מיליון דולר להקמת מחלקת בלה שיק לרפואת ילדים בקולג' החדש לרפואה של ישיבה.
+  - ציטוט: „friends and colleagues of Dr. Schick will inaugurate a $1,000,000 fund for the establishment of the Bela Schick Department of Pediatrics at the new college.“
+  - [JTA, Yeshiva University to establish Schick medical dept](https://www.jta.org/archive/yeshiva-university-to-establish-1000000-schick-medical-dept) · שורה 3 · confirmed
+- **c42** הקונגרס היהודי-אמריקאי כיבד את שיק, שתואר כרופא ילדים ואימונולוג מפורסם ומגלה בדיקת שיק, בערב שבו השתתפו יותר מ-450 איש.
+  - ציטוט: „Dr. Bela Schick, world famous pediatrician, immunologist and discoverer of the Schick test for diphtheria, was honored here last night by the American Jewish Congress.“
+  - [JTA, Dr. Schick, discoverer of test for diphtheria, honored in New York](https://www.jta.org/archive/dr-schick-discoverer-of-test-for-diphtheria-honored-in-new-york) · שורה 2 · confirmed
+- **c63** היכל התהילה היהודי-אמריקאי הנפיק מדליה לכבוד שיק, מפתח בדיקת שיק לדיפתריה.
+  - ציטוט: „Medal by Gerta Ries Wiener (1990), Bela Schick, Developed Schick Test for Diphtheria.“
+  - [Jewish-American Hall of Fame, Béla Schick](https://amuseum.org/jahf/virtour/page18.html) · שורה 5 · confirmed
+- **c43** לפי טיים, שיק העריך יותר מכל מדליה ספר תודה שעליו חתמו ב-1933 מיליון תלמידי בתי ספר בניו יורק.
+  - ציטוט: „More than the medals he has received he treasures a thank-you book signed in 1933 by a million New York City schoolchildren.“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 25 · confirmed
+- **c53** בית החולים הר סיני נוסד במאה ה-19 כבית החולים של היהודים והיה מוסד רפואי וצדקה יהודי מרכזי בניו יורק.
+  - ציטוט: „originally founded as the Jews’ Hospital in the 19th century and long a venerable central Jewish medical and charitable New York institution“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 22 · confirmed
+- **c62** שיק חקר גם קדחת ארגמן, שחפת ותזונת תינוקות.
+  - ציטוט: „He also made important studies on scarlet fever, tuberculosis, and the nutrition of infants.“
+  - [Encyclopedia.com, Schick, Bela (ערך יהודי, מבוסס על Kagan, Jewish Medicine)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/schick-bela) · שורה 6 · confirmed
+- **c46** שיק לא הציג סטטוסקופ לפני שוידא שהילד רגוע.
+  - ציטוט: „He never displayed a stethoscope until he made sure a child was relaxed.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 14 · confirmed
+- **c47** ב-1932 כתב שיק את הספר הפופולרי Child Care Today, ובו אמונותיו על גידול ילדים.
+  - ציטוט: „in 1932 authored a popular book titled Child Care Today that contained his firm beliefs about how children should be raised.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 15 · confirmed
+- **c48** שיק דגל בענישה מועטה של ילדים ובהימנעות מענישה גופנית.
+  - ציטוט: „He advocated little punishment for children and no corporal punishment.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 15 · confirmed
+- **c49** לפי Jewish Press, החלטתו של שיק לעזוב לאמריקה הצילה את חייו, ויותר משלושים מבני משפחתו הקרובה נרצחו בשואה באוסטריה.
+  - ציטוט: „Schick’s decision to leave for America from Austria, where more than thirty members of his immediate family would be murdered in the Holocaust, saved his life.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 34 · confirmed
+- **c50** שיק תמך בעשרות יהודים שביקשו להיכנס לארצות הברית לפני מלחמת העולם השנייה ובמהלכה.
+  - ציטוט: „he sponsored scores of Jews for admission to the United States before and during the years of World War II.“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 34 · confirmed
+- **c64** בביקור בארץ ישראל ב-1937 התרשם שיק מההתקדמות בבריאות הערבים, בעיקר במחלות מגיפה.
+  - ציטוט: „On a trip to Eretz Yisrael in 1937, he was impressed with advances in Arab health, particularly in epidemic diseases“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 36 · confirmed
+- **c51** שיק נפטר ב-6 בדצמבר 1967 בבית החולים הר סיני אחרי שחלה בדלקת ריאות בשיט בדרום אמריקה.
+  - ציטוט: „Eventually brought back to the United States to Mt. Sinai Hospital, he died on Dec. 6, 1967.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 16 · confirmed
+- **c52** שיק נקבר בבית קברות יהודי בהייסטינגס-און-הדסון, ניו יורק.
+  - ציטוט: „Schick was buried in Westchester Hills Cemetery, Hastings-on-Hudson, N.Y., a Jewish cemetery“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 38 · confirmed
+- **c56** לפי Jewish Press, הבדיקה מתוארכת לתקופה שבין 1910 ל-1913 והיא מזריקה לעור מנה זעירה סטנדרטית של רעלן דיפתריה.
+  - ציטוט: „Dating to the 1910-1913 era, the Schick test is a cutaneous test that introduces a standardized minute dose of diphtheria toxin intradermally“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 2 · confirmed
+- **c44** לפי אנציקלופדיה.קום, שיק העריך פעם שטיפל ביותר ממיליון ילדים.
+  - ציטוט: „At one time, he estimated that he had treated over a million children.“
+  - [Encyclopedia.com, Schick, Bela (1877-1967)](https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 14 · confirmed
+- **c45** לפי טיים, שיק טיפל בעשרות אלפי ילדים בווינה ובניו יורק מאז 1923.
+  - ציטוט: „has treated tens of thousands of children in Vienna and (since 1923) in New York City“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · שורה 25 · confirmed
+- **c57** לפי Jewish Press, תיעוד הפרקטיקה הדתית של שיק, כמו חברות בבית כנסת, שמירת כשרות וחסידות פרטית, פחות מפורט בביוגרפיות.
+  - ציטוט: „the record of his ritual practice – as, for example, his synagogue membership, kashrut observance, and private piety – is less fully documented“
+  - [Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית](https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/) · שורה 21 · confirmed
+- **c65** בלה שיק, רופא ילדים אמריקאי יליד הונגריה, הוא האיש שעל שמו נקראת בדיקת שיק לדיפתריה.
+  - ציטוט: „The test was developed by Bela Schick (1877-1967), a Hungarian pediatrician“
+  - [Encyclopedia.com: Schick Test](https://www.encyclopedia.com/medicine/medical-journals/schick-test) · שורה 9 · confirmed
+- **c66** בלה שיק, רופא ילדים אמריקאי יליד הונגריה, הוא האיש שעל שמו נקראת בדיקת שיק לדיפתריה.
+  - ציטוט: „Schick was born on July 16, 1877 in Boglar, Hungary“
+  - [Encyclopedia.com: Schick Test](https://www.encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · שורה 8 · confirmed
+- **c67** ממציא: בלה שיק, רופא ילדים יליד הונגריה
+  - ציטוט: „In 1908, Béla Schick, a pediatrician and microbiologist from Boglár, Hungary,“
+  - [EBSCO Research Starters, Schick introduces test for diphtheria](https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria) · שורה 26 · confirmed
+- **c68** לזרוע השנייה מוזרק רעלן מומת בחום, כביקורת.
+  - ציטוט: „This consists of diphtheria toxin which has been heated to destroy its activity.“
+  - [Wellcome Library, London's Pulse: Medical Officer of Health report](https://wellcomelibrary.org/moh/report/b18220332/33) · שורה 17 · confirmed
+- **c69** לזרוע השנייה מוזרק רעלן מומת בחום, כביקורת.
+  - ציטוט: „A control injection is given at the same time into the skin of the right arm.“
+  - [Wellcome Library, London's Pulse: Medical Officer of Health report](https://wellcomelibrary.org/moh/report/b18220332/33) · שורה 17 · confirmed
+- **c-aud-20261127-1** שיק חקר גם קדחת ארגמן, שחפת ותזונת תינוקות.
+  - ציטוט: „made contributions to knowledge about scarlet fever“
+  - [Encyclopedia.com: Schick Test](https://www.encyclopedia.com/people/medicine/medicine-biographies/bela-schick) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי טיים, הוא טיפל בעשרות אלפי ילדים בווינה, ומאז 1923 גם בניו יורק
+  - ציטוט: „tens of thousands of children in Vienna and (since 1923) in New York“
+  - [Time, Medicine: Man Behind the Test](https://content.time.com/time/subscriber/article/0,33009,817562,00.html) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src2** Jewish Press, Saul Jay Singer, על יהדותו של בלה שיק ותרומתו הרפואית והחברתית · press · https://jewishpress.com/the-role-of-bela-schicks-judaism-in-his-medical-and-social-contributions/
+- **src3** Encyclopedia.com, Schick, Bela (1877-1967) · reference · https://encyclopedia.com/people/medicine/medicine-biographies/bela-schick
+- **src4** EBSCO Research Starters, Schick introduces test for diphtheria · reference · https://www.ebsco.com/research-starters/history/schick-introduces-test-diphtheria
+- **src5** Time, Medicine: Man Behind the Test · press · https://content.time.com/time/subscriber/article/0,33009,817562,00.html
+- **src6** Jewish-American Hall of Fame, Béla Schick · press · https://amuseum.org/jahf/virtour/page18.html
+- **src7** Encyclopedia.com, Schick, Bela (ערך יהודי, מבוסס על Kagan, Jewish Medicine) · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/schick-bela
+- **src8** JTA, Dr. Bela Schick gets award of medical society · press · https://www.jta.org/archive/dr-bela-schick-gets-award-of-medical-society
+- **src9** JTA, Yeshiva University to establish Schick medical dept · press · https://www.jta.org/archive/yeshiva-university-to-establish-1000000-schick-medical-dept
+- **src10** JTA, Dr. Schick, discoverer of test for diphtheria, honored in New York · press · https://www.jta.org/archive/dr-schick-discoverer-of-test-for-diphtheria-honored-in-new-york
+- **src11** Encyclopedia.com: Schick Test · reference · https://www.encyclopedia.com/medicine/medical-journals/schick-test
+- **src12** Encyclopedia.com: Schick Test · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/bela-schick
+- **src13** Wellcome Library, London's Pulse: Medical Officer of Health report · official · https://wellcomelibrary.org/moh/report/b18220332/33
+
+## תמונות (25)
+
+- **m1** דיוקן בשחור-לבן של בלה שיק, גבר מבוגר בחליפה ובעניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:B%C3%A9la_Schick._Photograph_by_Leo_Katz.jpg · Wikimedia Commons · קרדיט: Leo Katz · רישיון: CC BY-SA 4.0
+- **m2** רופא מזריק לזרועו של ילד בבדיקת שיק, כשאמו וילד צעיר יושבים לידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Schick_Test.jpg · Wikimedia Commons · קרדיט: Unknown photographer/artist · רישיון: Public domain
+- **m3** זרוע עם כתם אדום עגול סביב מקום ההזרקה, תוצאה חיובית של בדיקת שיק.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_diseases_of_infancy_and_childhood_-_designed_for_the_use_of_students_and_practitioners_of_medicine_%281918%29_%2814597559569%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+- **m4** אחיות מתלמדות מתרגלות הזרקה זו לזרועה של זו, ועל השולחן מזרקים וצמר גפן. לפי תיאור הצילום, הן לומדות לבצע את בדיקת שיק בבית הספר לאחיות בניו יורק ב-1942.
+  - מקור: https://commons.wikimedia.org/wiki/File:Epidemics_are_a_latent_possiblity_8b07712v.jpg · Wikimedia Commons · קרדיט: Fritz Henle · רישיון: Public domain
+- **m8** לוח זיכרון בבית ברחוב ארז'בט בבוגלאר שבהונגריה, שבו בלה שיק בילה את ילדותו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Schick_B%C3%A9la_eml%C3%A9kt%C3%A1bla%2C_Erzs%C3%A9bet_utca%2C_2018_Balatonbogl%C3%A1r.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 3.0
+- **m10** פצע עורי של דיפתריה ברגל
+  - מקור: https://commons.wikimedia.org/wiki/File:A_diphtheria_skin_lesion_on_the_leg._PHIL_1941_lores.jpg · Wikimedia Commons · קרדיט: CDC · רישיון: Public domain
+- **m11** בקבוקון של תרופת הדיפתריה של בהרינג, גרמניה, 1914–1918
+  - מקור: https://commons.wikimedia.org/wiki/File:Bottle_of_Behring%27s_diphtheria_remedy%2C_Germany%2C_1914-1918_Wellcome_L0058480.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m12** ילד חולה בדיפתריה עם צוואר נפוח, ה"צוואר השורי" האופייני
+  - מקור: https://commons.wikimedia.org/wiki/File:Diphtheria_bull_neck.5325_lores.jpg · Wikimedia Commons · קרדיט: Photo Credit: Content Providers(s): CDC · רישיון: Public domain
+- **m13** קרום לבנבן אופייני של דיפתריה בגרון, בצילום מבפנים הפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dirty_white_pseudomembrane_classically_seen_in_diphtheria_2013-07-06_11-07.jpg · Wikimedia Commons · קרדיט: User:Dileepunnikri · רישיון: CC BY-SA 3.0
+- **m15** תרשים של תמותה מדיפתריה בצרפת בין 1906 ל-2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Mortalite-diphterie-france-1906-2011.png · Wikimedia Commons · קרדיט: Jstof · רישיון: CC BY-SA 4.0
+- **m16** שרשרת חרוזי זכוכית צבעוניים שנענדה בלונדון ב-1914 כקמע נגד כאבי גרון
+  - מקור: https://commons.wikimedia.org/wiki/File:Necklace_to_protect_from_sore_throats%2C_London%2C_England%2C_1914_Wellcome_L0058293.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m17** מחלקת דיפתריה בבית החולים אלכסנדרה למחלות מדבקות במונטריאול, עם קישוטי חג
+  - מקור: https://commons.wikimedia.org/wiki/File:News._Alexandra_Hospital._Ward_B._Diphteria_Ward_BAnQ_P48S1P01591.jpg · Wikimedia Commons · קרדיט: Conrad Poirier · רישיון: Public domain
+- **m18** ערכת כלי החדרה של או'דוייר לצינורית נשימה, צרפת, 1882–1900
+  - מקור: https://commons.wikimedia.org/wiki/File:O%27Dwyer-type_intubation_set%2C_France%2C_1882-1900_Wellcome_L0057986.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m19** אחות משקה גרון של ילדה בשטיפה, איור מספר רפואי ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Position_of_child_during_irrigation.jpg · Wikimedia Commons · קרדיט: Alfred Loomis &amp; William Thompson · רישיון: Public domain
+- **m20** רופא ואחות מחדירים צינורית לגרונו של ילד, איור מספר רפואי ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Position_of_child_during_operation_of_intubation.jpg · Wikimedia Commons · קרדיט: Alfred Loomis &amp; William Thompson · רישיון: Public domain
+- **m21** כלי מתכת עם מברשת להסרת קרומי דיפתריה מהגרון
+  - מקור: https://commons.wikimedia.org/wiki/File:Quita_membranas_de_difteria.jpg · Wikimedia Commons · קרדיט: Carlos Alustiza Martínez · רישיון: CC BY-SA 4.0
+- **m22** מזרק ואריזה של חיסון מודרני נגד דיפתריה, טטנוס ופוליו
+  - מקור: https://commons.wikimedia.org/wiki/File:REVAXiS_%28UK%29.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m23** שני בקבוקונים מוקדמים של סרום נגד דיפתריה, מלפני 1900 ומאוחר מעט יותר
+  - מקור: https://commons.wikimedia.org/wiki/File:Samples_of_anti-diphteritic_serum_Wellcome_M0013161.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m24** איור משנת 1859 של גרון מבוגר וגרון ילד הנגועים בדיפתריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Throat_of_adult_and_of_a_child_infected_with_diphtheria_%28Diphtheria%2C_1859%29.jpg · Wikimedia Commons · קרדיט: William Harcourt Ranking · רישיון: Public domain
+- **m25** ערכת דגימה לאבחון דיפתריה: מקל עם צמר גפן ומבחנה, מועצת מחוז קנט, אנגליה
+  - מקור: https://commons.wikimedia.org/wiki/File:Throat_swab_used_to_diagnose_diphtheria%2C_England%2C_1901-1930_Wellcome_L0057972.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m26** ציור צבעי מים של שקדים עם כתמי קרום אפורים של דיפתריה בגרון
+  - מקור: https://commons.wikimedia.org/wiki/File:Tonsils%2C_each_with_a_grey_patch_of_diphtheric_%27membrane%27_Wellcome_L0062702.jpg · Wikimedia Commons · קרדיט: Mark, Leonard Portal · רישיון: CC BY 4.0
+- **m27** אחות מצוות רפואי בריטי מחזיקה ילד במחנה קוטופלונג בבנגלדש, בעת התפרצות דיפתריה ב-2017
+  - מקור: https://commons.wikimedia.org/wiki/File:UK_Emergency_Medical_Team_Nurse_Lynsey_Phillips%2C_pictured_with_a_child_who_had_just_tested_negative_for_diphtheria_in_Bangladesh_%2824855655927%29.jpg · Wikimedia Commons · קרדיט: DFID - UK Department for International Development · רישיון: CC BY 2.0
+- **m28** תרשים של שכיחות קדחת ארגמן ודיפתריה, 1913–1929
+  - מקור: https://commons.wikimedia.org/wiki/File:Incidence_of_scarlet_fever_and_dipheteria%3B_1913-29_Wellcome_L0003953.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m29** מודל תלת-ממדי של מולקולת רעלן הדיפתריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Diphtheria_toxin_1DDT.png · Wikimedia Commons · קרדיט: Ayacop · רישיון: Public domain
+- **m30** מזרק היפודרמי ישן לצד בקבוקון של חיסון דיפתריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Hypodermic_syringe%2C_Record_type%2C_by_Hawkins%2C_London_%28A500633_Wellcome_L0057736.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (3)
+
+- **m5** מוזיאון הבריאות בקינגסטון מדגים בקצרה את בדיקת שיק לדיפתריה. · https://www.youtube.com/watch?v=nMRqd2WxPGs · CanadianMuseumOfHealthCare
+- **m6** סרט הסברה בריטי מ-1941 שמסביר את מהות הדיפתריה, את גילוי האנטי-טוקסין ואת חשיבות החיסון להורים. · https://www.youtube.com/watch?v=LqpR5KmfcH4 · Wellcome Library
+- **m7** סרט הסברה מ-1942 על חיסון נגד דיפתריה, שבו ילד מת כי לא חוסן. · https://www.youtube.com/watch?v=lgGch6T_LWQ · Wellcome Library
+
+## מחלוקות (3)
+
+- כמה מקרי דיפתריה היו בארצות הברית?
+  - לפי EBSCO, בשני העשורים הראשונים של המאה ה-20 נרשמו 150,000 עד 200,000 מקרים בשנה ‹c7›
+  - לפי Jewish Press, ב-1927 לבדה היו יותר מ-100,000 מקרים ‹c28›
+- מתי פותחה הבדיקה?
+  - לפי אנציקלופדיה.קום, הבדיקה הוכרזה ב-1913 ‹c19›
+  - לפי Jewish Press, הבדיקה מתוארכת לתקופה שבין 1910 ל-1913 ‹c56›
+- בכמה ילדים טיפל שיק?
+  - לפי אנציקלופדיה.קום, שיק העריך פעם שטיפל ביותר ממיליון ילדים ‹c44›
+  - לפי טיים, הוא טיפל בעשרות אלפי ילדים בווינה, ומאז 1923 גם בניו יורק ‹c45, c-aud-20261127-2›
+
+## מה לא נמצא
+
+- לפי Jewish Press, הביוגרפיות מתעדות פחות את הפרקטיקה הדתית של שיק, כמו חברות בבית כנסת, שמירת כשרות וחסידות פרטית
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://csm.huc.edu/?p=7341
+- מחלוקת שנרשמה במחקר: תאריך הבדיקה מצוין לעיתים כ-1913 ולעיתים כ-1910–1913
+- מחלוקת שנרשמה במחקר: הטענה שקמפיין בן חמש שנים בהובלתו כמעט חיסל את הדיפתריה מופיעה בוויקיפדיה ללא מקור
+- מחלוקת שנרשמה במחקר: הבדיקה איבדה מחשיבותה עם כניסת חיסוני הטוקסואיד

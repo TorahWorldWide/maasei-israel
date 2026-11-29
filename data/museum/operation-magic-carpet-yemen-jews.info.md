@@ -1,0 +1,391 @@
+# דף מידע: מבצע על כנפי נשרים – העלאת יהודי תימן
+
+`operation-magic-carpet-yemen-jews` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c27** לפי ג'רוזלם פוסט, המבצע נעשה במיזם משותף של ממשלת ישראל, הג'וינט האמריקני והסוכנות היהודית.
+  - ציטוט: „The operation was done via a joint venture of the Israeli government, the American Jewish Joint Distribution Committee, and the Jewish Agency.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 5 · confirmed
+- **c1** לפי ארכיון הג'וינט, מבצע שטיח הקסמים העלה לישראל כמעט 49,000 יהודי תימן בין דצמבר 1948 לספטמבר 1950, והג'וינט ארגן ומימן אותו.
+  - ציטוט: „which brought almost 49,000 Yemenite Jews to Israel from December 1948-September 1950. JDC organized and financed the operation.“
+  - [JDC Archives, ארכיון הג'וינט](https://archives.jdc.org/?p=672) · שורה 4 · confirmed
+- **c29** לפי ארכיון הג'וינט, יהודי תימן צעדו כ-200 מייל במדבר לעדן, ושם קיבלו מזון, ביגוד, מחסה ובעיקר סיוע רפואי.
+  - ציטוט: „These Jews had trekked across 200 miles of desert to reach Aden, where food, clothing, shelter, and, above all, medical aid were provided for the malnourished and often ill refugees.“
+  - [JDC Archives, ארכיון הג'וינט](https://archives.jdc.org/?p=53825) · שורה 16 · confirmed
+- **c3** לפי ארכיון הג'וינט, המבצע כלל כמעט 450 טיסות במטוסים שהג'וינט שכר, החל בדצמבר 1948, והמטוס האחרון יצא מעדן ב-19 בספטמבר 1950.
+  - ציטוט: „This massive exodus involved nearly 450 flights on huge JDC-chartered aircraft; it began in December 1948, and the last plane left Aden on September 19, 1950.“
+  - [JDC Archives, ארכיון הג'וינט](https://archives.jdc.org/?p=53825) · שורה 16 · confirmed
+- **c67** לפי ג'רוזלם פוסט, עם הגעתם לישראל נשלחו יהודי תימן למחנות אוהלים ולאחר מכן לכפרים חקלאיים ברחבי הארץ.
+  - ציטוט: „Upon arrival, the Yemenite Jews were sent to tent camps and then moved to agricultural villages across the country.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 10 · confirmed
+- **c26** לפי האנציקלופדיה, בשיא המבצע בסתיו 1949 טסו עד אחד עשר מטוסים סביב השעון מעדן ללוד.
+  - ציטוט: „During the height of this exodus, in the fall of 1949, as many as eleven planes flying around the clock carried people from the departure point in the British protectorate of Aden to Lod Airport in Israel.“
+  - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 8 · confirmed
+- **c48** לפי אלסקה איירליינס, בניו יורק (12 בספטמבר 2017) קיבלה החברה את פרס StandWithUs Savior of Israel על חלקה במבצע.
+  - ציטוט: „where Alaska Airlines was presented with the StandWithUs Savior of Israel Award for their participation in the operation.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 40 · confirmed
+- **c5** לפי אנציקלופדיה, מבצע הטיסות נמשך בין 16 בדצמבר 1948 ל-24 בספטמבר 1950 והביא לישראל את רוב הקהילות היהודיות הקדומות של דרום חצי האי ערב.
+  - ציטוט: „the airlift that, between 16 December 1948 and 24 September 1950, brought most of the ancient Jewish communities of the southern Arabian peninsula to the new State of Israel.“
+  - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 7 · confirmed
+- **c51** לפי מאמר ב-Aish, לאחר מלחמת העולם הראשונה, כשתימן עצמאית, חיי היהודים הפכו בלתי נסבלים וחוקים אנטי-יהודיים חודשו.
+  - ציטוט: „Anti-Semitic laws were revived; Jews were not permitted to walk on pavements;“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 12 · confirmed
+- **c73** לפי עדי יפת פוקס, בימי האימאם יחיא נהנו יהודי תימן מביטחון יחסי בזכות הגנתו הנחרצת.
+  - ציטוט: „בימי שלטונו של האימאם יחיא נהנו היהודים מביטחון יחסי בזכות הגנתו הנחרצת.“
+  - [עדי יפת פוקס, מאמר בכתב העת עיונים בתקומת ישראל](https://iyunim.bgu.ac.il/index.php/iyunim/he/article/download/24/16/23) · שורה 18 · confirmed
+- **c71** לפי עדי יפת פוקס, האירועים הקשים בתימן והיחלשות הגנת האימאם עוררו חרדה וחוסר ודאות ביהודי תימן.
+  - ציטוט: „במאמר אציע כי מסכת האירועים הקשים שקדמו להגירה והיחלשות הגנת האימאם עוררו ביהודי תימן חרדה וחוסר ודאות מתמשכים“
+  - [עדי יפת פוקס, מאמר בכתב העת עיונים בתקומת ישראל](https://iyunim.bgu.ac.il/index.php/iyunim/he/article/download/24/16/23) · שורה 2 · confirmed
+- **c14** לפי ג'רוזלם פוסט, כ-380 טיסות הביאו את העולים לישראל, בעקבות פוגרום בעדן לאחר תוכנית החלוקה של האו"ם ב-1947.
+  - ציטוט: „Some 380 flights carried the olim to Israel, prompted by a pogrom in the British Colony of Aden following the 1947 UN Partition Plan.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 9 · confirmed
+- **c16** לפי מאמר ב-Aish, ב-1947 לאחר הצבעת האו"ם על החלוקה הרגו פורעים ערבים בעדן 82 יהודים והציתו את הרובע היהודי.
+  - ציטוט: „Arab rioters in the adjacent port of Aden, then a British Crown colony and now part of Yemen, killed 82 Jews and torched the Jewish quarter.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 14 · confirmed
+- **c17** לפי ג'רוזלם פוסט (2016), מהומות בעדן פרצו כחודש לאחר החלטת החלוקה, יותר מ-70 יהודים נהרגו והרובע היהודי נבזז ונשרף.
+  - ציטוט: „Riots in Aden broke out a month following the declaration, and more than 70 Yemenite Jews were killed and the Jewish Quarter was looted and burned.“
+  - [Jerusalem Post, On wings of eagles](https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982) · שורה 27 · confirmed
+- **c65** לפי מאיר-גליצנשטיין, יהודי תימן היו דתיים אך עזבו בעיקר משום שידעו שאין להם יכולת להישאר, כפי שעולה ממכתבים לשריבום.
+  - ציטוט: „הם עזבו בעיקר כי הם ידעו שאין להם יכולת להישאר, וזה מה שמראים המכתבים שנשלחו לשריבום.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 60 · confirmed
+- **c70** לפי עדי יפת פוקס, ההסברים הקיימים ליציאה כוללים צירוף נסיבות, מניעים דתיים-משיחיים ויתרונות מעשיים של הקמת מדינת ישראל.
+  - ציטוט: „הסברים לתופעה ציינו צירוף נסיבות בזמן אמת, מניעים דתיים־משיחיים ויתרונות מעשיים שהיו גלומים בהקמת מדינת ישראל.“
+  - [עדי יפת פוקס, מאמר בכתב העת עיונים בתקומת ישראל](https://iyunim.bgu.ac.il/index.php/iyunim/he/article/download/24/16/23) · שורה 2 · confirmed
+- **c18** לפי מאמר ב-Aish, רק במאי 1949, כשאימאם תימן הסכים במפתיע לאפשר לכל היהודים לצאת, הצליחו היהודים לברוח.
+  - ציטוט: „It was not, however, until May 1949, when the Imam of Yemen unexpectedly agreed to permit all Jews to leave his country that they were able to flee.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 14 · confirmed
+- **c74** לפי עדי יפת פוקס, רוב יהודי תימן שיצאו ב-1949 היו דלי אמצעים, נאלצו למכור רכוש בהפסד ולא הצליחו לגבות חובות.
+  - ציטוט: „דלי אמצעים ונאלצו למכור את רכושם בהפסד, הם לא הצליחו לגבות חובות מלקוחותיהם“
+  - [עדי יפת פוקס, מאמר בכתב העת עיונים בתקומת ישראל](https://iyunim.bgu.ac.il/index.php/iyunim/he/article/download/24/16/23) · שורה 6 · confirmed
+- **c76** לפי Ynet, הרב יעקב שריבום, נציג הסוכנות היהודית, נשלח לעדן זמן קצר לפני אביב 1949.
+  - ציטוט: „הרב יעקב שריבום, נציג הסוכנות היהודית, נשלח מעט לפני כן לעדן, אז קולוניה בריטית.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 13 · confirmed
+- **c64** לפי Ynet, שריבום הגיע לתימן ב-1949, ומאחר שמיצרי סואץ נסגרו לאניות ישראליות, הדרך היחידה החוצה הייתה באוויר.
+  - ציטוט: „בשנת 1949 הגיע לתימן. מאחר ומיצרי סואץ נסגרו לאניות ישראליות, הדרך היחידה החוצה מתימן הייתה מהאוויר.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 45 · confirmed
+- **c38** לפי מאמר ב-Aish, יהודי תימן צעדו במשפחות, חלקם מאות קילומטרים, בסופות רוח וחול ובסכנת שודדים ואוכלוסייה עוינת.
+  - ציטוט: „They traveled in family groups, some hundreds of miles, through wind and sandstorm, vulnerable to robbers and a hostile local population“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 29 · confirmed
+- **c52** לפי אלסקה איירליינס, רבים מיהודי תימן מתו בדרך לעדן ממחלות, מרעב או מהתקפות של מקומיים עוינים.
+  - ציטוט: „Many lost their lives along the way, either by disease or starvation, or random attacks by hostile locals.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 10 · confirmed
+- **c37** לפי מאמר ב-Aish, מחנה המעבר בעדן ארגן הג'וינט, ובו עבדו רופאים ועובדים סוציאליים ישראלים בניהולו של מקס לפידס, יהודי אמריקני.
+  - ציטוט: „was organized by the JDC and staffed by Israeli doctors and social workers under the directorship of Max Lapides, an American Jew.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 27 · confirmed
+- **c39** לפי מאמר ב-Aish, במחנה בעדן פגשו הפליטים לראשונה חשמל, תרופות, מים זורמים ושירותים.
+  - ציטוט: „There they encountered electricity, medicines, running water, toilets and personal hygiene for the first time.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 29 · confirmed
+- **c69** לפי הרי ויטלס, נציג הג'וינט במזרח התיכון, בימים שקדמו לדיווח הגיעו לעדן 400 עד 500 יהודים מתימן.
+  - ציטוט: „Viteles, who returned here today from an inspection visit in Aden, said that between 400 and 500 Yemenite Jews had reached the British Colony during the last few days.“
+  - [JTA, ארכיון](https://www.jta.org/archive/j-d-c-representative-gets-british-permission-to-evacuate-all-yemenite-jews-from-aden) · שורה 3 · confirmed
+- **c30** לפי מאמר ב-Aish, הג'וינט הסכים לממן את יציאת יהודי תימן ולארגן את הטיסות אך נזקק למטוסים.
+  - ציטוט: „The American Jewish Joint Distribution Committee (JDC), the international Jewish humanitarian aid organization, agreed to fund the Yemenite exodus and organize the airlift, but they needed aircraft.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 17 · confirmed
+- **c31** לפי מאמר ב-Aish, ג'יימס ווטן גייס 50,000 דולר בהלוואה מסוכנות נסיעות הקשורה לג'וינט.
+  - ציטוט: „Wooten raised the $50,000 by borrowing it from a travel agency associated with the JDC.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 22 · confirmed
+- **c36** לפי מאמר ב-Aish, אלסקה איירליינס הקימה את בסיסה באסמרה שבאריתריאה עם צוות קרקע, טייסים ומטוסים.
+  - ציטוט: „Alaska Airlines set up its base in Asmara, Eritrea with their ground crew, pilots and aircraft,“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 24 · confirmed
+- **c12** לפי אלסקה איירליינס, המבצע נמשך עד 1950 ואלסקה ביצעה למעלה מ-430 טיסות בשני מטוסי DC-4 ומטוס C-46.
+  - ציטוט: „The airlift would continue through 1950 with Alaska Airlines making more than 430 flights, using two DC-4s and a C-46 aircraft.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 31 · confirmed
+- **c25** לפי האנציקלופדיה, המטוסים הגיעו מחברת תעופה אמריקנית שהוקמה במיוחד, Near East Air Transport Company.
+  - ציטוט: „The planes for the airlift came from a specially formed U.S. charter airline, the Near East Air Transport Company.“
+  - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 8 · confirmed
+- **c34** לפי אלסקה איירליינס, כשהצבא הבריטי שאל כמה נוסעים נושא ה-DC-4 (48), הוחלט שהמטוס בתצורתו הקיימת לא יתאים.
+  - ציטוט: „When the British military asked how many people the Alaska Airlines DC-4 could carry (48), it was determined that the aircraft in its current configuration would not work.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 18 · confirmed
+- **c35** לפי אלסקה איירליינס, לאחר הוצאת כל המושבים יכול ה-DC-4 לשאת למעלה ממאה איש.
+  - ציטוט: „By removing all the seats, the Alaska Airlines DC-4 could carry over a hundred people.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 22 · confirmed
+- **c32** לפי מאמר ב-Aish, המטוסים שונו כך שמושבי הנוסעים הוחלפו בספסלים והותקנו מיכלי דלק נוספים.
+  - ציטוט: „So the planes were modified by replacing the regular airline seats with rows of benches and fitting extra fuel tanks down the length of the fuselages between the benches.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 26 · confirmed
+- **c33** לפי מאמר ב-Aish, מטוס שנועד ל-50 נוסעים יכול היה לשאת אחרי השינוי 120.
+  - ציטוט: „Aircraft intended to carry 50 passengers could now carry 120 and fuel would last a skinny extra one hour.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 26 · confirmed
+- **c7** לפי ג'רוזלם פוסט, המבצע החל ביוני 1949 ונגמר ב-24 בספטמבר 1950; התוכנית המקורית הייתה להעלות בהדרגה כ-20,000 איש, אך שמועות על המבצע התפשטו מהר והאיצו אותו.
+  - ציטוט: „It began in June of 1949 and ended on September 24, 1950. The original plan was to gradually bring roughly 20,000 people, but rumors regarding the operation spread quickly, speeding the operation.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 6 · confirmed
+- **c54** לפי מאמר ב-Aish, רבים מהעולים לא ראו מעולם מטוס ופחדו לעלות עליו.
+  - ציטוט: „Nomads who had never seen an airplane before and never lived anywhere but in a tent, many of the immigrants were frightened and refused to board.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 31 · confirmed
+- **c40** לפי אלסקה איירליינס, יהודי תימן הראשונים היססו לעלות למטוס גם משום שהיה זה יום השבת.
+  - ציטוט: „Secondly, the first Yemenite Jews were hesitant to board the aircraft because it was the Jewish holy rest day of Sabbath.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 25 · confirmed
+- **c46** לפי מאמר ב-Aish, המבצע נשמר בסוד מטעמי ביטחון ולמניעת חבלה.
+  - ציטוט: „Operation Magic Carpet was kept secret for reasons of security and to prevent sabotage.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 39 · confirmed
+- **c41** לפי אלסקה איירליינס, הנווט אלג'ין לונג הוביל את המטוס מעל ים סוף כדי להימנע מגילוי או מאש עוינת, ולכן הטיסות נשמרו בסוד.
+  - ציטוט: „Long carefully navigated the aircraft up over the Red Sea to avoid any detection or fire from hostile forces. For this reason, the flights were also kept secret.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 27 · confirmed
+- **c47** לפי ג'רוזלם פוסט (2016), ב-8 בנובמבר 1949 נחשף שממשלת ישראל מטיסה לישראל יותר מ-40,000 יהודי תימן במבצע חשאי.
+  - ציטוט: „On November 8, 1949, it was finally revealed that the Israeli government was airlifting to the Holy Land more than 40,000 Yemenite Jews in a clandestine operation.“
+  - [Jerusalem Post, On wings of eagles](https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982) · שורה 24 · confirmed
+- **c42** לפי מאמר ב-Aish, העבודה הייתה מסוכנת ומטוסים רבים הותקפו בירי.
+  - ציטוט: „The work was dangerous. Many airplanes were shot at.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 36 · confirmed
+- **c43** לפי מאמר ב-Aish, הטייס בוב מגווייר טס 270 עד 300 שעות בחודש, בעוד שבארה"ב המגבלה הייתה 90 שעות.
+  - ציטוט: „Maguire flew between 270 and 300 hours a month. Had he been in the U.S., the limit under its aviation rules was 90 hours.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 33 · confirmed
+- **c45** לפי ג'רוזלם פוסט (2016), במשך כשנה וחצי עבדו הטייסים 16 עד 20 שעות ביום מעל שטח עוין, במטוסים שחרגו מדרישות השירות.
+  - ציטוט: „For almost a year and a half, the pilots worked 16-20 hour days, flying over hostile territory with aircraft that went way over their service requirements.“
+  - [Jerusalem Post, On wings of eagles](https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982) · שורה 33 · confirmed
+- **c44** לפי מאמר ב-Aish, באמצע המבצע אילץ מועצת התעופה האזרחית האמריקנית את אלסקה איירליינס לסגור את עסקי השכר הבינלאומיים שלה.
+  - ציטוט: „Part way through the operation, the U.S. Civil Aeronautics Board forced Alaska Airlines to shut down its international charter business“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 37 · confirmed
+- **c72** לפי מאמר ב-Aish, בטיסות לא אירע מוות או פציעה.
+  - ציטוט: „to Israel. Miraculously not one death or injury occurred.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 38 · confirmed
+- **c68** לפי JTA, השלב הראשון של מבצע שטיח הקסמים הסתיים כשנחתו בלוד 4,500 נשים, ילדים וזקנים אחרונים.
+  - ציטוט: „completed the first phase of its operation this week when the last of 4,500 women, children and elderly men landed at Lydda airport.“
+  - [JTA, ארכיון](https://jta.org/archive/first-phase-of-j-d-c-airlift-flying-yemenite-refugees-to-israel-from-aden-completed) · שורה 2 · confirmed
+- **c6** לפי ג'רוזלם פוסט, ב-24 בספטמבר 1950 הסתיים המבצע בטיסות אחרונות של שני מטוסים שנשאו 177 יהודי תימן לנמל התעופה לוד.
+  - ציטוט: „On September 24, 1950, Operation Magic Carpet concluded with its final flights of two planes carrying 177 Yemenite Jews to Israel's Lod Airport.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 3 · confirmed
+- **c2** לפי ארכיון הג'וינט, הג'וינט ארגן ומימן את הטסתם של כ-48,000 יהודי תימן, כמעט הקהילה כולה, מעדן שבחסות בריטניה לישראל.
+  - ציטוט: „JDC organized and financed the airlift of some 48,000 Yemenite Jews—almost the entire community—from the British Protectorate of Aden to Israel.“
+  - [JDC Archives, ארכיון הג'וינט](https://archives.jdc.org/?p=53825) · שורה 16 · confirmed
+- **c4** לפי אנציקלופדיה, בין המפונים היו כ-43,000 יהודי תימן, יותר מ-3,000 יהודי עדן וכמעט 1,000 יהודי חבאן מחדרמות.
+  - ציטוט: „The evacuees included about 43,000 Yemenites, more than 3,000 Adenis, and nearly 1,000 Habbanis (from Hadramawt).“
+  - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 7 · confirmed
+- **c28** לפי ארכיון הג'וינט, עד סוף 1950 הגיעו לישראל כ-440,000 יהודים בסיוע הג'וינט ובשיתוף הסוכנות היהודית.
+  - ציטוט: „By the end of 1950, some 440,000 Jews had reached Israel with the aid of JDC, in cooperation with the Jewish Agency for Israel.“
+  - [JDC Archives, ארכיון הג'וינט](https://archives.jdc.org/?p=53825) · שורה 15 · confirmed
+- **c49** לפי אלסקה איירליינס, לונג קיבל את פרס מימון של הפדרציה הספרדית האמריקנית, והוא אחרון אנשי הצוות של אלסקה ששרדו מהמבצע.
+  - ציטוט: „Maimonides Friendship Award, and is the last surviving Alaska Airlines crew member who participated in the airlift.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 40 · confirmed
+- **c50** לפי אלסקה איירליינס, שחר אזני מ-StandWithUs ניו יורק אמר שסביו ובני משפחתו היו יהודי תימן שהובאו לישראל.
+  - ציטוט: „Shahar Azani, executive director of the Israel Education Organization, StandWithUs New York, said his grandparents and extended family were Yemenite Jews brought to Israel“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 36 · confirmed
+- **c20** לפי אסתר מאיר-גליצנשטיין (Israel Studies, 2011), עלייתם של יותר מ-40,000 יהודי תימן ב-1949 הייתה פרי יוזמה ישראלית בשיתוף ארגונים יהודיים ושליטי עדן ותימן.
+  - ציטוט: „Their arrival was the result of an Israeli initiative, in cooperation with Jewish organizations and the rulers of Aden and Yemen.“
+  - [Israel Studies, 2011, "Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel"](https://muse.jhu.edu/article/448679) · שורה 15 · confirmed
+- **c21** לפי מאיר-גליצנשטיין, היציאה ההדרגתית המתוכננת הפכה ליציאה המונית נמהרת שעלתה בחייהם של מאות.
+  - ציטוט: „the gradual, planned departure turned into a hasty mass exodus that cost hundreds of lives“
+  - [Israel Studies, 2011, "Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel"](https://muse.jhu.edu/article/448679) · שורה 15 · confirmed
+- **c22** לפי מאיר-גליצנשטיין, הסבל והקורבנות נבעו בעיקר מכשלי המארגנים: הג'וינט, שהיה אחראי על המבצע בסיוע הסוכנות היהודית, וממשלת ישראל.
+  - ציטוט: „The suffering and the victims were mostly the result of failures by the organizers: the American Jewish Joint Distribution Committee, in charge of the operation with the assistance of the Jewish Agency, and the government of Israel.“
+  - [Israel Studies, 2011, "Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel"](https://muse.jhu.edu/article/448679) · שורה 15 · confirmed
+- **c59** לפי מאיר-גליצנשטיין, הג'וינט תבע להיות האחראי הבלעדי על תכנון המבצע והפקתו, וישראל הסכימה.
+  - ציטוט: „אך מה שקרה במקרה הזה, למרבה הצער, שהם תבעו להיות האחראים הבלעדיים על תכנון המבצע על כל שלביו והפקתו.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 29 · confirmed
+- **c60** לפי מאיר-גליצנשטיין, הרב יעקב שריבום, נציג הסוכנות היהודית בעדן, סבר שהג'וינט לא יוכל לעמוד במשימה מחוסר ניסיון.
+  - ציטוט: „הוא חשב שהארגון לא יהיה מסוגל לעמוד במשימה מחוסר ניסיון.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 30 · confirmed
+- **c62** לפי מאיר-גליצנשטיין, מחנה גאולה בעדן יועד לקבוצה קטנה בהרבה, ולקו הוקצו שני מטוסים בלבד ללא כוח אדם וצוותי רפואה מתאימים.
+  - ציטוט: „מחנה 'גאולה' בעדן היה מיועד לקבוצה קטנה בהרבה. שני מטוסים בלבד הוקצו לקו, ללא כוח אדם מתאים וצוותי רפואה.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 25 · confirmed
+- **c56** לפי מאיר-גליצנשטיין, במחנה גאולה היו אז שתי אחיות בלבד על 14 אלף איש ללא מחסה או מזון ומים מספקים.
+  - ציטוט: „במחנה 'גאולה' בתקופה הזו היו שתי אחיות בלבד - על 14 אלף איש בלי שום מחסה, או מזון ומים מספקים.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 63 · confirmed
+- **c55** לפי אסתר מאיר-גליצנשטיין בראיון ל-Ynet (2016), בחודשיים הראשונים של מחנה גאולה אנשים מתו מהתייבשות ומחלות זיהומיות ונקברו כ-700 קורבנות.
+  - ציטוט: „אנשים פשוט מתו: מהתייבשות, ממחלות זיהומיות. נפתח במחנה בית קברות מאולתר שבו נקברו כ-700 קורבנות.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 38 · confirmed
+- **c57** לפי מאיר-גליצנשטיין, יש בידיה רשימה של 429 קורבנות מתוך 700 שנקברו במחנה גאולה.
+  - ציטוט: „יש בידי כיום רשימה של 429 קורבנות מתוך ה-700 שנקברו במחנה.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 64 · confirmed
+- **c63** לפי מאיר-גליצנשטיין, הבריטים סגרו את הגבול כשראו את מספרי הנוהרים לעדן, וכ-5,000 איש שהמתינו שם חלו במלריה.
+  - ציטוט: „כשהבריטים רואים את המספרים שנוהרים לעדן, הם סוגרים את הגבול. 5,000 איש שממתינים שם חולים במלריה.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 39 · confirmed
+- **c58** לפי מאיר-גליצנשטיין, אף עלייה לא שילמה מחיר כזה לאחר הקמת מדינת ישראל.
+  - ציטוט: „אף עלייה לא שילמה מחיר כזה אחרי שהוקמה מדינת ישראל“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 66 · confirmed
+- **c66** לפי מאיר-גליצנשטיין, ניסיונה להקים אנדרטה בהר הרצל לקורבנות יהודי תימן לא צלח.
+  - ציטוט: „כדי שלפחות תהיה לאנשים האלה אנדרטה בהר הרצל, כפי שיש לקורבנות האתיופים - זה לא קרה.“
+  - [Ynet](https://www.ynet.co.il/articles/0,7340,L-4778918,00.html) · שורה 67 · confirmed
+- **c15** לפי ג'רוזלם פוסט, הפוגרום בעדן הוביל למותם של לפחות 82 יהודים ולהרס של כמה בתי יהודים.
+  - ציטוט: „This led to the deaths of at least 82 Jews and destroyed several Jewish homes.“
+  - [Jerusalem Post, On this day: the conclusion of Operation Magic Carpet](https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199) · שורה 9 · confirmed
+- **c10** לפי ג'רוזלם פוסט (2016), המבצע החל בדצמבר 1948 ונמשך עד דצמבר 1949, עם גלי עלייה קטנים גם בשנות ה-50.
+  - ציטוט: „Operation Wings of Eagles, also known as Operation Magic Carpet, began in December 1948 and lasted until December 1949, with minor waves of aliya taking place in the 1950s as well.“
+  - [Jerusalem Post, On wings of eagles](https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982) · שורה 25 · confirmed
+- **c8** לפי JTA מ-1950, מבצע שטיח הקסמים של הג'וינט החל באוקטובר 1948, שנתיים לפני סיומו.
+  - ציטוט: „After the last planes land at Lydda airport a solemn ceremony will be held to mark the end of the operation which began two years ago, in October, 1948.“
+  - [JTA (Jewish Telegraphic Agency), ארכיון, סוף המבצע ב-1950](https://jta.org/archive/j-d-c-s-operation-magic-carpet-ends-as-last-yemenite-jews-land-at-israel-airport) · שורה 3 · confirmed
+- **c9** לפי אתר Israel Education, הטיסות שתיאמו הג'וינט והסוכנות היהודית החלו בפברואר 1949.
+  - ציטוט: „The airlifts coordinated the Joint Distribution Committee and the Jewish Agency began in February 1949.“
+  - [Israel Education, Operation Magic Carpet Ends](https://israeled.org/operation-magic-carpet) · שורה 7 · confirmed
+- **c11** לפי מאמר ב-Aish, עד סיום המבצע בספטמבר 1950 ביצעו 28 טייסי אלסקה איירליינס כ-380 טיסות והטיסו 48,818 פליטים.
+  - ציטוט: „By the time Operation Magic Carpet ended in September 1950, 28 Alaska Airlines pilots had made some 380 flights and airlifted 48,818 refugees“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · שורה 38 · confirmed
+- **c53** לפי ג'רוזלם פוסט (2016), בציטוט מטודור פרפיט, רוב יהודי תימן ראו מטוסים בשמי תימן ויותר או פחות ידעו מה קורה בפלשתינה.
+  - ציטוט: „most of them had seen planes flying over Yemen and knew more or less what was happening in Palestine“
+  - [Jerusalem Post, On wings of eagles](https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982) · שורה 44 · confirmed
+- **c13** לפי אלסקה איירליינס, בסוף המבצע היא נשאה 49,000 יהודי תימן מעדן לתל אביב.
+  - ציטוט: „At the end of the mission, Alaska Airlines had carried 49,000 Yemenite Jews from Aden to Tel Aviv.“
+  - [Alaska Airlines, אתר החדשות של החברה](https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings) · שורה 31 · confirmed
+- **c23** לפי מאיר-גליצנשטיין, ב-1949 הגיעו לישראל רוב יהודי תימן, יותר מ-40,000 איש.
+  - ציטוט: „In 1949 the majority of Yemenite Jewry—more than 40,000 persons—arrived in Israel.“
+  - [Israel Studies, 2011, "Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel"](https://muse.jhu.edu/article/448679) · שורה 15 · confirmed
+- **c24** לפי האנציקלופדיה, המבצע נוהל בידי הסוכנות היהודית בסיוע הג'וינט האמריקני.
+  - ציטוט: „This dramatic operation was run by the Jewish Agency with assistance from the American Joint Distribution Committee.“
+  - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 8 · confirmed
+
+## מקורות (14)
+
+- **src1** Jerusalem Post, On this day: the conclusion of Operation Magic Carpet · press · https://www.jpost.com/israel-news/on-this-day-the-conclusion-of-operation-magic-carpet-680199
+- **src2** JDC Archives, ארכיון הג'וינט · organisation · https://archives.jdc.org/?p=672
+- **src3** JDC Archives, ארכיון הג'וינט · organisation · https://archives.jdc.org/?p=53825
+- **src4** Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com · reference · https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation
+- **src5** Alaska Airlines, אתר החדשות של החברה · organisation · https://news.alaskaair.com/press-center/latest-news/post_tag/on-eagles-wings
+- **src6** Aish.com, Alaska Airlines and the Jews of Yemen · press · https://aish.com/alaska-airlines-and-the-jews-of-yemen/
+- **src7** עדי יפת פוקס, מאמר בכתב העת עיונים בתקומת ישראל · press · https://iyunim.bgu.ac.il/index.php/iyunim/he/article/download/24/16/23
+- **src8** Jerusalem Post, On wings of eagles · press · https://www.jpost.com/christian-news/on-wings-of-eagles-operation-to-bring-yemenite-jews-to-israel-471982
+- **src9** Ynet · press · https://www.ynet.co.il/articles/0,7340,L-4778918,00.html
+- **src10** JTA, ארכיון · press · https://www.jta.org/archive/j-d-c-representative-gets-british-permission-to-evacuate-all-yemenite-jews-from-aden
+- **src11** JTA, ארכיון · press · https://jta.org/archive/first-phase-of-j-d-c-airlift-flying-yemenite-refugees-to-israel-from-aden-completed
+- **src12** Israel Studies, 2011, "Operation Magic Carpet: Constructing the Myth of the Magical Immigration of Yemenite Jews to Israel" · press · https://muse.jhu.edu/article/448679
+- **src13** JTA (Jewish Telegraphic Agency), ארכיון, סוף המבצע ב-1950 · press · https://jta.org/archive/j-d-c-s-operation-magic-carpet-ends-as-last-yemenite-jews-land-at-israel-airport
+- **src14** Israel Education, Operation Magic Carpet Ends · press · https://israeled.org/operation-magic-carpet
+
+## תמונות (42)
+
+- **m1** עולים יהודים מתימן יושבים צפופים על ספסלים בתוך מטוס, במהלך מבצע שטיח הקסמים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Op_Magic_Carpet_%28Yemenites%29.jpg · Wikimedia Commons · קרדיט: The original uploader was Humus sapiens at English Wikipedia. · רישיון: Public domain
+- **m2** הנשיא ריבלין באולם באירוע במשכן הנשיא עם נווט שהשתתף במבצע שטיח הקסמים, בין אורחים היושבים בקהל (מרץ 2018).
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_navigator_who_took_part_in_Operation_Magic_Carpet%2C_March_2018_%282549%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m3** הנשיא ריבלין מקבל מזכרת מידי נווט בן 90 שהשתתף במבצע שטיח הקסמים (מרץ 2018).
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_navigator_who_took_part_in_Operation_Magic_Carpet%2C_March_2018_%287218%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m4** הנשיא ריבלין לוחץ יד לנווט בן 90 שהשתתף במבצע שטיח הקסמים (מרץ 2018).
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_navigator_who_took_part_in_Operation_Magic_Carpet%2C_March_2018_%282646%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m5** הנשיא ריבלין משוחח עם הנווט בן ה-90 מהמבצע, בנוכחות אדם נוסף, במשכן הנשיא (מרץ 2018).
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_navigator_who_took_part_in_Operation_Magic_Carpet%2C_March_2018_%287108%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m6** משפחה יהודית מתימן צועדת במדבר אל מחנה קליטה שהג'וינט הקים ליד עדן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yemenites_go_to_Aden.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m7** יהודי תימן ממתינים בשדה התעופה בעדן ליד מטוס, כדי לעלות לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yemenites_at_Aden_airport.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m13** נשים וילדים יהודים מתימן ליד אוהלים במחנה חאשד שליד עדן
+  - מקור: https://commons.wikimedia.org/wiki/File:12_years_old_Jewish_Yemenite_mother.jpg · Wikimedia Commons · קרדיט: David Eldan · רישיון: Public domain
+- **m14** גבר יהודי מתימן נושא חבילות מצעים ליד מטוס 4X-ADN של Near East Air Transport
+  - מקור: https://commons.wikimedia.org/wiki/File:4X-ADN_Operation_Magic_Carpet.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m15** עולים ואנשים נוספים ליד מדרגות מטוס 4X-ADN של Near East Air Transport
+  - מקור: https://commons.wikimedia.org/wiki/File:4X-ADN_Operation_Magic_Carpet1.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m17** עולים עם שקים, קומקומים ופחים על מישור שטוח בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136094105171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m18** עולים עולים במדרגות מטוס Near East Air מתחת לכנף, בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136269005171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m19** יהודי תימן עולים במדרגות המטוס, ובתוכו אנשי צוות, בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136269105171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m20** איש צוות במדים מחזיק ילד על מדרגות המטוס, ומתחתיו עולים ממתינים בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136269205171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m21** איש צוות במדים ונער על מדרגות המטוס, ומאחוריהם תור של עולים
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136269305171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m22** קהל צפוף של עולים ממתין לעלות למטוס Near East Air בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136269405171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m23** מטוס דאגלס DC-4 על הקרקע בשדה התעופה בעדן, ואנשים ממתינים ליד המדרגות
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136749905171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m24** אישה עם חבילה על משקל מתחת לכנף המטוס, ואנשים ממתינים סביבה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136750005171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m26** גבר ואישה תימנים עם חבילות על מישור שטוח בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136750205171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m27** נוסעים יהודים מתימן בתוך תא הנוסעים של המטוס
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136890605171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m28** מבט מחלון המטוס על מחנה ועל שדה שטוח ליד עדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136890705171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m30** אב, אם וילדים בתוך המטוס, אחד הילדים ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136890905171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m32** מבט מחלון המטוס על יישוב קטן על קו החוף, מתחת להרים
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136891205171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m33** איש צוות במשקפי שמש בתא הטייס
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136891505171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m34** איש צוות בתא הטייס מביט קדימה
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008136891605171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m35** גבר בכובע קש משוחח עם גבר תימני חובש כומתה, וילד מביט מאחוריהם
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008137201805171.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m36** ארבעה גברים יושבים ומשוחחים בחדר בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Aden_%28997008137202005171.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m37** האחות ויקטוריה בן ארויה, שעלתה מבולגריה, עם אם תימנית ותינוקה בעין שמר; ברקע בית התינוקות של המחנה
+  - מקור: https://commons.wikimedia.org/wiki/File:EIN_SHEMER_-_Nurse%2C_mother_and_baby.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m38** גבר עומד מול גברים היושבים על מיטה בין אוהלי מחנה גאולה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136508205171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m39** משפחות יושבות בצפיפות בתוך מבנה קל במחנה גאולה בעדן, ואחות עומדת בצד
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136767405171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m40** מחסה בעל גג קש במחנה גאולה בעדן, ואנשים עומדים סביב כלי מים
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136768405171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m41** אישה נושאת פח על ראשה במחנה גאולה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136769505171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m42** ילדה ואישה ליד אוהל במחנה גאולה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136891705171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m43** אישה עומדת ליד שורת אוהלים במחנה גאולה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136892905171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m45** איש במדים משוחח עם גברים תימנים במחנה גאולה בעדן
+  - מקור: https://commons.wikimedia.org/wiki/File:Geulah_camp%2C_Aden_%28997008136895405171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+- **m46** ילדים מחייכים נושאים צעצועי פלסטיק ובובות במחנה חאשד ליד עדן
+  - מקור: https://commons.wikimedia.org/wiki/File:HASHED_CAMP_NEAR_ADEN.jpg · Wikimedia Commons · קרדיט: David Eldan · רישיון: Public domain
+- **m47** בול ישראלי משנת 1960 לשנת הפליט העולמית: משפחה על שטיח מעופף, עם הציטוט 'ואשא אתכם על כנפי נשרים'
+  - מקור: https://commons.wikimedia.org/wiki/File:International_refugee_year_stamp_Israel_-_Exodus_19-4.jpg · Wikimedia Commons · קרדיט: Designer: Otte Wallish · רישיון: Public domain
+- **m48** ציור גרפיטי 'על כנפי נשרים' של סולומון סוזה בשוק מחנה יהודה בירושלים, מחווה למבצע
+  - מקור: https://commons.wikimedia.org/wiki/File:Mahane_Yehuda_Market_mural3.jpg · Wikimedia Commons · קרדיט: Yoninah · רישיון: CC BY-SA 4.0
+- **m51** נערה יהודייה מתימן בלבוש מסורתי במחנה חאשד ליד עדן
+  - מקור: https://commons.wikimedia.org/wiki/File:A_JEWISH_YEMENITE_GIRL%2C_DRESSED_IN_HER_NATIVE_DRESS%2C_HASHED_CAMP_NEAR_ADEN%2C_YEMEN.D859-010.jpg · Wikimedia Commons · קרדיט: David Eldan · רישיון: Public domain
+- **m54** משפחה תימנית סביב שולחן בליל שבת
+  - מקור: https://commons.wikimedia.org/wiki/File:A_YEMENITE_FAMILY_GATHERED_AROUND_THE_TABLE_DURING_SHABBAT.D827-014.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m56** משפחות תימניות יושבות בצל מחסה בשכונת עזרה ובצרון בראשון לציון
+  - מקור: https://commons.wikimedia.org/wiki/File:A_YEMENITE_FAMILY_IN_THE_EZRA_UBITZARON_QUARTER_INRISHON_LEZION._%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%A2%D7%95%D7%9C%D7%99%D7%9D_%D7%9E%D7%AA%D7%99%D7%9E%D7%9F_%D7%91%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%90%D7%95%D7%94%D7%9C%D7%99%D7%9D_%D7%97%D7%93%D7%A9%D7%94_%D7%91%D7%A8%D7%90%D7%A9%D7%95%D7%9F_%D7%9C%D7%A6%D7%99%D7%95%D7%9F.D842-006.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+- **m57** נערה תימנית בלבוש מסורתי ובכיסוי ראש מעוטר
+  - מקור: https://commons.wikimedia.org/wiki/File:A_YEMENITE_GIRL_IN_TRADITIONAL_DRESS.D827-007.jpg · Wikimedia Commons · קרדיט: Zoltan Kluger · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m8** כתבת חדשות כאן: 70 שנה אחרי, עולים מתימן מספרים על מבצע העלייה ועל הכשלים של המארגנים, שהובילו למותם של מאות. · https://www.youtube.com/watch?v=YrlhkscdlyQ · כאן | חדשות - תאגיד השידור הישראלי
+- **m9** קטע מארכיון הג'וינט משנת 1949: יהודי תימן מגיעים לשדה התעופה בעדן אחרי מסע במדבר ובהרים. · https://www.youtube.com/watch?v=yzedwHUGgWM · TheJDCArchives
+- **m10** דיווח של World Israel News: הטייס אלג'ין לונג, בן 91, חוזר לישראל 69 שנה אחרי הטסת יהודי תימן ופוגש ניצולים. · https://www.youtube.com/watch?v=E1YmdmjiyfI · World Israel News
+- **m11** ערב לכבוד אלג'ין לונג, נווט אלסקה איירליינס שהשתתף בגשר האווירי של 1949 שהציל אלפי יהודי תימן. · https://www.youtube.com/watch?v=6tuuxFlJQ1I · JBS
+- **m12** סרט תיעודי מארכיון הסרטים היהודי ע"ש שפילברג על הטסת יהודי תימן מעדן במבצע שטיח הקסמים. · https://www.youtube.com/watch?v=92-Py3wheAg · Hebrew University of Jerusalem
+
+## מחלוקות (8)
+
+- כמה יהודים נהרגו בפוגרום בעדן ב-1947?
+  - ג'רוזלם פוסט: לפחות 82 יהודים, וכמה בתי יהודים נהרסו ‹c15›
+  - Aish: 82 יהודים, והרובע היהודי הוצת ‹c16›
+  - ג'רוזלם פוסט (2016): יותר מ-70 יהודים, והרובע היהודי נבזז ונשרף ‹c17›
+- מתי התחיל המבצע?
+  - ארכיון הג'וינט: בדצמבר 1948 ‹c3›
+  - האנציקלופדיה: ב-16 בדצמבר 1948 ‹c5›
+  - ג'רוזלם פוסט (2016): בדצמבר 1948 ‹c10›
+  - JTA מ-1950: באוקטובר 1948 ‹c8›
+  - Israel Education: הטיסות החלו בפברואר 1949 ‹c9›
+  - ג'רוזלם פוסט: ביוני 1949 ‹c7›
+- כמה טיסות היו?
+  - ארכיון הג'וינט: כמעט 450 טיסות ‹c3›
+  - אלסקה איירליינס: למעלה מ-430 טיסות של החברה ‹c12›
+  - ג'רוזלם פוסט: כ-380 טיסות ‹c14›
+  - Aish: 28 טייסי אלסקה איירליינס ביצעו כ-380 טיסות ‹c11›
+- האם יהודי תימן הכירו מטוסים לפני העלייה?
+  - Aish: רבים מהעולים לא ראו מטוס מעולם ופחדו לעלות עליו ‹c54›
+  - טודור פרפיט, בציטוט בג'רוזלם פוסט (2016): רוב יהודי תימן ראו מטוסים בשמי תימן, ויותר או פחות ידעו מה קורה בפלשתינה ‹c53›
+- מתי הסתיים המבצע?
+  - ארכיון הג'וינט: המטוס האחרון יצא מעדן ב-19 בספטמבר 1950 ‹c3›
+  - האנציקלופדיה וג'רוזלם פוסט: ב-24 בספטמבר 1950 ‹c5, c6›
+  - ג'רוזלם פוסט (2016): המבצע נמשך עד דצמבר 1949, עם גלי עלייה קטנים גם בשנות ה-50 ‹c10›
+- כמה יהודי תימן הועלו בסך הכול?
+  - ארכיון הג'וינט: כמעט 49,000 ‹c1›
+  - אלסקה איירליינס: 49,000 ‹c13›
+  - ארכיון הג'וינט, במקום אחר: כ-48,000 ‹c2›
+  - Aish: 48,818 פליטים ‹c11›
+  - האנציקלופדיה: כ-43,000 יהודי תימן, ועוד יותר מ-3,000 יהודי עדן וכמעט 1,000 יהודי חבאן ‹c4›
+  - מאיר-גליצנשטיין: יותר מ-40,000 הגיעו ב-1949 ‹c23›
+- מי הוביל את המבצע?
+  - ארכיון הג'וינט: הג'וינט ארגן ומימן אותו ‹c1, c2›
+  - האנציקלופדיה: הסוכנות היהודית ניהלה אותו בסיוע הג'וינט ‹c24›
+  - מאיר-גליצנשטיין: הג'וינט היה אחראי בסיוע הסוכנות היהודית, יחד עם ממשלת ישראל ‹c22›
+- האם היו קורבנות במבצע?
+  - Aish: בטיסות לא אירע מוות או פציעה ‹c72›
+  - מאיר-גליצנשטיין: היציאה הנמהרת עלתה בחייהם של מאות ‹c21›
+  - מאיר-גליצנשטיין, בראיון ל-Ynet: במחנה גאולה בעדן נקברו כ-700 קורבנות ‹c55›
+
+## מה לא נמצא
+
+- מספר הקורבנות המדויק אינו ידוע; יש רשימה של 429 שמות מתוך 700 שנקברו במחנה גאולה
+
+## הערות מהדרך
+
+- מחלוקת שנרשמה במחקר: תחילת המבצע: דצמבר 1948 לפי הג'וינט ו-Encyclopedia Judaica, ויוני 1949 לפי חלק מהמקורות, שמתייחסים לשלב העיקרי.
+- מחלוקת שנרשמה במחקר: מספר העולים: כ-43,000 (הסוכנות ו-Encyclopedia Judaica), כ-46,600 (נתוני הג'וינט לפי טיסות), 48,818 (אלסקה) וכ-49,000 (הג'וינט ואלסקה), וכ-50,000 אם כוללים עולים שאינם מתימן.
+- מחלוקת שנרשמה במחקר: מידת ההצלחה: מחקר ביקורתי (Israel Studies, 2011) טוען שהסבל והקורבנות במחנות ובדרך נבעו בעיקר מכשלי הארגון של הג'וינט ושל ישראל, ושהמבצע הפך למיתוס.
+- מחלוקת שנרשמה במחקר: השם: 'על כנפי נשרים' ו'מרבד הקסמים' הם שמות לאותו מבצע, והשם 'על כנפי נשרים' קשור גם לכינוי אחר של הרכבת האווירית.

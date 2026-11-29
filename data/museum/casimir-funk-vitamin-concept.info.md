@@ -1,0 +1,291 @@
+# דף מידע: קזימיר פונק טבע את המילה „ויטמין" לחומרים שמחסור בהם במזון גורם למחלות
+
+`casimir-funk-vitamin-concept` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c23** לפי המאמר, פונק נולד בוורשה כבן לרופא פולני.
+  - ציטוט: „Funk (1884-1967) was born in Warsaw, the son of a Polish physician“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 10 · confirmed
+- **c22** לפי המאמר, מלחמות העולם יחד עם מוצאו היהודי-פולני הובילו לקריירה של פונק בארצות הברית ובחמש מדינות באירופה.
+  - ציטוט: „The upheaval of two World Wars combined with his Polish Jewish ancestry2“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 10 · confirmed
+- **c1** לפי פונק, במשך שנים נחשבו מחלות המחסור להרעלות מן המזון או למחלות זיהומיות.
+  - ציטוט: „They were considered for years either as intoxications by food or as infectious diseases“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 2 · confirmed
+- **c50** לפי Live Science, פונק גילה ב-1912 שמחלות כמו צפדינה ורככת נגרמות ממחסור ברכיבי מזון ספציפיים.
+  - ציטוט: „In 1912, Polish-American biochemist Casimir Funk discovered that several diseases, such as scurvy and rickets, were caused by a lack of specific components of food in the diet.“
+  - [Live Science, Casimir Funk Google Doodle, 2024](https://www.livescience.com/health/medicine-drugs/casimir-funk-what-is-the-biochemist-celebrated-in-todays-google-doodle-famous-for) · שורה 7 · confirmed
+- **c26** לפי המאמר, העבודה הובילה לגילוי 13 ויטמינים בתוך 35 שנים.
+  - ציטוט: „This led to the discovery of 13 vitamins within 35 years.“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 15 · confirmed
+- **c42** לפי האנציקלופדיה, במכון ליסטר הכין פונק תרכיז מסובי אורז שריפא בריברי ביונים.
+  - ציטוט: „At the Lister Institute, Funk prepared a pyrimidine-related concentrate of rice polishings which was curative for beriberi in pigeons.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 99 · confirmed
+- **c36** לפי האנציקלופדיה, פונק עזב את אנגליה ב-1915 והתקבל למעבדת הרימן בניו יורק.
+  - ציטוט: „In 1915 during World War I, Funk decided to leave England and accept a position at the Harriman Research Laboratory in New York City.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 20 · confirmed
+- **c48** לפי CNBC, ארגון איגוד התזונה האמריקאי צירף את פונק להיכל התהילה של התזונה.
+  - ציטוט: „according to the American Nutrition Association, which has inducted him into its“
+  - [CNBC, Google Doodle Casimir Funk, 23.2.2024](https://www.cnbc.com/2024/02/23/who-was-casimir-funk-todays-google-doodle-who-helped-create-vitamins.html) · שורה 11 · confirmed
+- **c53** לפי Live Science, גוגל כיבדה את פונק בדודל ביום הולדתו ה-140, ב-23 בפברואר.
+  - ציטוט: „Today (Feb. 23) to mark what would have been his 140th birthday, Funk has been honored by Google in their doodle of the day.“
+  - [Live Science, Casimir Funk Google Doodle, 2024](https://www.livescience.com/health/medicine-drugs/casimir-funk-what-is-the-biochemist-celebrated-in-todays-google-doodle-famous-for) · שורה 10 · confirmed
+- **c9** פונק כתב שלפני 1911 הידע על הטבע הכימי של החומר המגן היה מועט מאוד, ושהוא התחיל את ניסוייו באמצע 1911, תחילה עם קופר.
+  - ציטוט: „This was the state of the subject when I began my experiments in the middle of 1911, first in collaboration with Cooper“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 10 · confirmed
+- **c45** לפי טיים, פונק מת מסרטן בגיל 83 באולבני, ניו יורק, ונאמר שהוביל לגילוי הוויטמינים ב-1911.
+  - ציטוט: „led him to the discovery of vitamins in 1911, died of cancer at 83 in Albany, N.Y.“
+  - [Time, 'Medicine: Death of the Vitamin Pioneer', 1967](https://time.com/archive/6647922/medicine-death-of-the-vitamin-pioneer) · שורה 3 · confirmed
+- **c16** פונק כתב שרבים סברו שהתפרצות בריברי בצורה של מגפה מעידה על זיהום כסיבה האמיתית.
+  - ציטוט: „The epidemical occurrence of beri-beri suggested to many authors that infection is the real cause.“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 10 · confirmed
+- **c5** לפי פונק, בריברי מופיעה במדינות כמו יפן, מלאיה, הפיליפינים והודו-סין, שבהן אורז הוא מזון עיקרי.
+  - ציטוט: „Beri-beri occurs in countries such as Japan, Malay States, Philippine Islands, Indo-China, &c., where rice is used as a staple diet.“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 4 · confirmed
+- **c31** לפי אנציקלופדיה.קום, בזמן מחקרו של פונק לא היה ידוע שבריברי נגרמת ממחסור ב-B1, אלא רק שהיא התרחשה באזורים שצרכו אורז מלוטש.
+  - ציטוט: „At the time of Funk's study, it was not known that beriberi is caused by a lack of B1“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 13 · confirmed
+- **c59** לפי אוניברסיטת בריסטול, מבין 376 צוערים יפנים בהפלגה של תשעה חודשים להוואי, 169 חלו בבריברי ו-25 מתו.
+  - ציטוט: „of 376 Japanese sailing cadets on a 9-month training mission from Japan to Hawaii, 169 contracted beriberi and 25 died“
+  - [University of Bristol, Vitamin B1 (Thiamine)](https://www.chm.bris.ac.uk/motm/vitaminB1/vitaminb1js.htm) · שורה 13 · confirmed
+- **c60** לפי אוניברסיטת בריסטול, במלחמת יפן ברוסיה 1904–1905 יותר מ-200,000 חיילים חלו בבריברי ו-27,000 מתו.
+  - ציטוט: „In the Japanese war against Russia in 1904-5, over 200,000 soldiers got beriberi, and 27,000 of them died.“
+  - [University of Bristol, Vitamin B1 (Thiamine)](https://www.chm.bris.ac.uk/motm/vitaminB1/vitaminb1js.htm) · שורה 28 · confirmed
+- **c6** פונק דיווח שטאקאקי כמעט הצליח למגר את המחלה בצי היפני בעזרת שינוי תזונתי של הוספת בשר.
+  - ציטוט: „Acting on these ideas Takaki [4] was able by a change of diet, (addition of meat) practically to eradicate this disease from the Japanese navy“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 4 · confirmed
+- **c56** לפי MDedge, בצי היפני בריברי נעלמה בתוך שש שנים לאחר שינוי התזונה של טאקאקי.
+  - ציטוט: „The incidence of beriberi dropped swiftly and was eliminated in the Japanese Navy, within six years.“
+  - [MDedge, History of the vitamin](https://mdedge.com/content/history-vitamin) · שורה 2 · confirmed
+- **c7** פונק ציין שאייקמן ופורדרמן הגיעו למסקנתם על בסיס חקירה ב-101 בתי כלא בג'אווה בשנים 1895–1896.
+  - ציטוט: „came to the conclusion, based on an investigation in 101 jails in Java made in 1895-1896“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 4 · confirmed
+- **c8** לפי פונק, אייקמן קבע שעופות שניזונו מאורז מלוטש פיתחו מחלה שכינה polyneuritis gallinarum.
+  - ציטוט: „birds (fowls, pigeons, ducks) when fed on polished rice developed a disease which he called polyneuritis gallinarum“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 6 · confirmed
+- **c58** לפי אוניברסיטת יוטה, העופות של אייקמן הבריאו כשקיבלו אורז לא מלוטש, והמחלה נעלמה.
+  - ציטוט: „He objected to giving military rice to civilian birds, so he gave them unpolished civilian rice. The disease disappeared.“
+  - [University of Utah, A Brief History of the Development of Nutrition](https://library.med.utah.edu/NetBiochem/nutrition/lect1/4_3c.html) · שורה 11 · confirmed
+- **c46** לפי טיים, יונים שקיבלו אורז עם קליפתו שגשגו, ואלו שלא קיבלו סבלו מפולינוריטיס.
+  - ציטוט: „When the pigeons got the coating they thrived; when they did not they suffered from polyneuritis.“
+  - [Time, 'Medicine: Death of the Vitamin Pioneer', 1967](https://time.com/archive/6647922/medicine-death-of-the-vitamin-pioneer) · שורה 5 · confirmed
+- **c32** לפי האנציקלופדיה, אייקמן הניח בטעות שהבעיה נבעה מגורם רעיל באורז.
+  - ציטוט: „He determined that rice hulls could cure some diseases, but he assumed wrongly that the problem arose from a toxic factor in rice.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 14 · confirmed
+- **c10** פונק כתב שההיקף הצפוי להספיק לריפוי יונים הוא 20 גרם מסובי אורז או התמצית המימית שלהם.
+  - ציטוט: „We know that 20 grm. of rice-polishings or the aqueous extract of this contains sufficient substance to cure pigeons.“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 12 · confirmed
+- **c13** פונק דיווח שמקילוגרם סובי אורז התקבל רק חצי גרם של חומר גבישי.
+  - ציטוט: „From 1 kg. polishings only ½ grm. of crystalline substance was obtained.“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 14 · confirmed
+- **c14** פונק דיווח שמינון זעיר של 40 מ"ג מן החומר ריפא יונה, לעיתים בתוך שלוש שעות.
+  - ציטוט: „Such a minute dose as 40 mg. of the substance was not only sufficient to cure a pigeon in a very short time—often in three hours“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 16 · confirmed
+- **c33** לפי האנציקלופדיה, פונק הסיק שהחומר החיוני נדרש בכמויות קטנות כדי לשמור על הבריאות, על סמך החלמת ציפורים שניזונו ממיצוי של סובי אורז ומשמרים.
+  - ציטוט: „Funk decided that there was a substance in the rice polish and the yeast that was required in small amounts to maintain health.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 16 · confirmed
+- **c11** לפי פונק, ריפוי באמצעות תמיסות נטולות זרחן סתר את תאוריית מחסור הזרחן של שאומן.
+  - ציטוט: „This fact spoke against Schaumann's phosphorus deficiency theory“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 14 · confirmed
+- **c12** פונק הציע לקרוא לחומר שבודד, באופן זמני, ויטמין בריברי.
+  - ציטוט: „for purpose of simplicity I would propose to call it provisionally beri-beri vitamine“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 14 · confirmed
+- **c4** פונק הציע לדבר על ויטמין של בריברי ושל צפדינה, כלומר חומר המונע את המחלה המסוימת.
+  - ציטוט: „and we will speak of a beri-beri or scurvy vitamine, which means, a substance preventing the special disease“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 4 · confirmed
+- **c21** לפי מאמר ב-PMC, פונק היה הראשון שהציע קיום משפחה של חומרים אורגניים החיוניים לחיים.
+  - ציטוט: „Funk was the first to suggest the existence of a family of organic substances that are essential for life, which the world now takes for granted.“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 7 · confirmed
+- **c15** פונק דיווח שחומרים המסוגלים לרפא בריברי נמצאו בחלב, בשמרים, במוח שור ובמיץ ליים.
+  - ציטוט: „bodies capable of curing beri-beri could be detected in milk, yeast, ox-brain and lime-juice“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 18 · confirmed
+- **c17** לפי פונק, רק מזון טרי מגן מצפדינה, וחומר מיובש חסר ערך לחלוטין.
+  - ציטוט: „However, only fresh food possesses the protective power ; dried material is completely valueless.“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 22 · confirmed
+- **c18** פונק כתב שהוא נוטה לחשוב שוויטמין הצפדינה שונה מוויטמין הבריברי.
+  - ציטוט: „I am inclined to think that scurvy vitamine is different from the beri-beri vitamine“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 26 · confirmed
+- **c20** פונק המליץ לא לחמם חלב יותר מהנדרש בהחלט.
+  - ציטוט: „I would suggest that it is safer not to heat the milk more than is strictly necessary“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 32 · confirmed
+- **c19** פונק ציין שלפי גב' ליין-קלייפון אין ראיה אמיתית התומכת בכך שצפדינת תינוקות נגרמת מחלב מבושל.
+  - ציטוט: „there is no real evidence to support the view that infantile scurvy is due to boiled milk“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 32 · confirmed
+- **c25** לפי המאמר, המאמר של 1912 והספר Die Vitamine שנתיים אחריו משכו את תשומת לב הקהילה הרפואית והמדעית.
+  - ציטוט: „With the publication of the paper.1 The aetiology of the deficiency diseases in 1912 and the book4 Die Vitamine two years later, Funk attracted“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 15 · confirmed
+- **c35** לפי האנציקלופדיה, פרסום 1912 זיכה את פונק בהכרה ציבורית ובמלגת Beit מאוניברסיטת לונדון.
+  - ציטוט: „His publication earned him public recognition and a Beit Fellowship from the University of London.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 18 · confirmed
+- **c34** לפי האנציקלופדיה, פונק מצא שמחלות כמו בריברי, רככת וצפדינה ניתנות לריפוי בהכנסת תרכובות אורגניות מסוימות לתזונה.
+  - ציטוט: „He found that diseases such as beriberi, rickets, and scurvy could be cured by introducing into the diet organic compounds“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 17 · confirmed
+- **c38** לפי האנציקלופדיה, פונק כתב ב-1936 שמחסור בוויטמין מסוים מוביל בסופו של דבר למחלה תזונתית מסוימת.
+  - ציטוט: „Lack of a particular vitamin leads eventually to a particular nutritional disease“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 22 · confirmed
+- **c24** לפי המאמר, תרכיז אוסקודל של פונק היה תכשיר הוויטמינים הראשון שהתקבל כמוצר אתי בידי איגוד הרופאים האמריקאי.
+  - ציטוט: „The concentrate was the first vitamin preparation to be accepted by the American Medical Association as an ethical product.“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 12 · confirmed
+- **c27** לפי המאמר, הקונגרס האמריקאי ציין רשמית את מאה שנה לגילוי הוויטמין בידי פונק.
+  - ציטוט: „This year, the US Congress celebrated Funk’s accomplishments by officially honouring the 100th anniversary of his discovery of the vitamin.“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 15 · confirmed
+- **c44** לפי האנציקלופדיה, אביו של פונק, ז'אק, היה רופא עור בולט.
+  - ציטוט: „Funk was the son of Jacques and Gustawa Zysan Funk. His father was a prominent dermatologist.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 98 · confirmed
+- **c37** לפי האנציקלופדיה, ב-1923 בחסות קרן רוקפלר חזר פונק לפולין וניהל את המחלקה לביוכימיה במכון הממלכתי להיגיינה.
+  - ציטוט: „In 1923, sponsored by the Rockefeller Foundation, he returned to Poland and worked as chief of the Department of Biochemistry at the State Institute of Hygiene.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 21 · confirmed
+- **c39** לפי האנציקלופדיה, פונק פרסם במהלך חייו יותר מ-140 מאמרים.
+  - ציטוט: „During his lifetime, he published more than 140 articles“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 24 · confirmed
+- **c3** פונק הודה ב-1912 שהגישה שמחלות נגרמות ממחסור עדיין אינה מקובלת באופן כללי.
+  - ציטוט: „Although this view is not yet generally accepted“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 2 · confirmed
+- **c2** פונק כתב ששנים של עבודה ניסויית נדרשו כדי להראות שקיימות מחלות הנגרמות ממחסור בחומרים חיוניים במזון.
+  - ציטוט: „twenty years of experimental work were necessary to show that diseases occur which are caused by a deficiency of some essential substances in the food“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · שורה 2 · confirmed
+- **c51** לפי Live Science, הרעיון שמחלות נגרמות ממחסור בחומרים חיוניים ולא מזיהום או רעלים היה מהפכני.
+  - ציטוט: „The concept that diseases could be caused by a lack of essential nutrients, rather than by infection or due to toxins, was revolutionary“
+  - [Live Science, Casimir Funk Google Doodle, 2024](https://www.livescience.com/health/medicine-drugs/casimir-funk-what-is-the-biochemist-celebrated-in-todays-google-doodle-famous-for) · שורה 25 · confirmed
+- **c40** לפי האנציקלופדיה, פונק מעולם לא בודד ויטמין טהור, אך הכין תרכיזים שהכילו כמה ויטמינים.
+  - ציטוט: „He never isolated a pure vitamin, but he did prepare concentrations that contained several vitamins.“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 26 · confirmed
+- **c43** לפי האנציקלופדיה, התרכיזים של פונק היו בעיקר חומצה ניקוטינית, שלא ריפאה בריברי אך ריפאה אחר כך פלגרה.
+  - ציטוט: „His concentrates were primarily nicotinic acid (noneffective for beriberi but later shown by Elvehjem to be curative for pellagra)“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 99 · confirmed
+- **c54** לפי מקור MDedge, פונק כנראה בודד חומצה ניקוטינית ולא את הגורם נגד בריברי, אך השם ויטמין נשאר.
+  - ציטוט: „Although he hadn’t isolated anti-beriberi factor—it is believed that he isolated nicotinic acid—the name vitamine remained.“
+  - [MDedge, History of the vitamin](https://mdedge.com/content/history-vitamin) · שורה 9 · confirmed
+- **c55** לפי MDedge, ב-1929 הופקינס ואייקמן זכו בפרס נובל לפיזיולוגיה או רפואה על גילוי הוויטמינים.
+  - ציטוט: „In 1929, Hopkins and Eijkman were awarded the Nobel Prize in Physiology or Medicine for the discovery of vitamins.“
+  - [MDedge, History of the vitamin](https://mdedge.com/content/history-vitamin) · שורה 9 · confirmed
+- **c28** לפי המאמר, ויטמינים כמו C ו-D אינם אמינים כלל, ולכן מודל פונק היה מוגבל.
+  - ציטוט: „others such as vitamin C and D are not amines at all“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 18 · confirmed
+- **c52** לפי Live Science, לא כל הוויטמינים הם אמינים, למשל ויטמין D מסונתז בתגובה לקרינה אולטרה-סגולה על העור.
+  - ציטוט: „Not all vitamins are amines: For instance, vitamin D is synthesized in response to ultraviolet light exposure of the skin“
+  - [Live Science, Casimir Funk Google Doodle, 2024](https://www.livescience.com/health/medicine-drugs/casimir-funk-what-is-the-biochemist-celebrated-in-todays-google-doodle-famous-for) · שורה 26 · confirmed
+- **c29** לפי המאמר, המודל המקורי של פונק עורר ספקנות וביקורת חריפה כלפי מחקר חדש שהצביע על פעולות מרובות של ויטמינים.
+  - ציטוט: „Funk’s original model of the vitamin with a single mode of action has resulted in scepticism and intense criticism of newer research“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 20 · confirmed
+- **c41** לפי האנציקלופדיה, בעקבות גילויי פונק צרכנים החלו לבלוע כמויות גדולות של ויטמינים אף שכמויות קטנות הספיקו.
+  - ציטוט: „Consumers began to ingest large amounts of vitamins, despite the fact that small amounts were sufficient“
+  - [Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk) · שורה 27 · confirmed
+- **c30** לפי המאמר, ויטמין C הוכח כמרפא צפדינה אך לא כמרפא להצטננות.
+  - ציטוט: „vitamin C has been demonstrated to be a cure for scurvy, but not for the common cold“
+  - [PubMed Central, מאמר היסטורי על פונק והוויטמינים](https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520) · שורה 19 · confirmed
+- **c49** לפי CNBC ובהתבסס על גוגל, פונק למד בתשוקה למרות מכשולים כתלמיד יהודי באירופה בעת עליית האנטישמיות.
+  - ציטוט: „He pursued his education with passion despite facing obstacles as a Jewish student in Europe during a time of rising anti-Semitism“
+  - [CNBC, Google Doodle Casimir Funk, 23.2.2024](https://www.cnbc.com/2024/02/23/who-was-casimir-funk-todays-google-doodle-who-helped-create-vitamins.html) · שורה 15 · confirmed
+- **c70** מתי: המונח „ויטמין" נטבע ב-1912
+  - ציטוט: „It was not until 1912 that Funk was able to use his new word in a formal publication“
+  - [Pauling Blog: Casimir Funk and a Century of Vitamins](https://paulingblog.wordpress.com/2011/06/15/casimir-funk-and-a-century-of-vitamins/) · שורה 3 · confirmed
+- **c71** מתי: המונח „ויטמין" נטבע ב-1912
+  - ציטוט: „Funk theorized in 1912: a nitrogen-containing compound he called vitamine“
+  - [Pauling Blog: Casimir Funk and a Century of Vitamins](https://www.nationalgeographic.com/science/article/vitamin-names-vitamine-beriberi-nutrition) · שורה 16 · confirmed
+- **c72** במאמר מ-1912 הציע פונק שקיימים לפחות ארבעה ויטמינים.
+  - ציטוט: „he proposed the existence of at least four vitamins“
+  - [Pauling Blog: Casimir Funk and a Century of Vitamins](https://paulingblog.wordpress.com/2011/06/15/casimir-funk-and-a-century-of-vitamins/) · שורה 14 · confirmed
+- **c73** המכון הפולני לאמנויות ולמדעים של אמריקה מעניק למדענים פולנים-אמריקאים פרס על שם פונק.
+  - ציטוט: „Casimir Funk Natural Sciences Award – granted to researchers for their outstanding contribution“
+  - [Polish Institute of Arts and Sciences of America (PIASA): Awards](https://piasa.org/awards/) · שורה 9 · confirmed
+- **c74** המכון הפולני לאמנויות ולמדעים של אמריקה מעניק למדענים פולנים-אמריקאים פרס על שם פונק.
+  - ציטוט: „Exceptional Polish-American scientists, or scientists of Polish ancestry,“
+  - [Polish Institute of Arts and Sciences of America (PIASA): Awards](https://piasa.org/awards/) · שורה 54 · confirmed
+- **c75** פונק בא מרקע יהודי.
+  - ציטוט: „Erik Funk said that his grandfather faced many obstacles as a Jewish student in Europe“
+  - [The Independent (via Yahoo News): Google Doodle celebrates Casimir Funk's 140th Birthday](https://ca.news.yahoo.com/google-doodle-celebrates-casimir-funk-145346237.html) · שורה 8 · confirmed
+- **c76** פונק לא היה הראשון שבודד את התיאמין.
+  - ציטוט: „In 1926, Dutch chemists Barend Jansen and Willem Donath, also working in the Dutch East Indies, isolated crystals of the anti-beriberi factor from extracts of rice polishings.“
+  - [American Chemical Society (Axial): History of B vitamin research](https://axial.acs.org/2016/12/02/history-b-vitamin-research) · שורה 11 · confirmed
+- **c-aud-20261127-1** במאמרו מ-1912 כתב פונק שהמחקר על רככת לא התקדם הרבה, והציע לבדוק בניסויים אם ויטמינים משפיעים גם עליה.
+  - ציטוט: „The investigation of this disease has not made much progress“
+  - [Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF)](https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-2012 הכניס חבר בית הנבחרים פרנק פאלון לרשומות הקונגרס דברים לציון מאה שנה לגילוי הוויטמין.
+  - ציטוט: „entered into the U.S. House of Representatives' Congressional Record remarks“
+  - [Council for Responsible Nutrition, 'Congressman Recognizes the 100th Anniversary of the Vitamin', 2012](https://crnusa.org/newsroom/congressman-recognizes-100th-anniversary-vitamin-congressional-remarks-mark-milestone) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי בלוג פאולינג של אוניברסיטת אורגון, אחרי הפרסום מ-1912 קיבל פונק מלגת Beit כדי להמשיך במחקרו.
+  - ציטוט: „received a Beit Fellowship to continue his research“
+  - [Pauling Blog: Casimir Funk and a Century of Vitamins](https://paulingblog.wordpress.com/2011/06/15/casimir-funk-and-a-century-of-vitamins/) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** PubMed Central, מאמר היסטורי על פונק והוויטמינים · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC3593520
+- **src2** Funk, C., 'The etiology of the deficiency diseases', Journal of State Medicine 20:341-368, 1912 (PDF) · press · https://www.mv.helsinki.fi/home/hemila/History/Funk_1912.pdf
+- **src3** Live Science, Casimir Funk Google Doodle, 2024 · press · https://www.livescience.com/health/medicine-drugs/casimir-funk-what-is-the-biochemist-celebrated-in-todays-google-doodle-famous-for
+- **src5** Encyclopedia.com, Casimir Funk (Complete Dictionary of Scientific Biography) · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/casimir-funk
+- **src6** CNBC, Google Doodle Casimir Funk, 23.2.2024 · press · https://www.cnbc.com/2024/02/23/who-was-casimir-funk-todays-google-doodle-who-helped-create-vitamins.html
+- **src7** Time, 'Medicine: Death of the Vitamin Pioneer', 1967 · press · https://time.com/archive/6647922/medicine-death-of-the-vitamin-pioneer
+- **src8** University of Bristol, Vitamin B1 (Thiamine) · reference · https://www.chm.bris.ac.uk/motm/vitaminB1/vitaminb1js.htm
+- **src9** MDedge, History of the vitamin · reference · https://mdedge.com/content/history-vitamin
+- **src10** University of Utah, A Brief History of the Development of Nutrition · reference · https://library.med.utah.edu/NetBiochem/nutrition/lect1/4_3c.html
+- **src11** Pauling Blog: Casimir Funk and a Century of Vitamins · organisation · https://paulingblog.wordpress.com/2011/06/15/casimir-funk-and-a-century-of-vitamins/
+- **src12** Pauling Blog: Casimir Funk and a Century of Vitamins · organisation · https://www.nationalgeographic.com/science/article/vitamin-names-vitamine-beriberi-nutrition
+- **src13** Polish Institute of Arts and Sciences of America (PIASA): Awards · organisation · https://piasa.org/awards/
+- **src14** The Independent (via Yahoo News): Google Doodle celebrates Casimir Funk's 140th Birthday · press · https://ca.news.yahoo.com/google-doodle-celebrates-casimir-funk-145346237.html
+- **src15** American Chemical Society (Axial): History of B vitamin research · organisation · https://axial.acs.org/2016/12/02/history-b-vitamin-research
+- **src9001** Council for Responsible Nutrition, 'Congressman Recognizes the 100th Anniversary of the Vitamin', 2012 · organisation · https://crnusa.org/newsroom/congressman-recognizes-100th-anniversary-vitamin-congressional-remarks-mark-milestone
+
+## תמונות (15)
+
+- **m1** צילום שחור-לבן של קזימיר פונק, שעומד במעבדה מלאה בכלי זכוכית ובקבוקי כימיקלים ויוצק נוזל לכוס; לפי תיאור Commons זו מעבדתו החדשה ברחוב 64 המערבי בניו יורק, בצילום מ-12 בינואר 1953.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Casimir_Funk_at_work_in_his_new_research_laboratory_on_W._64th_Street_in_New_York_City.jpg · Wikimedia Commons · קרדיט: The Associated Press · רישיון: Public domain
+- **m2** דיוקן מודפס של קזימיר פונק, גבר מבוגר עם משקפיים ועם חליפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Casimir_Funk.JPG · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** עמוד ממאמרו של ג'יי. סי. דראמונד מ-1920 על שמות הגורמים התזונתיים; דראמונד מזכיר שפונק טבע את השם "Vitamine" ומציע להשמיט את ה-e האחרון.
+  - מקור: https://commons.wikimedia.org/wiki/File:J._C._Drummond%2C_The_Nomenclature_of_the_So-called_Accessory_Food_Factors_%28Vitamins%29%2C_1920.png · Wikimedia Commons · קרדיט: Jack Drummond · רישיון: Public domain
+- **m9** דיוקן שחור-לבן של קזימיר פונק, המדען הפולני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Casimir_Funk_01.jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m10** כרזה אמריקאית מימי מלחמת העולם: שף מצויר וליד קדירתו הכיתובים ויטמין A, B, C, D ו-E.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22YOU%27RE_THE_DOCTOR%2C_CHEF.%22_-_NARA_-_516289.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m11** מודעה מ-1939 למוצר "Ryzamin-B", תרכיז מסובי אורז עם ויטמין B1, של ברואוז וולקם בלונדון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Advert_for_vitamin_supplement%2C_Burroughs_Wellcome%2C_1939_Wellcome_L0035384.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m12** בקבוק "Neovit", טוניק ויטמינים לילדים מבריטניה, 1941.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bottle_of_Neovit_Elixir_for_children%2C_United_Kingdom%2C_1941-1_Wellcome_L0059026.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m13** גביש של ויטמין C מתחת למיקרוסקופ באור מקוטב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cristal_de_vitamina_C_con_luz_polarizada_formando_un_molino.jpg · Wikimedia Commons · קרדיט: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla · רישיון: CC BY-SA 4.0
+- **m14** גביש של ויטמין C שנוצר בהתאדות מהירה, מתחת למיקרוסקופ באור מקוטב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cristal_de_Vitamina_C_formado_con_evaporaci%C3%B3n_r%C3%A1pida%2C_visto_con_luz_polarizada.jpg · Wikimedia Commons · קרדיט: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla · רישיון: CC BY-SA 4.0
+- **m15** גבישי ויטמין C שנוצרו בהתאדות איטית, באור מקוטב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cristales_de_vitamina_C_con_evaporaci%C3%B3n_lenta_vistos_con_luz_polarizada.jpg · Wikimedia Commons · קרדיט: Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla · רישיון: CC BY-SA 4.0
+- **m17** כרזה סובייטית על תכולת הוויטמינים במזון: שומנים, חלב, גבינה וביצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_vitamin_content_of_food_products-_Fat%2C_Milk%2C_Cheese%2C_and_Eggs_%283269630268%29.jpg · Wikimedia Commons · קרדיט: Mospoligraf (printer); Gosmedizdat (publisher) · רישיון: No restrictions
+- **m18** צנצנת זכוכית עם כדורי מולטי-ויטמין "Unicap" של חברת אפג'ון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Unicap_Upjohn.jpg · Wikimedia Commons · קרדיט: Cody Hough · רישיון: CC BY-SA 3.0
+- **m19** קצינה בצי האמריקאי מחלקת ויטמינים לילדים בהאיטי, 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_080920-N-3173B-007_Lt._Cmdr._Kathleen_Sikes%2C_a_medical_augmentee_assigned_to_the_amphibious_assault_ship_USS_Kearsarge_%28LHD_3%29%2C_passes_out_children%27s_vitamins.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Mass Communication Specialist 2nd Class Jilleanne Buda · רישיון: Public domain
+- **m20** בקבוק כמוסות "Super-D Oil" עם ויטמינים D ו-A, לונדון, שנות ה-40.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bottle_of_Super-D_oil_capsules%2C_London%2C_England%2C_1940-1945_Wellcome_L0057855.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m21** שלט בדימבוקרו שבחוף השנהב, 2017, המכריז על חיסון נגד פוליו ועל מתן ויטמין A לילדים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Transparent_Impfkampagne_gegen_Polio.jpg · Wikimedia Commons · קרדיט: Gregor Rom · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m4** סרטון על קזימיר פונק, המדען שהעניק לעולם את המונח "ויטמין". · https://www.youtube.com/watch?v=PbfEQzQ5_I0 · YouTube
+- **m5** סרטון על קזימיר פונק, "אבי הוויטמינים". · https://www.youtube.com/watch?v=iKzpvtKBPZA · YouTube
+- **m6** סרטון על הכימאי שגילה את הוויטמינים. · https://www.youtube.com/watch?v=sPRS0vlpAVs · YouTube
+- **m7** סרטון חדשותי קצר על האופן שבו הכימאי הפולני קזימיר פונק מצא את הוויטמינים. · https://www.youtube.com/watch?v=ETCKtBhWArE · YouTube
+- **m8** סרטון של חברת dsm-firmenich על היסטוריית הוויטמינים; לפי התיאור, ב-1912 פונק טבע את המונח "ויטמינים". זהו סרט של חברה מסחרית על עצמה ועל התחום שלה. · https://www.youtube.com/watch?v=Rya4wVpHg_w · dsm-firmenich
+
+## מחלוקות (1)
+
+- האם פונק בודד את החומר נגד בריברי?
+  - לפי האנציקלופדיה, פונק מעולם לא בודד ויטמין טהור, אבל הכין תרכיזים שהיו בהם כמה ויטמינים ‹c40›
+  - לפי MDedge, פונק כנראה בודד חומצה ניקוטינית ולא את הגורם נגד בריברי ‹c54›
+
+## מה לא נמצא
+
+- המקורות כאן לא אומרים בוודאות מה היה החומר הגבישי שפונק הפיק מסובי האורז
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/20805686/
+- מחלוקת שנרשמה במחקר: תאריך הלידה: 23.2.1884 ברוב המקורות, 5.8.1884 בגרסה אחת
+- מחלוקת שנרשמה במחקר: שנת הגילוי: חלק מהמקורות מציינים 1911 ורובם 1912
+- מחלוקת שנרשמה במחקר: האם פונק בידד את הגורם נגד בריברי: MDedge טוען שבודד כנראה חומצה ניקוטינית, ומקורות אחרים מייחסים לו בידוד
+- מחלוקת שנרשמה במחקר: הנובל לתזונה ניתן ב-1929 לאיקמן והופקינס ולא לפונק
+- מחלוקת שנרשמה במחקר: פונק יהודי פולני ולא ישראלי, ולכן ההכללה היא מכוח היותו יהודי

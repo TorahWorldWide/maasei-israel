@@ -1,0 +1,351 @@
+# דף מידע: לודוויק הירשפלד הראה שסוגי הדם עוברים בתורשה, ובגטו ורשה חיסן בסתר נגד טיפוס
+
+`ludwik-hirszfeld-blood-groups-warsaw-ghetto` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c6** לפי ה-Forward, הירשפלד היה מיקרוביולוג וסרולוג פולני יהודי.
+  - ציטוט: „Ludwik Hirszfeld, a Polish Jewish microbiologist and serologist (expert in blood serum) who died in 1954“
+  - [The Forward (עיתונות יהודית)](https://forward.com/schmooze/134687/ludwik-hirszfeld-great-medical-researcher-in-the/) · שורה 3 · confirmed
+- **c11** הירשפלד ופון דונגרן העניקו לסוגי הדם את השמות A, B ו-O, שבהם משתמשים מאז.
+  - ציטוט: „In addition, they came up with the names A, B and O for these blood groups, which have been used since.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 18 · confirmed
+- **c12** יחד עם אמיל פון דונגרן הראה הירשפלד שסוגי הדם הם תכונות תורשתיות והניח את המינוח של מערכת ABO.
+  - ציטוט: „Together with Emil von Dungern, he showed that blood groups are heritable traits and established the terminology of the ABO blood group system.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 10 · confirmed
+- **c26** בפברואר 1941 נאלצו בני הזוג הירשפלד לעבור לגטו.
+  - ציטוט: „but in February 1941 they were forced to move to the Ghetto.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 42 · confirmed
+- **c28** הירשפלד עמד בראש מועצת הבריאות בגטו ועשה כמיטב יכולתו להאט את המגפה.
+  - ציטוט: „He became the chairman of the Health Council and did his best to slow down the epidemic.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c29** למרות גישה מוגבלת מאוד לתרופות, לריאגנטים ולחומרי חיטוי, הצליח הירשפלד לשפר את תנאי הבריאות.
+  - ציטוט: „Despite having very limited access to medications, diagnostic reagents and disinfectants, he managed to improve the health conditions.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c31** הירשפלד ועמיתיו חיסנו אנשים בסתר נגד טיפוס באמצעות החיסון של פרופ' רודולף ויגל ממכונו בלבוב.
+  - ציטוט: „They secretly vaccinated people against typhoid fever, using the vaccine invented by Prof. Rudolf Weigl and produced at the Weigl's Institute of Studies on Typhus and Viruses in Lwów“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c48** לאחר המלחמה הכניס הירשפלד, יחד עם הרופא היולד קז'ימייז' יבלונסקי, עירוי חילוף כטיפול במחלה ההמוליטית של העובר והיילוד.
+  - ציטוט: „so Hirszfeld, together with obstetrician prof. Kazimierz Jabłoński, introduced exchange transfusion as a treatment for HDFN.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 49 · confirmed
+- **c49** הטיפול הזה הציל את חייהם של כמעט 200 ילדים.
+  - ציטוט: „This therapy saved the lives of almost 200 children“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 49 · confirmed
+- **c57** ב-1950 הועמד הירשפלד לפרס נובל על הסבר תופעת הקונפליקט הסרולוגי בין אם לעובר.
+  - ציטוט: „W 1950 zostaje nominowany do Nagrody Nobla za wyjaśnienie zjawiska konfliktu serologicznego między matką a płodem“
+  - [Culture.pl, המכון לאדם מיצקביץ'](https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow) · שורה 39 · confirmed
+- **c1** לפי סקירת Vox Sanguinis, לודוויק הירשפלד נולד בוורשה ב-5 בספטמבר 1884 למשפחה של יהודים פולנים מתבוללים.
+  - ציטוט: „Ludwik Hirszfeld was born in Warsaw (then part of the Russian Empire) on September 5th, 1884, in a family of assimilated Polish Jews.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 17 · confirmed
+- **c2** לפי מרכז הרפואי של אוניברסיטת קנזס, הירשפלד נולד למשפחה יהודית בוורשה ב-5 באוגוסט 1884.
+  - ציטוט: „Ludwik Hirszfeld was born into a Jewish family in Warsaw, then a part of Russia, on August 5th, 1884.“
+  - [University of Kansas Medical Center, ארכיון היסטוריה של הרפואה](https://www.kumc.edu/school-of-medicine/academics/departments/history-and-philosophy-of-medicine/archives/wwi/essays/biography/hirszfelds.html) · שורה 3 · confirmed
+- **c9** לפי Mayo Clinic Proceedings, הירשפלד היה בנו של תעשיין עשיר.
+  - ציטוט: „Ludwik Hirszfeld, the son of a rich industrialist, was born on August 5, 1884, in Warsaw, Poland.“
+  - [Mayo Clinic Proceedings, פרופיל של הירשפלד](https://pmc.ncbi.nlm.nih.gov/articles/PMC2861981) · שורה 5 · confirmed
+- **c4** לפי Encyclopedia.com, הירשפלד נולד בלודז' שבפולין ולמד רפואה בגרמניה.
+  - ציטוט: „Ludwig Hirszfeld was born in Lodz, Poland, and studied medicine in Germany.“
+  - [Encyclopedia.com (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwig) · שורה 9 · confirmed
+- **c7** לפי מאמר ב-Acta Poloniae Historica, הירשפלד היה ממוצא יהודי, והמרתו לקתוליות ב-1918 יחד עם אשתו לא שינתה דבר בעיני הגרמנים.
+  - ציטוט: „was of Jewish descent (though he had converted to Catholicism in 1918 together with his wife, Hanna,“
+  - [Steffen, Acta Poloniae Historica 125, מאמר על הירשפלד וצ'וחרלסקי בוורשה בזמן המלחמה](https://www.aph-ihpan.edu.pl/images/APH125/05_Steffen.pdf) · שורה 4 · confirmed
+- **c10** הירשפלד ופון דונגרן בדקו 348 אנשים מ-72 משפחות והראו שסוגי דם A ו-B לא מופיעים אצל צאצאים אלא אם הופיעו לפחות אצל אחד ההורים.
+  - ציטוט: „By examining 348 individuals from 72 families, they showed that blood groups A and B did not occur in the offspring unless they were present in at least one of the parents“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 18 · confirmed
+- **c13** שנה מאוחר יותר הראו פון דונגרן והירשפלד שההדבקה של תאי דם אדומים מסוג A יכולה להיות חזקה או חלשה, והציעו שני תת-סוגים, A1 ו-A2.
+  - ציטוט: „von Dungern and Hirszfeld showed that agglutination of A red blood cells can be strong or weak, and proposed two subtypes, named A1 and A2“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 19 · confirmed
+- **c14** קרל לנדשטיינר אמר בהרצאת הנובל שלו כי את התוצאות העיקריות בחקר העברת סוגי הדם בתורשה חבים לעבודתם של פון דונגרן והירשפלד.
+  - ציטוט: „in the studies of the hereditary transmission of the blood groups, the principal factual results in this field we owe to the work of von Dungern and Hirszfeld“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 20 · confirmed
+- **c17** בסרביה ניסו הירשפלד, אשתו וצוות רפואי סרבי לעצור את התקדמות מגפת הטיפוס באמצעות חיטוי המוני.
+  - ציטוט: „Together with Hanna Hirszfeld and Serbian medical personnel, they tried to stop the advance of the typhoid fever epidemic by introducing means of mass disinfection“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 25 · confirmed
+- **c18** לפי הסקירה, המגפה נעצרה בסופו של דבר, אך מספר המתים היה עצום: כ-300,000 אזרחים סרבים ו-100,000 חיילים.
+  - ציטוט: „Eventually, they succeeded, but the death toll was devastating: some 300,000 Serbian civilians and 100,000 soldiers died“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 25 · confirmed
+- **c19** בסרביה בודד הירשפלד שני זנים חדשים הגורמים לפראטיפוס A ו-C, ואחד מהם נקרא לימים Salmonella hirszfeldii.
+  - ציטוט: „he isolated two new strains causing paratyphoid fever A and paratyphoid fever C; one of the strains was later named Salmonella hirszfeldii“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 25 · confirmed
+- **c72** בבית החולים למחלות מדבקות בסלוניקי כמעט איבד הירשפלד את חייו כשהורה לתת לעצמו מינון גבוה מדי של כינין נגד קדחת.
+  - ציטוט: „Niemal traci życie, każąc sobie podać zbyt dużą dawkę chininy na malarię.“
+  - [Culture.pl, המכון לאדם מיצקביץ'](https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow) · שורה 25 · confirmed
+- **c21** לפי BioBridge Global, הירשפלד ואשתו אספו דגימות דם מאלפי חיילים מגזעים ואתניות שונים במלחמת העולם הראשונה.
+  - ציטוט: „With his wife, he acquired blood samples from thousands of soldiers of different races and ethnicities during World War I“
+  - [BioBridge Global, חודש המורשת היהודית האמריקאית](https://biobridgeglobal.org/donors/jewish-american-heritage-month-recognizing-a-pioneer-in-blood-science/) · שורה 11 · confirmed
+- **c15** הירשפלד ואשתו חנה בדקו יותר מ-8000 איש מלפחות 16 קבוצות אתניות ומצאו ששכיחות סוגי הדם שונה לפי הרקע האתני.
+  - ציטוט: „Together with Hanna they tested over 8000 individuals from at least 16 different ethnic groups, and found that the frequency of blood groups differed depending on the ethnic background“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 28 · confirmed
+- **c22** בפולין העצמאית, בתמיכת לודוויק ראייכמן, קיבל הירשפלד אחריות על הקמת מכון לחקר סרום, שהפך לימים למכון הלאומי להיגיינה.
+  - ציטוט: „Thanks to the support of Ludwik Rajchman who worked at the Ministry of Health, Ludwik Hirszfeld assumed responsibility to create the Institute of Serum Research“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 36 · confirmed
+- **c64** הירשפלד ארגן מרכזי תרומת דם, ובזכותו הייתה פולין המדינה הראשונה באירופה שהסדירה בחוק את נושא תורמי הדם.
+  - ציטוט: „Dzięki niemu Polska jest pierwszym krajem w Europie, który reguluje kwestie prawne dawców krwi.“
+  - [Culture.pl, המכון לאדם מיצקביץ'](https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow) · שורה 34 · confirmed
+- **c69** נראה שהירשפלד היה הראשון שהציע שאי-התאמה סרולוגית בין אם לעובר עלולה להוביל להפלה או למחלת עובר או יילוד.
+  - ציטוט: „It seems that he was the first to propose that serologic incompatibility between mother and foetus may lead to abortion or fetal or neonatal disease.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 39 · confirmed
+- **c59** במצור על ורשה ב-1939 הפצירו בהירשפלד לברוח, אך הוא בחר להישאר ולארגן מחנה עירוי דם לחיילים.
+  - ציטוט: „he was urged to flee to save himself and his family, but he opted to stay behind and organize a blood transfusion camp for the soldiers“
+  - [Hektoen International, 30.1.2020](https://hekint.org/2020/01/30/ludwik-hirszfeld-the-story-of-one-life-that-changed-thousands-of-others/) · שורה 13 · confirmed
+- **c23** בפרוץ המלחמה ב-1939 ארגן הירשפלד עירויי דם בבית החולים אוז'נדובסקי, כי מכון עירוי הדם הושמד בהפצצה גרמנית.
+  - ציטוט: „Ludwik was busy organizing blood transfusions at the Ujazdowski Hospital because the Institute of Blood Transfusion, which was responsible for this task, had been destroyed in one of the first German air raids“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 42 · confirmed
+- **c62** בפרוץ מלחמת העולם השנייה פוטר הירשפלד ממכון ההיגיינה בשל מוצאו היהודי.
+  - ציטוט: „Gdy wybucha II wojna światowa, Hirszfeld zostaje zwolniony z Zakładu Higieny ze względu na żydowskie pochodzenie.“
+  - [Culture.pl, המכון לאדם מיצקביץ'](https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow) · שורה 36 · confirmed
+- **c24** כשהגרמנים הורו שכל היהודים יענדו סרטי זרוע צהובים, התעלם הירשפלד מהצו.
+  - ציטוט: „In one of the first decrees, Germans ordered that all Jews wear yellow armbands with the Star of David, but Hirszfeld ignored this order.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 42 · confirmed
+- **c25** בסתיו 1940 החלו הגרמנים להקים גטו בוורשה ואילצו מעל 300,000 איש לחיות בשטח של 2.9 קמ"ר.
+  - ציטוט: „In the autumn of 1940, Germans started forming a Ghetto in Warsaw, forcing over 300,000 people to live in the area of 2.9 km2“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 42 · confirmed
+- **c35** בגטו שררו צפיפות של מעל 140,000 איש לקמ"ר, מנות מזון של פחות מ-400 קלוריות ליום וכמעט היעדר מוחלט של שירותי בריאות.
+  - ציטוט: „Overcrowding (the population density was over 140,000 people per km2), inadequate food rations (less than 400 kcal per person per day) and an almost complete lack of healthcare were taking a crushing human toll.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 45 · confirmed
+- **c36** שיעור התמותה החודשי בגטו היה בין 3000 ל-5000.
+  - ציטוט: „The monthly death rate was between 3000 and 5000.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 45 · confirmed
+- **c27** יו"ר הקהילה היהודית בגטו, אדם צ'רניאקוב, ביקש מהירשפלד לנקוט אמצעים נגד הטיפוס, שהיה סיבת התמותה העיקרית בגטו לצד הרעב.
+  - ציטוט: „the chairman of Jewish Community in the Ghetto, Adam Czerniaków, asked him to introduce measures against typhoid fever, which was the main cause of high mortality in the Ghetto in addition to hunger.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c32** בהמשך הופק החיסון על פי הפרוטוקול של ויגל בידי ד"ר אדמונד וויצ'חובסקי במכון הלאומי להיגיינה והוברח לגטו.
+  - ציטוט: „Later, the vaccine was produced according to Rudolf Weigl's protocol by Dr. Edmund Wojciechowski at the National Institute of Hygiene and smuggled to the Ghetto“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c33** הם תכננו גם בדיקה פשוטה לגילוי חיידקי טיפוס בשתן באמצעות שקיעה בסרום של החולה.
+  - ציטוט: „They also managed to design a simple test to detect typhoid fever bacteria in urine using precipitation by a patient's serum“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c30** עזרה רבה בעבודה זו סיפקה רוז'ה אמזל, עוזרתו לשעבר במכון הלאומי להיגיינה, שנאלצה גם היא לחיות בגטו ולימים נרצחה בידי הנאצים.
+  - ציטוט: „The great help in this work was provided by his former National Institute of Hygiene assistant, Róża Amzel (later murdered by Nazis), also forced to live in the Ghetto.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c73** לפי ה-Forward, בגטו ורשה ארגן הירשפלד באומץ אמצעים נגד מגפות וקמפייני חיסון נגד טיפוס, והעביר שיעורי רפואה חשאיים.
+  - ציטוט: „in the Warsaw ghetto, Hirszfeld heroically organized anti-epidemic measures and vaccination campaigns against typhus, as well as teaching clandestine medical classes.“
+  - [The Forward (עיתונות יהודית)](https://forward.com/schmooze/134687/ludwik-hirszfeld-great-medical-researcher-in-the/) · שורה 4 · confirmed
+- **c34** בקורסי הרפואה החשאיים למדו מעל 500 סטודנטים, ופחות מ-50 מהם שרדו את המלחמה.
+  - ציטוט: „Over 500 students attended the courses, of whom fewer than 50 survived the war“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 43 · confirmed
+- **c37** לפני ספטמבר 1942 גורשו מעל 300,000 יהודים מגטו ורשה לטרבלינקה.
+  - ציטוט: „Before September 1942, over 300,000 Jews from the Warsaw Ghetto were deported to Treblinka.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 45 · confirmed
+- **c38** לפי Vox Sanguinis, הירשפלד ואשתו הצליחו להימלט מהגטו בין מרץ ליוני 1942.
+  - ציטוט: „Ludwik and Hanna Hirszfeld managed to escape from the Ghetto between March and June 1942.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 46 · confirmed
+- **c42** לפי מאמר ב-Archives of Hellenic Medicine, משפחת הירשפלד הצליחה לצאת מהגטו באוגוסט 1942.
+  - ציטוט: „In August 1942, the Hirszfeld family managed to get out of the ghetto“
+  - [Mednet, מאמר ביוגרפי על הירשפלד (2020)](https://www.mednet.gr/archives/2020-sup2/pdf/63.pdf) · שורה 4 · confirmed
+- **c43** הבריחה המסוכנת והיקרה אורגנה בידי קונסטנטי פוטוצקי, רוקח שניהל בית מרקחת מחוץ לגטו.
+  - ציטוט: „The extremely risky and costly escape was organized by Konstanty Potocki, an apothecary who ran a pharmacy outside the Ghetto“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 46 · confirmed
+- **c44** מסמכים מזויפים סיפק להם ד"ר פליקס פשמיצקי, עמית לשעבר במכון הלאומי להיגיינה.
+  - ציטוט: „Their counterfeit documents were provided by Dr. Feliks Przesmycki, a former associate at the National Institute of Hygiene.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 46 · confirmed
+- **c40** לפי Mayo Clinic Proceedings, ב-1943, יום לפני שליחתם למחנה השמדה, נמלטו בני הזוג מהגטו וחיו בסתר בכפרים קטנים במרכז פולין.
+  - ציטוט: „In 1943, a day before being sent to an extermination camp, the Hirszfelds escaped from the ghetto and lived in secret in small villages in central Poland.“
+  - [Mayo Clinic Proceedings, פרופיל של הירשפלד](https://pmc.ncbi.nlm.nih.gov/articles/PMC2861981) · שורה 6 · confirmed
+- **c71** לפי אתר 1943.pl, אחרי הבריחה הסתתר הירשפלד תחת שם בדוי בביתה של לאורה קניג בסטרה מיווסנה.
+  - ציטוט: „he hid under an assumed name in the home of Laura Kenig in Stara Miłosna near Warsaw“
+  - [1943.pl (המכון על שם פילצקי?), ביוגרפיה](https://1943.pl/en/artykul/ludwik-hirszfeld) · שורה 5 · confirmed
+- **c45** בתם היחידה מריה מתה בכפר קוצ'ינה ונקברה בבית קברות קטן בשם בדוי, מריה האלצקה.
+  - ציטוט: „Their only daughter Maria died in the neighbouring village of Kocina and was buried at a small cemetery under the false name of Maria Halecka.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 46 · confirmed
+- **c46** לפי מאמר ב-Archives of Hellenic Medicine, לזוג הייתה בת אחת, שמתה ב-1943 בגיל 23.
+  - ציטוט: „The Hirszfelds had one daughter, who died in 1943 at the age of 23.“
+  - [Mednet, מאמר ביוגרפי על הירשפלד (2020)](https://www.mednet.gr/archives/2020-sup2/pdf/63.pdf) · שורה 6 · confirmed
+- **c50** הירשפלד סייע בארגון הפקולטה לרפואה באוניברסיטת ורוצלב והיה הדיקן הראשון שלה.
+  - ציטוט: „Ludwik Hirszfeld helped to organize the Faculty of Medicine at the University of Wrocław, and became its first dean.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 48 · confirmed
+- **c51** שני בני הזוג הירשפלד עמדו בלחץ הרשויות ולא הצטרפו למפלגה הקומוניסטית, דבר חריג בקרב מדענים בולטים.
+  - ציטוט: „Both Hirszfelds resisted the pressure from the officials and never joined the Communist party, which was unusual at the time“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 54 · confirmed
+- **c53** הירשפלד מת ב-7 במרץ 1954 ונקבר בבית הקברות סנט לורנס בוורוצלב.
+  - ציטוט: „He died on March 7th, 1954 and was buried at the St. Laurentis cemetery in Wrocław.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 55 · confirmed
+- **c70** פליקס מילגרום כתב שהירשפלד שייך לקבוצה שנכחדה של מדענים שיצרו את תחומי האימונוהמטולוגיה והאימונוגנטיקה.
+  - ציטוט: „Hirszfeld belongs to the extinct group of scientists who created the fields of immunohematology and immunogenetics.“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 55 · confirmed
+- **c56** הדואר הפולני הנפיק בול עם דמותו של הירשפלד ב-2009.
+  - ציטוט: „The Polish Post issued a stamp with Ludwik Hirszfeld in 2009“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 55 · confirmed
+- **c20** לפי הסקירה, ניתן לטעון שתיאוריית הגזעים הסרולוגיים של הירשפלד חיזקה את ההיררכיה הגזעית, אף שלא היה זה בכוונתו.
+  - ציטוט: „So, it may be argued that Hirszfeld's theory of serological races buttressed the racial hierarchy, although it was not his intent to reinforce“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 32 · confirmed
+- **c52** מחקריו על שכיחות סוגי הדם עוררו מחלוקות עם מדענים סובייטים מבקרים.
+  - ציטוט: „His studies on the frequency of ABO blood groups also sparked controversies with visiting Soviet scientists“
+  - [Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968) · שורה 54 · confirmed
+- **c65** בפרשת גורגונובה, המשפט הפופולרי ביותר בפולין בין המלחמות, הטיל הירשפלד ספק בבדיקת הדם של המומחים, אך גורגונובה נמצאה אשמה.
+  - ציטוט: „Eventually, however, Gorgonowa was found guilty and sentenced to prison.“
+  - [Hektoen International, 30.1.2020](https://hekint.org/2020/01/30/ludwik-hirszfeld-the-story-of-one-life-that-changed-thousands-of-others/) · שורה 12 · confirmed
+- **c58** לפי Hektoen International, בהיותו יליד משפחה יהודית נתקל הירשפלד במכשולים בפרסום עבודותיו ובהמשך עבודתו כמרצה בפולין הכבושה.
+  - ציטוט: „Having been born to a Jewish family, he faced obstacles in both publishing his work and remaining a lecturer in occupied Poland.“
+  - [Hektoen International, 30.1.2020](https://hekint.org/2020/01/30/ludwik-hirszfeld-the-story-of-one-life-that-changed-thousands-of-others/) · שורה 13 · confirmed
+- **c8** לפי מרכז הרפואי של אוניברסיטת קנזס, הירשפלד התנצר בהיידלברג.
+  - ציטוט: „While in Heidelberg Ludwik became a Catholic, he“
+  - [University of Kansas Medical Center, ארכיון היסטוריה של הרפואה](https://www.kumc.edu/school-of-medicine/academics/departments/history-and-philosophy-of-medicine/archives/wwi/essays/biography/hirszfelds.html) · שורה 7 · confirmed
+- **c41** לפי BioBridge Global, הירשפלד ואשתו נמלטו מהגטו ב-1941.
+  - ציטוט: „He and Hanna escaped the ghetto in 1941.“
+  - [BioBridge Global, חודש המורשת היהודית האמריקאית](https://biobridgeglobal.org/donors/jewish-american-heritage-month-recognizing-a-pioneer-in-blood-science/) · שורה 15 · confirmed
+- **c39** לפי אתר 1943.pl, הירשפלד נמלט מהגטו לצד הארי ביולי 1942.
+  - ציטוט: „In July 1942, he escaped from the ghetto to the Aryan side.“
+  - [1943.pl (המכון על שם פילצקי?), ביוגרפיה](https://1943.pl/en/artykul/ludwik-hirszfeld) · שורה 5 · confirmed
+- **c74** לפי האנציקלופדיה היהודית (Encyclopaedia Judaica), הירשפלד נולד בוורשה.
+  - ציטוט: „Hirszfeld, who was born in Warsaw, spent from 1907 to 1911 in Heidelberg.“
+  - [Encyclopedia.com, Hirszfeld, Ludwik (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwik) · שורה 6 · confirmed
+- **c75** לפי האקדמיה הפולנית למדעים (PAN), המכון לאימונולוגיה וטיפול ניסויי על שם לודוויק הירשפלד בוורוצלב נוסד ב-1952.
+  - ציטוט: „The Ludwik Hirszfeld Institute of Immunology and Experimental Therapy in Wrocław (IITD PAN) was founded in 1952.“
+  - [Polish Academy of Sciences, Hirszfeld Institute of Immunology and Experimental Therapy](https://pan.pl/en/facility/hirszfeld-institute-of-immunology-and-experimental-therapy/) · שורה 2 · confirmed
+- **c76** הוא למד רפואה בגרמניה.
+  - ציטוט: „Ludwig Hirszfeld was born in Lodz, Poland, and studied medicine in Germany.“
+  - [Encyclopedia.com (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwig) · שורה 9 · confirmed
+- **c77** גם הכומר המקומי מרצלי גודלבסקי עזר לו.
+  - ציטוט: „credited Godlewski with helping him to survive the Holocaust.“
+  - [Catholic World Report: How a Catholic pastor saved hundreds of his Jewish neighbors in the Warsaw Ghetto](https://www.catholicworldreport.com/2021/01/27/how-a-catholic-pastor-saved-hundreds-of-his-jewish-neighbors-in-the-warsaw-ghetto/) · שורה 21 · confirmed
+- **c78** הירשפלד קיים בגטו קורסי רפואה חשאיים.
+  - ציטוט: „was the one who set up secret medical courses in the ghetto, where he gave lectures on bacteriology.“
+  - [getto.pl: Hirszfeld Ludwik](https://getto.pl/en/People/H/Hirszfeld-Ludwik-Unknown) · שורה 18 · confirmed
+- **c79** הוא כתב כמעט 400 עבודות בגרמנית, צרפתית, אנגלית ופולנית.
+  - ציטוט: „during his career, he wrote and published nearly 400 scholarly works in Polish, German, French, and English.“
+  - [Encyclopedia.com (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwig) · שורה 10 · confirmed
+- **c80** הוא קיבל תואר דוקטור לשם כבוד מאוניברסיטת פראג ב-1950 ומאוניברסיטת ציריך ב-1951.
+  - ציטוט: „honorary doctorates from the Universities of Prague (1950) and Zurich (1951)“
+  - [Encyclopedia.com (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwig) · שורה 10 · confirmed
+- **c-aud-20261127-1** בין יולי לספטמבר 1942 גורשו מגטו ורשה לטרבלינקה כ-265,000 יהודים.
+  - ציטוט: „about 265,000 Jews from the Warsaw ghetto“
+  - [USHMM Holocaust Encyclopedia, Deportations to and from the Warsaw Ghetto](https://encyclopedia.ushmm.org/content/en/article/deportations-to-and-from-the-warsaw-ghetto) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי הסקירה ב-Vox Sanguinis: בסרביה, בזמן מגפת הטיפוס
+  - ציטוט: „amid these dire circumstances, Ludwik Hirszfeld made important findings“
+  - [Vox Sanguinis review (PMC9297968)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי Culture.pl: בבית החולים למחלות מדבקות בסלוניקי
+  - ציטוט: „W szpitalu zakaźnym w Salonikach odkrywa pałeczki rzekomo durowe“
+  - [Culture.pl, המכון לאדם מיצקביץ'](https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אוניברסיטת קנזס: אחרי שעברו לבית החולים למחלות מדבקות בסלוניקי
+  - ציטוט: „Eventually they relocated to the Hospital for Contagious Diseases in Thessaloniki, Greece.“
+  - [University of Kansas Medical Center, ארכיון היסטוריה של הרפואה](https://www.kumc.edu/school-of-medicine/academics/departments/history-and-philosophy-of-medicine/archives/wwi/essays/biography/hirszfelds.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי הסקירה ב-Vox Sanguinis: כ-300,000 אזרחים ו-100,000 חיילים
+  - ציטוט: „some 300,000 Serbian civilians and 100,000 soldiers died“
+  - [Vox Sanguinis review (PMC9297968)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי ולדימיר קריבושייב (Vojnoistorijski glasnik, 2023): כ-100,000 אזרחים ו-13,000 עד 35,000 חיילים
+  - ציטוט: „around 100,000 civilian inhabitants of Serbia“
+  - [Krivošejev, The Epidemics of Typhus and Spanish Flu and Their Consequences on the Population of Serbia, Vojnoistorijski glasnik, 2023](https://ceeol.com/search/article-detail?id=1224390) · audit 2026-11-27 · confirmed
+
+## מקורות (18)
+
+- **src1** The Forward (עיתונות יהודית) · press · https://forward.com/schmooze/134687/ludwik-hirszfeld-great-medical-researcher-in-the/
+- **src2** Vox Sanguinis, סקירה על הירשפלד כחלוץ ההדמה והאימונולוגיה (2022) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968
+- **src3** Culture.pl, המכון לאדם מיצקביץ' · press · https://culture.pl/pl/artykul/ludwik-hirszfeld-adwokat-noworodkow
+- **src4** University of Kansas Medical Center, ארכיון היסטוריה של הרפואה · reference · https://www.kumc.edu/school-of-medicine/academics/departments/history-and-philosophy-of-medicine/archives/wwi/essays/biography/hirszfelds.html
+- **src5** Mayo Clinic Proceedings, פרופיל של הירשפלד · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC2861981
+- **src7** Encyclopedia.com (Complete Dictionary of Scientific Biography) · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwig
+- **src8** Steffen, Acta Poloniae Historica 125, מאמר על הירשפלד וצ'וחרלסקי בוורשה בזמן המלחמה · press · https://www.aph-ihpan.edu.pl/images/APH125/05_Steffen.pdf
+- **src9** BioBridge Global, חודש המורשת היהודית האמריקאית · press · https://biobridgeglobal.org/donors/jewish-american-heritage-month-recognizing-a-pioneer-in-blood-science/
+- **src10** Hektoen International, 30.1.2020 · reference · https://hekint.org/2020/01/30/ludwik-hirszfeld-the-story-of-one-life-that-changed-thousands-of-others/
+- **src11** Mednet, מאמר ביוגרפי על הירשפלד (2020) · reference · https://www.mednet.gr/archives/2020-sup2/pdf/63.pdf
+- **src12** 1943.pl (המכון על שם פילצקי?), ביוגרפיה · organisation · https://1943.pl/en/artykul/ludwik-hirszfeld
+- **src13** Encyclopedia.com, Hirszfeld, Ludwik (Encyclopaedia Judaica) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwik
+- **src14** Polish Academy of Sciences, Hirszfeld Institute of Immunology and Experimental Therapy · official · https://pan.pl/en/facility/hirszfeld-institute-of-immunology-and-experimental-therapy/
+- **src15** Catholic World Report: How a Catholic pastor saved hundreds of his Jewish neighbors in the Warsaw Ghetto · press · https://www.catholicworldreport.com/2021/01/27/how-a-catholic-pastor-saved-hundreds-of-his-jewish-neighbors-in-the-warsaw-ghetto/
+- **src16** getto.pl: Hirszfeld Ludwik · organisation · https://getto.pl/en/People/H/Hirszfeld-Ludwik-Unknown
+- **src9001** USHMM Holocaust Encyclopedia, Deportations to and from the Warsaw Ghetto · official · https://encyclopedia.ushmm.org/content/en/article/deportations-to-and-from-the-warsaw-ghetto
+- **src9002** Vox Sanguinis review (PMC9297968) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968/
+- **src9003** Krivošejev, The Epidemics of Typhus and Spanish Flu and Their Consequences on the Population of Serbia, Vojnoistorijski glasnik, 2023 · reference · https://ceeol.com/search/article-detail?id=1224390
+
+## תמונות (25)
+
+- **m1** דיוקן צילום בשחור-לבן של לודוויק הירשפלד, מתוארך ל-1916.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik_Hirszfeld_1916.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m2** דיוקן צילום ישן של לודוויק הירשפלד: גבר בעל שיער לבן, לבוש חליפה כהה ועניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik-Hirszfeld-Narodowe-Archiwum-Cyfrowe.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC0
+- **m3** מצבת הקבר של לודוויק הירשפלד ואשתו חנה בבית הקברות סנט לורנס בוורוצלב, עם נרות וצמחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik_Hirszfeld.jpg · Wikimedia Commons · קרדיט: ZzaniazZ · רישיון: CC BY-SA 4.0
+- **m4** בול סרבי משנת 2018 עם דמותו של פרופ' לודוויק הירשפלד (1884–1954), בסדרה על רופאים גדולים של מלחמת העולם הראשונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik_Hirszfeld_2018_stamp_of_Serbia.jpg · Wikimedia Commons · קרדיט: M. Kalezić · רישיון: Public domain
+- **m5** דיוקן שמן של לודוויק הירשפלד מאת רומן קרמשטיק, מאוסף המוזיאון הלאומי בוורשה: גבר יושב בכיסא מגולף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roman_Kramsztyk_-_Portrait_of_Ludwik_Hirszfeld_-_MPW_4079_MNW_-_National_Museum_in_Warsaw.jpg · Wikimedia Commons · קרדיט: Roman Kramsztyk · רישיון: Public domain
+- **m6** גיליון בולים סרבי מ-2018 על רופאים גדולים של מלחמת העולם הראשונה; הבול בפינה הימנית התחתונה מוקדש להירשפלד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Doctors_2018_stampsheet_of_Serbia.jpg · Wikimedia Commons · קרדיט: M. Kalezić · רישיון: Public domain
+- **m7** יהודים ושוטר יהודי בגטו ורשה, ברחוב טלומצקie 8, בפברואר 1941, בצילום צבע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Warsaw_Ghetto_1941.jpg · Wikimedia Commons · קרדיט: Wehrmacht soldier · רישיון: Public domain
+- **m8** יהודים ליד חומת גטו ורשה ברחוב טלומצקie 8, בפברואר 1941, בצילום צבע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Warsaw_Ghetto_wall_1941.jpg · Wikimedia Commons · קרדיט: Wehrmacht soldier · רישיון: Public domain
+- **m14** שלט הרחוב על שם לודוויק הירשפלד בלובלין, פולין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lublin-Hirszfelda-street-sign~19c27pce.jpg · Wikimedia Commons · קרדיט: Grzegorz W. Tężycki · רישיון: CC BY-SA 4.0
+- **m15** חנה הירשפלד (1884–1964) בצילום שחור-לבן: אישה בכובע רחב שוליים וצעיף קשור, ועליו סמל צלב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hanna_Hirszfeldowa001.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m16** חנה הירשפלד בפרופיל, בצילום שחור-לבן משנת 1960 בקירוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hanna_Hirszfeldowa002_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Babcia Hania · רישיון: CC BY-SA 3.0
+- **m18** חורבה של בניין בשטח גטו ורשה לשעבר, כפי שהיא נראית היום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ruin_Warsaw_Ghetto.jpg · Wikimedia Commons · קרדיט: Saifunny · רישיון: CC BY-SA 4.0
+- **m20** חשמלית אדומה-צהובה ליד האנדרטה של תחנת האומשלגפלץ בוורשה, המקום שממנו גורשו יהודים לטרבלינקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Umschlagplatz_-_The_ghetto_tram.jpg · Wikimedia Commons · קרדיט: Shabbat Goy · רישיון: CC BY-SA 3.0
+- **m21** חצר פנימית של בית יהודי ישן בשטח גטו ורשה לשעבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Warsaw_ghetto_Jewish_inner_house_yard.jpg · Wikimedia Commons · קרדיט: Saifunny · רישיון: CC BY-SA 4.0
+- **m22** תזמורת כלי נשיפה של חברי קיבוץ לודז' צועדת על חורבות גטו ורשה, 1946.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%AA%D7%96%D7%9E%D7%95%D7%A8%D7%AA_%D7%9B%D7%9C%D7%99_%D7%94%D7%A0%D7%A9%D7%99%D7%A4%D7%94_%D7%A9%D7%9C_%D7%97%D7%91%D7%A8%D7%99_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%9C%D7%95%D7%93%D7%96%27_%D7%9E%D7%A0%D7%92%D7%A0%D7%99%D7%9D_%D7%91%D7%9E%D7%A6%D7%A2%D7%93_%D7%A2%D7%9C_%D7%97%D7%95%D7%A8%D7%91%D7%95%D7%AA_%D7%92%D7%98%D7%95_%D7%95%D7%A8%D7%A9%D7%94%2C_1946.jpg · Wikimedia Commons · קרדיט: Unknown photographerUnknown photographer · רישיון: Public domain
+- **m23** סרט זרוע של משטרת הגטו היהודית, מתחילת שנות ה-40.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jewish_Warsaw_Ghetto_Police_Arm_Band_early_1940s.jpg · Wikimedia Commons · קרדיט: woody1778a · רישיון: CC BY-SA 2.0
+- **m24** פינה בתערוכה במוזיאון עם כרזות והודעות מימי הגטו על קיר לבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Muzeum_Powstania_Warszawskiego_2014_017.JPG · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m25** סרט זרוע עם מגן דוד כחול, כפי שענדו יהודים בוורשה, מוצג במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Muzeum_Wi%C4%99zienia_Pawiak_2020o.jpg · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m26** כרטיס הקצבת מזון לגטו ורשה, פברואר 1942, מוצג במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Warszawa_summer_2015_145.JPG · Wikimedia Commons · קרדיט: User:Piotrus · רישיון: CC BY-SA 3.0
+- **m29** נער בגטו ורשה מוכר סרטי זרוע עם מגן דוד, 1940 או 1941.
+  - מקור: https://commons.wikimedia.org/wiki/File:AGAD_APW_Ch%C5%82opiec_sprzedaj%C4%85cy_na_ulicy_opaski_%C5%BCydowskie.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m31** שני ילדים מתחננים ברחוב בוורשה, בצילום צבע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bundesarchiv_N_1576_Bild-003%2C_Warschau%2C_Bettelnde_Kinder.jpg · Wikimedia Commons · קרדיט: Ernst Herrmann · רישיון: CC BY-SA 3.0 de
+- **m32** ילדים ברחוב מריאנסקה בגטו ורשה, במבט לעבר רחוב טווארדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Children_in_the_Warsaw_Ghetto_05.jpg · Wikimedia Commons · קרדיט: Nieznany/unknown · רישיון: Public domain
+- **m33** רחוב בגטו ורשה לפני 1943, עם עוברי אורח וגדרות עץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Getto_warszawskie_przed_1943.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m34** גירוש יהודים מגטו ורשה לטרבלינקה, 1942: קצין גרמני ומאחוריו המונים עם סרטי זרוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grossaktion_Warsaw_1942.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m35** שטח גטו ורשה לאחר המלחמה, במבט מחורבות רחוב גנסיה לעבר המערב.
+  - מקור: https://commons.wikimedia.org/wiki/File:G%C4%99sia_Street_in_Warsaw_after_the_war.jpg · Wikimedia Commons · קרדיט: Nieznany/unknown · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m9** סרטון על בני הזוג חנה ולודוויק הירשפלד כמי שהניחו את היסודות של הרפואה בוורוצלב. · https://www.youtube.com/watch?v=bx3gNj5uFpI · YouTube
+- **m10** סרטון בפולנית על הירשפלד כאבי הסרולוגיה המודרנית. · https://www.youtube.com/watch?v=MEmwB7l-neo · YouTube
+- **m11** סרטון בפולנית על הירשפלד וגילוי סודות הדם. · https://www.youtube.com/watch?v=MczZCFIJth0 · YouTube
+- **m12** סרטון על חייו של לודוויק הירשפלד (1884–1954). · https://www.youtube.com/watch?v=21oqN2RBV1E · YouTube
+- **m13** סרטון באנגלית על הירשפלד כחלוץ שחולל מהפכה בחקר הדם. · https://www.youtube.com/watch?v=SeHB34X9kyI · YouTube
+
+## מחלוקות (5)
+
+- באיזה תאריך נולד?
+  - לפי Vox Sanguinis, ב-5 בספטמבר 1884 ‹c1›
+  - לפי אוניברסיטת קנזס, ב-5 באוגוסט 1884 ‹c2›
+- מתי והיכן המיר את דתו?
+  - לפי Acta Poloniae Historica, ב-1918, יחד עם אשתו ‹c7›
+  - לפי אוניברסיטת קנזס, בהיידלברג ‹c8›
+- מתי נמלטו מהגטו?
+  - לפי BioBridge Global, ב-1941 ‹c41›
+  - לפי Vox Sanguinis, בין מרץ ליוני 1942 ‹c38›
+  - לפי אתר 1943.pl, ביולי 1942 ‹c39›
+  - לפי Archives of Hellenic Medicine, באוגוסט 1942 ‹c42›
+  - לפי Mayo Clinic Proceedings, ב-1943, יום לפני שהיו אמורים להישלח למחנה השמדה ‹c40›
+- היכן בודד הירשפלד את חיידקי הפראטיפוס?
+  - לפי הסקירה ב-Vox Sanguinis: בסרביה, בזמן מגפת הטיפוס ‹c-aud-20261127-2›
+  - לפי Culture.pl: בבית החולים למחלות מדבקות בסלוניקי ‹c-aud-20261127-3›
+  - לפי אוניברסיטת קנזס: אחרי שעברו לבית החולים למחלות מדבקות בסלוניקי ‹c-aud-20261127-4›
+- כמה אנשים מתו במגפת הטיפוס בסרביה ב-1914–1915?
+  - לפי הסקירה ב-Vox Sanguinis: כ-300,000 אזרחים ו-100,000 חיילים ‹c-aud-20261127-5›
+  - לפי ולדימיר קריבושייב (Vojnoistorijski glasnik, 2023): כ-100,000 אזרחים ו-13,000 עד 35,000 חיילים ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- הירשפלד עבד עם אמיל פון דונגרן במכון לחקר הסרטן בהיידלברג, ושם בדקו השניים 348 אנשים מ-72 משפחות והראו שסוגי דם A ו-B אינם מופיעים אצל צאצאים אלא אם הופיעו לפחות אצל אחד ההורים..
+
+## הערות מהדרך
+
+- הערת האתר בדף: לודוויק הירשפלד נולד למשפחה יהודית בוורשה, ויחד עם אשתו חנה התנצר לקתוליות. המקורות חלוקים מתי: לפני 1911 או ב-1918. למרות זאת הגרמנים ראו בו יהודי וכלאו אותו בגטו ורשה. השארנו אותו באתר כי גם אחרי ההתנצרות גורלו נשאר גורל של יהודי: הוא נכלא בגטו יחד עם שאר היהודים, ושם, בתוך הגטו, נלחם במגפה כדי להציל אותם.
+- מחלוקת d1 יושבה (settle 24.11): היכן נולד הירשפלד? · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwik
+- מחלוקת d5 יושבה (settle 24.11): מתי הוקם המכון לאימונולוגיה בוורוצלב? · https://pan.pl/en/facility/hirszfeld-institute-of-immunology-and-experimental-therapy/
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_pers-001396
+- המקור לא נפתח בהורדה: https://hirszfeld.pl/en/blog/2026/08/05/the-142nd-anniversary-of-ludwik-hirszfelds-birth/
+- מחלוקת שנרשמה במחקר: הירשפלד מוגדר כמגלה שותף של תורשת ABO יחד עם אמיל פון דונגרן, לא כמגלה יחיד
+- מחלוקת שנרשמה במחקר: מקורות מסוימים מציגים אותו כיהודי ומקורות אחרים כפולני ממוצא יהודי מתבולל. עניין הזהות ראוי לבדיקה לפני הפרסום
+- מחלוקת שנרשמה במחקר: לא אומת מקור לטענה שבגטו ארגן חיסונים בעצמו. המקורות שנמצאו מדברים על סיוע בבלימת מגפת הטיפוס ועל קורסים רפואיים חשאיים, ולכן יש לבדוק את הניסוח בספר זיכרונותיו או במקור נוסף
+- מחלוקת שנרשמה במחקר: הטענה שקישר בין סוג דם לרגישות לטיפוס בגטו לא אומתה בחיפוש

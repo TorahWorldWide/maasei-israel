@@ -1,0 +1,350 @@
+# דף מידע: ביווייז הישראלית בנתה כוורת רובוטית שנועדה לשמור על מושבות דבורים מקריסה
+
+`beewise-robotic-beehive` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c1** בוויז טכנולוג'יס היא סטארטאפ ישראלי שמשתמש בבינה מלאכותית, ראיית מחשב, חיישנים ורובוטיקה מתקדמת כדי להציל דבורי דבש.
+  - ציטוט: „The box is the creation of Beewise Technologies, an Israeli startup using artificial intelligence, computer vision, sensors, and advanced robotics to save honeybees“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 2 · confirmed
+- **c3** לפי הכתבה, ביווייז הוקמה בישראל והתרחבה לארה"ב, וה-BeeHome מיוצר במקסיקו.
+  - ציטוט: „Beewise was founded in Israel and expanded to the US, the BeeHome is made in Mexico.“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 12 · confirmed
+- **c4** החברה הוקמה ב-2018 אחרי שיחה "מקרית" בין סער ספרא, שמגיע מרקע של סטארטאפים, לבין שותפו המגדל אליהו רדזינר.
+  - ציטוט: „The company was launched in 2018 after Safra, who comes from a tech-startup background, had a “serendipitous” conversation with co-founder Eliyah Radzyner, a beekeeper.“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 8 · confirmed
+- **c6** אליהו רדזינר הוא מגדל דבורים ושותף מייסד בביווייז טכנולוג'יס.
+  - ציטוט: „Eliyah Radzyner, beekeeper and co-founder at Beewise Technologies, opens the solar-paneled lid of the company's robotic beekeeping system, the BeeHome.“
+  - [Bloomberg, 21.6.2025](https://www.bloomberg.com/news/features/2025-06-21/beehives-equipped-with-ai-and-robotics-support-california-almond-crop) · שורה 137 · confirmed
+- **c23** הזרוע הרובוטית מחליפה את המגדל, מזהה מסגרות מלאות בדבש ומקטפת אותן בתוך ה-BeeHome.
+  - ציטוט: „The robotic arm—which looks like a TV screen on a tall stand and fills in for the beekeeper—can also detect when honey-filled frames are ready and harvests them within the BeeHome.“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 17 · confirmed
+- **c24** המכונה סרקה ערימות של מסגרות חלות, בדקה מחלות וחומרי הדברה ודיווחה בזמן אמת על סכנות למושבה.
+  - ציטוט: „inspecting them for disease, monitoring for pesticides and reporting in real time any hazards that threatened the colony“
+  - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · שורה 47 · confirmed
+- **c25** כשמזוהה קרדית, המערכת מעבירה את המסגרת לתא חימום שמעלה את הטמפרטורה ב-2 מעלות פרנהייט ולפי הדיווח הורג 99% מהקרדיות בלי לפגוע בדבורים.
+  - ציטוט: „it moves the affected frame to a warming compartment that raises the temperature 2 degrees Fahrenheit, which kills 99 percent of the mites without harming the bees“
+  - [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators) · שורה 5 · confirmed
+- **c47** הטכנולוגיה של החברה זיכתה אותה בפרס BloombergNEF Pioneers.
+  - ציטוט: „The company’s technology earned it a BloombergNEF Pioneers award earlier this year.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 30 · confirmed
+- **c44** לפי אל-מוניטור, הסטארטאפ הושק ב-2018, מעסיק 100 עובדים וגייס עד אפריל כ-80 מיליון דולר.
+  - ציטוט: „Launched in 2018, the startup has 100 employees and by April had raised about $80 million to develop its exports.“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 20 · confirmed
+- **c65** ביווייז בנתה אב-טיפוס ראשון ב-2018 עם מצלמת GoPro, ושנתיים אחר כך שיכנה את יחידותיה המסחריות הראשונות במכולות.
+  - ציטוט: „Beewise built its initial prototype in 2018 using a GoPro camera. Two years later, it housed its first commercial units in 20-foot shipping containers.“
+  - [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators) · שורה 8 · confirmed
+- **c18** כ-75% מהגידולים החקלאיים דורשים מאביקים, ובמיוחד אגוזים ופירות.
+  - ציטוט: „Roughly 75% of crops require pollinators, with nuts and fruits particularly dependent.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 14 · confirmed
+- **c19** 2.5 מיליון כוורות מסחריות נעות בארה"ב על גבי משאיות, ומגדלים מגיעים אפילו מפלורידה כדי להאביק את שקדי קליפורניה.
+  - ציטוט: „Beekeepers with thousands of hives will travel from as far away as Florida to provide pollination services for California’s $3.9 billion almond crop in spring“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 18 · confirmed
+- **c10** לפי איגוד מפקחי הכוורות של אמריקה, בתקופה של 12 חודשים יותר מ-56% מהמושבות המסחריות נמחקו.
+  - ציטוט: „more than 56% of commercial colonies were wiped out, according to the Apiary Inspectors of America“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 26 · confirmed
+- **c12** לפי דוחות, ב-2024 ארה"ב חוותה שיעור קריסת מושבות ממוצע של 62%.
+  - ציטוט: „reports indicate that the United States experienced an average colony collapse rate of 62%“
+  - [Beewise, דוח השפעה 2024](https://beewise.ag/blog/ceo-statement-on-beewises-2024-impact-report) · שורה 6 · confirmed
+- **c11** לפי קואליציית בריאות דבורי הדבש, אובדן המושבות עלה למגדלים כ-600 מיליון דולר.
+  - ציטוט: „colony losses cost beekeepers an estimated $600 million, according to the Honey Bee Health Coalition“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 26 · confirmed
+- **c16** לדברי פרופ' שרוני שפיר, בישראל נעלמות מדי שנה בין 20 ל-30 אחוז מהכוורות.
+  - ציטוט: „In Israel, between 20 and 30 percent of hives disappear every year“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 27 · confirmed
+- **c20** הדברה רעילה, שינויי אקלים ועלייה חדה בקרדית הוורואה מאז שנות ה-80 תרמו לעלייה בתופעת קריסת המושבות.
+  - ציטוט: „Toxic pesticides, a changing climate and a sharp uptick in the invasive, disease-transmitting varroa mite since the 1980s have contributed to the rise“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 23 · confirmed
+- **c17** האו"ם מזהיר שדבורים עומדות בפני איום הכחדה חסר תקדים, בקצב גבוה פי 100 עד 1,000 מבעבר, בשל השפעות האדם.
+  - ציטוט: „bees are facing an unprecedented threat of extinction, at a rate 100 to 1,000 times higher than in the past, due to human impacts, the UN warns“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 9 · confirmed
+- **c64** ספרא אמר שדבורים הקורסות בקצב של 40% בשנה ייעלמו מכדור הארץ בתוך 20 עד 25 שנים.
+  - ציטוט: „Bees, collapsing at a 40% rate year over year, will disappear from our planet in 20 to 25 years.“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 39 · confirmed
+- **c7** כוורת לנגסטרות', שנרשמה כפטנט ב-1852, היא קופסת עץ פשוטה עם מסגרות, והיא כמעט לא השתנתה מאז.
+  - ציטוט: „The Langstroth hive, named after the American reverend who patented it in 1852, is a simple wooden box with frames that can house the queen“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 16 · confirmed
+- **c8** מגדלי דבורים מסוגלים לבדוק את בריאות המושבות שלהם רק אחת לשבוע או שבועיים.
+  - ציטוט: „Beekeepers are only able to check on their colonies’ health every week or two.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 22 · confirmed
+- **c9** לפי ספרא, מגדלים נאלצים לא פעם לנסוע שעות אל הכוורות ויכולים לעבור עליהן רק כאחת לחודש.
+  - ציטוט: „beekeepers often must drive for hours to tend to their hives, and they may make the rounds only about once a month“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 15 · confirmed
+- **c5** ספרא סיפר ששותפו, מגדל דבורים מסחרי, החליט ב-2017 שאין היגיון להמשיך לטפל בדבורים בקופסאות עץ בנות 150 שנה.
+  - ציטוט: „at some point in 2017, he decided it doesn’t make sense that we still use 150-year-old wooden boxes to treat bees“
+  - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · שורה 34 · confirmed
+- **c2** הכוורת מהדור הבא פותחה בידי הסטארטאפ הישראלי ביווייז, שלדבריו נדרשת טיפול סביב השעון כדי למזער את סכנת קריסת המושבות.
+  - ציטוט: „The next-generation hive was developed by Israeli startup Beewise, which says that this kind of around-the-clock care is what is needed to minimize the risk of colonies collapsing.“
+  - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · שורה 51 · confirmed
+- **c60** אחת הכוורות מוצבת בקיבוץ בית העמק בצפון ישראל, במכולה בת 12 מ"ר.
+  - ציטוט: „said Shlomki Frankin as he walks into a 12-square-metre container in Kibbutz Beit Haemek in northern Israel“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 5 · confirmed
+- **c61** ספרא אמר שהמנגנון הרובוטי יכול לחקות כל מה שמגדל עושה ביעילות רבה יותר ומבלי להתעייף.
+  - ציטוט: „Anything a beekeeper would do the robotic mechanism can mimic and do it more effectively without ever getting tired“
+  - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · שורה 57 · confirmed
+- **c30** ה-BeeHomes פועלות באנרגיה סולארית ומתקשרות ביניהן ועם המגדל דרך רשתות סלולריות.
+  - ציטוט: „The BeeHomes are solar powered and communicate with one another as well as the beekeeper via cellular networks.“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 18 · confirmed
+- **c26** ספרא אמר שביווייז היא הפתרון היחיד בעולם שמאפשר טיפול בוורואה בלי כימיקלים.
+  - ציטוט: „We’re the only solution on the planet today that allows treatment of varroas without chemicals“
+  - [The Robot Report](https://www.therobotreport.com/this-robotic-beehive-wants-to-save-the-bees/) · שורה 11 · confirmed
+- **c27** אם חיישן מזהה חומר הדברה או חומר מזיק אחר, היחידה יכולה לסגור את פתחי האוורור שלה.
+  - ציטוט: „If a sensor detects a pesticide or other harmful substances, the unit can close its vents.“
+  - [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators) · שורה 6 · confirmed
+- **c29** כשמתעוררת בעיה, המגדל מקבל התראה באפליקציה ויכול להתערב מרחוק דרך מחשב או באופן אישי.
+  - ציטוט: „If a problem comes up, the beekeeper is alerted through an application, allowing for intervention remotely via computer, or in person if necessary.“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 13 · confirmed
+- **c66** ספרא אמר שלכוורות הרובוטיות של ביווייז יש את רמות הנחילה הנמוכות ביותר מכל כוורת קיימת.
+  - ציטוט: „Our robotic hives have the lowest levels of swarming“
+  - [Sustainable Brands](https://sustainablebrands.com/read/world-s-first-robotic-beekeeper-on-mission-to-repopulate-and-protect-global-honeybee-populations) · שורה 16 · confirmed
+- **c36** ביווייז אומרת שה-BeeHome עשויה להפחית תמותת דבורים ב-80% ולהגדיל יבולים בלפחות 50%.
+  - ציטוט: „Beewise says the BeeHome has the potential to reduce bee mortality by 80%, resulting in increased crop yields of at least 50%“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 6 · confirmed
+- **c37** ספרא ציין שאחרי שני הוריקנים בפלורידה ה-BeeHomes המשיכו לפעול בעוד כוורות עץ רבות נהרסו.
+  - ציטוט: „Safra noted that after two hurricanes hit Florida last year, BeeHomes in the state were still operational while many wooden hives were destroyed.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 32 · confirmed
+- **c63** לדברי פרופ' שפיר, עם הרובוט מגדלים יכולים לטפל בבעיה בזמן אמת ולהפחית את תמותת הדבורים.
+  - ציטוט: „with the robot, beekeepers can deal with the problem in real-time, reducing the bees' mortality rates“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 23 · confirmed
+- **c38** זאק אליס מ-OFI אמר שה-BeeHomes נמצאות על 30% מהשטחים שלו ושהם שואפים לכיסוי מלא בתוך שלוש שנים.
+  - ציטוט: „Today, BeeHomes are on 30% of his acres, but he said within three years, they’re aiming for 100% coverage.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 33 · confirmed
+- **c53** לפי ספרא, הלקוחות רואים במכונות השקעה שמחזירה את עצמה, עם החזר השקעה של 18 עד 24 חודשים.
+  - ציטוט: „as far as its customers are concerned, the machines pay for themselves, with an ROI of 18-24 months“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 12 · confirmed
+- **c55** לפי The Robot Report, לביווייז יש משרדים בקליפורניה ובישראל והיא גייסה לאחרונה 80 מיליון דולר.
+  - ציטוט: „Beewise, a company with offices in California and Israel that recently raised $80 million“
+  - [The Robot Report](https://www.therobotreport.com/this-robotic-beehive-wants-to-save-the-bees/) · שורה 3 · confirmed
+- **c45** Insight Partners הייתה המשקיע המוביל בסבב C האחרון של החברה.
+  - ציטוט: „attracted investors like Insight Partners, the lead investor on the company’s most recent Series C round.“
+  - [The Robot Report](https://www.therobotreport.com/this-robotic-beehive-wants-to-save-the-bees/) · שורה 17 · confirmed
+- **c46** לפי יוסובזון, 80 מיליון הדולר שגייסה ביווייז הם ההשקעה הגדולה ביותר באג'-טק בישראל.
+  - ציטוט: „the $80 million raised by Beewise in its latest funding round is not only the largest ag-tech investment in Israel“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 35 · confirmed
+- **c40** ביווייז צופה הכנסות של 100 מיליון דולר השנה, וספרא אמר שהיא כשנה מרווחיות.
+  - ציטוט: „Beewise expects to have $100 million in revenue this year, and Safra said it’s a year away from profitability.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 39 · confirmed
+- **c67** ספרא מקווה ש-BeeHome תחליף בהדרגה את כ-100 מיליון הכוורות בעולם.
+  - ציטוט: „There are about 100 million beehives on the planet and Safra hopes that BeeHome will steadily begin to replace them.“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 13 · confirmed
+- **c48** בבלומברג נשאלת השאלה אם מגדלים יסכימו להחליף ציוד שהוכח לאורך שנים.
+  - ציטוט: „The question is whether beekeepers are willing to switch out what’s been tried and true equipment.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 13 · confirmed
+- **c49** ספרא סיפר שמגדלים מפקפקים ביכולת הקטיף של הכוורת ורוצים לראות אותה בפעולה.
+  - ציטוט: „Harvest is a complex process; they have to see it happen.“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 10 · confirmed
+- **c50** בלומברג מציין שעיצוב כוורת חדש לבדו אינו מספיק כדי להציל דבורים, אבל הכוורות מספקות מידע בזמן אמת על בריאות המושבה.
+  - ציטוט: „While a new hive design alone isn’t enough to save bees, Beewise’s robotic hives help cut down on losses by providing a near-constant stream of information on colony health in real time“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 27 · confirmed
+- **c52** לביווייז יש מתחרים בתחום, למשל BeeHero ו-Beeflow שמספקות חיישנים לניטור כוורות.
+  - ציטוט: „BeeHero and Beeflow (sensing a pattern?) are among those that provide sensors for monitoring health in hives and fields.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 40 · confirmed
+- **c51** ספרא טוען ששדרוג כוורות עץ בחיישנים לא פותר את שורש הבעיה, כי המגדלים עדיין צריכים לבצע טיפולים יקרים בשטח.
+  - ציטוט: „they don’t address the root problem; even with accurate data, beekeepers must still perform labor-intensive, in-field, costly treatments“
+  - [Beewise, דוח השפעה 2024](https://beewise.ag/blog/ceo-statement-on-beewises-2024-impact-report) · שורה 9 · confirmed
+- **c13** ספרא אמר ש-40% ממושבות הדבורים קורסות מדי שנה.
+  - ציטוט: „On the other hand, 40% of bee colonies collapse every year.“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 3 · confirmed
+- **c14** לפי ספרא, כ-35% מכל מושבות הדבורים בעולם קורסות מדי שנה.
+  - ציטוט: „Every year, around 35% of all bee colonies on the planet collapse, according to Beewise CEO Saar Safra.“
+  - [The Robot Report](https://www.therobotreport.com/this-robotic-beehive-wants-to-save-the-bees/) · שורה 2 · confirmed
+- **c15** כיום 35 עד 40 אחוז מהמושבות המנוהלות בעולם מתות מדי שנה.
+  - ציטוט: „Currently 35-40 per cent of managed bee colonies die each year globally.“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 5 · confirmed
+- **c31** לפי פורצ'ן, כל BeeHome יכולה לאכסן 24 כוורות או 24 מושבות דבורים.
+  - ציטוט: „Each BeeHome can house 24 beehives or 24 bee colonies“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 5 · confirmed
+- **c32** לפי בלומברג, BeeHome מחזיקה עד 10 כוורות, וכל כוורת עד 15 מסגרות.
+  - ציטוט: „A hive contains up to 15 frames and a BeeHome can hold up to 10 hives“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 28 · confirmed
+- **c33** לפי Sustainable Brands, כל Beehome מכילה עד 48 מושבות, כמיליון עד שני מיליון דבורים.
+  - ציטוט: „Each Beehome houses up to 48 bee colonies — or one to two million bees.“
+  - [Sustainable Brands](https://sustainablebrands.com/read/world-s-first-robotic-beekeeper-on-mission-to-repopulate-and-protect-global-honeybee-populations) · שורה 10 · confirmed
+- **c21** מנכ"ל ביווייז סער ספרא אמר שבינה מלאכותית ורובוטיקה מסוגלות להחליף 90% ממה שמגדל דבורים עושה בשטח.
+  - ציטוט: „AI and robotics are able to replace “90% of what a beekeeper would do in the field,” said Beewise Chief Executive Officer and co-founder Saar Safra.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 13 · confirmed
+- **c22** ספרא אמר ש-97% ממה שמגדל דבורים עושה מבוצע באופן אוטומטי ולעיתים אוטונומי בידי ה-Beehome.
+  - ציטוט: „97 percent of what a beekeeper would do is carried out automatically and often autonomously by the Beehome.“
+  - [Sustainable Brands](https://sustainablebrands.com/read/world-s-first-robotic-beekeeper-on-mission-to-repopulate-and-protect-global-honeybee-populations) · שורה 12 · confirmed
+- **c34** ביווייז אומרת שביחידות שלה אובדן המושבות עומד על כ-8%.
+  - ציטוט: „Beewise says its units — which it leases to provide pollination services at what it says are market rates — have seen colony losses of around 8%.“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 37 · confirmed
+- **c35** לפי ספרא, בשלוש השנים האחרונות קרסו רק 7.59% מהמושבות של ביווייז, לעומת כ-40% כנורמה.
+  - ציטוט: „Beewise, in the past three years, has seen just 7.59 per cent of its colonies collapse“
+  - [Pictet](https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives) · שורה 8 · confirmed
+- **c41** ביווייז גייסה כמעט 170 מיליון דולר, כולל סבב D של 50 מיליון דולר.
+  - ציטוט: „Beewise has raised nearly $170 million, including a $50 million Series D earlier this month“
+  - [Farm Progress, יוני 2025](https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse) · שורה 10 · confirmed
+- **c42** לפי פורצ'ן ב-2022, הסטארטאפ הישראלי גייס 119 מיליון דולר ממשקיעים בהם Insight Partners ו-Sanad Abu Dhabi.
+  - ציטוט: „The Israeli startup has raised $119 million to date from investors including Insight Partners, Corner Ventures, and Sanad Abu Dhabi“
+  - [Fortune, 31.10.2022](https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees) · שורה 20 · confirmed
+- **c43** לפי ידיעה מוקדמת, ביווייז גייסה 40 מיליון דולר ויותר מ-100 מערכות שלה פועלות בישראל ובארה"ב.
+  - ציטוט: „Beewise has already raised $40 million of funding from private investors and over 100 of its systems are in use in Israel and the United States.“
+  - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · שורה 61 · confirmed
+- **c56** לפי בלומברג, כ-300,000 יחידות כאלה בשימוש ברחבי ארה"ב.
+  - ציטוט: „Roughly 300,000 of these units are in use across the US“
+  - [Bloomberg, 21.6.2025](https://www.bloomberg.com/news/features/2025-06-21/beehives-equipped-with-ai-and-robotics-support-california-almond-crop) · שורה 150 · confirmed
+- **c58** לפי AgriFutures ב-2023, ל-BeeHome יש כבר יותר מ-1000 יחידות בארה"ב.
+  - ציטוט: „BeeHome, which already has more than 1000 units deployed across the United States.“
+  - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · שורה 22 · confirmed
+- **c59** לפי אל-מוניטור ב-2022, כמאה כוורות היי-טק פועלות בישראל ותריסר נשלחו לארה"ב.
+  - ציטוט: „About a hundred of these high-tech hives are already functional in Israel, with a dozen others sent to the United States.“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 18 · confirmed
+- **c54** AgriFutures האוסטרלית תיארה את ביווייז כחברה מבוססת בארה"ב שהציגה את הכוורת הרובוטית באוסטרליה.
+  - ציטוט: „US-based company, Beewise brought the world’s first robotic beehive to Australia for the first time, unveiling it at evokeAG. 2023.“
+  - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · שורה 11 · confirmed
+- **c62** מגדל הדבורים שלומקי פרנקין אמר שהרובוט הוא כלי למגדלים ואינו מחליף אותם.
+  - ציטוט: „the robot is a tool for beekeepers, but doesn't replace them“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 16 · confirmed
+- **c-aud-20261127-1** ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה
+  - ציטוט: „All 1,240 BeeHomes currently in operation“
+  - [The Robot Report, Beewise brings in $50M to expand access to its robotic BeeHome, June 2025](https://www.therobotreport.com/beewise-brings-50m-expands-access-robotic-beehome/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** כשהמערכת מזהה קרדית, היא מעבירה את המסגרת לתא חימום.
+  - ציטוט: „it moves the affected frame to a warming compartment“
+  - [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** Fortune, 31.10.2022 · press · https://fortune.com/2022/10/31/we-literally-live-on-the-stuff-they-pollinate-this-arab-backed-israeli-startup-is-helping-save-the-worlds-bees
+- **src2** Pictet · press · https://pictet.com/ch/it/insights/saving-the-bees-with-robotic-hives
+- **src3** Bloomberg, 21.6.2025 · press · https://www.bloomberg.com/news/features/2025-06-21/beehives-equipped-with-ai-and-robotics-support-california-almond-crop
+- **src4** Ynetnews · press · https://www.ynetnews.com/business/article/sjsygo0jt
+- **src5** DeepLearning.AI, The Batch · press · https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators
+- **src6** Farm Progress, יוני 2025 · press · https://www.farmprogress.com/farm-business/how-robotic-hives-and-ai-are-lowering-the-risk-of-bee-colony-collapse
+- **src7** Al-Monitor, מאי 2022 · press · https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing
+- **src8** Beewise, דוח השפעה 2024 · organisation · https://beewise.ag/blog/ceo-statement-on-beewises-2024-impact-report
+- **src9** AgriFutures Australia, 2023 · organisation · https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/
+- **src10** The Robot Report · press · https://www.therobotreport.com/this-robotic-beehive-wants-to-save-the-bees/
+- **src11** Sustainable Brands · press · https://sustainablebrands.com/read/world-s-first-robotic-beekeeper-on-mission-to-repopulate-and-protect-global-honeybee-populations
+- **src9001** The Robot Report, Beewise brings in $50M to expand access to its robotic BeeHome, June 2025 · press · https://www.therobotreport.com/beewise-brings-50m-expands-access-robotic-beehome/
+
+## תמונות (38)
+
+- **m6** איור צבעוני ישן של כוורת קש מסורתית בצורת כיפה על שולחן, עם דבורים וורדים סביבה
+  - מקור: https://commons.wikimedia.org/wiki/File:Masonic_Beehive.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m7** איור צבעוני ישן של כוורת קש צהובה בין צמחי גינה, עם דבורים מרחפות סביבה
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Beehive.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m8** שורות כוורות עץ מאחורי גדר עץ בשטח פתוח, עם שלט אזהרה "Vorsicht Bienen"
+  - מקור: https://commons.wikimedia.org/wiki/File:20190616.VW-Manufaktur.-019.jpg · Wikimedia Commons · קרדיט: Bybbisch94, Christian Gebhardt · רישיון: CC BY-SA 4.0
+- **m9** איור מוזיאלי של דבורנות מסורתית: כוורות קש וחפצי עבודה על שולחן, ומאחוריהם נוף כפרי
+  - מקור: https://commons.wikimedia.org/wiki/File:7.-Mel_%2826049209914%29.jpg · Wikimedia Commons · קרדיט: Museu Valencià d'Etnologia from València, España · רישיון: CC BY-SA 2.0
+- **m11** דבורן בחליפת הגנה מציג מסגרת חלות עם דבורים וכוורות עץ ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:Apicultor_Sandry_Luis_Osorio_trabajando_en_el_aumento_de_poblaciones_de_abeja_mediante_alimentaci%C3%B3n_estimulante_a_base_de_jarabe_de_az%C3%BAcar_2x1.jpg · Wikimedia Commons · קרדיט: Sandry Luis Osorio · רישיון: CC BY-SA 4.0
+- **m12** יד של דבורן מחזיקה מסגרת עץ עם חלות ודבורים מעל כוורת פתוחה
+  - מקור: https://commons.wikimedia.org/wiki/File:Ar%C4%B1lara_b%C4%B1rak%C4%B1rsan_do%C4%9Fall%C4%B1%C4%9F%C4%B1_bulursan.jpg · Wikimedia Commons · קרדיט: Sebocan · רישיון: CC BY-SA 4.0
+- **m13** דבורן מבוגר בודק מסגרת חלות מכוסה דבורים, ליד כוורות צבעוניות. מתועד בטשקנט, אוזבקיסטן
+  - מקור: https://commons.wikimedia.org/wiki/File:Asalari_uyasini_tekshirayotgan_asalarichi.png · Wikimedia Commons · קרדיט: AIDEPCUL · רישיון: CC BY 4.0
+- **m14** דבורים בפתח כוורת עץ כחולה, מוגן ברשת מתכת נגד צרעות אסיאתיות
+  - מקור: https://commons.wikimedia.org/wiki/File:Asian_Hornet_protection_Grid.jpg · Wikimedia Commons · קרדיט: Kalle Ute Inge Cindy Troy · רישיון: CC BY 4.0
+- **m15** מסגרת חלות עם דבש, אבקנית ושטחי דגירה, מתוך כוורת במדינת חליסקו שבמקסיקו
+  - מקור: https://commons.wikimedia.org/wiki/File:Bastidor.jpg · Wikimedia Commons · קרדיט: Bellybee.09 · רישיון: CC BY-SA 4.0
+- **m16** צילום מקרוב של המון דבורים על חלות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bee_bee.jpg · Wikimedia Commons · קרדיט: Marcobeltrametti · רישיון: CC BY-SA 4.0
+- **m17** דבורים על מזינים מעץ שבהם דבש נוזלי, מעשה ידיו של מהנדס בולגרי, 1973
+  - מקור: https://commons.wikimedia.org/wiki/File:Bee_feeder_from_Petrakov%2C_1973.jpg · Wikimedia Commons · קרדיט: Петър С. Петраков · רישיון: CC BY-SA 4.0
+- **m18** מזינים מעץ משוייפים לדבורים, מפוזרים על שולחן ליד צנצנת דבש
+  - מקור: https://commons.wikimedia.org/wiki/File:Bee_feeders_from_Petrakov%2C_1973.jpg · Wikimedia Commons · קרדיט: Петър С. Петраков · רישיון: CC BY-SA 4.0
+- **m19** כוורת עץ לבנה ישנה עם מדף נחיתה, ודבורה בפתח
+  - מקור: https://commons.wikimedia.org/wiki/File:Bee_house.jpg · Wikimedia Commons · קרדיט: MathieuL1984 · רישיון: CC BY-SA 4.0
+- **m20** צילום משפחתי משנת 1952: שני דבורנים במכסי רשת מחזיקים מסגרת דבורים. לפי התיאור, אתל אלבי גרין ובנה בברוקפילד, קונטיקט
+  - מקור: https://commons.wikimedia.org/wiki/File:Bee_Keepers_1952_%284761363575%29.jpg · Wikimedia Commons · קרדיט: rickpilot_2000 · רישיון: CC BY 2.0
+- **m21** כוורות עץ בקיר אבן, ולידן שני שוטרים רכובים על סוסים לבנים, בבית הממשל באדלייד שבאוסטרליה
+  - מקור: https://commons.wikimedia.org/wiki/File:Beehives_at_Government_House_Adelaide%2C_South_Australia.jpg · Wikimedia Commons · קרדיט: Sandy Beekeeper · רישיון: CC BY-SA 4.0
+- **m22** דבורן בחליפה לבנה מחזיק מסגרת חלות ליד כוורות עץ ירוקות ביער
+  - מקור: https://commons.wikimedia.org/wiki/File:Beekeeper_%282489417001%29.jpg · Wikimedia Commons · קרדיט: rickpilot_2000 · רישיון: CC BY 2.0
+- **m23** צילום שחור-לבן ישן של שדה רחב עם עשרות כוורות עץ ובני אדם בין העצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Beekeeping_Farm_Showing_Men%28GN07708%29.jpg · Wikimedia Commons · קרדיט: State Government Photographer · רישיון: CC0
+- **m24** דבורן מחזיק מסגרת מכוסה דבורים בין שורות כוורות, בפארוכאבאד שבהודו
+  - מקור: https://commons.wikimedia.org/wiki/File:Beekeeping_in_Farrukhabad.jpg · Wikimedia Commons · קרדיט: Mohammad Aqib Khan · רישיון: CC BY-SA 4.0
+- **m25** דבורנים בין כוורות על רקע שדה צהוב פורח
+  - מקור: https://commons.wikimedia.org/wiki/File:Bees_house_%28Harvesting_Honey%29.jpg · Wikimedia Commons · קרדיט: Akbor777 · רישיון: CC BY 4.0
+- **m27** צילום ישן מספר חקלאות: גבר ואישה בין שורות כוורות בפרדס
+  - מקור: https://commons.wikimedia.org/wiki/File:Better_fruit_%2820360012192%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+- **m28** כוורת עץ על מתקן ירוק עם כננת להרמת תיבות הכוורת, בשני מצבים
+  - מקור: https://commons.wikimedia.org/wiki/File:Beutenheber_horizontal.jpg · Wikimedia Commons · קרדיט: Psychedilly Circus · רישיון: CC BY-SA 4.0
+- **m29** דבורים בפתח כוורת ירוקה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienen_am_Bienenstock4.jpg · Wikimedia Commons · קרדיט: Dellex · רישיון: CC BY-SA 4.0
+- **m30** בית דבורים מעץ בפארק חיות בהרברשטיין שבאוסטריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenhaus_Tierpark_Herberstein_01.jpg · Wikimedia Commons · קרדיט: Liuthalas · רישיון: CC BY-SA 4.0
+- **m31** חזיתות עץ צבעוניות של כוורות, ירוקות, כחולות וצהובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenstock_-Sachsen_-_Bild_0021.jpg · Wikimedia Commons · קרדיט: Lupus in Saxonia · רישיון: CC BY-SA 4.0
+- **m32** צילום מקרוב של תאי חלות ריקים וכהים
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenstock_-Sachsen_-_Waben_Bild_001.jpg · Wikimedia Commons · קרדיט: Lupus in Saxonia · רישיון: CC BY-SA 4.0
+- **m33** צילום מקרוב של תאי חלות שעווה בהירים
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenstock_-Sachsen_-_Waben_Bild_002.jpg · Wikimedia Commons · קרדיט: Lupus in Saxonia · רישיון: CC BY-SA 4.0
+- **m34** פסולת מתחתית כוורת על משטח לבן. לפי התיאור, בדיקתה מעידה על בריאות המושבה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenvolk_Gemuelldiagnose_63.jpg · Wikimedia Commons · קרדיט: Waugsberg · רישיון: CC BY-SA 3.0
+- **m35** פסולת מתחתית כוורת: גושי אבקה, כנף של דבורה ופירורי שעווה, ליד גפרור להשוואת גודל
+  - מקור: https://commons.wikimedia.org/wiki/File:Bienenvolk-Gemuell.jpg · Wikimedia Commons · קרדיט: No machine-readable author provided. Waugsberg assumed (based on copyright claims). · רישיון: CC BY 2.5
+- **m37** דבורן מחזיק מסגרת מכוסה דבורים מעל כוורת עץ, על גג מבנה
+  - מקור: https://commons.wikimedia.org/wiki/File:Biodiversit%C3%A9_-_abeilles.png · Wikimedia Commons · קרדיט: CMTLSE · רישיון: CC BY-SA 4.0
+- **m38** מסגרת חלות מלאה בדבש ובדבורים
+  - מקור: https://commons.wikimedia.org/wiki/File:Close-up_capture_of_a_beehive_frame_full_of_honey_and_bees_%2848461529137%29.jpg · Wikimedia Commons · קרדיט: Ivan Radic · רישיון: CC BY 2.0
+- **m39** יד מחזיקה מרים צהוב, כלי עבודה של דבורנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Close-up_of_a_beekeeper%27s_hand_holding_a_hive_tool_%2848414383032%29.jpg · Wikimedia Commons · קרדיט: Ivan Radic · רישיון: CC BY 2.0
+- **m40** דבורנים נודדים עם שורות כוורות על מדרון ירוק ואוהל, באנטליה שבטורקיה, 1998
+  - מקור: https://commons.wikimedia.org/wiki/File:Antalya_%28provincia%29_1998_09.jpg · Wikimedia Commons · קרדיט: LBM1948 · רישיון: CC BY-SA 4.0
+- **m41** כוורות על שפת אגם בין גבעות, בכפר לווין שבדרום-מזרח טורקיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Lewinbeekeeping.jpg · Wikimedia Commons · קרדיט: Meganesia · רישיון: CC BY-SA 4.0
+- **m46** כוורות בשטח הררי חורשתי ליד מפל מנצ'ונה
+  - מקור: https://commons.wikimedia.org/wiki/File:Beehives_in_Men%C3%A7una.jpg · Wikimedia Commons · קרדיט: Kurmanbek · רישיון: CC BY-SA 4.0
+- **m48** דבורן נודד בודק את הכוורות שלו בסריג'אם שבאדנה, טורקיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Beekeeping%2C_Adana_02.jpg · Wikimedia Commons · קרדיט: Zeynel Cebeci · רישיון: CC BY-SA 4.0
+- **m50** כוורות חבית מסורתיות על עמודי עץ בגינה בריזה שבטורקיה, 2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Karakovan%2C_Rize_2014-1.jpg · Wikimedia Commons · קרדיט: Hamdigumus · רישיון: CC0
+- **m51** כוורות מסורתיות על במה בין עצים בריזה שבטורקיה, 2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Karakovan%2C_Rize_2014-2.jpg · Wikimedia Commons · קרדיט: Hamdigumus · רישיון: CC0
+- **m52** מתקן פלסטיק צהוב מעל מסגרות בכוורת עץ פתוחה, ויד בכפפה מחזיקה אותו
+  - מקור: https://commons.wikimedia.org/wiki/File:En_esta_imagen_se_puede_observar_al_Apicultor_Sandry_Luis_Osorio_trabajando_en_la_crianza_de_abejas_reinas_creando_h%C3%ADbridos_de_la_l%C3%ADnea_M_y_C_de_la_rama_evolutiva_de_apis_meliferas..jpg · Wikimedia Commons · קרדיט: Sandry Luis Osorio · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m1** כתבה של i24NEWS על הכוורת הנשלטת רובוטית מישראל, ששומרת על מלכות ומושבות דבורים בחיים. · https://www.youtube.com/watch?v=JExrqBSHR8w · i24NEWS English
+- **m2** דיווח של WION על סטארטאפ ישראלי שיצר כוורות רובוטיות כדי לשמור על מושבות יציבות ולמנוע את קריסתן. · https://www.youtube.com/watch?v=xNo6p_z8UAU · WION
+- **m3** ראיון של CTech עם סער ספרא, מנכ"ל ומייסד שותף של ביווייז, בכנס בתל אביב על קיימות ובזבוז מזון. · https://www.youtube.com/watch?v=5VoYpsBPXys · CTech by Calcalist
+- **m4** כתבה של Localish על כוורות חכמות של ביווייז טכנולוג'יס, שנועדו להציל דבורים ולהגן על אספקת המזון בעולם. · https://www.youtube.com/watch?v=SyAoEUxghkU · Localish
+- **m5** סרט של הארגון על עצמו: סקירה של משימת ביווייז להציל דבורים, עם הצגת הבינה המלאכותית והרובוטיקה שלה. · https://www.youtube.com/watch?v=8V5nPvq-DVc · Beewise
+
+## מחלוקות (7)
+
+- כמה ממושבות הדבורים בעולם קורסות בכל שנה?
+  - ספרא, בפורצ'ן: 40% מדי שנה ‹c13›
+  - ספרא, ב-The Robot Report: כ-35% מכל המושבות בעולם ‹c14›
+  - Pictet: בין 35 ל-40 אחוז מהמושבות המנוהלות בעולם ‹c15›
+- כמה מושבות או כוורות יש בכל BeeHome?
+  - לפי פורצ'ן: 24 כוורות או 24 מושבות ‹c31›
+  - לפי בלומברג: עד 10 כוורות, וכל אחת עד 15 מסגרות ‹c32›
+  - לפי Sustainable Brands: עד 48 מושבות, כמיליון עד שני מיליון דבורים ‹c33›
+- איזה חלק מעבודת המגדל עושה הכוורת?
+  - ספרא, ב-Farm Progress: בינה מלאכותית ורובוטיקה יכולות להחליף 90% ממה שמגדל עושה בשטח ‹c21›
+  - ספרא, ב-Sustainable Brands: 97% מהעבודה מבוצעים באופן אוטומטי, ולעיתים אוטונומי, בידי ה-Beehome ‹c22›
+- כמה מושבות קורסות בכוורות של ביווייז?
+  - ביווייז, ב-Farm Progress: כ-8% ‹c34›
+  - ספרא, ב-Pictet: 7.59% בשלוש השנים האחרונות, לעומת כ-40% כנורמה ‹c35›
+- כמה כסף גייסה ביווייז?
+  - Farm Progress: כמעט 170 מיליון דולר, כולל סבב D של 50 מיליון דולר ‹c41›
+  - פורצ'ן, ב-2022: 119 מיליון דולר, ממשקיעים בהם Insight Partners ו-Sanad Abu Dhabi ‹c42›
+  - ידיעה מוקדמת ב-Ynetnews: 40 מיליון דולר ‹c43›
+- כמה יחידות BeeHome פועלות?
+  - ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה ‹c56, c-aud-20261127-1›
+  - AgriFutures, ב-2023: יותר מ-1,000 יחידות בארה"ב ‹c58›
+  - Ynetnews: יותר מ-100 מערכות בישראל ובארה"ב ‹c43›
+  - אל-מוניטור, ב-2022: כמאה כוורות בישראל, ותריסר שנשלחו לארה"ב ‹c59›
+- ביווייז היא חברה ישראלית או אמריקאית?
+  - פורצ'ן: סטארטאפ ישראלי ‹c1›
+  - Pictet: הוקמה בישראל והתרחבה לארה"ב ‹c3›
+  - AgriFutures האוסטרלית: חברה מבוססת בארה"ב ‹c54›
+
+## מה לא נמצא
+
+- עידו יוסובזון, שעומד בראש תחום טכנולוגיות המזון והחקלאות בעמותת Start-Up Nation Central בתל אביב, אמר ב-2022 כי 80 מיליון הדולר שגייסה ביווייז בסבב הגיוס האחרון שלה עד אז היו ההשקעה הגדולה ביותר באגרו-טק בישראל.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: קיבולת היחידה: מקורות שונים מדווחים על 8, 10 או 24 מושבות
+- מחלוקת שנרשמה במחקר: שיעור ההפסד של כ-8% לעומת מעל 40% בענף הוא נתון שדווח על ידי החברה, ללא אימות עצמאי או מחקר עמיתים שנמצא
+- מחלוקת שנרשמה במחקר: היקף הפריסה (כ-300,000 יחידות לפי דיווח אחד) סותר כנראה את היקף היחידות הקטן יותר המדווח במקורות אחרים; נדרשת בדיקה
+- מחלוקת שנרשמה במחקר: לא אומת במקור שנמצא שהמייסדים יהודים/ישראלים מעבר לתיאור 'סטארטאפ ישראלי'; מומלץ למצוא מקור ביוגרפי נוסף

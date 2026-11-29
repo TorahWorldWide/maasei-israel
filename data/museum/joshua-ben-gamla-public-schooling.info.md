@@ -1,0 +1,272 @@
+# דף מידע: תקנת יהושע בן גמלא: מלמדי תינוקות בכל עיר
+
+`joshua-ben-gamla-public-schooling` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c32** לפי האנציקלופדיה יודאיקה, יהושע בן גמלא נפטר בשנת 69/70 לספירה והיה כהן גדול בשנים האחרונות של בית שני.
+  - ציטוט: „JOSHUA BEN GAMLA (d. 69/70 c.e.), a high priest in the last years of the Second Temple.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c2** לפי התלמוד, בתחילה ילד שהיה לו אב למד מאביו, ומי שלא היה לו אב לא למד כלל.
+  - ציטוט: „For at first if a child had a father, his father taught him, and if he had no father he did not learn at all.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c7** לפי התלמוד, יהושע בן גמלא בא ותיקן שימנו מלמדי ילדים קטנים בכל מחוז ובכל עיר.
+  - ציטוט: „At length Joshua b. Gamala came and ordained that teachers of young children should be appointed in each district and each town.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c8** לפי התלמוד, יהושע בן גמלא תיקן שהילדים ייכנסו לבית הספר בגיל שש או שבע.
+  - ציטוט: „and that children should enter school at the age of six or seven.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c1** לפי התלמוד (דברי רב יהודה בשם רב), שמו של יהושע בן גמלא ראוי לברכה, כי לולא הוא התורה הייתה נשכחת מישראל.
+  - ציטוט: „Verily the name of that man is to be blessed, to wit Joshua ben Gamala, for but for him the Torah would have been forgotten from Israel.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c17** לפי האנציקלופדיה היהודית, יהושע בן גמלא היה כהן גדול בסביבות שנת 64 לספירה, ונישא לאלמנה העשירה מרתא ממשפחת בייתוס.
+  - ציטוט: „A high priest who officiated about 64 C.E. He married therich widow Martha of the high-priestly family Boethos“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 3 · confirmed
+- **c28** לפי האנציקלופדיה היהודית, הכהן הגדול יהושע בן גמלא הקים בתי ספר ציבוריים לבנים בני שש ושבע בכל ערי ארץ ישראל.
+  - ציטוט: „The high priest Joshua b. Gamla instituted public schools for boys six and seven years of age in all the cities of Palestine“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c11** לפי התלמוד, רבא אמר שמספר התלמידים למלמד אחד הוא עשרים וחמישה, ואם יש חמישים ממנים שני מלמדים.
+  - ציטוט: „The number of pupils to be assigned to each teacher is twenty-five. If there are fifty, we appoint two teachers.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 11 · confirmed
+- **c3** לפי התלמוד, תיקנו תחילה למנות מלמדי ילדים בירושלים.
+  - ציטוט: „They then made an ordinance that teachers of children should be appointed in Jerusalem.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c26** לפי האנציקלופדיה היהודית, מאחר שלנערים רבים חסר אב שילמד אותם, המדינה העסיקה מלמדים בירושלים שבהם הופקדו ילדי הפרובינציות.
+  - ציטוט: „But as boys often lacked this advantage, the state employed teachers in Jerusalem (B. B. 21a), to whose care the children from the provinces were entrusted;“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c37** לפי האנציקלופדיה יודאיקה, לפני יהושע מלמדים היו רק בירושלים, והוא קבע גם עקרונות פדגוגיים נכונים.
+  - ציטוט: „whereas previously they were to be found only in Jerusalem. In addition he laid down sound pedagogical principles.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c4** לפי התלמוד, גם אחרי כן מי שהיה לו אב היה מעלה אותו ללמוד בירושלים, ומי שלא היה לו אב לא היה עולה ללמוד שם.
+  - ציטוט: „Even so, however, if a child had a father, the father would take him up to Jerusalem and have him taught there, and if not, he would not go up to learn there.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c5** לפי התלמוד, לפני יהושע בן גמלא תיקנו למנות מלמדים בכל פלך, והנערים נכנסו ללימודים בגיל שש עשרה או שבע עשרה.
+  - ציטוט: „They therefore ordained that teachers should be appointed In each prefecture,5 and that boys should enter school at the age of sixteen or seventeen.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c56** לפי אתר ישיבה, לפי הברייתא, לפני תקנת יהושע בן גמלא היו בתי ספר בכל פלך לבני שש עשרה ושבע עשרה.
+  - ציטוט: „קודם לתקנת ר' יהושע בן גמלא היו בתי ספר בכל פלך ופלך לבני גילאים 17-16“
+  - [ישיבה.org.il, בית המדרש, תקנת יהושע בן גמלא](https://www.yeshiva.org.il/midrash/41606) · שורה 58 · confirmed
+- **c27** לפי האנציקלופדיה היהודית, בתי הספר המחוזיים שקדמו ליהושע נועדו רק לבני שש עשרה ושבע עשרה שיכלו להתקיים בעצמם הרחק מהבית.
+  - ציטוט: „These district schools were intended only for youths of sixteen and seventeen years of age who could provide for themselves away from home.“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c62** לפי גיליון של ספריא, התלמידים הגדולים לא למדו קודם באופן פורמלי, ומי שהמלמד כעס עליו היה מורד בו ועוזב.
+  - ציטוט: „But as the students were old and had not yet had any formal education, a student whose teacher grew angry at him would rebel against him and leave.“
+  - [Sefaria, Yehoshua ben Gamla: Founder of the Jewish Day School Movement](https://voices.sefaria.org/sheets/75971) · שורה 5 · confirmed
+- **c6** לפי התלמוד, כשהמלמד היה מעניש את הנערים הגדולים הם היו מורדים ועוזבים את בית הספר.
+  - ציטוט: „[They did so] and if the teacher punished them they used to rebel and leave the school.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 5 · confirmed
+- **c31** לפי האנציקלופדיה היהודית, ההסדר של בתי הספר בעיירות הארץ כנראה נובע מתקנה של רבי שמעון בן שטח.
+  - ציטוט: „This arrangement must probably be referred to an ordinance of R. Simon b. Sheṭaḥ (Yer. Ket. viii., end)“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c51** לפי הרב סיננסקי, משימתו של יהושע הייתה לספק חינוך יהודי בכל קהילה מקומית ובעיקר לכל ילד וילד.
+  - ציטוט: „Ben Gamla's mission was not just to provide Jewish education in every local community but, most important, for every single child.“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 88 · confirmed
+- **c43** לפי הרב צבי סיננסקי, חז"ל מייחסים ליהושע בן גמלא את הנהגת חינוך יהודי אוניברסלי וחובה.
+  - ציטוט: „to exploring the legacy of an individual who is credited by the rabbis with having implemented mandatory universal Jewish education.“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 13 · confirmed
+- **c52** לפי הרב סיננסקי, בשל הכאוס הצפוי יהושע הבין שירושלים כבר לא יכולה לשמש מרכז התורה העיקרי.
+  - ציטוט: „Due to the impending chaos, Ben Gamla understood that for practical purposes Yerushalayim could no longer serve as the primary Torah center.“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 87 · confirmed
+- **c67** לפי הלכה המצוטטת בגיליון של ספריא, חובה למנות מלמדי ילדים קטנים בכל מדינה, פלך ועיר.
+  - ציטוט: „It is mandatory to appoint school teachers for small children in each and every state, in each and every province, and in each and every city.“
+  - [Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary?](https://voices.sefaria.org/sheets/97848) · שורה 7 · confirmed
+- **c12** לפי התלמוד, רבא אמר שאם יש ארבעים תלמידים ממנים עוזר על חשבון העיר.
+  - ציטוט: „If there are forty, we appoint an assistant, at the expense of the town.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 11 · confirmed
+- **c30** לפי האנציקלופדיה היהודית, הועסק מלמד אחד על כל עשרים וחמישה נערים, ואם המספר הגיע לארבעים קיבל עוזר.
+  - ציטוט: „One teacher was employed for every twenty-five boys. If the number reached forty, he was given an assistant“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c9** לפי התלמוד, רבא אמר שמתקנת יהושע בן גמלא ואילך אין שולחים ילדים מדי יום מעיר לעיר, אך אפשר לכוף אותם ללכת מבית כנסת אחד לאחר באותה עיר.
+  - ציטוט: „children are not to be sent [every day to school] from one town to another,13 but they can be compelled to go from one synagogue to another [in the same town].“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 10 · confirmed
+- **c10** לפי הערה בתרגום התלמוד, הטעם לכך שלא שולחים ילדים מעיר לעיר הוא החשש שייפגעו בדרך, וכל הורה יכול לכוף את קהילת עירו למנות מלמד.
+  - ציטוט: „For fear they may come to harm on the way, but any parent can compel the community of his town to appoint a teacher.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 26 · confirmed
+- **c70** לפי My Jewish Learning, רש"י מסביר שיש הרבה מחוזות באזור, ולכן בית ספר מחוזי או עירוני צפוי להגדיל את הנגישות.
+  - ציטוט: „Rashi tells us that there are many provinces in a region, so a provincial or municipal school is likely to increase accessibility.“
+  - [My Jewish Learning, Bava Batra 21](https://www.myjewishlearning.com/article/bava-batra-21/) · שורה 22 · confirmed
+- **c13** לפי התלמוד, רב אמר לרב שמואל בר שילת לא לקבל תלמידים לפני גיל שש, ומגיל זה אפשר לקבלם.
+  - ציטוט: „Before the age of six do not accept pupils; from that age you can accept them.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 6 · confirmed
+- **c14** לפי התלמוד, רב הורה לרב שמואל בר שילת להכות תלמיד רק ברצועת נעל כשהוא מענישו.
+  - ציטוט: „When you punish a pupil, only hit him with a shoe latchet.7“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 6 · confirmed
+- **c16** לפי התלמוד, רבא אמר שמלמד תינוקות, בין השאר, ניתן לפטרו מיד אם הוא לא יעיל.
+  - ציטוט: „A teacher of young children, a vine-dresser, a [ritual] slaughterer, a blood-letter, and a town scribe are all liable to be dismissed immediately7 [if inefficient].“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 33 · confirmed
+- **c68** לפי טקסט הלכתי המצוטט בגיליון של ספריא, כופים את תושבי העיר להקים תלמוד תורה עם מלמדים ללמד ילדי עניים ויתומים.
+  - ציטוט: „we force all city residents to establish/maintain a Talmud Torah, to place tutors there to teach the poor and orphan children“
+  - [Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary?](https://voices.sefaria.org/sheets/97848) · שורה 14 · confirmed
+- **c29** לפי האנציקלופדיה היהודית, שיבחו אותו כמי שמנע את הזנחת הלימוד בישראל לגמרי.
+  - ציטוט: „he was praised as the man who prevented teaching in Israel from being altogether neglected“
+  - [Jewish Encyclopedia, Education](https://www.jewishencyclopedia.com/articles/5438-education) · שורה 30 · confirmed
+- **c36** לפי האנציקלופדיה יודאיקה, בניגוד לרוב הכהנים הגדולים האחרים שספרות חז"ל גינתה, יהושע זכה לשבח על הקמת מערכת חינוך אוניברסלית אחרי שכל הניסיונות הקודמים נכשלו.
+  - ציטוט: „Joshua was singled out for praise for his establishing a universal system of education after all previous attempts failed.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c50** לפי הרב סיננסקי, יהושע בן גמלא פיתח רשת חינוך רחבה שאפשרה לעם היהודי לשרוד את התקופה הקשה שבאה אחריה.
+  - ציטוט: „Ben Gamla developed a sprawling educational network, enabling the Jewish people to survive the traumatic period that was sure to follow.“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 86 · confirmed
+- **c71** לפי My Jewish Learning, החכמים אימצו אחריות קולקטיבית לחינוך הילדים, כך שגם ילדים עם אבות מזניחים, נעדרים או שנפטרו לא יהיו בנחיתות.
+  - ציטוט: „the rabbis embrace a collective responsibility for educating children, ensuring that even children with neglectful, absent or deceased fathers won’t be at a disadvantage.“
+  - [My Jewish Learning, Bava Batra 21](https://www.myjewishlearning.com/article/bava-batra-21/) · שורה 23 · confirmed
+- **c72** לפי My Jewish Learning, צעדיו של יהושע לפתיחת הלימוד למגוון רחב של תלמידים, ללא קשר לרקע, היו תרומה משמעותית ללימוד התורה.
+  - ציטוט: „The fact that he took concrete steps to open learning to a broad range of students, regardless of their background, was a significant contribution to Torah study.“
+  - [My Jewish Learning, Bava Batra 21](https://www.myjewishlearning.com/article/bava-batra-21/) · שורה 24 · confirmed
+- **c69** לפי My Jewish Learning, לפי הדף היומי יש להוסיף את יהושע בן גמלא לרשימת המחנכים המפורסמים.
+  - ציטוט: „According to today’s daf, we should add Yehoshua ben Gamla to this list.“
+  - [My Jewish Learning, Bava Batra 21](https://www.myjewishlearning.com/article/bava-batra-21/) · שורה 11 · confirmed
+- **c15** הערה בתרגום התלמוד מזהה את יהושע בן גמלא ככהן גדול בעשור שלפני חורבן המקדש.
+  - ציטוט: „A High Priest in the decade before the destruction of the Temple.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · שורה 14 · confirmed
+- **c33** לפי האנציקלופדיה יודאיקה, יהושע היה נשוי לאחת הנשים העשירות ביותר בירושלים, מרתא בת בייתוס.
+  - ציטוט: „Joshua was married to one of the wealthiest women of Jerusalem, *Martha, daughter of Boethus“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c19** לפי האנציקלופדיה היהודית, יהושע עצמו לא היה למדן, אך הקפיד על לימוד הצעירים.
+  - ציטוט: „Although Joshua himself was not a scholar, he was solicitous for the instruction of the young“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 3 · confirmed
+- **c54** לפי הרב סיננסקי, יהושע בן גמלא אינו מכונה "רבי" בגמרא והיה מועמד לא צפוי להיזכר לטובה.
+  - ציטוט: „note that he never receives the appellation rabbi in the Gemara - was an unlikely candidate to be recalled positively“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 86 · confirmed
+- **c66** לפי המשנה ביומא כפי שמובאת בגיליון של ספריא, הגורלות היו מעץ תאשור ובן גמלא עשה אותם מזהב, ולכן הזכירו אותו לשבח.
+  - ציטוט: „They were of boxwood and Ben Gamla made them of gold, and they would mention his name in praise.“
+  - [Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary?](https://voices.sefaria.org/sheets/97848) · שורה 3 · confirmed
+- **c53** לפי הרב סיננסקי, המשנה ביומא זוכרת אותו לטובה על שהכין קופסאות זהב לגורלות שני השעירים ביום כיפור, שהיו קודם מעץ.
+  - ציטוט: „he is also remembered positively for having crafted golden boxes to hold the lots of the two goats on Yom Kippur (the original boxes had been made of wood)“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 30 · confirmed
+- **c22** לפי האנציקלופדיה היהודית, יהושע לא כיהן זמן רב ונאלץ לפנות את מקומו אחרי שנה למתיאס בן תיאופילוס.
+  - ציטוט: „Joshua did not remain long in office, being forced, after a year, to give way to Matthias ben Theophil“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 4 · confirmed
+- **c41** לפי האנציקלופדיה יודאיקה, יוספוס מתאר את יהושע כחבר קרוב שלו ואומר שהיה בין המתנגדים הנלהבים ביותר לקנאים בימי המלחמה ברומאים.
+  - ציטוט: „Josephus, who describes Joshua as his intimate friend (Life, 204), says he was one of the most vehement opponents of the extremist Zealots at the time of the Roman War“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 7 · confirmed
+- **c23** לפי האנציקלופדיה היהודית, יהושע ניסה בדרכי שלום למנוע מהאדומים הקנאים להיכנס לירושלים, שהייתה קרועה בפילוגים פנימיים.
+  - ציטוט: „He attempted peaceably to prevent the fanatic and pugnacious Idumeans from entering Jerusalem, then torn by internal dissensions.“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 4 · confirmed
+- **c24** לפי האנציקלופדיה היהודית, אחרי שהאדומים השתלטו על ירושלים הם הוציאו אותו להורג בשנת 68, יחד עם חנן, כבוגדים בארצם.
+  - ציטוט: „these fanatics took bloody vengeance on him, by executing him, as well as Anan, as traitors to their country (68)“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 4 · confirmed
+- **c42** לפי האנציקלופדיה יודאיקה, אחרי שהאדומים נכנסו לירושלים הם המיתו אותו יחד עם מתנגדים אחרים של הקנאים.
+  - ציטוט: „After the Idumeans entered Jerusalem, they put him to death, together with other opponents of the Zealots“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 7 · confirmed
+- **c35** לפי האנציקלופדיה יודאיקה, כמו כהנים גדולים אחרים בסוף בית שני, יהושע מונה לתפקיד בגלל עושרו.
+  - ציטוט: „In common with the high priests at the end of the Second Temple period Joshua, too, was appointed to office because of his wealth.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c18** לפי האנציקלופדיה היהודית, מרתא קנתה לו את הכהונה הגדולה בשוחד לאגריפס השני (ולא ליניי, כפי שאומרים המקורות התלמודיים).
+  - ציטוט: „and she by bribing Agrippa II. (not Jannai, as Talmudic sources say) secured for him the office of high priest“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 3 · confirmed
+- **c65** לפי גיליון של ספריא, רב יוסף אמר שהמינוי לא היה מינוי ראוי של הכהנים והסנהדרין אלא מינוי פוליטי.
+  - ציטוט: „Rav Yosef said: I see a conspiracy here, as this was clearly not a proper appointment by the priests and the Sanhedrin but rather a political appointment“
+  - [Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary?](https://voices.sefaria.org/sheets/97848) · שורה 1 · confirmed
+- **c49** לפי הרב סיננסקי, מינויו המושחת של יהושע ביטא את שחיתות הכהונה הגדולה ועבודת הקורבנות בסוף בית שני.
+  - ציטוט: „his corrupt appointment exemplified the degradation of the high priesthood and the sacrificial service toward the end of the Second Temple period“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 86 · confirmed
+- **c38** לפי האנציקלופדיה יודאיקה, יש חוקרים הכופרים באמיתות הסיפור וטוענים שהקמת בתי הספר יוחסה ליהושע בטעות על ידי כותבים מאוחרים.
+  - ציטוט: „Some scholars deny the historicity of this story, maintaining that the establishment of the schools was wrongly attributed to Joshua by later writers.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c60** לפי גיליון של ספריא, התלמוד מייחס ליהושע בן גמלא, אישיות מעורפלת, את ראשית החינוך הכללי.
+  - ציטוט: „The Talmud credits an obscure personality, Yehoshua ben Gamla, with this achievement.“
+  - [Sefaria, Yehoshua ben Gamla: Founder of the Jewish Day School Movement](https://voices.sefaria.org/sheets/75971) · שורה 3 · confirmed
+- **c58** לפי אתר ישיבה, ב-23.7.1990 פורסם בעיתונות שר החינוך זבולון המר נתבע לדין תורה בבית הדין הרבני בחיפה על החלטת המשרד לסגור את בית הספר הדתי בגבעת עדה.
+  - ציטוט: „ששר החינוך מר זבולון המר, נתבע לדין תורה בבית הדין הרבני בחיפה, בשל החלטת המשרד לסגור את בית הספר הדתי בגבעת עדה.“
+  - [ישיבה.org.il, בית המדרש, תקנת יהושע בן גמלא](https://www.yeshiva.org.il/midrash/41606) · שורה 92 · confirmed
+- **c59** לפי אתר ישיבה, ההחלטה לסגור את בית הספר בגבעת עדה בוטלה ולא התקיים דיון בעניין.
+  - ציטוט: „בסיכומו של דבר ההחלטה בוטלה ולא התקיים דיון בעניין.“
+  - [ישיבה.org.il, בית המדרש, תקנת יהושע בן גמלא](https://www.yeshiva.org.il/midrash/41606) · שורה 92 · confirmed
+- **c20** לפי האנציקלופדיה היהודית, יהושע דאג להקמת בתי ספר בכל עיר לילדים מעל גיל חמש.
+  - ציטוט: „he was solicitous for the instruction of the young, and provided schools in every town for children over five years of age“
+  - [Jewish Encyclopedia, Joshua (Jesus) ben Gamla](https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html) · שורה 3 · confirmed
+- **c57** לפי אתר ישיבה, ברור שתקנת יהושע בן גמלא במקורה היא מגיל חמש ואילך.
+  - ציטוט: „מכל מקום ברור, שתקנת ר' יהושע בן גמלא במקורה היא מגיל חמש ואילך“
+  - [ישיבה.org.il, בית המדרש, תקנת יהושע בן גמלא](https://www.yeshiva.org.il/midrash/41606) · שורה 118 · confirmed
+- **c48** לפי הרב סיננסקי, ראשונים ואחרונים הציעו שמדובר בשני אישים בשם יהושע בן גמלא, ואחד מהם חי כמאה וחמישים שנה לפני החורבן.
+  - ציטוט: „are discussing two different personalities by the name of Yehoshua Ben Gamla, one who lived approximately 150 years before the“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 65 · confirmed
+- **c34** לפי האנציקלופדיה יודאיקה, כנראה זהו יהושע בן גמליאל שיוספוס מזכיר ככהן גדול שמינה אגריפס השני.
+  - ציטוט: „referred to by Josephus (Ant., 20:213) as a high priest appointed by *Agrippa ii.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c47** לפי הרב סיננסקי, הגמרא ביבמות מספרת שמרתא קנתה את הכהונה הגדולה מהמלך ינאי, המלך החשמונאי השני ששלט בשנים 103–76 לפנה"ס.
+  - ציטוט: „which records that Marta purchased the high priesthood from King Yanai, the second Hasmonean king, who ruled from 103-76 B.C.E.“
+  - [ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא](https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla) · שורה 69 · confirmed
+- **c64** לפי גיליון של ספריא, רב אסי אמר שמרתא בת בייתוס הביאה למלך ינאי כלי בגודל חצי סאה מלא דינרים עד שמינה את יהושע בן גמלא לכהן גדול.
+  - ציטוט: „Rav Asi said: Marta bat Baitos brought a vessel the size of a half-se’a [tarkav] full of dinars to King Yannai until he appointed Yehoshua ben Gamla High Priest.“
+  - [Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary?](https://voices.sefaria.org/sheets/97848) · שורה 1 · confirmed
+- **c39** לפי האנציקלופדיה יודאיקה, קלוזנר מאשר את דיוקו ההיסטורי של הסיפור.
+  - ציטוט: „wrongly attributed to Joshua by later writers. However, Klausner affirms its historical accuracy.“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · שורה 6 · confirmed
+- **c-aud-20261128-1** לפי התלמוד, בתחילה ילד שהיה לו אב למד מאביו, וילד שלא היה לו אב לא למד כלל.
+  - ציטוט: „For at first if a child had a father, his father taught him, and if he had no father he did not learn at all.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** לפי רבא בתלמוד, מלמד אחד לכל 25 תלמידים
+  - ציטוט: „Raba further said: The number of pupils to be assigned to each teacher is twenty-five.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** לפי רבא בתלמוד, מלמד אחד לכל 25 תלמידים
+  - ציטוט: „Raba further said: The number of pupils to be assigned to each teacher is twenty-five.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי האנציקלופדיה יודאיקה, לפני יהושע היו מלמדי ילדים קטנים רק בירושלים.
+  - ציטוט: „whereas previously they were to be found only in Jerusalem“
+  - [Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** לפי רבא בתלמוד, מלמד אחד לכל 25 תלמידים
+  - ציטוט: „Raba further said: The number of pupils to be assigned to each teacher is twenty-five.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** לפי רבא בתלמוד, מלמד אחד לכל 25 תלמידים
+  - ציטוט: „Raba further said: The number of pupils to be assigned to each teacher is twenty-five.“
+  - [תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com)](https://halakhah.com/bababathra/bababathra_21.html) · audit 2026-11-28 · confirmed
+
+## מקורות (9)
+
+- **src1** Encyclopaedia Judaica via Encyclopedia.com, Joshua ben Gamla · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/joshua-ben-gamla
+- **src2** תלמוד בבלי, בבא בתרא כא, תרגום סונצינו (halakhah.com) · reference · https://halakhah.com/bababathra/bababathra_21.html
+- **src3** Jewish Encyclopedia, Joshua (Jesus) ben Gamla · reference · https://www.jewishencyclopedia.com/articles/8912-joshua-jesus-ben-gamla.html
+- **src4** Jewish Encyclopedia, Education · reference · https://www.jewishencyclopedia.com/articles/5438-education
+- **src5** ישיבה.org.il, בית המדרש, תקנת יהושע בן גמלא · press · https://www.yeshiva.org.il/midrash/41606
+- **src6** Sefaria, Yehoshua ben Gamla: Founder of the Jewish Day School Movement · press · https://voices.sefaria.org/sheets/75971
+- **src7** ישיבת הר עציון, שיעור על מורשת יהושע בן גמלא · organisation · https://etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/legacy-yehoshua-ben-gamla
+- **src8** Sefaria, Yehoshua ben Gamla: Trust Fund Baby or Jewish Education Visionary? · press · https://voices.sefaria.org/sheets/97848
+- **src9** My Jewish Learning, Bava Batra 21 · press · https://www.myjewishlearning.com/article/bava-batra-21/
+
+## תמונות (1)
+
+- **m1** עמודי מסכת בבא בתרא בדפוס בומברג, ונציה 1522, פתוחים בספר עתיק; במסכת זו מובאת תקנת יהושע בן גמלא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Babylonian_Talmud%2C_Tractate_Bava_Batra.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m2** שיעור של הרב בניה מינצר בישיבת הר עציון על השתלשלות תקנת יהושע בן גמלא להקמת מלמדי תינוקות, כדי למנוע את שכחת התורה מישראל. · https://www.youtube.com/watch?v=UcMjO8AsaUs · ישיבת הר עציון - Yeshivat Har Etzion
+- **m3** שיעור על סוגיית בבא בתרא כא, העוסק בתקנת יהושע בן גמלא ובארבעת שלבי החינוך. · https://www.youtube.com/watch?v=i3DDJHFkffU · חיים שוורץ
+- **m4** לימוד הסוגיה בבבא בתרא כ ע"ב, הקשורה לתקנת יהושע בן גמלא. · https://www.youtube.com/watch?v=Tn6As9UC4_g · David Benzazon
+- **m5** שיעור של הרב יונתן שטנצל על יהושע בן גמלא, הכהן הגדול שתיקן שיהיו מלמדי תינוקות של בית רבן בכל עיר ועיר. · https://www.youtube.com/watch?v=ijtHXMOFc-4 · הרב והתלמיד ר יונתן שטנצל
+- **m6** סיפור מן הגמרא על מרתא בת בייתוס ועל יהושע בן גמלא, שנעשה כהן גדול ושזכור לטוב בשל בתי הספר. · https://www.youtube.com/watch?v=Dcn_bpBJT_8 · בשירי דוד עבדך
+
+## מחלוקות (4)
+
+- באיזה גיל נכנסו הילדים ללמוד?
+  - התלמוד: בגיל שש או שבע ‹c8›
+  - האנציקלופדיה היהודית: בתי ספר לילדים מעל גיל חמש ‹c20›
+  - אתר ישיבה: התקנה במקורה היא מגיל חמש ואילך ‹c57›
+- האם היה יהושע בן גמלא אחד או שניים?
+  - האנציקלופדיה היהודית: כהן גדול, בסביבות שנת 64 לספירה. ‹c17›
+  - הרב סיננסקי: ראשונים ואחרונים הציעו שהיו שניים, ואחד מהם חי כמאה וחמישים שנה לפני החורבן ‹c48›
+- מי מינה אותו לכהן גדול?
+  - האנציקלופדיה היהודית: אגריפס השני, ולא ינאי כמו במקורות התלמודיים ‹c18›
+  - האנציקלופדיה יודאיקה: כנראה זהו יהושע בן גמליאל, שלפי יוספוס מינה אותו אגריפס השני ‹c34›
+  - הרב סיננסקי, לפי הגמרא ביבמות: המלך ינאי, החשמונאי ששלט בשנים 103–76 לפנה"ס ‹c47›
+  - רב אסי, בגיליון של ספריא: המלך ינאי ‹c64›
+- האם הוא באמת הקים את בתי הספר?
+  - יש חוקרים שאומרים שהייחוס אליו הוא טעות של כותבים מאוחרים, לפי האנציקלופדיה יודאיקה ‹c38›
+  - קלוזנר אומר שהסיפור מדויק היסטורית, לפי האנציקלופדיה יודאיקה ‹c39›
+
+## מה לא נמצא
+
+- באיזו שנה בדיוק נקבעה התקנה; ידוע רק שכיהן בסביבות 64 לספירה ולא יותר משנה
+- המקורות כאן מדברים על בתי ספר לבנים: לפי האנציקלופדיה היהודית, הכהן הגדול יהושע בן גמלא הקים בתי ספר ציבוריים לבנים בני שש ושבע בכל ערי ארץ ישראל.
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: חלק מהחוקרים כופרים בהיסטוריות של הסיפור וסבורים שייחוס התקנה ליהושע בן גמלא הוא מאוחר, וקלוזנר מאשר אותו.
+- מחלוקת שנרשמה במחקר: הגמרא אומרת שמרתא בת בייתוס שיחדה את "ינאי המלך", ואילו יוסף בן מתתיהו אומר שאגריפס השני מינה אותו, והדבר מצביע על אי־התאמה בין המקורות.
+- מחלוקת שנרשמה במחקר: לא ברור אם הכהן הגדול שביוסף הוא אותו יהושע בן גמלא של הגמרא. הריטב"א והתוספות דנו באי־העקביות בדמותו.
+- מחלוקת שנרשמה במחקר: גיל הכניסה לבית הספר נמסר כשש או שבע בנוסח אחד, ובמקורות אחרים כשש עשרה או שבע עשרה בשלב הקודם של התקנה.
+- מחלוקת שנרשמה במחקר: המונח "חינוך ציבורי" מודרני: לפי הגמרא, התקנה חלה על מלמדי תינוקות בכל עיר, אך אינה חינוך ממלכתי במובן המקובל היום.

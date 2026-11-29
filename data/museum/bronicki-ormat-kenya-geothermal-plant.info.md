@@ -1,0 +1,342 @@
+# דף מידע: אורמט של בני הזוג ברוניצקי מיבנה פיתחה בקניה תחנה גיאותרמית של 110 מגהוואט
+
+`bronicki-ormat-kenya-geothermal-plant` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (70)
+
+- **c6** ב-1965 מכרו בני הזוג את דירתם בירושלים, הקימו את אורמט טורבינות ורכשו בתל אביב סדנה קטנה עם שלושה עובדים.
+  - ציטוט: „In 1965, they sold their apartment in Jerusalem and set up Ormat Turbines Ltd. (later Ormat Industries) and acquired a small workshop in Tel Aviv with three employees.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 7 · confirmed
+- **c10** בני הזוג זכו בפרס ישראל לתעשייה ב-2018.
+  - ציטוט: „the same year they were awarded the Israel Prize for Industry“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 22 · confirmed
+- **c2** יהודה ברוניצקי שרד את השואה כנער צעיר.
+  - ציטוט: „There, as a young teen, he survived the Holocaust.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 4 · confirmed
+- **c3** יהודה ברוניצקי למד פיזיקה (תואר שני) בסורבון בפריז ועלה לישראל ב-1958.
+  - ציטוט: „an MSc in physics at the Sorbonne in Paris, he immigrated to Israel in 1958.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 4 · confirmed
+- **c4** דיטה ברוניצקי נולדה בישראל ולמדה באוניברסיטה העברית בירושלים; בני הזוג נשואים מאז 1961.
+  - ציטוט: „Dita was born in Israel and studied at the Hebrew University of Jerusalem. They have been married since 1961.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 5 · confirmed
+- **c57** מכרז הקונסיון של אולקריה III נקבע לאורמט ב-1998.
+  - ציטוט: „which was awarded to Ormat Technologies in 1998“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 26 · confirmed
+- **c21** אולקריה III היא תחנה גיאותרמית בינארית של 110 מגהוואט, שהמשאבים בה נחקרו על ידי הממשלה לפני שאורמט פיתחה אותה.
+  - ציטוט: „Olkaria III is a 110 MW binary geothermal power plant, whose resources were explored by the government before development was undertaken by private actor Ormat Technologies.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c20** לפי דוח של Climate Policy Initiative, אולקריה III היא הפרויקט הגיאותרמי הראשון באפריקה שמומן ופותח באופן פרטי.
+  - ציטוט: „The Olkaria III project is the first privately funded and developed geothermal project in Africa.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c42** החשמל מאולקריה III נמכר במסגרת הסכם רכישת חשמל ל-20 שנה עם חברת החשמל של קניה (KPLC).
+  - ציטוט: „is sold under a 20-year power purchase agreement (PPA) with Kenya Power and Lighting Company Limited (KPLC).“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 83 · confirmed
+- **c41** מנכ"ל אורמט יצחק אנג'ל אמר שמתחם אולקריה III יספק חשמל נקי ואמין ליותר מ-250 אלף משקי בית בקניה.
+  - ציטוט: „the Olkaria III complex will provide clean and reliable electricity to over 250,000 households in Kenya“
+  - [Daily Nation (Kenya), Firm loads more geothermal power onto grid](https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558) · שורה 13 · confirmed
+- **c13** לוסיאן ברוניצקי הוא יושב ראש ומנהל טכנולוגי ראשי של אורמט, שמושבה ביבנה, ישראל.
+  - ציטוט: „said Lucien Bronicki, Chairman and Chief Technical Officer of Yavne, Israel-based Ormat.“
+  - [ThinkGeoEnergy, Ormat completes US$150m Kenyan project](https://www.thinkgeoenergy.com/ormat-completes-us150m-kenyan-project/) · שורה 2 · confirmed
+- **c50** התחנה נמצאת בשדות הגיאותרמיים של אולקריה בבקע הסורי-אפריקאי, כ-90 ק"מ צפון-מערבית לנאירובי.
+  - ציטוט: „The project involves the expansion of a base-load geothermal power plant in the Olkaria geothermal fields of the Rift Valley, 90 kilometers northwest of Nairobi.“
+  - [MIGA (World Bank Group), Orpower 4 Inc](https://miga.org/project/orpower-4-inc) · שורה 2 · confirmed
+- **c1** יהודה ברוניצקי נולד באזור בפולין שהיום הוא חלק מאוקראינה.
+  - ציטוט: „Yehuda Bronicki was born in a region of Poland that is now part of Ukraine.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 4 · confirmed
+- **c11** חמש שנים לאחר הקמת אורמט פתחו בני הזוג בית ספר תיכון מקצועי סמוך למפעל ביבנה, שעדיין פועל בחסות רשת אורט.
+  - ציטוט: „the Bronickis opened a vocational high school adjacent to the factory in Yavne that still operates under the auspices of the ORT network of trade schools.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 10 · confirmed
+- **c52** לפי דוח CPI, כמעט 80% מתושבי קניה חיו ללא חשמל.
+  - ציטוט: „Low access to electricity, with nearly 80% of Kenyans living without it (2010-2014, WB, 2015).“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 20 · confirmed
+- **c53** קניה הייתה תלויה מאוד בהידרואלקטריות לא אמינה, שהייתה כמעט 50% מהקיבולת המותקנת וגרמה להפסקות חשמל רבות.
+  - ציטוט: „which represents almost 50% of installed capacity (as of March) and has been the cause of several power outages“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 20 · confirmed
+- **c54** לפי הדוח, משאבים גיאותרמיים פותחו לאט מאוד בשל השתתפות נמוכה של המגזר הפרטי.
+  - ציטוט: „Although touted for its high potential, geothermal resources have been very slowly developed due to low private sector participation.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 16 · confirmed
+- **c51** לפי MIGA, הפרויקט מסייע להקל את מחסור החשמל החמור שפגע בצמיחה הכלכלית של קניה.
+  - ציטוט: „The project is helping alleviate the severe power shortages that have hampered economic growth in Kenya.“
+  - [MIGA (World Bank Group), Orpower 4 Inc](https://miga.org/project/orpower-4-inc) · שורה 3 · confirmed
+- **c56** חברת KenGen סיפקה נתונים על המשאב ותרמה לאורמט בארות בהיקף 8 מגהוואט.
+  - ציטוט: „KenGen provided data on the resource and donated 8MW of wells to Ormat Technologies.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 12 · confirmed
+- **c64** לפי הדוח, בתחנה 22 בארות הפקה: 14 בשלב I (שתיים מהן נתרמו על ידי KenGen) ו-8 בשלבים II ו-III.
+  - ציטוט: „22 production wells: 14 in Phase I (2 of which donated by KenGen, for a total of 8MW), 8 in Phase II and III“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 28 · confirmed
+- **c29** לפי ThinkGeoEnergy, השלב השני הוסיף 35 מגהוואט לתחנה קיימת של 13 מגהוואט שפועלת מאז 2001.
+  - ציטוט: „It adds 35 MW of base load capacity to the existing 13 MW plant, which has been in operation since 2001.“
+  - [ThinkGeoEnergy, Ormat completes US$150m Kenyan project](https://www.thinkgeoenergy.com/ormat-completes-us150m-kenyan-project/) · שורה 1 · confirmed
+- **c30** לפי Renewable Energy World, השלב הראשון (כ-13 מגהוואט) החל לפעול מסחרית באוגוסט 2000 והשלב השני (כ-35 מגהוואט) בינואר 2009.
+  - ציטוט: „The first phase of approximately 13 MW commenced commercial operations in August 2000 and the second phase of approximately 35 MW commenced operation in January 2009.“
+  - [Renewable Energy World, Ormat to increase capacity of Olkaria III](https://www.renewableenergyworld.com/energy-business/ormat-to-increase-capacity-of-olkaria-iii-geothermal-plant/) · שורה 105 · confirmed
+- **c31** לפי גלובס (2009), לאחר הוספת 35 מגהוואט בהרחבה בינואר, התחנה היא תחנת כוח של 48 מגהוואט.
+  - ציטוט: „The Olkaria III geothermal project, after adding 35 MW in an expansion in January, is a 48 MW power plant.“
+  - [Globes, Ormat closes financing for Kenya geothermal project](https://en.globes.co.il/en/article-1000431789) · שורה 40 · confirmed
+- **c66** ב-2010 חתמה חברת הבת של אורמט על מכתב כוונות עם KPLC להרחבת התחנה בעד 52 מגהוואט (מ-48 עד 100 מגהוואט).
+  - ציטוט: „for further expansion of its Olkaria III power plant by up to 52 MW (from 48 MW to up to 100 MW) within the framework of the existing power purchase agreement (PPA).“
+  - [Renewable Energy World, Ormat to increase capacity of Olkaria III](https://www.renewableenergyworld.com/energy-business/ormat-to-increase-capacity-of-olkaria-iii-geothermal-plant/) · שורה 101 · confirmed
+- **c18** דיטה ברוניצקי אמרה ב-2010 כי קניה היא משאב מוכח וחשוב לאנרגיה גיאותרמית וכי ההרחבה תספק לה חשמל מתחדש, אמין וחסכוני.
+  - ציטוט: „Kenya is a proven and significant resource for geothermal energy, and it is our belief that the proposed expansion will provide Kenya with much needed renewable, dependable and cost-effective electricity“
+  - [Renewable Energy World, Ormat to increase capacity of Olkaria III](https://www.renewableenergyworld.com/energy-business/ormat-to-increase-capacity-of-olkaria-iii-geothermal-plant/) · שורה 104 · confirmed
+- **c34** ב-2013 החלה אורמט הפעלה מסחרית בתחנה 2 באולקריה, והוסיפה 36 מגהוואט לקיבולת הכוללת שלה, שהגיעה ל-611 מגהוואט ברחבי העולם.
+  - ציטוט: „total generating capacity by 36 MW to 611 MW worldwide.“
+  - [Power Engineering, Geothermal power plant in Kenya begins operations](https://www.power-eng.com/renewables/geothermal-power-plant-in-kenya-begins-operations/) · שורה 82 · confirmed
+- **c35** לפי Power Engineering (2013), אורמט תכננה יחידה שלישית של 16 מגהוואט שצפויה להסתיים ב-2014.
+  - ציטוט: „Ormat is planning a third, 16 MW unit at the project, which is expected to be completed in 2014.“
+  - [Power Engineering, Geothermal power plant in Kenya begins operations](https://www.power-eng.com/renewables/geothermal-power-plant-in-kenya-begins-operations/) · שורה 83 · confirmed
+- **c32** לפי דוח CPI, התחנה הגיעה ל-110 מגהוואט וביצועים מסחריים מלאים בפברואר 2014.
+  - ציטוט: „to bring Olkaria III to 110 MW of total production capacity in February 2014, when the plant reached full commercial operation.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 26 · confirmed
+- **c15** בפברואר 2014 דיטה ברוניצקי כיהנה כמנכ"לית אורמט.
+  - ציטוט: „said Dita Bronicki, chief executive officer of Ormat.“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 86 · confirmed
+- **c16** לדברי דיטה ברוניצקי, אולקריה III היא דוגמה מובהקת לגישת הפיתוח רב-השלבית של אורמט, המניבה תשואות גבוהות יותר ומפחיתה סיכון.
+  - ציטוט: „Olkaria III is a prime example of our multi-stage approach to project development generating higher investment returns and reducing risk.“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 86 · confirmed
+- **c17** לדברי דיטה ברוניצקי, אורמט השיגה את הצמיחה לפני לוח הזמנים, מה שהוביל לעלייה משמעותית בהכנסות.
+  - ציטוט: „we’ve accomplished that growth ahead of schedule resulting in a significant increase in revenues“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 86 · confirmed
+- **c63** הגישה שלב אחר שלב איפשרה ניצול הדרגתי של המאגר, והתחנה הגיעה לקיבולת מלאה ב-16 שנה.
+  - ציטוט: „The phase-by-phase approach allowed the progressive exploitation of the steam power generated by the geothermal reservoir, all in all, taking the plant 16 years to reach full capacity“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 26 · confirmed
+- **c24** לפי ThinkGeoEnergy, שני שלבי הפרויקט וקידוחי הבארות מומנו על ידי אורמט עצמה, בהשקעה של 150 מיליון דולר ממקורות פנימיים.
+  - ציטוט: „financed by Ormat itself investing US$ 150 million into the project from own internal sources.“
+  - [ThinkGeoEnergy, Ormat completes US$150m Kenyan project](https://www.thinkgeoenergy.com/ormat-completes-us150m-kenyan-project/) · שורה 2 · confirmed
+- **c22** עלות הפרויקט הייתה 445 מיליון דולר, לפי הדוח.
+  - ציטוט: „The project had a cost of USD 445 million.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c26** סגן נשיא קניה אמר בטקס חנוכת הפרויקט ש-150 מיליון הדולר שהזרימה אורמט הם ההשקעה הפרטית הגדולה ביותר בבודד במגזר החשמל.
+  - ציטוט: „The $150 million injected into the project by Ormat is the largest single private sector investment in the power sector“
+  - [Globes, Ormat closes financing for Kenya geothermal project](https://en.globes.co.il/en/article-1000431789) · שורה 48 · confirmed
+- **c43** לפי Power Engineering, אורמט מימנה את התחנה החדשה בחלק ממסגרת חוב של 265 מיליון דולר שמימן OPIC.
+  - ציטוט: „Ormat financed the new plant with part of a $265 million debt facility funded by the Overseas Private Investment Corp (OPIC).“
+  - [Power Engineering, Geothermal power plant in Kenya begins operations](https://www.power-eng.com/renewables/geothermal-power-plant-in-kenya-begins-operations/) · שורה 84 · confirmed
+- **c44** לפי NS Energy, מתחם אולקריה III מומן במסגרת חוב של 310 מיליון דולר מ-OPIC.
+  - ציטוט: „The Olkaria III complex was financed with a $310 million debt facility provided by the Overseas Private Investment Corporation (OPIC).“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 84 · confirmed
+- **c45** בנובמבר 2013 משכה אורמט את 45 מיליון הדולר שנותרו במסגרת המימון להשלמת תחנה 3.
+  - ציטוט: „In November 2013, Ormat drew down the remaining $45 million available under the project finance debt facility for the completion of Plant 3.“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 85 · confirmed
+- **c67** לפי הדוח, חוב ממוסדות פיתוח מהווה כיום 85% מעלויות ההשקעה הכוללות.
+  - ציטוט: „The current project finance structure relies heavily on debt from Development Finance Institutions, which now accounts for 85% of overall investment costs.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c47** חברת הבת OrPower 4, שבבעלות מלאה של אורמט, סגרה הסכם מימון לתחנה בנאיוושה, קניה.
+  - ציטוט: „wholly-owned subsidiary OrPower 4, Inc., closed the financing agreement for a plant in Naivasha, Kenya.“
+  - [Globes, Ormat closes financing for Kenya geothermal project](https://en.globes.co.il/en/article-1000431789) · שורה 39 · confirmed
+- **c49** ב-22 בספטמבר 2011 הנפיקה MIGA ערבות של 99 מיליון דולר להשקעת ההון של אורמט ב-OrPower 4 בקניה.
+  - ציטוט: „On September 22, 2011, MIGA issued a guarantee of $99 million to Ormat Holding Corporation of the Cayman Islands for its equity investment in OrPower 4, Inc. in Kenya.“
+  - [MIGA (World Bank Group), Orpower 4 Inc](https://miga.org/project/orpower-4-inc) · שורה 1 · confirmed
+- **c46** היקף המימון לתחנה 4 לא נחשף, אך החברה אמרה שהוא מהון עצמי.
+  - ציטוט: „The amount of funding for plant 4 has not been disclosed but the company said it was from equity“
+  - [Daily Nation (Kenya), Firm loads more geothermal power onto grid](https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558) · שורה 15 · confirmed
+- **c28** לפי גלובס (2009), הפרויקט היווה באותה עת 6% מייצור האנרגיה הכולל של קניה.
+  - ציטוט: „The project currently accounts for 6% of Kenya's total energy production.“
+  - [Globes, Ormat closes financing for Kenya geothermal project](https://en.globes.co.il/en/article-1000431789) · שורה 38 · confirmed
+- **c27** סגן נשיא קניה אמר כי הטכנולוגיה הירוקה בתחנת אולקריה תסייע להוזיל את החשמל ותחסוך למדינה 120 אלף טון נפט מיובא.
+  - ציטוט: „will help reduce the cost of electricity and help save the country 120,000 tons of imported oil.“
+  - [Globes, Ormat closes financing for Kenya geothermal project](https://en.globes.co.il/en/article-1000431789) · שורה 48 · confirmed
+- **c38** לפי Daily Nation, אורמט הוסיפה 29 מגהוואט חשמל גיאותרמי בתחנת אולקריה.
+  - ציטוט: „Independent power producer Ormat Technologies has added 29 megawatts of geothermal power at its Olkaria electricity station“
+  - [Daily Nation (Kenya), Firm loads more geothermal power onto grid](https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558) · שורה 5 · confirmed
+- **c55** לפי הדוח, אולקריה III השיגה LCOE נמוך ב-13% מהממוצע בפרויקטים גיאותרמיים דומים בקניה.
+  - ציטוט: „Olkaria III achieved a 13% lower LCOE than the average for similar geothermal projects in Kenya.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 10 · confirmed
+- **c65** לפי הערכת CPI, התשואה הפנימית על ההון של הפרויקט היא 16% לאחר מס.
+  - ציטוט: „We estimate a 16% internal rate of return (IRR) on the project’s equity after tax“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 10 · confirmed
+- **c60** לפי הדוח, אולקריה III היא הפרויקט הגיאותרמי היחיד הפועל בקניה עם השתתפות פרטית מפיתוח השדה ועד תפעול ותחזוקה.
+  - ציטוט: „Olkaria III is the only geothermal project in operation in the country with private participation from field development through to operation and maintenance so far.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 12 · confirmed
+- **c62** גזים לא-מתעבים הנוצרים מדי שנה כתוצר לוואי של הפקת המשאב הגיאותרמי מועברים לעיתים בצנרת לחווה שכנה לשימוש בחממה.
+  - ציטוט: „generated yearly as a by-product of geothermal resource extraction, is sometimes piped to a neighboring farm for use in a greenhouse“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 28 · confirmed
+- **c7** יהודה ודיטה ניהלו את החברה ואת חברות הבנות שלה במשך 50 שנה, מהקמתה ועד 2014.
+  - ציטוט: „Both Yehuda and Dita managed the company and its subsidiaries for 50 years, from its founding until 2014.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 8 · confirmed
+- **c9** בני הזוג ברוניצקי כבר אינם בראש אורמט, והחברה ממשיכה לפרוח.
+  - ציטוט: „Although the Bronickis have stepped down from the helm of Ormat, the company is still flourishing.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 8 · confirmed
+- **c14** אורמט טכנולוגיות רשומה למסחר בבורסת ניו יורק ומפעילה את תחנת אולקריה III.
+  - ציטוט: „The New York Stock Exchange-listed company operates the Olkaria III station located within the complex.“
+  - [Daily Nation (Kenya), Firm loads more geothermal power onto grid](https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558) · שורה 6 · confirmed
+- **c8** אורמט מעסיקה כיום כ-1,400 עובדים וציודה מייצר אנרגיה נקייה ב-30 מדינות.
+  - ציטוט: „It now employs some 1,400 workers and its equipment is producing clean energy in 30 countries.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 8 · confirmed
+- **c19** אורמט הצהירה כי קניה שוק חשוב לצמיחתה העתידית בשל הפוטנציאל הגיאותרמי הגבוה, וכי היא מתמקדת בהגדלת פעילותה שם.
+  - ציטוט: „Kenya is an important market for our future growth due to its high geothermal potential and we are focusing our efforts on increasing our operation in Kenya.“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 87 · confirmed
+- **c12** בראשית שנות ה-70 התקשתה אורמט להפעיל את הטורבינות שלה באלסקה, כי הנוזל בהן קפא בקור הקיצוני.
+  - ציטוט: „Ormat was having technical difficulties operating its turbines in Alaska because the liquid in the turbines would freeze in the extreme cold.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/3286) · שורה 20 · confirmed
+- **c58** אורמט נאלצה להאריך את מחויבות ההון העצמי שלה מעבר לצפוי ואבטחה חוב רק 11 שנים מתחילת הפרויקט.
+  - ציטוט: „Ormat had to extend its equity commitment for longer than originally expected, securing debt financing only 11 years from the inception of the project.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c59** משא ומתן ממושך על תעריף ההסכם הוביל לתיקון ההסכמים הקודמים ולניסוח מחדש של ההסכם ב-2007.
+  - ציטוט: „The lengthy negotiation on the PPA tariff resulted in the amendment of the prior agreements and the restatement of the PPA in 2007“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 28 · confirmed
+- **c61** לפי הדוח, משיכת השקעה פרטית לפני קידוחי חקר עשויה לחייב ממשלות להציע תעריף גבוה יותר בשל הסיכונים.
+  - ציטוט: „attracting private investment in project development before exploration drilling could require governments to offer a higher tariff because of the risks“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 12 · confirmed
+- **c23** לפי הדוח, אורמט הלוותה הון עצמי: התחייבות ראשונית של 40 מיליון דולר ב-1998–1999 שהגיעה ל-150 מיליון דולר ב-2006.
+  - ציטוט: „The private developer Ormat provided equity financing with an initial USD 40 million commitment in the years 1998-1999, which reached USD 150 million in 2006.“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 8 · confirmed
+- **c25** בטבלת המימון של CPI מופיעה תרומת ההון העצמי של אורמט בשלבים השונים בסך כולל של 220 מיליון דולר.
+  - ציטוט: „Ormat Technologies Equity Private 40 110 43 27 220“
+  - [Climate Policy Initiative, Olkaria III, 2015](https://climatepolicyinitiative.org/wp-content/uploads/2015/06/Olkaria-III_CPI_150302_FINAL-2.pdf) · שורה 6 · confirmed
+- **c33** לפי NS Energy (2014), עם כניסת תחנה 3 לפעילות הקיבולת הכוללת של המתחם עלתה ל-110 מגהוואט.
+  - ציטוט: „total generation capacity has increased to 110 MW.“
+  - [NS Energy, Olkaria III reaches 110MW, 6.2.2014](https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944) · שורה 83 · confirmed
+- **c36** לפי Power Engineering (2013), התחנה השלישית אמורה להעלות את הקיבולת הכוללת של הפרויקט ל-100 מגהוואט.
+  - ציטוט: „The third plant will bring the project’s total generating capacity up to 100 MW.“
+  - [Power Engineering, Geothermal power plant in Kenya begins operations](https://www.power-eng.com/renewables/geothermal-power-plant-in-kenya-begins-operations/) · שורה 83 · confirmed
+- **c39** לפי Daily Nation, הקיבולת החדשה מביאה את סך התפוקה של מפעלי החברה ל-139 מגהוואט.
+  - ציטוט: „The new capacity brings the total output from the firm’s plants to 139 megawatts.“
+  - [Daily Nation (Kenya), Firm loads more geothermal power onto grid](https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558) · שורה 7 · confirmed
+- **c40** לפי דוח CPI, אורמט הכריזה על הרחבה נוספת של 24 מגהוואט במתחם אולקריה, שצפויה לעלות לרשת במחצית השנייה של 2016.
+  - ציטוט: „Ormat has also announced an additional 24 MW expansion of the Olkaria complex, expected to come on line in the second half of 2016“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · שורה 26 · confirmed
+- **c-aud-20261127-1** יהודה, שנולד ב-1934, שרד את השואה בילדותו ועלה לישראל ב-1958, ודיטה נולדה בישראל.
+  - ציטוט: „בשנת 1934 בלבוב“
+  - [Globes, profile of Yehuda Bronicki](https://www.globes.co.il/news/article.aspx?did=1000337763) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הוא נולד ב-1934 ושרד את השואה בילדותו.
+  - ציטוט: „בשנת 1934 בלבוב“
+  - [Globes, profile of Yehuda Bronicki](https://www.globes.co.il/news/article.aspx?did=1000337763) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** בסוף 2025 העסיקה אורמט 1,648 עובדים, ולפי מכון ויצמן ציוד שלה מייצר אנרגיה נקייה ב-30 מדינות.
+  - ציטוט: „As of December 31, 2025, we employed 1,648 professionals across our global operations“
+  - [Ormat Technologies, Form 10-K for FY2025 (filed 26.2.2026), via BoardroomAlpha SEC mirror](https://www.boardroomalpha.com/sec/ora-10-k-2026-02-26-0001296445-26-000006) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** דוח CPI (2015, על סמך הבנק העולמי): כמעט 80% חיו ללא חשמל
+  - ציטוט: „nearly 80% of Kenyans living without it“
+  - [Climate Investment Funds, Olkaria III case study, 2015](https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** נתוני הבנק העולמי כיום: שיעור הנגישות לחשמל היה 19.2% ב-2010 ו-36%–40% בשנים 2011–2014, כלומר כ-60%–64% חיו ללא חשמל
+  - ציטוט: „Access to electricity (% of population)“
+  - [World Bank, World Development Indicators, EG.ELC.ACCS.ZS (Kenya)](https://api.worldbank.org/v2/country/KEN/indicator/EG.ELC.ACCS.ZS?format=json&date=2010:2014) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי Power Engineering, תחנה 2 מומנה מחלק ממסגרת חוב של 265 מיליון דולר מ-OPIC, ו-OPIC אמורה הייתה לממן את התחנה השלישית ב-45 מיליון דולר נוספים
+  - ציטוט: „OPIC will also finance the construction of the third plant with another $45 million debt facility.“
+  - [Power Engineering, Geothermal power plant in Kenya begins operations, 3.5.2013](https://www.power-eng.com/renewables/geothermal/geothermal-power-plant-in-kenya-begins-operations/) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** מכון ויצמן, Weizmann Compass · official · https://www.weizmann.ac.il/WeizmannCompass/node/3286
+- **src2** Climate Investment Funds, Olkaria III case study, 2015 · press · https://www.cif.org/sites/cif_enc/files/knowledge-documents/150601_final_olkaria_forweb_2.pdf
+- **src3** NS Energy, Olkaria III reaches 110MW, 6.2.2014 · press · https://nsenergybusiness.com/news/newsolkaria-iii-geothermal-complex-in-kenya-reaches-110mw-with-commercial-operation-of-plant-3-060214-4172944
+- **src4** Daily Nation (Kenya), Firm loads more geothermal power onto grid · press · https://nation.africa/kenya/business/firm-loads-more-geothermal-power-onto-grid-1168558
+- **src5** ThinkGeoEnergy, Ormat completes US$150m Kenyan project · press · https://www.thinkgeoenergy.com/ormat-completes-us150m-kenyan-project/
+- **src6** MIGA (World Bank Group), Orpower 4 Inc · official · https://miga.org/project/orpower-4-inc
+- **src7** Renewable Energy World, Ormat to increase capacity of Olkaria III · press · https://www.renewableenergyworld.com/energy-business/ormat-to-increase-capacity-of-olkaria-iii-geothermal-plant/
+- **src8** Globes, Ormat closes financing for Kenya geothermal project · press · https://en.globes.co.il/en/article-1000431789
+- **src9** Power Engineering, Geothermal power plant in Kenya begins operations · press · https://www.power-eng.com/renewables/geothermal-power-plant-in-kenya-begins-operations/
+- **src10** Climate Policy Initiative, Olkaria III, 2015 · press · https://climatepolicyinitiative.org/wp-content/uploads/2015/06/Olkaria-III_CPI_150302_FINAL-2.pdf
+- **src9001** Globes, profile of Yehuda Bronicki · press · https://www.globes.co.il/news/article.aspx?did=1000337763
+- **src9002** Ormat Technologies, Form 10-K for FY2025 (filed 26.2.2026), via BoardroomAlpha SEC mirror · official · https://www.boardroomalpha.com/sec/ora-10-k-2026-02-26-0001296445-26-000006
+- **src9003** World Bank, World Development Indicators, EG.ELC.ACCS.ZS (Kenya) · official · https://api.worldbank.org/v2/country/KEN/indicator/EG.ELC.ACCS.ZS?format=json&date=2010:2014
+- **src9004** Power Engineering, Geothermal power plant in Kenya begins operations, 3.5.2013 · press · https://www.power-eng.com/renewables/geothermal/geothermal-power-plant-in-kenya-begins-operations/
+
+## תמונות (30)
+
+- **m5** מבט מהאוויר על מתקן גיאותרמי עם קיטור וצנרת באיסלנד
+  - מקור: https://commons.wikimedia.org/wiki/File:2014-04-27_10-35-44_Iceland_-_Grindav%C3%ADk_Grindav%C3%ADk.jpg · Wikimedia Commons · קרדיט: Hansueli Krapf This file was uploaded with Commonist. · רישיון: CC BY-SA 3.0
+- **m6** ראשי בארות גיאותרמיות בפרויקט Te Mihi בניו זילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Geothermal_wellheads_at_Te_Mihi_NZ.jpg · Wikimedia Commons · קרדיט: Rjglewis · רישיון: CC BY-SA 3.0
+- **m7** תחנת כוח גיאותרמית בנבדה, ארצות הברית, מעבר לצינור בשטח פתוח
+  - מקור: https://commons.wikimedia.org/wiki/File:Jersey_Valley_Geothermal_Power_Plant.jpg · Wikimedia Commons · קרדיט: BLM Nevada · רישיון: CC BY 2.0
+- **m8** אדם במעטה אדום בין ארגזי ציוד באולקריה, קניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Maasai_Olkaria_Kenya.jpg · Wikimedia Commons · קרדיט: Lydur Skulason · רישיון: CC BY 2.0
+- **m9** צינורות ומגדלי קירור של תחנה גיאותרמית במדבר בנבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:Ormat_Desert_Peak_2_Geothermal_Power_Plant.png · Wikimedia Commons · קרדיט: Bureau of Land Management · רישיון: CC BY 2.0
+- **m10** תחנת כוח גיאותרמית שאורמת בנתה ומפעילה ליד רינו, ארצות הברית
+  - מקור: https://commons.wikimedia.org/wiki/File:Renogeothermal.JPG · Wikimedia Commons · קרדיט: י.ש. - שיחה 13:54, 26 ביוני 2009 (IDT) · רישיון: CC BY-SA 3.0
+- **m11** קווי קיטור שיוצאים משדה גיאותרמי לתחנת וויראקיי בניו זילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Steam_pipelines_towards_Wairakei_geothermal_power_station.jpg · Wikimedia Commons · קרדיט: Pseudopanax at en.wikipedia · רישיון: Public domain
+- **m14** עובדים ליד יחידה 2 בתחנה הגיאותרמית בבויאנט, גוואדלופ
+  - מקור: https://commons.wikimedia.org/wiki/File:Usine_g%C3%A9othermique_de_Bouillante_4.JPG · Wikimedia Commons · קרדיט: LPLT · רישיון: CC BY-SA 3.0
+- **m15** מבט כללי על התחנה הגיאותרמית בבויאנט, גוואדלופ
+  - מקור: https://commons.wikimedia.org/wiki/File:Usine_g%C3%A9othermique_de_Bouillante.JPG · Wikimedia Commons · קרדיט: LPLT · רישיון: CC BY-SA 3.0
+- **m16** תחנת כוח גיאותרמית עם מערך מאווררים וצנרת בוויראקיי, ניו זילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Wairakei_Geothermal_Power_Plant.jpg · Wikimedia Commons · קרדיט: Ingolfson · רישיון: Public domain
+- **m18** מבט ממצפור אל תחנת הכוח הגיאותרמית וויראקיי, ניו זילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Wairakei_Lookout_2.JPG · Wikimedia Commons · קרדיט: Andy king50 · רישיון: CC BY-SA 3.0
+- **m20** עובדים ליד צנרת בתחנת הכוח הגיאותרמית באולקריה, קניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Worker_in_Olkaria_Kenya.jpg · Wikimedia Commons · קרדיט: Lydur Skulason · רישיון: CC BY 2.0
+- **m21** מחליפי חום בתחנה גיאותרמית בלנדאו, גרמניה, שבהם המים החמים מאדים נוזל עבודה
+  - מקור: https://commons.wikimedia.org/wiki/File:W%C3%A4rmetauscher_des_GKW_Landau.jpg · Wikimedia Commons · קרדיט: own work · רישיון: CC BY-SA 3.0
+- **m22** צינור ירוק מוליך קיטור אל מערך הקירור בתחנה הגיאותרמית בלנדאו, גרמניה
+  - מקור: https://commons.wikimedia.org/wiki/File:%C3%9Cber_das_gr%C3%BCne_Rohr_steigt_der_Dampf_zur_Trockenk%C3%BChlanlage.JPG · Wikimedia Commons · קרדיט: own work · רישיון: CC BY-SA 3.0
+- **m23** מעיינות חמים בקאסה דיאבלו ליד מאמות', קליפורניה, והתחנה הגיאותרמית בתחתית התמונה
+  - מקור: https://commons.wikimedia.org/wiki/File:Casa_Diablo.jpg · Wikimedia Commons · קרדיט: Eric Polk · רישיון: CC BY-SA 3.0
+- **m24** תחנת כוח גיאותרמית במאמות', קליפורניה, אמצע שנות ה-80
+  - מקור: https://commons.wikimedia.org/wiki/File:GeothermalMammothHotSprings.jpg · Wikimedia Commons · קרדיט: Paul Gipe · רישיון: CC BY-SA 4.0
+- **m25** אדים עולים משבר באדמה ליד מתקני תחנת מאמות' פסיפיק בקליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Mammoth-Geothermal-20111102-19.jpg · Wikimedia Commons · קרדיט: Paul Gipe · רישיון: CC BY-SA 4.0
+- **m26** תחנת הכוח הגיאותרמית מאמות' פסיפיק של אורמט, 40 מגהוואט, קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Mammoth-Geothermal-20111102-22.jpg · Wikimedia Commons · קרדיט: Paul Gipe · רישיון: CC BY-SA 4.0
+- **m27** צינורות בתחנת מאמות' פסיפיק של אורמט, קליפורניה, והרים ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:Mammoth-Geothermal-20111102-33.jpg · Wikimedia Commons · קרדיט: Paul Gipe · רישיון: CC BY-SA 4.0
+- **m28** מערך קירור וצנרת בתחנת מאמות' פסיפיק, קליפורניה, מול הרי הסיירה
+  - מקור: https://commons.wikimedia.org/wiki/File:Mammoth-Geothermal-20111102-41.jpg · Wikimedia Commons · קרדיט: Paul Gipe · רישיון: CC BY-SA 4.0
+- **m29** תחנה גיאותרמית מכוסת שלג במקגינס הילס, נבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:McGinness_Hills_1%262_Snow.jpg · Wikimedia Commons · קרדיט: BLMNevada · רישיון: CC BY 2.0
+- **m30** ראשי בארות ליד הרים מושלגים במקגינס הילס, נבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:McGinness_Hills_2.jpg · Wikimedia Commons · קרדיט: BLM Nevada · רישיון: CC BY 2.0
+- **m31** צינורות עם מפרקי התפשטות בשלג במקגינס הילס, נבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:McGinness_Hills_Pipelines_with_Expansion_Joints.jpg · Wikimedia Commons · קרדיט: BLMNevada · רישיון: CC BY 2.0
+- **m32** ציוד בתחנה בינארית של אורמט בעלת 20 מגהוואט בסטימבוט ספרינגס, נבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:Geothermal_Binary_Power_Plant_Steamboat_Springs_NV.jpg · Wikimedia Commons · קרדיט: Rjglewis · רישיון: CC BY-SA 3.0
+- **m33** מבקרים בתחנה הגיאותרמית של אורמט בסטימבוט ליד רינו, אוקטובר 2018
+  - מקור: https://commons.wikimedia.org/wiki/File:Steamboat_Geothermal_Plants%2C_Nevada.jpg · Wikimedia Commons · קרדיט: ThinkGeoEnergy · רישיון: CC BY 2.0
+- **m34** פנורמה של מתחם סטימבוט הילס בנבדה, עם צינורות וענן קיטור
+  - מקור: https://commons.wikimedia.org/wiki/File:Steamboat_Hills_and_Galena_II_Power_Plant_%2835618250235%29.jpg · Wikimedia Commons · קרדיט: BLM Nevada · רישיון: Public domain
+- **m35** מבט מהאוויר על מתחם התחנות של אורמט בסטימבוט ליד רינו, אוקטובר 2018
+  - מקור: https://commons.wikimedia.org/wiki/File:Steamboat_Hills_Geothermal_Complex.jpg · Wikimedia Commons · קרדיט: ThinkGeoEnergy · רישיון: CC BY 2.0
+- **m36** עמק קניה עם עמודי קיטור מתחנת הכוח הגיאותרמית באולקריה, מנקודת מבט על הר סוסווה
+  - מקור: https://commons.wikimedia.org/wiki/File:Suswa_Town_-_seen_from_Mount_Suswa.jpg · Wikimedia Commons · קרדיט: Macabe5387 · רישיון: CC BY-SA 4.0
+- **m37** קווי קיטור ועמודי חשמל בשמורת הלס גייט בקניה, באזור אולקריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Geothermy_infrastructures_in_Hell%27s_Gate_National_Park.jpg · Wikimedia Commons · קרדיט: Alexandra Cadet · רישיון: CC BY-SA 4.0
+- **m39** תחנת הכוח הגיאותרמית אולקריה V בתוך שמורת הלס גייט, קניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Olkaria_V_Geothermal_Power_Station.jpg · Wikimedia Commons · קרדיט: Macabe5387 · רישיון: CC BY-SA 4.0
+
+## סרטונים (4)
+
+- **m1** סרט של אורמט על עצמה על תחנת אולקריה III בקניה, תחנה גיאותרמית של 110 מגהוואט. · https://www.youtube.com/watch?v=jWLkz0nYnak · Ormat Technologies, Inc.
+- **m2** ראיון בכלכליסט עם דיתה ברוניצקי, ממייסדי אורמט ולשעבר מנכ"לית החברה, לאחר זכייתה בפרס ישראל. · https://www.youtube.com/watch?v=luTTIm4VT8Y · Calcalist | כלכליסט
+- **m3** יהודה ברוניצקי, מייסד ומבעלי אורמט, בראיון בכנס של כלכליסט. · https://www.youtube.com/watch?v=hNFBB1l5RAw · Calcalist | כלכליסט
+- **m4** פרק של Baseload Capital שבו נסקר כיצד קניה הפכה למעצמה גיאותרמית. · https://www.youtube.com/watch?v=-gDkUUo59KY · Baseload Capital
+
+## מחלוקות (6)
+
+- כמה הון עצמי השקיעה אורמט בפרויקט?
+  - לפי ThinkGeoEnergy, 150 מיליון דולר ממקורות פנימיים ‹c24›
+  - לפי דוח CPI, התחייבות ראשונית של 40 מיליון דולר ב-1998–1999, שהגיעה ל-150 מיליון דולר ב-2006 ‹c23›
+  - בטבלת המימון של CPI, סך של 220 מיליון דולר בכל השלבים ‹c25›
+- מתי החל לפעול השלב הראשון?
+  - לפי Renewable Energy World, השלב הראשון החל לפעול מסחרית באוגוסט 2000 ‹c30›
+  - לפי ThinkGeoEnergy, התחנה של 13 מגהוואט פועלת מאז 2001 ‹c29›
+- מה הייתה הקיבולת של אולקריה III אחרי תחנה 3?
+  - לפי NS Energy ודוח CPI, 110 מגהוואט ‹c33, c32›
+  - לפי Power Engineering, התחנה השלישית אמורה הייתה להביא את הפרויקט ל-100 מגהוואט ‹c36›
+- כמה הוסיפה תחנה 4, ולאן הגיעה הקיבולת?
+  - לפי Daily Nation, אורמט הוסיפה 29 מגהוואט, וסך התפוקה של מפעלי החברה הגיע ל-139 מגהוואט ‹c38, c39›
+  - לפי דוח CPI, אורמט הכריזה על הרחבה של 24 מגהוואט, שצפויה הייתה לעלות לרשת במחצית השנייה של 2016 ‹c40›
+- מה היה היקף ההלוואות מ-OPIC?
+  - לפי Power Engineering, תחנה 2 מומנה מחלק ממסגרת חוב של 265 מיליון דולר מ-OPIC, ו-OPIC אמורה הייתה לממן את התחנה השלישית ב-45 מיליון דולר נוספים ‹c43, c-aud-20261127-6›
+  - לפי NS Energy, המתחם מומן במסגרת חוב של 310 מיליון דולר מ-OPIC ‹c44›
+- איזה חלק מתושבי קניה חי ללא חשמל בשנים 2010–2014?
+  - דוח CPI (2015, על סמך הבנק העולמי): כמעט 80% חיו ללא חשמל ‹c-aud-20261127-4›
+  - נתוני הבנק העולמי כיום: שיעור הנגישות לחשמל היה 19.2% ב-2010 ו-36%–40% בשנים 2011–2014, כלומר כ-60%–64% חיו ללא חשמל ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- הדף אינו יודע מהי קיבולת המתחם היום; הנתון האחרון במקורות הוא 139 מגהוואט, לפי Daily Nation
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.thinkgeoenergy.com/ormat-completes-olkaria-iii-expansion-to-110-mw-total-capac
+- המקור לא נפתח בהורדה: https://www.thinkgeoenergy.com/ormat-signs-310m-long-term-debt-financing-for-olkaria-iii-p
+- המקור לא נפתח בהורדה: https://www.weizmann.ac.il/sites/scientific-council/honorary-phd/yehudit-dita-bronicki-isr
+- המקור לא נפתח בהורדה: https://www.runi.ac.il/media/isift5rz/yehudit_bronicki_bio.pdf
+- מחלוקת שנרשמה במחקר: הקיבולת של מתחם אולקריה III מצוינת במקורות שונים כ-48, 110 או כ-150 מגהוואט, לפי שלב ההרחבה והמועד
+- מחלוקת שנרשמה במחקר: המתחם בבעלות חברת אורמת ולא בני הזוג אישית, והם פרשו מההנהלה ב-2014
+- מחלוקת שנרשמה במחקר: יש סתירות בפרטי ההשכלה של בני הזוג באתרי מידע פיננסיים

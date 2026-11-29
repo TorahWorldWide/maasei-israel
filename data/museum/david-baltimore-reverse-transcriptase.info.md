@@ -1,0 +1,340 @@
+# דף מידע: דיוויד בולטימור גילה אנזים שיוצר DNA מתוך RNA, וסלל דרך לתרופות נגד HIV
+
+`david-baltimore-reverse-transcriptase` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c46** בולטימור הוא יהודי אמריקאי; לפי ה-Jewish Journal הוא רואה עצמו יהודי חילוני שהשקפתו והישגיו נטועים בחינוכו היהודי המוקדם.
+  - ציטוט: „sees himself now as a secular Jew, but one whose outlook and achievement are rooted in his early Jewish upbringing and family life“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · שורה 7 · confirmed
+- **c14** דיוויד בולטימור נולד ב-7 במרץ 1938 בניו יורק.
+  - ציטוט: „Born: 7 March 1938, New York, NY, USA“
+  - [NobelPrize.org, David Baltimore facts](https://www.nobelprize.org/prizes/medicine/1975/baltimore/facts/) · שורה 18 · confirmed
+- **c1** פרס נובל לפיזיולוגיה או רפואה לשנת 1975 הוענק במשותף לדיוויד בולטימור, רנאטו דולבקו והווארד מרטין טמין.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1975 was awarded jointly to David Baltimore, Renato Dulbecco and Howard Martin Temin“
+  - [NobelPrize.org, Nobel Prize in Physiology or Medicine 1975](https://www.nobelprize.org/prizes/medicine/1975/summary) · שורה 19 · confirmed
+- **c6** הדוגמה המרכזית גרסה שהעברת מידע בטבע מתרחשת רק מ-DNA ל-RNA ולא בכיוון ההפוך.
+  - ציטוט: „This dogma implied that information transfer in nature occurred only from DNA to RNA and not in the other direction.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 9 · confirmed
+- **c17** בולטימור פרסם ב-Nature (כרך 226) מאמר על פולימראז DNA תלוי RNA בנגיפים של נגיפי RNA סרטניים.
+  - ציטוט: „RNA-dependent DNA Polymerase in Virions of RNA Tumour Viruses. Nature 226“
+  - [Baltimore D., Nature 226:1209-1211, 27.6.1970](https://www.doi.org/10.1038/2261209A0) · שורה 78 · confirmed
+- **c18** בתקציר מאמרו ב-Nature ב-1970 נכתב ששתי קבוצות חוקרים עצמאיות מצאו עדות לאנזים בנגיפי RNA סרטניים שמסנתז DNA מתבנית RNA.
+  - ציטוט: „Two independent groups of investigators have found evidence of an enzyme in virions of RNA tumour viruses which synthesizes DNA from an RNA template.“
+  - [Baltimore D., Nature 226:1209-1211, 27.6.1970](https://www.doi.org/10.1038/2261209A0) · שורה 2 · confirmed
+- **c20** במאמר ב-Nature ב-1970 בולטימור היה שייך למחלקה לביולוגיה ב-MIT בקיימברידג'.
+  - ציטוט: „Department of Biology, Massachusetts Institute of Technology, Cambridge, Massachusetts, 02139DAVID BALTIMORE“
+  - [Baltimore D., Nature 226:1209-1211, 27.6.1970](https://www.doi.org/10.1038/2261209A0) · שורה 69 · confirmed
+- **c8** האנזים קיבל את השם רברס טרנסקריפטאז.
+  - ציטוט: „which could make a DNA copy from RNA. This enzyme was called reverse transcriptase.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 9 · confirmed
+- **c39** רברס טרנסקריפטאז משמש משפחה ייחודית של נגיפים, הרטרו-נגיפים, לשכפול עצמי, והממצא היה קריטי להבנת נגיף האיידס.
+  - ציטוט: „Reverse transcriptase is also used by a unique family of viruses, known as retroviruses, to replicate themselves.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 22 · confirmed
+- **c36** רברס טרנסקריפטאז הפך ליעד טיפולי מוצלח למחלה, ובעקבות כך פותחו כמה תרופות המדכאות HIV.
+  - ציטוט: „reverse transcriptases subsequently became a successful therapeutic target for the disease, resulting in several HIV-suppression drugs.“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 6 · confirmed
+- **c49** בולטימור נולד לריצ'רד בולטימור, סוחר בענף הלבשה, ולגרטרוד ליפשיץ-בולטימור.
+  - ציטוט: „David Baltimore was born March 7, 1938, in New York City, the son of a garment industry merchant, Richard Baltimore, and Gertrude Lipschitz-Baltimore.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 12 · confirmed
+- **c48** משפחת אביו של בולטימור הייתה אורתודוקסית יהודית מליטא.
+  - ציטוט: „Richard’s family was Orthodox Jewish, from Lithuania, and though the Baltimores in America were not overtly religious“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 13 · confirmed
+- **c47** בולטימור למד בבית ספר ראשון בבית הכנסת הקונסרבטיבי Temple Israel בגרייט נק ועשה שם בר מצווה.
+  - ציטוט: „Young David attended Sunday school at Conservative Temple Israel in Great Neck, N.Y., and celebrated his bar mitzvah there.“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · שורה 12 · confirmed
+- **c21** בולטימור סיפר שהתעניינותו בביולוגיה החלה בתיכון, בקיץ במעבדה ג'קסון בבר הארבור, מיין.
+  - ציטוט: „My interest in Biology began when I was a high school student and spent a summer at the Jackson Memorial Laboratory in Bar Harbor, Maine.“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 1 · confirmed
+- **c22** בולטימור סיים תואר ראשון בכימיה בקולג' סוורת'מור ב-1960 בהצטיינות יתרה.
+  - ציטוט: „Swarthmore College, Swarthmore, Pennsylvania B.A. with high honors in Chemistry, 1960“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 9 · confirmed
+- **c23** בולטימור קיבל דוקטורט מאוניברסיטת רוקפלר ב-1964.
+  - ציטוט: „Rockefeller University, New York, New York. Ph.D. received in 1964“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 13 · confirmed
+- **c24** בולטימור סיפר שבמכון סולק בלה ז'ולה, קליפורניה, זכה לעבוד בקשר עם רנאטו דולבקו.
+  - ציטוט: „My first independent position was at the Salk Institute in La Jolla, California where I had the rare opportunity to work in association with Dr. Renato Dulbecco.“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 4 · confirmed
+- **c67** בולטימור הכיר את אשתו לעתיד אליס שיה הואנג במכון סולק בלה ז'ולה.
+  - ציטוט: „before doing three years of research at the Salk Institute in La Jolla, where he met his future wife, Alice Shih Huang.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 17 · confirmed
+- **c25** בולטימור סיפר שחזר ל-MIT ב-1968 ונשאר שם.
+  - ציטוט: „After 2 1/2 years away from a university setting, I returned to M.I.T. in 1968 and have remained there.“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 4 · confirmed
+- **c3** לפי הודעת מכון קרולינסקה מ-1975, ראוס הראה כבר לפני יותר מ-60 שנה שנגיפים יכולים לגרום לגידולים, במחקרי סרקומה ולוקמיה בתרנגולות.
+  - ציטוט: „The fact that the viruses can cause tumours was shown already more than 60 years ago by Rous in studies of sarcomas and leukemias in chickens.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 6 · confirmed
+- **c27** לפי אוניברסיטת רוקפלר, פיטון ראוס חשף ב-1910 שסרטן יכול להיגרם מנגיף.
+  - ציטוט: „In 1910, Rockefeller Institute scientist Peyton Rous caught the attention of the worldwide scientific community when he revealed that cancer can be caused by a virus.“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 2 · confirmed
+- **c43** לפי הלוס אנג'לס טיימס, חוקרים האמינו אז בכלל מחמיר שמידע גנטי זורם בכיוון אחד בלבד מ-DNA ל-RNA, וכמה ביולוגים החלו להטיל בכך ספק.
+  - ציטוט: „At the time, it was an ironclad rule in molecular biology that genetic information was a one-way street, flowing from the double-helix structure of DNA to the single-stranded RNA“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 19 · confirmed
+- **c28** לפי אוניברסיטת רוקפלר, טמין הציע בשנות ה-60 שנגיף RNA סרטני עשוי להדביק תאים בריאים על ידי יצירת עותק DNA של עצמו, אך הרעיון לא התקבל היטב בקהילה המדעית.
+  - ציטוט: „His idea was not well received in the scientific community, as it ran counter to a core tenet of molecular biology“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 3 · confirmed
+- **c5** לפי מכון קרולינסקה, התיאוריה של טמין שמידע גנטי של נגיף RNA יכול להיות מועתק ל-DNA נחשבה בעיני רוב המדענים לכפירה, משום שסתרה את הדוגמה המרכזית של הביולוגיה המולקולרית.
+  - ציטוט: „This proposal by the overall majority of scientists was considered as heresy since it was in conflict with the central dogma accepted in the field of molecular biology in those days.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 9 · confirmed
+- **c9** בולטימור חקר קודם לכן אנזימים ייחודיים לנגיפים שמעתיקים RNA מ-RNA.
+  - ציטוט: „Baltimore had previously been studying other virus-specific enzymes which copy RNA from RNA.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 9 · confirmed
+- **c29** לפי אוניברסיטת רוקפלר, ב-1970 טמין ובולטימור מצאו עצמאית הוכחה לתיאוריה; טמין עבד באוניברסיטת ויסקונסין עם נגיף מיאלובלסטוזיס של עופות.
+  - ציטוט: „While Dr. Temin, at the University of Wisconsin, Madison, found it in avian myoblastosis virus“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 4 · confirmed
+- **c30** בולטימור עבד ב-MIT עם נגיף לוקמיית העכברים של ראושר ועם נגיף הסרקומה של ראוס.
+  - ציטוט: „Dr. Baltimore, at the Massachusetts Institute of Technology, was working with the Rauscher murine leukemia virus and the Rous sarcoma virus“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 4 · confirmed
+- **c31** בשיטתו השתמש בולטימור בדטרגנטים לא-יוניים כדי להפוך את קרומי הנגיף לחדירים ולהחדיר דאוקסינוקלאוטידים לחלקיקים.
+  - ציטוט: „Using nonionic detergents, Dr. Baltimore rendered the virus membranes permeable, allowing him to inject deoxynucleotides into the particles, to act as a kind of lure.“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 4 · confirmed
+- **c32** כשזיהה סינתזה של DNA לפי תבנית ה-RNA של הנגיף, בולטימור הוכיח בפועל את תיאוריית השעתוק ההפוך.
+  - ציטוט: „When he detected the synthesis of DNA following the template of the virus’s RNA genome, Dr. Baltimore effectively proved the theory of reverse transcription.“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 4 · confirmed
+- **c19** בתקציר נכתב שנראה שתהליך העברת המידע הקלאסי מ-DNA ל-RNA יכול להתהפך.
+  - ציטוט: „apparently the classical process of information transfer from DNA to RNA can be inverted.“
+  - [Baltimore D., Nature 226:1209-1211, 27.6.1970](https://www.doi.org/10.1038/2261209A0) · שורה 2 · confirmed
+- **c44** ב-1970, בזמן הניסויים שהובילו לנובל, סגר בולטימור את מעבדתו לשבוע והצטרף למפגינים בבוסטון נגד הפלישה לקמבודיה.
+  - ציטוט: „In 1970, while performing experiments that would win him the Nobel Prize, he shut down his lab for a week and joined demonstrators in Boston“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 14 · confirmed
+- **c45** לפי ה-Jewish Journal ב-2005, בולטימור כמעט איבד את פרס הנובל משום שסגר את מעבדתו במחאה על פלישת צבא ארה"ב לקמבודיה, ערב ניסוי פורץ דרך.
+  - ציטוט: „he almost lost out on his 1975 Nobel Prize, when, on the cusp of a breakthrough experiment, he shut down his laboratory to protest the U.S. Army’s invasion of Cambodia.“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · שורה 15 · confirmed
+- **c16** לפי פרס נובל, גילוי העברת המידע מ-RNA ל-DNA חייב לשנות את הכלל המקובל שמידע גנטי עובר רק בכיוון אחד.
+  - ציטוט: „The discovery that the information in RNA can be transferred to DNA meant that the generally accepted rule that genetic information was only transferred in one direction“
+  - [NobelPrize.org, David Baltimore facts](https://www.nobelprize.org/prizes/medicine/1975/baltimore/facts/) · שורה 25 · confirmed
+- **c10** לפי מכון קרולינסקה, מאז 1970 חלה התפתחות מואצת בידע על חומר גנטי מהסוג שבנגיפי RNA סרטניים.
+  - ציטוט: „Since 1970 there has been an explosive development of our knowledge concerning the occurrence of genetic material of the type found in RNA tumour viruses in nature.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 10 · confirmed
+- **c35** לפי אוניברסיטת רוקפלר, בתחילת שנות ה-80 שימש השעתוק ההפוך בזיהוי נגיף ה-HIV כגורם לאיידס.
+  - ציטוט: „In the early 1980s, reverse transcription was instrumental in the identification of human immunodeficiency virus as the cause of AIDS“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 6 · confirmed
+- **c34** לפי אוניברסיטת רוקפלר, בידוד רברס טרנסקריפטאז, שבולטימור היה חלוץ בו, משמש בטכנולוגיית DNA רקומביננטי.
+  - ציטוט: „The isolation of reverse transcriptases, pioneered by Dr. Baltimore, is also now used in recombinant DNA technology“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 6 · confirmed
+- **c33** לפי אוניברסיטת רוקפלר, בולטימור המשיך לפתח את מערכת הסיווג של בולטימור, המחלקת נגיפים לשבע קבוצות לפי סוג הגנום.
+  - ציטוט: „Dr. Baltimore went on to devise the Baltimore classification system, a taxonomy that classifies viruses into seven groups according to their genome type“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 5 · confirmed
+- **c37** לפי הלוס אנג'לס טיימס, גילוי הרברס טרנסקריפטאז התקבל בתחזיות מוגזמות שהמדע מצא סוף סוף תרופה לסרטן.
+  - ציטוט: „The discovery of reverse transcriptase was greeted with overheated predictions that science had at last found a cure for cancer.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 21 · confirmed
+- **c38** בולטימור ידע שעבודתו אינה מבשרת תרופה לסרטן.
+  - ציטוט: „Baltimore knew his work did not augur a cure for cancer“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 22 · confirmed
+- **c57** בולטימור סיפר שהעבודה על נגיף אבלסון הובילה לגילוי שהאונקופרוטאין שלו הוא קינאז טירוזין ספציפי, ולפיתוח התרופה גליבק.
+  - ציטוט: „This observation led to the development of Gleevec, one of the most successful anti-cancer drugs and the first small molecule to target the activity of an oncoprotein.“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 31 · confirmed
+- **c2** הפרס הוענק על גילויים הנוגעים ל"האינטראקציה בין נגיפים סרטניים לחומר הגנטי של התא".
+  - ציטוט: „the interaction between tumour viruses and the genetic material of the cell“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 5 · confirmed
+- **c13** לפי מכון קרולינסקה, דולבקו ועמיתיו הוכיחו שהחומר הגנטי של הנגיף משולב בחומר הגנטי של התאים שעברו התמרה.
+  - ציטוט: „This was finally conclusively proven by Dulbecco and coworkers who by the use of molecular biology techniques could show that the genetic material of the virus was built into the genetic material of the transformed cells.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 7 · confirmed
+- **c40** לפי הלוס אנג'לס טיימס, ב-1975 הוענק לבולטימור פרס נובל יחד עם הווארד טמין, שגילה את האנזים בערך באותו זמן.
+  - ציטוט: „Finally, in 1975, with Howard Temin, a friend and colleague who had discovered reverse transcriptase around the same time, Baltimore was awarded the Nobel Prize for physiology or medicine.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 23 · confirmed
+- **c4** לפי מכון קרולינסקה, ב-1975 התגלה כי הן נגיפי DNA והן נגיפי RNA יכולים לגרום להתמרה של תאים.
+  - ציטוט: „and also viruses containing a different type of genetic material, ribonucleic acid (RNA) could cause transformation.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 6 · confirmed
+- **c11** לפי מכון קרולינסקה ב-1975, לא הוכח שנגיפים גורמים לגידולים בבני אדם, מלבד נגיף היבלות.
+  - ציטוט: „Viruses causing tumours in man have not been demonstrated except in the case of wart virus.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 12 · confirmed
+- **c12** לפי מכון קרולינסקה ב-1975, נראה סביר שייתגלה קשר בין נגיפים להופעת גידולים חמורים יותר בבני אדם.
+  - ציטוט: „It appears likely however that viruses will be found to be involved in the appearance of at least certain tumours of a more serious nature in man.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 12 · confirmed
+- **c41** ב-1973 קיבל בולטימור פרופסורה מחקרית לכל החיים מאגודת הסרטן האמריקאית, ושנה אחר כך נבחר לאקדמיה הלאומית למדעים.
+  - ציטוט: „In 1973, he was awarded a lifetime research professorship by the American Cancer Society, and a year later was elected to the National Academy of Sciences“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 23 · confirmed
+- **c42** בגיל 37, בעקבות הפרס, הפך בולטימור לחכם מוכר בעיני הציבור.
+  - ציטוט: „he became, at the age of 37, a full-fledged savant.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 24 · confirmed
+- **c63** בולטימור קיבל את מדליית המדע הלאומית ב-1999 ואת פרס קרן וורן אלפרט ב-2000.
+  - ציטוט: „Besides the Nobel Prize, he received the National Medal of Science in 1999, and the Warren Alpert Foundation Prize in 2000.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 49 · confirmed
+- **c64** לפי הלוס אנג'לס טיימס, בולטימור פרסם יותר מ-700 מאמרים שנבדקו על ידי עמיתים.
+  - ציטוט: „He was the 1999 recipient of the National Medal of Science and published more than 700 peer-reviewed articles.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 49 · confirmed
+- **c65** נשיא קלטק תומאס רוזנבאום אמר שתרומתו של בולטימור כנגיפאי שינתה את הביולוגיה והרפואה.
+  - ציטוט: „contributions as a virologist, discerning fundamental mechanisms and applying those insights to immunology, to cancer, to AIDS, have transformed biology and medicine.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 10 · confirmed
+- **c62** בשנות ה-70 ארגן בולטימור כנס באסילומר כדי לתכנן מערכת רגולציה עצמית לניסויי שחבור גנים.
+  - ציטוט: „Baltimore organized a conference at Asilomar near Monterey to design a self-regulating system to monitor those experiments.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 28 · confirmed
+- **c50** לפי אוניברסיטת רוקפלר, בולטימור ייסד ב-1982 את מכון ווייטהד למחקר ביו-רפואי וכיהן כמנהלו.
+  - ציטוט: „in 1982 founded the Whitehead Institute for Biomedical Research, which he then served as director“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 8 · confirmed
+- **c51** לפי הלוס אנג'לס טיימס, ב-1984 נבחר בולטימור למנהל המייסד של מכון ווייטהד.
+  - ציטוט: „In 1984, Baltimore was chosen founding director of the new Whitehead Institute for Biomedical Research“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 30 · confirmed
+- **c52** לפי אוניברסיטת רוקפלר, בולטימור נכנס לנשיאות אוניברסיטת רוקפלר ב-1990 וחזר ל-MIT ב-1994.
+  - ציטוט: „He assumed the presidency of Rockefeller University in 1990 and continued as a member of the Rockefeller faculty after his presidential tenure, returning to MIT in 1994.“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 8 · confirmed
+- **c53** לפי אוניברסיטת רוקפלר, ב-1997 קיבל בולטימור את נשיאות קלטק ושירת עד 2006.
+  - ציטוט: „In 1997 he accepted the presidency of the California Institute of Technology, serving until 2006“
+  - [Rockefeller University, David Baltimore Nobel Prize page](https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/) · שורה 8 · confirmed
+- **c55** לפי הלוס אנג'לס טיימס, בשמונה שנות נשיאותו העלה בולטימור את פרופיל קלטק.
+  - ציטוט: „In his eight years as president, Baltimore raised the university’s profile“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 40 · confirmed
+- **c56** לפי הלוס אנג'לס טיימס, תחת הנהגתו גייס קלטק יותר מ-1.1 מיליארד דולר.
+  - ציטוט: „Under his leadership, Caltech raised more than $1.1 billion.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 40 · confirmed
+- **c54** לפי ה-Jewish Journal באוקטובר 2005, בולטימור כיהן תשע שנים כנשיא קלטק.
+  - ציטוט: „During his nine-year tenure as Caltech president, the 67-year old Baltimore translated many of his family’s principles into practice“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · שורה 13 · confirmed
+- **c66** ביוני 2005 קיבל בולטימור מענק של 13.9 מיליון דולר ממיזם Grand Challenges in Global Health בתמיכת קרן ביל ומלינדה גייטס.
+  - ציטוט: „In June, he received a $13.9 million grant by the Grand Challenges in Global Health initiative, supported by the Bill and Melinda Gates Foundation.“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · שורה 22 · confirmed
+- **c15** דיוויד בולטימור מת ב-6 בספטמבר 2025 בוודס הול, מסצ'וסטס.
+  - ציטוט: „Died: 6 September 2025, Woods Hole, MA, USA“
+  - [NobelPrize.org, David Baltimore facts](https://www.nobelprize.org/prizes/medicine/1975/baltimore/facts/) · שורה 19 · confirmed
+- **c59** בולטימור סיפר שעזב את נשיאות רוקפלר ב-1991 בגלל פרשת התנהלות פסולה של משתף פעולה.
+  - ציטוט: „I only stayed in that position through 1991 because a misconduct case against a collaborator of mine became a drag on my effectiveness.“
+  - [NobelPrize.org, David Baltimore biographical](https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/) · שורה 33 · confirmed
+- **c60** לפי הלוס אנג'לס טיימס, בולטימור נקשר לחשד לשערורייה אף שעבודתו עצמה מעולם לא הועמדה בספק.
+  - ציטוט: „The whiff of scandal was attached to Baltimore himself, even though his work was never questioned.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 35 · confirmed
+- **c61** לפי הלוס אנג'לס טיימס, אחרי ארבע חקירות פדרליות וחקירת חבר מושבעים, חברו של בולטימור ובולטימור עצמו נוקו.
+  - ציטוט: „Four federal investigations and a grand jury probe later, Baltimore’s colleague, and Baltimore himself, were exonerated.“
+  - [Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025](https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html) · שורה 37 · confirmed
+- **c7** לפי מכון קרולינסקה, ב-1970 הראו טמין ובולטימור בו-זמנית קיום אנזים ספציפי בחלקיקי נגיף RNA סרטני, המסוגל ליצור עותק DNA מ-RNA.
+  - ציטוט: „the major breakthrough occurred in 1970 when simultaneously Temin and also David Baltimore showed the occurrence of a specific enzyme in RNA tumour virus particles which could make a DNA copy from RNA“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · שורה 9 · confirmed
+- **c68** לפי אתר מכון ווייטהד, ב-1982 שיתף בולטימור פעולה עם הפילנתרופ אדווין ג'ק ווייטהד כדי להגות ולהשיק את המכון, והוא כיהן כמנהלו המייסד עד 1990.
+  - ציטוט: „In 1982, Baltimore partnered with philanthropist Edwin C.“
+  - [Whitehead Institute, Whitehead Institute remembers David Baltimore](https://wi.mit.edu/news/whitehead-institute-remembers-david-baltimore-its-founding-director-and-globally-revered) · שורה 4 · confirmed
+- **c-aud-20261127-3** מכון קרולינסקה (1975): לפי הדוגמה, מידע עובר בטבע רק מ-DNA ל-RNA ולא בכיוון ההפוך.
+  - ציטוט: „This dogma implied that information transfer in nature occurred only from DNA to RNA and not in the other direction.“
+  - [Nobel Assembly at Karolinska Institutet, press release 1975](https://www.nobelprize.org/prizes/medicine/1975/press-release/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** פרנסיס קריק, מנסח הדוגמה (לפי PLOS Biology): הוא מעולם לא טען שמעבר מ-RNA ל-DNA בלתי אפשרי.
+  - ציטוט: „rightly insisting that he had never argued that“
+  - [PLOS Biology, Matthew Cobb, '60 years ago, Francis Crick changed the logic of biology', 2017](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2003243) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי מכון קרולינסקה, ראוס הראה כבר לפני יותר מ-60 שנה שנגיפים יכולים לגרום לגידולים, במחקרי סרקומה בתרנגולות.
+  - ציטוט: „a sarcoma in the domestic fowl was transmissible to other fowl“
+  - [Journal of Experimental Medicine, '100 years of Rous sarcoma virus', 2011](https://rupress.org/jem/article/208/12/2351/41074/100-years-of-Rous-sarcoma-virus-100-years-of-Rous) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ב-1968 חזר ל-MIT, ונשאר שם עד 1990.
+  - ציטוט: „he returned to MIT as a member of its biology faculty, where he remained until 1990“
+  - [Whitehead Institute, Whitehead Institute remembers David Baltimore](https://wi.mit.edu/news/whitehead-institute-remembers-david-baltimore-its-founding-director-and-globally-revered) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי ה-Jewish Journal ב-2005, הוא ראה עצמו יהודי חילוני, שהשקפתו והישגיו נטועים בחינוכו היהודי המוקדם.
+  - ציטוט: „sees himself now as a secular Jew“
+  - [Jewish Journal, David Baltimore interview](https://jewishjournal.com/community/12058/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** תומאס רוזנבאום, שהיה אז נשיא קלטק, אמר שתרומתו של בולטימור כנגיפאי שינתה את הביולוגיה והרפואה.
+  - ציטוט: „He succeeds Thomas F. Rosenbaum.“
+  - [Caltech Alumni Association, 'Ray Jayawardhana Begins His Term as Caltech's 10th President', July 2026](https://www.alumni.caltech.edu/techer/news/ray-jayawardhana-begins-his-term-as-caltechs-10th-president/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-1** לפי AAI: ב-2000
+  - ציטוט: „Foreign member, French Academy of Sciences, 2000“
+  - [American Association of Immunologists, David Baltimore, Ph.D.](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/DavidBaltimore) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי ASU: ב-1987, יחד עם הבחירה לרויאל סוסייטי
+  - ציטוט: „In 1987, he was elected a foreign member of the Royal Society and French Academy of Science.“
+  - [Embryo Project Encyclopedia (ASU), David Baltimore (1938–2025)](https://embryo.asu.edu/pages/david-baltimore-1938) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Jewish Journal, David Baltimore interview · press · https://jewishjournal.com/community/12058/
+- **src2** NobelPrize.org, David Baltimore facts · official · https://www.nobelprize.org/prizes/medicine/1975/baltimore/facts/
+- **src3** NobelPrize.org, Nobel Prize in Physiology or Medicine 1975 · official · https://www.nobelprize.org/prizes/medicine/1975/summary
+- **src4** Nobel Assembly at Karolinska Institutet, press release 1975 · official · https://www.nobelprize.org/prizes/medicine/1975/press-release/
+- **src5** Baltimore D., Nature 226:1209-1211, 27.6.1970 · press · https://www.doi.org/10.1038/2261209A0
+- **src6** Obituary: David Baltimore, Nobel Prize-winning scientist and former Caltech president, dies at 87, 9.2025 · press · https://www.aol.com/news/david-baltimore-nobel-prize-winning-051207303.html
+- **src7** Rockefeller University, David Baltimore Nobel Prize page · organisation · https://www.rockefeller.edu/our-scientists/david-baltimore/2422-nobel-prize/
+- **src8** NobelPrize.org, David Baltimore biographical · official · https://www.nobelprize.org/prizes/medicine/1975/baltimore/biographical/
+- **src9** Whitehead Institute, Whitehead Institute remembers David Baltimore · organisation · https://wi.mit.edu/news/whitehead-institute-remembers-david-baltimore-its-founding-director-and-globally-revered
+- **src9002** PLOS Biology, Matthew Cobb, '60 years ago, Francis Crick changed the logic of biology', 2017 · press · https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2003243
+- **src9003** Journal of Experimental Medicine, '100 years of Rous sarcoma virus', 2011 · reference · https://rupress.org/jem/article/208/12/2351/41074/100-years-of-Rous-sarcoma-virus-100-years-of-Rous
+- **src9004** Caltech Alumni Association, 'Ray Jayawardhana Begins His Term as Caltech's 10th President', July 2026 · organisation · https://www.alumni.caltech.edu/techer/news/ray-jayawardhana-begins-his-term-as-caltechs-10th-president/
+- **src9005** American Association of Immunologists, David Baltimore, Ph.D. · organisation · https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/DavidBaltimore
+- **src9006** Embryo Project Encyclopedia (ASU), David Baltimore (1938–2025) · reference · https://embryo.asu.edu/pages/david-baltimore-1938
+
+## תמונות (28)
+
+- **m1** דיוויד בולטימור בתקריב, מרכיב משקפיים וחולצה תכולה, ומאחוריו מדפים מטושטשים של מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._David_Baltimore2_crop2.jpg · Wikimedia Commons · קרדיט: Bob Paz · רישיון: CC BY-SA 3.0
+- **m2** דיוויד בולטימור ב-2021 בצילום שחור-לבן: ראשו נשען על ידו והוא מביט למצלמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_in_2021_02.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m3** דיוויד בולטימור ב-2021 בתקריב שחור-לבן, ראשו נשען על כף ידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_in_2021_01.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m4** דיוויד בולטימור ב-2021 בקלטק, בז'קט כחול כהה וידיים שלובות, מחייך קלות.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_Caltech_by_c_michel_in_2021.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m5** דיוויד בולטימור בקלטק ב-2021 בצילום שחור-לבן, בחדר מעוצב בעץ, וידיו שלובות על החזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_07.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m6** דיוויד בולטימור בקלטק ב-2021, יושב בכורסה מרופדת בז'קט כהה ובשעון יד.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_06.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m7** דיוויד בולטימור בקלטק ב-2021 בדיוקן שחור-לבן על רקע כהה, וידיו שלובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_02.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m8** דיוויד בולטימור בקלטק ב-2021 בז'קט כחול כהה, ידיו שלובות והוא מחייך.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_08.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m9** דיוויד בולטימור בקלטק ב-2021, יושב בכורסה ליד מנורה בחדר מעוצב בעץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_10.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m10** דיוויד בולטימור בקלטק ב-2021, יושב בכורסה בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_04.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m14** דיוויד בולטימור בקלטק ב-2021 בצילום שחור-לבן על רקע לוחות עץ כהים, וידיו שלובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_at_Caltech_in_2021_A_09.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m20** דיוויד בולטימור, מזוקן ומרכיב משקפיים, משוחח עם שלושה גברים בחוץ ליד מבנה בקמפוס, 2006.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_2006.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m22** דיוויד בולטימור בחולצה תכולה, ומאחוריו מדפי מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._David_Baltimore1.jpg · Wikimedia Commons · קרדיט: Bob Paz · רישיון: CC BY-SA 3.0
+- **m23** דיוויד בולטימור יושב בחיוך לצד ראש עיריית בואנוס איירס מאוריסיו מקרי, 2 בנובמבר 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mauricio_Macri_estuvo_con_el_premio_Nobel_de_Medicina%2C_David_Baltimore_%288148189096%29.jpg · Wikimedia Commons · קרדיט: Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina · רישיון: CC BY 2.0
+- **m24** תרשים סיווג בולטימור של נגיפים לשבע קבוצות, עם דוגמה לנגיף בכל קבוצה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baltimore_Classification_with_examples.png · Wikimedia Commons · קרדיט: Graham Beards Olga V. Matveeva, Svetlana A. Shabalina ViralZone, SIB Swiss Institute of Bioinformatics: https://viralzon · רישיון: CC BY-SA 4.0
+- **m25** תרשים מחזורי החיים של ארבעה נגיפים בתא, ובהם HIV-1 שבו RNA נגיפי הופך ל-DNA.
+  - מקור: https://commons.wikimedia.org/wiki/File:Molecules-23-02475-g003.webp · Wikimedia Commons · קרדיט: Kunihiro Kaihatsu, Miyuki Yamabe, and Yasuhito Ebara · רישיון: CC BY 4.0
+- **m28** דיוקן שחור-לבן של הווארד טמין, מארכיון NIH.
+  - מקור: https://commons.wikimedia.org/wiki/File:Howard_Martin_Temin_2.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m33** כדורים כחולים של טרובדה, תרופה נגד HIV.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gilead_Truvada_for_HIV_PrEP_-_Blue_Pills_%2848610083847%29.jpg · Wikimedia Commons · קרדיט: Tony Webster from Minneapolis, Minnesota, United States · רישיון: CC BY-SA 2.0
+- **m34** הדמיית משטח של מבנה האנזים רברס טרנסקריפטאז של HIV, עם סליל חומצה גרעינית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reverse_transcriptase_1KLF.png · Wikimedia Commons · קרדיט: Thomas Splettstoesser (www.scistyle.com) · רישיון: CC BY-SA 3.0
+- **m35** מודל מבנה של רברס טרנסקריפטאז של HIV המחובר לדו-גדיל RNA:DNA.
+  - מקור: https://commons.wikimedia.org/wiki/File:1hys_hiv_RT_highlight_rnh.png · Wikimedia Commons · קרדיט: Opabinia regalis · רישיון: CC BY-SA 4.0
+- **m36** דיוויד בולטימור הצעיר, מזוקן ומרכיב משקפיים, בצילום שחור-לבן משנות ה-70.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Baltimore_NIH.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m37** דיוויד בולטימור בתקריב, מרכיב משקפיים וחולצה תכולה, ומאחוריו מדפי מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._David_Baltimore2.jpg · Wikimedia Commons · קרדיט: Bob Paz · רישיון: CC BY-SA 3.0
+- **m38** תרשים סיווג בולטימור של נגיפים: בקבוצה VI RNA של הנגיף הופך להיברידי DNA/RNA ואחר כך ל-DNA דו-גדילי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baltimore_Classification.png · Wikimedia Commons · קרדיט: Graham Beards (GrahamColm) at English Wikipedia · רישיון: Public domain
+- **m39** איור של מבנה נגיפים לפי קבוצות בולטימור, ובהם HIV-1 עם האנזים רברס טרנסקריפטאז בתוך החלקיק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Molecules-23-02475-g002.webp · Wikimedia Commons · קרדיט: Kunihiro Kaihatsu, Miyuki Yamabe, and Yasuhito Ebara · רישיון: CC BY 4.0
+- **m42** הווארד טמין בצילום סוכנות משנת 1975, השנה שבה זכה בפרס נובל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Howard_Martin_Temin_1975.jpg · Wikimedia Commons · קרדיט: Associated Press · רישיון: Public domain
+- **m44** רנאטו דולבקו, שחולק עם בולטימור את פרס נובל ב-1975, יושב ליד חלון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dulbecco_01.jpg · Wikimedia Commons · קרדיט: Gorup de Besanez · רישיון: CC BY-SA 4.0
+- **m46** רנאטו דולבקו לוחץ את ידו של מלך שוודיה בטקס פרס נובל, 1975.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dulbecco_premio_Nobel_per_la_medicina_1975.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m48** חצר בקמפוס המזרחי של MIT בסתיו, בצילום עדכני.
+  - מקור: https://commons.wikimedia.org/wiki/File:East_Campus_20261108.jpg · Wikimedia Commons · קרדיט: CantisWD40 · רישיון: CC0
+
+## סרטונים (5)
+
+- **m15** הרצאה של דיוויד בולטימור (קלטק) במסגרת iBiology, שבה הוא מתאר את רצף האירועים שהובילו לגילוי האנזים רברס טרנסקריפטאז. · https://www.youtube.com/watch?v=skC7XgkpAD8 · Science Communication Lab
+- **m16** סרט של קלטק על פרופ' דיוויד בולטימור, חתן פרס נובל לפיזיולוגיה או רפואה לשנת 1975. · https://www.youtube.com/watch?v=cKQ9iolhux4 · caltech
+- **m17** פריט של ynet בעברית על דיוויד בולטימור ופרס נובל 1975. · https://www.youtube.com/watch?v=10WJd7zDlpc · ynet
+- **m18** ראיון עם דיוויד בולטימור במסגרת סדרת חתני נובל של המרכז הבינלאומי למחקר בקיימברידג', ובו הוא מספר על חייו ועל קבלת הפרס. · https://www.youtube.com/watch?v=eqIRF-aHbUc · CCIR - Cambridge Centre for International Research
+- **m19** הרצאה של בולטימור (קלטק) במסגרת iBiology, מבוא לנגיפים ולנגיף ה-HIV. · https://www.youtube.com/watch?v=2o-t3vugqTc · Science Communication Lab
+
+## מחלוקות (2)
+
+- כמה שנים כיהן בולטימור כנשיא קלטק?
+  - ה-Jewish Journal, באוקטובר 2005: תשע שנים ‹c54›
+  - הלוס אנג'לס טיימס: שמונה שנים ‹c55›
+  - אוניברסיטת רוקפלר: מ-1997 עד 2006 ‹c53›
+- מתי נבחר בולטימור לחבר זר באקדמיה הצרפתית למדעים?
+  - לפי AAI: ב-2000 ‹c-aud-20261127-1›
+  - לפי ASU: ב-1987, יחד עם הבחירה לרויאל סוסייטי ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- לפי מכון קרולינסקה, טמין ובולטימור הראו את קיום האנזים בו-זמנית, והדף אינו יודע אם אחד מהם הקדים את השני
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): מתי הוקם מכון ווייטהד, ומה היה תפקידו של בולטימור בהקמתו? · https://wi.mit.edu/news/whitehead-institute-remembers-david-baltimore-its-founding-director-and-globally-revered
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://garfield.library.upenn.edu/classics1977/A1977DZ91100002.pdf
+- המקור לא נפתח בהורדה: https://www.microbe.tv/twiv/wp-content/uploads/sites/2/Temin_RT.pdf
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/David-Baltimore
+- המקור לא נפתח בהורדה: https://digital.archives.caltech.edu/collections/OralHistories/OH_Baltimore_D/
+- מחלוקת שנרשמה במחקר: הגילוי היה במקביל ובנפרד אצל בולטימור ואצל הווארד טמין (עם סאטושי מיזוטאני), ופורסם באותו גיליון של Nature. לכן יש מחלוקת על מי נחשב לראשון.
+- מחלוקת שנרשמה במחקר: בולטימור מכונה "אמריקאי" ולא ישראלי. הקשר היהודי נשען על מוצאו המשפחתי, והוא עזב את קיום המצוות בבר מצווה.
+- מחלוקת שנרשמה במחקר: שם המאמר מופיע בכמה נוסחים, והתאריך המדויק של פרסום הגיליון (27.6.1970) כדאי לאמת במאמר עצמו.

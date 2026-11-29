@@ -1,0 +1,291 @@
+# דף מידע: יוסף בן מתתיהו, מפקד הגליל במרד, כתב את "מלחמת היהודים": עדות ראייה למרד ברומא
+
+`josephus-jewish-war` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c1** לפי World History Encyclopedia, יוסף בן מתתיהו (36–100 לספירה) נולד בשם יוסף בן מתיתיהו והיה היסטוריון יהודי בן המאה הראשונה לספירה.
+  - ציטוט: „Titus Flavius Josephus (36-100 CE), was born Yosef ben Matityahu and became a 1st-century CE Jewish historian.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 2 · confirmed
+- **c2** לפי אגודת הארכיאולוגיה המקראית, יוספוס פלביוס היה היסטוריון יהודי מהמאה הראשונה שהיה מעורב אישית במרד הגדול ברומא.
+  - ציטוט: „Flavius Josephus was a first-century Jewish historian personally involved in the Great Jewish Revolt against Rome.“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 6 · confirmed
+- **c3** לפי האנציקלופדיה יודאיקה, יוספוס נולד בירושלים למשפחה כהנית אצילית ממשמרת יהויריב, ודרך אמו היה קרוב למשפחת החשמונאים.
+  - ציטוט: „Born in Jerusalem into an aristocratic priestly family belonging to the mishmeret of Jehoiarib, through his mother Josephus was related to the Hasmonean dynasty.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 9 · confirmed
+- **c12** לפי האנציקלופדיה הקתולית (1910), המרד פרץ ב-66 לספירה, כשהיהודים הוּנעו לפעולה בשל מצבם כעבדים ופגיעה ברגשותיהם הדתיים.
+  - ציטוט: „the rebellion of his countrymen, goaded into activity by their enslaved condition and outraged religious sentiments“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · שורה 12 · confirmed
+- **c13** לפי יודאיקה, עם פרוץ המרד ב-66 לספירה מונה יוספוס למפקד הגליל, שהייתה כנראה המשימה הצבאית החשובה ביותר בשלב הראשון של המלחמה.
+  - ציטוט: „At the outbreak of the Jewish War (66 c.e.), Josephus was appointed commander of Galilee, which was probably the most important military assignment during the first stage of the war.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 11 · confirmed
+- **c17** לפי יודאיקה, יוספוס הטיל גורלות בערמה, הצליח להישאר אחד משני האחרונים בחיים, שכנע את חברו לצאת עמו ונכנע לרומאים.
+  - ציטוט: „Josephus artfully cast the lots, deceitfully managing to be one of the two last men left alive and then persuaded his companion to go out with him and surrender to the Romans.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 12 · confirmed
+- **c65** לפי World History Encyclopedia, אחרי המלחמה גר יוספוס ברומא בבית שהיה שייך לאספסיאנוס ואימץ את שמו, ושם הייתה לו גישה לארכיונים רומיים.
+  - ציטוט: „After the war, he was rewarded for his service by moving to a former house of Vespasian (Titus Flavius Vespasianus) in Rome and adopted his name along with his patronage.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 10 · confirmed
+- **c34** לפי אנציקלופדיה.קום, יוספוס כתב את מלחמת היהודים בעת שנהנה מחסות קיסרית ברומא בסוף שנות ה-70.
+  - ציטוט: „Josephus wrote The Jewish War while under imperial patronage in Rome in the late 70s.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 115 · confirmed
+- **c35** לפי אגודת הארכיאולוגיה המקראית, יוספוס כתב את מלחמת היהודים בשנות ה-70 המאוחרות בהסתמך על ניסיונו האישי ועל דיווחים ממקור ראשון.
+  - ציטוט: „Drawing on his own experience and firsthand reports, Josephus wrote Jewish War in the late 70s.“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 9 · confirmed
+- **c50** לפי World History Encyclopedia, הספר נותר התיאור העכשווי היחיד של עד ראייה למרד.
+  - ציטוט: „this book remains the only contemporary, eyewitness account of the revolt.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 12 · confirmed
+- **c38** לפי אנציקלופדיה.קום, הספר פורסם תחילה בארמית ואחר כך בתרגום ליוונית בשנים 75–79 לספירה.
+  - ציטוט: „published first in Aramaic and then in Greek translation in 75–79 ce.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 7 · confirmed
+- **c41** לפי יודאיקה, הגרסה היוונית שנשתמרה עובדה מהיצירה הארמית וחולקה לשבעה ספרים בידי המחבר עצמו.
+  - ציטוט: „The extant Greek version, which was adapted by Josephus from the Aramaic work, was divided into seven books by the author himself.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 30 · confirmed
+- **c61** לפי אגודת הארכיאולוגיה המקראית, כתבי יוספוס נשמרו בידי הכנסייה הנוצרית ותורגמו ללטינית ולשפות אחרות.
+  - ציטוט: „Josephus’s work was preserved by the Christian church. It circulated in original Greek versions and in Latin translations“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 15 · confirmed
+- **c36** לפי אוניברסיטת בוסטון, המרד היהודי נמשך מ-66 עד 74 לספירה, ויצירתו של יוספוס פורסמה ב-75 לספירה.
+  - ציטוט: „The Jewish rebellion had lasted from 66CE to 74CE, and Josephus's work was published in 75CE.“
+  - [Boston University, Michael Zank: Josephus Flavius, The War of the Jews](https://www.bu.edu/mzank/Jerusalem/tx/JosephusWar.htm) · שורה 2 · confirmed
+- **c4** לפי אנציקלופדיה.קום, יוספוס מספר באוטוביוגרפיה שלו שנולד בירושלים ב-36–37 לספירה, בשנה הראשונה למלכות קליגולה.
+  - ציטוט: „he tells us that he was born in Jerusalem in 36–37 ce, the first year of Gaius Caligula’s reign“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 14 · confirmed
+- **c5** לפי אגודת הארכיאולוגיה המקראית, יוספוס נולד בשם יוסף בן מתתיהו ב-37 או ב-38 לספירה למשפחה כהנית אצילית בירושלים.
+  - ציטוט: „Josephus was born Yosef ben Mattityahu in 37 or 38 CE. He came from an aristocratic, priestly family in Jerusalem“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 7 · confirmed
+- **c6** לפי האנציקלופדיה הקתולית (1910), יוספוס היה היסטוריון יהודי שנולד בירושלים בשנת 37 לספירה ונפטר בסביבות שנת 101.
+  - ציטוט: „Jewish historian, born A.D. 37, at Jerusalem; died about 101.“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · שורה 11 · confirmed
+- **c7** לפי יודאיקה, ב-64 לספירה, בגיל 26, נשלח יוספוס לרומא כדי להשיג את שחרורם של כהנים שנתפסו והובאו לרומא בידי הפרוקורטור פליקס.
+  - ציטוט: „In 64 c.e., at the age of 26, Josephus was sent on a mission to Rome to secure the release of some priests who had been seized and delivered to Rome by the procurator“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 9 · confirmed
+- **c8** לפי יודאיקה, בעזרת השחקן היהודי אליטורוס הגיע יוספוס אל הקיסרית פופיאה סבינה, והמשימה הצליחה והכהנים שוחררו.
+  - ציטוט: „With the help of the Jewish actor Aliturus he obtained an introduction to the empress *Poppaea Sabina; his efforts were crowned with success and the priests were released.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 9 · confirmed
+- **c10** לפי אנציקלופדיה.קום, בספר מלחמת היהודים יוספוס רואה בחוסר הרגישות וחוסר היכולת של הרומאים את הגורמים המיידיים למרד היהודי.
+  - ציטוט: „Roman insensitivity and incompetence were the immediate causes of the Jewish revolt“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 93 · confirmed
+- **c9** לפי אנציקלופדיה.קום, יוספוס מתאר את הפרוקורטור אלבינוס (62–64 לספירה) כמי ש"לא היתה צורת רשעות שהוא נמנע מלנקוט בה".
+  - ציטוט: „Of the procurator Albinus (62–64 ce), Josephus writes that “there was no form of villainy which he omitted to practice”“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 32 · confirmed
+- **c11** לפי אנציקלופדיה.קום, אחד המעשים הראשונים של המורדים עם השתלטותם על ירושלים היה שריפת הארכיונים שבהם נשמרו רישומי החובות.
+  - ציטוט: „One of the first acts of the rebels upon their seizure of Jerusalem was burning the archives where the records of debts were stored“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 93 · confirmed
+- **c43** לפי אוניברסיטת בוסטון, יוספוס היה בן האצולה היהודית ופיקד על כוחות קו ההגנה הראשון בגליל, שהיו מהראשונים להיכנע.
+  - ציטוט: „The author himself was a member of the Jewish aristocracy who had commanded the troops that constituted the first line of defense in the Galilee and were among the first to surrender.“
+  - [Boston University, Michael Zank: Josephus Flavius, The War of the Jews](https://www.bu.edu/mzank/Jerusalem/tx/JosephusWar.htm) · שורה 2 · confirmed
+- **c14** לפי יודאיקה, בגליל פרצו עימותים בין יוספוס לבין יוחנן מגוש חלב ותומכיו הגלילים, והמחלוקת נמשכה עד בוא אספסיאנוס באביב 67.
+  - ציטוט: „Because of this there was continuous strife, and clashes took place between Josephus and John and his Galilean supporters.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 12 · confirmed
+- **c15** לפי יודאיקה, הקרב המכריע התרחש סביב יודפת, שאליה נסוג יוספוס והיא עמדה בפני הרומאים שישה שבועות.
+  - ציטוט: „The decisive battle took place around the city of Jotapata, to which Josephus had retired and which resisted for six weeks.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 12 · confirmed
+- **c16** לפי World History Encyclopedia, יוספוס ועוד 40 איש נלכדו במערה במצור על יודפת.
+  - ציטוט: „He and 40 others were trapped in a cave.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 6 · confirmed
+- **c18** לפי האנציקלופדיה הקתולית (1910), לפי הנוסח שלה יוספוס ניצל מהטבח בהסתתרו בבור מים נסתר, ויצא רק לאחר שהובטח לו שחייו יינצלו.
+  - ציטוט: „Josephus escaped the massacre by hiding in an inaccessible cistern, and emerged only after receiving an assurance that his life would be spared.“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · שורה 12 · confirmed
+- **c20** לפי World History Encyclopedia, בעודו ממתין להוצאה להורג ניבא יוספוס לאספסיאנוס שיהפוך לקיסר רומא הבא.
+  - ציטוט: „While awaiting execution, he reminded Vespasian that all Jews had the gift of prophecy and predicted that Vespasian would become the next emperor of Rome.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 6 · confirmed
+- **c21** לפי יודאיקה, יוספוס הוחזק כשבוי במחנה הרומי למשך מערכת אספסיאנוס, עד שהגיעה הידיעה על מות נרון ב-68 לספירה.
+  - ציטוט: „Josephus was held prisoner in the Roman camp for the duration of Vespasian's campaign until the news was received of Nero's death (68 c.e.).“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 14 · confirmed
+- **c23** לפי World History Encyclopedia, במהלך המצור התחנן יוספוס בפני הקנאים ששלטו במתחם המקדש ובעיר להיכנע.
+  - ציטוט: „During the siege, Josephus pleaded with the Zealots who had taken over the Temple complex and the city to surrender.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 8 · confirmed
+- **c24** לפי יודאיקה, מעמדו של יוספוס במחנה הרומי לא היה מעורר קנאה: הרומאים חשדו בו שהוא מרגל, ורק חסותו של טיטוס הצילה אותו מהריגה.
+  - ציטוט: „Nor was his position an enviable one in the Roman camp, for the Romans suspected him of being a spy and would have killed him had he not enjoyed Titus' protection.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 19 · confirmed
+- **c25** לפי World History Encyclopedia, ב-70 לספירה פרץ הצבא הרומי, ומתחם המקדש ועיקר חלקי העיר נהרסו.
+  - ציטוט: „In 70 CE, the Roman army broke through, and the Temple complex was destroyed as well as the main parts of the city.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 8 · confirmed
+- **c28** לפי אנציקלופדיה.קום, בית המקדש נבזז ונשרף ב-30 באוגוסט 70.
+  - ציטוט: „The Temple was looted and burned on August 30, 70.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 100 · confirmed
+- **c29** לפי World History Encyclopedia, יוספוס טען שטיטוס לא התכוון להרוס את בית המקדש, אלא שהשריפה פרצה בטעות בידי אחד החיילים.
+  - ציטוט: „Josephus claimed that Titus never intended to destroy the Temple, but that it was the result of a fire started by accident by one of the soldiers.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 8 · confirmed
+- **c26** לפי אנציקלופדיה.קום, יוספוס מדווח על 97,000 שבויים ועל 1.1 מיליון נפגעים במלחמה.
+  - ציטוט: „Josephus reports 97,000 prisoners and 1.1 million casualties of the war.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 101 · confirmed
+- **c27** לפי אנציקלופדיה.קום, מהמעמדות הנמוכים בלבד נספו 600,000 איש בגלל הקשיים שהמצור הביא על ירושלים, שהחמירו בידי המורדים.
+  - ציטוט: „Of the lower classes alone, 600,000 people perished as a result of the hardship that the siege brought upon Jerusalem, which was exacerbated by the rebels.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 99 · confirmed
+- **c30** לפי יודאיקה, יוספוס התיישב ברומא וקיבל מהקיסר אזרחות רומית וקצבה, ואף הורשה לגור בארמונו.
+  - ציטוט: „Josephus left to settle in Rome where he was granted Roman citizenship and a pension by the emperor, who allowed him to live in his palace.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 21 · confirmed
+- **c31** לפי אנציקלופדיה.קום, אספסיאנוס העניק ליוספוס בבואו לרומא דיור, אזרחות רומית, קצבה וחלקת אדמה נוספת ביהודה.
+  - ציטוט: „Vespasian gave Josephus lodging, Roman citizenship, a pension, and another tract of land in Judaea.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 115 · confirmed
+- **c63** לפי האנציקלופדיה הקתולית (1910), הוא קיבל אזרחות רומית, קצבה שנתית וקרקעות ביהודה, וקיסרים רבים הרעיפו עליו אותות כבוד.
+  - ציטוט: „he accepted the privilege of Roman citizenship in recognition of his services, and was granted a yearly stipend and also lands in Judea.“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · שורה 13 · confirmed
+- **c64** לפי ספריא, הספר מלחמת היהודים הוא דיווח היסטורי על המלחמה נגד הרומאים, שנכתב בידי ההיסטוריון היהודי-רומי יוסף בן מתתיהו.
+  - ציטוט: „דיווח היסטורי של מלחמת היהודים נגד הרומאים, נכתב על ידי ההיסטוריון היהודי-רומי יוסף בן מתתיהו, הידוע גם בכינויו יוספוס פלביוס.“
+  - [Sefaria: The War of the Jews](https://www.sefaria.org/The_War_of_the_Jews?tab=contents) · שורה 56 · confirmed
+- **c48** לפי יודאיקה, חלק גדול מהיצירה נובע מהתבוננותו האישית של המחבר.
+  - ציטוט: „Much of The Jewish War derives from the author's personal observation.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 34 · confirmed
+- **c39** לפי אגודת הארכיאולוגיה המקראית, יוספוס עצמו אומר במלחמת היהודים (1.3) שהיצירה תורגמה מגרסה קודמת בשפת אמו, ארמית.
+  - ציטוט: „In Jewish War (1.3), he explicitly says the work was translated from an earlier version composed in his vernacular (i.e., Aramaic).“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 13 · confirmed
+- **c40** לפי אגודת הארכיאולוגיה המקראית, הגרסה הארמית הקודמת נשלחה ליהודי מסופוטמיה כדי להניאם ממרד ברומא, ורק הגרסה היוונית שרדה.
+  - ציטוט: „An earlier version of the tragic history, in Josephus’s native Aramaic, was sent to the Jews of Mesopotamia to dissuade them from revolting against Rome“
+  - [Biblical Archaeology Society: The Histories of Flavius Josephus](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/) · שורה 9 · confirmed
+- **c37** לפי אנציקלופדיה.קום, המלחמה הסתיימה ב-73 ולמרד היו השלכות ברחבי האימפריה הרומית.
+  - ציטוט: „The war ended thus in 73. There were repercussions of the revolt throughout the Roman Empire.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 104 · confirmed
+- **c42** לפי אוניברסיטת בוסטון, קהל היעד של היצירה הוא רומי, והיא באה להסביר כיצד התאפשר חורבן בית המקדש.
+  - ציטוט: „His intended audience is Roman. The work means to explain how it was possible for the Temple of God to be destroyed.“
+  - [Boston University, Michael Zank: Josephus Flavius, The War of the Jews](https://www.bu.edu/mzank/Jerusalem/tx/JosephusWar.htm) · שורה 2 · confirmed
+- **c52** לפי World History Encyclopedia, הספר בא להראות את עוצמתה הבלתי מנוצחת של רומא ואולי להניא קהילות יהודיות אחרות ממרד.
+  - ציטוט: „It detailed the invincibility of the might of Rome, perhaps to discourage other Jewish communities in the Empire from rebellion.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 14 · confirmed
+- **c53** לפי World History Encyclopedia, הספר שימש גם כאפולוגיה לקהל רומי: למרות הקנאים הקיצוניים, רוב היהודים היו נתינים נאמנים של רומא.
+  - ציטוט: „It provided an apologia (an explanation) to a Roman audience that despite the fanatical Zealots, most Jews were loyal subjects of Rome.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 15 · confirmed
+- **c51** לפי World History Encyclopedia, יוספוס הטיל את עיקר האשמה לאסון על הקנאים, והזכיר גם נציבים רומיים מושחתים בשנות ה-50 וה-60.
+  - ציטוט: „These included both details of corrupt Roman governors during the 50s and the 60s CE, as well as the fanatical views of the Zealot party.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 12 · confirmed
+- **c45** לפי יודאיקה, בהקדמה הצהיר יוספוס שתיאר את המלחמה ללא הטיה.
+  - ציטוט: „In his introduction the author declares that he has described the war without bias.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 32 · confirmed
+- **c57** לפי אנציקלופדיה.קום, יוספוס טוען שהיסטוריונים אחרים סילפו את העובדות מתוך חנופה לרומאים או שנאה ליהודים.
+  - ציטוט: „either from flattery of the Romans, or from hatred of the Jews, mis-represented the facts“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 107 · confirmed
+- **c58** לפי אנציקלופדיה.קום, למרות ההשפלות שבאו אחרי המלחמה, יוספוס מתייצב גאה כמגן על שמם של היהודים.
+  - ציטוט: „Despite these humiliations, Josephus stands tall as a protector of the reputation of the Jews.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 116 · confirmed
+- **c59** לפי אנציקלופדיה.קום, הספרות הרבנית משנת 70 עד 640 לספירה אינה מקדישה כל תשומת לב ליוספוס, והקהילות היהודיות לא שימרו את כתביו.
+  - ציטוט: „The enormous corpus of rabbinic literature produced between 70 and 640 ce pays absolutely no attention to him or to his style of historiography“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 112 · confirmed
+- **c60** לפי אנציקלופדיה.קום, הנוצרים הם שהשכילו לשמר את כתבי יוספוס.
+  - ציטוט: „It was, rather, the Christians who preserved Josephus, and they did so on account of a forged half-sentence in his work.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 126 · confirmed
+- **c62** לפי יודאיקה, יצירתו היא המקור היחיד ששרד, ובלעדיה היה ידוע מעט על תולדות בית שני.
+  - ציטוט: „his work is the only surviving source and without it little would have been known of the history of the Second Temple“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 79 · confirmed
+- **c33** לפי ספרייה יהודית וירטואלית (יודאיקה), יש דעות מנוגדות על יוספוס: יש הרואים בו בוגד שערק לאויב ועיוות עובדות כדי להצדיק את הרומאים.
+  - ציטוט: „By some he is regarded as a traitor who, deserting his people in their hour of need, defected to the enemy, and acting as the apologist of the Romans, distorted the facts.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 75 · confirmed
+- **c32** לפי יודאיקה, יהודים בתוך רומא ומחוצה לה בזו לו ושנאו אותו בשל עברו וניסו לפגוע בו בכל הזדמנות.
+  - ציטוט: „Both in and outside Rome, they despised and hated him for his past and tried to harm him at every turn.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 21 · confirmed
+- **c19** לפי אנציקלופדיה.קום, יוספוס עצמו מתאר את כניעתו ביודפת בפירוט, ותיאורו נשא ביקורת מצד היסטוריונים יהודים קדומים אחרים.
+  - ציטוט: „This explanation of his behavior, which was denounced by some other ancient Jewish historians, makes it difficult to evaluate his recounting of a similar incident“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 108 · confirmed
+- **c44** לפי יודאיקה, ההחלטה של יוספוס להיות ההיסטוריון של המלחמה נבעה כנראה מכך שהיה כפוף לרצון הקיסר, והיסטוריה זו הייתה כנראה המחיר תמורת החירות והרכוש שקיבל.
+  - ציטוט: „His history was probably the price exacted by the emperor in return for the grant of freedom and property.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 26 · confirmed
+- **c46** לפי יודאיקה, מעשיו המגונים של יוספוס עצמו מוסתרים או מוסתים, ואין רמז לחוסר כשירותו בשדה הקרב.
+  - ציטוט: „His own reprehensible actions are shrouded in obscurity or completely evaded.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 32 · confirmed
+- **c47** לפי יודאיקה, הליקויים מפחיתים מערך היצירה כהיסטוריה, ויש להתייחס אליה בזהירות רבה.
+  - ציטוט: „These defects naturally diminish the value of Josephus' work as history and in this respect it must be treated with considerable caution.“
+  - [Encyclopedia.com: Josephus Flavius](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius) · שורה 34 · confirmed
+- **c49** לפי האנציקלופדיה הקתולית (1910), סיפורו של יוספוס על אירועי הלחימה אמין, אך תיאור מעשיו שלו מוכתם בהאדרה עצמית.
+  - ציטוט: „While his story of warlike events is reliable, the account of his own doings is strongly tinctured with foolish self-adulation.“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · שורה 14 · confirmed
+- **c54** לפי World History Encyclopedia, סיפור מצדה שנוי במחלוקת בין החוקרים משום שיוספוס לא היה בו עד ראייה.
+  - ציטוט: „The story of Masada remains controversial among scholars because in this case, Josephus was not an eyewitness.“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · שורה 18 · confirmed
+- **c56** לפי אנציקלופדיה.קום, לפי יוספוס רק שתי נשים וחמישה ילדים, שהסתתרו בתעלת מים, שרדו את מצדה.
+  - ציטוט: „Only two women and five children, hiding in the aqueduct, survived (to tell the tale to Josephus).“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 103 · confirmed
+- **c55** לפי אנציקלופדיה.קום, הממצאים הארכיאולוגיים במצדה אינם תומכים באופן מלא בתיאורו של יוספוס.
+  - ציטוט: „The historical problem is further complicated by the archaeological remains found at Masada, which do not fully support Josephus’s account.“
+  - [Encyclopedia.com: The Jewish War](https://www.encyclopedia.com/arts/culture-magazines/jewish-war) · שורה 108 · confirmed
+- **c-aud-20261128-2** הוא נשאר שבוי במחנה הרומי גם אחרי שהגיעה הידיעה על מות נרון ב-68 לספירה, ושוחרר רק ב-69.
+  - ציטוט: „it was only in the year 69, after he had actually become emperor, that he restored to Josephus his liberty“
+  - [Catholic Encyclopedia: Josephus Flavius](https://www.newadvent.org/cathen/08522a.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי יודאיקה, בלי כתבי יוספוס היה ידוע מעט על תולדות בית שני.
+  - ציטוט: „his work is the only surviving source and without it little would have been known of the history of the Second Temple“
+  - [Encyclopaedia Judaica, Josephus Flavius, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0011_0_10345.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** World History Encyclopedia (לפי גרסת יוספוס): מיד אחרי שנשבה ביודפת, בזמן שחיכה להוצאה להורג
+  - ציטוט: „While awaiting execution, he reminded Vespasian that all Jews had the gift of prophecy“
+  - [World History Encyclopedia: Flavius Josephus](https://www.worldhistory.org/Flavius_Josephus/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה יודאיקה: זו המצאה; ה'נבואה' נאמרה רק ב-69, בין מות גלבה להכרזה על אספסיאנוס כקיסר
+  - ציטוט: „The primary fabrication was that the "prophecy" was not made by Josephus when he appeared as a captive before Vespasian“
+  - [Encyclopaedia Judaica, Josephus Flavius, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0011_0_10345.html) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** World History Encyclopedia: Flavius Josephus · reference · https://www.worldhistory.org/Flavius_Josephus/
+- **src2** Biblical Archaeology Society: The Histories of Flavius Josephus · press · https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/the-histories-of-flavius-josephus/
+- **src3** Encyclopedia.com: Josephus Flavius · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/josephus-flavius
+- **src4** Catholic Encyclopedia: Josephus Flavius · reference · https://www.newadvent.org/cathen/08522a.htm
+- **src5** Encyclopedia.com: The Jewish War · reference · https://www.encyclopedia.com/arts/culture-magazines/jewish-war
+- **src6** Boston University, Michael Zank: Josephus Flavius, The War of the Jews · reference · https://www.bu.edu/mzank/Jerusalem/tx/JosephusWar.htm
+- **src7** Sefaria: The War of the Jews · reference · https://www.sefaria.org/The_War_of_the_Jews?tab=contents
+- **src9003** Encyclopaedia Judaica, Josephus Flavius, Jewish Virtual Library · reference · https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0011_0_10345.html
+
+## תמונות (10)
+
+- **m1** תחריט דיוקן של פלביוס יוספוס: זקן חבוש מצנפת, מחזיק מגילה, ומתחתיו כיתוב בהולנדית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Flavius_Josephus%2C_RP-P-1906-2507.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m2** תחריט רומנטי של פלביוס יוספוס, שהודפס בתרגום כתביו מאת ויליאם ויסטון: איש זקן עם מצנפת מעוטרת ושולי פרווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Josephus.jpg · Wikimedia Commons · קרדיט: William Whiston (originally uploaded by The Man in Question on en.wikipedia.org) · רישיון: Public domain
+- **m3** תחריט דיוקן של פלביוס יוספוס מאת ג'ון סרטיין, על פי רישום מקורי: גבר מזוקן חבוש מצנפת לבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joseph%2C_son_of_Gorian%2C_called_Flavius_Josephus_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Scan by NYPL · רישיון: Public domain
+- **m4** תחריט דיוקן של פלביוס יוספוס בתוך מסגרת סגלגלה, ומתחתיו הכיתוב FLAVIUS JOSEPHUS.
+  - מקור: https://commons.wikimedia.org/wiki/File:Josephus_Flavius_%2837_-_um_100%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m5** תחריט דיוקן של יוסף בן גוריון, הנקרא פלביוס יוספוס, מאת ג'ון סרטיין (1880): גבר מזוקן עם מצנפת וצווארון פרווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joseph%2C_son_of_Gorian%2C_called_Flavius_Josephus_%28NYPL_Hades-255854-430875%29_%28cropped%29.tiff · Wikimedia Commons · קרדיט: Scan by NYPL · רישיון: Public domain
+- **m6** פסל ראש שיש של גבר צעיר בפרופיל. לפי תיאור ויקישיתוף הפסל נסרק מעותק של "מלחמת היהודים" משנת 1888.
+  - מקור: https://commons.wikimedia.org/wiki/File:Josephusbust.jpg · Wikimedia Commons · קרדיט: Unknown artistUnknown artist · רישיון: Public domain
+- **m7** תחריט הולנדי מהמאה ה-18 של פלביוס יוספוס: זקן מזוקן חבוש מצנפת בתוך מסגרת סגלגלה, ומתחתיו מסגרת ריקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Flavius_Josephus%2C_RP-P-1906-2505.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m8** עמוד מספר ובו תחריט דיוקן של יוסף בן גוריון, הנקרא פלביוס יוספוס, מאת ג'ון סרטיין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joseph%2C_son_of_Gorian%2C_caled_Flavius_Josephus_%28NYPL_Hades-255854-430875%29.tiff · Wikimedia Commons · קרדיט: Scan by NYPL · רישיון: Public domain
+- **m9** תחריט של פלביוס יוספוס מאת יעקב הוברקן, משנת 1780: זקן מזוקן חבוש מצנפת, ומתחתיו שיר בהולנדית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portret_van_Flavius_Josephus_Joseph_%28titel_op_object%29%2C_RP-P-1906-2506.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m10** עמוד השער של התרגום האנגלי של כתבי יוספוס מאת תומאס לודג', לונדון 1602.
+  - מקור: https://commons.wikimedia.org/wiki/File:Josephus_flavius%2C_english_1602.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m11** תיאורו של יוסף בן מתתיהו בספרו על ימי המרד, המצור על ירושלים והרעב בעיר. · https://www.youtube.com/watch?v=eySTFghlIPM · NatiHistory
+- **m12** פרק בהסכת "בין הקורות" של יד יצחק בן-צבי: ד"ר יניב מזומן מארח את פרופ' דניאל שוורץ לשיחה על חייו של יוסף בן מתתיהו. · https://www.youtube.com/watch?v=lZhfCwJdpbE · יד יצחק בן-צבי
+- **m13** שיעור ראשון על ספר "מלחמת היהודים": מי היה המחבר, מתי ולמה נכתב הספר ולמי, ומה מבנהו. · https://www.youtube.com/watch?v=DohkGfX319s · מיכ מיכ
+- **m14** סרט תיעודי על המרד היהודי ברומא, כפי שתועד בידי יוסף בן מתתיהו. · https://www.youtube.com/watch?v=dWpPDwEKWkM · Get.factual
+- **m15** סרט של מכון מגלי"ם על הדילמה של יוסף בן מתתיהו, ההיסטוריון שדמותו שנויה במחלוקת. · https://www.youtube.com/watch?v=IBf315NOdXM · Megalim Institute | מכון מגלי"ם
+
+## מחלוקות (5)
+
+- באיזו שנה נולד יוסף בן מתתיהו?
+  - לפי אגודת הארכיאולוגיה המקראית, הוא נולד ב-37 או ב-38 לספירה ‹c5›
+  - לפי האנציקלופדיה הקתולית (1910), הוא נולד ב-37 לספירה ‹c6›
+  - לפי World History Encyclopedia, הוא חי בשנים 36–100 לספירה ‹c1›
+- באיזו שנה הסתיימה המלחמה?
+  - לפי אוניברסיטת בוסטון, המרד נמשך מ-66 עד 74 לספירה ‹c36›
+  - לפי אנציקלופדיה.קום, המלחמה הסתיימה ב-73, ולמרד היו השלכות ברחבי האימפריה הרומית ‹c37›
+- מתי נכתב ופורסם הספר?
+  - לפי אוניברסיטת בוסטון, היצירה פורסמה ב-75 לספירה ‹c36›
+  - לפי אנציקלופדיה.קום, הספר פורסם תחילה בארמית ואחר כך בתרגום ליוונית, בשנים 75–79 לספירה ‹c38›
+  - לפי אנציקלופדיה.קום ואגודת הארכיאולוגיה המקראית, הוא נכתב בסוף שנות ה-70 ‹c34, c35›
+- היכן הסתתר יוספוס ביודפת?
+  - לפי World History Encyclopedia, הוא ועוד 40 איש נלכדו במערה ‹c16›
+  - לפי האנציקלופדיה הקתולית (1910), הוא הסתתר בבור מים נסתר ויצא רק אחרי שהובטח לו שחייו יינצלו ‹c18›
+- מתי ניבא יוספוס לאספסיאנוס שיהיה קיסר?
+  - World History Encyclopedia (לפי גרסת יוספוס): מיד אחרי שנשבה ביודפת, בזמן שחיכה להוצאה להורג ‹c-aud-20261128-1›
+  - האנציקלופדיה יודאיקה: זו המצאה; ה'נבואה' נאמרה רק ב-69, בין מות גלבה להכרזה על אספסיאנוס כקיסר ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- מה בדיוק היה כתוב בגרסה הארמית אינו ידוע, כי רק הגרסה היוונית שרדה
+- לפי אנציקלופדיה.קום ולפי אגודת הארכיאולוגיה המקראית, יוספוס כתב את מלחמת היהודים בסוף שנות ה-70.
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 1 official/court/press/book sources
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/יוסף_בן_מתתיהו
+- מחלוקת שנרשמה במחקר: התאריך המדויק של כתיבת הספר: רוב המקורות אומרים בסביבות 75 לספירה, ויש הטוענים לתקופה 75–79.
+- מחלוקת שנרשמה במחקר: השפה: לפי חלק מהמקורות נכתב קודם בארמית או בעברית ואחר כך תורגם ליוונית, והגרסה הזו לא שרדה.
+- מחלוקת שנרשמה במחקר: תפקידו בגליל: ב'מלחמת היהודים' הוא מוצג כמפקד מונה, וב'חיי יוסף' כשליח כהן שבא להרגיע את המתנגדים.
+- מחלוקת שנרשמה במחקר: 'נבואת' וספסיאנוס: יש הרואים בה המצאה או עיבוד מאוחר.
+- מחלוקת שנרשמה במחקר: אמינות הספר: הוא נכתב בחסות פלאבית לקהל רומי, ומקורות רבים רואים בו כתיבה אפולוגטית ומוטה.
+- מחלוקת שנרשמה במחקר: תאריך הלידה: 37 או 36–37 לספירה.

@@ -1,0 +1,345 @@
+# דף מידע: צה"ל הקים בית חולים שדה בקטמנדו אחרי רעידת האדמה בנפאל וטיפל ביותר מאלף מטופלים
+
+`idf-field-hospital-nepal-2015` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c52** המשלחת הרפואית לנפאל היא ה-24 ש-ישראל שלחה ל-22 מדינות ב-30 השנים האחרונות.
+  - ציטוט: „Israel’s medical delegation to Nepal is the 24th it has sent to 22 countries in the past 30 years.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 21 · confirmed
+- **c3** לפי Times of Israel, רעידת האדמה בעוצמה 7.8 הרגה לפחות 5,000 בני אדם והותירה כ-8,000 פצועים.
+  - ציטוט: „magnitude-7.8 earthquake that devastated large swaths of the mountainous country, killing at least 5,000 and leaving some 8,000 wounded“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 6 · confirmed
+- **c29** הצוות יצא ביום שני בבוקר.
+  - ציטוט: „The team left on Monday morning, less than 30 hours after learning of the quake.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 29 · confirmed
+- **c19** בית החולים בן 60 המיטות הוקם בקטמנדו במתחם הצבא הנפאלי, לאחר רעידה שלפי הדיווח הרגה למעלה מ-7,900 איש ופצעה יותר מ-16,000.
+  - ציטוט: „The 60-bed field hospital was based in the Nepali capital, Kathmandu, in its army's cantonment compound following the earthquake that killed over 7,900 people and injured more than 16,000.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 29 · confirmed
+- **c15** לפי ג'רוזלם פוסט, בית החולים השדה הישראלי טיפל ביותר מ-1,000 מטופלים במהלך 10 ימי פעילותו.
+  - ציטוט: „Israel's field hospital treated over 1,000 patients during its 10 days of operation“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 2 · confirmed
+- **c20** בטקס קטן לסיום הפעילות הביע שר הפיתוח העירוני של נפאל, נראיין חאדקה, את הכרת תודתה של ממשלתו לישראל.
+  - ציטוט: „At a small function to mark the closure of the emergency aid facility, Nepal's Urban Development Minister Narayan Khadka expressed his government's gratitude to Israel for its help.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 32 · confirmed
+- **c2** למעלה מ-250 רופאים ואנשי חילוץ במשלחת צה"ל נחתו ביום שלישי בקטמנדו, בירת נפאל.
+  - ציטוט: „Over 250 doctors and rescue personnel were part of an IDF delegation that landed Tuesday in the Nepalese capital, Kathmandu“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 6 · confirmed
+- **c25** לפי ג'רוזלם פוסט, בין 26 באפריל ל-13 במאי טיפל הצוות הרפואי הישראלי בן 122 האנשים ב-1,600 מטופלים, ביצע 90 ניתוחים מצילי חיים ויילד שמונה תינוקות, ששה מהם בניתוח קיסרי.
+  - ציטוט: „Between April 26 and May 13, the 122-member Israeli medical team treated 1,600 patients, performed 90 lifesaving operations and delivered eight babies (including six by cesarean section).“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 13 · confirmed
+- **c49** קריסה חלקית של בית היתומים הפרטי הגדול בנפאל הותירה 100 ילדים ללא בית ועם שלשול קשה.
+  - ציטוט: „The partial collapse of Nepal’s largest private orphanage, Bal Mandir, had left 100 children homeless and suffering severe diarrhea.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 12 · confirmed
+- **c6** מבין 2,000 הישראלים שהיו בנפאל בזמן הרעידה, אחד בלבד נותר חסר עקבות לפי הדיווח.
+  - ציטוט: „Of 2,000 Israelis who were in the country when the natural disaster hit, only one remains unaccounted for“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 8 · confirmed
+- **c39** לפי ג'רוזלם פוסט, ישראלים אלה עזרו לאתר את אור אסרף, המטייל הישראלי היחיד שמת במפולת שלגים במהלך הרעידה.
+  - ציטוט: „It was these Israelis who helped locate Or Asraf, the one Israeli backpacker who died in an avalanche during the quake.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 122 · confirmed
+- **c71** אל"מ ד"ר טריף בדר הוא סגן קצין הרפואה הראשי של חיל הרפואה בצה"ל.
+  - ציטוט: „Colonel Dr. Tarif Bader is the Deputy Surgeon General of the Israel Defense Forces Medical Corps.“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 23 · confirmed
+- **c42** לפי Hadassah Magazine, ביום שני בבוקר המריא מטוס 747 מתל אביב עם 260 רופאים, מנתחים, אחיות ואנשי צוות רפואי נוספים.
+  - ציטוט: „On Monday morning, 30 hours after the catastrophe, a 747 airplane left Tel Aviv carrying 260 physicians, surgeons, nurses, X-ray technicians, paramedics, psychologists and physiotherapists.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 5 · confirmed
+- **c41** הצוות הישראלי הגיע בין המהירים ביותר, אף שבא ממרחק של כמעט 5,000 קילומטר.
+  - ציטוט: „It was also among the speediest to arrive, even though the team came from nearly 5,000 kilometers away“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 11 · confirmed
+- **c30** לפי מרין, הנפאלים חששו שמשקל המטוס יגרום נזק למסלול, היחיד שהיה שמיש באזור, ובסוף אישרו את הנחיתה.
+  - ציטוט: „were afraid that the weight would cause damage to the runway – the only one that was usable in the area.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 31 · confirmed
+- **c11** לפי צה"ל, בית החולים בנפאל הוא המשלחת הגדולה ביותר שנשלחה אי פעם על ידי צה"ל לחו"ל.
+  - ציטוט: „The IDF noted that the hospital operating in Nepal is the largest delegation ever deployed overseas.“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 24 · confirmed
+- **c28** העלות, כמה מיליוני שקלים, חולקה בין משרד האוצר לצה"ל.
+  - ציטוט: „The cost of several million shekels was shared by the Treasury and the IDF.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 15 · confirmed
+- **c40** לפי פרופ' ג'ונתן הלוי, הצוות יצא עם בית חולים אוהלים מאובזר, מכשירי רנטגן, גנרטורים, מכונות הנשמה ומערכות רשומה רפואית ממוחשבת.
+  - ציטוט: „We left less than 30 hours after being called – with a fully equipped tent hospital, x-ray machines, electric generators, respirators, computerized medical record systems“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 44 · confirmed
+- **c21** בבית החולים היו חדרי ניתוח, הדמיה, מעבדות מתקדמות ויחידת טיפול נמרץ, ו-150 ישראלים טיפלו במטופלים.
+  - ציטוט: „The hospital offered operating rooms, imaging facilities, advanced labs and an intensive care section with 150 Israelis taking care of its patients.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 34 · confirmed
+- **c12** במתקן היו חדרי ניתוח מתקדמים המסוגלים לטפל בשלושה מטופלים בו-זמנית, מעבדות, ציוד אבחון ומערכות מעקב אחר מטופלים.
+  - ציטוט: „The facility features advanced operating rooms capable of treating up to three patients at a time and all necessary laboratories, diagnostic equipment and patient tracking systems.“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 25 · confirmed
+- **c13** צה"ל הביא פלזמה אבקתית, המצאה ישראלית שמאפשרת מלאי בלתי מוגבל של דם באזורים ללא קירור.
+  - ציטוט: „The IDF also brought powered plasma, an Israeli invention that allows indefinite stockpiles of blood that would otherwise perish in areas lacking in refrigeration.“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 29 · confirmed
+- **c4** הקבוצה הישראלית הקימה בית חולים שדה עם 60 מיטות, כולל מחלקת מיילדות, ופעלה בתיאום עם בית החולים של הצבא המקומי.
+  - ציטוט: „The Israeli group set up the field hospital with 60 beds, including an obstetrics department, and was operating in coordination with the local army hospital.“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 7 · confirmed
+- **c69** בבית החולים השדה לא היו מים זורמים, ואנשי המשלחת אלתרו שירותים באמצעות חפירת בורות.
+  - ציטוט: „אין מים זורמים בנמצא, ואנשי המשלחת אלתרו תאי שירותים על ידי חפירת בורות“
+  - [וואלה, 30.4.2015](https://news.walla.co.il/item/2850260) · שורה 3 · confirmed
+- **c22** בבית החולים הייתה גם בית כנסת ומטבח כשר.
+  - ציטוט: „It also had a synagogue and a kosher kitchen.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 35 · confirmed
+- **c37** הקשר עם ישראל נעשה בטלפונים לוויניים ומקומיים, ולא היה חיבור לאינטרנט במשך השבוע הראשון.
+  - ציטוט: „Communication with Israel was made possible with satellite and local phones; there was no Internet connection during the first week.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 76 · confirmed
+- **c1** לפי דובר צה"ל, בית החולים השדה הישראלי בנפאל החל לפעול ביום רביעי בבוקר, טיפל בכמעט 100 מטופלים ויילד את התינוק הראשון שלו.
+  - ציטוט: „Israel’s field hospital in earthquake-hit Nepal began operating Wednesday morning, with staff treating nearly 100 patients and delivering their first baby“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 4 · confirmed
+- **c5** בין המטופלים ביום הראשון היו כ-30 ישראלים, שרובם סבלו מהתייבשות ושוחררו במהירות למלונותיהם.
+  - ציטוט: „Among the patients were some 30 Israeli nationals. Most were suffering from dehydration and were soon released to their hotels.“
+  - [Times of Israel, 29.4.2015](https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/) · שורה 5 · confirmed
+- **c9** לפי ד"ר רס"ן אופר מרין, אחד מסוגי המטופלים היו כאלה שנלכדו עד ארבעה ימים ופונו אווירית לקטמנדו.
+  - ציטוט: „Those who had been trapped for up to four days that had just been air evacuated to Kathmandu.“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 17 · confirmed
+- **c10** בין המטופלים היו מטיילים שנתקעו בהרים, רבים מהם עם כוויות קור ופציעות נרחבות יותר.
+  - ציטוט: „Trekkers stuck in the mountains, many of them suffering frostbite and more extensive wounds.“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 19 · confirmed
+- **c46** פמבה טמנג, בן 15, נלכד חמישה ימים מתחת להריסות בית הארחה שבו עבד כנער שליח.
+  - ציטוט: „One of them was 15-year-old Pemba Tamang, who had been trapped for five days under the rubble of the guesthouse where he was a bellboy.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 8 · confirmed
+- **c38** פרופ' עמוס פייזר סיפר שהצוות ראה הרבה שברים פתוחים ונאלץ לבצע קטיעות.
+  - ציטוט: „We saw a lot of open fractures with bones exposed, and we had to do amputations.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 101 · confirmed
+- **c48** ד"ר אורי אילן, בהיעדר ציוד דיאליזה, הפעיל דיאליזה ידנית לפי הנחיות מהדסה בטלפון לווייני.
+  - ציטוט: „Introducing himself as “today’s resident in charge at the tent hospital in Nepal,” he followed Dr. Braun’s manual dialysis directions.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 11 · confirmed
+- **c58** פדובה סיפרה שהצוות שילם עבור אמבולנס שהעביר ילדה לבית החולים הישראלי, שם עברה ניתוח מוח והיא מחלימה.
+  - ציטוט: „We paid for an ambulance to take her to the Israeli hospital, she had neurosurgery and she's getting better.“
+  - [The Jewish Chronicle](https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3) · שורה 19 · confirmed
+- **c33** כשליש מהמטופלים היו ילדים, חלקם יתומים.
+  - ציטוט: „About a third of the patients were children, some of whom had lost their parents.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 85 · confirmed
+- **c63** לפי בדר, פצועים רבים פונו מבתי חולים מקומיים אל בית החולים הישראלי כדי להמשיך לקבל טיפול מורכב.
+  - ציטוט: „Many of the wounded were evacuated from local hospitals and transported to our facilities to continue receiving necessary and complex care.“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 17 · confirmed
+- **c36** לפי ג'רוזלם פוסט, רוב הצוותים הרפואיים לא יכלו לתקשר עם הפצועים והחולים כי מעט מקומיים דיברו אנגלית.
+  - ציטוט: „in most cases the medical teams couldn't communicate with the wounded and sick because few locals spoke English.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 63 · confirmed
+- **c70** המיילדת מיכל פרס הייתה בצוות שיילד את התינוק הראשון במוסד הרפואי המאולתר.
+  - ציטוט: „שהיתה אתמול בצוות שיילד את התינוק הראשון במוסד הרפואי המאולתר“
+  - [וואלה, 30.4.2015](https://news.walla.co.il/item/2850260) · שורה 3 · confirmed
+- **c23** בית החולים הפך לבית החולים המועדף על חלק מהפצועים, וחלק מהנשים ההרות הגיעו אליו ללדת.
+  - ציטוט: „During the period it became the preferred hospital for some of the injured to come for treatment and some pregnant mothers came to deliver their babies.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 31 · confirmed
+- **c32** לפי ג'רוזלם פוסט, מבין 1,600 המטופלים, ובהם 80 פצועים קשה מאוד, שלושה בלבד מתו.
+  - ציטוט: „Of all the 1,600 treated, including 80 with very serious injuries, “just” three died.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 84 · confirmed
+- **c67** לפי המאמר, שיעור האשפוז היה 31%, וניקוי פצעים היה הניתוח הנפוץ ביותר.
+  - ציטוט: „The hospitalization rate was 31%. Wound debridement procedures were the most common operations performed.“
+  - [Prehospital and Disaster Medicine, Cambridge](https://resolve.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/emergency-with-resiliency-equals-efficiency-challenges-of-an-emt3-in-nepal/515F7239F500E2CC5001BAA41FC51B35) · שורה 51 · confirmed
+- **c18** פיקוד העורף סרק 332 מבנים ציבוריים לבדיקת יציבותם והעביר 605 קורסי בטיחות לציבור הנפאלי.
+  - ציטוט: „The IDF Home Front Command scanned 332 public buildings to check whether they were still stable, and held 605 safely courses for the Nepalese general public.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 28 · confirmed
+- **c44** לפי Hadassah Magazine, בית החולים היה מבצעי תוך 12 שעות מהנחיתה, ובפתיחתו נכח ראש ממשלת נפאל סושיל קוירלה.
+  - ציטוט: „The State of Israel IDF Medical Corps Hospital was operational within 12 hours of landing, its launch attended by Nepal’s Prime Minister Sushil Koirala“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 6 · confirmed
+- **c64** לפי בדר, זמן קצר לאחר ההגעה הפך בית החולים לאתר עלייה לרגל של בכירי ממשל ובריאות.
+  - ציטוט: „Soon after our arrival, our hospital became a pilgrimage site for senior government and healthcare officials.“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 18 · confirmed
+- **c72** הלוי אמר שלא חשב על הסיכון שתתרחש רעידה נוספת, וזו אכן התרחשה בעוצמה 7.3 זמן קצר אחרי שהצוות עזב.
+  - ציטוט: „that there might be another earthquake [which there in fact was, with a 7.3 magnitude] soon after the team left Nepal.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 71 · confirmed
+- **c31** המנהל הרפואי של בית החולים השדה, סא"ל (מיל') ד"ר אופר מרין, הוא מנתח לב-חזה בכיר ומומחה לטראומה וסגן מנכ"ל מרכז רפואי שערי צדק בירושלים.
+  - ציטוט: „Ofer Merin, a senior cardiothoracic surgeon and trauma expert who is deputy director-general of Jerusalem's Shaare Zedek Medical Center.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 18 · confirmed
+- **c35** מרין אמר שהמסורת היהודית רואה בהצלת חיים אחד הצלה של עולם שלם.
+  - ציטוט: „the cardiothoracic surgeon declared that Jewish tradition regards saving just one life as “saving a whole world.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 51 · confirmed
+- **c14** מרין סיפר שהרופאים המקומיים קיבלו את הישראלים בזרועות פתוחות ושהשיתוף עמם ייחודי.
+  - ציטוט: „They received us with open arms and our cooperation with them is very unique“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 33 · confirmed
+- **c57** פדובה, ראש ענף רפואה בצה"ל, הובילה את משימתה הראשונה לאזור אסון, אחרי שחששה שהחמיצה זאת כי היא שומרת שבת.
+  - ציטוט: „As head of the army's medical branch, the lieutenant colonel was leading her first mission to a disaster zone, having feared she had missed her chance because she kept Shabbat.“
+  - [The Jewish Chronicle](https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3) · שורה 3 · confirmed
+- **c56** ד"ר הגית פדובה אמרה שלישראל יש אחריות הומניטרית וחובה מוסרית להציל חיים.
+  - ציטוט: „We don't ask why, because Israel has a humanitarian responsibility, a moral obligation to save lives.“
+  - [The Jewish Chronicle](https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3) · שורה 12 · confirmed
+- **c34** רבים מחברי הצוות הרפואי לא היו יהודים דתיים, והיה בו לפחות דרוזי אחד.
+  - ציטוט: „Many of the members of the medical team were not religiously observant Jews; there was at least one Druse.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 115 · confirmed
+- **c47** מאות מטיילים ישראלים הגיעו לבית החולים לעזור, ובהם פיזיותרפיסטית מוסמכת.
+  - ציטוט: „Among hundreds of Israeli backpackers who flocked to our hospital to help was a trained physiotherapist.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 10 · confirmed
+- **c50** הרופא הנפאלי ד"ר קשיצ'ווה שירת שבועיים בבית החולים השדה וטיפל בכ-200 נפגעים.
+  - ציטוט: „He spent two weeks at the IDF field hospital, treating some 200 quake victims.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 14 · confirmed
+- **c51** שלושה ימים אחרי פתיחת בית החולים הגיעו ליצחק הליצנים הרפואיים מטעם פרויקט רופאי החלום.
+  - ציטוט: „Three days after Israel opened its field hospital, the therapeutic clowns showed up, courtesy of the Dream Doctors Project.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 15 · confirmed
+- **c55** לפי ה-Jewish Chronicle, במשך שבועיים טיפלו הצוותים ב-1,700 נפגעים, ביצעו יותר מ-200 ניתוחים ויילדו שמונה תינוקות.
+  - ציטוט: „Over the next two weeks, teams worked round the clock finding and treating 1,700 victims, performing more than 200 operations and delivering eight babies.“
+  - [The Jewish Chronicle](https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3) · שורה 17 · confirmed
+- **c62** לפי בדר, הצוות טיפל ביותר מ-1,600 פצועים וחולים במהלך השהות בנפאל.
+  - ציטוט: „We cared for more than 1,600 injured and sick patients throughout our stay in Nepal“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 13 · confirmed
+- **c66** לפי המאמר, הצוות כלל 42 רופאים וטיפל בסך הכול ב-1,668 מטופלים.
+  - ציטוט: „The EMT staff was comprised of 42 physicians. A total of 1,668 patients were treated.“
+  - [Prehospital and Disaster Medicine, Cambridge](https://resolve.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/emergency-with-resiliency-equals-efficiency-challenges-of-an-emt3-in-nepal/515F7239F500E2CC5001BAA41FC51B35) · שורה 51 · confirmed
+- **c16** לפי ג'רוזלם פוסט, הצוות הרפואי ביצע 85 ניתוחים בפצועים אזרחים נפאליים.
+  - ציטוט: „The hospital's medical personnel carried out 85 operations on injured Nepalese civilians.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 26 · confirmed
+- **c17** לפי ג'רוזלם פוסט, נולדו בבית החולים שמונה תינוקות, מהם שניים בניתוח קיסרי.
+  - ציטוט: „Eight babies were born in it, including two births requiring cesarean section operations.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 27 · confirmed
+- **c61** בדר כתב שבמהלך השהות בנפאל יילד הצוות שישה תינוקות.
+  - ציטוט: „During our stay in Nepal we had the privilege of delivering and welcoming six babies into the world.“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 14 · confirmed
+- **c26** לפי ג'רוזלם פוסט, בית החולים השדה של צה"ל היה הגדול ביותר, עם 260 איש ובהם 45 רופאים.
+  - ציטוט: „Not only was the Israel Defense Forces' field hospital by far the largest, with 260 people, including 45 physicians and with nurses, x-ray technicians and more.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 10 · confirmed
+- **c68** לפי וואלה, משלחת צה"ל לנפאל מנתה 269 אנשי צוות, ובהם רופאים, מחלצים, אחיות ופרמדיקים.
+  - ציטוט: „משלחת צה"ל לנפאל מונה 269 אנשי צוות, ובהם רופאים, מחלצים, אחיות, פרמדיקים, חובשים קרביים ולוחמים, וכן אנשי לוגיסטיקה.“
+  - [וואלה, 30.4.2015](https://news.walla.co.il/item/2850260) · שורה 8 · confirmed
+- **c7** לפי Defense News, יחידה רפואית ישראלית בת 260 איש דיווחה על טיפול בכ-100 נפגעים עד ליל רביעי, פחות מ-12 שעות אחרי פריסת בית החולים.
+  - ציטוט: „A 260-strong Israeli medical unit reports having treated some 100 victims of the Nepalese earthquake by Wednesday night, Nepal time“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 13 · confirmed
+- **c60** לפי ד"ר טריף בדר, 82 שעות אחרי הרעידה היה בית החולים השדה מוכן בקטמנדו.
+  - ציטוט: „Eighty-two hours after the earthquake struck, we were ready with a field hospital deployed in the capital, Kathmandu.“
+  - [Times of Israel Blogs, טריף בדר, 2016](https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/) · שורה 12 · confirmed
+- **c65** לפי מאמר ב-Prehospital and Disaster Medicine, הצוות הרפואי הישראלי נפרס 80 שעות אחרי הרעידה.
+  - ציטוט: „The Israeli Emergency Medical Team (IEMT; later verified as EMT-3) was deployed 80 hours after the earthquake.“
+  - [Prehospital and Disaster Medicine, Cambridge](https://resolve.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/emergency-with-resiliency-equals-efficiency-challenges-of-an-emt3-in-nepal/515F7239F500E2CC5001BAA41FC51B35) · שורה 50 · confirmed
+- **c43** המטען, 95 טון, כלל בית חולים שדה בן 80 מיטות עם שני חדרי ניתוח וארבעה חדרי טיפול נמרץ.
+  - ציטוט: „Its 95-ton cargo included an 80-bed field hospital with two operating rooms and four intensive-care rooms“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 5 · confirmed
+- **c24** לפי ג'רוזלם פוסט, בית החולים השדה נשלח חזרה לישראל ביום ראשון לאחר סיום המשימה.
+  - ציטוט: „The IDF field hospital in Nepal was shipped off for Israel on Sunday after its humanitarian mission was completed in the earthquake-stricken country.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · שורה 25 · confirmed
+- **c45** לפי Hadassah Magazine, הישראלים השאירו את בית החולים השדה שלהם לנפאלים.
+  - ציטוט: „They left their field hospital behind for the stricken Nepalese.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 6 · confirmed
+- **c8** היחידה נתמכה ב-100 טון ציוד ואספקה והייתה מוכנה לטפל במאות מטופלים נוספים בימים הקרובים.
+  - ציטוט: „Supported by 100 tons of equipment and supplies, the unit is prepared to treat hundreds more patients over the coming days“
+  - [Defense News, 29.4.2015](https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/) · שורה 14 · confirmed
+- **c27** סין, השנייה בגודל משלחתה, שלחה רק 37 אנשי מקצוע ויפן ארבעה.
+  - ציטוט: „China, the next largest, sent only 37 professionals, and Japan four.“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · שורה 12 · confirmed
+- **c54** 260 אנשי צה"ל, יותר מכל מדינה אחרת מלבד הודו, נחתו 48 שעות אחרי האסון.
+  - ציטוט: „260 IDF personnel - more than from any other country apart from India - touched down 48 hours after“
+  - [The Jewish Chronicle](https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3) · שורה 9 · confirmed
+- **c53** לפי CNN, כפי שמצוטט ב-Hadassah Magazine, שיירת הסיוע הישראלית הייתה גדולה מכל מאמצי הסיוע האחרים לנפאל יחד.
+  - ציטוט: „Israel’s aid convoy was, according to CNN, larger than all other aid efforts to Nepal combined.“
+  - [Hadassah Magazine, 2015](https://www.hadassahmagazine.org/?p=11333) · שורה 6 · confirmed
+- **c-audit-1** לפי ג'רוזלם פוסט, בית החולים השדה של צה"ל בנפאל נשלח חזרה לישראל ביום ראשון, אחרי שפעל 10 ימים.
+  - ציטוט: „The IDF field hospital in Nepal was shipped off for Israel on Sunday ... It was in operation for 10 days.“
+  - [Jerusalem Post, מאי 2015](https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609) · audit 27.11 · confirmed
+- **c-audit-2** לפי Times of Israel, מטוס הסיוע של צה"ל המריא מנמל התעופה בן גוריון לנפאל ביום שני בבוקר.
+  - ציטוט: „lifted off from Ben Gurion Airport Monday morning for earthquake-battered Nepal“
+  - [Times of Israel, 27.4.2015](https://www.timesofisrael.com/idf-aid-plane-lifts-off-for-kathmandu-rescue-op/) · audit 27.11 · confirmed
+- **c-audit-3** לפי ג'רוזלם פוסט, הרעידה אירעה בשבת, 25 באפריל, והצוות יצא ביום שני בבוקר.
+  - ציטוט: „on Shabbat, April 25, soon after the earthquake occurred ... The team left on Monday morning“
+  - [Jerusalem Post, 2015](https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563) · audit 27.11 · confirmed
+
+## מקורות (10)
+
+- **src1** Hadassah Magazine, 2015 · press · https://www.hadassahmagazine.org/?p=11333
+- **src2** Times of Israel, 29.4.2015 · press · https://www.timesofisrael.com/idf-field-hospital-in-nepal-treats-100-patients-deliver-baby-on-1st-day/amp/
+- **src3** Jerusalem Post, 2015 · press · https://www.jpost.com/israel-news/idf-in-nepal-small-country-big-heart-warm-hands-404563
+- **src4** Jerusalem Post, מאי 2015 · press · https://m.jpost.com/israel-news/nepal-expresses-deep-gratitude-to-israel-as-emergency-teams-prepare-to-return-home-402609
+- **src5** Times of Israel Blogs, טריף בדר, 2016 · press · https://blogs.timesofisrael.com/a-sense-of-mission-and-a-helping-hand-the-idf-in-nepal-a-year-on/
+- **src6** Defense News, 29.4.2015 · press · https://www.defensenews.com/pentagon/2015/04/29/israel-deploys-emergency-med-unit-to-nepal/
+- **src7** וואלה, 30.4.2015 · press · https://news.walla.co.il/item/2850260
+- **src8** The Jewish Chronicle · press · https://thejc.com/news/israel/we-dont-ask-can-we-go-the-idfs-top-medic-on-coping-with-disaster-iuttmyn3
+- **src9** Prehospital and Disaster Medicine, Cambridge · press · https://resolve.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/emergency-with-resiliency-equals-efficiency-challenges-of-an-emt3-in-nepal/515F7239F500E2CC5001BAA41FC51B35
+- **src9001** Times of Israel, 27.4.2015 · press · https://www.timesofisrael.com/idf-aid-plane-lifts-off-for-kathmandu-rescue-op/
+
+## תמונות (17)
+
+- **m8** מחנה אוהלים של תושבים שנותרו ללא קורת גג, בין בניינים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:After_Earthquake_Safety.jpg · Wikimedia Commons · קרדיט: Prabina Karki · רישיון: CC BY-SA 4.0
+- **m9** סטודנטים בהודו מדליקים נרות לזכר קורבנות רעידת האדמה בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Candle_light_march_by_the_engineering_students_in_Ambala%2C_Haryana_for_the_victims_of_2015_Nepal_Earthquake.jpg · Wikimedia Commons · קרדיט: Owais Khursheed · רישיון: CC BY-SA 4.0
+- **m10** תושבים עם ג'ריקנים ליד מכלית מים בנפאל אחרי הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_03.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m11** תור של נשים וגברים לקבלת מים ממכלית ברחוב בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_04.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m12** אנשים עומדים בתור עם כלים למים ליד משאית מים, נפאל 2015
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_05.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m14** אוהלים מברזנט בשטח פתוח בין בניינים בנפאל, ילדה עומדת ביניהם
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_07.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m16** מחנה אוהלים ושלט "We need food, water" לפני בית ספר בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_11.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m17** שטח פתוח עם אוהלים ובתים פגועים ברקע בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_12.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m18** אישה עוברת בין אוהלים ואופנוע במחנה עקורים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_13.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m19** מבט מלמעלה על מחנה אוהלים כחולים וכתומים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_BS_2072_%282015%29_in_Nepal_14.jpg · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m20** בית שקרס לחורבות עץ ואבן ליד נונתלה בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Damage_house_near_Nunthala.jpg · Wikimedia Commons · קרדיט: Goutam1962 · רישיון: CC BY-SA 4.0
+- **m21** אוהלים וברזנטים צבעוניים במחנה עקורים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_01.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m23** נשים יושבות מתחת לברזנט במחנה אוהלים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_07.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m24** אנשים במחנה אוהלים מוקם בין בניינים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_08.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m25** אוהל כתום גדול וברזנטים נוספים במחנה בנפאל, הרים ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_09.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m27** אנשים מבשלים ואוכלים בין עמודי בטון ואוהלים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_11.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+- **m30** אוהל כחול עם סמל צלב אדום ליד בניינים פגועים בנפאל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquake_Nepal_2015_28.JPG · Wikimedia Commons · קרדיט: Punya · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m1** סרט של צה"ל על הקמת בית החולים השדה בנפאל, עם דברי אל"מ ד"ר טריף באדר על ההחלטה לשגר את המשלחת. · https://www.youtube.com/watch?v=myWt-3C5SVM · צה״ל - צבא ההגנה לישראל
+- **m2** סרט של צה"ל על פעילות בית החולים השדה בנפאל מסביב לשעון, עם צוות של 120 אנשים. · https://www.youtube.com/watch?v=ISah8KX3850 · צה״ל - צבא ההגנה לישראל
+- **m3** נחתום הנחתים האמריקאי בריג'דיר גנרל פול קנדי מסייר בבית החולים השדה של חיל הרפואה הישראלי בקטמנדו, ב-8 במאי. · https://www.youtube.com/watch?v=-yPfNIpM5lU · Marine Corps Installations Pacific
+- **m4** סרט של צה"ל, שנה אחרי, על משלחת צה"ל לנפאל, מהמנתחים ועד הליצנים הרפואיים. · https://www.youtube.com/watch?v=MLJjkXluWYA · Israel Defense Forces
+- **m5** סרט של צה"ל על היום השני של המשלחת לנפאל: הקמת בית החולים השדה, חילוץ פצועים והלידה הראשונה. · https://www.youtube.com/watch?v=gu9YdSLunnM · צה״ל - צבא ההגנה לישראל
+
+## מחלוקות (10)
+
+- בכמה מטופלים טיפל בית החולים?
+  - ג'רוזלם פוסט: יותר מ-1,000 מטופלים ב-10 ימי פעילות ‹c15›
+  - ג'רוזלם פוסט: 1,600 מטופלים ‹c25›
+  - ה-Jewish Chronicle: 1,700 נפגעים במשך שבועיים ‹c55›
+  - טריף בדר: יותר מ-1,600 פצועים וחולים ‹c62›
+  - מאמר ב-Prehospital and Disaster Medicine: 1,668 מטופלים ‹c66›
+- כמה ניתוחים בוצעו?
+  - ג'רוזלם פוסט: 85 ניתוחים בפצועים אזרחים נפאליים ‹c16›
+  - ג'רוזלם פוסט: 90 ניתוחים מצילי חיים ‹c25›
+  - ה-Jewish Chronicle: יותר מ-200 ניתוחים ‹c55›
+- כמה תינוקות נולדו בבית החולים?
+  - ג'רוזלם פוסט: שמונה תינוקות, שניים מהם בניתוח קיסרי ‹c17›
+  - ג'רוזלם פוסט: שמונה תינוקות, שישה מהם בניתוח קיסרי ‹c25›
+  - טריף בדר: שישה תינוקות ‹c61›
+- כמה אנשים היו במשלחת?
+  - ג'רוזלם פוסט: 260 איש, ובהם 45 רופאים ‹c26›
+  - ג'רוזלם פוסט: צוות רפואי של 122 איש ‹c25›
+  - ג'רוזלם פוסט: 150 ישראלים טיפלו במטופלים ‹c21›
+  - וואלה: 269 אנשי צוות ‹c68›
+  - מאמר ב-Prehospital and Disaster Medicine: 42 רופאים ‹c66›
+- מתי בית החולים היה מוכן?
+  - Defense News: כ-100 נפגעים טופלו פחות מ-12 שעות אחרי הפריסה ‹c7›
+  - Hadassah Magazine: מבצעי תוך 12 שעות מהנחיתה ‹c44›
+  - טריף בדר: מוכן 82 שעות אחרי הרעידה ‹c60›
+  - מאמר ב-Prehospital and Disaster Medicine: נפרס 80 שעות אחרי הרעידה ‹c65›
+- כמה מיטות היו בבית החולים?
+  - Times of Israel: 60 מיטות ‹c4›
+  - Hadassah Magazine: 80 מיטות, עם שני חדרי ניתוח וארבעה חדרי טיפול נמרץ ‹c43›
+- מה קרה לבית החולים בסוף?
+  - ג'רוזלם פוסט: נשלח חזרה לישראל ביום ראשון בסוף המשימה ‹c24›
+  - Hadassah Magazine: הישראלים השאירו אותו לנפאלים ‹c45›
+- כמה ציוד הובא?
+  - Defense News: 100 טון ציוד ואספקה ‹c8›
+  - Hadassah Magazine: מטען של 95 טון ‹c43›
+- כמה בני אדם נהרגו ונפצעו ברעידה?
+  - Times of Israel: לפחות 5,000 הרוגים וכ-8,000 פצועים ‹c3›
+  - ג'רוזלם פוסט: למעלה מ-7,900 הרוגים ויותר מ-16,000 פצועים ‹c19›
+- האם זו הייתה המשלחת הגדולה ביותר?
+  - ג'רוזלם פוסט: הגדולה ביותר, וסין, השנייה בגודלה, שלחה רק 37 אנשי מקצוע ‹c26, c27›
+  - ה-Jewish Chronicle: 260 אנשי צה"ל, יותר מכל מדינה אחרת מלבד הודו ‹c54›
+  - CNN, כפי שמצוטט ב-Hadassah Magazine: גדולה מכל מאמצי הסיוע האחרים לנפאל יחד ‹c53›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://embassies.gov.il/kathmandu/NewsAndEvents/Pages/israelifieldhospitalclosed.aspx
+- המקור לא נפתח בהורדה: https://www.algemeiner.com/2015/04/28/idf-sets-up-field-hospital-to-treat-nepal-earthquake
+- מחלוקת שנרשמה במחקר: מספר המטופלים משתנה בין המקורות: 1,427 לפי Jewish Virtual Library, יותר מ-1,000 לפי רויטרס דרך ג'רוזלם פוסט, ו-1,600 לפי Hadassah Magazine.
+- מחלוקת שנרשמה במחקר: מספר הניתוחים שונה בין דיווחים: 85 לפי רויטרס ו-90 לפי Hadassah Magazine.
+- מחלוקת שנרשמה במחקר: מועד פתיחת בית החולים מופיע כ-28 או כ-29 באפריל 2015.
+- מחלוקת שנרשמה במחקר: מספר אנשי הצוות מופיע כ-260 או 267.

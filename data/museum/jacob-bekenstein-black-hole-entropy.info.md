@@ -1,0 +1,266 @@
+# דף מידע: יעקב בקנשטיין, פיזיקאי ישראלי, הראה שלחורים שחורים יש אנטרופיה, ושינה את הפיזיקה
+
+`jacob-bekenstein-black-hole-entropy` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (61)
+
+- **c23** לפי JTA, בקנשטיין היה בן להורים יהודים-פולנים במקסיקו, היה אזרח ישראלי ולימד באוניברסיטה העברית בירושלים 25 שנה.
+  - ציטוט: „Bekenstein, the son of Polish-Jewish parents in Mexico, had Israeli citizenship and later taught at The Hebrew University in Jerusalem for 25 years.“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 7 · confirmed
+- **c26** לפי JTA, ב-1974 הוקינג הוכיח את רעיונו של בקנשטיין בחישוב מורכב בתורת הקוונטים, ובתחילה שמר את החישוב בסוד מחשש להודות בטעותו.
+  - ציטוט: „But in 1974, Hawking proved Bekenstein’s idea through a complicated quantum theory calculation. At first he kept the calculation secret, afraid to admit his mistake.“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 11 · confirmed
+- **c29** לפי JTA, אנטרופיית החור השחור נקראת אנטרופיית בקנשטיין-הוקינג, ואילו הקרינה נקראת קרינת הוקינג-בקנשטיין או פשוט קרינת הוקינג.
+  - ציטוט: „the entropy of a black hole is called Bekenstein-Hawking entropy, but the radiation emitted from a black hole is called Hawking-Bekenstein radiation“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 13 · confirmed
+- **c5** לפי וולד, בקנשטיין קיבל דוקטורט מפרינסטון ב-1972 בהנחיית ג'ון וילר.
+  - ציטוט: „He then attended Princeton University and received his PhD in 1972, under the supervision of John Wheeler.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 6 · confirmed
+- **c6** לפי וולד, בקנשטיין קיבל משרת סגל באוניברסיטת בן-גוריון בנגב בבאר שבע ועבר לאוניברסיטה העברית בירושלים ב-1990.
+  - ציטוט: „he accepted a faculty position at the Ben-Gurion University of the Negev in Beersheba, Israel. He moved to the Hebrew University of Jerusalem in 1990.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 6 · confirmed
+- **c3** לפי וולד, בקנשטיין קיבל את פרס רוטשילד 1988, פרס ישראל 2005, פרס וולף 2012 ופרס איינשטיין של האגודה האמריקאית לפיזיקה ב-2015.
+  - ציטוט: „Bekenstein received the 1988 Rothschild Prize in Physical Sciences, the 2005 Israel Prize, the 2012 Wolf Prize, and the 2015 Einstein Prize of the American Physical Society.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 3 · confirmed
+- **c4** לפי וולד, בקנשטיין נולד ב-1 במאי 1947 במקסיקו סיטי, ומשפחתו עברה לארצות הברית בראשית שנות ה-60, תחילה לטקסס ואחר כך לניו יורק.
+  - ציטוט: „Bekenstein was born on 1 May 1947 in Mexico City. His family moved to the US in the early 1960s, first to Texas and then to New York.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 6 · confirmed
+- **c42** לפי ציבי פירן, לפני עבודת הדוקטורט של בקנשטיין חורים שחורים בלעו הכול ולא פלטו דבר.
+  - ציטוט: „Rarely, very rarely a PhD thesis changes the way we view the world: Jacob Bekenstein’s thesis was one of those. Beforehand black holes absorbed everything and emitted nothing.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c7** לפי וולד, אם חומר שנושא אנטרופיה נופל לחור שחור, האנטרופיה הכוללת ביקום כפי שנקבעת על ידי צופים מחוץ לחור השחור קטנה.
+  - ציטוט: „If matter containing entropy is dropped into a black hole, the total entropy in the universe as determined by observers outside the black hole decreases.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 7 · confirmed
+- **c20** לפי המאמר ב-Scientific American, בקנשטיין הבין שהתיאור המקובל אז של חור שחור הפר את החוק השני של התרמודינמיקה.
+  - ציטוט: „Bekenstein realized that the accepted description (at the time) of a black hole violated the second law of thermodynamics.“
+  - [Scientific American, Cocktail Party Physics, 2015](https://www.scientificamerican.com/blog/cocktail-party-physics/in-memoriam-jacob-bekenstein-1947-2015-and-black-hole-entropy/) · שורה 16 · confirmed
+- **c8** לפי וולד, וילר קיבל את חריגת חוקי שימור הבריון והלפטון, אך לא היה נוח לו עם חריגה דומה של החוק השני של התרמודינמיקה.
+  - ציטוט: „However, he was not comfortable with the idea of a similar transcendence of the second law of thermodynamics“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 7 · confirmed
+- **c11** לפי וולד, בקנשטיין בחר בשטח האופק כמייצג את אנטרופיית החור השחור והסיק שהיא פרופורציונלית הפוך לקבוע פלנק.
+  - ציטוט: „He soon settled on horizon area (rather than on some other monotonic function of area) as representing black hole entropy and deduced that the entropy must be inversely proportional to Planck’s constant.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 9 · confirmed
+- **c13** לפי וולד, בקנשטיין ניסח חוק שני מוכלל, שלפיו סכום האנטרופיה מחוץ לחורים שחורים ושל החורים השחורים לעולם אינו קטן.
+  - ציטוט: „Bekenstein incorporated black hole entropy into a generalized second law—that the sum of the entropy outside black holes plus the newly proposed entropy of black holes must never decrease“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 10 · confirmed
+- **c37** לפי PAW, עבודת הדוקטורט של בקנשטיין הכילה את עבודתו פורצת הדרך על אנטרופיית חורים שחורים.
+  - ציטוט: „Bekenstein’s doctoral dissertation contained his groundbreaking work on black-hole entropy.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 4 · confirmed
+- **c43** לפי פירן, בקנשטיין כסטודנט לדוקטורט נאבק בהרבה אנשים שלא אהבו את הרעיון החדש.
+  - ציטוט: „Young Jacob, still a PhD student, had to struggle with many who disliked the new concept.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c44** פירן נזכר במדען נכבד שביטל את הרעיון כ"צירוף מקרים ממדי בלבד".
+  - ציטוט: „I vividly recall a distinguished scientist who dismissed all this as “a mere dimensional coincidence.”“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c10** וולד, שלמד עם בקנשטיין בפרינסטון, כתב שראה בפרויקט של בקנשטיין פרויקט נואש שלא סביר שיוביל לדבר פורה.
+  - ציטוט: „As a fellow student with Bekenstein at Princeton, I regarded the project as foolhardy and highly unlikely to lead to anything fruitful.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 9 · confirmed
+- **c24** לפי JTA, הוקינג התנגד וטען שחורים שחורים אינם יכולים לקרון דבר ולכן אין להם טמפרטורה, ובכנס בצרפת הוא התעמת בכעס עם בקנשטיין.
+  - ציטוט: „Hawking disagreed, maintaining that black holes could not radiate anything and therefore had no temperature. At a conference in France that year, Hawking gathered a few colleagues and angrily confronted Bekenstein.“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 8 · confirmed
+- **c25** בקנשטיין סיפר על ההתעמתות מול בכירים: הוא היה רק אחרי הדוקטורט ושאל את עצמו אם הוא טיפש והם יודעים את האמת.
+  - ציטוט: „These three were senior people. I was just out of my Ph.D. You worry whether you are just stupid and these guys know the truth,“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 9 · confirmed
+- **c14** לפי וולד, התרמודינמיקה שהציע בקנשטיין לא הייתה עקבית לחלוטין, כי מתמטית היה צריך לייחס לחור השחור טמפרטורה שאינה אפס, ואילו אז נראה ברור שטמפרטורתו היא אפס מוחלט.
+  - ציטוט: „the black hole would need to be assigned a nonzero temperature, but it seemed clear at the time that the physical temperature of a black hole must be absolute zero“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 11 · confirmed
+- **c15** לפי וולד, הוקינג הראה שבגלל תהליך יצירת חלקיקים קוונטי חורים שחורים קורנים בטמפרטורה סופית.
+  - ציטוט: „The final major breakthrough occurred when Hawking showed that as a result of a quantum particle creation process, black holes radiate at a finite temperature.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 11 · confirmed
+- **c16** לפי וולד, הנוסחה של הוקינג לטמפרטורת חור שחור אפשרה לקבוע את הגורם המספרי המדויק בנוסחת האנטרופיה של בקנשטיין.
+  - ציטוט: „Hawking’s formula for the temperature of a black hole allowed one to fix the precise numerical factor in Bekenstein’s formula for black hole entropy.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 11 · confirmed
+- **c27** בקנשטיין אמר שהוא כתב את הנוסחה ראשון והוקינג מצא את ערכו המספרי של הקבוע, כך שיחד מצאו את הנוסחה כפי שהיא היום.
+  - ציטוט: „I wrote it down first, Hawking found the numerical value of the constant, so together we found the formula as it is today,“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 14 · confirmed
+- **c28** בקנשטיין אמר שהקרינה הייתה עבודתו של הוקינג ושלא היה לו מושג איך חור שחור יכול לקרון.
+  - ציטוט: „The radiation was really Hawking’s work. I had no idea how a black hole could radiate.“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 15 · confirmed
+- **c41** לפי PAW, עבודתו של בקנשטיין יצרה את תחום התרמודינמיקה של חורים שחורים, שהפך לבסיס של מדע הכבידה הקוונטית.
+  - ציטוט: „initiated the field of black hole thermodynamics, which became the foundation for the science of quantum gravity.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 6 · confirmed
+- **c12** לפי וולד, העובדה שאנטרופיית חור שחור פרופורציונלית לשטח ולא לנפח עומדת בבסיס כל הרעיונות המודרניים על הולוגרפיה בפיזיקה תיאורטית.
+  - ציטוט: „The fact that black hole entropy is proportional to area rather than volume underlies all modern ideas of “holography” in theoretical physics.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 9 · confirmed
+- **c19** לפי המאמר ב-Scientific American, בקנשטיין הוכיח גם שיש כמות מידע מרבית שניתן לאחסן באזור סופי במרחב, הידועה כחסם בקנשטיין.
+  - ציטוט: „there is a maximum amount of information that can be stored in a finite region of space, a concept now known as the“
+  - [Scientific American, Cocktail Party Physics, 2015](https://www.scientificamerican.com/blog/cocktail-party-physics/in-memoriam-jacob-bekenstein-1947-2015-and-black-hole-entropy/) · שורה 21 · confirmed
+- **c21** לפי המאמר ב-Scientific American, כמה מהרעיונות הגדולים בפיזיקה תיאורטית ב-40 השנים האחרונות נולדו בזכות התובנות של בקנשטיין.
+  - ציטוט: „some of the biggest ideas in theoretical physics in the last 40 years came about because of Bekenstein's insights“
+  - [Scientific American, Cocktail Party Physics, 2015](https://www.scientificamerican.com/blog/cocktail-party-physics/in-memoriam-jacob-bekenstein-1947-2015-and-black-hole-entropy/) · שורה 22 · confirmed
+- **c53** לפי מאיירס, נוסחת בקנשטיין-הוקינג נחשבת כיום לאחד הגילויים המופלאים ביותר בפיזיקה יסודית.
+  - ציטוט: „The Bekenstein-Hawking formula, S=A/4G, is now widely regarded as one of the most remarkable discoveries in fundamental physics.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 20 · confirmed
+- **c45** לפי פירן, בקנשטיין הציוני ב-1974 עשה צעד חלוצי נוסף כשעבר לאוניברסיטת בן-גוריון הצעירה בבאר שבע.
+  - ציטוט: „Then, in 1974, the young and Zionist Jacob made another pioneering move.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c38** לפי PAW, ב-1974 הצטרף בקנשטיין לאוניברסיטת בן-גוריון, ב-1978 הפך לפרופסור מן המניין וב-1983 ליושב ראש המחלקה לאסטרופיזיקה.
+  - ציטוט: „In 1974, Bekenstein joined the Ben-Gurion University in Israel, becoming a full professor in 1978 and chair of the astrophysics department in 1983.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 5 · confirmed
+- **c46** לפי פירן, בקנשטיין בנה את משפחתו בבאר שבע, חי שם 15 שנה ועבר לאוניברסיטה העברית ב-1990.
+  - ציטוט: „Jacob built his family in Be’er Sheva and spent the next 15 years there before moving to the Hebrew University of Jerusalem in 1990.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c39** לפי PAW, ב-1990 הפך בקנשטיין לפרופסור באוניברסיטה העברית ושלוש שנים אחר כך לראש המחלקה לפיזיקה תיאורטית.
+  - ציטוט: „In 1990, he became a professor at the Hebrew University of Jerusalem and head of the theoretical physics department three years later.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 5 · confirmed
+- **c34** לפי הידען, בקנשטיין זכה בפרס וולף 2012 ובפרס איינשטיין של האגודה האמריקאית לפיזיקה לשנת 2014.
+  - ציטוט: „the 2012 Wolf Prize and the 2014 Einstein Prize of the American Physical Society“
+  - [הידען, הספד לבקנשטיין, 2015](https://hayadan.com/jacob-bekenstein-passed-away-1908156) · שורה 8 · confirmed
+- **c32** לפי הידען, ועדת פרס ישראל כתבה שבקנשטיין הציע לייחס לחורים שחורים אנטרופיה התלויה בשטח פניהם והוכר בעולם כאבי התרמודינמיקה של חורים שחורים.
+  - ציטוט: „Prof. Bekenstein proposed to attribute to black holes an entropy that is characteristic of their surface area, and he was internationally recognized as the father of the thermodynamics of black holes.“
+  - [הידען, הספד לבקנשטיין, 2015](https://hayadan.com/jacob-bekenstein-passed-away-1908156) · שורה 10 · confirmed
+- **c30** לפי JTA, בקנשטיין חבש כיפה וזכה בפרס וולף ב-2012, וחלק סברו שהיה ראוי לפרס נובל.
+  - ציטוט: „Bekenstein, who wore a kippah and won Israel’s prestigious Wolf Prize in 2012, should have won the Nobel Prize for his contributions to science“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 16 · confirmed
+- **c31** לפי JTA, הוקינג אמר שהוא רוצה שמשוואת האנטרופיה של בקנשטיין-הוקינג תיחרט על מצבתו.
+  - ציטוט: „Hawking said he wanted the Bekenstein-Hawking entropy equation engraved on his tombstone.“
+  - [JTA, 14.3.2018](https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries) · שורה 16 · confirmed
+- **c35** בראיון ב-2005 אמר בקנשטיין שהוא חושב שהוא עדיין עושה דברים חשובים, אך לוקח זמן לציבור ואף למדענים חשובים להבין מה עשה.
+  - ציטוט: „I think I'm still doing important things, but it takes time for the public, and even the important scientists, to grasp what you've done.“
+  - [הידען, הספד לבקנשטיין, 2015](https://hayadan.com/jacob-bekenstein-passed-away-1908156) · שורה 12 · confirmed
+- **c48** בקנשטיין אמר, כיהודי שומר מצוות, שהוא מעוניין לדעת איך הטבע עובד.
+  - ציטוט: „Particularly as an observant Jew, I’m interested in knowing how nature works“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c49** לפי פירן, בקנשטיין היה צמחוני קפדן מטעמים מוסריים.
+  - ציטוט: „He was also a strict vegetarian, adopting this stance on moral grounds long before it became a fad.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c17** וולד כתב שבקנשטיין היה צנוע מאוד כסטודנט וכזוכה בפרס וולף, ושרעיונו על אנטרופיה שפרופורציונלית לשטח הוא מורשת עמוקה לפיזיקה תיאורטית.
+  - ציטוט: „Bekenstein was very modest as a graduate student and was equally modest as a winner of the Wolf Prize.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 12 · confirmed
+- **c1** לפי ווֹלד, ג'ейкוב דייוויד בקנשטיין מת מהתקף לב ב-16 באוגוסט 2015 בהלסינקי, פינלנד, שם ביקר כדי להרצות בסמינר.
+  - ציטוט: „Jacob David Bekenstein died of a heart attack on 16 August 2015 in Helsinki, Finland, where he was visiting to present a seminar.“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 3 · confirmed
+- **c36** לפי PAW, בקנשטיין היה פרופסור אמריטוס לפיזיקה עיונית באוניברסיטה העברית ומת במפתיע מהתקף לב ב-16 באוגוסט 2015 בגיל 68.
+  - ציטוט: „died, unexpectedly, of a heart attack, Aug. 16, 2015. He was 68.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 3 · confirmed
+- **c50** לפי פירן, בקנשטיין הותיר אישה, שלושה ילדים מדענים ושבעה נכדים.
+  - ציטוט: „He is survived by his wife, Bilha, three children, all of them scientists, and seven grandchildren.“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 10 · confirmed
+- **c47** לפי פירן, חסם האנטרופיה של בקנשטיין עורר מחלוקת בסדרת מאמרים ב-Physical Review מול ביל אונרו ובוב וולד.
+  - ציטוט: „The exchange took place in the form of a series of Physical Review papers by Jacob on one hand and Bill Unruh and Bob Wald on the other“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 8 · confirmed
+- **c40** לפי PAW, בקנשטיין הותיר אישה, שלושה ילדים ושישה נכדים.
+  - ציטוט: „He is survived by his wife, Bilha; three children; and six grandchildren.“
+  - [Princeton Alumni Weekly, memorial](https://paw.princeton.edu/memorial/jacob-d-bekenstein-72) · שורה 7 · confirmed
+- **c51** לפי רוב מאיירס, באביב אותה שנה בקנשטיין היה סטודנט בן 25 בפרינסטון.
+  - ציטוט: „In the spring of that year, Jacob Bekenstein, then a 25 year-old graduate student“
+  - [Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015](https://arxiv.org/pdf/1512.07646) · שורה 20 · confirmed
+- **c75** לפי המכלול, הקהילה המדעית קיבלה את הרעיון בתחילה בביטול, וגם סטיבן הוקינג ביטל אותו.
+  - ציטוט: „This proposal was initially controversial and faced skepticism from leading physicists including Stephen Hawking“
+  - [arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions](https://arxiv.org/html/2507.03778v2) · שורה 5 · confirmed
+- **c76** לפי המכלול, הקהילה המדעית קיבלה את הרעיון בתחילה בביטול, וגם סטיבן הוקינג ביטל אותו.
+  - ציטוט: „Nonsense, responded most of the leading black-hole physicists, including Hawking and me.“
+  - [arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions](https://ar5iv.labs.arxiv.org/html/2102.11209) · שורה 105 · confirmed
+- **c77** הרעיון: לחור שחור יש אנטרופיה, 1972
+  - ציטוט: „Bekenstein introduced the notion of black hole entropy in 1972“
+  - [Hebrew University, Racah Institute of Physics: Jacob David Bekenstein](https://phys.huji.ac.il/node/3061729) · שורה 2 · confirmed
+- **c78** הרעיון: לחור שחור יש אנטרופיה, 1972
+  - ציטוט: „In 1972 Bekenstein ascribed entropy to black holes.“
+  - [arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions](https://ar5iv.labs.arxiv.org/html/2102.11209) · שורה 60 · confirmed
+- **c79** יעקב בקנשטיין נולד במקסיקו סיטי.
+  - ציטוט: „Bekenstein was born on 1 May 1947 in Mexico City“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 6 · confirmed
+- **c81** ב-1968 הוא קיבל אזרחות אמריקאית.
+  - ציטוט: „became a U.S. citizen in 1968“
+  - [Israel Education (israeled.org): Physicist Jacob Bekenstein dies](https://israeled.org/physicist-jacob-bekenstein-dies/) · שורה 3 · confirmed
+- **c84** הוקינג טען בתחילה שחור שחור אינו יכול לקרון אנרגיה, ולכן אין לו אנטרופיה.
+  - ציטוט: „But a black hole could not radiate, and thus it could have no temperature and therefore no entropy.“
+  - [Physics Today: Stephen Hawking's latest physics pronouncements inspire wide attention](https://physicstoday.aip.org/opinion/stephen-hawkings-latest-physics-pronouncements-inspire-wide-attention) · שורה 26 · confirmed
+- **c86** בין 1972 ל-1974 היה בקנשטיין בתר-דוקטורט באוניברסיטת טקסס באוסטין.
+  - ציטוט: „After a two-year postdoc at the University of Texas at Austin,“
+  - [Physics Today, Robert Wald, obituary, 2015](https://physicstoday.aip.org/obituaries/jacob-david-bekenstein) · שורה 6 · confirmed
+- **c87** בין 1972 ל-1974 היה בקנשטיין בתר-דוקטורט באוניברסיטת טקסס באוסטין.
+  - ציטוט: „Two years later, in 1974, he immigrated to Israel.“
+  - [הידען, הספד לבקנשטיין, 2015](https://hayadan.com/jacob-bekenstein-passed-away-1908156) · שורה 7 · confirmed
+- **c90** לפי נימוקי פרס וולף, הוא הראה שלחורים שחורים יש תכונה סטטיסטית-תרמודינמית שנקראת אנטרופיה.
+  - ציטוט: „that showed they can possess a statistical-thermodynamic property called entropy“
+  - [Wolf Foundation: Jacob Bekenstein, Wolf Prize in Physics 2012](https://wolffund.org.il/jacob-bekenstein/) · שורה 7 · confirmed
+- **c91** לפי המכלול, הוא היה יהודי מאמין שראה קשר בין אמונתו לעבודתו המדעית.
+  - ציטוט: „בקנשטיין היה יהודי דתי, חובש כיפה“
+  - [הידברות: הפיזיקאי הדתי יעקב בקנשטיין](https://www.hidabroot.org/article/152495) · שורה 15 · confirmed
+- **c92** לפי המכלול, הוא היה יהודי מאמין שראה קשר בין אמונתו לעבודתו המדעית.
+  - ציטוט: „אני מסתכל על העולם כתוצר של העבודה של הקדוש ברוך הוא“
+  - [הידברות: הפיזיקאי הדתי יעקב בקנשטיין](https://www.hidabroot.org/article/152495) · שורה 15 · confirmed
+- **c93** ב-1972
+  - ציטוט: „In his 1972 paper [4], Bekenstein introduces the concept of black hole entropy“
+  - [arXiv: Bekenstein-Hawking Entropy: A Brief Overview](https://arxiv.org/html/2507.03778v1) · שורה 13 · confirmed
+- **c94** ב-1972
+  - ציטוט: „Bekenstein (1972) only argues for the proportionality of entropy and area.“
+  - [arXiv: Bekenstein-Hawking Entropy: A Brief Overview](https://ar5iv.arxiv.org/html/1708.05631) · שורה 36 · confirmed
+
+## מקורות (15)
+
+- **src2** Scientific American, Cocktail Party Physics, 2015 · press · https://www.scientificamerican.com/blog/cocktail-party-physics/in-memoriam-jacob-bekenstein-1947-2015-and-black-hole-entropy/
+- **src3** JTA, 14.3.2018 · press · https://www.jta.org/2018/03/14/obituaries/stephen-hawking-boycotted-israel-israeli-academic-inspired-one-biggest-discoveries
+- **src5** Physics Today, Robert Wald, obituary, 2015 · press · https://physicstoday.aip.org/obituaries/jacob-david-bekenstein
+- **src6** Matters of Gravity, APS Topical Group on Gravitation, newsletter, דצמבר 2015 · press · https://arxiv.org/pdf/1512.07646
+- **src7** Princeton Alumni Weekly, memorial · press · https://paw.princeton.edu/memorial/jacob-d-bekenstein-72
+- **src8** הידען, הספד לבקנשטיין, 2015 · press · https://hayadan.com/jacob-bekenstein-passed-away-1908156
+- **src9** arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions · reference · https://arxiv.org/html/2507.03778v2
+- **src10** arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions · reference · https://ar5iv.labs.arxiv.org/html/2102.11209
+- **src11** Hebrew University, Racah Institute of Physics: Jacob David Bekenstein · official · https://phys.huji.ac.il/node/3061729
+- **src12** Israel Education (israeled.org): Physicist Jacob Bekenstein dies · press · https://israeled.org/physicist-jacob-bekenstein-dies/
+- **src13** Physics Today: Stephen Hawking's latest physics pronouncements inspire wide attention · press · https://physicstoday.aip.org/opinion/stephen-hawkings-latest-physics-pronouncements-inspire-wide-attention
+- **src14** Wolf Foundation: Jacob Bekenstein, Wolf Prize in Physics 2012 · organisation · https://wolffund.org.il/jacob-bekenstein/
+- **src15** הידברות: הפיזיקאי הדתי יעקב בקנשטיין · press · https://www.hidabroot.org/article/152495
+- **src16** arXiv: Bekenstein-Hawking Entropy: A Brief Overview · other · https://arxiv.org/html/2507.03778v1
+- **src17** arXiv: Bekenstein-Hawking Entropy: A Brief Overview · other · https://ar5iv.arxiv.org/html/1708.05631
+
+## תמונות (11)
+
+- **m1** יעקב בקנשטיין עומד מול לוחות גיר מכוסי משוואות במשרדו באוניברסיטה העברית בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bekenstein100.JPG · Wikimedia Commons · קרדיט: Bekenstein · רישיון: Public domain
+- **m3** תרשים של כדור עם חור שחור במרכזו ומשוואות בקנשטיין והוקינג, שמוביל עד משוואת איינשטיין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Deriving_Emergent_gravity_from_microscopic_theories.jpg · Wikimedia Commons · קרדיט: Yormahmad Kholov · רישיון: CC BY-SA 4.0
+- **m4** איור של אופק אירועים של חור שחור כמשטח מחולק למשולשים, ומסומנים בו שטח פלנק אחד ויחידת אנטרופיה אחת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bekenstein-Hawking_entropy_of_a_black_hole.jpg · Wikimedia Commons · קרדיט: Jacob D. Bekenstein · רישיון: CC BY-SA 3.0
+- **m5** נוסחת אנטרופיית חור שחור, שבה האנטרופיה פרופורציונלית לשטח A.
+  - מקור: https://commons.wikimedia.org/wiki/File:Black_Hole_Entropy_%28reduced%29.png · Wikimedia Commons · קרדיט: Entropy1963 · רישיון: Public domain
+- **m11** סטיבן הוקינג, דיוויד גרוס ואדוארד ויטן בכנס מיתרים בהודו, 2001
+  - מקור: https://commons.wikimedia.org/wiki/File:Gross_Witten_Hawking_TIFR_2001.jpg · Wikimedia Commons · קרדיט: Finemann · רישיון: CC0
+- **m12** סטיבן הוקינג מקבל העתק של כתב ידו של איינשטיין אחרי הרצאה באוניברסיטה העברית בירושלים, 2006
+  - מקור: https://commons.wikimedia.org/wiki/File:Stephan_Hawking_receives_faximily_of_Einsteins_handwriting_after_public_lecture_at_Hebrew_University_of_Jerusalem_14-12-2006.jpg · Wikimedia Commons · קרדיט: No machine-readable author provided. Avibliz assumed (based on copyright claims). · רישיון: Public domain
+- **m13** סטיבן הוקינג במסיבת עיתונאים בספרייה הלאומית של צרפת, 2006
+  - מקור: https://commons.wikimedia.org/wiki/File:Stephen_Hawking_050506.jpg · Wikimedia Commons · קרדיט: ²°¹°° · רישיון: Public domain
+- **m15** שער בלייר, בניין גותי עם שני מגדלים בקמפוס אוניברסיטת פרינסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Blair_Arch%2C_Princeton%2C_New_Jersey.jpg · Wikimedia Commons · קרדיט: Julian Lupyan · רישיון: CC0
+- **m17** ספריית פירסטון באוניברסיטת פרינסטון, ולפניה פסל ברונזה של ז'ק ליפשיץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Firestone_Library%2C_Princeton_University%2C_Princeton%2C_New_Jersey.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m18** בנייני אבן גותיים בקמפוס פרינסטון, ובמרחק מגדל הולדר
+  - מקור: https://commons.wikimedia.org/wiki/File:Gothic_hall_and_Holder_Hall_tower%2C_Princeton_University%2C_Princeton%2C_New_Jersey.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m19** שביל בין עצי סתיו ליד אולם אלכסנדר בפרינסטון, ניו ג'רזי
+  - מקור: https://commons.wikimedia.org/wiki/File:Path_behind_Alexander_Hall%2C_Princeton%2C_New_Jersey.jpg · Wikimedia Commons · קרדיט: Julian Lupyan · רישיון: CC0
+
+## סרטונים (5)
+
+- **m6** הרצאתו של פרופ' יעקב בקנשטיין "תרמודינמיקה: ממנועי קיטור ועד חורים שחורים" בכנס אדמס של האקדמיה הלאומית הישראלית למדעים, ינואר 2015. · https://www.youtube.com/watch?v=beXMrgon4eo · The Israel Academy of Sciences and Humanities
+- **m7** הרצאתו של פרופ' עופר להב על היקום לפי בקנשטיין, מחורים שחורים ועד תורת גרביטציה חדשה, בערב עיון לזכרו באקדמיה הלאומית הישראלית למדעים ב-2016. · https://www.youtube.com/watch?v=PVG2dByFO1o · The Israel Academy of Sciences and Humanities
+- **m8** הרצאת בקנשטיין במכון רקח לפיזיקה באוניברסיטה העברית, שבה בקנשטיין מוצג כמי שגילה את אנטרופיית החורים השחורים. · https://www.youtube.com/watch?v=5_9K5qTcgI4 · Hebrew University of Jerusalem
+- **m9** ג'ון וילר מספר בראיון בסדרת Web of Stories על פיינמן ועל יעקב בקנשטיין. · https://www.youtube.com/watch?v=aP1rRlYPMO4 · Web of Stories - Life Stories of Remarkable People
+- **m10** הרצאת הזיכרון לבקנשטיין לשנת 2020 באוניברסיטה העברית, שבה רוברט וולד מרצה על חורים שחורים ותרמודינמיקה. · https://www.youtube.com/watch?v=lBi3l89kfL8 · פיזיקה בעברית
+
+## מחלוקות (3)
+
+- באיזו שנה קיבל בקנשטיין את פרס איינשטיין של האגודה האמריקאית לפיזיקה?
+  - וולד כותב 2015 ‹c3›
+  - הידען כותב שהפרס הוא לשנת 2014 ‹c34›
+- כמה נכדים הותיר בקנשטיין?
+  - Princeton Alumni Weekly כותב שישה נכדים ‹c40›
+  - פירן כותב שבעה נכדים ‹c50›
+- מתי הציע בקנשטיין את האנטרופיה של חורים שחורים?
+  - ב-1972 ‹c93, c94›
+  - לפי רוב מאיירס, באביב 1973 היה בקנשטיין סטודנט בן 25 בפרינסטון שסיים את הדוקטורט שלו. ‹c51›
+
+## מה לא נמצא
+
+- העמוד לא יודע באיזה כנס בצרפת התעמת הוקינג עם בקנשטיין
+- העמוד לא יודע מי המדען הנכבד שביטל את הרעיון
+
+## הערות מהדרך
+
+- מחלוקת שנרשמה במחקר: שנת פרס וולף: רוב המקורות מציינים 2012, ומקורות אחדים מזכירים 1988 וייתכן שמדובר בפרס של הוקינג
+- מחלוקת שנרשמה במחקר: שנת פרס איינשטיין של APS: רוב המקורות אומרים 2015 והידען אומר 2014
+- מחלוקת שנרשמה במחקר: הקרדיט: בקנשטיין ניסח את הקשר בין אנטרופיה לשטח האופק, והוקינג חישב את הקבוע המספרי והראה את קרינת הוקינג, ובתחילה הוקינג התנגד לרעיון
+- מחלוקת שנרשמה במחקר: מספר הנכדים משתנה בין המקורות

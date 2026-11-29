@@ -1,0 +1,288 @@
+# דף מידע: זכרון מנחם – עמותה לילדי סרטן ולמשפחותיהם
+
+`zichron-menachem-childhood-cancer-support` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (59)
+
+- **c1** שר החינוך נפתלי בנט הודיע למירי וחיים ארנטל, מייסדי עמותת "זכרון מנחם", על זכייתם בפרס ישראל על מפעל חיים (לשנת תשע"ט).
+  - ציטוט: „שר החינוך נפתלי בנט הודיע היום (ג') על זכייתם של מירי וחיים ארנטל“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 3 · confirmed
+- **c3** לפי ynet, בני הזוג ארנטל, תושבי ירושלים, התחתנו ב-1973 ונולדו להם שישה ילדים.
+  - ציטוט: „הזוג ארנטל, תושבי ירושלים, התחתנו בשנת 1973 ונולדו להם שישה ילדים.“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 4 · confirmed
+- **c11** מנחם, בנם הבכור של חיים ומירי, אובחן כחולה סרטן בגיל שנה ונלחם במחלה 14 שנה עד שנפטר.
+  - ציטוט: „מנחם, שהיה בנם הבכור של חיים ומירי, אובחן כחולה סרטן בגיל שנה. הוא נלחם בה במשך 14 שנה - עד שנכנע.“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 6 · confirmed
+- **c2** לאחר מות בנם ממחלת הסרטן ב-1990 הקימו בני הזוג ארנטל את המרכז הישראלי לסיוע לילדים חולי סרטן ולבני משפחותיהם.
+  - ציטוט: „לאחר מות בנם ממחלת הסרטן ב-1990 הקימו הזוג ארנטל את המרכז הישראלי לסיוע לילדים חולי סרטן ולבני משפחותיהם.“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 3 · confirmed
+- **c50** מירי ארנטל סיפרה שהחליטו להקים עמותה כדי לסייע מניסיונם למשפחות אחרות, וארבעה חודשים אחרי מות מנחם הקימו אותה.
+  - ציטוט: „החלטנו להקים עמותה כדי שנוכל לסייע מהניסיון שלנו למשפחות אחרות שנמצאות באותו המצב. ארבעה חודשים לאחר שמנחם נפטר, הקמנו“
+  - [מקור ראשון/nrg, האמא של הילדים חולי הסרטן נחשפת](https://www.makorrishon.co.il/nrg/online/55/ART2/484/407.html) · שורה 106 · confirmed
+- **c49** לפי Jewish News, זכרון מנחם היא עמותה ישראלית שהקימו מירי וחיים ארנטל.
+  - ציטוט: „Founders of the Israeli charity Zichron Menachem scooped up a top award at a conference in Jerusalem.“
+  - [Jewish News UK, Founders of Israeli charity scoop top award](https://www.jewishnews.co.uk/israeli-charity-zichron-founders-israel-prize/) · שורה 1 · confirmed
+- **c26** לפי תיאור הזוכים בטקס פרס ישראל (2019), מאז ייסודה ב-1990 סייעה העמותה ל-47,753 ילדים חולים ובני משפחותיהם.
+  - ציטוט: „מאז ייסודה בשנת 1990, סייעה העמותה ל־47,753 ילדים חולים ובני משפחותיהם.“
+  - [וואלה, טקס פרס ישראל תשע"ט, 9.5.2019](https://news.walla.co.il/item/3235174) · שורה 20 · confirmed
+- **c68** זכרון מנחם היא עמותה ישראלית ללא מטרות רווח שמרכזה בירושלים ומתמקדת בתמיכה בילדים עם סרטן ובמשפחותיהם.
+  - ציטוט: „Zichron Menachem, the sponsor and organizer of the trip, is an Israeli nonprofit organization.“
+  - [Jerusalem Post, Prognosis: Life](https://www.jpost.com/israel-news/prognosis-life-600115) · שורה 36 · confirmed
+- **c43** ב-2015 הוענק למירי ארנטל, מייסדת זכרון מנחם, פרס ירושלים מיוחד לרגל 25 שנות חסד.
+  - ציטוט: „פרס ירושלים מיוחד לרגל 25 שנות חסד יוענק לגב' מירי ארנטל מייסדת“
+  - [בחדרי חרדים, זוכי פרס ירושלים תשע"ה](https://www.bhol.co.il/news/166332) · שורה 21 · confirmed
+- **c48** מירי ארנטל נולדה וגדלה בירושלים, בת רביעית במשפחה חרדית בת שבעה ילדים.
+  - ציטוט: „מירי נולדה וגדלה בירושלים, בת רביעית במשפחה חרדית בת שבעה ילדים.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 14 · confirmed
+- **c4** לפי ynet, שנה לאחר הולדת בנם הבכור מנחם הוא אובחן בלוקמיה ונאבק במחלה יותר מ-14 שנים.
+  - ציטוט: „שנה לאחר הולדת בנם הבכור מנחם, הוא אובחן בסרטן מסוג לוקמיה ונאבק במחלה במשך יותר מ-14 שנים.“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 4 · confirmed
+- **c47** לפי ישראל היום, אחרי בדיקת מח עצם אובחן מנחם סופית כחולה בסרטן הדם.
+  - ציטוט: „מנחם עבר בדיקת מח עצם, ואז אובחן סופית כחולה בסרטן הדם.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 23 · confirmed
+- **c22** לפי ישראל היום, במשך 14 שנה המחלה של מנחם התגלתה, טופלה, נסוגה ותקפה שוב חמש פעמים.
+  - ציטוט: „חמש פעמים במשך 14 שנה היא התגלתה, טופלה, היתה בנסיגה, ותקפה שוב.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 29 · confirmed
+- **c21** כשמנחם היה בן 14 המחלה חזרה בפעם הרביעית, והרופאים המליצו על השתלת מח עצם, הליך חדשני שרק 122 חולים בארץ עברו אז; אחיו צביקי תרם לו.
+  - ציטוט: „זה היה הליך חדשני בתקופה ההיא, רק 122 חולים עברו אותו בארץ. אחיו צביקי התאים לו התאמה מלאה ותרם לו.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 35 · confirmed
+- **c23** מירי סיפרה שבעבר (כ-40 שנה לפני 2019) לא דיברו על סרטן כמו היום ולא אמרו את המילה במפורש.
+  - ציטוט: „לפני 40 ומשהו שנה לא דיברו על סרטן כמו שמדברים היום.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 22 · confirmed
+- **c13** בני הזוג נזכרו שבזמן מאבק בנם במחלה לא היה מי שיושיט להם יד.
+  - ציטוט: „הם נזכרו שבזמן מאבק בנם במחלה לא היה מישהו בנמצא שיושיט להם יד.“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 11 · confirmed
+- **c18** לפי ג'רוזלם פוסט, מנחם נפטר ב-8 באפריל 1990 בגיל 15 וחצי.
+  - ציטוט: „He was 15 and a half on the day he died, April 8, 1990.“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 40 · confirmed
+- **c12** ארבעה חודשים לאחר מות בנם העלו בני הזוג רעיון ליצור גוף של תרומות דם עבור חולי סרטן.
+  - ציטוט: „ארבעה חודשים לאחר מות הבן, העלו בני הזוג רעיון ליצור גוף של תרומות דם עבור חולי סרטן.“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 8 · confirmed
+- **c40** לפי Aish.com, חודש אחרי השיחה בין בני הזוג החליטו לפעול, ושלושה חודשים אחר כך קיימו את האירוע הראשון של העמותה.
+  - ציטוט: „A month after this conversation they made the decision to do something, and three months later they held the first event for Zichron Menachem“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 20 · confirmed
+- **c41** לפי ה-Jewish Chronicle, כדי לממן את הארגון החדש ערכו בני הזוג קונצרט גדול עם אברהם פריד ומרדכי בן דוד.
+  - ציטוט: „the couple hosted a big concert with Avraham Fried and Mordechai Ben David“
+  - [The Jewish Chronicle, Israel Prize 2019](https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb) · שורה 12 · confirmed
+- **c20** בתחילה, בגלל הקושי שחוו במציאת תורמי דם, הקימו בני הזוג בהדסה עין כרם מאגר תורמים פוטנציאליים.
+  - ציטוט: „בתחילה, לנוכח ניסיונם הקשה במציאת תורמים של מרכיבי דם, הקימו בני הזוג בהדסה עין כרם מאגר של תורמים פוטנציאליים“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 48 · confirmed
+- **c15** במבנה העמותה בירושלים מגיעים בבקרים ילדים שמערכת החיסון שלהם אינה מאפשרת להם ללכת לגן ולבית הספר.
+  - ציטוט: „בבקרים מגיעים למקום ילדים שהמערכת החיסונית שלהם לא מאפשרת להם ללכת לגן ולבית הספר.“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 12 · confirmed
+- **c51** במרכז היום של העמותה, בראיון משנת 2014, מגיעים בבוקר ילדים שמערכת החיסון שלהם לקויה ואינם יכולים ללכת לגן או לכיתה רגילה.
+  - ציטוט: „בבוקר מגיעים ילדים שמערכת החיסון שלהם לקויה ואינם יכולים ללכת לגן או לכיתה רגילה.“
+  - [מקור ראשון/nrg, האמא של הילדים חולי הסרטן נחשפת](https://www.makorrishon.co.il/nrg/online/55/ART2/484/407.html) · שורה 107 · confirmed
+- **c54** מירי ארנטל אמרה בטקס שהעמותה מספקת לאחרים בדיוק את מה שחסר להם: בית חם לילדים חולים שאינם יכולים ללכת לגן ולבית הספר.
+  - ציטוט: „בדיוק את מה שהיה חסר לנו, אנחנו מספקים לאחרים: בית חם לילדים החולים, שאינם יכולים ללכת לגן ולבתי הספר“
+  - [וואלה, טקס פרס ישראל תשע"ט, 9.5.2019](https://news.walla.co.il/item/3235174) · שורה 23 · confirmed
+- **c66** לפי Aish.com, העמותה מסיעה מדי יום מאות ילדים באוטובוס אל בית החלומות, מרכז מלא פעילויות.
+  - ציטוט: „Today, the organization brings hundreds of children each day by bus to its House of Dreams“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 24 · confirmed
+- **c69** לפי כל-זכות, העמותה מפעילה מרכז יום, מרכז אירוח למשפחות, תוכניות להשלמת לימודים, חוגים וסדנאות.
+  - ציטוט: „בין שאר פעילויותיה, העמותה מנהלת מרכז יום חינוכי חברתי שיקומי, מרכז אירוח למשפחות, תוכניות להשלמת לימודים, חוגים וסדנאות“
+  - [כל-זכות, זיכרון מנחם](https://www.kolzchut.org.il/he/%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F_%D7%9E%D7%A0%D7%97%D7%9D) · שורה 2 · confirmed
+- **c36** לפי ג'רוזלם פוסט (2019), הארגון מציע בין השאר מקום אירוח למשפחות, קבוצות תמיכה להורים, מרכז יום חינוכי בירושלים ובנק דם משלו.
+  - ציטוט: „In addition to a guesthouse for families while children from out of town are being treated, ZM offers support groups for parents, an educational day center in Jerusalem, its own blood bank“
+  - [Jerusalem Post, Prognosis: Life](https://www.jpost.com/israel-news/prognosis-life-600115) · שורה 54 · confirmed
+- **c33** להורים שילדם נפטר מציעה העמותה מפגשי ליווי חודשיים במשך 12 חודשים.
+  - ציטוט: „For 12 months, parents of a child who has died are given monthly coaching sessions.“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 127 · confirmed
+- **c70** לפי כל-זכות, העמותה מפעילה גם מאגר תורמי מח עצם, מאגר תורמי דם וטרומבוציטים והתאמת פאות.
+  - ציטוט: „מאגר תורמי מח עצם באמצעות דגימת רוק, מאגר תורמי דם וטרומבוציטים, התאמת פאה נוכרית ועוד“
+  - [כל-זכות, זיכרון מנחם](https://www.kolzchut.org.il/he/%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F_%D7%9E%D7%A0%D7%97%D7%9D) · שורה 2 · confirmed
+- **c39** לפי Aish.com, ב-2011 השיקה זכרון מנחם את קמפיין תרומות השיער הארצי הראשון שלה, כדי שלכל חולת סרטן בישראל תהיה פאה.
+  - ציטוט: „In 2011, Zichron Menachem launched its first nationwide hair donation campaign, ensuring every cancer patient in Israel has a wig.“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 25 · confirmed
+- **c62** חיים ארנטל תכנן בית חולים נייד, הראשון מסוגו, שליווה את העמותה ברחבי אירופה.
+  - ציטוט: „Years later Chaim invited him to see the Zichron Menachem portable hospital, the first of its kind.“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 33 · confirmed
+- **c31** לפי ג'רוזלם פוסט, תנאי ההשתתפות בתוכניות הם שיש ילד הנלחם בסרטן ושהמשפחה ישראלית.
+  - ציטוט: „there must be a child fighting cancer and the family must be Israeli“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 96 · confirmed
+- **c32** משתתפים בעמותה באים מכל רקע: דתיים וחילונים, יהודים, נוצרים, מוסלמים ודרוזים.
+  - ציטוט: „Children and family members come from every kind of background: religious, non-religious; Jewish, Christian, Muslim, Druze“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 98 · confirmed
+- **c6** לפי ועדת הפרס, לעמותה פרויקטים רבים נוספים המשלבים אוכלוסיות מגוונות ללא הבדלי דת, גזע או מין.
+  - ציטוט: „לעמותה פרויקטים רבים נוספים שמשלבים אוכלוסיות מגוונות, ללא הבדלי דת, גזע או מין“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 6 · confirmed
+- **c34** במאי 2019 נסעו כ-100 הורים וילדים ללונדון לשבוע, בהוצאות מלאות של העמותה.
+  - ציטוט: „In May this year, about 100 parents and children went to London for a week, all expenses paid.“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 69 · confirmed
+- **c35** בטיסה ללונדון ב-2019 היו 130 ילדים ישראלים הנלחמים בסרטן ועוד 110 מתנדבים מלווים.
+  - ציטוט: „With a seating capacity of 279, our Boeing 777 included 130 Israeli children fighting cancer along with another 110 volunteer facilitators.“
+  - [Jerusalem Post, Prognosis: Life](https://www.jpost.com/israel-news/prognosis-life-600115) · שורה 32 · confirmed
+- **c64** סירה, נערה בת 14 ערביה-ישראלית מוסלמית החולה בסרטן, השתתפה בנסיעה ללונדון.
+  - ציטוט: „As an Arab Israeli who is Muslim, did she ever feel uncomfortable with the religious expressions of others on the trip?“
+  - [Jerusalem Post, Prognosis: Life](https://www.jpost.com/israel-news/prognosis-life-600115) · שורה 120 · confirmed
+- **c37** חיים ארנטל אמר ב-2019 שלפחות 90% מהכסף שמגייסת העמותה מגיע מיחידים.
+  - ציטוט: „at least 90% of money raised comes from individuals“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 138 · confirmed
+- **c38** לפי ג'רוזלם פוסט (2019), העמותה רשומה כעמותה ללא כוונת רווח בארבע מדינות ופועלת לפחות בשש.
+  - ציטוט: „Incorporated as a nonprofit organization in four countries and operating in at least six“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 61 · confirmed
+- **c44** לפי הנימוקים לפרס ירושלים (2015), זכרון מנחם הוא הארגון הראשון בארץ שתמך בהיקף ארצי באוכלוסייה זו.
+  - ציטוט: „זכרון מנחם הינו הארגון הראשון בארץ שתמך באוכלוסייה זו בהיקף ארצי“
+  - [בחדרי חרדים, זוכי פרס ירושלים תשע"ה](https://www.bhol.co.il/news/166332) · שורה 22 · confirmed
+- **c9** השר בנט אמר על הזוג ארנטל שהם מלאכי הנתינה של עם ישראל ושמתוך האובדן יצרו מפעל של חסד.
+  - ציטוט: „הם מלאכי הנתינה של עם ישראל. מתוך האובדן הם יצרו אור בדמות מפעל של חסד“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 7 · confirmed
+- **c7** לפי הודעת משרד החינוך (2019), הארגון הוא הראשון מסוגו ומהמקיפים שהוקמו בישראל לתמיכה רחבה בחולים ובמשפחות.
+  - ציטוט: „הארגון הוא הראשון מסוגו ומהמקיפים שהוקמו בישראל במטרה להעניק תמיכה רחבה לחולים ולמשפחות.“
+  - [ynet, הכרזה על זוכי פרס ישראל](https://www.ynet.co.il/articles/0,7340,L-5488381,00.html) · שורה 8 · confirmed
+- **c10** חיים ארנטל, יליד ה' באייר, קיבל יחד עם מירי את פרס ישראל על מפעל חיים בבנייני האומה בירושלים, ביום הולדתו ה-69.
+  - ציטוט: „יקבל הערב (יום ה') בבנייני האומה בירושלים יחד עם מירי את פרס ישראל על מפעל חיים“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 3 · confirmed
+- **c25** בני הזוג אמרו שבסיוע מענק הפרס, כ-75 אלף שקלים, ישפצו קצת את ביתם.
+  - ציטוט: „עכשיו, בסיוע המענק שנקבל בזכות הפרס, כ־75 אלף שקלים, נצבע ונחדש קצת את הבית“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 74 · confirmed
+- **c28** לפי ג'רוזלם פוסט (אוגוסט 2019), חייו של מנחם העניקו חיים ושמחה לכמעט 36,000 ילדים שנלחמו בסרטן.
+  - ציטוט: „his life has given life and joy to almost 36,000 children who, like him, fought and are fighting cancer.“
+  - [Jerusalem Post, Menachem's enduring gift](https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728) · שורה 58 · confirmed
+- **c46** לפי ג'רוזלם פוסט (אוגוסט 2019), מנחם נלחם בסרטן מגיל 15 חודשים עד מותו בגיל 14 באפריל 1990.
+  - ציטוט: „Menachem, their eldest, battled cancer from the age of 15 months until his death at age 14 in April 1990.“
+  - [Jerusalem Post, Prognosis: Life](https://www.jpost.com/israel-news/prognosis-life-600115) · שורה 39 · confirmed
+- **c45** לפי ה-Jewish Chronicle, מנחם אובחן בלוקמיה כשהיה בן שנתיים.
+  - ציטוט: „Menachem was first diagnosed with leukaemia when he was just two years old.“
+  - [The Jewish Chronicle, Israel Prize 2019](https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb) · שורה 7 · confirmed
+- **c67** לפי Aish.com, מנחם אובחן בלוקמיה כשהיה בן שנתיים.
+  - ציטוט: „Menachem was two years old when he was diagnosed with leukemia“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 9 · confirmed
+- **c19** לפי ה-Jewish Chronicle, מנחם מת בגיל 15 וארבעה חודשים אחר כך הקימו בני הזוג את העמותה.
+  - ציטוט: „Menachem died when he was 15 years old. Four months later, the couple founded the Zichron Menachem charity.“
+  - [The Jewish Chronicle, Israel Prize 2019](https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb) · שורה 9 · confirmed
+- **c60** לפי Aish.com, שבועיים לפני מותו אמר מנחם להוריו שאינו רוצה להמשיך להילחם.
+  - ציטוט: „Just two weeks earlier he had told his parents he no longer wished to fight.“
+  - [Aish.com, After Their Son's Death](https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/) · שורה 11 · confirmed
+- **c61** לפי מירי, שישה ימים לפני מותו ביקש מנחם מהרופא להפסיק גם את עירויי הדם.
+  - ציטוט: „שישה ימים לפני שהוא נפטר, הוא דיבר עם הרופא וביקש ממנו שיפסיק גם את תרומות הדם.“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 38 · confirmed
+- **c58** לפי חיים ארנטל, לפני עשר שנים הגישו בקשה להכרה ממשרד החינוך.
+  - ציטוט: „לפני עשר שנים הגשנו בקשה לקבל איזושהי הכרה ממשרד החינוך“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · שורה 61 · confirmed
+- **c59** לפי חיים ארנטל, ציפו לקבל סמל מוסד מהמדינה, כי הגישו בקשה בנושא "לא מזמן".
+  - ציטוט: „חשבנו שאולי אנחנו הולכים לקבל סוף כל סוף סמל מוסד מהמדינה, שתכיר בנו כי הגשנו בקשה בנושא לא מזמן“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · שורה 15 · confirmed
+- **c-aud-20261128-1** ynet: ארבעה חודשים אחרי המוות העלו בני הזוג את הרעיון להקים גוף של תרומות דם
+  - ציטוט: „ארבעה חודשים לאחר מות הבן, העלו בני הזוג רעיון“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ישראל היום: בט"ו באב, ארבעה חודשים אחרי המוות, כבר הוקמה העמותה
+  - ציטוט: „ארבעה חודשים אחרי מותו של בנם, הוקמה עמותת "זכרון מנחם"“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ה-Jewish Chronicle: ארבעה חודשים אחרי המוות ייסדו בני הזוג את העמותה
+  - ציטוט: „Four months later, the couple founded the Zichron Menachem charity.“
+  - [The Jewish Chronicle, Israel Prize 2019](https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ynet: ארבעה חודשים אחרי המוות העלו בני הזוג את הרעיון להקים גוף של תרומות דם
+  - ציטוט: „ארבעה חודשים לאחר מות הבן, העלו בני הזוג רעיון“
+  - [ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה"](https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ישראל היום: בט"ו באב, ארבעה חודשים אחרי המוות, כבר הוקמה העמותה
+  - ציטוט: „ארבעה חודשים אחרי מותו של בנם, הוקמה עמותת "זכרון מנחם"“
+  - [ישראל היום, כתבה על ארנטל וזכרון מנחם](https://www.israelhayom.co.il/article/655867) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ה-Jewish Chronicle: ארבעה חודשים אחרי המוות ייסדו בני הזוג את העמותה
+  - ציטוט: „Four months later, the couple founded the Zichron Menachem charity.“
+  - [The Jewish Chronicle, Israel Prize 2019](https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb) · audit 2026-11-28 · confirmed
+
+## מקורות (12)
+
+- **src1** ynet, הכרזה על זוכי פרס ישראל · press · https://www.ynet.co.il/articles/0,7340,L-5488381,00.html
+- **src2** ynet, פרס ישראל ביום ההולדת: "חושבים רק על העשייה" · press · https://www.ynet.co.il/articles/mobile/0,7340,L-5505621,00.html
+- **src3** מקור ראשון/nrg, האמא של הילדים חולי הסרטן נחשפת · press · https://www.makorrishon.co.il/nrg/online/55/ART2/484/407.html
+- **src4** Jewish News UK, Founders of Israeli charity scoop top award · press · https://www.jewishnews.co.uk/israeli-charity-zichron-founders-israel-prize/
+- **src5** וואלה, טקס פרס ישראל תשע"ט, 9.5.2019 · press · https://news.walla.co.il/item/3235174
+- **src6** Jerusalem Post, Prognosis: Life · press · https://www.jpost.com/israel-news/prognosis-life-600115
+- **src7** בחדרי חרדים, זוכי פרס ירושלים תשע"ה · press · https://www.bhol.co.il/news/166332
+- **src8** ישראל היום, כתבה על ארנטל וזכרון מנחם · press · https://www.israelhayom.co.il/article/655867
+- **src9** Jerusalem Post, Menachem's enduring gift · press · https://www.jpost.com/jerusalem-report/menachems-enduring-gift-598728
+- **src10** Aish.com, After Their Son's Death · press · https://aish.com/after-their-sons-death-parents-help-hundreds-of-families-to-fight-cancer/
+- **src11** The Jewish Chronicle, Israel Prize 2019 · press · https://www.thejc.com/news/israel/cancer-charity-founders-whose-son-had-leukaemia-presented-with-2019-israel-prize-d08bmbeb
+- **src12** כל-זכות, זיכרון מנחם · official · https://www.kolzchut.org.il/he/%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F_%D7%9E%D7%A0%D7%97%D7%9D
+
+## תמונות (18)
+
+- **m1** מבנה מרכז היום של זכרון מנחם, מוצג בלילה באורות ורודים וצהובים, כשעל קירותיו מוקרנות פרפרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Zichronmenachem_daycenter2.jpg · Wikimedia Commons · קרדיט: Dandin at English Wikipedia · רישיון: CC BY 2.5
+- **m7** שר החינוך גדעון סער מעניק תעודת פרס ישראל תשע"א לפרופ' פנינה קליין, 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Gideon_Saar_giving_Israel_Prize_to_Pnina_Klein_D1139-119.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: CC BY-SA 3.0
+- **m8** זוכי פרס ישראל עומדים יחד על הבמה בטקס שנערך במאי 2022
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_and_Michal_Herzog_at_the_Israel_Prize_awards_ceremony%2C_May_2022_%28ABG_4751%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m9** נשיא המדינה משה קצב מעניק את פרס ישראל לסופרת יהודית הנדל בטקס בתיאטרון ירושלים, 2003
+  - מקור: https://commons.wikimedia.org/wiki/File:Israel_prize_award_ceremony_Moshe_Katsav_presenting_author_Yehudith_Hendel_with_the_literature_Israel_prize_D810-069.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m10** פרופ' מרים בן־פרץ לוחצת ידיים עם בכירים בטקס פרס ישראל, 2006
+  - מקור: https://commons.wikimedia.org/wiki/File:Miriam_Ben_Peretz_receiving_Israel_prize_award_D938-003.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m12** אישה לוחצת את ידו של נשיא המדינה בטקס פרס ישראל במרכז הקונגרסים בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_in_a_ceremonies_at_the_International_Convention_Center%2C_Jerusalem%2C_April_2021_%28MN1_9925%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m13** יאיר אהרוני לוחץ ידיים בעת קבלת פרס ישראל, אפריל 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Yair-ShimonPeres-Bib-IsraelPrize-April2010.jpg · Wikimedia Commons · קרדיט: Gadaharoni · רישיון: CC BY-SA 4.0
+- **m14** שר החינוך זלמן ארן מעניק את פרס ישראל לד"ר יהודית שובל בטקס באוניברסיטה העברית בירושלים, 1965
+  - מקור: https://commons.wikimedia.org/wiki/File:Yehudit_Shoval_-_Zalman_Aran_-_Israel_Prize_1965-05-06.jpg · Wikimedia Commons · קרדיט: Moshe Pridan · רישיון: Public domain
+- **m15** דינה פייטלסון מקבלת את פרס ישראל מידי שר החינוך בן־ציון דינור בטקס הראשון, 1953
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%93%D7%99%D7%A0%D7%94_%D7%A4%D7%99%D7%99%D7%98%D7%9C%D7%A1%D7%95%D7%9F_%D7%9E%D7%A7%D7%91%D7%9C%D7%AA_%D7%90%D7%AA_%D7%A4%D7%A8%D7%A1_%D7%99%D7%A9%D7%A8%D7%90%D7%9C.jpg · Wikimedia Commons · קרדיט: צלם אינו ידוע · רישיון: Public domain
+- **m16** משפחה מצטלמת סביב תעודת פרס ישראל לאחר הזכייה
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%A4%D7%A8%D7%A5.jpg · Wikimedia Commons · קרדיט: Efraim.moreno · רישיון: CC BY-SA 4.0
+- **m17** אישה מחזיקה את פסלון פרס ישראל בטקס שנערך בירושלים באפריל 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%A8%D7%A1_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%91%D7%97%D7%A7%D7%A8_%D7%94%D7%A1%D7%A4%D7%A8%D7%95%D7%AA_%D7%94%D7%A2%D7%91%D7%A8%D7%99%D7%AA%2C_%D7%AA%D7%A9%D7%A4%22%D7%90.jpg · Wikimedia Commons · קרדיט: Joebande123 · רישיון: CC BY-SA 4.0
+- **m19** עובדת מעבדה במשקפי מגן מחזיקה מול העיניים מבחנה קטנה, צילום אמריקאי
+  - מקור: https://commons.wikimedia.org/wiki/File:A_close_up_view_of_Susan_Mowry%2C_a_supervisor_at_the_Human_Leukocyte_Antigen_Division_located_at_a_Navy_Laboratory_in_Kensington%2C_Maryland%2C_verifying_a_donors_identification_on_a_bon_-_DPLA_-_a5efa93792db1ce1fcdad27fdbbe524e.jpeg · Wikimedia Commons · קרדיט: Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 · רישיון: Public domain
+- **m21** ילד מחייך בחולצה שכתוב עליה שהוא חי בזכות תורם מח עצם
+  - מקור: https://commons.wikimedia.org/wiki/File:Give_Life_-_Donner_la_vie_%2837394425121%29.jpg · Wikimedia Commons · קרדיט: Andrew Scheer · רישיון: CC0
+- **m22** קצין צבא אמריקאי מבצע דגימת ליחה מהלחי במבצע גיוס תורמי מח עצם, 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Helping_one_of_our_own_120608-A-EB339-022.jpg · Wikimedia Commons · קרדיט: Sgt. Robert Larson · רישיון: Public domain
+- **m23** איש צוות רפואי בחדר ניתוח מעביר מח עצם שנשאב לשקית סטרילית, 2002
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_021204-N-0696M-171_Surgical_technician_Amina_Sherali_places_recently_transfused_bone_marrow_from_Aviation_Electronics_Technician_1st_Class_Michael_Griffioen_into_a_sterile_bag_in_preparation_for_transplant.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Photographer's Mate 2nd Class Chad McNeeley. · רישיון: Public domain
+- **m25** אדם מבצע דגימת לחי עצמית במבצע גיוס תורמי מח עצם בקליפורניה, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_070831-N-1085W-011_Storekeeper_1st_Class_Mamerto_Bolado%2C_assigned_to_San_Diego-based_aircraft_carrier_USS_Ronald_Reagan_%28CVN_76%29%2C_swabs_his_cheek_during_a_bone_marrow_drive_at_Naval_Air_Station_North_Island.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Mass Communication Specialist 2nd Class Tim Wightman · רישיון: Public domain
+- **m26** תחריט היסטורי של עירוי דם מכלב לאדם, מתוך ספר רפואה משנת 1693
+  - מקור: https://commons.wikimedia.org/wiki/File:4_transfusion.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m27** תרומת דם בבית חולים בקרב שוטר של כוח האיחוד האפריקאי במוגדישו, 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:A_police_officer_serving_under_the_African_Union_Mission_in_Somalia_donates_blood_at_the_AMISOM_Force_Headquarters.jpg · Wikimedia Commons · קרדיט: AMISOM Public Information · רישיון: CC0
+
+## סרטונים (5)
+
+- **m2** ראיון בערוץ 10 עם חיים ארנטל, יו"ר העמותה, ועם תורם שיער לזכרון מנחם, לצורך הכנת פאות לילדים חולי סרטן. · https://www.youtube.com/watch?v=wh0leJ1xURk · zichronmenachem
+- **m3** מייסדת זכרון מנחם מתראיינת על מחלת בנה ועל העזרה שהעמותה העניקה למשפחות, באירוע התרמת שיער. · https://www.youtube.com/watch?v=SDWPnLHfg8A · הידברות
+- **m4** ראיון ברשת ב' ב-2014 עם יו"ר העמותה חיים ארנטל ועם נער חולה סרטן מנתיבות. · https://www.youtube.com/watch?v=CCRSBNFISrg · רבקה שרגא - ייעוץ תקשורתי ויחסי ציבור
+- **m5** סרט של הארגון על עצמו: סיפורם של חמישה ילדים חולי סרטן ועל תוכניות "טיפול בשמחה" ותמיכה שסייעו להם. · https://www.youtube.com/watch?v=0e272J4YMBg · zichronmenachem
+- **m6** סיפור הקמת העמותה ומנחם ארנטל, שאובחן בלוקמיה בגיל שנה, ועל סיוע הארגון למשפחות חולי סרטן. · https://www.youtube.com/watch?v=t7ulocTK0NM · משב - מבית ארגון צהר
+
+## מחלוקות (7)
+
+- כמה ילדים נעזרו בעמותה?
+  - תיאור הזוכים בטקס פרס ישראל (2019): 47,753 ילדים חולים ובני משפחותיהם ‹c26›
+  - ג'רוזלם פוסט (אוגוסט 2019): כמעט 36,000 ילדים שנלחמו בסרטן ‹c28›
+- באיזה גיל אובחן מנחם בסרטן?
+  - ynet: שנה אחרי שנולד ‹c4, c11›
+  - ג'רוזלם פוסט: בגיל 15 חודשים ‹c46›
+  - ה-Jewish Chronicle ו-Aish.com: בגיל שנתיים ‹c45, c67›
+- באיזה גיל נפטר מנחם?
+  - ג'רוזלם פוסט: בגיל 15 וחצי ‹c18›
+  - ה-Jewish Chronicle: בגיל 15 ‹c19›
+  - ג'רוזלם פוסט, בכתבה אחרת: בגיל 14 ‹c46›
+- מתי אמר מנחם שאינו רוצה להמשיך להילחם, ולמי?
+  - Aish.com: שבועיים לפני מותו אמר להוריו שאינו רוצה להמשיך להילחם ‹c60›
+  - מירי, בישראל היום: שישה ימים לפני מותו ביקש מהרופא להפסיק גם את עירויי הדם ‹c61›
+- מתי ביקשו בני הזוג הכרה ממשרד החינוך?
+  - חיים ארנטל, בישראל היום: לפני עשר שנים ‹c58›
+  - חיים ארנטל, ב-ynet: "לא מזמן", ולכן ציפו לקבל סמל מוסד מהמדינה ‹c59›
+- מה קרה ארבעה חודשים אחרי מות מנחם: רק עלה הרעיון, או שהעמותה כבר הוקמה?
+  - ynet: ארבעה חודשים אחרי המוות העלו בני הזוג את הרעיון להקים גוף של תרומות דם ‹c-aud-20261128-1›
+  - ישראל היום: בט"ו באב, ארבעה חודשים אחרי המוות, כבר הוקמה העמותה ‹c-aud-20261128-2›
+  - ה-Jewish Chronicle: ארבעה חודשים אחרי המוות ייסדו בני הזוג את העמותה ‹c-aud-20261128-3›
+- מה קרה ארבעה חודשים אחרי מות מנחם: רק עלה הרעיון, או שהעמותה כבר הוקמה?
+  - ynet: ארבעה חודשים אחרי המוות העלו בני הזוג את הרעיון להקים גוף של תרומות דם ‹c-aud-20261128-1›
+  - ישראל היום: בט"ו באב, ארבעה חודשים אחרי המוות, כבר הוקמה העמותה ‹c-aud-20261128-2›
+  - ה-Jewish Chronicle: ארבעה חודשים אחרי המוות ייסדו בני הזוג את העמותה ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הנתון 47,753 לא נמצא באף מקור. יש לאתר אותו באתר העמותה או בדוח שלה, אחרת לא לצטט אותו.
+- מחלוקת שנרשמה במחקר: ישראל היום מתארת את הפרס ביום העצמאות והעיתונות הכתירה אותו כפרס תשע"ט (2019). אחד מחיפושי הסיכום ציין 2016, וזו כנראה טעות.
+- מחלוקת שנרשמה במחקר: המקורות נבדלים בגיל שבו חלה מנחם (בגיל 2, או כתינוק ב-1976) ובתיאור מחלתו (לוקמיה או סרטן).
+- מחלוקת שנרשמה במחקר: הארץ פרסם ב-2017 שרוב תרומות השיער נמכרות בשוק החופשי ולא הופכות לפאות.
+- מחלוקת שנרשמה במחקר: הקובץ הראשי של המסד אינו כולל מקור ראשוני: אתר פרס ישראל הרשמי ואתר העמותה לא אותרו, ויש להשלים אותם.

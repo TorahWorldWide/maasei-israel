@@ -1,0 +1,367 @@
+# דף מידע: משה פלדנקרייז שיקם את ברכו בלי ניתוח, יצר שיטת תנועה והעמיד את בן-גוריון על הראש
+
+`moshe-feldenkrais-method-founder` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c61** לפי GoodTherapy, פלדנקרייז היה פיזיקאי ישראלי שיישם את לימודי הפיזיקה בתחום הפסיכולוגיה.
+  - ציטוט: „Moshe Feldenkrais was an Israeli physicist who applied the study of physics to the field of psychology.“
+  - [GoodTherapy, Moshe Feldenkrais](https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html) · שורה 53 · confirmed
+- **c38** בכתבת ynet נאמר שמלאו 100 שנה להולדת ד"ר משה פלדנקרייז, שהגה שיטת תנועה הנקראת על שמו והתפרסם כמי שהעמיד את בן-גוריון על הראש.
+  - ציטוט: „שהגה שיטת תנועה הנקראת על שמו והתפרסם כמי שהצליח להעמיד את דוד בן-גוריון על הראש.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 2 · confirmed
+- **c66** לפי אנציקלופדיה זו, פלדנקרייז נולד למשפחה יהודית אוקראינית בסלבוטה שבאימפריה הרוסית.
+  - ציטוט: „was born in 1904 to a Ukrainian Jewish family in the Russian Empire city of Slavuta“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 41 · confirmed
+- **c43** לפי ynet, פלדנקרייז נולד באוקראינה ב-1904 ועלה לישראל לבדו כנער בן 13.
+  - ציטוט: „נולד באוקראינה בשנת 1904, ועלה לישראל לבדו, כנער בן 13.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 14 · confirmed
+- **c45** לפי ynet, פלדנקרייז נפצע בברך במשחק כדורגל בבריטניה, סירב בתוקף לניתוח ולימד את עצמו ללכת באופן שונה.
+  - ציטוט: „על אף המלצות הרופאים לנתח את הברך, סירב פלדנקרייז בתוקף ולימד את עצמו ללכת באופן שונה.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 15 · confirmed
+- **c4** פגיעה כרונית בברך הניעה אותו ליישם את הידע שלו בפיזיקה, במכניקת הגוף, בנוירולוגיה, בתורת הלמידה ובפסיכולוגיה כדי להבין מחדש את תפקוד האדם.
+  - ציטוט: „A chronic knee injury prompted him to apply his knowledge of physics, body mechanics, neurology, learning theory and psychology to a new understanding of human function and maturation.“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 4 · confirmed
+- **c47** בבסיס השיטה ההנחה שהגוף הוא אמצעי תקשורת עם המוח.
+  - ציטוט: „בבסיס שיטת פלדנקרייז ההנחה לפיה הגוף הוא אמצעי תקשורת עם המוח.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 16 · confirmed
+- **c72** ב-1954, אחרי שניהל שנים אחדות את מחלקת האלקטרוניקה של צה"ל, התיישב בתל אביב והחל ללמד את שיטתו במשרה מלאה.
+  - ציטוט: „In 1954, after directing the Israel Defense Forces (IDF) Department of Electronics for several years, he settled in Tel Aviv“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 46 · confirmed
+- **c7** לפי האתר הרשמי, כיום קיימת קהילה של למעלה מ-10,000 מתרגלי פלדנקרייז ברחבי העולם.
+  - ציטוט: „Today, there is a thriving community of over 10,000 Feldenkrais practitioners worldwide.“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 5 · confirmed
+- **c71** ב-1949 פרסם פלדנקרייז את ספרו הראשון על שיטתו, Body and Mature Behavior.
+  - ציטוט: „In 1949, he published the first book on his method, Body and Mature Behavior“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 45 · confirmed
+- **c60** דוד בן גוריון, ראש ממשלת ישראל הראשון, היה תלמידו המפורסם של פלדנקרייז.
+  - ציטוט: „יצוין כי דוד בן גוריון, ראש ממשלת ישראל הראשון, היה תלמידו המפורסם של פלדנקרייז.“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 14 · confirmed
+- **c62** לפי GoodTherapy, פלדנקרייז נולד ב-1904 בסלבוטה, ובגיל 14 נסע לפלשתינה.
+  - ציטוט: „Moshe Feldenkrais was born in 1904 in Slavuta in what is now the Ukrainian Republic. At age 14, Feldenkrais journeyed to Palestine“
+  - [GoodTherapy, Moshe Feldenkrais](https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html) · שורה 55 · confirmed
+- **c19** בגיל 13, כמתנת בר מצווה, ביקש פלדנקרייז מהוריו לעלות מאוקראינה לארץ ישראל.
+  - ציטוט: „Already at the age of 13, as a bar mitzvah gift, he made a special request of his parents – to allow him make Aliyah from Ukraine to the Land of Israel.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 7 · confirmed
+- **c84** לפי מחבר הביוגרפיה, פלדנקרייז הוזמן ללמד בתל אביב עד מותו, וצעד לבדו לפלשתינה ב-1918 במסע של שישה חודשים.
+  - ציטוט: „In 1918, at age 14, he walked by himself to Palestine, a six-month journey.“
+  - [Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017](https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais) · שורה 8 · confirmed
+- **c20** לפי הספרייה הלאומית, פלדנקרייז נסע לסורבון בפריז ללמוד הנדסה ופיזיקה והשלים דוקטורט בפיזיקה בהצטיינות.
+  - ציטוט: „he travelled to the Sorbonne in Paris to study engineering and physics. There, he completed a doctorate in physics cum laude“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 7 · confirmed
+- **c23** פלדנקרייז כתב ב-1930 את הספר הראשון בעברית על ג'יו-ג'יטסו.
+  - ציטוט: „Feldenkrais would later write the first book on the subject in Hebrew in 1930“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 9 · confirmed
+- **c24** קאנו הסכים לכתוב מבוא לספרו של פלדנקרייז ודאג שיתורגם ליפנית.
+  - ציטוט: „Kanō agreed to write an introduction to Feldenkrais’ book and even saw to it that the book be translated into Japanese.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 10 · confirmed
+- **c3** בשנת 1936 היה פלדנקרייז בין האירופים הראשונים שקיבלו חגורה שחורה בג'ודו.
+  - ציטוט: „in 1936 became one of the first Europeans to earn a black belt in that discipline.“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 3 · confirmed
+- **c69** ערב הפלישה הנאצית לצרפת ב-1940 ברח פלדנקרייז לבריטניה עם צנצנת מים כבדים וחומרי מחקר.
+  - ציטוט: „Feldenkrais fled to Britain with a jar of heavy water and a sheaf of research material“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 44 · confirmed
+- **c10** פלדנקרייז נמלט מההתקדמות הנאצית לבריטניה ועבד שם במחקר נגד צוללות עבור האדמירליות.
+  - ציטוט: „Escaping the Nazi advance he went to Britain and worked on anti-submarine research for the Admiralty.“
+  - [Feldenkrais-method.org, Moshe Feldenkrais](https://feldenkrais-method.org/feldenkrais-method/feldenkrais-method-moshe-feldenkrais/) · שורה 10 · confirmed
+- **c70** עבודתו בשיפור הסונאר הובילה למספר פטנטים.
+  - ציטוט: „His work on improving sonar led to several patents.“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 44 · confirmed
+- **c21** בשנה האחרונה ללימודיו בתיכון נפצע פלדנקרייז בברך, סבל מכאבים קשים ונאלץ לשכב במיטה.
+  - ציטוט: „in the last year of his studies in high school, he suffered a knee injury, causing him severe pains which kept him bedridden and limited his movement.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 9 · confirmed
+- **c22** הרופאים הציעו לו רק ניתוח מסוכן עם סיכויי החלמה חלקיים, ופלדנקרייז סירב ונחוש היה למצוא פתרון אחר.
+  - ציטוט: „the only thing they could offer was a risky operation whose odds of recovery were only partial. Feldenkrais refused, and was determined to find another solution.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 9 · confirmed
+- **c25** פלדנקרייז בחן באיזו פעולה גרם לעצמו למאמץ בברך, ובהתבוננות בגוף כיחידה אחת הבין שהוא משתמש בו שלא כראוי.
+  - ציטוט: „When he began observing his body as a whole unit, he understood that he was not using it properly“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 14 · confirmed
+- **c26** לפי הספרייה הלאומית, אחרי פגיעה שנייה התעורר פלדנקרייז משינה עמוקה ומצא שרגלו הפגועה השתפרה, והסיק שהמוח יצר מעגלים עצביים חדשים.
+  - ציטוט: „in response to his second injury, his brain created new neural circuits, reorganizing his body’s response as a whole.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 16 · confirmed
+- **c28** לפי הספרייה הלאומית, פלדנקרייז שיפר את תפקודו בהדרגה עד שלא נזקק עוד לניתוח.
+  - ציטוט: „he adhered to self-healing, slowly improving his functioning to the point that he no longer needed surgery.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 17 · confirmed
+- **c27** פלדנקרייז יצר סדרת ניסויים חושיים-תנועתיים, שנעשו בדרך כלל בשכיבה על מזרן, והראו כיצד המוח, הגוף והנפש פועלים כיחידה אחת.
+  - ציטוט: „which illuminated how the brain, body, and psyche all work together as a single unit.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 17 · confirmed
+- **c56** לפי ערוץ 7, השיטה בנויה על רצף תנועות עדינות המבוססות על דרך הלמידה הטבעית של התינוק.
+  - ציטוט: „השיטה בנויה על רצף של תנועות עדינות, הבנויות על דרך למידתו הטבעית של התינוק“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 9 · confirmed
+- **c64** בשיעורי Functional Integration מנחה מורה את תנועות התלמיד במגע עדין.
+  - ציטוט: „Training sessions are called Functional Integration lessons, during which a teacher guides the movements of a student with gentle touching.“
+  - [GoodTherapy, Moshe Feldenkrais](https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html) · שורה 63 · confirmed
+- **c57** פלדנקרייז האמין שגוף ונפש הם אחדות אחת, ולכן שיפור בתנועה ישפר לא רק את היכולת הפיזית.
+  - ציטוט: „פלדנקרייז האמין שגוף ונפש מהווים אחדות אחת ומכלול אחד. לפיכך שיפורים בתנועה יביאו“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 10 · confirmed
+- **c58** שיפורים בתנועה ישפיעו גם על יכולתו הרגשית של האדם.
+  - ציטוט: „אלא ישפיעו גם על יכולתו הרגשית, השכלית, והתחושתית, ועל האישיות כולה.“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 10 · confirmed
+- **c9** השיטה מכירה ביכולת של האדם ללמוד ולהשתנות לאורך חייו (נוירופלסטיות) כמרכיב חיוני של בריאות וחיוניות.
+  - ציטוט: „It recognises the individual's lifelong ability to learn and change (neuroplasticity) as an essential component of health and vitality.“
+  - [Feldenkrais-method.org, Moshe Feldenkrais](https://feldenkrais-method.org/feldenkrais-method/feldenkrais-method-moshe-feldenkrais/) · שורה 5 · confirmed
+- **c33** פלדנקרייז הגדיר בריאות: אדם בריא הוא מי שיכול להגשים את חלומותיו הלא מוצהרים.
+  - ציטוט: „“My first definition of a healthy person is someone who can realize their undeclared dreams.”“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 22 · confirmed
+- **c14** בתחילת שנות ה-50 סבל בן-גוריון מלומבגו, כלומר מכאבים קשים בגב התחתון.
+  - ציטוט: „In the early 1950s, Ben-Gurion suffered from lumbago, meaning he had severe lower back pain problems.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 4 · confirmed
+- **c15** רופאיו של ראש הממשלה ראו במכתבו של פלדנקרייז, שחסר הכשרה רפואית, מכתב של נוכל ודחו אותו.
+  - ציטוט: „The Prime Minister’s doctors, who saw the letter from a man named Moshe Feldenkrais lacking any professional medical training, dismissed him as a con artist.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 4 · confirmed
+- **c16** רק ערב מבצע סיני ב-1956, כשבן-גוריון סבל שוב מעוויתות גב, ביקר אותו פרופ' אהרן קציר והמליץ לו להיפגש עם פלדנקרייז.
+  - ציטוט: „on the eve of the Sinai Campaign in 1956, when Ben-Gurion once again suffered from back spasms, that he was visited by Professor Aharon Katzir“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 4 · confirmed
+- **c17** פלדנקרייז הגיע לביתו של בן-גוריון, בדק אותו ביסודיות והודיע שיידרשו שבעים שיעורים.
+  - ציטוט: „gave him a thorough physical examination. Once it was completed, he announced: “You will need seventy lessons.”“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 5 · confirmed
+- **c18** בן-גוריון הסכים לתנאים הקפדניים שהציב פלדנקרייז והטיפול היומי בראש הממשלה החל.
+  - ציטוט: „Ben-Gurion agreed to the strict conditions laid down by Feldenkrais, and the daily treatment of the Prime Minister began.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 5 · confirmed
+- **c31** לבקשת בן-גוריון, מפגשי הטיפול עם פלדנקרייז נשמרו בסוד.
+  - ציטוט: „At Ben-Gurion’s request, his therapy sessions with Feldenkrais were kept secret“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 21 · confirmed
+- **c32** פלדנקרייז, שראה קשר בל יינתק בין גוף לנפש, הבין שלבן-גוריון נותר "דימוי גוף של נבוך" למרות הטיפולים היומיים.
+  - ציטוט: „Feldenkrais, who saw an indelible link between body and soul, understood that despite their daily sessions“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 21 · confirmed
+- **c34** במשך חודש עבדו פלדנקרייז ובן-גוריון בן ה-70 על חיזוק הגוף ועל תנועות ההכנה לעמידת ראש.
+  - ציטוט: „For the next month, the two worked on strengthening the body of the 70-year-old Ben-Gurion“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 23 · confirmed
+- **c35** התוצאות התבררו בחוף הרצליה ב-1957, שם תועד בן-גוריון בעמידת ראש בתמונה שהפכה לאייקונית.
+  - ציטוט: „The results became apparent during Ben-Gurion’s trip to Herzliya Beach, made immortal by Paul Goodman’s camera in 1957.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 23 · confirmed
+- **c13** לפי הספרייה הלאומית, איש לא הצליח להורות לדוד בן-גוריון מה לעשות מלבד פלדנקרייז, שאף אמר לו לעמוד על הראש ובן-גוריון ציית.
+  - ציטוט: „He even told him to stand on his head, and Ben-Gurion obeyed.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 1 · confirmed
+- **c12** פלדנקרייז עבד עם אנשים בעלי צרכי למידה מגוונים, מתינוקות עם שיתוק מוחין ועד נגנים מובילים כמו יהודי מנוחין.
+  - ציטוט: „from many infants with Cerebral Palsy to leading performers such as the violinist, the late Yehudi Menuhin.“
+  - [Feldenkrais-method.org, Moshe Feldenkrais](https://feldenkrais-method.org/feldenkrais-method/feldenkrais-method-moshe-feldenkrais/) · שורה 13 · confirmed
+- **c36** לפלדנקרייז פנו גם נחום גולדמן, לוי אשכול, פנחס ספיר, משה דיין והכנר יהודי מנוחין.
+  - ציטוט: „So did the famous violinist Yehudi Menuhin, Nachum Goldman (president of the Zionist Congress)“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 25 · confirmed
+- **c29** עקרונותיו נמצאו יעילים בפתרון בעיות גופניות שכיחות וגם בסיוע לסובלים מבעיות התפתחותיות ונוירולוגיות.
+  - ציטוט: „His principles were found to be effective not only in solving common physical problems but also in helping those who suffered from developmental and neurological problems.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 17 · confirmed
+- **c6** פלדנקרייז הדריך שלוש הכשרות מקצועיות בחייו, הראשונה בתל אביב בשנים 1969-1971.
+  - ציטוט: „He conducted three professional trainings during his life, one in Tel Aviv, Israel (1969-1971)“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 5 · confirmed
+- **c75** בשנים 1975-1978 הכשיר 65 מורים בסן פרנסיסקו, ובשנת 1980 החלו 235 תלמידים קורס הכשרה באמהרסט.
+  - ציטוט: „he trained 65 teachers in San Francisco at Lone Mountain College“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 47 · confirmed
+- **c86** ההכשרה באמהרסט נערכה בשנים 1980-1982, ופלדנקרייז היה חולה מכדי להשלימה ותלמידיו סיימו אותה.
+  - ציטוט: „the other from 1980-1982 in Amherst, MA. He was too ill to complete the last training“
+  - [Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017](https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais) · שורה 21 · confirmed
+- **c39** נעמי דורון היא אחת מ-13 המדריכים שפלדנקרייז הסמיך בעצמו.
+  - ציטוט: „אחת מ-13 המדריכים שפלדנקרייז הסמיך בעצמו“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 2 · confirmed
+- **c40** דורון סיפרה שלמדה פלדנקרייז בשיעורים קבוצתיים אצל פלדנקרייז עצמו ומלמדת את השיטה מ-1989.
+  - ציטוט: „"למדתי פלדנקרייז בשיעורים קבוצתיים, אצל מפתח השיטה, ד"ר משה פלדנקרייז", היא מספרת.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 7 · confirmed
+- **c49** אחד מתלמידיו, יוחנן ריברנט, הוזמן ב-1992 לבית הרבי מלובביץ' בניו-יורק כדי לטפל בו בשיטה.
+  - ציטוט: „אחד מתלמידיו, יוחנן ריברנט, הוזמן בשנת 1992 לבית הרבי מלובביץ' בניו-יורק“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 17 · confirmed
+- **c11** בשנות ה-50 חזר פלדנקרייז לישראל, חי ועבד בה עד מותו בתל אביב ב-1984.
+  - ציטוט: „In the 1950s, Dr. Feldenkrais returned to Israel where he lived and worked until he died in 1984 in Tel Aviv.“
+  - [Feldenkrais-method.org, Moshe Feldenkrais](https://feldenkrais-method.org/feldenkrais-method/feldenkrais-method-moshe-feldenkrais/) · שורה 10 · confirmed
+- **c87** פלדנקרייז מת מסיבוכי שבץ ב-1 ביולי 1984 בגיל 80.
+  - ציטוט: „He died of complications from a stroke on July 1, 1984, at the age of 80.“
+  - [Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017](https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais) · שורה 22 · confirmed
+- **c30** לפי הספרייה הלאומית, השיטה החדשה הפכה במהירות לפופולרית בישראל.
+  - ציטוט: „were among the principles of the new method, which quickly became popular in Israel.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 20 · confirmed
+- **c37** לפי הספרייה הלאומית, פלדנקרייז כתב שמונה ספרים שתורגמו לשפות שונות, ותלמידיו מלמדים את שיטתו בעולם עד היום.
+  - ציטוט: „He also wrote eight books which were translated into different languages. His students teach his method around the world to this day.“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · שורה 26 · confirmed
+- **c59** אגודת המוסמכים בשיטת פלדנקרייז בישראל הוקמה ב-1990, ובאותה שנה הוקמה גם הפדרציה הבינלאומית.
+  - ציטוט: „אגודת המוסמכים בשיטת פלדנקרייז בישראל הוקמה בשנת 90', ובאותה שנה הוקמה גם הפדרציה הבינלאומית של פלדנקרייז“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 12 · confirmed
+- **c42** בתקופת יום השנה ה-100 הוכרז בארצות הברית, באוסטרליה ובאירופה על חודש אירועי פלדנקרייז.
+  - ציטוט: „הוכרז באופן רשמי על חודש אירועי פלדנקרייז.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 13 · confirmed
+- **c55** בהפנינג בגני התערוכה בתל אביב ניתן טיפול חינם לקהל הרחב לרגל 100 שנים להולדת פלדנקרייז.
+  - ציטוט: „במהלך האירוע יעניקו עשרות מדריכי פלדנקרייז טיפול חינם לקהל הרחב, וזאת לרגל 100 שנים להולדתו“
+  - [ערוץ 7 (Inn), כתבה על פלדנקרייז](https://www.inn.co.il/news/81599) · שורה 2 · confirmed
+- **c53** בערב יום השנה ה-100 נועדו דורון ועשרות מדריכים מוסמכים להעניק טיפולי פלדנקרייז בהתנדבות בכיכר רבין בתל אביב.
+  - ציטוט: „דורון ועשרות מדריכי פלדנקרייז מוסמכים יעניקו טיפולי פלדנקרייז בהתנדבות בכיכר רבין בתל-אביב.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 27 · confirmed
+- **c54** אחת ממטופלותיה של דורון, חולת אסטמה עם עיוות בעמוד השדרה, כתבה לה שכתפיה ישרות לחלוטין ושנשימתה טובה יותר.
+  - ציטוט: „גמישות החוליות תורמת ליציבה ולנשימה טובה יותר", כותבת לה אחת ממטופלותיה, חולת אסטמה בעלת עיוות בעמוד השדרה.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 26 · confirmed
+- **c65** GoodTherapy מציין שנערכו מעט מחקרים שבדקו ישירות את השיטה, ולכן אי אפשר לדעת עד כמה היא יעילה.
+  - ציטוט: „There have been few studies that have directly tested the Feldenkrais Method, so it's impossible to know how effective the method is.“
+  - [GoodTherapy, Moshe Feldenkrais](https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html) · שורה 65 · confirmed
+- **c76** סקירה של ממשלת אוסטרליה מ-2015 מצאה שאין ראיות ברורות ליעילות השיטה, אחת מ-17 שיטות שנבחנו.
+  - ציטוט: „the Feldenkrais Method was one of 17 therapies evaluated for which no clear evidence of effectiveness was found.“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 50 · confirmed
+- **c51** דורון ניסתה להכניס את השיטה לתוכנית הלימודים במערכת החינוך, ללא הצלחה.
+  - ציטוט: „ניסיתי להכניס את השיטה לתוכנית הלימודים במערכת החינוך, אבל ללא הצלחה“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 22 · confirmed
+- **c52** לדברי דורון, המודעות לשיטה בארץ עדיין נמוכה יחסית בגלל היעדר פרסום מצד גורמים עסקיים.
+  - ציטוט: „המודעות לשיטת פלדנקרייז בארץ עדיין נמוכה יחסית, בגלל היעדר פרסום מצד גורמים עסקיים“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 23 · confirmed
+- **c1** לפי האתר הרשמי של שיטת פלדנקרייז, נולד פלדנקרייז ברוסיה ועלה לישראל בגיל שלוש-עשרה.
+  - ציטוט: „Born in Russia, Feldenkrais immigrated to Israel at the age of thirteen.“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 2 · confirmed
+- **c67** לפי האנציקלופדיה, ב-1918 היגר פלדנקרייז לפלשתינה בשלטון המנדט הבריטי.
+  - ציטוט: „In 1918, he immigrated to The British Mandate of Palestine.“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 41 · confirmed
+- **c85** פלדנקרייז נפגע בברך שמאל במשחק כדורגל ב-1929.
+  - ציטוט: „He hurt his left knee in soccer match in 1929.“
+  - [Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017](https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais) · שורה 9 · confirmed
+- **c63** לפי GoodTherapy, על סיפון צוללת החמיר פלדנקרייז פציעת ברך קודמת מכדורגל ובחר בשיקום עצמי במקום ניתוח.
+  - ציטוט: „While on a submarine deck, Feldenkrais exacerbated a previous soccer injury on his knee and chose to self-rehabilitate rather than undergo surgery.“
+  - [GoodTherapy, Moshe Feldenkrais](https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html) · שורה 59 · confirmed
+- **c5** לפי האתר הרשמי, פלדנקרייז כתב חמישה ספרים על השיטה וארבעה ספרים על ג'ודו.
+  - ציטוט: „Dr. Feldenkrais wrote five books about the method as well as four books on Judo.“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 4 · confirmed
+- **c88** ב-1957 החל פלדנקרייז לעבוד עם ראש ממשלת ישראל דוד בן-גוריון.
+  - ציטוט: „In 1957 he began working with Israeli prime minister David Ben-Gurion.“
+  - [Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017](https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais) · שורה 19 · confirmed
+- **c48** פלדנקרייז הסמיך דור של 13 תלמידים כמורים לשיטתו.
+  - ציטוט: „ואף הסמיך דור של 13 תלמידים כמורים לשיטתו.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 17 · confirmed
+- **c74** לפי האנציקלופדיה, ההכשרה הראשונה של 13 מורים נערכה בתל אביב בשנים 1969-1971.
+  - ציטוט: „He trained the first group of 13 teachers in the method from 1969 to 1971 in Tel Aviv.“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 47 · confirmed
+- **c8** לפי האתר הרשמי, בהכשרות שהנחה הוכשרו בסך הכול כ-300 מתרגלים.
+  - ציטוט: „training approximately 300 Feldenkrais® practitioners in total“
+  - [Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais](https://feldenkrais.com/about-moshe-feldenkrais/) · שורה 5 · confirmed
+- **c50** פלדנקרייז מת בגיל 80, לפני 20 שנה, וכ-1,000 מורים ברחבי העולם ממשיכים להעביר את שיטתו.
+  - ציטוט: „פלדנקרייז עצמו הלך לעולמו בגיל 80, לפני 20 שנה, אולם כ-1,000 מורים ברחבי העולם ממשיכים להעביר את שיטתו.“
+  - [Ynet, כתבה על שיטת פלדנקרייז](https://www.ynet.co.il/articles/0,7340,L-2939591,00.html) · שורה 18 · confirmed
+- **c68** האנציקלופדיה מתארת את פלדנקרייז כמהנדס ופיזיקאי אוקראיני-ישראלי, ממייסדי שיטת פלדנקרייז.
+  - ציטוט: „was a Ukraine -Israeli engineer and physicist, known as the founder of the Feldenkrais Method“
+  - [Encyclopedia.pub, Moshé Feldenkrais](https://encyclopedia.pub/entry/35676) · שורה 38 · confirmed
+- **c89** ב-2017 קבעה ממשלת אוסטרליה שהשיטה לא תהיה זכאית לסבסוד ביטוחי.
+  - ציטוט: „the Australian government has now removed coverage for all 17 therapies studied in the initial review“
+  - [Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017)](https://sciencebasedmedicine.org/australia-ends-insurance-subsidies-for-naturopathy-homeopathy-and-more/) · שורה 25 · confirmed
+- **c90** ב-2017 קבעה ממשלת אוסטרליה שהשיטה לא תהיה זכאית לסבסוד ביטוחי.
+  - ציטוט: „Alexander technique, aromatherapy, Bowen therapy, Buteyko, Feldenkrais,“
+  - [Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017)](https://www.westernsydney.edu.au/nicm/news/private_health_insurance_reforms_announced) · שורה 10 · confirmed
+- **c92** דיוויד גורסקי כתב שהשיטה דומה לריפוי באמונה ו"גובלת בשרלטנות".
+  - ציטוט: „as being much more akin to faith healing than science.“
+  - [Respectful Insolence (David Gorski): M.D. Anderson enters the blogosphere--and goes woo](https://www.respectfulinsolence.com/2009/08/05/md-anderson-enters-the-blogosphere-and-g/) · שורה 18 · confirmed
+- **c93** דיוויד גורסקי כתב שהשיטה דומה לריפוי באמונה ו"גובלת בשרלטנות".
+  - ציטוט: „I'm left to come to the opinion that the Feldenkrais method borders on quackery.“
+  - [Respectful Insolence (David Gorski): M.D. Anderson enters the blogosphere--and goes woo](https://www.respectfulinsolence.com/2009/08/05/md-anderson-enters-the-blogosphere-and-g/) · שורה 18 · confirmed
+
+## מקורות (11)
+
+- **src1** GoodTherapy, Moshe Feldenkrais · reference · https://www.goodtherapy.org/famous-psychologists/moshe-feldenkrais.html
+- **src2** Ynet, כתבה על שיטת פלדנקרייז · press · https://www.ynet.co.il/articles/0,7340,L-2939591,00.html
+- **src3** Encyclopedia.pub, Moshé Feldenkrais · reference · https://encyclopedia.pub/entry/35676
+- **src4** Feldenkrais Method official site (Feldenkrais Guild), about Moshe Feldenkrais · organisation · https://feldenkrais.com/about-moshe-feldenkrais/
+- **src5** ערוץ 7 (Inn), כתבה על פלדנקרייז · press · https://www.inn.co.il/news/81599
+- **src6** National Library of Israel blog, Feldenkrais and Ben-Gurion · reference · https://blog.nli.org.il/en/feldenkrais_ben-gurion
+- **src7** Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017 · press · https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais
+- **src8** Feldenkrais-method.org, Moshe Feldenkrais · organisation · https://feldenkrais-method.org/feldenkrais-method/feldenkrais-method-moshe-feldenkrais/
+- **src10** Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017) · press · https://sciencebasedmedicine.org/australia-ends-insurance-subsidies-for-naturopathy-homeopathy-and-more/
+- **src11** Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017) · press · https://www.westernsydney.edu.au/nicm/news/private_health_insurance_reforms_announced
+- **src12** Respectful Insolence (David Gorski): M.D. Anderson enters the blogosphere--and goes woo · other · https://www.respectfulinsolence.com/2009/08/05/md-anderson-enters-the-blogosphere-and-g/
+
+## תמונות (27)
+
+- **m1** צילום בשחור-לבן של גבר יושב בחדר ליד שולחן עם ספרים ומאפרה, ומדבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mosh%C3%A9_Feldenkrais_%28997009326863005171%29.jpg · Wikimedia Commons · קרדיט: Boris Carmi · רישיון: CC BY 4.0
+- **m2** גבר יושב בחדר ומרים את זרועותיו בתנועה, ליד שולחן עם מפה וספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mosh%C3%A9_Feldenkrais_%28997009326862905171%29.jpg · Wikimedia Commons · קרדיט: Boris Carmi · רישיון: CC BY 4.0
+- **m3** דיוקן בשחור-לבן של גבר בחולצה לבנה, יושב ליד שולחן עם מאפרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mosh%C3%A9_Feldenkrais_%28997009326863105171%29.jpg · Wikimedia Commons · קרדיט: Boris Carmi · רישיון: CC BY 4.0
+- **m4** גבר מדבר ומחזיק סיגריה, ובצד החדר מיטה עם גלגל בד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mosh%C3%A9_Feldenkrais_%28997009326862805171%29.jpg · Wikimedia Commons · קרדיט: Boris Carmi · רישיון: CC BY 4.0
+- **m5** שלט זיכרון בעברית ובאנגלית על בית בתל אביב: "בבית זה חי ויצר ד"ר משה פלדנקרייז, ממציא שיטת 'מודעות דרך תנועה'", 1904–1984.
+  - מקור: https://commons.wikimedia.org/wiki/File:Memorial_Plaque_of_Dr._Moshe_Feldenkrais_house_in_Tel_Aviv.JPG · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY 3.0
+- **m6** צילום ישן של קהל לבוש בגדי ג'ודו, ולפניו אנשים בחליפות, מגאלה ג'יו-ג'יטסו בפריז ב-10 בפברואר 1939.
+  - מקור: https://commons.wikimedia.org/wiki/File:Clich%C3%A9_gala_10_f%C3%A9v_1939_d%C3%A9tail_2.jpg · Wikimedia Commons · קרדיט: Moshe Feldenkrais · רישיון: CC0
+- **m7** בן-גוריון עומד על הראש בחוף, ולצדו המאבטח דוד בשארי.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%9F-%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%9F_%D7%91%D7%97%D7%95%D7%A3_%D7%94%D7%A8%D7%A6%D7%9C%D7%99%D7%94.png · Wikimedia Commons · קרדיט: פאול גולדמן · רישיון: Public domain
+- **m13** דיוקן בשחור-לבן של רקדן ומתרגל שיטת פלדנקרייז, בן זמננו
+  - מקור: https://commons.wikimedia.org/wiki/File:T%C3%A9o_portrait.jpg · Wikimedia Commons · קרדיט: Fdida · רישיון: CC BY-SA 3.0
+- **m15** בן-גוריון בשיחה עם הסופר איברהים אל-כביר בספרייתו בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Arab_writer_Ibrahim_El_Kabir_met_with_David_Ben_Gurion_at_his_home_in_Tel_Aviv_%28FL45807654%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m16** בן-גוריון נואם בכנס מנהיגי ישראל בונדס, 1950–1951
+  - מקור: https://commons.wikimedia.org/wiki/File:B-G-Bonds.jpg · Wikimedia Commons · קרדיט: TBone1116 · רישיון: CC BY-SA 4.0
+- **m17** ראש הממשלה בן-גוריון בין בני נוער בכנס, תחילת שנות ה-50
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Gurion_with_youth1.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m18** ציור של ג'יגורו קאנו, מייסד הג'ודו
+  - מקור: https://commons.wikimedia.org/wiki/File:Kano_Jigoro_Shihan.jpg · Wikimedia Commons · קרדיט: Llyn Hunter · רישיון: CC BY-SA 3.0
+- **m19** פסל ג'יגורו קאנו, מייסד הג'ודו, מול מכון הקודוקאן בטוקיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Kodokan_Jigoro_Kano_Statue.jpg · Wikimedia Commons · קרדיט: Fumio Asakura · רישיון: Public domain
+- **m20** ג'יגורו קאנו (מימין) וקיוזו מיפונה (משמאל) בתרגול ג'ודו, צילום ישן בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Jigoro_Kano_and_Kyuzo_Mifune_%28restoration%29.jpg · Wikimedia Commons · קרדיט: published by ベースボール・マガジン社 · רישיון: Public domain
+- **m21** הדגמת ג'ודו על במה מול קהל: ג'יגורו קאנו (משמאל) וסומיוקי קוטאני
+  - מקור: https://commons.wikimedia.org/wiki/File:Jigoro_Kano_and_Sumiyuki_Kotani.jpg · Wikimedia Commons · קרדיט: Kodansha Ltd. · רישיון: Public domain
+- **m22** דיוקן של ג'יגורו קאנו, מייסד הג'ודו, עם חתימתו
+  - מקור: https://commons.wikimedia.org/wiki/File:Jigoro_Kano.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m23** דיוקן בשחור-לבן של ג'יגורו קאנו, מייסד הג'ודו, בלבוש מסורתי
+  - מקור: https://commons.wikimedia.org/wiki/File:Jigoro-Kano-BW-4375px.jpg · Wikimedia Commons · קרדיט: Unknown photographer, re-touched for printing by Michael Hultström. · רישיון: Public domain
+- **m24** ראש הממשלה בן-גוריון לוחץ ידיים בין חיילים בנחל עוז
+  - מקור: https://commons.wikimedia.org/wiki/File:118686_kibbutz_nahal_oz_in_the_negev_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: במחנה · רישיון: Public domain
+- **m26** בן-גוריון בחיוך בשיחה עם עמוס חכם ליד שולחנו, 1958
+  - מקור: https://commons.wikimedia.org/wiki/File:Amos_Hakham_and_Ben_Gurion.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m27** בן-גוריון בביתו בתל אביב, יושב בספרייתו וידיו משולבות
+  - מקור: https://commons.wikimedia.org/wiki/File:Arab_writer_Ibrahim_El_Kabir_met_with_David_Ben_Gurion_at_his_home_in_Tel_Aviv_%28FL45807706%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m28** בן-גוריון נואם בפני קהל רב ביישוב נשר, אמצע שנות ה-50
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Gurion%2C_speaking_to_residents_of_Nesher.jpg · Wikimedia Commons · קרדיט: From the Nesher Municipal Site · רישיון: CC BY-SA 3.0
+- **m29** בן-גוריון נואם בפני תושבים בנשר, שנות ה-50 או ה-60
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Gurion%2C_Visitting_%26_speaking_to_residents_of_Nesher.jpg · Wikimedia Commons · קרדיט: From the Nesher Municipal Site · רישיון: CC BY-SA 3.0
+- **m30** ראש הממשלה בן-גוריון, משה שרת, הרמטכ"ל יגאל ידין וקצינים בכירים במסיבה לכבוד האלוף מקלף
+  - מקור: https://commons.wikimedia.org/wiki/File:D358-072_Sharet%2C_Ben-Gurion%2C_Yadin_and_others.jpg · Wikimedia Commons · קרדיט: David Eldan · רישיון: Public domain
+- **m31** בן-גוריון, פולה בן-גוריון, יצחק גרינבוים והשחקן דני קיי יושבים בשיחה סביב שולחן כיבוד
+  - מקור: https://commons.wikimedia.org/wiki/File:D783-064_%2827219313278%29.jpg · Wikimedia Commons · קרדיט: Moshe Pridan · רישיון: Public domain
+- **m32** בן-גוריון בצבע, יושב בחולצה לבנה ומעיין בפנקס קטן ליד כוננית ספרים
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Ben_Gurion_%28FL45747502%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m34** בן-גוריון בחליפה כהה הולך ברחוב בלוויית גברים, צילום צבע
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Ben_Gurion_%28FL45747778%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m35** בן-גוריון מדבר ליד מיקרופון בשולחן כיבוד, צילום צבע
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Ben_Gurion_%28FL45747925%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m8** סרט תיעודי באנגלית על יישומי שיטת פלדנקרייז בשטח, ובהם שיקום, ילדים עם צרכים מיוחדים, ספורט ויצירתיות. · https://www.youtube.com/watch?v=fQ8Xu1Bk_AA · Feldenkrais Education
+- **m9** סרט תיעודי על משה פלדנקרייז ועל השיטה שיצר. · https://www.youtube.com/watch?v=548m4LbS4A4 · SOMATIKA • pro
+- **m10** תחילת הרצאתו של משה כהן-גיל, מחבר הספר "הישראלים שביקשו לרפא את העולם", על שנותיו הראשונות של פלדנקרייז, בערב לציון 110 שנים להולדתו. · https://www.youtube.com/watch?v=eithoKxC0NA · Moshe Cohen-Gil
+- **m11** תיעוד של סדנה שהעביר פלדנקרייז בסאות' בנד, אינדיאנה, מתוך FeldenkraisResources. · https://www.youtube.com/watch?v=e1bjUmxkf5Q · FeldenkraisResources
+- **m12** ליקוטים מפתיחת שיעורים שפלדנקרייז הקליט במיוחד לגלי צה"ל, בהעלאת אחד מהמוסמכים בשיטה. · https://www.youtube.com/watch?v=CviX2kcTAgM · Judith Yehu-dit
+
+## מחלוקות (7)
+
+- באיזה גיל עלה פלדנקרייז לארץ ישראל?
+  - האתר הרשמי, הספרייה הלאומית ו-ynet: בגיל 13 ‹c1, c19, c43›
+  - GoodTherapy: בגיל 14 ‹c62›
+  - האנציקלופדיה ומחבר הביוגרפיה: בשנת 1918 ‹c67, c84›
+- איפה נולד פלדנקרייז?
+  - האתר הרשמי: ברוסיה ‹c1›
+  - ynet: באוקראינה ‹c43›
+  - האנציקלופדיה: בסלבוטה שבאימפריה הרוסית, למשפחה יהודית אוקראינית ‹c66›
+- איפה ומתי נפגע בברך?
+  - הספרייה הלאומית: בשנה האחרונה ללימודיו בתיכון ‹c21›
+  - מחבר הביוגרפיה: בברך שמאל, במשחק כדורגל ב-1929 ‹c85›
+  - ynet: במשחק כדורגל בבריטניה ‹c45›
+  - GoodTherapy: פציעה קודמת מכדורגל החמירה על סיפון צוללת ‹c63›
+- כמה ספרים כתב?
+  - האתר הרשמי: חמישה ספרים על השיטה וארבעה על ג'ודו ‹c5›
+  - הספרייה הלאומית: שמונה ספרים שתורגמו לשפות שונות ‹c37›
+- מתי התחיל לעבוד עם בן-גוריון?
+  - הספרייה הלאומית: ערב מבצע סיני ב-1956 ‹c16›
+  - מחבר הביוגרפיה: ב-1957 ‹c88›
+- כמה מורים הוכשרו?
+  - לפי ynet, פלדנקרייז הסמיך 13 מורים לשיטתו, ולפי האנציקלופדיה, 13 המורים האלה היו קבוצת ההכשרה הראשונה, שנערכה בתל אביב בשנים 1969–1971. ‹c48, c74›
+  - האתר הרשמי: בכל ההכשרות שהנחה הוכשרו כ-300 מתרגלים ‹c8›
+- כמה מלמדים את השיטה היום?
+  - האתר הרשמי: קהילה של למעלה מ-10,000 מתרגלים ברחבי העולם ‹c7›
+  - ynet: כ-1,000 מורים ברחבי העולם ‹c50›
+
+## מה לא נמצא
+
+- עד כמה השיטה יעילה, כי נערכו מעט מחקרים שבדקו אותה ישירות
+- כמה זמן נמשך הטיפול בבן-גוריון בסך הכול, מעבר לשבעים השיעורים שנקבעו ולחודש של הכנה לעמידת הראש
+
+## הערות מהדרך
+
+- מחלוקת שנרשמה במחקר: דרגות החגורה השחורה בג'ודו ותאריכיהן שונים בין מקורות (1936 מול 1938 לדרגה שנייה)
+- מחלוקת שנרשמה במחקר: יעילות השיטה שנויה במחלוקת מדעית: מחקרים מסוימים מצאו תועלת מוגבלת והשיטה מוגדרת בחלק מהמקורות כרפואה משלימה
+- מחלוקת שנרשמה במחקר: לא אימתתי במקור ראשוני ששיטתו נקראה במקור 'מבוססת על קשר גוף-נפש', והניסוח משתנה בין המקורות
+- מחלוקת שנרשמה במחקר: לא אימתתי את העובדה שהוא היה 'פיזיקאי ישראלי' בכל הקשרי חייו: חלק ניכר מחייו המקצועיים עבר בצרפת ובבריטניה

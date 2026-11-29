@@ -1,0 +1,358 @@
+# דף מידע: פול ברן תכנן ב-RAND רשת שתשרוד מתקפה גרעינית, ורעיונו אִפשר את ARPANET
+
+`paul-baran-packet-switching` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (88)
+
+- **c2** ברן נולד כילד הצעיר במשפחה יהודית בגרודנו שבפולין ב-29 באפריל 1926.
+  - ציטוט: „Paul Baran was born the youngest child of a Jewish family in Grodno, Poland (now part of Belarus), on April 29, 1926“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 17 · confirmed
+- **c6** ברן סיים את לימודיו בדרקסל ב-1949 בהנדסת חשמל.
+  - ציטוט: „Paul graduated from the Institute of Technology (now Drexel University) in 1949 with a degree in electrical engineering.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 8 · confirmed
+- **c10** לפי ארגון NAE... לפי מקור זה, ב-1959 עזב ברן את היוז והצטרף למחלקת מדעי המחשב של RAND, והתעניין בהישרדות מערכות תקשורת בעת מתקפה גרעינית.
+  - ציטוט: „In 1959, Baran left Hughes to join RAND’s computer science department. He quickly developed an interest in the survivability of communications systems in the event of a nuclear attack.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 4 · confirmed
+- **c12** ברן בחן את רשת הטלפון של AT&T והסיק שהיא פגיעה: מספר קטן של פצצות שהוצבו היטב יכול לשבש את התקשורת בכל המדינה.
+  - ציטוט: „He concluded it was a disaster: a few well-placed bombs could disrupt communications throughout the country.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 5 · confirmed
+- **c19** ברן חשב על פירוק הודעות גדולות ל"בלוקי הודעה" שנשלחים בנפרד ומורכבים מחדש ביעד.
+  - ציטוט: „separate pieces of data that would be sent independently to the target destination, where they would be rejoined into the original message“
+  - [Encyclopaedia Britannica, Paul Baran](https://www.britannica.com/biography/Paul-Baran) · שורה 46 · confirmed
+- **c20** ברן סיפר שאותות אנלוגיים מידרדרים במהירות בקישורים רבים בטור, ולכן הסיק שכל התקשורת צריכה להיות דיגיטלית.
+  - ציטוט: „Analog signals deteriorate rapidly when you have many links in tandem. Therefore, I concluded that all communications would have to be digital to maintain signal quality.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 13 · confirmed
+- **c31** לפי מוזיאון ההיסטוריה של המחשוב, ברן כתב ב-RAND סדרה של 13 כרכים המגדירה רשת מבוזרת דיגיטלית.
+  - ציטוט: „he also wrote a 13-volume set of reports defining in detail an all-digital nationally distributed network for digital voice and data“
+  - [Computer History Museum, פרופיל Paul Baran](https://computerhistory.org/profile/paul-baran/) · שורה 5 · confirmed
+- **c28** לפי EBSCO, ברן פנה תחילה ל-AT&T, אך מקבלי ההחלטות שם התעקשו שהרעיון אינו מעשי, למרות פניות חוזרות.
+  - ציטוט: „Originally Baran approached AT&T with the idea, but decision makers at that company insisted his idea was unworkable, despite repeated pitches from Baran.“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 50 · confirmed
+- **c49** לפי בריטניקה, הצבא התעלם בתחילה מהרעיון, אך ARPA גילתה אותו מחדש והוא הפך למושג המפתח שאפשר את ARPANET.
+  - ציטוט: „Although the military initially ignored it, his idea was rediscovered by ARPA and became the key concept that made ARPANET possible.“
+  - [Encyclopaedia Britannica, Paul Baran](https://www.britannica.com/biography/Paul-Baran) · שורה 26 · confirmed
+- **c1** פול ברן נולד בגרודנו שבפולין (כיום בבלארוס) ב-29 באפריל 1926, הצעיר בין שלושה ילדים.
+  - ציטוט: „PAUL BARAN was born in Grodno, Poland (which is now in Belarus), on April 29, 1926. He was the youngest of three children.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 8 · confirmed
+- **c29** עבודתו פורסמה בסדרת מחקרי RAND בין 1960 ל-1962 ותועדה במחקר רב-כרכים בשם "On Distributed Communications" שפורסם ב-1964.
+  - ציטוט: „was documented in a multivolume study entitled “On Distributed Communications,” published in 1964.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 11 · confirmed
+- **c61** ב-1990 זכה ברן במדליית אלכסנדר גרהאם בל של IEEE.
+  - ציטוט: „In 1990, Baran was awarded the IEEE’s Alexander Graham Bell Medal.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 8 · confirmed
+- **c62** ב-2007 נבחר ברן להיכל התהילה הלאומי של ממציאים.
+  - ציטוט: „In 2007 he was inducted into the National Inventors Hall of Fame.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 19 · confirmed
+- **c4** משפחתו עברה לארצות הברית ב-11 במאי 1928 והתיישבה בבוסטון.
+  - ציטוט: „His family moved to the United States on May 11, 1928, settling in Boston.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 8 · confirmed
+- **c5** בפילדלפיה אביו, מוריס ברן, פתח חנות מכולת.
+  - ציטוט: „Later, in Philadelphia, his father, Morris Baran (1884–1979), opened a grocery store.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 8 · confirmed
+- **c7** עם סיום הלימודים הצטרף לחברת אקרט-מוקלי ועשה עבודה טכנית על דגמי UNIVAC, המותג המסחרי הראשון של מחשבים בארצות הברית.
+  - ציטוט: „Baran joined the Eckert-Mauchly Computer Company upon graduation from Drexel. There he did technical work on UNIVAC models, the first brand of commercial computers in the United States.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 9 · confirmed
+- **c8** ב-1955 עבר ללוס אנג'לס ועבד בהיוז אירקרפט על מערכות לעיבוד נתוני מכ"ם.
+  - ציטוט: „In 1955, Baran moved to Los Angeles, where he took a job at Hughes Aircraft to work on radar data processing systems.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 3 · confirmed
+- **c9** הוא למד בשיעורי ערב ב-UCLA וקיבל תואר שני בהנדסה ב-1959.
+  - ציטוט: „He enrolled in night classes at the University of California, Los Angeles, where he received a master’s degree in engineering in 1959.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 3 · confirmed
+- **c75** לפי המנחה שלו, ברן היה התלמיד היחיד שהלך למשרד הפטנטים לבדוק אם עבודת התזה שלו ניתנת לרישום כפטנט.
+  - ציטוט: „Estrin said that Baran was the only student of his who actually went to the Patent and Trademark Office in Washington, D.C., to see whether his master’s thesis was patentable!“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 20 · confirmed
+- **c13** הפגיעות של רשת הטלפון של AT&T נבעה מהתכנון המרוכז שלה.
+  - ציטוט: „AT&T’s telephone network vulnerability came from its highly centralized design.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 8 · confirmed
+- **c15** ברן רצה למנוע שואה גרעינית, לא בשביל כסף או תהילה אלא מתוך חרדה אישית.
+  - ציטוט: „Baran wanted to prevent a nuclear holocaust, not for money or fame, but from personal angst.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 3 · confirmed
+- **c21** ברן סיפר שהציע בתחילה להעביר אותות טלפרינטר מתחנת שידור AM אחת לאחרת, בהמשך לרעיון של פרנק קולבוהם, נשיא RAND.
+  - ציטוט: „I proposed to relay teletype signals from one AM broadcast station to another, building on an idea earlier proposed by Frank Collbohm, the President of RAND Corporation.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 13 · confirmed
+- **c22** לפי ההיסטוריה, חיל האוויר אמר לברן שהצעתו אולי תתאים לנשיא אך נדרשת מערכת בעלת קיבולת גדולה בהרבה לתקשורת עם כוחות בשטח.
+  - ציטוט: „He was told that while his proposal might take care of the President, the Air Force and other military branches also needed a system with a lot more capacity to communicate with field personnel.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 14 · confirmed
+- **c18** ברן הושפע מהעיקרון שהמוח האנושי יכול להתאושש מתפקודים שאבדו על ידי עקיפת אזור לא תקין.
+  - ציטוט: „Influenced by the principle that the human brain can recover lost functions by bypassing a dysfunctional area“
+  - [Encyclopaedia Britannica, Paul Baran](https://www.britannica.com/biography/Paul-Baran) · שורה 45 · confirmed
+- **c47** ברן לא השתמש במונח "packets" אלא ב"blocks" או "message-blocks".
+  - ציטוט: „Baran did not use the word “packets” but rather “blocks” or “message-blocks,”“
+  - [Computer History Museum, ראיון ברן–Pelkey, 12.1.1988](https://computerhistory.org/collections/catalog/102740210) · שורה 10 · confirmed
+- **c23** במערכת שברן תיאר, כל צומת מנסה להיפטר מהודעותיו על ידי בחירת נתיבים חלופיים אם הנתיב המועדף עמוס או הרוס ("תפוח אדמה לוהט").
+  - ציטוט: „each node will attempt to get rid of its messages by choosing alternate routes if its preferred route is busy or destroyed.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 18 · confirmed
+- **c16** לפי ברן, מסה קריטית של הרשת נוצרה בערך ברוחב של 15–20 צמתים וברמת יתירות של פי שלושה בקירוב ממספר הקישורים המינימלי.
+  - ציטוט: „reached about 15 to 20 nodes in width and used a redundancy level of about three times as many links as the minimum needed“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 10 · confirmed
+- **c79** מאמר RAND מ-1962 בוחן רשת שידור נתונים דיגיטלית מהירה המורכבת מקישורים לא אמינים אך בעלת רמת אמינות והישרדות רצויה כלשהי.
+  - ציטוט: „The system considered is a high-speed digital data transmission network composed of unreliable links, but which exhibits any arbitrarily desired level of systems reliability or survivability.“
+  - [RAND, On Distributed Communications Networks (P-2626), 1962](https://www.rand.org/pubs/papers/P2626.html) · שורה 8 · confirmed
+- **c80** בנובמבר 1962 הציג ברן מאמר בשם On Distributed Communications Networks.
+  - ציטוט: „In November 1962, Baran presented a paper titled: On Distributed Communications Networks.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 15 · confirmed
+- **c30** באוגוסט 1964 פרסמה RAND את "On Distributed Communications" בכרכים I עד XI מאת ברן.
+  - ציטוט: „In August 1964, RAND Corporation published “On Distributed Communications,” Vols. I through XI by Baran“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 21 · confirmed
+- **c24** רעיונותיו של ברן נחשבו רדיקליים בזמנו ונתקלו בהתנגדות של תומכי מיתוג המעגלים המקובל ברשת הטלפון.
+  - ציטוט: „Baran’s ideas were considered radical at the time and were met with resistance from proponents of conventional circuit switching, which was used in the telephone network.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 11 · confirmed
+- **c25** ברן סיפר שערך כארבעים תדריכים או יותר ברחבי המדינה בממשל ובארגוני מחקר גדולים.
+  - ציטוט: „I conducted probably 40 or more briefings around the country on my research throughout government and to major research organizations.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 20 · confirmed
+- **c26** לפי ברן, AT&T, שהחזיקה במונופול על התקשורת, הייתה בין הגורמים השליליים ביותר.
+  - ציטוט: „AT&T that held the monopoly for telecommunications at the time was among the most negative.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 20 · confirmed
+- **c48** לפי AP, הרעיון היה מתקדם כל כך בזמנו שחברות פרטיות ויתרו עליו.
+  - ציטוט: „The idea had been so advanced at its development that private companies had passed on it.“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 5 · confirmed
+- **c33** ברן סיפר שב-1965 הוגשה לחיל האוויר המלצה רשמית של RAND ליישם את תוכניתו.
+  - ציטוט: „In 1965, a formal RAND Recommendation was made to the Air Force to implement my plan.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 23 · confirmed
+- **c34** לפי ברן, משרד ההגנה קבע שהסוכנות לתקשורת ההגנה, ולא חיל האוויר, צריכה לבנות את המערכת.
+  - ציטוט: „The Department of Defense ruled that the agency that should be building the system was the Defense Communications Agency, not the Air Force“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 23 · confirmed
+- **c35** ברן המליץ להקפיא את הפרויקט וטען שעדיף להמתין לקבוצה הנכונה שתנהל את הקמתו.
+  - ציטוט: „Baran recommended the project be shelved, arguing it was better to wait for the right group to manage its creation.“
+  - [History of Computer Communications, Paul Baran 1959-1965](https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/) · שורה 24 · confirmed
+- **c36** תקציר הראיון מציין את החלטתו של ברן שלא ליישם את הרשת ב-1966.
+  - ציטוט: „his decision against implementation of the network in 1966“
+  - [Charles Babbage Institute, ראיון עם פול ברן (Judy O'Neill), 5.3.1990](https://conservancy.umn.edu/items/c1b8f8cf-37fe-43c5-99d0-52cb67278ae1) · שורה 23 · confirmed
+- **c78** במסמך של ברן מ-1967 נמנו מגבלות המערכות הקיימות: פגיעות, סודיות מוגבלת, שיעור שגיאות גבוה, עיכוב והתייקרות.
+  - ציטוט: „Limitations of present communication systems are: vulnerability, limited secrecy, high error rate, high delay time in written communication, inflexibility, and rapidly increasing volume and cost.“
+  - [RAND, Some Remarks on Digital Distributed Communications Networks (P-3536)](https://www.rand.org/pubs/papers/P3536.html) · שורה 8 · confirmed
+- **c39** לפי EBSCO, פיתוח ARPANET החל ב-1967 וכלל את רעיון הרשת המבוזרת ואת שיטת מיתוג המנות של ברן.
+  - ציטוט: „ARPANET went into development in 1967, incorporating both the distributed network idea and Baran's packet-switching methodology.“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 23 · confirmed
+- **c40** לפי מעבדת למלסון, לורנס רוברטס אימץ את הרשת המבוזרת ושיטות מיתוג המנות של ברן, וברן היה יועץ לא רשמי לפרויקט ARPANET.
+  - ציטוט: „He decided to adopt Baran's distributed network and packet-switching schemes, and Baran became an informal consultant for the ARPANET project“
+  - [MIT Lemelson Program, Paul Baran](https://lemelson.mit.edu/resources/paul-baran) · שורה 7 · confirmed
+- **c82** ARPANET חיברה בתחילה רק ארבעה צמתים, והייתה הטרוגנית: מחשבים לא נדרשו להיות תואמים זה לזה.
+  - ציטוט: „Although it originally connected only four nodes, one of the important innovations of ARPANET over previous computer networks was that it was heterogeneous“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 23 · confirmed
+- **c83** בבריטניה דונלד דייויס בחן רעיונות דומים באמצע שנות ה-60 והעניק לשיטה את השם "packet switching".
+  - ציטוט: „At the National Physical Laboratory (NPL) in Teddington, England, Donald W. Davies pursued similar ideas in the mid-1960s, ultimately christening the switching method “packet switching”“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 12 · confirmed
+- **c45** לפי RAND, דונלד דייויס מבריטניה פיתח באופן עצמאי מערכת דומה, ומונחו "packet-switching" הוא שאומץ בסופו של דבר.
+  - ציטוט: „Donald Davies of Great Britain independently developed a similar system and his term, “packet-switching,” eventually would be adopted, RAND said.“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 11 · confirmed
+- **c69** ב-1966 הציג ברן בפני איגוד השיווק האמריקאי מאמר על עתיד השיווק.
+  - ציטוט: „in 1966 he presented a paper on the future of marketing to the American Marketing Association“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 52 · confirmed
+- **c70** לפי בנו, ברן כתב ב-1966 שעד שנת 2000 אנשים ישתמשו ברשתות מקוונות לקניות ולחדשות.
+  - ציטוט: „It spelled out this idea that by the year 2000 that people would be using online networks for shopping and news,“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 15 · confirmed
+- **c50** ב-1968 עזב ברן את RAND כדי לסייע בהקמת Institute for the Future עם עמיתים מ-RAND.
+  - ציטוט: „In 1968, Baran left RAND to help found, with RAND colleagues, the Institute for the Future.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 14 · confirmed
+- **c51** ב-1972 ייסד ברן את CableData כדי לבחון העברת נתונים ברשתות טלוויזיה בכבלים.
+  - ציטוט: „In 1972, Baran founded CableData to explore the idea of moving data on conventional cable television networks.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 15 · confirmed
+- **c52** מודם Telebit TrailBlazer הפיק קצבי נתונים של כ-18 קילובט לשנייה בעוד מודמים בני הזמן סיפקו 2400 ביט לשנייה.
+  - ציטוט: „extracting data rates on the order of 18 kilobits per second when contemporary modems were delivering 2400 bits per second.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 16 · confirmed
+- **c53** לפי ההספד של ה-NAE, ברן הקים במשותף את Metricom ב-1986, שהובילה למערכת Ricochet.
+  - ציטוט: „In 1986, Baran cofounded Metricom, Inc. (electric/utility industry remote metering and distribution automation), which led to the Ricochet wireless data communications system.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 15 · confirmed
+- **c59** לפי ARRL, ב-2007 הנשיא ג'ורג' בוש העניק לברן את מדליית הטכנולוגיה הלאומית.
+  - ציטוט: „In 2007, Baran was recognized for his achievements by President George W. Bush, who presented Baran with the National Medal of Technology“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 10 · confirmed
+- **c60** לפי AP, הנשיא בוש העניק לו את מדליית הטכנולוגיה והחדשנות הלאומית ב-2008.
+  - ציטוט: „President George W. Bush presented him with the National Medal of Technology and Innovation in 2008.“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 7 · confirmed
+- **c63** ב-2009 העניק בית הספר להנדסה של UCLA לברן את פרס בוגר השנה, ההוקרה הגבוהה ביותר שלו.
+  - ציטוט: „In 2009, the UCLA Henry Samueli School of Engineering and Applied Science awarded Baran with the Alumnus of the Year Award, the school’s highest honor.“
+  - [UCLA Samueli School of Engineering, In Memoriam: Paul Baran](https://www.samueli.ucla.edu/?p=5551) · שורה 11 · confirmed
+- **c64** נשיא RAND ג'יימס תומסון אמר שהעולם טוב יותר בזכות הטכנולוגיות שברן המציא ופיתח ובזכות דאגתו למדיניות ציבורית הולמת.
+  - ציטוט: „Our world is a better place for the technologies Paul Baran invented and developed, and also because of his consistent concern with appropriate public policies for their use,“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 11 · confirmed
+- **c65** וינט סרף אמר שברן לא חשש ללכת בכיוונים הנוגדים את מה שכולם חשבו שהוא הדבר הנכון או היחיד.
+  - ציטוט: „Paul wasn’t afraid to go in directions counter to what everyone else thought was the right or only thing to do“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 6 · confirmed
+- **c66** ברן היה צנוע ותמיד הקטין את חלקו שלו ונתן הרבה לאחרים.
+  - ציטוט: „Ever modest, Baran never failed to minimize his own credit and gave much to others.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 37 · confirmed
+- **c67** ברן אמר שאם לא נזהרים אפשר לשכנע את עצמך שעשית את החלק החשוב ביותר.
+  - ציטוט: „If you are not careful you can con yourself into believing that you did the most important part.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 31 · confirmed
+- **c68** לפי EBSCO, ברן הדגיש תמיד שהאינטרנט המודרני הוא תוצאה של עבודת מאות אנשים ולא של חידוש אחד או שניים.
+  - ציטוט: „Baran was always quick to point out that the modern Internet was the result of not one or two innovations but the hard work of hundreds of people“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 54 · confirmed
+- **c77** לפי ג'יימס פלקי, ברן האמין שהחדשנות היא מאמץ צוותי.
+  - ציטוט: „and believed that the act of innovation was a team effort“
+  - [Computer History Museum, ראיון ברן–Pelkey, 12.1.1988](https://computerhistory.org/collections/catalog/102740210) · שורה 11 · confirmed
+- **c73** אשתו של ברן מאז 1955, אוולין, מתה ב-2007.
+  - ציטוט: „Baran’s wife since 1955, Evelyn, died in 2007.“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 19 · confirmed
+- **c71** לפי ARRL, ברן מת ב-27 במרץ בביתו בפאלו אלטו.
+  - ציטוט: „died March 27 at his home in Palo Alto, California.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 2 · confirmed
+- **c72** לפי EBSCO, ברן מת ב-26 במרץ 2011 מסיבוכי סרטן ריאות.
+  - ציטוט: „He died on March 26, 2011, of complications from lung cancer.“
+  - [EBSCO Research Starters, Paul Baran](https://ebsco.com/research-starters/history/paul-baran) · שורה 56 · confirmed
+- **c43** לפי ARRL, ברן היה אחד משלושה ממציאי הרשתות מבוססות המנות, יחד עם דונלד דייויס ולאונרד קליינרוק.
+  - ציטוט: „Baran was one of the three inventors of packet-switched networks, along with Donald Davies and Leonard Kleinrock.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 2 · confirmed
+- **c74** לפי בנו, חלפו עשורים עד שהאפשרויות החברתיות והמסחריות של הטכנולוגיה התבהרו, וברן החמיץ חלק גדול מהכסף והתהילה.
+  - ציטוט: „It would be decades before the social and commercial possibilities of the technology would become clear, and Baran would miss out on a lot of the money and glory that came with it“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 12 · confirmed
+- **c32** תקציר הראיון במכון צ'רלס באבאג' מתאר את כתיבתו והפצתו של חיבור בן אחד-עשר כרכים.
+  - ציטוט: „the writing and distribution of his eleven-volume work“
+  - [Charles Babbage Institute, ראיון עם פול ברן (Judy O'Neill), 5.3.1990](https://conservancy.umn.edu/items/c1b8f8cf-37fe-43c5-99d0-52cb67278ae1) · שורה 23 · confirmed
+- **c37** לפי ARRL, ב-1968 אימצו MIT ו-DARPA את הטכנולוגיה כדי ליצור את ARPANET.
+  - ציטוט: „In 1968, the technology was adopted by MIT and the DARPA -- the Department of Defense’s research agency -- to create what became the Advanced Research Projects Agency Network“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 7 · confirmed
+- **c38** לפי דיווח AP, ב-1969 הפכה הטכנולוגיה לרעיון שמשרד ההגנה השתמש בו ביצירת ארפנט.
+  - ציטוט: „In 1969 the technology became a concept the Department of Defense used in creating the Arpanet, the precursor to the Internet“
+  - [Associated Press (Bangor Daily News), 29.3.2011](https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/) · שורה 4 · confirmed
+- **c55** לפי UCLA, ברן הקים שבע חברות סטארט-אפ, חמש מהן הונפקו.
+  - ציטוט: „In all, he founded seven start-up companies, five of which went public.“
+  - [UCLA Samueli School of Engineering, In Memoriam: Paul Baran](https://www.samueli.ucla.edu/?p=5551) · שורה 9 · confirmed
+- **c56** לפי ההספד של ה-NAE, ברן הקים או הקים במשותף עשר חברות לאורך השנים.
+  - ציטוט: „That Baran resonated strongly with this idea is evident from the 10 companies that he founded or cofounded over the years.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 14 · confirmed
+- **c57** לפי מעבדת למלסון, ברן הקים שש חברות בעמק הסיליקון.
+  - ציטוט: „He founded six companies in Silicon Valley including Cable Data Associates, established in Menlo Park in 1974.“
+  - [MIT Lemelson Program, Paul Baran](https://lemelson.mit.edu/resources/paul-baran) · שורה 8 · confirmed
+- **c84** לפי משרד הפטנטים והסימנים המסחריים של ארה"ב (USPTO), פול ברן נמנה עם עטורי מדליית הטכנולוגיה והחדשנות הלאומית לשנת 2007.
+  - ציטוט: „2007 Laureates- National Medal of Technology and Innovation“
+  - [USPTO, National Medal of Technology and Innovation, 2007 Laureates](https://www.uspto.gov/learning-and-resources/ip-programs-and-awards/national-medal-technology-and-innovation/recipients/2007) · שורה 1 · confirmed
+- **c85** לפי מוזיאון ההיסטוריה של המחשוב, פול ברן הלך לעולמו ב-26 במרץ 2011.
+  - ציטוט: „passed away on March 26, 2011“
+  - [Computer History Museum, פרופיל Paul Baran](https://computerhistory.org/profile/paul-baran/) · שורה 6 · confirmed
+- **c86** פול ברן, מהנדס חשמל שנולד למשפחה יהודית בגרודנו, היה אחד מממציאי מיתוג המנות, הבסיס לתקשורת הנתונים ברשתות מחשבים בעולם.
+  - ציטוט: „Paul Baran invented the field of packet switching networks while conducting research at the historic RAND organization“
+  - [Living Internet: Paul Baran Invents Packet Switching](https://livinginternet.com:443/i/ii_rand.htm) · שורה 7 · confirmed
+- **c87** פול ברן, מהנדס חשמל שנולד למשפחה יהודית בגרודנו, היה אחד מממציאי מיתוג המנות, הבסיס לתקשורת הנתונים ברשתות מחשבים בעולם.
+  - ציטוט: „Paul Baran was born in Grodno, Poland, in 1926.“
+  - [Computer History Museum, פרופיל Paul Baran](https://computerhistory.org/profile/paul-baran/) · שורה 5 · confirmed
+- **c88** מה: רשת מבוזרת דיגיטלית ומיתוג מנות
+  - ציטוט: „Baran's packet switching ideas served as a foundation upon which others later built the ARPANET.“
+  - [Computer History Museum, פרופיל Paul Baran](https://computerhistory.org/profile/paul-baran/) · שורה 5 · confirmed
+- **c90** ברן שמח להודות שדייויס הגיע לאותו רעיון באופן עצמאי.
+  - ציטוט: „He was an honest guy, and I'm sure it was done independently.“
+  - [WIRED: Founding Father (Paul Baran interview, Tufts archive copy)](https://www.cs.tufts.edu/comp/117/ReadingArchive/Founding%20Father%20_%20WIRED.htm) · שורה 13 · confirmed
+- **c91** ברן שמח להודות שדייויס הגיע לאותו רעיון באופן עצמאי.
+  - ציטוט: „Davies came along later and independently came up with much of the same stuff.“
+  - [WIRED: Founding Father (Paul Baran interview, Tufts archive copy)](https://ethw.org/Oral-History:Paul_Baran) · שורה 239 · confirmed
+- **c92** ברן הקים את Metricom, שהובילה למערכת Ricochet.
+  - ציטוט: „In 1986, Baran cofounded Metricom, Inc.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 15 · confirmed
+- **c93** ברן הקים את Metricom, שהובילה למערכת Ricochet.
+  - ציטוט: „which led to the Ricochet wireless data communications system“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · שורה 15 · confirmed
+- **c95** דווקא עבודתו של דייויס, ולא של ברן, משכה תחילה את תשומת לבם של מפתחי ARPANET.
+  - ציטוט: „Scantlebury took Roberts aside after hearing his talk, and told him all about something called packet-switching.“
+  - [Technics (technicshistory.com): ARPANET, Part 2: The Packet](https://technicshistory.com/2019/06/02/arpanet-part-2-the-packet/) · שורה 12 · confirmed
+- **c96** דווקא עבודתו של דייויס, ולא של ברן, משכה תחילה את תשומת לבם של מפתחי ARPANET.
+  - ציטוט: „Roberts and Taylor seem never to have taken notice of them.“
+  - [Technics (technicshistory.com): ARPANET, Part 2: The Packet](https://technicshistory.com/2019/06/02/arpanet-part-2-the-packet/) · שורה 22 · confirmed
+- **c97** גם מספר הממציאים שנוי במחלוקת: הם היו שניים, ולפי ARRL שלושה.
+  - ציטוט: „Baran was one of the three inventors of packet-switched networks, along with Donald Davies and Leonard Kleinrock.“
+  - [ARRL, Internet Pioneer Paul Baran, W3KAS, SK](https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk) · שורה 2 · confirmed
+- **c98** גם מספר הממציאים שנוי במחלוקת: הם היו שניים, ולפי ARRL שלושה.
+  - ציטוט: „The packet switching concept was first invented by Paul Baran in the early 1960’s, and then independently a few years later by Donald Davies.“
+  - [ARRL: Internet Pioneer Paul Baran, W3KAS, SK](https://www.livinginternet.com/i/iw_packet_inv.htm) · שורה 7 · confirmed
+- **c99** ההצגה של עבודתו המוקדמת של לאונרד קליינרוק כמקור הרעיון של מיתוג מנות שנויה במחלוקת בין חלוצי אינטרנט אחרים.
+  - ציטוט: „Therefore, we must conclude that Kleinrock's claim to precedence for this concept is not supported by the evidence.“
+  - [Alex McKenzie: Comments on Dr. Leonard Kleinrock's claim to be "the Father of Modern Data Networking"](http://alexmckenzie.weebly.com/comments-on-kleinrocks-claims.html) · שורה 210 · confirmed
+- **c100** אחד משני ממציאים עצמאיים
+  - ציטוט: „The packet switching concept was first invented by Paul Baran in the early 1960’s, and then independently a few years later by Donald Davies.“
+  - [ARRL: Internet Pioneer Paul Baran, W3KAS, SK](https://www.livinginternet.com/i/iw_packet_inv.htm) · שורה 7 · confirmed
+- **c-aud-20261127-1** בסוף 1959 עזב ברן את היוז והצטרף למחלקת מדעי המחשב של RAND.
+  - ציטוט: „In late 1959 when I joined the RAND Corporation“
+  - [WIRED: Founding Father (Paul Baran interview, Tufts archive copy)](https://ethw.org/Oral-History:Paul_Baran) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי DARPA, ב-1968 התקשרה ARPA עם BBN לבניית הנתבים הראשונים של הרשת
+  - ציטוט: „contracted BBN Technologies to build the first routers“
+  - [DARPA, Innovation Timeline: ARPANET](https://www.darpa.mil/about/innovation-timeline/arpanet) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי ההיסטוריה, חיל האוויר השיב לו שההצעה אולי מתאימה לצורכי נשיא ארצות הברית, אבל לתקשורת עם כוחות בשטח נדרשת מערכת בעלת קיבולת גדולה בהרבה.
+  - ציטוט: „may take care of the President issuing the orders at the start of a war“
+  - [WIRED: Founding Father (Paul Baran interview, Tufts archive copy)](https://ethw.org/Oral-History:Paul_Baran) · audit 2026-11-27 · confirmed
+
+## מקורות (21)
+
+- **src1** EBSCO Research Starters, Paul Baran · reference · https://ebsco.com/research-starters/history/paul-baran
+- **src2** National Academy of Engineering, Memorial Tributes vol. 16, 2012 · reference · https://www.nationalacademies.org/read/13338/chapter/4
+- **src4** ARRL, Internet Pioneer Paul Baran, W3KAS, SK · press · https://www.arrl.org/news/internet-pioneer-paul-baran-w3kas-sk
+- **src5** History of Computer Communications, Paul Baran 1959-1965 · reference · https://historyofcomputercommunications.info/section/4.4/Paul-Baran-1959-1965/
+- **src6** Encyclopaedia Britannica, Paul Baran · reference · https://www.britannica.com/biography/Paul-Baran · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src7** Computer History Museum, פרופיל Paul Baran · reference · https://computerhistory.org/profile/paul-baran/
+- **src8** Computer History Museum, ראיון ברן–Pelkey, 12.1.1988 · press · https://computerhistory.org/collections/catalog/102740210
+- **src9** RAND, On Distributed Communications Networks (P-2626), 1962 · official · https://www.rand.org/pubs/papers/P2626.html
+- **src10** Associated Press (Bangor Daily News), 29.3.2011 · press · https://www.bangordailynews.com/2011/03/29/news/internet-pioneer-paul-baran-dies-in-calif-at-84/
+- **src11** Charles Babbage Institute, ראיון עם פול ברן (Judy O'Neill), 5.3.1990 · press · https://conservancy.umn.edu/items/c1b8f8cf-37fe-43c5-99d0-52cb67278ae1
+- **src12** RAND, Some Remarks on Digital Distributed Communications Networks (P-3536) · official · https://www.rand.org/pubs/papers/P3536.html
+- **src13** MIT Lemelson Program, Paul Baran · reference · https://lemelson.mit.edu/resources/paul-baran
+- **src14** UCLA Samueli School of Engineering, In Memoriam: Paul Baran · press · https://www.samueli.ucla.edu/?p=5551
+- **src15** USPTO, National Medal of Technology and Innovation, 2007 Laureates · official · https://www.uspto.gov/learning-and-resources/ip-programs-and-awards/national-medal-technology-and-innovation/recipients/2007
+- **src16** Living Internet: Paul Baran Invents Packet Switching · reference · https://livinginternet.com:443/i/ii_rand.htm
+- **src17** WIRED: Founding Father (Paul Baran interview, Tufts archive copy) · press · https://www.cs.tufts.edu/comp/117/ReadingArchive/Founding%20Father%20_%20WIRED.htm
+- **src18** WIRED: Founding Father (Paul Baran interview, Tufts archive copy) · press · https://ethw.org/Oral-History:Paul_Baran
+- **src19** Technics (technicshistory.com): ARPANET, Part 2: The Packet · other · https://technicshistory.com/2019/06/02/arpanet-part-2-the-packet/
+- **src20** ARRL: Internet Pioneer Paul Baran, W3KAS, SK · organisation · https://www.livinginternet.com/i/iw_packet_inv.htm
+- **src21** Alex McKenzie: Comments on Dr. Leonard Kleinrock's claim to be "the Father of Modern Data Networking" · other · http://alexmckenzie.weebly.com/comments-on-kleinrocks-claims.html
+- **src9001** DARPA, Innovation Timeline: ARPANET · official · https://www.darpa.mil/about/innovation-timeline/arpanet
+
+## תמונות (8)
+
+- **m1** פול ברן עומד לצד גבר צעיר ליד ארון זכוכית בקיר עץ; התמונה צולמה בביתו בקליפורניה בזמן ראיון אישי להקלטת קולו.
+  - מקור: https://commons.wikimedia.org/wiki/File:With_Paul_Baran.jpg · Wikimedia Commons · קרדיט: Andreu Veà, WiWiW.org · רישיון: CC BY-SA 3.0
+- **m8** בניין המטה של RAND בסנטה מוניקה, קליפורניה, בצילום מ-2015
+  - מקור: https://commons.wikimedia.org/wiki/File:Randcorporationsantamonica.JPG · Wikimedia Commons · קרדיט: Coolcaesar · רישיון: CC BY-SA 4.0
+- **m10** מחשב ג'וניאק, מחשב ישן שנבנה ב-RAND, מוצג במוזיאון: ארונות עם מנורות ולוחות בקרה
+  - מקור: https://commons.wikimedia.org/wiki/File:Johniac_%28411106583%29.jpg · Wikimedia Commons · קרדיט: Adam Schuster from Orlando, FL, USA · רישיון: CC BY 2.0
+- **m11** מחשב ג'וניאק במוזיאון המחשבים, מאחורי מעקה תצוגה
+  - מקור: https://commons.wikimedia.org/wiki/File:Johnniac_%28289998153%29.jpg · Wikimedia Commons · קרדיט: vonguard from Oakland, Nmibia · רישיון: CC BY-SA 2.0
+- **m12** שלט המתכת "Johnniac" מעל ארונות המחשב
+  - מקור: https://commons.wikimedia.org/wiki/File:JOHNNIAC_badge.JPG · Wikimedia Commons · קרדיט: No machine-readable author provided. Indolences assumed (based on copyright claims). · רישיון: Public domain
+- **m13** מקשי ספרות בלוח הבקרה של מחשב ג'וניאק, מקרוב
+  - מקור: https://commons.wikimedia.org/wiki/File:JOHNNIAC_buttons.JPG · Wikimedia Commons · קרדיט: No machine-readable author provided. Indolences assumed (based on copyright claims). · רישיון: Public domain
+- **m15** ארונות הזכוכית של ג'וניאק, עם צינורות, חוטים ולוח בקרה בחזית
+  - מקור: https://commons.wikimedia.org/wiki/File:Johnniac.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY-SA 2.0
+- **m16** מחשב ג'וניאק מזווית נמוכה: דלתות זכוכית, מכונת כתיבה ולוח בקרה
+  - מקור: https://commons.wikimedia.org/wiki/File:JOHNNIAC.JPG · Wikimedia Commons · קרדיט: No machine-readable author provided. Indolences assumed (based on copyright claims). · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m2** ערב שיחה עם פול ברן בהנחיית הנרי לאווד במוזיאון ההיסטוריה של המחשוב, לאחר שקיבל את אות הפֶלו של המוזיאון על עבודתו ביסוד מיתוג המנות. · https://www.youtube.com/watch?v=SZey878-Mp4 · Computer History Museum
+- **m3** ראיון עם פול ברן בסדרה High Tech Heroes, חלק ראשון, שהוקלט סמוך למותו. · https://www.youtube.com/watch?v=CoeHrKB5Fa4 · CyberneticArts
+- **m4** בחלק השני של הראיון מדבר ברן על חיזוי טכנולוגי, תכנון לטווח ארוך והקמת Institute for the Future. · https://www.youtube.com/watch?v=77eBn3w8SHs · CyberneticArts
+- **m5** בחלק השלישי של הראיון מדבר ברן על Packetdax ועל טלפוניה מבוססת מנות, ועל Telebit, טכנולוגיית מודם. · https://www.youtube.com/watch?v=A6SXD1atX7A · CyberneticArts
+- **m6** ברן מספר על ראשית האינטרנט ועל קשרו למלחמה הקרה. · https://www.youtube.com/watch?v=dGCF0k-ohlE · Atlantis Information Store
+
+## מחלוקות (4)
+
+- כמה כרכים כללה הסדרה On Distributed Communications?
+  - לפי History of Computer Communications, כרכים I עד XI ‹c30›
+  - לפי מוזיאון ההיסטוריה של המחשוב, 13 כרכים ‹c31›
+  - לפי תקציר הראיון במכון צ'רלס באבאג', אחד-עשר כרכים ‹c32›
+- מתי אומצה הטכנולוגיה ליצירת ARPANET?
+  - לפי DARPA, ב-1968 התקשרה ARPA עם BBN לבניית הנתבים הראשונים של הרשת ‹c37, c-aud-20261127-2›
+  - לפי AP, ב-1969 השתמש בה משרד ההגנה ביצירת ARPANET ‹c38›
+  - לפי EBSCO, פיתוח ARPANET החל ב-1967 ‹c39›
+- כמה חברות הקים ברן?
+  - לפי UCLA, שבע חברות סטארט-אפ, וחמש מהן הונפקו ‹c55›
+  - לפי ההספד של האקדמיה הלאומית להנדסה, עשר חברות שהקים או הקים במשותף ‹c56›
+  - לפי מעבדת למלסון, שש חברות בעמק הסיליקון ‹c57›
+- האם ברן היה אחד משניים או אחד משלושה ממציאי מיתוג המנות?
+  - אחד משני ממציאים עצמאיים ‹c100›
+  - לפי ARRL, אחד משלושה, יחד עם דונלד דייויס ולאונרד קליינרוק ‹c43›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d6 יושבה (settle 24.11): באיזו שנה קיבל ברן את מדליית הטכנולוגיה הלאומית? · https://www.uspto.gov/learning-and-resources/ip-programs-and-awards/national-medal-technology-and-innovation/recipients/2007
+- מחלוקת d7 יושבה (settle 24.11): באיזה תאריך מת ברן? · https://computerhistory.org/profile/paul-baran/
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://conservancy.umn.edu/server/api/core/bitstreams/05a93835-336c-433b-bcab-d1dd1a97bde
+- מחלוקת שנרשמה במחקר: ברן ודונלד דייויס המציאו את מיתוג המנות במקביל ובאופן עצמאי; המונח 'packet' הוא של דייויס
+- מחלוקת שנרשמה במחקר: ליאונרד קלינרוק מוצג לעיתים כמי שהגה את הרעיון, ופורצי דרך אחרים חולקים על כך
+- מחלוקת שנרשמה במחקר: תאריך המוות: 26.3.2011 לפי AP וויקיפדיה, 27.3.2011 לפי ARRL
+- מחלוקת שנרשמה במחקר: מקום מגורי המשפחה לאחר ההגירה ב-1928: בוסטון או פילדלפיה
+- מחלוקת שנרשמה במחקר: ברן הוא יליד פולין (גרודנו, כיום בלארוס), אמריקאי ויהודי, לא ישראלי

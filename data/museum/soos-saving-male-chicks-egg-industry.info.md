@@ -1,0 +1,326 @@
+# דף מידע: חברת סוס הישראלית משמיעה צלילים לביצים כדי שאפרוחים זכרים יבקעו כנקבות ולא יושמדו
+
+`soos-saving-male-chicks-egg-industry` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (79)
+
+- **c20** לפי ISRAEL21c, סוס הוקמה ב-2017 על ידי נשאת חאג'-מוחמד ויעל אלטר, במימון Takwin, קרן הון סיכון התומכת בסטארט-אפים ישראליים ערבים-יהודים.
+  - ציטוט: „Soos was founded in 2017 by Nashaat Haj-Mohammed and Yael Alter with funding from Takwin, a VC supporting Arab-Jewish Israeli startups.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 14 · confirmed
+- **c21** לפי NoCamels (2022), סוס היא סטארט-אפ בבאר שבע שבדרום ישראל, החלוץ בתהליך היפוך מין שהופך עוברי אפרוחים בתוך הביצה מזכר לנקבה.
+  - ציטוט: „Soos, a startup in Beersheva, southern Israel, is pioneering a sex-reversal process that literally turns chick embryos inside the egg from male to female“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 5 · confirmed
+- **c2** לפי Poultry World, תעשיית הביצים העולמית מייצרת מדי שנה 15 מיליארד אפרוחים; מחציתם נקבות והמחצית השנייה, 7.5 מיליארד זכרים, מושמדת.
+  - ציטוט: „Every year, the global egg industry produces 15 billion chicks. Half of them are female and grow up to be functional layers, but the other 7.5 billion are males and are culled“
+  - [Poultry World, כתבה על Soos](https://poultryworld.net/poultry/israeli-start-up-soos-tackles-culling-of-male-chicks) · שורה 4 · confirmed
+- **c22** לפי NoCamels, נשאת חאג' מוחמד, מייסד-שותף של סוס, גילה את התופעה בכפר מולדתו כוכב אבו אל-היג'א, כפר ערבי-מוסלמי בצפון ישראל.
+  - ציטוט: „Nashat Haj Mohammad, Co-founder of Soos, discovered the phenomenon himself in his hometown of Kaukab Abu al-Hika, an Arab-Muslim village in the north of Israel.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 16 · confirmed
+- **c26** לדברי אלטר, לחאג' מוחמד יש תרנגולות מטילות בחצר, והוא הבחין שבתנאים מסוימים בקעו יותר נקבות מזכרים.
+  - ציטוט: „He has layer chickens in his yard and noticed that in certain conditions more females hatched than males.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 17 · confirmed
+- **c59** לפי החברה, כפי שדווח ב-AgFunderNews, המערכת הופכת עוברי תרנגולות זכרים למטילות נקבות בתוך הביצה באמצעות גלי קול ורטט לא פולשניים וללא כימיקלים.
+  - ציטוט: „It essentially transforms male chicken embryos into egg-laying females in ovo using non-invasive and chemical-free sound waves and vibration, according to the startup.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 7 · confirmed
+- **c14** בנובמבר 2020 הוכרזה סוס כזוכת הפרס הגדול בסך מיליון דולר בסיבוב השני של תחרות Grow-NY העולמית לעסקי מזון וחקלאות.
+  - ציטוט: „has been declared the $1 million grand prize winner of Round 2 of the Grow-NY global food and agriculture business competition.“
+  - [ישראל היום, 25.11.2020](https://www.israelhayom.com/2020/11/25/israeli-chicken-sex-startup-soos-technology-wins-1m-grand-prize-in-agro-tech-competition/) · שורה 44 · confirmed
+- **c52** לפי NoCamels (2022), הטכנולוגיה כבר הופעלה מסחרית בחוות ביצים בצפון מדינת ניו יורק (1,200 "אפרוחות הפוכות") ובאחת מחוות הביצים הגדולות בישראל (200).
+  - ציטוט: „The company’s technology has already been commercialized on an egg farm in Upstate New York, which has 1,200 “reverse chicks”, and on one of the biggest egg farms in Israel, which has 200.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 22 · confirmed
+- **c17** לדברי אלטר, לאחר גיוס טרום-זרע של 400 אלף דולר מ-Takwin Labs, החברה הוקמה ב-2017.
+  - ציטוט: „After raising $400,000 in pre-seed funding from Takwin Labs, the company was set up in 2017.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 18 · confirmed
+- **c1** יעל אלטר, מייסדת-שותפה ומנכ"לית סוס הישראלית, אמרה ל-AgFunderNews שבכל שנה תעשיית הביצים משמידה 7.5 מיליארד אפרוחים זכרים בני יום, כי אינם מטילים ואינם משמשים לבשר.
+  - ציטוט: „Every year, 7.5 billion male layer day-old-chicks are exterminated by the egg-production industry since they cannot lay eggs nor be used for meat production.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 5 · confirmed
+- **c11** לפי AgFunderNews, גידול האפרוחים הזכרים של גזעי תרנגולות מטילות לבשר אינו כדאי כלכלית.
+  - ציטוט: „This means that raising the male chicks from egg-laying breeds for meat is simply not viable.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 3 · confirmed
+- **c3** לפי ISRAEL21c, מדי שנה "מפרידי מין" מוציאים להורג כ-7 מיליארד זכרים בני יום בגז, חנק, התחשמלות או גריסה בעודם חיים.
+  - ציטוט: „every year, workers called “sexers” cull approximately 7 billion male hatchlings to be exterminated by gassing, suffocation, electrocution or live shredding.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 6 · confirmed
+- **c12** לדברי אלטר, ההשמדה גורמת לעלויות השמדה מיותרות, לבזבוז מקום דגירה, חשמל ומים, ולסבל והתעללות משמעותיים בבעלי חיים.
+  - ציטוט: „This practice has many ramifications ranging from unnecessary extermination costs, material waste of incubation space, electricity, and water to major animal suffering and abuse.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 6 · confirmed
+- **c5** לפי AFP, פעילי זכויות בעלי חיים גינו את השמדת האפרוחים כפרקטיקה barbaric (ברברית), והיא נאסרה בכמה מדינות באירופה.
+  - ציטוט: „Animal rights activists have denounced the practice as barbaric, and it has been banned in several European states.“
+  - [Al-Monitor / AFP, 12.2022](https://www.al-monitor.com/originals/2022/12/israeli-technology-aims-curb-male-chick-culling) · שורה 6 · confirmed
+- **c9** ביוני 2016 הודיע איגוד United Egg Producers, המייצג חלק גדול מתעשיית הביצים האמריקאית, על תוכנית להפסיק את הריגת האפרוחים הזכרים עד 2020.
+  - ציטוט: „In June 2016, trade group United Egg Producers, which represents much of the US egg industry, announced a plan to phase out the killing of male chicks by 2020“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 10 · confirmed
+- **c10** לפי The Investor (נובמבר 2020), כמה מדינות התחייבו לסיים את השמדת האפרוחים: גרמניה ב-2015, שווייץ ב-2019 וצרפת ב-2020.
+  - ציטוט: „Several countries including Germany in 2015, Switzerland in 2019 and France in 2020 have pledged to end chick culling“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 25 · confirmed
+- **c6** לפי AFP מדצמבר 2022, איסור גרמני על השמדת אפרוחים זכרים נכנס לתוקף באותה שנה, ולחקלאים צרפתים ניתן זמן עד סוף השנה לעמוד בהגבלות חדשות.
+  - ציטוט: „A German prohibition on male chick culling came into effect this year. French farmers have until year's end to comply with new restrictions.“
+  - [Al-Monitor / AFP, 12.2022](https://www.al-monitor.com/originals/2022/12/israeli-technology-aims-curb-male-chick-culling) · שורה 7 · confirmed
+- **c8** לפי אוניברסיטת סירקיוז (2023), צרפת, גרמניה, איטליה, אוסטריה ולוקסמבורג נמצאות בתהליך איסור הפרקטיקה.
+  - ציטוט: „France, Germany, Italy, Austria and Luxembourg are in the process of banning this practice“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 9 · confirmed
+- **c78** לפי ISRAEL21c (2023), שלוש חברות סטארט-אפ ישראליות פועלות למסחר טכנולוגיות שונות לסיום השחיטה ההמונית של אפרוחים זכרים.
+  - ציטוט: „Three Israeli startups are working to commercialize very different, but equally innovative, technologies to help hatcheries end the massive male chick slaughter“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 8 · confirmed
+- **c23** לפי NoCamels, חאג' מוחמד מנהל מעבדת דם בבית חולים ישראלי ומגדל תרנגולות בחצר ביתו כתחביב.
+  - ציטוט: „He manages a blood laboratory in an Israeli hospital, and raises chickens in his backyard as a pastime.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 16 · confirmed
+- **c24** לפי NoCamels, חאג' מוחמד הבחין לראשונה שבקעו יותר אפרוחות מאפרוחים כשהזיז את לול התרנגולות סמוך לעמוד חשמל בחצרו.
+  - ציטוט: „Haj Mohammad first noticed that more female chicks were hatching than males when he moved the coop near a utility pole in his yard.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 17 · confirmed
+- **c25** לפי NoCamels, נדרשו לחאג' מוחמד חמש שנות ניסויים, בהן מיקום הלול במקומות שונים והשמעת צלילים בעוצמות ובזמנים שונים, כדי לזהות אילו תנאים מניבים יותר נקבות.
+  - ציטוט: „It took him five years of experiments – including placing the coop in various locations, and playing sounds at different volumes and at different times“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 17 · confirmed
+- **c27** לדברי אלטר, נשאת פגש אותה באירוע בענף; היא כיהנה אז כמנכ"לית חברה בינלאומית לפרויקטי עופות שבנתה מתקנים לאינטגרטורים בתחום.
+  - ציטוט: „Nashat met me at an industry event. I was, at the time, the CEO of an international poultry projects company that built poultry integrators’ facilities.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 18 · confirmed
+- **c32** לפי NoCamels, מין עובר התרנגולת אינו נקבע עד היום השישי לדגירה בת שלושת השבועות.
+  - ציטוט: „The sex of a chicken embryo isn’t determined until six days into its three-week incubation period.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 11 · confirmed
+- **c33** לפי NoCamels, סוס מנצלת זאת בהחדרת אנרגיית רטט קולי לתקופת הדגירה, מה שמגביר את הסיכוי להתפתחות שחלות גם אצל זכרים.
+  - ציטוט: „Soos exploits this by introducing sound vibration energy to the incubation period, which increases the likelihood of ovary development even among male chicks.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 12 · confirmed
+- **c30** לפי NoCamels, הביצים מאוחסנות במגשים עם רמקולים שגורמים להן לרטוט במהלך שלושת שבועות הדגירה.
+  - ציטוט: „The eggs are stored in trays fitted with speakers that cause the eggs to vibrate during their three-week incubation.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 8 · confirmed
+- **c35** לפי NoCamels, כל "מגש חכם" במדגרה מצויד בחיישני תנועה המודדים את אנרגיית הרטט הקולי שהביצים חשות.
+  - ציטוט: „Each “smart tray” in the hatchery is equipped with motion sensors that measure the sound vibration energy that the eggs sense“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 14 · confirmed
+- **c29** לדברי אלטר, הפלטפורמה מפעילה פרוטוקול דגירה קנייני ומוגן בפטנט השולט בלחות, בטמפרטורה, ברמות CO2 ובתדר ובעוצמת הקול המועברים לעוברים.
+  - ציטוט: „These components operate a proprietary and patented incubation protocol that controls humidity, temperature, CO2 levels and, most importantly, sound frequency and amplitude transmitted to chicken embryos.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 13 · confirmed
+- **c36** לפי ISRAEL21c, גלי הקול גורמים לאפרוחים זכרים מבחינה גנומית לפתח שחלות ולבקוע לאחר 21 ימים כנקבות המסוגלות להטיל ביצים.
+  - ציטוט: „Remarkably, the soundwaves cause genomically male chicks to grow ovaries and hatch after the usual 21 days as female chicks with the ability to lay eggs.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 11 · confirmed
+- **c34** לפי NoCamels, התרנגולות נותרות זכרים מבחינה גנטית אך הן נקבות מבחינה ביולוגית.
+  - ציטוט: „In other words, the chickens are still genetically male, but are biologically female.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 13 · confirmed
+- **c38** לפי סוס, כפי שדווח באוניברסיטת סירקיוז, הטיפול בטוח לעוברים, אינו פולשני לביצים ואינו כולל שינוי גנטי או התערבות הורמונלית.
+  - ציטוט: „According to Soos Technology, the treatment is safe for the embryos, non-intrusive to the eggs, and does not involve any form of genetic modification or hormonal intervention.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 11 · confirmed
+- **c31** לפי NoCamels, אפילו חוקרי סוס אינם בטוחים מדוע זה עובד, אך הם יודעים שאחוז הנקבות עולה מ-50 עד כ-80.
+  - ציטוט: „Even the researchers at Soos aren’t quite sure why it works, but they know that it increases the female percentage from 50 to as much as 80.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 8 · confirmed
+- **c71** לפי Van Trump Report (2024), המדענים אינם מבינים מדוע השיטה עובדת.
+  - ציטוט: „Much like the impact on plants, however, scientists don’t understand why it works.“
+  - [Van Trump Report, 24.9.2024](https://www.vantrumpreport.com/2024/09/24/soos-technology-tackling-a-problem-many-dont-know-about/) · שורה 4 · confirmed
+- **c67** לדברי אלטר, שיטות זיהוי מין מתחרות לוקחות שניות לכל ביצה, עלולות לפגוע בדגירה ויעילות בדרך כלל רק אחרי היום השביעי, כשהעובר נחשב חי.
+  - ציטוט: „These methods take several seconds per egg, can hurt embryo incubation, are usually effective only after the seventh day of incubation when the embryo is considered alive“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 24 · confirmed
+- **c68** לפי NoCamels, הטכנולוגיה המסחרית הנפוצה לזיהוי מין כוללת קידוח חור בקליפה לשאיבת נוזל, ועלולה לגרום לעיתים לזיהום ולמות העובר.
+  - ציטוט: „The most commercial technology involves making a hole in the eggshell to extract a liquid for gender identification, which can occasionally cause an infection and kill the embryo.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 20 · confirmed
+- **c69** גוזלן אמר שרוב המתחרים משתמשים בטכנולוגיות זיהוי של מה שבתוך הביצה, ושאיש אינו עושה היפוך מין להגדלת התפוקה.
+  - ציטוט: „Most of our competitors, such as European companies InOvotive and Seleggt, use detection technologies that analyze what is inside the egg. No one is doing sex reversal to increase productivity.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 20 · confirmed
+- **c70** לפי ISRAEL21c, חברת הבת של סוס, Ovo Technology, עושה את ההפך עבור ענף הברויילרים.
+  - ציטוט: „A Soos spinoff company, Ovo Technology, is doing the opposite for the broiler industry“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 21 · confirmed
+- **c40** לדברי אלטר, בניסויי מעבדה בדוגרים של 70 ביצים הושג 80% נקבות, ובדוגרים תעשייתיים של 4,800 ביצים הושג 60% נקבות.
+  - ציטוט: „During laboratory experiments in incubators of 70 eggs, we managed to reach 80% female. When moving to industrial incubators of 4,800 eggs, we reached 60% female.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 30 · confirmed
+- **c41** לדברי אלטר, הירידה בתוצאות נובעת מהקושי להעביר גלי קול אחידים ולהבטיח שכל ביצה תשמע את אותו צליל; זהו האתגר הגדול ביותר של החברה.
+  - ציטוט: „The decrease in results is due to the difficulty of transmitting uniform sound waves and managing each egg to hear the same sound.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 30 · confirmed
+- **c47** במסגרת מענק Grow-NY נדרשה סוס לשתף פעולה עם חווה ואוניברסיטה בניו יורק.
+  - ציטוט: „As part of the proposal, they were required to partner with a farm and university located in New York State.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 14 · confirmed
+- **c48** סוס יצרה שיתוף פעולה עם חווה מסחרית באובורן, ניו יורק, כ-30 דקות ממערב לסירקיוז, ועם החוקרים קריל ודורוס.
+  - ציטוט: „They formed a collaboration with a commercial farm located in Auburn, New York, around 30 minutes west of Syracuse, and Crill and Dorus.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 14 · confirmed
+- **c49** ג'יימס קריל וסטיב דורוס, חוקרים באוניברסיטת סירקיוז, משתפים פעולה עם סוס בפרויקט.
+  - ציטוט: „James Crill, professor of practice in the Forensic Science Institute, and Steve Dorus, professor in the Department of Biology, are collaborating on the project“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 6 · confirmed
+- **c43** לפי אוניברסיטת סירקיוז, נציגי סוס התקינו ואיטבו את הדוגרים עם מכשירי הקול בחווה באובורן, ניו יורק, בתחילת 2022.
+  - ציטוט: „Their initial work involved installing and optimizing the incubators at the farm with the sound wave devices in early 2022.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 18 · confirmed
+- **c50** קריל אמר שהחוקרים מבקשים לקבוע כיצד גלי הקול גורמים לביטוי גנים נקביים על פני גנים זכריים.
+  - ציטוט: „We are looking to determine how the sound waves are triggering certain female genes to be expressed over the male genes.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 17 · confirmed
+- **c45** אפרת פטל, מנהלת סוס ארה"ב, אמרה שבניסוי 26 נמצא יחס של 69% נקבות בסט אחד ו-63% בסט אחר.
+  - ציטוט: „On Experiment 26, we found a 69% female ratio in one set and a 63% female ratio in another set.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 19 · confirmed
+- **c51** לפי אוניברסיטת סירקיוז, העבודה עשויה להוביל לשיטת דגירה חדשה שתחולל מהפכה בענף העופות ותחסוך מיליארדי דולרים ומיליארדי אפרוחים בשנה.
+  - ציטוט: „Their work could result in a new method of incubation that would revolutionize the poultry industry and save both billions of dollars and billions of chicks each year.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 20 · confirmed
+- **c53** לפי NoCamels, סוס מובילה שני פיילוטים של מו"פ, אחד עם Amadori האיטלקית והשני עם יצרנית הביצים הגדולה בבלגיה.
+  - ציטוט: „Soos is also leading two R&D pilots, one with Amadori, one of the leading companies in Italy’s agro-food sector, and the other with the biggest producer of eggs in Belgium.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 24 · confirmed
+- **c54** לדברי אלטר, מאיץ Food Tech Accelerator באיטליה קישר את סוס לאחד האינטגרטורים הגדולים באיטליה להתחלת הפיילוט הבינלאומי הראשון.
+  - ציטוט: „Food Tech Accelerator in Italy connected us with one of Italy’s largest poultry integrators to start our first international pilot.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 20 · confirmed
+- **c61** לדברי אלטר, סוס היא חברת B2B; משתמשי הקצה הם מדגרות מסחריות והלקוחות הם אינטגרטורים בענף העופות.
+  - ציטוט: „We are a B2B company. Our solution’s end-users are commercial hatcheries, while our customers are poultry integrators.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 15 · confirmed
+- **c65** אלטר אמרה ל-The Investor שהמרת דוגרים קיימים עולה 3,000 עד 10,000 דולר, ולכן אימוץ הטכנולוגיה כמעט מובן מאליו עבור החקלאי.
+  - ציטוט: „If converting the existing incubators, it costs between $3,000 to US$10,000, then it is almost a no-brainer to adopt the incubator to improvise farmer’s yields“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 31 · confirmed
+- **c64** לפי החברה, כפי שדווח ב-The Investor ב-2020, ההשקעה בדוגר שעלותו 25-30 אלף דולר תוחזר בפחות מ-3 שנים.
+  - ציטוט: „the company says that the investments on an incubator that currently costs $25,000 to $30,000 would be covered in less than 3 years“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 30 · confirmed
+- **c66** לפי The Investor (נובמבר 2020), החברה הישראלית תכננה להיכנס בשנה שלאחר מכן לשווייץ, צרפת, ארה"ב ואוסטרליה, ובהמשך לדרום קוריאה ולמדינות אסיה נוספות.
+  - ציטוט: „The Israeli company aims to make a foray into Switzerland, France, the US and Australia next year, and South Korea and other Asian countries later.“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 36 · confirmed
+- **c55** לפי NoCamels (2022), החברה רצתה לגייס 20 מיליון דולר בשנתיים הקרובות ולהתמקד בהתרחבות למדגרות בארה"ב ובאירופה.
+  - ציטוט: „Within the next two years, the company wants to raise $20 million, and focus on expanding into hatcheries across the US and Europe.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 25 · confirmed
+- **c79** לפי NoCamels, בכל העולם השיטה עשויה להציל עד שישה מיליארד אפרוחים זכרים.
+  - ציטוט: „Across the poultry world, that could translate into saving up to six billion male chicks.“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 8 · confirmed
+- **c15** לפי ישראל היום, מעל 260 מועמדים נכנסו לתחרות Grow-NY ב-2020, ו-20 הגמרים הציגו וירטואלית בגלל מגפת הקורונה.
+  - ציטוט: „Over 260 applicants entered this year's Grow-NY competition. The top 20 finalists submitted their pitches virtually, due to the COVID pandemic.“
+  - [ישראל היום, 25.11.2020](https://www.israelhayom.com/2020/11/25/israeli-chicken-sex-startup-soos-technology-wins-1m-grand-prize-in-agro-tech-competition/) · שורה 48 · confirmed
+- **c16** אלטר אמרה שבכסף הפרס סוס מתכננת ליצור בשנתיים הקרובות יותר מעשרים משרות מחקר והנדסה בשכר גבוה, באמצעות הקמת מרכז מחקר לעופות בניו יורק.
+  - ציטוט: „With our Grow-NY prize money, we plan to create over twenty high-paying research and engineering jobs in the next two years, by building the NY Poultry Research Hub“
+  - [ישראל היום, 25.11.2020](https://www.israelhayom.com/2020/11/25/israeli-chicken-sex-startup-soos-technology-wins-1m-grand-prize-in-agro-tech-competition/) · שורה 47 · confirmed
+- **c60** לאחר הזכייה תכננה סוס להרחיב גיוס עובדים ולהקים מרכז מחקר לעופות בניו יורק.
+  - ציטוט: „With its new cash infusion, Soos plans to ramp up hiring and build a poultry research hub in New York“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 8 · confirmed
+- **c18** לדברי אלטר, בעת הראיון (לאחר זכיית 2020) לסוס 10 עובדים במשרה מלאה, היא גייסה 3.2 מיליון דולר כולל מיליון הדולר מ-Grow-NY, והייתה בשלב פיילוט לפני מסחור.
+  - ציטוט: „Today Soos has 10 full-time employees, has raised $3.2 million in capital — including the $1 million won in the 2020 Grow-NY competition — and is currently in the pilot stage prior to commercialization.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 18 · confirmed
+- **c63** לפי The Investor, סוס הייתה חלק ממחזור 2020 של SparkLabs Cultiv8, מאיץ אגרו-טק מבוסס אוסטרליה.
+  - ציטוט: „Soos is a part of the 2020 cohort of SparkLabs Cultiv8, which is an Australia-based agri-tech accelerator program that’s a part of SparkLabs Group.“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 35 · confirmed
+- **c62** לדברי אלטר, המשקיעים הגדולים של סוס הם קרנות הון סיכון ישראליות שסיפקו את הקשרים הדרושים להקמת החברה.
+  - ציטוט: „Our largest investors are Israeli VCs who provided us with the connections needed to start the company.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 20 · confirmed
+- **c28** ISRAEL21c מציין את ד"ר שלומית פדידה-מטולה כמדענית הראשית של סוס ואת יעל אלטר כמנכ"לית.
+  - ציטוט: „Soos Chief Scientist Dr. Shlomit Fedida-Metula and CEO Yael Alter, with (female) baby chicks.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 18 · confirmed
+- **c57** אלון גוזלן, סגן נשיא פיתוח עסקי בסוס, אמר שענף המדגרות המסחריות מסורתי מאוד בהתנהגות הרכישה ושסוס מבקשת מהן להחליף טכנולוגיית ליבה ואת הציוד.
+  - ציטוט: „The commercial hatchery industry is very traditional in its buying behavior and we are asking them to replace their core technology with a different form of incubation using different equipment.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 16 · confirmed
+- **c56** אלטר אמרה שהחקלאים שמרנים מאוד ואינם רואים סיבה לשנות דבר שעובד.
+  - ציטוט: „The farmers are very conservative – if something works, it works, and they see no reason to change that“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · שורה 25 · confirmed
+- **c75** לדברי אלטר, קשה למצוא גורמים בענף או משקיעים המוכנים להשקיע בשלבי מו"פ ארוכי טווח לפני קיום מוצר סופי.
+  - ציטוט: „It is very difficult to find industry players or investors who are willing to invest in long-term R&D phases before the final product.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · שורה 32 · confirmed
+- **c58** לפי ISRAEL21c (יולי 2023), גוזלן אמר שהטכנולוגיה רחוקה כשנה מהשוק.
+  - ציטוט: „Gozlan says the technology is about a year away from the market.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 15 · confirmed
+- **c4** לפי The Spoon, כ-6 מיליארד אפרוחים זכרים מושמדים מדי שנה.
+  - ציטוט: „This means that 6 billion male chicks are culled each year“
+  - [The Spoon, Soos Technology wins $1M in Grow NY](https://thespoon.tech/soos-technology-wins-1m-prize-in-grow-ny-competition/) · שורה 13 · confirmed
+- **c39** סוס טוענת שבשינוי תדרי הקול, העוצמות, הלחות והטמפרטורה בדגירה היא יכולה להעלות את הסיכוי לבקיעת נקבה מ-50% לכמעט 80%.
+  - ציטוט: „Soos Technology claims they can increase the odds of hatching a female chick from 50% to near 80%.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 12 · confirmed
+- **c42** לפי The Investor (נובמבר 2020), אלטר אמרה שהטכנולוגיה מעלה את שיעור הנקבות בכ-5 עד 15 נקודות אחוז.
+  - ציטוט: „According to Yael Alter, Soos’ co-founder and CEO, the biotech startup’s technology enhances the ratio of female eggs by about 5 to 15 percentage points.“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 29 · confirmed
+- **c44** לפי אוניברסיטת סירקיוז (2023), נתונים מוקדמים הראו שכ-61% מהאפרוחים שבקעו לאחר טיפול סוס היו נקבות.
+  - ציטוט: „Their early data shows promise, as around 61% of the hatched chicks who have undergone the Soos treatment have been female.“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 18 · confirmed
+- **c37** לפי ISRAEL21c (2023), ביצים במגש החכם של סוס נחשפות לרעידות אקוסטיות ספציפיות במהלך ששת הימים הראשונים להתפתחות העוברית.
+  - ציטוט: „Eggs incubated in Soos Technology’s Smart Tray are exposed to specific acoustic vibrations during the first six days of embryonic development.“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · שורה 10 · confirmed
+- **c46** פטל אמרה שחשיפה לשידורי קול בתדרים ובעוצמות מסוימים משפיעה משמעותית על תהליך שינוי המין, בעיקר כשהיא מבוצעת מיום 0 עד יום 16.
+  - ציטוט: „exposure to sound transmissions at certain frequencies and intensities in the hatchery significantly affects the sex change process, especially when it is performed from day 0 to day 16“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · שורה 19 · confirmed
+- **c19** לפי The Investor מנובמבר 2020, החברה, שתוארה כבת ארבע שנים, גייסה עד אז 2.2 מיליון דולר משלושה משקיעים וביניהם SparkLabs, ותכננה לגייס 5 מיליון דולר בסבב A עד סוף השנה.
+  - ציטוט: „The four-year company has so far raised $2.2 million from three investors including SparkLabs and plans to raise $5 million by the end of the year in Series A funding.“
+  - [The Investor, Israeli startup aims to end chick culling](https://m.theinvestor.co.kr/article/2484071) · שורה 34 · confirmed
+- **c-aud-20261128-2** בנובמבר 2020 זכתה סוס בפרס של מיליון דולר בתחרות Grow-NY, והטכנולוגיה נוסתה בפיילוטים בחוות באירופה ובארה"ב.
+  - ציטוט: „We have a few pilot sites in Europe and the US to demonstrate and validate the technology“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** לפי אוניברסיטת סירקיוז, ב-2023 היו גם איטליה, אוסטריה ולוקסמבורג בתהליך של איסור.
+  - ציטוט: „Italy, Austria and Luxembourg are in the process of banning this practice“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** ב-2023 ניהלה אפרת פטל את סוס בארה"ב.
+  - ציטוט: „Efrat Petel, general manager for Soos USA“
+  - [Syracuse University News, 31.8.2023](https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** ב-2023 היה אלון גוזלן סגן נשיא לפיתוח עסקי.
+  - ציטוט: „says Alon Gozlan, VP Business Development“
+  - [ISRAEL21c](https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** לדברי אלטר, סוס מוכרת לעסקים: משתמשי הקצה של המערכת הם מדגרות מסחריות, והלקוחות הם אינטגרטורים בענף העופות.
+  - ציטוט: „Our solution’s end-users are commercial hatcheries, while our customers are poultry integrators.“
+  - [AgFunderNews, Startup Spotlight: Soos](https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** Cornell, מארחת תחרות Grow-NY: בכדרון
+  - ציטוט: „Soos Technology, a biotechnology startup based in Kidron, Israel“
+  - [Cornell CALS, Poultry biotech startup wins $1M Grow-NY top prize, Nov 2020](https://cals.cornell.edu/news/2020/11/poultry-biotech-startup-wins-1m-grow-ny-top-prize) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** NoCamels, 2022: בבאר שבע
+  - ציטוט: „Soos, a startup in Beersheva, southern Israel“
+  - [NoCamels, Soundwaves Save Male Chicks, 2022](https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** ISRAEL21c · press · https://archive.israel21c.org/gender-bender-chicks-to-improve-the-chicken-industry/
+- **src2** NoCamels, Soundwaves Save Male Chicks, 2022 · press · https://nocamels.com/2022/08/soundwaves-save-male-chicks-by-making-them-female/
+- **src3** Poultry World, כתבה על Soos · press · https://poultryworld.net/poultry/israeli-start-up-soos-tackles-culling-of-male-chicks
+- **src4** AgFunderNews, Startup Spotlight: Soos · press · https://agfundernews.com/soos-is-using-sound-waves-to-tackle-male-chick-culling-in-the-egg-industry
+- **src5** ישראל היום, 25.11.2020 · press · https://www.israelhayom.com/2020/11/25/israeli-chicken-sex-startup-soos-technology-wins-1m-grand-prize-in-agro-tech-competition/
+- **src7** Al-Monitor / AFP, 12.2022 · press · https://www.al-monitor.com/originals/2022/12/israeli-technology-aims-curb-male-chick-culling
+- **src8** The Investor, Israeli startup aims to end chick culling · press · https://m.theinvestor.co.kr/article/2484071
+- **src9** Syracuse University News, 31.8.2023 · official · https://news.syr.edu/2023/08/31/as-researchers-explore-how-sound-waves-can-address-an-ethical-dilemma-in-poultry-farming/
+- **src10** Van Trump Report, 24.9.2024 · press · https://www.vantrumpreport.com/2024/09/24/soos-technology-tackling-a-problem-many-dont-know-about/
+- **src11** The Spoon, Soos Technology wins $1M in Grow NY · press · https://thespoon.tech/soos-technology-wins-1m-prize-in-grow-ny-competition/
+- **src9001** Cornell CALS, Poultry biotech startup wins $1M Grow-NY top prize, Nov 2020 · organisation · https://cals.cornell.edu/news/2020/11/poultry-biotech-startup-wins-1m-grow-ny-top-prize
+
+## תמונות (9)
+
+- **m1** אפרוחים צהובים על מסוע ירוק במדגרה, אחד מהם מטושטש בתנועה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A0%D7%A4%D7%99%D7%9C%D7%95%D7%AA_%D7%91%D7%9C%D7%AA%D7%99_%D7%A4%D7%95%D7%A1%D7%A7%D7%95%D7%AA_%288144748206%29.jpg · Wikimedia Commons · קרדיט: אנונימוס לזכויות בעלי-חיים · רישיון: CC BY 2.0
+- **m2** המוני אפרוחים צהובים בשק לבן ובארגזים לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%9D_%D7%A9%D7%9C_%D7%A1%D7%91%D7%9C_%288141561206%29.jpg · Wikimedia Commons · קרדיט: אנונימוס לזכויות בעלי-חיים · רישיון: CC BY 2.0
+- **m3** אפרוחים על מסוע במדגרה, ואחד מהם מטושטש בתנועה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A0%D7%95%D7%A4%D7%9C%D7%99%D7%9D_%D7%9E%D7%9E%D7%A1%D7%95%D7%A2_%288144730831%29.jpg · Wikimedia Commons · קרדיט: אנונימוס לזכויות בעלי-חיים · רישיון: CC BY 2.0
+- **m4** אפרוחים על מסוע במדגרה, בתמונה מטושטשת שצולמה במצלמה נסתרת.
+  - מקור: https://commons.wikimedia.org/wiki/File:HyLineChicksDropOffConveyor_%284018547486%29.jpg · Wikimedia Commons · קרדיט: Mercy For Animals MFA from Los Angeles, USA · רישיון: CC BY 2.0
+- **m5** אפרוחים קטנים על מסוע מתכת כהה, בתמונה מטושטשת שצולמה במצלמה נסתרת.
+  - מקור: https://commons.wikimedia.org/wiki/File:HyLineMacerator_%284018547060%29.jpg · Wikimedia Commons · קרדיט: Mercy For Animals MFA from Los Angeles, USA · רישיון: CC BY 2.0
+- **m6** חדר במדגרה ובו מכונת גריסה עגולה, מסוע וארגזים ירוקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%93%D7%92%D7%A8%D7%94_2.jpg · Wikimedia Commons · קרדיט: Roee Shpernik · רישיון: CC BY-SA 4.0
+- **m7** אפרוחים על מסוע במדגרה, חלקם עומדים וחלקם רובצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%90%D7%A4%D7%A8%D7%95%D7%97_%D7%A4%D7%92%D7%95%D7%A2_%D7%A2%D7%9C_%D7%9E%D7%A1%D7%95%D7%A2_%288144716461%29.jpg · Wikimedia Commons · קרדיט: אנונימוס לזכויות בעלי-חיים · רישיון: CC BY 2.0
+- **m8** ערימה של גופות אפרוחים גרוסים, מתעשיית הביצים בישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatchery_2.jpg · Wikimedia Commons · קרדיט: Roee Shpernik · רישיון: CC BY-SA 4.0
+- **m9** חדר במדגרה ובו מכונה עגולה עם חרוט, מסוע וערימות ארגזים ירוקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%93%D7%92%D7%A8%D7%94_3.jpg · Wikimedia Commons · קרדיט: Roee Shpernik · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m10** סרט של סוס על עצמה, בנושא הצלת אפרוחים זכרים. · https://www.youtube.com/watch?v=fglbQUmUoq0 · Soos Technology
+- **m11** יעל אלטר ואלון גוזלן מציגות את סוס במצגת ובשאלות ותשובות בתחרות Grow-NY 2020, שבה זכתה החברה במיליון דולר. · https://www.youtube.com/watch?v=V5aT9H5h-Wg · Soos Technology
+- **m12** ראיון עם יעל אלטר, מנכ"לית ומייסדת-שותפה של סוס, כמתמודדת בגמר תחרות סטארט-אפים. · https://www.youtube.com/watch?v=GUuSr-_kHiI · Soos Technology
+- **m13** כתבה של Qaumi Awaz על מחקר לשינוי מין האפרוח בתוך הביצה, עם התייחסות לסוס וליעל אלטר. · https://www.youtube.com/watch?v=k_kKL1uMSNo · Qaumi Awaz
+- **m14** יעל אלטר מציגה את סוס בתחרות Future Food Asia 2020, בסרט של החברה עצמה. · https://www.youtube.com/watch?v=XfDB-hSGdPs · Soos Technology
+
+## מחלוקות (6)
+
+- כמה אפרוחים זכרים מושמדים בשנה?
+  - ISRAEL21c: כ-7 מיליארד ‹c3›
+  - The Spoon: כ-6 מיליארד ‹c4›
+- כמה נקבות בוקעות בשיטה?
+  - סוס, לפי אוניברסיטת סירקיוז: מ-50% לכמעט 80% ‹c39›
+  - אלטר ל-AgFunderNews: 80% בדוגרי מעבדה, 60% בדוגרים תעשייתיים ‹c40›
+  - אלטר ל-The Investor: תוספת של כ-5 עד 15 נקודות אחוז ‹c42›
+  - אוניברסיטת סירקיוז: נתונים מוקדמים של כ-61% ‹c44›
+  - אפרת פטל: 69% בסט אחד ו-63% בסט אחר, בניסוי 26 ‹c45›
+- באיזה שלב מסחרי נמצאת הטכנולוגיה?
+  - אלטר, אחרי זכיית 2020: פיילוט, לפני מסחור ‹c18›
+  - NoCamels, 2022: כבר הופעלה מסחרית בחוות בניו יורק ובישראל ‹c52›
+  - גוזלן ל-ISRAEL21c, יולי 2023: כשנה מהשוק ‹c58›
+- באילו ימי דגירה מופעל הקול?
+  - ISRAEL21c: בששת הימים הראשונים ‹c37›
+  - אפרת פטל: ההשפעה החזקה היא מיום 0 עד יום 16 ‹c46›
+- כמה כסף גייסה החברה ומתי קמה?
+  - אלטר ל-AgFunderNews: קמה ב-2017 אחרי גיוס של 400 אלף דולר, ואחרי 2020 גייסה 3.2 מיליון דולר כולל הפרס ‹c17, c18›
+  - The Investor, נובמבר 2020: חברה בת ארבע, שגייסה 2.2 מיליון דולר משלושה משקיעים ‹c19›
+- איפה ישבה חברת סוס?
+  - Cornell, מארחת תחרות Grow-NY: בכדרון ‹c-aud-20261128-1›
+  - NoCamels, 2022: בבאר שבע ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מספר העופות בפיילוט הישראלי: 200 לפי מקור אחד ומספר אחר לפי אחרים, ובחווה בניו יורק כ-1,200 לפי דיווחים.
+- מחלוקת שנרשמה במחקר: אחוזי ההצלחה משתנים בין מקורות: 60%, 61%, 63%, 69% ו'כמעט 80%'. רוב הנתונים הם טענות החברה, ויש נתוני אימות עצמאיים רק מסירקיוז.
+- מחלוקת שנרשמה במחקר: המדענים לא מבינים במלואם למה השיטה עובדת. האפרוחים נשארים גנטית זכרים ורק מתפתחים כנקבות, והמנגנון עדיין לא הוכח במלואו.
+- מחלוקת שנרשמה במחקר: השיטה עדיין לא הוכחה כפתרון מסחרי רחב, ולכן הכותרת 'מצילה אפרוחים' היא מוגזמת במקצת. כדאי להעדיף ניסוח זהיר כמו 'מפתחת פתרון'.
+- מחלוקת שנרשמה במחקר: עוד סטארטאפים ישראליים עוסקים באותה בעיה (eggXYt, Poultry by Huminn, LIVEgg), ולכן אין לטעון ש-Soos היחידה.

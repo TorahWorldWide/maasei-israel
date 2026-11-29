@@ -1,0 +1,302 @@
+# דף מידע: קונרד בלוך, פליט יהודי מגרמניה, גילה איך הגוף בונה כולסטרול וזכה בנובל לרפואה
+
+`konrad-bloch-cholesterol-metabolism-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c47** פרס נובל לפיזיולוגיה או רפואה לשנת 1964 הוענק במשותף לקונרד בלוך ולפיודור לינן.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1964 was awarded jointly to Konrad Bloch and Feodor Lynen“
+  - [NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1964](https://www.nobelprize.org/prizes/medicine/1964/summary/) · שורה 9 · confirmed
+- **c2** בלוך נולד בנייסה בשנת 1912 להורים יהודים, ונאלץ לברוח בגלל רדיפה דתית וגזעית.
+  - ציטוט: „Born in 1912 in Neisse, Germany to Jewish parents, Bloch had to flee because of religious and racial persecution.“
+  - [The Harvard Crimson, 18.10.2000](https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad) · שורה 9 · confirmed
+- **c6** לפי הספד בהארווארד גאזט, כשלמד כימיה במינכן הורו לו השלטונות הנאצים, בהתאם לחוקי הגזע החדשים, להפסיק את לימודיו.
+  - ציטוט: „Two years previously he was studying chemistry at the Technische Hochschule in Munich when Nazi authorities told him, in line with new racial laws, that he must end his studies.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 5 · confirmed
+- **c13** ב-1936 הצליח בלוך להגר לארצות הברית, כפי שקיווה זמן רב.
+  - ציטוט: „In 1936 Bloch was able to immigrate to the United States as he had long hoped.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 3 · confirmed
+- **c16** ב-1942 החל בלוך, בשיתוף דייוויד ריטנברג, בעבודה על הסינתזה הביולוגית של כולסטרול, שהעסיקה אותו כמעט עשרים שנה.
+  - ציטוט: „During that time (in 1942) Bloch in collaboration with David Rittenberg initiated the work on the biological synthesis of cholesterol“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 3 · confirmed
+- **c46** פרס נובל לפיזיולוגיה או רפואה ניתן לבלוך ולפיודור לינן "על תגליותיהם בנוגע למנגנון ולוויסות של חילוף החומרים של הכולסטרול וחומצות השומן".
+  - ציטוט: „for their discoveries concerning the mechanism and regulation of the cholesterol and fatty acid metabolism“
+  - [NobelPrize.org, עובדות על קונרד בלוך](https://www.nobelprize.org/prizes/medicine/1964/bloch/facts) · שורה 6 · confirmed
+- **c1** קונרד בלוך נולד ב-21 בינואר 1912 בנייסה שבשלזיה העליונה, אז בגרמניה, לפריץ בלוך ולאשתו הדוויג לבית שטרימר.
+  - ציטוט: „Konrad E. Bloch was born on 21st January 1912, in Neisse, Upper Silesia, then Germany, the son of Fritz Bloch and his wife Hedwig, née Striemer.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 1 · confirmed
+- **c14** בתמיכת קרן וולרשטיין נכנס בלוך למחלקה לביוכימיה באוניברסיטת קולומביה כסטודנט לתואר מתקדם אצל הנס קלארק.
+  - ציטוט: „with the generous support of the Wallerstein Foundation, he entered the Department of Biochemistry, College of Physicians and Surgeons, Columbia University, where he became a graduate student under Hans T. Clarke.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 3 · confirmed
+- **c40** ב-1946 עבר בלוך לאוניברסיטת שיקגו כפרופסור עוזר לביוכימיה.
+  - ציטוט: „In 1946 Bloch moved to the University of Chicago as Assistant Professor of Biochemistry.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 4 · confirmed
+- **c43** ב-1954 מונה בלוך לפרופסור היגינס לביוכימיה בהארווארד, וב-1968 נעשה ראש המחלקה.
+  - ציטוט: „In 1954 Bloch was appointed Higgins Professor of Biochemistry in the Department of Chemistry, Harvard University, and in 1968 he became Chairman of the Department.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 5 · confirmed
+- **c17** לפי בריטניקה, ב-1942 גילו בלוך וריטנברג שחומצה אצטית היא אבן הבניין העיקרית בשלושים הצעדים או יותר של יצירת הכולסטרול.
+  - ציטוט: „In 1942 Bloch and David Rittenberg discovered that the two-carbon compound acetic acid was the major building block in the 30 or more steps in the biosynthesis (natural formation) of cholesterol“
+  - [Encyclopaedia Britannica, Konrad E. Bloch](https://www.britannica.com/biography/Konrad-Bloch) · שורה 22 · confirmed
+- **c28** בגידול תאי כבד של חולדה במבחנה למד בלוך שהם מייצרים כולסטרול מיון האצטט הפשוט בהרבה.
+  - ציטוט: „By growing rat-liver cells in the test tube, Dr. Bloch learned that they make cholesterol from the much simpler acetate ion“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 22 · confirmed
+- **c77** לפי ההספד של האקדמיה הלאומית, הנאצים כבר פשטו באוניברסיטה והיהודים נשללה מהם כל התקדמות.
+  - ציטוט: „the cloud of Nazism had already spread to the university community, and Jews were denied all manner of advancement.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 6 · confirmed
+- **c4** לפי מגזין טיים, בלוך לא הורשה להמשיך בלימודיו משום שהיה יהודי.
+  - ציטוט: „Because he was a Jew, he was not allowed to continue his studies.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 23 · confirmed
+- **c5** מסיבות גזעיות הסתיימו לימודיו של בלוך במינכן ב-1934, לאחר שהשיג תואר דיפלום-מהנדס בכימיה.
+  - ציטוט: „For racial reasons his studies in Munich ended in 1934 after he had obtained the degree of Diplom-Ingenieur in Chemistry.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 2 · confirmed
+- **c78** עבודת הגמר של בלוך נמצאה בלתי מספקת והוא לא התקבל לבתי ספר לתארים מתקדמים במוסדות מובילים בגרמניה.
+  - ציטוט: „Konrad’s honors thesis was deemed unsatisfactory and he was denied admission to graduate school at several of the country’s leading institutions.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 6 · confirmed
+- **c7** בלוך עזב את גרמניה ומצא משרה זמנית במכון המחקר השווייצרי בדאבוס.
+  - ציטוט: „Leaving Germany Bloch was fortunate to find a temporary position at the Schweizerische Forschungsinstitut in Davos, Switzerland.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 2 · confirmed
+- **c8** בדאבוס הוטל עליו לחקור את הפוספוליפידים של חיידקי השחפת, מפגשו הראשון עם מחקר ביוכימי.
+  - ציטוט: „His assignment there was to investigate the phospholipids of tubercle bacilli, his first exposure to biochemical research.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 2 · confirmed
+- **c9** בשנת 1936 עמד היתר המגורים של בלוך בשווייץ לפוג ללא סיכוי לחידוש.
+  - ציטוט: „In 1936, however, his residential permit was about to expire without any chance of renewal.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 6 · confirmed
+- **c10** שני מכתבים הגיעו במהרה; האחד הודיע שמונה לעוזר בכימיה ביולוגית בבית הספר לרפואה של ייל.
+  - ציטוט: „Two letters promptly arrived. One informed him that he had been appointed an assistant in biological chemistry at Yale Medical School.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 7 · confirmed
+- **c11** המכתב השני אמר שאין משכורת למשרה.
+  - ציטוט: „The other told him there was no salary to go along with the position.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 7 · confirmed
+- **c12** בלוך לקח את המכתב הראשון לקונסוליה האמריקאית בפרנקפורט, וזה הספיק להשגת ויזת הגירה.
+  - ציטוט: „Bloch took the first letter to the U.S. consulate in Frankfurt, and that was enough to get him an immigration visa to the U.S.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 8 · confirmed
+- **c72** לפי ההספד של האקדמיה הלאומית, עבודת הדוקטורט של בלוך כללה חלק ממחקרו בשווייץ, והוא קיבל את התואר ב-1938 לאחר שנה אחת עם קלארק.
+  - ציטוט: „Konrad received his Ph.D. from Columbia in 1938, after just one year with Clarke, submitting some of his Swiss research work as part of his doctoral dissertation.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 6 · confirmed
+- **c15** המחקר לדוקטורט הושלם ב-1938, ואז ביקש רודולף שיינהיימר מבלוך להצטרף לקבוצתו.
+  - ציטוט: „Research leading to the Ph.D. degree was completed in 1938. Rudolf Schoenheimer then asked Bloch to join his research group.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 3 · confirmed
+- **c19** שיינהיימר אימץ בהרפתקנות את טכנולוגיית איזוטופים כבדים לפענוח מסלולים ביוכימיים.
+  - ציטוט: „Schoenheimer, who was to die only three years later, was brilliant and adventurous in his espousal of the new technology of heavy-atom isotopes as an approach to deciphering biochemical pathways in higher eukaryotes.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 6 · confirmed
+- **c20** בשיטה זו האכילו חולדות בתרכובות מסומנות ואז בודדו את תוצרי החילוף.
+  - ציטוט: „Then, after feeding the precious compounds to rats, isolation of the metabolic products“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 6 · confirmed
+- **c21** שיינהיימר וריטנברג פיתחו שיטה לשימוש ברדיואיזוטופים למעקב אחר מסלול מולקולות בתאים ובאורגניזמים חיים.
+  - ציטוט: „With his associate David Rittenberg, Schoenheimer had developed a method of using radioisotopes (radioactive forms of atoms) to track the path of particular molecules in cells and living organisms.“
+  - [Encyclopedia.com, Bloch, Konrad](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bloch-konrad) · שורה 11 · confirmed
+- **c69** ב-1941 נישא בלוך ללורה טויץ' ילידת מינכן, ולהם שני ילדים, פיטר וסוזן.
+  - ציטוט: „In 1941 Konrad Bloch married Lore Teutsch, a native of Munich. They have two children, Peter, and Susan.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 8 · confirmed
+- **c73** לפי טיים, בלוך קיבל דוקטורט בקולומביה ב-1939 ונהיה אזרח אמריקאי ב-1944.
+  - ציטוט: „He spent two years in Switzerland, came to the U.S. in 1936, got his Ph.D. at Columbia in 1939, was naturalized in 1944.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 23 · confirmed
+- **c22** לפי אנציקלופדיה.קום, לפני מחקרו של בלוך ידעו המדענים מעט על כולסטרול, אף שרבים האמינו בקשר בינו לבין טרשת עורקים.
+  - ציטוט: „Before Bloch's research, scientists knew little about cholesterol, although many believed there was a connection between the amount of cholesterol and other fats in the diet and arteriosclerosis“
+  - [Encyclopedia.com, Bloch, Konrad](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bloch-konrad) · שורה 12 · confirmed
+- **c24** לפי טיים, מחקר רפואי חלקי הציע שכולסטרול הוא גורם עיקרי למחלות עורקים ולהתקפי לב רבים.
+  - ציטוט: „First, incomplete medical research suggested that a mysterious substance called cholesterol was a root cause of much artery disease and many heart attacks.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 20 · confirmed
+- **c25** טיים כתב שהמדע הרפואי נדרש ללמוד הרבה יותר על מה שהכולסטרול עושה, מאין בא ולאן הולך.
+  - ציטוט: „medical science needed to learn a great deal more about what cholesterol does, where it comes from and how and where it goes.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 20 · confirmed
+- **c18** בלוך היה מוקסם מהאופן שבו שני פחמנים של אצטט יוצרים את שלד הכולסטרול.
+  - ציטוט: „he was fascinated by how the two carbons of acetate made up the scaffold of cholesterol“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 8 · confirmed
+- **c26** לפי טיים, בלוך למד שרוב הכולסטרול בגוף בעלי חיים ובני אדם אינו מגיע מכולסטרול במזון.
+  - ציטוט: „Dr. Bloch learned that most of the cholesterol in the bodies of both animals and men comes not from cholesterol in food“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 21 · confirmed
+- **c27** לפי טיים, ה"מפעלים" של הכולסטרול נמצאים בעיקר בכבד, אך תאים רבים אחרים בגוף יכולים לייצר מעט כולסטרול.
+  - ציטוט: „These factories are mainly in the liver, but many of the body's other cells can make some cholesterol.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 21 · confirmed
+- **c31** לפי ההספד של האקדמיה הלאומית למדעים, דיון לילי עם עמיתו ר.ב. וודוורד הוביל להצעת מנגנון לציקליזציה של סקוואלן.
+  - ציטוט: „Konrad related how a nighttime session with his Chemistry Department colleague R. B. Woodward led to a proposal for the cyclization mechanism“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 10 · confirmed
+- **c32** בלוך עצמו ביצע את הפירוקים והגיבושים כדי לוודא שמנגנון הציקליזציה שהוצע נכון.
+  - ציטוט: „Konrad did the degradations and crystallizations himself to verify that the cyclization process they proposed was correct.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 10 · confirmed
+- **c33** צעד אחר צעד, מולקולה אחר מולקולה, התקדמה קבוצתו של בלוך במסלול לסטרולים טטרציקליים, בהתכנסות עם קבוצתו של לינן.
+  - ציטוט: „Step by step, molecule by molecule, they proceeded along the pathway to tetracyclic sterols, in convergence with the group of F. Lynen“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 8 · confirmed
+- **c60** לפי בריטניקה, לבלוך הצטרפו במחקר לינן ושותפיו במינכן וכן קורנפורת' ופופיאק באנגליה.
+  - ציטוט: „Bloch was also joined by Feodor Lynen and his collaborators in Munich and Sir John Warcup Cornforth and George Popják in England.“
+  - [Encyclopaedia Britannica, Konrad E. Bloch](https://www.britannica.com/biography/Konrad-Bloch) · שורה 22 · confirmed
+- **c39** לפי אנציקלופדיה.קום, בלוך גילה שכל החומרים הקשורים לסטרואידים בגוף האדם נגזרים מכולסטרול.
+  - ציטוט: „Bloch discovered that all steroid-related substances (hormones, or substances released by organs for the organic process) in the human body are derived from cholesterol.“
+  - [Encyclopedia.com, Bloch, Konrad](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bloch-konrad) · שורה 15 · confirmed
+- **c64** לפי ההספד של האקדמיה הלאומית, בלוך פיענח את הקוד הכימי ואת ההיגיון המולקולרי העומד בבסיס הסטרואידים.
+  - ציטוט: „Given the more than 50,000 isoprenoid-based natural products now known, it is fair to say that Konrad penetrated and discerned that chemical code and its underlying molecular logic“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 12 · confirmed
+- **c42** ב-1953, כעמית גוגנהיים, בלוך בילה שנה בציריך אצל רוז'יצ'קה ופרלוג ועמיתיהם.
+  - ציטוט: „As a Guggenheim fellow in 1953 he spent a highly rewarding year at the Organisch-Chemisches Institut, Eidgenössische Technische Hochschule in Zurich“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 4 · confirmed
+- **c44** הסיבה שמסר למעבר להארווארד הייתה רצונו לגדל את ילדיו בסביבה פחות עירונית.
+  - ציטוט: „His stated reason was to raise his children in a less urban environment.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 8 · confirmed
+- **c48** בעת הענקת הפרס היה בלוך משויך לאוניברסיטת הארווארד בקיימברידג', מסצ'וסטס.
+  - ציטוט: „Affiliation at the time of the award: Harvard University, Cambridge, MA, USA“
+  - [NobelPrize.org, עובדות על קונרד בלוך](https://www.nobelprize.org/prizes/medicine/1964/bloch/facts) · שורה 5 · confirmed
+- **c49** לפי טיים, שני ביוכימאים, אמריקאי וגרמני, חלקו את פרס נובל 1964, ששווה 53 אלף דולר.
+  - ציטוט: „two biochemists, an American and a German, last week shared the 1964 Nobel Prize (worth $53,000) in physiology and medicine.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 20 · confirmed
+- **c50** לפי אתר נובל, בלוך ולינן וקבוצותיהם חקרו כיצד נוצרים ומומרים כולסטרול וחומצות שומן בגוף.
+  - ציטוט: „Konrad Bloch and Feodor Lynen and their respective colleagues investigated how cholesterol and fatty acids are formed and converted in the body.“
+  - [NobelPrize.org, עובדות על קונרד בלוך](https://www.nobelprize.org/prizes/medicine/1964/bloch/facts) · שורה 9 · confirmed
+- **c51** אתר נובל: הידע חשוב להבנת מחלות לב ומחלות אחרות שבהן שינויים ביצירת כולסטרול עשויים למלא תפקיד.
+  - ציטוט: „This knowledge is important for an understanding of heart disease and other illnesses in which changes in cholesterol formation can play a role.“
+  - [NobelPrize.org, עובדות על קונרד בלוך](https://www.nobelprize.org/prizes/medicine/1964/bloch/facts) · שורה 9 · confirmed
+- **c61** לפי הניו יורק טיימס כפי שמצוטט, בלוך סירב להצטלם מול שלט שחגג אותו בעת הענקת הפרס.
+  - ציטוט: „When he was awarded the Nobel Prize, the New York Times reported that he refused to have his picture taken in front of a sign that read“
+  - [Encyclopedia.com, Bloch, Konrad](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bloch-konrad) · שורה 20 · confirmed
+- **c52** לפי ההספד של האקדמיה הלאומית, מחקרו של בלוך סלל את הדרך למחקרם של בראון וגולדשטיין על הפרעות בחילוף הכולסטרול ומחלות לב וכלי דם.
+  - ציטוט: „Bloch’s decision to unravel how cholesterol is made was fruitful in another sense, because it paved the way for subsequent studies by Michael S. Brown and Joseph L. Goldstein“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 4 · confirmed
+- **c53** בראון וגולדשטיין הראו שהפרעה בחילוף הכולסטרול גורמת לצורות רבות של מחלות לב וכלי דם, ובשל כך זכו בנובל ב-1985.
+  - ציטוט: „showing that dysregulation of cholesterol metabolism is causative in many forms of cardiovascular diseases, which garnered them the Nobel Prize in Physiology or Medicine in 1985.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 4 · confirmed
+- **c59** לפי בריטניקה, התגלית הקלה על מחקר רפואי בקשר בין רמות כולסטרול בדם לטרשת עורקים.
+  - ציטוט: „Their discovery facilitated medical research on the relation of blood cholesterol levels to atherosclerosis“
+  - [Encyclopaedia Britannica, Konrad E. Bloch](https://www.britannica.com/biography/Konrad-Bloch) · שורה 22 · confirmed
+- **c54** לפי הקרימזון, אליאס קורי אמר שהתגלית השפיעה מאוד על פיתוח תרופות ושימשה רבות ברפואה לשליטה ברמות כולסטרול ובמחלות מחזור הדם.
+  - ציטוט: „Emery Professor of Organic Chemistry Elias J. Corey said their discovery had a great effect on future drug development, and was used widely in medicine to control cholesterol levels and diseases of the circulatory system.“
+  - [The Harvard Crimson, 18.10.2000](https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad) · שורה 4 · confirmed
+- **c55** לפי דקן בית הספר לבריאות הציבור, בארי בלום, אחד מהישגיו החשובים של בלוך היה פענוח מסלול הביוסינתזה של הכולסטרול.
+  - ציטוט: „one of Bloch's most important achievements was working out the pathway for the biosynthesis of cholesterol“
+  - [The Harvard Crimson, 18.10.2000](https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad) · שורה 15 · confirmed
+- **c56** בלום כתב שזו הייתה אחת הבעיות המאתגרות ביותר שנלקחו אי פעם בביוכימיה עד אז.
+  - ציטוט: „It was one of the most challenging problems that had ever been undertaken in biochemistry at that point,“
+  - [The Harvard Crimson, 18.10.2000](https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad) · שורה 16 · confirmed
+- **c57** הדקן ג'רמי נולס כינה את בלוך ביוכימאי מפוכח ומקשר בין כימיה לביוכימיה.
+  - ציטוט: „a marvelously perceptive biochemist and a wise, generous, and cultivated man who forged the connections between chemistry and biochemistry.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 4 · confirmed
+- **c65** בלוך זכה בין היתר בפרס פריצשה, בפרס המאה של נוטרדאם ובמדלית קרדנו.
+  - ציטוט: „Fritzsche Award (American Chemical Society, 1964), Centennial Science Award (University of Notre Dame, 1965), Cardano Medal (Lombardy Academy of Sciences, 1965)“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · שורה 7 · confirmed
+- **c62** בלוך היה צנוע להפליא לעומת כישוריו והישגיו כמדען.
+  - ציטוט: „Konrad was remarkably humble for a scientist of his talents and accomplishments.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 12 · confirmed
+- **c63** לפי בלום, בלוך היה ענק מדעי אך תמיד אדם צנוע ונדיב ברעיונותיו ובחומריו המדעיים.
+  - ציטוט: „As much of a giant as he was scientifically, he was always a modest person, very generous with his thoughts and his scientific materials,“
+  - [The Harvard Crimson, 18.10.2000](https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad) · שורה 18 · confirmed
+- **c71** בלוך פרש מעבודת הוראה במשרה מלאה בגיל 70 ב-1982, אך נשאר פעיל.
+  - ציטוט: „Bloch retired from full-time faculty work at age 70 in 1982, but remained quite active.“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · שורה 4 · confirmed
+- **c68** בלוך כתב ספרים, ביניהם אוסף החיבורים "בלונדיניות בציורים ונציאניים, הארמדיל תשוע-הפסים וחיבורים אחרים בביוכימיה" (1994).
+  - ציטוט: „He wrote several books, including Blondes in Venetian Paintings, the Nine-Banded Armadillo, and Other Essays in Biochemistry (1994).“
+  - [Encyclopaedia Britannica, Konrad E. Bloch](https://www.britannica.com/biography/Konrad-Bloch) · שורה 21 · confirmed
+- **c70** בלוך מת ב-15 באוקטובר בקליניקת להיי בברלינגטון, מסצ'וסטס.
+  - ציטוט: „Konrad Emil Bloch, who won the Nobel Prize in Medicine or Physiology in 1964, died Sunday, Oct. 15, at Lahey Clinic in Burlington, Mass.“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · שורה 2 · confirmed
+- **c29** בלוך אמר לטיים שמדובר ברצף מורכב להפליא של כ-36 תגובות ביוכימיות.
+  - ציטוט: „This is a fantastically complex sequence of approximately 36 biochemical reactions.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 22 · confirmed
+- **c30** בלוך אמר בחיוך שאולי יתברר שיש 39 תגובות, אך חששו שהרמז לא יובן לצעירים.
+  - ציטוט: „it may turn out that there are 39, but we were afraid this might be lost on the younger generation.“
+  - [TIME, Biochemistry: The Secrets of Cholesterol](https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html) · שורה 22 · confirmed
+- **c79** לפי האנציקלופדיה לביוגרפיה עולמית, בלוך קיבל את הדוקטורט בביוכימיה ב-1938, בבית הספר לרפואה של אוניברסיטת קולומביה.
+  - ציטוט: „he earned his Ph.D. in biochemistry in 1938“
+  - [Encyclopedia of World Biography, Konrad Bloch (Encyclopedia.com)](https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch) · שורה 10 · confirmed
+- **c80** לפי האנציקלופדיה לביוגרפיה עולמית, בלוך נעשה פרופסור חבר באוניברסיטת שיקגו ב-1948 ופרופסור מן המניין ב-1950.
+  - ציטוט: „becoming an associate professor in 1948 and a full professor in 1950“
+  - [Encyclopedia of World Biography, Konrad Bloch (Encyclopedia.com)](https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch) · שורה 14 · confirmed
+- **c81** ההורים היו יהודים.
+  - ציטוט: „Konrad was born in 1912 in Neisse, Germany, (now Nysa, Poland), into a highly cultured, prosperous Jewish family.“
+  - [Harvard Gazette: Konrad Emil Bloch, 88](https://news.harvard.edu/gazette/story/2018/05/konrad-emil-bloch-88/) · שורה 3 · confirmed
+- **c82** הוא עקב אחרי כל אטומי הפחמן בכולסטרול עד לאצטט.
+  - ציטוט: „the two-carbon molecule of acetate is the origin of all carbon atoms in cholesterol“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://www.encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch) · שורה 14 · confirmed
+- **c83** העבודה הראתה שהגוף מייצר קודם סקוואלן מאצטט בצעדים רבים, ואז הופך אותו לכולסטרול.
+  - ציטוט: „squalene is one of the steps in the biosynthetic conversion of acetate into cholesterol“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://www.encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch) · שורה 15 · confirmed
+- **c84** העבודה הראתה שהגוף מייצר קודם סקוואלן מאצטט בצעדים רבים, ואז הופך אותו לכולסטרול.
+  - ציטוט: „This lanosterol is then transformed in a complicated series of reactions into cholesterol“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://sandwalk.blogspot.com/2007/11/nobel-laureates-konrad-bloch-and-feodor.html) · שורה 23 · confirmed
+- **c86** בלוך גילה שמרה והורמון מין נשי נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.
+  - ציטוט: „showing that cholesterol is the precursor of bile acids and of one of the female sex hormones“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://sandwalk.blogspot.com/2007/11/nobel-laureates-konrad-bloch-and-feodor.html) · שורה 24 · confirmed
+- **c87** בלוך גילה שמרה והורמון מין נשי נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.
+  - ציטוט: „We know now that all substances of steroid nature in our body are formed from cholesterol.“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://sandwalk.blogspot.com/2007/11/nobel-laureates-konrad-bloch-and-feodor.html) · שורה 24 · confirmed
+- **c88** הוא גם היה אחד מכמה חוקרים שהראו שאצטיל קואנזים A הופך לחומצה מבלונית.
+  - ציטוט: „Other researchers, including Bloch, found that acetyl coenzyme A is converted to mevalonic acid.“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://www.encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch) · שורה 16 · confirmed
+- **c89** ב-1985 נעשה עמית החברה המלכותית, וב-1988 קיבל את מדליית המדע הלאומית של ארצות הברית.
+  - ציטוט: „Foreign Member, Royal Society, London“
+  - [Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת)](https://digital.sciencehistory.org/works/m326m273w) · שורה 161 · confirmed
+- **c90** ב-1985 נעשה עמית החברה המלכותית, וב-1988 קיבל את מדליית המדע הלאומית של ארצות הברית.
+  - ציטוט: „Presented by President Reagan at a White House Ceremony on July 15, 1988.“
+  - [Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת)](https://www.nsf.gov/honorary-awards/national-medal-science/recipients/konrad-e-bloch) · שורה 8 · confirmed
+- **c91** ב-1985 נעשה עמית החברה המלכותית, וב-1988 קיבל את מדליית המדע הלאומית של ארצות הברית.
+  - ציטוט: „National Medal of Science“
+  - [Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת)](https://digital.sciencehistory.org/works/m326m273w) · שורה 165 · confirmed
+- **c-aud-20261127-1** לפי ההספד של האקדמיה הלאומית, השיטה דרשה להכין באופן סינתטי גרסאות של חומרים שמכילות אטומי דאוטריום (צורה כבדה של מימן), ואחר כך למדוד את הדאוטריום בתוצרים בעזרת ספקטרומטרי מסה מוקדמים.
+  - ציטוט: „subsequent analysis for deuterium content by early, non-commercial mass spectrometers“
+  - [National Academy of Sciences, Biographical Memoir, Christopher T. Walsh](https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-1985 נבחר לחבר זר בחברה המלכותית בלונדון, וב-1988 קיבל את מדליית המדע הלאומית של ארצות הברית.
+  - ציטוט: „Foreign Member, Royal Society, London“
+  - [Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת)](https://digital.sciencehistory.org/works/m326m273w) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-1934, אחרי שקיבל במינכן תואר דיפלום-מהנדס בכימיה, נקטעו לימודיו מסיבות גזעיות, והוא נאלץ לעזוב את גרמניה.
+  - ציטוט: „his studies in Munich ended in 1934 after he had obtained the degree of Diplom-Ingenieur in Chemistry“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1964 · official · https://www.nobelprize.org/prizes/medicine/1964/summary/
+- **src2** The Harvard Crimson, 18.10.2000 · press · https://thecrimson.com/article/2000/10/18/nobel-laureate-biochemist-bloch-dies-pkonrad
+- **src3** Harvard Gazette, הספד לקונרד בלוך, 26.10.2000 · press · https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88
+- **src4** NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964 · official · https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/
+- **src5** NobelPrize.org, עובדות על קונרד בלוך · official · https://www.nobelprize.org/prizes/medicine/1964/bloch/facts
+- **src6** Encyclopaedia Britannica, Konrad E. Bloch · reference · https://www.britannica.com/biography/Konrad-Bloch · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src7** TIME, Biochemistry: The Secrets of Cholesterol · press · https://content.time.com/time/subscriber/article/0,33009,897343-1,00.html
+- **src9** National Academy of Sciences, Biographical Memoir, Christopher T. Walsh · reference · https://www.nasonline.org/wp-content/uploads/2024/06/bloch-konrad.pdf
+- **src10** Encyclopedia.com, Bloch, Konrad · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/bloch-konrad
+- **src11** Encyclopedia of World Biography, Konrad Bloch (Encyclopedia.com) · reference · https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
+- **src12** Harvard Gazette: Konrad Emil Bloch, 88 · press · https://news.harvard.edu/gazette/story/2018/05/konrad-emil-bloch-88/
+- **src13** Encyclopedia.com: Konrad Emil Bloch · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
+- **src14** Encyclopedia.com: Konrad Emil Bloch · reference · https://sandwalk.blogspot.com/2007/11/nobel-laureates-konrad-bloch-and-feodor.html
+- **src15** Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת) · organisation · https://digital.sciencehistory.org/works/m326m273w
+- **src16** Science History Institute: Oral history interview with Konrad E. Bloch (רשימת הצטיינות; 1985 מופיעה בשורה נפרדת מעל הכותרת) · organisation · https://www.nsf.gov/honorary-awards/national-medal-science/recipients/konrad-e-bloch
+
+## תמונות (6)
+
+- **m2** צילום עיתונות: קונרד בלוך לוחץ את ידו של מלך שוודיה גוסטף אדולף בטקס קבלת פרס נובל לרפואה באולם הקונצרטים בשטוקהולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Konrad_Bloch_1964.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** לוח זיכרון בנייסה (Nysa) בפולנית, באנגלית ובגרמנית, עם תבליט פנים. הוא מציין את קונרד אמיל בלוך, יליד העיר ב-1912 וזוכה פרס נובל ברפואה ב-1964.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bloch-tablica.JPG · Wikimedia Commons · קרדיט: Bonio · רישיון: CC BY-SA 3.0
+- **m4** גבר מדבר ליד שולחן ערוך באירוע, בצילום שחור-לבן. לפי תיאור Commons זהו בלוך בשיחה בכנס לינדאו ב-1972.
+  - מקור: https://commons.wikimedia.org/wiki/File:22._Tagung_1972_Mediziner%3B_Lindau_S%C3%A4ngerhalle-_Konrad_Bloch_im_Gespr%C3%A4ch_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._097528b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m5** אנשים בחליפות יושבים בשורות באולם הרצאות, בצילום שחור-לבן. לפי תיאור Commons בלוך נמצא ביניהם בכנס ב-1972, לצד אולף פון אוילר והר גובינד חוראנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:22._Tagung_1972_Mediziner%3B_Im_H%C3%B6rsaal-_Ulf_v._Euler%2C_Har_Gorbind_Khorana%2C_Konrad_Bloch%3B_2._Reihe-_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._097548.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m9** קונרד בלוך בחליפת ערב ועניבת פרפר, יושב ליד שולחן בארוחת פרסים; על דש בגדו תווית עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Konrad_Bloch.JPG · Wikimedia Commons · קרדיט: Peter Geymayer · רישיון: Public domain
+- **m10** פיודור לינן, שחלק עם בלוך את פרס נובל ב-1964, מחזיק פיפטה במעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Feodor_Lynen_with_pipette.jpg · Wikimedia Commons · קרדיט: Huttig-Foto, Starnberg · רישיון: CC BY 3.0
+
+## סרטונים (3)
+
+- **m6** קטע ארכיון של AP מ-15 באוקטובר 1964, שבו ד"ר קונרד בלוך מגיב לזכייתו בפרס נובל לרפואה. · https://www.youtube.com/watch?v=A8iF6FJl6Ow · AP Archive
+- **m7** פרק קצר בסדרה חינוכית על פרס נובל לרפואה 1964, שניתן לבלוך ולפיודור לינן על מחקרם בכולסטרול ובחומצות שומן. · https://www.youtube.com/watch?v=wl2d1HjH8ec · MEDCI CHRONICLES
+- **m8** סרטון מידע על פרס נובל 1964 לפיזיולוגיה או רפואה שניתן לקונרד בלוך ולפיודור לינן. · https://www.youtube.com/watch?v=REL07im_wqY · Spandan School Official
+
+## מחלוקות (1)
+
+- מכמה צעדים בנוי התהליך שיוצר כולסטרול?
+  - לפי בריטניקה, שלושים צעדים או יותר ‹c17›
+  - בלוך אמר לטיים: רצף של כ-36 תגובות ביוכימיות ‹c29›
+  - בלוך אמר בחיוך שאולי יתברר שיש 39 תגובות ‹c30›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): באיזו שנה קיבל בלוך את הדוקטורט מקולומביה? · https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
+- מחלוקת d3 יושבה (settle 24.11): מתי נעשה בלוך פרופסור באוניברסיטת שיקגו? · https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: מועד היציאה מגרמניה: ויקיפדיה מציינת בריחה ב-1934 לדאבוס שבשווייץ והגירה לארה"ב ב-1936, ואילו אתר נובל וההספד של הרווארד מדגישים בעיקר את ההגירה ב-1936 לאחר שאישור השהייה בשווייץ עמד לפוג
+- מחלוקת שנרשמה במחקר: פרט כמו 36 שלבי ההפיכה של אצטט לכולסטרול מופיע בערך אנציקלופדי אחד בלבד ויש לוודא אותו במקור ראשוני
+- מחלוקת שנרשמה במחקר: התואר 'אמריקאי': בלוך נולד בגרמניה והתאזרח בארה"ב, ואין לו קשר ישיר לישראל; הכללתו באתר מבוססת על היותו יהודי

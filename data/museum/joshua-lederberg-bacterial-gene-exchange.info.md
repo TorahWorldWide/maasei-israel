@@ -1,0 +1,320 @@
+# דף מידע: ג׳ושוע לדרברג גילה שחיידקים מחליפים גנים, וזכה בפרס נובל בגיל 33
+
+`joshua-lederberg-bacterial-gene-exchange` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c6** לדרברג נולד ב-23 במאי 1925 במונטקלייר, ניו ג'רזי, לזבי הירש לדרברג, רב.
+  - ציטוט: „Dr. Lederberg was born May 23, 1925, in Montclair, N.J., to Zvi Hirsch Lederberg, a rabbi“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 11 · confirmed
+- **c38** לפי ה-Times, אחרי שנתיים ברפואה בקיץ 1944 עבר לייל ועזר לחלוץ את תחום הגנטיקה החיידקית.
+  - ציטוט: „After two years in medical school, in the summer of 1944, Dr. Lederberg transferred to Yale and helped pioneer the field of bacterial genetics.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 14 · confirmed
+- **c1** במשך זמן רב סברו שחיידקים מתרבים בחלוקה, ולכן לכל החיידקים אותו מבנה גנטי.
+  - ציטוט: „It was long thought that bacteria multiply by dividing, so that all bacteria have the same genetic make-up.“
+  - [NobelPrize.org, The Nobel Prize in Physiology or Medicine 1958 – summary](https://www.nobelprize.org/prizes/medicine/1958/lederberg) · שורה 9 · confirmed
+- **c2** לדרברג ואדוארד טייטום הראו ב-1946 שגם גנים של חיידקים יכולים להשתנות באופן הדומה לרבייה מינית באורגניזמים מורכבים יותר.
+  - ציטוט: „Joshua Lederberg and Edward Tatum demonstrated in 1946 that bacteria's genes can also change in a way similar to that of sexual reproduction seen in more complex organisms.“
+  - [NobelPrize.org, Joshua Lederberg – Facts](https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/) · שורה 9 · confirmed
+- **c3** חיידקים יכולים לעבור שלב שבו שני חיידקים מחליפים חומר גנטי, בהעברת קטעי DNA דרך חיבור דמוי גשר.
+  - ציטוט: „Bacteria can go through a phase in which two bacteria exchange genetic material with one another by passing pieces of DNA across a bridge-like connection.“
+  - [NobelPrize.org, Joshua Lederberg – Facts](https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/) · שורה 9 · confirmed
+- **c11** לדרברג היה בן 33 כשזכה בנובל לפיזיולוגיה או רפואה על גילוי שחיידקים יכולים להזדווג ולהחליף גנים.
+  - ציטוט: „Dr. Lederberg was 33 when he won the Nobel for Physiology or Medicine for discovering that bacteria can mate and exchange genes.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 4 · confirmed
+- **c12** הוא היה אחד הזוכים הצעירים ביותר בנובל, וחלק את פרס 1958 עם אדוארד טייטום וג'ורג' בידל.
+  - ציטוט: „He was one of the youngest Nobelists, sharing the 1958 prize with Edward L. Tatum and George Beadle“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 4 · confirmed
+- **c45** ב-1947 עזב את ייל לאוניברסיטת ויסקונסין, שם המשיך לחקור גנטיקה חיידקית.
+  - ציטוט: „Dr. Lederberg left Yale in 1947 for the University of Wisconsin, where he continued to study bacterial genetics.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 17 · confirmed
+- **c50** ב-1978 עבר לרוקפלר כנשיאה החמישי של האוניברסיטה, ושירת עד יוני 1990.
+  - ציטוט: „In 1978, he moved to Rockefeller as its fifth president, serving until June 1990.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 21 · confirmed
+- **c20** בחופשה של שנה מלימודי הרפואה ב-1946 ערך ניסויים בחיידק המעי E. coli.
+  - ציטוט: „During a year-long leave of absence from medical school in 1946, Lederberg carried out experiments with the intestinal bacterium Escherichia coli“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 11 · confirmed
+- **c43** לפי ה-Times, מדענים האמינו אז שחיידקים מתרבים באופן א-מיני בחלוקה לחצאים זהים גנטית.
+  - ציטוט: „At the time, scientists believed that bacteria reproduced asexually by dividing into genetically identical halves.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 15 · confirmed
+- **c15** לפי רוקפלר, עד שנות ה-40 הדעה המקובלת הייתה שלחיידקים אין מנגנונים גנטיים הדומים לאלה של אורגניזמים גבוהים.
+  - ציטוט: „Through the 1940s, scientific wisdom had it that bacteria do not have genetic mechanisms similar to those of higher organisms.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 3 · confirmed
+- **c14** מדענים ידעו שחלק מהחיידקים גורמים למחלות מסכנות חיים וחלקם עמידים אפילו לאנטיביוטיקה החזקה ביותר.
+  - ציטוט: „Some bacteria, scientists understood, can cause life-threatening disease; some are resistant to even the strongest antibiotics“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 2 · confirmed
+- **c16** ב-1944 גילו אייברי, מקרתי ומקלאוד שה-DNA הוא החומר הגנטי בפנאומוקוקוס.
+  - ציטוט: „The 1944 discovery of Rockefeller scientists Oswald T. Avery, Maclyn McCarty and Colin MacLeod that deoxyribonucleic acid, or DNA, is the genetic material in Pneumococcus“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 3 · confirmed
+- **c17** גילוי זה, שלא נקשר לשיטת רבייה, התקבל בספקנות רחבה.
+  - ציטוט: „But their discovery, unconnected to a method of proliferation, was met with widespread skepticism.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 3 · confirmed
+- **c33** אביו היה רב אורתודוקסי, ואמו ממשפחה שכללה חכמי תורה.
+  - ציטוט: „The son of an Orthodox rabbi father and a mother whose family included rabbinical scholars“
+  - [Stanford Magazine, The Nobel Laureate](https://stanfordmag.org/contents/the-nobel-laureate) · שורה 3 · confirmed
+- **c34** לפי ספריית הרפואה הלאומית, למרות שמו התנ"כי נמשך לדרברג למדע כבר בגיל צעיר.
+  - ציטוט: „Despite his Old Testament name, however, Joshua felt drawn to science at an early age“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 4 · confirmed
+- **c35** לפי סטנפורד, בנעוריו הבטיח לעזור לאנושות באמצעות המדע ולא באמצעות אמונה.
+  - ציטוט: „His father was a rabbi, and when Lederberg was a teen he promised to aid humanity through science rather than faith.“
+  - [Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008](https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html) · שורה 6 · confirmed
+- **c37** ב-1943 התגייס לתוכנית הכשרה רפואית של הצי ועבד בבית חולים ימי בבדיקת חיילים לטפילי מלריה.
+  - ציטוט: „In 1943, he enrolled in a special Navy medical training program, working at St. Albans Naval Hospital in Queens“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 13 · confirmed
+- **c18** בהשראת הראיות החדשות הפסיק לדרברג את לימודי הרפואה כדי לחקור גנטיקה ניסויית עם אדוארד טייטום מייל.
+  - ציטוט: „Inspired by the new evidence, Dr. Lederberg interrupted medical school to pursue experimental genetics with Edward L. Tatum, the Yale University chemist“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 3 · confirmed
+- **c19** לפי ספריית הרפואה הלאומית, אחרי כישלונות ראשוניים הציע לדרברג שיתוף פעולה עם טייטום במייל.
+  - ציטוט: „After initial failures in his experiments Lederberg proposed a collaboration with Edward L. Tatum at Yale University“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 11 · confirmed
+- **c21** בניסויים ראשוניים באי-קולי העריך לדרברג שרק אחד מכל 20 זנים פורה.
+  - ציטוט: „Initial experiments with the intestinal bacteria Escherichia coli led Dr. Lederberg to estimate that only one in 20 strains are fertile“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 4 · confirmed
+- **c22** הוא הזדווג בין שני זני E. coli עם מוטציות שונות של חסרים תזונתיים, ומצא שחלק מהצאצאים חזרו לייצר את החומרים שהוריהם לא יכלו.
+  - ציטוט: „After crossing two strains of E. coli, each with different mutations for nutritional deficiencies, he found that some of the offspring of each strain had regained the ability to produce the nutrients its parent could not.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 4 · confirmed
+- **c23** הוא קרא לתהליך ההזדווגות החיידקית "קוניוגציה", קיבל דוקטורט על המחקר ועזב רשמית את לימודי הרפואה.
+  - ציטוט: „He named the bacterial mating process conjugation, received his Ph.D. for this research and officially left medical school to continue in bacterial genetics.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 4 · confirmed
+- **c24** לדרברג פיתח טכניקה לזיהוי זנים עמידים לאנטיביוטיקה או לבקטריופאג ללא חשיפתם, והוכיח שעמידות היא מוטציה גנטית ולא הסתגלות.
+  - ציטוט: „and proved that resistance is a genetic mutation rather than an adaptation“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 5 · confirmed
+- **c46** בוויסקונסין עזר להוכיח שמוטציות גנטיות מתרחשות באופן ספונטני.
+  - ציטוט: „At Wisconsin, he also helped prove that genetic mutations occurred spontaneously, confirming a long-held belief of evolutionary studies.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 18 · confirmed
+- **c25** לפי רוקפלר, עם הסטודנט נורטון זינדר הראה שבקטריופאגים יכולים להעביר מידע גנטי בין תאים בסלמונלה.
+  - ציטוט: „Dr. Lederberg showed that bacteriophages can transfer genetic information between cells in Salmonella.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 6 · confirmed
+- **c4** לדרברג הוכיח גם את התופעה הנקראת התמרה (transduction), שבה DNA עובר בין חיידקים באמצעות בקטריופאגים.
+  - ציטוט: „Lederberg also proved the phenomenon known as transduction, in which DNA is transferred between bacteria via bacteriophages.“
+  - [NobelPrize.org, Joshua Lederberg – Facts](https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/) · שורה 9 · confirmed
+- **c26** התהליך, שנקרא התמרה, היה ההדגמה הראשונה לכך שאפשר להחדיר גנים חדשים לאורגניזם.
+  - ציטוט: „The process, which they named transduction, was the first demonstration that it is possible to introduce new genes into an organism“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 6 · confirmed
+- **c27** הגילוי הסביר כיצד מינים שונים של חיידקים משיגים במהירות עמידות לאותה אנטיביוטיקה.
+  - ציטוט: „The discovery explained how different species of bacteria can so quickly gain resistance to the same antibiotic.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 6 · confirmed
+- **c29** עבודתו העניקה למדענים מודל ניסויי שפשטותו וקצב צמיחתו המהיר הפכו אותו לאידיאלי למחקר גנטי.
+  - ציטוט: „His work gave scientists an experimental model whose simplicity and rapid growth made it ideal for genetic studies.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 7 · confirmed
+- **c31** לפי סטנפורד, התהליך שגילה הפך לדרך סטנדרטית להעברת מידע גנטי בין חיידקים במעבדה.
+  - ציטוט: „The process Lederberg discovered has become a standard way for researchers to transfer genetic information between bacteria in the lab“
+  - [Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008](https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html) · שורה 4 · confirmed
+- **c28** לפי רוקפלר, תיאור ההתמרה הוביל לפיתוח הטיפול הגנטי ותרם לפריחת הביוטכנולוגיה וההנדסה הגנטית בשנות ה-70.
+  - ציטוט: „And his description of transduction led to the development of gene therapy and contributed to the boom in biotechnology and genetic engineering in the 1970s.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 7 · confirmed
+- **c47** ב-1957 עזר להקים מחלקה לגנטיקה רפואית בוויסקונסין, מהראשונות מסוגן במדינה, וכיהן כיושב ראשה.
+  - ציטוט: „In 1957, Lederberg helped found and became chairman of a new Department of Medical Genetics at the University of Wisconsin, one of the first such departments in the country.“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 14 · confirmed
+- **c30** לדרברג קיבל מחצית מפרס נובל 1958.
+  - ציטוט: „Dr. Lederberg received half of the 1958 Nobel Prize“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 7 · confirmed
+- **c5** נימוק הפרס: על גילוייו בנוגע לרקומבינציה גנטית ולארגון החומר הגנטי של חיידקים.
+  - ציטוט: „for his discoveries concerning genetic recombination and the organization of the genetic material of bacteria“
+  - [NobelPrize.org, Joshua Lederberg – Facts](https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/) · שורה 6 · confirmed
+- **c49** לפי Stanford Magazine, קיבל את הצעת סטנפורד ב-1958, ימים לפני שנודע לו על פרס נובל.
+  - ציטוט: „He accepted Stanford's offer in 1958, days before he learned about the Nobel Prize.“
+  - [Stanford Magazine, The Nobel Laureate](https://stanfordmag.org/contents/the-nobel-laureate) · שורה 7 · confirmed
+- **c48** לפי אתר סטנפורד, ב-1959 הגיע לבית הספר לרפואה של סטנפורד כראש מחלקת הגנטיקה.
+  - ציטוט: „Months after winning the Nobel Prize, Lederberg arrived at the Stanford University School of Medicine to become the chair of genetics in 1959“
+  - [Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008](https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html) · שורה 3 · confirmed
+- **c54** הוא טבע את המונח אקסוביולוגיה, חקר האפשרות לחיי חוץ.
+  - ציטוט: „Dr. Lederberg coined the term exobiology, or the study of the possibility of alien life.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 26 · confirmed
+- **c55** לפי אתר סטנפורד, תכנן ניסויים לזיהוי חיים במאדים שהובילו למעבדת הנחיתה ויקינג.
+  - ציטוט: „He went on to design experiments intended to detect the presence of life on Mars, resulting in the Mars Viking lander.“
+  - [Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008](https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html) · שורה 9 · confirmed
+- **c56** לפי ספריית הרפואה הלאומית, פיתח עם אדוארד פייגנבאום את DENDRAL, מערכת המומחה הראשונה לשימוש מדעי.
+  - ציטוט: „It was the first expert system for specialized use in science.“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 17 · confirmed
+- **c52** לפי ה-Times, ב-1966 עד 1971 כתב טור שבועי ב-Washington Post על חינוך מדעי, תפקיד המדענים בחברה ונושאים שנויים במחלוקת.
+  - ציטוט: „From 1966 to 1971, Dr. Lederberg wrote a weekly column for The Washington Post, commenting on science education“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 24 · confirmed
+- **c53** לפי רוקפלר, ייעץ לתשע ממשלות אמריקניות, והיה פעיל בקידום מדע בינלאומי וזכויות אדם.
+  - ציטוט: „serving as a public policy adviser to nine United States presidential administrations“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 9 · confirmed
+- **c51** בתקופת נשיאותו ברוקפלר פיקח על הקמת תוכנית University Fellows ב-1985.
+  - ציטוט: „oversaw the creation of the highly successful University Fellows Program in 1985“
+  - [Rockefeller University, President Emeritus Joshua Lederberg dies at 82, 2008](https://www.rockefeller.edu/news/17878-joshua-lederberg-dies-at-82/) · שורה 7 · confirmed
+- **c59** לפי Stanford Magazine, היה איש השנה של Time ב-1960 וקיבל את מדליית המדע הלאומית ומדליית החירות.
+  - ציטוט: „He was a Time man of the year in 1960“
+  - [Stanford Magazine, The Nobel Laureate](https://stanfordmag.org/contents/the-nobel-laureate) · שורה 8 · confirmed
+- **c58** ב-1989 קיבל את מדליית המדע הלאומית של ארה"ב.
+  - ציטוט: „In 1989, he received the U.S. National Medal of Science.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 29 · confirmed
+- **c61** לפי דייוויד המבורג, לדרברג היה אחד המדענים הגדולים של המאה ה-20.
+  - ציטוט: „He was one of the great scientists of the 20th century.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 9 · confirmed
+- **c62** לפי דקאן הרפואה פיליפ פיצו מסטנפורד, היה אחד המדענים הגדולים של המאה ה-20.
+  - ציטוט: „Dr. Josh Lederberg was one of the greatest scientists of the 20th century“
+  - [Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008](https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html) · שורה 8 · confirmed
+- **c63** לפי דונלד קנדי, כשהגיע לסטנפורד כבר היה גיבור, מייסדה החשוב ביותר של הגנטיקה החיידקית.
+  - ציטוט: „he was already a hero, the most important founder of bacterial genetics and microbiology“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 10 · confirmed
+- **c64** לדרברג מת ב-2 בפברואר 2008 בבית החולים NewYork-Presbyterian בגיל 82.
+  - ציטוט: „Dr. Lederberg died February 2, at NewYork-Presbyterian Hospital, at the age of 82.“
+  - [Rockefeller University, President Emeritus Joshua Lederberg dies at 82, 2008](https://www.rockefeller.edu/news/17878-joshua-lederberg-dies-at-82/) · שורה 3 · confirmed
+- **c65** אוניברסיטת רוקפלר הודיעה על מותו ביום שני, וציינה דלקת ריאות כסיבה.
+  - ציטוט: „announced his death on Monday, saying the cause was pneumonia.“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 3 · confirmed
+- **c73** לפי Stanford Magazine, נותרו אחריו אשתו השנייה מרגריט, בתם אנה ובן חורג דייוויד קירש.
+  - ציטוט: „Lederberg is survived by his second wife, Marguerite S. Lederberg, a psychiatrist in New York; their daughter, Anne; and his stepson, David Kirsch“
+  - [Stanford Magazine, The Nobel Laureate](https://stanfordmag.org/contents/the-nobel-laureate) · שורה 8 · confirmed
+- **c74** לפי רוקפלר, נותרו אחריו אשתו מרגריט, ילדיהם אנה לדרברג ודייוויד קירש ושני נכדים.
+  - ציטוט: „Dr. Lederberg is survived by his wife of 40 years, Marguerite S. Lederberg, children Anne Lederberg and David Kirsch and two grandchildren.“
+  - [Rockefeller University, President Emeritus Joshua Lederberg dies at 82, 2008](https://www.rockefeller.edu/news/17878-joshua-lederberg-dies-at-82/) · שורה 13 · confirmed
+- **c13** לפי רוקפלר, השאלה כיצד חיידקים משיגים עמידות ווירולנטיות נפתרה בידי סטודנט לתואר מתקדם בן 22 ב-1947.
+  - ציטוט: „was resolved by a 22-year-old graduate student in 1947.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · שורה 2 · confirmed
+- **c44** לפי אנציקלופדיה.קום, ב-1952 הוא וקולגה תיעדו שגנים של חיידקים אינם מתפשטים רק בחלוקת תאים.
+  - ציטוט: „In 1952 Lederberg and a colleague were able to document that bacteria genes did not spread solely through the simple division of cells“
+  - [Encyclopedia.com, Lederberg, Joshua 1925-2008](https://encyclopedia.com/arts/educational-magazines/lederberg-joshua-1925-2008) · שורה 6 · confirmed
+- **c7** לפי ה-New York Times, אמו אסתר גולדנבאום היגרה ממה שהוא כיום ישראל שנתיים קודם לכן.
+  - ציטוט: „who had emigrated from what is now Israel two years earlier“
+  - [The New York Times obituary (נשמר באתר ספריית גארפילד), 2008](https://garfield.library.upenn.edu/lederberg/jlobituary.html) · שורה 11 · confirmed
+- **c9** לפי ספריית הרפואה הלאומית של ארה"ב, הוריו היגרו מפלשתינה (Palestine) שנה קודם לכן.
+  - ציטוט: „His parents had emigrated from Palestine the year before.“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 4 · confirmed
+- **c10** לפי אתר פרס נובל, הוריו היגרו לאחרונה מישראל.
+  - ציטוט: „the son of Rabbi Zwi H. and Esther Lederberg, recently emigrated from Israel, on May 23 1925“
+  - [NobelPrize.org, Joshua Lederberg – Biographical](https://nobelprize.org/prizes/medicine/1958/lederberg/biographical) · שורה 8 · confirmed
+- **c71** לפי ה-Science Citation של ISI, פרסם 288 מאמרים.
+  - ציטוט: „database Lederberg published 288 papers.“
+  - [The Scientist, Joshua Lederberg dies, 2008](https://www.the-scientist.com/joshua-lederberg-dies-45473) · שורה 5 · confirmed
+- **c72** לפי ספריית הרפואה הלאומית, פרסם מעל 300 מאמרים מדעיים ומדיניים.
+  - ציטוט: „Lederberg published over 300 scientific and policy-related articles and was the editor of several books“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · שורה 20 · confirmed
+- **c75** לפי מרכז הלמידה של ה-DNA במעבדת קולד ספרינג הארבור, לדרברג קיבל את הדוקטורט מייל ב-1948 ולאחר מכן קיבל משרה באוניברסיטת ויסקונסין.
+  - ציטוט: „After obtaining a Ph.D. from Yale in 1948, Lederberg accepted a job at the University of Wisconsin.“
+  - [DNA Learning Center, Cold Spring Harbor Laboratory, Biography 18: Joshua Lederberg (1925-2008)](https://dnalc.cshl.edu/view/16418-Biography-18-Joshua-Lederberg-1925-2008-.html) · שורה 7 · confirmed
+- **c76** ב-2012 נקרא על שמו מכתש פגיעה בקוטר 87 ק״מ במאדים.
+  - ציטוט: „Diameter: 87.25 km“
+  - [USGS Gazetteer of Planetary Nomenclature: Lederberg, crater on Mars](https://planetarynames.wr.usgs.gov/Feature/15016) · שורה 24 · confirmed
+- **c77** ב-2012 נקרא על שמו מכתש פגיעה בקוטר 87 ק״מ במאדים.
+  - ציטוט: „Approval Date: Jul 20, 2012“
+  - [USGS Gazetteer of Planetary Nomenclature: Lederberg, crater on Mars](https://planetarynames.wr.usgs.gov/Feature/15016) · שורה 53 · confirmed
+- **c78** ב-1986 תמך לדרברג בגרסה הסובייטית, שלפיה התפרצות האנתרקס בסברדלובסק נבעה מהעברה מבעלי חיים לבני אדם.
+  - ציטוט: „The current Soviet account is very likely to be true.“
+  - [New Zealand Herald (reprint of The New York Times): Soviets once denied an anthrax leak, US scientists backed the story](https://nzherald.co.nz/world/soviets-once-denied-an-anthrax-leak-us-scientists-backed-the-story/KJ7MWLLQ33RMBMNARSMG52FAHM) · שורה 8 · confirmed
+- **c79** חקירות מאוחרות יותר אישרו שההתפרצות נגרמה מדליפת אירוסול אנתרקס ממתקן צבאי סמוך.
+  - ציטוט: „the team concluded the outbreak was caused by a release of an aerosol of anthrax pathogen at the military facility.“
+  - [PBS Frontline: The 1979 Anthrax Leak (Plague War)](https://www.pbs.org/wgbh/pages/frontline/shows/plague/sverdlovsk/) · שורה 13 · confirmed
+- **c-aud-20261127-1** לפי אתר פרס נובל, אחרי לימודי רפואה בקולומביה בשנים 1944–1946 עבר לדרברג לייל, לעבוד עם אדוארד טייטום.
+  - ציטוט: „from 1944 to 1946 at the College of Physicians and Surgeons of Columbia University Medical School“
+  - [NobelPrize.org, Joshua Lederberg – Biographical](https://www.nobelprize.org/prizes/medicine/1958/lederberg/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הם קראו לתהליך התמרה.
+  - ציטוט: „The process, which they named transduction“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי האוטוביוגרפיה שלו באתר פרס נובל, ב-1947 מונה לדרברג לעוזר פרופסור לגנטיקה באוניברסיטת ויסקונסין, ותואר הדוקטור מייל הוענק לו ב-1948.
+  - ציטוט: „In 1947, he was appointed Assistant Professor of Genetics at the University of Wisconsin“
+  - [NobelPrize.org, Joshua Lederberg – Biographical](https://www.nobelprize.org/prizes/medicine/1958/lederberg/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** האוטוביוגרפיה שלו באתר פרס נובל: ב-1948
+  - ציטוט: „He was awarded his Ph.D. degree in 1948.“
+  - [NobelPrize.org, Joshua Lederberg – Biographical](https://www.nobelprize.org/prizes/medicine/1958/lederberg/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ספריית הרפואה הלאומית: ב-1947
+  - ציטוט: „He received his PhD degree from Yale in 1947.“
+  - [U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** אוניברסיטת רוקפלר: ב-1947
+  - ציטוט: „received his Ph.D. from Yale University in 1947“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי רוקפלר, לאורך שנות ה-40 הדעה המקובלת הייתה שלחיידקים אין מנגנונים גנטיים הדומים לאלה של אורגניזמים גבוהים.
+  - ציטוט: „Through the 1940s, scientific wisdom had it that bacteria do not have genetic mechanisms similar to those of higher organisms.“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** רוקפלר: השאלה כיצד חיידקים משיגים ארסיות ועמידות נפתרה ב-1947, בידי סטודנט לתואר מתקדם בן 22
+  - ציטוט: „was resolved by a 22-year-old graduate student in 1947“
+  - [Rockefeller University, Joshua Lederberg – Nobel Prize](https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** The New York Times obituary (נשמר באתר ספריית גארפילד), 2008 · press · https://garfield.library.upenn.edu/lederberg/jlobituary.html
+- **src3** NobelPrize.org, The Nobel Prize in Physiology or Medicine 1958 – summary · official · https://www.nobelprize.org/prizes/medicine/1958/lederberg
+- **src4** NobelPrize.org, Joshua Lederberg – Facts · official · https://www.nobelprize.org/prizes/medicine/1958/lederberg/facts/
+- **src5** U.S. National Library of Medicine, Profiles in Science – Joshua Lederberg, Biographical Overview · official · https://profiles.nlm.nih.gov/spotlight/bb/feature/biographical
+- **src6** Rockefeller University, Joshua Lederberg – Nobel Prize · organisation · https://www.rockefeller.edu/our-scientists/joshua-lederberg/2502-nobel-prize/
+- **src7** Stanford Magazine, The Nobel Laureate · press · https://stanfordmag.org/contents/the-nobel-laureate
+- **src8** Stanford Medicine news, Geneticist Nobel laureate Joshua Lederberg dies at 82, 2008 · organisation · https://med.stanford.edu/news/all-news/2008/02/geneticist-nobel-laureate-joshua-lederberg-dies-at-82.html
+- **src9** Rockefeller University, President Emeritus Joshua Lederberg dies at 82, 2008 · organisation · https://www.rockefeller.edu/news/17878-joshua-lederberg-dies-at-82/
+- **src10** NobelPrize.org, Joshua Lederberg – Biographical · official · https://nobelprize.org/prizes/medicine/1958/lederberg/biographical
+- **src12** Encyclopedia.com, Lederberg, Joshua 1925-2008 · reference · https://encyclopedia.com/arts/educational-magazines/lederberg-joshua-1925-2008
+- **src13** The Scientist, Joshua Lederberg dies, 2008 · press · https://www.the-scientist.com/joshua-lederberg-dies-45473
+- **src14** DNA Learning Center, Cold Spring Harbor Laboratory, Biography 18: Joshua Lederberg (1925-2008) · organisation · https://dnalc.cshl.edu/view/16418-Biography-18-Joshua-Lederberg-1925-2008-.html
+- **src15** USGS Gazetteer of Planetary Nomenclature: Lederberg, crater on Mars · official · https://planetarynames.wr.usgs.gov/Feature/15016
+- **src16** New Zealand Herald (reprint of The New York Times): Soviets once denied an anthrax leak, US scientists backed the story · press · https://nzherald.co.nz/world/soviets-once-denied-an-anthrax-leak-us-scientists-backed-the-story/KJ7MWLLQ33RMBMNARSMG52FAHM
+- **src17** PBS Frontline: The 1979 Anthrax Leak (Plague War) · press · https://www.pbs.org/wgbh/pages/frontline/shows/plague/sverdlovsk/
+- **src9001** NobelPrize.org, Joshua Lederberg – Biographical · official · https://www.nobelprize.org/prizes/medicine/1958/lederberg/biographical/
+
+## תמונות (13)
+
+- **m1** דיוקן של ג׳ושוע לדרברג בגיל מבוגר, מדבר ליד מיקרופון בחליפת ערב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_crop.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m2** דיוקן צד של ג׳ושוע לדרברג בגיל מבוגר, עם ציפורן לבנה בדש הדש, על רקע וילון זהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Lederberg.jpg · Wikimedia Commons · קרדיט: Cropped by Cirt · רישיון: Public domain
+- **m3** ג׳ושוע לדרברג עובד במעבדה באוניברסיטת ויסקונסין, בין מבחנות, צלחות פטרי ושעון מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_lab.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m4** ג׳ושוע לדרברג לוחץ יד לג׳ורג׳ בוש, ובידיהם קופסה עם מדליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_and_George_Bush.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m5** קבוצת אנשים עומדת בחצי עיגול, בהם הנשיא קנדי, בגן הוורדים של הבית הלבן. לדרברג נמנה עם חברי הפאנל, אך בתמונה לא ברור מי הוא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_with_Abe_Ribicoff_and_Wendell_Stanley_at_the_White_House.jpg · Wikimedia Commons · קרדיט: White House · רישיון: Public domain
+- **m11** אסתר וג׳ושוע לדרברג יושבים זה לצד זו, צילום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Ester_and_Joshua.jpg · Wikimedia Commons · קרדיט: unknown, · רישיון: Attribution
+- **m15** אדוארד טייטום בשיחה על סיפון ספינה, כנס 1972
+  - מקור: https://commons.wikimedia.org/wiki/File:22._Tagung_1972_Mediziner%3B_Auf_dem_Schiff_im_Gepsr%C3%A4ch-_Edward_L._Tatum_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._097560b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m17** אדוארד טייטום ואשתו בארוחת בוקר בווארית, כנס 1972
+  - מקור: https://commons.wikimedia.org/wiki/File:22._Tagung_1972_Mediziner%3B_Beim_Bayrischen_Fr%C3%BChst%C3%BCck-_Edward_L._Tatum%2C_Frau_Tatum_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._097537b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m18** קבוצת חתני פרס נובל בחוץ עם וילי ברנדט, ביניהם אדוארד טייטום, כנס 1972
+  - מקור: https://commons.wikimedia.org/wiki/File:22._Tagung_1972_Mediziner%3B_Gro%C3%9Fe_Gruppen_mit_Willy_Brandt-_Andr%C3%A9_F._Cournand%2C_Werner_For%C3%9Fmann%2C_Sir_Hans_A._Krebs%2C_Feodor_Lynen%2C_Willy_Brandt%2C_Ph._Held_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._097525a.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m19** ג׳ורג׳ בידל, נשיא אוניברסיטת שיקגו, נואם ליד מיקרופון, ולצדו ברני סנדרס הצעיר, בכינוס של CORE
+  - מקור: https://commons.wikimedia.org/wiki/File:Bernie_Sanders_and_University_of_Chicago_President_George_Beadle_at_Congress_of_Racial_Equality_Meeting_on_Housing_Sit-Ins.jpg · Wikimedia Commons · קרדיט: Danny Lyon (b. 1942) · רישיון: Public domain
+- **m20** גלויה מצוירת של אוניברסיטת ויסקונסין במדיסון, מבט אווירי על הקמפוס
+  - מקור: https://commons.wikimedia.org/wiki/File:Aeroplane_view_of_University_of_Wisconsin%2C_Madison%2C_Wisconsin_%2864127%29.jpg · Wikimedia Commons · קרדיט: Pub. by Novelty Sales Company, Madison, Wisconsin. "Tichnor Quality Views," Reg. U. S. Pat. Off. Made Only by Tichnor Br · רישיון: Public domain
+- **m21** בניין בירג׳ באוניברסיטת ויסקונסין במדיסון, שנבנה ב-1910 עבור המחלקה למדעי הביולוגיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Birge_Hall%2C_University_of_Wisconsin%2C_Bascom_Mall%2C_Madison%2C_WI_-_54302228832.jpg · Wikimedia Commons · קרדיט: w_lemay · רישיון: CC BY-SA 2.0
+- **m22** מבחנות קטנות במעמד כחול ופיפטה במעבדה באוניברסיטת ויסקונסין, צילום מודרני
+  - מקור: https://commons.wikimedia.org/wiki/File:Hinge_top_vials_on_a_vial_rack.jpg · Wikimedia Commons · קרדיט: Greg Emmerich · רישיון: CC BY-SA 2.0
+
+## סרטונים (5)
+
+- **m6** אברין מיצ׳יסון מספר על ג׳וש לדרברג, בראיון מתוך סדרת ראיונות עם מדענים. · https://www.youtube.com/watch?v=KxziM5DEUtE · YouTube
+- **m7** הרצאה מ-1959 באוניברסיטת סטנפורד שבה לדרברג, זוכה פרס נובל, מדבר על התקדמות בחקר גנטיקה של וירוסים. · https://www.youtube.com/watch?v=-GHESM3pYfU · The Archive
+- **m8** הרצאה של פרופ׳ ג׳ושוע לדרברג באוניברסיטת צ׳ולאלונגקורן, בהקדמה של אובה מורבץ. · https://www.youtube.com/watch?v=-KR2K0pWqEE · YouTube
+- **m9** הסבר על ניסוי לדרברג, על רקומבינציה גנטית בחיידקים ועל גילוי הקוניוגציה. · https://www.youtube.com/watch?v=CgvZ3ev9gQU · Biotech Review
+- **m10** הסבר על ניסוי לדרברג וטייטום ועל גילוי ההזדווגות החיידקית, שעליו זכה לדרברג בפרס נובל בגיל 33. · https://www.youtube.com/watch?v=muO44bcexBo · Quick Biochemistry Basics
+
+## מחלוקות (5)
+
+- מתי התגלתה ההזדווגות בין חיידקים?
+  - אתר פרס נובל: לדרברג וטייטום הראו זאת ב-1946 ‹c2›
+  - רוקפלר: השאלה כיצד חיידקים משיגים ארסיות ועמידות נפתרה ב-1947, בידי סטודנט לתואר מתקדם בן 22 ‹c13, c-aud-20261127-8›
+  - Encyclopedia.com: ב-1952 תיעדו הוא וקולגה שגנים של חיידקים אינם מתפשטים רק בחלוקת תאים ‹c44›
+- מתי היגרו הוריו, ומאיפה?
+  - ה-New York Times: אמו, אסתר גולדנבאום, היגרה שנתיים קודם לכן ממה שהוא כיום ישראל ‹c7›
+  - ספריית הרפואה הלאומית: הוריו היגרו מפלשתינה (Palestine) שנה קודם לכן ‹c9›
+  - אתר פרס נובל: הוריו היגרו זמן קצר קודם לכן מישראל ‹c10›
+- כמה מאמרים פרסם לדרברג?
+  - ה-Science Citation של ISI: 288 מאמרים ‹c71›
+  - ספריית הרפואה הלאומית: יותר מ-300 מאמרים מדעיים ומדיניים ‹c72›
+- האם דייוויד קירש הוא בנו או בנו החורג?
+  - Stanford Magazine: בן חורג ‹c73›
+  - רוקפלר: אחד מילדיהם, לצד אנה לדרברג ‹c74›
+- באיזו שנה קיבל לדרברג את הדוקטורט מייל?
+  - האוטוביוגרפיה שלו באתר פרס נובל: ב-1948 ‹c-aud-20261127-4›
+  - ספריית הרפואה הלאומית: ב-1947 ‹c-aud-20261127-5›
+  - אוניברסיטת רוקפלר: ב-1947 ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבל לדרברג את הדוקטורט מייל? · https://dnalc.cshl.edu/view/16418-Biography-18-Joshua-Lederberg-1925-2008-.html
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.the-scientist.com/lederberg-a-thoughtful-visionary-45463
+- בחילוץ: 4 מתוך 74 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: ויקיפדיה טוענת שלאחר הפרס עבר לסטנפורד, ואילו אתר נובל מציין את וויסקונסין כמוסד בעת הפרס (שני הדברים נכונים: וויסקונסין בזמן הפרס, סטנפורד מ-1959)
+- מחלוקת שנרשמה במחקר: רוקפלר מתארים אותו כמי שגדל בניו יורק, ואילו נובל כמי שלמד בניו יורק
+- מחלוקת שנרשמה במחקר: שם נעוריה של אמו מופיע כגולדנבאום (NYT) או שולמן (רויטרס)
+- מחלוקת שנרשמה במחקר: תרומתה של אשתו אסתר לדרברג לא זכתה להכרה רשמית בפרס
+- מחלוקת שנרשמה במחקר: לדרברג אמריקאי יליד ארצות הברית ולא ישראלי; הקשר לישראל הוא מוצא אמו ויהדותו

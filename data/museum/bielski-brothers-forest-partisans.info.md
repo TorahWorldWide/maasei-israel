@@ -1,0 +1,401 @@
+# דף מידע: האחים ביילסקי ברחו ליער, קיבלו כל יהודי שהגיע, ובשחרור הקבוצה מנתה יותר מ-1,200 איש
+
+`bielski-brothers-forest-partisans` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (97)
+
+- **c3** לפי יד ושם, טוביה ביילסקי (1906–1987) היה מפקד פרטיזנים יהודי.
+  - ציטוט: „(1906-1987), Jewish partisan commander. Bielski's family were farmers in Stankiewicze, near Novogrudok.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 5 · confirmed
+- **c1** לפי USHMM, בדצמבר 1941 הרגו הגרמנים את הוריהם ושניים מאחיהם של האחים ביילסקי בגטו נובוגרודק, ושלושה אחים שורדים הקימו קבוצת פרטיזנים.
+  - ציטוט: „After the Germans killed their parents and two brothers in the Nowogrodek ghetto in December 1941, three surviving brothers of the Bielski family“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 24 · confirmed
+- **c8** לפי USHMM, האחים נמלטו ליערות וייסדו גרעין של פלוגת פרטיזנים שמנתה בתחילה כ-30 בני משפחה וחברים.
+  - ציטוט: „They fled to the nearby Zábiedovo and Perelaz forests, where they formed the nucleus of a partisan detachment consisting at first of about 30 family members and friends.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 24 · confirmed
+- **c28** לפי USHMM, רבים בקבוצה טענו שיהיו בטוחים יותר אם ישמרו על מספר קטן ולא יקבלו יהודים נוספים, אך האחים בראשות טוביה החליטו להציל כמה שיותר יהודים.
+  - ציטוט: „many, many people within the Bielski group argued that they would be safer if they kept their numbers low and excluded other members from joining“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 29 · confirmed
+- **c43** לפי USHMM, עד קיץ 1944 גדלה הקבוצה ל-1,200 איש, רובם קשישים, נשים וילדים.
+  - ציטוט: „By the summer of 1944, the group had grown to 1,200. The group consisted mainly of the elderly, women, and children.“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 12 · confirmed
+- **c14** לפי USHMM, אסעאל היה סגנו של טוביה וזוס מונה לאחראי על סיור ומודיעין.
+  - ציטוט: „His brother Asael became his deputy, while Zus was placed in charge of reconnaissance.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 25 · confirmed
+- **c12** לפי JewishGen, הוריהם ובני משפחה נוספים נהרגו בגטו באוגוסט 1941, וארבעת האחים נמלטו ליער.
+  - ציטוט: „after their parents and other family members were killed in the ghetto in August 1941“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 13 · confirmed
+- **c2** לפי USHMM, בין יולי 1941 לסוף אביב 1942 הרגו השלטונות הגרמנים עשרות אלפי יהודים במחוז נובוגרודק, שכלל את הערים לידה ונובוגרודק.
+  - ציטוט: „German authorities killed tens of thousands of Jews in Nowogrodek (Novogrudok) District (including the cities of Lida and Nowogrodek) between July 1941 and the end of spring 1942.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 22 · confirmed
+- **c23** לפי USHMM, בדצמבר 1943 עברה הקבוצה לבסיס קבע ביער נליבוקי.
+  - ציטוט: „the Bielski group moved in December 1943 to what became a permanent base in the Naliboki Forest“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 32 · confirmed
+- **c41** לפי USHMM, בעת השחרור (קיץ 1944) הגיעה קבוצת ביילסקי לשיאה, 1,230 איש.
+  - ציטוט: „At the time of liberation, the Bielski group had reached its peak of 1,230 people.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 43 · confirmed
+- **c45** לפי USHMM, כ-50 מחברי הקבוצה נהרגו, שיעור אבדות נמוך במיוחד בהשוואה ליחידות פרטיזנים אחרות ולקבוצות יהודיות באזור.
+  - ציטוט: „An estimated 50 members of the Bielski group were killed, an unusually low casualty rate in comparison not only with other partisan detachments but also with Jewish groups in the region.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 43 · confirmed
+- **c46** לפי USHMM, כיום נחשבים פרטיזני ביילסקי לאחת מפעולות ההצלה הגדולות ביותר של יהודים בידי יהודים בהיסטוריית השואה.
+  - ציטוט: „Today, the Bielski partisans are considered one of the largest rescues of Jews by Jews in the history of the Holocaust.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 61 · confirmed
+- **c5** לפי USHMM, טוביה ביילסקי נולד ב-1906 בסטנקביץ' שבמערב בלארוס.
+  - ציטוט: „Tuvia Bielski was born in Stankiewicze, in western Belorussia, in 1906.“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 8 · confirmed
+- **c7** לפי USHMM, משפחת ביילסקי הייתה משפחת איכרים יהודית בכפר סטנקביץ' והאחים הכירו היטב את האזור.
+  - ציטוט: „The Bielskis had been a Jewish farming family in the nearby village of Stankiewicze, and the brothers knew the region well.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 26 · confirmed
+- **c6** לפי יד ושם, טוביה הצטרף בגיל 17 לתנועת חלוצית ציונית, ב-1928 גויס לצבא הפולני והגיע לדרגת רב"ט.
+  - ציטוט: „At the age of seventeen he joined the Zionist pioneering movement, and in 1928 he was mobilized into the Polish army, where he rose to the rank of corporal.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 5 · confirmed
+- **c71** לפי USHMM, בדצמבר 1941 רצחו הגרמנים בגטו נובוגרודק ארבעת אלפים יהודים, ובהם הוריהם של האחים.
+  - ציטוט: „in December of 1941, Germans descend onto the nearby Nowogródek ghetto, and murder four thousand Jews.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 19 · confirmed
+- **c13** לפי USHMM, בני המשפחה בחרו בטוביה, איש צבא פולני לשעבר ופעיל ציוני, לפקד על הקבוצה.
+  - ציטוט: „The family members chose former Zionist activist Tuvia Bielski, a Polish Army veteran and a charismatic leader, to command the group.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 25 · confirmed
+- **c15** לפי USHMM, בעזרת חברים בלארוסים לא יהודים הצליחו האחים להשיג נשק.
+  - ציטוט: „With the help of non-Jewish Belorussian friends, they were able to acquire guns.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 26 · confirmed
+- **c16** לפי USHMM, טוביה ראה בהצלת חיי יהודים אחיו את משימתו העיקרית.
+  - ציטוט: „Tuvia Bielski saw his principal mission as saving the lives of his fellow Jews.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 29 · confirmed
+- **c40** לפי USHMM, טוביה אמר ללוחמיו שיש להציל חיים ושהצלת יהודי חשובה בהרבה מהריגת גרמנים.
+  - ציטוט: „We have to save lives. To save a Jew is much more important than to kill Germans.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 28 · confirmed
+- **c66** לפי סרוגים, טוביה חזר ואמר לאנשיו שעדיף לו יהודי אחד חי מעשרה גרמנים מתים.
+  - ציטוט: „טוביה חזר ואמר לאנשיו עדיף לי עוד יהודי אחד חי מאשר עשרה גרמנים מתים.“
+  - [סרוגים, היום בהיסטוריה: טוביה ביילסקי](https://www.srugim.co.il/565739-היום-בהיסטוריה-טוביה-ביילסקי) · שורה 33 · confirmed
+- **c27** לפי USHMM, למרות התנגדות מסוימת בתוך הקבוצה טוביה לא הסס לקבל ולהגן על כל הפליטים היהודים, בלי קשר לגיל או למין.
+  - ציטוט: „Despite some opposition from within the group, Tuvia Bielski never wavered in his determination to accept and protect all Jewish refugees, regardless of age or gender.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 34 · confirmed
+- **c17** לפי USHMM, בסוף 1942 הצילה משימה מיוחדת יותר ממאה יהודים מגטו איווייה רגע לפני שהגרמנים תכננו לחסלו.
+  - ציטוט: „In late 1942, a special mission saved over a hundred Jews from the Iwie ghetto just as the Germans planned to liquidate it.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 29 · confirmed
+- **c18** לפי USHMM, משפחתו של קונסטנטין קוזלובסקי, שאינו יהודי, הסתירה יהודים שנמלטו מגטו נובוגרודק ופעלה עם הפרטיזנים לשחרר מאות יהודים מהגטו.
+  - ציטוט: „Many came through the family of Konstantin Kozlovski, a non-Jew, who provided shelter for Jews escaping from the Novogrudok ghetto“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 9 · confirmed
+- **c19** לפי USHMM, זרם הניצולים היהודים הגדיל את הקבוצה לליותר מ-300 איש עד סוף 1942.
+  - ציטוט: „The stream of Jewish survivors increased the size of the Bielski group to more than 300 people by the end of 1942.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 30 · confirmed
+- **c20** לפי USHMM, עד פברואר 1943 חיו ביער 300 יהודים כפרטיזנים של ביילסקי.
+  - ציטוט: „By February of 1943, 300 Jews are living in the forest as Bielski partisans.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 30 · confirmed
+- **c21** לפי USHMM, באוגוסט 1943 החלו הגרמנים במצוד רחב נגד פרטיזנים רוסים, פולנים ויהודים באזור.
+  - ציטוט: „In August 1943, however, the Germans began a massive manhunt directed against Russian, Polish, and Jewish partisans in the region.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 32 · confirmed
+- **c22** לפי USHMM, הגרמנים הציעו פרס של 100,000 רייכסמארק תמורת מידע שיוביל ללכידת טוביה ביילסקי.
+  - ציטוט: „they offered a reward of 100,000 Reichmarks for information leading to Tuvia Bielski’s capture.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 32 · confirmed
+- **c24** לפי יד ושם, כשהורו לטוביה להשאיר רק לוחמים בודדים, הוא ידע שזה גזר דין מוות לאזרחים, סירב ופרש לעומק היער עם כל להקתו.
+  - ציטוט: „Bielski disobeyed, retreating to the thickest part of the forest with his entire band.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 10 · confirmed
+- **c26** לפי USHMM, הפרטיזנים שהו עשרה ימים מכוסי בוץ בביצה כשהם מתחמקים מסיורי גרמנים ומשתפי פעולה בלארוסים.
+  - ציטוט: „they spend ten days covered with mud, trying to evade the patrols of Germans and Belorussian collaborators that are hunting them.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 47 · confirmed
+- **c67** לפי סרוגים, גדודו של טוביה לא היה גדוד פרטיזנים רגיל אלא קהילה יהודית ביער, עם בית כנסת, בית דין, סדנאות, בית ספר ומרפאה.
+  - ציטוט: „גדודו לא היה גדוד פרטיזנים רגיל, אלא קהילה יהודית ביער, ובה בית-כנסת, בית-דין, סדנאות, בית-ספר, מרפאה.“
+  - [סרוגים, היום בהיסטוריה: טוביה ביילסקי](https://www.srugim.co.il/565739-היום-בהיסטוריה-טוביה-ביילסקי) · שורה 27 · confirmed
+- **c29** לפי USHMM, סדנאות המחנה, של סנדלרים, חייטים, נגרים, עובדי עור וצורפים, העסיקו לפחות 200 איש.
+  - ציטוט: „The group organized the skilled workers among the Jewish refugees into workshops, which employed at least 200 people, including cobblers, tailors, carpenters, leather workers, and blacksmiths.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 34 · confirmed
+- **c32** לפי USHMM, ביער נליבוקי פעלו בית חולים, כיתות לילדים, מפעל סבון, מרחץ טורקי, חייטים, קצבים וקבוצת נגנים שהופיעה בחגים.
+  - ציטוט: „There was a hospital, classrooms for the children, a soap factory, a Turkish bath, tailors, butchers, and even a group of musicians who played at festivals.“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 11 · confirmed
+- **c31** לפי USHMM, ההנהגה ניהלה מרפאה פרימיטיבית, בית ספר לילדים, בית כנסת ואפילו בית דין וכלא.
+  - ציטוט: „The leadership managed a primitive infirmary, a school for the children, a synagogue, and even a courthouse/jail.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 35 · confirmed
+- **c33** לפי USHMM, במחנה נבנה בית ספר ליותר מ-50 ילדים.
+  - ציטוט: „Across the way, they construct a school for more than 50 children in the camp.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 50 · confirmed
+- **c34** לפי USHMM, למרות האנטישמיות בין יחידות סובייטיות, הגנרל "פלטון" הגן על קבוצת ביילסקי.
+  - ציטוט: „Despite the prevalence of antisemitic sentiment among several of the Soviet partisan detachments, General “Platon” protected the Bielski group.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 37 · confirmed
+- **c35** לפי USHMM, ביילסקי סירב לבקשות סובייטיות לספק יחידת מבצעים מבין כ-150 הגברים הלוחמים בקבוצתו.
+  - ציטוט: „Bielski refused Soviet requests to provide an operations unit from among the approximately 150 men in his group who engaged in armed operations.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 39 · confirmed
+- **c36** לפי USHMM, הקבוצה שיבשה רכבות גרמניות, פוצצה פסי רכבת והרסה גשרים, ועזרה לבריחות מגטאות יהודיים.
+  - ציטוט: „The group disabled German trains, blew up rail beds, destroyed bridges, and facilitated escapes from Jewish ghettos.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 41 · confirmed
+- **c74** לפי יד ושם, בקיץ 1944, עם שחרור האזור, צעדו ביילסקי ולהקת הפרטיזנים שלו, בת 1,230 איש, לעיר נובוגרודק.
+  - ציטוט: „In the summer of 1944, with the liberation of the area, Bielski and his 1,230-strong partisan band“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 10 · confirmed
+- **c44** לפי USHMM, יותר מ-70 אחוז מחברי הקבוצה בשחרור היו נשים, קשישים וילדים שבלי הקבוצה היו אובדים תחת הכיבוש הגרמני.
+  - ציטוט: „More than 70 percent were women, elderly persons, and children, who otherwise would have perished under the German occupation.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 43 · confirmed
+- **c75** לפי USHMM, קבוצתו של טוביה הייתה הגדולה בקבוצות הפרטיזנים היהודיות.
+  - ציטוט: „Tuvia's group was the largest of the Jewish partisan groups.“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 12 · confirmed
+- **c72** לפי USHMM, אחרי המלחמה חזרו ניצולים לבתים שנתפסו בידי מקומיים אנטישמים אלימים שסירבו להחזיר את רכושם.
+  - ציטוט: „the locals who now occupied the property that they had owned, were violently antisemitic and refused to give them quarter, or to discuss returning their property.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 59 · confirmed
+- **c48** לפי יד ושם, טוביה חזר אחרי המלחמה לפולין, ב-1945 עלה לפלשתינה וב-1954 התיישב בארצות הברית עם שני אחיו שנותרו בחיים.
+  - ציטוט: „After the war Bielski returned to Poland. That same year, in 1945, he immigrated to Palestine, and in 1954 he settled in the United States with his two surviving brothers.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 11 · confirmed
+- **c47** לפי USHMM, ב-1945 היגרו טוביה וזוס ביילסקי עם משפחותיהם לפלשתינה.
+  - ציטוט: „After World War II, in 1945 Tuvia and Zus Bielski emigrated with their families to Palestine.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 45 · confirmed
+- **c76** לפי USHMM, טוביה וזוס לחמו בכוחות המזוינים הישראליים במלחמת 1948 שהקימה את מדינת ישראל.
+  - ציטוט: „They both fought in the Israeli armed forces during the 1948 war that established the Israeli state.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 45 · confirmed
+- **c73** לפי USHMM, אחרי המלחמה עבדו טוביה וזוס בתחום התחבורה, בנהיגה במשאיות ובמוניות בניו יורק.
+  - ציטוט: „Tuvia and Zus each worked in transportation—driving trucks and taxis based out of New York.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 65 · confirmed
+- **c68** לפי סרוגים, אברהם ויינר, שעבד צמוד לטוביה, אמר שטוביה היה מלא כאב לאומי ואהבה לאומית ליהודים.
+  - ציטוט: „טוביה היה מלא על גדותיו כאב לאומי ואהבה לאומית ליהודים“
+  - [סרוגים, היום בהיסטוריה: טוביה ביילסקי](https://www.srugim.co.il/565739-היום-בהיסטוריה-טוביה-ביילסקי) · שורה 40 · confirmed
+- **c61** לפי JewishGen, איש מבני משפחת ביילסקי לא ביקש מעולם הכרה או פרס על מעשיו.
+  - ציטוט: „None of the Bielskis ever sought any recognition or reward for their actions.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 28 · confirmed
+- **c49** לפי JewishGen, כשטוביה מת ב-1987 נקבר בלונג איילנד, ושנה אחר כך, לבקשת פרטיזנים ניצולים בישראל, הועלה ונקבר בהר המנוחות בירושלים בהלווית גיבור.
+  - ציטוט: „When Tuvia died in 1987, he was buried in Long Island, New York, but a year later, at the urging of surviving partisans in Israel, he was exhumed and given a hero's funeral at Har Hamenuchot, the hillside graveyard in Jerusalem.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 27 · confirmed
+- **c50** לפי סרוגים, שנה לאחר פטירת טוביה הועלתה גופתו ארצה והוא נקבר בהר המנוחות בטקס צבאי מלא.
+  - ציטוט: „שנה לאחר פטירתו גופתו הועלתה ארצה ונקבר בהר המנוחות בטקס צבאי מלא.“
+  - [סרוגים, היום בהיסטוריה: טוביה ביילסקי](https://www.srugim.co.il/565739-היום-בהיסטוריה-טוביה-ביילסקי) · שורה 39 · confirmed
+- **c65** לפי aboutholocaust, לפי הערכות מספר צאצאי קבוצת ביילסקי מגיע עד 10,000.
+  - ציטוט: „Some estimates place the number of descendants of the Bielski group as high as 10,000.“
+  - [aboutholocaust.org, Who were the Bielski partisans](https://aboutholocaust.org/en/facts/who-were-the-bielski-partisans-and-how-did-they-save-more-than-1-000-jewish-men-women-and-children-in-the-forests-of-western-belarus) · שורה 4 · confirmed
+- **c62** לפי JPEF, ב-2008 הפך סיפורם של פרטיזני ביילסקי לסרט "עמידה" (Defiance) בכיכובם של דניאל קרייג וליב שרייבר.
+  - ציטוט: „In 2008 the inspiring story of the Bielski partisans was made into the motion picture Defiance, starring Daniel Craig and Liev Schreiber as Tuvia and Zus Bielski.“
+  - [Jewish Partisans Educational Foundation, Tuvia Bielski](https://jewishpartisans.org/node/741) · שורה 11 · confirmed
+- **c63** לפי USHMM, סיפור פרטיזני ביילסקי הפך לסרט Defiance ב-2009.
+  - ציטוט: „The amazing story of the Bielski partisans was turned into the motion picture Defiance in 2009.“
+  - [USHMM Holocaust Encyclopedia, Tuvia Bielski](https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski) · שורה 15 · confirmed
+- **c64** לפי JewishGen, הסרט Defiance יצא לאקרנים ב-16 בינואר 2009, זכה לביקורות מעורבות והעלה שאלות על תפקידן של קבוצות שונות במלחמה.
+  - ציטוט: „It opened to mixed reviews[22] and raised questions about the roles various groups played during the war.[23]“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 38 · confirmed
+- **c56** לפי USHMM, הפרטיזנים שדדו לעיתים איכרים באיום נשק, ופעמים אחדות הרגו מי ששיתפו פעולה עם הגרמנים נגדם.
+  - ציטוט: „So sometimes they rob peasants at gunpoint. And a few times, they killed people who collaborated with the Germans against them.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 35 · confirmed
+- **c37** לפי USHMM, הקבוצה תקפה אנשי משטרה עזר בלארוסים ואיכרים מקומיים שנחשדו בהריגת יהודים.
+  - ציטוט: „It attacked the Belorussian auxiliary police officials, as well as local farmers suspected of killing Jews.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 41 · confirmed
+- **c38** לפי תיעוד פרטיזני שמצוטט ב-JewishGen, לוחמי שתי היחידות טענו שהרגו בסך הכול 381 לוחמי אויב.
+  - ציטוט: „According to partisan documentation, the Bielski fighters from both units claimed to have killed a total of 381 enemy fighters, sometimes during joint actions with Soviet groups.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 22 · confirmed
+- **c58** לפי JewishGen, לוחמים לשעבר בבריגדה והיסטוריונים אחרים חולקים על כך וטוענים שהפרטיזנים הגיעו לאזור רק חודשים אחדים מאוחר יותר.
+  - ציטוט: „asserting that the partisans did not arrive in the area until several months later“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 32 · confirmed
+- **c59** לפי JewishGen, המכון הפולני לזיכרון לאומי חוקר את הטבח מראשית שנות ה-2000, ועד אפריל 2009 לא פרסם ממצאים רשמיים.
+  - ציטוט: „The Polish Institute of National Remembrance has been investigating the massacre since the early 2000s. As of April 2009, it has not issued official findings.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 32 · confirmed
+- **c69** לפי USHMM, חלק מהפרטיזנים חשבו שהאחים שתלטנים, אך טוביה ראה במשמעת תנאי להישרדות הקבוצה.
+  - ציטוט: „Some partisans think the brothers are overbearing. But Tuvia sees discipline as essential to the group’s survival.“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · שורה 37 · confirmed
+- **c70** לפי JewishGen, יש תיאורים המציינים אי שוויון בין פרטיזנים אמידים לתושבים עניים במחנה.
+  - ציטוט: „Some accounts note the inequality between well-off partisans and poor inhabitants of the camp.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 17 · confirmed
+- **c60** לפי JewishGen, אחרי כניסת הסובייטים חקרה ה-NKVD את האחים על שמועות לגבי שלל שאספו במלחמה.
+  - ציטוט: „The NKVD started interrogating the Bielski brothers about the rumors of loot they had reportedly collected during the war“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 25 · confirmed
+- **c9** לפי ביוגרפיה באוספי USHMM, ארבעת האחים שנותרו נמלטו ליער יחד עם 13 אחרים.
+  - ציטוט: „the four surviving Bielski brothers fled to the nearby forest along with 13 others“
+  - [USHMM Collections, Tuvia Bielski biography](https://collections.ushmm.org/search/catalog/pa20152) · שורה 52 · confirmed
+- **c10** לפי יד ושם, האחים יצרו ביער גרעין פרטיזני של 17 חברים, רובם בני משפחת ביילסקי.
+  - ציטוט: „they created a seventeen-member partisan core there, consisting mostly of members of Bielski's family.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 6 · confirmed
+- **c11** לפי JewishGen, הקבוצה מנתה בתחילה כארבעים איש וצמחה במהירות.
+  - ציטוט: „Originally, the group consisted of around forty people, but grew quickly.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 13 · confirmed
+- **c51** לפי USHMM, אסעאל גויס לצבא האדום ומת בחזית במזרח פרוסיה בפברואר 1945.
+  - ציטוט: „Asael was drafted into the Soviet Army. He died on the front in East Prussia in February 1945.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 45 · confirmed
+- **c52** לפי כיתוב תמונה באוספי USHMM, אסעאל ביילסקי נהרג בקרב קניגסברג ב-1944 כשלחם בצבא האדום.
+  - ציטוט: „Asael Bielski was killed during the battle of Koenigsberg in 1944 while fighting in the Red Army.“
+  - [USHMM Collections, Tuvia Bielski biography](https://collections.ushmm.org/search/catalog/pa20152) · שורה 31 · confirmed
+- **c53** לפי יד ושם, אסעאל ביילסקי נהרג בקרב כחייל בצבא הסובייטי בקניגסברג ב-1944.
+  - ציטוט: „Asael Bielski was killed in battle as a soldier in the Soviet army at Konigsberg in 1944.“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · שורה 10 · confirmed
+- **c54** לפי aboutholocaust, אסעאל נהרג בינואר 1945 אחרי שגויס לצבא האדום.
+  - ציטוט: „Asael was killed in January 1945 after being conscripted into the Red Army.“
+  - [aboutholocaust.org, Who were the Bielski partisans](https://aboutholocaust.org/en/facts/who-were-the-bielski-partisans-and-how-did-they-save-more-than-1-000-jewish-men-women-and-children-in-the-forests-of-western-belarus) · שורה 4 · confirmed
+- **c-aud-20261128-9** האנציקלופדיה של USHMM: בדצמבר 1943, לבסיס קבע ביער
+  - ציטוט: „the Bielski group moved in December 1943 to what became a permanent base in the Naliboki Forest“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** הפודקאסט של USHMM: בקיץ 1943, לפני המצוד הגרמני, הוביל טוביה את הקבוצה ליער נליבוקי
+  - ציטוט: „take the group to the Naliboki Forest, nearly 20 miles away“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** יד ושם: כבר בקיץ 1943 ערכו הגרמנים מצוד ביער נליבוקי, בין השאר נגד קבוצת ביילסקי
+  - ציטוט: „In the summer of 1943, the Germans initiated a massive hunt through the Naliboki Forest“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-12** aboutholocaust: באוגוסט 1943 נאלצה הקבוצה להקים מחנה בעומק יער נליבוקי
+  - ציטוט: „In August 1943, the group was forced to make camp deep in the Naliboki Forest“
+  - [aboutholocaust.org, Who were the Bielski partisans](https://aboutholocaust.org/en/facts/who-were-the-bielski-partisans-and-how-did-they-save-more-than-1-000-jewish-men-women-and-children-in-the-forests-of-western-belarus) · audit 2026-11-28 · confirmed
+- **c2026112813** טוביה ביילסקי ואחיו, משפחת איכרים יהודית מסביבת נובוגרודק, הובילו את פרטיזני ביילסקי, שסיפורם הפך לסרט "עמידה" (Defiance) בכיכובם של דניאל קרייג וליב שרייבר.
+  - ציטוט: „The Bielskis had been a Jewish farming family in the nearby village of Stankiewicze, and the brothers knew the region well.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 26 · confirmed
+- **c2026112814** טוביה ביילסקי ואחיו, משפחת איכרים יהודית מסביבת נובוגרודק, הובילו את פרטיזני ביילסקי, שסיפורם הפך לסרט "עמידה" (Defiance) בכיכובם של דניאל קרייג וליב שרייבר.
+  - ציטוט: „a family of Polish Jews who led the organization.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 6 · confirmed
+- **c2026112815** בשיא: בין 1,200 ל-1,236 איש
+  - ציטוט: „at its peak, 1,236 people belonged to the group, and 70% were women, children, and the elderly; no one was turned away.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 14 · confirmed
+- **c2026112816** בשיא: בין 1,200 ל-1,236 איש
+  - ציטוט: „At the time of liberation, the Bielski group had reached its peak of 1,230 people.“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · שורה 43 · confirmed
+- **c2026112817** לפי JewishGen, שמע הסדנאות הגיע לפרטיזנים הרחק מבסיס ביילסקי.
+  - ציטוט: „More than 125 workers toiled in the workshops, which became famous among partisans far beyond the Bielski base.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 16 · confirmed
+- **c2026112818** לפי JewishGen, איש לא נדחה.
+  - ציטוט: „at its peak, 1,236 people belonged to the group, and 70% were women, children, and the elderly; no one was turned away.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 14 · confirmed
+- **c2026112819** לפי JewishGen, בדומה לקבוצות פרטיזנים אחרות בסביבה, אנשי ביילסקי פשטו על כפרים ולקחו מזון בכוח.
+  - ציטוט: „Like other partisan groups in the area, the Bielski group would raid nearby villages and forcibly seize food;“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 20 · confirmed
+- **c2026112820** לפי JewishGen, לעיתים סבלו איכרים שסירבו לחלוק את המזון מאלימות ואף נרצחו.
+  - ציטוט: „on occasion, peasants who refused to share their food with the partisans were the subject of violence and even murder.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 20 · confirmed
+- **c2026112821** לפי JewishGen, חלק מחברי היחידה, אך לא האחים עצמם, הואשמו בפשעי מלחמה.
+  - ציטוט: „Some of the members of the Bielski partisans (but not the Bielski brothers themselves) have been accused of war crimes“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 32 · confirmed
+- **c2026112822** לפי JewishGen, בין היתר הואשמו בהשתתפות לכאורה בטבח נליבוקי ב-1943, שבו הרגו פרטיזנים סובייטים 129 איש.
+  - ציטוט: „on the neighbouring population, particularly for alleged involvement in the 1943 Naliboki massacre of 129 people“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 32 · confirmed
+- **c2026112823** JewishGen: יותר מ-125 עובדים
+  - ציטוט: „More than 125 workers toiled in the workshops, which became famous among partisans far beyond the Bielski base.“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 16 · confirmed
+- **c2026112824** JewishGen: 1,236 איש
+  - ציטוט: „at its peak, 1,236 people belonged to the group, and 70% were women, children, and the elderly“
+  - [JewishGen KehilaLinks, Novogrudok, Bielski Partisans](https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html) · שורה 14 · confirmed
+- **c-aud-20261128-1** יד ושם (באנגלית): ב-1954, עם שני אחיו שנותרו בחיים
+  - ציטוט: „in 1954 he settled in the United States with his two surviving brothers“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** יד ושם (בעברית): ב-1945 עלו הוא ושני אחיו לארץ, וב-1954 התיישב הוא בארצות הברית
+  - ציטוט: „עלו הוא ושני אחיו ששרדו לארץ“
+  - [Yad Vashem, lexicon entry on Tuvia Bielski (PDF)](https://www.yadvashem.org/odot_pdf/Microsoft Word - 823.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** JTA ואתר ההנצחה הגרמני 'גיבורים שקטים': טוביה וזוס עברו מישראל לניו יורק ב-1956
+  - ציטוט: „In 1956 he emigrated with his family to the United States.“
+  - [Gedenkstätte Stille Helden, biography of Tuvia Bielski](https://www.gedenkstaette-stille-helden.de/en/silent-heroes/biographies/biographie/detail-316) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** JTA (הספד לזוס ביילסקי, 1995): ב-1956 עבר זוס מישראל לניו יורק
+  - ציטוט: „In 1956, Bielski moved from Israel to New York“
+  - [JTA, Founder of brigade that saved Jews during World War II is dead, 1995](https://www.jta.org/archive/founder-of-brigade-that-saved-jews-during-world-war-ii-is-dead) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** יד ושם (באנגלית): ב-1954, עם שני אחיו שנותרו בחיים
+  - ציטוט: „in 1954 he settled in the United States with his two surviving brothers“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** יד ושם (בעברית): ב-1945 עלו הוא ושני אחיו לארץ, וב-1954 התיישב הוא בארצות הברית
+  - ציטוט: „עלו הוא ושני אחיו ששרדו לארץ“
+  - [Yad Vashem, lexicon entry on Tuvia Bielski (PDF)](https://www.yadvashem.org/odot_pdf/Microsoft Word - 823.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** JTA ואתר ההנצחה הגרמני 'גיבורים שקטים': טוביה וזוס עברו מישראל לניו יורק ב-1956
+  - ציטוט: „In 1956 he emigrated with his family to the United States.“
+  - [Gedenkstätte Stille Helden, biography of Tuvia Bielski](https://www.gedenkstaette-stille-helden.de/en/silent-heroes/biographies/biographie/detail-316) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** JTA (הספד לזוס ביילסקי, 1995): ב-1956 עבר זוס מישראל לניו יורק
+  - ציטוט: „In 1956, Bielski moved from Israel to New York“
+  - [JTA, Founder of brigade that saved Jews during World War II is dead, 1995](https://www.jta.org/archive/founder-of-brigade-that-saved-jews-during-world-war-ii-is-dead) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** האנציקלופדיה של USHMM: בדצמבר 1943, לבסיס קבע ביער
+  - ציטוט: „the Bielski group moved in December 1943 to what became a permanent base in the Naliboki Forest“
+  - [USHMM Holocaust Encyclopedia, The Bielski Partisans](https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** הפודקאסט של USHMM: בקיץ 1943, לפני המצוד הגרמני, הוביל טוביה את הקבוצה ליער נליבוקי
+  - ציטוט: „take the group to the Naliboki Forest, nearly 20 miles away“
+  - [USHMM, Combatants and Protectors](https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** יד ושם: כבר בקיץ 1943 ערכו הגרמנים מצוד ביער נליבוקי, בין השאר נגד קבוצת ביילסקי
+  - ציטוט: „In the summer of 1943, the Germans initiated a massive hunt through the Naliboki Forest“
+  - [Yad Vashem collections, Bielski partisans](https://collections.yadvashem.org/en/about/o96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-12** aboutholocaust: באוגוסט 1943 נאלצה הקבוצה להקים מחנה בעומק יער נליבוקי
+  - ציטוט: „In August 1943, the group was forced to make camp deep in the Naliboki Forest“
+  - [aboutholocaust.org, Who were the Bielski partisans](https://aboutholocaust.org/en/facts/who-were-the-bielski-partisans-and-how-did-they-save-more-than-1-000-jewish-men-women-and-children-in-the-forests-of-western-belarus) · audit 2026-11-28 · confirmed
+
+## מקורות (12)
+
+- **src1** Yad Vashem collections, Bielski partisans · official · https://collections.yadvashem.org/en/about/o96
+- **src2** USHMM Holocaust Encyclopedia, The Bielski Partisans · reference · https://encyclopedia.ushmm.org/content/en/article/the-bielski-partisans
+- **src3** JewishGen KehilaLinks, Novogrudok, Bielski Partisans · organisation · https://kehilalinks.jewishgen.org/Navahrudak/Bielski_Partisans.html
+- **src4** USHMM, Combatants and Protectors · organisation · https://www.ushmm.org/el/learn/podcasts-and-audio/12-years-that-shook-the-world/combatants-and-protectors
+- **src5** USHMM Holocaust Encyclopedia, Tuvia Bielski · reference · https://encyclopedia.ushmm.org/content/en/article/tuvia-bielski
+- **src6** סרוגים, היום בהיסטוריה: טוביה ביילסקי · press · https://www.srugim.co.il/565739-היום-בהיסטוריה-טוביה-ביילסקי
+- **src7** aboutholocaust.org, Who were the Bielski partisans · organisation · https://aboutholocaust.org/en/facts/who-were-the-bielski-partisans-and-how-did-they-save-more-than-1-000-jewish-men-women-and-children-in-the-forests-of-western-belarus
+- **src8** Jewish Partisans Educational Foundation, Tuvia Bielski · organisation · https://jewishpartisans.org/node/741
+- **src9** USHMM Collections, Tuvia Bielski biography · reference · https://collections.ushmm.org/search/catalog/pa20152
+- **src9001** Yad Vashem, lexicon entry on Tuvia Bielski (PDF) · organisation · https://www.yadvashem.org/odot_pdf/Microsoft Word - 823.pdf
+- **src9002** Gedenkstätte Stille Helden, biography of Tuvia Bielski · organisation · https://www.gedenkstaette-stille-helden.de/en/silent-heroes/biographies/biographie/detail-316
+- **src9003** JTA, Founder of brigade that saved Jews during World War II is dead, 1995 · press · https://www.jta.org/archive/founder-of-brigade-that-saved-jews-during-world-war-ii-is-dead
+
+## תמונות (7)
+
+- **m1** מים עומדים וגזעים שנפלו ביער בראשית האביב בנליבוצקאיה פושצ'ה שבבלארוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nalibotskaya_Pushcha.jpg · Wikimedia Commons · קרדיט: Hanna Sidarovich · רישיון: Public domain
+- **m2** תצלום פורטרט ישן בשחור־לבן של טוביה ביילסקי במדי צבא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tuvia_Bielski.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m8** מים שקטים בין עשבים גבוהים בנליבוצקאיה פושצ'ה, בצילום מודרני
+  - מקור: https://commons.wikimedia.org/wiki/File:ECOhant_%D0%A2%D0%B8%D1%88%D1%8C_%D0%B4%D0%B0_%D0%B3%D0%BB%D0%B0%D0%B4%D1%8C._%D0%9D%D0%B0%D0%BB%D0%B8%D0%B1%D0%BE%D0%BA%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D1%83%D1%89%D0%B0.jpg · Wikimedia Commons · קרדיט: ECOhant · רישיון: CC BY-SA 4.0
+- **m10** סוסים רועים באחו לצד תעלת מים בנליבוצקאיה פושצ'ה, בצילום מודרני
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BB%D0%B0%D0%BD%D0%B4%D1%88%D0%B0%D1%84%D1%82%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8%D0%BA%D0%B0_%22%D0%9D%D0%B0%D0%BB%D0%B8%D0%B1%D0%BE%D0%BA%D1%81%D0%BA%D0%B8%D0%B9%22.jpg · Wikimedia Commons · קרדיט: Варвара А. · רישיון: CC BY-SA 4.0
+- **m12** גזעים ישנים במים ויער אורנים ברקע בנליבוצקאיה פושצ'ה, צילום יאן בולהק, 1938
+  - מקור: https://commons.wikimedia.org/wiki/File:Nalibackaja_pu%C5%A1%C4%8Da._%D0%9D%D0%B0%D0%BB%D1%96%D0%B1%D0%B0%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D1%83%D1%88%D1%87%D0%B0_%28J._Bu%C5%82hak%2C_1938%29.jpg · Wikimedia Commons · קרדיט: Jan Bułhak · רישיון: Public domain
+- **m13** שיירת מזחלות רתומות לסוסים בשלג ליד יער נליבוקי, 1935
+  - מקור: https://commons.wikimedia.org/wiki/File:Nalibackaja_pu%C5%A1%C4%8Da._%D0%9D%D0%B0%D0%BB%D1%96%D0%B1%D0%B0%D1%86%D0%BA%D0%B0%D1%8F_%D0%BF%D1%83%D1%88%D1%87%D0%B0_%28L._Ivano%C5%AD%2C_1935%29.jpg · Wikimedia Commons · קרדיט: L. Ivanoŭ · רישיון: Public domain
+- **m15** רחוב בשקיעה בכפר נליבוקי שבבלארוס, בצילום מודרני
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%BB%D0%B8%D0%B1%D0%BE%D0%BA%D0%B8%2C_%D0%A1%D1%82%D0%BE%D0%BB%D0%B1%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C_01.jpg · Wikimedia Commons · קרדיט: Denis Blisch · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m3** מבוא של ארגון JewishPartisans לסיפור האחים טוביה, אסעאל, זוס וארון ביילסקי, שהפכו את מאבק משפחתם להישרדות לקהילה פרטיזנית יהודית מאורגנת. · https://www.youtube.com/watch?v=lE46oEXXs58 · JewishPartisans
+- **m4** ארון ביילסקי, האחרון מבין האחים, מספר בעדות של מכון שואה של USC במקומות שבהם התרחשו הזיכרונות על פעילות הפרטיזנים. · https://www.youtube.com/watch?v=YECVJ78a0lI · USC Shoah Foundation
+- **m5** תמרה ורשיצקאיה, חוקרת ומייסדת מוזיאון ההתנגדות היהודית בנובוגרודק, מציגה את תולדות יחידת הפרטיזנים היהודית של ביילסקי ביער נליבוקי. · https://www.youtube.com/watch?v=5mALoHWfVoE · The Together Plan
+- **m6** הליכה בין תעלות מכוסות צמחייה באתר המחנה לשעבר של האחים ביילסקי ביער נליבוקי. · https://www.youtube.com/watch?v=l4qXAqZpUTk · Minsk Guide
+- **m7** מיקי ביילסקי מספר במוזיאון השואה של אילינוי על חוויות משפחתו בשואה. · https://www.youtube.com/watch?v=vPNQ9C1kIcE · Illinois Holocaust Museum & Education Center
+
+## מחלוקות (10)
+
+- מתי נהרגו הוריהם של האחים?
+  - USHMM: בדצמבר 1941, בגטו נובוגרודק ‹c1, c71›
+  - JewishGen: באוגוסט 1941, בגטו ‹c12›
+- כמה אנשים היו בקבוצה בתחילתה?
+  - USHMM: כ-30 בני משפחה וחברים ‹c8›
+  - ביוגרפיה באוספי USHMM: ארבעת האחים ועוד 13 אחרים ‹c9›
+  - יד ושם: 17 חברים, רובם בני משפחת ביילסקי ‹c10›
+  - JewishGen: כארבעים איש, והקבוצה צמחה במהירות ‹c11›
+- כמה עובדים היו בסדנאות המחנה?
+  - USHMM: לפחות 200 איש ‹c29›
+  - JewishGen: יותר מ-125 עובדים ‹c2026112823›
+- כמה אנשים היו בקבוצה בשיאה, בשחרור?
+  - USHMM ויד ושם: 1,230 איש ‹c41, c74›
+  - JewishGen: 1,236 איש ‹c2026112824›
+  - USHMM, בערך על טוביה ביילסקי: 1,200 איש ‹c43›
+- מתי ואיפה נהרג אסעאל ביילסקי?
+  - USHMM: בפברואר 1945, בחזית במזרח פרוסיה, כחייל בצבא האדום ‹c51›
+  - כיתוב תמונה באוספי USHMM: בקרב קניגסברג ב-1944 ‹c52›
+  - יד ושם: בקניגסברג ב-1944, כחייל בצבא הסובייטי ‹c53›
+  - aboutholocaust: בינואר 1945, אחרי שגויס לצבא האדום ‹c54›
+- באיזו שנה יצא הסרט "עמידה" (Defiance)?
+  - JPEF: ב-2008 ‹c62›
+  - USHMM: ב-2009 ‹c63›
+  - JewishGen: ב-16 בינואר 2009 ‹c64›
+- מתי עברה קבוצת ביילסקי ליער נליבוקי?
+  - האנציקלופדיה של USHMM: בדצמבר 1943, לבסיס קבע ביער ‹c-aud-20261128-9›
+  - הפודקאסט של USHMM: בקיץ 1943, לפני המצוד הגרמני, הוביל טוביה את הקבוצה ליער נליבוקי ‹c-aud-20261128-10›
+  - יד ושם: כבר בקיץ 1943 ערכו הגרמנים מצוד ביער נליבוקי, בין השאר נגד קבוצת ביילסקי ‹c-aud-20261128-11›
+  - aboutholocaust: באוגוסט 1943 נאלצה הקבוצה להקים מחנה בעומק יער נליבוקי ‹c-aud-20261128-12›
+- מתי עבר טוביה ביילסקי מישראל לארצות הברית, והאם אחיו עברו איתו?
+  - יד ושם (באנגלית): ב-1954, עם שני אחיו שנותרו בחיים ‹c-aud-20261128-1›
+  - יד ושם (בעברית): ב-1945 עלו הוא ושני אחיו לארץ, וב-1954 התיישב הוא בארצות הברית ‹c-aud-20261128-2›
+  - JTA ואתר ההנצחה הגרמני 'גיבורים שקטים': טוביה וזוס עברו מישראל לניו יורק ב-1956 ‹c-aud-20261128-3›
+  - JTA (הספד לזוס ביילסקי, 1995): ב-1956 עבר זוס מישראל לניו יורק ‹c-aud-20261128-4›
+- מתי עבר טוביה ביילסקי מישראל לארצות הברית, והאם אחיו עברו איתו?
+  - יד ושם (באנגלית): ב-1954, עם שני אחיו שנותרו בחיים ‹c-aud-20261128-5›
+  - יד ושם (בעברית): ב-1945 עלו הוא ושני אחיו לארץ, וב-1954 התיישב הוא בארצות הברית ‹c-aud-20261128-6›
+  - JTA ואתר ההנצחה הגרמני 'גיבורים שקטים': טוביה וזוס עברו מישראל לניו יורק ב-1956 ‹c-aud-20261128-7›
+  - JTA (הספד לזוס ביילסקי, 1995): ב-1956 עבר זוס מישראל לניו יורק ‹c-aud-20261128-8›
+- מתי עברה קבוצת ביילסקי ליער נליבוקי?
+  - האנציקלופדיה של USHMM: בדצמבר 1943, לבסיס קבע ביער ‹c-aud-20261128-9›
+  - הפודקאסט של USHMM: בקיץ 1943, לפני המצוד הגרמני, הוביל טוביה את הקבוצה ליער נליבוקי ‹c-aud-20261128-10›
+  - יד ושם: כבר בקיץ 1943 ערכו הגרמנים מצוד ביער נליבוקי, בין השאר נגד קבוצת ביילסקי ‹c-aud-20261128-11›
+  - aboutholocaust: באוגוסט 1943 נאלצה הקבוצה להקים מחנה בעומק יער נליבוקי ‹c-aud-20261128-12›
+
+## מה לא נמצא
+
+- הקבוצה ביער קמה אחרי רצח ההורים בגטו נובוגרודק, אך המקורות חלוקים במועד הרצח: לפי USHMM הגרמנים רצחו את ההורים ושניים מהאחים בדצמבר 1941, ולפי JewishGen ההורים ובני משפחה נוספים נרצחו באוגוסט 1941.
+- הדף לא יודע מה קבע המכון הפולני לזיכרון לאומי, אם קבע, אחרי אפריל 2009
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 16 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://yadvashem.org/odot_pdf/Microsoft%20Word%20-%2096.pdf
+- המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/topic/Bielski-partisans
+- מחלוקת שנרשמה במחקר: מספר ניצולי הקבוצה משתנה בין המקורות: כ-700 בשיאו לפי USHMM, כ-1,200 לפי Britannica ו-USHMM בביוגרפיה של טוביה, ו-1,236 לפי יד ושם.
+- מחלוקת שנרשמה במחקר: מחלוקת בפולין על פעולות הקבוצה כלפי האוכלוסייה הלא-יהודית, שכללו עימותים ולעיתים אלימות.

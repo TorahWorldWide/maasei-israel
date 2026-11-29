@@ -1,0 +1,354 @@
+# דף מידע: משלחת צה"ל "ענפי זית" חילצה 19 ניצולים חיים מהריסות רעידת האדמה בטורקיה
+
+`idf-soldiers-turkey-rescue-19-survivors` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c28** פיקוד העורף של צה"ל נשלח באופן קבוע ברחבי העולם לסייע באסונות טבע.
+  - ציטוט: „The IDF Home Front Command is regularly dispatched around the world to assist in natural disasters“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 36 · confirmed
+- **c9** רעידת אדמה בעוצמה 7.8 פרצה בטורקיה ובסוריה מוקדם ביום שני והפילה בניינים.
+  - ציטוט: „A massive 7.8-magnitude earthquake ripped through Turkey and Syria early Monday, toppling buildings“
+  - [Algemeiner, 9.2.2023](https://www.algemeiner.com/2023/02/09/netanyahu-hails-highest-order-aid-mission-in-quake-struck-turkey/) · שורה 11 · confirmed
+- **c10** משלחת צה"ל של כ-150 מומחי חילוץ והצלה מפיקוד העורף נחתה בטורקיה מוקדם ביום שלישי.
+  - ציטוט: „delegation of some 150 search and rescue experts of the Home Front Command landed early Tuesday“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 9 · confirmed
+- **c11** לפי סיכום ביניים, צוות החילוץ חילץ 19 אנשים חיים מההריסות והחל לתת טיפול רפואי בבית החולים השדה בקהרמאנמרש.
+  - ציטוט: „The rescue team rescued alive 19 people trapped under the rubble, and began providing medical aid to the injured in the field hospital established in the city of Kahramanmaras.“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 3 · confirmed
+- **c31** בטקס החזרה בנתב"ג אמר נתניהו למשלחת: כל ישראל גאה בכם.
+  - ציטוט: „All of Israel is proud of you, I am proud of you. I salute you. Welcome back home“
+  - [Times of Israel, ראש הממשלה למשלחת החוזרת, 13.2.2023](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 5 · confirmed
+- **c12** ביום הראשון למשימת החילוץ, 8.2.23, חולצו 8 אנשים.
+  - ציטוט: „08.02.23, the first day of the rescue mission: 8 people“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 5 · confirmed
+- **c45** צוות של 150 איש בהובלת פיקוד העורף, לצד מד"א, איחוד הצלה ו-IsraAID, פעל בדרום טורקיה.
+  - ציטוט: „The 150-member team, led by the the IDF Home Front Command, as well as Magen David Adom, United Hatzalah and IsraAID are all operating in southern Turkey“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 4 · confirmed
+- **c37** בית החולים השדה מספק טיפול נמרץ, ילדים, ניתוחים כלליים ואורתופדיה.
+  - ציטוט: „provides a range of care, from intensive care and pediatrics to general surgery and orthopedics“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 3 · confirmed
+- **c49** הרשויות בטורקיה מדווחות שכ-6,500 מבנים קרסו ואינספור בניינים נוספים ניזוקו.
+  - ציטוט: „הרשויות בטורקיה מדווחות שכ-6,500 מבנים קרסו ברחבי המדינה ואינספור בניינים נוספים נפגעו“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 16 · confirmed
+- **c52** לפי טיימס אוף ישראל, ביום רביעי אחר הצהריים מניין ההרוגים ברעידה בטורקיה ובסוריה היה לפחות 11,200.
+  - ציטוט: „The earthquake death toll was at least 11,200 people in both Turkey and Syria as of Wednesday afternoon.“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 48 · confirmed
+- **c51** לפי מאקו, מניין ההרוגים ביום שבת עלה ליותר מ-25 אלף.
+  - ציטוט: „מניין ההרוגים עלה היום (שבת) ליותר מ-25 אלף בני אדם“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 3 · confirmed
+- **c43** לפי מומחים, רוב הניצולים ברעידות אדמה נחלצים בתוך 72 שעות מהאסון.
+  - ציטוט: „Experts have said that the vast majority of earthquake survivors are extracted within 72 hours after the disaster“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 7 · confirmed
+- **c50** הרשויות בטורקיה עצרו לפחות 12 חשודים במעורבות בבניית בניינים שקרסו.
+  - ציטוט: „הרשויות בטורקיה עצרו לפחות 12 חשודים במעורבות בבניית חלק מהבניינים שקרסו“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 16 · confirmed
+- **c48** לפני יציאת המשלחת אמר שר הביטחון גלנט ששוחח עם שר ההגנה הטורקי והציע את עזרת מערכת הביטחון.
+  - ציטוט: „לפני צאת המשלחת אמר שר הביטחון גלנט כי שוחח עם שר ההגנה הטורקי על האירוע הקשה והציע את עזרתה של מערכת הביטחון“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 9 · confirmed
+- **c33** שר הביטחון יואב גלנט והרמטכ"ל הרצי הלוי השתתפו בטקס קבלת הפנים.
+  - ציטוט: „Defense Minister Yoav Gallant and IDF chief Herzi Halevi are also participating in the welcoming ceremony.“
+  - [Times of Israel, ראש הממשלה למשלחת החוזרת, 13.2.2023](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 7 · confirmed
+- **c8** לפי Jewish News, ישראל שלחה צוותי חירום לטורקיה בליל יום שני, בעקבות בקשה מהנשיא ארדואן.
+  - ציטוט: „Israel dispatched emergency teams to Turkey on Monday night, following a request from Erdogan.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 23 · confirmed
+- **c7** לפי מאקו, המשלחת הישראלית יצאה לטורקיה ביום שני במטרה לסייע לטורקים להתמודד עם האסון.
+  - ציטוט: „המשלחת הישראלית יצאה לטורקיה ביום שני, במטרה לסייע לטורקים להתמודד עם האסון שפקד את המדינה“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 4 · confirmed
+- **c57** המשלחת טסה לטורקיה במטוס בואינג 707 והציוד הועבר במטוסי הרקולס.
+  - ציטוט: „The delegation flew to Turkey on a Boeing 707. The equipment was transported by C-130 Hercules, and C-130J Super Hercules planes.“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 17 · confirmed
+- **c56** המשלחת הרפואית הביאה לטורקיה 7 טון ציוד רפואי לחדרי ניתוח, מיון וטיפול נמרץ.
+  - ציטוט: „The medical delegation brought to Turkey 7 tons of medical equipment designated for operating rooms, sorting, reception and intensive care“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 13 · confirmed
+- **c61** את משלחת צה"ל תמכו מומחי רפואה ממשרדי הביטחון והבריאות, שירותי כבאות והצלה, מד"א, איחוד הצלה וזק"א.
+  - ציטוט: „supported by emergency medical specialists from the defense and health ministries, fire and rescue services, Magen David Adom, United Hatzalah and Zaka“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 8 · confirmed
+- **c62** ארגון איחוד הצלה הישראלי שלח לטורקיה משלחת של 25 מגיבים ראשונים.
+  - ציטוט: „The United Hatzalah of Israel emergency medical services organization has also sent a delegation of 25 first responders to Turkey.“
+  - [Algemeiner, 9.2.2023](https://www.algemeiner.com/2023/02/09/netanyahu-hails-highest-order-aid-mission-in-quake-struck-turkey/) · שורה 10 · confirmed
+- **c59** צוות של שישה אנשי רפואה ממרכז הרפואי שערי צדק בירושלים נשלח אף הוא לאזור הרעידה.
+  - ציטוט: „A team of six medical personnel from Jerusalem’s Shaare Zedek Medical Center was also dispatched to earthquake-affected regions.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 25 · confirmed
+- **c66** לוטן אמר שהיה קשה להיכנס לעיר כי הכבישים נהרסו ואנשים עזבו בזמן שצוותי חילוץ נכנסו.
+  - ציטוט: „It was very difficult to get in to the city, because the roads were destroyed and people were leaving while rescue teams were entering at the same time.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 15 · confirmed
+- **c13** ביום השני למשימת החילוץ, 9.2.23, חולצו 9 אנשים.
+  - ציטוט: „09.02.23, the second day of the rescue mission: 9 people“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 6 · confirmed
+- **c14** ביום השלישי למשימת החילוץ, 10.2.23, חולצו 2 אנשים.
+  - ציטוט: „10.02.23, the third day of the rescue mission: 2 people“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 7 · confirmed
+- **c55** צוותי חילוץ ישראליים עבדו בלילה והוציאו לפחות ארבעה אזרחים טורקים מההריסות.
+  - ציטוט: „worked overnight Tuesday and early Wednesday morning to pull at least four Turkish civilians from the rubble“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 8 · confirmed
+- **c63** פליקס לוטן ממד"א אמר שהצוותים עובדים מסביב לשעון וגילו שני לכודים מתחת להריסות.
+  - ציטוט: „We are working around the clock to save lives and we did locate two people trapped under the rubble“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 12 · confirmed
+- **c19** לפי ואך, הכוחות זחלו מתחת לרצפה, הגיעו למרתף ושמעו משהו כמו ציוץ ציפור, ומסתבר שזה ילד ששמע אותם וצעק.
+  - ציטוט: „They crawl under the floor, arrive in the basement and hear something that sounds like a bird chirping. It turns out that it is a child who heard them and shouted“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 30 · confirmed
+- **c20** פליקס לוטן ממד"א סיפר שקדחו חור דרך המרתף וגררו החוצה ילד בן 12, שקיבל טיפול רפואי ופונה לבית חולים.
+  - ציטוט: „We drilled a hole through the basement and dragged him out. He received medical treatment from us and was then sent to a hospital“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 16 · confirmed
+- **c18** אל"ם (מיל') גולן ואך סיפר שחילצו ילד בן 12 שארבעה מבני משפחתו מתו באותו חדר.
+  - ציטוט: „rescued a 12-year-old boy whose four family members died in the [same] room“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 31 · confirmed
+- **c17** רס"ן (מיל') מתן שניידר, מפקד אחד הצוותים, סיפר שחילצו אישה בת 23 במצב טוב, עם שבר באגן בלבד.
+  - ציטוט: „and we rescued a 23-year-old woman in good health, only with a fractured pelvis“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 11 · confirmed
+- **c24** לוטן אמר שחילצו ילד בן 12 ואישה בת 23 חיים מההריסות אחרי כמעט 48 שעות.
+  - ציטוט: „We managed to rescue a 12-year-old boy and a 23-year-old woman from the ruins after almost 48 hours, while still alive.“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 17 · confirmed
+- **c65** שניידר תיאר חילוץ מורכב של ארבע וחצי שעות שכלל עבודה הנדסית רבה ועבודת רופא ופראמדיקים.
+  - ציטוט: „We began a complex four-and-a-half-hour rescue mission that included a great deal of engineering work and the work of a doctor and paramedics.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 17 · confirmed
+- **c23** ואך סיפר בראיון למעריב שחפרו ומצאו ילד בן שנתיים והוציאו אותו חי.
+  - ציטוט: „חופרים ומוצאים ילד בן שנתיים, מוציאים אותו מבטן האדמה חי“
+  - [מעריב, סיפורי החילוץ של המשלחת הישראלית בטורקיה, פברואר 2023](https://www.maariv.co.il/news/world/Article-979152) · שורה 10 · confirmed
+- **c40** לפי צה"ל, הצוותים הוציאו גם את גופותיהם של שאול ופורטונה צ'נודיולו, ראשי הקהילה היהודית באנטקיה.
+  - ציטוט: „They also retrieved the bodies of Saul and Fortuna Cenudioglu, the elderly heads of the Jewish community in Antakya.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 5 · confirmed
+- **c2** בערב יום שישי חילצו צוותי חילוץ ישראליים ילד בן 9 מתחת לבניין שקרס, לאחר שהיה לכוד יותר מ-120 שעות.
+  - ציטוט: „Israeli rescue teams pulled a 9-year-old boy from under a collapsed building after he had been trapped for more than 120 hours.“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 9 · confirmed
+- **c3** צה"ל זיהה את הילד בשם רידוואן; אחותו בת ה-14 רומיסה ואביו מוחמד חולצו בידי הצוות הישראלי מוקדם יותר באותו שבוע.
+  - ציטוט: „The IDF identified the boy as Ridvan, whose 14-year-old sister, Romisa, and father Mohammed had been rescued by the Israeli team earlier in the week.“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 10 · confirmed
+- **c6** לפי מאקו, החילוץ של רידבאן היה מורכב ונמשך למעלה מ-24 שעות, ובמהלכו קיבל טיפול רפואי מרופא ילדים מומחה מהמשלחת.
+  - ציטוט: „במהלך החילוץ המורכב, שנמשך למעלה מ-24 שעות, קיבל רידבאן טיפול רפואי על ידי רופא ילדים מומחה מהמשלחת.“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 6 · confirmed
+- **c4** לפי מאקו, רידבאן היה המחולץ ה-19 של המשלחת הישראלית והשלישי ממשפחתו שנמצא בחיים; גם אביו ואחותו בת ה-14 חולצו בחיים.
+  - ציטוט: „רידבאן הוא המחולץ ה-19 של המשלחת הישראלית, והשלישי שאותר בחיים מאותה המשפחה; גם אביו ואחותו בת ה-14 חולצו בידי המשלחת כשעודם בחיים“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 6 · confirmed
+- **c5** לפי מאקו, גופת אמו של רידבאן אותרה ללא רוח חיים.
+  - ציטוט: „עם זאת, גופת אימו אותרה כשהיא ללא רוח חיים.“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · שורה 6 · confirmed
+- **c16** לפי JNS, צה"ל שלח 230 מומחי רפואה והיערכות לחירום להקים בית חולים שדה בקהרמאנמרש.
+  - ציטוט: „The IDF has sent 230 medical and emergency response experts to set up a field hospital in Kahramanmaraş“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 11 · confirmed
+- **c69** את המשלחת הרפואית מפקד סגן קצין הרפואה הראשי, אל"ם ד"ר תומר קולר.
+  - ציטוט: „The medical aid delegation is commanded by the deputy chief medical officer, Col. Dr. Tomer Kolar.“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 10 · confirmed
+- **c70** בית החולים השדה של צה"ל בקהרמאנמרש פעל במלואו מאז יום שישי בבוקר.
+  - ציטוט: „The hospital, which has been fully operational since Friday morning“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 3 · confirmed
+- **c35** לפי JNS, הצוות הרפואי בבית החולים השדה טיפל בכמעט 200 איש, כולל פליטים סורים.
+  - ציטוט: „The medical team at the field hospital has treated nearly 200 people so far, including Syrian refugees living in the country.“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 12 · confirmed
+- **c38** סא"ל עזיז אברהים ממפקדי חיל הרפואה טיפל בילד סורי בן 4 מהעיר חומס.
+  - ציטוט: „IDF Medical Corps commander Lt. Col. Aziz Ibrahim treated a 4-year-old Syrian boy from the city of Homs.“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 13 · confirmed
+- **c39** אברהים סיפר שהילד חולץ לפני שלושה-ארבעה ימים, כל משפחתו נהרגה והוא הובא על ידי דודו.
+  - ציטוט: „This boy was rescued three or four days ago, his whole family was killed, and he was brought by his uncle.“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 14 · confirmed
+- **c41** ביום ראשון אמר צה"ל שמשלחת החילוץ מסיימת פעילות וצפויה לחזור בימים הקרובים, והמשלחת הרפואית ממשיכה.
+  - ציטוט: „Israel’s search and rescue delegation is concluding operations and expected to return to Israel in the coming days, the IDF said on Sunday“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 7 · confirmed
+- **c34** לפי גורמים ישראליים, בית החולים השדה טיפל עד כה ב-412 אנשים ויפעל לפחות עד סוף השבוע.
+  - ציטוט: „According to Israeli officials, the field hospital has so far treated 412 people. It will continue to operate at least until the end of this week.“
+  - [Times of Israel, ראש הממשלה למשלחת החוזרת, 13.2.2023](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 9 · confirmed
+- **c32** לפי טיימס אוף ישראל, צוותי החיפוש וההצלה חילצו 19 אזרחים טורקים מההריסות.
+  - ציטוט: „The search and rescue teams managed to rescue 19 Turkish civilians from under the rubble.“
+  - [Times of Israel, ראש הממשלה למשלחת החוזרת, 13.2.2023](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 6 · confirmed
+- **c26** ואך אמר שהמהירות שבה הגיעו לזירה היא שהביאה לתוצאות.
+  - ציטוט: „The speed with which we reached the scene is what brought us to these results“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 25 · confirmed
+- **c25** לדברי ואך, המשלחת הישראלית היא הגדולה ביותר, למעט אזרבייג'ן ששלחה 400 איש.
+  - ציטוט: „The Israeli delegation is the largest, with the exception of Azerbaijan which sent 400 people.“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 24 · confirmed
+- **c68** ואך אמר שכל מדינות העולם שולחות משלחות ושרק בעיר שבה פעלו יש 10 משלחות מהעולם.
+  - ציטוט: „כל מדינות העולם שולחות משלחות ורק בעיר שלנו יש 10 משלחות מהעולם“
+  - [מעריב, סיפורי החילוץ של המשלחת הישראלית בטורקיה, פברואר 2023](https://www.maariv.co.il/news/world/Article-979152) · שורה 5 · confirmed
+- **c27** לפי ואך, משלחות סיוע של צה"ל נמשכות בדרך כלל בין תשעה ל-14 ימים, והמשלחת הייתה מוכנה להישאר כל כך הרבה זמן.
+  - ציטוט: „Vach said such IDF aid delegations usually last between nine and 14 days, and in this case, were ready to stay that long.“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 26 · confirmed
+- **c29** בארבעים השנים האחרונות הובילו צה"ל 31 משלחות חיפוש והצלה בחו"ל.
+  - ציטוט: „The IDF has led 31 search and rescue delegations abroad over the past 40 years.“
+  - [JNS, IDF delegation lands in Turkey](https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital) · שורה 24 · confirmed
+- **c71** בשנים האחרונות פיתח פיקוד העורף מערכת היוצרת תמונת מצב של שטחים גדולים מאוד.
+  - ציטוט: „the IDF Home Front Command has developed a system that can generate a situational picture of very large areas“
+  - [JNS, IDF delegation lands in Turkey](https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital) · שורה 22 · confirmed
+- **c72** ראש הממשלה הישראלי בנימין נתניהו שיבח ביום רביעי את עבודת משלחת החיפוש וההצלה של צה"ל.
+  - ציטוט: „Israeli Prime Minister Benjamin Netanyahu on Wednesday commended the work of the IDF search and rescue delegation“
+  - [Algemeiner, 9.2.2023](https://www.algemeiner.com/2023/02/09/netanyahu-hails-highest-order-aid-mission-in-quake-struck-turkey/) · שורה 2 · confirmed
+- **c30** ראש הממשלה נתניהו אמר לוואך שהמשלחת עושה משימה הומניטרית מהמעלה הראשונה ומביאה כבוד רב למדינת ישראל.
+  - ציטוט: „You are carrying out a humanitarian mission of the highest order and are bringing much honor to us and the State of Israel“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 23 · confirmed
+- **c60** לפי לשכת הנשיא, ארדואן הודה לנשיא הרצוג על איחולי הטוב ועל משימת החילוץ.
+  - ציטוט: „Erdoğan thanked Herzog for his good wishes and for the rescue mission“
+  - [JNS, IDF delegation lands in Turkey](https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital) · שורה 31 · confirmed
+- **c42** ארגון הצלה הישראלי איחוד הצלה הודיע שיפסיק את פעילותו בטורקיה בגלל איום ביטחוני משמעותי.
+  - ציטוט: „an aid delegation from the Israeli charity United Hatzalah announced that it would cease operations in Turkey and return home“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 8 · confirmed
+- **c58** מקורות סוריים הכחישו בתוקף שביקשו סיוע מישראל.
+  - ציטוט: „But Syrian sources vigorously denied requesting aid from Israel“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · שורה 45 · confirmed
+- **c1** לפי JNS, עד יום שבת חילצה משלחת "ענפי זית" של צה"ל בטורקיה 19 בני אדם מההריסות, ברעידות האדמה שהרגו יותר מ-28,000 בני אדם בטורקיה ובסוריה.
+  - ציטוט: „had as of Saturday rescued 19 people from the rubble caused by the massive earthquakes that killed more than 28,000 people“
+  - [JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023](https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey) · שורה 7 · confirmed
+- **c53** לפי Jewish News, צוותי חירום ישראליים הצילו 10 אנשים ברעידה שהרגה יותר מ-16,000.
+  - ציטוט: „Israeli emergency teams in Turkey have saved 10 people caught in a deadly earthquake that left over 16,000 people killed.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 3 · confirmed
+- **c54** לפי Algemeiner/JNS, בתוך יום מתחילת הפעילות הצילה המשלחת 10 אנשים ממבנים שקרסו.
+  - ציטוט: „has saved 10 people from collapsed buildings since starting its work the previous day“
+  - [Algemeiner, 9.2.2023](https://www.algemeiner.com/2023/02/09/netanyahu-hails-highest-order-aid-mission-in-quake-struck-turkey/) · שורה 2 · confirmed
+- **c36** לפי סגן ראש נציגות ישראל בטורקיה, יותר מ-300 איש טופלו בבית החולים השדה שהקימה ישראל.
+  - ציטוט: „More than 300 people have been treated in a field hospital set up by Israel in Turkey“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 2 · confirmed
+- **c15** לפי סיכום הביניים, צוות החילוץ מונה כ-150 איש והצוות הרפואי 250 איש.
+  - ציטוט: „The rescue team includes about 150 people and the medical team includes 250 people.“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 9 · confirmed
+- **c67** לפי Jewish News, צוות אחר הציל אישה בת 21 בלילה הקודם.
+  - ציטוט: „Israeli rescue teams operating in the Turkish city of Kahramanmaras managed to save a 12-year-old boy, while another team saved a 21-year-old woman last night.“
+  - [Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023](https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/) · שורה 19 · confirmed
+- **c-aud-20261127-1** בערב יום שישי חילצו צוותי חילוץ ישראליים ילד בן 9 מתחת לבניין שקרס, אחרי שהיה לכוד כ-120 שעות.
+  - ציטוט: „Rescue of 9-year-old Ridban alive after about 120 hours under the rubble“
+  - [Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מספר ההרוגים עלה מיום ליום, והמקורות מוסרים מספרים שונים. לפי שר הפנים של טורקיה, בסופו של דבר נהרגו בטורקיה 53,537 בני אדם.
+  - ציטוט: „killed 53,537 people in the country, the interior minister said“
+  - [Gulf News (AFP), Nearly 60,000 killed in 2023 Turkey-Syria quake: new toll, 2.2.2024](https://gulfnews.com/world/mena/nearly-60000-killed-in-2023-turkey-syria-quake-new-toll-1.1706864966200) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי מאקו, ב-11 בפברואר דיווחו הרשויות בטורקיה שכ-6,500 מבנים קרסו, ואינספור בניינים נוספים ניזוקו.
+  - ציטוט: „הרשויות בטורקיה מדווחות שכ-6,500 מבנים קרסו ברחבי המדינה“
+  - [מאקו, חדשות העולם, רבעון 1 2023](https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** 7.2.2023, משלחת החילוץ נחתה והחלה לפעול
+  - ציטוט: „IDF search and rescue teams begin operating in a bid to find survivors after an earthquake in Turkey on February 7, 2023“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לדבריו באותו יום, המשלחת הישראלית הייתה הגדולה ביותר, למעט אזרבייג'ן ששלחה 400 איש.
+  - ציטוט: „The Israeli delegation is the largest, with the exception of Azerbaijan which sent 400 people“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ביום רביעי, אחרי ארבעה חילוצים, אמר ואך שהמהירות שבה הגיעו לזירה היא שהביאה לתוצאות.
+  - ציטוט: „The speed with which we reached the scene is what brought us to these results“
+  - [Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023](https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Times of Israel, IDF teams rescue 4 during operations in quake-hit south Turkey, פברואר 2023 · press · https://www.timesofisrael.com/idf-teams-rescue-4-during-operations-in-quake-hit-south-turkey/
+- **src2** Algemeiner, 9.2.2023 · press · https://www.algemeiner.com/2023/02/09/netanyahu-hails-highest-order-aid-mission-in-quake-struck-turkey/
+- **src3** Interim summary of the IDF 'Olive Branches' delegation mission in Turkey, 12.2.2023 · press · https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php
+- **src4** Times of Israel, ראש הממשלה למשלחת החוזרת, 13.2.2023 · press · https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/
+- **src5** Jewish News (UK), Israeli rescue teams save 10 from earthquake in Turkey, פברואר 2023 · press · https://www.jewishnews.co.uk/israeli-rescue-teams-save-young-woman-and-12-year-old-boy-from-earthquake/
+- **src6** Algemeiner, 12.2.2023 · press · https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/
+- **src7** מאקו, חדשות העולם, רבעון 1 2023 · press · https://www.mako.co.il/news-world/2023_q1/Article-fb2ebe078ff3681026.htm
+- **src8** JNS, 'Operation Olive Branches: IDF team saves 19 in quake-struck Turkey', פברואר 2023 · press · https://www.jns.org/israel-news/operation-olive-branches-idf-team-saves-19-in-quake-struck-turkey
+- **src9** מעריב, סיפורי החילוץ של המשלחת הישראלית בטורקיה, פברואר 2023 · press · https://www.maariv.co.il/news/world/Article-979152
+- **src10** JNS, IDF delegation lands in Turkey · press · https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital
+- **src9001** Gulf News (AFP), Nearly 60,000 killed in 2023 Turkey-Syria quake: new toll, 2.2.2024 · press · https://gulfnews.com/world/mena/nearly-60000-killed-in-2023-turkey-syria-quake-new-toll-1.1706864966200
+
+## תמונות (34)
+
+- **m1** אישה במדי צה"ל ומעיל רופא מוסרת חפץ קטן לגבר בבית חולים, ברקע שלטי רנטגן בטורקית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_36%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** חיילים עומדים במחנה אוהלים ליד דגל ישראל ודגל טורקיה, וברקע הרים מושלגים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_65%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m3** חייל כורע ליד ציוד חילוץ פרוש על הרצפה, ובו מסור מנועי, כלי עבודה ותיקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_49%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m4** קהל לבוש מדים יושב באולם, וכתובית על המסך מסכמת: 7 ימים, 19 מחולצים, משלחת ישראלית אחת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_111%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m5** שני לוחמים בקסדות כתומות יורדים במדרגות של בניין שניזוק ומלא פסולת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_50%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m6** כמה אנשים בחדר בית חולים מביטים במכשיר ניטור התלוי על הקיר, ואישה מצביעה עליו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_249%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m7** שישה חיילים עומדים יחד לתמונה באולם, ופניהם של שלושה מהם מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_54%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m8** אנשי צוות בקסדות עומדים בין הריסות ליד חייל במדים, וצלם מצלם מימין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_225%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m9** חייל פותח ארגז ציוד במחסן גדול מלא בארגזי קרטון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_51%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m10** חייל בווסט זוהר דוחף מכל ציוד גדול שעליו כתוב ICU.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_196%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m11** חיילות בכפפות ממיינות תרופות וציוד רפואי בחדר טיפול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_77%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m12** אחות עם שלט "Moriya" משוחחת על מיטה עם ילד שפניו מטושטשות, והוא מחזיק קרטון משקה ויש לידו צעצועים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_46%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m13** חיילים בקסדות צהובות עומדים בחשכה, וחלקם עם פנסי ראש, באתר הריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_15%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m19** מבט מהאוויר על רחוב בהטאי שבו בניינים קרסו והפכו לערימות הריסות, 19 בפברואר 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatay_i_Tyrkiet_efter_jordsk%C3%A6lvet_2023.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m20** פרחים ושלטי הזדהות על גדר שגרירות טורקיה בטביליסי לאחר רעידות האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:2023-02-12_Floral_tributes_at_Embassy_of_Turkey_in_Tbilisi_%281%29.jpg · Wikimedia Commons · קרדיט: Yuri Samoylov · רישיון: CC BY-SA 4.0
+- **m21** תצלום לוויין בלילה של אזור דרום טורקיה והחוף, אחרי הרעידות שהפילו את החשמל בערים ובכפרים
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquakes_Cause_Power_Outages_in_T%C3%BCrkiye_%28CIRA_2023-02-07_-_202301082349_n20-snpp_viirs_dnb_turkeyearthquakes_nolabels0%29.png · Wikimedia Commons · קרדיט: JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS · רישיון: Public domain
+- **m22** עמוד בטון סדוק בבניין ריק בקהרמאנמרש, בתצלום משנת 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_Atat%C3%BCrk_Bulvar_seen_in_2024_8214.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m23** מסגד מכוסה כיפה ליד חנויות בקונטיינרים, בעיר קהרמאנמרש, 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_Sarayalt%C4%B1_Cami_seen_in_2024_8229.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m24** בית שניזוק עם גג חשוף ומדרגות פגועות בקהרמאנמרש, 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8231.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m25** סמטה מלאה הריסות וקורות שבורות בקהרמאנמרש, 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8235.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m32** איש חילוץ עומד על הריסות בלילה, בצמוד לשלט "CENTER"
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_earthquake.jpg · Wikimedia Commons · קרדיט: Mahmut Bozarslan (VOA) · רישיון: Public domain
+- **m33** בניין נוטה וחלקו קרס, ומנוף וחיפוי פועלים לצדו בגזיאנטפ, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.7FE.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m34** בניין מגורים פגוע ורמזור כבוי בגזיאנטפ אחרי רעידת האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.IMG_5911.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m35** קומות שהתמוטטו בבניין מגורים בגזיאנטפ, ומחפרון בצד
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.%C4%B1mg.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m36** הריסות בניין בגזיאנטפ מאחורי סרט משטרה, ומחפרונים וצוותים בעבודה
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.%C4%B1mgg.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m37** מחפרונים ומנוף עובדים על הריסות בניין מול בנייני מגורים גבוהים בעדנה, אחרי רעידת האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_01.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m38** מנוף גדול וצוותים על ערימת הריסות בין בנייני מגורים גבוהים, אחרי רעידת האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_03.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m39** ערימת הריסות מתחת לגג מתכת, ומאחוריה צוותים על הריסות נוספות
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_06.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m40** כורסה ומיכל מים שבור בתוך ערימת הריסות ומוטות ברזל
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_07.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m41** כרית בצורת לב אדומה בין אבנים וחפצים בהריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_08.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m42** צעצוע ילדים כחול בין אבנים ושברי בניין
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_09.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m44** סדק עמוק באדמה בגולבאשי שבמחוז אדיאמאן אחרי רעידת האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:A_cracked_land_after_the_7%2C8_magnitude_earthquake_in_Turkey.jpg · Wikimedia Commons · קרדיט: Adem · רישיון: CC BY-SA 4.0
+- **m45** מרצפות שהתעוותו ונסדקו ליד מבנה פגוע בגולבאשי שבמחוז אדיאמאן
+  - מקור: https://commons.wikimedia.org/wiki/File:A_damaged_floor_after_7%2C8_magnitude_earthquake_in_Turkiye_2.jpg · Wikimedia Commons · קרדיט: Adem · רישיון: CC BY-SA 4.0
+- **m46** שני מתנדבים טורקים בתוך אוהל אחסון עם ציוד סיוע, תחת דגל טורקיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Afet_Birlik_ve_Gen%C3%A7_K%C4%B1z%C4%B1lay_G%C3%B6n%C3%BCll%C3%BCs%C3%BC.jpg · Wikimedia Commons · קרדיט: Yıldırımlar07 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m14** דיווח חדשות NWS: משלחת "ענפי זית" חילצה עד כה 18 לכודים חיים, ובבוקר הדיווח חולץ ילד בן 10. · https://www.youtube.com/watch?v=eMtJfKBgAnk · חדשות NWS
+- **m15** סרטון של צה"ל על עצמו: סיכום "ענפי זית" – 7 ימים ו-19 מחולצים במשלחת ישראלית אחת. · https://www.youtube.com/watch?v=C6DEMV4Bx7Q · עדכוני צה"ל
+- **m16** סרטון של צה"ל על עצמו: סיכום פעילות משלחת "ענפי זית" בטורקיה. · https://www.youtube.com/watch?v=7GSBXNguo_k · עדכוני צה"ל
+- **m17** דיווח של The Sun: צוות חילוץ ישראלי הוציא ילד בן 9 חי מהריסות רעידת האדמה בקהרמאנמרש. · https://www.youtube.com/watch?v=YclOimQVSLk · The Sun
+- **m18** דיווח של ערוץ 7: המשלחת הישראלית חילצה שני ילדים בחיים. · https://www.youtube.com/watch?v=BfTfe7h1b-k · ערוץ 7
+
+## מחלוקות (5)
+
+- כמה אנשים חילצה המשלחת בסך הכול?
+  - לפי JNS, עד יום שבת חולצו 19 בני אדם ‹c1›
+  - לפי טיימס אוף ישראל, חולצו 19 אזרחים טורקים ‹c32›
+  - לפי דיווח מוקדם של Jewish News, כשמספר ההרוגים ברעידה עמד על יותר מ-16,000, צוותי החירום הישראליים בטורקיה הצילו עד אז 10 אנשים. ‹c53›
+  - לפי Algemeiner/JNS, בתוך יום מתחילת הפעילות הוצלו 10 אנשים ‹c54›
+  - לפי טיימס אוף ישראל, הצוותים הוציאו בלילה לפחות ארבעה אזרחים טורקים ‹c55›
+- כמה אנשים טופלו בבית החולים השדה?
+  - לפי JNS, כמעט 200 איש ‹c35›
+  - לפי סגן ראש נציגות ישראל בטורקיה, יותר מ-300 איש ‹c36›
+  - לפי גורמים ישראליים בטיימס אוף ישראל, 412 איש ‹c34›
+- מה גודל הצוות הרפואי של המשלחת?
+  - לפי סיכום הביניים, 250 איש ‹c15›
+  - לפי JNS, 230 מומחי רפואה והיערכות לחירום ‹c16›
+- כמה הרוגים דווחו בימי פעילות המשלחת?
+  - לפי JNS, יותר מ-28,000 בטורקיה ובסוריה ‹c1›
+  - לפי מאקו, ביום שבת יותר מ-25 אלף ‹c51›
+  - לפי Jewish News, יותר מ-16,000 ‹c53›
+  - לפי טיימס אוף ישראל, ביום רביעי אחר הצהריים לפחות 11,200 ‹c52›
+- בת כמה הייתה האישה שחולצה?
+  - לפי שניידר בטיימס אוף ישראל, בת 23 ‹c17›
+  - לפי Jewish News, צוות אחר הציל אישה בת 21 בלילה הקודם ‹c67›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/idf-teams-rescue-10-year-old-boy-trapped-under-rubble-for-10
+- מחלוקת שנרשמה במחקר: המקורות חלוקים בגיל הילד שחולץ: בן 10 (Times of Israel, bhol) או בן 9 בשם רידוואן (JNS, Jewish Press); ייתכן שמדובר בשני ילדים שונים.
+- מחלוקת שנרשמה במחקר: מספר המחולצים השתנה בין דיווחים לפי שלב המבצע (18 בשלב ביניים, 19 בסיכום).
+- מחלוקת שנרשמה במחקר: גודל המשלחת מדווח כ-150 איש במקור אחד, ו-41 לוחמי חיל החילוץ במקור אחר.
+- מחלוקת שנרשמה במחקר: חלק מהדיווחים מזכירים 10 מחולצים ביום הראשון ואחרים 8, לפי ספירה שונה.

@@ -1,0 +1,348 @@
+# דף מידע: פאול ארליך, בן למשפחה יהודית, מצא דרך למדוד ולתקנן את הנסיוב נגד דיפתריה
+
+`paul-ehrlich-diphtheria-antitoxin` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c1** פאול ארליך נולד ב-14 במרץ 1854 בשטרלן שבשלזיה, גרמניה (המקור מציין שלזיה עילית).
+  - ציטוט: „Paul Ehrlich was born on March 14, 1854 at Strehlen, in Upper Silesia*, Germany.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 1 · confirmed
+- **c3** ארליך נולד למשפחה יהודית בולטת בעסקים ובתעשייה.
+  - ציטוט: „Ehrlich was born into a Jewish family prominent in business and industry.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 64 · confirmed
+- **c11** ב-1878 קיבל ארליך דוקטורט ברפואה על עבודה בנושא התאוריה והפרקטיקה של צביעת רקמות בעלי חיים.
+  - ציטוט: „In 1878 he obtained his doctorate of medicine by means of a dissertation on the theory and practice of staining animal tissues.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 2 · confirmed
+- **c31** ב-1908 חלק ארליך עם מצ'ניקוב את פרס נובל.
+  - ציטוט: „In 1908 he shared with Metchnikoff the highest scientific distinction, the Nobel Prize.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 15 · confirmed
+- **c17** אמיל בהרינג עבד במכון למחלות זיהומיות בברלין עד 1893 על נסיוב נגד דיפתריה וטטנוס, אך התוצאות לא היו עקביות.
+  - ציטוט: „Emil Behring had worked at the Berlin Institute of Infectious Diseases until 1893 on developing an antiserum for treating diphtheria and tetanus but with inconsistent results.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 50 · confirmed
+- **c20** ארליך עשה זאת עם הנסיוב נגד דיפתריה של פון בהרינג, ואפשר לתקנן אותו ביחידות הקשורות לתקן קבוע.
+  - ציטוט: „This he accomplished with von Behring‘s antidiphtheritic serum and thus made it possible to standardize this serum in units related to a fixed and invariable standard.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 7 · confirmed
+- **c25** לפי בריטניקה, ארליך פיתח דרך למדוד את יעילות הנסיובים, ועד מהרה אימץ אותה העולם כולו לתקנון הנסיוב נגד דיפתריה.
+  - ציטוט: „Ehrlich developed a way of measuring the effectiveness of serums that was soon adopted all over the world for the standardization of diphtheria serum.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 70 · confirmed
+- **c22** ב-1894 דיווח ארליך, עם קוסל ווסרמן, על 220 ילדים חולי דיפתריה שטופלו באנטי-רעלן, והדגיש את חשיבות מינון מוקדם ונדיב.
+  - ציטוט: „In 1894 he reported, with H. Kossel and A. von Wassermann, on 220 unselected diphtheritic children treated with antitoxin, stressing the importance of early, liberal dosages.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 19 · confirmed
+- **c26** בניסויים קליניים בנסיוב נגד דיפתריה בתחילת 1894 הושגה הצלחה, ובאוגוסט החלה חברת הואכסט לשווק אותו.
+  - ציטוט: „Clinical tests with diphtheria serum early in 1894 were successful and in August the chemical company Hoechst started to market“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 50 · confirmed
+- **c24** בסוף 1896 הוקם בשטגליץ שבברלין מכון לבקרת נסיובים טיפוליים, וארליך מונה למנהלו.
+  - ציטוט: „At the end of 1896 an Institute for the control of therapeutic sera was established at Steglitz in Berlin and Ehrlich was appointed its Director.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 7 · confirmed
+- **c2** שטרלן, עיירה בת כ-5,000 תושבים במחוז שלזיה התחתית, נמצאת היום בפולין.
+  - ציטוט: „in Strehelen, a town of some 5,000 inhabitants in the province of Lower Silesia, now in Poland“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 21 · confirmed
+- **c4** ארליך היה ממוצא הורים יהודים, ובן דודו היה הבקטריולוג קארל וייגרט, ששימש לו מנטור.
+  - ציטוט: „Of Jewish parentage, he was a cousin of the renowned bacteriologist Carl Weigert (1845–1904), who played an important role as his mentor.“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 16 · confirmed
+- **c7** ארליך לא המיר את דתו, אך היה אדיש למנהגים ולמסורות יהודיים.
+  - ציטוט: „Paul Ehrlich did not convert away from Judaism, but was rather indifferent to Jewish customs and traditions.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 21 · confirmed
+- **c13** ב-1882 פרסם ארליך את שיטתו לצביעת חיידק השחפת שקוך גילה.
+  - ציטוט: „In 1882 Ehrlich published his method of staining the tubercle bacillus that Koch had discovered“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 4 · confirmed
+- **c14** ב-1888 הידבק ארליך בחיידק השחפת בעבודתו במעבדה, ולכן הופרעה הקריירה המדעית שלו.
+  - ציטוט: „his scientific career was disrupted in 1888 when Ehrlich was infected by the Koch bacillus, contracted in the course of his laboratory work“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 35 · confirmed
+- **c23** ב-1890 מינה רוברט קוך, מנהל המכון החדש למחלות זיהומיות, את ארליך לאחד מעוזריו.
+  - ציטוט: „In 1890 Robert Koch, Director of the newly established Institute for Infectious Diseases, appointed Ehrlich as one of his assistants“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 6 · confirmed
+- **c37** ארליך הוכיח ב-1892 שנוגדנים עוברים בחלב אם מאם ליילוד.
+  - ציטוט: „He also demonstrated, in 1892, that antibodies are passed in breast milk from mother to newborn.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 70 · confirmed
+- **c79** ארליך הראה בניסוי שארנבות שקיבלו רעל בעלייה איטית ומדודה שרדו מינון קטלני פי 5,000.
+  - ציטוט: „Ehrlich was able to show experimentally that rabbits subjected to a slow and measured increase of toxic matter were able to survive 5,000 times the fatal dose.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 70 · confirmed
+- **c16** נסיובים נגד מחלות היו סוג חדש לגמרי של תרופה שאיכותו השתנתה מאוד, ולכן הוקמה מערכת ממשלתית שתבטיח את בטיחותם ויעילותם.
+  - ציטוט: „Since antiserums were an entirely new type of medicine whose quality was highly variable, a government system was established to guarantee their safety and effectiveness.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 52 · confirmed
+- **c15** בייצור נסיובי הנוגדנים היו בעיות משמעותיות של בקרת איכות.
+  - ציטוט: „However, there were considerable problems with quality control during the production of these sera.“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 37 · confirmed
+- **c19** בשל השונות הרבה בתכולת האנטי-רעלן בנסיובים, היה צורך בתקן שיאפשר למדוד אותה במדויק.
+  - ציטוט: „the content of antitoxin in antitoxic sera varied so much for various reasons that it was necessary to establish a standard by which their antitoxin content could be exactly measured“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 7 · confirmed
+- **c18** לפי בריטניקה, רק בעזרת טכניקת ארליך של שימוש בדם סוסים חיים התאפשר להכין נסיוב בעל יעילות אנטי-רעלנית אופטימלית.
+  - ציטוט: „it was only by adopting Ehrlich’s technique of using the blood of live horses that the preparation of a serum of optimum antitoxic effectiveness became possible“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 70 · confirmed
+- **c21** בבדיקת הנסיוב קבע ארליך יעד חד-משמעי: מות חיית הניסוי אחרי ארבעה ימים; אם מתה מוקדם יותר, הנסיוב נפסל כחלש מדי.
+  - ציטוט: „The mixture was to be such that the test animal would die after four days. If it died earlier, the serum was too weak and was rejected.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 53 · confirmed
+- **c29** רק פון בהרינג קיבל את פרס נובל הראשון ברפואה, ב-1901, על תרומתו למחקר הדיפתריה.
+  - ציטוט: „Only von Behring received the first Nobel Prize in Medicine, in 1901, for contributions to research on diphtheria.[6]“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 50 · confirmed
+- **c30** רק שבע שנים מאוחר יותר הכירה האקדמיה השוודית בתרומת ארליך להתאמת הטיפול הנסיובי ליישום רפואי בפועל.
+  - ציטוט: „it was not until 7 years later when the Swedish academy recognized Ehrlich's contribution in adapting this therapy to actual medical application“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 38 · confirmed
+- **c32** נימוק הפרס היה הכרה בעבודתם על חסינות.
+  - ציטוט: „Prize motivation: “in recognition of their work on immunity”“
+  - [NobelPrize.org, Paul Ehrlich – Facts](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/facts/) · שורה 6 · confirmed
+- **c35** לפי בריטניקה, תורת שרשראות הצד של ארליך תיארה כיצד נוצרים נוגדנים וכיצד הם מגיבים עם חומרים אחרים.
+  - ציטוט: „His side-chain theory described how antibodies are formed and react with other substances.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 37 · confirmed
+- **c69** ארליך קיבל את מדליית הזהב הגדולה הפרוסית למדע ב-1903, שניתנה לפניו רק לרודולף וירכוב.
+  - ציטוט: „Ehrlich's work was recognized with ten honorary doctorates and the Prussian Great Gold Medal for Science(1903), awarded previously only to Rudolf Virchow.“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 61 · confirmed
+- **c38** ארליך הבין את מגבלות הטיפול הנסיובי: הרבה הפרעות זיהומיות, בעיקר אלה שנגרמו מפרוטוזואה, לא הגיבו אליו.
+  - ציטוט: „Many infectious disorders, in particular those caused by protozoa rather than bacteria, failed to respond to serum treatment.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 73 · confirmed
+- **c39** המכון המלכותי הפרוסי לתרפיה ניסיונית נפתח ב-1899, וארליך ניהל אותו עד מותו.
+  - ציטוט: „Opened in 1899, the Royal Prussian Institute for Experimental Therapy was directed by Ehrlich until his death sixteen years later.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 23 · confirmed
+- **c40** ב-1906 הוקם בית גיאורג שפייר, מכון מחקר לכימותרפיה, בנדבת פראנציסקה שפייר לזכר בעלה.
+  - ציטוט: „In 1906 the adjacent Research Institute for Chemotherapy (designated the Georg-Speyer-Haus) was erected and endowed by Franziska Speyer in memory of her late husband.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 24 · confirmed
+- **c43** ב-1907 סינתזו ארליך ובֶּרטהיים ובדקו כמה מאות תרכובות נגזרות של אטוקסיל.
+  - ציטוט: „he and Bertheim synthesized and tested several hundred derivative compounds“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 31 · confirmed
+- **c44** תרכובת 606 מסדרת הארסניקלים נדחתה ב-1907 כבלתי יעילה.
+  - ציטוט: „Among the arsenical drugs already tested for other purposes was one, the 606th of the series tested, which had been set aside in 1907 as being ineffective.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 10 · confirmed
+- **c48** האטה בדק את התרופה שנדחתה ומצא שהיא יעילה מאוד.
+  - ציטוט: „Hata did so and found that it was very effective.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 10 · confirmed
+- **c49** ב-19 באפריל 1910, בקונגרס לרפואה פנימית בוויסבאדן, דיווחו ארליך והאטה על גילוי הארספנמין ועל תוצאותיהם המעודדות.
+  - ציטוט: „On 19 April 1910, at the Congress for Internal Medicine at Wiesbaden, Ehrlich and Hata reported the discovery of arsphenamine“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 53 · confirmed
+- **c77** נראה היה שנמצא "כדור הקסם", ביטוי אהוב על ארליך.
+  - ציטוט: „It seemed as if a “magic bullet,” to use a favourite expression of Ehrlich’s, had been found.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 76 · confirmed
+- **c59** עבודתו של ארליך הובילה לסלברסן, הטיפול היעיל הראשון בעגבת, שסימן את תחילת עידן הכימותרפיה.
+  - ציטוט: „Ehrlich's work led to Salvarsan, the first effective syphilis treatment, marking the beginning of the chemotherapeutic era and revolutionizing infectious disease control before antibiotics.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 56 · confirmed
+- **c57** סלברסן היה התרופה היעילה ביותר לעגבת עד שהפניצילין הפך לזמין בשנות ה-40.
+  - ציטוט: „It was the most effective drug for treating syphilis until penicillin became available in the 1940s“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 73 · confirmed
+- **c10** חיים ויצמן, נשיאה הראשון של ישראל, שכנע את ארליך לכהן בוועדת האוניברסיטה, וארליך הוריש כסף למכון נורדאו, מבשר האוניברסיטה העברית.
+  - ציטוט: „Weizmann, a noted chemist as well as Israel’s first President, convinced Ehrlich to serve on the University Committee, and when Ehrlich died in 1915, he bequeathed money to The Nordau Institute, a forerunner of The Hebrew University.“
+  - [The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian](https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/) · שורה 7 · confirmed
+- **c75** לפי מכון נובל, שבץ שני שסיים את חייו פקד את ארליך ב-20 באוגוסט 1915.
+  - ציטוט: „he had, on August 20 of that year, a second stroke which ended his life“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 18 · confirmed
+- **c76** לפי JewishGen, ארליך לקה ב-17 באוגוסט 1915 בהתקף לב ומת ב-20 באוגוסט.
+  - ציטוט: „On 17 August 1915 Ehrlich suffered a heart attack and died on 20 August.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 29 · confirmed
+- **c72** בהספד שלו ציין הטיימס הלונדוני את הישגו של ארליך בפתיחת דלתות חדשות אל הלא נודע ואמר כי העולם כולו חייב לו.
+  - ציטוט: „In its obituary the London Times acknowledged Ehrlich’s achievement in opening new doors into the unknown, saying, “The whole world is in his debt.”“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 78 · confirmed
+- **c27** לפי אנציקלופדיה.קום, בהרינג התגבר על קשיי ייצור האנטי-רעלן בכך שניצל את עזרת ארליך, והשיג לעצמו חוזה משתלם.
+  - ציטוט: „Meanwhile, Behring had overcome serious difficulties in diphtheria antitoxin production by exploiting Ehrlich’s assistance, procuring for himself a remunerative contract for supervising commercial manufacture of antitoxin.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 19 · confirmed
+- **c28** ארליך נאלץ בסופו של דבר להסכים לחלק של שמונה אחוזים בלבד מהרווחים.
+  - ציטוט: „Their contract was changed several times and finally Ehrlich was eventually pressured into accepting a profit share of only eight percent.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 50 · confirmed
+- **c34** לפי ביוגרפיה שמצטט הפורוורד, פרס נובל של ארליך התעכב משום שארהניוס, מדען שוודי בוועדה, נרגז מה"אווירה היהודית הבולטת" במכון.
+  - ציטוט: „Ehrlich’s Nobel Prize was delayed because Svante Arrhenius, a powerful Swedish scientist on the Nobel committee, was irked by the “markedly Jewish atmosphere” of Ehrlich’s Institute.“
+  - [The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian](https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/) · שורה 5 · confirmed
+- **c36** ב-1901 פתח מקס פון גרובר פולמוס בן שנתיים נגד תורת שרשראות הצד, שהפך עד מהרה למעליב.
+  - ציטוט: „In 1901 Max von Gruber launched a twoyear polemic, which became inexcusably insulting, against the side-chain theory.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 28 · confirmed
+- **c62** קנאים ופרשנים סנסציוניים האשימו את ארליך בשרלטנות, ברדיפת רווחים ובניסויים חסרי רחמים.
+  - ציטוט: „Fanatic sensationalists accused him of charlatanism, profiteering, and ruthless experimentalism.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 37 · confirmed
+- **c65** ארליך הואשם, בנימות אנטישמיות ברורות, בהתעשרות מופרזת.
+  - ציטוט: „Ehrlich was also accused, with clearly anti-Semitic undertones, of excessively enriching himself.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 74 · confirmed
+- **c63** במרץ 1914 תמך הרייכסטאג בסלברסן וקבע שהוא העשרה ערכית מאוד של התרופות נגד עגבת.
+  - ציטוט: „until in March 1914 the Reichstag, forced to debate the merits of Salvarsan, endorsed it as “a very valuable enrichment of the remedies against syphilis.”“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 37 · confirmed
+- **c64** המכפיש הגרוע ביותר מבין מתנגדיו של ארליך נידון למאסר.
+  - ציטוט: „The most libelous among them was given a jail sentence.“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 77 · confirmed
+- **c68** פאול אוהלנהוט, מקורבו של ארליך, טען לבכורה בגילוי התרופה.
+  - ציטוט: „In addition, Ehrlich's associate, Paul Uhlenhuth claimed priority in discovering the drug.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 74 · confirmed
+- **c8** בפרנקפורט הוסר שמו של רחוב פאול ארליך כשהחלו רדיפות היהודים, משום שארליך היה יהודי.
+  - ציטוט: „later, when the Jewish persecution began, this name was removed because Ehrlich was a Jew.“
+  - [NobelPrize.org, Paul Ehrlich – Biographical](https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/) · שורה 13 · confirmed
+- **c9** עד 1940 שינו הנאצים את שם הרחוב בפרנקפורט שבו שכן מכונו של ארליך, משום שהיה יהודי.
+  - ציטוט: „By 1940, the Frankfurt street in which Ehrlich’s Institute had been located, previously Paul Ehrlichstrasse, had been renamed by the Nazis because Ehrlich was Jewish.“
+  - [The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian](https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/) · שורה 4 · confirmed
+- **c73** בתקופת הרייך השלישי הוזנחו הישגי ארליך, ואילו פון בהרינג הוצג כמדען הארי האידיאלי.
+  - ציטוט: „During the Third Reich, Ehrlich's achievements were ignored while Emil Adolf von Behring was stylized as the ideal Aryan scientist“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 79 · confirmed
+- **c74** הממשל הנאצי התנגד להוקרה למדען יהודי בסרט על ארליך מ-1940, ונעשו ניסיונות להסתיר את הסרט בגרמניה.
+  - ציטוט: „Since the Nazi government was opposed to this tribute to a Jewish scientist, attempts were made to keep the film a secret in Germany.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 85 · confirmed
+- **c78** זמן קצר לאחר המלחמה הוחזר השם פאול-ארליך-שטראסה, וערים גרמניות רבות קראו רחובות על שמו.
+  - ציטוט: „Shortly after the end of the war the name Paul-Ehrlich-Strasse was reinstated and today numerous German cities have streets named after Paul Ehrlich.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 79 · confirmed
+- **c5** לפי אנציקלופדיה.קום, ארליך היה הבן היחיד והילד הרביעי של אב יהודי שהיה מזקק, בעל פונדק ואוסף הגרלות.
+  - ציטוט: „He was the only son and fourth child of Ismar Ehrlich, a respected but somewhat eccentric Jewish distiller, innkeeper, and lottery collector“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 9 · confirmed
+- **c6** ארליך היה הילד השני של איסמר ורוזה ארליך.
+  - ציטוט: „Paul Ehrlich was the second child of Ismar and Rosa Ehrlich.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 21 · confirmed
+- **c12** לפי JewishGen, ארליך קיבל את הדוקטורט ב-1882 ואחר כך עבד בשריטה בברלין.
+  - ציטוט: „After obtaining his doctorate in 1882, he worked at the Charité in Berlin as an assistant medical director under Theodor Frerichs“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 22 · confirmed
+- **c50** לפי המאמר בפרמקולוגיה, מכונו של ארליך סיפק 65,000 דגימות חינם לניסויים קליניים נוספים.
+  - ציטוט: „Their announcement at this congress led to a large number of requests, which Ehrlich's institute fulfilled by dispensing 65,000 free samples so that further clinical trials could be done.“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 53 · confirmed
+- **c51** לפי בריטניקה, היצרן פארבוורקה-הואכסט הפיץ 65,000 יחידות חינם לרופאים ברחבי העולם.
+  - ציטוט: „the manufacturer with whom Ehrlich had collaborated closely, Farbwerke-Hoechst, released a total of 65,000 units gratis to physicians all over the globe“
+  - [Encyclopaedia Britannica, Paul Ehrlich](https://www.britannica.com/biography/Paul-Ehrlich) · שורה 77 · confirmed
+- **c52** לפי אנציקלופדיה.קום, בית גיאורג שפייר סיפק עד סוף השנה כ-65,000 מנות חינם.
+  - ציטוט: „By the year’s end, when the full resources of the Georg-Speyer-Haus had provided about 65,000 doses gratis“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 35 · confirmed
+- **c60** לפי JewishGen, סלברסן הוחלף בניאוסלברסן ב-1911.
+  - ציטוט: „Salvarsan required improvement as to side effects and solubility and was replaced in 1911 with Neosalvarsan.“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · שורה 73 · confirmed
+- **c61** לפי אנציקלופדיה.קום, ניאוסלברסן הוכנס לשימוש קליני ב-1912.
+  - ציטוט: „It was introduced for clinical use in 1912 as Neosalvarsan.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 36 · confirmed
+- **c70** לפי המאמר בפרמקולוגיה, עבודתו של ארליך זכתה להכרה בעשרה תארי דוקטור לכבוד.
+  - ציטוט: „Ehrlich's work was recognized with ten honorary doctorates and the Prussian Great Gold Medal for Science(1903), awarded previously only to Rudolf Virchow.“
+  - [PubMed Central, מאמר על ארליך](https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789) · שורה 61 · confirmed
+- **c71** לפי אנציקלופדיה.קום, הוענקו לארליך שנים עשר אותות הוקרה וחמישה תארי דוקטור לכבוד.
+  - ציטוט: „Twelve orders (ten from foreign governments) and five honorary doctorates were conferred on him.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · שורה 39 · confirmed
+- **c-aud-20261127-1** ב-1 ביוני 1896 נוסד בשטגליץ שליד ברלין המכון לחקר נסיובים ולבדיקת נסיובים, וארליך מונה למנהלו.
+  - ציטוט: „On 1 June 1896, the Paul-Ehrlich-Institut, then still known as the "Institute for Serum Research and Serum Testing"“
+  - [Paul-Ehrlich-Institut, 125 Years Paul-Ehrlich-Institut, 1 June 2021](https://www.pei.de/EN/newsroom/hp-news/2021/210601-125-years-paul-ehrlich-institut-pei.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** פאול אוהלנהוט, מנהל המחלקה הבקטריולוגית במשרד הבריאות הקיסרי בברלין, ניהל עם ארליך מחלוקות ארוכות על השאלה מי גילה את הטיפול בארסן נגד עגבת.
+  - ציטוט: „Dies führte zu ausgedehnten Prioritätsstreitigkeiten mit Paul Ehrlich (1854–1915)“
+  - [Neue Deutsche Biographie 26 (2016), Hüntelmann, Uhlenhuth, Paul Theodor](https://www.deutsche-biographie.de/sfz48812.html) · audit 2026-11-27 · confirmed
+
+## מקורות (9)
+
+- **src1** NobelPrize.org, Paul Ehrlich – Biographical · official · https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/
+- **src2** Encyclopaedia Britannica, Paul Ehrlich · reference · https://www.britannica.com/biography/Paul-Ehrlich · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src3** JewishGen KehilaLinks, Paul Ehrlich · press · https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html
+- **src4** Encyclopedia.com, Paul Ehrlich · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich
+- **src5** PubMed Central, מאמר על ארליך · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC2790789
+- **src6** NobelPrize.org, Paul Ehrlich – Facts · official · https://www.nobelprize.org/prizes/medicine/1908/ehrlich/facts/
+- **src7** The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian · press · https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/
+- **src9001** Paul-Ehrlich-Institut, 125 Years Paul-Ehrlich-Institut, 1 June 2021 · official · https://www.pei.de/EN/newsroom/hp-news/2021/210601-125-years-paul-ehrlich-institut-pei.html
+- **src9002** Neue Deutsche Biographie 26 (2016), Hüntelmann, Uhlenhuth, Paul Theodor · reference · https://www.deutsche-biographie.de/sfz48812.html
+
+## תמונות (38)
+
+- **m2** דיוקן שמן של פאול ארליך, מאת פרנץ וילהלם פויגט, ובו גבר מזוקן בחליפה ומאחוריו מדפים עם צנצנות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_by_Franz_Wilhelm_Voigt_2014.031.jpg · Wikimedia Commons · קרדיט: Franz Wilhelm Voigt · רישיון: Public domain
+- **m3** פורטרט בשחור-לבן של פאול ארליך בפרופיל חלקי, עם משקפיים עגולים וזקן לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_1915.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing · רישיון: Public domain
+- **m4** פאול ארליך יושב עם סיגר בידו וספר על ברכיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_2.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m5** לוח זיכרון בצורת עמוד שחור עם כדורים מוזהבים, ועליו טקסט ותמונה של פאול ארליך, בפרנקפורט.
+  - מקור: https://commons.wikimedia.org/wiki/File:PaulEhrlich_2.jpg · Wikimedia Commons · קרדיט: Der wilde bernd · רישיון: CC BY-SA 4.0
+- **m6** עמוד הנצחה לפאול ארליך ולכדור הקסם שלו, עם דיוקן גדול שלו, טקסט ותרשים כימי.
+  - מקור: https://commons.wikimedia.org/wiki/File:PaulEhrlich_3.jpg · Wikimedia Commons · קרדיט: Der wilde bernd · רישיון: CC BY-SA 4.0
+- **m7** עמוד הנצחה שחור על הדשא, ועליו הכיתוב "Paul Ehrlich und seine Zauberkugel" (פאול ארליך וכדור הקסם שלו).
+  - מקור: https://commons.wikimedia.org/wiki/File:PaulEhrlich_1.jpg · Wikimedia Commons · קרדיט: Der wilde bernd · רישיון: CC BY-SA 4.0
+- **m12** פאול ארליך מחזיק משקפיים, בצילום לרגל יום הולדתו ה-60
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_on_the_occasion_of_his_60th_birthday_Wellcome_M0013279.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m13** פורטרט בגוני ספיה של פאול ארליך הקשיש, עם משקפיים עגולים וזקן לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich._Photograph._Wellcome_V0026326.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m14** פאול ארליך עם משקפיים עגולים וסיגר ביד
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Paul_Ehrlich_%281854-1915%29_Wellcome_M0011450.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m15** פורטרט של פאול ארליך מאוסף וולקם
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_Wellcome_M0013322.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m18** צילום פורטרט של פאול ארליך
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich._Photograph._Wellcome_V0026327.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m19** פאול ארליך בעבודה במעבדה שלו
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_at_work_in_his_laboratory_Wellcome_M0013265.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m20** פאול ארליך בעבודה במעבדה שלו, רגע נוסף
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_at_work_in_his_laboratory_Wellcome_M0013266.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m21** פאול ארליך במעבדה של המכון שלו בפרנקפורט שעל המיין
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_in_seinem_Laboratorium.jpg · Wikimedia Commons · קרדיט: Waldemar Franz Hermann Titzenthaler · רישיון: Public domain
+- **m22** פאול ארליך עם כלי מעבדה, בסביבות 1910
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich%2C_c._1910.jpg · Wikimedia Commons · קרדיט: Unknown author, photo from SSPL/Getty Images · רישיון: Public domain
+- **m24** פאול ארליך בעבודה במעבדה
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_P._Ehrlich_at_work_in_his_laboratory._Wellcome_M0013263.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m26** פאול ארליך בעבודה במעבדה, בוחן בעל חיים
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_at_work_in_his_laboratory_Wellcome_M0013272.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m27** פורטרט של פאול ארליך, צילום מלפני 1915
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Paul_Ehrlich_%281854-1915%29%2C_Medical_Scientist_%282575161071%29.jpg · Wikimedia Commons · קרדיט: Smithsonian Institution from United States · רישיון: No restrictions
+- **m28** פורטרט של פאול ארליך מאוסף ביין בספריית הקונגרס
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof._Paul_Ehrlich_LCCN00650787.tif · Wikimedia Commons · קרדיט: George Grantham Bain Collection · רישיון: Public domain
+- **m29** פאול ארליך בחדר העבודה שלו בפרנקפורט שעל המיין
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Arbeitszimmer.jpg · Wikimedia Commons · קרדיט: Waldemar Franz Hermann Titzenthaler · רישיון: Public domain
+- **m31** פורטרט של פאול ארליך
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_Wellcome_M0013850.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m33** פרופ' פאול ארליך, צילום מ-1912
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof_Ehrlich%2C_SFA005001616.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m34** אבן זיכרון ליד מרפאת פאול ארליך בבאד הומבורג
+  - מקור: https://commons.wikimedia.org/wiki/File:Bad_Homburg%2C_Paul-Ehrlich-Klinik%2C_Gedenkstein.jpg · Wikimedia Commons · קרדיט: Karsten Ratzke · רישיון: CC0
+- **m36** פסל חזה של פאול ארליך במכון בוטנטן בסאו פאולו, ברזיל
+  - מקור: https://commons.wikimedia.org/wiki/File:Instituto_Butantan_2016_090_-_Paul_Ehrlich.jpg · Wikimedia Commons · קרדיט: Photograph by Mike Peel (www.mikepeel.net). · רישיון: CC BY-SA 4.0
+- **m41** פאול ארליך ודוקטור זקס, כנראה במכון הנסיובים בפרנקפורט
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_and_Dr_Sachs_Wellcome_M0013270.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m42** פאול ארליך ועמיתיו לעבודה, צילום קבוצתי בגינה עם שמות הנוכחים
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_%281854-1915%29_and_his_co-workers_Wellcome_M0011476.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m43** פאול ארליך ועוזריו, כנראה במכון הנסיובים בפרנקפורט
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_and_his_co-workers_and_assistants_Wellcome_M0013271.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m45** עוזריו של ארליך עם חיות מעבדה, ביניהן עיזים, כנראה במכון הנסיובים בפרנקפורט
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich%27s_assistants_and_laboratory_animals_Wellcome_M0013269.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m47** בול גרמני של 1954 לציון 100 שנה להולדת פאול ארליך ואמיל פון בהרינג
+  - מקור: https://commons.wikimedia.org/wiki/File:DBP_1954_197_Paul_Ehrlich_und_Emil_Behring.jpg · Wikimedia Commons · קרדיט: scanned by NobbiP · רישיון: Public domain
+- **m48** איור של תיאוריית שרשראות הצד של ארליך, שלבים 1 עד 4
+  - מקור: https://commons.wikimedia.org/wiki/File:Diagrams_illustrating_the_side-chain_theory_of_Paul_Ehrlich_Wellcome_M0013303.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m49** איור של תיאוריית שרשראות הצד של ארליך, שלבים 5 עד 8
+  - מקור: https://commons.wikimedia.org/wiki/File:Diagrams_illustrating_the_side-chain_theory_of_Paul_Ehrlich_Wellcome_M0013304.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m50** הוריו של פאול ארליך, שני דיוקנאות עגולים
+  - מקור: https://commons.wikimedia.org/wiki/File:Die_elteren_von_Paul_Ehrlich_%281915%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m51** פסל חזה מאבן של פאול ארליך בחדר הקריאה של הספרייה הלאומית הגרמנית בלייפציג
+  - מקור: https://commons.wikimedia.org/wiki/File:DNB_Leipzig_B%C3%BCste_Paul_Ehrlich.jpg · Wikimedia Commons · קרדיט: Frupa · רישיון: CC BY-SA 4.0
+- **m53** הבניין הראשי של מכון פאול ארליך בלנגן, הסן
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg · Wikimedia Commons · קרדיט: Wvdp · רישיון: CC0
+- **m55** קריקטורה גרמנית: בהרינג מוציא נסיוב ישירות מסוס בברז
+  - מקור: https://commons.wikimedia.org/wiki/File:%27Serum_straight_from_the_horse%27.%2C_inoculation_caricature_Wellcome_L0009827.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m56** תעודת פרס נובל ברפואה של אמיל פון בהרינג, 1901
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_v._Behring_Nobel_1901.jpg · Wikimedia Commons · קרדיט: Creator:Agi Lindegren[1] · רישיון: Public domain
+- **m57** אמיל בהרינג בפורטרט משנת 1895 בנאפולי, עם הקדשה בכתב יד
+  - מקור: https://commons.wikimedia.org/wiki/File:Behring_Neapel_1895_gro%C3%9F.jpg · Wikimedia Commons · קרדיט: Luigi Lamarra, Fotograf in Neapel · רישיון: Public domain
+- **m59** צנצנת של נסיוב נגד דיפתריה של בהרינג, גרמניה, 1914 עד 1918
+  - מקור: https://commons.wikimedia.org/wiki/File:Bottle_of_Behring%27s_diphtheria_remedy%2C_Germany%2C_1914-1918_Wellcome_L0058480.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (4)
+
+- **m8** סרט על פרס נובל הראשון ברפואה, שהוענק לאמיל פון בהרינג על הנסיוב נגד דיפתריה, ועל המאמר שהיו לו שני מחברים. · https://www.youtube.com/watch?v=e6iic8OD540 · The World’s First
+- **m9** סרט תיעודי על חייו של אמיל פון בהרינג ועל השאלה אם נטל לעצמו את הקרדיט על הנסיוב נגד דיפתריה. · https://www.youtube.com/watch?v=lgCw61jdsaw · LAUREATE LEGENDS
+- **m10** סרט על אמיל פון בהרינג, חתן פרס נובל ברפואה ב-1901, ועל תרומתו לטיפול בדיפתריה. · https://www.youtube.com/watch?v=mCMv3X2HwwY · AWARDS WORLDWIDE
+- **m11** פרק בסדרה על אמיל פון בהרינג, "המושיע מדיפתריה". · https://www.youtube.com/watch?v=PnYe-EjF-yc · Chronicles of Fame
+
+## מחלוקות (7)
+
+- באיזה חלק של שלזיה נולד ארליך?
+  - לפי מכון נובל, פאול ארליך נולד ב-14 במרץ 1854 בשטרלן שבשלזיה, גרמניה. ‹c1›
+  - לפי JewishGen, שטרלן נמצאת בשלזיה התחתית ‹c2›
+- איזה ילד במשפחה היה ארליך?
+  - לפי אנציקלופדיה.קום, הבן היחיד והילד הרביעי ‹c5›
+  - לפי JewishGen, הילד השני של איסמר ורוזה ארליך ‹c6›
+- באיזו שנה קיבל ארליך את הדוקטורט?
+  - לפי מכון נובל, ב-1878 ‹c11›
+  - לפי JewishGen, לאחר שקיבל את הדוקטורט עבד ארליך בשריטה בברלין כעוזר מנהל רפואי תחת תאודור פרריכס. ‹c12›
+- מי חילק 65,000 מנות חינם של סלברסן?
+  - לפי המאמר בפרמקולוגיה, מכונו של ארליך, לניסויים קליניים ‹c50›
+  - לפי בריטניקה, היצרן פארבוורקה-הואכסט, לרופאים ברחבי העולם ‹c51›
+  - לפי אנציקלופדיה.קום, בית גיאורג שפייר, עד סוף השנה ‹c52›
+- מתי נכנס הניאוסלברסן לשימוש?
+  - לפי JewishGen, ב-1911 ‹c60›
+  - לפי אנציקלופדיה.קום, ב-1912 ‹c61›
+- כמה תארי דוקטור לכבוד קיבל ארליך?
+  - לפי המאמר בפרמקולוגיה, עשרה ‹c70›
+  - לפי אנציקלופדיה.קום, חמישה, ולצדם שנים עשר אותות הוקרה ‹c71›
+- ממה מת ארליך, ומתי החל המצב האחרון?
+  - לפי מכון נובל, שבץ שני ב-20 באוגוסט 1915 ‹c75›
+  - לפי JewishGen, התקף לב ב-17 באוגוסט 1915, ומוות ב-20 באוגוסט ‹c76›
+
+## מה לא נמצא
+
+- המקורות מספרים על 220 ילדים שטופלו באנטי-רעלן, אבל לא כמה מהם החלימו
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://www.hu-berlin.de/en/about/history/nobel-laureates/ehrlich
+- מחלוקת שנרשמה במחקר: הנסיוב האנטי־דיפתרי נזקף בעיקר לאמיל פון בהרינג (פרס נובל ב־1901), וארליך תרם את התקינה. הנובל של ארליך ב־1908 ניתן על תורת החיסון ולא על הדיפתריה לבדה.
+- מחלוקת שנרשמה במחקר: ארליך נולד למשפחה יהודית אך היה אדיש למנהגי הדת ולא המיר את דתו. הוא היה גרמני ולא ישראלי, ולכן ההצדקה לאתר היא היותו יהודי.
+- מחלוקת שנרשמה במחקר: שלושה מהקישורים (הרצאת הנובל, JVL ו־PMC2790789) לא אומתו כדפים שנטענים כטקסט.

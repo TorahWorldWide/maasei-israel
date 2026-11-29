@@ -1,0 +1,290 @@
+# דף מידע: אדיטל אלע הקימה בחולון את קריאטרה: אריחי קיר מאדמה שלא נשרפים, ביותר מ-150 פרויקטים
+
+`adital-ela-low-carbon-building-materials` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c13** לפי בלוג ב-Times of Israel, אדיטל אלע היא מומחית ישראלית בעיצוב תעשייתי ובקיימות, שיצרה את קריאטרה, חברה בהובלת נשים.
+  - ציטוט: „Adital Ela, an Israeli expert in industrial design and sustainability, has created such progress with her highly innovative women-led company, Criaterra.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 8 · confirmed
+- **c20** בהודו ראתה אלע כוס צ'אי עשויה חימר מיובש בשמש, שבעלי הדוכן אספו אחרי השימוש וזרקו בחזרה אל האדמה.
+  - ציטוט: „The cup was made from sun-dried clay. After the customers finished their drinks, the shop owners collected the cups and tossed them back into the ground.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 9 · confirmed
+- **c21** אלע סיפרה שהחוויה הזו עוררה את סקרנותה כמעצבת והולידה את הרעיון להקים מפעל לפי אותו מודל אקולוגי.
+  - ציטוט: „This experience sparked my designer's curiosity and the idea to establish a factory following the same ecological model was born“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 10 · confirmed
+- **c1** לפי פרופיל Start-Up Nation Central (עודכן בפברואר 2025), קריאטרה אינובשנס הוקמה במאי 2015 על ידי אדיטל אלע ופעלה עם 1–10 עובדים.
+  - ציטוט: „Founded in May 2015 by Adital Ela, Criaterra Innovations operates with 1–10 employees.“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 13 · confirmed
+- **c9** לפי פרופיל Start-Up Nation Central, מיקום החברה הוא חולון, רחוב המשביר 14.
+  - ציטוט: „Holon, HaMashbir Street 14, Holon, Israel, Center District“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 64 · confirmed
+- **c32** ב-2021 דווח שקריאטרה משתמשת באותם חומרי גלם טבעיים, חימר, חול וסחף, ומשלבת אותם בסיבים צמחיים.
+  - ציטוט: „Criaterra however is using the same natural materials - namely clay, sand, and silt - but combining them with natural vegetal fibers“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 33 · confirmed
+- **c33** לפי הכתבה, החומר המרוכב מיוצר בלי טמפרטורות גבוהות, ב-100 מעלות צלזיוס.
+  - ציטוט: „create a composite material that can be produced without using high temperatures, at 100 degrees Celsius“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 33 · confirmed
+- **c3** לפי הפרופיל משנת 2025, המוצר הראשון של החברה, אריחי הקיר של קריאטרה, הותקן בלמעלה מ-150 פרויקטים.
+  - ציטוט: „with its first product, Criaterra wall tiles, already installed in over 150 projects.“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 13 · confirmed
+- **c2** לפי הפרופיל, החברה גייסה עד אז בסך הכול 8.89 מיליון דולר ב-7 סבבי מימון.
+  - ציטוט: „The company has raised a total of $8.89M across 7 funding rounds.“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 13 · confirmed
+- **c61** לפי כתבת CTech מאוגוסט 2023, קריאטרה הייתה אחת מחמש חברות קלימייט-טק שהגיעו לשלב הגמר בפרסי האקלים הישראליים שנערכו שבוע קודם.
+  - ציטוט: „Criaterra was one of five climate tech companies that made it to the final round of the Israeli Climate Awards last week.“
+  - [Calcalist CTech, CTalk עם המייסדת של Criaterra](https://www.calcalistech.com/ctechnews/article/bjpyejvin) · שורה 74 · confirmed
+- **c18** לפי תוכן שיווקי בהארץ מפברואר 2025, הרעיון להקמת החברה התחיל לפני כ-25 שנה.
+  - ציטוט: „The idea for the company began 25 years ago.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 9 · confirmed
+- **c19** לפי אותו תוכן, אלע, אז בוגרת תואר שני בעיצוב בר-קיימא ותעשייתי באקדמיה לעיצוב בהולנד, נסעה להודו לחקור שיטות מסורתיות ואקולוגיות לייצור חומרים.
+  - ציטוט: „Adital Ela, then a graduate of a master's program in Sustainable & Industrial design at the Design Academy in the Netherlands, went to India to research traditional ecological material production methods.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 9 · confirmed
+- **c24** לפי אלע, בראיון בבלוג, הסביבה הבנויה פולטת כ-40% מפליטות ה-CO2 העולמיות והיא המגזר הפולט ביותר.
+  - ציטוט: „It is also the highest-emitting sector, with a share of approximately 40% of global CO2 emissions.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 11 · confirmed
+- **c25** לפי אלע, 8% מהפליטות העולמיות מקורן במלט, החומר הקושר ששימש לייצור בטון.
+  - ציטוט: „Of this number, 8% of global emissions are from cement, the binder used to make concrete.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 11 · confirmed
+- **c26** לפי אלע, תעשיית המלט צורכת כמויות עצומות של דלק מאובנים בייצור.
+  - ציטוט: „In particular, the cement industry consumes vast amounts of fossil fuels for manufacturing.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 12 · confirmed
+- **c27** לפי אלע, מוצרים מבוססי מלט מספקים בידוד מועט, ולכן נדרשת צריכת אנרגיה גבוהה לשמירה על טמפרטורה נוחה.
+  - ציטוט: „cement-based products offer us little insulation, leading to high energy consumption to keep the temperature comfortable“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 12 · confirmed
+- **c29** ב-2021 דיווח כלכליסט CTech שחומרי בנייה המכילים מוצרים צמנטיים נשרפים בכבשנים בטמפרטורות של 1,200 מעלות ומעלה, בשימוש בדלק מאובנים.
+  - ציטוט: „These products contain cementitious products that are incinerated in kilns at very high temperatures of 1,200 degrees Celsius and above, requiring the use of fossil fuels.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 32 · confirmed
+- **c30** לפי הכתבה, החומרים שנשרפים כך אינם ניתנים למחזור או להחזרה לאדמה והופכים לתרכובות אחרות.
+  - ציטוט: „Those substances cannot be recycled or be returned to the Earth, and instead become different compounds.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 32 · confirmed
+- **c31** לפי תוכן שיווקי בהארץ, קרמיקה ומלט מיוצרים בשריפה בטמפרטורות של 1,200–1,600 מעלות, ופולטים כמויות גדולות של פחמן לאטמוספרה.
+  - ציטוט: „This is in complete contrast to ceramics or cement, which are produced through high-temperature firing processes of 1,200–1,600°C, releasing large amounts of carbon into the atmosphere“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 6 · confirmed
+- **c28** ב-2023 אמרה אלע ל-CTech שקריאטרה הוקמה כדי לטפל בבעיית ארבעת הגיגה-טון של מלט כחומר בנייה.
+  - ציטוט: „Criaterra was founded in order to address the four gigaton problem of cement as a building material“
+  - [Calcalist CTech, CTalk עם המייסדת של Criaterra](https://www.calcalistech.com/ctechnews/article/bjpyejvin) · שורה 68 · confirmed
+- **c22** לפי תוכן שיווקי בהארץ, תעשיית הבנייה העולמית אחראית לכ-40% מפליטות הפחמן לאטמוספרה, ולכן קריאטרה הוקמה לענות על הצורך בחומרי בנייה דלי פחמן.
+  - ציטוט: „given the fact that the global construction industry is responsible for approximately 40% of carbon emissions into the atmosphere“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 5 · confirmed
+- **c10** ב-2021, לפי כלכליסט CTech, החברה שכנה באזור התעשייה בחולון, ושם מעבדת מו"פ ומפעל פיילוט.
+  - ציטוט: „The company is based in the industrial area of Holon, where it has an R&D laboratory as well as a pilot production plant.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 28 · confirmed
+- **c11** לפי תוכן שיווקי בהארץ מ-2025, מפעל הפיילוט של החברה, שהוא גם מרכז המו"פ, נמצא בחולון ומייצר אריחים לקירות פנים.
+  - ציטוט: „CRIATERRA's pilot production plant, which is also the R&D center, is located in Holon and produces tiles for interior walls.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 13 · confirmed
+- **c12** ב-2021 תיאר כלכליסט CTech את קריאטרה כסטארטאפ ישראלי בהובלת נשים שיוצר חומרי בנייה בני קיימא למבני משרדים ומגורים שאפשר למחזר ואף לעשות בהם שימוש חוזר.
+  - ציטוט: „The female-led Israeli startup, Criaterra Innovations, creates sustainable building materials to build office and residential buildings that can be recycled and later even reused.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 27 · confirmed
+- **c15** אלע מציגה את עצמה בפרופיל של Unreasonable Group כמעצבת תעשייתית ויזמית מונעת אימפקט בתחום עיצוב לקיימות.
+  - ציטוט: „I am an industrial designer and impact driven entrepreneur in the field of design for sustainability“
+  - [Unreasonable Group, פרופיל Adital Ela](https://unreasonablegroup.com/people/adital-ela) · שורה 7 · confirmed
+- **c14** לפי הבלוג, אלע מביאה 25 שנות ניסיון בתחום המחקר והפיתוח בצומת של קיימות, טכנולוגיה ועיצוב.
+  - ציטוט: „She brought her 25 years of deep experience in research and development in the cross section of sustainability, technology and design to create beautiful solutions.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 8 · confirmed
+- **c67** ב-2021 אמרה יו"ר החברה, דפנה ויינר, שהתעשייה בשלה לשיבוש ושיש הזדמנויות כלכליות וסביבתיות עצומות.
+  - ציטוט: „This industry is ready for disruption, and there are tremendous financial and environmental opportunities to do so.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 28 · confirmed
+- **c46** לפי תוכן שיווקי בהארץ, רוב חומרי הגלם של החברה מקומיים, ורבים מהם חומרים ממוחזרים מעבודות תשתית או ממחצבות.
+  - ציטוט: „Most of the raw materials used by the company are local, and many of them are reclaimed materials from infrastructure works or quarries.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 16 · confirmed
+- **c34** ב-2023 אמרה אלע ל-CTech שהחברה פועלת ליצור מוצרי בנייה רגנרטיביים דלי פחמן שמיוצרים בלי לחצות את נקודת הרתיחה של מים.
+  - ציטוט: „We are working to create fully regenerative, low-carbon building products that are produced without going beyond the boiling point of water.“
+  - [Calcalist CTech, CTalk עם המייסדת של Criaterra](https://www.calcalistech.com/ctechnews/article/bjpyejvin) · שורה 68 · confirmed
+- **c41** לפי אלע, תהליך הייצור מקטין פליטות תהליך לאפס כי הקרבונטים נשארים בחומרי הגלם ואינם משתחררים לאטמוספרה.
+  - ציטוט: „it reduces process emissions to zero by retaining the carbonates in the raw materials, rather than releasing them into the atmosphere.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 27 · confirmed
+- **c6** לפי רשות החדשנות, המוצרים המוזמנים מראש (פרקאסט) של קריאטרה, דלי פחמן וללא מלט, מבוססים על אבן מצטברת Bio-Geo בפטנט ויש להם חוזק של בטון ופי 6 בידוד.
+  - ציטוט: „Criaterra’s patented Bio-Geo Agglomerated Stone low carbon, cement-free precast products for construction have concrete strength and 6x the insulation“
+  - [רשות החדשנות, עמוד Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162) · שורה 16 · confirmed
+- **c8** לפי רשות החדשנות, הטכנולוגיה מאפשרת לייצר בלוקי בנייה מעגליים ומוצרי פרקאסט באנרגיה מתחדשת לחלוטין ובלי פליטות תהליך.
+  - ציטוט: „circular masonry blocks and precast products as carbon solution units that can be manufactured, using fully renewable energy with zero process emissions“
+  - [רשות החדשנות, עמוד Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162) · שורה 18 · confirmed
+- **c45** לפי Unreasonable Group, לחברה 4 פטנטים: הראשון אושר בארה"ב, באירופה ובישראל, ושלושה נמצאים בשלב PCT.
+  - ציטוט: „4 patents, 1st patent approved in USA, Europe and Israel, 3 in PCT stage“
+  - [Unreasonable Group, Criaterra](https://unreasonablegroup.com/ventures/criaterra) · שורה 9 · confirmed
+- **c63** ב-2021 דווח שהחברה טוענת שמוצריה ניתנים למחזור מלא.
+  - ציטוט: „Sustainability isn’t just a slogan for Criaterra, and it claims that its products are fully recyclable.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 32 · confirmed
+- **c68** לפי פרופיל Start-Up Nation Central, הטכנולוגיה מבטלת את הצורך בייצור בטמפרטורה גבוהה ומפחיתה את צריכת האנרגיה עד 90%.
+  - ציטוט: „eliminates the need for high-temperature manufacturing, reducing energy consumption by up to 90%“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 55 · confirmed
+- **c36** לפי תוכן שיווקי בהארץ, שיטת הייצור מפחיתה כ-90% מהאנרגיה הנדרשת בשלבי הייצור.
+  - ציטוט: „These tiles are produced at low temperatures using an innovative method that reduces approximately 90% of the energy required during the production stages.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 4 · confirmed
+- **c7** לפי רשות החדשנות, המוצרים מפחיתים שלושה מקורות פליטה: פליטות בעירה, פליטות תהליך ופליטות תפעוליות.
+  - ציטוט: „mitigating 3 emissions sources: combustion emissions, process emissions and operational emissions“
+  - [רשות החדשנות, עמוד Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162) · שורה 16 · confirmed
+- **c42** לפי אלע, בלוקי הבנייה של קריאטרה מבודדים פי שישה מבלוקי בטון.
+  - ציטוט: „Due to our unique material properties and product design, Criaterra masonry blocks are 6x more insulative than concrete blocks.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 16 · confirmed
+- **c38** ב-2021 דיווח כלכליסט CTech שחלק ממוצרי החברה מספקים עמידות תרמית גבוהה פי שישה מבטון ופי ארבעה מקרמיקה, ופולטים רק 20% מה-CO2 בתהליך הייצור.
+  - ציטוט: „some of which have six times more thermal resistance than concrete, four times more than ceramic, and emit only 20% of carbon dioxide in the production process“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 27 · confirmed
+- **c43** לפי תוכן שיווקי בהארץ, ל-EPD מאומת של האריחים יש טביעת רגל סביבתית מינימלית, והוא מזכה בנקודות בנייה ירוקה ועומד בתקני LEED.
+  - ציטוט: „The tiles' minimal environmental footprint, as reflected in their verified Environmental Product Declaration (EPD), awards green building points and meets compliance with the most advanced LEED standards.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 12 · confirmed
+- **c71** לפי תקציר של Unreasonable Group על כתבה מפברואר 2025, אחרי חמש שנות מחקר ופיתוח ובדיקות דגימות נרחבות, קריאטרה מציעה חומרי בנייה טבעיים בעלי חוזק מבני העומדים בתקני בנייה.
+  - ציטוט: „After five years of research and development and extensive sample testing, Criaterra offers eco-friendly, natural building materials that have structural strength and meet construction standards“
+  - [Unreasonable Group, Criaterra](https://unreasonablegroup.com/ventures/criaterra) · שורה 16 · confirmed
+- **c51** ב-2021 דווח שמוצרי החברה הותקנו במבני משרדים בישראל, בהם מבנים שתכננה קבוצת תדהר, ובעשרה סניפים של בנק הפועלים.
+  - ציטוט: „Its products are already installed in several office buildings in Israel, including in those designed by the Tidhar Group Ltd., and across 10 different Bank Hapoalim branches.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 28 · confirmed
+- **c52** לפי אלע, אריחים הותקנו בפרויקטים של תדהר ובחדר האוכל של מלון דן פנורמה בתל אביב.
+  - ציטוט: „we installed tiles in projects by Tidhar, in the dining room of the Dan Panorama Hotel in Tel Aviv“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 17 · confirmed
+- **c53** לפי אלע, אריחים הותקנו גם במרכז בריאות בלונדון, במלון אקולוגי ובבית קפה בהולנד, ובמרכז החדשנות של Sino Group בהונג קונג.
+  - ציטוט: „We also installed tiles in a wellness center in London, in an eco-hotel in the Netherlands, in a Dutch café, and in the innovation center of Sino Group, one of the largest construction companies in Hong Kong.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 17 · confirmed
+- **c4** לפי תוכן שיווקי בהארץ מפברואר 2025, החברה התקינה עד אז כמעט 200 פרויקטים שונים, בהם מבני תעשייה, מרכזים מסחריים, מלונות ומרכזי ספורט ופנאי.
+  - ציטוט: „To date, the company has installed nearly 200 different projects, including projects in industrial buildings, commercial centers, hotels, and sports and leisure centers.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 13 · confirmed
+- **c62** לפי אלע, גיוס מימון למו"פ בקטגוריית המוצרים של החברה היה אתגר, והיא התגברה עליו בעזרת שותפים, אימות מומחים ומענקים.
+  - ציטוט: „This development is a long-term project and securing financing for R&D in our product category has been a challenge.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 34 · confirmed
+- **c47** לפי תוכן שיווקי בהארץ, הטכנולוגיה נבחרה למימון מרשות החדשנות ומתוכנית Horizon של האיחוד האירופי.
+  - ציטוט: „This innovative technology was selected for funding from Israel Innovation Authority and the European Union's Horizon program.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 11 · confirmed
+- **c50** ב-2021 דווח שהחברה בתהליך השלמת סבב פרה-סיד של 4.6 מיליון דולר (4 מיליון אירו) מקרנות הון סיכון.
+  - ציטוט: „Criaterra is also in the process of completing a pre-seed financing round of $4.6 million (4 million euros) from venture capital firms.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 44 · confirmed
+- **c60** ב-2021 דווח שהחברה הייתה פיינליסטית בפרסי SBID International Design Awards 2021 בקטגוריית משטחים וגימורים על האריח נטול הפסולת שלה.
+  - ציטוט: „the company was featured as a finalist for the 2021 SBID International Design Awards in the Surfaces & Finishes category for its zero-waste tile“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 44 · confirmed
+- **c16** לפי Unreasonable Group, אדיטל אלע היא Unreasonable Fellow.
+  - ציטוט: „Adital is an Unreasonable Fellow. Adital was part of“
+  - [Unreasonable Group, פרופיל Adital Ela](https://unreasonablegroup.com/people/adital-ela) · שורה 5 · confirmed
+- **c17** לפי הפרופיל, אלע השתתפה בתוכנית Unreasonable Impact UK & Europe בין פברואר לאפריל 2022.
+  - ציטוט: „Unreasonable Impact UK & Europe 2022 (Feb - Apr)“
+  - [Unreasonable Group, פרופיל Adital Ela](https://unreasonablegroup.com/people/adital-ela) · שורה 6 · confirmed
+- **c66** לפי תוכן שיווקי בהארץ, מדינות באירופה הציבו מכסות פחמן לקבלנים, ובהולנד האכיפה מחמירה במיוחד וקבלנים רבים מתקשים לעמוד בהן.
+  - ציטוט: „In the Netherlands, for instance, enforcement is particularly strict, and many contractors are struggling to work within these quotas.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 5 · confirmed
+- **c57** לפי אלע, נחתם והושלם הסכם רישיון ומסחור ראשון לייצור ומכירת אריחי קריאטרה ב-4 מדינות באירופה.
+  - ציטוט: „Our first license and commercialization agreement has been signed and completed, for manufacturing and selling Criaterra tiles in 4 countries in Europe.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 36 · confirmed
+- **c55** לפי תוכן שיווקי בהארץ, החברה יצרה שותפות אירופית להקמת מפעל תעשייתי ברומניה בתפוקה של מיליון מ"ר בשנה.
+  - ציטוט: „The company has formed a European partnership to establish an industrial factory in Romania with a production capacity of one million square meters per year.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 13 · confirmed
+- **c56** לפי אותו תוכן, החברה מקימה מפעל חדש בישראל בתפוקה של 100 אלף מ"ר בשנה.
+  - ציטוט: „In addition, the company is establishing a new plant in Israel with a capacity of 100,000 square meters per year.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 13 · confirmed
+- **c54** ב-2025 אמרה אלע שהחברה מקימה כעת את קווי הייצור הראשונים בעולם לאריחי פנים שאינם נשרפים.
+  - ציטוט: „We are currently setting up the world's first production lines for unfired interior tiles“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 14 · confirmed
+- **c59** ב-2025 אמרה אלע שהקפיצה הבאה היא מעבר לייצור תעשייתי אוטומטי ולתפוקה גבוהה.
+  - ציטוט: „Our next big leap will be transitioning to automated industrial production and achieving high production capacity.“
+  - [הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025](https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000) · שורה 18 · confirmed
+- **c58** לפי פרופיל שעודכן בפברואר 2025, החברה תכננה להגיע לייצור בקנה מידה תעשייתי דרך קו ייצור ממומן במלואו ברבעון הראשון של 2026.
+  - ציטוט: „plans to reach industrial-scale production of its BioGeo Agglomerated Stone technology through a fully financed manufacturing line in Q1 2026“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 17 · confirmed
+- **c5** לפי דף הפרויקט של Unreasonable Group, לחברה יש מעל 150 פרויקטים מסחריים, וייצור ברישיון והרחבת הייצור נמצאים בעיצומם.
+  - ציטוט: „150+ commercial projects; licensed production and scale-up underway“
+  - [Unreasonable Group, Criaterra](https://unreasonablegroup.com/ventures/criaterra) · שורה 8 · confirmed
+- **c39** ב-2023 אמרה אלע ל-CTech שהמוצרים מיוצרים תוך חיסכון של 90% באנרגיה והפחתה של 86% בפליטות.
+  - ציטוט: „yet are produced while saving 90% more energy and [reducing] 86% of emissions.“
+  - [Calcalist CTech, CTalk עם המייסדת של Criaterra](https://www.calcalistech.com/ctechnews/article/bjpyejvin) · שורה 68 · confirmed
+- **c40** לפי אלע, תצהיר סביבתי למוצר (EPD) הראה שההשפעה על ההתחממות הגלובלית של המוצר הראשון נמוכה בשני שלישים ממוצרים מתחרים, אפילו באתר ייצור קטן.
+  - ציטוט: „proving that it is already two thirds lower than competing products, even at a small-scale production site.“
+  - [Times of Israel Blogs, Jennifer Laszlo Mizrahi](https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/) · שורה 22 · confirmed
+- **c23** ב-2021 דיווח כלכליסט CTech, בהסתמך על נתונים עדכניים, שכמעט שני שלישים מפליטות ה-CO2 נגרמים בעקיפין מבנייה.
+  - ציטוט: „According to recent data, nearly two-thirds of CO2 emissions are indirectly caused by construction.“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 32 · confirmed
+- **c64** בכתבת CTech מ-2021 צוטטה אלע באומרה שבשריפה חימר הופך למשהו דומה לאפר וולקני.
+  - ציטוט: „Clay would become something similar to volcanic ash“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 32 · confirmed
+- **c65** בפרסום החוזר באלגמיינר מ-2021 מיוחס הציטוט שבשריפה חימר הופך למשהו דומה לזכוכית, ושמינרלים אחרים הופכים לאפר, לוויינר ולא לאלע.
+  - ציטוט: „Clay would become something similar to glass,” said Weiner, while other minerals would simply turn to ash.“
+  - [Algemeiner, 15.10.2021](https://www.algemeiner.com/2021/10/15/eco-friendly-construction-how-one-israeli-startup-is-building-a-recyclable-future/) · שורה 8 · confirmed
+- **c48** ב-2021 דיווח כלכליסט CTech שהחברה קיבלה 2.3 מיליון דולר (2 מיליון אירו) במימון לא מדלל או מענקים מתוכנית Horizon Europe של הנציבות האירופית.
+  - ציטוט: „Currently, Criaterra has received $2.3 million (2 million euros) in non-dilutive or grant funding from the European Commission’s Horizon Europe program“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 39 · confirmed
+- **c49** לפי פרופיל Start-Up Nation Central, במרץ 2020 נרשם מימון לא מניבני של 2.77 מיליון דולר מהנציבות האירופית ורשות החדשנות.
+  - ציטוט: „Mar 2020 | nonequity | $2.77M | European Commission, Israel Innovation Authority“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · שורה 82 · confirmed
+- **c69** ב-2021 דווח שהחברה מקווה לפתוח מפעל תעשייתי באירופה ב-2022.
+  - ציטוט: „the company hopes to open an industrial plant in Europe in 2022“
+  - [Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future](https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html) · שורה 28 · confirmed
+- **c-aud-20261128-3** Start-Up Nation Central (פברואר 2025): 1–10 עובדים
+  - ציטוט: „Criaterra Innovations operates with 1–10 employees“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** רשות החדשנות: 20 עובדים
+  - ציטוט: „No. of Employees“
+  - [Israel Innovation Authority, winner page Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** לפי הרשות, אפשר לייצר כך בלוקי בנייה ומוצרים טרומיים (יצוקים מראש) באנרגיה מתחדשת לחלוטין.
+  - ציטוט: „circular masonry blocks and precast products as carbon solution units“
+  - [Israel Innovation Authority, winner page Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** Start-Up Nation Central (פברואר 2025): 1–10 עובדים
+  - ציטוט: „Criaterra Innovations operates with 1–10 employees“
+  - [Start-Up Nation Central, פרופיל Criaterra Innovations](https://finder.startupnationcentral.org/company_page/criaterra-innovations) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** רשות החדשנות: 20 עובדים
+  - ציטוט: „No. of Employees“
+  - [Israel Innovation Authority, winner page Criaterra Innovations Ltd](https://innovationisrael.org.il/en/importWinner/515256162/) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** Times of Israel Blogs, Jennifer Laszlo Mizrahi · press · https://blogs.timesofisrael.com/criaterra-delivers-beautiful-solutions-to-help-protect-our-planet/
+- **src2** הארץ (תוכן שיווקי של Haaretz Labels), 16.2.2025 · press · https://www.haaretz.com/haaretz-labels/innovation0125/2025-02-16/ty-article-labels/criaterra-sustainable-innovation-in-construction-technology-inspired-by-nature/00000195-0e0b-d00a-adfd-6edfd7310000
+- **src3** Start-Up Nation Central, פרופיל Criaterra Innovations · organisation · https://finder.startupnationcentral.org/company_page/criaterra-innovations
+- **src4** Calcalist CTech, Eco-friendly construction: how one startup is building a recyclable future · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3919838,00.html
+- **src5** Calcalist CTech, CTalk עם המייסדת של Criaterra · press · https://www.calcalistech.com/ctechnews/article/bjpyejvin
+- **src6** Unreasonable Group, פרופיל Adital Ela · organisation · https://unreasonablegroup.com/people/adital-ela
+- **src7** רשות החדשנות, עמוד Criaterra Innovations Ltd · official · https://innovationisrael.org.il/en/importWinner/515256162
+- **src8** Unreasonable Group, Criaterra · organisation · https://unreasonablegroup.com/ventures/criaterra
+- **src9** Algemeiner, 15.10.2021 · press · https://www.algemeiner.com/2021/10/15/eco-friendly-construction-how-one-israeli-startup-is-building-a-recyclable-future/
+- **src9003** Israel Innovation Authority, winner page Criaterra Innovations Ltd · official · https://innovationisrael.org.il/en/importWinner/515256162/
+
+## תמונות (0)
+
+
+## סרטונים (5)
+
+- **m1** אדיטל אלע, מייסדת קריאטרה, מדברת עם CTech של כלכליסט בפרסי האקלים הישראליים על ייצור חומרי בנייה בצורה בת-קיימא יותר, ועל המלט כחומר בנייה. · https://www.youtube.com/watch?v=RZ2fNgBwjOY · CTech by Calcalist
+- **m2** ביקור מצולם בסדנה של קריאטרה, כתבת וידאו של Xnet. · https://www.youtube.com/watch?v=8u5nRVe6LAs · Adital Ela
+- **m3** ראיון בפודקאסט Climate Cowboys עם אדיטל אלע, מעצבת תעשייתית ומייסדת קריאטרה, על חומרי בנייה מאדמה, מדע מודרני ומסורת. · https://www.youtube.com/watch?v=6mLTrEWg4es · Climate Cowboys
+- **m4** סרט של הארגון על עצמו: קריאטרה מציגה חומרי בנייה ירוקים בחוזק של בטון ובידוד תרמי גבוה פי שישה. · https://www.youtube.com/watch?v=Sf36Q_LONPM · Adital Ela
+- **m5** סרט של הארגון על עצמו: מבט פואטי על יצירת אריחים טבעיים מאדמה וסיבים טבעיים בטכנולוגיה בת-קיימא חדשנית. · https://www.youtube.com/watch?v=MudCtWCAvuc · Adital Ela
+
+## מחלוקות (7)
+
+- בכמה פרויקטים הותקנו המוצרים?
+  - פרופיל Start-Up Nation Central מ-2025: ביותר מ-150 פרויקטים ‹c3›
+  - תוכן שיווקי בהארץ מפברואר 2025: כמעט 200 פרויקטים ‹c4›
+  - Unreasonable Group: מעל 150 פרויקטים מסחריים ‹c5›
+- בכמה מפחיתים המוצרים את הפליטות?
+  - כלכליסט CTech ב-2021: המוצרים פולטים רק 20% מה-CO2 בייצור ‹c38›
+  - אלע ל-CTech ב-2023: הפחתה של 86% בפליטות ‹c39›
+  - אלע, לפי EPD: השפעה על ההתחממות נמוכה בשני שלישים ממוצרים מתחרים ‹c40›
+- איזה חלק מפליטות ה-CO2 העולמיות קשור לבנייה?
+  - תוכן שיווקי בהארץ: כ-40% מפליטות הפחמן ‹c22›
+  - כלכליסט CTech ב-2021: כמעט שני שלישים, בעקיפין ‹c23›
+  - אלע בבלוג: כ-40% מפליטות ה-CO2 ‹c24›
+- מה קורה לחימר בשריפה, ומי אמר זאת?
+  - CTech ב-2021, בשם אלע: החימר הופך למשהו דומה לאפר וולקני ‹c64›
+  - אלגמיינר ב-2021, בשם ויינר: החימר הופך לדבר דומה לזכוכית, ומינרלים אחרים לאפר ‹c65›
+- כמה מימון לא מדלל התקבל מאירופה?
+  - כלכליסט CTech ב-2021: 2.3 מיליון דולר (2 מיליון אירו) במימון לא מדלל או במענקים מתוכנית Horizon Europe של הנציבות האירופית. ‹c48›
+  - Start-Up Nation Central: 2.77 מיליון דולר במרץ 2020, מהנציבות האירופית ומרשות החדשנות ‹c49›
+- כמה עובדים יש בקריאטרה?
+  - Start-Up Nation Central (פברואר 2025): 1–10 עובדים ‹c-aud-20261128-3›
+  - רשות החדשנות: 20 עובדים ‹c-aud-20261128-4›
+- כמה עובדים יש בקריאטרה?
+  - Start-Up Nation Central (פברואר 2025): 1–10 עובדים ‹c-aud-20261128-1›
+  - רשות החדשנות: 20 עובדים ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא ידוע אם המפעל באירופה, שהחברה קיוותה לפתוח ב-2022, אכן נפתח
+- לא ידוע אם קו הייצור התעשייתי שתוכנן לרבעון הראשון של 2026 אכן פועל
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.utopiafest.org.il/fest2014/en/?p=832
+- מחלוקת שנרשמה במחקר: ההגדרה "מינרלים ממוחזרים" לא הופיעה במקורות שמצאתי. הם מדברים על חימר, חול ונסורת בשילוב סיבים צמחיים, ועל 77% חומרי גלם ממוחזרים (upcycled). צריך לאמת את זה.
+- מחלוקת שנרשמה במחקר: נתוני הפחתת האנרגיה (90%) והפחמן (כ-80%) הם של החברה ולא נבדקו באופן עצמאי.
+- מחלוקת שנרשמה במחקר: לא מצאתי מקור שמציין במפורש שאדיטל אלע יהודייה או ישראלית. היא מרצה ישראלית ומקימת חברה ישראלית, אבל כדאי לחפש ביוגרפיה שמציינת זאת.
+- מחלוקת שנרשמה במחקר: בחלק מהפרופילים משתמשים בלשון זכר לגבי אלע, ולכן יש לבדוק את הכתיב מול האתר של החברה.
+- מחלוקת שנרשמה במחקר: לא מצאתי עדיין מקור ראשוני לתוצאות בפועל, כמו מכירות או היקף התקנות. הידוע הוא מענקים של יותר מ-2 מיליון אירו והתקנות במספר בניינים.

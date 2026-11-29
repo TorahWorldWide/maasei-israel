@@ -1,0 +1,290 @@
+# דף מידע: תרגום השבעים – התורה ביוונית
+
+`septuagint-greek-torah-alexandria` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c6** לפי EBSCO, התרגום הראשון של המקרא ליוונית הקוינית נועד לשרת קרוב למיליון יהודים במצרים, בעיקר באלכסנדריה, שכבר לא יכלו לקרוא עברית.
+  - ציטוט: „The first translation of the Bible into vernacular, or koine, Greek was to serve nearly one million Jews living in Egypt, primarily in Alexandria, who could no longer read Hebrew.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 20 · confirmed
+- **c4** לפי Livius.org, רוב יהודי מצרים דיברו יוונית ולא עברית או ארמית, והיו זקוקים לתרגום של התנ"ך.
+  - ציטוט: „Most of them spoke Greek, not Hebrew or Aramaic, and were in need of a translation of the Bible.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 3 · confirmed
+- **c3** לפי Livius.org, תרגום השבעים הוא תרגום יווני של התנ"ך היהודי שנעשה במאה ה-3 לפנה"ס עבור היהודים החיים בתפוצות.
+  - ציטוט: „Septuagint: Greek translation of the Jewish Bible, made in the third century BCE for the Jews living in the Diaspora.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 1 · confirmed
+- **c47** לפי ספריית פוזן, תרגום השבעים הוא התרגום המקראי הקדום ביותר הידוע, תחילה של החומש ואחר כך של כל המקרא העברי.
+  - ציטוט: „The Septuagint (abbreviated LXX), the Greek translation of the Hebrew Bible, is the earliest known biblical translation, first of the Pentateuch and later of the entire Hebrew Bible.“
+  - [Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint](https://www.posenlibrary.com/node/11672) · שורה 2 · confirmed
+- **c48** לפי ספריית פוזן, תרגום השבעים שימש טקסט קדוש לקהילה היהודית דוברת היוונית במצרים ההלניסטית, ובהמשך נדחה בידי היהודים לאחר שאומץ בנצרות.
+  - ציטוט: „served as the sacred text of the Greek-speaking Jewish community of Hellenistic Egypt. As it came to be accepted by Christian communities in the early centuries of the Christian era, it subsequently fell out of favor among Jews.“
+  - [Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint](https://www.posenlibrary.com/node/11672) · שורה 2 · confirmed
+- **c41** לפי EBSCO, בציטוטים מהברית הישנה בברית החדשה נעשה בתרגום השבעים שימוש רב יותר מבכל גרסה עברית אחרת.
+  - ציטוט: „A careful examination of New Testament citations of Old Testament verses shows that statistically, the Septuagint was used more by early Christians than any other Hebrew version.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 26 · confirmed
+- **c35** לפי Livius.org, אין סיבה לפקפק בכך שהמקרא העברי תורגם בחצי הראשון של המאה ה-3 לפנה"ס.
+  - ציטוט: „On the other hand, there is no reason to doubt that the Jewish Bible was translated in the first half of the third century BCE.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 5 · confirmed
+- **c9** לפי ספר של הוצאת קיימברידג', שכירי חרב יהודים הועסקו במצרים אולי כבר במאה ה-7 ובוודאות במאה ה-6 לפנה"ס.
+  - ציטוט: „Jewish mercenaries were employed there perhaps as early as the seventh, certainly in the sixth century b.c.e.“
+  - [Cambridge University Press, קטע מספר על התרגום (ISBN 9780521854955)](https://assets.cambridge.org/97805218/54955/excerpt/9780521854955_excerpt.pdf) · שורה 10 · confirmed
+- **c10** לפי ספר של הוצאת קיימברידג', מספרים כי הובאו למצרים יותר ממאה אלף שבויים מפלשתינה, ומהם כשלושים אלף ישבו במבצרים או ביישובים צבאיים.
+  - ציטוט: „We are told that their numbers amounted to more than one hundred thousand, of whom about thirty thousand are said to have been stationed in fortresses or military settlements.“
+  - [Cambridge University Press, קטע מספר על התרגום (ISBN 9780521854955)](https://assets.cambridge.org/97805218/54955/excerpt/9780521854955_excerpt.pdf) · שורה 14 · confirmed
+- **c8** לפי ספרם של ואסרשטיין, המתיישבים היהודים הראשונים באלכסנדריה למדו במהרה לדבר יוונית ושכחו עברית.
+  - ציטוט: „Although the earliest Jewish settlers in Alexandria no doubt brought with them their Aramaic speech and some degree of familiarity with Hebrew at least as a literary and liturgical language, they soon learned to speak Greek and forgot Hebrew.“
+  - [Cambridge University Press, קטע מספר על התרגום (ISBN 9780521854955)](https://assets.cambridge.org/97805218/54955/excerpt/9780521854955_excerpt.pdf) · שורה 20 · confirmed
+- **c5** לפי פילון, מחבר יהודי מראשית המאה הראשונה לספירה, חיו במצרים כמיליון יהודים.
+  - ציטוט: „According to Philo, a Jewish author from the early first century CE, about a million Jews were living in Egypt.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 3 · confirmed
+- **c7** לפי ההיסטוריונים ואסרשטיין, יהודי מצרים חשו מוקדם צורך לתרגם ליוונית, שפת חיי היומיום שלהם, לפחות את חלקי הכתבים שנקראו בבתי הכנסת.
+  - ציטוט: „Thus, it is not surprising that the Jews of Egypt early felt the need to translate into Greek, the language of their daily life, at least those portions of their scriptures that were read as part of the service in their synagogues.“
+  - [Cambridge University Press, קטע מספר על התרגום (ISBN 9780521854955)](https://assets.cambridge.org/97805218/54955/excerpt/9780521854955_excerpt.pdf) · שורה 18 · confirmed
+- **c1** מכתב אריסטיאס הוא מקור קדום שמפרט כיצד תורגמה התורה ליוונית, ומכאן נוצרה הגרסה הידועה בשם תרגום השבעים.
+  - ציטוט: „The Letter of Aristeas is an ancient source which details the process by which the Torah was translated into Greek, producing the version known as the Septuagint.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 3 · confirmed
+- **c62** לפי ספריית פוזן, מחבר מכתב אריסטיאס טוען שהוא פקיד לא יהודי בחצר תלמי השני פילדלפוס (שלט 285–246 לפנה"ס).
+  - ציטוט: „claiming to be a non-Jewish official in the court of King Ptolemy II Philadelphus (r. 285–246 BCE)“
+  - [Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint](https://www.posenlibrary.com/node/11672) · שורה 3 · confirmed
+- **c2** לפי מרכז COJS, מכתב אריסטיאס חובר בהכרח בידי יהודי אלכסנדרוני, בין 170 ל-100 לפנה"ס.
+  - ציטוט: „Aristeas must have been composed by an Alexandrinian Jew, between 170 and 100 B.C.E.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 3 · confirmed
+- **c11** לפי מכתב אריסטיאס, כפי ש-Livius.org מדווח, המלך תלמי השני פילדלפוס רצה להקים ספרייה שתכיל את כל ספרי העולם.
+  - ציטוט: „King Ptolemy II Philadelphus (282-246) wanted to build a library that contained all the books in the world.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 4 · confirmed
+- **c12** לפי מכתב אריסטיאס, דמטריוס מפאלרון השיב למלך שבספרייה יש למעלה מ-200 אלף ספרים, ושבכוונתו להגיע בקרוב ל-500 אלף.
+  - ציטוט: „Over two hundred thousand, O King. I shall take urgent steps to increase in a short time the total to five hundred thousand.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 6 · confirmed
+- **c13** לפי מכתב אריסטיאס, דמטריוס דיווח למלך שספרי תורת היהודים חסרים בספרייה, והם כתובים באותיות ובשפה עבריות.
+  - ציטוט: „Scrolls of the Law of the Jews, together with a few others, are missing (from the library), for these (works) are written in Hebrew characters and language.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 11 · confirmed
+- **c14** לפי מכתב אריסטיאס, דמטריוס הציע לכתוב לכהן הגדול בירושלים ולבקש ממנו לשלוח אנשים מנוסים ובעלי חיים למופת.
+  - ציטוט: „If you approve, O King, a letter shall be written to the high priest at Jerusalem, asking him to dispatch men of the most exemplary lives and mature experience“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 12 · confirmed
+- **c16** לפי מכתב אריסטיאס, תלמי כתב לאלעזר שהחליט לתרגם את התורה מהעברית ליוונית כדי להוסיף את הספרים לספרייתו המלכותית.
+  - ציטוט: „I have determined that your law shall be translated from the Hebrew tongue which is in use amongst you into the Greek language, that these books may be added to the other royal books in my library.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 119 · confirmed
+- **c15** לפי מכתב אריסטיאס, במכתב תלמי לאלעזר נאמר שהמלך שחרר יותר ממאה אלף שבויים ושילם לשובים מחיר בכסף.
+  - ציטוט: „We have freed more than a hundred thousand prisoners, paying to their captors the price in silver proportionate to their rank.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 17 · confirmed
+- **c18** לפי Livius.org, על פי המכתב דמטריוס שלח לאלעזר, הכהן הגדול בירושלים, וביקש שישלח שבעים ושניים מתרגמים, שישה מכל שבט.
+  - ציטוט: „Consequently, he sent a letter to Eleazar, the high priest at Jerusalem, asking him to send seventy-two translators, six from every tribe.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 4 · confirmed
+- **c17** לפי מכתב אריסטיאס, אלעזר כתב שבפני כל העם נבחרו זקנים, שישה מכל שבט, ונשלחו עם התורה.
+  - ציטוט: „In the presence of the whole assembly we selected elders, honorable men and true, six from each tribe, whom we have sent with the Law in their possession.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 25 · confirmed
+- **c19** לפי מכתב אריסטיאס, כשהמלך ראה את מגילות התורה הוא הודה למתרגמים, לשולחם ובעיקר לאלוהים.
+  - ציטוט: „I offer to you my thanks, gentlemen, and to him who sent you even more, and most of all to the God whose oracles these are.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 30 · confirmed
+- **c20** לפי מכתב אריסטיאס, דמטריוס אסף את המתרגמים בבית יפהפה ושקט על שפת הים באי פארוס, וקרא להם לבצע את התרגום.
+  - ציטוט: „There he assembled them in a house, which had been built upon the sea-shore, of great beauty and in a secluded situation, and invited them to carry out the work of translation“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 149 · confirmed
+- **c21** לפי מכתב אריסטיאס, המתרגמים השוו גרסאות והגיעו להסכמה על כל פרט.
+  - ציטוט: „They set to completing their several tasks, reaching agreement among themselves on each by comparing versions.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 40 · confirmed
+- **c22** לפי מכתב אריסטיאס, התרגום הושלם בשבעים ושניים ימים.
+  - ציטוט: „The outcome was such that in seventy-two days the business of translation was completed, just as if such a result was achieved by some deliberate design.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 45 · confirmed
+- **c57** לפי TheTorah.com, במכתב אריסטיאס איכות כתבי היד הקודמים והתרגום המתוכנן תלויים בקשר למלך, שדורש ומבטיח ספרים באיכות הגבוהה ביותר.
+  - ציטוט: „the lack of quality of earlier manuscripts and the planned translation are dependent on the connection to the king“
+  - [TheTorah.com, מאמר על מכתב אריסטיאס](https://www.thetorah.com/article/letter-of-aristeas-the-lxx-translation-universalized-the-torahs-wisdom) · שורה 77 · confirmed
+- **c23** לפי מכתב אריסטיאס, דמטריוס אסף את קהל היהודים וקרא באוזניהם את התרגום בנוכחות המתרגמים.
+  - ציטוט: „Demetrius assembled the company of the Jews in the place where the task of the translation had been finished, and read it to all“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 46 · confirmed
+- **c24** לפי מכתב אריסטיאס, הכהנים והזקנים הכריזו שהתרגום נעשה כראוי ובדיוק, ושאין לשנותו.
+  - ציטוט: „Since this version has been made rightly and reverently, and in every respect accurately, it is good that this should remain exactly so, and that there should be no revision.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 48 · confirmed
+- **c25** לפי מכתב אריסטיאס, הוטל קלון על כל מי שישנה את התרגום בהוספה, בשינוי או בגריעה.
+  - ציטוט: „they commanded that a curse should be laid, as was their custom, on anyone who should alter the version by any addition or change“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 49 · confirmed
+- **c26** לפי מכתב אריסטיאס, המלך העניק לכל מתרגם שלוש גלימות, שני טלנטים של זהב, גביע ורהיטי חדר אוכל.
+  - ציטוט: „presenting to each one three robes of the finest materials, two talents of gold, a cup worth a talent, and complete furnishing for a dining room.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 53 · confirmed
+- **c53** לפי מסכת סופרים, תלמי המלך כינס שבעים ושניים זקנים והושיב אותם בשבעים ושניים חדרים נפרדים בלי לגלות את הסיבה.
+  - ציטוט: „It also happened that King Ptolemy assembled seventy-two elders and placed them in seventy-two [separate] rooms without telling them the reason for which he had assembled them.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 162 · confirmed
+- **c54** לפי מסכת מגילה בתרגום, כל הזקנים לא רק תרגמו נכון אלא גם הכניסו את אותם שינויים בטקסט המתורגם.
+  - ציטוט: „Not only did they all translate the text correctly, they all introduced the same changes into the translated text.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 215 · confirmed
+- **c55** לפי התלמוד הירושלמי, חכמים בדקו ומצאו שהתורה יכולה להיות מתורגמת כראוי רק ליוונית.
+  - ציטוט: „They investigated and found that the Torah may be correctly translated only into Greek.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 219 · confirmed
+- **c63** לפי מדרש בראשית רבה, בר קפרא אמר שדברי תורה ייאמרו בלשון יפת באוהלי שם.
+  - ציטוט: „Bar Kappara said: The words of the Torah will be said in the Greek language in the tents of Shem.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 21 · confirmed
+- **c51** לפי מסכת ספר תורה, שבעים זקנים כתבו את התורה ליוונית לתלמי המלך, והיום היה קשה לישראל כיום עשיית העגל.
+  - ציטוט: „Seventy Elders wrote the Torah for king Ptolemy in Greek, and that day was as ominous for Israel as the day on which the Golden Calf was made, since the Torah could not be adequately translated.“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 45 · confirmed
+- **c52** לפי השולחן ערוך, בשמונה בטבת נכתבה התורה יוונית בימי תלמי המלך והיה חושך בעולם שלושה ימים.
+  - ציטוט: „בשמונה בטבת נכתבה התורה יונית בימי תלמי המלך והיה חושך בעולם שלשה ימים“
+  - [Sefaria, דף מקורות על חשיבות התרגום](https://sefaria.org/sheets/616620) · שורה 57 · confirmed
+- **c56** לפי TheTorah.com, התהליך הארצי שמתואר במכתב אריסטיאס נבדל מאירועי התרגום הניסיים בסיפור התלמודי ובפילון.
+  - ציטוט: „The rather mundane process of translation described in the Letter of Aristeas can be contrasted with the miraculous translation events we saw in the Talmudic story above“
+  - [TheTorah.com, מאמר על מכתב אריסטיאס](https://www.thetorah.com/article/letter-of-aristeas-the-lxx-translation-universalized-the-torahs-wisdom) · שורה 28 · confirmed
+- **c38** לפי Livius.org, הייתה תרגום יחיד של התורה, אך כמעט מיד התחילו מעתיקים לבצע בו שינויים.
+  - ציטוט: „There was one single translation of the Law, but almost immediately, copyists started to make alterations.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 13 · confirmed
+- **c39** לפי Livius.org, שני החלקים האחרים של התנ"ך, נביאים וכתובים, תורגמו על ידי אנשים שונים במאה ה-2.
+  - ציטוט: „The other two parts of the Jewish Bible, Prophets and Scriptures, were translated by various people in the second century.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 13 · confirmed
+- **c60** לפי EBSCO, עבודת התרגום הושלמה לפני שהקנון העברי כולו נקבע סופית.
+  - ציטוט: „The work was complete before the Hebrew canon as a whole had been finally set.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 22 · confirmed
+- **c42** לפי EBSCO, יהודים דוברי יוונית כמו פילון האלכסנדרוני ראו בתרגום השבעים הכרחי.
+  - ציטוט: „Greek-speaking Jews such as Philo of Alexandria (c. 20 B.C.E.-c. 45 C.E.) found it indispensable.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 23 · confirmed
+- **c40** לפי EBSCO, אחת ממטרות התרגום הייתה כנראה אפולוגטית ותעמולתית: לשכנע שליהודים ספרות המתחרה בחכמת היוונים.
+  - ציטוט: „One of the purposes for translating the Old Testament into Greek seems to have been an apologetic, propagandistic one, to convince the world that Jews possessed a literature rivaling the wisdom of the Greeks.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 26 · confirmed
+- **c46** לפי EBSCO, תרגום השבעים שונה מהנוסח העברי בסדר הספרים ובהבדלי נוסח, במיוחד באיוב, שמואל א' וירמיהו.
+  - ציטוט: „The Septuagint differs considerably from the Hebrew text both in the order of the books and also in textual differences within them, especially in Job, 1 Samuel, and Jeremiah.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 24 · confirmed
+- **c61** לפי מאמר ב-BAS, מהשוואת כל הראיות הקדומות עולות שתי מסורות עיקריות של הטקסט המקראי: הטקסט המסורתי ותרגום השבעים.
+  - ציטוט: „But apart from minor variations among ancient manuscripts, when all the evidence from antiquity is compared, two important traditions of the biblical text emerge.“
+  - [Biblical Archaeology Society, על התרגום ועל תלמי](https://library.biblicalarchaeology.org/?p=69870) · שורה 5 · confirmed
+- **c45** לפי EBSCO, תרגום המקרא ליוונית יצר תקדים לתרגומים נוספים ככל שהנצרות התפשטה.
+  - ציטוט: „Furthermore, translation of the Old Testament into Greek set a precedent for all further translations so that as Christianity spread“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 63 · confirmed
+- **c44** לפי EBSCO, אוריגנס (כ-235 לספירה) היה הנוצרי הראשון שהתעניין בבדיקת נוסח תרגום השבעים בהשוואה לעברית.
+  - ציטוט: „Origen (c. 185-c. 254 C.E.), in his work the Hexapla (c. 235 C.E.), was the first Christian to take an interest in checking the Septuagint text“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 61 · confirmed
+- **c59** לפי Livius.org, ה"הקסאפלה" של אוריגנס, מהדורה ביקורתית בשש עמודות, הכילה 6,000 עמודים ב-50 כרכים ואבדה.
+  - ציטוט: „The Hexapla had 6,000 pages in 50 volumes, and is now lost.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 19 · confirmed
+- **c43** לפי EBSCO, היהדות הדירה את תרגום השבעים בגלל אימוצו בנצרות, והוא הוחלף בשלושה תרגומים יווניים חדשים במאה ה-2 לספירה.
+  - ציטוט: „Generally renounced by Judaism because of its Christian adoption, the Septuagint was replaced by three new Greek translations in the second century C.E.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 23 · confirmed
+- **c30** לפי Livius.org, סיפור מכתב אריסטיאס הוא בבירור אגדה, ופרטים היסטוריים בו אינם מדויקים.
+  - ציטוט: „This is clearly a legend. Several details are historically inaccurate.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 5 · confirmed
+- **c31** לפי Livius.org, דמטריוס מפאלרון לא היה מעורב בהקמת ספריית אלכסנדריה המפורסמת.
+  - ציטוט: „Demetrius of Phalerum was not involved in the establishment of the famous Alexandrian library.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · שורה 5 · confirmed
+- **c32** לפי הערת שוליים של COJS, דמטריוס מפאלרון שירת את תלמי הראשון ומת בסביבות 283 לפנה"ס, ולכן לא יכול היה לשרת את תלמי השני.
+  - ציטוט: „Demetrius of Phalerum served Ptolemy I Soter and died c. 283 B.C.E. He could not, therefore have served Ptolemy II Philopater (283-246 B.C.E.)“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 57 · confirmed
+- **c33** לפי הערת שוליים של COJS, תלמי השני פילדלפוס הובס בידי אנטיגונוס גונאטס בקרב הים בקוס (כ-254 לפנה"ס), בניגוד לניצחון שמזכיר מכתב אריסטיאס.
+  - ציטוט: „Ptolemy II Philadelphus was defeated by Antigonus Gonatas, king of Macedonia (ruled ca. 277-239 B.C.E.) at the naval battle of Cos (ca. 254 B.C.E.).“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 68 · confirmed
+- **c34** לפי הערת שוליים של COJS, מחבר המכתב ללא ספק מגזים במעמד היהודים ובדאגת תלמי להם.
+  - ציטוט: „The author no doubt exaggerates the status of the Jews and the concern of Ptolemy for them.“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · שורה 63 · confirmed
+- **c28** לפי EBSCO, הסיפור הרומנטי מרמז על שיתוף פעולה מהיר וללא דופי, אך במציאות התרגומים נעשו בהדרגה בידי מלומדים שונים בין 250 ל-130 לפנה"ס.
+  - ציטוט: „While the romanticized narrative suggests a swift and flawless collaboration, the reality involved piecemeal translations completed by various scholars between 250 and 130 BCE.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 3 · confirmed
+- **c29** לפי EBSCO, התרגומים נעשו בהדרגה בידי מלומדים רבים בבתי כנסת שונים, בכל פעם שנדרשו חלקים מהמקרא בשפת העם.
+  - ציטוט: „Actually, the translations were made piecemeal between 250 and 130 B.C.E. by many scholars in various synagogues whenever and wherever portions of the Old Testament were needed in the vernacular.“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 22 · confirmed
+- **c37** לפי מאמר ב-BAS, המחקר הלקסיקלי מצביע על סביבה מצרית, מה שסותר את הטענות במכתב אריסטיאס שזקני ירושלים הכינו את התרגום.
+  - ציטוט: „On the other hand, the environment Lee established is also decidedly Egyptian—and this goes against the numerous statements in the Letter of Aristeas that elders from Jerusalem were responsible for the preparation of the translation itself.“
+  - [Biblical Archaeology Society, על התרגום ועל תלמי](https://library.biblicalarchaeology.org/?p=69870) · שורה 39 · confirmed
+- **c50** לפי ספריית פוזן, חוקרים מתווכחים על ההיסטוריות של האגדה, וייתכן שמקור התרגום בקהילה היהודית דוברת היוונית של אלכסנדריה.
+  - ציטוט: „Scholars debate the historicity of the legend surrounding the translation of the Septuagint“
+  - [Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint](https://www.posenlibrary.com/node/11672) · שורה 4 · confirmed
+- **c27** לפי EBSCO, מכתב אריסטיאס (כ-150 לפנה"ס) מספר שתלמי פילדלפוס סידר ששבעים ושניים יהודים יתרגמו את החומש ליוונית לספרייתו.
+  - ציטוט: „The pseudepigraphic Letter of Aristeas (c. 150 B.C.E.) relates that Ptolemy Philadelphus arranged to have seventy-two Jews translate the Pentateuch into Greek for his royal library“
+  - [EBSCO Research Starters, Commissioning of the Septuagint](https://www.ebsco.com/research-starters/history/commissioning-septuagint) · שורה 21 · confirmed
+- **c49** לפי ספריית פוזן, אגדות על התרגום הופיעו כבר באמצע המאה ה-2 לפנה"ס במכתב אריסטיאס.
+  - ציטוט: „Legends of its translation circulated as early as the mid-second century BCE in the pseudepigraphic Letter of Aristeas“
+  - [Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint](https://www.posenlibrary.com/node/11672) · שורה 3 · confirmed
+- **c58** לפי ספריית סֵפֵריָה, מכתב אריסטיאס הוא סיפור יצירת תרגום התורה ליוונית בידי שבעים חכמים, שחובר במאה ה-2 לפנה"ס.
+  - ציטוט: „סיפור יצירת תרגום התורה ליוונית על ידי שבעים חכמים. חובר במאה ה-2 לפני הספירה.“
+  - [Sefaria, Letter of Aristeas (טקסט המקור, תרגום לאנגלית)](https://www.sefaria.org/Letter_of_Aristeas?lang=en) · שורה 311 · confirmed
+- **c36** לפי מאמר ב-BAS, הראיות אינן מאפשרות תיארוך מדויק של תרגום השבעים, אך תאריך כבר בימי תלמי השני נשאר אפשרי.
+  - ציטוט: „None of this evidence allows for an exact dating of the Septuagint. A date as early as the reign of Ptolemy II does remain possible, however.“
+  - [Biblical Archaeology Society, על התרגום ועל תלמי](https://library.biblicalarchaeology.org/?p=69870) · שורה 39 · confirmed
+- **c-aud-20261128-1** לפי המכתב, תלמי ביקש מאלעזר, הכהן הגדול בירושלים, לבחור זקנים בעלי חיים למופת שבקיאים בתורה ומסוגלים לתרגם אותה, שישה מכל שבט.
+  - ציטוט: „selecting elders of exemplary lives, with experience of the Law and ability to translate it, six from each tribe“
+  - [Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated](https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Livius.org: התורה במחצית הראשונה של המאה ה-3 לפנה"ס, ונביאים וכתובים בידי אנשים שונים במאה ה-2
+  - ציטוט: „The other two parts of the Jewish Bible, Prophets and Scriptures, were translated by various people in the second century.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי Livius.org, תרגום השבעים של התורה נעשה במאה ה-3 לפנה"ס עבור היהודים שחיו בתפוצות, ושאר חלקי התנ"ך תורגמו במאה ה-2.
+  - ציטוט: „The other two parts of the Jewish Bible, Prophets and Scriptures, were translated by various people in the second century.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** Livius.org: ‏6,000 עמודים ב-50 כרכים
+  - ציטוט: „The Hexapla had 6,000 pages in 50 volumes, and is now lost.“
+  - [Livius.org, Septuagint](https://www.livius.org/sources/about/septuagint/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה הקתולית: סוויט העריך 3,250 דפים (6,500 עמודים), ונסטלה העריך קרוב ל-6,000 דפים
+  - ציטוט: „Swete estimated 3250 leaves, or 6500 pages, but Nestle considers 6000 leaves not far beyond the number.“
+  - [Catholic Encyclopedia (New Advent), Hexapla](https://www.newadvent.org/cathen/07316a.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** מפעל השבעים של גטינגן: מונפוקון הניח שהחיבור כלל יותר מ-50 כרכים ענקיים
+  - ציטוט: „Bernard de Montfaucon assumed that the whole work comprised more than 50 huge volumes and was never copied.“
+  - [Göttingen Academy, Septuaginta-Unternehmen blog, The Hexapla of Psalms](https://septuaginta.uni-goettingen.de/blog/the-hexapla-of-psalms) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** EBSCO Research Starters, Commissioning of the Septuagint · reference · https://www.ebsco.com/research-starters/history/commissioning-septuagint
+- **src2** Livius.org, Septuagint · reference · https://www.livius.org/sources/about/septuagint/
+- **src3** Posen Library, The Greek Translation of the Hebrew Bible: The Septuagint · reference · https://www.posenlibrary.com/node/11672
+- **src4** Cambridge University Press, קטע מספר על התרגום (ISBN 9780521854955) · book · https://assets.cambridge.org/97805218/54955/excerpt/9780521854955_excerpt.pdf
+- **src5** Center for Online Judaic Studies, The Letter of Aristeas: How the Jewish Law was Translated · reference · https://cojs.org/how_the_jewish_law_was_translated_from_hebrew_to_greek/
+- **src6** Sefaria, דף מקורות על חשיבות התרגום · press · https://sefaria.org/sheets/616620
+- **src7** TheTorah.com, מאמר על מכתב אריסטיאס · reference · https://www.thetorah.com/article/letter-of-aristeas-the-lxx-translation-universalized-the-torahs-wisdom
+- **src8** Biblical Archaeology Society, על התרגום ועל תלמי · reference · https://library.biblicalarchaeology.org/?p=69870
+- **src9** Sefaria, Letter of Aristeas (טקסט המקור, תרגום לאנגלית) · press · https://www.sefaria.org/Letter_of_Aristeas?lang=en
+- **src9001** Catholic Encyclopedia (New Advent), Hexapla · reference · https://www.newadvent.org/cathen/07316a.htm
+- **src9002** Göttingen Academy, Septuaginta-Unternehmen blog, The Hexapla of Psalms · organisation · https://septuaginta.uni-goettingen.de/blog/the-hexapla-of-psalms
+
+## תמונות (5)
+
+- **m1** עמוד השער של מהדורת השבעים הרומית (הסיסטינית) משנת 1587, עם כותרת ביוונית ובלטינית ואיור של שתי דמויות זקנות משני צדי סמל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roman_%28Sixtine%29_Septuagint_%281587%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m2** פתח ספר נחמיה במהדורת השבעים הרומית (הסיסטינית) משנת 1587, דפוס יווני בשני טורים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Book_of_Nehemiah%2C_Roman_%28Sixtine%29_Septuagint_%281587%29.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m3** תחריט עץ ישן ובו קבוצת גברים צפופה ויונה מעליהם, תחת הכותרת "LXX. Interpretes" – שבעים המתרגמים והרוח הקדושה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Zeventig_vertalers_en_de_Heilige_Geest_LXX._Interpretes_%28titel_op_object%29_Liber_Chronicarum_%28serietitel%29%2C_RP-P-2016-49-19-5.jpg · Wikimedia Commons · קרדיט: Rijksmuseum · רישיון: CC0
+- **m4** עמוד פתיחה מעוטר בכתב יד של כ-1480 עם תרגום לטיני של מכתב אריסטיאס מאת מתיאס פאלמיירי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aristeas%2C_Epistula_ad_Philocratem_%28BSB_Clm_627%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m5** תחילת מכתב אריסטיאס בכתב יד יווני מימי הביניים, בספרייה הוותיקנית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Letter_of_Aristeas_%28Vat._gr._747_f._1r%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m6** ד"ר ליאור גוטליב מסביר בפודקאסט "עושים תנ"ך" על תרגום השבעים. · https://www.youtube.com/watch?v=_XLqne3izbk · רשת עושים היסטוריה - פודקאסטים עם ערך
+- **m7** המשך הפודקאסט של ד"ר ליאור גוטליב: דוגמאות מהטקסט עצמו של תרגום השבעים והבדליו מהנוסח המסורתי. · https://www.youtube.com/watch?v=gMaL3urfhGY · רשת עושים היסטוריה - פודקאסטים עם ערך
+- **m8** הרצאתה של ד"ר מירי כהנא מאוניברסיטת בר-אילן על תרגום התורה ליוונית ועל היחס אליו. · https://www.youtube.com/watch?v=mr43jr1NHIY · Bar-Ilan University - אוניברסיטת בר-אילן
+- **m9** פרופ' ג'יימס אייטקן מציג מבוא מעמיק לתרגום השבעים, המקרא היווני. · https://www.youtube.com/watch?v=rl1Y7NijY1U · Kedem
+- **m10** הרצאה על מכתב אריסטיאס וכיצד לפי המסורת נוצר תרגום השבעים. · https://www.youtube.com/watch?v=REv4U2ck0qU · Institute of Catholic Culture
+
+## מחלוקות (6)
+
+- מתי נכתב מכתב אריסטיאס?
+  - מרכז COJS: בין 170 ל-100 לפנה"ס ‹c2›
+  - EBSCO: בסביבות 150 לפנה"ס ‹c27›
+  - ספריית פוזן: אגדות על התרגום הופיעו בו כבר באמצע המאה ה-2 לפנה"ס ‹c49›
+  - סֵפֵריָה: הוא חובר במאה ה-2 לפנה"ס ‹c58›
+- האם דמטריוס מפאלרון שירת את תלמי השני בספרייה?
+  - מכתב אריסטיאס: דמטריוס דיווח לתלמי השני על ספרי הספרייה ‹c12›
+  - Livius.org: דמטריוס לא היה מעורב בהקמת ספריית אלכסנדריה ‹c31›
+  - COJS: דמטריוס שירת את תלמי הראשון ומת בסביבות 283 לפנה"ס ‹c32›
+- מי עשה את התרגום, ואיפה?
+  - מכתב אריסטיאס: זקנים שנשלחו מירושלים, שישה מכל שבט ‹c17›
+  - BAS: המחקר הלקסיקלי מצביע על סביבה מצרית ‹c37›
+  - ספריית פוזן: ייתכן שמקור התרגום בקהילה היהודית דוברת היוונית של אלכסנדריה ‹c50›
+- כמה זמן ארך התרגום?
+  - מכתב אריסטיאס: שבעים ושניים ימים ‹c22›
+  - EBSCO: בהדרגה, בידי מלומדים שונים, בין 250 ל-130 לפנה"ס ‹c28›
+- מתי תורגם המקרא?
+  - Livius.org: התורה במחצית הראשונה של המאה ה-3 לפנה"ס, ונביאים וכתובים בידי אנשים שונים במאה ה-2 ‹c3, c35, c-aud-20261128-3›
+  - EBSCO: בהדרגה, בין 250 ל-130 לפנה"ס ‹c28›
+  - BAS: אין תיארוך מדויק, אבל ימי תלמי השני נשארים אפשריים ‹c36›
+- כמה גדולה הייתה ההקסאפלה של אוריגנס?
+  - Livius.org: ‏6,000 עמודים ב-50 כרכים ‹c-aud-20261128-1›
+  - האנציקלופדיה הקתולית: סוויט העריך 3,250 דפים (6,500 עמודים), ונסטלה העריך קרוב ל-6,000 דפים ‹c-aud-20261128-2›
+  - מפעל השבעים של גטינגן: מונפוקון הניח שהחיבור כלל יותר מ-50 כרכים ענקיים ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- השנה המדויקת שבה התחיל התרגום אינה ידועה
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מכתב אריסטיאס הוא סיפור אגדי שנכתב כנראה במאה ה-2 לפנה"ס. לכן המספרים (72 מתרגמים, 72 ימים) והמעורבות הישירה של תלמי השני וידידו דמטריוס מפאלרון שנויים במחלוקת.
+- מחלוקת שנרשמה במחקר: התרגום היה כנראה הדרגתי. חמשת החומשים תורגמו במאה ה-3 לפנה"ס, ושאר הספרים עד כ-130 לפנה"ס.
+- מחלוקת שנרשמה במחקר: לא ברור אם המניע היה צורך של הקהילה היהודית (שדיברה יוונית) או יוזמה מלכותית לספרייה.
+- מחלוקת שנרשמה במחקר: הסיפור בתלמוד (מגילה ט ע"א) מציג את התרגום באור מורכב, ויש בו אף נימה שלילית.
+- מחלוקת שנרשמה במחקר: לא חיפשתי מקור ראשוני עצמאי מלבד מכתב אריסטיאס (למשל פפירוסים קדומים, כמו פפירוס רילנדס 458 ופפירוס פואד 266), וכדאי להוסיף אותם בשלב הבא.

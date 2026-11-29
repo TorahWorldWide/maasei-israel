@@ -1,0 +1,410 @@
+# דף מידע: הברון רוטשילד תמך במושבות הראשונות ובנה את היקבים שמהם צמחו יקבי כרמל
+
+`baron-rothschild-settlement-wine-industry` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (84)
+
+- **c2** לפי הקרן, הברון היה אחד מיהודי צרפת העשירים ביותר באותם ימים.
+  - ציטוט: „one of the wealthiest French Jews of those days“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 9 · confirmed
+- **c1** לפי הקרן, בעקבות הפרעות ביהודי רוסיה השתכנע הברון, בגיל 35, שיש לתמוך ביהודים שבחרו להתיישב בארץ ישראל.
+  - ציטוט: „In the wake of the riots against the Jews of Russia, the Baron, at the age of 35, was convinced that the Jews who had chosen to settle in the Land of Israel should be supported.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 9 · confirmed
+- **c13** לפי הקרן, מעורבותו של הברון בסיוע למושבות החלה בתרומה למושבה ראשון לציון, שעמדה להתפרק.
+  - ציטוט: „His involvement in helping the Jewish moshavot in the Land of Israel began with a donation to the moshav of Rishon Letzion, which was about to be dismantled.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 10 · confirmed
+- **c7** לפי ynet, המתיישבים ביקשו שיסייע להם ביצירת מקומות תעסוקה בגידול ענבים, בתקופה שבה המחסור בתעסוקה היה גדול.
+  - ציטוט: „שיסייע להם ביצירת מקומות תעסוקה בענף החקלאי של גידול ענבים בארץ ישראל, בתקופה בה המחסור בתעסוקה היה גדול“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 10 · confirmed
+- **c8** לפי ynet, עזרת הברון כללה לימוד התחום, מימון שתילי גפן ושליחת מדריכים מצרפת.
+  - ציטוט: „עזרת הברון דה רוטשילד ניתנה בלימוד התחום, במימון שתילי גפן, שליחת מדריכים מצרפת לישראל“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 10 · confirmed
+- **c18** לפי הקרן, הברון רכש כ-500 קמ"ר אדמה בארץ ישראל והקים עשרות מושבות, מפעלים ויקבים.
+  - ציטוט: „he purchased some 500 square kilometers of land in the Land of Israel and established dozens of moshavot, factories, and wineries“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 21 · confirmed
+- **c28** לפי ynet, רוטשילד תמך בהקמת שני היקבים ההיסטוריים הגדולים של כרמל, בראשון לציון ובזיכרון יעקב.
+  - ציטוט: „רוטשילד המשיך ותמך מאוחר יותר, בהקמת שני היקבים ההיסטוריים הגדולים של כרמל: היקב בראשון לציון והיקב בזיכרון יעקב“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 11 · confirmed
+- **c45** לפי ynet, יקבי כרמל מייצרים כיום כ-12 מיליון בקבוקים בשנה, והיקב בזיכרון יעקב הוא היקב המסחרי הפעיל הוותיק במדינה.
+  - ציטוט: „יקבי כרמל מייצרים היום כ-12 מיליון בקבוקים בשנה. ביקב בזיכרון יעקב, היקב המסחרי הפעיל הוותיק במדינה“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 13 · confirmed
+- **c6** לפי ynet, חברת יקבי כרמל הוקמה על ידי המתיישבים הראשונים בארץ, שפנו לברון הצרפתי אדמונד דה רוטשילד.
+  - ציטוט: „חברת יקבי כרמל הוקמה על ידי המתיישבים הראשונים בארץ, שפנו בבקשה לברון הצרפתי אדמונד דה רוטשילד“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 10 · confirmed
+- **c24** לפי JTA (1931), תעשיית היין בארץ ישראל, עם מרתפי היין הגדולים בראשון לציון ובזיכרון יעקב, חבה את התפתחותה לברון אדמונד דה רוטשילד.
+  - ציטוט: „The important Palestine wine industry, with the great wine-cellars in Rishon-le-Zion and Zichron Jacob, owes its development to Baron Edmond de Rothschild“
+  - [JTA, Baron Edmond de Rothschild, 86](https://www.jta.org/archive/baron-edmond-de-rothschild-86) · שורה 5 · confirmed
+- **c15** לפי הקרן, הכינוי "הנדיב הידוע" נקשר אליו בשנותיו הראשונות בגלל סירובו לפרסם את שמו כתורם.
+  - ציטוט: „stuck during his first years of activity because of his refusal to advertise his name as a generous donor“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 10 · confirmed
+- **c57** לפי האנציקלופדיה, הברון הפך לכתובת המרכזית לכל בעיות היישוב, עד שנודע כ"אבי היישוב".
+  - ציטוט: „He became the major address for all problems in the yishuv, large and small alike, to such a degree that he became known as the“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 8 · confirmed
+- **c78** לפי Wine With Seth, התערבות רוטשילד ב-1882 הפכה את ייצור היין לתעשייה מסחרית אמיתית.
+  - ציטוט: „but it was Rothschild's intervention in 1882 that transformed winemaking into a genuine commercial industry“
+  - [Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine](https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/) · שורה 16 · confirmed
+- **c3** לפי JTA, הפרעות בדרום רוסיה ב-1880, שבעקבותיהן הגיעו פליטים רבים לקושטא, עוררו את התעניינותו בארץ ישראל.
+  - ציטוט: „He was roused by the pogroms in Southern Russia in 1880, when large numbers of refugees came to Constantinople“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 3 · confirmed
+- **c4** לפי ג'רוזלם פוסט, חלוצי ראשון לציון לא היו מוכנים לחיי חקלאות ולא היו להם אפילו היכולות הבסיסיות להצליח בהם.
+  - ציטוט: „agricultural life and lacked even the basic capabilities to make a go of it in“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 30 · confirmed
+- **c5** לפי ג'רוזלם פוסט, ניסיונות המתיישבים בזיכרון יעקב לעבד את האדמה נכשלו כמעט לחלוטין, ורבים מתו ממלריה או עיוורו ממחלות עיניים.
+  - ציטוט: „met with almost total failure and many died from malaria, or were blinded by“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 70 · confirmed
+- **c10** לפי JTA (1934), יוסף פיינברג, מנהיג חלוצי ראשון לציון, השיג מהברון 30,000 פרנק כדי שהמתיישבים יתגברו על קשייהם.
+  - ציטוט: „who obtained 30,000 francs from the Baron to enable the settlers to overcome their difficulties“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 4 · confirmed
+- **c11** לפי JTA (1931), יוסף פיינברג השיג מהברון 50,000 פרנק כדי שהמתיישבים יתגברו על קשייהם.
+  - ציטוט: „who obtained 50,000 francs from the Baron to enable the settlers to overcome their difficulties“
+  - [JTA, Baron Edmond de Rothschild, 86](https://www.jta.org/archive/baron-edmond-de-rothschild-86) · שורה 2 · confirmed
+- **c12** לפי JTA, הברון נתן לנציגי ביל"ו תרומה ראשונית של 30,000 פרנק, שגדלה לאחר מכן לסכום של 60,000 דולר.
+  - ציטוט: „and he gave them an initial contribution of 30,000 francs, which later grew to the tremendous sum of $60,000“
+  - [JTA, Rothschild 89, philanthropist dies in Paris](https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris) · שורה 4 · confirmed
+- **c9** לפי mako, הרב מוהליבר פגש בפריז את הברון רוטשילד ושכנע אותו לממן הקמת מושבה חקלאית למשפחות שעלו מרוסיה ופולין.
+  - ציטוט: „בעיר האורות הוא פגש את הברון רוטשילד והצליח לשכנע אותו לממן הקמה של מושבה חקלאית עבור משפחות שעלו מרוסיה ופולין“
+  - [mako, מזכרת בתיה](https://www.mako.co.il/travel-israel/Article-b5dbef3e774c791027.htm) · שורה 6 · confirmed
+- **c14** לפי הקרן, פעילותו הפילנתרופית של הברון התרחבה וכללה רכישת קרקעות, פיתוח כלכלי של המושבות והקמת תשתית למוסדות חינוך, בריאות ואחרים.
+  - ציטוט: „Later, his philanthropic activities expanded and included purchasing land, economic development of the moshavot, and the establishment of an infrastructure for educational, health and other institutions.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 10 · confirmed
+- **c16** לפי JTA (1934), למעלה מ-30 מושבות הוקמו בעזרתו בין 1880 ל-1895.
+  - ציטוט: „Over thirty of these colonies were founded with his aid between 1880 and 1895.“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 5 · confirmed
+- **c17** לפי האנציקלופדיה, הברון הותיר אחריו כמעט 500,000 דונם וכמעט 30 מושבות.
+  - ציטוט: „He left nearly 500,000 dunams (125,000 acres) and almost 30 settlements in his wake.“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 12 · confirmed
+- **c19** לפי הקרן, הברון השקיע בפיתוח המושבות לאורך חייו יותר מחמישה מיליון לירות.
+  - ציטוט: „Throughout his life, the Baron invested more than five million pounds in their development“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 21 · confirmed
+- **c20** לפי JTA, הברון הוציא כ-60 מיליון דולר במאמציו להקים מושבות חקלאיות יהודיות בארץ ישראל.
+  - ציטוט: „It is known, however, that he spent some $60,000,000 in his persistent efforts to establish Jewish farming colonies in Palestine.“
+  - [JTA, Rothschild 89, philanthropist dies in Paris](https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris) · שורה 2 · confirmed
+- **c49** לפי הקרן, הברון ערך חמישה מסעות לארץ ישראל והביא בכל אחד צוות מומחים וציוד מקצועי.
+  - ציטוט: „Baron Rothschild made five trips to the Land of Israel, and in each journey he brought with him a team of experts and professional equipment“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 13 · confirmed
+- **c50** לפי הקרן, הברון יצא למסעו הראשון ב-1887, בגיל 42.
+  - ציטוט: „He embarked on his first journey in 1887, at the age of 42.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 13 · confirmed
+- **c52** לפי הקרן, לאחר 18 שנות תמיכה ישירה במושבות העביר הברון את ניהולן ל-ICA.
+  - ציטוט: „After 18 years of directly supporting the moshavot, Baron Rothschild transferred the administration of the moshavot under his auspices to the JCA“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 16 · confirmed
+- **c53** לפי האנציקלופדיה, ההעברה ל-ICA כללה כ-250,000 דונם ורשת של 12 מושבות, שרובן היו מוכנות להיות עצמאיות בזכות תמיכתו.
+  - ציטוט: „The transaction covered about 250,000 dunams (62,500 acres) and a network of 12 settlements, most of which“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 9 · confirmed
+- **c54** לפי הקרן, הברון הקים את פיק"א בראשות בנו ג'יימס ארמן דה רוטשילד.
+  - ציטוט: „Baron Rothschild established PICA (Palestine Jewish Colonization Association), headed by his son, James Armand de Rothschild.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 18 · confirmed
+- **c26** לפי JTA, כשגידול התבואה נכשל במידת מה, הברון הקים כרמים בהנחיית מומחים.
+  - ציטוט: „when grain cultivation proved somewhat of a failure, he started vineyards under the direction of exports“
+  - [JTA, Rothschild 89, philanthropist dies in Paris](https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris) · שורה 5 · confirmed
+- **c22** לפי ג'רוזלם פוסט, הברון שלח את מומחי החקלאות שלו, והם קבעו שהאדמה באזור ראשון לציון מתאימה לגידול ענבים.
+  - ציטוט: „well and dispatched his own agricultural experts, who declared the land in the“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 36 · confirmed
+- **c31** לפי אתר Kosher Wine, נציגי הברון גילו שלאזור זיכרון יעקב אקלים דומה לזה של בורדו.
+  - ציטוט: „This area provides a climate similar to Bordeaux, France, as discovered by the Baron“
+  - [Kosher Wine, The Rothschild Journey to Winemaking](https://www.kosherwine.com/discover/rothschild-journey-to-winemaking) · שורה 7 · confirmed
+- **c29** לפי Wine With Seth, מומחי בורדו ג'רארד ארמנס ופרופסור גאיון הובאו כמומחים טכניים מרכזיים.
+  - ציטוט: „Bordeaux viticulturist Gerard Ermens and Professor Gayon from Bordeaux were brought in as key technical experts.“
+  - [Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine](https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/) · שורה 3 · confirmed
+- **c21** לפי אתר Wine With Seth, הברון השקיע 11 מיליון פרנק ביין הישראלי, לעומת 4 מיליון בשאטו לפיט ומיליון בשאטו מוטון.
+  - ציטוט: „He invested 11 million francs in Israeli wine, compared to 4 million for Château Lafite and 1 million for Château Mouton“
+  - [Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine](https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/) · שורה 9 · confirmed
+- **c27** לפי JTA, הברון בנה בראשון לציון מרתפי יין גדולים, וכשלא נמצא שוק ליין לקח מהמתיישבים את כל התוצרת.
+  - ציטוט: „In Rishon le Zion, he built huge wine cellars, and when a market could not be found for the wine, he took the entire product of Rishon off the hands of the colonists.“
+  - [JTA, Rothschild 89, philanthropist dies in Paris](https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris) · שורה 5 · confirmed
+- **c32** לפי ynet, הטלפון הראשון בישראל והחיבור הראשון לחשמל היו ביקבי כרמל.
+  - ציטוט: „הטלפון הראשון בישראל והחיבור הראשון לחשמל היו ביקבי כרמל.“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 44 · confirmed
+- **c40** לפי Wine With Seth, יין מראשון לציון זכה במדליית זהב בתערוכת פריז ב-1900, לצד לאפיט ומרגו.
+  - ציטוט: „Rishon LeZion wine won a gold medal at the 1900 Paris Exhibition alongside Lafite and Margaux“
+  - [Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine](https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/) · שורה 11 · confirmed
+- **c42** לפי ynet, ב-1957 ג'יימס רוטשילד, בנו של הנדיב הידוע, העביר את הבעלות על היקבים לאגודת הכורמים.
+  - ציטוט: „בנו של הנדיב הידוע, מעביר את הבעלות על היקבים לידי אגודת הכורמים“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 51 · confirmed
+- **c47** לפי ynet, שיראז קאיומי 2006 זכה ב-2010 בגביע העולמי בתחרות של מגזין Decanter.
+  - ציטוט: „שיראז קאיומי 2006 זוכה בגביע העולמי בתחרות היין החשובה של מגזין Decanter“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · שורה 54 · confirmed
+- **c67** לפי האנציקלופדיה, הברון זכה להערכה ולהערצה של כל חלקי היישוב וההסתדרות הציונית.
+  - ציטוט: „Rothschild won the admiration and appreciation of all sectors of the yishuv and the Zionist Organization“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 11 · confirmed
+- **c68** לפי JTA, הנציב העליון הרברט סמואל אמר שהברון היה נדיב של יהודים וערבים כאחד.
+  - ציטוט: „for the Baron was the benefactor of Jews and Arabs alike“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 9 · confirmed
+- **c65** לפי JTA, בשנים הראשונות של הציונות המדינית נשאר הברון מרוחק ממנה, מחשש שתפריע לתוכניותיו.
+  - ציטוט: „During the first few years of the existence of political Zionism, Baron de Rothschild held aloof, fearing that it might interfere with his own plans“
+  - [JTA, Rothschild 89, philanthropist dies in Paris](https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris) · שורה 7 · confirmed
+- **c66** לפי האנציקלופדיה, הברון אמר לווייצמן שבלעדיו הציונים לא היו יכולים לעשות דבר, ובלי הציונים עבודתו הייתה מתה.
+  - ציטוט: „Without me, the Zionists could have done nothing; but without the Zionists, my work would have been dead“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 10 · confirmed
+- **c69** לפי JTA, הברון מילא תפקיד חשוב במשא ומתן שהוביל להצהרת בלפור.
+  - ציטוט: „The Baron played an important part also in the negotiations which resulted in the issuance of the Balfour Declaration.“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 11 · confirmed
+- **c70** לפי JTA, עם הקמת הסוכנות היהודית המורחבת באוגוסט 1929 נבחר הברון לנשיא כבוד שלה.
+  - ציטוט: „When the extended Jewish Agency was formed in August, 1929, Baron Edmond de Rothschild was elected honorary president“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 13 · confirmed
+- **c73** לפי הקרן, הברון הלך לעולמו בגיל 89.
+  - ציטוט: „Baron Edmond de Rothschild passed away at the age of 89.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 20 · confirmed
+- **c76** לפי ג'רוזלם פוסט, הברון מת ב-1934 ואשתו שנה אחריו.
+  - ציטוט: „Israel, but when he died in 1934, followed just a year later by his wife, they“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 124 · confirmed
+- **c71** לפי הקרן, בן גוריון אמר בהספדו שבכל ההיסטוריה של העם היהודי בגולה קשה למצוא אדם שישתווה לדמותו של הברון.
+  - ציטוט: „I doubt that in the entire history of the Jewish people in the Diaspora, a period of 2000 years, one can find a person who will compare to the wonderful image“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 25 · confirmed
+- **c72** לפי הקרן, ראש הממשלה משה שרת אמר בכנסת שהברון לא נראה כאדם נדיב אלא כמשחרר, המשחרר המונים מגלותם ושטחי אדמה משממונם.
+  - ציטוט: „He did not appear like a gracious person, but as a liberator - liberating the masses from their exile, and tracts of land from their desolation“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 24 · confirmed
+- **c74** לפי האנציקלופדיה, ב-1954 הועברו שרידיו ושרידי אשתו לרמת הנדיב ליד זכרון יעקב.
+  - ציטוט: „In 1954 his remains and those of his wife were reinterred in Ramat ha-Nadiv, near Zikhron Ya'akov.“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 12 · confirmed
+- **c58** לפי האנציקלופדיה, שיטת החסות הביורוקרטית הייתה הבעיה הגדולה ביותר של המושבות במשך כ-20 שנה וגררה ביקורת חריפה.
+  - ציטוט: „This type of bureaucratic patronage was the greatest problem of the Jewish settlements during a 20-year period and aroused sharp criticism.“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 8 · confirmed
+- **c59** לפי האנציקלופדיה, הביורוקרטיה של הברון גרמה לעוינות חריפה שהגיעה עד מרד בכמה מושבות.
+  - ציטוט: „This caused sharp antagonism that even reached the level of revolt in several settlements.“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 8 · confirmed
+- **c64** לפי האנציקלופדיה, אחד העם גינה את שיטת ההתיישבות של הברון במאמרו המפורסם.
+  - ציטוט: „A?ad Ha-Am denounced this system of settlement in his famous article“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 9 · confirmed
+- **c61** לפי ג'רוזלם פוסט, היו מי שחשבו שהברון מתערב מרחוק יתר על המידה בניהול היומיומי של היישוב.
+  - ציטוט: „were those who thought he interfered from afar – too much in the day-to-day“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 50 · confirmed
+- **c62** לפי ג'רוזלם פוסט, עזרת הברון לזיכרון יעקב הגיעה יחד עם פקידים עריצים.
+  - ציטוט: „for financial help, but this came together with some tyrannical agents and“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 73 · confirmed
+- **c63** לפי ג'רוזלם פוסט, רבים טוענים שהברון עצמו לא ידע על יחסי הרעות בין המתיישבים לפקידיו.
+  - ציטוט: „between the settlers and their overseers; but many claim that the baron himself“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 76 · confirmed
+- **c60** לפי האנציקלופדיה, בדיעבד הביורוקרטיה של הברון מילאה גם תפקיד חיובי: הכניסה זני צמחים חדשים והדריכה את המתיישבים הראשונים.
+  - ציטוט: „It introduced new plant species into Jewish agriculture and instructed the first settlers in the agriculture of the country.“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 8 · confirmed
+- **c33** לפי אתר Kosher Wine, הבנייה בראשון לציון החלה עד 1889 והחלק הראשון הושלם ב-1890.
+  - ציטוט: „By 1889, building had started in Rishon Lezion, and in 1890 the first section was completed.“
+  - [Kosher Wine, The Rothschild Journey to Winemaking](https://www.kosherwine.com/discover/rothschild-journey-to-winemaking) · שורה 6 · confirmed
+- **c35** לפי Wine With Seth, יקב ראשון לציון נפתח ב-1890 ואחריו יקב זיכרון יעקב ב-1891.
+  - ציטוט: „The winery at Rishon LeZion opened in 1890, followed by Zikhron Ya'akov in 1891.“
+  - [Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine](https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/) · שורה 16 · confirmed
+- **c37** לפי אתר Kosher Wine, חברת יקבי כרמל הוקמה ב-1896 כדי לייצא יינות.
+  - ציטוט: „In 1896, the Carmel wines company (a.k.a Carmel Winery), named after the wineries locations both on and near Mount Carmel, was established to export wines“
+  - [Kosher Wine, The Rothschild Journey to Winemaking](https://www.kosherwine.com/discover/rothschild-journey-to-winemaking) · שורה 10 · confirmed
+- **c39** לפי ג'רוזלם פוסט, הברון ייסד את יקב כרמל ב-1882.
+  - ציטוט: „The baron founded the Carmel Winery in 1882, and this winery,“
+  - [Jerusalem Post, Rothschild's Israel](https://www.jpost.com/metro/rothschilds-israel/article-196773) · שורה 93 · confirmed
+- **c43** לפי מעריב, באמצע המאה ה-20 העניק הברון את היקב במתנה לאגודת הכורמים.
+  - ציטוט: „באמצע המאה ה-20 העניק הברון, ברוב טובו, את היקב במתנה לאגודת הכורמים.“
+  - [מעריב, יין מבראשית: משפחת דור-און](https://www.maariv.co.il/sanedrink/wine/article-642867) · שורה 7 · confirmed
+- **c55** לפי JTA (1934), פיק"א הוקמה ב-1924 בנשיאות ג'יימס דה רוטשילד.
+  - ציטוט: „Finally the Palestine Jewish Colonization Association (PICA) was created in 1924, under the Presidency of James de Rothschild“
+  - [JTA, Baron was colonial father](https://www.jta.org/archive/baron-was-colonial-father) · שורה 5 · confirmed
+- **c56** לפי האנציקלופדיה, בסוף 1923 אורגנה עבודתו מחדש והברון ייסד את פיק"א.
+  - ציטוט: „Toward the end of 1923, his work was again reorganized. Rothschild founded the Palestine Jewish Colonization Association“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 11 · confirmed
+- **c75** לפי הקרן, כמה חודשים לאחר מותו נפטרה גם אשתו עדה ונקברה לצדו.
+  - ציטוט: „A few months after his death, his wife, Ada, also passed away and was buried beside him.“
+  - [Edmond de Rothschild Foundation (Israel), History and Heritage](https://www.edrf.org.il/en/history-heritage) · שורה 20 · confirmed
+- **c77** לפי ג'רוזלם פוסט, ליקב ציון של משפחת שור מורשת שראשיתה ב-1848, הרבה לפני כרמל והברון רוטשילד.
+  - ציטוט: „This is a winery whose heritage goes back to 1848, long before Carmel, Baron Edmond de Rothschild, Rishon Le Zion“
+  - [Jerusalem Post, Wine Talk: Return to Zion](https://www.jpost.com/food-recipes/wine-talk-return-to-zion-644882) · שורה 12 · confirmed
+- **c79** לפי האנציקלופדיה יודאיקה, ביקוריו הראשונים של הברון רוטשילד בארץ ישראל (1887, 1893, 1899) הוקדשו לסיורים במושבות.
+  - ציטוט: „(1887, 1893, 1899) were devoted to tours of the settlements“
+  - [Encyclopedia.com, Rothschild, Baron Edmond James de](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de) · שורה 9 · confirmed
+- **c80** יקב ראשון לציון נבנה ב-1890 בידי הברון אדמונד דה רוטשילד.
+  - ציטוט: „Rothschild built Israel’s first commercial wineries at Rishon Le Zion in 1890“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · שורה 19 · confirmed
+- **c81** חברת Carmel Wine Co. הוקמה כדי לייצא את יינות ראשון לציון וזכרון יעקב.
+  - ציטוט: „In 1895 the Carmel Wine Co. was formed by E.Z. Lewin-Epstein, one of the founders of Rehovot, to market the wines of Rishon and Zichron overseas.“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · שורה 21 · confirmed
+- **c83** כרמל הוא היקב הגדול בישראל, עם נתח שוק מקומי של כמעט 50%.
+  - ציטוט: „Currently, Carmel is the largest winery in Israel, controls almost 50 percent of the local market“
+  - [eTurboNews: Carmel Winery article](https://eturbonews.com/?p=3094607) · שורה 17 · confirmed
+- **c-aud-20261127-1** לפי JTA, הפרעות בדרום רוסיה, שפרצו ב-1881, הביאו פליטים רבים לקושטא ועוררו את התעניינותו של הברון בארץ ישראל.
+  - ציטוט: „provinces of the Russian Empire in 1881“
+  - [United States Holocaust Memorial Museum, Holocaust Encyclopedia: Pogroms](https://encyclopedia.ushmm.org/content/en/article/pogroms) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מוזיאון השואה האמריקאי: גל הפרעות ברוסיה פרץ ב-1881 ונמשך עד 1884
+  - ציטוט: „provinces of the Russian Empire in 1881“
+  - [United States Holocaust Memorial Museum, Holocaust Encyclopedia: Pogroms](https://encyclopedia.ushmm.org/content/en/article/pogroms) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי רמת הנדיב, את המסע הראשון ערך באפריל 1887, בגיל 41.
+  - ציטוט: „He arrived anonymously on 2 April 1887“
+  - [Ramat Hanadiv, The Baron in Eretz Israel: five visits during his lifetime](https://www.ramat-hanadiv.org.il/en/rothschilds-legacy/the-rothschild-legacy/who-is-the-baron/the-baron-in-eretz-israel-five-visits-during-his-lifetime/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אדם מונטיפיורי מיקבי כרמל, המרתפים בראשון לציון עלו לברון 6 מיליון פרנק ובזיכרון יעקב 5 מיליון, ואילו רכישת שאטו לאפיט עלתה למשפחת רוטשילד 4 מיליון פרנק.
+  - ציטוט: „the purchase of Chateau Lafite only cost the Rothschild family 4 million francs“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** אדם מונטיפיורי (כרמל): ניהול היקבים הועבר לכורמים כבר ב-1906, והם ייסדו את הקואופרטיב
+  - ציטוט: „In 1906 the management of the wineries at Rishon le Zion and Zichron“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** כרמל הוא היקב הגדול בישראל; לפי נתוני סטורנקסט שפרסם כלכליסט, במאי 2026 החזיק בנתח שוק כמותי של כ-31.5%.
+  - ציטוט: „יקבי כרמל מחזיקים בנתח שוק כמותי של כ-31.5%“
+  - [Calcalist, 24 August 2026](https://www.calcalist.co.il/article/s1lljvkwfl) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** ynet (כתבה שיווקית): היקב של כרמל בזיכרון יעקב הוא היקב המסחרי הפעיל הוותיק במדינה
+  - ציטוט: „היקב המסחרי הפעיל הוותיק במדינה“
+  - [ynet, יקבי כרמל](https://www.ynet.co.il/articles/0,7340,L-5035624,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** אדם מונטיפיורי: יקב אפרת, שייסד זאב זיידה טפרברג ב-1870, פועל עד היום בשם טפרברג
+  - ציטוט: „In 1870 Zeev Zeida Teperberg founded Efrat Winery. This winery continues today“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** ג'רוזלם פוסט: יקב ציון של משפחת שור מייצר יין ברציפות מאז 1848
+  - ציטוט: „Zion Winery was the one that continuously made wine since 1848“
+  - [Jerusalem Post, Wine Talk: Return to Zion](https://www.jpost.com/food-recipes/wine-talk-return-to-zion-644882) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-10** לפי Decanter ו-Israel21c, השיראז קאיומי סינגל וינארד 2008 של יקבי כרמל זכה ב-2010 בגביע הבינלאומי בתחרות היין של מגזין Decanter, בקטגוריית יינות אדומים מזני הרון במחיר של מעל 10 ליש״ט.
+  - ציטוט: „its Kayoumi Single Vineyard Shiraz 2008 won the Red Rhone Varietals over £10 Trophy“
+  - [Israel21c, Galilee wine scoops top prize for 2010](https://archive.israel21c.org/?p=29580) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-11** Kosher Wine: ב-1896, כדי לייצא יינות
+  - ציטוט: „In 1896, the Carmel wines company“
+  - [Kosher Wine, The Rothschild Journey to Winemaking](https://www.kosherwine.com/discover/rothschild-journey-to-winemaking) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-12** אדם מונטיפיורי (כרמל): ב-1895, בידי א"ז לוין-אפשטיין; משרד היצוא הראשון נפתח בוורשה ב-1896
+  - ציטוט: „In 1895 the Carmel Wine Co. was formed by E.Z. Lewin-Epstein“
+  - [Adam Montefiore: history of Israeli wine, Mid 1800's](https://adammontefiore.com/?p=4481) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-13** eTurboNews: החברה החלה לפעול ב-1895
+  - ציטוט: „Carmel Wine Company was started in 1895“
+  - [eTurboNews: Carmel Winery article](https://eturbonews.com/?p=3094607) · audit 2026-11-27 · confirmed
+
+## מקורות (18)
+
+- **src1** Edmond de Rothschild Foundation (Israel), History and Heritage · organisation · https://www.edrf.org.il/en/history-heritage
+- **src2** ynet, יקבי כרמל · press · https://www.ynet.co.il/articles/0,7340,L-5035624,00.html
+- **src3** JTA, Baron Edmond de Rothschild, 86 · press · https://www.jta.org/archive/baron-edmond-de-rothschild-86
+- **src4** Encyclopedia.com, Rothschild, Baron Edmond James de · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de
+- **src6** Wine With Seth, Baron Edmond de Rothschild: the foundation of modern Israeli wine · press · https://www.winewithseth.com/winewiki/baron-edmond-de-rothschild-the-foundation-of-modern-israeli-wine/
+- **src7** JTA, Baron was colonial father · press · https://www.jta.org/archive/baron-was-colonial-father
+- **src8** Jerusalem Post, Rothschild's Israel · press · https://www.jpost.com/metro/rothschilds-israel/article-196773
+- **src9** JTA, Rothschild 89, philanthropist dies in Paris · press · https://www.jta.org/archive/rothschild-89-philanthropist-dies-in-paris
+- **src10** mako, מזכרת בתיה · press · https://www.mako.co.il/travel-israel/Article-b5dbef3e774c791027.htm
+- **src11** Kosher Wine, The Rothschild Journey to Winemaking · press · https://www.kosherwine.com/discover/rothschild-journey-to-winemaking
+- **src12** מעריב, יין מבראשית: משפחת דור-און · press · https://www.maariv.co.il/sanedrink/wine/article-642867
+- **src13** Jerusalem Post, Wine Talk: Return to Zion · press · https://www.jpost.com/food-recipes/wine-talk-return-to-zion-644882
+- **src14** Adam Montefiore: history of Israeli wine, Mid 1800's · other · https://adammontefiore.com/?p=4481
+- **src15** eTurboNews: Carmel Winery article · press · https://eturbonews.com/?p=3094607
+- **src9001** United States Holocaust Memorial Museum, Holocaust Encyclopedia: Pogroms · organisation · https://encyclopedia.ushmm.org/content/en/article/pogroms
+- **src9002** Ramat Hanadiv, The Baron in Eretz Israel: five visits during his lifetime · organisation · https://www.ramat-hanadiv.org.il/en/rothschilds-legacy/the-rothschild-legacy/who-is-the-baron/the-baron-in-eretz-israel-five-visits-during-his-lifetime/
+- **src9003** Calcalist, 24 August 2026 · press · https://www.calcalist.co.il/article/s1lljvkwfl
+- **src9004** Israel21c, Galilee wine scoops top prize for 2010 · press · https://archive.israel21c.org/?p=29580
+
+## תמונות (31)
+
+- **m1** תצלום סטודיו ישן של אדמונד ג'יימס דה רוטשילד: גבר מזוקן במעיל פרווה, כובע צילינדר בידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edmond_James_de_Rothschild_%281845-1934%29.jpg · Wikimedia Commons · קרדיט: Edmond James de Rothschild (1845-1934) · רישיון: Public domain
+- **m2** דיוקן שמן של הברון אדמונד דה רוטשילד, בעל שיער וזקן לבנים, יושב עם כלב לצדו (אוסף נשיונל טראסט, וודסדון מאנור).
+  - מקור: https://commons.wikimedia.org/wiki/File:Baron_Edmond_de_Rothschild_%281845%E2%80%931934%29.jpg · Wikimedia Commons · קרדיט: French School · רישיון: Public domain
+- **m3** דיוקן מצולם ישן של הברון אדמונד דה רוטשילד, ובתחתיתו הכיתוב "Baron Edmund von Rothscild, Paris".
+  - מקור: https://commons.wikimedia.org/wiki/File:Baron_Edmund_von_Rothschild_%28Edmond_James_de_Rothschild%29%2C_Paris.jpg · Wikimedia Commons · קרדיט: Israel Wiesen · רישיון: Public domain
+- **m4** חותם שעווה אדום עם מונוגרמה וכתר אצולה על מעטפה, ליד סרגל. לפי התיאור, זהו החותם האישי של הברון אדמונד דה רוטשילד.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%94%D7%97%D7%95%D7%AA%D7%9D_%D7%94%D7%90%D7%99%D7%A9%D7%99_%D7%A9%D7%9C_%D7%90%D7%93%D7%9E%D7%95%D7%A0%D7%93_%D7%93%D7%94-%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_Edmond_De_Rothschild_seal_monogram.jpg · Wikimedia Commons · קרדיט: bobijin - ISRAEL · רישיון: Public domain
+- **m5** קריקטורה מצוירת של אדמונד דה רוטשילד, מתוך האלבום "Le Nouveau Monde" משנת 1923, בחתימת SEM.
+  - מקור: https://commons.wikimedia.org/wiki/File:SEM_-_Edmond_de_Rothschild_%28album_Le_Nouveau_Monde_1923%29.jpg · Wikimedia Commons · קרדיט: Sem (Georges Goursat, dit) · רישיון: Public domain
+- **m6** חיילים במדים נושאים ארון מכוסה בד, ובראשם קצין עם חרב שלופה. לפי התיאור, זו התהלכות הלוויה לבית הקברות ברמת הנדיב ליד זכרון יעקב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Last_resting_place_of_baron_Edmond_de_Rothschild_and_wife._funderal_entering_Ramat_HaNadiv_burial_ground%2C_Zichron_Yaacov_D740-105.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m7** שלט הסבר בעברית עם סמל משפחת רוטשילד ודיוקן של הברון. השלט חתום בשמו וסוקר את פעילותו בהקמת מושבות.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_76348_protector_of_the_rothschild_family_in_caesarea.jpg · Wikimedia Commons · קרדיט: ISRAEL ZELLER · רישיון: CC BY 2.5
+- **m8** מעבר מקומר בקריפטה, בנוי אבן, ומעליו עיטור גלי. לפי התיאור, זהו מתחם קברו של הברון רוטשילד ברמת הנדיב.
+  - מקור: https://commons.wikimedia.org/wiki/File:93354_baron_rothschilds_tomb_complex_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: מיכל פריימן · רישיון: CC BY 2.5
+- **m9** גברים סביב שולחן במרתף היין של כרמל מזרחי בראשון לציון, מרימים כוסות יין. הצילום משנת 1960.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wijnbedrijf_Carmel_Mizrachi_Wineries_te_Rishon_le_Zion_Stafvergadering_van_chef%2C_Bestanddeelnr_255-4855.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m10** ארבעה גברים עומדים בחדר ביקב כרמל מזרחי בראשון לציון. הצילום משנת 1960, ועל השולחן מכונת חישוב וכוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wijnbedrijf_Carmel_Mizrachi_Wineries_te_Rishon_le_Zion._Chef_Rosental_%28r%29_en_enk%2C_Bestanddeelnr_255-4856.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m11** ישיבת צוות ביקב כרמל מזרחי בראשון לציון, ב-1960: גברים רושמים במסמכים סביב שולחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wijnbedrijf_Carmel_Mizrachi_Wineries_te_Rishon_le_Zion_Stafvergadering_van_chef%2C_Bestanddeelnr_255-4854.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m12** חביות יין גדולות, צינורות ומשאבה בחלל היקב ההיסטורי של כרמל בראשון לציון, בצילום משנת 1960.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wijnbedrijf_Carmel_Mizrachi_Wineries_te_Rishon_le_Zion_Installaties_in_de_bedri%2C_Bestanddeelnr_255-4857.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m18** עמוד מודפס בהונגרית עם דיוקנאות נשיאות הסוכנות היהודית, ובמרכזו הברון אדמונד דה רוטשילד בכובע ובמעיל פרווה
+  - מקור: https://commons.wikimedia.org/wiki/File:A_jewish_%281930%29.jpg · Wikimedia Commons · קרדיט: UnknownUnknown · רישיון: Public domain
+- **m19** דיוקן חרוט של אדמונד דה רוטשילד בגיל מבוגר, יושב בכורסה
+  - מקור: https://commons.wikimedia.org/wiki/File:Edmond_de_Rothschild_%281845%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m20** בול ישראלי מ-1954 ועליו דיוקן הברון אדמונד דה רוטשילד ואשכול ענבים
+  - מקור: https://commons.wikimedia.org/wiki/File:Edmond_James_de_Rothschild_stamp_1954.jpg · Wikimedia Commons · קרדיט: Designer: G. Hamori · רישיון: Public domain
+- **m21** הברון אדמונד דה רוטשילד בכובע ובמעיל כבד, יושב בגן בקאפ-מרטן, צילום צבע משנת 1925
+  - מקור: https://commons.wikimedia.org/wiki/File:Le_baron_Edmond_de_Rothschild%2C_invit%C3%A9_par_Albert_Kahn_-_C864.jpg · Wikimedia Commons · קרדיט: Sauvageot Camille · רישיון: CC BY-SA 4.0
+- **m23** פסל ראש של הברון אדמונד דה רוטשילד, עם הכיתוב "אבי היישוב", מתחת לדיוקנאות ראשי המועצה במטולה
+  - מקור: https://commons.wikimedia.org/wiki/File:Metula_town_hall_0056.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 4.0
+- **m24** גברים בכובעי צילינדר ובידיהם ספרונים בהלוויית אדמונד דה רוטשילד בפריז, 1934
+  - מקור: https://commons.wikimedia.org/wiki/File:Obs%C3%A8ques_d%27Edmond_de_Rothschild_-_btv1b9026694v.jpg · Wikimedia Commons · קרדיט: Agence de presse Meurisse. Agence photographique (commanditaire) · רישיון: Public domain
+- **m25** גברים במעילים כהים צועדים בהלוויית אדמונד דה רוטשילד בפריז, 1934
+  - מקור: https://commons.wikimedia.org/wiki/File:Obs%C3%A8ques_d%27Edmond_de_Rothschild_-_les_fils_de_Rothschild_-_btv1b90471584.jpg · Wikimedia Commons · קרדיט: Agence de presse Meurisse. Agence photographique (commanditaire) · רישיון: Public domain
+- **m27** ביקור הברון רוטשילד: זקן מזוקן בכובע קיץ לבן, לצד אישה ובני קהל רבים
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3876_Visit_Habaron_Rothschild.JPG · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m29** דיוקן מצולם ישן של אדמונד ג'יימס דה רוטשילד בגיל מבוגר, עם זקן לבן ועניבת פרפר
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_5742_People_of_Israel.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m30** הברון רוטשילד מלווה ברפאל כהן בביקורו בזיכרון יעקב, 1925, ביקורו החמישי והאחרון בארץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Raphael_Kohn_with_Baron_Rothschild%2C_Zichron_Yaakov%2C_1925.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 4.0
+- **m31** אנדרטת אבן בראשון לציון, ועליה כתובת בעברית ובאנגלית: ראשון לציון 1882, נוסדה על ידי הברון אדמונד דה רוטשילד
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%93_%D7%9C%D7%A0%D7%93%D7%99%D7%91_%D7%94%D7%91%D7%A8%D7%95%D7%9F_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93.jpg · Wikimedia Commons · קרדיט: Dr. Joseph Trotsky · רישיון: CC BY-SA 3.0
+- **m32** גן ורדים ודקלים עם משטח אבן בגני רמת הנדיב
+  - מקור: https://commons.wikimedia.org/wiki/File:Shvil-yisrael2015-337.jpg · Wikimedia Commons · קרדיט: Goéland · רישיון: CC BY-SA 4.0
+- **m33** זית הברון בזיכרון יעקב, שנטע הברון בביקורו ב-1925, ולידו שלט הסבר
+  - מקור: https://commons.wikimedia.org/wiki/File:ZichronBaronOlive6845.JPG · Wikimedia Commons · קרדיט: עדירל · רישיון: CC BY-SA 4.0
+- **m35** מגדל המים של זיכרון יעקב, ועליו ציור קיר של הברון אדמונד דה רוטשילד וגפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Zichron_Yaacov_water_tower.jpg · Wikimedia Commons · קרדיט: upyernoz from Haverford, USA · רישיון: CC BY 2.0
+- **m36** בולי קק"ל עם דיוקנאות, ובהם בול של הברון רוטשילד עם הכיתוב "אבי היישוב"
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%95%D7%9C%D7%99_%D7%A7%D7%A7%22%D7%9C.-JNF045441.jpeg · Wikimedia Commons · קרדיט: אברהם מלבסקי · רישיון: Public domain
+- **m37** דיוקני הברון אדמונד דה רוטשילד והברונית אדלאידה דה רוטשילד
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%94%D7%91%D7%A8%D7%95%D7%9F_%D7%90%D7%93%D7%9E%D7%95%D7%A0%D7%93_%D7%93%D7%94_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93_%D7%95%D7%94%D7%91%D7%A8%D7%95%D7%A0%D7%99%D7%AA_%D7%90%D7%93%D7%9C%D7%90%D7%99%D7%93%D7%94_%D7%93%D7%94_%D7%A8%D7%95%D7%98%D7%A9%D7%99%D7%9C%D7%93-JNF035709.jpeg · Wikimedia Commons · קרדיט: גולדמן · רישיון: Public domain
+- **m39** מבט מגבוה על צומת בראשון לציון, ובו אוטובוסים ובניינים; ברקע יקבי כרמל
+  - מקור: https://commons.wikimedia.org/wiki/File:116846_rishon_lezion_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: דב דפנאי · רישיון: Public domain
+- **m40** כיכר המייסדים בראשון לציון, ובה בית הכנסת הגדול שנבנה בשנים 1885–1889
+  - מקור: https://commons.wikimedia.org/wiki/File:125310_rishon_lezion_founders_square_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m41** גלויית ברכה לשנה טובה ובה שדרת התמרים בראשון לציון
+  - מקור: https://commons.wikimedia.org/wiki/File:139441_rishon_lezion_palm_avenue_in_the_colony_garden_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m13** כתבה בתוכנית "מבט – היסטוריה" של כאן 11 על פתיחת היקב החדש של יקבי כרמל בעמק יזרעאל, 130 שנה אחרי היקב ההיסטורי בראשון לציון. · https://www.youtube.com/watch?v=Ddl87VTENo8 · כאן 11 - תאגיד השידור הישראלי
+- **m14** סרט של החברה על עצמה, מסדרת "יומני כרמל": תולדות יקבי כרמל מראשון לציון ועד אלון התבור (חלק א'). · https://www.youtube.com/watch?v=wsAbl9S8VB8 · יקבי כרמל
+- **m15** שיחה עם כותב היין אדם מונטיפיורי על ראשיתה של תעשיית היין הישראלית במאה ה-19. · https://www.youtube.com/watch?v=ArYbWw18B34 · Jewish Drinking
+- **m16** סיור של ערוץ הטיולים במוזיאון ראשון לציון: סיפור מייסדי המושבה ותערוכה על תולדות היקב. · https://www.youtube.com/watch?v=bzDmDlEXMHQ · ערוץ הטיולים
+- **m17** סרטון על ביקורו הסודי של הברון אדמונד דה רוטשילד בפלשתינה העות'מאנית ב-1887 ועל תמיכתו בהתיישבות. · https://www.youtube.com/watch?v=_RrrAdAGxbk · History Meets Finance
+
+## מחלוקות (12)
+
+- מתי היו הפרעות שעוררו את הברון?
+  - מוזיאון השואה האמריקאי: גל הפרעות ברוסיה פרץ ב-1881 ונמשך עד 1884 ‹c3, c-aud-20261127-2›
+  - לפי הקרן, בעקבות הפרעות ביהודי רוסיה השתכנע הברון, בגיל 35, שיש לתמוך ביהודים שבחרו להתיישב בארץ ישראל. ‹c1›
+- כמה כסף נתן הברון בתחילה?
+  - JTA (1934): פיינברג השיג מהברון 30,000 פרנק ‹c10›
+  - JTA (1931): פיינברג השיג מהברון 50,000 פרנק ‹c11›
+  - JTA: נציגי ביל"ו קיבלו תרומה ראשונית של 30,000 פרנק, שגדלה אחר כך ל-60,000 דולר ‹c12›
+- כמה כסף השקיע הברון בסך הכול?
+  - הקרן: יותר מחמישה מיליון לירות לאורך חייו ‹c19›
+  - JTA: כ-60 מיליון דולר ‹c20›
+  - Wine With Seth: 11 מיליון פרנק ביין הישראלי לבדו ‹c21›
+- כמה מושבות הוקמו בעזרתו?
+  - JTA (1934): למעלה מ-30 מושבות בין 1880 ל-1895 ‹c16›
+  - האנציקלופדיה: הוא הותיר אחריו כמעט 30 מושבות וכמעט 500,000 דונם ‹c17›
+- מתי נבנה יקב ראשון לציון?
+  - Kosher Wine: הבנייה החלה עד 1889, והחלק הראשון הושלם ב-1890 ‹c33›
+  - Wine With Seth: נפתח ב-1890 ‹c35›
+- מתי הוקמה חברת כרמל?
+  - Kosher Wine: 1896, כדי לייצא יינות ‹c37›
+  - ג'רוזלם פוסט: הברון ייסד את יקב כרמל ב-1882 ‹c39›
+- מי העביר את היקבים לאגודת הכורמים, ומתי?
+  - ynet: ג'יימס רוטשילד, בנו של הברון, ב-1957 ‹c42›
+  - אדם מונטיפיורי (כרמל): ניהול היקבים הועבר לכורמים כבר ב-1906, והם ייסדו את הקואופרטיב ‹c43, c-aud-20261127-5›
+- מתי הוקמה פיק"א?
+  - JTA (1934): ב-1924, בנשיאות ג'יימס דה רוטשילד ‹c55›
+  - האנציקלופדיה: בסוף 1923 ‹c56›
+- מתי נפטרה אשת הברון?
+  - הקרן: אשתו עדה נפטרה כמה חודשים אחריו ונקברה לצדו ‹c75›
+  - ג'רוזלם פוסט: היא נפטרה שנה אחריו ‹c76›
+- האם רוטשילד הוא שהקים את תעשיית היין המסחרית בארץ?
+  - Wine With Seth: התערבותו ב-1882 הפכה את ייצור היין לתעשייה מסחרית אמיתית ‹c78›
+  - ג'רוזלם פוסט: ליקב ציון של משפחת שור יש מורשת שראשיתה ב-1848, הרבה לפני כרמל והברון ‹c77›
+- מהו היקב הוותיק ביותר בישראל שעדיין פועל?
+  - ynet (כתבה שיווקית): היקב של כרמל בזיכרון יעקב הוא היקב המסחרי הפעיל הוותיק במדינה ‹c-aud-20261127-7›
+  - אדם מונטיפיורי: יקב אפרת, שייסד זאב זיידה טפרברג ב-1870, פועל עד היום בשם טפרברג ‹c-aud-20261127-8›
+  - ג'רוזלם פוסט: יקב ציון של משפחת שור מייצר יין ברציפות מאז 1848 ‹c-aud-20261127-9›
+- מתי הוקמה חברת היצוא Carmel Wine Co.?
+  - Kosher Wine: ב-1896, כדי לייצא יינות ‹c-aud-20261127-11›
+  - אדם מונטיפיורי (כרמל): ב-1895, בידי א"ז לוין-אפשטיין; משרד היצוא הראשון נפתח בוורשה ב-1896 ‹c-aud-20261127-12›
+  - eTurboNews: החברה החלה לפעול ב-1895 ‹c-aud-20261127-13›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d10 יושבה (settle 24.11): מתי ביקר הברון בארץ בפעם הראשונה? · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rothschild-baron-edmond-james-de
+- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: תאריך הקמת יקב כרמל: 1882 (ויקיפדיה), 1889-1890 (ראשון לציון), 1891-1892 (זכרון יעקב), ושם המותג 'כרמל' רק מ-1896
+- מחלוקת שנרשמה במחקר: מועד העברת היקבים לאגודת הכורמים: 1906 לעומת 1957
+- מחלוקת שנרשמה במחקר: תאריך הקמת PICA: 1923 או 1924
+- מחלוקת שנרשמה במחקר: שנת מותו: 1934 ברוב המקורות, 1935 בערך אחד בקיצור Encyclopedia.com

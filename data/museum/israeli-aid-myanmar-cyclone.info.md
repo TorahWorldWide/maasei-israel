@@ -1,0 +1,328 @@
+# דף מידע: צוותי סיוע ישראליים יצאו למיאנמר אחרי הציקלון נארגיס, עם רופאים, אחיות ומומחי מים
+
+`israeli-aid-myanmar-cyclone` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c6** חברי ההנהלה של IsraAID מייצגים 15 ארגונים לא ממשלתיים בישראל.
+  - ציטוט: „The executive members of IsraAID who represent 15 non-governmental organizations in Israel“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 9 · confirmed
+- **c32** לפי JTA, יותר ממיליון איש נותרו חסרי בית וללא מזון ומי שתייה בטוחים.
+  - ציטוט: „More than a million people have been left homeless and without food or safe drinking water.“
+  - [JTA, 2008](https://www.jta.org/?p=423838) · שורה 3 · confirmed
+- **c5** ארגון IsraAID החליט לשלוח צוות קטן של רופאים, אחיות ומומחי מים למיאנמר כדי לתת סיוע מיידי.
+  - ציטוט: „They decided to send a small expert team of doctors, nurses and water specialists to Myanmar to provide immediate relief.“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 6 · confirmed
+- **c8** צוות המתנדבים נבחר משני ארגונים ישראליים לא ממשלתיים: F.I.R.S.T ו-Israeli Flying Aid.
+  - ציטוט: „selected a team of volunteers from two Israeli NGOs: Fast Israeli Rescue & Search Team (F.I.R.S.T) and Israeli Flying Aid.“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 9 · confirmed
+- **c30** צוות של רופאים, אחיות ומומחי מים מתנדבים משני ארגונים ישראליים הגיע לאזור ב-8 במאי וצפוי להישאר שלושה שבועות.
+  - ציטוט: „A team of Israeli volunteer doctors, nurses and water specialists from two Israeli nongovernmental organizations arrived in the area May 8 and is expected to stay three weeks.“
+  - [JTA, 2008](https://www.jta.org/?p=423838) · שורה 4 · confirmed
+- **c11** הרופאים והאחיות הישראלים יטפלו בחולים, ומומחי המים יסייעו להעריך איזה מים בטוחים ביותר לשתייה מיידית.
+  - ציטוט: „the Israeli doctors and nurses will treat the sick, and the water experts will help assess what water is safest for immediate human consumption“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 13 · confirmed
+- **c23** משרד החוץ שלח צוותים מיחידת החיפוש וההצלה של צה"ל וכן צוות של 10 רופאים ואחיות ישראלים.
+  - ציטוט: „The Foreign Ministry sent teams from the IDF's highly trained search-and-rescue team as well as a 10-member team of top Israeli doctors and nurses.“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 5 · confirmed
+- **c24** ישראל שלחה גם ציוד נחוץ, ובו יריעות פלסטיק, מזון, מכשירי חשמל ביתיים ומסנני מים.
+  - ציטוט: „The Jewish State also dispatched badly needed supplies, including plastic sheeting, food, household appliances and water filters.“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 5 · confirmed
+- **c1** עובדי סיוע ישראליים יצאו לאזור שנפגע מהאסון במיאנמר.
+  - ציטוט: „Israeli relief workers have flown out to the disaster torn region“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 4 · confirmed
+- **c7** שחר זהבי, מנהל IsraAID, סיפר ש-IsraAID החליטו לנסות למצוא דרך לסייע לאחר שראו בטלוויזיה מה קורה בבורמה.
+  - ציטוט: „We saw on the TV what was happening in Burma and decided that we would have to try and find a way to provide assistance“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 8 · confirmed
+- **c10** הצוות, שיצא תחת מטריית IsraAID ובשיתוף האו"ם, צפוי לשהות במיאנמר שלושה שבועות.
+  - ציטוט: „the team is expected to stay in Myanmar for three weeks“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 12 · confirmed
+- **c26** דובר שגרירות מיאנמר בתל אביב הביע הערכה לממשלת ישראל ולארגונים הלא ממשלתיים שמספקים סיוע.
+  - ציטוט: „A spokesman from the Myanmar Embassy in Tel Aviv expressed gratitude to the Israeli government and non-governmental organizations“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 7 · confirmed
+- **c2** לפי המאמר, הציקלון נארגיס פגע במיאנמר ב-3 במאי, ויש מומחים הסבורים שהשפעתו עלולה להיות חמורה מזו של צונאמי 2004.
+  - ציטוט: „the impact of Cyclone Nargis, which struck Myanmar on May 3, could be worse than the 2004 tsunami“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 5 · confirmed
+- **c55** לפי האו"ם, יותר ממיליון בני אדם זקוקים למקלט ולסיוע מציל חיים, ו-5,000 קמ"ר מאזור הדלתא מוצפים.
+  - ציטוט: „כרגע ידוע לנו על יותר ממיליון בני אדם שזקוקים למקלט ולסיוע מציל חיים“
+  - [וואלה! חדשות, מאי 2008](https://news.walla.co.il/item/1278135) · שורה 6 · confirmed
+- **c12** לפי המאמר, הניצולים נותרו חסרי בית עם מחסור במזון ובמי שתייה בטוחים.
+  - ציטוט: „those still alive are homeless and running low on food and safe drinking water“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 14 · confirmed
+- **c52** החונטה הצבאית הכריזה על שלושה ימי אבל לזכר קורבנות הציקלון.
+  - ציטוט: „החונטה הצבאית הכריזה היום על שלושה ימי אבל לזכר קורבנות הציקלון“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 9 · confirmed
+- **c17** ישראל מצטרפת למדינות שעומדות להציע סיוע למיאנמר לאחר ציקלון שהותיר לפחות 22,500 הרוגים.
+  - ציטוט: „Israel is joining the list of countries set to offer aid to Myanmar in the wake of a cyclone storm last weekend that left at least 22,500 people dead.“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 3 · confirmed
+- **c37** ממשלת מיאנמר דיווחה על מספר קורבנות נמוך בהרבה, 78 אלף הרוגים.
+  - ציטוט: „עם זאת, ממשלת מיאנמר מדווחת על מספר קורבנות נמוך בהרבה, העומד על 78 אלף הרוגים“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 6 · confirmed
+- **c14** לפי המאמר, IsraAID שלח סיוע לאחר הוריקן קטרינה ולאחר צונאמי 2004.
+  - ציטוט: „They sent relief after Hurricane Katrina, they were on the scene giving relief after the 2004 tsunami“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 17 · confirmed
+- **c15** לפי המאמר, תרומות למימון הסיוע הישראלי מגיעות מארגונים ומאנשים פרטיים ברחבי העולם.
+  - ציטוט: „Donations to help fund Israeli relief are provided by organizations and individuals around the world“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 18 · confirmed
+- **c51** קהילה יהודית קטנה התקיימה בבורמה מאז המאה ה-19, ובשיאה מנתה 1,200 איש.
+  - ציטוט: „At its peak, the Jewish population in Burma was only 1,200 and most left during the Holocaust, when Japan invaded the country.“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 11 · confirmed
+- **c9** ד"ר אפרים לאור, שמתואר כמומחה ההצלה הבכיר של ישראל, עומד בראש צוות הסיוע ויש לו קשר ישיר עם האו"ם.
+  - ציטוט: „who is in direct contact with the United Nations, heads the relief team.“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 10 · confirmed
+- **c25** שחר זהבי מ-IsrAid אמר שמיאנמר תספק ויזות לצוותים עד בוקר יום רביעי.
+  - ציטוט: „would provide visas for the teams by Wednesday morning“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 6 · confirmed
+- **c19** ארגון הסיוע הישראלי "לתת" עמד לשלוח שני אנשים לסקור את האזור ולהעריך את צורכי הסיוע הדחוף.
+  - ציטוט: „Israeli non-profit group Latet will also be sending two people to survey the area in order to gain a better perspective on the necessary emergency aid.“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 5 · confirmed
+- **c31** צוות סיוע של הארגון הישראלי "לתת" הגיע למיאנמר יומיים אחר כך, אף שהחונטה סירבה להכניס רוב צוותי הסיוע, לפי ynet.
+  - ציטוט: „An aid team from Israel’s Latet-Israeli Humanitarian Aid organization arrived in Myanmar two days later“
+  - [JTA, 2008](https://www.jta.org/?p=423838) · שורה 5 · confirmed
+- **c16** הצוות הוטל גם לדווח לישראל על השלבים הבאים של הסיוע.
+  - ציטוט: „The team would also be charged with reporting back to Israel about the next stages of relief.“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 7 · confirmed
+- **c28** לפי הדיווח, צוותי החיפוש וההצלה של ישראל מומחים בחילוץ ניצולים מהריסות.
+  - ציטוט: „Israel's search and rescue teams are expert in extracting survivors from rubble and wreckage“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 8 · confirmed
+- **c22** משרד החוץ הוציא אזהרת מסע לתיירים ישראלים במיאנמר בשל נזק כבד לתשתיות.
+  - ציטוט: „the Foreign Ministry has also issued a travel warning for Israeli tourists going to Myanmar“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 8 · confirmed
+- **c21** וינטרויב אמר שהוא מלא גאווה על כך שערב יום העצמאות ה-60 של ישראל יש לישראלים הכוח להציע עזרה.
+  - ציטוט: „the fact that on the eve of the State of Israel's 60th Independence Day of all times us Israelis have the power to offer help fills me with a sense of pride“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 7 · confirmed
+- **c48** לפי IsraAID, זו התגובה החירום השלישית שלו במיאנמר, אחרי הציקלון נארגיס ב-2008 ושיטפונות ב-2015.
+  - ציטוט: „This is IsraAID's third emergency response in Myanmar, following Cyclone Nargis in 2008 and major floods in 2015.“
+  - [GlobalGiving / IsraAID, 2025](https://www.globalgiving.org/projects/myanmar-earthquake-emergency-response/) · שורה 7 · confirmed
+- **c38** שליח האיחוד האירופי בינגון אמר שהשיקום ייקח הרבה יותר משנה.
+  - ציטוט: „האסון כבד ביותר וייקח הרבה יותר משנה כדי לשקם את האזור שנפגע“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 7 · confirmed
+- **c39** המשטר הצבאי רמז שיסכים לקבל אספקה אך לא יאפשר כניסה של צוותי סיוע זרים.
+  - ציטוט: „המשטר הצבאי רמז כי יסכים לקבל אספקה, אך לא יאפשר כניסה של צוותי סיוע זרים“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 7 · confirmed
+- **c53** לפי ynet, רשויות מיאנמר סירבו לקבל עזרה בינלאומית למרות הכאוס והדיווחים על 100 אלף הרוגים.
+  - ציטוט: „הרשויות במיאנמר עדיין מסרבות לקבל עזרה“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540932,00.html) · שורה 3 · confirmed
+- **c42** דובר תוכנית המזון של האו"ם התלונן שמונעים מאנשי רפואה בינלאומיים ויזות ושגם מזון הכרחי מעוכב.
+  - ציטוט: „זה מספיק שמונעים מאנשי רפואה בינלאומיים מוסמכים מלקבל ויזות, אבל זה מתסכל עוד יותר שמזון לו זקוקים באופן קריטי מעוכב“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540932,00.html) · שורה 5 · confirmed
+- **c40** שגריר צרפת באו"ם אמר שהעיכובים של שלטונות מיאנמר במשלחות הסיוע הרפואי גובלים בפשע נגד האנושות.
+  - ציטוט: „כי העיכובים שמטילים שלטונות מיאנמר על משלחות הסיוע הרפואי למדינה, גובלות בפשע נגד האנושות“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 8 · confirmed
+- **c20** מנהל "לתת", ערן וינטרויב, אמר שבימים הראשונים שליטי מיאנמר לא איפשרו לעובדי סיוע להיכנס לאזור, אך שינו כיוון לאחר שהבינו שהם זקוקים לעזרה.
+  - ציטוט: „Myanmar's rulers did not let relief workers enter the area in the first few days following the cyclone, but changed course after realizing they need help.“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 6 · confirmed
+- **c13** זהבי אמר שהצוות הישראלי לא נתקל בבעיות בעבודה מול שגרירות מיאנמר בתל אביב ואינו צופה בעיות בעתיד, למרות דיווחים שהשליטים הצבאיים חוסמים עובדי סיוע זרים.
+  - ציטוט: „the Israeli team has noticed no problems when working with the Myanmar Embassy in Tel Aviv, and foresees no problems in the future“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 15 · confirmed
+- **c49** ב-5 במאי אישר שר החוץ של מיאנמר כי מספר ההרוגים מהציקלון הגיע ל-10,000.
+  - ציטוט: „Министр иностранных дел Мьянмы подтвердил в понедельник вечером, что число жертв“
+  - [NEWSru.co.il, 5.5.2008](https://www.newsru.co.il/world/5may2008/myanmar411.html) · שורה 2 · confirmed
+- **c35** כלי התקשורת המקומיים דיווחו על 22,980 הרוגים, 42,119 נעדרים ו-1,383 פצועים.
+  - ציטוט: „כלי התקשורת המקומיים דיווחו על 22,980 הרוגים, 42,119 נעדרים ו-1,383 פצועים בציקלון הקטלני ביותר“
+  - [וואלה! חדשות, מאי 2008](https://news.walla.co.il/item/1278135) · שורה 4 · confirmed
+- **c27** לפי הדיווח, 23,000 בני אדם נמצאו מתים אחרי הציקלון נארגיס.
+  - ציטוט: „23,000 people have been found dead after the deadly cyclone, named Nargis, whipped through the poor Asian country.“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 8 · confirmed
+- **c41** התקשורת המקומית במיאנמר דיווחה על לפחות 23 אלף הרוגים ו-42 אלף נעדרים.
+  - ציטוט: „התקשורת המקומית במיאנמר מדווחת כי באסון הטבע נהרגו לפחות 23 אלף בני אדם, כאשר עוד 42 אלף מוגדרים כנעדרים“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540932,00.html) · שורה 9 · confirmed
+- **c29** לפי הדיווח, 41,000 בני אדם נעדרים וארגוני סיוע מעריכים שיותר מ-50,000 מתו.
+  - ציטוט: „There are still 41,000 people "missing" and aid groups are estimating upwards of 50,000 dead.“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · שורה 8 · confirmed
+- **c3** לפי המאמר, ארגוני סיוע מסוימים מאמינים שעד 100,000 בני אדם נהרגו באסון.
+  - ציטוט: „some aid agencies believe as many as 100,000 people were killed in the disaster“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · שורה 5 · confirmed
+- **c34** לפי מידע שהגיע לשגרירות האמריקאית, יותר מ-100 אלף בני אדם נהרגו ויותר ממיליון איבדו את בתיהם.
+  - ציטוט: „יותר מ-100 אלף בני אדם נהרגו, ויותר ממיליון איבדו את בתיהם בסופת הציקלון הקטלנית שפגעה במיאנמר“
+  - [וואלה! חדשות, מאי 2008](https://news.walla.co.il/item/1278135) · שורה 2 · confirmed
+- **c36** בדיווח מאוחר יותר נמסר שמספר ההרוגים בציקלון עלה ל-133 אלף.
+  - ציטוט: „מספר ההרוגים בסופת הציקלון "נרגיס" במיאנמר עלה ל-133 אלף בני אדם“
+  - [וואלה! חדשות, 2008](https://news.walla.co.il/item/1283955) · שורה 6 · confirmed
+- **c18** ארגון FIRST הכין צוות של 12 אנשי רפואה והצלה שיצא למיאנמר באותו שבוע כדי לטפל בפצועים.
+  - ציטוט: „FIRST, which is putting together a team of 12 medical and rescue professionals to depart for Myanmar this week and help treat the injured.“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · שורה 4 · confirmed
+- **c43** חברת הביטוח הראל שיגרה משלחת איתור וחילוץ כדי לאתר ישראלי נעדר בן 26 מצור הדסה.
+  - ציטוט: „חברת הביטוח הראל הודיעה שתשגר היום משלחת איתור וחילוץ, בניסיון לאתר את עמית אפרתי“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540932,00.html) · שורה 10 · confirmed
+- **c56** בראשית מאי 2008 פגע הציקלון נארגיס במיאנמר, ולפי JTA יותר ממיליון איש נותרו בלי בית, בלי מזון ובלי מי שתייה בטוחים.
+  - ציטוט: „More than a million people have been left homeless and without food or safe drinking water.“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://jta.org/?p=423838) · שורה 3 · confirmed
+- **c57** בראשית מאי 2008 פגע הציקלון נארגיס במיאנמר, ולפי JTA יותר ממיליון איש נותרו בלי בית, בלי מזון ובלי מי שתייה בטוחים.
+  - ציטוט: „Cyclone Nargis struck southern Burma on May 2-3, 2008, killing at least 140,000 people“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone) · שורה 29 · confirmed
+- **c58** מתי: מאי 2008
+  - ציטוט: „Cyclone Nargis struck southern Burma on May 2-3, 2008, killing at least 140,000 people“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone) · שורה 29 · confirmed
+- **c60** היא פגעה במיאנמר בראשית מאי 2008.
+  - ציטוט: „Cyclone Nargis struck southern Burma on May 2-3, 2008, killing at least 140,000 people“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone) · שורה 29 · confirmed
+- **c61** כמה אנשים נהרגו? המקורות נותנים מספרים שונים מאוד.
+  - ציטוט: „Cyclone Nargis struck southern Burma on May 2-3, 2008, killing at least 140,000 people“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone) · שורה 29 · confirmed
+- **c62** כמה אנשים נהרגו? המקורות נותנים מספרים שונים מאוד.
+  - ציטוט: „well over 90,000 people were confirmed dead“
+  - [Human Rights Watch: "I Want to Help My Own People" (2010)](https://hurricanescience.org/history/storms/2000s/cyclonenargis/index.html) · שורה 25 · confirmed
+- **c63** החונטה השלטת במיאנמר הציבה מכשולים בפני משלחות סיוע זרות.
+  - ציטוט: „The military government blocked large-scale international relief efforts by delaying the issuance of visas to aid workers“
+  - [JTA: Israeli relief workers reach Myanmar (13 May 2008)](https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone) · שורה 30 · confirmed
+- **c67** לפי מידע שהגיע לשגרירות האמריקאית, ומקורות באו"ם ובצלב האדום, יותר מ-100 אלף הרוגים
+  - ציטוט: „both the Red Cross and United Nations had estimated a death toll above 100,000“
+  - [RTÉ News: Burma cyclone death toll](https://www.rte.ie/news/2008/0516/103368-burma/) · שורה 3 · confirmed
+- **c68** לפי מידע שהגיע לשגרירות האמריקאית, ומקורות באו"ם ובצלב האדום, יותר מ-100 אלף הרוגים
+  - ציטוט: „המידע שאנו מקבלים מצביע על כך שמניין ההרוגים באזור דלתת נהר האירוואדי עלול להיות גבוה יותר מ-100 אלף“
+  - [RTÉ News: Burma cyclone death toll](https://www.ynet.co.il/articles/0,7340,L-3540792,00.html) · שורה 4 · confirmed
+- **c-aud-20261127-1** לפי הטלוויזיה הממלכתית במיאנמר, ב-16 במאי 2008 היו 77,738 הרוגים ועוד 55,917 נעדרים, יחד יותר מ-130 אלף הרוגים ונעדרים
+  - ציטוט: „state television in the army-ruled former Burma said 77,738 people were dead and another 55,917 missing“
+  - [The Irish Times, Burma says 130,000 dead or missing, 16 May 2008](https://www.irishtimes.com/news/burma-says-130-000-dead-or-missing-1.822847) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי Arutz Sheva, משרד החוץ שלח צוותים מיחידת החיפוש וההצלה של צה"ל.
+  - ציטוט: „The Foreign Ministry sent teams from the IDF's highly trained search-and-rescue team“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי Ynetnews, משרד החוץ הודיע שישלח חבילת סיוע ראשונית של תרופות וציוד רפואי בשווי 100 אלף דולר, במשותף עם הג'וינט.
+  - ציטוט: „The Foreign Ministry will be sending an initial $100,000 aid package comprising medicine and medical equipment“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** Ynetnews: ארגון FIRST הכין צוות של 12 אנשי רפואה והצלה
+  - ציטוט: „FIRST, which is putting together a team of 12 medical and rescue professionals“
+  - [Ynetnews, מאי 2008](https://www.ynetnews.com/articles/0,7340,L-3540460,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** JTA: בני ברית מימנו את IsraAID כדי לשלוח 10 עובדי סיוע, ובהם פרמדיקים, רופאים, אחיות ומומחי מים
+  - ציטוט: „send 10 relief workers, including paramedics, doctors, nurses and water specialists“
+  - [JTA, Jewish groups mobilize for Myanmar, 6 May 2008](https://www.jta.org/2008/05/06/default/jewish-groups-mobilize-for-myanmar) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** Arutz Sheva: משרד החוץ שלח צוות של 10 רופאים ואחיות
+  - ציטוט: „a 10-member team of top Israeli doctors and nurses“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** Arutz Sheva: בשיאה מנתה הקהילה 1,200 איש
+  - ציטוט: „At its peak, the Jewish population in Burma was only 1,200“
+  - [Arutz Sheva / Israel National News, 2008](https://www.israelnationalnews.com/news/126093) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** Aish: בשנות ה-30 חיו בבורמה כ-3,000 יהודים
+  - ציטוט: „By the 1930s, about 3,000 Jews lived in Burma“
+  - [Aish, Jews of Myanmar: 10 Facts](https://aish.com/jews-of-myanmar-10-facts/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** ב-2008 היה IsraAID ארגון גג ישראלי של מתנדבים לסיוע הומניטרי, שחברי הנהלתו ייצגו 15 ארגונים לא ממשלתיים בישראל.
+  - ציטוט: „The executive members of IsraAID who represent 15 non-governmental organizations in Israel“
+  - [ISRAEL21c, מאי 2008](https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src1** ISRAEL21c, מאי 2008 · press · https://archive.israel21c.org/social-action-2/israel-flies-in-relief-volunteers-to-myanmar/
+- **src3** JTA, 2008 · press · https://www.jta.org/?p=423838
+- **src4** Arutz Sheva / Israel National News, 2008 · press · https://www.israelnationalnews.com/news/126093
+- **src5** וואלה! חדשות, מאי 2008 · press · https://news.walla.co.il/item/1278135
+- **src6** וואלה! חדשות, 2008 · press · https://news.walla.co.il/item/1283955
+- **src7** Ynetnews, מאי 2008 · press · https://www.ynetnews.com/articles/0,7340,L-3540460,00.html
+- **src8** Ynetnews, מאי 2008 · press · https://www.ynetnews.com/articles/0,7340,L-3540932,00.html
+- **src9** GlobalGiving / IsraAID, 2025 · organisation · https://www.globalgiving.org/projects/myanmar-earthquake-emergency-response/
+- **src10** NEWSru.co.il, 5.5.2008 · press · https://www.newsru.co.il/world/5may2008/myanmar411.html
+- **src11** JTA: Israeli relief workers reach Myanmar (13 May 2008) · press · https://jta.org/?p=423838
+- **src12** JTA: Israeli relief workers reach Myanmar (13 May 2008) · press · https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone
+- **src13** Human Rights Watch: "I Want to Help My Own People" (2010) · organisation · https://hurricanescience.org/history/storms/2000s/cyclonenargis/index.html
+- **src14** RTÉ News: Burma cyclone death toll · press · https://www.rte.ie/news/2008/0516/103368-burma/
+- **src15** RTÉ News: Burma cyclone death toll · press · https://www.ynet.co.il/articles/0,7340,L-3540792,00.html
+- **src9001** The Irish Times, Burma says 130,000 dead or missing, 16 May 2008 · press · https://www.irishtimes.com/news/burma-says-130-000-dead-or-missing-1.822847
+- **src9002** JTA, Jewish groups mobilize for Myanmar, 6 May 2008 · press · https://www.jta.org/2008/05/06/default/jewish-groups-mobilize-for-myanmar
+- **src9003** Aish, Jews of Myanmar: 10 Facts · other · https://aish.com/jews-of-myanmar-10-facts/
+
+## תמונות (29)
+
+- **m1** עצי דקל מתכופפים תחת רוח וגשם חזקים, ברקע בתים ובניין, בצילום מתוך הציקלון נארגיס במיאנמר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg · Wikimedia Commons · קרדיט: Mohd Nor Azmil Abdul Rahman · רישיון: CC BY 2.0
+- **m2** תצלום לוויין של הציקלון נארגיס סמוך לפגיעתו ביבשה במיאנמר, 2 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg · Wikimedia Commons · קרדיט: NASA · רישיון: Public domain
+- **m3** תצלום לוויין של הציקלון נארגיס מעל מפרץ בנגל, 1 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg · Wikimedia Commons · קרדיט: NASA · רישיון: Public domain
+- **m4** תצלום לוויין של הציקלון נארגיס מעל מפרץ בנגל, מדרום למיאנמר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_seen_by_Envisat.jpg · Wikimedia Commons · קרדיט: Envisat satellite · רישיון: CC BY-SA 3.0 igo
+- **m5** מסוק של תוכנית המזון העולמית נושא ציוד לטיהור מים מעל אזור הדלתא במיאנמר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690935033%29.jpg · Wikimedia Commons · קרדיט: AusAID · רישיון: CC BY 2.0
+- **m6** תעלת ניקוז סתומה ומלאה במים עומדים ובפסולת, ליד בית וקו עצים פגועים בעיירה בוגאלה שבדלתת האיראוואדי, כשישה שבועות לאחר הציקלון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690956103%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m7** מבט מהאוויר על שדות אורז מוצפים וכפרים סמוכים בדלתת האיראוואדי לאחר הציקלון נארגיס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690701526%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m8** מסוק של תוכנית המזון העולמית נוחת באתר נחיתה מאולתר ואנשים נושאים ממנו ארגזי ציוד סיוע בבוגאלה שבדלתת האיראוואדי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690891493%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m9** תצלום לוויין של הציקלון נארגיס מעל מיאנמר ומפרץ בנגל, מאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nargis_2008-05-03_0425Z.jpg · Wikimedia Commons · קרדיט: NASA image by Jeff Schmaltz, MODIS Rapid Response Team, Goddard Space Flight Center. Caption by Jesse Allen. · רישיון: Public domain
+- **m10** השוואה בין שני תצלומי לוויין של אזור יאנגון, מ-18 במרץ ומ-5 במאי 2008, הקשורים לציקלון נארגיס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_flooding_around_Yangon_from_space.jpg · Wikimedia Commons · קרדיט: Jesse Allen of NASA using data from the USGS · רישיון: Public domain
+- **m22** משאיות טעונות בארגזי סיוע של USAID בשדה התעופה אוטאפאו שבתאילנד, 22 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Trucks_loaded_with_supplies_from_USAID%2C_in_Thailand%2C_080522-M-8531A-090.jpg · Wikimedia Commons · קרדיט: U.S. Marine Corps photo by Sgt. Andres · רישיון: Public domain
+- **m23** אנשי חיל האוויר האמריקאי מכסים משטח בקבוקי מים ברשת מטען באוטאפאו שבתאילנד, 11 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080511-F-1590C-002_Airmen_prepared_to_give_more.jpg · Wikimedia Commons · קרדיט: USAF Photo/Senior Airman Sonya Croston · רישיון: Public domain
+- **m24** אנשי חיל האוויר האמריקאי אורזים מים בבקבוקים לסיוע לנפגעי נארגיס, אוטאפאו שבתאילנד, 11 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080511-F-1590C-533_Airmen_with_bottled_water.jpg · Wikimedia Commons · קרדיט: U.S. Air Force photo/Senior Airman Sonya Croston · רישיון: Public domain
+- **m25** אדמירל טימותי קיטינג מדבר באוטאפאו שבתאילנד על משלוחי סיוע אמריקאיים לבורמה, 12 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080512-F-1590C-007_CDRUSPACOM_Timothy_J._Keating_at_U-Tapao%2C_Thailand.jpg · Wikimedia Commons · קרדיט: USAF Photo/Senior Airman Sonya Croston · רישיון: Public domain
+- **m26** מטוס הרקולס C-130 אמריקאי ממריא מאוטאפאו שבתאילנד לטיסה הראשונה לבורמה, 12 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080512-F-1590C-539_36AS_C-130H_74-2133_U-Tapao.jpg · Wikimedia Commons · קרדיט: U.S. Air Force/Senior Airman Sonya Croston · רישיון: Public domain
+- **m27** אנשי חיל האוויר האמריקאי מעמיסים ציוד סיוע על מטוס C-130 באוטאפאו שבתאילנד, 12 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080512-F-1590C-553_Loading_relief_supplies_at_U-Tapao.jpg · Wikimedia Commons · קרדיט: U.S. Air Force photo/Senior Airman Sonya Croston · רישיון: Public domain
+- **m28** משטחי מים של USAID בתוך מטוס C-130 בשדה התעופה אוטאפאו שבתאילנד, 12 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080512-M-2764H-078_Pallets_of_water_from_USAID.jpg · Wikimedia Commons · קרדיט: U.S. Marine Corps photo by Lance Cpl. Robert A. Harding · רישיון: Public domain
+- **m29** אנשי צבא אמריקאים ובורמזים פורקים חבילות מזון ממטוס C-130 בנמל התעופה של יאנגון, 12 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080512-M-8531A-238_unload_from_C-130_at_Yangon.jpg · Wikimedia Commons · קרדיט: U.S. Marine Corps photo by Sgt. Andres Alcaraz · רישיון: Public domain
+- **m30** טכנאי חיל האוויר האמריקאי בודק את מערכת הנחיתה של מטוס C-130 לפני טיסת סיוע לבורמה, 13 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080513-F-0561K-043_preflight_checks_on_C-130.jpg · Wikimedia Commons · קרדיט: United States Air Force photo by Senior Airman Brian Kimball · רישיון: Public domain
+- **m31** אנשי חיל האוויר האמריקאי מעמיסים מטען סיוע על מטוס C-130, 13 במאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:080513-F-0561K-144_Loading_relief_supplies.jpg · Wikimedia Commons · קרדיט: United States Air Force photo by Senior Airman Brian Kimball · רישיון: Public domain
+- **m32** פגישה קהילתית באזור שנפגע מהציקלון בדלתת האיראוואדי, מיאנמר, 2008. בתצלום איש הסיוע האוסטרלי ריצ'רד מור.
+  - מקור: https://commons.wikimedia.org/wiki/File:AusAID%27s_Richard_Moore_%28bottom_right%29_attends_a_community_meeting_in_the_cyclone_affected_area_in_the_Irrawaddy_Delta._Myanmar%2C_2008._Photo-_Marianne_Jago%2C_AusAID_%2810673418783%29.jpg · Wikimedia Commons · קרדיט: Marianne Jago/AusAID · רישיון: CC BY 2.0
+- **m33** אנשי כפר בודקים שק אורז מסיוע המזון האוסטרלי של תוכנית המזון העולמית אחרי נארגיס, מאי 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Australia_provided_emergency_food_aid_to_Burma_following_Cyclone_Nargis%2C_May_2008._Photo-_Anna-Leena_Rasanen%2C_WFP_-_AusAID_%2810673301595%29.jpg · Wikimedia Commons · קרדיט: Department of Foreign Affairs and Trade · רישיון: CC BY 2.0
+- **m34** פריקת סיוע אוסטרלי ממטוס מטען במיאנמר אחרי נארגיס, 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Australian_aid_being_unloaded_in_Myanmar_in_response_to_Cyclone_Nargis%2C_2008._Photo-_AusAID_%2810673679205%29.jpg · Wikimedia Commons · קרדיט: AusAID · רישיון: CC BY 2.0
+- **m35** חיילים בורמזים ליד קרטונים של סיוע אוסטרלי במיאנמר, 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Australian_aid_being_unloaded_in_Myanmar_in_response_to_Cyclone_Nargis%2C_2008._Photo-_AusAID_%2810673724276%29.jpg · Wikimedia Commons · קרדיט: AusAID · רישיון: CC BY 2.0
+- **m36** חיילים בורמזים ומשאית צבאית בפריקת סיוע אוסטרלי ממטוס, מיאנמר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Australian_aid_being_unloaded_in_Myanmar_in_response_to_Cyclone_Nargis%2C_2008._Photo-_AusAID_%2810673729926%29.jpg · Wikimedia Commons · קרדיט: Department of Foreign Affairs and Trade · רישיון: CC BY 2.0
+- **m37** מסוקי תוכנית המזון העולמית בשדה התעופה של רנגון, מוכנים להטסת צוותי סיוע ואספקה לדלתת האיראוואדי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690639615%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m38** מחסן זמני של תוכנית המזון העולמית בעיירה בוגאלה: אורז וערכות משפחה של יוניצ'ף, בבוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690753514%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m39** אנשים ליד עגלת עץ עמוסה בשקי יוניצ'ף בבוגאלה שבדלתת האיראוואדי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690773784%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+- **m40** מחסנים זמניים של תוכנית המזון העולמית בבוגאלה, מוקד לוגיסטי לארגוני סיוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_%2810690793574%29.jpg · Wikimedia Commons · קרדיט: Neryl Lewis, RRT · רישיון: CC BY 2.0
+
+## סרטונים (3)
+
+- **m11** קטעי וידאו מאזור הדלתא שנפגע קשה מהציקלון נארגיס, ובהם צוותי הצלה ישראליים שהצליחו להגיע לאזור. · https://www.youtube.com/watch?v=GnpjDN9hmZs · israeligirl67
+- **m12** דיווח של אל-ג'זירה באנגלית על פעילות הסיוע של Israeli Flying Aid בדלתת האיראוואדי בבורמה לאחר הציקלון של 2008. · https://www.youtube.com/watch?v=h7XN51C_gMw · Israeli Flying Aid
+- **m13** דיווח של אל-ג'זירה מהעיירה מאובין ומדלתת האיראוואדי, שבה איבדו חקלאים באזור אורז את מקור פרנסתם בעקבות הציקלון. · https://www.youtube.com/watch?v=UqZ-rKrlaho · Al Jazeera English
+
+## מחלוקות (4)
+
+- כמה בני אדם נהרגו בציקלון נארגיס?
+  - שר החוץ של מיאנמר אישר ב-5 במאי 10,000 הרוגים ‹c49›
+  - לפי Ynetnews, לפחות 22,500 הרוגים ‹c17›
+  - לפי וואלה!, התקשורת המקומית דיווחה על 22,980 הרוגים, 42,119 נעדרים ו-1,383 פצועים ‹c35›
+  - לפי Arutz Sheva ו-Ynetnews, כ-23,000 הרוגים ‹c27, c41›
+  - לפי Arutz Sheva, ארגוני סיוע העריכו שיותר מ-50,000 מתו, ו-41,000 נעדרו ‹c29›
+  - ממשלת מיאנמר דיווחה על 78 אלף הרוגים ‹c37›
+  - לפי ISRAEL21c, ארגוני סיוע מסוימים העריכו עד 100,000 הרוגים ‹c3›
+  - לפי מידע שהגיע לשגרירות האמריקאית, ומקורות באו"ם ובצלב האדום, יותר מ-100 אלף הרוגים ‹c34, c67, c68›
+  - לפי הטלוויזיה הממלכתית במיאנמר, ב-16 במאי 2008 היו 77,738 הרוגים ועוד 55,917 נעדרים, יחד יותר מ-130 אלף הרוגים ונעדרים ‹c36, c-aud-20261127-1›
+- מה היה גודל הצוות הרפואי הישראלי?
+  - לפי Ynetnews, ארגון FIRST הכין צוות של 12 אנשי רפואה והצלה ‹c18›
+  - לפי Arutz Sheva, משרד החוץ שלח צוות של 10 רופאים ואחיות ‹c23›
+- מה היה גודל הצוות הרפואי הישראלי, ומי שלח אותו?
+  - Ynetnews: ארגון FIRST הכין צוות של 12 אנשי רפואה והצלה ‹c-aud-20261127-4›
+  - JTA: בני ברית מימנו את IsraAID כדי לשלוח 10 עובדי סיוע, ובהם פרמדיקים, רופאים, אחיות ומומחי מים ‹c-aud-20261127-5›
+  - Arutz Sheva: משרד החוץ שלח צוות של 10 רופאים ואחיות ‹c-aud-20261127-6›
+- כמה יהודים חיו בבורמה בשיא הקהילה?
+  - Arutz Sheva: בשיאה מנתה הקהילה 1,200 איש ‹c-aud-20261127-7›
+  - Aish: בשנות ה-30 חיו בבורמה כ-3,000 יהודים ‹c-aud-20261127-8›
+
+## מה לא נמצא
+
+- כמה חולים טופלו ומה העלו בדיקות המים, לא ידוע
+- האם הצוות אכן נשאר שלושה שבועות, לא ידוע
+- מה העלה סקר הצרכים של "לתת" ואיזה סיוע בא בעקבותיו, לא ידוע
+- חברת הביטוח הראל הודיעה שתשגר משלחת איתור וחילוץ כדי לאתר את עמית אפרתי בן 26 מצור הדסה, אחד משני ישראלים שנעדרו באזור, ואם נמצא אין בידינו מידע.
+
+## הערות מהדרך
+
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הדיווחים נבדלים בשם IsraAID (Israel Forum for International Aid או Israel Forum for International Humanitarian Aid) ובהרכב המשלחות ובמספר חבריהן.
+- מחלוקת שנרשמה במחקר: דיווחים שונים על קלות הכניסה: חלקם אומרים שהחונטה מנעה כניסה של רוב צוותי הסיוע, ובדיווח של ה-Jerusalem Post נכתב שהשלטון נעשה נכון יותר לקבל סיוע ישראלי.
+- מחלוקת שנרשמה במחקר: היקף 'השיקום' לטווח ארוך (אימוץ כפר) לא אומת במקורות שנמצאו, והפעילות המתועדת היא בעיקר סיוע חירום.
+- מחלוקת שנרשמה במחקר: הכותרת מדברת על 'ציקלון קטלני' בלי לציין שם. נמצא סיוע מתועד רק לנארגיס (2008), ולא לציקלון מוקה (2023).

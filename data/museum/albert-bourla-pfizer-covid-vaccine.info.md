@@ -1,0 +1,353 @@
+# דף מידע: אלברט בורלה, בן לניצולי שואה מסלוניקי, הוביל את פייזר לחיסון הקורונה הראשון שאושר בארה"ב
+
+`albert-bourla-pfizer-covid-vaccine` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (84)
+
+- **c52** JTA כתבה בינואר 2022 שבורלה הוא בן לשני ניצולי שואה ומנכ"ל ויו"ר חברת התרופות האמריקאית פייזר.
+  - ציטוט: „Bourla is the son of two Holocaust survivors, and he is the CEO and chairman of American pharmaceutical giant Pfizer.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 5 · confirmed
+- **c79** לפי כאן חדשות, אלברט בורלה נולד ב-1962 למשפחה יהודית בסלוניקי, והוריו היו בין 2,000 ניצולי השואה מקהילה של כ-50 אלף איש.
+  - ציטוט: „אלברט בורלא נולד ב-1962 למשפחה יהודית בסלוניקי, יוון. הוריו היו בין 2,000 יהודי סלוניקי ששרדו את השואה, מתוך קהילה שמנתה כ-50 אלף בני אדם.“
+  - [כאן חדשות](https://www.kan.org.il/content/kan-news/local/264129/) · שורה 14 · confirmed
+- **c12** בורלה נולד בסלוניקי שביוון וגדל במשפחה שהכירה את זוועות השואה מקרוב.
+  - ציטוט: „Born in Thessaloniki, Greece, Dr. Bourla was raised in a family that knew the horrors of the Holocaust first-hand.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 9 · confirmed
+- **c16** לפי הביוגרפיה של קרן הפרס, בורלה השקיע בסיכון יותר מ-2 מיליארד דולר והניע את עמיתיו לספק חיסון בטוח ויעיל תוך שמונה חודשים בלבד.
+  - ציטוט: „Investing more than $2 billion dollars at-risk, Albert inspired colleagues to deliver a safe and effective vaccine in just eight months“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 34 · confirmed
+- **c45** לפי JTA (ינואר 2022), חיסון פייזר-BioNTech היה הראשון שאושר על ידי ה-FDA, תחילה לשימוש חירום בדצמבר 2020 ואחר כך לאישור מלא באוגוסט 2021.
+  - ציטוט: „The Pfizer-BioNTech COVID-19 vaccine was the first to be authorized by the Food and Drug Administration, first for emergency use in December 2020 and then for full approval in August 2021.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 6 · confirmed
+- **c29** ב-11 בדצמבר 2020 הוציא ה-FDA את אישור השימוש בחירום (EUA) הראשון לחיסון נגד קורונה.
+  - ציטוט: „the U.S. Food and Drug Administration issued the first emergency use authorization (EUA) for a vaccine for the prevention of coronavirus disease 2019 (COVID-19)“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 5 · confirmed
+- **c1** ב-19 בינואר 2022 הודיעה קרן פרס בראשית כי ד"ר אלברט בורלה, יו"ר ומנכ"ל פייזר, הוא חתן פרס בראשית לשנת 2022.
+  - ציטוט: „Today, The Genesis Prize Foundation announced Dr. Albert Bourla, Chairman and CEO of Pfizer, as the 2022 Genesis Prize Laureate.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 3 · confirmed
+- **c9** לפי הודעת הקרן מינואר 2022, בורלה ביקש להפנות את פרס המיליון דולר לפרויקטים להנצחת קורבנות השואה, בדגש על הקהילה היהודית ביוון.
+  - ציטוט: „Dr. Bourla has asked The Genesis Prize Foundation to direct his $1 million prize award to projects aimed at preserving the memory of the victims of the Holocaust“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 8 · confirmed
+- **c10** לפי עמוד הזוכה באתר הקרן, בורלה ביקש להפנות את פרס המיליון דולר להקמת מוזיאון שואה בעיר הולדתו סלוניקי.
+  - ציטוט: „Dr. Bourla asked The Genesis Prize Foundation to direct his $1 million award towards the establishment of a Holocaust museum in his hometown of Thessaloniki, Greece.“
+  - [Genesis Prize Foundation, עמוד הזוכה 2022](https://www.genesisprize.org/honorees/laureate-2022) · שורה 25 · confirmed
+- **c24** לפי JTA, בורלה עובד בפייזר מאז 1993, אז גויס מיוון למחלקת בריאות בעלי החיים של החברה.
+  - ציטוט: „Bourla has worked for Pfizer since 1993, when he was first recruited from Greece to join the company’s animal health division.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 20 · confirmed
+- **c30** לפי ה-FDA, האישור לחיסון פייזר-BioNTech ניתן לבני 16 ומעלה והתיר את הפצתו בארה"ב.
+  - ציטוט: „in individuals 16 years of age and older. The emergency use authorization allows the Pfizer-BioNTech COVID-19 Vaccine to be distributed in the U.S.“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 5 · confirmed
+- **c70** לפי ynet (נובמבר 2020), משפחת בורלה הגיעה לסלוניקי מספרד לפני כ-600 שנה, והוא בן לניצולי שואה מהקהילה היהודית בעיר.
+  - ציטוט: „משפחתו הגיעה לסלוניקי מספרד לפני כ-600 שנה, והוא בן לניצולי שואה מהקהילה היהודית בעיר שנמחקה כמעט לחלוטין על ידי הנאצים במלחמת העולם השנייה“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 112 · confirmed
+- **c13** לפי קרן פרס בראשית, הוריו של בורלה היו בין 2,000 ניצולים בלבד מקהילה יהודית עתיקה של 50 אלף איש שכמעט נמחקה בידי הנאצים.
+  - ציטוט: „His parents were among only 2,000 survivors out of a once-thriving, ancient Jewish community of 50,000, almost completely wiped out by the Nazis.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 9 · confirmed
+- **c54** בורלה סיפר שביום אחד במרץ 1943 הוקף הגטו בכוחות כיבוש והיציאה נחסמה.
+  - ציטוט: „But one day in March 1943, the ghetto was surrounded by occupational forces and the exit was blocked.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c55** בורלה סיפר שסבו אברהם, סבתו רחל, דודתו גרציאלה ודודו דוד נלקחו למחנה ליד תחנת הרכבת ומשם נשלחו לאושוויץ.
+  - ציטוט: „So later that day, my grandfather, Abraham Bourla, his wife Rachel, his daughter Graziella and his youngest son David were taken to a camp outside the train station and from there, left for Auschwitz.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c40** לפי Forward (פברואר 2021), בורלה, בן לניצולי שואה ספרדים מסלוניקי, סיפר שאביו מויס ודודו אינטו היו עדים לגירוש משפחתם מהגטו לאושוויץ.
+  - ציטוט: „told Radiolab’s Robert Krulwich how his father, Mois, and uncle Into witnessed their family’s deportation from the ghetto to Auschwitz.“
+  - [Forward, סיפור השואה של הוריו של מנכ"ל פייזר](https://forward.com/culture/464340/pfizer-ceo-albert-bourla-covid-vaccine-thessaloniki-jewish-holocaust) · שורה 5 · confirmed
+- **c56** לפי בורלה, אביו ודודו הצליחו להימלט לאתונה ובעזרת שוטרים מקומיים שסייעו ליהודים השיגו תעודות מזויפות עם שמות נוצריים.
+  - ציטוט: „Thanks to local police who were helping Jews escape from the Nazis, they were able to obtain fake IDs with Christian names.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c41** לפי Forward, האחים שרדו את המלחמה באתונה עם מסמכים מזויפים בעזרת קתולים אוהדים, ועבדו במחסן של הצלב האדום.
+  - ציטוט: „The brothers survived the war in Athens with forged papers — courtesy of sympathetic Catholics influenced by Athens’ archbishop — and a job at a Red Cross warehouse.“
+  - [Forward, סיפור השואה של הוריו של מנכ"ל פייזר](https://forward.com/culture/464340/pfizer-ceo-albert-bourla-covid-vaccine-thessaloniki-jewish-holocaust) · שורה 5 · confirmed
+- **c42** לפי Forward, אמו של בורלה, שרה, נעצרה והועברה לכלא, ושוחד שנתן גיסה לראש הנאצים בסלוניקי מקס מרטן הציל את חייה.
+  - ציטוט: „She was transferred to a prison, where a bribe from her brother-in-law to the head Nazi in Thessaloniki, Max Merten, saved her life.“
+  - [Forward, סיפור השואה של הוריו של מנכ"ל פייזר](https://forward.com/culture/464340/pfizer-ceo-albert-bourla-covid-vaccine-thessaloniki-jewish-holocaust) · שורה 6 · confirmed
+- **c58** לפי בורלה, רגע לפני הוצאתה להורג של אמו הגיע חייל גרמני על אופנוע ומסר מסמכים לאחראים על כיתת היורים.
+  - ציטוט: „a German soldier on a motorcycle arrived and handed some papers to the men in charge of the firing squad.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c57** לפי בורלה, לאחר המלחמה אביו ודודו חזרו לסלוניקי, נותרו בלי רכוש והתחילו מאפס כשותפים בעסק משקאות משגשג.
+  - ציטוט: „With nothing to their name, they started from scratch, becoming partners at a successful liquor business that they ran together until they both retired.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c50** בורלה נזכר שאמו אמרה לו שוב ושוב שדבר אינו בלתי אפשרי.
+  - ציטוט: „But he remembers his mother telling him time and again that nothing is impossible.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 35 · confirmed
+- **c27** בורלה אמר שגדל במשפחה יהודית שהאמינה שכל אחד חזק רק כמו החיבורים בקהילה.
+  - ציטוט: „I was brought up in a Jewish family who believed that each of us is only as strong as the bonds of our community“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 11 · confirmed
+- **c53** בורלה אמר באירוע וירטואלי ב-28 בינואר 2021 שהוא משתף בפומבי לראשונה את סיפור משפחתו בשואה.
+  - ציטוט: „it is a story that, for the first time today, I share publicly“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 12 · confirmed
+- **c51** בורלה אמר ל-JTA שסיפורי הוריו עיצבו את זהותו היהודית וברצונו לפעול כדי שדברים כאלה לא יקרו שוב, לא ליהודים ולא לאחרים.
+  - ציטוט: „I had a very strong Jewish identity, and a sense that I want to work with others to make sure that those things never happen again, to us or to others.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 38 · confirmed
+- **c46** בורלה אמר ל-JTA שמי שמשווה בין דרישות חיסון לשואה הם אנשים טיפשים.
+  - ציטוט: „They are stupid people, those that make these comparisons“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 8 · confirmed
+- **c20** בורלה הוא דוקטור לרפואה וטרינרית ובעל דוקטורט בביוטכנולוגיה של הרבייה מבית הספר הווטרינרי של אוניברסיטת אריסטו.
+  - ציטוט: „Albert is a Doctor of Veterinary Medicine and holds a Ph.D. in the Biotechnology of Reproduction from the Veterinary School of Aristotle University.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 36 · confirmed
+- **c25** לפי ynet (נובמבר 2020), בורלה נולד בסלוניקי ובגיל 34 עזב את יוון כדי להתקדם בקריירה בתעשיית התרופות.
+  - ציטוט: „הוא נולד בסלוניקי ובגיל 34 עזב את יוון כדי להתקדם בקריירה בתעשיית התרופות“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 112 · confirmed
+- **c22** לפי הביוגרפיה של הקרן, בורלה חי ועבד בשמונה ערים שונות והוביל צוותים בחמש יבשות.
+  - ציטוט: „having lived and worked in eight different cities and led teams across five continents“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 32 · confirmed
+- **c77** לפי ynet, לפני כניסתו לתפקיד המנכ"ל בינואר 2019 שימש בורלה כמנהל התפעול הראשי של פייזר מינואר 2018.
+  - ציטוט: „לפני כניסתו לתפקיד המנכ"ל בינואר 2019, שימש כמנהל התפעול הראשי של פייזר החל מינואר 2018“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 116 · confirmed
+- **c18** לפי קרן הפרס, בורלה נכנס לתפקיד מנכ"ל פייזר בינואר 2019 והאיץ את הפיכתה לחברה מונחית מדע ומחדשת.
+  - ציטוט: „When he took the reins as CEO in January 2019, Albert accelerated Pfizer’s transformation to become a more science-driven, innovative company“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 33 · confirmed
+- **c47** בורלה אמר ל-JTA שהדרך היחידה לעשות משהו מאתגר וחסר תקדים כל כך הייתה לקחת הרבה סיכונים.
+  - ציטוט: „The only way that we would be able to do something so challenging, so visionary, so unprecedented, was if you take a lot of risks.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 17 · confirmed
+- **c48** לפי JTA, בורלה אמר שהסיכון המרכזי היה בחירה בטכנולוגיית mRNA, שהייתה אז לא מוכחת ולא הייתה הבחירה המובנת מאליה.
+  - ציטוט: „Chief among them, Bourla said, was selecting the mRNA technology that the Pfizer (and Moderna) vaccines utilize.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 18 · confirmed
+- **c4** לפי הודעת קרן פרס בראשית, בורלה סירב לסבסוד פדרלי אמריקאי של מיליארדי דולרים כדי להימנע מביורוקרטיה ממשלתית ולזרז את פיתוח החיסון וייצורו.
+  - ציטוט: „Dr. Bourla declined billions of dollars in US federal subsidies in order to avoid government bureaucracy and expedite development and production of the vaccine.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 4 · confirmed
+- **c28** לפי קרן הפרס, מיקאל דולסטן, מנהל המדע הראשי של פייזר, הנחה את פיתוח חיסון פייזר בזמן שיא.
+  - ציטוט: „Mikael Dolsten, Chief Scientific Officer, Pfizer, who guided the development of the Pfizer vaccine in record time“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 15 · confirmed
+- **c5** לפי הודעת הקרן, כתוצאה מכך חיסון הקורונה של פייזר היה מוכן בזמן שיא: חודשים במקום שנים.
+  - ציטוט: „As a result, Pfizer’s COVID-19 vaccine was ready in record time: months instead of years.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 4 · confirmed
+- **c78** לפי ynet (נובמבר 2020), פייזר הכריזה שהחיסון יעיל ב-90% מהמקרים, ומניות החברה זינקו מיד.
+  - ציטוט: „לפני שלושה ימים הכריזה פייזר שהחיסון שפיתחה יעיל נגד נגיף הקורונה ב-90% מהמקרים, ומניות החברה קפצו מיד“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 120 · confirmed
+- **c66** המומחית מוניקה גנדי מאוניברסיטת קליפורניה אמרה ב-2020 שמדענים רבים "מסוחררים" כי ההערכות ליעילות החיסון היו 70% ומטה.
+  - ציטוט: „I think many scientists are just sort of giddy, because I think the estimates of efficacy were 70 percent or lower.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · שורה 15 · confirmed
+- **c62** לפי Scientific American ב-11.12.2020, אישור החיסון הגיע בעת גל חולים הרסני בארה"ב, כשבתי חולים רבים קרובים לקיבולת מלאה ושיאי תמותה נקבעים מדי שבוע.
+  - ציטוט: „The news comes as a devastating surge in cases grips the country, with many hospitals approaching capacity and new records for deaths being set weekly.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · שורה 9 · confirmed
+- **c37** לפי מכתב ה-FDA, ועדת היועצים לחיסונים הצביעה ב-10 בדצמבר 2020 בהסכמה עם מסקנת ה-FDA על אישור החיסון.
+  - ציטוט: „Finally, on December 10, 2020, the Vaccines and Related Biological Products Advisory Committee voted in agreement with this conclusion.“
+  - [FDA, מכתב הענקת אישור חירום (EUA) לחיסון פייזר-BioNTech](https://www.fda.gov/media/144412/download) · שורה 4 · confirmed
+- **c63** לפי Scientific American, ועדת היועצים של ה-FDA הצביעה בדצמבר 2020 ברוב של 17 בעד, ארבעה נגד ואחד נמנע שהיתרונות עולים על הסיכונים.
+  - ציטוט: „The majority of VRBPAC members voted that the benefits of granting an EUA outweighed the risks, with 17 voting yes, four voting no, and one abstaining.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · שורה 10 · confirmed
+- **c35** לפי ה-FDA, נתוני הבטיחות שבבסיס האישור כללו 37,586 משתתפים בניסוי בינלאומי אקראי מבוקר פלצבו.
+  - ציטוט: „The available safety data to support the EUA include 37,586 of the participants enrolled in an ongoing randomized, placebo-controlled international study“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 11 · confirmed
+- **c31** לפי ה-FDA (דצמבר 2020), החיסון היה יעיל ב-95% במניעת קורונה בקרב משתתפי הניסוי, עם שמונה חולים בקבוצת החיסון ו-162 בקבוצת הפלצבו.
+  - ציטוט: „The vaccine was 95% effective in preventing COVID-19 disease among these clinical trial participants with eight COVID-19 cases in the vaccine group and 162 in the placebo group.“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 14 · confirmed
+- **c34** לפי ה-FDA, החיסון ניתן בשתי מנות במרווח של שלושה שבועות.
+  - ציטוט: „Pfizer BioNTech COVID-19 Vaccine is administered as a series of two doses, three weeks apart.“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 11 · confirmed
+- **c74** לפי ynet (נובמבר 2020), חיסון פייזר דורש אחסנה והובלה בהקפאה עמוקה בטמפרטורה של מינוס 70 מעלות.
+  - ציטוט: „החיסון של פייזר דורש אחסנה והובלה של החיסון בהקפאה עמוקה, בטמפרטורה של מינוס 70 מעלות“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 123 · confirmed
+- **c36** לפי ה-FDA, תופעות הלוואי השכיחות, שנמשכו בדרך כלל כמה ימים, היו כאב באתר ההזרקה, עייפות, כאב ראש, כאבי שרירים, צמרמורות, כאבי מפרקים וחום.
+  - ציטוט: „The most commonly reported side effects, which typically lasted several days, were pain at the injection site, tiredness, headache, muscle pain, chills, joint pain, and fever.“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 11 · confirmed
+- **c65** לפי Scientific American, בקבוצת המחוסנים נרשמו ארבעה מקרי שיתוק פנים זמני (Bell's palsy) ומקרה אחד של פגיעה בכתף שאולי קשורים לחיסון.
+  - ציטוט: „In addition, there were four cases of a type of temporary facial paralysis called Bell’s palsy and one case of a shoulder injury (both of which may have been related to the vaccine) in the vaccinated group.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · שורה 19 · confirmed
+- **c33** ה-FDA מסר ב-11.12.2020 שאין עדיין נתונים על משך ההגנה של החיסון ואין ראיות שהוא מונע הדבקה בין אנשים.
+  - ציטוט: „At this time, data are not available to make a determination about how long the vaccine will provide protection, nor is there evidence that the vaccine prevents transmission“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 14 · confirmed
+- **c38** במכתב ה-FDA מ-10 במאי 2021, שהרחיב את האישור לגילאי 12–15, נקבע שבדיקת נתוני הבטיחות של 2,260 משתתפים בגילאים אלה לא זיהתה חששות בטיחות ספציפיים שימנעו את האישור.
+  - ציטוט: „2,260 participants 12 through 15 years of age, who were followed for a median of 2 months after receiving the second dose, did not identify specific safety concerns that would preclude issuance of an EUA“
+  - [FDA, מכתב הענקת אישור חירום (EUA) לחיסון פייזר-BioNTech](https://www.fda.gov/media/144412/download) · שורה 6 · confirmed
+- **c39** במכתב ה-FDA מ-10 במאי 2021 נכתב שהחיסון הוא חיסון ניסיוני שאינו מורשה לשום התוויה.
+  - ציטוט: „It is an investigational vaccine not licensed for any indication.“
+  - [FDA, מכתב הענקת אישור חירום (EUA) לחיסון פייזר-BioNTech](https://www.fda.gov/media/144412/download) · שורה 4 · confirmed
+- **c17** לפי הקרן, כעבור שנה סיפקה פייזר את התרופה האנטי-ויראלית הפומית הראשונה לקורונה שאושרה על ידי ה-FDA.
+  - ציטוט: „A year later, continuing to move at the speed of science, Pfizer delivered the first FDA-authorized oral antiviral treatment for COVID-19“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 34 · confirmed
+- **c69** לפי ynet (11.11.2020), נתניהו סיפר ששוחח עם בורלה, שלדבריו גאה מאוד במוצאו היווני והיהודי מסלוניקי, ושאחרי השיחה הוא משוכנע שישראל תשלים את החוזה.
+  - ציטוט: „מתברר שאלברט בורלה מאוד גאה במוצאו היווני ובמוצאו היהודי מסלוניקי. אחרי השיחה הזאת אני משוכנע שנשלים את החוזה“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 98 · confirmed
+- **c75** בכיר במערכת הבריאות הישראלית אמר ל-ynet בנובמבר 2020 שישראל ביקשה מספר גדול מאוד של חיסונים לשכבה גדולה מאוד של האוכלוסייה.
+  - ציטוט: „ביקשנו מספר גדול מאוד של חיסונים לשכבה מאוד גדולה של האוכלוסייה“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 122 · confirmed
+- **c67** לפי כאן חדשות, בנובמבר 2020 הודיע ראש הממשלה נתניהו על חתימת חוזה עם פייזר לאספקת מיליוני חיסונים לישראל.
+  - ציטוט: „בחודש נובמבר 2020 הודיע ראש הממשלה דאז בנימין נתניהו כי נחתם חוזה עם פייזר לאספקת מיליוני חיסונים לישראל.“
+  - [כאן חדשות](https://www.kan.org.il/content/kan-news/local/264129/) · שורה 13 · confirmed
+- **c61** בטור דעה ב-JNS כתב דיוויד סויסה שידוע כי ראש הממשלה נתניהו התקשר לבורלה פעמים רבות כדי להבטיח לישראל מספיק מנות.
+  - ציטוט: „We know that Prime Minister Benjamin Netanyahu made numerous calls to Bourla to make sure Israel would have enough doses.“
+  - [JNS, דיוויד סויסה](https://www.jns.org/opinion/david-suissa/a-vaccine-miracle-rises-from-the-ashes-of-salonica) · שורה 12 · confirmed
+- **c68** לפי כאן חדשות, בפברואר 2021 אמר בורלה ל-NBC שישראל היא המעבדה של העולם כי היא משתמשת רק בחיסון של פייזר וחיסנה בו חלק גדול מאוד מהאוכלוסייה.
+  - ציטוט: „ישראל היא המעבדה של העולם כי היא משתמשת רק בחיסון שלנו, וחיסנה בעזרתו חלק גדול מאוד מהאוכלוסיה“
+  - [כאן חדשות](https://www.kan.org.il/content/kan-news/local/264129/) · שורה 13 · confirmed
+- **c7** בורלה הוא חתן פרס בראשית התשיעי.
+  - ציטוט: „Dr. Bourla becomes the ninth Genesis Prize Laureate.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 6 · confirmed
+- **c2** לפי קרן פרס בראשית, בורלה קיבל את מספר הקולות הגבוה ביותר בקמפיין עולמי שבו הצביעו אונליין 200 אלף איש ב-71 מדינות.
+  - ציטוט: „Dr. Bourla received the largest number of votes in a recently concluded global campaign, during which 200,000 people in 71 countries voted online.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 3 · confirmed
+- **c3** לפי הקרן, בחירת הקהל אושרה פה אחד על ידי תשעת השופטים בוועדת הבחירה של הפרס.
+  - ציטוט: „The choice of the voters was unanimously endorsed by the nine judges on the Genesis Prize Selection Committee.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 3 · confirmed
+- **c6** הוועדה ציינה את גאוותו של בורלה בזהותו ובמורשתו היהודית, את מחויבותו לערכים יהודיים ואת תמיכתו במדינת ישראל.
+  - ציטוט: „The Committee also noted Dr. Bourla’s pride in his Jewish identity and heritage, commitment to Jewish values and support for the State of Israel.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 5 · confirmed
+- **c14** יו"ר קרן הפרס סטן פולובץ אמר שמיליוני אנשים חיים ובריאים בזכות מה שבורלה וצוותו בפייזר השיגו.
+  - ציטוט: „millions of people are alive and healthy because of what Dr. Bourla and his team at Pfizer have accomplished.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 10 · confirmed
+- **c15** פולובץ אמר שעם קטן במספרו משפיע השפעה גדולה מאוד על המאמץ העולמי להציל חיים.
+  - ציטוט: „A people so small in number are having such an outsized impact on this global effort to save lives.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 22 · confirmed
+- **c59** אפרים קציר, מנהל Sephardic Heritage International, אמר שמעורר השראה שבנם של ניצולי שואה נמצא בחזית המאבק במגפת הקורונה.
+  - ציטוט: „It is very inspiring that it is the son of Holocaust survivors who is on the front line of fighting the COVID-19 pandemic.“
+  - [Jerusalem Post, בורלה על סיפור משפחתו בשואה](https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818) · שורה 13 · confirmed
+- **c8** לפי ההודעה מ-19.1.2022, נשיא ישראל יצחק הרצוג עתיד להעניק לבורלה את הפרס בטקס בירושלים שתוכנן ל-29 ביוני.
+  - ציטוט: „The President of Israel Isaac Herzog will present the Genesis Prize to Dr. Bourla at a ceremony in Jerusalem planned for June 29.“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 7 · confirmed
+- **c11** לפי אל-ג'זירה, בורלה כתב בטוויטר שהפרס נתרם לקהילה היהודית של סלוניקי לזכר הוריו.
+  - ציטוט: „the Jewish Community of Thessaloniki — in memory of my parents, the values of life and community that they passed on to me“
+  - [Al Jazeera, 19.1.2022](https://www.aljazeera.com/economy/2022/1/19/pfizer-ceo-awarded-1m-genesis-prize-for-developing-covid-vaccine) · שורה 17 · confirmed
+- **c21** לפי קרן הפרס, ב-2021 נבחר בורלה למנכ"ל השנה של CNN Business ונכלל ברשימת המנכ"לים המשנים ביותר של Insider.
+  - ציטוט: „In 2021, he was named CEO of the Year by CNN Business, included in Insider Magazine’s Most Transformative CEOs list“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · שורה 36 · confirmed
+- **c76** לפי ynet, בשנת 2020 דורג בורלה כמנכ"ל הבכיר של אמריקה בתחום התרופות על ידי המגזין "משקיעים מוסדיים".
+  - ציטוט: „בשנת 2020 דורג כמנכ"ל הבכיר של אמריקה בתחום התרופות על ידי המגזין "משקיעים מוסדיים"“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 113 · confirmed
+- **c71** לפי ynet, בעקבות הודעת פייזר על יעילות החיסון בנובמבר 2020 מכר בורלה 62% ממניותיו בחברה, על פי דיווח לרשות ניירות הערך בארה"ב.
+  - ציטוט: „לפי דיווח שהועבר אתמול לרשות ניירות הערך בארה"ב, בורלה מכר 62% ממניותיו בחברה בעקבות ההודעה.“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 120 · confirmed
+- **c72** לפי ynet, בורלה מכר 132,508 מניות בשווי 41.94 דולר למנייה, ברווח כולל של 5.56 מיליון דולר.
+  - ציטוט: „בורלה מכר 132,508 מניות בשווי של 41.94 דולר למנייה - ומדובר ברווח כולל של 5.56 מיליון דולר.“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 121 · confirmed
+- **c73** לפי ynet, מכירת המניות נעשתה לפי תקנה המאפשרת לאנשי פייזר למכור מניות במסגרת חוקי סחר הפנים.
+  - ציטוט: „המכירה נעשתה לפי תקנה המאפשרת לאנשים בחברת פייזר למכור את מניותיהם על פי חוקי סחר הפנים“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 121 · confirmed
+- **c49** לפי JTA, יותר מ-50 אלף יהודים מסלוניקי נרצחו בשואה, והוריו של בורלה היו בין המעטים ששרדו.
+  - ציטוט: „More than 50,000 Jews from Thessaloniki were murdered during the Holocaust.“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 31 · confirmed
+- **c60** לפי הפרשן דיוויד סויסה, בין מרץ לאוגוסט 1943 גירשו הגרמנים יותר מ-45 אלף יהודים מסלוניקי לאושוויץ-בירקנאו.
+  - ציטוט: „Between March and August 1943, the Germans deported more than 45,000 Jews to the Auschwitz-Birkenau killing camp.“
+  - [JNS, דיוויד סויסה](https://www.jns.org/opinion/david-suissa/a-vaccine-miracle-rises-from-the-ashes-of-salonica) · שורה 7 · confirmed
+- **c43** לפי Forward, כששרה עמדה מול כיתת יורים, אופנוע BMW עם שני חיילים והוראת חנינה הציל אותה ואישה נוספת.
+  - ציטוט: „a BMW motorcycle carrying two soldiers with a paper of reprieve spared Sara and another woman.“
+  - [Forward, סיפור השואה של הוריו של מנכ"ל פייזר](https://forward.com/culture/464340/pfizer-ceo-albert-bourla-covid-vaccine-thessaloniki-jewish-holocaust) · שורה 7 · confirmed
+- **c23** לפי JTA (ינואר 2022), בורלה חי בתשע ערים בחמש מדינות שונות במהלך שלושה עשורים בפייזר.
+  - ציטוט: „In the three decades since, Bourla has lived in nine cities in five different countries“
+  - [JTA, 26.1.2022](https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history) · שורה 20 · confirmed
+- **c26** לפי ynet (נובמבר 2020), מאז עזיבתו את יוון בורלה מחלק את זמנו בין ארבע מדינות שונות.
+  - ציטוט: „ומאז הוא מחלק את זמנו בין ארבע מדינות שונות“
+  - [ynet, מנכ"ל פייזר אלברט בורלה](https://www.ynet.co.il/news/article/H1ZompFtv) · שורה 112 · confirmed
+- **c19** לפי כאן חדשות, בורלה מילא תפקידים בכירים בפייזר עד שמונה למנכ"ל באוקטובר 2018.
+  - ציטוט: „הוא מילא שורה של תפקידים בכירים בפייזר עד שמונה למנכ"ל באוקטובר 2018“
+  - [כאן חדשות](https://www.kan.org.il/content/kan-news/local/264129/) · שורה 14 · confirmed
+- **c32** לפי ה-FDA, מתוך 170 מקרי הקורונה בניתוח היעילות, אחד בקבוצת החיסון ושלושה בקבוצת הפלצבו סווגו כקשים.
+  - ציטוט: „Of these 170 COVID-19 cases, one in the vaccine group and three in the placebo group were classified as severe.“
+  - [FDA, הודעה לעיתונות, 11.12.2020](https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19) · שורה 14 · confirmed
+- **c64** לפי Scientific American, בניסוי היו רק 10 מקרי מחלה קשה, תשעה מהם בקבוצת הפלצבו.
+  - ציטוט: „There were only 10 cases of severe disease in the study; nine of them were in the placebo group.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · שורה 17 · confirmed
+- **c-aud-20261128-4** המומחית מוניקה גנדי מאוניברסיטת קליפורניה בסן פרנסיסקו אמרה בדצמבר 2020, עם אישור ה-FDA, שיעילות של 95% "פשוט מדהימה", ושמדענים רבים "מסוחררים", כי ההערכות ליעילות החיסון היו 70% ומטה.
+  - ציטוט: „I think many scientists are just sort of giddy, because I think the estimates of efficacy were 70 percent or lower.“
+  - [Scientific American, 11.12.2020](https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** לפי קרן הפרס, שנה אחרי החיסון סיפקה פייזר גם את התרופה האנטי-ויראלית הפומית הראשונה לקורונה שאושרה על ידי ה-FDA.
+  - ציטוט: „A year later, continuing to move at the speed of science, Pfizer delivered the first FDA-authorized oral antiviral treatment for COVID-19“
+  - [Genesis Prize Foundation, הודעה רשמית, 19.1.2022](https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** הוא נולד ב-1961 למשפחה יהודית בסלוניקי שביוון.
+  - ציטוט: „Dr. Albert Abraham Bourla was born in Thessaloniki in 1961 to a Jewish family“
+  - [Technion, Extraordinary achievement that illustrates the importance of science, July 2022](https://www.technion.ac.il/en/blog/2022/07/extraordinary-achievement-that-illustrates-the-importance-of-science/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** 1961, סלוניקי, יוון
+  - ציטוט: „Dr. Albert Abraham Bourla was born in Thessaloniki in 1961 to a Jewish family“
+  - [Technion, Extraordinary achievement that illustrates the importance of science, July 2022](https://www.technion.ac.il/en/blog/2022/07/extraordinary-achievement-that-illustrates-the-importance-of-science/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** אלברט בורלה נולד בעיר ב-1961, למשפחה יהודית.
+  - ציטוט: „Dr. Albert Abraham Bourla was born in Thessaloniki in 1961 to a Jewish family“
+  - [Technion, Extraordinary achievement that illustrates the importance of science, July 2022](https://www.technion.ac.il/en/blog/2022/07/extraordinary-achievement-that-illustrates-the-importance-of-science/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי NBC, הוא מכר 132,508 מניות במחיר 41.94 דולר למנייה, בשווי כולל של 5.56 מיליון דולר.
+  - ציטוט: „Bourla sold 132,508 shares at $41.94 per share“
+  - [NBC News, Pfizer CEO sold stock worth $5.6 million on same day as vaccine announcement, November 2020](https://www.nbcnews.com/business/business-news/pfizer-ceo-sold-stock-worth-5-6-million-same-day-n1247398) · audit 2026-11-28 · confirmed
+
+## מקורות (14)
+
+- **src1** JTA, 26.1.2022 · press · https://www.jta.org/2022/01/26/united-states/pfizer-ceo-albert-bourla-son-of-holocaust-survivors-is-working-to-preserve-jewish-history
+- **src2** כאן חדשות · press · https://www.kan.org.il/content/kan-news/local/264129/
+- **src3** Genesis Prize Foundation, הודעה רשמית, 19.1.2022 · official · https://www.genesisprize.org/press-center/2022-01-19-jewish-nobel-awarded-to-pfizer-ceo-albert-bourla
+- **src4** FDA, הודעה לעיתונות, 11.12.2020 · official · https://www.fda.gov/news-events/press-announcements/fda-takes-key-action-fight-against-covid-19-issuing-emergency-use-authorization-first-covid-19
+- **src5** Genesis Prize Foundation, עמוד הזוכה 2022 · official · https://www.genesisprize.org/honorees/laureate-2022
+- **src6** ynet, מנכ"ל פייזר אלברט בורלה · press · https://www.ynet.co.il/news/article/H1ZompFtv
+- **src7** Jerusalem Post, בורלה על סיפור משפחתו בשואה · press · https://jpost.com/diaspora/pfizer-ceo-shares-his-familys-tragic-story-during-the-holocaust-658818
+- **src8** Forward, סיפור השואה של הוריו של מנכ"ל פייזר · press · https://forward.com/culture/464340/pfizer-ceo-albert-bourla-covid-vaccine-thessaloniki-jewish-holocaust
+- **src9** Scientific American, 11.12.2020 · press · https://www.scientificamerican.com/article/pfizer-biontech-covid-vaccine-is-first-to-win-u-s-authorization/
+- **src10** FDA, מכתב הענקת אישור חירום (EUA) לחיסון פייזר-BioNTech · official · https://www.fda.gov/media/144412/download
+- **src11** JNS, דיוויד סויסה · press · https://www.jns.org/opinion/david-suissa/a-vaccine-miracle-rises-from-the-ashes-of-salonica
+- **src12** Al Jazeera, 19.1.2022 · press · https://www.aljazeera.com/economy/2022/1/19/pfizer-ceo-awarded-1m-genesis-prize-for-developing-covid-vaccine
+- **src9001** Technion, Extraordinary achievement that illustrates the importance of science, July 2022 · organisation · https://www.technion.ac.il/en/blog/2022/07/extraordinary-achievement-that-illustrates-the-importance-of-science/
+- **src9002** NBC News, Pfizer CEO sold stock worth $5.6 million on same day as vaccine announcement, November 2020 · press · https://www.nbcnews.com/business/business-news/pfizer-ceo-sold-stock-worth-5-6-million-same-day-n1247398
+
+## תמונות (7)
+
+- **m1** אלברט בורלה, יו"ר ומנכ"ל פייזר, יושב על כורסה עם מיקרופון בכנס הבריאות של וורטון באוניברסיטת פנסילבניה בפברואר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Bourla_2.jpg · Wikimedia Commons · קרדיט: Abhiram Juvvadi · רישיון: CC BY-SA 4.0
+- **m2** בורלה יושב על במה בשיחה מול מראיין בכנס הבריאות של וורטון בפברואר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Bourla_at_Wharton.jpg · Wikimedia Commons · קרדיט: AbhiramJuvvadi · רישיון: CC BY-SA 4.0
+- **m3** דיוקן של אלברט בורלה, יו"ר ומנכ"ל פייזר, בחליפה כהה וחולצה לבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Bourla_in_2026.png · Wikimedia Commons · קרדיט: Ehbrooklyn96 · רישיון: CC BY-SA 4.0
+- **m4** הנשיא ביידן ובורלה, שניהם עם מסכות, משוחחים מול כרזה של פייזר עם הכיתוב "Science Will Win" בביקור במפעל פייזר בקלמזו, מישיגן.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Joe_Biden_visits_Kalamazoo%2C_Michigan_%2801%29.jpg · Wikimedia Commons · קרדיט: The White House · רישיון: Public domain
+- **m5** נשיא ישראל יצחק הרצוג מעניק לבורלה את פרס בראשית בטקס בירושלים ביוני 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Jerusalem%2C_June_2022_%28GPOABG1_26%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m6** הנשיא ביידן, מושלת מישיגן ויטמר ובורלה מבקרים בקו הייצור של פייזר בקלמזו בפברואר 2021, בעוד עובד מסביר להם.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Joe_Biden_visits_Kalamazoo%2C_Michigan_%2802%29.jpg · Wikimedia Commons · קרדיט: The White House · רישיון: Public domain
+- **m7** הנשיא ביידן, מושלת מישיגן ויטמר ואיש עם מסכה לצד קופסאות ארוזות על פס ייצור בסיור במפעל פייזר בקלמזו בפברואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:P20210219AS-2289.jpg · Wikimedia Commons · קרדיט: The White House · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m8** ריאיון של כאן חדשות עם בורלה בביקורו בישראל, על אישור החיסון לפעוטות, הנוגדן לאומיקרון והחזרה לשגרה. · https://www.youtube.com/watch?v=uIxwp7jkwZ8 · כאן | חדשות - תאגיד השידור הישראלי
+- **m9** ריאיון ב-ynet עם מנכ"ל פייזר על כך שישראל הפכה "למעבדה של העולם" אחרי שחיסנה חצי מהאוכלוסייה. · https://www.youtube.com/watch?v=5S-8ORPkzeE · ynet
+- **m10** ריאיון של TIME100 Talks עם בורלה בעת שפייזר ביקשה מה-FDA אישור שימוש חירום לחיסון. · https://www.youtube.com/watch?v=EsFr7GXr8FU · TIME
+- **m11** כתבה של כאן 11 במסגרת "מבט עם יעקב אילון" מטקס הענקת פרס בראשית. · https://www.youtube.com/watch?v=KDRL4Qory3s · YouTube
+- **m12** בורלה ב-CNBC Evolve 2021 על פיתוח החיסון של פייזר וייצורו ועל השפעת החדשנות בחיסונים על עתיד הבריאות. · https://www.youtube.com/watch?v=MVwbm9ybeFU · CNBC Events
+
+## מחלוקות (9)
+
+- כמה יהודי סלוניקי שרדו או נרצחו בשואה?
+  - קרן פרס בראשית: ההורים היו בין 2,000 ניצולים בלבד מקהילה של 50 אלף איש ‹c13›
+  - כאן חדשות: ההורים היו בין 2,000 ניצולים מקהילה של כ-50 אלף איש ‹c79›
+  - JTA: יותר מ-50 אלף יהודים מסלוניקי נרצחו, וההורים היו בין המעטים ששרדו ‹c49›
+  - דיוויד סויסה ב-JNS: בין מרץ לאוגוסט 1943 גורשו יותר מ-45 אלף יהודים מסלוניקי לאושוויץ-בירקנאו ‹c60›
+- מי עזר לאב ולדוד להשיג מסמכים מזויפים באתונה?
+  - Forward: קתולים אוהדים ‹c41›
+  - בורלה, לפי Jerusalem Post: שוטרים מקומיים שסייעו ליהודים ‹c56›
+- מי הגיע על האופנוע שהציל את אמו?
+  - Forward: אופנוע BMW עם שני חיילים והוראת חנינה, שהציל אותה ואישה נוספת ‹c43›
+  - בורלה, לפי Jerusalem Post: חייל גרמני על אופנוע, שמסר מסמכים לאחראים על כיתת היורים ‹c58›
+- מתי הצטרף בורלה לפייזר ועזב את יוון?
+  - JTA: בפייזר מאז 1993, אז גויס מיוון ‹c24›
+  - ynet: עזב את יוון בגיל 34 ‹c25›
+- היכן חי בורלה במהלך הקריירה?
+  - קרן הפרס: שמונה ערים שונות, וצוותים בחמש יבשות ‹c22›
+  - JTA: תשע ערים בחמש מדינות, במהלך שלושה עשורים בפייזר ‹c23›
+  - ynet: מאז שעזב את יוון הוא מחלק את זמנו בין ארבע מדינות ‹c26›
+- מתי נעשה בורלה מנכ"ל פייזר?
+  - קרן הפרס ו-ynet: נכנס לתפקיד בינואר 2019 ‹c18, c77›
+  - כאן חדשות: מונה למנכ"ל באוקטובר 2018 ‹c19›
+- מה הייתה יעילות החיסון?
+  - ynet: בנובמבר 2020 הכריזה פייזר על יעילות של 90% ‹c78›
+  - ה-FDA: יעילות של 95% בקרב משתתפי הניסוי ‹c31›
+- כמה מקרי מחלה קשה היו בניסוי?
+  - ה-FDA: ארבעה מתוך 170 המקרים סווגו כחמורים, אחד בקבוצת החיסון ושלושה בקבוצת הפלצבו. ‹c32›
+  - Scientific American: בניסוי היו רק עשרה מקרים של מחלה חמורה, תשעה מהם בקבוצת הפלצבו. ‹c64›
+- לאן הופנה פרס המיליון דולר?
+  - הודעת קרן פרס בראשית: לפרויקטים להנצחת קורבנות השואה, בדגש על הקהילה היהודית ביוון ‹c9›
+  - עמוד הזוכה באתר הקרן: להקמת מוזיאון שואה בסלוניקי, עיר הולדתו ‹c10›
+  - אל-ג'זירה, לפי ציוץ של בורלה: נתרם לקהילה היהודית של סלוניקי לזכר הוריו ‹c11›
+
+## מה לא נמצא
+
+- הטענות אינן מספרות אם הטקס בירושלים התקיים במועד שתוכנן
+- אין בטענות מידע על מספר המנות שקיבלה ישראל בפועל
+- בדצמבר 2020 עוד לא היה ידוע כמה זמן נמשכת ההגנה של החיסון
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/pfizer-ceo-albert-bourla-awarded-1-million-genesis-prize-for
+- מחלוקת שנרשמה במחקר: שנת הלידה: כאן חדשות מציינת 1962, ואילו המכלול וממקורות עבריים נוספים 1961 (21.10.1961). יש לאמת בביוגרפיה רשמית.
+- מחלוקת שנרשמה במחקר: איות השם בעברית: בורלה או בורלא.
+- מחלוקת שנרשמה במחקר: פייזר פיתחה את החיסון בשיתוף BioNTech הגרמנית, ולכן ייחוס ההישג לבורלה לבדו מוגזם. תפקידו הוא מנהיגות וקבלת סיכון.
+- מחלוקת שנרשמה במחקר: מה שנרשם ב-11.12.2020 הוא אישור חירום (EUA) ולא אישור מלא, כפי שהדגיש פיטר מרקס מה-FDA.
+- מחלוקת שנרשמה במחקר: פרטי הצלת הוריו (אימו הייתה דקות מהוצאה להורג) מבוססים על סיפורו של בורלה עצמו.
+- מחלוקת שנרשמה במחקר: חלק מהמקורות מציינים את בורלה כזוכה התשיעי בפרס בראשית, ו-Media Line מציינת העשירי.

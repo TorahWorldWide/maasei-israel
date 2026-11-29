@@ -1,0 +1,342 @@
+# דף מידע: סטנלי פרוזינר גילה את הפריונים, חלבונים מדבקים, וזכה בנובל על רעיון שנחשב כפרני
+
+`stanley-prusiner-prions-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c1** האסיפה הנובליסטית של מכון קרולינסקה הכריזה ב-6 באוקטובר 1997 על הענקת פרס נובל לפיזיולוגיה או לרפואה לשנת 1997 לסטנלי פרוזינר.
+  - ציטוט: „The Nobel Assembly at the Karolinska Institute has today decided to award the Nobel Prize in Physiology or Medicine for 1997 to“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 3 · confirmed
+- **c33** פרוזינר למד כימיה ואחר כך רפואה באוניברסיטת פנסילבניה וקיבל תואר דוקטור לרפואה ב-1968.
+  - ציטוט: „Prusiner studied chemistry and then medicine at the University of Pennsylvania, Philadelphia, where he received his MD in 1968.“
+  - [NobelPrize.org, עובדות על פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/facts/) · שורה 8 · confirmed
+- **c35** בעת הענקת הפרס פרוזינר היה שייך לבית הספר לרפואה של אוניברסיטת קליפורניה בסן פרנסיסקו.
+  - ציטוט: „Affiliation at the time of the award: University of California School of Medicine, San Francisco, CA, USA“
+  - [NobelPrize.org, עובדות על פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/facts/) · שורה 4 · confirmed
+- **c57** לפי עיתון J., פרוזינר הוא יהודי.
+  - ציטוט: „Prusiner, who is Jewish, told Israel Radio that for the past 25 years he and colleagues had been studying a group of diseases“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · שורה 268 · confirmed
+- **c49** הרב מרטין ווינר אמר שפרוזינר ומשפחתו חברים מחויבים מאוד בבית הכנסת שריתי ישראל במשך יותר מתריסר שנים.
+  - ציטוט: „Stan and his family have been very committed members of our synagogue for more than a dozen years“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 278 · confirmed
+- **c2** בשנת 1972 פרוזינר החל את עבודתו לאחר שאחד מחוליו מת מדמנציה שנגרמה ממחלת קרויצפלד-יעקב.
+  - ציטוט: „In 1972 Stanley Prusiner began his work after one of his patients died of dementia resulting from Creutzfeldt-Jakob disease (CJD).“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 8 · confirmed
+- **c38** לפי UCSF, כשפרוזינר חיפש בפריון חומצת גרעין שתכוון יצירת פריונים חדשים, הוא לא הצליח למצוא כזו.
+  - ציטוט: „When Prusiner looked in the prion for a nucleic acid (DNA or RNA) that could direct the synthesis of progeny prions, he was unable to find one.“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 12 · confirmed
+- **c37** לפי UCSF, רבים מהמדענים ראו בטענה שהגורם המדביק במחלות עצביות נדירות הוא חלבון רעיון כפרני.
+  - ציטוט: „To set forth what many scientists considered to be the heretical idea that the transmissible agent in several rare neurodegenerative diseases is a protein“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 9 · confirmed
+- **c30** לדברי פרוזינר, עד תחילת שנות ה-90 קיומם של פריונים החל להתקבל בחלקים רבים של הקהילה המדעית.
+  - ציטוט: „By the early 1990s, the existence of prions was coming to be accepted in many quarters of the scientific community“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 14 · confirmed
+- **c17** פרוזינר נולד ב-28 במאי 1942 בדס מוינס, ואביו לורנס גויס זמן קצר אחר כך לצי האמריקני.
+  - ציטוט: „Shortly after I was born on May 28, 1942 in Des Moines, my father, Lawrence, was drafted into the United States Navy.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 1 · confirmed
+- **c19** ביולי 1972 פרוזינר החל התמחות במחלקה לנוירולוגיה באוניברסיטת קליפורניה בסן פרנסיסקו.
+  - ציטוט: „In July 1972, I began a residency at the University of California San Francisco in the Department of Neurology.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 8 · confirmed
+- **c36** לפי הודעת UCSF, פרוזינר, בן 55, נבחר לקבל את פרס נובל 1997 על גילוי ואפיון סוג חדש לגמרי של חלבונים הנקראים פריונים.
+  - ציטוט: „Stanley B. Prusiner, MD, 55, today was named to receive the 1997 Nobel Prize in Physiology or Medicine for discovering and characterizing an entirely new class of proteins“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 6 · confirmed
+- **c56** פרוזינר היה בין תשעה מדענים ואמנים שזכו בפרסי וולף לשנת 1996.
+  - ציטוט: „was among the nine scientists and artists awarded the 1996 Wolf Prizes in science and the arts recently.“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · שורה 267 · confirmed
+- **c48** פרוזינר אמר שתואר הכבוד הראשון שלו היה מהאוניברסיטה העברית בירושלים ב-1995.
+  - ציטוט: „my first honorary degree was from the Hebrew University in Jerusalem in 1995.“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 273 · confirmed
+- **c18** פרוזינר מספר שסבו מצד האב, בן, היגר לארצות הברית ב-1896 כילד צעיר ממוסקבה.
+  - ציטוט: „my paternal grandfather, Ben, who emigrated to the United States in 1896 as a young boy from Moscow.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 2 · confirmed
+- **c20** לדברי פרוזינר, חודשיים אחרי תחילת ההתמחות אשפז חולה שסבלה מאובדן זיכרון מתקדם וקושי בביצוע משימות שגרתיות.
+  - ציטוט: „Two months later, I admitted a female patient who was exhibiting progressive loss of memory and difficulty performing some routine tasks.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 8 · confirmed
+- **c11** מחלת קרויצפלד-יעקב פוגעת בערך באחד למיליון בני אדם.
+  - ציטוט: „Creutzfeldt-Jakob Disease (CJD) affects about one in a million people.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 26 · confirmed
+- **c67** לפי סיינס, הביולוגיה סברה אז שמחלות מדבקות נגרמות מאורגניזמים הבנויים מ-DNA או RNA, כמו נגיפים וחיידקים.
+  - ציטוט: „Biology then held that infectious disease was caused by organisms built from DNA, RNA, or both, like viruses and bacteria“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 2 · confirmed
+- **c3** לפי הודעת הנובל, הייתה השערה שהגורם המדביק חסר חומצת גרעין, השערה סנסציונית משום שאז כל גורמי הזיהום הידועים הכילו DNA או RNA.
+  - ציטוט: „including one that postulated that the infectious agent lacked nucleic acid, a sensational hypothesis since at the time all known infectious agents contained the hereditary material DNA or RNA“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 8 · confirmed
+- **c78** לפי הוצאת ייל, הרעיון שחלבונים גורמים למחלות מדבקות סתר את ההבנה המדעית של אותה תקופה.
+  - ציטוט: „The idea that proteins could cause infectious diseases contradicted the scientific understanding of the time“
+  - [Yale University Press, ראיון עם פרוזינר](https://yalebooks.yale.edu/?p=54670) · שורה 1 · confirmed
+- **c79** פרוזינר סיפר שרק פעולות ששינו חלבונים הפחיתו את הדביקות של הסקרפי.
+  - ציטוט: „only the procedures that modified proteins were found to reduce scrapie infectivity“
+  - [Yale University Press, ראיון עם פרוזינר](https://yalebooks.yale.edu/?p=54670) · שורה 3 · confirmed
+- **c70** לפי סיינס, פרוזינר דיווח שטיהור רקמת מוח עם סקרפי עד לרכיבים המדבקים השאיר תמיד חלבון.
+  - ציטוט: „Prusiner reported that purifying bits of scrapie-laden brain down to their infectious components always left behind a protein“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 4 · confirmed
+- **c28** לדברי פרוזינר, לא נמצאה חומצת גרעין בגורם הסקרפי למרות הרצון הרב למצוא אותה.
+  - ציטוט: „Despite the strong convictions of many, no nucleic acid was found“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 12 · confirmed
+- **c7** בגלל זמן הדגירה הארוך נאלץ פרוזינר להשתמש בעשרות עכברים ולחכות בכל ניסוי כ-200 ימים להופעת תסמינים.
+  - ציטוט: „In order to assess purification schemes Prusiner was forced to use scores of mice and in each experiment wait patiently for approximately 200 days for the appearance of disease symptoms.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 12 · confirmed
+- **c21** לדברי פרוזינר, הבדיקות האיטיות והיקרות בעכברים לגורם הסקרפי הגבילו את ההתקדמות.
+  - ציטוט: „The tedious, slow, and very expensive assays in mice for the scrapie agent had restricted progress“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 9 · confirmed
+- **c22** פרוזינר מספר שאנשים רבים הזהירו אותו מהסיכון הגבוה במחקרי סקרפי, אך האזהרות לא ריסנו את להט המחקר שלו.
+  - ציטוט: „Although many people cautioned me about the high risk of studies on scrapie due to the assay problems, such warnings did not dull my enthusiasm.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 10 · confirmed
+- **c23** פרוזינר מספר שהשיג תמיכה צנועה של ה-NIH במחקרי הסקרפי רק בקושי רב.
+  - ציטוט: „Eventually, I managed to gain modest NIH support for my scrapie studies but this was not without considerable difficulty.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 10 · confirmed
+- **c24** פרוזינר מספר שמכון הווארד יוז הודיע שלא יחדש את תמיכתו ושאוניברסיטת UCSF הודיעה שלא יקודם לקביעות.
+  - ציטוט: „I was informed by the Howard Hughes Medical Institute (HHMI) that they would not renew their support and by UCSF that I would not be promoted to tenure.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 11 · confirmed
+- **c25** לדברי פרוזינר, החלטת הקביעות בוטלה והוא יכול היה להמשיך בעבודתו.
+  - ציטוט: „Fortunately, the tenure decision was reversed and I was able to continue my work.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 11 · confirmed
+- **c26** פרוזינר מספר שקיבל מימון גדול בהרבה מחברת ר.ג'י. ריינולדס דרך תוכנית שניהלו פרד זייץ ומקלין מקארתי.
+  - ציטוט: „I was extremely fortunate to receive much larger funding from the R. J. Reynolds Company through a program administered by Fred Seitz and Macyln McCarty“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 11 · confirmed
+- **c68** לפי סיינס, פרוזינר קידם את התיזה שלו, השיג מענקים של מיליוני דולרים ופרסם את ניסוייו בהרחבה.
+  - ציטוט: „snagging millions of dollars in grants and publishing his experiments widely.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 2 · confirmed
+- **c77** לפי הוצאת ייל, פרוזינר התמיד במחקרו למרות ספקנות עצומה.
+  - ציטוט: „Although he encountered enormous skepticism, Dr. Stanley B. Prusiner persevered in his research on the causes of degenerative brain diseases“
+  - [Yale University Press, ראיון עם פרוזינר](https://yalebooks.yale.edu/?p=54670) · שורה 1 · confirmed
+- **c4** לפי הודעת הנובל, כעשר שנים אחר כך, ב-1982, פרוזינר ועמיתיו הפיקו תכשיר ממוחות אוגרים חולים שהכיל גורם מדביק יחיד.
+  - ציטוט: „ten years later in 1982 he and his colleagues successfully produced a preparation derived from diseased hamster brains that contained a single infectious agent“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 8 · confirmed
+- **c46** לפי עיתון J., פרוזינר, בן 55, זכה בנובל על השערתו מ-1982 שמחלות מוח נדירות נגרמות מפריונים.
+  - ציטוט: „Prusiner, 55, was awarded the Nobel Prize for his 1982 hypothesis that several rare brain diseases in humans and animals were caused by prions“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 269 · confirmed
+- **c50** לפי J., הקהילה המדעית לגלגה בחוסר אמון כשפרוזינר הודיע ב-1982 שמחלות מוח נדירות נגרמות מפריונים.
+  - ציטוט: „the scientific community scoffed in disbelief after he announced in 1982 that several rare brain diseases in humans and animals were caused by prions“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 281 · confirmed
+- **c5** לפי הודעת הנובל, הקהילה המדעית קיבלה את הגילוי בספקנות רבה.
+  - ציטוט: „It should be noted that the scientific community greeted this discovery with great skepticism“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 8 · confirmed
+- **c27** לדברי פרוזינר, וירולוגים לא האמינו להשערתו וחלק מהחוקרים בתחום היו זועמים.
+  - ציטוט: „Virologists were generally incredulous and some investigators working on scrapie and CJD were irate.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 12 · confirmed
+- **c29** פרוזינר מספר שההתקפות האישיות של המתנגדים נעשו לעיתים אכזריות מאוד.
+  - ציטוט: „the personal attacks of the naysayers at times became very vicious.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 13 · confirmed
+- **c51** הרב ווינר אמר שחשבו שגילוי הפריונים הוא כמעט מטורף ושאיש לא האמין לרעיון.
+  - ציטוט: „They thought his discovery was borderline crazy. No one believed his whole idea of prions“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 284 · confirmed
+- **c71** ב-1985 שובט הגן היוצר את חלבון הפריון, והחוקרים הופתעו לגלות שחלבון PrP הבריא נפוץ באופן טבעי ברקמת מוח של אנשים בריאים.
+  - ציטוט: „In 1985, the gene that generates the prion protein was cloned, and researchers were shocked to discover that the healthy prion protein, PrP, was naturally abundant in the brain tissue of normal people.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 4 · confirmed
+- **c31** פרוזינר שיתף פעולה עם שארל וייסמן בשיבוט הגן המקודד לחלבון הפריון.
+  - ציטוט: „I collaborated with Charles Weissmann on the molecular cloning of the gene encoding the prion protein (PrP)“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 14 · confirmed
+- **c34** לפי אתר הנובל, פרוזינר זיהה את הגן שמאחורי חלבון הפריון וקבע שהוא קיים גם באנשים ובבעלי חיים בריאים.
+  - ציטוט: „He identified the gene behind the prion protein, but determined that it is also present in healthy people and animals.“
+  - [NobelPrize.org, עובדות על פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/facts/) · שורה 10 · confirmed
+- **c41** לפי UCSF, הצורה התקינה של PrP מקופלת כסליל מעוות, ואילו הצורה הקשורה למחלה היא יריעה שטוחה.
+  - ציטוט: „They eventually discovered that the normal form of PrP is folded into a twisted corkscrew or helical shape, whereas the disease-associated form exists as a flattened sheet.“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 20 · confirmed
+- **c39** ב-1986 פרוזינר ועמיתיו מצאו שקצב התפתחות הסקרפי בבעלי חיים נשלט על ידי רצף הגן המקודד ל-PrP.
+  - ציטוט: „In 1986, Prusiner and his colleagues substantially advanced prion research when they found that the tempo of scrapie in animals is controlled“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 15 · confirmed
+- **c40** פרוזינר ועמיתיו יצרו עכברים מהונדסים גנטית הנושאים גני PrP עם מוטציית המחלה האנושית.
+  - ציטוט: „Next, Prusiner and his colleagues produced genetically engineered (transgenic) mice harboring PrP genes with the human disease mutation.“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 16 · confirmed
+- **c8** ההוכחה שהמוטציות גורמות למחלה התקבלה כשהגנים המוטנטיים הוחדרו לשורת הנבט של עכברים.
+  - ציטוט: „Proof that these mutations caused disease was obtained when the mutant genes were introduced into the germline of mice.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 12 · confirmed
+- **c9** עכברי נוק-אאוט נטולי גן הפריון נמצאו עמידים לחלוטין להדבקה בתכשירי חלבון פריון חולה.
+  - ציטוט: „These prion knock-out mice were found to be completely resistant to infection when exposed to disease-causing prion protein preparations.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 12 · confirmed
+- **c42** לפי UCSF, רעיונותיו של פרוזינר הסבירו כיצד מחלות פריון באדם יכולות לנבוע באופן ספונטני, בתורשה או בהדבקה.
+  - ציטוט: „His ideas explained how prion diseases of humans can (1) arise spontaneously in some people, (2) be inherited by patients who have a family history of prion disease“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 19 · confirmed
+- **c52** לפי J., פרוזינר גילה שהחלבונים יכולים לגרום למחלות מדבקות וגם למחלות תורשתיות.
+  - ציטוט: „Prusiner discovered that the proteins can cause infectious diseases, like bacteria or viruses, as well as hereditary illnesses.“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 283 · confirmed
+- **c54** לפי J., מחלת קרויצפלד-יעקב שכיחה יותר בקרב יהודים ממוצא לובי או תוניסאי.
+  - ציטוט: „a rare, fatal neurological disease that has a higher incidence among Jews of Libyan or Tunisian descent“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 282 · confirmed
+- **c82** לפי הודעת הנובל, ב-85 עד 90 אחוז ממקרי קרויצפלד-יעקב המחלה מתרחשת באופן ספונטני.
+  - ציטוט: „In 85-90% of the cases it has been shown that CJD occurs spontaneously.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 26 · confirmed
+- **c60** לפי J. מ-1996, כ-75 אחוז ממקרי קרויצפלד-יעקב מפוזרים בין אוכלוסיות שונות.
+  - ציטוט: „But about 75 percent of CJD cases are scattered among different populations.“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · שורה 271 · confirmed
+- **c10** מגפת הפרה המשוגעת באנגליה התבררה לראשונה ב-1985 והגיעה לשיאה ב-1992.
+  - ציטוט: „The BSE epidemic first became evident in 1985. Due to the long incubation time the epidemic did not peak until 1992.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 22 · confirmed
+- **c14** באנגליה הועברה מחלת הפרה המשוגעת לפרות דרך מספוא שהועשר בפסולת מכבשים שנדבקו בסקרפי.
+  - ציטוט: „In England BSE was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 22 · confirmed
+- **c16** מאז 1995 זוהו כ-20 חולים עם תסמינים הדומים למחלת קרויצפלד-יעקב.
+  - ציטוט: „Since 1995 about 20 patients have been identified that exhibit CJD-like symptoms.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 27 · confirmed
+- **c15** הוכח שמחלת הקורו הועברה בקשר לטקסים קניבליסטיים מסוימים.
+  - ציטוט: „Kuru was shown to be transmitted in connection with certain cannibalistic rituals“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 23 · confirmed
+- **c45** לפי UCSF, מחלת הקורו התפשטה בקרב אבוריג'ינים בגינאה החדשה באמצעות קניבליזם פולחני.
+  - ציטוט: „The most exotic infectious prion disease of humans is kuru, which was spread among New Guinea aborigines by ritualistic cannibalism.“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 10 · confirmed
+- **c12** לפי הודעת הנובל, כל מחלות הפריון הידועות מובילות למוות של החולים.
+  - ציטוט: „Without exception, all known prion diseases lead to the death of those affected.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 20 · confirmed
+- **c13** לפי הודעת הנובל, ייתכן לפתח תרופות שימנעו את המרת חלבוני הפריון התקינים לצורה הגורמת מחלה.
+  - ציטוט: „It may be possible to develop pharmacological agents that prevent the conversion of harmless normal prion proteins to the disease-causing prion conformation.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · שורה 16 · confirmed
+- **c58** ב-1996 פרוזינר העריך שבתוך חמש עד שש שנים אפשר יהיה לתכנן תרופה למחלה באופן רציונלי.
+  - ציטוט: „My guess is that in the next five to six years, we should be able to rationally design a drug“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · שורה 275 · confirmed
+- **c32** פרוזינר מספר שככל שהפריונים התקבלו יותר בקרב מדענים, הוא קיבל פרסים מדעיים רבים.
+  - ציטוט: „As prions gained wider acceptance among scientists, I received many scientific prizes.“
+  - [NobelPrize.org, אוטוביוגרפיה של פרוזינר](https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/) · שורה 15 · confirmed
+- **c43** פרוזינר זכה בפרסים רבים, ביניהם פרס לסקר, פרס פוטמקין ופרס וולף.
+  - ציטוט: „He is the winner of numerous awards and honors including the Albert Lasker Basic Medical Research Award, the Potamkin Prize, the Wolf Prize“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 27 · confirmed
+- **c55** חוקר מ-UCSF שקשר בין מחלת הפרה המשוגעת בבריטניה להפרעת מוח אנושית זכה בפרס וולף בסך 100,000 דולר.
+  - ציטוט: „A U.C. San Francisco medical researcher who linked the mad-cow disease in Britain to a human brain disorder has been awarded the $100,000 Wolf Prize.“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · שורה 266 · confirmed
+- **c47** פרופ' עודד אברמסקי מהדסה מועמד את פרוזינר לפרס וולף ולפרס נובל.
+  - ציטוט: „nominated Prusiner for the Wolf Prize as well as for the Nobel Prize.“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 271 · confirmed
+- **c53** פרוזינר אמר שישתף פעולה גם בהמשך במחקר עם האוניברסיטה העברית בירושלים.
+  - ציטוט: „and will continue contributing research work with the Hebrew University in Jerusalem“
+  - [J. The Jewish News of Northern California, 10.10.1997](https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/) · שורה 267 · confirmed
+- **c62** לפי נייצ'ר, מדענים ברחבי העולם קיבלו בשמחה את הענקת הפרס לפרוזינר.
+  - ציטוט: „The award has been greeted with delight for Prusiner by scientists across the world.“
+  - [Nature, כתבת חדשות על נובל 1997](https://www.nature.com/articles/39120) · שורה 2 · confirmed
+- **c73** לפי סיינס, פרוזינר הצהיר בהרצאת הנובל ב-8 בדצמבר אותה שנה, זמן קצר לפני קבלת הפרס בשטוקהולם.
+  - ציטוט: „Prusiner declared in his Nobel lecture on 8 December of that year, shortly before accepting the prize in Stockholm, Sweden.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 4 · confirmed
+- **c44** לפי UCSF, פרוזינר מייחס את הצלחתו לשנות העבודה הקשה של עמיתיו המוכשרים.
+  - ציטוט: „he credits the many years of hard work by his many talented colleagues for his success“
+  - [UCSF, הודעה לעיתונות, אוקטובר 1997](https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine) · שורה 26 · confirmed
+- **c63** לפי סיינס ניוז, בזמן שפרוזינר קיבל את פרס נובל ב-1997 עדיין היו ספקנים.
+  - ציטוט: „Even as scientist Stanley B. Prusiner was accepting a Nobel prize in 1997 for linking misfolded proteins to certain brain diseases“
+  - [Science News, על ראיות לפריונים](https://www.sciencenews.org/article/prion-proof-evidence-grows-mad-cow-protein) · שורה 10 · confirmed
+- **c69** לפי סיינס, לאורה מנואלידיס רואה בחלבון תגובה פתולוגית להדבקה ומאמינה שנגיפים גורמים למחלת הפרה המשוגעת.
+  - ציטוט: „She regards the protein not as the cause of infection but as a pathological reaction to it and believes mad cow disease and others like it are triggered by viruses.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 2 · confirmed
+- **c72** ימים אחרי הכרזת הפרס מנואלידיס מסרה לניו יורק טיימס את הערכתה הבוטה.
+  - ציטוט: „Days after the award was announced, Manuelidis shared her blunt assessment with The New York Times.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 4 · confirmed
+- **c76** לפי סיינס, מנואלידיס ואחרים טוענים שניסויי פריונים מזדהמים בקלות.
+  - ציטוט: „Another festering worry, Manuelidis and some others say, is that prion experiments are easily contaminated.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 6 · confirmed
+- **c65** לפי חוקר, חומצות גרעין כמו DNA או RNA ויראליים אולי זיהמו את התכשירים בניסויים קודמים בבעלי חיים.
+  - ציטוט: „Nucleic acids, such as viral DNA or RNA, might have tainted the preparations, says Chih-Yen King of Florida State University in Tallahassee.“
+  - [Science News, על ראיות לפריונים](https://www.sciencenews.org/article/prion-proof-evidence-grows-mad-cow-protein) · שורה 16 · confirmed
+- **c75** לפי סיינס, גם תומכי השערת הפריון מודים שנמצא לעיתים PrP שגוי קיפול ברקמה לא מדבקה ולא נמצא ברקמה מדבקת.
+  - ציטוט: „Misfolded PrP is sometimes found in noninfectious tissue, and sometimes it is not found in tissue that can infect other animals.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 6 · confirmed
+- **c64** מחקר שפורסם ב-30 ביולי 2004 בסיינס הראה שפריונים מטוהרים גורמים למחלה כשהם מוזרקים למוחות של עכברים מהונדסים גנטית.
+  - ציטוט: „The study, published in the July 30 Science, shows that purified prions can cause disease when injected into the brains of genetically engineered mice.“
+  - [Science News, על ראיות לפריונים](https://www.sciencenews.org/article/prion-proof-evidence-grows-mad-cow-protein) · שורה 11 · confirmed
+- **c66** בניסוי של 2004 בעלי חיים שקיבלו פריונים סינתטיים הראו סימני נזק מוחי בין 380 ל-660 יום אחר כך, ואלה שקיבלו מי מלח לא.
+  - ציטוט: „Animals getting the prions showed signs of brain damage between 380 and 660 days later, while those getting the saline injection“
+  - [Science News, על ראיות לפריונים](https://www.sciencenews.org/article/prion-proof-evidence-grows-mad-cow-protein) · שורה 18 · confirmed
+- **c74** לפי סיינס, מכיוון שהעכברים חולים, רבים מאמינים שהפריונים הם הגורם המדביק.
+  - ציטוט: „Because the mice get sick, many believe this points to prions as the infectious culprit.“
+  - [Science, 'The Prion Skeptic', 2011](https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf) · שורה 6 · confirmed
+- **c83** לפי המרכז האמריקאי לבקרת מחלות (CDC), כ-85% ממקרי מחלת קרויצפלד-יעקב המדווחים הם ספורדיים.
+  - ציטוט: „The vast majority of all CJD cases reported (about 85%) are called sporadic.“
+  - [CDC, Classic Creutzfeldt-Jakob Disease](https://www.cdc.gov/creutzfeldt-jakob/about/index.html) · שורה 14 · confirmed
+- **c-aud-20261127-1** הודעת הנובל (1997): BSE עברה לפרות דרך מספוא עם פסולת מכבשים שנדבקו בסקרפי
+  - ציטוט: „In England BSE was transmitted to cows through feedstuff supplemented with offals from scrapie-infected sheep.“
+  - [Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997](https://www.nobelprize.org/prizes/medicine/1997/press-release/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ועדת החקירה הבריטית על BSE (דוח פיליפס, 2000): לא סביר שצורה קיימת של סקרפי גרמה ל-BSE
+  - ציטוט: „it was not plausible that an existing form of scrapie gave rise to BSE“
+  - [The Scientist, David Adam, "BSE origins remain obscure, but the epidemic is clearer", 2001](https://www.the-scientist.com/bse-origins-remain-obscure-but-the-epidemic-is-clearer-54392) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** סקירת הורן (יולי 2001): כבר אי אפשר לשלול שגורם סקרפי שלא השתנה הוא שגרם ל-BSE
+  - ציטוט: „it is no longer possible to exclude an unmodified scrapie agent as the agent responsible for BSE“
+  - [Farmers Weekly, "Scrapie named as BSE cause", July 2001](https://www.fwi.co.uk/news/scrapie-named-as-bse-cause-2) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי הודעת הנובל מ-1997, ייתכן שגרסה חדשה של מחלת קרויצפלד-יעקב נבעה מהעברת BSE, ומאז 1995 זוהו עד אז כ-20 חולים עם תסמינים הדומים למחלה. עד סוף 2023 זוהו בבריטניה 178 מקרים ודאיים או סבירים של הגרסה החדשה.
+  - ציטוט: „178 cases of definite or probable variant CJD (vCJD) had been identified in the UK“
+  - [National CJD Research & Surveillance Unit (Edinburgh), 32nd annual report, covering 1990-2023](https://cjd.ed.ac.uk/sites/default/files/2025-01/Latest%20NCJDRSU%20annual%20report%2C%20covering%20the%20period%201990-2023.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** עיתון J. כתב שפרס וולף היה בסך 100,000 דולר.
+  - ציטוט: „has been awarded the $100,000 Wolf Prize.“
+  - [J. The Jewish News of Northern California, 12.4.1996](https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Nobel Assembly at Karolinska Institutet, הודעה לעיתונות, 6.10.1997 · official · https://www.nobelprize.org/prizes/medicine/1997/press-release/
+- **src2** NobelPrize.org, עובדות על פרוזינר · official · https://www.nobelprize.org/prizes/medicine/1997/prusiner/facts/
+- **src3** J. The Jewish News of Northern California, 12.4.1996 · press · https://jweekly.com/1996/04/12/ucsf-doctor-wins-israeli-prize/
+- **src4** J. The Jewish News of Northern California, 10.10.1997 · press · https://jweekly.com/1997/10/10/nobel-winning-ucsf-doctor-has-strong-ties-with-israel/
+- **src5** UCSF, הודעה לעיתונות, אוקטובר 1997 · organisation · https://www.ucsf.edu/news/1997/10/131436/ucsfs-stanley-prusiner-named-receive-1997-nobel-prize-physiology-or-medicine
+- **src6** NobelPrize.org, אוטוביוגרפיה של פרוזינר · official · https://www.nobelprize.org/prizes/medicine/1997/prusiner/biographical/
+- **src7** Science, 'The Prion Skeptic', 2011 · press · https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf
+- **src8** Yale University Press, ראיון עם פרוזינר · press · https://yalebooks.yale.edu/?p=54670
+- **src9** Nature, כתבת חדשות על נובל 1997 · press · https://www.nature.com/articles/39120
+- **src10** Science News, על ראיות לפריונים · press · https://www.sciencenews.org/article/prion-proof-evidence-grows-mad-cow-protein
+- **src11** CDC, Classic Creutzfeldt-Jakob Disease · official · https://www.cdc.gov/creutzfeldt-jakob/about/index.html
+- **src9001** The Scientist, David Adam, "BSE origins remain obscure, but the epidemic is clearer", 2001 · press · https://www.the-scientist.com/bse-origins-remain-obscure-but-the-epidemic-is-clearer-54392
+- **src9002** Farmers Weekly, "Scrapie named as BSE cause", July 2001 · press · https://www.fwi.co.uk/news/scrapie-named-as-bse-cause-2
+- **src9003** National CJD Research & Surveillance Unit (Edinburgh), 32nd annual report, covering 1990-2023 · official · https://cjd.ed.ac.uk/sites/default/files/2025-01/Latest%20NCJDRSU%20annual%20report%2C%20covering%20the%20period%201990-2023.pdf
+
+## תמונות (17)
+
+- **m1** צילום פרופיל של סטנלי פרוזינר, שיערו לבן, יושב באולם בכיסאות כתומים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prusiner_1.JPG · Wikimedia Commons · קרדיט: Sir kiss · רישיון: Public domain
+- **m2** דיוקן של סטנלי פרוזינר ב-2024: איש מבוגר בז'קט כחול ובעניבה צהובה, עומד ליד מעקה עץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanley_B._Prusiner_in_2024.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY 4.0
+- **m4** דיוקן מקורב של סטנלי פרוזינר ב-2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanley_B._Prusiner_in_2024_%283x4_close_cropped%29.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY 4.0
+- **m5** מיקרוגרף של רקמת מוח ממי שמת ממחלת קרויצפלד-יעקב, וכתמים חומים של חלבון פריון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_protein_in_Creutzfeldt-Jakob_disease.jpg · Wikimedia Commons · קרדיט: Tulemo · רישיון: CC0
+- **m6** הדמיה של מבנה חלבון הפריון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Major_prion_protein.png · Wikimedia Commons · קרדיט: PoopAcidMaker · רישיון: CC BY-SA 4.0
+- **m7** איור משווה בין הצורה התקינה של חלבון הפריון לבין הצורה המדבקת שלו על קרום התא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_structure_membrane_bound_fibril.jpg · Wikimedia Commons · קרדיט: Byron Caughey (NIAID, NIH, HHS) and Allison Kraus (Case Western Reserve University). · רישיון: Public domain
+- **m8** הדמיה של מבנה חלבון פריון של בקר.
+  - מקור: https://commons.wikimedia.org/wiki/File:BOVINE_PRION_PROTEIN_1dx0_asym_r_500.jpg · Wikimedia Commons · קרדיט: Lopez-Garcia, F., Zahn, R., Riek, R., Wuthrich, K. &amp; RCSB · רישיון: Public domain
+- **m9** הדמיה של מבנה גבישי של חלבון פריון אנושי.
+  - מקור: https://commons.wikimedia.org/wiki/File:PDB_6DU9.png · Wikimedia Commons · קרדיט: Boghog · רישיון: CC0
+- **m15** הדמיית מחשב של מבנה עמילואידי של חלבון פריון מפטרייה (Podospora anserina), בסרטי צבע
+  - מקור: https://commons.wikimedia.org/wiki/File:2rnm.jpg · Wikimedia Commons · קרדיט: Deposition authors: Wasmer, C., Lange, A., Van Melckebeke, H., Siemer, A., Riek, R., Meier, B.H.; visualization author: · רישיון: CC BY-SA 4.0
+- **m17** מפת תפוצת מחלת הדעיכה הכרונית, מחלת פריון בצבאים, בצפון אמריקה, ספטמבר 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Cwd_map_ico.jpg · Wikimedia Commons · קרדיט: USGS Wildlife Health Center · רישיון: Public domain
+- **m20** סיבי חלבון פריון שיוצרו בחיידק E. coli, בצילום מיקרוסקופ אלקטרונים
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_Protein_Fibrils_%288654954675%29.jpg · Wikimedia Commons · קרדיט: NIAID · רישיון: CC BY 2.0
+- **m21** תרשים של מחזור התרבות הפריונים: חלבון תקין משנה צורה והסיבים נשברים לגרעינים חדשים
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_Replication.png · Wikimedia Commons · קרדיט: Joannamasel at English Wikipedia · רישיון: CC BY-SA 3.0
+- **m22** הדמיית מחשב של חלבון פריון אנושי, אזורים 125 עד 228, בצבעי תת-התחומים
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_subdomain-colored_sec_structure.png · Wikimedia Commons · קרדיט: Cornu (talk) 19:04, 5 June 2009 (UTC) · רישיון: CC BY 2.5
+- **m23** ארבעה תאי עצב של עכבר, וחלבון פריון מדבק בצבע אדום לאורך השלוחות שלהם
+  - מקור: https://commons.wikimedia.org/wiki/File:Prion_trafficking-_scrapie_mouse_%285661846150%29.jpg · Wikimedia Commons · קרדיט: NIAID · רישיון: CC BY 2.0
+- **m24** חתך רקמה במיקרוסקופ אור: ניוון ספוגי בקליפת המוח של חולה שמת ממחלת קרויצפלד-יעקב
+  - מקור: https://commons.wikimedia.org/wiki/File:Spongiform_degeneration_in_Creutzfeldt-Jakob_disease.jpg · Wikimedia Commons · קרדיט: Tulemo · רישיון: CC BY-SA 4.0
+- **m25** סריקות PET-CT של מוח, עם ירידה בחילוף הסוכר, בחולה בתסמונת גרסטמן-שטרוסלר-שיינקר
+  - מקור: https://commons.wikimedia.org/wiki/File:Uh_Oh_GSS.jpg · Wikimedia Commons · קרדיט: Lin Chen, Yin Xu, Ming-juan Fang, Yong-Guang Shi, Jie Zhang, Liang-liang Zhang, Yu Wang, Yong-zhu Han, Ji-yuan Hu, Ren-m · רישיון: CC BY-SA 4.0
+- **m27** קמפוס פרנאסוס של אוניברסיטת קליפורניה בסן פרנסיסקו, ומעליו מגדל סוטרו
+  - מקור: https://commons.wikimedia.org/wiki/File:University_of_California_San_Francisco_-_Parnassus_campus.jpg · Wikimedia Commons · קרדיט: Alfred Twu · רישיון: CC0
+
+## סרטונים (5)
+
+- **m10** דיווח של סוכנות AP מ-6 באוקטובר 1997 על זכייתו של פרוזינר בפרס נובל על גילוי גורם זיהום חדש. · https://www.youtube.com/watch?v=CrbhLyXvNEc · AP Archive
+- **m11** פרוזינר מדבר ב-Book TV של C-SPAN על גילוי הפריונים, חלבונים מדבקים ללא חומר גנטי. · https://www.youtube.com/watch?v=EUaq6Wvrk-Q · C-SPAN's Book TV
+- **m12** ראיון של אושמה ניל מכתב העת Journal of Clinical Investigation עם פרוזינר על גילוי חלבון מדבק. · https://www.youtube.com/watch?v=MyJ8rK7s6Wc · Journal of Clinical Investigation
+- **m13** סרטון של מרכז הזיכרון והזִקנה של UCSF על מחלות פריון ועל תרומתו של פרוזינר לגילוין. · https://www.youtube.com/watch?v=MYCznroc4zU · UCSF Edward and Pearl Fein Memory and Aging Center
+- **m14** הרצאה של פרוזינר, חתן פרס נובל 1997, על הפריון כעיקרון ביולוגי חדש. · https://www.youtube.com/watch?v=KRQ0RHkRTtU · Renato Lopes
+
+## מחלוקות (1)
+
+- האם מחלת הפרה המשוגעת נבעה מסקרפי של כבשים?
+  - הודעת הנובל (1997): BSE עברה לפרות דרך מספוא עם פסולת מכבשים שנדבקו בסקרפי ‹c-aud-20261127-1›
+  - ועדת החקירה הבריטית על BSE (דוח פיליפס, 2000): לא סביר שצורה קיימת של סקרפי גרמה ל-BSE ‹c-aud-20261127-2›
+  - סקירת הורן (יולי 2001): כבר אי אפשר לשלול שגורם סקרפי שלא השתנה הוא שגרם ל-BSE ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- ימים אחרי הכרזת הפרס מסרה מנואלידיס לניו יורק טיימס את הערכתה הבוטה: לדבריה, היא חוששת שהוויכוח ייחנק, וזו הבעיה עם פרסי נובל – אם אנשים מרגישים שהכול כבר הוכרע, אי אפשר להסתכן ולצאת נגד הזרם.
+- לפי סיינס, פרוזינר הצהיר בהרצאת הנובל שלו ב-8 בדצמבר אותה שנה, זמן קצר לפני קבלת הפרס בשטוקהולם, כי ניסיונות רבים להפריך את השערת הפריון במהלך 15 השנים האחרונות נכשלו.
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): איזה שיעור ממקרי קרויצפלד-יעקב מופיע באופן ספונטני? · https://www.cdc.gov/creutzfeldt-jakob/about/index.html
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/medicine/1997/7834-the-nobel-prize-in-physiology-or-medi
+- המקור לא נפתח בהורדה: https://www.britannica.com/print/article/480887
+- בחילוץ: 1 מתוך 80 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: בשנות ה-80 ובמהלך ההכרזה על הנובל, חלק מהחוקרים טענו שהפריונים הם וירוס ולא חלבון בלבד, ושטרם הוכחה הדבקה בחלבון טהור
+- מחלוקת שנרשמה במחקר: הטענה שמחלות כמו אלצהיימר ופרקינסון נגרמות מפריונים היא השערה שעדיין שנויה במחלוקת
+- מחלוקת שנרשמה במחקר: פרוזינר אמריקאי יליד איווה, לא ישראלי; הקשר ליהדות ולישראל עובר דרך משפחתו, קהילתו, פרס וולף ותואר כבוד מהאוניברסיטה העברית

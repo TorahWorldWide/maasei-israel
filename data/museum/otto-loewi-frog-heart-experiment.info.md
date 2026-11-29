@@ -1,0 +1,311 @@
+# דף מידע: אוטו לוי העביר תמיסה מלב צפרדע אחד לשני והראה שעצבים משחררים חומרים כימיים
+
+`otto-loewi-frog-heart-experiment` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c1** אוטו לוי נולד ב-3 ביוני 1873 בפרנקפורט שבגרמניה, בן לסוחר יעקב לוי ולאנה וילשטטר.
+  - ציטוט: „Otto Loewi was born on June 3, 1873, in Frankfurt-am-Main, Germany, the son of Jacob Loewi, a merchant, and Anna Willstätter.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 1 · confirmed
+- **c3** לפי המאמר, לוי נולד בפרנקפורט למשפחה יהודית של סוחרי יין אמידים וקיבל חינוך קלאסי בלטינית וביוונית.
+  - ציטוט: „Born in Frankfurt, Germany, into a Jewish family of wealthy wine merchants, he received a classical education in Latin and Greek“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 8 · confirmed
+- **c41** ב-1936 חלק לוי עם הנרי דייל את פרס נובל ברפואה או בפיזיולוגיה.
+  - ציטוט: „In 1936 Loewi shared with Henry Dale the Nobel Prize in physiology or medicine for work relating to the chemical transmission of nervous impulses.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 8 · confirmed
+- **c5** בתחילת המאה ה-20 היה ידוע שאותות מערכת העצבים מועברים בעזרת אימפולסים חשמליים.
+  - ציטוט: „At the beginning of the 20th century, it was known that the nervous system’s signals are conveyed with the help of electrical impulses.“
+  - [NobelPrize.org, Otto Loewi – Facts](https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/) · שורה 9 · confirmed
+- **c6** לא היה ברור אם האותות מועברים גם בחומרים כימיים.
+  - ציטוט: „However, it was unclear whether the signals were also conveyed by chemical substances.“
+  - [NobelPrize.org, Otto Loewi – Facts](https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/) · שורה 9 · confirmed
+- **c14** לפי דבריו, הרעיון לניסוי עלה בחלום בפסחא 1921.
+  - ציטוט: „According to his own statements, the idea for the experiment had come to Loewi in a dream on Easter 1921“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 13 · confirmed
+- **c19** לוי סיפר שקם מיד, הלך למעבדה וביצע ניסוי פשוט בלב צפרדע לפי התכנון הליליי.
+  - ציטוט: „I got up immediately, went to the laboratory, and performed a simple experiment on a frog heart according to the nocturnal design.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 20 · confirmed
+- **c21** לפי תיאורו, עצב הוואגוס של הלב הראשון גורה דקות אחדות, ותמיסת רינגר מהלב הועברה ללב השני.
+  - ציטוט: „The vagus nerve of the first heart was stimulated for a few minutes. Then the Ringer solution that had been in the first heart during the stimulation of the vagus was transferred to the second heart.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 21 · confirmed
+- **c22** הלב השני האט ופעימותיו נחלשו, כאילו עצב הוואגוס שלו גורה.
+  - ציטוט: „[This second heart] slowed and its beats diminished just as if its vagus had been stimulated.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 21 · confirmed
+- **c24** לפי לוי, התוצאות הוכיחו שהעצבים אינם משפיעים ישירות על הלב אלא משחררים חומרים כימיים.
+  - ציטוט: „These results unequivocally proved that the nerves do not influence the heart directly but liberate from their terminals specific chemical substances“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 21 · confirmed
+- **c62** לפי המאמר, ב-1908 הפך לוי לפרופסור לפרמקולוגיה באוניברסיטת גראץ.
+  - ציטוט: „In 1908, Loewi became a professor of pharmacology at the University of Graz in Austria, gaining a reputation as a lively lecturer.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 9 · confirmed
+- **c63** לפי האוטוביוגרפיה, ב-1909 מונה לקתדרה לפרמקולוגיה בגראץ.
+  - ציטוט: „in 1909 he was appointed to the Chair of Pharmacology in Graz.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 3 · confirmed
+- **c20** לפי תיאורו, בודדו לבבות של שתי צפרדעים, הראשון עם עצביו והשני בלעדיהם.
+  - ציטוט: „The hearts of two frogs were isolated, the first with its nerves, the second without.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 21 · confirmed
+- **c25** לפי אתר פרס נובל, ב-1921 גירה לוי לב צפרדע באימפולסים חשמליים והעביר תמיסה ללב אחר.
+  - ציטוט: „In 1921 Otto Loewi stimulated the heart of a frog with electrical impulses and had it pump a small amount of nutrient solution.“
+  - [NobelPrize.org, Otto Loewi – Facts](https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/) · שורה 9 · confirmed
+- **c42** לוי קיבל את פרס נובל ב-1936 במשותף עם סר הנרי דייל.
+  - ציטוט: „It was for these researches that he received the Nobel Prize in 1936, jointly with Sir Henry Dale.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 9 · confirmed
+- **c2** לוי היה בנו של סוחר היין היהודי יעקב לוי ושל אשתו אנה.
+  - ציטוט: „Otto Loewi was the son of the Jewish wine merchant Jakob Loewi and his wife Anna, née Willstädter.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 1 · confirmed
+- **c4** לפי DGIM, המשפחה הכירה בזהותה היהודית אך לא הייתה דתית ונחשבה מתבוללת.
+  - ציטוט: „The family acknowledged their Jewish identity, but were not religious and were considered assimilated.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 7 · confirmed
+- **c13** לפי לוי, לאחר שראה תמותה גבוהה בחולי שחפת ודלקת ריאות שנותרו ללא טיפול, החליט לעבור למחקר בסיסי.
+  - ציטוט: „after seeing the high mortality in countless cases of far-advanced tuberculosis and pneumonia, left without any treatment because of lack of therapy“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 3 · confirmed
+- **c7** לפי לוי עצמו, עד 1921 לא היה ידוע כיצד גירוי עצב משפיע על תפקוד האיבר המגיב.
+  - ציטוט: „Up until the year 1921 it was not known how the stimulation of a nerve influenced the effector organ’s function“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 4 · confirmed
+- **c9** את ההשערה על העברה כימית מיוחסת בדרך כלל לאליוט, שפרסם את ההצעה ב-1904.
+  - ציטוט: „Credit for the hypothesis is usually given to Elliott, who published the suggestion in 1904.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 17 · confirmed
+- **c10** לוי עצמו כתב שאליוט הציע ב-1904 שגירוי עצבים סימפתטיים עשוי להתרחש בשחרור אדרנלין.
+  - ציטוט: „earlier (in 1904 to be exact) Elliott3, in the last paragraph of a short note, suggested the possibility that the stimulation of sympathetic nerves might be brought about by the release of adrenaline“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 4 · confirmed
+- **c11** ב-1929 פלטשר נזכר שלוי הציע באופן עצמאי את ההשערה הכימית כבר ב-1903 בשיחה פרטית איתו.
+  - ציטוט: „recalled that Loewi had independently proposed the chemical transmission hypothesis in 1903, in a private conversation with Fletcher“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 17 · confirmed
+- **c12** דוח מוקדם של דיקסון, שפורסם בכתב עת לא מוכר, רמז על שחרור חומר מעכב בגירוי עצב הוואגוס, אך לא זכה לתשומת לב.
+  - ציטוט: „An earlier report by Walter Ernest Dixon, another English pharmacologist, had hinted at the possibility of the release of an inhibitory substance upon stimulation of the vagus nerve.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 11 · confirmed
+- **c8** לפי אנציקלופדיה, עד 1920 טרם נמצאה ראיה ניסויית מכרעת להעברה כימית, והשערה זו נפלה בדעת הקהל המדעי.
+  - ציטוט: „by 1920 no decisive experimental evidence for chemical transmission had yet been found, and the hypothesis had fallen into rather general discredit.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 18 · confirmed
+- **c15** לוי סיפר שבליל שלפני יום ראשון של הפסחא התעורר, הדליק אור ורשם כמה הערות על פתק זעיר.
+  - ציטוט: „The night before Easter Sunday of [1921] I awoke, turned on the light, and jotted down a few notes on a tiny slip of thin paper.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 20 · confirmed
+- **c46** לפי דייל, לוי סיפר לו בעצם את אותו סיפור ב-1921 וחזר עליו כמעט ללא שינוי במשך ארבעה עשורים.
+  - ציטוט: „Dale has testified that Loewi told him essentially the same story in 1921 and repeated it virtually unchanged several times during the next four decades.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 22 · confirmed
+- **c26** לפי המאמר, באחד הלבבות עצב הוואגוס היה שלם ובשני הוסר העצבוב.
+  - ציטוט: „one preparation had the vagus nerve intact, while the other was denervated. Next, he stimulated the vagus nerve supplying the first heart, causing it to beat more slowly“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 6 · confirmed
+- **c23** כשגורה עצב המאיץ והתמיסה הועברה, הלב השני האיץ ופעימותיו התחזקו.
+  - ציטוט: „Similarly, when the accelerator nerve was stimulated and the Ringer from this period transferred, the second heart speeded up and its beats increased.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 21 · confirmed
+- **c29** המאמר הראשון היה הראשון בסדרה של ארבעה עשר מאמרים על העברה הומורלית שפורסמו במהלך חמש עשרה השנים הבאות.
+  - ציטוט: „the first in a series of fourteen papers on humoral transmission which Loewi and his several collaborators published in the same journal during the next fifteen years.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 23 · confirmed
+- **c31** רק במאמרים העשירי והאחד-עשר ב-1926 זיהו לוי ונברטיל את ה-Vagusstoff כאצטילכולין.
+  - ציטוט: „But not until the tenth and eleventh papers (both published in 1926) did Loewi and his collaborator E. Navratil positively identify the Vagusstoff with acetylcholine.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 23 · confirmed
+- **c38** לוי הראה שניתן לעכב את פעולת האסטראז בריכוזים מזעריים של אזרין.
+  - ציטוט: „I was able to show furthermore that the action of this esterase could be specifically inhibited through minimum concentrations of eserine7.“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 7 · confirmed
+- **c39** לפי לוי, לאחר שדייל ודודלי הפיקו את החומר ישירות מהאיברים, אין עוד ספק שה-Vagusstoff הוא אצטילכולין.
+  - ציטוט: „As Dale and Dudley9 were able to produce it directly from the organs, there can be no more doubt that the vagus substance is Ac.Ch.“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 8 · confirmed
+- **c40** רק ב-1936 זיהה לוי באופן חיובי את החומר שמשתחרר בגירוי עצב המאיץ כאדרנלין.
+  - ציטוט: „it was not until 1936 that Loewi positively identified the Acceleransstoff or Sympathicusstoff with adrenaline (epinephrine)“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 25 · confirmed
+- **c43** הגילוי הוביל למהפכה מושגית בנוירופיזיולוגיה.
+  - ציטוט: „This discovery in fact inaugurated a conceptual revolution in neurophysiology.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 27 · confirmed
+- **c44** לפי לוי בהרצאת הנובל, נמצאה סוף סוף תשובה ברורה לשאלה העתיקה על מהות העברת הגירוי מעצב לאיבר.
+  - ציטוט: „at last a clear answer has been found to the age-old question as to the nature of the stimulus-transfer from nerve to effector organ.“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 21 · confirmed
+- **c45** לפי לוי, ההוכחה שהעצב משחרר חומר מעכב מבהירה את מקור העיכוב ההיקפי.
+  - ציטוט: „With the proof that this inhibition comes about because the nerve releases a function-inhibiting substance, the reason for it becomes clear.“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 22 · confirmed
+- **c71** לוי קרא לרופאים בעתיד להתייחס ליחסים אלה כדי להסביר תסמינים שנחשבו עד כה רפלקסיביים בלבד.
+  - ציטוט: „It would be very desirable if in future clinicians would give consideration to these relationships“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 38 · confirmed
+- **c33** לוי הוזמן להדגים את הניסוי בקונגרס הבינלאומי ה-12 לפיזיולוגיה בשטוקהולם ב-1926.
+  - ציטוט: „Loewi was invited to demonstrate his experiment before the Twelfth International Congress of Physiology at Stockholm in 1926.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 24 · confirmed
+- **c49** בהרצאת הנובל הודה לוי לעמיתיו נברטיל, ויטנובסקי ואנגלהרט.
+  - ציטוט: „First of all, I must mention my distinguished collaborators E. Navratil, W. Witanowski, and E. Engelhart, and thank them.“
+  - [NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936](https://nobelprize.org/prizes/medicine/1936/loewi/lecture) · שורה 6 · confirmed
+- **c72** בנאום הקבלה הודו דייל ולוי לאליוט ולדיקסון על תרומתם.
+  - ציטוט: „In their acceptance speech, they appropriately acknowledged the contributions of Elliott and Dixon.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 12 · confirmed
+- **c65** לוי קיבל את פרס קמרון של אוניברסיטת אדינבורו ב-1944.
+  - ציטוט: „and of the Cameron Prize of the University of Edinburgh (1944)“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 12 · confirmed
+- **c64** ב-1954 מונה לוי לחבר זר בחברה המלכותית.
+  - ציטוט: „In 1954 he was appointed Foreign Member of the Royal Society.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 12 · confirmed
+- **c66** מרכז המחקר לביולוגיה של כלי דם, אימונולוגיה ודלקת באוניברסיטה הרפואית של גראץ נושא את שמו.
+  - ציטוט: „In Erinnerung an Otto Loewi trägt das Forschungszentrum für Gefäßbiologie, Immunologie und Entzündung an der Medizinischen Universität Graz seinen Namen.“
+  - [DGVS gegen das Vergessen, Prof. Dr. med. Otto Loewi](https://www.dgvs-gegen-das-vergessen.de/en/biografie/otto-loewi/) · שורה 37 · confirmed
+- **c67** האגודה למדעי המוח מעניקה מדליית אוטו לוי אחת לארבע שנים מאז 2018.
+  - ציטוט: „The Neurowissenschaftliche Gesellschaft has been awarding the Otto Loewi Medal every four years to outstanding scientists in the field of neuroscience since 2018.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 27 · confirmed
+- **c51** כשהגרמנים פלשו לאוסטריה ב-1938, לוי נאלץ לעזוב את מולדתו.
+  - ציטוט: „When the Germans invaded Austria in 1938, Loewi was forced to leave his homeland.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 10 · confirmed
+- **c50** כמו יהודים גברים אחרים בגראץ, לוי ושניים מארבעת ילדיו נאסרו במרץ 1938.
+  - ציטוט: „Like other male Jewish citizens of Graz, Loewi and two of his four children were imprisoned in March of that year.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 10 · confirmed
+- **c54** לפי המאמר, לוי ושני בניו נעצרו על ידי הגסטאפו באיום נשק, ושחרורו נבע ממחאה בינלאומית של מדענים.
+  - ציטוט: „In 1938, the Germans invaded Austria, and Loewi and his two sons were arrested by the Gestapo at gunpoint.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 15 · confirmed
+- **c52** הגסטאפו אילץ אותו להעביר את כספי פרס נובל מבנק בשטוקהולם לבנק בשליטה נאצית.
+  - ציטוט: „only after the Gestapo had forced him to transfer his Nobel Prize money from a bank in Stockholm to a bank under Nazi control.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 10 · confirmed
+- **c53** הוא שוחרר כעבור חודשיים ובספטמבר הורשה לעזוב ללונדון.
+  - ציטוט: „He was released two months later and in September was allowed to leave for London“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 10 · confirmed
+- **c55** לוי ברח לאנגליה ב-28 בספטמבר 1938 ושהה כמה שבועות אצל הנרי דייל.
+  - ציטוט: „Loewi fled to England on September 28, 1938, and stayed with Henry Dale for a few weeks“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 17 · confirmed
+- **c70** בלונדון פגש לוי את הנרי דייל, שהיה לחברו לכל החיים ושחלק איתו מאוחר יותר את פרס נובל.
+  - ציטוט: „it was in this laboratory that he first met his lifelong friend Henry Dale, who was later to share the Nobel Prize with him.“
+  - [NobelPrize.org, Otto Loewi – Biographical (autobiography)](https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/) · שורה 6 · confirmed
+- **c56** לפי DGIM, לוי הגיע לניו יורק ב-1 ביוני 1940.
+  - ציטוט: „He accepted and arrived in New York on June 1, 1940, two days before his 67th birthday.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 18 · confirmed
+- **c57** לפי DGVS, לוי הגיע לניו יורק ב-1 ביולי 1940 לאחר הפלגה מליברפול.
+  - ציטוט: „Am 22.05.1940 gelangte Otto Loewi mit dem Royal Mail Ship Samaria von Liverpool aus in die USA und erreichte New York am 01.07.1940.“
+  - [DGVS gegen das Vergessen, Prof. Dr. med. Otto Loewi](https://www.dgvs-gegen-das-vergessen.de/en/biografie/otto-loewi/) · שורה 35 · confirmed
+- **c58** אשתו גווידה הצטרפה אליו בתחילת 1941, לאחר שלא הורשתה לעזוב את אוסטריה קודם לכן.
+  - ציטוט: „He was joined by his wife Guida in early 1941, who had not been allowed to leave Austria until that time.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 18 · confirmed
+- **c59** לוי קיבל אזרחות אמריקנית ב-1 באפריל 1946.
+  - ציטוט: „Loewi was granted American citizenship on April 1, 1946.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 20 · confirmed
+- **c60** לפי DGVS, לוי מת בגיל 85 ב-25 בדצמבר 1961 בניו יורק.
+  - ציטוט: „Otto Loewi starb 85-jährig am 25.12.1961 in New York.“
+  - [DGVS gegen das Vergessen, Prof. Dr. med. Otto Loewi](https://www.dgvs-gegen-das-vergessen.de/en/biografie/otto-loewi/) · שורה 36 · confirmed
+- **c61** לפי המאמר, לוי מת ביום חג המולד 1961 בגיל 89.
+  - ציטוט: „Mentally alert to the end, Loewi fell silent after a lively discussion with a friend, and died on Christmas Day in 1961 at 89 years old.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 16 · confirmed
+- **c68** בהספד ב-1962 אמר פרדיננד הוף שמערכת בלתי אנושית אילצה את החוקר הגדול לצאת לגלות.
+  - ציטוט: „An inhuman system had also forced this great scholar to emigrate.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 25 · confirmed
+- **c69** לוי נקבר בוודס הול במסצ'וסטס באוגוסט 1962 לפי רצונו.
+  - ציטוט: „After his death in New York in 1961, Loewi was buried in Woods Hole in August 1962, in accordance to his wishes.“
+  - [DGIM history, Loewi, Otto](https://www.dgim-history.de/en/biography/Loewi;Otto;1584) · שורה 20 · confirmed
+- **c30** המאמר הראשון העלה גם אפשרות חלופית שהחומרים הם תוצר של שינוי בפעילות הלב ולא של גירוי עצב ישיר.
+  - ציטוט: „it also raised the alternative possibility that vagomimetic and accelerator-mimetic substances might be products of altered cardiac activity“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 23 · confirmed
+- **c32** אומרים שלוי נכשל לא פעם בניסיונותיו לשחזר את הניסוי.
+  - ציטוט: „it is said that he often failed in his own attempts to do so“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 24 · confirmed
+- **c34** חלק מהמאמרים בסדרה כוונו נגד ביקורתו של ליאון אשר.
+  - ציטוט: „particularly Leon Asher, against whose criticisms some of the papers in the series were specifically directed.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 24 · confirmed
+- **c36** בנסיבות מעט שונות האצטילכולין היה מפורק לפני שהגיע ללב השני.
+  - ציטוט: „Under slightly different circumstances, acetylcholine would have been rapidly metabolised by cholinesterase before it could reach the second heart.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 13 · confirmed
+- **c37** לפי ואן דר קלוט, לב הצפרדעים ההונגריות שבהן השתמש לוי מכיל מעט כולינסטראז.
+  - ציטוט: „According to William Van der Kloot, the heart of the Hungarian frogs that Loewi used contains only a small amount of the cholinesterase“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 26 · confirmed
+- **c47** לוי פקפק בהעברה כימית בעצבים מוטוריים רצוניים ובמערכת העצבים המרכזית, משום שהם פועלים מהר הרבה יותר.
+  - ציטוט: „Chiefly because nervous impulses produce their effects so much more rapidly in voluntary and central nervous processes than in autonomic, Loewi doubted that chemical transmission could be involved in the former.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 25 · confirmed
+- **c48** דייל ועמיתיו היו אחראים בעיקר להוכחת קיום העברה כימית מחוץ למערכת העצבים האוטונומית הפוסט-גנגליונית.
+  - ציטוט: „it was Dale and his associates who were mainly responsible for establishing the existence of chemical transmission outside the postganglionic autonomic nervous system“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 25 · confirmed
+- **c16** בציטוט במאמר אחר מופיעה שנת 1920 לליל החלום.
+  - ציטוט: „The night before Easter Sunday of [1920] I awoke, turned on the light and jotted down a few notes on a tiny slip of thin paper.“
+  - [PubMed Central (NIH), article on Loewi and chemical neurotransmission](https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908) · שורה 5 · confirmed
+- **c17** לפי גרסה נוספת, ליל החלום היה בפסחא 1920.
+  - ציטוט: „During the night before Easter Sunday, 1920, Loewi awoke with the idea for an experiment clearly in his mind.“
+  - [Encyclopedia.com, Loewi, Otto](https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi) · שורה 91 · confirmed
+- **c73** לפי האוניברסיטה הרפואית של גראץ, לוי מונה ב-1909 לקתדרה לפרמקולוגיה באוניברסיטת גראץ, ולימד שם עד 1938.
+  - ציטוט: „In 1909 he was appointed to the Chair of Pharmacology at the University of Graz, where he taught until 1938.“
+  - [Medical University of Graz, Otto Loewi](https://www.medunigraz.at/en/forschungszentren-institute/otto-loewi-forschungszentrum/otto-loewi) · שורה 266 · confirmed
+- **c74** החומר: Vagusstoff, אצטילכולין
+  - ציטוט: „He identified a substance, which he called Vagusstoff (later recognized as acetylcholine)“
+  - [The Royal Society: Escape to New York](https://royalsociety.org/blog/2025/03/escape-to-new-york/) · שורה 9 · confirmed
+- **c75** בבוקר לא הצליח לפענח את כתב ידו.
+  - ציטוט: „but I was unable to decipher the scrawl.“
+  - [The Royal Society: Escape to New York](https://royalsociety.org/blog/2025/03/escape-to-new-york/) · שורה 8 · confirmed
+- **c76** את החומר כינו Vagusstoff.
+  - ציטוט: „Loewi called this substance Vagusstoff since it was released from the vagus nerve.“
+  - [EBSCO Research Starters: Synaptic transmission](https://www.ebsco.com/research-starters/anatomy-and-physiology/synaptic-transmission/) · שורה 31 · confirmed
+- **c79** Vagusstoff היה האישור הראשון להעברה סינפטית כימית והמוליך העצבי הראשון שהתגלה.
+  - ציטוט: „Later, chemical analysis revealed the substance as acetylcholine, the first neurotransmitter to be identified.“
+  - [EBSCO Research Starters: Synaptic transmission](https://www.ebsco.com/research-starters/anatomy-and-physiology/synaptic-transmission/) · שורה 31 · confirmed
+- **c80** בוואגוס של הצפרדע שבה השתמש לוי יש סיבים מעכבים וסיבים מעוררים, ובחורף הסיבים המעכבים הם הרוב, ולכן לוי היה בר מזל שביצע את הניסויים בפברואר או במרץ.
+  - ציטוט: „In the winter the inhibitory fibers predominate“
+  - [Europe PMC (PMC10600054): Minding the gap: discovering the phenomenon of chemical transmission in the nervous system (quoting Loewi 1935)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10600054/fullTextXML) · שורה 100 · confirmed
+- **c81** בוואגוס של הצפרדע שבה השתמש לוי יש סיבים מעכבים וסיבים מעוררים, ובחורף הסיבים המעכבים הם הרוב, ולכן לוי היה בר מזל שביצע את הניסויים בפברואר או במרץ.
+  - ציטוט: „It is important that Loewi did the experiments in February and March“
+  - [Europe PMC (PMC10600054): Minding the gap: discovering the phenomenon of chemical transmission in the nervous system (quoting Loewi 1935)](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10600054/fullTextXML) · שורה 100 · confirmed
+
+## מקורות (11)
+
+- **src1** NobelPrize.org, Otto Loewi – Biographical (autobiography) · official · https://www.nobelprize.org/prizes/medicine/1936/loewi/biographical/
+- **src2** PubMed Central (NIH), article on Loewi and chemical neurotransmission · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC4291908
+- **src3** Encyclopedia.com, Loewi, Otto · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/otto-loewi
+- **src4** NobelPrize.org, Otto Loewi – Facts · official · https://www.nobelprize.org/prizes/medicine/1936/loewi/facts/
+- **src5** DGIM history, Loewi, Otto · organisation · https://www.dgim-history.de/en/biography/Loewi;Otto;1584
+- **src7** NobelPrize.org, Nobel Lecture by Otto Loewi, 12.12.1936 · official · https://nobelprize.org/prizes/medicine/1936/loewi/lecture
+- **src8** DGVS gegen das Vergessen, Prof. Dr. med. Otto Loewi · organisation · https://www.dgvs-gegen-das-vergessen.de/en/biografie/otto-loewi/
+- **src9** Medical University of Graz, Otto Loewi · official · https://www.medunigraz.at/en/forschungszentren-institute/otto-loewi-forschungszentrum/otto-loewi
+- **src10** The Royal Society: Escape to New York · organisation · https://royalsociety.org/blog/2025/03/escape-to-new-york/
+- **src11** EBSCO Research Starters: Synaptic transmission · reference · https://www.ebsco.com/research-starters/anatomy-and-physiology/synaptic-transmission/
+- **src12** Europe PMC (PMC10600054): Minding the gap: discovering the phenomenon of chemical transmission in the nervous system (quoting Loewi 1935) · other · https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10600054/fullTextXML
+
+## תמונות (13)
+
+- **m4** דיוקן של גבר מבוגר בחליפה ועניבת פפיון, לפי תיאור Commons: אוטו לוי בקונגרס הבינלאומי לפיזיולוגיה בבוסטון, 1929.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Otto_Loewi_in_Boston%2C_1929_Wellcome_L0002480.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m5** גבר בחליפה ועניבת פפיון יושב ליד שולחן מעבדה עם קימוגרף וציוד זכוכית, לפי תיאור Commons: אוטו לוי במכון לפרמקולוגיה בגראץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Otto_Loewi_in_the_Institute_of_Pharmacology_in_Graz%2C_Austria%2C_with_equipment.jpg · Wikimedia Commons · קרדיט: Institute of Pharmacology, Graz · רישיון: CC BY-SA 3.0 de
+- **m6** דיוקן חתום של אוטו לוי כגבר צעיר, ישוב, עם משקף עין ושפם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Otto_Loewi_as_a_young_man%2C_seated._Wellcome_M0020235.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m7** שני גברים במעילים וכובעים לוחצים ידיים ברחוב, לפי תיאור Commons: סר הנרי דייל והפרופסור אוטו לוי ליד מלון גרנד בשטוקהולם, 1936.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_Henry_Dale_and_Professor_Otto_Loewi_Wellcome_M0012996.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m8** אבן נגף מפליז עם הכיתוב "Hier wohnte Dr. Otto Loewi", שהונחה בגראץ ב-20 בספטמבר 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Otto_Loewi_2019_%28Graz%29.jpg · Wikimedia Commons · קרדיט: TheRunnerUp · רישיון: CC BY-SA 4.0
+- **m9** תעודות פרס נובל של 1936 של הנרי דייל ושל אוטו לוי, מוצגות בתצוגה ברויאל סוסייטי בלונדון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Loewi_Nobel_20040420.jpg · Wikimedia Commons · קרדיט: Kaihsu at English Wikipedia, diploma by sv:Jerk Werkmäster[1] · רישיון: CC BY-SA 3.0
+- **m11** אדם מבוגר חובש כומתה יושב בכיסא בחוץ ומשוחח עם גבר צעיר, לפי תיאור Commons: אוטו לוי ו-Hammilton.
+  - מקור: https://commons.wikimedia.org/wiki/File:O._Loewi_and_Hammilton_Wellcome_L0026804.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m12** לוח זיכרון משיש על קיר בית ברחוב Johann-Fux-Gasse 35 בגראץ, המנציח את אוטו לוי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stolpersteine_Johann-Fux-Gasse_35_%28Graz%29_Otto_Loewi.jpg · Wikimedia Commons · קרדיט: TheRunnerUp · רישיון: CC BY-SA 4.0
+- **m13** תעודת פרס נובל לשנת 1936 בכתב יד מעוטר, עם שמו של אוטו לוי ובחלקה העליון איור של קיימברידג'.
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Dale%3B_Nobel_prize_awarded_in_1936_Wellcome_L0002373.jpg · Wikimedia Commons · קרדיט: sv:Jerk Werkmäster[1] · רישיון: CC BY 4.0
+- **m20** טקס פרסי נובל בשטוקהולם: חתני הפרס, ובהם אוטו לוי והנרי דייל, עומדים עם תעודות בידיהם
+  - מקור: https://commons.wikimedia.org/wiki/File:King_of_Sweden_presents_Nobel_prize_Wellcome_L0002313.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m21** תעודת פרס נובל של הנרי דייל, 1936, בכתב יד מעוטר עם חתימות חברי הוועדה
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_prize_awarded_to_Henry_Dale_in_1936_Wellcome_L0002374.jpg · Wikimedia Commons · קרדיט: sv:Jerk Werkmäster[1] · רישיון: CC BY 4.0
+- **m22** אבן נגף לד"ר אוטו לוי בגראץ: "הנה גר", עצור ב-1938, בריחה לאנגליה ולארצות הברית
+  - מקור: https://commons.wikimedia.org/wiki/File:Stolperstein_f%C3%BCr_Dr._Otto_Loewi_%28Graz%29.jpg · Wikimedia Commons · קרדיט: Christian Michelides · רישיון: CC BY-SA 4.0
+- **m27** הנרי דייל לוחץ את ידו של מלך שוודיה גוסטב, בצילום מתוך אוסף דייל
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Henry_Dale_and_King_Gustav_Wellcome_L0002316.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m14** סרטון הסברה על כך שאוטו לוי חלם את הניסוי פעמיים והוכיח שעצבים מתקשרים בחומרים כימיים. · https://www.youtube.com/watch?v=esYqG7L4B0Y · WowScience by TechSensia
+- **m15** סיפור החלום של לוי בלילה אחד ב-1921 ופתק הרשימות, שהובילו לניסוי הנובל שלו. · https://www.youtube.com/watch?v=um9HLDgn-QE · Discovery Tales
+- **m16** הסבר על גילוי האצטילכולין ועל הניסוי שהוכיח העברה עצבית כימית. · https://www.youtube.com/watch?v=9CgqUD--vr0 · Pharma Viveka
+- **m17** הסבר קצר של מורה למדעים על אוטו לוי ועל הסינפסה הכימית. · https://www.youtube.com/watch?v=hhnLpC8K5Sw · Bill Griesar
+- **m18** סרטון קצר על הניסוי פורץ הדרך של לוי ועל גילוי המוליך העצבי. · https://www.youtube.com/watch?v=ocEeIbA3WHo · Physioista
+
+## מחלוקות (3)
+
+- באיזו שנה היה החלום שקדם לניסוי?
+  - לפי DGIM, לוי אמר שהרעיון עלה בחלום בפסחא 1921 ‹c14›
+  - בציטוט במאמר ב-PubMed Central מופיעה שנת 1920 ‹c16›
+  - לפי גרסה נוספת באנציקלופדיה, החלום היה בפסחא 1920 ‹c17›
+  - לפי אתר פרס נובל, הניסוי עצמו נעשה ב-1921 ‹c25›
+- מתי הגיע לוי לניו יורק?
+  - לפי DGIM, ב-1 ביוני 1940 ‹c56›
+  - לפי DGVS, ב-1 ביולי 1940, אחרי הפלגה מליברפול ‹c57›
+- בן כמה היה לוי במותו?
+  - לפי DGVS, בן 85 ‹c60›
+  - לפי המאמר ב-PubMed Central, בן 89 ‹c61›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): באיזו שנה מונה לוי לפרופסור בגראץ? · https://www.medunigraz.at/en/forschungszentren-institute/otto-loewi-forschungszentrum/otto-loewi
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/nobel_prizes/medicine/laureates/1936/speedread.html
+- מחלוקת שנרשמה במחקר: Accounts differ on how long Loewi was detained in Graz in 1938 (about two months or three months).
+- מחלוקת שנרשמה במחקר: The dream story (he wrote notes at night and ran the experiment the next day) rests mainly on Loewi's own later recollection, and details vary.
+- מחלוקת שנרשמה במחקר: Sources give different dates for the start of his Graz appointment (1909, or earlier) and different ages at his death.
+- מחלוקת שנרשמה במחקר: Credit is shared: Henry Dale identified acetylcholine in 1914 and shared the 1936 prize.

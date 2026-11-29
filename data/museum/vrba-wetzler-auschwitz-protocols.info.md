@@ -1,0 +1,365 @@
+# דף מידע: רודולף ורבה ואלפרד וצלר ברחו מאושוויץ ב-1944 וכתבו דוח על תוכנית השמדת יהודי הונגריה
+
+`vrba-wetzler-auschwitz-protocols` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c9** לפי ספריית FDR, שני אסירים יהודים סלובקים באושוויץ-בירקנאו, רודולף ורבה ואלפרד וצלר, נמלטו מהמחנה באפריל 1944.
+  - ציטוט: „Two Slovakian Jewish prisoners of Auschwitz-Birkenau, Rudolf Vrba and Alfred Wetzler, escaped the camp in April 1944.“
+  - [FDR Presidential Library, the Vrba-Wetzler report](https://www.fdrlibrary.org/vrba-wetzler-report) · שורה 4 · confirmed
+- **c1** לפי יד ושם, באפריל 1944 נמלטו מאושוויץ שני יהודים סלובקים, רודולף ורבה (במקור ולטר רוזנברג) ואלפרד וצלר, בעזרת המחתרת במחנה.
+  - ציטוט: „In April 1944 two Slovak Jews, Rudolf Vrba (originally Walter Rosenberg) and Alfred Wetzler, successfully escaped the infamous extermination camp at Auschwitz with the help of the camp's underground.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c2** לפי יד ושם, השניים הגיעו לסלובקיה ויצרו קשר עם ארווין שטיינר, חבר המועצה היהודית בז'ילינה.
+  - ציטוט: „They made their way to Slovakia, where they contacted Erwin Steiner, a member of the Jewish Council in Zilina.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c3** לפי יד ושם, בעדותם תיארו הבורחים את תוכניות הנאצים לגרש ולהשמיד את 800,000 יהודי הונגריה ואת 3,000 היהודים הצ'כים שהועברו לאושוויץ שישה חודשים קודם לכן.
+  - ציטוט: „the Nazis' plans to deport and exterminate the 800,000 Jews of Hungary and 3,000 Czech Jews, who had been transferred to Auschwitz six months earlier“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c8** לפי יד ושם, הידיעות על אושוויץ הגיעו למחלקת המדינה האמריקאית ב-16 ביוני 1944, וה-BBC שידר חלקים מהדוח ב-18 ביוני.
+  - ציטוט: „The news reached the US State Department on June 16, while the BBC broadcast parts of the report on June 18.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c12** לפי ספריית FDR, ביולי 1944 נעצרו זמנית הגירושים של יהודים מהונגריה לאושוויץ, ובאוקטובר הם התחדשו.
+  - ציטוט: „The deportations temporarily stopped in July, but resumed in October.“
+  - [FDR Presidential Library, the Vrba-Wetzler report](https://www.fdrlibrary.org/vrba-wetzler-report) · שורה 7 · confirmed
+- **c13** לפי ספריית FDR, דוחות אושוויץ פורסמו ברחבי ארצות הברית ב-26 בנובמבר 1944 ובהמשך שימשו כראיה במשפטי נירנברג.
+  - ציטוט: „they were published nationwide on November 26, 1944, and later used as evidence in the Nuremberg trials.“
+  - [FDR Presidential Library, the Vrba-Wetzler report](https://www.fdrlibrary.org/vrba-wetzler-report) · שורה 7 · confirmed
+- **c14** לפי אתר המסמכים ההיסטוריים הגרמניים, וצלר וורבה נמלטו מאושוויץ ב-7 באפריל 1944.
+  - ציטוט: „On April 7, 1944, the Slovak inmates Alfred Wetzler and Rudolf Vrba managed to escape from Auschwitz, the Nazi regime’s largest concentration camp complex.“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 7 · confirmed
+- **c23** לפי ה-USHMM, הדוח של שני האסירים היהודים הסלובקים שנמלטו ב-7 באפריל 1944 פורסם ברחבי העולם בין 18 ל-22 ביוני 1944 דרך ערוצי תקשורת בשווייץ.
+  - ציטוט: „the Auschwitz Report, written by two Slovak Jewish prisoners who escaped from Auschwitz on April 7, 1944“
+  - [USHMM Holocaust Encyclopedia, Auschwitz report](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/auschwitz-report) · שורה 13 · confirmed
+- **c44** לפי המוזיאון, ב-7 באפריל 1944, אחרי כמעט שנתיים באושוויץ, נכנסו ורבה ווצלר למחבוא ב'מקסיקו' ויצאו מהמחנה לאחר שלושה ימים.
+  - ציטוט: „They made their way out of the camp after spending three days hiding there.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 7 · confirmed
+- **c20** לפי האתר, דוח וצלר-ורבה היה מהראיות התיעודיות החשובות ביותר שהוצגו במשפטי נירנברג ב-1945.
+  - ציטוט: „The Wetzler-Vrba Report was among the most important pieces of documentary evidence presented at the Nuremberg Trials of 1945.“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 11 · confirmed
+- **c67** לפי מעריב, ב-1998 קיבל ורבה תואר דוקטור לשם כבוד מאוניברסיטת חיפה.
+  - ציטוט: „באותה שנה הוא זכה בתואר דוקטור לשם כבוד מאוניברסיטת חיפה.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 90 · confirmed
+- **c42** לפי מוזיאון אושוויץ-בירקנאו, ורבה נולד בשם ולטר רוזנברג בטופולצ'אני שבסלובקיה ב-1924.
+  - ציטוט: „Vrba was born Walter Rosenberg in Topolcany, Slovakia, in 1924.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 4 · confirmed
+- **c80** לפי אנציקלופדיה Contemporary Authors, ורבה נולד למשפחה יהודית, נאסר ב-1942 כנער בידי הנאצים ונשלח לאושוויץ.
+  - ציטוט: „Born to a Jewish family, he was imprisoned in 1942 as a teenager by the Nazis and sent to the infamousconcentration camp Auschwitz.“
+  - [Encyclopedia.com, Vrba, Rudolf 1924-2006](https://encyclopedia.com/arts/educational-magazines/vrba-rudolf-1924-2006) · שורה 6 · confirmed
+- **c70** לפי מעריב, שותפו של ורבה לבריחה היה אלפרד וצלר, מבוגר ממנו בשש שנים.
+  - ציטוט: „שותפו לבריחה היה אלפרד וצלר, מבוגר ממנו בשש שנים.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 15 · confirmed
+- **c16** לפי האתר, וצלר הועבר לאושוויץ ממחנה סרד ב-13 באפריל 1942, וורבה הגיע בסוף יוני 1942.
+  - ציטוט: „Wetzler had been transferred there from the camp at Sered in southern Slovakia on April 13, 1942, and Vrba had arrived at the end of June 1942“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 8 · confirmed
+- **c51** לפי מעריב, וצלר היה פקיד בחדר מתים ומאוחר יותר פקיד בבלוק 9.
+  - ציטוט: „וצלר היה פקיד בחדר מתים ומאוחר יותר שימש כפקיד בבלוק 9.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 38 · confirmed
+- **c43** לפי המוזיאון, ורבה נאלץ לעבוד שנה ביחידת 'קנדה', במיון חפצי היהודים שנרצחו בתאי הגזים.
+  - ציטוט: „He was forced to labor for a year in the “Kanada” work detail, employed sorting the vast amounts of shoes, clothing, and other personal effects“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 5 · confirmed
+- **c50** לפי מעריב, ורבה עבד כמה חודשים במיון מזוודות היהודים שהגיעו במשלוחים ואחר כך מונה לרשם במחנה.
+  - ציטוט: „ורבה עבד במשך כמה חודשים במיון מזוודות של היהודים שהגיעו במשלוחים, ואחר כך מונה לרשם במחנה.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 37 · confirmed
+- **c52** לפי מעריב, ורבה למד על תוכנית ההשמדה של יהודי הונגריה מקאפו גרמני שסיפר לו על בניית קו רכבת חדש עד לתאי הגז והמשרפות.
+  - ציטוט: „על התוכנית להשמדת יהודי הונגריה למד ורבה מקאפו גרמני, אסיר פוליטי, שסיפר לו כי בונים קו רכבת חדש שיאפשר גישה ישירה לתאי הגז ולמשרפות, ויזרז את השמדת היהודים.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 46 · confirmed
+- **c53** לפי מעריב, הזרז לבריחה של ורבה היו ההכנות להשמדת יהדות הונגריה ולחיסול מחנה המשפחות שהגיע מטרזינשטט.
+  - ציטוט: „הזרז לבריחתו היו ההכנות להשמדת יהדות הונגריה ולחיסולו של מחנה המשפחות שהגיע לאושוויץ מטרזינשטט.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 44 · confirmed
+- **c32** ורבה כתב שברח ב-1944 עם סטטיסטיקות ההשמדה, ושיכול היה להתריע בפני מנהיגים ציוניים בהונגריה שלושה שבועות מראש על תוכנית אייכמן לשלוח מיליון יהודים לתאי הגזים.
+  - ציטוט: „I took these terrible statistics with me when I escaped in 1944 and I was able to give Hungarian Zionist leaders three weeks notice that Eichmann planned to send a million of their Jews to his gas chambers“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 49 · confirmed
+- **c54** לפי מעריב, ורבה ווצלר התחבאו שלושה ימים תחת ערימת קרשים מעבר להיקף הפנימי של המחנה.
+  - ציטוט: „במשך שלושה ימים התחבאו תחת ערימה של קרשים שהונחה מעבר להיקף הפנימי של המחנה.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 63 · confirmed
+- **c55** לפי מעריב, טבק רוסי חריף טבול בבנזין פוזר סביב המחבוא כדי שהכלבים לא יריחו אותם.
+  - ציטוט: „טבק רוסי חריף טבול בבנזין פוזר סביבם כדי למנוע מהכלבים שנשלחו לחפש אחריהם להריח אותם.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 64 · confirmed
+- **c56** לפי מעריב, בלילה של 10 באפריל 1944, אחרי שהחיפושים הסתיימו, יצאו השניים מהמחבוא והחלו במסע לסלובקיה.
+  - ציטוט: „בלילה של ה־10 באפריל 1944, אחרי שהחיפושים אחריהם הסתיימו, יצאו השניים ממחבואם והחלו במסע לעבר סלובקיה.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 65 · confirmed
+- **c21** בדוח עצמו כתבו הבורחים שהם היהודים היחידים שהובאו מסלובקיה לאושוויץ או לבירקנאו ואשר ברחו.
+  - ציטוט: „but we do know that we are the only Jews brought from Slovakia to Auschwitz or Birkenau who did escape.“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 50 · confirmed
+- **c45** לפי המוזיאון, אזרחים פולנים וסלובקים סייעו לשניים בדרכם לסלובקיה.
+  - ציטוט: „Their escape route led to Slovakia. Polish and Slovakian civilians aided them along the way.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 8 · confirmed
+- **c79** לפי ערוץ 7, ורבה ווצלר צעדו כעשרה ימים ביער ואיכרים פולנים נתנו להם מעט מזון.
+  - ציטוט: „ולאחר מכן החלו במסע רגלי בן עשרה ימים אל היער הסמוך, שם קיבלו מעט מזון מאיכרים פולנים“
+  - [Arutz Sheva (inn.co.il), the truth is harder than the escape](https://www.inn.co.il/news/275198) · שורה 8 · confirmed
+- **c68** לפי מעריב, הכפרי הסלובקי אונדריי צ'אנסצקי, שהוכר כחסיד אומות עולם, לקח את ורבה ווצלר לביתו, טיפל בהם שלושה ימים והפגיש אותם עם רופא יהודי.
+  - ציטוט: „הוא לקח אותם אל ביתו, טיפל בהם במשך שלושה ימים ולאחר מכן הפגיש אותם עם רופא יהודי.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 113 · confirmed
+- **c46** לפי המוזיאון, יותר מעשרה ימים אחרי הבריחה נפגשו ורבה ווצלר בחשאי עם חברי מועצת הקהילה היהודית בז'ילינה ומסרו את עדותם.
+  - ציטוט: „More than ten days later, Vrba and Wetzler met secretly with members of the Jewish community council in Zylina, and submitted their account about what they had seen in Auschwitz.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 8 · confirmed
+- **c57** לפי מעריב, השניים צעדו שבועיים כ-130 קילומטרים עד סלובקיה, ושם סיפרו שלושה ימים לנציגי ההנהגה היהודית על המחנה ותאי הגזים.
+  - ציטוט: „במשך שבועיים הם עברו 130 קילומטרים עד לסלובקיה, שם ישבו עם נציגי ההנהגה היהודית ובמשך שלושה ימים סיפרו את כל אשר ידעו על המחנה, תאי הגזים והכוונות הרצחניות של הגרמנים.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 32 · confirmed
+- **c58** לפי מעריב, עדויות הבורחים נכרכו לדוח בן 30 עמודים שנתן תמונה מדויקת של החיים במחנה.
+  - ציטוט: „העדויות שלהם נכרכו לדוח בן 30 עמודים, שנתן תמונה מדויקת של התנהלות החיים במחנה“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 16 · confirmed
+- **c60** לפי מעריב, הדוח נחתם ב-27 באפריל 1944, תורגם להונגרית, גרמנית, אנגלית, איטלקית ויידיש והופץ בחשאי.
+  - ציטוט: „הדוח של וצלר וורבה נחתם ב־27 באפריל 1944 ותורגם להונגרית, גרמנית, אנגלית, איטלקית ויידיש“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 78 · confirmed
+- **c10** לפי ספריית FDR, מחברי הדוח קיוו למנוע גירושים נוספים של יהודי הונגריה לאושוויץ.
+  - ציטוט: „The report’s authors hoped to prevent further deportations of Hungarian Jews to Auschwitz.“
+  - [FDR Presidential Library, the Vrba-Wetzler report](https://www.fdrlibrary.org/vrba-wetzler-report) · שורה 4 · confirmed
+- **c11** לפי ספריית FDR, דוח ורבה-וצלר היה אחד המסמכים הראשונים שאמדו את מספר ההרוגים במחנה ואחד התיאורים המוקדמים והמקיפים ביותר של תאי הגזים.
+  - ציטוט: „It was one of the first documents to estimate the death toll in the camp, and one of the earliest and most comprehensive portrayals of the gas chambers“
+  - [FDR Presidential Library, the Vrba-Wetzler report](https://www.fdrlibrary.org/vrba-wetzler-report) · שורה 5 · confirmed
+- **c59** לפי מעריב, הדוח כלל אומדן של 1.75 מיליון יהודים שנספו במחנה עד לאותה עת.
+  - ציטוט: „וכלל אומדן על מספר הנספים במחנה עד לאותה עת – 1.75 מיליון יהודים.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 16 · confirmed
+- **c71** לפי מעריב, הבורחים סיפקו בפעם הראשונה פירוט אמין על ההמתה בגז.
+  - ציטוט: „הם סיפקו לראשונה פירוט אמין על ההמתה בגז.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 22 · confirmed
+- **c22** בדוח כתבו הבורחים שהמשרפה הראשונה נחנכה במרץ 1943 בהמתה בגז ובשריפה של 8,000 יהודים מקרקוב.
+  - ציטוט: „Inauguration of the first crematorium occurred in March 1943 and was celebrated by the gassing and cremation of 8000 Jews from Cracow.“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 162 · confirmed
+- **c72** לפי מעריב, קרסנאנסקי דחה את דרישת ורבה לשלב אזהרה בדוח, בטענה שיש לעסוק רק ברציחות שכבר התרחשו.
+  - ציטוט: „כדי שהכתוב לא יאבד את אמינותו, כך טען, יש לעסוק רק ברציחות שכבר התרחשו.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 24 · confirmed
+- **c4** לפי יד ושם, שטיינר כתב דוח בן 30 עמודים על סמך העדות ושלח אותו לרב מיכאל דב וייסמנדל, ממנהיגי 'קבוצת העבודה' הסלובקית בברטיסלבה.
+  - ציטוט: „Steiner wrote a 30 page report based on the testimony, and sent it to Rabbi Michael Dov Weissmandel, a leader of the Slovak Working Group in Bratislava.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c61** לפי מעריב, הרב וייסמנדל כתב לראש הקהילה האורתודוקסית בהונגריה שבאושוויץ בונים רמפה חדשה לקראת השמדת יהודי הונגריה, ומעריב מסיק שמידע זה יכול היה לבוא רק מהדוח.
+  - ציטוט: „במכתב אחר ששלח וייסמנדל לראש הקהילה האורתודוקסית ביודנראט בהונגריה, ציין הרב שבאושוויץ בונים רמפה חדשה“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 81 · confirmed
+- **c5** לפי יד ושם, באמצע מאי נשלחה לשווייץ הודעה שכללה קריאה לבעלות הברית להציל את יהדות הונגריה ולהפציץ את אושוויץ ואת מסילות הרכבת המובילות אליה.
+  - ציטוט: „The message also contained a plea to the Allies to help save Hungarian Jewry—the only major community that had not yet been annihilated—and to bomb Auschwitz and the railroad tracks leading up to it.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c7** לפי יד ושם, בסוף מאי 1944 נמלטו מאושוויץ שני יהודים נוספים, צ'סלב מורדוביץ' וארנשט רוזין, והגיעו לסלובקיה.
+  - ציטוט: „In late May two more Jews, Czeslaw Mordowicz and Arnost Rosin, also escaped Auschwitz and reached Slovakia.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c38** לפי האתר, החוקר זולטן טיבורי סבו ערך רשימה כרונולוגית של 61 אנשים שנודע להם תוכן הדוח במאי וביוני 1944.
+  - ציטוט: „compiling a chronological list of 61 people in May and June 1944 who had been made aware of the content of the Report“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 62 · confirmed
+- **c35** לפי האתר, ראיית עותק מדוח ורבה-וצלר במאי 1944 שכנעה את המדען גיאורג קליין לברוח מבודפשט או להסתתר.
+  - ציטוט: „It was seeing a copy of the Vrba-Wetzler Report in May of 1944 that convinced Georg Klein he must either flee from Budapest or go into hiding.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 54 · confirmed
+- **c36** גיאורג קליין כתב שמתוך כתריסר האנשים שהזהיר בעקבות הדוח, אף אחד לא האמין לו.
+  - ציטוט: „Of the dozen or so people I warned, not one believed me.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 56 · confirmed
+- **c25** לפי ה-USHMM, מנדל-מנטלו העתיק את הפרוטוקול, תרגם אותו, הפיץ אותו לכמרים פרוטסטנטים בשווייץ והוביל קמפיין עיתונאי עולמי נגד זוועות הנאצים.
+  - ציטוט: „Recognizing the Protocol’s importance, Mandel-Mantello recopied it, translated it, distributed it to Swiss Protestant clergy, and launched a worldwide press campaign condemning Nazi atrocities.“
+  - [USHMM Holocaust Encyclopedia, Auschwitz report](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/auschwitz-report) · שורה 14 · confirmed
+- **c64** לפי מעריב, ב-19 ביוני 1944 העביר משה קראוס מבודפשט את הפרוטוקולים לשווייץ, שם הופצו בין אנשי דת והגיעו גם לביון האמריקאי.
+  - ציטוט: „ב־19 ביוני 1944 העביר משה קראוס, מנהל המשרד הארצישראלי בבודפשט, את הפרוטוקולים לשווייץ, שם הם הופצו בין אנשי דת והגיעו גם לידי הביון האמריקאי.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 85 · confirmed
+- **c47** לפי המוזיאון, הדוח נשלח למערב בערוצים שונים והגיע לקונגרס היהודי העולמי, לצלב האדום, לממשלות בעלות הברית ולוותיקן, וזכה לסיקור עיתונאי.
+  - ציטוט: „The Vrba-Wexler report was then sent to the west through various channels, reaching the World Jewish Congress, the International Red Cross, allied governments, and the Vatican, and receiving press coverage.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 10 · confirmed
+- **c17** לפי האתר, יהודי הונגריה נתנו אמון מועט בדוח, והוא לא מנע בתחילה את הגירושים השיטתיים שהחלו באמצע מאי 1944.
+  - ציטוט: „The Hungarian Jews, however, gave little credence to the report, which initially did nothing to prevent the systematic deportation that began in mid-May 1944“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 9 · confirmed
+- **c63** לפי מעריב, אף שהיה ברור להורטי ולממשל ההונגרי לאן מובלים היהודים, הם לא פעלו לעצירת השילוחים.
+  - ציטוט: „אך למרות שהיה ברור להורטי ולממשל ההונגרי לאן מובלים היהודים, הם לא פעלו לעצירת השילוחים.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 84 · confirmed
+- **c19** לפי האתר, אחרי פרסום הדוח בעיתונות השווייצית ובלחץ פוליטי וצבאי של בעלות הברית, נאלץ עוצר הונגריה מיקלוש הורטי לאסור גירושים נוספים בתחילת יולי 1944.
+  - ציטוט: „under political and military pressure from the Allies, the Hungarian Regent, Admiral Miklós Horthy, was forced to forbid further deportations in early July 1944“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 10 · confirmed
+- **c48** לפי המוזיאון, שני הבורחים נשארו בסלובקיה והצטרפו לפרטיזנים, וורבה היגר לקנדה ב-1967 והיה פרופסור לפרמקולוגיה.
+  - ציטוט: „Vrba emigrated to Canada in 1967. He was a professor of pharmacology.“
+  - [Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006](https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html) · שורה 11 · confirmed
+- **c15** לפי האתר, וצלר (שלימים נקרא יוזף לאניק) וורבה (ולטר רוזנברג) שהו באושוויץ כשנתיים.
+  - ציטוט: „Both Wetzler (who later took the name Josef Lanik) and Vrba (actually named Walter Rosenberg) spent approximately two years in Auschwitz.“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · שורה 8 · confirmed
+- **c34** לפי האתר, ב-1992 מרטין גילברט ואירווין קוטלר הציעו את ורבה לעיטור הקנדי הגבוה Order of Canada, אך המאמץ לא צלח.
+  - ציטוט: „to nominate Rudolf Vrba for the country’s top honour for a private citizen, the Order of Canada, but their efforts fell short.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 52 · confirmed
+- **c78** לפי מעריב, רודולף ורבה נפטר ב-27 במרץ 2006 בגיל 82.
+  - ציטוט: „רודולף ורבה הלך לעולמו ב־27 במרץ 2006. בן 82 היה במותו.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 42 · confirmed
+- **c28** לפי האתר, אוסקר קרסנאנסקי נסע לברטיסלבה ב-28 באפריל 1944 ומסר לקסטנר עותק מהדוח.
+  - ציטוט: „Krasnansky hastily travelled to Bratislava from Zilina to meet Kasztner and give him a copy on April 28, 1944.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 28 · confirmed
+- **c6** לפי יד ושם, רז'ו קסטנר מוועדת העזרה וההצלה בבודפשט קיבל עותק מהדוח אך לא פרסם אותו, אולי כדי לא לסכן את המשא ומתן להצלה בין מנהיגים יהודים להונגריה לנציגי הנאצים.
+  - ציטוט: „However, he did not publicize it, perhaps because he did not want to jeopardize the rescue negotiations between Hungarian Jewish leaders and Nazi representatives.“
+  - [Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols)](https://collections.yadvashem.org/en/about/o5784) · שורה 114 · confirmed
+- **c76** לפי מעריב, אף שקיבל את הדוח, קסטנר החליט לשמור אותו לעצמו כדי לא לפגוע במגעים עם אייכמן.
+  - ציטוט: „אף שקיבל את הדוח החליט קסטנר לשמור אותו לעצמו פן יפגע במגעים שניהל.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 28 · confirmed
+- **c26** לפי אתר עיזבונו של ורבה, קסטנר בחר שלא לפרסם את תוכן הדוח ליהודים בכלל בעת שניהל משא ומתן פרטי עם אייכמן.
+  - ציטוט: „it was primarily Kasztner who eventually chose not to publicize the contents of the Vrba-Wetzler Report to Jews at large while he was engaging in private negotiations with Adolf Eichmann“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 26 · confirmed
+- **c31** ורבה כתב על עצמו שהוא יהודי, ובגלל זה הוא מאשים מנהיגים יהודים מסוימים באחד המעשים הנוראים של המלחמה.
+  - ציטוט: „I am a Jew. In spite of that, indeed because of that, I accuse certain Jewish leaders of one of the most ghastly deeds of the war.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 48 · confirmed
+- **c27** לפי האתר, ורבה היה זה שהטיל את האשמה על כך שכ-800,000 יהודי הונגריה לא יודעו כראוי על השואה בעיקר על קסטנר.
+  - ציטוט: „Specifically and most famously, it was Rudolf Vrba who laid the blame for the failure to adequately inform approximately 800,000 Jews in Hungary about the Holocaust“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 25 · confirmed
+- **c30** לפי האתר, ורבה טען כל חייו שקסטנר גם הראה לאייכמן את הדוח.
+  - ציטוט: „For the rest of his life, Rudolf Vrba claimed Kasztner’s duplicity included giving Eichmann knowledge of the Vrba-Wetzler Report.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 42 · confirmed
+- **c29** לפי האתר, מנהיגים יהודים בבודפשט החליטו בפועל לא לעשות דבר כדי להציל את עצמם.
+  - ציטוט: „Essentially, these Jewish leaders resolved to do nothing in order to save their own skin.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 29 · confirmed
+- **c33** לפי אתר עיזבונו של ורבה, יד ושם וההיסטוריון יהודה באואר ניסו להגביל את המודעות לורבה בישראל משום שלא שתק על מעשי ההנהגה היהודית והציונית בהונגריה.
+  - ציטוט: „The Yad Vashem Holocaust museum in Jerusalem and Israeli historian Yehuda Bauer have subsequently sought to limit awareness of Rudolf Vrba in Israel because Vrba would not remain silent about the transgressions of Jewish and Zionist leadership in Hungary.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 51 · confirmed
+- **c41** לפי אתר עיזבונו של ורבה, קסטנר נרצח ב-4 במרץ 1957 ברחוב בתל אביב, לאחר שבית המשפט העליון הפך את הכרעת הערכאה הנמוכה.
+  - ציטוט: „After the Supreme Court of Israel reversed the lower court’s decision, Kasztner was assassinated on a Tel Aviv street by an enraged Israeli citizen on March 4, 1957.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 46 · confirmed
+- **c74** לפי מעריב, קרסנאנסקי זיקק את העדות למסמך של 32 עמודים בסלובקית.
+  - ציטוט: „לאחר יומיים זיקק קרסננסקי את העדות למסמך של 32 עמודים בסלובקית“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 23 · confirmed
+- **c73** לפי מעריב, בגרסה הסלובקית של הדוח לא הייתה התייחסות לסכנה המיידית ליהודי הונגריה.
+  - ציטוט: „אבל מהמסמך זעקו המילים שלא נאמרו בו. שום התייחסות לקטסטרופה המתבשלת: הסכנה הברורה והמיידית לקיומם של יהודי הונגריה.“
+  - [Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann](https://www.maariv.co.il/journalists/article-1188924) · שורה 23 · confirmed
+- **c65** לפי מעריב, לחץ מנהיגי העולם, ובהם רוזוולט, מלך שוודיה והאפיפיור, השפיע על הורטי לעצור את הגירוש ב-9 ביולי 1944.
+  - ציטוט: „כתבות על השמדת היהודים פורסמו, ביקורת חריפה הוטחה בממשלת הונגריה, ומנהיגי העולם כנשיא ארצות הברית פרנקלין רוזוולט, מלך שוודיה והאפיפיור, הפעילו לחץ על הורטי, מה שהשפיע עליו לעצור את הגירוש ב־9 ביולי 1944.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 87 · confirmed
+- **c40** לפי האתר, הורטי הסכים להפסיק את גירושי אייכמן ב-9 ביולי 1944 רק לאחר שאוים בהפצצות אוויריות על מתקנים ממשלתיים ותעשייתיים בבודפשט.
+  - ציטוט: „Horthy, a Catholic-raised Nazi-puppet, only agreed to cease Eichmann’s mass deportations of Jews on July 9, 1944 after he had been threatened with aerial bombings of government and industrial facilities in Budapest.“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 11 · confirmed
+- **c39** לפי האתר, הורטי טען שנים אחר כך כי עצר את הגירוש מרצונו החופשי, בעקבות קריאת הדוח.
+  - ציטוט: „Many years later, Horthy Sr. would righteously claim he had stopped the deportation of Jews from Hungary on his own volition, as a direct result of reading the Vrba-Wetzler Report“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 6 · confirmed
+- **c37** לפי קליין, דוח ורבה-וצלר תרם באופן משמעותי ואולי מכריע להישרדות כ-200,000 מיהודי הונגריה (מתוך 800,000).
+  - ציטוט: „the Vrba-Wetzler Report significantly and perhaps decisively contributed to the survival of approximately 200,000 Hungarian Jews (out of 800,000)“
+  - [Rudolf Vrba estate site, Controversy](https://rudolfvrba.com/controversy/) · שורה 58 · confirmed
+- **c66** לפי מעריב, הדוח הביא בסופו של דבר להצלתם של כ-200 אלף יהודים.
+  - ציטוט: „העדויות שלהם נכרכו לדוח שהופץ ברחבי העולם והביא בסופו של דבר להצלתם של כ־200 אלף יהודים.“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · שורה 33 · confirmed
+- **c62** לפי אנציקלופדיה Contemporary Authors, ורבה סייע להציל כ-100,000 יהודים במהלך השואה.
+  - ציטוט: „Vrba was best known for as a former Auschwitz prisoner who helped save the lives of about 100,000 Jews during the Holocaust.“
+  - [Encyclopedia.com, Vrba, Rudolf 1924-2006](https://encyclopedia.com/arts/educational-magazines/vrba-rudolf-1924-2006) · שורה 6 · confirmed
+- **c-aud-20261128-3** לפי ספריית FDR, ביולי 1944 נעצרו הגירושים מהונגריה לאושוויץ. לפי אתר המסמכים ההיסטוריים הגרמניים, אחרי הפיכת מפלגת צלב החץ ב-15 באוקטובר נמשכה רדיפת יהודי הונגריה, ואלפים מתו בצעדות מוות למחנות עבודה באוסטריה.
+  - ציטוט: „with thousands losing their lives on death marches to Austrian work camps“
+  - [German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944](https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** הוא נולד למשפחה יהודית, ב-1942 נאסר כשהיה עדיין נער, וגורש תחילה למחנה מיידנק ומשם לאושוויץ.
+  - ציטוט: „he was arrested and deported, first to the Maidanek concentration camp and then to Auschwitz“
+  - [The New York Times, obituary by Douglas Martin, 7 April 2006 (reproduced on rudolfvrba.com)](https://rudolfvrba.com/wp-content/uploads/2022/05/New-York-Times-Obituary.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** לפי הניו יורק טיימס, רודולף ורבה נפטר ב-27 במרץ 2006 בגיל 81.
+  - ציטוט: „died on March 27 at a hospital in Vancouver, British Columbia. He was 81.“
+  - [The New York Times, obituary by Douglas Martin, 7 April 2006 (reproduced on rudolfvrba.com)](https://rudolfvrba.com/wp-content/uploads/2022/05/New-York-Times-Obituary.pdf) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** FDR Presidential Library, the Vrba-Wetzler report · official · https://www.fdrlibrary.org/vrba-wetzler-report
+- **src2** Yad Vashem collections, the Vrba-Wetzler report (Auschwitz Protocols) · official · https://collections.yadvashem.org/en/about/o5784
+- **src3** German Historical Documents and Maps, report by Wetzler and Vrba, late April 1944 · official · https://germanhistorydocs.org/en/nazi-germany-1933-1945/report-by-alfred-wetzler-and-rudolf-vrba-two-escapees-from-auschwitz-late-april-1944
+- **src4** USHMM Holocaust Encyclopedia, Auschwitz report · reference · https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/auschwitz-report
+- **src5** Auschwitz-Birkenau State Museum, Rudolf Vrba dies, 2006 · official · https://www.auschwitz.org/en/museum/news/rudolf-vrba-dies-at-82-he-was-one-of-the-few-who-managed-to-escape-from-the-camp-,100.html
+- **src6** Maariv, the story of the first to escape in order to testify about Auschwitz · press · https://www.maariv.co.il/news/israel/Article-761089
+- **src7** Encyclopedia.com, Vrba, Rudolf 1924-2006 · reference · https://encyclopedia.com/arts/educational-magazines/vrba-rudolf-1924-2006
+- **src8** Maariv, he warned of the Nazi massacre but the Jewish community preferred quiet in front of Eichmann · press · https://www.maariv.co.il/journalists/article-1188924
+- **src9** Rudolf Vrba estate site, Controversy · organisation · https://rudolfvrba.com/controversy/
+- **src10** Arutz Sheva (inn.co.il), the truth is harder than the escape · press · https://www.inn.co.il/news/275198
+- **src9001** The New York Times, obituary by Douglas Martin, 7 April 2006 (reproduced on rudolfvrba.com) · press · https://rudolfvrba.com/wp-content/uploads/2022/05/New-York-Times-Obituary.pdf
+
+## תמונות (28)
+
+- **m1** תצלום כיתה בשחור-לבן משנות ה-30 של ילדים וצעירים מול עץ גדול. לפי תיאור Commons, רודולף ורבה (אז ולטר רוזנברג) יושב בשורה הקדמית, הרביעי משמאל; התצלום צולם בברטיסלבה ב-1935–1936.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rudolf_Vrba%2C_school%2C_1935-1936.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author. · רישיון: Public domain
+- **m2** שרטוט סכמטי באנגלית של מחנות אושוויץ ובירקנאו, עם טבעת של עמדות שמירה ומסילת רכבת, מתוך הגרסה האנגלית של דוח ורבה-וצלר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Vrba-Wetzler_report_sketch.JPG · Wikimedia Commons · קרדיט: en:Rudolf Vrba (1924–2006) and en:Alfred Wetzler (1918–1988) · רישיון: Public domain
+- **m3** תרשים של משרפה וחדר גזים בבירקנאו, עם חדר תנורים, אולם גדול, ארובה גבוהה ופתחי גג, מתוך הגרסה האנגלית של דוח ורבה-וצלר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Vrba-Wetzler_report_sketch_%28crematoria%29.jpg · Wikimedia Commons · קרדיט: en:Rudolf Vrba (1924–2006) and en:Alfred Wetzler (1918–1988) · רישיון: Public domain
+- **m4** תרשים גס של מחנה בירקנאו, עם מחנה הנשים, המשרפות I–IV והמרחבים בבנייה. התרשים מצורף לדוח ורבה-וצלר ומתוארך לאפריל 1944.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rough_ground_plan_of_Birkenau%2C_April_1944.jpeg · Wikimedia Commons · קרדיט: Rudolf Vrba and Alfred Wetzler, published by the War Refugee Board, 26 November 1944 · רישיון: Public domain
+- **m5** פסי רכבת מובילים אל בניין השער של אושוויץ-בירקנאו, ובו מגדל שמירה, ואנשים מבקרים באתר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_-_gate%2C_tracks.jpg · Wikimedia Commons · קרדיט: Ingo Mehling · רישיון: CC BY-SA 4.0
+- **m6** מגדל השער של בירקנאו, מבנה לבנים אדומות עם קשת שדרכה עוברת המסילה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gatehouse_Auschwitz_II_%28Birkenau%29%2C_Poland.jpg · Wikimedia Commons · קרדיט: Diego Delso · רישיון: CC BY-SA 3.0
+- **m7** בניין השער הראשי של בירקנאו מרחוק, עם מסילת הרכבת ומבקרים לצד המבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_%28main_gate%29.JPG · Wikimedia Commons · קרדיט: This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the · רישיון: CC BY-SA 4.0
+- **m8** שער בירקנאו ממרחק, בחורף, ובקדמה דרך סלולה. לפי תיאור Commons, צילום של רמפת הפריקה של בירקנאו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau._The_unloading_ramp.jpg · Wikimedia Commons · קרדיט: Paweł Sawicki · רישיון: CC BY-SA 4.0
+- **m9** מבט נמוך על פסי הרכבת, ובאופק ערפילי שער בירקנאו ומגדל שמירה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau_gate.jpg · Wikimedia Commons · קרדיט: Dakstor · רישיון: CC BY-SA 4.0
+- **m10** שער בירקנאו, גדרות תיל ועמודים לצד הדרך, ביום בהיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gate_of_Auschwitz_II_%28Birkenau%29_and_general_view_on_the_concentration_camp_2024.jpg · Wikimedia Commons · קרדיט: Geertivp · רישיון: CC BY-SA 4.0
+- **m16** מברק של הגסטפו באושוויץ מ-8 באפריל 1944 עם פרטי שני הבורחים, ולטר רוזנברג (רודולף ורבה) ואלפרד וצלר
+  - מקור: https://commons.wikimedia.org/wiki/File:Telegram%2C_Vrba_and_Wetzler_escape%2C_Auschwitz%2C_8_April_1944.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m18** עמוד השער של הפרסום "שני דוחות עדי ראייה" של מועצת הפליטים למלחמה, וושינגטון, נובמבר 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:The_German_extermination_camps_Auschwitz_and_Birkenau_-_title_page.jpg · Wikimedia Commons · קרדיט: United States. War Refugee Board · רישיון: Public domain
+- **m22** ערימת מזוודות עם שמות כתובים עליהן, בתצוגה במוזיאון אושוויץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_%284153410032%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+- **m23** לוח זיכרון בהולנדית בבירקנאו, ועליו ציפורנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_Birkenau_65_years_later_%284307973087%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+- **m24** צריף שירותים בבירקנאו, עם שורות של פתחים בבטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_Birkenau_65_years_later_%284307973433%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+- **m25** שרידי מבנה הרוס בבירקנאו, בין עצים ועמודי גדר
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_Birkenau_65_years_later_%284308712100%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+- **m26** צריף עץ ארוך בבירקנאו, עם דרגשים משני צדי המעבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_Birkenau_65_years_later_%284308712280%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+- **m27** תנור שריפה מלבנים עם דלתות ברזל פתוחות
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_gas_chamber_%2810901307583%29.jpg · Wikimedia Commons · קרדיט: Jason M Ramos · רישיון: CC BY 2.0
+- **m28** פחיות זיקלון B בתצוגה במוזיאון אושוויץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_-_Zyklon_B_%2810901222613%29.jpg · Wikimedia Commons · קרדיט: Jason M Ramos · רישיון: CC BY 2.0
+- **m29** השתקפות של מבני לבנים וגדר תיל בחלון עץ בבירקנאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_-_Blockf%C3%BChrerstube_an_der_Rampe_-_Pausenr%C3%A4ume.jpg · Wikimedia Commons · קרדיט: Winfried Laasch · רישיון: CC BY-SA 4.0
+- **m30** צריף עץ ליד הרמפה בבירקנאו, ובו משרדי קציני ס"ס, ובמרחק גדרות המחנה
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_-_Blockf%C3%BChrerstube_an_der_Rampe_von_au%C3%9Fen.jpg · Wikimedia Commons · קרדיט: Winfried Laasch · רישיון: CC BY-SA 4.0
+- **m32** צריף העץ ליד הרמפה החדשה בבירקנאו, ובקדמה פסי רכבת
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_-_Neue_Rampe_und_Blockf%C3%BChrerstube.jpg · Wikimedia Commons · קרדיט: Winfried Laasch · רישיון: CC BY-SA 4.0
+- **m33** בניין לבנים מספר 26 באושוויץ I, בין עצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_Block_26_-_SS_Fotostudio.jpg · Wikimedia Commons · קרדיט: Winfried Laasch · רישיון: CC BY-SA 4.0
+- **m34** חדר תת-קרקעי חשוך באושוויץ, ובו פרחים ונרות על מתקן משולש
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_gas_chamber_%2810900482636%29.jpg · Wikimedia Commons · קרדיט: Jason M Ramos · רישיון: CC BY 2.0
+- **m35** מבני לבנים ומבקרים ברחוב באושוויץ I
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_I_Barracks.jpg · Wikimedia Commons · קרדיט: Steven1991 · רישיון: CC BY-SA 4.0
+- **m36** מיכל מים על ארבעה עמודי לבנים בשטח בירקנאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_%2846697327272%29.jpg · Wikimedia Commons · קרדיט: Marco Aurélio Conde from Macau, China · רישיון: Public domain
+- **m37** אבן עם כיתוב וממתק על פסי הרכבת, ובמרחק שער בירקנאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_liberation_70_years_to_the_day._%2816197209709%29.jpg · Wikimedia Commons · קרדיט: b3tarev3 from England · רישיון: Public domain
+- **m39** שער הכניסה לאושוויץ I עם מגדל שמירה
+  - מקור: https://commons.wikimedia.org/wiki/File:Auschwitz_toegangspoort_%284153410390%29.jpg · Wikimedia Commons · קרדיט: FaceMePLS from The Hague, The Netherlands · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m11** ראיון מלא עם רודולף ורבה, חומר שלא נכלל בסרט 'שואה' של קלוד לנצמן; ורבה נמלט מאושוויץ באפריל 1944 בתקווה להזהיר את העולם מפני הגירוש הקרב. · https://www.youtube.com/watch?v=4gpl5CKnTIU · Nordleuchter
+- **m12** קלוד לנצמן מראיין את ורבה על רז'ו קסטנר ועל הרב וייסמנדל. · https://www.youtube.com/watch?v=Q7TWvXA_Sig · lucy graham
+- **m13** ורבה בראיון משנת 1973 מתוך הסדרה התיעודית 'העולם במלחמה', בפרק על הפתרון הסופי. · https://www.youtube.com/watch?v=SE11I2HoLsU · angklungeds
+- **m14** קטע מראיון עם רודולף ורבה בסדרה התיעודית 'העולם במלחמה'. · https://www.youtube.com/watch?v=1u9TUetMqd8 · Red Peak
+- **m15** סרטון הסברה על בריחתו של ולטר רוזנברג (ורבה), אסיר יהודי צעיר, מאושוויץ. · https://www.youtube.com/watch?v=GedrAO2RL2M · Unpacked
+
+## מחלוקות (6)
+
+- כמה זמן עבד ורבה במיון החפצים?
+  - לפי מוזיאון אושוויץ-בירקנאו, ורבה עבד שנה ביחידת "קנדה" ומיין את חפצי היהודים שנרצחו בתאי הגזים ‹c43›
+  - לפי מעריב, הוא עבד כמה חודשים במיון המזוודות ואחר כך מונה לרשם ‹c50›
+- כמה זמן נמשך המסע ברגל לסלובקיה?
+  - לפי מעריב, השניים צעדו שבועיים, כ-130 קילומטרים ‹c57›
+  - לפי ערוץ 7, הם צעדו כעשרה ימים ביער ‹c79›
+- מי ניסח את הדוח ומה היה אורכו?
+  - לפי יד ושם, ארווין שטיינר כתב דוח בן 30 עמודים על סמך העדות ‹c4›
+  - לפי מעריב, העדויות נכרכו לדוח בן 30 עמודים ‹c58›
+  - לפי מעריב, אוסקר קרסנאנסקי זיקק את העדות למסמך של 32 עמודים בסלובקית ‹c74›
+- האם הדוח התריע על הסכנה ליהודי הונגריה?
+  - לפי יד ושם, הבורחים תיארו בעדותם את התוכניות לגרש ולהשמיד את 800,000 יהודי הונגריה ‹c3›
+  - לפי מעריב, בגרסה הסלובקית של הדוח לא הוזכרה הסכנה המיידית ליהודי הונגריה ‹c73›
+- מה גרם להורטי לעצור את הגירושים?
+  - לפי אתר המסמכים ההיסטוריים הגרמניים, פרסום הדוח בעיתונות השווייצית והלחץ הפוליטי והצבאי של בעלות הברית ‹c19›
+  - לפי מעריב, לחץ של מנהיגי העולם, ובהם רוזוולט, מלך שוודיה והאפיפיור, שהשפיע עליו לעצור ב-9 ביולי 1944 ‹c65›
+  - לפי אתר עיזבונו של ורבה, הורטי הסכים לעצור ב-9 ביולי 1944 רק אחרי שאוימו בהפצצות אוויריות מתקני ממשל ותעשייה בבודפשט ‹c40›
+  - לפי אתר העיזבון, הורטי עצמו טען שנים אחר כך שעצר את הגירוש מרצונו, אחרי שקרא את הדוח ‹c39›
+- כמה יהודים ניצלו בזכות הדוח?
+  - לפי גיאורג קליין, הדוח תרם באופן משמעותי, ואולי מכריע, להישרדותם של כ-200,000 מתוך 800,000 יהודי הונגריה ‹c37›
+  - לפי מעריב, הדוח הביא בסופו של דבר להצלתם של כ-200 אלף יהודים ‹c66›
+  - לפי אנציקלופדיה Contemporary Authors, ורבה עזר להציל כ-100,000 יהודים בשואה ‹c62›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_cb-003146
+- המקור לא נפתח בהורדה: https://www.pbs.org/wnet/secrets/the-vrba-wetzler-report/45
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Rudolf-Vrba
+- המקור לא נפתח בהורדה: https://rudolfvrba.com/wp-content/uploads/2022/05/New-York-Times-Obituary.pdf
+- המקור לא נפתח בהורדה: https://rudolfvrba.com/wp-content/uploads/2022/05/Washington-Post-Obituary.pdf
+- המקור לא נפתח בהורדה: https://www.worldjewishcongress.org/en/news/auschwitz-escapee-who-informed-the-world-about
+- מחלוקת שנרשמה במחקר: Date of the escape and of the report: the escape is dated 7.4.1944 (some sources say 7–11 April). The report is dated 24–27 April 1944. The report's length is given as 33 pages in one source and differs in others.
+- מחלוקת שנרשמה במחקר: Causal weight: Horthy claimed he halted the deportations on his own initiative. Vrba's estate and other sources credit pressure from the Allies, the Pope and Sweden that followed the publication of the report.
+- מחלוקת שנרשמה במחקר: Date the Hungarian deportations stopped: 7 July or 9 July 1944.
+- מחלוקת שנרשמה במחקר: Number of lives saved: estimates of about 200,000 are disputed.
+- מחלוקת שנרשמה במחקר: Responsibility of the Hungarian Jewish leadership (Kasztner) for not spreading the warning widely is contested.
+- מחלוקת שנרשמה במחקר: Number of Jewish escapees from Auschwitz: sources differ (about 5 to 12).

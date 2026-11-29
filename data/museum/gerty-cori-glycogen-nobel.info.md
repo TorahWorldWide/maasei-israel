@@ -1,0 +1,271 @@
+# דף מידע: גרטי קורי פענחה עם בעלה איך הגוף מפרק ובונה גליקוגן, וזכתה ראשונה בנשים בנובל לרפואה
+
+`gerty-cori-glycogen-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (60)
+
+- **c1** גרטי קורי ובעלה קרל קיבלו ב-1947 את פרס נובל ברפואה או בפיזיולוגיה, והיא הייתה האישה הראשונה שזכתה בו.
+  - ציטוט: „Gerty Cori and her husband, Carl, received the Nobel Prize in Physiology or Medicine in 1947; she was the first woman to do so.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 25 · confirmed
+- **c3** גרטי קורי נולדה ב-1896 בפראג למשפחה יהודית אמידה.
+  - ציטוט: „Gerty Cori was born Gerty Theresa Radnitz in 1896 to a wealthy Jewish family in Prague.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 4 · confirmed
+- **c11** גרטי וקרל הכירו בשיעור אנטומיה והפכו לבלתי נפרדים: למדו, טיילו, החליקו וחקרו יחד.
+  - ציטוט: „She and Carl met in anatomy class and became inseparable, studying, hiking, skiing, and researching together.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 7 · confirmed
+- **c17** בני הזוג קורי עזבו את אירופה ב-1922 לארצות הברית.
+  - ציטוט: „The Coris left Europe in 1922 for the safety and prosperity of the United States.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 11 · confirmed
+- **c18** קרל התקבל לנהל מעבדה במכון הממלכתי לחקר מחלות ממאירות בבאפלו, וסידר לאשתו עבודה שם כעוזרת פתולוגית.
+  - ציטוט: „Carl was hired to run the lab at the State Institute for the Study of Malignant Disease, in Buffalo, New York, and got his wife a job there as an assistant pathologist.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 11 · confirmed
+- **c36** ב-1929 תיארו בני הזוג את מחזור קורי, שבו הגוף אוגר סוכר בשרירים כגליקוגן ושולח אותו לכבד לעיבוד.
+  - ציטוט: „In 1929 they described the Cori cycle, the basic cellular process in which the body stores sugar in muscle cells as glycogen, sends it to the liver for processing into a usable form“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 17 · confirmed
+- **c40** בני הזוג זיהו את האנזים שיוזם את פירוק הגליקוגן לגלוקוז, ואז הפכו את התהליך ויצרו גליקוגן במבחנה.
+  - ציטוט: „identified the enzyme that initiates decomposition into glucose. Then they reversed that enzymatic decomposition process to create glycogen in a test tube“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 18 · confirmed
+- **c2** נימוק הפרס היה "על גילוי מסלול ההמרה הקטליטית של גליקוגן".
+  - ציטוט: „for their discovery of the course of the catalytic conversion of glycogen“
+  - [NobelPrize.org, עמוד עובדות על גרטי קורי, פרס נובל 1947](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/) · שורה 6 · confirmed
+- **c28** ב-1931 סירב קרל למשרה באוניברסיטה שהייתה אוסרת על גרטי לעבוד איתו, וקיבל את ראשות המחלקה לפרמקולוגיה באוניברסיטת וושינגטון בסנט לואיס.
+  - ציטוט: „In 1931, after refusing a position at a university that would prohibit Gerty from working with him, Carl accepted the chairmanship of the Pharmacology Department at Washington University in St. Louis“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 15 · confirmed
+- **c56** לפי מילדרד כהן, שישה ממי שהודרכו על ידי בני הזוג קורי זכו אחר כך בפרס נובל.
+  - ציטוט: „Among those mentored by them, six subsequently received the Nobel prize.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 17 · confirmed
+- **c5** קורי נולדה ב-15 באוגוסט 1896 בפראג, אוסטריה-הונגריה (כיום צ'כיה).
+  - ציטוט: „Born: 15 August 1896, Prague, Austria-Hungary (now Czech Republic)“
+  - [NobelPrize.org, עמוד עובדות על גרטי קורי, פרס נובל 1947](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/) · שורה 3 · confirmed
+- **c6** לפי הספרייה הלאומית לרפואה של ארה"ב, קורי נולדה בפראג שבצ'כוסלובקיה ב-1896 לאוטו רדניץ ולמרתה נוישטדט.
+  - ציטוט: „Gerty Cori was born in Prague, Czechoslovakia in 1896, to Otto Radnitz and Martha Neustadt.“
+  - [US National Library of Medicine, Changing the Face of Medicine: Gerty Cori](https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html) · שורה 17 · confirmed
+- **c10** קורי נרשמה ללימודי רפואה ב-1914 בגיל 18.
+  - ציטוט: „and enrolled in medical school in 1914, at the age of 18“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 6 · confirmed
+- **c12** קורי נכנסה לבית הספר לרפואה של האוניברסיטה הגרמנית בפראג וקיבלה דוקטורט ברפואה ב-1920.
+  - ציטוט: „She entered the Medical School of the German University of Prague and received the Doctorate in Medicine in 1920.“
+  - [NobelPrize.org, ביוגרפיה של גרטי קורי](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/) · שורה 1 · confirmed
+- **c13** ב-1920 מזרח אירופה התאוששה מהמלחמה והאנטישמיות הייתה בעלייה.
+  - ציטוט: „It was 1920, Eastern Europe was still recovering from the war and anti-Semitism was on the rise.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 10 · confirmed
+- **c14** לפי מילדרד כהן, משפחת קרל התנגדה לנישואים מפני שהאמינה שרקעה היהודי של גרטי יפגע בקריירה של קרל.
+  - ציטוט: „in spite of the opposition of his family, who were convinced that her Jewish background would hamper Carl“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 10 · confirmed
+- **c15** בווינה סירבה גרטי לקבל תוספות תזונה בבית החולים מתוך תחושה שהחולים זקוקים להן יותר.
+  - ציטוט: „Gerty was given dietary supplements at her hospital but refused them, feeling that the patients needed them more than she did.“
+  - [Science History Institute, Carl Ferdinand Cori and Gerty Theresa Cori](https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori) · שורה 14 · confirmed
+- **c16** לפי מילדרד כהן, ההחלטה לעזוב את אירופה נבעה בעיקר מאנטישמיות גואה.
+  - ציטוט: „Their decision to leave Europe was fueled primarily by rampant antisemitism.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 12 · confirmed
+- **c19** ב-1928 הפכו בני הזוג קורי לאזרחים אמריקאים.
+  - ציטוט: „In 1928 the Coris became naturalized U.S. citizens.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 13 · confirmed
+- **c21** אחרי שמונה שנים בבאפלו, שבהן פרסמו יחד 50 מאמרים, חיפשו בני הזוג מקום מתאים יותר למחקרם.
+  - ציטוט: „After eight years in Buffalo, where they published 50 papers together, they sought a place better suited to their research.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 14 · confirmed
+- **c23** לפי הספרייה הלאומית לרפואה, בני הזוג פרסמו חמישים מאמרים במשותף בעת שהיו במכון רוזוול.
+  - ציטוט: „The Coris published fifty papers jointly while at Roswell“
+  - [US National Library of Medicine, Changing the Face of Medicine: Gerty Cori](https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html) · שורה 18 · confirmed
+- **c24** מעט מוסדות היו מוכנים להעסיק את גרטי למרות הישגיה, ואלה שכן העסיקו אותה לא העניקו לה מעמד או שכר שווים.
+  - ציטוט: „But few institutions would hire Gerty, despite her accomplishments, and those that did would not give her equal status or pay.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 14 · confirmed
+- **c25** לפי אתר פרס נובל, כאישה הועסקה גרטי קורי בתנאים פחות נוחים בהרבה מבעלה.
+  - ציטוט: „As a woman, Gerty Cori was employed on much less favorable terms than her husband.“
+  - [NobelPrize.org, עמוד עובדות על גרטי קורי, פרס נובל 1947](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/) · שורה 9 · confirmed
+- **c27** קורנל ואוניברסיטת טורונטו סירבו להעסיק את גרטי קורי, אף שניסו לשכנע את בעלה לקבל משרה.
+  - ציטוט: „Both Cornell University and the University of Toronto refused to hire Gerty Cori even while they tried to persuade her husband to take up an appointment“
+  - [US National Library of Medicine, Changing the Face of Medicine: Gerty Cori](https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html) · שורה 19 · confirmed
+- **c29** כללי האוניברסיטה אסרו מינוי של שני בני משפחה לסגל, ולכן גרטי הועסקה כעמיתת מחקר בפרמקולוגיה.
+  - ציטוט: „The University rules at the time prohibited faculty appointment of two members of the same family, so Gerty Cori was hired as a research fellow in Pharmacology“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 15 · confirmed
+- **c30** שכרה של גרטי היה סמלי, שווה רק לעשירית משכר בעלה.
+  - ציטוט: „at a token salary equal to only one tenth that of her husband“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 15 · confirmed
+- **c32** כשהחלו בני הזוג לחקור, היה ידוע מעט על האופן שבו הגוף שומר על אספקת אנרגיה קבועה.
+  - ציטוט: „Little was known about how the body maintained a constant supply of energy.“
+  - [American Chemical Society, Gerty Theresa Cori](https://www.acs.org/education/whatischemistry/women-scientists/gerty-theresa-cori.html) · שורה 37 · confirmed
+- **c33** לפי מילדרד כהן, השאלה שבני הזוג חקרו הייתה מה מווסת את רמות הסוכר בדם.
+  - ציטוט: „The question they addressed was what regulates blood sugar levels.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 14 · confirmed
+- **c34** לפי מילדרד כהן, הצלחתם נבעה מפיתוח שיטות אנליטיות מדויקות למדידת גלוקוז, גליקוגן, חומצת חלב ופוספטים.
+  - ציטוט: „Their success resulted from their development of precise analytical methods for the determination of glucose, glycogen, lactic acid, inorganic and organic phosphates“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 14 · confirmed
+- **c35** ניסויי מאזן בחולדות הראו שפירוק גליקוגן בשריר, בהשפעת אינסולין ואפינפרין, יוצר חומצת חלב בדם שממנה נוצר גליקוגן בכבד.
+  - ציטוט: „Balance experiments on glucose metabolism in rats demonstrated that the breakdown of muscle glycogen as modulated by insulin and epinephrine, led to formation of blood lactic acid which then forms glycogen in the liver.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 14 · confirmed
+- **c37** לפי בקר, חשבו שהמרת גליקוגן לגלוקוז היא הידרוליזה, אך בשנות ה-30 הראו בני הזוג שהפירוק כרוך ביצירת חומר.
+  - ציטוט: „was thought to be hydrolysis. However, in the 1930s the Coris demonstrated that the breakdown of glycogen involved the formation of a substance“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 16 · confirmed
+- **c38** ב-1936 גילו בני הזוג חומר ביניים חדש, גלוקוז-1-פוספט, "אסטר קורי".
+  - ציטוט: „In 1936, extending their quantitative analytical methods to hexose monophosphates in glycogenolysis, they discovered a new intermediate, glucose-1-phosphate, the Cori ester.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 15 · confirmed
+- **c39** את התגובה זירז אנזים שבני הזוג בודדו לראשונה וקראו לו פוספורילאז, והוא מעורב גם ביצירת גליקוגן וגם בפירוקו.
+  - ציטוט: „This reaction was catalyzed by an enzyme, first isolated by the Coris and named phosphorylase, which was involved in both the synthesis and cleavage of glycogen.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 16 · confirmed
+- **c41** בכך פתחו דרך לביצוע מחקר ביוכימי בסביבה מבוקרת מחוץ לתאים חיים.
+  - ציטוט: „thus pioneering a method of doing biochemical research in a controlled environment outside of living cells“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 18 · confirmed
+- **c44** קורי קיבלה את הפרס ב-10 בדצמבר 1947.
+  - ציטוט: „when she received the Nobel Prize for Physiology or Medicine on December 10, 1947“
+  - [Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize](https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori) · שורה 4 · confirmed
+- **c4** לפי ארכיון הנשים היהודיות, קורי הייתה האישה היהודייה הראשונה והאישה האמריקאית הראשונה שזכתה בפרס נובל במדעים.
+  - ציטוט: „became the first Jewish woman, as well as the first American woman, to win a Nobel Prize in the sciences“
+  - [Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize](https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori) · שורה 4 · confirmed
+- **c45** לפי ארכיון הנשים היהודיות, המחקר היה חשוב במיוחד להבנת הסוכרת וטיפולה.
+  - ציטוט: „This research was particularly important in leading to the understanding and treatment of diabetes.“
+  - [Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize](https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori) · שורה 4 · confirmed
+- **c63** בנאום בסעודת נובל אמר קרל שמאמציהם משלימים ושאחד בלי השני לא היה מגיע רחוק כמו בשילוב.
+  - ציטוט: „Our efforts have been largely complementary, and one without the other would not have gone as far as in combination.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 20 · confirmed
+- **c64** קורי כתבה שרגעים בלתי נשכחים הם נדירים ובאים אחרי שנים של עבודה מאומצת.
+  - ציטוט: „The unforgotten moments of my life are those rare ones which come after years of plodding work“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 26 · confirmed
+- **c49** לפי נובל, שש עשרה שנה אחרי המעבר וחודשיים לאחר הפרס קודמה גרטי סוף סוף לדרגת פרופסור.
+  - ציטוט: „Sixteen years later (and two months after receiving the Nobel Prize), Gerty was finally promoted to the rank of professor.“
+  - [NobelPrize.org, Women who changed science: Gerty Cori](https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/) · שורה 16 · confirmed
+- **c50** לפי בקר, קורי קודמה לפרופסור בכימיה ביולוגית ביולי 1947, חודשים ספורים לפני הפרס.
+  - ציטוט: „She was promoted to the rank of professor of Biological Chemistry in July 1947, only months before she was awarded the Nobel Prize.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 15 · confirmed
+- **c52** ב-1947 אובחנה אצל גרטי מחלת מח עצם מתישה.
+  - ציטוט: „Unfortunately 1947 was also the year when Gerty was diagnosed with myelosclerosis, a debilitating bone marrow disease.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 16 · confirmed
+- **c54** בעשור האחרון לחייה גילתה קורי את אנזימי ההסתעפות וההסרת הסתעפות המזרזים יצירה ופירוק של נקודות הסתעפות בגליקוגן.
+  - ציטוט: „She discovered the branching and debranching enzymes which catalyze the formation and breakdown, respectively, of branch points in glycogen.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 18 · confirmed
+- **c55** בפרויקט האחרון זיהתה קורי את הפגם באנזים בצורות של מחלות אגירת גליקוגן תורשתיות בילדים, והוכיחה לראשונה שחסר או ליקוי באנזים אחד יכול לגרום למחלה.
+  - ציטוט: „In her last research project, Gerty identified the individual enzyme defect in various forms of inherited glycogen-storage diseases in children, establishing for the first time that the lack or impairment of a single enzyme activity could cause a disease.“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 18 · confirmed
+- **c58** ב-1952 מינה הנשיא טרומן את קורי לדירקטוריון הקרן הלאומית למדע.
+  - ציטוט: „In 1952, President Truman appointed her to the Board of Directors of the National Science Foundation.“
+  - [Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize](https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori) · שורה 6 · confirmed
+- **c71** קורי מתה ב-26 באוקטובר 1957 בסנט לואיס.
+  - ציטוט: „Died: 26 October 1957, St. Louis, MO, USA“
+  - [NobelPrize.org, עמוד עובדות על גרטי קורי, פרס נובל 1947](https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/) · שורה 4 · confirmed
+- **c53** לפי האגודה האמריקאית לכימיה, גרטי נפטרה ב-1957 מאי ספיקת כבד.
+  - ציטוט: „She succumbed to the disease in 1957, dying from liver failure.“
+  - [American Chemical Society, Gerty Theresa Cori](https://www.acs.org/education/whatischemistry/women-scientists/gerty-theresa-cori.html) · שורה 39 · confirmed
+- **c60** תארי כבוד הוענקו לקורי מייל, בוסטון, סמית', קולומביה ורוצ'סטר.
+  - ציטוט: „Honorary degrees were awarded to Cori by Yale University, Boston University, Smith College, Columbia University, and the University of Rochester.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 18 · confirmed
+- **c57** האגודה האמריקאית לכימיה הכריזה על מחקר בני הזוג קורי באוניברסיטת וושינגטון אתר היסטורי כימי לאומי ב-21 בספטמבר 2004.
+  - ציטוט: „The American Chemical Society designated the research of Gerty and Carl Cori on the metabolism of carbohydrates at The Washington University School of Medicine a National Historic Chemical Landmark on September 21, 2004.“
+  - [Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957)](https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm) · שורה 18 · confirmed
+- **c61** לפי האגודה האמריקאית לכימיה, קורי הודרה מחלק מההכרה.
+  - ציטוט: „Gerty Cori was excluded from some of the recognition“
+  - [American Chemical Society, Gerty Theresa Cori](https://www.acs.org/education/whatischemistry/women-scientists/gerty-theresa-cori.html) · שורה 40 · confirmed
+- **c62** קרל היה הזוכה היחיד בפרס לסקר של איגוד בריאות הציבור האמריקאי.
+  - ציטוט: „Carl was the sole recipient of the Albert Lasker Award for the American Public Health Association“
+  - [American Chemical Society, Gerty Theresa Cori](https://www.acs.org/education/whatischemistry/women-scientists/gerty-theresa-cori.html) · שורה 40 · confirmed
+- **c7** לפי מילדרד כהן, אביה של גרטי, אוטו רדניץ, היה כימאי שניהל בתי זיקוק לסוכר.
+  - ציטוט: „oldest of three daughters of Otto Radnitz, a chemist who was a manager of sugar refineries“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 9 · confirmed
+- **c8** לפי מכון ההיסטוריה של המדע, קורי הייתה בתו של איש עסקים יהודי.
+  - ציטוט: „Gerty Cori, née Radnitz, was born in Prague (then part of the Austro-Hungarian Empire), the daughter of a Jewish businessman.“
+  - [Science History Institute, Carl Ferdinand Cori and Gerty Theresa Cori](https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori) · שורה 6 · confirmed
+- **c22** לפי מילדרד כהן, רוב שמונים הפרסומים שלהם בין 1922 ל-1931 היו משותפים.
+  - ציטוט: „the bulk of their eighty publications between 1922 and 1931 were joint“
+  - [Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן](https://jwa.org/encyclopedia/article/cori-gerty-theresa) · שורה 14 · confirmed
+- **c47** לפי הספרייה הלאומית לרפואה, בני הזוג קורי היו הזוג הנשוי הראשון שזכה בנובל במדעים.
+  - ציטוט: „were the first married couple to receive a Nobel Prize in science“
+  - [US National Library of Medicine, Changing the Face of Medicine: Gerty Cori](https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html) · שורה 16 · confirmed
+- **c51** לפי ארכיון הנשים היהודיות, ב-1946 קודמה גרטי לפרופסור מן המניין כשקרל מונה ליושב ראש המחלקה לביוכימיה.
+  - ציטוט: „When Carl was made chair of a new biochemistry department in 1946, Gerty was finally promoted to full professor.“
+  - [Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize](https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori) · שורה 6 · confirmed
+- **c72** לפי הספרייה הלאומית לרפואה של ארצות הברית, בשנת 1922 היגרו בני הזוג קורי לבאפלו שבניו יורק.
+  - ציטוט: „In 1922, concerned that war would break out in Europe for a second time, they immigrated to Buffalo, New York.“
+  - [US National Library of Medicine, Changing the Face of Medicine: Gerty Cori](https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html) · שורה 23 · confirmed
+- **c73** כשרצתה ללמוד מדעים, גילתה שחסרות לה דרישות קדם בלטינית, בפיזיקה, בכימיה ובמתמטיקה.
+  - ציטוט: „such as Latin, mathematics, chemistry, and physics“
+  - [Encyclopedia.com (Women in World History): Cori, Gerty T. (1896–1957)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957) · שורה 10 · confirmed
+- **c76** מכתש קורי על הירח נקרא על שמה.
+  - ציטוט: „Gerty Theresa Radnitz; Czech-American physiologist; Nobel laureate (1896-1957).“
+  - [USGS Astrogeology: Gazetteer of Planetary Nomenclature, Cori (Moon crater)](https://planetarynames.wr.usgs.gov/Feature/1308) · שורה 77 · confirmed
+- **c81** הזוג הנשוי השלישי אי פעם שזכה בנובל
+  - ציטוט: „the couple was the third husband-wife team to win Nobel Prizes together.“
+  - [Washington University Becker Medical Library: About the Exhibit](https://becker.wustl.edu/?p=4318) · שורה 4 · confirmed
+
+## מקורות (12)
+
+- **src1** NobelPrize.org, Women who changed science: Gerty Cori · official · https://www.nobelprize.org/stories/women-who-changed-science/gerty-cori/
+- **src2** NobelPrize.org, עמוד עובדות על גרטי קורי, פרס נובל 1947 · official · https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/
+- **src3** Jewish Women's Archive, Shalvi/Hyman Encyclopedia of Jewish Women, מילדרד כהן · reference · https://jwa.org/encyclopedia/article/cori-gerty-theresa
+- **src4** US National Library of Medicine, Changing the Face of Medicine: Gerty Cori · official · https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html
+- **src6** NobelPrize.org, ביוגרפיה של גרטי קורי · official · https://www.nobelprize.org/prizes/medicine/1947/cori-gt/biographical/
+- **src7** Science History Institute, Carl Ferdinand Cori and Gerty Theresa Cori · reference · https://www.sciencehistory.org/education/scientific-biographies/carl-ferdinand-cori-and-gerty-theresa-cori
+- **src8** Becker Medical Library, Washington University in St. Louis, Gerty T. Cori (1896-1957) · organisation · https://beckerexhibits.wustl.edu/mowihsp/bios/cori.htm
+- **src9** American Chemical Society, Gerty Theresa Cori · organisation · https://www.acs.org/education/whatischemistry/women-scientists/gerty-theresa-cori.html
+- **src10** Jewish Women's Archive, This Week in History: Gerty Cori wins Nobel Prize · organisation · https://jwa.org/thisweek/dec/10/1947/gerty-theresa-radnitz-cori
+- **src11** Encyclopedia.com (Women in World History): Cori, Gerty T. (1896–1957) · reference · https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/cori-gerty-t-1896-1957
+- **src12** USGS Astrogeology: Gazetteer of Planetary Nomenclature, Cori (Moon crater) · official · https://planetarynames.wr.usgs.gov/Feature/1308
+- **src13** Washington University Becker Medical Library: About the Exhibit · official · https://becker.wustl.edu/?p=4318
+
+## תמונות (12)
+
+- **m2** דיוקן בשחור-לבן של גרטי קורי בחיוך, עם שרשרת פנינים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gerty_Theresa_Cori.jpg · Wikimedia Commons · קרדיט: National Library of Medicine, Images from the History of Medicine, B05353 · רישיון: Public domain
+- **m3** גרטי קורי מחזיקה פיפטה מורמת במעבדה, וקרל קורי עומד לצדה; מאחוריהם מדפים עם בקבוקי כימיקלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gerty_Theresa_Radnitz_Cori_%281896-1957%29_and_Carl_Ferdinand_Cori.jpg · Wikimedia Commons · קרדיט: Smithsonian Institution from United States · רישיון: No restrictions
+- **m5** לוח זיכרון בצ'כית על בית הולדתה של גרטי רדניץ-קורי בפראג, שמציין כי זכתה בפרס נובל לרפואה ב-1947 ונולדה ב-15 באוגוסט 1896.
+  - מקור: https://commons.wikimedia.org/wiki/File:Deska_Gerty_T_Cori_-_v_Praze.jpg · Wikimedia Commons · קרדיט: R.Kukačka/L.Jeřábek · רישיון: Public domain
+- **m6** לוח בצ'כית באולם בפקולטה הראשונה לרפואה של אוניברסיטת קרל בפראג, שמציין כי בני הזוג קורי למדו שם.
+  - מקור: https://commons.wikimedia.org/wiki/File:S%C3%AD%C5%88_Coriov%C3%BDch_deska.jpg · Wikimedia Commons · קרדיט: Pavel Dušek · רישיון: CC BY-SA 3.0
+- **m7** חזית בניין מגורים מפואר בפראג, ברחוב פטרסקה 29, שלפי תיאור התמונה הוא בית הולדתה של גרטי קורי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rodn%C3%BD_d%C5%AFm_Gerty_Cori_-_Petrsk%C3%A1_v_Praze.jpg · Wikimedia Commons · קרדיט: R.Kukačka/L.Jeřábek · רישיון: Public domain
+- **m13** גרטי וקרל קורי בטקס הענקת פרס נובל בשטוקהולם, 10 בדצמבר 1947.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gerty_and_Carl_Cori_at_the_Nobel_Prize.jpg · Wikimedia Commons · קרדיט: علاء · רישיון: Public domain
+- **m14** גרטי וקרל קורי על מדרגות מטוס; הוא מנופף בכובעו, והיא מחייכת לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gerty_nobel.jpg · Wikimedia Commons · קרדיט: Silvia semeraro · רישיון: CC BY-SA 4.0
+- **m15** גרטי קורי בתצלום קבוצתי של חברי המועצה הלאומית למדע של ארצות הברית, יולי 1951.
+  - מקור: https://commons.wikimedia.org/wiki/File:National_Science_Board_Members%2C_July_1951.jpg · Wikimedia Commons · קרדיט: NSF · רישיון: Public domain
+- **m23** תרשים של מחזור קורי: גלוקוז ולקטט נעים בין השריר לכבד (כיתובים באיטלקית).
+  - מקור: https://commons.wikimedia.org/wiki/File:Cori_cycle.PNG · Wikimedia Commons · קרדיט: Krepideia · רישיון: CC BY-SA 3.0
+- **m24** קרל קורי ויוליוס אקסלרוד בשיחה בכינוס יובל לחתני נובל ברפואה, 1975
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Julius_Axelrod%2C_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670g.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m25** חתני נובל ברפואה בכינוס יובל, 1975; קרל קורי מימין, לצד האנס קרבס, יוליוס אקסלרוד וסברו אוצ'ואה
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Sir_Hans_A._Krebs%2C_Julius_Axelrod%2C_Severa_Ochoa%2C_rechts-_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m26** לוח זיכרון בצ'כית בפראג לקרל פרדיננד קורי, חתן פרס נובל לרפואה 1947, שנולד בבית זה ב-5 בדצמבר 1896
+  - מקור: https://commons.wikimedia.org/wiki/File:Deska_Carl_Cori_-_v_Praze.jpg · Wikimedia Commons · קרדיט: R.Kukačka/L.Jeřábek · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m8** קטע מעיתון מונטריאול גאזט בסדרה The Right Chemistry על מורשתה של גרטי קורי ועל פרס נובל לרפואה ב-1947. · https://www.youtube.com/watch?v=wKIsMLmSbms · Montreal Gazette
+- **m9** סרטון הסבר על גרטי קורי, האישה הראשונה שזכתה בפרס נובל לרפואה. · https://www.youtube.com/watch?v=StsEOUt83Rg · Nucleotides
+- **m10** סרטון אנימציה לילדים על גרטי קורי, מפראג לניו יורק, ועל גילוי מחזור הגליקוגן עם בעלה. · https://www.youtube.com/watch?v=dEb5-aANA2Y · FunHistoryCartoons
+- **m11** סרטון של בית הקברות והארבורטום בלפונטיין, שבו נקברה קורי, על חייה כביוכימאית יהודית ופורצת דרך לנשים במדע. · https://www.youtube.com/watch?v=nU1P1faVzFk · Bellefontaine Cemetery and Arboretum
+- **m12** סרטון ביוגרפי על גרטי קורי, שנולדה בפראג ב-1896, ועל דרכה לפרס נובל. · https://www.youtube.com/watch?v=dQyonW9EoJk · Icons & Moments
+
+## מחלוקות (5)
+
+- היכן נולדה קורי?
+  - אתר פרס נובל: בפראג, אוסטריה-הונגריה (כיום צ'כיה) ‹c5›
+  - הספרייה הלאומית לרפואה של ארה"ב: בפראג שבצ'כוסלובקיה ‹c6›
+- מה היה מקצוע אביה?
+  - מילדרד כהן: אוטו רדניץ היה כימאי שניהל בתי זיקוק לסוכר ‹c7›
+  - מכון ההיסטוריה של המדע: איש עסקים יהודי ‹c8›
+- כמה מאמרים משותפים פרסמו בבאפלו?
+  - אתר פרס נובל: 50 מאמרים בשמונה שנים ‹c21›
+  - הספרייה הלאומית לרפואה: חמישים מאמרים במכון רוזוול ‹c23›
+  - מילדרד כהן: רוב שמונים הפרסומים שלהם בין 1922 ל-1931 היו משותפים ‹c22›
+- הזוג הנשוי הראשון או השלישי שזכה בנובל?
+  - הספרייה הלאומית לרפואה: הזוג הנשוי הראשון שזכה בנובל במדעים ‹c47›
+  - הזוג הנשוי השלישי אי פעם שזכה בנובל ‹c81›
+- מתי קודמה לפרופסור?
+  - אתר פרס נובל: חודשיים אחרי הפרס, שש עשרה שנה אחרי המעבר ‹c49›
+  - בקר: ביולי 1947, חודשים ספורים לפני הפרס ‹c50›
+  - ארכיון הנשים היהודיות: ב-1946, כשקרל מונה ליושב ראש המחלקה לביוכימיה ‹c51›
+
+## מה לא נמצא
+
+- לא ידוע מהחומר איך בדיוק עזר המחקר להבנת הסוכרת ולטיפול בה; יש רק קביעה כללית של ארכיון הנשים היהודיות
+
+## הערות מהדרך
+
+- הערת האתר בדף: גרטי קורי נולדה למשפחה יהודית בפראג וגדלה בבית יהודי. לפני חתונתה עם קרל קורי ב-1920 התנצרה לקתוליות, כדי שהחתונה תיערך בכנסייה. השארנו אותה באתר כי היא נולדה וגדלה יהודייה, ובעיני הסביבה נשארה יהודייה: משפחת בעלה חששה שנישואיו ל"יהודייה" יפגעו בקריירה שלו, גם אחרי שהתנצרה.
+- מחלוקת d3 יושבה (settle 24.11): באיזו שנה הגיעו בני הזוג לארצות הברית? · https://www.nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_gerty_cori.html
+- מחלוקת שנרשמה במחקר: 'הראשונה': היא האישה הראשונה שזכתה בנובל לרפואה, אך השלישית בסך הכול בין נשים בנובל, והראשונה בין האמריקאיות במדעים
+- מחלוקת שנרשמה במחקר: מחזור קורי תואר ב-1929, ואילו בידוד אסטר קורי (גלוקוז-1-פוספט) והפוספורילאז היו ב-1936; הנובל ניתן על מסלול ההמרה של הגליקוגן כולו
+- מחלוקת שנרשמה במחקר: מועד קידומה לפרופסורית מלאה: מקורות מציינים 1947, כחודשיים לאחר הנובל
+- מחלוקת שנרשמה במחקר: היא נולדה באימפריה האוסטרו-הונגרית ופעלה בארה"ב; אינה ישראלית, והשיוך לאתר הוא בזכות מוצאה היהודי

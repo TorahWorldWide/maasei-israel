@@ -1,0 +1,290 @@
+# דף מידע: בנימין מטודלה יצא למסע ורשם את קהילות ישראל בעולם, וספרו תורגם כמעט לכל שפה באירופה
+
+`benjamin-of-tudela-itinerary` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c3** לפי האנציקלופדיה יודאיקה, בנימין בן יונה מטודלה (המחצית השנייה של המאה ה-12) היה הנוסע היהודי הגדול ביותר בימי הביניים.
+  - ציטוט: „BENJAMIN (Ben Jonah) OF TUDELA (second half of 12th century), the greatest medieval Jewish traveler.“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 6 · confirmed
+- **c6** לפי ההקדמה העברית, בנימין יצא מטודלה עירו ועבר בארצות רחוקות רבות, כפי שמסופר בספרו.
+  - ציטוט: „set forth from Tudela, his native city, and passed through many remote countries, as is related in his book“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 195 · confirmed
+- **c7** לפי ההקדמה, בכל מקום שנכנס אליו רשם את כל מה שראה או שסיפרו לו אנשים נאמנים.
+  - ציטוט: „In every place which he entered, he made a record of all that he saw, or was told of by trustworthy persons“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 195 · confirmed
+- **c20** לפי האנציקלופדיה היהודית, בנימין תיאר את היהודים בכל הארצות האלה, עם נתונים מדויקים על מעמדם האזרחי, עיסוקיהם, בתי הספר והאישים המובילים שלהם.
+  - ציטוט: „he gives full descriptions of the Jews living in all those lands, with accurate data about them, their civil standing, their occupations, their schools, and their leading men.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 10 · confirmed
+- **c60** לפי האנציקלופדיה יודאיקה, חשיבות היצירה נמדדת בכך שתורגמה כמעט לכל שפה באירופה.
+  - ציטוט: „The importance of the work can be gauged from the fact that it has been translated into almost every language of Europe“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 8 · confirmed
+- **c2** לפי הקדמת ספר המסעות, בנימין בא מטודלה שבנווארה ושם אביו יונה.
+  - ציטוט: „he came from Tudela in Navarre, and that his father's name was Jonah“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 7 · confirmed
+- **c1** לפי האנציקלופדיה היהודית, בנימין מטודלה היה נוסע מפורסם של המאה ה-12, ומלבד מסעו לא ידועות עובדות על חייו.
+  - ציטוט: „A celebrated traveler of the twelfth century. Beyond his journey, no facts of his life are known.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 7 · confirmed
+- **c8** לפי ההקדמה העברית, בנימין הביא את הספר בשובו לקסטיליה בשנת 4933 (1173 לספירה).
+  - ציטוט: „He brought this book with him on his return to the country of Castile, in the year 4933 (C.E. 1173)“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 195 · confirmed
+- **c15** לפי האנציקלופדיה היהודית, בדרכו מזרחה עבר בנימין בקטלוניה, דרום צרפת, איטליה, יוון, איי הלבנט, סוריה, ארץ ישראל ומסופוטמיה עד בגדאד.
+  - ציטוט: „Benjamin's route to the East took him through Catalonia, southern France, Italy, Greece, the islands of the Levant, Syria, Palestine, and Mesopotamia, to Bagdad.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 11 · confirmed
+- **c16** לפי האנציקלופדיה היהודית, בדרך חזרה עבר בנימין בחוזיסטן, באוקיינוס ההודי ובתימן למצרים, שם שהה זמן רב, ומשם דרך סיציליה חזר לספרד.
+  - ציטוט: „His homeward journey lay through Khuzistan, the Indian ocean, and Yemen, to Egypt, where he stayed a long time; thence by way of Sicily back to Spain.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 11 · confirmed
+- **c18** לפי EBSCO, בנימין הזכיר כמעט שלוש מאות מקומות, ואלה שזכו לכיסוי הרב ביותר הם רומא, קושטא, שכם, ירושלים, דמשק, בגדאד, קהיר ואלכסנדריה.
+  - ציטוט: „Of the nearly three hundred locations mentioned by Benjamin, those communities given the most coverage are Rome, Constantinople, Nablus, Jerusalem, Damascus, Baghdad, Cairo, and Alexandria.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 18 · confirmed
+- **c19** לפי האנציקלופדיה היהודית, ספרו מכיל שמות של לא פחות מ-248 אנשים שהכיר.
+  - ציטוט: „His book thus contains the names of no less than 248 of those he knew, among them many well known to history.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 11 · confirmed
+- **c61** לפי האנציקלופדיה יודאיקה, מסעות בנימין מטודלה פורסמו לראשונה בקושטא ב-1543.
+  - ציטוט: „The Itinerary of Benjamin of Tudela was first published at Constantinople in 1543“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 10 · confirmed
+- **c9** לפי האנציקלופדיה היהודית, מסעו נמשך שלוש עשרה שנים: הוא יצא מסרגוסה ב-1160 וחזר לספרד ב-1173.
+  - ציטוט: „His journey occupied thirteen years: setting out from Saragossa in 1160, he was back again in Spain in 1173.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 8 · confirmed
+- **c10** לפי האנציקלופדיה יודאיקה, תחילת מסעותיו מתוארכת לסביבות 1159 או לסביבות 1167, והוא חזר לספרד ב-4933 (1172/73).
+  - ציטוט: „From internal evidence the beginning of his journeys has been dated either about 1159 or about 1167, and he returned to Spain in 4933 (1172/73).“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 6 · confirmed
+- **c11** לפי EBSCO, בנימין עזב את טודלה ב-1159 או ב-1160 וחזר לספרד עד 1173, השנה שבה מת.
+  - ציטוט: „He left Tudela in 1159 or 1160 and was back in Spain by 1173, the year in which he died.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 17 · confirmed
+- **c12** לפי My Jewish Learning, בנימין יצא ב-1165/6 למסע באזור הים התיכון, מסופוטמיה, ארץ ישראל, ערב, מצרים ואסיה הקטנה והמזרח הקרוב.
+  - ציטוט: „In 1165/6, he set off on a voyage through the Mediterranean region, Mesopotamia, Palestine, Arabia, Egypt, and other parts of Asia Minor and the Near East“
+  - [My Jewish Learning, Greetings from Baghdad (קטע מהמסע)](https://www.myjewishlearning.com/article/greetings-from-baghdad/) · שורה 12 · confirmed
+- **c27** לפי JTA, בנימין מטודלה היה ספרדי בן המאה ה-12, איש רוח וסוחר, שנסע בתפוצות ותיעד את כל מה שראה.
+  - ציטוט: „Benjamin of Tudela, the 12th-century Spanish scholar/merchant, journeyed throughout the diaspora, documenting all he saw.“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 2 · confirmed
+- **c21** לפי אדלר, בתקופת מסעי הצלב הקהילות המשגשגות ביותר בגרמניה והקהילות לאורך הדרך לארץ ישראל הושמדו או התפזרו.
+  - ציטוט: „The most prosperous communities in Germany and the Jewish congregations that lay along the route to Palestine had been exterminated or dispersed“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 171 · confirmed
+- **c22** לפי JTA, במסע הצלב הראשון בסוף המאה ה-11 הטבחו הפרנקים ביהודי צרפת וגרמניה לפני שהמשיכו לארץ הקודש.
+  - ציטוט: „During the First Crusade, which took place at the end of the 11th century, the Franks had massacred Jews in France and Germany before continuing to the Holy Land“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 6 · confirmed
+- **c24** לפי JTA, בנימין לא מספר מדוע יצא למסע מלכתחילה.
+  - ציטוט: „he never tells us why he set out on his journey in the first place“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 5 · confirmed
+- **c23** לפי אדלר, ייתכן שבנימין יצא למסע כדי לברר היכן אחיו המגורשים יוכלו למצוא מקלט.
+  - ציטוט: „It is not unlikely, therefore, that Benjamin may have undertaken his journey with the object of finding out where his expatriated brethren might find an asylum.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 172 · confirmed
+- **c72** לפי EBSCO, ייתכן שבנימין קיווה למצוא מקומות מקלט ליהודים בארצות שבהן ביקר.
+  - ציטוט: „Perhaps he hoped to find places of asylum for his fellow Jews in the lands he visited.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 15 · confirmed
+- **c25** לפי האנציקלופדיה יודאיקה, מטרת מסעו אינה ידועה, ויש שהציעו שהיה סוחר אבנים טובות.
+  - ציטוט: „The object of his journey is unknown, though it has been suggested that he was a gem-merchant“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 6 · confirmed
+- **c26** לפי EBSCO, תיאורו המדוקדק של הפעילות המסחרית מצביע על כך שהיה כנראה סוחר במקצועו.
+  - ציטוט: „His careful description of commercial activities indicates that he was probably a merchant by profession.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 14 · confirmed
+- **c17** לפי JTA, בנימין חזר הביתה לאחר שביקר ביותר מ-300 ערים וראה מראות מופלאים רבים.
+  - ציטוט: „Finally, he returned home, having visited more than 300 cities and seen many extraordinary sights.“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 9 · confirmed
+- **c28** לפי JTA, כמאה שנה לפני מרקו פולו היה בנימין מטודלה אשכולר וסוחר יהודי מספרד שנסע ברוב העולם הידוע.
+  - ציטוט: „A century before Marco Polo, Benjamin of Tudela was a Jewish scholar and merchant from Spain who traveled throughout most of the known world“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 4 · confirmed
+- **c30** לפי האנציקלופדיה היהודית, הספר חובר לפי ההקדמה מרשימות שרשם הנוסע במקום והביא איתו לקסטיליה ב-1173.
+  - ציטוט: „compiled, as the preface states, from notes made by the traveler on the spot and brought back by him in 1173 to Castile“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 7 · confirmed
+- **c74** לפי האנציקלופדיה היהודית, מחבר ההקדמה האלמוני כנראה ערך את הדיווח עבור בנימין מתוך רשימותיו.
+  - ציטוט: „The unknown author of the preface probably compiled the account for Benjamin from these notes, retaining the traveler's own words in the first person“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 7 · confirmed
+- **c67** לפי Legado Andalusí, מטרתו העיקרית של הספר הייתה לדווח על המצב החברתי והתרבותי של הקהילות היהודיות בכל העולם הידוע.
+  - ציטוט: „Its main aim was to inform about the social and cultural situation of the Jewish communities all over the known world.“
+  - [Legado Andalusí, Benjamín of Tudela: through sacred geography](https://www.legadoandalusi.es/magazine/benjamin-of-tudela-through-sacred-geography/?lang=en) · שורה 10 · confirmed
+- **c34** לפי בנימין, נרבונה היא עיר מצטיינת בלימוד, ומשם יוצאת התורה לכל הארצות.
+  - ציטוט: „Narbonne, which is a city pre-eminent for learning; thence the Torah (Law) goes forth to all countries.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 196 · confirmed
+- **c32** לפי בנימין (בתרגום אדלר), ברומא חיו כ-200 יהודים, בעלי מעמד מכובד שאינם משלמים מס.
+  - ציטוט: „Rome is the head of the kingdoms of Christendom, and contains about 200 Jews, who occupy an honourable position and pay no tribute“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 205 · confirmed
+- **c33** לפי בנימין, ר' יחיאל מיהודי רומא היה איש חצרו של האפיפיור, בעל גישה לארמונו ואחראי על ביתו.
+  - ציטוט: „He is a handsome young man of intelligence and wisdom, and he has the entry of the Pope's palace; for he is the steward of his house and of all that he has.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 205 · confirmed
+- **c73** לפי בנימין, בכנסיית יוחנן הקדוש בלטרן ברומא יש שני עמודי נחושת שנלקחו מבית המקדש, מעשה ידי שלמה המלך.
+  - ציטוט: „In the church of St. John in the Lateran there are two bronze columns taken from the Temple, the handiwork of King Solomon“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 209 · confirmed
+- **c35** לפי בנימין, בברינדיזי חיו כעשרה יהודים שעסקו בצביעה.
+  - ציטוט: „About ten Jews, who are dyers, reside here.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 216 · confirmed
+- **c36** לפי בנימין, בקריסה חיו כ-200 יהודים בנפרד, וזרעו וקצרו בשדותיהם שלהם.
+  - ציטוט: „Crissa, where about 200 Jews live apart. They sow and reap on their own land“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 218 · confirmed
+- **c37** לפי האנציקלופדיה היהודית, הקהילה היהודית הגדולה בתבאי שביוון עסקה בייצור משי וארגמן, והיו יהודים יוצרי זכוכית באנטיוכיה ובצור.
+  - ציטוט: „that the large Jewish congregation of Thebes, in Greece, was employed in the manufacture of silk and purple; that there were Jewish glass-makers in Antioch and Tyre“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 12 · confirmed
+- **c40** לפי EBSCO, בנימין תיאר שבקושטא לא הותר ליהודים לגור מלבד רופא הקיסר, ובזכותו הוקל מעט הדיכוי של היהודים שחיו מחוץ לעיר.
+  - ציטוט: „No Jews were permitted in the city, except one who was the emperor's physician, and through him the oppression of the Jews who lived outside the city was somewhat alleviated.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 49 · confirmed
+- **c38** לפי האנציקלופדיה יודאיקה, בנימין מזכיר את עובדי הזכוכית היהודים בחלב ובצור, את הצבעים בברינדיזי, את אורגי המשי בתבאי ואת הבורסקאים בקושטא.
+  - ציטוט: „the dyers in Brindisi, the silkweavers in Thebes, the tanners in Constantinople, and the glassworkers in Aleppo and Tyre“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 8 · confirmed
+- **c39** לפי EBSCO, בנימין העריך שקושטא מקבלת עשרים אלף מטבעות זהב בשנה כמס מסוחרים ומשכר חנויות ושווקים.
+  - ציטוט: „He estimated that the city received twenty thousand gold pieces every year as tribute from merchants who entered by sea and land“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 49 · confirmed
+- **c45** לפי בנימין, בראש יהודי בבגדאד עמד דניאל בן חסדאי, ראש הגולה.
+  - ציטוט: „And at the head of them all is Daniel the son of Hisdai, who is styled“
+  - [My Jewish Learning, Greetings from Baghdad (קטע מהמסע)](https://www.myjewishlearning.com/article/greetings-from-baghdad/) · שורה 21 · confirmed
+- **c43** לפי EBSCO, בנימין ציין שבבגדאד יש עשרים ושמונה בתי כנסת, עשר ישיבות וארבעים אלף יהודים.
+  - ציטוט: „He noted that there were twenty-eight synagogues, ten rabbinical academies, and forty thousand Jews there“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 50 · confirmed
+- **c68** לפי Legado Andalusí, בקהיר מנה בנימין לא פחות משבעת אלפים יהודים, עשירים ולומדי תורה.
+  - ציטוט: „In Cairo Benjamin had counted not less than seven thousand Jews, very rich and scholars of the Torah.“
+  - [Legado Andalusí, Benjamín of Tudela: through sacred geography](https://www.legadoandalusi.es/magazine/benjamin-of-tudela-through-sacred-geography/?lang=en) · שורה 13 · confirmed
+- **c48** לפי האנציקלופדיה היהודית, בנימין תיאר את קבר יחזקאל הנביא ואת הטקסים החגיגיים שם.
+  - ציטוט: „most interesting is his description of the grave of Ezekiel the prophet, and the solemn ceremonies there“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 13 · confirmed
+- **c47** לפי האנציקלופדיה היהודית, תיאורו של בנימין על דוד אלרואי המשיח השקר הוא המקור העיקרי לאותו פרק בהיסטוריה היהודית.
+  - ציטוט: „His account of the pseudo-Messiah, David Alroy, who appeared shortly before Benjamin's journey, is the chief source of information concerning that remarkable episode of Jewish history.“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 13 · confirmed
+- **c49** לפי JTA, בנימין מצא בקפריסין כת כופרת שקיבלה את השבת בבוקר יום שבת.
+  - ציטוט: „a heretical sect in Cyprus that ushered in the Sabbath on Saturday morning“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 11 · confirmed
+- **c41** לפי JTA, בנימין מצא שבמקומות מסוימים, כמו קושטא ורודבר שבפרס שבה שלטו החשישים, היו יהודים נרדפים באלימות, אך זה היה היוצא מן הכלל.
+  - ציטוט: „he found that Jews were violently oppressed. But this was the exception to the rule.“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 12 · confirmed
+- **c51** לפי האנציקלופדיה יודאיקה, תיאורו של בנימין את הדרוזים הוא הראשון בספרות הלא-ערבית.
+  - ציטוט: „His account of the Druze is the first in the non-Arabic literature.“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 7 · confirmed
+- **c50** לפי EBSCO, בנימין היה הראשון מהמערב שתיאר במדויק את כת החשישים בסוריה ובאיראן, הראשון שהצביע על האי קיש כמרכז הסחר העיקרי במזרח התיכון, והראשון שהזכיר את סין בשמה המודרני.
+  - ציטוט: „He was the first from the West to describe with accuracy the sect of the Assassins in Syria and Iran, the first to point to the island of Kish“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 20 · confirmed
+- **c13** לפי Legado Andalusí, בנימין כנראה נסע בין 1165 ל-1173 ומת בסביבות 1175, בלי שהספיק לארגן את תצפיותיו.
+  - ציטוט: „he probably travelled between 1165 and 1173 and died towards 1175, without having much time to either write or to organize his numerous observations“
+  - [Legado Andalusí, Benjamín of Tudela: through sacred geography](https://www.legadoandalusi.es/magazine/benjamin-of-tudela-through-sacred-geography/?lang=en) · שורה 9 · confirmed
+- **c29** לפי JTA, ספר המסעות נכתב בעברית עם צורות דקדוק ערביות רבות והוא התיאור המפורט ביותר של חיי היומיום בימי הביניים שהגיע אלינו.
+  - ציטוט: „written in Hebrew, but with many Arabic grammatical forms, is the most detailed depiction of everyday life in the Middle Ages that has come down to us“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 4 · confirmed
+- **c31** לפי ההקדמה העברית, בכל מקום שבדקו את דבריו מצאו אותם מדויקים ועקביים, כי הוא איש נאמן.
+  - ציטוט: „wherever we have tested his statements we have found them accurate, true to fact and consistent; for he is a trustworthy man.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 195 · confirmed
+- **c58** לפי EBSCO, תיאורו של בנימין הוא ללא ספק הרישום המלא והמדויק ביותר של מצב היהודים ומספרם במאה ה-12.
+  - ציטוט: „Without question, Benjamin's account is the fullest and most accurate record of the condition and numbers of the Jews in the twelfth century.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 46 · confirmed
+- **c62** לפי אדלר, המהדורה הראשונה נדפסה בקושטא ב-1543 על ידי אליעזר בן גרשון ומהדורת פרארה ב-1556.
+  - ציטוט: „the Editio Princeps, printed by Eliezer ben Gershon at Constantinople, 1543, and the Ferrara Edition of 1556“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 177 · confirmed
+- **c64** לפי אדלר, הכרך הראשון של מהדורת אשר, עם נוסח עברי מנוקד, תרגום אנגלי ותיאור ביבליוגרפי, יצא ב-1840.
+  - ציטוט: „The first volume appeared in 1840, and contained a carefully compiled Hebrew text with vowel points, together with an English translation and a bibliographical account.“
+  - [Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907](https://www.gutenberg.org/cache/epub/14981/pg14981-images.html) · שורה 176 · confirmed
+- **c75** לפי JTA, חוקרי הרנסנס גילו את הספר והוא תורגם לשפות אירופיות רבות.
+  - ציטוט: „Discovered by Renaissance scholars and translated into many European languages“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 4 · confirmed
+- **c65** לפי JTA, בנימין עורר השראה ליצירות ספרות חשובות.
+  - ציטוט: „Little wonder that he has inspired everything from major works of literature“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 15 · confirmed
+- **c53** לפי JTA, חוקרים הטילו ספק בהיבטים רבים בנרטיב, ויש שטענו שנפח את מספרי היהודים והגזים בהישגיהם.
+  - ציטוט: „Scholars have questioned many aspects of his narrative, with some charging that he inflated the numbers of Jews and exaggerated their accomplishments.“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 13 · confirmed
+- **c55** לפי האנציקלופדיה יודאיקה, לא תמיד ברור אם בנימין מונה יחידים או ראשי משפחות, ובמקרים כמו בגדאד המספרים נראים מוגזמים.
+  - ציטוט: „though it is not clear in many instances whether he is speaking of individuals or of householders, and in some cases such as Baghdad, the figures seem to be exaggerated“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 8 · confirmed
+- **c52** לפי JTA, בנימין לא הבהיר שתיאוריו על סין וטיבט אינם מבוססים על ניסיון אישי, שכן מעולם לא הגיע אליהן.
+  - ציטוט: „he did not make clear that his descriptions of China and Tibet were not based on personal experience, since he never reached these countries.“
+  - [JTA, The Medieval Jewish Globetrotter, 3.8.2010](https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter) · שורה 13 · confirmed
+- **c54** לפי EBSCO, רוב החוקרים סבורים שתיאוריו על מקומות שמעבר למפרץ הפרסי מבוססים על מה ששמע מסוחרים ונוסעים בבגדאד.
+  - ציטוט: „his accounts of places beyond the Persian Gulf are based on what he heard from merchants and other travelers whom he met in Baghdad“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 18 · confirmed
+- **c57** לפי EBSCO, לגבי מה שבנימין טוען שראה בעצמו נחשפו מעט מאוד טעויות משמעותיות.
+  - ציטוט: „regarding those things he claims to have seen himself few significant errors have been exposed“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 54 · confirmed
+- **c56** לפי האנציקלופדיה היהודית, הספר אולי אינו נקי לגמרי מבדיון, אך ניכרים בו פיכחון, בהירות סיפור וסגנון תמציתי.
+  - ציטוט: „though perhaps not altogether free from fiction, is preponderatingly marked by sobriety and clearness of narrative and a concise style“
+  - [Jewish Encyclopedia, Benjamin of Tudela](https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela) · שורה 14 · confirmed
+- **c14** לפי האנציקלופדיה יודאיקה, מסעותיו נמשכו לכל הפחות 5 שנים ולכל היותר 14 שנים.
+  - ציטוט: „His journeys lasted therefore a minimum of 5 and a maximum of 14 years.“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 6 · confirmed
+- **c44** לפי הערת My Jewish Learning, מספר היהודים בבגדאד מוגזם מאוד, וחוקרים מעריכים שהיה קרוב ל-4000.
+  - ציטוט: „This population figure is greatly exaggerated. Scholars estimate Jewish population in Baghdad at this time was closer to 4000.“
+  - [My Jewish Learning, Greetings from Baghdad (קטע מהמסע)](https://www.myjewishlearning.com/article/greetings-from-baghdad/) · שורה 18 · confirmed
+- **c63** לפי מאגר אוניברסיטת גרנדה, כתב יד מתועד כהעתק ממהדורת פרארה 1555.
+  - ציטוט: „Yemenite script. Was copied from Ferrara 1555 (One page from the beginning is missing).“
+  - [Universidad de Granada, פרויקט Viajeros, בנימין מטודלה](https://wpd.ugr.es/~proyecto_viajeros/autores/judios/au2_2.php) · שורה 56 · confirmed
+- **c70** לפי EBSCO, ההקדמה העברית מתארת את בנימין כרב והוא הפגין בקיאות בספרות רבנית.
+  - ציטוט: „The Hebrew preface speaks of Benjamin as a rabbi, and in his observations Benjamin demonstrated a familiarity with the rabbinical literature of his time“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 14 · confirmed
+- **c69** לפי האנציקלופדיה יודאיקה, אין סמכות לתואר רבי שניתן לו אלא קיצור מקובל בלבד שקודם לשמו במקורות העבריים.
+  - ציטוט: „but there is no authority for this except that the conventional abbreviation“
+  - [Encyclopedia.com, Benjamin (ben Jonah) of Tudela](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela) · שורה 6 · confirmed
+- **c4** לפי EBSCO, בנימין מטודלה היה נוסע יהודי ורב במאה ה-12, הידוע בתיאורו המפורט של מסעותיו באירופה, במזרח התיכון ובצפון אפריקה.
+  - ציטוט: „Benjamin of Tudela was a 12th-century Jewish traveler and rabbi known for his detailed account of his journeys through Europe, the Middle East, and North Africa.“
+  - [EBSCO Research Starters, Benjamin of Tudela](https://www.ebsco.com/research-starters/biography/benjamin-tudela) · שורה 3 · confirmed
+
+## מקורות (8)
+
+- **src1** Encyclopedia.com, Benjamin (ben Jonah) of Tudela · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benjamin-ben-jonah-tudela
+- **src2** Project Gutenberg, The Itinerary of Benjamin of Tudela, תרגום M. N. Adler, 1907 · book · https://www.gutenberg.org/cache/epub/14981/pg14981-images.html
+- **src3** Jewish Encyclopedia, Benjamin of Tudela · reference · https://www.jewishencyclopedia.com/articles/2988-benjamin-of-tudela
+- **src4** EBSCO Research Starters, Benjamin of Tudela · reference · https://www.ebsco.com/research-starters/biography/benjamin-tudela
+- **src5** My Jewish Learning, Greetings from Baghdad (קטע מהמסע) · press · https://www.myjewishlearning.com/article/greetings-from-baghdad/
+- **src6** JTA, The Medieval Jewish Globetrotter, 3.8.2010 · press · https://www.jta.org/2010/08/03/ny/the-medieval-jewish-globetrotter
+- **src7** Legado Andalusí, Benjamín of Tudela: through sacred geography · press · https://www.legadoandalusi.es/magazine/benjamin-of-tudela-through-sacred-geography/?lang=en
+- **src8** Universidad de Granada, פרויקט Viajeros, בנימין מטודלה · reference · https://wpd.ugr.es/~proyecto_viajeros/autores/judios/au2_2.php
+
+## תמונות (8)
+
+- **m1** פסל חזה מברונזה של בנימין מטודלה על רקע קיר לבנים, מעשה ידי ריקרדו ורלה אנדרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjam%C3%ADn_de_Tudela_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Jialxv · רישיון: CC BY-SA 4.0
+- **m2** מפה בעברית ובה מסלול מסעו של בנימין מטודלה, מספרד דרך הים התיכון ועד בגדאד, חאיבר ובצרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjamin_of_Tudela_HE.jpg · Wikimedia Commons · קרדיט: Itzuvit · רישיון: CC BY-SA 3.0
+- **m3** מפה של קטע מהמסלול ביוון המרכזית, מתבאי דרך חלקידה ולמיה ועד אלמירוס, עם חצים ליעדי הדרך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjamin_of_Tudela_Zabustrisa_Ravennika.jpg · Wikimedia Commons · קרדיט: FocalPoint · רישיון: CC BY-SA 3.0
+- **m4** עמוד של כתב יד עברי מהספרייה הבודליאנית, ובו כתב יד של ספר המסעות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjamin_of_Tudela_ms._Bodleian_Opp.Add._8o_58_f._1r.jpg · Wikimedia Commons · קרדיט: Benjamin of Tudela · רישיון: Public domain
+- **m5** פסל חזה מברונזה של בנימין מטודלה ולרגליו שלט: ״Benjamín de Tudela״, מטעם הרוטרי קלאב לעיר טודלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjam%C3%ADn_de_Tudela.jpg · Wikimedia Commons · קרדיט: Jialxv · רישיון: CC BY-SA 4.0
+- **m6** שלט הרחוב ״רחי בנימין מטודלה״ בתל אביב, ובו כתוב שהיה נוסע במאה ה-12 שפקד את ארץ ישראל בימי הצלבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Binyamin_Mitudela_street%2C_Tel_Aviv.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m7** מפה עתיקה בצרפתית של מסעו של בנימין, ״Carte du voyage du célèbre Benjamin au tour du monde״.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%B4.png · Wikimedia Commons · קרדיט: Pierre Bergeron (vers 1580 - vers 1637) · רישיון: Public domain
+- **m8** מפה באנגלית של מסעות בנימין מטודלה, עם קווי המסלול והקהילות היהודיות שרשם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjamin_of_Tudela_route.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m9** הרצאה של פרופ' יונתן רובין על ספר המסעות של בנימין מטודלה, חיבור שהטקסט ומחברו בו חידה. · https://www.youtube.com/watch?v=Dp9vO_a9YLM · המחלקה ללימודי ארץ-ישראל וארכיאולוגיה
+- **m10** שיעור של ד"ר אייל דודסון בבית אבי חי על ביקורו של בנימין מטודלה בירושלים. · https://www.youtube.com/watch?v=5uwvZnK6n9k · בית אבי חי
+- **m11** הרצאה קצרה של הנרי אברמסון על בנימין מטודלה, נוסע יהודי מרכזי במאה ה-12. · https://www.youtube.com/watch?v=4_QnPhXfP-Q · Henry Abramson
+- **m12** הרצאה של ד"ר הנרי אברמסון על בנימין מטודלה, שתיעד במסע ספר את אירופה והמזרח התיכון. · https://www.youtube.com/watch?v=hchB7YmhIRI · Henry Abramson
+- **m13** סרטון היסטוריה על בנימין מטודלה, ״מרקו פולו היהודי״, שיצא למסע באירופה ובאסיה כמאה שנה לפני מרקו פולו. · https://www.youtube.com/watch?v=0I03EdvfcBs · Nizzahon History
+
+## מחלוקות (6)
+
+- מתי יצא בנימין למסעו?
+  - האנציקלופדיה היהודית: הוא יצא מסרגוסה ב-1160 ‹c9›
+  - האנציקלופדיה יודאיקה: בסביבות 1159 או בסביבות 1167 ‹c10›
+  - EBSCO: הוא עזב את טודלה ב-1159 או ב-1160 ‹c11›
+  - My Jewish Learning: ב-1165/6 ‹c12›
+  - Legado Andalusí: כנראה ב-1165 ‹c13›
+- כמה זמן נמשך המסע?
+  - האנציקלופדיה היהודית: שלוש עשרה שנים, מ-1160 עד 1173 ‹c9›
+  - האנציקלופדיה יודאיקה: לכל הפחות 5 שנים ולכל היותר 14 שנים ‹c14›
+- כמה יהודים חיו בבגדאד?
+  - לפי EBSCO, בנימין ציין ארבעים אלף יהודים ‹c43›
+  - My Jewish Learning: המספר מוגזם מאוד, וחוקרים מעריכים שהיו קרוב ל-4000 ‹c44›
+- באיזו שנה מת בנימין?
+  - EBSCO: ב-1173, השנה שבה חזר לספרד ‹c11›
+  - Legado Andalusí: בסביבות 1175 ‹c13›
+- באיזו שנה נדפסה מהדורת פרארה?
+  - אדלר: ב-1556 ‹c62›
+  - מאגר אוניברסיטת גרנדה: כתב יד מתועד כהעתק ממהדורת פרארה 1555 ‹c63›
+- האם בנימין היה רבי?
+  - EBSCO: ההקדמה העברית מתארת אותו כרב, והוא הפגין בקיאות בספרות רבנית ‹c70›
+  - האנציקלופדיה יודאיקה: אין סמכות לתואר רבי, זהו רק קיצור מקובל שקודם לשמו במקורות העבריים ‹c69›
+
+## מה לא נמצא
+
+- לא ידוע מדוע יצא בנימין למסע
+- מלבד המסע לא ידועות עובדות על חייו
+
+## הערות מהדרך
+
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/print/article/60958
+- מחלוקת שנרשמה במחקר: תחילת המסע: מקורות שונים נותנים 1159, 1160, 1163 ו-1165, והסיום 1172 או 1173.
+- מחלוקת שנרשמה במחקר: המקורות חלוקים על הדרך המדויקת שעבר.
+- מחלוקת שנרשמה במחקר: ההיסטוריונים מפקפקים בדיוק של חלק מהתיאורים, בעיקר אחרי בגדאד, ובמקומות שאולי לא ביקר בהם.
+- מחלוקת שנרשמה במחקר: הכוונה של המסע שנויה במחלוקת: עלייה לרגל, מסחר, או שניהם.

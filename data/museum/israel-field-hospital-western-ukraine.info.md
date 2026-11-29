@@ -1,0 +1,371 @@
+# דף מידע: ישראל הקימה את בית החולים השדה "כוכב מאיר" במערב אוקראינה וטיפלה בכ-6,000 חולים
+
+`israel-field-hospital-western-ukraine` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (89)
+
+- **c40** לפי ישראל היום מ-22.3.2022, בית החולים הוא מאמץ משותף של משרדי הבריאות והחוץ ושל שיבא, שמפעיל אותו.
+  - ציטוט: „The Shining Star facility is a collaborative effort of the Health and Foreign Ministries, and Sheba Medical Center, the latter of which is operating the hospital.“
+  - [Israel Hayom, 22.3.2022](https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine) · שורה 47 · confirmed
+- **c28** בית החולים נקרא "כוכב מאיר" על שם גולדה מאיר, ראש ממשלת ישראל לשעבר שנולדה באוקראינה.
+  - ציטוט: „dubbed “Kochav Meir” (Shining Star) in honor of former Prime Minister Golda Meir, who was born in Ukraine“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 4 · confirmed
+- **c1** ב-24 בפברואר 2022 פרצו פעולות האיבה באוקראינה, ולפי מאמר בכתב עת מדעי נוצר משבר הומניטרי רחב היקף שכלל אלפי אזרחים פצועים ו-12 מיליון עקורים.
+  - ציטוט: „On February 24, 2022 hostilities broke out in Ukraine resulting in a full-scale humanitarian crisis with thousands of civilians injured, twelve million persons displaced“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 14 · confirmed
+- **c7** לפי המאמר, בית החולים הוקם בעיירה מוסטיסקה, על נתיב הפליטים הראשי, 15 ק"מ ממזרח למעבר מדיקה, באזור שלא הושפע ישירות מהלחימה.
+  - ציטוט: „The location ultimately selected for the field hospital was the town of Mostyska, on the main refugee route, 15 km east of the Medyka crossing in an area not directly affected by the combat.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 18 · confirmed
+- **c10** לפי המאמר, בית החולים החל לפעול ב-22 במרץ 2022 ופעל שישה שבועות.
+  - ציטוט: „The hospital commenced operation on March 22, 2022 and was operational for six weeks.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 21 · confirmed
+- **c21** לפי משרד הבריאות של אוקראינה, צוות בית החולים מנה 65 איש, כולם מומחים ישראלים.
+  - ציטוט: „The staff of the field hospital consists of 65 people, including doctors, paramedics, logisticians and managers.“
+  - [משרד הבריאות של אוקראינה, first Israeli field hospital opened in Ukraine](https://moz.gov.ua/en/first-israeli-field-hospital-opened-in-ukraine) · שורה 5 · confirmed
+- **c22** לפי משרד הבריאות של אוקראינה, הטיפול הרפואי ניתן חינם לכל הזקוק לו.
+  - ציטוט: „Medical care will be provided free of charge to anyone who needs it.“
+  - [משרד הבריאות של אוקראינה, first Israeli field hospital opened in Ukraine](https://moz.gov.ua/en/first-israeli-field-hospital-opened-in-ukraine) · שורה 15 · confirmed
+- **c11** לפי המאמר, בתקופת הפעילות טופלו בבית החולים 6,161 מטופלים, מהם 954 ילדים.
+  - ציטוט: „During this period 6161 patients were treated in the hospital of which 954 were children.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 21 · confirmed
+- **c49** לפי ynet, בית חולים השדה "כוכב מאיר" הוקם במוסטיסקה שבמערב אוקראינה, כ-12 ק"מ מהגבול עם פולין.
+  - ציטוט: „שהקימה ישראל בעיירה מוסטיסקה (Mostyska) במערב אוקראינה, במרחק של כ-12 קילומטר מהגבול עם פולין.“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 94 · confirmed
+- **c17** לפי המאמר, 796 אנשי צוות רפואי אוקראינים עברו הכשרה בתחומים רפואיים ופסיכו-סוציאליים.
+  - ציטוט: „During our deployment 796 Ukrainian medical personnel received training in a wide variety of medical and psychosocial fields.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 25 · confirmed
+- **c2** לפי המאמר, המשבר הוביל להפרעה חמורה בשירותי הרפואה השגרתיים באוקראינה.
+  - ציטוט: „The crisis led to a severe disruption of routine medical services.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 14 · confirmed
+- **c6** לפי המאמר, בתוך אוקראינה נפגעו שירותי הרפואה השגרתיים ורוב הפעילות האלקטיבית הופסקה, כך שתושבים ופליטים נותרו ללא טיפול בסיסי.
+  - ציטוט: „there was a severe disruption of routine medical services and interruption of most elective activity, leaving the local population as well as the refugees deprived of basic care.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 16 · confirmed
+- **c60** לפי ישראל21c, ארגון הבריאות העולמי דיווח על 31 תקיפות רוסיות על מתקני בריאות באוקראינה בין 24 בפברואר ל-13 במרץ.
+  - ציטוט: „The World Health Organization reported 31 Russian attacks on healthcare facilities in Ukraine between February 24 and March 13.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 8 · confirmed
+- **c3** לפי מחברי המאמר, ישראל החליטה לראשונה לשגר בית חולים שדה אזרחי, ולמיטב ידיעתם זה היה בית החולים השדה הזר הממלכתי היחיד שהוקם באוקראינה.
+  - ציטוט: „decided, for the first time, to deploy a civilian field hospital. To our knowledge, it was the only state-level foreign field hospital deployed in Ukraine.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 16 · confirmed
+- **c68** לפי JNS, בית החולים יופעל בידי משרד הבריאות, שיבא, כללית וצוותים מבתי חולים נוספים, ולא בידי חיל הרפואה של צה"ל כבמשימות קודמות.
+  - ציטוט: „It will not be manned by the IDF’s medical corps as in previous state missions to disaster areas.“
+  - [JNS, מרץ 2022](https://www.jns.org/israel-opens-humanitarian-field-hospital-in-war-torn-ukraine/) · שורה 10 · confirmed
+- **c71** לפי JNS, ב-2010 הקימה ישראל בית חולים שדה בהאיטי לאחר רעידת האדמה וזכתה לשבחים ברחבי העולם.
+  - ציטוט: „In 2010, Israel set up a field hospital in Haiti, after a devastating earthquake, gaining plaudits from around the world.“
+  - [JNS, מרץ 2022](https://www.jns.org/israel-opens-humanitarian-field-hospital-in-war-torn-ukraine/) · שורה 17 · confirmed
+- **c4** לפי המאמר, בתחילה שקלו להקים את בית החולים בפולין, סמוך למחנות הפליטים הגדולים.
+  - ציטוט: „We initially considered deploying in Poland, adjacent to the large refugee camps.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 16 · confirmed
+- **c5** לפי המאמר, התברר שרוב הפליטים שהו במחנות בפולין יומיים-שלושה בלבד, ומי שנזקק לטיפול רפואי טופל בבתי חולים פולניים.
+  - ציטוט: „we found that most refugees stayed in the camps for only 2-3 days before continuing to various destinations and those requiring medical treatment were treated in Polish hospitals“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 16 · confirmed
+- **c35** לפי Algemeiner, ממשלת ישראל אישרה את הקמת בית החולים בעלות 6.4 מיליון דולר, והוא אמור לפעול חודש.
+  - ציטוט: „approved the deployment of the $6.4 million field hospital, which will be operated for one month.“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · שורה 5 · confirmed
+- **c38** לפי Algemeiner, מש"ב, סוכנות הסיוע של משרד החוץ שהקימה גולדה מאיר, מובילה את הפרויקט.
+  - ציטוט: „Meir also established Mashav, Israel’s agency for international development cooperation and a division of the Foreign Ministry, which is now heading the hospital project.“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · שורה 8 · confirmed
+- **c45** לפי ישראל היום, בית החולים ממומן על ידי ממשלת ישראל, קרן שוסטרמן וארגון הג'וינט.
+  - ציטוט: „It is being funded by the Israeli government, the Charles and Lynn Schusterman Family Foundation, and the American Jewish Joint Distribution Committee.“
+  - [Israel Hayom, 20.3.2022](https://www.israelhayom.com/2022/03/20/israeli-field-hosptial-in-ukraine-readies-to-launch-operations) · שורה 49 · confirmed
+- **c37** לפי Algemeiner, ראש הממשלה בנט עדכן את הנשיא פוטין על בית החולים בשיחת טלפון.
+  - ציטוט: „Bennett this week informed Russian President Vladimir Putin about the field hospital during a phone conversation.“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · שורה 7 · confirmed
+- **c36** לפי דיווח של חדשות וואלה, שציטט שני בכירים ישראלים ללא שם, ישראל תיאמה עם רוסיה את הקמת בית החולים.
+  - ציטוט: „Israel reportedly coordinated the plans for setting up the field hospital with Russia, according to Israel’s Walla news“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · שורה 6 · confirmed
+- **c44** לפי ישראל היום מ-20.3.2022, בית החולים הוקם בשטח בית ספר יסודי בעלות של 21 מיליון שקל (6.5 מיליון דולר).
+  - ציטוט: „the elementary school whose grounds will be home to the NIS 21 million ($6.5 million) facility.“
+  - [Israel Hayom, 20.3.2022](https://www.israelhayom.com/2022/03/20/israeli-field-hosptial-in-ukraine-readies-to-launch-operations) · שורה 47 · confirmed
+- **c8** לפי המאמר, בית החולים הוקם במתחם בית ספר, עם מתקן אוהלים לפעילות אמבולטורית.
+  - ציטוט: „The hospital was established in a school complex with a tented facility housing out-patient activities“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 19 · confirmed
+- **c34** לפי Algemeiner מ-17.3.2022, ישראל העבירה בטיסה 17 טון ציוד להקמת בית החולים במוסטיסקה.
+  - ציטוט: „Israel on Thursday airlifted 17 tons of equipment for the construction of a field hospital in the western Ukrainian town of Mostyska“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · שורה 2 · confirmed
+- **c25** לפי Euronews, בבית החולים 66 מיטות, יותר מ-60 עובדים והוא אמור לפעול 24 שעות ביממה, שבעה ימים בשבוע.
+  - ציטוט: „The 66-bed hospital has more than 60 employees and will operate 24 hours a day, seven days a week.“
+  - [Euronews, 24.3.2022](https://www.euronews.com/2022/03/24/ukraine-israel-sets-up-a-humanitarian-field-hospital) · שורה 3 · confirmed
+- **c29** לפי Algemeiner, בבית החולים 66 מיטות, מעל 60 אנשי צוות רפואי וקיבולת של 150 מטופלים.
+  - ציטוט: „has 66 beds, is staffed with more than 60 medical personnel and has a capacity of 150 patients.“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 4 · confirmed
+- **c9** לפי המאמר, בית החולים היה דיגיטלי לחלוטין ושולב במערכת המחשוב של מרכז רפואי שיבא.
+  - ציטוט: „The hospital was completely digitalized and was integrated into the IT system of Sheba Medical Center“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 19 · confirmed
+- **c59** לפי ישראל21c, הרוסים ביקשו לסמן את האוהלים כך שטייסים יזהו שמדובר במתקן רפואי, אך הצוות הביא אבטחה משלו.
+  - ציטוט: „The Russians asked us to mark the tents in a way that pilots flying overhead can see it is a medical facility,“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 6 · confirmed
+- **c83** לפי כאן חדשות, בבית החולים יש נוהל ותרגול לפינוי ומילוט באוטובוסים שממתינים ליד השער.
+  - ציטוט: „בבית חולים שדה יש נוהל ותרגול לפינוי ומילוט באמצעות אוטובוסים שממתינים כאן כל הזמן סמוך לשער.“
+  - [כאן חדשות](https://www.kan.org.il/item/?itemId=124557) · שורה 14 · confirmed
+- **c69** לפי JNS, יום קודם לפתיחה נשלחה המשלחת בטקס בהשתתפות ראש הממשלה נפתלי בנט ושר החוץ יאיר לפיד.
+  - ציטוט: „A day earlier, the hospital delegation was sent off from Israel in a ceremony attended by Israeli Prime Minister Naftali Bennett and Foreign Minister Yair Lapid.“
+  - [JNS, מרץ 2022](https://www.jns.org/israel-opens-humanitarian-field-hospital-in-war-torn-ukraine/) · שורה 13 · confirmed
+- **c27** לפי Algemeiner מ-22.3.2022, ביום שלישי נפתח בעיירה מוסטיסקה בית החולים ההומניטרי בטקס שבו הונפו דגלי ישראל ואוקראינה והושמעו ההמנונים.
+  - ציטוט: „Israeli and Ukrainian flags were raised and the countries’ national anthems heard on Tuesday at the opening of a humanitarian field hospital“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 2 · confirmed
+- **c67** לפי ישראל21c, ב-1943 רוב 4,000 יהודי מוסטיסקה שחיו שם לפני מלחמת העולם השנייה נרצחו בידי הנאצים ושותפיהם האוקראינים.
+  - ציטוט: „In 1943, most of Mostyska’s 4,000 pre-World War II Jewish residents were murdered by the Nazis and Ukrainian collaborators.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 23 · confirmed
+- **c32** יואל הר-אבן, מנהל בית החולים משיבא, אמר בטקס שהמשימה מחברת בין חיי היהודים במקום לאורך 1,000 שנה לבין מדינת ישראל המודרנית.
+  - ציטוט: „This moment effectively connects between our past Jewish life here that goes back 1,000 years and the modern Jewish state.“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 7 · confirmed
+- **c33** הר-אבן אמר שיש מחויבות מוסרית ברורה לא להפנות מבט, כבני אדם, כאנשי רפואה וכיהודים.
+  - ציטוט: „There are too many stories, reminders that we have a clear moral obligation not to look away, as human beings, as medical professionals, and as Jews,“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 9 · confirmed
+- **c31** לפי שיבא, ביום הפתיחה טופלו 50 מטופלים, שלושה מהם אושפזו.
+  - ציטוט: „Fifty patients had been treated so far, Sheba said in an update later on Tuesday, including three that were hospitalized.“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 5 · confirmed
+- **c63** לפי הר-אבן, ביום הראשון הגיעו 40 מטופלים, ביום השני 160, ובשבת 170.
+  - ציטוט: „The people are coming nonstop. The first day we had 40, the second day 160 and on Shabbat we saw 170 patients from 8 in the morning till 8 at night,“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 11 · confirmed
+- **c41** לפי ישראל היום, בשל מיקומו בעיירה קטנה ומרוחקת לא צפוי שאוקראינים רבים יגיעו בימים הראשונים.
+  - ציטוט: „With the field hospital situated in a small and fairly remote town, not many Ukrainians are expected to arrive in the early days.“
+  - [Israel Hayom, 22.3.2022](https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine) · שורה 48 · confirmed
+- **c48** לפי ישראל היום, אנשי הצוות הרפואי באו מבתי חולים וקופות חולים שונים וממגן דוד אדום, ורבים מהם דוברי רוסית ואוקראינית.
+  - ציטוט: „the facility's medical staff – many of whom are Russian and Ukrainian speakers – come from across the Israeli medical system“
+  - [Israel Hayom, 20.3.2022](https://www.israelhayom.com/2022/03/20/israeli-field-hosptial-in-ukraine-readies-to-launch-operations) · שורה 57 · confirmed
+- **c73** לפי CBN, הפרויקט בעלות 6.5 מיליון דולר מופעל על ידי שיבא ושניידר בשיתוף משרדי הבריאות והחוץ.
+  - ציטוט: „The $6.5 million project is operated by Sheba Medical Center and Schneider Children’s Medical Center in conjunction with Israel’s Health and Foreign Affairs Ministries.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · שורה 8 · confirmed
+- **c64** לפי ישראל21c, בבית החולים יותר מ-100 טון ציוד רפואי מישראל, והצוות כולל יהודים, מוסלמים ונוצרים.
+  - ציטוט: „is equipped with over 100 tons of medical supplies flown in from Israel — is staffed by Jewish, Muslim and Christian personnel“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 13 · confirmed
+- **c74** לפי CBN, ישראל שלחה 10 טון תרופות, מיטות וציוד ויותר מ-60 עובדים, ורבים מהם בעלי שורשים אוקראיניים הקשורים לשואה.
+  - ציטוט: „Israel sent 10 tons of medicine plus beds, equipment and more than 60 workers.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · שורה 14 · confirmed
+- **c76** פרופ' אלחנן בר-און אמר שאמו ברחה בגיל 15 אחרי שמשפחתה נרצחה בבלזץ, ושהוא מייצג את מדינת ישראל ועוזר לכל נזקק, ידיד או אויב.
+  - ציטוט: „lending a helping hand, to anyone in need friend or foe and sharing our knowledge with our Ukrainian colleagues because medicine has no boundaries,“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · שורה 16 · confirmed
+- **c72** לפי CBN, יואל הר-אבן אמר שזה בית החולים השדה האזרחי הראשון של ישראל.
+  - ציטוט: „Har-Even says while Israel often sponsors medical missions to disaster areas, this is the first civilian field hospital.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · שורה 6 · confirmed
+- **c61** לפי ישראל21c, בית החולים, שמופעל על ידי שיבא, משרד הבריאות וכללית, טיפל בסמוך ל-2,200 מטופלים וקיבל משמרת מתנדבים שנייה.
+  - ציטוט: „has treated nearly 2,200 patients. It’s also received a second shift of volunteers.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 9 · confirmed
+- **c15** לפי המאמר, בניגוד לציפיות, הצורך העיקרי היה טיפול ראשוני בפליטים ובתושבים בשל מערכת רפואית שנפגעה.
+  - ציטוט: „the main necessity encountered was delivery of primary care to both the refugee and local population, due to the compromised medical system.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 24 · confirmed
+- **c16** לפי המאמר, הדגש עבר מניתוחי פצעי מלחמה לרפואה אמבולטורית שגרתית, ומספר רופאי הקהילה בצוות הוגדל.
+  - ציטוט: „shifting the emphasis from surgery of war wounds to ambulatory routine medicine, increasing the number of primary care physicians in the team“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 24 · confirmed
+- **c53** לפי ד"ר משיח, הגיעו מעט מאוד פצועי מלחמה, ופציעותיהם לא היו טריות.
+  - ציטוט: „הגיעו מעט מאוד פצועים מהמלחמה, וגם הם עם פציעות לא טריות, שכבר טופלו ודרשו תיקון או חוות דעת שנייה“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 116 · confirmed
+- **c62** לפי ישראל21c, בחמשת הימים הראשונים טופלו יותר מ-730 מקומיים ופליטים ובוצעו 16,000 בדיקות מעבדה, בעיקר בעיות שאינן קשורות למלחמה.
+  - ציטוט: „Within the first five days, the hospital treated more than 730 locals and refugees from other parts of Ukraine and performed 16,000 lab tests.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 10 · confirmed
+- **c30** לפי Algemeiner, אחד המטופלים הראשונים שנותחו היה ילדה בת 12 שנמלטה עם אמה.
+  - ציטוט: „One of the first patients operated on by Sheba Medical Center staff was a 12-year-old girl who fled with her mother“
+  - [Algemeiner, 22.3.2022](https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/) · שורה 5 · confirmed
+- **c51** לפי ד"ר משיח, הניתוח נערך בבית חולים מקומי סמוך שתנאיו וציודו מיושנים, וצוות ישראלי הצטרף לצוות המקומי בניתוח.
+  - ציטוט: „זה בית חולים מיושן, עם תנאים לא תנאים וציוד מאוד מיושן – משהו שלא מוכר לנו בארץ, אולי משנות החמישים.“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 100 · confirmed
+- **c50** ד"ר ערן משיח משניידר סיפר שהתינוק שנולד בניתוח קיסרי הפך כחול ורפוי, וצוות ישראלי ומקומי החיה אותו תוך שתיים-שלוש דקות.
+  - ציטוט: „זה לקח שתיים-שלוש דקות של עצירת נשימה של כל הנוכחים בחדר, האבא, אנחנו, עד שהתינוק התאושש והתחיל לבכות“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 106 · confirmed
+- **c54** לפי ד"ר משיח, ילדה עם מחלת פרקים ברגל, שאובחנה כנדרשת לכריתה, טופלה בזריקה אחת למפרק הברך אחרי התייעצות עם המטולוג משניידר.
+  - ציטוט: „ואחרי שהתייעצנו עם המטולוג שלנו משניידר הבנו שזריקה אחת למפרק הברך יכולה לפתור את הבעיה לתמיד“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 114 · confirmed
+- **c19** לפי תקציר המאמר, השימוש ברפואה מרחוק אפשר גישה להתייעצות עם המומחים המנוסים ביותר בישראל.
+  - ציטוט: „The use of telemedicine enhanced capabilities, allowing access to consultation with the most experienced specialists in Israel.“
+  - [Prehospital and Disaster Medicine, Cambridge University Press, National Israeli Field Hospital in Ukraine](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/national-israeli-field-hospital-in-ukraine-innovative-adaptation-to-a-unique-scenario/4C253A0CBA007CF5576214FA2BBF77B8) · שורה 27 · confirmed
+- **c66** לפי פרופ' אלחנן בר-און, המעבדה בבית החולים חסרת תקדים בתולדות בתי החולים השדה בעולם.
+  - ציטוט: „The lab we have here is unprecedented in the history of field hospitals in the world.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 20 · confirmed
+- **c82** לפי כאן חדשות, חיילת אוקראינית במדים הגיעה לקבל ייעוץ וטיפול בבית החולים.
+  - ציטוט: „הופתענו לראות כאן חיילת אוקראינית במדים, מתאוששת ממחלה קשה, שבאה לקבל ייעוץ וטיפול ומבקשת שלא להזדהות.“
+  - [כאן חדשות](https://www.kan.org.il/item/?itemId=124557) · שורה 10 · confirmed
+- **c84** הורי ילדה בת עשר שברחה מאזור קייב הודו לרופאים הישראלים על הסיוע שעזר לבתם לקום על הרגליים.
+  - ציטוט: „אנחנו רוצים להודות לכל הרופאים מישראל על הסיוע והטיפול הרפואי, שעזרו לבתנו הקטנה לקום על הרגליים“
+  - [כאן חדשות](https://www.kan.org.il/item/?itemId=124557) · שורה 22 · confirmed
+- **c75** אישה מאזור לבוב אמרה ל-CBN שהיא סומכת מאוד על הרפואה הישראלית ולכן הביאה את בתה לבדיקת עור.
+  - ציטוט: „As I know there is here an Israel hospital and I have very high trust that Israel medicine.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · שורה 11 · confirmed
+- **c65** לפי ישראל21c, משפחה נסעה 48 שעות עם ילדה שעברה ניתוח בישראל, כי הם סומכים על מערכת הבריאות הישראלית.
+  - ציטוט: „they drove her 48 hours to see us because they trust the Israeli medical system.“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 12 · confirmed
+- **c52** לפי ynet, אחרי כשבועיים טיפלה המשלחת בכ-2,000 מטופלים, מהם כ-400 ילדים, בעיקר פליטים ותושבי הסביבה.
+  - ציטוט: „המשלחת הישראלית טיפלה בכ-2,000 מטופלים עד כה, מתוכם כ-400 ילדים“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 116 · confirmed
+- **c12** לפי המאמר, 65 מטופלים אושפזו ו-59 עברו ניתוח.
+  - ציטוט: „65 patients were hospitalized and 59 patients underwent surgery.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 22 · confirmed
+- **c13** לפי המאמר, שבעה מטופלים הובאו לישראל לטיפול מתוחכם שלא היה זמין בבית החולים השדה או במתקנים המקומיים.
+  - ציטוט: „Seven patients were brought to Israel for sophisticated care which was unavailable in the field hospital or in local health facilities.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 22 · confirmed
+- **c14** לפי המאמר, בית החולים פורק לאחר שישה שבועות בשל ירידה בזרם הפליטים, התחושה שצורכי השלב החריף נענו, ושיקולי תקציב.
+  - ציטוט: „The hospital was dismantled after six weeks of operation as there was a decline in the refugee flow and it was felt that the acute phase needs had been addressed, as well as for budgetary reasons.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 22 · confirmed
+- **c43** ד"ר דודו דגן, ראש המשלחת, אמר שהייתה שיתוף פעולה מלא מצד הרשויות המקומיות.
+  - ציטוט: „We've had full and appreciable cooperation on the part of local authorities, and we truly believe our hospital will provide a glimmer of hope.“
+  - [Israel Hayom, 22.3.2022](https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine) · שורה 52 · confirmed
+- **c57** לפי ד"ר משיח, הצוות המקומי קיבל את הישראלים בחום, וראשת העיר הגיעה לאכול איתם כמעט כל יום.
+  - ציטוט: „קבלת הפנים כאן מדהימה ומרגשת, לא רק ברמה הפוליטית, של ראשת העיר שבאה לאכול איתנו כמעט כל יום“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 122 · confirmed
+- **c18** לפי מחברי המאמר, לאורך המשימה הם חשו אמון והכרת תודה מצד המטופלים, הצוות הרפואי והמנהלים.
+  - ציטוט: „Throughout the mission, we felt a sense of trust and gratitude from all those we encountered – patients, medical staff and administrators.“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · שורה 27 · confirmed
+- **c78** שר החוץ לפיד אמר בטקס הוקרה שישראל הייתה ונשארה המדינה היחידה ששלחה בית חולים שלם לאוקראינה.
+  - ציטוט: „Israel was and remains the only country to send an entire hospital into Ukraine,“
+  - [Algemeiner, לפיד על בית החולים 'כוכב מאיר'](https://www.algemeiner.com/?p=624588) · שורה 3 · confirmed
+- **c79** לפיד אמר שזה היה בית חולים בסטנדרט הגבוה בעולם, דיגיטלי לחלוטין, עם רפואה מרחוק ויכולת להמשיך לטפל גם במקלט בזמן אזעקה.
+  - ציטוט: „A fully digital hospital, with advanced telemedicine capabilities, and with the ability to go down into a shelter during an air raid siren“
+  - [Algemeiner, לפיד על בית החולים 'כוכב מאיר'](https://www.algemeiner.com/?p=624588) · שורה 5 · confirmed
+- **c80** שר הבריאות ניצן הורוביץ תיאר את בית החולים כ"שיא" של הדיפלומטיה הישראלית.
+  - ציטוט: „Horowitz described the field hospital as the “pinnacle” of Israeli diplomacy“
+  - [Algemeiner, לפיד על בית החולים 'כוכב מאיר'](https://www.algemeiner.com/?p=624588) · שורה 7 · confirmed
+- **c81** לפיד הודיע שבעוד שבועיים תגיע לישראל משלחת רפואית אוקראינית מלבוב להכשרה ברפואת חירום.
+  - ציטוט: „Lapid announced Sunday that in two weeks, a Ukrainian medical delegation from Lviv is expected to arrive in Israel to receive training in emergency medicine.“
+  - [Algemeiner, לפיד על בית החולים 'כוכב מאיר'](https://www.algemeiner.com/?p=624588) · שורה 9 · confirmed
+- **c56** לפי ynet, 17 טון ציוד הוטסו לאוקראינה להקמת בית החולים.
+  - ציטוט: „הוטסו לאוקראינה 17 טון של ציוד להקמת בית החולים“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 123 · confirmed
+- **c42** לפי ישראל היום, צוות של 80 איש יפעיל את בית החולים, שמתוכנן לפעול לפחות חודש.
+  - ציטוט: „will be operated by a team of 80 people. The plan is for the hospital to operate for at least a month“
+  - [Israel Hayom, 22.3.2022](https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine) · שורה 49 · confirmed
+- **c58** לפי ישראל21c, בבית החולים 66 מיטות ונמצאים בו 70 מתנדבים ישראלים, ולדברי הר-אבן הוא מנהל אותו.
+  - ציטוט: „the 70 Israeli volunteers staffing the field hospital were already safe inside the building“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · שורה 3 · confirmed
+- **c77** לפי Algemeiner, אחרי שישה שבועות טיפלו כ-210 אנשי צוות בלמעלה מ-6,000 פליטים אוקראינים, ביניהם 750 ילדים, בבית החולים בן 66 המיטות.
+  - ציטוט: „Some 210 staff treated more than 6,000 Ukrainian refugees, including 750 children, at the 66-bed center“
+  - [Algemeiner, לפיד על בית החולים 'כוכב מאיר'](https://www.algemeiner.com/?p=624588) · שורה 4 · confirmed
+- **c23** לפי משרד הבריאות של אוקראינה, כל צוות רופאים עתיד לעבוד במשמרת של שבוע.
+  - ציטוט: „Each team of doctors will work in shift for a week.“
+  - [משרד הבריאות של אוקראינה, first Israeli field hospital opened in Ukraine](https://moz.gov.ua/en/first-israeli-field-hospital-opened-in-ukraine) · שורה 17 · confirmed
+- **c47** לפי יהודה קטורזה מצוות הלוגיסטיקה של שיבא, צוות של 80 אנשי רפואה יגיע, והצוותים יוחלפו כל שבועיים.
+  - ציטוט: „will consist of 80 medical staff that will cross into Ukraine and begin work as early as Tuesday.“
+  - [Israel Hayom, 20.3.2022](https://www.israelhayom.com/2022/03/20/israeli-field-hosptial-in-ukraine-readies-to-launch-operations) · שורה 56 · confirmed
+- **c55** לפי ynet, "כוכב מאיר" הוא בית חולים השדה הרשמי היחיד בכל אוקראינה, ולדברי ד"ר משיח ארגון אמריקאי בלבוב מטפל בהרבה פחות מטופלים.
+  - ציטוט: „יש בלבוב עוד בית חולים של ארגון אמריקאי, לא משהו רשמי, והבנו שהם רואים הרבה פחות מטופלים מאיתנו“
+  - [Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה](https://www.ynet.co.il/health/article/by6wlkvm5) · שורה 122 · confirmed
+- **c26** לפי Euronews, ישראל היא המדינה הראשונה שהקימה בית חולים שדה באוקראינה.
+  - ציטוט: „Israel is the first country to establish a field hospital in Ukraine.“
+  - [Euronews, 24.3.2022](https://www.euronews.com/2022/03/24/ukraine-israel-sets-up-a-humanitarian-field-hospital) · שורה 5 · confirmed
+- **c39** לפי ישראל היום, ישראל היא המדינה הראשונה שהקימה בית חולים שדה בתוך אוקראינה.
+  - ציטוט: „Israel is the first country to set up a field hospital inside Ukraine.“
+  - [Israel Hayom, 22.3.2022](https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine) · שורה 46 · confirmed
+- **c70** שר החוץ יאיר לפיד אמר שישראל היא המדינה הראשונה שמקימה בית חולים שדה בתוך אוקראינה לטיפול בנפגעי המלחמה.
+  - ציטוט: „Israel is the first country that is establishing a field hospital within Ukraine to treat victims of the war,“
+  - [JNS, מרץ 2022](https://www.jns.org/israel-opens-humanitarian-field-hospital-in-war-torn-ukraine/) · שורה 14 · confirmed
+- **c-aud-20261128-3** ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים
+  - ציטוט: „performed 16,000 lab tests“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות
+  - ציטוט: „995 patients had laboratory tests“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** CBN: 10 טון תרופות, ובנוסף מיטות וציוד
+  - ציטוט: „Israel sent 10 tons of medicine plus beds, equipment and more than 60 workers.“
+  - [CBN News](https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** לפי ישראל היום, בית החולים השדה הישראלי באוקראינה היה מאמץ משותף של משרדי הבריאות והחוץ של ישראל ושל מרכז רפואי שיבא, שהפעיל אותו. לפי Algemeiner, הוא נקרא "כוכב מאיר" על שם גולדה מאיר.
+  - ציטוט: „in honor of former Prime Minister Golda Meir“
+  - [Algemeiner, 17.3.2022](https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** לפי ארגון הבריאות העולמי, מתחילת המלחמה ועד 13 במרץ תועדו באוקראינה 31 תקיפות על מערכת הבריאות; ב-24 מהן נפגעו או נהרסו מתקני בריאות, ובחמש נפגעו אמבולנסים.
+  - ציטוט: „31 attacks on health care have been documented“
+  - [WHO, UNICEF, UNFPA joint statement: Stop attacks on health care in Ukraine, 13 March 2022](https://www.who.int/news/item/13-03-2022-stop-attacks-on-health-care-in-ukraine) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים
+  - ציטוט: „performed 16,000 lab tests“
+  - [Jewish Standard / Times of Israel network](https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ישראל21c, בסיכום שישה שבועות: 21,000 בדיקות מעבדה בכל התקופה
+  - ציטוט: „21,000 lab tests and 800 diagnostic images analyzed“
+  - [ISRAEL21c, Israeli hospital in Ukraine aids 6,000 patients in 6 weeks, 2 May 2022](https://archive.israel21c.org/?p=120316) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות
+  - ציטוט: „995 patients had laboratory tests“
+  - [Journal of Global Health, 2022](https://jogh.org/2022/jogh-12-03078) · audit 2026-11-28 · confirmed
+
+## מקורות (16)
+
+- **src1** Israel Hayom, 22.3.2022 · press · https://www.israelhayom.com/2022/03/22/israel-becomes-first-country-to-launch-field-hospital-in-ukraine
+- **src2** Algemeiner, 22.3.2022 · press · https://www.algemeiner.com/2022/03/22/moral-obligation-not-to-look-away-israeli-hospital-to-treat-war-refugees-opens-in-western-ukraine/
+- **src3** Journal of Global Health, 2022 · reference · https://jogh.org/2022/jogh-12-03078
+- **src4** משרד הבריאות של אוקראינה, first Israeli field hospital opened in Ukraine · official · https://moz.gov.ua/en/first-israeli-field-hospital-opened-in-ukraine
+- **src5** Ynet, ד"ר מיכל קירשנבוים משיבא, ניתוח קיסרי בבית החולים השדה · press · https://www.ynet.co.il/health/article/by6wlkvm5
+- **src6** Jewish Standard / Times of Israel network · press · https://jewishstandard.timesofisrael.com/healing-strangers-in-the-midst-of-a-war-zone/
+- **src7** JNS, מרץ 2022 · press · https://www.jns.org/israel-opens-humanitarian-field-hospital-in-war-torn-ukraine/
+- **src8** Algemeiner, 17.3.2022 · press · https://www.algemeiner.com/2022/03/17/israels-kochav-meir-field-hospital-in-western-ukraine-taking-shape-with-el-al-airlift/
+- **src9** Israel Hayom, 20.3.2022 · press · https://www.israelhayom.com/2022/03/20/israeli-field-hosptial-in-ukraine-readies-to-launch-operations
+- **src10** Euronews, 24.3.2022 · press · https://www.euronews.com/2022/03/24/ukraine-israel-sets-up-a-humanitarian-field-hospital
+- **src11** כאן חדשות · press · https://www.kan.org.il/item/?itemId=124557
+- **src12** CBN News · press · https://www2.cbn.com/news/news/israeli-field-hospital-provides-hope-without-boundaries-western-ukraine
+- **src13** Prehospital and Disaster Medicine, Cambridge University Press, National Israeli Field Hospital in Ukraine · reference · https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/national-israeli-field-hospital-in-ukraine-innovative-adaptation-to-a-unique-scenario/4C253A0CBA007CF5576214FA2BBF77B8
+- **src14** Algemeiner, לפיד על בית החולים 'כוכב מאיר' · press · https://www.algemeiner.com/?p=624588
+- **src9001** WHO, UNICEF, UNFPA joint statement: Stop attacks on health care in Ukraine, 13 March 2022 · official · https://www.who.int/news/item/13-03-2022-stop-attacks-on-health-care-in-ukraine
+- **src9002** ISRAEL21c, Israeli hospital in Ukraine aids 6,000 patients in 6 weeks, 2 May 2022 · press · https://archive.israel21c.org/?p=120316
+
+## תמונות (8)
+
+- **m1** חזית בניין תחנת הרכבת מוסטיסקה II, עם השלט באוקראינית, בעיירה שבה הוקם בית החולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Railway_Terminal_Mostyska_II.jpg · Wikimedia Commons · קרדיט: Wlados1991 · רישיון: CC BY-SA 4.0
+- **m7** כנסיית העלייה לשמים בעיירה מוסטיסקה, אוקראינה
+  - מקור: https://commons.wikimedia.org/wiki/File:Mostyska-Himmelfahrtskirche-02-2014-gje.jpg · Wikimedia Commons · קרדיט: Gerd Eichmann · רישיון: CC BY-SA 4.0
+- **m8** מבט מהאוויר על העיירה מוסטיסקה
+  - מקור: https://commons.wikimedia.org/wiki/File:Mostyskaaero.png · Wikimedia Commons · קרדיט: Yurii Zinko · רישיון: CC BY-SA 4.0
+- **m9** מבט מגובה על בתי מוסטיסקה ועל כנסייה בקצה הרחוב
+  - מקור: https://commons.wikimedia.org/wiki/File:Mostyskapolit.jpg · Wikimedia Commons · קרדיט: Yurii Zinko · רישיון: CC BY-SA 4.0
+- **m10** בניין ירוק עם כספומט של בנק אוקראיני במוסטיסקה
+  - מקור: https://commons.wikimedia.org/wiki/File:Oshhadbankmostyska.jpg · Wikimedia Commons · קרדיט: Yurii Zinko · רישיון: CC BY-SA 4.0
+- **m11** כיכר במוסטיסקה עם פסל, מקושטת ברצועות כחול-צהוב בצבעי אוקראינה
+  - מקור: https://commons.wikimedia.org/wiki/File:Rynoksquaremostyska.jpg · Wikimedia Commons · קרדיט: Yurii Zinko · רישיון: CC BY-SA 4.0
+- **m12** אכסדרת קשתות בארמון ישן במוסטיסקה
+  - מקור: https://commons.wikimedia.org/wiki/File:120520_5DM2_09643.jpg · Wikimedia Commons · קרדיט: Klymenkoy · רישיון: CC BY-SA 3.0
+- **m13** גלויה ישנה ממוסטיסקה: חזית בניין עם חנויות יהודיות ואנשים עומדים לפניו
+  - מקור: https://commons.wikimedia.org/wiki/File:Mo%C5%9Bciska%2C_sklepy_%C5%BCydowskie%2C_jidysz.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m2** כאן חדשות מדווחות על ההיערכות להקמת בית החולים השדה הישראלי ועל מתן טיפול נפשי לפליטים. · https://www.youtube.com/watch?v=nwTsWRA011k · כאן | חדשות - תאגיד השידור הישראלי
+- **m3** AP Archive מציג ילדה עקורה המטופלת בבית החולים השדה במוסטיסקה. · https://www.youtube.com/watch?v=R6Yoibshr6s · AP Archive
+- **m4** כתבה של CBN News על בית החולים השדה הישראלי במערב אוקראינה. · https://www.youtube.com/watch?v=ptOAw7p2usU · CBN News
+- **m5** שר החוץ יאיר לפיד בטקס הוקרה למשתתפי בית החולים השדה "כוכב מאיר", 29.5.22. · https://www.youtube.com/watch?v=3K2BVw2-OPk · יאיר לפיד
+- **m6** סרט של מרכז שיבא על עצמו, על משלחת בית החולים השדה "כוכב מאיר" באוקראינה. · https://www.youtube.com/watch?v=-SJVeXpKqdw · המרכז הרפואי שיבא, תל השומר Sheba Medical Center
+
+## מחלוקות (9)
+
+- כמה עלה בית החולים?
+  - Algemeiner: 6.4 מיליון דולר ‹c35›
+  - ישראל היום: 21 מיליון שקל (6.5 מיליון דולר) ‹c44›
+  - CBN: 6.5 מיליון דולר ‹c73›
+- כמה רחוק היה בית החולים מהגבול עם פולין?
+  - המאמר: 15 ק"מ ממזרח למעבר מדיקה ‹c7›
+  - ynet: כ-12 ק"מ מהגבול עם פולין ‹c49›
+- כמה ציוד הגיע לבית החולים?
+  - Algemeiner ו-ynet: 17 טון ציוד הוטסו ‹c34, c56›
+  - ישראל21c: יותר מ-100 טון ציוד רפואי מישראל ‹c64›
+  - CBN: 10 טון תרופות, ובנוסף מיטות וציוד ‹c74, c-aud-20261128-6›
+- כמה אנשים היו בצוות?
+  - משרד הבריאות של אוקראינה: 65 איש, כולם מומחים ישראלים ‹c21›
+  - Euronews ו-CBN: יותר מ-60 עובדים ‹c25, c74›
+  - ישראל היום: צוות של 80 איש ‹c42›
+  - ישראל21c: 70 מתנדבים ישראלים ‹c58›
+  - Algemeiner, בסיכום שישה שבועות: כ-210 אנשי צוות ‹c77›
+- כמה זמן עבד כל צוות במשמרת?
+  - משרד הבריאות של אוקראינה: משמרת של שבוע ‹c23›
+  - יהודה קטורזה מצוות הלוגיסטיקה של שיבא: הצוותים יוחלפו כל שבועיים ‹c47›
+- כמה ילדים טופלו?
+  - המאמר: 954 ילדים מתוך 6,161 מטופלים ‹c11›
+  - Algemeiner: 750 ילדים מתוך יותר מ-6,000 פליטים ‹c77›
+- האם זה היה בית החולים היחיד מסוגו באוקראינה?
+  - מחברי המאמר: למיטב ידיעתם, בית החולים השדה הזר הממלכתי היחיד שהוקם באוקראינה ‹c3›
+  - ynet: בית החולים השדה הרשמי היחיד בכל אוקראינה, ולדברי ד"ר משיח ארגון אמריקאי בלבוב טיפל בהרבה פחות מטופלים ‹c55›
+  - שר החוץ לפיד: המדינה היחידה ששלחה בית חולים שלם לאוקראינה ‹c78›
+  - Euronews, ישראל היום ולפיד ב-JNS: המדינה הראשונה שהקימה בית חולים שדה בתוך אוקראינה ‹c26, c39, c70›
+- כמה בדיקות מעבדה בוצעו בבית החולים?
+  - ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים ‹c-aud-20261128-3›
+  - המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות ‹c-aud-20261128-5›
+- כמה בדיקות מעבדה בוצעו בבית החולים?
+  - ישראל21c, בכתבה מהשבועות הראשונים: 16,000 בדיקות מעבדה בחמשת הימים הראשונים ‹c-aud-20261128-2›
+  - ישראל21c, בסיכום שישה שבועות: 21,000 בדיקות מעבדה בכל התקופה ‹c-aud-20261128-3›
+  - המאמר בכתב העת JOGH: 995 מטופלים עברו בדיקות מעבדה בכל תקופת הפעילות ‹c-aud-20261128-4›
+
+## מה לא נמצא
+
+- הדף לא יודע אם המשלחת הרפואית מלבוב אכן הגיעה לישראל להכשרה
+
+## הערות מהדרך
+
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/eu/NewsAndEvents/Pages/Opening-ceremony-of-the-“Shining-Star”-hos
+- מחלוקת שנרשמה במחקר: שם בית החולים: 'כוכב מאיר' בעברית ו'Shining Star' באנגלית
+- מחלוקת שנרשמה במחקר: מספר המיטות: 66 לפי Euronews, וייתכנו הבדלים במקורות אחרים
+- מחלוקת שנרשמה במחקר: מספר המטופלים (6,161) מבוסס על מאמר מדעי; יש לבדוק האם המאמר מכסה את כל תקופת הפעילות

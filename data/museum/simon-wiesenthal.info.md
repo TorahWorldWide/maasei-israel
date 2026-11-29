@@ -1,0 +1,342 @@
+# דף מידע: שמעון ויזנטל, ניצול שואה, אסף ראיות על פושעים נאצים כדי להביאם לדין
+
+`simon-wiesenthal` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (62)
+
+- **c1** ויזנטל היה ניצול שואה אוסטרי שהקדיש את חייו להבטיח שפשעי המשטר הנאצי לא יישכחו ושהאחראים להם יובאו לדין, לפי מרכז שמעון ויזנטל.
+  - ציטוט: „Simon Wiesenthal was an Austrian Holocaust survivor who dedicated his life to ensuring that the crimes of the Nazi regime were not forgotten and that those responsible were brought to justice.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 3 · confirmed
+- **c7** באוגוסט 1942 נשלחה אמו של ויזנטל למחנה ההשמדה בלז'ץ, ובסך הכול נספו 89 בני משפחותיו ומשפחת אשתו.
+  - ציטוט: „In August 1942, Wiesenthal's mother was sent to the Belzec death camp. By September, most of his and his wife's relatives were dead; a total of eighty-nine members of both families perished.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 16 · confirmed
+- **c15** ב-1947 פתח ויזנטל עם שלושים מתנדבים את המרכז ההיסטורי היהודי לתיעוד בלינץ שבאוסטריה, כדי לאסוף ראיות למשפטים עתידיים.
+  - ציטוט: „Wiesenthal and thirty volunteers opened the Jewish Historical Documentation Center in Linz, Austria, for the purpose of assembling evidence for future trials.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 23 · confirmed
+- **c40** ויזנטל ערך כרטסת של 22,500 שמות, הכין תיקים על ששת אלפים מקרים ועבד על עד שלוש מאות מקרים בו-זמנית.
+  - ציטוט: „He compiled a card index of 22,500 names on his Nazi wanted list, assembled dossiers on six thousand cases, and worked on as many as three hundred cases at a time.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 20 · confirmed
+- **c3** ויזנטל נולד ב-1908 למשפחה יהודית אמידה בבוצ'אץ', שנמצאת כיום באוקראינה, ובבגרותו עבר לפראג ולמד אדריכלות.
+  - ציטוט: „הוא נולד ב-1908 למשפחה יהודית אמידה בעיר בוצ'אץ' השוכנת כיום באוקראינה, ועם התבגרו עבר לפראג ולמד אדריכלות“
+  - [ערוץ 7, כתבה על ויזנטל](https://www.inn.co.il/news/49425) · שורה 6 · confirmed
+- **c5** ויזנטל נדחה מהפוליטכניון בלבוב בגלל מכסות על סטודנטים יהודים, ולכן למד בפראג וקיבל ב-1932 תואר בהנדסת אדריכלות.
+  - ציטוט: „Turned away because of quota restrictions on Jewish students, he went instead to the Technical University of Prague, from which he received his degree in architectural engineering in 1932.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 13 · confirmed
+- **c18** לאחר לכידת אייכמן פתח ויזנטל מחדש את המרכז לתיעוד יהודי, הפעם בווינה, והתרכז אך ורק בציד פושעי מלחמה.
+  - ציטוט: „Encouraged by the capture of Eichmann, Wiesenthal reopened the Jewish Documentation Center, this time in Vienna, and concentrated exclusively on the hunting of war criminals.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 25 · confirmed
+- **c56** ויזנטל קיבל את מדליית הזהב של הקונגרס האמריקני מנשיא קרטר ב-1980 ואת לגיון הכבוד הצרפתי ב-1986.
+  - ציטוט: „the U.S. Congressional Gold Medal presented to him by President Jimmy Carter in 1980, and the French Legion of Honor which he received in 1986“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 32 · confirmed
+- **c4** ויזנטל נולד ב-31 בדצמבר 1908 בבוצ'אץ', באזור שנמצא כיום במחוז לבוב באוקראינה.
+  - ציטוט: „Simon Wiesenthal was born on December 31, 1908 in Buczacz, in what is now the Lvov Oblast section of the Ukraine.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 13 · confirmed
+- **c6** לפי מרכז ויזנטל, הוא הציל את עצמו, את אשתו ואת אמו מגירוש לסיביר בכך ששיחד קומיסר של ה-NKVD.
+  - ציטוט: „Later he saved himself, his wife, and his mother from deportation to Siberia by bribing an NKVD commissar.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 15 · confirmed
+- **c8** ויזנטל עשה עסקה עם המחתרת הפולנית: תרשימים של צמתי רכבת תמורת מסמכים מזויפים לאשתו.
+  - ציטוט: „In return for detailed charts of railroad junction points made by him for use by saboteurs, his wife was provided with false papers“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 17 · confirmed
+- **c9** ויזנטל נמלט ממחנה העבודה אוסטבאן באוקטובר 1943 בעזרת סגן המנהל, זמן קצר לפני שהגרמנים החלו לחסל את כל האסירים.
+  - ציטוט: „With the help of the deputy director, Wiesenthal himself escaped the Ostbahn camp in October 1943, just before the Germans began liquidating all the inmates.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 18 · confirmed
+- **c10** מקבוצה של 149,000 אסירים נותרו 34 בלבד כשהשומרים החלו בנסיגה מערבה.
+  - ציטוט: „With 34 prisoners out of an original 149,000, the 200 guards joined the general retreat westward“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 18 · confirmed
+- **c11** ויזנטל היה בקושי בחיים כשמחנה מאוטהאוזן שוחרר על ידי יחידת שריון אמריקנית ב-5 במאי 1945.
+  - ציטוט: „Wiesenthal was barely alive when Mauthausen was liberated by an American armored unit on May 5, 1945.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 19 · confirmed
+- **c14** ברגע שבריאותו שוחזרה החל ויזנטל לאסוף ולהכין ראיות על זוועות הנאצים עבור מדור פשעי המלחמה של צבא ארצות הברית.
+  - ציטוט: „Wiesenthal began gathering and preparing evidence on Nazi atrocities for the War Crimes Section of the United States Army.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 22 · confirmed
+- **c43** בסוף 1945 התאחדו ויזנטל ואשתו, שכל אחד מהם סבר שהאחר מת.
+  - ציטוט: „Late in 1945, he and his wife, each of whom had believed the other to be dead, were reunited“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 22 · confirmed
+- **c44** לפי אתר הסטורי, ויזנטל התאחד עם אשתו ב-1947, ושניהם סברו שהאחר מת.
+  - ציטוט: „he miraculously reunited with his wife in 1947. They had both assumed that the other was dead.“
+  - [History Hit / History.co.uk, Simon Wiesenthal: The Real Nazi Hunter](https://www.history.co.uk/articles/simon-wiesenthal-the-real-nazi-hunter) · שורה 14 · confirmed
+- **c45** לפי מרכז ויזנטל, בתם פאולינה נולדה ב-1946.
+  - ציטוט: „were reunited, and in 1946, their daughter Pauline was born.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 22 · confirmed
+- **c46** לפי אנציקלופדיית אבסקו, בתו פאולינה נולדה ב-1947.
+  - ציטוט: „His bitterness was softened by his reunion with Cyla and the birth of his daughter, Pauline, in 1947.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 17 · confirmed
+- **c67** לפי העיתון, ויזנטל היה אדריכל במקצועו, ובתחילת דרכו כצייד נאצים היו לו מעט משאבים כספיים ובעלי ברית פוליטיים.
+  - ציטוט: „An architect by training, at first he had few financial resources or political allies in his Nazi-hunting work.“
+  - [J. The Jewish News of Northern California, Wiesenthal obituary, 2005](https://jweekly.com/?p=52431) · שורה 279 · confirmed
+- **c16** לפי אנציקלופדיה, פרוץ המלחמה הקרה הפך את העמדת הפושעים הנאצים לדין לבלתי אטרקטיבית פוליטית עבור מעצמות המערב.
+  - ציטוט: „The onset of the Cold War made prosecuting Nazi criminals politically unattractive to Western powers“
+  - [Encyclopedia.com, Wiesenthal, Simon (1908–2005)](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wiesenthal-simon-1908-2005) · שורה 9 · confirmed
+- **c17** ב-1954 נסגר המשרד בלינץ ותיקיו נמסרו לארכיון יד ושם בישראל, מלבד תיק אחד.
+  - ציטוט: „In 1954, the office in Linz was closed and its files were given to the Yad Vashem Archives in Israel“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 23 · confirmed
+- **c22** לפי מרכז ויזנטל, אייכמן התגורר בבואנוס איירס בשם בדוי ונלכד שם בידי סוכנים ישראלים והובא לישראל למשפט.
+  - ציטוט: „that Eichmann was in Buenos Aires living under the alias of Ricardo Klement. He was captured there by Israeli agents and brought to Israel for trial.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 24 · confirmed
+- **c19** לפי מרכז ויזנטל, אייכמן נמצא אשם ברצח המוני והוצא להורג ב-31 במאי 1961.
+  - ציטוט: „Eichmann was found guilty of mass murder and executed on May 31, 1961.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 24 · confirmed
+- **c21** לפי האנציקלופדיה, המידע שוויזנטל אסף על אייכמן סייע לרשויות הישראליות בלכידתו בברזיל ב-1960.
+  - ציטוט: „Wiesenthal continued to amass information on Adolf Eichmann, which assisted the Israeli authorities in his capture in Brazil in 1960.“
+  - [Encyclopedia.com, Wiesenthal, Simon (1908–2005)](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wiesenthal-simon-1908-2005) · שורה 9 · confirmed
+- **c34** בניגוד לאמונה הרווחת, ויזנטל לא איתר בדרך כלל בעצמו את הנאצים הנמלטים; משימתו העיקרית הייתה איסוף וניתוח מידע.
+  - ציטוט: „Contrary to belief, Wiesenthal does not usually track down the Nazi fugitives himself. His chief task is gathering and analyzing information.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 28 · confirmed
+- **c36** כשהרשויות לא פעלו, פנה ויזנטל לעיתונות ולתקשורת, מתוך ניסיון שפרסום וזעם ציבורי הם נשק עוצמתי.
+  - ציטוט: „When, as often happens, they fail to take action, whether from indifference, pro-Nazi sentiment, or some other consideration, Wiesenthal goes to the press and other media“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 29 · confirmed
+- **c65** לפי אנציקלופדיית אבסקו, ויזנטל התעקש שהמוסר חייב להישאר בצד המאשימים ושעונש ראוי יכול לבוא רק מבתי המשפט.
+  - ציטוט: „Morality, he insisted, must remain on the side of the accusers, so proper punishment can come only from the courts.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 22 · confirmed
+- **c27** ויזנטל איתר ב-1963 את קרל זילברבאואר, שהיה אז מפקח משטרה באוסטריה, וכך הופרכו ניסיונות להכפיש את אמיתות יומנה של אנה פרנק.
+  - ציטוט: „Dutch neo-Nazi propagandists were fairly successful in their attempts to discredit the authenticity of Anne Frank's famous diary until Wiesenthal located Silberbauer, then a police inspector in Austria, in 1963.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 25 · confirmed
+- **c28** לפי אתר הסטורי, זילברבאואר הושעה זמנית ממשטרת וינה אך לא הועמד לדין, כיוון שנמצא שפעל רק לפי פקודות.
+  - ציטוט: „While he was temporarily suspended from the Vienna police force, he was not prosecuted. He was found to be only acting under orders from his commander.“
+  - [History Hit / History.co.uk, Simon Wiesenthal: The Real Nazi Hunter](https://www.history.co.uk/articles/simon-wiesenthal-the-real-nazi-hunter) · שורה 35 · confirmed
+- **c30** באוקטובר 1966 הועמדו לדין בשטוטגרט שישה עשר קציני אס אס, תשעה מהם נמצאו על ידי ויזנטל.
+  - ציטוט: „In October 1966, sixteen SS officers, nine of them found by Wiesenthal, went on trial in Stuttgart, West Germany, for participation in the extermination of Jews in Lvov.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 26 · confirmed
+- **c29** לאחר שלוש שנות עבודה חשאית של ויזנטל אותר פרנץ שטנגל בברזיל והוסגר למערב גרמניה ב-1967.
+  - ציטוט: „After three years of patient undercover work by Wiesenthal, Stangl was located in Brazil and remanded to West Germany for imprisonment in 1967.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 26 · confirmed
+- **c31** הרמינה ראיין (לבית בראונשטיינר) הוסגרה לגרמניה ב-1973 וקיבלה מאסר עולם, לפי מרכז ויזנטל.
+  - ציטוט: „She was extradited to Germany for trial as a war criminal in 1973 and received life imprisonment.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 27 · confirmed
+- **c71** בעיתון נכתב שוויזנטל פנה בקריאה עולמית לסייע להציל את מרכז התיעוד בווינה מסגירה אפשרית על ידי ממשלת אוסטריה.
+  - ציטוט: „has issued a worldwide appeal to help save his Documentation Center in Vienna from what he fears is imminent closure by the Austrian government“
+  - [JTA archive, Wiesenthal issues worldwide appeal to help save documentation center in Vienna](https://www.jta.org/archive/wiesenthal-issues-worldwide-appeal-to-help-save-documentation-center-in-vienna) · שורה 2 · confirmed
+- **c59** ב-1977 נקרא מרכז שמעון ויזנטל ללימודי שואה בלוס אנג'לס על שמו.
+  - ציטוט: „In 1977 the Simon Wiesenthal Center for Holocaust Studies in Los Angeles was named in his honor.“
+  - [Encyclopedia.com, Wiesenthal, Simon (1908–2005)](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wiesenthal-simon-1908-2005) · שורה 11 · confirmed
+- **c57** לפי אנציקלופדיית אבסקו, ויזנטל קיבל גם מועמדות לפרס נובל לשלום ב-1985, מדליות חירות הולנדית ולוקסמבורגית ואת מדליית החירות הנשיאותית מנשיא קלינטון.
+  - ציטוט: „a Nobel Peace Prize nomination in 1985, membership in the French Legion of Honor in 1986, the Dutch Freedom Medal, the Luxembourg Freedom Medal“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 31 · confirmed
+- **c70** ויזנטל סירב להצטרף לטקס בביטבורג כי חיילי אס אס היו קבורים בבית הקברות.
+  - ציטוט: „Wiesenthal declined because SS soldiers were buried in the cemetery where the ceremony took place.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 28 · confirmed
+- **c60** ויזנטל כתב שההישרדות היא זכות שמטילה חובות, ושהוא שואל את עצמו כל העת מה יוכל לעשות למען מי שלא שרדו.
+  - ציטוט: „Survival is a privilege which entails obligations. I am forever asking myself what I can do for those who have not survived.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 48 · confirmed
+- **c61** ויזנטל אמר בראיון ב-1994 שהערך היחיד של כחמישה עשורי עבודתו הוא אזהרה לרוצחי המחר שלעולם לא ינוחו.
+  - ציטוט: „The only value of nearly five decades of my work is a warning to the murderers of tomorrow, that they will never rest.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 42 · confirmed
+- **c62** ב-2003 אמר ויזנטל בראיון לשבועון האוסטרי "פורמט" שגילה את הרוצחים ההמוניים שחיפש.
+  - ציטוט: „גיליתי את הרוצחים ההמוניים שחיפשתי והארכתי חיים יותר מכולם.“
+  - [ערוץ 7, כתבה על ויזנטל](https://www.inn.co.il/news/49425) · שורה 4 · confirmed
+- **c68** הרב מרווין הייר מילא את הדברים: ויזנטל הראה לעולם מה יכול אדם אחד נחוש לעשות את הדבר הנכון להשיג.
+  - ציטוט: „Simon Wiesenthal showed the world what one person determined to do the right thing can accomplish“
+  - [J. The Jewish News of Northern California, Wiesenthal obituary, 2005](https://jweekly.com/?p=52431) · שורה 269 · confirmed
+- **c58** ב-2006 שינתה עיריית וינה שם של רחוב ל-Simon-Wiesenthal-Gasse לכבודו.
+  - ציטוט: „In 2006 the Vienna city government renamed a street, Simon-Wiesenthal-Gasse, in his honor.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 31 · confirmed
+- **c72** לפי אנציקלופדיית אבסקו, ועדה ממשלתית בקנדה קבעה שההערכות על מספר הפושעים הנאצים בקנדה הוגזמו מאוד.
+  - ציטוט: „a Canadian government commission appointed to study the evidence concluded that the estimates of Nazi criminals in Canada had been grossly exaggerated“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 29 · confirmed
+- **c54** לפי אנציקלופדיית אבסקו, ניצולי שואה וציידי נאצים, ובהם אלי ויזל, האשימו את ויזנטל בהגזמה חמורה בחלק מטענותיו.
+  - ציטוט: „some fellow Holocaust survivors and Nazi hunters, including Nobel laureate Elie Wiesel, accused Wiesenthal of gross exaggeration in some of his claims“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 34 · confirmed
+- **c51** לפי אנציקלופדיית אבסקו, ציונים מסוימים ראו בחתירתו של ויזנטל לצדק כלפי נאצים פוגעת ביעדיהם וניסו להכפיש את מאמציו.
+  - ציטוט: „Some Zionists considered his ecumenical, justice-based pursuit of former Nazis to detract from their parochial goals and sought to discredit his efforts.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 25 · confirmed
+- **c52** לפי אנציקלופדיית אבסקו, ויזנטל הגיש תביעת דיבה נגד הקנצלר קרייסקי ולבסוף הגיע להסדר מחוץ לבית המשפט.
+  - ציטוט: „Relations between the two degenerated to personal invective, until Wiesenthal finally brought a libel suit against the chancellor.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 26 · confirmed
+- **c49** ביוני 1982 התפוצצה פצצה בדלת ביתו של ויזנטל וגרמה נזק רב, ואיש לא נפגע.
+  - ציטוט: „In June 1982, a bomb exploded at the front door of his house causing a great deal of damage. Fortunately, no one was hurt.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 35 · confirmed
+- **c50** בגין הפיצוץ נעצרו נאו-נאצי גרמני וכמה נאו-נאצים אוסטרים, והגרמני, שנמצא המבצע העיקרי, נידון לחמש שנות מאסר.
+  - ציטוט: „One German and several Austrian neo-Nazis were arrested for the bombing. The German, who was found to be the main perpetrator, was sentenced to five years in prison.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 35 · confirmed
+- **c47** לפי אתר הסטורי, ויזנטל שרד מאסר בארבעה מחנות ריכוז ובצעדת מוות.
+  - ציטוט: „as he lived through imprisonment in four concentration camps and a death march“
+  - [History Hit / History.co.uk, Simon Wiesenthal: The Real Nazi Hunter](https://www.history.co.uk/articles/simon-wiesenthal-the-real-nazi-hunter) · שורה 13 · confirmed
+- **c48** לפי אנציקלופדיית אבסקו, ויזנטל שרד תריסר מחנות ריכוז והשמדה נאציים.
+  - ציטוט: „Wiesenthal, a survivor of a dozen Nazi concentration and death camps, became the leading independent Nazi hunter.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 10 · confirmed
+- **c24** לפי אנציקלופדיית אבסקו, ויזנטל זכה להכרה בינלאומית לראשונה על איתור אייכמן בבואנוס איירס.
+  - ציטוט: „Wiesenthal first gained international recognition for locating Eichmann in Buenos Aires, Argentina.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 20 · confirmed
+- **c23** לפי העיתון, מומחים אומרים שוויזנטל לא היה מכריע באיתור אייכמן, בניגוד לתפיסה הרווחת.
+  - ציטוט: „Despite the popular perception, experts say Wiesenthal was not instrumental in tracking down Eichmann.“
+  - [J. The Jewish News of Northern California, Wiesenthal obituary, 2005](https://jweekly.com/?p=52431) · שורה 280 · confirmed
+- **c39** לפי האנציקלופדיה, ויזנטל סייע להביא לדין כאחד עשר מאות פושעי מלחמה.
+  - ציטוט: „In total, Wiesenthal helped bring approximately eleven hundred war criminals to justice.“
+  - [Encyclopedia.com, Wiesenthal, Simon (1908–2005)](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wiesenthal-simon-1908-2005) · שורה 10 · confirmed
+- **c41** לפי מרכז ויזנטל, תיקי פושעי המלחמה של גרמניה כוללים יותר מ-90,000 שמות, רובם של אנשים שמעולם לא נשפטו.
+  - ציטוט: „Germany's war criminal files contain more than 90,000 names, most of them of people who have never been tried.“
+  - [Simon Wiesenthal Center, About Simon Wiesenthal](https://wiesenthal.org/about/about-simon-wiesenthal) · שורה 31 · confirmed
+- **c42** לפי אנציקלופדיית אבסקו, בתיקי פשעי המלחמה של ממשלת מערב גרמניה היו יותר מ-160,000 שמות, רובם לא נשפטו.
+  - ציטוט: „The West German government had more than 160,000 names in its war-crimes files, most of them never tried.“
+  - [EBSCO Research Starters, Simon Wiesenthal](https://ebsco.com/research-starters/biography/simon-wiesenthal) · שורה 32 · confirmed
+- **c900** לפי אתר החדשות JNS, התלייה נקבעה לחצות, התעכבה מעט, ולכן התקיימה כמה דקות אחרי חצות, ב-1 ביוני 1962.
+  - ציטוט: „The hanging, scheduled for midnight, was slightly delayed and thus took place a few minutes past midnight on 1 June 1962.“
+  - [JNS, The man behind the last days of Adolf Eichmann](https://www.jns.org/opinion/the-man-behind-the-last-days-of-adolf-eichmann/) · שורה 25 · confirmed
+- **c902** וכשנפטר בווינה בגיל 96 נטמן בהרצליה שבישראל.
+  - ציטוט: „Nazi-hunter Simon Wiesenthal was laid to rest in a Herzliya cemetery Friday.“
+  - [Ynetnews: Wiesenthal buried in Herzliya](https://www.ynetnews.com/article/3146211) · שורה 42 · confirmed
+- **c903** וכשנפטר בווינה בגיל 96 נטמן בהרצליה שבישראל.
+  - ציטוט: „Wiesenthal, 96, died Sept. 20 in his sleep at his home in Vienna.“
+  - [Ynetnews: Wiesenthal buried in Herzliya](https://www.jta.org/archive/simon-wiesenthal-was-buried-in-israel-dignitaries-from) · שורה 2 · confirmed
+- **c904** קבור: הרצליה
+  - ציטוט: „Nazi-hunter Simon Wiesenthal was laid to rest in a Herzliya cemetery Friday.“
+  - [Ynetnews: Wiesenthal buried in Herzliya](https://www.ynetnews.com/article/3146211) · שורה 42 · confirmed
+- **c909** הוא נפטר ב-20 בספטמבר 2005 בביתו בווינה, בגיל 96, ונטמן בהרצליה שבישראל.
+  - ציטוט: „Wiesenthal, 96, died Sept. 20 in his sleep at his home in Vienna.“
+  - [Ynetnews: Wiesenthal buried in Herzliya](https://www.jta.org/archive/simon-wiesenthal-was-buried-in-israel-dignitaries-from) · שורה 2 · confirmed
+- **c910** הוא נפטר ב-20 בספטמבר 2005 בביתו בווינה, בגיל 96, ונטמן בהרצליה שבישראל.
+  - ציטוט: „Wiesenthal was buried in Herzliya, Israel.“
+  - [Jewish Telegraphic Agency: Simon Wiesenthal was buried in Israel](https://www.ebsco.com/research-starters/biography/simon-wiesenthal/) · שורה 30 · confirmed
+- **c911** ויזנטל ניהל מחלוקת משפטית עם הקנצלר האוסטרי קרייסקי.
+  - ציטוט: „Wisenthal sued Kreisky, who subsequently had to retract his allegation.“
+  - [Haus der Geschichte Österreich: Kreisky-Peter-Wiesenthal affair](https://hdgoe.at/kreisky_peter_wiesenthal_affair) · שורה 3 · confirmed
+
+## מקורות (12)
+
+- **src2** Simon Wiesenthal Center, About Simon Wiesenthal · organisation · https://wiesenthal.org/about/about-simon-wiesenthal
+- **src3** EBSCO Research Starters, Simon Wiesenthal · reference · https://ebsco.com/research-starters/biography/simon-wiesenthal
+- **src4** ערוץ 7, כתבה על ויזנטל · press · https://www.inn.co.il/news/49425
+- **src5** History Hit / History.co.uk, Simon Wiesenthal: The Real Nazi Hunter · press · https://www.history.co.uk/articles/simon-wiesenthal-the-real-nazi-hunter
+- **src6** J. The Jewish News of Northern California, Wiesenthal obituary, 2005 · press · https://jweekly.com/?p=52431
+- **src7** Encyclopedia.com, Wiesenthal, Simon (1908–2005) · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wiesenthal-simon-1908-2005
+- **src8** JTA archive, Wiesenthal issues worldwide appeal to help save documentation center in Vienna · press · https://www.jta.org/archive/wiesenthal-issues-worldwide-appeal-to-help-save-documentation-center-in-vienna
+- **src9** JNS, The man behind the last days of Adolf Eichmann · press · https://www.jns.org/opinion/the-man-behind-the-last-days-of-adolf-eichmann/
+- **src10** Ynetnews: Wiesenthal buried in Herzliya · press · https://www.ynetnews.com/article/3146211
+- **src11** Ynetnews: Wiesenthal buried in Herzliya · press · https://www.jta.org/archive/simon-wiesenthal-was-buried-in-israel-dignitaries-from
+- **src12** Jewish Telegraphic Agency: Simon Wiesenthal was buried in Israel · press · https://www.ebsco.com/research-starters/biography/simon-wiesenthal/
+- **src13** Haus der Geschichte Österreich: Kreisky-Peter-Wiesenthal affair · organisation · https://hdgoe.at/kreisky_peter_wiesenthal_affair
+
+## תמונות (44)
+
+- **m1** דיוקן שחור-לבן של שמעון ויזנטל בגיל מבוגר, בחליפה וקשור עניבה, בכנס של CIDI באמסטרדם באוקטובר 1982.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_%281982%29.jpg · Wikimedia Commons · קרדיט: Rob Bogaerts for Anefo · רישיון: CC BY-SA 3.0
+- **m3** דיוקן ישן של שמעון ויזנטל בגיל צעיר יותר, עם שפם, חליפה ועניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_%281940-1945%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** ויזנטל, בכובע, עומד בין שני גברים בבית כנסת באמסטרדם. לפי התיאור, עם ברנט ג'אנר והסופר עמנואל ליטבינוף בעצרת הזדהות עם יהודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:V.l.n.r._Barnett_Janner_%28Brits_parlementslid%29%2C_Simon_Wiesenthal_%28joodse_mensenr%2C_Bestanddeelnr_923-4538.jpg · Wikimedia Commons · קרדיט: Fotograaf Onbekend / Anefo · רישיון: CC0
+- **m6** לוחית מתכת על גזע עץ, ועליה כתוב בגרמנית שוויזנטל נטע את העץ ב-1989 עם מינויו לחבר כבוד של האוניברסיטה לאמנויות שימושיות בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tree_planted_by_Simon_Wiesenthal_-_plaque.jpg · Wikimedia Commons · קרדיט: Herzi Pinki · רישיון: CC BY-SA 4.0
+- **m7** ויזנטל מחייך ולוחץ יד לדריס ון אחט בין מצלמות וצלמים, בסימפוזיון של CIDI באמסטרדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Van_Agt_begroet_dr._Simon_Wiesenthal%2C_Bestanddeelnr_932-3670.jpg · Wikimedia Commons · קרדיט: Rob Bogaerts for Anefo · רישיון: CC0
+- **m8** ויזנטל, ריכטר רוגהולט ולו דה יונג מחזיקים ספר על בן סיז'ס בהצגת הספר ב-19 באוקטובר 1988.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal%2C_Richter_Roegholt_en_Lou_de_Jong_%281988%29.jpg · Wikimedia Commons · קרדיט: Rob Croes for Anefo · רישיון: CC0
+- **m10** ויזנטל (במרכז) משוחח עם גברים במסדרון בית משפט בהאגן שבמערב גרמניה, במשפט סירט ברוינס.
+  - מקור: https://commons.wikimedia.org/wiki/File:In_het_gerechtsgebouw_Simon_Wiesenthal_%28midden%29_in_gesprek_met_de_officieren_van%2C_Bestanddeelnr_930-5159.jpg · Wikimedia Commons · קרדיט: Koen Suyk / Anefo · רישיון: CC0
+- **m11** ויזנטל עומד ומדבר ליד שולחן עם מיקרופונים בכנס עיתונאים באמסטרדם לרגל הספר "רוצחים בקרבנו", 1967.
+  - מקור: https://commons.wikimedia.org/wiki/File:Persconferentie_ir._Simon_Wiesenthal_in_Apollo-paviljoen_t.g.v._boek_Moordenaars%2C_Bestanddeelnr_920-1323.jpg · Wikimedia Commons · קרדיט: Pieter Jongerhuis / Anefo · רישיון: CC0
+- **m12** דוכן בירידי הבית ברחוב RAI באמסטרדם עם בולי הנצחה של אנה פרנק ושל שמעון ויזנטל, 20 באפריל 1979.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stands_met_herdenkingszegels_van_Anne_Frank_en_Simon_Wiesenthal%2C_Bestanddeelnr_930-2227.jpg · Wikimedia Commons · קרדיט: Fernando Pereira / Anefo · רישיון: CC0
+- **m13** ויזנטל יושב וחותם על ספרו "Zeilen der Hoop", וערימת ספרים לצדו, בבייקורף באמסטרדם, 27 במרץ 1973.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_signeert_zijn_boek_Zeilen_der_Hoop_in_Bijenkorf_te_Amsterdam%2C_Bestanddeelnr_926-3036.jpg · Wikimedia Commons · קרדיט: W. Punt for Anefo · רישיון: CC0
+- **m19** ויזנטל בכובע ובמעיל על מסלול שדה התעופה שיפהול, ליד זנב מטוס KLM, 12 במאי 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aankomst_dr._S._Wiesenthal_op_Schiphol%2C_dr._S._Wiesenthal_%28kop%29%2C_Bestanddeelnr_917-7625.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m20** ויזנטל, מעיל על זרועו, צועד באולם בשדה התעופה שיפהול עם מלווים, 12 במאי 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aankomst_dr._S._Wiesenthal_op_Schiphol%2C_dr._S._Wiesenthal_%28kop%29%2C_Bestanddeelnr_917-7626.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m21** ויזנטל בכובע ובמעיל ליד אוטובוס על מסלול שיפהול, 12 במאי 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aankomst_dr._S._Wiesenthal_op_Schiphol%2C_dr._S._Wiesenthal%2C_Bestanddeelnr_917-7623.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m22** ויזנטל מדבר ליד שולחן בשיפהול, ומאחוריו תצלום גדול של מטוסי KLM, 12 במאי 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aankomst_dr._S._Wiesenthal_op_Schiphol%2C_dr._S._Wiesenthal%2C_Bestanddeelnr_917-7624.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m24** ג'אנר מדבר ויזנטל לצדו, מול עיתונאים, באספת הזדהות עם יהודי רוסיה בבית הכנסת הפורטוגזי באמסטרדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Barnett_Janner_%28l%29_aan_het_woord_en_Simon_Wiesenthal_%28r%29_tijdens_persconferentie%2C_Bestanddeelnr_923-4541.jpg · Wikimedia Commons · קרדיט: Fotograaf Onbekend / Anefo · רישיון: CC0
+- **m25** בארנט ג'אנר (משמאל) וויזנטל, שניהם בכובעים, יושבים ליד שולחן באספת הזדהות באמסטרדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brits_parlementari%C3%ABr_Barnett_Janner_%28l%29_en_de_joodse_mensenrechtenactivist_Simon%2C_Bestanddeelnr_923-4540.jpg · Wikimedia Commons · קרדיט: Fotograaf Onbekend / Anefo · רישיון: CC0
+- **m26** ויזנטל יושב מאחורי מיקרופון, ידיו שלובות, בביקורו בהולנד, 21 באפריל 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_6_en_7_%28kop%29_Dr_Wiese%2C_Bestanddeelnr_915-0673.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m27** ויזנטל לוחץ יד לגבר על מסלול שדה התעופה בהולנד, 21 באפריל 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_Dr_Wiesenthal_bij_vli%2C_Bestanddeelnr_915-0672.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m28** ויזנטל מחייך ומסדיר את שרוולו ליד מיקרופון, בביקורו בהולנד, 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_hier_op_Schiphol_Neder%2C_Bestanddeelnr_915-0664.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m29** ויזנטל מדבר ליד שולחן, כפות ידיו צמודות, ולצדו גבר מרכיב משקפיים, 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_hier_op_Schiphol%2C_Bestanddeelnr_915-0665.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m30** ויזנטל צוחק ליד שולחן העיתונאים, ולצדו גבר רושם בפנקס, 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_hier_op_Schiphol%2C_Bestanddeelnr_915-0666.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m34** ויזנטל מדבר ומפשיט ידיים ליד מיקרופון על שולחן, בביקורו בהולנד, 1963.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Wiesenthal_in_Nederland_om_te_spreken_over_zijn_werk%2C_hier_op_Schiphol%2C_Bestanddeelnr_915-0670.jpg · Wikimedia Commons · קרדיט: Hugo van Gelderen / Anefo · רישיון: CC0
+- **m36** ויזנטל חותם על עותק של ספרו "רוצחים בקרבנו" בכנס עיתונאים באמסטרדם, 1967.
+  - מקור: https://commons.wikimedia.org/wiki/File:Persconferentie_ir._Simon_Wiesenthal_in_Apollo-paviljoen_t.g.v._boek_Moordenaars%2C_Bestanddeelnr_920-1324.jpg · Wikimedia Commons · קרדיט: Pieter Jongerhuis / Anefo · רישיון: CC0
+- **m9** ויזנטל עומד ומדבר בכנס עיתונאים באמסטרדם לרגל צאת ספרו "רוצחים בקרבנו", 2 במרץ 1967.
+  - מקור: https://commons.wikimedia.org/wiki/File:Persconferentie_ir._Simon_Wiesenthal_in_Apollo-paviljoe_t.g.v._boek_Moordenaars_%2C_Bestanddeelnr_920-1322.jpg · Wikimedia Commons · קרדיט: Pieter Jongerhuis / Anefo · רישיון: CC0
+- **m39** ויזנטל משוחח עם אורחים בקבלת פנים במלון הילטון באמסטרדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Receptie_t.g.v._Dies_Natalis_A%27dam_Universiteit_in_Hilton_Hotel_Amsterdam_._Rech%2C_Bestanddeelnr_923-1375.jpg · Wikimedia Commons · קרדיט: Rob Mieremet / Anefo · רישיון: CC0
+- **m40** העתק של משרדו של ויזנטל בווינה, בתצוגה במוזיאון הסובלנות בלוס אנג'לס: ספרים, ניירות ותעודות על הקיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Replica_of_the_Simon_Wiesenthal%27s_office_in_Vienna%2C_Museum_of_Tolerance.jpg · Wikimedia Commons · קרדיט: Alexis Doine · רישיון: CC0
+- **m41** ויזנטל יושב ליד שולחן עם פרחים מול קהל, באירוע ספרו בהולנד, 27 במרץ 1973.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_signeert_zijn_boek_Zeilen_der_Hoop_in_Bijenkorf_te_Amsterdam%2C_Bestanddeelnr_926-3035.jpg · Wikimedia Commons · קרדיט: W. Punt for Anefo · רישיון: CC0
+- **m42** ויזנטל מדבר בתנועות ידיים ליד מיקרופון, באירוע ספרו באמסטרדם, 27 במרץ 1973.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_signeert_zijn_boek_Zeilen_der_Hoop_in_Bijenkorf_te_Amsterdam%2C_Bestanddeelnr_926-3037.jpg · Wikimedia Commons · קרדיט: W. Punt for Anefo · רישיון: CC0
+- **m43** העץ שנטע ויזנטל ב-1989, עם מינויו לחבר כבוד באוניברסיטה לאמנויות שימושיות בווינה, ליד בניין הלבנים של האוניברסיטה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tree_planted_by_Simon_Wiesenthal.jpg · Wikimedia Commons · קרדיט: Herzi Pinki · רישיון: CC BY-SA 4.0
+- **m44** ויזנטל בגיל מבוגר במעיל צמר ליד מיקרופונים; לפי הארכיון, בהגעתו לשיפהול במרץ 1979.
+  - מקור: https://commons.wikimedia.org/wiki/File:Vliegvelden%2C_aankomsten%2C_portretten%2C_Bestanddeelnr_930-1515.jpg · Wikimedia Commons · קרדיט: Rob Croes for Anefo · רישיון: CC0
+- **m45** הרצאה של מכון ויזנטל לחקר השואה בווינה: דובר ליד דוכן וכרזה עם דיוקן ויזנטל מחזיק זכוכית מגדלת.
+  - מקור: https://commons.wikimedia.org/wiki/File:VWI_LectureMoses02.jpg · Wikimedia Commons · קרדיט: VWI Wiener Wiesenthal Institut für Holocaust-Studien · רישיון: CC BY-SA 3.0
+- **m46** מצבת קברו של שמעון ויזנטל בבית הקברות הישן בהרצליה, מכוסה באבנים וכוכבי דוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wiesenthal%27s_grave%2C_Herzliya.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 3.0
+- **m47** גשר ויזנטל בשכונת ניו-ווסט באמסטרדם, על תעלה בין בתי מגורים, 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:2020_Brug_790%2C_overzicht_%281%29.jpg · Wikimedia Commons · קרדיט: Ceescamel · רישיון: CC BY-SA 4.0
+- **m48** מבט צד על גשר ויזנטל באמסטרדם, מעקה בטון ומתכת מעל תעלה, 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:2020_Brug_790%2C_zijaanzicht.jpg · Wikimedia Commons · קרדיט: Ceescamel · רישיון: CC BY-SA 4.0
+- **m49** חתונת פאולינקה, בתו של ויזנטל, וג'רארד קרייסברג בבית הכנסת באוטרכט, 19 בדצמבר 1965; ויזנטל עומד מימין מתחת לחופה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5806.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m50** הכלה, החתן ואורחים יושבים ליד שולחן החופה בחתונת בתו של ויזנטל באוטרכט, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5807.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m51** ויזנטל (מימין) עומד ליד החופה בשעת הקראת הכתובה בחתונת בתו, אוטרכט, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5808.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m52** החתן עונד את הטבעת לכלה בחופה, בחתונת בתו של ויזנטל באוטרכט, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5809.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m53** הכלה, בתו של ויזנטל, צועדת בגשם בכניסה לבית הכנסת באוטרכט, תחת מטרייה, 19 בדצמבר 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5810.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m54** הכלה טועמת מהכוס מתחת לחופה, בחתונת בתו של ויזנטל באוטרכט, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5811.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m55** הכלה, החתן וקרובים עומדים מתחת לחופה ובידי הרב ספר, ויזנטל ביניהם, חתונה באוטרכט, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5812.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m56** הזוג הטרי צועד במעבר בית הכנסת בין האורחים, אוטרכט, 19 בדצמבר 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huwelijk_Paulinka_Wiesenthal_%28dochter_Simon_Wiesenthal_met_Gerard_Kreisberg_in_U%2C_Bestanddeelnr_918-5813.jpg · Wikimedia Commons · קרדיט: Joop van Bilsen for Anefo · רישיון: CC0
+- **m57** שלט מרכז ויזנטל לסובלנות בניו יורק, על קיר זכוכית כחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Simon_Wiesenthal_Tolerance_Center_NY.JPG · Wikimedia Commons · קרדיט: Alexisrael · רישיון: CC BY-SA 3.0
+- **m58** בניין מרכז שמעון ויזנטל בלוס אנג'לס, בניין הארי וג'נט וינברג, צילום פנורמי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harry_and_Jeanette_Weinberg_Building_%28Simon_Wiesenthal_Center%29%2C_Los_Angeles.JPG · Wikimedia Commons · קרדיט: Alexis Doine · רישיון: CC0
+
+## סרטונים (5)
+
+- **m14** סרטון של AP Archive מהלווייתו של ויזנטל בישראל בספטמבר 2005. · https://www.youtube.com/watch?v=rqwuKCb2x1Q · AP Archive
+- **m15** ראיון של AP Archive מווינה ב-1975 עם ויזנטל על המחלוקת הפומבית שלו עם הקנצלר קרייסקי. · https://www.youtube.com/watch?v=i_aj_XsY0yA · AP Archive
+- **m16** קטע של מרכז שמעון ויזנטל שבו ויזנטל מסביר כיצד משפטי נירנברג עיצבו את שליחות חייו. · https://www.youtube.com/watch?v=3ucuHYjZtbM · Simon Wiesenthal Center
+- **m17** ראיון מ-1980 של התוכנית "The Fifth Estate" עם ויזנטל בווינה. · https://www.youtube.com/watch?v=7_cA4jnrX9c · the fifth estate
+- **m18** ראיון עם ויזנטל משנת 1990, בשידור של PBS. · https://www.youtube.com/watch?v=I0NMbTunpeA · Newz Reels
+
+## מחלוקות (6)
+
+- בכמה מחנות היה ויזנטל?
+  - לפי אתר הסטורי, הוא שרד מאסר בארבעה מחנות ריכוז ובצעדת מוות ‹c47›
+  - לפי אנציקלופדיית אבסקו, הוא שרד תריסר מחנות ריכוז והשמדה ‹c48›
+- באיזו שנה התאחד ויזנטל עם אשתו?
+  - לפי מרכז ויזנטל, בסוף 1945 ‹c43›
+  - לפי אתר הסטורי, ב-1947 ‹c44›
+- באיזו שנה נולדה בתו פאולינה?
+  - לפי מרכז ויזנטל, ב-1946 ‹c45›
+  - לפי אנציקלופדיית אבסקו, ב-1947 ‹c46›
+- היכן נלכד אייכמן?
+  - לפי האנציקלופדיה, בברזיל ב-1960 ‹c21›
+  - לפי מרכז ויזנטל, בבואנוס איירס ‹c22›
+- מה היה חלקו של ויזנטל באיתור אייכמן?
+  - לפי אנציקלופדיית אבסקו, ויזנטל זכה להכרה בינלאומית לראשונה בזכות איתור אייכמן בבואנוס איירס ‹c24›
+  - לפי העיתון, מומחים אומרים שוויזנטל לא היה מכריע באיתור אייכמן, בניגוד לתפיסה הרווחת ‹c23›
+- כמה שמות היו בתיקי פושעי המלחמה בגרמניה?
+  - לפי מרכז ויזנטל, יותר מ-90,000 שמות, רובם של אנשים שמעולם לא נשפטו ‹c41›
+  - לפי אנציקלופדיית אבסקו, בתיקים של ממשלת מערב גרמניה היו יותר מ-160,000 שמות, רובם לא נשפטו ‹c42›
+
+## מה לא נמצא
+
+- ב-1954 נסגר המשרד בלינץ ותיקיו נמסרו לארכיון יד ושם בישראל, מלבד תיק אחד – התיק של אדולף אייכמן.
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/december-31-simon-wiesenthal
+- המקור לא נפתח בהורדה: https://www.wikipedia.org/wiki/Jewish_Documentation_Center
+- מחלוקת שנרשמה במחקר: חלקו של ויזנטל בלכידת אייכמן: ויזנטל טען לתרומה משמעותית, ואיסר הראל, ראש המוסד דאז, טען שלא היה לו חלק במבצע
+- מחלוקת שנרשמה במחקר: מספר הפושעים שהובאו לדין: ויזנטל טען ליותר מ-1,100 (1971), מקורות אחרים מדברים על 'יותר מ-1,000 שאותרו', וזה אינו זהה להרשעה
+- מחלוקת שנרשמה במחקר: שנת הקמת מרכז התיעוד: לינץ 1947 (נסגר ב-1954), ווינה 1961
+- מחלוקת שנרשמה במחקר: מיקום אייכמן: ארגנטינה ברוב המקורות; Encyclopedia.com כותב ברזיל, וכנראה טועה

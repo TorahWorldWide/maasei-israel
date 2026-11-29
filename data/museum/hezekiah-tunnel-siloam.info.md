@@ -1,0 +1,290 @@
+# דף מידע: חזקיהו מלך יהודה וחוצביו חצבו בסלע נקבה והביאו מים אל ירושלים
+
+`hezekiah-tunnel-siloam` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (63)
+
+- **c11** לפי החוקרים, התיארוך בפחמן-14 ובאורניום-תוריום תומך בעדויות ההיסטוריות והאפיגרפיות המייחסות את ההתקדמות ההנדסית בחציבת מנהרות למלך יהודה חזקיהו.
+  - ציטוט: „both corroborating the historic and epigraphic evidence ascribing the engineering advance in tunneling techniques to the Judahite King Hezekiah“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c14** לפי Science News, חזקיהו מלך באזור בשנים 727–698 לפנה"ס.
+  - ציטוט: „King Hezekiah, who ruled in the area from 727 B.C. to 698 B.C.“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 10 · confirmed
+- **c32** לפי ההודעה, מפעל החציבה המורכב ביוזמת חזקיהו הביא מים אל ירושלים והגן על המשאב הזה בעת המצור האשורי ב-701 לפנה"ס בהנהגת סנחריב.
+  - ציטוט: „The complicated tunneling project initiated by King Hezekiah brought water into the city of Jerusalem, protecting this valuable resource during the siege in 701 B.C.E. by the Assyrians, under their King Sancherib.“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 4 · confirmed
+- **c33** לפי ההודעה, הנקבה באורך חצי קילומטר נחצבה בלי פירי ביניים, חידוש הנדסי בזמנו.
+  - ציטוט: „The half-kilometer long tunnel was constructed without using intermediate shafts, an engineering innovation for its day.“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 5 · confirmed
+- **c29** לפי הודעת העיתונות, המחקר נערך על ידי ד"ר עמוס פרומקין מהאוניברסיטה העברית, ד"ר אריה שמרון מהסקר הגאולוגי הישראלי וד"ר ג'ף רוזנבאום מאוניברסיטת רדינג באנגליה.
+  - ציטוט: „The research was conducted by Dr. Amos Frumkin of the Geography Department at the Hebrew University of Jerusalem, Dr. Aryeh Shimron of the Israel Geological Survey, and Dr. Jeff Rosenbaum of Reading University in England.“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 1 · confirmed
+- **c42** לפי BAR, פרומקין, שמרון מהסקר הגאולוגי של ישראל ורוזנבאום מאוניברסיטת רדינג פרסמו את ממצאיהם בגיליון 11 בספטמבר 2003 של Nature.
+  - ציטוט: „Aryeh Shimron, of the Geological Survey of Israel, and Jeff Rosenbaum, of Reading University, in England, published their findings in the September 11, 2003 issue of the science journal“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · שורה 10 · confirmed
+- **c12** לפי Science News ב-2003, מחקר תיארוך חדש בפחמן-14 מצא שנקבת השילוח, שהובילה מים מהמעיין אל ירושלים העתיקה, נבנתה ככל הנראה סביב 700 לפנה"ס.
+  - ציטוט: „The Siloam Tunnel, a shaft that carried water into ancient Jerusalem from a nearby spring, was probably constructed around 700 B.C., a new radiocarbon-dating study finds.“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 10 · confirmed
+- **c13** לפי Science News, הממצא מחזק את אמינות פסוקי התנ"ך המייחסים את בניית הנקבה למלך חזקיהו.
+  - ציטוט: „That finding bolsters the credibility of Old Testament verses that credit the tunnel“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 10 · confirmed
+- **c38** לפי BAR, הנקבה מתפתלת כשליש מייל דרומה ממעיין הגיחון אל בריכת השילוח.
+  - ציטוט: „snakes its way for about a third of a mile south from the Gihon Spring to the Siloam pool“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · שורה 7 · confirmed
+- **c20** לפי Physics World, עמוס פרומקין מהאוניברסיטה העברית בירושלים ועמיתיו מהסקר הגאולוגי הישראלי ומאוניברסיטת רדינג חישבו שהנקבה נבנתה בסביבות 700 לפנה"ס.
+  - ציטוט: „Amos Frumkin at the Hebrew University of Jerusalem and colleagues at the Geological Survey of Israel and Reading University calculate that the tunnel was built in about 700 BC“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 1 · confirmed
+- **c52** לפי מאמרו של אשר גרוסברג, בימי הבית הראשון שני מפעלי מים הובילו את מי מעיין הגיחון אל הבריכה שבקצה העמק המרכזי של ירושלים.
+  - ציטוט: „שני מפעלי מים הובילו בימי הבית הראשון את מי מעיין הגיחון אל הבריכה שבקצה העמק“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 6 · confirmed
+- **c56** בדברי הימים ב' מתואר שחזקיהו ראה שסנחריב בא ופניו למלחמה על ירושלים.
+  - ציטוט: „וירא יחזקיהו כי בא סנחריב ופניו למלחמה על ירושלם“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 12 · confirmed
+- **c57** לפי גרוסברג, הדעה הרווחת, שכמעט אין עליה עוררין, מייחסת את התיאור בדברי הימים לחציבת נקבת השילוח.
+  - ציטוט: „הדעה הרווחת, שכמעט ואין עליה עוררין, מייחסת תיאור זה לחציבת נקבת השילוח על ידי“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 14 · confirmed
+- **c37** לפי BAR, הממצאים תומכים בתיאור במלכים ב' על חזקיהו (727–697 לפנה"ס).
+  - ציטוט: „Their findings support the account in 2 Kings 20-20 that describes how King Hezekiah (727–697 B.C.)“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · שורה 7 · confirmed
+- **c34** לפי ההודעה, שיטה פשוטה יותר, ששימשה אלפי שנים, התבססה על חציבת פירים אנכיים מפני השטח.
+  - ציטוט: „A simpler method, used for thousands of years, was based on excavating vertical shafts from the surface.“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 5 · confirmed
+- **c4** לפי המאמר, נקבת השילוח היא אחת מהמנהרות העתיקות הארוכות ביותר שנחצבו ללא פירי ביניים, ולכן תיארוכה הוא מפתח לקביעת היכן ומתי נעשה פריצת הדרך הטכנולוגית הזו.
+  - ציטוט: „Being one of the longest ancient water tunnels lacking intermediate shafts, dating the Siloam Tunnel is a key to determining where and when this technological breakthrough took place.“
+  - [אוניברסיטת העברית, רישום מחקר: Radiometric Dating of the Siloam Tunnel](https://cris.huji.ac.il/en/publications/radiometric-dating-of-the-siloam-tunnel-jerusalem/) · שורה 9 · confirmed
+- **c7** לפי החוקרים, הנקבה מצביעה על התקדמות טכנולוגית בשיטות פילוס שהייתה חיונית לחציבת מנהרה ארוכה כל כך ללא פירי ביניים.
+  - ציטוט: „ST pinpoints the technological advance in leveling techniques that was essential for the construction of such a long tunnel without intermediate shafts.“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c6** לפי החוקרים, מאפיינים גאולוגיים, מבניים וכימיים מראים שהנקבה היא פרויקט הנדסי אותנטי, ללא נקיק טבעי קיים שהיה יכול להנחות את החוצבים.
+  - ציטוט: „it is an authentic engineering project, without any pre-existing natural conduit that could have guided its excavators“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c53** לפי גרוסברג, אורכה של נקבת השילוח גדול פי שלושה בקירוב מזה של החלק הדרומי של תעלת השילוח, ונפח החציבה שלה גדול פי שישה בקירוב.
+  - ציטוט: „אורכה של נקבת השילוח גדול פי שלושה, בקירוב, מזה של החלק הדרומי של תעלת השילוח ונפח החציבה שלה גדול פי שישה בקירוב“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 6 · confirmed
+- **c8** לפי החוקרים, התוואי המפותל של הנקבה והמפגש האחרון של שני צוותי החציבה קשורים בשינויים מתמשכים בתוכנית כדי לאפשר תקשורת אקוסטית בין החוצבים לצוותים שעל פני השטח.
+  - ציטוט: „the circuitous route of ST and the final meeting of the two excavating teams are associated with continuous modifications of the plan to allow acoustic communication between hewers and the surface teams“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c9** לפי החוקרים, טיח הידראולי נמרח לאורך כל הנקבה כדי לאטום חללים שנוצרו מהמסה ומתהליכים טקטוניים.
+  - ציטוט: „Hydraulic plaster was applied throughout the tunnel in order to seal voids of dissolution and tectonic origin.“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c39** לפי BAR, כתובת עתיקה בת כ-100 מילים שהתגלתה ב-1880 מתארת את בניית הנקבה.
+  - ציטוט: „An ancient 100-word inscription discovered in 1880 describes the construction of the tunnel“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · שורה 8 · confirmed
+- **c31** לפי ההודעה, ההנחה שחזקיהו בנה את הנקבה נשענה עד אז על הטקסט המקראי ועל כתובת השילוח, השמורה במוזיאון באיסטנבול, אך הכתובת אינה אומרת מי בנה את הנקבה.
+  - ציטוט: „the characteristics of the Siloam inscription (located in a museum in Istanbul), although the inscription does not say who constructed the tunnel“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 4 · confirmed
+- **c59** לפי גרוסברג, כתובת השילוח אינה מזכירה אף מלך מיהודה ואין בה מידע על הרקע לחציבה.
+  - ציטוט: „שכן אין היא מזכירה את שמו של אף לא אחד ממלכי יהודה ואין בה מידע על“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 14 · confirmed
+- **c54** לפי גרוסברג, חציבת נקבת השילוח, מפעל גדול ומורכב שהשלמתו דרשה כמה שנים, החלה עוד לפני מצור סנחריב.
+  - ציטוט: „חציבת נקבת השילוח, שהיא מפעל מים גדול ומורכב אשר להשלמתו נדרשו כמה שנים, החלה עוד לפני מצור סנחריב“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 6 · confirmed
+- **c55** לפי גרוסברג, לאחר מפלת סנחריב החליט חזקיהו להשלים את חציבת נקבת השילוח, ככל הנראה כי היא הייתה בשלב מתקדם של העבודה.
+  - ציטוט: „לאחר מפלת סנחריב החליט חזקיהו להשלים את חציבת נקבת השילוח, ככל הנראה בגלל המצאה בשלב מתקדם של העבודה“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 10 · confirmed
+- **c35** לפי ההודעה, נקבת השילוח היא אחד המבנים העתיקים ביותר שעדיין בשימוש עד היום.
+  - ציטוט: „The Siloam Tunnel is one of the oldest structures in use up to the present day.“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · שורה 5 · confirmed
+- **c5** לפי מאמר ב-Journal of Archaeological Science (2006), נקבת השילוח היא המבנה המקראי המזוהה ביותר שאפשר להיכנס אליו כיום.
+  - ציטוט: „The Siloam Tunnel (ST) is the best-identified biblical structure that can be entered today.“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c17** לפי Science News, צוות בראשות הגאולוג עמוס פרומקין מהאוניברסיטה העברית בירושלים נכנס לוויכוח על תאריך הנקבה.
+  - ציטוט: „Into this dispute stepped a team led by geologist Amos Frumkin of the Hebrew University of Jerusalem.“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 14 · confirmed
+- **c28** פרומקין אמר שעד אז ההנחה שהנקבה מימי חזקיהו נשענה רק על הטקסט המקראי ועל הכתובת שנמצאה בנקבה עצמה.
+  - ציטוט: „Until now this presumption was based only on the biblical text and on the inscription found on the tunnel itself.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 8 · confirmed
+- **c10** חומר אורגני שנלכד בטעות בטיח תוארך בפחמן-14.
+  - ציטוט: „Organic material accidentally entrapped in the plaster was carbon 14 dated“
+  - [Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006](https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/) · שורה 8 · confirmed
+- **c18** לפי Science News, אישור התרחיש המקראי נשען על תיארוך פחמן-14 של שברי עץ וצמחים שנמצאו בטיח שבו ציפו הבונים המקוריים את הנקבה.
+  - ציטוט: „radiocarbon dating of bits of wood and plants found in plaster that the original builders had used to coat the tunnel“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 14 · confirmed
+- **c21** לפי Physics World, החוקרים מדדו דגימות של צמחים ועץ שנמצאו בטיח שציפה את הנקבה.
+  - ציטוט: „the researchers measured samples of plants and wood contained within the plaster that lined the tunnel“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 3 · confirmed
+- **c23** לפי Physics World, מדידות הפחמן בטיח נעשו באמצעות ספקטרומטר מסות מאיץ באוניברסיטת אוקספורד.
+  - ציטוט: „Frumkin and colleagues measured the relative masses of the carbon isotopes within the plaster using an accelerator mass spectrometer at Oxford University.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 4 · confirmed
+- **c22** לפי Physics World, המדידות באמצעות מאיץ מסות באוניברסיטת אוקספורד העלו שהחומר בטיח מתוארך לתקופה שבין כ-800 ל-510 לפנה"ס.
+  - ציטוט: „They calculated that the material in the plaster dates from between about 800 to 510 BC.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 4 · confirmed
+- **c24** לפי Physics World, תיארוך אורניום-תוריום של נטיפים מתקרת הנקבה נעשה באוניברסיטה הפתוחה בבריטניה.
+  - ציטוט: „They used uranium-thorium dating by thermal ionization mass spectrometery at the Open University in the UK.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 5 · confirmed
+- **c25** לפי Physics World, החוקרים מצאו שהנטיפים בני יותר מ-2300 שנה.
+  - ציטוט: „Frumkin and colleagues found that the stalactites were more than 2300 years old.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 7 · confirmed
+- **c19** לפי Science News, מדידות אורניום-תוריום בנטיפים מצביעות על כך שהמעבר נבנה לפני 300 לפנה"ס, כפי שדיווחו המדענים ב-Nature ב-11 בספטמבר.
+  - ציטוט: „which indicate that the passage was built before 300 B.C., the scientists report in the Sept. 11 Nature.“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 14 · confirmed
+- **c27** פרומקין אמר ל-PhysicsWeb שזו הפעם הראשונה שמבנה המוזכר בתנ"ך תוארך רדיומטרית.
+  - ציטוט: „This is the first time a structure mentioned in the Bible has been radiometrically dated“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 8 · confirmed
+- **c2** לפי תקציר המאמר, עד אז לא תוארך רדיומטרית אף מבנה מקראי מזוהה היטב.
+  - ציטוט: „Because of these problems, no well-identified Biblical structure has been radiometrically dated until now.“
+  - [אוניברסיטת העברית, רישום מחקר: Radiometric Dating of the Siloam Tunnel](https://cris.huji.ac.il/en/publications/radiometric-dating-of-the-siloam-tunnel-jerusalem/) · שורה 9 · confirmed
+- **c15** לפי Science News, חלק מהחוקרים קיבלו את התיאור המקראי על בניית הנקבה, ואחרים טענו אחרת.
+  - ציטוט: „Some scholars had accepted the biblical account, whereas others had argued that inscriptions at the Siloam Tunnel“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 11 · confirmed
+- **c16** לפי Science News, חוקרים שהתנגדו לתיארוך המקראי טענו שהכתובות ביציאת הנקבה מצביעות על תאריך חציבה בין 200 ל-100 לפנה"ס.
+  - ציטוט: „indicated an excavation date between 200 B.C. and 100 B.C.“
+  - [Science News, 2003](https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date) · שורה 11 · confirmed
+- **c40** לפי BAR, חלק מהחוקרים טענו שהכתובת מהמאה השנייה לפנה"ס, טענה שרוב החוקרים דחו בתוקף.
+  - ציטוט: „Some scholars have argued that the Siloam Tunnel inscription dated to the second century B.C., a claim roundly disputed by most scholars.“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · שורה 8 · confirmed
+- **c3** לפי המאמר, תיארוך הנקבה מפריך טענה שלפיה היא נבנתה במאה השנייה לפנה"ס.
+  - ציטוט: „Siloam Tunnel dating also refutes a claim that the tunnel was constructed in the second century BC.“
+  - [אוניברסיטת העברית, רישום מחקר: Radiometric Dating of the Siloam Tunnel](https://cris.huji.ac.il/en/publications/radiometric-dating-of-the-siloam-tunnel-jerusalem/) · שורה 9 · confirmed
+- **c26** לפי Physics World, החוקרים הסיקו שהנקבה לא נבנתה מאוחר כמו המאה ה-2 לפנה"ס, כפי שמאמינים חלק מהארכיאולוגים.
+  - ציטוט: „They therefore conclude that the tunnel could not have been built as late as the 2nd century BC, as some archaeologists believe.“
+  - [Physics World, 2003](https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/) · שורה 7 · confirmed
+- **c1** במאמר ב-Nature דווח על תיארוך פחמן-14 ואורניום-תוריום של נקבת השילוח, שהוכיח לדברי המחברים כי היא מתקופת הברזל ב', והם הסיקו שהטקסט המקראי הוא תיעוד היסטורי מדויק של בניית הנקבה.
+  - ציטוט: „Here we report radiocarbon and U-Th dating of the Siloam Tunnel, proving its Iron Age II date; we conclude that the Biblical text presents an accurate historic record of the Siloam Tunnel's construction.“
+  - [אוניברסיטת העברית, רישום מחקר: Radiometric Dating of the Siloam Tunnel](https://cris.huji.ac.il/en/publications/radiometric-dating-of-the-siloam-tunnel-jerusalem/) · שורה 9 · confirmed
+- **c58** לפי גרוסברג, התיארוך הרדיומטרי של חתיכות עץ וצמחים מהטיח של הנקבה אינו מאפשר להכריע בין הדעות השונות על מועד חציבתה.
+  - ציטוט: „אינו מאפשר להכריע בין הדעות השונות, 2003 חתיכות עץ וצמחים שנמצאו בטיח של נקבת השילוח“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 14 · confirmed
+- **c60** לפי גרוסברג, יש חוקרים (סנה, ויינברגר ושלו) המשייכים את נקבת השילוח למנשה ולא לחזקיהו.
+  - ציטוט: „שמשייכים את נקבת השילוח למנשה, ומאמרם של רייך ושוקרון“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · שורה 14 · confirmed
+- **c43** לפי מקור ראשון, פרופ' גרשון גליל מאוניברסיטת חיפה טוען שהוא ועמיתו אלי שוקרון גילו בנקבת השילוח ובסביבתה חמש כתובות נוספות.
+  - ציטוט: „כי הוא ועמיתו הארכיאולוג אלי שוקרון גילו בנקבת השילוח ובסביבתה חמש כתובות נוספות“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 1 · confirmed
+- **c44** לפי מקור ראשון, לטענת גליל הכתובות החדשות נוקבות בתאריך השלמת הנקבה: שנת 17 לחזקיהו, היא שנת 709 לפנה"ס.
+  - ציטוט: „בשנת 17 לחזקיהו, היא שנת 709 לפני הספירה“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 1 · confirmed
+- **c45** לדברי גליל, אחת הכתובות נחקקה בסלע מימין לכניסה לתעלה מספר 4 בחדר העגול בבריכה הכנענית הסמוכה למעיין הגיחון.
+  - ציטוט: „נחקקה בסלע מימין לכניסה לתעלה מספר 4 בחדר העגול, המצוי בבריכה הכנענית הסמוכה למעיין הגיחון“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 8 · confirmed
+- **c46** לפי גליל, את מסגרת הכתובת איתר האב וינסאן ב-1909, אך הוא סבר שאין שם כתובת אלא רק מסגרת.
+  - ציטוט: „את המסגרת של הכתובת איתר אומנם בשנת 1909 האב וינסאן, אך הוא סבר שאין שם כתובת אלא רק מסגרת“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 8 · confirmed
+- **c48** גליל טוען שבבדיקת כתובת השילוח המקורית שבאיסטנבול התברר שרשומות עליה עוד שתי שורות.
+  - ציטוט: „מתברר שעל האבן המצויה באיסטנבול רשומות עוד שתי שורות“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 12 · confirmed
+- **c47** גליל טוען שהכתובות מסייעות לטענה שספר מלכים מבוסס על כרוניקות וכתובות מלכותיות.
+  - ציטוט: „הוא הוסיף והסביר שהכתובות מסייעות לטענה שהכתוב בספר מלכים מבוסס על טקסטים שמקורם בכרוניקות ובכתובות מלכותיות“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 9 · confirmed
+- **c49** לפי מקור ראשון, בחוגים אקדמיים מקבלים את הפרסום של גליל בפקפוק מסוים.
+  - ציטוט: „אלא שבחוגים האקדמיים העוסקים בעניין מקבלים את הפרסום השבוע בפקפוק מסוים“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 16 · confirmed
+- **c50** הארכיאולוג גבי ברקאי הגיב לפרסום של גליל ושוקרון שלא ראה דבר שישכנע אותו שהדבר נכון.
+  - ציטוט: „לא ראיתי עוד שום דבר שישכנע אותי שזה נכון“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 18 · confirmed
+- **c51** ברקאי אמר שצריך לחכות לפרסום מדעי ולתמונות טובות יותר שיבהירו מה קיים שם.
+  - ציטוט: „צריך לחכות לפרסום מדעי ולתמונות טובות יותר שיבהירו מה קיים שם“
+  - [מקור ראשון, סערה סביב תגלית הכתובות בשילוח](https://www.makorrishon.co.il/news/554699/) · שורה 18 · confirmed
+- **c-aud-20261128-1** לפי גרוסברג, הדעה הרווחת, שכמעט אין עליה עוררין, מייחסת לחציבת נקבת השילוח את התיאור שבסוף פרק לב בדברי הימים, על סתימת מוצא מימי גיחון העליון.
+  - ציטוט: „בתיאור שבסוף פרק לב בספר דברי הימים נזכר מעיין הגיחון“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ההודעה לעיתונות על המחקר: הנקבה הביאה מים לירושלים והגנה עליהם בעת המצור האשורי ב-701 לפנה"ס
+  - ציטוט: „The complicated tunneling project initiated by King Hezekiah brought water into the city of Jerusalem“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** גרוסברג: בעת פלישת סנחריב ב-701 המפעל טרם הושלם, וחזקיהו השלים אותו רק אחרי מפלת סנחריב
+  - ציטוט: „לאחר מפלת סנחריב החליט חזקיהו להשלים את חציבת נקבת השילוח“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** לפי BAR, כתובת עתיקה שהתגלתה ב-1880 מתארת את בניית הנקבה.
+  - ציטוט: „discovered in 1880 describes the construction of the tunnel“
+  - [Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://cojs.org/?p=7747) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ההודעה לעיתונות על המחקר: הנקבה הביאה מים לירושלים והגנה עליהם בעת המצור האשורי ב-701 לפנה"ס
+  - ציטוט: „The complicated tunneling project initiated by King Hezekiah brought water into the city of Jerusalem“
+  - [EurekAlert, הודעה לעיתונות על מחקר Nature](https://www.eurekalert.org/news-releases/542305) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** גרוסברג: בעת פלישת סנחריב ב-701 המפעל טרם הושלם, וחזקיהו השלים אותו רק אחרי מפלת סנחריב
+  - ציטוט: „לאחר מפלת סנחריב החליט חזקיהו להשלים את חציבת נקבת השילוח“
+  - [דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח)](https://daat.ac.il/daat/tanach/grosberg1.pdf) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** Frumkin & Shimron, Journal of Archaeological Science 33(2), 2006 · official · https://cris.huji.ac.il/en/publications/tunnel-engineering-in-the-iron-age-geoarchaeology-of-the-siloam-t/
+- **src2** Science News, 2003 · press · https://www.sciencenews.org/article/ancient-tunnel-keeps-biblical-date
+- **src3** EurekAlert, הודעה לעיתונות על מחקר Nature · press · https://www.eurekalert.org/news-releases/542305
+- **src4** Center for Online Judaic Studies, נקבת השילוח (נמצא בחיפוש, לא נפתח) · reference · https://cojs.org/?p=7747
+- **src5** Physics World, 2003 · press · https://physicsworld.com/a/carbon-dating-confirms-origins-of-biblical-tunnel/
+- **src6** דעת, מאמר על נקבת השילוח (נמצא בחיפוש, לא נפתח) · press · https://daat.ac.il/daat/tanach/grosberg1.pdf
+- **src7** אוניברסיטת העברית, רישום מחקר: Radiometric Dating of the Siloam Tunnel · official · https://cris.huji.ac.il/en/publications/radiometric-dating-of-the-siloam-tunnel-jerusalem/
+- **src8** מקור ראשון, סערה סביב תגלית הכתובות בשילוח · press · https://www.makorrishon.co.il/news/554699/
+
+## תמונות (14)
+
+- **m1** תעלה צרה חצובה בסלע, ובה זורמים מים צלולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hezekiah%27s_Tunnel_enlightened.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m2** תעלת המים בנקבת חזקיהו בעיר דוד; בפינה השמאלית מציץ ילד לעבר המצלמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Inquisitive_little_face_in_Hezekiah%27s_Tunnel.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m3** מעבר צר וחשוך בין קירות סלע, ובתחתיתו תעלה חצובה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tunnel_of_Hezekiah_III.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m4** מעבר צר וחשוך בנקבה, ובקצהו אדם לצד מקור אור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hezekiah%27s_tunnel_IV.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m5** תעלה צרה בין קירות סלע בנקבת חזקיהו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hezekiah%27s_Tunnel_III.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m6** תעלה חצובה בסלע, ובקצהּ דמות אדם קטנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Exploring_Hezekiah%27s_tunnel.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m7** אור פנס בתוך הנקבה, ומים בתחתית התעלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flashlight_%28torch%29_in_Hezekiah%27s_Tunnel.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m8** תעלה צרה בין קירות סלע בנקבת חזקיהו בעיר דוד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Conduit_of_water_in_Hezekiah%27s_tunnel.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m9** מנהרה צרה וארוכה חצובה בסלע, ובתחתיתה מים רדודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Siloam50.jpg · Wikimedia Commons · קרדיט: Tamar Hayardeni תמר הירדני · רישיון: CC BY 3.0
+- **m10** מבקרים יורדים במדרגות אל פתח הנקבה, ולידו שלט בעברית ובאנגלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Descending_into_Hezekiah%27s_Tunnel-A_%283782602481%29.jpg · Wikimedia Commons · קרדיט: Ian Scott · רישיון: CC BY-SA 2.0
+- **m11** מעבר צר וחשוך בתוך הנקבה, ובתחתיתו מים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Inside_Hezekiah%27s_Tunnel_%283783435234%29.jpg · Wikimedia Commons · קרדיט: Ian Scott · רישיון: CC BY-SA 2.0
+- **m12** שחזור של כתובת השילוח בכתב עברי עתיק, מותקן על קיר הסלע ליד שלט הסבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hezekiah%27s_Tunnel_Inscription_%283782637039%29.jpg · Wikimedia Commons · קרדיט: Ian Scott · רישיון: CC BY-SA 2.0
+- **m13** אדם הולך בתוך המנהרה הצרה החצובה בסלע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Inside_Hezekiah%27s_Tunnel-A_%283782613123%29.jpg · Wikimedia Commons · קרדיט: Ian Scott · רישיון: CC BY-SA 2.0
+- **m14** מבקרים יורדים במדרגות אל פתח הנקבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Descending_into_Hezekiah%27s_Tunnel_%283782607519%29.jpg · Wikimedia Commons · קרדיט: Ian Scott · רישיון: CC BY-SA 2.0
+
+## סרטונים (5)
+
+- **m15** סרט של עיר דוד על עצמה, המציג את הנקבה כפתרון לבעיית המים של חזקיהו לקראת המרד באשור. · https://www.youtube.com/watch?v=ZlI9wy1Z3Ag · City of David
+- **m16** סרט הדמיה של מכון מגלי"ם על חציבת נקבת השילוח בידי חזקיהו. · https://www.youtube.com/watch?v=N934EHB6HUU · Restoration Down Under
+- **m17** שחר שילה מעיר דוד מציג בקצרה את סיפורה של נקבת השילוח. · https://www.youtube.com/watch?v=zRX3awwOmV8 · AllAboutJerusalem
+- **m18** כתבת All Israel News סוקרת את נקבת חזקיהו כפלא הנדסי בן 2,700 שנה בעיר דוד. · https://www.youtube.com/watch?v=xLBrR170IDA · All Israel News
+- **m19** סרט של מכון ארמסטרונג לארכיאולוגיה מקראית על השלמת הנקבה בידי חזקיהו מול איום המצור. · https://www.youtube.com/watch?v=5l4tY2FhQuQ · Armstrong Institute of Biblical Archaeology
+
+## מחלוקות (8)
+
+- מתי הושלמה חציבת הנקבה?
+  - לפי Physics World, החוקרים חישבו שהנקבה נבנתה בסביבות 700 לפנה"ס ‹c20›
+  - לפי גליל, הכתובות החדשות נוקבות בשנת 17 לחזקיהו, היא שנת 709 לפנה"ס ‹c44›
+- מהן שנות מלכותו של חזקיהו?
+  - לפי Science News, חזקיהו מלך בשנים 727–698 לפנה"ס ‹c14›
+  - לפי BAR, חזקיהו מלך בשנים 727–697 לפנה"ס ‹c37›
+- האם הנקבה שירתה את ירושלים בעת המצור ב-701, או שהושלמה רק אחריו?
+  - לפי ההודעה לעיתונות, הנקבה הביאה מים לירושלים והגנה עליהם בעת המצור האשורי ב-701 לפנה"ס ‹c32›
+  - לפי גרוסברג, חזקיהו החליט להשלים את החציבה רק אחרי מפלת סנחריב ‹c55›
+- האם הנקבה נחצבה במאה ה-2 לפנה"ס או בתקופת הברזל?
+  - לפי Science News, חוקרים שהתנגדו לתיארוך המקראי טענו שהכתובות מצביעות על חציבה בין 200 ל-100 לפנה"ס ‹c16›
+  - לפי Physics World, החוקרים הסיקו שהנקבה לא נבנתה מאוחר כמו המאה ה-2 לפנה"ס ‹c26›
+- האם התיארוך הרדיומטרי מכריע את השאלה?
+  - לפי מחברי המאמר ב-Nature, התיארוך הוכיח שהנקבה מתקופת הברזל ב', והטקסט המקראי הוא תיעוד מדויק של בנייתה ‹c1›
+  - לפי גרוסברג, התיארוך אינו מאפשר להכריע בין הדעות השונות על מועד החציבה ‹c58›
+- מי חצב את הנקבה, חזקיהו או מנשה?
+  - לפי פרומקין ושמרון, התיארוך תומך בעדויות המייחסות את ההתקדמות ההנדסית למלך יהודה חזקיהו ‹c11›
+  - לפי גרוסברג, החוקרים סנה, ויינברגר ושלו משייכים את הנקבה למנשה ‹c60›
+- האם הנקבה שירתה את ירושלים בעת המצור ב-701, או שהושלמה רק אחריו?
+  - ההודעה לעיתונות על המחקר: הנקבה הביאה מים לירושלים והגנה עליהם בעת המצור האשורי ב-701 לפנה"ס ‹c-aud-20261128-2›
+  - גרוסברג: בעת פלישת סנחריב ב-701 המפעל טרם הושלם, וחזקיהו השלים אותו רק אחרי מפלת סנחריב ‹c-aud-20261128-3›
+- האם הנקבה שירתה את ירושלים בעת המצור ב-701, או שהושלמה רק אחריו?
+  - ההודעה לעיתונות על המחקר: הנקבה הביאה מים לירושלים והגנה עליהם בעת המצור האשורי ב-701 לפנה"ס ‹c-aud-20261128-1›
+  - גרוסברג: בעת פלישת סנחריב ב-701 המפעל טרם הושלם, וחזקיהו השלים אותו רק אחרי מפלת סנחריב ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- כתובת השילוח אינה אומרת מי בנה את הנקבה, ואינה מזכירה אף מלך מיהודה
+- הכתובות הנוספות שגליל ושוקרון טוענים שגילו עוד לא אושרו בפרסום מדעי ובתמונות ברורות
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://library.biblicalarchaeology.org/endnote/endnote-3-will-king-hezekiah-be-dislodged-
+- המקור לא נפתח בהורדה: https://old.biblicalarchaeology.org/node/122500
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://hamichlol.org.il/%D7%A0%D7%A7%D7%91%D7%AA_%D7%94%D7%A9%D7%99%D7%9C%D7%95%D7%97
+- מחלוקת שנרשמה במחקר: חלק מהחוקרים טוענים שאין ודאות שהנקבה נחצבה בימי חזקיהו, שכן כתובת השילוח אינה מזכירה את שמו של המלך. תיארוך רדיומטרי תומך בסביבות 700 לפנה"ס, אך הוא מבוסס על דגימות מוגבלות, ובחיפוש לא נפתח המאמר עצמו.
+- מחלוקת שנרשמה במחקר: בעבר טענו חוקרים לתיארוך מאוחר, בין 200 ל-100 לפנה"ס. מחקר Nature של 2003 שולל זאת.
+- מחלוקת שנרשמה במחקר: הטענה של גליל ושוקרון על חמש כתובות חדשות עם שם חזקיהו טרם אומתה ושנויה במחלוקת.
+- מחלוקת שנרשמה במחקר: הנתון של כ-530 מטר לא אומת מול מקור ראשוני בחיפוש. יש לבדוק אותו במאמר של 2006. כמו כן, הכותרת מדברת על חזקיהו וחוצביו כפעולה של יהודה, ואילו הקשר הישיר לחזקיהו הוא המקובל ולא המוכח.

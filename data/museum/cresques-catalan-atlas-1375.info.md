@@ -1,0 +1,307 @@
+# דף מידע: אברהם ויהודה קרסקש, קרטוגרפים יהודים ממיורקה, שרטטו את האטלס הקטלאני
+
+`cresques-catalan-atlas-1375` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c2** יצירת האטלס יוחסה לקרסקש אברהם, קרטוגרף יהודי מפלמה שבמיורקה.
+  - ציטוט: „Creation of the atlas has been attributed to Cresques Abraham (Abraham Cresques), a Jewish cartographer from Palma, Majorca (Mallorca).“
+  - [historyofinformation.com: The Catalan Atlas, One of the Most Beautiful Medieval Atlases](https://www.historyofinformation.com/detail.php?id=3420) · שורה 5 · confirmed
+- **c1** ב-1375 הופק האטלס הקטלאני, קוסמוגרפיה, לוח שנה נצחי ותיאור נושאי של העולם הידוע, על ידי בית הספר הקרטוגרפי של מיורקה.
+  - ציטוט: „In 1375 the Catalan Atlas (Atles català), an exquisitely beautiful cosmography, perpetual calendar, and thematic representation of the known world, was produced by the Majorcan cartographic school.“
+  - [historyofinformation.com: The Catalan Atlas, One of the Most Beautiful Medieval Atlases](https://www.historyofinformation.com/detail.php?id=3420) · שורה 5 · confirmed
+- **c73** לפי גוגל ארטס, האטלס נוצר על ידי הקרטוגרף היהודי אברהם קרסקש ובנו יהודה, לבקשת פדרו הרביעי מלך אראגון.
+  - ציטוט: „It was made by the Jewish cartographer Abraham Cresques and his son Jehuda, at the request of King Peter IV“
+  - [Google Arts & Culture: Catalan Atlas](https://artsandculture.google.com/asset/nwFgSjBgyI5XZw) · שורה 1 · confirmed
+- **c4** מאז ימי שלטונו של שארל החמישי, מלך צרפת במאה ה-14, האטלס נשמר בספרייה המלכותית של צרפת, היא הספרייה הלאומית של צרפת כיום.
+  - ציטוט: „Since the 14th century reign of Charles V of France the Catalan atlas has been preserved in the Bibliothèque royale de France (now the Bibliothèque nationale de France.)“
+  - [historyofinformation.com: The Catalan Atlas, One of the Most Beautiful Medieval Atlases](https://www.historyofinformation.com/detail.php?id=3420) · שורה 10 · confirmed
+- **c66** לפי מאמר של גלרה אי מונגל, האטלס נחשב לאחת התרומות החשובות לקרטוגרפיה של ימי הביניים, והוא יצא מסדנת אחת המשפחות היהודיות היוקרתיות שעבדו במיורקה.
+  - ציטוט: „Es considera una de les aportacions més importants a la cartografia de l’edat mitjana sortida del taller d’una de les més prestigioses famílies jueves que treballaven a Mallorca“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 10 · confirmed
+- **c9** לפי הקטלוג של הספרייה הלאומית של צרפת, האטלס מציג את השטח מהאוקיינוס האטלנטי ועד סין, ומסקנדינביה ועד נהר הזהב באפריקה.
+  - ציטוט: „Espace représenté : de l'Océan atlantique à la Chine et de la Scandinavie au Rio de l'Or en Afrique.“
+  - [Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30](https://catalogue.bnf.fr/ark:/12148/cb40670221g) · שורה 8 · confirmed
+- **c33** לפי הבלוג של מרווין, האטלס שמור כיום בספרייה הלאומית של צרפת בפריז.
+  - ציטוט: „The so-called Catalan Atlas is currently at the Bibliothèque nationale de France in Paris“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 11 · confirmed
+- **c49** לפי מאמר ב-ICA, התאריך 1375 מופיע בלוח השנה הנצחי שמלווה את המפות.
+  - ציטוט: „The date 1375 appears on the perpetual calendar accompanying the maps“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c13** לפי האנציקלופדיה יודאיקה, סבו של קרסקש, וידאל קרסקש, היה מנהיג הקהילה היהודית במיורקה.
+  - ציטוט: „Cresques' grandfather Vidal Cresques was a leader of the community in Majorca.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c11** לפי האנציקלופדיה יודאיקה, קרסקש אברהם, קרטוגרף ממיורקה שמת ב-1387, היה בנם של אברהם וידאל ואסטרוגונה.
+  - ציטוט: „CRESQUES, ABRAHAM (d. 1387), Majorcan cartographer, son of Abraham Vidal and Astrugona.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c23** לפי מגזין מוזאיק, אברהם קרסקש נולד ב-1325 באי מיורקה למשפחה רבנית ויצר אטלס בשפה הקטלאנית, אחד הטקסטים הגאוגרפיים החשובים בזמנו.
+  - ציטוט: „Born in 1325 on the island of Majorca to a rabbinic family, Abraham Cresques created a Catalan-language atlas that was one of the most important geographical texts of his day.“
+  - [Mosaic Magazine, 4.2019: The Great Jewish Cartographers of the 14th Century](https://mosaicmagazine.com/picks/history-ideas/2019/04/the-great-jewish-cartographers-of-the-14th-century/) · שורה 1 · confirmed
+- **c36** לפי הבלוג של מרווין, ב-1361 אביו של קרסקש, אברהם, קנה לו מקום בבית הכנסת של מיורקה לכבוד עבודתו כסופר.
+  - ציטוט: „We know that in 1361, Cresques' father Avraham bought him a seat in the synagogue of Majorca“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 15 · confirmed
+- **c37** לפי הבלוג של מרווין, חוקרים (יאומה ריירה אי סנס ואחריו קטרין קוגמן-אפל) הציעו לזהות את קרסקש אברהם עם אלישע בן אברהם.
+  - ציטוט: „that our Cresques Abraham is to be identified with a certain Elisha ben Avraham“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 16 · confirmed
+- **c38** לפי הבלוג של מרווין, בקולופון של תנ"ך פרחי מתועד תאריך הלידה של אלישע: 28 בתמוז 5085, שמתורגם ל-11 ביולי 1325.
+  - ציטוט: „It records Elisha's birthdate, an unusual feature for a colophon: Wednesday, the 28th of Tammuz 5085, which works out to July 11, 1325.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 18 · confirmed
+- **c26** לפי אתר אייש, יהודי מיורקה במאה ה-14 היו במצב רעוע: זכויות הקניין שלהם הוגבלו והם חויבו לענוד טלאים צהובים מזהים.
+  - ציטוט: „Their property rights were limited, and they were required to wear identifying yellow badges.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 19 · confirmed
+- **c6** לפי הקטלוג של הספרייה הלאומית של צרפת, מיוחס האטלס לאברהם קרסקש, קרטוגרף ממיורקה בשירות מלך אראגון במחצית השנייה של המאה ה-14.
+  - ציטוט: „On lui attribue pour auteur Abraham Cresques, cartographe de Majorque au service du roi d'Aragon dans la deuxième moitié du XIVe s.“
+  - [Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30](https://catalogue.bnf.fr/ark:/12148/cb40670221g) · שורה 8 · confirmed
+- **c14** לפי האנציקלופדיה יודאיקה, קרסקש הכין מפות ומצפנים עבור פדרו הרביעי מאראגון ובנו יוחנן, שהעניקו לו את התואר magister mapamundorum et buxolarum.
+  - ציטוט: „Cresques prepared maps and compasses for Pedro iv of Aragon and his son John, who conferred on him the title magister mapamundorum et buxolarum.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c52** לפי מאמר ב-ICA, קרסקש הקדיש את חייו לעשיית מפות ולבניית שעונים ומצפנים.
+  - ציטוט: „Cresques Abraham dedicated his life to the making of maps, and to the construction of clocks, compasses“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c17** לפי האנציקלופדיה יודאיקה, פדרו הרביעי העניק לקרסקש הכנסות וזכות למנות שוחטים ומפקחים בקהילתו.
+  - ציטוט: „Pedro iv granted him revenues and the right to appoint the ritual slaughterers and inspectors in his community.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c16** לפי האנציקלופדיה יודאיקה, קרסקש ובנו יהודה קיבלו ב-1381 הגנה מלכותית ופטור מענידת הטלאי היהודי.
+  - ציטוט: „Both Cresques and his son Judah (see below) were granted royal protection in 1381 and exempted from wearing the Jewish badge.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c25** לפי אתר אייש, פטרוניו של קרסקש היו מלכים נוצרים, ומקורותיו כללו אסטרונומיה יהודית, גאוגרפיה אסלאמית ודיווחי מטיילים מסין.
+  - ציטוט: „His patrons were Christian kings but his sources were global: Jewish astronomy, Islamic geography, and travelers’ reports from as far as China.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 15 · confirmed
+- **c53** לפי מאמר ב-ICA, ב-1375 קיבלו קרסקש ובנו הזמנה מהנסיך יוחנן מאראגון ליצור סדרת מפות ימיות.
+  - ציטוט: „when he and his son received an assignment from Prince John of Aragon“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c54** לפי מאמר ב-ICA ומסמכים מהמאה ה-14, אברהם ויהודה היו אמורים לקבל תשלום שכלל 150 פלורינים של זהב מאראגון.
+  - ציטוט: „Abraham and Jehudà would be paid 150 Aragon Gold Florins“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 4 · confirmed
+- **c8** לפי הקטלוג של הספרייה הלאומית של צרפת, האטלס מורכב משישה דפי קלף כפולים, מודבקים על חמישה לוחות עץ ועל הפנים של הכריכה, ויוצרים שישה לוחות.
+  - ציטוט: „ms. col. 6 doubles feuillets de parchemin collés sur 5 planches de bois et sur les contreplats de la reliure, formant 6 tableaux“
+  - [Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30](https://catalogue.bnf.fr/ark:/12148/cb40670221g) · שורה 7 · confirmed
+- **c75** לפי האתר historyofinformation, האטלס כלל במקור שישה דפי קלף מקופלים באמצע, צבועים בצבעים שונים כולל זהב וכסף.
+  - ציטוט: „The Catalan Atlas originally consisted of six vellum leaves folded down the middle, painted in various colors including gold and silver.“
+  - [historyofinformation.com: The Catalan Atlas, One of the Most Beautiful Medieval Atlases](https://www.historyofinformation.com/detail.php?id=3420) · שורה 6 · confirmed
+- **c56** לפי מאמר ב-ICA, בניגוד לרוב המפות הקטלאניות של התקופה, לאטלס צורה מלבנית ולא עגולה.
+  - ציטוט: „Unlike most of Catalan maps of that time, Catalan Atlas has a rectangular form, instead of circular one.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 4 · confirmed
+- **c55** לפי מאמר ב-ICA, האטלס צויר בסגנון פורטולן אך אינו מפת פורטולן במובן הצר, אלא מפת עולם הבנויה סביב מפה ימית.
+  - ציטוט: „The Catalan Atlas is actually a world map built up around a portolan chart“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 4 · confirmed
+- **c58** לפי מאמר ב-ICA, האטלס לא נועד לשימוש יומיומי כמפת פורטולן אלא היה מהדורת יוקרה לספרייה נסיכותית או מלכותית.
+  - ציטוט: „Since the Atlas was not intended as a portolan for daily use but instead was a luxury edition for a princely (or royal) library“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 6 · confirmed
+- **c10** לפי הקטלוג של הספרייה הלאומית של צרפת, ערים באטלס מצוירות כתמונות קטנות עם מגדלים, עם גגות מחודדים לערים נוצריות וגג בצורת בצל לאחרות.
+  - ציטוט: „Villes représentées par des vignettes urbaines avec des tours. Toits pointus pour les villes chrétiennes et toit en bulbe pour les autres.“
+  - [Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30](https://catalogue.bnf.fr/ark:/12148/cb40670221g) · שורה 8 · confirmed
+- **c59** לפי מאמר ב-ICA, בחלק החוף של הים התיכון נספרו 620 שמות, ובסך הכול 1,120 שמות באזורי חוף, כמעט מחצית מ-2,300 השמות באטלס.
+  - ציטוט: „Just on the northern Mediterranean coast 620 names were counted; in total, this map contains 1,120 names in coastal areas, which is almost half of the 2,300 names of the atlas.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 6 · confirmed
+- **c60** לפי מאמר ב-ICA, שושנת הרוחות באטלס נחשבת להופעה הראשונה של מכשיר זה על מפה ימית.
+  - ציטוט: „which is considered to be the first performance of this instrument on a nautical chart“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 6 · confirmed
+- **c70** לפי מאמר של גלרה אי מונגל, שושנת הרוחות הראשונה בקרטוגרפיה הימית צוירה על הלוח השלישי של האטלס.
+  - ציטוט: „La primera que apareix a la cartografia nàutica és la que es dibuixà sobre la tercera taula de l’Atles català“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 8 · confirmed
+- **c61** לפי מאמר ב-ICA, האטלס מתעד את הספן המיורקי ז'אומה פרר, שיצא מנמל מיורקה ב-10 באוגוסט 1346 לחקור באטלנטי את ארצות סנגל וגמביה.
+  - ציטוט: „who put out of the port of Majorca on 10 August 1346 to the Atlantic to explore the lands of Senegal, Gambia“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 6 · confirmed
+- **c62** לפי מאמר ב-ICA, הטיפול באטלס באיים האטלנטיים (האזורים, הקנריים ומדירה) שלם יותר מכל ייצוג מוקדם.
+  - ציטוט: „Also, its treatment of the Atlantic islands: the Azores, Canary, and Madeira groups, is more complete than in any representation of earlier times.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 8 · confirmed
+- **c51** לפי מאמר ב-ICA, המקורות העיקריים לחלקי העולם המזרחיים היו כתבי המסע של מרקו פולו, ג'ון מנדוויל ואודוריקוס מפורדנונה.
+  - ציטוט: „The main sources for the eastern parts of the world were travelogues of Marco Polo, John Mandeville, and Odoric of Pordenone.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c29** לפי אתר אייש, אף שהאטלס הוזמן על ידי מלך נוצרי, קרסקש כלל בו גם דמויות מלכותיות של שליטים זרים.
+  - ציטוט: „Though commissioned by a Christian king, Cresques included regal images of foreign rulers as well.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 21 · confirmed
+- **c27** לפי אתר אייש, באפריקה המערבית מופיעה באטלס דמותו של מנסה מוסא, שליט מאלי העשיר, כשהוא אוחז כדור זהב ביד מושטת.
+  - ציטוט: „In West Africa, we find an image of Mansa Musa, the wealthy ruler of Mali, holding a golden orb in his outstretched hand.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 17 · confirmed
+- **c64** לפי מאמר ב-ICA, באטלס מיוצגים שליטי הודו על ידי סולטן דלהי בצפון ומלך הינדי בדרום, שזוהה בטעות כנוצרי.
+  - ציטוט: „The Indian powers are represented in the Catalan Atlas by the Sultan of Delhi in the north and a Hindu King of a southern Indian kingdom, who is wrongly identified as a Christian.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 10 · confirmed
+- **c67** לפי מאמר של גלרה אי מונגל, באטלס יש יסודות משלוש התרבויות של המאה ה-14: הנוצרית, היהודית והמוסלמית.
+  - ציטוט: „L’Atles té elements de les tres cultures vigents al segle XIV: la cristiana, la jueva i la musulmana.“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 10 · confirmed
+- **c71** לפי מאמר של גלרה אי מונגל, בלוח הרביעי של האטלס בולטות הידיעות המדגישות את ההשפעה היהודית, בעיקר יציאת בני ישראל לישראל וקריעת ים סוף.
+  - ציטוט: „Se’n destaquen les notícies que posen de manifest la influència jueva centrada en l’èxode dels jueus cap a Israel i en l’episodi del pas de la Mar Roja.“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 22 · confirmed
+- **c28** לפי אתר אייש, האטלס חיבר בין דיוק של נתוני ניווט חדשים לבין הפלא שבסיפורים על העולם ולא זנח את שורשיו מימי הביניים.
+  - ציטוט: „It joined the accuracy of new navigational data with the wonder of the stories people told about the world.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 16 · confirmed
+- **c65** לפי מאמר של גלרה אי מונגל, האטלס הוזמן מצוות משפחת קרסקש מפלמה שבמיורקה על ידי השושלת הקטלאנית כמתנה לשארל החמישי מלך צרפת.
+  - ציטוט: „was a commissioned to the Cresques family of Palma de Mallorca by the Catalan dynasty as a present for the king of France Charles V“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 4 · confirmed
+- **c69** לפי מאמר של גלרה אי מונגל, מסמך מארכיון הכתר של אראגון מ-1381 מציין שהאינפנטה יוחנן העניק למלך צרפת מפת עולם שיועברה על ידי השליח גיום דה קורסי.
+  - ציטוט: „on consta que l’infant Joan obsequia el rei de França amb un mapamundi que li entregaria l’emissari mossèn Guillem de Courcy“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 10 · confirmed
+- **c7** לפי הקטלוג של הספרייה הלאומית של צרפת, האטלס נרשם במלאי ספריית שארל החמישי ב-1380 ובמלאים מלכותיים ב-1411, 1413 ו-1424.
+  - ציטוט: „Inventaires de la bibliothèque de Charles V en 1380, inventaires royaux de 1411, 1413 et 1424.“
+  - [Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30](https://catalogue.bnf.fr/ark:/12148/cb40670221g) · שורה 8 · confirmed
+- **c57** לפי מאמר ב-ICA, ב-1975 צוינו 600 שנה לאטלס בכמה הוצאות פקסימיליה.
+  - ציטוט: „In 1975 was the 600th anniversary of the Catalan Atlas, which was commemorated with several facsimiles“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 4 · confirmed
+- **c47** לפי מאמר ב-ICA, האטלס הקטלאני הוא היצירה המשובחת ביותר של בית הספר הקרטוגרפי המיורקי של המאה ה-14.
+  - ציטוט: „The Catalan Atlas (now in Paris, Bibliothèque nationale de France, Ms.Esp.30) is the finest work to come from the Majorcan cartographic school“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c72** לפי גוגל ארטס, האטלס הקטלאני הוא היצירה הבולטת ביותר בקרטוגרפיה הימית של ימי הביניים ובבית הספר הקרטוגרפי של מיורקה.
+  - ציטוט: „The Catalan Atlas is the most outstanding work from medieval nautical cartography and the Majorcan cartographic school.“
+  - [Google Arts & Culture: Catalan Atlas](https://artsandculture.google.com/asset/nwFgSjBgyI5XZw) · שורה 1 · confirmed
+- **c34** לפי הבלוג של מרווין, הדימוי של מנסה מוסא באטלס ממשיך להשפיע על הדמיון הקולקטיבי, ותיאורים עכשוויים שלו דומים לו.
+  - ציטוט: „Take for example the Catalan Atlas' depiction of Mansa Musa, the storied king of Mali.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 12 · confirmed
+- **c50** לפי מאמר ב-ICA, קרסקש עבד על האטלס עם בנו יהודה, שאחרי הרדיפות באראגון ב-1391 המיר את דתו לנצרות.
+  - ציטוט: „He worked on the atlas with his son Jehudà, who after the Aragonese persecutions of 1391, converted to Christianity.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c19** לפי האנציקלופדיה יודאיקה, יהודה קרסקש, יליד בערך 1360, היה אף הוא קרטוגרף, ולאחר מות אביו המשיך להכין מפות ליוחנן הראשון ולמרטין מאראגון.
+  - ציטוט: „judah cresques (b. c. 1360) was also a cartographer. After his father's death he continued to make maps for John i and Martin of Aragon.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c41** לפי הבלוג של מרווין, לאחר מות אביו ב-1387 מתועד שיהודה סיים מפה שאביו התחיל בה.
+  - ציטוט: „Yehudah evidently learned cartography from his father; after his father's death in 1387, it's recorded that he finished a map begun by Cresques.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 25 · confirmed
+- **c42** לפי הבלוג של מרווין, באביב 1391 פרצו מהומות המוניות נגד הקהילה היהודית, תחילה באראגון ואחר כך בחלקים אחרים של ספרד, והן נמשכו עד 1392.
+  - ציטוט: „In the spring of 1391, mass rioting broke out against the Jewish community, first in Aragon proper, then spreading to other parts of Iberia and continuing into 1392.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 26 · confirmed
+- **c20** לפי האנציקלופדיה יודאיקה, במהומות נגד היהודים בספרד ב-1391 יהודה המיר את דתו לנצרות ושינה את שמו לחיימה ריבס (Jaime Ribes).
+  - ציטוט: „During the anti-Jewish outbreaks in Spain in 1391, Judah became converted to Christianity, changing his name to Jaime Ribes.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c43** לפי הבלוג של מרווין, יהודה, כמו יהודים רבים, המיר את דתו תחת לחץ, לקח את השם ז'קובוס ריבוס, השתקע בברצלונה והמשיך לעבוד כקרטוגרף המלך.
+  - ציטוט: „He took the name Jacobus Ribus (Jaime Ribes, Jaume Riba), settled in Barcelona, and continued to work as the king's mapmaker“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 26 · confirmed
+- **c21** לפי האנציקלופדיה יודאיקה, יהודה השתקע בברצלונה ב-1394, ומ-1399 הוא מכונה במסמכים magister cartarum navegandi.
+  - ציטוט: „In 1394 he settled in Barcelona. From 1399 he is referred to in documents as magister cartarum navegandi.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c45** לפי הבלוג של מרווין, סביר שרבים מהקרטוגרפים היהודים של מיורקה היו ממשפחה אחת או למדו אצלה.
+  - ציטוט: „We don't know for sure, but it's likely that many of the Majorcan Jewish cartographers were either from a single family“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 29 · confirmed
+- **c63** לפי מאמר ב-ICA, מחבר מפת אסיה טעה, לפחות בכיתובים, בין האיים סילאן וג'אווה.
+  - ציטוט: „The author mistook, for example (at least in legends), islands of Ceylon and Java.“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 8 · confirmed
+- **c48** לפי מאמר ב-ICA, האטלס הופק ככל הנראה ב-1375 או זמן קצר אחריה, ויוחס, אם כי בלא ודאות, לקרסקש אברהם, קרטוגרף יהודי מפלמה.
+  - ציטוט: „Most probably produced in 1375, or shortly after this year, the Catalan Atlas was attributed, though without certain-ty, to Cresques Abraham“
+  - [ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF)](https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf) · שורה 2 · confirmed
+- **c15** לפי האנציקלופדיה יודאיקה, מפת העולם שלו נשלחה על ידי היורש (האינפנטה) מתנה לשארל השישי מלך צרפת ב-1381.
+  - ציטוט: „His map of the world was sent by the infante as a gift to Charles vi of France in 1381.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c32** לפי הבלוג של מרווין, מפת עולם נשלחה בשם יורש העצר יוחנן (לימים יוחנן הראשון מאראגון) מתנה לבן דודו שארל החמישי מלך צרפת, ב-1381 או לפני כן.
+  - ציטוט: „we also know that a mappamundi was sent in the name of Peter's son the infante (crown prince) John (Joan), later John I of Aragon, as a gift to his cousin Charles V of France, in or before 1381.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 10 · confirmed
+- **c68** לפי מאמר של גלרה אי מונגל, נטען כי האטלס נכנס לספרייה המלכותית בצרפת ב-1380 או ב-1381.
+  - ציטוט: „Pel que fa a la data d’ingrés a Bibliothèque Royale, s’han defensat dues dates: el 1380 i el 1381.“
+  - [Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF)](https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463) · שורה 10 · confirmed
+- **c22** לפי האנציקלופדיה יודאיקה, יהודה הוא אותו קרטוגרף מפורסם בשם מאסטר ז'קומה ממיורקה, שהועסק בפורטוגל אצל הנרי הנווט בשנות ה-1420.
+  - ציטוט: „He is identical with the famous cartographer Mestre Jacome de Mallorca, employed in Portugal by Henry the Navigator during the 1420s.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c44** לפי הבלוג של מרווין, חוקרים מקשרים את יהודה למאסטר ז'קומה ממיורקה, מפה מלכותי בחצר הנרי הנווט בפורטוגל, אך הקישור שנוי במחלוקת.
+  - ציטוט: „in the court of Prince Henry the Navigator (Infante Dom Henrique o Navegador), although this is debated“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 28 · confirmed
+- **c74** לפי מוזיאון גליליאו, האטלס הקטלאני נוצר בערך ב-1375 על ידי אברהם קרסקש, בכיוון צפוני, במקור מ-5 עורות קלף, והוא שמור בפריז בספרייה הלאומית של צרפת.
+  - ציטוט: „Abraham Cresques, Atlas catalan, in Catalan, northern orientation, originally 5 parchment skins, later divided in half“
+  - [Museo Galileo: 1375 ca Atlas Catalan](https://mostre.museogalileo.it/framauro/en/mappae-mundi/1375-ca-atlas-catalan.html) · שורה 24 · confirmed
+- **c31** לפי הבלוג של מרווין, רוב החוקרים מייחסים את האטלס לקרסקש אברהם, שהוזמן ליצור אותו על ידי פדרו הרביעי.
+  - ציטוט: „but most scholars attribute the map called the Catalan Atlas to a Cresques Abraham commissioned to make it by Peter IV.“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · שורה 10 · confirmed
+- **c12** לפי האנציקלופדיה יודאיקה, שמו של הקרטוגרף היה קרסקש אברהם ולא אברהם קרסקש, בניגוד להנחה במחקר; אברהם קרסקש היה שם אביו.
+  - ציטוט: „Contrary to what has been assumed in research, his name was Cresques Abraham and not Abraham Cresques.“
+  - [Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham) · שורה 6 · confirmed
+- **c24** לפי אתר אייש, ב-1375, באי קטן בים התיכון, אומן יהודי בשם אברהם קרסקש יצר את האטלס הקטלאני, שהפך לאחת המפות המשפיעות של ימי הביניים.
+  - ציטוט: „His name was Abraham Cresques, and his Catalan Atlas would become one of the most influential maps of the Middle Ages.“
+  - [Aish.com: The Jewish Cartographer Who Redrew the Medieval World](https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/) · שורה 14 · confirmed
+- **c-aud-20261128-2** לפי אותו בלוג, חוקרים הציעו לזהות אותו עם אלישע בן אברהם, שתאריך לידתו מתועד בקולופון של תנ"ך פרחי: יום רביעי, 28 בתמוז 5085 (1325).
+  - ציטוט: „Wednesday, the 28th of Tammuz 5085“
+  - [T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca](https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** historyofinformation.com: The Catalan Atlas, One of the Most Beautiful Medieval Atlases · reference · https://www.historyofinformation.com/detail.php?id=3420
+- **src2** Google Arts & Culture: Catalan Atlas · press · https://artsandculture.google.com/asset/nwFgSjBgyI5XZw
+- **src3** Treballs de la Societat Catalana de Geografia (IEC), מאמר מחקר (PDF) · reference · https://revistes.iec.cat/index.php/TSCG/article/download/140454/139463
+- **src4** Bibliothèque nationale de France, catalogue général, רשומת Espagnol 30 · official · https://catalogue.bnf.fr/ark:/12148/cb40670221g
+- **src5** T. R. Marvin, Stories from Jewish History: The Jewish Mapmakers of Majorca · press · https://trmarvin.substack.com/p/stories-from-jewish-history-the-jewish-mapmakers-of-majorca-744940
+- **src6** ICA Proceedings 1 (2018), מאמר מחקר על האטלס (PDF) · reference · https://ica-proc.copernicus.org/articles/1/69/2018/ica-proc-1-69-2018.pdf
+- **src7** Encyclopaedia Judaica via Encyclopedia.com: Cresques, Abraham · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cresques-abraham
+- **src8** Mosaic Magazine, 4.2019: The Great Jewish Cartographers of the 14th Century · press · https://mosaicmagazine.com/picks/history-ideas/2019/04/the-great-jewish-cartographers-of-the-14th-century/
+- **src9** Aish.com: The Jewish Cartographer Who Redrew the Medieval World · press · https://aish.com/the-jewish-cartographer-who-redrew-the-medieval-world/
+- **src10** Museo Galileo: 1375 ca Atlas Catalan · reference · https://mostre.museogalileo.it/framauro/en/mappae-mundi/1375-ca-atlas-catalan.html
+
+## תמונות (13)
+
+- **m1** שמונת לוחות האטלס הקטלאני מסודרים זה לצד זה: מפה ימית עם שושנת רוחות, ערים, דגלים ודמויות של שליטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m2** פרט מהאטלס: האי המסומן בשם טפרובנה, עם מלך מוכתר, פיל ואיים צבעוניים וזהובים בים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Taprobane_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m3** פרט מהאטלס הקטלאני השמור בספרייה הלאומית של צרפת: ממלכת קיליקיה הארמנית, עם דגלים וכיתוב ביד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cilicie_%28Atlas_Catalan%2C_1375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m4** רצועה צרה ורחבה של כל לוחות האטלס זה לצד זה, עם מפה ימית ודמויות שליטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan_Abraham_Cresques_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m5** ארבעת הלוחות המערביים של האטלס, שמראים את אירופה והים התיכון; בלוח השמאלי נראית שושנת רוחות.
+  - מקור: https://commons.wikimedia.org/wiki/File:1375_Atlas_Catalan%2C_Europe_02.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m7** כל האטלס, כשחלק מהלוחות המזרחיים מסומן בלבן; לפי התיאור בקומונס זהו אזור קטאי (סין).
+  - מקור: https://commons.wikimedia.org/wiki/File:Cathay_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m8** פרט מהאטלס, שלפי תיאור הקומונס מציג את האנטיכריסט: דמות מוכתרת מחזיקה ענפים זהובים, עם קהל סביבה ועטלף מעליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Antechrist_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m9** קובלאי חאן באטלס, לפי תיאור הקומונס: שליט מוכתר וזקן יושב, ומעליו כיתוב בקטלאנית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kublai_Khan_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m10** מלך קולומבו באטלס, לפי תיאור הקומונס: דמות מוכתרת יושבת ומחזיקה כדור זהוב, ליד ערים ודגלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:King_of_Colombo%2C_Catalan_Atlas_1375.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m11** מלך דלהי באטלס, לפי תיאור הקומונס: שליט מוכתר בגלימה כחולה, ובצדו פיל ואיש עומד.
+  - מקור: https://commons.wikimedia.org/wiki/File:King_of_Delhi_in_Catalan_Atlas_1375.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m12** פרט מהאטלס, שלפי תיאור הקומונס מציג את עדר הזהב: שליט בטורבן יושב ברגליים משוכלות ומחזיק כדור זהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Golden_Horde_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+- **m13** העיר דלהי באטלס, לפי תיאור הקומונס: ציור קטן של מבצר עם מגדלים וכיפה, ולצדו דגל.
+  - מקור: https://commons.wikimedia.org/wiki/File:City_of_Delhi_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Catalan Atlas, 1375 · רישיון: Public domain
+- **m14** פרט מהאטלס, שלפי תיאור הקומונס מציג את הנסיכויות האנטוליות: שליט יושב ברגליים משוכלות, מוקף דגלים וכיתובים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Anatolian_Beyliks_in_the_Catalan_Atlas_%281375%29.jpg · Wikimedia Commons · קרדיט: Cresques Abraham · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m15** סרט של CNRS בסדרה "בלב המפות" על האטלס הקטלאני, אוסף מפות מצוירות וכרוכות כספר שנועד למלך צרפת. · https://www.youtube.com/watch?v=7d9IDSfhMY8 · CNRS
+- **m16** הרצאה של ד"ר מרקוס קרוז במכון האמנות של פלינט על האטלס הקטלאני משנת 1375, שנעשה לשארל החמישי מלך צרפת ושמור כיום בספרייה הלאומית. · https://www.youtube.com/watch?v=r999Tkf0oto · Flint Institute of Arts
+- **m17** סרט תיעודי על האטלס הקטלאני כמפה מימי הביניים שניסתה למפות את הלא נודע. · https://www.youtube.com/watch?v=q4uywXsikk8 · The Medieval Archives
+- **m18** סרט היסטוריה קצר על האטלס הקטלאני כפלא של ימי הביניים. · https://www.youtube.com/watch?v=wIIcsSMQp7Q · Flash Point History
+- **m19** סרט על דמותו של מנסה מוסא, שליט מאלי, באטלס הקטלאני משנת 1375, כשהוא מחזיק זהב. · https://www.youtube.com/watch?v=AG14bid_MzY · DATA AFRICA
+
+## מחלוקות (7)
+
+- מי קיבל את מפת העולם במתנה?
+  - האנציקלופדיה יודאיקה: שארל השישי מלך צרפת, ב-1381 ‹c15›
+  - הבלוג של מרווין: שארל החמישי מלך צרפת, ב-1381 או לפני כן ‹c32›
+  - מאמר של גלרה אי מונגל: האטלס הוזמן כמתנה לשארל החמישי ‹c65›
+- מתי נכנס האטלס לספרייה המלכותית של צרפת?
+  - קטלוג הספרייה הלאומית של צרפת: נרשם במלאי ספריית שארל החמישי ב-1380 ‹c7›
+  - מאמר של גלרה אי מונגל: נטען שנכנס ב-1380 או ב-1381 ‹c68›
+  - מאמר של גלרה אי מונגל: מסמך מ-1381 מתעד את מסירת מפת העולם למלך צרפת ‹c69›
+- האם יהודה הוא מאסטר ז'קומה ממיורקה?
+  - האנציקלופדיה יודאיקה: כן, הוא הקרטוגרף שהועסק בפורטוגל אצל הנרי הנווט בשנות ה-1420 ‹c22›
+  - הבלוג של מרווין: חוקרים מקשרים ביניהם, אבל הקישור שנוי במחלוקת ‹c44›
+- מכמה עורות קלף עשוי האטלס?
+  - מוזיאון גליליאו: במקור מחמישה עורות קלף ‹c74›
+  - historyofinformation: במקור שישה דפי קלף מקופלים באמצע ‹c75›
+  - קטלוג הספרייה הלאומית של צרפת: שישה דפי קלף כפולים ‹c8›
+- האם ודאי שקרסקש יצר את האטלס?
+  - מאמר ב-ICA: הייחוס לקרסקש אברהם נעשה בלא ודאות ‹c48›
+  - הבלוג של מרווין: רוב החוקרים מייחסים אותו לקרסקש אברהם ‹c31›
+  - גוגל ארטס: האטלס נוצר בידי אברהם קרסקש ובנו יהודה ‹c73›
+- מה היה שמו?
+  - האנציקלופדיה יודאיקה: קרסקש אברהם, ואברהם קרסקש היה שם אביו ‹c12›
+  - אתר אייש וגוגל ארטס: אברהם קרסקש ‹c24, c73›
+- מי הזמין את העבודה?
+  - הבלוג של מרווין וגוגל ארטס: פדרו הרביעי מלך אראגון ‹c31, c73›
+  - מאמר ב-ICA: הנסיך יוחנן מאראגון הזמין ב-1375 סדרת מפות ימיות ‹c53›
+  - מאמר של גלרה אי מונגל: השושלת הקטלאנית, כמתנה לשארל החמישי ‹c65›
+
+## מה לא נמצא
+
+- לא ידוע בוודאות אם קרסקש אברהם הוא אלישע בן אברהם; זו הצעה של חוקרים
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://mondialemiddeleeuwen.web.rug.nl/items/show/293
+- המקור לא נפתח בהורדה: https://iias.huji.ac.il/publications/catalan-maps-and-jewish-books-intellectual-profile-el
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%9C%D7%99%D7%A9%D7%A2_%D7%91%D7%9F_%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A7%D7%A8%D7%A9%D7%A7%D7%A9
+- מחלוקת שנרשמה במחקר: השם: Abraham Cresques או Cresques Abraham (כלומר Cresques בן אברהם). מחקר חדש מציע שהשם הנכון הוא Cresques Abraham, ובעברית נקרא גם אלישע בן אברהם קרשקש.
+- מחלוקת שנרשמה במחקר: מי יצר את האטלס: המקורות כמעט תמיד מציינים את אברהם. חלק מייחסים את העבודה גם ליהודה, ובחלק מהמקורות השיוך ליהודה הוא רק ״כנראה״, ויש שמתארים אותה כעבודת האסכולה הקרטוגרפית של מיורקה.
+- מחלוקת שנרשמה במחקר: מי הזמין את האטלס: יש מקורות שמציינים את הנסיך יוחנן (לימים יוחנן הראשון), ויש שמציינים את המלך פדרו הרביעי (Peter IV) מאראגון, אביו.
+- מחלוקת שנרשמה במחקר: גורל יהודה: לפי המקורות הוא הוטמע בנצרות בכפייה אחרי פרעות 1391 ונקרא Jaume Riba. זהותו של ״מאסטר ג'אקומה״ בהמשך שנויה במחלוקת. ההמרה הייתה אחרי יצירת האטלס, ואברהם נשאר יהודי.
+- מחלוקת שנרשמה במחקר: שכר היוצרים, 150 פלורינים לאברהם ו-60 לירות מיורקניות ליהודה, מופיע בסיכום משני ולא אומת במסמך ארכיוני.

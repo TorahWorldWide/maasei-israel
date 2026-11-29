@@ -1,0 +1,461 @@
+# דף מידע: צה"ל הקים בית חולים שדה בהאיטי 89 שעות אחרי רעידת האדמה ורשם בו 1,111 מטופלים
+
+`idf-field-hospital-haiti-2010` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c64** חיל הרפואה של צה"ל (Israel Defense Force) שלח יחידת בית חולים שדה בעקבות רעידת האדמה.
+  - ציטוט: „the Israel Defense Force Medical Corps dispatched a field hospital unit“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 11 · confirmed
+- **c1** ב-12 בינואר 2010 פקדה את האיטי רעידת אדמה בעוצמה של 7.0.
+  - ציטוט: „On January 12, 2010, a magnitude 7.0 Mw earthquake struck Haiti.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 16 · confirmed
+- **c2** רעידת האדמה גרמה נזק חמור לבניינים ברחבי הבירה פורט-או-פראנס.
+  - ציטוט: „The earthquake caused severe damage to buildings throughout the capital city Port au Prince.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 16 · confirmed
+- **c11** המשימה העיקרית של הכוח הייתה להקים בית חולים שדה בהאיטי ולתת סיוע רפואי למספר רב ככל האפשר של אנשים.
+  - ציטוט: „The force's primary mission was to establish a field hospital in Haiti and to give medical support to as many people as possible.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 20 · confirmed
+- **c12** לפי כותבי התקציר, הצוות יצא מישראל כ-50 שעות אחרי הרעידה ובית החולים החל לפעול בפורט-או-פראנס 89 שעות אחריה.
+  - ציטוט: „We left Israel about 50 hours after the Earthquake and the field hospital started operating at Porte-Au-Prince 89 hours after the earthquake.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 20 · confirmed
+- **c25** במהלך 10 ימי פעילות רשמה המערכת 1,111 מטופלים.
+  - ציטוט: „During 10 days of operation, the system registered 1111 patients.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 11 · confirmed
+- **c26** לפי המאמר, 737 מהמטופלים אושפזו, בוצעו 242 ניתוחים ונולדו 16 תינוקות.
+  - ציטוט: „737 of them were admitted as inpatients, 242 operations were performed in the operating room, and 16 babies were born.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 37 · confirmed
+- **c60** לפי J., השהות הישראלית נמשכה מ-15 עד 27 בינואר.
+  - ציטוט: „During the Israelis’ stay from Jan. 15 to 27, the team treated more than 1,110 patients“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 281 · confirmed
+- **c27** לפי התקציר, היו 16 לידות, 244 ניתוחים ו-17 מקרי מוות בבית החולים.
+  - ציטוט: „There were 16 deliveries, 5 Neonates, 244 Operations and 17 Intra-hospital deaths.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 22 · confirmed
+- **c3** הצלב האדום הבינלאומי העריך שכשלושה מיליון בני אדם נפגעו מהרעידה.
+  - ציטוט: „The International Red Cross estimated that about three million people were affected by the quake.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 16 · confirmed
+- **c9** עד שנאמר בדיווח, תיאר רדיאן עיר ללא חשמל, מים ואוכל, עם קווי טלפון שקרסו ואנשים קבורים מתחת להריסות.
+  - ציטוט: „אין חשמל ואין מים ואין אוכל. קווי הטלפון קרסו. אנשים קבורים מתחת להריסות ואין צוותי חילוץ שמנסים להוציא אותם משם.“
+  - [מקור ראשון / NRG, האיטי: המשלחת מישראל החלה להקים בי"ח שדה, 2010](https://www.makorrishon.co.il/nrg/online/1/ART2/040/859.html) · שורה 112 · confirmed
+- **c8** לפי האחות הראשית גלי וייס, ההכנסה השנתית לנפש בהאיטי היא 380 דולר, והיא אחת המדינות העניות בעולם.
+  - ציטוט: „The annual per capita income is $380, making it one of the poorest places in the world.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 58 · confirmed
+- **c7** לפי המאמר, כמחצית מאוכלוסיית האיטי אינה רשומה ואין לה מסמכי זהות, עוד לפני רעידת האדמה.
+  - ציטוט: „approximately half the population in the country is unregistered and has no identification documents“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 46 · confirmed
+- **c10** לפי התקציר, ממשלת ישראל שלחה כוח משימה צבאי של 230 איש, ובהם 121 אנשי צוות רפואי מחיל הרפואה של צה"ל.
+  - ציטוט: „The government of Israel dispatched a military task force consisting of 230 people. 121 of them were medical personnel from the IDF Medical Corps.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 20 · confirmed
+- **c65** שלושה רופאים ואחות אחת מהמרכז הרפואי שערי צדק בירושלים שירתו בבית החולים, המשלחת הגדולה ביותר מבית חולים ישראלי בודד.
+  - ציטוט: „Three of the physicians and one of the nurses who served there were staffers of Jerusalem’s Shaare Zedek Medical Center“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 30 · confirmed
+- **c66** לפי כתב ה-Jewish Journal, 30 טון סיוע הועברו באוויר מישראל לקורבנות האיטי.
+  - ציטוט: „A total of 30 tons of aid was flown in from Israel to help the Haitian victims.“
+  - [Jewish Journal, ד"ר עופר מרין על הסיוע להאיטי, 2010](https://jewishjournal.com/uncategorized/82367/webcasts-idfs-dr-merin-discusses-israels-support-for-haitian-earthquake-victims/) · שורה 6 · confirmed
+- **c63** לפי J., אספקה רפואית ואחרת נשלחה לסנטו דומינגו ומשם הועברה במשאיות מדי יום לבירת האיטי.
+  - ציטוט: „were sent to Santo Domingo, then trucked daily into the Haitian capital“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 282 · confirmed
+- **c58** דניאל בירן הוא שגריר ישראל לענייני מנהל, האחראי על 28 שגרירויות בצפון אמריקה.
+  - ציטוט: „Daniel Biran, officially Israel’s ambassador of administrative affairs who oversees 28 embassies in North America.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 267 · confirmed
+- **c59** לפי J., בירן הגיע להאיטי ב-14 בינואר דרך סנטו דומינגו.
+  - ציטוט: „Biran arrived in Haiti on Jan. 14 via Santo Domingo, Dominican Republic.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 271 · confirmed
+- **c62** לדברי בירן, צבא ישראל אוכל כשר גם במצבי חירום.
+  - ציטוט: „The Israeli army eats kosher food even in emergency situations“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 283 · confirmed
+- **c24** בית החולים הוקם באוהלים.
+  - ציטוט: „Satellite image of the Israel Defense Forces field hospital in Haiti. The hospital was set up in tents.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 18 · confirmed
+- **c19** לפי J., שמונה עשר אזרחים ישראלים ו-218 חיילי מילואים הקימו ותחזקו שני אוהלי ניתוחים, אוהל ילדים, אוהל רדיולוגיה ואוהל לתינוקות שזה עתה נולדו או פגים.
+  - ציטוט: „Eighteen Israeli civilians and 218 reserve soldiers built and maintained two surgical tents, a pediatrics tent, a radiology tent, and a tent for newborn or premature babies.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 274 · confirmed
+- **c23** בית החולים של חיל הרפואה של צה"ל כולל שבע מחלקות, ובהן רפואה, כירורגיה ואורתופדיה.
+  - ציטוט: „The hospital comprises seven departments: medicine, surgery (including an operating room and intensive care capabilities), orthopedics, pediatrics“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 14 · confirmed
+- **c70** לדברי מרין, היו בבית החולים בנק דם, מכון רנטגן, ציוד ותרופות רבים ו-10 מחשבים ניידים.
+  - ציטוט: „We had a blood bank, an x-ray facility that took over 200 images a day, a large amount of medications and medical equipment and 10 laptop computers.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 37 · confirmed
+- **c15** לדברי דניאל בירן, בית החולים היה מוכן בתוך שמונה שעות ומיד הוצף במאות מטופלים.
+  - ציטוט: „The hospital was ready in eight hours, and we were quickly flooded with hundreds of patients“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 275 · confirmed
+- **c43** לפי J., ישראל הייתה המדינה הראשונה שהקימה בית חולים שדה אחרי רעידת האדמה בהאיטי.
+  - ציטוט: „Israel was the first country to set up a field hospital after the Jan. 12 earthquake in Haiti.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 269 · confirmed
+- **c75** לדברי גלי וייס, 25 יהודים מתגוררים בבירה האיטית.
+  - ציטוט: „Twenty-five Jews reside in the capital,” she said“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 59 · confirmed
+- **c68** ד"ר עופר מרין שימש מנתח ראשי ואחראי על הטיפול הנמרץ בבית החולים של צה"ל.
+  - ציטוט: „Merin served as chief surgeon and was in charge of intensive care at the IDF field hospital“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 36 · confirmed
+- **c35** הרופאים מינו ועדת אתיקה שהחליטה אילו נפגעים יתקבלו ולאילו יש סיכוי סביר לשרוד.
+  - ציטוט: „The doctors appointed an ethics committee to decide which victims should be admitted and which had a reasonable chance of survival.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 26 · confirmed
+- **c69** לדברי גלי וייס, משמרות האחיות היו רשמית 12 שעות עבודה ו-12 מנוחה, אך בדרך כלל נמשכו זמן רב יותר.
+  - ציטוט: „officially 12 hours on and 12 hours off, but usually longer on duty“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 63 · confirmed
+- **c49** לדברי ד"ר אהוד לבל, שברים טופלו בלי ניתוח פתוח, בסיכות מתכת שהוחדרו מבחוץ לקיבוע העצמות.
+  - ציטוט: „in Haiti they were left closed, with metal pins inserted from the outside to set the bones.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 73 · confirmed
+- **c50** בהיעדר מקדחים כירורגיים השתמשו המנתחים האורתופדים במקדחות חשמליות רגילות לעבודות בית כדי לקדוח בעצמות.
+  - ציטוט: „orthopedic surgeons used ordinary do-it-yourself electric drills to make holes in bones“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 75 · confirmed
+- **c52** שולחנות נוספים הגיעו כשאונייה של הצי האמריקאי נכנסה לנמל ותרמה אותם למתקן הישראלי.
+  - ציטוט: „Additional tables arrived when a US Navy ship came into port and donated them to the Israeli facility.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 78 · confirmed
+- **c46** לדברי ד"ר כרמי ברטל, עד אותו ערב נקלטו 210 נפגעים, בוצעו 70 ניתוחים וארבע לידות.
+  - ציטוט: „עד כה קלטנו 210 נפגעים, ביצענו 70 ניתוחים וארבע לידות“
+  - [וואלה, כתבה על בית החולים השדה בהאיטי](https://news.walla.co.il/item/1633694) · שורה 3 · confirmed
+- **c47** לדברי ברטל, הגיעה צעירה בת 19 ששכבה שישה ימים עם קיר בטון על ידה.
+  - ציטוט: „הגיעה אלינו צעירה בת 19 ששכבה במשך שישה ימים עם קיר בטון על היד“
+  - [וואלה, כתבה על בית החולים השדה בהאיטי](https://news.walla.co.il/item/1633694) · שורה 5 · confirmed
+- **c48** לדברי ברטל, בימים הראשונים לא היה תיאום בין הארגונים המסייעים.
+  - ציטוט: „אנחנו מנסים לתאם הכל עם הארגונים מסביב, אבל אין תיאום.“
+  - [וואלה, כתבה על בית החולים השדה בהאיטי](https://news.walla.co.il/item/1633694) · שורה 4 · confirmed
+- **c39** צוות המידע הרפואי של בית החולים, שלושה אנשים, הקים ותחזק את מערכת המחשוב.
+  - ציטוט: „The computer system was set up and maintained by the hospital's medical informatics team which consisted of three people“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 35 · confirmed
+- **c13** לפי המאמר, מערכת המחשוב פעלה במלואה בתוך שש שעות מהגעת הצוות לאתר, 89 שעות אחרי הרעידה.
+  - ציטוט: „The computer system was fully operational within six hours of our arrival at the deployment site in Port au Prince, just 89 hours after the earthquake had struck.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 37 · confirmed
+- **c41** זמינות הרשת והמערכת עמדה על יותר מ-99.9%.
+  - ציטוט: „The network and system up times were more than 99.9%.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 11 · confirmed
+- **c72** לפי המאמר, בהאיטי נשמר גיבוי של רשומה על נייר לכל מטופל.
+  - ציטוט: „In Haiti, there was a backup paper record for each of the patients.“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 45 · confirmed
+- **c37** לדברי מרין, מכיוון שלאיש בהאיטי אין תעודת זהות, התמונות שימשו למעקב אחר מטופלים ולזיהוי על ידי קרוביהם.
+  - ציטוט: „As nobody in Haiti has identity cards, the photos were used to keep track of patients and for loved ones to identify them“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 39 · confirmed
+- **c38** לפי המאמר, כמה בני משפחה הצליחו לאתר את קרוביהם במאגר התמונות ולקבל מידע על מצבם.
+  - ציטוט: „We encountered several cases of family members who were able to locate their relatives in our database, based on their photographs“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 41 · confirmed
+- **c36** כל מטופל שוחרר, בדרך כלל לרחוב, עם דיסק ובו התיק הרפואי האישי שלו, כולל צילומי רנטגן וסריקות.
+  - ציטוט: „each patient was discharged – usually to the street – with a CD containing his personal medical file, including x-rays and scans“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 28 · confirmed
+- **c40** לפי כותבי המאמר, ההתקנה בהאיטי הייתה ההתקנה המבצעית הראשונה של מערכת מידע ורשומה רפואית אלקטרונית בבית חולים שדה.
+  - ציטוט: „the deployment at the Haiti field hospital was the first operational installation of a medical information administration system as well as an electronic medical record within a field hospital operation“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 16 · confirmed
+- **c32** לפי התקציר, 363 מהמטופלים היו ילדים מתחת לגיל 18.
+  - ציטוט: „363 of them were pediatric patients (younger than 18 years).“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 21 · confirmed
+- **c34** לפי התקציר, ביום התשיעי רוב המטופלים הגיעו בשל סיבה שאינה טראומה.
+  - ציטוט: „On the ninth day most of the patients who came to our hospital were due to a non-traumatic cause.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 22 · confirmed
+- **c33** לפי התקציר, יחידת הילודים של בית החולים הייתה היחידה באזור שנפגע.
+  - ציטוט: „and a neonatal unit, the sole one in the inflicted area.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 22 · confirmed
+- **c56** הישראלים הקימו בית ספר לילדים, רובם יתומים, שלמדו בין ההריסות.
+  - ציטוט: „The Israelis established a school for children, mostly orphans, who learned amid the rubble.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 106 · confirmed
+- **c57** לפי J., הצוות הקים אוהל נוסף למטופלים שסיימו טיפול אך לא היה להם בית לחזור אליו.
+  - ציטוט: „they erected one more tent — for patients who had been treated but had no home to which they could return.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 278 · confirmed
+- **c61** לפי J., כוח החילוץ של צה"ל הוביל או השתתף בחילוץ של ארבעה אנשים.
+  - ציטוט: „The IDF search-and-rescue force led or participated in the rescue of four individuals.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 281 · confirmed
+- **c42** לפי ג'רוזלם פוסט, בית החולים הישראלי היה בפער המתקן הרפואי המאורגן והמצויד ביותר בפורט-או-פראנס וזכה לשבחים רבים מרחבי העולם.
+  - ציטוט: „But the Israeli field hospital was by far the best-organized and -equipped medical facility in Port-au-Prince and the object of great praise from around the world.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 77 · confirmed
+- **c44** לפי J., התקשורת הבינלאומית סיקרה בהרחבה את בירן ואת אנשי המקצוע הישראלים על יעילותם בהקמת בית חולים פעיל.
+  - ציטוט: „The international media gave wide coverage to Biran and the Israeli medical and rescue professionals for their efficiency in setting up a functioning hospital“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 280 · confirmed
+- **c45** פרופ' אלי שוורץ אמר שאף מדינה בעולם לא יכלה לשלוח סיוע רפואי במהירות כזו.
+  - ציטוט: „No other country in the world could send medical relief so quickly“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 100 · confirmed
+- **c76** לבל אמר שהוא גאה מאוד במה שעשה צוות צה"ל.
+  - ציטוט: „Lebel was very proud of what the IDF team had done“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 86 · confirmed
+- **c73** לפי ג'רוזלם פוסט, בבית חולים שדה כזה לא מבקשים הסכמה מדעת מהמטופלים והפרטיות היא מותרות.
+  - ציטוט: „None of the sick or wounded is asked for his informed consent; providing privacy is an undreamed-of luxury“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 25 · confirmed
+- **c74** לפי מרין, אי היכולת לתקשר עם המטופלים בשפתם הקלה בכך שרק סיפקו טיפול בלי הסכמה והתייעצות, אך גבתה מחיר רגשי.
+  - ציטוט: „being unable to communicate with patients in their native tongue made it easier because they had only to give medical care without consent and consultation“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 50 · confirmed
+- **c51** לבל הודה שנאלצו להתפשר על ציוד, אפילו על כפפות.
+  - ציטוט: „We had to compromise on equipment, even gloves“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 76 · confirmed
+- **c53** הכירורגים התלבטו אם לשלוח קורבן חסר ישע לרחוב, שבו אין המשך טיפול, כשרגליו נרקבות.
+  - ציטוט: „the surgeons faced the dilemma of sending a completely helpless victim into the street where follow-up was not available.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 80 · confirmed
+- **c55** לדברי גולדברג, נולד תינוק במשקל 900 גרם, והוחלט לא לשקם אותו כי אי אפשר היה להשאירו בחיים.
+  - ציטוט: „One baby was born at 900 grams, but we decided not to resuscitate, as there was no way it could have been kept alive.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 94 · confirmed
+- **c54** לבל אמר שנעשו גם טעויות, אך הצוות עזר לכל מיני אנשים.
+  - ציטוט: „We also made some mistakes, but we helped all kinds of people.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 88 · confirmed
+- **c4** לפי תקציר של אנשי הצוות הישראלי, באזור נהרגו לפי הערכה 230,000 בני אדם, כ-250,000 נפצעו ולמעלה ממיליון איבדו את בתיהם.
+  - ציטוט: „The region suffered an estimated 230,000 fatalities with approximately 250,000 injured and more than one million people who lost their houses.“
+  - [Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי](https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B) · שורה 20 · confirmed
+- **c5** לפי הערכת ארגון הבריאות העולמי, כפי שדווח בתחילת הפעילות, נהרגו בין 50 אלף ל-100 אלף בני אדם.
+  - ציטוט: „על פי הערכת ארגון הבריאות העולמי, בין 50 אלף ל-100 אלף נהרגו“
+  - [מקור ראשון / NRG, האיטי: המשלחת מישראל החלה להקים בי"ח שדה, 2010](https://www.makorrishon.co.il/nrg/online/1/ART2/040/859.html) · שורה 111 · confirmed
+- **c6** לפי הערכות שפורסמו בימים הראשונים, כ-50 אלף בני אדם נהרגו באסון.
+  - ציטוט: „ועל פי ההערכות, כ-50 אלף בני אדם נהרגו באסון“
+  - [מקור ראשון / NRG, האיטי: המשלחת מישראל החלה להקים בי"ח שדה, 2010](https://www.makorrishon.co.il/nrg/online/1/ART2/040/859.html) · שורה 112 · confirmed
+- **c67** לפי תקציר ה-NEJM, ממשלת ישראל שלחה 230 אנשי כוח משימה צבאי לתמיכה בבית החולים.
+  - ציטוט: „The Israeli government dispatched 230 military task force personnel to support this field hospital.“
+  - [ASPR TRACIE (HHS), The Israeli Field Hospital in Haiti: Ethical Dilemmas](https://asprtracie.hhs.gov/technical-resources/resource/1248/the-israeli-field-hospital-in-haiti-ethical-dilemmas-in-early-disaster-response) · שורה 6 · confirmed
+- **c17** לפי ג'רוזלם פוסט, צוות בית החולים מנה 121 איש: 40 רופאים, 20 אחיות, 20 חובשים ופראמדיקים, ו-20 טכנאי מעבדה ורנטגן ואנשי מנהלה.
+  - ציטוט: „was staffed by a 121-member team with 40 doctors, 20 nurses, 20 paramedics and medics, 20 lab and X-ray technicians and administrators.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 29 · confirmed
+- **c18** לפי דיווח מתחילת הפעילות, מטוס ג'מבו עם 220 איש, ובהם 120 רופאים ואנשי צוות רפואי, נחת בפורט-או-פראנס.
+  - ציטוט: „מטוס ג'מבו ועליו 220 איש, בהם 120 רופאים ואנשי צוות רפואי נחת בבירה פורט או-פראנס.“
+  - [מקור ראשון / NRG, האיטי: המשלחת מישראל החלה להקים בי"ח שדה, 2010](https://www.makorrishon.co.il/nrg/online/1/ART2/040/859.html) · שורה 111 · confirmed
+- **c14** לפי ג'רוזלם פוסט, צוות צה"ל טס להאיטי פחות מ-24 שעות אחרי הרעידה.
+  - ציטוט: „the Israel Defense Forces team that flew to Haiti less than 24 hours after the horrific earthquake that shook Port-au-Prince“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 25 · confirmed
+- **c20** לפי המאמר, בית החולים הוקם במגרש כדורגל ליד שדה התעופה של פורט-או-פראנס.
+  - ציטוט: „which set up a field hospital at the soccer field near Port au Prince airport“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 16 · confirmed
+- **c21** לפי ג'רוזלם פוסט, המתקן הישראלי הוקם כאוהלים מסודרים במגרש כדורגל במרכז הבירה.
+  - ציטוט: „The Israeli facility, set up as neatly arranged tents in a soccer field in the capital’s center“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 29 · confirmed
+- **c22** לפי J., מיקום בית החולים נקבע בסופו של דבר בחצר האחורית של אחד מהתושבים היהודים המעטים בהאיטי.
+  - ציטוט: „which ended up being the backyard of one of Haiti’s few Jewish residents“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 273 · confirmed
+- **c16** לפי כתב ה-Jewish Journal, בית החולים של צה"ל הוקם בתוך 6 שעות מהגעת הצוות מישראל.
+  - ציטוט: „The IDF Field hospital set up in Haiti was set-up in a matter of 6 hours after the arrival of the team from Israel.“
+  - [Jewish Journal, ד"ר עופר מרין על הסיוע להאיטי, 2010](https://jewishjournal.com/uncategorized/82367/webcasts-idfs-dr-merin-discusses-israels-support-for-haitian-earthquake-victims/) · שורה 6 · confirmed
+- **c71** לפי המאמר, 14 עמדות עבודה, מחשבים ניידים, פוזרו בבית החולים.
+  - ציטוט: „Fourteen workstations were distributed throughout the hospital. We elected to use laptop computers as the workstation hardware“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · שורה 29 · confirmed
+- **c28** לדברי עופר מרין, טופלו 1,111 פצועים וחולים ובוצעו 315 ניתוחים.
+  - ציטוט: „A total of 1,111 wounded and sick were treated, and 315 operations were performed.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 40 · confirmed
+- **c29** לפי משרד החוץ הישראלי, כפי שצוטט ב-J., הצוות ביצע 319 ניתוחים מוצלחים וילדו 16 תינוקות, מהם שלושה בניתוח קיסרי.
+  - ציטוט: „the team treated more than 1,110 patients, did 319 successful surgeries and delivered 16 babies, including three by caesarean section, according to the Israeli Ministry of Foreign Affairs.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · שורה 281 · confirmed
+- **c31** לדברי ד"ר דורון גולדברג, בוצעו שישה ניתוחים קיסריים, אף שלא היו הדרך המועדפת בתנאי המחנה.
+  - ציטוט: „There were six cesarean sections, even though that was not the preferred means of delivery under camp conditions.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 92 · confirmed
+- **c30** לדברי מרין, 13 אנשים בלבד שטופלו בבית החולים מתו במהלך שהות של שבועיים.
+  - ציטוט: „Only 13 people treated in the tent hospital died during the two-week stay.“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · שורה 46 · confirmed
+- **c-aud-20261127-1** ג'רוזלם פוסט, על הכנס בשערי צדק: כל מטופל שוחרר, בדרך כלל לרחוב, עם דיסק ובו התיק הרפואי האישי שלו, כולל צילומי רנטגן וסריקות
+  - ציטוט: „each patient was discharged – usually to the street – with a CD containing his personal medical file“
+  - [Jerusalem Post, Out of Zion came the lifesavers](https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מאמר של אנשי הצוות (לוי, מרין ואחרים): רק מטופלים שהועברו למוסד רפואי אחר קיבלו סיכום שחרור מודפס ודיסק ובו בדיקות ההדמיה שלהם
+  - ציטוט: „Each patient who was discharged to another medical facility had been issued a printed discharge summary“
+  - [PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי נתוני הבנק העולמי, ההכנסה הלאומית לנפש בהאיטי ב-2010 הייתה כ-1,140 דולר, והיא אחת המדינות העניות בעולם.
+  - ציטוט: „1140“
+  - [World Bank, GNI per capita, Atlas method (current US$) – Haiti, NY.GNP.PCAP.CD](https://api.worldbank.org/v2/country/HTI/indicator/NY.GNP.PCAP.CD?date=2008:2010&format=json) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** J.: שמונה עשר אזרחים ו-218 חיילי מילואים הקימו ותחזקו שני אוהלי ניתוחים
+  - ציטוט: „Eighteen Israeli civilians and 218 reserve soldiers built and maintained two surgical tents“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** מאמר מפקדי בית החולים ב-NEJM: כוח משימה של 230 איש, ובית החולים היה עם חדר ניתוח אחד ושולחן ניתוחים יחיד
+  - ציטוט: „It had one operating room with a single table.“
+  - [Merin et al., The Israeli Field Hospital in Haiti — Ethical Dilemmas in Early Disaster Response, NEJM 2010 (archived PDF)](https://web.archive.org/web/20240802171459id_/https://www.sun.ac.za/english/faculty/healthsciences/cmel/Documents/The%20Israeli%20Field%20Hospital%20in%20Haiti.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** J.: ישראל הייתה המדינה הראשונה שהקימה בית חולים שדה
+  - ציטוט: „Israel was the first country to set up a field hospital after the Jan. 12 earthquake in Haiti.“
+  - [J. The Jewish News of Northern California, 26.2.2010](https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** ה-CDC האמריקאי: המכון הגלובלי של אוניברסיטת מיאמי ו-Project Medishare הקימו את בית החולים השדה הראשון בפורט-או-פראנס, ב-13 בינואר 2010
+  - ציטוט: „The UMGI/PM field hospital was established on January 13, 2010.“
+  - [CDC, MMWR 59(51), 2010](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5951a1.htm) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** PMC, מאמר על מערכת המידע בבית החולים השדה של צה"ל בהאיטי, 2010 · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC3000757
+- **src2** Prehospital and Disaster Medicine, Cambridge, תקציר על הפעלת בית החולים בהאיטי · reference · https://cambridge.org/core/journals/prehospital-and-disaster-medicine/article/p166-operating-a-field-hospital-after-the-earthquake-at-haiti-the-israeli-experience/09EBA7ADDB6E8860A8D7EFA58503C05B
+- **src3** J. The Jewish News of Northern California, 26.2.2010 · press · https://jweekly.com/2010/02/26/israels-go-to-guy-tells-how-he-brought-rescue-team-to-haiti/
+- **src4** מקור ראשון / NRG, האיטי: המשלחת מישראל החלה להקים בי"ח שדה, 2010 · press · https://www.makorrishon.co.il/nrg/online/1/ART2/040/859.html
+- **src5** Jerusalem Post, Out of Zion came the lifesavers · press · https://www.jpost.com/health-and-sci-tech/health/out-of-zion-came-the-lifesavers-169863
+- **src6** Jewish Journal, ד"ר עופר מרין על הסיוע להאיטי, 2010 · press · https://jewishjournal.com/uncategorized/82367/webcasts-idfs-dr-merin-discusses-israels-support-for-haitian-earthquake-victims/
+- **src7** וואלה, כתבה על בית החולים השדה בהאיטי · press · https://news.walla.co.il/item/1633694
+- **src8** ASPR TRACIE (HHS), The Israeli Field Hospital in Haiti: Ethical Dilemmas · official · https://asprtracie.hhs.gov/technical-resources/resource/1248/the-israeli-field-hospital-in-haiti-ethical-dilemmas-in-early-disaster-response
+- **src9001** World Bank, GNI per capita, Atlas method (current US$) – Haiti, NY.GNP.PCAP.CD · official · https://api.worldbank.org/v2/country/HTI/indicator/NY.GNP.PCAP.CD?date=2008:2010&format=json
+- **src9002** Merin et al., The Israeli Field Hospital in Haiti — Ethical Dilemmas in Early Disaster Response, NEJM 2010 (archived PDF) · other · https://web.archive.org/web/20240802171459id_/https://www.sun.ac.za/english/faculty/healthsciences/cmel/Documents/The%20Israeli%20Field%20Hospital%20in%20Haiti.pdf
+- **src9003** CDC, MMWR 59(51), 2010 · official · https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5951a1.htm
+
+## תמונות (59)
+
+- **m1** אישה הייתה נשואה בזרועותיה תינוק עטוף בשמיכה, ולצדה אחות וחיילת מחייכות. לפי התיאור, זה התינוק הראשון שנולד בבית החולים השדה של צה"ל בפורט-או-פראנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_First_Baby_Delivered_at_IDF_Field_Hospital_in_Haiti%2C_Jan_2010.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m3** שני רופאים עם פנסי ראש מנתחים באור חלש. לפי התיאור, אלה אריאל בר וחיים לבון בבית החולים השדה של צה"ל בהאיטי, ב-19 בינואר 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Medical_Aid_Team_Performing_Surgery_in_Haiti_Field_Hospital.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m4** רופא בכובע עם סמל חיל הרפואה בודק את גרונו של גבר. לפי התיאור, הרופא הוא עופר בלומפלד, והנבדק רופא מקומי מהאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Israeli_Doctor_Examines_Local_Doctor_in_Haiti.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m5** אחיות וחיילת מקיפות אם ותינוקה בתוך אוהל. לפי התיאור, התינוק נולד בבית החולים השדה של צה"ל, והאם בחרה לקרוא לו "ישראל".
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF-Haiti-Dotz17.01.10-14.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m6** חיילים מתחו יריעה על שלד מתכת של אוהל בלילה, על מדשאה. לפי התיאור, הם בונים את בית החולים השדה בפורט-או-פראנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Constructing_the_Field_Hospital.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m7** משאיות ומלגזות טוענות ארגזים ומשטחי ציוד בבסיס. לפי התיאור, המשלחת מתכוננת ליציאה להאיטי כדי להקים בית חולים שדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Organizing_Equipment_for_the_Aid_Delegation_to_Haiti_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m8** חיילים וחילצים בקסדות צהובות מתכופפים מעל גבר פצוע שמונח על אלונקה בין הריסות. לפי התיאור, זה חילוץ של פקיד האיטי בפורט-או-פראנס על ידי כוח החילוץ של צה"ל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building%2C_Jan_2010.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m9** רופא עם פנס ראש מזריק נוזל מזרק לפיו של פצוע. לפי התיאור, זה חיים לבון בבית החולים השדה של צה"ל, ב-19 בינואר 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Israeli_Doctor_Treats_Wounded.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m10** קצינים ישראלים בכובעי חיל הרפואה מדברים עם גבר בלבוש רפואי תכלת, בתוך אוהל גדול. לפי התיאור, מדובר במתנדבים אמריקאים שהצטרפו למשלחת הישראלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_American_Volunteers_Join_Israeli_Aid_Delegation.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m11** קצין ישראלי משוחח בחוץ עם רופאים בלבוש כירורגי. לפי התיאור, מדובר במתנדבים אמריקאים שהצטרפו למשלחת הישראלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_American_Volunteers_Join_Israeli_Aid_Delegation_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m12** קצין בכובע חיל הרפואה משוחח עם רופא בלבוש כירורגי, ומאחוריהם מטופלים באוהל. לפי התיאור, מדובר במתנדבים אמריקאים שהצטרפו למשלחת הישראלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_American_Volunteers_Join_Israeli_Aid_Delegation_%282%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m13** חילצים בקסדות צהובות מטפלים בפצוע שמונח על אלונקה בין הריסות. לפי התיאור, זה חילוץ של פקיד האיטי על ידי כוח החילוץ של צה"ל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces This photo was taken with Nikon D3 · רישיון: CC BY 2.0
+- **m19** מחנה אוהלים של תושבים שנעקרו מבתיהם ליד ארמון הנשיא בפורט-או-פראנס, 24 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:100124F-7951C-112_%284303743315%29.jpg · Wikimedia Commons · קרדיט: US Air Force from USA · רישיון: Public domain
+- **m20** תצלום לוויין של מרכז פורט-או-פראנס אחרי רעידת האדמה
+  - מקור: https://commons.wikimedia.org/wiki/File:2010_Haiti_Earthquake_%28After%29.jpg · Wikimedia Commons · קרדיט: U.S. Geological Survey · רישיון: CC0
+- **m21** תצלום לוויין של אותו אזור במרכז פורט-או-פראנס לפני הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:2010_Haiti_Earthquake_%28Before%29.jpg · Wikimedia Commons · קרדיט: U.S. Geological Survey · רישיון: CC0
+- **m22** מחלץ דרום-קוריאני בין תושבים בפורט-או-פראנס אחרי הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:2010%EB%85%84_1%EC%9B%94_%EC%95%84%EC%9D%B4%ED%8B%B0_%EB%8C%80%EC%A7%80%EC%A7%84_%ED%98%84%EC%9E%A5_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%8C%80_%EA%B8%B4%EA%B8%89%EA%B8%B0%EB%8F%99%ED%8C%80%EC%9E%A5_%EB%B0%B1%EA%B7%BC%ED%9D%A0.jpg · Wikimedia Commons · קרדיט: 서울특별시 소방재난본부(Seoul Metropolitan Fire &amp; Disaster Headquarters) · רישיון: CC BY-SA 4.0
+- **m23** הריסות באתר מלון מונטנה בפורט-או-פראנס, מרץ 2010, חודשיים אחרי הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cleanup_of_the_site_of_the_landmark_Hotel_Montana_is_photographed_March_12%2C_2010%2C_in_Port-au-Prince%2C_Haiti%2C_two_months_after_a_7.0-magnitude_earthquake_struck_the_area_100312-N-HX866-001.jpg · Wikimedia Commons · קרדיט: MCSN Spike Call · רישיון: Public domain
+- **m24** שברי בטון ומשטחים הרוסים באתר מלון מונטנה, מרץ 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Cleanup_of_the_site_of_the_landmark_Hotel_Montana_is_photographed_March_12%2C_2010%2C_in_Port-au-Prince%2C_Haiti%2C_two_months_after_a_7.0-magnitude_earthquake_struck_the_area_100312-N-HX866-002.jpg · Wikimedia Commons · קרדיט: MCSN Spike Call · רישיון: Public domain
+- **m25** באגר צהוב מפרק הריסות באתר מלון מונטנה, מרץ 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Cleanup_of_the_site_of_the_landmark_Hotel_Montana_is_photographed_March_12%2C_2010%2C_in_Port-au-Prince%2C_Haiti%2C_two_months_after_a_7.0-magnitude_earthquake_struck_the_area_100312-N-HX866-003.jpg · Wikimedia Commons · קרדיט: MCSN Spike Call · רישיון: Public domain
+- **m26** מבט דרך פתח בהריסות מלון מונטנה אל עובדים בחוץ, מרץ 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Cleanup_of_the_site_of_the_landmark_Hotel_Montana_is_photographed_March_12%2C_2010%2C_in_Port-au-Prince%2C_Haiti%2C_two_months_after_a_7.0-magnitude_earthquake_struck_the_area_100312-N-HX866-006.jpg · Wikimedia Commons · קרדיט: MCSN Spike Call · רישיון: Public domain
+- **m27** אנשי צוות ניקוי עומדים מול נוף העיר באתר מלון מונטנה, מרץ 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Cleanup_of_the_site_of_the_landmark_Hotel_Montana_is_photographed_March_12%2C_2010%2C_in_Port-au-Prince%2C_Haiti%2C_two_months_after_a_7.0-magnitude_earthquake_struck_the_area_100313-N-HX866-002.jpg · Wikimedia Commons · קרדיט: MCSN Spike Call · רישיון: Public domain
+- **m28** מבט מהאוויר על שכונה הרוסה בפורט-או-פראנס אחרי הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-108.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m29** אנשי צוות חילוץ מחלצים אישה מבניין שקרס בפורט-או-פראנס, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-N-6070S-010.jpg · Wikimedia Commons · קרדיט: Petty Officer 2nd Class Justin Stumberg · רישיון: Public domain
+- **m30** מלחים אמריקאים מכינים ארגזי מים בנמל התעופה של פורט-או-פראנס, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-N-6070S-015.jpg · Wikimedia Commons · קרדיט: Petty Officer 2nd Class Justin Stumberg · רישיון: Public domain
+- **m31** מטוסים ממתינים לפריקה בנמל התעופה של פורט-או-פראנס, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-N-6070S-018.jpg · Wikimedia Commons · קרדיט: Petty Officer 2nd Class Justin Stumberg · רישיון: Public domain
+- **m32** שני חיילים אמריקאים בודקים נקודת נחיתה אפשרית למסוק ליד בית חולים בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-001.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m33** שער הכניסה של בית חולים מקומי בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-002.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m34** שני חיילים אמריקאים משוחחים עם מנהל בית חולים מקומי בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-003.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m35** קצין רפואה אמריקאי משוחח עם רופא במסדרון של בית חולים מקומי בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-004.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m36** איש צוות ממתין ליד דלת חדר הניתוח בבית חולים מקומי בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-006.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m37** כניסה למחלקה בבית חולים מקומי עמוס, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-008.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m38** חובשים אמריקאים ומתנדבים מקומיים מטפלים בפצוע על מיטת שיזוף בבסיס שדה בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-009.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m39** חובשים אמריקאים ומתנדבים מקומיים חובשים רגל של פצוע בבסיס שדה, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-012.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m40** חייל אמריקאי ואיש נוסף מנחמים אישה שוכבת בתחנת עזרה ראשונה בבסיס שדה, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-014.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m41** חובשים ומתנדבים מטפלים ברגלו של פצוע בבסיס שדה בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-015.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m42** חובש אמריקאי מטפל בפציעה ברגלו של ילד בבסיס שדה בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-016.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m43** חייל אמריקאי עומד ליד קהל ילדים ומבוגרים שנאסף סביב בסיס שדה בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-017.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m44** אישה נושאת על ראשה קופסת מזון ותינוק בזרועה בתור לחלוקת מזון בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-019.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m45** אישה מקומית שנבחרה לסייע בבחירת הנכנסים לתור חלוקת מזון מושכת תינוק מתוך הקהל, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-022.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m46** חייל ואישה מקומית בוחרים מי יעבור לתור חלוקת המזון מתוך קהל גדול, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-024.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m47** ילדים ומבוגרים מצטופפים בציפייה למזון ולמים בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-025.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m48** קהל מאחורי מחסום בכיסאות לבנים מחכה למזון ולמים בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-027.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m49** חייל אמריקאי נושא ארגזי מנות מזון הומניטריות לנקודת החלוקה בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-030.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m50** ילד מציץ מעל כתפה של אישה מקומית בקהל שמחכה למזון, פורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-D-1852B-032.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m51** שלט בהריסות בפורט-או-פראנס מקבל פני נחתים אמריקאים ומבקש עזרה בפינוי גופות, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-F-1644L-080.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m53** חובש של חיל הים האמריקאי מנקה פצע נגוע ברגלו של גבר בבסיס קיליק בקארפור, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-N-6070S-002.jpg · Wikimedia Commons · קרדיט: Petty Officer 2nd Class Justin Stumberg · רישיון: Public domain
+- **m54** איש משמר החופים האמריקאי נושא ילדה פצועה בחבישה אל מסוק פינוי בפורט-או-פראנס, 19 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100119--0450H-106.jpg · Wikimedia Commons · קרדיט: Petty Officer 3rd Class Brandyn Hill · רישיון: Public domain
+- **m55** ילדה קטנה עומדת בין חיילים בקהל באתר חלוקת סיוע בפורט-או-פראנס, 19 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100119-D-1852B-076.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m56** אישה מבוגרת שהתעלפה מחום ומאבק מורמת מעל הקהל בידי מתנדבים באתר חלוקת סיוע, פורט-או-פראנס, 19 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100119-D-1852B-104.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m57** אישה מתחננת לפני חיילים שיתנו לה לעבור לנקודת חלוקת הסיוע בפורט-או-פראנס, 19 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100119-D-1852B-313.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+- **m58** בניין שקרס עם גג פח מקופל ושני עוברי אורח ברחוב בפורט-או-פראנס אחרי הרעידה
+  - מקור: https://commons.wikimedia.org/wiki/File:100116-F-1644L-048_%284285831344%29.jpg · Wikimedia Commons · קרדיט: US Air Force from USA · רישיון: Public domain
+- **m61** מכונית קבורה תחת גג פח שקרס בג'קמל, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-021.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m62** בניין לבנים הרוס וערימות הריסות בג'קמל, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-079.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m63** כיסא עץ בין שברי לבנים מול בניין הרוס בג'קמל, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-081.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m64** בניינים הרוסים עם קשתות ותריסים בג'קמל, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-082.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m65** תחנת דלק שהתמוטטה בג'קמל, 17 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100117-F-1644L-083.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m66** אישה עם סל על הראש עוברת ליד הריסות בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-F-1644L-088.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m67** שתי נשים הולכות בדרך ליד בניין הרוס בפורט-או-פראנס, 18 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100118-F-1644L-090.jpg · Wikimedia Commons · קרדיט: Master Sgt. Jeremy Lock · רישיון: Public domain
+- **m68** אישה עוברת ליד בניין שקרס בפורט-או-פראנס, 20 בינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_100120-D-1852B-0917.jpg · Wikimedia Commons · קרדיט: Fred W. Baker III · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m14** סרט של דובר צה"ל על בית החולים השדה שהוקם במגרש כדורגל בפורט-או-פראנס, עם תיעוד של פג שנולד שם. · https://www.youtube.com/watch?v=mzOAwIMcErg · Israel Defense Forces
+- **m15** סרט של צה"ל על עצמו: תיעוד מבית החולים השדה בהאיטי, ובו התינוק שנולד שם ונקרא "ישראל". · https://www.youtube.com/watch?v=-jHcwlKqYLo · Israel Defense Forces
+- **m16** דיווח של האו"ם מ-18 בינואר 2010 על בית החולים הישראלי בפורט-או-פראנס, שמביא טיפול מיוחד לילדים. · https://www.youtube.com/watch?v=dqI0ZC73ZHI · United Nations
+- **m17** קטע מ-ABC שבו דיאן סוייר מתרשמת מבית החולים של צה"ל בהאיטי. · https://www.youtube.com/watch?v=qkmV4NOEOc8 · vosizneias
+- **m18** כתבה בעברית על רעידת האדמה בהאיטי, שבה רופא אמריקאי מודה שמביך להשוות בין בית החולים האמריקאי לישראלי. · https://www.youtube.com/watch?v=eyHjOG4h7VQ · אורי רוזובסקי
+
+## מחלוקות (12)
+
+- כמה אנשים מתו באסון?
+  - תקציר של אנשי הצוות הישראלי: לפי הערכה 230,000 הרוגים, כ-250,000 פצועים ולמעלה ממיליון שאיבדו את בתיהם ‹c4›
+  - ארגון הבריאות העולמי, כפי שדווח בתחילת הפעילות: בין 50 אלף ל-100 אלף הרוגים ‹c5›
+  - הערכות מהימים הראשונים: כ-50 אלף הרוגים ‹c6›
+- מה היה גודל המשלחת?
+  - תקציר בכתב העת Prehospital and Disaster Medicine: 230 איש, ובהם 121 אנשי צוות רפואי ‹c10›
+  - סיכום מאמר ה-NEJM: ממשלת ישראל שלחה 230 אנשי כוח משימה צבאי. ‹c67›
+  - ג'רוזלם פוסט: צוות בית החולים מנה 121 איש, ובהם 40 רופאים, 20 אחיות, 20 חובשים ופראמדיקים ו-20 טכנאים ואנשי מנהלה ‹c17›
+  - דיווח מתחילת הפעילות: מטוס ג'מבו עם 220 איש, ובהם 120 רופאים ואנשי צוות רפואי ‹c18›
+- מתי יצא הצוות מישראל?
+  - כותבי התקציר: כ-50 שעות אחרי הרעידה ‹c12›
+  - ג'רוזלם פוסט: פחות מ-24 שעות אחרי הרעידה ‹c14›
+- היכן הוקם בית החולים?
+  - המאמר: במגרש כדורגל ליד שדה התעופה של פורט-או-פראנס ‹c20›
+  - ג'רוזלם פוסט: במגרש כדורגל במרכז הבירה ‹c21›
+  - J.: בחצר האחורית של אחד מהתושבים היהודים המעטים בהאיטי ‹c22›
+- כמה זמן לקח להקים את בית החולים?
+  - כותבי התקציר: בית החולים החל לפעול 89 שעות אחרי הרעידה ‹c12›
+  - דניאל בירן: בית החולים היה מוכן בתוך שמונה שעות ‹c15›
+  - כתב ה-Jewish Journal: בתוך 6 שעות מהגעת הצוות מישראל ‹c16›
+- כמה מחשבים היו בבית החולים?
+  - עופר מרין: 10 מחשבים ניידים ‹c70›
+  - המאמר: 14 עמדות עבודה, מחשבים ניידים ‹c71›
+- כמה ניתוחים בוצעו בבית החולים?
+  - המאמר: 242 ניתוחים ‹c26›
+  - התקציר: 244 ניתוחים ‹c27›
+  - עופר מרין: 315 ניתוחים ‹c28›
+  - משרד החוץ הישראלי, כפי שצוטט ב-J.: 319 ניתוחים מוצלחים ‹c29›
+- כמה לידות בניתוח קיסרי היו?
+  - משרד החוץ הישראלי, כפי שצוטט ב-J.: שלוש ‹c29›
+  - ד"ר דורון גולדברג: שש, אף שניתוח קיסרי לא היה הדרך המועדפת בתנאי המחנה ‹c31›
+- כמה מקרי מוות היו בבית החולים?
+  - התקציר: 17 ‹c27›
+  - עופר מרין: 13 בלבד, במהלך שהות של שבועיים ‹c30›
+- מי מהמטופלים קיבל דיסק בשחרורו, ומה היה בו?
+  - ג'רוזלם פוסט, על הכנס בשערי צדק: כל מטופל שוחרר, בדרך כלל לרחוב, עם דיסק ובו התיק הרפואי האישי שלו, כולל צילומי רנטגן וסריקות ‹c-aud-20261127-1›
+  - מאמר של אנשי הצוות (לוי, מרין ואחרים): רק מטופלים שהועברו למוסד רפואי אחר קיבלו סיכום שחרור מודפס ודיסק ובו בדיקות ההדמיה שלהם ‹c-aud-20261127-2›
+- כמה אנשים הקימו את בית החולים, וכמה חדרי ניתוח היו בו?
+  - J.: שמונה עשר אזרחים ו-218 חיילי מילואים הקימו ותחזקו שני אוהלי ניתוחים ‹c-aud-20261127-4›
+  - מאמר מפקדי בית החולים ב-NEJM: כוח משימה של 230 איש, ובית החולים היה עם חדר ניתוח אחד ושולחן ניתוחים יחיד ‹c-aud-20261127-5›
+- מי הקים את בית החולים השדה הראשון אחרי הרעידה?
+  - J.: ישראל הייתה המדינה הראשונה שהקימה בית חולים שדה ‹c-aud-20261127-6›
+  - ה-CDC האמריקאי: המכון הגלובלי של אוניברסיטת מיאמי ו-Project Medishare הקימו את בית החולים השדה הראשון בפורט-או-פראנס, ב-13 בינואר 2010 ‹c-aud-20261127-7›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.sun.ac.za/english/faculty/healthsciences/cmel/Documents/The%20Israeli%20Field%
+- המקור לא נפתח בהורדה: https://cambridge.org/core/services/aop-cambridge-core/content/view/3CD3132FC815C89C233FA8
+- המקור לא נפתח בהורדה: https://www.govinfo.gov/content/pkg/CREC-2010-07-14/html/CREC-2010-07-14-pt1-PgH5591-6.htm
+- המקור לא נפתח בהורדה: https://www.israelnationalnews.com/news/295578
+- מחלוקת שנרשמה במחקר: הזמן מההגעה עד תחילת הפעולה שונה בין המקורות: כ-6 שעות להקמת המערכות, 8 שעות עד אספקת הציוד וכ-16 שעות לפי ג'רוזלם פוסט; נתון 89 השעות מהרעידה עקבי יותר.
+- מחלוקת שנרשמה במחקר: מספר המטופלים מופיע כ-1,111 או "מעל 1,100", וטווח הפעילות מוצג כ-10 ימים (17–26 בינואר) בחלק מהמקורות.
+- מחלוקת שנרשמה במחקר: לא הצלחתי לאשר את תפקיד פיקוד העורף במשלחת; מקורות מציינים בעיקר את חיל הרפואה.

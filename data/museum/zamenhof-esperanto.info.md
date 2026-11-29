@@ -1,0 +1,512 @@
+# דף מידע: רופא העיניים היהודי מביאליסטוק שהמציא את האספרנטו, שפה שנייה משותפת לכל העמים
+
+`zamenhof-esperanto` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (107)
+
+- **c5** בביאליסטוק של סוף המאה ה-19 חיו פולנים, גרמנים ויהודים דוברי יידיש, כל קבוצה דיברה שפה אחרת, והם התייחסו בחשד לבני הקהילות האחרות.
+  - ציטוט: „Each group spoke a different language and viewed members of the other communities with suspicion.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 4 · confirmed
+- **c7** הוא סבר שהסיבה העיקרית לשנאה ולדעות הקדומות היא אי-הבנה הדדית שנגרמה מהיעדר שפה משותפת אחת.
+  - ציטוט: „He supposed that the main reason for the hate and prejudice lay in mutual misunderstanding, caused by the lack of one common language“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 15 · confirmed
+- **c18** ב-1887 פרסם זמנהוף ברוסית בכתב עת עצמי את חוברת הבכורה שלו בשם העט Doktoro Esperanto.
+  - ציטוט: „Ultimately, in 1887, under the pseudonym Doktoro Esperanto, Zamenhof self-published his inaugural pamphlet in Russian.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 11 · confirmed
+- **c3** זמנהוף נולד ב-15 בדצמבר 1859 (3 בדצמבר לפי הלוח הישן) בביאליסטוק שבאימפריה הרוסית.
+  - ציטוט: „Zamenhof was born on December 15 (December 3 OS), 1859 in the town of Białystok in the Russian Empire (now part of Poland).“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 14 · confirmed
+- **c64** זמנהוף התיישב בוורשה ב-1897 אחרי שנדד מעיר לעיר, ועבד שעות ארוכות כרופא עיניים.
+  - ציטוט: „He migrated from town to town before settling in Warsaw in 1897“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 24 · confirmed
+- **c103** אספרנטו התפשט לאסיה, אמריקה, המזרח התיכון ואפריקה.
+  - ציטוט: „Soon, Esperanto spread to Asia, North and South America, the Middle East and Africa.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 15 · confirmed
+- **c2** זמנהוף נולד ב-1859 למשפחה רב-לשונית של יהודים משכילים בעיר ביאליסטוק הרב-אתנית בצפון-מזרח פולין.
+  - ציטוט: „was born in 1859 to a polyglot family of emancipated Jews, in the multi-ethnic city of Białystok, in northeastern Poland.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 7 · confirmed
+- **c4** לפי המקור, זמנהוף נולד כבן בכור מבין תשעה ילדים.
+  - ציטוט: „אליעזר לודוויג זמנהוף נולד בשנת 1859 כבן בכור בין9 ילדים“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 32 · confirmed
+- **c11** אביו ואבי אביו של זמנהוף היו מורים לשפות.
+  - ציטוט: „His father, Markus Zamenhof, and his grandfather, Fabian Zamenhof, were teachers of French and German“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 5 · confirmed
+- **c8** לפי האנציקלופדיה היהודית, בעיר דוברו ארבע שפות שונות, ולעובדה זו ייחס זמנהוף את המחלוקות וחוסר ההבנה המתמידים שהטרידו את העיר.
+  - ציטוט: „four different languages were spoken there, and to this fact he attributed the constant dissensions and misunderstandings which disturbed the city.“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 7 · confirmed
+- **c6** זמנהוף היה עצוב ומתוסכל מהריבים הרבים בין קבוצות האוכלוסייה בביאליסטוק.
+  - ציטוט: „Zamenhof was saddened and frustrated by the many quarrels between these groups.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 15 · confirmed
+- **c10** הוריו יעדו אותו ללמוד רפואה, אך חלומו היה להמציא שפה בין-לאומית.
+  - ציטוט: „הוריו יעדו אותו ללמוד רפואה , אולם חלומו היה להמציא שפה בין-לאומית“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 32 · confirmed
+- **c1** ל.ל. זמנהוף, יהודי מביאליסטוק שהוכשר כרופא במוסקבה, חלם זה שנים על דרך שבה קבוצות שונות יוכלו לתקשר בקלות ובשלום.
+  - ציטוט: „L.L. Zamenhof – a Jewish man from Białystok who had trained as a doctor in Moscow – had dreamed of a way for diverse groups of people to communicate easily and peacefully.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 5 · confirmed
+- **c12** עד 1878 פרויקט השפה של זמנהוף, Lingwe uniwersala, היה כמעט גמור.
+  - ציטוט: „By 1878, his project Lingwe uniwersala was almost finished.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 18 · confirmed
+- **c14** במשך שלוש שנים עבד זמנהוף על היידיש וחיבר לה דקדוק שעדיין לא פורסם (לפי האנציקלופדיה היהודית ב-1905).
+  - ציטוט: „For three years he worked at Yiddish and compiled a grammar which is still unpublished“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 7 · confirmed
+- **c15** ב-1879 כתב זמנהוף את הדקדוק הראשון של היידיש.
+  - ציטוט: „In 1879, Zamenhof wrote the first grammar of the Yiddish language, which he published in part years later in the Yiddish magazine Lebn un visnshaft.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 21 · confirmed
+- **c43** בעקבות הפוגרומים ברוסיה ב-1882 הצטרף זמנהוף לתנועה הציונית המוקדמת, חיבת ציון.
+  - ציטוט: „In 1882, a wave of pogroms in the Russian empire motivated Zamenhof to take part in the early Zionist movement, the Hibbat Zion.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 22 · confirmed
+- **c45** זמנהוף היה חבר פעיל בחובבי ציון בוורשה וחבר בוועדתה המנהלת.
+  - ציטוט: „he became an active member of Chovevei Zion in Warsaw, served on its executive committee“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 9 · confirmed
+- **c44** זמנהוף הציע בשלב מוקדם מושבה יהודית בעמק נהר המיסיסיפי.
+  - ציטוט: „He proposed instead that a Jewish colony be established on a 60-square mile tract on the fertile Mississippi River“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 8 · confirmed
+- **c46** בתוך שנים ספורות איבד זמנהוף את אמונתו בציונות ופנה להמצאת שפה אוניברסלית שתבטל אי-הבנה ושנאה בעולם.
+  - ציטוט: „Within a few years, he had lost faith in Zionism and turned his efforts to inventing a universal language that would eliminate misunderstanding and enmity in the world.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 7 · confirmed
+- **c47** ב-1901 פרסם זמנהוף ברוסית את "הילליזם", ובו טען שהפרויקט הציוני לא יפתור את בעיות העם היהודי.
+  - ציטוט: „in 1901 published a statement in Russian with the title Hillelism, in which he argued that the Zionist project could not solve the problems of the Jewish people.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 22 · confirmed
+- **c48** זמנהוף פרסם פילוסופיה דתית בשם הומארניסמו, המבוססת על תורתו של הלל הזקן.
+  - ציטוט: „Besides his linguistic work, Zamenhof published a religious philosophy he called Homaranismo“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 26 · confirmed
+- **c23** בשלב מוקדם יותר, לפי האנציקלופדיה היהודית, רק אחרי כמה ניסיונות כושלים למצוא מו"ל פרסם ב-1887 את החוברת הראשונה.
+  - ציטוט: „it was not until 1887 that, after several unsuccessful attempts to find a publisher, he gave to the world his first brochure“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 7 · confirmed
+- **c16** במשך שנתיים ניסה זמנהוף לגייס כסף לפרסום החוברת, עד שקיבל עזרה כספית מאבי כלתו לעתיד.
+  - ציטוט: „For two years he tried to raise funds to publish a booklet describing the language until he received the financial help from his future wife's father.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 19 · confirmed
+- **c22** לפי המקור העברי, זמנהוף פרסם את יסודות השפה ב-1887 אחרי עשר שנות עבודה.
+  - ציטוט: „זמנהוף פרסם את יסודות השפה ב- 1887 ,לאחר עשר שנות עבודה“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 32 · confirmed
+- **c13** לפי האנציקלופדיה היהודית, זמנהוף הגיע למסקנה ששפה לא תהפוך לאמצעי תקשורת אוניברסלי אם תזדהה עם לאום או ארץ מסוימים, ולכן עליה להיות ניטרלית.
+  - ציטוט: „he finally reached the conclusion that no language could ever become a universal medium of communication if it identified itself with any individual nationality or country; it must be neutral.“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 7 · confirmed
+- **c32** האספרנטו נועד לשמש שפה שנייה אוניברסלית שתקדם הבנה בין-לאומית, ולא להחליף את שפת האם של אף אחד.
+  - ציטוט: „Esperanto would serve as a universal second language that would help promote international understanding“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 12 · confirmed
+- **c24** עבור זמנהוף השפה לא הייתה רק כלי תקשורת אלא דרך לקידום דו-קיום שליו בין אנשים ותרבויות שונים.
+  - ציטוט: „For Zamenhof this language, far from being merely a communication tool, was a way of promoting the peaceful coexistence of different people and cultures.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 19 · confirmed
+- **c31** באספרנטו אין מין דקדוקי לשמות עצם, כך שאין צורך לתהות אם שולחן הוא זכר או נקבה.
+  - ציטוט: „Nouns do not have grammatical gender, so you never have to wonder whether a table is masculine or feminine.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 13 · confirmed
+- **c65** לפי ה-Jewish Press, האספרנטו ניסה לשלב רעיונות מהיידיש וממבנה העברית.
+  - ציטוט: „Although a substantive analysis of the structure of Esperanto is well beyond the scope of this article, it conspicuously incorporates some of Zamenhof’s Yiddish work“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 12 · confirmed
+- **c66** לפי ה-Jewish Press, זמנהוף טען שכל אדם יכול ללמוד את השפה היטב בשבוע, וטולסטוי למד אותה כנראה בשלוש-ארבע שעות.
+  - ציטוט: „Tolstoy reportedly learned it in three to four hours.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 13 · confirmed
+- **c38** בתחילה האמין זמנהוף שהפרויקט ימשוך בעיקר יהודים משכילים כמוהו.
+  - ציטוט: „At first, Zamenhof assumed his project would appeal primarily to emancipated Jews like him.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 12 · confirmed
+- **c39** לפי האנציקלופדיה היהודית, בבניית השפה התייחס זמנהוף בעיקר לצורכי בני עמו דוברי היידיש.
+  - ציטוט: „In compiling his universal language Zamenhof appears to have regarded primarily the needs of his Yiddish-speaking coreligionists“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 9 · confirmed
+- **c41** זמנהוף תיאר את היהודים כנעולים בגטו ונתונים לקללת השנאה האתנית.
+  - ציטוט: „I saw them locked up in a ghetto and as a result they were exposed to the terrible curse of ethnic hatred“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 18 · confirmed
+- **c42** לפי ה-Jewish Press, זמנהוף כתב ב-1905 שיהדותו הייתה הסיבה העיקרית שבגללה מסר את עצמו לרעיון אחד, חלום אחדות המין האנושי.
+  - ציטוט: „My Jewishness has been the main reason why, from earliest childhood, I have given my all for a single great idea, a single dream“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 15 · confirmed
+- **c36** לפי האנציקלופדיה היהודית, הצלחת החוברת הייתה מיידית והאספרנטו הלך וצבר פופולריות.
+  - ציטוט: „The success of his pamphlet was immediate, and from that time to the present Esperanto has steadily increased in popularity.“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · שורה 8 · confirmed
+- **c51** בקונגרס הראשון ב-1905 בבולון-סור-מר, לפי ה-Jewish Press, התכנסו 700 משתתפים מ-20 מדינות ויותר מ-300 אגודות אספרנטו פעלו בעולם.
+  - ציטוט: „By 1905, there were more than 300 Esperanto associations around the world and that same year, the first annual Esperanto Congress convened in Boulogne-sue-Mer, France with 700 attendees from 20 nations.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 28 · confirmed
+- **c52** בקונגרס הראשון כל הנאומים נישאו באספרנטו, ומשתתפים שלא יכלו אחרת לתקשר ביניהם שוחחו בשפה.
+  - ציטוט: „all addresses were made in Esperanto and all attendees, who were otherwise unable to communicate with each other, conversed in Esperanto.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 28 · confirmed
+- **c53** בקונגרס הוכרזה האספרנטיזם כתנועה ניטרלית מבחינה פוליטית, דתית ומוסרית.
+  - ציטוט: „Esperantism was declared to be a politically, religiously, and morally neutral movement“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 30 · confirmed
+- **c56** ביוני 1906 נהרגו כמאתיים יהודים בפוגרום בביאליסטוק עיר הולדתו של זמנהוף.
+  - ציטוט: „In June 1906, in his native Białystok, some two hundred Jews were killed in a pogrom.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 17 · confirmed
+- **c57** בנאומו בקונגרס בז'נבה אמר זמנהוף שהמחסומים בין העמים עדיין גבוהים ועבים להחריד ושהאספרנטיסטים צרים עליהם.
+  - ציטוט: „To you Esperantists I merely wish to say that the barriers between the nations are still appallingly high and thick, and it is these that we are laying siege to.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 18 · confirmed
+- **c63** זמנהוף כתב שיר שהולחן והוא עדיין מושר כהמנון בכינוסי אספרנטו.
+  - ציטוט: „At the dawn of the movement, Zamenhof wrote a poem that was set to music and is still sung as an anthem at Esperanto gatherings.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 33 · confirmed
+- **c58** ב-1912, בקונגרס בקרקוב, פרש זמנהוף ממנהיגות התנועה.
+  - ציטוט: „In 1912, at the Universal Congress in Krakow, Zamenhof stepped down as leader of the movement.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 20 · confirmed
+- **c69** לפי ה-Jewish Press, מלחמת העולם הראשונה ניפצה את תקוותיו של זמנהוף, ובצירוף עומס עבודה פגעה בבריאותו.
+  - ציטוט: „World War I devastated Zamenhof’s hopes of uniting all people and his disappointment, coupled with his over-ambitious work schedule, adversely affected his health“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 34 · confirmed
+- **c68** זמנהוף נפטר ב-14 באפריל 1917 בוורשה ונקבר בבית הקברות היהודי ברחוב אוקופובה.
+  - ציטוט: „Zamenhof died in Warsaw on April 14, 1917, and is buried in the Okopowa Street Jewish Cemetery in that city.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 24 · confirmed
+- **c96** זמנהוף נפטר ב-1917 ונקבר בבית הקברות היהודי ברחוב אוקופובה בוורשה.
+  - ציטוט: „זמנהוף נפטר בשנת 1917 ונקבר בבית הקברות היהודי ברחוב אוקופובה בוארשה“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 34 · confirmed
+- **c71** אדם נורה ליד ורשה וזופיה גורשה לטרבלינקה.
+  - ציטוט: „Adam, the eldest, was shot near Warsaw. Zofia was deported to Treblinka.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 25 · confirmed
+- **c72** לידיה זמנהוף נרצחה בטרבלינקה בספטמבר 1942, לאחר שהצטרפה לדת הבהאית.
+  - ציטוט: „She too, in September 1942, died in Treblinka.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 25 · confirmed
+- **c73** לפי היטלר, האספרנטו היה ראיה למזימה יהודית להשתלט על העולם.
+  - ציטוט: „According to Hitler, Esperanto was evidence of a Jewish plot to take over the world.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 23 · confirmed
+- **c74** הגסטאפו קיבל פקודות מפורשות לחפש את צאצאיו של זמנהוף.
+  - ציטוט: „During the Third Reich, the Gestapo received specific orders to search for the descendants of Zamenhof.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 23 · confirmed
+- **c87** אגודת האספרנטו העולמית הועמדה לפרס נובל לשלום יותר ממאה פעמים.
+  - ציטוט: „has been nominated for the Nobel Peace Prize more than 100 times in recognition of its“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 17 · confirmed
+- **c83** ב-1985 קיבל אונסק"ו החלטה המעודדת מדינות להכניס אספרנטו לתוכניות הלימוד.
+  - ציטוט: „In 1985, UNESCO passed a resolution encouraging countries to add Esperanto to their school curricula.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 25 · confirmed
+- **c90** רחובות נקראו על שם זמנהוף בערים רבות בעולם, ובכללן ירושלים ותל אביב.
+  - ציטוט: „Streets are named for Zamenhof in many cities around the globe, including Jerusalem and Tel Aviv“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 8 · confirmed
+- **c89** כוכב הלכת הקטן (1462) זמנהוף נקרא על שמו ונתגלה ב-6 בפברואר 1938.
+  - ציטוט: „The minor planet (1462) Zamenhof is named in his honor. It was discovered on February 6, 1938 by Yrjö Väisälä.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 37 · confirmed
+- **c92** יום הולדתו, 15 בדצמבר, נחגג מדי שנה כיום זמנהוף בידי דוברי אספרנטו.
+  - ציטוט: „His birthday, December 15, is celebrated annually as Zamenhof Day by users of Esperanto.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 39 · confirmed
+- **c93** בביאליסטוק זמנהוף הוא גאוות העיר.
+  - ציטוט: „לודוויג זמנהוף , ממציא האספרנטו , הוא גאוות העיר“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 8 · confirmed
+- **c95** מרכז זמנהוף בביאליסטוק נפתח ב-15 בדצמבר 2009, ביום השנה ה-150 להולדתו.
+  - ציטוט: „מרכז זמנהוף נפתח ב- 15 דצ ב מבר 2009 ,ביום השנה ה- 150 להולדתו של זמנהוף“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 24 · confirmed
+- **c91** דת אומוטו היפנית מכבדת את זמנהוף כאל ומעודדת את השימוש באספרנטו בקרב חסידיה.
+  - ציטוט: „Zamenhof is honored as a deity by the Japanese religion Oomoto, which encourages the use of Esperanto among its followers.“
+  - [Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף](https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography) · שורה 38 · confirmed
+- **c102** סוכנות PAP דיווחה כי כשלושים תלמידים מסיימים קורס אספרנטו מדי יום.
+  - ציטוט: „with reportedly 30 students completing an Esperanto course every day“
+  - [PAP, 100th death anniversary of Esperanto father, 2017](https://www.pap.pl/en/news/news%2C290420%2C100th-death-anniv-esperanto-father-poland.html) · שורה 10 · confirmed
+- **c50** הצרפתים התלהבו מהאספרנטו, אך נוצרה בעיה: הוא נראה להם יהודי מדי.
+  - ציטוט: „French intellectuals were more enthusiastic, but they had a problem: It was too Jewish.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 15 · confirmed
+- **c54** ועדת האספרנטו עשתה מאמצים גדולים להסתיר את יהדותו של זמנהוף, במיוחד מהעיתונות הצרפתית.
+  - ציטוט: „the Esperanto Committee went to great lengths to conceal his Jewishness, particularly from the French press, then deeply embroiled in the Dreyfus Affair.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 29 · confirmed
+- **c55** לפי ה-Jewish Review of Books, מתוך 700 מאמרים בעיתונות על קונגרס 1905 רק אחד הזכיר שזמנהוף יהודי.
+  - ציטוט: „of 700 newspaper articles about the gathering, only one mentioned he was Jewish“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 16 · confirmed
+- **c59** הוא חסם בקשה של אספרנטיסט יהודי לברך את הכינוס בשם העם היהודי.
+  - ציטוט: „He also blocked a request by a Jewish Esperantist to salute the gathering in the name of the Jewish people.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 20 · confirmed
+- **c60** בתגובה לביקורת בעיתון אידי ניו-יורקי כתב זמנהוף שכל אספרנטיסט יודע שהוא יהודי, כי מעולם לא הסתיר זאת.
+  - ציטוט: „Every Esperantist in the world knows full well that I am a Jew, because I have never hidden the fact“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 21 · confirmed
+- **c61** שבועון אנטישמי בגרמניה קרא לאנטישמים ללמוד אספרנטו כדי לתקשר עם ארגונים אנטישמיים במדינות אחרות.
+  - ציטוט: „An anti-Semitic weekly in Germany had urged fellow anti-Semites to learn Esperanto, the better to communicate with anti-Semitic organizations in other countries.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 6 · confirmed
+- **c76** ב-1922 אסרה ממשלת צרפת את לימוד האספרנטו בכל האוניברסיטאות הצרפתיות.
+  - ציטוט: „In 1922, the French government went a step further and banned the teaching of Esperanto at all French universities“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 21 · confirmed
+- **c77** לפי The Conversation, נציג איראן בחבר הלאומים הציע לאמץ את האספרנטו כשפת יחסים בין-לאומיים.
+  - ציטוט: „Shortly thereafter, the Iranian delegate to the League of Nations proposed that Esperanto be adopted as the language of international relations.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 20 · confirmed
+- **c49** לפי ביקורת ב-Jewish Press, זמנהוף דחה במסעו לאחד את העולם באספרנטו לא רק את הציונות אלא גם את היהדות המסורתית.
+  - ציטוט: „In his drive to unite the world through Esperanto, he rejected not only Zionism, but also traditional Judaism“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 21 · confirmed
+- **c101** לפי ה-Jewish Press, זמנהוף הפך ל"כישלון": האספרנטו נותר בעיקר סקרנות היסטורית ויש לראותו ככישלון.
+  - ציטוט: „Esperanto remains largely a historical curiosity; and, in the final analysis, it must be viewed as a failure.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 37 · confirmed
+- **c27** לפי ה-Jewish Review of Books, זמנהוף בנה את האספרנטו על תשע מאות שורשים ממקורות אירופיים שונים.
+  - ציטוט: „Zamenhof based Esperanto on nine hundred roots, derived from various European languages.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 31 · confirmed
+- **c28** לפי חוברת משרד החינוך, השפה מכילה 16 כללי דקדוק ללא יוצאים מן הכלל וכ-100 אלף שורשים.
+  - ציטוט: „השפה מכילה 16 כ ללי דקדוק ללא יוצאים מהכלל וכ- 100 אלף שורשים“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 34 · confirmed
+- **c29** לפי ה-Jewish Press, האספרנטו כולל כ-900 שורשים משותפים לשפות רומאניות רבות ו-16 כללי דקדוק.
+  - ציטוט: „He claimed that Esperanto, which incorporates some 900 roots common to many Romance languages and 16 grammatical rules“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 13 · confirmed
+- **c85** לפי ה-Jewish Press, זמנהוף הועמד לפרס נובל לשלום 13 פעמים אך לא זכה.
+  - ציטוט: „Zamenhof was nominated for the Nobel Peace Prize 13 times, but he never won it“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 38 · confirmed
+- **c86** לפי The Conversation, בין 1907 למותו קיבל זמנהוף 14 מועמדויות לפרס נובל לשלום ולא זכה.
+  - ציטוט: „Between 1907 and his death in 1917, Zamenhof received 14 nominations for the Nobel Peace Prize, though he never won the award.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 16 · confirmed
+- **c97** לפי ה-Jewish Review of Books, עד כ-שני מיליון איש דוברים אספרנטו, וכאלפיים כשפת אם.
+  - ציטוט: „Today, by a generous estimate, up to two million people speak Esperanto, maybe two thousand as a mother tongue.“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · שורה 8 · confirmed
+- **c98** לפי ה-Jewish Press, יש כיום כמיליון דוברים וקוראים של השפה.
+  - ציטוט: „There are currently a million devotees who speak and read the language“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 36 · confirmed
+- **c99** לפי חוברת משרד החינוך, בעולם כ-1.5 מיליון דוברי אספרנטו.
+  - ציטוט: „יש כיום בעולם כ- 1.5 מיליון דוברי אספרנטו“
+  - [משרד החינוך, חוברת על יהדות ביאליסטוק](https://meyda.education.gov.il/files/noar/bialistok1.pdf) · שורה 34 · confirmed
+- **c78** לפי The Conversation, ההצעה נפסלה בווטו של הנציג הצרפתי, שחשש לירידת מעמד הצרפתית בדיפלומטיה.
+  - ציטוט: „However, this proposal was vetoed by the French delegate, who feared that the French language would lose its position of prestige in diplomacy.“
+  - [The Conversation, A brief history of Esperanto](https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025) · שורה 21 · confirmed
+- **c79** לפי ה-Jewish Press, תומכי האספרנטו נכשלו בשכנוע חבר הלאומים לתמוך בו כשפה בין-לאומית רשמית.
+  - ציטוט: „Esperanto suffered perhaps its greatest failure soon after, when its supporters failed to persuade the League of Nations to support it as the official international language.“
+  - [The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof](https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/) · שורה 34 · confirmed
+- **c109** ל.ל. זמנהוף היה רופא עיניים יהודי מביאליסטוק, והוא ממציא האספרנטו.
+  - ציטוט: „Ludwik Lejzer Zamenhof (15 December 1859 – 14 April 1917) was a Polish-Jewish ophthalmologist who created Esperanto.“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 1 · confirmed
+- **c110** ל.ל. זמנהוף היה רופא עיניים יהודי מביאליסטוק, והוא ממציא האספרנטו.
+  - ציטוט: „He was born into a Jewish family in Białystok, then part of the Russian Empire and now in Poland, and spent most of his“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 56 · confirmed
+- **c112** ממציא: ל.ל. זמנהוף, רופא עיניים יהודי מביאליסטוק
+  - ציטוט: „Ludwik Lejzer Zamenhof (15 December 1859 – 14 April 1917) was a Polish-Jewish ophthalmologist who created Esperanto.“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 1 · confirmed
+- **c113** ממציא: ל.ל. זמנהוף, רופא עיניים יהודי מביאליסטוק
+  - ציטוט: „He was born into a Jewish family in Białystok, then part of the Russian Empire and now in Poland, and spent most of his“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 56 · confirmed
+- **c114** מאז: 26 ביולי 1887
+  - ציטוט: „The first textbook, known as the Unua Libro, appeared in Warsaw on 26 July 1887, in Russian, signed Doktoro Esperanto –“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 10 · confirmed
+- **c115** זכויות: נמסרו לנחלת הכלל
+  - ציטוט: „In the book he renounced all personal rights to the language: it was to belong to everyone.“
+  - [Esperantopedia: L. L. Zamenhof: the creator of Esperanto](https://esperantopedia.org/about/zamenhof/) · שורה 10 · confirmed
+- **c116** הכרה: החלטת אונסק"ו במונטווידאו, 1954
+  - ציטוט: „Resolution adopted on December 10th, 1954, in the eighteenth plenary-meeting.“
+  - [Blog (mesg2012) reproducing the UNESCO General Conference resolutions of 1954 and 1985: Resolutions of UNESCO in 1954 and 1985](https://mesg2012.blogspot.com/2014/04/unesco_20.html) · שורה 8 · confirmed
+- **c117** בסוף מצא מו"ל בוורשה, חיים קלטר.
+  - ציטוט: „La 14an de julio 1887 (la 26an de julio, laŭ la Gregoria kalendaro) en la presejo de Ĥaim Kelter (Varsovio) aperis“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://sezonoj.ru/2020/07/unua/) · שורה 2 · confirmed
+- **c118** בסוף מצא מו"ל בוורשה, חיים קלטר.
+  - ציטוט: „It was printed in Warsaw by Chaim Kelter and paid for with the dowry of Zamenhof's fiancée, Klara Silbernik.“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://esperantopedia.org/about/history/) · שורה 6 · confirmed
+- **c119** הספר יצא לראשונה ברוסית ב-26 ביולי 1887.
+  - ציטוט: „La 14an de julio 1887 (la 26an de julio, laŭ la Gregoria kalendaro) en la presejo de Ĥaim Kelter (Varsovio) aperis“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://sezonoj.ru/2020/07/unua/) · שורה 2 · confirmed
+- **c120** הספר יצא לראשונה ברוסית ב-26 ביולי 1887.
+  - ציטוט: „Esperanto was published on 26 July 1887 in Warsaw by Ludwik Lejzer Zamenhof.“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://esperantopedia.org/about/history/) · שורה 1 · confirmed
+- **c121** בפתח הספר ויתר על כל הזכויות בשפה ומסר אותה לנחלת הכלל.
+  - ציטוט: „Lingvo internacia, simile al ĉiu nacia, estas socia propraĵo, kaj la aŭtoro por ĉiam forlasas ĉiujn personajn rajtojn al ĝi.“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://sezonoj.ru/2020/07/unua/) · שורה 21 · confirmed
+- **c122** השם אספרנטו לשפה עצמה התקבע רק ב-1889, כשאנשים התחילו להשתמש בשם העט של זמנהוף כשם השפה.
+  - ציטוט: „the early speakers began referring to it as Esperanto in 1889“
+  - [WorldAtlas: 10 Facts About Esperanto, The World's International Language](https://www.worldatlas.com/articles/10-facts-about-esperanto-the-world-s-international-language.html) · שורה 6 · confirmed
+- **c123** פרסום הספר מסמן את ראשית תנועת האספרנטו.
+  - ציטוט: „On July 26, 1887, the Unua Libro (English: First Book) was published, marking the founding of the Esperanto movement.“
+  - [Ancient Pages: On This Day In History: Unua Libro 'First Book' Describing Esperanto Published – On July 26, 1887](https://ancientpages.com/2016/07/26/day-history-unua-libro-first-book-describing-esperanto-published-july-26-1887) · שורה 1 · confirmed
+- **c124** האספרנטו נועד להיות שפה שנייה לכל אדם בעולם, לצד שפת האם ולא במקומה.
+  - ציטוט: „כלומר, שפה שילמדו אותה ברחבי העולם, לצד שפת המקום, והיא תשמש לתקשורת בינלאומית.“
+  - [מכון דוידסון לחינוך מדעי (מכון ויצמן): הרופא שניסה לאחד את העולם](https://davidson.org.il/read-experience/sciencehistory/%D7%94%D7%A8%D7%95%D7%A4%D7%90-%D7%A9%D7%A0%D7%99%D7%A1%D7%94-%D7%9C%D7%90%D7%97%D7%93-%D7%90%D7%AA-%D7%94%D7%A2%D7%95%D7%9C%D7%9D/) · שורה 33 · confirmed
+- **c126** לפני האספרנטו פעלה תנועת הוולאפיק, ורבים מחבריה עברו לשפה החדשה.
+  - ציטוט: „As Volapük collapsed, however, it also contributed converts, sometimes whole clubs of them (as in Nürnberg),“
+  - [Jordan, UCSD: Esperanto & Esperantism](https://pages.ucsd.edu/~dkjordan/scriptorium/esperantism.html) · שורה 55 · confirmed
+- **c127** ב-1954 הפכה האגודה לארגון מייעץ רשמי של אונסק"ו.
+  - ציטוט: „the Universal Esperanto Association has had consultative relations with UNESCO since 1954.“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://esperantopedia.org/about/history/) · שורה 100 · confirmed
+- **c130** אונסק"ו קבע שמה שהשיג האספרנטו בקשרים אינטלקטואליים ובקירוב עמים תואם את מטרותיו ואת האידיאלים שלו.
+  - ציטוט: „Recognizes that these results correspond with the aims ans ideals of Unesco“
+  - [Lingvo.org: Esperanto kaj UN (text of UNESCO resolution IV.1.4.422)](https://lingvo.org/un) · שורה 38 · confirmed
+- **c131** אונסק"ו קבע שמה שהשיג האספרנטו בקשרים אינטלקטואליים ובקירוב עמים תואם את מטרותיו ואת האידיאלים שלו.
+  - ציטוט: „Takes note of the results attained by Esperanto in the field of international intellectual relations“
+  - [Lingvo.org: Esperanto kaj UN (text of UNESCO resolution IV.1.4.422)](https://lingvo.org/un) · שורה 37 · confirmed
+- **c132** בקורסים של דואולינגו עברו באספרנטו 3.38 מיליון לומדים, נכון לדצמבר 2020.
+  - ציטוט: „מאז השיקו את קורס האספרנטו במאי 2015, עברו בכל קורסי האספרנטו בשפות השונות בדואלינגו 3.38 מיליון לומדים.“
+  - [דבר העובדים בארץ ישראל (davar1): ניצן צבי כהן, כשד"ר אספרנטו פגש את מיסטר זום, 11 בדצמבר 2020](http://www.davar1.co.il/267554/) · שורה 23 · confirmed
+- **c133** ב-1907 התפצלה התנועה סביב רפורמות בשפה, ומהפיצול נולדה השפה המתוכננת אידו.
+  - ציטוט: „The split took away some leaders, but most speakers stayed with Esperanto.“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://esperantopedia.org/about/history/) · שורה 33 · confirmed
+- **c134** ב-1907 התפצלה התנועה סביב רפורמות בשפה, ומהפיצול נולדה השפה המתוכננת אידו.
+  - ציטוט: „backed a reformed Esperanto called Ido“
+  - [La Ondo de Esperanto (sezonoj.ru): La Unua Libro](https://esperantopedia.org/about/history/) · שורה 33 · confirmed
+- **c138** בספר הראשון יש מילון עם 917 שורשים
+  - ציטוט: „En tiu folio estis prezentitaj 917 radikoj.“
+  - [Universala Esperanto-Asocio (uea.facila.org): La Unua Libro](https://uea.facila.org/artikoloj/lingvo/la-unua-libro/) · שורה 7 · confirmed
+- **c139** בספר הראשון יש מילון עם 917 שורשים
+  - ציטוט: „En folio aparte se incluía el primer diccionario, que era unidireccional (esperanto-ruso) y constaba de 917 raíces léxicas.“
+  - [Universala Esperanto-Asocio (uea.facila.org): La Unua Libro](https://bibliotekoj.org/esperantajbitoj/pongamos-que-hablo-de-madrid.html) · שורה 66 · confirmed
+- **c-aud-20261127-1** הוא למד רפואה במוסקבה ובוורשה, ובמשך שנים חלם על דרך שבה קבוצות שונות יוכלו לתקשר בקלות ובשלום.
+  - ציטוט: „pursued general medical studies at Warsaw and Moscow“
+  - [The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig](https://www.jewishencyclopedia.com/articles/15156) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי ה-Jewish Review of Books: כמאתיים
+  - ציטוט: „some two hundred Jews were killed in a pogrom“
+  - [Jewish Review of Books, The Great Family Circle](https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי האנציקלופדיה יודאיקה (בספרייה היהודית הווירטואלית): 70 הרוגים ו-90 פצועים קשה
+  - ציטוט: „resulting in 70 Jews being killed and 90 gravely injured“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Bialystok](https://www.jewishvirtuallibrary.org/bialystok) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי מקור אחר, ב-1879 כתב את אחד הדקדוקים הראשונים של היידיש.
+  - ציטוט: „he wrote one of the first grammars of the“
+  - [Jewish Currents, July 26: Esperanto](https://jewishcurrents.org/july-26-esperanto) · audit 2026-11-27 · confirmed
+
+## מקורות (21)
+
+- **src2** The Conversation, A brief history of Esperanto · press · https://theconversation.com/a-brief-history-of-esperanto-the-135-year-old-language-of-peace-hated-by-hitler-and-stalin-alike-186025
+- **src3** Книга еврейской мудрости (Jewage), ביוגרפיה של זמנהוף · reference · https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography
+- **src4** Jewish Review of Books, The Great Family Circle · press · https://jewishreviewofbooks.com/articles/2493/the-great-family-circle/
+- **src7** משרד החינוך, חוברת על יהדות ביאליסטוק · official · https://meyda.education.gov.il/files/noar/bialistok1.pdf
+- **src8** The Jewish Encyclopedia, ערך Zamenhof, Lazarus Ludwig · reference · https://www.jewishencyclopedia.com/articles/15156
+- **src9** The Jewish Press, The Zionism and Judaism of Esperanto Founder Ludwik Zamenhof · press · https://jewishpress.com/the-zionism-and-judaism-of-esperanto-founder-ludwik-zamenhof/
+- **src10** PAP, 100th death anniversary of Esperanto father, 2017 · press · https://www.pap.pl/en/news/news%2C290420%2C100th-death-anniv-esperanto-father-poland.html
+- **src11** Esperantopedia: L. L. Zamenhof: the creator of Esperanto · organisation · https://esperantopedia.org/about/zamenhof/
+- **src12** Blog (mesg2012) reproducing the UNESCO General Conference resolutions of 1954 and 1985: Resolutions of UNESCO in 1954 and 1985 · other · https://mesg2012.blogspot.com/2014/04/unesco_20.html
+- **src13** La Ondo de Esperanto (sezonoj.ru): La Unua Libro · other · https://sezonoj.ru/2020/07/unua/
+- **src14** La Ondo de Esperanto (sezonoj.ru): La Unua Libro · other · https://esperantopedia.org/about/history/
+- **src15** WorldAtlas: 10 Facts About Esperanto, The World's International Language · press · https://www.worldatlas.com/articles/10-facts-about-esperanto-the-world-s-international-language.html
+- **src16** Ancient Pages: On This Day In History: Unua Libro 'First Book' Describing Esperanto Published – On July 26, 1887 · press · https://ancientpages.com/2016/07/26/day-history-unua-libro-first-book-describing-esperanto-published-july-26-1887
+- **src17** מכון דוידסון לחינוך מדעי (מכון ויצמן): הרופא שניסה לאחד את העולם · organisation · https://davidson.org.il/read-experience/sciencehistory/%D7%94%D7%A8%D7%95%D7%A4%D7%90-%D7%A9%D7%A0%D7%99%D7%A1%D7%94-%D7%9C%D7%90%D7%97%D7%93-%D7%90%D7%AA-%D7%94%D7%A2%D7%95%D7%9C%D7%9D/
+- **src18** Jordan, UCSD: Esperanto & Esperantism · other · https://pages.ucsd.edu/~dkjordan/scriptorium/esperantism.html
+- **src19** Lingvo.org: Esperanto kaj UN (text of UNESCO resolution IV.1.4.422) · organisation · https://lingvo.org/un
+- **src20** דבר העובדים בארץ ישראל (davar1): ניצן צבי כהן, כשד"ר אספרנטו פגש את מיסטר זום, 11 בדצמבר 2020 · press · http://www.davar1.co.il/267554/
+- **src21** Universala Esperanto-Asocio (uea.facila.org): La Unua Libro · organisation · https://uea.facila.org/artikoloj/lingvo/la-unua-libro/
+- **src22** Universala Esperanto-Asocio (uea.facila.org): La Unua Libro · organisation · https://bibliotekoj.org/esperantajbitoj/pongamos-que-hablo-de-madrid.html
+- **src9001** Jewish Virtual Library (Encyclopaedia Judaica), Bialystok · reference · https://www.jewishvirtuallibrary.org/bialystok
+- **src9002** Jewish Currents, July 26: Esperanto · press · https://jewishcurrents.org/july-26-esperanto
+
+## תמונות (55)
+
+- **m1** לוחית זיכרון כהה עם כיתוב בהונגרית ובאספרנטו לזמנהוף, 1859–1917, שהוצבה בפארק האספרנטו בפץ' שבהונגריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eszperant%C3%B3_Park%2C_Gedenkmauer%2C_Gedenktafel_Ludwik_Lejzer_Zamenhof%2C_2022_P%C3%A9cs.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 3.0
+- **m2** שלט רחוב בצרפת, "סמטת ד"ר לז'ר לודוויק זמנהוף, יוזם האספרנטו, 1859–1917".
+  - מקור: https://commons.wikimedia.org/wiki/File:All%C3%A9e_du_Docteur_Lejzer_Ludwik_Zamenhof_in_Toulouse_01.jpg · Wikimedia Commons · קרדיט: Przemysław Wierzbowski · רישיון: CC BY-SA 3.0
+- **m3** קברו של זמנהוף בבית הקברות היהודי ברחוב אוקופובה, עם מצבת אבן וכתובת באספרנטו, בסביבת עצים ועלי שלכת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_Lazaro_Ludoviko_Zamenhof_-_04.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+- **m4** מצבת הקבר של זמנהוף מקרוב, עם הכיתוב "Doktoro Lazaro Ludoviko Zamenhof, kreinto de Esperanto".
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_Lazaro_Ludoviko_Zamenhof_-_02.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+- **m5** פסיפס של כוכב ירוק עם האות E על האדמה לפני קברו של זמנהוף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_Lazaro_Ludoviko_Zamenhof_-_03.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+- **m6** מבט כללי על קברו של זמנהוף: מדרגות, מעקה שחור, פסיפס הכוכב ומצבת האבן ביניהן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_Lazaro_Ludoviko_Zamenhof_-_01.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+- **m7** פסל פרווה של זמנהוף מברונזה, עם משקפיים, זקן ופרפר, ועל דש הז'קט כוכב. הכיתוב על הבסיס: L. Zamenhof. הפסל נמצא בכיכר האספרנטו בשואזי-לה-רואה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Buste_Ludwik_Lejzer_Zamenhof_Place_Esp%C3%A9ranto_-_Choisy-le-Roi_%28FR94%29_-_2022-04-07_-_2.jpg · Wikimedia Commons · קרדיט: Chabe01 · רישיון: CC BY-SA 4.0
+- **m8** עמוד השער של המהדורה הצרפתית של הספר הראשון, "Langue internationale" מאת Dr. Esperanto, ורשה 1887.
+  - מקור: https://commons.wikimedia.org/wiki/File:Unua_Libro_fr_001.png · Wikimedia Commons · קרדיט: Ludwik Lejzer Zamenhof · רישיון: Public domain
+- **m14** קברו של זמנהוף בבית הקברות היהודי בוורשה, עם פרחים אדומים ומעקה שחור
+  - מקור: https://commons.wikimedia.org/wiki/File:Grave_of_L._L._Zamenhof.jpg · Wikimedia Commons · קרדיט: Yair Haklai · רישיון: CC BY-SA 4.0
+- **m15** קברו של זמנהוף בבית הקברות היהודי בוורשה, 2017: מצבת אבן ופסיפס כוכב ירוק
+  - מקור: https://commons.wikimedia.org/wiki/File:Gr%C3%B3b_Ludwika_Zamenhofa_na_cmentarzu_%C5%BCydowskim_w_Warszawie_2017.jpg · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m17** מצבת קברו של זמנהוף ופסיפס הכוכב לפניה, בבית הקברות ברחוב אוקופובה
+  - מקור: https://commons.wikimedia.org/wiki/File:LL_Zamenhof_grave.jpg · Wikimedia Commons · קרדיט: Reuvenk · רישיון: CC BY-SA 3.0
+- **m18** אנשים מתאספים סביב מצבת קברו של זמנהוף בוורשה; לפי הארכיון, נאום של אודו בויוויד
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-tombo_Bujwid.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m19** צעירים אספרנטיסטים עם דגל ליד קבר זמנהוף אחרי טקס, 1957
+  - מקור: https://commons.wikimedia.org/wiki/File:Pola_Esperantisto_1957_flormetado_junuloj.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m20** קהל מול קברו של זמנהוף, בתאריך 15.4.1923 שכתוב בראש התצלום; לפי הארכיון, חוג האספרנטו "קונקורדו"
+  - מקור: https://commons.wikimedia.org/wiki/File:Tombo_de_Zamenhof.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m21** אלפי אספרנטיסטים צועדים בשקט ליד קבר זמנהוף בוורשה, הקונגרס העולמי 1959
+  - מקור: https://commons.wikimedia.org/wiki/File:UK_1959_Zamenhof-tombo.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m22** קבוצה סביב קברו של זמנהוף בוורשה בציון מאה שנים למותו, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:Varsovio%2C_tombo_de_Ludoviko_Zamenhof%2C_oma%C4%9Do_2017.jpg · Wikimedia Commons · קרדיט: KuboF Hromoslav · רישיון: CC BY-SA 4.0
+- **m23** גלויה משנת 1922: קבוצת אספרנטיסטים ליד קבר זמנהוף, עם דגל הכוכב הירוק
+  - מקור: https://commons.wikimedia.org/wiki/File:Weisenfeld1.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m25** קברו של זמנהוף ב-2007, עם פסיפס הכוכב מכוסה עפר ופרחים אדומים
+  - מקור: https://commons.wikimedia.org/wiki/File:Zamenhof-grave-2007.jpg · Wikimedia Commons · קרדיט: Håkan Henriksson (Narking) · רישיון: CC BY 3.0
+- **m26** קבוצה סביב קבר זמנהוף בוורשה, 1921, כשעל הקבר שלט לבן פשוט
+  - מקור: https://commons.wikimedia.org/wiki/File:Zamenhof-tombo_1921.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m27** קברו של זמנהוף, מבט רחב על המצבה, הפסיפס והמעקה
+  - מקור: https://commons.wikimedia.org/wiki/File:Zamenhof-Tombo.jpg · Wikimedia Commons · קרדיט: Fotanto · רישיון: CC BY-SA 4.0
+- **m28** קברו של זמנהוף בוורשה, צולם ב-2017, מאה שנים אחרי מותו
+  - מקור: https://commons.wikimedia.org/wiki/File:Zamenhof-tombo.jpg · Wikimedia Commons · קרדיט: Vajlhajmano · רישיון: CC BY-SA 4.0
+- **m29** ועד המארגן של הקונגרס האספרנטי הכל-פולני הראשון ליד הקבר, ורשה 1922
+  - מקור: https://commons.wikimedia.org/wiki/File:Zamenhoftombo_1922.jpg · Wikimedia Commons · קרדיט: H. Cwilich · רישיון: Public domain
+- **m30** קהל בהלוויית זמנהוף בוורשה; הרס"ן נויברט נואם בשם האספרנטיסטים הגרמנים, אפריל 1917
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-entombigo_03.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m31** הורדת ארון זמנהוף לקבר בהלווייתו בוורשה, 1917
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-entombigo_04.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m32** אספרנטיסטים מוורשה עם הרס"ן נויברט בהלוויית זמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-entombigo_05.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m33** אנטוני גרבובסקי, נשיא האגודה האספרנטית הפולנית, נואם בהלוויית זמנהוף בוורשה
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-entombigo_Grabowski.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m34** ד"ר ס' פוזנאנסקי, מטיף בית הכנסת של ורשה, נואם בהלוויית זמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:LLZ-entombigo_Poznanski.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m35** הוועד הראשון של האגודה האספרנטית של ורשה, שנוסדה ב-1888; זמנהוף יושב במרכז
+  - מקור: https://commons.wikimedia.org/wiki/File:1900-proks-societo-varsovia.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m36** משפחות זמנהוף ומישו בקונגרס האספרנטו הראשון, בולון-סור-מר 1905
+  - מקור: https://commons.wikimedia.org/wiki/File:1905-uk-z-m.jpg · Wikimedia Commons · קרדיט: Henri Caudevelle (1861–1936) · רישיון: Public domain
+- **m37** הוועדה הלשונית של תנועת האספרנטו, קיימברידג', 1907
+  - מקור: https://commons.wikimedia.org/wiki/File:1907-lingva-komitato.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m38** מושב הפתיחה של הקונגרס העולמי של האספרנטו בדרזדן, 1908
+  - מקור: https://commons.wikimedia.org/wiki/File:1908_UK_Dresdeno.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0
+- **m39** דיוקן של זמנהוף בז'קט כהה, עם סיכת כוכב על הדש
+  - מקור: https://commons.wikimedia.org/wiki/File:1908-kl-t-zamenhof.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m40** הגנרל סבר, זמנהוף ואשתו ואחרים בקונגרס החמישי בברצלונה, 1909
+  - מקור: https://commons.wikimedia.org/wiki/File:1909_5-a_UK_-_S%C3%A9bert_kaj_Zamenhof_%28albumo_Posenaer%29.jpg · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: Public domain
+- **m41** זמנהוף ליד שולחן העבודה שלו בוורשה, 1910
+  - מקור: https://commons.wikimedia.org/wiki/File:1910-Universo-p322-llzdet.jpg · Wikimedia Commons · קרדיט: Matuszewski, Ignacy (1856-1943) · רישיון: Public domain
+- **m42** הרופאים האספרנטיסטים בקונגרס באנטוורפן, 1911; במרכז יושבים אנרי דור וזמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:1911_Sepa_Universala_Kongreso_Antverpeno_Kuracistoj.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m43** שלט תצוגה ברחוב זמנהוף בביאליסטוק, עם תצלום "בית לודוויק זמנהוף" מ-1935
+  - מקור: https://commons.wikimedia.org/wiki/File:20191110_135005_Zamenhofa_Street_in_Bia%C5%82ystok.jpg · Wikimedia Commons · קרדיט: Rakoon · רישיון: CC0
+- **m44** הבמה בפתיחה החגיגית של הקונגרס התשיעי בברן, 1913
+  - מקור: https://commons.wikimedia.org/wiki/File:9a_UK_Berno%2C_1913.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m45** אדם ולודוויק זמנהוף בקדמת קבוצת משתתפים בקונגרס בברן, 1913
+  - מקור: https://commons.wikimedia.org/wiki/File:Adamo_Ludoviko_Zamenhof.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m46** משתתפי הקונגרס השלישי בקיימברידג', 1907: סבר, זמנהוף, הרולד בולינגברוק מודי ואשת סבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Bolingbroke_Mudie_Zamenhof_1907.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m47** צילום קבוצתי של משתתפים בקונגרס הראשון בבולוניה-סיר-מר, 1905, מאחורי בני הזוג זמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:Boulogne-sur-Mer_1905.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m48** דיוקן של ד"ר זמנהוף, מתוך אוסף בין בספריית הקונגרס
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._L.L._Zamenhof_LCCN2014682819.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m49** צילום קבוצתי גדול של משתתפי הקונגרס השני של האספרנטו בז'נבה, 1906
+  - מקור: https://commons.wikimedia.org/wiki/File:Esperantomuseum_2.jpg · Wikimedia Commons · קרדיט: Unknown · רישיון: Public domain
+- **m50** משפחת זמנהוף בקונגרס בדרזדן, 1908: זמנהוף, אשתו קלרה ושלושת האחים
+  - מקור: https://commons.wikimedia.org/wiki/File:Familio_Zamenhof_UK_1908.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m51** תצלום אולפן של ארבעה אנשים בבגדי חורף; לפי הארכיון, משפחת זמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:GdZ-Familio_Zamenhof.png · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m52** דיוקן חתום של ד"ר זמנהוף, יוצר האספרנטו
+  - מקור: https://commons.wikimedia.org/wiki/File:Gesigneerd_portret_van_dr%2C_SFA002004009.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m53** מועדון השיחה האספרנטי בקופנהגן בפגישה עם זמנהוף, 1908
+  - מקור: https://commons.wikimedia.org/wiki/File:Konversacia_Esperantista_Klubo_Kopenhago_1908-2.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m54** פגישת מועדון האספרנטו בקופנהגן עם לודוויק וקלרה זמנהוף, 1908
+  - מקור: https://commons.wikimedia.org/wiki/File:Konversacia_Esperantista_Klubo_Kopenhago_1908.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m55** קבוצת רופאים בוורשה, 1889; לפי הארכיון זמנהוף ביניהם
+  - מקור: https://commons.wikimedia.org/wiki/File:Kuracista_grupo_Warszawa_1889.jpg · Wikimedia Commons · קרדיט: Odo Bujwid · רישיון: Public domain
+- **m56** גלויה מהקונגרס הרביעי של האספרנטו, 1908: קהל מול כניסת בניין הקונגרס
+  - מקור: https://commons.wikimedia.org/wiki/File:Lefevre_postcard_1.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m57** דיוקן של זמנהוף בישיבה, מצולם בקונגרס הרביעי בדרזדן, 1908
+  - מקור: https://commons.wikimedia.org/wiki/File:LL_Zamenhof_1908_Otto_Mayer.jpg · Wikimedia Commons · קרדיט: Otto Mayer · רישיון: Public domain
+- **m59** דיוקן מצולם משופר של זמנהוף, עם משקפיים וזקן
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik_Zamenhof_PIC_1-N-659.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m60** דיוקן של זמנהוף ליד שולחן, עם כוכב ואות הצטיינות על דש הז'קט
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwik_Zamenhof_PIC_1-N-660.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m61** מושב הפתיחה של הקונגרס הרביעי בדרזדן, 1908; ביניהם מארי הנקל וזמנהוף
+  - מקור: https://commons.wikimedia.org/wiki/File:Malferma_kunsido_de_UK_1908.jpg · Wikimedia Commons · קרדיט: nekonata · רישיון: Public domain
+- **m62** מושב הפתיחה של הקונגרס החמישי בברצלונה, 6 בספטמבר 1909
+  - מקור: https://commons.wikimedia.org/wiki/File:Malferma_kunsido_UK_1909.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m63** קבוצת אספרנטיסטים פולנים בצילום אולפן; זמנהוף יושב במרכז, לצד אנטוני גרבובסקי ואחרים
+  - מקור: https://commons.wikimedia.org/wiki/File:Matuszewski_esperantistoj.jpg · Wikimedia Commons · קרדיט: Matuszewski, Ignacy (1858-1919) · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m9** כתבה של חדשות כאן על התחייה של האספרנטו, השפה שנועדה לגשר בין עמים. · https://www.youtube.com/watch?v=SNnm6YTNdF8 · כאן | חדשות - תאגיד השידור הישראלי
+- **m10** סרטון בעברית על 26 ביולי 1887, היום שבו הרופא היהודי זמנהוף פרסם את ספרו הראשון ובו תיאר את השפה החדשה. · https://www.youtube.com/watch?v=aIuAGuwP4_I · Noam Ziv נועם זיו
+- **m11** הרצאה של ההיסטוריון הנרי אברמסון על זמנהוף, היהודי הפולני שהמציא את האספרנטו. · https://www.youtube.com/watch?v=FwAFan_NZTw · Henry Abramson
+- **m12** קטע ארכיון קצר של כעשר שניות, המתואר כצילום החי היחיד של זמנהוף נואם. · https://www.youtube.com/watch?v=B-eoCMVedQo · Historical Film Society
+- **m13** סרטון של הקונסוליה הפולנית בניו יורק על לודוויק זמנהוף, רופא יהודי-פולני ויוצר האספרנטו. · https://www.youtube.com/watch?v=77OIsLwZyvI · PolishConsulateNYC
+
+## מחלוקות (5)
+
+- כמה שורשים יש באספרנטו?
+  - בספר הראשון יש מילון עם 917 שורשים ‹c138, c139›
+  - לפי ה-Jewish Review of Books, השפה נבנתה על תשע מאות שורשים ממקורות אירופיים שונים ‹c27›
+  - לפי חוברת משרד החינוך, בשפה כ-100 אלף שורשים ‹c28›
+  - לפי ה-Jewish Press, בשפה כ-900 שורשים משותפים לשפות רומאניות רבות ‹c29›
+- כמה פעמים הועמד זמנהוף לפרס נובל לשלום?
+  - לפי ה-Jewish Press, 13 פעמים, ולא זכה ‹c85›
+  - לפי The Conversation, 14 מועמדויות בין 1907 למותו, ולא זכה ‹c86›
+- כמה דוברי אספרנטו יש כיום?
+  - לפי ה-Jewish Review of Books, על פי הערכה נדיבה עד כשני מיליון איש דוברים אספרנטו, ואולי כאלפיים מהם כשפת אם. ‹c97›
+  - לפי ה-Jewish Press, כמיליון דוברים וקוראים ‹c98›
+  - לפי חוברת משרד החינוך, כ-1.5 מיליון ‹c99›
+- מה עשה חבר הלאומים עם ההצעה לאמץ אספרנטו?
+  - לפי The Conversation, הנציג הצרפתי הטיל וטו, כי חשש לירידת מעמד הצרפתית בדיפלומטיה ‹c78›
+  - לפי ה-Jewish Press, תומכי האספרנטו לא הצליחו לשכנע את חבר הלאומים לתמוך בה כשפה בין-לאומית רשמית ‹c79›
+- כמה יהודים נהרגו בפוגרום בביאליסטוק ביוני 1906?
+  - לפי ה-Jewish Review of Books: כמאתיים ‹c-aud-20261127-2›
+  - לפי האנציקלופדיה יודאיקה (בספרייה היהודית הווירטואלית): 70 הרוגים ו-90 פצועים קשה ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לפי האנציקלופדיה היהודית (1905), הדקדוק ליידיש שחיבר זמנהוף עדיין לא פורסם, ולפי מקור אחר זמנהוף פרסם אותו בחלקו שנים מאוחר יותר בכתב העת ביידיש Lebn un visnshaft.
+
+## הערות מהדרך
+
+- אזהרת מקורות: 2 Wikipedia pages among the sources
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/july-26-esperanto
+- המקור לא נפתח בהורדה: https://www.lasteuropeans.eu/en/?p=1422
+- המקור לא נפתח בהורדה: https://www.ilei.info/dok/rezolucioj_unesko_1954-1985.pdf
+- המקור לא נפתח בהורדה: https://esperanto-france.org/IMG/pdf/uea_-_intervention_unesco_2023.pdf
+- מחלוקת שנרשמה במחקר: מקום ההוצאה הראשונה של הספר ב-1887: מקור אחד אומר ורשה, ובויקיפדיה כתוב שיצא קודם ברוסית ואחריו במהדורות בשפות אחרות
+- מחלוקת שנרשמה במחקר: יש מקורות שמגדירים את זמנהוף כ'פולני' ואחרים כיהודי מהאימפריה הרוסית
+- מחלוקת שנרשמה במחקר: מספר דוברי האספרנטו נתון במחלוקת, מאלפים בודדים ועד כשני מיליון לפי Ethnologue
+- מחלוקת שנרשמה במחקר: זמנהוף ביטל את הדגשת יהדותו בהילליזם והפך אותו להומרניזם בגלל התנגדות בתנועה, ולכן יש מחלוקת על מידת הזיהוי של האספרנטו עם יהדות

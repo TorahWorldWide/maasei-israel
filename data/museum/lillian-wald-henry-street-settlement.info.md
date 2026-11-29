@@ -1,0 +1,368 @@
+# דף מידע: האחות ליליאן וולד הביאה טיפול לבתי המהגרים בניו יורק והקימה את הנרי סטריט
+
+`lillian-wald-henry-street-settlement` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c2** וולד נולדה למשפחה יהודית בסינסינטי, אוהיו, ב-10 במרץ 1867, וגדלה בילדות של פריבילגיות.
+  - ציטוט: „Born the third of four children to a Jewish family in Cincinnati, Ohio on March 10, 1867, Lillian D. Wald experienced a childhood of privilege.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 3 · confirmed
+- **c28** וולד טבעה את המונח "אחות בריאות הציבור" לאחיות שעבדו מחוץ לבתי חולים בקהילות עניות ובינוניות.
+  - ציטוט: „for nurses who worked outside hospitals in poor and middle-class communities“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 16 · confirmed
+- **c15** בשל הצפיפות והיעדר תחזוקה של הבניינים, תושבי בתי הדירות חלו לעתים קרובות.
+  - ציטוט: „Because of the cramped quarters and lack of upkeep on the buildings, many tenement residents were frequently sick.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 5 · confirmed
+- **c22** בעזרת מימון ממתנדבים וחברים הקימו וולד ומרי ברוסטר ב-1893 את שירות האחיות המבקרות.
+  - ציטוט: „With funding from philanthropists and friends, Wald and Mary Brewster, her friend and colleague, established the Visiting Nurses Service in 1893.“
+  - [My Jewish Learning, Lillian Wald](https://www.myjewishlearning.com/article/lillian-wald/) · שורה 19 · confirmed
+- **c29** האחיות השיבו להפניות מרופאים ומחולים וקיבלו שכר לפי יכולת התשלום של המטופל.
+  - ציטוט: „responded to referrals from physicians and patients, and received fees based on the patient's ability to pay“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 16 · confirmed
+- **c31** וולד החליטה מוקדם שאחיות הנרי סטריט יהיו לא עדתיות ויגבו תשלום רק מי שיכול לשלם.
+  - ציטוט: „Wald early resolved that the Henry Street nurses would be nonsectarian and would charge fees only to those who could pay.“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 48 · confirmed
+- **c24** כעבור שנה עברה וולד לרחוב הנרי 265 והקימה את בית הקהילה המפורסם הנרי סטריט.
+  - ציטוט: „One year later, Wald moved to 265 Henry Street and founded the renowned Henry Street Settlement House.“
+  - [My Jewish Learning, Lillian Wald](https://www.myjewishlearning.com/article/lillian-wald/) · שורה 19 · confirmed
+- **c75** כיום הנרי סטריט סטלמנט נשאר מוסד קבוע בלואר איסט סייד ומעניק גישה לבריאות, שירותים חברתיים ואמנויות ביותר מ-50 תוכניות.
+  - ציטוט: „Today, Henry Street Settlement remains a neighborhood fixture in the Lower East Side, giving New Yorkers access to health care, social services, and the arts across more than 50 programs.“
+  - [NewYork-Presbyterian Health Matters, Lillian Wald: A Pioneer in Public Health](https://www.nyp.org/healthmatters/lillian-wald-a-pioneer-in-public-health-and-serving-the-community) · שורה 58 · confirmed
+- **c13** לפי Aish, עד שנת 1900 הלואר איסט סייד היתה השכונה הצפופה ביותר בעולם, עם יותר מ-700 תושבים לאקר.
+  - ציטוט: „By the year 1900, the Lower East Side was the most crowded neighborhood in the world, with over 700 residents per acre.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 21 · confirmed
+- **c71** ב-1965 נבחרה וולד להיכל התהילה של אמריקאים גדולים באוניברסיטת ניו יורק.
+  - ציטוט: „In 1965, she was elected to the Hall of Fame of Great Americans at New York University.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 27 · confirmed
+- **c1** ליליאן ד' וולד נולדה ב-10 במרץ 1867 בסינסינטי, אוהיו, כבתה השנייה והילדה השלישית מבין ארבעה ילדים של מקס ד' וולד ושל מיני שוורץ וולד.
+  - ציטוט: „Lillian D. Wald was born on March 10, 1867, in Cincinnati, Ohio, the second daughter and third of four children of Max D. Wald and Minnie Schwarz Wald.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 8 · confirmed
+- **c3** וולד לא קיבלה חינוך יהודי והתחנכה באווירה יהודית ליברלית.
+  - ציטוט: „Lillian Wald received no Jewish education and was raised in a liberal Jewish atmosphere.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 8 · confirmed
+- **c5** וולד הגישה בקשה ללימודים בוסאר קולג' בגיל שש עשרה, אך נדחתה בגלל גילה.
+  - ציטוט: „she applied to Vassar College at age sixteen but was refused because of her age.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 9 · confirmed
+- **c6** לפי JWA, וולד נכחה בלידת ילדה של אחותה ג'וליה, והושפעה כל כך מעבודת האחות המטפלת שהחליטה להיות אחות.
+  - ציטוט: „She was so inspired by the work of the attending nurse that she decided to embark on a career in nursing.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 10 · confirmed
+- **c7** לפי המוזיאון הלאומי להיסטוריה של נשים, בשנת 1889 וולד פגשה אחות צעירה שהשרתה עליה השראה ללמוד סיעוד.
+  - ציטוט: „In 1889, Wald met a young nurse who inspired her to go into nursing herself.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 4 · confirmed
+- **c8** ב-1889 נרשמה וולד לתוכנית הסיעוד של בית הספר להכשרת אחיות של בית החולים ניו יורק.
+  - ציטוט: „In 1889, she enrolled in the nursing program of the New York Hospital training school.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 9 · confirmed
+- **c10** לאחר סיום לימודיה ב-1891 עבדה וולד כאחות מקצועית בבית היתומים לנוער של ניו יורק.
+  - ציטוט: „After her graduation in 1891, she went to work as a professional nurse at the New York Juvenile Asylum“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 11 · confirmed
+- **c11** וולד התאכזבה במהרה מהשיטות המוסדיות של הטיפול בילדים.
+  - ציטוט: „she quickly became disillusioned with institutional methods of caring for children.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 11 · confirmed
+- **c12** ב-1892 נרשמה וולד לקולג' הרפואי לנשים בניו יורק.
+  - ציטוט: „In 1892, she enrolled at the Women's Medical College in NYC.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 11 · confirmed
+- **c14** בלואר איסט סייד לא היה חריג שמשפחה בת עשר נפשות תגור בדירה של כ-325 רגל רבועה.
+  - ציטוט: „it was not unusual for a family of 10 to live in a 325-square-foot apartment.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 5 · confirmed
+- **c16** בראשית המאה ה-20 אלפי יהודים ממזרח אירופה גרו בבתי דירות צפופים, רעועים ורוויי מחלות.
+  - ציטוט: „At the turn of the 20th century, thousands of Eastern-European Jews populated crowded, run-down, and disease-infested tenement houses.“
+  - [My Jewish Learning, Lillian Wald](https://www.myjewishlearning.com/article/lillian-wald/) · שורה 11 · confirmed
+- **c18** כשוולד החלה בעבודתה לא היו בניו יורק אחיות בריאות ציבור עירוניות.
+  - ציטוט: „There were no city public health nurses in New York when Wald began her work.“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 48 · confirmed
+- **c17** לפי אנציקלופדיה העולמית לביוגרפיה, צורכי המהגרים היו גדולים והטיפול הרפואי שעמד לרשותם דל, עד שוולד זנחה את הקריירה שלה.
+  - ציטוט: „The need of the immigrants living there was so great and the medical care available to them so slight that Wald abandoned her career“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 47 · confirmed
+- **c19** לפי NewYork-Presbyterian, ב-1893 ביקשו מוולד בת ה-25 ללמד סיעוד ביתי למשפחות מהגרים.
+  - ציטוט: „In 1893, 25-year-old Lillian Wald, a graduate of the New York Hospital Training School for Nurses, was asked to teach home nursing to immigrant families“
+  - [NewYork-Presbyterian Health Matters, Lillian Wald: A Pioneer in Public Health](https://www.nyp.org/healthmatters/lillian-wald-a-pioneer-in-public-health-and-serving-the-community) · שורה 37 · confirmed
+- **c21** יום אחד, בזמן ההוראה, ילדה קטנה ביקשה מוולד לטפל באמה החולה.
+  - ציטוט: „One day, while teaching, a little girl approached Wald and asked her to attend to her sick mother.“
+  - [My Jewish Learning, Lillian Wald](https://www.myjewishlearning.com/article/lillian-wald/) · שורה 19 · confirmed
+- **c23** עד ינואר 1894 ביקרו השתיים ביותר מ-125 משפחות וייעצו להרבה נוספות.
+  - ציטוט: „By January 1894, the two had visited over 125 families and offered advice to many more.“
+  - [My Jewish Learning, Lillian Wald](https://www.myjewishlearning.com/article/lillian-wald/) · שורה 19 · confirmed
+- **c44** לפי האנציקלופדיה, יהודים עשירים שחשו חובה כלפי בני עמם בשכונות העוני סייעו לוולד מההתחלה.
+  - ציטוט: „Aided from the first by wealthy Jews who felt a duty to their coreligionists crowding the slums“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 10 · confirmed
+- **c43** בטי לוב, שמימנה את שיעורי הסיעוד, וחתנה הבנקאי והפילנתרופ ג'ייקוב הנרי שיף סיפקו לוולד את הכסף למעבר לרחוב הנרי 265.
+  - ציטוט: „Betty Loeb, who had funded the East Side nursing classes, and her son-in-law Jacob Henry Schiff, banker and philanthropist, provided Wald with the funds to move into 265 Henry Street.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 14 · confirmed
+- **c4** לפי אתר Aish, המונח "סיעוד בריאות הציבור" נטבע על ידי ליליאן ד' וולד, אחות יהודית שמעט זוכרים אותה, שהקדישה את חייה לשיפור העולם.
+  - ציטוט: „The term was coined by Lillian D. Wald, a little-remembered Jewish nurse, who devoted her life to making the world a much better place.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 13 · confirmed
+- **c30** האחיות פעלו לפי סולם תשלום מדורג, כדי שלכל תושבי העיר תהיה גישה לטיפול רפואי.
+  - ציטוט: „The nurses operated on a sliding fee scale, so that all city residents might have access to medical attention.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 12 · confirmed
+- **c33** לפי JWA, ב-1905 לבדה היו לאחיות הנרי סטריט שמונה עשר מוקדים והן טיפלו בארבעת אלפים וחמש מאות מטופלים.
+  - ציטוט: „In 1905 alone, Henry Street nurses had eighteen district centers and cared for forty-five hundred patients.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 12 · confirmed
+- **c35** לפי המוזיאון הלאומי להיסטוריה של נשים, עד 1913 התרחב הארגון לשבעה בניינים ברחוב הנרי ולשני מרכזי לוויין.
+  - ציטוט: „By 1913, the Henry Street Settlement had expanded to seven buildings on Henry Street with two satellite centers.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 7 · confirmed
+- **c37** לפי המוזיאון הלאומי להיסטוריה של נשים, לארגון היו 3,000 חברים בחוגים ובמועדונים ו-92 אחיות שביצעו כ-200,000 ביקורי בית בשנה.
+  - ציטוט: „It had 3,000 members in its classes and clubs and 92 nurses making an estimated 200,000 home health calls a year.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 7 · confirmed
+- **c32** לפי האנציקלופדיה, וולד עשתה יותר מכל אדם אחר כדי להמציא ולהפיץ את הגרסה האמריקאית של סיעוד בריאות הציבור.
+  - ציטוט: „Wald did more than any other individual to invent and popularize the American version of public health nursing.“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 11 · confirmed
+- **c47** אחד מהפרויקטים הראשונים של הנרי סטריט היה הפיכת החצר האחורית הקטנה של בית הקהילה למגרש משחקים.
+  - ציטוט: „One of her first Henry Street projects was to transform the settlement house's small backyard into a playground“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 28 · confirmed
+- **c48** הליגה למשחקי חוץ, שוולד סייעה להקימה, גייסה כספים לשיפור סוורד פארק, שהפך מאוחר יותר למגרש המשחקים העירוני הראשון בניו יורק.
+  - ציטוט: „The League raised funds for the improvement and upkeep of Seward Park, which later became the first municipal playground in New York City.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 28 · confirmed
+- **c45** וולד הובילה קמפיינים למגרשי משחקים ופארקים, לדיור טוב יותר ולמיגור השחפת.
+  - ציטוט: „She spearheaded campaigns for playgrounds and parks, better housing, and to eliminate tuberculosis“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 13 · confirmed
+- **c49** ב-1900 שכנעה וולד את מועצת החינוך של ניו יורק להעסיק את אליזבת פארל, תושבת הנרי סטריט, ללמד כיתות חינוך מיוחד.
+  - ציטוט: „In 1900, she convinced the New York City Board of Education to hire Elizabeth Farrell, a Henry Street resident, to teach special education classes“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 33 · confirmed
+- **c50** ב-1902 לחצה וולד על מערכת בתי הספר, והצליחה להעסיק את לינה ל' רוג'רס, אחות מהנרי סטריט, כאחות הציבורית הראשונה בבתי הספר של ניו יורק.
+  - ציטוט: „In 1902, Wald pressured the school system to provide school nurses and succeeded in having Lina L. Rogers, a Henry Street nurse, hired as New York City's first public school nurse.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 33 · confirmed
+- **c51** בחודשה הראשון טיפלה רוג'רס ב-893 תלמידים, ביצעה 137 ביקורי בית ועזרה ל-25 ילדים שלא קיבלו קודם טיפול רפואי לחזור לבית הספר.
+  - ציטוט: „In her first month, Rogers treated 893 students, made 137 home visits, and helped 25 children who had received no previous medical attention recover and return to school.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 33 · confirmed
+- **c46** וולד הקימה מלגה שאפשרה לנערים ולנערות מוכשרים להמשיך ללמוד עד גיל שש עשרה.
+  - ציטוט: „Wald established a scholarship to allow talented boys and girls to remain in school until age sixteen.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 13 · confirmed
+- **c52** לפי NewYork-Presbyterian, וולד דאגה שכל הכיתות בהנרי סטריט יהיו משולבות גזעית.
+  - ציטוט: „Wald ensured that all classes at the Henry Street Settlement were racially integrated.“
+  - [NewYork-Presbyterian Health Matters, Lillian Wald: A Pioneer in Public Health](https://www.nyp.org/healthmatters/lillian-wald-a-pioneer-in-public-health-and-serving-the-community) · שורה 54 · confirmed
+- **c53** וולד היתה חברה מייסדת ב-NAACP, וקודמתה, הוועדה הלאומית של הכושים, קיימה את כנסה הראשון ב-1909 בהנרי סטריט.
+  - ציטוט: „She was a founding member of the NAACP, whose predecessor, the National Negro Committee, held its first conference in 1909 at the Henry Street Settlement House.“
+  - [NewYork-Presbyterian Health Matters, Lillian Wald: A Pioneer in Public Health](https://www.nyp.org/healthmatters/lillian-wald-a-pioneer-in-public-health-and-serving-the-community) · שורה 54 · confirmed
+- **c54** לפי Aish, ב-1906 העסיקה וולד אחות שחורה לראשונה, בתקופה שבה נדיר היה שארגונים מעסיקים שחורים ולבנים יחד.
+  - ציטוט: „Lillian hired a Black nurse for the first time in 1906, at a time when it was exceedingly rare for organizations to employ both Black and white employees.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 32 · confirmed
+- **c55** וולד וחברי הוועדה נסעו 1286 מייל בארבעה עשר יום כדי לחקור תנאי עבודה של מהגרים במחנות כבישים ותעלות.
+  - ציטוט: „Wald and the other commission members traveled 1286 miles in fourteen days to investigate working conditions among immigrant laborers at highway and canal project camps.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 54 · confirmed
+- **c56** דוח הוועדה, שדרש שיפור תנאי המחיה והעבודה של העובדים ומשפחותיהם, הוביל להקמת לשכה מדינתית לתעשיות בניו יורק.
+  - ציטוט: „which called for the creation of improved living and working standards for the workers and their families, led to the formation of a State Bureau of Industries in New York“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 54 · confirmed
+- **c59** ב-1903 סייעה וולד להקים את ליגת האיגודים המקצועיים של נשים כדי לחקור את תנאי עבודתן של נשים ולקדם איגודים.
+  - ציטוט: „In 1903, she helped found the WTUL to investigate women's working conditions and promote the creation of women's trade unions.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 41 · confirmed
+- **c60** ב-1909 הפכו הנרי סטריט וחברת מטרופוליטן לייף לשותפות במאמץ לספק טיפול רפואי איכותי לעובדים.
+  - ציטוט: „In 1909, Henry Street and Metropolitan Life became partners in an effort to provide quality health care to employed workers.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 60 · confirmed
+- **c57** לפי Women of Valor, וולד הגתה את לשכת הילדים הפדרלית ב-1905 וחירפה נפשה למענה.
+  - ציטוט: „Wald conceived of the Federal Children's Bureau in 1905 and campaigned for it tirelessly.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 81 · confirmed
+- **c58** לפי JWA, וולד עבדה ללא לאות להקמת לשכת הילדים מ-1906 עד 1912.
+  - ציטוט: „and worked unceasingly for its creation from 1906 until 1912“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 20 · confirmed
+- **c61** הארגון הלאומי לסיעוד בריאות הציבור בחר בוולד כנשיאתו הראשונה ב-1912.
+  - ציטוט: „The National Organization for Public Health Nursing, an association for a profession she herself had founded, chose Wald as its first president in 1912.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 12 · confirmed
+- **c66** לפי JWA, תחת הנחייתה טיפלה הנרי סטריט בכל מקרי השפעת וגייסה אלפי מתנדבים.
+  - ציטוט: „Under her direction, Henry Street cleared all cases of influenza and mobilized the efforts of thousands of volunteers.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 21 · confirmed
+- **c70** ב-1922 בחר הניו יורק טיימס בוולד כאחת משתים עשרה הנשים האמריקאיות החיות הגדולות ביותר.
+  - ציטוט: „In 1922, the New York Times named Wald one of the 12 greatest living American women.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 8 · confirmed
+- **c41** לפי המוזיאון הלאומי להיסטוריה של נשים, ב-1930 פרשה וולד והפכה למנהלת אמריטה של הנרי סטריט.
+  - ציטוט: „In 1930, Wald retired and became the Director Emeritus for the Henry Street Settlement.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 7 · confirmed
+- **c42** לפי JWA, ב-1933 התפטרה וולד מתפקיד ראש הצוות ופרשה לביתה בווסטפורט, קונטיקט.
+  - ציטוט: „In 1933, she resigned as headworker of Henry Street Settlement and retired to her house-on-the-pond in Westport, Connecticut.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 24 · confirmed
+- **c72** וולד מתה בווסטפורט ב-1 בספטמבר 1940, בגיל שבעים ושלוש, לאחר מחלה ממושכת שנגרמה משטף דם מוחי.
+  - ציטוט: „Lillian Wald died in Westport on September 1, 1940, at age seventy-three, after a long illness brought on by a cerebral hemorrhage.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 26 · confirmed
+- **c73** לפי Women of Valor, כמה חודשים אחרי מותה מילאו 2,500 איש את קרנגי הול לשמוע מסרים מהנשיא, מהמושל ומראש העיר.
+  - ציטוט: „A few months later, 2,500 people filled Carnegie Hall to hear messages from the president, governor, mayor, and others“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 129 · confirmed
+- **c74** לפי Aish, מעל 2,000 איש השתתפו באזכרה, ובהם ראש עיריית ניו יורק ומושל המדינה.
+  - ציטוט: „Over 2,000 people attended her memorial service, including the Mayor of New York City and the Governor of New York State.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 40 · confirmed
+- **c62** ב-1915 נבחרה וולד לנשיאת האיגוד האמריקאי נגד מיליטריזם שהוקם זה עתה.
+  - ציטוט: „In 1915, she was elected president of the newly formed American Union Against Militarism“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 88 · confirmed
+- **c63** ככל שהתלהטה להט המלחמה, עמדתה האנטי-מיליטריסטית של וולד עלתה להנרי סטריט בחלק ממימונו.
+  - ציטוט: „as war fervor intensified, Wald's anti-militarist position cost Henry Street some of its funding“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 88 · confirmed
+- **c64** לפי JWA, וולד נצמדה לפציפיזם שלה גם כשחלק מהתורמים להנרי סטריט מחו ומשכו תמיכה.
+  - ציטוט: „She held fast to her pacifism even when some contributors to Henry Street protested her platform and withdrew support.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 21 · confirmed
+- **c65** לפי Women of Valor, לאחר שארצות הברית הצטרפה למלחמה זנחה וולד את עמדתה האנטי-מיליטריסטית.
+  - ציטוט: „After the U.S. joined the war, Wald abandoned her anti-militarist stance but remained affiliated with the Foreign Policy Organization“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 88 · confirmed
+- **c67** ב-1919, בעקבות התגובה האמריקאית לעליית הקומוניזם, נכללה וולד עם 61 אחרים במסמך שהוגש לרשות השיפוטית.
+  - ציטוט: „In 1919, however, in the wake of the American reaction to the rise of communism, Wald, with sixty-one other women and men, was listed in a document presented to the U.S. Judiciary“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 113 · confirmed
+- **c68** היסטוריונים מתחו ביקורת על תנועת בתי הקהילה על שהטילה ציפיות והתנהגויות על קהילות מהגרים.
+  - ציטוט: „Historians have since critiqued the settlement house movement for the ways in which it forced certain expectations and behaviors on immigrant communities.“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 6 · confirmed
+- **c69** לפי האנציקלופדיה, ספריה של וולד אינם חושפים את חייה הפנימיים ואינם מסבירים את הדינמיקה של החברה האמריקאית.
+  - ציטוט: „Although her books do not reveal her innermost life and do not explain the dynamics of American society“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 16 · confirmed
+- **c9** לפי אנציקלופדיה העולמית לביוגרפיה, וולד סיימה ב-1891 את בית הספר לסיעוד של בית החולים בלווי בניו יורק.
+  - ציטוט: „In 1891 she graduated from the School of Nursing at Bellevue Hospital in New York City.“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 47 · confirmed
+- **c78** לפי Aish, וולד ידעה שעליה לעשות שינוי ולהקים משאבי בריאות ציבור חדשים כדי לעזור לבני עמה היהודים.
+  - ציטוט: „Lillian knew she had to make a difference, creating major new public health resources to help her fellow Jews.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 19 · confirmed
+- **c77** לפי JWA, וולד לא הביעה קשר דתי מיוחד בינה לבין המהגרים היהודים שעבדה איתם.
+  - ציטוט: „She expressed no particular religious connection between herself and the Jewish immigrants with whom she worked“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 16 · confirmed
+- **c26** לפי המוזיאון הלאומי להיסטוריה של נשים, ב-1894 וולד וברוסטר הקימו את הנרי סטריט סטלמנט.
+  - ציטוט: „In 1894, Wald and Brewster started the Henry Street Settlement House, an organization dedicated to providing social services“
+  - [National Women's History Museum, Lillian Wald](https://www.womenshistory.org/node/1325) · שורה 6 · confirmed
+- **c27** לפי JWA, ב-1895 עברה וולד לרחוב הנרי 265 והקימה שם את בית הקהילה של האחיות.
+  - ציטוט: „In 1895, Wald took up residence at 265 Henry Street where she founded the“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · שורה 11 · confirmed
+- **c34** לפי Women of Valor, עד 1903 שמונה עשר מוקדי סיעוד טיפלו ב-4500 מטופלים בשנה.
+  - ציטוט: „By 1903, eighteen district nursing service centers treated 4500 patients a year.“
+  - [Jewish Women's Archive, Women of Valor, Lillian Wald](https://jwa.org/womenofvalor/Wald) · שורה 48 · confirmed
+- **c36** לפי האנציקלופדיה העולמית לביוגרפיה, עד 1913 היו בבעלות הארגון תשעה בתים, שבעה בתי נופש בכפר ושלוש חנויות ששימשו כמחסנים, תחנות חלב ומרפאות.
+  - ציטוט: „By 1913 it owned nine houses, seven vacation homes in the country, and three stores used as stock rooms, milk stations, clinics“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 48 · confirmed
+- **c38** לפי האנציקלופדיה העולמית לביוגרפיה, עד 1914 עבדו 100 אחיות מתוך בית האחיות.
+  - ציטוט: „100 nurses were working out of what was then called the Nurses' Settlement by 1914“
+  - [Encyclopedia.com, Lillian D. Wald](https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald) · שורה 48 · confirmed
+- **c39** לפי Aish, בזמן פרישתה ב-1933 העסיק הארגון 265 אחיות שטיפלו ב-100,000 מטופלים.
+  - ציטוט: „By the time she retired in 1933, the organization she led employed 265 nurses who cared for 100,000 patients.“
+  - [Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing](https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/) · שורה 34 · confirmed
+- **c79** לפי פרויקט ההיסטוריה של הרווחה החברתית באוניברסיטת וירג'יניה קומנוולת', הפעילות של ליליאן וולד, יחד עם מרי ברוסטר, החלה ביולי 1893.
+  - ציטוט: „July, 1893, by Lillian D. Wald“
+  - [VCU Social Welfare History Project, Henry Street Settlement](https://socialwelfare.library.vcu.edu/settlements/henry-street-settlement/) · שורה 5 · confirmed
+- **c80** היקף היום: כ-50,000 איש בשנה
+  - ציטוט: „Each year, Henry Street Settlement serves 50,000 individuals through social services, arts and health care programs.“
+  - [Benevity: Henry Street Settlement (cause page)](https://causes.benevity.org/causes/840-131562242?lang=en) · שורה 6 · confirmed
+- **c81** היקף היום: כ-50,000 איש בשנה
+  - ציטוט: „provides services to over 50,000 New Yorkers each year“
+  - [Benevity: Henry Street Settlement (cause page)](https://www.untappedcities.com/partners-in-preservation-henry-street-settlement/) · שורה 7 · confirmed
+- **c83** הוא משרת כ-50,000 אנשים בכל שנה.
+  - ציטוט: „Each year, Henry Street Settlement serves 50,000 individuals through social services, arts and health care programs.“
+  - [Benevity: Henry Street Settlement (cause page)](https://causes.benevity.org/causes/840-131562242?lang=en) · שורה 6 · confirmed
+- **c84** ב-1893, בשם Nurses' Settlement
+  - ציטוט: „ESTABLISHED July, 1893, by Lillian D. Wald, who, moved by the conditions surrounding a sick woman of the East Side“
+  - [VCU Social Welfare History Project, Henry Street Settlement](https://socialwelfare.library.vcu.edu/settlements/henry-street-settlement/) · שורה 5 · confirmed
+- **c85** ב-1893, בשם Nurses' Settlement
+  - ציטוט: „In 1895 Wald and her nurses' settlement moved into a house on Henry Street purchased for her by philanthropist Jacob Schiff.“
+  - [VCU Social Welfare History Project: Henry Street Settlement](https://www.gothamcenter.org/blog/settlement-houses-in-new-york-from-past-to-present) · שורה 5 · confirmed
+- **c-audit-1** לפי JWA, אחרי שארצות הברית נכנסה למלחמה נאבקה וולד בפגיעה בחירויות האזרח, במיוחד של מהגרים בזמן מלחמה.
+  - ציטוט: „After the United States entered the war, she fought against abridgments of civil liberties, especially those of immigrants during wartime.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald](https://jwa.org/encyclopedia/article/wald-lillian-d) · audit 27.11 · confirmed
+
+## מקורות (11)
+
+- **src1** National Women's History Museum, Lillian Wald · reference · https://www.womenshistory.org/node/1325
+- **src2** Jewish Women's Archive, Women of Valor, Lillian Wald · reference · https://jwa.org/womenofvalor/Wald
+- **src3** My Jewish Learning, Lillian Wald · press · https://www.myjewishlearning.com/article/lillian-wald/
+- **src4** Encyclopedia.com, Lillian D. Wald · reference · https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/lillian-d-wald
+- **src5** NewYork-Presbyterian Health Matters, Lillian Wald: A Pioneer in Public Health · press · https://www.nyp.org/healthmatters/lillian-wald-a-pioneer-in-public-health-and-serving-the-community
+- **src6** Aish.com, The Indefatigable Jewish Woman Who Invented Public Health Nursing · press · https://aish.com/the-indefatigable-jewish-woman-who-invented-public-health-nursing/
+- **src8** Jewish Women's Archive, Encyclopedia of Jewish Women, Lillian D. Wald · reference · https://jwa.org/encyclopedia/article/wald-lillian-d
+- **src9** VCU Social Welfare History Project, Henry Street Settlement · reference · https://socialwelfare.library.vcu.edu/settlements/henry-street-settlement/
+- **src10** Benevity: Henry Street Settlement (cause page) · organisation · https://causes.benevity.org/causes/840-131562242?lang=en
+- **src11** Benevity: Henry Street Settlement (cause page) · organisation · https://www.untappedcities.com/partners-in-preservation-henry-street-settlement/
+- **src12** VCU Social Welfare History Project: Henry Street Settlement · reference · https://www.gothamcenter.org/blog/settlement-houses-in-new-york-from-past-to-present
+
+## תמונות (19)
+
+- **m2** לוחית "Lillian Wald House" על קיר לבנים ברחוב הנרי, ולצדה אדם מצטלם בסלפי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Oerther_posing_at_Lillian_Wald_Memorial_at_Henry_Street_Settlement_New_York_2022.jpg · Wikimedia Commons · קרדיט: Oertherdb · רישיון: CC BY-SA 4.0
+- **m3** ליליאן וולד יושבת בצילום בשחור-לבן, חובשת כובע פרווה ואוחזת פרווה בחיקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lillian-Wald.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing · רישיון: Public domain
+- **m4** פסל חזה מברונזה של ליליאן וולד על גבי בסיס אבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lillian_Wald_HoF_jeh.jpg · Wikimedia Commons · קרדיט: Jim.henderson · רישיון: CC0
+- **m5** דיוקן ישיבה ישן של ליליאן וולד בחולצה לבנה רקומה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Lillian_Wald.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m6** דיוקן של ליליאן וולד בכובע פרווה ובצעיף פרווה, בצילום של הריס ואוינג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lillian_Wald_LCCN2017647294.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m14** דיוקן צבוע של ליליאן וולד בחולצה לבנה, ידיה שלובות על שולחן
+  - מקור: https://commons.wikimedia.org/wiki/File:NPG_76_37_Wald.tif · Wikimedia Commons · קרדיט: William Valentine Schevill · רישיון: Public domain
+- **m18** שיעור התעמלות של נערים ומבוגרים בהנרי סטריט סטלמנט, ניו יורק, מאי 1910
+  - מקור: https://commons.wikimedia.org/wiki/File:A_gym._class%2C_Henry_St._Settlement%2C_New_York_City._May_1910._LOC_nclc.05451.jpg · Wikimedia Commons · קרדיט: Hine, Lewis Wickes; National Child Labor Committee Collection · רישיון: Public domain
+- **m19** מרכז האמנויות אברונס של הנרי סטריט סטלמנט, בניין לבנים מודרני בלואר איסט סייד
+  - מקור: https://commons.wikimedia.org/wiki/File:Abrons_Arts_Center_-_Henry_Street_Settlement_%2855380818901%29.jpg · Wikimedia Commons · קרדיט: Ajay Suresh · רישיון: CC BY 4.0
+- **m20** בניין הנרי סטריט סטלמנט ברחוב הנרי 299, שהושלם ב-1962
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Street_Settlement_299_Henry_Street.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m21** בניין הנרי סטריט סטלמנט ברחוב הנרי 305, המכונה "פיט'ס האוס"
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Street_Settlement_305_Henry_Street.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m22** מרכז האמנויות אברונס של הנרי סטריט סטלמנט ברחוב גרנד 466, שנבנה ב-1975
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Street_Settlement_Abrons_Arts_Center.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m25** מתחם הדיור הציבורי "בתי ליליאן וולד" בלואר איסט סייד, כפי שנראה מכביש FDR בצילום מ-2019
+  - מקור: https://commons.wikimedia.org/wiki/File:FDR_Drive_td_%282019-06-02%29_05_-_Lillian_Wald_Houses.jpg · Wikimedia Commons · קרדיט: Tdorante10 · רישיון: CC BY-SA 4.0
+- **m26** בתי ליליאן וולד, מתחם דיור ציבורי בפינת רחוב יוסטון ושדרת D בלואר איסט סייד, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Houston_St_Ave_D_Columbia_St_td_%282019-02-05%29_08_-_Lillian_Wald_Houses.jpg · Wikimedia Commons · קרדיט: Tdorante10 · רישיון: CC BY-SA 4.0
+- **m28** בנייני הנרי סטריט סטלמנט ברחוב הנרי 263-267, וליד חלק מהם בית כיבוי אש לשעבר ב-269
+  - מקור: https://commons.wikimedia.org/wiki/File:263-269_Henry_Street.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m29** בניין של הנרי סטריט סטלמנט בלואר איסט סייד, ניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Street_Settlement_%2855381214185%29.jpg · Wikimedia Commons · קרדיט: Ajay Suresh · רישיון: CC BY 4.0
+- **m30** שלט הנרי סטריט סטלמנט וכניסה לבניין ברחוב הנרי 263-267, שנוסד ב-1893 בידי ליליאן וולד
+  - מקור: https://commons.wikimedia.org/wiki/File:Henry_Street_Settlement_sign_and_entrance_from_east.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m36** כניסת בית התיאטרון השכונתי ברחוב גרנד 466, שנבנה ב-1913-1915
+  - מקור: https://commons.wikimedia.org/wiki/File:Neighborhood_Playhouse_entrance.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m37** הכניסה הראשית של הנרי סטריט סטלמנט ברחוב הנרי 267
+  - מקור: https://commons.wikimedia.org/wiki/File:Lower_East_Side_Jun_2026_111.jpg · Wikimedia Commons · קרדיט: Epicgenius · רישיון: CC BY-SA 4.0
+- **m38** חזית לבנים של הנרי סטריט סטלמנט ברחוב הנרי 265, עם דלת כניסה בהירה
+  - מקור: https://commons.wikimedia.org/wiki/File:Lower_East_Side_Jun_2026_92.jpg · Wikimedia Commons · קרדיט: Epicgenius · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m9** כתבה של CBS New York על הסטלמנט שייסדה ליליאן וולד ועל פעילותו המתמשכת עשרות שנים אחר כך. · https://www.youtube.com/watch?v=w8QwxOJ9pgY · CBS New York
+- **m10** סרט של הארגון VNS Health, שירות האחיות המבקרות של ניו יורק, על מורשתה של ליליאן וולד במלאת 125 שנה להקמתו. · https://www.youtube.com/watch?v=ot6CZtHCIQo · VNS Health
+- **m11** הרצאה בספרייה של ווסטפורט, שבה ד"ר מרג'ורי פלד מספרת על ליליאן וולד, מייסדת הנרי סטריט סטלמנט והאחיות המבקרות. · https://www.youtube.com/watch?v=16lzGvmQwAw · The Westport Library
+- **m12** פרק של הליגה הלאומית לסיעוד (NLN) שמוקדש לחייה של ליליאן וולד. · https://www.youtube.com/watch?v=Q7xRW8mGLJk · National League for Nursing
+- **m13** סרטון על הנרי סטריט סטלמנט, שהוקם ב-1893 בידי ליליאן וולד ונתן שירותי בריאות ושירותים נוספים. · https://www.youtube.com/watch?v=X-_-NRH0_-U · Zachary Aarons
+
+## מחלוקות (10)
+
+- מה גרם לוולד ללמוד סיעוד?
+  - לפי JWA, היא נכחה בלידת ילדה של אחותה ג'וליה, והתרשמה כל כך מעבודת האחות שהחליטה להיות אחות ‹c6›
+  - לפי המוזיאון הלאומי להיסטוריה של נשים, ב-1889 פגשה אחות צעירה שהשרתה עליה השראה ‹c7›
+- באיזה בית ספר לסיעוד למדה וולד?
+  - לפי JWA, בבית הספר להכשרת אחיות של בית החולים ניו יורק, שאליו נרשמה ב-1889 ‹c8›
+  - לפי האנציקלופדיה העולמית לביוגרפיה, בבית הספר לסיעוד של בית החולים בלווי, שאותו סיימה ב-1891 ‹c9›
+- האם וולד ראתה בעבודתה עזרה לבני עמה היהודים?
+  - לפי Aish, וולד ידעה שעליה להקים משאבי בריאות ציבור חדשים כדי לעזור לבני עמה היהודים ‹c78›
+  - לפי JWA, וולד לא הביעה קשר דתי מיוחד בינה לבין המהגרים היהודים שעבדה איתם ‹c77›
+- באיזו שנה הוקם בית הקהילה של וולד?
+  - ב-1893, בשם Nurses' Settlement ‹c84, c85›
+  - לפי My Jewish Learning, וולד ומרי ברוסטר הקימו ב-1893 את שירות האחיות המבקרות בעזרת מימון מנדבנים ומחברים, ו"שנה לאחר מכן", כלשון האתר, עברה וולד לרחוב הנרי 265 והקימה את בית הקהילה הנרי סטריט. ‹c22, c24›
+  - לפי המוזיאון הלאומי להיסטוריה של נשים, ב-1894 ‹c26›
+  - לפי JWA, ב-1895 ‹c27›
+- באיזו שנה היו לשירות שמונה עשר מוקדי סיעוד?
+  - לפי Women of Valor, עד 1903 טיפלו שמונה עשר מוקדים ב-4,500 מטופלים בשנה ‹c34›
+  - לפי האנציקלופדיה של JWA, ב-1905 לבדה היו שמונה עשר מוקדים ו-4,500 מטופלים ‹c33›
+- כמה בניינים היו לארגון ב-1913?
+  - לפי המוזיאון הלאומי להיסטוריה של נשים, שבעה בניינים ברחוב הנרי ושני מרכזי לוויין ‹c35›
+  - לפי האנציקלופדיה העולמית לביוגרפיה, תשעה בתים, שבעה בתי נופש בכפר ושלוש חנויות ששימשו כמחסנים, תחנות חלב ומרפאות ‹c36›
+- כמה אחיות העסיק הארגון?
+  - לפי המוזיאון הלאומי להיסטוריה של נשים, 92 אחיות שערכו כ-200,000 ביקורי בית בשנה ‹c37›
+  - לפי האנציקלופדיה העולמית לביוגרפיה, 100 אחיות עד 1914 ‹c38›
+  - לפי Aish, 265 אחיות שטיפלו ב-100,000 מטופלים בזמן פרישתה ב-1933 ‹c39›
+- מתי התחילה וולד לפעול למען לשכת הילדים?
+  - לפי Women of Valor, היא הגתה את הלשכה ב-1905 ‹c57›
+  - לפי JWA, היא פעלה להקמתה מ-1906 עד 1912 ‹c58›
+- מתי פרשה וולד מניהול הנרי סטריט?
+  - לפי המוזיאון הלאומי להיסטוריה של נשים, ב-1930, ואז הפכה למנהלת אמריטה ‹c41›
+  - לפי JWA, ב-1933, אז פרשה לביתה בווסטפורט, קונטיקט ‹c42›
+- כמה אנשים השתתפו באזכרה?
+  - לפי Women of Valor, 2,500 איש מילאו את קרנגי הול כמה חודשים אחרי מותה, לשמוע מסרים מהנשיא, מהמושל ומראש העיר ‹c73›
+  - לפי Aish, מעל 2,000 איש, ובהם ראש עיריית ניו יורק ומושל המדינה ‹c74›
+
+## מה לא נמצא
+
+- ב-1892 נרשמה וולד לקולג' הרפואי לנשים בניו יורק, ולפי האנציקלופדיה העולמית לביוגרפיה, צורכי המהגרים היו גדולים והטיפול הרפואי שעמד לרשותם היה דל, עד שוולד זנחה את הקריירה שלה ועברה ב-1893 עם סטודנטית נוספת לגור באיסט סייד.
+- ב-1919, בעקבות התגובה האמריקאית לעליית הקומוניזם, נכללה וולד עם 61 נשים וגברים נוספים במסמך שהוגש לרשות השיפוטית בארצות הברית. המסמך הצביע על מי שתמכו כביכול בעניין הגרמני לפני מלחמת העולם הראשונה.
+
+## הערות מהדרך
+
+- מחלוקת d5 יושבה (settle 24.11): מתי התחילו וולד וברוסטר לעבוד? · https://socialwelfare.library.vcu.edu/settlements/henry-street-settlement/
+- המקור לא נפתח בהורדה: https://www.britannica.com/print/article/634378
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/lillian-wald-and-the-henry-street-settlement
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/march-10-lillian-wald
+- המקור לא נפתח בהורדה: https://www.womenofthehall.org/?p=3923
+- המקור לא נפתח בהורדה: https://sites.americanjewisharchives.org/media/docs/posters/lillianWald.pdf
+- מחלוקת שנרשמה במחקר: Founding year of the settlement: 1893 (Britannica, JWA, Wikipedia: Nurses' Settlement), 1894, or 1895 (move to 265 Henry Street) in other sources
+- מחלוקת שנרשמה במחקר: Publication year of The House on Henry Street: 1911 or 1915 in different sources
+- מחלוקת שנרשמה במחקר: Her retirement: 1930, 1933 or 1934 in different sources
+- מחלוקת שנרשמה במחקר: Credit for 'first' school nursing program and for coining 'public health nurse' is stated differently across sources

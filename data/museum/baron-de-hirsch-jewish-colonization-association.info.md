@@ -1,0 +1,358 @@
+# דף מידע: הברון הירש מקים חברה שמושיבה יהודים נרדפים מרוסיה כחקלאים בארגנטינה
+
+`baron-de-hirsch-jewish-colonization-association` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c21** לפי העיתון Christian Science Monitor, היהודים הרוסים נזקקו למקלט מפני הפוגרומים שהחלו ב-1881 לאחר רצח הצאר אלכסנדר השני.
+  - ציטוט: „Russian Jews needed a refuge from the pogroms that began in 1881 following the assassination of Czar Alexander II.“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 2 · confirmed
+- **c5** לפי ספריית פוזן, הברון מוריס דה הירש הקים ב-1891 את חברת ההתיישבות היהודית כדי להקל על הגירה המונית של יהודים מאירופה ומרוסיה לארגנטינה הכפרית.
+  - ציטוט: „Philanthropist Baron Maurice de Hirsch founded the Jewish Colonization Association (JCA or ICA) in 1891 to facilitate mass Jewish emigration from Europe and Russia to rural Argentina“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · שורה 2 · confirmed
+- **c59** במוזסוויל, הגדולה במושבות, היו ארבעה בתי כנסת, שלושה עיתונים ביידיש, שתי ספריות ביידיש ותיאטרון יהודי.
+  - ציטוט: „The largest, Moiss Ville, in the province of Santa F had four synagogues, three Yiddish newspapers, two Yiddish libraries, and a Jewish theater.“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 16 · confirmed
+- **c6** הארגון עדיין פעיל בישראל תחת השם Jewish Charitable Association.
+  - ציטוט: „It is still active in Israel as the Jewish Charitable Association.“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · שורה 2 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, החברה נוסדה בידי הברון דה הירש בספטמבר 1891 ואוגדה בלונדון עם הון של 2,000,000 לירות.
+  - ציטוט: „Society founded by Baron de Hirsch Sept., 1891, and incorporated at London under the Companies' Acts of 1862-90, with a capital of £2,000,000“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 12 · confirmed
+- **c42** בתחילה הוקצו להתיישבות שני שטחים: מאוריסיו בפרובינציית בואנוס איירס ומוזסוויל בפרובינציית סנטה פה.
+  - ציטוט: „one, 9 leagues square, situated in the province of Buenos Ayres and called Mauricio; the other, 4½ leagues square, in the province of Santa Fé and called Moïseville.“
+  - [Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic](https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina) · שורה 8 · confirmed
+- **c22** לפי זבלוצקי, הפוגרומים של 1881/82 פקדו את דרום האימפריה, בערך 200 בתוך שנה.
+  - ציטוט: „la serie de pogroms que sacudieron el sur del imperio en 1881/82 (alrededor de 200 en un período de un año)“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 8 · confirmed
+- **c23** לפי זבלוצקי, השטח שבו הותר ליהודים לגור כחוק קטן ב-90%.
+  - ציטוט: „El territorio en el cual podían legalmente residir se redujo en un 90%.“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 10 · confirmed
+- **c24** לפי מפקד 1897, מתוך 5,215,805 יהודים 94% התגוררו באזור המושב.
+  - ציטוט: „La suma de estas restricciones condujo a que el censo de 1897 reportara que de 5,215,805 judíos el 94% residía en la Zona de Residencia“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 10 · confirmed
+- **c25** ב-1891 נאלצו יהודים שעדיין גרו במוסקבה ובסנקט פטרבורג למכור בחופזה את רכושם ולעזוב.
+  - ציטוט: „In 1891, those Jews still living in Moscow and St. Petersburg were suddenly forced to sell the properties in which they had lived for generations and leave the cities“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 30 · confirmed
+- **c4** לפי מאמרו של זבלוצקי, הברון נולד במינכן ב-19 בדצמבר 1831.
+  - ציטוט: „Baron Maurice de Hirsch was born into a wealthy, aristocratic family in Munich on December 19, 1831.“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 6 · confirmed
+- **c11** לפי זבלוצקי, ב-1887, זמן קצר לאחר מות בנו היחיד לוסיין, החליט הירש לפרוש מעסקים.
+  - ציטוט: „Finally, in 1887, shortly after the death of his only son, Lucien, Hirsch decided to retire from business altogether“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 8 · confirmed
+- **c13** בתשובתו למכתב ניחומים על מות בנו כתב הירש שאיבד את בנו אך לא את יורשו, כי האנושות היא יורשו.
+  - ציטוט: „My son I have lost, but not my heir; humanity is my heir.“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 8 · confirmed
+- **c14** לאחר מות בנו לוסיין עלה בדעת הברון להקים קרנות לשיפור מעמדם המוסרי והחומרי של יהודי מזרח אירופה.
+  - ציטוט: „After the death of his only son, Lucien, Baron de Hirsch conceived the idea of creating a number of foundations for the purpose of raising the moral and material status of the Jews of eastern Europe“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 14 · confirmed
+- **c18** לפי זבלוצקי (2005), הירש הציע לממשלת הצאר קרן של 10,000,000 דולר להקמת בתי ספר טכניים וחקלאיים באזור המושב.
+  - ציטוט: „Con dicho fin propuso al gobierno del Zar crear un Fondo dotado de 10,000,000 U$S3“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 12 · confirmed
+- **c19** לפי זבלוצקי (2015), ההצעה לצאר הייתה קרן של 5,000,000 פרנק להקמת בתי ספר טכניים וחקלאיים באזור המושב.
+  - ציטוט: „propuso al gobierno del Zar crear un Fondo dotado de 5,000,000 de francos con el objeto de fundar y operar escuelas técnicas y agrícolas en el Pale“
+  - [UCEMA, Segundas Jornadas Entrerrianas de Inmigración](https://ucema.edu.ar/u/eez/Baron_Maurice_de_Hirsch/El_Olvidado_Objetivo._Educar_los_Judios_en_Rusia_no_su_Inmigracion_a_Argentina/Segundas_Jornadas_Entrerrianas_de_Inmigracion/Paper_Segunda_Jornadas_Entrerrianas_de_Inmigracion.pdf) · שורה 16 · confirmed
+- **c20** לפי אדלר-רודל, שליחי הירש נשלחו לשאת ולתת על תרומה של 50 מיליון פרנק לבתי ספר טכניים, בתי מלאכה ומרכזי הכשרה חקלאית באזור המושב.
+  - ציטוט: „una donación de 50 millones de francos para la apertura de escuelas técnicas, talleres y centros de capacitación agrícola para los judíos en la Zona de Residencia“
+  - [UCEMA, Segundas Jornadas Entrerrianas de Inmigración](https://ucema.edu.ar/u/eez/Baron_Maurice_de_Hirsch/El_Olvidado_Objetivo._Educar_los_Judios_en_Rusia_no_su_Inmigracion_a_Argentina/Segundas_Jornadas_Entrerrianas_de_Inmigracion/Paper_Segunda_Jornadas_Entrerrianas_de_Inmigracion.pdf) · שורה 24 · confirmed
+- **c15** תקנות הקרן הוגשו לממשלת רוסיה, שבתחילה הייתה נוטה לטובה אך עד מהרה שינתה את עמדתה.
+  - ציטוט: „Statutes were drawn up and submitted to the Russian government, which was at first favorably disposed; but it soon changed its attitude“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 14 · confirmed
+- **c26** לפי נורמן, תגובת הירש הייתה לנסות להוציא מרוסיה יהודים רבים ולהושיבם כחקלאים במדינה חופשית.
+  - ציטוט: „to attempt to move large numbers ofJews out of Russia and establish them as farmers in a free country“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 46 · confirmed
+- **c27** ב-1889 הציע ד"ר לוונטל, שחזר מטיול בארגנטינה, לברון הירש להקים מושבה במדינה זו.
+  - ציטוט: „Dr. W. Löwenthal, on his return from a trip to Argentina, suggested to Baron de Hirsch the idea of founding a colony in that country.“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 15 · confirmed
+- **c28** ב-20 באוגוסט 1890 התקיימה כינוס בביתו של הברון בפריז.
+  - ציטוט: „On Aug. 20, 1890, a conference was held in Paris at the residence of Baron de Hirsch“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 15 · confirmed
+- **c29** ועדה שנשלחה לארגנטינה הגישה כעבור שישה חודשים דו"ח חיובי.
+  - ציטוט: „six months later they submitted a favorable report“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 15 · confirmed
+- **c30** לפי זבלוצקי, ב-14 באוגוסט 1889 הגיעה לבואנוס איירס האונייה ויזר עם 820 יהודים רוסים מבין 1,200 נוסעים.
+  - ציטוט: „culminaría el 14 de Agosto de 1889, con el arribo a Buenos Aires del SS Weser, el cual traía entre sus 1,200 pasajeros 820 judíos rusos“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 16 · confirmed
+- **c31** לפי ה-Christian Science Monitor, 828 היהודים הראשונים הגיעו ב-1889 באונייה ויזר.
+  - ציטוט: „The first 828 Jews, including Solomon Borodovsky, arrived in 1889 aboard the steamship Wesser.“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 5 · confirmed
+- **c32** לפי נורמן, ביולי 1889 הגיעו לבואנוס איירס כ-120 משפחות של יהודים רוסים, כ-800 איש.
+  - ציטוט: „In July 1889 some 120 famihes of Russian Jews (numbering about 800 individuals) landed in Buenos Aires“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 51 · confirmed
+- **c33** בתחנת פלאסיוס, בתנאי הפקרות, מתו לפי נורמן 50-60 ילדים.
+  - ציטוט: „It was hardly surprising that under these conditions 50-60 children died.“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 53 · confirmed
+- **c34** לפי זבלוצקי, מגפת טיפוס קטלה 60 ילדים בתחנת פלאסיוס.
+  - ציטוט: „una epidemia de tifus, favorecida por la falta de higiene, cobró la vida de 60 de ellos“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 18 · confirmed
+- **c35** הירש כתב שלאחר בחינה מדוקדקת השתכנע שארגנטינה, קנדה ואוסטרליה מציעות את הערובה הטובה ביותר לתוכנית, ושיתחיל בארגנטינה.
+  - ציטוט: „I have become convinced that the Argentine Republic, Canada, and Australia, above all others, offer the surest guarantee for the accomplishment of the plan.“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 36 · confirmed
+- **c36** לפי זבלוצקי, ארגנטינה נראתה מתאימה בשל גודלה, אוכלוסייתה הדלילה, האקלים ופוריות האדמה.
+  - ציטוט: „Se consideraba a la Argentina como un país propicio para el proyecto de colonización por su extensión, baja población, clima, fertilidad de la tierra“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 22 · confirmed
+- **c66** הירש כתב באוגוסט 1891 שינסה ליצור ליהודים בית חדש בארצות שונות, שבו יהיו חקלאים חופשיים על אדמתם.
+  - ציטוט: „I shall try to make for them a new home in different lands, where, as free farmers, on their own soil, they can make themselves useful to the country.“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 12 · confirmed
+- **c67** הירש כתב ביולי 1891 שהוא מתנגד בתוקף למערכת הנדבות הישנה ושהבעיה הגדולה של הפילנתרופיה היא להפוך אנשים מסוגלים לעבודה למועילים לחברה.
+  - ציטוט: „I contend most decidedly against the old system of alms-giving, which only makes so many more beggars; and I consider it the greatest problem in philanthropy“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 4 · confirmed
+- **c8** לפי סעיף 3 של תקנון החברה, מטרתה לסייע ולעודד הגירה של יהודים מאירופה או מאסיה, בעיקר ממדינות שבהן הם נתונים למסים מיוחדים או להגבלות.
+  - ציטוט: „To assist and promote the emigration of Jews from any parts of Europe or Asia, and principally from countries in which they may for the time being be subjected to any special taxes“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 12 · confirmed
+- **c9** לפי האנציקלופדיה היהודית, הברון דה הירש רשם לעצמו 19,993 מניות בחברה.
+  - ציטוט: „Baron de Hirsch subscribed for 19,993 shares; and Lord Rothschild, Sir Julian Goldsmid“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 12 · confirmed
+- **c10** לפי ספרו של תיאודור נורמן, הוקצו להירש 19,991 מניות, והוא הקדיש את רוב זמנו בארבע השנים האחרונות לחייו לניהול ענייני החברה.
+  - ציטוט: „Maurice de Hirsch was allotted 19,991, and he devoted much of his time in the last four years of his life“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 29 · confirmed
+- **c45** לפי האנציקלופדיה היהודית, מוזסוויל נוסדה בידי מהגרים רוסים ב-1890, לפני החברה, ונוסדה מחדש בידיה ב-1891.
+  - ציטוט: „It was founded by Russian immigrants in 1890, before the establishment of the Jewish Colonization Association, but was reorganized by that association in 1891.“
+  - [Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic](https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina) · שורה 9 · confirmed
+- **c43** עד סוף 1891 מנו המתיישבים, שהחלו להגיע בקיץ אותה שנה, 2,850.
+  - ציטוט: „Colonists began to arrive in the summer of 1891 in such numbers that by the end of the year they numbered 2,850.“
+  - [Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic](https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina) · שורה 8 · confirmed
+- **c60** כיום חיים בארגנטינה כ-250,000 יהודים, האוכלוסייה היהודית הגדולה ביותר באמריקה הלטינית.
+  - ציטוט: „Today, Argentina has about 250,000 Jews, the largest population in Latin America.“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 17 · confirmed
+- **c75** בפברואר 1891 הוקמה קרן הברון הירש בארצות הברית, בהון של 2.4 מיליון דולר שהוגדל מאוחר יותר ל-4 מיליון.
+  - ציטוט: „with the establishing of the Baron Hirsch Fund, with an endowment of 2.4 million dollars, later increased to 4 million.“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 28 · confirmed
+- **c74** בתגובה לפנייה מהקהילה היהודית במונטריאול שלח הירש המחאה על 20,000 דולר.
+  - ציטוט: „but for the present was enclosing a cheque for $20,000“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 51 · confirmed
+- **c73** ביולי 1893 שלח הירש 200,000 מרק לקבוצת פליטים יהודים שנתקעה בליבאו.
+  - ציטוט: „without delay the Baron sent a draft for 200,000 marks to the Libau group“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 49 · confirmed
+- **c76** לפי האנציקלופדיה היהודית, החברה סייעה בהגירתם של כ-20,000 איש מרומניה.
+  - ציטוט: „It has aided about 20,000 persons in leaving Rumania“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 91 · confirmed
+- **c77** עד סוף 1902 היו לבנקי ההלוואות של החברה בגליציה 3,912 בעלי מניות.
+  - ציטוט: „By the end of 1902 these banks had altogether 3,912 shareholders with 7,929 shares of 10 kronen each“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 90 · confirmed
+- **c62** האנציקלופדיה בריטניקה מ-1929 תיארה את החברה כנאמנות הצדקה הגדולה ביותר בעולם כנראה.
+  - ציטוט: „The 14th edition of the Encyclopaedia Britannica, published in 1929, still referred to JCA as probably the greatest charitable trust in the world.“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 27 · confirmed
+- **c63** א.ד. גולדהפט, תלמיד בית הספר החקלאי בווּדבריין, כתב שחייו הושפעו לטובה מעבודת הירש גם אם רוב ההתיישבויות לא החזיקו מעמד.
+  - ציטוט: „Perhaps some of the settlements that he set up failed to have a spectacular success, and most of them failed in time, but my life was helped by his work“
+  - [UCEMA, Zablotsky, working paper 264 (English)](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf) · שורה 10 · confirmed
+- **c65** זבלוצקי טוען שבהערכה חברתית שמביאה בחשבון את ההשפעה החיצונית ניתן להסיק שהפרויקט הצליח מאוד.
+  - ציטוט: „si se realizara la evaluación social del proyecto, tomando en cuenta la externalidad generada por el mismo, podría concluirse que el proyecto fue altamente exitoso“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 2 · confirmed
+- **c53** בפועל הועברו בשנה הראשונה רק 2,500 מהגרים, עשירית מהמתוכנן.
+  - ציטוט: „tan sólo 2,500 inmigrantes, un décimo del número proyectado, fueron reubicados durante el primer año“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 26 · confirmed
+- **c56** דובנוב כתב שהיה ברור כי ההר ילד עכבר.
+  - ציטוט: „Unos pocos años después resultaba claro que la montaña había dado vida a un ratón.“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 28 · confirmed
+- **c47** המתיישבים איבדו את יבוליהם בגלל ארבה, גשמים, בצורת וחוסר ניסיון.
+  - ציטוט: „The colonists were subjected to many trials, losing all their crops through locusts, heavy rains, drought, and their own inexperience.“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 16 · confirmed
+- **c78** המהגרים סבלו מבצורות, סופות, שיטפונות וארבה שהשמיד יבולים תוך שעות.
+  - ציטוט: „The immigrants suffered periodic droughts, dust and rain storms, floods, and locust swarms that wiped out crops in a matter of hours.“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 6 · confirmed
+- **c44** כ-800 מתיישבים מרוצים פחות גורשו לארצות הברית בתוך כשנתיים, ובאוקטובר 1893 נותרו 2,683 נפש.
+  - ציטוט: „it was necessary to deport so many discontented colonists to the United States—800 were deported within about two years—that in October, 1893, only 2,683 persons remained“
+  - [Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic](https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina) · שורה 8 · confirmed
+- **c49** לפי האנציקלופדיה היהודית, עם מות הירש הגיע קרן החברה ל-6,000,000 לירות.
+  - ציטוט: „Through the death of Baron de Hirsch the Jewish Colonization Association came into possession of a fund amounting to £6,000,000 ($30,000,000).“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 17 · confirmed
+- **c48** לפי זבלוצקי, ההון ההתחלתי של החברה היה 10,000,000 דולר, כולו מהירש, שהוסיף עליו 30,000,000 דולר.
+  - ציטוט: „dotada de un capital inicial de U$S 10,000,000, constituido en su totalidad por el Barón de Hirsch, quien luego lo habría de incrementar en U$S 30,000,000“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 22 · confirmed
+- **c39** לפי זבלוצקי, סך הקרקעות שרכשה החברה הגיע ל-620,000 הקטר.
+  - ציטוט: „el total de los terrenos adquiridos por la J.C.A. alcanzaría las 620,000 hectáreas“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 26 · confirmed
+- **c40** לפי ספריית פוזן, עד 1930 רכשה החברה למעלה מחמישים אלף הקטר בארגנטינה, ויותר מעשרים אלף מתיישבים יהודים חיו ועבדו בהם.
+  - ציטוט: „By 1930, the JCA had purchased over fifty thousand hectares of Argentinean farmland where more than twenty thousand Jewish colonists lived and worked.“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · שורה 2 · confirmed
+- **c41** לפי ה-Christian Science Monitor, בין 1891 ל-1932 קנתה החברה למעלה מ-1.5 מיליון אקר עבור 9,011 מהגרים.
+  - ציטוט: „Between 1891 and 1932, the JCA bought over 1.5 million acres for 9,011 immigrants, according to author Ricardo Feierstein“
+  - [Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996](https://csmonitor.com/1996/0904/090496.feat.people.2.html) · שורה 7 · confirmed
+- **c51** לפי זבלוצקי, המושבות בארגנטינה מעולם לא עברו 27,500 תושבים.
+  - ציטוט: „las colonias en nuestro país nunca llegaron a tener mas de 27,500 habitantes“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 26 · confirmed
+- **c52** לפי אלקין, מספר התושבים הגיע ל-33,000.
+  - ציטוט: „Según J. Elkin (1998), dicho número ascendería a 33,000 habitantes.“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 26 · confirmed
+- **c58** לפי ספריית פוזן, עד 1930 חיו ועבדו בארגנטינה יותר מעשרים אלף מתיישבים יהודים.
+  - ציטוט: „more than twenty thousand Jewish colonists lived and worked“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · שורה 2 · confirmed
+- **c54** לפי ווינסברג, התוכנית המקורית הייתה להעביר לארגנטינה 25,000 יהודים רוסים ב-1892.
+  - ציטוט: „El proyecto original de la J.C.A. consistía en trasladar a la Argentina 25,000 judíos rusos durante 1892“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 24 · confirmed
+- **c55** בראיון ב-1891 אמר הירש שבשנה הראשונה ישלח אלף איש, בשנייה אלפיים, בשלישית שלושת אלפים, עד עשרת אלפים.
+  - ציטוט: „The first year we will send one thousand, the next year two thousand, and the third three thousand, and so on up to ten thousand.“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · שורה 24 · confirmed
+- **c72** ב-1891 הגיעו לקונסטנטינופול 900 יהודים רוסים שרצו להתיישב בפלשתינה.
+  - ציטוט: „In 1891, 900 Russian Jews intending to settle in Palestine arrived in Constantinople.“
+  - [Internet Archive, ספר היסטורי על יק"א](https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf) · שורה 49 · confirmed
+- **c81** לפי האנציקלופדיה היהודית, הברון מוריס דה הירש נולד במינכן ב-9 בדצמבר 1831.
+  - ציטוט: „born at Munich Dec. 9, 1831“
+  - [Jewish Encyclopedia, Hirsch, Baron Maurice de](https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth) · שורה 8 · confirmed
+- **c82** מייסד: הברון מוריס דה הירש
+  - ציטוט: „Baron Maurice de Hirsch (1831–1896), a wealthy German financier, founded the Jewish Colonization Association in 1891.“
+  - [Encyclopedia.com: de Hirsch, Maurice](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/de-hirsch-maurice) · שורה 6 · confirmed
+- **c83** מוריס דה הירש היה איש כספים ונדבן יהודי-גרמני.
+  - ציטוט: „German philanthropist; born at Munich Dec. 9, 1831“
+  - [Jewish Encyclopedia, Hirsch, Baron Maurice de](https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth) · שורה 8 · confirmed
+- **c84** מוריס דה הירש היה איש כספים ונדבן יהודי-גרמני.
+  - ציטוט: „Baron Maurice de Hirsch (1831–1896), a wealthy German financier, founded the Jewish Colonization Association in 1891.“
+  - [Encyclopedia.com: de Hirsch, Maurice](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/de-hirsch-maurice) · שורה 6 · confirmed
+- **c85** הוא נולד במינכן בדצמבר 1831.
+  - ציטוט: „born at Munich Dec. 9, 1831“
+  - [Jewish Encyclopedia, Hirsch, Baron Maurice de](https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth) · שורה 8 · confirmed
+- **c86** הירש הציע לממשלת רוסיה קרן לחינוך היהודים באזור המושב.
+  - ציטוט: „he offered the Russian government 50,000,000 francs“
+  - [Jewish Encyclopedia, Hirsch, Baron Maurice de](https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth) · שורה 11 · confirmed
+- **c87** הירש הציע לממשלת רוסיה קרן לחינוך היהודים באזור המושב.
+  - ציטוט: „he would provide Russia with 50 million francs ($10,000,000) to establish a separate school system“
+  - [Encyclopedia.com: de Hirsch, Maurice](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/de-hirsch-maurice) · שורה 16 · confirmed
+- **c88** הממשלה הייתה מוכנה לקבל את הכסף, אך סירבה לאפשר לזר לעסוק בניהולו.
+  - ציטוט: „was willing to accept the money, it refused to permit Hirsch or any other foreigner to exercise control“
+  - [The Jewish Press: The Jewish Soul of Baron Maurice de Hirsch](https://jewishpress.com/the-jewish-soul-of-baron-maurice-de-hirsch/) · שורה 17 · confirmed
+- **c89** מוזסוויל קמה בידי מהגרים רוסים עוד לפני החברה.
+  - ציטוט: „It was founded by Russian immigrants in 1890, before the establishment of the Jewish Colonization Association“
+  - [Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic](https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina) · שורה 9 · confirmed
+- **c90** עם השנים עזבו בני הדור הצעיר את המושבות לערים הגדולות, בעיקר לבואנוס איירס.
+  - ציטוט: „הרוב עברו לבואנוס איירס או שלחו את ילדיהם ללמוד באוניברסיטאות בערים הגדולות“
+  - [ynet: מאמר על מוזסוויל והמושבות היהודיות בארגנטינה](https://www.ynet.co.il/articles/0,7340,L-4225325,00.html) · שורה 14 · confirmed
+- **c92** הירש מת ב-21 באפריל 1896 באוגיאלה שבהונגריה.
+  - ציטוט: „Baron de Hirsch died at Ogyalla, near Komorn, in Hungary, on April 21, 1896.“
+  - [Jewish Telegraphic Agency: ICA withholds last will of Baron de Hirsch from Jewish public](https://www.jta.org/archive/ica-withholds-last-will-of-baron-de-hirsch-from-jewish-public) · שורה 6 · confirmed
+- **c93** הם סבלו מבצורות, סופות, שיטפונות וארבה שהשמיד יבולים בתוך שעות.
+  - ציטוט: „The colonists were subjected to many trials, losing all their crops through locusts, heavy rains, drought“
+  - [Jewish Encyclopedia: Jewish Colonization Association](https://jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 16 · confirmed
+- **c95** הון של 2,000,000 לירות, ועוד 7,000,000 לירות ב-1892
+  - ציטוט: „in 1892 Baron de Hirsch presented to it a further sum of Â£ 7,000,000.“
+  - [Jewish Telegraphic Agency: ICA withholds last will of Baron de Hirsch from Jewish public](https://www.jta.org/archive/ica-withholds-last-will-of-baron-de-hirsch-from-jewish-public) · שורה 6 · confirmed
+- **c96** הון של 2,000,000 לירות, ועוד 7,000,000 לירות ב-1892
+  - ציטוט: „with a capital of £2,000,000, divided into 20,000 non-dividend-drawing shares of £100 each“
+  - [Jewish Encyclopedia: Jewish Colonization Association](https://jewishencyclopedia.com/articles/8633-jewish-colonization-association) · שורה 12 · confirmed
+- **c-aud-20261127-1** הארגון עדיין פעיל בישראל, בשם ICA in Israel (יק"א בישראל).
+  - ציטוט: „Israel became the main field of activity“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Jewish Colonization Association (ICA)](https://www.jewishvirtuallibrary.org/jewish-colonization-association-ica) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הארגון עדיין פעיל בישראל, בשם ICA in Israel (יק"א בישראל).
+  - ציטוט: „Israel became the main field of activity“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Jewish Colonization Association (ICA)](https://www.jewishvirtuallibrary.org/jewish-colonization-association-ica) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי האנציקלופדיה יודאיקה, כ-500,000 הקטר עד 1930
+  - ציטוט: „approximately 500,000 hectares of land“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Jewish Colonization Association (ICA)](https://www.jewishvirtuallibrary.org/jewish-colonization-association-ica) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** מוזסוויל נוסדה בידי מהגרים רוסים ב-1889, לפני הקמת החברה; לפי האנציקלופדיה היהודית, החברה ארגנה אותה מחדש ב-1891.
+  - ציטוט: „se remonta a 1889“
+  - [Argentina.gob.ar, Moisés Ville](https://www.argentina.gob.ar/node/418075) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-1889, בידי מהגרים רוסים
+  - ציטוט: „se remonta a 1889“
+  - [Argentina.gob.ar, Moisés Ville](https://www.argentina.gob.ar/node/418075) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** JTA: ב-1892 נתן הירש לחברה עוד 7,000,000 לירות
+  - ציטוט: „in 1892 Baron de Hirsch presented to it a further sum of“
+  - [Jewish Telegraphic Agency: ICA withholds last will of Baron de Hirsch from Jewish public](https://www.jta.org/archive/ica-withholds-last-will-of-baron-de-hirsch-from-jewish-public) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** זבלוצקי (בעקבות אבני): ב-1892 הוריש הירש לחברה את רוב הונו, והיא קיבלה אותו רק אחרי מותו ב-1896
+  - ציטוט: „que la organización heredaría después de su muerte“
+  - [UCEMA, Zablotsky, working paper 289](https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** האנציקלופדיה היהודית: עם מות הירש קיבלה החברה קרן של 6,000,000 לירות
+  - ציטוט: „came into possession of a fund amounting to“
+  - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src2** Christian Science Monitor, Jewish Immigration to Argentina, 4.9.1996 · press · https://csmonitor.com/1996/0904/090496.feat.people.2.html
+- **src3** Posen Library, Jewish Colonization Association · reference · https://www.posenlibrary.com/node/8125
+- **src4** Jewish Encyclopedia, Jewish Colonization Association · reference · https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association
+- **src5** Jewish Encyclopedia, Agricultural Colonies in the Argentine Republic · reference · https://jewishencyclopedia.com/articles/905-agricultural-colonies-in-the-argentine-republic-argentina
+- **src6** UCEMA, Zablotsky, working paper 289 · press · https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc289.pdf
+- **src7** UCEMA, Zablotsky, working paper 264 (English) · press · https://www.ucema.edu.ar/u/eez/Publicaciones/Serie_Documentos_de_Trabajo/doc264_english.pdf
+- **src8** UCEMA, Segundas Jornadas Entrerrianas de Inmigración · press · https://ucema.edu.ar/u/eez/Baron_Maurice_de_Hirsch/El_Olvidado_Objetivo._Educar_los_Judios_en_Rusia_no_su_Inmigracion_a_Argentina/Segundas_Jornadas_Entrerrianas_de_Inmigracion/Paper_Segunda_Jornadas_Entrerrianas_de_Inmigracion.pdf
+- **src9** Internet Archive, ספר היסטורי על יק"א · book · https://ia801607.us.archive.org/14/items/cu31924011030396/cu31924011030396.pdf
+- **src11** Jewish Encyclopedia, Hirsch, Baron Maurice de · reference · https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth
+- **src12** Encyclopedia.com: de Hirsch, Maurice · reference · https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/de-hirsch-maurice
+- **src13** The Jewish Press: The Jewish Soul of Baron Maurice de Hirsch · press · https://jewishpress.com/the-jewish-soul-of-baron-maurice-de-hirsch/
+- **src14** ynet: מאמר על מוזסוויל והמושבות היהודיות בארגנטינה · press · https://www.ynet.co.il/articles/0,7340,L-4225325,00.html
+- **src15** Jewish Telegraphic Agency: ICA withholds last will of Baron de Hirsch from Jewish public · press · https://www.jta.org/archive/ica-withholds-last-will-of-baron-de-hirsch-from-jewish-public
+- **src16** Jewish Encyclopedia: Jewish Colonization Association · reference · https://jewishencyclopedia.com/articles/8633-jewish-colonization-association
+- **src9001** Jewish Virtual Library (Encyclopaedia Judaica), Jewish Colonization Association (ICA) · reference · https://www.jewishvirtuallibrary.org/jewish-colonization-association-ica
+- **src9002** Argentina.gob.ar, Moisés Ville · official · https://www.argentina.gob.ar/node/418075
+
+## תמונות (12)
+
+- **m1** ציור שמן בדמות חצי גוף של גבר שפם בחליפה בהירה, במסגרת מוזהבת; לפי תיאור Commons, זהו דיוקן של מוריס דה הירש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maurice_de_Hirsch_-_Tableau.jpg · Wikimedia Commons · קרדיט: Remi Jouan · רישיון: CC BY-SA 3.0
+- **m2** חזית קבר המשפחה בבית הקברות מונמרטר בפריז, עם סמל אצולה וכיתוב "Famille de Hirsch de Gereuth".
+  - מקור: https://commons.wikimedia.org/wiki/File:S%C3%A9pulture_de_Maurice_de_HIRSCH_de_GEREUTH_-_Cimeti%C3%A8re_de_Montmartre_03.JPG · Wikimedia Commons · קרדיט: Maixentais · רישיון: CC BY-SA 4.0
+- **m3** מבנה קבר אבן של משפחת הירש דה גרוט בבית הקברות מונמרטר, בין עצים חשופים.
+  - מקור: https://commons.wikimedia.org/wiki/File:S%C3%A9pulture_de_Maurice_de_HIRSCH_de_GEREUTH_-_Cimeti%C3%A8re_de_Montmartre_01.JPG · Wikimedia Commons · קרדיט: Maixentais · רישיון: CC BY-SA 4.0
+- **m4** לוחות אבן חרוטים בתוך קבר המשפחה, עם שמות מוריס, קלרה ולוסיין דה הירש ותאריכי הולדתם ופטירתם.
+  - מקור: https://commons.wikimedia.org/wiki/File:S%C3%A9pulture_de_Maurice_de_HIRSCH_de_GEREUTH_-_Cimeti%C3%A8re_de_Montmartre_02.JPG · Wikimedia Commons · קרדיט: Maixentais · רישיון: CC BY-SA 4.0
+- **m5** דיוקן צילום בשחור-לבן של גבר שפם חובש מגבעת צילינדר; לפי תיאור Library of Congress, זהו הברון מוריץ הירש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baron_Moritz_Hirsch%2C_head-and-shoulders_portrait%2C_facing_slightly_right_LCCN94512463.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m6** דיוקן מודפס של הברון מוריץ פון הירש, עם כיתוב בגרמנית הקורא לו פילנתרופ ידוע ומעודד תרבות וחינוך, פריז 1831–1896.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baron_Moritz_von_Hirsch_%28Maurice_de_Hirsch%29_weltbrmt._Philantrop%2C_eifr._F%C3%B6rdr._d._Cultur_u._Schulint.%2C_Paris._1831-1896.21.4.jpg · Wikimedia Commons · קרדיט: Israel Wiesen · רישיון: Public domain
+- **m7** מכתב אבל מודפס בצרפתית על מות לוסיין ז'אק מוריס, בנו של הברון דה הירש, ב-6 באפריל 1887 בפריז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Doodsbrief_Lucien_Jacques_Maurice_de_Hirsch_de_Gereuth%2C_Baron_1887_barcode_800000142426.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m9** אולם הכניסה של בית הקברות היהודי במוזסוויל שבארגנטינה, ובו קשתות ומבט אל המצבות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Moises-Ville-Friedhof-Eingangshalle.jpg · Wikimedia Commons · קרדיט: Hans Urian · רישיון: CC BY-SA 4.0
+- **m10** שורות מצבות שחורות בבית הקברות היהודי במוזסוויל שבארגנטינה, עם כתובות בעברית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Moises-Ville-Friedhof-Graeber.jpg · Wikimedia Commons · קרדיט: Hans Urian · רישיון: CC BY-SA 4.0
+- **m18** הדפס משנת 1892 בשם "פילנתרופים גדולים": הברון הירש במרכז, ומסביבו חמש דמויות נוספות, בהן לורד רוטשילד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Great_philanthropists_LCCN2003673051.jpg · Wikimedia Commons · קרדיט: Popular Graphic Arts · רישיון: Public domain
+- **m20** שלט "שדרות הברון הירש" בעיירה קוואטרו אירמאוס שבמדינת ריו גרנדה דו סול, ברזיל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Quatro_irm%C3%A3os_20.8.15.jpg · Wikimedia Commons · קרדיט: RevitalP-WMIL · רישיון: CC BY-SA 4.0
+- **m28** יהודים באחת ממושבות הברון הירש באנטרה ריוס שבארגנטינה, 1922: אנשים וסוסים בשדה פתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jews_in_one_of_the_Baron_de_Hirsch_settlements_in_Entre_R%C3%ADos%2C_Argentina%2C_1922.jpg · Wikimedia Commons · קרדיט: Unknown photographerUnknown photographer · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m11** סרטון הסבר על יק"א, החברה היהודית הבינלאומית שנוסדה ב-1891 כדי לסייע בהתיישבות יהודים. · https://www.youtube.com/watch?v=nbYOLahqU4E · ערוץ הסטוריה יהודית וציונית ופרהיסטוריה.
+- **m12** סיפור חייו של הברון הירש, שייסד את קרן יק"א ומימן את בתי הספר של "כל ישראל חברים". · https://www.youtube.com/watch?v=QKzhb-hHUGw · Nitzan Ashuach ניצן אשוח
+- **m13** הרצאתו של פרופ' רן אהרנסון באירוע של הארכיון הציוני המרכזי לציון סיום רישום ארכיון יק"א בישראל. · https://www.youtube.com/watch?v=YdE0x__P7ks · ZionistArchives
+- **m14** סרטון על הברון דה הירש ועל חברת ההתיישבות היהודית, על קשרו להרצל ועל גאוצ'ו היהודים של ארגנטינה. · https://www.youtube.com/watch?v=li_CiE5PVK0 · Ben Bresky
+- **m15** סרט תיעודי על ההתיישבות היהודית במושבות של יק"א באנטרה ריוס שבארגנטינה ועל מפעלו של הברון הירש. · https://www.youtube.com/watch?v=_mkFvO-A2A4 · Rastros Documental
+
+## מחלוקות (9)
+
+- כמה כסף הציע הירש לממשלת רוסיה?
+  - לפי זבלוצקי (2005), הירש הציע לממשלת הצאר קרן של 10,000,000 דולר להקמת בתי ספר טכניים וחקלאיים באזור המושב ולהפעלתם. זבלוצקי משתמש בדולרים של 1890, ולפי שערי ההמרה שהוא נותן לירה שטרלינג אחת שווה 5 דולר ו-5 פרנקים שווים דולר אחד. ‹c18›
+  - לפי אדלר-רודל, 50 מיליון פרנק לבתי ספר טכניים, לבתי מלאכה ולמרכזי הכשרה חקלאית ‹c20›
+- כמה יהודים הגיעו באונייה ויזר, ומתי?
+  - לפי זבלוצקי, ב-14 באוגוסט 1889, 820 יהודים רוסים מבין 1,200 נוסעים ‹c30›
+  - לפי ה-Christian Science Monitor, 828 היהודים הראשונים ב-1889 ‹c31›
+  - לפי נורמן, ביולי 1889, כ-120 משפחות, כ-800 איש ‹c32›
+- כמה מניות היו להירש בחברה?
+  - לפי האנציקלופדיה היהודית, 19,993 מניות ‹c9›
+  - לפי נורמן, 19,991 מניות ‹c10›
+- כמה כסף נתן הירש לחברה?
+  - לפי האנציקלופדיה היהודית, החברה אוגדה עם הון של 2,000,000 לירות, ועם מות הירש הגיעה קרן החברה ל-6,000,000 לירות ‹c7, c49›
+  - לפי JTA, הון של 2,000,000 לירות, ועוד 7,000,000 לירות ב-1892 ‹c95, c96, c-aud-20261127-6, c-aud-20261127-7, c-aud-20261127-8›
+  - לפי זבלוצקי, ההון ההתחלתי של החברה היה 10,000,000 דולר, כולו מהירש, ולאחר מכן הוא הגדיל אותו ב-30,000,000 דולר. ‹c48›
+- כמה אדמה רכשה החברה בארגנטינה?
+  - לפי זבלוצקי, 620,000 הקטר ‹c39›
+  - לפי האנציקלופדיה יודאיקה, כ-500,000 הקטר עד 1930 ‹c40, c-aud-20261127-3›
+  - לפי ה-Christian Science Monitor, למעלה מ-1.5 מיליון אקר בין 1891 ל-1932 ‹c41›
+- כמה תושבים היו במושבות?
+  - לפי זבלוצקי, מעולם לא יותר מ-27,500 ‹c51›
+  - לפי אלקין, עד 33,000 ‹c52›
+- כמה יהודים התיישבו בפועל?
+  - לפי ה-Christian Science Monitor, האדמה נקנתה עבור 9,011 מהגרים בין 1891 ל-1932 ‹c41›
+  - לפי ספריית פוזן, עד 1930 חיו ועבדו בארגנטינה יותר מעשרים אלף מתיישבים יהודים ‹c58›
+- כמה מהגרים תוכננו?
+  - לפי ווינסברג, 25,000 יהודים רוסים ב-1892 ‹c54›
+  - הירש עצמו אמר בראיון ב-1891: אלף בשנה הראשונה, אלפיים בשנייה, שלושת אלפים בשלישית, עד עשרת אלפים ‹c55›
+- האם הירש נתן לחברה סכום נוסף כבר ב-1892, או שהיא קיבלה אותו רק בירושה אחרי מותו?
+  - JTA: ב-1892 נתן הירש לחברה עוד 7,000,000 לירות ‹c-aud-20261127-6›
+  - זבלוצקי (בעקבות אבני): ב-1892 הוריש הירש לחברה את רוב הונו, והיא קיבלה אותו רק אחרי מותו ב-1896 ‹c-aud-20261127-7›
+  - האנציקלופדיה היהודית: עם מות הירש קיבלה החברה קרן של 6,000,000 לירות ‹c-aud-20261127-8›
+
+## מה לא נמצא
+
+- ב-1891 הגיעו לקונסטנטינופול 900 יהודים רוסים שרצו להתיישב בפלשתינה.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזה יום נולד הירש? · https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: תאריך ההקמה: 10 או 11 בספטמבר 1891
+- מחלוקת שנרשמה במחקר: מושבת מאוריסיו: האם נוסדה ב-1889–1890 ויק"א רק ארגנה אותה מחדש ב-1891
+- מחלוקת שנרשמה במחקר: המטרה המקורית: הגירה לארגנטינה או חינוך יהודים ברוסיה (לפי UCEMA)
+- מחלוקת שנרשמה במחקר: מידת ההצלחה: מחקר UCEMA בוחן אם הפרויקט הצליח או נכשל; רוב הצעירים עזבו את המושבות

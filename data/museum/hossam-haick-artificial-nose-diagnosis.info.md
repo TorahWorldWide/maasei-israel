@@ -1,0 +1,322 @@
+# דף מידע: פרופ׳ חוסאם חאיק מהטכניון פיתח אף מלאכותי שמזהה 17 מחלות מנשיפה אחת
+
+`hossam-haick-artificial-nose-diagnosis` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c51** מדעני הטכניון פיתחו "אף מלאכותי" שמסוגל לאבחן מחלות רבות באמצעות ניתוח כימי של הבל הפה.
+  - ציטוט: „שמסוגל לאבחן מחלות רבות ובהן סרטן, מחלות דלקתיות, פרקינסון ואפילו טרשת נפוצה באמצעות ניתוח כימי של הבל הפה“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 3 · confirmed
+- **c12** מערך ננומטרי בעל בינה מלאכותית בשם "Na-Nose", המבוסס על חלקיקי זהב ושפופרות פחמן, מאבחן ומסווג 17 מחלות מנשיפה אחת.
+  - ציטוט: „this artificially intelligent nanoarray relies on gold nanoparticles and carbon nanotubes to diagnose and classify 17 different diseases based on a single human breath.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 14 · confirmed
+- **c56** הדגימות נאספו בין ינואר 2011 ליוני 2014 מ-1,404 נבדקים ב-14 מחלקות ב-9 מרכזים רפואיים ב-5 מדינות.
+  - ציטוט: „הדגימות נאספו בין ינואר 2011 ליוני 2014 מ-1,404 נבדקים ב-14 מחלקות ב-9 מרכזים רפואיים ב-5 מדינות“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 15 · confirmed
+- **c60** לדברי חאיק, המערכת ביצעה גילוי ומיון של המחלות בדיוק ממוצע של 86%.
+  - ציטוט: „המערכת שלנו ביצעה גילוי ומיון של המחלות השונות בדיוק ממוצע של 86%“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 21 · confirmed
+- **c14** חאיק החל לפתח את המכשיר לפני כ-10 שנים, כשהצטרף לסגל הטכניון לאחר פוסט-דוקטורט בקאלטק.
+  - ציטוט: „Haick began developing the device 10 years ago when he joined the faculty at Technion after completing a postdoc at the California Institute of Technology.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 17 · confirmed
+- **c11** הצוות בראשות המהנדס חוסאם חאיק מהטכניון בחיפה מדווח על שיטה פשוטה ומתוחכמת לזיהוי מחלות בנשיפה.
+  - ציטוט: „led by engineer Hossam Haick of the Technion−Israel Institute of Technology in Haifa“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 14 · confirmed
+- **c43** חאיק אינו רופא; הוא עשה דוקטורט בתחום האנרגיה ורק מאוחר יותר עבר לטכנולוגיה ביו-רפואית.
+  - ציטוט: „Perhaps surprisingly, Haick is not a medical doctor. He earned his doctorate in the field of energy and only later switched to biomedical technology“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 21 · confirmed
+- **c49** אחרי פוסט-דוקטורט בקאלטק חזר חאיק לטכניון כפרופסור עוזר ב-2006.
+  - ציטוט: „and returned to the Technion as an assistant professor in 2006“
+  - [Jerusalem Post, Israeli professor whose technology can diagnose cancer by sensing breath earns int'l honors](https://www.jpost.com/Business-and-Innovation/Health-and-Science/Israeli-professor-whose-technology-can-diagnose-cancer-by-sensing-breath-earns-intl-honors-448645) · שורה 17 · confirmed
+- **c44** חאיק סיפר שהשראתו היתה כלבים שמזהים מחלה, ושפיתח מערכת דיגיטלית שמאבחנת את המחלה ואת שלב התפתחותה.
+  - ציטוט: „Inspired by dogs, who know how to identify disease but not to tell the person what disease he has, I developed this digital system that accurately diagnoses the disease and its stage of development.“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 22 · confirmed
+- **c15** המכשיר כולל קופסה לבנה שולחנית עם צינור שאליו נושפים, ומערך חיישנים שאליו מוזרמת הנשיפה.
+  - ציטוט: „a white, desktop box with tube into which a person exhales, sending his or her breath into an array of sensors“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 17 · confirmed
+- **c58** חלק מהחיישנים מבוססים על שכבות של חלקיקי זהב ננומטריים ואחרים על רשת אקראית של שפופרות פחמן ננומטריות.
+  - ציטוט: „חלק מהחיישנים מבוססים על שכבות של חלקיקי זהב ננומטריים ואחרים מכילים רשת אקראית של שפופרות פחמן ננומטריות המצופות בשכבה אורגנית לצורך חישה וזיהוי“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 19 · confirmed
+- **c16** כשתרכובות נדיפות בנשיפה נקשרות לליגנדים, משתנה ההתנגדות החשמלית בין החלקיקים או השפופרות והאות נשלח למחשב.
+  - ציטוט: „When VOCs in the breath bind to the ligands, it changes the electrical resistance between the nanoparticles or nanotubes, and that signal is sent to a computer.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 18 · confirmed
+- **c29** חאיק הסביר שבמקום אף משתמשים בחיישנים כימיים ובמקום מוח באלגוריתמים, בדומה לכלבים שמזהים ריח.
+  - ציטוט: „We let it smell a given disease but instead of a nose we use chemical sensors, and instead of the brain we use the algorithms.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 8 · confirmed
+- **c33** המשתתפים גויסו בארצות הברית, ישראל, צרפת, לטביה וסין.
+  - ציטוט: „Participants were recruited around the world in the United States, Israel, France, Latvia and China.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 11 · confirmed
+- **c28** באמצעות ספקטרומטריית מסות זיהתה הקבוצה תחילה את חתימות התרכובות הספציפיות של 17 מחלות.
+  - ציטוט: „Using mass spectrometry analysis, the group first identified the specific compound signatures for 17 different diseases.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 7 · confirmed
+- **c55** המחקר כלל, בין השאר, סרטן ריאה, מעי, ראש וצוואר, שחלות, שלפוחית השתן, ערמונית, כליות וקיבה, ומחלת קרוהן.
+  - ציטוט: „סרטן ריאה, סרטן המעי, סרטן הראש והצוואר, סרטן השחלות, סרטן שלפוחית השתן, סרטן הערמונית, סרטן כליות, סרטן הקיבה, מחלת קרון“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 14 · confirmed
+- **c18** הצוות בדק את המכשיר במרפאות על יותר מ-8,000 חולים כדי ללמד את התוכנה להבחין בין מחלה לגורמים מתערבים.
+  - ציטוט: „testing on over 8,000 patients to teach the software to discriminate between disease and confounding factors“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 19 · confirmed
+- **c59** נמצא שההשפעה של גורמים כמו מגדר, גיל, עישון ומיקום גיאוגרפי על הדגימה זניחה ואינה פוגעת ברגישות המערך.
+  - ציטוט: „נמצא כי מדובר בהשפעה זניחה שאינה פוגעת ברגישות המערך הננומטרי“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 20 · confirmed
+- **c27** עד המחקר החדש, מאמצים מסוג זה שימשו בעיקר לגילוי מחלה אחת.
+  - ציטוט: „But previously, such efforts have mainly been used to detect a single disease.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 6 · confirmed
+- **c52** במאמר ניתנה לראשונה הוכחה מדעית להיפותזה בת 2,400 שנה, שלפיה בדיקות נשיפה עשויות לספק מידע על מצבים קליניים.
+  - ציטוט: „במאמר מספקים חוקרי הטכניון הוכחה מדעית ראשונה להיפותזה בת 2,400 שנה, לפיה בדיקות נשיפה עשויות לספק מידע חשוב על מצבים קליניים“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 9 · confirmed
+- **c57** חאיק אמר שלכל מחלה יש חותמת כימית המבדילה אותה ממחלות אחרות וממצב בריאותי תקין.
+  - ציטוט: „כך יש לכל מחלה חותמת כימית המבדילה אותה ממחלות אחרות וממצב בריאותי תקין“
+  - [ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן](https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html) · שורה 17 · confirmed
+- **c24** במחקרים קליניים המכשיר הבחין בין שלבים של סרטן קיבה וסרטן ריאה כבר מהשלב הראשון.
+  - ציטוט: „In clinical studies, it was able to discriminate among stages of gastric cancer and lung cancer as early as stage one.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 23 · confirmed
+- **c38** שבב NaNose הבחין בארבעה מתוך חמישה מקרים בין נגעי ריאה שפירים לממאירים ואף בין תת-סוגי סרטן.
+  - ציטוט: „In four out of five cases, the device differentiated between benign and malignant lung lesions and even different cancer subtypes.“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 10 · confirmed
+- **c25** חאיק אמר שהמטרה היא לגלות מחלה בשלב מוקדם ולהעלות את שיעור ההישרדות.
+  - ציטוט: „We aim to catch disease at an early stage, where we can increase the survival rate“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 23 · confirmed
+- **c71** מחקר משותף של בילינסון והטכניון בדק אם אפשר לנבא מחלת לב טרשתית בבדיקת נשיפה.
+  - ציטוט: „מחקר ראשון וחדשני של חוקרים מבית החולים בילינסון בפתח תקווה ומהטכניון בדק האם ניתן לנבא מחלת לב טרשתית בבדיקת נשיפה“
+  - [בחדרי חרדים (bhol), מחקר משותף של הטכניון ובילינסון על מחלת עורקים כלילית](https://www.bhol.co.il/news/1425041) · שורה 9 · confirmed
+- **c72** בחלקו הראשון של המחקר נבדקו כ-60 מטופלים ללא מחלה לבבית ידועה שפנו למיון בילינסון עקב כאבים בחזה.
+  - ציטוט: „בחלקו הראשון של המחקר נבדקו כ-60 מטופלים בגילאי 80-30 שנים ללא מחלה לבבית ידועה, אשר פנו למיון בילינסון בעקבות כאבים בחזה“
+  - [בחדרי חרדים (bhol), מחקר משותף של הטכניון ובילינסון על מחלת עורקים כלילית](https://www.bhol.co.il/news/1425041) · שורה 10 · confirmed
+- **c73** בדיקת הנשיפה הפרידה בין מטופלים עם עורקים תקינים לבין מטופלים עם טרשת עורקים ברגישות של 69% ובספציפיות של 67%.
+  - ציטוט: „תוצאות המחקר הראו שבדיקת הנשיפה הצליחה להפריד נכונה בין מטופלים עם עורקים תקינים לבין מטופלים עם טרשת עורקים ברגישות של 69% ובספציפיות של 67%“
+  - [בחדרי חרדים (bhol), מחקר משותף של הטכניון ובילינסון על מחלת עורקים כלילית](https://www.bhol.co.il/news/1425041) · שורה 11 · confirmed
+- **c64** בדיקות הקורונה הנפוצות נעשות בנטילת דגימה מריריות האף והלוע ובאנליזה על ידי צוות מקצועי במעבדה.
+  - ציטוט: „בדיקות הקורונה הנפוצות היום מתבצעות באמצעות נטילת דגימה מריריות האף והלוע ואנליזה על ידי צוות מקצועי במעבדה.“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 76 · confirmed
+- **c3** יש עיכוב של כמה ימים ועד ימים רבים בין נטילת הבדיקה לקבלת התוצאות.
+  - ציטוט: „there is a delay of several to many days between when tests are taken, and results are obtained.“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 3 · confirmed
+- **c4** לפי הטכניון, יש צורך בשיטת בדיקה לא פולשנית, מהירה וזולה לסינון נשאים חיוביים לקורונה.
+  - ציטוט: „There is a need for a non-invasive, rapid, inexpensive testing method to screen COVID-19 positive individuals“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 5 · confirmed
+- **c1** צוות בהובלת פרופ' חוסאם חאיק וד"ר יואב ברוזה מהפקולטה להנדסה כימית ומהמכון לננוטכנולוגיה ע"ש Russell Berrie בטכניון.
+  - ציטוט: „A team led by F.M.W Academic Chair Professor Hossam Haick and Dr. Yoav Broza of the Technion Faculty of Chemical Engineering and Russell Berrie Nanotechnology Institute“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 6 · confirmed
+- **c63** מכשיר הקורונה דומה בגודלו לסמארטפון, ואין צורך במגע עמו ולכן אין הדבקה בין נבדקים.
+  - ציטוט: „המכשיר דומה בגודלו לסמארטפון ואינו מכיל חלקים נלווים, אולם היתרון המרכזי שלו הוא שאין צורך במגע עמו על מנת לקבל תוצאות“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 74 · confirmed
+- **c5** המכשיר מזהה סמנים ביולוגיים ייחודיים למחלה בנשיפה בדיוק של 92%, רגישות של 100% וסגוליות של 84%.
+  - ציטוט: „It can detect disease-specific biomarkers in exhaled breath with 92% accuracy, 100% sensitivity, and 84% specificity.“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 7 · confirmed
+- **c6** יעילות המכשיר אומתה במרץ במחקר קליני ראשוני של מקרה-ביקורת בווהאן שבסין.
+  - ציטוט: „was successfully validated in March by a preliminary case-control clinical study in Wuhan, China“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 7 · confirmed
+- **c69** חאיק אמר שהמערכת הצליחה להבדיל בין אנשים עם מחלות ריאתיות לאנשים עם קורונה.
+  - ציטוט: „אחד הדברים המדהימים שהמערכת שלנו הצליחה לעשות זה להבדיל בין אנשים עם מחלות ריאתיות לאנשים עם קורונה“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 81 · confirmed
+- **c8** המחקר פורסם בכתב העת ACS Nano, והטכנולוגיה אמורה להתפתח לשוק על ידי חברת Nanose Medical.
+  - ציטוט: „The study is published in the journal ACS Nano and the technology is to be developed for the market by the company Nanose Medical.“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 6 · confirmed
+- **c10** המחקר מומן על ידי הטכניון – מכון טכנולוגי לישראל.
+  - ציטוט: „The research was funded by the Technion – Israel Institute of Technology.“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 9 · confirmed
+- **c9** הבינה המלאכותית של המכשיר ניתנת לשינוי ולהתאמה לכל מחלה זיהומית אחרת.
+  - ציטוט: „Importantly, the artificial intelligence of the device can be modified and applied to any other infectious diseases.“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 8 · confirmed
+- **c22** חאיק עובד על מזעור המכשיר כדי להוסיף אותו כמודול לסמארטפון.
+  - ציטוט: „He is now working to miniaturize the device in the hopes of adding a module onto smartphones.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 22 · confirmed
+- **c23** פרויקט SniffPhone ממומן על ידי תוכנית Horizon 2020 של האיחוד האירופי והוא בעיצומו.
+  - ציטוט: „The project, called SniffPhone and funded by the European Union’s Horizon 2020 Program, is currently underway“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 22 · confirmed
+- **c40** הפרויקט לפיתוח חיישן לסמארטפון ממומן על ידי הנציבות האירופית במענק של שישה מיליון אירו.
+  - ציטוט: „The project is being funded by the European Commission, which has the consortium developing it a six million euro grant.“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 12 · confirmed
+- **c62** לחברת Nanose Medical יש רישיון בלעדי להשתמש בטכנולוגיית ה-Nanose של חאיק מהטכניון לשימושים רפואיים.
+  - ציטוט: „מימוש הטכנולוגיה והמסחור שלה נערכים במסגרת חברת Nanose Medical. לחברה יש רישיון בלעדי להשתמש בטכנולוגיה של פרופ׳ חאיק מהטכניון“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 73 · confirmed
+- **c76** לדברי חאיק, שבע חברות קיבלו רישיון למחקר שבבסיס הטכנולוגיה מהטכניון כדי ליצור מוצר מסחרי.
+  - ציטוט: „Seven companies have licensed the underlying research for the technology from Technion in hopes of creating a commercial product, Haick said.“
+  - [WRAL, Experimental technology can smell disease on your breath](https://www.wral.com/experimental-technology-can-smell-disease-on-your-breath/17096514/) · שורה 8 · confirmed
+- **c36** חאיק ציין שאפשר להשתמש במערך לבקרת איכות באמצעות זיהוי קלקול מזון.
+  - ציטוט: „the array could be used for quality control by detecting food spoilage“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 14 · confirmed
+- **c67** לדברי חאיק, עלות הייצור של מכשיר היא כ-1,000 דולר, ובייצור תעשייתי אפשר להוריד אותה לכמה מאות.
+  - ציטוט: „עלות הייצור של כל מכשיר היא כ־1,000 דולר, אבל בייצור תעשייתי אפשר להוריד אותה לכמה מאות“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 77 · confirmed
+- **c34** חאיק אמר שהמערכת זולה, לא פולשנית וניידת, ולכן אפשר להשתמש בה לסינון רחב למחלות.
+  - ציטוט: „He says that because it's affordable, non-invasive and portable, it could be used to screen widely for disease.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 13 · confirmed
+- **c37** לפי Times of Israel, מגזין GOOD כלל את חאיק בין 100 האנשים המשפיעים בעולם שמשנים אותו לטובה.
+  - ציטוט: „is one of the 100 most influential people in the world who are changing the world in a positive manner.“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 6 · confirmed
+- **c50** רשימת Good Magazine כוללת אנשים מ-37 מדינות התורמים לרווחת האנושות.
+  - ציטוט: „Good Magazine's 100 list includes people from 37 countries who contribute to the welfare of humankind in various aspects, including science, education, and business.“
+  - [Jerusalem Post, Israeli professor whose technology can diagnose cancer by sensing breath earns int'l honors](https://www.jpost.com/Business-and-Innovation/Health-and-Science/Israeli-professor-whose-technology-can-diagnose-cancer-by-sensing-breath-earns-intl-honors-448645) · שורה 18 · confirmed
+- **c42** חאיק קיבל גם את פרס המחקר של הומבולדט, שמוענק לחוקרים בולטים בשיתוף עם מוסדות מחקר בגרמניה.
+  - ציטוט: „Haick last weekend was also presented with the Humboldt Research Award, which recognizes top research done throughout the world in cooperation with research institutes in Germany.“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 19 · confirmed
+- **c41** חאיק היה חלוץ הקורס המקוון ההמוני הראשון בערבית על ננוטכנולוגיה, עם למעלה מ-5,000 סטודנטים בעולם דובר הערבית.
+  - ציטוט: „Haick pioneered the first-ever mass online course in Arabic on nanotechnology, with over 5,000 students students in the Arabic-speaking world“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 18 · confirmed
+- **c79** ד"ר מנגילל אגרוואל, שלא היה מעורב בפיתוח, אמר שקבוצתו של חאיק מקדימה את קבוצתו בדרך לבדיקות לביקור רופא.
+  - ציטוט: „Dr. Haick's group is certainly ahead of our group in terms of getting close to doctor's visit tests“
+  - [WRAL, Experimental technology can smell disease on your breath](https://www.wral.com/experimental-technology-can-smell-disease-on-your-breath/17096514/) · שורה 17 · confirmed
+- **c31** בושמפ אמר שהמחקר מדגים בבירור את העוצמה והתקווה שבטכניקת מערך חלקיקי הזהב.
+  - ציטוט: „The current study clearly demonstrates the power and promise of the gold nanoparticle array technique“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 10 · confirmed
+- **c30** לפי ג'ונתן בושמפ, מקובל בקהילת חקר הנשיפה שתרכובות ייחודיות למחלות ספציפיות כנראה אינן קיימות.
+  - ציטוט: „it is now widely accepted within the breath research community that unique VOCs for specific diseases are unlikely to exist.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 9 · confirmed
+- **c78** ד"ר ג'ורג' פרטי אמר שקשה להבחין בין כימיקלים מהגוף לכימיקלים מהסביבה בדגימות נשיפה.
+  - ציטוט: „it's hard to distinguish body chemicals from environmental chemicals in breath samples because“
+  - [WRAL, Experimental technology can smell disease on your breath](https://www.wral.com/experimental-technology-can-smell-disease-on-your-breath/17096514/) · שורה 22 · confirmed
+- **c21** לדברי חאיק, קשה לאבחן סרטן הערמונית, השד ושלפוחית השתן לפי נשיפה, ולכן ייתכן שבדיקות אחרות מתאימות יותר.
+  - ציטוט: „It has been difficult to accurately diagnose prostate, breast, and bladder cancer based on exhalations, says Haick“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 21 · confirmed
+- **c7** עדיין נדרש מחקר גדול יותר כדי לאמת את התוצאות.
+  - ציטוט: „While a larger cohort study is still needed to validate the results“
+  - [הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool](https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/) · שורה 7 · confirmed
+- **c74** הנתונים בתחום הלב הם ראשוניים ומעודדים בלבד.
+  - ציטוט: „מדובר בנתונים ראשוניים מעודדים לגבי יכולת האבחנה והדיוק של המערכת“
+  - [בחדרי חרדים (bhol), מחקר משותף של הטכניון ובילינסון על מחלת עורקים כלילית](https://www.bhol.co.il/news/1425041) · שורה 11 · confirmed
+- **c68** לדברי חאיק, המערכת בתהליכי מסחור וצריכה לעבור תהליכים רגולטוריים.
+  - ציטוט: „המערכת נמצאת בתהליכי מסחור כי צריך לעבור תהליכים רגולטוריים. אנחנו עושים את המקסימום“
+  - [כלכליסט, כתבה על חאיק והאף האלקטרוני](https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html) · שורה 79 · confirmed
+- **c19** בשנה הקודמת מצא הצוות שהמכשיר זיהה סרטן קיבה במבחן סמוי בדיוק של 92 עד 94 אחוז.
+  - ציטוט: „the team found that the tool could detect gastric cancer in a blinded test of patients with 92- to 94-percent accuracy.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 19 · confirmed
+- **c39** במחקר מ-2014 שפורסם ב-Gut היתה מערכת NaNose יעילה ב-80% מהשיטה הסטנדרטית לגילוי סרטן קיבה.
+  - ציטוט: „In a 2014 study published in medical journal Gut, the NaNose system was 80% as effective in detecting the diseaase as the standard method of gastric cancer detection“
+  - [Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list](https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/) · שורה 11 · confirmed
+- **c32** במחקר השתתפו עשרות חוקרים מ-14 מוסדות מחקר בחמש מדינות.
+  - ציטוט: „The study involved dozens of scholars based at 14 research institutions across five different countries.“
+  - [Smithsonian Magazine, Your Breath Does More Than Repulse](https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/) · שורה 11 · confirmed
+- **c17** המעבדה אימנה את המכשיר על יותר מ-23 מחלות, ללמד אותו להבחין בין אדם בריא לאדם עם אחת המחלות.
+  - ציטוט: „The lab has trained the device on over 23 illnesses, teaching it to discriminate between a healthy individual and an individual with one of these catalogued diseases.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 19 · confirmed
+- **c20** המחקר הנוכחי השתמש לראשונה ב-Na-Nose לזיהוי והבחנה בין 17 מחלות בנשימה של 1,404 אנשים בחמש מדינות.
+  - ציטוט: „The current study, for the first time, used the Na-Nose to detect and discriminate among 17 different diseases in the breath of 1,404 individuals across five countries.“
+  - [IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once](https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once) · שורה 20 · confirmed
+- **c77** חאיק אמר שבגלל בדיקות נוספות ורגולציה, המכשיר לא יהיה זמין בשוק או אצל רופאים במשך שנים רבות.
+  - ציטוט: „neither the Na-nose device nor any variations will be available on the market -- or in our doctor's offices -- for a number of years, said Haick.“
+  - [WRAL, Experimental technology can smell disease on your breath](https://www.wral.com/experimental-technology-can-smell-disease-on-your-breath/17096514/) · שורה 10 · confirmed
+- **c89** פרופ׳ חוסאם חאיק הוא מדען ומהנדס ערבי-ישראלי ופרופסור מן המניין בטכניון, שנולד ב-1975 בנצרת למשפחה נוצרית ערבית.
+  - ציטוט: „Hossam Haick is a Full Professor in the Technion – Israel Institute of Technology and the Dean of Undergraduate Studies.“
+  - [Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick](https://iias.huji.ac.il/people/hossam-haick) · שורה 1 · confirmed
+- **c90** פרופ׳ חוסאם חאיק הוא מדען ומהנדס ערבי-ישראלי ופרופסור מן המניין בטכניון, שנולד ב-1975 בנצרת למשפחה נוצרית ערבית.
+  - ציטוט: „Born in 1975 into an Arab Christian family in Nazareth, Haick graduated from the city’s Catholic school“
+  - [Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick](https://layoftheland.online/2019/01/08/) · שורה 23 · confirmed
+- **c91** ב-2026 קיבל חאיק את עיטור הנשיא לאות כבוד.
+  - ציטוט: „President of Israel Isaac Herzog will award the Israeli Presidential Medal of Honour to Prof. Hossam Haick“
+  - [Technion: Israeli Presidential Medal of Honour Awarded to Technion's Prof. Hossam Haick (28.07.2026)](https://www.technion.ac.il/en/blog/article/israeli-presidential-medal-of-honour-awarded-to-technions-prof-hossam-haick/) · שורה 2 · confirmed
+- **c92** ממציא: פרופ׳ חוסאם חאיק, הטכניון
+  - ציטוט: „Hossam Haick is a Full Professor in the Technion – Israel Institute of Technology and the Dean of Undergraduate Studies.“
+  - [Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick](https://iias.huji.ac.il/people/hossam-haick) · שורה 1 · confirmed
+- **c93** מאז: 2006
+  - ציטוט: „Prof. Haick returned to the Technion in 2006 and was promoted to full professor in 2011.“
+  - [Technion Canada: Hossam Haick](https://www.technioncanada.org/our-team/hossam-haick/) · שורה 6 · confirmed
+- **c94** הוקרה: עיטור הנשיא, 2026
+  - ציטוט: „President of Israel Isaac Herzog will award the Israeli Presidential Medal of Honour to Prof. Hossam Haick“
+  - [Technion: Israeli Presidential Medal of Honour Awarded to Technion's Prof. Hossam Haick (28.07.2026)](https://www.technion.ac.il/en/blog/article/israeli-presidential-medal-of-honour-awarded-to-technions-prof-hossam-haick/) · שורה 2 · confirmed
+- **c95** חוסאם חאיק נולד ב-1975 בנצרת, למשפחה נוצרית ערבית.
+  - ציטוט: „Born in 1975 into an Arab Christian family in Nazareth, Haick graduated from the city’s Catholic school“
+  - [Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick](https://layoftheland.online/2019/01/08/) · שורה 23 · confirmed
+- **c96** חוסאם חאיק נולד ב-1975 בנצרת, למשפחה נוצרית ערבית.
+  - ציטוט: „הוא לא בן למעמד פריבילגי, בעל כוח וקשרים בארץ, אלא ערבי־נוצרי, יליד נצרת.“
+  - [Lay of the Land: January 8, 2019](https://www.calcalist.co.il/articles/0,7340,L-3753869,00.html) · שורה 114 · confirmed
+- **c98** כבר ב-2009 הדגים מאמר שלו ב-Nature Nanotechnology אבחון סרטן ריאה מנשיפה בעזרת מערכי חיישנים עם חלקיקי זהב.
+  - ציטוט: „sensors based on gold nanoparticles could form the basis of an inexpensive and non-invasive diagnostic tool for lung cancer“
+  - [Nature Nanotechnology (Peng et al., 2009), abstract via Europe PMC: Diagnosing lung cancer in exhaled breath using gold nanoparticles](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19809459%20AND%20SRC:MED&resultType=core&format=json) · שורה 1 · confirmed
+- **c99** ב-2018 זכה SniffPhone בפרס החדשנות של הנציבות האירופית בליסבון.
+  - ציטוט: „The award was presented in Lisbon on November 21, at the European Forum of Electronic Components and Systems (EFECS).“
+  - [Technion: European Innovation Prize to Prof. Haick](https://www.technion.ac.il/en/2018/11/european-innovation-prize-to-prof-haick/) · שורה 3 · confirmed
+- **c100** ב-2018 זכה SniffPhone בפרס החדשנות של הנציבות האירופית בליסבון.
+  - ציטוט: „Prof. Hossam Haick Won the EU Innovation Award for the SniffPhone Project“
+  - [Technion: European Innovation Prize to Prof. Haick](https://www.technion.ac.il/en/2018/11/european-innovation-prize-to-prof-haick/) · שורה 2 · confirmed
+- **c103** הוא מייסד שותף של חמש חברות שצמחו ממחקר אקדמי.
+  - ציטוט: „is a co-founder of five companies that emerged from academic research“
+  - [Technion: Israeli Presidential Medal of Honour Awarded to Technion's Prof. Hossam Haick (28.07.2026)](https://www.technion.ac.il/en/blog/article/israeli-presidential-medal-of-honour-awarded-to-technions-prof-hossam-haick/) · שורה 8 · confirmed
+
+## מקורות (16)
+
+- **src2** ynet, חוקרים בטכניון פיתחו "אף מלאכותי" שמאבחן סרטן · press · https://www.ynet.co.il/articles/mobile/0,7340,L-4896987,00.html
+- **src3** IEEE Spectrum, Breathalyzer distinguishes among 17 diseases at once · press · https://spectrum.ieee.org/breathalyzer-distinguishes-among-17-diseases-at-once
+- **src4** Times of Israel, Technion's artificial nose inventor makes 'Good Guy' list · press · https://www.timesofisrael.com/technions-artificial-nose-inventor-makes-good-guy-list/
+- **src5** Jerusalem Post, Israeli professor whose technology can diagnose cancer by sensing breath earns int'l honors · press · https://www.jpost.com/Business-and-Innovation/Health-and-Science/Israeli-professor-whose-technology-can-diagnose-cancer-by-sensing-breath-earns-intl-honors-448645
+- **src6** Smithsonian Magazine, Your Breath Does More Than Repulse · press · https://www.smithsonianmag.com/science-nature/your-bad-breath-doesnt-just-repulseit-can-also-reveal-disease-180961527/
+- **src7** בחדרי חרדים (bhol), מחקר משותף של הטכניון ובילינסון על מחלת עורקים כלילית · press · https://www.bhol.co.il/news/1425041
+- **src8** כלכליסט, כתבה על חאיק והאף האלקטרוני · press · https://www.calcalist.co.il/articles/0,7340,L-3847423,00.html
+- **src9** הטכניון, 8.2020, Novel COVID-19 Breathalyzer Has Potential as Screening Tool · organisation · https://www.technion.ac.il/en/2020/08/novel-covid-19-breathalyzer-has-potential-as-screening-tool/
+- **src10** WRAL, Experimental technology can smell disease on your breath · press · https://www.wral.com/experimental-technology-can-smell-disease-on-your-breath/17096514/
+- **src11** Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick · organisation · https://iias.huji.ac.il/people/hossam-haick
+- **src12** Israel Institute for Advanced Studies (האוניברסיטה העברית): Hossam Haick · organisation · https://layoftheland.online/2019/01/08/
+- **src13** Technion: Israeli Presidential Medal of Honour Awarded to Technion's Prof. Hossam Haick (28.07.2026) · official · https://www.technion.ac.il/en/blog/article/israeli-presidential-medal-of-honour-awarded-to-technions-prof-hossam-haick/
+- **src14** Technion Canada: Hossam Haick · organisation · https://www.technioncanada.org/our-team/hossam-haick/
+- **src15** Lay of the Land: January 8, 2019 · press · https://www.calcalist.co.il/articles/0,7340,L-3753869,00.html
+- **src16** Nature Nanotechnology (Peng et al., 2009), abstract via Europe PMC: Diagnosing lung cancer in exhaled breath using gold nanoparticles · reference · https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19809459%20AND%20SRC:MED&resultType=core&format=json
+- **src17** Technion: European Innovation Prize to Prof. Haick · official · https://www.technion.ac.il/en/2018/11/european-innovation-prize-to-prof-haick/
+
+## תמונות (15)
+
+- **m1** גבר במשקפיים וחולצה מפוספסת מדבר אל מיקרופון על רקע שלט בעברית ובערבית; לפי תיאור הקובץ, פרופ׳ חוסאם חאיק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hossam_haiek.jpg · Wikimedia Commons · קרדיט: Makbula Nassar · רישיון: CC BY-SA 4.0
+- **m2** תמונת דיוקן של גבר במשקפיים וחולצה לבנה, מחייך אל המצלמה; לפי תיאור הקובץ, פרופ׳ חוסאם חאיק.
+  - מקור: https://commons.wikimedia.org/wiki/File:HH-Photo2%28c%29.jpg · Wikimedia Commons · קרדיט: Liat.tsuri · רישיון: CC BY-SA 4.0
+- **m3** מבט אווירי על מבני קמפוס הטכניון בחיפה, בין חורש וכבישים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Technion_%E2%80%93_Israel_Institute_of_Technology19.jpg · Wikimedia Commons · קרדיט: Technion / Israel Istitute of Technology · רישיון: CC BY-SA 2.0
+- **m4** מבט מההר על מבני הטכניון ועל שכונות מגורים בחיפה, ומעבר להן המפרץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Technion_%E2%80%93_Israel_Institute_of_Technology.jpg · Wikimedia Commons · קרדיט: Hanay · רישיון: CC BY-SA 3.0
+- **m10** סטודנטים ליד בניין הפקולטה להנדסת אוויר וחלל בטכניון בחיפה, צילום שחור-לבן ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:124990_haifa_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: מיכאל בירן · רישיון: Public domain
+- **m11** מבקרים בטכניון ליד ויטרינה ובה פסל ראש לבן וקופסה אפורה
+  - מקור: https://commons.wikimedia.org/wiki/File:Au%C3%9Fenminister_Alexander_Schallenberg_in_Israel_28.-30.03.2022_06.jpg · Wikimedia Commons · קרדיט: Österreichisches Außenministerium · רישיון: CC BY 2.0
+- **m12** סטודנטים יושבים ועומדים על מדשאה בקמפוס הטכניון, ומאחוריהם בניינים
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Technion_-_Israel_Istitute_of_Technology_-_IMG_1039.jpg · Wikimedia Commons · קרדיט: Technion | Israel Istitute of Technology · רישיון: CC BY-SA 2.0
+- **m13** חוקרת במעבדה בחלוק לבן וכפפות מחזיקה פיפטה, לצד מערך אופטי ומחשב
+  - מקור: https://commons.wikimedia.org/wiki/File:Israel_Institute_of_Technology.jpg · Wikimedia Commons · קרדיט: Taodao111 · רישיון: CC BY 4.0
+- **m14** בניין הטכניון ההיסטורי בחיפה, מבט פנורמי על החזית
+  - מקור: https://commons.wikimedia.org/wiki/File:Madatech01.JPG · Wikimedia Commons · קרדיט: י.ש. - שיחה 07:10, 4 בספטמבר 2008 (IDT) · רישיון: CC BY-SA 4.0
+- **m15** מבני הטכניון מעל העמק, צילום שחור-לבן מהשנים 1964–1965
+  - מקור: https://commons.wikimedia.org/wiki/File:Moderne_architectuur_op_het_terrein_van_het_Technion%2C_Bestanddeelnr_255-2115.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m16** מבנים מודרניים של הטכניון על גבעה, צילום שחור-לבן מהשנים 1964–1965
+  - מקור: https://commons.wikimedia.org/wiki/File:Moderne_architectuur_op_het_terrein_van_het_Technion%2C_Bestanddeelnr_255-2118.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m17** בניין הטכניון ההיסטורי בחיפה, צילום שחור-לבן ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65540_haifa_-_technion_building.jpg · Wikimedia Commons · קרדיט: Unnkown · רישיון: CC BY 2.5
+- **m18** אולם המכונות בטכניון: נערים ליד שולחנות עבודה ומכונות, צילום שחור-לבן ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_65646_haifa_technion_machinery_hall.jpg · Wikimedia Commons · קרדיט: Unnkown · רישיון: Public domain
+- **m19** נצרת: בתים על צלע הגבעה, ומעליהם צריח כנסייה ומנארה של מסגד
+  - מקור: https://commons.wikimedia.org/wiki/File:127790_nazareth-urban_landscape_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 2.5
+- **m20** נצרת: גגות רעפים ובתים צפופים מול מגדלי מגורים רחוקים
+  - מקור: https://commons.wikimedia.org/wiki/File:127792_nazareth-urban_landscape_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 2.5
+
+## סרטונים (5)
+
+- **m5** סרט של הטכניון על צוות בינלאומי של 56 חוקרים בחמש מדינות שאישר את ההיפותזה העתיקה על אבחון מחלות מנשיפה, עם פרופ׳ חאיק. · https://www.youtube.com/watch?v=1dhOaArOYdM · הטכניון - מכון טכנולוגי לישראל
+- **m6** סרט של הטכניון על פרופ׳ חוסאם חאיק מהפקולטה להנדסה כימית ועל האף המלאכותי לגילוי סרטן. · https://www.youtube.com/watch?v=xwMx2lrfnyA · הטכניון - מכון טכנולוגי לישראל
+- **m7** סרט של הטכניון על ה-Sniffphone, טלפון חכם שמריח מחלות, עם פרופ׳ חאיק. · https://www.youtube.com/watch?v=GPfPSX7Sufs · הטכניון - מכון טכנולוגי לישראל
+- **m8** ראיון של קובי מידן ב"חוצה ישראל" בכאן חינוכית עם פרופ׳ חאיק על פיתוח האף האלקטרוני. · https://www.youtube.com/watch?v=8-qbDdR4vqk · כאן חינוכית
+- **m9** ראיון של אסף וייס עם פרופ׳ חאיק במסגרת קמפוס IL, על חושים מלאכותיים ועתיד הרפואה. · https://www.youtube.com/watch?v=7Ge6wtd-mG8 · Campus IL - IL קמפוס
+
+## מחלוקות (3)
+
+- מה היה הדיוק בזיהוי סרטן קיבה?
+  - לפי IEEE Spectrum, במבחן סמוי זיהה המכשיר סרטן קיבה בדיוק של 92 עד 94 אחוז. ‹c19›
+  - לפי Times of Israel, במחקר מ-2014 ב-Gut היתה מערכת NaNose יעילה בגילוי סרטן קיבה ב-80% מיעילות השיטה הסטנדרטית לגילוי המחלה, GCMS. ‹c39›
+- כמה מוסדות השתתפו במחקר 17 המחלות?
+  - לפי Smithsonian, חוקרים מ-14 מוסדות מחקר בחמש מדינות ‹c32›
+  - לפי ynet, 14 מחלקות ב-9 מרכזים רפואיים ב-5 מדינות ‹c56›
+- על כמה מחלות אומן המכשיר?
+  - לפי IEEE Spectrum, המעבדה אימנה אותו על יותר מ-23 מחלות ‹c17›
+  - לפי IEEE Spectrum, המחקר בדק את ההבחנה בין 17 מחלות ‹c20›
+
+## מה לא נמצא
+
+- הדפים לא אומרים אם המכשיר כבר נמצא היום בשימוש אצל רופאים או בבתי חולים
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://innovationisrael.org.il/en/success-story/na-nose
+- המקור לא נפתח בהורדה: https://www.humboldt-foundation.de/en/entdecken/magazin-humboldt-kosmos/die-zukunft-auf-de
+- מחלוקת שנרשמה במחקר: תוצאות הדיוק (86%–94%) מבוססות על מחקרים קטנים או ראשוניים. חאיק עצמו אמר שאין לצפות שרופאים יאבחנו הכול מנשיפה בקרוב, ונדרשים מחקרי אימות רחבים יותר.
+- מחלוקת שנרשמה במחקר: במחקר הקורונה (ACS Nano) המחברים עצמם ציינו שנדרש מחקר גדול יותר לאימות.
+- מחלוקת שנרשמה במחקר: ביקורת מדעית על הנושא: אבחון מדויק מנשיפה תלוי בהבנת המקור והמסלולים הביוכימיים של הסמנים, והדבר טרם הובהר במלואו.
+- מחלוקת שנרשמה במחקר: הכינוי 'אף מלאכותי' הוא תיאור עיתונאי. מדובר במערך חיישנים עם תוכנת זיהוי תבניות, ולא באיבר חיקוי.
+- מחלוקת שנרשמה במחקר: הפיתוח נעשה בצוות מחקר (למשל ד״ר מוראד נח'לה וד״ר יואב ברוזה), ולא בידי חאיק לבדו.

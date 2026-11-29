@@ -1,0 +1,336 @@
+# דף מידע: יהודים צרפתים הקימו בפריז את האליאנס, ובתי הספר שלה הגיעו מטטואן ועד טהרן
+
+`alliance-israelite-universelle-schools-1860` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c1** לפי האנציקלופדיה היהודית, האליאנס היא הארגון היהודי הבינלאומי המודרני הראשון; היא נוסדה ב-1860 ומרכזה בפריז.
+  - ציטוט: „first modern international Jewish organization, founded in 1860, centered in Paris“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 6 · confirmed
+- **c74** לפי ארגון כי"ח (אליאנס: כל ישראל חברים), האליאנס הקימה כ-280 בתי ספר שבהם למדו כמיליון תלמידים.
+  - ציטוט: „אליאנס הקים כ-280 בתי ספר, בהם למדו כמיליון תלמידים.“
+  - [KIAH (כל ישראל חברים) – מורשת אליאנס](https://www.kiah.org.il/en/%d7%9e%d7%95%d7%a8%d7%a9%d7%aa-%d7%90%d7%9c%d7%99%d7%90%d7%a0%d7%a1) · שורה 8 · confirmed
+- **c2** האליאנס נוסדה בפריז ב-17 במאי 1860 על ידי כמה יהודים צרפתים אידיאליסטים: אנשי עסקים, פעילים פוליטיים ובעלי מקצועות חופשיים.
+  - ציטוט: „The AIU was founded in Paris on 17 May 1860, by several idealistic French Jews—businesspeople, political activists, and members of the free professions.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 7 · confirmed
+- **c14** בית הספר הראשון של האליאנס הוקם ב-1862 בטטואן שבמרוקו.
+  - ציטוט: „It was in Morocco in Tétouan where the first Alliance school was created in 1862.“
+  - [Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching](https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching) · שורה 4 · confirmed
+- **c25** לפי CDEC, ערב מלחמת העולם הראשונה מנתה רשת האליאנס 183 בתי ספר ו-43,700 תלמידים ב-15 מדינות וב-90 יישובים.
+  - ציטוט: „counting 183 schools and 43,700 students spread out over 15 countries and 90 localities across the Mediterranean by the eve of the First World War“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 5 · confirmed
+- **c11** אדולף קרמייה כיהן כנשיא האליאנס בשנים 1863–1880 ותרם רבות להתפתחותה.
+  - ציטוט: „Adolphe Crémieux (president 1863–80) did much for the development of the Alliance.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 12 · confirmed
+- **c6** פרשת דמשק ב-1840 חידשה את הדחף לסולידריות ולשיתוף פעולה יהודי.
+  - ציטוט: „The *Damascus Affair in 1840 renewed the urge toward Jewish solidarity and cooperation.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 9 · confirmed
+- **c5** בליל 23 ביוני 1858 נחטף אדגרדו מורטרה, בן שש ממשפחה יהודית בבולוניה שבאיטליה, בידי המשטרה האפיפיורית ונלקח לרומא.
+  - ציטוט: „On the night of 23 June 1858, Edgardo Mortara, the six-year-old son of a Jewish family in Bologna, Italy, was abducted by the papal police and taken to Rome.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 8 · confirmed
+- **c4** פרשת מורטרה ב-1858 החריפה את הדחף לעזרה עצמית יהודית עולמית, ויהודי צרפת נראו כמנהיגים הטבעיים.
+  - ציטוט: „The *Mortara case in 1858 accentuated the urge for world-Jewish self-help, while the French hegemony in Europe pointed to French Jews as the natural leaders.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 10 · confirmed
+- **c3** האליאנס הוקמה ב-1860 על ידי קבוצה קטנה של יהודים צרפתים שהיו קשורים לאידיאלים של ההשכלה ושל המהפכה הצרפתית.
+  - ציטוט: „The Alliance Israélite Universelle was created in 1860 by a small group of French Jews attached to the ideals of the Enlightenment and the French Revolution.“
+  - [Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching](https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching) · שורה 2 · confirmed
+- **c7** ביוני 1860 פרסמו מייסדי האליאנס מניפסט שהדגיש את הצורך בסולידריות בענייני יהודים.
+  - ציטוט: „In June 1860 they published their manifesto which stressed the need for solidarity on Jewish matters“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 10 · confirmed
+- **c8** בהכרזת המייסדים מ-1860 נאמר שהם בונים חברה של יהודים צעירים שיביעו סולידריות עם כל בני האדם ועם היהודים הסובלים רק בשל היותם יהודים.
+  - ציטוט: „בנו חברה של יהודים צעירים, שיביעו סולידריות עם כל בני האדם – עם היהודים הסובלים רק בשל היותם יהודים“
+  - [KIAH (כל ישראל חברים) – מורשת אליאנס](https://www.kiah.org.il/en/%d7%9e%d7%95%d7%a8%d7%a9%d7%aa-%d7%90%d7%9c%d7%99%d7%90%d7%a0%d7%a1) · שורה 5 · confirmed
+- **c9** לפי האנציקלופדיה היהודית, יעדי האליאנס כפי שניסחו קרוואיו ונטר כללו עבודה לאמנציפציה ולקידום מוסרי של היהודים וסיוע יעיל ליהודים הסובלים מאנטישמיות.
+  - ציטוט: „to work everywhere for the emancipation and moral progress of the Jews; to offer effective assistance to Jews suffering from antisemitism“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 11 · confirmed
+- **c10** לפי האנציקלופדיה היהודית, האליאנס נולדה עם מתח מובנה: היא נועדה להיות ארגון עולמי של יהודים "בני מזל" שזכו לאמנציפציה, שיעזרו ליהודים אחרים הסובלים בשל דתם.
+  - ציטוט: „it was conceived to be a world organization of "fortunate" Jews“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 8 · confirmed
+- **c57** לפי אנציקלופדיית המזרח התיכון, מראשיתה מומנה האליאנס בגיוס כספים של חברים באמצעות ועדות אזוריות.
+  - ציטוט: „Since its inception, the AIU has been financed by membership fund-raising, conducted by the regional committees throughout the world.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 15 · confirmed
+- **c12** קרמייה, מנהיג בכיר של האליאנס, הפך ב-1870 לשר המשפטים של צרפת בעודו נשיא האליאנס.
+  - ציטוט: „Certainly the most important older leader of the AIU was Adolphe Crémieux, who in 1870 became minister of justice while serving as AIU president.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 7 · confirmed
+- **c13** כל נשיאי האליאנס היו יהודים צרפתים, למעט הגרמני ס.ה. גולדשמידט שכיהן בשנים 1881–1898.
+  - ציטוט: „All Alliance presidents have been French Jews with the exception of the German S.H. Goldschmidt (president 1881–98).“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 12 · confirmed
+- **c28** לפי JTA, מזכיר האליאנס בִּיגָּר מסר בכנס בפריז כי בית הספר הראשון של האליאנס נפתח ב-1862 בטטואן.
+  - ציטוט: „The Alliance opened its first school in 1862 in Tetuan, in Morocco, he said.“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 3 · confirmed
+- **c15** בית הספר של האליאנס בטטואן, שלימד השכלה חילונית בצרפתית, נתמך בידי הרב יצחק בן ואליד ונכבדי הקהילה, אך מנהיגים יהודים מסורתיים יותר נאבקו בו.
+  - ציטוט: „It was supported by Rabbi Isaac Ben Walid and prominent members of the community, but was fought by more traditional Jewish leaders.“
+  - [moroccanjews.org, Tétouan](https://moroccanjews.org/home/sites-of-jewish-interest/northern-cities-and-towns/tetouan/) · שורה 3 · confirmed
+- **c16** לפי האנציקלופדיה היהודית, את עיקר התקציב לקיום בית הספר בטטואן סיפקו נכבדי הקהילה.
+  - ציטוט: „The major part of the budget needed for the upkeep of the school was provided by the notables of the community.“
+  - [Encyclopedia.com, Tetuan](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tetuan) · שורה 9 · confirmed
+- **c19** לפי CDEC, בתחילה היססו האליטות היהודיות המקומיות להתיר לאליאנס להקים בתי ספר, מחשש לנטישת הדת ולפירוק המסורת.
+  - ציטוט: „Initially, local Jewish elites were reluctant to allow the Alliance to establish schools for fear that they would encourage the abandonment of religious practice and the unravelling of tradition.“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 6 · confirmed
+- **c21** לפי CDEC, נציגי האליאנס ניהלו לרוב משא ומתן עם נכבדים מקומיים כדי להשתלט על בתי ספר קיימים, ותוכנית הלימודים כללה תמיד עברית ולימודי דת.
+  - ציטוט: „Alliance representatives most often negotiated with local notables to take over already existing schools, and its curriculum always included Hebrew and religious studies“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 6 · confirmed
+- **c17** בארכיון האליאנס בפריז נמצאת רשימה של 552 תלמידים שלמדו בבית הספר לבנים בטטואן בין 1862 ל-1879.
+  - ציטוט: „a list of the 552 pupils who attended the school for boys between 1862 and 1879“
+  - [Avotaynu Online, Jews of Tetuan, Morocco (2016)](https://avotaynuonline.com/2016/08/jews-tetuan-morocco-genealogy-iconography/) · שורה 23 · confirmed
+- **c18** יותר ממחצית תלמידי בית הספר של האליאנס בטטואן בין 1862 ל-1879 עזבו את העיר.
+  - ציטוט: „More than half of the pupils of the Alliance school between 1862 and 1879 left Tetuan.“
+  - [Avotaynu Online, Jews of Tetuan, Morocco (2016)](https://avotaynuonline.com/2016/08/jews-tetuan-morocco-genealogy-iconography/) · שורה 12 · confirmed
+- **c47** לפי JTA, הצרפתית הייתה מלכתחילה שפת ההוראה בבתי הספר של האליאנס.
+  - ציטוט: „From the beginning, the French language has been the medium of instruction in the schools of the Alliance“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 9 · confirmed
+- **c44** לפי JTA, בתחילה קיוותה האליאנס למצוא מורים יהודים בצרפת, אך אי-ידיעת השפה והמנהגים, דעות קדומות ועוינות וקשיי האקלים יצרו קשיים.
+  - ציטוט: „Their ignorance of the local language and customs, the prejudices and hostilities which existed in many quarters, and the climatic hardships were a source of difficulty, however.“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 15 · confirmed
+- **c43** לפי JTA, ב-1867 החליטה האליאנס לגייס מורים מתלמידיה המוכשרים ביותר במזרח ובאפריקה ולהשלים את הכשרתם בצרפת.
+  - ציטוט: „the Alliance decided in 1867, to recruit its teaching staff from its own schools in the Orient and in Africa“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 16 · confirmed
+- **c42** לפי האנציקלופדיה היהודית, ב-1867 הקימה האליאנס בפריז את בית הספר למורים École Normale Israélite Orientale כדי לספק מנהלים ומורים לבתי הספר שלה.
+  - ציטוט: „the Alliance had established in Paris, in 1867, the Ecole Normale Israélite Orientale to supply the necessary directors and teachers for its schools“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 50 · confirmed
+- **c20** לפי CDEC, אחד ההיבטים המהפכניים בתוכנית האליאנס היה פתיחת שערי החינוך החילוני והאוריינות הצרפתית גם לבנות ולא רק לבנים.
+  - ציטוט: „it opened the doors of secular education and French literacy to girls as well as boys“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 6 · confirmed
+- **c45** לפי האנציקלופדיה היהודית, כבר ב-1872 נכללו נשים בסגל ההוראה של האליאנס.
+  - ציטוט: „By 1872, women were also included in the Alliance teaching force.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 64 · confirmed
+- **c46** לפי האנציקלופדיה היהודית, האליאנס פתחה בית ספר למורות משלה ב-1922.
+  - ציטוט: „The Alliance opened its own normal school for girls in 1922.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 64 · confirmed
+- **c49** לפי JTA, ילדי עשירים ועניים קיבלו באליאנס אותה הוראה באותם תנאים.
+  - ציטוט: „the children of the rich and the poor obtain the same instruction, under the same conditions“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 12 · confirmed
+- **c48** לפי JTA, בתי הספר של האליאנס היו פתוחים גם לילדי מוסלמים ונוצרים, שלא השתתפו בהוראה הדתית.
+  - ציטוט: „The schools of the Alliance, the report says further, are open to the children of Moslems and Christians, but these do not take part in the religious instruction“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 13 · confirmed
+- **c24** לפי CDEC, ב-1895 נקבע מנגנון שכר לימוד בסולם נע, כדי לחזק את עקרון שיתוף הפעולה הקהילתי; רוב הילדים שילמו מעט או לא שילמו כלל.
+  - ציטוט: „a sliding-scale tuition scheme was put into place in 1895 to reinforce the principle of community collaboration“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 6 · confirmed
+- **c56** לפי אנציקלופדיית המזרח התיכון, האליאנס לא דגלה בחיקוי מלא של התרבות הצרפתית אלא ניסתה לאזן בין לימודים חילוניים לחינוך דתי של הקהילות.
+  - ציטוט: „Although the French language was used in AIU schools, the AIU did not advocate total emulation of French culture, attempting to strike a balance“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 10 · confirmed
+- **c33** לפי האנציקלופדיה היהודית, בתי הספר בטטואן (נוסד 1862) ובטנג'יר (1869) היו הראשונים במרוקו, ואחריהם באו בתי ספר בחמש ערים גדולות בשנים 1873–1902.
+  - ציטוט: „In Morocco, the schools in Tetuan (founded 1862) and Tangiers (1869) were followed by schools in five major cities (1873–1902).“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c34** לפי JTA, האליאנס פתחה בית ספר בטנג'יר ב-1864, בבגדאד ב-1865 ובאדריאנופול ב-1869.
+  - ציטוט: „In 1864 it opened another at Tangier; in 1865 in Baghdad, and in 1869 in Adrianople.“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 3 · confirmed
+- **c35** לפי מאמר אקדמי של אומר בום, בתי ספר נוספים של האליאנס במרוקו, בעיקר לבנים, הוקמו בטנג'יר (1864), במוגדור (1875), בפס (1883) ובקזבלנקה (1897).
+  - ציטוט: „Later, other schools, mainly for boys, were set up in major urban areas such as Tangier (1864), Mogador (Essaouira) (1875), Fez (1883) and Casablanca (1897).“
+  - [Project MUSE, מאמר אקדמי על האליאנס (הפניה 371706)](https://muse.jhu.edu/article/371706) · שורה 17 · confirmed
+- **c39** לפי האנציקלופדיה היהודית, בבגדאד נפתח בית ספר של האליאנס ב-1865, וב-1947 למדו 6,000 תלמידים בעשרה בתי ספר שלה בעיראק.
+  - ציטוט: „In Iraq, where the Alliance opened a school in Baghdad in 1865, there were 6,000 pupils in its ten schools in 1947.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 25 · confirmed
+- **c41** לפי האנציקלופדיה היהודית, בית הספר החקלאי מקווה ישראל בארץ ישראל נפתח בידי שארל נטר ב-1870, וב-1882 נפתח בית ספר יסודי בירושלים.
+  - ציטוט: „In Ere? Israel, the Alliance agricultural school at *Mikveh Israel was opened by Charles Netter in 1870; in 1882, an elementary school was opened in Jerusalem.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 25 · confirmed
+- **c40** לפי האנציקלופדיה היהודית, בית הספר הראשון של האליאנס באיראן נפתח בטהרן ב-1898, לא בלי קשיים מצד הקהילה היהודית המקומית.
+  - ציטוט: „In Iran, the Alliance inaugurated its first school in Teheran in 1898, not without encountering difficulties from the local Jewish community.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 25 · confirmed
+- **c58** לפי מאמר אקדמי, בראשית דרכה הגבילה האליאנס את בתי הספר שלה לאזורים עירוניים ולקהילות שלחופי האטלנטי והים התיכון במרוקו.
+  - ציטוט: „In its early periods, the AIU limited its schools to urban areas and especially to communities along the Atlantic and Mediterranean coasts.“
+  - [Project MUSE, מאמר אקדמי על האליאנס (הפניה 371706)](https://muse.jhu.edu/article/371706) · שורה 20 · confirmed
+- **c22** לפי האנציקלופדיה היהודית, תרומות הברון מוריס דה הירש לאליאנס הסתכמו במיליון פרנק זהב ב-1874 ובעשרה מיליון פרנק זהב ב-1889.
+  - ציטוט: „These amounted to one million gold francs in 1874 and ten million gold francs in 1889.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c23** לפי CDEC, מענק של הברון מוריס דה הירש מ-1873 מילא תפקיד מכריע בהרחבת רשת בתי הספר.
+  - ציטוט: „While an 1873 grant from the Baron Maurice de Hirsch played a critical role in expanding the network“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 6 · confirmed
+- **c61** לפי CDEC, התרחבות האימפריה הקולוניאלית הצרפתית והדומיננטיות האירופית יצרו תנאים נוחים ליישום משימת החינוך של האליאנס.
+  - ציטוט: „The expansion of the French colonial empire and the rise of European dominance in the Middle East and North Africa more broadly made conditions ripe for putting that mission into action.“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 5 · confirmed
+- **c50** לפי האנציקלופדיה היהודית, האליאנס עסקה בעיקר בפעילות דיפלומטית, חברתית וחינוכית.
+  - ציטוט: „conducted mainly in the diplomatic, social, and educational spheres.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 14 · confirmed
+- **c54** לפי האנציקלופדיה היהודית, האליאנס הפכה במהירות לכתובת שאליה פנו קהילות יהודיות נרדפות ברחבי העולם.
+  - ציטוט: „The Alliance soon became the address to which persecuted Jewish communities turned to for help throughout the world.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 16 · confirmed
+- **c53** לפי האנציקלופדיה היהודית, האליאנס התערבה אצל סולטן מרוקו בקונגרס מדריד ב-1880 והשיגה הבטחות לשיפור מעמד יהודי מרוקו.
+  - ציטוט: „The Alliance interceded with the sultan of Morocco during the Madrid Congress of 1880, and obtained promises for the improvement of the status of Moroccan Jews.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 17 · confirmed
+- **c27** לפי תערוכת הספרייה הדיגיטלית של האליאנס, ערב מלחמת העולם הראשונה היו לה 183 בתי ספר ב-90 ערים.
+  - ציטוט: „On the eve of the First World War, it had 183 schools in 90 cities“
+  - [Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching](https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching) · שורה 3 · confirmed
+- **c36** לפי האנציקלופדיה היהודית, ב-1928 נחתם הסכם בין השלטון המקומי למרוקו לבין האליאנס, שהעמיד את בתי הספר תחת פיקוח הדוק של מחלקת החינוך הציבורי.
+  - ציטוט: „an agreement was concluded between the local government and the Alliance in 1928, whereby Alliance schools were placed under the strict control of the Public Education Department“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c30** לפי JTA, ב-1931 ניהלה האליאנס 38 בתי ספר במרוקו עם 10,500 תלמידים.
+  - ציטוט: „In the present year, 1931, the Alliance Israelite Universelle has been conducting 38 schools in Morocco, attended by 10,500 pupils“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 7 · confirmed
+- **c59** לפי מאמר אקדמי, ההרחבה לדרום מרוקו התעכבה משום שהשלטונות הקולוניאליים הצרפתיים לא שלטו בדרום עד תחילת שנות ה-30.
+  - ציטוט: „This was due to the fact that French colonial authorities were not able to control the south until the early 1930s.“
+  - [Project MUSE, מאמר אקדמי על האליאנס (הפניה 371706)](https://muse.jhu.edu/article/371706) · שורה 18 · confirmed
+- **c37** לפי האנציקלופדיה היהודית, ב-1939 היו במרוקו 45 בתי ספר של האליאנס עם 15,761 תלמידים.
+  - ציטוט: „In 1939, 45 schools in Morocco had 15,761 pupils.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c38** לפי האנציקלופדיה היהודית, מספר התלמידים של האליאנס במרוקו עלה מ-14,000 ב-1945 ל-28,000 ב-1952.
+  - ציטוט: „From 14,000 pupils in 1945, the total rose to 28,000 in 1952“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c72** לפי אנציקלופדיית המזרח התיכון, ב-1956 היו לאליאנס 143 בתי ספר וכ-51,000 תלמידים במרוקו, איראן, תוניסיה, ישראל, סוריה ולבנון.
+  - ציטוט: „In 1956 the AIU had 143 schools and approximately 51,000 students in Morocco, Iran, Tunisia, Israel, Syria, and Lebanon.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 14 · confirmed
+- **c55** לפי אנציקלופדיית המזרח התיכון, בתי הספר של האליאנס לימדו יהודים במדינות אגן הים התיכון את מושגי החירות, השוויון והאחווה.
+  - ציטוט: „Therefore, the AIU established schools that taught Jews in Mediterranean-basin countries the concepts of liberty, equality, and fraternity.“
+  - [Encyclopedia.com, Alliance Israélite Universelle (AIU)](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu) · שורה 9 · confirmed
+- **c75** לפי כי"ח, בתי הספר של האליאנס הוקמו בתמיכת המנהיגות המקומית והביאו לשינוי דרמטי במעמד היהודים בארצותיהם.
+  - ציטוט: „בתי הספר והמוסדות הוקמו בתמיכת המנהיגות המקומית, והביאו לשינוי דרמטי במעמד היהודים בארצותיהם.“
+  - [KIAH (כל ישראל חברים) – מורשת אליאנס](https://www.kiah.org.il/en/%d7%9e%d7%95%d7%a8%d7%a9%d7%aa-%d7%90%d7%9c%d7%99%d7%90%d7%a0%d7%a1) · שורה 12 · confirmed
+- **c70** לפי CDEC, האליאנס הרחיבה את נוכחותה באירופה ובישראל ופועלת היום בכמה בתי ספר באזור פריז ובישראל, לצד בית ספר אחד שנותר בקזבלנקה.
+  - ציטוט: „Today, the Alliance runs a handful of schools in the greater Paris area and Israel alongside its remaining school in Casablanca.“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 18 · confirmed
+- **c71** לפי תערוכת הספרייה הדיגיטלית של האליאנס, כיום פועלים בקזבלנקה שלושה מוסדות המקבלים ילדים יהודים ומוסלמים.
+  - ציטוט: „Still today, three establishments operate in Casablanca, welcoming Jewish and Muslim children and constituting an extraordinary model of living together.“
+  - [Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching](https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching) · שורה 5 · confirmed
+- **c73** לפי האנציקלופדיה היהודית, בספטמבר 1989 חנכה האליאנס ספרייה חדשה שהפכה לספרייה היהודית הגדולה באירופה, עם יותר מ-120,000 פריטים.
+  - ציטוט: „In September 1989 the aiu inaugurated a new library which became the largest Jewish library in Europe, possessing over 120,000 items.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 53 · confirmed
+- **c76** לפי ארגון כי"ח, כיום הוא פועל בפריפריה הגיאוגרפית והחברתית של ישראל ומטפח הנהגה חינוכית וקהילתית מקומית.
+  - ציטוט: „cultivating local educational and community leadership that empowers students to achieve academic success while strengthening their identity, sense of belonging, and social engagement“
+  - [KIAH (כל ישראל חברים) – מורשת אליאנס](https://www.kiah.org.il/en/%d7%9e%d7%95%d7%a8%d7%a9%d7%aa-%d7%90%d7%9c%d7%99%d7%90%d7%a0%d7%a1) · שורה 9 · confirmed
+- **c52** לפי האנציקלופדיה היהודית, חלק מהקהילות ראו בהפצת התרבות הצרפתית בבתי הספר סכנה למסגרת המסורתית של החיים היהודיים.
+  - ציטוט: „The work encountered difficulties since certain communities viewed the propagation of French culture in the schools established by the Alliance as a danger to the traditional framework of Jewish life.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 22 · confirmed
+- **c60** לפי מאמר אקדמי, האליאנס ראתה את היהודים המזרחיים כנחשלים שיש לחדשם, והדבר ביטא חסר מוסרי, פוליטי ואינטלקטואלי ביחס ליהודי צרפת ואירופה.
+  - ציטוט: „Regeneration implied a moral, political and intellectual deficit of Oriental Jews compared with their French and European counterparts.“
+  - [Project MUSE, מאמר אקדמי על האליאנס (הפניה 371706)](https://muse.jhu.edu/article/371706) · שורה 17 · confirmed
+- **c62** לפי האנציקלופדיה היהודית, האליאנס זכתה לביקורת על כך שהיא צרפתית מדי ולא אוניברסלית דיה.
+  - ציטוט: „It was criticized for being too French and not sufficiently universal.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 52 · confirmed
+- **c63** לפי האנציקלופדיה היהודית, ביקורת רבה הופנתה אחרי מלחמת העולם הראשונה כלפי סילבן לוי, שנקט בשם האליאנס עמדה אנטי-ציונית חריפה בוועידת השלום בוורסאי; ב-1945 אימצה האליאנס עמדה פרו-ציונית.
+  - ציטוט: „Much criticism was directed after World War i against Sylvain Lévi who took a sharp anti-Zionist stand on behalf of the Alliance at the Versailles peace conference.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 52 · confirmed
+- **c64** לפי האנציקלופדיה היהודית, הדגם של האליאנס נתפס בעיני אנטישמים כ"תמנון" יהודי בינלאומי, ומיתוס זקני ציון התגבש סביב דימוי מזויף שלה.
+  - ציטוט: „The nefarious myth of the *Elders of Zion crystallized around a falsified image of the Alliance.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 52 · confirmed
+- **c65** לפי CDEC, מלחמת העולם הראשונה הייתה נקודת מפנה: הרפובליקה הטורקית הלאימה בהדרגה את בתי הספר של האליאנס.
+  - ציטוט: „there was no room for a school network run by a foreign power in the new nationalist configuration of the Turkish Republic, which progressively nationalized Alliance schools.“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 8 · confirmed
+- **c66** לפי CDEC, במרץ 1942 פורקה האליאנס בכפייה ושולבה באיגוד היהודים בצרפת UGIF.
+  - ציטוט: „In March of 1942, the Alliance was forcibly dissolved and integrated into the UGIF“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 11 · confirmed
+- **c67** לפי האנציקלופדיה היהודית, אחרי עזיבת אלפי יהודים מעיראק נסגרו שם כל בתי הספר של האליאנס, ובסוריה ובמצרים קרה כמעט אותו הדבר.
+  - ציטוט: „After the departure of thousands of Jews from Iraq, all the schools of the Alliance there closed down.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 27 · confirmed
+- **c68** לפי האנציקלופדיה היהודית, מספר התלמידים בבתי הספר של האליאנס במרוקו ירד מ-30,123 ב-1959 ל-13,527 ב-1963.
+  - ציטוט: „In Morocco, the number of pupils in the schools of the Alliance fell from 30,123 in 1959 to 13,527 in 1963.“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 28 · confirmed
+- **c69** לפי CDEC, ב-1982 עוד פעלו במרוקו רק 11 מתוך 83 בתי הספר שפעלו ערב העצמאות ב-1956.
+  - ציטוט: „Only 11 of the 83 schools operating on the eve of independence were still open in 1982“
+  - [CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa](https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/) · שורה 17 · confirmed
+- **c31** לפי האנציקלופדיה היהודית, ב-1912 למדו כ-5,500 תלמידים ב-14 בתי ספר של האליאנס במרוקו.
+  - ציטוט: „In 1912 almost 5,500 pupils attended 14 schools. At that time, the French administration began to take an interest in these activities“
+  - [Encyclopedia.com, Alliance Israelite Universelle](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle) · שורה 23 · confirmed
+- **c32** לפי תערוכת הספרייה הדיגיטלית של האליאנס, ב-1912 נרשמו במרוקו יותר מ-5,000 ילדים ב-19 בתי ספר לבנים וב-12 בתי ספר לבנות.
+  - ציטוט: „In 1912, more than 5,000 children were already enrolled at the Alliance in 19 boys 'schools and 12 girls' schools, across the country.“
+  - [Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching](https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching) · שורה 4 · confirmed
+- **c26** לפי דו"ח שנמסר בכנס האליאנס בפריז (JTA, כ-1931), ב-1914 עם פרוץ המלחמה היו 183 בתי ספר ו-48,000 תלמידים.
+  - ציטוט: „in 1914, when the Great War broke out, there were 183 schools attended by 48,000 pupils.“
+  - [JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930)](https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education) · שורה 4 · confirmed
+- **c77** לפי האנציקלופדיה היהודית, האליאנס היא אגודה שנוסדה ב-1860 להגנה על היהודים ולשיפור מצבם.
+  - ציטוט: „A society founded in 1860 for the protection and improvement of the Jews in general.“
+  - [Jewish Encyclopedia, Alliance Israélite Universelle](https://jewishencyclopedia.com/articles/1264-alliance-israelite-universelle) · שורה 28 · confirmed
+- **c-aud-20261128-1** בהכרזה קראו המייסדים לבנות חברה של יהודים צעירים, שיביעו סולידריות עם כל בני האדם: עם היהודים הסובלים רק בשל היותם יהודים, ועם כל קורבן לדעות קדומות, תהא דתו אשר תהא.
+  - ציטוט: „בנו חברה של יהודים צעירים, שיביעו סולידריות עם כל בני האדם“
+  - [Alliance Kol Israel Haverim (KIAH), The legacy of Alliance](https://www.kiah.org.il/en/מורשת-אליאנס/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה היהודית (יודאיקה): נשיא בשנים 1863–1880
+  - ציטוט: „Adolphe Crémieux (president 1863–80)“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), 'Alliance Israélite Universelle'](https://www.jewishvirtuallibrary.org/alliance-israelite-universelle) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Jewish Encyclopedia (1906): נשיא בשנים 1863–1867, ב-1867 כיהן שלמה מונק, והתפקיד נשאר פנוי עד שקרמייה נבחר מחדש ב-1868 וכיהן עד מותו ב-1880
+  - ציטוט: „from 1863 to 1867 by Adolphe Crémieux; in 1867 by Solomon Munk“
+  - [Jewish Encyclopedia (1906), Jacques Bigart, 'Alliance Israélite Universelle'](https://www.jewishencyclopedia.com/articles/1264-alliance-israelite-universelle) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** האנציקלופדיה היהודית (יודאיקה): נשיא בשנים 1863–1880
+  - ציטוט: „Adolphe Crémieux (president 1863–80)“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), 'Alliance Israélite Universelle'](https://www.jewishvirtuallibrary.org/alliance-israelite-universelle) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** Jewish Encyclopedia (1906): נשיא בשנים 1863–1867, ב-1867 כיהן שלמה מונק, והתפקיד נשאר פנוי עד שקרמייה נבחר מחדש ב-1868 וכיהן עד מותו ב-1880
+  - ציטוט: „from 1863 to 1867 by Adolphe Crémieux; in 1867 by Solomon Munk“
+  - [Jewish Encyclopedia (1906), Jacques Bigart, 'Alliance Israélite Universelle'](https://www.jewishencyclopedia.com/articles/1264-alliance-israelite-universelle) · audit 2026-11-28 · confirmed
+
+## מקורות (14)
+
+- **src1** Encyclopedia.com, Alliance Israelite Universelle · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle
+- **src2** KIAH (כל ישראל חברים) – מורשת אליאנס · organisation · https://www.kiah.org.il/en/%d7%9e%d7%95%d7%a8%d7%a9%d7%aa-%d7%90%d7%9c%d7%99%d7%90%d7%a0%d7%a1
+- **src3** Encyclopedia.com, Alliance Israélite Universelle (AIU) · reference · https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/alliance-israelite-universelle-aiu
+- **src4** Bibliothèque numérique de l'Alliance israélite universelle, תערוכה Education and Teaching · organisation · https://www.bibliotheque-numerique-aiu.org/en/exhibitions-us/exhibitions/81-education-and-teaching
+- **src5** CDEC (Fondazione Centro di Documentazione Ebraica Contemporanea), The Alliance Israélite Universelle in the Middle East and North Africa · organisation · https://trame.cdec.it/en/focus/the-alliance-israelite-universelle-in-the-middle-east-and-north-africa/
+- **src6** JTA, What Alliance Israélite has done in 70 years for Jewish education (ארכיון, כ-1930) · press · https://www.jta.org/archive/what-alliance-israelite-has-lone-in-70-years-of-its-existence-for-jewish-education
+- **src7** moroccanjews.org, Tétouan · organisation · https://moroccanjews.org/home/sites-of-jewish-interest/northern-cities-and-towns/tetouan/
+- **src8** Encyclopedia.com, Tetuan · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tetuan
+- **src9** Avotaynu Online, Jews of Tetuan, Morocco (2016) · press · https://avotaynuonline.com/2016/08/jews-tetuan-morocco-genealogy-iconography/
+- **src10** Project MUSE, מאמר אקדמי על האליאנס (הפניה 371706) · reference · https://muse.jhu.edu/article/371706
+- **src11** Jewish Encyclopedia, Alliance Israélite Universelle · reference · https://jewishencyclopedia.com/articles/1264-alliance-israelite-universelle
+- **src9001** Alliance Kol Israel Haverim (KIAH), The legacy of Alliance · organisation · https://www.kiah.org.il/en/מורשת-אליאנס/
+- **src9002** Jewish Virtual Library (Encyclopaedia Judaica), 'Alliance Israélite Universelle' · reference · https://www.jewishvirtuallibrary.org/alliance-israelite-universelle
+- **src9003** Jewish Encyclopedia (1906), Jacques Bigart, 'Alliance Israélite Universelle' · reference · https://www.jewishencyclopedia.com/articles/1264-alliance-israelite-universelle
+
+## תמונות (12)
+
+- **m1** תצלום כיתה ישן וקרוע של תלמידים ותלמידות עם מורה בחצר, מבית הספר של אליאנס בפס שבמרוקו, 1940.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alliance_Isra%C3%A9lite_Universelle_Fes_Morocco_1940.jpg · Wikimedia Commons · קרדיט: Ohayon Dalia · רישיון: CC BY-SA 4.0
+- **m2** צד אחד של מדליית ברונזה לחגיגת 50 שנה לאליאנס (1860–1910): דמות אישה ומאחוריה מבנה עם מגדלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Medaille_zum_50._Jubil%C3%A4um_der_Alliance_Isra%C3%A9lite_Universelle_%28R%C3%BCckseite%29.jpg · Wikimedia Commons · קרדיט: Jüdisches Museum Schweiz · רישיון: CC BY-SA 4.0
+- **m3** הצד השני של המדלייה: פרופיל של נרסיס לוון, נשיא האליאנס, ועליו חתימת האמן ושנת 1910.
+  - מקור: https://commons.wikimedia.org/wiki/File:Medaille_zum_50._Jubil%C3%A4um_der_Alliance_Isra%C3%A9lite_Universelle_%28Vorderseite%29.jpg · Wikimedia Commons · קרדיט: Jüdisches Museum Schweiz · רישיון: CC BY-SA 4.0
+- **m4** תצלום כיתה משנת 1913 מבית הספר של אליאנס באיספהאן שבאיראן: תלמידים ומורים בחליפות ובכובעים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alliance_Isra%C3%A9lite_Universelle_School_at_Esfahan-Iran-1913-%D9%85%D8%AF%D8%B1%D8%B3%D9%87_%D8%A2%D9%84%D9%8A%D8%A7%D9%86%D8%B3_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86_1293_%D9%87_%D8%B4.jpg · Wikimedia Commons · קרדיט: Mhsheikholeslami · רישיון: CC BY-SA 4.0
+- **m5** בניין בית הספר של אליאנס באיספהאן כיום, עם מרפסות עץ וגדר כחולה לפניו (תצלום 2016).
+  - מקור: https://commons.wikimedia.org/wiki/File:Alliance_Isra%C3%A9lite_Universelle_School_at_Esfahan-Iran-2016-%D9%85%D8%AF%D8%B1%D8%B3%D9%87_%D8%A2%D9%84%D9%8A%D8%A7%D9%86%D8%B3_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86_1394.jpg · Wikimedia Commons · קרדיט: Mhsheikholeslami · רישיון: CC BY-SA 4.0
+- **m6** תצלום כיתה משנים 1926–1927 מבית הספר של אליאנס באיספהאן, עם המנהל נאסי יושב באמצע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alliance_Isra%C3%A9lite_Universelle_School_at_Esfahan-Iran-1926-%D9%85%D8%AF%D8%B1%D8%B3%D9%87_%D8%A2%D9%84%D9%8A%D8%A7%D9%86%D8%B3_%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86_1305_%D9%87_%D8%B4.jpg · Wikimedia Commons · קרדיט: Diarna · רישיון: Public domain
+- **m7** חצר בית הספר של אליאנס בהמדאן שבפרס, באוטוכרום צבעוני שצולם ב-1927 בין עצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hamadan%2C_Perse_Cour_de_l%27_%C3%A9cole_de_l%27_Alliance_Isra%C3%A9lite_Universelle_A53510S.jpg · Wikimedia Commons · קרדיט: Frédéric Gadmer · רישיון: CC BY 4.0
+- **m8** שלט הנצחה בעברית, באנגלית ובערבית על בית הספר "כל ישראל חברים" בחיפה, שנבנה ב-1936.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_81820_alliance_school_in_haifa.jpg · Wikimedia Commons · קרדיט: israel zellerישראל זלר · רישיון: CC BY 2.5
+- **m9** שער בניין בית הספר של אליאנס בחיפה, שבו פועל כיום שירותי בריאות מכבי, ולצדו שלט הנצחה כחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_81823_alliance_school_in_haifa.jpg · Wikimedia Commons · קרדיט: israel zellerישראל זלר · רישיון: CC BY 2.5
+- **m10** שער ברזל בירושלים ועליו הכתובת Alliance Israélite Universelle, Institution Professionnelle ושנת 1882.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portail_AIU.JPG · Wikimedia Commons · קרדיט: Olevy · רישיון: CC BY-SA 4.0
+- **m11** דיוקן שמן של אדולף קרמייה, יושב ליד שולחן עם נוצת כתיבה ומסמכים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_by_Lecomte_du_Nouy.jpg · Wikimedia Commons · קרדיט: Jean-Jules-Antoine Lecomte du Nouÿ · רישיון: Public domain
+- **m12** תצלום ישן משנת 1856 של אדולף קרמייה, בחליפה כהה ובעניבת פפיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adolphe_Cr%C3%A9mieux_by_Nadar%2C_1856.png · Wikimedia Commons · קרדיט: Nadar · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m13** כתבת "חדשות מהעבר" של כאן חינוכית על יהודים צרפתים שהקימו את אליאנס, ארגון חינוך עולמי שהשתרש בקהילות אסיה וצפון אפריקה. · https://www.youtube.com/watch?v=Fhx2z5OjjXc · כאן חינוכית
+- **m14** סרט תיעודי של אליאנס על עצמה, עם תצלומי ארכיון, על תולדות הארגון. · https://www.youtube.com/watch?v=85eQx-_wJsM · Alliance israélite universelle
+- **m15** סרט של הארגון על עצמו מסדרת "רגעים של היסטוריה", על סיפורו של אדולף יצחק קרמייה. · https://www.youtube.com/watch?v=EMz-IF4H7hk · כל ישראל חברים / Kol israel haverim
+- **m16** ד"ר מתה אלן מספרת על זיכרונותיה המוקדמים מהאליאנס בקזבלנקה שבמרוקו. · https://www.youtube.com/watch?v=QHBiluHp03s · UNOHistoryLab
+- **m17** ראיון של כאן 11 עם חני ממרם ממוזיאון אליאנס, בערוץ של הארגון. · https://www.youtube.com/watch?v=7pbsvww8re0 · כל ישראל חברים / Kol israel haverim
+
+## מחלוקות (6)
+
+- באיזו שנה תרם הברון דה הירש?
+  - האנציקלופדיה היהודית: מיליון פרנק זהב ב-1874, ועשרה מיליון ב-1889 ‹c22›
+  - CDEC: מענק מ-1873 ‹c23›
+- מתי נפתח בית הספר בטנג'יר?
+  - האנציקלופדיה היהודית: ב-1869 ‹c33›
+  - JTA: ב-1864 ‹c34›
+  - מאמר של אומר בום: ב-1864 ‹c35›
+- כמה בתי ספר ותלמידים היו במרוקו ב-1912?
+  - האנציקלופדיה היהודית: כ-5,500 תלמידים ב-14 בתי ספר ‹c31›
+  - תערוכת הספרייה הדיגיטלית של האליאנס: יותר מ-5,000 ילדים ב-19 בתי ספר לבנים וב-12 בתי ספר לבנות ‹c32›
+- כמה תלמידים היו ברשת ערב מלחמת העולם הראשונה?
+  - CDEC: 43,700 תלמידים ‹c25›
+  - דו"ח בכנס האליאנס בפריז, לפי JTA: 48,000 תלמידים ב-1914 ‹c26›
+- כמה מוסדות של האליאנס פועלים היום בקזבלנקה?
+  - CDEC: בית ספר אחד שנותר ‹c70›
+  - תערוכת הספרייה הדיגיטלית של האליאנס: שלושה מוסדות, המקבלים ילדים יהודים ומוסלמים ‹c71›
+- האם כהונתו של קרמייה כנשיא האליאנס בשנים 1863–1880 הייתה רצופה?
+  - האנציקלופדיה היהודית (יודאיקה): נשיא בשנים 1863–1880 ‹c-aud-20261128-1›
+  - Jewish Encyclopedia (1906): נשיא בשנים 1863–1867, ב-1867 כיהן שלמה מונק, והתפקיד נשאר פנוי עד שקרמייה נבחר מחדש ב-1868 וכיהן עד מותו ב-1880 ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה נוסדה האליאנס? · https://jewishencyclopedia.com/articles/1264-alliance-israelite-universelle
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_cb-361
+- מחלוקת שנרשמה במחקר: המייסדים: מקורות שונים מונים יוליוס קרוואלו, איזידור כהן, נרסיס לוון, אליאריסטיד אסטרוק ואז'ן מנואל, ויש הנוטים לייחס את הייסוד לקרמייה. קרמייה היה נשיא מאוחר יותר ולא המייסד.
+- מחלוקת שנרשמה במחקר: תאריך בית הספר הראשון בטטואן: רוב המקורות נותנים 1862. ערך בוויקיפדיה על יצחק בן וליד מזכיר 1860, וכנראה זו טעות.
+- מחלוקת שנרשמה במחקר: תאריך בית הספר בטנג'יר: מקורות נותנים 1864 או 1869.

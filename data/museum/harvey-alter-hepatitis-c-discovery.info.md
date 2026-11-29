@@ -1,0 +1,326 @@
+# דף מידע: הארווי אלטר חשף נגיף נסתר בעירויי דם, ובדיקת התורמים כמעט חיסלה את צהבת העירוי
+
+`harvey-alter-hepatitis-c-discovery` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c1** ב-5 באוקטובר 2020 נמסר כי הארווי ג'יי אלטר, חוקר ב-NIH, זכה בפרס נובל לרפואה לשנת 2020 על תרומתו לגילוי נגיף הצהבת C.
+  - ציטוט: „National Institutes of Health intramural researcher Harvey J. Alter, M.D., has won the 2020 Nobel Prize in Physiology or Medicine for his contributions to the discovery of the hepatitis C virus.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 3 · confirmed
+- **c7** לפי JTA, הארווי אלטר, חוקר ב-NIH, הוא חוקר יהודי.
+  - ציטוט: „The Nobel Prize in medicine was awarded to three scientists who identified the hepatitis C virus, including Harvey Alter, a Jewish researcher at the National Institutes of Health.“
+  - [JTA, 6.10.2020](https://jta.org/quick-reads/jewish-researcher-shares-nobel-prize-in-medicine-for-identifying-hepatitis-c-virus) · שורה 3 · confirmed
+- **c8** לפי ישראל היום, אלטר הוא מדען יהודי אמריקאי, שזכה בנובל לצד האמריקאי צ'רלס רייס והבריטי מייקל האוטון.
+  - ציטוט: „American Jewish scientist Harvey J. Alter, along with fellow American Charles M. Rice and British scientist Michael Houghton, has won the Nobel Prize for Medicine.“
+  - [Israel Hayom, 6.10.2020](https://www.israelhayom.com/2020/10/06/jewish-scientist-colleagues-win-nobel-prize-for-hepatitis-c-discovery/) · שורה 44 · confirmed
+- **c20** בסוף שנות ה-60 החל ב-NIH מחקר פרוספקטיבי שהקימו פרסל, הולנד ושמידט, ואלטר קיבל עליו אחריות ב-1970.
+  - ציטוט: „an NIH prospective study was initiated by Robert Purcell, Paul Holland and Paul Schmidt. I assumed responsibility for that study in 1970.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 4 · confirmed
+- **c15** בתקופה זו אלטר ב-NIH חקר את הופעת הצהבת בחולים שקיבלו עירויי דם.
+  - ציטוט: „Harvey J. Alter at the US National Institutes of Health was studying the occurrence of hepatitis in patients who had received blood transfusions.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 18 · confirmed
+- **c16** למרות בדיקות לנגיף צהבת B, אלטר ועמיתיו הראו, לדאגת הקהילה, שמספר רב של מקרי צהבת אחרי עירוי נותר.
+  - ציטוט: „Although blood tests for the newly-discovered Hepatitis B virus reduced the number of cases of transfusion-related hepatitis, Alter and colleagues worryingly demonstrated that a large number of cases remained.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 18 · confirmed
+- **c26** אלטר ועמיתיו קראו למקרים אלה צהבת non-A, non-B (NANBH) כי לא היו צהבת A או B.
+  - ציטוט: „we decided that if these cases were not due to hepatitis A or hepatitis B infections, that we would call them non-A, non-B hepatitis (NANBH).“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c18** אלטר ועמיתיו הראו שדם מחולי הצהבת יכול להעביר את המחלה לשימפנזים, המין היחיד מלבד בני אדם שרגיש לה.
+  - ציטוט: „Alter and his colleagues showed that blood from these hepatitis patients could transmit the disease to chimpanzees, the only susceptible host besides humans.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 19 · confirmed
+- **c33** מייקל האוטון, שעבד בחברת התרופות Chiron, ביצע את העבודה המפרכת לבידוד הרצף הגנטי של הנגיף.
+  - ציטוט: „Michael Houghton, working for the pharmaceutical firm Chiron, undertook the arduous work needed to isolate the genetic sequence of the virus.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 21 · confirmed
+- **c42** לדברי אלטר, התברר שנגיף ה-NANBH ונגיף HCV זהים, כפי שאושר אחר כך ברצף מולקולרי.
+  - ציטוט: „It was then evident that the NANBH virus and HCV were identical, as later confirmed by molecular sequencing.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 18 · confirmed
+- **c79** לפי NIH, עבודת אלטר הובילה לתוכניות סינון תורמי דם שהורידו את שכיחות הצהבת שמועברת בעירוי כמעט לאפס.
+  - ציטוט: „His work was instrumental in leading to the development of new diagnostic and therapeutic agents and providing the scientific basis for instituting blood donor screening programs that have decreased the incidence of transfusion-transmitted hepatitis to near zero.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 6 · confirmed
+- **c6** ב-1961 אלטר הצטרף למכוני הבריאות הלאומיים של ארה"ב (NIH) כעמית קליני.
+  - ציטוט: „In 1961, he joined the National Institutes of Health (NIH) as a clinical associate.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 35 · confirmed
+- **c5** הארווי אלטר נולד ב-1935 בניו יורק, ולמד רפואה בבית הספר לרפואה של אוניברסיטת רוצ'סטר.
+  - ציטוט: „Harvey J. Alter was born in 1935 in New York. He received his medical degree at the University of Rochester Medical School“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 35 · confirmed
+- **c9** אלטר כתב ב-2013 שכבן יחיד להורים יהודים בעיר ניו יורק היה מובן מאליו שיהפוך לרופא.
+  - ציטוט: „Being the only son of Jewish parents in New York City, it was preordained that I would become a doctor“
+  - [Israel Hayom, 6.10.2020](https://www.israelhayom.com/2020/10/06/jewish-scientist-colleagues-win-nobel-prize-for-hepatitis-c-discovery/) · שורה 50 · confirmed
+- **c19** אלטר סיפר שהפריצה באה במקרה ב-1962, כשכעמית ב-NIH שיתף פעולה עם ברוך בלומברג.
+  - ציטוט: „The breakthrough came serendipitously in 1962 when as an NIH fellow, I collaborated with Baruch Blumberg“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 4 · confirmed
+- **c62** לפי NIH, בשנות ה-60 אלטר גילה במשותף את אנטיגן אוסטרליה, מפתח לגילוי נגיף צהבת B.
+  - ציטוט: „In the 1960s, he co-discovered the Australia antigen, a key to detecting hepatitis B virus.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 8 · confirmed
+- **c14** ברוך בלומברג זכה בנובל לרפואה ב-1976 על גילוי נגיף צהבת B.
+  - ציטוט: „Blumberg was awarded the Nobel Prize in Physiology or Medicine in 1976 for this discovery.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 17 · confirmed
+- **c11** לפי הרקע המדעי של ועדת נובל, עד שנות ה-60 חשיפה לדם מאנשים נגועים הייתה סכנה בריאותית גדולה, עם סיכון של עד 30% לצהבת כרונית אחרי ניתוח או עירויי דם מרובים.
+  - ציטוט: „exposure to blood from infected individuals was a major health hazard, with up to 30% risk of chronic hepatitis following surgery or multiple blood transfusions.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 4 · confirmed
+- **c10** לפי ועדת נובל, צהבת הנגרמת מדם גורמת ליותר ממיליון מקרי מוות בשנה בעולם, בהיקף דומה לאיידס ולשחפת.
+  - ציטוט: „Blood-borne hepatitis is associated with significant morbidity and mortality, and causes more than a million deaths per year world-wide, thus making it a global health concern on a scale comparable to HIV-infection and tuberculosis.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 14 · confirmed
+- **c21** במחקר נרשמו מטופלי ניתוח לב פתוח שקיבלו עירויי דם, ונדגמו בתדירות שבועית או דו-שבועית שלושה חודשים ואז חודשית עוד שלושה חודשים.
+  - ציטוט: „transfused patients undergoing open heart surgery were enrolled and sampled weekly or bi-weekly for three months and then monthly for an additional three months.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 4 · confirmed
+- **c22** לפי אלטר, מחקר של ג'ון וולש הראה שסיכון לצהבת היה 51% למי שקיבל לפחות מנת דם אחת מתורם בתשלום, לעומת 7% בלבד למקבלי דם מתנדבים בלבד.
+  - ציטוט: „if a patient received at least one unit of paid-donor blood, the risk of TAH was 51% whereas among those who received solely volunteer donor blood, only 7% developed hepatitis“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c23** לפי איור במאמר של אלטר, המעבר ב-1970 לתורמים מתנדבים בלבד ובדיקת תורמים לצהבת B הביא לירידה של 70% בשכיחות הצהבת.
+  - ציטוט: „transition to an all-volunteer donor supply and introduction of hepatitis B virus (HBV) donor screening was instituted in 1970, resulting in a 70% reduction in hepatitis incidence.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 6 · confirmed
+- **c17** מספר ניכר ממקבלי עירויי דם לקו בצהבת כרונית בשל גורם זיהומי לא ידוע, מה שעורר דאגה רבה.
+  - ציטוט: „It was a great source of concern that a significant number of those receiving blood transfusions developed chronic hepatitis due to an unknown infectious agent.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 19 · confirmed
+- **c76** לפי בלוג NIH, אלטר ועמיתיו נתקלו בתעלומה: חולים שקיבלו דם שנבדק שלילי לצהבת A ו-B עדיין לקו בצהבת.
+  - ציטוט: „some patients who received blood that tested negative for hepatitis A and B still came down with hepatitis“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 10 · confirmed
+- **c24** ב-1973, בבדיקת דגימות מאוחסנות במבחנים רגישים יותר, התברר שרק 25% ממקרי הצהבת שאחרי עירוי קשורים לצהבת B, והשאר נותרו ללא הסבר.
+  - ציטוט: „This revealed (Fig. 1) that only 25% of cases were related to hepatitis B virus (HBV) infection, leaving causation of the non-B cases yet to be explained.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c13** לפי הרקע המדעי, נראה היה ש-80% הנותרים ממקרי הצהבת שאחרי עירוי אינם קשורים לצהבת B.
+  - ציטוט: „Thus, the remaining 80% of cases appeared to be unrelated to HBV infection.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 16 · confirmed
+- **c25** ב-1975, לאחר גילוי נגיף צהבת A, דגימות המקרים שאינם B נשלחו למעבדה שגילתה אותו, ונמצא שאף מקרה לא נגרם מצהבת A.
+  - ציטוט: „We immediately sent our non-B case samples to their laboratory where testing revealed that not a single non-B hepatitis case was due to HAV infection.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c78** לפי Ynet, ב-1978 אלטר הראה שפלסמה מחולי צהבת יכולה להעביר את המחלה לשימפנזים.
+  - ציטוט: „ב- 1978, אלטר הראה שפלסמה מחולי הפטיטיס, יכולה להעביר את המחלה לשימפנזים.“
+  - [Ynet, 5.10.2020](https://www.ynet.co.il/health/article/SJp300mdUD) · שורה 161 · confirmed
+- **c27** אלטר סיפר שבניסויים בשימפנזים הצליחו להעביר צהבת בהזרקת מיליליטר אחד של פלזמה מחולי NANBH חריפה או כרונית.
+  - ציטוט: „we were able to transmit hepatitis by inoculating only one milliliter of plasma, not only from patients with acute or chronic NANBH“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c72** אלטר ציין שיש הסוברים שהשימפנזה ראוי היה להיות הזוכה הרביעי בפרס.
+  - ציטוט: „and some suggest that a chimpanzee should have been the fourth recipient of this HCV-based Nobel Prize.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 8 · confirmed
+- **c29** מחקרי סינון הראו לפי אלטר שנגיף ה-NANBH בקוטר של 30 עד 60 ננומטר.
+  - ציטוט: „These experiments revealed that the NANBH virus was between 30 and 60 nanometers in diameter.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 12 · confirmed
+- **c30** לפי אלטר, מחקר כלורופורם רמז שלגורם ה-NANBH יש שומן חיוני במעטפת, מה שצמצם את הנגיפים האפשריים.
+  - ציטוט: „This study implied that the NANBH agent had essential lipid in its envelope, narrowing the spectrum of potential viral etiologies.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 12 · confirmed
+- **c31** במחקר ביופסיות כבד של 39 חולי NANBH כרונית, ל-20% (8 מתוך 39) התפתחה התקדמות חמורה של פיברוזיס שהסתיימה בשחמת.
+  - ציטוט: „resulting in a cumulative incidence of 20% (8 of 39) who developed severe fibrosis progression, terminating in cirrhosis.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 14 · confirmed
+- **c28** ב-1977 הגיע ל-NIH חולה שאלטר כינה החשוב בקריירה שלו, ונרשם למחקר הפרוספקטיבי.
+  - ציטוט: „In 1977, the most important patient in my career came to NIH and was enrolled in our prospective study.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 10 · confirmed
+- **c32** לפי ועדת נובל, שיטות הציד המסורתיות של נגיפים הופעלו, אך הנגיף חמק מבידוד למעלה מעשור.
+  - ציטוט: „All the traditional techniques for virus hunting were put to use but, in spite of this, the virus eluded isolation for over a decade.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 21 · confirmed
+- **c34** צוות האוטון הניח שבדם חולי צהבת יש נוגדנים נגד הנגיף, והשתמש בסרום החולים כדי לזהות שברי DNA ויראליים משוכפלים שמקודדים לחלבונים.
+  - ציטוט: „On the assumption that antibodies against the virus would be present in blood taken from hepatitis patients, the investigators used patient sera to identify cloned viral DNA fragments encoding viral proteins.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 21 · confirmed
+- **c35** לפי הרקע המדעי של ועדת נובל, סריקת מיליון מושבות חיידקים הניבה מושבה אחת שלא הכילה DNA של שימפנזה או אדם.
+  - ציטוט: „Screening one million bacterial colonies using this approach resulted in the identification of one colony that did not contain chimpanzee or human DNA sequences.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 21 · confirmed
+- **c37** המאמר של צוות Chiron (צ'ו, קואו, האוטון ואחרים) על בידוד שבט cDNA מגנום צהבת non-A, non-B פורסם ב-Science ב-1989.
+  - ציטוט: „Choo QL, Kuo G, Weiner AJ, Overby LR, Bradley DW, Houghton M. Isolation of a cDNA clone derived from a blood-borne non-A, non-B viral hepatitis genome. Science. 1989“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 32 · confirmed
+- **c39** אלטר סיפר שג'ורג' קואו מ-Chiron התקשר וביקש דגימות מ"פאנל ה-non-A, non-B של אלטר".
+  - ציטוט: „Subsequently, I received a call from Kuo requesting that I send him samples from what was called the Alter Non-A, Non-B panel.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 18 · confirmed
+- **c40** אלטר סיפר שבבדיקה בנוגדן של Chiron כל 15 מקרי NANBH המוכחים שלו היו שליליים לפני העירוי והפכו לחיוביים אחריו.
+  - ציטוט: „With the Chiron Anti-HCV assay in hand, I then tested 15 of our most definitive NANBH cases and found that all 15 had been anti-HCV negative in their pre-transfusion sample“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 18 · confirmed
+- **c41** לפי בלוג NIH, מעבדת אלטר הראתה ש-90% מהחולים שפיתחו צהבת שאינה A או B היו שליליים לנוגדן לפני העירוי וחיוביים שבועות אחריו.
+  - ציטוט: „90 percent of patients who developed hepatitis not caused by the hepatitis A or B viruses tested negative for that antibody before receiving a blood transfusion but positive weeks after the transfusion“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 19 · confirmed
+- **c80** לפי Ynet, אלטר הראה שנגיף חדש הוא הסיבה השכיחה לצהבת כרונית.
+  - ציטוט: „הארווי אלטר הראה שווירוס חדש הוא הסיבה השכיחה להפטיטיס כרוני.“
+  - [Ynet, 5.10.2020](https://www.ynet.co.il/health/article/SJp300mdUD) · שורה 135 · confirmed
+- **c43** אלטר דיווח שבבדיקת תורמים של 25 מקרי צהבת שאחרי עירוי נמצא תורם חיובי ל-HCV ב-80% מהמקרים במבחן דור ראשון וב-88% במבחן דור שני רגיש יותר.
+  - ציטוט: „Further, in testing donors to 25 TAH cases, we detected an anti-HCV positive donor in 80% by a first-generation antibody assay and 88% by a more sensitive second-generation assay“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 18 · confirmed
+- **c75** לפי הרקע המדעי של ועדת נובל, עבודת אלטר והאוטון יצרה קשר קריטי בין NANBH לנגיף HCV אך לא הוכיחה סיבתיות באופן סופי.
+  - ציטוט: „However, it did not constitute a definitive proof of causality because transmission of the disease by transfer of infectious blood could not exclude the involvement of essential co-factors.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 25 · confirmed
+- **c51** צ'רלס רייס סיפק את ההוכחה הסופית שנגיף הצהבת C לבדו יכול לגרום למקרי הצהבת שאחרי עירוי שלא הוסברו.
+  - ציטוט: „This was the final proof that Hepatitis C virus alone could cause the unexplained cases of transfusion-mediated hepatitis.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 23 · confirmed
+- **c44** אלטר סיפר שב-NIH החלו בבדיקת תורמים לנוגדני HCV ב-1990, והיא נקבעה כחובה לאומית בפיקוח ה-FDA עד 1992.
+  - ציטוט: „We began such testing in 1990, and it was FDA-mandated nationally by 1992.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 20 · confirmed
+- **c82** לפי בלוג NIH, צהבת שאחרי עירוי דם חוסלה למעשה עד 1997 והדבר מנע מיליוני מקרים בארה"ב בשני העשורים הבאים.
+  - ציטוט: „As a result, transfusion-associated hepatitis was virtually eliminated by 1997, thereby preventing millions of cases in the US over the next two decades.“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 21 · confirmed
+- **c49** אלטר העריך, בהחלת נתוני המחקר על אוכלוסיית ארה"ב, שעירויי דם אולי הדביקו 4.8 מיליון בני אדם בצהבת בין 1970 ל-1990.
+  - ציטוט: „blood transfusion may have transmitted 4.8 million cases of hepatitis in the two decades from 1970 to 1990“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 20 · confirmed
+- **c50** אלטר העריך שבדיקות HCV מנעו אולי 2.4 מיליון מקרים נוספים בשני העשורים שבין 1990 ל-2010.
+  - ציטוט: „an additional 2.4 million cases may have been prevented by HCV testing in the two decades from 1990 to 2010“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 20 · confirmed
+- **c52** לפי ועדת נובל, בזכות הגילוי קיימות בדיקות דם רגישות לנגיף שחיסלו כמעט לחלוטין צהבת שאחרי עירוי בחלקים רבים של העולם.
+  - ציטוט: „Thanks to their discovery, highly sensitive blood tests for the virus are now available and these have essentially eliminated post-transfusion hepatitis in many parts of the world, greatly improving global health.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 25 · confirmed
+- **c53** לפי ועדת נובל, לראשונה בהיסטוריה אפשר לרפא את המחלה, והדבר מעורר תקווה לשרש את הנגיף מאוכלוסיית העולם.
+  - ציטוט: „For the first time in history, the disease can now be cured, raising hopes of eradicating Hepatitis C virus from the world population.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 25 · confirmed
+- **c54** לפי הרקע המדעי של ועדת נובל, טיפול אנטי-ויראלי קצר מרפא מעל 95% מהחולים, כולל מקרים מתקדמים שלא הגיבו לטיפולים קודמים.
+  - ציטוט: „Clinical studies have shown that short-term anti-viral treatment cures more than 95% of the patients, including advanced cases who failed to respond to previous therapeutic modalities.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 32 · confirmed
+- **c59** אלטר זכה בפרס לסקר לרפואה קלינית בשנת 2000.
+  - ציטוט: „In 2000, Alter was awarded the prestigious Clinical Lasker Award.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 8 · confirmed
+- **c60** ב-2002 אלטר היה מדען מרכז NIH הקליני הראשון שנבחר לאקדמיה הלאומית למדעים של ארה"ב.
+  - ציטוט: „In 2002, he became the first NIH Clinical Center scientist elected to the National Academy of Sciences“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 8 · confirmed
+- **c61** ב-2013 אלטר זכה בפרס גיירדנר הבינלאומי של קנדה.
+  - ציטוט: „In 2013, Dr. Alter was honored with the distinguished Canada Gairdner International Award.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 8 · confirmed
+- **c2** הודעת פרס נובל לרפואה לשנת 2020 פורסמה ביום שני, 5 באוקטובר 2020, בסטוקהולם.
+  - ציטוט: „Three scientists have been announced as the winners of the 2020 Nobel Prize in Physiology or Medicine“
+  - [ABC7](https://abc7.com/nobel-prize-for-medicine-awarded-to-trio-who-discovered-hepatitis-c-virus/6784582/) · שורה 3 · confirmed
+- **c65** לפי בלוג NIH, אלטר התעורר בשעה 4:15 לפנות בוקר לשיחת טלפון מסטוקהולם שבישרה על הזכייה, והיה נרגז בתחילה.
+  - ציטוט: „When the phone rang at 4:15 in the morning, IRP senior scientist Harvey J. Alter, M.D., was annoyed.“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 6 · confirmed
+- **c3** לפי ועדת נובל, אלטר, האוטון ורייס ביצעו גילויים פורצי דרך שהובילו לזיהוי נגיף חדש, נגיף הצהבת C.
+  - ציטוט: „Harvey J. Alter, Michael Houghton and Charles M. Rice made seminal discoveries that led to the identification of a novel virus, Hepatitis C virus.“
+  - [Nobel Assembly at Karolinska Institutet, 5.10.2020](https://www.nobelprize.org/prizes/medicine/2020/press-release/) · שורה 12 · confirmed
+- **c63** אלטר אמר לאחר הזכייה שהוא נרגש ושמח שהנגיף שהיה סתום במקור הוכיח השפעה עולמית גדולה כל כך.
+  - ציטוט: „I am overwhelmed at the moment, but so pleased that this originally obscure virus has proven to have such a large global impact“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 5 · confirmed
+- **c74** אלטר אמר שהפרס לא צמח מרגע אאוריקה אלא מסדרה של תצפיות מצטברות.
+  - ציטוט: „Instead the Prize emerged, not from a eureka moment, but from a series of incremental observations“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 2 · confirmed
+- **c73** אלטר סיפר שהתסכול על כך שלא היה הראשון לזהות את HCV חלף מהר, והוא כתב שיר פיוס.
+  - ציטוט: „but I got over it fairly rapidly and wrote this poem of conciliation, titled“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 22 · confirmed
+- **c64** מנהל ה-NIH פרנסיס קולינס אמר שעבודת אלטר לזיהוי נגיף הצהבת C הובילה להגנה על אספקת הדם ובסופו של דבר לטיפול מוצלח מאוד.
+  - ציטוט: „His work to identify the nature of the hepatitis C virus has led to dramatic advances in protecting the blood supply from this very serious illness, and ultimately to the development of highly successful therapy.“
+  - [NIH news release, 5.10.2020](https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine) · שורה 7 · confirmed
+- **c66** בגלל קורונה אלטר לא נסע לשוודיה אלא קיבל את המדליה בביתו ב-NIH.
+  - ציטוט: „COVID-19 has disrupted the Nobel ceremony along with everything else, so instead of making the traditional trip to Sweden, Dr. Alter collected his medal“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 25 · confirmed
+- **c70** לפי Ynet, ארגון הבריאות העולמי מעריך שיש בעולם מעל 70 מיליון מקרי צהבת C וגם מקרים רבים שלא אובחנו.
+  - ציטוט: „ארגון הבריאות העולמי מעריך שמעל 70 מיליון מקרי הפטיטיס סי ישנם בעולם, ומקרים רבים נוספים לא מאובחנים.“
+  - [Ynet, 5.10.2020](https://www.ynet.co.il/health/article/SJp300mdUD) · שורה 89 · confirmed
+- **c71** לפי Ynet, צהבת C גורמת ל-400 אלף מקרי מוות בשנה בעולם והיא גורם מרכזי לצורך בהשתלה.
+  - ציטוט: „הפטיטיס סי גורם ל- 400 אלף מקרי תמותה בשנה בעולם, והוא גורם מרכזי לצורך בהשתלה.“
+  - [Ynet, 5.10.2020](https://www.ynet.co.il/health/article/SJp300mdUD) · שורה 131 · confirmed
+- **c48** לפי Ynet, אנשים שקיבלו עירוי דם או תוצרי דם לפני 1992 נמצאים בסיכון, שכן אז החלו לבדוק את מנות הדם לנגיף.
+  - ציטוט: „בסיכון נוסף נמצאים אנשים שקיבלו עירוי דם או תוצרי דם לפני שנת 1992 (אז החלו לבדוק את מנות הדם לנוכחות הוירוס)“
+  - [Ynet, 5.10.2020](https://www.ynet.co.il/health/article/SJp300mdUD) · שורה 98 · confirmed
+- **c55** אלטר הזהיר שבארה"ב לפי ההערכה לא יותר ממחצית נשאי HCV אותרו, ובעולם המתפתח החלק קטן עוד יותר.
+  - ציטוט: „First, in the US, it is estimated that no more than half of HCV carriers have been identified and this proportion is significantly less in the developing world.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 32 · confirmed
+- **c56** אלטר כתב שהמחיר הגבוה של התרופות המצילות חיים הוא מכשול משמעותי.
+  - ציטוט: „Second, the high cost of these life-saving drugs is a major impediment.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 32 · confirmed
+- **c57** לדברי אלטר, אין חיסון נגד HCV שקיבל רישיון או אפילו נכנס לניסויים קליניים.
+  - ציטוט: „However, there is no current vaccine that has been licensed or even entered into clinical trials.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 32 · confirmed
+- **c12** בראשית שנות ה-70 התברר שהרחקת תורמי דם חיוביים לנגיף צהבת B מנעה רק 20% מהצהבת שאחרי עירוי דם.
+  - ציטוט: „It was soon recognized that the exclusion of HBV antibody-positive blood donors prevented only 20% of post-transfusion associated hepatitis.“
+  - [nobelprize.org, Advanced information, 2020](https://nobelprize.org/prizes/medicine/2020/advanced-information) · שורה 16 · confirmed
+- **c36** אלטר ציין בהרצאתו, בהסתייגות שיש גרסאות שונות, שלפי ההערכה נסרקו חיסונית 6 מיליון שיבוטים עד שאחד נמצא חיובי.
+  - ציטוט: „Although various accounts have been given, it is believed that 6 million clones were immune-screened before a single clone tested positive.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 18 · confirmed
+- **c38** לפי בלוג NIH, ב-1986 האוטון ועמיתיו ב-Chiron הצליחו להרכיב שברי DNA שחלקם הכילו את הנגיף.
+  - ציטוט: „In 1986, Nobel Prize co-winner Michael Houghton and his colleagues at the pharmaceutical company Chiron managed to piece together several DNA fragments, some of which contained the virus.“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 19 · confirmed
+- **c47** לפי בלוג ה-NIH, בדיקת תורמים לנוגדני צהבת C יושמה ארצית בארה"ב ב-1990.
+  - ציטוט: „This suggested that routine testing of blood donors for antibodies to hepatitis C might prevent a large number of cases of transfusion-associated hepatitis, and this testing was implemented nationwide in 1990.“
+  - [NIH Intramural Research Program blog, 1.2021](https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize) · שורה 21 · confirmed
+- **c45** לפי טקסט הרצאתו של אלטר, אחרי הכנסת בדיקת תורמים ב-1990 ירדה שכיחות צהבת C ל-0.6%, ולאפס עם מבחן רגיש יותר ב-1992.
+  - ציטוט: „After the implementation of routine anti-HCV donor screening in 1990, hepatitis C incidence fell to 0.6% and then to zero when a more sensitive second-generation assay was introduced in 1992.“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 20 · confirmed
+- **c46** לפי כיתוב האיור באותה הרצאה, בדיקת התורמים ב-1990 הורידה את השכיחות ל-1.1%, ומבחן דור שני ב-1992 הביא להיעדר מקרי HCV.
+  - ציטוט: „Anti-HCV donor testing was introduced in 1990, reducing incidence to 1.1% and a second generation assay introduced in 1992 resulted in the absence of HCV cases (green bar).“
+  - [Harvey J. Alter, Nobel lecture](https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf) · שורה 22 · confirmed
+
+## מקורות (9)
+
+- **src1** NIH news release, 5.10.2020 · official · https://www.nih.gov/news-events/news-releases/nih-intramural-researcher-dr-harvey-alter-wins-2020-nobel-prize-physiology-or-medicine
+- **src2** JTA, 6.10.2020 · press · https://jta.org/quick-reads/jewish-researcher-shares-nobel-prize-in-medicine-for-identifying-hepatitis-c-virus
+- **src3** Israel Hayom, 6.10.2020 · press · https://www.israelhayom.com/2020/10/06/jewish-scientist-colleagues-win-nobel-prize-for-hepatitis-c-discovery/
+- **src4** Harvey J. Alter, Nobel lecture · official · https://www.nobelprize.org/uploads/2024/03/alter-lecture.pdf
+- **src5** Nobel Assembly at Karolinska Institutet, 5.10.2020 · official · https://www.nobelprize.org/prizes/medicine/2020/press-release/
+- **src6** nobelprize.org, Advanced information, 2020 · official · https://nobelprize.org/prizes/medicine/2020/advanced-information
+- **src7** NIH Intramural Research Program blog, 1.2021 · organisation · https://irp.nih.gov/blog/post/2021/01/irps-harvey-alter-awarded-nobel-prize
+- **src8** Ynet, 5.10.2020 · press · https://www.ynet.co.il/health/article/SJp300mdUD
+- **src9** ABC7 · press · https://abc7.com/nobel-prize-for-medicine-awarded-to-trio-who-discovered-hepatitis-c-virus/6784582/
+
+## תמונות (18)
+
+- **m1** דיוקן של ד"ר הארווי אלטר בחליפה כהה וקשר אדום, מחייך, בשנת 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvey_J_Alter_2020.jpg · Wikimedia Commons · קרדיט: NIH/Chiachi Chang · רישיון: Public domain
+- **m3** הארווי אלטר במעיל רופא לבן בחדר שבו תורמים או מטופלים שוכבים על כורסאות, ברקע מטושטש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_J._Alter_%281935-_%2828926785543%29.jpg · Wikimedia Commons · קרדיט: NIH History Office from Bethesda · רישיון: Public domain
+- **m4** תקריב של הארווי אלטר מחייך על רקע כחול כהה, בשנת 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvey_Alter_in_2020_%28cropped%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m5** תקריב של הארווי אלטר מחייך בחוץ, על רקע עלווה מטושטשת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_J._Alter_wins_2020_Nobel_Prize_%28cropped%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m6** הארווי אלטר יושב ליד שולחן במשרדו וכותב, ובקיר מאחוריו תעודות ומדליה ממוסגרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_J._Alter_%2850436652118%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m7** הארווי אלטר יושב ליד שולחן עבודה עם עט ומסמכים, ועל הקיר שלטי הוקרה ממוסגרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_J._Alter_%2850437343726%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m8** הארווי אלטר, במסכה, מחזיק את מדליית נובל בטקס ב-NIH ב-8 בדצמבר 2020, לצד שגרירת שוודיה קרין אולופסדוטיר, מול קיר חתני פרס נובל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ceremonial_Presentation_of_Nobel_Medal_to_Dr._Harvey_Alter_%2850730975686%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m9** הארווי אלטר מחזיק את תעודת פרס נובל לצד מנהל ה-NIH פרנסיס קולינס, שניהם במסכות, ב-8 בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ceremonial_Presentation_of_Nobel_Medal_to_Dr._Harvey_Alter_%2850731072442%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m10** הארווי אלטר מחייך ומחזיק את מדליית נובל בתוך קופסתה, ב-NIH ב-8 בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ceremonial_Presentation_of_Nobel_Medal_to_Dr._Harvey_Alter_%2850730246703%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m11** הארווי אלטר צוחק במסיבת עיתונאים ב-NIH ב-5 באוקטובר 2020, יום ההכרזה על הפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850431408773%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m12** אינפוגרפיקה על פרס נובל 2020: מבנה נגיף הצהבת C, ותרומתם של אלטר, האוטון ורייס, ובהם העברת צהבת משרום של מקבלי עירוי לשימפנזים.
+  - מקור: https://commons.wikimedia.org/wiki/File:15_Hegasy_Nobel_Prize_2020_HepC.jpg · Wikimedia Commons · קרדיט: Guido4 · רישיון: CC BY-SA 4.0
+- **m13** הארווי אלטר מחייך במסיבת עיתונאים ב-NIH ב-5 באוקטובר 2020, לאחר הזכייה בפרס נובל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850432102491%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m14** הארווי אלטר מחייך בחוץ ליד עמודים, בתמונה מ-NIH מיום הכרזת פרס נובל, 5 באוקטובר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850432100226%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m21** הארווי אלטר ומנהל ה-NIH פרנסיס קולינס עומדים בין עמודים, ב-5 באוקטובר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850432099971%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m22** הארווי אלטר מדבר ומניע את ידיו בשיחה מול קיר כחול עם סמלי NIH.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850432270357%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m23** הארווי אלטר יושב ליד שולחן ארוך, וליד קולינס שמדבר, במסיבת העיתונאים ב-NIH ב-5 באוקטובר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Harvey_Alter_wins_2020_Nobel_Prize_in_Physiology_or_Medicine_%2850432271457%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+- **m24** תקריב של הארווי אלטר צוחק, 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvey_J_Alter_2020_%28cropped%29.jpg · Wikimedia Commons · קרדיט: NIH/Chiachi Chang · רישיון: Public domain
+- **m25** אחות ועמית מחקר מכינים משתתף למחקר לנטילת דגימת דם, בתוכנית המחקר All of Us של ה-NIH.
+  - מקור: https://commons.wikimedia.org/wiki/File:All_of_Us_Participant_%2848606969578%29.jpg · Wikimedia Commons · קרדיט: NIH Image Gallery from Bethesda, Maryland, USA · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m15** מסיבת העיתונאים של ה-NIH ב-5 באוקטובר 2020 עם הכרזת זכייתו של הארווי אלטר בפרס נובל לרפואה. · https://www.youtube.com/watch?v=OJkl9QVDVds · National Institutes of Health (NIH)
+- **m16** ראיון של אתר פרס נובל מיד לאחר ההכרזה, עם מזכ"ל אסיפת נובל תומאס פרלמן, על נגיף הצהבת C ועל הפרס. · https://www.youtube.com/watch?v=AU_a2oXMnI8 · Nobel Prize
+- **m17** דיווח של סוכנות AP שבו אלטר מגיב על זכייתו בפרס נובל לרפואה. · https://www.youtube.com/watch?v=4KKMvGpQBE8 · Associated Press
+- **m18** דיווח חדשותי של ET Now על הענקת פרס נובל לרפואה לאלטר, האוטון ורייס. · https://www.youtube.com/watch?v=IxDk9DxDwKA · ET Now
+- **m19** הרצאה של אלטר בפרסי גיירדנר הקנדיים, שבה הוא מוצג כחוקר מכובד ב-NIH. · https://www.youtube.com/watch?v=sLJhOy3Ncwg · CanadaGairdnerAwards
+
+## מחלוקות (6)
+
+- כמה ממקרי הצהבת שאחרי עירוי היו צהבת B?
+  - הרקע המדעי של ועדת נובל: הרחקת תורמים חיוביים לצהבת B מנעה רק 20% מהמקרים, ו-80% נראו לא קשורים לצהבת B ‹c12, c13›
+  - אלטר בהרצאתו: ב-1973 התברר שרק 25% מהמקרים קשורים לצהבת B ‹c24›
+- כמה שיבוטים נסרקו עד שנמצא השיבוט של הנגיף?
+  - הרקע המדעי של ועדת נובל: סריקת מיליון מושבות חיידקים הניבה מושבה אחת ‹c35›
+  - אלטר, בהסתייגות שיש גרסאות שונות: לפי ההערכה נסרקו 6 מיליון שיבוטים עד שאחד נמצא חיובי ‹c36›
+- באיזו שנה בודד הנגיף בידי צוות Chiron?
+  - ועדת נובל: המאמר על בידוד השבט פורסם ב-Science ב-1989 ‹c37›
+  - בלוג NIH: ב-1986 הצליחו האוטון ועמיתיו להרכיב שברי DNA שחלקם הכילו את הנגיף ‹c38›
+- כמה מהחולים נמצאו חיוביים לנוגדן של Chiron אחרי העירוי?
+  - אלטר בהרצאתו: כל 15 המקרים המוכחים שלו, שליליים לפני העירוי וחיוביים אחריו ‹c40›
+  - בלוג NIH: 90% מהחולים, שליליים לפני העירוי וחיוביים שבועות אחריו ‹c41›
+- מתי החלה בארה"ב בדיקת תורמי דם לצהבת C?
+  - בלוג NIH: הבדיקה יושמה ארצית ב-1990 ‹c47›
+  - אלטר: ב-NIH החלו ב-1990, והבדיקה נקבעה כחובה לאומית עד 1992 ‹c44›
+  - Ynet: בדיקת מנות הדם לנגיף החלה ב-1992 ‹c48›
+- לאיזה שיעור ירדה צהבת C אחרי בדיקת התורמים ב-1990?
+  - טקסט ההרצאה של אלטר: ל-0.6%, ולאפס עם מבחן רגיש יותר ב-1992 ‹c45›
+  - כיתוב האיור באותה הרצאה: ל-1.1%, ועם מבחן דור שני ב-1992 לא היו מקרים ‹c46›
+
+## מה לא נמצא
+
+- ב-1977 הגיע ל-NIH חולה שאלטר כינה החשוב בקריירה שלו, והוא נרשם למחקר הפרוספקטיבי..
+
+## הערות מהדרך
+
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/print/article/2179615
+- מחלוקת שנרשמה במחקר: The sources disagree on how the Hebrew name is spelled (הרווי/הארווי, הוטון/האוטון).
+- מחלוקת שנרשמה במחקר: The 1989 cloning of the virus was done by Houghton, and the final proof that the virus alone causes the disease came from Rice. Alter's credit is the epidemiological and clinical proof that a transmissible agent causes post-transfusion hepatitis, so the title should not credit him with the whole discovery.
+- מחלוקת שנרשמה במחקר: I did not check the name of the one source I labelled 'duplicate check', which is a copy of the first Nobel page. It can be dropped.
+- מחלוקת שנרשמה במחקר: One search summary mentioned Brooklyn, but the sources I saw say only New York City.

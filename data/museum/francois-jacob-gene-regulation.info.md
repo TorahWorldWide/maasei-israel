@@ -1,0 +1,368 @@
+# דף מידע: פרנסואה ז'קוב גילה עם ז'אק מונו איך התא מדליק ומכבה גנים, וזכה בפרס נובל
+
+`francois-jacob-gene-regulation` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (90)
+
+- **c3** לפי אנציקלופדיה בריטניקה, ז'קוב נולד ב-17 ביוני 1920 בנאנסי ומת ב-19 באפריל 2013 בפריז; הוא ביולוג צרפתי.
+  - ציטוט: „François Jacob, (born June 17, 1920, Nancy, France—died April 19, 2013, Paris), French biologist“
+  - [Encyclopaedia Britannica, François Jacob](https://www.britannica.com/EBchecked/topic/298935/Francois-Jacob) · שורה 18 · confirmed
+- **c1** פרס נובל לפיזיולוגיה או לרפואה לשנת 1965 הוענק במשותף לפרנסואה ז'קוב, לאנדרה לבוף ולז'אק מונו.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1965 was awarded jointly to François Jacob, André Lwoff and Jacques Monod“
+  - [NobelPrize.org, Nobel Prize in Physiology or Medicine 1965](https://www.nobelprize.org/prizes/medicine/1965/summary/) · שורה 13 · confirmed
+- **c4** לפי הכולז' דה פרנס, הוריו של ז'קוב, סימון ז'קוב ותרז פרנק, באו שניהם ממשפחות יהודיות.
+  - ציטוט: „François Jacob was the only son of Simon Jacob and Thérèse Franck, both from Jewish families with strong but surprisingly divergent convictions.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 9 · confirmed
+- **c5** סבו מצד אמו, אלבר פרנק, היה היהודי הראשון שהגיע לדרגת גנרל.
+  - ציטוט: „The first Jew to reach the rank of Lieutenant General“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 10 · confirmed
+- **c9** ביוני 1940, בשנתו השנייה ללימודי הרפואה, עזב ז'קוב את צרפת והצטרף לכוחות צרפת החופשית בלונדון.
+  - ציטוט: „In June 1940, when in his second year of medicine, he left France and joined the Free French Forces in London.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c17** בגלל פציעותיו לא יכול היה ז'קוב לעסוק בכירורגיה, ועבד בתחומים שונים לפני שפנה לביולוגיה.
+  - ציטוט: „He was unable to practise surgery on account of his injuries, and worked in various fields before turning to biology.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 2 · confirmed
+- **c21** ב-1950 הצטרף ז'קוב למכון פסטר תחת ד"ר אנדרה לבוף.
+  - ציטוט: „In 1950, François Jacob joined the Institut Pasteur under Dr. André Lwoff.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 3 · confirmed
+- **c28** ז'קוב, מונו ועמיתיהם במכון פסטר בודדו חיידקי E. coli מוטנטיים שלא אכלו לקטוז בדרכים מעניינות.
+  - ציטוט: „They isolated mutant E. coli that failed to eat lactose in interesting ways.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 15 · confirmed
+- **c32** הגילוי חשף שני סוגי גנים: חלקם מקודדים לחלבונים מבניים וחלקם שולטים בביטוי של הראשונים.
+  - ציטוט: „A dazzling discovery, revealing the existence of two types of gene, some encoding structural proteins such as beta-galactosidase, others controlling the expression of the former.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 15 · confirmed
+- **c40** ז'קוב ומונו קראו למערך גנים מבני-ויסותי מסוג זה אופרון.
+  - ציטוט: „Jacob and Monod named this kind of structural-regulatory gene an operon“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 11 · confirmed
+- **c2** פרנסואה ז'קוב נולד ביוני 1920 בנאנסי שבצרפת, בן יחיד לסימון ז'קוב ולתרז פרנק.
+  - ציטוט: „François Jacob was born in June 1920 in Nancy (France). He was the only son of Simon Jacob and Thérèse Franck.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c74** בין אוניברסיטאות שהעניקו לז'קוב תארי כבוד נמנה מכון ויצמן למדע.
+  - ציטוט: „Mount Sinai Medical Center (New York), Humboldt (Berlin), Brussels, Barcelona, the Weizmann Institute of Science, Rockefeller University (New York)“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 49 · confirmed
+- **c56** ב-1958 החלו ז'קוב ומונו לשתף פעולה.
+  - ציטוט: „In 1958, he began his collaboration with Jacques Monod“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 14 · confirmed
+- **c6** לפי אנציקלופדיית פרויקט העובר, ז'קוב אמר שהפך לאתאיסט אחרי בר המצווה שלו.
+  - ציטוט: „Jacob said that he became an atheist after his bar mitzvah.“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 3 · confirmed
+- **c7** ז'קוב התחיל ללמוד רפואה בפריז מתוך כוונה להיות מנתח.
+  - ציטוט: „he began studying medicine at the Faculty of Paris, with the intention of becoming a surgeon.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c83** אמו של ז'קוב מתה ב-2 ביוני 1940 ממחלת הודג'קין.
+  - ציטוט: „Jacob's departure from France coincided with the death of his mother, who died on 2 June 1940 from Hodgkin's disease.“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 4 · confirmed
+- **c8** תוכניתו להיות מנתח נקטעה ביוני 1940, כשסירב לקבל את כניעת צרפת והצטרף לגנרל דה גול בלונדון.
+  - ציטוט: „His original plan to become a surgeon was interrupted in June 1940 when he refused to accept the French surrender and he joined General de Gaulle in London.“
+  - [Institut Pasteur, press release by Michel Morange, 2013](https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology) · שורה 12 · confirmed
+- **c10** הוא נשלח לאפריקה כקצין רפואה והשתתף בקרבות בפזאן, לוב, טריפוליטניה וטוניסיה, שם נפצע.
+  - ציטוט: „He was sent to Africa as a medical officer and saw action in Fezzan, Libya, Tripolitania and Tunisia, where he was wounded.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c14** לפי נאום הולנד, ב-10 במאי 1943 נפגע גופו של ז'קוב מרסיסי מרגמה בחולות טוניסיה.
+  - ציטוט: „Son corps fut meurtri par des éclats de mortier, le 10 mai 1943.“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 16 · confirmed
+- **c11** באוגוסט 1944 נפצע ז'קוב קשה בנורמנדי, בהיותו בחטיבה המשוריינת השנייה.
+  - ציטוט: „He was posted to the Second Armoured Division, and was severely wounded in Normandy, in August 1944.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c16** ז'קוב סיפר שכל צדו הימני התמלא רסיסי רימון, ותיאר זאת כזמן נורא.
+  - ציטוט: „My entire right side was filled with grenade fragments, he said. It was a dreadful time.“
+  - [NPR, transcript on François Jacob, 2013](https://www.npr.org/transcripts/258147578) · שורה 17 · confirmed
+- **c15** ז'קוב קיבל את ה-Croix de la Libération, העיטור הצבאי הצרפתי הגבוה ביותר של המלחמה, לאחר שהה בבית חולים שבעה חודשים.
+  - ציטוט: „He remained in the hospital for seven months, and was awarded the Croix de la Libération, the highest French military decoration of this war.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 1 · confirmed
+- **c18** אחרי המלחמה עבד ז'קוב במרכז קבאנל, מפעל אבק שריפה לשעבר שהוסב למפעל אנטיביוטיקה.
+  - ציטוט: „He took a position at the Cabanel Center, a former gunpowder factory converted into an antibiotics factory after the war.“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 6 · confirmed
+- **c77** לפי מקורות הנובל, ב-1947 נשא ז'קוב לאישה את הפסנתרנית ליז בלוך, ולהם ארבעה ילדים.
+  - ציטוט: „In 1947 François Jacob married the pianist Lise Bloch. They have four children“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 9 · confirmed
+- **c78** לפי פרויקט העובר, ב-1947 נשא ז'קוב את הפסנתרנית ליזיאן בלוך, ונולדו להם ארבעה ילדים.
+  - ציטוט: „In the same year, Jacob married Lysiane Bloch, a pianist, with whom he would have four children.“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 5 · confirmed
+- **c20** לבוף דחה את ז'קוב שוב ושוב, ולבסוף קיבל אותו למעבדתו.
+  - ציטוט: „André Lwoff's successive refusals did nothing to weaken his resolve. François Jacob insisted, and André Lwoff finally accepted him into his laboratory.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 12 · confirmed
+- **c22** ז'קוב התחיל את דרכו המדעית באיחור והיה כבר בשנות השלושים לחייו כשהצטרף למעבדתו של לבוף.
+  - ציטוט: „Jacob had a late scientific start and was already in his thirties when he joined“
+  - [Northwestern University (Amaral lab), In Memoriam François Jacob](https://amaral.northwestern.edu/blog/Francois-Jacob) · שורה 19 · confirmed
+- **c23** לפי NPR, המעבדה שכנה בעליית גג, הייתה צפופה והציוד בה היה ישן.
+  - ציטוט: „The laboratory was in an attic. It was cramped, and the equipment was old.“
+  - [NPR, transcript on François Jacob, 2013](https://www.npr.org/transcripts/258147578) · שורה 20 · confirmed
+- **c51** לפי נציגי הנובל, ב-1954 החל ז'קוב שיתוף פעולה ארוך ופורה עם אלי וולמן.
+  - ציטוט: „In 1954 he began a long and fruitful collaboration with Elie Wollman“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 4 · confirmed
+- **c52** לפי הכולז' דה פרנס, ב-1953 החל ז'קוב לעבוד עם אלי וולמן.
+  - ציטוט: „In 1953, he began working with Elie Wollman, developing an unusual relationship of trust and friendship.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 13 · confirmed
+- **c53** ז'קוב ווולמן גילו שאפשר להשתמש בקונג'וגציה כדי למפות גנים בחיידקים.
+  - ציטוט: „François Jacob and Elie Wollman discovered that this phenomenon could be used to map genes in bacteria.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 13 · confirmed
+- **c54** בעבודה עם וולמן הראה ז'קוב שפרופאגים משלבים את הגנים שלהם ב-DNA של החיידק המארח.
+  - ציטוט: „Working with Élie Wollman, Jacob demonstrated that prophages actually insert their genes into“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 12 · confirmed
+- **c24** איש לא הציע אז הסבר טוב לשאלה איך גנים בחיידק E. coli או בפרופאגים שלו יכולים להיות שקטים רגע אחד ופעילים ברגע הבא.
+  - ציטוט: „No one at the time had a good explanation for how genes in E. coli or its prophages could be quiet one moment and busy the next.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 14 · confirmed
+- **c25** מדענים רבים הניחו שתאים מייצרים באופן קבוע אספקה יציבה של כל החלבונים שלהם.
+  - ציטוט: „Many scientists had assumed that cells simply churned out a steady supply of all their proteins all the time.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 14 · confirmed
+- **c27** מונו מצא שרק לאחר שהחיידקים אכלו את כל הגלוקוז החלו לייצר ביתא-גלקטוזידאז בכמות ממשית.
+  - ציטוט: „Only after the bacteria had eaten all the glucose did it start to produce beta-galactosidase in earnest.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 13 · confirmed
+- **c29** המוטנטים המוזרים ביותר ייצרו ביתא-גלקטוזידאז ופרמאז כל הזמן, גם כשלא היה לקטוז לעכל.
+  - ציטוט: „Strangest of all the mutants Jacob and Monod discovered were ones that produced beta-galactosidase and permease all the time, regardless of whether there was any lactose to digest.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 16 · confirmed
+- **c30** ניסוי PaJaMo נועד לנתח את תפקידי תוצרי הגנים של מערכת פירוק הלקטוז בחיידק Escherichia coli.
+  - ציטוט: „Its aim was to analyze the respective roles of the gene products of the lactose degradation system of the bacterium Escherichia coli“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 15 · confirmed
+- **c31** תוצאות הניסוי הפכו רעיונות מקובלים והסבירו אינדוקציה אנזימטית במנגנון המבוסס על דיכוי.
+  - ציטוט: „Its results overturned established ideas, explaining enzymatic induction by a mechanism based on repression“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 15 · confirmed
+- **c33** ביום אחד של יולי 1958 התפתל ז'קוב בכיסאו בבית קולנוע בפריז.
+  - ציטוט: „One day in July 1958, François Jacob squirmed in a Paris movie theater.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 7 · confirmed
+- **c36** לפי הכולז' דה פרנס, בסוף יולי 1958 היה ז'קוב בקולנוע כשהבין ששתי מערכות הניסוי שלו, הליזוגניה ומערכת הלקטוז, חלק מאותו מנגנון מולקולרי.
+  - ציטוט: „At the end of July 1958, François Jacob was at the cinema.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 16 · confirmed
+- **c34** לפי נשיונל ג'יאוגרפיק, ז'קוב קלט אז הצצה לאופן שבו גנים פועלים יחד כדי לאפשר חיים.
+  - ציטוט: „He had gotten a glimpse of how genes work together to make life possible.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 10 · confirmed
+- **c37** כשז'קוב ניסה לשרטט את רעיונותיו לאשתו, הוא התאכזב.
+  - ציטוט: „But when François tried to sketch out his ideas for his wife, he was disappointed.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 19 · confirmed
+- **c35** לפי נשיונל ג'יאוגרפיק, הרפרסור הוא חלבון החוסם את ייצור החלבונים מהגנים של ביתא-גלקטוזידאז ושל גנים אחרים הקשורים באכילת לקטוז.
+  - ציטוט: „blocking the production of proteins from the genes for beta-galactosidase and the other genes involved in feeding on lactose.“
+  - [National Geographic, François Jacob 1920-2013](https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013) · שורה 17 · confirmed
+- **c39** כשיש לקטוז בסביבה, חלבון הרפרסור lac מתנתק מהגן והגן מופעל.
+  - ציטוט: „When lactose is present, the lac repressor protein detaches from the gene, and the gene's transcription and translation are activated“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 11 · confirmed
+- **c50** ז'קוב ומונו הציעו גם את קיומו של RNA שליח, העתק חלקי של ה-DNA הנושא מידע גנטי לשאר חלקי התא.
+  - ציטוט: „Jacob and Monod also proposed the existence of an RNA messenger, a partial copy of the gene substance deoxyribonucleic acid (DNA)“
+  - [Encyclopaedia Britannica, François Jacob](https://www.britannica.com/EBchecked/topic/298935/Francois-Jacob) · שורה 21 · confirmed
+- **c47** בפגישה של ז'קוב, ברנר וקריק הסיק קריק שהחומר הלא-יציב X יכול להיות רק RNA.
+  - ציטוט: „At a meeting between François Jacob, Sydney Brenner and Francis Crick, the latter concluded that substance X could only be RNA.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 17 · confirmed
+- **c46** לפי הכולז' דה פרנס, המודל הושלם בערב חג המולד 1960, עשר שנים אחרי שז'קוב הצטרף למעבדתו של לבוף.
+  - ציטוט: „All this molecular orchestration is completed on Christmas Eve 1960, just ten years after François Jacob joined André Lwoff's laboratory.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 17 · confirmed
+- **c41** לפי הכולז' דה פרנס, עבודתם המשותפת, שפורסמה ב-1961, הראתה שפעילות הגנים מכוונת בדיוק לצורכי התא.
+  - ציטוט: „Published in 1961, his work with Jacques Monod established that gene activity is finely tuned to the“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 23 · confirmed
+- **c42** הם הדגימו את קיומם ופעולתם המתואמת של רצפים מווסתים, רפרסורים ו-RNA שליח.
+  - ציטוט: „They demonstrated the existence and coordinated action of regulatory sequences, repressors, and messenger RNA.“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 23 · confirmed
+- **c43** מודל האופרון שינה את ההבנה של הגנום, שלא נתפס עוד כאוסף גנים בלבד אלא כמערכת של תוכניות מוסדרות ומתואמות.
+  - ציטוט: „the genome, which was henceforth no longer viewed as a mere collection of genes, but as a set of regulated and coordinated programs“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 23 · confirmed
+- **c44** לפי קארל צימר, לכל תאי הגוף אותו DNA ובכל זאת הם שונים מאוד זה מזה.
+  - ציטוט: „All your cells in your body have the same DNA in them, and yet they're very different.“
+  - [NPR, transcript on François Jacob, 2013](https://www.npr.org/transcripts/258147578) · שורה 22 · confirmed
+- **c45** לפי צימר, אם אי אפשר להדליק ולכבות גנים, מתים.
+  - ציטוט: „If you can't turn your genes on and off, you're dead.“
+  - [NPR, transcript on François Jacob, 2013](https://www.npr.org/transcripts/258147578) · שורה 22 · confirmed
+- **c48** הגילוי היה פריצת דרך מושגית שלא נחזתה, שבע שנים אחרי פענוח מבנה ה-DNA.
+  - ציטוט: „Seven years after the elucidation of the structure of DNA, this discovery was a real conceptual breakthrough, and one that had not been predicted.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 18 · confirmed
+- **c58** לפי מאמר זיכרון, ז'קוב ומונו היו הראשונים שהציעו מודל כללי להסבר השימוש בגנים וויסותם בסינתזת חלבונים.
+  - ציטוט: „Jacob and Monod were the first to propose a general model that explained how genes are used and regulated during protein synthesis.“
+  - [Northwestern University (Amaral lab), In Memoriam François Jacob](https://amaral.northwestern.edu/blog/Francois-Jacob) · שורה 21 · confirmed
+- **c57** לפי הנשיא הולנד, המודל של ז'קוב ולבוף ומונו היה הפעם הראשונה שבה הוגדר מודל לייצוג גנים.
+  - ציטוט: „Cétait la première fois quun modèle de représentation des gènes était défini.“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 22 · confirmed
+- **c49** לפי מכון פסטר, לפיתוח מודל האופרון הייתה השפעה מרכזית על הביולוגיה כולה.
+  - ציטוט: „The development of the operon model had a major impact on biology as a whole“
+  - [Institut Pasteur, press release by Michel Morange, 2013](https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology) · שורה 15 · confirmed
+- **c73** ב-1962 קיבל ז'קוב את פרס שארל לאופולד מאייר של האקדמיה למדעים.
+  - ציטוט: „1962: Charles Léopold Mayer Prize from the Academy of Sciences“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 37 · confirmed
+- **c79** לפי מקורות הנובל, ב-1964 מונה ז'קוב לפרופסור בקולז' דה פרנס, שם הוקמה עבורו קתדרה לגנטיקה של התא.
+  - ציטוט: „In 1964 he was appointed Professor at the Collège de France, where a chair of Cell Genetics was created for him.“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 3 · confirmed
+- **c62** בדצמבר 1965 הוענק פרס נובל לז'קוב, ללבוף ולמונו.
+  - ציטוט: „In December 1965, the Nobel Prize for Physiology or Medicine was awarded to François Jacob, André Lwoff and Jacques Monod“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 19 · confirmed
+- **c63** לפי הנשיא הולנד, ז'קוב קיבל את פרס נובל ב-1965 בגיל 45.
+  - ציטוט: „Cest avec André LWOFF et Jacques MONOD que François JACOB reçut, en 1965 il avait 45 ans la plus haute de toutes les distinctions“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 22 · confirmed
+- **c72** ז'קוב חבר באקדמיה למדעים של פריז (1977) ובאקדמיה הצרפתית (1996).
+  - ציטוט: „François Jacob is a member of the Académie des Sciences, Paris (1977) and of the Académie Française, Paris (1996).“
+  - [NobelPrize.org, François Jacob – Biographical](https://nobelprize.org/prizes/medicine/1965/jacob/biographical) · שורה 15 · confirmed
+- **c82** לפי מאמר זיכרון בנורת'ווסטרן, ז'קוב קיבל את פרס לואיס תומאס לכתיבה על מדע ב-1996.
+  - ציטוט: „He also received the Lewis Thomas Prize for Writing about Science (1996)“
+  - [Northwestern University (Amaral lab), In Memoriam François Jacob](https://amaral.northwestern.edu/blog/Francois-Jacob) · שורה 25 · confirmed
+- **c76** ב-14 בנובמבר 2012 נחנך במכון פסטר בניין חדש הנושא את שמו של ז'קוב.
+  - ציטוט: „On November 14, 2012, alongside the President of the Republic, he was delighted to be able to inaugurate the new building that bears his name.“
+  - [Institut Pasteur, press release by Michel Morange, 2013](https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology) · שורה 7 · confirmed
+- **c55** ב-1963, יחד עם סידני ברנר, הציע ז'קוב את השערת הרפליקון.
+  - ציטוט: „Together with Sydney Brenner, he proposed the replicon hypothesis in 1963“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 24 · confirmed
+- **c64** בסוף שנות ה-60 עזב ז'קוב את החיידקים לטובת עכברים, ובמעבדתו נחקרו תאי טרטוקרצינומה, אבות תאי הגזע.
+  - ציטוט: „the teratocarcinoma cells studied in his laboratory are the ancestors of the stem cells that are now grown in hundreds of laboratories across the world.“
+  - [Institut Pasteur, press release by Michel Morange, 2013](https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology) · שורה 16 · confirmed
+- **c65** כדי לעבור לחקר התפתחות העובר ויתר ז'קוב על אוסף ענק של מוטנטים של E. coli.
+  - ציטוט: „he gave up his precious collection of hundreds ofEscherichia colibacterial mutants“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 21 · confirmed
+- **c67** המעבר מהקצב המהיר של גנטיקת חיידקים לקצב האיטי של גנטיקת העכבר היה מבחן קשה.
+  - ציטוט: „the change in tempo of the experiments, from the presto of bacterial genetics to the adagio of mouse genetics, was a tough test“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 22 · confirmed
+- **c66** ז'קוב הציע להקים מכון לעכברים; הרעיון התקבל בחום אך הפרויקט לא יצא לפועל.
+  - ציטוט: „François Jacob proposed the creation of a mouse institute, an idea that was warmly welcomed by his fellow biologists. The project never saw the light of day.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 22 · confirmed
+- **c70** ב-1970 פרסם ז'קוב את "ההיגיון של החיים", היסטוריה של התורשה שביססה אותו כהיסטוריון מדע מוביל.
+  - ציטוט: „In 1970, he published La Logique du vivant (The Logic of Life), a history of heredity that immediately established him as a leading historian of science“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · שורה 28 · confirmed
+- **c71** ז'קוב טען שהאבולוציה דומה יותר לטלאי-עבודה (bricolage) מאשר להנדסה.
+  - ציטוט: „Jacob argued that the process of evolution by natural selection is more akin to bricolage (tinkering) than to engineering“
+  - [Embryo Project Encyclopedia, François Jacob (1920-2013)](https://embryo.asu.edu/pages/francois-jacob-1920-2013) · שורה 12 · confirmed
+- **c68** ז'קוב הקדיש את חייו למאבק בגזענות ובשימוש לרעה במידע גנטי.
+  - ציטוט: „his lifelong commitment to combating racism and preventing the misuse of genetic information“
+  - [Institut Pasteur, press release by Michel Morange, 2013](https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology) · שורה 17 · confirmed
+- **c69** לפי הנשיא הולנד, ז'קוב היה חבר במועצה האתית הלאומית ודאג מהסטיות האפשריות של מניפולציות גנטיות.
+  - ציטוט: „Membre du Conseil consultatif national déthique, il salarmait des dérives possibles des manipulations génétiques.“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 23 · confirmed
+- **c59** לפי מאמר זיכרון בנורת'ווסטרן, אומרים לעיתים שמונו היה התאורטיקן הגדול וז'קוב הניסיין המעולה.
+  - ציטוט: „Despite sometimes it has been said that Monod was the great theoretician and Jacob the fantastic experimentalist“
+  - [Northwestern University (Amaral lab), In Memoriam François Jacob](https://amaral.northwestern.edu/blog/Francois-Jacob) · שורה 23 · confirmed
+- **c60** לפי אותו מאמר, פעמים רבות היה זה ז'קוב שצפה את המנגנון, הציע אותו ושכנע את מונו לקבלו.
+  - ציטוט: „Many times it was Jacob who anticipated the mechanism, proposed it and convinced Monod to eventually accept his ideas.“
+  - [Northwestern University (Amaral lab), In Memoriam François Jacob](https://amaral.northwestern.edu/blog/Francois-Jacob) · שורה 23 · confirmed
+- **c61** לפי הכולז' דה פרנס, ז'קוב ומונו התרחקו זה מזה, ואיש מהם לא התלהב מכתביו של האחר.
+  - ציטוט: „The Jacques-François duo grew apart. Each was less than enthusiastic about the other's writings.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 20 · confirmed
+- **c75** לפי הנשיא הולנד, ז'קוב היה אדם גדול ויוצא דופן שנתן לצרפת סיבות רבות להאמין בעצמה.
+  - ציטוט: „François JACOB était un grand homme, un homme exceptionnel qui a donné à notre pays tant de raisons de croire en lui-même.“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 12 · confirmed
+- **c12** לפי נאום הנשיא הולנד, ב-8 באוגוסט 1944 נפצע ז'קוב מעשרות רסיסי רימון.
+  - ציטוט: „Puis un an plus tard, le 8 août 1944, par des dizaines déclats de grenade : il allait en souffrir toute sa vie.“
+  - [Élysée, Déclaration de François Hollande, 24.4.2013](https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013) · שורה 16 · confirmed
+- **c13** לפי הכולז' דה פרנס, ב-1 באוגוסט נחת ז'קוב בחוף יוטה שבנורמנדי, ושמונה ימים לאחר מכן נפצע קשה בהתקפה אווירית.
+  - ציטוט: „On August 1st, he landed on Utah Beach in Normandy. Eight days later, he was seriously wounded in an air attack.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 11 · confirmed
+- **c80** לפי הכולז' דה פרנס, ז'קוב נעשה פרופסור בקולז' דה פרנס חצי שנה לפני פרס הנובל בדצמבר 1965.
+  - ציטוט: „Six months earlier, François Jacob had become Professor of Cell Genetics at the Collège de France.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · שורה 19 · confirmed
+- **c84** לפי אוניברסיטת רוקפלר, ועדת הבחירה של פרס לואיס תומאס בחרה בז'קוב לפרס של שנת 1994.
+  - ציטוט: „He was also a member of the Selection Committee that chose Dr. Jacob for 1994.“
+  - [Rockefeller University, French Nobelist, Author, to Receive 1994 Lewis Thomas Prize](https://www.rockefeller.edu/news/4737-french-nobelist-author-to-receive-1994-lewis-thomas-prize-from-rockefeller-university/) · שורה 5 · confirmed
+- **c85** הוא קיבל גם את פרס לואיס תומאס לכתיבה על מדע.
+  - ציטוט: „with the second Lewis Thomas Prize on Wednesday, May 25.“
+  - [Rockefeller University, French Nobelist, Author, to Receive 1994 Lewis Thomas Prize](https://www.rockefeller.edu/news/4737-french-nobelist-author-to-receive-1994-lewis-thomas-prize-from-rockefeller-university/) · שורה 3 · confirmed
+- **c-aud-20261127-1** אתר פרס נובל ואנציקלופדיה בריטניקה: ב-19 באפריל 2013
+  - ציטוט: „François Jacob died on 19 April 2013.“
+  - [NobelPrize.org, François Jacob – Biographical](https://www.nobelprize.org/prizes/medicine/1965/jacob/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** האקדמיה הצרפתית: ב-20 באפריל 2013 בפריז
+  - ציטוט: „Mort le 20 avril 2013 à Paris.“
+  - [Académie française, François Jacob](https://www.academie-francaise.fr/les-immortels/francois-jacob) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** מסדר השחרור: ב-20 באפריל 2013 בפריז
+  - ציטוט: „François Jacob est décédé le 20 avril 2013 à Paris“
+  - [Ordre de la Libération, François Jacob](https://www.ordredelaliberation.fr/fr/compagnons/francois-jacob) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ז'קוב ומונו קראו אופרון לקבוצה כזו של גנים מבניים סמוכים, שוויסותם נשלט על ידי אופרטור משותף.
+  - ציטוט: „a cluster of adjacent structural genes whose regulation is controlled by a common operator“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ז'קוב ומונו קראו אופרון לקבוצת גנים שהוויסות שלה נשלט כך יחד, וב-1965 זכו בפרס נובל יחד עם אנדרה לבוף.
+  - ציטוט: „a cluster of adjacent structural genes whose regulation is controlled by a common operator“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** האופרון: קבוצת גנים שמופעלים ומכובים יחד
+  - ציטוט: „a cluster of adjacent structural genes whose regulation is controlled by a common operator“
+  - [Collège de France, François Jacob biography](https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** מקורות הנובל: שבעה חודשים
+  - ציטוט: „He remained in the hospital for seven months“
+  - [NobelPrize.org, François Jacob – Biographical](https://www.nobelprize.org/prizes/medicine/1965/jacob/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** הכולז' דה פרנס: שישה חודשים בבית החולים ואל-דה-גראס, ומאוחר יותר אושפז שוב
+  - ציטוט: „François Jacob remained there for six months, and was later hospitalized again.“
+  - [Collège de France, Tribute to François Jacob, 2013](https://college-de-france.fr/en/news/tribute-to-francois-jacob) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** מסדר השחרור: יצא מבית החולים ואל-דה-גראס ב-30 בינואר 1945, אחרי שישה חודשי טיפול
+  - ציטוט: „Sorti de l'hôpital du Val-de-Grâce le 30 janvier 1945 après six mois de soins“
+  - [Ordre de la Libération, François Jacob](https://www.ordredelaliberation.fr/fr/compagnons/francois-jacob) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Encyclopaedia Britannica, François Jacob · reference · https://www.britannica.com/EBchecked/topic/298935/Francois-Jacob · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** NobelPrize.org, Nobel Prize in Physiology or Medicine 1965 · official · https://www.nobelprize.org/prizes/medicine/1965/summary/
+- **src3** Collège de France, Tribute to François Jacob, 2013 · organisation · https://college-de-france.fr/en/news/tribute-to-francois-jacob
+- **src4** NobelPrize.org, François Jacob – Biographical · official · https://nobelprize.org/prizes/medicine/1965/jacob/biographical
+- **src5** National Geographic, François Jacob 1920-2013 · press · https://www.nationalgeographic.com/science/article/i-think-ive-just-thought-up-something-important-francois-jacob-1920-2013
+- **src6** Embryo Project Encyclopedia, François Jacob (1920-2013) · reference · https://embryo.asu.edu/pages/francois-jacob-1920-2013
+- **src7** Collège de France, François Jacob biography · official · https://www.college-de-france.fr/en/chair/francois-jacob-cell-genetics-statutory-chair/biography
+- **src8** Institut Pasteur, press release by Michel Morange, 2013 · organisation · https://www.pasteur.fr/en/loss-francois-jacob-prominent-name-molecular-biology
+- **src9** Élysée, Déclaration de François Hollande, 24.4.2013 · official · https://www.elysee.fr/francois-hollande/2013/04/24/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-a-m-francois-jacob-resistant-et-chercheur-francais-a-paris-le-24-avril-2013
+- **src10** NPR, transcript on François Jacob, 2013 · press · https://www.npr.org/transcripts/258147578
+- **src11** Northwestern University (Amaral lab), In Memoriam François Jacob · press · https://amaral.northwestern.edu/blog/Francois-Jacob
+- **src13** Rockefeller University, French Nobelist, Author, to Receive 1994 Lewis Thomas Prize · organisation · https://www.rockefeller.edu/news/4737-french-nobelist-author-to-receive-1994-lewis-thomas-prize-from-rockefeller-university/
+- **src9001** NobelPrize.org, François Jacob – Biographical · official · https://www.nobelprize.org/prizes/medicine/1965/jacob/biographical/
+- **src9002** Académie française, François Jacob · official · https://www.academie-francaise.fr/les-immortels/francois-jacob
+- **src9003** Ordre de la Libération, François Jacob · official · https://www.ordredelaliberation.fr/fr/compagnons/francois-jacob
+
+## תמונות (12)
+
+- **m1** קבר משפחתי מגרניט בבית קברות, ועליו הכיתוב "Famille Auguste Jacob"; לפי תיאור Commons זהו קברו של פרנסואה ז'קוב בבית הקברות מונפרנס בפריז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tombe_de_Fran%C3%A7ois_Jacob_%281920%E2%80%932013%29_1.jpg · Wikimedia Commons · קרדיט: Antoine Rex · רישיון: CC0
+- **m2** מבט מלפנים על מצבת גרניט שעליה כתוב "Famille Auguste Jacob"; לפי תיאור Commons זהו קברו של פרנסואה ז'קוב בבית הקברות מונפרנס בפריז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tombe_de_Fran%C3%A7ois_Jacob_%281920%E2%80%932013%29_3.jpg · Wikimedia Commons · קרדיט: Antoine Rex · רישיון: CC0
+- **m3** תצלום שחור-לבן של גבר בחולצה מפוספסת ועניבה, מביט הצידה, ובאחורה ציוד מעבדה; לפי תיאור Commons זהו ז'אק מונו, 1971.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacques_Monod_1971.jpg · Wikimedia Commons · קרדיט: Farabola · רישיון: Public domain
+- **m9** ארבעה גברים צוחקים עם כוסות ביד בכנס בקולד ספרינג הארבור; לפי הארכיון, ביניהם ברנאר דוז'ון ופרנסואה ז'קוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bernard_Dujon_and_Fran%C3%A7ois_Jacob.jpg · Wikimedia Commons · קרדיט: Mithrandir~frwiki · רישיון: CC BY-SA 4.0
+- **m10** קבר משפחת מונוֹ בבית הקברות גראן ז'אס בקאן, ועליו שמו של ז'אק מונו (1910–1976).
+  - מקור: https://commons.wikimedia.org/wiki/File:Cannes_2008-05-25_038.JPG · Wikimedia Commons · קרדיט: Dadamax · רישיון: CC BY-SA 3.0
+- **m11** שלט רחוב ברן: "Square Jacques Monod, רופא, ביולוג, פרס נובל (1910–1976)".
+  - מקור: https://commons.wikimedia.org/wiki/File:Square_Jacques_Monod%2C_Rennes%2C_2019.jpg · Wikimedia Commons · קרדיט: Envel Le Hir · רישיון: CC BY-SA 4.0
+- **m12** תרשים של אופרון הלק ואלמנטי הבקרה שלו: גנים, רפרסור וגלוקוז ולקטוז בסביבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lac_operon-2010-21-01.png · Wikimedia Commons · קרדיט: Lac_operon.png: G3pro derivative work: Tereseik (talk) · רישיון: CC BY 2.0
+- **m13** תרשים גרמני של מודל האופרון של ז'קוב ומונו, על דוגמת אופרון הלק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lac-operon.jpg · Wikimedia Commons · קרדיט: Thomas Bremer · רישיון: Public domain
+- **m14** מבנה מוסבר של דימר הרפרסור LacI הקשור ל-DNA של האופרטור.
+  - מקור: https://commons.wikimedia.org/wiki/File:LacI_Dimer_Structure_Annotated.png · Wikimedia Commons · קרדיט: The original uploader was SocratesJedi at English Wikipedia. · רישיון: CC BY-SA 3.0
+- **m15** מודל מולקולרי של הרפרסור של הלק קשור ל-DNA של האופרטור.
+  - מקור: https://commons.wikimedia.org/wiki/File:LacIOperatorComplex.png · Wikimedia Commons · קרדיט: Fdardel · רישיון: CC BY-SA 3.0
+- **m16** תקרה מצוירת במבואה של הקולז' דה פרנס בפריז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_de_France_2007-05-07.jpg · Wikimedia Commons · קרדיט: Marilane Borges · רישיון: CC BY 2.0
+- **m17** אמפיתיאטרון הרצאות בקולז' דה פרנס בפריז, בתצלום ישן שבו הרצה ברתלו.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_amphitheatre_where_Berthelot_lectured_Wellcome_M0018755.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m4** פרנסואה ז'קוב מספר בראיון מסדרת Web of Stories על מודל האופרון. · https://www.youtube.com/watch?v=iQjWL93g__w · Web of Stories - Life Stories of Remarkable People
+- **m5** פרנסואה ז'קוב מספר בראיון מסדרת Web of Stories על הגילוי שזיכה אותו בפרס נובל. · https://www.youtube.com/watch?v=a4GdPYIb8k0 · YouTube
+- **m6** ראיון רשמי עם פרנסואה ז'קוב, זוכה פרס נובל לפיזיולוגיה או לרפואה לשנת 1965. · https://www.youtube.com/watch?v=UCSNPCgZULc · YouTube
+- **m7** סרטון חדשותי של British Pathé משנת 1965 על שלושת הצרפתים זוכי פרס נובל, עם צילומים של מכון פסטר בפריז. · https://www.youtube.com/watch?v=zdEl3p9sbxQ · British Pathé
+- **m8** פרנסואה ז'קוב מספר בראיון מסדרת Web of Stories על קבלת פרס נובל. · https://www.youtube.com/watch?v=qAe3k1y7AlQ · YouTube
+
+## מחלוקות (6)
+
+- מתי בדיוק נפצע ז'קוב קשה בנורמנדי?
+  - נאום הנשיא הולנד: ב-8 באוגוסט 1944, מעשרות רסיסי רימון ‹c12›
+  - הכולז' דה פרנס: הוא נחת בחוף יוטה ב-1 באוגוסט, ונפצע קשה בהתקפה אווירית שמונה ימים אחר כך ‹c13›
+- מה שמה של אשתו?
+  - מקורות הנובל: הפסנתרנית ליז בלוך ‹c77›
+  - פרויקט העובר: הפסנתרנית ליזיאן בלוך ‹c78›
+- מתי התחיל שיתוף הפעולה עם אלי וולמן?
+  - נציגי הנובל: ב-1954 ‹c51›
+  - הכולז' דה פרנס: ב-1953 ‹c52›
+- מתי מונה ז'קוב לפרופסור בקולז' דה פרנס?
+  - מקורות הנובל: ב-1964 ‹c79›
+  - הכולז' דה פרנס: חצי שנה לפני פרס הנובל בדצמבר 1965 ‹c80›
+- באיזה תאריך מת ז'קוב?
+  - אתר פרס נובל ואנציקלופדיה בריטניקה: ב-19 באפריל 2013 ‹c-aud-20261127-1›
+  - האקדמיה הצרפתית: ב-20 באפריל 2013 בפריז ‹c-aud-20261127-2›
+  - מסדר השחרור: ב-20 באפריל 2013 בפריז ‹c-aud-20261127-3›
+- כמה זמן שהה ז'קוב בבית החולים אחרי שנפצע באוגוסט 1944?
+  - מקורות הנובל: שבעה חודשים ‹c-aud-20261127-7›
+  - הכולז' דה פרנס: שישה חודשים בבית החולים ואל-דה-גראס, ומאוחר יותר אושפז שוב ‹c-aud-20261127-8›
+  - מסדר השחרור: יצא מבית החולים ואל-דה-גראס ב-30 בינואר 1945, אחרי שישה חודשי טיפול ‹c-aud-20261127-9›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d6 יושבה (settle 24.11): באיזו שנה קיבל ז'קוב את פרס לואיס תומאס? · https://www.rockefeller.edu/news/4737-french-nobelist-author-to-receive-1994-lewis-thomas-prize-from-rockefeller-university/
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://nobelprize.org/prizes/medicine/1965/monod/documentary
+- מחלוקת שנרשמה במחקר: תאריך מותו: רוב המקורות 19.4.2013, ביוגרפיית Collège de France מציינת 20.4.2013
+- מחלוקת שנרשמה במחקר: ז'קוב מתואר כביולוג ולא כגנטיקאי במקורות רבים, אף שעבודתו גנטית
+- מחלוקת שנרשמה במחקר: הפרס חולק בין שלושה: ז'קוב, מונו ולוף, והגילוי עצמו הוא של ז'קוב ומונו

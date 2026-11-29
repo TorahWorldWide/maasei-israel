@@ -1,0 +1,328 @@
+# דף מידע: ארבעה צעירים ישראלים בנו את ICQ, תוכנת המסרים המיידיים, ומכרו אותה ל-AOL
+
+`icq-mirabilis-instant-messaging` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c13** משתמש ICQ יכול בכל רגע לדעת אם חבריו האמיתיים או הווירטואליים מחוברים לרשת ופנויים לשיחה.
+  - ציטוט: „The ICQ user is enabled, at any given moment, to know whether his real or virtual friends are presently linked up to the Web and free for a chat.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 14 · confirmed
+- **c51** אנציקלופדיה בריטניקה כותבת ש-ICQ נוצרה ב-1996 על ידי מירביליס, חברת תוכנה ישראלית, שנרכשה ב-1998 על ידי AOL.
+  - ציטוט: „ICQ was created in 1996 by Mirabilis, an Israeli software company, which was acquired in 1998 by America Online, Inc. (AOL).“
+  - [Encyclopaedia Britannica, ICQ](https://www.britannica.com/technology/ICQ) · שורה 9 · confirmed
+- **c5** מירביליס הוקמה באמצע 1996 על ידי ארבעה שותפים: ספי ויגיזר (25), יאיר גולדפינגר (26), אריק ורדי (27) ועמנואל עמיר (24).
+  - ציטוט: „Mirabilis was founded in mid-1996 by four partners - Sefi Vigiser, 25, Yair Goldfinger, 26, Arik Vardi, 27 and Amnon Amir, 24, who did not stay to work in the company.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 11 · confirmed
+- **c14** מירביליס הוקמה באמצע 1996 על ידי ארבעה שותפים ישראלים והייתה הראשונה שהוציאה לשוק מוצר כזה.
+  - ציטוט: „Mirabilis, founded in mid-1996 by four Israeli partners, was the first to put such a product on the market.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 16 · confirmed
+- **c38** לפי JTA, למירביליס היו 70 עובדים ואין לה הכנסות כי התוכנה מופצת בחינם באינטרנט.
+  - ציטוט: „Today, Mirabilis has 70 employees but no revenues since the program is distributed for free on the Internet.“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 6 · confirmed
+- **c12** ויגיזר סיפר שהחברה לא משקיעה בשיווק, אין לה אנשי מכירות, היא לא משתתפת בתערוכות ואין לה פעילות יחסי ציבור.
+  - ציטוט: „we do not invest in marketing, we have no sales personnel, we do not take part in exhibitions, and we have no public relations activities“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 5 · confirmed
+- **c10** גלובס כתב בפברואר 1998 שמירביליס הופצה לשמונה מיליון משתמשים ברחבי העולם, ושמספרם גדל בכ-20% בחודש.
+  - ציטוט: „has already managed to distribute its ICQ (I Seek You) software to eight million users world-wide, with the number increasing at a rate of 20% per month.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 6 · confirmed
+- **c1** גלובס דיווח ב-9 ביוני 1998 ש-AOL הודיעה על השלמת רכישת חברת האינטרנט הישראלית מירביליס בסכום שעשוי להגיע ל-407 מיליון דולר.
+  - ציטוט: „announced this morning the completion of its acquisition of Israeli Internet company, Mirabilis, at a sum which may reach $407 million“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 7 · confirmed
+- **c36** JTA דיווחה שהרכישה היא הרכישה הזרה הגדולה ביותר אי פעם של חברת תוכנה ישראלית, וש-AOL הודיעה שתרכוש את מירביליס.
+  - ציטוט: „In the biggest-ever foreign acquisition of an Israeli software company, America Online announced this week that it would purchase Mirabilis“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 3 · confirmed
+- **c52** לפי בריטניקה, ICQ הגיעה לשיא פופולריות ב-2001 עם כ-100 מיליון משתמשים.
+  - ציטוט: „ICQ had its peak popularity in 2001, when it had about 100 million users.“
+  - [Encyclopaedia Britannica, ICQ](https://www.britannica.com/technology/ICQ) · שורה 12 · confirmed
+- **c41** ארבעה צעירים שנהגו להיפגש למשחקי פינג פונג בבית של עמיר נעו סביב רעיון לפרויקט משותף: יאיר גולדפינגר, ספי ויגיזר, עמנואל עמיר ואריק ורדי.
+  - ציטוט: „Yair Goldfinger, Sefi Vigiser, Amnon Amir, and Arik Vardi - four young geeks who used to meet for ping pong games in Amir’s house“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 70 · confirmed
+- **c67** לפי ComputerBase, ארבעת היזמים הצעירים היו אז מובטלים ושאפו למצוא מוצא מהמצב.
+  - ציטוט: „denn die vier Jungunternehmer waren zu diesem Zeitpunkt allesamt arbeitslos und suchten einen Ausweg aus dieser Miesere.“
+  - [ComputerBase, ICQ retro, 6.2020](https://www.computerbase.de/2020-06/icq-messenger-retro-bericht/) · שורה 29 · confirmed
+- **c30** לפי גלובס, לפני ICQ רוב המשתמשים היו תלויים בשרת IRC עם מערכת צ'אט לא יציבה.
+  - ציטוט: „in the days before ICQ, most users were subject to the IRC server, with its on-and-off chat system.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 43 · confirmed
+- **c42** הרעיון המקורי שנבחר היה חיבור רשתות זימוניות לאינטרנט.
+  - ציטוט: „they chose what seemed like a breakthrough idea: connecting pager (or beeper) networks to the Internet.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 72 · confirmed
+- **c17** ארבעת המייסדים הם ספי ויגיזר (25), אריק ורדי (27), יאיר גולדפינגר (26) ועמנואל עמיר (24).
+  - ציטוט: „The four founders of Mirabilis are Sefi Vigiser (25), Arik Vardi (27), Yair Goldfinger (26) and Amnon Amir (24).“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 20 · confirmed
+- **c37** לפי JTA, יוסי ורדי והמתכנתים הקימו את החברה עם השקעה של 3.2 מיליון דולר כמעט שנתיים לפני כן.
+  - ציטוט: „founded the company with an investment of $3.2 million nearly two years ago“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 5 · confirmed
+- **c43** לפי ספר שמובא בכלכליסט, בניסיון לפתור את בעיית הזימוניות הם המציאו את תוכנת המסרים המיידיים הראשונה בעולם.
+  - ציטוט: „they came up with the world’s first instant messaging software that laid the grounds for future social networks“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 73 · confirmed
+- **c21** ויגיזר סיפר ששלב ה"צוללת" של החברה התחיל בסאניווייל, קליפורניה, שם ישבו סביב השעון בחדר קטן ועבדו על התוכנה.
+  - ציטוט: „There, in Sunnyvale, California, the company’s ‘submarine’ stage started.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 28 · confirmed
+- **c19** לפי ויגיזר, תוך ארבעה חודשים של עבודה בחשאי כמעט במחתרת היה בידי הצוות מוצר עובד.
+  - ציטוט: „In four months of working in secret, in almost underground conditions, we had a working product.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 24 · confirmed
+- **c4** מירביליס, שהוקמה לפני פחות משנתיים, מפתחת את תוכנית התקשורת ICQ שמאפשרת העברת הודעות מהירה בין גולשים.
+  - ציטוט: „Mirabilis, founded less than two years ago, develops the ICQ communications program, which performs rapid messaging between Internet surfers.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 9 · confirmed
+- **c39** לפי ורדי, ICQ הורדה על ידי כמעט 13 מיליון איש מאז השקתה בנובמבר 1996, בלי שהחברה הוציאה כסף על פרסום או יחסי ציבור.
+  - ציטוט: „ICQ has been downloaded by nearly 13 million people since its launch in November 1996“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 8 · confirmed
+- **c11** מירביליס הייתה הראשונה שהציגה שיטת הפצה שכונתה "מפה לעכבר", שמאפשרת למשתמשים להפיץ את התוכנה מתוכה בלחיצת כפתור.
+  - ציטוט: „enabling the users to propagate the program from within itself with the click of a button“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 7 · confirmed
+- **c45** לפי הספר, זמן קצר אחרי ההשקה ובכמעט בלי שיווק או יחסי ציבור צברה ICQ כמעט חצי מיליון משתמשים.
+  - ציטוט: „Thus, shortly after it was launched and with almost no marketing or PR efforts, ICQ acquired nearly half a million users.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 83 · confirmed
+- **c15** עד שהופיע המתחרה הראשון, כשישה חודשים אחרי, כבר היו לחברה 850 אלף משתמשים שיצרו מסה קריטית.
+  - ציטוט: „By that time, the company already had 850,000 users, forming a critical mass“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 16 · confirmed
+- **c22** ICQ הייתה במשך שלושה חודשים במקום הראשון במספר ההורדות, עם 240 אלף הורדות בשבוע.
+  - ציטוט: „The current figure is 240,000 downloads a week.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 30 · confirmed
+- **c23** לפי מירביליס, 1.3 מיליון איש משתמשים בתוכנה מדי יום.
+  - ציטוט: „Mirabilis can tell you of the 1.3 million people using the software daily.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 32 · confirmed
+- **c24** בשעות השיא התשתית של מירביליס משרתת 370 אלף משתמשים בו-זמנית.
+  - ציטוט: „At peak hours, the Mirabilis communications infrastructure accommodates 370,000 simultaneous users.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 33 · confirmed
+- **c25** בפברואר 1998 העסיקה מירביליס שישים עובדים, שישה מהם בארצות הברית בתמיכה, והשאר בישראל.
+  - ציטוט: „Mirabilis presently has a payroll of sixty. Six employees in the United States are engaged primarily in support“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 35 · confirmed
+- **c16** נכון לפברואר 1998 החברה עדיין לא הניבה הכנסות, והכיוון העיקרי להכנסות לא היה ברור.
+  - ציטוט: „The company, however, is still not generating income. The potential is there“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 17 · confirmed
+- **c26** ויגיזר אמר שהוא רוצה לראות בעוד שנתיים את התוכנית הופכת לתקן עם 40 מיליון משתמשים ברחבי העולם.
+  - ציטוט: „In two years time, I would like to see this program become standard, with 40 million users world-wide.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 39 · confirmed
+- **c2** לפי גלובס, הרכישה כללה תשלום מיידי של 287 מיליון דולר ועוד 127 מיליון דולר שתלויים בביצועי החברה.
+  - ציטוט: „The purchase is comprised of an immediate payment of $287 million, and $127 million based on company performance.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 6 · confirmed
+- **c3** לפי גלובס, AOL תשלם 287 מיליון דולר במזומן עבור הבעלות המלאה על מירביליס, ועוד 120 מיליון דולר נוספים.
+  - ציטוט: „AOL will pay $287 million in cash for full ownership rights of Mirabilis. It was also determined that AOL will pay an additional $120 million.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 8 · confirmed
+- **c40** לפי אנליסטים ישראליים, AOL יכלה להשתמש באתרי ICQ כקרש קפיצה למכירת פרסומות והצעת שירותים חדשים.
+  - ציטוט: „enabling AOL to use ICQ Web sites as a springboard for selling advertisements and offering new services“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 7 · confirmed
+- **c32** לפי גלובס, האנליסטית מרי מיקר ממורגן סטנלי קבעה ש-ICQ שווה יותר מרוב חברות האינטרנט האחרות בעולם.
+  - ציטוט: „Morgan Stanley director Mary Meeker, the world's most important Internet analyst determined that ICQ was worth more than most of the other Internet companies throughout the world.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 47 · confirmed
+- **c8** לפי גלובס, בין בעלי המניות במירביליס היו גם משקיעים פרטיים ישראלים מוכרים, ובהם מיכאל ובנימין ז'סלסון שכל אחד מהם מחזיק במניות בשווי 7.5 מיליון דולר.
+  - ציטוט: „The most prominent are Michael and Binjamin Jesselson, each holding shares valued at $7.5 million;“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 13 · confirmed
+- **c9** מנכ"ל החברה ספי ויגיזר ציין שקבוצת המייסדים תמשיך לעמוד בראש פיתוח הדורות הבאים של ICQ.
+  - ציטוט: „Vigiser also noted that the company’s founding group will continue to head the development of future generations of ICQ.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 10 · confirmed
+- **c47** לפי הספר, זה היה האקזיט הישראלי הראשון, והוא הפך את המונח "אקזיט" למילה עברית לגיטימית.
+  - ציטוט: „That was the first Israeli exit and it even turned the very term“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 88 · confirmed
+- **c27** גלובס כתב ב-1999 שהעסקה היא עסקת ההיי-טק הזכורה ביותר בקרב רוב הישראלים, והיא זו שהביאה לישראל הכי הרבה יחסי ציבור.
+  - ציטוט: „it is the most highly recalled high-tech deal by the majority of Israelis. It was also the deal that brought the most public relations to Israel.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 40 · confirmed
+- **c28** לפי גלובס, החברה הפכה לסמל של ההיי-טק הישראלי, בישראל ומעבר לים.
+  - ציטוט: „The company has become the emblem for Israeli high-tech, both in Israel and overseas.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 41 · confirmed
+- **c31** גלובס כתב שפריחת הסטארט-אפים בישראל קשורה קשר הדוק למירביליס.
+  - ציטוט: „The flourishing of start-ups in Israel is also closely linked to Mirabilis.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 45 · confirmed
+- **c35** גלובס כתב שיש לזכור אותם בעיקר כמי שהביסו את מיקרוסופט.
+  - ציטוט: „This is how they should mainly be remembered - the guys who beat Microsoft.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 49 · confirmed
+- **c48** לפי הספר, בבעלות AOL הגיעה ICQ לכ-100 מיליון משתמשים רשומים בשיאה ב-2001.
+  - ציטוט: „had some 100 million registered users at its peak in 2001.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 91 · confirmed
+- **c49** לפי הספר, ב-2010 מכרה AOL את ICQ ל-DST הרוסית ב-187 מיליון דולר בלבד, ומרכז הפיתוח הישראלי נסגר ב-2012.
+  - ציטוט: „In 2010, AOL sold ICQ to Russia’s DST for only $187 million, and the Israeli development center was closed in 2012.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 91 · confirmed
+- **c50** כלכליסט דיווח במאי 2024 שלאחר 28 שנות פעילות פלטפורמת ICQ תיסגר בעוד חודש.
+  - ציטוט: „In a month, after 28 years of activity, the ICQ messaging platform will be shut down.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 62 · confirmed
+- **c18** אביו של אריק, ד"ר יוסי ורדי, הצטרף לקבוצה זמן קצר אחרי הקמתה וטיפל בהיבטים העסקיים והאסטרטגיה של החברה.
+  - ציטוט: „The founding group was joined in short order by Arik’s father, Dr. Yossi Vardi, who handles the company’s business aspects and strategy.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · שורה 21 · confirmed
+- **c61** לפי העיתון, יוסי ורדי היה המנכ"ל הראשון של מירביליס.
+  - ציטוט: „Yossi Vardi war auch erster Geschäftsführer von Mirabilis“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · שורה 10 · confirmed
+- **c62** לפי העיתון, יוסי ורדי השקיע מכיסו כמה מאות אלפי דולרים בחברה.
+  - ציטוט: „einige Hunderttausend Dollar aus eigener Tasche in die Firma gesteckt“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · שורה 10 · confirmed
+- **c29** גלובס תיאר חבורה של צעירים בראשות דמות אב בעלת מוח עסקי מוצלח, שנקלעה למצב מקרי, חופשה במדבר סיני, וכבשה את העולם.
+  - ציטוט: „falling upon an accidental situation (in this case, a holiday in the Sinai desert), and conquering the world.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 42 · confirmed
+- **c57** לפי BasicThinking, יאיר גולדפינגר הוא מייסד שותף ומנכ"ל של AppCard, פלטפורמה לנאמנות לקוחות.
+  - ציטוט: „Yair Goldfinger ist der Mitbegründer und CEO von AppCard, einer Plattform für Kundenbindung.“
+  - [BasicThinking, מה עושים מייסדי ICQ, 3.12.2023](https://www.basicthinking.de/blog/2023/12/03/was-machen-die-gruender-von-icq) · שורה 16 · confirmed
+- **c33** גלובס ביקר שכ-ICQ קבעה מגמה עולמית של חברות ללא מודל עסקי, שמטרתן הייתה לבנות מאגר של שמות וכתובות דוא"ל.
+  - ציטוט: „ICQ set a world trend of companies with no business model.“
+  - [Globes, כתבה על מירביליס](https://en.globes.co.il/en/article-380715) · שורה 47 · confirmed
+- **c69** ComputerBase ציין ש-ICQ זכתה לביקורת כאדוור: היא נטתה לשנות דפי בית ומנועי חיפוש ולהתקין תוספי דפדפן ללא הסכמת המשתמש.
+  - ציטוט: „da das Programm dazu neigte, ganz ohne Einwilligung des Anwenders, Startseiten und Suchmaschinen zu manipulieren und ungefragt Browser-Erweiterungen zu installieren.“
+  - [ComputerBase, ICQ retro, 6.2020](https://www.computerbase.de/2020-06/icq-messenger-retro-bericht/) · שורה 18 · confirmed
+- **c58** לפי BasicThinking, ב-2023 חשף מחקר של המגזין הברזילאי Núcleo Jornalismo שבגלל כללי פיקוח רופפים שימשה ICQ להפצת פורנוגרפיית ילדים.
+  - ציטוט: „Eine Untersuchung des brasilianischen Nachrichtenmagazins Núcleo Jornalismo ergab 2023 jedoch, dass ICQ aufgrund lascher Moderationsrichtlinien zum freien Austausch von Kinderpornografie genutzt wurde.“
+  - [BasicThinking, מה עושים מייסדי ICQ, 3.12.2023](https://www.basicthinking.de/blog/2023/12/03/was-machen-die-gruender-von-icq) · שורה 22 · confirmed
+- **c64** לפי העיתון, נטען לעיתים קרובות שמכירת חברות היי-טק לחו"ל חונקת את התפתחות החברות הגדולות בישראל.
+  - ציטוט: „Nur würde so die Entwicklung von großen Unternehmen im eigenen Land abgewürgt, heißt es oft.“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · שורה 10 · confirmed
+- **c65** יוסי ורדי השיב בגלובס שחברות גדולות כאלה כבר קיימות בישראל, ושמותיהן אינטל ישראל, מיקרוסופט ישראל וסיסקו ישראל.
+  - ציטוט: „Die gibt es doch längst. Nur heißen sie Intel Israel, Microsoft Israel und Cisco Israel.“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · שורה 10 · confirmed
+- **c44** לפי הספר, הארבעה ננעלו במרתף ל-18 חודשי פיתוח אינטנסיביים ויצאו עם ICQ.
+  - ציטוט: „locked themselves up in a basement for 18 hectic development months, and emerged with ICQ.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 78 · confirmed
+- **c60** לפי Jüdische Allgemeine, ארבעת הסטודנטים מתל אביב השיקו את ICQ בנובמבר 1996 לאחר כשלוש שנות פיתוח.
+  - ציטוט: „Yair Goldfinger, Arik Vardi sowie Sefi Vigiser und Amnon Amir, vier Studenten aus Tel Aviv, im November 1996 nach rund drei Jahren Entwicklungsarbeit mit ICQ an den Start gingen“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · שורה 9 · confirmed
+- **c46** לפי הספר, ביוני 1998 נחתם חוזה למכירת מירביליס ל-AOL תמורת 287 מיליון דולר במזומן ועוד 120 מיליון דולר שתלויים בעמידה ביעדים.
+  - ציטוט: „In June 1998, a contract was signed according to which Mirabilis was sold to AOL for $287 million in cash and another $120 million were contingent on meeting the business goals.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 87 · confirmed
+- **c6** לפי גלובס, כל אחד מארבעת בעלי המניות העיקריים יקבל סביב 90 מיליון דולר.
+  - ציטוט: „Each of the four main shareholders will receive around $90 million.“
+  - [Globes, מכירת מירביליס ל-AOL, 1998](https://en.globes.co.il/en/article-352280) · שורה 12 · confirmed
+- **c7** לפי JTA, כל אחד מארבעת המייסדים העיקריים יקבל כ-60 מיליון דולר מתוך 287 המיליון.
+  - ציטוט: „each of the four principle founders will receive approximately $60 million of the $287 million price.“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · שורה 5 · confirmed
+- **c77** לפי כלכליסט, בכל מקרה בני הצוות היו צעירים שהפכו לשווים יותר מ-100 מיליון דולר כל אחד.
+  - ציטוט: „It was hard to believe that those young men, all in their early 20’s, were suddenly worth more than $100 million each.“
+  - [Calcalist CTech](https://calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 88 · confirmed
+- **c68** ComputerBase כתב שבתקופת העסקה כבר היו ל-ICQ יותר מ-100 מיליון משתמשים בעולם.
+  - ציטוט: „Zu diesem Zeitpunkt hatte des Instant Messenger bereits eine weltweite Nutzerschaft von deutlich mehr als 100 Millionen Anwendern“
+  - [ComputerBase, ICQ retro, 6.2020](https://www.computerbase.de/2020-06/icq-messenger-retro-bericht/) · שורה 41 · confirmed
+- **c56** לפי BasicThinking, בשנת 2000 מנתה השירות יותר מ-100 מיליון משתמשים והיה מוביל שוק.
+  - ציטוט: „Im Jahr 2000 zählte der Dienst mehr als 100 Millionen User und war Marktführer.“
+  - [BasicThinking, מה עושים מייסדי ICQ, 3.12.2023](https://www.basicthinking.de/blog/2023/12/03/was-machen-die-gruender-von-icq) · שורה 13 · confirmed
+- **c78** לפי דיווח 8-K ש-AOL הגישה לרשות ניירות הערך האמריקאית, ב-28 באפריל 2010 חתמה AOL על הסכם רכישת ניירות ערך עם Digital Sky Technologies למכירת פעילות ICQ.
+  - ציטוט: „As previously announced, on April 28, 2010, AOL Inc., (the "Company") entered into a Securities Purchase Agreement“
+  - [AOL Inc., Form 8-K (SEC), 2010](https://www.sec.gov/Archives/edgar/data/0001468516/000119312510156846/d8k.htm) · שורה 34 · confirmed
+- **c79** ICQ התפשטה כשאנשים עודדו את חבריהם להצטרף, כדי שיוכלו לתקשר איתם.
+  - ציטוט: „simply sent messages to friends, inviting them to install the software“
+  - [Calcalist (CTech): ICQ history article](https://www.calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 83 · confirmed
+- **c80** ICQ התפשטה כשאנשים עודדו את חבריהם להצטרף, כדי שיוכלו לתקשר איתם.
+  - ציטוט: „ICQ had the advantage of actually being viral, spreading by word of mouth.“
+  - [Calcalist (CTech): ICQ history article](https://www.calcalistech.com/ctechnews/article/bjq01vmn0) · שורה 83 · confirmed
+- **c-aud-20261127-1** לפי ספר שמובא בכלכליסט, בניסיון לפתור את בעיית הזימוניות הם החליטו לפתח כלי שיודיע לכל אחד מהם מתי האחרים מחוברים לרשת.
+  - ציטוט: „decided to develop a tool that would notify each of them when the others are online“
+  - [Calcalist (CTech): ICQ history article](https://www.calcalistech.com/ctechnews/article/bjq01vmn0) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי הספר "The Israeli Mind", שקטע ממנו פורסם בכלכליסט, תמונות המייסדים קישטו את העיתונים והציתו את דמיונם של עשרות אלפי חובבי מחשבים.
+  - ציטוט: „ignited the imagination of tens of thousands computer aficionados“
+  - [Calcalist (CTech): ICQ history article](https://www.calcalistech.com/ctechnews/article/bjq01vmn0) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** AOL, בדוח השנתי לרשות ניירות הערך האמריקאית: 12 מיליון משתמשי ניסיון רשומים במועד הרכישה, כמחציתם פעילים
+  - ציטוט: „Mirabilis reported 12 million registered trial users“
+  - [America Online, Form 10-K for fiscal 1998 (SEC)](https://www.sec.gov/Archives/edgar/data/0000883780/000102140898000688/0001021408-98-000688.txt) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** Jüdische Allgemeine (2021): המנכ"ל הראשון של מירביליס
+  - ציטוט: „Yossi Vardi war auch erster Geschäftsführer von Mirabilis“
+  - [Jüdische Allgemeine, בונטה בלומן אונד איינהורנר](https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** JTA (1998): יו"ר מירביליס
+  - ציטוט: „the current chairman of Mirabilis“
+  - [JTA, AOL pays a record price for Israeli software company](https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** גלובס (פברואר 1998): לחברה אין מנכ"ל, וורדי מטפל בהיבטים העסקיים ובאסטרטגיה
+  - ציטוט: „The company has no general manager at present.“
+  - [Globes, Eight Million Mirabilis Citizens](https://en.globes.co.il/en/article-357640) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** במאי 2024 דיווח כלכליסט שאחרי 28 שנות פעילות, ICQ תיסגר בעוד חודש, וב-26 ביוני 2024 דיווחה סוכנות AFP שהשירות אכן נסגר.
+  - ציטוט: „has shut down, a message on the Russian-owned ICQ website said Wednesday.“
+  - [AFP via SpaceMart, Pioneering internet messenger ICQ shuts after 28 years, 26.6.2024](https://spacemart.com/pioneering-internet-messenger-icq-shuts-after-28-years-999/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Globes, Eight Million Mirabilis Citizens · press · https://en.globes.co.il/en/article-357640
+- **src2** Encyclopaedia Britannica, ICQ · reference · https://www.britannica.com/technology/ICQ · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src3** Globes, מכירת מירביליס ל-AOL, 1998 · press · https://en.globes.co.il/en/article-352280
+- **src4** JTA, AOL pays a record price for Israeli software company · press · https://www.jta.org/archive/aol-pays-a-record-price-for-israeli-software-company-2
+- **src5** Calcalist CTech · press · https://calcalistech.com/ctechnews/article/bjq01vmn0
+- **src6** ComputerBase, ICQ retro, 6.2020 · press · https://www.computerbase.de/2020-06/icq-messenger-retro-bericht/
+- **src7** Globes, כתבה על מירביליס · press · https://en.globes.co.il/en/article-380715
+- **src9** Jüdische Allgemeine, בונטה בלומן אונד איינהורנר · press · https://www.juedische-allgemeine.de/kultur/bunte-blumen-und-einhoerner
+- **src10** BasicThinking, מה עושים מייסדי ICQ, 3.12.2023 · press · https://www.basicthinking.de/blog/2023/12/03/was-machen-die-gruender-von-icq
+- **src11** AOL Inc., Form 8-K (SEC), 2010 · official · https://www.sec.gov/Archives/edgar/data/0001468516/000119312510156846/d8k.htm
+- **src12** Calcalist (CTech): ICQ history article · press · https://www.calcalistech.com/ctechnews/article/bjq01vmn0
+- **src9001** America Online, Form 10-K for fiscal 1998 (SEC) · official · https://www.sec.gov/Archives/edgar/data/0000883780/000102140898000688/0001021408-98-000688.txt
+- **src9002** AFP via SpaceMart, Pioneering internet messenger ICQ shuts after 28 years, 26.6.2024 · press · https://spacemart.com/pioneering-internet-messenger-icq-shuts-after-28-years-999/
+
+## תמונות (18)
+
+- **m1** דיוקן של יוסי ורדי, משקיע ב-Mirabilis, בלובי של אולם כנסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi%2C_2005.jpg · Wikimedia Commons · קרדיט: David Sifry · רישיון: CC BY 2.0
+- **m2** יוסי ורדי עומד בתוך בועת סבון ענקית, במהלך אירוע EureKamp ב-2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%284454504410%29.jpg · Wikimedia Commons · קרדיט: Yaniv Golan from Israel · רישיון: CC BY 2.0
+- **m3** יוסי ורדי נואם על במה מול רקע של הנציבות האירופית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%288652424184%29.jpg · Wikimedia Commons · קרדיט: Campus Party Europa 2010 · רישיון: CC BY 2.0
+- **m4** דיוקן קרוב של יוסי ורדי בחולצה משובצת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_2015.jpg · Wikimedia Commons · קרדיט: Danalif · רישיון: CC BY-SA 4.0
+- **m5** יוסי ורדי צוחק, בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%2815974666876%29.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY 2.0
+- **m6** יוסי ורדי יושב על ספה לבנה על במה, ליד כוס ובקבוק מים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%282966908910%29.jpg · Wikimedia Commons · קרדיט: Giorgio Montersino from Milan, Italy · רישיון: CC BY-SA 2.0
+- **m7** יוסי ורדי מוחא כפיים ופוער פה באירוע חגיגי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%283545618374%29.jpg · Wikimedia Commons · קרדיט: Loic Le Meur from France · רישיון: CC BY 2.0
+- **m8** יוסי ורדי מחזיק גיטרה חשמלית, בצילום מאירוע EureKamp 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_%284454122488%29.jpg · Wikimedia Commons · קרדיט: Yaniv Golan from Israel · רישיון: CC BY 2.0
+- **m9** יוסי ורדי עומד על במה נמוכה בחוץ, ולידו שתי נשים צעירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi._Bellydance_%28122623498%29.jpg · Wikimedia Commons · קרדיט: Yaniv Golan from Israel · רישיון: CC BY 2.0
+- **m10** יוסי ורדי בתוך קבוצת אנשים עם תגי שם תלויים על הצוואר, בצילום מ-KinnerNet 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi._KinnerNet_2007_%28427889421%29.jpg · Wikimedia Commons · קרדיט: Yaniv Golan from Israel · רישיון: CC BY 2.0
+- **m11** דידי ורדי, ניל גרשנפלד ויוסי ורדי עומדים יחד בצילום קבוצתי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Didi_Vardi%2C_Neil_Gershenfeld%2C_Yossi_Vardi_%2815915189496%29.jpg · Wikimedia Commons · קרדיט: Joi Ito from Cambridge, MA, USA · רישיון: CC BY 2.0
+- **m12** יוסי ורדי מדבר, בצילום קרוב בחדר עם פמוט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_by_David_Shankbone.jpg · Wikimedia Commons · קרדיט: David Shankbone · רישיון: CC BY-SA 3.0
+- **m13** יוסי ורדי מוציא לשון, בצילום מכנס Google Zeitgeist 2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yossi_Vardi_2009.jpg · Wikimedia Commons · קרדיט: Loic Le Meur from France · רישיון: CC BY 2.0
+- **m20** חלון שיחה בתוכנת המסרים Instantbird, דוגמה לממשק צ'אט של תוכנת מסרים מיידיים
+  - מקור: https://commons.wikimedia.org/wiki/File:Instantbird_Chat_Window_Screenshot.png · Wikimedia Commons · קרדיט: The Instantbird Team · רישיון: CC BY-SA 2.0
+- **m21** בניין משרדי AOL ברחוב ברודווי 770 במנהטן, ניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:AOL_770.jpg · Wikimedia Commons · קרדיט: Gino DePinto · רישיון: CC BY-SA 4.0
+- **m22** עטיפת תקליטור AOL גרמני עם הצעה ל-650 שעות אינטרנט חינם, מגרסה 9.0 של התוכנה
+  - מקור: https://commons.wikimedia.org/wiki/File:AOL_CD-ROM%2C_German%2C_650_hours_free_Internet_-_paper_sleeve-49219.jpg · Wikimedia Commons · קרדיט: Raimond Spekking · רישיון: CC BY-SA 4.0
+- **m24** תקליטור AOL גרמני עם מעטפת נייר, והצעה ל-650 שעות אינטרנט חינם
+  - מקור: https://commons.wikimedia.org/wiki/File:AOL_CD-ROM%2C_German%2C_650_hours_free_Internet_with_paper_sleeve-49220.jpg · Wikimedia Commons · קרדיט: Raimond Spekking · רישיון: CC BY-SA 4.0
+- **m25** תקליטורי AOL שחולקו בקנדה, בסוף שנות ה-90 ותחילת שנות ה-2000
+  - מקור: https://commons.wikimedia.org/wiki/File:AOL_promotional_CDs_in_Canada.jpg · Wikimedia Commons · קרדיט: Jeran Renz (talk) · רישיון: CC0
+
+## סרטונים (5)
+
+- **m14** ג'פרי ריפורט מראיין את יוסי ורדי, המשקיע המייסד של Mirabilis יוצרת ICQ (חלק 1 מ-3). · https://www.youtube.com/watch?v=EUtC49pG5So · marketspaceglobal
+- **m15** ג'פרי ריפורט מראיין את יוסי ורדי, המשקיע המייסד של Mirabilis יוצרת ICQ (חלק 2 מ-3). · https://www.youtube.com/watch?v=XYDugm_Ef2U · marketspaceglobal
+- **m16** ג'פרי ריפורט מראיין את יוסי ורדי, המשקיע המייסד של Mirabilis יוצרת ICQ (חלק 3 מ-3). · https://www.youtube.com/watch?v=sUkiT_3IyY4 · marketspaceglobal
+- **m17** סרטון קצר על ICQ, שפותחה בידי מירביליס הישראלית ונרכשה בידי AOL ב-1998. · https://www.youtube.com/watch?v=p6QQQNii_PA · Israelinnovation
+- **m18** יוסי ורדי, המשקיע ב-ICQ, מדבר על הגישה שלו לחוויית משתמש. · https://www.youtube.com/watch?v=fbgza1Fd1xs · The Artian
+
+## מחלוקות (6)
+
+- כמה זמן ארך פיתוח ICQ?
+  - ויגיזר סיפר לגלובס: מוצר עובד אחרי ארבעה חודשים ‹c19›
+  - הספר שמובא בכלכליסט: 18 חודשי פיתוח במרתף ‹c44›
+  - Jüdische Allgemeine: כשלוש שנות פיתוח ‹c60›
+- כמה היה הסכום הנוסף, מעבר ל-287 מיליון דולר?
+  - גלובס, באותה כתבה: 120 מיליון דולר נוספים ‹c3›
+  - הספר שמובא בכלכליסט: 120 מיליון דולר שתלויים בעמידה ביעדים ‹c46›
+- כמה קיבל כל מייסד מהעסקה?
+  - גלובס: סביב 90 מיליון דולר לכל אחד מארבעת בעלי המניות העיקריים ‹c6›
+  - JTA: כ-60 מיליון דולר לכל אחד מתוך 287 המיליון ‹c7›
+  - כלכליסט: יותר מ-100 מיליון דולר לכל אחד ‹c77›
+- כמה משתמשים היו ל-ICQ בזמן העסקה ב-1998?
+  - ורדי, לפי JTA: כמעט 13 מיליון איש הורידו את התוכנה ‹c39›
+  - AOL, בדוח השנתי לרשות ניירות הערך האמריקאית: 12 מיליון משתמשי ניסיון רשומים במועד הרכישה, כמחציתם פעילים ‹c68, c-aud-20261127-3›
+- מתי הגיעה ICQ לשיא המשתמשים?
+  - הספר שמובא בכלכליסט: כ-100 מיליון משתמשים רשומים ב-2001 ‹c48›
+  - בריטניקה: כ-100 מיליון משתמשים ב-2001 ‹c52›
+  - BasicThinking: יותר מ-100 מיליון משתמשים כבר בשנת 2000 ‹c56›
+- מה היה תפקידו של יוסי ורדי במירביליס?
+  - Jüdische Allgemeine (2021): המנכ"ל הראשון של מירביליס ‹c-aud-20261127-4›
+  - JTA (1998): יו"ר מירביליס ‹c-aud-20261127-5›
+  - גלובס (פברואר 1998): לחברה אין מנכ"ל, וורדי מטפל בהיבטים העסקיים ובאסטרטגיה ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- הדף לא יודע אם ICQ הניבה הכנסות בשלב כלשהו, אחרי שבפברואר 1998 ובזמן העסקה לא היו לה הכנסות
+
+## הערות מהדרך
+
+- מחלוקת d7 יושבה (settle 24.11): מתי, למי ובכמה מכרה AOL את ICQ? · https://www.sec.gov/Archives/edgar/data/0001468516/000119312510156846/d8k.htm
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- בחילוץ: 2 מתוך 78 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: מספר המשתמשים בשנת 2000 משתנה בין מקורות, כ-100 מיליון רשומים לעומת כ-300 מיליון
+- מחלוקת שנרשמה במחקר: יוסי ורדי היה משקיע ויושב ראש ולא אחד מארבעת המייסדים; ארבעת המייסדים כוללים את בנו אריק ורדי
+- מחלוקת שנרשמה במחקר: ההשקה הייתה בנובמבר 1996 וה-AOL רכשה את החברה ב-1998, לא ב-1996
+- מחלוקת שנרשמה במחקר: סכום העסקה הוא 407 מיליון דולר, אך 120 מיליון מהם היו מותנים בביצועים
+- מחלוקת שנרשמה במחקר: מקורות שלא נבדקו במלואם, ולא נמצא מקור ראשוני שמאשר את שמו של אמנון עמיר מחוץ למכלול

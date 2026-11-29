@@ -1,0 +1,287 @@
+# דף מידע: רות הנדלר, יוצרת ברבי, חלתה בסרטן שד ופיתחה תותב סיליקון לנשים אחרי כריתה
+
+`ruth-handler-nearly-me` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (62)
+
+- **c1** ב-1970, בזמן שכיהנה כמנכ"לית מאטל, אובחנה הנדלר כחולה בסרטן שד.
+  - ציטוט: „In 1970, while still working as chief executive officer at Mattel, Handler had a brush with breast cancer.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 6 · confirmed
+- **c65** הנדלר נולדה בדנוור ב-1916 והיא ידועה בעיקר ביצירת ברבי.
+  - ציטוט: „Born in Denver in 1916, Ruth Handler is most well-known for her creation of the Barbie doll“
+  - [MediaBurn, Ruth Handler beyond Barbie](https://mediaburn.org/blog/ruth-handler-beyond-barbie/) · שורה 131 · confirmed
+- **c9** הנדלר התנסתה בפלסטיק ובסיליקון ועבדה עם מומחה לתותבים כדי ליצור פתרון טוב יותר לשורדות סרטן שד.
+  - ציטוט: „Handler experimented with plastic and silicone and worked with a prosthetics specialist to create a better solution for breast cancer survivors.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 12 · confirmed
+- **c10** תותב Nearly Me היה צורה מסיליקון נוזלי ופלסטיק שהיה זמין במגוון רחב של מידות.
+  - ציטוט: „a liquid silicone and plastic form available in a wide range of sizes“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 12 · confirmed
+- **c12** התותב עלה בין 98 ל-130 דולר והיה זמין בגרסאות לצד שמאל ולצד ימין.
+  - ציטוט: „Handler’s prosthetic cost between $98 to $130 and came in versions for both the left and right sides of the body“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 13 · confirmed
+- **c25** עד 1980 חברת Ruthton Corporation של הנדלר חגגה מכירות של מיליוני דולרים.
+  - ציטוט: „By 1980, Handler's company, Ruthton Corporation, was celebrating millions of dollars in sales.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 24 · confirmed
+- **c55** הנדלר מתה ב-2002, אך Nearly Me ממשיכה לייצר תותבי שד.
+  - ציטוט: „Handler passed away in 2002, but Nearly Me continues to make breast prostheses.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 59 · confirmed
+- **c17** לפי Biography.com, הנדלר הקימה את Ruthton Corp. ב-1976 ויצרה את התותב Nearly Me בהשראת תהליך ההחלמה שלה.
+  - ציטוט: „She founded Ruthton Corp. in 1976 and, inspired by her own cancer recovery process, created and manufactured the Nearly Me prosthetic breast“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 33 · confirmed
+- **c14** לפי ספריית שלזינגר של הרווארד, הנדלר הקימה ב-1976 חברה עם ג'רלד פייטון כדי לשווק את Nearly Me.
+  - ציטוט: „she created her own, called Nearly Me, and formed a company in 1976 with Gerald Peyton to market it.“
+  - [Harvard Schlesinger Library, מדריך Ruth Handler](https://guides.library.harvard.edu/schlesinger_women_in_advertising) · שורה 30 · confirmed
+- **c40** לפי Kveller, ב-1970 אובחנה הנדלר ועברה כריתת שד חלקית.
+  - ציטוט: „In 1970, while still working at Mattel, Handler was first diagnosed with breast cancer and had a partial mastectomy.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 27 · confirmed
+- **c42** לפי MediaBurn, הנדלר עברה כריתת שד רדיקלית.
+  - ציטוט: „In 1970, Handler was diagnosed with breast cancer, and underwent a radical mastectomy.“
+  - [MediaBurn, Ruth Handler beyond Barbie](https://mediaburn.org/blog/ruth-handler-beyond-barbie/) · שורה 132 · confirmed
+- **c43** לפי היסטורי.קום, הנדלר עברה כריתה בה הוסר שדה השמאלי.
+  - ציטוט: „She underwent a mastectomy the same year, removing her left breast.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 6 · confirmed
+- **c2** רופא אחד יעץ להנדלר למלא את החזייה בגרבי ניילון ישנים, רעיון שהחריד אותה.
+  - ציטוט: „One doctor told her to stuff her bra with old nylon stockings—a notion that absolutely repulsed her.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 6 · confirmed
+- **c3** שורדת סרטן שד טיפוסית הסתמכה אז על מילוי מצמר גפן או על חזיות מרופדות.
+  - ציטוט: „The typical breast cancer survivor relied on cotton stuffing or padded bras to fit into old clothes or help reclaim a sense of self.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 8 · confirmed
+- **c4** באותה תקופה היו מעט מאוד חלופות לא-ניתוחיות לשחזור שד.
+  - ציטוט: „At the time, however, there were very few options for non-surgical alternatives to breast reconstruction.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 23 · confirmed
+- **c6** התותבים המלאכותיים שימשו לסירוגין לצד ימין או שמאל, ולכן כמעט לא ניתן היה להגיע למראה טבעי.
+  - ציטוט: „These artificial breasts, too, were used interchangeably for the right or left side, making it pretty much impossible to achieve a natural looking chest.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 24 · confirmed
+- **c5** הנדלר אמרה שהתותבים הקיימים תוכננו על ידי גברים שלא היה עליהם ללבוש אותם.
+  - ציטוט: „They were designed by men who obviously didn’t have to wear the damn thing.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 25 · confirmed
+- **c7** לפי סוזן שפירו, אחרי הכריתה הנדלר הייתה מדוכאת מאוד והרגישה שאיבדה חלק מזהותה.
+  - ציטוט: „So when she had the mastectomy, she was extremely depressed. She felt like she lost part of her identity.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 7 · confirmed
+- **c8** הנדלר אמרה ל-CBS ב-1994 שכשאיבדה את השד הרגישה כאילו איבדה את נשיותה.
+  - ציטוט: „I had been fighting to be a respected female executive all my life, and when I lost my breast it was as if I had lost my femininity,“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 22 · confirmed
+- **c11** לפי Global News, הנדלר יצרה את צורת השד הראשונה בעולם מסיליקון נוזלי, שנועדה להיכנס לחזייה ולא מתחת לעור.
+  - ציטוט: „she set out to create the world’s first liquid silicone breast form that was meant to fit into a bra, rather than under the skin.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 28 · confirmed
+- **c13** הנדלר אמרה ל-New York Times ב-1977 שאין סנדלר שמייצר נעל אחת ומכריח לנעול בה גם רגל ימין וגם שמאל.
+  - ציטוט: „There has never been a shoemaker who made one shoe and forced you to put both your right and your left foot in it,“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 13 · confirmed
+- **c15** לפי MediaBurn, הנדלר שיתפה פעולה עם פייטון מאסי כדי להשיק קו תותבים משלה.
+  - ציטוט: „She partnered with Peyton Massey to launch her own line of prosthesis“
+  - [MediaBurn, Ruth Handler beyond Barbie](https://mediaburn.org/blog/ruth-handler-beyond-barbie/) · שורה 132 · confirmed
+- **c20** סיסמת החברה הייתה שהשד המלאכותי הטוב ביותר נעשה על ידי אישה.
+  - ציטוט: „The best man-made breast are made by a woman.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 30 · confirmed
+- **c18** הנדלר הופיעה בחנויות כלבו והזמינה מארחי תוכניות לילה לגעת בשד התותב כהוכחה לתחושה האמיתית.
+  - ציטוט: „appearaing at department stores and inviting late-night hosts to cup her prosthetic breast as proof of the true-to-life feel.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 21 · confirmed
+- **c19** הנדלר איפשרה לעיתונאים ולנשים אחרות לגעת בתותבים ולחוש את המרקם הדומה למציאות.
+  - ציטוט: „She even allowed journalists and other women to touch them and feel their lifelike texture.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 31 · confirmed
+- **c21** לפי ארכיון הנשים היהודיות, הנדלר אתגרה עיתונאים לגעת בשדיה ולנחש איזה מהם אמיתי.
+  - ציטוט: „a breast prosthesis that felt so natural she challenged reporters to feel her breasts and tell her which one was real.“
+  - [Jewish Women's Archive blog, Happy 50th birthday, Barbie, 2009](https://jwa.org/blog/Barbie) · שורה 7 · confirmed
+- **c22** הנדלר הופיעה בתוכניות אירוח וכתבה הזמנות בכתב יד לשיווק המוצר, וצוות המכירות שלה הכשיר עובדי חנויות כלבו להתאים תותבים.
+  - ציטוט: „She made talk show appearances and crafted handwritten invitations to market the product, and her sales team trained department store workers to fit patients for the prosthetic.“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 33 · confirmed
+- **c23** הנדלר העסיקה נשים שעברו כריתת שד כדי לייעץ ללקוחות פוטנציאליות ולהתאים להן את התותב.
+  - ציטוט: „She employed women who also had mastectomies to best advise potential customers and fit them accordingly.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 21 · confirmed
+- **c24** הנדלר התאימה תותב Nearly Me מותאם אישית לבטי פורד, הגברת הראשונה לשעבר.
+  - ציטוט: „She even fitted former first lady Betty Ford—who publicly underwent a mastectomy in 1974—with her own custom-made Nearly Me.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 24 · confirmed
+- **c59** Nearly Me הגיע בזמן שבו התנועה הפמיניסטית לבריאות שינתה את השיח על נשים ושרידות מסרטן.
+  - ציטוט: „Nearly Me arrived at a time when the feminist health movement was transforming discussions about women and cancer survivorship“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 14 · confirmed
+- **c26** תוך חמש שנים מיצירת Nearly Me חצו המכירות מיליון דולר אמריקני.
+  - ציטוט: „Within five years of creating the Nearly Me breast prosthesis, sales of the forms had surpassed US$1 million.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 31 · confirmed
+- **c30** לפי Kveller, החברה של הנדלר עזרה לאלפי נשים.
+  - ציטוט: „Her company helped thousands of women.“
+  - [Kveller (עיתונות יהודית)](https://www.kveller.com/the-jewish-woman-who-invented-barbie-and-prosthetic-breasts/) · שורה 8 · confirmed
+- **c27** הנדלר ניהלה את Ruthton עד 1991 ואז מכרה אותה לענקית המוצרים Kimberly-Clark.
+  - ציטוט: „Handler ran Ruthton Corporation until 1991, when she sold it to consumer products giant Kimberly-Clark.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 24 · confirmed
+- **c28** גם אחרי מכירת החברה ב-1991 המשיכה הנדלר להסביר לנשים על חשיבות הבדיקות לגילוי מוקדם של סרטן שד.
+  - ציטוט: „Even after selling the company in 1991, Handler continued to educate women about the importance of screenings for early detection of breast cancer.“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 34 · confirmed
+- **c29** הנדלר אמרה שהעסק החדש לא הרוויח לה הרבה כסף, אך בנה מחדש את הערך העצמי שלה ולדעתה גם של אחרות.
+  - ציטוט: „It sure rebuilt my self-esteem, and I think I rebuilt the self-esteem of others.“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 34 · confirmed
+- **c31** לפי Kveller, הנדלר אמרה שהיא רואה חשוב עוד יותר להחזיר את הערך העצמי לנשים שאיבדו אותו.
+  - ציטוט: „Now I find it even more important to return that self-esteem to women who have lost theirs.“
+  - [Kveller (עיתונות יהודית)](https://www.kveller.com/the-jewish-woman-who-invented-barbie-and-prosthetic-breasts/) · שורה 8 · confirmed
+- **c56** לפי SurvivorNet, קו המוצרים של Nearly Me קיים עד היום לצד מוצרים דומים כמו חזיות לאחר כריתה.
+  - ציטוט: „Fast forward nearly 50 years, and the product line still exists today alongside other similar products, such as mastectomy bras, to support women battling breast cancer.“
+  - [SurvivorNet](https://www.survivornet.com/articles/barbie-doll-inventors-other-major-creation-prosthetic-breasts-to-help-women-regain-body-image-after-mastectomy/) · שורה 26 · confirmed
+- **c57** כותבת Global News, ששורדת סרטן שד בעצמה, מספרת שבבגדים מתאימים התותב שלה בלתי מורגש והסימטריה מדויקת.
+  - ציטוט: „In the right clothes, my prosthetic breast is undetectable. The symmetry is precise and the movement is natural.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 58 · confirmed
+- **c34** Kveller מתארת את רות הנדלר כממציאת ברבי היהודייה.
+  - ציטוט: „Ruth Handler, the Jewish inventor of Barbie, was watching her daughter Barbara one day.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 5 · confirmed
+- **c35** Kveller מתארת את הנדלר כיוצרת יהודייה של ברבי.
+  - ציטוט: „her Jewish creator, Ruth Mosko Handler, was not content to merely rest on the laurels of her archetype bombshell.“
+  - [Kveller (עיתונות יהודית)](https://www.kveller.com/the-jewish-woman-who-invented-barbie-and-prosthetic-breasts/) · שורה 3 · confirmed
+- **c37** הנדלר ובעלה סייעו להקים את בית הכנסת Temple Isaiah בלוס אנג'לס ותרמו למטרות יהודיות.
+  - ציטוט: „They helped found Temple Isaiah in Los Angeles. They gave to United Jewish Appeal and other Jewish causes.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 18 · confirmed
+- **c62** לפי Kveller, הנדלר הקימה את מאטל עם בעלה ב-1939.
+  - ציטוט: „Ruth was a businesswoman, who started the toy company Mattel with her husband in 1939.“
+  - [Kveller (עיתונות יהודית)](https://www.kveller.com/the-jewish-woman-who-invented-barbie-and-prosthetic-breasts/) · שורה 4 · confirmed
+- **c63** לפי Biography.com, מאטל נוסדה ב-1945 יחד עם המהנדס הרולד מאטסון.
+  - ציטוט: „the Handlers officially co-founded Mattel Creations in 1945 along with industrial engineer Harold Mattson“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 7 · confirmed
+- **c53** לפי Kveller, הנדלר מתה מסרטן המעי הגס ב-2002.
+  - ציטוט: „Handler, who died of colon cancer in 2002, is played by another Jewish icon: Rhea Perlman.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 7 · confirmed
+- **c54** לפי SurvivorNet, הנדלר מתה ב-2002 בגיל 85 בעקבות סיבוכים בניתוח במעי הגס.
+  - ציטוט: „Handler died in 2002 at 85 following complications from colon surgery, the Los Angeles Times reported.“
+  - [SurvivorNet](https://www.survivornet.com/articles/barbie-doll-inventors-other-major-creation-prosthetic-breasts-to-help-women-regain-body-image-after-mastectomy/) · שורה 27 · confirmed
+- **c46** לפי History Hit, הנדלר התפטרה ממאטל ב-1974 לאחר חקירות שהעלו דוחות כספיים מזויפים.
+  - ציטוט: „Following several investigations which yielded fraudulent financial reports, Ruth Handler resigned from Mattel in 1974.“
+  - [History Hit](https://www.historyhit.com/ruth-handler-the-entrepreneur-who-created-barbie/) · שורה 28 · confirmed
+- **c47** ב-1975, בזמן שרשות ניירות הערך חקרה את הנדלר ובכירים נוספים בחשד לניפוח רווחים, עזבה הנדלר את מאטל.
+  - ציטוט: „In 1975, while the Securities and Exchange Commission was investigating Handler and other executives for inflating earnings, Handler left Mattel.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 19 · confirmed
+- **c58** לפי Biography.com, הנדלר הודתה שנים אחר כך שהאבחנה גרמה לה לחוסר ריכוז ותרמה ליציאתה ממאטל.
+  - ציטוט: „she admitted years later the diagnosis left her unfocused and contributed to her exit from Mattel“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 31 · confirmed
+- **c48** ב-1978 הוגש נגד הנדלר כתב אישום בעבירות הונאה ודיווח כוזב, ולאחר מכן לא חלקה על האישומים.
+  - ציטוט: „In 1978, she was indicted on charges of fraud and false reporting, to which she later pleaded no contest.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 19 · confirmed
+- **c49** לפי Kveller, הנדלר לא חלקה על האשמה ועונשה הומר ל-500 שעות שירות לציבור.
+  - ציטוט: „Ruth pled no contest, and her sentence was commuted into 500 hours of community service.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 24 · confirmed
+- **c50** לפי Biography.com, הנדלר נידונה ל-2,500 שעות שירות לציבור ולקנס של 57,000 דולר.
+  - ציטוט: „She was sentenced to 2,500 hours of community service and a $57,000 fine.“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 31 · confirmed
+- **c51** Kveller מתארת את הנדלר כסמל פמיניסטי וגם כמי שחיזקה בלי כוונה סטנדרטים פטריארכליים של יופי.
+  - ציטוט: „She was both a feminist icon and a woman who unwittingly helped reinforce patriarchal beauty standards.“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 36 · confirmed
+- **c52** Global News מציינת שהטקטיקות הנועזות של הנדלר העלו לעיתים גבות.
+  - ציטוט: „although her bold tactics would sometimes raise eyebrows“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 32 · confirmed
+- **c32** לפי Global News, מאמר ב-New York Times מ-1995 ציטט את הנדלר על חשיבות הערך העצמי של נשים.
+  - ציטוט: „a 1995 New York Times article quoted Handler.“
+  - [Global News, 2023](https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts) · שורה 61 · confirmed
+- **c33** לפי ארכיון הנשים היהודיות, הנדלר הסבירה לעיתונאי בתחילת שנות ה-80 את הקשר בין ברבי ל-Nearly Me.
+  - ציטוט: „She explained to a reporter in the early 1980s“
+  - [Jewish Women's Archive blog, Happy 50th birthday, Barbie, 2009](https://jwa.org/blog/Barbie) · שורה 7 · confirmed
+- **c60** לפי Kveller, בשנה הראשונה נמכרו כ-350,000 בובות ברבי.
+  - ציטוט: „helped sell around 350,000 Barbie dolls in her first year of production“
+  - [Kveller](https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/) · שורה 22 · confirmed
+- **c61** לפי Biography.com, בשנה הראשונה נמכרו 300,000 בובות ברבי.
+  - ציטוט: „Barbie quickly became popular, with 300,000 dolls sold in just the first year of production“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 24 · confirmed
+- **c45** לפי Biography.com, הנדלר כיהנה כנשיאת מאטל עד התפטרותה ב-1973.
+  - ציטוט: „Handler served as Mattel president until her resignation in 1973.“
+  - [Biography.com](https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler) · שורה 30 · confirmed
+- **c67** היא עברה כריתת שד, אבל המקורות מתארים אותה בדרכים שונות.
+  - ציטוט: „She underwent a mastectomy the same year, removing her left breast.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 6 · confirmed
+- **c68** דרך החברה הזאת ייצרה גרסה מציאותית יותר של שד אישה.
+  - ציטוט: „I think we can agree a plastic breast imitates the feel more than a bunch of cotton you'd buy at Joann Fabrics.“
+  - [History.com, Julia Carpenter](https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me) · שורה 15 · confirmed
+- **c72** הנדלר עזבה את מאטל על רקע חקירות בעניין הדוחות הכספיים של החברה.
+  - ציטוט: „An SEC investigation held the Handlers responsible and they were forced out of the company in 1975.“
+  - [Harvard Schlesinger Library, מדריך Ruth Handler](https://guides.library.harvard.edu/schlesinger_women_in_advertising) · שורה 30 · confirmed
+- **c73** התפטרה ב-1975
+  - ציטוט: „1975: Resigned as president of Mattel.“
+  - [Jewish Virtual Library: Ruth Mosko Handler (Encyclopaedia Judaica)](https://www.encyclopedia.com/education/economics-magazines/handler-ruth) · שורה 30 · confirmed
+
+## מקורות (11)
+
+- **src1** History.com, Julia Carpenter · press · https://www.history.com/articles/breast-cancer-ruth-handler-nearly-me
+- **src2** MediaBurn, Ruth Handler beyond Barbie · press · https://mediaburn.org/blog/ruth-handler-beyond-barbie/
+- **src4** Global News, 2023 · press · https://globalnews.ca/news/9872806/ruth-handler-barbie-prosthetic-breasts
+- **src5** Biography.com · press · https://www.biography.com/inventors/a44446358/who-created-barbie-ruth-handler
+- **src6** Harvard Schlesinger Library, מדריך Ruth Handler · reference · https://guides.library.harvard.edu/schlesinger_women_in_advertising
+- **src7** Kveller · press · https://www.kveller.com/the-jewish-story-of-barbies-inventor-ruth-handler/
+- **src8** Jewish Women's Archive blog, Happy 50th birthday, Barbie, 2009 · organisation · https://jwa.org/blog/Barbie
+- **src9** Kveller (עיתונות יהודית) · press · https://www.kveller.com/the-jewish-woman-who-invented-barbie-and-prosthetic-breasts/
+- **src10** SurvivorNet · press · https://www.survivornet.com/articles/barbie-doll-inventors-other-major-creation-prosthetic-breasts-to-help-women-regain-body-image-after-mastectomy/
+- **src11** History Hit · press · https://www.historyhit.com/ruth-handler-the-entrepreneur-who-created-barbie/
+- **src12** Jewish Virtual Library: Ruth Mosko Handler (Encyclopaedia Judaica) · reference · https://www.encyclopedia.com/education/economics-magazines/handler-ruth
+
+## תמונות (12)
+
+- **m2** רות הנדלר מחייכת בחדר תצוגה של מאטל, מול קיר צעצועים ושורת בובות ברבי וקן, 1961.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ruth_Handler_in_1961.jpg · Wikimedia Commons · קרדיט: Originally published by the Los Angeles Times. Photographer unknown; Restored by Adam Cuerden · רישיון: CC BY 4.0
+- **m9** vitrina עם בובות ברבי משנות ה-70 עד ה-90 בתערוכה במוזיאון הטקסטיל בטרסה
+  - מקור: https://commons.wikimedia.org/wiki/File:05_Museu_T%C3%A8xtil_de_Terrassa%2C_exposici%C3%B3_Nines_i_Moda%2C_Barbie.jpg · Wikimedia Commons · קרדיט: Enric · רישיון: CC BY 4.0
+- **m10** פרסומת לבובת ברבי מארצות הברית, 1965
+  - מקור: https://commons.wikimedia.org/wiki/File:BARB65_%288080739384%29.jpg · Wikimedia Commons · קרדיט: 1950sUnlimited · רישיון: CC BY 2.0
+- **m11** שרלוט ג'ונסון, מעצבת הבגדים הראשונה של ברבי, עם בובת ברבי מדגם 1965
+  - מקור: https://commons.wikimedia.org/wiki/File:Charlotte_Johnson_with_1965_Barbie_doll.jpg · Wikimedia Commons · קרדיט: Nelson Tiffany, Los Angeles Times · רישיון: CC BY 4.0
+- **m12** מבט אוויר על מטה מאטל באל סגונדו, קליפורניה, 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Aerial_Mattel_Headquarters_El_Segundo_May_2012.JPG · Wikimedia Commons · קרדיט: Jelson25 · רישיון: CC BY-SA 3.0
+- **m13** בניין מטה מאטל באל סגונדו, קליפורניה, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:Mattelheadquarters.jpg · Wikimedia Commons · קרדיט: Coolcaesar at English Wikipedia · רישיון: CC BY-SA 3.0
+- **m14** בובות ברבי בדמויות שונות, ביניהן דמויות מהקוסם מארץ עוץ, בתערוכת Expo Barbie במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Barbie_display_Expo_Barbie_Montreal_Les_Cours_Mont-Royal.jpg · Wikimedia Commons · קרדיט: Librarygurl · רישיון: CC BY-SA 4.0
+- **m15** שתי מדפי תצוגה עם בובות ברבי בשמלות שונות בתערוכת Expo Barbie במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Barbie_Doll_Display_at_Barbie_Expo_Les_Cours_Mont-Royal.jpg · Wikimedia Commons · קרדיט: Librarygurl · רישיון: CC BY-SA 4.0
+- **m16** חזית מוזיאון ברבי בקופנהגן, עם שלט ורוד
+  - מקור: https://commons.wikimedia.org/wiki/File:Barbie_Museum.jpg · Wikimedia Commons · קרדיט: Leif Jørgensen · רישיון: CC BY-SA 4.0
+- **m17** בובת ברבי בדמות פרה פוסט, יושבת על בד פסים צבעוני בתערוכה
+  - מקור: https://commons.wikimedia.org/wiki/File:Farrah_Fawcett_Barbie_doll_designed_by_Bill_Greening.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m19** ויטרינה עם בובות ברבי וקן ישנות, קופסאות וברכת שחייה של ברבי, במוזיאון צעצועים בשבדיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Leksaks_och_samlarmuseet%2C_Fisks%C3%A4tra%2C_2018a.jpg · Wikimedia Commons · קרדיט: Holger.Ellgaard · רישיון: CC BY-SA 4.0
+- **m20** ויטרינה עם בובות ברבי באריזותיהן במוזיאון ברבי בדנמרק
+  - מקור: https://commons.wikimedia.org/wiki/File:Nicoleg%2C_Vordingborg_-_Barbiemuseum.jpg · Wikimedia Commons · קרדיט: Toxophilus · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m3** מתוך ארכיון CBS News: ראיון של קוני צ'ונג עם רות הנדלר ב-1994 על חייה לפני בובת ברבי ואחריה. · https://www.youtube.com/watch?v=od_rfAAoe2Q · CBS News
+- **m4** כתבה של RTL על הנדלר, יוצרת ברבי, ועל תרומתה לתותבי שד לנשים אחרי סרטן. · https://www.youtube.com/watch?v=KKhfNbrOU8E · RTL
+- **m5** קטע מארכיון Media Burn על רות הנדלר ועל חברת התותבים שלה בשנות ה-90. · https://www.youtube.com/watch?v=wLXwqJW887Y · Media Burn Archive
+- **m6** ראיון ארכיוני עם רות הנדלר משנת 1979. · https://www.youtube.com/watch?v=NXLvvZTlM_o · ReelinInTheYears66
+- **m7** קטע מהתוכנית Eye to Eye מ-1994 עם רות הנדלר, שהוקדש לזכרה. · https://www.youtube.com/watch?v=cleZIXu4PXM · MyTalkShowHeroes
+
+## מחלוקות (8)
+
+- איזו כריתת שד עברה הנדלר?
+  - Kveller: כריתת שד חלקית, ב-1970 ‹c40›
+  - MediaBurn: כריתת שד רדיקלית ‹c42›
+  - History.com: כריתה שבה הוסר השד השמאלי ‹c43›
+- מי היה השותף להקמת החברה?
+  - ספריית שלזינגר של הרווארד: ג'רלד פייטון, ב-1976 ‹c14›
+  - MediaBurn: פייטון מאסי ‹c15›
+- מתי אמרה הנדלר את דבריה על הערך העצמי של נשים?
+  - Global News: בציטוט במאמר ב-New York Times מ-1995 ‹c32›
+  - ארכיון הנשים היהודיות: בהסבר לעיתונאי בתחילת שנות ה-80 על הקשר בין ברבי ל-Nearly Me ‹c33›
+- מתי ועם מי נוסדה מאטל?
+  - Kveller: ב-1939, עם בעלה ‹c62›
+  - Biography.com: ב-1945, יחד עם המהנדס הרולד מאטסון ‹c63›
+- כמה בובות ברבי נמכרו בשנה הראשונה?
+  - Kveller: כ-350,000 ‹c60›
+  - Biography.com: 300,000 ‹c61›
+- ממה מתה הנדלר?
+  - Kveller: מסרטן המעי הגס, ב-2002 ‹c53›
+  - SurvivorNet: מסיבוכים בניתוח במעי הגס, ב-2002, בגיל 85 ‹c54›
+- באיזו שנה עזבה הנדלר את מאטל?
+  - Biography.com: כיהנה כנשיאה עד התפטרותה ב-1973 ‹c45›
+  - History Hit: התפטרה ב-1974 ‹c46›
+  - התפטרה ב-1975 ‹c73›
+  - History.com: עזבה ב-1975 ‹c47›
+- כמה שעות שירות לציבור נגזרו עליה?
+  - Kveller: עונשה הומר ל-500 שעות שירות לציבור ‹c49›
+  - Biography.com: 2,500 שעות שירות לציבור וקנס של 57,000 דולר ‹c50›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://cdn.jwa.org/encyclopedia/article/handler-ruth-mosko
+- המקור לא נפתח בהורדה: https://jewishvirtuallibrary.org/biographies-wing/jewish-biographies-by-category/women/rut
+- מחלוקת שנרשמה במחקר: שנת הקמת החברה: 1975 (פטנט) או 1976
+- מחלוקת שנרשמה במחקר: שם השותף: Gerald Peyton או Peyton Massey; שם החברה הוא Ruthton Corp.
+- מחלוקת שנרשמה במחקר: הרכב התותב: סיליקון נוזלי עם פוליאורטן או ציטוט כללי של סיליקון
+- מחלוקת שנרשמה במחקר: הנדלר הורשעה ב-1978 בהונאת ניירות ערך בקשר ל-Mattel, אז עלול להתווסף הקשר שנוי במחלוקת
+- מחלוקת שנרשמה במחקר: היא אמריקאית ולא ישראלית, והקשר לאתר הוא היותה יהודייה

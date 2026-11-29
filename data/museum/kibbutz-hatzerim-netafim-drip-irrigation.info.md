@@ -1,0 +1,340 @@
+# דף מידע: שמחה בלאס המציא טפטפת, קיבוץ חצרים בנגב הקים סביבה את נטפים, והטפטוף הגיע לעולם
+
+`kibbutz-hatzerim-netafim-drip-irrigation` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c61** Jewage מתאר את שמחה בלאס כמהנדס מים ישראלי וכדמות מרכזית בפיתוח המים בישראל.
+  - ציטוט: „was an Israeli water engineer, a main figure of water development in Israel, initiator, introducer and developer of new drip irrigation systems“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 2 · confirmed
+- **c63** שמחה בלאס נולד בוורשה למשפחה יהודית אורתודוקסית.
+  - ציטוט: „Simcha Blass was born in Warsaw, Poland, which was then part of the Russian Empire, to a Jewish orthodox family.“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 12 · confirmed
+- **c64** בלאס היה המהנדס הראשי ואחד ממייסדי חברת מקורות, יחד עם לוי אשכול ופנחס ספיר.
+  - ציטוט: „He was the Chief Engineer and one of the founders (with Levi Eshkol and Pinchas Sapir) of Mekorot water company“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 15 · confirmed
+- **c8** בראשית שנות ה־60 פיתח בלאס ורשם פטנט על השיטה, והטפטפת החדשה הייתה פולט הטפטוף העילי המעשי הראשון.
+  - ציטוט: „In the early 1960s, Blass developed and patented this method and the new dripper was the first practical surface drip irrigation emitter.“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 19 · confirmed
+- **c11** ורבר נפגש עם בלאס ב־1964, ועד אוגוסט 1965 נחתם הסכם בין בלאס לקיבוץ חצרים.
+  - ציטוט: „Werber met with the inventor in 1964, and by August 1965 an agreement between Blass and Kibbutz Hatzerim was signed.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 37 · confirmed
+- **c16** ב־1972 פנו מייסדי נטפים אל רפי מהודר, שלא תיאר לעצמו שיפתח אחת מטכנולוגיות ההשקיה הנפוצות בעולם.
+  - ציטוט: „When he was approached in 1972 by the founders of the budding Netafim firm, Rafi Mehoudar had no idea“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 2 · confirmed
+- **c18** לפי ג'רוזלם פוסט, הצלחתה הגלובלית של החברה החלה רק עם גיוסו של מהודר וידיעותיו.
+  - ציטוט: „it was not until Netafim recruited Mehoudar and his knowledge that the firm began its trajectory of global success“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 45 · confirmed
+- **c33** לפי מידן, חקלאים המשתמשים בטכנולוגיה משיגים בממוצע יבול גבוה ב־50% עם תשומות נמוכות ב־50%.
+  - ציטוט: „On average, farmers that employ the technology are able to achieve a 50% higher crop yield with a 50% lower input, he adds.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 66 · confirmed
+- **c12** לפי Jewage, ב־10 באוגוסט 1965 נחתם חוזה שהקים את נטפים, בבעלות 80% לקיבוץ חצרים ו־20% לבלאס.
+  - ציטוט: „Blass and his son Yeshayahu and Kibbutz Hatzerim signed a contract (in August, 10, 1965) establishing Netafim Irrigation Company (80% Kibbutz Hatzerim and 20% Blass).“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 21 · confirmed
+- **c52** לפי טיימס אוף ישראל, נטפים נוסדה ב־1965 ופועלת ב־150 מדינות דרך 37 חברות בנות ו־13 מפעלים.
+  - ציטוט: „Founded in 1965, Netafim operates in 150 countries through 37 subsidiaries, with 13 factories throughout the world.“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 20 · confirmed
+- **c5** לדברי ברק, קיבוץ חצרים נמצא במדבר הנגב.
+  - ציטוט: „Yes, our kibbutz, Kibbutz Hatzerim, is in the Negev desert.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 12 · confirmed
+- **c53** לפי ג'רוזלם פוסט, החברה מוכרת בכ־110 מדינות, עם 28 חברות בנות ו־16 מפעלי ייצור.
+  - ציטוט: „the company sells its products in about 110 countries, with 28 subsidiaries and 16 manufacturing plants“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 65 · confirmed
+- **c54** לפי JNS, לנטפים פעילות ב־112 מדינות, עם 13 מפעלים וכ־2,000 עובדים מחוץ לישראל.
+  - ציטוט: „The company now has operations in 112 countries, with 13 factories and approximately 2,000 employees outside of Israel.“
+  - [Algemeiner, 7.8.2017](https://www.algemeiner.com/2017/08/07/israels-netafim-drip-irrigation-pioneer-bought-by-mexican-company-for-1-5-billion/) · שורה 50 · confirmed
+- **c55** לפי וואלה, נטפים היא היצרנית הגדולה בעולם של מערכות השקיה בנפח נמוך ופועלת בכ־110 מדינות.
+  - ציטוט: „חברת נטפים היא היצרנית הגדולה בעולם למכירת מערכת השקיה בנפח נמוך (טפטוף) והיא פועלת בכ-110 מדינות ברחבי העולם.“
+  - [וואלה כלכלה, 2011](https://finance.walla.co.il/item/1875287) · שורה 13 · confirmed
+- **c56** לפי TriplePundit, לנטפים 17 מפעלי ייצור ו־2 מיליון לקוחות ביותר מ־110 מדינות.
+  - ציטוט: „Today the company is a $1 billion powerhouse, with 17 manufacturing plants providing water-efficient irrigation products for 2 million customers in over 110 nations.“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 6 · confirmed
+- **c23** מהודר הוצג כמדליק משואה ביום העצמאות על עבודתו החדשנית בתחום ההשקיה בטפטוף.
+  - ציטוט: „For his innovative work in the drip irrigation sector, Mehoudar is lighting one of the Independence Day torches this year.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 28 · confirmed
+- **c3** נתי ברק מנטפים סיפר שבקיבוץ הייתה אדמה ענייה, החברים התקשו, והעבודה החקלאית הייתה קשה מאוד.
+  - ציטוט: „We had poor soil. We were struggling. The farming was very hard work.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 12 · confirmed
+- **c1** אורי ורבר, מייסד־שותף של נטפים מקיבוץ חצרים, סיפר שבאדמת הקיבוץ נמצאו שכבות רבות של מלח.
+  - ציטוט: „they found many layers of salt in our land.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 33 · confirmed
+- **c75** לפי TriplePundit, חצרים הציע במשך זמן רב לחלוצים יהודים לבנות חיים תוך צמצום סיכונים כלכליים, אך החיים בנגב היו קשים ומתסכלים.
+  - ציטוט: „It long offered Jewish settlers the chance to build a life in their new homeland while minimizing the financial risks“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 3 · confirmed
+- **c2** ורבר סיפר שחברי הקיבוץ הגיעו להסכמה שהם זקוקים לתעשייה.
+  - ציטוט: „We came to an agreement that we needed industry“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 36 · confirmed
+- **c4** לפי ברק, הרעיון הראשוני נועד לספק עבודה ל־14 חברי קיבוץ.
+  - ציטוט: „Originally, the idea was developed just to provide work for 14 kibbutz members.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 12 · confirmed
+- **c65** ב־1948 עד 1956 היה בלאס מייסד ומנהל מוסדות המים הממשלתיים של מדינת ישראל החדשה.
+  - ציטוט: „In 1948 to 1956 Blass was the founder and director of the governmental water institutions of the new state of Israel“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 16 · confirmed
+- **c62** JTA מציינת את שמחה בלאס כמהנדס ישראלי שעזר לחקלאים לרתום את המים שיש להם.
+  - ציטוט: „we should thank late Israeli engineer Simcha Blass for helping farmers figure out how to best harness the water they do have.“
+  - [JTA, 2015](https://www.jta.org/jewniverse/2015/thank-this-jew-for-inventing-drip-irrigation) · שורה 2 · confirmed
+- **c6** לפי JTA, בלאס ראה עץ גדול שצמח כנראה בלי מים, חפר באדמה ומצא כיס מים תת־קרקעי בצורת בצל שהזין את שורשי העץ.
+  - ציטוט: „Blass saw a big tree growing seemingly without water. When he dug into the soil, he found an onion-shaped pocket of underground water“
+  - [JTA, 2015](https://www.jta.org/jewniverse/2015/thank-this-jew-for-inventing-drip-irrigation) · שורה 3 · confirmed
+- **c7** המערכת הניסיונית הראשונה מסוג זה הוקמה ב־1959.
+  - ציטוט: „The first experimental system of this type was established in 1959.“
+  - [Jewage, Simcha Blass biography](https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography) · שורה 19 · confirmed
+- **c14** לדברי ורבר, הקיבוץ השקיע השקעה ראשונית קטנה בלבד והשתמש במבנה תעשייה ריק שכבר היו בו חשמל ומים.
+  - ציטוט: „they only made a small initial investment and were able to use an empty industrial building already equipped with electricity and water.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 41 · confirmed
+- **c13** ורבר אמר שזה היה המפעל הראשון בעולם עם טפטוף.
+  - ציטוט: „It was the first plant in the world with drip irrigation“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 39 · confirmed
+- **c17** לדברי מהודר, החברה הייתה זקוקה לשפר את מנגנוני הטפטוף כך שיעמדו יותר בשינויי לחץ, שינויי טמפרטורה וסתימות.
+  - ציטוט: „the company was in need of improving the drip irrigation mechanisms so that they would be more resistant to pressure changes, temperature changes and clogging“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 50 · confirmed
+- **c19** ורבר אמר שמהודר הביא איתו מוצרי טפטפות באיכות גבוהה יותר.
+  - ציטוט: „And Rafi brought with him dripper products that really were a superior quality.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 48 · confirmed
+- **c20** מנכ"ל נטפים ראן מידן אמר: שמחה המציא את הטפטפת, אבל רפי באמת פיתח אותה.
+  - ציטוט: „Simcha invented the dripper, but Rafi really developed the dripper“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 56 · confirmed
+- **c22** מהודר סיפר שיש לו 55 פטנטים שונים לטפטפות.
+  - ציטוט: „As of today, he has 55 different patents for drippers, he explains.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 53 · confirmed
+- **c21** למרות שלמהודר מעבדת מחקר ופיתוח עצמאית, לנטפים יש זכויות בלעדיות לייצור ולמכירה של המערכות שפיתח.
+  - ציטוט: „Netafim has the sole rights for manufacturing and selling the systems that he has developed.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 52 · confirmed
+- **c24** ב־1967 ביצעה החברה את מכירותיה הראשונות לחוות בישראל, ולא הרבה אחר כך החלה לייצא.
+  - ציטוט: „In 1967, the company had its first sales to farms in Israel, and it began exporting not long afterwards.“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 22 · confirmed
+- **c26** לדברי ברק, באותה תקופה רוב החקלאים השתמשו בהשקיה בהצפה או בממטרות.
+  - ציטוט: „At the time, most farmers used flood irrigation or sprinkle irrigation.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 11 · confirmed
+- **c27** ברק סיפר שהחברה נאלצה לחנך את השוק וליצור אותו, ושהלקוחות הראשונים היו מגדלי ענבים ועצי פרי במדבר.
+  - ציטוט: „We had to educate the market, and create it also. Our first customers were grape and fruit tree growers, also in the desert“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 15 · confirmed
+- **c28** לפי ברק, הסוכנות היהודית סייעה לחקלאים באזורים מרוחקים ושיתפה פעולה עם נטפים.
+  - ציטוט: „there was at that time a large international NGO, the Jewish Agency, that was helping the farmers in remote areas of the country“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 17 · confirmed
+- **c30** לדברי ברק, את הטפטוף מישראל לקחו תחילה חוקרים ששהו בישראל בשבתון וראו את הצלחתו.
+  - ציטוט: „Initially, the people who took drip irrigation from Israel were researchers who were on sabbatical in Israel, saw how successful it was, and took it home with them.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 18 · confirmed
+- **c29** ההתקנה הראשונה בארה"ב הייתה ביוני 1970 במטע אבוקדו בצפון מחוז סן דייגו בקליפורניה.
+  - ציטוט: „The first U.S. installation was in June, 1970, on an avocado orchard located in northern San Diego County in California.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 18 · confirmed
+- **c31** נטפים הקימה את חברת הבת הראשונה שלה מעבר לים, לצורכי מכירות, בארה"ב ב־1981.
+  - ציטוט: „Netafim established its first overseas sales subsidiary in the US in 1981.“
+  - [Hayter, SFU, Dynamics of Industrial Location](https://www.sfu.ca/~hayter/Netafim.htm) · שורה 6 · confirmed
+- **c32** לדברי ורבר, אחד האתגרים היה ההתנגדות הראשונית של חקלאים בתרבויות רבות לאמץ טכנולוגיה חדשה במקום שיטותיהם המסורתיות.
+  - ציטוט: „Netafim has faced some challenges, particularly the initial resistance of farmers in many cultures around the world to embrace new technology over their traditional methods“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 62 · confirmed
+- **c25** אתר נטפים מונה אבני דרך: ב־1979 מערכת טפטוף ראשונה לקנה סוכר וב־1985 מערכת ראשונה לכותנה.
+  - ציטוט: „1979, first drip irrigation system for sugar cane; 1985, first system for cotton“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 22 · confirmed
+- **c73** ורבר טען שאין בישראל חברה אחרת שמוכרת בכל כך הרבה מדינות בעולם.
+  - ציטוט: „There is no company [in Israel] that sells in so many countries around the world.“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 64 · confirmed
+- **c34** ברק הציג ראיות לכך שטפטוף יכול להכפיל את יבול הגידולים, ובהם עגבניות, תותים וקרלה.
+  - ציטוט: „Barak showed us copious amounts of evidence that found drip irrigation can double the yield of crops as diverse as tomatoes, strawberries and bitter melon“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 13 · confirmed
+- **c36** לפי TriplePundit, כ־75 אחוזים מהחוות בישראל משתמשים כיום בצורה כלשהי של טפטוף.
+  - ציטוט: „Drip irrigation has certainly worked in Israel, where now around 75 percent of the country“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 11 · confirmed
+- **c35** לפי TriplePundit, מכל האדמה המושקית בעולם רק 4 אחוזים משתמשים במערכות טפטוף יעילות יותר.
+  - ציטוט: „And of all the land globally that is irrigated, only 4 percent uses more efficient drip systems.“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 9 · confirmed
+- **c37** לפי ברק, השוק הגדול והצומח ביותר של נטפים הוא הודו.
+  - ציטוט: „As a matter of fact, our largest and fastest-growing market is India.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 22 · confirmed
+- **c38** ברק אמר שבהודו ללקוח הממוצע יש שניים עד שלושה אקרים, כלומר חקלאים קטנים.
+  - ציטוט: „And we know that in India, our average customer has two to three acres, so“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 22 · confirmed
+- **c39** ברק ציין שרוב החקלאים הקטנים הם נשים, וטכנולוגיה חדשה מועילה גם להן.
+  - ציטוט: „But it so happens that most of the smallholder farmers are women, and when you bring new technology to them,“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 27 · confirmed
+- **c40** לפי ברק, בהודו הממשלה היא שאומרת שהיא זקוקה לטפטוף ותממן אותו.
+  - ציטוט: „So in India, for example, it is the government that says, we need the drip irrigation, we will finance it.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 28 · confirmed
+- **c72** לפי TriplePundit, ממשלות ותוכניות מימון זעיר מסייעות לעשות את המערכות נגישות לחקלאים עניים.
+  - ציטוט: „though government loans and microfinance programs help make these systems affordable for families and still profitable for Netafim“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 16 · confirmed
+- **c41** לפי טיימס אוף ישראל, אתר חדש של נטפים מתעד כיצד החברה סייעה למהפכה הירוקה, ומדינות כמו הודו הרחיבו את יבוליהן.
+  - ציטוט: „documents how the company helped create the revolution, which enabled countries like India to greatly expand their crop yields and better feed their burgeoning populations.“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 9 · confirmed
+- **c42** רחל שאול מנטפים שאלה כמה חברות יכולות לומר שמוצריהן מסייעים לעשרות מיליונים לאכול מספיק מדי יום.
+  - ציטוט: „How many companies can say that their products help make sure that tens of millions have enough to eat every day“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 28 · confirmed
+- **c76** לפי ג'רוזלם פוסט, ורבר נשמע מקווה לעבור לטפטוף ברוב החקלאות בעולם, וחזה את חיי החקלאים העניים משתפרים.
+  - ציטוט: „When I arrive to some village in India or in South Africa or in Colombia, and I see the poor farmers, and how their quality of life is rising“
+  - [Jerusalem Post, a drip revolution around the world](https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660) · שורה 80 · confirmed
+- **c43** לפי פרופ' היימר, נטפים סיפקה הכנסה ומקומות עבודה לאנשי קיבוצים, שלא היו זמינים לקיבוצים המסתמכים רק על חקלאות.
+  - ציטוט: „Netafim has provided income and jobs to the people of several Kibbutzim not available to Kibbutzim that rely solely on agriculture.“
+  - [Hayter, SFU, Dynamics of Industrial Location](https://www.sfu.ca/~hayter/Netafim.htm) · שורה 17 · confirmed
+- **c74** לפי כלכליסט, שלושת העסקים העיקריים של חצרים הם נטפים, חוחובה ישראל ונגב אקולוגיה.
+  - ציטוט: „נטפים (פתרונות השקיה), חוחובה ישראל (שמן חוחובה לתעשיית הקוסמטיקה) ונגב אקולוגיה (טיפול בפסולת)“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 102 · confirmed
+- **c44** קיבוץ חצרים מחזיק בחוות חוחובה של 400 הקטאר המושקית בטפטוף, לייצור שמן המבוקש בחברות קוסמטיקה.
+  - ציטוט: „which includes a 400-hectare jojoba farm watered by drip irrigation in order to produce an oil long coveted by cosmetics and personal care companies“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 15 · confirmed
+- **c69** לפי כלכליסט, חצרים ומגדל חוחובה ישראלי נוסף אחראים לשליש מהשוק העולמי של חוחובה.
+  - ציטוט: „שיחד עם מגדל חוחובה ישראלי נוסף אחראי לשליש מהשוק העולמי“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 131 · confirmed
+- **c50** לפי כלכליסט, במימוש הראשון הכניס חצרים את קרנות מרקסטון וטנא כשותפות ומימש 16% ממניותיו תמורת 25 מיליון דולר.
+  - ציטוט: „הכניס חצרים ביוזמתו את הקרנות מרקסטון וטנא כשותפות, ומימש 16% ממניותיו תמורת 25 מיליון דולר“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 99 · confirmed
+- **c48** בעסקת 2011 מכר קיבוץ חצרים 6.5% מאחזקותיו בנטפים לקרן פרמיירה תמורת 50 מיליון דולר.
+  - ציטוט: „הקיבוץ מכר לה 6.5% מאחזקותיו בנטפים בתמורה ל-50 מיליון דולר.“
+  - [וואלה כלכלה, 2011](https://finance.walla.co.il/item/1875287) · שורה 3 · confirmed
+- **c49** לפי כלכליסט, בעסקה עם פרמירה מימש הקיבוץ באי־רצון 6% ממניותיו תמורת 51 מיליון דולר.
+  - ציטוט: „שבה מימש הקיבוץ באי־רצון 6% ממניותיו תמורת 51 מיליון דולר“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 99 · confirmed
+- **c51** וואלה דיווחה שהיקף החוב של נטפים צומצם מ־350 מיליון דולר ב־2008 ל־120 מיליון דולר ב־2011.
+  - ציטוט: „היקף החוב הצטמצם מ-350 מיליון דולר ב-2008 ל-120 מיליון דולר ב-2011“
+  - [וואלה כלכלה, 2011](https://finance.walla.co.il/item/1875287) · שורה 12 · confirmed
+- **c45** חברת מקסיכם המקסיקנית הסכימה לרכוש 80% מנטפים הישראלית, חלוצת הטפטוף, בכ־1.5 מיליארד דולר, לפי דיווח כלכליסט.
+  - ציטוט: „has agreed to acquire an 80-percent stake in the Israeli drip irrigation pioneer Netafim for about $1.5 billion“
+  - [Algemeiner, 7.8.2017](https://www.algemeiner.com/2017/08/07/israels-netafim-drip-irrigation-pioneer-bought-by-mexican-company-for-1-5-billion/) · שורה 45 · confirmed
+- **c47** לפי כלכליסט, מתוך עסקת מקסיכם צפויים להגיע לקיבוץ 241 מיליון דולר והוא יישאר עם 20% מהמניות.
+  - ציטוט: „241 מיליון דולר מתוכם עתידים להגיע לקיבוץ, שיישאר עם 20% ממניותיה של חברה“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 99 · confirmed
+- **c67** לדברי ברקאי, החברה השקיעה גם בקו מוצרי פלסטיק שנסגר, ובכך נכשלה השקעה.
+  - ציטוט: „השקענו הרבה כסף, קנינו ציוד, וייצרנו מוצרים, אבל בסוף סגרנו אותו“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 124 · confirmed
+- **c68** לפי בן סימון, עלות המים לא אפשרה מחירים תחרותיים למטעי הקיבוץ, ולכן עקרו אותם.
+  - ציטוט: „אבל עלות המים לא אפשרה למחירים להיות תחרותיים, אז עקרנו אותם.“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 130 · confirmed
+- **c58** לדברי ברק, לנטפים 27 חברות בנות ו־4,000 עובדים ברחבי העולם.
+  - ציטוט: „We have 27 subsidiaries and 4,000 employees now all over the world.“
+  - [MIT Sloan Management Review](https://sloanreview.mit.edu/?p=34741) · שורה 32 · confirmed
+- **c57** לפי טיימס אוף ישראל, בנטפים 3,000 עובדים, מהם 2,000 במפעלי הייצור.
+  - ציטוט: „The company has 3,000 employees, 2,000 of whom are employed in the company“
+  - [Times of Israel](https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/) · שורה 20 · confirmed
+- **c59** לפי וואלה, בחלוקת תמורת העסקה ייהנו 450 חברי קיבוץ חצרים.
+  - ציטוט: „החלוקה שממנה ייהנו 450 חברי הקיבוץ, צפויה להיות דיפרנציאלית“
+  - [וואלה כלכלה, 2011](https://finance.walla.co.il/item/1875287) · שורה 9 · confirmed
+- **c60** לדברי צביקה ברקאי בכלכליסט, בקיבוץ חיים אלף איש, ו־480 חברים הם כבעלי מניות.
+  - ציטוט: „חיים פה אלף איש, 480 חברים שהם כמו בעלי מניות“
+  - [כלכליסט](https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html) · שורה 137 · confirmed
+- **c66** לפי TriplePundit, בלאס הקים את נטפים ב־1965 בהשקעה של קיבוץ חצרים.
+  - ציטוט: „He founded Netafim in 1965, scoring investment from Kibbutz Hatzerim.“
+  - [TriplePundit, 12.2016](https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050) · שורה 4 · confirmed
+- **c-aud-20261127-1** נתי ברק מנטפים: ההתקנה הראשונה בארה"ב הייתה ביוני 1970, במטע אבוקדו בצפון מחוז סן דייגו
+  - ציטוט: „The first U.S. installation was in June, 1970“
+  - [MIT Sloan Management Review, To Conserve Water for Agriculture, a Solution from the Desert](https://sloanreview.mit.edu/article/to-conserve-water-for-agriculture-a-solution-from-the-desert/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** דון גוסטפסון, יועץ חקלאי במחוז סן דייגו, ב־1979: הטפטוף הוכנס לקליפורניה לגידולים מסחריים כעשר שנים קודם לכן, כלומר בסביבות 1969, במטע אבוקדו ניסיוני. כבר אז השתמשו משתלות וחממות בטפטוף מסוג 'ספגטי'
+  - ציטוט: „It has been ten years since drip irrigation was introduced into California to be used on commercial agricultural crops.“
+  - [California Avocado Society 1979 Yearbook 63:47-49, C. Don Gustafson, History and Present Trends of Drip Irrigation](https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_047-049.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי ראן מידן, מנכ"ל נטפים בעת שהתראיין ב־2015, חקלאים המשתמשים בטכנולוגיה משיגים בממוצע יבול גבוה ב־50% עם תשומות נמוכות ב־50%.
+  - ציטוט: „after six successful years as CEO“
+  - [Netafim, news: Gaby Miodownik appointed CEO, 2020](https://www.netafim.com/en/news-and-events/news/Gabi-Maidovnik-CEO/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** מנכ"ל נטפים דאז ראן מידן אמר: "שמחה המציא את הטפטפת, אבל רפי באמת פיתח אותה".
+  - ציטוט: „after six successful years as CEO“
+  - [Netafim, news: Gaby Miodownik appointed CEO, 2020](https://www.netafim.com/en/news-and-events/news/Gabi-Maidovnik-CEO/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Jewage, Simcha Blass biography · reference · https://www.jewage.org/wiki/en/Article:Simcha_Blass_-_Biography
+- **src3** Jerusalem Post, a drip revolution around the world · press · https://www.jpost.com/israel-news/a-drip-revolution-around-the-world-398660
+- **src4** Times of Israel · press · https://www.timesofisrael.com/what-israeli-drips-did-for-the-world/
+- **src5** MIT Sloan Management Review · press · https://sloanreview.mit.edu/?p=34741
+- **src6** Algemeiner, 7.8.2017 · press · https://www.algemeiner.com/2017/08/07/israels-netafim-drip-irrigation-pioneer-bought-by-mexican-company-for-1-5-billion/
+- **src7** וואלה כלכלה, 2011 · press · https://finance.walla.co.il/item/1875287
+- **src8** TriplePundit, 12.2016 · press · https://triplepundit.com/2016/12/netafim-drip-irrigations-roles-feeding-9-billion-people-2050
+- **src9** JTA, 2015 · press · https://www.jta.org/jewniverse/2015/thank-this-jew-for-inventing-drip-irrigation
+- **src10** Hayter, SFU, Dynamics of Industrial Location · press · https://www.sfu.ca/~hayter/Netafim.htm
+- **src11** כלכליסט · press · https://www.calcalist.co.il/articles/0,7340,L-3722581,00.html
+- **src9001** MIT Sloan Management Review, To Conserve Water for Agriculture, a Solution from the Desert · press · https://sloanreview.mit.edu/article/to-conserve-water-for-agriculture-a-solution-from-the-desert/
+- **src9002** California Avocado Society 1979 Yearbook 63:47-49, C. Don Gustafson, History and Present Trends of Drip Irrigation · other · https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_047-049.pdf
+- **src9003** Netafim, news: Gaby Miodownik appointed CEO, 2020 · organisation · https://www.netafim.com/en/news-and-events/news/Gabi-Maidovnik-CEO/
+
+## תמונות (19)
+
+- **m1** שחור־לבן: אורי ורבר, מנהל מפעל נטפים, עומד לצד שמחה בלאס, ממציא הטפטפת, בשטח פתוח ויבש (1965).
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_werber_with_Balas.jpg · Wikimedia Commons · קרדיט: עדנה ורבר · רישיון: CC BY-SA 4.0
+- **m2** צילום ישן משנת 1946: שמחה בלאס ואייזיק שוורצמן בעבודות הנחת קו מים לקיבוץ ניר־עם, בתעלה בשטח הררי.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_794_Kibuts_Nir-am_%D7%94%D7%A0%D7%97%D7%AA_%D7%A7%D7%95_%D7%94%D7%9E%D7%99%D7%9D_1946.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: CC BY 2.5
+- **m3** שורות של צמחים ירוקים בחממה, ולצדן צינורות השקיה שחורים עם טפטפות ננעצות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Button_dripper.JPG · Wikimedia Commons · קרדיט: Borisshin · רישיון: CC BY-SA 4.0
+- **m4** צילום אוויר ישן של קיבוץ חצרים: בתים, מבני משק ומטעים בתוך נוף מדברי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatzerim.jpg · Wikimedia Commons · קרדיט: Myself · רישיון: Public domain
+- **m5** שלט דרכים בכביש בנגב מכוון אל קיבוץ חצרים ואל נטפים.
+  - מקור: https://commons.wikimedia.org/wiki/File:131332_kibbutz_hatzerim_in_the_negev_west_of_beersheba_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m11** בניין משרדי נטפים בקיבוץ חצרים, עם מזרקה ודגלים בכניסה
+  - מקור: https://commons.wikimedia.org/wiki/File:Netafim_offices_at_hatzerim.JPG · Wikimedia Commons · קרדיט: Govvy at en.wikipedia · רישיון: CC BY 3.0
+- **m18** עמדת שדה מס' 3 בחצרים: עמדה מוגנת בגג פח, לצד שלט הסבר
+  - מקור: https://commons.wikimedia.org/wiki/File:105422_kibbutz_hatzeris_-_field_position_no._3_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: זאב שטיין · רישיון: CC BY 2.5
+- **m20** בית בודד ולידו תעלת מגן עמוקה בקרקע בחצרים, צילום שחור־לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Bar-Am_Kibutz_09.jpg · Wikimedia Commons · קרדיט: מיכה בר-עם · רישיון: Public domain
+- **m21** הצריף השוודי בחצרים, שריד לצריפי הקיבוץ הראשונים
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatzerim_%2810%29.jpg · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY-SA 4.0
+- **m26** מפת סקר מ־1947 ובה מסומן מיקום חצרים ממערב לבאר שבע
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatzerim_1947.jpg · Wikimedia Commons · קרדיט: British Mandate Authorities · רישיון: Public domain
+- **m32** שלט "חצרים" ומטה עם עיטור בתהלוכת יום העצמאות, ילדים על הכתפיים
+  - מקור: https://commons.wikimedia.org/wiki/File:Yom_Ha%27atzmaut_997009327144905171.jpg · Wikimedia Commons · קרדיט: Boris Carmi · רישיון: CC BY 4.0
+- **m33** אנשים ממלאים שקי חול ובונים עמדת הגנה בקיבוץ חצרים, צילום ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%94%D7%A0%D7%92%D7%91_-_1_-_%D7%99%D7%A9%D7%95%D7%91%D7%99_%D7%A9%D7%A2%D7%A8-%D7%94%D7%A0%D7%92%D7%91_-_%D7%A7%D7%99%D7%91%D7%95%D7%A5_%D7%97%D7%A6%D7%A8%D7%99%D7%9D_-_%D7%91%D7%99%D7%95%D7%9D_%D7%94%D7%A2%D7%9C%D7%99%D7%94_%D7%9E%D7%9E%D7%9C%D7%90%D7%99%D7%9D_%D7%A9%D7%A7%D7%99_%D7%97%D7%95%D7%9C_%D7%95%D7%91%D7%95%D7%A0%D7%99%D7%9D-134758.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m34** בית הביטחון בחצרים, ועל גגו קבוצת אנשים; גדר תיל בחזית
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%98%D7%99%D7%91%D7%AA_%D7%99%D7%A4%D7%AA%D7%97_-_%D7%94%D7%92%D7%93%D7%95%D7%93_%D7%94%D7%A9%D7%9C%D7%99%D7%A9%D7%99_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%95%D7%AA_-_3_-_%D7%94%D7%9B%D7%A9%D7%A8%D7%AA_%D7%90%D7%A9%D7%93%D7%95%D7%AA-%D7%99%D7%A2%D7%A7%D7%91_-_%D7%9C%D7%90%D7%97%D7%A8_%D7%94%D7%9E%D7%A1%D7%A2_%D7%9C%D7%9E%D7%A6%D7%93%D7%94_%D7%9E%D7%97%D7%9C-131480.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m35** קרקע רצופת רגבים וסלעים שנחרשה בנגב, ובמרחק מבנים של חצרים
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%A6%D7%A8%D7%99%D7%9D_%28%D7%A7%D7%9C%D7%98%D7%94%29_-_%D7%91%D7%99%D7%9F_%D7%A8%D7%92%D7%91%D7%99_%D7%94%D7%90%D7%93%D7%9E%D7%94_%D7%94%D7%A9%D7%95%D7%9E%D7%9E%D7%94_%D7%A9%D7%A0%D7%97%D7%A8%D7%A9%D7%95_%D7%91%D7%A0%D7%92%D7%91%2C_%D7%9E%D7%A8%D7%97%D7%95%D7%A7_%D7%94%D7%A0%D7%A7%D7%95%D7%93%D7%94_%D7%94%D7%91%D7%A0%D7%95%D7%99%D7%94-JNF024744.jpeg · Wikimedia Commons · קרדיט: אברהם מלבסקי · רישיון: Public domain
+- **m37** מטע עצי פרי עם צינורות טפטוף שחורים על הקרקע, ולנסיה שבספרד
+  - מקור: https://commons.wikimedia.org/wiki/File:0.1._Caquiers_%28Partida_del_Mol%C3%AD_d%27Enmig%2C_Alginet%2C_Pa%C3%ADs_Valenci%C3%A0%29.jpg · Wikimedia Commons · קרדיט: Carolina Latorre Canet · רישיון: CC BY-SA 3.0
+- **m39** מיכלי סינון אדומים וצינורות מים במטע אגוזי פקאן בטקסס
+  - מקור: https://commons.wikimedia.org/wiki/File:20100406-NRCS-JMV-0005_-_Flickr_-_USDAgov.jpg · Wikimedia Commons · קרדיט: J. M. Villarreal/U.S. Department of Agriculture · רישיון: CC BY 2.0
+- **m40** צינור שחור עם גלגל שסתום ליד מיכלי סינון במטע בטקסס
+  - מקור: https://commons.wikimedia.org/wiki/File:20100406-NRCS-JMV-0006_-_Flickr_-_USDAgov.jpg · Wikimedia Commons · קרדיט: J. M. Villarreal/U.S. Department of Agriculture · רישיון: CC BY 2.0
+- **m42** בעל החווה ויועץ משרד החקלאות האמריקאי בודקים שסתום לחץ במטע פקאן בטקסס, 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:20111209-NRCS-LSC-0130_-_Flickr_-_USDAgov.jpg · Wikimedia Commons · קרדיט: Lance Cheung/U.S. Department of Agriculture · רישיון: CC BY 2.0
+- **m45** אשכולות עגבניות אדומות על הצמח בשדה; בקרקע נראה קו השקיה
+  - מקור: https://commons.wikimedia.org/wiki/File:Agriculture_saharienne.jpg · Wikimedia Commons · קרדיט: Massine MOUSSAOUI · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m6** סרט של ערוץ Lev Haolam על סיפור ההשקיה בטפטוף וקיבוץ חצרים, נטפים. · https://www.youtube.com/watch?v=4wspTRnwcgc · Lev Haolam
+- **m7** סרט של נטפים ארה"ב על עצמה, על התפתחות טכנולוגיית הטפטוף מהמצאת הטפטפת בראשית שנות ה־60. · https://www.youtube.com/watch?v=kq4ADDhZNHQ · Netafim USA
+- **m8** סרט על אתר המורשת של נטפים, ובו סיפור המצאת הצינור המטפטף על ידי שמחה בלאס ב־1965. · https://www.youtube.com/watch?v=xwX4ibp02wQ · liza regev
+- **m9** סיור בגלריית הגיבורים באנו – מוזיאון העם היהודי, בהקדשה לשמחה בלאס. · https://www.youtube.com/watch?v=SuEMAMQJ-TM · ANU - Museum of the Jewish People
+- **m10** סרט לטו בשבט על תולדות ההשקיה בטפטוף הישראלית. · https://www.youtube.com/watch?v=knEIdCzc_qU · Ben Bresky
+
+## מחלוקות (8)
+
+- בכמה מדינות פועלת נטפים?
+  - טיימס אוף ישראל: ב־150 מדינות ‹c52›
+  - ג'רוזלם פוסט: מוכרת בכ־110 מדינות ‹c53›
+  - JNS: פעילות ב־112 מדינות ‹c54›
+  - וואלה: בכ־110 מדינות ‹c55›
+  - TriplePundit: ביותר מ־110 מדינות ‹c56›
+- כמה חברות בנות יש לנטפים?
+  - טיימס אוף ישראל: 37 חברות בנות ‹c52›
+  - ג'רוזלם פוסט: 28 חברות בנות ‹c53›
+  - נתי ברק: 27 חברות בנות ‹c58›
+- כמה מפעלי ייצור יש לנטפים?
+  - טיימס אוף ישראל: 13 מפעלים ‹c52›
+  - ג'רוזלם פוסט: 16 מפעלי ייצור ‹c53›
+  - TriplePundit: 17 מפעלי ייצור ‹c56›
+- כמה עובדים יש לנטפים?
+  - טיימס אוף ישראל: 3,000 עובדים, מהם 2,000 במפעלי הייצור ‹c57›
+  - נתי ברק: 4,000 עובדים ברחבי העולם ‹c58›
+- כמה חברי קיבוץ יש בחצרים?
+  - וואלה: 450 חברי קיבוץ ייהנו מחלוקת התמורה ‹c59›
+  - צביקה ברקאי בכלכליסט: בקיבוץ חיים אלף איש, ו־480 חברים הם כבעלי מניות ‹c60›
+- כמה מניות מכר חצרים לפרמירה, ובכמה?
+  - וואלה: 6.5% מאחזקותיו תמורת 50 מיליון דולר, בעסקת 2011 ‹c48›
+  - כלכליסט: 6% ממניותיו תמורת 51 מיליון דולר ‹c49›
+- מי הקים את נטפים?
+  - Jewage: חוזה בין בלאס לקיבוץ, 80% לקיבוץ ו־20% לבלאס ‹c12›
+  - TriplePundit: בלאס הקים את נטפים בהשקעה של קיבוץ חצרים ‹c66›
+- מתי הגיע הטפטוף לארה"ב לראשונה?
+  - נתי ברק מנטפים: ההתקנה הראשונה בארה"ב הייתה ביוני 1970, במטע אבוקדו בצפון מחוז סן דייגו ‹c-aud-20261127-1›
+  - דון גוסטפסון, יועץ חקלאי במחוז סן דייגו, ב־1979: הטפטוף הוכנס לקליפורניה לגידולים מסחריים כעשר שנים קודם לכן, כלומר בסביבות 1969, במטע אבוקדו ניסיוני. כבר אז השתמשו משתלות וחממות בטפטוף מסוג 'ספגטי' ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://israeled.org/timeline/drip-irrigation-is-invented-by-netafim/
+- מחלוקת שנרשמה במחקר: תאריך ההסכם והקמת נטפים: סוף 1964, 10.8.1965 או ינואר 1966
+- מחלוקת שנרשמה במחקר: שנת ההמצאה: ניסוי ב-1959, פיתוח 1960-65, או סיפור העץ בשנות ה-30
+- מחלוקת שנרשמה במחקר: יש הטוענים שהאגרונום יעקב מוטס הוא הממציא האמיתי
+- מחלוקת שנרשמה במחקר: בלאס מתואר פולני-ישראלי או ישראלי

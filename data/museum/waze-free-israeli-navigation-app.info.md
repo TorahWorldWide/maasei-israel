@@ -1,0 +1,342 @@
+# דף מידע: שלושה ישראלים ומתנדבים מיפו את הארץ ובנו את ווייז, שגוגל קנתה ביותר ממיליארד דולר
+
+`waze-free-israeli-navigation-app` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c38** ווייז נולדה ב-2007 כפתרון לעומסי תנועה בתל אביב, עיר הולדתו של לוין, ויש לה 150 מיליון משתמשים חודשיים.
+  - ציטוט: „Waze was born in 2007 as a solution to help deal with congestion issues in Tel Aviv, Levine’s home town.“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 2 · confirmed
+- **c41** ווייז נוסדה על ידי הישראלים אורי לוין, אהוד שבתאי ועמיר שנער, שכולם עבדו בעבר בקומברס.
+  - ציטוט: „Levine founded Waze alongside fellow Israelis Ehud Shabtai and Amir Shinar. All three had at some point worked at technology company Comverse.“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 12 · confirmed
+- **c47** אהוד שבתאי היה נלהב ממכשיר GPS שקיבל מחבר והחליט לכתוב אפליקציה לשיתוף מידע על מצלמות מהירות.
+  - ציטוט: „He was enthusiastic about the product, and decided to write an application that would allow people to share information about speed cameras.“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · שורה 41 · confirmed
+- **c50** עמיר שנער התחיל בווייז כאחד מיותר מ-1,500 מתנדבים שמיפו את ישראל בשלבים הראשונים.
+  - ציטוט: „He started at Waze as one of more than 1,500 volunteers who mapped Israel in the early stages of the application.“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · שורה 44 · confirmed
+- **c30** גוגל רכשה את ווייז ב-2013, לפי הדיווחים תמורת יותר ממיליארד דולר.
+  - ציטוט: „In 2013 – shortly after the app made the inaugural CNBC Disruptor 50 list – Alphabet's Google acquired Waze, reportedly for more than $1 billion.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 10 · confirmed
+- **c29** לפי CNBC, מה שהיה פעם סטארטאפ ישראלי קטן מונה היום יותר מ-140 מיליון משתמשים חודשיים בעולם.
+  - ציטוט: „What was once a small Israeli startup now has more than 140 million monthly users worldwide.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 9 · confirmed
+- **c66** המפה שנבנתה בישראל לקחה כשלוש שנים וכיסתה 35,126 קילומטרים.
+  - ציטוט: „The completed map took about three years to build and now covers 35,126 kilometers in Israel.“
+  - [Jerusalem Post](https://www.jpost.com/Metro/Features/Waze-to-make-commuting-easier) · שורה 13 · confirmed
+- **c48** חברת מפה טענה שהפר זכויות יוצרים והייתה מוכנה לקנות ממנו את האפליקציה אך לא לאפשר שימוש במפות שלה.
+  - ציטוט: „Mapa was prepared to buy the application from him, but would not allow him to use the maps.“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · שורה 41 · confirmed
+- **c49** שבתאי החליט למחוק את המפות של מפה וליצור מפות חדשות לגמרי.
+  - ציטוט: „At this point, he decided to delete Mapa's maps and create completely new ones.“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · שורה 41 · confirmed
+- **c57** בתנאי השימוש של FreeMap Israel ב-2006 נכתב שמטרת הפרויקט ליצור מאגר דיגיטלי חופשי של מפת ישראל בעזרת קהילת המשתמשים.
+  - ציטוט: „The purpose of the project is to create a free digital database of the map of Israel with the help of the community of users“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 9 · confirmed
+- **c28** מאלוי סיפר שבתחילת הדרך המייסדים השתמשו במכניקות משחק כדי למשוך אנשים לאפליקציה.
+  - ציטוט: „In the beginning, the guys used game mechanics just to get people to come on the app because we didn’t have much for people to do.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 8 · confirmed
+- **c42** לוין מייחס את הצלחתו בחלקו לשש שנות שירות בצה"ל.
+  - ציטוט: „Father-of-five Levine credits his success in part to his six years serving in the Israel Defense Forces.“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 10 · confirmed
+- **c51** כשווייז הושקה ב-2009 תיאר אורי לוין את הפוטנציאל למהפכה עולמית שמקורה בישראל.
+  - ציטוט: „with the potential of a global revolution which originates in Israel“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · שורה 47 · confirmed
+- **c21** ג'ון מאלוי מ-BlueRun Ventures הוביל את ההשקעה המקורית של 14 מיליון דולר בווייז.
+  - ציטוט: „John Malloy, a general partner with BlueRun Ventures, who led the original $14 million investment in Waze.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 2 · confirmed
+- **c23** מאלוי סיפר שההימור של המשקיעים היה שהמייסדים יוכלו לשבש את הקרטוגרפיה המסורתית ושהעיתוי מתאים.
+  - ציטוט: „Our bet was basically that they could disrupt old-fashioned cartography, and that they were at just the right time to begin trying it.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 5 · confirmed
+- **c24** לדברי מאלוי, אנשי תעשיית המפות המסורתית טענו לאורך השנים שמה שווייז רצתה לעשות הוא בלתי אפשרי.
+  - ציטוט: „Throughout the history of this company, anytime you’d talk to people from the traditional map industry they’d argue what Waze wanted to do was impossible.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 7 · confirmed
+- **c40** לוין סיפר שב-2010, כשחיפשו סבב גיוס שני, נותר להם כסף לחודש בערך אך הצליחו לגייס.
+  - ציטוט: „We were about a month away from running out but were able to raise the capital.“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 11 · confirmed
+- **c18** ווייז גייסה עוד 30 מיליון דולר ב-2011, וסך הגיוס הפרטי הגיע ל-67 מיליון דולר.
+  - ציטוט: „It went on to raise a further $30 million in 2011, which took it to $67 million in private funding in total.“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 7 · confirmed
+- **c16** ברדין כתב שאחת הטעויות של ווייז הייתה ההערכה של סבב A, שדילל משמעותית את המייסדים.
+  - ציטוט: „One of Waze’s mistakes was the valuation of its A round which significantly diluted the founders.“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 6 · confirmed
+- **c27** לדברי מאלוי, פריצת הדרך הגיעה כשנועם ברדין נכנס כמנכ"ל ועבר לקליפורניה.
+  - ציטוט: „But our big break was when Noam Bardin came in as CEO and he moved to California.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 14 · confirmed
+- **c70** ברדין אמר שכשהתחיל בווייז היו בה כ-14,000 משתמשים, והיום יש 140 מיליון משתמשים פעילים חודשיים.
+  - ציטוט: „When Bardin started at Waze, he said the company had maybe 14,000 users. Today, Waze has 140 million monthly active users“
+  - [TechCrunch, 10.11.2020](https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021) · שורה 5 · confirmed
+- **c19** ברדין כתב שכשגוגל השיקה ניווט חינמי, המשקיעים הישראלים הציעו להתמקד בסינגפור או ברומניה כדי להימנע מעימות בארה"ב.
+  - ציטוט: „When Google came out with free Turn-by-Turn navigation, stealing our thunder, the response of our Israeli investors was that we should focus on Singapore or Romania instead of the US“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 10 · confirmed
+- **c67** מ-2009 ווייז התרחבה ל-4.5 מיליון משתמשים ביותר מ-45 מדינות.
+  - ציטוט: „Since 2009, Waze has expanded to 4.5 million users in over 45 countries; 27.7% are active users.“
+  - [Jerusalem Post](https://www.jpost.com/Metro/Features/Waze-to-make-commuting-easier) · שורה 27 · confirmed
+- **c46** לפי VentureBeat ב-2012, ל-ווייז היו יותר מ-15 מיליון משתמשים ונתוני התנועה שלה אמינים מספיק כדי להזין דיווחי תנועה בטלוויזיה המקומית.
+  - ציטוט: „With more than 15 million users, Waze’s traffic data has become reliable enough that it’s even powering local TV traffic reports.“
+  - [Globes, VentureBeat names Waze founder in top ten mobile industry shapers](https://en.globes.co.il/en/article-1000735555) · שורה 42 · confirmed
+- **c22** לפי פורצ'ן, גוגל גברה על מציעות מוקדמות כמו אפל ופייסבוק.
+  - ציטוט: „beating out earlier suitors like Apple (AAPL) and Facebook (FB)“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 1 · confirmed
+- **c3** דווח כי עסקה בין ווייז לפייסבוק קרסה בגלל התעקשות פייסבוק שצוות ווייז יעבור לאחד ממתקני המו"פ שלה באירופה או בארה"ב.
+  - ציטוט: „a deal between Waze and Facebook had broken down over Facebook’s insistence that the Waze team relocate to one of its existing R&D facilities in Europe or the US“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 7 · confirmed
+- **c4** לפי הדיווחים, הנהגת ווייז התעקשה להישאר בישראל.
+  - ציטוט: „Waze’s leadership reportedly insisted on remaining in Israel.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 8 · confirmed
+- **c63** ברדין כתב שעסקת פייסבוק הייתה אמורה להיסגר ב-25 דולר למניה.
+  - ציטוט: „At the time, the Facebook deal was supposed to close for $25 per share.“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 23 · confirmed
+- **c1** גוגל ווייז הודיעו במשותף שהחברה הישראלית נמכרה לגוגל תמורת 1.1 מיליארד דולר.
+  - ציטוט: „Google and Waze mutually announcing that the Israeli company had sold itself to the search engine giant for $1.1 billion.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 4 · confirmed
+- **c9** נועם ברדין כתב שהנפקה מסיטה תשומת לב לבנקאים ולעורכי דין, ושהם העדיפו להקדיש את זמנם לקהילת ווייז.
+  - ציטוט: „choosing the path of an IPO often shifts attention to bankers, lawyers and the happiness of Wall Street, and we decided we’d rather spend our time with you, the Waze community.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 17 · confirmed
+- **c6** לדברי אנליסטים רבים, המניע של גוגל לרכישה היה לא לשפר את האפליקציה שלה אלא למנוע מפייסבוק פרס.
+  - ציטוט: „Although Waze’s 50 million users will help beef up Google Maps, many analysts believe that Google’s motivation in buying Waze was not to improve its own app“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 12 · confirmed
+- **c59** אחד התנאים שהמייסדים התעקשו עליו היה שווייז תישאר יחידה עסקית אוטונומית בתוך גוגל ותמשיך לפעול מישראל.
+  - ציטוט: „One of the conditions that Waze founders insisted on was that the app would remain an autonomous business unit within Google and would continue to operate from Israel.“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 10 · confirmed
+- **c5** סגן נשיא בגוגל, בריאן מקלנדון, כתב שצוות פיתוח המוצר של ווייז יישאר בישראל ויפעל בנפרד בינתיים.
+  - ציטוט: „the Waze product development team will remain in Israel and operate separately for now.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 10 · confirmed
+- **c13** אורי לוין, מייסד שותף ונשיא ווייז, אמר שהחברה גאה מאוד בשורשיה הישראליים ושלא צפה לעבור למקום אחר.
+  - ציטוט: „Waze co-founder and President Uri Levine said that the company is very proud of its Israeli roots, and that he did not foresee moving anywhere.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 8 · confirmed
+- **c62** ברדין כתב שגוגל נתנה לווייז עצמאות לגדול מ-10 מיליון משתמשים חודשיים ל-150 מיליון.
+  - ציטוט: „we had a better click with the engineering team, they gave us independence to grow from 10 million monthly users to 150 million“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 23 · confirmed
+- **c71** ברדין ציין שרבים ציפו שווייז תיכשל תחת גוגל תוך שנה.
+  - ציטוט: „Bardin noted that many expected Waze to fail under Google’s ownership within a year.“
+  - [TechCrunch, 10.11.2020](https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021) · שורה 8 · confirmed
+- **c37** סוכנות FEMA השתמשה באפליקציה בסופת סנדי כדי לספק מידע על מיקומי דלק בזמן מחסור.
+  - ציטוט: „The app was used by FEMA during Hurricane Sandy to provide information on available fuel locations in the midst of gas shortages“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 16 · confirmed
+- **c34** ווייז דיווחה באפריל 2020 שמשתמשיה ברחבי העולם נהגו 60% פחות קילומטרים לעומת חודשיים קודם.
+  - ציטוט: „Waze reported in April 2020 that its users across the globe were driving 60% fewer miles compared to two months prior“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 13 · confirmed
+- **c10** ראש הממשלה נתניהו איחל לברדין בטלפון "מזל טוב" ו"מברוק".
+  - ציטוט: „Netanyahu wished Bardin a “mazal tov” and a “mabrouk,” the Arabic term for congratulations.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 19 · confirmed
+- **c12** נתניהו ציין שמיליארד דולר צפוי להיכנס בקרוב לארץ.
+  - ציטוט: „by the fact that a billion dollars would soon be brought into the country“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 20 · confirmed
+- **c11** לפי הכתבה, ישראלים יכולים להתגאות באחת מאפליקציות המובייל החדשניות ביותר, שפותחה בישראל ונמכרה בסכום הגבוה ביותר אי פעם לשירות צרכני.
+  - ציטוט: „Israelis can be proud that one of the most innovative mobile apps, developed right here, is fetching the largest amount of money ever for a consumer-oriented service“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 19 · confirmed
+- **c25** מאלוי סיפר שהתסכול הישראלי הממושך מהיעדר חברת טכנולוגיה צרכנית פורצת דרך גרם לתחושה שווייז היא אוצר לאומי.
+  - ציטוט: „Maybe Silicon Valley people don’t understand it, but to us this felt like a national treasure to Israel.“
+  - [Fortune, 13.6.2013](https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/) · שורה 21 · confirmed
+- **c58** לפי גלובס, כל אחד מ-100 העובדים שעזרו להקים את החברה קיבל יותר ממיליון דולר.
+  - ציטוט: „Each of the 100 employees who had helped to found the company received more than $1 million while the entrepreneurs received tens of millions of dollars“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 8 · confirmed
+- **c39** ווייז נמכרה לגוגל ב-2013 תמורת 1.15 מיליארד דולר, ולוין עזב למחרת.
+  - ציטוט: „When Waze was sold to Google in 2013 for $1.15 billion, Levine left the next day“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 3 · confirmed
+- **c20** ברדין עבר לגוגל אחרי הרכישה, בניגוד לאורי לוין שמנהל כעת את FeeX.
+  - ציטוט: „Bardin transitioned over to Google following the Waze acquisition, unlike his fellow co-founder Uri Levine, who is now running FeeX“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 13 · confirmed
+- **c44** לוין אמר שווייז הייתה מגדלור לתעשייה ושיזמים רבים אומרים לו שהם רוצים להיות גדולים ממנה.
+  - ציטוט: „Waze was a beacon to the rest of the industry and acting as a target, with many entrepreneurs telling me they want to be bigger than Waze“
+  - [Jewish News (UK), על אורי לוין](https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/) · שורה 17 · confirmed
+- **c8** בארה"ב ביקרו חלק מהמבקרים וקראו למשרד המשפטים לעצור את העסקה משום שהיא תחזק את שליטת גוגל בשירותי המובייל.
+  - ציטוט: „some critics are calling on the Department of Justice to put a stop to the deal, as it will give Google even greater domination in the mobile services area.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 15 · confirmed
+- **c7** לפי דיווח ב"דה מרקר", רגולטורים אירופיים דרשו ערבויות שגוגל לא תוסיף את מידע המשתמשים של ווייז למאגר המשתמשים שלה.
+  - ציטוט: „European regulators as demanding “guarantees” that Google will not add Waze’s user information to its own user database“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 14 · confirmed
+- **c32** האפליקציה זכתה לביקורת על כך שהיא עלולה להסיח את דעת נהגים שנדרשים להשתמש בטלפון בזמן הנהיגה כדי לדווח.
+  - ציטוט: „The app's innovation has had led to backlash in the past, for potentially distracting drivers, who must use their phones behind the wheel to make reports on Waze.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 11 · confirmed
+- **c31** ב-2018 חוקקי חוק בלוס אנג'לס איימו בצעדים משפטיים על ווייז בשל קיצורי דרך שגרמו לעומס בכבישים צדדיים.
+  - ציטוט: „In 2018, it faced threats of legal action by Los Angeles lawmakers for suggesting shortcuts that ended up causing more congestion on side roads not prepared to handle high amounts of traffic.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 11 · confirmed
+- **c33** אורי לוין השיב לביקורת ואמר שווייז מפזרת מחדש את התנועה ליצירת מצב תנועה טוב יותר לכולם.
+  - ציטוט: „In that sense, Waze redistributes traffic to create a better traffic situation for everyone“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 12 · confirmed
+- **c52** תביעה ייצוגית-שותפותית ושל זכויות יוצרים בהיקף של מיליוני שקלים הוגשה נגד ווייז בבית המשפט המחוזי בתל אביב.
+  - ציטוט: „A multi-million-shekel partnership and copyright lawsuit has been filed against popular navigating app Waze in the Tel Aviv District Court.“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 5 · confirmed
+- **c53** התובעים טוענים שהמייסד אהוד שבתאי נטל לעצמו את הפרויקט.
+  - ציטוט: „that Waze cofounder Ehud Shabtai appropriated the project for himself“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 5 · confirmed
+- **c55** בית המשפט העליון דחה את הערעור על ההחלטה שלא לנהל תובענה ייצוגית, אך הבהיר שהטענות עצמן אינן חסרות בסיס.
+  - ציטוט: „but made it clear that the allegations themselves were not groundless“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 7 · confirmed
+- **c56** ווייז הגיבה שהיא מגיבה בעניינים משפטיים רק בבית המשפט ולא בתקשורת.
+  - ציטוט: „We comment on legal matters only in court, not in the media.“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 24 · confirmed
+- **c35** ווייז פיטרה 5% מכוח האדם העולמי שלה בספטמבר 2020 וסגרה לצמיתות משרדים באסיה-פסיפיק ובאמריקה הלטינית.
+  - ציטוט: „Waze laid off 5% of its global workforce in September 2020 and permanently closed offices in the Asia-Pacific and Latin America regions.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 13 · confirmed
+- **c36** ווייז סגרה את שירות הנסיעות המשותפות Waze Carpool בספטמבר.
+  - ציטוט: „The company also shutdown Waze Carpool in September, a service connecting Wazers with similar commutes to carpool.“
+  - [CNBC, 1.12.2022](https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html) · שורה 14 · confirmed
+- **c60** המנכ"ל לשעבר נועם ברדין עזב את החברה ב-2020 בנסיבות שנויות במחלוקת, לאחר חיכוך על תרבות העבודה בגוגל.
+  - ציטוט: „former CEO Noam Bardin left the company in controversial circumstances in 2020, after friction that arose over the corporate culture at Google“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 11 · confirmed
+- **c61** ברדין התלונן על תרבות הנכונות הפוליטית בגוגל וטען שגוגל לא מקדמת מספיק את ווייז בחנויות.
+  - ציטוט: „Bardin also lamented the culture of political correctness at the tech giant, and insisted that Google was not promoting the Waze app sufficiently in stores“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 22 · confirmed
+- **c65** לפי ג'רוזלם פוסט, אהוד שבתאי קיבל מכשיר GPS ליום הולדתו ב-2005 ואז החל לפתח את ווייז.
+  - ציטוט: „When Software engineer Ehud Shabtai received a hand held device with a GPS for his birthday in 2005“
+  - [Jerusalem Post](https://www.jpost.com/Metro/Features/Waze-to-make-commuting-easier) · שורה 8 · confirmed
+- **c68** שבתאי הקים עם הישראלים עמיר שנער ואורי לוין את ווייז והשיק את גרסת הבטא בישראל ב-2008.
+  - ציטוט: „Shabtai teamed up with fellow Israelis Amir Shinar, now vice-president of research and development, and Uri Levine, president, to found Waze and launch the beta version of the program in Israel in 2008.“
+  - [Jerusalem Post](https://www.jpost.com/Metro/Features/Waze-to-make-commuting-easier) · שורה 10 · confirmed
+- **c69** ברדין לא הקים את החברה; המייסדים הם שבתאי, שנער ולוין שהקימו את ווייז בישראל ב-2008.
+  - ציטוט: „That credit goes to Ehud Shabtai, Amir Shinar and Uri Levine who started Waze in Israel in 2008.“
+  - [TechCrunch, 10.11.2020](https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021) · שורה 4 · confirmed
+- **c17** ווייז גייסה 12 מיליון דולר בסבב A במרץ 2008.
+  - ציטוט: „Waze raised its $12 million Series A funding round in March 2008.“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 7 · confirmed
+- **c14** נועם ברדין, מנכ"ל ומייסד שותף של ווייז, אישר בפוסט בלינקדאין שגוגל הסכימה לשלם 1.15 מיליארד דולר.
+  - ציטוט: „A blog post on LinkedIn from Noam Bardin, who is CEO and co-founder of Waze, confirms that Google agreed to a $1.15 billion deal to buy the company.“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 4 · confirmed
+- **c2** לפי מקורות בחברה, גוגל שילמה מיליארד דולר במזומן ועוד 100 מיליון דולר בתשלומי ביצועים במזומן ובמניות גוגל לעובדים.
+  - ציטוט: „Google won, buying Waze for $1 billion in cash, with an additional $100 million in performance payouts in cash and Google stock for employees, company sources said.“
+  - [Times of Israel, 2013](https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/) · שורה 6 · confirmed
+- **c54** לפי גלובס, גוגל ישראל רכשה את האפליקציה משבתאי ב-2013 תמורת כמעט מיליארד דולר.
+  - ציטוט: „which acquired the app from Shabtai in 2013 for nearly $1 billion“
+  - [Globes, Developers sue Waze founder for share of IP](https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612) · שורה 6 · confirmed
+- **c15** הערכות בתקשורת לגבי מחיר העסקה נעו בין 1.1 ל-1.3 מיליארד דולר.
+  - ציטוט: „media estimates had varied from $1.1 billion to $1.3 billion“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · שורה 4 · confirmed
+- **c64** לפי גלובס, ב-2023 משתמשים בווייז כ-150 מיליון איש בעולם מדי יום.
+  - ציטוט: „which is used by about 150 million people worldwide every day“
+  - [Globes, Waze fails to reach its destination](https://en.globes.co.il/en/article-1001451145) · שורה 18 · confirmed
+- **c79** הוקרה: פרס אפליקציית המובייל הטובה ביותר של איגוד GSM, 2013
+  - ציטוט: „won the Best Overall Mobile App by the GSM Association in the 2013 Global Mobile Awards“
+  - [Globes: Waze wins Best Mobile App award in Barcelona](https://en.globes.co.il/en/article-1000825700) · שורה 40 · confirmed
+- **c80** ב-2013 העניק איגוד GSM לווייז את פרס אפליקציית המובייל הטובה ביותר.
+  - ציטוט: „won the Best Overall Mobile App by the GSM Association in the 2013 Global Mobile Awards“
+  - [Globes: Waze wins Best Mobile App award in Barcelona](https://en.globes.co.il/en/article-1000825700) · שורה 40 · confirmed
+- **c81** רשות הסחר הפדרלית בארה"ב החליטה בהמשך שלא לערער על העסקה.
+  - ציטוט: „the FTC will not interfere with the acquisition“
+  - [Engadget: FTC will not challenge Google's $1 billion Waze acquisition](https://www.engadget.com/2013/10/01/ftc-will-not-challenge-google-waze-acquisition/) · שורה 4 · confirmed
+- **c85** 1.3 מיליארד דולר
+  - ציטוט: „which news provider Reuters said had been sold for $1.3bn, although terms were undisclosed.“
+  - [Globes: Google to buy Waze for $1.3b](https://globalventuring.com/blog/2013/06/13/qualcomm-ventures-nets-10x-on-waze/?format=md) · שורה 1 · confirmed
+- **c-aud-20261127-1** נועם ברדין הודיע בנובמבר 2020 על פרישתו ועזב את החברה בתחילת 2021, לאחר חיכוך על תרבות העבודה בגוגל.
+  - ציטוט: „Bardin said he will stay on through January 2021 to help find the right person and aid with the transition.“
+  - [TechCrunch, Waze CEO Noam Bardin to leave company in early 2021, 10 Nov 2020](https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** TechCrunch: שלושה, אהוד שבתאי, עמיר שנער ואורי לוין
+  - ציטוט: „That credit goes to Ehud Shabtai, Amir Shinar and Uri Levine who started Waze in Israel in 2008.“
+  - [TechCrunch, Waze CEO Noam Bardin to leave company in early 2021, 10 Nov 2020](https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** גלובס: גם אריק גילון היה ממייסדי ווייז; הוא הכיר בין השותפים והחזיק 0.3% מהמניות
+  - ציטוט: „His involvement in Waze's founding team included introducing the other partners, which led to the founding of the company.“
+  - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Jewish News (UK), על אורי לוין · press · https://www.jewishnews.co.uk/where-theres-a-will-theres-a-waze/
+- **src2** Globes, The Waze millionaires · press · https://en.globes.co.il/en/article-1000851150
+- **src3** CNBC, 1.12.2022 · press · https://www.cnbc.com/2022/12/01/how-googles-waze-changed-from-its-early-days-as-car-travel-is-remade.html
+- **src4** Jerusalem Post · press · https://www.jpost.com/Metro/Features/Waze-to-make-commuting-easier
+- **src6** Globes, Developers sue Waze founder for share of IP · press · https://en.globes.co.il/en/article-developers-sue-waze-founder-for-share-of-ip-1001316612
+- **src7** Fortune, 13.6.2013 · press · https://fortune.com/2013/06/13/early-waze-backer-maps-out-investment-thesis/
+- **src8** The Next Web, 6.4.2014 · press · https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal
+- **src9** TechCrunch, 10.11.2020 · press · https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021
+- **src10** Globes, VentureBeat names Waze founder in top ten mobile industry shapers · press · https://en.globes.co.il/en/article-1000735555
+- **src11** Times of Israel, 2013 · press · https://www.timesofisrael.com/you-have-reached-your-destination-why-waze-went-with-google/amp/
+- **src12** Globes, Waze fails to reach its destination · press · https://en.globes.co.il/en/article-1001451145
+- **src13** Globes: Waze wins Best Mobile App award in Barcelona · press · https://en.globes.co.il/en/article-1000825700
+- **src14** Engadget: FTC will not challenge Google's $1 billion Waze acquisition · press · https://www.engadget.com/2013/10/01/ftc-will-not-challenge-google-waze-acquisition/
+- **src15** Globes: Google to buy Waze for $1.3b · press · https://globalventuring.com/blog/2013/06/13/qualcomm-ventures-nets-10x-on-waze/?format=md
+- **src9001** TechCrunch, Waze CEO Noam Bardin to leave company in early 2021, 10 Nov 2020 · press · https://techcrunch.com/2020/11/10/waze-ceo-noam-bardin-to-leave-company-in-early-2021/
+
+## תמונות (17)
+
+- **m1** מסך ניווט של Waze המוצג דרך Apple CarPlay, עם מסלול, מגבלת מהירות ודיווחים של משתמשים על המפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Utilisation_de_Waze_via_Apple_CarPlay.png · Wikimedia Commons · קרדיט: Futurhit12 · רישיון: CC BY-SA 4.0
+- **m2** צילום מסך של אפליקציית הניווט Waze, עם הוראת פנייה ימינה ומסלול על המפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waze_app_screenshot.jpg · Wikimedia Commons · קרדיט: DirtyPotatoEditor · רישיון: CC BY-SA 4.0
+- **m3** צילום מסך של Waze בבודפשט, עם משתמשים ואירועי תנועה על המפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waze_Budapesten.PNG · Wikimedia Commons · קרדיט: Waze · רישיון: CC BY-SA 3.0
+- **m4** שלט מואר עם סמל הרוח המחייכת ושם Waze, באירוע של Waze בניו יורק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waze_W10_Event_%2815412760511%29.jpg · Wikimedia Commons · קרדיט: René C. Nielsen from Brooklyn, United States · רישיון: CC BY-SA 2.0
+- **m5** הלוגו הישן של Waze: דמות מחייכת על גלגלים לצד השם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waze_logo.jpg · Wikimedia Commons · קרדיט: waze Mobile · רישיון: CC BY-SA 3.0
+- **m6** הלוגו של Waze משנת 2022, בשחור ולבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waze_logo_2022.png · Wikimedia Commons · קרדיט: UnknownUnknown · רישיון: Public domain
+- **m7** מסך הכניסה לעורך המפות של Waze בפורטוגזית של ברזיל, שבו מתנדבים מעדכנים את המפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:WikiBrasilEditorEntrada.png · Wikimedia Commons · קרדיט: Thiagob76 · רישיון: CC BY-SA 3.0
+- **m8** סמארטפון על לוח המחוונים של אופנוע טריומף, עם מסך ניווט של Waze.
+  - מקור: https://commons.wikimedia.org/wiki/File:2018_Triumph_Tiger_1200_XRt_%284%29.jpg · Wikimedia Commons · קרדיט: Cjp24 · רישיון: CC BY-SA 4.0
+- **m9** רכב של שיירת הפרסומות של סיבוב צרפת, ועל גגו שלט עם סמל Waze, לצד צופים בצד הדרך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tour_de_France_2022%2C_%C3%A9tape_3_the_caravan_at_Genner%2C_Denmark_%28hh%29.jpg · Wikimedia Commons · קרדיט: Thomas Dahlstrøm Nielsen · רישיון: CC BY-SA 4.0
+- **m16** רכב של Waze, שותפת התנועה הרשמית של סיבוב צרפת, עובר ליד צופים בצד הכביש ב-2022
+  - מקור: https://commons.wikimedia.org/wiki/File:2022-07-08_-_TDF_-_Belonchamp_-_327.jpg · Wikimedia Commons · קרדיט: A.BourgeoisP · רישיון: CC BY-SA 4.0
+- **m17** רכב "בטיחות השיירה" עם שלט Waze על הגג, בסיבוב צרפת 2022
+  - מקור: https://commons.wikimedia.org/wiki/File:2022-07-08_-_TDF_-_Belonchamp_-_504.jpg · Wikimedia Commons · קרדיט: A.BourgeoisP · רישיון: CC BY-SA 4.0
+- **m18** רכב "בטיחות השיירה" עם שלט Waze בראש שיירת הפרסומות, ליד טנדר של השיירה, סיבוב צרפת 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:TdF_2023-08_%28177%29.jpg · Wikimedia Commons · קרדיט: Cjp24 · רישיון: CC BY-SA 4.0
+- **m20** מכונית תכולה בצבעי Waze עם סמל הרוח המחייכת, בסיבוב צרפת 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:TdF_2023-08_%28284%29.jpg · Wikimedia Commons · קרדיט: Cjp24 · רישיון: CC BY-SA 4.0
+- **m21** אורי לוין, ממייסדי ווייז, מדבר במיקרופון באירוע, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Levine_2019.jpg · Wikimedia Commons · קרדיט: Campus Party Brasil · רישיון: CC BY-SA 2.0
+- **m24** אורי לוין, ממייסדי ווייז, מצטלם עם שלושה גברים מול קיר המפות במרכז בקרת התנועה של מדיין
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Levine_visita_el_Centro_de_Control_de_Tr%C3%A1nsito_de_Medell%C3%ADn_%2815661650047%29.jpg · Wikimedia Commons · קרדיט: Secretaría de Movilidad de Medellín from Medellín, Colombia · רישיון: CC BY 2.0
+- **m25** אורי לוין משוחח עם אנשי מרכז בקרת התנועה של מדיין, מול קיר מפות ענק
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Levine_visita_el_Centro_de_Control_de_Tr%C3%A1nsito_de_Medell%C3%ADn_%2815821594996%29.jpg · Wikimedia Commons · קרדיט: Secretaría de Movilidad de Medellín from Medellín, Colombia · רישיון: CC BY 2.0
+- **m26** אורי לוין ואנשי צוות מול מסכי המפות והמצלמות במרכז בקרת התנועה של מדיין
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Levine_visita_el_Centro_de_Control_de_Tr%C3%A1nsito_de_Medell%C3%ADn_%2815845052351%29.jpg · Wikimedia Commons · קרדיט: Secretaría de Movilidad de Medellín from Medellín, Colombia · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m10** כתבה ברומנית על רכישת סטארטאפ הניווט הישראלי Waze בידי גוגל בסכום של יותר ממיליארד דולר. · https://www.youtube.com/watch?v=XhZrCNx0Hxc · PublikaOnlineTV
+- **m11** אורי לוין, ממייסדי Waze, מספר על דרכה של החברה, בסרטון מהערוץ שלו. · https://www.youtube.com/watch?v=c0QsCU7nrOY · Uri Levine
+- **m12** אורי לוין מסביר כיצד נבנתה מפת Waze: מהמפה הריקה ועד מיפוי בעזרת המשתמשים, בסרטון מהערוץ שלו. · https://www.youtube.com/watch?v=j65UCIMbDCk · Uri Levine
+- **m13** הרצאה של אורי לוין, מייסד שותף ונשיא Waze, באוניברסיטה הפתוחה על הטכנולוגיה שמאחורי Waze ועל היזמות שמאחורי הקלעים. · https://www.youtube.com/watch?v=blmKfPN3PRA · The Open University of Israel
+- **m14** ראיון עם מנכ"ל Waze על הדרך מסטארטאפ לתופעה עולמית ועל הרכישה בידי גוגל. · https://www.youtube.com/watch?v=mc6OkwJn7Io · Comparably
+
+## מחלוקות (7)
+
+- מאיפה ומתי קיבל שבתאי את מכשיר ה-GPS?
+  - לפי גלובס, הוא קיבל את המכשיר מחבר ‹c47›
+  - לפי ג'רוזלם פוסט, הוא קיבל אותו ליום הולדתו ב-2005 ואז החל לפתח את ווייז ‹c65›
+- מתי נולדה ווייז ומתי הושקה?
+  - לפי Jewish News, ווייז נולדה ב-2007 ‹c38›
+  - לפי ג'רוזלם פוסט, גרסת הבטא הושקה בישראל ב-2008 ‹c68›
+  - לפי TechCrunch, השלושה הקימו את ווייז בישראל ב-2008 ‹c69›
+  - לפי גלובס, ווייז הושקה ב-2009 ‹c51›
+- כמה גייסה ווייז בסבב הראשון?
+  - לפי The Next Web, 12 מיליון דולר בסבב A, במרץ 2008 ‹c17›
+  - לפי פורצ'ן, ההשקעה המקורית בהובלת מאלוי הייתה 14 מיליון דולר ‹c21›
+- האם נועם ברדין היה ממייסדי ווייז?
+  - The Next Web מכנה אותו מנכ"ל ומייסד שותף ‹c14›
+  - לפי TechCrunch, ברדין לא הקים את החברה, והמייסדים הם שבתאי, שנער ולוין ‹c69›
+- כמה שילמה גוגל על ווייז?
+  - לפי הדיווח בעת ההודעה המשותפת על העסקה, 1.1 מיליארד דולר ‹c1›
+  - לפי מקורות בחברה, מיליארד דולר במזומן ועוד 100 מיליון דולר בתשלומי ביצועים לעובדים ‹c2›
+  - לפי ברדין בלינקדאין, 1.15 מיליארד דולר ‹c14›
+  - לפי Jewish News, 1.15 מיליארד דולר ‹c39›
+  - 1.3 מיליארד דולר ‹c85›
+  - לפי גלובס, כמעט מיליארד דולר ‹c54›
+  - לפי CNBC, יותר ממיליארד דולר ‹c30›
+  - הערכות בתקשורת נעו בין 1.1 ל-1.3 מיליארד דולר ‹c15›
+- כמה משתמשים יש לווייז?
+  - לפי CNBC, יותר מ-140 מיליון משתמשים חודשיים ‹c29›
+  - לפי Jewish News, 150 מיליון משתמשים חודשיים ‹c38›
+  - לפי ברדין בגלובס, 150 מיליון משתמשים חודשיים ‹c62›
+  - לפי גלובס, ב-2023 כ-150 מיליון איש בעולם מדי יום ‹c64›
+- כמה מייסדים היו לווייז?
+  - TechCrunch: שלושה, אהוד שבתאי, עמיר שנער ואורי לוין ‹c-aud-20261127-2›
+  - גלובס: גם אריק גילון היה ממייסדי ווייז; הוא הכיר בין השותפים והחזיק 0.3% מהמניות ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מחיר הרכישה: כ-1.1 עד 1.3 מיליארד דולר; נועם ברדין אישר 1.15 מיליארד, ויקיפדיה מציינת 1.3 מיליארד
+- מחלוקת שנרשמה במחקר: זהות המייסדים והזכות לקרדיט: מקורות מציינים את שבתאי, שינר ולוין, ויש תביעה של מפתחים על קניין רוחני של FreeMap
+- מחלוקת שנרשמה במחקר: מועד היווסדות: כ-2006 (FreeMap Israel) לעומת 2008 (Waze)
+- מחלוקת שנרשמה במחקר: לא אומת מקור המציין במפורש שהמייסדים יהודים או ישראלים; אפשר להשלים באמצעות ביוגרפיה של אורי לוין

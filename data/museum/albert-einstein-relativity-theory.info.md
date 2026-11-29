@@ -1,0 +1,372 @@
+# דף מידע: אלברט איינשטיין ניסח את תורת היחסות, וליקוי חמה ב-1919 הפך אותו לסלבריטי בינלאומי
+
+`albert-einstein-relativity-theory` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (85)
+
+- **c2** איינשטיין גדל במשפחה יהודית ממעמד הביניים במינכן.
+  - ציטוט: „Albert Einstein grew up in a middle-class Jewish family in Munich“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 10 · confirmed
+- **c3** 1905 הייתה אחת השנים הפוריות ביותר בקריירה המדעית של הפיזיקאי היהודי-גרמני אלברט איינשטיין.
+  - ציטוט: „The year 1905 was one of the most productive years in the scientific career of the Jewish-German physicist Albert Einstein.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 18 · confirmed
+- **c9** בשנת 1905 לבדה פרסם איינשטיין לא פחות מארבעה מאמרים פורצי דרך בעת עבודתו בלשכת הפטנטים.
+  - ציטוט: „producing no fewer than four groundbreaking articles in 1905 alone“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 17 · confirmed
+- **c80** חיפוש בן עשר שנים הוביל את איינשטיין לתורת היחסות הכללית.
+  - ציטוט: „His 10-year search led to the theory of general relativity.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 25 · confirmed
+- **c15** בנובמבר 1915 השלים איינשטיין את תורת היחסות הכללית, שאותה ראה כיצירת המופת שלו.
+  - ציטוט: „In November 1915 Einstein finally completed the general theory of relativity, which he considered to be his masterpiece.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 33 · confirmed
+- **c38** שתי משלחות נשלחו לבדוק את התחזית: אחת לאי פרינסיפה ואחת לסוברל שבצפון ברזיל.
+  - ציטוט: „One set sail for the island of Principe, off the coast of West Africa, and the other to Sobral in northern Brazil“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 40 · confirmed
+- **c25** לאחר חודשים של ניתוח הודיעו אדינגטון ודייסון בנובמבר שממצאיהם תומכים בתורת היחסות הכללית.
+  - ציטוט: „After several months of analysis, Eddington and Dyson announced in November that their findings supported the theory of general relativity.“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 14 · confirmed
+- **c26** ההכרזה הפכה מיד את איינשטיין, פיזיקאי מוכר במידה בינונית, לסלבריטי בינלאומי.
+  - ציטוט: „The announcement immediately elevated Einstein, a moderately well-known physicist, to international celebrity.“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 14 · confirmed
+- **c5** כיוון שלא מצא משרת הוראה, קיבל איינשטיין משרה כעוזר טכני בלשכת הפטנטים השוויצרית.
+  - ציטוט: „as he was unable to find a teaching post, he accepted a position as technical assistant in the Swiss Patent Office“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 2 · confirmed
+- **c47** איינשטיין נשאר בברלין עד 1933, אז ויתר על אזרחותו מסיבות פוליטיות והגר לאמריקה.
+  - ציטוט: „remained in Berlin until 1933 when he renounced his citizenship for political reasons and emigrated to America“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 3 · confirmed
+- **c41** איינשטיין קיבל את פרס נובל לפיזיקה על האפקט הפוטואלקטרי ולא על תורות היחסות.
+  - ציטוט: „he received word that he had received the Nobel Prize for Physics, but for the photoelectric effect rather than for his relativity theories“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 45 · confirmed
+- **c52** איינשטיין זכה במדליית קופלי ב-1925 ובמדליית פרנקלין ב-1935.
+  - ציטוט: „including the Copley Medal of the Royal Society of London in 1925, and the Franklin Medal of the Franklin Institute in 1935“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 11 · confirmed
+- **c1** אלברט איינשטיין נולד באולם שבווירטמברג, גרמניה, ב-14 במרץ 1879.
+  - ציטוט: „Albert Einstein was born at Ulm, in Württemberg, Germany, on March 14, 1879.“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 2 · confirmed
+- **c4** ב-1896 נכנס איינשטיין לפוליטכניקום הפדרלי השוויצרי בציריך כדי להכשיר אותו כמורה לפיזיקה ולמתמטיקה.
+  - ציטוט: „in 1896 he entered the Swiss Federal Polytechnic School in Zurich to be trained as a teacher in physics and mathematics“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 2 · confirmed
+- **c6** לפי The Forward, חלומו של איינשטיין היה להיות פרופסור, אך אף בית ספר לא הסכים לשכור אותו.
+  - ציטוט: „His dream was to become a professor, but no school would hire him.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 4 · confirmed
+- **c7** לפי The Forward, איינשטיין פרסם מודעות בעיתונים שבהן הציע לתת שיעורים פרטיים במתמטיקה לילדים.
+  - ציטוט: „Einstein placed newspaper classified ads offering to tutor kids in math.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 5 · confirmed
+- **c10** תורת היחסות הפרטית קבעה שחוקי הפיזיקה זהים גם לגופים הנעים במערכות התמד שונות.
+  - ציטוט: „Einstein introduced his special theory of relativity, which held that the laws of physics are the same even for objects moving in different inertial frames“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 18 · confirmed
+- **c11** מאמר רביעי מ-1905 עסק ביחס היסודי בין מסה לאנרגיה, מושגים שנתפסו קודם כנפרדים לחלוטין.
+  - ציטוט: „A fourth paper concerned the fundamental relationship between mass and energy, concepts viewed previously as completely separate.“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 18 · confirmed
+- **c12** בתחילה התעלמה קהילת הפיזיקאים ממאמריו של איינשטיין מ-1905.
+  - ציטוט: „were ignored by the physics community. This began to change after he received the attention of just one physicist“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 27 · confirmed
+- **c13** בעקבות דברי השבח של פלנק וניסויים שאישרו בהדרגה את תיאוריותיו, הוזמן איינשטיין להרצות בכנסים בינלאומיים ועלה במהירות בעולם האקדמי.
+  - ציטוט: „Einstein was invited to lecture at international meetings, such as the Solvay Conferences, and he rose rapidly in the academic world.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 29 · confirmed
+- **c77** ב-1914 מונה איינשטיין למנהל מכון קייזר וילהלם לפיזיקה ולפרופסור באוניברסיטת ברלין.
+  - ציטוט: „In 1914 he was appointed Director of the Kaiser Wilhelm Physical Institute and Professor in the University of Berlin.“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 3 · confirmed
+- **c78** ב-1913 הגיע איינשטיין לאוניברסיטת ברלין ומונה למנהל מכון קייזר וילהלם לפיזיקה.
+  - ציטוט: „In 1913, he arrived at the University of Berlin, where he was made director of the Kaiser Wilhelm Institute for Physics.“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 20 · confirmed
+- **c14** במשך עשר השנים שלאחר מכן התעסק איינשטיין בניסוח תיאוריית כבידה במונחי עקמומיות של מרחב-זמן.
+  - ציטוט: „For the next 10 years, Einstein would be absorbed with formulating a theory of gravity in terms of the curvature of space-time.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 32 · confirmed
+- **c64** איינשטיין הבחין באפשרות של עדשה כבידתית כבר ב-1912 אך פרסם זאת רק 24 שנים אחר כך.
+  - ציטוט: „Einstein noticed the possibility of gravitational lensing back in 1912, but he only published his ideas and the related calculations 24 years later.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 39 · confirmed
+- **c18** איינשטיין היה משוכנע שהיחסות הכללית נכונה, בין השאר משום שחזתה במדויק את הקדמת הפריהליון של מרקורי.
+  - ציטוט: „Einstein was convinced that general relativity was correct because of its mathematical beauty and because it accurately predicted the precession of the perihelion of Mercury“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 36 · confirmed
+- **c16** לפי בריטניקה, המתמטיקאי דוד הילברט השלים פרטים מתמטיים והגיש מאמר על יחסות כללית חמישה ימים לפני איינשטיין, לצערו של איינשטיין.
+  - ציטוט: „the mathematician David Hilbert, who had organized the lectures at his university and had been corresponding with Einstein, then completed these details and submitted a paper in November on general relativity just five days before Einstein“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 33 · confirmed
+- **c17** איינשטיין והילברט הניחו מאחוריהם את המחלוקת ונשארו חברים.
+  - ציטוט: „Later they patched up their differences and remained friends.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 33 · confirmed
+- **c19** איינשטיין חישב סטייה של כ-1.75 שניות קשת בקרן אור של כוכב רחוק העוברת ליד קצה השמש.
+  - ציטוט: „In the case of a ray of light originating from a distant star and passing near the edge of the Sun, Einstein calculated a deflection of about 1.75 arc seconds.“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 8 · confirmed
+- **c23** אור השמש מחשיך את אור הכוכבים הקרובים ומסתיר אותם מהצופים בכדור הארץ, ולכן אי אפשר היה לבדוק את התחזית בתנאים רגילים.
+  - ציטוט: „sunlight drowns out the light from nearby stars, making them invisible to observers on Earth“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 9 · confirmed
+- **c69** לפי קניפיק, איינשטיין עצמו הציע להשתמש בליקוי חמה כמבחן כבר ב-1911.
+  - ציטוט: „Einstein himself proposed using an eclipse as a test back in 1911, well before the theory was published in 1915“
+  - [Bloomberg Opinion, 28.5.2019](https://www.bloomberg.com/opinion/articles/2019-05-28/einstein-s-theory-of-relativity-was-confirmed-as-world-war-abated) · שורה 18 · confirmed
+- **c61** ב-1913 כתב איינשטיין לג'ורג' הייל, מנהל מצפה הר ווילסון, ושאל אם אפשר לראות כוכבים ליד השמש.
+  - ציטוט: „In 1913, Einstein sent a letter to the astronomer George Hale, who was the director of Mount Wilson Observatory“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 27 · confirmed
+- **c62** משלחת אסטרונומית גרמנית תכננה לצפות בליקוי חמה ב-21 באוגוסט 1914 בקרים, אך פרצה מלחמת העולם הראשונה.
+  - ציטוט: „A German astronomical expedition was planning to perform observations during a full solar eclipse on August 21, 1914 in the Crimea area in Russia.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 33 · confirmed
+- **c66** האסטרונום הגרמני ארווין פינלי-פרוינדליך נעצר בניסיון התצפית ב-1914.
+  - ציטוט: „After the 1914 attempt led to the arrest of the German astronomer Erwin Finlay-Freundlich“
+  - [Bloomberg Opinion, 28.5.2019](https://www.bloomberg.com/opinion/articles/2019-05-28/einstein-s-theory-of-relativity-was-confirmed-as-world-war-abated) · שורה 20 · confirmed
+- **c20** בפברואר 1919 יצאו שתי קבוצות אסטרונומים מהמצפות של גריניץ' וקיימברידג' לסוברל שבברזיל ולפרינסיפה.
+  - ציטוט: „In February 1919 two teams of astronomers from the Greenwich and Cambridge observatories set out for Sobral, Brazil, and Príncipe“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 6 · confirmed
+- **c21** את המשלחות ארגנו פרנק דייסון מהמצפה המלכותי בגריניץ' וארתור אדינגטון מאוניברסיטת קיימברידג'.
+  - ציטוט: „The purpose of the expeditions, arranged by Frank Dyson of the Royal Greenwich Observatory and Arthur Eddington of Cambridge University“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 6 · confirmed
+- **c67** לפי בלומברג, נתיב ליקוי 1919 עבר בעיקר מעל האוקיינוס ובאזורים סבוכים באמזונס ובאגן הקונגו.
+  - ציטוט: „The path went mostly over ocean, and where it did cross land, it was over some of the most impenetrable parts of the Amazon“
+  - [Bloomberg Opinion, 28.5.2019](https://www.bloomberg.com/opinion/articles/2019-05-28/einstein-s-theory-of-relativity-was-confirmed-as-world-war-abated) · שורה 21 · confirmed
+- **c60** לפי The Forward, ב-29 במאי 1919 חזו אדינגטון וצוותו באחד מליקויי החמה הארוכים של המאה ה-20, במשך שש דקות ו-51 שניות.
+  - ציטוט: „For six minutes and 51 seconds on May 29, 1919, Eddington and his team witnessed one of the longest solar eclipses of the 20th century.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 27 · confirmed
+- **c24** ביום ליקוי החמה נאבק צוות פרינסיפה בשמים מעוננים לסירוגין, והצוות בברזיל נאלץ להשתמש בטלסקופ גיבוי באיכות נמוכה יותר.
+  - ציטוט: „On the day of the eclipse the Príncipe team struggled with intermittently cloudy skies, and the team in Brazil had to resort to a lower-quality backup telescope“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 10 · confirmed
+- **c63** מנהלי המשלחות ודייסון קבעו שהתוצאות אינן משאירות כמעט ספק שכיפוף האור סביב השמש מתרחש.
+  - ציטוט: „The results of the expeditions to Sobral and Principe leave almost no doubt in the fact that the curving of light around the sun is indeed occurring“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 34 · confirmed
+- **c30** לפי בריטניקה, התוצאות הוכרזו בלונדון ב-6 בנובמבר בישיבה משותפת של החברה המלכותית והחברה האסטרונומית המלכותית.
+  - ציטוט: „On November 6 the results were announced in London at a joint meeting of the Royal Society and the Royal Astronomical Society.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 40 · confirmed
+- **c28** לפי ESA, ההכרזה בלונדון ב-8 בנובמבר 1919 על תוצאות חיוביות סימנה את החלפת תורת הכבידה של ניוטון.
+  - ציטוט: „The announcement of favourable results in London on 8 November 1919 signalled the replacement of“
+  - [ESA, Relativity and the 1919 eclipse](https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse) · שורה 4 · confirmed
+- **c57** לפי The Forward, הניו יורק טיימס שלח לסקר את ההכרזה את כתב הגולף שלו, כי לא היה מוכן לחדשות.
+  - ציטוט: „The New York Times, which was so unprepared for the news that it sent its golf reporter to cover the announcement“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 28 · confirmed
+- **c31** לפי גוטפרוינד, ב-7 בנובמבר 1919 פורסמה בלונדון טיימס כתבה שדיווחה על תוצאות התצפיות.
+  - ציטוט: „On November 7, 1919, a news article was published in the British paper London Times“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 15 · confirmed
+- **c65** לפי גוטפרוינד, הכתבה הזכירה לאנשים את עוצמת השכל האנושי והראתה שאפשר שיתוף פעולה בינלאומי במדע.
+  - ציטוט: „The article reminded people of the intelligence of the human mind and showed them that there could be international cooperation in science.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 40 · confirmed
+- **c68** לפי קניפיק בבלומברג, ההישג עזר להפיג את המרירות שהותירה המלחמה.
+  - ציטוט: „The feat helped dissolve bitterness left by the war“
+  - [Bloomberg Opinion, 28.5.2019](https://www.bloomberg.com/opinion/articles/2019-05-28/einstein-s-theory-of-relativity-was-confirmed-as-world-war-abated) · שורה 24 · confirmed
+- **c56** לפי The Forward, מעט אנשים מחוץ לגרמניה שמעו על איינשטיין בראשית 1919.
+  - ציטוט: „Very few people outside of Germany had ever heard of Albert Einstein in the early part of 1919.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 3 · confirmed
+- **c29** לפי ESA, איינשטיין, ברלינאי בן 40, הפך מיד למדען המפורסם ביותר בעולם.
+  - ציטוט: „a 40-year old Berliner called Albert Einstein, at once became the most famous scientist in the world“
+  - [ESA, Relativity and the 1919 eclipse](https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse) · שורה 4 · confirmed
+- **c39** לפי בריטניקה, איינשטיין הפך כמעט מיד לפיזיקאי מפורסם עולמית, יורשו של אייזק ניוטון.
+  - ציטוט: „Almost immediately, Einstein became a world-renowned physicist, the successor to Isaac Newton.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 43 · confirmed
+- **c79** לפי גוטפרוינד, התגלית עוררה התרגשות בקהילה המדעית ובציבור, ואיינשטיין הפך לסופרסטאר בן לילה.
+  - ציטוט: „it ignited a big excitement and interest in the scientific community and the general public, and Einstein became a superstar overnight.“
+  - [Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040) · שורה 13 · confirmed
+- **c27** הסיקור התקשורתי הדגיש שרק קומץ אנשים בעולם יכולים להבין את עבודתו של איינשטיין.
+  - ציטוט: „emphasizing that there were only a handful of people in the world who could understand it“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 14 · confirmed
+- **c58** לפי The Forward, איינשטיין הפך מיד למפורסם והוכר בכל מקום.
+  - ציטוט: „Einstein instantly became famous, recognized wherever he went.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 29 · confirmed
+- **c70** לפי מכון קאבלי, משלחת הליקוי של 1919 סיפקה הוכחה ניסויית שהעלתה את איינשטיין לעמודים הראשונים בעולם.
+  - ציטוט: „it was the 1919 eclipse expedition that provided experimental evidence that the theory was correct, which catapulted Einstein onto the front pages“
+  - [Kavli Institute for Cosmology, Cambridge, on the 1919 eclipse, 29.5.2019](https://www.kicc.cam.ac.uk/node/288) · שורה 5 · confirmed
+- **c40** ב-1921 יצא איינשטיין לראשון בסיורים עולמיים, וביקר בארצות הברית, אנגליה, יפן וצרפת.
+  - ציטוט: „In 1921 Einstein began the first of several world tours, visiting the United States, England, Japan, and France.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 45 · confirmed
+- **c55** כשהתגרש ממילבה ב-1919 הסכים איינשטיין לתת לה את הכסף שיקבל אם יזכה בפרס נובל.
+  - ציטוט: „When he finally divorced Mileva in 1919, he agreed to give her the money he might receive if he ever won a Nobel Prize.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 30 · confirmed
+- **c71** לפי מכון קאבלי, היחסות הכללית הפכה לאבן הפינה של הבנתנו את היקום.
+  - ציטוט: „general relativity has become the cornerstone of our understanding of the Universe we live in“
+  - [Kavli Institute for Cosmology, Cambridge, on the 1919 eclipse, 29.5.2019](https://www.kicc.cam.ac.uk/node/288) · שורה 9 · confirmed
+- **c35** לפי ESA, לוויין הִיפַּרקוס חש בכיפוף קרני האור גם מכוכבים בשמי הלילה, בזווית ישרה לשמש.
+  - ציטוט: „the European satellite sensed the bending of light rays even from stars in the night sky, at right angles to the Sun“
+  - [ESA, Relativity and the 1919 eclipse](https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse) · שורה 13 · confirmed
+- **c75** ב-2016 צפו מדענים לראשונה בגל כבידה.
+  - ציטוט: „In 2016, scientists made the first observation of a gravitational wave.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 31 · confirmed
+- **c36** איינשטיין היה פציפיסט לכל חייו, ואחד מארבעה אינטלקטואלים בגרמניה שחתמו על מניפסט נגד כניסת גרמניה למלחמה.
+  - ציטוט: „he was only one of four intellectuals in Germany to sign a manifesto opposing“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 38 · confirmed
+- **c37** בנובמבר 1918 תיווכו איינשטיין ומקס בורן הסכמה שפתרה את המשבר בעקבות תפיסת אוניברסיטת ברלין בידי סטודנטים רדיקליים.
+  - ציטוט: „Together with Max Born, Einstein brokered a compromise that resolved it.“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 39 · confirmed
+- **c51** איינשטיין היה פציפיסט ער שזוהה בציבור עם התנועה הציונית.
+  - ציטוט: „An outspoken pacifist who was publicly identified with the Zionist movement“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 8 · confirmed
+- **c50** איינשטיין שיתף פעולה עם חיים ויצמן בהקמת האוניברסיטה העברית בירושלים.
+  - ציטוט: „he collaborated with Dr. Chaim Weizmann in establishing the Hebrew University of Jerusalem“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 4 · confirmed
+- **c49** הוצעה לאיינשטיין נשיאות מדינת ישראל והוא סירב.
+  - ציטוט: „he was offered the Presidency of the State of Israel, which he declined“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 4 · confirmed
+- **c46** בדצמבר 1932, חודש לפני שהיטלר הפך לקנצלר, החליט איינשטיין להגר לארצות הברית.
+  - ציטוט: „In December 1932, a month before Adolf Hitler became chancellor of Germany, Einstein made the decision to emigrate to the United States“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 23 · confirmed
+- **c48** ב-1939, לפי הצעתו של לאו סילארד, כתב איינשטיין לנשיא רוזוולט.
+  - ציטוט: „In 1939, at the urging of the Hungarian physicist Leo Szilard, Einstein wrote to President Franklin D. Roosevelt“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 28 · confirmed
+- **c72** איינשטיין נעשה אחרי המלחמה בהירושימה מעורר פעיל לפירוק נשק גרעיני והקים את הוועדה לשעת חירום של מדענים אטומיים.
+  - ציטוט: „he became an advocate for nuclear disarmament. He formed the Emergency Committee of Atomic Scientists“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 12 · confirmed
+- **c8** לפי The Forward, מדענים גרמנים טינו לאיינשטיין על שבחר להמשיך לעבוד על תיאוריות משלו במהלך מלחמת העולם הראשונה.
+  - ציטוט: „They were also holding a grudge against Einstein for his choice to keep working on his own theories during World War I“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 6 · confirmed
+- **c59** לפי The Forward, מדענים גרמנים לא רצו לעזור לאיינשטיין, ומדענים אירופים אחרים נמנעו משיתוף פעולה עם גרמנים אחרי מלחמת העולם הראשונה.
+  - ציטוט: „No German scientists wanted to help (see above: Einstein the crackpot), and other European scientists had shunned working with Germans after World War I.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 24 · confirmed
+- **c45** איינשטיין, פציפיסט ויהודי, הפך למטרה לעוינות בגרמניה של ויימאר.
+  - ציטוט: „A longtime pacifist and a Jew, Einstein became the target of hostility in Weimar Germany“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 23 · confirmed
+- **c43** לפי The Forward, מאה מדענים כתבו נגד איינשטיין וכינוסים נגד תורת היחסות נערכו בברלין.
+  - ציטוט: „One hundred scientists authored a screed against Einstein. Anti-relativity rallies were held in Berlin.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 9 · confirmed
+- **c44** לפי The Forward, עד עליית היטלר לשלטון הוכרז איינשטיין אויב המדינה ועל ראשו הוטל כביכול פרס של 5,000 דולר.
+  - ציטוט: „By the time Hitler rose to power, Einstein was declared an enemy of the state with a reported $5,000 bounty on his head.“
+  - [The Forward, How the 1919 solar eclipse made Albert Einstein famous](https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/) · שורה 9 · confirmed
+- **c22** לפי בריטניקה, תורת היחסות הכללית, שפורסמה ב-1915, עדיין התקבלה בספקנות בקרב מדענים רבים.
+  - ציטוט: „which had been published in 1915 and was still regarded with skepticism by many scientists.“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · שורה 6 · confirmed
+- **c34** לפי ESA, גם אחרי חצי מאה של תצפיות ליקוי דומות אמרו מבקרים שייתכן שגיאה של 20% בתוצאות.
+  - ציטוט: „After half a century of similar eclipse observations of the shifting stars, critics still said that there could be a 20% error in the results.“
+  - [ESA, Relativity and the 1919 eclipse](https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse) · שורה 11 · confirmed
+- **c73** איינשטיין לא התבקש להשתתף בפרויקט מנהטן מפני שממשלת ארה"ב חשדה בדעותיו הסוציאליסטיות והפציפיסטיות.
+  - ציטוט: „was never asked to participate in the resulting Manhattan Project, as the U.S. government suspected his socialist and pacifist views“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 28 · confirmed
+- **c74** איינשטיין הלך והתבודד מעמיתיו, שהתמקדו בעיקר בתורת הקוונטים.
+  - ציטוט: „Einstein became increasingly isolated from many of his colleagues, who were focused mainly on the quantum theory“
+  - [History.com, Albert Einstein](https://www.history.com/articles/albert-einstein) · שורה 26 · confirmed
+- **c76** ב-1916 פרסם איינשטיין את מאמרו על תורת היחסות הכללית.
+  - ציטוט: „in 1916 he published his paper on the general theory of relativity“
+  - [NobelPrize.org, Albert Einstein – Biographical](https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/) · שורה 7 · confirmed
+- **c42** ב-1929 גילה האסטרונום אדווין האבל שהיקום אכן מתפשט.
+  - ציטוט: „In 1929 astronomer Edwin Hubble found that the universe was indeed expanding“
+  - [Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career](https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career) · שורה 46 · confirmed
+- **c81** לפי אתר החברה על שם מקס פלנק, מכון קייזר וילהלם לפיזיקה הוקם סוף סוף ב-1917, ואיינשטיין שימש מנהלו.
+  - ציטוט: „It was finally set up in 1917 – with Einstein serving as its Director.“
+  - [Max Planck Society, Director in the attic](https://www.mpg.de/9695595/einstein-in-berlin) · שורה 5 · confirmed
+- **c-aud-20261127-1** במרץ 1919 יצאו שתי קבוצות אסטרונומים מהמצפות של גריניץ' וקיימברידג', אחת לאי פרינסיפה ואחת לסוברל שבצפון ברזיל.
+  - ציטוט: „sailed on March 8 on the Anselm ship“
+  - [José P. S. Lemos, Shadow of the Moon and general relativity: Einstein, Dyson, Eddington and the 1919 light deflection (arXiv 1912.05587)](https://ar5iv.arxiv.org/html/1912.05587) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי בריטניקה, כשיצאו משלחות הליקוי ב-1919, מדענים רבים עדיין קיבלו בספקנות את היחסות הכללית, שפורסמה ב-1915.
+  - ציטוט: „which had been published in 1915 and was still regarded with skepticism by many scientists“
+  - [Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity](https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-29 במאי 1919 צפו אדינגטון וצוותו בפרינסיפה בליקוי החמה, שהשלב המלא שלו נמשך שם 302 שניות, כחמש דקות.
+  - ציטוט: „the 302 seconds of totality“
+  - [José P. S. Lemos, Shadow of the Moon and general relativity: Einstein, Dyson, Eddington and the 1919 light deflection (arXiv 1912.05587)](https://ar5iv.arxiv.org/html/1912.05587) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ב-2015 צפו מדענים לראשונה בגל כבידה.
+  - ציטוט: „The gravitational waves were detected on September 14, 2015“
+  - [LIGO Caltech, Gravitational Waves Detected 100 Years After Einstein's Prediction, 11 Feb 2016](https://www.ligo.caltech.edu/news/ligo20160211) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-1921 יצא לראשון בסיורים עולמיים, וביקר בארצות הברית ובאנגליה; ב-1922 ביקר גם בצרפת וביפן.
+  - ציטוט: „His tour of Japan in November 1922 was arranged by Sanehiko Yamamoto“
+  - [University of Florida Libraries, Einstein exhibit](https://exhibits.uflib.ufl.edu/Einstein/index.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** משוואות היחסות הכללית מתיישבות עם יקום דינמי, אבל ב-1917 הוסיף להן איינשטיין קבוע קוסמולוגי כדי לתאר יקום סטטי; אחרי שהאסטרונום אדווין האבל גילה ב-1929 שהיקום מתפשט, זנח איינשטיין את הקבוע.
+  - ציטוט: „Prevailing scientific opinion held that the universe was static, so Einstein introduced a mathematical“
+  - [APS News, This Month in Physics History: February 1917: Einstein's biggest blunder, July 2005](https://www.aps.org/apsnews/2005/07/february-1917-einsteins-biggest-blunder) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** איינשטיין היה פציפיסט כל חייו, ובאוקטובר 1914, אחרי פרוץ המלחמה, היה אחד מארבעה אינטלקטואלים בגרמניה שחתמו על "קריאה לאירופים", מניפסט פציפיסטי נגד רוח המלחמה.
+  - ציטוט: „im Oktober 1914 mit dem Manifest“
+  - [Bundeszentrale für politische Bildung (APuZ), Prophet des Friedens](https://www.bpb.de/apuz/28986/prophet-des-friedens?p=3) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** איינשטיין הגיע לברלין, ונועד לעמוד בראש מכון קייזר וילהלם לפיזיקה שתוכנן להקים.
+  - ציטוט: „was delayed by the outbreak of World War I“
+  - [Max Planck Society, Einstein and the Kaiser Wilhelm Institute for Physics](https://www.mpg.de/9695595) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** History.com, Albert Einstein · press · https://www.history.com/articles/albert-einstein
+- **src2** Frontiers for Young Minds, Hanoch Gutfreund, 4.5.2022 · press · https://kids.frontiersin.org/articles/10.3389/frym.2022.747040
+- **src3** Encyclopaedia Britannica, Albert Einstein: General relativity and teaching career · reference · https://www.britannica.com/biography/Albert-Einstein/General-relativity-and-teaching-career · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src4** Encyclopaedia Britannica, the solar eclipse that made Albert Einstein a science celebrity · reference · https://www.britannica.com/story/the-solar-eclipse-that-made-albert-einstein-a-science-celebrity · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src5** NobelPrize.org, Albert Einstein – Biographical · official · https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
+- **src6** The Forward, How the 1919 solar eclipse made Albert Einstein famous · press · https://forward.com/culture/594625/albert-einstein-solar-eclipse-1919-relativity-jewish/
+- **src7** Bloomberg Opinion, 28.5.2019 · press · https://www.bloomberg.com/opinion/articles/2019-05-28/einstein-s-theory-of-relativity-was-confirmed-as-world-war-abated
+- **src8** ESA, Relativity and the 1919 eclipse · organisation · https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse
+- **src9** Kavli Institute for Cosmology, Cambridge, on the 1919 eclipse, 29.5.2019 · organisation · https://www.kicc.cam.ac.uk/node/288
+- **src10** Max Planck Society, Director in the attic · press · https://www.mpg.de/9695595/einstein-in-berlin
+- **src9001** José P. S. Lemos, Shadow of the Moon and general relativity: Einstein, Dyson, Eddington and the 1919 light deflection (arXiv 1912.05587) · reference · https://ar5iv.arxiv.org/html/1912.05587
+- **src9002** LIGO Caltech, Gravitational Waves Detected 100 Years After Einstein's Prediction, 11 Feb 2016 · official · https://www.ligo.caltech.edu/news/ligo20160211
+- **src9003** University of Florida Libraries, Einstein exhibit · organisation · https://exhibits.uflib.ufl.edu/Einstein/index.html
+- **src9004** APS News, This Month in Physics History: February 1917: Einstein's biggest blunder, July 2005 · organisation · https://www.aps.org/apsnews/2005/07/february-1917-einsteins-biggest-blunder
+- **src9005** Bundeszentrale für politische Bildung (APuZ), Prophet des Friedens · official · https://www.bpb.de/apuz/28986/prophet-des-friedens?p=3
+- **src9006** Max Planck Society, Einstein and the Kaiser Wilhelm Institute for Physics · organisation · https://www.mpg.de/9695595
+
+## תמונות (28)
+
+- **m1** איינשטיין עומד ליד לוח גיר ומחזיק גיר ביד, בצילום מהרצאה בווינה ב-1921 לפי תיאור ויקישיתוף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg · Wikimedia Commons · קרדיט: Ferdinand Schmutzer / Adam Cuerden · רישיון: Public domain
+- **m3** דיוקן קרוב של איינשטיין המבוגר, עם שיער לבן פרוע ומעיל צמר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head.jpg · Wikimedia Commons · קרדיט: Photograph by Orren Jack Turner, Princeton, N.J. Modified with Photoshop by PM_Poon and later by Dantadd. · רישיון: Public domain
+- **m4** תצלום קבוצתי של משתתפי ועידת סולבאי 1927 בפיזיקה קוונטית, ובהם איינשטיין, יושבים ועומדים מול בניין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg · Wikimedia Commons · קרדיט: Benjamin Couprie · רישיון: Public domain
+- **m5** דיוקן מצולם של איינשטיין בחליפה ועניבה, מודפס על נייר עם כיתוב "Dr. Max Einstein"; לפי ויקישיתוף הצילום משנת 1921.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_1921.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing Studio, active 1905 - 1977 · רישיון: CC0
+- **m9** דיוקן צד של איינשטיין הצעיר בצילום חום-קרם, עם חתימת הצלם Mishkin בפינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_by_Mishkin%2C_1921.png · Wikimedia Commons · קרדיט: Herman Mishkin. NY · רישיון: Public domain
+- **m10** דיוקן שחור-לבן של איינשטיין בפרופיל, בחליפה ועניבה על רקע כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_photo_1921.jpg · Wikimedia Commons · קרדיט: Underwood and Underwood, New York · רישיון: Public domain
+- **m11** איינשטיין יושב מול כוננית ספרים, ידיו שלובות לפניו; לפי ויקישיתוף הצילום משנת 1921.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein%2C_1921%2C_SFA002010156.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m12** איינשטיין ואשתו אלזה עומדים בחוץ בוושינגטון, ברקע בניין ה-War and Navy, לפי תיאור ויקישיתוף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_u_Elsa_Einstein_1921_NY_31011.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing Collection · רישיון: Public domain
+- **m13** דיוקן איינשטיין מול לוח גיר, ומתחתיו ציטוט בגרמנית על פשטות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_-_Zitat.jpg · Wikimedia Commons · קרדיט: Ferdinand Schmutzer · רישיון: CC BY 3.0
+- **m20** לוחית זיכרון על בית ברחוב אדלצרייטר 12 במינכן: איינשטיין חי בו מ-1885 עד 1894
+  - מקור: https://commons.wikimedia.org/wiki/File:Adlzreiterstr._12_Muenchen-3.jpg · Wikimedia Commons · קרדיט: Rufus46 · רישיון: CC BY-SA 3.0
+- **m21** איינשטיין הקטן בצילום סטודיו, לפי התיאור אחד הצילומים המוקדמים ביותר שלו
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_age_3.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m22** איינשטיין בסירת מפרש שלו ליד מזח בקפוט
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein%2C_a_biographical_portrait_-_Anton_Reiser%2C_1930_p75.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m23** ספל עם תמונת איינשטיין בגיל כשבע, שעמד בארון בחדר המוזיקה שלו בפרינסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Alberteinsteinbi0000cath_0053.jpg · Wikimedia Commons · קרדיט: Lotte Jacobi · רישיון: Public domain
+- **m24** איינשטיין מקפל מפרש בסירה בקפוט, בעזרת אדם שלא זוהה
+  - מקור: https://commons.wikimedia.org/wiki/File:Alberteinsteinbi0000cath_0055.jpg · Wikimedia Commons · קרדיט: Lotte Jacobi · רישיון: Public domain
+- **m26** איינשטיין ולאופולד אינפלד בחדר העבודה בפרינסטון, בזמן כתיבת "התפתחות הפיזיקה"
+  - מקור: https://commons.wikimedia.org/wiki/File:Alberteinsteinbi0000cath_0058.jpg · Wikimedia Commons · קרדיט: Lotte Jacobi · רישיון: Public domain
+- **m27** איינשטיין ואשתו אלזה יושבים מול משפחת דה גרוט בטירת קנטקרוא במורטסל, 1933
+  - מקור: https://commons.wikimedia.org/wiki/File:Groepsportret_Albert_Einstein_en_zijn_echtgenote_met_prof._A._De_Groodt_en_zijn_gezin_1933_barcode_910000272739.jpg · Wikimedia Commons · קרדיט: Unknown · רישיון: Public domain
+- **m28** איינשטיין בן כחמש בקירוב, בצילום סטודיו של הצלם י' אלברט ממינכן
+  - מקור: https://commons.wikimedia.org/wiki/File:The_5-year-old_Einstein.jpg · Wikimedia Commons · קרדיט: Josef Albert · רישיון: Public domain
+- **m29** איינשטיין ואחותו מאיה בילדותם
+  - מקור: https://commons.wikimedia.org/wiki/File:ETH-BIB-Einstein%2C_Albert_%281879-1955%29%2C_Winteler-Einstein%2C_Maja_%281881-1951%29-Portrait-Portr_03143-A.tif · Wikimedia Commons · קרדיט: Unbekannt · רישיון: Public domain
+- **m30** איינשטיין כנער יושב על רקע נוף מצויר בצילום סטודיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein_age_14.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m31** איינשטיין בן 16 בצילום סטודיו בארוֹ, 1895
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Einstein%2C_the_16-year-old_prodigy.jpg · Wikimedia Commons · קרדיט: Gottfried Wolfsgruber (1859 -) · רישיון: Public domain
+- **m32** הבית בארוֹ שבו התגורר איינשטיין ב-1895/1896 בעת לימודיו בקנטונסשולה
+  - מקור: https://commons.wikimedia.org/wiki/File:Home_Albert_Einstein_1895.jpg · Wikimedia Commons · קרדיט: Photo: Saippuakauppias, 2007 · רישיון: CC BY 2.5
+- **m33** ביתו של איינשטיין ברחוב מרסר 112 בפרינסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:112mercer.JPG · Wikimedia Commons · קרדיט: Ekem · רישיון: CC BY-SA 3.0
+- **m34** מבט רחב על בית איינשטיין ברחוב מרסר בפרינסטון, צילום מ-2023
+  - מקור: https://commons.wikimedia.org/wiki/File:2023-12-02_15_23_14_Wide_view_of_the_Albert_Einstein_House_on_Mercer_County_Route_583_%28Mercer_Street%29_in_Princeton%2C_Mercer_County%2C_New_Jersey.jpg · Wikimedia Commons · קרדיט: Famartin · רישיון: CC BY-SA 4.0
+- **m39** צילום של ליקוי החמה ב-1919, שצולם בטלסקופ בן 4 אינץ' בסובראל בידי אנדרו קרומלין
+  - מקור: https://commons.wikimedia.org/wiki/File:1919_eclipse_%28iau1907c%29.tif · Wikimedia Commons · קרדיט: F. W. Dyson, A. S. Eddington, and C. Davidson · רישיון: CC BY 4.0
+- **m41** ארתור אדינגטון, ציור פחם וגיר של סמואל ג'ונסון וולף, 1934
+  - מקור: https://commons.wikimedia.org/wiki/File:Arthur_Stanley_Eddington_by_Samuel_Johnson_Woolf%2C_1934%2C_charcoal_and_chalk_on_paper%2C_from_the_National_Portrait_Gallery_as_a_gift_of_Time_magazine_-_NPG-NPG_78_TC344Eddington-000001.jpg · Wikimedia Commons · קרדיט: Samuel Johnson Woolf · רישיון: Public domain
+- **m42** דיוקן צילום של האסטרופיזיקאי הבריטי ארתור אדינגטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Arthur_Stanley_Eddington.jpg · Wikimedia Commons · קרדיט: George Grantham Bain Collection, Library of Congress Prints and Photographs Division Washington, D.C. · רישיון: Public domain
+- **m43** מכשירי התצפית של משלחת ליקוי החמה בסובראל, 1919
+  - מקור: https://commons.wikimedia.org/wiki/File:Eclipse_instruments_at_Sobral.jpg · Wikimedia Commons · קרדיט: C. Davidson · רישיון: Public domain
+- **m44** איינשטיין, אהרנפסט, דה סיטר, אדינגטון ולורנץ בלידן, 26 בספטמבר 1923
+  - מקור: https://commons.wikimedia.org/wiki/File:Einstein%2C_Ehrenfest%2C_De_Sitter%3B_Eddington_and_Lorentz%2C_26_September_1923%2C_Leiden.jpg · Wikimedia Commons · קרדיט: H. van Batenburg · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m15** סרט תיעודי של NOVA ב-PBS שמלווה את ניסויי המחשבה שהובילו את איינשטיין לתורת היחסות. · https://www.youtube.com/watch?v=WXOz9HHaO3I · NOVA PBS Official
+- **m16** סרט תיעודי על תורת היחסות של איינשטיין ועל האופן שבו הפכה אותו לכוכב בינלאומי. · https://www.youtube.com/watch?v=g8ZO5XvHORI · SpaceRip
+- **m17** הסבר חזותי וקצר של ערוץ Arvin Ash על תורת היחסות הכללית. · https://www.youtube.com/watch?v=tzQC3uYL67U · Arvin Ash
+- **m18** סקירה בעברית על דיוקנו של איינשטיין כמדען וכהוגה דעות הומניסט. · https://www.youtube.com/watch?v=JI1a1fI6dMk · בין מיתוס למציאות
+- **m19** הסבר של TED-Ed בעברית על פרדוקס התאומים, תוצאה מוכרת של תורת היחסות. · https://www.youtube.com/watch?v=ZXyKt4jX6IM · TED-Ed - השארו סקרנים
+
+## מחלוקות (2)
+
+- באיזו שנה פורסמה תורת היחסות הכללית?
+  - לפי בריטניקה, היא פורסמה ב-1915 ‹c22›
+  - לפי NobelPrize.org, איינשטיין פרסם את מאמרו עליה ב-1916 ‹c76›
+- באיזה תאריך הוכרזו תוצאות המשלחות בלונדון?
+  - לפי בריטניקה, ב-6 בנובמבר, בישיבה משותפת של החברה המלכותית והחברה האסטרונומית המלכותית ‹c30›
+  - לפי גוטפרוינד, ב-7 בנובמבר 1919 פורסמה בלונדון טיימס כתבה על התוצאות ‹c31›
+
+## מה לא נמצא
+
+- בשנת 1905, בעת עבודתו בלשכת הפטנטים, פרסם איינשטיין ארבעה מאמרים פורצי דרך: על האפקט הפוטואלקטרי, על התנועה הבראונית והוכחת קיום האטומים, על תורת היחסות הפרטית ועל היחס בין מסה לאנרגיה.
+- משוואות היחסות הכללית מתיישבות עם יקום דינמי, אבל ב-1917 הוסיף להן איינשטיין קבוע קוסמולוגי כדי לתאר יקום סטטי; אחרי שהאסטרונום אדווין האבל גילה ב-1929 שהיקום מתפשט, זנח איינשטיין את הקבוע.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה מונה איינשטיין למנהל מכון קייזר וילהלם בברלין? · https://www.mpg.de/9695595/einstein-in-berlin
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 2 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: דויד הילברט פיתח במקביל את המשוואות המתמטיות של היחסות הכללית ב-1915, ויש ויכוח היסטורי על סדר התגלית ועל קדימות
+- מחלוקת שנרשמה במחקר: דיוק מדידות ליקוי 1919 עורר ביקורת מאוחרת, אך מדידות מאוחרות יותר אישרו את התחזית
+- מחלוקת שנרשמה במחקר: פרס נובל ניתן לאיינשטיין ב-1921 על האפקט הפוטואלקטרי ולא על תורת היחסות

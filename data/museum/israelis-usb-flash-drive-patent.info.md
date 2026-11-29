@@ -1,0 +1,265 @@
+# דף מידע: אמיר באן, דב מורן ואורון אוגדן מ-M-Systems רשמו פטנט על כונן ה-USB
+
+`israelis-usb-flash-drive-patent` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (60)
+
+- **c1** באפריל 1999 הגישה החברה הישראלית M-Systems בקשה לפטנט בשם "ארכיטקטורה לדיסק פלאש למחשב אישי המבוסס על אפיק טורי אוניברסלי".
+  - ציטוט: „In April 1999, the Israeli company M-Systems filed a patent application titled“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 18 · confirmed
+- **c2** הפטנט ניתן לאמיר באן, דב מורן ואורון אוגדן בנובמבר 2000.
+  - ציטוט: „This was granted to Amir Ban, Dov Moran, and Oron Ogdan in November 2000.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 18 · confirmed
+- **c3** בשנת 2000 החלה יבמ למכור בארצות הברית התקני אחסון של M-Systems בנפח 8 מגה-בייט תחת השם DiskOnKey.
+  - ציטוט: „In 2000, IBM began selling M-Systems’ 8-MB storage devices in the United States under the less-than-memorable name DiskOnKey.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 18 · confirmed
+- **c6** לפי המקור, כונני USB הומצאו על ידי אמיר באן, דב מורן ואורון אוגדן מהחברה הישראלית M-Systems, שהגישו את פטנט 6,148,354 באפריל 1999.
+  - ציטוט: „USB flash drives were invented by Amir Ban, Dov Moran and Oron Ogdan, all of the Israeli company M-Systems, who filed US patent 6,148,354 in April 1999“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c61** ב-2021 עקפו המכירות העולמיות של כונני USB מכל היצרנים 7 מיליארד דולר, ולפי התחזית יעלו על 10 מיליארד עד 2028.
+  - ציטוט: „In 2021, global sales of thumb drives from all manufacturers surpassed $7 billion, a number that is expected to rise to more than $10 billion by 2028.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 11 · confirmed
+- **c31** ב-5.4.1999 הוקצה הפטנט לחברת M-Systems Flash Disk Pioneers, על ידי באן, מורן ואוגדן.
+  - ציטוט: „Assigned to M-SYSTEMS FLASH DISK PIONEERS LTD. reassignment M-SYSTEMS FLASH DISK PIONEERS LTD. ASSIGNMENT OF ASSIGNORS INTEREST“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 38 · confirmed
+- **c21** לפני כונן ה-USB רוב המשתמשים הסתמכו על תקליטונים בעלי קיבולת מרבית של 1.44 מגה-בייט.
+  - ציטוט: „most users relied on floppy disks, which had a maximum capacity of 1.44 megabytes (MB) each.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 6 · confirmed
+- **c22** קבצים גדולים נאלצו להתחלק בין תקליטונים רבים או להישמר על דיסקים בצפיפות גבוהה שדרשו חומרה מיוחדת, יקרה ולעיתים לא אמינה.
+  - ציטוט: „Large files had to be either broken up across many floppy disks or written on high-density disks that required special, expensive, and sometimes unreliable hardware.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 6 · confirmed
+- **c23** לפי IEEE Spectrum, משתמשי המחשב נזקקו מאוד להתקן אחסון נייד, זול, בעל קיבולת גבוהה ואמין.
+  - ציטוט: „Computer users badly needed a cheap, high-capacity, reliable, portable storage device.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 9 · confirmed
+- **c18** לפי בריטניקה, שילוב ממשק USB עם זיכרון פלאש היה בסוף שנות ה-90, לדעת מומחי תעשייה, צעד הבא ברור בהתפתחות הטכנולוגית.
+  - ציטוט: „pairing a USB interface with flash memory was, according to industry experts, an obvious next step in technological development“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 8 · confirmed
+- **c25** לפי הפטנט, להתקני פלאש יתרון בכך שהם זולים יחסית וצורכים מעט חשמל בהשוואה לדיסקים מגנטיים מסורתיים.
+  - ציטוט: „Flash devices have the advantage of being relatively inexpensive and requiring relatively little power as compared to traditional magnetic storage disks.“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 174 · confirmed
+- **c24** לפי הפטנט, מגבלה של התקני פלאש גורמת להם להיות לא תואמים לתוכניות מערכות ההפעלה הקיימות.
+  - ציטוט: „This limitation of flash devices causes them to be incompatible with typical existing operating system programs“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 176 · confirmed
+- **c33** הבקשה האירופית הוגשה ב-20.3.2000 על ידי M-Systems Flash Disk Pioneers ו-Milsys.
+  - ציטוט: „Application filed by M Systems Flash Disk Pionners Ltd, Milsys Ltd filed Critical M Systems Flash Disk Pionners Ltd“
+  - [Google Patents / EPO, EP1548604A2](https://patents.google.com/patent/EP1548604A2/en) · שורה 47 · confirmed
+- **c26** לפי הפטנט, ההמצאה היא התקן זיכרון פלאש שבו הזיכרון ממופה למרחב הכתובות של בקר או ASIC בעל ממשק חשמלי ולוגי של USB.
+  - ציטוט: „the present invention is of a flash memory device, containing one or more flash modules, in which the flash memory is mapped to the address space of an ASIC or a controller“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 240 · confirmed
+- **c28** לפי הפטנט, בקר ה-USB שולט במודול הפלאש ובמחבר ה-USB לפי חבילות המתקבלות מהאפיק, כך שנתונים נכתבים ונקראים מהזיכרון.
+  - ציטוט: „a USB controller for controlling the at least one flash memory module and for controlling the USB connector according to at least one packet received from the USB-defined bus“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 246 · confirmed
+- **c29** לפי הפטנט האירופי, מודול תרגום כתובות ממיר את הכתובת מהמרחב הלוגי למרחב הפיזי.
+  - ציטוט: „an address resolve module 74 translates the address from the logical address space to the physical address space.“
+  - [Google Patents / EPO, EP1548604A2](https://patents.google.com/patent/EP1548604A2/en) · שורה 227 · confirmed
+- **c27** לפי הפטנט, ההתקן כולו פועל כהתקן אחסון לא נדיף שניתן לחבר ולנתק באופן דינמי מהמחשב המארח.
+  - ציטוט: „the entire device acts as a dynamically attachable/detachable non-volatile storage device for the host platform.“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 244 · confirmed
+- **c30** בדוגמה שבפטנט להתקן יש מערך של שני מודולי פלאש, כל אחד בגודל 64 מגה-ביט.
+  - ציטוט: „the exemplary USB flash device has an array of two flash memory modules, each of which is 64 Mbit in size.“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 301 · confirmed
+- **c9** המוצר של M-Systems, בשם DiskOnKey, פותח על ידי צוות בראשות דן הרקבי והוכרז בספטמבר 2000.
+  - ציטוט: „M-Systems’ product, developed by a team led by Dan Harkabi, and named the DiskOnKey, was announced in September 2000.“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c20** יבמ החלה למכור ב-2000 כונני פלאש בנפח 8 מגה-בייט שיוצרו על ידי M-Systems.
+  - ציטוט: „IBM began selling 8-MB flash drives, manufactured by M-Systems, in 2000.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 9 · confirmed
+- **c63** ה-DiskOnKey הציע אחסון של 8 מגה-בייט, יותר מפי חמישה מקיבולת התקליטון הנפוץ בזמנו.
+  - ציטוט: „The DiskOnKey offered storage of 8MB, more than five times the capacity of the then-common floppy disk.“
+  - [StorageNewsletter, History (2000): USB Flash Drive, 19.10.2018](https://www.storagenewsletter.com/2018/10/19/history-2000-usb-flash-drive/) · שורה 32 · confirmed
+- **c14** לפי אנציקלופדיית בריטניקה, החברה הישראלית M-Systems, שנרכשה על ידי סנדיסק ב-2006, הגישה את הפטנט הראשון בנושא.
+  - ציטוט: „The Israeli company M-Systems, which was acquired by SanDisk in 2006, filed the first patent for a“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 7 · confirmed
+- **c32** ב-7.7.2008 שונה שם בעלת הפטנט ל-SanDisk IL Ltd.
+  - ציטוט: „Assigned to SANDISK IL LTD reassignment SANDISK IL LTD CHANGE OF NAME“
+  - [Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000](https://patents.google.com/patent/US6148354A/en) · שורה 89 · confirmed
+- **c65** כונני USB קטנים ומהירים בדרך כלל מתקליטונים ומתקליטורים, ואמינים ועמידים יותר כי אין בהם חלקים נעים.
+  - ציטוט: „USB flash drives are (usually) smaller and faster than floppy disks or CD-ROMs, and are more durable and reliable because they have no moving parts.“
+  - [StorageNewsletter, History (2000): USB Flash Drive, 19.10.2018](https://www.storagenewsletter.com/2018/10/19/history-2000-usb-flash-drive/) · שורה 34 · confirmed
+- **c66** כונני USB בנפח 1GB הגיעו לשוק ב-2004, וב-2010 הוחלפו בדגמים של 128GB.
+  - ציטוט: „USB flash drives with 1 GB of space hit the market in 2004, and in 2010 those models were eclipsed by new versions boasting 128 GB.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 9 · confirmed
+- **c62** לפי IEEE Spectrum, כונן ה-USB סיים הלכה למעשה את עידן התקליטון.
+  - ציטוט: „With all these advantages, it effectively ended the era of the floppy disk.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 9 · confirmed
+- **c67** למרות המעבר לשירותי ענן, כונני USB נשארים פופולריים.
+  - ציטוט: „Despite the recent migration of much data storage to cloud-based services, such as Google Drive, USB flash drives remain popular.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 11 · confirmed
+- **c7** עם זאת, לפי המקור הפטנט מתאר מוצר שיש בו כבל בין יחידת הזיכרון לבין מחבר ה-USB.
+  - ציטוט: „however, the patent describes a product that has a cable between the memory unit and the USB connector.“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c4** לפי המאמר, ליבם טוענת לזכות על היבט של ההתקן, על סמך דו"ח פנימי חסוי משנת 2000 שכתב העובד שמעון שמואלי.
+  - ציטוט: „IBM has its own claim to the invention of an aspect of the device, based on a year-2000 confidential internal report written by one of its employees, Shimon Shmueli.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 18 · confirmed
+- **c15** באותה שנה שלחה יבמ למשרד הפטנטים האמריקאי גילוי המצאה מאת העובד שמעון שמואלי.
+  - ציטוט: „Later that year, however, IBM sent an invention disclosure by employee Shimon Shmueli to the U.S. Patent and Trademark Office.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 7 · confirmed
+- **c51** ב-2000, בירידה בגרמניה, חשפה חברת Trek 2000 הסינגפורית שבב זיכרון עטוף פלסטיק ומחובר למחבר USB.
+  - ציטוט: „In 2000, at a trade fair in Germany, an obscure Singapore company called Trek 2000 unveiled a solid-state memory chip encased in plastic and attached to a Universal Serial Bus (USB) connector.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 3 · confirmed
+- **c52** ההתקן של Trek הכיל 8 מגה-בייט ולא נזקק למקור כוח חיצוני.
+  - ציטוט: „The gadget, roughly the size of a pack of chewing gum, held 8 megabytes of data and required no external power source“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 3 · confirmed
+- **c55** הנרי טאן הגיש בקשת פטנט ב-2000, חודש לפני הירידה הגרמנית שבה הציגה Trek את ההתקן.
+  - ציטוט: „Tan had filed a patent application for his invention in 2000, a month before the German tech fair where Trek introduced the device“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 43 · confirmed
+- **c53** תוך ארבעה חודשים, מאפריל עד יולי 2000, Trek ייצרה ומכרה יותר מ-100,000 כונני ThumbDrive תחת המותג שלה.
+  - ציטוט: „in four months—from April through July 2000—it manufactured and sold more than 100,000 ThumbDrives under its own label.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 5 · confirmed
+- **c11** Trek זכתה בתביעה בסינגפור, אך בית משפט בבריטניה ביטל אחד מהפטנטים הבריטיים שלה.
+  - ציטוט: „Trek won a Singaporean suit, but a court in the United Kingdom revoked one of“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c56** Trek זכתה בתביעה בסינגפור לאחר שהשכנעה את השופט שה-ThumbDrive היה ההתקן הראשון שתוכנן להיכנס ישירות למחשב ללא כבל.
+  - ציטוט: „Trek won that case, persuading the judge that its ThumbDrive was the first device ever designed to be plugged directly into a computer without the need for a cable.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 48 · confirmed
+- **c57** בית משפט לערעורים בבריטניה לא השתכנע, ו-Trek איבדה את הפטנט שלה שם ב-2008.
+  - ציטוט: „An appeals court in the United Kingdom, however, was not persuaded, and Trek lost its patent there in 2008.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 48 · confirmed
+- **c60** לאחר שמעשי הזיוף נחשפו על ידי רואי החשבון ב-2015, טאן פרש ובאוגוסט 2022 הודה באשמה בזיוף חשבונות.
+  - ציטוט: „After these misdeeds were revealed by financial auditors Ernst & Young in 2015, Tan stepped down as chairman and chief executive and in August 2022 pled guilty to falsifying accounts.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 55 · confirmed
+- **c12** לפי המקור, רוב יצרניות כונני ה-USB מייצרות אותם בלי להתחשב בפטנטים של Trek ושל Netac.
+  - ציטוט: „most companies that manufacture USB flash drives do so without regard for Trek and Netac“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c8** לפי המקור, גילוי ההמצאה של יבמ מ-13 בספטמבר 1999 מאת שמעון שמואלי מתאר במדויק את כונן ה-USB.
+  - ציטוט: „IBM Patent Disclosure RPS8-1999-0201 from September 13, 1999 by Shimon Shmueli accurately describes the USB flash drive.“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c16** לפי בריטניקה, Trek 2000 מסינגפור הייתה הראשונה שמכרה בפועל כונן USB, בשם ThumbDrive.
+  - ציטוט: „Trek 2000 International, a tech company based in Singapore, was the first to actually sell a USB flash drive, which it called a ThumbDrive.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 7 · confirmed
+- **c10** לפי המקור, טענות מתחרות הועלו על ידי חברת Trek הסינגפורית וחברת Netac הסינית, אך על סמך פטנטים שמאוחרים לפטנט של M-Systems.
+  - ציטוט: „Competing claims have been made by a Singaporean company Trek Technology and a Chinese company Netac Technology, but based on patents that post-date“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c58** צ'נג שיאוהואה ודנג גואושון עבדו קודם ב-Trek, ראו לוחות פיתוח הקשורים לפלאש, והקימו את Netac ב-1999.
+  - ציטוט: „Cheng Xiaohua and Deng Guoshun had previously worked for Trek and had seen some development boards related to flash memory.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 44 · confirmed
+- **c59** למרות שיתוף הפעולה בין Netac ל-Trek, Netac ביקשה וקיבלה פטנט על הכונן בסין.
+  - ציטוט: „Despite this collaboration, Netac sought and was granted a patent on the thumb drive within China.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 46 · confirmed
+- **c17** לפי בריטניקה, קשה להוכיח את טענת Netac כי הכונן שלה, U Disk, הופיע בשוק רק ב-2002.
+  - ציטוט: „However, its claim is difficult to prove since its U Disk USB flash drive did not appear on the market until 2002.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 7 · confirmed
+- **c13** לפי המקור, פואה קיין-סנג ממלזיה טוען שהטמיע את בקר ה-USB הראשון בעולם על שבב יחיד.
+  - ציטוט: „Pua Khein-Seng from Malaysia claims to have incorporated the world“
+  - [StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013](https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/) · שורה 30 · confirmed
+- **c5** לפי המאמר, ממציאים במלזיה ובסין טענו אף הם שהיו הראשונים, אך באופן פחות אמין.
+  - ציטוט: „Somewhat less credibly, inventors in Malaysia and China have also claimed to be the first to come up with the thumb drive.“
+  - [IEEE Spectrum, Who Really Invented the Thumb Drive?](https://spectrum.ieee.org/thumb-drive) · שורה 18 · confirmed
+- **c19** לפי בריטניקה, סביר מאוד שרוב התובעים אכן פיתחו באופן עצמאי כונני USB משלהם.
+  - ציטוט: „It is therefore highly likely that most of these claimants did independently develop their own USB flash drives.“
+  - [Encyclopaedia Britannica, USB flash drive](https://www.britannica.com/print/article/2223377) · שורה 8 · confirmed
+- **c64** לפי המקור, כונני USB הוצגו מסחרית ב-2000 על ידי Trek (ThumbDrive) ועל ידי יבמ (DiskOnKey, שפותח על ידי M-Systems).
+  - ציטוט: „USB flash drives are a data storage format originally introduced commercially in 2000 by Trek Technology (under the name ThumbDrive) and by IBM (under the name DiskOnKey, developed by M-Systems).“
+  - [StorageNewsletter, History (2000): USB Flash Drive, 19.10.2018](https://www.storagenewsletter.com/2018/10/19/history-2000-usb-flash-drive/) · שורה 31 · confirmed
+- **c68** דב מורן הוא מהנדס חשמל ואיש עסקים ישראלי, הידוע בעיקר כממציא כונן ה-USB.
+  - ציטוט: „with Technion alumnus Dov Moran, the inventor of the USB flash drive.“
+  - [Technion: 25 Years Since the Invention That Changed the World of Data Storage](https://www.technion.ac.il/en/blog/article/25-years-since-the-invention-that-changed-the-world-of-data-storage/) · שורה 3 · confirmed
+- **c69** דב מורן הוא מהנדס חשמל ואיש עסקים ישראלי, הידוע בעיקר כממציא כונן ה-USB.
+  - ציטוט: „Dov Moran, a graduate of the Andrew and Erna Viterbi Faculty of Electrical and Computer Engineering,“
+  - [Technion: 25 Years Since the Invention That Changed the World of Data Storage](https://www.technion.ac.il/en/blog/article/25-years-since-the-invention-that-changed-the-world-of-data-storage/) · שורה 4 · confirmed
+- **c70** ב-1989 הקים מורן את החברה הישראלית אם-סיסטמס (M-Systems), שעסקה בהתקני אחסון בזיכרון פלאש.
+  - ציטוט: „Moran founded M-Systems in 1989 to develop storage systems based on the advantages of rewritable flash memory.“
+  - [Technion: 25 Years Since the Invention That Changed the World of Data Storage](https://www.technion.ac.il/en/blog/article/25-years-since-the-invention-that-changed-the-world-of-data-storage/) · שורה 6 · confirmed
+- **c71** חברה: M-Systems הישראלית, נוסדה ב-1989
+  - ציטוט: „Moran founded M-Systems in 1989 to develop storage systems based on the advantages of rewritable flash memory.“
+  - [Technion: 25 Years Since the Invention That Changed the World of Data Storage](https://www.technion.ac.il/en/blog/article/25-years-since-the-invention-that-changed-the-world-of-data-storage/) · שורה 6 · confirmed
+- **c72** הכרה: פרס IEEE ב-2015
+  - ציטוט: „2015 Dov Moran, Amir Ban, and Simon Litsyn“
+  - [IEEE Magnetics Society: IEEE Reynold B. Johnson Information Storage Systems Award](https://ieeemagnetics.org/ieee-technical-field-award/ieee-reynold-b-johnson-information-storage-systems-award) · שורה 10 · confirmed
+- **c73** בחיל הים הוא היה מפקד מדור המיקרו-מעבדים.
+  - ציטוט: „He served in the Israeli Navy for eight and half years and was commander of its microprocessor department.“
+  - [DC Finance: Mr. Dov Moran, Managing Partner, Grove Ventures](https://dc-finance.com/mr.-dov-moran) · שורה 3 · confirmed
+- **c75** הוא היה המנכ"ל והיו"ר שלה.
+  - ציטוט: „ב-1989 דב הקים את חברת M-Systems והיה המנכ"ל והיו"ר שלה.“
+  - [גלובס: "את תרבות האקזיט לקחו רחוק מדי. זו לא התרבות שלנו"](https://www.startisrael.co.il/article/1360) · שורה 2 · confirmed
+- **c77** ב-2006 נמכרה החברה לסנדיסק.
+  - ציטוט: „November 19, 2006 -- SanDisk® Corporation (NASDAQ:SNDK - News) today announced the completion of its acquisition“
+  - [SanDisk press release (Design & Reuse): SanDisk Completes Acquisition of msystems](https://design-reuse.com/news/14720/sandisk-acquisition-msystems.html) · שורה 1 · confirmed
+- **c-aud-20261127-1** Trek, בראשות הן טאן (Henn Tan), הגישה בקשת פטנט בסינגפור ב-21 בפברואר 2000, כשבוע לפני יריד הטכנולוגיה בגרמניה שבו הציגה את ההתקן.
+  - ציטוט: „On 21 February 2000, Trek filed an application for a Singapore patent“
+  - [Singapore Court of Appeal, Trek Technology (Singapore) Pte Ltd v FE Global Electronics, [2005] SGCA 55](https://www.elitigation.sg/gd/s/2005_SGCA_55) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בבריטניה לא השתכנעו: ב-2006 ביטל משרד הפטנטים הבריטי את הפטנט של Trek, וב-2008 דחה בית המשפט הגבוה את ערעורה.
+  - ציטוט: „dated 8 November 2006, to revoke patent number GB 2371653“
+  - [High Court of Justice, Patents Court, M-Systems Flash Disk Pioneers Ltd v Trek 2000 International Ltd [2008] EWHC 102 (Pat), 28 Jan 2008](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2008/102) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** התקליטון הנפוץ החזיק 1.44 מגה-בייט.
+  - ציטוט: „IBM has launched two PS/2 microcomputers, with a 2.88MB formatted FDD, double the 1.44MB capacity common today.“
+  - [StorageNewsletter, History 1991: Superfloppy Drives Coming Along, 21 Feb 2020](https://www.storagenewsletter.com/2020/02/21/history-1991-superfloppy-drives-coming-along/) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src3** IEEE Spectrum, Who Really Invented the Thumb Drive? · press · https://spectrum.ieee.org/thumb-drive
+- **src4** StorageNewsletter, Who Invented USB Flash Drive?, 13.2.2013 · press · https://www.storagenewsletter.com/2013/02/13/who-invented-usb-flash-drive/
+- **src5** Google Patents / USPTO, US 6,148,354, הוגש 5.4.1999, הונפק 14.11.2000 · official · https://patents.google.com/patent/US6148354A/en
+- **src6** Encyclopaedia Britannica, USB flash drive · reference · https://www.britannica.com/print/article/2223377 · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src8** Google Patents / EPO, EP1548604A2 · official · https://patents.google.com/patent/EP1548604A2/en
+- **src9** StorageNewsletter, History (2000): USB Flash Drive, 19.10.2018 · press · https://www.storagenewsletter.com/2018/10/19/history-2000-usb-flash-drive/
+- **src10** Technion: 25 Years Since the Invention That Changed the World of Data Storage · organisation · https://www.technion.ac.il/en/blog/article/25-years-since-the-invention-that-changed-the-world-of-data-storage/
+- **src11** IEEE Magnetics Society: IEEE Reynold B. Johnson Information Storage Systems Award · organisation · https://ieeemagnetics.org/ieee-technical-field-award/ieee-reynold-b-johnson-information-storage-systems-award
+- **src12** DC Finance: Mr. Dov Moran, Managing Partner, Grove Ventures · other · https://dc-finance.com/mr.-dov-moran
+- **src13** גלובס: "את תרבות האקזיט לקחו רחוק מדי. זו לא התרבות שלנו" · press · https://www.startisrael.co.il/article/1360
+- **src14** SanDisk press release (Design & Reuse): SanDisk Completes Acquisition of msystems · press · https://design-reuse.com/news/14720/sandisk-acquisition-msystems.html
+- **src9001** Singapore Court of Appeal, Trek Technology (Singapore) Pte Ltd v FE Global Electronics, [2005] SGCA 55 · court · https://www.elitigation.sg/gd/s/2005_SGCA_55
+- **src9002** High Court of Justice, Patents Court, M-Systems Flash Disk Pioneers Ltd v Trek 2000 International Ltd [2008] EWHC 102 (Pat), 28 Jan 2008 · court · https://caselaw.nationalarchives.gov.uk/ewhc/pat/2008/102
+- **src9003** StorageNewsletter, History 1991: Superfloppy Drives Coming Along, 21 Feb 2020 · press · https://www.storagenewsletter.com/2020/02/21/history-1991-superfloppy-drives-coming-along/
+
+## תמונות (11)
+
+- **m1** בנייני סנדיסק בכפר סבא, משני צדי רחוב, ומעבר מקורה מחבר ביניהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_6737_Science_and_technology_in_Israel.jpg · Wikimedia Commons · קרדיט: עמית · רישיון: Public domain
+- **m2** שבב DiskOnChip Plus של M-Systems על גבי לוח אלקטרוני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Medion_Pocket_PC_MD_7200_%28Model_MDPPC_100%29_-_board_-_M-Systems_DiskOnChip_Plus_MD2811-D32-V3_-2991.jpg · Wikimedia Commons · קרדיט: Raimond Spekking · רישיון: CC BY-SA 4.0
+- **m3** שלושה כונני USB של Verbatim בצבעים אדום, כחול וצהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_%281%29.jpg · Wikimedia Commons · קרדיט: Jacek Halicki · רישיון: CC BY-SA 4.0
+- **m9** דב מורן, דיוקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dov_Moran.jpg · Wikimedia Commons · קרדיט: ComigoTV · רישיון: CC BY-SA 4.0
+- **m10** כונן USB מחובר ללוח אלקטרוני של חברת Sensoray.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Channel_Embeddable_DVR.jpg · Wikimedia Commons · קרדיט: Lambtron · רישיון: CC BY-SA 4.0
+- **m11** שישה-עשר כונני USB מדגמים וצבעים שונים, מסודרים בשתי שורות.
+  - מקור: https://commons.wikimedia.org/wiki/File:16_USB_flash_drives.jpg · Wikimedia Commons · קרדיט: Cjp24 · רישיון: CC BY-SA 4.0
+- **m12** כונן USB מוקדם של Disgo בנפח 16 מגה-בייט, לצד צרור מפתחות.
+  - מקור: https://commons.wikimedia.org/wiki/File:16Mb_Disgo_flash_drive.jpg · Wikimedia Commons · קרדיט: Towel401 · רישיון: Public domain
+- **m13** כונן USB בצורת כרטיס של הפקולטה למדעי המחשב באוניברסיטת Basque, כ-2006.
+  - מקור: https://commons.wikimedia.org/wiki/File:3Hamarkada_DIF-USB.jpg · Wikimedia Commons · קרדיט: DIFMuseoa · רישיון: CC BY-SA 4.0
+- **m14** שלושה כונני USB בעיצובים שונים: עם מכסה, הזזה וסיבוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:3usbsticks.jpg · Wikimedia Commons · קרדיט: Hundehalter · רישיון: CC BY-SA 4.0
+- **m15** כונן USB של HP בנפח 8 ג'יגה-בייט.
+  - מקור: https://commons.wikimedia.org/wiki/File:8gb_hp_pendrive.jpg · Wikimedia Commons · קרדיט: Dineshkumar Nallaveerappan · רישיון: CC BY-SA 4.0
+- **m16** כונן USB עם מחבר Micro USB ומחבר USB רגיל.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_USB_stick_with_a_Micro_USB_plug.png · Wikimedia Commons · קרדיט: Bxxiaolin · רישיון: CC BY-SA 4.0
+
+## סרטונים (2)
+
+- **m5** i24NEWS עברית נפגשת עם דב מורן, חלוץ הייטק ויזם ישראלי, כדי לדבר על המצאותיו. · https://www.youtube.com/watch?v=b2YytgebxL0 · i24NEWS עברית
+- **m6** ראיון היסטוריה מדוברת של מוזיאון המחשב עם אריה מרגי ודב מורן, שנערך בתל אביב ב-2020. · https://www.youtube.com/watch?v=u9b1QmPbNU0 · Computer History Museum
+
+## מחלוקות (2)
+
+- מי המציא את כונן ה-USB ומי היה הראשון?
+  - לפי StorageNewsletter, באן, מורן ואוגדן מ-M-Systems המציאו את הכונן והגישו את הפטנט באפריל 1999 ‹c6›
+  - לפי StorageNewsletter, גילוי ההמצאה של יבמ מ-13 בספטמבר 1999, מאת שמעון שמואלי, מתאר במדויק את כונן ה-USB ‹c8›
+  - לפי בריטניקה, Trek 2000 מסינגפור הייתה הראשונה שמכרה בפועל כונן USB, בשם ThumbDrive ‹c16›
+  - לפי StorageNewsletter, Trek ו-Netac טענו לזכות על סמך פטנטים מאוחרים יותר מזה של M-Systems ‹c10›
+  - צ'נג שיאוהואה ודנג גואושון עבדו קודם ב-Trek והקימו את Netac ב-1999, ו-Netac קיבלה פטנט על הכונן בסין ‹c58, c59›
+  - לפי בריטניקה, קשה להוכיח את טענת Netac על הכונן שלה, U Disk, שהופיע בשוק רק ב-2002 ‹c17›
+  - לפי StorageNewsletter, פואה קיין-סנג ממלזיה טוען שהטמיע את בקר ה-USB הראשון בעולם על שבב יחיד ‹c13›
+  - לפי IEEE Spectrum, ממציאים במלזיה ובסין טענו שהיו הראשונים, אך באופן פחות אמין ‹c5›
+  - לפי בריטניקה, סביר מאוד שרוב הטוענים לזכות פיתחו כונני USB משלהם באופן עצמאי ‹c19›
+- מי הציג ראשון בשוק?
+  - לפי בריטניקה, Trek 2000 הייתה הראשונה שמכרה בפועל כונן USB ‹c16›
+  - לפי StorageNewsletter, ב-2000 הציגו כונני USB לשוק גם Trek עם ThumbDrive וגם יבמ עם DiskOnKey של M-Systems ‹c64›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: מי הממציא: M-Systems (פטנט שהוגש 5.4.1999) לעומת IBM (גילוי המצאה של שמעון שמואלי ב-1999), Trek 2000 הסינגפורית (ThumbDrive, הראשונה שמכרה) ו-Netac הסינית (בקשת פטנט מ-14.11.1999)
+- מחלוקת שנרשמה במחקר: פטנט Trek בבריטניה בוטל ב-2005, אך Trek זכתה בתביעה בסינגפור
+- מחלוקת שנרשמה במחקר: פטנט M-Systems מתאר כבל בין יחידת הזיכרון למחבר ה-USB, ולא בהכרח את הצורה הסופית של הכונן
+- מחלוקת שנרשמה במחקר: ויקיפדיה העברית והאנגלית מדגישות את מורן ואת באן; בחיפוש בעברית לא נמצא מקור שמזכיר את ארון אוגדן, אך הוא רשום כממציא בפטנט
+- מחלוקת שנרשמה במחקר: המאמרים מייחסים את פיתוח המוצר גם לצוות בראשות דן הרקבי, בנוסף לשלושת הממציאים הרשומים

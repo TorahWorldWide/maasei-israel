@@ -1,0 +1,307 @@
+# דף מידע: קורנאט הישראלית פיתחה קרנית מלאכותית, וג'מאל פוראני בן 78 מחיפה חזר לראות
+
+`corneat-artificial-cornea-implant` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c12** החברה נוסדה ב-2015 וממוקמת ברעננה, ופיתחה גם את CorNeat EverPatch.
+  - ציטוט: „Founded in 2015 and based in Ra’anana, CorNeat has also developed the CorNeat EverPatch, a synthetic non-degradable scleral patch“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 28 · confirmed
+- **c6** לפי הכתבה, המוצר של CorNeat עשוי מחומר נקבובי סינתטי לחלוטין שאינו מתכלה, מחליף קרניות מצולקות או מעוותות ואינו דורש רקמת תורם.
+  - ציטוט: „CorNeat’s product, made out of 100% synthetic, non-degradable porous material, replaces scarred or deformed corneas and requires no donor tissue.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 11 · confirmed
+- **c16** בהודעה מרעננה מ-11 בינואר 2021 הוכרז שה-CorNeat KPro, קרנית מלאכותית המשתלבת בדופן העין ללא רקמת תורם, הושתל בהצלחה בבן אדם.
+  - ציטוט: „RA'ANANA, Israel, Jan. 11, 2021 /PRNewswire/ -- The CorNeat KPro, the first artificial cornea which completely integrates with the eye wall with no reliance on donor tissue, was successfully implanted in a human.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 2 · confirmed
+- **c1** גבר עיוור בן 78, ג'מאל פוראני מחיפה, החזיר לעצמו ראייה לאחר השתלת קרנית מלאכותית שפיתחה חברת CorNeat Vision.
+  - ציטוט: „A 78-year-old blind man, Jamal Furani from Haifa, regained his sight after he was implanted with an artificial cornea developed by CorNeat Vision“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 6 · confirmed
+- **c3** הקרנית המלאכותית, המשתלבת בדופן העין, הושתלה על ידי פרופ' אירית בכר, מנהלת מחלקת העיניים במרכז הרפואי רבין בישראל.
+  - ציטוט: „The artificial cornea, which fits into the eye wall, was implanted earlier this month by Prof. Irit Bahar, director of the Ophthalmology Department at Rabin Medical Center in Israel.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 7 · confirmed
+- **c38** ד"ר אירית בכר ביצעה את ההשתלה הראשונה בבן אדם של התותבת בינואר 2021 במרכז הרפואי רבין בפתח תקווה.
+  - ציטוט: „Irit Bahar MD, Rabin Medical Center, Petah Tikva, Israel, performed the first in-human implantation of the novel keratoprosthesis in January 2021.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 17 · confirmed
+- **c28** המטופל, שלא ראה במשך מספר שנים, חזר לראות יום לאחר הניתוח.
+  - ציטוט: „המטופל שלא ראה מספר שנים, חזר לראות יום לאחר הניתוח“
+  - [כיכר השבת](https://www.kikar.co.il/health-news/383538) · שורה 2 · confirmed
+- **c4** לפי החברה, עם הסרת התחבושות פוראני הצליח לקרוא טקסט ולזהות בני משפחה.
+  - ציטוט: „Upon removal of bandages, Furani was able to read text and recognize family members, the startup“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 7 · confirmed
+- **c49** מחקר ראשון בבני אדם הושלם עם השתלת ההתקן ב-10 מטופלים, רובם הוגדרו קודם עיוורים סופיים.
+  - ציטוט: „Conclusion of a first-in-human clinical study, implanting the CorNeat KPRo device in 10 patients, most of whom were previously defined as terminally blind.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 14 · confirmed
+- **c81** ניסוי RESEE מתקיים במרכזים קליניים בקנדה, צרפת, הודו, ישראל והולנד, במטרה לאפשר אישורי FDA 510(k) ו-CE.
+  - ציטוט: „The RESEE trial is designed to enable both FDA 510(k) clearance and CE Marking is currently being conducted in leading clinical centers in Canada, France, India, Israel and The Netherlands.“
+  - [CorNeat Vision, הודעה לעיתונות, 2025](https://www.prnewswire.com/il/news-releases/corneat-visions-artificial-cornea-restores-perfect-2020-vision-in-shingles-blinded-eye-302543974.html) · שורה 19 · confirmed
+- **c74** ד"ר גלעד ליטוין הוא מייסד שותף, קצין רפואי ראשי והממציא של ה-CorNeat KPro.
+  - ציטוט: „Dr. Gilad Litvin, CorNeat Vision's Co-Founder, Chief Medical Officer, and the inventor of the CorNeat KPro, noted:“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 6 · confirmed
+- **c75** אלמוג אלי-רז הוא מייסד שותף, מנכ"ל וסמנכ"ל מחקר ופיתוח של החברה.
+  - ציטוט: „Almog Aley-Raz, CorNeat Vision's Co-Founder, Chief Executive Officer & VP R&D, noted:“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 8 · confirmed
+- **c82** פרויקט ה-CorNeat KPro נתמך על ידי מועצת החדשנות האירופית ובפרס פרויקט של צבא ארה"ב.
+  - ציטוט: „The CorNeat KPro project is supported by European Innovation Council as well as by a U.S. Army Project Award.“
+  - [CorNeat Vision, הודעה לעיתונות, 2025](https://www.prnewswire.com/il/news-releases/corneat-visions-artificial-cornea-restores-perfect-2020-vision-in-shingles-blinded-eye-302543974.html) · שורה 18 · confirmed
+- **c45** לפי CORDIS, עכירות הקרנית היא הגורם השני בשכיחותו לעיוורון בעולם, עם 29.5 מיליון חולים ומיליוני מקרים חדשים בשנה, ורק 185,000 מקרים מטופלים בתורם מדי שנה.
+  - ציטוט: „Corneal opacity is the second leading cause of blindness worldwide with 29.5 million patients and 2 million cases each year. Only 185,000 cases are treated with donor tissue annually.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 7 · confirmed
+- **c59** בעולם מתקבלת קרנית אחת מתאימה להשתלה על כל 70 עיניים עיוורות הממתינות בתור.
+  - ציטוט: „בעולם מתקבלת קרנית אחת מתאימה להשתלה לכל 70 עיניים עיוורות הממתינות בתור.“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 11 · confirmed
+- **c46** לפי CORDIS, קיים מחסור חריף בשתלי קרנית בעולם, עם קרנית אחת על כל 70 הנדרשות.
+  - ציטוט: „Globally, there is an acute shortage of corneal grafts, with only one cornea available for every 70 needed.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 7 · confirmed
+- **c60** כעשרים אחוז מהשתלות הקרנית מאבדות שקיפות כבר בשנה הראשונה, ובתוך 5-10 שנים שיעור הכשל מגיע לכמחצית.
+  - ציטוט: „כעשרים אחוז מהשתלות הקרנית מאבדות שקיפות כבר בשנה הראשונה, ולאחר 10-5 שנים שיעור הכשל מגיע לכמחצית“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 16 · confirmed
+- **c47** לפי CORDIS, 20% מהחולים אינם מתאימים להשתלה כי הרקמה לא תשמור על שקיפותה.
+  - ציטוט: „20% of patients are not suitable for transplantation, as the tissue will not maintain its transparency.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 7 · confirmed
+- **c79** לפי פרופ' לבני, קרנית שנלקחה מתורם יכולה להישמר בבנק הקרניות עד שבועיים מההנצלה.
+  - ציטוט: „הבקבוקון נשמר במקררים בבנק הקרניות, והוא יכול להישמר עד שבועיים מההנצלה.“
+  - [ynet](https://www.ynet.co.il/health/article/syajozrdr) · שורה 140 · confirmed
+- **c61** לפי הכתבה, כל שתל מלאכותי נחשב לגוף זר בעיני מערכת החיסון, וזו הבעיה המרכזית בקרניות מלאכותיות.
+  - ציטוט: „כל שתל מלאכותי נחשב כגוף זר בעיני מערכת החיסון“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 17 · confirmed
+- **c48** לפי CORDIS, כל הניסיונות הקודמים לפתח קרנית מלאכותית נכשלו בשילוב אמין עם העין.
+  - ציטוט: „All attempts to develop an artificial cornea (KPro) have failed to reliably integrate with the native eye.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 8 · confirmed
+- **c77** פרופ' לבני מבילינסון אמר שקרניות מלאכותיות משמשות במקרים נדירים בלבד, כפתרון לבעיות קשות.
+  - ציטוט: „מדובר במקרים נדירים והפתרון לבעיות אלו הוא שימוש בפרוטזות קרנית, כלומר קרניות מלאכותיות.“
+  - [ynet](https://www.ynet.co.il/health/article/syajozrdr) · שורה 156 · confirmed
+- **c78** לפי פרופ' לבני, קרנית מלאכותית מושתלת במחלות העין הקשות ביותר, כשידוע מראש ששתל מתורם אנושי לא ייקלט.
+  - ציטוט: „הדבר מתבצע במחלות הכי קשות של העין, אם אנחנו יודעים מראש ששתל קרנית של תורם אנושי לא ייקלט“
+  - [ynet](https://www.ynet.co.il/health/article/syajozrdr) · שורה 155 · confirmed
+- **c63** ד"ר ליטוין עבר מניתוחי עיניים ליזמות בתחום המדטק, והוא המומחה שמאחורי החברה.
+  - ציטוט: „המומחה מאחורי החברה, להפוך ממנתח עיניים מצליח ליזם בתחום המדטק“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 10 · confirmed
+- **c22** CorNeat Vision מתוארת בהודעתה כחברת טכנולוגיית שתלים ביומימטית בשלב קליני.
+  - ציטוט: „CorNeat Vision is a clinical-stage, biomimetic implant technology company.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 11 · confirmed
+- **c13** לפי מאגר Start-Up Nation Central, החברה גייסה עד כה 12.3 מיליון דולר ממשקיעים.
+  - ציטוט: „According to the database of Start-Up Nation Central, the firm has raised $12.3 million from investors to date.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 28 · confirmed
+- **c62** השתל של קורנית מורכב מעדשה אופטית מרכזית ומחצאית גמישה סביבה.
+  - ציטוט: „קורנית פיתחה שתל המורכב משני חלקים: עדשה אופטית מרכזית, ומסביבה“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 20 · confirmed
+- **c40** החומר הננו-סיבי של החצאית מיוצר בתהליך הנדסה כימית הנקרא אלקטרוספינינג.
+  - ציטוט: „The skirt’s nanofabric material is manufactured by a chemical engineering process called electrospinning.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 11 · confirmed
+- **c39** ההתקן מעוגן במרחב התת-לחמיתי, וחצאית השילוב שלו מספקת פיגום שאליו יכולים להיודד פיברובלסטים מקפסולת טנון.
+  - ציטוט: „the CorNeat KPro anchors in the subconjunctival space, and its integrating skirt provides a scaffold onto which fibroblasts from Tenon’s capsule can migrate.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 9 · confirmed
+- **c41** בשולי ההתקן יש שלושה זוגות חורי תפירה לחוטים שאינם מתכלים, המעגנים אותו לדופן העין.
+  - ציטוט: „The rim contains three pairs of suturing holes for passing nondegradable sutures that anchor the device to the eye wall.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 12 · confirmed
+- **c42** בסוף הניתוח הלחמית מוחזרת למקומה, נתפרת מעל חצאית השילוב בחוטים מתכלים ונאטמת בדבק פיברין.
+  - ציטוט: „Finally, the conjunctiva is repositioned, sutured over the integrating skirt with biodegradable sutures, and sealed with fibrin tissue glue.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 20 · confirmed
+- **c43** מחקרים בארנבות סייעו לבסס היתכנות ניתוחית ותאימות ביולוגית.
+  - ציטוט: „Rabbit studies helped establish surgical feasibility and biocompatibility.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 15 · confirmed
+- **c72** בשנת 2020 אושרה ל-CorNeat Vision התקדמות לניסויים קליניים ב-10 חולי עיוורון קרנית.
+  - ציטוט: „In 2020, CorNeat Vision was granted approval to move forward with clinical trials of the artificial cornea on 10 patients who had corneal blindness.“
+  - [Ophthalmology Times](https://ophthalmologytimes.com/view/artificial-cornea-restores-patient-s-vision) · שורה 9 · confirmed
+- **c7** לדברי החברה, השתל אינו מעורר תגובה חיסונית שלילית.
+  - ציטוט: „The implant thus does not trigger an adverse immune system response, the company said.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 11 · confirmed
+- **c15** לדברי החברה, זו הקרנית המלאכותית הראשונה שמשתלבת לגמרי בדופן העין ללא תלות ברקמת תורם.
+  - ציטוט: „It is the first artificial cornea that completely integrates with the eye wall with no reliance on donor tissue, the company said.“
+  - [Jerusalem Post, 2021](https://www.jpost.com/jpost-tech/sight-returns-to-the-blind-with-first-ever-artificial-cornea-transplant-656087) · שורה 18 · confirmed
+- **c9** לדברי החברה בסרטון יוטיוב, תהליך ההשתלה פשוט יחסית ונמשך פחות משעה.
+  - ציטוט: „The implantation process is fairly simple and takes less than an hour, the company said in a YouTube video.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 23 · confirmed
+- **c24** פוקס ניוז תיאר את המטופל כגבר ישראלי בן 78 עיוור על פי חוק, שהחזיר לעצמו ראייה לפי הדיווח.
+  - ציטוט: „A 78-year-old legally blind Israeli man has reportedly regained his sight following an artificial cornea transplant“
+  - [Fox News, Jorge Fitz-Gibbon, 2021](https://www.foxnews.com/health/israeli-man-regains-sight-after-artificial-cornea-transplant.print) · שורה 4 · confirmed
+- **c5** פוראני סבל מבצקת ומחלות נוספות, וקרנית פגועה גרמה לו לאובדן ראייה במשך עשור ולהגדרתו כעיוור על פי חוק.
+  - ציטוט: „Furnai, who suffered from edema and other diseases, had a damaged cornea, causing a decade of vision loss and defining him as legally blind.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 10 · confirmed
+- **c51** המטופל הראשון נכשל בארבע השתלות והיה עיוור בעשור האחרון.
+  - ציטוט: „He previously failed four transplantations and was blind over the last decade.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 14 · confirmed
+- **c26** המטופל עבר מספר רב של ניתוחים להצלת ראייתו באמצעות השתלות קרנית ביולוגיות מתורמים, וכולן נכשלו.
+  - ציטוט: „המטופל עבר מספר רב של ניתוחים בהם ניסו להציל את ראייתו באמצעות השתלות קרנית ביולוגיות מתורמים“
+  - [כיכר השבת](https://www.kikar.co.il/health-news/383538) · שורה 5 · confirmed
+- **c33** אחרי ההשתלה הרביעית, כעשר שנים קודם, פיתח המטופל זיהום באקנתאמבה שהותיר את השתל אטום לחלוטין.
+  - ציטוט: „After the fourth procedure, which was performed about 10 years earlier, he developed an Acanthamoeba infection that left the transplant completely opaque.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 21 · confirmed
+- **c27** לפי הדיווח, רופאי מחלקת העיניים בבילינסון מאמינים שזהו המוצא האחרון של הרפואה להצלת מאור עיניו.
+  - ציטוט: „רופאי מערך העיניים בבילינסון מאמינים כי זהו המוצא האחרון שיש לרפואה לתת לו על מנת להציל את מאור עיניו“
+  - [כיכר השבת](https://www.kikar.co.il/health-news/383538) · שורה 5 · confirmed
+- **c11** הניסוי הראשון כולל עיוורים שאינם מועמדים מתאימים להשתלת קרנית או שנכשלו בהשתלה אחת או יותר.
+  - ציטוט: „The first trial includes blind patients who are not suitable candidates for- or have failed one or more corneal transplantations, he added.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 26 · confirmed
+- **c73** כל המטופלים בניסוי ברבין אינם מועמדים מתאימים להשתלה רגילה או שנכשלו בהשתלה אחת או יותר.
+  - ציטוט: „All patients within the Rabin Medical Center trial are either not suitable candidates for traditional corneal transplantation or have had one or more failed corneal transplantation surgeries.“
+  - [Optometry Today (AOP), 10.2.2021](https://www.aop.org.uk/ot/news/2021/02/10/vision-restored-in-78yearold-patient-following-artificial-cornea-implantation) · שורה 15 · confirmed
+- **c14** הקרנית תוכננה בידי CorNeat Vision שבסיסה ברעננה, והושתלה בניתוח במרכז הרפואי רבין בפתח תקווה.
+  - ציטוט: „The artificial cornea, designed by Ra’anana-based CorNeat Vision, was implanted in a surgery performed at Rabin Medical Center in Petah Tikva.“
+  - [Jerusalem Post, 2021](https://www.jpost.com/jpost-tech/sight-returns-to-the-blind-with-first-ever-artificial-cornea-transplant-656087) · שורה 14 · confirmed
+- **c18** פרופ' בכר אמרה שהניתוח היה פשוט והתוצאה עלתה על כל הציפיות.
+  - ציטוט: „The surgical procedure was straight forward and the result exceeded all of our expectations.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 5 · confirmed
+- **c29** הטכנולוגיה, שנמצאת בניסוי קליני, אושרה לשימוש על ידי משרד הבריאות הישראלי.
+  - ציטוט: „הטכנולוגיה שנמצאת בתהליכי ניסוי קליני, אושרה לשימוש על ידי משרד הבריאות הישראלי.“
+  - [כיכר השבת](https://www.kikar.co.il/health-news/383538) · שורה 7 · confirmed
+- **c76** ישראל21c תיארה את המטופל כסבא בן 78 מחיפה שראייתו הוחזרה בהשתלה ראשונה בבני אדם.
+  - ציטוט: „First-in-human implantation of the CorNeat KPro restores vision of 78-year-old grandfather from Haifa.“
+  - [ISRAEL21c](https://archive.israel21c.org/topic/artificial-cornea/) · שורה 3 · confirmed
+- **c8** ד"ר גלעד ליטוין סיפר שאחרי שנים של עבודה קשה, לראות עמית משתיל את ההתקן בקלות ואדם חוזר לראות למחרת היה מרגש מאוד.
+  - ציטוט: „After years of hard work, seeing a colleague implant the CorNeat KPro with ease and witnessing a fellow human being regain his sight the following day was electrifying and emotionally moving“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 22 · confirmed
+- **c34** ליטוין דיווח שלמטופל הראשון יש נזק לעצב הראייה, ושבעה חודשים אחרי ההשתלה הוא רואה 6/90 והוא מרוצה מאוד.
+  - ציטוט: „The patient has optic nerve damage, but at seven months after implantation, he is seeing 6/90 (~20/320) and is very pleased,“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 22 · confirmed
+- **c50** לפי CORDIS, המטופל הראשון, יותר משלוש שנים אחרי הניתוח, עדיין נהנה מראייה ועצמאות.
+  - ציטוט: „Our first patient, who is now more than three years post op (implanted prior to the RESEE project initiation), is still enjoying his vision and independence.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 14 · confirmed
+- **c10** 10 מטופלים אושרו לניסוי הקליני במרכז הרפואי רבין, ושני אתרים נוספים תוכננו להיפתח בקנדה.
+  - ציטוט: „A total of 10 patients are approved for the clinical trial at Rabin Medical Center in Israel with two additional sites planned to open this month in Canada“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/) · שורה 24 · confirmed
+- **c35** המטופל השני לא ראה במשך 30 שנה, ושלושה חודשים אחרי ההשתלה חדות הראייה שלו הייתה 6/9.
+  - ציטוט: „The second patient had a history of ocular cicatricial pemphigoid and had not been able to see for 30 years. At three months following keratoprosthesis implantation, his visual acuity was 6/9 (~20/30).“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 23 · confirmed
+- **c31** שני המטופלים הראשונים שהושתלו בקרנית הסינתטית מתפקדים היטב במעקב של שלושה עד שבעה חודשים, לפי ד"ר ליטוין.
+  - ציטוט: „The first two patients implanted with a completely synthetic keratoprosthesis (CorNeat KPro, CorNeat Vision) are doing well during follow-up ranging from three to seven months“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 5 · confirmed
+- **c80** בהודעת 2025 דווח על מטופל אחר שהיה עיוור בעקבות צלקת קרנית משלבקת חוגרת וחזר לראייה מושלמת באמצעות ה-KPro.
+  - ציטוט: „has announced a groundbreaking clinical achievement: the restoration of perfect vision in a patient blinded by corneal scarring caused by Shingles“
+  - [CorNeat Vision, הודעה לעיתונות, 2025](https://www.prnewswire.com/il/news-releases/corneat-visions-artificial-cornea-restores-perfect-2020-vision-in-shingles-blinded-eye-302543974.html) · שורה 2 · confirmed
+- **c20** לפי אלמוג אלי-רז, ההשתלה הראשונה בבן אדם היא רק צעד ראשון בניסוי קליני רב-לאומי המכוון לאישורי CE, FDA וסין.
+  - ציטוט: „The CorNeat KPro's first-in-human implantation is just the first step in a multi-national clinical trial, geared toward attaining CE Mark, FDA Clearance and China NMPA approval.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 9 · confirmed
+- **c21** אלי-רז אמר שהחברה מתכננת מחקר שני עם התוויות רחבות יותר, כדי לאשר את הקרנית כטיפול קו ראשון במקום רקמת תורם.
+  - ציטוט: „we plan to initiate a second study later this year with broader indications to approve our artificial cornea as a first line treatment, displacing the use of donor tissue used in full thickness corneal transplantations.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 9 · confirmed
+- **c64** בסין יש כ-5 מיליון עיוורים על רקע קרנית.
+  - ציטוט: „בסין קיים אחד ממשברי העיוורון הגדולים בעולם: כ-5 מיליון אנשים עיוורים על רקע קרנית.“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 27 · confirmed
+- **c65** בסין מתבצעות רק כ-5,000 השתלות קרנית בשנה.
+  - ציטוט: „לעומת זאת, מתבצעות שם רק כ-5,000 השתלות קרנית בשנה.“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 27 · confirmed
+- **c66** החברה נתמכת בקרן ישראלית-סינית ומתכננת ניסוי קליני ראשון בסין.
+  - ציטוט: „היא נתמכת בידי קרן GIBF, קרן ישראלית-סינית ייעודית ומתכננת לפתוח ניסוי קליני ראשון במדינה בחודשים הקרובים“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 29 · confirmed
+- **c68** החברה הקימה בסמוך למשרדיה קו ייצור ראשוני המסוגל לייצר אלפי קרניות בחודש.
+  - ציטוט: „קורנית גם הקימה בסמוך למשרדיה קו ייצור ראשוני, המסוגל לייצר אלפי קרניות מלאכותיות בחודש“
+  - [ישראל היום](https://www.israelhayom.co.il/tech/article/19354525) · שורה 34 · confirmed
+- **c56** תא רובוטי שנבנה מאפשר ייצור של כ-200 התקנים ביום.
+  - ציטוט: „supports the production of ~200 devices a day by integrating a customized industrial electrospinning machine, a robotic arm“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 15 · confirmed
+- **c44** מפותח דור שני של התותבת שיכלול חיישן לחץ תוך-עיני משובץ.
+  - ציטוט: „Work is underway to develop a second generation of the keratoprosthesis that will have an embedded IOP sensor.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 27 · confirmed
+- **c19** פרופ' בכר אמרה שהצוות גאה להיות בחזית הפרויקט, שלדבריה ישפיע ללא ספק על חייהם של מיליונים.
+  - ציטוט: „We are proud of being at the forefront of this exciting and meaningful project which will undoubtedly impact the lives of millions.“
+  - [CorNeat Vision, הודעה לעיתונות, 2021](https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html) · שורה 5 · confirmed
+- **c30** פרופ' בכר אמרה שהצלחת הניסוי תביא בשורה של ממש לעיוורים רבים ועשויה לקצר או לבטל המתנה של שנים להשתלות מתורמים.
+  - ציטוט: „תביא בשורה של ממש עבור עיוורים רבים בעולם ועשויה לקצר ואף לבטל המתנה ארוכה של שנים להשתלות קרנית ביולוגיות“
+  - [כיכר השבת](https://www.kikar.co.il/health-news/383538) · שורה 11 · confirmed
+- **c36** בשני המטופלים נצפתה נסיגה מסוימת של הלחמית בשבועות הראשונים לאחר הניתוח.
+  - ציטוט: „Some conjunctival retraction was observed during the first few weeks postoperatively in both patients.“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 24 · confirmed
+- **c37** אצל המטופל הראשון הנסיגה הותירה כ-1.5 מ"מ משולי ההתקן ללא כיסוי לחמית, אך הוא אינו מוטרד מכך.
+  - ציטוט: „In the first patient, conjunctival retraction has left approximately 1.5 mm of the device rim without conjunctival covering, but the patient is not bothered by it“
+  - [EuroTimes (ESCRS)](https://www.escrs.org/eurotimes/a-better-artificial-cornea) · שורה 26 · confirmed
+- **c52** קשיים כירורגיים בחמשת המטופלים הראשונים הובילו לתיקונים רשמיים בפרוטוקול הקליני.
+  - ציטוט: „Surgical challenges that were encountered during the first 5 patients were addressed by the company, these resulted in formal amendments to the clinical protocol“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 14 · confirmed
+- **c53** לפי CORDIS, קשיים בהשתלה הראשונה ומקרה של חשד לזיהום הובילו להוצאת חלק מההתקנים.
+  - ציטוט: „While some difficulties during the first-in-human implantation procedure as well as an unfortunate case of suspected infection led to the explantation of some devices“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 18 · confirmed
+- **c54** מטופלים שההשתל הוצא להם קיבלו שתל קרנית טקטוני כדי לשמר את פוטנציאל הראייה שלהם.
+  - ציטוט: „patients who underwent a procedure to remove the implant were provided with a tectonic corneal graft so as to maintain their vision potential.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 18 · confirmed
+- **c55** לפי CORDIS, התוצאות הראשוניות של המחקר השני חיוביות מאוד, אך נדרש מעקב ארוך יותר להוכחת היתרונות.
+  - ציטוט: „The initial results are very positive, but a longer follow-up is required in order to fully prove the advantages of the device.“
+  - [CORDIS, הנציבות האירופית](https://cordis.europa.eu/project/id/190138640/reporting) · שורה 18 · confirmed
+- **c69** לפי Ophthalmology Times, הניתוח בוצע ב-11 בינואר בידי פרופ' בכר במרכז הרפואי רבין בפתח תקווה.
+  - ציטוט: „The procedure was performed Jan. 11 by Professor Irit Bahar, the head of the ophthalmology department at Rabin Medical Center in Petah Tikva, Israel.“
+  - [Ophthalmology Times](https://ophthalmologytimes.com/view/artificial-cornea-restores-patient-s-vision) · שורה 6 · confirmed
+- **c70** לפי פוקס ניוז, פוראני עבר את הניתוח, שנמשך פחות משעה, בחודש הקודם.
+  - ציטוט: „during the less than an hour long operation last month, the Times of Israel reported.“
+  - [Fox News, Jorge Fitz-Gibbon, 2021](https://www.foxnews.com/health/israeli-man-regains-sight-after-artificial-cornea-transplant.print) · שורה 5 · confirmed
+- **c71** פוקס ניוז דיווח שפוראני סבל מבצקת בעין ומחלות נוספות שהפכו אותו לעיוור על פי חוק במשך כעשור.
+  - ציטוט: „Furani suffered from edema of the eye and other diseases that rendered him legally blind for about a decade, the outlet said.“
+  - [Fox News, Jorge Fitz-Gibbon, 2021](https://www.foxnews.com/health/israeli-man-regains-sight-after-artificial-cornea-transplant.print) · שורה 14 · confirmed
+- **c-aud-20261127-1** מאז הושתל ההתקן ב-10 מטופלים במחקר ראשון, ובניסוי המשך במרכזים בכמה ארצות, שהחברה הפסיקה ב-2026 בעקבות ממצאי בטיחות.
+  - ציטוט: „The study was voluntarily terminated by the sponsor following emerging safety findings“
+  - [ClinicalTrials.gov, NCT05694247, CorNeat KPro for Treatment of Corneal Blindness (record verified March 2026)](https://clinicaltrials.gov/api/v2/studies/NCT05694247) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי הודעת החברה מספטמבר 2025, ניסוי RESEE התקיים אז במרכזים קליניים בקנדה, צרפת, הודו, ישראל והולנד, אך לפי רישום הניסוי ב-ClinicalTrials.gov החברה הפסיקה אותו בעקבות ממצאי בטיחות.
+  - ציטוט: „The study was voluntarily terminated by the sponsor following emerging safety findings“
+  - [ClinicalTrials.gov, NCT05694247, CorNeat KPro for Treatment of Corneal Blindness (record verified March 2026)](https://clinicaltrials.gov/api/v2/studies/NCT05694247) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Times of Israel, 2021 · press · https://www.timesofisrael.com/haifa-resident-regains-vision-after-getting-artificial-cornea-implant/
+- **src2** Ophthalmology Times · press · https://ophthalmologytimes.com/view/artificial-cornea-restores-patient-s-vision
+- **src3** CorNeat Vision, הודעה לעיתונות, 2021 · organisation · https://www.prnewswire.com/il/news-releases/corneat-vision-s-first-patient-regains-sight-following-artificial-cornea-implantation-at-rabin-medical-center-ending-a-decade-of-blindness-866070880.html
+- **src4** EuroTimes (ESCRS) · press · https://www.escrs.org/eurotimes/a-better-artificial-cornea
+- **src5** כיכר השבת · press · https://www.kikar.co.il/health-news/383538
+- **src6** CORDIS, הנציבות האירופית · official · https://cordis.europa.eu/project/id/190138640/reporting
+- **src7** CorNeat Vision, הודעה לעיתונות, 2025 · organisation · https://www.prnewswire.com/il/news-releases/corneat-visions-artificial-cornea-restores-perfect-2020-vision-in-shingles-blinded-eye-302543974.html
+- **src8** ישראל היום · press · https://www.israelhayom.co.il/tech/article/19354525
+- **src9** ynet · press · https://www.ynet.co.il/health/article/syajozrdr
+- **src10** Jerusalem Post, 2021 · press · https://www.jpost.com/jpost-tech/sight-returns-to-the-blind-with-first-ever-artificial-cornea-transplant-656087
+- **src11** Fox News, Jorge Fitz-Gibbon, 2021 · press · https://www.foxnews.com/health/israeli-man-regains-sight-after-artificial-cornea-transplant.print
+- **src12** Optometry Today (AOP), 10.2.2021 · press · https://www.aop.org.uk/ot/news/2021/02/10/vision-restored-in-78yearold-patient-following-artificial-cornea-implantation
+- **src13** ISRAEL21c · press · https://archive.israel21c.org/topic/artificial-cornea/
+- **src9001** ClinicalTrials.gov, NCT05694247, CorNeat KPro for Treatment of Corneal Blindness (record verified March 2026) · official · https://clinicaltrials.gov/api/v2/studies/NCT05694247
+
+## תמונות (10)
+
+- **m1** שלט על קיר אבן עם הכיתוב "מרכז רפואי רבין – בית חולים בילינסון" ועם סמליל הצבעוני של המרכז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Logo_of_Rabin_Medical_Center_-_Beilinson_Hospital.JPG · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY-SA 3.0
+- **m2** מבנים של בית החולים בילינסון ומדשאה עם עצים בחצר המתחם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_Petah_Tikva_Avney_Moreshet_fc0e6126.jpg · Wikimedia Commons · קרדיט: Baruch Niv (ברוך ניב) · רישיון: CC BY 2.5
+- **m3** הכניסה הראשית לבית החולים בילינסון, עם שלט בעברית ובאנגלית ועם אמבולנס בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_Petah_Tikva_Avney_Moreshet_9c452ada.jpg · Wikimedia Commons · קרדיט: Baruch Niv (ברוך ניב) · רישיון: CC BY 2.5
+- **m4** בניין מגדל גור שאשא במתחם בית החולים בילינסון, עם שביל ומדשאה לפניו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_Petah_Tikva_Avney_Moreshet_71714d4c.jpg · Wikimedia Commons · קרדיט: Baruch Niv (ברוך ניב) · רישיון: CC BY 2.5
+- **m10** מבט מהאוויר על מתחם המרכז הרפואי רבין (בילינסון) בפתח תקווה, עם מבני בית החולים וחניון.
+  - מקור: https://commons.wikimedia.org/wiki/File:91152_rabin_medical_center_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: דוידי ורדי · רישיון: CC BY 2.5
+- **m12** בניין בית החולים בילינסון ומדשאה עם בריכה לפניו, בגלויה משנות ה-70.
+  - מקור: https://commons.wikimedia.org/wiki/File:114729_petah_tikvah_belinson_hospital_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: פלפוט, הרצליה · רישיון: Public domain
+- **m13** חזית ארוכה עם מרפסות של בניין בית החולים בילינסון, בצילום ישן בשחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:114730_petah_tikvah_belinson_hospital_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: קלוגר, זולטן · רישיון: Public domain
+- **m14** בית החולים בילינסון כפי שנראה מגשר להולכי רגל, בצילום ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:114731_petah_tikvah_belinson_hospital_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m26** מגדל גור שאשא ומבני בילינסון מעבר למדשאה ולשביל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beilinson_Hospital_Petah_Tikva_Avney_Moreshet_66289137.jpg · Wikimedia Commons · קרדיט: Baruch Niv (ברוך ניב) · רישיון: CC BY 2.5
+- **m38** מבט מלמעלה על חצר בילינסון, עם מרכז דוידוף ופסלים בגן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Belinson394.jpg · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m5** ד"ר גלעד ליטוין, מייסד קורנאט, מדבר בראיון ל-The Ophthalmologist על השתלת הקרנית המלאכותית הראשונה ועל החזרת הראייה. · https://www.youtube.com/watch?v=0g_00JQqnMk · The Ophthalmologist
+- **m6** סרטון על חברת קורנאט ויז'ן שהועלה לערוץ החברה ומקורו בשידור של כאן 11. · https://www.youtube.com/watch?v=g1kIzlVOV3o · CorNeat Vision
+- **m7** סרטון על קורנאט ויז'ן בצרפתית, משידור של i24, שהועלה לערוץ החברה. · https://www.youtube.com/watch?v=EYIq0eQbZcM · CorNeat Vision
+- **m8** סרט של הארגון על עצמו: ד"ר גלעד ליטוין מציג בכנס ASCRS 2021 את תהליך הפיתוח של הקרנית המלאכותית CorNeat KPro. · https://www.youtube.com/watch?v=ZDTCLgnQzUI · CorNeat Vision
+- **m9** סרט של הארגון על עצמו: אנימציה של ה-CorNeat KPro, טיפול חדשני בעיוורון קרנית, ושל ערכת ההשתלה. · https://www.youtube.com/watch?v=Ks8IacDNbZM · CorNeat Vision
+
+## מחלוקות (2)
+
+- מתי בוצע הניתוח?
+  - לפי Ophthalmology Times, הניתוח בוצע ב-11 בינואר ‹c69›
+  - הודעת החברה מ-11 בינואר 2021 כבר מסרה שההשתלה בוצעה בהצלחה ‹c16›
+  - לפי פוקס ניוז, פוראני עבר את הניתוח בחודש שקדם לכתבה ‹c70›
+- מה גרם לעיוורון של המטופל?
+  - לפי Times of Israel ופוקס ניוז: בצקת בעין ומחלות נוספות, וקרנית פגועה ‹c5, c71›
+  - לפי EuroTimes: זיהום באקנתאמבה אחרי ההשתלה הרביעית, כעשר שנים קודם, שהותיר את השתל אטום לחלוטין ‹c33›
+
+## מה לא נמצא
+
+- כמה מתוך 10 המטופלים במחקר הראשון נשארו עם ההתקן בעין, ולכמה הוא הוצא
+- הקרנית עדיין בניסויים ובדרך לאישורים, ולא ידוע אם היא כבר אושרה לשימוש רגיל מחוץ לניסוי
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הדיווחים הראשוניים מבוססים בעיקר על הודעת החברה והצוות המנתח, ואין פרסום עמית (peer-reviewed) של התוצאות שמצאתי.
+- מחלוקת שנרשמה במחקר: בניסוי הראשון בבני אדם (10 משתתפים, מתוכם 5 לא סיימו) דווח על שיפור ראייה ב-4 בלבד. דיווח של CORDIS מזכיר זיהום חשוד והוצאת חלק מהמכשירים, והניסוי מסומן כמופסק.
+- מחלוקת שנרשמה במחקר: מקום הניתוח מתואר בדיווחים בצורה שונה: בילינסון/מרכז רבין בפתח תקווה, ובמקור אחד מזוהה המטופל כתושב חיפה.
+- מחלוקת שנרשמה במחקר: לא נמצא אישור רגולטורי (FDA או CE) למכשיר בתוצאות החיפוש. מי שבודק את העובדה צריך לוודא את מצב המעקב של המטופל הראשון לאורך זמן.

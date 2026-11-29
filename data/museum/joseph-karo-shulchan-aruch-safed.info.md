@@ -1,0 +1,321 @@
+# דף מידע: יוסף קארו והשולחן ערוך
+
+`joseph-karo-shulchan-aruch-safed` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c68** לפי New World Encyclopedia, קארו היה מהכותבים החשובים ביותר ביהדות הרבנית, מחבר השולחן ערוך.
+  - ציטוט: „was one of the most significant writers in rabbinic Judaism, being the author of the Shulchan Aruch, an authoritative work on Halakhah (Jewish law)“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 55 · confirmed
+- **c66** לפי New World Encyclopedia, קארו נולד למשפחה יהודית ספרדית, ושוב ושוב נאלץ לעבור עם הוריו, תחילה לפורטוגל ואחר כך לבולגריה של היום.
+  - ציטוט: „Born to a Spanish Jewish family, Karo and his parents were forced to move first to Portugal and then to what is today Bulgaria.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 56 · confirmed
+- **c19** לפי האנציקלופדיה היהודית, קארו החל את הבית יוסף ב-1522 באדריאנופול, סיים אותו ב-1542 בצפת והדפיס אותו בשנים 1550–1559.
+  - ציטוט: „He began the book in 1522 at Adrianople, finished it in 1542 at Safed, and published it in 1550-59.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c25** לפי EBSCO, קארו כתב גרסה מקוצרת של הבית יוסף בדרך שנגישה לאנשים שאינם חכמים.
+  - ציטוט: „Karo continued with the writing of an abridged version in a manner accessible to persons who were not scholars.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 51 · confirmed
+- **c30** לפי EBSCO, ב-1569 כתב הרב משה איסרליש מפולין פירוש שעסק במנהגי אשכנז, כדי לתת מענה לחסר זה.
+  - ציטוט: „In 1569, Moses ben Israel Isserles, a rabbi from Poland, attempted to address this problem by writing a commentary that dealt with Ashkenazy customs.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 52 · confirmed
+- **c31** לפי EBSCO, השולחן ערוך יחד עם המפה של איסרליש הפכו לבסיס להלכה עד המאה ה-21.
+  - ציטוט: „Together, the works became the basis for Jewish law as it exists into the twenty-first century.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 52 · confirmed
+- **c21** לפי EBSCO, קארו החל את הבית יוסף ב-1522, והחיבור דרש כעשרים שנה להשלמה.
+  - ציטוט: „Started in 1522, the work would require some twenty years to complete.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 16 · confirmed
+- **c1** לפי האנציקלופדיה היהודית, יוסף קארו נולד בספרד או בפורטוגל ב-1488 ונפטר בצפת ב-24 במרץ 1575.
+  - ציטוט: „The last great codifier of rabbinical Judaism, born in Spain or Portugal in 1488; died at Safed, Palestine, March 24, 1575.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 13 · confirmed
+- **c2** לפי האנציקלופדיה היהודית, אחרי גירוש היהודים מספרד ב-1492 עבר קארו עם הוריו לניקופוליס שבטורקיה האירופית, ושם קיבל את לימודיו הראשונים מאביו.
+  - ציטוט: „After the expulsion of the Jews from Spain, in 1492, Caro went with his parents to Nicopolis in European Turkey, where he received his first instruction from his father“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 13 · confirmed
+- **c9** לפי EBSCO, לפני הקודיפיקציה של קארו ההלכה הייתה אוסף של הכרעות ופירושים של רבנים לאורך הדורות.
+  - ציטוט: „Halachah, or Jewish law, was represented by a collection of decisions and interpretations of rabbis through the ages“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 57 · confirmed
+- **c75** לפי EBSCO, חיבורו של הרמב"ם ייצג בעיקר חוקים ומנהגים ספרדיים ובדרך כלל חסרו בו מראי מקום תלמודיים.
+  - ציטוט: „this work represented Sephardic laws and customs primarily, and it generally lacked Talmudic references“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 28 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, גירוש היהודים מחצי האי הפירנאי והמצאת הדפוס סיכנו את היציבות של קיום ההלכה והמנהגים.
+  - ציטוט: „The expulsion of the Jews from the Pyrenean peninsula and the invention of printing endangered the stability of religious observances on their legal and ritual sides.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, מגורשי ספרד ופורטוגל הגיעו לקהילות במזרח ובמערב שנהגו בהן מנהגים שונים לגמרי ממה שהורגלו בו.
+  - ציטוט: „When the Spanish-Portuguese exiles came to the various communities in the East and West, where usages entirely different from those to which they had been accustomed prevailed“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c6** לפי האנציקלופדיה היהודית, ריבוי הספרים המודפסים הפיץ את ספרות ההלכה, ורבים מחצי-המלומדים הרשו לעצמם לפסוק לפי כל סמכות קדומה כרצונם.
+  - ציטוט: „The increase of printed books, moreover, spread broadcast the products of halakic literature; so that many half-educated persons, finding themselves in possession of legal treatises, felt justified in following any ancient authority at will.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c8** לפי EBSCO, ריבוי המקורות והפירושים להלכה היה מקור לתסכול בקרב חכמי הרבנות.
+  - ציטוט: „The existence of an array of sources and commentaries on the law was also a source of frustration for rabbinic scholars.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 58 · confirmed
+- **c61** לפי EBSCO, קארו קיווה לייצר תיאור סופי של ההלכה.
+  - ציטוט: „he hoped also to produce a definitive description of the law“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 58 · confirmed
+- **c79** לפי EBSCO, קארו חי בטורקיה כארבעים שנה, ובתקופה זו, כנראה בהשפעת ההלכה והקבלה, החל את חיבורו החשוב ביותר.
+  - ציטוט: „Karo lived in Turkey approximately forty years. During this period of his life, and probably because of the influence of both Halachah (Jewish law) and Kabbalah“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 16 · confirmed
+- **c70** לפי EBSCO, בנדודיו בערי טורקיה הושפע קארו ממקובלים מובילים כמו שלמה אלקבץ ויוסף טייטצק.
+  - ציטוט: „Karo became influenced by leading Kabbalists of the period, such as Solomon Alkabetz and Joseph Taitazak.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 14 · confirmed
+- **c10** לפי האנציקלופדיה היהודית, בין 1520 ל-1522 התיישב קארו באדריאנופול, שם כנראה פגש את שלמה מולכו, שחיזק את נטיותיו המיסטיות.
+  - ציטוט: „Between 1520 and 1522 Caro settled at Adrianople, where he probably met the enthusiast Solomon Molcho, who stimulated his mystical tendencies.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 13 · confirmed
+- **c76** לפי EBSCO, קארו נקט בבית יוסף את אותה חלוקה לפרקים שבה נקט הטור.
+  - ציטוט: „Karo followed the same chapter divisions used by Asher.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 50 · confirmed
+- **c22** לפי האנציקלופדיה היהודית, בבית יוסף סוכמו ונדונו בקצרה ובביקורתיות שלושים ושניים פוסקים, מהתלמוד ועד חיבריו של איסרליין.
+  - ציטוט: „Thirty-two authorities, beginning with the Talmud and ending with the works of Isserlein, are briefly summed up and critically discussed“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c23** לפי האנציקלופדיה היהודית, קארו אימץ כאמות מידה את הרי"ף, הרמב"ם והרא"ש, וקיבל את דעת שניים מהשלושה.
+  - ציטוט: „Hence Caro took Alfasi, Maimonides, and Asher b. Jehiel as his standards; accepting as authoritative the opinion of two of the three“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 19 · confirmed
+- **c77** לפי האנציקלופדיה היהודית, אף חיבור רבני אחר אינו משתווה לבית יוסף בעושר החומר.
+  - ציטוט: „No other rabbinical work can compare in wealth of material with it.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 18 · confirmed
+- **c11** לפי האנציקלופדיה היהודית, קארו הגיע לארץ ישראל בסביבות 1535, אחרי שהות של כמה שנים בסלוניקי (1533) ובקושטא.
+  - ציטוט: „These mystical tendencies probably induced Caro to emigrate to Palestine, where he arrived about 1535, having en route spent several years at Salonica (1533) and Constantinople.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 13 · confirmed
+- **c12** לפי EBSCO, ב-1536 עזב קארו את טורקיה והגיע בסופו של דבר לצפת שבארץ ישראל.
+  - ציטוט: „In 1536, Karo left Turkey and eventually made his way to Safed in Palestine.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 17 · confirmed
+- **c14** לפי EBSCO, צפת הייתה אז מרכז לחיי יהודים באימפריה העות'מאנית ומקום התכנסות ללימוד קבלה.
+  - ציטוט: „At the time, Safed was a center of Jewish life in the Ottomon Empire and a gathering point for the study of Kabbalah.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 17 · confirmed
+- **c16** לפי האנציקלופדיה היהודית, בצפת פגש קארו את יעקב בירב, שהשפיע עליו מאוד.
+  - ציטוט: „At Safed he met Jacob Berab, who exerted a great influence upon him“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 14 · confirmed
+- **c71** לפי EBSCO, קארו היה אחד מהחכמים המעטים שהוסמכו על ידי בירב.
+  - ציטוט: „Karo became one of the few scholars ordained by Berav.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 18 · confirmed
+- **c17** לפי EBSCO, כשבירב עזב את צפת ב-1538 הוכר קארו כחכם המוביל בעיר.
+  - ציטוט: „When Berav left Safed in 1538, Karo was acknowledged as the leading scholar in the city.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 18 · confirmed
+- **c18** לפי EBSCO, קארו עמד בראש הישיבה בצפת והיה לסמכות המובילה בשאלות הלכה.
+  - ציטוט: „In addition to becoming head of the Safed yeshivah, or Jewish academy, Karo became the leading authority on questions concerning Halakhah.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 19 · confirmed
+- **c69** לפי ספריית פוזן, קארו היה חבר מרכזי במעגלי המקובלים בצפת של המאה ה-16 וגם עמד בראש ישיבה שם.
+  - ציטוט: „Karo was a central member of kabbalist circles in sixteenth-century Safed, where he also headed a yeshiva.“
+  - [Posen Library, 'Joseph Karo'](https://www.posenlibrary.com/node/4231) · שורה 4 · confirmed
+- **c47** לפי EBSCO, בלימודו אצל אלקבץ פיתח קארו את מנהג הלימוד כל הלילה בחג שבועות.
+  - ציטוט: „It was also while studying with Alkabetz that Karo developed the tradition of remaining up during the night to study Torah during the holiday of Shavuot“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 14 · confirmed
+- **c24** לפי New World Encyclopedia, קארו חיבר את השולחן ערוך בזקנתו, למען מי שלא היה לו הידע הנדרש להבנת הבית יוסף הארוך והמורכב.
+  - ציטוט: „in his old age, for the benefit of those who did not possess the education necessary to understand the longer and more complex Bet Yosef“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 89 · confirmed
+- **c62** לפי EBSCO, חיבורי קארו הציגו דיון בהלכה בפורמט נגיש הן ללומדים והן להדיוטות.
+  - ציטוט: „in a format readily accessible to both scholars and laypersons“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 59 · confirmed
+- **c28** במבוא לשולחן ערוך קארו מציג את עצמו כ"האיש הקטן", יוסף קארו בן רבי אפרים.
+  - ציטוט: „These are the words of the insignificant man, Joseph Karo, son of the great R. Ephraim, son of the great R. Joseph Karo“
+  - [Posen Library, 'Joseph Karo'](https://www.posenlibrary.com/node/4231) · שורה 58 · confirmed
+- **c29** לפי New World Encyclopedia, קארו עצמו לא העריך מאוד את השולחן ערוך, ואמר שכתב אותו בעיקר ל"תלמידים צעירים".
+  - ציטוט: „Karo himself did not hold a very high opinion of the work, remarking that he had written it chiefly for“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 90 · confirmed
+- **c27** לפי האנציקלופדיה היהודית, השולחן ערוך הודפס בוונציה ב-1565, ולפי קטלוג שטיינשניידר חיבורו הושלם בבירי שבארץ ישראל ב-1555.
+  - ציטוט: „Venice, 1565 (according to Steinschneider's Catalogue, col. 1480, the composition of the Shulḥan 'Aruk was completed at Biri, Palestine, 1555)“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 15 · confirmed
+- **c26** לפי EBSCO, השולחן ערוך יצא ב-1565 כמדריך מקיף ונגיש להלכה, אך שיקף בעיקר מנהגים ספרדיים.
+  - ציטוט: „published in 1565, offered a comprehensive and accessible guide to Jewish law, although it primarily reflected Sephardic customs.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 4 · confirmed
+- **c34** לפי האנציקלופדיה היהודית, קארו החזיק במקורות קדומים ובנימוקים עניינים, ואילו איסרליש ראה במנהג דבר חשוב מאוד.
+  - ציטוט: „while the former held fast to original authorities and material reasons, the latter considered the minhag as an object of great importance“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 22 · confirmed
+- **c64** לפי New World Encyclopedia, בסוף המאה ה-16 התחרה בשולחן ערוך הלבושים של מרדכי יפה, קוד כתוב היטב ומסודר להפליא.
+  - ציטוט: „the Shulchan Aruch faced serious competition from Rabbi Mordecai Yoffe and his Lebushim, a well written and superbly arranged code“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 94 · confirmed
+- **c37** לפי New World Encyclopedia, המאבק סביב השולחן ערוך נמשך כמאה שנה, ובאמצע המאה ה-17 סמכותו הייתה מבוססת היטב.
+  - ציטוט: „The battle raging around the Shulchan Aruch lasted for nearly a hundred years, but by the middle of the seventeenth century, its authority was firmly established.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 113 · confirmed
+- **c36** לפי New World Encyclopedia, המחלוקת דווקא הגבירה את הפופולריות של השולחן ערוך.
+  - ציטוט: „Indeed, the controversy only served to make the Shulchan Aruch, with its simple and well-organized approach to understanding the vast talmudic literature, more popular.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 93 · confirmed
+- **c39** לפי New World Encyclopedia, במאה ה-19 קיצור שולחן ערוך מאת שלמה גנצפריד, שנכתב במיוחד לבעלי בתים, הפך לפופולרי בכמה שפות.
+  - ציטוט: „written by Solomon Ganzfried, especially for Jewish laypersons, became widely popular in several languages“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 114 · confirmed
+- **c40** לפי New World Encyclopedia, שולחן ערוך הרב של ר' שניאור זלמן מלאדי משמש חסידים רבים כבסיס לפרקטיקה היומיומית.
+  - ציטוט: „by Hasidic sage Shneur Zalman of Liadi incorporating new commentaries and subsequent responsa, is today used by many Hasidic Jews as their basis for daily practice.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 114 · confirmed
+- **c38** לפי New World Encyclopedia (מהדורה שנקראה ב-2023), השולחן ערוך הוא המדריך המקובל כמעט בכלל ליהדות אורתודוקסית.
+  - ציטוט: „The Shulchan Aruch is the nearly universally accepted guide for religious observance in Orthodox Judaism today“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 114 · confirmed
+- **c41** לפי האנציקלופדיה היהודית, בשלושים השנים האחרונות לחייו הייתה מעמדתו של קארו גדולה מזו של כמעט כל רב מאז הרמב"ם.
+  - ציטוט: „his reputation during the last thirty years of his life was greater than that of almost any other rabbi since Maimonides“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 14 · confirmed
+- **c42** לפי האנציקלופדיה היהודית, חברי קהילה בקרפנטרה שבצרפת, שחשו מקופחים בעניין מיסים, פנו לקארו.
+  - ציטוט: „When some members of the community of Carpentras, in France, believed themselves to have been unjustly treated by the majority in a matter relating to taxes, they appealed to Caro“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 14 · confirmed
+- **c67** לפי New World Encyclopedia, קארו היה גם מנהיג מרכזי של הקהילה היהודית בארץ ישראל בתקופתו.
+  - ציטוט: „He was also a key leader of the Jewish community of Palestine (Israel) during his time.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 55 · confirmed
+- **c72** לפי New World Encyclopedia, קארו סמך את תלמידו משה אלשיך, אך מצא שההתנגדות להקמת סמכות חדשה להסמכה רבנית גדולה מדי, ובסוף זנח את המאמץ.
+  - ציטוט: „He ordained his pupil Moses Alshech but found that the opposition to establishing a new authority for rabbinical ordination was too great, and finally gave up the endeavor.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 76 · confirmed
+- **c58** לפי EBSCO, הכסף משנה של קארו נשאר הפירוש הסטנדרטי לשמונה מתוך ארבעה עשר כרכי משנה תורה.
+  - ציטוט: „still represents the standard commentary on eight of the fourteen volumes from the Mishneh Torah“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 53 · confirmed
+- **c44** לפי האנציקלופדיה היהודית, ספר מגיד מישרים הוא מעין יומן שבו רשם קארו במשך חמישים שנה את שיחותיו עם המגיד, המשנה המגולמת.
+  - ציטוט: „This book is a kind of diary in which Caro during a period of fifty years noted his discussions with his heavenly mentor, the personified Mishnah.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 16 · confirmed
+- **c46** לפי EBSCO, לפי מסורת קבלית המגיד, ביקור שמימי, ביקר לראשונה את קארו באחת מהישיבות הלילה.
+  - ציטוט: „Tradition includes the Kabbalistic belief that it was during one of these sessions that the maggid, a heavenly visitor not unlike an angel or a heavenly voice, first visited Karo.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 14 · confirmed
+- **c73** לפי האנציקלופדיה היהודית, מגיד מישרים מדגיש סגפנות, וקארו נוזף שם פעמים רבות על שתיית יותר מכוס יין אחת או על אכילת בשר.
+  - ציטוט: „Especial stress is laid on asceticism; and Caro is often severely rebuked for taking more than one glass of wine, or for eating meat.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 16 · confirmed
+- **c45** לפי New World Encyclopedia, מגיד מישרים הוא יומן מיסטי שפורסם בשמו של קארו, אך מחברותו שנויה במחלוקת.
+  - ציטוט: „Maggid Mesharim a mystical diary published in his name, but disputed“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 85 · confirmed
+- **c74** לפי New World Encyclopedia, התפיסה של קארו כמיסטיקן מבוססת בחלקה על ההנחה שמגיד מישרים אותנטי.
+  - ציטוט: „This view of Karo is based in part on the assumption that the Maggid Mesharim, a mystical diary ascribed to him, is authentic“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 116 · confirmed
+- **c59** לפי EBSCO, קארו נשא אישה ארבע או חמש פעמים.
+  - ציטוט: „Karo was married either four or five times.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 55 · confirmed
+- **c60** לפי EBSCO, קארו הוליד לפחות בן אחד כשהיה בשנות השמונים לחייו.
+  - ציטוט: „he was able to father at least one of his sons while in his eighties.“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 55 · confirmed
+- **c43** לפי האנציקלופדיה היהודית, מותו של קארו גרם לאבל כללי, ונשתמרו הספדים שנישאו אז.
+  - ציטוט: „caused general mourning; and several funeral orations delivered on that occasion have been preserved“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 14 · confirmed
+- **c33** לפי New World Encyclopedia, מבקרים גינו את השולחן ערוך כפשטני מדי.
+  - ציטוט: „These critics also denigrated Shulchan Aruch as overly simple“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 92 · confirmed
+- **c35** לפי New World Encyclopedia, שלמה לוריא טען שרק הפרשנים הקדומים יותר הם בעלי סמכות.
+  - ציטוט: „Solomon Luria went beyond this to argue that only the more ancient commentators could be considered authoritative.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 93 · confirmed
+- **c32** לפי New World Encyclopedia, ההתנגדות לחיבורו של קארו נתפסת לעתים כמחאה של יהודי אשכנז נגד העליונות האינטלקטואלית של הספרדים.
+  - ציטוט: „Their opposition to his work is often seen as representing a protest of the Ashkenazi Jews against the intellectual supremacy of the Sephardim, including Karo.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 92 · confirmed
+- **c65** לפי New World Encyclopedia, סמכותו של קארו הייתה כה גדולה שאפילו מתנגדיו הושפלו מולה.
+  - ציטוט: „So great was his authority that even his opponents were humbled by it.“
+  - [New World Encyclopedia, 'Yosef Karo'](https://www.newworldencyclopedia.org/entry/Joseph_Karo) · שורה 100 · confirmed
+- **c63** לפי האנציקלופדיה היהודית, מתנגדי היהודים השתמשו בקטעים מהשולחן ערוך, מנותקים מהקשרם ולעתים מעוותים, כדי להציג את דת היהודים כמסוכנת ובזויה.
+  - ציטוט: „Passages from the book, detached from their context, and often intentionally mutilated and misinterpreted, were used by the adversaries of the Jews as a means of representing the ethics and religion of the Jews as dangerous and despicable.“
+  - [Jewish Encyclopedia, 'Caro, Joseph b. Ephraim'](https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim) · שורה 28 · confirmed
+- **c3** לפי EBSCO, ב-1497 גורשו היהודים מפורטוגל ומשפחת קארו עברה לקושטא (איסטנבול של היום).
+  - ציטוט: „In 1497, Jews were again subject to expulsion, this time from Portugal, and the Karo family moved to Constantinople (now Istanbul, Turkey).“
+  - [EBSCO Research Starters, 'Joseph ben Ephraim Karo'](https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo) · שורה 12 · confirmed
+- **c13** לפי ספריית פוזן, קארו נולד בחצי האי האיברי זמן קצר לפני גירוש היהודים מספרד ופורטוגל, גדל בטורקיה העות'מאנית ועזב לצפת ב-1536.
+  - ציטוט: „Born in the Iberian Peninsula shortly before the expulsions of Jews from Spain and Portugal, Karo was raised in Ottoman Turkey and departed for Safed in 1536.“
+  - [Posen Library, 'Joseph Karo'](https://www.posenlibrary.com/node/4231) · שורה 4 · confirmed
+- **c80** הספר: ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר, חושן משפט
+  - ציטוט: „Like the Arba’ah Turim, the Shulchan Aruch is divided into four sections:“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 22 · confirmed
+- **c81** הספר: ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר, חושן משפט
+  - ציטוט: „Orah Hayim (laws relating to prayer, Shabbat and holiday observance, and other rituals of everyday life),“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 23 · confirmed
+- **c82** הספר: ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר, חושן משפט
+  - ציטוט: „Hoshen Mishpat (civil law, including sections on lending money, renting and buying homes, and worker-employer relations).“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 23 · confirmed
+- **c83** הוא גורש עם משפחתו בגירוש ספרד.
+  - ציטוט: „כשהיה בן ארבע בלבד גורש עם משפחתו בגירוש ספרד.“
+  - [הידברות: דמויות ביהדות – רבי יוסף קארו](https://www.hidabroot.org/article/1222062) · שורה 12 · confirmed
+- **c84** השולחן ערוך נכתב כסיכום לספרו של קארו על הטור.
+  - ציטוט: „The book is in fact a halakhic synopsis of Caro's previous commentary on the Turim, the Beit Yosef.“
+  - [Encyclopaedia Judaica (via Encyclopedia.com): Shulḥan Arukh](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shulhan-arukh) · שורה 6 · confirmed
+- **c85** הספר כולל ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר וחושן משפט.
+  - ציטוט: „Like the Arba’ah Turim, the Shulchan Aruch is divided into four sections:“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 22 · confirmed
+- **c86** הספר כולל ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר וחושן משפט.
+  - ציטוט: „Yoreh De’ah (laws of kashrut, tzedakah, conversion, and other ritual matters),“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 23 · confirmed
+- **c87** הספר כולל ארבעה חלקים: אורח חיים, יורה דעה, אבן העזר וחושן משפט.
+  - ציטוט: „Even ha’Ezer (laws relating to women and marriage), and“
+  - [My Jewish Learning: The Shulhan Arukh](https://www.myjewishlearning.com/article/the-shulhan-arukh/) · שורה 23 · confirmed
+- **c88** השולחן ערוך התקבל עם הזמן כספר היסוד בפסיקת הלכה ברוב קהילות ישראל.
+  - ציטוט: „רובם המוחלט של הרבנים מורים לפסוק הלכה לפי השולחן ערוך לספרדים, ועל פי הגהות רבי משה איסרליש לאשכנזים.“
+  - [הידברות: שולחן ערוך – כל מה שרציתם לדעת](https://www.hidabroot.org/article/236431) · שורה 26 · confirmed
+- **c89** השולחן ערוך התקבל עם הזמן כספר היסוד בפסיקת הלכה ברוב קהילות ישראל.
+  - ציטוט: „דבר זה גרם לכך שהשולחן ערוך התקבל גם אצל האשכנזים במהלך הדורות“
+  - [הידברות: שולחן ערוך – כל מה שרציתם לדעת](https://www.hidabroot.org/article/236431) · שורה 25 · confirmed
+- **c95** קארו היה ראש רבני צפת, פוסק ומקובל.
+  - ציטוט: „At age 48 he moved to Tzfat, becoming its chief Rabbi after his mentor Rabbi Yackov Beirav left the city.“
+  - [Zissil: Rabbi Yosef Karo](https://www.zissil.com/topics/Rabbi-Yosef-Karo) · שורה 16 · confirmed
+- **c96** קארו היה ראש רבני צפת, פוסק ומקובל.
+  - ציטוט: „Although Rabbi Yosef Karo is mostly known for his authority in Nigleh, he was also quite knowledgeable in Kabblah.“
+  - [Zissil: Rabbi Yosef Karo](https://www.zissil.com/topics/Rabbi-Yosef-Karo) · שורה 91 · confirmed
+- **c97** כשלושים ושתיים שנה
+  - ציטוט: „was occupied with his magnum opus , Beit Yosef , for 32 years!“
+  - [Winner's Auctions: Beit Yosef, Rabbi Yosef Karo (item description citing the colophon on the book's final leaf)](https://winners-auctions.com/en/?p=158054) · שורה 21 · confirmed
+
+## מקורות (10)
+
+- **src1** New World Encyclopedia, 'Yosef Karo' · reference · https://www.newworldencyclopedia.org/entry/Joseph_Karo
+- **src2** Jewish Encyclopedia, 'Caro, Joseph b. Ephraim' · reference · https://www.jewishencyclopedia.com/articles/4065-caro-joseph-b-ephraim
+- **src3** EBSCO Research Starters, 'Joseph ben Ephraim Karo' · reference · https://www.ebsco.com/research-starters/history/joseph-ben-ephraim-karo
+- **src6** Posen Library, 'Joseph Karo' · reference · https://www.posenlibrary.com/node/4231
+- **src7** My Jewish Learning: The Shulhan Arukh · organisation · https://www.myjewishlearning.com/article/the-shulhan-arukh/
+- **src8** הידברות: דמויות ביהדות – רבי יוסף קארו · press · https://www.hidabroot.org/article/1222062
+- **src9** Encyclopaedia Judaica (via Encyclopedia.com): Shulḥan Arukh · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/shulhan-arukh
+- **src10** הידברות: שולחן ערוך – כל מה שרציתם לדעת · press · https://www.hidabroot.org/article/236431
+- **src11** Zissil: Rabbi Yosef Karo · other · https://www.zissil.com/topics/Rabbi-Yosef-Karo
+- **src12** Winner's Auctions: Beit Yosef, Rabbi Yosef Karo (item description citing the colophon on the book's final leaf) · other · https://winners-auctions.com/en/?p=158054
+
+## תמונות (11)
+
+- **m1** פתח כחול בקשת אבן בצפת העתיקה, ועליו כתובת בעברית ומעליו חלון עם מגן דוד; לפי התיאור זהו הבית שנהוג לומר שקארו התגורר בו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rabbi_Joseph_Karo%27s_home_in_Safed.JPG · Wikimedia Commons · קרדיט: Don Toribio · רישיון: CC BY-SA 4.0
+- **m2** חלל בית הכנסת של מרן יוסף קארו בצפת לאחר שיפוץ: בימה מעץ, מנורות תלויות וקירות כחולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Refurbished_synagogue_of_Maran_R._Joseph_Karo_in_Safed.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m3** פנים בית כנסת בצפת: מושבים כחולים לאורך הקיר, חלונות מקושתים ומנורות שמן תלויות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joseph_Karo_Synagogue_%283302018162%29.jpg · Wikimedia Commons · קרדיט: upyernoz from Haverford, USA · רישיון: CC BY 2.0
+- **m4** ארון קודש עם פרוכת כחולה ובימה מעץ מסתובב, בבית כנסת בצפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joseph_Karo_Synagogue_%283301187583%29.jpg · Wikimedia Commons · קרדיט: upyernoz from Haverford, USA · רישיון: CC BY 2.0
+- **m5** מצבת קברו של רבי יוסף קארו, צבועה בכחול ולבן, ומעליה שלט עם שמו ותיאור קצר.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A6%D7%99%D7%95%D7%9F_%D7%A8%D7%91%D7%99_%D7%99%D7%95%D7%A1%D7%A3_%D7%A7%D7%90%D7%A8%D7%95.JPG · Wikimedia Commons · קרדיט: אריאל פלמון Ariel Palmon · רישיון: CC BY 3.0
+- **m6** תקרת עץ כחולה עם עיטור מוזהב ומנורות תלויות בבית הכנסת על שם יוסף קארו בצפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rabbi_Yosef_Karo_Synagogue_Safed_Avney_Moreshet_c93299ce.jpg · Wikimedia Commons · קרדיט: Shlomo Rodad (שלמה רודד) · רישיון: CC BY 2.5
+- **m7** מבט רחב אל פנים בית הכנסת על שם יוסף קארו בצפת: בימה מעוטרת, שולחן, ארונות ספרים ותקרה כחולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rabbi_Yosef_Karo_Synagogue_Safed_Avney_Moreshet_cc85e6ad.jpg · Wikimedia Commons · קרדיט: Shlomo Rodad (שלמה רודד) · רישיון: CC BY 2.5
+- **m8** פנים בית הכנסת העתיק של יוסף קארו בצפת, עם בימה מעוטרת, קשתות ומנורות תלויות.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_62731_old_safed_synagogue_of_joseph_caro.jpg · Wikimedia Commons · קרדיט: שלומית מסיקה Shlomit Messica · רישיון: CC BY 2.5
+- **m9** ארון קודש עם פרוכת ירוקה רקומה, לוחות הברית וספרים על שולחן, בבית הכנסת של קארו בצפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_62732_old_safed_synagogue_of_joseph_caro.jpg · Wikimedia Commons · קרדיט: שלומית מסיקה Shlomit Messica · רישיון: CC BY 2.5
+- **m10** מבקרים ליד הבימה המעוצבת בבית הכנסת של קארו בצפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Israel_Safed_Caro_synagogue_Bimah.jpg · Wikimedia Commons · קרדיט: Utilisateur:Djampa - User:Djampa · רישיון: CC BY-SA 4.0
+- **m11** ארונות ספרים ישנים מלאים בכרכים ומנורות תלויות מעליהם בבית הכנסת של קארו בצפת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Israel_Safed_Caro_synagogue_library_bookshelves.jpg · Wikimedia Commons · קרדיט: Utilisateur:Djampa - User:Djampa · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m12** סרט על חייו של רבי יוסף קארו, יליד ספרד שגורש בילדותו והיה לרבה של צפת, ועל ספרו שולחן ערוך. · https://www.youtube.com/watch?v=wHcGVpoAlhk · דורות של תורה
+- **m13** שיחה בפודקאסט של יד יצחק בן-צבי עם חוקרים על דמותו של קארו ועל תור הזהב של צפת במאה ה-16. · https://www.youtube.com/watch?v=fAKHF7GtAwI · יד יצחק בן-צבי
+- **m14** הרצאה של פרופ' אריה אדרעי מאוניברסיטת תל אביב על דרכו של קארו מגירוש ספרד ועד כתיבת השולחן ערוך. · https://www.youtube.com/watch?v=BoqxaoRPp1U · TAUVOD
+- **m15** סרטון של ארגון צהר על ספרו של קארו ועל הדרך שבה התקבל, ועל מקומה של הפסיקה הספרדית. · https://www.youtube.com/watch?v=IAZam1SQp7M · משב - מבית ארגון צהר
+- **m16** הרצאת היסטוריה של ד"ר הנרי אברמסון על רבי יוסף קארו ועל ספר ההלכה שחיבר. · https://www.youtube.com/watch?v=1Y3UY1goIe8 · Henry Abramson
+
+## מחלוקות (4)
+
+- לאן עברה משפחת קארו אחרי הגירוש?
+  - האנציקלופדיה היהודית: אחרי גירוש ספרד ב-1492 עברה המשפחה לניקופוליס שבטורקיה האירופית ‹c2›
+  - EBSCO: אחרי גירוש היהודים מפורטוגל ב-1497 עברה המשפחה לקושטא ‹c3›
+  - ניו וורלד אנציקלופדיה: תחילה לפורטוגל ואחר כך לבולגריה של היום ‹c66›
+- כמה זמן נמשכה כתיבת הבית יוסף?
+  - האנציקלופדיה היהודית: מ-1522 עד 1542 ‹c19›
+  - EBSCO: כעשרים שנה ‹c21›
+  - כשלושים ושתיים שנה ‹c97›
+- באיזו שנה הגיע קארו לארץ ישראל?
+  - האנציקלופדיה היהודית: בסביבות 1535 ‹c11›
+  - EBSCO: ב-1536 עזב את טורקיה והגיע בסופו של דבר לצפת ‹c12›
+  - ספריית פוזן: עזב לצפת ב-1536 ‹c13›
+- מתי הושלם השולחן ערוך ומתי יצא לאור?
+  - האנציקלופדיה היהודית, לפי קטלוג שטיינשניידר: הושלם בבירי שבארץ ישראל ב-1555, והודפס בוונציה ב-1565 ‹c27›
+  - EBSCO: יצא ב-1565 ‹c26›
+
+## מה לא נמצא
+
+- מי כתב באמת את מגיד מישרים שנוי במחלוקת
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 0 official/court/press/book sources
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Joseph-ben-Ephraim-Karo
+- המקור לא נפתח בהורדה: https://ou.org/judaism-101/bios/leaders-in-the-diaspora/rabbi-joseph-karo
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/שולחן_ערוך
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/הרב_יוסף_קארו
+- מחלוקת שנרשמה במחקר: Sources differ on where Karo was born: Toledo, another city in Spain, or Portugal.
+- מחלוקת שנרשמה במחקר: The date the work was completed is given as 1555 in some sources and 1563 in others. The 1565 Venice printing is not disputed.
+- מחלוקת שנרשמה במחקר: The searches did not reach a primary source, such as the 1565 Venice edition itself or its catalogue record in a library. I did not check the Hebrew sources' claim that he wrote it in 1563 against the book's own colophon.

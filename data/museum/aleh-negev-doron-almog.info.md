@@ -1,0 +1,344 @@
+# דף מידע: דורון אלמוג הקים בנגב כפר שיקומי על שם בנו ערן, ובו היום גם בית חולים שיקומי
+
+`aleh-negev-doron-almog` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c7** אלמוג נודע בתפקידו כמפקד סיירת הצנחנים הישראלי הראשון שנחת במבצע החילוץ באנטבה ב-1976.
+  - ציטוט: „He gained renown for his role as the first Israeli paratrooper reconnaissance commander to land at the daring rescue mission in Entebbe in 1976“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 4 · confirmed
+- **c8** כראש פיקוד הדרום של צה"ל בשנים 2000–2003 הגן אלמוג על גבול ישראל הדרומי מפני חדירת מחבלים מעזה.
+  - ציטוט: „As the head of the IDF’s Southern Command from 2000-2003, he protected Israel’s southern border from infiltration by terrorists from Gaza.“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 4 · confirmed
+- **c53** בשנת 1984 נולד לדורון ולדידי אלמוג בן, ונקרא ערן על שם אחיו של דורון, ערן אברוצקי.
+  - ציטוט: „Doron Almog and his wife, Didi, in 1984, there was no question the boy would be named for Almog's brother Eran Avrutsky“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 27 · confirmed
+- **c71** אלמוג אמר שערן מעולם לא דיבר ולא יצר קשר עין, אך הפך למורה הגדול של חייו.
+  - ציטוט: „He never spoke one word or made eye contact, but he became the greatest teacher of my life.“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 9 · confirmed
+- **c17** בעת חיפוש טיפול הולם לערן התאהבו דורון ודידי אלמוג ב-ADI ועזרו לארגון להרחיב את ייעודו.
+  - ציטוט: „Doron and Didi Almog fell in love with ADI and helped the organization expand its mission by advocating for the creation of a community“
+  - [ADI, הדף על ערן אלמוג](https://adi-il.org/legacy-giving/eran-almog/) · שורה 4 · confirmed
+- **c1** הכפר השיקומי ADI נגב-נחלת ערן, בן 40 דונם לפי האתר, נקרא כך לזכר ערן אלמוג, בנם של המייסדים דידי ודורון אלמוג.
+  - ציטוט: „the 40-acre ADI Negev-Nahalat Eran Rehabilitation Village was named to honor the memory of Eran Almog, the late son and guiding light of founders Didi and Major General (Res.) Doron Almog“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 3 · confirmed
+- **c3** ערן הפסיד במאבקו במחלת קסטלמן ב-2007, בגיל 23.
+  - ציטוט: „Eran lost his battle with Castleman’s disease in 2007 at the age of 23“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 2 · confirmed
+- **c10** לפי אתר הארגון, הכפר מטפל ומעצים כמעט 400 דיירים ותלמידי חינוך מיוחד עם מוגבלויות קשות.
+  - ציטוט: „In addition to caring for and empowering nearly 400 residents and special education students with severe disabilities“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 5 · confirmed
+- **c12** המרכז הרפואי לשיקום על שם קיילי נפתח ביוני 2022.
+  - ציטוט: „The Harvey and Gloria Kaylie Rehabilitation Medical Center at ADI Negev-Nahalat Eran opened its doors in June 2022“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 7 · confirmed
+- **c4** במאי 2016 הוענק לדורון אלמוג פרס ישראל על מפעל חיים ותרומה לחברה ולמדינה.
+  - ציטוט: „In May 2016, Doron was awarded with the Israel Prize for lifetime achievement and contributions to society and the state“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 3 · confirmed
+- **c61** אלמוג אמר שהם דמיינו כפר לכל אורך חייהם של ילדים כמו ערן והחלו לתכנן אותו בשנת 2000.
+  - ציטוט: „We visualized a village for the full lifespan of children like Eran, and we started planning it in 2000“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 60 · confirmed
+- **c6** אחיו של דורון, ערן, נפל במלחמת יום כיפור כמפקד יחידת טנקים שהגנה על רמת הגולן.
+  - ציטוט: „Doron’s brother, Eran, fell in the Yom Kippur War while serving as commander of a tank unit defending the Golan Heights.“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 4 · confirmed
+- **c72** לפי ג'ואיש ג'ורנל, אחיו של אלמוג נורה ברגל שמאל ודימם שבעה ימים לפני שמת מפציעתו.
+  - ציטוט: „Eran was shot in the left leg and bled for seven days before succumbing to his injury.“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 12 · confirmed
+- **c73** אלמוג אמר שנשבע להישאר בצבא ולעולם לא להשאיר חייל פצוע מאחור.
+  - ציטוט: „I swore to stay in the military and never, ever leave a wounded soldier behind“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 13 · confirmed
+- **c54** לפי ג'רוזלם פוסט, התינוק נולד עם מוגבלות עמוקה וחסרו לו סיבים המחברים בין שני חצאי המוח.
+  - ציטוט: „The baby was profoundly disabled, lacking fibers to connect the two halves of his brain.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 30 · confirmed
+- **c70** לפי ג'ואיש ג'ורנל, ערן אובחן עם מוגבלות שכלית ואוטיזם בגיל 8 חודשים.
+  - ציטוט: „His son, Eran, who died at the age of 23 in 2007, was diagnosed with an intellectual disability and autism when he was 8 months old.“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 9 · confirmed
+- **c2** לפי ADI, דורון אלמוג נאבק שנים בסטטוס קוו כדי להשיג את הטיפול הטוב ביותר לבנו ערן, שנולד עם אוטיזם קשה ועיכובים התפתחותיים.
+  - ציטוט: „battled the status quo for years to secure the best possible care for his son, Eran, who was born with severe autism and developmental delays“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 2 · confirmed
+- **c21** לפי ynet, בני הזוג אלמוג התאהבו בעלה והתחייבו לפתח ולהגדיל את הקהילה כדי שבנם יחיה עם אנשים בעלי אתגרים דומים.
+  - ציטוט: „They fell in love with Aleh and took upon themselves the mission to develop and grow the community so that their son could live with people struggling with some of the same challenges“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 90 · confirmed
+- **c23** לפי ynet, עלה נגב הוקם לפני כמעט 40 שנה על ידי קבוצת הורים מודאגים שחיפשו חיים טובים יותר לילדיהם.
+  - ציטוט: „Aleh Negev, established nearly 40 years ago by a group of concerned parents searching for a better life for their children“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 52 · confirmed
+- **c22** אלמוג, מייסד הכפר, אמר שהכפר הוקם במטרה מוגדרת לשבור מוסכמות.
+  - ציטוט: „"The village was established with the specific aim of breaking with conventions," said Doron Almog its founder“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 46 · confirmed
+- **c34** אלמוג אמר שהכפר לא היה קם אלמלא ערן, הילד שמעולם לא דיבר ולא יצר קשר עין.
+  - ציטוט: „עדי נגב - נחלת ערן לא היה קם, אלמלא ערן בננו. הילד שמעולם לא דיבר ולא יצר קשר עין.“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 35 · confirmed
+- **c35** לדברי אלמוג, ערן לימד אותו לראות את האדם ולא את המגבלה.
+  - ציטוט: „לדבריו, ערן לימד אותו "לראות את האדם ולא את המגבלה"“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 36 · confirmed
+- **c62** לפי ג'רוזלם פוסט (2014), הכפר נבנה על 10 הקטרים (25 דונם אמריקאי) שנתרמו על ידי רשות מקרקעי ישראל.
+  - ציטוט: „ALEH Negev, the only facility of its kind in Israel, is built on 10 hectares (25 acres) donated by the Israel Lands Authority“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 62 · confirmed
+- **c63** ראש הממשלה אריאל שרון נאם בטקס העלאת הקרקע ליוני 2003, שבו שימש יאיר לפיד מנחה.
+  - ציטוט: „Prime minister Ariel Sharon spoke at the groundbreaking in June 2003, at which then-media personality Yair Lapid served as master of ceremonies.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 63 · confirmed
+- **c32** לפי מעריב, אבן הפינה הונחה לפני 23 שנים ובשנת 2006 נחנך השלב הראשון.
+  - ציטוט: „לפני 23 שנים הונחה אבן הפינה למבנים הראשונים, וב־2006 נחנך השלב הראשון“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 6 · confirmed
+- **c55** לפי ג'רוזלם פוסט, ערן היה האדם הראשון שנכנס לגור ב-ALEH נגב עם השלמת הבנייה בינואר 2006.
+  - ציטוט: „Eran was the first person to move into ALEH Negev when the construction was completed in January 2006.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 36 · confirmed
+- **c43** לפי ג'רוזלם פוסט, לאחר מות ערן שונה שם הכפר ל-ALEH נגב-נחלת ערן.
+  - ציטוט: „After his death a year and a month later, its name was amended to ALEH Negev-Nahalat Eran.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 37 · confirmed
+- **c24** לאחר מות ערן ב-2007 ממחלת קסטלמן נשאר אלמוג כדי להמשיך את מורשת בנו.
+  - ציטוט: „after Eran's death in 2007 from Castleman disease, a rare disorder that involves an overgrowth of cells in the body's lymph nodes, Almog stayed on to continue his son's legacy“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 56 · confirmed
+- **c45** אלמוג אמר שרוחו של בנו התפשטה בכל פינה בכפר.
+  - ציטוט: „I feel the spirit of my son has spread to every corner of the village“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 57 · confirmed
+- **c57** לפי ג'רוזלם פוסט (2014), כ-80% מתקציב התפעול השנתי של 30 מיליון ש"ח מגיעים מהממשלה והיתר מתרומות, קרנות ושותפים.
+  - ציטוט: „About 80 percent of the NIS 30 million annual operating budget comes from the government, and the rest from donations, foundations and strategic partners“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 43 · confirmed
+- **c40** ליזה עדני הגיעה לעדי נגב לפני ארבע שנים בעקבות הצעה לסייע בהקמת חווה חקלאית.
+  - ציטוט: „לפני ארבע שנים הגיעה לעדי נגב בעקבות הצעה לסייע בהקמת חווה חקלאית במקום“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 26 · confirmed
+- **c36** ליזה עדני הקימה בכפר חווה חקלאית שבה עובדים יחד אנשים ללא מוגבלות ואנשים עם מוגבלות בינונית.
+  - ציטוט: „עדני הקימה בכפר חווה חקלאית משלבת שבה עובדים יחד אנשים ללא מוגבלות ואנשים עם מוגבלויות בדרגה בינונית“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 28 · confirmed
+- **c64** לפי ג'רוזלם פוסט (2014), כ-40 אסירים מלווים לכפר להתנדב עם הדיירים באופן אישי.
+  - ציטוט: „Most notably, about 40 prisoners are escorted to ALEH Negev to volunteer with residents on a one-on-one basis.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 70 · confirmed
+- **c65** ב-2011 זכתה תוכנית ההתנדבות של האסירים בפרס של האיגוד הבינלאומי לתיקונים וכליאה.
+  - ציטוט: „In 2011, this program won the Israel Prison Service and Offender Management and Reintegration Award from the International Corrections and Prisons Association.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 74 · confirmed
+- **c50** בכפר נפגשו נער דתי יהודי בן 15 וילדה ערבייה בגיל הגן, דבר שלפי הכתבה אינו שכיח במקומות רבים בישראל.
+  - ציטוט: „Azran is an Orthodox Jewish high-school student, and Hadar, an Arab preschooler.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 37 · confirmed
+- **c39** אמו של ליאם, ילד עם אוטיזם, סיפרה שהוא בכפר כבר שנה שלישית ומקבל את הטיפולים הטובים ביותר.
+  - ציטוט: „ליאם נמצא בכפר כבר שנה שלישית. הוא מקבל את הטיפולים הכי טובים שיש ואנחנו אוהבים את הצוות“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 10 · confirmed
+- **c80** אחיו של דניאל הגרי, דובר צה"ל לשעבר, חי ב-ADI נגב והיה שותפו לחדר של ערן אלמוג.
+  - ציטוט: „Hagari’s brother lives in ADI Negev and was a roommate of Almog’s son, Eran.“
+  - [eJewishPhilanthropy, Adi Negev marks 20 years](https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/) · שורה 20 · confirmed
+- **c25** לפי ynet, מדי חודש במשך עשר שנים הגיעו לכפר יותר מ-1,000 מבקרים מישראל ומהעולם.
+  - ציטוט: „more than 1,000 visitors from Israel and around the world come to Aleh Negev to see with their own eyes this unique place“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 96 · confirmed
+- **c26** לפי ynet, בישראל, שאוכלוסייתה 9 מיליון, יש רק 850 מיטות שיקום ייעודיות, ורק 50 מהן בדרום.
+  - ציטוט: „Despite Israel having a population of 9 million, there are only 850 dedicated rehabilitation beds in the entire country and only 50 of them in the south.“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 103 · confirmed
+- **c52** לפי ג'רוזלם פוסט (2018), אלמוג גייס כספים לבית חולים בעלות 50 מיליון דולר שישרת תושבים רבים בנגב.
+  - ציטוט: „Almog is also raising funds for a 50 million dollar hospital that will supply services to many residents of the Negev.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 83 · confirmed
+- **c74** לפי ג'ואיש ג'ורנל (2018), אלמוג גייס לאחרונה 23 מיליון דולר, ועדיין נדרשים כספים לבניית דיור לתלמידים, עובדים ומשפחות.
+  - ציטוט: „Almog recently raised $23 million for ALEH-Negev but said the organization needs more funds to build housing for students, employees“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 16 · confirmed
+- **c11** המרכז הרפואי לשיקום על שם הארווי וגלוריה קיילי הוא בית החולים השיקומי הייעודי הראשון והיחיד בדרום ישראל, לפי אתר הארגון.
+  - ציטוט: „The Harvey and Gloria Kaylie Rehabilitation Medical Center – the first and only fully dedicated rehabilitation hospital in Israel’s south“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 5 · confirmed
+- **c28** לפי ynet, בית החולים החדש כולל 108 מיטות ומרכז מחקר שנבנה לצדו בשותפות עם אוניברסיטת בן גוריון.
+  - ציטוט: „The new hospital, made up of 108 such beds and the research center built alongside it in partnership with the Ben Gurion University“
+  - [Ynetnews, Aleh Negev: A community and a dream](https://www.ynetnews.com/health_science/article/BJVhi3LWv) · שורה 104 · confirmed
+- **c81** לפי אלמוג, לפחות 100 אזרחים וחיילים מהנגב מקבלים בכפר טיפולי שיקום מדי יום באמצעות קופות החולים ומשרד הביטחון.
+  - ציטוט: „at least 100 civilians and soldiers from the Negev receive rehabilitative treatments in the village every day“
+  - [JNS, plans for expanded village at Aleh](https://www.jns.org/plans-for-expanded-village-at-aleh-in-works-plus-neuro-orthopedic-hospital/) · שורה 17 · confirmed
+- **c14** לפי האתר, אחרי 7 באוקטובר סייע המרכז הרפואי קיילי למאמץ המלחמתי בטיפול בעשרות חיילי צה"ל ואזרחים פצועי מלחמה.
+  - ציטוט: „Following October 7, the Kaylie Rehabilitation Medical Center has assisted the war effort by providing the highest-level medical, rehabilitative and emotional care for dozens of war-wounded IDF soldiers and civilians.“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 11 · confirmed
+- **c37** סמל רועי, לוחם שנפצע בלבנון, סיפר שעבר בסך הכל 12 ניתוחים בעקבות הפציעה.
+  - ציטוט: „עשו לי שם עוד כמה ניתוחים ובסך הכל עברתי 12 ניתוחים בעקבות הפציעה“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 18 · confirmed
+- **c38** רועי סיפר שחבר נתן לו את מספר הטלפון של רופא בעדי נגב, ולאחר השיחה הוזמן להמשיך שם את שיקומו.
+  - ציטוט: „חבר נתן לו את מספר הטלפון של רופא בעדי נגב, ולאחר השיחה הוזמן לעבור במקום את המשך השיקום“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 19 · confirmed
+- **c18** אלמוג פעל עם משרד החינוך ליצירת תוכנית חינוך חווייתית שתעביר מסרים של קבלה והכלה לכלל הנוער בישראל.
+  - ציטוט: „Doron worked with the Ministry of Education to create an experiential education program that would deliver the same positive messages to all Israeli youth“
+  - [ADI, הדף על ערן אלמוג](https://adi-il.org/legacy-giving/eran-almog/) · שורה 5 · confirmed
+- **c19** לפי ADI, תוכנית 'תיקון עולם' חשפה מאות אלפי תלמידים ישראלים לבני גילם עם מוגבלות.
+  - ציטוט: „exposing hundreds of thousands of Israeli students of every age to peers with disabilities“
+  - [ADI, הדף על ערן אלמוג](https://adi-il.org/legacy-giving/eran-almog/) · שורה 5 · confirmed
+- **c47** אלמוג אמר שבעבר היה בישראל סטיגמה כלפי הולדת ילדים עם מוגבלות.
+  - ציטוט: „In the past, there was a stigma in Israel about having children with disabilities, Almog says.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 67 · confirmed
+- **c46** לפי ג'רוזלם פוסט, אלמוג פתוח לגבי מוגבלותו של בנו וביקורתי בחריפות על היעדר ההכלה של אנשים עם מוגבלות בישראל.
+  - ציטוט: „has been open about his own son's disabilities and sharply critical of Israel's lack of inclusion for the disabled“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 70 · confirmed
+- **c68** לפי ג'רוזלם פוסט (2014), בעקבות ניסיונו בכפר ביקש ממנו ראש הממשלה נתניהו לנהל את המטה לפיתוח כלכלי וקהילתי של הבדואים בנגב.
+  - ציטוט: „Almog was asked by Prime Minister Binyamin Netanyahu two years ago to direct the Headquarters for the Economic and Community Development of the Negev Beduin.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 77 · confirmed
+- **c20** לפי ADI, בהמשך תחל הקמת 'מרחבי דניאל', יישוב של 500 משפחות הסמוך לכפר שישלב דיירים עם מוגבלות.
+  - ציטוט: „ADI Negev-Nahalat Eran will begin the construction of Merhavei Daniel, a 500-family township adjacent to the village“
+  - [ADI, הדף על ערן אלמוג](https://adi-il.org/legacy-giving/eran-almog/) · שורה 6 · confirmed
+- **c5** לפי ADI, ועדת פרס ישראל בחרה באלמוג על שהוביל מהפכה בטיפול באוכלוסייה הפגיעה ביותר בישראל ועל שינוי בתפיסה החברתית כלפי אנשים עם מוגבלות.
+  - ציטוט: „leading a revolution to advance the caring of Israel’s most vulnerable population and bringing about a crucial change in societal perception of individuals with disabilities“
+  - [ADI, דף הביוגרפיה של דורון אלמוג](https://adi-il.org/major-general-res-doron-almog/) · שורה 3 · confirmed
+- **c41** לפי eJP, הארגון ציין את יום השנה ה-20 שלו.
+  - ציטוט: „Last Wednesday, the organization marked its 20th anniversary“
+  - [eJewishPhilanthropy, Adi Negev marks 20 years](https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/) · שורה 9 · confirmed
+- **c78** הנשיא הרצוג אמר בחגיגות שהכפר הצית מהפכה אמיתית בעולם שירותי הרווחה.
+  - ציטוט: „this village has sparked a true revolution in the world of welfare services.“
+  - [eJewishPhilanthropy, Adi Negev marks 20 years](https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/) · שורה 12 · confirmed
+- **c15** אלמוג הוא יו"ר הנהלת הסוכנות היהודית לישראל ועדיין משמש יו"ר ADI נגב-נחלת ערן.
+  - ציטוט: „Now the Chairman of the Executive of the Jewish Agency for Israel, Doron Almog still serves as the Chairman of ADI Negev-Nahalat Eran“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · שורה 3 · confirmed
+- **c69** לפי ג'ואיש ג'ורנל (2018), אלמוג ייסד את הכפר ב-2004 והוא משתרע על 40 דונם אמריקאי ומשרת למעלה מ-700 ילדים.
+  - ציטוט: „Founded by Almog in 2004, the village sits on 40 acres and supplies more than 700 children throughout Israel“
+  - [Jewish Journal, Israeli war veteran dedicated to the disabled](https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/) · שורה 7 · confirmed
+- **c76** לפי eJP, דורון ודידי אלמוג ייסדו את ADI נגב-נחלת ערן ב-2005.
+  - ציטוט: „In 2005, Doron and Didi Almog founded ADI Negev-Nahalat Eran.“
+  - [eJewishPhilanthropy, Adi Negev marks 20 years](https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/) · שורה 9 · confirmed
+- **c33** לפי נתוני הכפר שהובאו במעריב, מתגוררים בו כיום 274 דיירים.
+  - ציטוט: „על פי נתוני הכפר, כיום מתגוררים בו 274 דיירים“
+  - [מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב](https://www.maariv.co.il/news/israel/article-1362324) · שורה 7 · confirmed
+- **c77** לפי eJP, הארגון מעסיק 850 איש, מאכלס 170 דיירים קבועים עם מוגבלות ומשרת יותר מ-3,000 איש בשנה.
+  - ציטוט: „now employing 850 people and housing 170 permanent residents with disabilities. It serves more than 3,000 people a year“
+  - [eJewishPhilanthropy, Adi Negev marks 20 years](https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/) · שורה 9 · confirmed
+- **c85** לפי ג'רוזלם פוסט (2018), בכפר ALEH נגב 150 דיירים, מבוגרים וילדים עם מוגבלויות קשות.
+  - ציטוט: „ALEH Negev has 150 residents, both adults and children with severe disabilities.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 50 · confirmed
+- **c56** לפי ג'רוזלם פוסט (2014), הכפר נבנה לקיבולת של 250 איש ומאכלס 140 דיירים.
+  - ציטוט: „The innovative rehabilitative village, built with a 250-person capacity, now houses 140 residents“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 38 · confirmed
+- **c49** לפי ג'רוזלם פוסט (2018), בכפר 380 עובדים, מהם יותר מ-100 עובדים סביב השעון בבתי המגורים.
+  - ציטוט: „There are 380 employees at the village including more than 100 who work around the clock in the residential homes.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 80 · confirmed
+- **c27** לפי JNS, בישראל יש פחות מ-850 מיטות בית חולים שיקומיות, ואף אחת מהן לא באזור הדרום.
+  - ציטוט: „there are fewer than 850 rehabilitative hospital beds in the entire country—none of them in Israel’s southern region“
+  - [JNS, plans for expanded village at Aleh](https://www.jns.org/plans-for-expanded-village-at-aleh-in-works-plus-neuro-orthopedic-hospital/) · שורה 19 · confirmed
+- **c30** לפי ג'רוזלם פוסט (2018), ציפו להשלים את בית החולים ב-2020.
+  - ציטוט: „They expect to break ground in a few months and hope to complete the hospital in 2020.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 84 · confirmed
+- **c48** לפי ג'רוזלם פוסט (2018), 10,000 תלמידים השתתפו בתוכניות המודעות, והמארגנים קיוו להגיע ל-100,000.
+  - ציטוט: „So far 10,000 students have participated in these programs and the organizers hope to reach 100,000 in the next few years.“
+  - [Jerusalem Post Jerusalem Report, Loving Israel's disabled](https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696) · שורה 64 · confirmed
+- **c16** לפי ADI, ערן נקרא על שם דודו שהושאר לדמם בשדה הקרב במלחמת יום כיפור, והוא נולד עם אוטיזם ברמה גבוהה ולקויות התפתחותיות קשות.
+  - ציטוט: „Eran, named for his uncle who was left to bleed to death on the battlefield during the Yom Kippur War, was born with high-level autism and severe developmental disabilities.“
+  - [ADI, הדף על ערן אלמוג](https://adi-il.org/legacy-giving/eran-almog/) · שורה 3 · confirmed
+- **c66** לפי ג'רוזלם פוסט, אחרי ויכוח ארוך על המשך הדרך בחרו אלמוג ואשתו בחיים.
+  - ציטוט: „He and his wife initially had a long debate about if and how to go on, and ultimately chose life.“
+  - [Jerusalem Post, Building a better society for those who can't manage their lives alone](https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693) · שורה 89 · confirmed
+- **c42** בג'רוזלם פוסט נכתב בפברואר 2007 כי הארגון שוקל ברצינות לשנות את שם הכפר החדש על שם בנו המנוח של אלמוג.
+  - ציטוט: „Organization is seriously considering renaming its newly built Negev village after the deceased son of Maj.-Gen. (res.) Doron Almog.“
+  - [Jerusalem Post, Aleh disabled care facility seeks to honor Eran Almog](https://www.jpost.com/health-and-sci-tech/health/aleh-disabled-care-facility-seeks-to-honor-eran-almog) · שורה 2 · confirmed
+- **c-aud-20261127-1** רשת עלה, שהכפר בנגב קם במסגרתה, הוקמה ב-1982 על ידי הורים שחיפשו פתרון לילדיהם עם מוגבלות קשה.
+  - ציטוט: „ALEH was founded in 1982 by parents who needed a solution for their severely disabled children.“
+  - [The Jewish Press, The Home for Special Children](https://jewishpress.com/the-home-for-special-children/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-2011 זיכתה תוכנית ההתנדבות של האסירים את שירות בתי הסוהר בפרס על ניהול ושילוב מחדש של עבריינים, מטעם האיגוד הבינלאומי לשירותי כליאה ובתי סוהר (International Corrections and Prisons Association).
+  - ציטוט: „an Offender Management and Reintegration Award in 2011 from the International Corrections and Prisons Association“
+  - [ISRAEL21c, ALEH Negev feature (archive)](https://archive.israel21c.org/?p=68625) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** טיימס אוף ישראל (12.4.2022): בית החולים נפתח באותו יום, בנוכחות ראש הממשלה בנט
+  - ציטוט: „A new rehabilitation hospital opened on Tuesday“
+  - [The Times of Israel, 12 April 2022](https://www.timesofisrael.com/in-negev-desert-where-healthcare-lags-new-rehabilitation-hospital-opens-its-doors/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** אלגמיינר: החנוכה החגיגית ב-12 באפריל 2022, וקבלת מטופלים בהמשך החודש
+  - ציטוט: „the rehabilitation hospital is set to begin admitting patients later this month“
+  - [Algemeiner, First-ever rehabilitation hospital in Israel's Negev, 14 April 2022](https://www.algemeiner.com/2022/04/14/first-ever-rehabilitation-hospital-in-israels-negev-is-poised-to-put-region-on-the-map/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** אתר הארגון: בית החולים פתח את שעריו ביוני 2022
+  - ציטוט: „opened its doors in June 2022“
+  - [ADI Negev-Nahalat Eran, אתר הארגון](https://adi-il.org/adi-negev/) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** ADI, דף הביוגרפיה של דורון אלמוג · organisation · https://adi-il.org/major-general-res-doron-almog/
+- **src2** Jerusalem Post, Building a better society for those who can't manage their lives alone · press · https://m.jpost.com/magazine/features/a-namesake-not-in-vain-346693
+- **src3** Jewish Journal, Israeli war veteran dedicated to the disabled · press · https://jewishjournal.com/community/235429/israeli-war-veteran-dedicated-disabled/
+- **src4** ADI, הדף על ערן אלמוג · organisation · https://adi-il.org/legacy-giving/eran-almog/
+- **src5** ADI Negev-Nahalat Eran, אתר הארגון · organisation · https://adi-il.org/adi-negev/
+- **src7** מעריב, הילד שלא דיבר והכפר שנולד בזכותו: 20 שנה למקום הכי מיוחד בנגב · press · https://www.maariv.co.il/news/israel/article-1362324
+- **src8** Ynetnews, Aleh Negev: A community and a dream · press · https://www.ynetnews.com/health_science/article/BJVhi3LWv
+- **src10** Jerusalem Post Jerusalem Report, Loving Israel's disabled · press · https://www.jpost.com/jerusalem-report/loving-israels-disabled-546696
+- **src11** eJewishPhilanthropy, Adi Negev marks 20 years · press · https://ejewishphilanthropy.com/from-empty-desert-to-a-small-town-adi-negev-marks-20-years-of-making-israel-a-more-caring-place/
+- **src12** JNS, plans for expanded village at Aleh · press · https://www.jns.org/plans-for-expanded-village-at-aleh-in-works-plus-neuro-orthopedic-hospital/
+- **src13** Jerusalem Post, Aleh disabled care facility seeks to honor Eran Almog · press · https://www.jpost.com/health-and-sci-tech/health/aleh-disabled-care-facility-seeks-to-honor-eran-almog
+- **src9001** The Jewish Press, The Home for Special Children · press · https://jewishpress.com/the-home-for-special-children/
+- **src9002** ISRAEL21c, ALEH Negev feature (archive) · press · https://archive.israel21c.org/?p=68625
+- **src9003** The Times of Israel, 12 April 2022 · press · https://www.timesofisrael.com/in-negev-desert-where-healthcare-lags-new-rehabilitation-hospital-opens-its-doors/
+- **src9004** Algemeiner, First-ever rehabilitation hospital in Israel's Negev, 14 April 2022 · press · https://www.algemeiner.com/2022/04/14/first-ever-rehabilitation-hospital-in-israels-negev-is-poised-to-put-region-on-the-map/
+
+## תמונות (16)
+
+- **m1** אלוף בלבוש צבאי, עם כומתה אדומה על הכתף, מחייך ליד דוכן נאומים שעליו סמל גדוד; לפי התיאור, דורון אלמוג בטקס פרידה של גדוד 299 מפיקוד הדרום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Doron_Almog_2001.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** קצין בכומתה אדומה מדבר מול מיקרופונים; לפי התיאור, תא"ל דורון אלמוג נואם בטקס חילופי מפקד אוגדת עזה ב-1993.
+  - מקור: https://commons.wikimedia.org/wiki/File:Doron_Almog_1993.jpg · Wikimedia Commons · קרדיט: כפיר זיו - Bamahane photographer · רישיון: CC BY-SA 3.0
+- **m4** תצלום קבוצתי של בוגרים עם תעודות בטקס סיום של תוכנית אתיופיה; לפי התיאור, בהשתתפות דורון אלמוג, יו"ר הסוכנות היהודית.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%95%D7%A9%D7%91_%D7%94%D7%A8%D7%90%D7%A9_%D7%94%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA_%D7%93%D7%95%D7%A8%D7%95%D7%9F_%D7%90%D7%9C%D7%9E%D7%95%D7%92%2C_%D7%95%D7%9E%D7%A0%D7%94%D7%9C_%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98_%D7%90%D7%AA%D7%99%D7%95%D7%A4%D7%99%D7%94_%D7%99%D7%95%D7%A1%D7%A3_%D7%94%D7%91%D7%98%D7%90%D7%9E%D7%95_%D7%91%D7%98%D7%A7%D7%A1_%D7%A1%D7%99%D7%95%D7%9D_%D7%A2%D7%9D_%D7%91%D7%95%D7%92%D7%A8%D7%99_%D7%94%D7%AA%D7%95%D7%9B%D7%A0%D7%99%D7%AA._%D7%A6%D7%99%D7%9C%D7%95%D7%9D_%D7%92%D7%99%D7%90_%D7%99%D7%97%D7%99%D7%90%D7%9C%D7%99.jpg · Wikimedia Commons · קרדיט: גיא יחיאלי · רישיון: CC BY-SA 4.0
+- **m5** חמישה אנשים מחייכים בתצלום משותף באולם; לפי התיאור, צולם בטקס פרס ישראל 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%98%D7%A7%D7%A1_%D7%A4%D7%A8%D7%A1_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_2016.jpg · Wikimedia Commons · קרדיט: MICHALCOHEN · רישיון: CC BY-SA 4.0
+- **m7** אנשים במסכות יושבים בחדר ילדים עם עריסות וצעצועים; לפי התיאור, נשיא המדינה ריבלין בביקור בכפר עדי נגב-נחלת ערן בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1076_1%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m8** מבנים נמוכים, מדשאה, שביל מים וצמחייה בשטח הכפר השיקומי נחלת ערן בנגב.
+  - מקור: https://commons.wikimedia.org/wiki/File:ALEH_Negev_Nahalat_Eran_grounds.jpg · Wikimedia Commons · קרדיט: Office 2020 · רישיון: CC BY-SA 4.0
+- **m9** אדם במסכה ובצעיף עומד ליד עציצי פרחים ודייר בכיסא, בביקור הנשיא ריבלין בכפר עדי נגב בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1159%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m10** אדם מבוגר במסכה מביט בשולחן עם עציצים וילדים וצוות בחדר מקושט לחנוכה, בכפר עדי נגב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1194%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m11** ילדים יושבים בחדר ליד עריסות בביקור הנשיא ריבלין בכפר עדי נגב-נחלת ערן בדצמבר 2020.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1077%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m17** הנשיא ריבלין מדליק נר חנוכה עם דיירת בכיסא גלגלים ואיש צוות בכפר עדי נגב-נחלת ערן, דצמבר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1241%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m21** הנשיא ריבלין צופה בדייר בהליכון שיקומי עם מתמך בכפר עדי נגב-נחלת ערן, דצמבר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1053%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m22** ילדים יושבים בחדר פעילות מקושט בכפר עדי נגב-נחלת ערן, בביקור הנשיא ריבלין בדצמבר 2020
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_visiting_ADI_Negev_-_Nahalat_Eran%2C_December_2020_%28GPOABG_1097%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m23** מבט מלמעלה על האמפי והמדשאות בכפר עלה נגב, עם קהל ובמה
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%90%D7%9E%D7%A4%D7%99_%D7%A2%D7%9C%D7%94_%D7%A0%D7%92%D7%91.jpg · Wikimedia Commons · קרדיט: עלה נגב-נחלת ערן · רישיון: CC BY-SA 4.0
+- **m24** אתר בנייה של בית החולים השיקומי בעלה נגב, עם עגורנים ושדות הנגב ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%97.jpg · Wikimedia Commons · קרדיט: עלה נגב-נחלת ערן · רישיון: CC BY-SA 4.0
+- **m25** אישה מלווה ילד בהליכון במסדרון של עלה נגב
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%A1.jpg · Wikimedia Commons · קרדיט: עלה נגב-נחלת ערן · רישיון: CC BY-SA 4.0
+- **m27** צעירה מסיעה דיירת בכיסא גלגלים בשטח הכפר בנגב
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9B%D7%A4%D7%A8_2.jpg · Wikimedia Commons · קרדיט: עלה נגב-נחלת ערן · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m12** הנאום המלא של דורון אלמוג, זוכה פרס ישראל לשנת 2016 על מפעל חיים, על עלה נגב – נחלת ערן. · https://www.youtube.com/watch?v=6vTWHv0v7kM · Ehden Biber
+- **m13** הסרטון מציג את קבלת פרס ישראל ב-2016 על מפעל חיים של הקמת נחלת ערן – עדי נגב. · https://www.youtube.com/watch?v=pIU_0zczvDw · Shoah & Medicine BGU
+- **m14** ראש הממשלה נפתלי בנט ושר הבריאות משתתפים בחנוכת בית החולים השיקומי עדי נגב – נחלת ערן, בהשתתפות דיירי הכפר. · https://www.youtube.com/watch?v=xH1euMen8Jg · IsraeliPM
+- **m15** דורון אלמוג מתראיין ל-N12 בוועידת הנגישות לשילוב אנשים עם מוגבלויות. · https://www.youtube.com/watch?v=K1wNYzv5Ie0 · עדי - נגב נחלת ערן ועדי ירושלים
+- **m16** הרצאת TEDx תל אביב של דורון אלמוג, "המורה הגדול של חיי", על בנו ערן, שהעלה הכפר שמעלה את שמו. · https://www.youtube.com/watch?v=Du6zwCoYo8A · עדי - נגב נחלת ערן ועדי ירושלים
+
+## מחלוקות (9)
+
+- באיזו שנה הוקם הכפר?
+  - ג'ואיש ג'ורנל (2018): אלמוג ייסד את הכפר ב-2004 ‹c69›
+  - eJP: דורון ודידי אלמוג ייסדו את הכפר ב-2005 ‹c76›
+  - מעריב: אבן הפינה הונחה לפני 23 שנים, והשלב הראשון נחנך ב-2006 ‹c32›
+  - ג'רוזלם פוסט: הבנייה הושלמה בינואר 2006, וערן היה הדייר הראשון ‹c55›
+- כמה דיירים יש בכפר?
+  - אתר הארגון: כמעט 400 דיירים ותלמידי חינוך מיוחד ‹c10›
+  - מעריב, לפי נתוני הכפר: 274 דיירים ‹c33›
+  - eJP: 170 דיירים קבועים, ויותר מ-3,000 איש מקבלים שירות בשנה ‹c77›
+  - ג'רוזלם פוסט (2018): 150 דיירים ‹c85›
+  - ג'רוזלם פוסט (2014): 140 דיירים, בכפר שנבנה ל-250 ‹c56›
+  - ג'ואיש ג'ורנל (2018): הכפר משרת למעלה מ-700 ילדים ‹c69›
+- כמה עובדים יש בכפר?
+  - ג'רוזלם פוסט (2018): 380 עובדים, מהם יותר מ-100 סביב השעון בבתי המגורים ‹c49›
+  - eJP: 850 עובדים ‹c77›
+- כמה מיטות שיקום היו בדרום ישראל?
+  - ynet: 50 מתוך 850 מיטות השיקום בישראל ‹c26›
+  - JNS: פחות מ-850 מיטות בישראל, ואף אחת מהן לא בדרום ‹c27›
+- מתי נפתח בית החולים השיקומי?
+  - אתר הארגון: ביוני 2022 ‹c12›
+  - ג'רוזלם פוסט, ב-2018: צפוי להיות מושלם ב-2020 ‹c30›
+- מה גודל שטח הכפר?
+  - אתר הארגון: 40 אקר. ‹c1›
+  - ג'רוזלם פוסט (2014): 10 הקטרים (25 אקר, כ-100 דונם). ‹c62›
+- כמה תלמידים נחשפו לתוכניות המודעות?
+  - ADI: מאות אלפי תלמידים בתוכנית 'תיקון עולם' ‹c19›
+  - ג'רוזלם פוסט (2018): 10,000 תלמידים, והמארגנים קיוו להגיע ל-100,000 ‹c48›
+- איך מתואר האוטיזם של ערן?
+  - דף הביוגרפיה של ADI: אוטיזם קשה ועיכובים התפתחותיים ‹c2›
+  - הדף על ערן ב-ADI: אוטיזם ברמה גבוהה ולקויות התפתחותיות קשות ‹c16›
+- מתי נפתח בית החולים השיקומי?
+  - טיימס אוף ישראל (12.4.2022): בית החולים נפתח באותו יום, בנוכחות ראש הממשלה בנט ‹c-aud-20261127-3›
+  - אלגמיינר: החנוכה החגיגית ב-12 באפריל 2022, וקבלת מטופלים בהמשך החודש ‹c-aud-20261127-4›
+  - אתר הארגון: בית החולים פתח את שעריו ביוני 2022 ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לפי ג'רוזלם פוסט, אלמוג ואשתו התלבטו בתחילה ארוכות אם ואיך להמשיך, ובסופו של דבר בחרו בחיים.
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/this-new-town-will-be-the-first-fully-disability-inclusive-c
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/cutting-edge-rehab-center-takes-root-in-negev-deser
+- מחלוקת שנרשמה במחקר: שם הכפר מופיע כ-ALEH Negev וכ-ADI Negev, כי השם שונה עם הזמן
+- מחלוקת שנרשמה במחקר: שנת ההקמה מופיעה כ-2005 או 2006
+- מחלוקת שנרשמה במחקר: מקורות מציינים בטעות שהשם ניתן לזכר אחיו של אלמוג, ערן, שנפל ביום כיפור, אבל רוב המקורות מקשרים אותו לבנו

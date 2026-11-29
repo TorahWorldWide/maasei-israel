@@ -1,0 +1,305 @@
+# דף מידע: 71 חיילים מפיקוד העורף, רובם אנשי מילואים, טסו למקסיקו סיטי אחרי רעידת האדמה וסקרו 158 מבנים
+
+`israel-mexico-city-earthquake-rescue` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c48** לפי ג'רוזלם פוסט, ישראל סייעה לא פעם למדינות שנפגעו מאסונות טבע ושלחה צוותים של חיל הרפואה ופיקוד העורף.
+  - ציטוט: „Israel has often aided countries struck by natural disasters, sending teams from the IDF Medical Corps and Home Front Command“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 46 · confirmed
+- **c2** לפי טיימס אוף ישראל, רעידת האדמה ב-19 בספטמבר 2017 הרגה יותר מ-300 בני אדם והפילה בניינים בכל רחבי מקסיקו סיטי.
+  - ציטוט: „following a 7.1-magnitude quake on September 19 that killed over 300 people and collapsed buildings all over Mexico City“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 8 · confirmed
+- **c6** לפי טיימס אוף ישראל, ממשלת מקסיקו ביקשה סיוע ישראלי וציינה שני תחומים: חילוץ והצלה לצד הרשויות המקומיות, ומיפוי מבני העיר.
+  - ציטוט: „The Mexican government, which had requested Israeli assistance, specified two areas in which it needed help: search and rescue operations alongside local authorities, and mapping of the city“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 16 · confirmed
+- **c11** לפי טיימס אוף ישראל, המשלחת הישראלית הייתה אחת הקבוצות הזרות הראשונות שהגיעו למקסיקו סיטי, ונחתה ב-21 בספטמבר.
+  - ציטוט: „The Israeli delegation was one of the first foreign groups to arrive in Mexico City, touching down on September 21.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 11 · confirmed
+- **c3** לפי טיימס אוף ישראל, המשלחת כללה 71 חיילים, רובם אנשי מילואים, מפיקוד העורף של צה"ל.
+  - ציטוט: „The delegation was made up of 71 soldiers, mostly reservists, from the army“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 17 · confirmed
+- **c9** לפי הצהרת צה"ל כפי שדווחה בטיימס אוף ישראל, הצוות סקר 158 מבנים, בהם בתי חולים, בתי ספר, גני ילדים ומשרדי ממשלה, כדי לבדוק אם נשארו יציבים אחרי הרעידה.
+  - ציטוט: „The team also surveyed 158 buildings including hospitals, schools, kindergartens, and government offices to find whether they remained structurally sound after the quake“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 9 · confirmed
+- **c30** לפי טיימס אוף ישראל, ביום שישי (22.9.2017) קיבלו המחלצים הישראלים מחיאות כפיים ספונטניות ברחובות עיירה במקסיקו, כהכרת תודה על המאמץ.
+  - ציטוט: „An Israeli rescue delegation was greeted with spontaneous applause in the streets of a Mexican town Friday, in a show of gratitude“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescue-team-applauded-in-the-streets-of-mexico/) · שורה 10 · confirmed
+- **c5** לפי ישראל21סי, בראש המשלחת עמד אל"מ (מיל') דודי מזרחי מיחידת החילוץ וההצלה של פיקוד העורף.
+  - ציטוט: „The delegation, also including search-and-rescue and other military personnel, is led by Col. (res.) Dudi Mizrahi of the Home Front Command“
+  - [ISRAEL21c, 2017](https://archive.israel21c.org/?p=85781) · שורה 10 · confirmed
+- **c19** לפי מאקו, שם המשלחת הוא "קול שופר למרחק".
+  - ציטוט: „ששמה "קול שופר למרחק", מונה כ-70 חיילים וקצינים“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 5 · confirmed
+- **c57** לפי ג'רוזלם פוסט, רעידת האדמה שפגעה במקסיקו ביום שלישי (19.9.2017) הייתה בעוצמה 7.1.
+  - ציטוט: „In the aftermath of the lethal 7.1 magnitude earthquake that struck Mexico on Tuesday“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · שורה 26 · confirmed
+- **c72** לפי ג'רוזלם פוסט, הרעידה פגעה ביום השנה לרעידת 1985, שהרגה לפחות 5,000 בני אדם, ושעות אחרי תרגיל היערכות לרעידות אדמה.
+  - ציטוט: „struck on the anniversary of the deadly 1985 quake that killed at least 5,000 people and just hours after the country drilled on earthquake preparedness“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 63 · confirmed
+- **c58** לפי ג'רוזלם פוסט, שבועיים לפני כן פגעה רעידה בעוצמה 8.1 מול חוף האוקיינוס השקט בדרום מקסיקו והרגה קרוב ל-100 בני אדם באואחאקה ובצ'יאפס.
+  - ציטוט: „two weeks after an 8.1 magnitude earthquake struck off the southern Pacific coast of Mexico leaving close to 100 dead in the states of Oaxaca and Chiapas.“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 62 · confirmed
+- **c59** לפי טיימס אוף ישראל, הרעידה גרמה נזק לכ-20,000 בתים, ותושבים תהו היכן יגורו.
+  - ציטוט: „others wondered where they will live after the quake damaged an estimated 20,000 homes.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 53 · confirmed
+- **c65** לפי משרד החינוך במקסיקו כפי שדווח במאקו, יותר מ-2,000 בתי ספר ציבוריים ניזוקו מהרעידה.
+  - ציטוט: „לדברי משרד החינוך במקסיקו, יותר מ-2,000 בתי ספר ציבוריים נפגעו כתוצאה מרעידת האדמה“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 8 · confirmed
+- **c60** לפי טיימס אוף ישראל, משפחות מודאגות ליד בניינים שקרסו התחננו בפני הרשויות שלא להכניס דחפורים כל עוד יש תקווה שאנשים בחיים.
+  - ציטוט: „Anguished families watching and waiting at buildings that collapsed with their loved ones inside pleaded with authorities not to send in the bulldozers“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 29 · confirmed
+- **c61** לפי טיימס אוף ישראל, בשכונת רומא בבירה חילצו מחלצים 28 ניצולים מההריסות של בניין משרדים בן שבע קומות.
+  - ציטוט: „They have already pulled 28 survivors from the mountain of rubble.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 41 · confirmed
+- **c66** לפי ynet, ראש עיריית מקסיקו סיטי אמר שעד אז חולצו בחיים 52 איש מההריסות.
+  - ציטוט: „ראש העיר מקסיקו סיטי, מיגל אנחל מנקרה, אמר כי עד כה חולצו בחיים 52 איש מתוך ההריסות“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 10 · confirmed
+- **c7** לפי ג'רוזלם פוסט, המשלחת כללה בעיקר מהנדסי מבנים, משום שהרשויות במקסיקו הבהירו שאין להן צורך בכוחות חילוץ והצלה או בכוחות רפואיים.
+  - ציטוט: „The delegation is made up of mostly structural engineers because Mexican authorities made it clear they did not need search and rescue or medical forces.“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 37 · confirmed
+- **c4** לפי טיימס אוף ישראל, כמחצית מחברי המשלחת היו מהנדסים, והיתר הגיעו מיחידות חילוץ והצלה, לוגיסטיקה ורפואה.
+  - ציטוט: „Approximately half were engineers, while the rest came from search and rescue, logistics and medical units.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 17 · confirmed
+- **c16** לפי ג'רוזלם פוסט, צוות הסיוע של צה"ל יצא מבסיס נבטים ביום רביעי (20.9.2017) במטוס רעם של חיל האוויר.
+  - ציטוט: „The IDF aid team set out from the Nevatim airbase on Wednesday aboard“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · שורה 27 · confirmed
+- **c20** לפי ישראל היום, משלחת הסיוע הגיעה עם שני מטוסי הרקולס, אחד לציוד ואחד לאנשי החילוץ.
+  - ציטוט: „משלחת הסיוע, הגיעה עם שני הרקולסים - אחד לציוד והשני לאנשי החילוץ“
+  - [ישראל היום, 2017](https://www.israelhayom.co.il/article/505385?amp=1) · שורה 15 · confirmed
+- **c23** לפי טיימס אוף ישראל, הרב הצבאי הראשי של צה"ל נתן למשלחת היתר מיוחד לנסוע, משום שהצוות היה באוויר בראש השנה.
+  - ציטוט: „The IDF chief rabbi granted the delegation special dispensation to travel, as the team was in the air during the Jewish Rosh Hashanah holiday“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 26 · confirmed
+- **c12** לפי משרד החוץ כפי שדווח במאקו, המשלחת הישראלית הייתה המשלחת הזרה הרביעית שהגיעה למקסיקו, אחרי משלחות מהונדורס, אל סלוודור ופנמה.
+  - ציטוט: „ממשרד החוץ נמסר כי המשלחת הישראלית היא המשלחת הזרה הרביעית להגיע למקסיקו, אחרי משלחות מהמדינות השכנות - הונדורס, אלסלבדור ופנמה.“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 5 · confirmed
+- **c25** לפי ynet, ביום חמישי (21.9.2017) יצאה המשלחת הישראלית, שמנתה 71 חיילים וקצינים, לסייע בחילוץ בשלושה בניינים שקרסו בשכונת קסונדה.
+  - ציטוט: „המשלחת מונה 71 חיילים וקצינים ויצאה לסיוע במאמצי חילוץ בשלושה בניינים שקרסו בשכונת קסונדה“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 3 · confirmed
+- **c21** לפי טיימס אוף ישראל, מחלצים מקומיים אמרו שהצוותים הישראליים הגיעו עם ציוד המאפשר לאתר אותות של טלפונים סלולריים מתחת להריסות.
+  - ציטוט: „Locals rescuers said the Israeli teams came with equipment enabling them to detect cell phone signals in the rubble.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 20 · confirmed
+- **c8** לפי טיימס אוף ישראל, המשימה העיקרית של המשלחת הייתה לסייע לגורמים המקומיים להעריך את יציבות המבנים במקסיקו סיטי.
+  - ציטוט: „its primary mission was to help local officials assess the structural integrity of Mexico City“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 23 · confirmed
+- **c10** לפי צה"ל כפי שדווח בפורוורד, עד בוקר יום ראשון (24.9.2017) סקרה המשלחת של פיקוד העורף 59 מבנים.
+  - ציטוט: „As of Sunday morning, the Home Front Command delegation had surveyed 59 buildings, according to the IDF.“
+  - [The Forward, 2017](https://forward.com/fast-forward/383381/israeli-volunteers-pull-rabbis-body-from-rubble-of-mexico-earthquake/) · שורה 9 · confirmed
+- **c35** לפי ג'רוזלם פוסט, ביום שישי (22.9.2017) סיפר מזרחי לשר הביטחון ליברמן על פעילות המשלחת, והסביר שהיא עבדה במספר אתרים גדולים.
+  - ציטוט: „Mizrahi on Friday briefed Defense Minister Avigdor Liberman on the activities of the delegation, explaining that they have worked on a number of large sites“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 33 · confirmed
+- **c28** לפי האלגמיינר, ביום שני (25.9.2017) עבד הצוות הישראלי באתר של בניין בן שש קומות שקרס.
+  - ציטוט: „On Monday, the Israeli team was working at the site of a collapsed six-story building.“
+  - [Algemeiner, 26.9.2017](https://www.algemeiner.com/2017/09/26/member-of-idf-aid-mission-to-mexico-helping-people-in-need-is-in-our-hearts/) · שורה 8 · confirmed
+- **c27** אל"מ (מיל') גילי שנהר אמר ביום שני (25.9.2017) שעד אז לא הצליחו לחלץ איש בחיים, אך מצאו גופות והביאו אותן למשפחות.
+  - ציטוט: „So far, we have not been lucky enough to pull out anyone alive from under the rubble, but we have been able to find some bodies and bring them to the families“
+  - [Algemeiner, 26.9.2017](https://www.algemeiner.com/2017/09/26/member-of-idf-aid-mission-to-mexico-helping-people-in-need-is-in-our-hearts/) · שורה 7 · confirmed
+- **c40** שנהר אמר שרוב מבני העיר לא ניזוקו, חלקם יצטרכו עבודות שיקום, ומספר קטן יותר יצטרך להיהרס ולהיבנות מחדש.
+  - ציטוט: „but others will need reconstructive work to make them safe again and a smaller number will need to be torn down entirely and rebuilt, Shenhar said.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 25 · confirmed
+- **c31** בסרטון שפרסמה חדשות 2, עשרות אנשים, חלקם מנופפים בדגלי מקסיקו, נראים מריעים לצוות החילוץ הישראלי בעיירה שנפגעה מהרעידה.
+  - ציטוט: „In a video published by Channel 2, dozens of individuals, some waving Mexican flags, can be seen cheering the Israeli rescue team“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescue-team-applauded-in-the-streets-of-mexico/) · שורה 11 · confirmed
+- **c26** מפקד המשלחת מזרחי סיפר שכשהצוות מגיע לאתר אנשים עומדים ומוחאים לו כפיים, ושהמשלחת הביאה למקסיקו את שיא הטכנולוגיה.
+  - ציטוט: „כשאנחנו מגיעים לאתר אנשים עומדים ומוחאים לנו כפיים. הבאנו לכאן את שיא הטכנולוגיה“
+  - [ישראל היום, 2017](https://www.israelhayom.co.il/article/505385?amp=1) · שורה 18 · confirmed
+- **c29** שנהר סיפר שאנשים ברחוב מזהים את הישראלים מיד ואומרים שהם הטובים ביותר ושהם שמחים שהגיעו.
+  - ציטוט: „All people on the street, they recognize us immediately and say that we are the best and they are so happy we arrived“
+  - [Algemeiner, 26.9.2017](https://www.algemeiner.com/2017/09/26/member-of-idf-aid-mission-to-mexico-helping-people-in-need-is-in-our-hearts/) · שורה 10 · confirmed
+- **c33** לפי ישראל היום, נתניהו אמר למשלחת: "אתם מאירים את אורה של ישראל בעולם, באור גדול. זה חשוב הומניטרית, וגם כדי שיראו את ישראל האמיתית".
+  - ציטוט: „אתם מאירים את אורה של ישראל בעולם, באור גדול. זה חשוב הומניטרית, וגם כדי שיראו את ישראל האמיתית“
+  - [ישראל היום, 2017](https://www.israelhayom.co.il/article/505385?amp=1) · שורה 11 · confirmed
+- **c34** שר הביטחון ליברמן אמר למשלחת, לפי ישראל היום, שהוא מקבל ממקסיקו תגובות על פעילותה ושהיא יצרה הד חיובי מאוד.
+  - ציטוט: „אני מקבל תגובות ממקסיקו לפעילות שלכם, שאפו. יצרתם הד חיובי מאוד, הד אדיר.“
+  - [ישראל היום, 2017](https://www.israelhayom.co.il/article/505385?amp=1) · שורה 22 · confirmed
+- **c36** דובר צה"ל, סגן אלוף ג'ונתן קונריקוס, אמר שצה"ל ומדינת ישראל ימשיכו לסייע אחרי כל אסון בעולם הדורש את הניסיון והיכולות שלהם.
+  - ציטוט: „The IDF and the State of Israel will continue to assist in the aftermath of any disaster around the world that requires our experience and abilities“
+  - [ISRAEL21c, 2017](https://archive.israel21c.org/?p=85781) · שורה 11 · confirmed
+- **c49** לפי טיימס אוף ישראל, משלחות סיוע ישראליות סיפקו שירותי חילוץ ורפואה אחרי רעידת אדמה בטורקיה ב-1999, בהאיטי ב-2010 וטייפון בפיליפינים ב-2013.
+  - ציטוט: „Israeli disaster relief delegations provided rescue and medical services after an earthquake in Turkey in 1999, an earthquake in Haiti in 2010, a typhoon in the Philippines in 2013“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 25 · confirmed
+- **c39** לפי טיימס אוף ישראל, הצוות סיים את שהותו במקסיקו בטקס שבו הודו לו על פעולות החיפוש, ההצלה והשיקום.
+  - ציטוט: „They ended their time in the central American country with a ceremony at which they were thanked for their search and rescue operation and recovery efforts“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 8 · confirmed
+- **c69** לפי מאקו, הוחלט להחזיר את נבחרת השחייה לישראל במטוס הסיוע המיוחד שהביא את משלחת פיקוד העורף ומשרד החוץ.
+  - ציטוט: „הוחלט להחזיר את הנבחרת ארצה במטוס הסיוע המיוחד שהביא את משלחת פיקוד העורף ומשרד החוץ למדינה“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 12 · confirmed
+- **c44** לפי ג'רוזלם פוסט, ארגונים לא צבאיים, ובהם זק"א ו-iAID, הצטרפו למאמצי החילוץ במקסיקו בשיתוף עם משלחת צה"ל והרשויות המקומיות.
+  - ציטוט: „Non-military teams, including ZAKA and iAID, also have joined in the rescue efforts in Mexico, working with the IDF delegation and local officials.“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 47 · confirmed
+- **c46** לפי ישראל21סי, מתנדבים מארגוני הסיוע הישראליים IsraAID, זק"א ו-iAID פעלו במקסיקו וסיפקו שירותי חילוץ וסיוע חומרי ופסיכו-סוציאלי.
+  - ציטוט: „volunteers from nongovernmental Israeli humanitarian-aid agencies IsraAID, ZAKA and iAID are in Mexico providing rescue services and material and psychosocial assistance“
+  - [ISRAEL21c, 2017](https://archive.israel21c.org/?p=85781) · שורה 16 · confirmed
+- **c45** לפי ג'רוזלם פוסט, ארגון iAID שלח למקסיקו 15 חברים מצוות התגובה החירום הבינלאומי שלו.
+  - ציטוט: „which sent 15 members of its international emergency response team to Mexico.“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 48 · confirmed
+- **c43** לפי ג'רוזלם פוסט, מאז ספטמבר 2016 הכשיר זק"א 70 מתנדבים במקסיקו סיטי.
+  - ציטוט: „Since September 2016, ZAKA has trained 70 Mexico City-based volunteers.“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · שורה 39 · confirmed
+- **c41** לפי JTA בפורוורד, מתנדבי זק"א הישראלי איתרו בבניין משרדים שקרס במקסיקו את גופתו של רב מקומי.
+  - ציטוט: „search and rescue organization recovered from a collapsed office building in Mexico the body of a local rabbi“
+  - [The Forward, 2017](https://forward.com/fast-forward/383381/israeli-volunteers-pull-rabbis-body-from-rubble-of-mexico-earthquake/) · שורה 3 · confirmed
+- **c42** לפי JTA, הרב חיים אשכנזי עבד בבניין המשרדים כשרעידת האדמה בעוצמה 7.1 פגעה במרכז מקסיקו ביום שלישי אחר הצהריים.
+  - ציטוט: „Rabbi Haim Ashkenazi had been working in the office building when the 7.1-magnitude earthquake struck central Mexico on Tuesday afternoon“
+  - [The Forward, 2017](https://forward.com/fast-forward/383381/israeli-volunteers-pull-rabbis-body-from-rubble-of-mexico-earthquake/) · שורה 4 · confirmed
+- **c47** לפי ג'רוזלם פוסט, ועד הג'וינט האמריקאי היה בשטח וסייע לשותפו היהודי-מקסיקני CADENA במאמצי חיפוש, חילוץ וסיוע חירום.
+  - ציטוט: „The American Jewish Joint Distribution Committee also was on the ground, having provided immediate support to the search, rescue and emergency aid efforts of CADENA“
+  - [Jerusalem Post, 2017](https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727) · שורה 49 · confirmed
+- **c51** לפי ynet מ-21.9.2017, רעידת האדמה במקסיקו הרגה לפחות 250 בני אדם ופצעה יותר מ-2,000.
+  - ציטוט: „לפחות 250 הרוגים ויותר מ-2,000 פצועים. זו השורה התחתונה והכואבת של רעידת האדמה הקשה במקסיקו“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 3 · confirmed
+- **c52** לפי טיימס אוף ישראל מסוף השבוע של 23.9.2017, הרעידה הרגה כמעט 300 בני אדם והרסה עשרות מבנים.
+  - ציטוט: „Israeli rescuers were taking part in the search for survivors in Mexico this weekend following a devastating earthquake Tuesday that has killed nearly 300 people and destroyed dozens of buildings.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 11 · confirmed
+- **c53** לפי טיימס אוף ישראל, ביום רביעי (27.9.2017) העלו הרשויות את מספר ההרוגים ל-338.
+  - ציטוט: „Authorities on Wednesday raised the death toll in the qauke to 338.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 26 · confirmed
+- **c54** לפי טיימס אוף ישראל, הרעידה הפילה לפחות 38 בניינים בבירה, ופעולות החיפוש נמשכו בחלק מהאתרים.
+  - ציטוט: „The quake collapsed at least 38 buildings in the capital, and search efforts were continuing at some sites.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 30 · confirmed
+- **c55** לפי מאקו, בסך הכול קרסו בעיר מקסיקו סיטי 46 בניינים.
+  - ציטוט: „המשלחת הישראלית פועלת בשניים מתוך 38 מאמצי החילוץ בעיר, כשקיים חשש ללכודים בבית הספר, שנפגע קשות ברעידה. סך הכל קרסו בעיר 46 בניינים.“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 3 · confirmed
+- **c73** לפי טיימס אוף ישראל, רעידת האדמה ב-1985 הרסה את מקסיקו סיטי והרגה יותר מ-10,000 בני אדם.
+  - ציטוט: „a massive earthquake that devastated Mexico City in 1985, killing more than 10,000 people“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 35 · confirmed
+- **c63** לפי ynet, בבית ספר שקרס נהרגו לפחות 21 תלמידים וחמישה מבוגרים.
+  - ציטוט: „בסך הכול בבית ספר נהרגו לפחות 21 תלמידים וחמישה מבוגרים.“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 9 · confirmed
+- **c64** לפי ג'רוזלם פוסט, בקריסת בית ספר במקסיקו סיטי נהרגו לפחות 22 ילדים ושני מבוגרים.
+  - ציטוט: „The earthquake also caused major structural damage, including the collapse of a school in Mexico City that killed at least 22 children and two adults.“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · שורה 35 · confirmed
+- **c14** אל"מ (מיל') מזרחי סיפר לשר הביטחון ליברמן שהמשלחת מונה 70 איש ורובה אנשי מילואים.
+  - ציטוט: „המשלחת מונה 70 איש, והחלק הארי של המשלחת הוא אנשי מילואים“
+  - [ישראל היום, 2017](https://www.israelhayom.co.il/article/505385?amp=1) · שורה 16 · confirmed
+- **c15** לפי ישראל21סי, המשלחת מנתה כ-70 גברים ונשים, ובהם 25 מהנדסים שמעריכים את הנזק.
+  - ציטוט: „The IDF delegation of approximately 70 men and women includes 25 engineers who are evaluating the damage“
+  - [ISRAEL21c, 2017](https://archive.israel21c.org/?p=85781) · שורה 9 · confirmed
+- **c17** לפי האלגמיינר, חברי המשלחת ארזו ציוד לקראת מסע של 20 שעות למקסיקו, ערב ראש השנה.
+  - ציטוט: „were packing their equipment ahead of a 20-hour journey to Mexico, where they were being dispatched to provide assistance in the wake of the deadly Sept. 19 earthquake“
+  - [Algemeiner, 26.9.2017](https://www.algemeiner.com/2017/09/26/member-of-idf-aid-mission-to-mexico-helping-people-in-need-is-in-our-hearts/) · שורה 2 · confirmed
+- **c18** לפי ישראל21סי, הישראלים הגיעו למקסיקו אחרי טיסה של 18 שעות מישראל, בתגובה לסדרת רעידות אדמה קטלניות.
+  - ציטוט: „after an 18-hour flight from Israel in response to a series of deadly earthquakes“
+  - [ISRAEL21c, 2017](https://archive.israel21c.org/?p=85781) · שורה 5 · confirmed
+- **c1** לפי טיימס אוף ישראל, משלחת של 71 חברים מפיקוד העורף הגיעה למקסיקו ביום חמישי, כ-48 שעות אחרי הרעידה בעוצמה 7.1.
+  - ציטוט: „A 71-member Israeli delegation from the Home Front Command arrived in Mexico on Thursday, some 48 hours after the 7.1-magnitude quake hit.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 12 · confirmed
+- **c24** לפי ynet, סא"ל איתמר כהן, מפקד כוח חילוץ, אמר שההגעה למקסיקו סיטי 36 שעות אחרי הרעידה.
+  - ציטוט: „מפקד כוח חילוץ, אמר כי ההגעה למקסיקו סיטי 36 שעות אחרי הרעש עצמו“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 5 · confirmed
+- **c37** לפי הצבא כפי שדווח בטיימס אוף ישראל, הצוות היה אמור להגיע חזרה לישראל ביום חמישי (28.9.2017).
+  - ציטוט: „The team was scheduled to arrive back in the country on Thursday, the army said in a statement.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/) · שורה 7 · confirmed
+- **c38** לפי טיימס אוף ישראל, המשלחת הייתה אמורה לחזור ב-29 בספטמבר, לפני יום כיפור.
+  - ציטוט: „The delegation is slated to return on September 29, ahead of the Yom Kippur holiday, the spokesperson said.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/) · שורה 26 · confirmed
+- **c67** לפי ynet, משלחת השחייה הישראלית לאליפות העולם לנכים כללה שישה שחיינים, מאמן ושלושה מלווים.
+  - ציטוט: „משלחת השחייה הישראלית, המונה שישה שחיינים (בהם המדליסטית האולימפית ענבל פיזרו), מאמן ושלושה מלווים, תשוב“
+  - [ynet, 21.9.2017](https://www.ynet.co.il/news/article/5019421) · שורה 6 · confirmed
+- **c68** לפי מאקו, נבחרת השחייה הפראלימפית כללה שישה שחיינים, מאמן ושני מלווים.
+  - ציטוט: „הנבחרת, בה שישה שחיינים, מאמן ושני מלווים, הגיעה למקסיקו סיטי לפני מספר ימים“
+  - [mako, 2017](https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm) · שורה 11 · confirmed
+- **c-aud-20261128-2** לפי ישראל21סי, תושבים שעמדו לאורך רחובות מקסיקו סיטי קיבלו את המחלצים הישראלים בתשואות, במחיאות כפיים ובקריאות "גרסיאס".
+  - ציטוט: „greeted with cheers, applause and shouts of “gracias” from citizens lining the streets in Mexico City“
+  - [ISRAEL21c, IDF search-and-rescue team greeted with cheers in Mexico, 24.9.2017](https://archive.israel21c.org/idf-search-and-rescue-team-greeted-with-cheers-in-mexico/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ג'רוזלם פוסט: מטוס "ראם" של חיל האוויר, שיצא מבסיס נבטים
+  - ציטוט: „set out from the Nevatim airbase on Wednesday aboard a 'Re'em' IAF aircraft“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** ישראל היום: שני מטוסי הרקולס, אחד לציוד ואחד לאנשי החילוץ
+  - ציטוט: „הגיעה עם שני הרקולסים - אחד לציוד והשני לאנשי החילוץ“
+  - [Israel Hayom, נתניהו למחלצים במקסיקו: "אתם עושים מצווה גדולה", 23.9.2017](https://www.israelhayom.co.il/article/505385) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ג'רוזלם פוסט: מטוס "ראם" של חיל האוויר, שיצא מבסיס נבטים
+  - ציטוט: „set out from the Nevatim airbase on Wednesday aboard a 'Re'em' IAF aircraft“
+  - [Jerusalem Post, 2017](https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** וואלה: מטוס בואינג של חיל האוויר
+  - ציטוט: „מטוס בואינג של חיל האוויר יצא בסופו של דבר“
+  - [Walla News, 2017](https://www.walla.co.il/news/military/3115736) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ישראל היום: שני מטוסי הרקולס, אחד לציוד ואחד לאנשי החילוץ
+  - ציטוט: „הגיעה עם שני הרקולסים - אחד לציוד והשני לאנשי החילוץ“
+  - [Israel Hayom, נתניהו למחלצים במקסיקו: "אתם עושים מצווה גדולה", 23.9.2017](https://www.israelhayom.co.il/article/505385) · audit 2026-11-28 · confirmed
+
+## מקורות (14)
+
+- **src1** Jerusalem Post, 2017 · press · https://www.jpost.com/Israel-News/Israel-sends-70-Home-Front-Command-Soldiers-to-Mexico-in-quake-aftermath-505727
+- **src2** Times of Israel, 2017 · press · https://www.timesofisrael.com/idf-team-heads-home-as-mexico-quake-rescue-mission-ends/
+- **src3** Times of Israel, 2017 · press · https://www.timesofisrael.com/israeli-rescue-team-applauded-in-the-streets-of-mexico/
+- **src4** ISRAEL21c, 2017 · press · https://archive.israel21c.org/?p=85781
+- **src5** mako, 2017 · press · https://www.mako.co.il/news-world/international-q3_2017/Article-90afb1c78b4ae51004.htm
+- **src6** Jerusalem Post, 2017 · press · https://m.jpost.com/israel-news/israeli-trained-volunteers-aid-rescue-efforts-following-mexico-earthquake-505602
+- **src7** Times of Israel, 2017 · press · https://www.timesofisrael.com/israeli-rescuers-join-search-for-survivors-in-mexico-after-devastating-quake/
+- **src8** ynet, 21.9.2017 · press · https://www.ynet.co.il/news/article/5019421
+- **src9** ישראל היום, 2017 · press · https://www.israelhayom.co.il/article/505385?amp=1
+- **src10** The Forward, 2017 · press · https://forward.com/fast-forward/383381/israeli-volunteers-pull-rabbis-body-from-rubble-of-mexico-earthquake/
+- **src11** Algemeiner, 26.9.2017 · press · https://www.algemeiner.com/2017/09/26/member-of-idf-aid-mission-to-mexico-helping-people-in-need-is-in-our-hearts/
+- **src9002** ISRAEL21c, IDF search-and-rescue team greeted with cheers in Mexico, 24.9.2017 · press · https://archive.israel21c.org/idf-search-and-rescue-team-greeted-with-cheers-in-mexico/
+- **src9004** Israel Hayom, נתניהו למחלצים במקסיקו: "אתם עושים מצווה גדולה", 23.9.2017 · press · https://www.israelhayom.co.il/article/505385
+- **src9005** Walla News, 2017 · press · https://www.walla.co.il/news/military/3115736
+
+## תמונות (0)
+
+
+## סרטונים (5)
+
+- **m1** דיווח של i24NEWS באנגלית על צוות צבאי ישראלי שסייע במאמצי החילוץ אחרי רעידת האדמה במקסיקו. · https://www.youtube.com/watch?v=D6gnD4bVcYQ · i24NEWS English
+- **m2** צילומי צה"ל שפרסם הכתב יהודה ארי גרוס מ-24 בספטמבר 2017, ובהם אנשי חיפוש והצלה ישראליים מסייעים אחרי הרעידה במקסיקו. · https://www.youtube.com/watch?v=YFh9YOYXRLA · Judah Ari Gross
+- **m3** סרט של צה"ל על עצמו, על פעילות המשלחת במקסיקו אחרי רעידת האדמה בעוצמה 7.1 ב-19 בספטמבר 2017. · https://www.youtube.com/watch?v=QFfsubzFeJo · Israel Defense Forces
+- **m4** דיווח של עיתון אקסלסיור המקסיקני על עזיבת צוות ההצלה הישראלי את מקסיקו אחרי שסייע באתרים שונים במקסיקו סיטי. · https://www.youtube.com/watch?v=7HrVZN0dMiw · EXCELSIOR
+- **m5** סרטון של הקונגרס היהודי העולמי על סיוע ישראלי למקסיקו אחרי רעידות האדמה. · https://www.youtube.com/watch?v=X4O7ZSGNWUo · World Jewish Congress
+
+## מחלוקות (12)
+
+- כמה בני אדם נהרגו ברעידה?
+  - ynet, 21.9.2017: לפחות 250, ויותר מ-2,000 פצועים ‹c51›
+  - טיימס אוף ישראל, סוף השבוע של 23.9.2017: כמעט 300 ‹c52›
+  - טיימס אוף ישראל: יותר מ-300 ‹c2›
+  - טיימס אוף ישראל, 27.9.2017: הרשויות העלו את המספר ל-338 ‹c53›
+- כמה בניינים קרסו בבירה?
+  - טיימס אוף ישראל: לפחות 38 ‹c54›
+  - מאקו: 46 ‹c55›
+- כמה בני אדם נהרגו ברעידת 1985?
+  - ג'רוזלם פוסט: לפחות 5,000 ‹c72›
+  - טיימס אוף ישראל: יותר מ-10,000 ‹c73›
+- כמה נהרגו בקריסת בית הספר?
+  - ynet: לפחות 21 תלמידים וחמישה מבוגרים ‹c63›
+  - ג'רוזלם פוסט: לפחות 22 ילדים ושני מבוגרים ‹c64›
+- כמה חברים היו במשלחת?
+  - טיימס אוף ישראל: 71 חיילים ‹c3›
+  - מזרחי לשר הביטחון: 70 איש ‹c14›
+  - ישראל21סי: כ-70 גברים ונשים, ובהם 25 מהנדסים ‹c15›
+- במה ביקשה מקסיקו עזרה?
+  - טיימס אוף ישראל: בחילוץ והצלה, ובמיפוי מבני העיר ‹c6›
+  - ג'רוזלם פוסט: רק בהנדסת מבנים, בלי כוחות חילוץ או רפואה ‹c7›
+- כמה זמן נמשכה הדרך למקסיקו?
+  - האלגמיינר: מסע של 20 שעות ‹c17›
+  - ישראל21סי: טיסה של 18 שעות ‹c18›
+- כמה זמן אחרי הרעידה הגיעה המשלחת?
+  - טיימס אוף ישראל: כ-48 שעות ‹c1›
+  - סא"ל איתמר כהן ב-ynet: 36 שעות ‹c24›
+- מתי הייתה המשלחת אמורה לחזור?
+  - הצבא, בטיימס אוף ישראל: יום חמישי, 28.9.2017 ‹c37›
+  - טיימס אוף ישראל: 29 בספטמבר, לפני יום כיפור ‹c38›
+- כמה מלווים היו בנבחרת השחייה?
+  - ynet: שישה שחיינים, מאמן ושלושה מלווים ‹c67›
+  - מאקו: שישה שחיינים, מאמן ושני מלווים ‹c68›
+- באיזה מטוס טסה המשלחת למקסיקו?
+  - ג'רוזלם פוסט: מטוס "ראם" של חיל האוויר, שיצא מבסיס נבטים ‹c-aud-20261128-3›
+  - ישראל היום: שני מטוסי הרקולס, אחד לציוד ואחד לאנשי החילוץ ‹c-aud-20261128-5›
+- באיזה מטוס טסה המשלחת למקסיקו?
+  - ג'רוזלם פוסט: מטוס "ראם" של חיל האוויר, שיצא מבסיס נבטים ‹c-aud-20261128-1›
+  - וואלה: מטוס בואינג של חיל האוויר ‹c-aud-20261128-2›
+  - ישראל היום: שני מטוסי הרקולס, אחד לציוד ואחד לאנשי החילוץ ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/PressRoom/2017/Pages/PM-Netanyahu-orders-dispatch-of-aid-to-M
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/PressRoom/2017/Pages/PM-Netanyahu-speaks-with-heads-of-the-Is
+- מחלוקת שנרשמה במחקר: גודל המשלחת: הודעת דובר צה"ל הראשונית דיברה על כ-50 איש, ואילו דיווחים מאוחרים יותר דיברו על 70–71 חיילים וקצינים.
+- מחלוקת שנרשמה במחקר: עיקר המשימה: דיווחים ראשונים הדגישו הערכת מבנים בידי מהנדסים, ואחרים הדגישו חילוץ בשלושה בניינים שקרסו.
+- מחלוקת שנרשמה במחקר: מספר ההרוגים ברעידה משתנה בין הדיווחים לפי מועד הפרסום (237, 250, 286).

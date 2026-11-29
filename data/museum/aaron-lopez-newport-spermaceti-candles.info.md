@@ -1,0 +1,276 @@
+# דף מידע: אהרן לופז, סוחר יהודי בניופורט, פתח ב-1756 מפעל נרות ספרמצטי והיה לעשיר העיר
+
+`aaron-lopez-newport-spermaceti-candles` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c24** לפי האו, אהרן לופז (1731–1782), יהודי ספרדי, היה לסוחר העשיר ביותר בניופורט הקולוניאלית.
+  - ציטוט: „Aaron Lopez (1731-1782), a Sephardic Jew, became the wealthiest merchant in colonial Newport, R.I.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 6 · confirmed
+- **c23** לפי אנציקלופדיה יודאיקה, לופז נולד בפורטוגל ועלה ב-1752 לניופורט, שם ויתר על עברו כאנוס, נישא מחדש בטקס יהודי ועבר ברית מילה.
+  - ציטוט: „Born in Portugal, Lopez went in 1752 to Newport, Rhode Island, where, renouncing his Marrano past, he remarried his wife Abigail in a Jewish ceremony, underwent circumcision“
+  - [Encyclopaedia Judaica, Lopez, Aaron (באתר encyclopedia.com)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron) · שורה 6 · confirmed
+- **c1** ב-1756 פתח אהרן לופז בניופורט מפעל נרות שהסתמך על ספרמצטי, חומר שעווני שמופק משמן לוויתנים, לפי ההיסטוריון אדוארד האו.
+  - ציטוט: „In 1756 he opened a candle factory in Newport that relied on spermaceti — a waxy substance extracted from whale oil.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 13 · confirmed
+- **c2** לפי אגודת ניופורט ההיסטורית, לופז החזיק כמה עסקים ביבשה, בעיקר לזיקוק שמן לווייתנים וסוכר לנרות ולרום, ומכר אותם בשוק של ניופורט.
+  - ציטוט: „He also owned several businesses on land, primarily refining whale oil and sugar into candles and rum that he sold in Newport’s marketplace.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 4 · confirmed
+- **c52** לפי אנציקלופדיה יודאיקה, תושבי ניופורט, שלשגשוגם תרם לופז רבות לפני המהפכה, התאבלו עליו, וסטיילס כתב על 'הפגנה של צער כללי'.
+  - ציטוט: „The Newporters, to whose prosperity he had contributed so signally before the Revolution, mourned him, wrote Stiles, with a “demonstration of universal sorrow.”“
+  - [Encyclopaedia Judaica, Lopez, Aaron (באתר encyclopedia.com)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron) · שורה 6 · confirmed
+- **c25** לפי אוניברסיטת מיאמי, לופז היה סוחר יהודי ממוצא אנוסים פורטוגלי, שניירותיו מתעדים עולם מסחר אטלנטי עצום.
+  - ציטוט: „Portuguese converso-turned Jewish merchant whose papers document a vast Atlantic trading world.“
+  - [University of Miami, Sepharad, Aaron Lopez](https://sepharad.miami.edu/character/57/) · שורה 13 · confirmed
+- **c14** לפי אגודת ניופורט ההיסטורית, בתחילת 1775 החזיק לופז יותר משלושים ספינות סחר, ניהל מפעלי נרות וזיקוק רווחיים, ובבעלותו היו נכסים בשווי אלפי לירות שטרלינג.
+  - ציטוט: „At the start of the year Lopez owned more than thirty trading ships, ran profitable candle-making and distilling operations, and interests in cargos and mercantile houses worth thousands of pounds sterling.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 14 · confirmed
+- **c17** לפי רשומות מס, בראשית שנות ה-1770 היה לופז תושב ניופורט העשיר ביותר.
+  - ציטוט: „By the early 1770s, tax records indicate that Aaron Lopez had become Newport’s wealthiest resident.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 4 · confirmed
+- **c28** לפי ספרו של סטנלי כייט, לופז גדל לקיים יהדות בסתר תוך התאמה חיצונית לנצרות, ועזב את פורטוגל לחיים יהודיים גלויים בצפון אמריקה הבריטית.
+  - ציטוט: „Raised to practice Judaism only in secret, while maintaining outward conformity with Catholicism to all appearances, Lopez reached maturity, married and had a baby daughter before deciding to leave Portugal“
+  - [Jewish Press, Aaron Lopez, Colonial American Merchant Prince, 5.10.2005](https://jewishpress.com/sections/magazine/glimpses-ajh/aaron-lopez-colonial-american-merchant-prince/2005/10/05) · שורה 7 · confirmed
+- **c26** לפי האו, לופז הגיע לניופורט ב-13 באוקטובר 1752 עם אשתו אנה, בתו קתרין ואחיו דוד.
+  - ציטוט: „Lopez arrived in Newport on Oct. 13, 1752 with his wife, Anna, daughter Catherine, and his brother David.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 11 · confirmed
+- **c29** לפי אגודת ניופורט ההיסטורית, כשהמשפחה עברה לניופורט אימצה בגלוי את האמונה היהודית, שהייתה אסורה בפורטוגל.
+  - ציטוט: „When the Lopez family moved to Newport they openly embraced the Jewish faith, which was outlawed in Portugal.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 5 · confirmed
+- **c11** לפי Jewish Press, יהודים היו חלוצים בעסקי נרות הספרמצטי באמריקה הקולוניאלית ושלטו בייצור ובסחר בהם מראשית שנות החמישים של המאה ה-18.
+  - ציטוט: „and Jews, who were pioneers in the spermaceti candle business in colonial America, dominated the manufacture and trade of this commodity from the early 1750s.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 4 · confirmed
+- **c61** לפי Jewish Press, ב-1751 החל ריברה לרכוש 'חומר ראש' מראש הלוויתן לייצור נרות ופיתח שיטה להפרדת השמן מהספרמצטי.
+  - ציטוט: „In 1751, Rivera, who was very familiar with the process of tallow candle manufacturing, began to purchase “head matter,” the mixture of oil and spermaceti“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 5 · confirmed
+- **c3** לפי ספרות המחקר שמצטט לוין, אחד ממיזמיו המוקדמים של לופז היה השתתפות בקונסורציום של סוחרי ניופורט לייצור נרות ספרמצטי.
+  - ציטוט: „One of his earliest ventures involved participation in the consortium established by a number of Newport merchants for the manufacture of spermaceti candles.“
+  - [Leon Levine, Glimpses into American History: Aaron Lopez (PDF)](https://personal.stevens.edu/~llevine/lopez_a.pdf) · שורה 4 · confirmed
+- **c67** לפי My Jewish Learning, המשפחה עברה לניופורט בשנות ה-1750 ועסקה בשילוח, בציד לווייתנים וביצור נרות.
+  - ציטוט: „The family moved to Newport in the 1750s and became active in shipping, whaling and the manufacture of candles.“
+  - [My Jewish Learning, Aaron Lopez's Struggle for Citizenship](https://myjewishlearning.com/?p=20308) · שורה 12 · confirmed
+- **c4** כשמחיר שמן הלווייתנים זינק, הצטרף לופז ב-1761 לטראסט בשם United Company of Spermaceti Chandlers כדי לשלוט במחיר ובהפצה בין חבריו.
+  - ציטוט: „As the price of whale oil skyrocketed, Lopez joined a trust — the United Company of Spermaceti Chandlers — in 1761 in an attempt to control its price and distribution among its members.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 13 · confirmed
+- **c5** לפי Jewish Press, ריברה, לופז והארט חתמו ב-5 בנובמבר 1761 על הסכם שקבע מחיר מרבי לספק הגדול של חומר הראש ומחיר למכירת נרות בכל ניו אינגלנד.
+  - ציטוט: „They enacted Articles of Agreement on November 5, 1761, that established a maximum price to be paid to the largest supplier of head matter and established a price for the sale of candles throughout New England“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 6 · confirmed
+- **c9** לפי Jewish Press, ההסכם נחשב לניסיון הראשון בהיסטוריה האמריקנית להגביל מסחר באמצעות שיתוף פעולה אנטי-תחרותי.
+  - ציטוט: „which is considered to be the first attempt in American history to restrain trade through anti-competitive collaborative action.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 6 · confirmed
+- **c6** ארבעה יהודים, ובהם אהרן לופז ומשה לופז, היו בין עשרת החותמים על הסכם ייצור נרות ספרמצטי שנחתם בניופורט ב-13 באפריל 1763.
+  - ציטוט: „Four Jews — Aaron Lopez, Naphthali Hart, Jacob Rodriguez Rivera, and Moses Lopez — were among the ten signatories to the Spermaceti Candle-Making Agreement signed in Newport, Rhode Island on this date in 1763“
+  - [Jewish Currents, A Candle-Making Monopoly, 1763](https://jewishcurrents.org/april-13-a-candle-making-monopoly-1763) · שורה 12 · confirmed
+- **c7** לפי Jewish Currents, ההסכם חייב את יצרני הנרות לשלם מחיר מרבי לטון חומר ראש של לוויתן ולמנוע בכל דרך הוגנת כניסת מתחרים חדשים לענף.
+  - ציטוט: „The agreement bound candle manufacturers to pay a maximum price per ton of sperm whale head matter, and to “use all fair and honorable means” to prevent new rivals from entering the candle manufacturing business.“
+  - [Jewish Currents, A Candle-Making Monopoly, 1763](https://jewishcurrents.org/april-13-a-candle-making-monopoly-1763) · שורה 12 · confirmed
+- **c22** לפי Jewish Press, בקריירת השילוח הפעילה שלו בניופורט, מ-1760 עד 1776, שלח לופז הרבה יותר מ-200 מסעות.
+  - ציטוט: „Rivera invested in the enterprise, but he generally left running the operations to Lopez, who dispatched well over 200 voyages during his active shipping career in Newport, which lasted from 1760 to 1776.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 27 · confirmed
+- **c18** לפי אנציקלופדיה יודאיקה, ערב המהפכה האמריקנית היה לופז הסוחר המוביל של ניופורט ומשלם המסים הגדול שלה.
+  - ציטוט: „Lopez had trading connections with the Caribbean, Western Europe, and West Africa and on the eve of the American Revolution, was Newport's leading merchant and her largest taxpayer.“
+  - [Encyclopaedia Judaica, Lopez, Aaron (באתר encyclopedia.com)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron) · שורה 6 · confirmed
+- **c27** לפי Jewish Press, לופז כונה 'נסיך הסוחרים של ניו אינגלנד' ומיוחס לו התפקיד המוביל בהתפתחות המסחרית המהירה של ניופורט.
+  - ציטוט: „He became known as “The Merchant Prince of New England” and is credited with playing the leading role in the rapid commercial development of Newport“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 17 · confirmed
+- **c30** לפי אגודת ניופורט ההיסטורית, לופז הצטרף לקהילה יהודית משגשגת של כtuossen תריסר משפחות, ובתחילת שנות ה-1760 סייע במימון בניית בית כנסת.
+  - ציטוט: „He joined a thriving Jewish community in the city consisting of around a dozen families, and in the early 1760s helped to fund the construction of a synagogue designed in the latest architectural style.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 5 · confirmed
+- **c31** לפי ד"ר יצחק לוין ב-Jewish Press, לופז מילא תפקיד מפתח בהקמת בית הכנסת שנודע בהמשך כבית הכנסת טורו.
+  - ציטוט: „The Lopezes lived as strictly observant Jews, and Aaron played a key role in the establishment and development of what eventually became known as the Touro Synagogue.“
+  - [Jewish Press, Aaron Lopez, Colonial American Merchant Prince, 5.10.2005](https://jewishpress.com/sections/magazine/glimpses-ajh/aaron-lopez-colonial-american-merchant-prince/2005/10/05) · שורה 8 · confirmed
+- **c32** לפי אתר Loeb, לופז זכה להניח את אבן הפינה של בית הכנסת כשהחל הבנייה.
+  - ציטוט: „Lopez even had the honor of laying the cornerstone of the building when construction began on the synagogue.“
+  - [Loeb Jewish Portraits, Aaron Lopez](https://loebjewishportraits.com/biography/aaron-lopez/) · שורה 4 · confirmed
+- **c53** לפי Jewish Press, לופז הקפיד על שבת וחגים עד כדי כך שלא התיר לעובדיו לעבוד בימים אלה, וגם בחגים קלים.
+  - ציטוט: „He was meticulous about Shabbat and Festival observance to the point that not only he did not permit his employees to work on these days but on minor holidays as well“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 23 · confirmed
+- **c54** לפי JTA, לופז אסר על ספינות לצאת ממזחו הן בשבת היהודית והן בשבת הנוצרית.
+  - ציטוט: „He was also a great promoter of positive interfaith relations, prohibiting ships from departing from his dock on either the Jewish or Christian Sabbaths.“
+  - [JTA, The 18th-century Jewish merchant prince of Rhode Island, 2014](https://jta.org/jewniverse/2014/the-18th-century-jewish-merchant-prince-of-rhode-island) · שורה 4 · confirmed
+- **c62** לפי האו, לופז תרם 5,000 רגל עץ לבניית הקולג' של רוד איילנד ב-1764, שהפך מאוחר יותר לאוניברסיטת בראון.
+  - ציטוט: „contributed 5,000 feet of lumber for constructing the College of Rhode Island in Warren in 1764, which moved to Providence in 1770 and later became Brown University“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 28 · confirmed
+- **c63** לפי Jewish Press, ריברה, יחד עם אהרן לופז, תרם 10,000 רגל עץ לבניית קולג' רוד איילנד, שהפך מאוחר יותר לאוניברסיטת בראון.
+  - ציטוט: „Along with Aaron Lopez, he contributed 10,000 feet of lumber to construct Rhode Island College, which later became Brown University.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 11 · confirmed
+- **c40** לפי אגודת ניופורט ההיסטורית, כלא נוצרים לא יכלו יהודים להיות אזרחי מושבת רוד איילנד, ונאסר עליהם להצביע, לכהן במשרות ולשרת במיליציה.
+  - ציטוט: „As non-Christians, Jews could not be citizens of the colony of Rhode Island, and thus were barred from voting, holding offices, or serving in the militia.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 9 · confirmed
+- **c33** לפי אתר Loeb, בקשת האזרחות של לופז ושל יהודי נוסף, אייזק אליזר, נדחתה בידי בית המשפט העליון של רוד איילנד.
+  - ציטוט: „His request, along with that of another Jew, Isaac Elizer, was denied by the Rhode Island Superior Court.“
+  - [Loeb Jewish Portraits, Aaron Lopez](https://loebjewishportraits.com/biography/aaron-lopez/) · שורה 5 · confirmed
+- **c35** בפסק הדין נכתב שלפי אמנת המושבה ולפי חוק מ-1663 אדם שאינו מצהיר על הדת הנוצרית אינו יכול להתקבל כאזרח חופשי.
+  - ציטוט: „By charter granted to this colony, it appears that the free and quiet enjoyment of the Christian religion and a desire of propagating the same were the principal views within which the colony was settled“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 19 · confirmed
+- **c37** לפי Jewish Press, לופז הוכר כאזרח במסצ'וסטס ב-15 באוקטובר 1762 והיה היהודי הראשון שקיבל נתינות במושבה זו.
+  - ציטוט: „Lopez immediately moved temporarily to Massachusetts, where he was naturalized on October 15, 1762 – thereby becoming the first Jew to be naturalized in the colony – before returning to Newport.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 20 · confirmed
+- **c13** לפי אגודת ניופורט ההיסטורית, ב-1775 לא יכלו בתי המלאכה לנרות של לופז לפעול בלי אספקה קבועה של שמן לווייתנים, וממקקות הזיקוק שלו עמדו בטלות בלי סוכר.
+  - ציטוט: „Without a steady supply of whale oil the Lopez candle workshops could not operate; without a supply of sugar Aaron’s distilleries lay idle“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 11 · confirmed
+- **c16** לפי אגודת ניופורט ההיסטורית, בסערת הגיוס של אביב וקיץ 1775 איבדו עסקיו של לופז עובדים וספינותיו איבדו מלחים.
+  - ציטוט: „the rage militairé of the spring and summer of 1775 sapped Lopez’s businesses of employees and his ships of sailors“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 11 · confirmed
+- **c15** לפי אגודת ניופורט ההיסטורית, כאזרח בולט ציפו מלופז לסייע למאות מעובדיו, מלקוחותיו ומחברי הקהילה היהודית שהיו במצוקה.
+  - ציטוט: „Adding to his financial burden, as a leading citizen Lopez was expected to come to the aid of hundreds of his employees, clients, and less fortunate members of the Jewish community.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 14 · confirmed
+- **c41** לפי אגודת ניופורט ההיסטורית, פרוץ המלחמה הביא להפסקה כמעט מוחלטת של רוב הסחר דרך ניופורט, אחרי שהחרם כבר פגע ברווחים.
+  - ציטוט: „The boycott had already cut into profits, and the outbreak of war led to a total cessation of most trade through Newport.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 10 · confirmed
+- **c42** לפי אגודת ניופורט ההיסטורית, עד סוף 1775 הייתה משפחת לופז קרובה לפשיטת רגל.
+  - ציטוט: „Even if they retained some assets overseas, by the end of the year, the Lopez family was near bankruptcy.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 14 · confirmed
+- **c70** לפי אגודת ניופורט ההיסטורית, לופז היה נאמן לגורם הפטריוטי למרות התנגדות רבים מקהילתו היהודית בניופורט שהפכו ללויאליסטים.
+  - ציטוט: „Aaron Lopez’s decision to side with the Patriots put him at odds with many members of Newport’s Jewish community“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 18 · confirmed
+- **c43** לפי אגודת ניופורט ההיסטורית, אחרי המעבר לטאונטון שבמסצ'וסטס בתחילת 1776 החל לופז לשקם את האימפריה שלו באספקת ביגוד ומזון לצבא הקונטיננטלי ובהשקעה בספינות קורסיר.
+  - ציטוט: „After moving to Taunton, Massachusetts in early 1776, Lopez began to rebuild his empire by supplying clothing and provisions to the Continental Army and investing in New England privateers.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 19 · confirmed
+- **c47** לפי Jewish Press, לופז היה ספק חשוב של תחמושת לכוחות האמריקנים, וצייד ספינות משלו בתותחים כדי לשמש כפריגטות חמושות.
+  - ציטוט: „used the proceeds from his business to become an important supplier of munitions to American forces, including equipping his own ships with guns to serve as armed frigates“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 30 · confirmed
+- **c46** לפי Jewish Press, בלסטר הקים לופז יחד עם ריברה, עם 70 מחברי הקהילה היהודית של ניופורט, את הקהילה היהודית הראשונה במסצ'וסטס.
+  - ציטוט: „He relocated to Leicester where, together with Rivera, he took 70 members of the Newport Jewish community and founded the first Jewish community in Massachusetts.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 30 · confirmed
+- **c48** לפי האו, ב-28 במאי 1782 טבע לופז כשסוסו ועגלתו סטו אל תוך בריכת סקוט בסמית'פילד שברוד איילנד, בדרכו חזרה לניופורט.
+  - ציטוט: „Unfortunately, on May 28, 1782 Lopez drowned when his horse and carriage swerved into Scott’s Pond in Smithfield, R.I.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 31 · confirmed
+- **c49** לפי JTA, לופז מת ב-1782 בטביעה בבריכה בזמן שהשקה את סוסו, והותיר אישה ו-15 ילדים.
+  - ציטוט: „Lopez died in 1782 by drowning in a pond while watering his horse; he left behind a wife and 15 children.“
+  - [JTA, The 18th-century Jewish merchant prince of Rhode Island, 2014](https://jta.org/jewniverse/2014/the-18th-century-jewish-merchant-prince-of-rhode-island) · שורה 6 · confirmed
+- **c50** לפי Jewish Press, לופז נקבר בבית הקברות היהודי בניופורט ונקבר באבל לא רק בידי הקהילה היהודית אלא בידי כל תושבי ניופורט.
+  - ציטוט: „He was buried in the Jewish cemetery in Newport and was mourned not only by the Jewish community but by all Newporters.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 31 · confirmed
+- **c51** לפי My Jewish Learning, כששמע נשיא ייל, עזרא סטיילס, על מות לופז כתב שהיה 'ג'נטלמן חביב, נדיב, מכניס אורחים ומכובד מאוד'.
+  - ציטוט: „On hearing of Lopez’s death, president Ezra Stiles of Yale College wrote that Lopez was an “amiable, benevolent, most hospitable & very respectable gentleman“
+  - [My Jewish Learning, Aaron Lopez's Struggle for Citizenship](https://myjewishlearning.com/?p=20308) · שורה 11 · confirmed
+- **c55** לפי האו, לופז עסק בסחר בעבדים בין 1761 ל-1774, אף שזה היה חלק קטן בלבד מעסקיו.
+  - ציטוט: „Although only a small part of his mercantile business, Lopez engaged in the slave trade between 1761 and 1774.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 22 · confirmed
+- **c68** לפי אגודת ניופורט ההיסטורית, לופז הוביל בים האטלנטי שמן לווייתנים, סוכר ובני אדם משועבדים.
+  - ציטוט: „Now going by Aaron, Lopez transported whale oil, sugar, and enslaved people across the Atlantic.“
+  - [Newport Historical Society, Aaron Lopez](https://newporthistory.org/aaron-lopez/) · שורה 4 · confirmed
+- **c56** לפי Jewish Press, לופז וריברה שלחו 14 ספינות עבדים לחוף המערבי של אפריקה בין 1761 ל-1774.
+  - ציטוט: „Lopez’s (and Rivera’s) involvement in the slave trade included sending 14 slave ships to the west coast of Africa between 1761 and 1774“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 28 · confirmed
+- **c57** לפי הערכה ב-Jewish Press, ספינותיהם של לופז וריברה הביאו יותר מ-1,100 עבדים ממערב אפריקה לאיי הודו המערבית ולמושבות הדרומיות.
+  - ציטוט: „Over that fourteen-year period, it is estimated that their ships brought over 1,100 slaves from West Africa to the West Indies and the southern colonies of America.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 28 · confirmed
+- **c12** לפי Jewish Press, לופז החזיק חמישה עבדים וריברה שנים עשר, והשתמשו בהם בעבודה הקשה של עיבוד חומר הראש של הלוויתנים לייצור נרות.
+  - ציטוט: „Lopez personally owned five slaves and Rivera twelve, and they used their slaves in the difficult and unpleasant work of rendering the whale head matter for making candles.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 28 · confirmed
+- **c58** לפי Jewish Press, יש עדויות שמעט ממסעות העבדים הניבו רווח, ובסך הכול העיסוק בהם הסב ללופז ולריברה הפסד נקי.
+  - ציטוט: „there is evidence that few of them turned a profit and, in general, the slaving enterprise resulted in a net loss for Lopez and Rivera.“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 29 · confirmed
+- **c65** לפי My Jewish Learning, משפחת לופז עזבה את פורטוגל לניו יורק ב-1740 אחרי שחיה כאנוסים.
+  - ציטוט: „The Lopez family left Portugal for New York in 1740.“
+  - [My Jewish Learning, Aaron Lopez's Struggle for Citizenship](https://myjewishlearning.com/?p=20308) · שורה 12 · confirmed
+- **c66** לפי ד"ר יצחק לוין, לופז הגיע לניופורט ב-13 באוקטובר 1752 ומיד אימץ את החופש החדש לחיות כיהודי.
+  - ציטוט: „Arriving in Newport (on October 13, 1752) the Lopezes lost no time in availing themselves of their new freedom.“
+  - [Jewish Press, Aaron Lopez, Colonial American Merchant Prince, 5.10.2005](https://jewishpress.com/sections/magazine/glimpses-ajh/aaron-lopez-colonial-american-merchant-prince/2005/10/05) · שורה 8 · confirmed
+- **c60** לפי האגודה ההיסטורית של נאנטקט, ייצור נרות מחומר ראש של לוויתני זרע החל באמריקה בסביבות 1748.
+  - ציטוט: „The art of manufacturing candles from the headmatter of sperm whales began in America around 1748.“
+  - [Jewish Currents, A Candle-Making Monopoly, 1763](https://jewishcurrents.org/april-13-a-candle-making-monopoly-1763) · שורה 13 · confirmed
+- **c19** לפי Jewish Press, עד 1770 היה לופז לאיש העשיר ביותר בניופורט, והחזיק מזח ויותר מ-120 ספינות, בהן כשלושים ספינות אוקיינוס.
+  - ציטוט: „He owned a wharf and over 120 ships, including some thirty transoceanic vessels for European and West Indies trade, which he built, chartered, and outfitted“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 27 · confirmed
+- **c20** לפי האו, עד המהפכה האמריקנית היו ללופז בעלות מלאה או חלקית על יותר מ-30 כלי שיט.
+  - ציטוט: „As his trading activity thrived up to the American Revolution, he had full or part ownership of more than 30 sailing vessels of varying kinds.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 23 · confirmed
+- **c21** לפי JTA, נאמר שללופז היה לפחות חלק בבעלות על יותר מ-30 ספינות אוקיינוס ויותר מ-100 כלי שיט חופיים.
+  - ציטוט: „Lopez was said to have had at least partial ownership of over 30 transoceanic ships and more than 100 coastal vessels.“
+  - [JTA, The 18th-century Jewish merchant prince of Rhode Island, 2014](https://jta.org/jewniverse/2014/the-18th-century-jewish-merchant-prince-of-rhode-island) · שורה 4 · confirmed
+- **c34** לפי Jewish Press, בית המשפט העליון של רוד איילנד דחה את בקשת האזרחות של לופז במרץ 1762 בנימוק שהחוק נועד להגדיל את האוכלוסייה והמושבה כבר מלאה בתושבים.
+  - ציטוט: „However, his application was rejected by the Rhode Island Superior Court in March 1762 on the spurious basis that the Act was designed to increase the population of the colony“
+  - [Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023](https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15) · שורה 18 · confirmed
+- **c36** לפי My Jewish Learning, אין תיעוד רשמי לסיבות שבגללן דחה בית המשפט העליון של רוד איילנד את בקשת הנתינות של לופז ואליזר.
+  - ציטוט: „There is no official record of the reasons why the Rhode Island Superior Court turned down Aaron Lopez and Isaac Elizer’s naturalization application“
+  - [My Jewish Learning, Aaron Lopez's Struggle for Citizenship](https://myjewishlearning.com/?p=20308) · שורה 13 · confirmed
+- **c38** לפי האו, לופז הפך לאזרח ב-15 באוקטובר 1762 בסוונסי שבמסצ'וסטס.
+  - ציטוט: „On Oct. 15, 1762 he became a naturalized citizen in Swansea, Mass. He was the first Jew granted this certificate in that colony.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 16 · confirmed
+- **c39** לפי My Jewish Learning, באוקטובר 1762 הופיע לופז בישיבת בית משפט בטאונטון שבמסצ'וסטס עם תעודה מסגן המושל של רוד איילנד, ושם אושרה נתינותו.
+  - ציטוט: „Aaron Lopez appeared at a court session in Taunton, Massachusetts with a certificate from the deputy governor of Rhode Island“
+  - [My Jewish Learning, Aaron Lopez's Struggle for Citizenship](https://myjewishlearning.com/?p=20308) · שורה 20 · confirmed
+- **c44** לפי האו, כיבוש ניופורט בידי הבריטים ב-1776 אילץ את לופז ומשפחתו לעבור ללסטר.
+  - ציטוט: „The resulting British occupation of Newport in 1776 forced Lopez and his family to relocate to Leicester.“
+  - [New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant](https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/) · שורה 30 · confirmed
+- **c45** לפי ד"ר יצחק לוין, כשהבריטים כבשו את סוואנה ב-1778 פינה לופז את משפחתו ללסטר שבמסצ'וסטס, ושם הקים חנות קמעונאית וסחר צנוע בסחורות.
+  - ציטוט: „As the British took Savannah in 1778, Lopez evacuated his family to Leicester, Massachusetts, where he set up a retail shop and a modest commodities trade“
+  - [Jewish Press, Aaron Lopez, Colonial American Merchant Prince, 5.10.2005](https://jewishpress.com/sections/magazine/glimpses-ajh/aaron-lopez-colonial-american-merchant-prince/2005/10/05) · שורה 11 · confirmed
+- **c71** לפי האנציקלופדיה היהודית (Encyclopaedia Judaica), אהרן לופז (1731–1782) נולד בפורטוגל, והגיע ב-1752 לניופורט שברוד איילנד.
+  - ציטוט: „(1731–1782), American merchant-shipper. Born in Portugal, Lopez went in 1752 to Newport, Rhode Island“
+  - [Encyclopaedia Judaica, Lopez, Aaron (באתר encyclopedia.com)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron) · שורה 6 · confirmed
+
+## מקורות (11)
+
+- **src1** New England Historical Society, Aaron Lopez, Colonial Newport's Preeminent Merchant · press · https://newenglandhistoricalsociety.com/aaron-lopez-colonial-newports-preeminent-merchant/
+- **src2** Encyclopaedia Judaica, Lopez, Aaron (באתר encyclopedia.com) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron
+- **src3** Newport Historical Society, Aaron Lopez · organisation · https://newporthistory.org/aaron-lopez/
+- **src4** University of Miami, Sepharad, Aaron Lopez · reference · https://sepharad.miami.edu/character/57/
+- **src5** Jewish Press, Aaron Lopez, Colonial American Merchant Prince, 5.10.2005 · press · https://jewishpress.com/sections/magazine/glimpses-ajh/aaron-lopez-colonial-american-merchant-prince/2005/10/05
+- **src6** Jewish Press, Jacob Rivera, Aaron Lopez and Isaac Hart, 15.2.2023 · press · https://jewishpress.com/sections/features/features-on-jewish-world/jacob-rivera-aaron-lopez-and-isaac-hart-three-leading-jewish-merchants-in-colonial-america/2023/02/15
+- **src7** Leon Levine, Glimpses into American History: Aaron Lopez (PDF) · press · https://personal.stevens.edu/~llevine/lopez_a.pdf
+- **src8** My Jewish Learning, Aaron Lopez's Struggle for Citizenship · press · https://myjewishlearning.com/?p=20308
+- **src10** Jewish Currents, A Candle-Making Monopoly, 1763 · press · https://jewishcurrents.org/april-13-a-candle-making-monopoly-1763
+- **src11** Loeb Jewish Portraits, Aaron Lopez · reference · https://loebjewishportraits.com/biography/aaron-lopez/
+- **src12** JTA, The 18th-century Jewish merchant prince of Rhode Island, 2014 · press · https://jta.org/jewniverse/2014/the-18th-century-jewish-merchant-prince-of-rhode-island
+
+## תמונות (1)
+
+- **m1** דיוקן שמן של אישה וילד, ציור של גילברט סטיוארט; לפי שם הקובץ ב-Commons: גברת לופז ובנה יהושע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_-_Mrs._Aaron_Lopez_and_Her_Son_Joshua_-_48.146_-_Detroit_Institute_of_Arts.jpg · Wikimedia Commons · קרדיט: Gilbert Stuart · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m2** סרטון על אהרן לופז, יהודי ממשפחת אנוסים שנולד בליסבון ב-1731 והתיישב בניופורט. · https://www.youtube.com/watch?v=gtHf8tR2yQ0 · Meir yuda
+- **m3** סרט של אגודת ניופורט ההיסטורית על ניופורט הקולוניאלית, העיר שבה פעל לופז. · https://www.youtube.com/watch?v=YwnZTHatDbo · Newport Historical Society
+- **m4** דיון פאנל של מרכז פל על המסחר, הדת והתרבות בניופורט הקולוניאלית. · https://www.youtube.com/watch?v=jWDSdUi8wfg · The Pell Center
+- **m5** הרצאה של גלריית האמנות של ייל על חופש הדת והעבדות בניופורט הקולוניאלית. · https://www.youtube.com/watch?v=I4l4dWMaW_Y · Yale University Art Gallery
+
+## מחלוקות (8)
+
+- מתי עזבה המשפחה את פורטוגל, ולאן הגיעה?
+  - לפי My Jewish Learning, משפחת לופז עזבה את פורטוגל לניו יורק ב-1740 ‹c65›
+  - לפי ד"ר יצחק לוין, לופז הגיע לניופורט ב-13 באוקטובר 1752 ‹c66›
+- מתי החל באמריקה ייצור נרות מחומר ראש של לוויתן?
+  - לפי האגודה ההיסטורית של נאנטקט, הייצור החל בסביבות 1748 ‹c60›
+  - לפי Jewish Press, ריברה החל לרכוש חומר ראש לייצור נרות ב-1751 ‹c61›
+- כמה ספינות היו בבעלות לופז?
+  - לפי Jewish Press, יותר מ-120 ספינות, ובהן כשלושים ספינות אוקיינוס ‹c19›
+  - לפי האו, יותר מ-30 כלי שיט, בבעלות מלאה או חלקית ‹c20›
+  - לפי JTA, חלק בבעלות על יותר מ-30 ספינות אוקיינוס ועל יותר מ-100 כלי שיט חופיים ‹c21›
+- כמה עץ נתרם לקולג' של רוד איילנד?
+  - לפי האו, לופז תרם 5,000 רגל עץ ב-1764 ‹c62›
+  - לפי Jewish Press, ריברה ולופז תרמו יחד 10,000 רגל עץ ‹c63›
+- מדוע נדחתה בקשת האזרחות ברוד איילנד?
+  - לפי Jewish Press, בית המשפט העליון של רוד איילנד דחה את הבקשה במרץ 1762 בנימוק המופרך שהחוק נועד להגדיל את אוכלוסיית המושבה ושבה כבר די תושבים, אך הסיבה האמיתית הייתה אנטישמיות גלויה. ‹c34›
+  - לפי My Jewish Learning, אין תיעוד רשמי לסיבות שבגללן דחה בית המשפט העליון של רוד איילנד לראשונה את בקשת הנתינות של לופז ואליזר, אך בדיון החוזר במרץ 1762 נימק בית המשפט את הדחייה בכך שהמושבה כבר צפופה ובכך שלפי חוק משנת 1663 מי שאינו מצהיר על הדת הנוצרית אינו יכול להתקבל בה כבן חורין. ‹c36›
+- היכן הוענקה ללופז האזרחות במסצ'וסטס?
+  - לפי האו, בסוונסי, ב-15 באוקטובר 1762 ‹c38›
+  - לפי My Jewish Learning, בישיבת בית משפט בטאונטון באוקטובר 1762, שאליה הגיע עם תעודה מסגן המושל של רוד איילנד ‹c39›
+- לאן עבר לופז במלחמה, ומתי?
+  - לפי אגודת ניופורט ההיסטורית, הוא עבר לטאונטון שבמסצ'וסטס בתחילת 1776 ‹c43›
+  - לפי האו, כיבוש ניופורט בידי הבריטים ב-1776 אילץ אותו ואת משפחתו לעבור ללסטר ‹c44›
+  - לפי ד"ר יצחק לוין, בלסטר הקים לופז חנות קמעונאית וסחר צנוע בסחורות ‹c45›
+- איך טבע לופז?
+  - לפי האו, ב-28 במאי 1782 סטו סוסו ועגלתו אל תוך בריכת סקוט בסמית'פילד שברוד איילנד, כשהיה בדרכו חזרה לניופורט ‹c48›
+  - לפי JTA, הוא טבע בבריכה בזמן שהשקה את סוסו ‹c49›
+
+## מה לא נמצא
+
+- הדף אינו יודע כמה אנשים בדיוק עבדו במפעל הנרות. אגודת ניופורט ההיסטורית מדברת על מאות, אבל במספר הזה כלולים יחד עובדים, לקוחות וחברי הקהילה
+- הקהילה היהודית המשגשגת בניופורט שאליה הצטרף לופז מנתה כתריסר משפחות.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה נולד אהרן לופז? · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/lopez-aaron
+- המקור לא נפתח בהורדה: https://run.unl.pt/bitstream/10362/179956/1/Vieira_Merchant_Prince_AAM.docx.pdf
+- מחלוקת שנרשמה במחקר: הטענה ש'העסיק מאות בעיר' לא אומתה בחיפוש. בבדיקה נמצאו רק עדויות לבעלות על מפעלי נרות ולצי ספינות, בלי מספר מועסקים.
+- מחלוקת שנרשמה במחקר: New England Historical Society כותבת שמפעל 1756 נכשל כלכלית בשוק מדוכא. מקורות אחרים מדגישים את עושרו של לופז בשנות ה-70 של המאה ה-18.
+- מחלוקת שנרשמה במחקר: ג'ייקוב רודריגז ריברה מוזכר כמי שהכניס את ייצור נרות הספרמצטי למושבות, ולא לופז.
+- מחלוקת שנרשמה במחקר: שנת הלידה של לופז מופיעה כ-1731 או 1732.
+- מחלוקת שנרשמה במחקר: לופז עסק גם בסחר בעבדים. זו הסתייגות שכדאי לציין בכתיבה.

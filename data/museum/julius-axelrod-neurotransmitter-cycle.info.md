@@ -1,0 +1,323 @@
+# דף מידע: יוליוס אקסלרוד, בן לשכונה יהודית ענייה, גילה איך עצבים משביתים מוליכים וזכה בנובל
+
+`julius-axelrod-neurotransmitter-cycle` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c51** פרס נובל לפיזיולוגיה או לרפואה 1970 הוענק במשותף לברנרד כץ, אולף פון אוילר ויוליוס אקסלרוד על גילויים בנוגע למוליכים ההומורליים בקצות העצבים ומנגנון אגירתם, שחרורם והשבתתם.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1970 was awarded jointly to Sir Bernard Katz, Ulf von Euler and Julius Axelrod“
+  - [NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1970](https://www.nobelprize.org/prizes/medicine/1970/summary/) · שורה 13 · confirmed
+- **c2** אקסלרוד נולד וגדל בשכונה יהודית ענייה בלואר איסט סייד של מנהטן.
+  - ציטוט: „Axelrod was born and raised in a poor Jewish neighborhood on the Lower East Side of Manhattan.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 10 · confirmed
+- **c10** אחרי סיום הלימודים הוא הגיש מועמדות לכמה בתי ספר לרפואה ולא התקבל באף אחד, בין היתר בגלל מכסות יהודים.
+  - ציטוט: „eral medical schools but was not accepted by any, in part because of the widespread Jewish quotas of those days.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 10 · confirmed
+- **c12** עם סיום הלימודים ב-1933, בעיצומו של המשבר הכלכלי, הוא קיבל משרה במעבדה באוניברסיטת ניו יורק בשכר של 25 דולר בחודש.
+  - ציטוט: „Julie was lucky to obtain a position in a laboratory at New York University paying $25 a month.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 11 · confirmed
+- **c21** בתחילת 1946 פנה למעבדה של אקסלרוד מכון לחקר משכחי כאבים ותרופות הרגעה כדי להבין מדוע משככי כאבים שאינם אספירין גורמים למתהמוגלובינמיה.
+  - ציטוט: „approached by the Institute for the Study of Analgesic and Sedative Drugs to help determine why the major nonaspirin analgesics, acetanilide and phenacetin, caused methemoglobinemia.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 13 · confirmed
+- **c24** בתוך שבועות ספורים גילה שהתוצר המטבולי העיקרי של אצטאנילייד הוא N-אצטיל-פארא-אמינופנול.
+  - ציטוט: „Within a few weeks Julie discovered that the major metabolic product of acetanilide is N-acetyl-p-aminophenol.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 15 · confirmed
+- **c25** הוא הראה שלחומר זה יש פעילות משכחת כאבים והוא אינו גורם למתהמוגלובינמיה.
+  - ציטוט: „He showed that this substance has analgesic activity and does not cause methemoglobinemia.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 15 · confirmed
+- **c27** החומר, הידוע כאצטמינופן, שווק לאחר מכן על ידי חברת מקניל בשם טיילנול.
+  - ציטוט: „N-acetyl-p-aminophenol, better known as acetaminophen, was subsequently marketed by the McNeil Drug Company as Tylenol.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 16 · confirmed
+- **c45** על סמך הנתונים הניח אקסלרוד שספיגה לתוך העצבים הסימפתטיים היא שמשביתה את הנוראפינפרין.
+  - ציטוט: „Based on these data, Julie postulated that uptake into the sympathetic nerves accounted for inactivation of norepinephrine.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 32 · confirmed
+- **c47** הוא מצא גם שנוגדי דיכאון טריציקליים עיקריים מעכבים ספיגת נוראפינפרין בלב.
+  - ציטוט: „Julie also found that the major tricyclic antidepressants inhibited the uptake of norepinephrine into the heart.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 33 · confirmed
+- **c1** יוליוס אקסלרוד נולד ב-30 במאי 1912 בעיר ניו יורק.
+  - ציטוט: „Julius Axelrod was born on May 30th, 1912, in New York City.“
+  - [NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה](https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/) · שורה 1 · confirmed
+- **c61** לפי הערכה, אקסלרוד הדריך במהלך הקריירה כ-70 מדענים צעירים.
+  - ציטוט: „It has been estimated that during his career he mentored about 70 younger scientists.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 108 · confirmed
+- **c52** לפי אתר נובל, ב-1957 הראה אקסלרוד כיצד עודף נוראפינפרין משתחרר בתגובה לדחפים עצביים וחוזר למקום אגירתו.
+  - ציטוט: „in 1957 he showed how an excess of noradrenaline is released in response to nerve impulses and then returns to the place were it is stored after the signal is implemented.“
+  - [NobelPrize.org, Julius Axelrod – Facts](https://www.nobelprize.org/prizes/medicine/1970/axelrod/facts/) · שורה 9 · confirmed
+- **c4** אקסלרוד סיפר שנולד בבניין דירות (טנמנט) ברחוב איסט יוסטון במנהטן ב-1912.
+  - ציטוט: „I was born in 1912 in a tenement on East Houston Street in Manhattan.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 7 · confirmed
+- **c3** אביו היה עושה סלים שמכר לחנויות מכולת במנהטן התחתית מעגלה רתומה לסוס.
+  - ציטוט: „His father, a basket maker, sold to grocers in lower Manhattan from a horse and wagon.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 8 · confirmed
+- **c70** אקסלרוד סיפר שהחל לעבוד בגיל 13 כעושה סלים והיה טוב בכך.
+  - ציטוט: „I started working at 13 as a basketmaker, and I was pretty good at it.“
+  - [NIH History Office, ראיון בעל פה עם אקסלרוד, 1996](https://history.nih.gov/collections/oral-histories/axelrod-julius-1996-a/) · שורה 106 · confirmed
+- **c7** אקסלרוד סיפר שהחינוך האמיתי שלו בא מספריית הפארק על שם המילטון פיש שליד ביתו.
+  - ציטוט: „My real education was obtained at the Hamilton Fish Park Library, a block from my home.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 7 · confirmed
+- **c8** אקסלרוד החל ללמוד באוניברסיטת ניו יורק, נגמר לו הכסף והוא עבר ב-1930 לקולג' העירוני של ניו יורק, שהיה ללא שכר לימוד.
+  - ציטוט: „Julie began college at New York University but ran out of money and transferred in 1930 to the City College of New York, which was tuition-free.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 9 · confirmed
+- **c11** אקסלרוד אמר לכתב ב-1970 שהיה קשה ליהודים להתקבל בימים ההם ללימודי רפואה.
+  - ציטוט: „It was hard in those days for Jews to get into medical school.“
+  - [U.S. National Library of Medicine, Profiles in Science, Julius Axelrod – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/hh/feature/biographical-overview) · שורה 7 · confirmed
+- **c13** ב-1935 עבר למעבדה לשיפור היגיינה תעשייתית, יחידה ללא כוונת רווח של משרד הבריאות של ניו יורק שבדקה תוספי ויטמינים.
+  - ציטוט: „he obtained a position in the Laboratory of Industrial Hygiene, a nonprofit unit set up by the New York Health Department to evaluate vitamin supplements.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 11 · confirmed
+- **c14** לפי מילון הביוגרפיה המדעית, בשנה שבה סיים את לימודיו (1933) איבד את הראייה בעינו השמאלית בתאונת מעבדה.
+  - ציטוט: „In the same year, he lost sight in his left eye in a laboratory accident.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 11 · confirmed
+- **c15** לפי הסקירה של הספרייה הלאומית לרפואה, את עינו השמאלית איבד בתאונת מעבדה בתקופה שבה עבד במחלקת הבריאות (1935–1946).
+  - ציטוט: „During this period, he lost his left eye in a laboratory accident.“
+  - [U.S. National Library of Medicine, Profiles in Science, Julius Axelrod – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/hh/feature/biographical-overview) · שורה 8 · confirmed
+- **c16** אקסלרוד סיפר שקיבל תואר שני בכימיה מאוניברסיטת ניו יורק ב-1942 בלימודי ערב.
+  - ציטוט: „I received an M.S. degree in chemistry at New York University in 1942 by taking courses at night.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 9 · confirmed
+- **c18** אקסלרוד נישא לסאלי טאוב ב-1938 ולהם שני ילדים.
+  - ציטוט: „Julius Axelrod married Sally Taub in 1938; they have two children.“
+  - [NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה](https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/) · שורה 7 · confirmed
+- **c20** באוטוביוגרפיה כתב שבניו פול ואלפרד נולדו ב-1946 וב-1949.
+  - ציטוט: „We had two sons, Paul and Alfred, born in 1946 and 1949.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 9 · confirmed
+- **c22** בפגישתם הראשונה בפברואר 1946 שוחחו אקסלרוד וברודי שעות על דרכים לפתור את הבעיה.
+  - ציטוט: „In their first meeting in February 1946, Julie and Brodie spoke for several hours about strategies to solve the problem“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 13 · confirmed
+- **c23** אקסלרוד פיתח בדיקה פשוטה, רגישה וייחודית לאנילין בשתן ובפלזמה.
+  - ציטוט: „Julie developed a simple, sensitive, and specific assay for aniline in urine and plasma.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 13 · confirmed
+- **c28** לפי מילון הביוגרפיה המדעית, אצטמינופן (טיילנול) הפך לאחד ממשככי הכאבים הנמכרים ביותר בהיסטוריה.
+  - ציטוט: „acetaminophen (marketed as Tylenol) became, and remained in the early 2000s, one of the best-selling pain relievers in history.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 16 · confirmed
+- **c26** לא ברודי ולא אקסלרוד קיבלו תמלוגים, כי לאיש מהם לא עלה בדעת לרשום פטנט על התגלית.
+  - ציטוט: „Neither Brodie nor Axelrod received any royalties, as it never occurred to either of the two to patent their discovery.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 16 · confirmed
+- **c29** ברודי הביא את אקסלרוד איתו ל-NIH יחד עם אנשי צוות מוכשרים נוספים ממעבדת גולדווטר.
+  - ציטוט: „Brodie brought Julie with him to the NIH along with a number of talented Goldwater staff“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 18 · confirmed
+- **c71** אקסלרוד סיפר שבשלב מסוים נמאס לו לעבוד בצוות גדול ואושר לו לעבוד באופן עצמאי.
+  - ציטוט: „After a while, I became dissatisfied with working with a large team and was allowed to work independently.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 15 · confirmed
+- **c72** אקסלרוד תיאר שכאשר ניתן אמפטמין לארנבים הוא נעלם ללא עקבות, מה שהניע אותו לחפש אנזימים.
+  - ציטוט: „When amphetamine was given to rabbits, it disappeared without a trace.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 17 · confirmed
+- **c30** בתחילת 1953 הדגים אקסלרוד שאמפטמין מתפרק בהומוגנט כבד רק אם מוסיפים גורמי עזר כמו NAD, NADP ו-ATP.
+  - ציטוט: „in early 1953 was able to demonstrate that in liver homogenates, amphetamine could be degraded but only if cofactors such as NAD, NADP, and ATP were added.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 19 · confirmed
+- **c31** אף שהיה רשמית טכנאי בלבד, פרסם את המאמרים על האנזימים כמחבר יחיד.
+  - ציטוט: „Though nominally only a technician, Julie was able to publish these papers as sole author.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 19 · confirmed
+- **c32** אקסלרוד העריך שגילוי האנזימים המיקרוזומליים הוא בין העבודות הטובות ביותר שעשה.
+  - ציטוט: „In retrospect, the discovery of the microsomal enzymes is among the best work I did.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 21 · confirmed
+- **c36** ידידיו עודדו אותו ללמוד לתואר מתקדם, אך הצורך לפרנס אישה ושני בנים צעירים נראה כמונע זאת.
+  - ציטוט: „His friends urged him to go to graduate school, but the logistics of supporting a wife and two young sons seemed to preclude further educational endeavors.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 21 · confirmed
+- **c33** ב-1955, בגיל 42, קיבל אקסלרוד תואר דוקטור.
+  - ציטוט: „In 1955, at 42 years old, he received his Ph.D.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 21 · confirmed
+- **c37** אוורטס הציע לאקסלרוד לעמוד בראש מדור הפרמקולוגיה, שבתחילה כלל רק אותו.
+  - ציטוט: „Evarts offered Julie the opportunity to head the Section on Pharmacology, which initially consisted only of Julie himself.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 22 · confirmed
+- **c38** אקסלרוד תהה אם יוכל למצוא אנזים שמבצע את תהליך המתילציה שנצפה בתוצר VMA.
+  - ציטוט: „Julie wondered whether he might be able to find an enzyme that carries out this process.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 24 · confirmed
+- **c39** כשהשיג דגימה של SAM, הניסוי עבד מצוין.
+  - ציטוט: „When he finally obtained a sample of SAM, it worked like a dream.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 24 · confirmed
+- **c40** אקסלרוד קרא לאנזים קטכול-O-מתילטרנספראז (COMT) משום שהוא מסוגל להוסיף קבוצות מתיל לכל הקטכולים.
+  - ציטוט: „Julie dubbed the enzyme catechol-O-methyltransferase (COMT), because it was clearly capable of adding methyl groups to all catechols, not just catecholamines.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 25 · confirmed
+- **c41** מדידות VMA בשתן הפכו לשיטה הסטנדרטית לאבחון פאוכרומוציטומה, גידולי יותרת כליה הגורמים ליתר לחץ דם.
+  - ציטוט: „VMA measurements in the urine became the standard method for diagnosing pheochromocytomas, epinephrine-secreting adrenal tumors that cause hypertension.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 27 · confirmed
+- **c42** לפי סניידר, הוסק שפירוק אנזימטי של נוראפינפרין על ידי COMT או MAO ישמש מנגנון ההשבתה, אך עיכוב האנזימים לא סיים את השפעת ההזרקה.
+  - ציטוט: „Enzymatic degradation of norepinephrine by COMT or monoamine oxidase was assumed to serve as the inactivating mechanism, but inhibiting these enzymes did not terminate the effects of injected epinephrine or norepinephrine.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 30 · confirmed
+- **c44** ניסוי מכריע נערך עם המדען האורח ג'ורג' הרטינג, שפגע בעצבים הסימפתטיים של חתול והדגים אובדן הצטברות נוראפינפרין בצד הפגוע.
+  - ציטוט: „who lesioned the sympathetic nerves by unilaterally removing the superior cervical ganglion of a cat and observed a loss of norepinephrine accumulation“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 32 · confirmed
+- **c46** אקסלרוד גילה שקוקאין, אמפטמין ואמינים סימפתומימטיים אחרים חוסמים את תהליך הספיגה.
+  - ציטוט: „Julie soon explored actions of drugs and discovered that cocaine, amphetamine, and other sympathomimetic amines blocked this uptake process.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 33 · confirmed
+- **c48** עיכוב ספיגת אמינים נותר המנגנון המקובל לפעולת נוגדי דיכאון טריציקליים.
+  - ציטוט: „To this day, inhibition of amine uptake remains the accepted mechanism of action of tricyclic antidepressants“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 33 · confirmed
+- **c43** מנגנון ההשבתה של מוליכים עצביים בספיגה חוזרת נחשב כיום לדרך השכיחה ביותר לסיום העברה סינפטית.
+  - ציטוט: „This mechanism for neurotransmitter inactivation is now regarded as the most frequent means for terminating synaptic transmission.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 30 · confirmed
+- **c50** אקסלרוד זיהה את האנזים שיוצר מלטונין, בבלוטת האצטרובל.
+  - ציטוט: „Julie identified the methylating enzyme that generates melatonin.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 35 · confirmed
+- **c56** בנאום הנשף של הנובל אמר אקסלרוד שעבודתם, אף שהיא בסיסית, מסבירה מחלות כמו דיכאון נפשי.
+  - ציטוט: „I think we can easily demonstrate that although our work is of a fundamental nature, it also gives us insight in explaining such illnesses as mental depression“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 103 · confirmed
+- **c57** לפי אנציקלופדיה.קום, לאחר הפרס אקסלרוד הקפיד לציין את תרומת פון אוילר לעבודה המוקדמת שהובילה להכרה בהם.
+  - ציטוט: „After he was honored, Axelrod made a point of crediting von Euler for initiating the early work that eventually led to their recognition by the Nobel committee.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 104 · confirmed
+- **c53** בין הכבוד שזכה בו: פרס קרן גיירדנר ב-1967 ודוקטורט כבוד מאוניברסיטת שיקגו ב-1966.
+  - ציטוט: „Honorary Sc.D., University of Chicago, 1966; The Gairdner Foundation Award, 1967; National Institutes of Health Lecture, 1967“
+  - [NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה](https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/) · שורה 3 · confirmed
+- **c54** הוא נבחר לאקדמיה הלאומית למדעים של ארה"ב ב-1971 ולחבר זר בחברה המלכותית של לונדון ב-1979.
+  - ציטוט: „National Academy of Sciences USA (1971) Foreign Member of the Royal Society of London (1979)“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 5 · confirmed
+- **c62** סניידר תיאר את אקסלרוד כמנחה אידיאלי שלימד בדרך של חיזוק חיובי הדרגתי.
+  - ציטוט: „Julie was an ideal mentor, teaching by gradations of positive reinforcement.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 40 · confirmed
+- **c63** לפי סניידר, אקסלרוד הגיע למעבדה בשמונה ורבע בבוקר ובשמונה וחצי כבר דגר סדרת מבחנות.
+  - ציטוט: „Each day he arrived in the laboratory at 8:15 a.m. and by 8:30 was incubating a set of test tubes.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 42 · confirmed
+- **c69** אקסלרוד סיפר שמעולם לא היו לו רגשות דתיים אמיתיים.
+  - ציטוט: „But I never had any real religious feelings.“
+  - [NIH History Office, ראיון בעל פה עם אקסלרוד, 1996](https://history.nih.gov/collections/oral-histories/axelrod-julius-1996-a/) · שורה 164 · confirmed
+- **c5** לפי אנציקלופדיה.קום, אקסלרוד הזדהה עם התרבות היהודית והצטרף למאבקים בינלאומיים נגד אנטישמיות.
+  - ציטוט: „he identified with Jewish culture and joined several international fights against anti-Semitism.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 38 · confirmed
+- **c6** אקסלרוד נאבק פוליטית גם למען ישראל.
+  - ציטוט: „Axelrod also fought political battles on behalf of Israel.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 39 · confirmed
+- **c58** אקסלרוד התנגד בהצהרות פומביות לניסיונות ממשלתיים למקד את מימון המחקר הביו-רפואי בפרויקטים גדולים כמו מציאת תרופה לסרטן.
+  - ציטוט: „Axelrod repeatedly made and joined public statements against governmental attempts to target biomedical research funding to specific large-scale projects, such as finding a cure for cancer.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 37 · confirmed
+- **c64** ב-1984, בגיל 72, פרש רשמית מ-NIMH.
+  - ציטוט: „In 1984, at the age of 72, he formally retired from the NIMH.“
+  - [U.S. National Library of Medicine, Profiles in Science, Julius Axelrod – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/hh/feature/biographical-overview) · שורה 12 · confirmed
+- **c65** ב-1993 הוזרקה לאקסלרוד צורה סינתטית של נוראדרנלין כדי להעלות את לחץ דמו לפני ניתוח מעקפים, תגלית שהוא עצמו תרם לה.
+  - ציטוט: „However, the physicians injected a synthetic form of noradrenaline to stimulate the contractions of his heart and raise his blood pressure to an acceptable level.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 109 · confirmed
+- **c68** לפי סניידר, אקסלרוד התמוטט ומת מהתקף לב.
+  - ציטוט: „He had evidently arisen from bed and collapsed of a heart attack.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 6 · confirmed
+- **c59** לפי מילון הביוגרפיה המדעית, העבודה על אמינים סימפתומימטיים הובילה למחלוקת על מחברות בין אקסלרוד לברודי.
+  - ציטוט: „The work on sympathomimetic amines gave rise to an authorship dispute between Axelrod and Brodie“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 25 · confirmed
+- **c60** ההשערה של אקסלרוד על סבילות לסמים נרקוטיים עוררה תגובה ביקורתית ניכרת, ברובה שלילית.
+  - ציטוט: „This hypothesis stimulated considerable critical reaction, mostly negative.“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · שורה 23 · confirmed
+- **c17** לפי הביוגרפיה של פרס נובל, התואר השני התקבל ב-1941 והדוקטורט ב-1955.
+  - ציטוט: „M. A. in 1941 at New York University, and Ph. D. in 1955 from the George Washington University.“
+  - [NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה](https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/) · שורה 1 · confirmed
+- **c19** אקסלרוד סיפר בראיון שאחד מילדיו נולד ב-1945 והשני ב-1949.
+  - ציטוט: „One was born in 1945, and the other was born in 1949.“
+  - [NIH History Office, ראיון בעל פה עם אקסלרוד, 1996](https://history.nih.gov/collections/oral-histories/axelrod-julius-1996-a/) · שורה 65 · confirmed
+- **c34** לפי סניידר, אקסלרוד שוחח עם פול ק. סמית', ראש הפרמקולוגיה באוניברסיטת ג'ורג' וושינגטון, בעניין הדוקטורט.
+  - ציטוט: „Finally, Julie spoke with Paul K. Smith, chair of pharmacology at George Washington University“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · שורה 21 · confirmed
+- **c35** לפי הספרייה הלאומית לרפואה, המנחה שלו בדוקטורט היה ג'ורג' מנדל, שאיפשר לו להגיש עבודה מה-NIH כבסיס לדיסרטציה.
+  - ציטוט: „where his advisor, George Mandel, permitted him to submit some of his recent NIH laboratory work as the basis of his doctoral dissertation.“
+  - [U.S. National Library of Medicine, Profiles in Science, Julius Axelrod – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/hh/feature/biographical-overview) · שורה 10 · confirmed
+- **c67** לפי מילון הביוגרפיה המדעית, אקסלרוד מת בביתו ברוקוויל, מרילנד.
+  - ציטוט: „Axelrod reportedly died in his sleep at his home in Rockville, Maryland.“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · שורה 110 · confirmed
+- **c73** המחקר הניח את היסוד לתרופות כמו פרוזק, שמעכבות באופן סלקטיבי ספיגה חוזרת של סרוטונין.
+  - ציטוט: „work by blocking the reuptake process that Axelrod identified“
+  - [MIT Technology Review: Father of Prozac Nation](https://www.technologyreview.com/2005/05/01/274475/father-of-prozac-nation/) · שורה 3 · confirmed
+- **c74** ב-1992 קיבל את פרס ראלף ג'ראר במדעי המוח.
+  - ציטוט: „1992: Julius Axelrod, PhD“
+  - [Society for Neuroscience: Ralph W. Gerard Prize in Neuroscience](https://www.sfn.org/careers/awards/outstanding-career-and-research-achievements-awards/ralph-w-gerard-prize) · שורה 240 · confirmed
+- **c75** הוא מת ב-29 בדצמבר 2004.
+  - ציטוט: „died on December 29, 2004, at his home in Rockville, Md.“
+  - [The Scientist: Julius Axelrod dies](https://www.the-scientist.com/julius-axelrod-dies-49190) · שורה 5 · confirmed
+- **c-aud-20261127-1** ב-1961 פרסמו אקסלרוד והרטינג שנוראפינפרין שנקלט בעצבים הסימפתטיים משתחרר מהם כשמגרים את העצבים האלה.
+  - ציטוט: „was released when these nerves were stimulated (Hertting and Axelrod, 1961)“
+  - [Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod](https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי מילון הביוגרפיה המדעית, מת מהתקף לב בביתו ברוקוויל, מרילנד.
+  - ציטוט: „until he died of a heart attack in his home in Rockville, Maryland, in 2004“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** סניידר, בזיכרונות הביוגרפיים של האקדמיה הלאומית למדעים: לכאורה היה רק טכנאי
+  - ציטוט: „Though nominally only a technician“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** הביוגרפיה באתר פרס נובל: בשנים 1950–1953 היה כימאי במכון הלאומי ללב, וב-1953 נעשה כימאי בכיר
+  - ציטוט: „1950-1953, Chemist, National Heart Institute, NIH, where he became Senior Chemist in 1953“
+  - [NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה](https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-1993 הזריקו לו צורה סינתטית של נוראדרנלין כדי להעלות את לחץ הדם שלו לפני ניתוח מעקפים.
+  - ציטוט: „the physicians injected a synthetic form of noradrenaline to stimulate the contractions of his heart“
+  - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1970 · official · https://www.nobelprize.org/prizes/medicine/1970/summary/
+- **src2** Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography) · reference · https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod
+- **src3** National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005 · reference · https://www.nationalacademies.org/read/11522/chapter/5
+- **src4** NobelPrize.org, Julius Axelrod – Biographical, אוטוביוגרפיה · official · https://www.nobelprize.org/prizes/medicine/1970/axelrod/biographical/
+- **src5** NobelPrize.org, Julius Axelrod – Facts · official · https://www.nobelprize.org/prizes/medicine/1970/axelrod/facts/
+- **src6** Society for Neuroscience, The History of Neuroscience in Autobiography, Vol. 1, Julius Axelrod · book · https://www.brainfacts.org/-/media/SfN/Documents/TheHistoryofNeuroscience/Volume-1/c2.pdf
+- **src7** NIH History Office, ראיון בעל פה עם אקסלרוד, 1996 · official · https://history.nih.gov/collections/oral-histories/axelrod-julius-1996-a/
+- **src8** U.S. National Library of Medicine, Profiles in Science, Julius Axelrod – Biographical Overview · official · https://profiles.nlm.nih.gov/spotlight/hh/feature/biographical-overview
+- **src11** MIT Technology Review: Father of Prozac Nation · press · https://www.technologyreview.com/2005/05/01/274475/father-of-prozac-nation/
+- **src12** Society for Neuroscience: Ralph W. Gerard Prize in Neuroscience · organisation · https://www.sfn.org/careers/awards/outstanding-career-and-research-achievements-awards/ralph-w-gerard-prize
+- **src13** The Scientist: Julius Axelrod dies · press · https://www.the-scientist.com/julius-axelrod-dies-49190
+
+## תמונות (14)
+
+- **m2** צילום עיתונות משנת 1970: אקסלרוד במעבדה מחזיק פיפטה לצד מכשור זכוכית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Axelrod_1970.jpg · Wikimedia Commons · קרדיט: Unknown (Associated Press) · רישיון: Public domain
+- **m5** אקסלרוד צוחק ליד מיקרופונים במפגש עם העיתונאים לאחר הזכייה בפרס נובל; לצדו גבר נוסף מדבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Axelrod_4.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m6** אקסלרוד בחלוק מעבדה מחייך ליד כלי זכוכית של מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Julius_Axelrod.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m7** אקסלרוד כותב בגיר על לוח נוסחאות כימיות של מולקולות, ובהן סימון פחמן 14.
+  - מקור: https://commons.wikimedia.org/wiki/File:Axelrod.jpg · Wikimedia Commons · קרדיט: National Institutes of Health · רישיון: Public domain
+- **m8** דיוקן ישן של אקסלרוד צוחק, בז'קט פסים ובמשקפיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Axelrod01.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m9** אקסלרוד משוחח עם קארל קורי בכנס יובל של חתני נובל ברפואה ב-1975.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Julius_Axelrod%2C_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670g.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m10** אקסלרוד יושב בשורת הכיסאות לצד ג'ון אקלס בכנס יובל של חתני נובל ברפואה ב-1975.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_In_der_Sitzreihe-_Julius_Axelrod%2C_Sir_John_C._Eccles_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103666b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m11** אקסלרוד בשיחה בין זוכי נובל בכנס יובל ב-1975; לפי התיעוד נוכחים גם הנס קרבס, סברו אוצ'ואה וקארל קורי.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Sir_Hans_A._Krebs%2C_Julius_Axelrod%2C_Severa_Ochoa%2C_rechts-_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m12** אקסלרוד מחייך ומברך אדם לבן שיער בכנס היובל ב-1975; לפי התיעוד מדובר בקארל קורי.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Julius_Axelrod%2C_Carl_F._Cori_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670f.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m13** אקסלרוד בשיחה עם קארל קורי, שעל דש הז'קט שלו תווית שם, בכנס יובל ב-1975.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin-_Carl_F._Cori%2C_Julius_Axelrod_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103670d.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m14** אקסלרוד יושב ליד שולחן ומדבר בארוחת בוקר בווארית במסגרת כנס היובל ב-1975.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin%3B_Bayrisches_Fr%C3%BChst%C3%BCck-_Julius_Axelrod_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103687.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m20** חתני נובל ואורחים בכנס היובל ב-1975; אקסלרוד בין הנוכחים, והגרף סונג'ה ברנדוט מגישה חיפושית.
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin%3B_Maik%C3%A4ferrede-_Gr%C3%A4fin_Sonja_Bernadotte_%C3%BCbergibt_Maik%C3%A4fer_an_Alfred_D._Hershey%2C_dahinter_Sir_John_C._Eccles%2C_Gerald_Ed_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103708r.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m21** מימין לשמאל: ג'ורג' הרטינג, אירווינג קופין, ריטה קופין ויוליוס אקסלרוד, בצילום מסביבות 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Irving_Kopin_%281929-2017%29_%2836564312746%29.jpg · Wikimedia Commons · קרדיט: NIH History Office from Bethesda · רישיון: Public domain
+- **m22** תרשים של מסלולי דופמין וסרוטונין במוח, מאת המכון הלאומי לחקר הסמים (NIDA).
+  - מקור: https://commons.wikimedia.org/wiki/File:Brain_Pathways_DA_5HT.jpg · Wikimedia Commons · קרדיט: National Institutes of Health (NIH) · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m15** ראיון ארכיוני של החברה למדעי המוח עם יוליוס אקסלרוד, הביוכימאי שזכה בפרס נובל, בסדרה 'היסטוריה של מדעי המוח'. · https://www.youtube.com/watch?v=UxYTGMiSvq0 · Society for Neuroscience
+- **m16** פרופיל של הספרייה הלאומית לרפואה על אקסלרוד, שחלק את פרס נובל לפיזיולוגיה או לרפואה ב-1970. · https://www.youtube.com/watch?v=fbUva3BX_KI · National Library of Medicine
+- **m17** קטע מתוך הסדרה 'A Tale of Two Genes' על גילוי הספיגה החוזרת של מוליכים עצביים ועל פרס נובל. · https://www.youtube.com/watch?v=FHbdykwW6u4 · A Tale of Two Genes
+- **m18** קטע מהסדרה 'A Tale of Two Genes' על עבודתו של אקסלרוד במעבדה, בין צעירים מוכשרים. · https://www.youtube.com/watch?v=rgsBjFEsRFw · A Tale of Two Genes
+- **m19** קטע מהסדרה 'A Tale of Two Genes' על הרקע של אקסלרוד, שגדל בעוני. · https://www.youtube.com/watch?v=XPpYDLgtV_k · A Tale of Two Genes
+
+## מחלוקות (5)
+
+- באיזו שנה קיבל תואר שני?
+  - אקסלרוד סיפר באוטוביוגרפיה: ב-1942 ‹c16›
+  - לפי הביוגרפיה באתר פרס נובל: ב-1941 ‹c17›
+- באילו שנים נולדו בניו?
+  - בראיון מ-1996 סיפר: אחד ב-1945 והשני ב-1949 ‹c19›
+  - באוטוביוגרפיה כתב: ב-1946 וב-1949 ‹c20›
+- מתי איבד את עינו השמאלית?
+  - לפי מילון הביוגרפיה המדעית: ב-1933, בשנה שבה סיים את לימודיו ‹c14›
+  - לפי הספרייה הלאומית לרפואה: בתקופה שבה עבד במחלקת הבריאות, 1935–1946 ‹c15›
+- מי היה המנחה שלו בדוקטורט?
+  - לפי סניידר: אקסלרוד שוחח על הדוקטורט עם פול ק. סמית', ראש הפרמקולוגיה באוניברסיטת ג'ורג' וושינגטון ‹c34›
+  - לפי הספרייה הלאומית לרפואה: המנחה היה ג'ורג' מנדל, שאיפשר לו להגיש עבודה מה-NIH כבסיס לדיסרטציה ‹c35›
+- מה היה מעמדו של אקסלרוד ב-NIH כשגילה את האנזימים המיקרוזומליים?
+  - סניידר, בזיכרונות הביוגרפיים של האקדמיה הלאומית למדעים: לכאורה היה רק טכנאי ‹c-aud-20261127-3›
+  - הביוגרפיה באתר פרס נובל: בשנים 1950–1953 היה כימאי במכון הלאומי ללב, וב-1953 נעשה כימאי בכיר ‹c-aud-20261127-4›
+
+## מה לא נמצא
+
+- לפי מילון הביוגרפיה המדעית, העבודה על אמינים סימפתומימטיים הובילה למחלוקת על מחברות בין אקסלרוד לברודי, ואקסלרוד עזב את המעבדה של ברודי.
+- לפי השערתו של אקסלרוד, אינטראקציה מתמשכת של סמים נרקוטיים עם האנזימים שמבצעים בהם N-דה-מתילציה ועם הקולטנים שלהם משביתה אותם, וכך מתפתחת ירידה בתגובה לסמים בשל חוסר זמינות של אתרי קולטן; ההשערה עוררה תגובה ביקורתית ניכרת, ברובה שלילית.
+- אוורטס הציע לאקסלרוד לעמוד בראש מדור הפרמקולוגיה במעבדה למדע קליני של המכון הלאומי לבריאות הנפש (NIMH), מדור שבתחילה כלל רק אותו.
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.thecatecholaminesociety.org/PDF/Remembrances-By-JT-Coyle-in-Molecular-Psychiat
+- המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20090131001605/http:/nihrecord.od.nih.gov/newsl
+- מחלוקת שנרשמה במחקר: אקסלרוד היה אמריקאי יהודי ולא ישראלי. ההכללה באתר נשענת על היותו יהודי (נולד להורים מהגרים יהודים מגליציה הפולנית, ידע יידיש, חילוני וזיהה את עצמו עם התרבות היהודית).
+- מחלוקת שנרשמה במחקר: תאריך הלידה: רוב המקורות (כולל NIH) מציינים 30.5.1912, ואילו אחד מדפי ה-NLM מציין 20.5.1912.
+- מחלוקת שנרשמה במחקר: הפרס חולק עם ברנרד קאץ ואולף פון אוילר. הגילוי של נוראדרנלין כמוליך עצבי היה של פון אוילר, ואקסלרוד הוסיף את מנגנון הספיגה החוזרת ואת האנזימים המפרקים.
+- מחלוקת שנרשמה במחקר: אקסלרוד כמעט לא עבד על SSRI עצמם. הקשר לתרופות כמו פרוזאק הוא עקיף, דרך עבודתם של תלמידיו וחוקרים אחרים שהמשיכו את רעיון הספיגה החוזרת.

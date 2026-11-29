@@ -1,0 +1,283 @@
+# דף מידע: משלחת רפואית ישראלית לנפגעי רעידת האדמה בפרו
+
+`israeli-medics-peru-earthquake` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (54)
+
+- **c4** המשלחת יוזמה על ידי FIRST, ארגון הגג של צוותי החירום הישראליים.
+  - ציטוט: „The mission was initiated by FIRST (Fast Israel Rescue and Search Team“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 44 · confirmed
+- **c5** המשלחת יוזמה גם על ידי IsraAID, הפורום הישראלי לסיוע הומניטרי בינלאומי.
+  - ציטוט: „an umbrella organization for Israeli emergency responder teams) and IsraAID (Israel Forum for International Humanitarian Aid)“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 44 · confirmed
+- **c31** הרעידה הגיעה בשיאה לעוצמה של 8 בסולם ריכטר, והמוקד שלה היה כ-150 ק"מ מלימה.
+  - ציטוט: „הרעידה הגיעה בשיאה לעוצמה של 8 בסולם ריכטר, והמוקד שלה היה כ-150 קילומטרים מבירת פרו לימה“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 5 · confirmed
+- **c36** הרעידה פגעה בפרו ב-15 באוגוסט בשעה 18:40 והורגשה גם בלימה, שם חיה רוב הקהילה היהודית.
+  - ציטוט: „The quake, which struck at 6:40 p.m. on Aug. 15, shook buildings in Lima, where most of Peru’s Jewish community lives“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 9 · confirmed
+- **c28** בפיסקו, שבה כ-130 אלף תושבים, הפגיעה הייתה הקשה ביותר.
+  - ציטוט: „העיר פיסקו, שבה כ-130 אלף תושבים, ספגה את הפגיעה הקשה ביותר“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 4 · confirmed
+- **c1** שישה אנשי צוות רפואי ישראלים עמדו להמריא ביום שני בלילה לפיסקו שבפרו כדי לסייע לנפגעי רעידת האדמה.
+  - ציטוט: „Six Israeli medical personnel will take off for Pisco, Peru, Monday night, in order to help victims of the earthquake“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 42 · confirmed
+- **c7** המשלחת כללה שלושה רופאים ושלוש אחיות, והם עמדו להיפגש בקצרה בלימה עם נציגי הקהילה היהודית בפרו.
+  - ציטוט: „The delegation, comprised of three doctors and three nurses, will meet briefly with representatives of the Peruvian Jewish community in Lima“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 45 · confirmed
+- **c8** לאחר מכן עמדה המשלחת לנסוע לפיסקו, אחת הערים שנפגעו הכי קשה ברעידה.
+  - ציטוט: „before heading to Pisco, one of cities hardest hit by the earthquake“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 45 · confirmed
+- **c9** ד"ר גלר הוא מנתח אורתופד המתנדב ביחידות חילוץ באזור הגליל, וזו משימת ההתנדבות הראשונה שלו מחוץ לישראל.
+  - ציטוט: „For Dr. Geller, an orthopedic surgeon who volunteers with rescue units in the Galilee area, this is the first volunteer mission outside of Israel.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 46 · confirmed
+- **c12** גלר אמר שבאסונות כאלה רוב הפציעות הן שברים ופגיעות בעצמות או באיברים, ושמכיוון שרופאים רבים באזור אינם מספיקים, המשלחת תטפל בכל מי שזקוק לסיוע רפואי.
+  - ציטוט: „most of the injuries are broken and crushed bones or limbs, but since many of the doctors in the area are not adequate, we will treat anyone who needs medical assistance“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 48 · confirmed
+- **c14** שגרירות ישראל בלימה העבירה לרשויות בפרו שני טון ציוד רפואי שנתרם על ידי משרד החוץ, כולל אנטיביוטיקה, משככי כאבים, תרופות לווריד ותחבושות.
+  - ציטוט: „the Israeli embassy in Lima transferred to Peruvian authorities two tons of medical equipment“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 52 · confirmed
+- **c44** עד ה-19 באוגוסט הגיעו לקהילה היהודית בלימה בין שלושה לארבעה טון של ציוד סיוע.
+  - ציטוט: „By Aug. 19, between three and four tons of supplies had arrived“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 15 · confirmed
+- **c6** המשלחת נתמכה על ידי בני ברית ועל ידי הסניף הישראלי של הוועד היהודי האמריקאי.
+  - ציטוט: „It was sponsored by Bnei Brith and the Israeli branch of the American Jewish Committee.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 44 · confirmed
+- **c17** משרד החוץ בירושלים אמר ביום ראשון ש-20,000 דולר נשלחו לשגרירות ישראל בלימה לרכישת אספקת חירום לנפגעים.
+  - ציטוט: „$20,000 had been sent to the Israeli Embassy in Lima in order to buy emergency provisions for victims“
+  - [JTA, Israel helps Peru, 19.8.2007](https://jta.org/2007/08/19/default/israel-helps-peru) · שורה 3 · confirmed
+- **c38** העיירה פיסקו כמעט נהרסה לחלוטין, ובניינים רבים בעיירות איקה וצ'ינצ'ה הושטחו.
+  - ציטוט: „it virtually destroyed the town of Pisco and leveled many buildings in the towns of Ica and Chincha“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 10 · confirmed
+- **c39** רוב הבתים שקרסו היו בתים ישנים מלבני אדובה מצופות טיח.
+  - ציטוט: „Most of the houses that collapsed were older dwellings made of plaster-covered adobe bricks.“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 11 · confirmed
+- **c29** ראש העירייה חואן מנדוסה מסר ש-70% מבתי העיר נהרסו.
+  - ציטוט: „ראש העירייה חואן מנדוסה מסר, כי 70% מבתי העיר נהרסו“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 4 · confirmed
+- **c30** לדברי ראש העירייה, קווי התקשורת וזרם המים נותקו.
+  - ציטוט: „70% מבתי העיר נהרסו וכי נותקו קווי התקשורת וזרם המים“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 4 · confirmed
+- **c27** מאות מהמתים עדיין היו מוטלים ברחובות או קבורים תחת ההריסות, ובתי החולים קרסו תחת עומס הפצועים.
+  - ציטוט: „מאות מהמתים עדיין מוטלים ברחובות או קבורים תחת ההריסות, ובתי החולים כורעים תחת עומס הפצועים“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 4 · confirmed
+- **c22** עשרות ניצולים רעבים בזזו שוק מרכזי בפיסקו, והמשבר ההומניטרי החריף.
+  - ציטוט: „עשרות ניצולים רעבים בזזו אמש שוק מרכזי בעיר פיסקו שנפגעה קשות ברעש האדמה השבוע“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 2 · confirmed
+- **c23** רבים מתושבי האזור נמלטו בשיירות של משאיות ואוטובוסים.
+  - ציטוט: „רבים מתושבי האזור נמלטים בשיירות של משאיות ואוטובוסים“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 2 · confirmed
+- **c25** 700 אסירים הצליחו להימלט מבית הכלא המקומי בזמן הרעידה והמשטרה התקשתה לאתרם.
+  - ציטוט: „בחסות רעידת האדמה הצליחו 700 אסירים להימלט מבית הכלא המקומי והמשטרה מתקשה לאתרם“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 3 · confirmed
+- **c32** האו"ם והאיחוד האירופי הודיעו שיתנו סיוע בסך מיליון דולר.
+  - ציטוט: „האו"ם והאיחוד האירופי הודיעו כי יתנו סיוע בסך מיליון דולר“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 7 · confirmed
+- **c50** רופאים ללא גבולות תכננו לשלוח מטוס מטען מבוגוטה עם חמישה טון ציוד רפואי ולא רפואי.
+  - ציטוט: „A cargo charter is scheduled to leave Saturday, August 18, from Bogota, Colombia, with five tons of medical and non-medical supplies“
+  - [Doctors Without Borders (MSF), 2007](https://www.doctorswithoutborders.org/latest/earthquake-peru-msf-sends-emergency-relief-supplies) · שורה 6 · confirmed
+- **c20** פרו היא יעד פופולרי למטיילים ישראלים, אך לא היה ידוע על ישראלים בין ההרוגים.
+  - ציטוט: „Peru is a popular destination for Israeli trekkers, but none were known to be among the hundreds of people killed“
+  - [JTA, Israel helps Peru, 19.8.2007](https://jta.org/2007/08/19/default/israel-helps-peru) · שורה 5 · confirmed
+- **c34** משרד החוץ הצליח ליצור קשר עם כל המטיילים הישראלים בפרו.
+  - ציטוט: „משרד החוץ הצליח היום בצהריים ליצור קשר עם כל המטיילים“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 8 · confirmed
+- **c42** דוברת שגרירות ישראל בלימה אמרה שלא ידוע על אזרחים ישראלים שנהרגו או נפצעו באסון.
+  - ציטוט: „a spokeswoman for the Israeli Embassy in Lima said no Israeli citizens were known to have been killed or injured in the disaster“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 13 · confirmed
+- **c35** לפי קול ישראל, כספי הסיוע ישמשו לרכישת אוהלים ושמיכות לנפגעים.
+  - ציטוט: „בקול ישראל דווח, כי הכסף ישמש לרכישת אוהלים ושמיכות לנפגעים“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 8 · confirmed
+- **c18** נשיא המדינה שמעון פרס הורה לדיפלומטים לשאול את הפרואנים איזה סיוע נוסף ישראל יכולה להציע.
+  - ציטוט: „President Shimon Peres instructed diplomats to ask the Peruvians what further help could be offered by Israel“
+  - [JTA, Israel helps Peru, 19.8.2007](https://jta.org/2007/08/19/default/israel-helps-peru) · שורה 4 · confirmed
+- **c21** נשיא המדינה שמעון פרס הטיל על מזכירו הצבאי לבדוק עם צה"ל דרכים לסייע לפרו.
+  - ציטוט: „נשיא המדינה שמעון פרס הטיל על מזכירו הצבאי לבדוק עם צה"ל את הדרכים לסייע לפרו“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 2 · confirmed
+- **c19** לפי JTA, ישראל ארגנה בעבר גשרי אוויר גדולים של סיוע וצוותי חיפוש וחילוץ לאזורי אסון בחו"ל.
+  - ציטוט: „which has organized major aid airlifts and search-and-rescue teams for foreign disaster zones in the past“
+  - [JTA, Israel helps Peru, 19.8.2007](https://jta.org/2007/08/19/default/israel-helps-peru) · שורה 4 · confirmed
+- **c15** הציוד הובא במטוס צבאי למרכז הלוגיסטי לחירום בפיסקו.
+  - ציטוט: „The supplies were flown in by military plane to the emergency logistics center in Pisco.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 53 · confirmed
+- **c41** פקידי השגרירות הישראלית הודיעו שישראל תספק גם סיוע במזון ובדיור.
+  - ציטוט: „Embassy officials announced that the Israeli government would provide food and housing assistance as well“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 13 · confirmed
+- **c16** ווליד מנסור, שגריר ישראל בפרו, הגיע לפיסקו כדי לבדוק את התקדמות מאמצי החילוץ והסיוע.
+  - ציטוט: „Walid Manzur, the Israeli ambassador to Peru, arrived in the city in order to check on the progress of the rescue and aid efforts.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 53 · confirmed
+- **c33** שגריר ישראל בלימה, ווליד מנסור, אמר שזו הרעידה הרביעית שהוא חווה ושהיא הייתה חזקה בהרבה מהאחרות.
+  - ציטוט: „זו היתה רעידת האדמה הרביעית שאני חווה, אבל היא היתה הרבה יותר חזקה מכל השאר“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 7 · confirmed
+- **c13** ארן להרמן, ראש הוועד היהודי האמריקאי בישראל, אמר שסיוע למדינות ולאנשים שנפגעו מאסון הוא חובה יהודית וציונית.
+  - ציטוט: „Eran Lerman, head of the AJC in Israel, stated that helping disaster-struck nations and people is a Jewish and Zionist duty.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 51 · confirmed
+- **c3** ד"ר איליה גלר, חבר המשלחת, אמר שלנסוע למדינה אחרת שעברה אסון כדי לעזור לאנשים היא משימה מיוחדת ומאתגרת.
+  - ציטוט: „To go to another country, which has undergone a disaster, in order to help people is a special and challenging mission“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 43 · confirmed
+- **c11** גלר אמר שהמשלחת תקבל רכב שישמש בסיס אספקה ויסתובב כדי לעזור לכל מי שזקוק לסיוע.
+  - ציטוט: „We'll get a vehicle that will serve as a supply base and will drive around help anyone who needs aid.“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 48 · confirmed
+- **c47** כמעט כל 3,000 היהודים בפרו חיים בלימה.
+  - ציטוט: „Nearly all of Peru’s 3,000 Jews live in Lima.“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 16 · confirmed
+- **c43** לפי ג'ון גלייזר, נשיא האגודה היהודית של פרו, התגובה הקהילתית כוללת סיוע חירום וסיוע לשיקום ארוך טווח.
+  - ציטוט: „The collection is part of a two-pronged response to the disaster, according to John Gleiser, president of the Jewish Association of Peru.“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 7 · confirmed
+- **c45** מארגני הסיוע בקהילה היהודית בפרו רכשו בכספי תרומות אלפי שמיכות ויותר מ-200 מכושים ואת'ים.
+  - ציטוט: „Organizers of the relief effort have used cash donations to purchase several thousand blankets, more than 200 picks and shovels“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 17 · confirmed
+- **c46** המארגנים החליטו להעביר את הסיוע דרך קריטאס, ארגון הסיוע ההומניטרי של הכנסייה הקתולית.
+  - ציטוט: „They decided to channel the assistance through Caritas, the Catholic Church’s humanitarian aid organization“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 18 · confirmed
+- **c2** לפי הדיווח, הרעידה פקדה את פרו ביום חמישי שעבר והותירה מעל 500 הרוגים ואלפי חסרי בית.
+  - ציטוט: „the earthquake that shook the country last Thursday, leaving over 500 dead and thousands homeless“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · שורה 42 · confirmed
+- **c26** ראש שירותי הכבאות מסר שבאסון נהרגו לפחות 510 בני אדם ו-1,600 נוספים נפצעו.
+  - ציטוט: „ראש שירותי הכבאות מסר, כי באסון נהרגו לפחות 510 בני אדם וכי 1,600נוספים נפצעו“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 4 · confirmed
+- **c37** לפי הדיווח, הרעידה הרגה לפחות 500 איש, פצעה יותר מ-1,500 והותירה עשרות אלפים חסרי בית.
+  - ציטוט: „killing at least 500 people, injuring more than 1,500 and leaving tens of thousands homeless“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 6 · confirmed
+- **c48** לפי מקורות מקומיים שצוטטו על ידי רופאים ללא גבולות, נהרגו יותר מ-500 איש ו-1,000 נפצעו.
+  - ציטוט: „According to local sources, more than 500 people were killed and 1,000 were injured.“
+  - [Doctors Without Borders (MSF), 2007](https://www.doctorswithoutborders.org/latest/earthquake-peru-msf-sends-emergency-relief-supplies) · שורה 5 · confirmed
+- **c24** לפי הדיווח, כ-80 אלף איש איבדו בני משפחה או נותרו חסרי בית בעקבות האסון.
+  - ציטוט: „כ-80 אלף אנשים איבדו את בני משפחתם או נותרו חסרי בית בעקבות האסון“
+  - [וואלה! חדשות, 2007](https://news.walla.co.il/item/1155341) · שורה 3 · confirmed
+- **c40** לפי Jewish Journal, ממשלת ישראל תרמה חצי טון תרופות וציוד רפואי למאמץ הסיוע.
+  - ציטוט: „the Israeli government donated half a ton of medicines and medical supplies as part of the relief effort“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · שורה 13 · confirmed
+- **c49** לפי רופאים ללא גבולות, הערים שנפגעו הכי קשה הן צ'ינצ'ה, פיסקו ואיקה, כ-200 ק"מ מדרום ללימה.
+  - ציטוט: „The most affected cities are Chincha, Pisco, and Ica, located around 200 km south of the capital, Lima.“
+  - [Doctors Without Borders (MSF), 2007](https://www.doctorswithoutborders.org/latest/earthquake-peru-msf-sends-emergency-relief-supplies) · שורה 5 · confirmed
+- **c-aud-20261127-1** לפי מפקד 2007 חיו בפיסקו כ-55 אלף תושבים, והפגיעה בה הייתה הקשה ביותר.
+  - ציטוט: „54,997“
+  - [City Population (INEI 2007 census data), Pisco district, Ica, Peru](https://www.citypopulation.de/en/peru/ica/admin/pisco/110501__pisco/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** היא הגיעה בשיאה למגניטודה של 8.
+  - ציטוט: „a magnitude 8.0 earthquake shook the southern coast of this Andean country“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** רעידת אדמה במגניטודה של 8 פגעה בפרו ב-15 באוגוסט, והעיר פיסקו נפגעה בה הכי קשה.
+  - ציטוט: „a magnitude 8.0 earthquake shook the southern coast of this Andean country“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ב-2007 חיו כמעט כל 3,000 היהודים בפרו בלימה.
+  - ציטוט: „Nearly all of Peru’s 3,000 Jews live in Lima.“
+  - [Jewish Journal, 2007](https://jewishjournal.com/news/worldwide/15282/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ד"ר איליה גלר היה אז מנתח אורתופד שהתנדב ביחידות חילוץ באזור הגליל.
+  - ציטוט: „an orthopedic surgeon who volunteers with rescue units in the Galilee area“
+  - [ynetnews, Israeli mission to aid Peru, אוגוסט 2007](https://www.ynetnews.com/article/3439964) · audit 2026-11-27 · confirmed
+
+## מקורות (6)
+
+- **src1** ynetnews, Israeli mission to aid Peru, אוגוסט 2007 · press · https://www.ynetnews.com/article/3439964
+- **src2** וואלה! חדשות, 2007 · press · https://news.walla.co.il/item/1155341
+- **src3** Jewish Journal, 2007 · press · https://jewishjournal.com/news/worldwide/15282/
+- **src4** JTA, Israel helps Peru, 19.8.2007 · press · https://jta.org/2007/08/19/default/israel-helps-peru
+- **src5** Doctors Without Borders (MSF), 2007 · organisation · https://www.doctorswithoutborders.org/latest/earthquake-peru-msf-sends-emergency-relief-supplies
+- **src9001** City Population (INEI 2007 census data), Pisco district, Ica, Peru · reference · https://www.citypopulation.de/en/peru/ica/admin/pisco/110501__pisco/
+
+## תמונות (26)
+
+- **m1** מפה של עוצמת הרעידה לאורך חופה המרכזי של פרו, עם סימון מוקד הרעידה וערי האזור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Shakemap_2007_Pisco_Earthquake.jpg · Wikimedia Commons · קרדיט: USGS · רישיון: Public domain
+- **m2** רכבים צבאיים נוסעים ברחוב מאובק בפיסקו, לצד ערימות הריסות של בתים שקרסו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pisco_after_the_2007_quake.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m3** בניין תחנת המשטרה בפיסקו אחרי הרעידה, עם קירות פגועים וערימת הריסות לידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pisco_after_the_earthquake.jpg · Wikimedia Commons · קרדיט: Leon Petrosyan · רישיון: CC BY-SA 3.0
+- **m4** אנשים עומדים ליד בתים הרוסים ושברי לבנים בכביש בין איקה ללימה, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:40_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m5** חייל אמריקאי הולך ברחוב בפיסקו, ומאחוריו הריסות ומחפר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Soldier_in_Pisco_after_Earthquake.jpg · Wikimedia Commons · קרדיט: soldiersmediacenter · רישיון: Public domain
+- **m6** מבט אווירי על פיסקו, ובו בניינים רבים. לפי תיאור הקובץ, כ-80% מהבתים נהרסו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aerial_view_of_Pisco.jpg · Wikimedia Commons · קרדיט: August 21st, 2006 · רישיון: Public domain
+- **m12** הריסות בית ברחוב בכביש הפאן-אמריקאי בין איקה ללימה, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:33_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m13** ערימות לבנים ושרידי קירות לצד בתים שנותרו עומדים, בכביש בין איקה ללימה, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:34_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m14** גשר בטון על הכביש הפאן-אמריקאי עם סדק בעמוד תמיכה, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:35_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m15** גבעה מכוסה הריסות של בתי לבנים, כשבוע אחרי הרעידה בכביש בין איקה ללימה.
+  - מקור: https://commons.wikimedia.org/wiki/File:36_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m16** שלט ישן ומכונית מכוסת אבק ליד בניין שקירותיו נסדקו, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:37_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m17** גגון תחנת דלק עם קורות במבוק, שנפגע בעקבות הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:39_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m18** שלט פרסומת ושלט הונדה מעל תחנה שקרסה, וערימות לבנים סביבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:41_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m19** כנסייה בעלת כיפה שקירותיה נפגעו, בין בתים והריסות, כשבוע אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:42_-_Tremblement_de_terre_-_Ao%C3%BBt_2007.JPG · Wikimedia Commons · קרדיט: Martin St-Amant (S23678) · רישיון: CC BY-SA 3.0
+- **m20** חיילים אמריקאים ואנשים נוספים פורקים ארגזי סיוע ממטוס בלימה, אחרי הרעידה (סיוע אמריקאי, לא ישראלי).
+  - מקור: https://commons.wikimedia.org/wiki/File:Aid_after_earthquake_in_Peru.jpg · Wikimedia Commons · קרדיט: August 21st, 2006 · רישיון: Public domain
+- **m21** סמלת בחיל האוויר האמריקאי מסבירה מרשם לאם עם תינוק בפיסקו, 18 באוגוסט 2007 (צוות אמריקאי, לא ישראלי).
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070818-A-6769V-001.jpg · Wikimedia Commons · קרדיט: Spc. Grant Vaught, U.S. Army · רישיון: Public domain
+- **m22** אנשי צוות אוויר אמריקאים ועובדי סיוע פרואנים פורקים שמיכות ממטוס C-130 בפיסקו, 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070818-F-1644L-125.jpg · Wikimedia Commons · קרדיט: Tech. Sgt. Jeremy Lock, U.S. Air Force · רישיון: Public domain
+- **m23** קצין אמריקאי וחייל פרואני נושאים חבילת שמיכות ממטוס C-130 בפיסקו, 19 באוגוסט 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070819-F-9616R-432.jpg · Wikimedia Commons · קרדיט: Staff Sgt. Richard Rose, U.S. Air Force · רישיון: Public domain
+- **m25** רופא טיסה אמריקאי בודק ילדה בפיסקו, 20 באוגוסט 2007 (רופא אמריקאי, לא ישראלי).
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070820-F-1644L-080.jpg · Wikimedia Commons · קרדיט: Tech. Sgt. Jeremy Lock, U.S. Air Force · רישיון: Public domain
+- **m26** אח מוסמך אמריקאי מאזין ללבו של ילד בוכה בפיסקו, 20 באוגוסט 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070820-F-5736E-003.jpg · Wikimedia Commons · קרדיט: Senior Airman Shaun Emery, U.S. Air Force · רישיון: Public domain
+- **m27** רופא אמריקאי מקשיב למטופל בפיסקו, 21 באוגוסט 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_070821-F-5736E-007.jpg · Wikimedia Commons · קרדיט: Senior Airman Shaun Emery, U.S. Air Force · רישיון: Public domain
+- **m28** אנשי חיל האוויר האמריקאי מעמיסים ציוד רפואי על מטוס C-130 בבסיס בהונדורס, 17 באוגוסט 2007, בדרך לפרו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_070817-F-5542C-003.jpg · Wikimedia Commons · קרדיט: Tech. Sgt. Sonny Cohrs · רישיון: Public domain
+- **m29** מתנדבים מקבוצת חילוץ ואיתור ספרדית עם כלב חילוץ ברחוב בפרו, אחרי רעידת האדמה של 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:PERU_Imagen39.jpg · Wikimedia Commons · קרדיט: Asociación IAE España · רישיון: CC BY 3.0
+- **m30** מפת USGS של רעידת האדמה בפרו ב-15 באוגוסט 2007, עם מוקד הרעידה ופעילות סיסמית באזור.
+  - מקור: https://commons.wikimedia.org/wiki/File:2007_Peru_earthquake.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m31** מפת עוצמות הרעידה של USGS לחוף מרכז פרו, 15 באוגוסט 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Peru_Quake_Aug_15-2007.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m33** שרידי המזח הישן של פיסקו, שנותרו ממנו הריסות אחרי הרעידה של 15 באוגוסט 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Antiguo_Muelle_de_Pisco.jpg · Wikimedia Commons · קרדיט: ACris97 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m7** דיווח של AP מ-16 באוגוסט 2007: מעל 500 הרוגים ברעידת האדמה בפרו. · https://www.youtube.com/watch?v=qi4eFeouB0E · AP Archive
+- **m8** דיווח של AP מ-22 באוגוסט 2007 מפיסקו: נשיא פרו מגיע לעיר, והסיוע וההרס בה. · https://www.youtube.com/watch?v=vsZdK9SpNP4 · AP Archive
+- **m9** דיווח של AP מ-17 באוגוסט 2007: פצועים מוטסים ומגיעים לבית חולים אחרי הרעידה. · https://www.youtube.com/watch?v=x3ubFhlShpg · AP Archive
+- **m10** דיווח של אל-ג'זירה אנגלית: ילדים שאיבדו את בתיהם ברעידה בפרו, בהם ג'סי בן ה-10. · https://www.youtube.com/watch?v=d7NYByqVlBw · Al Jazeera English
+- **m11** סרט הסבר על רעידת האדמה בפיסקו שבפרו ב-2007, בעוצמה של 8.0. · https://www.youtube.com/watch?v=zXhNzO_1jH8 · XploringEarth
+
+## מחלוקות (5)
+
+- כמה בני אדם נהרגו ברעידה?
+  - ynetnews: מעל 500 הרוגים ‹c2›
+  - ראש שירותי הכבאות, לפי וואלה!: לפחות 510 הרוגים ‹c26›
+  - Jewish Journal: לפחות 500 הרוגים ‹c37›
+  - מקורות מקומיים שצוטטו על ידי רופאים ללא גבולות: יותר מ-500 הרוגים ‹c48›
+- כמה בני אדם נפצעו?
+  - ראש שירותי הכבאות, לפי וואלה!: 1,600 פצועים ‹c26›
+  - Jewish Journal: יותר מ-1,500 פצועים ‹c37›
+  - מקורות מקומיים שצוטטו על ידי רופאים ללא גבולות: 1,000 פצועים ‹c48›
+- כמה אנשים נותרו בלי בית?
+  - ynetnews: אלפי חסרי בית ‹c2›
+  - וואלה!: כ-80 אלף איש איבדו בני משפחה או נותרו חסרי בית ‹c24›
+  - Jewish Journal: עשרות אלפים חסרי בית ‹c37›
+- כמה ציוד רפואי תרמה ישראל?
+  - ynetnews: השגרירות העבירה שני טון ציוד רפואי שתרם משרד החוץ ‹c14›
+  - Jewish Journal: ממשלת ישראל תרמה חצי טון תרופות וציוד רפואי ‹c40›
+- כמה רחוק מלימה היה האזור שנפגע?
+  - וואלה!: מוקד הרעידה היה כ-150 ק"מ מלימה ‹c31›
+  - רופאים ללא גבולות: הערים שנפגעו הכי קשה נמצאות כ-200 ק"מ מדרום ללימה ‹c49›
+
+## מה לא נמצא
+
+- הדיווחים מתארים את המשלחת לפני שיצאה; לא ידוע מה עשתה בפיסקו בפועל ובכמה אנשים טיפלה
+- לא ידוע אם הבדיקה שהורה עליה הנשיא פרס הובילה לסיוע נוסף מישראל או מצה"ל
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 5 sources used
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.dailyalert.org/rss/Mainissues.php?id=4029
+- המקור לא נפתח בהורדה: https://reliefweb.int/report/peru/paho-special-report-peru-earthquake-update-16-aug-2007
+- המקור לא נפתח בהורדה: https://www.army.mil/article/4483/medical_personnel_treat_hundreds_of_quake_victims_in_per
+- מחלוקת שנרשמה במחקר: מקורות שונים נותנים עוצמה של 7.0 או 8.0 לרעידה של 15.8.2007
+- מחלוקת שנרשמה במחקר: הערכות מספר ההרוגים שונות (כ-510 בדיווח אחד)
+- מחלוקת שנרשמה במחקר: מספר המטופלים (כ-400 ב-48 השעות הראשונות) מגיע ממקור יחיד ויש לבדוק אותו
+- מחלוקת שנרשמה במחקר: בחיפוש הראשון בעברית לא נמצא אישור ישיר למשלחת בוואלה, אך ynet מאשר אותה
+- מחלוקת שנרשמה במחקר: כתובת JPost שהוחזרה נושאת כותרת של כתבה אחרת, ויש לוודא שהיא מכילה את הדיווח על פרו
+- מחלוקת שנרשמה במחקר: ציוד רפואי של שני טון נשלח בנפרד מהמשלחת, בידי השגרירות ובמטוס צבאי, ואין לייחסו לשישה הרופאים והאחים

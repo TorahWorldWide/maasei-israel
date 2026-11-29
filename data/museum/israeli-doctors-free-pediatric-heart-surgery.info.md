@@ -1,0 +1,406 @@
+# דף מידע: Save a Child's Heart: רופאים ישראלים מנתחים בחינם לבבות של ילדים מכל העולם
+
+`israeli-doctors-free-pediatric-heart-surgery` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (82)
+
+- **c7** מקורות הארגון נעוצים בד"ר עמרם "עמי" כהן, מנתח לב אמריקאי-ישראלי בבית החולים וולפסון בחולון.
+  - ציטוט: „an American-Israeli cardiac surgeon at Wolfson Medical Center in Holon, south of Tel Aviv“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 13 · confirmed
+- **c1** הארגון Save a Child's Heart מציל ילדים חולי לב קשים במדינות שבהן הגישה לטיפול לבבי לילדים מוגבלת או אינה קיימת.
+  - ציטוט: „saves the lives of critically ill children suffering from heart disease in countries where access to pediatric heart care is limited or nonexistent“
+  - [Save a Child's Heart, אתר רשמי](https://saveachildsheart.org/) · שורה 11 · confirmed
+- **c8** קרדיולוג אתיופי, ד"ר בלאי אבגזה, פנה אל כהן בבקשת עזרה לשני ילדים שנזקקו בדחיפות לניתוח לב.
+  - ציטוט: „Cohen was approached by an Ethiopian cardiologist, Dr. Belay Abegaze, seeking help for two children who urgently needed heart surgery.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 14 · confirmed
+- **c9** כהן גייס כ-10,000 דולר כדי לסייע לילד הראשון, ומכאן החל לבנות יוזמה הומניטרית בין-לאומית.
+  - ציטוט: „Raising approximately $10,000 to help the first child, Cohen began building what would become an international humanitarian initiative.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 15 · confirmed
+- **c15** בשלושת העשורים האחרונים טיפל הארגון ביותר מ-9,000 ילדים מ-75 מדינות.
+  - ציטוט: „In the past three decades, the organization has treated more than 9,000 children from a total of 75 countries“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 21 · confirmed
+- **c3** הארגון נוסד ב-1995 ומעניק טיפול מציל חיים חינם לילדים עם מחלות לב מולדות וראומטיות, בלי קשר ללאום, לדת, למין או למצב כלכלי.
+  - ציטוט: „Founded in 1995, SACH provides free, lifesaving treatment to children with congenital and rheumatic heart disease, regardless of their nationality, religion, gender or financial circumstances“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 10 · confirmed
+- **c14** לפי וורטון, הארגון נוסד ב-1995 על ידי המנתח עמי כהן, שמת ב-2001.
+  - ציטוט: „Founded in 1995 by cardiac surgeon Amran (Ami) Cohen, who died in 2001“
+  - [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/) · שורה 3 · confirmed
+- **c2** לפי אתר הארגון, רבים מהילדים מגיעים ממקומות שבהם טיפול לבבי לילדים מוגבל או אינו זמין, והם מקבלים טיפול ללא תשלום.
+  - ציטוט: „Many come from places where pediatric heart care is limited or unavailable. These children receive care free of charge.“
+  - [Save a Child's Heart, אתר רשמי](https://saveachildsheart.org/) · שורה 13 · confirmed
+- **c35** לפי ג'רוזלם פוסט, כל המטופלים מטופלים ללא עלות.
+  - ציטוט: „All patients are treated free of cost.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 36 · confirmed
+- **c5** הארגון קיבל ב-2018 את פרס האו"ם לאוכלוסייה והיה הארגון הישראלי הראשון שזכה בו.
+  - ציטוט: „including the United Nations Population Award in 2018, becoming the first Israeli organization to receive the honor“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 9 · confirmed
+- **c77** לפי ג'רוזלם פוסט, כ-1.35 מיליון תינוקות נולדים מדי שנה בעולם עם מום לב מולד.
+  - ציטוט: „About 1.35 million babies are born with congenital heart disease each year globally, or one in every 100 births.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 134 · confirmed
+- **c78** לפי ג'רוזלם פוסט, 90 אחוז מהתינוקות האלה חיים באזורים שבהם הטיפול הרפואי אינו יכול לפתור את הבעיה.
+  - ציטוט: „90 percent of these babies live in regions where medical care cannot fix the problem“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 137 · confirmed
+- **c71** לפי ynetnews, ארבעה ילדים מקוסובו, גאנה, זנזיבר ואתיופיה, בגילי עשרה חודשים עד 16, הגיעו לניתוחים בוולפסון.
+  - ציטוט: „Israeli doctors at Wolfson Medical Center will perform the surgeries on the children, aged ten months to 16 years.“
+  - [Ynetnews, Israeli NGO provides life-saving heart treatment to 4 foreign children](https://ynetnews.com/health_science/article/bkd2kqro5) · שורה 52 · confirmed
+- **c72** לפי ynetnews, הניתוח אינו זמין בארצות הילדים ולכן הם הוטסו לישראל.
+  - ציטוט: „However, this surgery is unavailable in their homelands and so they were flown all the way to Israel to receive the gift of a mended heart.“
+  - [Ynetnews, Israeli NGO provides life-saving heart treatment to 4 foreign children](https://ynetnews.com/health_science/article/bkd2kqro5) · שורה 51 · confirmed
+- **c6** ד"ר עמי כהן, מייסד הארגון, תואר כמנתח לב יהודי-אמריקאי.
+  - ציטוט: „the late Dr. Ami Cohen, a Jewish-American heart surgeon, founded Save a Child's Heart three decades ago“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 64 · confirmed
+- **c63** לפי ג'רוזלם פוסט, כהן עלה לישראל ב-1992 ולאחר ארבע שנים חבר ביקש ממנו לנתח ילד אתיופי עם מום לב.
+  - ציטוט: „Four years later, a friend in Ethiopia asked if he could do surgery on a small child with a heart defect.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 78 · confirmed
+- **c64** לפי ג'רוזלם פוסט, כהן הביא לישראל שלושה ילדים אתיופים לניתוחי לב.
+  - ציטוט: „In an act of hesed, Cohen brought three Ethiopian children to Israel for remedial heart surgery“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 79 · confirmed
+- **c65** לפי פרופ' שכנר, כהן הקים את הארגון יחד אתו ועם מנהל בית החולים ד"ר משה משיח.
+  - ציטוט: „Soon, Ami co-founded the organization Save a Child’s Heart (SACH) with me and hospital director Dr. Moshe Mashiach.“
+  - [Jerusalem Post, 50 Most Influential Jews](https://www.jpost.com/50-most-influential-jews/article-717762) · שורה 17 · confirmed
+- **c66** פרופ' אריה שכנר נולד בפולין, ברח לרוסיה בשואה ועלה לישראל ב-1949.
+  - ציטוט: „Schachner was born in Poland and escaped to Russia with his family during the Holocaust. They made aliyah in 1949“
+  - [Jerusalem Post, 50 Most Influential Jews](https://www.jpost.com/50-most-influential-jews/article-717762) · שורה 24 · confirmed
+- **c39** עלות הטיפול בכל ילד, כולל טיסות ואשפוז, היא 15,000 דולר ונישאת על ידי הארגון.
+  - ציטוט: „The cost of treating each child, borne by SACH, is $15,000, including flights and hospital stays.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 84 · confirmed
+- **c40** לפי JNS, הטיפול בילד אחד עולה כ-15,000 דולר, כולל טיפול רפואי, נסיעות ואירוח.
+  - ציטוט: „Treating one child can cost approximately $15,000, including medical care, travel and accommodation.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 26 · confirmed
+- **c41** לפי ג'רוזלם פוסט, ניתוח דומה בארה"ב עולה בממוצע 93,000 דולר.
+  - ציטוט: „Similar pediatric surgery in the US costs an average of $93,000, according to a medical journal report“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 86 · confirmed
+- **c42** לפי ג'רוזלם פוסט, מנתחי הלב הישראליים בצוות מתנדבים.
+  - ציטוט: „Israeli medical team members, cardiac surgeons, volunteer their services.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 85 · confirmed
+- **c74** לפי JNS, מנתחים ואנשי צוות רפואי רבים תורמים את זמנם לארגון.
+  - ציטוט: „the surgeons and medical staff, many of whom donate their time“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 32 · confirmed
+- **c10** לפי JNS, כהן סידר שהילדים ישהו בדירה בנתניה עם אחיות, כי בית החולים לא יכול היה לארח מטופלים ומשפחות.
+  - ציטוט: „He then arranged for the children to stay in an apartment in Netanya with nurses caring for them, because the hospital could not accommodate patients and families.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 14 · confirmed
+- **c11** לפי ג'רוזלם פוסט, בראשית דרכו של הארגון התאוששו ילדים מהניתוח בדירתו של כהן עצמו במשך כמה חודשים.
+  - ציטוט: „In its early days, children recuperating from surgery were housed for several months in Cohen's own apartment, while they underwent post-operative care.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 81 · confirmed
+- **c36** לפי ג'רוזלם פוסט, המטופלים מגיעים לישראל עם בני משפחה ושוהים בבית הילדים של הארגון כל זמן ההחלמה.
+  - ציטוט: „Patients are flown to Israel accompanied by family members, and they remain at the Save a Child's Heart children's home for all the time needed for recovery.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 39 · confirmed
+- **c37** בית הילדים בחולון מארח 30 ילדים ואמהותיהם בתקופת ההחלמה של שלושה חודשים, ומומן על ידי קרן Legacy Heritage.
+  - ציטוט: „Today a Children's House exists in Holon that houses 30 children and their mothers during their three-month post-operative period.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 82 · confirmed
+- **c38** לפי אתר הארגון, בית הילדים Legacy Heritage בחולון נפתח עם 60 מיטות.
+  - ציטוט: „Save a Child's Heart opens the Legacy Heritage Children's Home in Holon, expanding our capacity to house more mothers and children with 60 beds.“
+  - [Save a Child's Heart, 30 שנה](https://saveachildsheart.org/30th) · שורה 30 · confirmed
+- **c75** לפי פישר, הממשלה תומכת בארגון במידה מסוימת, ומשרדי הפנים והחוץ מסייעים באישורי כניסה.
+  - ציטוט: „The Interior Ministry helps approve entry documents for Palestinians, as does the Foreign Ministry for African and Asian citizens.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 126 · confirmed
+- **c59** לפי הארגון, האיחוד האירופי מימן את תוכנית Heart of the Matter ביותר מ-3 מיליון דולר ב-15 השנים האחרונות.
+  - ציטוט: „For the past 15 years, the EU has generously funded our Heart of the Matter Program with more than $3,000,000“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 66 · confirmed
+- **c67** לפי פישר, כהן הבין שהצלת ילדים בלבד היא טיפה בים, ולכן הוסיף מרכיב הכשרה של אנשי רפואה בישראל.
+  - ציטוט: „Ami understood early on that even if we saved as many children as possible, it would be a drop in the ocean.“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 71 · confirmed
+- **c22** הארגון מכשיר צוותים רפואיים ממדינות שותפות בוולפסון בכל היבטי הטיפול הלבבי בילדים, והם חוזרים לארצותיהם לסייע לילדים.
+  - ציטוט: „SACH trains medical personnel from partner sites around the world at the Wolfson Medical Center in Israel in all facets of pediatric cardiac care“
+  - [Save a Child's Heart, Our Impact](https://saveachildsheart.org/our-impact) · שורה 57 · confirmed
+- **c23** לפי פישר, עד כה הוכשרו במסגרת התוכנית יותר ממאה רופאים ואחיות מחוץ לישראל.
+  - ציטוט: „until now more than 100 doctors and nurses from outside Israel have been trained under the SACH program“
+  - [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/) · שורה 18 · confirmed
+- **c24** המטרה העליונה של הארגון היא ליצור מרכזי מומחיות רפואית במדינות מתפתחות, כדי שילדים יטופלו בקהילותיהם.
+  - ציטוט: „The ultimate goal of SACH is to create centers of medical competence in developing countries so that children can be treated independently in their own communities.“
+  - [Save a Child's Heart, 30 שנה](https://saveachildsheart.org/30th) · שורה 4 · confirmed
+- **c25** לפי JNS, הארגון סייע בהכשרת מנתחי לב ילדים באתיופיה ובטנזניה.
+  - ציטוט: „SACH has helped train pediatric cardiac surgeons in countries including Ethiopia and Tanzania“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 24 · confirmed
+- **c28** ניתוח הלב הפתוח הראשון בילדים בטנזניה בוצע על ידי משלחת רפואית של העמותה מוולפסון.
+  - ציטוט: „ערכה לפני יומיים את ניתוח הלב הפתוח הראשון שבוצע אי פעם בילדים בטנזניה“
+  - [ynet, ניתוח לב פתוח ראשון בילד בטנזניה](https://www.ynet.co.il/articles/mobile/0,7340,L-4105332,00.html) · שורה 3 · confirmed
+- **c30** לורנסיה ואמה נסעו שלוש שעות באוטובוס למואנזה אחרי ששמעו ברדיו על בוא המשלחת.
+  - ציטוט: „נסעו לורנסיה ואמה שלוש שעות באוטובוס כדי להגיע למואנזה“
+  - [ynet, ניתוח לב פתוח ראשון בילד בטנזניה](https://www.ynet.co.il/articles/mobile/0,7340,L-4105332,00.html) · שורה 6 · confirmed
+- **c29** הוריה של לורנסיה בת ה-4 חקלאים, והמשפחה גרה בבקתת בוץ ללא חשמל או מים זורמים.
+  - ציטוט: „הוריה של לורנסיה חקלאים ומשפחתה מתגוררת בבקתת בוץ ללא חשמל או מים זורמים“
+  - [ynet, ניתוח לב פתוח ראשון בילד בטנזניה](https://www.ynet.co.il/articles/mobile/0,7340,L-4105332,00.html) · שורה 5 · confirmed
+- **c26** לפי וורטון, ד"ר גודווין גודפרי חזר לטנזניה אחרי שש שנות הכשרה בוולפסון והוא מנתח הלב הילדים היחיד באזורו.
+  - ציטוט: „Dr. Godwin Godfrey, who returned to Tanzania after six years of training at Wolfson and is now the only pediatric cardiac surgeon in his area“
+  - [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/) · שורה 17 · confirmed
+- **c27** ד"ר זיווה מזמביה, שהוכשר בארגון, אמר שהוא מתרגש לחזור לזמביה ולסייע לבני עמו.
+  - ציטוט: „return to Zambia and use the expertise I have acquired here to help my people back home“
+  - [Save a Child's Heart, 30 שנה](https://saveachildsheart.org/30th) · שורה 48 · confirmed
+- **c20** לפי JNS, הילד ה-9,000 שטופל בארגון הוא מיראקל נקנדה.
+  - ציטוט: „Also present was Miracle Nkanda, the 9,000th child saved by Save a Child’s Heart.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 36 · confirmed
+- **c45** לפי כלכליסט, הארגון מבצע היום 300-400 הליכים בשנה בישראל, כולל ניתוחי לב וצנתורים.
+  - ציטוט: „Today, it handles 300-400 procedures, including heart surgeries and catheterizations, per year in Israel.“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 67 · confirmed
+- **c21** לפי אתר הארגון, כ-50% מהילדים הם מהרשות הפלסטינית ומעזה, מעיראק וממרוקו, ולמעלה מ-40% מאפריקה.
+  - ציטוט: „Approximately 50% of the children are from the Palestinian Authority and Gaza, Iraq, and Morocco, more than 40% are from Africa“
+  - [Save a Child's Heart, Our Impact](https://saveachildsheart.org/our-impact) · שורה 46 · confirmed
+- **c4** לפי ג'רוזלם פוסט, זהו ארגון לא ממשלתי ישראלי שטיפל בילדים מ-59 מדינות, ובהם יותר מ-2,500 מטופלים פלסטינים.
+  - ציטוט: „The Israeli NGO has treated children from 59 countries, including more than 2,500 Palestinian patients.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 2 · confirmed
+- **c57** לפי JNS, הארגון טיפל בילדים מעזה בזמן האינתיפאדה השנייה ובתקופות של סכסוך.
+  - ציטוט: „The organization has successfully treated children from the region, including children from Gaza during the Second Intifada and throughout periods of conflict.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 25 · confirmed
+- **c58** לפי ג'רוזלם פוסט, ביום שלישי מגיעים 20 עד 30 ילדים פלסטינים עם הוריהם למרפאת הלב החינמית של הארגון.
+  - ציטוט: „At Wolfson, Tuesday is Palestinian children's day, when 20 to 30 Palestinian kids arrive with their parents at SACH's free cardiology clinic.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 143 · confirmed
+- **c79** לפי אתר הארגון, 3,000+ ילדים פלסטינים טופלו במרפאה השבועית.
+  - ציטוט: „3,000+ Palestinian children treated in our weekly clinic“
+  - [Save a Child's Heart, Our Impact](https://saveachildsheart.org/our-impact) · שורה 78 · confirmed
+- **c73** לפי ג'רוזלם פוסט, ד"ר ליאור ששון אמר שאפשר להניח את הפוליטיקה בצד ולעזור לילד במצוקה.
+  - ציטוט: „To be able to put aside politics and help a human being in need—a child is the miracle the doctors at Save a Child's Heart perform every day.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 38 · confirmed
+- **c31** לפי ג'רוזלם פוסט, בלקיס נולדה בזנזיבר עם מום לב מולד חמור ולא יכלה לקבל שם טיפול הולם.
+  - ציטוט: „Balkis had been born with a severe congenital heart defect, and in her native Zanzibar she could not receive the proper treatment.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 26 · confirmed
+- **c33** לפי מאמר אחר בג'רוזלם פוסט, בלקיס טופלה כתינוקת על ידי כהן ב-1997.
+  - ציטוט: „She was treated as a baby by Cohen in Israel, in 1997, and today she is a happy, healthy mother.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 49 · confirmed
+- **c34** בתה של בלקיס, פטמה, הייתה המטופלת ה-5,000 שעברה הליך מציל חיים בידי רופאי הארגון.
+  - ציטוט: „Fatma was the 5,000th patient who underwent a life-saving procedure at the hands of the organization's doctors“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 31 · confirmed
+- **c76** לפי אתר הארגון, בשנת 2023 השיק הארגון קמפיין חירום אחרי מתקפת חמאס ב-7 באוקטובר.
+  - ציטוט: „Save a Child’s Heart launched an Emergency fundraising campaign after the Hamas terrorist attacks on October 7, 2023.“
+  - [Save a Child's Heart, 30 שנה](https://saveachildsheart.org/30th) · שורה 36 · confirmed
+- **c46** לפי כלכליסט, במהלך המלחמה גייס הארגון כ-5 מיליון דולר לציוד רפואי ולהיערכות לחירום לילדים ולמבוגרים.
+  - ציטוט: „and during the war it raised $5 million for medical equipment and emergency preparedness for both children and adults“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 67 · confirmed
+- **c47** לפי פישר, הפעילות נמשכה במלחמה כי רוב הילדים מאפריקה ואתיופיאן איירליינס טסה כמעט בכל תנאי.
+  - ציטוט: „because most of the children we treat come from Africa, and Ethiopian Airlines flies under nearly all conditions, our activity continued“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 78 · confirmed
+- **c48** לפי פישר, לפני המלחמה חלק ניכר מהמטופלים היו ילדים פלסטינים, וטיפולם הופרע.
+  - ציטוט: „Until the war, a significant percentage of our patients were Palestinian children, whose treatment was disrupted.“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 78 · confirmed
+- **c51** לפי כלכליסט, הארגון גייס 50 מיליון דולר לבניית בית החולים לילדים בוולפסון.
+  - ציטוט: „It raised $50 million to build a children’s hospital at Wolfson“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 67 · confirmed
+- **c49** לפי אתר הארגון, בית החולים לילדים על שם סילבן אדמס בוולפסון נפתח ב-2021 וטיפל בכ-22,000 ילדים ישראלים.
+  - ציטוט: „Since opening in 2021, the Sylvan Adams Children’s Hospital has treated approximately 22,000 Israeli children.“
+  - [Save a Child's Heart, 30 שנה](https://saveachildsheart.org/30th) · שורה 8 · confirmed
+- **c69** אסתר, ילדה מטנזניה שנוצלה בישראל, למדה פרמדיקה וכעת שואפת לעבוד כטכנאית חדר צנתורים.
+  - ציטוט: „Esther returned to Tanzania healthy and inspired; she studied paramedicine and now aims to work as a catheterization room technician.“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 83 · confirmed
+- **c70** ירד וורדה, יתום אתיופי שעבר ניתוח לב בוולפסון, חזר לאתיופיה לעזור ליתומים כמוהו.
+  - ציטוט: „So Yared Worde returned to Ethiopia to help orphans like him have a better future.“
+  - [Aish, Heart to Heart](https://aish.com/heart-to-heart/) · שורה 14 · confirmed
+- **c55** ג'רוזלם פוסט כתב שב-27 ביוני 2018 הוענק לארגון פרס מפי מזכ"ל האו"ם גוטרש, והוא הארגון הישראלי הראשון שקיבל את הפרס.
+  - ציטוט: „On June 27, 2018, SACH was awarded a prize by UN Secretary General Antonio Guterres, the first time an Israeli nonprofit organization received the UN's Population Award.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 174 · confirmed
+- **c56** לפי JNS, הנשיא הרצוג הביע תמיכה בארגון ורצון למנות אותו לפרס נובל לשלום.
+  - ציטוט: „Herzog expressed support for the organization and his desire to nominate it for the Nobel Peace Prize.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 9 · confirmed
+- **c68** פישר, מנכ"ל הארגון, עלה מבריטניה.
+  - ציטוט: „Simon Fisher, a lawyer and executive director of SACH for the past 17 years, who made aliyah from the UK.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 124 · confirmed
+- **c62** לפי JTA, כהן, מנתח לב ישראלי, סייע להביא כ-700 ילדים ממדינות עניות לישראל לניתוחים מצילי חיים.
+  - ציטוט: „an Israeli heart surgeon who helped bring some 700 children from poor countries to the Jewish state for life-saving operations“
+  - [JTA, מודעת אבל על ד"ר עמרם כהן, 2001](https://www.jta.org/archive/dr-amram-cohen-an-israeli-heart-surgeon-who) · שורה 2 · confirmed
+- **c60** לפי ג'רוזלם פוסט, כהן נפטר ב-16 באוגוסט 2001 בזמן טיפוס על הקילימנג'רו בטנזניה, בגיל 47.
+  - ציטוט: „On August 16, 2001, Cohen died while climbing Mount Kilimanjaro in Tanzania with his daughter.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 182 · confirmed
+- **c61** לפי JNS, כהן נסע עם בנו ועשה סיבוב צדדי להר קילימנג'רו בעת בדיקת ילדים בטנזניה ובקניה.
+  - ציטוט: „Cohen had been traveling with his son and had taken a side trip to Mount Kilimanjaro while evaluating children in Tanzania and Kenya for treatment.“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · שורה 18 · confirmed
+- **c53** ג'רוזלם פוסט העלה את השאלה אם על רופאים ואחיות ישראלים להתמקד בישראלים חולים ולא בזרים.
+  - ציטוט: „Given this disastrous state of healthcare, should not Israeli doctors and nurses focus on caring for sick Israelis rather than foreigners?“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 157 · confirmed
+- **c52** לפי פישר, העזרה לילדים מהעולם אינה באה על חשבון ילדים ישראלים.
+  - ציטוט: „is never at the expense of local Israeli kids“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 160 · confirmed
+- **c54** לפי ג'רוזלם פוסט, דיפלומט סורי התלונן על פרס האו"ם בטענה לזוועות ישראליות בעזה.
+  - ציטוט: „At the time, a Syrian diplomat complained about the UN accolade, citing Israeli atrocities in Gaza.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 179 · confirmed
+- **c43** לפי פישר, כדי לטפל ב-700 ילדים בשנה הארגון זקוק ללפחות 10 מיליון דולר, ואתגרו הגדול ביותר הוא גיוס כספים.
+  - ציטוט: „To treat 700 children a year, SACH needs at least $10 million.“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · שורה 130 · confirmed
+- **c44** פישר ציין שהארגון מגייס שנה בשנה יותר מ-3.5 מיליון דולר ושגיוס כספים הוא אתגר מרכזי.
+  - ציטוט: „But the SACH project also has its share of challenges, notably fundraising (it tries to raise upwards of $3.5 million every year)“
+  - [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/) · שורה 29 · confirmed
+- **c13** לפי ynet, העמותה נוסדה ב-1996.
+  - ציטוט: „מאז שנוסדה העמותה ב-1996 טופלו על ידי רופאיה יותר מ-2,600 ילדים מ-42 מדינות“
+  - [ynet, ניתוח לב פתוח ראשון בילד בטנזניה](https://www.ynet.co.il/articles/mobile/0,7340,L-4105332,00.html) · שורה 10 · confirmed
+- **c16** לפי כלכליסט, הארגון הציל למעלה מ-8,000 ילדים מ-75 מדינות במשך שלושים שנות פעילות.
+  - ציטוט: „Over its thirty years of activity, the organization has saved over 8,000 children from 75 countries.“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · שורה 67 · confirmed
+- **c17** לפי פרופ' שכנר ב-2022, חייהם של כ-6,500 ילדים ניצלו בניתוחים, ורבים נוספים עברו טיפולים פולשניים מוצלחים.
+  - ציטוט: „The lives of some 6,500 kids were saved in operations, and many others underwent successful invasive treatments“
+  - [Jerusalem Post, 50 Most Influential Jews](https://www.jpost.com/50-most-influential-jews/article-717762) · שורה 21 · confirmed
+- **c18** לפי ynetnews, הארגון טיפל ביותר מ-6,000 ילדים מ-63 מדינות במהלך 25 שנה.
+  - ציטוט: „Save a Child's Heart has treated over 6,000 children from 63 countries over the course of 25 years since its establishment“
+  - [Ynetnews, Israeli NGO provides life-saving heart treatment to 4 foreign children](https://ynetnews.com/health_science/article/bkd2kqro5) · שורה 58 · confirmed
+- **c19** לפי ג'רוזלם פוסט, הארגון פעל בוולפסון על אלפי ילדים מ-65 מדינות מתפתחות.
+  - ציטוט: „the impressive nonprofit organization that has operated at Wolfson on thousands of children from 65 developing countries“
+  - [Jerusalem Post, 50 Most Influential Jews](https://www.jpost.com/50-most-influential-jews/article-717762) · שורה 18 · confirmed
+- **c32** לפי ג'רוזלם פוסט, בלקיס נלקחה לניתוח בישראל לפני עשרים שנה (נכתב ב-2019).
+  - ציטוט: „Twenty years ago, a baby girl, Balkis, was taken to Israel to undergo critical surgery.“
+  - [Jerusalem Post, ניתוח מס' 5,000](https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558) · שורה 25 · confirmed
+- **c50** לפי וורטון, בשלב התכנון עלות המתקן החדש נאמדה ב-35 מיליון דולר, ומתוכם גויסו 17.5 מיליון.
+  - ציטוט: „The new facility is expected to cost $35 million. Of this, $17.5 million has been raised so far.“
+  - [Knowledge at Wharton](https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/) · שורה 15 · confirmed
+- **c-aud-20261127-1** ב-26 ביוני 2018 קיבל הארגון את פרס האו"ם לאוכלוסייה בטקס במטה האו"ם בניו יורק, מידי מנהלת קרן האו"ם לאוכלוסין (UNFPA), ד"ר נטליה קנם, והיה הארגון הישראלי הראשון שזכה בו.
+  - ציטוט: „at a ceremony held today at UN Headquarters in New York“
+  - [UNFPA, Sir Prince Ramsey, Guttmacher Institute and Save a Child's Heart recognized with UN Population Award, 26 June 2018](https://www.unfpa.org/news/sir-prince-ramsey-guttmacher-institute-and-save-childs-heart-recognized-un-population-award) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** JNS: בדירה בנתניה, עם אחיות
+  - ציטוט: „stay in an apartment in Netanya with nurses caring for them“
+  - [JNS, 30 שנה לעמותה, הנשיא הרצוג](https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** כלכליסט, לפי המנכ"ל סיימון פישר: בדירת הוריו של כהן במלון העונות בנתניה
+  - ציטוט: „apartment at the Seasons Hotel in Netanya“
+  - [Calcalist, ראיון עם המנכ"ל סיימון פישר](https://www.calcalist.co.il/ctechnews/article/vm1chjdbr) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ג'רוזלם פוסט: בדירתו של כהן עצמו
+  - ציטוט: „housed for several months in Cohen's own apartment“
+  - [Jerusalem Post, Small Miracles](https://www.jpost.com/Israel-News/Small-Miracles-595318) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** JNS, 30 שנה לעמותה, הנשיא הרצוג · press · https://www.jns.org/feature/herzog-backs-save-a-childs-heart-as-israeli-humanitarian-organization-marks-30-years-of-saving-lives
+- **src2** Save a Child's Heart, אתר רשמי · organisation · https://saveachildsheart.org/
+- **src3** Knowledge at Wharton · press · https://knowledge.wharton.upenn.edu/article/save-a-childs-heart-cardiac-care-for-the-underprivileged/
+- **src4** Jerusalem Post, ניתוח מס' 5,000 · press · https://www.jpost.com/Israel-News/Save-a-Childs-Heart-performs-its-5000th-life-saving-surgery-590558
+- **src5** Jerusalem Post, Small Miracles · press · https://www.jpost.com/Israel-News/Small-Miracles-595318
+- **src6** Ynetnews, Israeli NGO provides life-saving heart treatment to 4 foreign children · press · https://ynetnews.com/health_science/article/bkd2kqro5
+- **src7** Calcalist, ראיון עם המנכ"ל סיימון פישר · press · https://www.calcalist.co.il/ctechnews/article/vm1chjdbr
+- **src8** Jerusalem Post, 50 Most Influential Jews · press · https://www.jpost.com/50-most-influential-jews/article-717762
+- **src9** Save a Child's Heart, 30 שנה · organisation · https://saveachildsheart.org/30th
+- **src10** Save a Child's Heart, Our Impact · organisation · https://saveachildsheart.org/our-impact
+- **src11** ynet, ניתוח לב פתוח ראשון בילד בטנזניה · press · https://www.ynet.co.il/articles/mobile/0,7340,L-4105332,00.html
+- **src12** Aish, Heart to Heart · press · https://aish.com/heart-to-heart/
+- **src13** JTA, מודעת אבל על ד"ר עמרם כהן, 2001 · press · https://www.jta.org/archive/dr-amram-cohen-an-israeli-heart-surgeon-who
+- **src9001** UNFPA, Sir Prince Ramsey, Guttmacher Institute and Save a Child's Heart recognized with UN Population Award, 26 June 2018 · official · https://www.unfpa.org/news/sir-prince-ramsey-guttmacher-institute-and-save-childs-heart-recognized-un-population-award
+
+## תמונות (38)
+
+- **m1** קיר בטון של מבנה עם פתח עגול, ולצדו עצים ושביל – מתחם המרכז הרפואי וולפסון בחולון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030023.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m2** חזית בטון של מבנה במרכז הרפואי וולפסון, עם חצר שבה דקל, שיחים וערוגות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center%2C_February_2024._07.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m3** גג מקופל בצהוב מעל אגף במרכז הרפואי וולפסון, ובחזית עצים וגינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center%2C_February_2024._08.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m4** מבט דרך מעבר בטון אל חצר ואגף של המרכז הרפואי וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center%2C_February_2024._04.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m5** מבט דרך מעבר בטון אל חצר ואגף של המרכז הרפואי וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center%2C_February_2024._06.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m6** מבט מתוך מעבר בטון אל חצר המרכז הרפואי וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center%2C_February_2024._05.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m7** כניסה למעבר מקורה במרכז הרפואי וולפסון, עם שלט "המכון לגנטיקה רפואית" ושלט "מרחב מוגן".
+  - מקור: https://commons.wikimedia.org/wiki/File:Outpatient_clinics_of_Edith_Wolfson_Medical_Center%2C_February_2024_36.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m8** אזור המתנה במרכז הרפואי וולפסון, עם כיסאות, תמונות על הקיר ושלטי הכוונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Art_in_Edith_Wolfson_Medical_Center%2C_February_2024_05.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m9** בניין המרפאות החיצוניות של המרכז הרפואי וולפסון בחולון, עם שלט בעברית, באנגלית ובערבית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Outpatient_clinics_of_Edith_Wolfson_Medical_Center%2C_February_2024_31.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m10** לובי במרכז הרפואי וולפסון, עם ויטרינת גביעים, מכשיר אוטומטי וצמח בעציץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Art_in_Edith_Wolfson_Medical_Center%2C_February_2024_07.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m16** השגריר ניידס מצטלם עם אנשי צוות בכניסה למחלקה במרכז הרפואי וולפסון, במהלך ביקורו בארגון Save a Child's Heart, 10 בפברואר 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_12.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m17** השגריר ניידס עומד ליד מיטת תינוק ואמו במחלקה במרכז הרפואי וולפסון, בביקור בארגון Save a Child's Heart, פברואר 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_13.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m18** השגריר ניידס מגיש יד לתינוק השוכב במיטה, ואמו עומדת לידו, בביקור בוולפסון, פברואר 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_14.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m19** השגריר ניידס מתכופף אל תינוק במיטת בית חולים, ואנשי צוות עומדים לצדו, בביקור בוולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_15.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m20** השגריר ניידס לוחץ את ידו של פעוט במיטת תינוק, בעוד אמו יושבת לידו, בביקור בוולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_16.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m21** השגריר ניידס מושיט יד אל ילדה שיושבת על מיטת בית חולים בוולפסון, בביקור בארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_17.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m22** אנשי צוות והשגריר ניידס ליד קיר עם מפת עולם, סמל Save a Child's Heart והכיתוב "Saving the World One Heart at a Time", בוולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_18.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m23** השגריר ניידס לוחץ ידיים באולם הכניסה של המחלקה בוולפסון, ובקצה הקיר שלט של Save a Child's Heart.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_19.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m24** מגדל המרכז הרפואי וולפסון בחולון, בין שני דקלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:132407_holon_edith_wolfson_medical_center_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m25** השגריר ניידס לוחץ יד לאישה מצוות וולפסון בכניסה לבית החולים, ליד רכב שחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_01.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m26** השגריר ניידס לוחץ יד לאיש בחליפה כחולה במגרש החנייה של וולפסון, ואישה מצוות בית החולים עומדת בינתיים לידם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_02.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m27** השגריר ניידס והמארחים צועדים במסדרון בוולפסון, בביקור בארגון Save a Child's Heart, פברואר 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_03.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m28** השגריר ניידס ואישה מצוות וולפסון מצטלמים מול קיר עם הכיתוב "וולפסון, זה בית".
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_04.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m29** השגריר ניידס ושתי נשים מצוות וולפסון מצטלמים מול קיר הכיתוב של בית החולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_05.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m30** תמונה קבוצתית של השגריר ניידס ואנשי צוות וולפסון באולם עם דגל ושלט "ברוכים הבאים".
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_06.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m31** השגריר ניידס ואישה מצוות וולפסון יושבים ליד שולחן הפגישה, ולפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_07.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m33** פגישה סביב שולחנות בוולפסון. על המסך ברקע מוצגת תמונה של ילד בבית חולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_09.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m34** השגריר ניידס ושתי נשים מצוות וולפסון יושבים ומאזינים בפגישה בבית החולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_10.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m35** השגריר ניידס ואנשי צוות וולפסון צועדים במסדרון ליד קיר עם תמונה של דובי קוטב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amb._Nides_visit_to_Save_a_Child%E2%80%99s_Heart_at_Wolfson_Medical_Center._Feb._10%2C_2022_11.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m36** חצר פנימית ובניין הבטון של המרכז הרפואי וולפסון בחולון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030005.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m37** חדר ניתוח במחלקת היולדות של וולפסון, עם מנורות ניתוח ושולחן ניתוח. אין זה חדר הניתוח שבו מנתחים ילדים עם מום לב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030017.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m39** אינקובטור נייד עם מכשיר הנשמה במחלקת היילודים של וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030030.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m40** חדר עם אינקובטורים וצגים במחלקת היילודים של וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030035.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m41** שורת אינקובטורים במחלקת היילודים של וולפסון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030039.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m42** בניין המגדל של המרכז הרפואי וולפסון, מבט מבין העצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030041.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m43** המחלקה לרפואה דחופה במרכז הרפואי וולפסון, עם מיטות, וילונות ואחות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030045.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m44** חזית בניין בוולפסון עם שלט "מדינת ישראל, משרד הבריאות, בית החולים הממשלתי ע"ש אדית וולפסון".
+  - מקור: https://commons.wikimedia.org/wiki/File:Edith_Wolfson_Medical_Center_P1030060.JPG · Wikimedia Commons · קרדיט: deror_avi · רישיון: CC BY-SA 3.0
+- **m45** פסל בכניסה למרכז הרפואי וולפסון, עם סמל בית החולים. צולם בפברואר 2024, בזמן המלחמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Art_in_Edith_Wolfson_Medical_Center%2C_February_2024_01.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m11** כתבה של כאן 11 בחדשות השבת על עמותת "הצל ליבו של ילד" ועל תיקון לבבות של ילדים מהעולם השלישי. · https://www.youtube.com/watch?v=cVGmtjxe0zE · כאן 11 - תאגיד השידור הישראלי
+- **m12** דיווח של חדר החדשות על עמותת "הצל לבו של ילד" ועל ילדים, בהם מארצות עוינות, שחייהם ניצלו בזכותה. · https://www.youtube.com/watch?v=EPhgw8-zh0I · חדר החדשות
+- **m13** סרט תיעודי של CBN על הארגון, מתוך הסדרה "To Life" על מתנדבים ישראלים. · https://www.youtube.com/watch?v=LXb04nDKyJc · CBN - The Christian Broadcasting Network
+- **m14** סרט של הארגון על עצמו: צוותי המרכז הרפואי וולפסון ממשיכים לטפל בילדים בזמן מלחמה עם איראן. · https://www.youtube.com/watch?v=8JoXiNO2oeg · Save a Child's Heart
+- **m15** סרט תיעודי של הארגון על עצמו, שהוצג בכנס AIPAC, על פרויקט הומניטרי ישראלי בין-לאומי. · https://www.youtube.com/watch?v=KmhrHIiNRlE · Save a Child's Heart
+
+## מחלוקות (9)
+
+- באיזו שנה נוסד הארגון?
+  - JNS: ב-1995 ‹c3›
+  - וורטון: ב-1995 ‹c14›
+  - ynet: ב-1996 ‹c13›
+- כמה ילדים אתיופים הביא כהן בהתחלה?
+  - JNS: הבקשה מד"ר אבגזה הייתה לעזרה לשני ילדים ‹c8›
+  - ג'רוזלם פוסט: כהן הביא לישראל שלושה ילדים אתיופים ‹c64›
+- איפה שוכנו הילדים בימים הראשונים?
+  - JNS: בדירה בנתניה, עם אחיות ‹c10›
+  - ג'רוזלם פוסט: בדירתו של כהן עצמו ‹c11›
+- בכמה ילדים טיפל הארגון?
+  - JNS: ביותר מ-9,000 ילדים בשלושה עשורים ‹c15›
+  - כלכליסט: ביותר מ-8,000 ילדים בשלושים שנה ‹c16›
+  - פרופ' שכנר, 2022: כ-6,500 ילדים ניצלו בניתוחים, ורבים נוספים עברו טיפולים פולשניים ‹c17›
+  - ynetnews: ביותר מ-6,000 ילדים ב-25 שנה ‹c18›
+- מכמה מדינות הגיעו הילדים?
+  - JNS: מ-75 מדינות ‹c15›
+  - ynetnews: מ-63 מדינות ‹c18›
+  - ג'רוזלם פוסט: מ-65 מדינות מתפתחות ‹c19›
+  - ג'רוזלם פוסט, בכתבה אחרת: מ-59 מדינות ‹c4›
+- מתי טופלה בלקיס?
+  - ג'רוזלם פוסט, 2019: לפני עשרים שנה ‹c32›
+  - ג'רוזלם פוסט, בכתבה אחרת: ב-1997 ‹c33›
+- כמה עולה בית החולים החדש לילדים?
+  - וורטון: בשלב התכנון העלות נאמדה ב-35 מיליון דולר, ומהם גויסו 17.5 מיליון ‹c50›
+  - כלכליסט: הארגון גייס 50 מיליון דולר לבנייתו ‹c51›
+- עם מי טיפס כהן על הקילימנג'רו?
+  - לפי ג'רוזלם פוסט, כהן נפטר ב-16 באוגוסט 2001 בזמן טיפוס על הקילימנג'רו בטנזניה יחד עם בתו. ‹c60›
+  - JNS: נסע עם בנו, ועשה סיבוב צדדי להר ‹c61›
+- איפה שוכנו הילדים בימים הראשונים?
+  - JNS: בדירה בנתניה, עם אחיות ‹c-aud-20261127-2›
+  - כלכליסט, לפי המנכ"ל סיימון פישר: בדירת הוריו של כהן במלון העונות בנתניה ‹c-aud-20261127-3›
+  - ג'רוזלם פוסט: בדירתו של כהן עצמו ‹c-aud-20261127-4›
+
+## מה לא נמצא
+
+- לפי הודעת הארגון שצוטטה בכתבה בג'רוזלם פוסט, תוכנית Heart of the Matter, שהאיחוד האירופי מימן ביותר מ-3 מיליון דולר ב-15 השנים שקדמו להודעה, עוסקת בשיתוף ידע בין אנשי רפואה ישראלים ופלסטינים, ביצירת מפגשים בין משפחות ישראליות ופלסטיניות ובשיפור הטיפול הלבבי בילדים פלסטינים..
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://saveachildsheart.org/about-us/ami-cohen
+- מחלוקת שנרשמה במחקר: מספר הילדים והמדינות משתנה בין המקורות לפי תאריך: כ-6,000 בכתבת ynet, 7,240 מ-70 מדינות באתר העמותה, יותר מ-8,000 מ-75 מדינות בוויקיפדיה (דצמבר 2025). יש לצטט שנה לצד כל נתון.
+- מחלוקת שנרשמה במחקר: מקורות מתארים את המייסד ד"ר עמרם (עמי) כהן כמנתח לב יהודי-אמריקאי, בעוד העמותה פועלת מישראל; לא נמצאה ביוגרפיה מפורטת שלו.
+- מחלוקת שנרשמה במחקר: לא אומת מקור לשמות 'אמנון' או 'קיפרמן' ביחס למייסד; המקורות מציינים רק את השם עמרם (עמי) כהן.

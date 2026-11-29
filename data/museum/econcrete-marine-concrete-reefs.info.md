@@ -1,0 +1,317 @@
+# דף מידע: שני ביולוגים ישראלים פיתחו בטון ימי שהופך חומות ים ומזחים לבית לחיים בים
+
+`econcrete-marine-concrete-reefs` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c1** היזמים הישראלים עידו סלע ושמרית פרקול-פינקל הציבו לעצמם מטרה שאפתנית: לחשוב מחדש את הבטון מהיסוד.
+  - ציטוט: „Israeli entrepreneurs Ido Sella and Shimrit Perkol-Finkel set themselves an ambitious goal: completely rethink concrete.“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 6 · confirmed
+- **c8** סלע ופרקול-פינקל נפגשו כסטודנטים באוניברסיטת תל אביב, שם שניהם קיבלו דוקטורט בזואולוגיה והיו שותפים לתשוקה להגנה על החיים הימיים.
+  - ציטוט: „Sella and Perkol-Finkel met as students at Tel Aviv University, where they both attained PhDs in zoology and shared a passion for protecting marine life.“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 9 · confirmed
+- **c2** לפי הארגון האירופי לפטנטים, פני הבטון שנהוג להשתמש בו לבניית תשתיות ימיות כמו חומות ים ומזחים חלקים מדי לחיים ימיים.
+  - ציטוט: „The surface of the concrete traditionally used to build marine infrastructure such as seawalls and piers is too smooth for marine life“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 6 · confirmed
+- **c7** לפי הארגון האירופי לפטנטים, סלע ופרקול-פינקל הקימו את ECOncrete כדי לסחר את המצאתם ב-2012, והיא שימשה עד היום ביותר מארבעים פרויקטים בעשר מדינות.
+  - ציטוט: „They founded ECOncrete® to commercialise their invention in 2012; to date, it has been used in over forty projects in ten countries.“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 9 · confirmed
+- **c4** ECOncrete מכיל תוספים שמונעים חילחול כימיקלים אל הים או ממנו, והוא נוצק בתבניות שיוצרות על פני הבטון רכסים, נקבוביות ומיקרו-מבנים.
+  - ציטוט: „contains additives that prevent chemicals leaching into (or from) the sea and is cast in moulds that create ridges, pores and microstructures“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 7 · confirmed
+- **c13** לפי CNN, המשטחים החלקים והישרים של מבנים כמו חומות ים מקשים על אצות, צדפות ים וחוטרניות להיאחז.
+  - ציטוט: „the smooth, straight surfaces of structures like sea walls make it difficult for sealife like algae, oysters and barnacles to latch on.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 4 · confirmed
+- **c53** לפי גלובס, הביולוגים הימיים ד"ר עידו סלע (CTO) וד"ר שמרית פרקול-פינקל (מנכ"לית ומדענית ראשית) הקימו את ECOncrete ב-2012.
+  - ציטוט: „Marine biologists Dr. Ido Sella (CTO) and Dr. Shimrit Perkol-Finkel (CEO and chief scientist) founded ECOncrete in 2012.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 41 · confirmed
+- **c29** לפי ה-Algemeiner, ECOncrete שבסיסה בתל אביב ופועלת מ-2012 הופכת בטון לחומר חדש.
+  - ציטוט: „The technology developed by the Tel Aviv-based ECOncrete, launched in 2012, turns concrete into a new substance“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 4 · confirmed
+- **c38** באפריל 2021 החברה נכללה בין 12 הזוכים ברשימת החלוצים של BloombergNEF.
+  - ציטוט: „In April, the startup was listed among the 12 winners of the 2021 BloombergNEF pioneers list“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 17 · confirmed
+- **c71** לפי אתר Offshore Technology, ECOncrete הוקמה ב-2012 ומשמשת ב-40 פרויקטים ב-13 מדינות על תשעה ימים שונים.
+  - ציטוט: „Established in 2012, ECOncrete is used in 40 projects across 13 countries, located on nine different seas.“
+  - [Offshore Technology, interview with Ido Sella](https://www.offshore-technology.com/features/econcrete-ido-sella-interview/) · שורה 15 · confirmed
+- **c42** הביולוגית הימית הישראלית שמרית פרקול-פינקל נחרדה בצלילות שלה ברחבי העולם מהנזק האקולוגי שגורמים נמלים, שוברי גלים ומזחים מבטון.
+  - ציטוט: „Israeli marine biologist Shimrit Perkol-Finkel was distressed to see the ecological damage done by concrete ports, breakwaters and piers.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 5 · confirmed
+- **c43** פרקול-פינקל אמרה ל-ISRAEL21c שהמבנים האלה הורסים בתי גידול טבעיים ומחליפים שוניות טבעיות במדבר של בטון.
+  - ציטוט: „These structures destroy the natural habitats, replacing natural reefs with a desert of concrete.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 6 · confirmed
+- **c11** עידו סלע, מייסד שותף ומנכ"ל ECOncrete, אמר ל-CNN Business ששבעים אחוז מהמבנים החופיים בעולם מבוססי בטון.
+  - ציטוט: „Seventy percent of coastal structures worldwide are concrete based,“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 4 · confirmed
+- **c12** לפי CNN, בטון יכול לשחרר כימיקלים שהופכים את המים הסובבים לבסיסיים יותר, וכך קשה לחלק מהמינים הימיים לשרוד.
+  - ציטוט: „Concrete can leach chemicals that turn the surrounding water more alkaline, making it hard for some marine species to survive“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 4 · confirmed
+- **c3** כתוצאה מכך, מינים מזיקים או פולשים משתלטים על הסביבות האלה ומאיימים על המערכות האקולוגיות המקומיות.
+  - ציטוט: „As a result, harmful or invasive species take hold in these environments and threaten local ecosystems.“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 6 · confirmed
+- **c17** לפי ECOncrete, בטון הוא מקור לכ-8% מפליטות ה-CO₂ בעולם.
+  - ציטוט: „Globally, concrete is the source of approximately 8% of CO₂ emissions.“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 11 · confirmed
+- **c49** פרקול-פינקל אמרה שהרעיון היה לקחת את כל התשתית שכבר נבנתה ולהשתמש בה כפיגום לשונית.
+  - ציטוט: „take all the infrastructure already built and use it as a scaffold for a reef“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 30 · confirmed
+- **c47** המייסדים התנסו תחילה בכמעט 20 תוספי בטון בים התיכון, ואחרי שבחרו את החמישה הטובים ביצעו שנתיים של בדיקות מבוקרות בים סוף.
+  - ציטוט: „The founders initially experimented with nearly 20 concrete admixtures in the Mediterranean. After choosing the best five, they did two years of controlled tests at the Red Sea“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 17 · confirmed
+- **c44** לפי ISRAEL21c, הסטארט-אפ התפתח במאיץ EISP 8200 היוקרתי.
+  - ציטוט: „Their startup was nurtured at the prestigious Entrepreneurship and Innovation Support Program (EISP) 8200 accelerator“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 11 · confirmed
+- **c52** לפי גלובס, החברה קיבלה השקעה ראשונית של 400 אלף דולר מהאחים אזורי.
+  - ציטוט: „The venture obtained an initial $400,000 investment from the Azouri brothers, who also invest in environmentally friendly construction.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 41 · confirmed
+- **c48** לפי ECOncrete, החברה מספקת בדרך כלל גם את תוסף הבטון הביו-משפר הפטנטי וגם את התבניות.
+  - ציטוט: „ECOncrete typically supplies both the necessary patented bioenhancing admixture and the NID molds.“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 43 · confirmed
+- **c16** לפי CNN, סדקים זעירים על פני הבלוקים נותנים לזחלים מקום להתיישב ולהתפתח, ואילו צדדים מחורצים וכיסים רדודים שומרים מים כמו בריכת גאות.
+  - ציטוט: „tiny crevices on their surface give larvae a place to settle and develop, while ridged sides and shallow pockets retain water like a tide pool.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 5 · confirmed
+- **c41** פרופ' טלי מס מאוניברסיטת חיפה אמרה שמבנה ופני המוצרים של ECOncrete נוחים להתיישבות מיקרואורגניזמים כמו אצות, ואחריהן מגיעים דגים.
+  - ציטוט: „The structure and surface of ECOncrete products is favorable for microorganisms like algae to settle and then the fish will start to come on.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 18 · confirmed
+- **c25** לפי סלע, האורגניזמים על פני הבטון עוטפים אותו בשכבת סידן פחמתי שמונעת ממנו להיסדק ויכולה להגדיל את חוזק המתיחה שלו פי עשרה.
+  - ציטוט: „which stops the concrete from cracking, and can increase its tensile strength tenfold, according to Sella.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 24 · confirmed
+- **c5** לפי הארגון האירופי לפטנטים, שלדי היצורים שמתיישבים על הבטון משמשים חיזוק מבני, וחוזק המתיחה של הבטון עולה עד פי עשרה מזה של בטון רגיל.
+  - ציטוט: „act as structural reinforcement, creating concrete with a tensile strength of up to ten times that of normal concrete“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 7 · confirmed
+- **c63** פרקול-פינקל אמרה לכלכליסט שהשכבה הביולוגית מגינה על התשתית מפני קורוזיה ושחיקה ומפחיתה את הצורך בתיקונים עתידיים.
+  - ציטוט: „The biological layer also protects the infrastructure from corrosion and erosion, reducing the need for future repairs, Perkol-Finkel said.“
+  - [Calcalist CTech, Tel Aviv Uses Underwater Concrete Structures to Increase Marine Biodiversity](https://calcalistech.com/ctech/articles/0,7340,L-3755920,00.html) · שורה 32 · confirmed
+- **c73** לפי ECOncrete, בבדיקות במרכז WCCT נמצאה עלייה של עד 10% בחוזק הלחיצה כשהתוסף הוסף ב-10% ממשקל החומר הצמנטי.
+  - ציטוט: „Compressive strength testing at WCCT showed up to 10% increase in compressive strength when ECOncrete admix was added as 10% of the weight“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 26 · confirmed
+- **c6** לפי הארגון האירופי לפטנטים, ECOncrete אוגר פוטנציאלית 120 גרם פחמן דו-חמצני לכל מטר רבוע בשנה.
+  - ציטוט: „storing a potential 120 g of carbon dioxide for every square metre of ECOncrete® per year“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 7 · confirmed
+- **c69** לפי ECOncrete, הטכנולוגיה יכולה לאגור 300 גרם CO₂ למטר רבוע בשנה.
+  - ציטוט: „ECOncrete can store 300 grams of CO₂, per square meter, per year“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 17 · confirmed
+- **c31** לפי ה-Algemeiner, תערובת הצמנט של ECOncrete מציגה הפחתה של 30–46% בפליטות גזי חממה לעומת תערובת מבוססת פורטלנד.
+  - ציטוט: „The cement mix ECOncrete uses to make their products boasts a 30-46% reduction in greenhouse gas emissions compared to a Portland-based mix.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 10 · confirmed
+- **c79** לפי ECOncrete, בשילוב עם צמנט סיגים או אפר פחם לתערובות יש טביעת רגל פחמנית נמוכה בעד 70% מבטון מסורתי.
+  - ציטוט: „When combined with slag cement or fly ash, ECOncrete has up to 70% lower carbon footprint than traditional concrete.“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 17 · confirmed
+- **c51** לפי גלובס, החברה השלימה הנפקה פרטית של מיליון דולר עם קבוצת משקיעים קטנה לקראת התרחבות לאירופה ולארה"ב ב-2016.
+  - ציטוט: „recently completed a $1 million private placement with a small group of investors in preparation for expanding to Europe and the US in 2016.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 39 · confirmed
+- **c46** ב-2016 קיבלה ECOncrete מענק מקרן BIRD הישראלית-אמריקאית לעבודה עם חברת הבטון בסר ממישיגן.
+  - ציטוט: „In 2016, ECOncrete received a grant from the Israel-U.S. Binational Industrial Research and Development (BIRD) Foundation to work with the Besser concrete company of Michigan“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 12 · confirmed
+- **c54** פרקול-פינקל אמרה לגלובס שבחיפה הכפילו את מגוון המינים שחיים ליד היחידות שסופקו.
+  - ציטוט: „In the case of Haifa, we doubled the variety of species living near the units we supplied.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 43 · confirmed
+- **c15** סלע, אקולוג ימי, אמר ל-CNN שהמוצרים יכולים יותר מלהכפיל את כמות המגוון הביולוגי לעומת בטון מסורתי.
+  - ציטוט: „Sella, who is a marine ecologist, said that the products can more than double the amount of biodiversity, compared to traditional concrete.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 6 · confirmed
+- **c22** ב-2018 צוות של לאונג התקין בריכות גאות, בלוקי שריון ופאנלים לחומות ים באתרים בחוף הונג קונג.
+  - ציטוט: „tide pools, armor blocks and sea wall panels on sites on Hong Kong“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 21 · confirmed
+- **c23** ההתקנה בהונג קונג נעשתה במסגרת ניסוי במימון ממשלתי להגברת המגוון הביולוגי בקווי חוף מלאכותיים.
+  - ציטוט: „as part of a government-funded trial to boost biodiversity on artificial shorelines.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 21 · confirmed
+- **c21** לפי פרופ' קנת' לאונג מאוניברסיטת הונג קונג, הטכנולוגיה של ECOncrete היא פתרון הנדסה-אקולוגי אטרקטיבי בערים חופיות צפופות.
+  - ציטוט: „technology is an attractive eco-engineering solution, according to Kenneth Leung, a Hong Kong University professor of water ecology.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 20 · confirmed
+- **c14** לפי CNN, מוצרי החברה הותקנו ביותר מ-35 אתרים ברחבי העולם בשמונה השנים האחרונות, בהם ניו יורק, רוטרדם ומונקו.
+  - ציטוט: „products have been installed in over 35 locations around the world over the last eight years, including in New York City, Rotterdam and Monaco.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 6 · confirmed
+- **c36** לפי ה-Algemeiner, ECOncrete התקינה את הטכנולוגיה בקווי חוף בהולנד, בניו זילנד, בבריטניה, במיאמי, בפלורידה, בסן פרנסיסקו ובסטטן איילנד.
+  - ציטוט: „including in the Netherlands, New Zealand, the UK, Miami, Florida, San Francisco, and Staten Island.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 14 · confirmed
+- **c50** לפי ISRAEL21c, טכנולוגיות ECOncrete הן חלק מפרויקט Living Breakwaters הזוכה בתחרות Rebuild by Design בסטטן איילנד שבניו יורק.
+  - ציטוט: „winning Living Breakwaters project in the Rebuild by Design competition for the New York borough of Staten Island“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 14 · confirmed
+- **c37** לפי ה-Algemeiner, הפרויקט בפארק ברוקלין ברידג' בניו יורק סייע להגדיל את מספר המינים ואת המגוון הביולוגי במים.
+  - ציטוט: „Brooklyn Bridge Park, which has helped to increase the amount of species and the amount of biodiversity in the water.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 14 · confirmed
+- **c33** לפי ה-Algemeiner, האי הארבור הוא האזור הראשון בעולם שמוגן ב-72 יחידות בלוק משתלבות המעשירות ביולוגית.
+  - ציטוט: „The coastal area is the first in the world to be secured with 72 interlocking bio-enhancing block units“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 8 · confirmed
+- **c35** נמל סן דייגו, אחד המשקיעים בטכנולוגיה, יצא לפרויקט פיילוט בן שלוש שנים להתקנת מוצרי החברה.
+  - ציטוט: „the Port of San Diego, which has embarked on a three-year pilot project to install“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 8 · confirmed
+- **c34** נמל סן דייגו התחייב להשקיע 200 אלף דולר ב-ECOncrete ובתמורה יהיה זכאי ל-5% תמלוגים.
+  - ציטוט: „has committed to investing $200,000 in ECOncrete and in exchange will be entitled to 5% in royalties“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 12 · confirmed
+- **c58** לפי כלכליסט, חברת עתרים, תאגיד עירוני לפיתוח חופי תל אביב, שיתפה פעולה עם הסטארט-אפ הישראלי ECOncrete.
+  - ציטוט: „has partnered with Israel-based startup ECOncrete Tech Ltd., which develops eco-friendly underwater structures.“
+  - [Calcalist CTech, Tel Aviv Uses Underwater Concrete Structures to Increase Marine Biodiversity](https://calcalistech.com/ctech/articles/0,7340,L-3755920,00.html) · שורה 23 · confirmed
+- **c59** לפי כלכליסט, העיר הציבה שלוש יחידות בריכות גאות במים סביב נמל יפו.
+  - ציטוט: „tide pool units in the waters surrounding the Jaffa port“
+  - [Calcalist CTech, Tel Aviv Uses Underwater Concrete Structures to Increase Marine Biodiversity](https://calcalistech.com/ctech/articles/0,7340,L-3755920,00.html) · שורה 25 · confirmed
+- **c39** סלע אמר שעד שנה וחצי קודם לכן היו לחברה פרויקטים של 50–60 יחידות בטון, ואילו עכשיו מדובר ביותר מכמה אלפי יחידות.
+  - ציטוט: „Until one and a half years ago we had projects of 50-60 units of our concrete, now it is more than a few thousand units“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 16 · confirmed
+- **c27** לפי CNN, החברה מייצרת את מוצריה בישראל, באירופה ובארצות הברית, וסלע מתכנן לפתוח מתקני ייצור נוספים ברחבי העולם.
+  - ציטוט: „produces its products in Israel, Europe and the United States, but Sella plans to open more manufacturing facilities around the world“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 26 · confirmed
+- **c61** לפי כלכליסט, ECOncrete מעסיקה 16 אנשים במשרדים בתל אביב, בארה"ב ובאירופה.
+  - ציטוט: „ECOncrete employs 16 people in offices in Tel Aviv, the U.S., and Europe.“
+  - [Calcalist CTech, Tel Aviv Uses Underwater Concrete Structures to Increase Marine Biodiversity](https://calcalistech.com/ctech/articles/0,7340,L-3755920,00.html) · שורה 38 · confirmed
+- **c45** לפי ISRAEL21c, החברה זכתה בפרס הסטארט-אפ הטוב של 2014, ועד אז גייסה 1.7 מיליון דולר הון זרע.
+  - ציטוט: „won its award for best startup of 2014. By that time ECOncrete had raised $1.7 million in seed money“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=86785) · שורה 11 · confirmed
+- **c56** לפי גלובס, ECOncrete זכתה במקום הראשון בתחרות החדשנות למדע וטכנולוגיה לנוער ויזמות בעולם של 2015 בשנגחאי.
+  - ציטוט: „ECOncrete recently won first place in the 2015 Entrepreneurship in the World Youth Science and Technology Innovation Contest in Shanghai.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 47 · confirmed
+- **c66** לפי כלכליסט, ECOncrete זכתה בפרס הראשון באירוע Pitch to Rich ב-2019.
+  - ציטוט: „ECOncrete won first prize at the Pitch to Rich event that took place in 2019“
+  - [Calcalist CTech, Shimrit Perkol-Finkel killed in scooter accident, 3.2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3897312,00.html) · שורה 29 · confirmed
+- **c28** לפי CNN, ECOncrete גייסה 5 מיליון דולר בשנה שקדמה לכתבה, בין היתר מקרן Bridges Israel ומברקליס.
+  - ציטוט: „which raised $5 million in funding last year, including from impact investment fund Bridges Israel and Barclays“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 26 · confirmed
+- **c70** לפי ECOncrete, מאז 2012 הטכנולוגיה אומתה ביותר מ-40 פרויקטים ב-11 מדינות ו-8 ימים, והניבה יותר מ-10 מאמרים מדעיים שנבדקו בעמיתים.
+  - ציטוט: „in over 40 projects across 11 countries and 8 seas, resulting in over 10 peer-reviewed scientific papers.“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 23 · confirmed
+- **c64** לפי כלכליסט, פרקול-פינקל נהרגה בתל אביב ביום ראשון כשנפגעה ממשאית בעת שרכבה על קורקינט חשמלי.
+  - ציטוט: „was killed in Tel Aviv on Sunday after being hit by a truck while riding an electric scooter.“
+  - [Calcalist CTech, Shimrit Perkol-Finkel killed in scooter accident, 3.2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3897312,00.html) · שורה 23 · confirmed
+- **c9** שמרית פרקול-פינקל נפטרה בתאונת דרכים ב-2021.
+  - ציטוט: „Sadly, Shimrit Perkol-Finkel passed away in a road accident in 2021.“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · שורה 9 · confirmed
+- **c65** לפי כלכליסט, פרקול-פינקל הייתה בת 45 ונותרו אחריה בן זוגה ושלוש בנותיה.
+  - ציטוט: „Perkol-Finkel was 45-years-old and is survived by her partner and three daughters.“
+  - [Calcalist CTech, Shimrit Perkol-Finkel killed in scooter accident, 3.2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3897312,00.html) · שורה 24 · confirmed
+- **c75** סלע אמר שעלות הבנייה בטכנולוגיה של ECOncrete גבוהה מהחלופה, כמו בכל טכנולוגיה.
+  - ציטוט: „like any technology, the cost of construction with our technology is higher than otherwise.“
+  - [Offshore Technology, interview with Ido Sella](https://www.offshore-technology.com/features/econcrete-ido-sella-interview/) · שורה 36 · confirmed
+- **c26** לפי CNN, החומר יקר עד 15% מבטון רגיל, אך סלע אמר שההגנה הביולוגית חוסכת למפתחים כסף בטווח הארוך.
+  - ציטוט: „Although the material is up to 15% more expensive than standard concrete, Sella said this“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 25 · confirmed
+- **c68** לפי ECOncrete, בפרויקט אמריקאי אחד שילוב הטכנולוגיה בשוברי גלים הפחית קנסות פיצוי סביבתי בכ-80%, כ-14 מיליון דולר.
+  - ציטוט: „technology in breakwaters reduced mitigation penalties by approximately 80%, or about 14 million USD.“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 14 · confirmed
+- **c72** לפי Global Cement, בפרויקט בניו יורק שילוב הטכנולוגיה מפחית את עלות הפיצוי הסביבתי ל-4 מיליון דולר.
+  - ציטוט: „the environmental benefits of the overall design and the concrete infrastructure reduce the mitigation costs to US$4m.“
+  - [Global Cement, Ido Sella, 2021](https://globalcement.com/magazine/articles/1229-econcrete-building-with-nature) · שורה 19 · confirmed
+- **c18** לפי CNN, יש אקולוגים שמזהירים שמבנים מעשה ידי אדם אינם יכולים לשכפל את מלוא התועלות האקולוגיות של קווי חוף טבעיים.
+  - ציטוט: „But some ecologists warn that man-made structures cannot replicate the full ecological benefits of natural shorelines.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 12 · confirmed
+- **c19** בת' סטריין מאוניברסיטת טסמניה, שניסתה מוצרי ECOncrete, אמרה שכל אימת שאפשר כדאי להימנע מבניית מבנים מלאכותיים נוספים.
+  - ציטוט: „Wherever possible, you should try to avoid building more artificial structures,“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 15 · confirmed
+- **c20** סטריין הוסיפה שפתרונות מבוססי טבע דורשים הרבה שטח ויכולים לקחת שנים להבשיל.
+  - ציטוט: „Strain added that nature-based solutions require a lot of space and can take years to mature.“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 18 · confirmed
+- **c24** לאונג אמר שבאזור החשוף לגלים חזקים ולשטפונות חלופות לבטון חייבות להיות עמידות מספיק כדי לעמוד בתקנות הבטיחות.
+  - ציטוט: „adding that in a region vulnerable to strong waves and flooding, concrete alternatives must be durable enough to meet safety regulations“
+  - [CNN Business, 4.10.2021](https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl) · שורה 22 · confirmed
+- **c57** פרקול-פינקל אמרה שעדיין אין רגולציה שמחייבת לכלול בפרויקטים את האלמנטים שהחברה מציעה.
+  - ציטוט: „there is still no regulation requiring the inclusion in these ventures of the elements we offer.“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 45 · confirmed
+- **c80** במאמר ב-Frontiers צוין שהיעילות והקיימות ארוכת הטווח של טכנולוגיות 'הפיכת האפור לירוק' נתונות עדיין למחקר מתמשך.
+  - ציטוט: „the efficacy and long-term sustainability of GTG EcoTech remain subject to ongoing research“
+  - [Frontiers in Climate, mini review, 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1529019) · שורה 9 · confirmed
+- **c74** במאמר ב-Frontiers in Climate צוין שמחבריו AL, YR ו-IS הועסקו על ידי ECOncrete Inc.
+  - ציטוט: „AL, YR, and IS were employed by ECOncrete Inc.“
+  - [Frontiers in Climate, mini review, 2025](https://www.frontiersin.org/articles/10.3389/fclim.2025.1529019) · שורה 49 · confirmed
+- **c67** לפי ECOncrete, בהשוואה לבטון מסורתי המבנים שלה תומכים בעד פי 2 מגוון ביולוגי, פי 7 אגירת פחמן ופי 16 איכות מים טובה יותר.
+  - ציטוט: „Compared to traditional concrete, ECOncrete structures support up to 2X more biodiversity, 7X more carbon storage, and 16X better water quality,“
+  - [ECOncrete, Resources & FAQs](https://econcretetech.com/?p=1026) · שורה 11 · confirmed
+- **c32** לפי סלע, מוצרי החברה עולים 5% עד 20% יותר מבטון מסורתי, בהתאם לגודל הפרויקט.
+  - ציטוט: „products cost between 5% to 20% more than traditional concrete, depending on the size of the project.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 10 · confirmed
+- **c55** לפי גלובס, תערובות הבטון הימיות של ECOncrete עולות 2–7% יותר מתערובות הבטון הרגילות.
+  - ציטוט: „The environmentally friendly marine concrete mixtures offered by ECOncrete cost 2-7% more than the usual concrete mixtures“
+  - [Globes, Israeli fish-friendly concrete co expanding to US](https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788) · שורה 46 · confirmed
+- **c40** לפי ה-Algemeiner, סלע הקים את ECOncrete יחד עם ד"ר שמרית פרקול-פינקל, שמתה באופן טראגי בתאונת קורקינט חשמלי במרץ.
+  - ציטוט: „who co-founded ECOncrete with marine biologist Dr. Shimrit Perkol-Finkel, who tragically died in an electric scooter accident in March.“
+  - [Algemeiner, 4.5.2021](https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/) · שורה 6 · confirmed
+- **c78** לפי הצהרת החברה, פרקול-פינקל הייתה מעורבת בתאונת דרכים ולא שרדה.
+  - ציטוט: „Yesterday afternoon, Shimrit was involved in a car accident and did not survive.“
+  - [Calcalist CTech, Shimrit Perkol-Finkel killed in scooter accident, 3.2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3897312,00.html) · שורה 26 · confirmed
+- **c-aud-20261127-1** לפי הארגון האירופי לפטנטים, עד 2022 שימש הבטון שלהם ביותר מארבעים פרויקטים בעשר מדינות.
+  - ציטוט: „to date, it has been used in over forty projects in ten countries“
+  - [European Patent Office, European Inventor Award 2022 finalists](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בדצמבר 2015 אישרה קרן BIRD הישראלית-אמריקאית מענק ל-ECOncrete, כדי לעבוד עם חברת הבטון בסר ממישיגן.
+  - ציטוט: „Approved Dec. 2015“
+  - [BIRD Foundation, project page: Bio-enhanced Drycast Concrete Products that Mitigate Climate Impact (Besser / ECOncrete Tech Ltd.)](https://www.birdf.com/?p=7151) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** European Patent Office, European Inventor Award 2022 finalists · official · https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/ido-sella-and-shimrit-perkol-finkel
+- **src2** CNN Business, 4.10.2021 · press · https://amp.cnn.com/cnn/2021/10/04/business/eco-concrete-ocean-biodiversity-climate-spc-intl
+- **src3** Globes, Israeli fish-friendly concrete co expanding to US · press · https://en.globes.co.il/en/article-israeli-fish-friendly-concrete-co-expanding-to-us-1001083788
+- **src4** Algemeiner, 4.5.2021 · press · https://www.algemeiner.com/2021/05/04/an-israeli-startups-concrete-bio-habitats-bring-life-back-to-urban-coastal-waters/
+- **src5** Offshore Technology, interview with Ido Sella · press · https://www.offshore-technology.com/features/econcrete-ido-sella-interview/
+- **src6** ISRAEL21c · press · https://archive.israel21c.org/?p=86785
+- **src7** ECOncrete, Resources & FAQs · organisation · https://econcretetech.com/?p=1026
+- **src8** Calcalist CTech, Tel Aviv Uses Underwater Concrete Structures to Increase Marine Biodiversity · press · https://calcalistech.com/ctech/articles/0,7340,L-3755920,00.html
+- **src9** Calcalist CTech, Shimrit Perkol-Finkel killed in scooter accident, 3.2021 · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3897312,00.html
+- **src10** Global Cement, Ido Sella, 2021 · press · https://globalcement.com/magazine/articles/1229-econcrete-building-with-nature
+- **src11** Frontiers in Climate, mini review, 2025 · press · https://www.frontiersin.org/articles/10.3389/fclim.2025.1529019
+- **src9001** BIRD Foundation, project page: Bio-enhanced Drycast Concrete Products that Mitigate Climate Impact (Besser / ECOncrete Tech Ltd.) · official · https://www.birdf.com/?p=7151
+
+## תמונות (8)
+
+- **m7** נמל חיפה, מבט מגג לעבר המזח, ספינת נוסעים ועגורני מכולות
+  - מקור: https://commons.wikimedia.org/wiki/File:007_2010-09-05_15-54-47_Tiltan.JPG · Wikimedia Commons · קרדיט: Manuel Schneider · רישיון: CC BY 3.0
+- **m8** עגורני מכולות בנמל חיפה, ובקצה השמאלי מזח שוחה מסלעים
+  - מקור: https://commons.wikimedia.org/wiki/File:117161_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m9** ספינת מכולות ליד מזח ועגורנים אדומים בנמל חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:117162_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m10** עגורנים כחולים על מזח בטון בנמל חיפה, עם העיר על הכרמל ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:117163_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m11** מכלית עוגנת ליד מזח בנמל חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:117164_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m12** נמל חיפה מן המים: ממגורות, עגורנים ומזחים
+  - מקור: https://commons.wikimedia.org/wiki/File:117165_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m13** ספינות משא עוגנות במימי נמל חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:117167_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m14** קיר מזח בטון בנמל חיפה, ומאחוריו מחסנים צבועים בציורי קיר
+  - מקור: https://commons.wikimedia.org/wiki/File:117169_haifa_and_the_port_of_haifa_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+
+## סרטונים (5)
+
+- **m1** ראיון של כלכליסט בסדרה "Business is an Adventure" עם ד"ר שמרית פרקול-פינקל, מייסדת ECOncrete. · https://www.youtube.com/watch?v=Tfuu0cmkAR0 · Calcalist | כלכליסט
+- **m2** ד"ר עידו סלע, ביולוג ימי ומייסד שותף, מספר בפודקאסט על דרכו להקמת ECOncrete ועל הפתרון להגנה על החיים בים. · https://www.youtube.com/watch?v=uKUWkUXXjlA · Andrew Lewin (HTPTO)
+- **m3** סרטון של נמל סן דייגו על טכנולוגיית הבטון של ECOncrete, שמעודדת היווצרות חיים ימיים על תשתיות חופיות. · https://www.youtube.com/watch?v=-ySXCDkbJRI · Port of San Diego
+- **m4** ד"ר שמרית פרקול-פינקל מציגה את הפרויקט המשותף של ECOncrete וחברת בסר, שנתמך בקרן BIRD. · https://www.youtube.com/watch?v=JEkwQoFRH-A · BIRD Foundation
+- **m5** סרטון של Nas Daily שמספר את סיפורה של ECOncrete ואת הדרך שבה היא מצילה את הים. · https://www.youtube.com/watch?v=TlfIGwXJqs4 · ECOncrete
+
+## מחלוקות (6)
+
+- בכמה פרויקטים ובכמה מדינות הותקנה הטכנולוגיה?
+  - הארגון האירופי לפטנטים: יותר מארבעים פרויקטים בעשר מדינות ‹c7›
+  - CNN: יותר מ-35 אתרים בשמונה שנים ‹c14›
+  - ECOncrete: יותר מ-40 פרויקטים ב-11 מדינות ו-8 ימים ‹c70›
+  - Offshore Technology: 40 פרויקטים ב-13 מדינות ותשעה ימים ‹c71›
+- עד כמה הבטון מגדיל את המגוון הביולוגי?
+  - סלע ל-CNN: יותר מפי שניים לעומת בטון רגיל ‹c15›
+  - ECOncrete: עד פי 2 מגוון ביולוגי, פי 7 אגירת פחמן ופי 16 איכות מים טובה יותר ‹c67›
+- כמה פחמן דו-חמצני אוגר הבטון למטר רבוע בשנה?
+  - הארגון האירופי לפטנטים: פוטנציאלית 120 גרם ‹c6›
+  - ECOncrete: עד 300 גרם ‹c69›
+- בכמה הבטון מקטין את פליטות הפחמן של התערובת?
+  - ה-Algemeiner: הפחתה של 30–46% לעומת תערובת מבוססת פורטלנד ‹c31›
+  - ECOncrete: עד 70% פחות, בשילוב צמנט סיגים או אפר פחם ‹c79›
+- בכמה הבטון של ECOncrete יקר יותר מבטון רגיל?
+  - CNN: עד 15% יותר ‹c26›
+  - סלע ל-Algemeiner: 5% עד 20% יותר, לפי גודל הפרויקט ‹c32›
+  - גלובס: 2–7% יותר ‹c55›
+- איך מתה שמרית פרקול-פינקל?
+  - הארגון האירופי לפטנטים: בתאונת דרכים ב-2021 ‹c9›
+  - ה-Algemeiner: בתאונת קורקינט חשמלי במרץ ‹c40›
+  - כלכליסט: משאית פגעה בה בתל אביב כשרכבה על קורקינט חשמלי ‹c64›
+  - הצהרת החברה: הייתה מעורבת בתאונת דרכים ולא שרדה ‹c78›
+
+## מה לא נמצא
+
+- הדף לא יודע בכמה פרויקטים ומדינות פועלת הטכנולוגיה היום; המספרים במקורות שונים זה מזה
+- עדיין לא ידוע עד כמה הטכנולוגיה יעילה ובת-קיימא לאורך זמן
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.thejc.com/news/world/brilliant-israeli-marine-ecologist-dies-in-car-accident-t
+- מחלוקת שנרשמה במחקר: נתוני הביצועים (פי 2 מגוון ביולוגי, פי 7 אגירת פחמן, פי 16 איכות מים, 70% פחות פחמן) מקורם בחברה עצמה ואינם מאומתים באופן עצמאי
+- מחלוקת שנרשמה במחקר: חוקרים כמו Beth Strain מאוניברסיטת טסמניה מסתייגים מבניית מבנים מלאכותיים נוספים ומעדיפים פתרונות היברידיים עם הגנות טבעיות
+- מחלוקת שנרשמה במחקר: גיל המייסדת Shimrit Perkol-Finkel במותה מדווח כ-45 או 46

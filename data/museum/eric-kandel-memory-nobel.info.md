@@ -1,0 +1,302 @@
+# דף מידע: אריק קנדל, ילד יהודי שברח מווינה, חשף איך המוח שומר זיכרונות וזכה בפרס נובל
+
+`eric-kandel-memory-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (62)
+
+- **c2** לפי אנציקלופדיה בריטניקה, קנדל הוא נוירוביולוג אמריקאי יליד אוסטריה, שזכה בפרס נובל לרפואה בשנת 2000 יחד עם קרלסון וגרינגארד.
+  - ציטוט: „is an Austrian-born American neurobiologist who, with Arvid Carlsson and Paul Greengard, was awarded the Nobel Prize for Physiology or Medicine in 2000“
+  - [Encyclopaedia Britannica, Eric Kandel](https://www.britannica.com/biography/Eric-Kandel) · שורה 12 · confirmed
+- **c3** לפי מגזין קולומביה, קנדל נולד בווינה ב-1929 להורים יהודים ממעמד הביניים הנמוך שהיו בעלי חנות צעצועים.
+  - ציטוט: „Kandel was born in Vienna in 1929 to lower-middle-class Jewish parents who owned a toy store.“
+  - [Columbia Magazine, Minding the Brain](https://magazine.columbia.edu/article/minding-brain) · שורה 10 · confirmed
+- **c6** לפי אתר פרס נובל, קנדל נולד בווינה וחי בה עד שמשפחתו היגרה לניו יורק ב-1939 כדי לברוח מהמשטר הנאצי.
+  - ציטוט: „Eric Kandel was born in Vienna, Austria, where he lived until his family emigrated to New York in 1939 to escape the Nazi regime.“
+  - [NobelPrize.org, עמוד העובדות על קנדל, פרס נובל לפיזיולוגיה או רפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/) · שורה 8 · confirmed
+- **c36** לפי הודעת נובל, קנדל החליט לחקור מודל פשוט, מערכת העצבים של שבלול הים אפליזיה, בעל כ-20,000 תאי עצב, רבים מהם גדולים.
+  - ציטוט: „He therefore decided to investigate a simpler experimental model, the nervous system of a sea slug, Aplysia. It has comparatively few nerve cells (around 20.000), many of which are rather large.“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 28 · confirmed
+- **c48** לפי הודעת נובל, קנדל הראה כיצד שינויים בתפקוד הסינפסות מרכזיים ללמידה ולזיכרון.
+  - ציטוט: „he has demonstrated how changes of synaptic function are central for learning and memory“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 11 · confirmed
+- **c49** אסיפת נובל בקרולינסקה החליטה להעניק את פרס נובל לפיזיולוגיה או רפואה לשנת 2000.
+  - ציטוט: „The Nobel Assembly at Karolinska Institutet has today decided to award The Nobel Prize in Physiology or Medicine for 2000“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 3 · confirmed
+- **c1** קנדל סיפר שנולד בווינה ב-7 בנובמבר 1929, אחד-עשר שנה אחרי התפרקות האימפריה האוסטרו-הונגרית.
+  - ציטוט: „I was born in Vienna on November 7, 1929, eleven years after the multiethnic Austro-Hungarian Empire fell apart following its defeat in World War I.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 2 · confirmed
+- **c40** לפי אתר נובל, פריצת הדרך של קנדל הגיעה ב-1970 במחקר על שבלול ים ב-NYU.
+  - ציטוט: „His breakthrough came in 1970 while he was at New York University studying a marine snail with a simple nervous system.“
+  - [NobelPrize.org, עמוד העובדות על קנדל, פרס נובל לפיזיולוגיה או רפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/) · שורה 10 · confirmed
+- **c62** לפי אתר נובל, קנדל פרופסור באוניברסיטת קולומביה מ-1974.
+  - ציטוט: „Kandel has been a professor at Columbia University since 1974.“
+  - [NobelPrize.org, עמוד העובדות על קנדל, פרס נובל לפיזיולוגיה או רפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/) · שורה 8 · confirmed
+- **c7** קנדל כתב שעוד לפני האנשלוס ב-1938 היה האנטישמיות מאפיין קבוע של החיים בווינה.
+  - ציטוט: „Even prior to the Anschluss in 1938, anti-Semitism was a chronic feature of Viennese life.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 3 · confirmed
+- **c8** קנדל תיאר שאחרי כניסת הנאצים המון וינאי התפרץ בהתלהבות לאומנית, הכה יהודים והרס את רכושם.
+  - ציטוט: „Viennese mobs erupted in nationalistic fervor, expressed by beating up Jews and destroying their property.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 15 · confirmed
+- **c12** קנדל סיפר שאביו נעצר בידי המשטרה יחד עם מאות גברים יהודים אחרים.
+  - ציטוט: „My father was rounded up by the police together with hundreds of other Jewish men.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 19 · confirmed
+- **c13** קנדל סיפר שאביו שוחרר כעבור כמה ימים רק מפני שלחם בצבא האוסטרו-הונגרי במלחמת העולם הראשונה.
+  - ציטוט: „He was released a few days later only because he had fought in the Austria-Hungarian army as a soldier in World War I.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 19 · confirmed
+- **c14** קנדל סיפר שכשחזרו לדירה כעבור כשבוע, כל מה שהיה שווה ערך נעלם, כולל הצעצועים שלו.
+  - ציטוט: „When we returned to our apartment a week or so after having been evicted, everything of value was gone, including my toys.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 19 · confirmed
+- **c15** קנדל סיפר שהוא ואחיו היגרו לארצות הברית באפריל 1939 והוריו בספטמבר 1939, ימים ספורים לפני פרוץ מלחמת העולם השנייה.
+  - ציטוט: „my brother and I next in April 1939, and finally my parents in September 1939, only days before World War II broke out“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 18 · confirmed
+- **c5** לפי אנציקלופדיה.קום, קנדל הפך לאזרח ארצות הברית באמצע שנות הארבעים.
+  - ציטוט: „Kandel graduated from the elementary school in 1944 and became a United States citizen during the mid-1940s.“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 17 · confirmed
+- **c20** קנדל סיפר שסבו לימד אותו עברית והוא נכנס לישיבת פלטבוש בסתיו 1939.
+  - ציטוט: „With his tutelage I entered the Yeshiva in the fall of 1939.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 24 · confirmed
+- **c19** קנדל כתב שהוא סבור שחוויות שנתו האחרונה בווינה עיצבו את העניין שלו בנפש, בהתנהגות אנשים, באי-הוודאות של המוטיבציה ובעמידותו של הזיכרון.
+  - ציטוט: „I cannot help but think that the experiences of my last year in Vienna helped to determine my later interests in the mind, in how people behave, the unpredictability of motivation, and the persistence of memory.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 20 · confirmed
+- **c21** קנדל סיפר שהתקבל להרווארד בעזרת מלגה, אחד משני תלמידים מתוך כ-1,400 בשכבתו.
+  - ציטוט: „was one of two students out of my class of about 1,400 to be admitted, both of us on scholarships“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 27 · confirmed
+- **c22** קנדל כתב שחברתו אנה קריס והוריה השפיעו עליו מאוד להתעניין בפסיכואנליזה.
+  - ציטוט: „Anna and her parents were very influential in getting me interested in psychoanalysis.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 29 · confirmed
+- **c23** קנדל כתב שהתקבל לבית הספר לרפואה של NYU, בתנאי שישלים דרישות קורס לפני כניסתו בסתיו 1952.
+  - ציטוט: „with the proviso that I complete the remaining course requirements before I entered medical school in the fall of 1952“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 31 · confirmed
+- **c24** קנדל מצטט את גרונדפסט שאמר לו שכדי להבין את הנפש צריך לחקור את המוח תא אחד בכל פעם.
+  - ציטוט: „to understand the mind we needed to look at the brain one cell at a time“
+  - [Columbia Magazine, Minding the Brain](https://magazine.columbia.edu/article/minding-brain) · שורה 4 · confirmed
+- **c25** קנדל כתב שקופלר לימד אותו לכבד את כוחה של הנוירוביולוגיה של חסרי חוליות.
+  - ציטוט: „Kuffler taught me to respect the power of invertebrate neurobiology.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 41 · confirmed
+- **c26** קנדל כתב שאשתו דניז יהודייה, ושאמה עזרה לאביה לברוח ממחנה ריכוז צרפתי.
+  - ציטוט: „Denise is also Jewish. Her mother helped her father escape from a French concentration camp“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 34 · confirmed
+- **c27** קנדל סיפר שדניז הייתה ילדה מוסתרת במנזר במשך שנתיים.
+  - ציטוט: „She was a hidden child in a convent for two years.“
+  - [Leo Baeck Institute, Leo Baeck Medal – Eric R. Kandel](https://www.lbi.org/news/leo-baeck-medal-eric-r-kandel/) · שורה 13 · confirmed
+- **c28** קנדל כתב שנישא לדניז עם סיום לימודי הרפואה ביוני 1956.
+  - ציטוט: „On graduating from medical school in June 1956, I married Denise“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 42 · confirmed
+- **c30** קנדל כתב שהמטופל ה.מ. איבד את היכולת להכניס מידע חדש לזיכרון ארוך טווח.
+  - ציטוט: „But, while retaining all cognitive functions, H.M. lost the ability to put new information into long-term memory.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 47 · confirmed
+- **c31** קנדל כתב שלשלי ניסח את חוק פעולת ההמון, לפיו הזיכרון אינו מקומי באזור מסוים בקליפת המוח אלא תכונה מבוזרת.
+  - ציטוט: „Lashley formulated the law of mass action, according to which memory is not localized to any specific region of the cortex but was a distributed property of the cortex as a whole.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 48 · confirmed
+- **c63** לפי סיינטיפיק אמריקן, ב-1894 הציע רמון אי קחאל שזיכרון נשמר בצמיחת קשרים חדשים בין נוירונים.
+  - ציטוט: „In 1894 Ramón y Cajal suggested that memory is stored not in neurons“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 24 · confirmed
+- **c37** לפי סיינטיפיק אמריקן, לאפליזיה רק 20,000 נוירונים, רבים גדולים דיים כדי לראותם בעין בלתי מזוינת.
+  - ציטוט: „The strange, squishy beast has only 20,000 neurons, many big enough to see with the naked eye and easy to probe and monitor with electrodes and sensors.“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 18 · confirmed
+- **c32** לפי מגזין קולומביה, קנדל בחר בנוירונים של אפליזיה למרות עידוד לרעה ממדענים שחשבו שהתנהגות אנושית מורכבת מדי להסקה ממערכות פשוטות.
+  - ציטוט: „contrary to contemporary thinking and despite discouragement from other neuroscientists, who thought human behavior was too complex to be inferred from simple systems.“
+  - [Columbia Magazine, Minding the Brain](https://magazine.columbia.edu/article/minding-brain) · שורה 13 · confirmed
+- **c34** לפי מגזין קולומביה, קנדל שהה 14 חודשים בפריז ב-1962 וב-1963 לצד לדיסלב טאוק.
+  - ציטוט: „Kandel spent 14 months in 1962 and 1963 in Paris working with Ladislav Tauc“
+  - [Columbia Magazine, Minding the Brain](https://magazine.columbia.edu/article/minding-brain) · שורה 14 · confirmed
+- **c41** לפי הודעת נובל, קנדל מצא שגירויים מסוימים החזקו את רפלקס ההגנה של השבלול, והחיזוק נמשך ימים ושבועות.
+  - ציטוט: „This strengthening of the reflex could remain for days and weeks and was thus a form of learning.“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 29 · confirmed
+- **c45** לפי סיינטיפיק אמריקן, השבלולים למדו באותו מעגל של 30 נוירונים, למרות הבדלים במהירות הלמידה.
+  - ציטוט: „although the slugs varied in how quickly they absorbed their lessons, they all learned by using the same 30-neuron circuit“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 21 · confirmed
+- **c52** לפי סיינטיפיק אמריקן, קנדל גילה באפליזיה שלומדים לא על ידי שינוי נוירונים אלא על ידי חיזוק או בניית סינפסות חדשות ביניהם.
+  - ציטוט: „Kandel revealed that we learn not by altering neurons but by strengthening or building new synapses, or connections, between them“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 7 · confirmed
+- **c46** לפי סיינטיפיק אמריקן, זיכרון קצר טווח נוצר בחיזוק סינפסות קיימות, וזיכרון ארוך טווח דורש יצירת סינפסות חדשות.
+  - ציטוט: „although short-term memory is created by strengthening existing synapses, long-term memory requires the creation of new synapses“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 22 · confirmed
+- **c44** לפי הודעת נובל, זיכרון ארוך טווח, בניגוד לקצר טווח, דורש יצירת חלבונים חדשים.
+  - ציטוט: „In contrast to short term memory, long term memory requires that new proteins are formed.“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 31 · confirmed
+- **c47** לפי הודעת נובל, קנדל הראה שאותם שינויים ארוכי טווח בתפקוד הסינפסה חלים גם על יונקים.
+  - ציטוט: „He has been able to show that the same type of long term changes of synaptic function that can be seen during learning in the sea slug also applies to mammals.“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 32 · confirmed
+- **c64** לפי סיינטיפיק אמריקן, המודל הסינפטי של קחאל נותר רדום עד שקנדל הוכיח אותו בשנות השישים.
+  - ציטוט: „lay dormant--that is, until Kandel proved it in the 1960s“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 24 · confirmed
+- **c53** לפי סיינטיפיק אמריקן, צוות במעבדתו של קנדל גילה שחלבון בשם CPEB ממלא תפקיד מפתח בשימור זיכרון ארוך טווח.
+  - ציטוט: „that a protein called CPEB plays a key role in“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 31 · confirmed
+- **c50** לפי הודעת נובל, ההבנה של מנגנוני הזיכרון עשויה להגדיל את האפשרות לפתח תרופות לשיפור זיכרון בחולי דמנציה.
+  - ציטוט: „the possibilities to develop new types of medication to improve memory function in patients with different types of dementia may be increased“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 33 · confirmed
+- **c51** לפי אנציקלופדיה.קום, ב-1998 קנדל הקים עם וולטר גילברט את חברת Memory Pharmaceuticals.
+  - ציטוט: „In 1998, Kandel co-founded Memory Pharmaceuticals with Dr. Walter Gilbert, a Nobel Laureate and Harvard professor“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 24 · confirmed
+- **c61** לפי ביקורת ב-PMC, ספרו של קנדל מסתיים בשיחת טלפון שהודיעה על זכייתו בנובל, במקרה ביום כיפור.
+  - ציטוט: „ends with an equally startling yet profoundly more hopeful phone call, coincidentally on Yom Kippur, announcing that he has been awarded a Nobel Prize“
+  - [PMC, מאמר על קנדל (נמצא בחיפוש; לוודא את הפרטים)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1450387) · שורה 6 · confirmed
+- **c54** לפי אוניברסיטת לייק פורסט, קנדל הזכיר למאחלים מווינה שמדובר בפרס נובל אמריקאי.
+  - ציטוט: „He reminded his well-wishers that it was an American Nobel Prize.“
+  - [Lake Forest College, A Memorable Memoir: The Moving Life of Eric Kandel](https://www.lakeforest.edu/news/a-memorable-memoir-the-moving-life-of-eric-kandel) · שורה 3 · confirmed
+- **c57** לפי אוניברסיטת לייק פורסט, קנדל ארגן סימפוזיון באוסטריה ונפגש עם פקידים כדי ללמד אזרחים על תפקיד המדינה בשואה.
+  - ציטוט: „Years after, Kandel used his influence to organize a symposium in Austria and met with officials to educate Austrian citizens“
+  - [Lake Forest College, A Memorable Memoir: The Moving Life of Eric Kandel](https://www.lakeforest.edu/news/a-memorable-memoir-the-moving-life-of-eric-kandel) · שורה 12 · confirmed
+- **c58** לפי אוטוביוגרפיה של קנדל, הוא קיבל אזרחות כבוד של העיר וינה ב-2009.
+  - ציטוט: „Honorary Citizenship of the City of Vienna, Austria, 2009“
+  - [Society for Neuroscience, History of Neuroscience in Autobiography, vol. 9, Kandel](https://sfn.org/~/media/SfN/Documents/TheHistoryofNeuroscience/Volume 9/HON_V9Kandel.ashx) · שורה 5 · confirmed
+- **c60** קנדל קיבל את מדליית ליאו בק במרכז להיסטוריה יהודית ב-17 בנובמבר 2015.
+  - ציטוט: „accepted the Leo Baeck Medal at the Center for Jewish History on November 17, 2015“
+  - [Leo Baeck Institute, Leo Baeck Medal – Eric R. Kandel](https://www.lbi.org/news/leo-baeck-medal-eric-r-kandel/) · שורה 2 · confirmed
+- **c17** קנדל כתב שאחיו לואיס נולד ב-14 בנובמבר 1924.
+  - ציטוט: „My brother Lewis was born on November 14, 1924.“
+  - [NobelPrize.org, אוטוביוגרפיה של קנדל](https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/) · שורה 7 · confirmed
+- **c35** לפי אנציקלופדיה.קום, קנדל שהה בפריז 16 חודשים לפני שחזר להרווארד.
+  - ציטוט: „After 16 months in Paris, Kandel returned to Harvard Medical School.“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 21 · confirmed
+- **c42** לפי הודעת נובל, גירויים חלשים יוצרים זיכרון קצר טווח שנמשך מדקות עד שעות.
+  - ציטוט: „Eric Kandel showed initially that weaker stimuli give rise to a form of short term memory, which lasts from minutes to hours.“
+  - [NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000](https://www.nobelprize.org/prizes/medicine/2000/press-release/) · שורה 30 · confirmed
+- **c43** לפי אנציקלופדיה.קום, גירוי חלש יצר אצל השבלולים זיכרון קצר טווח שנמשך כמה שעות או ימים.
+  - ציטוט: „A weaker stimulus in slugs resulted in short-term memory that lasted several hours or days.“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 22 · confirmed
+- **c38** לפי סיינטיפיק אמריקן, האפליזיה גדולה, באורך של עד כשלושים סנטימטר ומשקל של שישה פאונד.
+  - ציטוט: „It is big--up to a foot long and six pounds--and bruise-purple from gorging on seaweed.“
+  - [Scientific American, Eric Kandel: From Mind to Brain and Back Again](https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/) · שורה 6 · confirmed
+- **c39** לפי אנציקלופדיה.קום, האפליזיה באורך של חמישה אינץ'.
+  - ציטוט: „Aplysia, which are five inches long, breathe through gills.“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 21 · confirmed
+- **c65** לפי האנציקלופדיה של מוזיאון ארצות הברית לזכר השואה, ליל הבדולח התרחש בלילה שבין 9 ל-10 בנובמבר 1938.
+  - ציטוט: „On the night of November 9–10, 1938, Nazi German leaders unleashed a nationwide anti-Jewish riot.“
+  - [USHMM, Holocaust Encyclopedia, Kristallnacht](https://encyclopedia.ushmm.org/content/en/article/kristallnacht) · שורה 79 · confirmed
+- **c66** קנדל ואחיו נסעו לפני ההורים.
+  - ציטוט: „And when my parents came they also joined us in that apartment.“
+  - [Web of Stories: Eric Kandel interview, leaving Vienna and arriving in Brooklyn](https://webofstories.com/play/56094?o=MS) · שורה 43 · confirmed
+- **c67** קנדל ואחיו נסעו לפני ההורים.
+  - ציטוט: „My grandparents left in February. We left at the beginning of April.“
+  - [Web of Stories: Eric Kandel interview, leaving Vienna and arriving in Brooklyn](https://webofstories.com/play/56094?o=MS) · שורה 39 · confirmed
+- **c68** ב-1957 הצטרף קנדל למעבדה לנוירופיזיולוגיה במכוני הבריאות הלאומיים בארצות הברית.
+  - ציטוט: „In 1957, Kandel began doing research at the National Institutes of Health Laboratory of Neurophysiology.“
+  - [Encyclopedia.com, Kandel, Eric](https://www.encyclopedia.com/books/culture-magazines/kandel-eric) · שורה 18 · confirmed
+- **c71** נשיא אוסטריה תומאס קלסטיל התקשר לקנדל אחרי הזכייה.
+  - ציטוט: „And when he won the Nobel Prize in 2000, he got a call from the Austrian president.“
+  - [Jewish Journal: article on Eric Kandel](https://jewishjournal.com/community/69040/) · שורה 5 · confirmed
+- **c72** נשיא אוסטריה תומאס קלסטיל התקשר לקנדל אחרי הזכייה.
+  - ציטוט: „I was soon contacted by the president of Austria at the time, Thomas Klestil, who wanted to know how his country could recognize me.“
+  - [Jewish Journal: article on Eric Kandel](https://magazine.columbia.edu/article/your-brain-klimt) · שורה 31 · confirmed
+- **c73** קנדל אמר שזה לא היה פרס נובל אוסטרי, אלא פרס נובל יהודי-אמריקאי.
+  - ציטוט: „This is an American Nobel Prize and a Jewish Nobel Prize.“
+  - [The Columbia Current: The Life of a Laureate (Eric Kandel)](https://www.columbia-current.org/dr-eric-kandel---netana-markovitz.html) · שורה 35 · confirmed
+- **c76** ספרו "In Search of Memory" זכה בפרס לוס אנג'לס טיימס לשנת 2006.
+  - ציטוט: „Winner — Los Angeles Times Book Prize, 2006“
+  - [W. W. Norton: In Search of Memory (Eric R. Kandel), Awards](https://wwnorton.co.uk/books/9780393329377-in-search-of-memory) · שורה 12 · confirmed
+- **c77** אחיו נקרא לודוויג, והיה בן 14 כשהפליגו לארצות הברית
+  - ציטוט: „Eric and his brother Ludwig, who was 14 years old at the time,“
+  - [Leo Baeck Institute: Eric Kandel, biographical record](https://www.lbi.org/griffinger/record/5573649) · שורה 32 · confirmed
+
+## מקורות (18)
+
+- **src1** Encyclopaedia Britannica, Eric Kandel · reference · https://www.britannica.com/biography/Eric-Kandel · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** Columbia Magazine, Minding the Brain · press · https://magazine.columbia.edu/article/minding-brain
+- **src3** NobelPrize.org, עמוד העובדות על קנדל, פרס נובל לפיזיולוגיה או רפואה 2000 · official · https://www.nobelprize.org/prizes/medicine/2000/kandel/facts/
+- **src4** NobelPrize.org, הודעה לעיתונות, פרס נובל לרפואה 2000 · official · https://www.nobelprize.org/prizes/medicine/2000/press-release/
+- **src5** NobelPrize.org, אוטוביוגרפיה של קנדל · official · https://www.nobelprize.org/prizes/medicine/2000/kandel/biographical/
+- **src6** Encyclopedia.com, Kandel, Eric · reference · https://www.encyclopedia.com/books/culture-magazines/kandel-eric
+- **src8** Leo Baeck Institute, Leo Baeck Medal – Eric R. Kandel · organisation · https://www.lbi.org/news/leo-baeck-medal-eric-r-kandel/
+- **src9** Scientific American, Eric Kandel: From Mind to Brain and Back Again · press · https://www.scientificamerican.com/article/eric-kandel-from-mind-to-brain-and-back/
+- **src10** PMC, מאמר על קנדל (נמצא בחיפוש; לוודא את הפרטים) · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC1450387
+- **src11** Lake Forest College, A Memorable Memoir: The Moving Life of Eric Kandel · press · https://www.lakeforest.edu/news/a-memorable-memoir-the-moving-life-of-eric-kandel
+- **src12** Society for Neuroscience, History of Neuroscience in Autobiography, vol. 9, Kandel · press · https://sfn.org/~/media/SfN/Documents/TheHistoryofNeuroscience/Volume 9/HON_V9Kandel.ashx
+- **src13** USHMM, Holocaust Encyclopedia, Kristallnacht · reference · https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+- **src14** Web of Stories: Eric Kandel interview, leaving Vienna and arriving in Brooklyn · video · https://webofstories.com/play/56094?o=MS
+- **src15** Jewish Journal: article on Eric Kandel · press · https://jewishjournal.com/community/69040/
+- **src16** Jewish Journal: article on Eric Kandel · press · https://magazine.columbia.edu/article/your-brain-klimt
+- **src17** The Columbia Current: The Life of a Laureate (Eric Kandel) · press · https://www.columbia-current.org/dr-eric-kandel---netana-markovitz.html
+- **src18** W. W. Norton: In Search of Memory (Eric R. Kandel), Awards · other · https://wwnorton.co.uk/books/9780393329377-in-search-of-memory
+- **src19** Leo Baeck Institute: Eric Kandel, biographical record · organisation · https://www.lbi.org/griffinger/record/5573649
+
+## תמונות (24)
+
+- **m1** דיוקן של קנדל המבוגר, עם משקפיים ועניבת פרפר אדומה מנוקדת, ומיקרופון קטן ליד הפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eric_Kandel_01.JPG · Wikimedia Commons · קרדיט: Bengt Oberger · רישיון: CC BY-SA 4.0
+- **m2** קנדל מדבר אל הקהל עם מיקרופון ביד, מול שלט של אירוע בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289874062933%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m3** צילום שחור-לבן של אריק קנדל (משמאל) ודונלד פרדריקסון, מנהל המכונים הלאומיים לבריאות בארה"ב, אוחזים יחד מסמך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eric_R._Kandel_and_Donald_S._Fredrickson_%28from_the_IHM_collection%2C_number_A016813%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** קנדל בעניבת פרפר אדומה משוחח בחיוך עם גבר מבוגר באירוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873939955%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m5** קנדל מדבר אל הקהל עם מיקרופון ביד, מול שלט האירוע בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873958844%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m6** קנדל עומד לצד שני גברים בחליפות באירוע בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289874072423%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m7** קנדל מצטלם בחיוך לצד גבר בחליפה כהה, ליד דלת בניין ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873944286%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m8** קנדל מצטלם בחיוך לצד גבר שפמפם בחליפה כחולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873941605%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m9** קנדל מחייך למצלמה לצד גבר מבוגר בז'קט כחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873938335%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m16** קנדל משוחח בחיוך עם אנשים באירוע לצד הקנצלר ורנר פיימן, לפי תיאור הארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Initiative_f%C3%BCr_Bundeskanzler_Werner_Faymann%22_l%C3%A4dt_zu_%22Wir_reden_%C3%BCber_morgen%22_mit_Nobelpreistr%C3%A4ger_Eric_Kandel_%289873956495%29.jpg · Wikimedia Commons · קרדיט: SPÖ Presse und Kommunikation · רישיון: CC BY-SA 2.0
+- **m17** לוח זיכרון בבניין ברחוב זברינגגסה 8 בווינה, ובו שמות מי שגורשו, ביניהם אריק קנדל, שגורש ב-1939.
+  - מקור: https://commons.wikimedia.org/wiki/File:1090-severingasse-8-eric-kandel.jpg · Wikimedia Commons · קרדיט: WWWeb.pix · רישיון: CC BY-SA 4.0
+- **m18** קנדל מסביר את הבסיס הפיזיולוגי של הזיכרון בפורום הכלכלי העולמי בדאבוס, ינואר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eric_Kandel_World_Economic_Forum_2013.jpg · Wikimedia Commons · קרדיט: World Economic Forum · רישיון: CC BY-SA 2.0
+- **m19** קנדל מצטלם בחיוך עם רוברט פולק (משמאל) וליזה הירט (מימין).
+  - מקור: https://commons.wikimedia.org/wiki/File:Faculty_%E2%80%9CFridays%E2%80%9D_with_Nobel_Laureate_Eric_Kandel.png · Wikimedia Commons · קרדיט: Noa Herman · רישיון: CC BY-SA 4.0
+- **m20** קנדל בשיחה עם ג'ף קונס וזינב בדאווי בדיאלוג שבוע נובל בשטוקהולם, 2014.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Week_Dialogue_2014_01.JPG · Wikimedia Commons · קרדיט: Bengt Oberger · רישיון: CC BY-SA 4.0
+- **m21** בניין בסברינגגסה 8 בווינה, שעליו לוח זיכרון לנרדפים, ובהם אריק קנדל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Severingasse_8_-_1090_wien.jpg · Wikimedia Commons · קרדיט: WWWeb.pix · רישיון: CC BY-SA 4.0
+- **m23** ביצים של שבלול ים מסוג אפליזיה על חוף חולי בניו זילנד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_eggs_by_Nick_Longrich.jpg · Wikimedia Commons · קרדיט: NickLongrich · רישיון: CC BY-SA 4.0
+- **m24** איור של מערכת העצבים של שבלול הים אפליזיה, עם הגרעינים המסומנים באותיות.
+  - מקור: https://commons.wikimedia.org/wiki/File:EB1911_Gastropoda_-_Nervous_system_of_Aplysia.jpg · Wikimedia Commons · קרדיט: After Spengel. · רישיון: Public domain
+- **m25** לוח לימוד ישן עם איור אנטומי של שבלול הים אפליזיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:MAC_TAV_0019_Tavola_parietale_Aplysia_Molluschi_Sistema_respiratorio.jpg · Wikimedia Commons · קרדיט: UnknownUnknown · רישיון: Public domain
+- **m26** איור משנת 1854 של שבלול הים אפליזיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Natural_History_-_Mollusca_-_Aplysia.png · Wikimedia Commons · קרדיט: Philip Henry Gosse · רישיון: Public domain
+- **m27** שבלול ים ממשפחת אפליזיה על החוף, צולם באפריל 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_01.jpg · Wikimedia Commons · קרדיט: WendyAvilesR · רישיון: CC BY-SA 4.0
+- **m29** שבלול ים מסוג Aplysia argus בים בפיליפינים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_argus_%2827699211652%29.jpg · Wikimedia Commons · קרדיט: Rickard Zerpe · רישיון: CC BY-SA 2.0
+- **m30** שבלול ים מסוג Aplysia brasiliana על חוף בפלורידה, מארס 2014.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_brasiliana_%28mottled_sea_hare%29_%28Sanibel_Island%2C_Florida%2C_USA%29_1_%2824011709203%29.jpg · Wikimedia Commons · קרדיט: James St. John · רישיון: CC BY 2.0
+- **m31** צילום מיקרוסקופי של גרעיני עצב בלועיים של שבלול הים אפליזיה קליפורניקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_californica_buccal_ganglia.jpg · Wikimedia Commons · קרדיט: Alex Proekt, Jane Wong, Yuriy Zhurov, Nataliya Kozlova, Klaudiusz R. Weiss, Vladimir Brezina. · רישיון: CC BY 2.5
+- **m32** שבלול ים מסוג אפליזיה קליפורניקה, מין שנחקר במחקרי מוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aplysia_californica_NHGRI-79108.jpg · Wikimedia Commons · קרדיט: Columbia University, New York · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m10** הרצאת הנובל של אריק קנדל, שנישאה ב-8 בדצמבר 2000 באולם אדם במכון קרולינסקה בשטוקהולם, בהפקת ערוץ פרס נובל. · https://www.youtube.com/watch?v=a8lmgAh9uZE · Nobel Prize
+- **m11** הרצאה של קנדל על שתי מערכות הזיכרון הגדולות של המוח, מתוך ערוץ ResearchChannel. · https://www.youtube.com/watch?v=K0cnyqzqgkQ · ResearchChannel
+- **m12** שיחה של רוברט רייט עם קנדל על מחקר הזיכרון שזיכה אותו בנובל ועל ההבדל בין שכחה רגילה לאלצהיימר. · https://www.youtube.com/watch?v=Dpf5P-xW9eQ · NonzeroClips
+- **m13** שיחה של ניק ספיצר עם קנדל בסדרה UCSD Guestbook של ערוץ UCTV. · https://www.youtube.com/watch?v=rHx32Erpyfo · University of California Television (UCTV)
+- **m14** הצגת קנדל, נוירוביולוג זוכה נובל מאוניברסיטת קולומביה, באירוע של מרכז 92nd Street Y בניו יורק. · https://www.youtube.com/watch?v=6MyYp9TGwcY · The 92nd Street Y, New York
+
+## מחלוקות (4)
+
+- מה שם אחיו של קנדל?
+  - קנדל כתב שאחיו לואיס נולד ב-14 בנובמבר 1924 ‹c17›
+  - אחיו נקרא לודוויג, והיה בן 14 כשהפליגו לארצות הברית ‹c77›
+- כמה זמן שהה קנדל בפריז?
+  - לפי מגזין קולומביה, 14 חודשים, ב-1962 וב-1963 ‹c34›
+  - לפי אנציקלופדיה.קום, 16 חודשים, לפני שחזר להרווארד ‹c35›
+- כמה זמן נמשך זיכרון קצר טווח באפליזיה?
+  - לפי הודעת נובל, מדקות עד שעות ‹c42›
+  - לפי אנציקלופדיה.קום, כמה שעות או ימים ‹c43›
+- מה גודלה של האפליזיה?
+  - לפי סיינטיפיק אמריקן, עד כשלושים סנטימטר אורך ומשקל של שישה פאונד ‹c38›
+  - לפי אנציקלופדיה.קום, חמישה אינץ' אורך ‹c39›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזה תאריך התרחש ליל הבדולח? · https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: תאריך ליל הבדולח: Columbia Magazine מציב אותו יומיים אחרי יום הולדתו התשיעי (7.11.1938), ו-Scientific American מציין 9.11.1938, והסיכום שנמצא בחיפוש נתן 7.11.
+- מחלוקת שנרשמה במחקר: קנדל עצמו דחה את ההגדרה "זוכה נובל אוסטרי" וטען שמדובר בפרס "אמריקאי-יהודי", בעוד התקשורת והפוליטיקאים בווינה ביקשו לתאר אותו כאוסטרי.
+- מחלוקת שנרשמה במחקר: הפרס חולק עם ארביד קרלסון ופול גרינגארד על 'העברת אותות במערכת העצבים', ותרומתו של קנדל היא בעיקר הזיכרון.
+- מחלוקת שנרשמה במחקר: אין עדות בחיפוש לכך שקנדל ישראלי או שעבד בישראל. הבסיס להכללתו באתר הוא היותו יהודי, ויש לוודא זאת בעמודי הביוגרפיה.

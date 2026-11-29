@@ -1,0 +1,264 @@
+# דף מידע: מיכאל היידלברגר פיתח חיסון לדלקת ריאות, שנוסה בהצלחה על מתגייסי חיל האוויר ב-1944
+
+`michael-heidelberger-pneumonia-vaccine` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c3** לפני הופעת הסולפונמידים ואחר כך הפניצילין, התפרצויות שנתיות של דלקת ריאות, המחלה העיקרית שנגרמת מהפנאומוקוק, גרמו לעומס בבתי החולים בערים מדי חורף.
+  - ציטוט: „annual outbreaks of pneumonia, the principal disease caused by pneumococcal infection, kept city hospitals periodically jammed with the sick each winter“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 15 · confirmed
+- **c26** היידלברגר פיתח במלחמת העולם השנייה חיסון פשוט נגד דלקת ריאות פנאומוקוקית, איום בריאותי חמור בקרב חיילים.
+  - ציטוט: „During World War II Heidelberger developed a simple vaccine against pneumococcal pneumonia, like other infectious diseases a serious health threat among soldiers.“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X52) · שורה 37 · confirmed
+- **c19** לפי הספריה הלאומית לרפואה של ארה"ב, החיסון נבדק בהצלחה ב-1944 בקרב מגויסי חיל האוויר של הצבא.
+  - ציטוט: „a simple but effective vaccine against several forms of pneumonia, which was successfully tested among Army Air Force recruits in 1944.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 18 · confirmed
+- **c17** כיום מומלץ שאנשים בסיכון גבוה לדלקת ריאות פנאומוקוקית, בעיקר קשישים, יקבלו בכל סתיו זריקה של תערובת פוליסכרידים.
+  - ציטוט: „It is now generally recommended that people who are at particular risk of coming down with pneumococcal pneumonia, especially the elderly, receive each autumn an injection“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c20** לפי לוח הזמנים של הספריה הלאומית לרפואה, ב-1944 פותח חיסון מבוסס פוליסכריד נגד כמה סוגים נפוצים של דלקת ריאות, ונבדק בהצלחה בחניכי צבא ארה"ב.
+  - ציטוט: „Developed polysaccharide-based vaccine against several common types of pneumonia, which was successfully tested in U.S. Army trainees“
+  - [U.S. National Library of Medicine, Profiles in Science: Brief Chronology](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-information) · שורה 14 · confirmed
+- **c12** בניסוי במחנה צבא בדרום דקוטה הוזרקו 8,500 איש בקבוצה אחת בפוליסכריד מסוגים I, II, V ו-VII.
+  - ציטוט: „In the trial he organized at an Army Camp in South Dakota, 8,500 individuals in one group were each injected with 1 ml containing“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c21** לפי תיעוד הארכיון, הניסוי נערך בקרב 20,000 מתגייסים בבסיס אוויר בסיוּקס פולס שבדרום דקוטה, והוכיח שחיסון מתערובת פוליסכרידים מארבעה סוגי פנאומוקוק יעיל.
+  - ציטוט: „The trial, carried out among 20,000 trainees at an air base in Sioux Falls, South Dakota, proved that a vaccine made from a mixture of purified capsular polysaccharides from four different types of pneumococcus“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X173) · שורה 6 · confirmed
+- **c48** היידלברגר קיבל חמישה עשר תארי כבוד ו-46 מדליות, ציונים לשבח ופרסים, ובהם שני פרסי לסקר ב-1953 וב-1978.
+  - ציטוט: „Heidelberger received fifteen honorary degrees and 46 medals, citations, and awards for his work, including two Albert Lasker Awards in 1953 and 1978“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 20 · confirmed
+- **c49** לפי אנציקלופדיה.קום, פרס לסקר ניתן לו פעמיים, ב-1952 וב-1978, והמדליה הלאומית למדע ב-1967.
+  - ציטוט: „including the National Medal of Science in 1967 and the prestigious Albert Lasker Award twice, in 1952 and 1978“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 17 · confirmed
+- **c62** סבו של היידלברגר היה יהודי גרמני שהיגר לארצות הברית בעקבות המהפכה הגרמנית של 1848, לפי הספריה הלאומית לרפואה.
+  - ציטוט: „His paternal grandfather, also named Michael, was a German Jew who had emigrated to the United States in the wake of the German Revolution of 1848.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 4 · confirmed
+- **c1** סבו וסבתו של היידלברגר היו יהודים גרמנים שהיגרו לארצות הברית בסביבות 1850, לפי ההספד של האקדמיה הלאומית למדעים.
+  - ציטוט: „His grandparents were German Jews who had immigrated to the United States around 1850.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 80, Herman N. Eisen, 2001](https://www.nasonline.org/wp-content/uploads/2024/06/heidelberger-michael.pdf) · שורה 8 · confirmed
+- **c66** לפי הספריה הלאומית לרפואה, אחיו הצעיר של היידלברגר נקרא דיוויד ונולד 21 חודשים אחריו.
+  - ציטוט: „a younger brother, David, was born 21 months after Michael.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 4 · confirmed
+- **c4** בהתפרצויות מסוימות שיעורי התמותה הגיעו עד 25 אחוזים מפנאומוקוק מסוג II.
+  - ציטוט: „Death rates varied and in some outbreaks were as high as 25 percent from the type II pneumococcus.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 15 · confirmed
+- **c5** הטיפול היעיל היחיד ברוב שנות ה-20 וה-30 היה הזרקת נסיוב ייעודי לסוג החיידק, שיוצר בידי חברות תרופות מסוסים וארנבות.
+  - ציטוט: „The only effective treatment throughout most of the 1920s and 1930s involved the injection of type-specific antisera, produced by pharmaceutical companies from horses and rabbits injected with killed pneumococci.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 15 · confirmed
+- **c7** הטיפול דרש הקלדה מדויקת של החיידק האחראי למחלתו של כל חולה.
+  - ציטוט: „The treatment required accurate typing of the organism responsible for the individual patient’s disease“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 15 · confirmed
+- **c6** מי שחי באותה תקופה זוכר כיצד משפחות חששו מהאבחנה של דלקת ריאות אצל בן משפחה.
+  - ציטוט: „Those alive at the time remember how families dreaded the diagnosis in a family member.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 15 · confirmed
+- **c60** ב-1917, לאחר הכרזת המלחמה על גרמניה, מונה היידלברגר לקצין בחיל הרפואה (Sanitary Corps) והוצב במכון רוקפלר.
+  - ציטוט: „After the United States declared war on Germany in April 1917, Heidelberger was commissioned in the Sanitary Corps and assigned to the Rockefeller Institute.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 14 · confirmed
+- **c61** בעבודתו עם ג'ייקובס פיתח היידלברגר תרופה נגד מחלת השינה האפריקנית, ובהוקרה על כך קיבל עיטור לאופולד השני הבלגי.
+  - ציטוט: „In recognition of its value in treating sleeping sickness, a serious problem in the Belgian Congo, he shared with Jacobs and others the Belgian Order of Leopold II award.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 10 · confirmed
+- **c37** אייברי ביקש להעניין את היידלברגר בטבע הכימי של חומר הקפסולה, ופלקסנר שכנע אותו להצטרף לקבוצת הפנאומוקוק.
+  - ציטוט: „He sought to interest Heidelberger in its chemical nature, and Flexner finally persuaded Heidelberger to join“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 17 · confirmed
+- **c36** הבחירה בסוג II הייתה מוצלחת בגלל שפע החיידק ופשטות מבנה הקפסולה שלו.
+  - ציטוט: „The choice of type II proved to be fortunate not only because of its abundance but also because of the structural simplicity of its capsule.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 18 · confirmed
+- **c35** ככל שחומר הקפסולה טוהר, תכולת החנקן בו ירדה באופן מפתיע.
+  - ציטוט: „As material of increasing purity was isolated, however, Heidelberger found that the nitrogen content surprisingly decreased progressively.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 18 · confirmed
+- **c33** ב-1923 דיווחו היידלברגר ואייברי שהחומר שבקפסולת הפנאומוקוק, הקובע את סוג החיידק ואת עוצמתו המחלימה, מורכב מפוליסכרידים.
+  - ציטוט: „In 1923, Heidelberger and Avery reported that this capsular substance, which determined the specific type of pneumococcus and, with it, its virulence, consisted of polysaccharides“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 16 · confirmed
+- **c34** הגילוי הפריך את ההנחה הרווחת בין מדענים שרק חלבונים יכולים לשמש אנטיגנים.
+  - ציטוט: „It also disproved prevailing assumptions among scientists that only proteins could act as antigens.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 16 · confirmed
+- **c52** היידלברגר לא הוצעה לו משרה קבועה במכון רוקפלר, ופלקסנר דחק בו להמשיך הלאה.
+  - ציטוט: „Heidelberger was not offered a permanent position there and was urged by Flexner, the director, to move on.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 20 · confirmed
+- **c51** פלקסנר, מנהל מכון רוקפלר, אמר שאולי בצדק שהישגיו של היידלברגר נעשו לצד חוקרים בכירים ולכן יזוקפו לזכות אחרים.
+  - ציטוט: „Why? Flexner said, perhaps correctly, that because Heidelberger“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 20 · confirmed
+- **c53** ב-1927 עזב היידלברגר את מכון רוקפלר לעמוד בראש המעבדה הכימית בבית החולים מאונט סיני, ושנה אחר כך עבר לקולג' לרופאים ומנתחים באוניברסיטת קולומביה.
+  - ציטוט: „In 1927 he left the Rockefeller Institute to become head of the chemical laboratory at Mount Sinai Hospital. A year later he moved to the College of Physicians and Surgeons at Columbia University.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 17 · confirmed
+- **c38** בעזרת מומחיותו בפוליסכרידים פיתח היידלברגר שיטות לבידוד נוגדנים טהורים, והוכיח שהם חלבונים.
+  - ציטוט: „he used his unique knowledge of polysaccharide antigen chemistry to develop methods, in particular the precipitin reaction, for isolating pure antibodies, which he proved were protein“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 18 · confirmed
+- **c39** לפי אנציקלופדיה.קום, היידלברגר ועמיתיו בקולומביה סיפקו את הראיה המוצקה הראשונה לטבע הכימי של נוגדנים והוכיחו שהם חלבונים.
+  - ציטוט: „Heidelberger and his colleagues at Columbia provided the first solid evidence of the chemical nature of antibodies, unequivocally demonstrating that antibodies were proteins, namely gamma globulins.“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 12 · confirmed
+- **c41** מעבדתו הצליחה לספק נוגדנים לטיפול בחולי דלקת ריאות מאושפזים.
+  - ציטוט: „Having found out how to produce purified antibodies to particular types of pneumococci, Heidelberger’s lab was then able to provide antibodies to treat patients hospitalized with pneumonia.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 30 · confirmed
+- **c42** הירידה במספר מקרי המוות מדלקת ריאות מסוגים I, II ו-III העידה על יעילות הטיפול בנוגדנים מטוהרים.
+  - ציטוט: „The therapeutic effectiveness of this procedure was evident from the great decline in the number of deaths from pneumonia due to types of pneumococci“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 31 · confirmed
+- **c8** במלחמת העולם השנייה נערכו מחקרים כדי לצמצם את מספר מקרי דלקת הריאות במחנות צבא צפופים, שבהם המגויסים חיו בצפיפות.
+  - ציטוט: „In an effort to reduce the large number of cases of pneumonia in some Army camps, where recruits lived under crowded conditions, studies were carried out“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 33 · confirmed
+- **c9** סטודנטים מתנדבים לרפואה בקולג' לרופאים ומנתחים הוזרקו תחילה בכמות של כ-50 מיקרוגרם של פוליסכריד מטוהר.
+  - ציטוט: „Volunteer medical students at the College of Physicians and Surgeons were first injected with around 50“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 33 · confirmed
+- **c10** אצל הסטודנטים נמצאו כמויות מדידות של נוגדנים לפוליסכריד בסרום.
+  - ציטוט: „and V, and found to produce measurable amounts in serum of antipolysaccharide antibodies“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c11** מאחר שאי אפשר היה לחשוף את הסטודנטים בכוונה לפנאומוקוקים אלימים, קולין מקלאוד ארגן ניסוי קליני רחב היקף.
+  - ציטוט: „Because the students could obviously not be deliberately challenged with virulent pneumococci to determine whether the antibodies were protective, a large-scale clinical trial was organized by Colin MacLeod.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c25** ועדה בראשות קולין מקלאוד, מיקרוביולוג ושותף לגילוי התכונות הגנטיות של ה-DNA, ארגנה ב-1944 ניסוי בחיסון.
+  - ציטוט: „headed by Colin MacLeod, a microbiologist and co-discoverer of the genetic properties of DNA, organized a trial of the vaccine in 1944“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X52) · שורה 37 · confirmed
+- **c27** לפי אנציקלופדיה.קום, היידלברגר המליץ לצבא לחסן כ-8,500 גברים במחנה אימונים לטייסים בדרום דקוטה, על סמך ניסוי בסטודנטים מתנדבים.
+  - ציטוט: „Based on an experiment involving student volunteers, Heidelberger recommended to the army that some 8,500 men at a training camp for aviators in South Dakota be vaccinated with pneumococcal polysaccharides“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 13 · confirmed
+- **c43** במלחמה עסק היידלברגר גם בהגנה מפני אנתרקס וריצין, שהגרמנים נחשבו כמי שמתכוננים להשתמש בהם נגד כוחות בעלות הברית.
+  - ציטוט: „One involved protection (presumably by antisera) against anthrax and the highly toxic castor bean protein called ricin“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 32 · confirmed
+- **c44** פרויקט נוסף נועד לפתח חיסון טיפולי מתאי דם אדומים מרוסקים נגד מלריה בחיילים שחזרו מדרום האוקיינוס השקט.
+  - ציטוט: „was aimed at developing the use of lysed red blood cells from malaria-infected individuals as a therapeutic vaccine in malaria-infected troops“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 32 · confirmed
+- **c13** קבוצת ביקורת במספר דומה הוזרקה במי מלח.
+  - ציטוט: „A similar number of individuals comprising a control group were injected with 1 ml saline.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c23** הודג'ס, שפיקח על הניסוי במחנה, שלח להיידלברגר דגימות דם מחיילים מחוסנים לבדיקת רמת הנוגדנים.
+  - ציטוט: „Hodges, who oversaw the trial at the camp, sent Heidelberger blood samples from immunized soldiers for analysis of their antibody count.“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X174) · שורה 6 · confirmed
+- **c24** הודג'ס וקציני רפואה נוספים בבסיס השתתפו בעצמם בניסוי.
+  - ציטוט: „Hodges and other medical officers on the base themselves participated in the trial.“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X174) · שורה 6 · confirmed
+- **c14** לפי ההספד, במשך 16 השבועות שלאחר מכן היו 26 מקרי דלקת ריאות מהסוגים שכוסו בקבוצת הביקורת ורק 4 בקבוצה המחוסנת.
+  - ציטוט: „Over the ensuing 16 weeks there were 26 cases of pneumonia of types I, II, V, and VII in the control group and only 4 cases in the injected group“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c22** לפי מכתבו של הודג'ס, אף חייל מחוסן לא חלה, לעומת עשרה שקיבלו תמיסת מלח.
+  - ציטוט: „not a single soldier who had been immunized had contracted the disease, compared with ten who had been given saline solution“
+  - [U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item](https://profiles.nlm.nih.gov/101584940X173) · שורה 6 · confirmed
+- **c28** לפי אנציקלופדיה.קום, בתוך שבועיים לא היו עוד מקרים חדשים מהסוגים שחוסנו בקבוצה המחוסנת, ובקבוצת הביקורת היה בממוצע מקרה חדש בשבוע בשבועות שלושה עד שישה עשר.
+  - ציטוט: „Within two weeks there were no more new cases of pneumonia of the types vaccinated against in the immunized group, but an average of one new case a week in the control group from weeks three through sixteen.“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 13 · confirmed
+- **c15** בשתי הקבוצות היה מספר דומה של מקרי דלקת ריאות מסוגים אחרים של פנאומוקוק.
+  - ציטוט: „whereas control and injected groups experienced essentially the same number of cases of pneumonia due to other types of pneumococci“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c16** התוצאות הברורות והמרשימות של הניסוי בזמן המלחמה הובילו להמשך השימוש בחיסון.
+  - ציטוט: „The clear and striking results of that wartime trial led to the continued use of the vaccine“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 34 · confirmed
+- **c29** לפי ההספד, העובדה שפוליסכריד כמעט נטול חלבון הצליח להגן כל כך מעידה על עוצמת הנוגדנים שעורר.
+  - ציטוט: „That essentially protein-free pneumococcal polysaccharide injected alone was so effective in protecting against pneumococcal infection in the World War II trial testifies to the remarkable potency of the antibodies they elicited.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 36 · confirmed
+- **c30** לפי ההספד, ייתכן שהצלחת הניסוי נבעה מכך שהפוליסכרידים עוררו באופן סלקטיבי תאי B של זיכרון.
+  - ציטוט: „it is possible that the great success of the wartime trial organized by MacLeod came about because the protein-free polysaccharides selectively stimulated memory B cells“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 36 · confirmed
+- **c31** כיום מקשרים פוליסכרידים של פנאומוקוק לחלבוני נשא בחיסונים.
+  - ציטוט: „Currently, therefore, pneumococcal and other bacterial polysaccharide antigens are linked in vaccines to carrier proteins“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 36 · confirmed
+- **c18** לפי ההספד, פיתוח חיסון פשוט שבצורה מותאמת עדיין שימושי כמעט 60 שנה אחרי שיעילותו הוכחה לראשונה בחיילי צבא ארה"ב במלחמת העולם השנייה.
+  - ציטוט: „to develop a simple vaccine that in modified form is still useful almost 60 years after its effectiveness was first demonstrated in U.S. Army troops during World War II.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 8 · confirmed
+- **c32** לפי ההספד, עבודתו של היידלברגר הובילה ישירות לפיתוח חיסון פשוט שממשיך לצמצם תחלואה ותמותה ממחלה שהייתה מהמפחידות ביותר.
+  - ציטוט: „And his work led directly to the development of a simple vaccine that continues to this day to help reduce morbidity and mortality“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 45 · confirmed
+- **c45** אנציקלופדיה.קום מציינת שהיידלברגר נחשב בדרך כלל לאבי האימונוכימיה.
+  - ציטוט: „chemist who is generally considered to be the father of immunochemistry.“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 5 · confirmed
+- **c50** פרס לסקר ב-1978 ניתן על מחקרים שהניחו את היסוד לחיסונים מפוליסכריד קפסולרי מטוהר למניעת דלקת ריאות ודלקת קרום המוח.
+  - ציטוט: „which laid the groundwork for the development of capsular purified polysaccharide vaccines for the prevention of pneumonia and meningitis“
+  - [American Association of Immunologists, Past Presidents: Michael Heidelberger](https://www.aai.org/About/History/Past-Presidents-and-Officers/MichaelHeidelberger) · שורה 13 · confirmed
+- **c54** לפי הספריה הלאומית לרפואה, עם פרישתו מקולומביה ב-1954 עבר היידלברגר למכון למיקרוביולוגיה ברטגרס, וב-1963 לאוניברסיטת ניו יורק.
+  - ציטוט: „Upon his retirement from Columbia in 1954, Heidelberger moved to the Institute of Microbiology at Rutgers University, and in 1963 to the New York University School of Medicine.“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 19 · confirmed
+- **c55** לפי אנציקלופדיה.קום, ב-1955 קיבל היידלברגר הזמנה מסלמן וקסמן להיות פרופסור אורח באימונוכימיה ברטגרס.
+  - ציטוט: „In 1955, a year before he was to reach the mandatory retirement age at Columbia, Heidelberger accepted an invitation from Selman Waksman“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 15 · confirmed
+- **c56** לפי אנציקלופדיה.קום, ב-1964 עזב היידלברגר את רטגרס והפך לפרופסור חבר לפתולוגיה בבית הספר לרפואה של אוניברסיטת ניו יורק.
+  - ציטוט: „Heidelberger left Rutgers in 1964 to become an adjunct professor of pathology at the New York University School of Medicine.“
+  - [Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael) · שורה 16 · confirmed
+- **c59** בנאומיו כנשיא האגודה האמריקנית לאימונולוגים קרא היידלברגר למדענים להתנגד לחימוש גרעיני ולהגבלות על חילופי מידע בין מדענים.
+  - ציטוט: „Both times his presidential addresses urged scientists to resist nuclear armament and restrictions on free exchanges among scientists across national boundaries“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 20 · confirmed
+- **c64** לפי הספריה הלאומית לרפואה, בנו של היידלברגר מנישואיו הראשונים היה צ'ארלס, ביולוג סרטן בולט שמת ב-1983.
+  - ציטוט: „his son from his first marriage, Charles, a prominent cancer biologist who died in 1983 at the age of 63“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 13 · confirmed
+- **c65** לפי לוח הזמנים של הספריה הלאומית לרפואה, בנו של היידלברגר מנישואיו לנינה טאכאו היה דיוויד (1920-1983).
+  - ציטוט: „Married Nina Tachau (d. 1946), with whom he had a son, David (1920-1983)“
+  - [U.S. National Library of Medicine, Profiles in Science: Brief Chronology](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-information) · שורה 8 · confirmed
+- **c47** היידלברגר חי עד גיל 103 ועבד במעבדה עד שבועות ספורים לפני מותו ב-1991.
+  - ציטוט: „he lived to be 103, and was in the laboratory until a few weeks before his death in 1991“
+  - [U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview) · שורה 3 · confirmed
+- **c57** היידלברגר המשיך לכתוב מאמר שבוע לפני מותו בגיל 103.
+  - ציטוט: „was writing a paper a week before his death at the age of 103“
+  - [National Academy of Sciences, Biographical Memoirs vol. 80, Herman N. Eisen, 2001](https://www.nasonline.org/wp-content/uploads/2024/06/heidelberger-michael.pdf) · שורה 30 · confirmed
+- **c58** היידלברגר נפטר בניו יורק ב-25 ביוני 1991.
+  - ציטוט: „1991 --Died in New York City, June 25th“
+  - [U.S. National Library of Medicine, Profiles in Science: Brief Chronology](https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-information) · שורה 21 · confirmed
+- **c68** לפי ההספד של האקדמיה הלאומית למדעים, בנו היחיד של היידלברגר היה צ'ארלס היידלברגר, פרופסור נודע לביוכימיה באוניברסיטת ויסקונסין.
+  - ציטוט: „his only child, Charles Heidelberger“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 40 · confirmed
+- **c72** היידלברגר נולד ב-1888 בניו יורק.
+  - ציטוט: „Michael Heidelberger was born in New York City in 1888.“
+  - [National Academies Press, Biographical Memoirs vol. 80, 2001](https://www.nationalacademies.org/read/10269/chapter/8) · שורה 9 · confirmed
+- **c73** צ'ארלס
+  - ציטוט: „Michael and his younger brother, Charles J. Heidelberger.“
+  - [National Library of Medicine: Michael Heidelberger Papers (Profiles in Science), photograph record of Michael and his younger brother Charles J. Heidelberger](https://findingaids.nlm.nih.gov/repositories/ammp/digital_objects/101584940x108) · שורה 9 · confirmed
+
+## מקורות (10)
+
+- **src1** U.S. National Library of Medicine, Profiles in Science: Michael Heidelberger, Biographical Overview · official · https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-overview
+- **src3** National Academies Press, Biographical Memoirs vol. 80, 2001 · official · https://www.nationalacademies.org/read/10269/chapter/8
+- **src4** U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item · official · https://profiles.nlm.nih.gov/101584940X52
+- **src5** U.S. National Library of Medicine, Profiles in Science: Brief Chronology · official · https://profiles.nlm.nih.gov/spotlight/dh/feature/biographical-information
+- **src6** U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item · official · https://profiles.nlm.nih.gov/101584940X173
+- **src7** Encyclopedia.com, entry 'Heidelberger, Michael' (Religion section) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/heidelberger-michael
+- **src8** National Academy of Sciences, Biographical Memoirs vol. 80, Herman N. Eisen, 2001 · official · https://www.nasonline.org/wp-content/uploads/2024/06/heidelberger-michael.pdf
+- **src9** U.S. National Library of Medicine, Profiles in Science, Heidelberger collection item · official · https://profiles.nlm.nih.gov/101584940X174
+- **src10** American Association of Immunologists, Past Presidents: Michael Heidelberger · organisation · https://www.aai.org/About/History/Past-Presidents-and-Officers/MichaelHeidelberger
+- **src11** National Library of Medicine: Michael Heidelberger Papers (Profiles in Science), photograph record of Michael and his younger brother Charles J. Heidelberger · official · https://findingaids.nlm.nih.gov/repositories/ammp/digital_objects/101584940x108
+
+## תמונות (3)
+
+- **m1** צילום בשחור-לבן של מיכאל היידלברגר, איש שיער לבן ומשקפיים, מרים בחדר מעבדה צינורית זכוכית קטנה מול החלון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Michael_Heidelberger_1954.jpg · Wikimedia Commons · קרדיט: photograph by Harold Low, "Gift. Dr. Heidelberger." · רישיון: Public domain
+- **m2** כותרת מאמר הסקירה "Immunochemistry" מ-1935 מאת מיכאל היידלברגר, מהמחלקה לרפואה בקולג' לרופאים ומנתחים של אוניברסיטת קולומביה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Michael_Heidelberger_-_Immunochemistry_%281935%29.png · Wikimedia Commons · קרדיט: Michael Heidelberger/ Annual Reviews · רישיון: Public domain
+- **m3** צלוחיות זכוכית לגידול נגיף בתרבית רקמה, מאוסף המכשירים ההיסטורי של אוניברסיטת רוקפלר
+  - מקור: https://commons.wikimedia.org/wiki/File:Culture_Flasks.jpg · Wikimedia Commons · קרדיט: Edgar Alfonseca · רישיון: CC BY-SA 4.0
+
+## מחלוקות (7)
+
+- מתי היגר סבו של היידלברגר לארצות הברית?
+  - לפי ההספד של האקדמיה הלאומית למדעים, הסבא והסבתא היגרו בסביבות 1850 ‹c1›
+  - לפי הספריה הלאומית לרפואה, הסבא היגר בעקבות המהפכה הגרמנית של 1848 ‹c62›
+- איך נקרא אחיו הצעיר של היידלברגר?
+  - לפי הספריה הלאומית לרפואה, דיוויד ‹c66›
+  - צ'ארלס ‹c73›
+- כמה אנשים השתתפו בניסוי, ומי הם היו?
+  - לפי ההספד, 8,500 איש בקבוצה המחוסנת ומספר דומה בקבוצת הביקורת ‹c12, c13›
+  - לפי תיעוד הארכיון, 20,000 מתגייסים בבסיס האוויר בסיוּקס פולס ‹c21›
+  - לפי אנציקלופדיה.קום, על סמך ניסוי בסטודנטים מתנדבים המליץ היידלברגר לצבא לחסן בפוליסכרידים של פנאומוקוק כ-8,500 גברים במחנה אימונים לטייסים בדרום דקוטה. ‹c27›
+- כמה חלו בכל קבוצה?
+  - לפי ההספד, ב-16 השבועות שאחרי הזריקה היו בקבוצת הביקורת 26 מקרי דלקת ריאות מהסוגים שהחיסון כיסה (I, II, V ו-VII), ובקבוצה המחוסנת רק 4 מקרים כאלה. ‹c14›
+  - לפי מכתבו של הודג'ס, אף חייל מחוסן לא חלה, לעומת עשרה שקיבלו מי מלח ‹c22›
+  - לפי אנציקלופדיה.קום, תוך שבועיים לא היו עוד מקרים חדשים של דלקת ריאות מהסוגים שחוסנו נגדם בקבוצה המחוסנת, ובקבוצת הביקורת היה בממוצע מקרה חדש בשבוע בשבועות שלושה עד שישה עשר. ‹c28›
+- באיזו שנה קיבל את פרס לסקר הראשון?
+  - לפי הספריה הלאומית לרפואה, ב-1953 ‹c48›
+  - לפי אנציקלופדיה.קום, ב-1952 ‹c49›
+- באיזו שנה עבר לרטגרס?
+  - לפי הספריה הלאומית לרפואה, ב-1954, עם פרישתו מקולומביה ‹c54›
+  - לפי אנציקלופדיה.קום, ב-1955, בהזמנת סלמן וקסמן, כפרופסור אורח לאימונוכימיה ‹c55›
+- באיזו שנה עבר לאוניברסיטת ניו יורק?
+  - לפי הספריה הלאומית לרפואה, ב-1963 ‹c54›
+  - לפי אנציקלופדיה.קום, ב-1964 עזב היידלברגר את רטגרס והפך לפרופסור נלווה (adjunct) לפתולוגיה בבית הספר לרפואה של אוניברסיטת ניו יורק. ‹c56›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d8 יושבה (settle 24.11): איך נקרא בנו של היידלברגר? · https://www.nationalacademies.org/read/10269/chapter/8
+- המקור לא נפתח בהורדה: https://profiles.nlm.nih.gov/101584940X73
+- מחלוקת שנרשמה במחקר: מספר המתגייסים בניסוי: רוב רשומות NLM מדברות על כ-20,000 מתגייסים, ואילו תקציר מאמר JEM מ-1945 מדבר על כמעט 10,000 בבית הספר הטכני של חיל האוויר בסיוקס פולס.
+- מחלוקת שנרשמה במחקר: שנת פרס לסקר הראשון: 1953 לפי NLM וויקיפדיה, 1952 לפי encyclopedia.com.
+- מחלוקת שנרשמה במחקר: ההגדרה 'פיתח חיסון': היידלברגר הוביל את המחקר הכימי ותכנן את ניסוי השטח, ו-MacLeod ארגן אותו, והחיסון הוכן בסיוע חברת Squibb. כדאי לנסח את התרומה כשיתופית.
+- מחלוקת שנרשמה במחקר: הכותרת הנוכחית אומרת 'חיל האוויר' אך הניסוי נערך בחיל האוויר של צבא ארה"ב (Army Air Forces), לא בישראל. היהדות מבוססת בעיקר על ויקיפדיה, ואין עדיין מקור יהודי ייעודי.

@@ -1,0 +1,307 @@
+# דף מידע: רוג'ר קורנברג יצר תמונה מולקולרית של קריאת ה-DNA בתא, וזכה בנובל לכימיה 2006
+
+`roger-kornberg-transcription` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c13** לפי Nature, אביו ארתור קורנברג זכה בנובל לרפואה ב-1959, ופול ברג, שהיה שותף למאמר, זכה בנובל לכימיה ב-1980.
+  - ציטוט: „Kornberg senior won a medical Nobel in 1959 (for discovering the mechanisms behind DNA and RNA synthesis), Berg took the chemistry prize in 1980“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 6 · confirmed
+- **c2** לפי אתר פרס נובל, תהליך ההעתקה נקרא שעתוק, מתרחש ברציפות בכל היצורים החיים, ואם הוא נעצר האורגניזמים מתים במהירות.
+  - ציטוט: „The copying process is called transcription and is continually taking place in all living creatures. If transcription stops, organisms quickly die.“
+  - [Nobel Prize, 'The DNA-reader in our cells', 2006](https://nobelprize.org/prizes/chemistry/2006/8778-the-dna-reader-in-our-cells) · שורה 5 · confirmed
+- **c64** לפי Jewish Journal, קורנברג חקר את השעתוק מאז תחילת שנות ה-70, ומעבדתו יצרה את התמונות הראשונות בעולם של הפולימראז בפעולה.
+  - ציטוט: „Kornberg has studied the vast intricacies of transcription since the early 1970s, fitting together the more than 30,000 atoms present in RNA polymerase, the enzyme“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 12 · confirmed
+- **c1** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס נובל לכימיה לשנת 2006 לרוג'ר קורנברג.
+  - ציטוט: „has decided to award the Nobel Prize in Chemistry for 2006 to Roger D. Kornberg“
+  - [Nobel Prize, 'The DNA-reader in our cells', 2006](https://nobelprize.org/prizes/chemistry/2006/8778-the-dna-reader-in-our-cells) · שורה 1 · confirmed
+- **c3** לפי אתר פרס נובל, תרומתו העיקרית של קורנברג היא הצלחתו ליצור תמונה מולקולרית של תהליך השעתוק בעיצומו.
+  - ציטוט: „his success in creating a molecular image of the transcription process in full flow“
+  - [Nobel Prize, 'The DNA-reader in our cells', 2006](https://nobelprize.org/prizes/chemistry/2006/8778-the-dna-reader-in-our-cells) · שורה 5 · confirmed
+- **c40** לפי ג'רוזלם פוסט, קורנברג בן ה-59 נשוי לישראלית ואב לשלושה ילדים ישראלים דוברי עברית.
+  - ציטוט: „The 59-year-old sole recipient of the 2006 Nobel Prize for Chemistry is married to an Israeli, the father of three Hebrew-speaking Israeli children“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 27 · confirmed
+- **c44** לפי ג'רוזלם פוסט, בארבעת החודשים בשנה שהוא בירושלים קורנברג עמית ועורך מחקר בהאוניברסיטה העברית, והוא פרופסור אורח שם מאז 1986.
+  - ציטוט: „he is a fellow and conducts research in the Department of Biological Chemistry at the Alexander Silberman Institute of Life Sciences and has been a visiting professor at the university since 1986.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 105 · confirmed
+- **c14** לפי Nature, פריצת הדרך הגדולה של קורנברג הייתה ב-2001, כשפתר את המבנה של RNA פולימראז II.
+  - ציטוט: „had his major breakthrough in 2001, when he solved the structure of RNA polymerase II“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 9 · confirmed
+- **c24** לפי The Scientist, בגיל 12 השתתף קורנברג בטקס פרס נובל ב-1959, שבו אביו קיבל את הפרס בפיזיולוגיה או רפואה.
+  - ציטוט: „At the age of 12, he attended the 1959 Nobel award ceremony where his father, Arthur Kornberg, was awarded the physiology or medicine prize.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 54 · confirmed
+- **c19** לפי סבייסטרופ, כשקורנברג בן 12 נשאל מה הוא רוצה לחג המולד, הוא ענה לאביו: שבוע במעבדה.
+  - ציטוט: „He recalls a story about when a 12-year-old Kornberg was asked what he would like for Christmas“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 16 · confirmed
+- **c63** תום קורנברג, אחיו, אמר שרוג'ר לא היה לו שאיפה אחרת מלבד להיות מדען.
+  - ציטוט: „He had no other ambition other than to be a scientist.“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 8 · confirmed
+- **c12** לפי Nature, בגיל 19 היה רוג'ר קורנברג שותף בכתיבת מאמר עם אביו ארתור קורנברג ועם פול ברג, בין היתר.
+  - ציטוט: „At the age of 19 Roger Kornberg coauthored a paper with, among others, his father Arthur Kornberg and Paul Berg.“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 6 · confirmed
+- **c11** לפי קולומביה, קורנברג קיבל דוקטורט בכימיה מסטנפורד ב-1972 ושהה במעבדת MRC בקיימברידג' שבאנגליה בין 1972 ל-1975.
+  - ציטוט: „Dr. Kornberg received his Ph.D. in Chemistry from Stanford University in 1972, and was at the MRC Laboratory in Cambridge, England from 1972 to 1975.“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 32 · confirmed
+- **c18** לפי Nature, את לימודי הפוסט-דוקטורט עשה קורנברג אצל אהרון קלוג ופרנסיס קריק בקיימברידג', שם עבד על כרומטין.
+  - ציטוט: „His postdoctoral studies were with Nobel laureates Aaron Klug and Francis Crick in Cambridge, where he worked on chromatin“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 15 · confirmed
+- **c25** לפי The Scientist, ב-1974 תיאר קורנברג לראשונה נוקלאוזומים, היחידה החוזרת של DNA ארוז.
+  - ציטוט: „There, in 1974, Kornberg first described nucleosomes, the repeated unit of packed DNA.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 55 · confirmed
+- **c78** לפי הרויאל סוסייטי, קורנברג חשף שקטעי DNA כרוכים סביב ליבת חלבון בת שמונה יחידות.
+  - ציטוט: „he revealed that stretches of DNA are wound around an eight-unit protein core“
+  - [Royal Society, profile](https://royalsociety.org/people/11769/) · שורה 2 · confirmed
+- **c26** לפי The Scientist, ממצאו על הנוקלאוזומים התקבל בתגובה פושרת.
+  - ציטוט: „But his finding was met with a lukewarm response.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 56 · confirmed
+- **c27** לפי The Scientist, מדענים קיבלו שה-DNA ארוז ככרומטין, אך הכרומטין לא נחשב לבעל תפקיד אמיתי בבקרת גנים; מאז התברר שאריזת DNA ממלאת תפקיד חיוני.
+  - ציטוט: „Scientists accepted that DNA was packaged as chromatin, said Berg“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 57 · confirmed
+- **c6** לפי קולומביה, בשעתוק מולקולות רבות מתחברות לקומפלקס ענק בשם RNA פולימראז II, כדי לקרוא את קוד ה-DNA של הגן ולהעתיקו ל-RNA שליח.
+  - ציטוט: „numerous molecules come together in a huge complex, called RNA polymerase II, to read the gene's DNA code and copy it onto a messenger RNA“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 27 · confirmed
+- **c79** לפי הרויאל סוסייטי, קורנברג הוביל את הגילוי בשמרים של RNA פולימראז II, האנזים המרכזי שהופך קוד DNA ל-mRNA.
+  - ציטוט: „Roger led the discovery in yeast of RNA polymerase II, the master enzyme responsible for converting DNA code into mRNA.“
+  - [Royal Society, profile](https://royalsociety.org/people/11769/) · שורה 3 · confirmed
+- **c28** ברג אמר שכשקורנברג פנה לקומפלקס RNA פולימראז לא היה ברור כלל איך עוברים ממה שהיה ידוע למה שרצו לדעת.
+  - ציטוט: „and it wasn't the least bit clear how to get from what we knew to what we wanted to know.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 58 · confirmed
+- **c17** לפי סטיב ג'קסון, קורנברג היה חכם גם בבחירתו לחקור מנגנונים תאיים בשמרים, שקל יותר לעבוד איתם מאשר עם תאי יונקים.
+  - ציטוט: „Kornberg was also clever in choosing to study cell mechanisms in yeast, which is easier to work with than mammalian cells, Jackson says.“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 12 · confirmed
+- **c8** לפי קולומביה, חלק גדול מעבודתו של קורנברג בשלושים השנים האחרונות חשף את זהות רבות מהמולקולות בקומפלקס RNA פולימראז II ומולקולות רבות אחרות המקיימות אינטראקציה איתו.
+  - ציטוט: „Much of Dr. Kornberg's work over the last 30 years has revealed the identity of many of the molecules in the RNA polymerase II complex and many others that interact with the complex.“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 28 · confirmed
+- **c29** לפי The Scientist, המערכות המשוחזרות שפיתח קורנברג לא עוררו שעתוק על ידי מפעילי שעתוק.
+  - ציטוט: „But these reconstituted systems were not being stimulated by transcriptional activators.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 60 · confirmed
+- **c30** בחיפוש אחר החוליה החסרה גילה קורנברג את Mediator, קומפלקס חלבונים גדול הנחשב כיום לחלק קריטי בשעתוק מבוקר.
+  - ציטוט: „In looking for the missing link, Kornberg discovered Mediator, a large protein complex now considered a critical part of regulated transcription.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 61 · confirmed
+- **c65** לפי Jewish Journal, יצירת התמונות דרשה מומחיות בקריסטלוגרפיה, תחום המשלב כימיה, ביולוגיה ופיזיקה.
+  - ציטוט: „Creating the groundbreaking images of RNA polymerase was a backbreaking task, requiring an expertise in an esoteric field combining chemistry, biology and physics called crystallography“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 15 · confirmed
+- **c66** לפי Jewish Journal, תמיסה מרוכזת של מולקולה אוידה עד שנותרו רק גבישים מובנים מאוד.
+  - ציטוט: „a concentrated solution of a molecule was evaporated until all that was left behind were highly structured crystals“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 16 · confirmed
+- **c15** לפי Nature, קורנברג חשף גבישים של הפולימראז, שהופקו משמרים, לקרן רנטגן בהירה, וכך קבע בעמל רב את מבנם.
+  - ציטוט: „By exposing crystals of the polymerase, extracted from yeast, to a brilliant beam of X-rays, he was able to painstakingly determine their structure.“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 9 · confirmed
+- **c67** לפי JTA, בעזרת קרני רנטגן בהירות במיוחד יכלו המדענים לזהות את המיקום המדויק של אטומים בודדים וליצור מודל ממוחשב של המולקולה.
+  - ציטוט: „Via intensely bright X-rays, scientists were then able to identify the exact location of individual atoms and generate a computer model of the molecule.“
+  - [JTA, on Roger Kornberg](https://jta.org/?p=414218) · שורה 3 · confirmed
+- **c31** לפי The Scientist, רק עם פרסום שני מאמרי הקריסטלוגרפיה של 2001 בגיליון אחד של Science החל התחום להבין את המנגנון הכימי של שעתוק גנים.
+  - ציטוט: „It wasn't until Kornberg published his 2001 crystallography papers - which both appeared in the same issue of Science -- that the field could begin to grasp the chemical mechanism of gene transcription.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 62 · confirmed
+- **c32** אחד המאמרים הציג את המבנה הגבישי של 10 יחידות משנה של RNA פולימראז ברזולוציה של 2.8 אנגסטרם.
+  - ציטוט: „One paper showed the crystal structure of 10 RNA polymerase subunits at a resolution of 2.8 Angstroms.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 63 · confirmed
+- **c33** במאמר זה זוהו ארבעה מודולים ניידים, ואחד מהם פועל כמהדק שמחזיק אזורי פרומוטור של DNA לתחילת השעתוק.
+  - ציטוט: „The authors identified four mobile modules, one of which acts a clamp to hold DNA promoter regions for transcription initiation.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 64 · confirmed
+- **c34** המאמר השני עסק במבנה הגבישי ברזולוציה של 3.3 אנגסטרם של RNA פולימראז בזמן שהוא משעתק גן.
+  - ציטוט: „The other paper addressed the 3.3 Angstrom crystal structure of RNA polymerase as it is transcribing a gene.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 65 · confirmed
+- **c35** המבנה הזה מראה כיצד ה-DNA הדו-גדילי נכנס לאנזים ונפתח ליד האתר הפעיל.
+  - ציטוט: „This structure shows how the double-stranded DNA enters the enzyme and is unwound adjacent to the active site.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 66 · confirmed
+- **c36** לפי The Scientist, קורנברג הצליח לזהות גם את אתר היציאה של ה-RNA.
+  - ציטוט: „In addition, Kornberg was able to identify the RNA exit site.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 68 · confirmed
+- **c68** לפי Jewish Journal, ההישג של הצגת 10 יחידות המשנה של RNA פולימראז בפעולה נמשך כשני עשורים.
+  - ציטוט: „tenacious feat of illustrating the 10 subunits of RNA polymerase in action was a task two decades in the making“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 17 · confirmed
+- **c23** ג'רמי ברג אמר שעבודת קורנברג דרשה עשרות שנים של עבודה עיקשת ופיתוח שיטות לאורך הדרך.
+  - ציטוט: „it took decades of persistent work and developing methods along the way to make the progress that he has“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 50 · confirmed
+- **c69** פרופ' ג'וזף פוגליסי, יו"ר המחלקה לביולוגיה מבנית בסטנפורד, אמר שהרבה מדענים היו מוותרים אחרי חמש שנים.
+  - ציטוט: „A lot of scientists would have given up after five years.“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 18 · confirmed
+- **c51** לפי ג'רוזלם פוסט, התמונות מפורטות כל כך שאפשר להבחין באטומים נפרדים, ולכן אפשר להבין את מנגנוני השעתוק ואת אופן בקרתו.
+  - ציטוט: „His pictures are so detailed that separate atoms can be distinguished, and this makes it possible to understand the mechanisms of transcription and how it is regulated.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 134 · confirmed
+- **c7** לפי קולומביה, מחלות מתרחשות לעיתים קרובות כשגנים נדלקים או נכבים ברגעים הלא נכונים, ולכן הבנה טובה יותר של בקרת ביטוי הגנים עשויה להוביל לשיפור בריאות האדם.
+  - ציטוט: „Disease often occurs when genes are turned on or off at the wrong moments, so a better understanding of what controls gene expression may eventually lead to better ways to improve human health.“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 26 · confirmed
+- **c52** לפי ג'רוזלם פוסט, הפרעות בשעתוק מעורבות במחלות אנושיות רבות, ובהן סרטן, מחלות לב וסוגים שונים של דלקות.
+  - ציטוט: „Disturbances in transcription are involved in many human illnesses, including cancer, heart disease and various kinds of inflammation.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 136 · confirmed
+- **c9** לי גולדמן, דיקן ברפואה בקולומביה, אמר שמחקרו של קורנברג מהותי להצבעה על טיפולים חדשניים בסרטן, במחלות לב ובמחלות אחרות שבהן יש הפרעה בפעילות גנטית.
+  - ציטוט: „Dr. Kornberg's research is fundamental in pointing the way to innovative therapies for cancer, heart disease and other illnesses in which there is disturbance of genetic activity“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 19 · confirmed
+- **c53** קורנברג אמר שכבר היו יישומים מיידיים, כמו פיתוח אנטיביוטיקה טובה יותר מול עמידות חיידקים ותרופות נוספות.
+  - ציטוט: „There have already been some immediate applications and derivations, such as development of better antibiotics in the face of bacterial resistance as well as other drugs“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 141 · confirmed
+- **c5** באותו יום, 4 באוקטובר 2006, הוכרז גם שקורנברג זכה בפרס נובל לכימיה לשנת 2006.
+  - ציטוט: „It was also announced today that Dr. Kornberg has won the 2006 Nobel Prize in Chemistry.“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 17 · confirmed
+- **c21** לפי The Scientist, קרן נובל מכבדת את מאמריו משנת 2001 שהציגו את המבנה הגבישי של RNA פולימראז II ברזולוציה אטומית.
+  - ציטוט: „The Nobel Foundation honors his 2001 papers showing the crystal structure of RNA Polymerase II at atomic resolution, which greatly improved the understanding of eukaryotic transcription.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 46 · confirmed
+- **c20** לפי Nature, העובדה שקורנברג הוא הזוכה היחיד בפרס מדגישה עד כמה חשוב המידע המבני שחשף.
+  - ציטוט: „But the fact that Kornberg is the sole winner of the prize highlights how important the structural information he uncovered is.“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 20 · confirmed
+- **c22** זה היה פרס הנובל השני באותו שבוע לחוקרי RNA, והשני שהלך לחוקר מסטנפורד.
+  - ציטוט: „The award marks the second Nobel Prize to be given this week to researchers focused on RNA, as well as the second to go to a Stanford researcher.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 47 · confirmed
+- **c49** לפי ג'רוזלם פוסט, האקדמיה המלכותית השוודית תעניק לקורנברג פרס נובל ששווי 1.4 מיליון דולר.
+  - ציטוט: „The Royal Swedish Academy of Science will give him his Nobel, worth $1.4 million“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 132 · confirmed
+- **c70** לפי Jewish Journal, מלך שוודיה קרל ה-16 גוסטף יעניק את הפרס בטקס בשטוקהולם ב-10 בדצמבר.
+  - ציטוט: „King Carl XVI Gustaf at a ceremony in Stockholm on Dec. 10.“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 19 · confirmed
+- **c56** לפי ג'רוזלם פוסט, קורנברג קיבל יותר מ-1,500 הודעות ברכה בדוא"ל, שיחות, מכתבים ופקסים בשבוע הראשון אחרי ההכרזה.
+  - ציטוט: „He received more than 1,500 congratulatory e-mail messages, calls, letters and faxes within the first week of the Swedish academy announcement.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 146 · confirmed
+- **c55** קורנברג אמר שאם יש לך מזל אולי תקבל את הפרס, והוא התמזל מזלו.
+  - ציטוט: „If you get lucky you may get it, and I got lucky“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 145 · confirmed
+- **c81** לפי Jewish Journal, שלושים ושבע שנים אחרי שארתור קורנברג זכה בנובל לרפואה, בנו הבכור רוג'ר זכה בפרס בכימיה.
+  - ציטוט: „Thirty-seven years after Arthur Kornberg won the Nobel Prize in medicine, his eldest son, Roger, took home this year“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 5 · confirmed
+- **c58** לפי ג'רוזלם פוסט, משפחת קורנברג היא הפעם השביעית בהיסטוריה של הפרס שבה הורה וילד זכו שניהם בנובל.
+  - ציטוט: „In the 105 years the prizes have been awarded, the Kornbergs represent the seventh time a parent and child have each won a Nobel.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 81 · confirmed
+- **c59** לפי Jewish Journal, זה המקרה השישי שבו פרס נובל הוענק לבנו של זוכה קודם.
+  - ציטוט: „This is, amazingly, the sixth instance of a Nobel being awarded to the son of a previous winner.“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 6 · confirmed
+- **c4** אוניברסיטת קולומביה הודיעה שתעניק את פרס לואיזה גרוס הורוביץ לשנת 2006 לביולוג המבני רוג'ר קורנברג, פרופסור בבית הספר לרפואה של סטנפורד.
+  - ציטוט: „Columbia University will award the 2006 Louisa Gross Horwitz Prize to structural biologist Roger D. Kornberg, Ph.D., Winzer Professor in Medicine at the Stanford School of Medicine.“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 16 · confirmed
+- **c10** לפי קולומביה, קורנברג קיבל לפני נובל פרסים רבים, ובהם פרס הופה-זיילר וצ'ארט פרס וולש בכימיה ב-2001 ופרס מרק ב-2002.
+  - ציטוט: „the 2001 Hoppe-Seyler Award from the Society for Biochemistry and Molecular Biology in Germany, the 2001 Welch Award in Chemistry, the 2002 Merck Award“
+  - [Columbia University Medical Center, 2006 Horwitz Prize](https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription) · שורה 30 · confirmed
+- **c57** לפי ג'רוזלם פוסט, קורנברג קיבל פרסים רבים, ובהם פרס אלי לילי, פרס פסנו, פרס צ'יבה-דרו ופרס הארווי של הטכניון.
+  - ציטוט: „He has received many prizes for his research, including the Eli Lilly Award, the Passano Award, the Ciba-Drew Award and the Technion-Israel Institute of Technology's Harvey Prize.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 154 · confirmed
+- **c39** לפי ג'רוזלם פוסט, קורנברג אינו אזרח המדינה היהודית (עדיין), אך קשריו חזקים עד שאפשר לכנותו בקלות 'ישראלי כבוד'.
+  - ציטוט: „Although not (yet) a citizen of the Jewish state, he has such strong ties that he could easily be called an“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 26 · confirmed
+- **c61** לפי Jewish Journal, רוג'ר נשא לאישה מדענית ישראלית, יהלי לורך, פרופסורית לביולוגיה מבנית בסטנפורד.
+  - ציטוט: „Roger married an Israeli scientist, Yahli Lorch, a Stanford professor of structural biology“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 10 · confirmed
+- **c41** לפי ג'רוזלם פוסט, קורנברג ואשתו יהלי, בוגרת האוניברסיטה העברית וגנטיקאית בסטנפורד, מגיעים ומתגוררים בישראל מדי קיץ כבר 20 שנה.
+  - ציטוט: „Roger Kornberg and his wife Yahli - a prominent Hebrew University graduate and Stanford geneticist in her own right“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 28 · confirmed
+- **c42** קורנברג אמר על אשתו שהיא שותפתו הארוכה והקרובה ביותר למחקר, בכל דרך וממש מדי יום.
+  - ציטוט: „She is my longest and closest collaborator, in every way, on a daily basis.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 30 · confirmed
+- **c45** לפי ג'רוזלם פוסט, קורנברג קיבל לפני חמש שנים דוקטורט כבוד מהאוניברסיטה העברית.
+  - ציטוט: „Five years ago, he was awarded an honorary doctorate from HU.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 155 · confirmed
+- **c62** לפי Jewish Journal, קורנברג חזר מישראל זמן קצר לפני הזכייה, לאחר שהעביר הרצאה באוניברסיטה העברית ב-26 בספטמבר.
+  - ציטוט: „having delivered a lecture at the Hebrew University of Jerusalem on Sept. 26“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 10 · confirmed
+- **c60** לפי Jewish Journal, למשפחת קורנברג הייתה זהות יהודית ופרו-ישראלית חזקה, ורוג'ר תורם קבוע לפדרציה היהודית בסן פרנסיסקו.
+  - ציטוט: „Still, the family had a strong Jewish and pro-Israel identity, and Roger Kornberg is a consistent donor to the San Francisco-based Jewish Community Federation.“
+  - [Jewish Journal, on Kornberg and Jewish identity](https://jewishjournal.com/news/united-states/13829/) · שורה 10 · confirmed
+- **c43** לפי ג'רוזלם פוסט, קורנברג אמר שכיהודי אמריקאי מעולם לא היה קורבן מודע של אנטישמיות, דעה קדומה או אפילו הערות.
+  - ציטוט: „He says that as an American Jew, he has never been a conscious victim of anti-Semitism, prejudice or even remarks.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 116 · confirmed
+- **c48** קורנברג אמר שבקמפוס סטנפורד לא היו קמפיינים למכירת מניות הקשורות לישראל או להחרמת מחקר עם מדענים או חברות ישראליים.
+  - ציטוט: „Kornberg says his Stanford campus has been free of campaigns to divest of Israeli-related stocks or boycott research involving Israeli scientists or companies.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 109 · confirmed
+- **c46** קורנברג אמר שהיעדר הכסף למחקר מדעי בישראל הוא אכן בעיה.
+  - ציטוט: „The lack of money for Israeli scientific research is indeed a problem“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 91 · confirmed
+- **c47** קורנברג מתח ביקורת ואמר שהממשלה אינה משקיעה די בחינוך.
+  - ציטוט: „But the government is not investing enough in education“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 104 · confirmed
+- **c37** לפי The Scientist, לאורך הקריירה שמר קורנברג על מעבדה קטנה יחסית, עם כ-20 חברי מעבדה פעילים.
+  - ציטוט: „Throughout his career, Kornberg has maintained a relatively small lab, with about 20 active lab members.“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 69 · confirmed
+- **c54** קורנברג אמר שבמעבדתו יש 15 או 18 אנשים והם עוסקים במחקר בסיסי, אך היישומים אינם רחוקים.
+  - ציטוט: „In my lab, where I have 15 or 18 people now, we do basic research, but applications are not far into the future.“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 140 · confirmed
+- **c16** יספר סבייסטרופ, חוקר שעתוק גנים ב-Cancer Research UK, היה סטודנט לפוסט-דוקטורט אצל קורנברג בין 1993 ל-1996.
+  - ציטוט: „a gene-transcription researcher at Cancer Research UK, who was a postdoctoral student to Kornberg from 1993 to 1996“
+  - [Nature News, 4.10.2006](https://www.nature.com/news/2006/061002/full/news061002-7.html) · שורה 11 · confirmed
+- **c38** סבייסטרופ, פוסט-דוקטורנט לשעבר של קורנברג, אמר שהמעבדה אינה כמו מעבדות האימפריה האמריקאיות עם 30 או 40 פוסט-דוקטורנטים.
+  - ציטוט: „It's not like those American empire labs with 30 or 40 postdocs“
+  - [The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006](https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148) · שורה 70 · confirmed
+- **c50** לפי ג'רוזלם פוסט, קורנברג פרסם את ממצאיו בכתב העת Science בשנת 2000, והיה הראשון שיצר תמונה ממשית של אופן פעולת השעתוק ברמה המולקולרית באאוקריוטים.
+  - ציטוט: „Kornberg, who published his findings in the journal Science in 2000, was the first to create an actual picture of how transcription works at a molecular level“
+  - [Jerusalem Post, article on Roger Kornberg and his ties to Israel](https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582) · שורה 133 · confirmed
+
+## מקורות (8)
+
+- **src2** Nature News, 4.10.2006 · press · https://www.nature.com/news/2006/061002/full/news061002-7.html
+- **src3** Nobel Prize, 'The DNA-reader in our cells', 2006 · official · https://nobelprize.org/prizes/chemistry/2006/8778-the-dna-reader-in-our-cells
+- **src4** Jewish Journal, on Kornberg and Jewish identity · press · https://jewishjournal.com/news/united-states/13829/
+- **src5** Jerusalem Post, article on Roger Kornberg and his ties to Israel · press · https://www.jpost.com/health-and-sci-tech/science-and-environment/article-37582
+- **src6** The Scientist, Kornberg wins Nobel Prize in Chemistry, 2006 · press · https://www.the-scientist.com/kornberg-wins-nobel-prize-in-chemistry-47148
+- **src7** Columbia University Medical Center, 2006 Horwitz Prize · organisation · https://www.cuimc.columbia.edu/news/columbia-university-awards-2006-horwitz-prize-biologist-who-explained-gene-transcription
+- **src8** Royal Society, profile · reference · https://royalsociety.org/people/11769/
+- **src9** JTA, on Roger Kornberg · press · https://jta.org/?p=414218
+
+## תמונות (15)
+
+- **m2** דיוקן צד של רוג'ר קורנברג, שצולם בשטוקהולם ביוני 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roger_Kornberg_%28Nobel_Medicine_or_Physiology_2006%29_in_Stockholm%2C_June_2016.jpg · Wikimedia Commons · קרדיט: Betsythedevine · רישיון: CC BY-SA 4.0
+- **m3** רוג'ר קורנברג בחליפה בהירה, בצילום מאולם בסטנפורד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roger.Kornberg.JPG · Wikimedia Commons · קרדיט: Dr Saptarshi · רישיון: Public domain
+- **m4** חתימתו של רוג'ר קורנברג בכתב יד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Roger_D._Kornberg_Signeture.jpg · Wikimedia Commons · קרדיט: Roger David Kornberg · רישיון: Public domain
+- **m5** קורנברג עומד בצילום קבוצתי עם שלושה גברים לפני ציור של ספינה, בפגישה עם מועצת היועצים המדעית של סקולקובו בקאזאן באפריל 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_02.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m6** קורנברג מדבר ליד שולחן ישיבות, ולפניו שלט בשמו ברוסית, בפגישה עם מועצת היועצים המדעית של סקולקובו באוקטובר 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_talk_%282010-10-15%29_06.jpg · Wikimedia Commons · קרדיט: kremlin.ru · רישיון: CC BY 4.0
+- **m7** קורנברג לוחץ יד לגבר מחויך בפגישה בקאזאן באפריל 2016, ואנשים נוספים עומדים מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_01.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m8** קורנברג מקשיב לשיחה עם גבר צעיר ליד שולחן, בפגישת מועצת היועצים של סקולקובו בקאזאן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_08.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m9** קורנברג יושב ליד שולחן ישיבות עם אוזנייה, לצד גבר מבוגר בחליפה כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_19.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m10** קורנברג יושב ליד שולחן ישיבות לצד שני גברים, שאחד מהם מדבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_21.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m11** אנשים יושבים סביב שולחן ישיבות בפגישת מועצת היועצים המדעית של סקולקובו בקאזאן, קורנברג ביניהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_06.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m12** קורנברג ועוד אנשים עומדים ליד חלון ומשקיפים על העיר, בפגישה בקאזאן באפריל 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Skolkovo_Council_meeting_in_Kazan_%282016-04-05%29_03.jpg · Wikimedia Commons · קרדיט: Рустем Кадыров · רישיון: CC BY 4.0
+- **m18** רוג'ר קורנברג מרצה מאחורי דוכן באולם גדול מלא קהל, ועל המסך מאחוריו דיוקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Men_in_science.JPG · Wikimedia Commons · קרדיט: Bescientist · רישיון: CC BY-SA 4.0
+- **m27** מבט אווירי על קמפוס אוניברסיטת סטנפורד, עם מגדל הוּבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanford_32_aerial.jpg · Wikimedia Commons · קרדיט: Zadonix at en.wikipedia · רישיון: Public domain
+- **m28** מבט על קמפוס סטנפורד ממגדל הובר, ינואר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanford_University_from_Hoover_Tower_January_2013_002.jpg · Wikimedia Commons · קרדיט: King of Hearts · רישיון: CC BY-SA 3.0
+- **m29** בנייני קמפוס סטנפורד מגג מגדל הובר, מאי 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanford_University_from_Hoover_Tower_May_2011_005.jpg · Wikimedia Commons · קרדיט: King of Hearts · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m13** סרטון של המרכז הרפואי מאיר על פענוח הבסיס המולקולרי של שעתוק גנים, בהצגת פרופ' רוג'ר קורנברג, זוכה פרס נובל בכימיה 2006. · https://www.youtube.com/watch?v=TFp81Z8Ri0I · מרכז רפואי מאיר
+- **m14** סרטון בסדרה "סיפורי מדענים" של Axial על קורנברג ועל התפקיד הבלתי צפוי של כרומטין בשעתוק. · https://www.youtube.com/watch?v=fNYecVlhWX0 · Axial
+- **m15** ראיון אישי עם פרופ' רוג'ר קורנברג, חבר האקדמיה הישראלית למדעים ולמדעי הרוח. · https://www.youtube.com/watch?v=8JL6V1Kuj_c · The Israel Academy of Sciences and Humanities
+- **m16** הרצאה של קורנברג בסדרת ההרצאות של BioXFEL בפברואר 2016 על ההיסטוריה המבנית של מנגנון השעתוק של RNA פולימראז. · https://www.youtube.com/watch?v=XkJfo0yJtqI · BioXFEL
+- **m17** קורנברג על בחירת בעיית מחקר, בסרטון שצולם במסגרת פרויקט ראיונות עם זוכי נובל. · https://www.youtube.com/watch?v=9zSTM0cSPTU · NobelPrizeII
+
+## מחלוקות (3)
+
+- באיזו שנה פורסמו ממצאי המבנה של RNA פולימראז?
+  - לפי ג'רוזלם פוסט, קורנברג פרסם את ממצאיו בכתב העת Science בשנת 2000 ‹c50›
+  - לפי Nature, פריצת הדרך הייתה ב-2001, כשפתר את המבנה של RNA פולימראז II ‹c14›
+  - לפי The Scientist, קרן נובל מכבדת את מאמריו משנת 2001 ‹c21›
+- כמה מקרים של הורה וילד שזכו שניהם בנובל היו עד כה?
+  - לפי ג'רוזלם פוסט, משפחת קורנברג היא הפעם השביעית בהיסטוריה של הפרס שבה הורה וילד זכו שניהם בנובל. ‹c58›
+  - לפי Jewish Journal, זה המקרה השישי שבו הפרס הוענק לבנו של זוכה קודם ‹c59›
+- כמה אנשים יש במעבדה של קורנברג?
+  - לפי The Scientist, כ-20 חברי מעבדה פעילים ‹c37›
+  - קורנברג עצמו אמר שבמעבדה יש 15 או 18 אנשים ‹c54›
+
+## מה לא נמצא
+
+- המקורות לא אומרים באיזו שנה גילה קורנברג את Mediator
+- הכתבה אומרת רק שדוקטורט הכבוד מהאוניברסיטה העברית ניתן "לפני חמש שנים", בלי לציין שנה
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/chemistry/2006/summary/
+- המקור לא נפתח בהורדה: https://chemistryworld.com/news/good-year-for-rna/3001844.article
+- המקור לא נפתח בהורדה: https://phys.org/news/2006-10-scientist-roger-kornberg-nobel-years.html
+- המקור לא נפתח בהורדה: https://edu.rsc.org/news/like-father-like-son/2020635.article
+- מחלוקת שנרשמה במחקר: קורנברג הוא אזרח אמריקאי ולא אזרח ישראלי; הקשר לישראל הוא אישי (אשתו ישראלית, הוא מבלה חצי שנה בירושלים), ויש לנסח בהתאם בכותרת האתר.
+- מחלוקת שנרשמה במחקר: הצגת הפרס: 'פענוח השעתוק' הוא תיאור מקוצר; הנימוק הרשמי הוא 'מחקר הבסיס המולקולרי של שעתוק אאוקריוטי', והעבודה נעשתה בשיתוף צוות מעבדתו.
+- מחלוקת שנרשמה במחקר: בחלק מאתרי המראה הוא מסווג כ'יהודי אורתודוקסי אמריקאי'; ה-Jerusalem Post כותב שהיה לו רקע יהודי ליברלי ולא למד בבתי ספר יהודיים.

@@ -1,0 +1,313 @@
+# דף מידע: לודוויג גוטמן, רופא יהודי שנמלט מהנאצים, ארגן ב-1948 משחקים שהולידו את הפראלימפיאדה
+
+`ludwig-guttmann-stoke-mandeville-games-paralympics` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c3** לפי מוזיאון המדע, גוטמן היה מנתח מוח יהודי שעזב את גרמניה הנאצית עם משפחתו ב-1939.
+  - ציטוט: „Ludwig Guttmann was a Jewish neurosurgeon who left Nazi Germany with his family in 1939.“
+  - [Science Museum Group, Ludwig Guttman](https://collection.sciencemuseumgroup.org.uk/people/cp124533) · שורה 4 · confirmed
+- **c74** לפי Google Arts & Culture, גוטמן הוא אבי התנועה הפראלימפית, הרופא החלוץ שיצר את המשחקים הפראלימפיים.
+  - ציטוט: „Father of the Paralympic Movement, Guttmann was the medical pioneer who created the Paralympic Games.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 2 · confirmed
+- **c23** לפי הקולג' המלכותי לרופאים, ב-1944 ביקשה ממנו הממשלה להקים את המרכז המיוחד הראשון לפגיעות עמוד שדרה בבית החולים סטוק מנדוויל.
+  - ציטוט: „his life’s work, which began in 1944 when the Government asked him to start the first special centre for spinal injuries at Stoke Mandeville Hospital“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 13 · confirmed
+- **c32** לפי הארכיון הלאומי הבריטי, גוטמן האמין שתנועה פיזית חיונית לשיקום, ועודד את מטופליו לעסוק בספורט.
+  - ציטוט: „Guttmann’s philosophy was that physical movement was paramount to rehabilitation. He encouraged his patients to undertake sport.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 41 · confirmed
+- **c37** לפי הוועד הפראלימפי הבינלאומי, המשחקים הראשונים בסטוק מנדוויל נערכו ב-29 ביולי 1948, ו-16 חיילים וחיילות פצועים התחרו בהם בחץ וקשת.
+  - ציטוט: „The first edition of the Stoke Mandeville Games was held on 29 July 1948, with 16 injured servicemen and women competing in archery.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 18 · confirmed
+- **c48** לפי Wellcome Collection, עד 1956 השתתפו במשחקים 18 מדינות, בהן ארצות הברית, אוסטרליה, ישראל, דרום אפריקה, מלאיה ופקיסטן.
+  - ציטוט: „By 1956, 18 different nations participated, including the USA, Australia, Israel, South Africa, Malaya and Pakistan.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 15 · confirmed
+- **c52** לפי Google Arts & Culture, ב-1960 התגשם חזונו של גוטמן כשמשחקי סטוק מנדוויל הבינלאומיים נערכו מיד אחרי אולימפיאדת רומא, ומוכרים כפראלימפיאדה הראשונה.
+  - ציטוט: „In 1960 Guttmann's vision for the equivalent of the Olympic Games was realised when the International Stoke Mandeville Games were held immediately after the Summer Olympics in Rome.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 40 · confirmed
+- **c60** לפי Historic England, במשחקי לונדון 2012 השתתפו 4,200 ספורטאים עם מוגבלות ב-20 ענפים באצטדיונים נגישים.
+  - ציטוט: „At the 2012 London games, 4,200 disabled athletes participated in 20 sports in a stunning range of fully accessible, 'universal design' venues.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 24 · confirmed
+- **c62** לפי הארכיון הלאומי הבריטי, עבודתו הוכרה בעיטור OBE ב-1950, בתואר אבירות ב-1966 ובבחירה לחבר החברה המלכותית ב-1976.
+  - ציטוט: „Guttmann’s work at the spinal unit was recognised with an OBE in 1950 and a Knighthood in 1966. He was elected a Fellow of the Royal Society in 1976.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 79 · confirmed
+- **c43** לפי הארכיון הלאומי הבריטי, התחרות ב-1948 התקיימה במקביל לפתיחת אולימפיאדת לונדון ב-29 ביולי 1948.
+  - ציטוט: „The competition coincided with the opening of the London Olympics on 29 July 1948.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 73 · confirmed
+- **c2** לפי החברה המלכותית הבריטית, גוטמן נולד ב-3 ביולי 1899 למשפחה יהודית-גרמנית בטוסט, שהייתה אז באימפריה הגרמנית וכיום היא טושק שבדרום פולין.
+  - ציטוט: „Guttmann was born on 3 July 1899 to a German Jewish family in Tost, then in the German Empire and now Toszek in southern Poland.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 5 · confirmed
+- **c1** לודוויג גוטמן (1899–1980) נולד בגרמניה ב-1899 וגדל בעיר קניגסהיטה, כיום חז'וב בפולין, לפי הארכיון הלאומי הבריטי.
+  - ציטוט: „Ludwig Guttmann (1899–1980) was born in Germany in 1899 and grew up in the city of Königshütte, today Chorzów, Poland.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 5 · confirmed
+- **c11** עד 1937 גוטמן היה למנהל הרפואי של בית החולים היהודי בברסלאו ואחראי על הכשרה רפואית וסיעודית, וכן יושב ראש האגודה הרפואית היהודית.
+  - ציטוט: „by 1937 had become medical director and was responsible for medical and nursing education, as well as being chairman of the Jewish Medical Association.“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 11 · confirmed
+- **c12** לפי History Hit, אחרי ליל הבדולח ב-9 בנובמבר 1938 הורה גוטמן לצוות בית החולים לקבל את כל החולים ללא שאלות.
+  - ציטוט: „After the violent attacks on Jewish people during Kristallnacht on 9 November 1938, Guttmann ordered his hospital staff to admit all patients without question.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 11 · confirmed
+- **c14** לפי בתו אווה לפלר, גוטמן טען בפני הגסטאפו שכל הגברים חולים ושרבים מהם סובלים ממתח.
+  - ציטוט: „My father was adamant that all the men were sick and said many of them were suffering from stress.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 12 · confirmed
+- **c13** לפי History Hit, מתוך 64 המאושפזים 60 ניצלו ממעצר ומגירוש למחנות ריכוז.
+  - ציטוט: „out of 64 admissions, 60 were saved from arrest and deportation to concentration camps as a result.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 11 · confirmed
+- **c15** לפי הקולג' המלכותי לרופאים, הנאצים הורו לגוטמן שלא לעזוב את ברסלאו, והוא עזב במרץ 1939.
+  - ציטוט: „Guttmann was ordered by the Nazis not to leave Breslau. He left in March 1939.“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 12 · confirmed
+- **c16** לפי החברה המלכותית, ב-1939 הוזמן גוטמן לפורטוגל לטפל בידיד של הדיקטטור סלזאר, וזו הייתה ההזדמנות להימלט.
+  - ציטוט: „The opportunity came in 1939 when Guttmann was ordered to Portugal to treat a friend of the Portuguese dictator Salazar.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 7 · confirmed
+- **c17** לפי החברה המלכותית, בלונדון סידר ארגון SPSL שגוטמן ומשפחתו יישארו בבריטניה.
+  - ציטוט: „the Society for the Protection of Science and Learning (SPSL, now CARA, the Council for At-Risk Academics) arranged for him and his family to remain in the United Kingdom.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 7 · confirmed
+- **c20** לפי בתו, גוטמן נאלץ להתחיל לחיות ולעבוד באנגליה בגיל 40 עם שליטה גרועה בשפה, ללא יכולת להמשיך את הקריירה כנוירולוג ומנתח מוח.
+  - ציטוט: „He had to begin living and working in England at the age of 40 with a poor grasp of the language and unable to continue his career as a neurologist and neurosurgeon.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 15 · confirmed
+- **c21** לפי כרטיס במחלקת הזרים בארכיון הלאומי הבריטי, גוטמן קיבל פטור מלא ממעצר כזר אויב.
+  - ציטוט: „documents that Guttmann was given 'full exemption' from internment“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 10 · confirmed
+- **c22** לפי החברה המלכותית, גוטמן המשיך את מחקר פגיעות עמוד השדרה במחלקת נאפילד למנתחי מוח בבית החולים רדקליף באוקספורד.
+  - ציטוט: „Ludwig Guttmann continued his spinal injury research at the Nuffield Department of Neurosurgery in the Radcliffe Infirmary.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 7 · confirmed
+- **c5** לפי Historic England, לפני גוטמן נתפסו אנשים עם שיתוק בעמוד השדרה כ"מקרים חסרי תקווה".
+  - ציטוט: „Previously such people had been seen as 'hopeless cases'.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 11 · confirmed
+- **c6** לפי הקולג' המלכותי לרופאים, לפני מלחמת העולם השנייה פגיעה בחוט השדרה הייתה למעשה גזר דין מוות.
+  - ציטוט: „all the great advances in this field have been made since the second world war, before which an injury of the spinal cord was virtually a death sentence“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 14 · confirmed
+- **c7** לפי הארכיון הלאומי הבריטי, בשנות הארבעים פגיעות בעמוד השדרה פגעו קשות בחיי האדם ובמקרים רבים הסתיימו במוות בגלל פצעי לחץ.
+  - ציטוט: „In the 1940s spinal injuries severely impacted a person’s life and, in many cases, resulted in death due to the development of bed sores.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 31 · confirmed
+- **c8** לפי History Hit, בזמנו תוחלת החיים של משותקי פלג הגוף התחתון הייתה כשנתיים מרגע הפציעה.
+  - ציטוט: „At the time, the life expectancy for paraplegics was around 2 years from the time of injury.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 17 · confirmed
+- **c24** לפי החברה המלכותית, בפברואר 1944 מונה גוטמן למנהל המרכז הלאומי לפגיעות עמוד השדרה, שהוקם כדי לסייע לטייסי חיל האוויר שנפגעו בנחיתות חירום.
+  - ציטוט: „In February 1944 Guttmann was appointed Director of the National Spinal Injuries Centre at Stoke Mandeville Hospital, set up to help the many pilots in the Royal Air Force who had suffered spinal injuries in crash landings.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 8 · confirmed
+- **c25** לפי Google Arts & Culture, בספטמבר 1943 סייע גוטמן להקים את המרכז הלאומי לפגיעות עמוד השדרה בסטוק מנדוויל, המיועד ללוחמים משוחררים.
+  - ציטוט: „In September 1943 Guttmann helped establish the National Spinal Injuries Centre at Stoke Mandeville Hospital, which was specifically for war veterans.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 18 · confirmed
+- **c29** לפי History Hit, ב-1943 קיבל גוטמן את ניהול המרכז בתנאי שיוכל לטפל במטופליו כרצונו.
+  - ציטוט: „In 1943, he accepted a Directorship of the new National Spinal Injuries Centre at Stoke Mandeville on the condition that he be allowed to treat his patients however he chose.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 16 · confirmed
+- **c26** לפי הארכיון הלאומי הבריטי, המרכז נפתח ב-1944 ועבדו בו גוטמן, שתי אחיות ושמונה שליחים.
+  - ציטוט: „was opened in 1944, staffed by Guttmann, two nurses and eight orderlies“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 32 · confirmed
+- **c28** לפי History Hit, ליחידה היו 24 מיטות, מטופל אחד ומעט משאבים, ותוך שישה חודשים מפתיחתה ב-1944 היו לגוטמן כמעט 50 מטופלים.
+  - ציטוט: „The unit had 24 beds, one patient and few resources. Within 6 months of the centre’s opening in 1944, Guttmann had nearly 50 patients.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 16 · confirmed
+- **c27** לפי הקולג' המלכותי לרופאים, היחידה התחילה בשש מיטות במחלקה של עשרים מיטות והתרחבה בכחמש עשרה שנה ל-192 מיטות.
+  - ציטוט: „Starting with six beds in a twenty-bedded ward, it expanded over some fifteen years to a hundred and ninety-two beds“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 9 · confirmed
+- **c30** לפי Wellcome Collection (2021), זו הייתה היחידה המתמחה הראשונה מסוגה, ובשנת 2021 היא אחת הגדולות בעולם.
+  - ציטוט: „It was the first such specialist unit and is now one of the largest in the world.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 7 · confirmed
+- **c9** לפי אנציקלופדיה יודאיקה, גוטמן הפחית את שיעור התמותה של משותקי פלג הגוף התחתון מעל 80% לפחות מ-10% בתוך שלוש שנים מהפציעה.
+  - ציטוט: „He reduced the death rate of paraplegics from over 80% to under 10% within three years of injury“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 7 · confirmed
+- **c79** לפי אנציקלופדיה יודאיקה, שר הפנסיות הבריטי אמר ב-1945: "תודה לך היטלר ששלחת לנו אנשים כאלה".
+  - ציטוט: „the minister of pensions said in 1945: "Thank you, Hitler, for sending us men like these."“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 8 · confirmed
+- **c34** לפי Historic England, הכול התחיל ב-1944 ב"תרגיל לבישה" תחרותי במחלקה X, שבו צעירים משותקים התחרו מי קם מהמיטה, מתלבש ועובר לכיסא גלגלים ראשון.
+  - ציטוט: „It all began in 1944 with a competitive 'dressing exercise' on what was known as Ward X at Stoke Mandeville.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 16 · confirmed
+- **c31** לפי מוזיאון המדע, בסטוק מנדוויל שימש פעילות גופנית כטיפול לפיתוח פלג גוף עליון חזק, כי המטופלים לא יכלו ללכת.
+  - ציטוט: „Exercise was used as therapy to help the patients develop strong upper bodies, as they could not walk.“
+  - [Science Museum Group, Ludwig Guttman](https://collection.sciencemuseumgroup.org.uk/people/cp124533) · שורה 5 · confirmed
+- **c33** לפי Wellcome Collection, גוטמן וקולגה שלו הכניסו לשיקום דארטס, סנוקר, טניס שולחן, באולינג וקשתות.
+  - ציטוט: „With his colleague, he introduced darts, snooker, table tennis, skittles and archery into rehabilitation.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 11 · confirmed
+- **c35** לפי מוזיאון המדע, גוטמן המציא פולו בכיסאות גלגלים, אך השחקנים נפצעו קשה ברוב המשחקים ולכן לא שיחקו בו זמן רב.
+  - ציטוט: „The players suffered severe injuries most of the times they played, so did not play the game for long.“
+  - [Science Museum Group, Ludwig Guttman](https://collection.sciencemuseumgroup.org.uk/people/cp124533) · שורה 6 · confirmed
+- **c36** לפי History Hit, חץ וקשת היה פופולרי כי הסתמך על כוח פלג גוף עליון, כך שמשותקים יכלו להתחרות מול בריאים.
+  - ציטוט: „Archery was popular since it relied on upper body strength, meaning that paraplegics could compete with their non-disabled counterparts.“
+  - [History Hit, Who Was Ludwig Guttmann, Father of the Paralympics?](https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/) · שורה 22 · confirmed
+- **c44** לפי בתו, גוטמן עצמו לא היה ספורטאי, אך הבין עד כמה הספורט חשוב למתן עניין בחיים למטופליו ולקבלתם בחברה.
+  - ציטוט: „Although not a sportsman himself, he realised how important sport was in giving his patients an interest in life and accepting them in society.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 21 · confirmed
+- **c39** לפי Google Arts & Culture, במשחקים הראשונים התחרו 16 מטופלים, 14 גברים ושתי נשים, בחץ וקשת.
+  - ציטוט: „16 patients (14 men and 2 women) competed in archery. These Games were the birth of the Paralympic Movement.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 26 · confirmed
+- **c38** לפי Historic England, ב-29 ביולי 1948 נערכה בסטוק מנדוויל תחרות קשתות מול קבוצה מבית הלוחמים הנכים סטאר אנד גרטר בריצ'מונד.
+  - ציטוט: „an archery competition took place on the lawns of Stoke Mandeville against a team from the Star and Garter residential home for war-disabled people in Richmond, Surrey“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 17 · confirmed
+- **c41** לפי בתו אווה לפלר, גוטמן אמר בנאום הפתיחה ב-1948 שהוא חולם על יום שבו יתקיימו משחקים אולימפיים לאנשים עם מוגבלויות.
+  - ציטוט: „In his welcoming speech in 1948 he said: ‘I dream of the day when there will be Olympic Games for people with disabilities.’“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 2 · confirmed
+- **c42** לפי החברה המלכותית, גוטמן שאף ליצור תחרות ספורט עילית לאנשים עם מוגבלות שתהיה המקבילה למשחקים האולימפיים.
+  - ציטוט: „He aimed to create an elite sports competition for people with disabilities that would be the equivalent of the Olympic Games.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 10 · confirmed
+- **c40** לפי Historic England, גוטמן ניבא שיום אחד המשחקים יהיו המקבילה של האולימפיאדה לאנשים עם מוגבלות.
+  - ציטוט: „Guttman predicted that one day it would become the disabled person's equivalent of the Olympics.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 17 · confirmed
+- **c46** לפי Wellcome Collection, מ-1948 "משחקי המשותקים" הפכו לאירוע שנתי בסטוק מנדוויל.
+  - ציטוט: „From 1948, the “paraplegic games” became an annual event at Stoke Mandeville.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 13 · confirmed
+- **c45** לפי Historic England, ב-1950 נקראו המשחקים פסטיבל הספורט של סטוק מנדוויל, ו-10,000 איש צפו במשחק כדורסל כיסאות גלגלים באולם אמפרס בלונדון.
+  - ציטוט: „In 1950 the games were named the Stoke Mandeville Festival of Sport, and 10,000 people watched a wheelchair netball match at the Empress Hall in west London.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 18 · confirmed
+- **c49** לפי כיתוב תמונה ב-Google Arts & Culture, נבחרת ישראלית השתתפה במשחקי סטוק מנדוויל ב-1950.
+  - ציטוט: „Israeli team at the Stoke Mandeville Games (1950)National Paralympic Heritage Trust“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 27 · confirmed
+- **c47** לפי Google Arts & Culture, ב-1952 הגיעה קבוצה קטנה של ותיקי צבא מהולנד לסטוק מנדוויל, וזה היה המשחקים הבינלאומיים הראשונים.
+  - ציטוט: „In 1952, a small team of veterans from the Military Rehabilitation Centre at Aardenburg in the Netherlands travelled to Stoke Mandeville to compete against a number of British Teams.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 33 · confirmed
+- **c82** לפי Historic England, ב-1952 המשחקים הפכו לבינלאומיים, ועד 1966 ברומא השתתפו 400 ספורטאים עם מוגבלות מ-22 מדינות.
+  - ציטוט: „In 1952 the games became international and by 1966, in Rome, 400 disabled athletes from 22 countries were participating.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 18 · confirmed
+- **c50** לפי הקולג' המלכותי לרופאים, באולימפיאדת מלבורן ב-1956 העניקה הוועדה האולימפית את גביע פרנלי לארגון משחקי סטוק מנדוויל, לראשונה לארגון ספורט לנכים קשים.
+  - ציטוט: „During the Olympic Games in Melbourne in 1956, the Olympic Committee awarded the Fearnley Cup to the organization of the Stoke Mandeville Games.“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 15 · confirmed
+- **c51** לפי Google Arts & Culture, ב-1956 הוענק לגוטמן עצמו גביע סר תומאס פרנלי מהוועד האולימפי הבינלאומי על שירותו לתנועה האולימפית.
+  - ציטוט: „At the 1956 Stoke Mandeville Games, Guttmann was awarded the Sir Thomas Fearnley Cup by the International Olympic Committee for his service to the Olympic movement.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 36 · confirmed
+- **c53** לפי Wellcome Collection, משחקי רומא 1960 לא היו אירוע אולימפי רשמי, אך רובם רואים בהם את הפראלימפיאדה הראשונה.
+  - ציטוט: „Although not an official Olympic event, they are considered by most to be the first Paralympic Games.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 15 · confirmed
+- **c56** לפי Wellcome Collection, משחקי טוקיו 1964 היו הראשונים שהשתמשו בשם "פראלימפיאדה", אך הוועד האולימפי הבינלאומי אישר אותו רשמית רק ב-1984.
+  - ציטוט: „They were the first to use the name ‘Paralympics’ too, although the term was not officially approved by the International Olympic Committee (IOC) until 1984.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 17 · confirmed
+- **c57** לפי Wellcome Collection, הקשר בין המשחקים האולימפיים לפראלימפיים נקבע ב-1989 עם הקמת הוועד הפראלימפי הבינלאומי כגוף המנהל.
+  - ציטוט: „The link between the Olympic Games and the Paralympic Games was firmly established in 1989 by the foundation of the International Paralympic Committee (IPC) as the governing body of the Games.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 19 · confirmed
+- **c61** לפי הארכיון הלאומי הבריטי, הקמע של פראלימפיאדת לונדון 2012 נקרא מנדוויל כהוקרה למקורות התנועה בסטוק מנדוויל.
+  - ציטוט: „In recognition of the origins of the Paralympics at Stoke Mandeville Hospital, the Paralympic mascot at the London 2012 Paralympics was named Mandeville.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 81 · confirmed
+- **c58** לפי בתו של גוטמן (2018), הפראלימפיאדה היא האירוע הספורטיבי השלישי בגודלו אחרי האולימפיאדה וגביע העולם בכדורגל.
+  - ציטוט: „his legacy is the modern Paralympic Games, now the third biggest sporting event after the Olympic Games and the Football World Cup.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 26 · confirmed
+- **c59** לפי Historic England, הפראלימפיאדה היא האירוע הספורטיבי השני בגודלו בעולם.
+  - ציטוט: „Today the Paralympics are the second biggest sporting event in the world.“
+  - [Historic England, Disability and Sport: The Birth of the Paralympics](https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport) · שורה 24 · confirmed
+- **c65** לפי אנציקלופדיה יודאיקה, ב-1953 קיבל גוטמן את פרס השיקום של ארגון הוותיקים העולמי, והיה הזוכה הראשון בו.
+  - ציטוט: „The many honors bestowed upon him include the Rehabilitation Prize of the World Veterans' Association in 1953 (he was the first recipient).“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 8 · confirmed
+- **c81** לפי Wellcome Collection, גוטמן היה נשיא משחקי סטוק מנדוויל הבינלאומיים והקים את האגודה הבריטית לספורט לנכים.
+  - ציטוט: „As well as being President of the International Stoke Mandeville Games, he founded the British Sports Association for the Disabled.“
+  - [Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics](https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics) · שורה 23 · confirmed
+- **c67** לפי הוועד הפראלימפי הבינלאומי, גוטמן טס לגרמניה מולדתו לחגוג את המשחקים הפראלימפיים הרביעיים בהיידלברג ב-1972.
+  - ציטוט: „Guttmann would fly back to his home country to celebrate the fourth Paralympic Games in Heidelberg, in 1972.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 22 · confirmed
+- **c66** לפי אנציקלופדיה יודאיקה, ב-1972 העניק לו נשיא גרמניה היינמן את עיטור הכוכב של צלב הכבוד הגדול, ההוקרה הגבוהה ביותר של מערב גרמניה, במשחקים בהיידלברג.
+  - ציטוט: „In 1972 President Heinemann bestowed upon him the Star of the Grand Cross of the Order of Merit of the Federal Republic, West Germany's highest award“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 8 · confirmed
+- **c69** לפי אנציקלופדיה יודאיקה, בעקבות ביקורו בישראל ב-1949 נפתח ב-1953 מרכז לשיתוק בתל השומר.
+  - ציטוט: „as a result of his visit to Israel in 1949 the paraplegic center at Tel Ha-Shomer was opened in 1953“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 7 · confirmed
+- **c70** לפי אנציקלופדיה יודאיקה, סר לודוויג ולייפי גוטמן פעלו בקהילה היהודית המקומית ותמכו בישראל בדרכים רבות.
+  - ציטוט: „Both Sir Ludwig and Lady Guttmann were active in the local Jewish community and supported Israel's cause in many ways.“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 9 · confirmed
+- **c72** לפי הקולג' המלכותי לרופאים, גוטמן הרצה וייעץ על טיפול ושיקום בשיתוק ביותר משלושים מדינות.
+  - ציטוט: „his hard work and dedication to Stoke Mandeville did not prevent him from finding time to lecture and advise on the treatment and rehabilitation of paraplegia in over thirty countries“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 17 · confirmed
+- **c80** לפי החברה המלכותית, גוטמן אמר בכנס ב-1956 שהיה צריך לא רק להציל חיים אלא גם להחזיר למשותקים את כבודם ולהפוך אותם לאזרחים מאושרים ומכובדים.
+  - ציטוט: „we had not only to save the life of these paraplegic or quadriplegic men, women and children but also give them back their dignity and make them happy and respected citizens.“
+  - [Royal Society, First Paralympic Games, 2024](https://royalsociety.org/blog/2024/08/first-paralympic-games) · שורה 9 · confirmed
+- **c71** לפי הקולג' המלכותי לרופאים, גוטמן הציל והעניק משמעות לחייהם של אלפים רבים של אנשים עם מוגבלות קשה ברחבי העולם.
+  - ציטוט: „Guttmann saved and made worthwhile the lives of many thousands of severely disabled people all over the world“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · שורה 9 · confirmed
+- **c73** לפי Google Arts & Culture, גוטמן מת ב-18 במרץ 1980 בגיל 80.
+  - ציטוט: „On the 18th March 1980, Guttmann died aged 80 years of age.“
+  - [Google Arts & Culture, Born in Tost in 1899](https://artsandculture.google.com/story/VwUxCiqj3lSEjQ) · שורה 47 · confirmed
+- **c78** לפי אנציקלופדיה יודאיקה, רעיונותיו של גוטמן לשיקום פגועי עמוד שדרה היו מקוריים מאוד ובזמנו שנויים במחלוקת.
+  - ציטוט: „highly original – and at the time controversial – ideas on rehabilitating persons suffering from irreversible spinal injuries that resulted in paraplegia“
+  - [Encyclopedia.com, Guttmann, Sir Ludwig](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig) · שורה 6 · confirmed
+- **c76** בדוח ביקור ממשלתי מ-25 באוקטובר 1948 כתב הפקיד שהוא מאוכזב מצד ההשמה התעסוקתית בבית החולים, וביקר חוסר תכנון.
+  - ציטוט: „I wish I could say the same about the industrial resettlement side. From the brief impressions I gained through our afternoon's visit I felt very disappointed in our side of the work“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 52 · confirmed
+- **c77** בדוח הביקור הממשלתי מ-25 באוקטובר 1948 תואר גוטמן כמומחה מיומן, בעל השקפה רחבה, שעושה עבודה מופלאה ונחוש להחזיר את מטופליו לחיים עצמאיים.
+  - ציטוט: „He is obviously a skilled specialist, with a broad outlook, doing magnificent work, determined to get his patients back to a self-supporting life.“
+  - [הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games](https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/) · שורה 52 · confirmed
+- **c75** לפי בתו אווה לפלר, גוטמן שמר על קו סמכותני "גרמני" והיה קשה להתווכח איתו.
+  - ציטוט: „He retained that very Germanic strain of authoritarianism. It was difficult to disagree or argue with him.“
+  - [הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018](https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann) · שורה 20 · confirmed
+- **c83** לפי הוועד הפראלימפי הבינלאומי, משחקי רומא נערכו בין 18 ל-25 בספטמבר 1960.
+  - ציטוט: „They took place from 18 to 25 September 1960.“
+  - [International Paralympic Committee, Rome 1960 Paralympic Games](https://www.paralympic.org/rome-1960) · שורה 1 · confirmed
+- **c-aud-20261128-2** עד 1937 הוא כבר הפך למנהל הרפואי של בית החולים היהודי בברסלאו, והיה אחראי על הכשרה רפואית וסיעודית.
+  - ציטוט: „by 1937 had become medical director and was responsible for medical and nursing education“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** לפי הקולג' המלכותי לרופאים, באולימפיאדת מלבורן ב-1956 העניק הוועד האולימפי את גביע פרנלי לארגון משחקי סטוק מנדוויל.
+  - ציטוט: „the Olympic Committee awarded the Fearnley Cup to the organization of the Stoke Mandeville Games“
+  - [Royal College of Physicians, Sir Ludwig Guttmann](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** Science Museum Group, Ludwig Guttman · reference · https://collection.sciencemuseumgroup.org.uk/people/cp124533
+- **src2** Google Arts & Culture, Born in Tost in 1899 · press · https://artsandculture.google.com/story/VwUxCiqj3lSEjQ
+- **src3** Royal College of Physicians, Sir Ludwig Guttmann · organisation · https://history.rcplondon.ac.uk/inspiring-physicians/sir-ludwig-guttmann
+- **src4** הארכיון הלאומי הבריטי, Sir Ludwig Guttmann and the birth of the Paralympic Games · official · https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/
+- **src5** הוועד הפראלימפי הבינלאומי (IPC), Stoke Mandeville 70: Celebrating Sir Ludwig Guttmann, 2018 · organisation · https://www.paralympic.org/news/stoke-mandeville-70-celebrating-sir-ludwig-guttmann
+- **src6** Wellcome Collection, Ludwig Guttmann and the birth of the Paralympics · organisation · https://content.www.wellcomecollection.org/stories/ludwig-guttmann-and-the-birth-of-the-paralympics
+- **src7** Historic England, Disability and Sport: The Birth of the Paralympics · official · https://historicengland.org.uk/research/inclusive-heritage/disability-history/1945-to-the-present-day/disability-and-sport
+- **src8** Royal Society, First Paralympic Games, 2024 · organisation · https://royalsociety.org/blog/2024/08/first-paralympic-games
+- **src9** History Hit, Who Was Ludwig Guttmann, Father of the Paralympics? · press · https://www.historyhit.com/who-was-ludwig-guttmann-father-of-the-paralympics/
+- **src10** Encyclopedia.com, Guttmann, Sir Ludwig · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/guttmann-sir-ludwig
+- **src11** International Paralympic Committee, Rome 1960 Paralympic Games · organisation · https://www.paralympic.org/rome-1960
+
+## תמונות (12)
+
+- **m1** דיוקן קרוב של לודוויג גוטמן בגיל מבוגר, לבוש בחליפת ערב ועונד עניבת פפיון, במהלך משחקי טורונטו 1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwig_Guttmann_1976.jpeg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0
+- **m2** תצלום שחור-לבן של לודוויג גוטמן הצעיר, עם משקפיים עגולים, שפם וחלוק לבן, מתוך תצלום קבוצתי משנותיו המוקדמות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwig_Guttmann2.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m3** תעודת הזהות של גוטמן מאוניברסיטת ברסלאו, עם תצלומו וחתימתו, ובה הוא מופיע כ"פריוואטדוצנט".
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwig_Guttmann.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** תצלום ישן של גוטמן עם פרופ' אוטפריד פרסטר וצוות בית החולים וונצל-הנקה בברסלאו בשנות העשרים, כלשון תיאור התמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_Ludwig_Guttmann_Early_Life_-_Friends_and_colleagues_group_Wellcome_L0070084.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m5** פסל ברונזה בגודל טבעי של סר לודוויג גוטמן, נשען על קיר אבן שעליו חרוט שמו, בבית החולים סטוק מנדוויל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ludwig-Guttmann-statue-Stoke-Mandeville-hospital-2025.jpg · Wikimedia Commons · קרדיט: Acediscovery · רישיון: CC BY 4.0
+- **m6** גוטמן, בחליפת ערב ובמדליה על צווארו, עומד לצד איש משלחת אוסטרליה ריצ'רד ג'ונס באירוע במשחקי טורונטו 1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Xx0876_-_Guttmann_and_Jones_Toronto_Games_-_3b_-_Scan_cropped.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0
+- **m7** תצלום שחור-לבן מפראלימפיאדת רומא 1960: אורח נואם ליד מיקרופון במה מקורה, ומולו יושבים אישים. לפי הכותרת מדובר בנאום של גוטמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paralimpiadi_di_Roma_1960_-_Discorso_di_Ludwig_Guttmann_-_Tra_i_protagonisti_Antonio_Maglio.jpg · Wikimedia Commons · קרדיט: INAIL · רישיון: Public domain
+- **m8** גוטמן לוחץ את ידו של הספורטאי האוסטרלי אריק ראסל, היושב בכיסא גלגלים ועונד מדליה, מול קהל מוחא כפיים במשחקי 1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Xx0876_-_Eric_Russell_with_Ludwig_Guttmann_at_1976_Paralympics_-_3b_-_Scan.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0
+- **m9** בול רוסי מ-2013 עם דיוקנו של גוטמן (1899–1980), במסגרת סדרה לכבוד משחקי סוצ'י 2014.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stamp-russia2013-sport-legends-2-04.png · Wikimedia Commons · קרדיט: Почта России · רישיון: Public domain
+- **m10** ציור קיר צבעוני עם דיוקנו של גוטמן, דמויות ספורט ובהן קשתית וספורטאי בכיסא גלגלים, וציטוט שלו על הכנסת הספורט לשיקום נכים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_Ludwig_Guttmann_mural%2C_Friars_Square_shopping_centre%2C_Aylesbury_-_geograph.org.uk_-_4277026.jpg · Wikimedia Commons · קרדיט: Christopher Hilton · רישיון: CC BY-SA 2.0
+- **m11** לוח זיכרון בפולנית על קיר לבנים לזכר גוטמן, "נוירולוג דגול ויוצר המשחקים הפראלימפיים", שנולד בטושק ב-1899.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gedenktafel_Ludwig_Guttmann_%28K%C3%B6nigsh%C3%BCtte%29.jpg · Wikimedia Commons · קרדיט: Gliwi · רישיון: CC BY-SA 4.0
+- **m12** תצלום שחור-לבן מפראלימפיאדת רומא 1960: גברים משוחחים מתחת לתורנים עם דגלים. לפי התיאור, בין הנוכחים גוטמן ואנטוניו מליו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paralimpiadi_di_Roma_1960_-_Tra_i_protagonisti_Antonio_Maglio_e_Ludwig_Guttmann.jpg · Wikimedia Commons · קרדיט: INAIL · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m13** קטע מהסרט התיעודי "Rising Phoenix" של נטפליקס, שבו בתו של גוטמן, אווה לפלר, מדברת על מורשת אביה ועל מה שהחל בסטוק מנדוויל. · https://www.youtube.com/watch?v=3TTEQz2Ad2s · Paralympic Games
+- **m14** צילומי ITN נדירים ממשחקי סטוק מנדוויל הבינלאומיים החמישיים ב-28 ביולי 1956, מקדמת דרכה של הפראלימפיאדה. · https://www.youtube.com/watch?v=DZ2enqw8nDI · Frontline by ITN
+- **m15** סרט תיעודי קצר על שיטותיו החלוציות של גוטמן ועל לידת המשחקים הפראלימפיים בסטוק מנדוויל. · https://www.youtube.com/watch?v=k-rB6QdAa_Y · CLIFFPRODUCTIONS
+- **m16** דיווח של האקונומיק טיימס על הדודל של גוגל לכבוד יום הולדתו ה-122 של גוטמן, "אבי המשחקים הפראלימפיים". · https://www.youtube.com/watch?v=2_8vZtmvrUw · The Economic Times
+
+## מחלוקות (3)
+
+- כמה מיטות היו ביחידה בתחילתה?
+  - לפי הקולג' המלכותי לרופאים, שש מיטות במחלקה של עשרים מיטות ‹c27›
+  - לפי History Hit, 24 מיטות ומטופל אחד ‹c28›
+- מתי קיבל גוטמן את ניהול המרכז?
+  - לפי History Hit, ב-1943 ‹c29›
+  - לפי Google Arts & Culture, בספטמבר 1943 הוא סייע להקים את המרכז ‹c25›
+  - לפי החברה המלכותית, בפברואר 1944 ‹c24›
+- האם הפראלימפיאדה היא האירוע הספורטיבי השני או השלישי בגודלו?
+  - לפי בתו של גוטמן, השלישי, אחרי האולימפיאדה וגביע העולם בכדורגל ‹c58›
+  - לפי Historic England, השני בגודלו בעולם ‹c59›
+
+## מה לא נמצא
+
+- הדף אינו יודע מי היה הקולגה שהכניס יחד עם גוטמן את ענפי הספורט לשיקום
+- הדף אינו יודע מי היה שר הפנסיות שאמר את הדברים ב-1945
+
+## הערות מהדרך
+
+- מחלוקת d5 יושבה (settle 24.11): באיזו שנה נערכו המשחקים ברומא? · https://www.paralympic.org/rome-1960
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Ludwig-Guttmann
+- המקור לא נפתח בהורדה: https://www.wheelpower.org.uk/sir-ludwig-guttmann
+- מחלוקת שנרשמה במחקר: מקורות שונים מתארים אותו כנוירולוג או כנוירוכירורג.
+- מחלוקת שנרשמה במחקר: מקור האוניברסיטה שבה למד רפואה אינו אחיד: Britannica מציין את פרייבורג ב-1924, ומקורות אחרים מזכירים את ברסלאו.
+- מחלוקת שנרשמה במחקר: פרטי הבריחה ב-1939 משתנים בין המקורות: Wikipedia מציינת הגעה לאוקספורד ב-14.3.1939, ו-Wellcome מתארת יציאה במסגרת נסיעה רשמית לפורטוגל.
+- מחלוקת שנרשמה במחקר: משחקי 1948 הם המשחקים הראשונים בסטוק מנדוויל. הפראלימפיאדה הרשמית הראשונה נערכה ברומא ב-1960.

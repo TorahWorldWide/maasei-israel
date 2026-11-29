@@ -1,0 +1,426 @@
+# דף מידע: מבצע "שכנות טובה": צה״ל הביא אלפי סורים פצועים וחולים לטיפול בישראל
+
+`israel-wounded-syrians-hospitals` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c80** אייל דרור עמד בראש מינהלת "שכנות טובה" בימי מלחמת האזרחים בסוריה.
+  - ציטוט: „הציטוט הזה שייך לסגן-אלוף במילואים אייל דרור, מי שעמד בראש מינהלת "שכנות טובה" בימי מלחמת האזרחים בסוריה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 81 · confirmed
+- **c1** צה"ל הודיע על "מבצע שכנות טובה" ואמר שיש לו "הכרח מוסרי" לסייע לסורים בגבולה הצפוני של המדינה.
+  - ציטוט: „The Israel Defense Forces announced its “Operation Good Neighbor” on Wednesday, saying it has a “moral imperative” to provide aid to the Syrians on the country’s northern border.“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 4 · confirmed
+- **c40** לפי הכתבה, צה"ל החל לטפל בסורים פצועים וחולים ב-2013 ומאז טופלו בישראל למעלה מ-3,000 סורים.
+  - ציטוט: „The IDF began treating wounded and sick Syrians in 2013 and since then over 3,000 Syrians have been treated in Israel.“
+  - [Jerusalem Post, Israel increases aid to Syrian civilians](https://jpost.com/Israel-News/Israel-increases-aid-to-Syrian-civilians-afflicted-by-war-500143) · שורה 35 · confirmed
+- **c41** הטיפול הרפואי ניתן חינם והמטופלים מטופלים באלמוניות מחשש שהם ומשפחותיהם ייפגעו בסוריה.
+  - ציטוט: „There medical care is provided free of charge and patients are treated under strict anonymity out of fear that they and their families could be targeted in Syria“
+  - [Jerusalem Post, Israel increases aid to Syrian civilians](https://jpost.com/Israel-News/Israel-increases-aid-to-Syrian-civilians-afflicted-by-war-500143) · שורה 42 · confirmed
+- **c2** לפי צה"ל, למעלה מ-4,000 איש הובאו לישראל לטיפול רפואי, ביניהם מאות ילדים.
+  - ציטוט: „Over 4,000 people have been brought to Israel to receive medical treatment, among them hundreds of children, the IDF said.“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 8 · confirmed
+- **c11** לפי צה"ל, הועברו לדרום סוריה כ-1,700 טון מזון, כ-630 אוהלים, 40 כלי רכב, 20 גנרטורים ו-20 מבנים ניידים.
+  - ציטוט: „In total, the IDF transferred to southern Syria some 1,700 tons of food, around 630 tents, 40 vehicles, 20 electricity generators, 20 transportable buildings“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 63 · confirmed
+- **c12** לפי הדיווח, הועברו לסוריה גם כ-1,100,000 ליטר דלק.
+  - ציטוט: „20 transportable buildings, and approximately 1,100,000 liters of fuel.“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 63 · confirmed
+- **c26** צה"ל השיק את מבצע שכנות טובה ביוני 2016 במטרה להגדיל את הסיוע לאזרחים סורים תוך שמירה על אי-התערבות במלחמה.
+  - ציטוט: „the IDF launched Operation Good Neighbor in June 2016 with the goal of increasing the aid given to Syrian civilians while maintaining the principle of non-involvement in the Syrian civil war.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 49 · confirmed
+- **c27** ישראל מפעילה את "מזור לדך", מרפאת שדה בעמדה צבאית לא בשימוש ברמת הגולן הדרומית על גבול סוריה.
+  - ציטוט: „Israel also operates Mazor Ladach (Bandaging Those in Need), a field clinic located in an unused military post in the southern Golan Heights on the Syrian border.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 65 · confirmed
+- **c67** לפי מאקו, מעל 3,500 פצועי מלחמה הועברו לטיפול בישראל מאז 2013.
+  - ציטוט: „מעל ל-3500 פצועי מלחמה בהם גברים, נשים וילדים הועברו לצורך טיפול בישראל משנת 2013“
+  - [מאקו, 2018](https://www.mako.co.il/news-military/security-q2_2018/Article-815490533c15461004.htm) · שורה 11 · confirmed
+- **c79** לפי הכתבה בעברית, מעבר לגדר חיו כ-250 אלף בני אדם שחייהם הושפעו מהכאוס.
+  - ציטוט: „ישראל, מצידה, הייתה צריכה להתרגל במהירות למצב חדש שנוצר במלחמה הזו - גבול שמעברו השני כ-250 אלף בני אדם“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 89 · confirmed
+- **c68** בצד הסורי של הגבול קיים מחסור חמור בתשתיות רפואה, רופאים ותרופות.
+  - ציטוט: „מאז פרוץ הלחימה בסוריה, קיים בצדו הסורי של הגבול מחסור חמור בתשתיות רפואה, רופאים ותרופות“
+  - [מאקו, 2018](https://www.mako.co.il/news-military/security-q2_2018/Article-815490533c15461004.htm) · שורה 13 · confirmed
+- **c5** ישראל ניסתה ברובו של המקרה להישאר מחוץ למלחמה בסוריה, ובעבר הקטינה את היקף הסיוע שנתנה לאזרחים בגבול.
+  - ציטוט: „Israel has largely tried to stay out of the more than 6-year war in Syria and has in the past downplayed the amount of assistance it has provided for the country’s civilians on the border.“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 5 · confirmed
+- **c53** גולן סיפר שלילה אחד הוצבו שש אלונקות על הגדר ובעקבות כך הוכנסו הפצועים לבית החולים זיו.
+  - ציטוט: „הם פשוט באו באחד הלילות ושמו שש אלונקות על הגדר“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 101 · confirmed
+- **c54** גולן סיפר שניסה לקדם טיפול רפואי מול הרמטכ"ל דאז בני גנץ ונענה בשלילה.
+  - ציטוט: „ניסיתי לקדם את זה מול הרמטכ"ל דאז בני גנץ, ונעניתי בשלילה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 101 · confirmed
+- **c55** בסביבת גנץ נמסר שבניגוד לדברי גולן, גנץ אישר באופן אישי את הכנסת הפצועים, מלבד מקרים בודדים.
+  - ציטוט: „בתחילה, לאור התנגדות הדרג המדיני, אישר גנץ באופן אישי את הכנסת הפצועים - להוציא מקרים בודדים“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 102 · confirmed
+- **c16** האזרחים המתינו בנקודת מפגש בגבול, וצוותים רפואיים של פיקוד הצפון פגשו אותם, החלו טיפול מיידי ופינו אותם לבתי חולים.
+  - ציטוט: „The civilians would wait at a set meeting point on the border, and IDF medical units from the Northern Command would meet them at the crossing, beginning treatment immediately before evacuating them to hospitals.“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 7 · confirmed
+- **c3** לפי צה"ל, הפעילות הראשונה בתיאום מפקדת פיקוד הצפון נערכה באוגוסט 2016, ומאז בוצעו יותר מ-110 פעולות סיוע.
+  - ציטוט: „The first activities coordinated by the Northern Command headquarters took place in August 2016, the IDF said in a statement, and since then there have been more than 110 aid operations“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 6 · confirmed
+- **c70** מרקו מורנו, לוטננט-קולונל במילואים, מתואר כמייסד פרויקט שכנות טובה.
+  - ציטוט: „The founder of the Good Neighbor project, Lt. Col. (res.) Marco Moreno, explains that“
+  - [Algemeiner, Syrians Flee Towards the Hospitals of 'Enemy' Israel](https://www.algemeiner.com/?p=434571) · שורה 12 · confirmed
+- **c71** מורנו אמר שיש לישראל אינטרס מפורש וביקשה מהסורים לא לאפשר למחבלים לפגוע בה.
+  - ציטוט: „We will help you beyond the border and take care of you, but don’t allow your terrorists to come and hurt us.“
+  - [Algemeiner, Syrians Flee Towards the Hospitals of 'Enemy' Israel](https://www.algemeiner.com/?p=434571) · שורה 13 · confirmed
+- **c51** קצין צה"ל בכיר אמר שלפרויקט יש השפעה משמעותית על הביטחון של ישראל.
+  - ציטוט: „This project has significant impact on Israel's security“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 50 · confirmed
+- **c44** צה"ל הביא לישראל שישה פצועים סורים, ארבעה מהם ילדים שלפי הדיווחים התייתמו, לטיפול בבית חולים בצפון.
+  - ציטוט: „The Israeli military brought six wounded Syrian nationals, four of them reportedly newly orphaned children, into the country for treatment in a local hospital late Friday night“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 3 · confirmed
+- **c38** בית החולים התיר לעיתונאים לראות מטופלים בתנאי שלא יפורסמו שמות משפחה ויצולמו מאחור בלבד.
+  - ציטוט: „Hospital officials allowed a group of journalists access to some of these patients but insisted their last names not be used, and that photos be taken only from the back.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 47 · confirmed
+- **c24** לפי נציגת המרכז הרפואי לגליל, מעל 2,200 סורים פצועים טופלו שם מאז 2013, 40% מהם נשים וילדים.
+  - ציטוט: „more than 2,200 injured Syrians have been treated at the hospital since 2013, 40% of them women and children.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 80 · confirmed
+- **c29** מטופל בן 29 שחסרה לו מחצית מפניו אושפז בבית החולים יותר משנה לניתוחי שחזור פנים.
+  - ציטוט: „one patient, a 29-year-old man who was missing half of his face was admitted to the hospital and stayed for over a year receiving facial reconstruction surgery.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 82 · confirmed
+- **c34** האני, פליט סורי מגוטה, שוהה בבית החולים בגליל המערבי כמעט שנה וחצי ואף למד קצת עברית.
+  - ציטוט: „he's been in the Western Galilee Medical Center for almost a year and a half, and he's even learned some Hebrew.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 27 · confirmed
+- **c35** האני סיפר שנשאל אם הוא רוצה טיפול בישראל והשיב מיד שכן.
+  - ציטוט: „Hani said someone asked him if he wanted to go to Israel for medical treatment and he immediately said yes.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 37 · confirmed
+- **c59** חייל משטרה צבאית סיפר שחלק מהפצועים אמרו תודה בעברית והביעו הערכה על שהוצלו.
+  - ציטוט: „היו כאלה שהצליחו ללמוד קצת עברית והם בעיקר אמרו תודה והביעו הערכה על זה שהצילו אותם“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 121 · confirmed
+- **c20** חיילים חייכנים הכניסו לישראל עשרות אמהות עם ילדיהן לטיפול רפואי חינם במסגרת המבצע של צה"ל.
+  - ציטוט: „Smiling soldiers were ushering in dozens of mothers carrying children into Israel to receive free medical care as part of the Israeli army's Operation Good Neighbor.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 26 · confirmed
+- **c56** לפי אייל דרור, הפרויקט הגדול ביותר היה מול כ-1,400 ילדים עם מחלות כרוניות בגילאי חודש עד 15.
+  - ציטוט: „מדובר על כ-1,400 ילדים מגיל חודש ועד גיל 15, שלוו לרוב בבן משפחה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 115 · confirmed
+- **c30** רופא סורי שליווה ילדים לטיפול בישראל אמר שהוא קרוע בין עזרה לילדים לבין סיכון חייו, אך ימשיך לעזור.
+  - ציטוט: „I am torn between helping these children and losing my own life, but I will continue to help.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 124 · confirmed
+- **c28** באוקטובר נפגע מכדור תועה רופא מתנדב שעבד במרפאת השדה בעקבות לחימה מעבר לגבול.
+  - ציטוט: „In October, a volunteer physician working at the field clinic was hit by a stray bullet from fighting across the border.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 70 · confirmed
+- **c49** לפי צה"ל, כמות המזון שנשלחה לסוריה גדלה פי עשרה, ממספר עשרות טונות בין 2013 ל-2016 ל-360 טון ב-2016–2017.
+  - ציטוט: „the quantity of food sent to Syria increased tenfold last year, from a few dozen tons between 2013 and 2016, to 360 tons from 2016 to 2017.“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 41 · confirmed
+- **c69** לפי מאקו, מיוני 2016 העבירה המינהלת 1,524 טון מזון ו-947,520 ליטר דלק.
+  - ציטוט: „מיוני 2016 מנהלת שכנות טובה העבירה לפליטים מהמלחמה בסוריה: 1524 טון מזון, 947,520 ליטר דלק להסקה ולהפעלת גנרטורים לייצור חשמל“
+  - [מאקו, 2018](https://www.mako.co.il/news-military/security-q2_2018/Article-815490533c15461004.htm) · שורה 23 · confirmed
+- **c48** הסיוע שנשלח מעבר לגבול סומן בעברית ומקורו בחברות ישראליות.
+  - ציטוט: „The hundreds of tons of food, medical equipment, and clothing that was sent across the border were clearly labeled in Hebrew and came from Israeli companies.“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 36 · confirmed
+- **c50** לדברי הצבא, רוב הסיוע נתרם על ידי ארגונים לא ממשלתיים ומקצתו ניתן ישירות מממשלת ישראל.
+  - ציטוט: „Most of the aid was donated by NGOs over the years, the army says, but some were also provided by the Israeli government directly.“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 44 · confirmed
+- **c10** צה"ל הודיע על סיום מבצע "שכנות טובה" לאחר שאסד חזר לשלוט כמעט בכל שטחי המדינה.
+  - ציטוט: „The military said that it was terminating “Operation Good Neighbor” in the wake of Syrian President Bashar Assad’s return to control over the country“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 46 · confirmed
+- **c17** ב-22 ביולי חילץ צה"ל מדרום סוריה 800 אנשי כובעים לבנים ובני משפחותיהם שהיו בסכנה קרובה.
+  - ציטוט: „On July 22, the IDF rescued 800 White Helmet civil rescue workers from south Syria and their family members, who were in imminent danger“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 12 · confirmed
+- **c9** לפי הדיווח, בחמש השנים האחרונות טיפל צה"ל בכ-4,900 סורים פצועים, מהם 1,300 במסגרת מבצע "תור לרופא".
+  - ציטוט: „Over the last five years, the IDF has treated some 4,900 wounded Syrians, 1,300 of whom were treated as part of Operation Doctor’s Appointment“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 61 · confirmed
+- **c15** לפי נתונים ישראליים רשמיים, מרכזים רפואיים ובתי חולים בישראל טיפלו ב-4,800 אזרחים סורים מאז 2011, מחציתם ילדים.
+  - ציטוט: „Israeli medical centers and hospitals have treated 4,800 Syrian civilians since the conflict began in 2011, half of them children suffering from a range of war injuries and illnesses.“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 4 · confirmed
+- **c31** לפי הכתבה, מתחילת מלחמת האזרחים טיפלה ישראל בכ-5,000 מטופלים מסוריה, מבוגרים וילדים.
+  - ציטוט: „Since the beginning of the Syrian civil war, Israel has treated about 5000 patients, both adults and children, from Syria.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 45 · confirmed
+- **c7** קצין הרפואה הראשי של פיקוד הצפון אמר שהטיפול הרפואי בשכנים הסורים הוא אחד המאמצים המשמעותיים ביותר שראה אי פעם.
+  - ציטוט: „the medical care we have provided to our neighbors here in the north of Israel is one of the most significant efforts to treat those in need that I have ever witnessed“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 9 · confirmed
+- **c13** פליט סורי בשם סעיד אמר שהצד הישראלי נקט עמדה אצילית, הן בסיוע והן בטיפול בפצועים.
+  - ציטוט: „We saw a very noble stance by the Israeli side, both by the aid that it sent and in its treating of the wounded“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 56 · confirmed
+- **c14** סורים רבים שהפכו חסרי בית הביעו הכרת תודה גלויה לישראל על המבצע.
+  - ציטוט: „Many of the Syrians who were made homeless by Assad’s onslaught on rebel fighters have expressed open gratitude to Israel for the operation“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 51 · confirmed
+- **c25** אם סורית סיפרה שבעבר ראתה בישראל כוח כובש אך כבר לא.
+  - ציטוט: „I used to see Israel as an occupying power,” she related as we waited for a doctor to call her son's name“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 113 · confirmed
+- **c36** האני אמר שהישראלים הם היחידים שלא סגרו את הגבול.
+  - ציטוט: „The Israelis are the only ones who didn't close the border.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 88 · confirmed
+- **c63** גולן סיפר שסורים אמרו לו שחשבו שישראל היא השטן ושהיא מצילה חיים.
+  - ציטוט: „הרבה מהם אמרו לי 'חשבנו שאתם השטן, והנה אתם מצילים חיים'“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 127 · confirmed
+- **c37** לפי הכתבה, שנים של מאמצים הומניטריים ישראליים שחקו את דימוי ישראל כאויב בעיני סורים.
+  - ציטוט: „Yet years of Israeli humanitarian efforts have eroded the traditional image of Israel as an enemy in the minds of Syrians“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 82 · confirmed
+- **c18** יוסי קופרווסר אמר שהציבור הסורי יודע היום שישראל ניסתה לעזור לו לפחות ברמה ההומניטרית בשנות המלחמה.
+  - ציטוט: „Today, the Syrian public knows that Israel is a power that tried to help it, at least on the humanitarian level, during years of war.“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 15 · confirmed
+- **c64** דרור סיפר שסורי מוסלמי ישב בבית כנסת יהודי בקנדה והאזין להרצאתו.
+  - ציטוט: „הוא היה מוסלמי, בתוך בית כנסת יהודי, שפשוט ישב ושמע אותי מרצה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 132 · confirmed
+- **c39** קצין רפואה בדיוויזיית הבשן אמר שמדיניות ישראל היא שהפליטים יישארו בצד שלהם של הגבול ולא יורשו להיכנס.
+  - ציטוט: „Our policy is that they should stay on their side of the border and that we will not let them enter“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 65 · confirmed
+- **c45** צה"ל הודיע שלא יתיר לפליטים סורים להיכנס לשטח ישראל ויפעל להגנה על האינטרסים הביטחוניים של ישראל.
+  - ציטוט: „The IDF will not allow Syrian refugees into Israeli territory and will continue to act to protect Israel’s security interests“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 14 · confirmed
+- **c46** שר הביטחון ליברמן אמר שישראל מוכנה לספק סיוע הומניטרי לאזרחים, נשים וילדים.
+  - ציטוט: „Defense Minister Avigdor Liberman said following the aid operation that Israel was “prepared to provide any humanitarian assistance to civilians, women, and children,”“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 17 · confirmed
+- **c32** כ-200 פליטים התקרבו לגבול באמצע יולי כשהם מניפים דגלים לבנים ונראה שביקשו מקלט בישראל.
+  - ציטוט: „About 200 refugees approached the border in mid-July, waving white flags and apparently requesting asylum in Israel.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 63 · confirmed
+- **c33** גורמים ישראליים דחו אותם ואמרו שלא יורשו להיכנס.
+  - ציטוט: „Israeli officials turned them away saying they would not be allowed to enter.“
+  - [Jerusalem Report, Operation Good Neighbor](https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579) · שורה 64 · confirmed
+- **c61** החייל סיפר שכולם הצהירו שלחמו נגד משטר אסד, אך לא הייתה דרך לדעת אם זה נכון.
+  - ציטוט: „כולם הצהירו שהם לחמו נגד משטר אסד, אבל לא הייתה לנו דרך לדעת כמה זה נכון“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 120 · confirmed
+- **c60** החייל סיפר שקיבלו הנחיה לשמור על הפצועים מפני דרוזים בשל חשש מנקמה, ושאירע מקרה של תקיפה.
+  - ציטוט: „קיבלנו הנחיה לשמור עליהם מפני דרוזים, כי חלקם לחמו בדרוזים בסוריה והיה חשש מנקמה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 117 · confirmed
+- **c6** לפי דיווח של וול סטריט ג'ורנל, ישראל סיפקה בחשאי במשך כמה שנים סיוע למורדים סורים בגולן.
+  - ציטוט: „The Wall Street Journal reported last month that Israel has been secretly providing aid to Syrian rebels on the border in the Golan Heights for several years“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 11 · confirmed
+- **c58** דרור אמר שהציניקנים יגידו שניצלו את הסבל, אך ישראל בחרה להשקיע משאבים ולסכן חיים למען סיוע הומניטרי.
+  - ציטוט: „הציניקנים יגידו שהשתמשנו בסבל שלהם", מתאר דרור, "אבל בחרנו להשקיע בזה משאבים ולסכן חיים למען סיוע הומניטרי“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 90 · confirmed
+- **c19** קופרווסר הזהיר שהדבר לא ישנה משמעותית את היום-יום בגבול, שיחזור להיות סגור.
+  - ציטוט: „this will not significantly change daily affairs on the Israeli-Syrian border, which will go back to being closed“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 17 · confirmed
+- **c62** עם השתלטות אסד מחדש על האזור ב-2018 תמה פעילות המינהלת.
+  - ציטוט: „ואולם, עם השתלטותו המחודשת של אסד על האזור בשנת 2018, תמה הפעילות של מינהלת“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 125 · confirmed
+- **c4** מקבלי הסיוע העיקריים הם כ-200 אלף תושבים באזור חאוראן בדרום-מערב סוריה.
+  - ציטוט: „The primary recipients of the aid are the approximately 200,000 residents of the Hauran region of southwestern Syria.“
+  - [JTA, 20.7.2017](https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war) · שורה 7 · confirmed
+- **c72** האני סיפר שהוא בבית החולים כבר שנתיים.
+  - ציטוט: „He has been in the hospital for two years, after having had his head and an eye practically rebuilt.“
+  - [Algemeiner, Syrians Flee Towards the Hospitals of 'Enemy' Israel](https://www.algemeiner.com/?p=434571) · שורה 9 · confirmed
+- **c8** לפי צה"ל, כ-7,000 ילדים סורים טופלו בבית חולים שדה שפעל בשנה האחרונה.
+  - ציטוט: „the years-long humanitarian activity has seen the treatment of some 7,000 Syrian children in a field hospital which has been operating over the last year.“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 59 · confirmed
+- **c57** לדברי דרור, טיפולים מצילי חיים ניתנו לכ-4,500 איש ועוד כ-7,000 טופלו במרפאת השדה.
+  - ציטוט: „טיפולים מצילי חיים הוענקו לכ-4,500 גברים, נשים וילדים, כשלצידם טופלו עוד כ-7,000 במרפאת השדה“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 115 · confirmed
+- **c66** לפי מאקו, במרפאת השדה "מזור לדך" טופלו מאז אוגוסט 2017 כ-6,000 חולים.
+  - ציטוט: „במרפאת השדה מזור לדך שהקים צהל יחד עם ארגון סיוע בינלאומי בדרום רמת הגולן טופלו, מאז פתיחתה באוגוסט 2017, כ- 6,000 חולים“
+  - [מאקו, 2018](https://www.mako.co.il/news-military/security-q2_2018/Article-815490533c15461004.htm) · שורה 25 · confirmed
+- **c81** לפי S4, מאז 2016 הגיעו לישראל 1,300 ילדים סורים לטיפולים חד-יומיים.
+  - ציטוט: „Since 2016 alone, 1,300 Syrian children suffering from a variety of illnesses have come to Israel with family members for one-day treatments“
+  - [Algemeiner, 14.8.2018](https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/) · שורה 9 · confirmed
+- **c22** כ-1,000 ילדים טופלו בישראל מאז תחילת המבצע, מהם 685 ב-2017 לבדה.
+  - ציטוט: „Some 1,000 children have been treated in Israel since the operation began, including 685 in 2017 alone.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 58 · confirmed
+- **c21** לפי הכתבה, יותר מ-4,000 סורים הובאו לישראל לטיפול רפואי.
+  - ציטוט: „More than 4,000 Syrians have been brought into Israel to receive medical treatment.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 57 · confirmed
+- **c52** לפי יאיר גולן, בחמש השנים שלאחר מכן טיפלו הכוחות ביותר מ-4,000 פצועים סורים.
+  - ציטוט: „הביא לכך שבחמש השנים הבאות טיפלו הכוחות ביותר מ-4,000 פצועים סורים“
+  - [Ynet בעברית](https://www.ynet.co.il/news/article/hk53g8bbkx) · שורה 105 · confirmed
+- **c23** לפי גורמים רשמיים, כמעט שלושה רבעים מהפצועים שטופלו בישראל הם גברים בגיל לחימה, והשאר נשים וילדים.
+  - ציטוט: „According to officials, nearly three-quarters of the wounded treated by Israel are men of fighting age; the remainder are women and children.“
+  - [Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel](https://jpost.com/magazine/operation-good-neighbor-540359) · שורה 77 · confirmed
+- **c47** לפי צבא ישראל, כמחצית מהמטופלים היו ילדים, שליש גברים ו-17 אחוז נשים.
+  - ציטוט: „According to the army, approximately half of those treated have been children, one-third were men, and the remaining 17 percent were women.“
+  - [Times of Israel, 29.6.2018](https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/) · שורה 32 · confirmed
+- **c43** לפי אשור, מעל 600 ילדים והוריהם מגיעים לישראל מדי חודש לטיפול רפואי.
+  - ציטוט: „According to him, over 600 children and their parents come to Israel every month for medical treatment.“
+  - [Jerusalem Post, Israel increases aid to Syrian civilians](https://jpost.com/Israel-News/Israel-increases-aid-to-Syrian-civilians-afflicted-by-war-500143) · שורה 39 · confirmed
+- **c87** לסוריה הועברו גם מזון, אוהלים, גנרטורים ודלק, והמבצע הסתיים ב-2018, כשממשלת אסד חזרה לשלוט בדרום סוריה.
+  - ציטוט: „around 630 tents, 40 vehicles, 20 electricity generators, 20 transportable buildings,“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 63 · confirmed
+- **c88** לסוריה הועברו גם מזון, אוהלים, גנרטורים ודלק, והמבצע הסתיים ב-2018, כשממשלת אסד חזרה לשלוט בדרום סוריה.
+  - ציטוט: „and approximately 1,100,000 liters of fuel.“
+  - [Ynet, IDF ends massive humanitarian operation in Syria](https://www.ynetnews.com/article/5349670) · שורה 63 · confirmed
+- **c89** לסוריה הועברו גם מזון, אוהלים, גנרטורים ודלק, והמבצע הסתיים ב-2018, כשממשלת אסד חזרה לשלוט בדרום סוריה.
+  - ציטוט: „The operation ended once the regime of Syrian President Bashar Assad re-took control of the Syrian Golan Heights“
+  - [Ynetnews: IDF ends massive humanitarian operation in Syria](https://www.jpost.com/israel-news/idf-ends-good-neighbor-humanitarian-aid-program-for-syrian-civilians-567161) · שורה 2 · confirmed
+- **c90** המרפאה נסגרה באוגוסט 2018.
+  - ציטוט: „Since the field hospital opened in 2017, it treated 6,800 Syrians.“
+  - [JNS: IDF officially shuts down Syrian field hospital (3 August 2018)](https://www.jns.org/idf-officially-shuts-down-syrian-field-hospital/) · שורה 9 · confirmed
+- **c91** המרפאה נסגרה באוגוסט 2018.
+  - ציטוט: „Mazor Ladach treated some 6,800 Syrians.“
+  - [JNS: IDF officially shuts down Syrian field hospital (3 August 2018)](https://www.jpost.com/israel-news/idf-closes-field-clinic-providing-aid-to-injured-syrians-564094) · שורה 2 · confirmed
+- **c92** ההודעה ניתנה ב-13 בספטמבר 2018.
+  - ציטוט: „The operation ended once the regime of Syrian President Bashar Assad re-took control of the Syrian Golan Heights“
+  - [Ynetnews: IDF ends massive humanitarian operation in Syria](https://www.jpost.com/israel-news/idf-ends-good-neighbor-humanitarian-aid-program-for-syrian-civilians-567161) · שורה 2 · confirmed
+- **c93** ההודעה ניתנה ב-13 בספטמבר 2018.
+  - ציטוט: „The Israel Defense Forces announces that it has officially shuttered its “Operation Good Neighbor” program“
+  - [Times of Israel: IDF ends humanitarian aid program for Syrians after 5 years](https://www.timesofisrael.com/liveblog_entry/idf-ends-humanitarian-aid-program-for-syrians-after-5-years/) · שורה 5 · confirmed
+- **c94** ביוני 2016
+  - ציטוט: „But on Wednesday the army revealed that since June 2016 it has quietly been working on Operation Good Neighbor.“
+  - [The Times of Israel: Operation Good Neighbor: Israel reveals its massive humanitarian aid to Syria (19 July 2017)](https://www.timesofisrael.com/operation-good-neighbor-israels-massive-humanitarian-aid-to-syria-revealed/) · שורה 9 · confirmed
+- **c95** כ-6,800 סורים בשנת פעילותה
+  - ציטוט: „Since the field hospital opened in 2017, it treated 6,800 Syrians.“
+  - [JNS: IDF officially shuts down Syrian field hospital (3 August 2018)](https://www.jns.org/idf-officially-shuts-down-syrian-field-hospital/) · שורה 9 · confirmed
+- **c96** כ-6,800 סורים בשנת פעילותה
+  - ציטוט: „Mazor Ladach treated some 6,800 Syrians.“
+  - [JNS: IDF officially shuts down Syrian field hospital (3 August 2018)](https://www.jpost.com/israel-news/idf-closes-field-clinic-providing-aid-to-injured-syrians-564094) · שורה 2 · confirmed
+
+## מקורות (15)
+
+- **src2** Ynet בעברית · press · https://www.ynet.co.il/news/article/hk53g8bbkx
+- **src3** JTA, 20.7.2017 · press · https://www.jta.org/2017/07/20/israel/israeli-operation-assisting-thousands-of-syrians-harmed-by-civil-war
+- **src4** Jerusalem Post, Israel increases aid to Syrian civilians · press · https://jpost.com/Israel-News/Israel-increases-aid-to-Syrian-civilians-afflicted-by-war-500143
+- **src5** Ynet, IDF ends massive humanitarian operation in Syria · press · https://www.ynetnews.com/article/5349670
+- **src6** Jerusalem Post, Operation Good Neighbor: Bringing injured and sick Syrians into Israel · press · https://jpost.com/magazine/operation-good-neighbor-540359
+- **src7** מאקו, 2018 · press · https://www.mako.co.il/news-military/security-q2_2018/Article-815490533c15461004.htm
+- **src8** Algemeiner, 14.8.2018 · press · https://www.algemeiner.com/2018/08/14/israels-unsung-humanitarian-mission-saved-thousands-of-syrian-lives/
+- **src9** Algemeiner, Syrians Flee Towards the Hospitals of 'Enemy' Israel · press · https://www.algemeiner.com/?p=434571
+- **src10** Times of Israel, 29.6.2018 · press · https://www.timesofisrael.com/israel-takes-in-6-syrians-4-of-them-orphans-injured-in-renewed-fighting/
+- **src11** Jerusalem Report, Operation Good Neighbor · press · https://www.jpost.com/jerusalem-report/operation-good-neighbor-564579
+- **src12** Ynetnews: IDF ends massive humanitarian operation in Syria · press · https://www.jpost.com/israel-news/idf-ends-good-neighbor-humanitarian-aid-program-for-syrian-civilians-567161
+- **src13** JNS: IDF officially shuts down Syrian field hospital (3 August 2018) · press · https://www.jns.org/idf-officially-shuts-down-syrian-field-hospital/
+- **src14** JNS: IDF officially shuts down Syrian field hospital (3 August 2018) · press · https://www.jpost.com/israel-news/idf-closes-field-clinic-providing-aid-to-injured-syrians-564094
+- **src15** Times of Israel: IDF ends humanitarian aid program for Syrians after 5 years · press · https://www.timesofisrael.com/liveblog_entry/idf-ends-humanitarian-aid-program-for-syrians-after-5-years/
+- **src16** The Times of Israel: Operation Good Neighbor: Israel reveals its massive humanitarian aid to Syria (19 July 2017) · press · https://www.timesofisrael.com/operation-good-neighbor-israels-massive-humanitarian-aid-to-syria-revealed/
+
+## תמונות (40)
+
+- **m1** המרכז הרפואי זיו (רבקה זיו) בצפת, מבנה לבן על ראש גבעה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%97%D7%95%D7%9C%D7%99%D7%9D_%D7%A8%D7%91%D7%A7%D7%94_%D7%96%D7%99%D7%95.jpg · Wikimedia Commons · קרדיט: Ori~ · רישיון: Attribution
+- **m2** הנשיא רובי ריבלין בתצלום קבוצתי עם צוות המרכז הרפואי זיו בצפת, בדצמבר 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_in_a_meeting_with_the_staff_of_the_Ziv_Medical_Center_in_Safed%2C_December_2017_%281004%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m3** הנשיא ריבלין מחזיק את הספר Complicated War Trauma and Care of the Wounded, בין שני אנשי צוות של בית החולים זיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_in_a_meeting_with_the_staff_of_the_Ziv_Medical_Center_in_Safed%2C_December_2017_%282590%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m4** פגישת הנשיא ריבלין עם צוות המרכז הרפואי זיו בחדר ישיבות, כשהמשתתפים יושבים משני צדי החדר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_in_a_meeting_with_the_staff_of_the_Ziv_Medical_Center_in_Safed%2C_December_2017_%280948%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m5** בית החולים זיו בצפת בלילה, מואר באורות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ziv_Hospital_at_night_-_panoramio.jpg · Wikimedia Commons · קרדיט: yfrimer · רישיון: CC BY-SA 3.0
+- **m6** ג'ייסון גרינבלט במסדרון בית החולים זיו, לצד אישה עם כיסוי ראש וילד שמחזיק בלון מעוצב; פניהם מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Trump%27s_Special_Representative_for_International_Negotiations_Jason_Greenblatt_%2836824115340%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m7** ג'ייסון גרינבלט ואנשי צוות עומדים בחדר אשפוז בבית החולים זיו, ליד מטופלים; פני המטופלים מטושטשים ורגל אחד מהם מקובעת בפיקסטור חיצוני.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Trump%27s_Special_Representative_for_International_Negotiations_Jason_Greenblatt_%2836824105880%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m8** לחיצת יד בין ג'ייסון גרינבלט לאיש צוות של המרכז הרפואי זיו, לפני שלט של בית החולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Trump%27s_Special_Representative_for_International_Negotiations_Jason_Greenblatt_%2837031473786%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m14** חיילת מחזיקה תינוק בזרועותיה באזור המתנה של מרפאה, ליד שקית צעצועים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7109%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m15** ילדה בברט בורדו נותנת כיף לחיילת בחדר במרפאה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7117%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m16** בלילה, חיילים נושאים ילד אל אוטובוס צבעוני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7122%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m17** חיילת מגישה חטיף לפעוטה מחויכת; פניה מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7880%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m18** חיילים פותחים ארגז קרטון עם חיתולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7881%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m19** חיילים מפרקים קופסאות אבקת חלב לתינוקות וארגזי קרטון ליד משאית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28img_7882_1%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m20** חיילים ואנשי צוות רפואי נושאים אדם פצוע על אלונקה ליד אמבולנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut_1%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m21** אישה עם כיסוי ראש מחזיקה ילד בזמן שחיילת מטפלת בו; פניהם מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut10%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m22** חיילת מאכילה תינוק בבקבוק בחדר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut11%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m23** חיילים נושאים אדם על אלונקה בשטח סלעי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut12%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m25** בלילה, צוות רפואי מטפל באדם שוכב על אלונקה ליד אמבולנס פתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut13%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m26** יד של תינוק נוגעת בכף יד של מבוגר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut14%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m27** יד של תינוק עם צמיד בית חולים אוחזת בחולצת מדי צה״ל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut15%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m28** אדם שוכב על אלונקה בפתח דלת חשוכה, וחייל עומד מולו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut16_1%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m29** פצוע עם כאפייה אדומה על אלונקה, נישא בידי חיילים עם כפפות כחולות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut17%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m30** מבנה רפואי ניד עם דגל ישראל: איש צוות מטפל בפצועים השוכבים על מיטות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut18%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m31** חיילים מעבירים זה לזה שק בשעת בין ערביים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut19%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m32** אישה נושאת ילד ועוברת בדרך לצד גדר הגבול, בשעת בין ערביים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut2%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m33** רופא צבאי עם סטטוסקופ על צווארו מחזיק תינוק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut20%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m34** חיילת וילדה מצבעות יחד דף צביעה; פני הילדה מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut21%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m35** בתוך אמבולנס, אנשי צוות בכפפות כחולות עומדים ליד פצועים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut22%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m36** ידיים של מבוגר וילדים מציירים וצובעים על שולחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut23%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m37** חיילת וילד שוכבים על הרצפה וצובעים יחד דף ציור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut24%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m38** בלילה, חייל עומד מול משאית מוארת בפנסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut25%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m39** חייל בודק משטחי ארגזי מזון עטופים בניילון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut26%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m40** שלושה חיילים נושאים אדם על אלונקה בשדה פתוח, וג'יפ צבאי ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut3%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m41** פעוט מורם באוויר ומושיט יד אל בועת סבון; פניו מטושטשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut7%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m42** ציור וכתב יד בערבית: "شكراً إسرائيل على المساعدة والعطاء" (תודה לישראל על העזרה והנתינה).
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut8%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m43** חייל חמוש מרים ילד אל אוטובוס בלילה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28shchenut9%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m44** ילדה עם צמיד זיהוי על פרק היד, וכף יד של חייל לצדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28sig_6867%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m45** אדם פצוע שוכב עם יד חבושה מורמת, בין חיילים עם כפפות כחולות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Good_Neighbor_%28yuv_9428%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m46** מבט מהגולן אל המישור שמעבר לגדר הגבול, בצד הסורי.
+  - מקור: https://commons.wikimedia.org/wiki/File:130476_views_of_the_northern_golan_heights_on_the_syrian_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+
+## סרטונים (5)
+
+- **m9** כתבה של Voice of America על בית חולים ישראלי שמטפל בפצועים סורים, מתוך מאות אלפי הנפגעים במלחמת האזרחים. · https://www.youtube.com/watch?v=H1oDyHGkGZ4 · Voice of America
+- **m10** כתבה של חדר החדשות צפון על שבעה פצועים סורים שפונו מהגבול בגולן ומאושפזים בבית החולים זיו בצפת. · https://www.youtube.com/watch?v=BcaRPkX9CBo · חדר החדשות צפון
+- **m11** כתבה של כאן חדשות שבה כתב מלווה את הכוחות במבצע ההומניטרי של העברת מזון וציוד רפואי לרמת הגולן הסורית. · https://www.youtube.com/watch?v=Rp8jzwFH21g · כאן | חדשות - תאגיד השידור הישראלי
+- **m12** סרט של המרכז הרפואי זיו על עצמו, על הטיפול בכמעט 200 נפגעים סורים מאז פברואר 2013: גברים, נשים וילדים. · https://www.youtube.com/watch?v=RBXZx3A79Tg · Ziv Medical Center
+- **m13** ארכיון AP: ראש הממשלה נתניהו מבקר בבית חולים שדה שמטפל בסורים פצועים במלחמת האזרחים, בפברואר 2014. · https://www.youtube.com/watch?v=Egl9NzuiD8c · AP Archive
+
+## מחלוקות (11)
+
+- כמה בני אדם חיו באזור שנזקק לסיוע?
+  - לפי JTA, מקבלי הסיוע העיקריים הם כ-200 אלף תושבים באזור חאוראן בדרום-מערב סוריה ‹c4›
+  - לפי Ynet בעברית, מעבר לגדר חיו כ-250 אלף בני אדם שחייהם הושפעו מהכאוס ‹c79›
+- האם הרמטכ״ל גנץ אישר את הכנסת הפצועים?
+  - יאיר גולן סיפר שניסה לקדם טיפול רפואי מול גנץ ונענה בשלילה ‹c54›
+  - בסביבת גנץ נמסר שגנץ אישר באופן אישי את הכנסת הפצועים, מלבד מקרים בודדים ‹c55›
+- מתי התחיל מבצע שכנות טובה?
+  - ביוני 2016 ‹c26, c69, c94›
+  - לפי צה״ל, הפעילות הראשונה בתיאום פיקוד הצפון נערכה באוגוסט 2016 ‹c3›
+- מי עמד בראש המבצע או ייסד אותו?
+  - לפי Ynet בעברית, אייל דרור עמד בראש מינהלת "שכנות טובה" ‹c80›
+  - לפי Algemeiner, מרקו מורנו, לוטננט-קולונל במילואים, הוא מייסד הפרויקט ‹c70›
+- כמה זמן שהה האני בבית החולים?
+  - לפי ה-Jerusalem Report, כמעט שנה וחצי ‹c34›
+  - לפי Algemeiner, האני סיפר שהוא שם כבר שנתיים ‹c72›
+- כמה מטופלים טופלו במרפאת השדה בגולן?
+  - לפי צה״ל, כ-7,000 ילדים סורים בבית חולים שדה שפעל בשנה האחרונה ‹c8›
+  - לפי דרור, כ-7,000 איש טופלו במרפאת השדה ‹c57›
+  - לפי מאקו, כ-6,000 חולים מאז אוגוסט 2017 ‹c66›
+  - כ-6,800 סורים בשנת פעילותה ‹c95, c96›
+- כמה ילדים הגיעו לטיפול בישראל?
+  - לפי דרור, כ-1,400 ילדים עם מחלות כרוניות ‹c56›
+  - לפי נתונים רשמיים של צה״ל, מאז 2016 לבדה הגיעו לישראל 1,300 ילדים סורים עם בני משפחותיהם לטיפולים חד-יומיים. ‹c81›
+  - לפי ה-Jerusalem Post, כ-1,000 ילדים מאז תחילת המבצע, מהם 685 ב-2017 ‹c22›
+- כמה דלק הועבר לסוריה?
+  - לפי Ynet, כ-1,100,000 ליטר ‹c12›
+  - לפי מאקו, 947,520 ליטר מיוני 2016 ‹c69›
+- כמה סורים טופלו בישראל בסך הכול?
+  - לפי צה״ל, יותר מ-4,000, ביניהם מאות ילדים ‹c2›
+  - לפי ה-Jerusalem Post, יותר מ-4,000 ‹c21›
+  - לפי יאיר גולן, יותר מ-4,000 פצועים בחמש שנים ‹c52›
+  - לפי דרור, כ-4,500 קיבלו טיפולים מצילי חיים ‹c57›
+  - לפי Ynet, כ-4,900 פצועים בחמש שנים, מהם 1,300 במבצע "תור לרופא" ‹c9›
+  - לפי נתונים ישראליים רשמיים, 4,800 מאז 2011, מחציתם ילדים ‹c15›
+  - לפי ה-Jerusalem Report, כ-5,000 מתחילת מלחמת האזרחים ‹c31›
+  - לפי מאקו, מעל 3,500 פצועי מלחמה מאז 2013 ‹c67›
+  - לפי ה-Jerusalem Post, למעלה מ-3,000 מאז 2013 ‹c40›
+- מי היו המטופלים: גברים, נשים או ילדים?
+  - לפי גורמים רשמיים, כמעט שלושה רבעים גברים בגיל לחימה, והשאר נשים וילדים ‹c23›
+  - לפי צבא ישראל, כמחצית ילדים, שליש גברים ו-17 אחוז נשים ‹c47›
+- כמה מזון הועבר לסוריה?
+  - לפי צה״ל, כ-1,700 טון ‹c11›
+  - לפי מאקו, 1,524 טון מיוני 2016 ‹c69›
+
+## מה לא נמצא
+
+- הדף אינו יודע מה עלה בגורל המטופלים אחרי שחזרו לסוריה, שם חששו שהם ומשפחותיהם ייפגעו
+- לא ידוע אם הפצועים אכן לחמו נגד משטר אסד, כפי שהצהירו
+- אין לדף נתון על עלות המבצע, מעבר לכך שרוב הסיוע נתרם על ידי ארגונים לא ממשלתיים
+
+## הערות מהדרך
+
+- בחילוץ: 1 מתוך 82 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: המספר הכולל משתנה בין המקורות: מעל 3,000 (2017), מעל 4,000, כ-4,500, 4,800 וכ-4,900 פצועים ועוד כ-1,300 ילדים חולים, וחלק מהמספרים כוללים טיפול במרפאות שדה
+- מחלוקת שנרשמה במחקר: רוב הנתונים מקורם בהודעות צה"ל ולא בבדיקה עצמאית
+- מחלוקת שנרשמה במחקר: הכותרת מדברת על 4,000 'מחלימים' בבתי חולים, אך המקורות מתארים טיפול כולל, חלקו בשטח ולא בבתי חולים
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שמוכיח שמדובר ב-4,000 אזרחים בלבד, חלק מהמטופלים היו לוחמים לפי דיווחים אחרים

@@ -1,0 +1,276 @@
+# דף מידע: בועז גאון הפך את מחלת אביו לוויסדו, אפליקציה שמחברת אנשים במשבר ומפחיתה בדידות
+
+`boaz-gaon-wisdo-loneliness` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c61** לגאון רקע בעיתונאות ובסיפור סיפורים.
+  - ציטוט: „Gaon himself has a background in journalism and storytelling.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 27 · confirmed
+- **c10** וויסדו נוסדה על ידי בועז גאון ועידו אנגל.
+  - ציטוט: „Enter Wisdo, a company founded by Boaz Gaon and Ido Engel.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 37 · confirmed
+- **c1** וויסדו היא סטארטאפ ישראלי לבריאות נפשית שמבקש לרתום קהילות מקוונות כדי להוציא אנשים מכאב רגשי באמצעות חיבור סביב חוויות משותפות.
+  - ציטוט: „Wisdo, an Israeli mental wellness startup, wants to harness the power of online communities to lift people out of emotional pain by connecting with each other through shared experiences.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 3 · confirmed
+- **c4** לפי NoCamels, גאון שאב השראה מאובדן אביו, איש העסקים והפילנתרופ הישראלי בני גאון, שחלה בסרטן הלבלב ונפטר ב-2008.
+  - ציטוט: „Gaon says he drew his inspiration for Wisdo from experiencing the loss of his father, Israeli businessman and philanthropist Benny Gaon, who had suffered from pancreatic cancer before passing away in 2008.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 36 · confirmed
+- **c13** גאון הסביר שהמשימה היא לעזור לאנשים לשגשג ברגעים הכואבים בחיים באמצעות חיבור לאנשים שכבר עברו אותם.
+  - ציטוט: „Our mission is to help people thrive through life’s most painful moments by connecting to people who’ve been there.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 9 · confirmed
+- **c19** לפי החברה, מעל 90 אחוז ממי שהורידו את האפליקציה הותאמו לאנשים שעוברים חוויה זהה או דומה.
+  - ציטוט: „Over 90 percent of the people who downloaded the app have been matched with others going through the same or similar experience, the company says.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 13 · confirmed
+- **c32** לפי MedCity News, בעקבות מחקר ינואר עם הומנה, אחרי שלושה חודשים 58% ממשתתפי מדיקייר אדוונטג' דיווחו על פחות בדידות.
+  - ציטוט: „It found that after three months of using Wisdo, 58% of Humana Medicare Advantage participants reported lower rates of loneliness.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 6 · confirmed
+- **c9** לפי NoCamels, גאון הקים את וויסדו ב-2015 יחד עם עידו ג'ונתן אנגל.
+  - ציטוט: „Together with Ido Jonathan Engel, he founded Wisdo in 2015“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 37 · confirmed
+- **c2** החברה ממוקמת בעיקר ברמת גן שבישראל, ומורכבת ממפתחי מובייל ומאנשי תוכן ושיווק.
+  - ציטוט: „The company is mostly based in Ramat Gan in Israel, and is comprised of both mobile developers and content and marketing people.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 27 · confirmed
+- **c3** לפי NoCamels, הסטארטאפ שמבוסס בתל אביב גייס עד כה 11 מיליון דולר וזכה לאחרונה בפרס גוגל פליי 2019.
+  - ציטוט: „The Tel Aviv-based startup, which has so far raised $11 million, recently won a 2019 Google Play Award“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 5 · confirmed
+- **c17** לפי ISRAEL21c, רוב 500 אלף המשתמשים באפליקציה מגיעים ממדינות דוברות אנגלית.
+  - ציטוט: „most of its 500,000 users originate from English-speaking countries“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 21 · confirmed
+- **c28** לפי TechCrunch, וויסדו בנתה ציר זמן של שלבים וצמחה בגרסת הבטא ל-500 אלף משתמשים.
+  - ציטוט: „Based on those steps, Wisdo develops an outline for each life experience. From there, users can engage with each other in one-on-one conversations. In beta, Wisdo grew to 500,000 users.“
+  - [TechCrunch, כתבה על גיוס וויסדו](https://techcrunch.com/?p=1758155) · שורה 4 · confirmed
+- **c26** לפי ג'רוזלם פוסט, וויסדו נבחרה לאפליקציית היום של אפל וקיבלה ביקורות מצוינות ממשתמשים אסירי תודה.
+  - ציטוט: „Wisdo has been selected as Apple's app of the day, and gained stellar reviews from thankful users“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 57 · confirmed
+- **c5** לפי ISRAEL21c, גאון קיבל את הרעיון לאפליקציה כשאביו אובחן כחולה בסרטן בשנת 2000, והוא נפטר שמונה שנים לאחר מכן.
+  - ציטוט: „Gaon got the idea for the app when his father was diagnosed with cancer in 2000, passing away eight years later.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 11 · confirmed
+- **c6** לפי MedCity News, גאון היה המטפל העיקרי באביו, שאובחן בסרטן כליה, לאחר מכן בלוקמיה לימפוציטית כרונית ולבסוף בסרטן ריאה.
+  - ציטוט: „Before creating his company, Gaon was the primary caretaker for his father, who was diagnosed with kidney cancer, then chronic lymphocytic leukemia and eventually lung cancer.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 1 · confirmed
+- **c7** גאון סיפר שהמשפחה הרגישה שקשה עד בלתי אפשרי למצוא אנשים שעברו את אותו מסלול, שמסוגלים לתמוך רגשית וזמינים.
+  - ציטוט: „We felt as if it was difficult to impossible to find people who have been in our shoes, have the capacity to be emotionally supportive and are just available.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 2 · confirmed
+- **c12** לפי ג'רוזלם פוסט, למרות הידע והקשרים של אביו של גאון, המשפחה עשתה מאות טעויות שאולי היו מפחיתות את סבלו.
+  - ציטוט: „the family still made hundreds of mistakes that could have potentially minimized his suffering throughout his tragic battle.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 40 · confirmed
+- **c8** גאון אמר בהודעה שוויסדו צמחה מהחוויה האישית שלו כשאביו אובחן כחולה בסרטן.
+  - ציטוט: „Wisdo grew out of my own personal experience when my father was diagnosed with cancer“
+  - [TechCrunch, כתבה על גיוס וויסדו](https://techcrunch.com/?p=1758155) · שורה 3 · confirmed
+- **c11** לפי ג'רוזלם פוסט, גאון ואנגל יצאו לבנות פלטפורמה, מעין ווייז של החיים, שעוזרת לאנשים לנווט במעברים ובאתגרים בחיים.
+  - ציטוט: „Boaz and Ido set out to build a platform, sort of a Waze of life, helping people navigate their life transitions and challenges.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 41 · confirmed
+- **c58** גאון אמר שהחלום הוא אפליקציה שיש לכולם בטלפון ועוזרת לשגשג בכל מה שעוברים בחיים.
+  - ציטוט: „The dream is to be a guide for life. An app that everyone has on their phone that helps them thrive through everything they go through in life“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 30 · confirmed
+- **c25** גאון אמר שדור שגדל מחובר ל-3.5 מיליארד אנשים באינטרנט עדיין מרגיש שאיש לא מבין אותו.
+  - ציטוט: „They are a generation that grew up connected to 3.5 billion people through the Internet and still feel that no one understands them.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 19 · confirmed
+- **c59** לפי גאון, רוב המשתמשים הם צעירים, והוא ציין ששימוש ברשתות חברתיות עלול להותיר אנשים בודדים מתמיד.
+  - ציטוט: „The fact that most users are young adults is very telling, Gaon says, noting how social media use can leave people feeling lonelier than ever.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 18 · confirmed
+- **c69** לפי TechCrunch, מחקר עדכני הראה קשר סיבתי בין שימוש ברשתות חברתיות לבין דיכאון ובדידות.
+  - ציטוט: „Social media has lately been linked to mental health issues, with a recent study showing a causal relationship between the use of social media and depression and loneliness.“
+  - [TechCrunch, כתבה על גיוס וויסדו](https://techcrunch.com/?p=1758155) · שורה 1 · confirmed
+- **c67** לפי מחקר JMIR, מדיקייר מוציאה 6.7 מיליארד דולר בשנה בגלל בידוד חברתי.
+  - ציטוט: „The impact of social isolation and loneliness on health care spending is enormous, with Medicare spending US $6.7 billion annually due to social isolation [14].“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 25 · confirmed
+- **c68** ב-2023 הכריז המנתח הכללי של ארה"ב דאז, ויווק מורתי, שבדידות היא מגפה של בריאות הציבור.
+  - ציטוט: „In 2023, then-U.S. Surgeon General Vivek Murthy, M.D., declared loneliness a public health epidemic“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 17 · confirmed
+- **c14** המשתמשים בוחרים שלבים בתוך חוויה כדי למצוא את השלב המדויק שבו הם נמצאים.
+  - ציטוט: „They then get to choose from a number of steps within that experience to find the exact stage“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 15 · confirmed
+- **c53** לפי Fierce Healthcare, וויסדו משתמשת בבינה מלאכותית המבוססת על 100 מיליון אינטראקציות בין עמיתים כדי להתאים חברים לתמיכה הנכונה.
+  - ציטוט: „Wisdo uses AI technology, based on 100 million peer interactions to date, for precision matching in order to connect members with the right peer support.“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 22 · confirmed
+- **c15** האפליקציה מוגבלת למי שמעל גיל 17.
+  - ציטוט: „The app is restricted to over the age of 17.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 16 · confirmed
+- **c60** לפי NoCamels, הקהילה כמעט כולה מנוהלת עצמית, וזה מה שמבדיל את הפלטפורמה.
+  - ציטוט: „A big differentiator of the platform is that its community is almost entirely self-managed.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 24 · confirmed
+- **c22** מחזיקי תג מונחים במשך 30 יום לפני שהם נכנסים לתפקיד חדש, וגם מקבלים הדרכות חודשיות למצבי משבר.
+  - ציטוט: „Not only are badge holders mentored for 30 days before taking on a new role, they also receive monthly crisis training sessions.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 26 · confirmed
+- **c16** לפי ISRAEL21c, הקהילה מפוקחת מקרוב על ידי מנחים שדואגים שלא יועלה תוכן מזיק ושמקרים הדורשים מעורבות רשויות יטופלו מחוץ לרשת.
+  - ציטוט: „The community is closely supervised by moderators who ensure that no harmful content is uploaded and that anything requiring involvement by authorities is dealt with offline.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 24 · confirmed
+- **c23** לפי גאון, מנחי הקהילה מקבלים התראה אוטומטית כשמישהו מזכיר מילת מפתח מרשימת מעקב.
+  - ציטוט: „Our community guides receive automatic notifications when a person mentions a keyword that is on a watchlist like“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 27 · confirmed
+- **c57** לפי ISRAEL21c, החברה גויסה לראשונה לפני כשלוש שנים ותכננה סבבי גיוס נוספים בתחילת 2019.
+  - ציטוט: „The company first got funded some three years ago, and is planning more rounds in early 2019.“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · שורה 28 · confirmed
+- **c27** לפי TechCrunch, וויסדו גייסה זה עתה 11 מיליון דולר במימון זרע ממספר קטן של משקיעים מלאכים.
+  - ציטוט: „Wisdo, which just raised $11 million in seed funding from a handful of angel investors, aims to connect and support people in some of their toughest moments.“
+  - [TechCrunch, כתבה על גיוס וויסדו](https://techcrunch.com/?p=1758155) · שורה 1 · confirmed
+- **c29** יו"ר וויסדו הוא ד"ר ריצ'רד קלאוזנר, שהיה בעבר מנהל המכון הלאומי לסרטן בארה"ב.
+  - ציטוט: „Richard Klausner, who was previously director of the National Cancer Institute.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 45 · confirmed
+- **c31** לפי ג'רוזלם פוסט, מאות אלפי אנשים מיפו את עצמם בעילום שם ליותר מ-15 מיליון שלבי חיים במפות.
+  - ציטוט: „allowing hundreds of thousands of people to map themselves anonymously to more than 15 million life steps on those maps.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 56 · confirmed
+- **c20** מחקר פנימי של וויסדו בקרב למעלה מ-7,600 חברים הראה שתחושת הבידוד החברתי של המשתמשים ירדה ביותר מ-15 אחוז בתוך שבועיים.
+  - ציטוט: „which surveyed over 7,600 members and revealed that the perceived social isolation of users dropped by over 15 percent over just a two week period.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 19 · confirmed
+- **c21** במרץ הודיעה וויסדו על שיתוף פעולה עם המרכז Advanced Hindsight באוניברסיטת דיוק למחקר רחב היקף ראשון על השפעת רשתות רווחה רגשית על בדידות ובידוד.
+  - ציטוט: „In March, Wisdo announced a collaboration with the Center for Advanced Hindsight at Duke University for the first large-scale study“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 17 · confirmed
+- **c30** לפי ג'רוזלם פוסט, מחקר של ד"ר ליאור צורף הוכיח שוויסדו יעילה בהפחתת בדידות, כלומר בהפחתת תחושת הבידוד החברתי.
+  - ציטוט: „Tzoref conducted in-depth research proving that Wisdo is effective in reducing loneliness, namely reducing one's perceived social isolation.“
+  - [Jerusalem Post, Hillel's Tech Corner](https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598) · שורה 55 · confirmed
+- **c36** ג'ניפר ספיר מהומנה אמרה שבתקופת הקורונה חברי מדיקייר אדוונטג' היו בודדים והדבר הפך לבעיה.
+  - ציטוט: „Our Medicare Advantage members were lonely and this was really becoming a problem. They were stuck in their houses.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 17 · confirmed
+- **c70** לפי Managed Healthcare Executive, מחקר שנתי עם הומנה כלל כמעט 1,400 חברי מדיקייר אדוונטג' בני 65 ומעלה.
+  - ציטוט: „The yearlong study involved almost 1,400 Humana Medicare Advantage members 65 years and older.“
+  - [Managed Healthcare Executive](https://www.managedhealthcareexecutive.com/view/the-lonely-have-plenty-of-company) · שורה 31 · confirmed
+- **c34** נרשמה ירידה של 10% בביקורי אשפוז, 4% בביקורי מיון ו-6% בביקורי טיפול דחוף.
+  - ציטוט: „There was a 10% decrease in inpatient visits, a 4% reduction in ER visits and 6% reduction in urgent care visits.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 11 · confirmed
+- **c35** 92% מהמשתתפים אמרו שימליצו על וויסדו, וכ-42% מהמשתמשים עדיין נכנסו אליה שנה לאחר ההצטרפות.
+  - ציטוט: „Additionally, 92% of participants said they would recommend Wisdo to others. About 42% of users accessed Wisdo even a year after joining the program.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 12 · confirmed
+- **c37** במחקר JMIR בקולורדו השלימו הרשמה 815 משתתפים מגוונים אתנית וחברתית.
+  - ציטוט: „In total, 815 ethnically and socially diverse participants completed registration“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 19 · confirmed
+- **c38** במחקר JMIR נמצאה ירידה של 14.6% בבדידות וירידה של 50.1% בסימפטומי דיכאון לאחר 90 יום.
+  - ציטוט: „a 14.6% (mean 6.47) decrease in loneliness at 90 days; a 50.1% (mean 1.89) decline in depression symptoms at 90 days“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 19 · confirmed
+- **c39** במחקר JMIR נמצאה ירידה של 29% בסימפטומי חרדה ושיפור של 13% באיכות החיים הקשורה לבריאות לאחר 90 יום.
+  - ציטוט: „a 29% (mean 1.42) reduction in anxiety symptoms at 90 days; and a 13% (mean 21.35) improvement in health-related quality of life at 90 days“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 19 · confirmed
+- **c41** המעורבות בפלטפורמה הייתה גבוהה: 90% מהמשתתפים היו מעורבים אחרי 60 יום ו-86% אחרי 90 יום.
+  - ציטוט: „Program engagement was high, with 90% (n=733) engaged with the platform at 60 days and 86% (n=701) at 90 days.“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 19 · confirmed
+- **c47** מבין 1104 נרשמים, 243 דיווחו על בדידות או תסמינים נפשיים משמעותיים והשלימו לפחות סקר מעקב אחד, ולכן נכללו במחקר.
+  - ציטוט: „Among 1104 enrollees, 243 reported significant loneliness and/or mental health symptoms and completed at least one follow-up survey, thereby qualifying for inclusion“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 10 · confirmed
+- **c45** במחקר המאוחר יותר דווחו שיפורים מובהקים בבדידות (11.1%) ובדיכאון (28.3%) בקרב קבוצות מגוונות.
+  - ציטוט: „Participants of all genders, race/ethnicities, and socioeconomic groups experienced statistically and clinically significant (all P<.001) improvements in loneliness (11.1%), depression (28.3%)“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 11 · confirmed
+- **c54** Talkspace חתמה על שותפות עם וויסדו שנה קודם לכן, בדגש על שיפור הגישה למשאבי בריאות הנפש לבני 65 ומעלה.
+  - ציטוט: „Talkspace inked a partnership with Wisdo a year ago with a focus on improving access to mental health resources for the 65-plus community.“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 11 · confirmed
+- **c50** חברת הטיפול המקוון Talkspace רכשה את Wisdo Health כדי לשלב תמיכת עמיתים וקואצ'ינג בשירותיה.
+  - ציטוט: „Online therapy provider Talkspace acquired Wisdo Health to integrate peer support and coaching into its mental health services.“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 3 · confirmed
+- **c52** מנכ"ל וויסדו רון גולדמן אמר שהחיבור עם Talkspace יאפשר להביא את כוחה של תמיכת עמיתים ליותר אנשים.
+  - ציטוט: „CEO Ron Goldman said joining forces with Talkspace enables the company to“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 15 · confirmed
+- **c42** המחקר בקולורדו נעדר קבוצת ביקורת, והעוצמה הסטטיסטית שלו הוגבלה במספר מי שהשלימו את הסקרים בכל נקודות הזמן.
+  - ציטוט: „Second, this study did not have a control group, and our statistical power was limited by the number of participants who completed the surveys at all time points.“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 212 · confirmed
+- **c43** כל משתתפי המחקר בקולורדו היו מבוגרים מהמדינה הזו, והמחברים כתבו שמחקרים עתידיים צריכים לבחון אוכלוסיות מגוונות גיאוגרפית.
+  - ציטוט: „First, all participants were adults from Colorado. While there is no reason to suspect that clinical characteristics“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 212 · confirmed
+- **c44** נחשף ניגוד עניינים: ארבעה ממחברי המחקר היו עובדים, יועצים או חברי דירקטוריון של וויסדו.
+  - ציטוט: „Conflicts of Interest: DMB, JK, RG, and DWR were employees of, consultants to, or board members of Wisdo.“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 234 · confirmed
+- **c48** החוקרים ציינו שהניתוח הוגבל בהיעדר קבוצת ביקורת ובקיצור מדדי הבריאות הנפשית.
+  - ציטוט: „The analysis was limited by lack of a control group and brevity of the mental health measures.“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 186 · confirmed
+- **c49** המחקר מומן על ידי Wisdo Health.
+  - ציטוט: „Funding for this study was provided by Wisdo Health.“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 190 · confirmed
+- **c62** לפי MedCity News, גאון השיק את וויסדו ב-2017.
+  - ציטוט: „This led Gaon to launch Wisdo, a social health platform that addresses loneliness and social isolation, in 2017.“
+  - [MedCity News, 1.2023](https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/) · שורה 5 · confirmed
+- **c63** לפי NoCamels, וויסדו הושקה בינואר 2018.
+  - ציטוט: „Launched in January 2018, Wisdo developed an app that connects people around shared issues such as questions of sexuality, anxiety, and loss“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 4 · confirmed
+- **c64** לפי מחקר JMIR, מאז ההשקה ב-2018 השתתפו בקהילות הפלטפורמה למעלה מ-500 אלף מבוגרים.
+  - ציטוט: „Since its launch in 2018, over 500,000 adults aged 17 to 80 years have participated in the platform“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 46 · confirmed
+- **c18** לפי NoCamels ובדברי המנכ"ל גאון, לאפליקציה 750 אלף הורדות ובסיס משתמשים פעיל של כ-70 אחוזים.
+  - ציטוט: „The app already has 750,000 downloads and its active user base is at around 70 percent, according to Wisdo CEO Boaz Gaon.“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 4 · confirmed
+- **c40** החוקרים העריכו, על סמך שינויים באיכות החיים, הפחתה של 615 דולר בעלויות רפואיות שנתיות למשתתף.
+  - ציטוט: „Based on changes in health-related quality of life, we estimated a reduction in annual medical costs of US $615 per participant.“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 19 · confirmed
+- **c46** ירידה ממוצעת של 5.46 ימים לא בריאים נפשית הובילה להערכת חיסכון שנתי של 1025 דולר למשתתף.
+  - ציטוט: „The average reduction of 5.46 mentally unhealthy days at month 3 compared to baseline resulted in an estimated annual medical cost reduction of US $1025/participant.“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 11 · confirmed
+- **c65** לפי מחקר JMIR, לפני מגפת הקורונה 61% מהמבוגרים בארה"ב דיווחו על בדידות וכמעט 72% ממוטבי מדיקייד דיווחו על בדידות.
+  - ציטוט: „Prior to the COVID-19 pandemic, 61% of all US adults reported feeling lonely [2,3] and nearly 72% of Medicaid beneficiaries reported being lonely [4].“
+  - [PMC, מחקר JMIR על וויסדו](https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/) · שורה 24 · confirmed
+- **c66** לפי מחקר JMIR מ-2024, 50% מהמבוגרים בארה"ב חווים בדידות כיום.
+  - ציטוט: „In the United States, 50% of adults currently experience loneliness, with rates exceeding 75% for non-White populations and 72% for those on Medicaid [1].“
+  - [JMIR Formative Research, 2024](https://formative.jmir.org/2024/1/e58263/XML) · שורה 3 · confirmed
+- **c24** NoCamels מציין שלפי מדד הבדידות האמריקאי של 2018 כארבעים אחוז מהאמריקאים חשים בדידות ובידוד, ושימוש מוגבר ברשתות חברתיות קושר לתחושת בידוד.
+  - ציטוט: „While some forty percent of Americans feel lonely and isolated, according to the 2018 US Loneliness Index, increased social media use has been linked with heightened feelings of social isolation“
+  - [NoCamels, 5.2019](https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/) · שורה 2 · confirmed
+- **c51** התנאים הכספיים של הרכישה לא נחשפו.
+  - ציטוט: „Financial terms of the acquisition were not disclosed.“
+  - [Fierce Healthcare, 10.2025](https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי ISRAEL21c, ב-2019 החברה הייתה ממוקמת בעיקר ברמת גן, והיו בה מפתחי מובייל ואנשי תוכן ושיווק.
+  - ציטוט: „The company is mostly based in Ramat Gan in Israel“
+  - [ISRAEL21c, כתבה על וויסדו](https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/) · audit 2026-11-27 · confirmed
+
+## מקורות (9)
+
+- **src1** ISRAEL21c, כתבה על וויסדו · press · https://archive.israel21c.org/new-social-app-is-there-for-you-when-life-gets-challenging/
+- **src2** Jerusalem Post, Hillel's Tech Corner · press · https://www.jpost.com/Opinion/Hillels-Tech-Corner-Wisdo-Winning-at-life-together-578598
+- **src3** NoCamels, 5.2019 · press · https://nocamels.com/2019/05/mental-wellness-app-wisdo-aims-to-be-wikipedia-of-communal-wisdom/
+- **src4** MedCity News, 1.2023 · press · https://medcitynews.com/2023/01/report-wisdo-reduces-loneliness-among-humana-ma-members/
+- **src5** TechCrunch, כתבה על גיוס וויסדו · press · https://techcrunch.com/?p=1758155
+- **src6** PMC, מחקר JMIR על וויסדו · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC10660210/
+- **src7** Fierce Healthcare, 10.2025 · press · https://www.fiercehealthcare.com/health-tech/talkspace-acquires-social-health-platform-wisdo-health-expand-peer-support-services
+- **src8** Managed Healthcare Executive · press · https://www.managedhealthcareexecutive.com/view/the-lonely-have-plenty-of-company
+- **src9** JMIR Formative Research, 2024 · press · https://formative.jmir.org/2024/1/e58263/XML
+
+## תמונות (1)
+
+- **m6** מגדלים בלילה ברמת גן, צילום רחפן
+  - מקור: https://commons.wikimedia.org/wiki/File:140097_the_stock_exchange_complex_in_ramat_gan_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: דוידי ורדי · רישיון: CC BY 2.5
+
+## סרטונים (5)
+
+- **m1** שיחה עם בועז גאון, יוצר אפליקציית הקשרים החברתיים וויסדו, בארגון Canadian Friends of Hebrew University. · https://www.youtube.com/watch?v=rVl2ed4-4K8 · Canadian Friends of Hebrew University
+- **m2** ראיון עם בועז גאון, מנכ"ל ומייסד וויסדו, בפודקאסט על בדידות, על טכנולוגיה חברתית שמכוונת לטוב לב ולעזרה הדדית. · https://www.youtube.com/watch?v=_rsUQpiDbP4 · Loneliness Busters with Saumya
+- **m3** ראיון עם בועז גאון, מייסד ומנכ"ל וויסדו, בפודקאסט The Matias Experiment. · https://www.youtube.com/watch?v=ouLn96gK3Ro · The Matias Experiment
+- **m4** כתבה של WWLTV על אפליקציית וויסדו, שיוצרת קהילה להתמודדות עם אתגרי בריאות הנפש, ובה מדבר מנטור ומאמן חיים של האפליקציה. · https://www.youtube.com/watch?v=IVwlUEJCPRA · WWLTV
+- **m5** הצגה בת חמש דקות של וויסדו בערוץ של בועז גאון עצמו, סרט של המייסד על החברה. · https://www.youtube.com/watch?v=BTc_a1m1-IQ · Boaz Gaon
+
+## מחלוקות (6)
+
+- באיזו שנה הושקה וויסדו?
+  - לפי MedCity News, ב-2017 ‹c62›
+  - לפי NoCamels, בינואר 2018 ‹c63›
+  - לפי מחקר JMIR, ב-2018 ‹c64›
+- היכן ממוקמת החברה?
+  - לפי ISRAEL21c, בעיקר ברמת גן ‹c2›
+  - לפי NoCamels, בתל אביב ‹c3›
+- כמה משתמשים יש לאפליקציה?
+  - לפי ISRAEL21c, 500 אלף משתמשים ‹c17›
+  - לפי NoCamels ובדברי גאון, 750 אלף הורדות, עם בסיס משתמשים פעיל של כ-70 אחוזים ‹c18›
+  - לפי מחקר JMIR, יותר מ-500 אלף מבוגרים מאז ההשקה ‹c64›
+- בכמה ירדה הבדידות במחקרים?
+  - במחקר JMIR בקולורדו, ב-14.6% אחרי 90 יום ‹c38›
+  - במחקר המאוחר יותר, ב-11.1% ‹c45›
+- כמה נחסך בעלויות רפואיות למשתתף בשנה?
+  - במחקר בקולורדו, 615 דולר לפי הערכת החוקרים ‹c40›
+  - במחקר המאוחר יותר, 1,025 דולר לפי ההערכה ‹c46›
+- איזה שיעור מהמבוגרים בארה"ב חווים בדידות?
+  - לפי מחקר JMIR, לפני מגפת הקורונה 61% מהמבוגרים בארה"ב דיווחו על בדידות, וכמעט 72% ממוטבי מדיקייד ‹c65›
+  - לפי מחקר JMIR מ-2024, 50% מהמבוגרים בארה"ב חווים בדידות כיום ‹c66›
+  - NoCamels מציין שלפי מדד הבדידות האמריקאי של 2018, כארבעים אחוז מהאמריקאים חשים בדידות ובידוד ‹c24›
+
+## מה לא נמצא
+
+- לא ידוע כמה Talkspace שילמה על וויסדו, כי התנאים הכספיים של הרכישה לא נחשפו
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://vator.tv/2023-01-06-wisdo-raises-5m-to-curb-the-loneliness-epidemic/
+- המקור לא נפתח בהורדה: https://investors.talkspace.com/news-releases/news-release-details/talkspace-acquires-wisd
+- מחלוקת שנרשמה במחקר: שנת ההשקה: 2015 (JPost), 2016 או 2017 (מקורות אחרים)
+- מחלוקת שנרשמה במחקר: סוג הגיוס: סדרה A (Vator) לעומת סיד (TechCrunch)
+- מחלוקת שנרשמה במחקר: נתוני Humana: Vator מדווח על כ-1,400 חברים ו-59%-61%; MedCity על 1,374 חברים, 19% פחות בדידות חמורה ו-13% שלא עברו סינון חיובי; התוצאות מדווחות על ידי החברות ולא אומתו בפרסום עצמאי
+- מחלוקת שנרשמה במחקר: לאום גאון לא נאמר במפורש בכל מקור; פרופיל LinkedIn מציין ישראל והחברה מוצגת כישראלית בעיתונות ישראלית
+- מחלוקת שנרשמה במחקר: מנכ"ל בעת הרכישה היה רון גולדמן ולא גאון

@@ -1,0 +1,301 @@
+# דף מידע: גליקל מהאמלן, סוחרת יהודייה מהמבורג, כתבה ביידיש את זיכרונות חייה לילדיה
+
+`gluckel-of-hameln-memoirs` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c2** גליקל נולדה בהמבורג למשפחה אמידה של סוחרים, שהיו לה קשרים מסחריים ומשפחתיים עם יהודי החצר ועם המעגלים סביבם.
+  - ציטוט: „born in Hamburg to an affluent family of merchants with commercial and familial ties to the court Jews and their surrounding circles“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 6 · confirmed
+- **c60** גליקל וחיים האמל, סוחרים יהודים מצליחים, ברחו מהמגפה עם שלושה ילדיהם הצעירים, ובהם בת בת שמונה שבועות.
+  - ציטוט: „Among them were Glikl and Hayyim Hamel, successful Jewish merchants who left with their three young children, including an 8-week-old daughter.“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 5 · confirmed
+- **c8** גליקל הייתה שותפה פעילה בעסקי בעלה: היא ראיינה סוכנים, בחנה שותפים עסקיים אפשריים, ניסחה הסכמי שותפות ורשמה את הספרים.
+  - ציטוט: „she herself interviewed agents, considered potential business partners, drew up partnership agreements, kept books, and was at the same time busy bearing, raising, and educating her children“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 6 · confirmed
+- **c12** לאחר מות בעלה ב-1689, כששמונה מילדיה עדיין רווקים וגרים בבית, המשיכה גליקל לנהל לבדה את עסקי המשפחה בהמבורג.
+  - ציטוט: „Following her husband’s death in 1689, with eight of her children still unmarried and living at home, Glückel continued single-handedly to manage the family’s business affairs in Hamburg“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 7 · confirmed
+- **c27** גליקל כתבה כדי להעביר לילדיה ולצאצאיהם את סיפורי חייהם של הוריהם ומשפחתם.
+  - ציטוט: „convey to her children and their descendants the life stories of their parents and family“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 9 · confirmed
+- **c34** שפת הכתיבה של גליקל, יידיש עתיקה, עשירה באלמנטים עבריים ובציטוטים רבים מהמקרא.
+  - ציטוט: „is particularly rich in Hebrew elements and includes numerous quotations from the Hebrew scriptures“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 16 · confirmed
+- **c43** כתב היד המקורי של גליקל לא נשמר, אך נעשו לפחות שני העתקים: אחד בידי בנה משה ואחד בידי נכדה חיים.
+  - ציטוט: „The original text in Glückel’s handwriting has not been preserved, but at least two copies were made: one by her son Moshe and another by her grandson Hayyim.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 19 · confirmed
+- **c36** זיכרונותיה של גליקל נחשבים למסמך חברתי והיסטורי חשוב במיוחד ולאחד מהישגי הפרוזה האשכנזית הגדולים ביותר.
+  - ציטוט: „Glückel’s memoirs are considered both a singularly important social and historical document and one of the greatest literary achievements of Ashkenazi prose“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 17 · confirmed
+- **c29** גליקל כתבה את ספרה בשבעה פרקים, שאותם כינתה "ספרים".
+  - ציטוט: „We do not know when she decided to compose her book in seven chapters (which she referred to as“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 9 · confirmed
+- **c24** לפי ארכיון נשים יהודיות, גליקל החלה לכתוב את זיכרונותיה ב-1691, בגיל ארבעים ושש, כשנתיים אחרי מות בעלה הראשון.
+  - ציטוט: „Glückel began writing her memoirs in 1691 at the age of forty-six, about two years after the death of her first husband“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 9 · confirmed
+- **c57** בהמבורג נערכה כנס מוקדש לגליקל ולתקופתה, לציון 350 שנה להולדתה, והרצאותיו נאספו בקובץ מאמרים מ-2001.
+  - ציטוט: „Collection of articles based on lectures from a conference in Hamburg devoted to Glückel and her era, marking the 350th anniversary of her birth.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 28 · confirmed
+- **c4** לפי אנציקלופדיה יודאיקה, גליקל נולדה בהמבורג לסוחר יהודה לייב ולבעלת העסק בילה מלריך.
+  - ציטוט: „Glikl was born in Hamburg to the merchant Judah Leib and the businesswoman Beila Melrich.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 6 · confirmed
+- **c30** אביה של גליקל דאג שילדיו, בנים ובנות כאחד, יקבלו חינוך.
+  - ציטוט: „her father saw to it that his children, male and female alike, receive an education“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 10 · confirmed
+- **c73** לפי JTA, אביה של גליקל חינך את בנותיו ובניו כאחד, והיא נעשתה בקיאה במסורת המוסר היהודית ובפוליטיקה של זמנה.
+  - ציטוט: „her father educated both his daughters and sons, and Gluckl became knowledgeable in the Jewish ethical musar tradition and conversant in the politics of her day“
+  - [JTA, Jewniverse, 2017](https://jta.org/jewniverse/2017/what-the-yiddish-diary-of-a-17th-century-german-woman-can-tell-us-today) · שורה 3 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, ב-1649, כשגורשו יהודי גרמניה מהמבורג, עברו הוריה של גליקל לאלטונה, ואחרי הפלישה השוודית ב-1657 חזרו להמבורג.
+  - ציטוט: „In 1649, when the German Jews were expelled from Hamburg, Glückel's parents moved to Altona; but in consequence of the Swedish invasion of that city in 1657 they returned to Hamburg.“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 3 · confirmed
+- **c65** לפי אתר World History Commons, גליקל (1645-1724) נולדה בקהילה היהודית של המבורג, מרכז מסחרי גרמני משגשג.
+  - ציטוט: „Glückel of Hameln (1645-1724) was born into the Jewish community of Hamburg, a thriving German commercial center.“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 3 · confirmed
+- **c66** לפי האנציקלופדיה היהודית, גליקל הייתה יומנאית גרמנייה שנולדה בערך ב-1646 בהמבורג ומתה ב-1724 במץ.
+  - ציטוט: „German diarist; born about 1646 in Hamburg; died 1724 at Metz.“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 3 · confirmed
+- **c3** כשהייתה בת שתים עשרה אורסה גליקל לחיים האמל, ובגיל ארבע עשרה נישאה לו ועברה לבית הוריו בהאמל.
+  - ציטוט: „When she was twelve years old, her parents betrothed her to Hayyim Hamel, whom she married at the age of fourteen, moving into his parents’ home in Hamel.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 6 · confirmed
+- **c9** עסקי בעלה של גליקל התבססו בעיקר על סחר בתכשיטים ובאבנים יקרות.
+  - ציטוט: „Throughout the years, Glückel was also an active partner in her husband’s business, which consisted mainly of trading in jewelry and precious stones“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 6 · confirmed
+- **c63** לפי גרינבלט, העסק של גליקל וחיים גדל מסחר באבני חן משומשות בידי שני בני נוער נשואים טריים להלוואות כספים בינלאומיות.
+  - ציטוט: „a business that grew from trade in second-hand gemstones run by two newlywed teenagers to international money lending“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 16 · confirmed
+- **c11** לפי אנציקלופדיה יודאיקה, גליקל סייעה בספרי החשבונות, בהלוואות מקומיות בערבון ובחוזים.
+  - ציטוט: „Glikl helped with the account books, local pledges, and contracts.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 6 · confirmed
+- **c75** גליקל כתבה בזיכרונותיה שבעלה לא עשה דבר בלי ידיעתה.
+  - ציטוט: „For my husband did nothing without my knowledge“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 8 · confirmed
+- **c6** לפי אנציקלופדיה יודאיקה, לגליקל ולחיים היו 14 ילדים; 12 מהם חיו עד גיל הנישואים, ולכולם חוץ מאחד נולדו ילדים משלהם.
+  - ציטוט: „The couple had 14 children; 12 lived long enough to marry and all but one had children of their own.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 6 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, לגליקל היו שישה בנים ומספר שווה של בנות, שאותם גידלה בקפידה והשיאה לבני המשפחות היהודיות הטובות ביותר בגרמניה.
+  - ציטוט: „Glückel had six sons and as many daughters, whom she brought up very carefully and married to members of the best Jewish families in Germany.“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 4 · confirmed
+- **c59** לפי JTA, מגפה פגעה בהמבורג יותר מ-350 שנה לפני 2020, ועם התקרב הימים הנוראים אחזו פחד ובהלה והרבה משפחות יהודיות ברחו מהעיר.
+  - ציטוט: „More than 350 years ago, a plague took a deadly toll on Hamburg, Germany.“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 4 · confirmed
+- **c61** בהאנובר חשדו מקומיים שבתם בת הארבע, ציפור, נגועה, וגליקל וחיים נאלצו לגרש אותה ואת מטפליה לעיר אחרת ורק הורשו לבקר מרחוק.
+  - ציטוט: „Glikl and Hayyim were forced to banish Tsipor and her caregivers to another town and were only allowed to visit from a distance“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 5 · confirmed
+- **c62** גליקל כתבה בזיכרונותיה שהיא משאירה לכל אב ואם טובים לשפוט בעצמם איך הרגישו.
+  - ציטוט: „I will let any good father or mother judge for themselves how we felt“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 6 · confirmed
+- **c10** כשנשאל בעלה על ערש דווי אם יש לו הוראות אחרונות, ענה שאין לו הוראות, שאשתו יודעת הכול ושתמשיך כפי שנהגה עד כה.
+  - ציטוט: „I have no instructions. My wife, she knows everything. Let her do as she has done until now.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 6 · confirmed
+- **c14** לפי אנציקלופדיה יודאיקה, חיים מת ב-1689 מנפילה, והותיר את גליקל עם שמונה ילדים שעדיין גרו בבית.
+  - ציטוט: „In 1689, ?ayyim died from a fall, leaving Glikl with eight children still at home.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 6 · confirmed
+- **c13** גליקל פתחה בהמבורג גם בית חרושת לגרביים, והשתתפה ביריד המסחר בערים אחרות.
+  - ציטוט: „where she also opened a sock factory) and at the trade fairs she attended in other cities“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 7 · confirmed
+- **c23** לפי האנציקלופדיה היהודית, גליקל תכננה להעביר את שארית חייה בארץ ישראל אחרי שתשיא את כל ילדיה, אך הפסדים כבדים בעסקים שינו את תוכניתה.
+  - ציטוט: „She had planned, after she should have married all her children, to spend the remainder of her life in Palestine, but heavy losses in business changed her plans“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 5 · confirmed
+- **c16** אחרי אחת עשרה שנות אלמנות נישאה גליקל לבנקאי צרף (הרץ) לוי ממץ ועברה למץ.
+  - ציטוט: „Glückel married a banker, Cerf (Hertz) Levy of Metz, and moved to Metz.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 7 · confirmed
+- **c18** לפי אנציקלופדיה יודאיקה, גליקל נישאה ב-1699 להירש לוי, אלמן עשיר, ספק לצבאות לואי הארבעה עשר ומנהיג הקהילה היהודית במץ.
+  - ציטוט: „In 1699, Glikl married Hirsch Levy, a wealthy widower, provisioner to the armies of Louis xiv, and a leader of the Metz Jewish community.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 7 · confirmed
+- **c69** גליקל כתבה שהסתירה את האירוסין כדי להימנע ממס גבוה שהיה חייב למועצת העיר על יציאה קבע מהעיר.
+  - ציטוט: „The betrothals were concluded in the deepest secrecy. I did not wish them known because of the high tax due to the Town Council on departing for good from the city.“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 10 · confirmed
+- **c19** לפי אנציקלופדיה יודאיקה, פחות משנתיים אחרי הנישואים פשט לוי את הרגל והזוג נאלץ לחיות בדוחק.
+  - ציטוט: „Less than two years later, Levy went bankrupt and the couple had to live in straitened circumstances.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 7 · confirmed
+- **c71** לפי World History Commons, בעלה השני צרף לוי היה בנקאי חסר יכולת בענייני כספים, ועד מותו ב-1712 בזבז את הונה של המשפחה.
+  - ציטוט: „Glückel’s second husband, banker Cerf Lévy, proved incompetent at financial matters, squandering the family’s hard-earned wealth by the time of his death in 1712.“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 3 · confirmed
+- **c68** בזיכרונותיה כתבה גליקל על נישואיה השניים שנפלה לידי בעל וסבלה את הבושה שממנה חששה.
+  - ציטוט: „But, alas, I was to fall into the care of a husband, and suffer the very shame I feared.“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 10 · confirmed
+- **c20** לפי ארכיון נשים יהודיות, מצבו הכלכלי של בעלה השני הידרדר עד פשיטת רגל, וכשמת ב-1711 נותרה גליקל חסרת פרוטה.
+  - ציטוט: „gradually deteriorated to the point of bankruptcy, and when he died in 1711 Glückel was left penniless“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 7 · confirmed
+- **c22** גליקל נאלצה לבלות את שנותיה האחרונות במץ כשהיא תלויה בבתה ובחתנה ומתגוררת בביתם, מצב שתמיד חששה ממנו ופעלה כל חייה למנוע.
+  - ציטוט: „She was forced to spend her final years dependent on her daughter and son-in-law in Metz and living under their roof“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 7 · confirmed
+- **c21** לפי אנציקלופדיה יודאיקה, אחרי מות הירש ב-1712 עברה גליקל לגור עם בתה אסתר וחתנה הבנקאי משה שוואבה, עד מותה ב-1724.
+  - ציטוט: „After Hirsch's death in 1712, Glikl moved in with her daughter Esther and her banker son-in-law Moses Schwabe and watched her grandchildren grow up until her own death in 1724.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 7 · confirmed
+- **c26** לפי JTA, זמן קצר אחרי מות בעלה הראשון ב-1689 החלה גליקל לכתוב את זיכרונותיה.
+  - ציטוט: „Shortly after her first husband died in 1689, she began writing her memoir.“
+  - [JTA, Jewniverse, 2017](https://jta.org/jewniverse/2017/what-the-yiddish-diary-of-a-17th-century-german-woman-can-tell-us-today) · שורה 3 · confirmed
+- **c31** גליקל כתבה לילדיה שהיא רושמת זאת למקרה שילדיהם או נכדיהם לא ידעו מי משפחתם.
+  - ציטוט: „My dear children, I write you this in case today or tomorrow your children or grandchildren do not know about their family.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 10 · confirmed
+- **c28** לפי היסטוריונית התרבות רייצ'ל גרינבלט, גליקל פנתה אל העט לנחמה ולטיפול עצמי.
+  - ציטוט: „She turned to the pen for comfort and self-therapy.“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 19 · confirmed
+- **c37** אף שגליקל הקדישה את דבריה לילדיה, יש סימנים לכך שכתבה גם מתוך מחשבה על קוראים אחרים.
+  - ציטוט: „Although she dedicates her words explicitly to her children, there are various indications that she was writing with an eye towards other readers as well.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 17 · confirmed
+- **c35** גליקל לא שלטה בעברית היטב, וכדוגמה היא נזקקה למתרגם ליידיש כדי להבין טקסט עברי.
+  - ציטוט: „thus, for example, Glückel requires a Yiddish interpreter to understand a Hebrew text“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 16 · confirmed
+- **c41** גליקל שאבה מקריאה רחבה בספרי יידיש מודפסים, כמו תפילות לנשים, ספרי מוסר, קטעי מקרא ואוספי סיפורים.
+  - ציטוט: „She also drew upon her wide reading in Yiddish printed books, such as women's prayers, moral teachings, extracts from the Bible, and story collections“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 8 · confirmed
+- **c39** לפי אנציקלופדיה יודאיקה, גליקל המשיכה מסורת קיימת של תיאור עצמי, בידי נשים וגברים, בצוואות מוסר ובסיפורים אישיים.
+  - ציטוט: „However, Glikl was drawing from an established practice of self-description, by women as well as men, in ethical wills and personal narratives.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 8 · confirmed
+- **c67** ארכיון נשים יהודיות מתאר את גליקל כאישה יהודייה יראת שמים וחסידה.
+  - ציטוט: „a kind of manifesto of the faith, belief, aspirations, motives and opinions of this God-fearing pious Jewish woman“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 9 · confirmed
+- **c33** לפי ארכיון נשים יהודיות, יצירת גליקל היא הרבה יותר מכרוניקה משפחתית, והיא מלאה בתיאורי אירועים בקהילה היהודית של המבורג-אלטונה.
+  - ציטוט: „Glückel’s work is far more than a family chronicle. It abounds in descriptions of events that occurred in the Jewish community of Hamburg-Altona“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 15 · confirmed
+- **c40** לפי אנציקלופדיה יודאיקה, גליקל נתנה לכתביה את צורתם הסופית כמה שנים אחרי מות בעלה השני.
+  - ציטוט: „gave her writings final form several years after the death of her second husband“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 8 · confirmed
+- **c32** היצירה מסתיימת, ללא סיבה ברורה, באירוע מ-1719, חמש שנים לפני מות המחברת.
+  - ציטוט: „The work ends, for no apparent reason, with a reference to an event that took place in 1719, five years before the author’s death.“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 13 · confirmed
+- **c44** לפי האנציקלופדיה היהודית, בנה משה האמל, רב בבאיירסדורף, העתיק את כל היצירה מכתב ידה של אמו, ומההעתק הזה ערך דוד קאופמן את הספר.
+  - ציטוט: „Her son, Moses Hameln, rabbi of Baiersdorf and son-in-law of the court Jew Samson Baiersdorf, copied the whole work from his mother's manuscript, and from this copy David Kaufmann edited it.“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 6 · confirmed
+- **c45** לפי האנציקלופדיה היהודית, דוד קאופמן ערך את זיכרונות גליקל מהאמלן עם מבוא, והם יצאו בפרנקפורט ב-1896.
+  - ציטוט: „Die Memoiren der Glückel von Hameln, edited, with an introduction, by D. Kaufmann, Frankfort-on-the-Main, 1896;“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 7 · confirmed
+- **c58** מהדורת יידיש של הזיכרונות יצאה ב-1967 בבואנוס איירס בהוצאת קרן יוסף ליפשיץ של אגודת הספרות שליד ייוו"א.
+  - ציטוט: „This edition was published in 1967 by Yosef Lifshits fond fun der liṭeraṭur-gezelshafṭ baym Yiṿo in Buenos Ayres.“
+  - [Yiddish Book Center, מהדורת יידיש מ-1967 (בואנוס איירס, עורך יוסף ליפשיץ)](https://www.yiddishbookcenter.org/collections/yiddish-books/spb-nybc212500) · שורה 11 · confirmed
+- **c46** היצירה מוכרת בעיקר בתרגום, משום שהמקור לא הודפס מחדש ויידיש עתיקה כבר לא הייתה מובנת לציבור הרחב אפילו בזמן פרסומו בידי קאופמן.
+  - ציטוט: „Glückel’s work is known mainly in translation, since the original was never reprinted, and its language, Old Yiddish, was no longer understood by the general public“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 20 · confirmed
+- **c47** התרגום הראשון, לגרמנית, נעשה בידי קרובת משפחה של גליקל, ברטה פפנהיים.
+  - ציטוט: „The first translation was rendered into German by a relative of Glückel’s, Bertha Pappenheim“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 20 · confirmed
+- **c48** התרגום הגרמני המבואר של אלפרד פיילנפלד השמיט את הרהוריה של המחברת, רבים מהרהורי הנפש שלה ורוב הסיפורים ששזרה בכתיבתה.
+  - ציטוט: „but omitted the author’s reflections, along with many of her introspective contemplations and most of the stories she wove into her writing“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 20 · confirmed
+- **c54** לפי רייצ'ל גרינבלט, התרגומים הקודמים היו חלקיים או הוצגו כביוגרפיה והיסטוריה, ולא היו נאמנים לטקסט המקורי.
+  - ציטוט: „But Greenblatt says those earlier versions were incomplete or presented as biography and history, and were not true to the original text.“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 25 · confirmed
+- **c52** התרגום החדש כולל איורים והערות מדוקדקות של חוה טורניאנסקי, זוכת פרס ישראל, חוקרת ספרות יידיש ופרופסור אמריטה באוניברסיטה העברית.
+  - ציטוט: „with illustrations and meticulous notes by Israel Prize winner Chava Turniansky, a scholar of Yiddish literature and professor emerita at Hebrew University“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 14 · confirmed
+- **c53** התרגום החדש מבוסס על המהדורה העברית-יידית של טורניאנסקי מ-2006, והמקור נכתב ביידיש עתיקה.
+  - ציטוט: „It is based on Turniansky’s 2006 Hebrew-Yiddish version of the memoir, which was originally written in Old Yiddish“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 14 · confirmed
+- **c38** לפי אנציקלופדיה יודאיקה, הטקסט של גליקל הוא המסמך הכתוב הנרחב הראשון ששרד מאישה יהודייה.
+  - ציטוט: „This carefully crafted text, interspersed with relevant folk tales, is the first surviving extensive written document by a Jewish woman.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 8 · confirmed
+- **c42** לפי אנציקלופדיה יודאיקה, האוטוביוגרפיה של גליקל היא מקור יקר ערך ללשון ולספרות היידיש ולהיסטוריה היהודית של העת החדשה המוקדמת.
+  - ציטוט: „is an invaluable source for Yiddish language and literature and for early modern Jewish history.“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 8 · confirmed
+- **c55** לפי רייצ'ל גרינבלט, זיכרונותיה של גליקל הם זיכרונות נדירים מהתקופה, ונדירים עוד יותר משום שנכתבו בידי אישה.
+  - ציטוט: „Even rarer is that it was written by a woman, according to Rachel Greenblatt, a cultural historian specializing in the Jews of central and Eastern Europe“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 15 · confirmed
+- **c72** לפי JTA, גליקל מהאמלן, אישה יהודייה מהמאה ה-17, השאירה חלון יקר ערך לחיי נשים, לחיי היום-יום היהודיים ולשמירת הדת בגרמניה.
+  - ציטוט: „one 17th-century Jewish woman, known as Gluckel of Hameln, left us a priceless window onto the lives of women, Jewish daily existence, and religious observance in Germany“
+  - [JTA, Jewniverse, 2017](https://jta.org/jewniverse/2017/what-the-yiddish-diary-of-a-17th-century-german-woman-can-tell-us-today) · שורה 2 · confirmed
+- **c70** לפי ההערה באתר World History Commons, כתביה של גליקל חושפים את הקושי של היותה מודרת כפולה: על ידי הקהילה הנוצרית בגלל דתה ועל ידי הקהילה היהודית הפטריארכלית בגלל מינה.
+  - ציטוט: „Her writings reveal the difficulty of being doubly marginalized: by the majority Christian community because of her religion, and by her patriarchal Jewish community“
+  - [World History Commons, Primary Source: Glückel of Hameln](https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln) · שורה 4 · confirmed
+- **c56** רק בשני העשורים האחרונים של המאה ה-20, עם התעניינות גוברת באוטוביוגרפיה והתפתחות לימודי המגדר, הפכו היצירה ומחברתה לנושא למחקר אקדמי רציני.
+  - ציטוט: „that the work itself as well as its author have become the object of serious academic research“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 21 · confirmed
+- **c64** לפי סילביה פוקס פריד, הזיכרונות נחקרו בעבר מנקודת מבט של היסטוריה יהודית, היסטוריה חברתית של נשים ותפקידה של גליקל כאשת עסקים ממולחת.
+  - ציטוט: „In the past, the memoir has been explored from the perspective of Jewish history, women’s social history and Glikl’s extraordinary role as a savvy businesswoman, Fuks Fried said.“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · שורה 27 · confirmed
+- **c17** לפי האנציקלופדיה היהודית, גליקל נישאה לבנקאי העשיר צרף לוי ממץ ב-1700, בגיל חמישים וארבע.
+  - ציטוט: „at the age of fifty-four she married the wealthy banker Cerf Levy of Metz (1700).“
+  - [Jewish Encyclopedia, 'Hameln, Glückel of'](https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln) · שורה 5 · confirmed
+- **c49** לפי ארכיון נשים יהודיות, התרגומים שנאמנים ברובם ליידיש המקורית כוללים את התרגום האנגלי של בת-ציון אברהמס.
+  - ציטוט: „The translations that are for the most part faithful to the original Yiddish include the following: the translation into English by Beth-Zion Abrahams“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · שורה 20 · confirmed
+- **c50** לפי אנציקלופדיה יודאיקה, כל התרגומים לזיכרונות גליקל, לגרמנית, צרפתית, עברית ואנגלית, משמיטים עד שני שלישים מהטקסט המקורי.
+  - ציטוט: „all of the translations of Glikl's memoirs, in German, French, Hebrew, and English omit as much as two-thirds of the actual text“
+  - [Encyclopedia.com, 'Glueckel of Hameln'](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln) · שורה 9 · confirmed
+- **c-aud-20261128-1** יידיש עתיקה כבר לא הייתה מובנת לציבור הרחב גם בזמנו של קאופמן.
+  - ציטוט: „its language, Old Yiddish, was no longer understood by the general public“
+  - [Jewish Women's Archive, Encyclopedia, Chava Turniansky](https://jwa.org/encyclopedia/article/glueckel-of-hameln) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** התרגום האנגלי החדש, "Glikl: Memoirs 1691-1719" בהוצאת אוניברסיטת ברנדייס, מבוסס על המהדורה העברית-יידית מ-2006 של חוה טורניאנסקי, זוכת פרס ישראל ופרופסור אמריטה באוניברסיטה העברית.
+  - ציטוט: „It is based on Turniansky’s 2006 Hebrew-Yiddish version of the memoir“
+  - [Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17](https://www.timesofisrael.com/__trashed-11/) · audit 2026-11-28 · confirmed
+
+## מקורות (7)
+
+- **src1** Jewish Women's Archive, Encyclopedia, Chava Turniansky · reference · https://jwa.org/encyclopedia/article/glueckel-of-hameln
+- **src2** Times of Israel, על זיכרונות גליקל ומגפה במאה ה-17 · press · https://www.timesofisrael.com/__trashed-11/
+- **src3** Encyclopedia.com, 'Glueckel of Hameln' · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/glueckel-hameln
+- **src4** JTA, Jewniverse, 2017 · press · https://jta.org/jewniverse/2017/what-the-yiddish-diary-of-a-17th-century-german-woman-can-tell-us-today
+- **src5** Jewish Encyclopedia, 'Hameln, Glückel of' · reference · https://www.jewishencyclopedia.com/articles/7141-hameln-gluckel-of-gluckel-von-hameln
+- **src6** World History Commons, Primary Source: Glückel of Hameln · press · https://worldhistorycommons.org/early-modern-period-autobiography-gluckel-hameln
+- **src7** Yiddish Book Center, מהדורת יידיש מ-1967 (בואנוס איירס, עורך יוסף ליפשיץ) · book · https://www.yiddishbookcenter.org/collections/yiddish-books/spb-nybc212500
+
+## תמונות (11)
+
+- **m1** שלט הרחוב "Glückel-v.-Hameln-Straße" תחת גשר רכבת, בשכונת אלטונה-נורד שבהמבורג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hamburg-Altona-Nord_Gl%C3%BCckel-von-Hameln-Stra%C3%9Fe.jpg · Wikimedia Commons · קרדיט: Hinnerk11 · רישיון: CC BY-SA 4.0
+- **m2** עמוד 255 בתרגום הגרמני של הזיכרונות, ובו מסיימת הכותבת את "הספר החמישי".
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_255.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m3** עמוד מודפס 283 בתרגום הגרמני של זיכרונות גליקל מהאמלן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_283.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m4** עמוד 123 בתרגום הגרמני, ובו הסיום של "הספר השלישי" והמעבר אל הרביעי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_123.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m5** עמוד מודפס 167 בתרגום הגרמני של הזיכרונות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_167.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m6** עמוד מודפס 309 בתרגום הגרמני של זיכרונות גליקל מהאמלן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_309.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m7** עמוד 81 בתרגום הגרמני, ובו מתוארת הוצאת ילדה ומטפלתה מהאנובר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_081.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m8** עמוד 229 בתרגום הגרמני, ובו סיפור על רצח ומשפט, שמוזכרות בו המבורג ואלטונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_229.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m9** עמוד מודפס 242 בתרגום הגרמני של זיכרונות גליקל מהאמלן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_242.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m10** עמוד מודפס 287 בתרגום הגרמני של הזיכרונות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Glueckel_287.jpg · Wikimedia Commons · קרדיט: Glikl bas Judah Leib; translation: Bertha Pappenheim · רישיון: Public domain
+- **m11** תצלום שחור-לבן משנת 1882 של ברטה פפנהיים בגיל 22, עומדת עם כובע ושוט רכיבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pappenheim_1882.jpg · Wikimedia Commons · קרדיט: Unidentified photographer · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m12** פרופ' חוה טורניאנסקי מסבירה במרכז הספר היידי את חשיבותן של זיכרונות גליקל מהמאה ה-17. · https://www.youtube.com/watch?v=6AjN7l8wazE · Yiddish Book Center
+- **m13** פרופ' חוה טורניאנסקי מספרת במרכז הספר היידי איך הגיעה לתרגם מחדש את זיכרונות גליקל לעברית. · https://www.youtube.com/watch?v=LqCrWrbA2aA · Yiddish Book Center
+- **m14** פרופ' חוה טורניאנסקי מתארת מה מגלים זיכרונות גליקל על זהותה וערכיה היהודיים. · https://www.youtube.com/watch?v=Ki9dhb_pmFQ · Yiddish Book Center
+- **m15** ד"ר הנרי אברמסון מציג את גליקל מהאמלן, אישה יהודייה בגרמניה של סוף המאה ה-17 שהשאירה זיכרונות על חייה. · https://www.youtube.com/watch?v=sHdJTGq1qzU · Henry Abramson
+- **m16** סרטון של QADMA על חייה של גליקל מהאמלן, שתיארה את חייה ואת החיים היהודיים סביבה. · https://www.youtube.com/watch?v=a-CZi1qpN-U · QADMA Judentum als Schulfach
+
+## מחלוקות (5)
+
+- באיזו שנה נולדה גליקל?
+  - לפי World History Commons, היא נולדה ב-1645 ‹c65›
+  - לפי האנציקלופדיה היהודית, היא נולדה בערך ב-1646 ‹c66›
+- באיזו שנה נישאה בפעם השנייה?
+  - לפי האנציקלופדיה היהודית, ב-1700, בגיל חמישים וארבע ‹c17›
+  - לפי אנציקלופדיה יודאיקה, ב-1699 ‹c18›
+- באיזו שנה מת בעלה השני?
+  - לפי ארכיון נשים יהודיות, ב-1711 ‹c20›
+  - לפי אנציקלופדיה יודאיקה, ב-1712 ‹c21›
+  - לפי World History Commons, ב-1712 ‹c71›
+- מתי ובאיזה גיל החלה לכתוב?
+  - לפי ארכיון נשים יהודיות, ב-1691, בגיל ארבעים ושש, כשנתיים אחרי מות בעלה הראשון ‹c24›
+  - לפי JTA ב-2017, זמן קצר אחרי מות בעלה הראשון ב-1689 ‹c26›
+- עד כמה התרגומים נאמנים למקור?
+  - לפי ארכיון נשים יהודיות, יש תרגומים נאמנים ברובם ליידיש המקורית, ובהם התרגום האנגלי של בת-ציון אברהמס ‹c49›
+  - לפי אנציקלופדיה יודאיקה, כל התרגומים, לגרמנית, צרפתית, עברית ואנגלית, משמיטים עד שני שלישים מהטקסט המקורי ‹c50›
+
+## מה לא נמצא
+
+- לא ידוע מדוע היצירה מסתיימת באירוע מ-1719
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/print/article/939339
+- המקור לא נפתח בהורדה: https://www.nli.org.il/en/books/NNL_ALEPH990013461750205171/NLI
+- מחלוקת שנרשמה במחקר: שנת לידתה: 1645 לפי Britannica ו-Jewish Virtual Library, 1646 או 1646/47 לפי JWA, Wikipedia ו-Encyclopedia.com.
+- מחלוקת שנרשמה במחקר: כתב היד המקורי אבד. המהדורה של 1896 מבוססת על העתקים של צאצאיה.
+- מחלוקת שנרשמה במחקר: התרגומים לאנגלית, גרמנית, צרפתית ועברית השמיטו חלק גדול מהטקסט, עד שני שלישים לפי Encyclopedia.com.
+- מחלוקת שנרשמה במחקר: הטענה שהיא האישה היהודייה הראשונה שכתבה זיכרונות לא אומתה במקור ראשוני. הניסוח המקובל הוא שאלה הזיכרונות היחידים הידועים ביידיש של אישה יהודייה בתקופה שלפני העת החדשה.
+- מחלוקת שנרשמה במחקר: הכתובת של Times of Israel (__trashed-11) נראית זמנית ועלולה שלא להיטען.

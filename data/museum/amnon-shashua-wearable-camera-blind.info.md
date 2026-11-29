@@ -1,0 +1,335 @@
+# דף מידע: אמנון שעשוע וזיו אבירם פיתחו מצלמה למשקפיים שמקריאה טקסט לעיוורים ומזהה פנים
+
+`amnon-shashua-wearable-camera-blind` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c1** אורקם נוסדה ב-2010 על ידי פרופ' אמנון שעשוע (סמנכ"ל טכנולוגיות) וזיו אבירם (מנכ"ל), שמכהנים באותם תפקידים גם במובילאיי.
+  - ציטוט: „OrCam was founded in 2010 by CTO Professor Amnon Shashua and CEO Ziv Aviram, who serve the same roles at Mobileye“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 2 · confirmed
+- **c2** אורקם טכנולוגיות היא חברה ישראלית שמשתמשת בטכנולוגיות בינה מלאכותית כדי לעזור לאנשים לקויי ראייה ושמיעה בחיי היומיום.
+  - ציטוט: „Israeli company OrCam Technologies Ltd. is leveraging AI technologies to help vision and hearing impaired people navigate their daily lives with greater ease.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 26 · confirmed
+- **c23** אורקם הוקמה על ידי מייסדי מובילאיי, זיו אבירם ואמנון שעשוע.
+  - ציטוט: „OrCam was founded by Mobileye co-founders Ziv Aviram and Amnon Shashua.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 46 · confirmed
+- **c27** אורקם היא סטארט-אפ מירושלים שמשתמש בבינה מלאכותית כדי לשפר את חיי לקויי הראייה, העיוורים ובעלי לקויות קריאה.
+  - ציטוט: „a Jerusalem-based start-up that uses artificial intelligence to drastically improve the lives of the visually impaired, the blind and individuals with reading disabilities.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 30 · confirmed
+- **c4** כשהדודה של אמנון שעשוע התחילה לאבד את ראייתה, היא ביקשה מאחיינה למצוא פתרון.
+  - ציטוט: „When Amnon Shashua’s aunt began to lose her sight, she asked her nephew to find a solution.“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 1 · confirmed
+- **c6** צוות של 120 מפתחי תוכנה, חומרה ואלגוריתמים עבד על מוצר יחיד שהפך בסופו של דבר ל-MyEye.
+  - ציטוט: „Its team – 120 software, hardware and algorithm developers – began to work on a single product, which eventually became MyEye.“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 3 · confirmed
+- **c9** המכשיר המוביל של אורקם, MyEye 2, הוא מכשיר בגודל אצבע עם מצלמה ומיקרופון שמוצמד למשקפיים ומקריא בקול טקסט מודפס ודיגיטלי.
+  - ציטוט: „OrCam’s flagship device is the MyEye 2, a finger-sized device fitted with a camera and a microphone that, when clipped onto glasses, reads printed and digital text aloud“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 27 · confirmed
+- **c39** בזיהוי פנים, MyEye מזהה נוכחות של אדם ומכריז את שמו בהקלטה שהמשתמש הקליט מראש.
+  - ציטוט: „MyEye works by detecting people's presence and announcing the individual's name with a voice memo pre-recorded by the user.“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 40 · confirmed
+- **c62** לפי הג'ואיש כרוניקל, אחרי ההשקה האמריקנית ופתיחת משרדים בלונדון ובטורונטו נמכרו כמה אלפי מכשירים ב-12 מדינות.
+  - ציטוט: „Since the American launch and opening of a European office in London and another in Toronto, several thousand devices have been sold, in 12 countries“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 7 · confirmed
+- **c10** המכשיר נכלל לאחרונה ברשימת 100 ההמצאות הטובות של 2019 של מגזין טיים.
+  - ציטוט: „was recently included in Time Magazine’s list of the 100 best inventions of 2019.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 27 · confirmed
+- **c3** לפי וואלה, אורקם היא חברה ישראלית שהוקמה ב-2010 על ידי זיו אבירם ופרופסור אמנון שעשוע.
+  - ציטוט: „אורקם הינה חברה ישראלית שהוקמה בשנת 2010 על ידי זיו אבירם, מייסד שותף, נשיא“
+  - [וואלה פיננסים](https://finance.walla.co.il/item/3126570) · שורה 10 · confirmed
+- **c5** שעשוע, פרופסור שמתמחה בראייה ממוחשבת, כבר הקים יחד עם זיו אבירם את מובילאיי.
+  - ציטוט: „a professor specialising in computer vision, he had already co-founded a company with Ziv Aviram called Mobileye“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 2 · confirmed
+- **c64** פרופ' אמנון שעשוע מחזיק בכסא זקס למדעי המחשב באוניברסיטה העברית.
+  - ציטוט: „Professor Amnon Shashua, who holds the Sachs Chair in computer science at Hebrew University“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 9 · confirmed
+- **c7** לפי ג'רוזלם פוסט (מאי 2017), אינטל רכשה את מובילאיי ב-15 מיליארד דולר.
+  - ציטוט: „the autonomous-vehicle technology company that Intel acquired for $15 billion.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 36 · confirmed
+- **c8** לפי ג'רוזלם ריפורט (יולי 2017), מובילאיי נמכרת לאינטל ב-15.3 מיליארד דולר.
+  - ציטוט: „which is being sold for $15.3 billion to Intel“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 24 · confirmed
+- **c29** אלעד סרפטי מאורקם אמר שכשחשבו על מי שיכול להשתמש בראייה מלאכותית, חשבו על אנשים שאינם רואים.
+  - ציטוט: „When we thought about people who could use artificial vision, we thought about people who cannot see“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 33 · confirmed
+- **c61** וקסלר הונע לעסוק בתחום בעקבות אחותו, שאיבדה ראייה בעין אחת וראתה בלתי ברור בשנייה בגלל גידול.
+  - ציטוט: „She lost sight in one eye and had blurry vision in the other, due to a tumour.“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 5 · confirmed
+- **c60** וקסלר ציין שאדם אחד מכל 2,000 עיוור לחלוטין, אחד מכל 200 סובל מראייה לקויה, ובגיל 60 הבעיה פוקדת אחד משלושה.
+  - ציטוט: „Only one in 2,000 people is totally blind but one in 200 has impaired vision, with sight problems affecting one in three by the age of 60.“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 3 · confirmed
+- **c58** לפי הג'ואיש כרוניקל, ד"ר יונתן וקסלר פיתח עם המייסדים הישראלים את MyEye במשך חמש שנים.
+  - ציטוט: „He spent five years helping the Israeli founders develop MyEye“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 6 · confirmed
+- **c30** המהנדסים התמודדו עם אתגרים כמו הפיכת הטכנולוגיה ללבישה, סוללה ארוכת חיים וקלות שימוש.
+  - ציטוט: „engineers confronted a variety of challenges, including: making the technology wearable, providing long battery life and ensuring ease of use.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 38 · confirmed
+- **c38** לאורקם היסטוריה ארוכה של שותפות עם אינטל, שהשקיעה בה 6 מיליון דולר (במרץ 2014 לפי המשך הכתבה).
+  - ציטוט: „Like Mobileye, OrCam also has a long history of partnership with Intel – receiving a $6m.“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 33 · confirmed
+- **c35** אורקם החלה להפיץ את מכשיריה בכמויות מוגבלות באוקטובר 2013, והתרחבה ללקוחות רבים יותר בארה"ב ב-2015.
+  - ציטוט: „began distributing its devices in limited quantities in October 2013, ultimately expanding to a wider customer base in the US in 2015.“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 30 · confirmed
+- **c50** ה-MyEye המקורי הושק ב-2015.
+  - ציטוט: „The original OrCam MyEye device launched in 2015. That device consisted of the camera and speaker unit, which attached to the wearer’s glasses“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 10 · confirmed
+- **c46** צוות טק-קראנץ' ביקר במשרדי אורקם בירושלים כדי לנסות את המכשיר.
+  - ציטוט: „We visited OrCam’s office in Jerusalem to try out the device.“
+  - [TechCrunch, 12.7.2017](https://techcrunch.com/2017/07/12/the-orcam-myeye-helps-visually-impaired-people-read-and-identify-things) · שורה 1 · confirmed
+- **c47** לפי טק-קראנץ', השימוש אינטואיטיבי: מצביעים באצבע על מה שרוצים לקרוא וממתינים כמה שניות.
+  - ציטוט: „Using it is quite intuitive, as you just need to point your finger at what you’re looking at and wait a couple of seconds.“
+  - [TechCrunch, 12.7.2017](https://techcrunch.com/2017/07/12/the-orcam-myeye-helps-visually-impaired-people-read-and-identify-things) · שורה 2 · confirmed
+- **c49** הדור הבא של MyEye קטן בהרבה מהקיים משום שהוא פועל בלי המכשיר הנלווה המסורבל.
+  - ציטוט: „Compared to the existing MyEye, it’s much smaller as it works without the cumbersome companion device.“
+  - [TechCrunch, 12.7.2017](https://techcrunch.com/2017/07/12/the-orcam-myeye-helps-visually-impaired-people-read-and-identify-things) · שורה 7 · confirmed
+- **c34** וקסלר הסביר שהמכשיר מתרגם את הקריאה, משימה חזותית מורכבת, לשמיעה.
+  - ציטוט: „translating the reading, a complex visual task, into hearing, which is something we were born with“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 27 · confirmed
+- **c33** יונתן וקסלר, סמנכ"ל המחקר והפיתוח של אורקם, אמר שהמכשיר מעניק לילדים את מיומנות הקריאה ומקריא טקסט מכל משטח בזמן אמת.
+  - ציטוט: „All of a sudden we provide kids with the technical skill of reading – OrCam relays text from any surface in real time“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 25 · confirmed
+- **c59** לפי וקסלר, המצלמה יכולה לשמור תמונות של עד 100 פנים ו-150 עצמים.
+  - ציטוט: „the camera, which can store images of up to 100 faces and 150 objects, from the size of a pack of cards to a cereal box“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 3 · confirmed
+- **c14** לפי שעשוע, למכשיר יש ספרייה של 15 עצמים שהוא יכול לזהות, והיא צפויה לגדול.
+  - ציטוט: „Right now, the device has a library of 15 objects it can recognize, and Shashua said it is expected to grow.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 33 · confirmed
+- **c66** כתב וואלה סיפר שבבדיקה המכשיר זיהה אותו בשמו, הבין איזה שטר הוא מחזיק וקרא קטע מעיתון דיגיטלי.
+  - ציטוט: „בבדיקה שביצעתי, המכשיר זיהה אותי בשמי, הבין איזה שטר אני מחזיק ביד וקרא קטע מעיתון דיגיטלי“
+  - [וואלה פיננסים](https://finance.walla.co.il/item/3126570) · שורה 6 · confirmed
+- **c11** בינואר 2020 חשפה אורקם יכולות בינה מלאכותית חדשות שמאפשרות ל-MyEye לקיים אינטראקציה עם המשתמש באמצעות פקודות קוליות.
+  - ציטוט: „the new and improved MyEye can interact with the user via voice command.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 30 · confirmed
+- **c12** שעשוע סיפר שבקבלת חשבון טלפון הוא לא רוצה שהמכשיר יקריא הכול אלא רק את השורה התחתונה.
+  - ציטוט: „If I’m holding the phone bill in my hand, I’m not interested in the device reading out the entire thing—I want to know the bottom line“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 31 · confirmed
+- **c13** הפונקציות החדשות זמינות כרגע באנגלית בלבד, והחברה מתכננת להוסיף שפות נוספות עד סוף השנה.
+  - ציטוט: „the device’s new functions are only available in English, but the company intends to make it compatible with additional languages by the end of the year.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 32 · confirmed
+- **c79** לפי אתר אורקם, המכשיר זמין ביותר מ-20 שפות.
+  - ציטוט: „Available in more than 20 languages, including English, Spanish, German, French, Portuguese, Russian, Arabic, Mandarin, Japanese, and more.“
+  - [OrCam, דף המוצר](https://orcam.com/en-ca/orcam-myeye) · שורה 20 · confirmed
+- **c80** לפי ג'רוזלם פוסט (2017), המכשיר פועל באנגלית, ספרדית, צרפתית, גרמנית, איטלקית ועברית.
+  - ציטוט: „operate in English, Spanish, French, German, Italian and Hebrew.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 40 · confirmed
+- **c15** לדברי שעשוע, המכשיר אינו דורש חיבור לאינטרנט או מחשוב ענן.
+  - ציטוט: „The device, which increases the independence of vision and hearing impaired individuals, does not require an internet connection or cloud computing, Shashua said.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 35 · confirmed
+- **c67** לפי וואלה, כל הנתונים שהמצלמה קולטת מעובדים במכשיר עצמו ואינם נשלחים לענן החברה.
+  - ציטוט: „כל הנתונים הנקלטים בעדשת המצלמה של ה-MyEye מעובדים במכשיר עצמו (אופליין) ואינם נשלחים לענן החברה“
+  - [וואלה פיננסים](https://finance.walla.co.il/item/3126570) · שורה 8 · confirmed
+- **c56** פול אמר שאורקם שמרה על מכשיר עצמאי שאינו מסתמך על האינטרנט, בגלל חשש לפרטיות של לקויי ראייה.
+  - ציטוט: „it be self-sufficient in the sense that it doesn’t rely on the internet for any of its operations“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 23 · confirmed
+- **c57** תמונות שהמכשיר מצלם אינן נשמרות או נשלחות, פרט למפות ביומטריות של פנים שהמשתמש מבקש ללמד, ואלה נשמרות במכשיר.
+  - ציטוט: „Images it takes are not stored or sent anywhere; the only exception is biometric maps of faces you ask the device to learn, which are stored on the device“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 24 · confirmed
+- **c40** לדברי וקסלר, המכשיר אינו מחובר החוצה ואינו שומר מידע על המסמכים שהמשתמש "קורא".
+  - ציטוט: „Lacking any external connectivity, the device has does not share any information outside, and does not store anything pertaining to the documents“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 45 · confirmed
+- **c24** בכנס של הג'רוזלם פוסט בניו יורק עלה לבמה מנחה רדיו בשם פדרו, שהדגים כיצד המכשיר מקריא לו ספרים.
+  - ציטוט: „Pedro, who went on to demonstrate how the device reads books aloud to him, was wearing the MyEye technology of OrCam“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 30 · confirmed
+- **c25** פדרו סיפר שבעבר חיכה עד שמישהו יפנה זמן להקריא לו את הדואר.
+  - ציטוט: „I used to wait until somebody had the time to read the mail for me.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 29 · confirmed
+- **c26** פדרו אמר שכעת הוא יכול לקרוא את הדואר שלו בפרטיות בביתו.
+  - ציטוט: „Now, in the privacy of my own house, I can read my mail.“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 28 · confirmed
+- **c53** לפי ליאון פול מאורקם, המכשיר מאפשר שוב לשבת בבית ולקרוא ספר או עיתון, למיין דואר, לקרוא תפריט ולהישאר בעבודה.
+  - ציטוט: „It gives them the ability to once again sit at home and read a book or the newspaper, sort their post, read the menu in a restaurant“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 13 · confirmed
+- **c55** קיימת גרסה של המוצר לאנשים עם דיסלקסיה.
+  - ציטוט: „There is a version of the product that can be used by people with dyslexia.“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 19 · confirmed
+- **c32** הכתבה מציינת שילדים דיסלקטים וסטודנטים עשויים לקבל הזדמנות להצטיין בכיתה לצד חבריהם בעזרת המצלמה.
+  - ציטוט: „Dyslexic children and university students once frustrated by printed or digital texts may now have the chance to excel in the classroom alongside their peers“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 22 · confirmed
+- **c65** זיו אבירם אמר שהטכנולוגיה נותנת פתרון לשלוש אוכלוסיות גדולות שמונות יחד יותר ממיליארד אנשים.
+  - ציטוט: „אנחנו נותנים פיתרון לשלוש אוכלוסיות גדולות שהם ביחד יותר ממיליארד אנשים“
+  - [וואלה פיננסים](https://finance.walla.co.il/item/3126570) · שורה 3 · confirmed
+- **c41** בישראל שיתפה אורקם פעולה עם משרד החינוך וביטוח לאומי כדי שיותר אנשים יקבלו גישה למכשירים.
+  - ציטוט: „the company has teamed up with the Education Ministry and Bituach Leumi (the National Insurance Institute of Israel) to help more people gain access to the machines“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 53 · confirmed
+- **c69** בישראל אפשר לקבל מימון מלא או חלקי מגופים כמו משרד הביטחון וביטוח לאומי.
+  - ציטוט: „בישראל קיימת אפשרות לקבל מימון מלא או חלקי מגופים שונים כמו משרד הביטחון, ביטוח לאומי ועוד“
+  - [וואלה פיננסים](https://finance.walla.co.il/item/3126570) · שורה 9 · confirmed
+- **c42** לדברי וקסלר, בארה"ב הושג כיסוי במשרדים של מדינות בודדות, כמו מחלקת השיקום של קליפורניה.
+  - ציטוט: „OrCam has made significant process with offices in individual states, such as the California Department of Rehabilitation's Vocational Rehabilitation Division.“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 54 · confirmed
+- **c43** מחלקות דומות בכ-10 מדינות בארה"ב, וכן משרד ענייני החיילים המשוחררים הפדרלי, מתחילות לספק את מערכות אורקם.
+  - ציטוט: „Similar departments in about 10 states are also beginning to provide OrCam's systems to students and workers in need, as is the US Department of Veterans Affairs on a federal level“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 56 · confirmed
+- **c31** לפי ג'רוזלם פוסט, ה-MyEye עלה 3,500 דולר וה-MyReader, שמקריא בלבד, 2,500 דולר, והם נמכרים במדינות שונות.
+  - ציטוט: „The $3,500 MyEye and the $2,500 MyReader, which has only the reading function, are available for purchase in various countries“
+  - [Jerusalem Post](https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095) · שורה 40 · confirmed
+- **c63** לפי הג'ואיש כרוניקל, MyEye עולה כ-2,400 ליש"ט בבריטניה, שבה כשני מיליון אנשים חיים עם אובדן ראייה.
+  - ציטוט: „MyEye costs around £2,400 in the UK, where two million people are thought to be living with sight loss.“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · שורה 8 · confirmed
+- **c52** לפי אירish טיימס, הדור החדש של המכשיר עולה 3,500 ליש"ט.
+  - ציטוט: „At £3,500 (€3,974) for the new generation of the device“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 11 · confirmed
+- **c37** אורקם הוערכה בכ-600 מיליון דולר לאחר סבב גיוס של 41 מיליון דולר בפברואר.
+  - ציטוט: „Valued at about $600 million after completing a $41 million investment funding round in February“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 32 · confirmed
+- **c36** לפי וקסלר, החברה שואפת להנפקה בעוד כשנתיים.
+  - ציטוט: „the firm is aiming to issue an initial public offering (IPO) in about two years, according to Wexler.“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 31 · confirmed
+- **c51** אורקם זכתה בפרס Last Gadget Standing בתערוכת CES בלאס וגאס.
+  - ציטוט: „The company made a splash at last month's CES exhibition in Las Vegas, where it walked away with the Last Gadget Standing award.“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 11 · confirmed
+- **c45** וקסלר אמר שאורקם מחוללת מהפכה בקהילת לקויי הראייה, כפי שמכשירי שמיעה חוללו מהפכה בקהילת לקויי השמיעה לפני 50 שנה.
+  - ציטוט: „We are essentially revolutionizing the vision impaired community, just like hearing aids revolutionized the hearing impaired community 50 years ago“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 51 · confirmed
+- **c16** OrCam Hear נועד לפתור את "בעיית מסיבת הקוקטייל", שמעסיקה מדענים כבר עשרות שנים.
+  - ציטוט: „OrCam Hear wants to solve a conundrum that has perplexed scientists for decades: the cocktail party problem.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 36 · confirmed
+- **c17** לפי הכתבה, מכשירי שמיעה מגבירים את כל הקולות ללא הבחנה, וכך נוצרת קקופוניה.
+  - ציטוט: „they enhance all the voices indiscriminately, and the effect is sheer cacophony.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 36 · confirmed
+- **c19** המכשיר הקטן תלוי על צוואר המשתמש כמו תליון.
+  - ציטוט: „The small device hangs like a locket around the user’s neck.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 38 · confirmed
+- **c18** שעשוע אמר שהחברה עובדת על שילוב וידאו וגל אקוסטי כבר שנתיים, ושהמוצר ייצא לשוק עד אמצע 2020.
+  - ציטוט: „we've been working on it for two years now, and we've been able to deliver a product that will be released to the market by mid-2020.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 37 · confirmed
+- **c21** המכשיר נבחר ל-Best of Innovation בפרסי החדשנות של CES 2020.
+  - ציטוט: „The device was named Best of Innovation as part of CES 2020 Innovation Awards.“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 39 · confirmed
+- **c22** שעשוע אמר שמחקרים מראים שכ-40% מזמנם של רופאים מושקעים מול המחשב, ושמכשיר שיעזור בכתיבת דוחות יכול לחסוך עד 90% מהזמן.
+  - ציטוט: „research shows that about 40% of physicians’ time is spent in front of the computer“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 45 · confirmed
+- **c48** טק-קראנץ' ציין שהמכשיר עולה 3,500 דולר, מחיר יקר, אך הוא הגיוני כמכשיר עזר רפואי.
+  - ציטוט: „It costs $3,500, which is quite expensive. But it makes sense when you think about it as a medical assistive device“
+  - [TechCrunch, 12.7.2017](https://techcrunch.com/2017/07/12/the-orcam-myeye-helps-visually-impaired-people-read-and-identify-things) · שורה 6 · confirmed
+- **c44** הכתבה מציינת שהמשימה להרחיב כיסוי ארצי בארה"ב מאתגרת יותר בגלל מסגרת הביטוח הפרטי.
+  - ציטוט: „the mission to boost nationwide coverage in the US is slightly more challenging due to the private insurance framework“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · שורה 54 · confirmed
+- **c54** אורקם הפעילה לזמן קצר הערכת גיל בזיהוי פנים, אך ויתרה עליה משום שלא הייתה אמינה מספיק.
+  - ציטוט: „We did have age estimation but it wasn’t quite reliable enough and we said until it was 100 per cent perfect we’re not going there.“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · שורה 17 · confirmed
+- **c20** לפי שעשוע, המכשיר עדיין רחוק מלהיות גמור וקולות עדיין מועברים בעיכוב, אך החומרה עובדת ונותרו רק כוונונים אחרונים.
+  - ציטוט: „The device is far from complete—voice is still transmitted with delays—but the hardware is working and there are only the final tunings left“
+  - [Calcalist/CTech, ינואר 2020](https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html) · שורה 38 · confirmed
+- **c82** איפה: מטה בירושלים, משרדים בניו יורק, טורונטו ולונדון
+  - ציטוט: „Today, OrCam has over 150 employees, is headquartered in Jerusalem, and has offices in New York, Toronto, and London.“
+  - [Times of Israel Blogs: Start-up Nation OrCam](https://blogs.timesofisrael.com/start-up-nation-orcam/) · שורה 7 · confirmed
+- **c83** לאורקם היסטוריה ארוכה של שותפות עם אינטל, שהשקיעה בה.
+  - ציטוט: „Intel Capital has invested $15 million into OrCam“
+  - [ISRAEL21c: Intel Capital invests $15 million into OrCam](https://archive.israel21c.org/intel-capital-invests-15-million-into-orcam-report/) · שורה 4 · confirmed
+- **c84** בדצמבר 2017 הציגה אורקם את הדור השני, MyEye 2.0.
+  - ציטוט: „will launch the next generation OrCam MyEye 2.0 assistive technology device“
+  - [OrCam Technologies press release (PRNewswire, via BioSpace): OrCam to Launch Next Generation of Artificial Vision](https://www.biospace.com/orcam-to-launch-next-generation-of-artificial-vision) · שורה 11 · confirmed
+- **c85** בדצמבר 2017 הציגה אורקם את הדור השני, MyEye 2.0.
+  - ציטוט: „NEW YORK, Dec. 6, 2017 /PRNewswire/“
+  - [OrCam Technologies press release (PRNewswire, via BioSpace): OrCam to Launch Next Generation of Artificial Vision](https://www.biospace.com/orcam-to-launch-next-generation-of-artificial-vision) · שורה 11 · confirmed
+- **c86** מחקר של JAMA Ophthalmology מ-2016 בקרב 12 משתתפים עיוורים מבחינה חוקית הראה שהמכשיר שיפר את יכולתם לבצע משימות המדמות פעולות יומיומיות, כמו קריאת הודעה במכשיר אלקטרוני, כתבה בעיתון או תפריט.
+  - ציטוט: „In a small study that included 12 legally blind participants“
+  - [EurekAlert! (JAMA Network press release, May 5, 2016): portable artificial vision device may be an effective aid for patients with low vision](https://www.eurekalert.org/news-releases/586635) · שורה 1 · confirmed
+- **c87** מחקר של JAMA Ophthalmology מ-2016 בקרב 12 משתתפים עיוורים מבחינה חוקית הראה שהמכשיר שיפר את יכולתם לבצע משימות המדמות פעולות יומיומיות, כמו קריאת הודעה במכשיר אלקטרוני, כתבה בעיתון או תפריט.
+  - ציטוט: „such as reading a message on an electronic device, a newspaper article or a menu“
+  - [EurekAlert! (JAMA Network press release, May 5, 2016): portable artificial vision device may be an effective aid for patients with low vision](https://www.eurekalert.org/news-releases/586635) · שורה 1 · confirmed
+- **c89** אורקם היא סטארט-אפ מירושלים, ויש לה משרדים בניו יורק, בטורונטו ובלונדון.
+  - ציטוט: „Today, OrCam has over 150 employees, is headquartered in Jerusalem, and has offices in New York, Toronto, and London.“
+  - [Times of Israel Blogs: Start-up Nation OrCam](https://blogs.timesofisrael.com/start-up-nation-orcam/) · שורה 7 · confirmed
+- **c90** עובדים בה יותר מ-150 איש.
+  - ציטוט: „Today, OrCam has over 150 employees, is headquartered in Jerusalem, and has offices in New York, Toronto, and London.“
+  - [Times of Israel Blogs: Start-up Nation OrCam](https://blogs.timesofisrael.com/start-up-nation-orcam/) · שורה 7 · confirmed
+- **c91** 15 מיליון דולר עד 2014
+  - ציטוט: „Intel Capital has invested $15 million into OrCam“
+  - [ISRAEL21c: Intel Capital invests $15 million into OrCam](https://archive.israel21c.org/intel-capital-invests-15-million-into-orcam-report/) · שורה 4 · confirmed
+- **c-aud-20261127-1** ב-2024, אחרי שלושה סבבי פיטורים, נותרו בה כמה עשרות עובדים בלבד.
+  - ציטוט: „the company is set to only have several dozen employees remaining“
+  - [Calcalist/CTech, OrCam closing vision activity, 28.07.2024](https://www.calcalistech.com/ctechnews/article/hy0rv6qya) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** אורקם היא חברה מירושלים, וביולי 2024 הודיעה שתפסיק לפתח את מוצר הדגל שלה לסיוע בראייה.
+  - ציטוט: „is to halt development of its flagship product for visual aid“
+  - [Globes, OrCam to halt developing visual aid devices, 28.07.2024](https://en.globes.co.il/en/article-orcam-to-halt-developing-visual-aid-devices-1001485309) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי הג'ואיש כרוניקל, עד 2017 נמכרו כמה אלפי מכשירים ב-12 מדינות.
+  - ציטוט: „Mobileye was sold for $15 billion earlier this year“
+  - [The Jewish Chronicle](https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** אייריש טיימס: ב-2015
+  - ציטוט: „The original OrCam MyEye device launched in 2015“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ISRAEL21c: במרץ 2014 המכשיר כבר נמכר בשוק
+  - ציטוט: „is already on the market“
+  - [ISRAEL21c: Intel Capital invests $15 million into OrCam](https://archive.israel21c.org/intel-capital-invests-15-million-into-orcam-report/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ג'רוזלם ריפורט: הפצה בכמויות מוגבלות מאוקטובר 2013, והתרחבות בארה"ב ב-2015
+  - ציטוט: „began distributing its devices in limited quantities in October 2013“
+  - [Jerusalem Report / Jerusalem Post](https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** ISRAEL21c, לפי דיווח של GigaOm: 15 מיליון דולר, במרץ 2014
+  - ציטוט: „Intel Capital has invested $15 million into OrCam“
+  - [ISRAEL21c: Intel Capital invests $15 million into OrCam](https://archive.israel21c.org/intel-capital-invests-15-million-into-orcam-report/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** אינטל רכשה את מובילאיי בעסקה של 15.3 מיליארד דולר.
+  - ציטוט: „It was bought by Intel last year in a $15.3 billion deal“
+  - [Irish Times](https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Jerusalem Post · press · https://jpost.com/business-and-innovation/tech/myeye-assistance-technology-gives-hope-to-seeing-impaired-490095
+- **src2** Calcalist/CTech, ינואר 2020 · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3777402,00.html
+- **src3** Irish Times · press · https://www.irishtimes.com/business/innovation/myeye-a-glimpse-of-the-future-for-visually-impaired-1.3380963
+- **src4** Jerusalem Report / Jerusalem Post · press · https://m.jpost.com/jerusalem-report/sight-for-sore-eyes-497677
+- **src5** The Jewish Chronicle · press · https://www.thejc.com/life/eye-opening-way-to-regain-sight-by-israeli-scientists-dhdwxavc
+- **src6** וואלה פיננסים · press · https://finance.walla.co.il/item/3126570
+- **src8** TechCrunch, 12.7.2017 · press · https://techcrunch.com/2017/07/12/the-orcam-myeye-helps-visually-impaired-people-read-and-identify-things
+- **src9** OrCam, דף המוצר · organisation · https://orcam.com/en-ca/orcam-myeye
+- **src10** Times of Israel Blogs: Start-up Nation OrCam · press · https://blogs.timesofisrael.com/start-up-nation-orcam/
+- **src11** ISRAEL21c: Intel Capital invests $15 million into OrCam · press · https://archive.israel21c.org/intel-capital-invests-15-million-into-orcam-report/
+- **src12** OrCam Technologies press release (PRNewswire, via BioSpace): OrCam to Launch Next Generation of Artificial Vision · press · https://www.biospace.com/orcam-to-launch-next-generation-of-artificial-vision
+- **src13** EurekAlert! (JAMA Network press release, May 5, 2016): portable artificial vision device may be an effective aid for patients with low vision · press · https://www.eurekalert.org/news-releases/586635
+- **src9001** Calcalist/CTech, OrCam closing vision activity, 28.07.2024 · press · https://www.calcalistech.com/ctechnews/article/hy0rv6qya
+- **src9002** Globes, OrCam to halt developing visual aid devices, 28.07.2024 · press · https://en.globes.co.il/en/article-orcam-to-halt-developing-visual-aid-devices-1001485309
+
+## תמונות (7)
+
+- **m1** מכשיר OrCam MyEye 2.0, מצלמה קטנה שמוצמדת למסגרת משקפיים, מונח על ספר פתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:OrCam155.jpg · Wikimedia Commons · קרדיט: Ylip · רישיון: CC BY-SA 4.0
+- **m2** הדור הראשון של OrCam MyEye: מצלמה על מסגרת משקפיים, מחוברת בכבל ליחידת בסיס מלבנית, על ספר פתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:OrCam90.jpg · Wikimedia Commons · קרדיט: Ylip · רישיון: CC BY-SA 4.0
+- **m3** פרופ' אמנון שעשוע יושב במשרדו ומחייך למצלמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amnon_Shashua.jpg · Wikimedia Commons · קרדיט: Arielinson · רישיון: CC BY-SA 4.0
+- **m4** כרטיס ברכה באנגלית עם הכיתוב "Welcome to OrCam MyMe", חתום בשם פרופ' אמנון שעשוע, יו"ר וסמנכ"ל טכנולוגיות של OrCam.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hardware_IMG_20190718_115652680_%2848471648011%29.jpg · Wikimedia Commons · קרדיט: Thomas Amberg · רישיון: CC BY-SA 2.0
+- **m12** מצלמת מובילאיי תלויה בשמשה הקדמית של מכונית
+  - מקור: https://commons.wikimedia.org/wiki/File:MobileyeCamera.jpg · Wikimedia Commons · קרדיט: Ranbar · רישיון: CC BY-SA 4.0
+- **m17** מכונית אאודי לבנה עם מצלמות מחוברות נוסעת בכביש מהיר ליד קירות תמך
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824479037003%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m27** זיו אבירם, מייסד ומנכ"ל, יושב על כיסא בצילום דיוקן רשמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Ohad_Romano_-_Ziv_Aviram_official.jpg · Wikimedia Commons · קרדיט: אוהד רומנו · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m5** אמנון שעשוע מציג את OrCam בכנס TED@NYC באוקטובר 2013. · https://www.youtube.com/watch?v=_3XVsCsscyw · Amnon Shashua
+- **m6** שעשוע מרצה על OrCam בכנס FTF של Freescale ב-2014. · https://www.youtube.com/watch?v=ARu4PmzBp2w · Amnon Shashua
+- **m7** סרט של החברה על עצמה: איאן וייט, מדריך ומשתמש של OrCam, מדגים את MyEye. · https://www.youtube.com/watch?v=dLiJxLKhghA · OrCam
+- **m8** סרט של החברה על עצמה: OrCam MyEye כפי שהוצג בתקשורת, כ"משנה משחק" לעיוורים וללקויי ראייה. · https://www.youtube.com/watch?v=x8AAMqOYiRk · OrCam
+- **m9** תוכן ממומן של OrCam בתוכנית של ד"ר פיל: ביילי, שאיבדה את ראייתה בגיל 12, מספרת איך MyEye עוזר לה. · https://www.youtube.com/watch?v=c-PPJ5ZMLr0 · Dr. Phil Classic
+
+## מחלוקות (3)
+
+- כמה השקיעה אינטל באורקם?
+  - ג'רוזלם ריפורט: 6 מיליון דולר, במרץ 2014 ‹c38›
+  - ISRAEL21c, לפי דיווח של GigaOm: 15 מיליון דולר, במרץ 2014 ‹c91, c-aud-20261127-7›
+- מה מחיר המכשיר בבריטניה?
+  - אייריש טיימס: 3,500 ליש"ט לדור החדש ‹c52›
+  - הג'ואיש כרוניקל: כ-2,400 ליש"ט ‹c63›
+- מתי הושק ה-MyEye המקורי?
+  - אייריש טיימס: ב-2015 ‹c-aud-20261127-4›
+  - ISRAEL21c: במרץ 2014 המכשיר כבר נמכר בשוק ‹c-aud-20261127-5›
+  - ג'רוזלם ריפורט: הפצה בכמויות מוגבלות מאוקטובר 2013, והתרחבות בארה"ב ב-2015 ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://campaign.huji.ac.il/node/3087067
+- מחלוקת שנרשמה במחקר: תאריך ההשקה: ויקיפדיה כותבת שהמכשיר הושק ב-2013 ונמכר מסחרית ב-2015, והאירי טיימס כותב שהוא הושק ב-2015.
+- מחלוקת שנרשמה במחקר: מחיר: הסקירות מציגות מחירים בין 2,500 ל-4,500 דולר, לפי הדגם והשנה.
+- מחלוקת שנרשמה במחקר: מחקר JAMA Ophthalmology 2016 היה ניסוי קטן של 12 משתתפים, ומחברי המחקר כתבו שנדרשת הערכה נוספת. התוצאות במחקר הגדול יותר (100 משתתפים) היו שונות בין משתמשים.
+- מחלוקת שנרשמה במחקר: המכשיר מוגבל בקריאת כתב יד ובקריאת גופנים חריגים.
+- מחלוקת שנרשמה במחקר: מחיר הרכישה של Mobileye בידי אינטל מופיע בכמה גרסאות במקורות שונים.

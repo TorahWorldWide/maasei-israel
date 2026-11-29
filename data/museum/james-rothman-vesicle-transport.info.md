@@ -1,0 +1,386 @@
+# דף מידע: ג׳יימס רותמן שחזר במבחנה את מערכת ההובלה של התא, גילה את SNARE וזכה בנובל
+
+`james-rothman-vesicle-transport` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (87)
+
+- **c58** ג׳יימס רותמן נולד ב-1950 בהייברהיל, מסצ׳וסטס, ארה״ב.
+  - ציטוט: „James E. Rothman was born 1950 in Haverhill, Massachusetts, USA.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 22 · confirmed
+- **c59** רותמן הוא ביוכימאי ובביולוג תאי אמריקאי.
+  - ציטוט: „James E. Rothman (born November 3, 1950, Haverhill, Massachusetts, U.S.) is an American biochemist and cell biologist“
+  - [Encyclopaedia Britannica, James E. Rothman](https://www.britannica.com/biography/James-E-Rothman) · שורה 15 · confirmed
+- **c16** רותמן, כראש קבוצה צעיר בסטנפורד, פיתח מבחנה חוץ-גופית לשחזור הובלת שלפוחיות בתוך התא.
+  - ציטוט: „James E. Rothman embarked upon a novel approach as a young group leader at Stanford University where he developed an in vitro reconstitution assay to dissect events involved in intracellular vesicle transport.“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c17** לפי סקירה ב-Science News, רותמן פתח תאי שחלה של אוגר ושחזר את הובלת השלפוחיות בתוך מבחנה.
+  - ציטוט: „He took a biochemical approach to the problem, breaking open hamster ovary cells and reconstructing vesicle transport in a test tube.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 21 · confirmed
+- **c18** החלבון הראשון שרותמן טיהר היה NSF.
+  - ציטוט: „The first protein to be purified was the N- ethylmaleimide-sensitive factor (NSF)“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c19** החלבון הבא בתור היה SNAP.
+  - ציטוט: „and the next one in line was SNAP (soluble NSF- attachment protein)“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c21** רותמן השתמש ב-NSF וב-SNAP כפיתיון, פנה לרקמת מוח וטיהר ממנה חלבונים שקרא להם SNAREs.
+  - ציטוט: „Using the NSF and SNAP proteins as bait, Rothman next turned to brain tissue, from which he purified proteins that he later named SNAREs“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 6 · confirmed
+- **c24** לפי הודעת נובל, חלבונים על השלפוחית ועל קרום היעד נקשרים זה לזה כמו שני צדי רוכסן.
+  - ציטוט: „In the fusion process, proteins on the vesicles and target membranes bind to each other like the two sides of a zipper.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 16 · confirmed
+- **c1** פרס נובל 2013 ברפואה או בפיזיולוגיה הוענק ״על גילוייהם של מנגנונים המסדירים את תנועת שלפוחיות, מערכת הובלה מרכזית בתאים שלנו״.
+  - ציטוט: „for their discoveries of machinery regulating vesicle traffic, a major transport system in our cells“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 6 · confirmed
+- **c2** הפרס הוענק במשותף לג׳יימס רותמן, רנדי שקמן ותומאס סודהוף.
+  - ציטוט: „James E. Rothman, Randy W. Schekman and Thomas C. Südhof“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 5 · confirmed
+- **c32** רותמן כתב ברשימה אוטוביוגרפית שלעולם לא ישכח את הרגע ב-1979 שבו הצליחו לראשונה לשחזר הובלה במערכת חוץ-תאית.
+  - ציטוט: „I will never forget the singular moment in 1979 when we first succeeded in reproducing transport in a cell-free test tube system“
+  - [King Faisal Prize, Professor James E. Rothman](https://kingfaisalprize.org/professor-james-e-rothman/) · שורה 3 · confirmed
+- **c81** לפי פרופיל ייל, רותמן שחזר חוץ-תאית ניצנוץ והתמזגות שלפוחיות ב-1984 וגילה את קומפלקס חלבוני ה-SNARE ב-1993.
+  - ציטוט: „Rothman reconstituted vesicle budding and fusion in a cell-free system (1984) and discovered the complex of SNARE proteins (1993)“
+  - [Yale School of Medicine, פרופיל James E. Rothman](https://medicine.yale.edu/seiche/profile/james-rothman/) · שורה 6 · confirmed
+- **c67** ב-2008 הצטרף רותמן לסגל ייל בניו הייבן, קונטיקט.
+  - ציטוט: „In 2008, he joined the faculty of Yale University in New Haven, Connecticut, USA“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 22 · confirmed
+- **c71** רותמן סיפר שמגיל צעיר רצה להיות מדען, בעיקר פיזיקאי.
+  - ציטוט: „From the earliest time I can remember I wanted to be a scientist, especially a physicist.“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 3 · confirmed
+- **c72** רותמן סיפר שאביו מרטין היה רופא עירוני בעל נטייה אינטלקטואלית.
+  - ציטוט: „My father Martin was an intellectually oriented small-town physician“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 5 · confirmed
+- **c70** רותמן סיים תואר ראשון בפיזיקה ביל ב-1971 בהצטיינות יתרה.
+  - ציטוט: „graduating summa cum laude in 1971 with a B.A. in Physics“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 52 · confirmed
+- **c61** רותמן קיבל דוקטורט מבית הספר לרפואה של הרווארד ב-1976, היה פוסט-דוקטורנט ב-MIT ועבר ב-1978 לסטנפורד.
+  - ציטוט: „He received his PhD from Harvard Medical School in 1976, was a postdoctoral fellow at Massachusetts Institute of Technology, and moved in 1978 to Stanford University“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 22 · confirmed
+- **c73** רותמן סיפר שכסטודנט שנה ראשונה ברפואה למד לראשונה על מסלול ההפרשה.
+  - ציטוט: „it was as a first year medical student in histology that I first learned about the secretory pathway“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 24 · confirmed
+- **c74** רותמן סיפר ששאל כיצד תאים יוצרים שלפוחיות, כיצד כל שלפוחית יודעת לאן ללכת וכיצד היא מתמזגת.
+  - ציטוט: „How could cells make vesicles from membranes? How could each vesicle know where to go? How could it fuse?“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 24 · confirmed
+- **c4** לפי הודעת נובל, כל תא הוא מפעל שמייצר ומייצא מולקולות.
+  - ציטוט: „Each cell is a factory that produces and exports molecules.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 8 · confirmed
+- **c6** הוועדה כתבה שהמנגנון המדויק שבו השלפוחיות מוצאות את יעדן ומתמזגות עם אברונים או עם קרום התא נשאר בגדר תעלומה.
+  - ציטוט: „the precise mechanism by which these vesicles found their correct destination and how they fused with organelles or the plasma membrane to deliver the cargo remained mysterious“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 2 · confirmed
+- **c5** לפי Science News, לפני שלושת הזוכים איש לא ידע כיצד תאים מעבירים חבילות חומר ליעדן.
+  - ציטוט: „Before the three new Nobel laureates started their work, no one knew how cells move packets of material to their intended locations.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 17 · confirmed
+- **c47** לפי הודעת נובל, בלי הארגון המדויק הזה התא היה נופל לכאוס.
+  - ציטוט: „Without this wonderfully precise organization, the cell would lapse into chaos.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 21 · confirmed
+- **c28** רותמן סיפר ששאל את ארתור קורנברג, בתחילת דרכו כחבר סגל זוטר בסטנפורד, מדוע בחר בבעיית סינתזת ה-DNA.
+  - ציטוט: „As a new junior faculty member at Stanford, I asked Arthur Kornberg why he chose to understand DNA synthesis in the early 1950s.“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 41 · confirmed
+- **c62** לפי הביוגרפיה של נובל, רותמן הצטרף למחלקה לביוכימיה בסטנפורד ב-1978 כפרופסור חבר זוטר.
+  - ציטוט: „In 1978 he joined the Department of Biochemistry at Stanford University as an assistant professor“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 52 · confirmed
+- **c63** לפי אתר פרס המלך פייסל, רותמן החל את הקריירה האקדמית שלו בסטנפורד ב-1976 והגיע לפרופסור מן המניין תוך שש שנים.
+  - ציטוט: „He started his academic and research career at Stanford University in 1976, and rose to full professorship in Biochemistry within 6 years.“
+  - [King Faisal Prize, Professor James E. Rothman](https://kingfaisalprize.org/professor-james-e-rothman/) · שורה 4 · confirmed
+- **c27** שקמן ורותמן שניהם נוצרו בהשראת ארתור קורנברג.
+  - ציטוט: „Both Schekman and Rothman were inspired by Arthur Kornberg“
+  - [סקירה מדעית ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104) · שורה 8 · confirmed
+- **c80** לפי אתר פרס המלך פייסל, רותמן הראה שהובלת שלפוחיות בתוך הגולג׳י ניתנת לשחזור מקרומי גולג׳י מבודדים, ציטוזול ו-ATP.
+  - ציטוט: „vesicular transport within the Golgi apparatus could be reproduced accurately from isolated Golgi membranes, cytosol and ATP“
+  - [King Faisal Prize, Professor James E. Rothman](https://kingfaisalprize.org/professor-james-e-rothman/) · שורה 5 · confirmed
+- **c29** רותמן סיפר שכשפרסם עם אריק פריס הובלה חוץ-תאית היה להם קושי חוזר על התוצאות המדויקות ונוח היה להתייאש.
+  - ציטוט: „we had great difficulty repeating our exact results, and it would have been easy to be discouraged“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 43 · confirmed
+- **c30** רותמן סיפר שבפתרון הקושי הם גילו ששחזרו הובלת שלפוחיות בתוך הגולג׳י, תהליך שלא היה ידוע קודם.
+  - ציטוט: „we had reconstituted intra-Golgi vesicular transport, a process not previously known to exist“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 43 · confirmed
+- **c31** רותמן סיפר שבאותו חודש ב-1984 התפרסמו ב-Cell שלושה מאמרים מכריעים על הובלה חוץ-תאית בין ערימות הגולג׳י.
+  - ציטוט: „the same month that our three pivotal papers appeared in Cell describing cell-free transport between Golgi stacks“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 6 · confirmed
+- **c20** רותמן גילה שהכימיקל N-אתילמלאימיד משבש את תהליך ההובלה.
+  - ציטוט: „Rothman discovered that the chemical N-ethylmaleimide poisons the transport process.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 23 · confirmed
+- **c79** לפי בריטניקה, בסוף שנות ה-80 ובתחילת ה-90 זיהו רותמן ועמיתיו את NSF ואת משפחת חלבוני SNAP.
+  - ציטוט: „In the late 1980s and early 1990s, Rothman and colleagues identified a set of molecules, a protein called NSF and a family of proteins known as SNAP“
+  - [Encyclopaedia Britannica, James E. Rothman](https://www.britannica.com/biography/James-E-Rothman) · שורה 17 · confirmed
+- **c78** לפי אתר פרס קאבלי, רותמן ביצע ב-1993 את הניסוי המרכזי שקישר את עבודתו לזו של סודהוף ושלר.
+  - ציטוט: „Rothman performed the key experiment that has forever linked his work to that of Thomas Südhof and Richard Scheller“
+  - [Kavli Prize, James E. Rothman](https://kavliprize.org/bio/james-e-rothman) · שורה 9 · confirmed
+- **c22** רותמן הציע את השערת ה-SNARE.
+  - ציטוט: „This prompted Rothman to propose a hypothesis – the SNARE hypothesis“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 6 · confirmed
+- **c23** רותמן הראה שמערכת ה-SNARE ספציפית ביותר: t-SNARE מסוים מגיב רק עם אחד או מעטים מבין ה-v-SNAREs האפשריים.
+  - ציטוט: „He provided evidence that the system has a high degree of specificity, such that a particular t- SNARE only interacted with one or a few of the large number of potential v-SNAREs“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 6 · confirmed
+- **c37** רותמן כתב שבלי פליקס וילנד ספק אם היו מתגלים NSF, SNAP, SNAREs או coatomer.
+  - ציטוט: „Without Felix, I doubt there would have been NSF, SNAP, SNAREs or coatomer“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 35 · confirmed
+- **c8** שקמן התרשם מארגון מערכת ההובלה של התא ובשנות ה-70 החליט לחקור את בסיסה הגנטי באמצעות שמרים כמערכת מודל.
+  - ציטוט: „Randy Schekman was fascinated by how the cell organizes its transport system and in the 1970s decided to study its genetic basis by using yeast as a model system.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 14 · confirmed
+- **c13** לפי Science News, ב-1976 החל שקמן לחפש בשמרים את מולקולות ההובלה.
+  - ציטוט: „In 1976, Schekman began a search for the transport molecules in yeast.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 20 · confirmed
+- **c14** לפי מאמר ב-JCB, באותה תקופה מעטים חשבו ששמרים מסוגלים להפריש או שלפעילותם יש קשר למנגנונים בתאי בעלי חיים.
+  - ציטוט: „At the time, few thought that yeast cells were capable of higher-order processes such as secretion or that their activities had anything to do with mechanisms in animal cells.“
+  - [מאמר ב-PMC על פרס נובל 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937) · שורה 21 · confirmed
+- **c10** שקמן השתמש בשמרים ולא בביוכימיה, כי חשב שחלק מהמוטציות עלולות להיות קטלניות, ולכן השתמש במוטנטים רגישי טמפרטורה.
+  - ציטוט: „He reasoned that some of the mutations may be lethal, and to bypass the lethality problem, he used temperature-sensitive mutants“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c9** בתאי שמרים עם מנגנון הובלה פגום, שלפוחיות נערמו בחלקים מסוימים של התא.
+  - ציטוט: „Vesicles piled up in certain parts of the cell.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 14 · confirmed
+- **c11** בגרסה הראשונית של הסינון הגנטי זיהה שקמן שני גנים, sec1 ו-sec2, ולאחר שיפור הסינון זוהו 23 גנים נוספים.
+  - ציטוט: „In an initial version of the screen, Schekman identified two genes, sec1 and sec2, but when refined, the screen led to a further identification of 23 genes“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c12** 23 הגנים חולקו לשלוש קבוצות שונות.
+  - ציטוט: „Importantly the 23 genes could be assigned to three different classes“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 4 · confirmed
+- **c15** לפי סקירה ב-PMC, הגישה הגנטית של שקמן אפשרה לזהות יותר מ-50 חלבונים המעורבים בהובלה בשלבים שונים של מסלול ההפרשה.
+  - ציטוט: „Over the years, this approach allowed the identification of more than 50 proteins involved in transport at different stages of the secretory pathway.“
+  - [סקירה מדעית ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104) · שורה 8 · confirmed
+- **c25** שקמן ורותמן התכנסו לאותה תגלית: מוטנט השמרים sec18 תאם ל-NSF, מה שהצביע על מקור אבולוציוני עתיק של המנגנון.
+  - ציטוט: „the discovery that one of the yeast mutants, sec18, corresponded to NSF (13, 14), which also revealed that the vesicle fusion machinery was evolutionarily ancient.“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 6 · confirmed
+- **c26** לפי סקירה ב-PMC, ההתכנסות בין הגישה הגנטית לביוכימית הוכיחה את חוסנן של שתי הגישות.
+  - ציטוט: „This convergence demonstrated the robustness of the genetic and biochemical approaches“
+  - [סקירה מדעית ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104) · שורה 8 · confirmed
+- **c46** הובלת שלפוחיות והתמזגותן פועלות באותם עקרונות כלליים באורגניזמים שונים כמו שמרים ואדם.
+  - ציטוט: „Vesicle transport and fusion operate, with the same general principles, in organisms as different as yeast and man.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 21 · confirmed
+- **c38** סודהוף זיהה מנגנון מולקולרי שמגיב לכניסת יוני סידן ומביא חלבונים סמוכים לקשור שלפוחיות לקרום החיצוני של תא העצב.
+  - ציטוט: „He identified molecular machinery that responds to an influx of calcium ions and directs neighbour proteins rapidly to bind vesicles to the outer membrane of the nerve cell.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 19 · confirmed
+- **c39** סודהוף הבהיר כיצד סידן מסדיר שחרור מוליכים עצביים וגילה שהחלבונים complexin ו-synaptotagmin קריטיים להתמזגות שלפוחיות המתווכת סידן.
+  - ציטוט: „Südhof elucidated how calcium regulates neurotransmitter release in neurons and discovered that complexin and synaptotagmin are two critical proteins in calcium-mediated vesicle fusion“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 6 · confirmed
+- **c50** לפי Science News, החוקרים עבדו באופן עצמאי ותיארו רכיבים של המנגנון שמניע מטען בתאים.
+  - ציטוט: „Working independently, the researchers described components of the machinery that moves cargo around cells and gives the signal to dispatch it to its destination.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 14 · confirmed
+- **c41** לפי הודעת נובל, הפרעות במערכת תורמות למחלות נוירולוגיות, לסוכרת ולהפרעות חיסוניות.
+  - ציטוט: „Disturbances in this system have deleterious effects and contribute to conditions such as neurological diseases, diabetes, and immunological disorders.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 10 · confirmed
+- **c82** לפי פרופיל ייל, פגיעה בתהליך ההתמזגות יכולה לגרום למחלות מטבוליות, נוירופסיכיאטריות ואחרות.
+  - ציטוט: „pathology in this process can cause metabolic, neuropsychiatric and other diseases“
+  - [Yale School of Medicine, פרופיל James E. Rothman](https://medicine.yale.edu/seiche/profile/james-rothman/) · שורה 6 · confirmed
+- **c40** סודהוף הראה שמחיקת Munc18-1 בעכברים גורמת לאובדן מלא של הפרשת מוליכים עצביים משלפוחיות סינפטיות.
+  - ציטוט: „Südhof showed that deletion of Munc18-1 in mice leads to a complete loss of neurotransmitter secretion from synaptic vesicles“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 8 · confirmed
+- **c42** לפי הוועדה, בצורות מסוימות של אפילפסיה תוארו מוטציות בגן המקודד ל-MUNC-18-1.
+  - ציטוט: „in certain forms of epilepsy, mutations in the gene encoding MUNC-18-1 have been described“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 8 · confirmed
+- **c45** לפי הוועדה, בסוכרת מסוג 2 יש פגמים בהפרשת אינסולין מתאי בטא של הלבלב.
+  - ציטוט: „type 2 diabetes are characterized by defects in both insulin secretion from pancreatic beta-cells“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 8 · confirmed
+- **c43** לפי הוועדה, בחולי FHL תאי הורג טבעיים אינם מוסדרים כראוי, מה שמוביל לדלקת יתר שעלולה להיות קטלנית.
+  - ציטוט: „In FHL patients, natural killer cells fail to regulate properly when encountering target cells, leading to hyperinflammation, which can be lethal.“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 8 · confirmed
+- **c44** לפי הוועדה, בוטוליזם נגרם מהחיידק Clostridium botulinum והוא מחלה משתקת.
+  - ציטוט: „Botulism, caused by the anaerobic bacterium Clostridium botulinum, is a paralytic disease“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · שורה 8 · confirmed
+- **c3** ב-7 באוקטובר 2013 התעוררו אנשי התחום לבשורה שרותמן, שקמן וסודהוף זכו בפרס.
+  - ציטוט: „The morning of October 7th, 2013, we woke up to the exciting news that James Rothman, Randy Schekman and Thomas Südhof had been awarded“
+  - [סקירה מדעית ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104) · שורה 5 · confirmed
+- **c48** פרס נובל ברפואה מוענק על ידי אסיפת נובל של מכון קרולינסקה, המורכבת מ-50 פרופסורים.
+  - ציטוט: „The Nobel Assembly, consisting of 50 professors at Karolinska Institutet, awards the Nobel Prize in Physiology or Medicine.“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 34 · confirmed
+- **c49** לפי Science News, שקמן משויך לברקלי, רותמן לבית הספר לרפואה של ייל וסודהוף לסטנפורד.
+  - ציטוט: „The Nobel committee selected Randy Schekman of the University of California, Berkeley, James Rothman of the Yale School of Medicine, and Thomas Südhof of Stanford University to share the award.“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 10 · confirmed
+- **c51** לפי מדען שצוטט ב-Science News, הזוכים זיהו את מולקולות ה״מוקדן״ שמכוונות את התנועה.
+  - ציטוט: „the new Nobel laureates identified the dispatcher molecules that direct that traffic“
+  - [Science News, "Medicine Nobel goes to cellular transport research", 2013](https://www.sciencenews.org/?p=14889) · שורה 19 · confirmed
+- **c53** לפי מאמר ב-JCB, הדינמיקה המדעית שרותמן ושקמן יצרו נתנה לתחום מיקוד והתרגשות.
+  - ציטוט: „Particularly in the case of Rothman and Schekman, the scientific dynamic they helped to generate gave the field focus and excitement, from which came great things.“
+  - [מאמר ב-PMC על פרס נובל 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937) · שורה 11 · confirmed
+- **c56** לפי בריטניקה, רותמן זכה בפרס גרדנר הבינלאומי ב-1996 ובפרס לאסקר ב-2002, שניהם יחד עם שקמן.
+  - ציטוט: „the 1996 Gairdner Foundation International Award (with Schekman), the 2002 Albert Lasker Basic Medical Research Award (with Schekman)“
+  - [Encyclopaedia Britannica, James E. Rothman](https://www.britannica.com/biography/James-E-Rothman) · שורה 18 · confirmed
+- **c55** לפי אתר פרס קאבלי, רותמן קיבל את פרס קאבלי למדעי המוח ב-2010 ובהמשך את פרס נובל ב-2013.
+  - ציטוט: „After receiving the 2010 Kavli Prize in Neuroscience for discovering the molecular basis of neurotransmitter release, he received the 2013 Nobel Prize in Physiology or Medicine“
+  - [Kavli Prize, James E. Rothman](https://kavliprize.org/bio/james-e-rothman) · שורה 11 · confirmed
+- **c57** רותמן נבחר לחבר זר ב-Royal Society של לונדון ב-2019.
+  - ציטוט: „was elected Foreign Member of the Royal Society of London (2019)“
+  - [Yale School of Medicine, פרופיל James E. Rothman](https://medicine.yale.edu/seiche/profile/james-rothman/) · שורה 9 · confirmed
+- **c64** רותמן עבר ב-1988 לפרינסטון, למחלקה לביולוגיה מולקולרית.
+  - ציטוט: „Rothman moved in 1988 to Princeton University in the Department of Molecular Biology“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 52 · confirmed
+- **c65** לפי הביוגרפיה של נובל, ב-2004 הצטרף רותמן לקולג׳ לרופאים ולמנתחים של קולומביה.
+  - ציטוט: „In 2004, Rothman joined the Columbia University College of Physicians and Surgeons as a professor in the Department of Physiology and Cellular Biophysics“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 52 · confirmed
+- **c68** לפי הודעת נובל, רותמן הוא פרופסור ויושב ראש המחלקה לביולוגיה של התא בייל.
+  - ציטוט: „where he is currently Professor and Chairman in the Department of Cell Biology“
+  - [Nobel Prize, הודעה לעיתונות, 7.10.2013](https://www.nobelprize.org/prizes/medicine/2013/press-release/) · שורה 22 · confirmed
+- **c69** לפי אתר פרס קאבלי, רותמן הוא פרופסור ויושב ראש המחלקה לכימיה בייל.
+  - ציטוט: „James E. Rothman is Professor and Chairman in the Department of Chemistry at Yale University.“
+  - [Kavli Prize, James E. Rothman](https://kavliprize.org/bio/james-e-rothman) · שורה 6 · confirmed
+- **c75** רותמן נשוי ויש לו בת ובן.
+  - ציטוט: „James Rothman is married with one daughter and one son.“
+  - [Nobel Prize, James E. Rothman – Facts](https://www.nobelprize.org/prizes/medicine/2013/rothman/facts/) · שורה 8 · confirmed
+- **c36** רותמן כתב שרעייתו ג׳ויס הירש הייתה מבקרת ותומכת בשנים הראשונות שבהן עבודתו לא התקבלה כפי שהיא מתקבלת היום.
+  - ציטוט: „has been my critic and supporter through the many early years when my work was not accepted as it is now“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 37 · confirmed
+- **c76** רותמן צולם עם ילדיו באולם הקונצרטים בשטוקהולם מיד אחרי טקס פרס נובל ב-10 בדצמבר 2013.
+  - ציטוט: „on the stage in the Concert Hall in Stockholm, immediately after the conclusion of the Nobel Prize Ceremony, December 10, 2013“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 50 · confirmed
+- **c77** רותמן נפגש עם הנשיא אובמה במפגש של זוכי נובל אמריקאים ובני זוגם ב-2013.
+  - ציטוט: „just after the meeting of the American Nobel Laureates and spouses with President Obama“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 36 · confirmed
+- **c35** רותמן כתב שהשערה שפיתח עם גרהאם וורן בסטנפורד התבררה כנועזת אך בסופו של דבר שגויה.
+  - ציטוט: „on what turned out to be a bold but ultimately ill-conceived hypothesis that we had convinced ourselves was the key to the sorting problem“
+  - [Nobel Prize, James E. Rothman – Biographical](https://nobelprize.org/prizes/medicine/2013/rothman/biographical) · שורה 33 · confirmed
+- **c33** לפי מאמר ב-JCB, פרשנויות מסוימות של רותמן היו שנויות במחלוקת, אך לא הייתה מחלוקת על חשיבות הרכיבים שזוהו.
+  - ציטוט: „but there was absolutely no controversy regarding the importance of the various components he and his team identified“
+  - [מאמר ב-PMC על פרס נובל 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937) · שורה 20 · confirmed
+- **c34** לפי המאמר ב-JCB, העיקרון הבסיסי שמנגנון ההובלה אוניברסלי לא נחלש למרות המחלוקות לאורך השנים.
+  - ציטוט: „Through whatever controversies bubbled up over the years, this basic fact remained unchallenged.“
+  - [מאמר ב-PMC על פרס נובל 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937) · שורה 21 · confirmed
+- **c52** לפי מאמר ב-JCB, בפרס יכלו להיכלל גם אחרים, למשל שלר וניוויק, אך רק שלושה מותרים והשלושה שנבחרו ראויים בהחלט.
+  - ציטוט: „It is certainly the case that others, for example Scheller and Novick mentioned here, might just as easily have been included in this award.“
+  - [מאמר ב-PMC על פרס נובל 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937) · שורה 23 · confirmed
+- **c54** לפי סקירה ב-PMC, יש הטוענים שחקר ההובלה התוך-תאית הוא תחום בשל, אך הכותב סבור שהוא רחוק מלדעוך.
+  - ציטוט: „my opinion is that the field of intracellular traffic research is far from waning or démodé“
+  - [סקירה מדעית ב-PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104) · שורה 11 · confirmed
+- **c84** לפי אתר בית הספר לרפואה של ייל, רותמן כיהן כיושב ראש המחלקה לביולוגיה של התא (2008–2023).
+  - ציטוט: „the former Chair of the Department of Cell Biology (2008-2023)“
+  - [Yale School of Medicine, James E Rothman profile](https://medicine.yale.edu/cellbio/profile/james-rothman/) · שורה 5 · confirmed
+- **c85** אביו, מרטין רותמן, היה רופא ילדים, ורותמן תיאר אותו כרופא של עיירה קטנה בעל נטייה אינטלקטואלית.
+  - ציטוט: „My father Martin was an intellectually oriented small-town physician“
+  - [Kavli Prize: James Rothman autobiography](https://www.kavliprize.org/james-rothman-autobiography) · שורה 7 · confirmed
+- **c86** אביו, מרטין רותמן, היה רופא ילדים, ורותמן תיאר אותו כרופא של עיירה קטנה בעל נטייה אינטלקטואלית.
+  - ציטוט: „She ran the home and my Dad's pediatric practice and taught me how to organize and manage.“
+  - [Kavli Prize: James Rothman autobiography](https://www.kavliprize.org/james-rothman-autobiography) · שורה 7 · confirmed
+- **c87** פגמים בתהליך ההובלה מובילים למגוון מצבים, ובהם סוכרת ובוטוליזם.
+  - ציטוט: „Defects in this process lead to a wide variety of conditions, including diabetes and infectious diseases such as botulism.“
+  - [Columbia University Irving Medical Center: Leading Cell Biologist Joins Faculty At Columbia University College Of Physicians & Surgeons](https://www.cuimc.columbia.edu/news/leading-cell-biologist-joins-faculty-columbia-university-college-physicians-surgeons) · שורה 22 · confirmed
+- **c88** ב-2003, כשעזב את סלואן-קטרינג
+  - ציטוט: „Dr. Rothman spent more than a decade of his career at Memorial Sloan Kettering, from 1991 to 2003, where he did much of his seminal research.“
+  - [Memorial Sloan Kettering Cancer Center: Former Memorial Sloan Kettering Researcher James Rothman Among Nobel Prize Winners](https://www.mskcc.org/news/former-msk-researcher-james-rothman-among-nobel-prize-winners) · שורה 4 · confirmed
+- **c89** ב-2003, כשעזב את סלואן-קטרינג
+  - ציטוט: „Dr. Rothman also joins the faculty as a professor in the Department of Physiology and Cellular Biophysics.“
+  - [Columbia University Irving Medical Center: Leading Cell Biologist Joins Faculty At Columbia University College Of Physicians & Surgeons](https://www.cuimc.columbia.edu/news/leading-cell-biologist-joins-faculty-columbia-university-college-physicians-surgeons) · שורה 17 · confirmed
+- **c-aud-20261127-1** ב-2008 הצטרף לסגל ייל בניו הייבן שבקונטיקט; לפי הביוגרפיה שלו באתר פרס נובל, היה שם יושב ראש המחלקה לביולוגיה של התא וגם פרופסור לכימיה.
+  - ציטוט: „Chair of the Department of Cell Biology and a Professor of Chemistry“
+  - [NobelPrize.org, James E. Rothman – Biographical, 2013](https://www.nobelprize.org/prizes/medicine/2013/rothman/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בסינון הראשון זיהה שקמן שני גנים, sec1 ו-sec2, ואחרי שיפור הסינון זוהו בסך הכול 23 גנים, שחולקו לשלוש קבוצות.
+  - ציטוט: „in the specific case of sec1, to the cell surface“
+  - [Nobel Committee, Scientific Background (Advanced Information), 2013](https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** Nobel Prize, הודעה לעיתונות, 7.10.2013 · official · https://www.nobelprize.org/prizes/medicine/2013/press-release/
+- **src2** Encyclopaedia Britannica, James E. Rothman · reference · https://www.britannica.com/biography/James-E-Rothman · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src4** Nobel Committee, Scientific Background (Advanced Information), 2013 · official · https://www.nobelprize.org/uploads/2018/06/advanced-medicineprize2013.pdf
+- **src5** Science News, "Medicine Nobel goes to cellular transport research", 2013 · press · https://www.sciencenews.org/?p=14889
+- **src6** King Faisal Prize, Professor James E. Rothman · official · https://kingfaisalprize.org/professor-james-e-rothman/
+- **src7** Yale School of Medicine, פרופיל James E. Rothman · organisation · https://medicine.yale.edu/seiche/profile/james-rothman/
+- **src8** Nobel Prize, James E. Rothman – Biographical · official · https://nobelprize.org/prizes/medicine/2013/rothman/biographical
+- **src9** סקירה מדעית ב-PMC · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC4788104
+- **src10** Kavli Prize, James E. Rothman · official · https://kavliprize.org/bio/james-e-rothman
+- **src11** מאמר ב-PMC על פרס נובל 2013 · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC3840937
+- **src12** Nobel Prize, James E. Rothman – Facts · official · https://www.nobelprize.org/prizes/medicine/2013/rothman/facts/
+- **src13** Yale School of Medicine, James E Rothman profile · official · https://medicine.yale.edu/cellbio/profile/james-rothman/
+- **src14** Kavli Prize: James Rothman autobiography · organisation · https://www.kavliprize.org/james-rothman-autobiography
+- **src15** Columbia University Irving Medical Center: Leading Cell Biologist Joins Faculty At Columbia University College Of Physicians & Surgeons · official · https://www.cuimc.columbia.edu/news/leading-cell-biologist-joins-faculty-columbia-university-college-physicians-surgeons
+- **src16** Memorial Sloan Kettering Cancer Center: Former Memorial Sloan Kettering Researcher James Rothman Among Nobel Prize Winners · official · https://www.mskcc.org/news/former-msk-researcher-james-rothman-among-nobel-prize-winners
+- **src9001** NobelPrize.org, James E. Rothman – Biographical, 2013 · official · https://www.nobelprize.org/prizes/medicine/2013/rothman/biographical/
+
+## תמונות (34)
+
+- **m1** אולם טקס מלא באנשים בחליפות ובשמלות ערב, ובמרכז הבמה שני גברים ניצבים זה מול זה על סמל כחול; לפי התיאור, רותמן מקבל את פרס נובל מידי מלך שוודיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_prize_for_J.Rothman._Sthlm2013.JPG · Wikimedia Commons · קרדיט: Andrux · רישיון: CC BY-SA 3.0
+- **m2** מבט מלמעלה על במת טקס פרס נובל 2013, ובמרכזה שני גברים ניצבים זה מול זה; לפי התיאור, רותמן מקבל את הפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_prize_for_J.Rothman._Sthlm2013_cropped.jpg · Wikimedia Commons · קרדיט: Andrux · רישיון: CC BY-SA 3.0
+- **m3** שני גברים ושתי נשים מחייכים יחד בחדר; לפי התיאור, הצילום מקבלת פנים לזוכי נובל 2013 בשגרירות ארצות הברית בשוודיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Embassy_Sweden_-_11321087933.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m4** תרשים של שלפוחית הובלה על יד קרום יעד, ומולקולות v-SNARE ו-t-SNARE שנקשרות ויוצרות קומפלקס SNARE.
+  - מקור: https://commons.wikimedia.org/wiki/File:Snare_complex1.JPG · Wikimedia Commons · קרדיט: Kimgh5698 · רישיון: CC BY-SA 3.0
+- **m5** רנדי שקמן, ממקבלי הפרס המשותפים, מחזיק תעודת חניה של זוכה נובל מול רקע UC Berkeley.
+  - מקור: https://commons.wikimedia.org/wiki/File:Berkeley_Prof._Randy_Schekman_holds_his_Nobel_Laureate_parking_pass.png · Wikimedia Commons · קרדיט: University of California, Berkeley · רישיון: CC BY 3.0
+- **m6** הדמיה תלת-ממדית של סלילי חלבון בקומפלקס SNARE, עם סליל אחד מודגש בירוק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Three-dimensional_structure_of_the_complexin_SNARE_complex_-_Vesicle-associated_membrane_protein_2_1KIL.png · Wikimedia Commons · קרדיט: Chen X, Tomchick DR, Kovrigin E, Araç D, Machius M, Südhof TC, Rizo J · רישיון: CC0
+- **m7** תרשים של שלפוחית סינפטית המתמזגת עם קרום התא בעזרת החלבונים synaptobrevin, syntaxin ו-SNAP-25, ובשלב האחרון NSF מפרק את הקומפלקס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Opening_of_a_Fusion_Pore_during_Exocytosis.png · Wikimedia Commons · קרדיט: Lagow RD, Bao H, Cohen EN, Daniels RW, Zuzek A, et al. · רישיון: CC BY 2.5
+- **m8** הדמיה תלת-ממדית צבעונית של קומפלקס SNARE, שבה כל שרשרת חלבון בצבע אחר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Three-dimensional_structure_of_the_complexin_SNARE_complex_-_1KIL.png · Wikimedia Commons · קרדיט: Chen X, Tomchick DR, Kovrigin E, Araç D, Machius M, Südhof TC, Rizo J · רישיון: CC0
+- **m9** הדמיה תלת-ממדית של קומפלקס SNARE, עם שרשרת אחת מודגשת בירוק כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Three-dimensional_structure_of_the_complexin_SNARE_complex_-_Complexin-1_1KIL.png · Wikimedia Commons · קרדיט: Chen X, Tomchick DR, Kovrigin E, Araç D, Machius M, Südhof TC, Rizo J · רישיון: CC0
+- **m10** הדמיה תלת-ממדית של קומפלקס SNARE, עם שרשרת אחת מודגשת בכתום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Three-dimensional_structure_of_the_complexin_SNARE_complex_-_Syntaxin-1A_1KIL.png · Wikimedia Commons · קרדיט: Chen X, Tomchick DR, Kovrigin E, Araç D, Machius M, Südhof TC, Rizo J · רישיון: CC0
+- **m11** הדמיה תלת-ממדית של קומפלקס SNARE, עם שרשרת אחת מודגשת בסגול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Three-dimensional_structure_of_the_complexin_SNARE_complex_-_Synaptosomal-associated_protein_25_1KIL.png · Wikimedia Commons · קרדיט: Chen X, Tomchick DR, Kovrigin E, Araç D, Machius M, Südhof TC, Rizo J · רישיון: CC0
+- **m17** ג׳יימס רותמן בקבלת הפנים לזוכי נובל 2013 בשגרירות ארצות הברית בשוודיה
+  - מקור: https://commons.wikimedia.org/wiki/File:James_Edward_Rothman.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m18** רנדי שקמן ומשתתפים נוספים בפאנל סיום של שבוע הדיאלוג של נובל, 2015
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Week_Dialogue_2015_Final_panel.JPG · Wikimedia Commons · קרדיט: Bengt Oberger · רישיון: CC BY-SA 4.0
+- **m20** רנדי שקמן מדבר עם מיקרופון ומניח יד באוויר באסיפה הכללית של eLife, 2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Randy_Schekman_%2816032375853%29.jpg · Wikimedia Commons · קרדיט: eLife - the journal · רישיון: CC BY 2.0
+- **m21** רנדי שקמן עומד ומדבר בפני שולחנות עגולים באסיפה הכללית של eLife, 2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Randy_Schekman_%2816464876880%29.jpg · Wikimedia Commons · קרדיט: eLife - the journal · רישיון: CC BY 2.0
+- **m27** תומאס סודהוף מחייך, שתי ידיו על ראשו, בבאייסה ב-7 באוקטובר 2013, אחרי שנודע לו על זכייתו בנובל
+  - מקור: https://commons.wikimedia.org/wiki/File:Thomas_c_s%C3%BCdhof.jpg · Wikimedia Commons · קרדיט: Juancamartos · רישיון: CC BY-SA 4.0
+- **m28** תומאס סודהוף ב-2024, זרועות שלובות, בחליפה בהירה ובחולצה ורודה
+  - מקור: https://commons.wikimedia.org/wiki/File:Thomas_C._S%C3%BCdhof_in_2024_01.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m29** תומאס סודהוף ב-2024, מבט הצידה בחולצה ורודה ובקפוצ׳ון
+  - מקור: https://commons.wikimedia.org/wiki/File:Thomas_C._S%C3%BCdhof_in_2024_02.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m31** ארתור קורנברג במעבדה, מחזיק פיפטה מול ציוד זכוכית
+  - מקור: https://commons.wikimedia.org/wiki/File:Arthur_Kornberg_%2830828410210%29_-_restoration1.jpg · Wikimedia Commons · קרדיט: NIH History Office, https://www.flickr.com/people/124413887@N04 Restored by: Bammesk · רישיון: Public domain
+- **m32** דיוקן חתום של ארתור קורנברג, שנשלח לספרייה הלאומית לרפואה בעת קבלת פרס נובל
+  - מקור: https://commons.wikimedia.org/wiki/File:Arthur_Kornberg_1959.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m33** אולם האלומני בקמפוס ייל בניו הייבן, בצילום משנת 1901 לערך
+  - מקור: https://commons.wikimedia.org/wiki/File:Alumni_Hall_%28Yale_University%2C_New_Haven%2C_CT%29.jpg · Wikimedia Commons · קרדיט: William Henry Jackson · רישיון: Public domain
+- **m34** בניין מחקר רפואי של ייל בניו הייבן, פינת רחוב סידר
+  - מקור: https://commons.wikimedia.org/wiki/File:Anlyan_Center_For_Medical_Research_And_Education.jpg · Wikimedia Commons · קרדיט: Wobbanight · רישיון: CC0
+- **m35** קפלת בטל בקמפוס ייל בניו הייבן, מבט אלכסוני
+  - מקור: https://commons.wikimedia.org/wiki/File:Battell_Chapel_in_an_oblique_view%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m36** מגדל הרקנס בקמפוס ייל בניו הייבן, מבט מרחוב היי
+  - מקור: https://commons.wikimedia.org/wiki/File:Closer_view_of_Harkness_Tower_from_High_Street%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m39** רנדי שקמן מדבר בידיים פרושות ובדף ביד באסיפה הכללית של eLife, 2014
+  - מקור: https://commons.wikimedia.org/wiki/File:Randy_Schekman_%2816626340126%29.jpg · Wikimedia Commons · קרדיט: eLife - the journal · רישיון: CC BY 2.0
+- **m41** דיוקן של רנדי שקמן בסוודר כהה
+  - מקור: https://commons.wikimedia.org/wiki/File:Randy_Schekman.jpg · Wikimedia Commons · קרדיט: eLife Sciences Publications, Ltd · רישיון: CC BY 3.0
+- **m44** תומאס סודהוף ב-2024, מבט ישיר למצלמה, בז׳קט בהיר ובחולצה ורודה
+  - מקור: https://commons.wikimedia.org/wiki/File:Thomas_C._S%C3%BCdhof_in_2024.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY-SA 4.0
+- **m45** שער וחלון בולט של מכללת גרייס הופר בקמפוס ייל, ניו הייבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Grace_Hopper_College_gate_and_oriel%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m46** כניסה ומגדל לבנים של בניין הלימודים לתארים מתקדמים בקמפוס ייל, ניו הייבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Hall_of_Graduate_Studies_entrance_and_tower%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m47** מגדל הרקנס בקמפוס ייל, ניו הייבן, מבט מלמטה בין העצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Harkness_Tower_at_Yale.jpg · Wikimedia Commons · קרדיט: Wiki538 · רישיון: CC BY-SA 4.0
+- **m48** רחוב היי לצד בנייני אבן גותיים בקמפוס ייל, ניו הייבן
+  - מקור: https://commons.wikimedia.org/wiki/File:High_Street_beside_Gothic_college_buildings%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+- **m49** צילום עתיק של בית הספר לתאולוגיה של ייל, בסביבות 1872
+  - מקור: https://commons.wikimedia.org/wiki/File:Jatorrizko_eraikina_Yalen.jpg · Wikimedia Commons · קרדיט: John W Lee · רישיון: CC BY-SA 4.0
+- **m50** בניין לבנים אדום ברחוב סידר בניו הייבן, באזור מבני הרפואה של ייל
+  - מקור: https://commons.wikimedia.org/wiki/File:Lippard_Labatory_of_Clinical_Investigation.jpg · Wikimedia Commons · קרדיט: Wobbanight · רישיון: CC0
+- **m51** שער קשת אבן עם סורג ברזל בקוואדרנגל הזיכרון של ייל, ניו הייבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Memorial_Quadrangle_gate%2C_Yale_University%2C_New_Haven%2C_Connecticut.jpg · Wikimedia Commons · קרדיט: Z3lvs · רישיון: CC0
+
+## סרטונים (5)
+
+- **m12** כתבה של DW News על זכייתם של רותמן, שקמן וסודהוף בפרס נובל לרפואה 2013. · https://www.youtube.com/watch?v=C0rbYHfdJQU · DW News
+- **m13** כתבה של הארץ על הפרס שהוענק לרותמן, שקמן וסודהוף על מחקריהם בתהליך הובלה בתא. · https://www.youtube.com/watch?v=LYev_ONh1Hw · Haaretz הארץ
+- **m14** ראיון של אתר פרס נובל עם ג׳יימס רותמן על הזכייה בפרס. · https://www.youtube.com/watch?v=QTCBrvrJov0 · Nobel Prize
+- **m15** סרטון של אוניברסיטת ייל על זכייתו של רותמן בפרס נובל לרפואה 2013. · https://www.youtube.com/watch?v=_OSCImRewe0 · Yale University
+- **m16** הרצאות הזוכים בפרס נובל לרפואה 2013, ובהן הרצאתו של רותמן על עקרון ההתמזגות של קרומים בתא. · https://www.youtube.com/watch?v=ijVcneiNlHA · Nobel Prize
+
+## מחלוקות (1)
+
+- מתי עבר רותמן לקולומביה?
+  - ב-2003, כשעזב את סלואן-קטרינג ‹c88, c89›
+  - לפי הביוגרפיה של נובל, ב-2004 ‹c65›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): באיזו מחלקה בייל רותמן יושב ראש? · https://medicine.yale.edu/cellbio/profile/james-rothman/
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: הקרדיט המדעי חולק בין שלושה זוכים: רותמן (המנגנון הביוכימי, NSF ו-SNAREs), שקמן (הגנטיקה בשמרים) וזיודהוף (שחרור מבוקר בסינפסות).
+- מחלוקת שנרשמה במחקר: מקום הלידה: מקורות רשמיים (Nobel, Britannica) מציינים האברהיל, מסצ'וסטס. יש לוודא זאת מול מקורות אחרים.
+- מחלוקת שנרשמה במחקר: רותמן אמריקאי יהודי ולא ישראלי, ולכן ההקשר לאתר הוא היותו יהודי. לא נמצא מקור ישראלי עצמאי שאפשר להסתמך עליו.

@@ -1,0 +1,318 @@
+# דף מידע: בית החולים השדה של צה"ל בפיליפינים יילד תינוק, והוריו קראו לו ישראל
+
+`idf-philippines-hospital-baby-israel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c2** לפי ג'רוזלם פוסט, צה"ל שלח לפיליפינים ביום רביעי משלחת של 148 איש למתן שירותי חיפוש, חילוץ ורפואה בעקבות הסופר-טייפון האיאן.
+  - ציטוט: „The IDF sent a 148 person delegation to the Philippines on Wednesday in order to provide search, rescue and medical services in response to super-typhoon Haiyan.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 27 · confirmed
+- **c7** לפי ג'רוזלם פוסט, הטייפון הרג אלפי בני אדם והותיר את המדינה האיית במשבר הומניטרי.
+  - ציטוט: „which killed thousands of people earlier this week and has left the island nation with a humanitarian crisis.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 32 · confirmed
+- **c9** לפי AP, חובשים של צבא ישראל ילדו תינוק במרכז הפיליפינים שנפגע מהטייפון, והאם המודה קראה לו ישראל.
+  - ציטוט: „Israeli army medics have delivered a baby in the typhoon-hit central Philippines, and the grateful mother named him Israel.“
+  - [Fox News (AP), 15.11.2013](https://www.foxnews.com/world/israeli-army-medics-set-up-field-hospital-deliver-baby-israel-in-typhoon-hit-philippines) · שורה 81 · confirmed
+- **c10** לפי AP, כ-150 חברי פיקוד העורף של צה"ל הקימו בית חולים שדה בעיר בוגו שבאי סבו, שבוע אחרי שהטייפון האיאן הרג לפחות 3,633 בני אדם.
+  - ציטוט: „About 150 members of the Israeli Defense Forces Home Front Command set up a field hospital in Bogo city on Cebu Island a week after Typhoon Haiyan killed at least 3,633 people“
+  - [Fox News (AP), 15.11.2013](https://www.foxnews.com/world/israeli-army-medics-set-up-field-hospital-deliver-baby-israel-in-typhoon-hit-philippines) · שורה 82 · confirmed
+- **c23** לפי JTA, בית החולים השדה החל לפעול ביום שישי בבוקר, כשבע שעות אחרי שהצוות הגיע לאי.
+  - ציטוט: „The field hospital began operating on Friday morning, about seven hours after the team arrived on the island.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 7 · confirmed
+- **c41** לפי ראפלר, התינוק ישראל אנטיגואה נולד בשעה 14:00 ביום שישי, 15 בנובמבר 2013, כשעתיים אחרי שבית החולים השדה של צה"ל החל לפעול.
+  - ציטוט: „The baby was born at 2 pm of Friday, November 15, just two hours after the IDF got its hospital functioning.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 8 · confirmed
+- **c24** לפי JTA, הוריו של התינוק הראשון שהצוות הישראלי ילד באותו בוקר קראו לו ישראל מתוך הכרת תודה למתנדבים.
+  - ציטוט: „The parents of the first baby delivered by the Israeli team that first morning named him Israel in gratitude to the volunteers.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 7 · confirmed
+- **c42** לפי סגן ראש נציגות השגרירות הישראלית אדם לווין, ההורים אמילו ואודרין אנטיגואה בחרו את השם, והאם והתינוק במצב טוב.
+  - ציטוט: „Levene said the name was the choice of the grateful parents Emylou and Audrin Antigua. He said both mother and child are doing well.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 14 · confirmed
+- **c22** לפי JTA, לפחות 12 תינוקות, רובם פגים, נולדו בבית החולים השדה הישראלי בפיליפינים, ואחד מהם נקרא ישראל.
+  - ציטוט: „At least 12 babies, most premature, have been delivered in Israel’s field hospital in the Philippines, including one named“
+  - [St. Louis Jewish Light (JTA), נובמבר 2013](https://stljewishlight.org/world-news/israeli-field-hospital-up-and-running-in-philippines-delivers-12-babies) · שורה 4 · confirmed
+- **c34** לפי JTA, משלחת צה"ל בת 147 חברים נחתה בערב יום חמישי בבוגו סיטי שבאי סבו, אחד האזורים שנפגעו הכי קשה מהטייפון האיאן.
+  - ציטוט: „The 147-member medical and humanitarian delegation of the Israel Defense Forces and 100 tons of humanitarian and medical supplies landed on Thursday evening in Bogo City on Cebu Island“
+  - [St. Louis Jewish Light (JTA), נובמבר 2013](https://stljewishlight.org/world-news/israeli-field-hospital-up-and-running-in-philippines-delivers-12-babies) · שורה 5 · confirmed
+- **c44** לפי ראפלר, משימת צה"ל נקראת "מבצע איים של תקווה".
+  - ציטוט: „The IDF’s mission is called “Operation Islands for Hope” aimed at using medical supplies and giving goods to victims of Haiyan.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 20 · confirmed
+- **c40** ג'ון גינג, בכיר הומניטרי באו"ם, אמר שיכולת בתי החולים השדה שישראל מסוגלת לגייס היא ברמה הגבוהה ביותר ושראו זאת ביעילות רבה במשברים רבים אחרים.
+  - ציטוט: „The field hospital capacity that the Israelis can mobilize is top class, and we have seen it very, very effectively in many other crises as well“
+  - [New Zealand Herald, נובמבר 2013](https://nzherald.co.nz/world/israel-army-medics-deliver-israel-in-philippines/IPVU4R7PQJUIASU4QYSXK6WVYU) · שורה 8 · confirmed
+- **c46** לפי ראפלר, בוגו היא בין הערים שנפגעו הכי קשה מהסופר-טייפון יולנדה (האיאן) במחוז סבו.
+  - ציטוט: „Bogo is among the cities hardest hit by Super Typhoon Yolanda (Haiyan) in Cebu province.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 15 · confirmed
+- **c47** לפי ראפלר, הטייפון האיאן, החזק בעולם שפגע ביבשה, הרג 3,621 בני אדם, ומספר ההרוגים צפוי לעלות.
+  - ציטוט: „The world’s strongest typhoon to make landfall, Haiyan killed 3,621 people and the death toll is expected to climb.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 34 · confirmed
+- **c65** לפי JTA, מספר ההרוגים עלה על 3,000 וצפוי לעלות באלפים, וכמעט 2 מיליון בני אדם נעקרו מבתיהם.
+  - ציטוט: „Despite the death toll of more than 3,000, which is expected to climb thousands higher, and the nearly 2 million displaced“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 14 · confirmed
+- **c48** לפי ראפלר, לפחות 37 מדינות החלו לסייע לפיליפינים.
+  - ציטוט: „At least 37 countries have begun assisting the Philippines while others pledged aid.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 33 · confirmed
+- **c15** לפי JNS, צוות צה"ל הגיע לפיליפינים ביום רביעי עם יותר מ-100 טון ציוד הומניטרי ורפואי מישראל.
+  - ציטוט: „arrived in the Philippines on Wednesday with more than 100 tons of humanitarian and medical supplies from Israel“
+  - [Algemeiner, 15.11.2013](https://www.algemeiner.com/2013/11/15/first-filipino-baby-boy-born-in-idfs-cebu-field-hospital-named-israel/) · שורה 46 · confirmed
+- **c63** לפי ג'ואיש פרס, הצוות הביא 100 טון ציוד, כולל כיסאות גלגלים, מכשירי אולטרסאונד, חיתולים, תרופות ואפילו מקררים.
+  - ציטוט: „who brought with them 100 tons of equipment, including wheelchairs, ultrasounds, diapers, medication and even refrigerators.“
+  - [Jewish Press, 21.11.2013](https://www.jewishpress.com/news/idf-delivers-premature-baby-in-philippines-video/2013/11/21/) · שורה 5 · confirmed
+- **c16** לפי JNS, צוות ההצלה והרפואה של צה"ל מנוהל בתיאום מרכז הרפואי שערי צדק בירושלים.
+  - ציטוט: „which is being coordinated by Jerusalem’s Shaare Zedek Medical Center“
+  - [Algemeiner, 15.11.2013](https://www.algemeiner.com/2013/11/15/first-filipino-baby-boy-born-in-idfs-cebu-field-hospital-named-israel/) · שורה 46 · confirmed
+- **c5** לפי ג'רוזלם פוסט, בית החולים מופעל על ידי רופאים, אחיות, פרמדיקים, רוקחים, אנשי בריאות הנפש, טכנאי רנטגן ועובדי מעבדה של צה"ל.
+  - ציטוט: „The hospital is operated by IDF doctors, nurses, paramedics, pharmacists, mental health professionals, x-ray technicians and lab workers.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 31 · confirmed
+- **c27** לפי JTA, כ-22 מחברי הצוות הם רופאים, 15 אחיות, והיתר טכנאים, עובדי מעבדה ואנשי פיקוד העורף המתאמים לוגיסטיקה.
+  - ציטוט: „Some 22 members of the team are medical doctors, 15 are nurses and the rest are technicians, lab workers and members of the Homefront Command who are coordinating logistics.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 10 · confirmed
+- **c33** לפי JTA, אחד מקציני הלוגיסטיקה יצא עם הצוות לפיליפינים יומיים אחרי חתונתו, אף שהיה בחופשה מהצבא לרגל האירוע.
+  - ציטוט: „One of the logistics officers left with the team for the Philippines two days after his wedding, despite being on leave from the army for the occasion.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 19 · confirmed
+- **c21** לפי JTA, סגן-אלוף ד"ר עופר מרין הוא המנהל הרפואי של בית החולים השדה שהקים צה"ל בפיליפינים.
+  - ציטוט: „medical manager of the field hospital set up by the Israel Defense Forces in the Philippines“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 3 · confirmed
+- **c28** לפי JTA, מרין הוא מנתח לב וסגן מנהל בית החולים שערי צדק בירושלים, והישראלים ביצעו ניתוחים בבית החולים המקומי יחד עם רופאים מקומיים.
+  - ציטוט: „Merin, a cardiac surgeon and deputy director of Shaare Tzedek Hospital in Jerusalem, says the Israelis also have performed surgeries in the local hospital in concert with local doctors“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 13 · confirmed
+- **c68** לפי מרין ב-JTA, צה"ל מסוגל להתגייס במהירות לאחר אסונות טבע מפני שהוא פועל כיחידה צבאית ושולח צוות מקדים.
+  - ציטוט: „Merin, who is volunteering, believes the IDF is able to mobilize so quickly in the wake of natural disasters because it operates as an army unit“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 18 · confirmed
+- **c39** לפי AP, הצוות הישראלי היה אחד מ-11 צוותים רפואיים זרים שהקימו פעילות באזורים שנפגעו מהטייפון.
+  - ציטוט: „The Israeli team is one of the 11 foreign medical groups that have set up operations in the typhoon-hit regions.“
+  - [New Zealand Herald, נובמבר 2013](https://nzherald.co.nz/world/israel-army-medics-deliver-israel-in-philippines/IPVU4R7PQJUIASU4QYSXK6WVYU) · שורה 7 · confirmed
+- **c25** לפי מרין ב-JTA, בית החולים השדה הישראלי, שהוקם סמוך לבית החולים המקומי בבוגו סיטי, היה היחיד באזור של כ-250,000 תושבים.
+  - ציטוט: „Established adjacent to the local hospital in Bogo City, the Israeli field hospital is the only one located in a region of about 250,000 residents, Merin says.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 8 · confirmed
+- **c57** לפי אינקווירר, 25 רופאים, 20 אחיות ו-15 טכנאים רפואיים פועלים באוהלים גדולים בצבע ירוק.
+  - ציטוט: „A total of 25 doctors, 20 nurses and 15 medical technicians operate under big moss green tents.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 40 · confirmed
+- **c4** לפי ג'רוזלם פוסט, בית החולים כולל חדר רנטגן, מחלקת ילדים, מחלקה לטיפול אמבולטורי ומתקני יולדות.
+  - ציטוט: „The hospital includes an x-ray room, a children's department, an ambulatory care department and birthing facilities.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 30 · confirmed
+- **c35** לפי JTA, הפגים מטופלים באינקובטורים שצה"ל הביא כחלק מבית החולים השדה.
+  - ציטוט: „The premature babies are being cared for in incubators brought by the IDF as part of the field hospital.“
+  - [St. Louis Jewish Light (JTA), נובמבר 2013](https://stljewishlight.org/world-news/israeli-field-hospital-up-and-running-in-philippines-delivers-12-babies) · שורה 8 · confirmed
+- **c3** לפי דובר צה"ל, כפי שדווח בג'רוזלם פוסט, הוקם בית חולים שדה שיכול לטפל ב-500 איש בו-זמנית.
+  - ציטוט: „According to the IDF Spokesman's Office, a field hospital was built and is able to treat 500 people at a time.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 29 · confirmed
+- **c58** לפי אינקווירר, המתקן נסגר בשעה 18:00 כדי לחסוך באנרגיה, שכן הוא מסתמך על גנרטורים.
+  - ציטוט: „By 6 p.m. the facility is shut down to conserve energy since they are relying on gas-powered generators.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 47 · confirmed
+- **c54** לפי אינקווירר, אמילו היא גזברית הברנגאי של סן ויסנטה, ועסקה בחלוקת סיוע כשהחלה ללדת.
+  - ציטוט: „Emylou, the barangay treasurer of San Vicente, in Bobo, said she was still busy distributing relief goods“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 27 · confirmed
+- **c55** לפי אינקווירר, האם מיהרה לבית החולים השדה כדי לקבל הפניה לבית חולים בסבו סיטי, ובמקום זאת הצוות הישראלי הבטיח לידה בטוחה באוהל.
+  - ציטוט: „She rushed to the field hospital to get a referral for admission to a hospital in Cebu city. Instead Israeli medical staff assured a safe delivery in the their tent facility.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 30 · confirmed
+- **c49** לפי אינקווירר, האם אמילו אנטיגואה בת 40 הובאה בחופזה מתוך תור ארוך של מטופלים המבקשים טיפול.
+  - ציטוט: „The mother, Emylou Antigua, 40, was rushed in from among a long line of patients seeking treatment.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 8 · confirmed
+- **c50** לפי אינקווירר, התינוק ישראל נולד בשעה 14:00, כשעתיים אחרי פתיחת בית החולים השדה, בלידה טבעית.
+  - ציטוט: „Baby Israel was born at 2 p.m. or about two hours after the field hospital was opened. It was a natural delivery.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 15 · confirmed
+- **c51** לפי אינקווירר, התינוק הגיע חודש לפני המועד ושקל 2.3 ק"ג בלבד, אך הרופאים הכריזו שהוא בריא.
+  - ציטוט: „He arrrived one month ahead of schedule, and weighed only 2.3 kilos, but doctors declared the baby“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 16 · confirmed
+- **c19** לפי ישראל נשיונל ניוז, התינוק נולד בחודש השמיני להריונו ושקל 2.15 ק"ג, ובלידה טיפלו חמישה מצוות הנשים של המשלחת: שלושה רופאים ושתי מיילדות.
+  - ציטוט: „was born in his eighth month, weighing 2.15 kilograms (4.7 pounds). He was delivered by 5 members of the delegate's gynecological staff, including 3 doctors and 2 midwives.“
+  - [Israel National News, 2013](https://www.israelnationalnews.com/news/174053) · שורה 7 · confirmed
+- **c12** לפי ד"ר ראובן קיידר, בציטוט שנמסר מהשגרירות הישראלית במנילה, אנטיגואה ילדה שעות לאחר מכן בן בריא וקראה לו ישראל.
+  - ציטוט: „According to Dr. Reuven Keidar, quoted by the Israeli Embassy in Manila, Antigua gave birth to a healthy boy hours later. She named him Israel.“
+  - [Fox News (AP), 15.11.2013](https://www.foxnews.com/world/israeli-army-medics-set-up-field-hospital-deliver-baby-israel-in-typhoon-hit-philippines) · שורה 84 · confirmed
+- **c37** לפי הודעת השגרירות הישראלית, הרופא המטפל ד"ר ראובן קיידר החזיק את התינוק בזרועותיו ובירך את ההורים בעברית במזל טוב.
+  - ציטוט: „An Israeli Embassy statement on Saturday said the attending physician, Dr. Reuven Keidar, held Israel in his arms and offered the traditional Hebrew congratulations to the parents“
+  - [New Zealand Herald, נובמבר 2013](https://nzherald.co.nz/world/israel-army-medics-deliver-israel-in-philippines/IPVU4R7PQJUIASU4QYSXK6WVYU) · שורה 4 · confirmed
+- **c52** לפי אינקווירר, אביו אודרין אמר שאם התינוק יצא בריא, ייקרא ישראל.
+  - ציטוט: „If our baby came out healthy, I would name him Israel“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 17 · confirmed
+- **c53** לפי אינקווירר, בני הזוג קיוו לבת, שכן יש להם כבר שני בנים בני 6 ו-8, אך רואים בתינוק ברכה.
+  - ציטוט: „The couple was hoping for a girl, since they have two boys in their care, aged 6 and 8, but consider the infant a blessing.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 21 · confirmed
+- **c66** לפי אינקווירר, למחרת הלידה, בבוקר יום שבת, הרופאים ילדו תינוק נוסף בניתוח קיסרי.
+  - ציטוט: „Yesterday morning, doctors also delivered a baby by ceasarian section.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 25 · confirmed
+- **c61** לפי ג'ואיש פרס, חובשי צה"ל בפיליפינים ילדו תינוק פג בשבוע 34 שהיה במצוקה.
+  - ציטוט: „IDF medics in the Philippines, devastated by Typhoon Haiyan, have delivered a 34-week-old premature baby who was in distress.“
+  - [Jewish Press, 21.11.2013](https://www.jewishpress.com/news/idf-delivers-premature-baby-in-philippines-video/2013/11/21/) · שורה 3 · confirmed
+- **c26** לפי JTA, הצוות הישראלי בן 125 החברים טיפל בכ-300 מטופלים ביום, פצועי טייפון וחולים כרוניים שלא יכלו לטפל בעצמם בשל חוסר במים זורמים ובחשמל.
+  - ציטוט: „The 125-member Israeli team has been seeing about 300 patients a day who were either injured in the typhoon or unable to care for chronic conditions“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 9 · confirmed
+- **c56** לפי אינקווירר, מאז יום שישי בית החולים הישראלי טיפל בכ-150 מטופלים ביום, ממחלות הצטננות ועד אבחון סרטן.
+  - ציטוט: „Since Friday, the Israeli hospital has served about 150 patients a day, attending to cases from the common cold to diagnosing cancer.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 37 · confirmed
+- **c43** לפי ראפלר, יותר מ-150 אנשי צה"ל, רופאים, מנתחים, אחיות וצוותי חילוץ, פעלו בבוגו וטיפלו באלפי פצועים ששרדו, רובם נשים וילדים.
+  - ציטוט: „There are over 150 personnel of the IDF in Bogo, including doctors, surgeons, nurses and rescue teams. They are treating thousands of wounded survivors, mostly women and children.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 18 · confirmed
+- **c62** לפי ג'ואיש פרס, אחד מכל שלושה פיליפינים שטופלו על ידי צה"ל מאז הגעת הצוות בן 148 החברים היה ילד.
+  - ציטוט: „One of every three Filipinos treated by the IDF since the 148-member team of officers and soldiers arrived last week has been a child“
+  - [Jewish Press, 21.11.2013](https://www.jewishpress.com/news/idf-delivers-premature-baby-in-philippines-video/2013/11/21/) · שורה 4 · confirmed
+- **c45** לפי לווין, חלק מהמטופלים של צה"ל היו קורבנות רעידת האדמה בעוצמה 7.2 באוקטובר.
+  - ציטוט: „Levene said some of the patients the IDF was treating were victims of the magnitude 7.2 earthquake in October.“
+  - [Rappler, נובמבר 2013](https://www.rappler.com/?p=43805) · שורה 16 · confirmed
+- **c60** לפי אינקווירר, הרמיניה פרונו בת 57 הגיעה לבדיקת לחץ דם וסוכרת ואמרה שהיא שמחה לקבל תרופות בחינם.
+  - ציטוט: „I am happy because I can ask for free medication here“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 46 · confirmed
+- **c38** לפי AP, רופאים ישראלים פעלו להשבת הראייה לגבר בן 70 שמסמר פגע בעינו בזמן הטייפון, המקרה האופתלמולוגי הראשון של הצוות.
+  - ציטוט: „Israeli doctors are now working on restoring a 70-year-old man's eyesight after he was struck by a nail in the eye during the typhoon“
+  - [New Zealand Herald, נובמבר 2013](https://nzherald.co.nz/world/israel-army-medics-deliver-israel-in-philippines/IPVU4R7PQJUIASU4QYSXK6WVYU) · שורה 5 · confirmed
+- **c29** לפי JTA, בסביבות 4 לפנות בוקר ביום ראשון הובא לבית החולים השדה על ידי חבריו גבר שנדקר בחזהו.
+  - ציטוט: „At about 4 a.m. Sunday, a man who had been stabbed in the chest was brought to the Bogo City field hospital by friends.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 15 · confirmed
+- **c30** לפי JTA, הרופאים הכניסו לנדקר נקז חזה, שלדברי מרין היה מעבר ליכולות בית החולים המקומי.
+  - ציטוט: „Doctors put in a chest drain, which Merin says was beyond the capabilities of the local hospital.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 15 · confirmed
+- **c59** לפי ראש עיריית בוגו, בית החולים ישרת לא רק את הערים הסמוכות אלא את צפון סבו כולה.
+  - ציטוט: „This hospital will not only cater to nearby towns, it will cater to the whole northern Cebu“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 52 · confirmed
+- **c36** לפי JTA, בהתאם למרין, הצוות צפוי להישאר כשבועיים, בהתאם לצורכי האוכלוסייה המקומית.
+  - ציטוט: „The team will likely stay for two weeks, though this will depend on what the needs of the local population“
+  - [St. Louis Jewish Light (JTA), נובמבר 2013](https://stljewishlight.org/world-news/israeli-field-hospital-up-and-running-in-philippines-delivers-12-babies) · שורה 9 · confirmed
+- **c64** לפי אינקווירר, הקבוצה הרפואית תשאיר בעזיבתה אספקה רפואית, תרופות וחלק מהציוד לבית החולים המחוזי סברו ורלו בבוגו.
+  - ציטוט: „The medical group will leave behind medical supplies, medicines and some equipment to the Severo Verallo Memorial District Hospital in Bogo city when they leave.“
+  - [Philippine Daily Inquirer, "It's a boy", נובמבר 2013](https://newsinfo.inquirer.net/?p=528737) · שורה 43 · confirmed
+- **c31** לפי מרין ב-JTA, גיוס בית החולים השדה והפעלתו עלו לישראל מיליוני דולרים וכן אובדן כוח אדם.
+  - ציטוט: „Mobilizing and operating the field hospital has cost Israel millions of dollars, Merin says, as well as lost manpower.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 17 · confirmed
+- **c67** לפי מרין ב-JTA, הישראלים מוכנים להפקיר הכול ולבוא לסייע בכל מקום בעולם שבו יזדקקו להם.
+  - ציטוט: „ready to drop everything and come and assist anywhere in the world that we need to be“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · שורה 20 · confirmed
+- **c13** לפי AP, התגובה הישראלית לאסון בפיליפינים באה בהמשך למבצעי סיוע דומים של ישראל בהאיטי ב-2010 ובטורקיה ב-2011.
+  - ציטוט: „Israel's response to the disaster in the Philippines follows similar relief operations the country mounted in Haiti in 2010 and Turkey in 2011.“
+  - [Fox News (AP), 15.11.2013](https://www.foxnews.com/world/israeli-army-medics-set-up-field-hospital-deliver-baby-israel-in-typhoon-hit-philippines) · שורה 85 · confirmed
+- **c6** שר הביטחון משה יעלון שוחח ביום שישי עם מקבילו הפיליפיני וולטייר גזמין.
+  - ציטוט: „Defense Minister Moshe Ya'alon spoke with his Filipino counterpart, Voltaire Gazmin, on Friday“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 32 · confirmed
+- **c18** לפי ישראל נשיונל ניוז, הודעת האו"ם ביום חמישי קבעה את מספר ההרוגים בטייפון על 4,460 ואת מספר העקורים על 920,000.
+  - ציטוט: „A statement by the UN on Thursday placed the typhoon's death toll at 4,460, with 920,000 people displaced by the storm.“
+  - [Israel National News, 2013](https://www.israelnationalnews.com/news/174053) · שורה 5 · confirmed
+- **c20** לפי ישראל נשיונל ניוז, בית החולים השדה כולל חדרי רנטגן ולידה ויכול לקלוט 500 מטופלים ביום.
+  - ציטוט: „The field hospital includes x-ray and delivery rooms, and is able to absorb 500 patients a day.“
+  - [Israel National News, 2013](https://www.israelnationalnews.com/news/174053) · שורה 8 · confirmed
+- **c1** לפי ג'רוזלם פוסט, התינוק הראשון שנולד בבית החולים השדה של צה"ל בפיליפינים נולד בשלום ביום שישי.
+  - ציטוט: „The first baby born at the Israeli Defense Forces field hospital in the Philippines was delivered safely on Friday.“
+  - [Jerusalem Post, 15.11.2013](https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862) · שורה 26 · confirmed
+- **c8** לפי הדיווח המהיר של ג'רוזלם פוסט, התינוק הראשון בבית החולים השדה של צה"ל בבוגו סיטי נולד ביום חמישי.
+  - ציטוט: „The first baby born at the Israeli Defense Forces field hospital in Bogo City in the Philippines was delivered safely on Thursday.“
+  - [Jerusalem Post, Breaking News, 15.11.2013](https://www.jpost.com/Breaking-News/IDF-field-hospital-in-Philippines-delivers-first-baby-boy-named-Israel-331860) · שורה 19 · confirmed
+- **c17** לפי ישראל נשיונל ניוז, ראש עיריית בוגו סיטי, שבה הוקם בית החולים, הודיע שהתינוק ייקרא ישראל.
+  - ציטוט: „The mayor of Bogo City where the hospital was established announced the baby will be named“
+  - [Israel National News, 2013](https://www.israelnationalnews.com/news/174053) · שורה 4 · confirmed
+- **c-aud-20261128-4** סגן-אלוף ד"ר עופר מרין, המנהל הרפואי של בית החולים השדה, היה אז מנתח לב וסגן מנהל שערי צדק.
+  - ציטוט: „the recently appointed Director-General of Shaare Zedek Medical Center“
+  - [Jerusalem Post, The three hats of Prof. Ofer Merin, director-general of Shaare Zedek, June 2019](https://www.jpost.com/Israel-News/The-Three-Hats-of-Professor-Ofer-Merin-Director-General-of-Shaare-Zedek-592741) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** JTA: ביום שישי בבוקר, כשבע שעות אחרי שהצוות הגיע לאי
+  - ציטוט: „The field hospital began operating on Friday morning, about seven hours after the team arrived on the island.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** ראפלר, מפי אדם לווין מהשגרירות: בשעה 12:00 בצהריים ביום שישי
+  - ציטוט: „we were functioning at 12 pm“
+  - [Rappler, Post-Haiyan: Baby Israel born in mobile clinic, Nov 2013](https://www.rappler.com/environment/disasters/43805-baby-boy-israel-bogo-cebu/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** כ-36 לידות
+  - ציטוט: „the IDF Gynecological team was involved in approximately 36 births“
+  - [Algemeiner (JNS), Israel Defense Forces Treat 2,686 Patients in Philippines Mission, 25.11.2013](https://www.algemeiner.com/2013/11/25/israel-defense-forces-treat-2686-patients-in-philippines-mission/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** JTA: ביום שישי בבוקר, כשבע שעות אחרי שהצוות הגיע לאי
+  - ציטוט: „The field hospital began operating on Friday morning, about seven hours after the team arrived on the island.“
+  - [JTA, 17.11.2013](https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** ראפלר, מפי אדם לווין מהשגרירות: בשעה 12:00 בצהריים ביום שישי
+  - ציטוט: „we were functioning at 12 pm“
+  - [Rappler, Post-Haiyan: Baby Israel born in mobile clinic, Nov 2013](https://www.rappler.com/environment/disasters/43805-baby-boy-israel-bogo-cebu/) · audit 2026-11-28 · confirmed
+
+## מקורות (14)
+
+- **src1** Jerusalem Post, 15.11.2013 · press · https://www.jpost.com/international/first-baby-born-in-idf-field-hospital-in-philippines-named-israel-331862
+- **src2** Fox News (AP), 15.11.2013 · press · https://www.foxnews.com/world/israeli-army-medics-set-up-field-hospital-deliver-baby-israel-in-typhoon-hit-philippines
+- **src3** JTA, 17.11.2013 · press · https://www.jta.org/2013/11/17/global/typoon-struck-patients-in-philippines-grateful-for-israeli-field-hospital
+- **src4** Rappler, נובמבר 2013 · press · https://www.rappler.com/?p=43805
+- **src5** St. Louis Jewish Light (JTA), נובמבר 2013 · press · https://stljewishlight.org/world-news/israeli-field-hospital-up-and-running-in-philippines-delivers-12-babies
+- **src6** New Zealand Herald, נובמבר 2013 · press · https://nzherald.co.nz/world/israel-army-medics-deliver-israel-in-philippines/IPVU4R7PQJUIASU4QYSXK6WVYU
+- **src7** Algemeiner, 15.11.2013 · press · https://www.algemeiner.com/2013/11/15/first-filipino-baby-boy-born-in-idfs-cebu-field-hospital-named-israel/
+- **src8** Jewish Press, 21.11.2013 · press · https://www.jewishpress.com/news/idf-delivers-premature-baby-in-philippines-video/2013/11/21/
+- **src9** Philippine Daily Inquirer, "It's a boy", נובמבר 2013 · press · https://newsinfo.inquirer.net/?p=528737
+- **src10** Israel National News, 2013 · press · https://www.israelnationalnews.com/news/174053
+- **src11** Jerusalem Post, Breaking News, 15.11.2013 · press · https://www.jpost.com/Breaking-News/IDF-field-hospital-in-Philippines-delivers-first-baby-boy-named-Israel-331860
+- **src9002** Jerusalem Post, The three hats of Prof. Ofer Merin, director-general of Shaare Zedek, June 2019 · press · https://www.jpost.com/Israel-News/The-Three-Hats-of-Professor-Ofer-Merin-Director-General-of-Shaare-Zedek-592741
+- **src9004** Rappler, Post-Haiyan: Baby Israel born in mobile clinic, Nov 2013 · press · https://www.rappler.com/environment/disasters/43805-baby-boy-israel-bogo-cebu/
+- **src9005** Algemeiner (JNS), Israel Defense Forces Treat 2,686 Patients in Philippines Mission, 25.11.2013 · press · https://www.algemeiner.com/2013/11/25/israel-defense-forces-treat-2686-patients-in-philippines-mission/
+
+## תמונות (0)
+
+
+## סרטונים (5)
+
+- **m1** סרטון של דובר צה"ל על לידת התינוק הראשון בבית החולים השדה בפיליפינים, שאביו קרא לו "ישראל" כאות תודה למשלחת. · https://www.youtube.com/watch?v=yXx43HqC_dw · Israel Defense Forces
+- **m2** סרט של חיל הרפואה על לידת התינוק "ישראל" בבית החולים השדה של המשלחת הישראלית בפיליפינים, ב-15.11.13 בשעה 13:15 שעון פיליפינים. · https://www.youtube.com/watch?v=FNasjcU39R0 · Heil Harefua
+- **m3** דיווח חדשותי של ITN על תינוק שנולד בבית החולים השדה של צה"ל שעות אחרי הקמתו בפיליפינים שנפגעו מהטייפון. · https://www.youtube.com/watch?v=sKRgAF1KpJk · Onlooker UK
+- **m4** דיווח של JewishNewsOne על תינוק שנולד בבית החולים השדה של צה"ל בפיליפינים וקיבל את השם ישראל, מפי חובשי הצבא שילדו אותו. · https://www.youtube.com/watch?v=r2fRO0holCA · JewishNewsOne
+- **m5** סרט של צה"ל על חובשי המשלחת בבוגו סיטי שטיפלו בתינוק פג במצוקה. · https://www.youtube.com/watch?v=AnVkG6zR7tQ · Israel Defense Forces
+
+## מחלוקות (14)
+
+- כמה הרוגים גבה הטייפון?
+  - AP: לפחות 3,633 ‹c10›
+  - ישראל נשיונל ניוז, לפי הודעת האו"ם: 4,460 ‹c18›
+  - ראפלר: 3,621, והמספר צפוי לעלות ‹c47›
+  - JTA: יותר מ-3,000, והמספר צפוי לעלות באלפים ‹c65›
+- כמה בני אדם נעקרו מבתיהם?
+  - ישראל נשיונל ניוז, לפי הודעת האו"ם: 920,000 ‹c18›
+  - JTA: כמעט 2 מיליון ‹c65›
+- כמה אנשים מנתה משלחת צה"ל?
+  - ג'רוזלם פוסט וג'ואיש פרס: 148 ‹c2, c62›
+  - AP: כ-150 ‹c10›
+  - ראפלר: יותר מ-150 ‹c43›
+  - JTA: 147 ‹c34›
+  - JTA, בכתבה אחרת: 125 ‹c26›
+- מתי הגיעה המשלחת לפיליפינים?
+  - ג'רוזלם פוסט: נשלחה ביום רביעי ‹c2›
+  - JNS: הגיעה ביום רביעי ‹c15›
+  - JTA: נחתה בערב יום חמישי ‹c34›
+- כמה רופאים ואחיות היו בצוות?
+  - JTA: כ-22 רופאים ו-15 אחיות ‹c27›
+  - אינקווירר: 25 רופאים, 20 אחיות ו-15 טכנאים רפואיים ‹c57›
+- מה הייתה קיבולת בית החולים?
+  - דובר צה"ל: 500 איש בו-זמנית ‹c3›
+  - ישראל נשיונל ניוז: 500 מטופלים ביום ‹c20›
+- באיזה יום נולד התינוק הראשון?
+  - ג'רוזלם פוסט: ביום שישי ‹c1›
+  - המבזק של ג'רוזלם פוסט: ביום חמישי ‹c8›
+  - ראפלר: ביום שישי, 15 בנובמבר 2013 ‹c41›
+- באיזו שעה נולד התינוק?
+  - JTA: באותו בוקר שבו החל בית החולים לפעול ‹c24›
+  - ראפלר ואינקווירר: בשעה 14:00, כשעתיים אחרי פתיחת בית החולים ‹c41, c50›
+- מה שמה של האם?
+  - לפי AP, אודרין אנטיגואה הובאה בחופזה מתור המטופלים, ולפי ד"ר ראובן קיידר בציטוט מהשגרירות הישראלית, אנטיגואה ילדה בן בריא וקראה לו ישראל ‹c11›. ‹c12›
+  - אינקווירר: האם היא אמילו אנטיגואה, בת 40, והאב הוא אודרין ‹c49, c52›
+  - אדם לווין מהשגרירות: ההורים הם אמילו ואודרין אנטיגואה ‹c42›
+- כמה שקל התינוק ומתי בהיריון נולד?
+  - ישראל נשיונל ניוז: בחודש השמיני להריון, 2.15 ק"ג ‹c19›
+  - אינקווירר: חודש לפני המועד, 2.3 ק"ג ‹c51›
+- מי קבע את השם ישראל?
+  - ישראל נשיונל ניוז: ראש עיריית בוגו סיטי הודיע שהתינוק ייקרא ישראל ‹c17›
+  - JTA: ההורים, מתוך הכרת תודה למתנדבים ‹c24›
+  - אינקווירר: האב אמר שאם התינוק ייצא בריא, ייקרא ישראל ‹c52›
+  - אדם לווין מהשגרירות: ההורים בחרו את השם ‹c42›
+  - AP: האם קראה לו ישראל ‹c9›
+- בכמה מטופלים טיפל בית החולים ביום?
+  - JTA: כ-300 ביום ‹c26›
+  - אינקווירר: כ-150 ביום ‹c56›
+- מתי החל בית החולים השדה לפעול?
+  - JTA: ביום שישי בבוקר, כשבע שעות אחרי שהצוות הגיע לאי ‹c-aud-20261128-6›
+  - ראפלר, מפי אדם לווין מהשגרירות: בשעה 12:00 בצהריים ביום שישי ‹c-aud-20261128-7›
+- מתי החל בית החולים השדה לפעול?
+  - JTA: ביום שישי בבוקר, כשבע שעות אחרי שהצוות הגיע לאי ‹c-aud-20261128-2›
+  - ראפלר, מפי אדם לווין מהשגרירות: בשעה 12:00 בצהריים ביום שישי ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/washington/NewsAndEvents/Pages/Israeli-aid-to-Philippines-in-wake
+- מחלוקת שנרשמה במחקר: הדיווחים נבדלים בשם האם: Emylou או Audrin Antigua.
+- מחלוקת שנרשמה במחקר: הדיווחים נבדלים במי בחר את השם: ההורים או ראש עיריית בוגו, לפי Israel National News.
+- מחלוקת שנרשמה במחקר: האב אמר "אם התינוק יצא בריא אקרא לו ישראל", כלומר השם היה מותנה.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור ראשוני של צה"ל או של משרד החוץ בעברית. מקור ההוכחה לכך שהארגון ישראלי הוא הודעת השגרירות.

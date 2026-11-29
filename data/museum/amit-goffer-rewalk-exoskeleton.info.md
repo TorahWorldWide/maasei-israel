@@ -1,0 +1,310 @@
+# דף מידע: עמית גופר, משותק בארבע גפיו, המציא את ReWalk: שלד רובוטי שמחזיר נכים להליכה
+
+`amit-goffer-rewalk-exoskeleton` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c2** עמית גופר הוא יזם וסטארטאפיסט ישראלי שהפך למשותק בארבע גפיו בעקבות תאונת טרקטורון קשה לפני יותר מעשור.
+  - ציטוט: „עמית גופר, יזם וסטארטאפיסט ישראלי שלפני יותר מעשור נהפך למשותק בארבע גפיו בעקבות תאונת טרקטורון קשה“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 6 · confirmed
+- **c14** גופר סיפר שראה באינטרנט שאין חלופה לכיסא הגלגלים, ואז עלה לו הרעיון של ה-ReWalk.
+  - ציטוט: „התחברתי לאינטרנט וראיתי שאין שום חלופה לכיסא הגלגלים, ואז עלה לי הרעיון של ה־ReWalk“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 26 · confirmed
+- **c28** גופר ייסד את חברת ארגו מדיקל טכנולוג'יס ב-2001 כדי ליצור מוצר מוגן פטנט שיאפשר לפצועי חוט שדרה ללכת שוב.
+  - ציטוט: „He founded Argo Medical Technologies in 2001 to create a patented product that would enable persons with spinal cord injuries to walk again.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 31 · confirmed
+- **c38** ה-ReWalk, שהמציא בוגר הטכניון ד"ר עמית גופר, הוא השלד החיצוני המנועי הראשון שקיבל אישור FDA.
+  - ציטוט: „ReWalk, invented by Technion graduate Dr. Amit Goffer, is the first motorized exoskeleton to receive FDA approval.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 5 · confirmed
+- **c17** לפי כלכליסט, גופר עצמו לא יהיה בין מי שיסתייעו בהמצאתו.
+  - ציטוט: „חייו החדשים כנכה, צמחה ההמצאה שעשויה לסייע למיליוני נכים ברחבי העולם. למרבה האירוניה, גופר עצמו לא יהיה ביניהם.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 9 · confirmed
+- **c21** גופר החל לעבוד על ה-ReWalk ב-1998, שנה אחרי התאונה, לפי כלכליסט.
+  - ציטוט: „על פיתוח ה־ReWalk החל גופר לעבוד בעצמו כבר ב־1998, שנה אחרי התאונה הקשה שעבר“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 35 · confirmed
+- **c72** החברה נוסדה ב-2001, ויש לה משרדים במרלבורו, בברלין וביוקנעם עילית בישראל.
+  - ציטוט: „Founded in 2001, the company has offices in Marlborough, Mass.; Berlin; and Yokneam Illit, Israel.“
+  - [The Robot Report, ReWalk Robotics rebrands to Lifeward](https://www.therobotreport.com/rewalk-robotics-rebrands-to-lifeward-as-portfolio-expands/) · שורה 4 · confirmed
+- **c39** אישור ה-FDA הוכרז ב-26 ביוני 2014 על ידי ארגו, והוא מאפשר לרכוש את המכשיר לשימוש פרטי.
+  - ציטוט: „The FDA approval, announced June 26, 2014 by Argo Medical Technologies, will allow people to purchase the device for private use.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 6 · confirmed
+- **c53** לפי JNS יש כ-400 משתמשי ReWalk ברחבי העולם, כולל חיילים משוחררים אמריקאיים ואנשי אכיפת חוק.
+  - ציטוט: „There are roughly 400 users of ReWalk around the globe, including a number of U.S. military veterans and law-enforcement officials.“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 2 · confirmed
+- **c9** גופר סיפר שבתאונה משהו השתבש בבלמי הטרקטורון, הוא סטה מהמסלול, נתקל בעץ ושבר את צווארו.
+  - ציטוט: „ואז משהו השתבש בבלמים של הטרקטורון שבו נהגתי, סטיתי מהמסלול, נתקלתי בעץ ושברתי את הצוואר“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 21 · confirmed
+- **c10** גופר סיפר בגלובס שבתו, שהייתה איתו, הושלכה לצד אחד והוא עצמו עף אל העץ, והפגיעה שברה את צווארו.
+  - ציטוט: „My daughter, who was with me, was thrown in one direction, and I flew into the tree. The collision broke my neck“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 10 · confirmed
+- **c11** כבר ברגע התאונה, עדיין בזירה, הבין גופר שהוא משותק.
+  - ציטוט: „כבר ברגע התאונה, עדיין בזירה, הבין גופר שהוא משותק.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 22 · confirmed
+- **c12** תשעה חודשים אחרי התאונה חזר גופר לביתו בטבעון מהשיקום הארוך בתל השומר.
+  - ציטוט: „תשעה חודשים מאוחר יותר חזר גופר לביתו בטבעון מהשיקום הארוך בתל השומר“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 23 · confirmed
+- **c13** גופר סיפר שהחליט להפסיק לקחת את התרופות שנתנו לו לשיכוך כאבים, ופתאום הכל התבהר.
+  - ציטוט: „ואז החלטתי להפסיק לקחת את כל התרופות שנתנו לי לשיכוך כאבים - ופתאום הכל התבהר“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 26 · confirmed
+- **c15** גופר אמר שלא הבין למה כיסא גלגלים הוא הפתרון היחיד ולמה אין מכשיר שמוליך אנשים.
+  - ציטוט: „לא הבנתי למה כיסא גלגלים הוא הפתרון היחיד, למה אין מכשיר שפשוט מוליך אנשים.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 11 · confirmed
+- **c4** לפי כלכליסט, בהיסטוריה הרפואית מתועדים מאות ניסיונות כושלים להעמיד משותקים ולגרום להם ללכת.
+  - ציטוט: „בהיסטוריה הרפואית מתועדים מאות ניסיונות כושלים להעמיד משותקים ולגרום להם ללכת“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 6 · confirmed
+- **c18** גופר סיפר שאף אחד לא האמין לו והתייחסו אליו כמו אל משוגע.
+  - ציטוט: „גם לי אף אחד לא האמין, והתייחסו אלי כמו אל משוגע.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 28 · confirmed
+- **c20** אודין, חברה רפואית שגופר הקים לאחר פרישתו מאלביט, התמחתה בבניית מכשירי MRI.
+  - ציטוט: „סטארט־אפ רפואי שהקים לאחר פרישתו מאלביט ושהתמחה בבניית מכשירי MRI“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 17 · confirmed
+- **c16** בראיון נאמר לגופר שהמכשיר יכול לסייע רק למי שידיו אינן משותקות ויכולות להשתמש בקביים, ולא למשותקי ארבע גפיים כמוהו.
+  - ציטוט: „המכשיר שלך יכול לסייע רק למי שידיו אינן משותקות ויכול להשתמש בקביים, לא למשותקי ארבע גפיים כמוך.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 10 · confirmed
+- **c24** גם חברות הון סיכון סירבו להשקיע בגופר, ושמן אינו מוזכר.
+  - ציטוט: „גם חברות הון סיכון, שאת שמן גופר אינו רוצה להזכיר, סירבו להשקיע בו“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 36 · confirmed
+- **c22** המדען הראשי נתן בגופר אמון, וב-2003 הסכים להוסיף שקל מקופת המדינה על כל שקל שגופר יביא.
+  - ציטוט: „רק המדען הראשי נתן בו אמון, וב־2003 הסכים לשים שקל מקופת המדינה על כל שקל שגופר יביא“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 35 · confirmed
+- **c23** כעבור כשנתיים נכנסה ארגו לחממת הטכניון, ושם הפכה את הדגם הראשון לאב-טיפוס עובד.
+  - ציטוט: „כעבור כשנתיים כבר נכנסה ארגו לפעילות בחממת הטכניון, שם הפכה את הדגם הראשון לאב־טיפוס עובד“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 35 · confirmed
+- **c26** לדברי גופר, החברה גייסה לאורך השנים כ-5 מיליון דולר.
+  - ציטוט: „לדברי גופר, לאורך השנים גייסה החברה כ־5 מיליון דולר.“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 37 · confirmed
+- **c27** לפי מאגר IVC, קרן ויטהלייף השקיעה בארגו כמיליון וחצי דולר.
+  - ציטוט: „על פי מאגר המידע של תעשיית ההייטק בישראל IVC, ויטהלייף השקיעה בארגו כמיליון וחצי דולר“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 37 · confirmed
+- **c25** כתבה ב-CNN קנתה לגופר פרסום בינלאומי, ובעקבותיה הגיעו עיתונים זרים ורשתות טלוויזיה.
+  - ציטוט: „כתבה אחת ב־CNN קנתה לו פרסום בינלאומי, ובעקבותיה הגיעו עוד עיתונים זרים ורשתות טלוויזיה“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 36 · confirmed
+- **c31** ב-ReWalk הטיה קלה של פלג הגוף העליון מפעילה את רגלי המתכת, וההליכה נעשית בעזרת קביים רגילים.
+  - ציטוט: „ב־ReWalk הטיה קלה של פלג הגוף העליון מפעילה את רגלי המתכת, וההליכה מתבצעת בעזרת קביים רגילים“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 34 · confirmed
+- **c51** גופר אמר שהאדם מכוון את המערכת באמצעות התקן עם כפתורים על פרק היד, והמכשיר אינו מוביל אותו.
+  - ציטוט: „The person directs the system using a device attached to the wrist that has buttons; it does not lead him“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 50 · confirmed
+- **c36** לפי אתר החברה, המכשיר דורש גפיים עליונות מתפקדות, פעילות לב-ריאות ופעילות עצם תקינות.
+  - ציטוט: „נוסף על יכולת שימוש בגפיים העליונות, דורש המכשיר פעילות לב־ריאות וצפיפות עצם תקינות“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 34 · confirmed
+- **c54** לפי JNS, בעלי שיתוק בעלי עצמות חלשות מאוד, ולכן ReWalk ממליצה להימנע משימוש על משטחים חלקים, משופעים או לא ישרים.
+  - ציטוט: „Paraplegics have very weak bones, so ReWalk encourages patients not to use the device on slippery, sloped or uneven surfaces.“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 11 · confirmed
+- **c32** לפי גופר, ה-ReWalk מאפשר הליכה הקרובה להליכה רגילה, כולל עלייה וירידה במדרגות ותנועה בשטחים משובשים.
+  - ציטוט: „ה־ReWalk מאפשר הליכה הקרובה להליכה רגילה, ואף מאפשרת עלייה וירידה במדרגות ותנועה בשטחים משובשים“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 34 · confirmed
+- **c35** לפי החברה, ה-ReWalk הוא המכשיר האישי היחיד שאושר ב-FDA לשימוש במדרגות ובמדרכות.
+  - ציטוט: „It is the only personal exoskeleton FDA-cleared for use on stairs and curbs.“
+  - [Lifeward, Medicare Finalizes Reimbursement for the ReWalk Personal Exoskeleton, 2024](https://golifeward.com/medicare) · שורה 18 · confirmed
+- **c62** רדי כויף, נסיין המכשיר, נפגע משני כדורים בגבו במהלך שירותו הצבאי בלבנון.
+  - ציטוט: „לראשונה מאז פילחו שני כדורים את גבו בעת שירותו הצבאי בלבנון, כויף מסתובב בחדר כשהוא עומד זקוף על שניים“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 5 · confirmed
+- **c63** לפי גלובס, ב-3 במאי 1988 גדוד צנחנים 202 פשט על העיירה מיידון בדרום לבנון, ושם נפצע כויף.
+  - ציטוט: „on May 3, 1988, one month before his scheduled release from the IDF, Paratrooper Battalion 202, in which he was serving, raided the town of Maidun in southern Lebanon“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 16 · confirmed
+- **c64** כויף נותר משותק מהמותניים ומטה והיה כבול לכיסא גלגלים 20 שנה.
+  - ציטוט: „Kaiuf was left paralyzed for life from his waist downwards, and was wheelchair-bound for 20 years“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 17 · confirmed
+- **c65** לפי גופר, כויף הלך 10 קילומטרים במרתון תל אביב עם המכשיר ללא בעיה.
+  - ציטוט: „our test pilot, Radi Kaiuf, walked 10 kilometers in the Tel Aviv Marathon with no problem“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 15 · confirmed
+- **c66** כויף אמר שכשעומדים רואים את העולם בגובה רגיל, וזה מחזיר את הכבוד העצמי.
+  - ציטוט: „When you stand, you see the world at your normal height.“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 18 · confirmed
+- **c67** לפי כויף, בתו אמרה לו שסוף סוף היא רואה אותו בגובה העיניים, כמו אבא אמיתי.
+  - ציטוט: „אבא, סוף סוף אני רואה אותך בגובה העיניים. עכשיו אני רואה אותך כמו אבא אמיתי“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 43 · confirmed
+- **c49** לפי מדיקל אקספרס, קפטן דרק הררה ממארינס ארצות הברית, שהשתתק באפגניסטן ואימן עם ReWalk, יהיה בין האמריקאים הראשונים שיחזיקו במכשיר.
+  - ציטוט: „Derek Herrera, a U.S. Marine Corps Captain who was paralyzed in Afghanistan and has trained with ReWalk, will be one of the first Americans to own the device.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 9 · confirmed
+- **c77** דרק הררה, חייל משוחרר מהמארינס, כתב שהטכנולוגיה שינתה את חייו לטובה פיזית, רגשית ופסיכולוגית.
+  - ציטוט: „I can unequivocally state that this technology has changed my life for the better physically, emotionally, and psychologically.“
+  - [Lifeward, Medicare Finalizes Reimbursement for the ReWalk Personal Exoskeleton, 2024](https://golifeward.com/medicare) · שורה 32 · confirmed
+- **c45** המוצר זכה לאישור CE האירופי, ולדברי גופר שיווקו באיטליה על ידי מרכז שיקום החל ב-2010.
+  - ציטוט: „לאחר בדיקות מדוקדקות זכה המוצר לאישור האיחוד האירופי, ה־CE, ולדברי גופר בימים אלה מתחיל שיווקו באיטליה על ידי מרכז שיקום לנכים“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 40 · confirmed
+- **c46** ה-ReWalk Personal הושק ב-2012 וזמין ברחבי אירופה.
+  - ציטוט: „Launched in 2012, the ReWalk Personal is currently available throughout Europe.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 33 · confirmed
+- **c52** ReWalk הוא השלד החיצוני הלביש הראשון שאושר על ידי ה-FDA לשימוש ביתי, לפי סיינטיפיק אמריקן.
+  - ציטוט: „the first wearable exoskeleton to be approved by the FDA for home use“
+  - [Scientific American, Robotic Exoskeleton Gets First-Ever FDA Approval](https://www.scientificamerican.com/podcast/episode/robotic-exoskeleton-gets-first-ever-fda-approval/) · שורה 8 · confirmed
+- **c47** מנכ"ל החברה לארי ג'סינסקי אמר שהמוצר ישפיע מיד ובאופן משנה חיים על פצועי חוט שדרה.
+  - ציטוט: „This revolutionary product will have an immediate, life-changing impact on individuals with spinal cord injuries“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 7 · confirmed
+- **c50** לפי ג'רוזלם פוסט, מחקרים הראו שמשתמשים משפרים את בריאות הלב וכלי הדם, עוצרים את אובדן רקמת השומן ומשפרים ביצועי שרירים ומערכת העיכול.
+  - ציטוט: „Studies have shown that users improve their cardiovascular health, halt the loss of fat tissue, and boost their muscle and gastrointestinal performance.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 45 · confirmed
+- **c55** ב-2014 משרד ענייני החיילים המשוחררים האמריקאי הסכים לשלם עבור שלדים חיצוניים לחיילים משוחררים זכאים עם פגיעות חוט שדרה.
+  - ציטוט: „In 2014, the U.S. Department of Veterans Affairs agreed to pay the cost of exoskeletons for eligible veterans with spinal-cord injuries.“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 15 · confirmed
+- **c61** לפי גלובס, משרד ענייני החיילים המשוחררים האמריקאי יקים 24 מרכזים בארצות הברית שיבדקו את יכולת פצועי חוט שדרה להשתמש במערכת.
+  - ציטוט: „will establish 24 centers all over the US to evaluate the ability of people with spinal cord injuries to use the system“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 21 · confirmed
+- **c71** ב-11 באפריל 2024 מדיקר סיים את קביעת ההחזר עבור שלדים חיצוניים אישיים.
+  - ציטוט: „On April 11, 2024, Medicare finalized its reimbursement for personal exoskeletons.“
+  - [Lifeward, Medicare Finalizes Reimbursement for the ReWalk Personal Exoskeleton, 2024](https://golifeward.com/medicare) · שורה 2 · confirmed
+- **c30** נשיא ארצות הברית ברק אובמה צפה במכשיר בביקורו בישראל בשנה הקודמת.
+  - ציטוט: „The device was viewed by US President Barack Obama during his visit to Israel last year.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 28 · confirmed
+- **c74** לפי מדיקל אקספרס, ReWalk זכה בפרסי ההמצאה הטובה ביותר מהמגזינים Popular Science ו-Time.
+  - ציטוט: „which has won "best invention" awards from Popular Science and Time magazines“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 10 · confirmed
+- **c29** במהלך העשור שחלף ארגו גדלה מסטארט-אפ קטן שבסיסו בישראל לחברה בינלאומית עם מטה בארצות הברית, בגרמניה ובישראל.
+  - ציטוט: „Over the past decade, Argo has grown from a small research and development start-up based in Israel to an international company with headquarters in the US, Germany, and Israel.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 32 · confirmed
+- **c60** מחיר המניה זינק ב-90% ביום אחד והגיע לכמעט 14.50 דולר.
+  - ציטוט: „the share price skyrocketed 90% in a single day, and has now reached almost $14.50, almost 140% above its low point“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 6 · confirmed
+- **c73** גופר עובד כיום על UPnRIDE, מכשיר זקוף על גלגלים שיאפשר למשתמשי כיסא גלגלים להיות ניידים בעמידה.
+  - ציטוט: „Currently, Dr. Goffer is at work on UPnRIDE, a product that would improve the quality of life for all wheelchair users.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 10 · confirmed
+- **c44** לפי JNS, ReWalk עולה כ-70,000 דולר, ורוב חברות הביטוח בארצות הברית סירבו לכסות אותו.
+  - ציטוט: „Because ReWalk costs approximately $70,000, many who could benefit from using it cannot afford it.“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 12 · confirmed
+- **c56** ביוני 2017 בית משפט בפלורידה קבע שחברת הביטוח Blue Cross Blue Shield of Florida חייבת לכסות מערכת ReWalk עבור מבוטח עם פגיעת חוט שדרה.
+  - ציטוט: „in June 2017, a Florida court ruled that Blue Cross Blue Shield of Florida must provide coverage of a ReWalk exoskeleton system for a plan member with a spinal-cord injury“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 16 · confirmed
+- **c57** לפי JNS, גופר ומומחים נוספים מאמינים שחברות ביטוח יכלו לחסוך כ-30,000 דולר למטופל בשנה.
+  - ציטוט: „Goffer and other experts believe insurance providers could save approximately $30,000 per patient annually“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 17 · confirmed
+- **c68** לדברי גופר, בישראל שבה הומצא המכשיר נכי צה"ל יישארו ישובים בכיסא גלגלים בעוד שבעולם ילכו.
+  - ציטוט: „דווקא בישראל שבה הומצא המכשיר הם יישארו ישובים בכיסא גלגלים“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 41 · confirmed
+- **c69** גופר סיפר ב-2016 שמנכ"ל משרד הביטחון דאז פנחס בוכריס, קצין הרפואה הראשי ומחלקת השיקום הסכימו, אך העניין נעלם.
+  - ציטוט: „When Pinchas Buchris was director general of the Ministry of Defense (two terms ago, S.S.), he agreed, the IDF chief medical officer agreed“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 23 · confirmed
+- **c70** משרד הביטחון הגיב שהנושא לא צלח מסיבות שונות.
+  - ציטוט: „but for various reasons, the matter did not work out“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 24 · confirmed
+- **c6** לפי JNS, התאונה שבה גופר נפל מרכב שטח ושבר את צווארו התרחשה ב-1996.
+  - ציטוט: „The story begins in 1996, when Amit Goffer, an accomplished academic who studied electrical and computer engineering in Israel and the United States, fell off an all-terrain vehicle“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 8 · confirmed
+- **c5** גופר סיפר שהשתחרר מתל השומר בינואר 1997.
+  - ציטוט: „אחרי שהשתחררתי מתל השומר, בינואר 1997, הכל היה מעורפל“
+  - [כלכליסט, 2010](https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html) · שורה 26 · confirmed
+- **c7** לפי מדיקל אקספרס, ה-ReWalk הומצא אחרי תאונת טרקטור ב-1997 שהותירה את גופר משותק בארבע גפיים.
+  - ציטוט: „ReWalk was invented after a tractor accident in 1997 left Dr. Goffer a quadriplegic.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 10 · confirmed
+- **c8** לפי סיינטיפיק אמריקן, גופר משותק בארבע גפיים בעקבות תאונת ATV ב-1997.
+  - ציטוט: „himself quadriplegic as the result of a 1997 ATV accident“
+  - [Scientific American, Robotic Exoskeleton Gets First-Ever FDA Approval](https://www.scientificamerican.com/podcast/episode/robotic-exoskeleton-gets-first-ever-fda-approval/) · שורה 8 · confirmed
+- **c34** לפי גלובס, ה-ReWalk מאפשר גם לטפס במדרגות באמצעות אלגוריתם ייחודי להרמת הרגליים.
+  - ציטוט: „This is done through a unique algorithm for picking up the legs differently.“
+  - [Globes, Israeli co ReWalk brings new hope to disabled](https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448) · שורה 19 · confirmed
+- **c33** לפי ג'רוזלם פוסט, על פי דיווחים המכשיר אינו מתאים לעלייה במדרגות.
+  - ציטוט: „However, it is reportedly not suitable for going up stairs.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 52 · confirmed
+- **c40** לפי מדיקל אקספרס, המשתמש צריך כוח בפלג הגוף העליון ולעבור כ-15 מפגשי אימון בני שעה כדי ללמוד ללכת.
+  - ציטוט: „Users must have upper body strength to manipulate crutches, (making ReWalk unsuitable for quadriplegics), and undergo some 15 one-hour training sessions to learn to walk.“
+  - [MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014](https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html) · שורה 6 · confirmed
+- **c41** לפי JNS, לימוד השימוש בשלד החיצוני לוקח בדרך כלל בין 12 ל-15 מפגשים.
+  - ציטוט: „It generally takes somewhere between 12 and 15 sessions to learn how to use the exoskeleton.“
+  - [JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again](https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/) · שורה 11 · confirmed
+- **c48** ג'רוזלם פוסט כתב שקפטן דרק האררה (בכתיב "Harare") ממארינס ארצות הברית, שמתאמן עם ReWalk, יהיה בין האמריקאים הראשונים שירכשו אותו.
+  - ציטוט: „Derek Harare, a paraplegic in the US Marine Corps who has been training with ReWalk, will be one of the first Americans to buy one.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 42 · confirmed
+- **c42** לפי ג'רוזלם פוסט, הדיווחים בתקשורת מעמידים את מחיר המכשיר על 65,000 עד 68,000 דולר.
+  - ציטוט: „The prices have not officially been publicized, but news reports give the cost as between $65,000 to $68,000.“
+  - [Jerusalem Post, FDA approves Israel's ReWalk device](https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975) · שורה 35 · confirmed
+- **c43** לפי סיינטיפיק אמריקן, מחיר יחידה הוא 69,500 דולר.
+  - ציטוט: „The green light from the FDA is a big step forward for the entire exoskeleton industry. The price for a unit is $69,500.“
+  - [Scientific American, Robotic Exoskeleton Gets First-Ever FDA Approval](https://www.scientificamerican.com/podcast/episode/robotic-exoskeleton-gets-first-ever-fda-approval/) · שורה 8 · confirmed
+- **c81** גופר היה מנכ"ל החברה בין 2001 ל-2012, ובין 2012 ל-2015 היה נשיאה וה-CTO שלה.
+  - ציטוט: „Dr. Goffer served as ReWalk's CEO from 2001 until 2012,“
+  - [BioSpace (ReWalk Robotics press release): ReWalk' Founder Dr. Amit Goffer To Retire](https://www.biospace.com/rewalk-founder-b-dr-amit-goffer-b-to-retire) · שורה 8 · confirmed
+- **c82** גופר היה מנכ"ל החברה בין 2001 ל-2012, ובין 2012 ל-2015 היה נשיאה וה-CTO שלה.
+  - ציטוט: „and has served as its President and Chief Technology Officer since 2012“
+  - [BioSpace (ReWalk Robotics press release): ReWalk' Founder Dr. Amit Goffer To Retire](https://www.biospace.com/rewalk-founder-b-dr-amit-goffer-b-to-retire) · שורה 8 · confirmed
+- **c-aud-20261127-1** בדצמבר 2015 הסכים משרד ענייני החיילים המשוחררים האמריקאי לשלם עבור שלדים חיצוניים לחיילים משוחררים זכאים עם פגיעות חוט שדרה.
+  - ציטוט: „The VA has agreed to pay for the powered exoskeleton for eligible paralyzed veterans with spinal cord injuries“
+  - [AP via WUSF, VA Sets National Policy For Robotic Legs For Paralyzed Vets, 21 Dec 2015](https://www.wusf.org/american-homefront/2015-12-21/va-sets-national-policy-for-robotic-legs-for-paralyzed-vets) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-2017 קבעה הרשות לשימועים מנהליים של מדינת פלורידה שחברת Blue Cross Blue Shield of Florida חייבת לכסות מערכת ReWalk למבוטח עם פגיעת חוט שדרה.
+  - ציטוט: „the State of Florida Division of Administrative Hearings held that there is“
+  - [ReWalk Robotics press release (PR Newswire), Florida Blue Cross Blue Shield to Cover ReWalk Exoskeleton..., 12 Jun 2017](https://www.prnewswire.com/news-releases/florida-blue-cross-blue-shield-to-cover-rewalk-exoskeleton-for-paralyzed-plan-member-following-court-decision-deeming-the-device-medically-necessary-300472169.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** גם בישראל, שבה הומצא המכשיר, הוא לא הגיע לנכי צה"ל לפחות עד 2016; באפריל 2025 דיווחה החברה על חייל משותק, הפצוע הראשון במלחמה שהלך שוב בעזרתו, ועל כך שאגף השיקום בוחן אותו עבור נכים נוספים.
+  - ציטוט: „becomes the first Israeli injured in the war to use an exoskeleton to stand and walk again“
+  - [Lifeward, Paralyzed Israeli Soldier Walks Again with Use of the ReWalk Personal Exoskeleton, 24 Apr 2025](https://golifeward.com/blog/paralyzed-israeli-soldier-walks-again-with-use-of-the-rewalk-personal-exoskeleton/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לא ידוע אם משרד הביטחון אימץ את המכשיר עבור נכי צה"ל נוספים
+  - ציטוט: „it is now evaluating the safety and effectiveness of the device for other paralyzed Veterans in Israel“
+  - [Lifeward, Paralyzed Israeli Soldier Walks Again with Use of the ReWalk Personal Exoskeleton, 24 Apr 2025](https://golifeward.com/blog/paralyzed-israeli-soldier-walks-again-with-use-of-the-rewalk-personal-exoskeleton/) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** כלכליסט, 2010 · press · https://www.calcalist.co.il/articles/0,7340,L-3413629,00.html
+- **src2** Jerusalem Post, FDA approves Israel's ReWalk device · press · https://m.jpost.com/health-and-science/fda-approves-israels-rewalk-device-enabling-paraplegics-to-walk-360975
+- **src3** MedicalXpress, ReWalk receives FDA approval, clearing the way for US sales, 7.2014 · press · https://medicalxpress.com/news/2014-07-rewalk-fda-sales.html
+- **src4** The Robot Report, ReWalk Robotics rebrands to Lifeward · press · https://www.therobotreport.com/rewalk-robotics-rebrands-to-lifeward-as-portfolio-expands/
+- **src5** JNS, Israeli inventor creates exoskeleton allowing paraplegics to walk again · press · https://www.jns.org/israeli-inventor-creates-exoskeleton-allowing-paraplegics-to-walk-again/
+- **src6** Globes, Israeli co ReWalk brings new hope to disabled · press · https://www.globes.co.il/en/article-israeli-co-rewalk-brings-new-hope-to-disabled-1001093448
+- **src7** Lifeward, Medicare Finalizes Reimbursement for the ReWalk Personal Exoskeleton, 2024 · organisation · https://golifeward.com/medicare
+- **src8** Scientific American, Robotic Exoskeleton Gets First-Ever FDA Approval · press · https://www.scientificamerican.com/podcast/episode/robotic-exoskeleton-gets-first-ever-fda-approval/
+- **src10** BioSpace (ReWalk Robotics press release): ReWalk' Founder Dr. Amit Goffer To Retire · press · https://www.biospace.com/rewalk-founder-b-dr-amit-goffer-b-to-retire
+- **src9001** AP via WUSF, VA Sets National Policy For Robotic Legs For Paralyzed Vets, 21 Dec 2015 · press · https://www.wusf.org/american-homefront/2015-12-21/va-sets-national-policy-for-robotic-legs-for-paralyzed-vets
+- **src9002** ReWalk Robotics press release (PR Newswire), Florida Blue Cross Blue Shield to Cover ReWalk Exoskeleton..., 12 Jun 2017 · organisation · https://www.prnewswire.com/news-releases/florida-blue-cross-blue-shield-to-cover-rewalk-exoskeleton-for-paralyzed-plan-member-following-court-decision-deeming-the-device-medically-necessary-300472169.html
+- **src9003** Lifeward, Paralyzed Israeli Soldier Walks Again with Use of the ReWalk Personal Exoskeleton, 24 Apr 2025 · organisation · https://golifeward.com/blog/paralyzed-israeli-soldier-walks-again-with-use-of-the-rewalk-personal-exoskeleton/
+
+## תמונות (6)
+
+- **m1** שלד חיצוני רובוטי לרגליים ולגב, מצולם בעמידה על רקע אפור.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BA%D0%B7%D0%BE%D2%9B%D0%B0%D2%A3%D2%9B%D0%B0.jpg · Wikimedia Commons · קרדיט: Soltanbekova Gulsezim · רישיון: CC BY-SA 4.0
+- **m8** שלד חיצוני צבאי מדגם HULC של לוקהיד מרטין על לובש בשיחה עם קצינים אמריקאים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Human_Universal_Load_Carrier.jpg · Wikimedia Commons · קרדיט: rdecom · רישיון: Public domain
+- **m9** מבט על אזור ההייטק של יקנעם, עיר שבה פועלות חברות טכנולוגיה רפואית.
+  - מקור: https://commons.wikimedia.org/wiki/File:StartupVillage-Yokneam_01.jpg · Wikimedia Commons · קרדיט: Unclefeet · רישיון: CC BY-SA 3.0
+- **m10** סריקת MRI המראה בקע בדיסק בצוואר, בחלק C6-C7 (איור כללי, לא של גופר).
+  - מקור: https://commons.wikimedia.org/wiki/File:C6-C7-disc-herniation-cevical-mri-scan.jpg · Wikimedia Commons · קרדיט: Anthonp · רישיון: CC BY-SA 3.0
+- **m11** מכשיר תמיכה מרצועות עור ומתכת ברגליים של אדם בבית באפריקה, שיקום לאחר פגיעת חוט שדרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Community_Rehabilitation_of_Spinal_Cord_Injury.jpg · Wikimedia Commons · קרדיט: Brainshedrach · רישיון: CC BY-SA 4.0
+- **m12** ילד בחליפת שיקום מרצועות וגומיות ליד מטפלת בחדר טיפול (חליפת Adeli, לא ReWalk).
+  - מקור: https://commons.wikimedia.org/wiki/File:ADELI_suit.jpg · Wikimedia Commons · קרדיט: ADELI Medical Center · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m2** סרט של הטכניון, שהפיק אולפן קדנצה, על חברת ReWalk ועל השלד החיצוני שהמציא בוגר הטכניון. · https://www.youtube.com/watch?v=Z6dReXS6934 · הטכניון - מכון טכנולוגי לישראל
+- **m3** סרטון של מדינת ישראל על טכנולוגיית ReWalk הישראלית, שעוזרת לאנשים בכיסא גלגלים ללכת שוב ושאושרה ב-FDA. · https://www.youtube.com/watch?v=Nb8v0H866wU · State of Israel
+- **m4** סרט של הטכניון על UPnRIDE, חברה שייסד בוגר הטכניון ד"ר עמית גופר לפיתוח פתרונות למשותקי ארבע גפיים. · https://www.youtube.com/watch?v=boSTQX2w1i8 · הטכניון - מכון טכנולוגי לישראל
+- **m5** ד"ר עמית גופר, ממציא UPnRIDE, מתאר איך הדבר נשמע ואיך הוא מרגיש. · https://www.youtube.com/watch?v=zz9BwzBMk_0 · טוגדר השקעות - Together investments
+- **m6** ראיון בכנס OurCrowd על האופן שבו UPnRIDE אפשר לאדם משותק בארבע גפיים לעמוד. · https://www.youtube.com/watch?v=AS91zTnJQ6k · YouTube
+
+## מחלוקות (6)
+
+- באיזו שנה אירעה התאונה?
+  - JNS: התאונה התרחשה ב-1996 ‹c6›
+  - גופר בכלכליסט: השתחרר מתל השומר בינואר 1997 ‹c5›
+  - מדיקל אקספרס: תאונת טרקטור ב-1997 ‹c7›
+  - סיינטיפיק אמריקן: תאונת ATV ב-1997 ‹c8›
+- האם ה-ReWalk מתאים לעלייה במדרגות?
+  - גופר בכלכליסט: כן, כולל עלייה וירידה במדרגות ותנועה בשטחים משובשים ‹c32›
+  - גלובס: כן, בעזרת אלגוריתם ייחודי להרמת הרגליים ‹c34›
+  - ג'רוזלם פוסט: על פי דיווחים, המכשיר אינו מתאים לעלייה במדרגות ‹c33›
+- כמה מפגשי אימון צריך?
+  - מדיקל אקספרס: כ-15 מפגשים בני שעה, ונדרש כוח בפלג הגוף העליון ‹c40›
+  - JNS: בדרך כלל בין 12 ל-15 מפגשים ‹c41›
+- איך מאוית שם החייל האמריקאי?
+  - ג'רוזלם פוסט: "Harare" ‹c48›
+  - מדיקל אקספרס: הררה ‹c49›
+- כמה עולה המכשיר?
+  - ג'רוזלם פוסט: לפי דיווחים, 65,000 עד 68,000 דולר ‹c42›
+  - סיינטיפיק אמריקן: 69,500 דולר ליחידה ‹c43›
+  - JNS: כ-70,000 דולר ‹c44›
+- למה המכשיר לא הגיע לנכי צה"ל?
+  - גופר ב-2016: מנכ"ל משרד הביטחון דאז פנחס בוכריס, קצין הרפואה הראשי ומחלקת השיקום הסכימו, אך העניין נעלם ‹c69›
+  - משרד הביטחון: הנושא לא צלח מסיבות שונות ‹c70›
+
+## מה לא נמצא
+
+- לא ידוע אילו חברות הון סיכון סירבו להשקיע
+- לא ידוע אם משרד הביטחון אימץ את המכשיר עבור נכי צה"ל נוספים
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/InnovativeIsrael/VideoLibrary/Pages/ReWalk-another-life-chang
+- מחלוקת שנרשמה במחקר: שנת האישור של ה-FDA: מקורות מזכירים 2011 לשימוש בבתי חולים ויוני/יולי 2014 לשימוש אישי בבית וברחוב
+- מחלוקת שנרשמה במחקר: לא נמצא בחיפוש אישור לכך שגופר זכה בפרס ישראל
+- מחלוקת שנרשמה במחקר: נתוני כיסוי Medicare והטענה שה-ReWalk 'נחוץ רפואית' מגיעים בעיקר מהחברה ומארגון תומך, ולא אומתו במקור ממשלתי
+- מחלוקת שנרשמה במחקר: השנה ל-2001 מתייחסת להקמת Argo Medical Technologies, השם הקודם של ReWalk Robotics

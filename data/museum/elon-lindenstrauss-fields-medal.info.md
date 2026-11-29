@@ -1,0 +1,267 @@
+# דף מידע: אילון לינדנשטראוס, מתמטיקאי מירושלים, היה הישראלי הראשון שזכה במדליית פילדס
+
+`elon-lindenstrauss-fields-medal` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c2** פרופ' אילון לינדנשטראוס מהמכון איינשטיין למתמטיקה באוניברסיטה העברית בירושלים קיבל ב-19 באוגוסט 2010 את מדליית פילדס לשנת 2010.
+  - ציטוט: „Prof. Elon Lindenstrauss of the Einstein Institute of Mathematics at the Hebrew University of Jerusalem today received the Fields Medal for 2010“
+  - [EurekAlert, הודעת האוניברסיטה העברית](https://www.eurekalert.org/news-releases/554601) · שורה 4 · confirmed
+- **c22** לינדנשטראוס נולד בירושלים ב-1970 לנעמי וליורם לינדנשטראוס, מתמטיקאי וזוכה פרס ישראל במתמטיקה.
+  - ציטוט: „Elon Lindenstrauss was born in Jerusalem in 1970 to Naomi and Yoram Lindenstrauss, a mathematician and winner of the Israel Prize for Mathematics.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 43 · confirmed
+- **c1** אילון לינדנשטראוס היה הישראלי הראשון שזכה במדליית פילדס, המדליה שהוקמה על ידי המתמטיקאי הקנדי ג'ון צ'ארלס פילדס ונקראת על שמו.
+  - ציטוט: „He was the first Israeli to be awarded the medal established by and named after Canadian mathematician Prof. John Charles Fields.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 1 · confirmed
+- **c4** לינדנשטראוס קיבל את המדליה בהיידראבאד שבהודו, בפתיחת הקונגרס הבינלאומי של המתמטיקאים, שהאיחוד המתמטי הבינלאומי מכנס כל ארבע שנים.
+  - ציטוט: „Prof. Lindenstrauss received the medal today in Hyderabad, India, at the opening of the International Congress of Mathematicians, which is convened every four years by the International Mathematical Union.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 2 · confirmed
+- **c3** לפי ארגון ישראל21c, המדליה הוענקה על ידי האיחוד המתמטי הבינלאומי, והיא נחשבת למקבילה לפרס נובל.
+  - ציטוט: „an Israeli professor has been awarded the Fields Medal for Mathematics, said to be the equivalent of a Nobel Prize, by the International Mathematical Union.“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 4 · confirmed
+- **c9** לפי האיחוד המתמטי הבינלאומי, לינדנשטראוס קיבל את מדליית פילדס 2010 על תוצאותיו בנוקשות מידה בתורת הארגודיות וביישומיהן לתורת המספרים.
+  - ציטוט: „Elon Lindenstrauss is being awarded the 2010 Fields Medal for his results on measure rigidity in ergodic theory, and their applications to number theory.“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 2 · confirmed
+- **c32** לפי ישראל21c, המשפחה היא הסיבה העיקרית שלינדנשטראוס מציין להמשך הקריירה שלו באוניברסיטה העברית ולא בארצות הברית.
+  - ציטוט: „Family is the primary reason Lindenstrauss cites for his decision to pursue his career at the Hebrew University rather than in the United States“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 16 · confirmed
+- **c44** לינדנשטראוס אמר שבילה שנים רבות בפרינסטון בשלבים שונים בקריירה שלו.
+  - ציטוט: „I have spent many years in Princeton at various stages of my career“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 5 · confirmed
+- **c26** לינדנשטראוס הוא מתמטיקאי מהדור השני: אביו, פרופ' יורם לינדנשטראוס, הוא פרופסור אמריטוס במכון איינשטיין, זוכה פרס ישראל במתמטיקה וחבר האקדמיה הלאומית הישראלית למדעים.
+  - ציטוט: „His father, Prof Joram Lindenstrauss, is a professor emeritus at the Einstein Institute of Mathematics at the Hebrew University, an Israel Prize winner for mathematics“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 4 · confirmed
+- **c27** לפי ynet, דודו של לינדנשטראוס הוא מבקר המדינה מיכה לינדנשטראוס.
+  - ציטוט: „His uncle is Israel's State Comptroller Micha Lindenstrauss.“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 58 · confirmed
+- **c23** בגיל 18 ייצג לינדנשטראוס את ישראל באולימפיאדה הבינלאומית למתמטיקה וזכה במדליית ארד.
+  - ציטוט: „At 18, Elon Lindenstrauss represented Israel at the International Mathematics Olympics, where he won the Bronze Medal.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 43 · confirmed
+- **c24** לינדנשטראוס הוא בוגר תוכנית תלפיות של חיל האוויר, רס"ן במילואים בצה"ל וזוכה פרס ביטחון ישראל.
+  - ציטוט: „Prof. Elon Lindenstrauss is a graduate of the Talpiot program for outstanding students in the Israel Air Force, a reserve major in the Israel Defense Forces, and a winner of the Israel Defense Prize.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 5 · confirmed
+- **c39** לפי ישראל21c, לינדנשטראוס פרסם 35 מאמרים מאז 1995, והחל את דרכו מאוחר מהרגיל כי התנדב לשירות נוסף.
+  - ציטוט: „Lindenstrauss, who has published 35 papers since 1995, started even later than usual, because he volunteered for extra service.“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 14 · confirmed
+- **c61** לפי האיחוד המתמטי הבינלאומי, לינדנשטראוס קיבל תואר ראשון במתמטיקה ופיזיקה ב-1991 ותואר שני במתמטיקה ב-1995, כולם באוניברסיטה העברית.
+  - ציטוט: „B.Sc. in Mathematics and Physics, The Hebrew University of Jerusalem, Israel, 1991; M.Sc. in Mathematics, The Hebrew University, 1995“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 8 · confirmed
+- **c25** לפי האיחוד המתמטי הבינלאומי, הדוקטורט של לינדנשטראוס באוניברסיטה העברית היה בשנת 1999 בנושא תכונות אנטרופיה של מערכות דינמיות, בהנחיית פרופ' בנימין וייס.
+  - ציטוט: „Ph.D. in Mathematics, The Hebrew University, 1999. Thesis Title: Entropy Properties of Dynamical Systems. Thesis advisor: Prof. Benjamin Weiss.“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 8 · confirmed
+- **c31** לפי גלובס, לינדנשטראוס היה חבר במכון ללימודים מתקדמים בפרינסטון, פרופסור עוזר בסטנפורד וחבר אורח במכון קורנט.
+  - ציטוט: „He has been a Member at the Institute for Advanced Study at Princeton University, an assistant professor at Stanford University, and visiting member at the Courant Institute of Mathematical Sciences.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 44 · confirmed
+- **c30** לפי פרינסטון, לינדנשטראוס הגיע לפרינסטון ב-2004 וצפוי היה להישאר בסגל עד 1 בספטמבר, אז יצטרף לסגל האוניברסיטה העברית.
+  - ציטוט: „Lindenstrauss, who came to Princeton in 2004, will remain on faculty until Sept. 1, when he will join the faculty of the Hebrew University of Jerusalem in Israel.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 6 · confirmed
+- **c63** לפי ynet, לינדנשטראוס זכה בפרס סאלם בשנת 2004, בפרס החברה המתמטית האירופית ב-2004 ובפרס ארדש של האגודה המתמטית הישראלית לשנת 2009.
+  - ציטוט: „the Salem Prize for young mathematicians in 2004, the European Mathematical Union prize in 2004, the Erdos Prize of the Israel Mathematical Union for 2009“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 59 · confirmed
+- **c64** לפי ynet, לינדנשטראוס זכה גם בפרס פרמה למתמטיקה של המכון למתמטיקה בטולוז.
+  - ציטוט: „and the Fermat Prize for Mathematics of the Toulouse Mathematics Institute.“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 59 · confirmed
+- **c62** לפי האיחוד המתמטי הבינלאומי, לינדנשטראוס זכה בפרס סאלם בשנת 2003.
+  - ציטוט: „European Mathematical Society Prize 2004; Salem Prize 2003; Clay Mathematical Institute Long Term Prize Fellow 2003-2005“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 12 · confirmed
+- **c15** לפי הנימוק למדליה, לינדנשטראוס פיתח כלים תיאורטיים חזקים במיוחד בתורת הארגודיות, תחום שפותח במקור להבנת מכניקה שמימית.
+  - ציטוט: „extraordinarily powerful theoretical tools in ergodic theory, a field of mathematics initially developed to understand celestial mechanics.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 10 · confirmed
+- **c16** תורת הארגודיות החלה בשנות ה-30 בעבודת מתמטיקאים ובהם ג'ון פון נוימן, והיא זכתה לעניין רחב בקרב חוקרים.
+  - ציטוט: „Originated in the 1930s by mathematicians including John von Neumann, it has grown to be of wide interest to researchers“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 9 · confirmed
+- **c10** לפי האיחוד המתמטי הבינלאומי, לינדנשטראוס חולל התקדמות מרחיקת לכת בתורת הארגודיות, העוסקת בהעתקות משמרות מידה.
+  - ציטוט: „Lindenstrauss has made far-reaching advances in ergodic theory, the study of measure preserving transformations.“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 4 · confirmed
+- **c21** לפי ynet, לובוצקי אמר שהפרס ניתן על עבודה המשתמשת במערכות הסתברותיות ודינמיות לפתרון בעיות בתורת המספרים.
+  - ציטוט: „for work that uses probabilistic and dynamic systems for solving problems in number theory“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 55 · confirmed
+- **c11** יחד עם איינזידלר וקטוק הוא הוכיח את השערת פורסטנברג ומרגוליס בהנחה נוספת של אנטרופיה חיובית.
+  - ציטוט: „jointly with Einsiedler and Katok, he established the conjecture under a further hypothesis of positive entropy.“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 4 · confirmed
+- **c12** לפי האיחוד המתמטי הבינלאומי, לינדנשטראוס פתר את השערת הייחודיות הקוונטית הארגודית האריתמטית של רודניק וסרנק בתורת הצורות המודולריות.
+  - ציטוט: „Lindenstrauss resolved the arithmetic quantum unique ergodicity conjecture of Rudnick and Sarnak in the theory of modular forms.“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · שורה 4 · confirmed
+- **c13** לינדנשטראוס ידוע גם ביישום תורת הארגודיות לבעיה ותיקה בתורת המספרים, השערת ליטלווד.
+  - ציטוט: „Lindenstrauss is also known for applying ergodic theory to a longstanding problem in number theory known as the Littlewood Conjecture.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 12 · confirmed
+- **c14** לפי פיטר סרנק, הבעיה קשה כל כך עד שכל מי שניסה אותה יצא ממנה בידיים ריקות.
+  - ציטוט: „The problem is so notoriously difficult that everyone else who has tried it has come away with their fingers burnt and with nothing to say,“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 13 · confirmed
+- **c17** לפי ישראל21c, במשך עשר השנים האחרונות לינדנשטראוס התקדם בהבנת השערת ליטלווד.
+  - ציטוט: „For the past 10 years he has been making strides in understanding the Littlewood Conjecture“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 10 · confirmed
+- **c55** אפים זלמנוב אמר שלינדנשטראוס עובד בתחום מופשט ומורכב להפליא, גם במושגי המתמטיקה.
+  - ציטוט: „Elon is working in an incredibly abstract and complicated area, even for mathematics,“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 14 · confirmed
+- **c42** לינדנשטראוס אמר שקיבל את הפרס על סדרת פרויקטים, חלקם יחד עם שותפים, ושאחת השמחות היא היכולת לאחד כוחות עם מתמטיקאים אחרים.
+  - ציטוט: „I received the award for a series of projects, some of them undertaken with partners. One of the joys here is the ability join forces with other mathematicians“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 52 · confirmed
+- **c41** לינדנשטראוס סיפר שידע על הפרס כבר שישה חודשים, ונאמר לו לשמור זאת בסוד והוא עשה כך.
+  - ציטוט: „I've known about the award for six months, but I was told to keep it a secret so I did,“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 50 · confirmed
+- **c43** לפי ערוץ 7, לינדנשטראוס ידע כחצי שנה שזכה בפרס ואמר שהופתע כשנודע לו על הכבוד.
+  - ציטוט: „Lindenstrauss, who has known for about six months that he had won the award, said he was surprised when he heard about the honor.“
+  - [Israel National News](https://www.israelnationalnews.com/news/139219) · שורה 10 · confirmed
+- **c6** לפי אוניברסיטת פרינסטון, הפרסים הוענקו ביום חמישי, 19 באוגוסט, בטקס הפתיחה של הקונגרס הבינלאומי של המתמטיקאים בהיידראבאד שבהודו.
+  - ציטוט: „The awards for outstanding mathematical achievement were presented Thursday, Aug. 19, at the opening ceremony of the International Congress of Mathematicians in Hyderabad, India.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 7 · confirmed
+- **c5** את המדליה הגישה ללינדנשטראוס נשיאת הודו, פראתיבה פטיל.
+  - ציטוט: „The medal was presented to him by Shrimati Pratibha Patil, the president of India.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 2 · confirmed
+- **c7** המדליה הוענקה השנה לשלושה זוכים נוספים לצד לינדנשטראוס.
+  - ציטוט: „The medal this year was awarded to three others in addition to Lindenstrauss.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 3 · confirmed
+- **c8** לפי פרינסטון, שאר זוכי מדליית פילדס השנה היו סדריק וילאני, נגו באו צ'או וסטניסלב סמירנוב.
+  - ציטוט: „Cédric Villani of the Institut Henri Poincaré in Paris, Ngo Bao Chau of the Université Paris-Sud, and Stanislav Smirnov of the Université de Genève.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 14 · confirmed
+- **c53** לפי טאבלט, בקונגרס בהיידראבאד ישראל הייתה מיוצגת ביתר בין המרצים שהוזמנו לשאת דברים.
+  - ציטוט: „The depth of Israeli mathematics was showcased at the Congress of Mathematicians meeting in Hyderabad, India, where Israel was overrepresented among the lecturers chosen to address the gathering“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 10 · confirmed
+- **c60** לפי פרינסטון, מדליות פילדס מוענקות אחת לארבע שנים למתמטיקאים עד גיל 40, ובין שניים לארבעה יכולים לקבלן בכל פעם.
+  - ציטוט: „Fields Medals are awarded every four years to mathematicians no older than 40, and two to four mathematicians can receive them each time they are presented.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 16 · confirmed
+- **c65** לפי גלובס, מדליית פילדס מוענקת על ידי מכון פילדס הקנדי, מרכז למחקר מתמטי בטורונטו.
+  - ציטוט: „The Fields Medal is awarded by Canada's Fields Institute, a center for mathematical research activity in Toronto.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 45 · confirmed
+- **c50** לפי טאבלט, זו הייתה הפעם הראשונה שמדליית פילדס הוענקה למתמטיקאי יליד ישראל.
+  - ציטוט: „This was the first time a Fields Medal had gone to an Israeli-born mathematician.“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 5 · confirmed
+- **c51** לפי טאבלט, העובדה שהמדליה חמקה ממתמטיקאים ישראלים עד אשתקד מפתיעה, מאחר שחלק גדול מזוכי מדליית פילדס הם ממוצא יהודי.
+  - ציטוט: „That the Fields Medal eluded Israeli mathematicians until last year is surprising, as a large proportion of Fields Medal winners are of Jewish descent.“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 6 · confirmed
+- **c36** נשיא האוניברסיטה העברית, פרופ' מנחם בן-ששון, אמר שישראל היא אכן מעצמה במתמטיקה אך עד כה לא זכתה במדליית פילדס.
+  - ציטוט: „Israel is indeed a mathematics 'power,' but hadn't yet won this top Fields Medal until now.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 10 · confirmed
+- **c57** לפי אוניברסיטת פרינסטון, מדליית פילדס מגיעה עם פרס כספי של כ-13,300 דולר.
+  - ציטוט: „the awards bring a cash prize of about $13,300“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 16 · confirmed
+- **c58** לפי גלובס, לינדנשטראוס יקבל פרס של 15,000 דולר קנדי, סכום קטן יחסית לפרס נובל של מיליון דולר.
+  - ציטוט: „Lindenstrauss will win a C$15,000 prize, a rather small amount in comparison with the $1 million Noble Prize awards.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 40 · confirmed
+- **c59** לפי ישראל21c, הפרס הכספי הוא 15,000 דולר קנדי, שהם 14,460 דולר או 54,760 שקלים.
+  - ציטוט: „With a cash prize of 15,000 Canadian dollars ($14,460 or 54,760 shekels), it recognizes significant achievements as well as promising potential in mathematicians up to the age of 40.“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 11 · confirmed
+- **c35** לפי גלובס, ראש הממשלה נתניהו אמר ללינדנשטראוס שזהו הישג גדול עבורו ועבור מדינת ישראל ושהם גאים בו.
+  - ציטוט: „This is a great achievement both for yourself and the State of Israel and we are proud of you.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 41 · confirmed
+- **c18** לפי פרופ' אלכס לובוצקי, לינדנשטראוס קיבל את המדליה על מחקרו שפתר כמה מהבעיות הקשות והמורכבות ביותר בתורת המספרים.
+  - ציטוט: „Prof. Lindenstrauss received the Fields Medal in recognition of his research solving some of the most difficult and complex problems in number theory.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 7 · confirmed
+- **c19** לובוצקי הדגיש שעבודתו של לינדנשטראוס נשענת היטב על שיטות שפיתחו מתמטיקאים באוניברסיטה העברית.
+  - ציטוט: „has a strong basis in methods developed by mathematicians at the Hebrew University.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 7 · confirmed
+- **c38** בן-ששון אמר שאנשים כמו לינדנשטראוס ראויים להיחשב "גיבורי תרבות" ישראליים.
+  - ציטוט: „He said that people such as Lindenstrauss should be considered Israeli "cultural heroes."“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 10 · confirmed
+- **c37** בן-ששון אמר שמגבלת הגיל של 40 היא מכשול לחוקרים ישראלים צעירים, שמתחילים קריירה אקדמית מאוחר יותר בגלל השירות הצבאי.
+  - ציטוט: „The age limit of 40 for winning it is definitely an obstacle for young Israeli researchers who have to begin their academic careers later than others because of their military obligations,“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 10 · confirmed
+- **c66** בן-ששון אמר ל-ynet שעד כה אף חוקר ישראלי לא זכה בפרס, אך לינדנשטראוס מוכיח שמוכשרים יכולים להתמודד גם עם מכשול גיל זה.
+  - ציטוט: „Israel is a mathematical power, but till now no Israeli researcher had won this prize,“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 60 · confirmed
+- **c20** לפי סרנק, לינדנשטראוס מקסים, צנוע מאוד וחושב עמוק.
+  - ציטוט: „He is charming, a very modest guy and a very deep thinker.“
+  - [אוניברסיטת פרינסטון, 20.8.2010](https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work) · שורה 8 · confirmed
+- **c40** לינדנשטראוס אמר ל-ynet שההרגשה מוזרה מעט ושהוא לא רגיל לדבר עם עיתונאים.
+  - ציטוט: „The feeling is a little odd, I'm not used to speaking to journalists.“
+  - [Ynetnews, 2010](https://www.ynetnews.com/article/3939799) · שורה 45 · confirmed
+- **c52** לפי טאבלט, לינדנשטראוס סירב להתראיין לכתבה, והוא בנו של המתמטיקאי יורם לינדנשטראוס.
+  - ציטוט: „Fields Medal winner Lindenstrauss (who declined to be interviewed for this piece) is the son of mathematician Joram Lindenstrauss, an eminent figure in his own right.“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 10 · confirmed
+- **c45** לפי ישראל21c, לינדנשטראוס אמר מהודו למחרת שעדיין יש לו הרבה מה להשיג מקצועית.
+  - ציטוט: „Speaking to ISRAEL21c from India the following day, the tired but elated mathematician says he still has much to accomplish professionally“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 6 · confirmed
+- **c28** לינדנשטראוס נשוי ואב לשלושה ילדים, והמשפחה מתגוררת בירושלים.
+  - ציטוט: „He is married and the father of three children. The family lives in Jerusalem.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 5 · confirmed
+- **c33** לינדנשטראוס אמר שהקל עליו לחזור שיש בישראל קהילה מתמטית נפלאה.
+  - ציטוט: „What made it easier is that there is a wonderful mathematical community in Israel“
+  - [Israel21c, Akin to a Nobel win](https://archive.israel21c.org/akin-to-a-nobel-win/) · שורה 17 · confirmed
+- **c34** לפי גלובס, לינדנשטראוס סיפר לראש הממשלה נתניהו על הפיתויים הרבים בעולם למרצים ישראלים מובילים ועל רצונו להישאר באוניברסיטה העברית למרותם.
+  - ציטוט: „Prof. Lindenstrauss told Prime Minister Netanyahu of the many temptations around the world for leading Israeli lecturers and of his desire to stay at the Hebrew University in spite of them.“
+  - [Globes, 2010](https://en.globes.co.il/en/article-1000582933) · שורה 42 · confirmed
+- **c56** לפי טאבלט, למרות הפיתוי של הצעות ממוסדות מובילים בחו"ל, רבים מהטובים ביותר בוחרים להישאר בישראל.
+  - ציטוט: „Notwithstanding the temptation of offers at leading institutions abroad, many of the best elect to stay in Israel.“
+  - [Tablet Magazine](https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory) · שורה 12 · confirmed
+- **c29** לינדנשטראוס הוא פרופסור באוניברסיטה העברית מאז 2008.
+  - ציטוט: „He has been a professor at the Hebrew University since 2008.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 5 · confirmed
+- **c49** המכון איינשטיין למתמטיקה באוניברסיטה העברית נוסד ב-1925, עם פתיחת האוניברסיטה.
+  - ציטוט: „The Einstein Institute of Mathematics at the Hebrew University was founded in 1925, concurrent with the opening of the university.“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 11 · confirmed
+- **c48** לפי לובוצקי, בשנתיים האחרונות חמישה חוקרים מהמכון זכו במענקי מחקר של האיחוד האירופי.
+  - ציטוט: „In the last two years five of the institute's researchers won European Union scientific grants“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 11 · confirmed
+- **c46** לובוצקי אמר שלמרות הישגים נמוכים של תלמידי ישראל במבחנים בינלאומיים בשנים האחרונות, ישראל עדיין בצמרת במחקר מתמטי מצטיין.
+  - ציטוט: „despite the fact that Israeli schoolchildren have ranked poorly in recent years in international tests in mathematics, Israel is still among the elite in outstanding mathematical research“
+  - [האוניברסיטה העברית, הודעה לעיתונות, 2010](https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html) · שורה 8 · confirmed
+- **c-audit-1** לפי האיגוד המתמטי הבינלאומי, לינדנשטראוס זכה בפרס החברה המתמטית האירופית ב-2004.
+  - ציטוט: „European Mathematical Society Prize 2004“
+  - [International Mathematical Union, ICM 2010, עמוד הזוכה](https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html) · audit 27.11 · confirmed
+
+## מקורות (9)
+
+- **src1** EurekAlert, הודעת האוניברסיטה העברית · organisation · https://www.eurekalert.org/news-releases/554601
+- **src2** Globes, 2010 · press · https://en.globes.co.il/en/article-1000582933
+- **src3** האוניברסיטה העברית, הודעה לעיתונות, 2010 · organisation · https://newswire.ca/news-releases/hebrew-university-professor-first-israeli-to-win-top-mathematics-medalconsidered-equivalent-to-nobel-545286062.html
+- **src4** Israel21c, Akin to a Nobel win · press · https://archive.israel21c.org/akin-to-a-nobel-win/
+- **src5** International Mathematical Union, ICM 2010, עמוד הזוכה · official · https://www.mathunion.org/fileadmin/IMU/ICM2010/offline/www.icm2010.in/prize-winners-2010/fields-medal-elon-lindenstrauss.html
+- **src6** אוניברסיטת פרינסטון, 20.8.2010 · organisation · https://www.princeton.edu/news/2010/08/20/lindenstrauss-wins-prestigious-fields-medal-mathematics-work
+- **src7** Ynetnews, 2010 · press · https://www.ynetnews.com/article/3939799
+- **src8** Tablet Magazine · press · https://www.tabletmag.com/sections/israel-middle-east/articles/number-theory
+- **src9** Israel National News · press · https://www.israelnationalnews.com/news/139219
+
+## תמונות (8)
+
+- **m1** דיוקן של אילון לינדנשטראוס מחייך, עם משקפיים וחולצה כחולה, על רקע ענפים ירוקים; הצילום בברקלי, קליפורניה, ב-2014.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elon_Lindenstrauss_2014.jpg · Wikimedia Commons · קרדיט: George Bergman · רישיון: CC BY-SA 4.0
+- **m5** שני צדי מדליית פילדס זה לצד זה על רקע בד אדום: מימין הכיתוב ומשמאל פני ארכימדס.
+  - מקור: https://commons.wikimedia.org/wiki/File:FieldsMedalFrontAndBack.jpg · Wikimedia Commons · קרדיט: Stefan Zachow of the International Mathematical Union; retouched by King of Hearts · רישיון: Public domain
+- **m14** תצלום קבוצתי של משתתפי קונגרס המתמטיקאים הבינלאומי בציריך, 1932.
+  - מקור: https://commons.wikimedia.org/wiki/File:International_Congress_of_Mathematicians%2C_1932%2C_group_portrait_%28ETH-BIB-Portr_10680-FL%29.tiff · Wikimedia Commons · קרדיט: Johannes Meiner · רישיון: Public domain
+- **m15** זוכי מדליית פילדס בכנס המתמטיקאים הבינלאומי בסיאול, 2014, עם ילדים על הבמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Four_Fields_medallists_plus_epsilon.jpg · Wikimedia Commons · קרדיט: Monsoon0 · רישיון: CC BY-SA 4.0
+- **m17** פרופ' בנימין מזר מלווה את דאג המרשלד בספריית האוניברסיטה העברית, ירושלים, 1959.
+  - מקור: https://commons.wikimedia.org/wiki/File:Benjamin_Mazar_-_Dag_Hammarskjold_1959.jpg · Wikimedia Commons · קרדיט: Moshe Pridan · רישיון: Public domain
+- **m18** כפר הסטודנטים של האוניברסיטה העברית, ובמרחק מבט אל העיר העתיקה ואל כיפת הסלע בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:East-Jerusalem_-_Hosted_by_Yuval_%282%29_%285364649353%29.jpg · Wikimedia Commons · קרדיט: TijsB from Den Haag (The Hague), The Netherlands · רישיון: CC BY-SA 2.0
+- **m19** בניין אבן עם חלונות ושיחים בקמפוס הר הצופים של האוניברסיטה העברית בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Har_Hatsofim_IMG_7694.jpg · Wikimedia Commons · קרדיט: Deror avi · רישיון: CC BY-SA 3.0
+- **m20** גבר מעיין בספר בין מדפי ספרייה, בצילום מארכיון האוניברסיטה העברית בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hebrew_University_of_Jerusalem_%28997008136320305171%29.jpg · Wikimedia Commons · קרדיט: Benno Rothenberg · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m7** דיווח של האוניברסיטה העברית על פרופ' אילון לינדנשטראוס מהמכון איינשטיין למתמטיקה, זוכה מדליית פילדס 2010 (סרט של המוסד על עצמו). · https://www.youtube.com/watch?v=5IP3Z1fEHcg · Hebrew University of Jerusalem
+- **m8** סרטון של האוניברסיטה העברית על קבלת מדליית פילדס 2010 בידי פרופ' אילון לינדנשטראוס מהמכון איינשטיין (סרט של המוסד על עצמו). · https://www.youtube.com/watch?v=S3nVp2AOOD0 · Hebrew University of Jerusalem
+- **m9** דיווח חדשותי באנגלית על פרופסור ישראלי שזכה במדליית פילדס, שמוענקת אחת לארבע שנים. · https://www.youtube.com/watch?v=A_tIMepGccY · NoteworthyNews
+- **m10** תיעוד של הענקת מדליות פילדס 2010 בקונגרס הבינלאומי של המתמטיקאים בהיידראבאד, לארבעת הזוכים: נגו, וילאני, לינדנשטראוס וסמירנוב. · https://www.youtube.com/watch?v=YaygWWCDzeQ · viXra Admin
+- **m11** הרצאה מיוחדת של אילון לינדנשטראוס, כזוכה מדליית פילדס, בקונגרס הבינלאומי של המתמטיקאים 2010 בהיידראבאד, על שוויון התפלגות במרחבים הומוגניים ותורת המספרים. · https://www.youtube.com/watch?v=JzJaWiM8roU · Armando Cavero
+
+## מחלוקות (4)
+
+- מתי הצטרף לינדנשטראוס לסגל האוניברסיטה העברית?
+  - האוניברסיטה העברית: הוא פרופסור אצלה מאז 2008 ‹c29›
+  - אוניברסיטת פרינסטון: הוא היה צפוי להישאר בסגל פרינסטון עד 1 בספטמבר, ואז להצטרף לסגל האוניברסיטה העברית ‹c30›
+- באיזו שנה זכה בפרס סאלם?
+  - האיחוד המתמטי הבינלאומי: בשנת 2003 ‹c62›
+  - ynet: בשנת 2004 ‹c63›
+- מי מעניק את מדליית פילדס?
+  - ישראל21c: האיחוד המתמטי הבינלאומי ‹c3›
+  - גלובס: מכון פילדס הקנדי, מרכז למחקר מתמטי בטורונטו ‹c65›
+- מהו הפרס הכספי שמגיע עם המדליה?
+  - אוניברסיטת פרינסטון: כ-13,300 דולר ‹c57›
+  - גלובס: 15,000 דולר קנדי ‹c58›
+  - ישראל21c: 15,000 דולר קנדי, שהם 14,460 דולר או 54,760 שקלים ‹c59›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://www.wias-berlin.de/imu/archive/ICM2010/www.icm2010.in/prize-winners-2010/fields-me
+- מחלוקת שנרשמה במחקר: לא נמצאו מחלוקות. מקורות שונים מנסחים בצורה מעט שונה את תחום עבודתו, אך הניסוח הרשמי של הפרס אחיד.

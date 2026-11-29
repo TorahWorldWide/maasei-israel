@@ -1,0 +1,296 @@
+# דף מידע: ארנסט צ׳יין, פליט יהודי מברלין, הפך את הפניצילין לתרופה וזכה בפרס נובל
+
+`ernst-chain-penicillin-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c8** צ׳יין היה יהודי יליד ברלין, והבין עם עליית היטלר לשלטון שימיו בגרמניה ספורים.
+  - ציטוט: „Chain was Jewish, born in Berlin, and he sensed, when Hitler came to power, that his days in Germany were numbered.“
+  - [Linda Hall Library, Scientist of the Day: Ernst Boris Chain](https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/) · שורה 6 · confirmed
+- **c2** צ׳יין היה ביולוג יהודי שנאלץ לברוח מגרמניה לאחר עליית הנאצים.
+  - ציטוט: „Dr. Ernst Boris Chain, a Jewish biologist who was forced to flee Germany after the advent of the Nazis“
+  - [JTA, ידיעה בארכיון על ביולוג פליט יהודי שזכה בנובל על הפניצילין](https://www.jta.org/archive/jewish-refugee-biologist-co-winner-of-nobel-award-for-work-on-penicillin) · שורה 2 · confirmed
+- **c11** עד שנות ה-40 חתכים ושריטות קלים עדיין עלולים היו להיות קטלניים.
+  - ציטוט: „as late as the 1940s, minor cuts and scrapes could still prove fatal.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 6 · confirmed
+- **c62** צ׳יין, פלורי ועמיתיהם הצליחו בתחילת שנות ה-40 להפיק פניצילין טהור באופן שיטתי ולחקור את תכונותיו.
+  - ציטוט: „Ernst Boris Chain, Howard Florey, and their colleagues succeeded in systematically producing a pure form of penicillin at the beginning of the 1940s“
+  - [NobelPrize.org, עובדות על Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/facts/) · שורה 9 · confirmed
+- **c36** עד 1943 נכנסה התרופה לשימוש רפואי רגיל בקרב חיילי בעלות הברית.
+  - ציטוט: „by 1943, the drug went into regular medical use for Allied troops.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 14 · confirmed
+- **c1** ארנסט בוריס צ׳יין נולד ב-19 ביוני 1906 בברלין, בנו של ד״ר מיכאל צ׳יין, כימאי ותעשיין.
+  - ציטוט: „Ernst Boris Chain was born on June 19, 1906, in Berlin, his father, Dr. Michael Chain, being a chemist and industrialist.“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 1 · confirmed
+- **c3** צ׳יין היה ממוצא רוסי-גרמני-יהודי.
+  - ציטוט: „Chain, a recent immigrant to England, was of Russian-German-Jewish descent.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 13 · confirmed
+- **c22** צ׳יין ואדוארד אברהם פיתחו שיטה מוצלחת לטיהור וריכוז של פניצילין.
+  - ציטוט: „Chain, along with another chemist, Edward Penley Abraham, worked out a successful technique for purifying and concentrating penicillin.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 18 · confirmed
+- **c26** ב-24 באוגוסט 1940 דיווחו פלורי וצ׳יין על ממצאיהם ב-Lancet.
+  - ציטוט: „On August 24, 1940, Florey and Chain reported their findings in the Lancet“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 24 · confirmed
+- **c51** צ׳יין הוענק לתואר אביר על ידי המלכה אליזבת השנייה ב-1969.
+  - ציטוט: „Chain was knighted by Queen Elizabeth II in 1969.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 20 · confirmed
+- **c17** לפי Science History Institute, ב-1938 החליטו פלורי וצ׳יין לחקור חומרים אנטיבקטריאליים שמייצרים מיקרואורגניזמים, ובהם פניצילין.
+  - ציטוט: „In 1938, while the lysozyme research was concluding and during a rare period of great camaraderie, Florey and Chain decided to study“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 17 · confirmed
+- **c18** לפי NobelPrize.org, ב-1939 החל צ׳יין עם פלורי מחקר שיטתי של חומרים אנטיבקטריאליים שמייצרים מיקרואורגניזמים.
+  - ציטוט: „In 1939 he began, with H. W. (now Sir Howard) Florey, a systematic study of antibacterial substances produced by micro-organisms.“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 3 · confirmed
+- **c7** אביו של צ׳יין, כימאי תעשייתי, מת כשהיה בן 13 בלבד.
+  - ציטוט: „When Chain was only 13, his father, an industrial chemist, died.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 13 · confirmed
+- **c6** לפי JTA, צ׳יין היה אזרח בריטי מאז 1939 ומרצה באוניברסיטת אוקספורד.
+  - ציטוט: „has been a British citizen since 1939 and is a lecturer at Oxford University“
+  - [JTA, ידיעה בארכיון על ביולוג פליט יהודי שזכה בנובל על הפניצילין](https://www.jta.org/archive/jewish-refugee-biologist-co-winner-of-nobel-award-for-work-on-penicillin) · שורה 3 · confirmed
+- **c9** אמו ואחותו של צ׳יין נשארו בברלין ושם נספו במחנה ריכוז.
+  - ציטוט: „His mother and sister stayed in Berlin only to perish in a concentration camp.“
+  - [Cambridge Dept. of Biochemistry, Ernst Boris Chain](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/ernst-boris-chain) · שורה 5 · confirmed
+- **c12** כמעט לא היה מה שרופאים יכלו לעשות כשזיהום חיידקי חדר לזרם הדם.
+  - ציטוט: „Unfortunately, there was very little that physicians could do if a bacterial infection spread into a patient’s bloodstream.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 6 · confirmed
+- **c13** ב-1924 מת קלווין קולידג׳ הבן, בנו של נשיא ארה״ב, שבוע לאחר משחק טניס, בעקבות זיהום.
+  - ציטוט: „A week after his tennis game, Calvin Coolidge Jr died with the President and First Lady by his side.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 6 · confirmed
+- **c15** החומר התברר כלא יציב וקשה להפקה בצורה טהורה.
+  - ציטוט: „However, the substance proved to be unstable and difficult to produce in pure form.“
+  - [NobelPrize.org, עובדות על Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/facts/) · שורה 9 · confirmed
+- **c16** פלמינג לא חשב שאפשר יהיה לייצר פניצילין בהיקף המוני, והפסיק לעבוד עליו בשנות ה-30.
+  - ציטוט: „He did not think penicillin could ever be mass-produced, and he gave up working with it in the 1930s.“
+  - [Linda Hall Library, Scientist of the Day: Ernst Boris Chain](https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/) · שורה 9 · confirmed
+- **c14** פלמינג, שהשתכנע שאי אפשר להפוך את תמיסת העובש לתרופה שמישה, פנה לפרויקטים אחרים.
+  - ציטוט: „Convinced that it would be impossible to turn his mould solution into a useable drug, Fleming began working on other projects.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 8 · confirmed
+- **c19** לפי אנציקלופדיה, צ׳יין הדגיש שרק סקרנות מדעית טהורה הניעה אותו להתחיל לחקור פניצילין.
+  - ציטוט: „Chain emphasized that only purely scientific curiosity had motivated him to begin studying penicillin.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 126 · confirmed
+- **c20** קרן רוקפלר העניקה לבית הספר דאן מענק מחקר של 1,500 לירות לשנה.
+  - ציטוט: „the Rockefeller Foundation granted the Dunn School a 12-month research grant of £1,500“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 10 · confirmed
+- **c21** צ׳יין ופלורי התסכלו בתחילת עבודתם על הפניצילין מחוסר תמיכה של מועצת המחקר הרפואי.
+  - ציטוט: „Chain and Florey had been frustrated in the beginning of their penicillin work by lack of support from the Medical Research Council“
+  - [Royal College of Physicians, Sir Ernst Boris Chain](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain) · שורה 12 · confirmed
+- **c63** לפי Cambridge, היטלי הוא שהמציא את טכניקת החילוץ החוזר לטיהור פניצילין בכמות גדולה.
+  - ציטוט: „It was Heatley who devised the back-extraction technique for efficiently purifying penicillin in bulk“
+  - [Cambridge Dept. of Biochemistry, Ernst Boris Chain](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/ernst-boris-chain) · שורה 9 · confirmed
+- **c23** בתהליך המוקדם נדרשו גלונים רבים של מרק עובש כדי להפיק כמות קטנה שכיסתה ציפורן.
+  - ציטוט: „In this early process many gallons of mold broth were used to produce an amount just large enough to cover a fingernail.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 18 · confirmed
+- **c24** במרץ 1940 ביקש צ׳יין להזריק לשני עכברים דגימת פניצילין שהוא ואברהם הפיקו.
+  - ציטוט: „In March 1940 Chain ran down to a laboratory that maintained test animals and requested that two mice be injected with a sample of the penicillin he and Abraham had extracted.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 22 · confirmed
+- **c25** אחרי 16.5 שעות ארבעת העכברים שקיבלו פניצילין היו חיים, ואילו העכברים שלא טופלו מתו.
+  - ציטוט: „Sixteen-and-a-half hours later the four mice that had received penicillin were alive, but their untreated fellows were dead“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 23 · confirmed
+- **c27** בפברואר 1941 שוטר היה החולה הראשון עם זיהום שטופל בפניצילין בתקווה לריפוי.
+  - ציטוט: „In February a policeman became the first patient with an infection to be treated with penicillin in the hope of achieving a cure.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 25 · confirmed
+- **c28** מצבו של השוטר השתפר בתחילה, אך הפניצילין אזל לפני החלמה מלאה ומצבו הידרדר.
+  - ציטוט: „Although the officer’s condition initially improved, the supply of penicillin ran out before he could make a full recovery and his condition quickly worsened.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 12 · confirmed
+- **c31** לצורך הגידול נעשה שימוש בכלים רבים, כולל סירי לילה של בית חולים ומאות סירי חרס שהוזמנו במיוחד.
+  - ציטוט: „Soon all manner of vessels were being used, including hospital bedpans and hundreds of made-to-order ceramic pots.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 28 · confirmed
+- **c32** היטלי ביקש ממפעל קדרות בסטפורדשייר לייצר 500 סירי חרס.
+  - ציטוט: „Heatley sketched a novel design and asked a Staffordshire pottery to produce 500 ceramic pots.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 12 · confirmed
+- **c34** פלורי והיטלי טסו מעבר לאטלנטי בתחילת יולי 1941 כדי לזכות בסיוע ארה״ב.
+  - ציטוט: „Florey and Heatley flew across the Atlantic in the beginning of July 1941.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 30 · confirmed
+- **c35** לפי Linda Hall Library, הצוות ניצל מפעל מכלי דגירה בפיוריה, אילינוי, ובקרוב היו זמינות כמויות המוניות של פניצילין.
+  - ציטוט: „they came to the United States and were able to co-opt a factory of incubating tanks in Peoria, Illinois“
+  - [Linda Hall Library, Scientist of the Day: Ernst Boris Chain](https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/) · שורה 11 · confirmed
+- **c37** בסתיו 1943 יכלו רופאים צבאיים להשיג פניצילין בכמויות גדולות לטיפול בפצועי קרב.
+  - ציטוט: „By the autumn of 1943, military doctors could access penicillin in large quantities to treat battle injuries.“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 18 · confirmed
+- **c38** עד 1944 ייצרה ארה״ב פי ארבעים יותר פניצילין מבריטניה.
+  - ציטוט: „by 1944, the United States produced forty times more penicillin than the United Kingdom“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 18 · confirmed
+- **c39** צ׳יין ואברהם הציעו שבלב מולקולת הפניצילין טבעת בטא-לקטם בת ארבעה חברים.
+  - ציטוט: „a four-membered beta-lactam ring lay at the heart of the penicillin molecule“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 40 · confirmed
+- **c41** לפי אנציקלופדיה, עד אוקטובר 1943 הציעו צ׳יין ושותפיו את מבנה הפניצילין שהתברר כנכון.
+  - ציטוט: „By October 1943, they proposed what turned out to be the correct structure of penicillin.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 49 · confirmed
+- **c42** הצטברות חומצה 6-אמינופניצילנית בנוזל התסיסה הייתה מכרעת באפשרות לייצר בהיקף תעשייתי פניצילינים חדשים במבנה רצוי.
+  - ציטוט: „this was decisive in opening up the possibility of making on an industrial scale new penicillins of a desired structure“
+  - [Royal College of Physicians, Sir Ernst Boris Chain](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain) · שורה 17 · confirmed
+- **c43** לפי אנציקלופדיה, מעורבותו המאוחרת של צ׳יין בעבודה עם בכהם אינה ברורה.
+  - ציטוט: „Chain’s later involvement with this work is not clear, but by 1957 Beecham scientists in England identified the nucleus of the penicillin molecule“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 50 · confirmed
+- **c44** נימוק הפרס: על גילוי הפניצילין והשפעתו המרפאת במחלות זיהומיות שונות.
+  - ציטוט: „for the discovery of penicillin and its curative effect in various infectious diseases“
+  - [NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1945](https://www.nobelprize.org/prizes/medicine/1945/chain/) · שורה 6 · confirmed
+- **c49** לפי ה-RCP, תרומתו של צ׳יין הייתה חיונית, והתלהבותו ומסירותו היו מכריעות להצלחת העבודה.
+  - ציטוט: „Chain’s contribution was vital and his enthusiasm and devotion were of decisive importance for the successful solution of an important piece of work.“
+  - [Royal College of Physicians, Sir Ernst Boris Chain](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain) · שורה 16 · confirmed
+- **c52** ב-1954 הוענק לצ׳יין פרס המאה על שם פאול ארליך.
+  - ציטוט: „In 1954 he was awarded the Paul Ehrlich Centenary Prize“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 4 · confirmed
+- **c57** לפי NobelPrize.org, צ׳יין נבחר לעמית החברה המלכותית ב-1949.
+  - ציטוט: „He was elected a Fellow of the Royal Society in 1949.“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 4 · confirmed
+- **c64** צ׳יין מת ב-12 באוגוסט 1979.
+  - ציטוט: „Ernst B. Chain died on August 12, 1979.“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 8 · confirmed
+- **c33** צ׳יין דחק לרשום פטנט על הפניצילין, אך פלורי סירב, והחלטה זו הכעיסה את צ׳יין שנים.
+  - ציטוט: „when Chain urged that a patent be sought on penicillin, as was usual in German research institutes, Florey refused to enter into such a commercial agreement“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 29 · confirmed
+- **c50** לצ׳יין היה מזג נפיץ שהיה צפוי להתנגש עם מזגו החם של פלורי.
+  - ציטוט: „He was quite confident in his own ability and had a volatile temperament that was bound to clash with Florey’s similarly quick temper.“
+  - [Science History Institute, Howard Walter Florey and Ernst Boris Chain](https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain) · שורה 13 · confirmed
+- **c48** לפי ה-RCP, התנהל ויכוח רב על התרומות היחסיות של פלמינג, צ׳יין ופלורי.
+  - ציטוט: „There has been much argument about the relative contributions of Fleming, Chain and Florey“
+  - [Royal College of Physicians, Sir Ernst Boris Chain](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain) · שורה 16 · confirmed
+- **c61** עם הזמן הסיפור הפשוט על מדען מפוזר שגילה בטעות התגלה כמושך יותר מסיפור הפיתוח הטכני המורכב.
+  - ציטוט: „Over time, the seductively simple story of an absent-minded scientist making a momentous discovery by accident proved much more appealing“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 4 · confirmed
+- **c46** בגלל מגבלת שלושה זוכים, היטלי הושאר מחוץ לפרס, וכך גם שאר הצוות באוקספורד ובפיוריה.
+  - ציטוט: „young Heatley was left out, as was indeed the rest of the team at Oxford and in Peoria“
+  - [Linda Hall Library, Scientist of the Day: Ernst Boris Chain](https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/) · שורה 13 · confirmed
+- **c47** ועדת נובל לא הזכירה את "בנות הפניצילין", אך עבודתן הייתה חיונית להרחבת הייצור באוקספורד.
+  - ציטוט: „the Nobel Prize Committee did not cite these women, their work was crucial to scaling up the production of penicillin in Oxford“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 12 · confirmed
+- **c29** לפי Encyclopedia.com, מבין שמונה חולים שני הראשונים מתו מסיבוכים שאינם קשורים לזיהום, ושישה האחרים, שהיו על סף מוות, נרפאו לגמרי.
+  - ציטוט: „The first two of eight patients died from complications unrelated to their infections, but the remaining six, who had been on the verge of death, were completely cured.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 13 · confirmed
+- **c30** לפי מקרה הבוחן של אוקספורד, פניצילין ניתן ל-15 חולים קשים ול-172 חולים עם זיהומים מקומיים.
+  - ציטוט: „researchers administered penicillin to 15 seriously ill patients as well as to 172 patients with localised infections“
+  - [Oxford, מקרה בוחן על הפניצילין (PDF)](https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf) · שורה 16 · confirmed
+- **c54** לפי NobelPrize.org, צ׳יין נעשה פרופסור לביוכימיה באימפריאל קולג׳ ב-1961.
+  - ציטוט: „He became Professor of Biochemistry at Imperial College, University of London, in 1961, which position he still holds.“
+  - [NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain](https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/) · שורה 2 · confirmed
+- **c56** לפי אנציקלופדיה, ב-1963 שוכנע צ׳יין לחזור לאנגליה.
+  - ציטוט: „In 1963, Chain was persuaded to return to England.“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 17 · confirmed
+- **c55** לפי ה-RCP, צ׳יין חזר ללונדון ב-1964 לנהל את המתקנים החדשים.
+  - ציטוט: „Thus, in 1964 Chain returned to London to take charge of the new facilities which were given to him.“
+  - [Royal College of Physicians, Sir Ernst Boris Chain](https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain) · שורה 14 · confirmed
+- **c59** לפי אנציקלופדיה, צ׳יין מת ב-12 באוגוסט 1979 במולראני (Mulranny) שבאירלנד.
+  - ציטוט: „(b. Berlin, Germany, 19 June 1906; d. Mulranny. Ireland, 12 August 1979)“
+  - [Encyclopedia.com, Chain, Ernst Boris (1906-1979)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain) · שורה 43 · confirmed
+- **c60** לפי Linda Hall Library, צ׳יין מת בקאסלבר שבאירלנד ב-1979.
+  - ציטוט: „he died in Castlebar, Ireland, on this day in 1979“
+  - [Linda Hall Library, Scientist of the Day: Ernst Boris Chain](https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/) · שורה 15 · confirmed
+- **c66** ארנסט בוריס צ׳יין, יהודי יליד ברלין, חלק את פרס נובל לפיזיולוגיה או רפואה לשנת 1945 עם פלמינג ופלורי.
+  - ציטוט: „In 1945, Chain was awarded the Nobel Prize, which he shared with Fleming and Florey.“
+  - [San Diego Jewish World: Ernst Chain profile](https://www.sdjewishworld.com/?p=190348) · שורה 21 · confirmed
+- **c67** ארנסט בוריס צ׳יין, יהודי יליד ברלין, חלק את פרס נובל לפיזיולוגיה או רפואה לשנת 1945 עם פלמינג ופלורי.
+  - ציטוט: „Sir Ernst Boris Chain, winner of the Nobel Prize in Physiology or Medicine, was born on June 19, 1906, in Berlin.“
+  - [San Diego Jewish World: Ernst Chain profile](https://www.sdjewishworld.com/?p=190348) · שורה 4 · confirmed
+- **c70** הוקרה: פרס נובל לפיזיולוגיה או רפואה, 1945
+  - ציטוט: „Nobel Prize in Physiology or Medicine 1945 for the discovery of penicillin and its curative effect in various infectious diseases, shared with Sir Alexander Fleming and Sir Howard Walter Florey.“
+  - [Cambridge Dept. of Biochemistry, Ernst Boris Chain](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/ernst-boris-chain) · שורה 1 · confirmed
+- **c71** ישראל: מועצת הנגידים של מכון ויצמן, משנת 1954
+  - ציטוט: „Starting in 1954, Chain served on the Board of Directors of the Weizmann Institute in Israel.“
+  - [San Diego Jewish World: Ernst Chain profile](https://www.sdjewishworld.com/?p=190348) · שורה 27 · confirmed
+- **c72** צ׳יין חלק את פרס נובל לפיזיולוגיה או רפואה לשנת 1945 עם פלמינג ופלורי.
+  - ציטוט: „In 1945, Chain was awarded the Nobel Prize, which he shared with Fleming and Florey.“
+  - [San Diego Jewish World: Ernst Chain profile](https://www.sdjewishworld.com/?p=190348) · שורה 21 · confirmed
+- **c73** הוא נבחר לעמית החברה המלכותית.
+  - ציטוט: „Sir Ernst Boris Chain (1906-1979), German-British biochemist, was elected a Fellow of the Royal Society in 1949.“
+  - [Royal Society: Portrait of Ernst Boris Chain](https://pictures.royalsociety.org/image-rs-19839) · שורה 34 · confirmed
+- **c74** בניין הביוכימיה באימפריאל קולג׳ לונדון קרוי על שמו.
+  - ציטוט: „Imperial celebrates the founder of the Department of Biochemistry as it names the Sir Ernst Chain Building“
+  - [Imperial College London: Sir Ernst Chain is honoured in building naming ceremony](https://imperial.ac.uk/news/115787/sir-ernst-chain-honoured-building-naming) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי Oxfordshire Blue Plaques, בניסוי הראשון נבחרו שישה חולים, וארבעה מהם החלימו לגמרי; השוטר אלברט אלכסנדר, החולה הראשון, נסוג כשהפניצילין המטוהר לא הספיק, ומת ב-15 במרץ 1941
+  - ציטוט: „Six patients altogether were selected for treatment and four made a complete recovery.“
+  - [Oxfordshire Blue Plaques Board, Penicillin – Radcliffe Infirmary](https://www.oxonblueplaques.org.uk/plaques/penicillin_infirmary.html) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Linda Hall Library, Scientist of the Day: Ernst Boris Chain · reference · https://www.lindahall.org/about/news/scientist-of-the-day/ernst-boris-chain/
+- **src3** JTA, ידיעה בארכיון על ביולוג פליט יהודי שזכה בנובל על הפניצילין · press · https://www.jta.org/archive/jewish-refugee-biologist-co-winner-of-nobel-award-for-work-on-penicillin
+- **src4** Oxford, מקרה בוחן על הפניצילין (PDF) · press · https://globalcapitalism.web.ox.ac.uk/files/case18penicillinv2pdf
+- **src5** NobelPrize.org, עובדות על Ernst B. Chain · official · https://www.nobelprize.org/prizes/medicine/1945/chain/facts/
+- **src6** Encyclopedia.com, Chain, Ernst Boris (1906-1979) · reference · https://www.encyclopedia.com/people/medicine/biochemistry-biographies/ernst-boris-chain
+- **src7** NobelPrize.org, אוטוביוגרפיה/ביוגרפיה של Ernst B. Chain · official · https://www.nobelprize.org/prizes/medicine/1945/chain/biographical/
+- **src8** Science History Institute, Howard Walter Florey and Ernst Boris Chain · reference · https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain
+- **src9** Cambridge Dept. of Biochemistry, Ernst Boris Chain · organisation · https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/ernst-boris-chain
+- **src10** Royal College of Physicians, Sir Ernst Boris Chain · reference · https://history.rcplondon.ac.uk/inspiring-physicians/sir-ernst-boris-chain
+- **src11** NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1945 · official · https://www.nobelprize.org/prizes/medicine/1945/chain/
+- **src12** San Diego Jewish World: Ernst Chain profile · press · https://www.sdjewishworld.com/?p=190348
+- **src13** Royal Society: Portrait of Ernst Boris Chain · organisation · https://pictures.royalsociety.org/image-rs-19839
+- **src14** Imperial College London: Sir Ernst Chain is honoured in building naming ceremony · official · https://imperial.ac.uk/news/115787/sir-ernst-chain-honoured-building-naming
+- **src9001** Oxfordshire Blue Plaques Board, Penicillin – Radcliffe Infirmary · organisation · https://www.oxonblueplaques.org.uk/plaques/penicillin_infirmary.html
+
+## תמונות (17)
+
+- **m1** צילום שחור-לבן של ארנסט בוריס צ׳יין מחייך ברחוב, לצד אישה וילד שפניו מוסתרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof._Sir_Ernst_Boris_Chain_Wellcome_L0029522.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m2** תרשים לבן על רקע שחור של קווי מתאר, שמוצגים בו אטומים וקשרים כימיים. הוא מופיע בארכיון של צ׳יין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof._Sir_Ernst_Boris_Chain_Wellcome_L0029524.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m3** תרשים מבנה כימי לבן על רקע שחור, עם אורכי הקשרים. הוא מופיע בארכיון של צ׳יין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof._Sir_Ernst_Boris_Chain_Wellcome_L0029523.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m4** שורת כדי חלב מתכתיים מחוברים בצינורות, ציוד שנועד להפקת צורות מוקדמות של פניצילין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Equipment_used_for_making_early_forms_of_penicillin._Wellcome_L0015393.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m5** ד״ר צ׳יין במשרדו בבית הספר לפתולוגיה באוקספורד, מתבונן בבקבוק ניסוי, כשסביבו ניירות ומנורה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Penicillin_Past%2C_Present_and_Future-_the_Development_and_Production_of_Penicillin%2C_England%2C_1944_D17806.jpg · Wikimedia Commons · קרדיט: Ministry of Information Photo Division Photographer · רישיון: Public domain
+- **m6** לוחית כחולה של English Heritage לזכר סר ארנסט צ׳יין, 1906–1979, ביוכימאי ומפתח הפניצילין, שגר במקום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_Ernst_Chain_plaque.jpg · Wikimedia Commons · קרדיט: Mark Morgan · רישיון: CC BY 4.0
+- **m7** בית לבן עם תריסים כהים בוימבלדון קומון, ועליו לוחית כחולה לזכר סר ארנסט צ׳יין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_ERNST_CHAIN_-_9_North_View_Wimbledon_Common_SW19_4UJ.jpg · Wikimedia Commons · קרדיט: Spudgun67 · רישיון: CC BY-SA 4.0
+- **m8** לוח זיכרון ברלינאי בגרמנית לצ׳יין: נולד בטירגרטן ב-19.6.1906, חלק את פרס נובל 1945 עם פלמינג ופלורי, ועזב את גרמניה ב-1933.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gedenktafel_Turmstr_22_%28Moab%29_Ernst_Boris_Chain.jpg · Wikimedia Commons · קרדיט: OTFW, Berlin · רישיון: CC BY-SA 3.0
+- **m9** לוחית כחולה על קיר לבנים בבית הספר לפתולוגיה על שם סר וויליאם דאן באוקספורד, המציינת שפלורי, צ׳יין, היטלי ועמיתיהם בודדו וטיהרו שם פניצילין בשנים 1938–1941.
+  - מקור: https://commons.wikimedia.org/wiki/File:Penicillin_development_%2843818514272%29.jpg · Wikimedia Commons · קרדיט: Owen Massey McKnight from Oxford, England · רישיון: CC BY-SA 2.0
+- **m16** צילום קבוצתי של שבעה מדענים, בהם צ׳יין ופלורי, ליד קיר לבנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Group_portrait_including_E.B._Chain._Wellcome_L0012312.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m17** בניין בית הספר לפתולוגיה על שם סר וויליאם דאן באוקספורד, שבו בודד הפניצילין
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_William_Dunn_School_of_Pathology%2C_South_Parks_Road%2C_Oxford_%2828930645467%29.jpg · Wikimedia Commons · קרדיט: Owen Massey McKnight from Oxford, England · רישיון: CC BY-SA 2.0
+- **m21** פרופ׳ הווארד פלורי רושם הערות ליד שולחנו בבית הספר לפתולוגיה על שם סר וויליאם דאן באוקספורד, 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Penicillin_Past%2C_Present_and_Future-_the_Development_and_Production_of_Penicillin%2C_England%2C_1944_D17803.jpg · Wikimedia Commons · קרדיט: Ministry of Information Photo Division Photographer · רישיון: Public domain
+- **m22** הווארד פלורי בחלוק לבן מחזיק צלחת פטרי
+  - מקור: https://commons.wikimedia.org/wiki/File:Sir_Howard_Florey.jpg · Wikimedia Commons · קרדיט: Julian Smith · רישיון: Public domain
+- **m24** שרטוט של כלי שטוח עם פיה, בממדים בסנטימטרים, מאוסף נורמן היטלי על ציוד להפקת פניצילין
+  - מקור: https://commons.wikimedia.org/wiki/File:PENICILLIN%3B_apparatus_used_in_the_production_Wellcome_L0032175.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m25** כרזה אמריקנית מימי המלחמה על פלמינג והפניצילין, ובתחתיתה חיילים פצועים בחזית
+  - מקור: https://commons.wikimedia.org/wiki/File:15_-_Miracles_of_medicine.jpg · Wikimedia Commons · קרדיט: Life Magazine · רישיון: Public domain
+- **m26** אלכסנדר פלמינג בגלימה אקדמית עומד ליד שולחן בטקס
+  - מקור: https://commons.wikimedia.org/wiki/File:Alexander_Fleming_1945b.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 3.0 nl
+- **m27** אלכסנדר פלמינג במעבדה בחלוק לבן, ומסביבו צלחות פטרי ובקבוקי פניצילין
+  - מקור: https://commons.wikimedia.org/wiki/File:Alexander_Fleming_at_his_desk_in_a_white_lab_coat_with_penicillin_mold_in_petrie_dishes_around_him.jpg · Wikimedia Commons · קרדיט: Navy Medicine · רישיון: No restrictions
+
+## סרטונים (5)
+
+- **m10** סרט קצר של Merton Heritage על סר ארנסט צ׳יין, ביוכימאי גרמני-בריטי שהיה חלק מהשלישייה שזכתה בפרס נובל על פיתוח הפניצילין. · https://www.youtube.com/watch?v=0IMFZSeHhBM · Merton Heritage & Local Studies
+- **m11** סרט ממשלתי משנת 1964 מארכיון Wellcome על גילוי הפניצילין ועל המשך השימוש בו. · https://www.youtube.com/watch?v=7qeZLLhx5kU · Wellcome Library
+- **m12** הסרט של האגודה הבריטית לפרמקולוגיה על סיפור הפניצילין, במלאת 80 שנה למתן הפניצילין לראשונה לחולה, השוטר אלברט אלכסנדר. · https://www.youtube.com/watch?v=_khItez_VKY · British Pharmacological Society
+- **m13** סרט על הווארד פלורי ועל פעילותו באוקספורד, עם התמקדות בהפקת הפניצילין. · https://www.youtube.com/watch?v=q7igpUWGHS0 · Rob's Oxford
+- **m14** שיעור היסטוריה על פלמינג, פלורי וצ׳יין בסדרה Medicine Through Time. · https://www.youtube.com/watch?v=tjGlZ6eNGBA · Clare Dodds
+
+## מחלוקות (5)
+
+- באיזו שנה התחיל המחקר השיטתי?
+  - לפי Science History Institute, פלורי וצ׳יין החליטו ב-1938 לחקור חומרים אנטיבקטריאליים, ובהם פניצילין ‹c17›
+  - לפי NobelPrize.org, צ׳יין ופלורי התחילו את המחקר השיטתי ב-1939 ‹c18›
+- כמה חולים טופלו בניסויים הראשונים, ומה קרה להם?
+  - לפי Oxfordshire Blue Plaques, בניסוי הראשון נבחרו שישה חולים, וארבעה מהם החלימו לגמרי; השוטר אלברט אלכסנדר, החולה הראשון, נסוג כשהפניצילין המטוהר לא הספיק, ומת ב-15 במרץ 1941 ‹c29, c-aud-20261127-1›
+  - לפי מקרה הבוחן של אוקספורד, בניסויים הקליניים המלאים שנערכו מאוחר יותר בפיקוחה של אתל פלורי ניתן פניצילין ל-15 חולים קשים ול-172 חולים עם זיהומים מקומיים. ‹c30›
+- מי פיתח את שיטת הטיהור?
+  - לפי Science History Institute, צ׳יין ואדוארד אברהם פיתחו שיטה מוצלחת לטיהור ולריכוז ‹c22›
+  - לפי Cambridge, היטלי הוא שהמציא את טכניקת החילוץ החוזר לטיהור בכמות גדולה ‹c63›
+- מתי חזר צ׳יין לאנגליה ונעשה פרופסור באימפריאל קולג׳?
+  - לפי NobelPrize.org, הוא נעשה פרופסור לביוכימיה באימפריאל קולג׳ ב-1961 ‹c54›
+  - לפי אנציקלופדיה, הוא שוכנע לחזור לאנגליה ב-1963 ‹c56›
+  - לפי ה-RCP, הוא חזר ללונדון ב-1964 כדי לנהל את המתקנים החדשים ‹c55›
+- היכן מת צ׳יין?
+  - לפי אנציקלופדיה, במולראני (Mulranny) שבאירלנד, ב-12 באוגוסט 1979 ‹c59›
+  - לפי Linda Hall Library, בקאסלבר שבאירלנד, ב-1979 ‹c60›
+
+## מה לא נמצא
+
+- "בנות הפניצילין" היו רות קאלו, בטי קוק, פגי גרדנר, קלייר אינאיאט, פטרישה מקגני ומייגן לנקסטר; ועדת נובל לא הזכירה אותן, אך עבודתן הייתה חיונית להרחבת ייצור הפניצילין באוקספורד.
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/june-19-ernst-boris-chain-and-the-uses-of-penicillin
+- מחלוקת שנרשמה במחקר: חלוקת הקרדיט בין פלמינג, פלורי וצ'יין, ובין הצוות באוקספורד, ובהם נורמן היטלי שלא זכה בפרס
+- מחלוקת שנרשמה במחקר: שנת הבחירה ל-Royal Society מופיעה כ-1948 או כ-1949 בהתאם למקור
+- מחלוקת שנרשמה במחקר: הייתה מתיחות בין צ'יין לפלורי על הקרדיט ועל גישתם לפטנטים ולמימון

@@ -1,0 +1,353 @@
+# דף מידע: נתן שטראוס פתח תחנות חלב מפוסטר לילדי ניו יורק, ותמותת התינוקות ירדה
+
+`nathan-straus-pasteurized-milk` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c2** נתן שטראוס (1848-1931) היה פילנתרופ ופעיל חברתי יהודי, שהיה בעלים משותף של שתי חנויות כלבו גדולות בניו יורק.
+  - ציטוט: „Nathan Straus (1848-1931) was a Jewish philanthropist and social activist who co-owned two of New York City“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 2 · confirmed
+- **c10** שטראוס ואשתו לינה איבדו את בתם הפעוטה שרה בגלל חלב שכנראה היה מזוהם.
+  - ציטוט: „A few years before, he and his wife Lina had lost their toddler Sara to milk likely to have been infected.“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 12 · confirmed
+- **c15** ב-1892, אחרי התייעצות עם רופאים, פתח שטראוס בקמפיין לפיסטור חלב.
+  - ציטוט: „In 1892, after taking counsel with some physicians, he launched his campaign for the pasteurization of milk“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 14 · confirmed
+- **c16** ב-1892 פתח שטראוס את מעבדת החלב המפוסטר על שמו, ובהמשך הקים את תחנות החלב הזולות הראשונות לעניי העיר.
+  - ציטוט: „In 1892 the New York City businessman and philanthropist opened the Nathan Straus Pasteurized Milk Laboratory and soon introduced the first low-cost milk depots“
+  - [Science History Institute, Distillations](https://www.sciencehistory.org/discover/media/magazine/articles/27-1-the-lingering-heat-over-pasteurized-milk.aspx) · שורה 16 · confirmed
+- **c22** התחנות מכרו חלב מעוקר ומקורר מתחת למחיר סיטונאי, או נתנו אותו למי שלא יכול היה לשלם.
+  - ציטוט: „They sold sterilized and refrigerated milk at below-wholesale prices or donated it to those who could not afford to pay.“
+  - [Chronicle of Philanthropy](https://www.philanthropy.com/news/the-gilded-age-millionaire-who-helped-make-milk-safe-through-retail-giving/) · שורה 35 · confirmed
+- **c28** לפי משרד הבריאות של העיר, יותר מ-400,000 ילדים בניו יורק מתחת לגיל חמש ניצלו בזכות הקמפיין לחלב נקי בשנים 1892–1925.
+  - ציטוט: „estimated that the lives of more than 400,000 New York children under the age of five had been saved“
+  - [Columbia University, Sheffield Farms project, פרק 5](https://sheffieldfarms.neighbors.columbia.edu/content/chapter-5-community-actions) · שורה 23 · confirmed
+- **c23** שטראוס הקים על חשבונו 297 תחנות חלב ב-36 ערים.
+  - ציטוט: „During his crusade, Straus established, at his own expense, 297 milk stations in 36 cities.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 37 · confirmed
+- **c24** במשך 25 שנה חולקו יותר מ-24 מיליון כוסות ובקבוקים של חלב בטוח.
+  - ציטוט: „Over the course of 25 years, more than 24 million glasses and bottles of safe milk were dispensed.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 37 · confirmed
+- **c48** העיר הישראלית נתניה קרויה על שמו.
+  - ציטוט: „the Israeli city of Netanya is named for him“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 2 · confirmed
+- **c3** נתן נולד למשפחה יהודית־גרמנית בעיירה אוטרברג בשנת 1848.
+  - ציטוט: „The great Straus rags-to-riches story begins in 1848, when Nathan was born to a Jewish German family in Otterberg.“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 20 · confirmed
+- **c4** נתן שטראוס נולד באוטרברג ב-31 בינואר 1848.
+  - ציטוט: „He was an immigrant boy who had been born in Otterberg, Rhenish Palatinate, on January 31, 1848.“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 2 · confirmed
+- **c75** שטראוס גדל במשפחה יהודית־גרמנית בג'ורג'יה וזיהה את עצמו בחוזקה כיהודי.
+  - ציטוט: „Raised in a German Jewish family in Georgia in the mid-19th century, Straus strongly identified as a Jew“
+  - [JTA, 24.6.2026](https://www.jta.org/2026/06/24/culture/nathan-straus-made-his-fortune-at-macys-and-spent-it-fighting-disease-in-new-york-and-palestine) · שורה 12 · confirmed
+- **c6** לפי אנדרו פישר, בניו יורק של התקופה מתו 25 אחוז מהתינוקות לפני יום הולדתם הראשון.
+  - ציטוט: „at a time when 25 percent of babies were dying before their first birthday“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 12 · confirmed
+- **c8** לפי המקור, ב-1891 מתו בעיר ניו יורק 24 אחוז מהתינוקות לפני יום הולדתם הראשון.
+  - ציטוט: „In 1891 fully 24 percent of babies born in New York City died before their first birthday.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 31 · confirmed
+- **c11** לפי המקור, שטראוס רגיש במיוחד לתמותת ילדים בגלל מותם של שניים מילדיו.
+  - ציטוט: „Straus, who was particularly sensitive to the issue of child mortality because of the deaths of two of his own children“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 11 · confirmed
+- **c14** שטראוס דאג מיד שילדיו שלו ישתו חלב מפוסטר.
+  - ציטוט: „Straus immediately saw to it that his own children drank pasteurized milk.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 31 · confirmed
+- **c17** לפי המקור, ב-1893 פתח שטראוס את תחנת חלב התינוקות הראשונה באמריקה.
+  - ציטוט: „Straus set about to do something about the problem by opening the first infant milk depot in America in 1893.“
+  - [Postcard History, 2021](https://postcardhistory.net/2021/12/the-crusade-for-pure-milk/) · שורה 19 · confirmed
+- **c21** חלב מפוסטר היה אז מוצר יקר, ושטראוס ולינה סיפקו אותו במחירים נגישים: פרוטה לכוס, שתי פרוטות לפיינט וארבע לקוורט.
+  - ציטוט: „providing pasteurized milk, then an expensive commodity, at affordable prices: a penny a glass, two cents a pint, four cents a quart“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 3 · confirmed
+- **c19** לפי פישר, שטראוס תכנן ומימן שבע־עשרה תחנות חלב במנהטן.
+  - ציטוט: „the milk depot would have been one of the seventeen in Manhattan that Straus designed and funded“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 11 · confirmed
+- **c20** לפי המקור, שטראוס המשיך לפתוח תחנות חלב עד שהיו שמונה־עשרה, בכל אזורי מנהטן.
+  - ציטוט: „He kept opening additional milk depots, until there were eighteen, covering every district in Manhattan“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 16 · confirmed
+- **c25** מבין 20,111 ילדים שניזונו מחלב מפוסטר שסיפק שטראוס במשך ארבע שנים, מתו רק שישה.
+  - ציטוט: „of the 20,111 children fed on pasteurized milk supplied by Nathan Straus over a four-year period, only six died.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 31 · confirmed
+- **c26** ב-1898, כשהחלב המפוסטר היה השינוי היחיד, ירד שיעור התמותה בבית היתומים העירוני ל-20 אחוז.
+  - ציטוט: „In 1898, with the introduction of pasteurized milk the only change, the death rate at the asylum plunged to 20 percent.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 32 · confirmed
+- **c34** לפי דוח של משרד האוצר האמריקני, שיעור התמותה של ילדים מתחת לגיל חמש הצטמצם במהירות בחצי בזכות פיסטור החלב.
+  - ציטוט: „according to a Treasury Department report, the general death rate of children under five was quickly halved due to the pasteurization of milk“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 18 · confirmed
+- **c35** לפי הערכת נציב הבריאות של ניו יורק, מקרי מוות של תינוקות ירדו בשני שלישים בשני העשורים הראשונים של המאה ה-20.
+  - ציטוט: „infant deaths dropped by two-thirds during the first two decades of the 20th century“
+  - [Chronicle of Philanthropy](https://www.philanthropy.com/news/the-gilded-age-millionaire-who-helped-make-milk-safe-through-retail-giving/) · שורה 38 · confirmed
+- **c30** ב-1908, כששיעור תמותת התינוקות כבר הצטמצם בחצי בזכות פיסטור וולונטרי, שיקגו הפכה לעיר הראשונה שחייבה פיסטור, וניו יורק הצטרפה ב-1914.
+  - ציטוט: „In 1908, when the infant death rate had been cut in half by voluntary pasteurization, Chicago became the first city to require it, and New York finally followed suit in 1914.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 36 · confirmed
+- **c31** לפי מאמר ב-Distillations, שיקגו הייתה העיר האמריקנית הראשונה שאכפה חוק פיסטור חובה ב-1909.
+  - ציטוט: „In 1909 Chicago became the first American city to enforce a compulsory milk pasteurization law, despite strong opposition at the state level.“
+  - [Science History Institute, Distillations](https://www.sciencehistory.org/discover/media/magazine/articles/27-1-the-lingering-heat-over-pasteurized-milk.aspx) · שורה 25 · confirmed
+- **c32** לפי פרויקט Sheffield Farms של קולומביה, ב-1912 חייבה עיריית ניו יורק פיסטור של חלב פרה.
+  - ציטוט: „In 1912, New York City made pasteurization mandatory for cow“
+  - [Columbia University, Sheffield Farms project, פרק 5](https://sheffieldfarms.neighbors.columbia.edu/content/chapter-5-community-actions) · שורה 22 · confirmed
+- **c33** לפי מקור אחד, שיעור תמותת התינוקות בניו יורק ירד ל-90 לאלף ב-1914, אחרי שהעיר חייבה פיסטור של כל החלב.
+  - ציטוט: „by 1914, after the city required the pasteurization of all milk, that rate dropped to 90 out of every 1000“
+  - [Postcard History, 2021](https://postcardhistory.net/2021/12/the-crusade-for-pure-milk/) · שורה 15 · confirmed
+- **c46** באירופה החל שטראוס את פעילותו בהקמת מפעל פיסטור בהיידלברג ב-1907.
+  - ציטוט: „In Europe, he began his work by establishing a pasteurization plant at Heidelberg in 1907“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 20 · confirmed
+- **c47** ב-1911 מינה הנשיא טאפט את שטראוס לנציג היחיד של ארצות הברית לקונגרס הבינלאומי להגנת תינוקות בברלין.
+  - ציטוט: „President Taft, in 1911, appointed him to the Berlin International congress for the protection of infants, as the sole delegate from the United States.“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 20 · confirmed
+- **c50** לפי פישר, בעקבות ביקור ב-1904 הפך שטראוס לתומך נלהב בהקמת מולדת יהודית במזרח התיכון.
+  - ציטוט: „Straus became an ardent advocate for creating a Jewish homeland in the Middle East“
+  - [Chronicle of Philanthropy](https://www.philanthropy.com/news/the-gilded-age-millionaire-who-helped-make-milk-safe-through-retail-giving/) · שורה 41 · confirmed
+- **c57** שטראוס הביא שתי אחיות של הדסה לארץ ישראל והושיב אותן בירושלים.
+  - ציטוט: „he brought two Hadassah nurses with him to Eretz Yisrael and settled them in Jerusalem“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 37 · confirmed
+- **c55** לפי JTA, שטראוס הרחיב את יוזמות הבריאות שלו לפלשתינה בשנות ה-20 וה-30, שם המלריה הייתה איום מתמיד על יהודים וערבים.
+  - ציטוט: „Straus extended his health initiatives to Palestine in the 1920s and 1930s, where malaria was a constant threat among both Jews and Arabs.“
+  - [JTA, 24.6.2026](https://www.jta.org/2026/06/24/culture/nathan-straus-made-his-fortune-at-macys-and-spent-it-fighting-disease-in-new-york-and-palestine) · שורה 19 · confirmed
+- **c53** על שני מרכזי הבריאות בירושלים ובתל אביב הוציא שטראוס 325,000 דולר.
+  - ציטוט: „On these two magnificent institutions, Mr. Straus expended $325,000.“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 34 · confirmed
+- **c58** לפי דיווחים מאוחרים, שטראוס והדסה הניחו יסודות למערכת הבריאות של מדינת ישראל המודרנית.
+  - ציטוט: „Later accounts would credit him and his organizational partner, Hadassah, with laying foundations for the state health system of modern Israel.“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 16 · confirmed
+- **c71** שטראוס חילק יותר ממיליון וחצי דליי פחם ואף השיג רשות להשתמש במזחי העיר לתחנות הפחם שלו.
+  - ציטוט: „he distributed more than 1.5 million buckets of coal and obtained city permission to use its piers for his coal depots“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 13 · confirmed
+- **c70** בהכרת כבוד האדם גבה שטראוס 5 סנט מכרטיסי הסיוע ממי שיכול היה לשלם, ונתן אותם חינם למי שלא יכול.
+  - ציטוט: „Deeply conscious of human dignity, Straus charged 5¢ to those who could afford to pay for the tickets, and gave them away free to those who could not.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 15 · confirmed
+- **c67** כשבני משפחת שטראוס סורבו בבית מלון בלייקווד כי היו יהודים, קנה שטראוס קרקע סמוכה ובנה מלון פתוח לכל.
+  - ציטוט: „when some members of the Straus family were refused admission to a Lakewood hotel because they were Jews, he purchased adjacent land and built the Lakewood Hotel“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 27 · confirmed
+- **c68** שטראוס אתגר בפומבי את הנרי פורד להציג את 'הפרוטוקולים של זקני ציון' בפני חבר מושבעים חסר פניות.
+  - ציטוט: „Straus publicly challenged Ford to submit the fictional and horrendous Protocols of the Elders of Zion to an impartial jury“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 27 · confirmed
+- **c73** ב-1894 הוצעה לשטראוס המועמדות הדמוקרטית לראשות העיר והוא סירב.
+  - ציטוט: „In the following year he received the honor of being the nominee of the Democratic Party for Mayor of the city, a nomination which he declined.“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 8 · confirmed
+- **c44** העורך ארתור בריסביין אמר שכששואלים מי עשה הכי הרבה להגנת הילד, צריך להצביע על יהודי.
+  - ציטוט: „it is necessary to point to a Jew and say“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 10 · confirmed
+- **c45** שבחו אותו על כך שעשה למען ילדי ניו יורק יותר מכל אדם יחיד אחר.
+  - ציטוט: „Straus was praised for doing more on behalf of the children of New York than any other single individual“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 10 · confirmed
+- **c61** לפי פישר, פעילותו הפילנתרופית זכתה לשבחים מארבעה נשיאים אמריקניים ומאישים כמו אלברט איינשטיין.
+  - ציטוט: „His philanthropy alone had won glowing praise from four U.S. presidents and world leaders like Albert Einstein.“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 4 · confirmed
+- **c62** ב-1923 נבחר שטראוס בהצבעה עממית כתושב שתרם את התרומה הגדולה ביותר לעיר.
+  - ציטוט: „Straus was chosen by popular vote as the citizen who had made the greatest contribution to the city“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 56 · confirmed
+- **c72** בניגוד לרבים אחרים, שטראוס תרם את עיקר הונו לצדקה בימי חייו.
+  - ציטוט: „Straus contributed the great bulk of his fortune to philanthropic causes during his lifetime“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 17 · confirmed
+- **c64** שטראוס מת כמה שבועות לפני יום הולדתו ה-83 ולא הוריש דבר לצדקה.
+  - ציטוט: „When Nathan Straus died in 1931, a few weeks short of his 83rd birthday, he left not a penny to charity.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 1 · confirmed
+- **c63** כשמת ב-1931 עמד עזבונו על כמיליון דולר, משום שכבר נתן הון רב.
+  - ציטוט: „When he died in 1931, his estate amounted to about $1 million, largely because he had already given so much of his wealth away.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 38 · confirmed
+- **c59** לפי פישר, כ-8,000 איש השתתפו בלוויית שטראוס.
+  - ציטוט: „His funeral had attracted some 8,000 mourners. New York City had named a square, school, library“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 4 · confirmed
+- **c60** לפי Jewish Press, כ-3,500 איש מילאו את ההיכל בלוויה ועוד יותר מ-7,000 עמדו בחוץ.
+  - ציטוט: „with some 3,500 people packing Temple Emanuel for his funeral service and more than 7,000 more standing outside“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 57 · confirmed
+- **c76** לפי פישר, שטראוס התגבר על התנגדות עזה של תעשיית החלב ופגש שילוב של התנגדות ותמיכה מצד רופאי ילדים ונבחרי ציבור.
+  - ציטוט: „He would surmount fierce dairy industry opposition and navigate a mix of resistance and support from pediatricians and elected officials.“
+  - [History of Philanthropy, 4.6.2026](https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/) · שורה 13 · confirmed
+- **c36** חקלאי חלב, סוחרי חלב ומפיצים לא רצו לשאת בעלות הפיסטור.
+  - ציטוט: „many dairymen, farmers and commercial milk distributors were disinclined to assume the expense of pasteurization“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 14 · confirmed
+- **c37** תומכי החלב המוסמך התנגדו לפיסטור כי הוא אינו הורג כל אורגניזם בחלב אלא רק 99 אחוז מהם.
+  - ציטוט: „The movement for certified milk objected to pasteurization because it did not kill every organism in milk, only 99 percent of them“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 34 · confirmed
+- **c38** מבקרים טענו שלעיר אין הכסף והתשתית להנהיג פיסטור חובה, כפי ששטראוס וג'ייקובי תמכו.
+  - ציטוט: „critics, who argued that the city had neither the money nor the infrastructure to institute mandatory pasteurization“
+  - [Science History Institute, Distillations](https://www.sciencehistory.org/discover/media/magazine/articles/27-1-the-lingering-heat-over-pasteurized-milk.aspx) · שורה 23 · confirmed
+- **c39** חלק ממבקריו פקפקו בכך שפיסטור יעיל נגד תמותת תינוקות כפי שהוא טען.
+  - ציטוט: „Some of his critics were rather dubious that pasteurization was as effective at combating infant mortality as he made it out to be.“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 7 · confirmed
+- **c40** לפי המקור, שטראוס נעצר ב-1897, הובא בפני בית הדין לדיונים מיוחדים והורשע בהגשת חלב.
+  - ציטוט: „he was arrested in 1897 and brought before the Manhattan Court of Special Sessions and convicted of serving“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 16 · confirmed
+- **c41** לפי המקור, יריביו גרמו למעצרו ולהבאתו לבית הדין בטענה שמיהל חלב, טענה שנבעה מכך שבחלק מהתחנות החלב עובד לתזונת תינוקות.
+  - ציטוט: „Once his opponents caused him to be arrested and haled before the Court of Special Sessions, on the charge of having watered milk“
+  - [Berman Jewish Policy Archive, Nathan Straus (PDF)](https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf) · שורה 18 · confirmed
+- **c42** ב-1910, פגוע מהביקורת, החליט שטראוס לסגור את תחנות החלב שלו בניו יורק.
+  - ציטוט: „Straus decided in 1910 to shut down his milk depots in New York once and for all“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 8 · confirmed
+- **c43** אחרי גל תמיכה ציבורי חזר בו שטראוס והשאיר את תחנות החלב פתוחות עוד כמה שנים.
+  - ציטוט: „Straus rescinded his earlier decision and kept open his milk stations for a few more years.“
+  - [The Forward](https://forward.com/culture/104641/forget-harvey-got-milk) · שורה 11 · confirmed
+- **c7** לפי מאמר ב-Distillations, בשנת 1891 עמד שיעור תמותת התינוקות בניו יורק על 240 מקרי מוות לכל 1,000 לידות.
+  - ציטוט: „In 1891 the infant mortality rate for New York City averaged 240 deaths per every 1,000 births.“
+  - [Science History Institute, Distillations](https://www.sciencehistory.org/discover/media/magazine/articles/27-1-the-lingering-heat-over-pasteurized-milk.aspx) · שורה 17 · confirmed
+- **c9** לפי פישר, בראשית שנות ה-90 של המאה ה-19 עמד שיעור התמותה השנתי של ילדים מתחת לגיל חמש בניו יורק על כ-15 אחוז.
+  - ציטוט: „the annual mortality rate among children under five was about 15 percent“
+  - [Chronicle of Philanthropy](https://www.philanthropy.com/news/the-gilded-age-millionaire-who-helped-make-milk-safe-through-retail-giving/) · שורה 32 · confirmed
+- **c12** בין 1878 ל-1893 איבדו נתן ולינה שלושה ילדים למחלות.
+  - ציטוט: „Between 1878 and 1893, Nathan and his beloved wife Lina lost three children to disease“
+  - [JTA, 24.6.2026](https://www.jta.org/2026/06/24/culture/nathan-straus-made-his-fortune-at-macys-and-spent-it-fighting-disease-in-new-york-and-palestine) · שורה 16 · confirmed
+- **c18** ב-1893, על חשבונו, פתח שטראוס את הראשונה מבין 18 תחנות חלב בניו יורק.
+  - ציטוט: „In 1893, and at his own expense, Straus opened the first of 18 milk distribution depots throughout New York City“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 13 · confirmed
+- **c27** לפי ההערכה, מאמציו של שטראוס הצילו ישירות את חייהם של 445,800 ילדים.
+  - ציטוט: „Altogether it is estimated that the efforts of Nathan Straus directly saved the lives of 445,800 children.“
+  - [Philanthropy Roundtable, The Milk Man](https://www.philanthropyroundtable.org/magazine/the-milk-man/) · שורה 37 · confirmed
+- **c56** לפי Jewish Press, כבר ב-1912 הניח שטראוס את יסודות פעילות הבריאות בארץ ישראל והקים מחלקת בריאות.
+  - ציטוט: „He also laid the foundation of the work for public health in Eretz Yisrael with which his name would later become prominently associated by founding a Health Department“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 32 · confirmed
+- **c51** לפי המקור, מ-1913 נתן שטראוס יותר משני שלישים מהונו למוסדות ולאנשים יהודים בארץ ישראל.
+  - ציטוט: „Beginning with his return to the land in 1913, Nathan gave more than two-thirds of his vast fortune to Jewish institutions and individuals there“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 36 · confirmed
+- **c52** לפי הערכת היסטוריונים, שטראוס נתן יותר ממחצית הונו לפיתוח ישראל.
+  - ציטוט: „Some historians have estimated that he gave more than half his fortune toward the development of Israel.“
+  - [My Jewish Learning / The Nosher](https://www.myjewishlearning.com/the-nosher/you-can-thank-this-jewish-american-philanthropist-for-pasteurized-milk/) · שורה 18 · confirmed
+- **c66** לפי Jewish Press, שטראוס עיכב את חזרתו כי הרגיש שיש לו עוד הרבה עבודה למען יהודי ארץ ישראל.
+  - ציטוט: „Nathan again delayed because he felt he had so much more work to do on behalf of Jews in Eretz Yisrael“
+  - [The Jewish Press, 10.4.2024](https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10) · שורה 34 · confirmed
+- **c77** ב-1909 פתח פרוונטוריום לילדים נגד שחפת בלייקווד, ניו ג'רזי, ואחר כך הועבר המקום לפארמינגדייל.
+  - ציטוט: „a refuge was provided for the children near Farmingdale, N. J., and they were cared for in the farm house until permanent“
+  - [Nathan Straus, Disease in Milk, the Remedy Pasteurization (1917), full text on Internet Archive](https://archive.org/stream/diseaseinmilkrem00strarich/diseaseinmilkrem00strarich_djvu.txt) · שורה 3 · confirmed
+- **c78** הוא גם אפשר את הקמת מכון פסטר.
+  - ציטוט: „He also established a Pasteur Institute in Eretz Yisrael.“
+  - [The Jewish Press: Nathan Straus: Shtadlan Extraordinaire, Zionist, And The 'American Pasteur'](https://jewishpress.com/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/) · שורה 38 · confirmed
+- **c79** מייסדי העיר קיוו שיתרום לפיתוחה, אבל לשטראוס כבר לא נשאר מה לתת.
+  - ציטוט: „Alas, they came too late, as Straus had no more money to contribute.“
+  - [The Jewish Link: Seaside Living](https://jewishlink.news/seaside-living/) · שורה 6 · confirmed
+- **c80** מייסדי העיר קיוו שיתרום לפיתוחה, אבל לשטראוס כבר לא נשאר מה לתת.
+  - ציטוט: „the hope was that by naming the city after him, Straus would bequeath additional funds to this new settlement.“
+  - [The Jewish Link: Seaside Living](https://jewishlink.news/seaside-living/) · שורה 6 · confirmed
+- **c81** הוא מת במנהטן ב-11 בינואר 1931, כמה שבועות לפני יום הולדתו ה-83.
+  - ציטוט: „Straus died on January 11, 1931, in Manhattan.“
+  - [The Jewish Press: Nathan Straus: Shtadlan Extraordinaire, Zionist, And The 'American Pasteur'](https://jewishpress.com/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/) · שורה 57 · confirmed
+- **c82** 250,000 דולר למרכז בירושלים
+  - ציטוט: „Nathan Straus has given $250,000 for the creation of a Health Center in Jerusalem“
+  - [Jewish Telegraphic Agency: Nathan Straus Increases Jerusalem Center Fund by $250,000 Contribution (29 December 1926)](https://www.jta.org/archive/nathan-straus-increases-jerusalem-center-fund-by-250000-contribution) · שורה 2 · confirmed
+- **c83** הוא שבר רגל בביקור בפלשתינה ב-1912
+  - ציטוט: „He broke his leg during a 1912 visit to Palestine and was therefore unable to join his brother Isidor“
+  - [San Diego Jewish World: Today's Jewish Birthday: Nathan Straus](https://www.sdjewishworld.com/2024/01/31/todays-jewish-birthday-nathan-straus/) · שורה 5 · confirmed
+- **c-aud-20261127-1** לפי The Jewish Press, ב-1893, על חשבונו, פתח שטראוס את הראשונה מבין 18 תחנות חלב בניו יורק.
+  - ציטוט: „In 1893, and at his own expense, Straus opened the first of 18 milk distribution depots throughout New York City“
+  - [The Jewish Press: Nathan Straus: Shtadlan Extraordinaire, Zionist, And The 'American Pasteur'](https://jewishpress.com/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי Postcard History, תחנת החלב הראשונה של שטראוס נפתחה ב-1893
+  - ציטוט: „In 1893, and at his own expense, Straus opened the first of 18 milk distribution depots throughout New York City“
+  - [The Jewish Press: Nathan Straus: Shtadlan Extraordinaire, Zionist, And The 'American Pasteur'](https://jewishpress.com/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** The Jewish Press, 10.4.2024 · press · https://jewishpress.com/sections/features/features-on-jewish-world/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/2024/04/10
+- **src2** History of Philanthropy, 4.6.2026 · press · https://histphil.org/2026/06/04/nathan-straus-from-macys-magnate-to-international-humanitarian/
+- **src3** Berman Jewish Policy Archive, Nathan Straus (PDF) · press · https://www.bjpa.org/content/upload/bjpa/nath/Nathan%20Straus.pdf
+- **src4** Science History Institute, Distillations · press · https://www.sciencehistory.org/discover/media/magazine/articles/27-1-the-lingering-heat-over-pasteurized-milk.aspx
+- **src5** Chronicle of Philanthropy · press · https://www.philanthropy.com/news/the-gilded-age-millionaire-who-helped-make-milk-safe-through-retail-giving/
+- **src6** Columbia University, Sheffield Farms project, פרק 5 · press · https://sheffieldfarms.neighbors.columbia.edu/content/chapter-5-community-actions
+- **src7** Philanthropy Roundtable, The Milk Man · press · https://www.philanthropyroundtable.org/magazine/the-milk-man/
+- **src8** JTA, 24.6.2026 · press · https://www.jta.org/2026/06/24/culture/nathan-straus-made-his-fortune-at-macys-and-spent-it-fighting-disease-in-new-york-and-palestine
+- **src9** Postcard History, 2021 · press · https://postcardhistory.net/2021/12/the-crusade-for-pure-milk/
+- **src10** The Forward · press · https://forward.com/culture/104641/forget-harvey-got-milk
+- **src12** My Jewish Learning / The Nosher · press · https://www.myjewishlearning.com/the-nosher/you-can-thank-this-jewish-american-philanthropist-for-pasteurized-milk/
+- **src13** Nathan Straus, Disease in Milk, the Remedy Pasteurization (1917), full text on Internet Archive · book · https://archive.org/stream/diseaseinmilkrem00strarich/diseaseinmilkrem00strarich_djvu.txt
+- **src14** The Jewish Press: Nathan Straus: Shtadlan Extraordinaire, Zionist, And The 'American Pasteur' · press · https://jewishpress.com/nathan-straus-shtadlan-extraordinaire-zionist-and-the-american-pasteur/
+- **src15** The Jewish Link: Seaside Living · press · https://jewishlink.news/seaside-living/
+- **src16** Jewish Telegraphic Agency: Nathan Straus Increases Jerusalem Center Fund by $250,000 Contribution (29 December 1926) · press · https://www.jta.org/archive/nathan-straus-increases-jerusalem-center-fund-by-250000-contribution
+- **src17** San Diego Jewish World: Today's Jewish Birthday: Nathan Straus · press · https://www.sdjewishworld.com/2024/01/31/todays-jewish-birthday-nathan-straus/
+
+## תמונות (13)
+
+- **m1** דיוקן צילום בשחור־לבן של נתן שטראוס: איש מבוגר וזקן, יד על הסנטר, פרח בדש הז'קט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus%2C_half-length_portrait%2C_facing_left_LCCN96503939.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m2** רישום של נתן שטראוס (1848–1931) בידי האמן אדווין מרקוס: פני איש מבוגר וקירח עם זקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:NathanStraus-Edwin_Marcus.png · Wikimedia Commons · קרדיט: Edwin Marcus · רישיון: Public domain
+- **m9** נתן שטראוס עומד בחוץ לצד ריצ'רד קרוקר ואשתו
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus_%28and%29_R._Croker_%26_wife_LCCN2014703500.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m11** נתן שטראוס בן דמות מלאה על סיפון ספינה, עם כובע קש וקנה הליכה
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus_LCCN2014710761.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m12** נתן שטראוס המבוגר במעיל כבד וכובע, מחזיק סיגר ומחייך
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus_LCCN2014715353.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m13** דיוקן של נתן שטראוס בחליפת פסים, עם זקן אפור ומטפחת בכיס
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus%2C_head-and-shoulders_portrait%2C_facing_left_LCCN96506062.tif · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m14** נתן שטראוס, לואי ברנדייס והרב סטיבן ווייז על סיפון ספינה, 7 במרץ 1922
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus%2C_Louis_Dembitz_Brandeis%2C_and_Rabbi_Stephen_Samuel_Wise_on_March_7%2C_1922.jpg · Wikimedia Commons · קרדיט: Bain · רישיון: Public domain
+- **m15** דיוקן חצי גוף של נתן שטראוס בגיל צעיר יותר, עם זקן כהה
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Straus%2C_portrait_bust_LCCN2014681046.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m16** נתן שטראוס המבוגר קורא בספר גדול וכבד, צילום עיתונות צרפתי מינואר 1928
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Strauss_%28i.e._Straus%29_%28Pacific%29_-_btv1b53195903r.jpg · Wikimedia Commons · קרדיט: Pacific and Atlantic (Agence photographique). Agence photographique pour le document reproduit (commanditaire) Agence Ro · רישיון: Public domain
+- **m17** נתן שטראוס צועד ברחוב בכובע מגבעת, ומכונית ישנה מאחוריו
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Strauss_LCCN2014704698.tif · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m18** מעבדת חלב מפוסטר על שם נתן שטראוס בוושינגטון הבירה: חלל לבן ובו עובדים ועובדות בבגדים לבנים
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan_Strauss_Pasteurised_milk_laboratory%2C_Washington%2C_DC_LCCN2014688148.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m20** נתן שטראוס המבוגר ואשתו עומדים זה לצד זה
+  - מקור: https://commons.wikimedia.org/wiki/File:Nathan%29_Straus_%26_wife_LCCN2014711395.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m21** האחים שטראוס, משמאל לימין: נתן, אוסקר ואיסידור
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Three_Straus_Brothers.jpg · Wikimedia Commons · קרדיט: not stated · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m3** פודקאסט שבו המחבר אנדרו פישר מספר על סיפורו של נתן שטראוס, הגיבור הנשכח של ניו יורק שהציל מיליוני חיים. · https://www.youtube.com/watch?v=EcYEagKXRFo · New York City Kopp
+- **m4** הרצאה מקוונת של אנדרו פישר בחברה ההיסטורית של משפחת שטראוס על נתן שטראוס, מבעל כלבו ענק לפילנתרופ בינלאומי. · https://www.youtube.com/watch?v=UZ6Pc3Uh1e8 · Straus Historical Society
+- **m5** סרטון היסטורי על המאבק של נתן שטראוס לפיסטור החלב ועל בקבוק החלב והקרטון שבאו אחריו. · https://www.youtube.com/watch?v=qmruZWNIbK8 · The Origins History
+- **m6** הרצאה של מכון ליאו בק בניו יורק על מורשת משפחת שטראוס, מבעלי מייסי'ס ועד הטיטניק, בחיים הציבוריים האמריקניים. · https://www.youtube.com/watch?v=HEKDeYiPLyI · Leo Baeck Institute, New York
+
+## מחלוקות (13)
+
+- כמה תינוקות וילדים מתו בניו יורק בראשית שנות ה-90 של המאה ה-19?
+  - לפי אנדרו פישר, מתו 25 אחוז מהתינוקות לפני יום הולדתם הראשון ‹c6›
+  - לפי Distillations, ב-1891 היו 240 מקרי מוות לכל 1,000 לידות ‹c7›
+  - לפי Philanthropy Roundtable, ב-1891 מתו 24 אחוז מהתינוקות לפני יום הולדתם הראשון ‹c8›
+  - לפי פישר במקור אחר, שיעור התמותה השנתי של ילדים מתחת לגיל חמש היה כ-15 אחוז ‹c9›
+- כמה ילדים איבדו נתן ולינה שטראוס?
+  - לפי The Jewish Press, שניים ‹c11›
+  - לפי JTA, שלושה, בין 1878 ל-1893 ‹c12›
+- מתי נפתחו המעבדה או התחנה הראשונה?
+  - לפי Berman Jewish Policy Archive, הקמפיין לפיסטור התחיל ב-1892 ‹c15›
+  - לפי Distillations, המעבדה נפתחה ב-1892, והתחנות הזולות הוקמו אחר כך ‹c16›
+  - לפי Postcard History, תחנת החלב הראשונה של שטראוס נפתחה ב-1893 ‹c17, c-aud-20261127-2›
+  - לפי The Jewish Press, התחנה הראשונה בניו יורק נפתחה ב-1893 ‹c18›
+- כמה תחנות חלב היו לשטראוס במנהטן?
+  - לפי פישר, שבע־עשרה ‹c19›
+  - לפי Berman Jewish Policy Archive, שמונה־עשרה ‹c20›
+- כמה ילדים ניצלו?
+  - לפי הערכה ב-Philanthropy Roundtable, 445,800 ילדים ‹c27›
+  - לפי משרד הבריאות של העיר, יותר מ-400,000 ילדים מתחת לגיל חמש בניו יורק, בשנים 1892–1925 ‹c28›
+- באיזו שנה הייתה שיקגו העיר הראשונה שחייבה פיסטור?
+  - לפי Philanthropy Roundtable, ב-1908 ‹c30›
+  - לפי Distillations, ב-1909 ‹c31›
+- באיזו שנה חייבה ניו יורק פיסטור?
+  - לפי Philanthropy Roundtable, ב-1914 ‹c30›
+  - לפי פרויקט Sheffield Farms של קולומביה, ב-1912 ‹c32›
+- מתי התחילה פעילות הבריאות של שטראוס בארץ ישראל?
+  - לפי The Jewish Press, כבר ב-1912, כשהקים מחלקת בריאות ‹c56›
+  - לפי JTA, בשנות ה-20 וה-30 ‹c55›
+- כמה כסף נתן שטראוס למרכזי הבריאות?
+  - לפי Berman Jewish Policy Archive, 325,000 דולר לשני המרכזים, בירושלים ובתל אביב ‹c53›
+  - 250,000 דולר למרכז בירושלים ‹c82›
+- איזה חלק מהונו נתן שטראוס לארץ ישראל?
+  - לפי The Jewish Press, יותר משני שלישים, מ-1913 ‹c51›
+  - לפי הערכת היסטוריונים ב-My Jewish Learning, יותר ממחצית ‹c52›
+- למה לא היה שטראוס על הטיטניק?
+  - הוא שבר רגל בביקור בפלשתינה ב-1912 ‹c83›
+  - לפי The Jewish Press, הוא עיכב את החזרה כי הרגיש שיש לו עוד הרבה עבודה למען יהודי ארץ ישראל ‹c66›
+- כמה אנשים באו ללוויה?
+  - לפי פישר, כ-8,000 ‹c59›
+  - לפי The Jewish Press, כ-3,500 בתוך ההיכל ועוד יותר מ-7,000 בחוץ ‹c60›
+- האם שטראוס הורשע?
+  - לפי The Jewish Press, שטראוס נעצר ב-1897 והובא בפני בית הדין לדיונים מיוחדים במנהטן. שם הורשע בהגשת חלב "מהול" בגן הגג של המכון העברי באיסט ברודוויי, וקיבל עונש על תנאי. ‹c40›
+  - לפי Berman Jewish Policy Archive, יריביו גרמו למעצרו בטענה שמיהל חלב, כי בחלק מהתחנות הותאם החלב לתזונת תינוקות ‹c41›
+
+## מה לא נמצא
+
+- ב-1910 החליט שטראוס לסגור את תחנות החלב שלו בניו יורק. אחרי גל תמיכה ציבורי חזר בו מההחלטה והשאיר את התחנות פתוחות עוד כמה שנים.
+- לא ידוע באילו 36 ערים פעלו תחנות החלב
+- לפי The Jewish Press, ההליך בבית הדין לדיונים מיוחדים במנהטן ב-1897 הסתיים בהרשעתו של שטראוס בהגשת חלב "מהול", והוא קיבל עונש על תנאי.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.philanthropyroundtable.org/almanac/millions-of-lives-saved-by-pasteurized-milk
+- מחלוקת שנרשמה במחקר: הערכות מספר הילדים שניצלו (כ-445,800) לא מגובות במקור ברור
+- מחלוקת שנרשמה במחקר: נתוני 20,111 ילדים ושישה מקרי מוות מגיעים בעיקר ממקורות תומכים ומבני התקופה
+- מחלוקת שנרשמה במחקר: הירידה בתמותת התינוקות נבעה גם ממדיניות פסטור כללית ושיפורי תברואה, ולא רק מפעילותו
+- מחלוקת שנרשמה במחקר: שטראוס סגר את התחנות ב-1910 לאחר ביקורת על יעילות הפסטור
+- מחלוקת שנרשמה במחקר: הנתונים על בית היתומים ועל Randall's Island שונים בין מקורות

@@ -1,0 +1,354 @@
+# דף מידע: קרל לנדשטיינר גילה את קבוצות הדם, ועירויי הדם הפכו לבטוחים
+
+`karl-landsteiner-blood-groups-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (75)
+
+- **c52** לפי בריטניקה, לנדשטיינר היה אימונולוג ופתולוג אוסטרי־אמריקאי שזכה בנובל ב-1930 על גילוי קבוצות הדם העיקריות ופיתוח מערכת ה-ABO.
+  - ציטוט: „was an Austrian American immunologist and pathologist who received the 1930 Nobel Prize for Physiology or Medicine for his discovery of the major blood groups“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 49 · confirmed
+- **c4** לאחר הלימודים בבית הספר למד לנדשטיינר רפואה באוניברסיטת וינה והשלים את לימודיו ב-1891.
+  - ציטוט: „After leaving school, Landsteiner studied medicine at the University of Vienna, graduating in 1891.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 1 · confirmed
+- **c5** לפי אנציקלופדיה.קום, בשנת 1889 הוא ואמו המירו את דתם מיהדות לקתוליות.
+  - ציטוט: „He remained close to his mother, and in 1889 they both converted from Judaism to Catholicism.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 9 · confirmed
+- **c6** לפי פרויקט העובר, בשנת 1890 לנדשטיינר ואמו המירו את דתם מיהדות לקתוליות, זמן קצר לפני שסיים את לימודי הרפואה ב-1891.
+  - ציטוט: „In 1890, Landsteiner and his mother converted from Judaism to Catholicism, just before Landsteiner graduated with his medical degree in 1891 at the age of twenty-three.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 4 · confirmed
+- **c8** כשניסו לבצע עירויים מאדם לאדם, התוצאה הייתה לעיתים קרובות אסון.
+  - ציטוט: „When transfusions from one person to another were tried, however, the result was very often disastrous.“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 9 · confirmed
+- **c71** לנדשטיינר זיהה את אנטיגני A, B ו-O על תאי הדם האדומים והסביר כיצד סוגי דם שאינם תואמים מובילים לתגובות חיסוניות.
+  - ציטוט: „Landsteiner identified the A, B, and O antigens on red blood cells and explained how incompatible blood types lead to immune reactions“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 45 · confirmed
+- **c29** התגלית הובילה לעירויי דם בטוחים בין אנשים בעלי קבוצות דם מתאימות.
+  - ציטוט: „The discovery led to safe blood transfusions between people with compatible blood groups.“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 9 · confirmed
+- **c12** לפי אוניברסיטת רוקפלר, ב-1900, בעת עבודתו כאנטומאי משפטי באוניברסיטת וינה, ערך לנדשטיינר את תצפיותיו הראשונות על אגלוטינציה.
+  - ציטוט: „In 1900, while working as a forensic anatomist at the University of Vienna, he made his first observations about agglutination“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 3 · confirmed
+- **c19** לפי הביוגרפיה של פרס נובל, הצעותיו של לנדשטיינר זכו לתשומת לב מועטה עד 1909, אז סיווג את דמם של בני האדם לקבוצות A, B, AB ו-O.
+  - ציטוט: „His suggestions, however, received little attention until, in 1909, he classified the bloods of human beings into the now well-known A, B, AB, and O groups“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 7 · confirmed
+- **c28** ב-1930 ועדת הבריאות של חבר הלאומים בז'נבה אימצה רשמית את שיטת השמות של לנדשטיינר (A, B, AB ו-O) לכבודו.
+  - ציטוט: „In 1930, The Health Committee of the League of Nations in Geneva, Switzerland, formally adopted the Landsteiner nomenclature (A, B, AB, and O) in his honor“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 8 · confirmed
+- **c30** נימוק הפרס של נובל היה "על גילוי קבוצות הדם האנושיות".
+  - ציטוט: „Prize motivation: “for his discovery of human blood groups”“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 6 · confirmed
+- **c48** לנדשטיינר חלק את פרס לסקר 1946 עם לוין, ג'ון מהוני ואלכסנדר ויינר.
+  - ציטוט: „Dr. Landsteiner shared the 1946 Lasker Award with Dr. Levine as well as John Mahoney of the United States Marine Hospital and Alexander Wiener of the New York Medical Examiner’s Office.“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 7 · confirmed
+- **c53** לנדשטיינר קיבל את פרס לסקר 1946 עם ויינר ולוין על גילוי גורם ה-Rh ומשמעותו כגורם לתמותה ותחלואה אימהית, טרום־לידתית ויילודית.
+  - ציטוט: „for the discovery of the Rh factor and its significance as a cause of maternal, prenatal and neonatal morbidity and mortality.“
+  - [American Association of Immunologists, Karl O. Landsteiner](https://www.aai.org/About/History/Past-Presidents-and-Officers/KarlOLandsteiner) · שורה 12 · confirmed
+- **c13** לנדשטיינר הצניע את תצפיתו על אגלוטינציה בהערת שוליים במאמר מ-1900, והרחיב אותה בשנה שלאחר מכן.
+  - ציטוט: „Landsteiner relegated his observation of agglutination to a footnote in a paper he wrote in 1900, but he expanded upon this observation the following year“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 7 · confirmed
+- **c1** קרל לנדשטיינר נולד בווינה ב-14 ביוני 1868, לפי אתר פרס נובל.
+  - ציטוט: „Karl Landsteiner was born in Vienna on June 14, 1868.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 1 · confirmed
+- **c2** לפי האנציקלופדיה של פרויקט העובר, לנדשטיינר נולד ב-14 ביוני 1868 בבאדן ליד וינה, פרבר של המעמד הבינוני־הגבוה מחוץ לעיר וינה.
+  - ציטוט: „Karl Landsteiner was born on 14 June 1868 in Baden bei Wien, an upper middle class suburb just outside the city of Vienna“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 3 · confirmed
+- **c3** אביו, ליאופולד לנדשטיינר, דוקטור למשפטים, היה עיתונאי ומו"ל עיתון ידוע, ומת כשקרל היה בן שש.
+  - ציטוט: „His father, Leopold Landsteiner, a doctor of law, was a well-known journalist and newspaper publisher, who died when Karl was six years old.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 1 · confirmed
+- **c36** וייכסלבאום עודד את לנדשטיינר לעבוד על פיזיולוגיה פתולוגית, למרות ביקורת של אחרים במכון.
+  - ציטוט: „In this he was encouraged by Weichselbaum, in spite of the criticism of others in this Institute.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 2 · confirmed
+- **c7** כשאדם מאבד הרבה דם בתאונה או במחלה, צריך להחליף אותו.
+  - ציטוט: „When a person loses lots of blood through accident or illness, it must be replaced.“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 9 · confirmed
+- **c9** לפי אוניברסיטת רוקפלר, במאה ה-17 נאסרה בחלקים נרחבים של מערב אירופה פרקטיקת העירוי המסוכנת, שהייתה בשימוש לפחות מאז ימי הביניים.
+  - ציטוט: „the still-dangerous practice of blood transfusions — used since at least the Middle Ages — was banned in large parts of Western Europe“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 2 · confirmed
+- **c10** ב-1875 דיווח לנדואה שכאשר מועבר לאדם דם של בעלי חיים אחרים, תאי הדם הזרים מתגבשים בגושים ונהרסים בכלי הדם של האדם.
+  - ציטוט: „In 1875 Landois had reported that, when man is given transfusions of the blood of other animals, these foreign blood corpuscles are clumped and broken up in the blood vessels of man“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 6 · confirmed
+- **c15** לפי אוניברסיטת רוקפלר, בניסויים חוזרים שבהם ערבב סרום של אדם אחד עם תאי דם של אחר, הדם יצר לעיתים גושים גדולים של תאי דם אדומים ולעיתים גושים קטנים.
+  - ציטוט: „In some cases, he reported, the mixed blood formed large clumps of red blood cells; in other cases there were small clumps.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 4 · confirmed
+- **c11** בשנים 1901–1903 הצביע לנדשטיינר על כך שתגובה דומה עלולה להתרחש כשמעבירים לאדם דם של אדם אחר, ולא רק דם של בעל חיים.
+  - ציטוט: „In 1901-1903 Landsteiner pointed out that a similar reaction may occur when the blood of one human individual is transfused, not with the blood of another animal, but with that of another human being“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 6 · confirmed
+- **c16** לפי אוניברסיטת רוקפלר, לנדשטיינר פעל נגד הדעה הרווחת ששייכה אי־התאמה של דם לפתולוגיה, והציע שדמו של אדם אחד פשוט עשוי להיות שונה מדמו של אחר.
+  - ציטוט: „Dr. Landsteiner then went against the common grain of thought that equated blood incompatibility with pathology by suggesting that one person’s blood might simply be different than another’s.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 4 · confirmed
+- **c17** לפי בריטניקה, לנדשטיינר זיהה שלושה אנטיגנים כאלה, שכינה A, B ו-C (ששונה אחר כך ל-O).
+  - ציטוט: „Landsteiner identified three such antigens, which he labeled A, B, and C (later changed to O).“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 50 · confirmed
+- **c77** לפי אוניברסיטת רוקפלר, התגלית הבסיסית הראשונה בתולדות הסרולוגיה הגיעה ב-1901, עם זיהוי קבוצות הדם בידי לנדשטיינר.
+  - ציטוט: „The first fundamental discovery in the history of serology didn’t come until 1901, when Karl Landsteiner’s identification of blood groups spurred a flurry of additional research“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 2 · confirmed
+- **c14** במהלך עשר שנים ביצע לנדשטיינר כמעט ארבעת אלפים נתיחות לאחר המוות ופרסם למעלה משבעים וחמישה מאמרים על תצפיותיו.
+  - ציטוט: „Over the next ten years he performed nearly four thousand post-mortem examinations and published over seventy-five articles on his observations.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 7 · confirmed
+- **c18** לפי אתר פרס נובל, לנדשטיינר הסביר ב-1901 שלאנשים יש סוגים שונים של תאי דם אדומים, כלומר קיימות קבוצות דם שונות.
+  - ציטוט: „He explained in 1901 that people have different types of red blood cells, that is, there are different blood groups.“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 9 · confirmed
+- **c20** לפי אוניברסיטת רוקפלר, ב-1902 שניים מעמיתיו של לנדשטיינר, אלפרד פון דקסטלו ואדריאנו שטורלי, גילו את קבוצת הדם הרביעית, AB.
+  - ציטוט: „In 1902, two of Dr. Landsteiner’s colleagues, Alfred von Decastello and Adriano Sturli, discovered the fourth blood group, AB“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 6 · confirmed
+- **c21** לפי פרויקט העובר, ב-1902 אחד מתלמידיו של לנדשטיינר מצא קבוצת דם רביעית, AB.
+  - ציטוט: „In 1902, one of Landsteiner's students found a fourth blood type, AB, which triggered a reaction if introduced into either A or B blood.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 8 · confirmed
+- **c22** לפי בריטניקה, סוג דם רביעי, שנקרא מאוחר יותר AB, זוהה בשנה שלאחר מכן.
+  - ציטוט: „A fourth blood type, later named AB, was identified the following year.“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 50 · confirmed
+- **c23** ב-1907 ביצע ראובן אוטנברג מבית החולים מאונט סיני בניו יורק את עירויי הדם המוצלחים הראשונים.
+  - ציטוט: „In 1907 Reuben Ottenberg of Mount Sinai Hospital in New York performed the first successful transfusions.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 7 · confirmed
+- **c74** לפי אוניברסיטת רוקפלר, העירוי המוצלח הראשון בוצע ב-1907, בדיקות סוג דם נעשו לראשונה ב-1910, ובנקי דם הוקמו בשנות ה-30.
+  - ציטוט: „with the first successful blood transfusion performed in 1907, the first blood-typing tests used in 1910 and the first blood banks established in the 1930s“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 3 · confirmed
+- **c24** מלחמת העולם הראשונה העמידה את העבודה הזו במבחן, שכן עירויים בוצעו לראשונה בהיקף רחב.
+  - ציטוט: „World War One put all of this work to the test, as transfusions were first performed on a large scale.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 7 · confirmed
+- **c75** לפי פרויקט העובר, במלחמת העולם הראשונה ביצע לנדשטיינר עירויי דם בחיילים פצועים רבים.
+  - ציטוט: „During World War I, Landsteiner performed blood transfusions on many injured soldiers.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 11 · confirmed
+- **c72** לפי פרויקט העובר, במלחמת העולם הראשונה עירויי דם הצילו עשרות אלפי חיים.
+  - ציטוט: „During World War I, blood transfusions saved tens of thousands of lives.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 9 · confirmed
+- **c25** ניתוחים בגוף הפנימי, שהיו בלתי אפשריים קודם בשל איבוד הדם, הפכו אפשריים, והניתוחים הצילו חיים רבים.
+  - ציטוט: „Surgeries on internal organs, previously infeasible because of the blood loss involved, also became practicable, and the operations saved countless lives.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 7 · confirmed
+- **c73** לפי פרויקט העובר, חלוקת הדם לקבוצות ABO אפשרה מאוחר יותר השתלות איברים ראשונות מוצלחות, בהפחתת הסיכוי לדחיית השתלה לא תואמת.
+  - ציטוט: „Later, the ABO blood grouping made it possible to successfully complete the first organ transplants by reducing the chance that a body rejected incompatible transplants.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 9 · confirmed
+- **c50** לפי אוניברסיטת רוקפלר, מערכת ה-ABO היא עדיין, כעבור 100 שנה, הכלי העיקרי לקביעת התאמת דם.
+  - ציטוט: „The ABO system is still, 100 years later, the primary instrument for determining blood compatibility.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 8 · confirmed
+- **c51** לפי אוניברסיטת רוקפלר, קיימות כיום יותר מ-200 קבוצות דם משניות, אך הן נדירות יחסית.
+  - ציטוט: „Today we understand that while there are more than 200 minor blood groups, they occur relatively rarely.“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 8 · confirmed
+- **c26** ב-1902 תיארו לנדשטיינר ומקס ריכטר ממכון לרפואה משפטית שיטה להשתמש בראיות דם מזירת פשע כדי לסייע בחקירה.
+  - ציטוט: „In 1902, Landsteiner and Max Richter, who worked at Vienna University Institute of Forensic Medicine in Vienna, described a method of using blood evidence gathered from the scene of a crime“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 9 · confirmed
+- **c76** ב-1901–1903 הציע לנדשטיינר שאפשר להשתמש בקבוצות הדם, שמאפייניהן עוברים בתורשה, כדי להכריע במקרי אבהות מוטלת בספק.
+  - ציטוט: „Earlier, in 1901-1903, Landsteiner had suggested that, because the characteristics which determine the blood groups are inherited, the blood groups may be used to decide instances of doubtful paternity.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 7 · confirmed
+- **c27** לפי פרויקט העובר, כחמישים אחוזים מהאוכלוסייה הם בעלי דם מסוג O ופחות מחמישה אחוזים בעלי סוג AB, ולכן התאמה בין סוגי דם לא אפשרה זיהוי חיובי של חשוד.
+  - ציטוט: „However, roughly fifty percent of the population has O-type blood and less than five percent has AB-type blood.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 9 · confirmed
+- **c37** ב-1911 מונה לנדשטיינר לפרופסור לאנטומיה פתולוגית באוניברסיטת וינה, אך ללא המשכורת המקבילה.
+  - ציטוט: „In 1911 he became Professor of Pathological Anatomy in the University of Vienna, but without the corresponding salary.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 2 · confirmed
+- **c54** ב-1911 קיבל לנדשטיינר את אות אביר לגיון הכבוד הצרפתי.
+  - ציטוט: „Chevalier of the French Legion of Honor, 1911“
+  - [American Association of Immunologists, Karl O. Landsteiner](https://www.aai.org/About/History/Past-Presidents-and-Officers/KarlOLandsteiner) · שורה 26 · confirmed
+- **c38** ב-1919 התנאים בווינה הקשו מאוד על עבודת מעבדה, ולנדשטיינר, שלא ראה עתיד לאוסטריה, קיבל משרת פרוזקטור בבית חולים קתולי קטן בהאג.
+  - ציטוט: „For in 1919 conditions in Vienna were such that laboratory work was very difficult and, seeing no future for Austria, Landsteiner obtained the appointment of Prosector to a small Roman Catholic Hospital at The Hague.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 7 · confirmed
+- **c39** עבודתו בהולנד הסתיימה כשהוצעה לו משרה במכון רוקפלר למחקר רפואי בניו יורק, והוא עבר לשם עם משפחתו.
+  - ציטוט: „His work in Holland came to an end when he was offered a post in the Rockefeller Institute for Medical Research in New York and he moved there together with his family.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 7 · confirmed
+- **c33** ב-1929 הפך לנדשטיינר לאזרח ארצות הברית, אך לא אהב את ההמונים בניו יורק ולא רצה להיות מפורסם.
+  - ציטוט: „In 1929 Landsteiner became a United States citizen, but did not like the crowds of New York and did not care to be a celebrity.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 18 · confirmed
+- **c69** לפי סוכנות הידיעות היהודית ב-1930, ד"ר קרל לנדשטיינר, מדען נודע, זכה בפרס נובל לרפואה.
+  - ציטוט: „Dr. Karl Landsteiner, eminent scientist, was awarded the Nobel prize for medicine.“
+  - [Jewish Telegraphic Agency, 'Landsteiner, Eminent Scientist, Awarded Nobel Prize', ארכיון 1930](https://www.jta.org/archive/landsteiner-eminent-scientist-awarded-nobel-prize) · שורה 2 · confirmed
+- **c31** לפי סוכנות הידיעות היהודית (JTA) ב-1930, הפרס הסתכם בכ-48,000 דולר והוענק לו על גילויים בסיווג סוגי דם אנושיים.
+  - ציטוט: „The prize amounts to about $48,000 and was granted to him for his discoveries in classifying different types of human blood.“
+  - [Jewish Telegraphic Agency, 'Landsteiner, Eminent Scientist, Awarded Nobel Prize', ארכיון 1930](https://www.jta.org/archive/landsteiner-eminent-scientist-awarded-nobel-prize) · שורה 2 · confirmed
+- **c32** בעת הענקת הפרס היה לנדשטיינר שייך למכון רוקפלר למחקר רפואי בניו יורק.
+  - ציטוט: „Affiliation at the time of the award: Rockefeller Institute for Medical Research, New York, NY, USA“
+  - [NobelPrize.org, Karl Landsteiner – Facts](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts) · שורה 5 · confirmed
+- **c35** כשזכה בנובל ב-1930 התחמק מפרסום.
+  - ציטוט: „When he won the Nobel Prize in 1930, he shunned publicity.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 18 · confirmed
+- **c34** לפי אנציקלופדיה.קום, הרצאת הנובל של לנדשטיינר, שתיארה הבדלים בדם בין יחידים ובין מינים, עמדה בסתירה לקהילה הרפואית של זמנו, אך מקובלת כיום.
+  - ציטוט: „His Nobel lecture, describing differences in blood between individuals, as well as species, was at odds with the medical community of the day, although it is well accepted now.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 18 · confirmed
+- **c55** לפי פרויקט העובר, ב-1908 הראה לנדשטיינר, כראש מחלקת הפתולוגיה בבית החולים וילהלמינן בווינה, שפוליו היא מחלה נגיפית.
+  - ציטוט: „In 1908, as the head of the pathology department at the Imperial Wilhelminen Hospital in Vienna, Landsteiner showed that polio is a viral disease.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 10 · confirmed
+- **c60** הוא הראה שגורם הפוליו ניתן להעברה לקופים באמצעות חומר שהוכן מטחינת חוט השדרה של ילדים שמתו ממחלה זו.
+  - ציטוט: „He also showed that the cause of poliomyelitis could be transmitted to monkeys by injecting into them material prepared by grinding up the spinal cords of children who had died from this disease“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 4 · confirmed
+- **c56** לנדשטיינר ופופר הזריקו את הנוזל השדרתי המסונן לשני קופי רזוס.
+  - ציטוט: „Landsteiner and Popper injected the filtered spinal fluid into two Old World rhesus monkeys“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 10 · confirmed
+- **c59** לפי בריטניקה, לנדשטיינר והבקטריולוג הרומני קונסטנטין לוואדיטי גילו שמיקרואורגניזם אחראי לפוליו והניחו את היסוד לחיסון.
+  - ציטוט: „He and the Romanian bacteriologist Constantin Levaditi discovered that a microorganism is responsible for poliomyelitis and laid the groundwork for the development of the polio vaccine.“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 51 · confirmed
+- **c57** לפי פרויקט העובר, חלפו 47 שנה עד שג'ונס סולק פיתח ב-1952 את חיסון הפוליו וניהל אותו בהצלחה.
+  - ציטוט: „it took forty-seven years until Jonas Salk at the University of Pittsburgh School of Medicine in Pittsburgh, Pennsylvania, developed and successfully administered the polio vaccine in 1952“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 10 · confirmed
+- **c58** לפי אנציקלופדיה.קום, ב-1912 חזו לנדשטיינר ושותפו שאפשר לפתח חיסון, אך הדבר לא קרה עד 1955, כשג'ונס סולק פיתח את חיסון הפוליו המוצלח הראשון.
+  - ציטוט: „In 1912 they predicted that a vaccine against this virus could be developed, however, this did not occur until 1955, when Jonas Salk developed the first successful polio vaccine.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 15 · confirmed
+- **c44** לפי בריטניקה, לנדשטיינר גילה גם את גורמי M, N ו-P ב-1927 עם פיליפ לוין, ואת מערכת הרזוס (Rh) ב-1940 עם אלכסנדר ויינר.
+  - ציטוט: „Landsteiner also discovered other blood factors: the M, N, and P factors, which he identified in 1927 with Philip Levine, and the Rhesus (Rh) system, in 1940 with Alexander Wiener.“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 20 · confirmed
+- **c43** לפי אוניברסיטת רוקפלר, זיהוי גורם ה-Rh ב-1937 פתר את הבעיה והביא ללנדשטיינר חלק בפרס לסקר לשנת 1946.
+  - ציטוט: „Dr. Landsteiner’s identification of the Rh factor in 1937 resolved this problem and garnered him a share of the 1946 Albert Lasker Clinical Medical Research Award.“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 3 · confirmed
+- **c45** נסיוב שהתקבל מהזרקת דם של קופי רזוס לארנבות הגיב נגד דמם של כ-85 אחוז מהאנשים הלבנים, באופן שאינו קשור לקבוצות ABO.
+  - ציטוט: „Antiserum obtained by injecting the blood of rhesus macaque monkeys into rabbits turned out to be reactive against the blood of about 85 percent of Caucasian humans“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 5 · confirmed
+- **c46** הוא קרא לגורם זה Rh על שם קוף הרזוס.
+  - ציטוט: „He named it the Rh factor, after the rhesus macaque.“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 5 · confirmed
+- **c47** לפי אוניברסיטת רוקפלר, ההשלכות הרפואיות של התגלית היו מיידיות, שכן היא הסירה למעשה את הסיכון העיקרי האחרון בעירוי דם.
+  - ציטוט: „The medical implications of Dr. Landsteiner’s discovery were immediate, as it effectively removed the last major risk of blood transfusion.“
+  - [Rockefeller University, Landsteiner – Lasker Award](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award) · שורה 7 · confirmed
+- **c61** לנדשטיינר סיכם את עבודתו בספר "הספציפיות של תגובות סרולוגיות" (1936), טקסט קלאסי שעזר להקים את תחום האימונוכימיה.
+  - ציטוט: „Landsteiner summarized his work in The Specificity of Serological Reactions (1936), a classic text that helped establish the field of immunochemistry.“
+  - [Encyclopaedia Britannica, Karl Landsteiner](https://britannica.com/biography/Karl-Landsteiner) · שורה 51 · confirmed
+- **c67** לפי הביוגרפיה של פרס נובל, מטבעו היה לנדשטיינר פסימי משהו והעדיף לחיות הרחק מאנשים.
+  - ציטוט: „By nature somewhat pessimistic, he preferred to live away from people.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 9 · confirmed
+- **c62** לפי אנציקלופדיה.קום, לנדשטיינר, שהיה מסור לעבודתו, לא נישא עד גיל 48, כשפגש את אשתו הלן בבית חולים צבאי.
+  - ציטוט: „Dedicated completely to his work, Landsteiner did not marry until age 48, when he met his wife, Helene, at a war hospital.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 16 · confirmed
+- **c63** לנדשטיינר נישא להלן וְלַסְטוֹ ב-1916, ובנם הוא ד"ר א' לנדשטיינר.
+  - ציטוט: „Landsteiner married Helen Wlasto in 1916. Dr. E. Landsteiner is a son by this marriage.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 10 · confirmed
+- **c68** לפי פרויקט העובר, לקראת סוף חייו פנה לנדשטיינר לחקר גידולים ממאירים כדי למצוא טיפול, לאחר שאשתו חלתה בסרטן בלוטת התריס.
+  - ציטוט: „Towards the end of his life, Landsteiner turned his attention to the study of malignant tumors to find a treatment after his wife developed thyroid cancer.“
+  - [Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943)](https://embryo.asu.edu/pages/karl-landsteiner-1868-1943) · שורה 16 · confirmed
+- **c66** לקראת סוף חייו דאג לנדשטיינר יותר ויותר שהנאצים ישתלטו על העולם.
+  - ציטוט: „Toward the end of his life, Landsteiner became increasingly worried that the Nazis would take over the world.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 20 · confirmed
+- **c64** ב-24 ביוני 1943 לקה בהתקף לב במעבדתו ומת כעבור יומיים בבית החולים של המכון.
+  - ציטוט: „On June 24, 1943, he had a heart attack in his laboratory and died two days later in the hospital of the Institute in which he had done such distinguished work.“
+  - [NobelPrize.org, Karl Landsteiner – Biographical](https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1) · שורה 11 · confirmed
+- **c65** לפי אנציקלופדיה.קום, נשאו הספדים ללנדשטיינר, אך מותו לא הוזכר בגרמניה ובאוסטריה עד 1947, לאחר תבוסת הנאצים.
+  - ציטוט: „Tributes were paid to Landsteiner, but there was no mention of his death in Germany or Austria, his home, until 1947, after the Nazis had been defeated.“
+  - [Encyclopedia.com, Karl Landsteiner](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner) · שורה 20 · confirmed
+- **c78** לפי אוניברסיטת רוקפלר, לנדשטיינר קיבל משרה במכון רוקפלר ב-1922.
+  - ציטוט: „until 1922, when he accepted a post at The Rockefeller Institute“
+  - [Rockefeller University, Landsteiner – Nobel Prize](https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/) · שורה 10 · confirmed
+- **c-aud-20261127-1** פרס לסקר לשנת 1946, שניתן אחרי מותו של לנדשטיינר ב-1943, חולק בינו לבין פיליפ לוין ואלכסנדר ויינר ממשרד הבוחן הרפואי של ניו יורק.
+  - ציטוט: „Rh factor as a cause of hemolytic anemia in newborns“
+  - [Lasker Foundation, 1946 Lasker Award winners](https://laskerfoundation.org/winners/1946-winners/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ניסויי עירוי הדם הראשונים נעשו בשנות ה-60 של המאה ה-17, ומיד אחר כך נאסרה הפרקטיקה המסוכנת בצרפת ובאנגליה.
+  - ציטוט: „the transfusion of blood from animals into humans was prohibited“
+  - [Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Encyclopaedia Britannica, Karl Landsteiner · reference · https://britannica.com/biography/Karl-Landsteiner · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** NobelPrize.org, Karl Landsteiner – Biographical · official · https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1
+- **src3** Encyclopedia.com, Karl Landsteiner · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/karl-landsteiner
+- **src4** Embryo Project Encyclopedia, Arizona State University, Karl Landsteiner (1868–1943) · reference · https://embryo.asu.edu/pages/karl-landsteiner-1868-1943
+- **src5** NobelPrize.org, Karl Landsteiner – Facts · official · https://www.nobelprize.org/prizes/medicine/1930/landsteiner/facts
+- **src6** Rockefeller University, Landsteiner – Nobel Prize · organisation · https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/
+- **src7** Rockefeller University, Landsteiner – Lasker Award · organisation · https://www.rockefeller.edu/our-scientists/karl-landsteiner/2358-albert-lasker-award
+- **src8** American Association of Immunologists, Karl O. Landsteiner · organisation · https://www.aai.org/About/History/Past-Presidents-and-Officers/KarlOLandsteiner
+- **src9** Jewish Telegraphic Agency, 'Landsteiner, Eminent Scientist, Awarded Nobel Prize', ארכיון 1930 · press · https://www.jta.org/archive/landsteiner-eminent-scientist-awarded-nobel-prize
+- **src9001** Lasker Foundation, 1946 Lasker Award winners · official · https://laskerfoundation.org/winners/1946-winners/
+- **src9002** Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion · reference · https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion
+
+## תמונות (29)
+
+- **m2** תבליט עגול בפרופיל של קרל לנדשטיינר, ליד שלט הקובע שהוא גילה את מערכת קבוצות הדם האנושיות, בכניסה לאוניברסיטה הפרטית על שמו בקרמס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_Gedenktafel_Portrait_KL_Privatuniversit%C3%A4t_Krems.jpg · Wikimedia Commons · קרדיט: Mfchris84 · רישיון: CC0
+- **m3** חתימת ידו של קרל לנדשטיינר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_signature.png · Wikimedia Commons · קרדיט: Karl Landsteiner · רישיון: Public domain
+- **m4** צילום ישן של גבר בחלוק לבן ובעניבת פפיון, יושב במעבדה ליד כלי זכוכית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_young.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m5** שלט ברונזה בוירצבורג: חתן פרס נובל קרל לנדשטיינר, מגלה קבוצות הדם, התגורר בבית זה ב-1892.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_plaque_-_Eichhornstrasse_28%2C_W%C3%BCrzburg%2C_Bavaria_97070%2C_Germany.jpg · Wikimedia Commons · קרדיט: Spudgun67 · רישיון: CC BY-SA 4.0
+- **m6** לוח זיכרון באוניברסיטת וינה עם תבליט פרופיל של לנדשטיינר, "מגלה קבוצות הדם".
+  - מקור: https://commons.wikimedia.org/wiki/File:Wi-uni_5163_Karl_Landsteiner.jpg · Wikimedia Commons · קרדיט: Stebunik · רישיון: CC BY-SA 4.0
+- **m7** תבליט ברונזה של לנדשטיינר ושלט הנצחה על עמוד אבן ברחוב אייכהורן בוירצבורג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_relief_and_plaque_-_Eichhornstrasse_28%2C_W%C3%BCrzburg%2C_Bavaria_97070%2C_Germany.jpg · Wikimedia Commons · קרדיט: Spudgun67 · רישיון: CC BY-SA 4.0
+- **m8** עמוד מודפס ממאמר של קרל לנדשטיינר מווינה על פעולת סרום הדם והלימפה, כולל אגלוטינציה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner%2C_1868-1943_Wellcome_L0000615.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m9** צילום שחור־לבן מטקס פרס נובל 1930: חתני הפרס עומדים בבגדי ערב ואוחזים בתעודות. לפי התיאור, לנדשטיינר (רפואה) ביניהם, לצד ראמאן, פישר ולואיס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_ceremony_1930.jpg · Wikimedia Commons · קרדיט: Unknown (TT Nyhetsbyrån) · רישיון: Public domain
+- **m14** אנדרטה באולם אוניברסיטת וינה: דיוקנאות חתני פרס נובל הקשורים לאוניברסיטה, ולנדשטיינר בהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:01_Universit%C3%A4t_Wien_Aula_NobelpreistraegerInnen_derknopfdruecker_com.jpg · Wikimedia Commons · קרדיט: Josef Krpelan / derknopfdruecker.com, Universität Wien · רישיון: CC BY-SA 4.0
+- **m15** לוח זיכרון בבית החולים וילהלמינן בווינה, ובו כתוב שלנדשטיינר פעל במקום בשנים 1907 עד 1919.
+  - מקור: https://commons.wikimedia.org/wiki/File:1160_Montleartstra%C3%9Fe_37_-_Wilhelminenspital_-_Pav._31_-_Karl_Landsteiner-Gedenktafel_IMG_2827.jpg · Wikimedia Commons · קרדיט: Ewald Judt · רישיון: CC BY 4.0
+- **m19** קרל לנדשטיינר ליד דוכן הרצאה בשטוקהולם, 1930.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_1930.jpg · Wikimedia Commons · קרדיט: Béla Balassa · רישיון: Public domain
+- **m20** קרל לנדשטיינר ליד שולחן בשטוקהולם, ולידו נערה לבושה כמלכת האור הסוודית לוסיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_1930b.jpg · Wikimedia Commons · קרדיט: Béla Balassa · רישיון: Public domain
+- **m21** צדו האחורי של מדליית לנדשטיינר של שירות עירוי הדם של הצלב האדום ההולנדי: שקנאי מאכיל את גוזליו בדמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Landsteiner-penning_van_de_Bloedtransfusiedienst_van_het_Nederlandse_Rode_Kruis%2C_objectnr_72508%282%29.JPG · Wikimedia Commons · קרדיט: Koninklijke Begeer B.V. Ateliers voor edelsmeed- en penningkunst / Jacob Jan van Goor (Amersfoort 1874 - Zeist 1956) · רישיון: CC BY-SA 3.0
+- **m22** מדליית לנדשטיינר ועליה תבליט פרופיל של קרל לנדשטיינר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Landsteiner-penning%2C_objectnr_58018%281%29.JPG · Wikimedia Commons · קרדיט: N.V. Ateliers voor edelsmeed- en penningkunst v.h. "Koninklijke Begeer" / Jacob Jan van Goor (Amersfoort 1874 - Zeist 19 · רישיון: CC BY-SA 3.0
+- **m23** לוח זיכרון בבאדן ועליו תבליט פרופיל של לנדשטיינר, שנולד לפי הכתוב בבית זה ב-14 ביוני 1868.
+  - מקור: https://commons.wikimedia.org/wiki/File:Plac%C4%83_memorial%C4%83_Karl_Landsteiner_%28Baden%29.jpg · Wikimedia Commons · קרדיט: FASROD · רישיון: CC BY-SA 4.0
+- **m24** טקס הענקת מדליית לנדשטיינר של הצלב האדום, 14 במרץ 1962: לחיצת יד ומדליה ביד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rode_Kruis_uitreiking_Landsteinerpenning%2C_Bestanddeelnr_913-6383.jpg · Wikimedia Commons · קרדיט: Jack de Nijs for Anefo · רישיון: CC0
+- **m27** פארק על שם ד"ר קרל לנדשטיינר ברובע הרביעי של וינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wien_04_Dr.-Karl-Landsteiner-Park_a.jpg · Wikimedia Commons · קרדיט: Gugerell · רישיון: CC0
+- **m28** שביל ופסל דובים על כן אבן בפארק על שם לנדשטיינר בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wien_04_Dr.-Karl-Landsteiner-Park_b.jpg · Wikimedia Commons · קרדיט: Gugerell · רישיון: CC0
+- **m30** פסל הדובים על כן אבן, מזרקת הדובים בפארק על שם לנדשטיינר בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wien_04_Dr.-Karl-Landsteiner-Park_c.jpg · Wikimedia Commons · קרדיט: Gugerell · רישיון: CC0
+- **m31** שלט פליז במכון לפתולוגיה־אנטומית בווינה: כאן גילה ב-1900 לנדשטיינר את קבוצות הדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alserstr.4_AKH_Path.Anatom.Institut_1153.JPG · Wikimedia Commons · קרדיט: Bella47 · רישיון: CC BY-SA 3.0 at
+- **m33** שלט בגימנסיה ברחוב וסגאסה 10 בווינה לזכר בוגריה, ובהם לנדשטיינר שסיים ב-1885.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wien09_Wasagasse010_2017-03-04_GuentherZ_0497_GD_Karl_Landsteiner_%2B_Felix_Braun_%2B_Richard_Maux.jpg · Wikimedia Commons · קרדיט: GuentherZ · רישיון: CC BY 3.0
+- **m34** תצלום מאפולו 15 של רכס קמטים על הירח; המכתש הקטן בחלק העליון נקרא על שם לנדשטיינר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dorsum_Grabau_AS15-M-1548.jpg · Wikimedia Commons · קרדיט: James Stuby based on NASA image · רישיון: CC0
+- **m35** כרטיס בדיקת סוג דם: בנוגדנים נגד A ונגד D נראות כתמי אגלוטינציה, ובנוגדן נגד B אין היצמדות.
+  - מקור: https://commons.wikimedia.org/wiki/File:1912_Cross_Matching_Blood_Types.jpg · Wikimedia Commons · קרדיט: OpenStax College · רישיון: CC BY 3.0
+- **m36** תרשים של קבוצות הדם A, B, AB ו-O: תאי הדם האדומים והנוגדנים בפלסמה של כל קבוצה.
+  - מקור: https://commons.wikimedia.org/wiki/File:1913_ABO_Blood_Groups.jpg · Wikimedia Commons · קרדיט: OpenStax College · רישיון: CC BY 3.0
+- **m37** תרשים כימי של האנטיגנים A, B ו-O על פני תאי דם.
+  - מקור: https://commons.wikimedia.org/wiki/File:ABO_antigens.JPG · Wikimedia Commons · קרדיט: Tmlew · רישיון: Public domain
+- **m38** קסדת אופנוע עם הכיתוב "קבוצת דם A חיובית" לצד קסדה עם שם וכתובת, אוסטריה, 1973.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adres_en_bloedgroep_op_motorhelm%2C_Bestanddeelnr_926-4139_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Anefo · רישיון: CC0
+- **m39** ידיים בכפפות מורחות דגימות דם על כרטיס לקביעת סוג דם, אפגניסטן, 24 במרץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:ANA_begins_process_of_blood_typing_soldiers_120324-N-JC271-021.jpg · Wikimedia Commons · קרדיט: Petty Officer 1st Class matthew leistikow · רישיון: Public domain
+- **m40** לוח בדיקה של קבוצות דם במערכות AB0, רזוס וקל: בכמה גומחות נראית אגלוטינציה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Blood_Types.jpg · Wikimedia Commons · קרדיט: Bondarev.gal · רישיון: CC0
+- **m41** טיפות דם על לוח זכוכית, ובחלקן גושי אגלוטינציה, מסומנות O, A, B ו-K.
+  - מקור: https://commons.wikimedia.org/wiki/File:BlutAgglutination.JPG · Wikimedia Commons · קרדיט: Fadi · רישיון: CC BY-SA 3.0 de
+
+## סרטונים (4)
+
+- **m10** פרק "חלוץ" של אל־ג'זירה אנגלית על גילוי קבוצות הדם של לנדשטיינר בווינה ב-1901 ועל תרומתו לעירויי דם בטוחים. · https://www.youtube.com/watch?v=dbO4bM9BYu0 · Al Jazeera English
+- **m11** סרט תיעודי של CGTN על לנדשטיינר, "מפענח סודות הדם", ועל חשיבות העירוי בטיפול רפואי מציל חיים. · https://www.youtube.com/watch?v=YLI9SHNvjww · CGTN Documentary
+- **m12** פרק מהסדרה "אאוריקה!" המוקדש ללנדשטיינר ולקבוצות הדם. · https://www.youtube.com/watch?v=lun8ZuVIsdI · Sciences Tube
+- **m13** פרק 4 בסדרה "גיבורי ההתקדמות" על לנדשטיינר ולוויזון, חלוצי עירויי הדם. · https://www.youtube.com/watch?v=6X6edyP_EB8 · Human Progress
+
+## מחלוקות (6)
+
+- איפה נולד לנדשטיינר?
+  - אתר פרס נובל: בווינה ‹c1›
+  - פרויקט העובר: בבאדן שליד וינה ‹c2›
+- באיזו שנה המיר את דתו מיהדות לקתוליות?
+  - אנציקלופדיה.קום: ב-1889 ‹c5›
+  - פרויקט העובר: ב-1890 ‹c6›
+- מי מצא את קבוצת הדם AB?
+  - אוניברסיטת רוקפלר: שני עמיתיו, אלפרד פון דקסטלו ואדריאנו שטורלי, ב-1902 ‹c20›
+  - פרויקט העובר: אחד מתלמידיו, ב-1902 ‹c21›
+  - בריטניקה: הסוג הרביעי זוהה בשנה שאחרי, בלי לציין מי ‹c22›
+- מתי הסביר לנדשטיינר את קבוצות הדם?
+  - אתר פרס נובל: ב-1901 ‹c18›
+  - הביוגרפיה של פרס נובל: ב-1909 סיווג את הדם לקבוצות A, B, AB ו-O ‹c19›
+- מתי פיתח ג'ונס סולק את חיסון הפוליו?
+  - פרויקט העובר: ב-1952 ‹c57›
+  - אנציקלופדיה.קום: ב-1955 ‹c58›
+- באיזו שנה זוהה גורם ה-Rh?
+  - אוניברסיטת רוקפלר: ב-1937 ‹c43›
+  - בריטניקה: ב-1940, עם אלכסנדר ויינר ‹c44›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- הערת האתר בדף: קרל לנדשטיינר נולד לאב ולאם יהודים וגדל בבית יהודי בווינה. בשנת 1889 או 1890, כשהיה בן 21 בערך, התנצר לקתוליות יחד עם אמו, שנים לפני שגילה את סוגי הדם. השארנו אותו באתר כי שני הוריו היו יהודים והוא גדל ביניהם. לפי התורה מי שנולד יהודי נשאר מעם ישראל גם כשחטא, כמו שלמה המלך, שגם אחרי שעבד אלוהים אחרים נשפט כאחד מישראל.
+- מחלוקת d5 יושבה (settle 24.11): באיזו שנה עבר למכון רוקפלר? · https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://www.nasonline.org/wp-content/uploads/2024/06/landsteiner-karl.pdf
+- המקור לא נפתח בהורדה: https://civilrights.ku.edu/karl-landsteiner-md
+- מחלוקת שנרשמה במחקר: תאריך ההמרה מיהדות לקתוליות: 1889 לפי Encyclopedia.com, 1890 לפי ויקיפדיה ו-Find a Grave
+- מחלוקת שנרשמה במחקר: מועד המעבר לארצות הברית: 1922 לפי JTA ואתר רוקפלר, 1923 לפי ויקיפדיה
+- מחלוקת שנרשמה במחקר: היקף התרומה לגילוי נגיף הפוליו ב-1909: ויקיפדיה מייחסת לו את הגילוי, ואתר רוקפלר מדבר על תרומה לגילוי
+- מחלוקת שנרשמה במחקר: זהותו: לנדשטיינר נולד ליהודים וגדל בווינה, אך המיר דת והיה אוסטרי-אמריקאי, לא ישראלי, ולכן ההכללה באתר נשענת על מוצאו היהודי

@@ -1,0 +1,300 @@
+# דף מידע: ישראל, ירדן ומצרים שלחו מטוסים ומסוקים לכבות את השרפה הקטלנית בקפריסין
+
+`israel-jordan-egypt-cyprus-wildfire` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c62** לפי Devdiscourse, ירדן, מצרים, ישראל, ספרד ויוון שלחו במהירות כלי טיס ואנשי צוות במאמץ בינלאומי משותף.
+  - ציטוט: „Jordan, Egypt, Israel, Spain, and Greece swiftly dispatched aircraft and personnel, highlighting a collaborative international effort against the blaze.“
+  - [Devdiscourse (Reuters), יולי 2025](https://www.devdiscourse.com/article/science-environment/3515710-international-efforts-intensify-to-combat-cyprus-wildfire) · שורה 14 · confirmed
+- **c1** לפי AP, מטוסים מירדן, מישראל, מלבנון ומספרד היו בדרכם ביום חמישי לסייע בכיבוי שרפה גדולה בקפריסין שגבתה את חייהם של שני בני אדם.
+  - ציטוט: „Aircraft from Jordan, Israel, Lebanon and Spain were on their way Thursday to help battle a huge wildfire in Cyprus that has claimed the lives of two people.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 26 · confirmed
+- **c6** לפי דובר הממשלה, ארבעה מטוסים ירדניים ושני מסוקים מצריים כבר היו באי, ושני מטוסים מישראל, שניים מספרד ושניים מלבנון עמדו להגיע.
+  - ציטוט: „Letymbiotis said that four Jordanian fixed-wing aircraft and two Egyptian helicopters are already on the island while two planes from Israel, a pair from Spain and two more from Lebanon would be arriving“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 37 · confirmed
+- **c19** שני מטוסי C-130 ישראליים שעמדו להגיע אמורים היו לבצע הטלות מים בשעות הלילה.
+  - ציטוט: „The two arriving Israeli C-130 aircraft would make nighttime air drops.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 29 · confirmed
+- **c29** בסך הכול 13 כלי טיס לכיבוי ביצעו הטלות מים עד שקיעת החמה.
+  - ציטוט: „In total, 13 firefighting aircraft were making airdrops until the sun went down.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 15 · confirmed
+- **c4** לפי דובר הממשלה, יותר מ-250 כבאים, 75 כלי כיבוי ו-14 כלי טיס פעלו לבלום את הלהבות.
+  - ציטוט: „More than 250 firefighters, 75 engines and 14 aircraft were working to contain the flames, government spokesman Constantinos Letymbiotis said.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 30 · confirmed
+- **c54** הטמפרטורה בקפריסין הגיעה ל-43 מעלות ביום רביעי והופעלה אזהרת מזג אוויר כתומה.
+  - ציטוט: „Temperatures on the island reached 43 degrees Centigrade (109.4 Fahrenheit) on Wednesday, triggering an amber weather alert.“
+  - [Greek Reporter, 24.7.2025](https://greekreporter.com/2025/07/24/two-dead-massive-wildfire-cyprus/) · שורה 12 · confirmed
+- **c55** קפריסין סובלת מבצורת ממושכת שהורידה את משאבי המים לרמות נמוכות מאוד.
+  - ציטוט: „Cyprus has struggled with a protracted drought, pushing scarce water resources to critically low levels.“
+  - [Greek Reporter, 24.7.2025](https://greekreporter.com/2025/07/24/two-dead-massive-wildfire-cyprus/) · שורה 12 · confirmed
+- **c5** לפי דובר הממשלה, רוחות חזקות מאוד, טמפרטורות גבוהות ותנאי יובש קיצוני אחרי שלושה חורפים עם מעט גשם יצרו "סערה מושלמת".
+  - ציטוט: „Very strong winds, high temperatures and very arid conditions after three winters of minimal rainfall created a perfect storm“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 31 · confirmed
+- **c48** משרד הפנים הורה על פינוי מיידי לאורך רצועה הררית של 14 ק"מ.
+  - ציטוט: „The Ministry of Interior mandated immediate evacuations throughout a 14km (8.7 miles) stretch of mountainous area.“
+  - [Al Jazeera, 24.7.2025](https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations) · שורה 9 · confirmed
+- **c13** לפי AP, השרפה אילצה ביום רביעי פינוי של לפחות 14 כפרים.
+  - ציטוט: „The fire on Wednesday had forced the evacuation of at least 14 villages as media reports showed gutted homes smoldering.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 46 · confirmed
+- **c20** שני המתים, זוג קשישים, נמצאו במכונית שרופה בכביש בין הכפרים מונגרי ואלסה.
+  - ציטוט: „The two who died, an elderly couple, were found in a burnt-out car on the road between the villages of Monagri and Alassa.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 2 · confirmed
+- **c9** המשטרה ניסתה עדיין לזהות את שרידיהם הפחוחים של שני בני אדם שנמצאו במכונית שרופה בשולי כביש מונגרי-אלסה.
+  - ציטוט: „Police were still trying to identify the charred remains of two people who were found inside a burned-out car on the shoulder of the main Monagri-Alassa road.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 40 · confirmed
+- **c14** בכפר לופו נהרסו לפחות 20 בתים בשעה שהאש איימה על קבוצת מפונים תקועים שניסו להימלט.
+  - ציטוט: „In the village of Lofou, at least 20 homes were destroyed as fires threatened a group of stranded evacuees trying to flee.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 46 · confirmed
+- **c34** מבצע חילוץ של המשטרה והמשמר הלאומי ל-36 תושבי לופו לא צלח.
+  - ציטוט: „Not all evacuation attempts were successful, however, with a rescue operation launched by the police and the national guard to extract 36 residents of the village of Lofou“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 9 · confirmed
+- **c35** לדברי ראש הכפר לופו, התושבים נסעו במיניבוס משטרתי, פגשו חומת אש ונאלצו לחזור ללופו.
+  - ציטוט: „where they “encountered a wall of fire” and were forced to turn back to Lofou.“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 10 · confirmed
+- **c37** לדברי דוברת חברת החשמל, אושר שתחנת משנה באזור נהרסה כליל בשרפה.
+  - ציטוט: „it had been confirmed that a substation in the area had been completely destroyed by the fire.“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 28 · confirmed
+- **c38** עם שחר ביום חמישי היו 15 כפרים ללא חשמל, וגם חלק מהפרבר איפסונאס.
+  - ציטוט: „As of dawn on Thursday, a total of 15 villages were without electricity, while part of the Limassol suburb of Ypsonas was also without power.“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 31 · confirmed
+- **c3** נשיא קפריסין כריסטודולידס אמר שמעולם לא היה בקפריסין דבר כזה.
+  - ציטוט: „There's never been anything like this before in Cyprus.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 29 · confirmed
+- **c26** לצד מכבי האש פעלו אנשי מחלקת היערות, ההגנה האזרחית והרשות המקומית של מחוז לימסול, בסיוע קבוצות מאורגנות ומתנדבים.
+  - ציטוט: „Operating alongside the fire department were personnel from the forestry department, Civil Defence, the Limassol district local government authority, assisted by organised groups and volunteers.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 14 · confirmed
+- **c25** חברות פרטיות סייעו בכך שסיפקו דלק למטוסים בחינם וכן אספקה נוספת למאבק באש.
+  - ציטוט: „Private companies were meantime pitching in, providing fuel for the aircraft free of charge, as well as other supplies needed to combat the fires.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 16 · confirmed
+- **c49** הנשיא כריסטודולידס ביקר במרכז הפיקוד באגיוס אפרים וקרא לתושבים להישמע להוראות הפינוי.
+  - ציטוט: „President Nikos Christodoulides visited the command centre in Ayios Efraim and implored residents to heed evacuation directives.“
+  - [Al Jazeera, 24.7.2025](https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations) · שורה 10 · confirmed
+- **c53** נשיא קפריסין אמר שהמצב קשה מאוד, חזית האש עצומה וכל הכוחות גויסו.
+  - ציטוט: „The situation is very difficult and the fire front is huge. All forces have been mobilized“
+  - [Greek Reporter, 24.7.2025](https://greekreporter.com/2025/07/24/two-dead-massive-wildfire-cyprus/) · שורה 6 · confirmed
+- **c57** לפי הנציבות האירופית, הרשויות בקפריסין ביקשו סיוע כיבוי דרך מנגנון ההגנה האזרחית של האיחוד האירופי.
+  - ציטוט: „Following a major fire in the Limassol district of Cyprus, the authorities have requested firefighting assistance through the EU Civil Protection Mechanism.“
+  - [הנציבות האירופית, הגנה אזרחית, 24.7.2025](https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-sends-firefighting-airplanes-cyprus-2025-07-24_en) · שורה 2 · confirmed
+- **c8** שר הנפט המצרי כרים בדאווי, שביקר בקפריסין, אמר ששני מסוקים מיוחדים יגיעו לקפריסין כדי להראות שמדינתו היא שותפה אסטרטגית ואמינה.
+  - ציטוט: „said that two “specialized helicopters” would be arriving in Cyprus later Thursday to demonstrate that his country is a “strategic, reliable partner” to Cyprus.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 39 · confirmed
+- **c52** לפי אל-ג'זירה, ספרד שלחה שני מטוסי כיבוי, ירדן שלחה מסוקים, ומסוק צ'ינוק בריטי מקפריסין סייע גם הוא.
+  - ציטוט: „Spain is dispatching two firefighting planes, while Jordan has sent helicopters, and a British RAF Chinook based in Cyprus is providing additional support.“
+  - [Al Jazeera, 24.7.2025](https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations) · שורה 11 · confirmed
+- **c46** לפי אנאדולו, ישראל אישרה שתספק סיוע אווירי בהנחיית שר החוץ גדעון סער, ומטוסים אמורים היו לצאת ביום חמישי בערב.
+  - ציטוט: „Israel confirmed it would provide aerial assistance under the direction of Foreign Minister Gideon Saar, with aid aircraft scheduled to depart on Thursday evening.“
+  - [Anadolu Agency, 24.7.2025](https://www.aa.com.tr/en/environment/2-dead-26-injured-in-largest-wildfire-in-50-years-in-greek-cyprus/3641218) · שורה 13 · confirmed
+- **c7** לפי כריסטודולידס, אפשר היה להפעיל את המטוסים הישראליים בשעות הלילה.
+  - ציטוט: „The Israeli planes could be used at nighttime because“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 37 · confirmed
+- **c12** לפי שר המשפטים הרציוטיס, 100 בני אדם שפונו מהיישובים שנפגעו אוכסנו במקלטים זמניים.
+  - ציטוט: „Justice Minister Marios Hartsiotis said that 100 people who were evacuated from fire-hit communities were being hosted in temporary shelters.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 44 · confirmed
+- **c28** הצלב האדום הקפריסאי הודיע שמתנדביו חילקו צרכי יסוד באגיוס אמברוסיוס, פאחנה, טרימיקלי ואפיסקופי.
+  - ציטוט: „The Cyprus Red Cross (CRC) said its volunteers were distributing basic necessities in Ayios Ambrosios, Pachna, Trimikli and Episkopi.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 37 · confirmed
+- **c27** הממשלה התחייבה לתמיכה כספית מיידית למועצות הקהילה לצרכי חירום, לשיקום מלא של נזקי רכוש, לדיור זמני ולצרכי יסוד.
+  - ציטוט: „The government pledged immediate financial support to community councils to meet emergency needs, fully restore property damage, support temporary housing, and cover basic necessities.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 33 · confirmed
+- **c15** כריסטודולידס חזר והבטיח סיוע לאנשים שאיבדו את פרנסתם ולבעלי נכסים לבנות מחדש את בתיהם השרופים.
+  - ציטוט: „He reaffirmed a government pledge to help people who lost their livelihood, and property owners to rebuild their gutted homes.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 33 · confirmed
+- **c16** תושב הכפר קנטו, אנטוניס כריסטו בן ה-67, סיפר שבכה כי העולם בער.
+  - ציטוט: „I cried, honestly I cried, because the world was on fire“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 35 · confirmed
+- **c24** 14 קהילות פונו, וחלק מהמקומיים האשימו את הרשויות בתגובה איטית.
+  - ציטוט: „As of the last count, fourteen communities had to be evacuated, with some locals accusing authorities of a slow response time.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 22 · confirmed
+- **c39** ראש הכפר סוני-זנקיה מתח ביקורת על הרשויות ואמר שכלי כיבוי החלו להגיע כשהאש כבר שרפה חצי מהכפר.
+  - ציטוט: „offered more criticism for the authorities, saying that “fire engines started coming to Souni when the fire had burnt half the village”“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 35 · confirmed
+- **c50** לפי אל-ג'זירה, תושבים זעמו על מה שכינו תגובה לא מאורגנת לשרפה, והמשטרה המשיכה לחסום גישה ליישובים.
+  - ציטוט: „Police continued to block road access to the fire-affected communities as residents vented against what they called a disorganised response to the fire.“
+  - [Al Jazeera, 24.7.2025](https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations) · שורה 22 · confirmed
+- **c11** דובר הממשלה דחה ביקורת של חלק מהתושבים ואמר שהכבאים הגיבו במהירות ושכל נהלי הכיבוי הופעלו מההתחלה.
+  - ציטוט: „Letymbiotis deflected criticism by some residents, saying that fire crews had responded quickly to calls for help and that all firefighting protocols had been activated from the first instance.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 43 · confirmed
+- **c42** שר המשפטים אמר שנעשה כל מה שאפשר בנסיבות ושאין זה הזמן להטלת אשמה.
+  - ציטוט: „Everything that could have been done under the circumstances was done. This is not the time for apportioning blame“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 26 · confirmed
+- **c47** לפי אנאדולו, יוון ספגה ביקורת על תגובה מאוחרת, ושר המשפטים הסביר ששרפות ביוון הגבילו את יכולתה לסייע.
+  - ציטוט: „Greece faced criticism for its delayed response, with Greek Cypriot Justice Minister Marios Hartsioti explaining that ongoing fires in Greece limited its ability to assist.“
+  - [Anadolu Agency, 24.7.2025](https://www.aa.com.tr/en/environment/2-dead-26-injured-in-largest-wildfire-in-50-years-in-greek-cyprus/3641218) · שורה 14 · confirmed
+- **c2** לפי AP, המשטרה חקרה דיווחים על הצתה, והשרפה שרפה יותר מ-120 קמ"ר של גבעות מיוערות באחת השרפות הקשות שזכורות באחרונה.
+  - ציטוט: „Police were investigating reports that arsonists were to blame for the flames, which have scorched more than 120 square kilometers (46 square miles) of forested hillsides in one of the worst such blazes in recent memory.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 27 · confirmed
+- **c31** לפי Cyprus Mail, השרפה כילתה כ-120 קמ"ר במחוז לימסול, ושני בני אדם אושרו כמתים.
+  - ציטוט: „incinerated an estimated 120 square kilometres in the Limassol district, with two people confirmed dead and at least two injured“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 1 · confirmed
+- **c36** לפי דובר כבאות, השרפה שרפה כ-100 קמ"ר של שטח.
+  - ציטוט: „He also said the fire has burned around 100 square kilometres of land“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 20 · confirmed
+- **c51** לפי אל-ג'זירה, השרפה פגעה בכ-100 קמ"ר באזור יין שמצפון ללימסול והרגה שניים.
+  - ציטוט: „A devastating wildfire in southern Cyprus has killed two people and prompted hundreds to flee as flames ravaged approximately 100 square kilometres (38 square miles)“
+  - [Al Jazeera, 24.7.2025](https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations) · שורה 5 · confirmed
+- **c17** לפי דובר הממשלה, השרפה החלה בערך בצהריים ביום רביעי, והמשטרה בדקה דיווחים על הצתה.
+  - ציטוט: „Police were investigating reports that the fire, which began around noon Wednesday, was the work of arsonists, according to the government spokesman.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 38 · confirmed
+- **c40** לפי Cyprus Mail, השרפה החלה בכפר מליה ביום רביעי אחר הצהריים.
+  - ציטוט: „The fire began in the village of Malia on Wednesday afternoon“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 25 · confirmed
+- **c32** לפי רשויות הבריאות, שבעה בני אדם טופלו בבתי חולים, שניים מהם בשל כוויות.
+  - ציטוט: „Health authorities said late on Thursday that seven persons were receiving treatment in hospitals – two for burns.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 4 · confirmed
+- **c10** לפי גורמי בריאות, שבעה בני אדם טופלו בשלושה בתי חולים בשל כוויות ושאיפת עשן.
+  - ציטוט: „Health officials said seven people are being treated in three hospitals for burns and smoke inhalation.“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 42 · confirmed
+- **c41** לפי Cyprus Mail, כ-10 בני אדם ידועים עד כה כפצועים.
+  - ציטוט: „while around 10 people are thus far known to have been injured.“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 25 · confirmed
+- **c44** לפי אנאדולו, 26 בני אדם נפצעו, בהם 10 כבאים ו-16 תושבי כפרים שפונו לבתי חולים.
+  - ציטוט: „In total, 26 people were injured in the Limassol rural fire, including 10 firefighters and 16 villagers who were taken to various hospitals for treatment.“
+  - [Anadolu Agency, 24.7.2025](https://www.aa.com.tr/en/environment/2-dead-26-injured-in-largest-wildfire-in-50-years-in-greek-cyprus/3641218) · שורה 8 · confirmed
+- **c18** לפי Cyprus Mail, מצרים שלחה שני מטוסי כיבוי וירדן ארבעה, וישראל, לבנון וספרד התחייבו לסייע באותו אופן.
+  - ציטוט: „Egypt sent two firefighting aircraft, with Jordan sending four, while Israel, Lebanon and Spain pledged to assist in the same way.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 28 · confirmed
+- **c21** לפי מפקד הכבאות ניקוס לונגינוס, עדי ראייה מסרו לרשויות שהשרפה הוצתה בכוונה בשתי נקודות נפרדות במרחק 100 מטר זו מזו ליד הכפר מליה.
+  - ציטוט: „Fire chief Nikos Longinos said eyewitnesses had informed authorities that the fire was started deliberately at two separate points, 100 metres apart, near the village of Malia.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 18 · confirmed
+- **c22** ראשת הקהילה של מליה אמרה שהצתה סבירה, כי באותו מקום הוצתה אש כשבועיים קודם ונכבתה במהירות.
+  - ציטוט: „Community leader of Malia, Marilena Athini, later said that arson was likely, as a fire had been set at the same spot about two weeks ago and was promptly extinguished.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 19 · confirmed
+- **c30** לפי דובר ההגנה האזרחית, כ-80 בני אדם אוכסנו במתקנים שהוקמו ונשארו שם ללילה.
+  - ציטוט: „around 80 people were being hosted at these facilities and would stay there overnight.“
+  - [Cyprus Mail, 24.7.2025](https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · שורה 21 · confirmed
+- **c33** שר המשפטים אמר ברדיו CyBC שמספר האנשים שהוצאו לדיור זמני עמד על 106.
+  - ציטוט: „told CyBC radio shortly before 8am that the total number of people being housed in temporary accommodation stood at 106“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 6 · confirmed
+- **c64** ב-23 ביולי 2025, בזמן גל חום חמור, פרצה שרפה ליד הכפר מליה שבמחוז לימסול, והיא גבתה את חייהם של שני בני אדם.
+  - ציטוט: „The wildfire broke out around midday on Wednesday (23 July) in the village of Mallia.“
+  - [Sigmalive: Deadly Cyprus wildfire: What we know so far](https://en.sigmalive.com/?p=25858) · שורה 5 · confirmed
+- **c65** ב-23 ביולי 2025, בזמן גל חום חמור, פרצה שרפה ליד הכפר מליה שבמחוז לימסול, והיא גבתה את חייהם של שני בני אדם.
+  - ציטוט: „Two people have been confirmed dead.“
+  - [Cyprus Mail, 24.7.2025](https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames) · שורה 1 · confirmed
+- **c66** ב-23 ביולי 2025, בזמן גל חום חמור, פרצה שרפה ליד הכפר מליה שבמחוז לימסול, והיא גבתה את חייהם של שני בני אדם.
+  - ציטוט: „The fire comes amid an intense heat wave sweeping across the island.“
+  - [Sigmalive: Deadly Cyprus wildfire: What we know so far](https://www.ynetnews.com/environment/article/hkst7p1vee) · שורה 52 · confirmed
+- **c67** איפה: ליד הכפר מליה, מחוז לימסול, קפריסין
+  - ציטוט: „The wildfire broke out around midday on Wednesday (23 July) in the village of Mallia.“
+  - [Sigmalive: Deadly Cyprus wildfire: What we know so far](https://en.sigmalive.com/?p=25858) · שורה 5 · confirmed
+- **c69** מי סייע: ירדן, מצרים, ישראל, ספרד, יוון, בריטניה
+  - ציטוט: „four Jordanian fixed-wing aircraft and two Egyptian helicopters are already on the island“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 37 · confirmed
+- **c70** מי סייע: ירדן, מצרים, ישראל, ספרד, יוון, בריטניה
+  - ציטוט: „Aircraft from Jordan, Israel, Lebanon and Spain were on their way Thursday“
+  - [AP via KSAT, 23.7.2025](https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/) · שורה 26 · confirmed
+- **c71** מי סייע: ירדן, מצרים, ישראל, ספרד, יוון, בריטניה
+  - ציטוט: „providing firefighting assistance to the Cypriot authorities“
+  - [AP via KSAT: Cyprus gets help from other countries in battling huge wildfire that has killed 2](https://cyprus-mail.com/2025/07/24/egypt-greece-eu-uk-send-firefighting-aircraft-to-battle-limassol-fire) · שורה 18 · confirmed
+- **c76** חקירה מאוחרת של צוות אמריקאי מסיקה שהשרפה נגרמה כנראה מסיגריה שהושלכה ברשלנות, וסווגה כתאונה
+  - ציטוט: „carelessly discarded cigarette coming into contact with dry vegetation“
+  - [Euronews: Wildfire on Cyprus caused by 'carelessly discarded cigarette', ATF report finds](https://www.euronews.com/2025/08/28/wildfire-on-cyprus-caused-by-carelessly-discarded-cigarette-atf-report-finds) · שורה 3 · confirmed
+- **c77** חקירה מאוחרת של צוות אמריקאי מסיקה שהשרפה נגרמה כנראה מסיגריה שהושלכה ברשלנות, וסווגה כתאונה
+  - ציטוט: „The report categorises the incident as an accident and rules out other possible causes,“
+  - [Euronews: Wildfire on Cyprus caused by 'carelessly discarded cigarette', ATF report finds](https://en.sigmalive.com/cigarette-blamed-for-deadly-july-wildfire-in-limassol/) · שורה 7 · confirmed
+- **c-aud-20261127-1** שני מטוסי C-130 ישראליים אמורים היו לבצע הטלות כיבוי בשעות הלילה.
+  - ציטוט: „The two arriving Israeli C-130 aircraft would make nighttime air drops.“
+  - [Cyprus Mail, Inferno devastates villages in Limassol, 24 July 2025](https://cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** שני מטוסי C-130 להטלות כיבוי בלילה
+  - ציטוט: „The two arriving Israeli C-130 aircraft would make nighttime air drops.“
+  - [Cyprus Mail, Inferno devastates villages in Limassol, 24 July 2025](https://cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** אלה היו שני מטוסי C-130, שאמורים היו לבצע הטלות כיבוי בשעות הלילה.
+  - ציטוט: „The two arriving Israeli C-130 aircraft would make nighttime air drops.“
+  - [Cyprus Mail, Inferno devastates villages in Limassol, 24 July 2025](https://cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src1** Devdiscourse (Reuters), יולי 2025 · press · https://www.devdiscourse.com/article/science-environment/3515710-international-efforts-intensify-to-combat-cyprus-wildfire
+- **src3** AP via KSAT, 23.7.2025 · press · https://www.ksat.com/news/world/2025/07/23/cyprus-gets-help-from-other-countries-in-battling-huge-wildfire-that-has-killed-2/
+- **src4** Cyprus Mail, 24.7.2025 · press · https://www.cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol
+- **src5** Greek Reporter, 24.7.2025 · press · https://greekreporter.com/2025/07/24/two-dead-massive-wildfire-cyprus/
+- **src6** Al Jazeera, 24.7.2025 · press · https://www.aljazeera.com/gallery/2025/7/24/chk_deadly-cyprus-wildfire-claims-two-lives-forces-mass-evacuations
+- **src7** Cyprus Mail, 24.7.2025 · press · https://cyprus-mail.com/2025/07/24/two-dead-as-firefighters-return-to-battle-flames
+- **src8** הנציבות האירופית, הגנה אזרחית, 24.7.2025 · official · https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-sends-firefighting-airplanes-cyprus-2025-07-24_en
+- **src9** Anadolu Agency, 24.7.2025 · press · https://www.aa.com.tr/en/environment/2-dead-26-injured-in-largest-wildfire-in-50-years-in-greek-cyprus/3641218
+- **src10** Sigmalive: Deadly Cyprus wildfire: What we know so far · press · https://en.sigmalive.com/?p=25858
+- **src11** Sigmalive: Deadly Cyprus wildfire: What we know so far · press · https://www.ynetnews.com/environment/article/hkst7p1vee
+- **src12** AP via KSAT: Cyprus gets help from other countries in battling huge wildfire that has killed 2 · press · https://cyprus-mail.com/2025/07/24/egypt-greece-eu-uk-send-firefighting-aircraft-to-battle-limassol-fire
+- **src13** Euronews: Wildfire on Cyprus caused by 'carelessly discarded cigarette', ATF report finds · press · https://www.euronews.com/2025/08/28/wildfire-on-cyprus-caused-by-carelessly-discarded-cigarette-atf-report-finds
+- **src14** Euronews: Wildfire on Cyprus caused by 'carelessly discarded cigarette', ATF report finds · press · https://en.sigmalive.com/cigarette-blamed-for-deadly-july-wildfire-in-limassol/
+- **src9001** Cyprus Mail, Inferno devastates villages in Limassol, 24 July 2025 · press · https://cyprus-mail.com/2025/07/24/inferno-devastates-villages-in-limassol
+
+## תמונות (13)
+
+- **m1** תצלום לוויין של קפריסין שבו מסומן כתם שרוף בדרום האי, ליד לימסול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Severe_wildfire_in_southern_Cyprus_%28Copernicus_2025-07-26%29.png · Wikimedia Commons · קרדיט: European Union, Copernicus Sentinel-3 imagery · רישיון: Attribution
+- **m3** תצלום לוויין לילי של קפריסין, ובדרום האי נראית נקודת אור בהירה גדולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wildfires_Burn_Fiercely_in_Cyprus_%28CIRA_2025-07-24_-_nb_cyprusfires_nolabels0%29.png · Wikimedia Commons · קרדיט: JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS · רישיון: Public domain
+- **m4** תצלום לוויין של קפריסין שבו נראות נקודות אדומות של אש בדרום האי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wildfires_Burn_Fiercely_in_Cyprus_%28CIRA_2025-07-24_-_ayfire_cyprusfires_nolabels0%29.png · Wikimedia Commons · קרדיט: JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS · רישיון: Public domain
+- **m5** עצים בוערים בלהבות ליד כביש בזמן השרפה במליה שבמחוז לימסול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tree_of_fire_during_the_Malia_Wildfire.webp · Wikimedia Commons · קרדיט: Georgie1235 · רישיון: CC BY-SA 4.0
+- **m12** בתים בכפר במחוז לימסול, בין עצים וגבעות יבשות
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_moutagiaka_village_11_limassol_cyprus_-_panoramio.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m13** גבעה עם צמחייה יבשה ובית בקצהּ, במחוז לימסול
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_moutagiaka_village_14_limassol_cyprus_-_panoramio.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m16** רחוב בכפר טרימיקלי, ובו כנסייה עם כיפה אדומה ובתי אבן
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_Trimiklini_village_limassol_cyprus_-_panoramio.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m17** כביש מתפתל בין גבעות עם צמחייה שיחית במחוז לימסול, באזור אגיוס תאודורוס
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_agios_theodoros_area_limassol_cy_-_panoramio_%283%29.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m18** עמק עם גבעות מכוסות צמחייה יבשה ודרכי עפר באזור סכר קוריס שבמחוז לימסול
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_Kourris_dam_limassol_cy_-_panoramio_%284%29.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m19** בתים לבנים וקווי חשמל בכפר מוטאגיאקה שבמחוז לימסול, ובאופק גבעות ושדות
+  - מקור: https://commons.wikimedia.org/wiki/File:A%40a_moutagiaka_village_10_limassol_cyprus_-_panoramio.jpg · Wikimedia Commons · קרדיט: An. Antoniou · רישיון: CC BY-SA 3.0
+- **m22** נוף עמק ירוק עם עצים וגגות בתים, לפי כותרת הארכיון באזור אגיוס אמברוסיוס
+  - מקור: https://commons.wikimedia.org/wiki/File:Agios_Amvrosios%2C_Cyprus_-_panoramio.jpg · Wikimedia Commons · קרדיט: z-pinch · רישיון: CC BY-SA 3.0
+- **m24** נוף הרים מיוערים בעצי אורן עם כביש מתפתל בהרי טרודוס שבמחוז לימסול
+  - מקור: https://commons.wikimedia.org/wiki/File:Artemis_Nature_Trail_-_panoramio.jpg · Wikimedia Commons · קרדיט: Dmitry Panov · רישיון: CC BY 3.0
+- **m25** עץ אורן גבוה ביער בהרי טרודוס, ולצדו שלט עץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Artemis_Nature_Trail%2C_Cyprus_-_panoramio_%2820%29.jpg · Wikimedia Commons · קרדיט: Dmitry Panov · רישיון: CC BY 3.0
+
+## סרטונים (5)
+
+- **m6** דיווח של AP Archive מיום 24 ביולי 2025: כבאים בקפריסין נאבקים בשרפה ענקית, וסיוע בינלאומי בדרך. · https://www.youtube.com/watch?v=5CetKsco2RU · AP Archive
+- **m7** דיווח חדשותי על כך שיוון, בריטניה וישראל מסייעות בכיבוי השרפה הקטלנית בקפריסין. · https://www.youtube.com/watch?v=pk9_76EU_4Q · Breaking News
+- **m8** סרטון של המשרד לביטחון לאומי על סיום מבצע "כנפי האש": מטוסי הכיבוי של המשלחת הישראלית נחתו בישראל. · https://www.youtube.com/watch?v=azgqLitrEgQ · המשרד לביטחון לאומי
+- **m9** דיווח על שרפות הענק בקפריסין ועל שליחת מטוסי כיבוי מישראל, תחת הכותרת "השריפה הכי גרועה בהיסטוריה של קפריסין". · https://www.youtube.com/watch?v=UtbX_fYSCKA · קול דודי דופק
+- **m10** סרטון של מפלגת עוצמה יהודית על פגישת השר לביטחון לאומי עם שרת המשפטים הקפריסאית, במסגרת סיוע המשלחת הישראלית. · https://www.youtube.com/watch?v=O8mB4nz-fnk · עוצמה יהודית
+
+## מחלוקות (6)
+
+- כמה שטח נשרף?
+  - לפי AP, יותר מ-120 קמ"ר ‹c2›
+  - לפי Cyprus Mail, כ-120 קמ"ר ‹c31›
+  - לפי דובר כבאות, כ-100 קמ"ר ‹c36›
+  - לפי אל-ג'זירה, כ-100 קמ"ר ‹c51›
+- מתי ביום רביעי התחילה השרפה?
+  - לפי דובר הממשלה, בערך בצהריים ‹c17›
+  - לפי Cyprus Mail, אחר הצהריים ‹c40›
+- כמה נפצעו?
+  - לפי רשויות הבריאות, שבעה טופלו בבתי חולים, שניים מהם בשל כוויות ‹c32, c10›
+  - לפי Cyprus Mail, כ-10 ידועים עד כה כפצועים ‹c41›
+  - לפי אנאדולו, 26 נפצעו: 10 כבאים ו-16 תושבים ‹c44›
+- מה שלחו ירדן ומצרים: מטוסים או מסוקים?
+  - לפי דובר הממשלה, ארבעה מטוסים ירדניים ושני מסוקים מצריים ‹c6›
+  - לפי Cyprus Mail, ארבעה מטוסים מירדן ושני מטוסי כיבוי ממצרים ‹c18›
+  - לפי אל-ג'זירה, ירדן שלחה מסוקים ‹c52›
+- האם השרפה הוצתה או נגרמה בתאונה?
+  - לפי מפקד הכבאות, עדי ראייה מסרו שהאש הוצתה בכוונה בשתי נקודות ליד מליה ‹c21›
+  - ראשת הקהילה של מליה אמרה שהצתה סבירה, כי באותו מקום הוצתה אש כשבועיים קודם ‹c22›
+  - חקירה מאוחרת של צוות אמריקאי מסיקה שהשרפה נגרמה כנראה מסיגריה שהושלכה ברשלנות, וסווגה כתאונה ‹c76, c77›
+- כמה מפונים אוכסנו?
+  - לפי שר המשפטים, 100 בני אדם ‹c12›
+  - לפי דובר ההגנה האזרחית, כ-80 בני אדם נשארו ללילה ‹c30›
+  - שר המשפטים אמר ברדיו CyBC שהמספר עמד על 106 ‹c33›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/PressRoom/2018/Pages/Israel-sends-firefighting-planes-to-assi
+- מחלוקת שנרשמה במחקר: יש אי-התאמה בין המקורות לגבי מספר וסוג כלי הטיס של ירדן (ארבעה מטוסים קבועי כנף לעומת מסוקים) ושל מצרים (שני מסוקים או שני כלי טיס).
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שמאשר במפורש את שלוש המדינות יחד בפעולה מתואמת; הן סייעו במקביל, לא בהכרח במסגרת משותפת.
+- מחלוקת שנרשמה במחקר: הסיוע הישראלי: דווח על שני מטוסי C-130 ועל מטוסי Air Tractor ומסוקי קרנף במבצעים שונים; יש לוודא שהדיווחים הישראליים על 'כנפי אש' מתייחסים לשרפת 2025 ולא ל-2023.
+- מחלוקת שנרשמה במחקר: השנה לא צוינה בכותרת; זוהתה כיולי 2025 (לימסול) על סמך 'קטלנית' ושלוש המדינות. ב-2023 היה אירוע דומה אך ללא ירדן ומצרים יחד ולא קטלני.

@@ -1,0 +1,298 @@
+# דף מידע: צה"ל ליווה מסוריה לירדן מאות מפונים, מחלצי "הקסדות הלבנות" ובני משפחותיהם, 2018
+
+`idf-evacuates-white-helmets-syria-2018` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c8** הקסדות הלבנות, או ההגנה האזרחית הסורית, הן קבוצת מתנדבים שמחלצת סורים שנפצעו בתקיפות באזורי המורדים.
+  - ציטוט: „The White Helmets, or Syrian Civil Defense, are a group of volunteers who rescue Syrians wounded in attacks on rebel-held areas.“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 9 · confirmed
+- **c7** לפי טיימס אוף ישראל, הקסדות הלבנות צברו מוניטין בינלאומי בזכות חילוצי קורבנות מהריסות לאחר תקיפות אוויר של המשטר.
+  - ציטוט: „have gained international renown for their daring rescues of victims from rubble following regime airstrikes, often filmed and circulated on social media“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 24 · confirmed
+- **c2** לפי טיימס אוף ישראל, החל מערב שבת (21 ביולי 2018) ליווה צה"ל כ-400 חברי הארגון ובני משפחותיהם מסוריה לירדן.
+  - ציטוט: „the Israel Defense Forces escorted some 400 members of the group and their families from Syria to Jordan“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 10 · confirmed
+- **c4** הפינוי התבצע מקוניטרה, הגובלת ברמת הגולן, שם היו לכודים אנשי ההגנה האזרחית.
+  - ציטוט: „The evacuation took place from Quneitra, which straddles the frontier with the Golan Heights and where the civil defense team was trapped.“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 25 · confirmed
+- **c9** מאז יוני 2018 הצבא הסורי ובעלות בריתו נמצאים במתקפה בדרום סוריה, מה שעורר חשש שכוחות הנתמכים בידי איראן יתמקמו באזורים הגובלים ברמת הגולן.
+  - ציטוט: „The Syrian army and its allies since June have been on an offensive in southern Syria, raising concerns Iranian backed-forces could take up positions“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 29 · confirmed
+- **c51** לפי VOA, ישראל פינתה 422 מתנדבים ובני משפחותיהם בלילה שבין שבת לראשון באוטובוסים בליווי משטרת ישראל ורכבי האו"ם לירדן.
+  - ציטוט: „Israel evacuated 422 volunteer White Helmet rescuers and their families from the Syrian war zone Saturday night and took them to Jordan in a convoy of buses accompanied by Israeli police and United Nations vehicles.“
+  - [VOA, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-voa01.htm) · שורה 3 · confirmed
+- **c53** לפי VOA, צה"ל אמר שהפינוי הוא מסוגו הראשון ובוצע לבקשת ארה"ב, קנדה ומדינות אירופה.
+  - ציטוט: „The IDF said the evacuation, the first of its kind, was done at the request of the United States, Canada and European countries.“
+  - [VOA, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-voa01.htm) · שורה 6 · confirmed
+- **c58** לפי ynet, צה"ל השלים בלילה שבין שבת לראשון מבצע לחילוץ כ-800 פעילי הקסדות הלבנות ובני משפחותיהם מדרום סוריה, לבקשת ארה"ב, קנדה ומדינות אירופיות.
+  - ציטוט: „החילוץ התבצע לבקשתה של ארצות הברית, קנדה ומדינות אירופיות נוספות, לנוכח הסכנה שנשקפה לחייהם של החברים בארגון.“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 3 · confirmed
+- **c1** ב-22 ביולי 2018 אמר ראש ממשלת ישראל בנימין נתניהו שישראל סייעה בפינוי מאות מחלצים סורים מדרום-מערב סוריה, לבקשת נשיא ארה"ב דונלד טראמפ ומנהיגים מערביים נוספים.
+  - ציטוט: „Israel assisted in the evacuation of hundreds of Syrian rescue workers from southwest Syria at the request of US President Donald Trump and other Western leaders“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 6 · confirmed
+- **c6** נתניהו אמר שמדובר באנשים שהצילו חיים והיו בסכנת חיים, ולכן אישר את מעברם דרך ישראל למדינות נוספות כמחווה הומניטרית חשובה.
+  - ציטוט: „These are people who saved lives and were now in mortal danger. Therefore, I approved their passage through Israel to additional countries, as an important humanitarian gesture“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 8 · confirmed
+- **c30** לפי פטרא, המפונים יישארו באזור סגור בירדן ובריטניה, גרמניה וקנדה הסכימו לקלוט אותם בתוך שלושה חודשים.
+  - ציטוט: „Petra said they would remain in a closed area in Jordan and that Britain, Germany and Canada had agreed to resettle them within three months.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 52 · confirmed
+- **c27** דובר צה"ל הודיע ביום ראשון שבעקבות הנחיית ממשלת ישראל ולבקשת ארה"ב ומדינות אירופיות נוספות, השלים צה"ל מאמץ הומניטרי להצלת חברי ארגון אזרחי סורי ובני משפחותיהם.
+  - ציטוט: „following an Israeli government directive, and at the request of the United States and additional European countries, the IDF recently completed a humanitarian effort to rescue members of a Syrian civil organization and their families.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 45 · confirmed
+- **c55** דובר משרד החוץ הישראלי עמנואל נחשון אמר ביום ראשון שישראל פינתה חברי הקסדות הלבנות ובני משפחותיהם לבקשת ארה"ב, קנדה ומדינות אירופה.
+  - ציטוט: „Israel has evacuated members of the White Helmets and their families from Syria at the request of the United States, Canada and European countries, Israeli Foreign Ministry spokesman Emmanuel Nahshon said on Sunday.“
+  - [Sputnik, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-sputnik02.htm) · שורה 4 · confirmed
+- **c52** לפי VOA, הארגון הוקם ב-2013 כרשת מגיבים ראשונים שמחלצים פצועים לאחר תקיפות אוויר ותקיפות אחרות.
+  - ציטוט: „was founded in 2013 as a network of first responders to rescue wounded people in the aftermath of airstrikes and other attacks“
+  - [VOA, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-voa01.htm) · שורה 5 · confirmed
+- **c66** לפי וואלה, הארגון הוקם ב-2013, שנתיים אחרי תחילת המלחמה, וכ-200 מאנשיו נהרגו מאז.
+  - ציטוט: „הארגון הוקם ב-2013, שנתיים לאחר תחילת המלחמה, וכ-200 מאנשיו נהרגו מאז.“
+  - [וואלה, 22.7.2018](https://news.walla.co.il/item/3175129) · שורה 5 · confirmed
+- **c50** שר החוץ הבריטי ושרת הפיתוח הבינלאומי מסרו שהקסדות הלבנות הצילו יותר מ-115,000 חיים במהלך הסכסוך הסורי.
+  - ציטוט: „The White Helmets have saved over 115,000 lives during the Syrian conflict, at great risk to their own“
+  - [Euronews, 22.7.2018](https://www.euronews.com/2018/07/22/israel-evacuates-hundreds-of-syria-s-white-helmets-to-jordan) · שורה 9 · confirmed
+- **c61** לפי הצהרת דוברת מחלקת המדינה האמריקאית, פעילי הארגון הצילו יותר ממאה אלף אנשים מאז תחילת הלחימה.
+  - ציטוט: „פעילי הארגון הצילו יותר ממאה אלף אנשים מאז תחילת הלחימה, זאת לפי הצהרת דוברת מחלקת המדינה“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 8 · confirmed
+- **c65** לפי וואלה, לפי ההערכות הארגון הציל אלפי בני אדם והוזכר כמועמד לפרס נובל לשלום.
+  - ציטוט: „לפי ההערכות, הם הצילו את חייהם של אלפי בני אדם, ואף הוזכרו כמועמדים לפרס נובל לשלום.“
+  - [וואלה, 22.7.2018](https://news.walla.co.il/item/3175129) · שורה 3 · confirmed
+- **c32** לפי גורמים אמריקאים, הקסדות הלבנות נהנו שנים מתמיכת ארה"ב ומדינות מערביות ועלולות היו להיות מטרה לכוחות סוריה עם השתלטותם מחדש על הדרום-מערב.
+  - ציטוט: „The officials said the White Helmets, who have enjoyed backing from the United States and other Western nations for years, were likely to be targeted by Syrian forces as they retook control of the southwest.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 56 · confirmed
+- **c42** לפי NPR, ארה"ב תרמה כ-30 מיליון דולר בסיוע לארגון, ובריטניה ומדינות נוספות תרמו גם הן.
+  - ציטוט: „The United States has contributed some $30 million in assistance to the group, which has also received funds from the U.K. and other countries.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 26 · confirmed
+- **c12** לפי הג'רוזלם פוסט, ירדן סירבה לקלוט עוד פליטים כשהמשטר הסורי השתלט על דרעא ועל אזורי הגבול בסוף יוני ותחילת יולי 2018.
+  - ציטוט: „Jordan had refused to take in more refugees as the Syrian regime took Deraa and the border areas in late June and early July.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 31 · confirmed
+- **c13** לפי הג'רוזלם פוסט, בשבוע שקדם לכתבה נודע לחברי ההגנה האזרחית באזור שליד הגולן שלא יורשו להיות מועברים צפונה לאזורי האופוזיציה באידליב.
+  - ציטוט: „Last week Syrian members of the civil defense in the shrinking rebel-held area near the Golan found out they would not be allowed to be transported north to opposition areas in Idlib in northern Syria.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 36 · confirmed
+- **c16** המשטר הסורי ותומכיו כינו את הקסדות הלבנות טרוריסטים, מעמודי תווך תעמולה הנתמכים במערב ואסלאמיסטים.
+  - ציטוט: „The Syrian regime and its supporters have called the White Helmets terrorists, Western-supported propagandists and Islamists.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 40 · confirmed
+- **c44** לפי NPR, ממשלת סוריה ורוסיה כינו את הקסדות הלבנות "סוכנים" זרים והאשימו אותם בביימת תקיפות כימיות.
+  - ציטוט: „The Syrian government and Russia have labelled the White Helmets as foreign "agents" and have accused them of staging scenes of alleged chemical weapons attacks.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 31 · confirmed
+- **c62** לפי ynet, אסד ותומכיו האשימו את הארגון זמן רב בקשרים עם ישראל והמערב.
+  - ציטוט: „במשך תקופה ארוכה מואשם הארגון על ידי אסד ותומכיו בקשרים עם ישראל והמערב“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 9 · confirmed
+- **c14** לפי הג'רוזלם פוסט, סוכני המודיעין הסורי כבר ריכזו רשימות שמות כדי לצוד אויבי משטר, כפי שעשו לאורך המלחמה.
+  - ציטוט: „Syrian intelligence agents were already compiling lists of names, as they have throughout the war, to hunt down enemies of the regime.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 39 · confirmed
+- **c15** לפי הג'רוזלם פוסט, אנשי הארגון היו צפויים לעינויים או לגרוע מכך בידי המשטר אילו נתפסו.
+  - ציטוט: „They faced torture, or worse, at the hands of the regime if caught.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 44 · confirmed
+- **c68** הארגון מסר שיציאתם הייתה החלופה היחידה למתנדבים הלכודים, שאחרת היו עומדים בפני מעצר או מוות בידי המשטר הסורי ובעלת בריתו רוסיה.
+  - ציטוט: „it was the only alternative for our trapped volunteers who would otherwise have faced detention or death at the hands of the Syrian regime and its ally Russia“
+  - [Arutz Sheva, יולי 2018](https://www.israelnationalnews.com/news/249427) · שורה 8 · confirmed
+- **c73** ראש ממשלת ישראל בנימין נתניהו אמר בהודעת וידאו קצרה שהוא סייע בפינוי לבקשת טראמפ ומנהיגים אחרים.
+  - ציטוט: „Israeli Prime Minister Benjamin Netanyahu said in a brief video statement that he had facilitated the evacuation at the request of U.S. President Donald Trump and other leaders“
+  - [Israel Hayom, 24.7.2018](https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/) · שורה 45 · confirmed
+- **c71** לפי הקנדיאן פרס, נתניהו, ראש ממשלת ישראל, אמר שג'סטין טרודו היה בין מי שביקשו ממנו אישית לפנות מאות מחברי הקסדות הלבנות מחשש שיותקפו בידי כוחות הממשלה.
+  - ציטוט: „Israeli Prime Minister Benjamin Netanyahu says Justin Trudeau was among those who personally asked that Israel evacuate hundreds of so-called White Helmets from Syria amid fears they would be attacked by government troops.“
+  - [CityNews / Canadian Press, 22.7.2018](https://www.citynews1130.com/2018/07/22/trudeau-asked-israel-to-rescue-white-helmets-from-syria-netanyahu/) · שורה 6 · confirmed
+- **c17** לפי הג'רוזלם פוסט, נדרשו שיחות אישיות של טראמפ ושל ראש ממשלת קנדה ג'סטין טרודו אל נתניהו כדי להשיג את ההסכמה.
+  - ציטוט: „It took personal calls from Trump and Canadian Prime Minister Justin Trudeau to Prime Minister Benjamin Netanyahu to secure the deal.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 53 · confirmed
+- **c23** לפי הג'רוזלם פוסט, שגריר ארה"ב בישראל דיוויד פרידמן עבד בצמוד עם ממשלת ישראל, מחלקת המדינה והמועצה לביטחון לאומי.
+  - ציטוט: „US Ambassador to Israel David Friedman also worked closely with the Israeli government, US State Department and National Security Council“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 55 · confirmed
+- **c33** תוכניות הפינוי הואצו לאחר פסגת נאט"ו בבריסל בשבוע שקדם לפינוי.
+  - ציטוט: „Evacuation plans were accelerated after last week's NATO summit in Brussels.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 56 · confirmed
+- **c56** לפי העיתון הגרמני בילד (כפי שדווח בספוטניק), הפינוי נוהל בין ארה"ב, רוסיה והשלטונות הסוריים.
+  - ציטוט: „According to Bild, the evacuation was negotiated between the United States, Russia and the Syrian authorities.“
+  - [Sputnik, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-sputnik02.htm) · שורה 9 · confirmed
+- **c29** סוכנות הידיעות הירדנית פטרא מסרה שהממלכה אישרה לאו"ם לארגן מעבר של כ-800 אזרחים סורים דרך ירדן להתיישבות במדינות מערביות.
+  - ציטוט: „authorized the United Nations to organize the passage of about 800 Syrian citizens through Jordan for resettlement in Western countries.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 50 · confirmed
+- **c18** לפי הג'רוזלם פוסט, מפתח להסכמת ירדן הייתה התחייבות משפטית מיוחדת שהקסדות הלבנות ימשיכו למערב.
+  - ציטוט: „This was a key to Jordan's agreement: A special legal assurance the White Helmets would move on to the West.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 56 · confirmed
+- **c60** לפי ynet, המהלך בוצע בחשאיות כדי לא לפגוע בחיי הפעילים הסורים.
+  - ציטוט: „המהלך בוצע תחת מעטה חשאיות כדי לא לפגוע בחיי הפעילים הסורים“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 6 · confirmed
+- **c3** צה"ל אמר שפעל במחווה "יוצאת דופן" בשל סיכון מיידי לחיי האזרחים.
+  - ציטוט: „The IDF said it engaged in the “out of the ordinary” gesture due to the “immediate risk” to the lives of the civilians“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 16 · confirmed
+- **c20** לפי הג'רוזלם פוסט, כתב בילד עקב אחרי האוטובוסים עד גבול ירדן וצייץ תמונות של חציית הגבול בשעה 5 בבוקר.
+  - ציטוט: „the evacuation began and he followed the buses down to the Jordan border where he tweeted photos of them crossing over at 5 a.m.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 64 · confirmed
+- **c19** לפי הג'רוזלם פוסט, בגלל מחסומים ולחימה מול דאע"ש פונו בפועל 422 איש ולא 800.
+  - ציטוט: „For that reason the number evacuated was not 800 but 422.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 66 · confirmed
+- **c46** דוברת מחלקת המדינה האמריקאית אמרה שיותר ממחצית חברי הקבוצה הם ילדים ושהם הורשו להיכנס לירדן על בסיס מעבר.
+  - ציטוט: „Members of the group, more than half of which are children, were allowed entry into Jordan on a transit basis“
+  - [NBC News, 22.7.2018](https://www.nbcnews.com/news/world/israel-evacuates-stranded-syrian-white-helmets-international-effort-regime-forces-n893496) · שורה 12 · confirmed
+- **c28** צה"ל אמר שישראל ממשיכה במדיניות אי-התערבות בסכסוך הסורי וממשיכה להטיל על המשטר הסורי אחריות לכל מה שקורה בשטח סוריה.
+  - ציטוט: „continues to maintain a non-intervention policy regarding the Syrian conflict and continues to hold the Syrian regime accountable for all activities in Syrian territory.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 47 · confirmed
+- **c31** דובר משרד החוץ הירדני מוחמד אל-קיאד אישר שהסורים יישארו בירדן שלושה חודשים.
+  - ציטוט: „Jordanian Foreign Ministry spokesman Mohammad al-Kayed confirmed the reports and said the Syrians would remain in Jordan for three months.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 53 · confirmed
+- **c47** משרד הפנים הגרמני אמר שיעניק הגנה לשמונה מתנדבי הקסדות הלבנות ולבני משפחותיהם.
+  - ציטוט: „The German Interior Ministry said it would offer protection to eight White Helmet volunteers and their families.“
+  - [NBC News, 22.7.2018](https://www.nbcnews.com/news/world/israel-evacuates-stranded-syrian-white-helmets-international-effort-regime-forces-n893496) · שורה 14 · confirmed
+- **c64** דובר משרד הפנים הגרמני אמר שגרמניה תעניק מקלט לשמונה פעילי הקסדות הלבנות ובני משפחותיהם.
+  - ציטוט: „דובר מטעם משרד הפנים הגרמני אמר כי גרמניה תעניק מקלט לשמונה פעילי“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 13 · confirmed
+- **c5** הממונה על מדיניות החוץ של האיחוד האירופי פדריקה מוגריני אמרה שהאיחוד מכיר במאמצים החיוניים של ישראל וירדן ושל אחרים שתרמו להעברת הקסדות הלבנות למקום בטוח.
+  - ציטוט: „The EU recognizes the essential efforts of Israel and Jordan, and of all others“
+  - [Times of Israel, 22.7.2018](https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/) · שורה 20 · confirmed
+- **c36** שר החוץ הבריטי ג'רמי האנט צייץ תודה לישראל ולירדן על פעולה מהירה לבקשת בריטניה וידידותיה.
+  - ציטוט: „thank you Israel and Jordan for acting so quickly on our request“
+  - [Israel Hayom, 24.7.2018](https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/) · שורה 49 · confirmed
+- **c35** ג'ייסון גרינבלט, שליחו של טראמפ, כתב בציוץ שלצה"ל מגיעה הוקרה מיוחדת על המבצע.
+  - ציטוט: „The Israel Defense Forces deserve special commendation for this“
+  - [Israel Hayom, 24.7.2018](https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/) · שורה 48 · confirmed
+- **c34** דוברת מחלקת המדינה האמריקאית הת'ר נאואר מסרה שארה"ב מברכת על פינוי של יותר מ-400 חברי ההגנה האזרחית הסורית ובני משפחותיהם מדרום-מערב סוריה.
+  - ציטוט: „The United States welcomes the safe evacuation of more than 400 members of the Syrian Civil Defense, otherwise known as the White Helmets, and their families from southwest Syria.“
+  - [Israel Hayom, 24.7.2018](https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/) · שורה 46 · confirmed
+- **c10** לפי הג'רוזלם פוסט, פינוי מאות אנשים מסוריה לישראל בתמיכת קנדה, בריטניה, גרמניה וארה"ב היה רמה חסרת תקדים של שיתוף פעולה בינלאומי.
+  - ציטוט: „Evacuating hundreds of people from Syria into Israel with the support of Canada, the UK, Germany and the US was an unprecedented level of international cooperation.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 27 · confirmed
+- **c26** לפי ישראל היום, המבצע חסר התקדים בוצע לבקשת ארה"ב וחלק מבעלות בריתה האירופיות של ישראל.
+  - ציטוט: „The unprecedented operation was carried out at the request of the United States and some of Israel's European allies.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 43 · confirmed
+- **c59** מפקד מנהלת שכנות טובה, סגן-אלוף א', סיפר שהיה מרגש לקלוט משפחות, בעיקר נשים וילדים, שהגיעו לגבול בחשש.
+  - ציטוט: „אין ספק כי היה מרגש לעמוד על גדר הגבול ולקלוט משפחות - בעיקר נשים וילדים - שעוברות בתחילה בחשש“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 5 · confirmed
+- **c41** לפי הגורם שדיבר עם NPR, בין המפונים היה מי ששבר רגל בדרך ואישה שילדה רגעים לפני שנחצה הגבול.
+  - ציטוט: „The evacuees included someone who broke a leg en route, and a mother who gave birth just moments before she was taken across the border.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 23 · confirmed
+- **c72** ראאד סאלח, ראש הקסדות הלבנות, אישר שהפינוי התרחש אך סירב לפרט כמה אנשים יצאו.
+  - ציטוט: „Raed Saleh, the head of the Syrian Civil Defense, as the White Helmets are formally called, confirmed the evacuations took place but would not elaborate on the numbers of people who got out.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 19 · confirmed
+- **c37** ממשלת סוריה גינתה ביום שני את הפינוי בסיוע חיילים ישראלים וכינתה אותו "מבצע פלילי".
+  - ציטוט: „The Syrian government on Monday condemned the evacuation of hundreds of Syrian White Helmet rescue workers and their families with the help of Israeli soldiers“
+  - [Israel Hayom, 24.7.2018](https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/) · שורה 50 · confirmed
+- **c69** לפי ערוץ 7, בהודעתם הודו הקסדות הלבנות למדינות שסייעו אך לא הזכירו את ישראל.
+  - ציטוט: „The White Helmets thanked the countries which assisted in the operation but did not mention Israel, which assisted in the operation“
+  - [Arutz Sheva, יולי 2018](https://www.israelnationalnews.com/news/249427) · שורה 5 · confirmed
+- **c21** לפי הג'רוזלם פוסט, המבצע נתפס כהצלחה אך משקף גם את כישלון המעצמות המערביות לבלום את מתקפת אסד.
+  - ציטוט: „The operation is seen as a success, but the reality is that it also reflects the failure of Western powers to stymie Assad's offensive.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 73 · confirmed
+- **c22** עיתונאי בילד ג'וליאן רופקה העיר שבזמן שהריעו להצלחה, חיל האוויר הרוסי הטיס אספקה מצרפת ללטקיה לאזורי המשטר.
+  - ציטוט: „Julian Roepcke, a journalist with Bild noted that even as people were cheering the success, the Russian air force was flying supplies from France to Latakia for Syrian-regime controlled areas.“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 71 · confirmed
+- **c40** לפי NPR, לאחר הפינוי נותרו בסוריה יותר מ-3,000 חברי ארגון.
+  - ציטוט: „After this evacuation, there remain more than 3,000 members in the country“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 17 · confirmed
+- **c70** בהודעת הארגון נמסר ש-3,750 חברי הקסדות הלבנות נשארו לעבוד בשטח בסוריה.
+  - ציטוט: „3750 White Helmets remain working on the ground in Syria to do so.“
+  - [Arutz Sheva, יולי 2018](https://www.israelnationalnews.com/news/249427) · שורה 9 · confirmed
+- **c43** לפי הגורם שדיבר עם NPR, אין כרגע תוכניות לפנות גם את אנשי ההגנה האזרחית שנשארו בצפון סוריה.
+  - ציטוט: „For now, the source close to the evacuations told NPR, there are no plans to evacuate them too.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 35 · confirmed
+- **c24** לפי הג'רוזלם פוסט, מדובר לא רק ב-90 חברי הקסדות הלבנות אלא גם בבני משפחותיהם, בהערכה של כ-800 איש.
+  - ציטוט: „it was not just 90 members of the White Helmets, but also their families, an estimated 800 people“
+  - [Jerusalem Post, יולי 2018](https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216) · שורה 29 · confirmed
+- **c39** לפי גורם המקורב למבצע שדיבר עם NPR, רק 422 איש הצליחו לצאת מסוריה בגלל לחימה כבדה בשטח.
+  - ציטוט: „The informed source close to the operation told NPR that only 422 people actually made it out of the country, because of heavy fighting on the ground.“
+  - [NPR, 22.7.2018](https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel) · שורה 20 · confirmed
+- **c45** לפי AP, שר החוץ הירדני איימן ספדי אמר שפונו 422 מתנדבים ולא 800 שאושרו תחילה.
+  - ציטוט: „Foreign Minister Ayman Safadi said 422 White Helmets volunteers were evacuated, instead of the initial 800 cleared for the operation“
+  - [NBC News, 22.7.2018](https://www.nbcnews.com/news/world/israel-evacuates-stranded-syrian-white-helmets-international-effort-regime-forces-n893496) · שורה 3 · confirmed
+- **c49** לפי גורם ממשלתי ירדני שדיבר עם רויטרס, 422 איש הובאו מסוריה, לעומת 800 שהוכרזו קודם על ידי משרד החוץ בעמאן.
+  - ציטוט: „The source said 422 people were brought from Syria, down from a figure of 800 announced earlier by the foreign ministry in Amman.“
+  - [Euronews, 22.7.2018](https://www.euronews.com/2018/07/22/israel-evacuates-hundreds-of-syria-s-white-helmets-to-jordan) · שורה 7 · confirmed
+- **c54** לפי VOA, ירדן אמרה תחילה ש-800 חולצו ותיקנה אחר כך את המספר ל-422.
+  - ציטוט: „Initially, Amman said 800 were rescued, but later corrected the figure to 422.“
+  - [VOA, 22.7.2018](https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-voa01.htm) · שורה 8 · confirmed
+- **c67** לפי הודעת הקסדות הלבנות, 98 מתנדבים ו-324 מבני משפחותיהם, בעיקר נשים וילדים, הגיעו לירדן דרך רמת הגולן הסורית הכבושה.
+  - ציטוט: „98 male and female White Helmet volunteers, with 324 of their family members - mostly women and children - have arrived in Jordan through the occupied Syrian Golan Heights“
+  - [Arutz Sheva, יולי 2018](https://www.israelnationalnews.com/news/249427) · שורה 6 · confirmed
+- **c25** לפי ישראל היום, צה"ל חילץ כ-800 חברי הקסדות הלבנות ובני משפחותיהם מדרום-מערב סוריה לירדן.
+  - ציטוט: „The Israeli military recently extracted some 800 members of Syria's White Helmets civil defense group and their families, evacuating them to Jordan from southwest Syria.“
+  - [Israel Hayom, 22.7.2018](https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/) · שורה 43 · confirmed
+- **c63** לפי בילד כפי שדווח ב-ynet, 50 מאנשי הארגון שפונו יקבלו מעמד של מבקשי מקלט בברלין.
+  - ציטוט: „50 מאנשי הארגון שפונו על ידי ישראל לסוריה יקבלו מעמד של מבקשי מקלט בברלין“
+  - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 12 · confirmed
+
+## מקורות (13)
+
+- **src1** Times of Israel, 22.7.2018 · press · https://www.timesofisrael.com/netanyahu-says-trump-asked-him-to-help-rescue-white-helmets-from-syria/
+- **src2** VOA, 22.7.2018 · press · https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-voa01.htm
+- **src3** Ynet, 22.7.2018 · press · https://www.ynet.co.il/news/article/5314557
+- **src4** Israel Hayom, 22.7.2018 · press · https://www.israelhayom.com/2018/07/22/in-exceptional-humanitarian-gesture-idf-extracts-800-aid-workers-from-syria/
+- **src5** Sputnik, 22.7.2018 · press · https://www.globalsecurity.org/wmd/library/news/syria/2018/syria-180722-sputnik02.htm
+- **src6** וואלה, 22.7.2018 · press · https://news.walla.co.il/item/3175129
+- **src7** Euronews, 22.7.2018 · press · https://www.euronews.com/2018/07/22/israel-evacuates-hundreds-of-syria-s-white-helmets-to-jordan
+- **src8** NPR, 22.7.2018 · press · https://www.npr.org/2018/07/22/631295756/rescuing-the-rescuers-stranded-syrian-white-helmets-evacuated-by-israel
+- **src9** Jerusalem Post, יולי 2018 · press · https://www.jpost.com/middle-east/inside-the-secret-and-unprecedented-rescue-of-the-white-helmets-563216
+- **src10** Arutz Sheva, יולי 2018 · press · https://www.israelnationalnews.com/news/249427
+- **src11** Israel Hayom, 24.7.2018 · press · https://www.israelhayom.com/2018/07/24/israel-hailed-by-west-scorned-by-syria-after-rescuing-aid-workers/
+- **src12** CityNews / Canadian Press, 22.7.2018 · press · https://www.citynews1130.com/2018/07/22/trudeau-asked-israel-to-rescue-white-helmets-from-syria-netanyahu/
+- **src13** NBC News, 22.7.2018 · press · https://www.nbcnews.com/news/world/israel-evacuates-stranded-syrian-white-helmets-international-effort-regime-forces-n893496
+
+## תמונות (11)
+
+- **m1** אנשי הקסדות הלבנות בקסדות לבנות ובאפודים צהובים נושאים אדם על אלונקה בין הריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Syrian_White_Helmets_Extraction.png · Wikimedia Commons · קרדיט: Voice of America · רישיון: Public domain
+- **m2** מחלצים בקסדות לבנות ובאפודים צהובים עובדים בתוך הריסות מבנה שקרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Syrian_White_Helmets_clears_the_rubble.png · Wikimedia Commons · קרדיט: Voice of America · רישיון: Public domain
+- **m3** אנשי הקסדות הלבנות ואנשים נוספים צועדים בין אבנים ועצי זית באזור שנהרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Syrian_White_Helmet_Extract_2.png · Wikimedia Commons · קרדיט: Voice of America · רישיון: Public domain
+- **m4** ראאד סאלח, ראש ההגנה האזרחית הסורית (הקסדות הלבנות), נפגש בלונדון עם שר החוץ הבריטי ג'רמי האנט ב-1 בנובמבר 2018. על השולחן מונחת קסדה לבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Foreign_Secretary_meets_leader_of_the_Syrian_White_Helmets_%2843962038010%29.jpg · Wikimedia Commons · קרדיט: Foreign and Commonwealth Office · רישיון: CC BY 2.0
+- **m5** אנשי הקסדות הלבנות מפנים הריסות ובולדוזר צהוב עובד לצידם, כשאנשים רבים עומדים מסביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:White_Helmets_Kafrowaid_21-3-2017.jpg · Wikimedia Commons · קרדיט: Qasioun News Agency · רישיון: CC BY 3.0
+- **m6** אנשי הקסדות הלבנות עומדים על ערימת הריסות באזור הפצצה.
+  - מקור: https://commons.wikimedia.org/wiki/File:White_Helmets_Arbin_6-2-2018.jpg · Wikimedia Commons · קרדיט: Qasioun News Agency · רישיון: CC BY 3.0
+- **m7** ראאד סאלח, ראש הקסדות הלבנות, נואם מאחורי הדוכן בוועידת התמיכה בסוריה בלונדון ב-2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Raed_Al_Saleh%2C_Head_of_the_White_Helmets_%2824787111716%29.jpg · Wikimedia Commons · קרדיט: DFID - UK Department for International Development - Adam Brown/Crown Copyright · רישיון: CC BY 2.0
+- **m8** אנשי הקסדות הלבנות עובדים ליד מחשבים במשרד, ומתחת לתצלום גדול של מחלץ שנושא ילדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Members_of_the_White_Helmets_watch_Nobel_Prize_ceremony%2C_October_7%2C_2017.jpg · Wikimedia Commons · קרדיט: Mark Lowen · רישיון: CC BY-SA 4.0
+- **m9** מתנדב מחייך ומסמן אגודל ליד מסך שעליו כתוב "Announcement of the Nobel Peace Prize".
+  - מקור: https://commons.wikimedia.org/wiki/File:Members_of_the_White_Helmets_watch_Nobel_Prize_ceremony%2C_October_7%2C_2017_c.jpg · Wikimedia Commons · קרדיט: Mark Lowen · רישיון: CC BY-SA 4.0
+- **m10** חדר עבודה של הקסדות הלבנות, עם אנשים ליד מחשבים ותצלומי חילוץ גדולים על הקירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Members_of_the_White_Helmets_watch_Nobel_Prize_ceremony%2C_October_7%2C_2017_b.jpg · Wikimedia Commons · קרדיט: Mark Lowen · רישיון: CC BY-SA 4.0
+- **m11** מחלץ בקסדה לבנה צועד לעבר מעמיס צהוב שמפנה הריסות ברחוב. לפי התיאור, זו ההגנה האזרחית הסורית במערת א-נעמאן בנובמבר 2014.
+  - מקור: https://commons.wikimedia.org/wiki/File:Syrian_Civil_Defense%2C_clearing_rubble%2C_Maaret_Nouman.jpg · Wikimedia Commons · קרדיט: United States Agency for International Development · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m12** דיווח של אל-ג'זירה אנגלית על פינוי 800 אנשי הקסדות הלבנות מסוריה לירדן דרך ישראל, לבקשת האו"ם. · https://www.youtube.com/watch?v=ktMQeITotCg · Al Jazeera English
+- **m13** דיווח של CNN על פינוי כ-800 סורים, ובהם אנשי הקסדות הלבנות, לירדן דרך ישראל. · https://www.youtube.com/watch?v=Pu0Rb5tkITY · CNN
+- **m14** דיווח של CBS News על גינוי הפינוי בידי המשטר הסורי ועל 422 מתנדבים שפונו. · https://www.youtube.com/watch?v=HFjhUbaAAMk · CBS News
+- **m15** דיווח של i24NEWS על פרטים חדשים בשיתוף הפעולה בין ישראל לירדן בהצלת עובדי החירום הסורים. · https://www.youtube.com/watch?v=v7VrKwKIXk4 · i24NEWS English
+- **m16** דיווח של דיילי מייל על תיעוד צה"ל של חילוץ אנשי הקסדות הלבנות מסוריה. · https://www.youtube.com/watch?v=1E8lsdYL6C0 · Daily Mail World
+
+## מחלוקות (4)
+
+- כמה אנשים פונו בפועל?
+  - טיימס אוף ישראל: כ-400 חברי ארגון ובני משפחותיהם ‹c2›
+  - דוברת מחלקת המדינה האמריקאית: יותר מ-400 ‹c34›
+  - הג'רוזלם פוסט: 422 ולא 800, בגלל מחסומים ולחימה מול דאע"ש, אחרי הערכה של כ-800 ‹c19, c24›
+  - גורם שדיבר עם NPR: רק 422 הצליחו לצאת, בגלל לחימה כבדה ‹c39›
+  - שר החוץ הירדני איימן ספדי, לפי AP: 422 מתנדבים, ולא 800 שאושרו תחילה ‹c45›
+  - גורם ממשלתי ירדני לרויטרס: 422, לעומת 800 שהוכרזו קודם ‹c49›
+  - VOA: 422, אחרי שירדן אמרה תחילה 800 ‹c51, c54›
+  - הקסדות הלבנות: 98 מתנדבים ו-324 מבני משפחותיהם ‹c67›
+  - ישראל היום ו-ynet: כ-800 ‹c25, c58›
+- כמה מתנדבים, בלי בני המשפחה, היו בין המפונים?
+  - הג'רוזלם פוסט: 90 חברי הקסדות הלבנות ‹c24›
+  - הודעת הקסדות הלבנות: 98 מתנדבים ‹c67›
+- כמה חברי ארגון נשארו בסוריה?
+  - NPR: יותר מ-3,000 ‹c40›
+  - הודעת הקסדות הלבנות: 3,750 ‹c70›
+- כמה מהמפונים תקבל גרמניה?
+  - משרד הפנים הגרמני: שמונה מתנדבים ובני משפחותיהם ‹c47, c64›
+  - בילד, כפי שדווח ב-ynet: 50 מאנשי הארגון יקבלו מעמד של מבקשי מקלט בברלין ‹c63›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/PressRoom/2018/Pages/Syrian-civilians-evacuated-from-war-zone
+- המקור לא נפתח בהורדה: https://www.pbs.org/newshour/world/israel-evacuates-syrian-volunteers-stranded-in-frontier
+- מחלוקת שנרשמה במחקר: מספר המפונים: צה"ל ודיווחים ראשונים דיברו על כ-800, ואילו שר החוץ הירדני אמר שנכנסו לירדן 422 מתנדבים.
+- מחלוקת שנרשמה במחקר: הסיווג של הארגון שנוי במחלוקת: סוריה ורוסיה טוענות שהארגון קשור למורדים, ומדינות המערב רואות בו ארגון הצלה אזרחי.
+- מחלוקת שנרשמה במחקר: יעדי ההתיישבות: ירדן הצהירה שהמפונים ייקלטו בבריטניה, גרמניה וקנדה, והדיווחים אינם אחידים לגבי המדינות ולגבי משך השהות בירדן.

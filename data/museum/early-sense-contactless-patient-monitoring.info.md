@@ -1,0 +1,280 @@
+# דף מידע: ארלי-סנס הישראלית פיתחה חיישן מתחת למזרן שמנטר דופק ונשימה של חולים בלי מגע
+
+`early-sense-contactless-patient-monitoring` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c12** המערכת מבוססת על חיישן פיזואלקטרי שמונח מתחת למזרן או בכרית מושב כיסא, ואינה דורשת מגע ישיר עם המטופל.
+  - ציטוט: „The system is based on a piezoelectric sensor that is placed under the patient's mattress or inside a chair seat cushion and is sensitive to applied mechanical strain.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 8 · confirmed
+- **c5** לפי NICE, ניטור סימנים חיוניים מחוץ ליחידה לטיפול נמרץ מסתמך לרוב על בדיקות של הצוות הסיעודי במרווחי זמן קבועים.
+  - ציטוט: „Monitoring people's vital signs outside an ICU often relies on nursing staff conducting checks at set intervals.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 8 · confirmed
+- **c11** לפי NICE, המערכת היא מערכת מדידה רציפה ללא מגע, המשמשת לניטור שגרתי של מאושפזים מחוץ לטיפול נמרץ.
+  - ציטוט: „The EarlySense system is a contact-free continuous measurement system used for routine monitoring of non-intensive care unit (ICU) hospital patients.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 4 · confirmed
+- **c55** לפי החברה ב-2020, הטכנולוגיה מותקנת ביותר מ-40,000 מיטות בבתי חולים ובמוסדות המשך טיפול.
+  - ציטוט: „EarlySense technology is installed in more than 40,000 patient beds in hospitals and post acute care facilities.“
+  - [Healthcare Dive, EarlySense helps Sheba Medical Center, 16.3.2020](https://www.healthcaredive.com/press-release/20200316-earlysense-helps-sheba-medical-center-protect-staff-treating-patients-from/) · שורה 14 · confirmed
+- **c4** נשיא החברה טים אומאלי סיפר שהחברה הושקה ב-2004 ושיש לה משרדים ברמת גן ובוולתם, מסצ'וסטס.
+  - ציטוט: „president of EarlySense, which launched in 2004 and has offices in Ramat Gan, Israel, and Waltham, Mass.“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 7 · confirmed
+- **c68** לפי הודעת החברה ב-2020, החברה ממוקמת ברמת גן, ישראל, ובוובורן, מסצ'וסטס.
+  - ציטוט: „EarlySense is based in Ramat Gan, Israel and Woburn, Massachusetts.“
+  - [Healthcare Dive, EarlySense helps Sheba Medical Center, 16.3.2020](https://www.healthcaredive.com/press-release/20200316-earlysense-helps-sheba-medical-center-protect-staff-treating-patients-from/) · שורה 17 · confirmed
+- **c50** החברה הודיעה שנבחרה כספקית במסגרת לאספקת מוצרים למניעת נפילות ב-34 בתי חולים של ה-NHS עם יותר מ-6,000 מיטות בצפון-מערב אנגליה.
+  - ציטוט: „has been chosen as a framework provider for the supply of products to aid the prevention of patient falls in 34 NHS hospitals, with over 6,000 beds in North West England.“
+  - [Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety](https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety) · שורה 2 · confirmed
+- **c6** לפי NICE, אם מצב המטופל מידרדר בין מועדי הניטור, עלולה להיות עיכוב בזיהוי השינוי.
+  - ציטוט: „However, if the patient deteriorates between monitoring times, there may be a delay in detecting the change in their condition.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 8 · confirmed
+- **c7** לפי תקציר המחקר הבריטי, ב-24 השעות שלפני קבלה לטיפול נמרץ עד 80% מהחולים הללו הציגו ערכים חריגים של דופק, קצב נשימה וחמצון.
+  - ציטוט: „In the 24 hours prior to Intensive Care Unit (ICU) admission, as many as 80% of these patients will have had abnormal values for heart rate, respiratory rate, and oxygenation.“
+  - [NHS Health Research Authority, UK EarlySense Study – Prevention of Falls](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/uk-earlysense-study-prevention-of-falls/) · שורה 25 · confirmed
+- **c8** נפילות נחשבות לאחד הסיכונים המרכזיים לפציעות, סיבוכים ואף תמותה בקרב מאושפזים, במיוחד קשישים וחולי דמנציה.
+  - ציטוט: „Falls are considered one of the major hazards that can lead to injuries, complications or even mortality among hospitalised patients, especially the elderly and those with dementia.“
+  - [NHS Health Research Authority, UK EarlySense Study – Prevention of Falls](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/uk-earlysense-study-prevention-of-falls/) · שורה 26 · confirmed
+- **c9** לפי דוח משנת 2007 של הסוכנות הלאומית לבטיחות מטופלים בבריטניה, נפילות הן כמעט 40% מאירועי הבטיחות בבתי החולים של ה-NHS.
+  - ציטוט: „patient falls account for almost 40% of the patient safety incidents in NHS hospitals“
+  - [Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety](https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety) · שורה 3 · confirmed
+- **c10** לפי אותו דוח, בבית חולים אקוטי ממוצע של 800 מיטות יש יותר מ-1,260 נפילות בשנה, בעלות מוערכת של לפחות 92,000 פאונד.
+  - ציטוט: „In an average 800-bed acute hospital trust, there will be over 1,260 falls and estimated costs at a minimum of £92,000 per year.“
+  - [Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety](https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety) · שורה 3 · confirmed
+- **c58** באפריל 2019 דווח שמאט ג'ונסון יחליף את המייסד אבנר הלפרין, מנכ"ל החברה הישראלית מאז הקמתה.
+  - ציטוט: „Healthcare veteran Matt Johnson will replace co-founder Avner Halperin, the Israel-based company’s CEO since its foundation“
+  - [Calcalist, עמוד תגית EarlySense, כולל An early demise: The sad end of Israel's EarlySense, 2022](https://www.calcalistech.com/tags/EarlySense) · שורה 89 · confirmed
+- **c2** ארלי-סנס מתוארת כסטארט-אפ ישראלי לבריאות דיגיטלית, ספק של פתרונות ניטור רציף ללא מגע.
+  - ציטוט: „Israeli digital health startup, EarlySense, a contact-free continuous monitoring solutions provider“
+  - [HIT Consultant, EarlySense lands $25M, 1.6.2016](https://hitconsultant.net/2016/06/01/earlysense-lands-25m) · שורה 6 · confirmed
+- **c64** לפי אומאלי, החיישנים נבדקו על יותר מ-60,000 מטופלים, והפיתוח נמשך כשש שנים.
+  - ציטוט: „the technology has been in development for roughly six years, with the sensors being tested on more than 60,000 patients“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 15 · confirmed
+- **c18** לפי אומאלי, החיישן בגודל פנקס נייר משפטי מזהה רעידות דרך המזרן.
+  - ציטוט: „the sensor, which is about the size of a pad of legal paper, detects vibration through the mattress“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 8 · confirmed
+- **c15** לפי הודעת החברה, המערכת משתמשת בחיישן מתחת למזרן ואף פעם אינה נוגעת במטופל.
+  - ציטוט: „The EarlySense System uses a sensor, placed under the mattress of a bed, and never touches the patient.“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · שורה 7 · confirmed
+- **c14** אפשר להגדיר לכל מטופל התראות על ערך גבוה ונמוך של דופק ושל קצב נשימה.
+  - ציטוט: „High and low threshold alerts for both heart rate and respiration rate can be set for each patient.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 8 · confirmed
+- **c17** לפי HealthExec, מערכת InSight מעבירה נתוני דופק, קצב נשימה ותנועה למגוון מכשירים מחוברים.
+  - ציטוט: „InSight relays heart rate, respiratory rate and motion statistics to a variety of connected devices“
+  - [HealthExec, New patient monitoring system reduces falls, readmissions](https://healthexec.com/node/78651) · שורה 4 · confirmed
+- **c22** לפי הודעת החברה, המערכת תוכננה לחולים בסיכון נמוך מחוץ לטיפול נמרץ, שאחיות בודקות בדרך כלל אחת לארבע עד חמש שעות.
+  - ציטוט: „who are usually monitored by on-duty nurses once every four to five hours“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · שורה 7 · confirmed
+- **c21** לפי NICE, המערכת עם תוכנת Vitals עולה כ-35,000 פאונד ליחידה של 10 מיטות, והחיישן מוחלף מדי שנה בעלות 475 פאונד למיטה (ללא מע"מ).
+  - ציטוט: „costs about £35,000 for a 10-bed unit and the sensor must be replaced annually at a cost of £475.00 per bed (excluding VAT)“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 2 · confirmed
+- **c20** לפי NICE, רכיבי המערכת קיבלו סימון CE באפריל 2009.
+  - ציטוט: „EarlySense was awarded CE marks for the following components in April 2009“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 10 · confirmed
+- **c69** לפי NICE, בסדרת מקרים של 38 מטופלי טיפול נמרץ דיוק הדופק היה 92.1% ודיוק קצב הנשימה 80.1% מול ספירה ידנית.
+  - ציטוט: „In another case series of 38 patients in ICU, the heart rate accuracy was 92.1% compared with ECG and the respiratory rate accuracy was 80.1% compared with manual measurements.“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 4 · confirmed
+- **c25** במחקר של זימליכמן מתוך 113 מטופלים שנותחו, תשעה חוו אירוע קליני משמעותי.
+  - ציטוט: „Nine out of 113 patients had a major clinical event.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 15 · confirmed
+- **c24** במחקר שפורסם ב-Journal of Hospital Medicine, רגישות וסגוליות בניבוי הידרדרות היו 82% ו-67% בדופק, ו-64% ו-81% בקצב נשימה.
+  - ציטוט: „Sensitivity and specificity in predicting deterioration was found to be 82% and 67%, respectively, for HR and 64% and 81%, respectively, for RR.“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · שורה 10 · confirmed
+- **c28** החוקר איל זימליכמן סיפר שהמערכת מדדה נשימה ודופק ברציפות עם תדירות התראות נמוכה.
+  - ציטוט: „The EarlySense monitor was able to continuously measure respiration and heart rates, providing low alert frequency.“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · שורה 6 · confirmed
+- **c29** במחקר של בראון, ביחידה עם המערכת ירדו אירועי קוד כחול מ-6.3 ל-0.9 לכל 1,000 מטופלים (p<0.01).
+  - ציטוט: „had 6.3 code blue events per 1000 patients before implementation, improving to 0.9 events per 1000 patients after implementation (p<0.01).“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 16 · confirmed
+- **c26** בדוח פנימי של החברה, סימני הידרדרות זוהו ב-31 מתוך 35 אירועי ההידרדרות (88.6%).
+  - ציטוט: „Signs of worsening were detected by monitoring heart or respiratory rates (alerts and trends) in 31 of these events (88.6%).“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 17 · confirmed
+- **c27** בדוח הפנימי של החברה, המערכת זיהתה סימני הידרדרות ב-100% מהאירועים המשמעותיים.
+  - ציטוט: „The EarlySense system detected signs of worsening in 100% of these major events.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 17 · confirmed
+- **c70** לפי מחקר שסוכם ב-NICE, המערכת יכולה להצביע על מטופלים מונשמים שעדיין אינם מוכנים להוצאת הצינור.
+  - ציטוט: „The authors concluded that the EarlySense system can indicate which ventilated patients are not yet ready for extubation.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 14 · confirmed
+- **c38** במחקר נאספו וסוכמו 833 רשומות מטופלים במרכז הגריאטרי דורות בנתניה, מוסד בן 374 מיטות.
+  - ציטוט: „Eight-hundred and thirty-three (833) patient records at The Dorot Geriatric Center, a 374-bed facility in Netanya, Israel“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 8 · confirmed
+- **c39** במחקר נאספו גם 773 רשומות בבית ההברי בריוורדייל, מוסד סיעודי בן 870 מיטות.
+  - ציטוט: „seven-hundred and seventy-three (773) records at the Hebrew Home at Riverdale, an 870-bed skilled nursing facility in Riverdale, N.Y.“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 8 · confirmed
+- **c42** לפי HealthExec, בבית ההברי בריוורדייל נרשמה ירידה של כמעט 40 אחוז בנפילות וירידה משמעותית באשפוזים חוזרים.
+  - ציטוט: „Other facilities like the Hebrew Home at Riverdale in New York have seen a nearly 40 percent decrease in patient falls and a significant reduction in readmissions.“
+  - [HealthExec, New patient monitoring system reduces falls, readmissions](https://healthexec.com/node/78651) · שורה 8 · confirmed
+- **c37** ד"ר זכרי פלאס סיפר שהמערכת התריעה על סימני הידרדרות מוקדמים והצוות הגיב ו"הציל ממש ארבעה חיים".
+  - ציטוט: „The system also alerted regarding early warning signs of patient deterioration which enabled our medical team to proactively respond and literally save four lives.“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 5 · confirmed
+- **c66** ד"ר גד מנדלסון ממרכז דורות אמר שהתראות השווא הנמוכות אפשרו לצוות להגיע למטופלים מידרדרים מוקדם יותר בלי עייפות מהתראות.
+  - ציטוט: „its low level of false alarms allowed our team to reach deteriorating patients earlier without creating alarm fatigue“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 7 · confirmed
+- **c43** לפי החברה, בבית החולים ניוטון-ולסלי דווחו עשרות מקרים שבהם InSight התריעה לצוות וסייעה לטפל במטופלים בזמן.
+  - ציטוט: „has reported dozens of cases in which InSight alerted staff, allowing them to help patients in a timely manner“
+  - [HealthExec, New patient monitoring system reduces falls, readmissions](https://healthexec.com/node/78651) · שורה 6 · confirmed
+- **c44** לפי האחות ג'סי מאן, החיישן זיהה קצב נשימה נמוך אצל מטופלת עם הפרעה סכיזואפקטיבית וסרטן שסבלה מכאב בלתי נשלט.
+  - ציטוט: „the sensor detected a low respiratory rate in a patient suffering from a schizoaffective disorder and cancer who was experiencing uncontrollable pain and needed narcotic analgesia“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 12 · confirmed
+- **c45** לפי מאן, קשיי הנשימה נקשרו לפלסטר פנטניל ומצב המטופל השתפר לאחר הסרתו.
+  - ציטוט: „The breathing difficulties were linked to a Fentanyl patch, she said, and the patient's condition improved after the patch was removed.“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 12 · confirmed
+- **c62** רשות המחקר הבריאותי הבריטית רשמה מחקר להערכת השפעת מערכת ניטור רציף על מניעת נפילות בבית חולים אקוטי אחד בבריטניה.
+  - ציטוט: „An evaluation of the impact of a continuous patient monitoring system on the prevention of falls in one acute U.K. hospital“
+  - [NHS Health Research Authority, UK EarlySense Study – Prevention of Falls](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/uk-earlysense-study-prevention-of-falls/) · שורה 7 · confirmed
+- **c63** אחת ממטרות המחקר הבריטי היא למדוד את השפעת מערכת הניטור על מספר הנפילות וחומרתן.
+  - ציטוט: „To measure the impact of a continuous monitoring system on the number and severity of patient falls“
+  - [NHS Health Research Authority, UK EarlySense Study – Prevention of Falls](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/uk-earlysense-study-prevention-of-falls/) · שורה 28 · confirmed
+- **c60** לפי HIT Consultant, הסבב של 25 מיליון דולר הביא את סך הגיוסים ל-100 מיליון דולר, כולל השקעות של סמסונג, וולש אלין ומיצוי.
+  - ציטוט: „brings the company’s total funding to $100M including strategic investments from Samsung, Welch Allyn and Mitsui“
+  - [HIT Consultant, EarlySense lands $25M, 1.6.2016](https://hitconsultant.net/2016/06/01/earlysense-lands-25m) · שורה 7 · confirmed
+- **c51** החברה הישראלית הודיעה ב-7 בינואר 2019 על השלמת סבב גיוס של 39 מיליון דולר, רובו מהיל-רום ומוולס פארגו.
+  - ציטוט: „today announced that it has completed a $39 million financing round, with the majority of the funding coming from Hill-Rom“
+  - [Globes (אנגלית), Patient monitoring co EarlySense raises $39m, 2019](https://en.globes.co.il/en/article-patient-monitoring-co-earlysense-raises-39m-1001268026) · שורה 41 · confirmed
+- **c53** לפי יו"ר הדירקטוריון איתי הראל, החברה יותר משילשה את בסיס ההתקנות שלה בבתי חולים ובבתי אבות בתוך שנה.
+  - ציטוט: „has since more than tripled its installed base in hospitals and nursing homes within the last year alone“
+  - [Globes (אנגלית), Patient monitoring co EarlySense raises $39m, 2019](https://en.globes.co.il/en/article-patient-monitoring-co-earlysense-raises-39m-1001268026) · שורה 50 · confirmed
+- **c52** מנכ"ל החברה אבנר הלפרין טען שב-2018 לבדה הטכנולוגיה חסכה לספקים מעל 100 מיליון דולר ומנעה 3,000 מקרי מוות, 5,000 נפילות ו-4,000 דום לב.
+  - ציטוט: „In 2018 alone, our technology helped providers save over $100 million, and played the pivotal role in preventing 3,000 deaths, 5,000 patient falls and 4,000 cardiac arrests“
+  - [Globes (אנגלית), Patient monitoring co EarlySense raises $39m, 2019](https://en.globes.co.il/en/article-patient-monitoring-co-earlysense-raises-39m-1001268026) · שורה 42 · confirmed
+- **c61** לפי כלכליסט, חיישני החברה ישמשו לניטור רציף של סימנים חיוניים של יילודים בבתי חולים בנאירובי, קניה.
+  - ציטוט: „EarlySense’s sensors will be used to continuously track key vital signs of newborns in hospitals in Nairobi“
+  - [Calcalist, עמוד תגית EarlySense, כולל An early demise: The sad end of Israel's EarlySense, 2022](https://www.calcalistech.com/tags/EarlySense) · שורה 93 · confirmed
+- **c54** במרץ 2020 הודיעה החברה שמערכתה משמשת את המרכז הרפואי שיבא הישראלי לניטור מטופלים בבידוד החשודים בחשיפה לקורונה.
+  - ציטוט: „one of the strategic medical technologies being used by Israel’s Sheba Medical Center to help protect staff while monitoring isolated patients suspected of coronavirus exposure“
+  - [Healthcare Dive, EarlySense helps Sheba Medical Center, 16.3.2020](https://www.healthcaredive.com/press-release/20200316-earlysense-helps-sheba-medical-center-protect-staff-treating-patients-from/) · שורה 8 · confirmed
+- **c16** לפי הודעת החברה, החיישן מעביר נתונים בזמן אמת לצג מחוץ לחדר המטופל, כך שהצוות פחות צריך ללבוש ביגוד מגן ולהיכנס לאזורי בידוד.
+  - ציטוט: „transmits real-time patient data for the early detection of clinical changes to a display outside of the patient’s room, limiting the need for staff to gown up and enter isolation areas“
+  - [Healthcare Dive, EarlySense helps Sheba Medical Center, 16.3.2020](https://www.healthcaredive.com/press-release/20200316-earlysense-helps-sheba-medical-center-protect-staff-treating-patients-from/) · שורה 10 · confirmed
+- **c33** לפי NICE, הראיות הקליניות הזמינות היו מוגבלות בכמות ובאיכות.
+  - ציטוט: „The currently available evidence for the clinical effectiveness of the EarlySense system was limited in both quantity and quality“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 33 · confirmed
+- **c32** NICE ציין שהמחקר של בראון לא היה אקראי באמת ולא היה עיוור.
+  - ציטוט: „but this is not true randomisation and the study was not blinded.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 37 · confirmed
+- **c31** NICE ציין שבמחקר של בראון היה הבדל גדול בימי טיפול נמרץ בין שתי המחלקות כבר בבסיס, ועלול היה ליצור הטיה.
+  - ציטוט: „this is a large difference in ICU length of stay between the 2 wards at baseline, and may have caused bias“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 37 · confirmed
+- **c30** במחקר של בראון לא נמצאו הבדלים מובהקים סטטיסטית בהעברות לטיפול נמרץ או בציוני APACHE II בין שתי המחלקות.
+  - ציטוט: „There were no statistically significant differences in ICU transfers or APACHE II scores between the 2 wards after the EarlySense system was introduced.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 16 · confirmed
+- **c34** NICE ציין שמחקר זימליכמן גייס מטופלים בסיכון מוגבר לאי ספיקה נשימתית, ולכן התוצאות אולי אינן מתאימות למחלקה פנימית רגילה.
+  - ציטוט: „The study recruited patients at an increased risk for respiratory failure, so the results from this study may not be applicable to a general medical ward.“
+  - [NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות](https://www.nice.org.uk/advice/mib49/chapter/Evidence-review) · שורה 39 · confirmed
+- **c65** פרופ' רוברט וואכטר, שמצטט תומך במחקר, הוא חבר במועצה הרפואית המייעצת של החברה.
+  - ציטוט: „a member of the EarlySense Medical Advisory Board“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · שורה 8 · confirmed
+- **c47** שני מומחים שהתייעצו איתם ב-NICE חששו שעלות ההקמה גבוהה מדי ל-NHS ללא נתונים ברורים על חיסכון עתידי.
+  - ציטוט: „Two specialist commentators were concerned that the upfront cost of the EarlySense system might be prohibitive for the NHS without clear data on the likely downstream savings“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 18 · confirmed
+- **c49** שני מומחים ציינו שהמערכת דורשת שהמטופלים יהיו במיטה, ולכן התועלת שלה עלולה להיות מוגבלת.
+  - ציטוט: „Two specialist commentators noted that the EarlySense system needed patients to be in bed for monitoring“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 18 · confirmed
+- **c48** מומחה אחד העיר ש"עייפות מהתראות" היא סיכון במערכות התראה מוקדמת בכלל, כשהצוות מתעלם מהתראות בגלל התראות שווא.
+  - ציטוט: „One commentator noted the risk of 'alarm fatigue' from early warning systems in general“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · שורה 18 · confirmed
+- **c46** לפי מאן, המערכת עדיין לא משולבת בפלטפורמת התקשורת הנייחת של בית החולים, ולכן הצוות נאלץ לשאת כמה מכשירי התראה.
+  - ציטוט: „Munn said the system is so new that it doesn't yet integrate with the hospital's mobile phone-based nurse-patient care communication platform, forcing clinicians to carry multiple alert devices.“
+  - [MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring](https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring) · שורה 13 · confirmed
+- **c56** לפי כלכליסט, החברה שפיתחה חיישנים למיטות בית חולים נקלעה לחובות ונכנסה לכינוס נכסים.
+  - ציטוט: „The company, which developed sensors for hospital beds, fell into debt and went into receivership.“
+  - [Calcalist, עמוד תגית EarlySense, כולל An early demise: The sad end of Israel's EarlySense, 2022](https://www.calcalistech.com/tags/EarlySense) · שורה 77 · confirmed
+- **c57** לפי כלכליסט, ארלי-סנס מכרה את זכויות הקניין הרוחני שלה תמורת 30 מיליון דולר.
+  - ציטוט: „Earlysense sells its intellectual property rights for $30 million“
+  - [Calcalist, עמוד תגית EarlySense, כולל An early demise: The sad end of Israel's EarlySense, 2022](https://www.calcalistech.com/tags/EarlySense) · שורה 78 · confirmed
+- **c35** לפי הודעת החברה, בניסוי בבית אבות בבית ההברי בריוורדייל ירד שיעור הנפילות ב-38.5% (p<0.05).
+  - ציטוט: „the falls rate decreased by 38.5% (p<0.05) at the Hebrew Home“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 8 · confirmed
+- **c40** לפי הודעת החברה, ד"ר ספיגל ממרכז דורות הציג ירידה של 28% בנפילות ושיפור של 19% בשיעורי אשפוז חוזר.
+  - ציטוט: „a 28% reduction in falls and a 19% improvement in readmission rates“
+  - [Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety](https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety) · שורה 5 · confirmed
+- **c41** לפי אותה הודעה, חוקרים אמריקאים דיווחו על ירידה של 47% באירועי נפילה בשימוש במערכת.
+  - ציטוט: „US researchers reported a 47% decrease of fall events using the EarlySense monitoring solution.“
+  - [Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety](https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety) · שורה 5 · confirmed
+- **c36** לפי הודעת החברה, שיעור ההעברות לבית החולים במרכז דורות ירד ב-21%, אך ללא מובהקות סטטיסטית (p=0.12).
+  - ציטוט: „The transfer rate to the hospital decreased by 21% (p=0.12) at Dorot“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 8 · confirmed
+- **c23** לפי הודעת החברה ב-2013, מטופלים כאלה נבדקים בדרך כלל על ידי הצוות הסיעודי כאחת לארבע שעות בערך.
+  - ציטוט: „who are usually monitored by nursing staff approximately once every four hours“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 12 · confirmed
+- **c67** לפי הודעת החברה ב-2013, מטה החברה נמצא בוולתם, מסצ'וסטס.
+  - ציטוט: „EarlySense Inc. is headquartered in Waltham, MA. Investors include: JK&B, Pitango Venture Capital, Etgar Challenge Fund“
+  - [Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013](https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals) · שורה 12 · confirmed
+- **c76** מאז: 2004
+  - ציטוט: „EarlySense was founded in 2004.“
+  - [Calcalist (CTech): An early demise: The sad end of Israel's EarlySense](https://en.globes.co.il/en/article-hapoalim-leads-$25m-round-in-patient-monitoring-co-earlysense-1001129417) · שורה 43 · confirmed
+- **c-aud-20261127-1** לפי NICE, בסדרת מקרים של 38 מטופלי טיפול נמרץ, דיוק הדופק היה 92.1% בהשוואה לא.ק.ג., ודיוק קצב הנשימה היה 80.1% בהשוואה לספירה ידנית.
+  - ציטוט: „the heart rate accuracy was 92.1% compared with ECG and the respiratory rate accuracy was 80.1% compared with manual measurements“
+  - [NICE, MIB49 EarlySense (PDF)](https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי כלכליסט, עוד קודם לכן, בפברואר 2021, מכרה ארלי-סנס להיל-רום את הזכויות לשימוש בטכנולוגיה שלה בבתי חולים, תמורת כ-30 מיליון דולר.
+  - ציטוט: „In February 2021, the company sold the rights to use its technology to the American medical technology giant Hillrom“
+  - [Calcalist (CTech), An early demise: The sad end of Israel's EarlySense, 21.11.22](https://www.calcalistech.com/ctechnews/article/bkyc70u8j) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** פרופ' רוברט וואכטר, שהחברה ציטטה ב-2012 כתומך במחקר, היה אז חבר במועצה הרפואית המייעצת של החברה.
+  - ציטוט: „a member of the EarlySense Medical Advisory Board“
+  - [Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות](https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately) · audit 2026-11-27 · confirmed
+
+## מקורות (14)
+
+- **src2** NICE, MIB49 EarlySense (PDF) · official · https://www.nice.org.uk/advice/mib49/resources/earlysense-for-heart-and-respiratory-monitoring-and-predicting-patient-deterioration-pdf-63499174459333
+- **src3** Healthcare Dive, EarlySense helps Sheba Medical Center, 16.3.2020 · organisation · https://www.healthcaredive.com/press-release/20200316-earlysense-helps-sheba-medical-center-protect-staff-treating-patients-from/
+- **src4** MobiHealthNews, Contact-free sensors may hold key to effective patient monitoring · press · https://www.mobihealthnews.com/news/contact-free-sensors-may-hold-key-effective-patient-monitoring
+- **src5** Fierce Electronics, NHS Hospitals Choose EarlySense to Improve Patient Safety · press · https://www.fierceelectronics.com/components/nhs-hospitals-choose-earlysense-to-improve-patient-safety
+- **src6** NHS Health Research Authority, UK EarlySense Study – Prevention of Falls · official · https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/uk-earlysense-study-prevention-of-falls/
+- **src7** Calcalist, עמוד תגית EarlySense, כולל An early demise: The sad end of Israel's EarlySense, 2022 · press · https://www.calcalistech.com/tags/EarlySense
+- **src8** HIT Consultant, EarlySense lands $25M, 1.6.2016 · press · https://hitconsultant.net/2016/06/01/earlysense-lands-25m
+- **src9** Fierce Healthcare, מחקר ב-Journal of Hospital Medicine על ניבוי הידרדרות · press · https://www.fiercehealthcare.com/healthcare/data-demonstrates-earlysense-s-contact-free-patient-monitoring-system-accurately
+- **src10** HealthExec, New patient monitoring system reduces falls, readmissions · press · https://healthexec.com/node/78651
+- **src11** NICE, Medtech innovation briefing MIB49 – EarlySense, סקירת ראיות · official · https://www.nice.org.uk/advice/mib49/chapter/Evidence-review
+- **src12** Fierce Healthcare, נתוני EarlySense מכנס האגודה האמריקנית לגריאטריה, 2013 · press · https://www.fiercehealthcare.com/healthcare/earlysense-system-implementation-shown-to-reduce-falls-decrease-transfers-to-hospitals
+- **src13** Globes (אנגלית), Patient monitoring co EarlySense raises $39m, 2019 · press · https://en.globes.co.il/en/article-patient-monitoring-co-earlysense-raises-39m-1001268026
+- **src14** Calcalist (CTech): An early demise: The sad end of Israel's EarlySense · press · https://en.globes.co.il/en/article-hapoalim-leads-$25m-round-in-patient-monitoring-co-earlysense-1001129417
+- **src9001** Calcalist (CTech), An early demise: The sad end of Israel's EarlySense, 21.11.22 · press · https://www.calcalistech.com/ctechnews/article/bkyc70u8j
+
+## תמונות (3)
+
+- **m11** חדר הדמיה עם בובת תרגול על מיטת בית חולים, עגלת ציוד וכיסא גלגלים
+  - מקור: https://commons.wikimedia.org/wiki/File:500px_photo_%2885065079%29.jpeg · Wikimedia Commons · קרדיט: Escenfunam · רישיון: CC BY-SA 3.0
+- **m12** מיטת בית חולים ניידת עם מעקות ומזרן, במרפאה בהונג קונג
+  - מקור: https://commons.wikimedia.org/wiki/File:A_Modern_Hospital_Bed_in_Pok_Oi_Hospital.jpg · Wikimedia Commons · קרדיט: Peachyeung316 · רישיון: CC BY-SA 4.0
+- **m13** חדר אשפוז עם מיטת בית חולים ומזרן בבית חולים באיסטנבול
+  - מקור: https://commons.wikimedia.org/wiki/File:Ac%C4%B1bademHospitalAltunizade_%283%29.jpg · Wikimedia Commons · קרדיט: CeeGee · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m1** סרט מוצר של הארגון על עצמו: ארלי-סנס מציגה את טכנולוגיית הניטור הרפואית שלה שנועדה לעזור לצוותים להציל חיי מטופלים. · https://www.youtube.com/watch?v=JFm_xphl11Q · EarlySense
+- **m2** ראיון של חברת Triventures עם נציג ארלי-סנס על ניטור רציף וללא מגע של חולי קורונה. · https://www.youtube.com/watch?v=NitsEUUqDUE · EarlySense
+- **m3** סרט של הארגון על עצמו: בית החולים פרנציסקוס בהולנד התקין את הניטורים במחלקת ריאות כדי למנוע הידרדרות ונפילות של מטופלים. · https://www.youtube.com/watch?v=sbfmZaExQyo · EarlySense
+- **m4** סרט של הארגון על עצמו: מרפאת WijkKliniek באמסטרדם, המתמחה בקשישים שבריריים, משתמשת במערכת כדי לצפות הידרדרות ולמנוע נפילות. · https://www.youtube.com/watch?v=cD4fxgkmPRc · EarlySense
+- **m5** סרט הדרכה של החברה שמראה איך להשתמש בפונקציית יציאה מהמיטה עבור מטופלים בסיכון לנפילה. · https://www.youtube.com/watch?v=_FJFQMw9XvM · EarlySense
+
+## מחלוקות (4)
+
+- בכמה ירדו הנפילות בשימוש במערכת?
+  - לפי הודעת החברה, בבית ההברי בריוורדייל ירד שיעור הנפילות ב-38.5% (p<0.05) ‹c35›
+  - לפי HealthExec, בבית ההברי בריוורדייל הירידה בנפילות הייתה כמעט 40 אחוז ‹c42›
+  - לפי הודעת החברה, ד"ר ספיגל ממרכז דורות הציג ירידה של 28% בנפילות ‹c40›
+  - לפי אותה הודעה, חוקרים אמריקאים דיווחו על ירידה של 47% באירועי נפילה ‹c41›
+- מה השתנה בהעברות ובאשפוזים החוזרים במרכז דורות?
+  - לפי הודעת החברה, ההעברות לבית החולים ירדו ב-21%, אבל בלי מובהקות סטטיסטית (p=0.12) ‹c36›
+  - לפי הודעת החברה, ד"ר ספיגל הציג שיפור של 19% בשיעורי האשפוז החוזר ‹c40›
+- כל כמה זמן בודקים בדרך כלל חולים בסיכון נמוך?
+  - לפי הודעת החברה, אחת לארבע עד חמש שעות ‹c22›
+  - לפי הודעת החברה ב-2013, בערך אחת לארבע שעות ‹c23›
+- איפה נמצא מטה החברה?
+  - לפי הודעת החברה ב-2013, המטה בוולתם, מסצ'וסטס ‹c67›
+  - לפי הודעת החברה ב-2020, החברה ממוקמת ברמת גן ובוובורן, מסצ'וסטס ‹c68›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://journalclub.wustl.edu/2012/08/07/early-recognition-of-acutely-deteriorating-patien
+- מחלוקת שנרשמה במחקר: נתוני הירידה בנפילות (28%, 47%, כ-40%) מגיעים בעיקר מהודעות החברה ומהתקשורת שהסתמכה עליהן, ולא ממחקר עצמאי שפורסם
+- מחלוקת שנרשמה במחקר: מחקר Zimlichman ב-J Hosp Med מומן על ידי EarlySense, ו-Brown ו-Bates שימשו יועצים לחברה
+- מחלוקת שנרשמה במחקר: המחקר הבריטי העצמאי למניעת נפילות רשום ב-HRA, אך לא ראיתי תוצאות שפורסמו
+- מחלוקת שנרשמה במחקר: הסיכום 'עצר נפילות' נשען על נתוני מוסדות שונים, ולא על ניסוי מבוקר אחד
+- מחלוקת שנרשמה במחקר: הקשר בין מכירת הטכנולוגיה ל-Hill-Rom/Baxter ל'סוף עצוב' של החברה, כפי שמתואר בכלכליסט, לא אומת מול מקור ראשוני

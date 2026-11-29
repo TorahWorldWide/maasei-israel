@@ -1,0 +1,497 @@
+# דף מידע: מתנדבי זק"א מישראל יוצאים לחלץ ולהציל באסונות, מתאילנד ועד ונצואלה
+
+`zaka-volunteers-global-rescue-missions` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (118)
+
+- **c1** יהודה משי-זהב ייסד ב-1995 את ארגון ההצלה וההתנדבות זק"א, לפי אתר הארגון.
+  - ציטוט: „In 1995, Yehuda Meshi-Zahav founded the volunteer life-saving rescue and recovery organization ZAKA“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 3 · confirmed
+- **c7** לפי הכתבה, לזק"א יש היום 48 כוחות בינלאומיים, והיא עדיין שולחת מתנדבים מישראל ברחבי העולם.
+  - ציטוט: „ZAKA now has 48 international forces and still sends volunteers from Israel around the world.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 24 · confirmed
+- **c49** אחרי רעידת האדמה והצונאמי באוקיינוס ההודי ב-2004 סרקה זק"א את תאילנד בחיפוש אחר 30 ישראלים מתוך כמעט 300,000 הרוגים.
+  - ציטוט: „after the 2004 Indian Ocean earthquake and tsunami, ZAKA combed Thailand in search of 30 Israelis out of the nearly 300,000 dead“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 14 · confirmed
+- **c47** זק"א שלחה צוות לנפאל אחרי רעידת האדמה ב-2015 כדי למצוא את הטיילן הישראלי אור אסרף, שנהרג באסון.
+  - ציטוט: „ZAKA sent a team to Nepal after the 2015 earthquake to find Israeli backpacker Or Asraf, who was killed in the event.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 15 · confirmed
+- **c23** צוותי זק"א הצטרפו למגיבי חירום מקומיים בחיפוש בבניינים שקרסו, בחילוץ נפגעים ובחלוקת מזון, תרופות וציוד רפואי.
+  - ציטוט: „ZAKA teams joined local emergency responders searching collapsed buildings, recovering victims and distributing food, medicine and medical supplies.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 22 · confirmed
+- **c12** לפי יו"ר הארגון, יחידת ההצלה הבינלאומית של זק"א, המוכרת על ידי האו"ם, יוצאת עד קצה העולם.
+  - ציטוט: „That is why the UN-recognized ZAKA International Rescue Unit goes to the ends of the earth“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 13 · confirmed
+- **c4** לפי הכתבה, אוטובוס אגד קו 405 בדרך מירושלים לתל אביב נחטף ב-6 ביולי 1989 בידי מחבל פלסטיני.
+  - ציטוט: „It was July 6, 1989 when Egged bus line No. 405, en route from Jerusalem to Tel Aviv, was seized by Palestinian terrorist“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 5 · confirmed
+- **c3** אחד מתלמידי הישיבה החרדים בפיגוע באוטובוס 405 היה יהודה משי-זהב, שהמשיך והקים את זק"א.
+  - ציטוט: „One of those haredi students was Yehuda Meshi Zahav, who went on to found ZAKA“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 8 · confirmed
+- **c8** לפי יו"ר הארגון, לזק"א יש למעלה מ-3,000 מתנדבים הפרוסים בישראל, בכוננות 24 שעות ביממה.
+  - ציטוט: „Today, ZAKA has over 3,000 volunteers deployed throughoutIsrael, on call, 24 hours a day, 7 days a week.“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 10 · confirmed
+- **c6** בהמשך זק"א החלה לקבל בקשות לעזור באיתור אדם שאבד במדבר או נעלם בטיול קמפינג.
+  - ציטוט: „Soon after, ZAKA started receiving requests to help find a person lost in the desert or who had gone missing on a camping trip.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 22 · confirmed
+- **c13** לפי יו"ר הארגון, זק"א מתאמנת עם פיקוד העורף של צה"ל ופועלת איתו כשעורף הופך לחזית.
+  - ציטוט: „we train with the IDF Home Front Command and we work together when the home front becomes the front line.“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 11 · confirmed
+- **c40** מנהל החטיבה הבינלאומית של זק"א, ברוך נידם, אמר שהחטיבה פועלת בכל מקום שבו פוגע אסון.
+  - ציטוט: „Director of ZAKA's International Division Baruch Nidam said that ZAKA's International Division operates“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 12 · confirmed
+- **c64** מנכ"ל זק"א דובי ויסנשטרן אמר שזק"א רואה חובה מוסרית להיחלץ ולסייע גם לעמים אחרים באסונות.
+  - ציטוט: „רואה חובה מוסרית להיחלץ ולהעניק סיוע גם לעמים אחרים באירועי אסון“
+  - [בחדרי חרדים, דיווח על משלחת זק"א](https://www.bhol.co.il/news/1498885) · שורה 14 · confirmed
+- **c52** לפי דויסנשטרן, הכוח הבינלאומי הוא רב-תרבותי ומאומן לטפל במת בהתאם לדתו.
+  - ציטוט: „The international force is multicultural, trained to handle the task of chesed shel emet“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 25 · confirmed
+- **c53** לפי דויסנשטרן, בכל משימה בינלאומית נשלחים לפחות שני אנשים שדוברים את שפת המדינה.
+  - ציטוט: „We always send at least two people that speak the language of the country“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 27 · confirmed
+- **c50** כשמטוס ג'רמניוינגס התרסק באלפים, אנשי חיפוש והצלה של זק"א טיפסו בהרים למצוא את גופתו של אייל באום, בן 39 מהוד השרון.
+  - ציטוט: „ZAKA search and rescue workers climbed the mountains to find the body of Eyal Baum, a 39-year-old businessman from Hod HaSharon.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 16 · confirmed
+- **c43** שתי משלחות של זק"א, מישראל ומהונג קונג, היו אמורות לצאת ליפן לסייע בהצלה אחרי צאת השבת.
+  - ציטוט: „Two delegations from ZAKA will depart from Israel and Hong Kong to assist in rescue efforts after the conclusion of Shabbat in each respective time zone.“
+  - [Jerusalem Post, ZAKA team set to depart for Japan](https://www.jpost.com/breaking-news/zaka-team-set-to-depart-for-japan-to-help-in-rescue-efforts/article-211754) · שורה 22 · confirmed
+- **c51** לפי הכתבה, בעת רעידת אדמה ביפן צוות זק"א חיפש גופות וסייע לפצועים לצד צוות איראני.
+  - ציטוט: „The ZAKA team was out searching for bodies and serving the injured alongside an Iranian team.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 28 · confirmed
+- **c66** לפי הכתבה, תוך שעתיים הגיעו מתנדבי זק"א לזירת הירי בבית הכנסת עץ החיים בפיטסבורג, שבו נורו למוות 11 בני אדם.
+  - ציטוט: „Within 2 hours, ZAKA volunteers were on the scene in Pittsburgh last month to care for the 11 people who were shot dead in the Tree of Life synagogue.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 10 · confirmed
+- **c44** משימה משותפת של איחוד הצלה וזק"א הייתה אמורה לצאת מישראל לנפאל ביום ראשון אחר הצהריים.
+  - ציטוט: „A joint mission of United Hatzalah and ZAKA was scheduled to leave Israel on Sunday afternoon to aid with the rescue mission in Nepal.“
+  - [Jerusalem Post, Israeli emergency teams to leave for Nepal, 2015](https://www.jpost.com/Breaking-News/Israeli-emergency-teams-to-leave-for-Nepal-399197) · שורה 22 · confirmed
+- **c45** המשלחת לנפאל נערכה לסייע בהקמת בתי חולים שדה, בטיפול בגופות ובחילוץ לכודים.
+  - ציטוט: „The delegation was prepared to assist with the set up of field hospitals, handling the bodies and rescuing those who were trapped.“
+  - [Jerusalem Post, Israeli emergency teams to leave for Nepal, 2015](https://www.jpost.com/Breaking-News/Israeli-emergency-teams-to-leave-for-Nepal-399197) · שורה 23 · confirmed
+- **c67** לפי הכתבה, יחידה נוספת של ארגוני חירום, איחוד הצלה, זק"א ו'ראשונים', יצאה לאזורים מרוחקים בנפאל.
+  - ציטוט: „another unit comprising emergency response organisations United Hatzalah, Zaka and First Israel set off for more far-flung areas.“
+  - [Jewish News UK, Israel sends 260-strong emergency response team to Nepal](https://www.jewishnews.co.uk/israel-sends-260-strong-emergency-response-team-to-nepals-earthquake-disaster/) · שורה 17 · confirmed
+- **c46** מתנדב זק"א יוסי פרנקל אמר שמשימת הצוות בנפאל כוללת החזרת גופות של תיירים יהודים וישראלים, ושהם צפויים להישאר שם לפחות שבועיים.
+  - ציטוט: „recovering the bodies of Jewish and Israeli tourists, and that they expected to be in Nepal for at least two weeks.“
+  - [Jewish News UK, Israel sends 260-strong emergency response team to Nepal](https://www.jewishnews.co.uk/israel-sends-260-strong-emergency-response-team-to-nepals-earthquake-disaster/) · שורה 18 · confirmed
+- **c41** משלחת של אנשי חיפוש והצלה של זק"א וחברי פיקוד העורף של צה"ל יצאה לברזיל אחרי קריסת סכר ליד ברומדיניו.
+  - ציטוט: „A delegation of ZAKA search and rescue workers and members of the IDF Home Front Command left for Brazil Sunday to assist the country following the dam collapse Friday near Brumadinho.“
+  - [Jerusalem Post, ZAKA and IDF leave on rescue mission to Brazil](https://www.jpost.com/diaspora/zaka-idf-leave-on-rescue-mission-to-brazil-578793) · שורה 26 · confirmed
+- **c42** זק"א הביאה למשימה בברזיל ציוד מתקדם, כולל מכשיר סונאר שנרכש לאחרונה.
+  - ציטוט: „ZAKA is bringing to the mission state-of-the-art equipment, including a sonar device that was recently purchased by the organization to assist in similar missions.“
+  - [Jerusalem Post, ZAKA and IDF leave on rescue mission to Brazil](https://www.jpost.com/diaspora/zaka-idf-leave-on-rescue-mission-to-brazil-578793) · שורה 28 · confirmed
+- **c61** לבקשת רשויות טורקיה יצאה משלחת סיוע ישראלית של כ-150 חיילים וקצינים מפיקוד העורף, ובה גם מתנדבי זק"א.
+  - ציטוט: „לבקשת הרשויות בטורקיה, תמריא הערב (שני) משלחת סיוע ישראלית המונה כ-150 חיילים וקצינים בשירות סדיר ובמילואים מפיקוד העורף“
+  - [בחדרי חרדים, דיווח על משלחת זק"א](https://www.bhol.co.il/news/1498885) · שורה 10 · confirmed
+- **c62** לפי הדיווח, מניין הנספים ברעידת האדמה בטורקיה עמד על יותר מ-1,500 בני אדם.
+  - ציטוט: „עד כה מניין הנספים באסון הכבד בטורקיה עצמה עומד על יותר מ-1,500 בני אדם“
+  - [בחדרי חרדים, דיווח על משלחת זק"א](https://www.bhol.co.il/news/1498885) · שורה 11 · confirmed
+- **c63** חיים וינגרטן מזק"א אמר שמטרת המתנדבים בטורקיה היא לסייע באיתור נעדרים, בחילוץ גופות ובסיוע לנפגעים.
+  - ציטוט: „במטרה לסייע באיתור הנעדרים, חילוץ גופות ההרוגים ומתן סיוע לנפגעים“
+  - [בחדרי חרדים, דיווח על משלחת זק"א](https://www.bhol.co.il/news/1498885) · שורה 12 · confirmed
+- **c34** רעידת האדמה בקולומביה פגעה ביום שני בעוצמה של 7.4 במחוז החוף צ'וקו.
+  - ציטוט: „The earthquake struck on Monday, with a magnitude of 7.4 that shook Colombia's coastal Choco province.“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 4 · confirmed
+- **c35** משלחת מהחטיבה הבינלאומית של זק"א מסייעת בערים בקולומביה אחרי רעידה שהרגה לפחות 250 איש.
+  - ציטוט: „following the deadly earthquake that killed at least 250 people in the South American country earlier this week.“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 3 · confirmed
+- **c36** המשלחת כוללת אנשי חיפוש והצלה, רופאים, מהנדסים ומומחים לשמירה על כבוד המת, והגיעה לקאלי, פריירה וצ'וקו.
+  - ציטוט: „The delegation, which includes search and rescue personnel, doctors, engineers, and experts in preserving the dignity of the dead, have arrived in Cali, Pereira, and Chocó“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 6 · confirmed
+- **c37** זק"א הקימה מרפאה זמנית באחד מאתרי ההרס כדי לתת טיפול רפואי מיידי.
+  - ציטוט: „ZAKA has established a temporary clinic at one of the earthquake's destruction sites to provide immediate medical care to those in need.“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 7 · confirmed
+- **c38** יוסף גרמון אמר שהם פועלים למען הקהילה היהודית אך גם למען כל התושבים המקומיים.
+  - ציטוט: „We are operating here for the Jewish community, but also for all local residents.“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 11 · confirmed
+- **c39** ראש הממשלה נתניהו אמר שמשלחת הומניטרית נוספת מישראל צפויה לצאת לקולומביה בימים הקרובים.
+  - ציטוט: „An additional humanitarian delegation from Israel is expected to depart for Colombia in the coming days, Prime Minister Benjamin Netanyahu said in a Wednesday statement“
+  - [Jerusalem Post, article 905404](https://www.jpost.com/diaspora/article-905404) · שורה 18 · confirmed
+- **c20** לישראל ולוונצואלה אין יחסים דיפלומטיים מאז שקראקס ניתקה את הקשרים ב-2009 בעקבות הסכסוך בעזה.
+  - ציטוט: „Israel and Venezuela have had no diplomatic relations since Caracas severed ties with Jerusalem in 2009 following the 2008-2009 Gaza conflict.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 13 · confirmed
+- **c22** לפי גרמון, שדות התעופה באזור היו סגורים והצוות נכנס ביבשה דרך קולומביה בנסיעה של יותר מ-15 שעות לפני שקיבל אישור לפעול.
+  - ציטוט: „his team entered the country overland through Colombia on a journey lasting more than 15 hours before obtaining government authorization to begin operating in affected areas.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 21 · confirmed
+- **c30** המשלחת הישראלית כוללת מהנדסים, מומחי חילוץ, פרמדיקים, מגיבים ראשונים ואנשי לוגיסטיקה.
+  - ציטוט: „The Israeli delegation, comprising engineers, rescue specialists, paramedics, first responders, and logistics personnel, is assisting authorities in some of the hardest-hit areas“
+  - [i24NEWS, ZAKA volunteers in Venezuela](https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble) · שורה 2 · confirmed
+- **c32** נחמן דיקשטיין, ראש המשלחת, אמר שהפעילות החלה מיד ונמשכה שעות רבות בשני אתרי אסון.
+  - ציטוט: „We immediately began operations that continued for many hours at two separate disaster sites“
+  - [i24NEWS, ZAKA volunteers in Venezuela](https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble) · שורה 7 · confirmed
+- **c31** המשימה מתבצעת בתנאים קשים בתוך מבנים שקרסו ואינם יציבים, ודורשת הערכות סיכון וקואורדינציה צמודה.
+  - ציטוט: „The mission is being carried out under challenging conditions inside collapsed and structurally unstable buildings, requiring careful risk assessments and close coordination with local and international rescue forces.“
+  - [i24NEWS, ZAKA volunteers in Venezuela](https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble) · שורה 6 · confirmed
+- **c24** הארגון הביא גם רופאים מומחים כדי להקל על בתי חולים עמוסים.
+  - ציטוט: „The organization also brought specialist physicians to help relieve pressure on overwhelmed hospitals.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 22 · confirmed
+- **c25** זק"א שיתפה פעולה עם הקואליציה ההומניטרית הבינלאומית בחיפוש ואיתור, בסיוע רפואי ובסיוע הומניטרי.
+  - ציטוט: „The organization partnered with the International Humanitarian Coalition to provide search and recovery operations, medical assistance and humanitarian aid.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 20 · confirmed
+- **c27** כ-20 מומחים מסייעים מרחוק מישראל בניתוח נתוני שטח ובהכנת אסטרטגיית שיקום ארוכת טווח.
+  - ציטוט: „about 20 specialists are now assisting remotely from Israel, analyzing field data and helping prepare a long-term reconstruction strategy.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 17 · confirmed
+- **c21** למרות היעדר יחסים דיפלומטיים, רשויות ונצואלה ביקשו סיוע נוסף מהמשלחת הישראלית.
+  - ציטוט: „Despite Israel and Venezuela having no diplomatic relations, Venezuelan authorities requested additional assistance from the Israeli delegation“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 9 · confirmed
+- **c28** לפי גרמון, אפילו מוסדות שתמכו קודם בעניין הפלסטיני אימצו את המאמץ ההומניטרי אחרי עבודה לצד מתנדבים ישראלים.
+  - ציטוט: „He added that even institutions that had previously expressed support for the Palestinian cause embraced the humanitarian effort after working alongside Israeli volunteers.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 11 · confirmed
+- **c26** הארגון בוחן קרקע לשכונת מגורים חדשה למשפחות שאיבדו את בתיהן, בדגם פרויקטי שיקום קודמים שביצע בגואטמלה.
+  - ציטוט: „The organization is also evaluating land for a new residential neighborhood for families who lost their homes, modeled on previous reconstruction projects it carried out in Guatemala.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 25 · confirmed
+- **c29** בוונצואלה קהילה יהודית קטנה, המוערכת בין 3,000 ל-5,000 איש.
+  - ציטוט: „Venezuela is also home to a small Jewish community estimated at between 3,000 and 5,000 people.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 14 · confirmed
+- **c15** משי-זהב זכה בין היתר בפרס יגאל אלון (2005) על שירות חלוצי יוצא דופן לחברה הישראלית.
+  - ציטוט: „He has been awarded various awards for his service including the Yigal Alon Prize for Outstanding Pioneering Service to Israeli Society (2005)“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 7 · confirmed
+- **c14** לפי יו"ר הארגון, זק"א מדורגת בקרב הישראלים כארגון השני הנערך ביותר אחרי צה"ל.
+  - ציטוט: „ZAKA is ranked among Israelis as the second most esteemed organization after the IDF“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 12 · confirmed
+- **c33** לפי חיים וינגרטן, מתנדבי זק"א מייצגים גם את מדינת ישראל וגם את ערכי החמלה, הכבוד והמקצועיות.
+  - ציטוט: „Our volunteers represent both the State of Israel and the values of compassion, dignity, and professionalism“
+  - [i24NEWS, ZAKA volunteers in Venezuela](https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble) · שורה 13 · confirmed
+- **c9** לפי הכתבה, יש היום בישראל יותר מ-3,500 מתנדבי זק"א.
+  - ציטוט: „today, there are more than 3,500 ZAKA volunteers in Israel“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 10 · confirmed
+- **c18** לפי נתונים רשמיים של ונצואלה, רעידות האדמה הרגו 3,535 בני אדם, פצעו 16,470 והותירו יותר מ-17,000 ללא קורת גג.
+  - ציטוט: „the earthquakes killed 3,535 people, injured 16,470 and left more than 17,000 homeless.“
+  - [JNS, We came to save lives](https://www.jns.org/news/world/we-came-to-save-lives) · שורה 19 · confirmed
+- **c19** בכותרת של i24NEWS נאמר שאחרי 7 ימים כמעט 2,000 הרוגים מאושרים ועשרות אלפים עדיין נעדרים בוונצואלה.
+  - ציטוט: „Venezuela earthquakes: Almost 2,000 confirmed dead & 10,000s still missing after 7 days“
+  - [i24NEWS, ZAKA volunteers in Venezuela](https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble) · שורה 11 · confirmed
+- **c74** משי-זהב הגיע עם בחורי ישיבה לתת עזרה ראשונה לנפגעים.
+  - ציטוט: „עם בחורי ישיבה נוספים להגיש עזרה ראשונה לנפגעים“
+  - [ynet: יהודה משי זהב](https://www.ynet.co.il/news/article/b12sfukq9) · שורה 107 · confirmed
+- **c79** היחידה משרתת את הקהילות הלא-יהודיות בישראל.
+  - ציטוט: „to serve Israel's non-Jewish communities“
+  - [Jewish Standard (JTA, מאי 2010): ZAKA expanding Arab units](https://jewishstandard.timesofisrael.com/zaka-expanding-arab-units/) · שורה 3 · confirmed
+- **c84** משי-זהב התפטר מהנהגת זק"א ומפרס ישראל.
+  - ציטוט: „He announced on Friday that he would forfeit receipt of the Israel Prize and step down from ZAKA“
+  - [JNS: ZAKA head to step down, forfeit Israel Prize following allegations of sexual assault](https://www.jns.org/zaka-head-to-step-down-forfeit-israel-prize-following-allegations-of-sexual-assault/) · שורה 9 · confirmed
+- **c86** אחרי 7 באוקטובר מסרו מתנדבי זק"א כמה דיווחים שגויים על זוועות של חמאס, והדיווחים הופצו בתקשורת.
+  - ציטוט: „Our volunteers were confronted with traumatic scenes and sometimes misinterpreted what they saw.“
+  - [France 24 / AFP: Israel social security data reveals true picture of Oct 7 deaths](https://www.france24.com/en/live-news/20231215-israel-social-security-data-reveals-true-picture-of-oct-7-deaths) · שורה 37 · confirmed
+- **c87** אחרי 7 באוקטובר מסרו מתנדבי זק"א כמה דיווחים שגויים על זוועות של חמאס, והדיווחים הופצו בתקשורת.
+  - ציטוט: „A Zaka spokesperson said he saw dozens of dead babies, and children bound together and burned.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 31 · confirmed
+- **c88** הארגון עצמו טוען: כ-4,000 מתנדבים
+  - ציטוט: „Founded as a small group of volunteers, ZAKA now has over 4,000 trained volunteers operating at all times across Israel“
+  - [The Jerusalem Post: ZAKA, over 4,000 trained volunteers](https://jpost.com/israel-news/article-882135) · שורה 14 · confirmed
+- **c-aud-20261127-4** תאריך הפיגוע באוטובוס 405, לפי הכתבה ב-eJewishPhilanthropy: 6 ביולי 1989
+  - ציטוט: „It was July 6, 1989 when Egged bus line No. 405“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי דיווח מ-2010, לזק"א יש יחידת מיעוטים של מתנדבים בדואים, מוסלמים ודרוזים, שהוקמה כדי לשרת את הקהילות הלא-יהודיות בישראל.
+  - ציטוט: „Started about five years ago to serve Israel’s non-Jewish communities“
+  - [Jewish Standard (JTA, מאי 2010): ZAKA expanding Arab units](https://jewishstandard.timesofisrael.com/zaka-expanding-arab-units/) · audit 2026-11-27 · confirmed
+- **cm115** כותב מאמר הדעה בג'רוזלם פוסט כתב שקשה להפריז בנחמה שמשפחות שואבות מהקבורה ומקיומו של קבר לבקר בו.
+  - ציטוט: „It is hard to exaggerate the comfort families derive when burial of their loved ones is made possible, and when they have a gravesite to visit.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 58 · confirmed
+- **cm81** לפי ג'רוזלם פוסט, איסוף שרידים לאחר פיגועים אינו משימה שהמשטרה ופרמדיקים של מד"א מוכשרים לה.
+  - ציטוט: „But collecting the pieces after terrorist bombings is not a task that Israel Police and Magen David Adom paramedics are trained for.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 40 · confirmed
+- **cm138** המתנדב הוותיק שמחה גרינימן סיפר ל-JNS שאחרי פיצוצי אוטובוסים ובתי כנסת, ראיית מאות גופות במסיבה בשדה אי אפשר להתכונן אליה.
+  - ציטוט: „I have dealt with blown-up buses, restaurants, hotels and butchered synagogues, but seeing hundreds of bodies at a rave laying in a field... you can’t ever train yourself to be ready for that,“
+  - [JNS](https://www.jns.org/nothing-prepares-you-for-it/) · שורה 34 · confirmed
+- **cm78** ב-6 ביולי 1989 מחבל בן 25 מהג'יהאד האסלאמי תקף את נהג אוטובוס אגד קו 405 סמוך לנווה אילן, בפאתי ירושלים (לפי ג'רוזלם פוסט, 2019).
+  - ציטוט: „on July 6, 1989, a 25-year-old terrorist named Abed al-Hadi Ghaneim, a member of Islamic Jihad from the Nuseirat refugee camp in Gaza, attacked the driver of crowded Egged Bus 405“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 25 · confirmed
+- **cm99** משי-זהב אמר ל-eJewishPhilanthropy שהוא למד שמה שהארגון עושה הוא בעצם כיבוד החיים, כי המשפחה צריכה לדעת שיקירה יקבל קבורה ראויה.
+  - ציטוט: „It is really honoring the living. Do you know what it is like to tell someone we found their loved one and we are bringing him home?“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 17 · confirmed
+- **cm141** לפי נציגי הרבנות הצבאית שצוטטו ב-Ynetnews, שקי גופות הוחלפו, ובכך נפגעו ראיות פורנזיות מועטות שנאספו.
+  - ציטוט: „Representatives from the military rabbinate argue that some of the body bags they used were replaced, resulting in damage to the scant forensic evidence they had managed to collect.“
+  - [Ynetnews, "Out of sync"](https://www.ynetnews.com/magazine/article/b1bd50ult) · שורה 56 · confirmed
+- **cm108** לפי ynet, מתנדבי היחידה החדשה יעברו ערב הכשרה אחד וישמרו על קשר בקבוצת וואטסאפ מחוזית.
+  - ציטוט: „כדי להצטרף ליחידה המתנדבים יעברו ערב אחד של הכשרה וקבלה ליחידה וישמרו על קשר עם קבוצת וואטס-אפ מחוזית.“
+  - [ynet](https://www.ynet.co.il/activism/article/r1pV34Tgv) · שורה 94 · confirmed
+- **cm82** אחרי פיגוע קו 405 מיהרו תלמידי ישיבה בהנהגת רבם, לצד תושבים ערבים מעין רפא ועין נקובא, לסייע באיסוף השרידים.
+  - ציטוט: „Yeshiva students rushed to the scene, led by their rabbi, Rabbi Elazar Gelbstein, to help recover the human remains, along with Arab residents from nearby Ein Rafa and Ein Nakuba.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 34 · confirmed
+- **cm135** לפי Ynetnews, כ-200 מתנדבי זק"א עבדו בבסיס שורה ברמלה, אליו הועברו כ-1,200 גופות לזיהוי בימים שאחרי 7 באוקטובר 2023.
+  - ציטוט: „Around 200 volunteers of the ZAKA emergency organization worked at the Shura IDF camp in Ramla, where approximately 1,200 bodies were transferred in the days following October 7 for identification.“
+  - [Ynetnews, מתנדב זק"א](https://www.ynetnews.com/magazine/article/rkkz1ubkye) · שורה 41 · confirmed
+- **cm134** לפי JNS, מאז טבח 7 באוקטובר 800 מתנדבי זק"א עבדו סביב השעון באיסוף שרידי ההרוגים.
+  - ציטוט: „Since Hamas’s Oct. 7 massacre of 1,200 people in Israel, 800 ZAKA volunteers have worked around the clock to recover the remains of the dead.“
+  - [JNS](https://www.jns.org/nothing-prepares-you-for-it/) · שורה 8 · confirmed
+- **cm153** לפי האינטרספט, המשטרה סגרה ב-2014 את התיק נגד משי-זהב בלי כתב אישום, אף שידעה לכאורה על לפחות 20 מקרים של תקיפה מינית של קטינים.
+  - ציטוט: „Despite knowing of “at least 20 cases” where Meshi-Zahav allegedly sexually assaulted minors, police failed to investigate him and closed the case without charging him in 2014.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 50 · confirmed
+- **cm88** לפי אתר הארגון, ייחודיות זק"א היא להבטיח קבורה יהודית מלאה לנפטרים במוות לא טבעי, בין בתאונה, בפיגוע או באסון טבע.
+  - ציטוט: „ZAKA is a unique volunteer organization with a unique mission – to ensure a full Jewish burial for victims of unnatural death, be it accident, terror attack or natural disaster.“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 10 · confirmed
+- **cm92** לפי מנכ"ל זק"א בכתבת eJewishPhilanthropy, מתנדבי הארגון שהיו כבר בזירות מתוך הקושי לצפות בלי לעזור, החלו לעבור הכשרה כמגיבי חירום.
+  - ציטוט: „It was difficult to watch and not help. So slowly, our volunteers started getting trained as emergency responders.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 21 · confirmed
+- **cm98** לפי פרקש, שירה משותפת משחררת את הלב מהקשיים ועוזרת למתנדבי זק"א להתמודד עם אירועים קשים.
+  - ציטוט: „Singing together liberates the heart and frees it from the hardships, and this truly helps us to deal with the most awful of events.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 109 · confirmed
+- **cm106** לפי הפורוורד, באחת מיוזמות זק"א החדשות מתנדבים חרדים ומוסלמים החלו להפעיל קורס מניעת תאונות ועזרה ראשונה לנשים בערים ערביות.
+  - ציטוט: „In one of ZAKA’s newest programs, Haredi and Muslim volunteers have started running a course in accident prevention and first aid for women in Arab towns.“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 14 · confirmed
+- **cm152** לפי האינטרספט, יותר מתריסר אנשים טענו ב-2021 שמשי-זהב אנס, תקף ואיים עליהם.
+  - ציטוט: „More than a dozen people came forward in 2021 claiming Meshi-Zahav raped, assaulted, and threatened them.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 50 · confirmed
+- **cm89** לפי ynet, שליחות מתנדבי זק"א מתומצתת במשפט: להציל את מי שניתן להציל ולכבד את מי שנשאר רק לכבד.
+  - ציטוט: „להציל את מי שניתן להציל ולכבד את מי שנשאר כבר רק לכבד“
+  - [ynet](https://www.ynet.co.il/activism/article/r1pV34Tgv) · שורה 106 · confirmed
+- **cm85** לפי הפורוורד, זק"א הוקם ב-1995 על ידי משי-זהב, שעד שנים ספורות קודם לכן היה הפנים הציבוריות של העדה החרדית.
+  - ציטוט: „ZAKA was established in 1995 by Meshi-Zahav, who until a few years prior was known as the public face of the Eida Haredit, one of the most hard-line and extremist Haredi groups.“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 11 · confirmed
+- **cm105** לפי הפורוורד, משי-זהב אמר שדיאלוג בלי מעשה בפועל אין לו עתיד.
+  - ציטוט: „Every dialogue without actual action doesn’t have a future“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 8 · confirmed
+- **cm107** לפי ynet, זק"א הקימה יחידת מתנדבים חדשה, 'המתנדבים בעם', שבה יוכל להתנדב לראשונה כל אזרח ללא הבדל דת, גזע ומין.
+  - ציטוט: „ארגון זק"א (זיהוי קורבנות אסון) החליט להרחיב את שורותיו ולראשונה יתאפשר לכל אזרח ואזרחית ללא הבדל דת גזע ומין, אפשרות להתנדב בארגון“
+  - [ynet](https://www.ynet.co.il/activism/article/r1pV34Tgv) · שורה 88 · confirmed
+- **cm109** לפי eJewishPhilanthropy, ב-2009 לאחר ההתקפה על בית חב"ד במומבאי הבינו מתנדבי זק"א שעליהם להקים צוותים ברחבי העולם, זמינים מהר יותר מהצוות הישראלי.
+  - ציטוט: „in 2009, after 10 Pakistani men attacked the Chabad House in Mumbai, India, ZAKA volunteers realized they needed to have teams around the world, ready and available faster than the Israeli team.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 24 · confirmed
+- **cm114** לפי ג'רוזלם פוסט, ביוני 2019 גילו מתנדבי זק"א את שרידי שמעון ריים, ובספטמבר אושר זיהוי שרידי אברהם מצליח, שניהם ישראלים שנהרגו בהתרסקות.
+  - ציטוט: „In June, ZAKA volunteers discovered the remains of Reem, and in September, six months after the crash, they confirmed that the remains of Matzliah had been identified.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 57 · confirmed
+- **cm140** לפי Ynetnews, יותר מעשרה מתנדבים דיווחו שאריזת שקי הנפגעים בוצעה בחיפזון, שקים הוחלפו בלי לשמר פרטים מזהים וראיות נותרו בשטח.
+  - ציטוט: „over ten volunteers involved in the sensitive task reported that the packing of IDF casualty bags was done haphazardly, bags were replaced without preserving identifying details and landmarks“
+  - [Ynetnews, "Out of sync"](https://www.ynetnews.com/magazine/article/b1bd50ult) · שורה 61 · confirmed
+- **cm148** בהצהרה להארץ, שצוטטה באינטרספט, זק"א אמרה שמתנדביה אינם מומחי פתולוגיה ואין להם כלים מקצועיים לקבוע גיל או אופן רצח, מלבד עדות ראייה.
+  - ציטוט: „The volunteers are not pathology experts and do not have the professional tools to identify a murdered person and his age, or declare how he was murdered, except for eyewitness testimony.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 66 · confirmed
+- **cm150** לפי האינטרספט, חקירת הארץ משנת 2022 מצאה שזק"א קיבלה מיליוני דולרים מכספי ציבור בכך שדיווחה על יותר משלוש פעמים מספר המתנדבים שהיו לה.
+  - ציטוט: „According to a 2022 Haaretz investigation, Zaka netted millions of dollars in public funds over the last five years by claiming more than three times the number of volunteers than it had“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 48 · confirmed
+- **cm83** לפי ynet, בתום פינוי הפצועים מזירת הפיגוע ליד טלז סטון ירדו אל הוואדי עשרות מתנדבים וטיפלו בהרוגים, בכתמי הדם ובממצאים החייבים בקבורה.
+  - ציטוט: „כשתמה מלאכת פינוי הפצועים הרבים ממקום האירוע, סמוך לישוב טלז סטון, ירדו אל הוואדי עשרות מתנדבים שהחלו לטפל בהרוגים, בכתמי הדם ובממצאים החייבים בקבורה.“
+  - [ynet](https://www.ynet.co.il/activism/article/r1pV34Tgv) · שורה 103 · confirmed
+- **cm94** לפי אתר הארגון, זק"א מוכרת על ידי משרד הביטחון כ"ארגון סיוע בעתות חירום" ומתאמנת עם פיקוד העורף.
+  - ציטוט: „Recognized by the Defense Ministry as an ‘aid organization in times of emergency’, we train with the IDF Home Front Command and we work together when the home front becomes the front line.“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 11 · confirmed
+- **cm137** תורג'מן סיפר שפסק רבני התיר להם להמשיך לעבוד בסופי שבוע ולחלל שבת, מה שהיה קשה לו כיהודי חרדי.
+  - ציטוט: „There was a rabbinical ruling allowing us to continue working on weekends and violate Shabbat, which, as a Haredi Jew, was very hard for me.“
+  - [Ynetnews, מתנדב זק"א](https://www.ynetnews.com/magazine/article/rkkz1ubkye) · שורה 56 · confirmed
+- **cm87** לפי ג'רוזלם פוסט (2019), משי-זהב הקים עמותה רשמית שהממשלה הכירה בה ב-1995, והיא נחשבת כיום בעלת ברית קרובה של משטרת ישראל.
+  - ציטוט: „A few years later, Yehuda Meshi-Zahav set up a formal nonprofit organization that he still heads, which was recognized by the government in 1995 and is now a close ally of the Israel Police.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 48 · confirmed
+- **cm103** לפי הפורוורד, מתנדב מכפר קאסם מסר שכשהתנדב לראשונה עם חרדים יש מי שחשבו שזה מוזר, אך כעת זה מקובל לגמרי.
+  - ציטוט: „some people thought it was strange, but now it’s totally accepted.“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 17 · confirmed
+- **cm151** לפי האינטרספט, בשנות ה-80 הוביל משי-זהב תנועה חרדית קיצונית בשם קשת שהתנגדה לחפירות ארכיאולוגיות ולנתיחות כחילול דת.
+  - ציטוט: „In the 1980s, Meshi-Zahav led an extremist ultra-Orthodox movement called Keshet, which protested archaeological digs and autopsies as religious desecration.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 63 · confirmed
+- **cm97** לפי ynet, בשנים האחרונות מתנדבי זק"א נתקלים בקשישים רבים שנמצאים מתים בדירתם ימים לאחר מותם.
+  - ציטוט: „בשנים האחרונות נתקלים מתנדבי זק"א בקשישים רבים שנמצאים מתים בדירתם ימים לאחר שהלכו לעולמם.“
+  - [ynet](https://www.ynet.co.il/activism/article/r1pV34Tgv) · שורה 92 · confirmed
+- **cm104** לפי הפורוורד, זק"א כינסה כשני תריסר מנהיגים דתיים, ובהם הרב הראשי, ראש העדה הדרוזית ויושב ראש איגוד אימאמים, לחתימה על הצהרה הומניטרית משותפת.
+  - ציטוט: „ZAKA has assembled two dozen of Israel’s most respected religious leaders — from Chief Rabbi Yona Metzger to Muafak Tarif, head of Israel’s Druze community, and Mohamad Kiwan, who leads an association of imams in Israel“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 6 · confirmed
+- **cm139** לפי JNS, זק"א נמנעת בדרך כלל מצילום הנפטרים מתוך כבוד לפרטיותם, אך גרינימן קיבל מהמפקדים הוראה לצלם כראיה לאחר יומיים בשטח.
+  - ציטוט: „While ZAKA generally refrains from photographing the deceased out of respect for their privacy, Greiniman was told by his commanders after two days in the field to take pictures as evidence of the horror.“
+  - [JNS](https://www.jns.org/nothing-prepares-you-for-it/) · שורה 42 · confirmed
+- **cm90** לפי Times of Israel, מתנדבי זק"א נמצאים לרוב בזירות פיגועים ותאונות דרכים קטלניות ואוספים שרידי גוף ודם לקבורה יהודית לפי ההלכה.
+  - ציטוט: „ZAKA volunteers are often on the scene of terror attacks and deadly road accidents, collecting body parts and blood for Jewish burials according to Jewish law.“
+  - [The Times of Israel: UN committee grants ZAKA consultative status](https://www.timesofisrael.com/un-committee-grants-zaka-consultative-status/) · שורה 19 · confirmed
+- **cm110** לפי JTA (2016), היחידה הבינלאומית של זק"א סייעה ברעידת האדמה בנפאל ובפיגועי פריז ב-2015, בטייפון הייאן בפיליפינים ב-2013 ובצונאמי ורעידת האדמה ביפן ב-2011.
+  - ציטוט: „Its international rescue unit has assisted in the Nepal earthquake and Paris terror attacks, both last year; Typhoon Haiyan in the Philippines in 2013; the tsunami and earthquake in Japan in 2011“
+  - [JTA, 28.1.2016](https://www.jta.org/2016/01/28/israel/un-recognition-of-israeli-ngo-zaka-seen-as-big-win-for-israeli-diplomacy) · שורה 10 · confirmed
+- **cm86** לפי מאמר ב-eJewishPhilanthropy, משי-זהב הבין שבאסון המשטרה חוסמת את הזירה ומאפשרת גישה רק לגורמים "רשמיים", ולכן הצוות שלו עבר מקצוענות.
+  - ציטוט: „quickly realized that when a disaster strikes, police barricade the scene and only allow “official” people access.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 9 · confirmed
+- **cm100** ב-2019, לפי ג'רוזלם פוסט, היו בזק"א 3,500 מתנדבים, רובם חרדים, שעוזרים לצוותי האמבולנס לזהות קורבנות ואוספים שרידים ודם לקבורה.
+  - ציטוט: „ZAKA today has 3,500 volunteers, mostly ultra-Orthodox, who help ambulance crews identify victims of terrorism and road accidents, and where needed, gather body parts and spilled blood for proper burial.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 45 · confirmed
+- **cm154** לפי האינטרספט, משי-זהב ניסה להתאבד זמן קצר אחרי פרסום טענות ההתעללות ומת כעבור שנה.
+  - ציטוט: „Meshi-Zahav attempted suicide shortly after the abuse allegations were reported and died a year later.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 51 · confirmed
+- **cm146** לפי האינטרספט, הארץ חישב שזק"א גייסה לפחות 13.7 מיליון דולר מאז הפיגועים.
+  - ציטוט: „Haaretz calculated that Zaka has raked in at least $13.7 million since the attacks.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 54 · confirmed
+- **cm136** המתנדב אלי תורג'מן סיפר ל-Ynetnews שמתנדבי זק"א היו הראשונים שפתחו את שקי הגופות וראו את ההרס.
+  - ציטוט: „We were the first to open the body bags and witness the devastation.“
+  - [Ynetnews, מתנדב זק"א](https://www.ynetnews.com/magazine/article/rkkz1ubkye) · שורה 52 · confirmed
+- **cm91** לפי אתר הארגון, מתנדבי זק"א תמיד האחרונים לעזוב זירת אירוע קטלני, אחרי שניקו את הדם ושרידי הגוף.
+  - ציטוט: „That is why our volunteers are always the last to leave the scene of a fatal incident, as they clear the area of spilled blood and human remains.“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 10 · confirmed
+- **cm95** מפקד מבצעים בצפון, יחזקאל פרקש, סיפר שבאחת הפעמים נמצאה דירה בה גופת אישה בת 80 רווקה וללא ילדים שנפטרה ונשארה ימים רבים.
+  - ציטוט: „An 80-year-old woman who lived in the apartment, single, without children, was found on the floor of her apartment, lying on the floor in the entry, dead.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 79 · confirmed
+- **cm93** לפי eJewishPhilanthropy, ב-2001, בקריסת אולם ורסאי בירושלים באמצע חתונה, נפלו אל מותם 23 בני אדם ו-380 נפצעו; צוות מתנדבי זק"א מאומן כיום לאירועים כאלה.
+  - ציטוט: „Then, in 2001, when the third floor of the four-story Versailles wedding hall in Talpiot, Jerusalem collapsed during the wedding of Keren and Asaf Dror, 23 people fell to their deaths and another 380 people were injured.“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · שורה 23 · confirmed
+- **cm84** לפי אתר הארגון, משי-זהב היה במשך שלושים שנה חבר בעדה החרדית במאה שערים והשתתף בהפגנות נגד הממסד הציוני.
+  - ציטוט: „For thirty years, as a member of the Eda Haredit sect in Mea Shearim, Meshi-Zahav participated in demonstrations against the Zionist establishment“
+  - [ZAKA, Who is ZAKA?, ללא תאריך](https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/) · שורה 4 · confirmed
+- **cm144** לפי האינטרספט בציטוט הארץ, זק"א לא תיעדה שרידים, הניחה חלקים מגופות שונות באותו שק ולא אספה את כל השרידים מהבתים ומהשטח.
+  - ציטוט: „According to Haaretz, Zaka failed to document remains, put parts from different bodies in the same bag, and did not collect all the remains in homes and the field.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 55 · confirmed
+- **cm147** לפי האינטרספט, הארץ הפריך את סיפורו של יוסי לנדאו על אישה בהיריון בבארי שעוברה הוצא מבטנה.
+  - ציטוט: „Haaretz debunked Landau’s tale of the pregnant woman’s corpse in Kibbutz Be’eri whose fetus was cut out by Hamas attackers.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 65 · confirmed
+- **cm79** בפיגוע באוטובוס 405 נהרגו 16 בני אדם, ביניהם שני קנדים ואמריקאי, ו-27 נפצעו.
+  - ציטוט: „Sixteen people were killed, including two Canadians and an American, and 27 were injured.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 29 · confirmed
+- **cm149** לפי האינטרספט, יועץ מתנדב במערך ההסברה הלאומי בלשכת ראש הממשלה אמר שעדויות מתנדבי זק"א השפיעו באופן מכריע על חשיפת הזוועות לעיתונאים זרים.
+  - ציטוט: „The testimonies of Zaka volunteers, as first responders on the ground, had a decisive impact in exposing the atrocities in the South to the foreign journalists covering the war“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 38 · confirmed
+- **cm102** לפי הפורוורד, בזק"א היו 350 מתנדבים ממיעוטים דתיים לצד 1,150 מתנדבים חרדים ו-350 יהודים לא חרדים.
+  - ציטוט: „ZAKA already has 350 volunteers from Israel’s minority religions, who serve alongside the organization’s 1,150 Haredi volunteers and 350 non-Haredi Jews.“
+  - [Forward](https://forward.com/news/151040/reaching-out-to-save-lives) · שורה 10 · confirmed
+- **cm96** פרקש סיפר שבתום הניקיון בדירה השכנים והמשטרה מחאו לצוות כפיים על המשימה שביצע.
+  - ציטוט: „we went down to the street level, where we saw the police and the neighbors who gave us a round of applause for the holy task we had undertaken.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 95 · confirmed
+- **cm145** לפי האינטרספט, מקורות מארגוני הצלה אחרים ראו מתנדבי זק"א מבצעים שיחות וסרטוני גיוס כספים כשגופות ברקע.
+  - ציטוט: „sources from other rescue groups observed Zaka volunteers make fundraising calls and videos with corpses in the background.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 47 · confirmed
+- **cm112** לפי ג'רוזלם פוסט, בתחילה מנעו הרשויות באתיופיה ממתנדבי זק"א להגיע לזירת ההתרסקות.
+  - ציטוט: „Initially, Ethiopian authorities prevented ZAKA workers from visiting the crash scene.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 55 · confirmed
+- **cm113** לפי ג'רוזלם פוסט, לאחר התערבות ראש הממשלה בנימין נתניהו הצליחה זק"א להגיע לזירה באתיופיה.
+  - ציטוט: „After the intervention of Prime Minister Benjamin Netanyahu, ZAKA finally succeeded.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 56 · confirmed
+- **cm80** לפי ג'רוזלם פוסט, ההלכה היהודית דורשת כבוד מרבי למת, כולל קבורה מהירה וקבורה של כל חלק בגוף.
+  - ציטוט: „Jewish law (Halacha) demands utmost respect for the dead, including a prompt burial, and burial of every part of the body.“
+  - [Jerusalem Post](https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061) · שורה 38 · confirmed
+- **cm142** לפי תגובת זק"א ל-Ynetnews, לא ניתן היה לאסוף ממצאים חקירתיים בזמן אמת, והמרחבים נארזו בשקי זק"א או צה"ל כשלא הוחלף אף שק.
+  - ציטוט: „It was not feasible to collect investigative findings in real time, and the spaces were packed in ZAKA or IDF bags, no bags were changed.“
+  - [Ynetnews, "Out of sync"](https://www.ynetnews.com/magazine/article/b1bd50ult) · שורה 63 · confirmed
+- **cm143** לפי האינטרספט, דו"ח של הארץ מצא שאחרי 7 באוקטובר מפקדים בכירים הרחיקו חיילי צה"ל המתמחים באיסוף גופות ושימור ראיות והביאו במקומם מתנדבי זק"א בלתי מיומנים.
+  - ציטוט: „A blockbuster Haaretz report found after October 7, senior military leaders sidelined Israel Defense Forces soldiers specializing in recovering bodies and preserving evidence and sent in untrained Zaka volunteers instead.“
+  - [The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings)](https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/) · שורה 16 · confirmed
+- **c-aud-20261128-1** תאריך הפיגוע באוטובוס 405, לפי הכתבה ב-eJewishPhilanthropy: 6 ביולי 1989
+  - ציטוט: „It was July 6, 1989 when Egged bus line No. 405“
+  - [eJewishPhilanthropy, Black and White and Rescuing All Over](https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/) · audit 2026-11-28 · confirmed
+
+## מקורות (24)
+
+- **src1** ZAKA, Who is ZAKA?, ללא תאריך · organisation · https://zakaworld.org/zaka-founder-yehuda-meshi-zahav/
+- **src3** eJewishPhilanthropy, Black and White and Rescuing All Over · press · https://ejewishphilanthropy.com/black-and-white-and-rescuing-all-over/
+- **src4** i24NEWS, ZAKA volunteers in Venezuela · press · https://www.i24news.tv/en/news/international/latin-america/artc-venezuela-israel-s-zaka-volunteers-continue-to-search-for-bodies-under-the-rubble
+- **src5** JNS, We came to save lives · press · https://www.jns.org/news/world/we-came-to-save-lives
+- **src6** Jerusalem Post, article 905404 · press · https://www.jpost.com/diaspora/article-905404
+- **src7** בחדרי חרדים, דיווח על משלחת זק"א · press · https://www.bhol.co.il/news/1498885
+- **src8** Jerusalem Post, ZAKA team set to depart for Japan · press · https://www.jpost.com/breaking-news/zaka-team-set-to-depart-for-japan-to-help-in-rescue-efforts/article-211754
+- **src9** Jerusalem Post, Israeli emergency teams to leave for Nepal, 2015 · press · https://www.jpost.com/Breaking-News/Israeli-emergency-teams-to-leave-for-Nepal-399197
+- **src10** Jewish News UK, Israel sends 260-strong emergency response team to Nepal · press · https://www.jewishnews.co.uk/israel-sends-260-strong-emergency-response-team-to-nepals-earthquake-disaster/
+- **src11** Jerusalem Post, ZAKA and IDF leave on rescue mission to Brazil · press · https://www.jpost.com/diaspora/zaka-idf-leave-on-rescue-mission-to-brazil-578793
+- **src12** ynet: יהודה משי זהב · press · https://www.ynet.co.il/news/article/b12sfukq9
+- **src13** Jewish Standard (JTA, מאי 2010): ZAKA expanding Arab units · press · https://jewishstandard.timesofisrael.com/zaka-expanding-arab-units/
+- **src14** JNS: ZAKA head to step down, forfeit Israel Prize following allegations of sexual assault · press · https://www.jns.org/zaka-head-to-step-down-forfeit-israel-prize-following-allegations-of-sexual-assault/
+- **src15** France 24 / AFP: Israel social security data reveals true picture of Oct 7 deaths · press · https://www.france24.com/en/live-news/20231215-israel-social-security-data-reveals-true-picture-of-oct-7-deaths
+- **src16** The Intercept: ZAKA, October 7, Israel, Hamas, New York Times (reporting on Haaretz's findings) · press · https://theintercept.com/2024/02/27/zaka-october-7-israel-hamas-new-york-times/
+- **src17** The Jerusalem Post: ZAKA, over 4,000 trained volunteers · press · https://jpost.com/israel-news/article-882135
+- **src9004** The Times of Israel: UN committee grants ZAKA consultative status · press · https://www.timesofisrael.com/un-committee-grants-zaka-consultative-status/
+- **src9005** Jerusalem Post · press · https://jpost.com/israel-news/zakas-mission-picking-up-the-pieces-609061
+- **src9006** JNS · press · https://www.jns.org/nothing-prepares-you-for-it/
+- **src9007** Ynetnews, "Out of sync" · press · https://www.ynetnews.com/magazine/article/b1bd50ult
+- **src9008** ynet · press · https://www.ynet.co.il/activism/article/r1pV34Tgv
+- **src9009** Ynetnews, מתנדב זק"א · press · https://www.ynetnews.com/magazine/article/rkkz1ubkye
+- **src9010** Forward · press · https://forward.com/news/151040/reaching-out-to-save-lives
+- **src9012** JTA, 28.1.2016 · press · https://www.jta.org/2016/01/28/israel/un-recognition-of-israeli-ngo-zaka-seen-as-big-win-for-israeli-diplomacy
+
+## תמונות (35)
+
+- **m1** שלט "מזוכה – נבדק ונוקה על ידי מתנדבי זק"א" תלוי על קיר בית בקיבוץ בארי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kibbutz_Be%27eri_after_the_massacre%2C_a_house_that_checked_and_cleaned_by_ZAKA_volunteers_%282%29.jpg · Wikimedia Commons · קרדיט: תומר פרסיקו - Tomer Persico · רישיון: CC BY-SA 3.0
+- **m2** חצר בית הרוס בקיבוץ בארי, ועל הקיר סימוני ספריי של בדיקה וניקוי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kibbutz_Be%27eri_after_the_massacre%2C_a_house_that_checked_and_cleaned_by_ZAKA_volunteers_1.jpg · Wikimedia Commons · קרדיט: תומר פרסיקו - Tomer Persico · רישיון: CC BY-SA 3.0
+- **m3** קיר בית בקיבוץ בארי עם כתובת ספריי של סימון בדיקה, בין עציצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kibbutz_Be%27eri_after_the_massacre%2C_a_house_that_checked_and_cleaned_by_ZAKA_volunteers_%281%29.jpg · Wikimedia Commons · קרדיט: תומר פרסיקו - Tomer Persico · רישיון: CC BY-SA 3.0
+- **m4** אנשי זק"א בווסטים זוהרים הולכים בשביל בין בתי הקיבוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kibbutz_Be%27eri_after_the_massacre%2C_Zaka_volunteers_in_the_kibbutz_take_care_of_the_remains_of_murdered_people.jpg · Wikimedia Commons · קרדיט: תומר פרסיקו - Tomer Persico · רישיון: CC BY-SA 3.0
+- **m5** שקים לבנים עם סמל זק"א מונחים ליד מבנים שרופים והרוסים בקיבוץ בארי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kibbutz_Be%27eri_after_the_massacre%2C_White_sacks_with_objects_that_were_collected_by_ZAKA_volunteers_from_the_houses.jpg · Wikimedia Commons · קרדיט: תומר פרסיקו - Tomer Persico · רישיון: CC BY-SA 3.0
+- **m6** איש זק"א בווסט זוהר מדבר אל קבוצת מבקרים ליד לוח זיכרון בסיור בעוטף עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elef_Milim_tour_in_the_Gaza_envelope%2C_6_November_2025_%28Maqaf-Ivri_138%29.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m7** איש זק"א בכיפה ובווסט עם הכיתוב "זק"א" מדבר אל קבוצה בסיור בעוטף עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elef_Milim_tour_in_the_Gaza_envelope%2C_6_November_2025_%28Maqaf-Ivri_136%29.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m8** אנשי זק"א שוכבים על הקרקע בין הריסות בעוטף עזה בזמן אזעקת צבע אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA194%29..JPG · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m9** איש זק"א עם טלפון ביד מסביר לקבוצת מבקרים ליד לוח זיכרון בסיור בעוטף עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elef_Milim_tour_in_the_Gaza_envelope%2C_6_November_2025_%28Maqaf-Ivri_137%29.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m10** מתנדבי זק"א בווסטים זוהרים נושאים אלונקה עטופה בשק לבן בשביל בין צמחים בעוטף עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA817%29..jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m11** קבוצה גדולה של מתנדבי זק"א בווסטים זוהרים ובכפפות מטפלת בשק לבן ליד בית בעוטף עזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA866%29..jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m12** יהודה משי-זהב, מייסד זק"א, זקן לבן וכיפה שחורה, בתמונה מקרוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yehuda_Meshi_Zahav_-_ZAKA_1.jpg · Wikimedia Commons · קרדיט: Ilan Costica · רישיון: CC BY-SA 4.0
+- **m13** יהודה משי-זהב, יו"ר זק"א בעבר, עומד ליד רכב לבן עם סמל הארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%9E%D7%A9%D7%99_%D7%96%D7%94%D7%91_%D7%99%D7%95%22%D7%A8_%D7%96%D7%A7%22%D7%90.jpg · Wikimedia Commons · קרדיט: יהודה משי זהב · רישיון: CC0
+- **m19** אנשי מגן דוד אדום וזק"א מפנים גופה על אלונקה ליד אוטובוס דן שנפגע בפיגוע ברחוב אלנבי בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Allenby_Street_bus_bombing_I.jpg · Wikimedia Commons · קרדיט: רענן כהן - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m20** שוטרים ואנשי זק"א ליד אוטובוס דן הרוס בזירת הפיגוע ברחוב אלנבי בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Allenby_Street_bus_bombing_III.jpg · Wikimedia Commons · קרדיט: רענן כהן - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m21** גברים חרדים בכפפות וכיסויי ראש מחפשים שרידים בין הריסות בזירת פיגוע האוטובוס ברחוב יפו בירושלים, 1996
+  - מקור: https://commons.wikimedia.org/wiki/File:Jaffa_Road_bus_bombings%2C_March_1996_II_Dan_Hadani_Archive.jpg · Wikimedia Commons · קרדיט: Gideon Markowiz · רישיון: CC BY 4.0
+- **m22** בדיקות אנטיגן מהירות לקורונה מונחות על שולחן בתחנת בדיקות המונית בלוד שהפעילה זק"א
+  - מקור: https://commons.wikimedia.org/wiki/File:Mass_COVID-19_antigene_testing_station_in_Lod_1.jpg · Wikimedia Commons · קרדיט: DGtal · רישיון: CC BY-SA 4.0
+- **m23** הרב יצחק לידר מזק"א יושב בסירה מתנפחת עם שבעה ספרי תורה שחולצו מבית הכנסת המוצף בניו אורלינס, 13 בספטמבר 2005
+  - מקור: https://commons.wikimedia.org/wiki/File:Rabbi_Isaac_Leider_of_ZAKA_with_seven_salvaged_Torah_scrolls.jpg · Wikimedia Commons · קרדיט: Jewish Women's Archive · רישיון: CC BY 2.0
+- **m24** אנשי זק"א בחליפות הגנה לבנות אוספים שרידים על הכביש ליד אוטובוס אגד שנפגע בפיגוע בצומת יגור
+  - מקור: https://commons.wikimedia.org/wiki/File:Yagur_Junction_bombing_II.jpg · Wikimedia Commons · קרדיט: צביקה גולן - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m26** אמבולנס זק"א לבן חונה ברחוב, עם הכיתוב "חסד של אמת" ו"מרחב שרון-פתח-תקווה"
+  - מקור: https://commons.wikimedia.org/wiki/File:ZAKA_ambulance.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m27** צולל עם אופנוע-מים תת-ימי בבריכה, תרומת שגרירות בריטניה ליחידת הצוללנים של זק"א, מרץ 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:ZAKA_event_%285568332969%29.jpg · Wikimedia Commons · קרדיט: UK in Israel · רישיון: CC BY 2.0
+- **m29** רכב זק"א משוריין לבן עם המספר 20 חונה ליד בניינים
+  - מקור: https://commons.wikimedia.org/wiki/File:ZakaAmbulance.JPG · Wikimedia Commons · קרדיט: Shuki · רישיון: CC BY 3.0
+- **m30** איש זק"א בכובע וווסט זוהר מביט אל בית הרוס ושרוף בעוטף עזה לאחר מתקפת 7 באוקטובר 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA10%29..JPG · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m31** שני אנשים בכפפות, אחד מהם בווסט זק"א, חותכים קרטון בסכין על בד פרחוני בין הריסות בעוטף עזה, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA100%29..JPG · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m32** איש זק"א בכיפה ובווסט זוהר מדבר אל אישה שמחזיקה טלפון מולו, בעוטף עזה, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA1000%29..jpg · Wikimedia Commons · קרדיט: Matan Tzinamon · רישיון: CC BY-SA 4.0
+- **m33** ארבעה אנשי זק"א בווסטים זוהרים יושבים ליד שולחן עם מיקרופונים ודגלים במסיבת עיתונאים
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA1006%29..jpg · Wikimedia Commons · קרדיט: Matan Tzinamon · רישיון: CC BY-SA 4.0
+- **m35** איש זק"א בכיפה, זקן וווסט זוהר מדבר מול מיקרופונים במסיבת עיתונאים
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA1008%29..jpg · Wikimedia Commons · קרדיט: Matan Tzinamon · רישיון: CC BY-SA 4.0
+- **m901** שלושה מתנדבי זק"א עם מסכות וכפפות כורעים על רצפת סלון ומנקים אותה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA912%29..jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m902** אמבולנס של זק"א ואופנוע ליד רכב שרוף בצד כביש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA863%29..jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m903** מתנדב זק"א בווסט זוהר אוסף שרידים על הכביש ליד אוטובוס אגד פגוע, סמוך לצומת יגור
+  - מקור: https://commons.wikimedia.org/wiki/File:Yagur_Junction_bombing_III.jpg · Wikimedia Commons · קרדיט: צביקה גולן - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m904** מתנדבי זק"א בווסטים צהובים בתוך קהל עם דגלי ישראל בערב חוסן בכפר חב"ד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA634%29.jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m905** אנשים עם דגלי ישראל ובלונים ליד שלט של זק"א בערב חוסן בכפר חב"ד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Disaster_Victim_Identification_after_2023_Hamas_attack_on_Israel_%28ZAKA536%29.jpg · Wikimedia Commons · קרדיט: Spokesperson unit of ZAKA photographer · רישיון: CC BY-SA 4.0
+- **m906** מתנדבת זק"א בווסט זוהר יושבת ליד שולחן בפגישה בפרלמנט הלטבי, מאי 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:%C4%80rlietu_komisijas_tik%C5%A1an%C4%81s_ar_%22Ham%C4%81s%22_sag%C5%ABst%C4%ABto_civiliedz%C4%ABvot%C4%81ju_radiniekiem_un_p%C4%81rst%C4%81vjiem_11.jpg · Wikimedia Commons · קרדיט: Saeima · רישיון: CC BY-SA 2.0
+- **m907** גברים בווסט זוהר של זק"א ובלי ווסט מדברים ליד דגלי ישראל ובריטניה, רמת גן, 25 במרץ 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:ZAKA_event_%285568333095%29.jpg · Wikimedia Commons · קרדיט: UK in Israel · רישיון: CC BY 2.0
+- **m915** מתנדבת זק"א בווסט זוהר עם מזוודה בפגישה בפרלמנט הלטבי, מאי 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:%C4%80rlietu_komisijas_tik%C5%A1an%C4%81s_ar_%22Ham%C4%81s%22_sag%C5%ABst%C4%ABto_civiliedz%C4%ABvot%C4%81ju_radiniekiem_un_p%C4%81rst%C4%81vjiem_17.jpg · Wikimedia Commons · קרדיט: Saeima · רישיון: CC BY-SA 2.0
+
+## סרטונים (10)
+
+- **m14** סרט של הארגון על עצמו: מתנדבי זק"א במשימה בברזיל, לצד צה"ל ובמסגרת המשלחת הישראלית הרשמית. · https://www.youtube.com/watch?v=H7DxfGRlJgY · ארגון זקא
+- **m15** סרט של זק"א על משלחת היחידה הבינלאומית שפרוסה באזור רעידות האדמה בוונצואלה. · https://www.youtube.com/watch?v=I93YWvW0J2s · ZAKA Search and Rescue
+- **m16** סרט של הארגון על עצמו: צוות זק"א בראשות מתי גולדשטיין באתר התרסקות מטוס ג'רמניוינגס. · https://www.youtube.com/watch?v=bXZttPZc8LQ · ארגון זקא
+- **m17** סרט של זק"א על מתנדבים במשלחת ישראלית משותפת בנפאל, שיוצאים בג'יפים לכפרים מרוחקים ביום השלישי לפעילות. · https://www.youtube.com/watch?v=VLtDxmnqFBw · ZAKAUK
+- **m18** ראיון באולפן ILTV עם מתי גולדשטיין, ראש הכוח הבינלאומי של זק"א, על פעילות הארגון. · https://www.youtube.com/watch?v=LyF5F7tkzdU · ILTV Israel News
+- **m900** סרט תדמית של הארגון על עצמו. · https://www.youtube.com/watch?v=NzefoO-JJ4Q · ארגון זקא
+- **m911** כתבה של כאן חדשות על מתנדבי זק"א שהגיעו ראשונים לזירות בעוטף ב-7 באוקטובר ומתמודדים עד היום עם הטראומה. · https://www.youtube.com/watch?v=Olok7Zl_x9Q · כאן | חדשות - תאגיד השידור הישראלי
+- **m912** עדות של אהרן מילר, מתנדב זק"א, שטיפל בגופות הנרצחים באופקים בלילה שאחרי שמחת תורה. · https://www.youtube.com/watch?v=RkOnkI3-un8 · עדות 710
+- **m913** עדות של הרב אביעד רוזנברג, מתנדב זק"א, על העבודה בעוטף מתוך שמירה על כבוד המת. · https://www.youtube.com/watch?v=NABBIYdage4 · עדות 710
+- **m914** כתבה של כאן חדשות על מתנדבי זק"א שממשיכים לאסוף ממצאים בדרום כ-117 ימים אחרי 7 באוקטובר. · https://www.youtube.com/watch?v=TqHZb7YdqsA · כאן | חדשות - תאגיד השידור הישראלי
+
+## מחלוקות (2)
+
+- כמה מתנדבים יש לזק"א?
+  - יו"ר הארגון: יותר מ-3,000 מתנדבים בישראל ‹c8›
+  - הכתבה ב-eJewishPhilanthropy: יותר מ-3,500 מתנדבים בישראל ‹c9›
+  - הארגון עצמו טוען: למעלה מ-4,000 מתנדבים. ‹c88›
+- כמה בני אדם נהרגו ברעידות האדמה בוונצואלה?
+  - נתונים רשמיים של ונצואלה, לפי JNS: 3,535 הרוגים, 16,470 פצועים ויותר מ-17,000 בלי קורת גג ‹c18›
+  - כותרת של i24NEWS, אחרי 7 ימים: כמעט 2,000 הרוגים מאושרים ועשרות אלפים נעדרים ‹c19›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: המקורות חלוקים על שנת הייסוד (1989 אחרי פיגוע קו 405, או 1995) ועל זהות המייסד.
+- מחלוקת שנרשמה במחקר: מייסד זק"א יהודה מי זהב התפטר ב-2021 בעקבות האשמות בהתעללות מינית, ומת ב-2022.
+- מחלוקת שנרשמה במחקר: חלק מהדיווחים על משלחות מגיעים מזק"א עצמו או מעיתונות סיקור-ידידותית. את התאריכים והיקף התוצאות בכל משלחת יש לאמת.
+- מחלוקת שנרשמה במחקר: הדוחות על האיטי, נפאל וטורקיה נשענים על תקצירי חיפוש בלבד ולא על קריאת המאמרים; יש לוודא לכל משלחת מה בוצע בפועל.

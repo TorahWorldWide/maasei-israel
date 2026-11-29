@@ -1,0 +1,302 @@
+# דף מידע: פרדיננד כהן, בוטנאי יהודי מברסלאו, סידר את החיידקים לפי צורתם ב-1872
+
+`ferdinand-cohn-bacteria-classification` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c1** פרדיננד יוליוס כהן (1828–1898) מוכר כאחד ממייסדי הבקטריולוגיה המודרנית.
+  - ציטוט: „Ferdinand Julius Cohn (1828-1898) is recognized as one of the founders of modern bacteriology.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 6 · confirmed
+- **c16** לפי האנציקלופדיה, כהן, בוטנאי גרמני, בנה בשנות ה-70 של המאה ה-19 את מערכת הסיווג הראשונה לחיידקים.
+  - ציטוט: „This talent led him, in the 1870s, to construct the first classification system for bacteria.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 7 · confirmed
+- **c18** לפי אנציקלופדיה אוניברסליס, כהן היה הבכור משלושה בנים של סוחר יהודי.
+  - ציטוט: „C'était le premier des trois fils d'un marchand juif“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 2 · confirmed
+- **c19** הוריו של כהן חיו בגטו היהודי של ברסלאו באמצעים דלים, עד שהקימו עסק למכירת שמן לפתית לנרות.
+  - ציטוט: „His parents lived in Breslau's Jewish ghetto with few financial means until they set up a business selling rapeseed oil for lamps.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 8 · confirmed
+- **c50** כהן סירב להמיר את דתו, גם כשהדבר היה יכול לקדם את הקריירה שלו ולהקל על קבלתו בקהילה המדעית.
+  - ציטוט: „he did so while refusing to convert, even if doing so would have advanced his career and eased his acceptance in the broader scientific community.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 29 · confirmed
+- **c51** כהן נשאר יהודי רשמית לאורך כל חייו.
+  - ציטוט: „Cohn, by contrast, remained formally Jewish throughout his life.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 20 · confirmed
+- **c2** כהן המציא מערכת חדשה לסיווג חיידקים, שנתנה למיקרוביולוגים נומנקלטורה סטנדרטית יותר לעבודה.
+  - ציטוט: „he invented a new system for classifying bacteria, which provided microbiologists with a more standardized nomenclature with which to work.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 6 · confirmed
+- **c3** כהן פרסם את מערכת הסיווג שלו ב-1872.
+  - ציטוט: „Cohn made his classification system public in 1872. For him, bacteria were“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 13 · confirmed
+- **c5** בשנות ה-70 של המאה ה-19 טכנולוגיית המיקרוסקופ ושיטות הצביעה היו עדיין לא מפותחות, ולכן כהן נאלץ לבנות את מערכתו על תכונות מורפולוגיות.
+  - ציטוט: „This forced Cohn to build his system around morphological traits.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 14 · confirmed
+- **c41** כהן אחראי לפרסום עבודתו החשובה של קוך על מחזור החיים של חיידק האנתרקס.
+  - ציטוט: „he was also responsible for the publication of Koch's important work on the life cycle of the anthrax bacillus.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 7 · confirmed
+- **c49** רוברט קוך הודה בפומבי שהושפע מכהן.
+  - ציטוט: „and Robert Koch publicly acknowledged that he was influenced by Cohn.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 28 · confirmed
+- **c15** לפי האנציקלופדיה, "תור הזהב של הבקטריולוגיה" בשנות ה-80 נבנה בחלקו על גילויי כהן במחזורי החיים של חיידקים ועל מערכת הסיווג שבנה.
+  - ציטוט: „This era of great productivity was built, in part, upon the foundations of Cohn's numerous discoveries in bacterial life cycles and the classification system he constructed for them.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 21 · confirmed
+- **c26** לפי האנציקלופדיה היהודית, כהן נולד בברסלאו ב-24 בינואר 1828 ונפטר שם ב-25 ביוני 1898.
+  - ציטוט: „German botanist and zoologist; born in Breslau Jan. 24, 1828; died there June 25, 1898; eldest son of Isaac Cohn, an oil manufacturer“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 3 · confirmed
+- **c70** לפי אנציקלופדיה אוניברסליס, כהן, נטורליסט ובוטנאי גרמני, נולד ב-24 בינואר 1828 בגטו של ברסלאו שבשלזיה הפרוסית.
+  - ציטוט: „est né le 24 janvier 1828, dans le ghetto de Breslau (actuellement Wrocław, en Pologne), en Silésie alors prussienne.“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 2 · confirmed
+- **c24** ב-1866 שכנע כהן את האוניברסיטה שלו להקים מכון לפיזיולוגיה של הצמחים, וניהל אותו.
+  - ציטוט: „In 1866 Cohn convinced his university to organize an institute of plant physiology, which he directed.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 14 · confirmed
+- **c62** לפי אנציקלופדיה אוניברסליס, כהן ייסד ב-1866 את המכון לפיזיולוגיה של הצמחים בברסלאו, שהיה המכון הראשון מסוגו בעולם, וניהל אותו מ-1872.
+  - ציטוט: „Il avait fondé en 1866 l'Institut de physiologie végétale de Breslau, dont il fut directeur à partir de 1872 : c'était le premier institut de ce type dans le monde.“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 4 · confirmed
+- **c36** כהן ייסד את כתב העת Beiträge zur Biologie der Pflanzen וערך אותו מ-1875 עד מותו.
+  - ציטוט: „Cohn was also the founder and (from 1875 to his death) the editor of the“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 7 · confirmed
+- **c31** לרגל יום הולדתו השבעים הוענק לכהן אזרחות כבוד של העיר ברסלאו.
+  - ציטוט: „On the occasion of his seventieth birthday he was presented with the honorary freedom of the city of Breslau.“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 5 · confirmed
+- **c17** כהן היה הבכור מארבעה בנים שנולדו לאייזק ולאמליה (לבית ניסן) כהן בברסלאו שבשלזיה התחתית.
+  - ציטוט: „Cohn was the first of four sons born to Isaac and Amalie (Nissen) Cohn in Breslau, Lower Silesia (now Wroclaw, Poland).“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 8 · confirmed
+- **c20** כהן היה ילד מוכשר שלמד לקרוא בגיל שנתיים והחל ללמוד היסטוריה של הטבע בגיל ארבע.
+  - ציטוט: „Cohn was a precocious child who learned to read by the age of two and began to study natural history at the age of four.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 9 · confirmed
+- **c21** בגיל עשר החלה אצל כהן לקות שמיעה, והחירשות החלקית ליוותה אותו כל חייו.
+  - ציטוט: „He advanced steadily until the age of 10, when a hearing deficiency arose.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 9 · confirmed
+- **c42** לפי Jewish Press, ב-1842, בגיל 14, התקבל כהן לאוניברסיטת ברסלאו כאחד הסטודנטים הצעירים ביותר אי פעם.
+  - ציטוט: „In 1842, at the young age of fourteen, Cohn matriculated at the University of Breslau, one of the youngest students ever to do so.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 14 · confirmed
+- **c43** לפי המילון הביוגרפי הגרמני הכללי (ADB), כהן החל ללמוד באוניברסיטה בגיל 16 בלבד.
+  - ציטוט: „bezog C., erst 16 Jahre alt, die dortige Universität“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 170 · confirmed
+- **c22** אף שכהן גדל בתקופה של הקלה חלקית בהגבלות על יהודים, נמנע ממנו לגשת לבחינת התואר באוניברסיטת ברסלאו.
+  - ציטוט: „Although Cohn grew up in a period of partial liberation of earlier restrictions on Jews, he was nevertheless barred from the degree examination at Breslau.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 11 · confirmed
+- **c44** לאחר שהממשלה דחתה את בקשתו להסרת ההגבלה על יהודים, עבר כהן לאוניברסיטת ברלין.
+  - ציטוט: „After his petition for removal of the restriction was denied by the government, he went to the University of Berlin“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 14 · confirmed
+- **c52** לפי ה-ADB, כיוון שלא הותר אז ליהודים ללמוד לקראת דוקטורט בברסלאו, עבר כהן ב-1846 לברלין.
+  - ציטוט: „Da es jüdischen Studirenden in jener Zeit hier nicht gestattet war zu promoviren, so siedelte C. 1846 nach Berlin über.“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 170 · confirmed
+- **c23** ב-13 בנובמבר 1847, בגיל 19, סיים כהן את לימודיו באוניברסיטת ברלין בדוקטורט בבוטניקה.
+  - ציטוט: „On November 13, 1847, at age 19, Cohn graduated from the University of Berlin with a doctorate in botany.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 11 · confirmed
+- **c28** מפני שהיה יהודי, חלפה שנה עד שכהן הורשה להישבע ולהוראה לאחר שהתקבל כמרצה מן המניין ב-1850.
+  - ציטוט: „but, being a Jew, a year elapsed before he was allowed to take the oath and to teach.“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 4 · confirmed
+- **c7** לפי האנציקלופדיה, בחיבורו מ-1853 על התפתחות האצות והפטריות המיקרוסקופיות הציב כהן את החיידקים בממלכת הצמחים ולא בממלכת החי, בניגוד לחוקרים קודמים.
+  - ציטוט: „in which, opposing previous investigators, he placed bacteria in the plant rather than animal kingdom.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 11 · confirmed
+- **c8** לפי האנציקלופדיה היהודית, החיבור של כהן על התפתחות האצות והפטריות המיקרוסקופיות הופיע בבון ב-1854.
+  - ציטוט: „Untersuchungen über die Entwicklungsgeschichte der Mikroskopischen Algen und Pilze“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 7 · confirmed
+- **c39** לפי Jewish Press, כהן היה המדען הראשון שהאמין שיש לסווג חיידקים כצמחים.
+  - ציטוט: „He was the first scientist to believe that bacteria should be classified as plants“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 7 · confirmed
+- **c53** לפי ה-ADB, כהן הוכיח תחילה שהחיידקים הם יצורים צמחיים.
+  - ציטוט: „führte C. zunächst den Nachweis, daß die Bakterien pflanzliche Gebilde sind“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c63** לפי אנציקלופדיה אוניברסליס, בסביבות 1868 החל כהן לחקור חיידקים, בעוד בני דורו, ובהם פסטר, הסתפקו בנומנקלטורה שרירותית ולא מדויקת.
+  - ציטוט: „Vers 1868, il commença à étudier les bactéries. Alors que ses contemporains (Louis Pasteur, entre autres) se contentaient d'une apparence de nomenclature“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 5 · confirmed
+- **c9** כהן ביקר את לואי פסטר על כך שהשתמש בשמות רבים שונים לאותם מיקרואורגניזמים.
+  - ציטוט: „He, for example, criticized the French chemist Louis Pasteur (1822-1896) for using several names“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 12 · confirmed
+- **c73** כהן תמך בגישה שמיני החיידקים קבועים, וטען בשנות ה-60 וה-70 של המאה ה-19 לבהירות בשימוש בנומנקלטורה.
+  - ציטוט: „Cohn supported the second group, and argued during the 1860s and 1870s for clarity in the usage of nomenclature.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 12 · confirmed
+- **c48** לפי האנציקלופדיה, ב-1859 קודם כהן לפרופסור חריג לבוטניקה, וב-1867 נישא לפאולינה רייכנבאך.
+  - ציטוט: „In 1859 Cohn was promoted to extraordinary professor of botany. He married Pauline Reichenbach in 1867.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 13 · confirmed
+- **c69** לפי אנציקלופדיה אוניברסליס, כהן הפך לפרופסור מן המניין ב-1871, לאחר שהיה פרופסור חריג ב-1859.
+  - ציטוט: „où il devint professeur extraordinaire en 1859, et finalement professeur titulaire (ordinaire), occupant la chaire de botanique, en 1871.“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 3 · confirmed
+- **c29** לפי האנציקלופדיה היהודית, ב-1872 הפך כהן לפרופסור מן המניין ומילא את הקתדרה שהתפנתה במות מורו גפרט.
+  - ציטוט: „In 1872 he became professor, and was called to fill the chair vacant through the death of his old teacher, friend, and collaborator, Goeppert.“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 4 · confirmed
+- **c60** המכון הפיזיולוגי שייסד כהן ב-1866 שוכן תחילה בדוחק, ובשנת 1888 מצא בניין חדש ומכובד.
+  - ציטוט: „In dem von ihm 1866 begründeten physiologischen Institut, das, zuerst nur höchst dürftig untergebracht, 1888 in einem stattlichen Neubau des botanischen Museums eine würdige Stätte fand“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 170 · confirmed
+- **c30** ב-1888, עם פתיחת המכון הבוטני שנבנה בעיקר בזכות מאמציו, קיבל כהן את התואר "גהיימר רגירונגסראט".
+  - ציטוט: „In 1888, upon the opening of the Botanical Institute, which was built mainly through his untiring endeavors, he received the title of“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 5 · confirmed
+- **c61** לפי רשימת גריזון-מורטון, ב-1872 פרסם כהן את "Untersuchungen über Bacterien", סיווג מורפולוגי של חיידקים, וייסד את ה-Beiträge.
+  - ציטוט: „Untersuchungen über Bacterien. Cohn’s morphological classification of bacteria. He founded the Beiträge.“
+  - [historyofmedicine.com, Garrison-Morton entry on Ferdinand Julius Cohn](https://historyofmedicine.com/author/d/ferdinand-julius-cohn) · שורה 8 · confirmed
+- **c40** לפי Jewish Press, כהן סיווג חיידקים לארבע קבוצות לפי צורה (כדוריים, מקלונים קצרים, חוטים וספירלות), סדר שעדיין בשימוש.
+  - ציטוט: „to classify bacteria into four groups based on shape (sphericals, short rods, threads, and spirals), an ordering that is still in use today“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 7 · confirmed
+- **c4** לפי האנציקלופדיה, כהן חילק את החיידקים לארבעה "שבטים"; הראשון, העגול, כלל את הסוג Micrococcus, והשני, בצורת מקלון, כלל את הסוג Bacterium.
+  - ציטוט: „The first tribe, Sphaerobacteria, were round and contained the genus Micrococcus; the second, Microbacteria, were rod-shaped and contained the genus Bacterium;“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 13 · confirmed
+- **c65** לפי אנציקלופדיה אוניברסליס, כהן הבחין בשישה סוגים של חיידקים, שחולקו למינים.
+  - ציטוט: „c'est-à-dire en genres (il en distinguait six), eux-mêmes subdivisés en espèces.“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 5 · confirmed
+- **c25** מחקריו ופרסומיו של כהן, ובמיוחד הצעתו שאפשר לסדר חיידקים בסוגים ובמינים, סייעו להקים את חקר הבקטריולוגיה.
+  - ציטוט: „Cohn's research and publications, particularly his proposal that bacteria can be arranged in genera and species, helped to found the study of bacteriology.“
+  - [Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography)](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn) · שורה 14 · confirmed
+- **c55** לפי ה-ADB משנת 1903, מערכת החיידקים של כהן, שנבנתה על פי מאפיינים מורפולוגיים, עדיין תקפה.
+  - ציטוט: „Cohn's nach morphologischen Gesichtspunkten aufgestelltes System der Bakterien ist noch heute gültig“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c6** כהן לא היה הראשון שפיתח מערכת סיווג למיקרואורגניזמים הכוללת חיידקים: אוטו פרידריך מילר עשה זאת בסוף המאה ה-18, וכריסטיאן ארנברג, שהיה מאוחר יותר מורו של כהן, הרחיב את מערכתו.
+  - ציטוט: „Otto Friedrich Müller (1730-1784) did so in the late eighteenth century and Christian Ehrenberg (1795-1876), later Cohn's teacher“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 10 · confirmed
+- **c64** לפי אנציקלופדיה אוניברסליס, כהן סיווג לראשונה גופי חיידקים לפי מורפולוגיה ומיקרו-אנטומיה, בקטגוריות של הסיסטמטיקה של היצורים החיים.
+  - ציטוט: „il utilisa ses observations au microscope pour classer, pour la première fois, selon leur morphologie et leur micro-anatomie“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 5 · confirmed
+- **c71** לפי Jewish Press, ה-Beiträge של כהן, שהחל להתפרסם ב-1870, כלל את הסיווג המהימן הראשון של חיידקים על בסיס מורפולוגי.
+  - ציטוט: „included the first robust classification of bacteria based on morphological criteria, and his most famous discovery, documented in 1876, concerned the bacterium later known as Bacillus subtilis.“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 17 · confirmed
+- **c10** כהן, בהסתמך על עבודתו של רוברטס, היה הראשון שגילה שלחיידקים מסוימים יש מחזור חיים הכולל שלב של נבגים.
+  - ציטוט: „Cohn, drawing on Robert's work, was the first to discover that some bacteria possess a life cycle that includes a spore stage.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 17 · confirmed
+- **c72** כהן זיהה שהחיידק יוצר נבגים עמידים מאוד, מה שהסביר מדוע ניסיונות עיקור בחימום נכשלו לעיתים.
+  - ציטוט: „Cohn recognized that the organism produced highly resistant spores, which explained why attempts at sterilization by heating sometimes failed“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 17 · confirmed
+- **c68** כהן גילה את קיומם של אנדוספורות חיידקיות, ובכך הצדיק את חשיבות טכניקות הסטריליזציה.
+  - ציטוט: „Il a découvert l'existence des endospores bactériennes, justifiant ainsi l'importance des techniques de stérilisation“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 8 · confirmed
+- **c12** מאמרו של כהן מ-1876 על Bacillus subtilis היווה השראה לקו המחקר של טינדל.
+  - ציטוט: „It was Cohn's paper on Bacillus subtilis (1876) that inspired this line of investigation for Tyndall.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 19 · confirmed
+- **c11** טינדל שילב את גילוי כהן ופיתח תהליך של חימום לסירוגין שהרג בהצלחה חיידקים ונבגיהם.
+  - ציטוט: „Tyndall incorporated Cohn's discovery to invent a process of discontinuous heating, which successfully killed bacteria and their spores.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 17 · confirmed
+- **c54** לפי ה-ADB, כהן דחה סופית את האפשרות של יצירה ספונטנית.
+  - ציטוט: „von Nägeli verfochtene Möglichkeit der Urzeugung ist durch C. endgültig abgewiesen worden.“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c13** מאמרו הפופולרי של כהן, בשפה פואטית ובשאלות חוקרות, הציג לציבור הרחב את החיידקים ואת תפקידם החשוב בכל החיים.
+  - ציטוט: „Cohn's article, with its poetic language and its exploring questions, introduced the bacteria and their still unknown, yet crucial role in all life, to a wide public audience.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 20 · confirmed
+- **c14** רוברט קוך ביקר אצל כהן כמה ימים ב-1876 כדי להדגים את טענתו שהחיידק Bacillus anthracis גורם למחלת האנתרקס.
+  - ציטוט: „Koch visited Cohn for several days in 1876, in order to demonstrate his claim that the bacteria Bacillus anthracis was the cause of the disease anthrax.“
+  - [Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology'](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology) · שורה 21 · confirmed
+- **c56** רוברט קוך עבד במעבדה של כהן בברסלאו וגילה שם את חיידק האנתרקס.
+  - ציטוט: „Es ist bekannt, daß Robert Koch, damals noch Kreisphysikus in Wollstein, hier gearbeitet und den Milzbrandbacillus entdeckt hat.“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c66** לפי אנציקלופדיה אוניברסליס, קוך, שהיה אז בלתי מוכר, פרסם ב-Cohn's Beiträge את מאמרו המפורסם על תפקיד Bacillus anthracis במחלת האנתרקס, לאחר שפגש את כהן.
+  - ציטוט: „C'est dans Cohn's Beiträge que Robert Koch, alors inconnu, put faire paraître“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 7 · confirmed
+- **c57** לפי ה-ADB, מכהן והלאה החל עידן חדש בחקר המדעי של החיידקים.
+  - ציטוט: „Von ihm datirt eine neue Aera in der wissenschaftlichen Untersuchung dieser winzigen Organismen.“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c58** לפי ה-ADB, כהן יצר את שיטות המחקר הנכונות לחקר חיידקים.
+  - ציטוט: „Sein Hauptarbeitsgebiet blieben die niederen Organismen, besonders die Bakterien, für welche er die richtigen Untersuchungsmethoden erst geschaffen hat.“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 171 · confirmed
+- **c67** לפי אנציקלופדיה אוניברסליס, כהן הוכר בחייו כגדול הבקטריולוגים של זמנו.
+  - ציטוט: „Cohn fut reconnu, de son vivant, comme le plus grand bactériologiste de son temps.“
+  - [Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)'](https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/) · שורה 8 · confirmed
+- **c32** כהן נבחר לחבר במוסדות ובאגודות מדעיות, ובהן האקדמיה לופולדינה והאקדמיה המלכותית למדעים של ברלין.
+  - ציטוט: „He was elected a member of the following institutions and societies: Leopold Carolinische Akademie, Royal Academy of Sciences of Berlin“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 6 · confirmed
+- **c59** יובל החמישים לדוקטורט של כהן ב-1897 הביא לו הוכחות רבות להערכה מצד עמיתים בארץ ובחו"ל.
+  - ציטוט: „Das fünfzigjährige Doctorjubiläum 1897 brachte dem verdienten Gelehrten vielfache Beweise der Anerkennung der Fachgenossen des In- und Auslandes“
+  - [Deutsche Biographie (NDB), 'Cohn, Ferdinand'](https://www.deutsche-biographie.de/sfz8562.html) · שורה 170 · confirmed
+- **c37** לפי Jewish Press, כהן נחשב לאביה של הבקטריולוגיה המודרנית ולאחד ממייסדיה החשובים ביותר.
+  - ציטוט: „Considered the father of modern bacteriology and among its most significant founders“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 6 · confirmed
+- **c38** לפי Jewish Press, כהן היה פחות מפורסם מפסטר וקוך משום שעסק בסיווג חיידקים ולכן משך פחות תשומת לב ציבורית.
+  - ציטוט: „Although Cohn (1828-1898) was not as famous as Pasteur and Robert Koch because he worked on the classification of bacteria“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 6 · confirmed
+- **c34** לפי האנציקלופדיה היהודית, כהן השאיר אחריו למעלה מ-150 מאמרים, חיבורים וספרים.
+  - ציטוט: „Cohn was a prolific writer; leaving behind him over 150 papers, essays, and books“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 7 · confirmed
+- **c35** לפי מאמר ב-Jewish Press, כהן פרסם כמעט מאתיים דוחות מחקר, מאמרים וספרים במהלך חייו.
+  - ציטוט: „he published nearly two hundred research reports, papers, essays, and books during his lifetime“
+  - [The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn'](https://jewishpress.com/the-judaism-of-ferdinand-cohn/) · שורה 7 · confirmed
+- **c33** כהן נקבר בשורת הכבוד בבית הקברות היהודי של ברסלאו.
+  - ציטוט: „Cohn was buried in the row of honor in the Jewish cemetery of Breslau.“
+  - [Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158)](https://www.jewishencyclopedia.com/articles/4518) · שורה 6 · confirmed
+- **c74** לפי Encyclopedia.com, כהן מת בברסלאו ב-25 ביוני 1898.
+  - ציטוט: „Cohn died in Breslau on June 25, 1898“
+  - [Encyclopedia.com, 'Cohn, Ferdinand Julius'](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn) · שורה 19 · confirmed
+- **c-aud-20261128-1** הוא נבחר לחבר במוסדות ובאגודות מדעיות, ובהם האקדמיה לאופולדינה (ב-1849) והאקדמיה המלכותית למדעים של ברלין.
+  - ציטוט: „Mitglied, Matrikelnummer 1595, 1849-“
+  - [Deutsches Literaturarchiv Marbach, authority record Cohn, Ferdinand (1828-1898)](https://www.dla-marbach.de/en/catalogue/find/opac/id/PE00523693/) · audit 2026-11-28 · confirmed
+
+## מקורות (9)
+
+- **src1** Encyclopedia.com, 'Ferdinand Cohn and the Development of Modern Bacteriology' · reference · https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn-and-development-modern-bacteriology
+- **src2** Encyclopedia.com, 'Ferdinand Julius Cohn' (Dictionary of Scientific Biography) · reference · https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ferdinand-julius-cohn
+- **src3** Encyclopædia Universalis, 'Cohn Ferdinand Julius (1828-1898)' · reference · https://www.universalis.fr/encyclopedie/ferdinand-julius-cohn/
+- **src4** The Jewish Press, Saul Jay Singer, 'The Judaism of Ferdinand Cohn' · press · https://jewishpress.com/the-judaism-of-ferdinand-cohn/
+- **src5** Jewish Encyclopedia, 'Cohn, Ferdinand Julius' (vol. 4, pp. 157–158) · reference · https://www.jewishencyclopedia.com/articles/4518
+- **src6** Deutsche Biographie (NDB), 'Cohn, Ferdinand' · reference · https://www.deutsche-biographie.de/sfz8562.html
+- **src7** historyofmedicine.com, Garrison-Morton entry on Ferdinand Julius Cohn · reference · https://historyofmedicine.com/author/d/ferdinand-julius-cohn
+- **src8** Encyclopedia.com, 'Cohn, Ferdinand Julius' · reference · https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn
+- **src9001** Deutsches Literaturarchiv Marbach, authority record Cohn, Ferdinand (1828-1898) · official · https://www.dla-marbach.de/en/catalogue/find/opac/id/PE00523693/
+
+## תמונות (9)
+
+- **m1** דיוקן שחור-לבן של פרדיננד יוליוס כהן בגילו המבוגר: זקן לבן, משקפיים עגולים ועניבת פפיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ferdinand_Julius_Cohn_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m2** דיוקן של פרדיננד כהן עם חתימתו בכתב יד מתחת לתמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Ferdinand_Julius_Cohn_Wellcome_M0009956.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m3** דיוקן של פרדיננד כהן עם חתימתו, כפי שפורסם בקובץ של מכון להיסטוריה של הרפואה בבולטימור ב-1939.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ferdinand_Julius_Cohn.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+- **m4** עמוד ראשון של מכתב בכתב יד מ-17 באוקטובר 1890, על נייר מכתבים של המכון לפיזיולוגיה של הצמחים באוניברסיטת ברסלאו. לפי התיאור, זהו מכתב מכהן לאהרליך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Letter_from_Ferdinand_Cohn_to_Ehrlich_Wellcome_M0013343.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m5** מצבת קברו של פרדיננד יוליוס כהן (1828–1898) בבית הקברות היהודי הישן בורוצלב, עם אבנים קטנות שהונחו עליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wroclaw_Old_Jewish_Cemetery_2023_P32_Ferdinand_Julius_Cohn_grave.jpg · Wikimedia Commons · קרדיט: Fallaner · רישיון: CC BY-SA 4.0
+- **m6** מצבת קברו של פרדיננד יוליוס כהן בבית הקברות היהודי הישן בברסלאו, בין צמחייה צפופה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Alter_Juedischer_Friedhof_Breslau_-_Grabstein_Ferdinand_Julius_Cohn_-_001.JPG · Wikimedia Commons · קרדיט: Janericloebe · רישיון: Public domain
+- **m7** קברם של פרדיננד כהן ואשתו פאולינה לבית רייכנבאך בבית הקברות היהודי הישן בברסלאו, בסביבה מושלגת בסתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Grab_Ferdinand_Cohn.jpg · Wikimedia Commons · קרדיט: Harvey Kneeslapper · רישיון: CC0
+- **m8** לוח איורים מיקרוסקופיים של חיידקים בצורות שונות: כדוריים, מקלונים, חוטים וספירלות. בתחתיתו חתום "F. Cohn ad nat. del.".
+  - מקור: https://commons.wikimedia.org/wiki/File:Bacteria_from_paper_by_Ferdinand_Cohn._Wellcome_M0010943.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m9** מצבת קברו של פרדיננד יוליוס כהן בבית הקברות היהודי הישן בורוצלב, מוקפת עצים וצמחייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Old_Jewish_Cemetery_of_Wroclaw_%28Poland%29_-_German_Grave51.jpg · Wikimedia Commons · קרדיט: Emmanuel DYAN from Paris, France · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m10** סרטון לימודי על פרדיננד כהן, "אבי הבקטריולוגיה", ועל תרומתו לתחום. · https://www.youtube.com/watch?v=bK2X_YPniR8 · BIOACADEMIA
+- **m11** סרטון בטמילית על ההישגים המדעיים העיקריים של פרדיננד יוליוס כהן. · https://www.youtube.com/watch?v=moxpWol8nPo · Mr Rishikesh
+- **m12** שיעור במראטהית למסיימי שנה א' במיקרוביולוגיה על כהן, "אבי המיקרוביולוגיה המודרנית". · https://www.youtube.com/watch?v=ng-sGQfyr50 · ज्ञानप्रभा - the rise of knowledge
+- **m13** הסבר בהינדית על תרומותיהם של ג'ון טינדל ופרדיננד כהן למיקרוביולוגיה. · https://www.youtube.com/watch?v=h10Zsnav-bk · Let's Explore Microbiology
+- **m14** סרטון לימודי על תפקידו של כהן במהפכה שעברה על המיקרוביולוגיה. · https://www.youtube.com/watch?v=CA7DdqKRXLE · Al Aashram Academey
+
+## מחלוקות (6)
+
+- כמה בנים היו להוריו של כהן?
+  - לפי Science and Its Times, כהן היה הבכור מבין ארבעה בנים שנולדו לאייזק ולאמליה (לבית ניסן) כהן בברסלאו. ‹c17›
+  - לפי אנציקלופדיה אוניברסליס, כהן היה הבכור מבין שלושה בנים ‹c18›
+- באיזה גיל התחיל כהן ללמוד באוניברסיטה?
+  - לפי Jewish Press, הוא התקבל לאוניברסיטת ברסלאו ב-1842, בגיל 14 ‹c42›
+  - לפי ה-ADB, הוא התחיל ללמוד באוניברסיטה בגיל 16 ‹c43›
+- באיזו שנה הופיע החיבור על האצות והפטריות?
+  - לפי האנציקלופדיה, החיבור הוא משנת 1853 ‹c7›
+  - לפי האנציקלופדיה היהודית, החיבור הופיע בבון ב-1854 ‹c8›
+- באיזו שנה הפך כהן לפרופסור מן המניין?
+  - לפי האנציקלופדיה היהודית, ב-1872 ‹c29›
+  - לפי אנציקלופדיה אוניברסליס, ב-1871 ‹c69›
+- האם זו הייתה מערכת הסיווג הראשונה לחיידקים?
+  - לפי Science and Its Times, כהן בנה בשנות ה-70 של המאה ה-19 את מערכת הסיווג הראשונה לחיידקים. ‹c16›
+  - לפי אנציקלופדיה אוניברסליס, כהן היה הראשון שסיווג חיידקים לפי צורתם ומבנם הזעיר, בתוך הקטגוריות של מיון היצורים החיים ‹c64›
+  - לפי מאמר אחר באנציקלופדיה, כהן לא היה הראשון: אוטו פרידריך מילר בנה מערכת שכללה חיידקים בסוף המאה ה-18, וכריסטיאן ארנברג, שהיה לימים מורו של כהן, הרחיב אותה ‹c6›
+- כמה פרסומים השאיר כהן?
+  - לפי האנציקלופדיה היהודית, יותר מ-150 מאמרים, חיבורים וספרים ‹c34›
+  - לפי Jewish Press, כמעט מאתיים דוחות מחקר, מאמרים וספרים ‹c35›
+
+## מה לא נמצא
+
+- ב-1872 פרסם כהן את המאמר הפופולרי "Bacteria: The Smallest of Living Things", שנכתב לקהל הרחב.
+
+## הערות מהדרך
+
+- מחלוקת d10 יושבה (settle 24.11): מתי נפטר כהן? · https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ferdinand-cohn
+- אזהרת מקורות: only 1 official/court/press/book sources
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.zobodat.at/pdf/Beitr-Biologie-Pflanzen_1_2_0127-0224.pdf
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Ferdinand-Cohn
+- המקור לא נפתח בהורדה: https://victorianweb.org/science/biology/bacteriology/cohn.html
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cohn,_Ferdinand_Julius
+- מחלוקת שנרשמה במחקר: לא ברור מתי כהן מונה לפרופסור מן המניין: בריטניקה כותבת 1871, ואנציקלopedia.com ו-DSB כותבים 1872.
+- מחלוקת שנרשמה במחקר: המקורות מנסחים אחרת את קבוצות הצורה: כדוריים, מוטות קצרים, חוטיים ולולייניים, או cocci, bacilli, spirochaetes ו-treponemes.
+- מחלוקת שנרשמה במחקר: המקורות חלוקים בשאלה מי גילה ראשון את הנבגים: בריטניקה מייחסת זאת לכהן, ואילו Encyclopedia.com אומרת שהסתמך על עבודת Robert. צריך לבדוק את זה במקור הראשוני.
+- מחלוקת שנרשמה במחקר: לא ראיתי את הטקסט של מאמר 1872 על הנבגים, כי סריקת ה-OCR גרועה. הטענות על הנבגים מבוססות על מקורות משניים.

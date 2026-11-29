@@ -1,0 +1,331 @@
+# דף מידע: אברהם וולד הסיק שהמטוסים שניזוקו יותר מכול אינם חוזרים; לפי Vintage Aviation News, הצבא החל להגדיל את השריון באזורים הפגיעים
+
+`abraham-wald-survivorship-bias-bombers` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c40** לפי ה-Deutsche Biographie, וולד היה מתמטיקאי וסטטיסטיקאי יהודי שנולד ב-31.10.1902 בקלוז' ומת בהתרסקות מטוס ב-13.12.1950 בטראוונקור שבהודו.
+  - ציטוט: „Mathematiker, Statistiker, * 31.10.1902 Klausenburg (Kolozsvár, Cluj-Napoca, Siebenbürgen), † (Flugzeugabsturz) 13. 12. 1950 Travancore (Kerala, Indien). (jüdisch)“
+  - [Deutsche Biographie, 'Wald, Abraham'](https://www.deutsche-biographie.de/101966598.html) · שורה 81 · confirmed
+- **c35** לפי המילון הביוגרפי למדעים, לאחר שהיטלר כבש את אוסטריה ב-1938 עבר וולד לארצות הברית, מה שהציל אותו ממוות במחנה ריכוז גרמני.
+  - ציטוט: „After Hitler occupied Austria in 1938, Wald moved to the United States, which saved him from death in a German concentration camp“
+  - [Encyclopedia.com, Complete Dictionary of Scientific Biography, 'Wald, Abraham'](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wald-abraham) · שורה 7 · confirmed
+- **c29** לפי MacTutor, לאחר כניסת ארצות הברית למלחמה עבד וולד בקבוצה הסטטיסטית בקולומביה על פרויקטים צבאיים ופיתח שיטה להערכת פגיעוּת של מטוסים.
+  - ציטוט: „he undertook war work after the United States entered World War II, working on military projects with the Statistics Research Group at Columbia.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 67 · confirmed
+- **c9** בגרסה הפופולרית שקסלמן מצטט, וולד אומר שהמטוסים שניזוקו יותר מכול אינם חוזרים ולכן אינם נראים.
+  - ציטוט: „What you are forgetting is that the aircraft that are most damaged don't return. You don't see them.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 9 · confirmed
+- **c66** לפי Vintage Aviation News, הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר של המטוס.
+  - ציטוט: „and began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 16 · confirmed
+- **c20** לפי קסלמן, התזכירים שוולד כתב בסביבות 1943 פורסמו מאוחר יותר ב-1981 על ידי מרכז התיעוד של המרכז לניתוחי ים (CNA).
+  - ציטוט: „these were later published in 1981 by the Document Center of the Center for Naval Analyses (CNA)“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 84 · confirmed
+- **c63** לפי Vintage Aviation News, את הפרויקט להפחתת ההפסדים קיבלה קבוצת סטטיסטיקאים באוניברסיטת קולומביה, ה-SRG.
+  - ציטוט: „That project fell to a group of statisticians at Columbia University called the Statistical Research Group (SRG).“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 1 · confirmed
+- **c59** לפי We Are The Mighty, וולד לא אמר ישירות לשריין את האזורים ההפוכים, אלא פיתח שיטה טכנית מאוד להערכת המקומות שבהם נפגעו מטוסים שלא חזרו.
+  - ציטוט: „He figured out a highly technical way to estimate where downed planes had been hit, and then he used that data to determine how likely a hit to any given area was to down a plane.“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · שורה 12 · confirmed
+- **c70** לפי Vintage Aviation News, עבודתו של וולד שימשה לטובת מטוסים לא רק במלחמת העולם השנייה אלא גם בקוריאה ובווייטנאם.
+  - ציטוט: „it was used to benefit aircraft in not only World War II, but also in Korea and Vietnam“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 20 · confirmed
+- **c41** לפי ה-Deutsche Biographie, וולד קיבל תארים וכהונות מקצועיות: חבר באגודה האקונומטרית (1939), נשיא המכון לסטטיסטיקה מתמטית (1948) וסגן נשיא האגודה הסטטיסטית האמריקאית (1948).
+  - ציטוט: „Mitgl. d. Econometric Soc. (1939); Präs. d. Inst. of Mathematical Statistics (1948); Vizepräs. d. American Statistical Ass. (1948).“
+  - [Deutsche Biographie, 'Wald, Abraham'](https://www.deutsche-biographie.de/101966598.html) · שורה 92 · confirmed
+- **c2** לפי הגרסה הפופולרית שקסלמן מביא, בשנת 1943 סבלו מפציצים אמריקאים קשות מהגנה אווירית גרמנית, והצבא ביקש עצה כיצד לצמצם הפסדים.
+  - ציטוט: „American bombers are suffering badly from German air defense. The military decides it needs some advice on how to cut losses“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 6 · confirmed
+- **c24** לפי MacTutor, וולד נולד למשפחה יהודית בהונגריה, משפחה של אינטלקטואלים שנאלצה להתפרנס ממלאכות הרחוקות מכישוריה בהיותה יהודית.
+  - ציטוט: „was born into a Jewish family in Hungary. It was a family of intellectuals but, being Jewish, they were forced to earn their living in trades well below their abilities.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 15 · confirmed
+- **c7** לפי קסלמן, שפת האם של וולד הייתה הונגרית.
+  - ציטוט: „inhabited in the past largely by Hungarians, and Hungarian was Wald's mother tongue“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 8 · confirmed
+- **c25** לפי MacTutor, וולד לא למד בבית ספר יסודי או תיכון אלא התחנך בבית בידי בני משפחתו.
+  - ציטוט: „Abraham did not attend either primary of secondary school and was educated at home by members of his family.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 15 · confirmed
+- **c44** לפי ה-Deutsche Biographie, וולד סיים את הלימודים בקלוז' ב-1927 (תואר ראשון) ועבר לווינה.
+  - ציטוט: „Nach dem Lizentiat 1927 ging er nach Wien, wo er mit einigen Unterbrechungen an Univ. und TH seine Studien fortsetzte.“
+  - [Deutsche Biographie, 'Wald, Abraham'](https://www.deutsche-biographie.de/101966598.html) · שורה 87 · confirmed
+- **c26** לפי MacTutor, בווינה של שנות ה-30 לא היה מקום לגבר יהודי צעיר לקבל משרה אקדמית, גם אם היה מוכשר.
+  - ציטוט: „was no place for a young Jewish man to obtain an academic position, no matter how talented“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 26 · confirmed
+- **c8** לפי קסלמן, וולד, כיהודי, נשלל ממנו תפקידו האקדמי באוסטריה, ולמזלו הצליח לעבור לארצות הברית.
+  - ציטוט: „As a Jew, he was deprived of his academic position in Austria, and like others in his situation was lucky to be able to move to the United States.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 8 · confirmed
+- **c27** לפי MacTutor, ב-1938 פלשו הכוחות הנאצים לאוסטריה, והתנאים ליהודי כמו וולד היו קשים מאוד ולכל היותר מסוכנים.
+  - ציטוט: „the Nazi forces invaded Austria. For a Jewish person like Wald conditions under the Nazis were at best extremely difficult and at worst very dangerous.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 54 · confirmed
+- **c28** לפי MacTutor, המעבר לארצות הברית כמעט בוודאות הציל את חייו של וולד, שכן כמעט כל משפחתו שנותרה מאחור נספתה באושוויץ.
+  - ציטוט: „The move to the United States almost certainly saved his life for all but one of the nine members of his family left behind died in the gas chambers of the Nazi concentration camp at Auschwitz.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 56 · confirmed
+- **c43** לפי ה-Deutsche Biographie, אחיותיו של וולד ואחיו מרטין, וכן הוריו, נרצחו בשואה, ורק אחיו הרמן שרד.
+  - ציטוט: „Bella (1906–44 / 45), Lehrerin f. Dt. u. Franz., Renée (1909–44 / 45), Klavierlehrerin, alle außer Herman im Holocaust ermordet“
+  - [Deutsche Biographie, 'Wald, Abraham'](https://www.deutsche-biographie.de/101966598.html) · שורה 84 · confirmed
+- **c72** לפי Outlook India, ב-1943 ביצע חיל האוויר המלכותי הבריטי (RAF) תקיפות הפצצה מסיביות בגרמניה בכל לילה.
+  - ציטוט: „It was 1943. The tide of battle had turned. The Royal Air Force was conducting massive bombing raids into Germany every night.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 3 · confirmed
+- **c73** לפי Outlook India, היעדר מטוסי קרב לטווח ארוך גרם למפציצים כבדים לטוס ללא ליווי.
+  - ציטוט: „A lack of long-range fighters meant that heavily loaded bombers were flying unescorted.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 4 · confirmed
+- **c74** לפי Outlook India, מפציצים רבים הופלו באש נ"מ מהקרקע או בידי מטוסי קרב של הלופטוואפה.
+  - ציטוט: „Many bombers were being shot down, either by anti-aircraft ground fire, or by Luftwaffe fighters.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 4 · confirmed
+- **c50** לפי War History Online, עם אובדן מטוסים אמריקאים רבים רצה הצבא להגדיל את שריון המפציצים כדי לשפר את הישרדותם.
+  - ציטוט: „With the war claiming many U.S. aircraft, the military wanted to increase the armor protection of their bombers to increase their survivability“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 13 · confirmed
+- **c3** לפי קסלמן, קבוצת המחקר הסטטיסטי (SRG) הייתה אחת מכמה קבוצות מדענים משתפות פעולה שהוקמו זמן קצר לאחר כניסת אמריקה למלחמה.
+  - ציטוט: „The SRG was one of several collaborating groups of scientists formed soon after America joined the war.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 7 · confirmed
+- **c4** לפי קסלמן, תחילת דרכה של הקבוצה בקיץ 1942 מסופרת היטב בזיכרונותיו של וו. אלן וואליס.
+  - ציטוט: „The story of its beginning, in the summer of 1942, is told well in W. Allen Wallis' autobiographical memoir.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 7 · confirmed
+- **c5** לפי קסלמן, בקבוצה שירתו סטטיסטיקאים בולטים רבים, ובהם הכלכלנים מילטון פרידמן וג'ורג' סטיגלר, שזכו לימים בפרס נובל, והמתמטיקאי אברהם וולד.
+  - ציטוט: „The SRG was staffed by a distinguished lot, including many of the most prominent statisticians of the post-war world“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 7 · confirmed
+- **c49** לפי War History Online, וואליס, מנהל ה-SRG, תיאר אותה כקבוצת הסטטיסטיקאים יוצאת הדופן ביותר שאורגנה אי פעם.
+  - ציטוט: „the most extraordinary group of statisticians ever organized, taking into account both number and quality.“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 9 · confirmed
+- **c51** לפי War History Online, הקבוצה קיבלה משימה לנתח את הנזק שספגו מטוסי בעלות הברית מאש אויב ולהמליץ כיצד להגדיל את סיכויי ההישרדות.
+  - ציטוט: „The group was given the task of analyzing the damage received by Allied aircraft from enemy fire, and recommending the best way to increase their chances of survival.“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 16 · confirmed
+- **c64** לפי Vintage Aviation News, וולד היה, מבחינה טכנית, לא מורשה לעבוד על הפרויקטים שבהם השתתף.
+  - ציטוט: „technically, Wald was unauthorized to work on the projects he had taken part in“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 9 · confirmed
+- **c58** לפי We Are The Mighty, בהתבסס על ג'ורדן אלנברג, מזכירותיו של וולד נאלצו לתלוש מידיו דפים שכתב, כי לא היה לו אישור גישה לקרוא את עבודתו.
+  - ציטוט: „His secretaries had to rip notepaper out of his hands as soon as he finished writing on it“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · שורה 8 · confirmed
+- **c16** לפי קסלמן, וולד קיבל נתונים על מספר המטוסים ששוגרו למשימות, מספר החוזרים ומספר הפגיעות בכל מטוס שחזר.
+  - ציטוט: „he was given the number of planes sent out on missions, the number returning, and the number of hits on each plane that came back.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 28 · confirmed
+- **c52** לפי War History Online, חורי הכדורים במפציצים החוזרים התרכזו בכנפיים ובגוף, כמעט פי שניים מאזורים כמו המנועים.
+  - ציטוט: „these bullet holes were not evenly distributed around the aircraft, but were actually concentrated on the wings and fuselage, almost twice as much as places like the engines.“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 17 · confirmed
+- **c76** לפי Outlook India, שרטוטיו הגסים של וולד הראו שהכנפיים, האף והגוף ספגו הכי הרבה פגיעות.
+  - ציטוט: „His rough sketches showed that wings, nose and fuselage took the most hits.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 12 · confirmed
+- **c18** וואליס כתב, לפי קסלמן, שהצבא נטה להגן על אותם חלקים שבמטוסים החוזרים נראו בהם הכי הרבה פגיעות.
+  - ציטוט: „The military was inclined to provide protection for those parts that on returning planes showed the most hits.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 78 · confirmed
+- **c60** לפי We Are The Mighty, וולד מצא שהצי רצה לשריין את החלקים הפגיעים הכי פחות במטוס.
+  - ציטוט: „He found that the Navy wanted to armor the least vulnerable parts of the plane.“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · שורה 12 · confirmed
+- **c15** לפי קסלמן, ההנחה המפשטת הראשונה של וולד הייתה שמטוסים נפלו בגלל אש אויב.
+  - ציטוט: „His first simplifying assumption is that planes are downed because of enemy fire.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 27 · confirmed
+- **c17** וואליס כתב, לפי קסלמן, שוולד הניח על סמך ראיות טובות שהפגיעות בקרב מתפזרות באופן אחיד על המטוסים.
+  - ציטוט: „Wald assumed, on good evidence, that hits in combat were uniformly distributed over the planes.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 78 · confirmed
+- **c80** לפי Outlook India, וולד הניח שהנזק אקראי, כלומר שתותחני נ"מ וטייסים גרמנים לא כיוונו לאזורים מסוימים.
+  - ציטוט: „One was that he thought the damage was random.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 17 · confirmed
+- **c10** בגרסה הפופולרית שקסלמן מצטט, וולד קבע שיש להוסיף שריון סביב המנועים.
+  - ציטוט: „What you should really do is add armor around the motors!“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 9 · confirmed
+- **c54** לפי War History Online, וולד הסיק שיש לשריין את האזורים שלכאורה ספגו הכי פחות נזק.
+  - ציטוט: „Therefore, as Wald concluded, the armor should be placed on the areas that seemingly received the least damage.“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 23 · confirmed
+- **c77** לפי Outlook India, וולד המליץ לשריין את תא הטייס, המנועים והזנב.
+  - ציטוט: „Therefore, Wald recommended armour be placed to protect the cockpit, engines and tail.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 13 · confirmed
+- **c78** לפי Outlook India, וולד חישב שהסיכוי הגבוה ביותר להשמדת מטוס בפגיעה בודדת הוא פגיעת פגז תותח במנוע, ואחריה פגיעה בתא הטייס.
+  - ציטוט: „Wald specifically calculated that the highest chance of a single hit destroying an aircraft would be a cannon-shell hitting an engine, followed in terms of danger by a hit to the cockpit.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 16 · confirmed
+- **c65** לפי כיתוב באתר Vintage Aviation News, המבוסס באופן חלקי על דוח של וולד מ-1943, מטוס דומה שרד פגיעה בודדת במנוע כ-60% מהמקרים ופגיעה בגוף או במערכת הדלק כ-95%.
+  - ציטוט: „showing that a similar plane survived a single hit to the engine 60% of the time, but a hit to the fuselage or fuel system closer to 95% of the time“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 13 · confirmed
+- **c61** לפי We Are The Mighty, לאחר שהצבא שריין לפי עבודתו של וולד, מטוסים החלו לשרוד יותר פגיעות.
+  - ציטוט: „instead of putting armor on the areas with the most observed hits. And guess what? Planes started surviving more hits.“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · שורה 14 · confirmed
+- **c57** לפי We Are The Mighty, וולד שכנע את הצי שהוא עומד לשריין את החלקים הלא נכונים במטוסיו, וכך הציל מאות צוותי טיסה.
+  - ציטוט: „Wald convinced the Navy that it was about to armor the completely wrong parts of its planes, saving hundreds of flight crews in the process.“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · שורה 5 · confirmed
+- **c47** לפי War History Online, עבודתו של וולד על הטיית שורדים סייעה לשפר את הגנת המפציצים במלחמת העולם השנייה.
+  - ציטוט: „One of his most notable successes was his work on survivorship bias, which helped improve bomber aircraft protection during WWII“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 1 · confirmed
+- **c81** לפי Outlook India, שיטותיו של וולד עדיין עבדו בווייטנאם בשנות ה-60, כשמעצבים גילו שה-F-4 פאנטום כמעט לא חזר אם הזנב ניזוק.
+  - ציטוט: „Wald's methods still worked in Vietnam in the 1960s when aircraft designers noted that the US F-4 Phantom rarely returned if the tail was damaged.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 18 · confirmed
+- **c30** לפי MacTutor, וולד המציא את תחום הניתוח הסדרתי בתגובה לביקוש לשיטות יעילות יותר לבקרת איכות תעשייתית במלחמת העולם השנייה.
+  - ציטוט: „He invented the topic of sequential analysis in response to the demand for more efficient methods of industrial quality control during World War II.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 86 · confirmed
+- **c37** לפי המילון הביוגרפי למדעים, שני תחומי עבודתו החשובים ביותר של וולד, שהוא ייסד, הם הניתוח הסדרתי ותורת פונקציות ההחלטה.
+  - ציטוט: „we shall single out the two most important fields of his work, which he founded and in which his results still dominate: sequential analysis and the theory of decision functions“
+  - [Encyclopedia.com, Complete Dictionary of Scientific Biography, 'Wald, Abraham'](https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wald-abraham) · שורה 9 · confirmed
+- **c42** לפי ה-Deutsche Biographie, בקולומביה הפך וולד ב-1942 לפרופסור עוזר, ב-1944 לפרופסור חבר וב-1945 לפרופסור מן המניין.
+  - ציטוט: „1942 wurde er dort Assistant Professor, 1944 Associate Professor und 1945 Full Professor.“
+  - [Deutsche Biographie, 'Wald, Abraham'](https://www.deutsche-biographie.de/101966598.html) · שורה 87 · confirmed
+- **c32** לפי MacTutor, לאחר שהגר לארצות הברית פגש וולד את לוסיל לאנג ונישא לה.
+  - ציטוט: „After Wald emigrated to the United States he met Lucille Lang and the two were married.“
+  - [MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald](https://mathshistory.st-andrews.ac.uk/Biographies/Wald/) · שורה 113 · confirmed
+- **c68** לפי Vintage Aviation News, אחד משני ילדי וולד הוא רוברט וולד, פיזיקאי מוכר כיום.
+  - ציטוט: „One of the children was Robert Wald, who is today a noted physicist.“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 16 · confirmed
+- **c82** לפי Outlook India, וולד ואשתו מתו בהתרסקות מטוס בנילגירי ב-1950 כאשר נסע כאורח ממשלת הודו שהזמינה אותו להרצות.
+  - ציטוט: „He was travelling as a guest of the Indian government, which had invited him to deliver a series of lectures.“
+  - [Outlook India, 'A World War II Puzzle'](https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404) · שורה 21 · confirmed
+- **c67** לפי Vintage Aviation News, וולד ואשתו נהרגו בהתרסקות מטוס בהרי הנילגירי בדרום הודו ב-13 בדצמבר 1950.
+  - ציטוט: „Wald and his wife were killed in a plane crash near the Rangaswamy Pillar in the northern part of the Nilgiri Mountains in southern India on December 13, 1950.“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 16 · confirmed
+- **c21** לפי קסלמן, וולד מת בתאונת מטוס בהרים בדרום הודו ב-1950 ולא הספיק לכתוב אוטוביוגרפיה.
+  - ציטוט: „he died in an airplane accident in the mountains of southern India in 1950, and had no chance to write his autobiography.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 87 · confirmed
+- **c71** לפי Vintage Aviation News, עבודתו של וולד פורסמה תחילה בסדרת תזכירי SRC והודפסה מחדש על ידי המרכז לניתוחי ים.
+  - ציטוט: „His work was initially published in a series of SRC memoranda and reissued by the Center for Naval Analyses.“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 20 · confirmed
+- **c1** לפי ביל קסלמן (AMS, 2016), יש בסיפור המפורסם גרעין אמת איתן, אך יש מעט מאוד ראיות לחלקיו הטובים ביותר.
+  - ציטוט: „The story might well be true, and there is certainly, as we shall see, a solid germ of truth in it, but there is very little evidence for the best bits.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 16 · confirmed
+- **c11** לפי קסלמן, חומר המקור על מה שוולד אמר על נזקי מטוסים דל במיוחד.
+  - ציטוט: „There is extremely little source material for what Wald had to say about aircraft damage.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 16 · confirmed
+- **c12** לפי קסלמן, על עבודת וולד בנושא נזקי מטוסים קיימים רק שני אזכורים קצרים ועמומים אצל וואליס ואוסף התזכירים שוולד כתב.
+  - ציטוט: „two short and rather vague mentions in Wallis' memoir of work on aircraft vulnerability and (2) the collection of the actual memoranda that Wald wrote on the subject“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 18 · confirmed
+- **c14** לפי קסלמן, בין התזכירים שמונה פריטים, וחמישה מהם עוסקים בהערכת הסתברות ההישרדות של מטוס שכבר נפגע.
+  - ציטוט: „There are eight items among the memoranda. Five of them deal with a single problem, estimating probabilities of an airplane's survival, given that it has already been hit.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 25 · confirmed
+- **c13** לפי קסלמן, בתזכירים של וולד אין דבר על מה שהצבא צריך לעשות כדי לשפר את המצב.
+  - ציטוט: „In particular, Wald says nothing about what the military should do to improve things.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 23 · confirmed
+- **c22** לפי קסלמן, זיכרונות וואליס מתמקדים בעבודת וולד ב-SRG בהמצאת הניתוח הסדרתי (sequential analysis).
+  - ציטוט: „its coverage of Wald's work at the SRG concentrates on the invention of sequential analysis“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 17 · confirmed
+- **c69** לפי Vintage Aviation News, לאחר מותו ביקרו חוקרים רבים את וולד, ובראשם רונלד פישר שתקף אותו כמתמטיקאי חסר ניסיון מדעי ישיר.
+  - ציטוט: „After his death, Wald was widely criticized by several scholars, most notably Sir Ronald A. Fisher, who attacked him for being a mathematician lacking direct scientific experience.“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · שורה 18 · confirmed
+- **c19** לפי פיל דפוי, שקיבל את החומרים מוואליס, הוא פרסם שמונה 'מאמרים' תחת שמו של וולד ביולי 1980.
+  - ציטוט: „With some minimal editing, I published eight 'papers' under Wald's name in July 1980.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · שורה 86 · confirmed
+- **c45** לפי War History Online, וולד סיים לימודי מתמטיקה באוניברסיטת קלוז' ב-1928.
+  - ציטוט: „He graduated in mathematics from King Ferdinand I University in 1928, and graduated from the University of Vienna with a Ph.D. in mathematics in 1931.“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 3 · confirmed
+- **c55** לפי War History Online, אין נתונים על כמה חיים הציל הדבר במלחמה או אחריה.
+  - ציטוט: „Statistics on how many lives this saved during the war or since then are unavailable“
+  - [War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'](https://www.warhistoryonline.com/war-articles/abraham-wald.html) · שורה 25 · confirmed
+- **c-aud-20261128-1** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
+  - ציטוט: „Wald says nothing about what the military should do to improve things“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא
+  - ציטוט: „Military decisions were made by the military.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** לפי קסלמן, וולד, כיהודי, היה בר מזל שהצליח לעבור לארצות הברית, כמו אחרים במצבו.
+  - ציטוט: „like others in his situation was lucky to be able to move to the United States“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
+  - ציטוט: „Wald says nothing about what the military should do to improve things“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** לפי We Are The Mighty, בהסתמך על ג'ורדן אלנברג, בקבוצה רווחה בדיחה שלפיה מזכירותיו נאלצו לתלוש מידיו דפים שכתב, כי לא היה לו אישור לקרוא את עבודתו שלו.
+  - ציטוט: „there was a running joke in the Statistical Research Group involving Wald“
+  - [We Are The Mighty, 'Abraham Wald survivor bias WWII'](https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
+  - ציטוט: „Wald says nothing about what the military should do to improve things“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא
+  - ציטוט: „Military decisions were made by the military.“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר
+  - ציטוט: „began increasing armor protection over these more vulnerable areas of aircraft“
+  - [Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory'](https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור
+  - ציטוט: „Wald says nothing about what the military should do to improve things“
+  - [AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016](https://www.ams.org/samplings/feature-column/fc-2016-06) · audit 2026-11-28 · confirmed
+
+## מקורות (8)
+
+- **src1** Deutsche Biographie, 'Wald, Abraham' · reference · https://www.deutsche-biographie.de/101966598.html
+- **src2** Encyclopedia.com, Complete Dictionary of Scientific Biography, 'Wald, Abraham' · reference · https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/wald-abraham
+- **src3** MacTutor (אוניברסיטת סנט אנדרוז), ביוגרפיה של Abraham Wald · reference · https://mathshistory.st-andrews.ac.uk/Biographies/Wald/
+- **src4** AMS Feature Column, Bill Casselman, 'The Legend of Abraham Wald', 6.2016 · reference · https://www.ams.org/samplings/feature-column/fc-2016-06
+- **src5** Vintage Aviation News, 'Making Aircraft Survivable: Abraham Wald’s Counterintuitive Armor Theory' · press · https://vintageaviationnews.com/warbird-articles/making-aircraft-survivable-abraham-walds-counterintuitive-armor-theory.html
+- **src6** We Are The Mighty, 'Abraham Wald survivor bias WWII' · press · https://www.wearethemighty.com/history/abraham-wald-survivor-bias-ww2
+- **src7** Outlook India, 'A World War II Puzzle' · press · https://www.outlookindia.com/making-a-difference/a-world-war-ii-puzzle-news-294404
+- **src8** War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives' · press · https://www.warhistoryonline.com/war-articles/abraham-wald.html
+
+## תמונות (2)
+
+- **m1** צילום שחור-לבן של אברהם וולד, מחייך ועומד ליד לוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Wald.jpg · Wikimedia Commons · קרדיט: Konrad Jacobs, Erlangen, Copyright is MFO · רישיון: CC BY-SA 2.0 de
+- **m2** מפציץ B-17F של טייסת הפצצה 20 בשדה התעופה עין מלילה שבאלג'יריה בקיץ 1943, בזמן תחזוקה באוויר הפתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:B-17-20bs-2bg-42-30082.jpg · Wikimedia Commons · קרדיט: United States Army Air Force · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** סרטון בעברית של Explain IL על ההברקה של אברהם ולד בשנת 1943: איפה לשים שריון במפציצים החוזרים מלאי חורים. · https://www.youtube.com/watch?v=rhRLq0wCjBY · Explain IL
+- **m4** פרק בסדרה על גיבורי השמיים בערוץ TJ3 History, על אברהם ולד והטיית השורדים שהצילה מפציצים אמריקאים. · https://www.youtube.com/watch?v=ENFWauAcEyg · TJ3 History
+- **m5** סרט תיעודי על הטיית השורדים ועל האופן שבו קבוצת המחקר הסטטיסטי בקולומביה התייחסה לנזקים במטוסים שחזרו. · https://www.youtube.com/watch?v=Qcu-1GTjl6M · Zorkenvi
+- **m6** סרט של Footnote Documentary על קבוצת מתמטיקאים בניו יורק ב-1943 ועל השאלה היכן להוסיף שריון. · https://www.youtube.com/watch?v=AkqtMgPGIj4 · Footnote Documentary
+- **m7** סרטון של Curious Atlas על מיפוי הפגיעות במפציצי B-17 חוזרים ב-1943 ועל התובנה של ולד. · https://www.youtube.com/watch?v=Rzoa5FkPC1M · CURIOUS ATLAS
+
+## מחלוקות (10)
+
+- של מי היו המפציצים שנפגעו?
+  - Outlook India מספר על הפצצות של חיל האוויר המלכותי הבריטי (RAF) בגרמניה ב-1943 ‹c72›
+  - War History Online מספר על אובדן מטוסים אמריקאים רבים ‹c50›
+  - הגרסה הפופולרית שמביא קסלמן מספרת על מפציצים אמריקאים ב-1943 ‹c2›
+- האם וולד המליץ במפורש לשריין את האזורים שנראו הכי פחות פגועים?
+  - לפי War History Online, וולד הסיק שיש לשריין את האזורים שלכאורה ספגו הכי פחות נזק ‹c54›
+  - לפי קסלמן, בתזכירים של וולד אין דבר על מה שהצבא צריך לעשות ‹c13›
+  - לפי We Are The Mighty, וולד לא אמר זאת ישירות, אלא פיתח שיטה להעריך היכן נפגעו המטוסים שלא חזרו ‹c59›
+- באיזו שנה פורסמו התזכירים של וולד?
+  - פיל דפוי, שקיבל את החומרים מוואליס, אומר שפרסם אותם ביולי 1980 ‹c19›
+  - לפי קסלמן, התזכירים שוולד כתב בסביבות 1943 פורסמו מאוחר יותר, ב-1981, על ידי מרכז התיעוד של המרכז לניתוחי ים (CNA). ‹c20›
+- באיזו שנה סיים וולד את לימודיו בקלוז'?
+  - לפי ה-Deutsche Biographie, ב-1927 ‹c44›
+  - לפי War History Online, ב-1928 ‹c45›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-1›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-2›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-3›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא ‹c-aud-20261128-4›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-7›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-8›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-1›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-2›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-3›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא ‹c-aud-20261128-4›
+- האם הצבא אכן פעל לפי עבודתו של וולד והוסיף שריון באזורים שהוא זיהה כפגיעים?
+  - Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר ‹c-aud-20261128-5›
+  - ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור ‹c-aud-20261128-6›
+
+## מה לא נמצא
+
+- לא ידוע כמה חיים הציל הרעיון של וולד במלחמה או אחריה, ולפי War History Online אין על כך נתונים
+- לא ידוע בדיוק מה אמר וולד לצבא על השריון, כי לפי קסלמן חומר המקור דל מאוד
+
+## הערות מהדרך
+
+- 14 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://apps.dtic.mil/sti/pdfs/ADA091073.pdf
+- המקור לא נפתח בהורדה: https://cna.org/reports/1980/a-method-of-estimating-plane-vulnerability
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%95%D7%9C%D7%93
+- מחלוקת שנרשמה במחקר: לפי מאמר AMS, יש מעט מאוד ראיות לפרטים הציוריים של הסיפור, כמו מפגש ישיר עם הצבא והפקודה המדויקת להציב שריון.
+- מחלוקת שנרשמה במחקר: חלק מהמקורות אומרים שוולד הורה לשריין את המקומות הלא פגועים. מקור אחד טוען שהוא לא אמר זאת בפועל אלא פיתח שיטה סטטיסטית להערכת הפגיעוּת.
+- מחלוקת שנרשמה במחקר: לא ידוע כמה חיילים ניצלו. אין נתונים על כך ולא נמצאה הערכה מבוססת.
+- מחלוקת שנרשמה במחקר: אין התאמה בין המקורות לגבי מקום ההתרסקות בהודו: Travancore או הרי Nilgiri.
+- מחלוקת שנרשמה במחקר: בדף TUM מצוין תאריך מוות של 1944, אך שאר המקורות מציינים 1950.
+- מחלוקת שנרשמה במחקר: לא אומת מהמזכרים אם הצבא האמריקאי או הצי יישמו את ההמלצות. חלק מהמקורות מציגים זאת כעובדה, והדבר צריך בדיקה.
+- מחלוקת שנרשמה במחקר: מאמר Mangel ו-Samaniego ב-JASA, גיליון 386 מיוני 1984, לא אותר בנוסח מלא ואינו ברשימה.

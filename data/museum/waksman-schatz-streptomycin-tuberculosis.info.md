@@ -1,0 +1,294 @@
+# דף מידע: גילוי הסטרפטומיצין – האנטיביוטיקה הראשונה נגד שחפת
+
+`waksman-schatz-streptomycin-tuberculosis` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (59)
+
+- **c1** נימוק פרס נובל לסלמן ואקסמן היה על גילוי הסטרפטומיצין, האנטיביוטיקה הראשונה היעילה נגד שחפת.
+  - ציטוט: „for his discovery of streptomycin, the first antibiotic effective against tuberculosis“
+  - [Nobel Prize Outreach, Selman A. Waksman – Facts](https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/) · שורה 6 · confirmed
+- **c57** ואקסמן נסע לשוודיה ב-1952 לקבל את פרס נובל ברפואה על גילוי הסטרפטומיצין.
+  - ציטוט: „The crowning event among all these was his trip to Sweden in 1952 to receive the Nobel Prize in physiology and medicine for the discovery of streptomycin.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 28 · confirmed
+- **c5** בתי הסנטוריום ברחבי המדינה היו מלאים בחולי שחפת, ומעט מאוד אפשר היה לעשות למענם.
+  - ציטוט: „Sanatoriums around the country were filled with persons suffering the ravages of tuberculosis, and little could be done for them.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 74 · confirmed
+- **c23** ואקסמן ועמיתיו סרקו יותר מ-10,000 מיקרואורגניזמים מהאדמה לפני שבודדו את הסטרפטומיצין ב-1943.
+  - ציטוט: „Waksman and his colleagues screened more than 10,000 different soil microbes before they isolated streptomycin in 1943.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 107 · confirmed
+- **c3** בשנת 1943 עמיתו של ואקסמן, אלברט שץ, בודד את הסטרפטומיצין מהחיידק, והוא התברר כתרופה יעילה נגד שחפת.
+  - ציטוט: „In 1943 Waksman's colleague, Albert Schatz, isolated streptomycin from this bacterium, which proved an effective medicine against tuberculosis.“
+  - [Nobel Prize Outreach, Selman A. Waksman – Facts](https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/) · שורה 9 · confirmed
+- **c40** הסטרפטומיצין התגלה בהמשך כרעיל במידה מסוימת לבני אדם ואנטיביוטיקות אחרות החליפו אותו, אך גילויו שינה את מהלך הרפואה המודרנית.
+  - ציטוט: „Streptomycin ultimately proved to have some human toxicity and was supplanted by other antibiotics, but its discovery changed the course of modern medicine.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 76 · confirmed
+- **c29** לפי וודרוף, שץ בודד זן סטרפטומיצס גריסאוס מאדמת החווה של בית הספר לחקלאות בראטגרס.
+  - ציטוט: „he isolated a Streptomyces griseus strain from the farm soil of the Rutgers Agriculture School.“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c34** כשהתברר שהסטרפטומיצין חשוב מאוד, מרק הסכימה להעביר את זכויותיה לאוניברסיטת ראטגרס, שהעניקה רישיונות לכמה חברות לייצר אותו.
+  - ציטוט: „When it became obvious that streptomycin was a most important product, Merck generously agreed to transfer its rights to Rutgers University, which licensed a number of companies to manufacture the antibiotic.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 27 · confirmed
+- **c2** לאחר שרוברט קוך גילה שחיידק גורם לשחפת, החל המרוץ למצוא תרופה.
+  - ציטוט: „After Robert Koch discovered that tuberculosis is caused by a bacterium, the hunt for a cure began.“
+  - [Nobel Prize Outreach, Selman A. Waksman – Facts](https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/) · שורה 9 · confirmed
+- **c4** בזמן גילוי הסטרפטומיצין, השחפת הייתה המחלה הזיהומית הגדולה העמידה והבלתי הפיכה ביותר.
+  - ציטוט: „At the time of streptomycin's discovery, tuberculosis was the most resistant and irreversible of all the major infectious diseases.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 74 · confirmed
+- **c6** בשנות מלחמת העולם השנייה חיידק השחפת היה הגרוע ביותר, כי עמד בפני כל אנטיביוטיקה שהייתה זמינה.
+  - ציטוט: „The TB bacterium was the worst: it resisted every available antibiotic.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 8 · confirmed
+- **c13** לפי ועדת נובל, ואקסמן נולד ב-22 ביולי 1888 בפרילוקה שבאימפריה הרוסית.
+  - ציטוט: „Born: 22 July 1888, Priluka, Russian Empire (now Nova Pryluka, Ukraine)“
+  - [Nobel Prize Outreach, Selman A. Waksman – Facts](https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/) · שורה 3 · confirmed
+- **c11** לפי אנציקלופדיה.קום, אחותו הקטנה של ואקסמן, מרים, מתה מדיפתריה כשהיה בן תשע.
+  - ציטוט: „his little sister, Miriam, died of diphtheria when he was nine years old, well after the discovery of diphtheria antitoxin“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 10 · confirmed
+- **c9** בנעוריו סייע ואקסמן בארגון קבוצת הגנה יהודית חמושה של בני נוער נגד הדיכוי.
+  - ציטוט: „As a teen during the Russian revolution, Waksman helped organize an armed Jewish youth defense group to counteract oppression.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 63 · confirmed
+- **c7** לפי אחד המקורות, ואקסמן היה יהודי רוסי שנמלט מדעות קדומות ומעוני והגיע לארצות הברית ב-1910.
+  - ציטוט: „A Russian Jew, fleeing prejudice and poverty, he arrived in the United States in 1910.“
+  - [EBSCO Research Starters, Selman Abraham Waksman](https://ebsco.com/research-starters/history/selman-abraham-waksman) · שורה 41 · confirmed
+- **c15** ואקסמן נחת בפילדלפיה ב-2 בנובמבר 1910, בלווית חברו פייסי מיטניק.
+  - ציטוט: „Accompanied by Peisi Mitnik, the most important companion of his youth, he landed in Philadelphia on 2 November 1910“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 12 · confirmed
+- **c17** ב-1932 האגודה האמריקנית למלחמה בשחפת ביקשה מואקסמן לבדוק דיווחים שחיידק השחפת נהרס במהירות באדמה.
+  - ציטוט: „In 1932 the American National Association against Tuberculosis asked Waksman to investigate earlier reports that the tubercle bacillus, or the bacteria that cause tuberculosis, was rapidly destroyed in soil.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 105 · confirmed
+- **c18** גילוי הטירותריצין ב-1939 בידי תלמידו לשעבר רנה דובו היה בין הסיבות שהניעו את ואקסמן להתחיל בתוכנית האנטיביוטיקה.
+  - ציטוט: „the discovery of tyrothricin by his former student René Dubos in 1939“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 25 · confirmed
+- **c19** לפי אנציקלופדיה.קום, ואקסמן הקים צוות של כ-50 סטודנטים ועוזרים לחקור באופן שיטתי אלפי פטריות ומיקרואורגניזמים מהאדמה.
+  - ציטוט: „Waksman set up a team of about 50 graduate students and assistants to undertake a systematic study of thousands of different soil fungi and other microorganisms.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 71 · confirmed
+- **c21** ב-1940, בעזרת בויד וודרוף, בודד ואקסמן את האנטיביוטיקה אקטינומיצין.
+  - ציטוט: „In that year too, with the help of Boyd Woodruff, he isolated the antibiotic actinomycin.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 72 · confirmed
+- **c22** לפי וודרוף, הצוות גילה במהירות ארבע אנטיביוטיקות, אך כולן היו רעילות לבעלי חיים.
+  - ציטוט: „actinomycin, streptothricin, fumigacin, and clavacin. Unfortunately, all four were toxic to animals.“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c24** אלברט שץ, הדוקטורנט החדש ביותר בקבוצה, הגיע והחל במחקרו תחת ואקסמן.
+  - ציטוט: „Albert Schatz, the most recent Ph.D. student joining our group to search for antibiotics, arrived and started his research under Dr. Waksman“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c25** שץ גויס לצבא, ואחרי כמה חודשים שוחרר וחזר לחפש אנטיביוטיקה מועילה.
+  - ציטוט: „Then, he was drafted into the army. After a few months, he was released“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c26** ב-19 באוקטובר 1943 שץ הבין שברשותו חומר כימי שהורג חיידקי שחפת.
+  - ציטוט: „On October 19, 1943, Albert Schatz realised he had a chemical that killed TB bacteria.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 7 · confirmed
+- **c52** אליזבת בוגי הייתה המחברת השנייה במאמר המקורי על הסטרפטומיצין.
+  - ציטוט: „Elizabeth Bugie (pictured) was the second author on the original streptomycin paper that the trio published.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 12 · confirmed
+- **c31** לפי וודרוף, מומחי מאיו קליניק בדקו את החומר ודיווחו שאינו רעיל לבעלי חיים שונים.
+  - ציטוט: „and after testing it, they reported that it was not toxic to various animals“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c32** לפי וודרוף, הסטרפטומיצין ריפא שרקנים נגועים, והיה התרופה הראשונה שעשתה זאת.
+  - ציטוט: „Streptomycin proved to be curative for infected guinea pigs, the first drug to do so“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 20 · confirmed
+- **c38** ניסויים קליניים הראו שהסטרפטומיצין יעיל נגד מגוון רחב של מחלות, ובעיקר שחפת.
+  - ציטוט: „Clinical trials showed it to be effective against a wide range of diseases, most notably tuberculosis.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 73 · confirmed
+- **c37** עד 1950 הסטרפטומיצין שימש נגד שבעים חיידקים שאי אפשר היה לטפל בהם בפניצילין.
+  - ציטוט: „By 1950, streptomycin was used against seventy different germs that were not treatable with penicillin.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 75 · confirmed
+- **c33** חברת מרק בנתה מפעל בווירג'יניה לייצור סטרפטומיצין, והתרופה שווקה ברחבי העולם.
+  - ציטוט: „Merck built a factory in Virginia to produce streptomycin, and it became marketed worldwide.“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 22 · confirmed
+- **c58** לפי San Diego Jewish World, ואקסמן העביר את הזכויות הבלעדיות על הסטרפטומיצין לאוניברסיטה שבה התגלה.
+  - ציטוט: „Waksman transferred the exclusive rights to streptomycin to the university where it was discovered.“
+  - [San Diego Jewish World](https://www.sdjewishworld.com/?p=187039) · שורה 12 · confirmed
+- **c42** לפי וודרוף, ואקסמן טען שאנטיביוטיקות מזוקקות אינן עוד מוצרי טבע ולכן ניתן לרשום עליהן פטנט, וכך נקבע.
+  - ציטוט: „He argued that purified antibiotics were no longer natural products and, therefore, they should be patentable, and they eventually were judged to be so.“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 47 · confirmed
+- **c41** ייצור התרופה הפך לענף של 50 מיליון דולר בשנה.
+  - ציטוט: „Manufacture of the drug became a $50-million-per-year industry.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 76 · confirmed
+- **c53** ואקסמן היה מועמד לפרס נובל 45 פעמים, וקיבל אותו רק ב-1952.
+  - ציטוט: „Selman Waksman was nominated for the Nobel Prize 45 times, but he received it only in 1952“
+  - [Odessa Journal, The story of Selman Waksman](https://odessa-journal.com/his-inventions-save-millions-of-lives-every-day-the-story-of-selman-waksman) · שורה 32 · confirmed
+- **c56** בנאום הענקת הפרס ציין ארוויד וולגרן שבניגוד לפניצילין, שנתגלה במידה רבה במקרה, הסטרפטומיצין פותח בעבודה שיטתית של קבוצה גדולה של מדענים.
+  - ציטוט: „Unlike the discovery of penicillin by Professor Alexander Fleming, which was largely due to chance, the development of streptomycin was the result of the long, systematic, and tireless work of a large group of scientists.“
+  - [San Diego Jewish World](https://www.sdjewishworld.com/?p=187039) · שורה 11 · confirmed
+- **c60** לפי אנציקלופדיה.קום, ב-1951 הקצתה קרן ראטגרס את רוב התמלוגים מהסטרפטומיצין והניאומיצין להקמת מכון המיקרוביולוגיה.
+  - ציטוט: „the assignment in 1951 by the Rutgers Research Educational Foundation of most of the royalties received from the sale of streptomycin and neomycin to the creation and support of the Institute of Microbiology at Rutgers University“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 29 · confirmed
+- **c59** לפי EBSCO, מכון המיקרוביולוגיה של ראטגרס נוסד ב-1949 ואקסמן עמד בראשו עד פרישתו ב-1958.
+  - ציטוט: „Patents were assigned to a Rutgers foundation that endowed the Rutgers Institute of Microbiology, founded in 1949 and headed by Waksman until his retirement in 1958.“
+  - [EBSCO Research Starters, Selman Abraham Waksman](https://ebsco.com/research-starters/history/selman-abraham-waksman) · שורה 32 · confirmed
+- **c66** פיתוח הסטרפטומיצין עורר מדענים ברחבי העולם לחפש בעולם המיקרוביאלי אנטיביוטיקות ותרופות נוספות.
+  - ציטוט: „its development stimulated scientists around the globe to search the microbial world for other antibiotics and medicines“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 76 · confirmed
+- **c64** לפי יומן אודסה, היום יותר מ-70% מהאנטיביוטיקות מיוצרות מאקטינומיצטלס, חיידקים שואקסמן גילה באדמה.
+  - ציטוט: „By the way, today more than 70% of antibiotics are produced just from Actinomycetales“
+  - [Odessa Journal, The story of Selman Waksman](https://odessa-journal.com/his-inventions-save-millions-of-lives-every-day-the-story-of-selman-waksman) · שורה 32 · confirmed
+- **c39** לפי וודרוף, טיפול בסטרפטומיצין דרש לרוב כחצי שנה, מה שהוביל להופעת תאי שחפת עמידים.
+  - ציטוט: „Streptomycin often required a 6-month treatment period to achieve a permanent cure of tuberculosis.“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 12 · confirmed
+- **c43** לפי שאסטרה, שץ וואקסמן הגישו יחד בקשת פטנט, וואקסמן שכנע את שץ לחתום על זכויות התמלוגים לאוניברסיטה.
+  - ציטוט: „Schatz and Waksman applied for a patent together, but the latter convinced the former to sign over his royalty rights from sales of the drug to the university.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 13 · confirmed
+- **c44** לפי שאסטרה, ואקסמן ניהל בחשאי משא ומתן עם האוניברסיטה לקבל 20% מהתמלוגים.
+  - ציטוט: „Waksman secretly negotiated with the university to get 20% of the royalties.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 14 · confirmed
+- **c45** לפי שאסטרה, שץ הרגיש נבגד ותבע גם את מנחהו וגם את האוניברסיטה.
+  - ציטוט: „Feeling betrayed, Schatz sued both his mentor and the university.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 14 · confirmed
+- **c46** לפי אתר NJ Digital Highway, שץ חשש כשואקסמן החל לקבל כספים מהקרן (380,000 דולר לטענת שץ) והגיש תביעה אזרחית.
+  - ציטוט: „Shatz became concerned when Waksman began receiving monies from the Foundation ($380,000 alleged by Schatz) and filed a civil suit.“
+  - [NJ Digital Highway, The Schatz v. Waksman Lawsuit – 1950](https://www.njdigitalhighway.org/lesson/selman_waksman/schatz_lawsuit) · שורה 4 · confirmed
+- **c47** התיק הסתיים בפשרה בדצמבר 1950.
+  - ציטוט: „After the case had been settled in December 1950, the legal mess continued as Albert Schatz sued his lawyers.“
+  - [NJ Digital Highway, The Schatz v. Waksman Lawsuit – 1950](https://www.njdigitalhighway.org/lesson/selman_waksman/schatz_lawsuit) · שורה 18 · confirmed
+- **c54** ב-1952 ואקסמן לבדו קיבל את פרס נובל, תוך ביקורת רבה.
+  - ציטוט: „In 1952, Waksman alone received the Nobel Prize, amidst much criticism“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 17 · confirmed
+- **c65** רק בשנות ה-80 החלו חוקרים להכיר בשץ.
+  - ציטוט: „It was only in the 1980s that researchers began crediting Schatz.“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 18 · confirmed
+- **c12** לפי יומן אודסה, ב-1897 אחותו בת השנתיים, בשם מישכה, חלתה בדיפתריה.
+  - ציטוט: „1897 - Mishkha, the 2-year-old sister, suffers from diphtheria.“
+  - [Odessa Journal, The story of Selman Waksman](https://odessa-journal.com/his-inventions-save-millions-of-lives-every-day-the-story-of-selman-waksman) · שורה 8 · confirmed
+- **c20** לפי וודרוף, ואקסמן אסף שמונה חוקרים שהתמחו במחקר נגד חיידקים.
+  - ציטוט: „Dr. Waksman, with his reawakened interest in antibiotics, had gathered eight researchers together to specialize in antibacterial studies“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 17 · confirmed
+- **c30** לפי שאסטרה, שץ גידל זני סטרפטומיצס גריסאוס משני מקורות: זבל טרי ליד המעבדה ומשטח גרון מתרנגולת בריאה.
+  - ציטוט: „he began culturing strains of a bacterium called Streptomyces griseus taken from two sources: fresh manure found near the lab and a throat swab from a healthy chicken“
+  - [Shaastra (IIT Madras), Salve soil](https://shaastramag.iitm.ac.in/time-machine/salve-soil) · שורה 10 · confirmed
+- **c27** לפי EBSCO, בחודש אוגוסט 1943 ואקסמן ותלמידיו בודדו משני זנים של סטרפטומיצס גריסאוס חומר ששמו סטרפטומיצין.
+  - ציטוט: „The good news came in August, 1943. From two strains of streptomyces griseus, Waksman and his students isolated a substance that they dubbed streptomycin.“
+  - [EBSCO Research Starters, Selman Abraham Waksman](https://ebsco.com/research-starters/history/selman-abraham-waksman) · שורה 30 · confirmed
+- **c28** לפי יומן אודסה, ואקסמן גילה את הסטרפטומיצין ב-1942.
+  - ציטוט: „In 1942, Selman discovered streptomycin, but this did not bring the scientist closer to solving the“
+  - [Odessa Journal, The story of Selman Waksman](https://odessa-journal.com/his-inventions-save-millions-of-lives-every-day-the-story-of-selman-waksman) · שורה 28 · confirmed
+- **c35** לפי אנציקלופדיה.קום, מהניסויים הקליניים הראשונים ב-1944 הסטרפטומיצין הוכיח יעילות רבה נגד שחפת.
+  - ציטוט: „From the time of its first clinical trials in 1944, it proved to be remarkably effective against tuberculosis“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 75 · confirmed
+- **c36** לפי טקסט אחר באנציקלופדיה.קום, הניסויים הקליניים הראשונים בשחפת בבני אדם החלו ב-1945.
+  - ציטוט: „The first clinical trials in human tuberculosis began in 1945.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 27 · confirmed
+- **c61** לפי אנציקלופדיה.קום, ואקסמן עצמו גילה שמונה עשרה אנטיביוטיקות במהלך הקריירה שלו.
+  - ציטוט: „Waksman himself discovered eighteen antibiotics during the course of his career.“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 77 · confirmed
+- **c62** לפי מקור אחר באנציקלופדיה.קום, ואקסמן ושותפיו בודדו עשרים ושניים תרכובות הגנה חדשות מחיידקי אדמה.
+  - ציטוט: „He and coworkers isolated twenty-two new defensive compounds produced by soil microbes and in the process discovered streptomycin“
+  - [Encyclopedia.com, Waksman, Selman Abraham](https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman) · שורה 102 · confirmed
+- **c49** לפי וודרוף, ואקסמן הציע שהעשירית מהתמלוגים תועבר ל-26 אנשים שהיו מעורבים בסטרפטומיצין, ושץ, כמגלה, יקבל את החלק הגדול ביותר.
+  - ציטוט: „He proposed that 10% of the royalties should be passed to them, 26 persons in all“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 52 · confirmed
+- **c50** לפי וודרוף, סטודנטים בבית הספר לחקלאות בראטגרס התעקשו על הצבת שלט שמציין את שץ כמגלה שותף של הסטרפטומיצין, וכך נעשה.
+  - ציטוט: „Later, Rutgers Agriculture School students insisted that a plaque showing that Albert Schatz was truly a codiscoverer of streptomycin must be placed in the building“
+  - [H. Boyd Woodruff, Applied and Environmental Microbiology, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012) · שורה 52 · confirmed
+- **c68** לפי הארכיון של ספריות אוניברסיטת רוטגרס, סלמן אברהם ואקסמן נולד בפרילוקה שברוסיה ב-22 ביולי 1888.
+  - ציטוט: „Selman Abraham Waksman was born in Priluka, Russia, on July 22, 1888.“
+  - [Rutgers University Libraries, Special Collections – Selman A. Waksman papers finding aid](https://archives.libraries.rutgers.edu/repositories/3/resources/610) · שורה 18 · confirmed
+
+## מקורות (9)
+
+- **src1** Nobel Prize Outreach, Selman A. Waksman – Facts · official · https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/
+- **src2** Encyclopedia.com, Waksman, Selman Abraham · reference · https://encyclopedia.com/people/medicine/medicine-biographies/selman-abraham-waksman
+- **src3** H. Boyd Woodruff, Applied and Environmental Microbiology, 2014 · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC3911012
+- **src4** Shaastra (IIT Madras), Salve soil · press · https://shaastramag.iitm.ac.in/time-machine/salve-soil
+- **src5** EBSCO Research Starters, Selman Abraham Waksman · reference · https://ebsco.com/research-starters/history/selman-abraham-waksman
+- **src7** San Diego Jewish World · press · https://www.sdjewishworld.com/?p=187039
+- **src8** Odessa Journal, The story of Selman Waksman · press · https://odessa-journal.com/his-inventions-save-millions-of-lives-every-day-the-story-of-selman-waksman
+- **src9** NJ Digital Highway, The Schatz v. Waksman Lawsuit – 1950 · press · https://www.njdigitalhighway.org/lesson/selman_waksman/schatz_lawsuit
+- **src10** Rutgers University Libraries, Special Collections – Selman A. Waksman papers finding aid · official · https://archives.libraries.rutgers.edu/repositories/3/resources/610
+
+## תמונות (22)
+
+- **m1** ואקסמן במעבדה, בחלוק לבן, לצד מכשור זכוכית וצנצנות כימיקלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Selman_Waksman_NYWTS.jpg · Wikimedia Commons · קרדיט: New York World-Telegram and the Sun staff photographer: Higgins, Roger, photographer. · רישיון: Public domain
+- **m3** ואקסמן ושתי עמיתות במעבדה, עם צנצנות אדמה, מבחנות וצלחות פטרי; לפי תיאור הקובץ הם בודקים סטרפטומיצין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Waksman%2C_selman.jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m4** פסל חזה של סלמן ואקסמן בתערוכה במכון בוטנטן בסאו פאולו, ברזיל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Instituto_Butantan_2016_091_-_Selman_Waksman.jpg · Wikimedia Commons · קרדיט: Photograph by Mike Peel (www.mikepeel.net). · רישיון: CC BY-SA 4.0
+- **m5** ואקסמן במעבדתו מחזיק בקבוק בידו ומתבונן בו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_A_Salman_Waksman_Wellcome_M0016141.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m6** אבן זיכרון עם זר פרחים בנובה פרילוקה לזכר ואקסמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D0%BA%D1%81%D0%BC%D0%B0%D0%BD%D0%9F%D1%80%D0%B8%D0%BB%D1%83%D0%BA%D0%B0.jpg · Wikimedia Commons · קרדיט: Visem at Ukrainian Wikipedia · רישיון: GFDL
+- **m7** אבן הזיכרון לואקסמן בפארק של נובה פרילוקה, בסתיו, ובקצה שביל מרוצף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nova_Pryluka_12.jpg · Wikimedia Commons · קרדיט: Visem · רישיון: CC BY-SA 3.0
+- **m8** אבן הזיכרון בנובה פרילוקה עם כתובת באוקראינית ובאנגלית על לידתו של ואקסמן בכפר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nova_Pryluka_11.jpg · Wikimedia Commons · קרדיט: Visem · רישיון: CC BY-SA 3.0
+- **m9** פסל חזה מברונזה של סלמן ואקסמן, בתערוכה במכון בוטנטן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Instituto_Butantan_5.JPG · Wikimedia Commons · קרדיט: Eugenio Hansen, OFS · רישיון: CC BY-SA 4.0
+- **m10** מעטפת יום ראשון אוקראינית משנת 2018 לכבוד ואקסמן, עם בולו ודיוקנו ועם נוסחה כימית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Laureates._Selman_Waksman_-_First_day_cover.jpg · Wikimedia Commons · קרדיט: Roysma · רישיון: Public domain
+- **m16** דיוקן קבוצתי של מדענים, ובהם סלמן ואקסמן, הווארד פלורי וארנסט בוריס חיין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Group_portrait_including_E.B._Chain._Wellcome_L0012312.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m17** רחוב על שם פרופסור ואקסמן במדריד, שדרה עירונית עם עצים חשופים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Calle_del_Profesor_Waksman.JPG · Wikimedia Commons · קרדיט: Asqueladd · רישיון: CC BY-SA 3.0
+- **m18** שלט הרחוב "קאלה דל פרופסור ואקסמן" במדריד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Placa_de_la_calle_del_Profesor_Waksman_%28cropped%29.JPG · Wikimedia Commons · קרדיט: Asqueladd · רישיון: CC BY-SA 3.0
+- **m19** איור של חוטי אקטינומיציטים, חיידקי אדמה, מתוך ספר משנת 1961 שחיבר ואקסמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_actinomycetes_%281961%29_%2816152632663%29.jpg · Wikimedia Commons · קרדיט: Waksman, Selman A. (Selman Abraham), 1888-1973 · רישיון: Public domain
+- **m20** תצלום מיקרוסקופי של נבגנים של Streptomyces diastaticus, בהגדלה פי 4,500, מתוך ספר על אקטינומיציטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_actinomycetes_%281961%29_%2816152646263%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: Public domain
+- **m21** תצלום מיקרוסקופי של שרשראות תאים מתוך ספר על אקטינומיציטים, חיידקים החיים באדמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_actinomycetes_%281961%29_%2816585184890%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: Public domain
+- **m22** מדליית הרצאה על שם סלמן ואקסמן של האגודה האמריקנית למיקרוביולוגיה, סניף ניו ג'רזי, בתוך מסגרת עץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:1977_Selman_A._Waxman_Award_Medal_-_Front_View.jpg · Wikimedia Commons · קרדיט: Witsende · רישיון: CC BY-SA 4.0
+- **m23** תרשים של המבנה הכימי של מולקולת הסטרפטומיצין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Streptomycin_Molecular_Structure.jpg · Wikimedia Commons · קרדיט: Javentur · רישיון: CC BY-SA 4.0
+- **m24** דגם כדורים ומקלות של מולקולת הסטרפטומיצין, לפי נתוני דיפרקציית קרני רנטגן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Streptomycin-1ntb-xtal-3D-balls.png · Wikimedia Commons · קרדיט: Ben Mills · רישיון: Public domain
+- **m27** רוברט קוך מתבונן במיקרוסקופ במעבדתו, בין צלחות ובקבוקי זכוכית; הדפס של ציור גואש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Photogravure_of_gouache_painting%3B_R._Koch_Wellcome_M0000732.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m28** לוח צבעוני מתוך כתביו של קוך על אטיולוגיית השחפת: חתכי רקמה ובהם חיידקים בכחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aetiologie_der_Tuberkulose.jpg · Wikimedia Commons · קרדיט: Robert Koch · רישיון: Public domain
+- **m29** איורים של תרבית חיידק השחפת בשיטת קוך: מבחנה, צלחת פטרי והגדלות מיקרוסקופיות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bascillus_Tuberculosis_culture%3B_Koch%27s_method_Wellcome_M0012591.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m30** משתתפי הקונגרס הבינלאומי לשחפת, 1901, בטיול סוף שבוע במיידנהד; קוך שלישי מימין ופאול ארליך בקצה הימני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Members_of_the_International_Congress_on_Tuberculosis_Wellcome_M0013275.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m11** סרטון של אוניברסיטת ראטגרס, לרגל 250 שנה להיווסדה, על גילוי הסטרפטומיצין בידי ואקסמן ותלמידו אלברט שץ. · https://www.youtube.com/watch?v=_PB-OVGVWGg · Rutgers University
+- **m12** הסבר על הסטרפטומיצין, האנטיביוטיקה היעילה הראשונה נגד שחפת, ועל המחלוקת בין שץ לואקסמן על הקרדיט לגילוי. · https://www.youtube.com/watch?v=lBKuLLZ2aSo · Patrick Kelly
+- **m13** סרט תיעודי קצר על אלברט שץ, שגילה את הסטרפטומיצין ושואקסמן נטל ממנו את הקרדיט על הגילוי. · https://www.youtube.com/watch?v=eQp5TsEZ_e0 · Daily Dose Documentary
+- **m14** סרט על ואקסמן בסדרה על יהודי אוקראינה, שפותח בשחפת, הממיתה כיום כמיליון וחצי בני אדם בשנה, ובגילוי הסטרפטומיצין. · https://www.youtube.com/watch?v=YtkZt-8QAhA · Boris Lozhkin
+- **m15** סרט טלוויזיה משנת 1956 מהסדרה Industry on Parade, שהפיק איגוד היצרנים האמריקני, על ד"ר ואקסמן ועל הסטרפטומיצין. · https://www.youtube.com/watch?v=dAlp5HPREQM · PeriscopeFilm
+
+## מחלוקות (7)
+
+- מה היה שם האחות שחלתה בדיפתריה, ובת כמה הייתה?
+  - אנציקלופדיה.קום: אחותו הקטנה מרים מתה מדיפתריה כשואקסמן היה בן תשע ‹c11›
+  - יומן אודסה: ב-1897 חלתה בדיפתריה אחותו בת השנתיים, מישכה ‹c12›
+- כמה אנשים היו בצוות של ואקסמן?
+  - אנציקלופדיה.קום: כ-50 סטודנטים ועוזרים ‹c19›
+  - וודרוף: שמונה חוקרים שהתמחו במחקר נגד חיידקים ‹c20›
+- מאיפה בא הזן שממנו בודד הסטרפטומיצין?
+  - וודרוף: מאדמת החווה של בית הספר לחקלאות בראטגרס ‹c29›
+  - שאסטרה: משני מקורות, זבל טרי ליד המעבדה ומשטח גרון מתרנגולת בריאה ‹c30›
+- מתי התגלה הסטרפטומיצין?
+  - ועדת נובל: ב-1943 ‹c3›
+  - EBSCO: באוגוסט 1943, משני זנים של סטרפטומיצס גריסאוס ‹c27›
+  - שאסטרה: ב-19 באוקטובר 1943 הבין שץ שיש בידו חומר שהורג חיידקי שחפת ‹c26›
+  - יומן אודסה: ב-1942 ‹c28›
+- מתי החלו הניסויים הקליניים הראשונים?
+  - טקסט אחד באנציקלופדיה.קום: ב-1944, והתרופה הוכיחה יעילות רבה נגד שחפת ‹c35›
+  - טקסט אחר באנציקלופדיה.קום: הניסויים הראשונים בשחפת בבני אדם החלו ב-1945 ‹c36›
+- מתי הוקם מכון המיקרוביולוגיה של ראטגרס?
+  - EBSCO: ב-1949 ‹c59›
+  - אנציקלופדיה.קום: ב-1951 הוקצו רוב התמלוגים להקמתו ‹c60›
+- כמה אנטיביוטיקות גילו ואקסמן וצוותו?
+  - אנציקלופדיה.קום: ואקסמן עצמו גילה שמונה עשרה אנטיביוטיקות ‹c61›
+  - מקור אחר באנציקלופדיה.קום: ואקסמן ושותפיו בודדו עשרים ושתיים תרכובות הגנה חדשות מחיידקי אדמה ‹c62›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזה יום נולד ואקסמן? · https://archives.libraries.rutgers.edu/repositories/3/resources/610
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/medicine/1952/summary/
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/15270337/
+- המקור לא נפתח בהורדה: https://time.com/archive/6608007/medicine-strepto-settlement
+- מחלוקת שנרשמה במחקר: הנובל ב-1952 ניתן לוואקסמן בלבד, אף שאלברט שץ בודד בפועל את הסטרפטומיצין ב-1943, ואליזבת בוגי נעדרה מבקשת הפטנט.
+- מחלוקת שנרשמה במחקר: תביעת שץ ב-1950 הסתיימה בפשרה שבה ואקסמן הכיר בשץ כמגלה שותף. הסכומים שונים בין המקורות: 120,000 דולר ו-3% מהתמלוגים, או 125,000 דולר ממכירות חוץ.
+- מחלוקת שנרשמה במחקר: שץ טען שוואקסמן קיבל תמלוגים של 350,000–380,000 דולר (הנתון משתנה בין המקורות).
+- מחלוקת שנרשמה במחקר: יש מי שמייחס את הגילוי לשץ כמגלה האמיתי, ויש הטוענים שהקרדיט שייך למנהל התוכנית, ואקסמן.
+- מחלוקת שנרשמה במחקר: תאריך הלידה של ואקסמן: רוב המקורות כתבו 22 ביולי 1888, ומקור אחד כתב 20 ביולי.

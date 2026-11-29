@@ -1,0 +1,300 @@
+# דף מידע: ברוך בלומברג זיהה את נגיף צהבת B, ופיתח בדיקה לבנקי דם וחיסון שמונע סרטן כבד
+
+`baruch-blumberg-hepatitis-b` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c34** לפי המכללה המלכותית לרופאים, בלומברג ומילמן פיתחו בדיקה שבנקי דם החלו להשתמש בה ב-1971, ושיעור הזיהום בצהבת B ירד ב-25%.
+  - ציטוט: „devised a test, which blood banks began using in 1971, to screen donations and the incidence of hepatitis B infection dropped by 25%“
+  - [Royal College of Physicians, Inspiring Physicians](https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 10 · confirmed
+- **c19** לדברי בלומברג, הוא ועמיתיו המציאו את החיסון נגד HBV ב-1969, ופוקס צ'ייס רשם עליו פטנט.
+  - ציטוט: „We invented (and the Fox Chase Cancer Center had patented) the vaccine for HBV in 1969“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 32 · confirmed
+- **c27** לדברי בלומברג, עד תחילת המילניום ניתנו מעל מיליארד מנות חיסון.
+  - ציטוט: „By the turn of the millennium over a billion doses had been administered“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 34 · confirmed
+- **c46** לפי יומן פן, הגילוי הוביל לחיסון הראשון נגד צהבת B, והוא החיסון הראשון המסוגל למנוע סרטן אנושי.
+  - ציטוט: „a discovery that led to the first vaccine against hepatitis B, which was the first vaccine capable of preventing a human cancer.“
+  - [Penn Almanac, הספד, 2011](https://almanac.upenn.edu/archive/volumes/v57/n29/obit.html) · שורה 7 · confirmed
+- **c12** לפי היכל התהילה הלאומי של ממציאים, בלומברג גילה ב-1963 אנטיגן שזיהה נוכחות של צהבת B בדגימות דם.
+  - ציטוט: „Baruch Blumberg discovered an antigen in 1963 that detected the presence of hepatitis B in blood samples.“
+  - [National Inventors Hall of Fame, Baruch S. Blumberg](https://invent.org/inductees/baruch-s-blumberg) · שורה 4 · confirmed
+- **c45** לפי ה-JTA, בלומברג זכה בפרס נובל לרפואה או פיזיולוגיה ב-1976 יחד עם דניאל קרלטון גיידושק על גילוי נגיף צהבת B.
+  - ציטוט: „Blumberg won the 1976 Nobel Prize in medicine or physiology with Daniel Carleton Gajdusek for discovery of the hepatitis B virus.“
+  - [JTA, Eulogizer, 2011](https://jta.org/?p=439200) · שורה 6 · confirmed
+- **c6** בנסיעתו הראשונה לניגריה ב-1957 אספו בלומברג ועמיתיו דגימות דם מכמה אוכלוסיות, כולל הפולני הנוודים ובעלי החיים שלהם.
+  - ציטוט: „We collected blood specimens from several populations (including the nomadic pastoral Fulani and their domestic animals)“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 7 · confirmed
+- **c2** בלומברג סיפר שנולד ב-1925 בניו יורק, השני מבין שלושה ילדים של מאיר ואידה בלומברג.
+  - ציטוט: „I was born in 1925, in New York City, the second of three children of Meyer and Ida Blumberg.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 1 · confirmed
+- **c3** בלומברג סיפר שקיבל את חינוכו היסודי בישיבה דפלטבוש, בית ספר דתי עברי.
+  - ציטוט: „I received my elementary education at the Yeshiva of Flatbush, a Hebrew parochial school“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 1 · confirmed
+- **c60** לפי בלומברג, אביו שהיה עורך דין הציע לו ללמוד רפואה.
+  - ציטוט: „My father, who was a lawyer, suggested that I should go to medical school“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 3 · confirmed
+- **c61** בלומברג סיפר שהצטרף לצי האמריקאי ב-1943 וסיים את הקולג' בחסות צבאית.
+  - ציטוט: „After attending Far Rockaway High School I joined the U.S. Navy in 1943 and finished college under military auspices.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 2 · confirmed
+- **c4** בלומברג כתב שיש במחשבה היהודית הרעיון שמי שמציל חיים בודדים מציל עולם שלם, ושזה השפיע עליו.
+  - ציטוט: „there is, in Jewish thought, this idea that if you save a single life, you save the whole world, and that affected me.“
+  - [Royal College of Physicians, Inspiring Physicians](https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 11 · confirmed
+- **c5** בלומברג סיפר שבסורינאם הוא ועמיתיו התרשמו מהשונות העצומה בתגובה לזיהום בתולעת Wuchereria bancrofti.
+  - ציטוט: „We were particularly impressed with the enormous variation in the response to infection with Wuchereria bancroftia“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 4 · confirmed
+- **c8** בלומברג עבד במכונים הלאומיים לבריאות (NIH) משנת 1957 עד 1964.
+  - ציטוט: „I worked at the National Institutes of Health from 1957 until 1964.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 8 · confirmed
+- **c17** לפי הדיווח, בלומברג גילה את הנגיף כמעט במקרה, תוך כדי חקר התגובות השונות לגורמים מדבקים בין קבוצות אתניות.
+  - ציטוט: „Blumberg discovered it almost by accident, while researching the widely different responses to infectious agents among different ethnic populations“
+  - [Jewish Ledger, הספד לבלומברג](https://www.jewishledger.com/?p=4481) · שורה 31 · confirmed
+- **c7** לדברי בלומברג, גישת המחקר בשטח הובילה לגילוי כמה פולימורפיזמים חדשים ובסופו של דבר לנגיף צהבת B.
+  - ציטוט: „it eventually led to the discovery of several new polymorphisms and, in due course, the hepatitis B virus.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 7 · confirmed
+- **c13** האנטיגן נקרא על שם דגימת דם של מטופל אבוריג'יני אוסטרלי, שהגיבה עם נוגדן בסרום של חולה המופיליה אמריקאי.
+  - ציטוט: „The antigen was named for an Indigenous Australian patient’s blood sample, which reacted with an antibody in the serum of an American hemophilia patient.“
+  - [National Inventors Hall of Fame, Baruch S. Blumberg](https://invent.org/inductees/baruch-s-blumberg) · שורה 4 · confirmed
+- **c18** לפי The Scientist, בדמו של אבוריג'יני באוסטרליה מצא בלומברג את מה שזיהה מאוחר יותר כאנטיגן השטח של הנגיף.
+  - ציטוט: „His journeys led him to Australia where, in the blood of an aborigine, he found what he'd later identify as the surface antigen of the virus.“
+  - [The Scientist, Baruch Blumberg dies, 2011](https://www.the-scientist.com/baruch-blumberg-dies-42577) · שורה 7 · confirmed
+- **c10** בלומברג הגיע ב-1964 למכון לחקר הסרטן כדי להקים תוכנית למחקר קליני.
+  - ציטוט: „I came to The Institute for Cancer Research in 1964 to start a program in clinical research.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 9 · confirmed
+- **c11** בלומברג סיפר שהקים קבוצת חוקרים מתחומים ומארצות רבות שביצעו יחד את העבודה על אנטיגן אוסטרליה.
+  - ציטוט: „we built up a group of investigators from various disciplines and from many countries“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 10 · confirmed
+- **c9** בלומברג כתב שעמיתו טום לונדון היה תורם חיוני לעבודה על אנטיגן אוסטרליה וצהבת B, ושבלעדיו לא ניתן היה לבצעה.
+  - ציטוט: „Tom was an essential contributor to the work on Australia antigen and hepatitis B, and without him it could not have been done.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 8 · confirmed
+- **c56** בלומברג כתב שכשהחל את מחקריו כמעט לא היו ראיות לקשר בין האנטיגן והנגיף לסרטן.
+  - ציטוט: „When I started the research on blood polymorphisms, the Australia antigen, and later the hepatitis B virus, there was little evidence that it had any relation to cancer.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 27 · confirmed
+- **c33** לפי בלומברג, תוך כמה שנים כמעט הוכחדה בארצות הברית ובמדינות רבות נוספות דלקת כבד שנגרמה מ-HBV לאחר עירוי דם.
+  - ציטוט: „Within a few years, post transfusion hepatitis due to HBV had been essentially eliminated in the United States and many other countries.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 18 · confirmed
+- **c50** לפי Infection Control Today, בלומברג ועמיתו אירווינג מילמן יצרו את חיסון צהבת B הראשון.
+  - ציטוט: „He and a colleague, Irving Millman, also created the first retroviral vaccine for protection from hepatitis B.“
+  - [Infection Control Today, 2011](https://www.infectioncontroltoday.com/view/nobel-winner-and-discoverer-hepatitis-b-virus-dies-85) · שורה 9 · confirmed
+- **c51** לפי פוקס צ'ייס, החוקרים פיתחו דרך חדשה לייצר חיסון באמצעות איסוף החלבון החיצוני של הנגיף מדם נשאים כרוניים.
+  - ציטוט: „They also devised a new way to make a vaccine against the virus, harvesting its outer protein from the blood of chronic carriers.“
+  - [Cancer History Project](https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/) · שורה 13 · confirmed
+- **c22** החיסון הופק מחלקיקי אנטיגן שטח קטנים של HBV שנוצרו בתאי כבד של המארח האנושי.
+  - ציטוט: „The vaccine was made from small HBV surface antigen particles, made in the liver cells of the human host“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 32 · confirmed
+- **c55** בלומברג סיפר שמוסד NIH, שמימן חלק גדול מהמחקר, שמר על הזכויות בפטנט בארה"ב ואילו פוקס צ'ייס קיבל את הזכויות בחו"ל.
+  - ציטוט: „The National Institutes of Health, who had financed much of the research, retained the domestic rights to the patent but granted FCCC the foreign rights.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 32 · confirmed
+- **c23** בלומברג כתב שניסוי השדה בחיסון בוצע על ידי ד"ר וולף שמונס ועמיתיו בבנק הדם של ניו יורק.
+  - ציטוט: „That task was undertaken by Dr. Wolf Szmuness and his colleagues at the New York Blood Bank.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 33 · confirmed
+- **c24** לפי בלומברג, שמונס הראה שהחיסון יעיל מאוד, עם שיעור הגנה של מעל 90%, ונראה שאין לו תופעות לוואי מזיקות.
+  - ציטוט: „He showed that the vaccine was highly effective – over 90% protection rate – and it appeared to have no deleterious side effects.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 33 · confirmed
+- **c72** לפי הנצחתו בהיכל התהילה, בלומברג ומילמן פיתחו יחד חיסון נגד הנגיף, והוא היה הראשון נגד סוג מרכזי של סרטן.
+  - ציטוט: „Together Blumberg and Irving Millman developed a vaccine against the virus.“
+  - [National Inventors Hall of Fame, Baruch S. Blumberg](https://invent.org/inductees/baruch-s-blumberg) · שורה 5 · confirmed
+- **c26** בלומברג כתב שלאחר היסוס בשל העלות הראשונית הגבוהה, תוכניות חיסון לאומיות כלליות הפכו נפוצות.
+  - ציטוט: „After some hesitation in its use because of the initial high cost, universal national vaccination programs became widespread.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 33 · confirmed
+- **c29** לפי בלומברג, עד מאי 2003 היו ל-151 מתוך 192 המדינות החברות בארגון הבריאות העולמי (79%) תוכניות חיסון לאומיות.
+  - ציטוט: „by May 2003, 151 (79%) of the 192 members countries of WHO had national vaccination programs“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 34 · confirmed
+- **c30** לפי בלומברג, במחקר בסין ירד שיעור נשאי HBV מ-16.3% לפני החיסון ל-1.4% לאחר שהתוכנית פעלה כמה שנים.
+  - ציטוט: „in a study in China the prevalence of HBV carriers dropped from the pre-vaccination prevalence of 16.3% to 1.4%“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 34 · confirmed
+- **c31** לפי בלומברג, במחקר בטייוואן ירד שיעור סרטן הכבד בשני שלישים לאחר עשור של תוכנית החיסון.
+  - ציטוט: „In a study in Taiwan, the incidence of HCC dropped by two thirds after the program had been in place for only a decade.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 35 · confirmed
+- **c32** לפי המכללה המלכותית לרופאים, שיעור הזיהום הכרוני בקרב ילדים בטייוואן ירד מ-15 אחוזים לפחות מאחוז אחד.
+  - ציטוט: „the chronic infection rate among children in, for example, Taiwan, dropped from 15 per cent to less than one per cent“
+  - [Royal College of Physicians, Inspiring Physicians](https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 11 · confirmed
+- **c37** בלומברג סיפר שד"ר פסקוויני הודה לו על הצלת כ-9000 חיים בשנה באיטליה.
+  - ציטוט: „thanked me for saving some 9000 lives per year in Italy“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 30 · confirmed
+- **c35** לפי בלומברג, מחקר בטייוואן הראה שלנשאי HBV סיכון גבוה פי יותר מ-200 לפתח סרטן כבד לעומת מי שאינם נשאים.
+  - ציטוט: „carriers of HBV had more than a 200 times higher risk of developing HCC than controls who were not carriers.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 19 · confirmed
+- **c36** בלומברג כתב שבמחקר בת'יאס שבסנגל הוכח שילדים נדבקו לעיתים קרובות מאמהות נשאיות, כנראה בלידה או זמן קצר אחריה.
+  - ציטוט: „we showed that children were often infected by their HBV carrier mothers, probably at the time of birth or soon afterwards“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 29 · confirmed
+- **c73** לפי בלומברג, בסנגל נחקר ב-20 שנה הקשר בין HBV לסרטן הכבד, והמחקר סייע לקבוע קריטריונים לתוכנית חיסון.
+  - ציטוט: „Our work contributed to the understanding of the etiological association of HBV with HCC and we helped to establish some of the criterion for a vaccination program.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 29 · confirmed
+- **c52** לפי פוקס צ'ייס, מקובל כיום שהנגיף גורם לפחות ל-80% ממקרי סרטן הכבד ולמקרים רבים של שחמת.
+  - ציטוט: „The virus is now thought to cause at least 80% of liver cancers as well as many cases of cirrhosis.“
+  - [Cancer History Project](https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/) · שורה 15 · confirmed
+- **c38** בלומברג סיפר שלאחר פרס נובל הוזמן לסין, ושלדעתו ההזמנה נבעה מהפרס.
+  - ציטוט: „Soon after the award of the Nobel Prize in 1976, I received an invitation from the Association to visit China as their guest for several weeks.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 23 · confirmed
+- **c39** בביקורו בסין ב-1977 סיפר בלומברג על התקדמות המחקר ב-HBV, תיאר בדיקת דם תורמים ומסר עותק מפטנט החיסון.
+  - ציטוט: „I told them of the recent advances in HBV research, described the procedures in place for testing donor blood, and gave them a copy of our HBV vaccine patent“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 24 · confirmed
+- **c40** בלומברג סיפר שחיבר את הסינים עם מרק, שקיבלה רישיון לייצור החיסון.
+  - ציטוט: „I put them in contact with Merck & Company, Inc. whom we had licensed to produce the HBV vaccine“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 24 · confirmed
+- **c41** בלומברג כתב שלדעתו, אף שקשה להיות בטוח, ביקורו האיץ את המחקר ב-HBV בסין.
+  - ציטוט: „I believe, though of course it is difficult to be certain, that my visit accelerated the research on HBV“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 24 · confirmed
+- **c42** בטייוואן הציע בלומברג לשמור בהקפאה את הפלזמה של תורמים נשאיים כדי שתשמש בעתיד לייצור חיסון.
+  - ציטוט: „I suggested that they acquire deep freeze units, store the separated plasma“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 26 · confirmed
+- **c43** בלומברג סיפר שנפגש ב-20.1.86 עם ראש ממשלת הודו ראג'יב גנדי כדי להציג את ממצאיו על בעיית הצהבת.
+  - ציטוט: „On 01.20.86 I met with the Prime Minster, Rajiv Ghandi“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 41 · confirmed
+- **c44** בדוח להודו המליץ בלומברג להקים בתי ספר לבריאות הציבור ברמת תואר מתקדם.
+  - ציטוט: „I recommended the establishment of graduate level Schools of Public Health.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 41 · confirmed
+- **c47** לפי ועדת נובל, כפי שצוטטה ב-JTA, בלומברג "עשה תגליות שנתנו לנו תובנות חדשות על מנגנוני מחלות מדבקות".
+  - ציטוט: „made discoveries giving us new views on mechanisms of infectious diseases. The impact of your conceptual reformulations is wide.“
+  - [JTA, Eulogizer, 2011](https://jta.org/?p=439200) · שורה 6 · confirmed
+- **c71** לפי הספד בפן, ב-1977 מונה בלומברג לפרופסור יוקרתי לרפואה ולאנתרופולוגיה באוניברסיטת פנסילבניה.
+  - ציטוט: „He was given the distinction of University Professor of Medicine and Anthropology in 1977.“
+  - [Penn Almanac, הספד, 2011](https://almanac.upenn.edu/archive/volumes/v57/n29/obit.html) · שורה 9 · confirmed
+- **c63** ב-1989 בלומברג נבחר למאסטר של בליול קולג' באוקספורד, והיה המאסטר האמריקאי הראשון.
+  - ציטוט: „returned in 1989 to become their first master of American nationality“
+  - [Royal College of Physicians, Inspiring Physicians](https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 12 · confirmed
+- **c66** לפי פוקס צ'ייס, בלומברג זכה לכבודים רבים, בהם בחירה לאקדמיה הלאומית למדעים, לאגודה הפילוסופית האמריקאית ולהיכל התהילה של הממציאים.
+  - ציטוט: „and he received many subsequent honors, including election to the National Academy of Sciences, the American Philosophical Society, and the National Inventors Hall of Fame.“
+  - [Cancer History Project](https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/) · שורה 9 · confirmed
+- **c69** לפי קרן צהבת B, בלומברג היה ממייסדי הקרן ושימש בה כחוקר נכבד.
+  - ציטוט: „Dr. Blumberg co-founded the Hepatitis B Foundation and served the Foundation as a Trustee Distinguished Scholar.“
+  - [Hepatitis B Foundation](https://www.hepb.org/blog/?p=98) · שורה 1 · confirmed
+- **c67** לפי הצמד The Scientist, נאס"א ביקשה מבלומברג להיות מנהל המכון לאסטרוביולוגיה.
+  - ציטוט: „Later NASA would ask him to be the founding director of its Astrobiology Institute“
+  - [The Scientist, Baruch Blumberg dies, 2011](https://www.the-scientist.com/baruch-blumberg-dies-42577) · שורה 9 · confirmed
+- **c48** ג'ונתן צ'רנוף ממרכז פוקס צ'ייס אמר שבלומברג כנראה מנע יותר סרטן מכל מדען אחר בהיסטוריה.
+  - ציטוט: „Barry probably was responsible for preventing more cancers than any scientist that ever lived.“
+  - [The Scientist, Baruch Blumberg dies, 2011](https://www.the-scientist.com/baruch-blumberg-dies-42577) · שורה 7 · confirmed
+- **c49** לפי WHYY, צ'רנוף אמר שבלומברג המשיך וביצע את הצעד הבא, פיתוח חיסון שמונע מאנשים להיות חולים.
+  - ציטוט: „Chernoff said Blumberg “closed the loop” on the virus by taking the next step and developing a vaccine to prevent people from becoming ill with it.“
+  - [WHYY, Philadelphia Nobel winner dies, 2011](https://whyy.org/articles/philadelphia-nobel-winner-dies) · שורה 4 · confirmed
+- **c68** לפי ה-JTA, בלומברג מת ב-5 באפריל בעת שהיה בכנס של נאס"א, בגיל 85.
+  - ציטוט: „died April 5 while at a NASA conference. He was 85.“
+  - [JTA, Eulogizer, 2011](https://jta.org/?p=439200) · שורה 5 · confirmed
+- **c70** בהספד נאמר שבלומברג היה בן 85 במותו והיה נשוי 57 שנים.
+  - ציטוט: „Blumberg is survived by his wife of 57 years, the former Jean Liebesman“
+  - [Jewish Ledger, הספד לבלומברג](https://www.jewishledger.com/?p=4481) · שורה 31 · confirmed
+- **c16** לפי The Scientist, גילוי האנטיגן נתקל בתחילה בהתנגדות משום שבלומברג לא היה חוקר צהבת ידוע.
+  - ציטוט: „Blumberg's discovery of the HBV antigen initially met with resistance because he was not a known hepatitis researcher at the time.“
+  - [The Scientist, Baruch Blumberg dies, 2011](https://www.the-scientist.com/baruch-blumberg-dies-42577) · שורה 9 · confirmed
+- **c15** לפי הדיווח, מאמרו של בלומברג מ-1967 על גילוי הנגיף נדחה על ידי Annals of Internal Medicine, בעיקר כי היה ביוכימאי ולא וירולוג.
+  - ציטוט: „Although his 1967 paper reporting his discovery of the virus was rejected by the Annals of Internal Medicine, largely because he was a biochemist, not a virologist“
+  - [Jewish Ledger, הספד לבלומברג](https://www.jewishledger.com/?p=4481) · שורה 31 · confirmed
+- **c20** בלומברג הסביר שחיסונים אינם מוצר מושך לחברות תרופות משום שלעיתים קרובות משתמשים בהם פעם אחת או כמה פעמים בלבד.
+  - ציטוט: „Vaccines are not an attractive product for pharmaceutical companies in that they are often used once or only a few times“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 32 · confirmed
+- **c54** לפי המכללה המלכותית לרופאים, מרק הסכימה לבסוף לייצר את החיסון והוא הפך זמין מסחרית ב-1981.
+  - ציטוט: „Eventually Merck and Co agreed to manufacture the vaccine and it became commercially available in 1981“
+  - [Royal College of Physicians, Inspiring Physicians](https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 11 · confirmed
+- **c58** בלומברג כתב שבשנות ה-80 המאוחרות החל לחפש תרופה בצמחי מרפא, ובחר בצמח Phyllanthus amarus.
+  - ציטוט: „This decreased the number of candidate plants and we finally chose a small weedy plant, Phyllanthus amarus for further study.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 36 · confirmed
+- **c59** לדברי בלומברג, ניסוי ראשון בהודו הראה השפעה קלינית מרשימה של הצמח, אך ניסויים מאוחרים יותר באסיה לא אישרו זאת.
+  - ציטוט: „This first trial showed an impressive clinical effect. However, subsequent trials in other Asian locations did not confirm the results.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 39 · confirmed
+- **c14** לפי מרכז הסרטן פוקס צ'ייס, בלומברג קיבל את פרס נובל על גילוי נגיף צהבת B ב-1967.
+  - ציטוט: „Blumberg was awarded the 1976 Nobel Prize in medicine for his 1967 discovery of the hepatitis B virus“
+  - [Cancer History Project](https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/) · שורה 9 · confirmed
+- **c28** לפי Infection Control Today, מעל מיליארד מנות חיסון ניתנו מאז 1982.
+  - ציטוט: „Over 1 billion doses of the vaccine have been administered since 1982“
+  - [Infection Control Today, 2011](https://www.infectioncontroltoday.com/view/nobel-winner-and-discoverer-hepatitis-b-virus-dies-85) · שורה 9 · confirmed
+- **c64** בלומברג סיפר שהגיע לבליול ב-17 בספטמבר 1989 כדי להתחיל את כהונתו.
+  - ציטוט: „Jean and I came to Balliol in September 17, 1989 to begin my term of office.“
+  - [NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg](https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/) · שורה 45 · confirmed
+- **c65** לפי פוקס צ'ייס, מאוקטובר 1989 עד 1994 היה בלומברג מאסטר בליול קולג'.
+  - ציטוט: „From October 1989 until 1994, Blumberg was also master of Balliol College“
+  - [Cancer History Project](https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/) · שורה 10 · confirmed
+- **c74** לפי הקרן לצהבת B (Hepatitis B Foundation), ב-1981 אישר ה-FDA חיסון מתוחכם יותר לצהבת B, שמקורו בפלזמה, לשימוש בבני אדם.
+  - ציטוט: „In 1981, the FDA approved a more sophisticated plasma-derived hepatitis B vaccine for human use.“
+  - [Hepatitis B Foundation, History of the Hepatitis B Vaccine](https://hepb.org/prevention-and-diagnosis/vaccination/history-of-hepatitis-b-vaccine) · שורה 32 · confirmed
+- **c77** הכרה: פרס נובל לרפואה, 1976
+  - ציטוט: „Joint winner of the 1976 Nobel prize in physiology or medicine“
+  - [Jewish Virtual Library: Baruch Blumberg](https://history.rcp.ac.uk/inspiring-physicians/baruch-samuel-blumberg) · שורה 11 · confirmed
+
+## מקורות (13)
+
+- **src2** Royal College of Physicians, Inspiring Physicians · reference · https://history.rcplondon.ac.uk/inspiring-physicians/baruch-samuel-blumberg
+- **src3** NobelPrize.org, אוטוביוגרפיה של Baruch S. Blumberg · official · https://www.nobelprize.org/prizes/medicine/1976/blumberg/biographical/
+- **src4** Penn Almanac, הספד, 2011 · organisation · https://almanac.upenn.edu/archive/volumes/v57/n29/obit.html
+- **src5** National Inventors Hall of Fame, Baruch S. Blumberg · organisation · https://invent.org/inductees/baruch-s-blumberg
+- **src6** JTA, Eulogizer, 2011 · press · https://jta.org/?p=439200
+- **src7** Jewish Ledger, הספד לבלומברג · press · https://www.jewishledger.com/?p=4481
+- **src8** The Scientist, Baruch Blumberg dies, 2011 · press · https://www.the-scientist.com/baruch-blumberg-dies-42577
+- **src9** Infection Control Today, 2011 · press · https://www.infectioncontroltoday.com/view/nobel-winner-and-discoverer-hepatitis-b-virus-dies-85
+- **src10** Cancer History Project · reference · https://cancerhistoryproject.com/people/baruch-s-blumberg-md-phd-wins-nobel-prize-in-medicine-for-his-discovery-of-the-hepatitis-b-virus/
+- **src11** Hepatitis B Foundation · organisation · https://www.hepb.org/blog/?p=98
+- **src12** WHYY, Philadelphia Nobel winner dies, 2011 · press · https://whyy.org/articles/philadelphia-nobel-winner-dies
+- **src13** Hepatitis B Foundation, History of the Hepatitis B Vaccine · organisation · https://hepb.org/prevention-and-diagnosis/vaccination/history-of-hepatitis-b-vaccine
+- **src14** Jewish Virtual Library: Baruch Blumberg · reference · https://history.rcp.ac.uk/inspiring-physicians/baruch-samuel-blumberg
+
+## תמונות (16)
+
+- **m2** דיוקן בשחור-לבן של ברוך בלומברג מ-1976, פניו נשענות על אגרופיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruch_Samuel_Blumberg_1976.jpg · Wikimedia Commons · קרדיט: Eddie Adams · רישיון: Public domain
+- **m3** בלומברג יושב ליד שולחן עץ וידיו שלובות, בצילום דיוקן של נאס"א מ-1999.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruch_Samuel_Blumberg_by_Tom_Trower_%28NASA%29.jpg · Wikimedia Commons · קרדיט: Tom Trower (NASA) · רישיון: Public domain
+- **m4** בלומברג מדבר ומניע את ידיו במסיבת עיתונאים במרכז המחקר איימס של נאס"א במאי 1999, עם היותו מנהל הראשון של מכון האסטרוביולוגיה של נאס"א.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruch_Samuel_Blumberg_by_Dominic_Hart_%28NASA%29.jpg · Wikimedia Commons · קרדיט: Dominic Hart (NASA) · רישיון: Public domain
+- **m5** בלומברג יושב באולם כנס, ליד אישה, בסדנה של המעבדה הלאומית של תחנת החלל הבינלאומית באוקטובר 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruch_Samuel_Blumberg_high_res_by_Dominic_Hart_%28NASA%29.jpg · Wikimedia Commons · קרדיט: Dominic Hart (NASA) · רישיון: Public domain
+- **m7** צילום בשחור-לבן משולחן אוכל בערב הסטודנטים של מפגש חתני נובל ברפואה, 1978, שבו השתתף בלומברג.
+  - מקור: https://commons.wikimedia.org/wiki/File:1978_Medizin_26._Juni_bis_30._Juni%3B_Studentenabend_Gespr%C3%A4che_mit_Laureaten-_Baruch_S._Blumberg_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111218.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m8** צילום בשחור-לבן מאולם לפני פתיחת מפגש חתני נובל ברפואה ב-1978, שבו נכח בלומברג.
+  - מקור: https://commons.wikimedia.org/wiki/File:1978_Medizin_26._Juni_bis_30._Juni%3B_Vor_der_Er%C3%B6ffnung-_Baruch_S._Blumberg%2C_Lady_Krebs%2C_Sir_Hans_A._Krebs-_dahinter_Sir_Bernard_Katz%2C_Friedrich_A._v._H_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111201h.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m14** קופסת חיסון לצהבת B מתוצרת יפנית, מסוג רקומביננטי
+  - מקור: https://commons.wikimedia.org/wiki/File:Bimmuge-Hepatitis_B_Vaccines.jpg · Wikimedia Commons · קרדיט: melvil · רישיון: CC BY-SA 4.0
+- **m15** מזרק מלא מראש של חיסון Engerix B נגד צהבת B
+  - מקור: https://commons.wikimedia.org/wiki/File:Engerix_B_%28Hepatitis_B%29_vaccine.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m17** אריזה, מזרק ובקבוקון של חיסון Infanrix hexa, שכולל רכיב נגד צהבת B
+  - מקור: https://commons.wikimedia.org/wiki/File:Infanrix_hexa_%28gsk%29.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m18** אריזה ומזרק של חיסון Twinrix לילדים, נגד צהבת A ו-B
+  - מקור: https://commons.wikimedia.org/wiki/File:Twinrix.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m19** חובשת בצי האמריקאי מזריקה חיסון לצהבת B למלח על נושאת מטוסים, 2005
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_050602-N-0555B-006_Hospital_Corpsman_3rd_Class_Natasha_Wooden_administers_a_Hepatitis-B_vaccine_to_a_Sailors_aboard_the_Nimitz_class_aircraft_carrier_USS_Ronald_Reagan_%28CVN_76%29.jpg · Wikimedia Commons · קרדיט: Christopher D. Blachly · רישיון: Public domain
+- **m20** חיילת בצי האמריקאי מזריקה חיסון לצהבת B לחייל על נושאת מטוסים, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_070406-N-5627R-326_Airman_Sandra_Valdovinos%2C_from_Delano%2C_Calif.%2C_administers_Airman_Adam_Helton%2C_from_Mesa%2C_Ariz.%2C_a_Hepatitis_B_vaccine.jpg · Wikimedia Commons · קרדיט: U.S. Navy Photo by Mass Communication Specialist 3rd Class Joanna M. Rippee · רישיון: Public domain
+- **m21** אריזה, מזרק ומחט של חיסון משולב Twinrix למבוגרים
+  - מקור: https://commons.wikimedia.org/wiki/File:Twinrix_GlaxoSmithKline_-_i-hepA_%26_r-hepB-S-Ag_-_doos_Terumo-naald_spuiten.JPG · Wikimedia Commons · קרדיט: Bios · רישיון: CC BY-SA 3.0
+- **m22** לוח בדיקת ELISA לאיתור אנטיגן של צהבת B, עם בארות שחלקן שינו צבע
+  - מקור: https://commons.wikimedia.org/wiki/File:HBsAg_ELISA.jpg · Wikimedia Commons · קרדיט: Ajay Kumar Chaurasiya · רישיון: CC BY-SA 4.0
+- **m23** בדיקה מהירה לאיתור אנטיגן צהבת B בדם, עם שני פסים אדומים
+  - מקור: https://commons.wikimedia.org/wiki/File:HBsAg_test-_positive.jpg · Wikimedia Commons · קרדיט: Ajay Kumar Chaurasiya · רישיון: CC BY-SA 4.0
+- **m24** ערכות בדיקה מהירות לאיתור HIV, צהבת B וצהבת C
+  - מקור: https://commons.wikimedia.org/wiki/File:HIV%2C_HBsAg_and_HCV_Rapid_Test_Devices.jpg · Wikimedia Commons · קרדיט: Ajay Kumar Chaurasiya · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m9** בלומברג, חתן פרס נובל 1976, מספר בראיון של הקולג' לרופאים בפילדלפיה על ראשית עבודתו ועל אנטיגן אוסטרליה. · https://www.youtube.com/watch?v=boDpa9rBXrQ · CollegeofPhysicians
+- **m10** בלומברג מספר בראיון ארוך של Web of Stories על הקשר בין אנטיגן אוסטרליה לצהבת. · https://www.youtube.com/watch?v=-22dkyv7KGE · Web of Stories - Life Stories of Remarkable People
+- **m11** בלומברג מספר בראיון של Web of Stories על פיתוח החיסון נגד צהבת. · https://www.youtube.com/watch?v=oB2t88gr1EI · Web of Stories - Life Stories of Remarkable People
+- **m12** בלומברג מספר בראיון של Web of Stories על תוכניות החיסון נגד צהבת בעולם. · https://www.youtube.com/watch?v=CgDz54fXGJA · Web of Stories - Life Stories of Remarkable People
+- **m13** בלומברג מספר בראיון של Web of Stories על חקר התפשטות הצהבת בסין. · https://www.youtube.com/watch?v=xQGoejZq4DE · Web of Stories - Life Stories of Remarkable People
+
+## מחלוקות (3)
+
+- באיזו שנה התגלה האנטיגן או הנגיף?
+  - היכל התהילה הלאומי של ממציאים: האנטיגן התגלה ב-1963 ‹c12›
+  - פוקס צ'ייס, כפי שמובא ב-Cancer History Project: נובל ניתן על גילוי הנגיף ב-1967 ‹c14›
+- מאיזו נקודה נספרות מיליארד מנות החיסון?
+  - בלומברג: מעל מיליארד מנות ניתנו עד תחילת המילניום ‹c27›
+  - Infection Control Today: מעל מיליארד מנות ניתנו מאז 1982 ‹c28›
+- מתי החל בלומברג את כהונתו בבליול?
+  - בלומברג: הגיע לבליול ב-17 בספטמבר 1989 כדי להתחיל את כהונתו ‹c64›
+  - פוקס צ'ייס: היה מאסטר בליול מאוקטובר 1989 עד 1994 ‹c65›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): מתי אושר החיסון ומתי היה זמין? · https://hepb.org/prevention-and-diagnosis/vaccination/history-of-hepatitis-b-vaccine
+- המקור לא נפתח בהורדה: https://www.union.edu/news/stories/201104/Baruch-Blumberg-Who-Discovered-and-Tackled-Hepat
+- המקור לא נפתח בהורדה: https://www.britannica.com/biography/Baruch-S-Blumberg
+- מחלוקת שנרשמה במחקר: תאריכי הגילוי משתנים בין המקורות (1963, 1964, 1965, 1967), והקישור לנגיף היה בתחילה השערה בלבד.
+- מחלוקת שנרשמה במחקר: נוסח מקורות אחדים מייחס לו את זיהוי הנגיף והחיסון לבדו, אבל הם פותחו עם Irving Millman ועמיתים נוספים.
+- מחלוקת שנרשמה במחקר: גיל במותו: 85 לפי רוב המקורות, 86 לפי מקור אחד.
+- מחלוקת שנרשמה במחקר: הוא אמריקאי יהודי ולא ישראלי, ולכן הכללתו באתר מבוססת על היותו יהודי.

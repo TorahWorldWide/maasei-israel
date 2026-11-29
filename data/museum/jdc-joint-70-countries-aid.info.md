@@ -1,0 +1,393 @@
+# דף מידע: הג'וינט, ארגון סיוע יהודי מניו יורק, מסייע גם לקהילות לא-יהודיות אחרי אסונות
+
+`jdc-joint-70-countries-aid` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (85)
+
+- **c10** הג'וינט נוסד ב-27 בנובמבר 1914 בניו יורק.
+  - ציטוט: „On November 27, 1914, they founded the American Jewish Joint Distribution Committee“
+  - [United States Holocaust Memorial Museum Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/american-jewish-joint-distribution-committee-and-refugee-aid) · שורה 16 · confirmed
+- **c2** לפי ארכיון הג'וינט, הארגון פעיל כיום ביותר מ-70 מדינות ופועל עם שותפיו להקלת רעב ומצוקה והצלת יהודים בסכנה.
+  - ציטוט: „Active today in more than 70 countries, JDC and its partners work to alleviate hunger and hardship, rescue Jews in danger“
+  - [JDC Archives, History of JDC](https://archives.jdc.org/?p=53805) · שורה 17 · confirmed
+- **c3** לפי ארכיון הג'וינט, פעילות הארגון חורגת מעבר לקהילה היהודית העולמית ומספקת סיוע לא-עדתי באסונות וסיוע פיתוח ארוך טווח ברחבי העולם.
+  - ציטוט: „reach extends beyond the global Jewish community by providing non-sectarian disaster relief and long-term development assistance worldwide“
+  - [JDC Archives, History of JDC](https://archives.jdc.org/?p=53805) · שורה 17 · confirmed
+- **c43** הודעת הג'וינט ב-6 בפברואר 2023 מסרה שהארגון משתף פעולה עם הקהילה היהודית בטורקיה כדי להגיב לרעידות האדמה.
+  - ציטוט: „The American Jewish Joint Distribution Committee (JDC) is partnering with the Jewish Community of Turkey“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 5 · confirmed
+- **c27** הג'וינט סיפק מקלט ליותר מ-2,000 אנשים בחדרי מלון, אוהלים, מכולות ומעונות שהוסבו.
+  - ציטוט: „provide shelter to more than 2,000 people in hotel rooms, tents, containers, and converted dormitories“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 21 · confirmed
+- **c16** מנהל תגובת האסונות של הג'וינט, מיקי נועם-אלון, מדווח על יותר מ-15 שנות ניסיון בארגון התערבויות הומניטריות מורכבות ברחבי העולם.
+  - ציטוט: „has more than 15 years of experience organizing and executing complex humanitarian interventions around the globe“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 4 · confirmed
+- **c31** בשיתוף קרן בולבולזאדה הושק פרויקט תפירה לנשים בערי המכולות.
+  - ציטוט: „In partnership with the Bülbülzade Foundation, we launched a sewing project for women living in the container cities.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 23 · confirmed
+- **c32** לפי נועם-אלון, גם שנתיים אחרי הרעידה סדנאות התפירה משמשות מרכז קהילתי רב-תכליתי לנשים וילדים עקורים.
+  - ציטוט: „Even now, two years after the earthquake, the sewing workshops serve as a vital multi-purpose community center“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 24 · confirmed
+- **c44** לפי ההודעה לעיתונות, תוכניות הסיוע באסונות של הג'וינט ממומנות בקריאות מיוחדות של הפדרציות היהודיות של צפון אמריקה ועשרות אלפי תורמים פרטיים.
+  - ציטוט: „are funded by special appeals of the Jewish Federations of North America and tens of thousands of individual donors to JDC“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 8 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, הג'וינט הוא ארגון סיוע ורווחה יהודי-אמריקאי עצמאי ובלתי פוליטי, המספק סיוע חירום וסיוע ארוך טווח.
+  - ציטוט: „independent, non-political American Jewish relief and welfare organization dedicated to providing both emergency aid and long-term assistance“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 6 · confirmed
+- **c74** לפי מוזיאון השואה האמריקאי, הג'וינט סייע ליותר מ-190,000 יהודים לעזוב את גרמניה בין 1933 ל-1939.
+  - ציטוט: „JDC efforts were instrumental in assisting at least 190,000 Jews to leave Germany between 1933 and 1939“
+  - [United States Holocaust Memorial Museum Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/american-jewish-joint-distribution-committee-and-refugee-aid) · שורה 21 · confirmed
+- **c75** לפי האנציקלופדיה היהודית, עד 1939 הג'וינט סייע ליותר מ-100,000 פליטים להגר מגרמניה.
+  - ציטוט: „By 1939, jdc had helped more than 100,000 refugees emigrate from Germany.“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 26 · confirmed
+- **c73** לפי האנציקלופדיה היהודית, ב-1939 הג'וינט הושיע את נוסעי האוניה סנט לואיס בכך שסידר את קבלתם באנגליה, הולנד, בלגיה וצרפת.
+  - ציטוט: „jdc arranged for the passengers to be accepted by England, Holland, Belgium, and France, so they would not have to return to Germany“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 24 · confirmed
+- **c78** לפי האנציקלופדיה היהודית, ב-1949 מימן הג'וינט את מבצע שטיח הקסמים, שבו הוטסו כ-50,000 יהודי תימן מעדן לישראל.
+  - ציטוט: „In 1949 jdc financed Operation Magic Carpet, the airlift of some 50,000 Yemenite Jews from Aden to Israel“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 43 · confirmed
+- **c77** לפי מוזיאון השואה האמריקאי, במבצע שטיח הקסמים הוטסו 46,000 יהודים מתימן מעדן.
+  - ציטוט: „including 46,000 from Yemen flown in from the British colony Aden in Operation “Magic Carpet.”“
+  - [United States Holocaust Memorial Museum Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/american-jewish-joint-distribution-committee-and-refugee-aid) · שורה 32 · confirmed
+- **c12** לפי האנציקלופדיה היהודית, פעילות הג'וינט העולמית כוללת לא-יהודים לצד יהודים.
+  - ציטוט: „global activities include non-Jews as well as Jews“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 70 · confirmed
+- **c11** לפי האנציקלופדיה היהודית, בשנת 1986 הקים הג'וינט את תוכנית הפיתוח הבינלאומית כדי לתת מענה לצרכים דחופים של אוכלוסיות ברחבי העולם בעקבות אסונות.
+  - ציטוט: „In 1986, jdc established the International Development Program (idp), to meet the urgent needs of populations around the world following natural or other disasters.“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 70 · confirmed
+- **c5** הג'וינט מתאר את עצמו כ'הידיים היהודיות' שעוזרות לקהילות מכל הרקעים והדתות לשקם את עצמן לאחר אסון.
+  - ציטוט: „we are the Jewish hands who help communities of all backgrounds and faiths rebuild“
+  - [JDC, Global Crises Response](https://www.jdc.org/our-work/global-crises-response/) · שורה 3 · confirmed
+- **c56** לפי נועם-אלון, אסון טבע משפיע על כל מי שנקרא בדרכו ללא קשר לזהותו.
+  - ציטוט: „an earthquake, cyclone, or tsunami affects everyone in its path, regardless of their identity“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 47 · confirmed
+- **c55** לפי ליפשטיין מארגון אולם, ערכים יהודיים מניעים ארגונים רבים להזדרז לסייע ומחייבים להושיט עזרה מעבר לקהילה.
+  - ציטוט: „As Jews, when we are lucky enough to have the capacity to extend our giving beyond our community, we must fulfill our moral responsibility“
+  - [eJewishPhilanthropy, ארגונים יהודיים וישראליים בסיוע לרעידת האדמה](https://ejewishphilanthropy.com/jewish-and-israeli-humanitarian-organizations-join-earthquake-relief-efforts/) · שורה 11 · confirmed
+- **c17** נועם-אלון מתאר את רעידת האדמה בטורקיה בפברואר 2023 כרעידה בעוצמה 7.8 שקרעה את המדינה.
+  - ציטוט: „but this was Turkey in February 2023. A magnitude-7.8 earthquake had just ripped the country apart“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 9 · confirmed
+- **c18** לפי נועם-אלון, ב-103 שניות נהרגו בטורקיה יותר מ-50,000 בני אדם וקרסו 500,000 מבנים.
+  - ציטוט: „all it took was 103 seconds— less than two minutes — for more than 50,000 people to perish and 500,000 buildings to collapse“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 16 · confirmed
+- **c19** לפי נועם-אלון, הרעש כיסה 1,000 קילומטרים רבועים ומעל 13 מיליון בני אדם נפגעו.
+  - ציטוט: „The earthquake encompassed 1,000 square kilometers, and over 13 million people were affected.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 16 · confirmed
+- **c41** לפי הודעת הג'וינט לעיתונות, הקהילה היהודית המקומית בטורקיה הובילה במשך עשרות שנים מאמצי סיוע לשכניה, והג'וינט תומך בה זה שנים.
+  - ציטוט: „longstanding support and cooperation with the 15,000-person local Jewish community, who have led disaster response efforts aiding their neighbors for many decades“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 7 · confirmed
+- **c20** לפי נועם-אלון, בזכות הקשרים העמוקים עם הקהילה היהודית בטורקיה, הג'וינט הגיע במהירות לגאזיאנטפ והחל להגיב מיד.
+  - ציטוט: „Thanks to our deep and lasting connections with the Jewish community of Turkey, we reached Gaziantep quickly and launched our response immediately.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 10 · confirmed
+- **c42** לפי ההודעה לעיתונות, מנכ"לית הג'וינט אריאל צוואנג אמרה שהחורף הקשה הופך את הסיוע לקריטי עוד יותר לאנשים הסובלים מקור, חוסר בית, רעב, פציעה ויאוש.
+  - ציטוט: „knowing that the harsh winter season makes this aid all the more critical to people enduring the cold, homelessness, hunger, injury, and despair“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 6 · confirmed
+- **c26** לפי נועם-אלון, ניצולים רבים נאלצו לישון ברכביהם בחורף הקפוא והמושלג.
+  - ציטוט: „Many earthquake survivors had to sleep in their cars, if they had them“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 20 · confirmed
+- **c36** חקי ויסמין אורהאן וילדיהם בילו חודש אצל קרובים רחוקים בחדר קטן אחד שחלקו עם משפחה נוספת, עם תנור קטן בלבד.
+  - ציטוט: „Yasemin and her children spent a month with distant relatives, packed into one small room shared with another family, with only a small stove to keep them all warm.“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · שורה 7 · confirmed
+- **c37** חקי אורהאן סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות יחד.
+  - ציטוט: „While everyone was looking for a roof over their heads, we had a safe and dry place to be together as a family“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · שורה 24 · confirmed
+- **c28** לפי נועם-אלון, הג'וינט הקים עם שותפים מטבח שהגיש 10,000 ארוחות ביום וחילק יותר מ-11,000 שמיכות.
+  - ציטוט: „we worked with our partners to set up a kitchen that served 10,000 meals per day and we delivered over 11,000 blankets to those enduring the cold“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 21 · confirmed
+- **c25** בסיוע לטורקיה הג'וינט רכש ארבע אמבולנסים שיכולים להגיע למאות אלפי אנשים בדרום טורקיה והביא ציוד רפואי לבתי חולים ולמרפאות זמניות.
+  - ציטוט: „we procured four ambulances, able to reach hundreds of thousands of people across southern Turkey“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 19 · confirmed
+- **c30** הג'וינט תמך בחנות פופ-אפ בנורדאי שהגיעה ליותר מ-3,000 ילדים בשני ימים בלבד.
+  - ציטוט: „We also supported a pop-up store in Nurdağı that reached more than 3,000 children in just two days.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 21 · confirmed
+- **c38** לפי הג'וינט, הארגון פינה קבוצה קטנה של יהודים קשישים מאנטקיה לאיסטנבול בשיתוף הקהילה היהודית, והג'וינט ושותפיו כיסו את עלויות ההובלה והטיפול.
+  - ציטוט: „to evacuate a small group of elderly Jews from Antakya to safety in Istanbul, with JDC and its partners covering transportation and care costs“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · שורה 21 · confirmed
+- **c39** לפי אלגמיינר/JNS, הג'וינט ושותפים סייעו במימון ההובלה והטיפול בקהילת אנטקיה, כ-20 איש ששורשיה בני 2,500 שנה.
+  - ציטוט: „JDC and partners helped fund the transportation and care of that community of about 20 people, whose roots date back 2,500 years.“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 5 · confirmed
+- **c40** לפי JNS, הג'וינט עובד עם הקהילה היהודית המקומית בת 15,000 האנשים, שניהלה מבצע פינוי של יהודי אנטקיה.
+  - ציטוט: „The team is working with the local, 15,000-strong Jewish community, which ran an evacuation operation to evacuate the Jews of hard-hit Antakya.“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 4 · confirmed
+- **c15** הג'וינט מתאר מחויבות להישאר בשטח זמן רב אחרי האסון, כדי שהקהילות יעמדו שוב על רגליהן.
+  - ציטוט: „We’re on the ground from the very beginning, and we stay long after it’s over to make sure those communities get back on their feet.“
+  - [JDC, Global Crises Response](https://www.jdc.org/our-work/global-crises-response/) · שורה 3 · confirmed
+- **c33** לפי נועם-אלון, הג'וינט מפתח פרויקט להקמת מעבדת תותבות לעזרה ליותר מ-800 ילדים פצועים שממתינים לטיפול.
+  - ציטוט: „We are now developing a project to establish a prosthetics lab to help more than 800 injured children who are still awaiting care.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 26 · confirmed
+- **c24** לפי eJewishPhilanthropy, לאורה ויין, מנהלת תגובת האסונות של הג'וינט, הגיעה לטורקיה 33 שעות לאחר הרעידה.
+  - ציטוט: „arrived in Turkey 33 hours after the earthquake initially struck“
+  - [eJewishPhilanthropy, ארגונים יהודיים וישראליים בסיוע לרעידת האדמה](https://ejewishphilanthropy.com/jewish-and-israeli-humanitarian-organizations-join-earthquake-relief-efforts/) · שורה 18 · confirmed
+- **c51** לפי ויין, כארגון יהודי הסיוע לבני אדם אחרים בשטח הוא דבר מצוין.
+  - ציטוט: „As a Jewish organization, being on the ground helping other humans is a great thing“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 25 · confirmed
+- **c58** לפי נועם-אלון, רעידת האדמה במיאנמר ב-28 במרץ 2025 הרגה יותר מ-3,600 בני אדם, פצעה 5,000 ועקרה יותר מ-200,000 מבתיהם.
+  - ציטוט: „killing more than 3,600 people, injuring 5,000 more, and displacing over 200,000 from their homes“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 35 · confirmed
+- **c57** נועם-אלון מתאר את מיאנמר כמקום פגיע מאוד מבחינת תשתיות, עם שירותי רפואה לקויים, התפרצויות קשות של מלריה ודנגי וחשמל לסירוגין.
+  - ציטוט: „Medical services are sorely lacking, malaria and dengue outbreaks are severe and common, and electricity is spotty“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 33 · confirmed
+- **c59** לפי נועם-אלון, הג'וינט היה בין המגיבים הבינלאומיים הראשונים והארגון ההומניטרי היהודי הראשון שפעל בשטח במיאנמר.
+  - ציטוט: „JDC was among the first international responders, and the first Jewish humanitarian organization, to operate on the ground in Myanmar“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 37 · confirmed
+- **c60** לפי נועם-אלון, הג'וינט הפעיל מיד אחרי הרעידות את אפליקציית Go/No-Go שאישרה את הצורך הדחוף בתגובה.
+  - ציטוט: „Immediately after the earthquakes, we activated our Go/No-Go app, confirming the urgent need for a response“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 37 · confirmed
+- **c61** במיאנמר הג'וינט חילק ערכות היגיינה, יריעות מחסה, כילות נגד יתושים וציוד קריטי נוסף.
+  - ציטוט: „distribute basic necessities, like hygiene kits, tarps for shelter, mosquito nets, and other critical supplies“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 41 · confirmed
+- **c62** לפי JNS, הג'וינט מגיב להצפות הפתע בצפון נפאל ב-26 באוגוסט, שגרמו להרס נרחב לתשתיות קריטיות.
+  - ציטוט: „responding to the catastrophic flash floods that struck northern Nepal on Aug. 26“
+  - [JNS, הג'וינט מגיב להצפות בנפאל](https://www.jns.org/wire/jdc/jdc-responds-to-aftermath-of-catastrophic-flooding-in-nepal) · שורה 7 · confirmed
+- **c63** בנפאל הג'וינט פועל דרך שותפים מקומיים ומספק מים נקיים, ערכות היגיינה, אספקה סניטרית וכלים למניעת התפרצות מחלות.
+  - ציטוט: „Working through local partners in the region, JDC is providing critically needed clean water, hygiene kits, sanitary supplies and disease-outbreak prevention tools“
+  - [JNS, הג'וינט מגיב להצפות בנפאל](https://www.jns.org/wire/jdc/jdc-responds-to-aftermath-of-catastrophic-flooding-in-nepal) · שורה 8 · confirmed
+- **c67** בהאיטי הג'וינט עוזר לשותפים מקומיים להעביר ציוד רפואי, מים וציוד חיוני לקורבנות הפגיעים ביותר של רעידת האדמה.
+  - ציטוט: „JDC is helping its local partners get medical supplies, water, and other essential items to the most vulnerable earthquake victims“
+  - [JDC Voices, רעידת האדמה בהאיטי](https://jdc.org/voice/on-our-feet-again-a-jdc-disaster-relief-expert-reflects-on-the-earthquake-in-haiti/) · שורה 17 · confirmed
+- **c69** בפטיסט מספר שרקדן האיטי שאיבד רגל ברעידת 2010 הצליח לחזור לקריירה בזכות מרפאה בתמיכת הג'וינט.
+  - ציטוט: „Thanks to a JDC-supported clinic, George was able to meet with an orthopedic surgeon, treat his injuries, and continue his career“
+  - [JDC Voices, רעידת האדמה בהאיטי](https://jdc.org/voice/on-our-feet-again-a-jdc-disaster-relief-expert-reflects-on-the-earthquake-in-haiti/) · שורה 23 · confirmed
+- **c68** לפי ג'רהי בפטיסט, הג'וינט מביא ידע לוגיסטי למצבים כאוטיים, מגייס שותפים מקומיים ומקשיב לצרכיהם.
+  - ציטוט: „JDC brings logistical savvy to otherwise chaotic situations, mobilizing its local partners and listening to what they need“
+  - [JDC Voices, רעידת האדמה בהאיטי](https://jdc.org/voice/on-our-feet-again-a-jdc-disaster-relief-expert-reflects-on-the-earthquake-in-haiti/) · שורה 18 · confirmed
+- **c54** ב-2019 עבד הג'וינט עם ניצולי הוריקן דוריאן בבהאמה כדי לפתח טכניקות מזון הידרופוניות וצורות נוספות של היערכות לאסון.
+  - ציטוט: „In 2019, for example, the group worked with survivors of Hurricane Dorian, which devastated the Bahamas, to help them develop hydroponic food techniques“
+  - [eJewishPhilanthropy, ארגונים יהודיים וישראליים בסיוע לרעידת האדמה](https://ejewishphilanthropy.com/jewish-and-israeli-humanitarian-organizations-join-earthquake-relief-efforts/) · שורה 19 · confirmed
+- **c65** לפי JNS, הג'וינט הגיב לאחרונה לרעידות אדמה בוונצואלה, קולומביה, מיאנמר, טורקיה, מרוקו והאיטי.
+  - ציטוט: „has most recently responded to the earthquakes in Venezuela and Colombia, earthquakes in Myanmar, Turkey, Morocco, and Haiti“
+  - [JNS, הג'וינט מגיב להצפות בנפאל](https://www.jns.org/wire/jdc/jdc-responds-to-aftermath-of-catastrophic-flooding-in-nepal) · שורה 12 · confirmed
+- **c70** הג'וינט מתאר שימוש בניסיון של מאה שנות הצלה וסיוע להגיב באתיופיה, בצ'אד ובהודו ובמשבר אוקראינה.
+  - ציטוט: „We leverage a century of rescue and relief experience to launch an effective response in places like Ethiopia, Chad, and India“
+  - [JDC, Global Crises Response](https://www.jdc.org/our-work/global-crises-response/) · שורה 21 · confirmed
+- **c71** לפי הג'וינט, בהתערבויות אלה הוא מרחיב מיומנות מקומית לשיפור ההיערכות לחירום עתידי.
+  - ציטוט: „develop local capacity to ensure that the most vulnerable people in the hardest-hit towns and cities are better prepared to mitigate future emergencies“
+  - [JDC, Global Crises Response](https://www.jdc.org/our-work/global-crises-response/) · שורה 21 · confirmed
+- **c66** לפי JNS, תוכניות הסיוע באסונות ממומנות מקרן האסונות של הג'וינט ומקריאות מיוחדות של הפדרציות היהודיות ותורמים פרטיים.
+  - ציטוט: „The disaster-relief programs are funded by its disaster fund, as well as special appeals from the Jewish Federations of North America“
+  - [JNS, הג'וינט מגיב להצפות בנפאל](https://www.jns.org/wire/jdc/jdc-responds-to-aftermath-of-catastrophic-flooding-in-nepal) · שורה 11 · confirmed
+- **c49** לפי JNS, ג'ולי פלאט, יו"ר הפדרציות היהודיות של צפון אמריקה, אמרה שמעל 121 פדרציות מקומיות גייסו כספים לטורקיה.
+  - ציטוט: „more than 121 local Jewish federations had people contribute funds for Turkey“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 28 · confirmed
+- **c48** לפי הפדרציות היהודיות של צפון אמריקה, הן מגייסות משאבים לסיוע הומניטרי דחוף לקהילות נזקקות ללא קשר לדת, אתניות או מוצא.
+  - ציטוט: „deliver urgent humanitarian aid to communities in need regardless of faith, ethnicity, or origin“
+  - [Jewish Federations of North America, Global Humanitarian Efforts](https://www.jewishfederations.org/about-us/global-humanitarian-efforts) · שורה 3 · confirmed
+- **c46** הג'וינט מוביל את הקואליציה היהודית לסיוע באסונות (JCDR), הכוללת 49 ארגונים יהודיים, רובם צפון-אמריקאיים.
+  - ציטוט: „JDC also leads the Jewish Coalition for Disaster Relief (JCDR), made up of 49 mostly North American Jewish organizations“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 9 · confirmed
+- **c45** פעילות הסיוע של הג'וינט מתואמת עם משרד החוץ האמריקאי, USAID, מאמצי סיוע ישראליים והאו"ם.
+  - ציטוט: „JDC relief activities are coordinated with the U.S. Department of State, USAID, Israeli relief efforts, and the United Nations“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 8 · confirmed
+- **c52** לפי ויין, הג'וינט פועל תוך תיאום עם גופים אחרים ולא כדי לשכפל מאמצים.
+  - ציטוט: „We always look to leverage these other efforts and not to duplicate, and that’s what’s happening.“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 22 · confirmed
+- **c8** ג'וינט ישראל מציג עצמו כמי שמלווה את החברה הישראלית יותר מ-100 שנים.
+  - ציטוט: „אנחנו מלווים את החברה הישראלית כבר יותר מ-100 שנים“
+  - [JDC ישראל](https://www.thejoint.org.il/en/?p=169) · שורה 44 · confirmed
+- **c1** הג'וינט (JDC) מגדיר את עצמו כארגון ההומניטרי היהודי המוביל, הפועל ב-70 מדינות.
+  - ציטוט: „is the leading Jewish humanitarian organization, working in 70 countries to lift lives and strengthen communities“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · שורה 11 · confirmed
+- **c13** לפי האנציקלופדיה היהודית, ב-2004 פעל הג'וינט ביותר מ-60 מדינות.
+  - ציטוט: „In 2004, after 90 years of service, jdc was operating in over 60 countries“
+  - [Encyclopedia.com, American Jewish Joint Distribution Committee](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee) · שורה 6 · confirmed
+- **c21** לפי נועם-אלון, כמה שעות לאחר הרעידה כבר היו אנשי הג'וינט בשטח.
+  - ציטוט: „Just a few hours after that, we were on the ground, helping to lead our multipronged disaster-response efforts.“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · שורה 17 · confirmed
+- **c22** לפי אביטל סנדלר-לף, צוות הג'וינט היה בשטח פחות מ-24 שעות לאחר הרעידה.
+  - ציטוט: „Our team was on the ground less than 24 hours after the earthquake, and we knew we could help and make an impact“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · שורה 14 · confirmed
+- **c23** לפי אלגמיינר/JNS, שני מומחי אסונות ומנהל המדינה של הג'וינט בטורקיה הגיעו כולם תוך יממה מהרעידה הראשונה.
+  - ציטוט: „all arrived within a day of the first earthquake“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 4 · confirmed
+- **c34** לפי סיפור של הג'וינט, הרעידה בטורקיה הרגה יותר מ-50,000 בני אדם והרסה למעלה מ-500,000 מבנים.
+  - ציטוט: „which killed more than 50,000 people and destroyed over 500,000 buildings“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · שורה 7 · confirmed
+- **c35** לפי eJewishPhilanthropy, בימים הראשונים לאחר הרעידה, שמספר ההרוגים בה חצה את ה-24,000, נשלחו עשרות ארגונים יהודיים וישראליים לסייע.
+  - ציטוט: „dozens of Jewish and Israeli organizations — along with aid agencies from all over the world — have dispatched teams to help with relief efforts as the death toll climbs above 24,000“
+  - [eJewishPhilanthropy, ארגונים יהודיים וישראליים בסיוע לרעידת האדמה](https://ejewishphilanthropy.com/jewish-and-israeli-humanitarian-organizations-join-earthquake-relief-efforts/) · שורה 9 · confirmed
+- **c29** לפי אלגמיינר/JNS, נכון ליום שני אחרי הרעידה חילק הג'וינט כ-7,000 ארוחות ו-10,000 שמיכות.
+  - ציטוט: „As of Monday, the JDC had distributed some 7,000 meals and 10,000 blankets“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · שורה 10 · confirmed
+- **c81** ב-2007 קיבל הג'וינט את פרס ישראל.
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · שורה 2 · confirmed
+- **c82** ב-2007 קיבל הג'וינט את פרס ישראל.
+  - ציטוט: „our Israel operation had won the esteemed Israel Prize this year“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://www.jta.org/2007/04/19/ideas/israel-is-part-of-our-dna) · שורה 3 · confirmed
+- **c85** הכרה: פרס ישראל, 2007
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · שורה 2 · confirmed
+- **c86** הכרה: פרס ישראל, 2007
+  - ציטוט: „our Israel operation had won the esteemed Israel Prize this year“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://www.jta.org/2007/04/19/ideas/israel-is-part-of-our-dna) · שורה 3 · confirmed
+- **c89** כמה יהודים בדיוק? המקורות נותנים מספרים שונים.
+  - ציטוט: „JDC efforts were instrumental in assisting at least 190,000 Jews to leave Germany between 1933 and 1939;“
+  - [United States Holocaust Memorial Museum Encyclopedia](https://encyclopedia.ushmm.org/content/en/article/american-jewish-joint-distribution-committee-and-refugee-aid) · שורה 21 · confirmed
+- **c90** הג'וינט תורם מיליוני דולרים לסיוע באסונות ולסיוע פיתוח לקהילות לא-יהודיות.
+  - ציטוט: „will give more than $8 million this year to non-Jewish causes“
+  - [JTA: JDC to give more than $8 million this year to non-Jewish causes (October 2007)](https://www.jta.org/?p=419690) · שורה 3 · confirmed
+- **c91** ב-2007 קיבל הג'וינט את פרס ישראל על מפעל חיים ותרומה מיוחדת לחברה ולמדינת ישראל.
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize for life achievement“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · שורה 2 · confirmed
+- **c92** בכמה מדינות הוא פועל? המקורות נותנים מספרים שונים.
+  - ציטוט: „in need in this country and around the globe in the 71 countries where we work.“
+  - [JDC Ambassadors Circle blog: Briefing from Steve Schwager, JDC executive (20 January 2009)](https://jdcambassadorscircle.blogspot.com/2009/01/briefing-from-steve-schwager-executive.html) · שורה 24 · confirmed
+- **c93** ב-71 מדינות, נכון ל-2009
+  - ציטוט: „in need in this country and around the globe in the 71 countries where we work.“
+  - [JDC Ambassadors Circle blog: Briefing from Steve Schwager, JDC executive (20 January 2009)](https://jdcambassadorscircle.blogspot.com/2009/01/briefing-from-steve-schwager-executive.html) · שורה 24 · confirmed
+- **c-aud-20261127-1** לפי דבריו, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.
+  - ציטוט: „covering an area of 120,000 square kilometers“
+  - [Daily Sabah, Türkiye observes 1st anniversary of deadly Kahramanmaraş quakes, 5 Feb 2024](https://dailysabah.com/turkiye/turkiye-observes-1st-anniversary-of-deadly-kahramanmaras-quakes/news) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי שר הסביבה והעיור של טורקיה, יותר מ-232,000 מבנים ניזוקו קשות ונדרשו להריסה מיידית.
+  - ציטוט: „232,632 buildings, including 651,416 independent sections, were severely damaged“
+  - [Daily Sabah, 'Over 232,000 buildings damaged in Türkiye's quake-hit zone', 8 Mar 2023](https://www.dailysabah.com/turkiye/over-232000-buildings-damaged-in-turkiyes-quake-hit-zone/news) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי JNS, קהילת אנטקיה, שמנתה כ-20 איש ושורשיה בני 2,500 שנה, פונתה אחרי הרעידה לאיסטנבול ולמרסין.
+  - ציטוט: „The other community members were brought to İstanbul and Mersin“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי ההודעה מפברואר 2023, פעילות הסיוע של הג'וינט תואמה אז עם משרד החוץ האמריקאי, עם USAID, עם מאמצי סיוע ישראליים ועם האו"ם.
+  - ציטוט: „JDC relief activities are coordinated with the U.S. Department of State, USAID, Israeli relief efforts, and the United Nations“
+  - [JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023](https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי JTA, ב-2007 תכנן הג'וינט לתת יותר מ-8 מיליון דולר למטרות לא-יהודיות, רובם לסיוע אחרי הצונאמי של 2004 ולכפר נוער ברואנדה.
+  - ציטוט: „will give more than $8 million this year to non-Jewish causes“
+  - [JTA: JDC to give more than $8 million this year to non-Jewish causes (October 2007)](https://www.jta.org/?p=419690) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ב-2007 קיבל ג'וינט ישראל, זרוע הארגון בישראל, את פרס ישראל.
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** פרס ישראל לג'וינט ישראל, 2007
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** ב-2007 קיבל ג'וינט ישראל את פרס ישראל על מפעל חיים ותרומה מיוחדת לחברה ולמדינת ישראל.
+  - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize for life achievement, special contribution to society and state“
+  - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · audit 2026-11-27 · confirmed
+
+## מקורות (19)
+
+- **src2** United States Holocaust Memorial Museum Encyclopedia · reference · https://encyclopedia.ushmm.org/content/en/article/american-jewish-joint-distribution-committee-and-refugee-aid
+- **src3** JDC Archives, History of JDC · organisation · https://archives.jdc.org/?p=53805
+- **src4** JDC, הודעה לעיתונות על רעידות האדמה בטורקיה, 2023 · organisation · https://jdc.org/press-releases/jdc-deploys-response-to-turkey-earthquakes/
+- **src5** JDC Voices, ראיון עם מומחה סיוע באסונות · organisation · https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/
+- **src6** Encyclopedia.com, American Jewish Joint Distribution Committee · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/american-jewish-joint-distribution-committee
+- **src7** JDC, Global Crises Response · organisation · https://www.jdc.org/our-work/global-crises-response/
+- **src8** eJewishPhilanthropy, ארגונים יהודיים וישראליים בסיוע לרעידת האדמה · press · https://ejewishphilanthropy.com/jewish-and-israeli-humanitarian-organizations-join-earthquake-relief-efforts/
+- **src9** JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response · organisation · https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/
+- **src10** Algemeiner, 16.2.2023 · press · https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/
+- **src11** JNS, הג'וינט מגיב להצפות בנפאל · press · https://www.jns.org/wire/jdc/jdc-responds-to-aftermath-of-catastrophic-flooding-in-nepal
+- **src12** JDC Voices, רעידת האדמה בהאיטי · organisation · https://jdc.org/voice/on-our-feet-again-a-jdc-disaster-relief-expert-reflects-on-the-earthquake-in-haiti/
+- **src13** Jewish Federations of North America, Global Humanitarian Efforts · organisation · https://www.jewishfederations.org/about-us/global-humanitarian-efforts
+- **src14** JDC ישראל · organisation · https://www.thejoint.org.il/en/?p=169
+- **src15** JTA: Israel Prizes awarded (26 March 2007) · press · https://jta.org/2007/03/26/default/israel-prizes-awarded
+- **src16** JTA: Israel Prizes awarded (26 March 2007) · press · https://www.jta.org/2007/04/19/ideas/israel-is-part-of-our-dna
+- **src17** JTA: JDC to give more than $8 million this year to non-Jewish causes (October 2007) · press · https://www.jta.org/?p=419690
+- **src18** JDC Ambassadors Circle blog: Briefing from Steve Schwager, JDC executive (20 January 2009) · organisation · https://jdcambassadorscircle.blogspot.com/2009/01/briefing-from-steve-schwager-executive.html
+- **src9001** Daily Sabah, Türkiye observes 1st anniversary of deadly Kahramanmaraş quakes, 5 Feb 2024 · press · https://dailysabah.com/turkiye/turkiye-observes-1st-anniversary-of-deadly-kahramanmaras-quakes/news
+- **src9002** Daily Sabah, 'Over 232,000 buildings damaged in Türkiye's quake-hit zone', 8 Mar 2023 · press · https://www.dailysabah.com/turkiye/over-232000-buildings-damaged-in-turkiyes-quake-hit-zone/news
+
+## תמונות (30)
+
+- **m2** מברק של וסטרן יוניון מאוגוסט 1914 אל ג'ייקוב שיף בניו יורק, שלפי התיאור הוביל להקמת הג'וינט.
+  - מקור: https://commons.wikimedia.org/wiki/File:1914_telegram_that_prompted_the_establishment_of_the_Joint_Distribution_Committee_%28JDC%29.jpg · Wikimedia Commons · קרדיט: Henry Morgenthau, Sr. · רישיון: Public domain
+- **m3** בניין ג'וינט ישראל בגבעת רם בירושלים, עם שלט "ג'וינט ישראל" על קיר האבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:American_Jewish_Joint_Distribution_Committee_-_2.jpg · Wikimedia Commons · קרדיט: פארוק · רישיון: CC BY-SA 4.0
+- **m4** בניין ג'וינט ישראל בגבעת רם, נראה מעבר לכביש.
+  - מקור: https://commons.wikimedia.org/wiki/File:American_Jewish_Joint_Distribution_Committee_-_1.jpg · Wikimedia Commons · קרדיט: פארוק · רישיון: CC BY-SA 4.0
+- **m5** סמל בלבוש צבאי עומד ליד זוג הורים עם שני ילדים בחדר במרכז פליטים בווינה; לפי התיאור הוא הביא חלב לילדים יהודים עקורים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jewish_refugees_in_Vienna.jpg · Wikimedia Commons · קרדיט: U.S. Army Signal Corps · רישיון: Public domain
+- **m6** גבר מרים ילדה קטנה מול ארגזי סיוע ודגלים, ולידם אישה במעיל; הארגזים נושאים את השם American Joint Distribution Committee.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jdc-child.jpg · Wikimedia Commons · קרדיט: United States Holocaust Memorial Museum, courtesy of National Archives and Records Administration, College Park · רישיון: Public domain
+- **m7** הלוגו העברי של הג'וינט, עם סמל מנורה ואותיות JDC.
+  - מקור: https://commons.wikimedia.org/wiki/File:Logo-positive.png · Wikimedia Commons · קרדיט: JDC Israel · רישיון: CC BY-SA 4.0
+- **m8** שר החוץ האמריקאי ג'ון קרי נואם ליד דוכן באירוע שלט עליו "JDC 100 YEARS", בפני אורחים ליד שולחנות; לפי התיאור זה אירוע 100 שנה לג'וינט בוושינגטון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_at_the_American_Jewish_Joint_Distribution_Committee%E2%80%99s_100th_Anniversary_Celebration_%2811329165534%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m9** ג'ון קרי נואם על רקע שלטי JDC 1914–2014, באירוע 100 שנה לג'וינט בוושינגטון לפי התיאור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Delivers_Remarks_at_the_American_Jewish_Joint_Distribution_Committee%E2%80%99s_100th_Anniversary_Celebration_%2811329220843%29.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m10** בניין לבנים ישן ברחוב בשנגחאי; לפי התיאור זה האתר שבו שכן בעבר משרד הג'וינט בעיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:JDC_shanghai.jpg · Wikimedia Commons · קרדיט: WL from Shanghai, China · רישיון: CC BY 2.0
+- **m11** גבר במדי צבא כורע מול ילדה קטנה ומגיש לה חבילה, ליד ארגז סיוע; לפי התיאור זהו הארי ויינסאפט מהג'וינט והילדה רנטי, ילדה יהודייה עקורה בווינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Renati-Rulhater-Harry-Weinsaft-JDC.jpg · Wikimedia Commons · קרדיט: United States Holocaust Memorial Museum, courtesy of National Archives and Records Administration, College Park · רישיון: Public domain
+- **m12** שלט JDC מואר על קיר ולידו דגלי ישראל, ארצות הברית ובלארוס; לפי התיאור זהו משרד הג'וינט במינסק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint-Minsk.jpg · Wikimedia Commons · קרדיט: Pessimist2006 · רישיון: CC BY-SA 3.0
+- **m18** כנס של הג'וינט בגבעת חביבה, עם מרצה ליד דוכן ומסך עם הלוגו העברי של הג'וינט.
+  - מקור: https://commons.wikimedia.org/wiki/File:JDC_conference_on_Arab_employment_in_Israel_01.jpg · Wikimedia Commons · קרדיט: Nizzan Cohen · רישיון: CC BY 4.0
+- **m19** פאנל בכנס של הג'וינט בגבעת חביבה, ומאחוריו מסך ובאנר עם הלוגו העברי של הג'וינט.
+  - מקור: https://commons.wikimedia.org/wiki/File:JDC_conference_on_Arab_employment_in_Israel_02.jpg · Wikimedia Commons · קרדיט: Nizzan Cohen · רישיון: CC BY 4.0
+- **m20** כריכת הדוח של זיגפריד הופיין אל הג'וינט בניו יורק על פעילות הסיוע בפלשתינה, 1917–1918.
+  - מקור: https://commons.wikimedia.org/wiki/File:JOINT_report_on_Palestine%2C_1917-18.jpg · Wikimedia Commons · קרדיט: Book by Siegfried Hoofien (1881–1957) · רישיון: Public domain
+- **m21** נשיא ישראל ראובן ריבלין עם שלושה גברים בפגישה עם חברי הנהלת הג'וינט, 13 בפברואר 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_the_members_of_JDC_board_of_directors%2C_February_2018_%286443%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m22** נשיא ישראל ראובן ריבלין ואיש הג'וינט אוחזים מסגרת עם מסמך, בפגישה עם הנהלת הג'וינט, פברואר 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_the_members_of_JDC_board_of_directors%2C_February_2018_%286552%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m23** הנשיא ריבלין עם ילדים ונער, ובהם ילדה בכיסא גלגלים בחולצה שכתוב עליה Board Meetings, בפגישה עם הנהלת הג'וינט, 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_meeting_with_the_members_of_JDC_board_of_directors%2C_February_2018_%286629%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m24** כרטיס של סניף הג'וינט בוולדיווסטוק, שהונפק ב-1920 לשבוי מלחמה הונגרי, עם תצלומו.
+  - מקור: https://commons.wikimedia.org/wiki/File:World_War_I_Hungarian_Prisoner_of_War_Card.jpg · Wikimedia Commons · קרדיט: Joint Distribution Committee of the American Funds for Jewish War Sufferers · רישיון: Public domain
+- **m25** אלי אליעזרי על רקע בתים הרוסים אחרי הצונאמי בתאילנד, 2005.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli_Eliezri_in_Thailand_in_2005_after_the_tsunami.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 4.0
+- **m26** שער הכניסה למכון ברוקדייל של הג'וינט בגבעת רם, ירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:BrukdeilF8193.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+- **m27** בניין ג'וינט ישראל בגבעת רם, ירושלים, ובחזית שעון השמש הגדול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint_Jerusalem_Sundial-_back_view_%284278684724%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m28** שעון השמש בבניין הג'וינט בגבעת רם, ירושלים, מבט מלפנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint_Jerusalem_Sundial-_front_%284277936147%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m29** אבן "גבעת הג'וינט" על הדשא, ומאחוריה בניין ג'וינט ישראל בגבעת רם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint_Jerusalem_Sundial-_side_view_%284277938659%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m30** שעון השמש של בניין הג'וינט בגבעת רם, מבט מהצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint_Jerusalem_Sundial-_side_view-1_%284278683412%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m31** לוחית אבן על הדשא ליד בניין הג'וינט: מערכת המים נתרמה על ידי ג'וזף ג'י. גליקמן, "בהוקרה לעבודה הגדולה של הג'וינט ברחבי העולם".
+  - מקור: https://commons.wikimedia.org/wiki/File:Joint_Jerusalem_Sundial-_sign_%284278683816%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m32** מדרגות אבן על כיפת שעון השמש ליד בניין הג'וינט בגבעת רם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Round_Stairs_at_Joint_Building_Jerusalem_%288604787675%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m34** קריקטורות של מריוס דה זאיאס על פרשת רחוב בניו יורק, ובהן ג'ייקוב שיף, בתחילת המאה ה-20.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Among_those_noticed_on_Main_Street_were_-%22_-_caricatures_by_Marius_de_Zayas._LCCN97507998.jpg · Wikimedia Commons · קרדיט: Marius de Zayas · רישיון: Public domain
+- **m36** גברים על מדרגות בניין העירייה בניו יורק, בהם ג'ייקוב שיף, בטקס ב-3 בספטמבר 1913.
+  - מקור: https://commons.wikimedia.org/wiki/File:Appleton%2C_Gaynor%2C_Schiff_%26_Ridder_LCCN2014694293.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m37** עמוד ממגזין משנת 1918: לפי הכיתוב, יהודי ניו יורק גייסו 5 מיליון דולר לסיוע בזמן מלחמה, בהנהגת ג'ייקוב שיף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Christian_herald_%281918%29_%2814597090700%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+- **m39** תחריט של הרמן שטרוק, 1913: דיוקן צד של ג'ייקוב שיף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hermann_Struck_Grafik_JMBerlin_GDR_87_21_0.jpg · Wikimedia Commons · קרדיט: Hermann Struck · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m13** סרט של הג'וינט על עצמו על תגובתו לרעידת האדמה בטורקיה, תחת המסר שהארגון מפעיל ערכים יהודיים למען כל האנשים. · https://www.youtube.com/watch?v=rX2nmv1UEbk · JDC
+- **m14** סרט של הג'וינט על עצמו על תגובתו לאסון רעידת האדמה בטורקיה, שבו הוא מציג את עצמו כארגון ההומניטרי היהודי המוביל ב-70 מדינות. · https://www.youtube.com/watch?v=FKVM5GvZziY · JDC
+- **m15** סרט של הג'וינט על עצמו על תגובת החירום שלו לרעידת האדמה בטורקיה, שגבתה יותר מ-40,000 חיים. · https://www.youtube.com/watch?v=NYQQj0m3gew · JDC
+- **m16** סרט של הג'וינט על עצמו על ההתמודדות עם ההחלמה אחרי רעידת האדמה בטורקיה, שהותירה מיליון בני אדם בלי בית. · https://www.youtube.com/watch?v=03GWJRddGp4 · JDC
+- **m17** סרט של הג'וינט על עצמו שמציג אותו כארגון ההומניטרי היהודי המוביל הפועל ב-70 מדינות. · https://www.youtube.com/watch?v=1shH9nqbMz0 · JDC
+
+## מחלוקות (6)
+
+- בכמה מדינות פועל הג'וינט?
+  - הג'וינט, בהודעה לעיתונות מ-2023: ב-70 מדינות ‹c1›
+  - ארכיון הג'וינט: ביותר מ-70 מדינות ‹c2›
+  - האנציקלופדיה היהודית: ב-2004 ביותר מ-60 מדינות ‹c13›
+  - ב-71 מדינות, נכון ל-2009 ‹c93›
+- כמה יהודים עזר הג'וינט להגר מגרמניה לפני 1939?
+  - לפי מוזיאון השואה האמריקאי, מאמצי הג'וינט היו גורם מרכזי בסיוע ללפחות 190,000 יהודים לעזוב את גרמניה בין 1933 ל-1939. ‹c74›
+  - האנציקלופדיה היהודית: יותר מ-100,000 פליטים עד 1939 ‹c75›
+- כמה יהודים הוטסו במבצע שטיח הקסמים?
+  - מוזיאון השואה האמריקאי: 46,000 יהודים מתימן ‹c77›
+  - האנציקלופדיה היהודית: כ-50,000 יהודי תימן ‹c78›
+- כמה זמן אחרי הרעידה בטורקיה הגיע צוות הג'וינט לשטח?
+  - נועם-אלון: כמה שעות אחרי הרעידה ‹c21›
+  - אביטל סנדלר-לף: פחות מ-24 שעות אחרי הרעידה ‹c22›
+  - אלגמיינר/JNS: שני מומחי אסונות ומנהל המדינה בטורקיה הגיעו תוך יממה ‹c23›
+  - eJewishPhilanthropy: לאורה ויין הגיעה 33 שעות אחרי הרעידה ‹c24›
+- כמה בני אדם נהרגו ברעידה בטורקיה?
+  - נועם-אלון: יותר מ-50,000 ‹c18›
+  - סיפור של הג'וינט: יותר מ-50,000 ‹c34›
+  - eJewishPhilanthropy: בימים הראשונים מספר ההרוגים חצה את ה-24,000 ‹c35›
+- כמה ארוחות ושמיכות חילק הג'וינט בטורקיה?
+  - נועם-אלון: מטבח עם שותפים שהגיש 10,000 ארוחות ביום, ויותר מ-11,000 שמיכות ‹c28›
+  - אלגמיינר/JNS: נכון ליום שני אחרי הרעידה, כ-7,000 ארוחות ו-10,000 שמיכות ‹c29›
+
+## מה לא נמצא
+
+- הדף לא יודע כמה כסף בדיוק הוציא הג'וינט על הסיוע בטורקיה
+- לפי JNS, הצפות הפתע בצפון נפאל התרחשו ב-26 באוגוסט 2026 וגרמו להרס נרחב לתשתיות קריטיות.
+
+## הערות מהדרך
+
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מספר המדינות משתנה לפי המקור: רוב המקורות מציינים 70 ומעלה, Jewish Virtual Library מציין יותר מ-85, ו-Encyclopedia.com מציין מעל 60 ב-2004.
+- מחלוקת שנרשמה במחקר: הטענה על סיוע לא-עדתי מבוססת בעיקר על חומרי הג'וינט עצמו; לא נמצאה הערכה עצמאית של חלוקת הסיוע בין יהודים ללא-יהודים.

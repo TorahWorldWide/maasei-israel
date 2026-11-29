@@ -1,0 +1,299 @@
+# דף מידע: ווייסאיט הישראלית פיתחה אפליקציה שלומדת דיבור לקוי והופכת אותו לדיבור ברור
+
+`voiceitt-speech-communication-app` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c1** ווייסאיט (Voiceitt) מתוארת כחברה ישראלית המפתחת טכנולוגיית זיהוי דיבור לדיבור לא טיפוסי.
+  - ציטוט: „Israeli company Voiceitt, a developer of speech recognition technology for atypical speech, is officially launching its app“
+  - [G3ict](https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication) · שורה 3 · confirmed
+- **c32** לפי הטכניון בבריטניה, וייסברג וטיומקין, בוגרי הטכניון, הקימו את החברה ב-2012.
+  - ציטוט: „The start-up was co-founded by Danny Weissberg and Stas Tiomkin in 2012, two graduates of the Technion – the Israel Institute of Technology.“
+  - [Technion UK, 30.7.2021](https://technionuk.org/?p=6559) · שורה 5 · confirmed
+- **c16** וייסברג הסביר שהרעיון ל-Voiceitt עלה לו אחרי שסבתו סבלה מלקות דיבור בעקבות שבץ.
+  - ציטוט: „he came up with the idea for Voiceitt after his grandmother suffered from speech impairments following a stroke“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 8 · confirmed
+- **c36** לפי טקקראנץ', המשתמשים מורים לאפליקציה לקרוא בקול משפטים קצרים ושימושיים, והיא לומדת את ההגייה שלהם.
+  - ציטוט: „Users fire up the company’s app and it asks them to compose then read short, useful sentences out loud“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 4 · confirmed
+- **c37** לאחר אימון קצר האפליקציה הופכת את דברי המשתמש מיידית לדיבור מנורמל, כאודיו או כהודעות טקסט.
+  - ציטוט: „the Voiceitt app can turn the user’s statements into normalized speech, which it outputs in the form of audio or text messages, instantly“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 5 · confirmed
+- **c71** לפי מסמך הפרויקט האירופי, Voiceitt פיתחה את Talkitt, אפליקציה שמתרגמת בזמן אמת צלילים לא מובנים לדיבור ברור.
+  - ציטוט: „Voiceitt has developed Talkitt, a simple app downloadable to any device which translates unintelligible sounds into clear speech in real time.“
+  - [CORDIS (האיחוד האירופי)](https://cordis.europa.eu/project/id/779105/pl) · שורה 2 · confirmed
+- **c3** לפי הודעת החברה מ-8 ביוני 2021, ווייסאיט הודיעה על השקת האפליקציה שלה בחנות האפל.
+  - ציטוט: „TEL AVIV, Israel, June 8, 2021 /PRNewswire/ -- Voiceitt, a leading speech recognition company for non-standard speech, today announced the launch of its app“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 1 · confirmed
+- **c4** האפליקציה מקלה על אנשים עם דיבור לא סטנדרטי לתקשר עם סביבתם ולהשתמש במכשירים המופעלים בפקודה קולית.
+  - ציטוט: „making it easier for people with non-standard speech to communicate with those around them and to use voice command devices“
+  - [MobiHealthNews](https://www.mobihealthnews.com/news/new-app-called-voiceitt-helps-folks-non-standard-speech-communicate) · שורה 3 · confirmed
+- **c28** לפי החברה, Voiceitt נוסדה ב-2012 על ידי וייסברג וטיומקין, ושרה סמולי הצטרפה כמה שנים אחר כך.
+  - ציטוט: „Voiceitt was co-founded by Danny Weissberg and Stas Tiomkin in 2012, and Sara Smolley, who joined the company a few years later“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 10 · confirmed
+- **c29** לפי כתבה מ-2014, החברה נוסדה ב-2012 ומבוססת ברמת גן.
+  - ציטוט: „VoiceITT was founded in 2012, and is based in Ramat Gan outside of Tel Aviv.“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 27 · confirmed
+- **c30** לפי הודעת החברה, Voiceitt ממוקמת בתל אביב ויש לה חברת בת בארצות הברית.
+  - ציטוט: „Voiceitt is based in Tel Aviv, Israel with a subsidiary in the U.S.“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 10 · confirmed
+- **c57** לפי G3ict, Voiceitt זכתה בפרס Best of Innovation בקטגוריית הנגישות בכנס CES 2021.
+  - ציטוט: „Voiceitt won a “Best of Innovation” award in the accessibility category at the annual CES (International Consumer Electronics Show) 2021 conference“
+  - [G3ict](https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication) · שורה 16 · confirmed
+- **c14** סבתו של דני וייסברג התקשתה לתקשר לאחר שעברה שבץ.
+  - ציטוט: „Danny Weissberg’s grandmother struggled to communicate after suffering a stroke.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 5 · confirmed
+- **c15** המטפלת הצמודה של הסבתא למדה בהדרגה להבין את דיבורה הלקוי.
+  - ציטוט: „her full-time caregiver gradually learned to understand it.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 5 · confirmed
+- **c17** וייסברג סיפר שבבית החולים דווקא האחות שטיפלה בסבתו הייתה היחידה שהבינה אותה ללא קושי.
+  - ציטוט: „משום מה, דווקא האחות שטפלה בסבתו הייתה היחידה שהצליחה להבין אותה ללא כל בבעיה“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 12 · confirmed
+- **c19** וייסברג סיפר שהחלק הכואב ביותר היה התסכול: הסבתא איבדה את עצמאותה והמשפחה איבדה את היכולת לתקשר איתה.
+  - ציטוט: „החלק הכי כואב בסיפור היה התסכול. מצד אחד היא איבדה את העצמאות שלה“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 10 · confirmed
+- **c18** לפי מאקו, וייסברג הגה את הרעיון בביתו בעקבות אירוע מטלטל שחווה לפני 15 שנים.
+  - ציטוט: „אלא דווקא בביתו – בעקבות אירוע מטלטל שחווה לפני 15 שנים“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 10 · confirmed
+- **c21** סבתה של שותפת המייסדת שרה סמולי אובחנה עם פרקינסון מוקדם בגיל 40 ואיבדה חלק גדול מיכולותיה המוטוריות.
+  - ציטוט: „She had been diagnosed with early onset Parkinson’s disease at the age of just 40, which stripped her of much of her motor capabilities.“
+  - [Assistive Technology Society](https://ats.org/ats-news/voice-tech-for-those-with-speech-disabilities/) · שורה 142 · confirmed
+- **c22** סמולי סיפרה שסבתה אובחנה עם פרקינסון מוקדם.
+  - ציטוט: „My grandmother was diagnosed with early-onset Parkinson’s disease“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 104 · confirmed
+- **c5** מערכות קוליות נבנו לדיבור סטנדרטי, ולכן הן מוציאות מחוץ למשחק מיליוני אנשים עם לקויות דיבור או במבטא חזק.
+  - ציטוט: „voice systems have been built for standard speech today. That leaves out millions of people who live with speech impairments, or who just have a strong accent.“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 2 · confirmed
+- **c7** כל דיבור לא טיפוסי, כמו הגייה מטושטשת, מבטא כבד או שפה שאינה נתמכת, מקשה על השימוש בעוזרים קוליים.
+  - ציטוט: „Any atypical speech makes using voice assistants difficult, whether it’s slurred pronunciation, a heavy accent, or speaking a language that’s not supported by the technology.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 17 · confirmed
+- **c11** לדברי וייסברג, כלי דיבור-לטקסט מיועדים לשוק ההמוני ול-90 אחוז מהאוכלוסייה שמדברת באופן סטנדרטי.
+  - ציטוט: „Speech-to-text and similar tools are meant for the mass market and the 90 percent of the population that talks in a standard way, he says.“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 20 · confirmed
+- **c8** לפי מסמך הפרויקט האירופי, יותר ממיליון איש בעולם סובלים ממוגבלות דיבור כלשהי.
+  - ציטוט: „Over one million people around the world suffer from some form of speech disability.“
+  - [CORDIS (האיחוד האירופי)](https://cordis.europa.eu/project/id/779105/pl) · שורה 2 · confirmed
+- **c12** לפי ASHA, בין 5% ל-10% מהאמריקנים סובלים מהפרעת תקשורת כלשהי.
+  - ציטוט: „Between 5% and 10% of Americans have some form of communication disorder, according to the American Speech-Language-Hearing Association.“
+  - [MobiHealthNews](https://www.mobihealthnews.com/news/new-app-called-voiceitt-helps-folks-non-standard-speech-communicate) · שורה 8 · confirmed
+- **c13** ASHA מעריכה שהפרעות אלה עולות לארצות הברית כ-154 עד 186 מיליארד דולר בשנה.
+  - ציטוט: „The ASHA estimates that these disorders cost the U.S. approximately $154 billion to $186 billion every year.“
+  - [MobiHealthNews](https://www.mobihealthnews.com/news/new-app-called-voiceitt-helps-folks-non-standard-speech-communicate) · שורה 9 · confirmed
+- **c9** לפי מסמך הפרויקט האירופי, מכשירי תקשורת חלופית קיימים מסורבלים ויקרים אם רוצים דיוק גבוה.
+  - ציטוט: „Existing augmentative and alternative communication devices are bulky and awkward to use, and expensive if seeking high levels of accuracy.“
+  - [CORDIS (האיחוד האירופי)](https://cordis.europa.eu/project/id/779105/pl) · שורה 2 · confirmed
+- **c25** שיחות עם קלינאי תקשורת העלו שלקות דיבור פוגעת בילדים ומבוגרים רבים עם מגוון מצבים.
+  - ציטוט: „Discussions with speech therapists revealed that impaired speech impacts many children and adults with hearing impairment, autism, Down syndrome, neurological conditions or conditions affecting the throat or mouth.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 11 · confirmed
+- **c10** וייסברג אמר ב-2014 שלהפתעתו לאיש אין פתרון כמו שלהם.
+  - ציטוט: „To my surprise no one has a solution like ours“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 19 · confirmed
+- **c23** וייסברג עבד כמפתח תוכנה בחברות הייטק כמו צ'ק פוינט, רדוויז'ן ו-HP מאז 1999 וזיהה פוטנציאל בלמידת מכונה מוקדמת.
+  - ציטוט: „Weissberg spotted the potential of early machine-learning technology to mimic what the caregiver had done naturally.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 6 · confirmed
+- **c24** וייסברג היה מתנדב מסור עם קשישים ועם הארגון Save a Child’s Heart, וראה בכך הזדמנות ליצור השפעה.
+  - ציטוט: „A dedicated volunteer with the elderly and with Save a Child’s Heart, Weissberg saw this as an opportunity“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 9 · confirmed
+- **c20** וייסברג תיאר את רגע ההברקה שלו: אם המוח האנושי יכול ללמוד להבין אנשים עם מוגבלות דיבור, אולי גם מערכת בינה מלאכותית תצליח.
+  - ציטוט: „אם המוח האנושי יודע ללמוד, לעבד ולהבין אנשים בעלי מוגבלות דיבור – למה שמערכת מבוססת בינה מלאכותית לא תצליח?“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 12 · confirmed
+- **c26** סטס טיומקין, מומחה לזיהוי דיבור ובוגר הטכניון כמו וייסברג, חקר אז למידת מכונה באוניברסיטה העברית.
+  - ציטוט: „Speech-recognition expert Stas Tiomkin, like Weissberg a graduate of the Technion-Israel Institute of Technology, was then researching machine learning at Hebrew University in Jerusalem.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 12 · confirmed
+- **c27** לפי וייסברג, טיומקין חשב שהרעיון ייחודי ובר ביצוע.
+  - ציטוט: „He thought my idea was not only unique but feasible“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 13 · confirmed
+- **c31** החברה, שהייתה אז בת שלושה אנשים, זכתה בשני מענקי פיתוח מלשכת המדען הראשי של ישראל.
+  - ציטוט: „The three-person company won two development grants from Israel’s Office of the Chief Scientist.“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 27 · confirmed
+- **c72** במסגרת הפרויקט האירופי תוכננה בדיקת שוק עם ארגונים ומשתמשים בישראל, בריטניה, איטליה וספרד.
+  - ציטוט: „perform a widespread market validation with organisations and end users in four different countries: Israel, the UK, Italy and Spain“
+  - [CORDIS (האיחוד האירופי)](https://cordis.europa.eu/project/id/779105/pl) · שורה 2 · confirmed
+- **c33** וייסברג סיפר שהחלו לפתח מנוע זיהוי דיבור שלומד את דיבורו של אדם כפי שאדם לומד ובונה לו מודל דיבור אישי.
+  - ציטוט: „We started to develop a speech recognition engine that learns a person’s speech the way a person does, and builds a personalized speech model for him“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 18 · confirmed
+- **c34** וייסברג הדגיש ב-2014 שהחברה עושה זיהוי תבניות ולא זיהוי דיבור.
+  - ציטוט: „We don’t do speech recognition. We do pattern recognition“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 12 · confirmed
+- **c35** וייסברג נתן דוגמה: ילד עשוי לומר yum yum yum כשהוא מתכוון לומר שהוא רעב, ומטפל חדש לא מכיר את המילון הזה.
+  - ציטוט: „A child might say ‘yum, yum, yum’ when he really means to say ‘I am hungry.’ The new caregiver comes and doesn’t know this dictionary.“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 10 · confirmed
+- **c38** לפי החברה, המנוע מזהה גם דיבור לא טיפוסי וגם הברות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.
+  - ציטוט: „can recognize not only atypical speech, but also speech patterns including utterances, cadence of speech, breathing pauses and non-verbal sounds, in any language“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 7 · confirmed
+- **c75** לקוחות הפיילוט של החברה ב-2017 היו בתי חולים ובתי ספר, עם אנשים בעלי הבדלי דיבור בגלל מצב בריאותי.
+  - ציטוט: „The company’s pilot customers are hospitals and schools, and people there who have speech differences because of a health condition“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 9 · confirmed
+- **c40** וייסברג סיפר שבשנה האחרונה נתנו לכמה מאות אנשים עם מוגבלויות דיבור שונות לנסות את האפליקציה כקבוצת מחקר.
+  - ציטוט: „לקחנו קבוצה של כמה מאות אנשים בעלי מוגבלויות דיבור שונות, ונתנו להם לנסות את באפליקציה כסוג של קבוצת מחקר“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 14 · confirmed
+- **c41** מקבוצת המחקר למדו שחשוב שאפשר יהיה להפעיל את המערכת בלחיצת כפתור אחת, כדי להקל על אנשים עם מוגבלות מוטורית.
+  - ציטוט: „הבנו שחשוב שיהיה ניתן להפעיל את המערכת בלחיצת כפתור אחת, כדי להקל על אנשים עם מוגבלות מוטורית“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 14 · confirmed
+- **c42** בעקבות המשוב נוספה פונקציה של חוצצים וירטואליים שמחלקים את מאגר המילים לסיטואציות שונות בחיים.
+  - ציטוט: „מעין חוצצים וירטואלים שמאפשרים למשתמש לחלק את מאגר המילים שלו לסיטואציות שונות בחיים“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 16 · confirmed
+- **c59** לפי The Spoon, בלי שליטה קולית אנשים עם שיתוק מוחין תלויים במטפלים אפילו להדלקת אור.
+  - ציטוט: „without voice control, people with cerebral palsy, for instance, are reliant on caregivers to come in and do basic tasks like turning on a light“
+  - [The Spoon](https://thespoon.tech/voiceitts-app-aims-to-make-those-with-speech-impairments-able-to-use-voice-control) · שורה 14 · confirmed
+- **c60** וייסברג אמר שעבור אדם עם מגבלות מוטוריות וורבליות שלא יכול להדליק אור או להחליף ערוץ, אלקסה יכולה להיות משנת חיים.
+  - ציטוט: „עבור אדם בעל מגבלות מוטוריות וורבליות, שלא יכול להדליק את האור או להחליף ערוץ בטלוויזיה, הוא יכול להיות משנה חיים“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 18 · confirmed
+- **c48** Voiceitt קיבלה השקעה מאמזון דרך קרן אלקסה ותמיכה ממאיץ Alexa Techstars בסיאטל.
+  - ציטוט: „Voiceitt received investment from Amazon through the Alexa Fund and support from the Alexa Techstars Accelerator in Seattle.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 22 · confirmed
+- **c58** Voiceitt השתתפה במאיץ Alexa Accelerator בסיאטל ב-2018.
+  - ציטוט: „Voiceitt is an Amazon Alexa Fund portfolio company and took part in the Alexa Accelerator, powered by Techstars, in Seattle in 2018.“
+  - [G3ict](https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication) · שורה 14 · confirmed
+- **c51** אדם שאינו יכול להשתמש באלקסה בגלל מוגבלות דיבור יכול להשתמש ב-Voiceitt כדי לתרגם את דבריו ולגשת לאלקסה.
+  - ציטוט: „That means a person who cannot use Alexa because of a speech disability can use Voiceitt to translate what he says and access Alexa“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 23 · confirmed
+- **c53** פיטר קורן, מנהל נגישות באמזון Lab126, אמר שבשיתוף עם Voiceitt הצליחו להביא את אלקסה ללקוחות נוספים.
+  - ציטוט: „In collaboration with Voiceitt, we have been able to bring Alexa to even more customers“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 6 · confirmed
+- **c52** בית החולים אלי"ן בירושלים, אתר ניסוי ישראלי של החברה, אימץ את Voiceitt כדי שמטופלים ישוחחו עם אלקסה בעברית או בערבית.
+  - ציטוט: „One of the company’s Israeli testing sites, ALYN Pediatric and Adolescent Rehabilitation Hospital in Jerusalem, adopted Voiceitt to allow patients with atypical speech to interact with Alexa in Hebrew or Arabic.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 32 · confirmed
+- **c54** האפליקציה ניתנה בחינם בהשקה לתקופה מוגבלת.
+  - ציטוט: „The assistive technology app, which will be offered for free at launch for a limited period, empowers individuals to navigate their environments“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 1 · confirmed
+- **c55** לפי החברה, הבידוד והריחוק החברתי בעקבות הקורונה הותירו אנשים רבים עם לקויות דיבור ותנועה מנותקים מיקיריהם.
+  - ציטוט: „Isolation and social distancing in the wake of the COVID-19 pandemic have left many individuals with speech and motor impairments either separated from loved ones“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 3 · confirmed
+- **c73** לפי מאקו, החברה השיקה את האפליקציה הראשונה בעולם שמציעה פתרון לבעיה זו.
+  - ציטוט: „השיקה את האפליקציה הראשונה בעולם שמציעה פתרון לבעיה הזו“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · שורה 5 · confirmed
+- **c56** וייסברג אמר בהשקה שכל אחד ראוי שיוכל להביע את עצמו ושיבינו אותו.
+  - ציטוט: „Everyone deserves to be able to express themselves and to be understood“
+  - [PR Newswire, 2021 (הודעת החברה)](https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html) · שורה 4 · confirmed
+- **c47** Voiceitt זכתה בתחרות AI For Good של מיקרוסופט וקיבלה מענק מקרן AI for Accessibility שלה.
+  - ציטוט: „Voiceitt won Microsoft’s AI For Good competition and received a grant from its AI for Accessibility Fund.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 20 · confirmed
+- **c43** ב-2017 דווח שהחברה גייסה 2 מיליון דולר במימון זרע.
+  - ציטוט: „a Tel Aviv-based startup called Voiceitt has raised $2 million in seed funding to translate into clear words speech that’s not easily intelligible“
+  - [TechCrunch, 1.6.2017](https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/) · שורה 2 · confirmed
+- **c69** Voiceitt 2 היא אפליקציית ווב חדשה שמאפשרת לאנשים עם מוגבלות דיבור לדבר באופן ספונטני ולהיות מובנים.
+  - ציטוט: „Voiceitt 2, developed by Voiceitt, lets people with speech disabilities speak spontaneously and be understood by others.“
+  - [Israel Trade Commission Australia, 24.8.2023](https://israeltrade.org.au/2023/08/24/new-israeli-web-app-gives-a-voice-to-people-with-speech-impairment/) · שורה 2 · confirmed
+- **c77** בשנת 2023 אליסון פייס, מנכ"לית Voiceitt, אמרה ששחרור Voiceitt2 הוא אבן דרך בהתפתחות הטכנולוגיה והעסק.
+  - ציטוט: „The launch of Voiceitt2 is an important milestone in the evolution of Voiceitt’s technology and business“
+  - [Israel Trade Commission Australia, 24.8.2023](https://israeltrade.org.au/2023/08/24/new-israeli-web-app-gives-a-voice-to-people-with-speech-impairment/) · שורה 6 · confirmed
+- **c64** לפי CNN, Voiceitt פיתחה שילובים עם WebEx ו-ChatGPT ותוסף לכרום שהופכים דיבור לא סטנדרטי לכתוביות על המסך.
+  - ציטוט: „Voiceitt has developed integrations with WebEx and ChatGPT, along with a Google Chrome extension, which convert non-standard speech to captions shown on the screen.“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 107 · confirmed
+- **c66** קולין יוז, מפיק לשעבר ב-BBC ומשתמש באפליקציה, אמר שהיא מדויקת להפליא עם דיבורו הלא טיפוסי ושהאימון וההגדרה פשוטים.
+  - ציטוט: „I found Voiceitt’s app to be impressively accurate with my atypical speech, and its training and setup process was straightforward“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 113 · confirmed
+- **c65** סמולי אמרה ש-Voiceitt היא למקום העבודה המרוחק של היום מה שהייתה רמפה לבניין משרדים בעבר.
+  - ציטוט: „What a (wheelchair) ramp was to yesterday’s office building Voiceitt is to today’s remote workplace“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 108 · confirmed
+- **c78** לפי G3ict, רשת השותפים של Voiceitt כוללת ספקי שירותי בריאות, מטפלים וחוקרים בארה"ב, בישראל ובאירופה.
+  - ציטוט: „Voiceitt’s network of international partners also includes healthcare providers, speech and occupational therapists, researchers, and disability organizations in the US, Israel, and throughout Europe“
+  - [G3ict](https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication) · שורה 15 · confirmed
+- **c70** לפי הכתבה מ-2023, החברה מרמת גן צפתה להתרחב לבריטניה ולאוסטרליה עד 2024.
+  - ציטוט: „The Ramat Gan-based company expects to expand to the UK and Australia by 2024“
+  - [Israel Trade Commission Australia, 24.8.2023](https://israeltrade.org.au/2023/08/24/new-israeli-web-app-gives-a-voice-to-people-with-speech-impairment/) · שורה 5 · confirmed
+- **c67** יוז ביקר: לדבריו Voiceitt מתאימה ביותר להודעות של משפט אחד, והוא קורא לתכונות כמו שליטה בסמן בקול ושיפור הכתבה לטקסטים ארוכים.
+  - ציטוט: „He advocates for features like voice-driven cursor control and improved dictation recognition for drafting long-form content, saying that Voiceitt works best for single-sentence messages.“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 114 · confirmed
+- **c68** CNN ציינה שבטכנולוגיה שאוספת ושומרת הקלטות קול פרטיות עלולה להיות סיבת דאגה למשתמשים.
+  - ציטוט: „With technology that captures and stores personal data such as voice recordings, privacy can be a concern for users.“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 121 · confirmed
+- **c74** לפי CNN, אפל השיקה בתחילת השנה את התכונה Listen for Atypical Speech שמזהה מגוון רחב יותר של דפוסי דיבור.
+  - ציטוט: „Earlier this year, Apple (AAPL) launched its AI-powered “Listen for Atypical Speech” feature, which uses machine learning to recognize a wider range of speech patterns.“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 120 · confirmed
+- **c44** לפי ישראל21c ב-2021, Voiceitt גייסה 17 מיליון דולר ממשקיעים כמו קרן אלקסה של אמזון ו-M12 של מיקרוסופט.
+  - ציטוט: „Voiceitt has raised $17 million from Amazon Alexa Fund, M12 (Microsoft’s venture capital fund), AMIT Technion, Viking Maccabee Ventures“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 35 · confirmed
+- **c45** לפי The Spoon, Voiceitt גייסה 16 מיליון דולר, כולל כסף שאינו הון מממשלות וקרנות אחרות.
+  - ציטוט: „Voiceitt has raised $16 million in funding so far including non-equity money from governments and other funds“
+  - [The Spoon](https://thespoon.tech/voiceitts-app-aims-to-make-those-with-speech-impairments-able-to-use-voice-control) · שורה 18 · confirmed
+- **c46** לפי MobiHealthNews, Voiceitt גייסה 10 מיליון דולר בקיץ הקודם כדי לתמוך באנשים עם לקויות דיבור בזמן מגפת הקורונה.
+  - ציטוט: „Voiceitt raised $10 million last summer to support people with speech impairments during the COVID-19 pandemic.“
+  - [MobiHealthNews](https://www.mobihealthnews.com/news/new-app-called-voiceitt-helps-folks-non-standard-speech-communicate) · שורה 13 · confirmed
+- **c61** לפי The Spoon, האפליקציה תהיה זמינה בארה"ב בסוף מאי במנוי של 200 דולר בשנה.
+  - ציטוט: „The Voiceitt app will be available here in the U.S. at the end of May, with a subscription of $200 a year“
+  - [The Spoon](https://thespoon.tech/voiceitts-app-aims-to-make-those-with-speech-impairments-able-to-use-voice-control) · שורה 18 · confirmed
+- **c62** בכתבה מ-2014 נמסר שהחברה עובדת על מודל מנוי של כ-20 דולר לחודש.
+  - ציטוט: „For now, VoiceITT is working on a subscription model of about $20 per month.“
+  - [ISRAEL21c](https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/) · שורה 24 · confirmed
+- **c63** לפי CNN ב-2024, התוכנה נמכרת ברישיון לדקה או למשתמש במחירים של 20 עד 50 דולר.
+  - ציטוט: „The software is sold as either a per-minute or per-user license, with prices ranging from $20 to $50.“
+  - [CNN Business via KRDO, 23.9.2024](https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/) · שורה 109 · confirmed
+- **c49** לפי ישראל21c, פיילוט עם AARP, יחד עם השקעה של AARP, הוביל לשילוב ממשק Alexa באפליקציה.
+  - ציטוט: „A pilot in collaboration with the American Association of Retired Persons (AARP) followed along with investment from AARP.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · שורה 22 · confirmed
+- **c50** לפי G3ict, השותפות עם אלקסה באה בעקבות פיילוט מוצלח עם Inglis House בפילדלפיה, קהילה לאנשים עם מוגבלות פיזית.
+  - ציטוט: „The partnership with Alexa followed a successful pilot with Inglis House, a long-term care wheelchair community for people with physical disabilities based in Philadelphia.“
+  - [G3ict](https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication) · שורה 12 · confirmed
+- **c-aud-20261127-1** לפי כתבה במאקו, וייסברג לא הגה את הרעיון במשרד אלא בעקבות אירוע משפחתי מטלטל: השבץ של סבתו, שאירע 15 שנים לפני הכתבה.
+  - ציטוט: „בעקבות אירוע מטלטל שחווה לפני 15 שנים“
+  - [Mako (חדשות 12), 2021](https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** וייסברג עבד מאז 1999 כמפתח תוכנה בחברות הייטק כמו צ'ק פוינט, רדוויז'ן ו-HP, וזיהה פוטנציאל בטכנולוגיית למידת המכונה המוקדמת של אותם ימים, שתוכל לחקות את מה שהמטפלת עשתה באופן טבעי.
+  - ציטוט: „Weissberg spotted the potential of early machine-learning technology to mimic what the caregiver had done naturally.“
+  - [ISRAEL21c](https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** G3ict · press · https://g3ict.org/headlines/voiceitt-launches-speech-recognition-app-to-enhance-communication
+- **src2** Technion UK, 30.7.2021 · organisation · https://technionuk.org/?p=6559
+- **src3** TechCrunch, 1.6.2017 · press · https://techcrunch.com/2017/06/01/voiceitt-lets-people-with-speech-impairments-use-voice-controlled-technology/
+- **src4** CORDIS (האיחוד האירופי) · official · https://cordis.europa.eu/project/id/779105/pl
+- **src5** PR Newswire, 2021 (הודעת החברה) · organisation · https://prnewswire.com/news-releases/voiceitt-launches-state-of-the-art-speech-recognition-app-to-empower-communication-for-individuals-with-speech-impairments-301307887.html
+- **src6** MobiHealthNews · press · https://www.mobihealthnews.com/news/new-app-called-voiceitt-helps-folks-non-standard-speech-communicate
+- **src7** ISRAEL21c · press · https://archive.israel21c.org/voiceitt-speaks-for-those-who-cant/
+- **src8** ISRAEL21c · press · https://archive.israel21c.org/communication-made-easy-for-those-with-speech-difficulties/
+- **src9** Mako (חדשות 12), 2021 · press · https://www.mako.co.il/news-science/2021_q3/Article-be62f9a27628a71026.htm
+- **src10** Assistive Technology Society · press · https://ats.org/ats-news/voice-tech-for-those-with-speech-disabilities/
+- **src11** CNN Business via KRDO, 23.9.2024 · press · https://krdo.com/news/2024/09/23/ai-powered-tech-could-help-people-with-speech-impairments-to-work-remotely/
+- **src12** The Spoon · press · https://thespoon.tech/voiceitts-app-aims-to-make-those-with-speech-impairments-able-to-use-voice-control
+- **src13** Israel Trade Commission Australia, 24.8.2023 · press · https://israeltrade.org.au/2023/08/24/new-israeli-web-app-gives-a-voice-to-people-with-speech-impairment/
+
+## תמונות (3)
+
+- **m7** שלט המרכז למדע וטכנולוגיה של הפקולטה למדעי המחשב בטכניון
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Technion_-_Israel_Istitute_of_Technology_-_IMG_1122.jpg · Wikimedia Commons · קרדיט: Technion | Israel Istitute of Technology · רישיון: CC BY-SA 2.0
+- **m8** בניין המרכז למדע וטכנולוגיה של הפקולטה למדעי המחשב בטכניון, חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Technion_-_Israel_Istitute_of_Technology_-_IMG_1125.jpg · Wikimedia Commons · קרדיט: Technion | Israel Istitute of Technology · רישיון: CC BY-SA 2.0
+- **m10** אדריכלות מודרנית בקמפוס הטכניון בחיפה, 1964–1965
+  - מקור: https://commons.wikimedia.org/wiki/File:Moderne_architectuur_op_het_terrein_van_het_Technion%2C_Bestanddeelnr_255-2115.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+
+## סרטונים (5)
+
+- **m1** קטע מרכזי מראיון עם דני וייסברג, מייסד ווייסאיט, על החברה והאפליקציה. · https://www.youtube.com/watch?v=8c3v16d22sE · Change Agent
+- **m2** ראיון רדיו מ-3 בספטמבר 2014 עם דני וייסברג ועם ג'סיקה אייזנברג מהחברה, על Talkitt של ווייסאיט. · https://www.youtube.com/watch?v=RASv4SJoYtA · Radio Entrepreneurs
+- **m3** שרה סמולי, שותפה מייסדת, ורייצ'ל לוי מהחברה מסבירות מהי ווייסאיט וכיצד היא מזהה דיבור לא סטנדרטי. · https://www.youtube.com/watch?v=Q3GsVlyyl8w · Equal IT: Mission-Driven Recruitment
+- **m4** מצגת של ווייסאיט בגמר תחרות 43North, שבה מוצגת אפליקציית Talkitt לאנשים עם לקויות דיבור. · https://www.youtube.com/watch?v=fOfUA3qKB9E · 43North
+- **m5** סרט של הארגון על עצמו: הדגמה של האפליקציה על ידי מייקל קאש, מומחה המוצר של החברה, לתקשורת ולהכתבה. · https://www.youtube.com/watch?v=-WpBVt6YLhQ · Voiceitt
+
+## מחלוקות (4)
+
+- איפה יושבת החברה?
+  - כתבה של ISRAEL21c מ-2014: ברמת גן ‹c29›
+  - הודעת החברה מ-2021: בתל אביב, עם חברת בת בארצות הברית ‹c30›
+- כמה כסף גייסה החברה?
+  - ISRAEL21c ב-2021: 17 מיליון דולר, ממשקיעים כמו קרן אלקסה של אמזון ו-M12 של מיקרוסופט ‹c44›
+  - The Spoon: 16 מיליון דולר, כולל כסף שאינו הון מממשלות ומקרנות ‹c45›
+  - MobiHealthNews: 10 מיליון דולר בקיץ שלפני הכתבה, כדי לתמוך באנשים עם לקויות דיבור בזמן הקורונה ‹c46›
+- כמה עולה השימוש באפליקציה?
+  - The Spoon: מנוי של 200 דולר בשנה בארה"ב ‹c61›
+  - כתבה מ-2014: החברה עבדה על מנוי של כ-20 דולר לחודש ‹c62›
+  - CNN ב-2024: רישיון לדקה או למשתמש, במחירים של 20 עד 50 דולר ‹c63›
+- איזה פיילוט הוביל לחיבור לאלקסה?
+  - ISRAEL21c: פיילוט עם AARP, יחד עם השקעה של AARP ‹c49›
+  - G3ict: פיילוט מוצלח עם Inglis House בפילדלפיה, קהילה לאנשים עם מוגבלות פיזית ‹c50›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://blogs.nvidia.com/?p=41223
+- מחלוקת שנרשמה במחקר: הדיווחים חלוקים על מיקום המטה (תל אביב או רמת גן)
+- מחלוקת שנרשמה במחקר: סכומי הגיוס הכוללים משתנים בין המקורות ($17M מול כ-$22M)
+- מחלוקת שנרשמה במחקר: מחיר המנוי שונה בין הדיווחים (כ-200 דולר לשנה מול כ-20 דולר לחודש)
+- מחלוקת שנרשמה במחקר: יש ביקורת שהאפליקציה מתאימה בעיקר למשפטים קצרים

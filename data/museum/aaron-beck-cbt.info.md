@@ -1,0 +1,313 @@
+# דף מידע: אהרן בק, בן למהגרים יהודים, פיתח טיפול קוגניטיבי-התנהגותי לדיכאון ולחרדה
+
+`aaron-beck-cbt` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c1** ד״ר אהרן בק, שחולל מהפכה בפסיכיאטריה בפיתוח הטיפול הקוגניטיבי-התנהגותי, מת ב-1 בנובמבר בביתו בפילדלפיה.
+  - ציטוט: „Dr. Aaron T. Beck, who revolutionized psychiatry by developing the field of cognitive behavioral therapy, died on Nov. 1 at his home in Philadelphia.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 3 · confirmed
+- **c4** בק, יליד פרובידנס, היה ילד של מהגרים יהודים מרוסיה.
+  - ציטוט: „A native of Providence, Rhode Island, Beck was the child of Russian Jewish immigrants.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 11 · confirmed
+- **c5** לפי ההספד ב-BJPsych Bulletin, הוריו של בק, אליזבת טמקין והארי בק (מדפיס), היו מהגרים יהודים מאוקראינה.
+  - ציטוט: „His parents, Elizabeth Temkin and Harry Beck, a printer, were Jewish immigrants from Ukraine.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 34 · confirmed
+- **c10** כמו פסיכיאטרים אחרים באמצע המאה ה-20, בק הוכשר במושגים פרוידיאניים, ובהם הרעיון שדיכאון הוא תוצאה של כעס המופנה פנימה.
+  - ציטוט: „Like other psychiatrists in the mid-20th century, Dr. Beck was trained in Freudian concepts, including the idea that depression was the result of anger turned inward.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 5 · confirmed
+- **c11** לפי ה-Inquirer, בק מצא ראיות מועטות לכך שמטופליו כועסים בתוכם, אך הם סבלו מחשיבה שלילית ולא רציונלית על עצמם.
+  - ציטוט: „He found little evidence that his patients were angry inside, but they did suffer from negative, irrational thinking about themselves.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 5 · confirmed
+- **c14** לפי קרן לסקר, עד 1961 בק זנח את הפסיכואנליזה והתמקד ברגעים שבהם מטופלים חשו רע ובמחשבות שקדמו לרגש.
+  - ציטוט: „By 1961, Beck had abandoned psychoanalysis. Instead, he was zeroing in on particular instances in which patients felt bad and asking what thoughts immediately preceded the uncomfortable emotion.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 16 · confirmed
+- **c15** לפי קרן לסקר, בק הבין שתפיסות עצמיות שליליות לא מציאותיות מזינות הפרעות נפשיות, ולימד מטופלים לזהות מחשבות מעוותות ולערער עליהן.
+  - ציטוט: „By realizing that unrealistic negative self-perceptions foster such disturbances and then teaching patients to identify and challenge these distorted thoughts“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 5 · confirmed
+- **c18** לפי קרן לסקר, ב-1977 בק ערך את הניסוי הקליני הקפדני הראשון בכל סוג של פסיכותרפיה לדיכאון, והשווה טיפול קוגניטיבי לאימיפרמין.
+  - ציטוט: „He compared the effectiveness of cognitive therapy to imipramine (the best antidepressant at the time).“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 45 · confirmed
+- **c19** לפי קרן לסקר, בהשוואה ישירה הטיפול הקוגניטיבי עקף את התרופה לאחר עד 12 שבועות, והיתרונות נמשכו שנה לאחר מכן.
+  - ציטוט: „In this head-to-head comparison, cognitive therapy outperformed the drug after a treatment period of up to 12 weeks. Furthermore, the benefits persisted a year later.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 19 · confirmed
+- **c65** לפי ה-Inquirer, הטיפול הקוגניטיבי-התנהגותי משמש כיום למגוון רחב של מחלות נפש, ובהן דיכאון, הפרעות אכילה ואישיות, חרדה והתמכרות.
+  - ציטוט: „CBT is now used for a wide variety of mental illnesses, including depression, eating and personality disorders, anxiety, and addiction.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 26 · confirmed
+- **c29** לפי הניו יורק טיימס, בעשורים האחרונים הטיפול הקוגניטיבי-התנהגותי הפך לצורת הפסיכותרפיה הנחקרת ביותר בעולם.
+  - ציטוט: „Over the past several decades, CBT has become by far the world's most extensively studied form of psychotherapy.“
+  - [Irish Times, הספד לאהרן בק, 2021](https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910) · שורה 5 · confirmed
+- **c76** לפי ה-AP, בק פיתח את הטיפול הקוגניטיבי באוניברסיטת פנסילבניה בשנות ה-60.
+  - ציטוט: „Beck developed the field of cognitive therapy, a clinical form of psychotherapy, at the University of Pennsylvania in the 1960s.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 11 · confirmed
+- **c44** בק ובתו ג׳ודי בק ייסדו ב-1994 את מכון בק בבאלה סינווייד, פנסילבניה.
+  - ציטוט: „founding the Beck Institute in Bala Cynwyd, Pennsylvania, with him in 1994.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 22 · confirmed
+- **c28** לפי ה-Inquirer, ליעילות הטיפול הקוגניטיבי-התנהגותי יש יותר מ-2,000 מחקרים, והוא הטיפול הנפשי הלא-תרופתי המחקר ביותר.
+  - ציטוט: „With more than 2,000 studies of its impact, CBT is the most studied non-drug mental health treatment.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 8 · confirmed
+- **c30** בק זכה בפרס היינץ ב-2001 ובפרס לסקר למחקר רפואי קליני ב-2006.
+  - ציטוט: „He did, however, win the Heinz Award for the Human Condition in 2001 and the Albert Lasker Award for Clinical Medical Research in 2006.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 12 · confirmed
+- **c21** מדד הדיכאון של בק, שאלון עצמי בן 21 שאלות, פותח ב-1961 ונשאר מבחן מוביל למדידת חומרת הדיכאון.
+  - ציטוט: „The Beck Depression Inventory, a 21-question self-inventory, was developed in 1961 and remains a leading test for measuring the severity of depression.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 8 · confirmed
+- **c3** לפי הניו יורק טיימס (באירישטיימס), בק נולד בפרובידנס, רוד איילנד, ב-17 ביולי 1921, הצעיר בארבעה ילדים.
+  - ציטוט: „was born in Providence, Rhode Island, US on July 17th, 1921, the youngest of four children“
+  - [Irish Times, הספד לאהרן בק, 2021](https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910) · שורה 8 · confirmed
+- **c7** לפי ההספד ב-BJPsych Bulletin, בק נולד ב-18 ביולי 1921 בפרובידנס והיה הצעיר בארבעה ילדים.
+  - ציטוט: „Aaron Temkin Beck, known as Tim, was born in Providence, Rhode Island, on 18 July 1921, the youngest of four children.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 34 · confirmed
+- **c62** לפי ה-AP, בגיל 8 בק אושפז, ונעשה פחדן מבתי חולים ומדם; הוא התגבר על כך בעצמו, ובכך היו תרגילי הטיפול הקוגניטיבי הראשונים שלו.
+  - ציטוט: „The athletic child and Boy Scout became fearful of hospitals and blood, and the smell of ether could make him faint.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 22 · confirmed
+- **c68** בק סיים את אוניברסיטת בראון ב-1942 ואת לימודי הרפואה ביייל ב-1946.
+  - ציטוט: „He graduated from Brown University in 1942 with a BA in English and Political Science, and in 1946 he received his medical degree from the Yale School of Medicine.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 34 · confirmed
+- **c55** לפי ה-BMJ, בק מעולם לא התכוון להיות פסיכיאטר, ולאחר לימודי רפואה ביייל ב-1946 עשה התמחות בפתולוגיה.
+  - ציטוט: „Beck never intended to become a psychiatrist. After graduating from Yale Medical School in 1946, he did a residency in pathology“
+  - [BMJ, הספד לאהרן בק, 2021](https://www.bmj.com/content/375/bmj.n2902.full.pdf) · שורה 8 · confirmed
+- **c60** בק נישא לפיליס ב-1950.
+  - ציטוט: „Beck is survived by his wife Phyllis, whom he married in 1950, four children, ten grandchildren and ten great-grandchildren.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 37 · confirmed
+- **c61** באמצע שנות ה-50 בק התיישב בווינווד, פנסילבניה, כדי לעבוד בבית החולים הצבאי ולי פורג׳.
+  - ציטוט: „He settled in Wynnewood, Pennsylvania, in the mid-1950s to work at Valley Forge Army Hospital.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 11 · confirmed
+- **c16** לפי קרן לסקר, התיאוריה הפסיכואנליטית הפרוידיאנית שלטה בפסיכיאטריה עד שבק המציא טיפול קוגניטיבי, המתמקד במודע ולא בלא מודע.
+  - ציטוט: „Freudian psychoanalytic theory dominated the field of psychiatry until Aaron T. Beck devised cognitive therapy, a treatment that focuses on the conscious rather than the unconscious.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 8 · confirmed
+- **c12** לפי קרן לסקר, בחלומותיהם של מטופלים מדוכאים בק לא מצא עוינות אלא ראה שהם רואים את עצמם כמו בהקיץ: חסרי תקווה וחסרי אונים.
+  - ציטוט: „What struck him most was not hostility but that depressed patients saw themselves in their dreams exactly as they did in their waking hours“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 43 · confirmed
+- **c13** לפי קרן לסקר, בק הבין שאם מטופלים מודאגים ממה שהמטפלים חושבים, אין טעם לחכות שמחשבות לא מודעות יעלו.
+  - ציטוט: „He realized that if patients were concerned with what their therapists think, there was little use in waiting for unconscious thoughts to bubble up.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 41 · confirmed
+- **c17** לפי הניו יורק טיימס, בק גילה שאנשים רבים מייצרים את מה שכינה ״מחשבות אוטומטיות״.
+  - ציטוט: „He discovered that many people generated what he called“
+  - [Irish Times, הספד לאהרן בק, 2021](https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910) · שורה 3 · confirmed
+- **c69** לפי ה-AP, בטיפול קוגניטיבי היפוך המונולוג הפנימי המבזה את העצמי הוא המפתח, לעתים בתריסר מפגשים או פחות.
+  - ציטוט: „cognitive therapy says turning around a self-disparaging inner monologue is key to alleviating many psychological problems, often in a dozen sessions or fewer.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 13 · confirmed
+- **c54** לפי ה-BMJ, הטיפול מתקיים בדרך כלל במפגשים שבועיים של חצי שעה עד שעה, ורק לעתים נדירות נמשך יותר מכמה חודשים.
+  - ציטוט: „treatment usually comes in half hour to one hour sessions weekly and rarely lasts more than a few months“
+  - [BMJ, הספד לאהרן בק, 2021](https://www.bmj.com/content/375/bmj.n2902.full.pdf) · שורה 8 · confirmed
+- **c58** בק סיפר שלא היה לו הכשרה במתודולוגיית מחקר או בסטטיסטיקה, ולכן שאל איך יוכל להשיג ראיות.
+  - ציטוט: „Since I had no training in research methodology or statistics, how could I get the evidence?“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 56 · confirmed
+- **c56** בק סיפר שחברו מרווין שטיין עזר לו לתכנן מחקר ולהכין הצעה למענק מחקר לבחינת תיאוריה שלו.
+  - ציטוט: „my good friend Marvin Stein (later distinguished for his work in neuro-immunology) came to my rescue and helped me design a study“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 57 · confirmed
+- **c41** לפי הניו יורק טיימס, במשך שנים בק עבד בהיעלמות יחסית, לא בטוח בצעדיו, ובעיקר בתמיכת אשתו פיליס.
+  - ציטוט: „For years he worked in relative obscurity, unsure of his footing and supported primarily by his wife, Phyllis“
+  - [Irish Times, הספד לאהרן בק, 2021](https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910) · שורה 10 · confirmed
+- **c57** בק סיפר שהתמחה לשעבר ג׳ון ראש ביצע את הניסוי הקליני לאחר שבק הכשיר מתמחים אחרים בטיפול.
+  - ציטוט: „I trained other residents in the therapy and he conducted the trial.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 58 · confirmed
+- **c74** לפי הולון, מחקר מצא בדרך כלל שהטיפול הקוגניטיבי-התנהגותי יעיל לפחות כמו תרופות להפרעות לא-פסיכוטיות, עם תוצאות ארוכות טווח יותר.
+  - ציטוט: „Research has generally found CBT to be at least as effective as medications for non-psychotic disorders and to have longer-lasting results“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 8 · confirmed
+- **c22** לפי קרן לסקר, במחקר בן שבע שנים על 1958 מטופלים חוץ-אשפוזיים, מבחן חוסר התקווה זיהה 16 מתוך 17 האנשים שהתאבדו.
+  - ציטוט: „In a seven-year study of 1958 outpatients, the test pinpointed 16 of the 17 people who killed themselves during that period“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 22 · confirmed
+- **c24** לפי קרן לסקר, ב-2005 פרסמו בק ועמיתיו מאמר שהוכיח את יעילות הטיפול הקוגניטיבי באנשים בסיכון אובדני.
+  - ציטוט: „In 2005, Beck and his colleagues published a paper that demonstrated the effectiveness of cognitive therapy for suicidal individuals.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 23 · confirmed
+- **c25** לפי EBSCO, ב-2003 מחקר של בק ועמית הראה שבתקופה של 18 חודשים הטיפול הקוגניטיבי חצה את שיעור ניסיונות ההתאבדות החוזרים.
+  - ציטוט: „In 2003, a study by Beck and a colleague showed that, over an eighteen-month period, cognitive therapy halved the rate of repeat suicide attempts“
+  - [EBSCO Research Starters, Aaron T. Beck](https://ebsco.com/research-starters/health-and-medicine/aaron-t-beck) · שורה 45 · confirmed
+- **c23** לפי קרן לסקר, משתתפי קבוצת הטיפול הקוגניטיבי היו בסבירות נמוכה בכמעט 50 אחוז לנסות להתאבד בתקופת מעקב של 18 חודשים.
+  - ציטוט: „Participants in the cognitive-therapy group were almost 50 percent less likely than non-participants to attempt suicide during the 18-month follow-up period.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 23 · confirmed
+- **c63** לפי EBSCO, בק כיהן כמנהל מרכז אהרן בק לחקר פסיכופתולוגיה, שנוסד ב-1998 למחקר מניעת התאבדות.
+  - ציטוט: „served as the director of the Aaron T. Beck Psychopathology Research Center, founded in 1998 to focus on suicide prevention research“
+  - [EBSCO Research Starters, Aaron T. Beck](https://ebsco.com/research-starters/health-and-medicine/aaron-t-beck) · שורה 16 · confirmed
+- **c47** לפי תומס, תוכנית תכנון הבטיחות הפכה תוך זמן קצר לסטנדרט טיפול בניהול חריף של מטופלים אובדניים.
+  - ציטוט: „In a remarkably short time, Safety Planning has become a standard of care for the acute management of suicidal patients across a wide range of settings“
+  - [Journal of Clinical Psychiatry, In Memoriam: Aaron T. Beck, 2021](https://www.psychiatrist.com/jcp/in-memoriam-aaron-t-beck/) · שורה 16 · confirmed
+- **c20** לפי ההספד ב-BJPsych Bulletin, בשנות ה-80 וה-90 הטיפול הקוגניטיבי-התנהגותי החליף במידה רבה את הפסיכואנליזה כתיאוריה הפסיכולוגית הדומיננטית.
+  - ציטוט: „During the 1980s and 1990s, CBT largely replaced psychoanalysis as the dominant psychological theory“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 32 · confirmed
+- **c39** לפי ה-AP, פסיכולוגים מסוימים כינו את הטיפול הקוגניטיבי שטחי ולא יותר ממגביר מורל, אך הוא הפך להכשרה נדרשת לתושבי פסיכיאטריה.
+  - ציטוט: „Some psychologists called cognitive therapy superficial and little more than a morale booster, but it became required training for psychiatry residents.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 18 · confirmed
+- **c73** לפי קרן לסקר, מערכות בריאות באירופה ממליצות על הטיפול להפרעות פסיכיאטריות נפוצות רבות.
+  - ציטוט: „Health systems in Europe recommend it for treating a number of common psychiatric disorders.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 26 · confirmed
+- **c52** לפי קרן לסקר, ממשלת הלייבור הבריטית התחייבה להכשיר 10,000 מטפלים כדי שלפחות מיליון מטופלים פסיכיאטריים יוכלו לקבל טיפול זה.
+  - ציטוט: „The Labour Government made a commitment to train 10,000 therapists so that at least 1 million psychiatric patients can access this treatment.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 47 · confirmed
+- **c53** תוכנית IAPT הבריטית, המבוססת על עקרונות הטיפול הקוגניטיבי-התנהגותי, אינה נקייה ממבקרים, אך עדיין בשימוש נרחב.
+  - ציטוט: „Although not without its critics, IAPT remains widely applied.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 33 · confirmed
+- **c70** לפי ה-AP ומכון בק, בק ייסד את המכון יחד עם בתו, ד״ר ג׳ודית בק.
+  - ציטוט: „according to the Beck Institute for Cognitive Behavior Therapy, which he co-founded with his daughter, Dr. Judith Beck“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 9 · confirmed
+- **c46** לפי EBSCO, ב-2007 בק השיק בפילדלפיה את תוכנית ההכשרה Beck Initiative בטיפול קוגניטיבי.
+  - ציטוט: „in 2007 he launched the Beck Initiative Training Program in Cognitive Therapy in Philadelphia“
+  - [EBSCO Research Starters, Aaron T. Beck](https://ebsco.com/research-starters/health-and-medicine/aaron-t-beck) · שורה 16 · confirmed
+- **c45** בק זוכה לקרדיט על הקמת יוזמת בק בשיתוף סוכנויות של עיריית פילדלפיה.
+  - ציטוט: „Beck is also credited with founding the Beck Initiative in collaboration with City of Philadelphia agencies.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 12 · confirmed
+- **c48** בהמשך חייו בק ערך מחקר מהפכני על מטופלי סכיזופרניה, שהממסד הפסיכיאטרי הזניח זמן רב.
+  - ציטוט: „Later in life, Beck also delivered revolutionary research on schizophrenic patients, who had long been written off by the psychiatric establishment.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 6 · confirmed
+- **c49** לפי JTA, בק הבין שגישתו הרגילה לא עבדה עם מטופלי סכיזופרניה, ולכן היה עליו לעודד אותם להתמקד ברגעים שבהם היו במיטבם.
+  - ציטוט: „Instead, he had to motivate them to focus on times when they were at their best.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 24 · confirmed
+- **c50** לפי מכון בק, הטיפול הקוגניטיבי ממוקד ההחלמה (CT-R) פותח במקור כדי להעצים אנשים עם אבחנות של מצבי בריאות נפש קשים כמו סכיזופרניה.
+  - ציטוט: „Originally developed to empower individuals given a diagnosis of serious mental health conditions such as schizophrenia“
+  - [מכון בק, הודעה על פטירת אהרן בק, 2021](https://beckinstitute.org/blog/dr-aaron-t-beck-co-founder-of-beck-institute-for-cognitive-behavior-therapy-passes-away-at-the-age-of-100/) · שורה 50 · confirmed
+- **c64** לפי קרן לסקר, בגיל 85 בק קיבל שני מענקי NIH לתמיכה במחקרו.
+  - ציטוט: „Thus it is not surprising that at the age of 85 years he received two NIH grants to support his research.“
+  - [קרן לסקר, פרס לסקר למחקר רפואי קליני 2006](https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/) · שורה 49 · confirmed
+- **c34** בק קיבל את פרס Gustave O. Lienhard של מכון הרפואה.
+  - ציטוט: „the Gustave O. Lienhard Award from the Institute of Medicine“
+  - [מכון בק, על ד"ר אהרן בק](https://cares.beckinstitute.org/about-cbt/about-dr-aaron-beck/) · שורה 18 · confirmed
+- **c35** לפי EBSCO, ב-23 באוקטובר 2013 בק הפך לאדם הראשון שקיבל את פרס קנדי לבריאות הקהילה.
+  - ציטוט: „he became the first person to receive the Kennedy Community Health Award“
+  - [EBSCO Research Starters, Aaron T. Beck](https://ebsco.com/research-starters/health-and-medicine/aaron-t-beck) · שורה 18 · confirmed
+- **c72** בק קיבל תארי כבוד מיייל, מאוניברסיטת פנסילבניה ומבראון.
+  - ציטוט: „He received honorary degrees from Yale University, the University of Pennsylvania and Brown University.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 35 · confirmed
+- **c31** לפי סליגמן, בק היה ברשימה הקצרה לפרס נובל אך לא זכה בו.
+  - ציטוט: „Seligman said that Dr. Beck was, in fact, short-listed for that award but did not win it.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 12 · confirmed
+- **c32** לפי מכון בק, ה-American Psychologist כינה אותו אחד מחמשת הפסיכותרפיסטים המשפיעים ביותר בכל הזמנים.
+  - ציטוט: „one of the five most influential psychotherapists of all time“
+  - [מכון בק, על ד"ר אהרן בק](https://cares.beckinstitute.org/about-cbt/about-dr-aaron-beck/) · שורה 12 · confirmed
+- **c33** לפי ה-AP, ב-1982 המגזין American Psychologist מנה את בק בין עשרת הפסיכותרפיסטים המשפיעים ביותר אי פעם.
+  - ציטוט: „American Psychologist magazine in 1982 named Beck one of the 10 most influential psychotherapists ever.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 21 · confirmed
+- **c67** לפי סקר עמיתים של Medscape ב-2016, בק היה הרביעי בהשפעתו בהיסטוריה של הרפואה.
+  - ציטוט: „a peer-based survey conducted by the continuing medical education giant Medscape in 2016 determined that Professor Beck was the fourth most influential person in the history of medicine.“
+  - [Journal of Clinical Psychiatry, In Memoriam: Aaron T. Beck, 2021](https://www.psychiatrist.com/jcp/in-memoriam-aaron-t-beck/) · שורה 10 · confirmed
+- **c36** לפי מכון בק, ב-2005 וב-2014 בק קיים דיאלוגים פומביים ופרטיים עם הדלאי לאמה.
+  - ציטוט: „In 2005 and 2014, he engaged in public and private dialogues with the Dalai Lama.“
+  - [מכון בק, הודעה על פטירת אהרן בק, 2021](https://beckinstitute.org/blog/dr-aaron-t-beck-co-founder-of-beck-institute-for-cognitive-behavior-therapy-passes-away-at-the-age-of-100/) · שורה 49 · confirmed
+- **c42** לפי הולון מאוניברסיטת ונדרבילט, בק לקח מאה שנות דוגמה, גילה שהיא לא עומדת במבחן והמציא תחתיה משהו קצר, מתמשך ויעיל.
+  - ציטוט: „He took a hundred years of dogma, found that it didn't hold up, and invented something brief, lasting and effective to put in its place.“
+  - [Irish Times, הספד לאהרן בק, 2021](https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910) · שורה 7 · confirmed
+- **c43** לפי דה-רוביס, ניתן לראות בבק אולי את הדמות החשובה ביותר בבריאות הנפש במאה האחרונה.
+  - ציטוט: „I would put him as arguably the most important figure in mental health in the last century“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 10 · confirmed
+- **c2** לפי JTA, בק נולד ב-18 ביולי 1921 והגיע לגיל 100 בשנת מותו.
+  - ציטוט: „Born on July 18, 1921, he turned 100 earlier this year.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 4 · confirmed
+- **c71** לפי ה-Inquirer, בק מת ביום שני בדירתו בכיכר ריטנהאוס בגיל 100.
+  - ציטוט: „Dr. Beck, who died Monday at his Rittenhouse Square condominium at the age of 100“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 7 · confirmed
+- **c8** הלווייתו של בק נערכה ב-3 בנובמבר בבית הכנסת Temple Beth Hillel-Beth El בווינווד, שבו היה חבר לכל החיים.
+  - ציטוט: „on Nov. 3 at Temple Beth Hillel-Beth El in Wynnewood, where he was a lifetime member“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 13 · confirmed
+- **c59** בק הותיר אישה, פיליס, ארבעה ילדים, 10 נכדים ו-10 נינים.
+  - ציטוט: „Aaron Beck is survived by his wife, Phyllis; children Roy, Judith, Daniel and Alice; 10 grandchildren; and 10 great-grandchildren.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 34 · confirmed
+- **c37** לפי גרנט, רעיונותיו של בק נדחו על ידי עמיתים רבים עד גיל 50 ויותר, מעטים הגיעו להרצאותיו המוקדמות והפסיכואנליטיקאים פטרו אותו.
+  - ציטוט: „his ideas were rejected by many of his peers until he was over 50. Few came to his early talks. Psychoanalysts dismissed him.“
+  - [Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021](https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html) · שורה 16 · confirmed
+- **c38** בגלל דעותיו הלא-שגרתיות ופרקטיקה הקלינית שלו, בק נדחה להסמכה על ידי המכון הפסיכואנליטי האמריקאי.
+  - ציטוט: „He received his psychoanalytic training at the Philadelphia Institute but, having completed training, because of his unorthodox views and clinical practice, was rejected for certification by the American Psychoanalytic Institute.“
+  - [Cambridge University Press, הספד מקצועי לאהרן בק, 2021](https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader) · שורה 34 · confirmed
+- **c40** לפי ה-AP, בק פרסם חלק גדול מעבודתו בכתב העת שלו, בין היתר מפני שאנשי מקצוע אחרים התעלמו מממצאיו.
+  - ציטוט: „He published much of his work in his own journal, Cognitive Therapy and Research, partly because other mental health professionals disregarded his findings.“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 19 · confirmed
+- **c51** לפי תומס, עדיין לא ברור אם הטיפול ממוקד ההחלמה יהיה בעל השפעה על אנשים עם סכיזופרניה כמו זו של הטיפול הקוגניטיבי על דיכאון.
+  - ציטוט: „Although it is not yet clear if recovery-oriented CBT will have the magnitude of impact for people with schizophrenia“
+  - [Journal of Clinical Psychiatry, In Memoriam: Aaron T. Beck, 2021](https://www.psychiatrist.com/jcp/in-memoriam-aaron-t-beck/) · שורה 17 · confirmed
+- **c6** לפי ה-AP, בק היה הבן השלישי להורים מהגרים יהודים רוסים ממעמד הביניים.
+  - ציטוט: „A native of Providence, R.I., and the third son of middle-class Russian Jewish immigrants“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 22 · confirmed
+- **c26** לפי JTA, בק כתב יותר מ-600 מאמרים מדעיים ו-25 ספרים.
+  - ציטוט: „Beck had authored more than 600 scholarly articles and 25 books, ranking him as the fourth-most influential medical practitioner within the past century.“
+  - [JTA, הספד לאהרן בק, נובמבר 2021](https://www.jta.org/?p=1758862) · שורה 9 · confirmed
+- **c27** לפי ה-AP, בק כתב או שותף לכתיבת 17 ספרים ופרסם יותר מ-500 מאמרים.
+  - ציטוט: „He wrote or co-wrote 17 books, published more than 500 articles“
+  - [WITF, 2.11.2021](https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100) · שורה 20 · confirmed
+- **c77** לפי Encyclopedia.com, אהרן בק נולד בפרובידנס שברוד איילנד ב-18 ביולי 1921.
+  - ציטוט: „Aaron T. Beck was born in Providence, Rhode Island, on July 18, 1921“
+  - [Encyclopedia.com, Beck, Aaron Temkin](https://www.encyclopedia.com/psychology/arts-construction-medicine-science-and-technology-magazines/beck-aaron-temkin) · שורה 19 · confirmed
+
+## מקורות (12)
+
+- **src1** JTA, הספד לאהרן בק, נובמבר 2021 · press · https://www.jta.org/?p=1758862
+- **src2** Cambridge University Press, הספד מקצועי לאהרן בק, 2021 · reference · https://www.cambridge.org/core/product/E9D77AB0AD0D8BAA1EA6D5B1E6059383/core-reader
+- **src3** Philadelphia Inquirer, הספד לאהרן בק, 3.11.2021 · press · https://www.inquirer.com/health/aaron-beck-dies-founder-cognitive-behavior-therapy-depression-20211103.html
+- **src4** קרן לסקר, פרס לסקר למחקר רפואי קליני 2006 · official · https://laskerfoundation.org/winners/development-of-cognitive-therapy-theory-and-practice/
+- **src5** Irish Times, הספד לאהרן בק, 2021 · press · https://www.irishtimes.com/news/science/us-pioneer-of-cognitive-therapy-dr-aaron-t-beck-dies-at-100-1.4716910
+- **src6** WITF, 2.11.2021 · press · https://witf.org/2021/11/02/dr-aaron-beck-father-of-cognitive-therapy-dies-at-100
+- **src7** BMJ, הספד לאהרן בק, 2021 · press · https://www.bmj.com/content/375/bmj.n2902.full.pdf
+- **src8** Journal of Clinical Psychiatry, In Memoriam: Aaron T. Beck, 2021 · reference · https://www.psychiatrist.com/jcp/in-memoriam-aaron-t-beck/
+- **src9** EBSCO Research Starters, Aaron T. Beck · reference · https://ebsco.com/research-starters/health-and-medicine/aaron-t-beck
+- **src10** מכון בק, הודעה על פטירת אהרן בק, 2021 · organisation · https://beckinstitute.org/blog/dr-aaron-t-beck-co-founder-of-beck-institute-for-cognitive-behavior-therapy-passes-away-at-the-age-of-100/
+- **src11** מכון בק, על ד"ר אהרן בק · organisation · https://cares.beckinstitute.org/about-cbt/about-dr-aaron-beck/
+- **src12** Encyclopedia.com, Beck, Aaron Temkin · reference · https://www.encyclopedia.com/psychology/arts-construction-medicine-science-and-technology-magazines/beck-aaron-temkin
+
+## תמונות (12)
+
+- **m1** תצלום שחור-לבן של אהרן בק כצעיר, בחליפה ועניבה, מתוך ספר השנתון Liber Brunensis משנת 1942.
+  - מקור: https://commons.wikimedia.org/wiki/File:Liber_Brunensis_1942%2C_Aaron_T._Beck.jpg · Wikimedia Commons · קרדיט: Uncredited photographer · רישיון: Public domain
+- **m2** תרשים בפרסית של המודל הקוגניטיבי: מחשבות שליליות על העצמי, על העולם ועל העתיד, הקשורות למחשבות אוטומטיות, לרגש ולהתנהגות.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D9%85%D9%81%D9%87%D9%88%D9%85_%D8%B3%D9%87_%DA%AF%D8%A7%D9%86%DA%AF%D8%A7%D9%86_%D8%B4%D9%86%D8%A7%D8%AE%D8%AA%DB%8C.jpg · Wikimedia Commons · קרדיט: Mahmood amirinia · רישיון: CC BY-SA 4.0
+- **m8** אהרן בק, תצלום מספר השנתון של תיכון הופ, 1939
+  - מקור: https://commons.wikimedia.org/wiki/File:Aaron_T._Beck%2C_1939.jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m9** תרשים באנגלית: אמונות, רגשות והתנהגויות משפיעים זה על זה
+  - מקור: https://commons.wikimedia.org/wiki/File:CBT_framework.png · Wikimedia Commons · קרדיט: Lisa Page · רישיון: CC BY-SA 3.0
+- **m10** כרטיסים באנגלית המסבירים דפוסי חשיבה מעוותים נפוצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Common_Cognitive_Biases.png · Wikimedia Commons · קרדיט: LoudLizard · רישיון: CC BY-SA 4.0
+- **m11** תרשים בצרפתית של מרכיבי הטיפול הקוגניטיבי-התנהגותי: מחשבות, רגשות והתנהגויות
+  - מקור: https://commons.wikimedia.org/wiki/File:Repr%C3%A9sentation_des_%C3%A9l%C3%A9ments_de_base_de_la_TCC.jpg · Wikimedia Commons · קרדיט: Urstadt · רישיון: CC BY-SA 3.0
+- **m12** ״היהלום הקוגניטיבי״ בדנית: מחשבות, רגשות, תחושות גופניות והתנהגות
+  - מקור: https://commons.wikimedia.org/wiki/File:Den_kognitive_diamant.JPG · Wikimedia Commons · קרדיט: Christian Ferrer · רישיון: CC BY-SA 3.0
+- **m13** תרשים בדנית של המודל הקוגניטיבי: אירועים, מחשבות אוטומטיות, אמונות ותגובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Den_kognitive_model.JPG · Wikimedia Commons · קרדיט: Christian Ferrer · רישיון: CC BY-SA 3.0
+- **m14** קו הרקיע של מרכז פרובידנס, רוד איילנד, בתצלום מודרני
+  - מקור: https://commons.wikimedia.org/wiki/File:Providence_Downtown_View.jpg · Wikimedia Commons · קרדיט: EditorGoldenGeo · רישיון: CC0
+- **m15** בית הקברות של קהילת בני ישראל ודוד בפרובידנס, רוד איילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Congregation_of_the_Sons_of_Israel_and_David_Cemetery_in_Providence.jpg · Wikimedia Commons · קרדיט: Kenneth C. Zirkel · רישיון: CC BY-SA 4.0
+- **m16** מבט ממעוף הציפור על פרובידנס, מפה-תצלום משנת 1895
+  - מקור: https://commons.wikimedia.org/wiki/File:A_bird%27s-eye_view_of_Providence_-_showing_the_new_railroad_station_and_State_House_%2814959057251%29.jpg · Wikimedia Commons · קרדיט: Norman B. Leventhal Map Center · רישיון: CC BY 2.0
+- **m17** תחריט של אוניברסיטת בראון בפרובידנס, לפי ציור של ריצ'רד רומל
+  - מקור: https://commons.wikimedia.org/wiki/File:Brown_University_Richard_Rummell.png · Wikimedia Commons · קרדיט: Richard Rummell (1848 - 1924) · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** שיחה עם אהרן בק במסגרת ה-Annual Review of Clinical Psychology, שבה הוא מספר על דרכו ועל פיתוח הטיפול הקוגניטיבי. · https://www.youtube.com/watch?v=POYXzA-gS4U · Annual Reviews
+- **m4** קרן לסקר מציגה את מקורות הטיפול הקוגניטיבי, לרגל פרס לסקר-דבייקי לשנת 2006 שניתן לבק. · https://www.youtube.com/watch?v=GscrsPw313c · Albert and Mary Lasker Foundation
+- **m5** בק מספר בראיון עם בתו ג׳ודית בק מי השפיע עליו בפיתוח הטיפול הקוגניטיבי-התנהגותי (סרט של מכון בק על עצמו). · https://www.youtube.com/watch?v=nfdHkaGq35k · Beck Institute for Cognitive Behavior Therapy
+- **m6** קדימון לראיון עם אהרן בק, מייסד הטיפול הקוגניטיבי-התנהגותי, מתוך תקליטור הדרכה לפסיכותרפיה. · https://www.youtube.com/watch?v=C3uSwOqK3vQ · SDS Psychotherapy Training
+- **m7** ראיון מונפש עם בק על הטיפול הקוגניטיבי, מתוך סרט ההדרכה של Psychotherapy.net. · https://www.youtube.com/watch?v=xrX43cCW6uE · PsychotherapyNet
+
+## מחלוקות (5)
+
+- מאיפה היגרו הוריו?
+  - לפי JTA וה-AP, מרוסיה ‹c4, c6›
+  - לפי ההספד ב-BJPsych Bulletin, מאוקראינה ‹c5›
+- איזה ילד במשפחה היה בק?
+  - לפי הניו יורק טיימס וההספד ב-BJPsych Bulletin, הצעיר מבין ארבעה ילדים ‹c3, c7›
+  - לפי ה-AP, בק היה הבן השלישי להורים מהגרים יהודים רוסים ממעמד הביניים. ‹c6›
+- באיזו שנה פורסם המחקר על מניעת ניסיונות התאבדות?
+  - לפי קרן לסקר, ב-2005 ‹c24›
+  - לפי EBSCO, ב-2003 ‹c25›
+- כמה ספרים ומאמרים כתב בק?
+  - לפי JTA, 25 ספרים ויותר מ-600 מאמרים ‹c26›
+  - לפי ה-AP, 17 ספרים, לבד או עם אחרים, ויותר מ-500 מאמרים ‹c27›
+- באיזו רשימה הציב אותו American Psychologist?
+  - לפי מכון בק, בין חמשת הפסיכותרפיסטים המשפיעים ביותר בכל הזמנים ‹c32›
+  - לפי ה-AP, ב-1982, בין עשרת הפסיכותרפיסטים המשפיעים ביותר אי פעם ‹c33›
+
+## מה לא נמצא
+
+- הדף לא יודע באיזו שנה קיבל בק את פרס Gustave O. Lienhard
+- הדף לא יודע מי פיתח את תוכנית תכנון הבטיחות ומתי
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזה יום נולד בק? · https://www.encyclopedia.com/psychology/arts-construction-medicine-science-and-technology-magazines/beck-aaron-temkin
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/aaron-beck-father-of-cognitive-therapy-dies-at-100/
+- המקור לא נפתח בהורדה: https://laskerfoundation.org/in-memoriam-aaron-beck/
+- מחלוקת שנרשמה במחקר: Times of Israel מתאר את הוריו כיהודים מהגרים מרוסיה, ואילו ההספד ב-Cambridge מתאר אותם כמהגרים מאוקראינה; ייתכן ששניהם נכונים, כי אוקראינה הייתה חלק מהאימפריה הרוסית.
+- מחלוקת שנרשמה במחקר: המקורות אינם מסכימים אם בק היה הבן השלישי או הצעיר מבין ארבעה ילדים.
+- מחלוקת שנרשמה במחקר: חלק מהפסיכולוגים טענו שהטיפול הקוגניטיבי שטחי ושווה לא יותר מחיזוק מורל.
+- מחלוקת שנרשמה במחקר: בק הוא יהודי אמריקאי ולא ישראלי, ולכן הצדקת הכללתו באתר נשענת על היותו יהודי.

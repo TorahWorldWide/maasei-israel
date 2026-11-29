@@ -1,0 +1,272 @@
+# דף מידע: IsraAID בהאיטי: מתנדבים ישראלים טיפלו בפצועי רעידת האדמה ונשארו שנים כדי לשקם
+
+`israaid-haiti-2010` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (59)
+
+- **c1** ב-12 בינואר 2010 פגעה בהאיטי, המדינה ענייה בים הקריבי, רעידת אדמה בעוצמה של 7.0.
+  - ציטוט: „On January 12, 2010, a 7.0 magnitude earthquake struck the impoverished nation of Haiti in the Caribbean.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 6 · confirmed
+- **c9** לפי JTA, קבוצה של 15 רופאים, אחיות, פראמדיקים ואנשי לוגיסטיקה הגיעה ביום שבת לפורט-או-פרנס והחלה מיד לטפל בפצועים באתר בית חולים שקרס.
+  - ציטוט: „Consisting of doctors, nurses, paramedics and logistics experts, the 15-person group arrived Saturday in Port-au-Prince and immediately set to work treating wounded Haitians at the site of a collapsed hospital near the city center.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 8 · confirmed
+- **c13** לפי JTA, צוות IsraAid הורכב כולו ממתנדבים והיה רק חלק מהמאמץ הישראלי והיהודי הרחב לסייע להאיטי.
+  - ציטוט: „The IsraAid team, comprised fully of volunteers, was just one component of the broad Israeli and Jewish effort to help Haiti.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 11 · confirmed
+- **c54** לפי מנכ"ל IsraAID, צוות הארגון נשאר בהאיטי עוד שמונה שנים אחרי 2010, ולכן יש רשת קשרים מבוססת.
+  - ציטוט: „Because IsraAID staff were on hand in 2010 and remained in Haiti for another eight years, there is a network of well-established connections in place“
+  - [AJC, 2021](https://www.ajc.org/news/israeli-relief-workers-make-a-long-term-commitment-to-help-haitis-quake-survivors) · שורה 10 · confirmed
+- **c45** לפי ג'רוזלם פוסט, IsraAID נוסדה ב-2001 כשיתוף פעולה של ארגונים ישראליים והפכה לארגון הסיוע החירומי הגדול בישראל.
+  - ציטוט: „IsraAID was founded in 2001 as a collaboration of Israeli organizations and became the largest emergency aid NGO in Israel“
+  - [Jerusalem Post, IsraAID sends emergency response team to Haiti](https://m.jpost.com/international/israeli-ngo-israaid-sends-emergency-response-team-to-haiti-676816) · שורה 6 · confirmed
+- **c2** לפי אתר הספרייה היהודית הווירטואלית, הרעידה ופעזורי המשנה הרבים הביאו למותם של כ-320,000 איש והותירו יותר ממיליון האיטים ללא קורת גג.
+  - ציטוט: „the tens of strong aftershocks that came in its wake, led to the death of an estimated 320,000 and left more than a million Haitians homeless.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 6 · confirmed
+- **c3** לפי ישראל21c, לפחות 230,000 האיטים מתו בעקבות רעידת האדמה של 2010 ו-300,000 נפצעו.
+  - ציטוט: „At least 230,000 Haitians died as a result of the 2010 earthquake, and 300,000 people were injured.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 20 · confirmed
+- **c5** לפי JTA, אנשי סיוע אזרחיים התקשו להיכנס להאיטי והחשמל ברובה של פורט-או-פרנס לא פעל.
+  - ציטוט: „Meanwhile, other civilian aid workers were having trouble getting into Haiti. Power was down in most of Port-au-Prince, complicating matters“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 17 · confirmed
+- **c4** לפי JTA, שדה התעופה בפורט-או-פרנס לא יכול היה לקלוט טיסות סיוע נוספות כי למטוסים שעמדו בו לא היה די דלק להמראה.
+  - ציטוט: „airplanes on the ground at the city’s airport lacked sufficient fuel to take off and make way for additional aid flights to land.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 17 · confirmed
+- **c6** לפי JTA, שחר זהבי הוא יו"ר IsraAid, ארגון מתאם של 17 ארגוני סיוע ישראליים ויהודיים.
+  - ציטוט: „chairman of IsraAid, a coordinating organization for 17 Israeli and Jewish humanitarian groups, hadn’t even heard yet about the earthquake“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 7 · confirmed
+- **c24** לפי JTA, הקואליציה של IsraAid כוללת בין השאר את FIRST, את הפרויקט הירושלמי לאיידס ואת Pirchey Refua.
+  - ציטוט: „The IsraAid coalition is made up of aid organizations — such as the Fast Israeli Rescue and Search Team (FIRST), the Jerusalem AIDS Project and Pirchey Refua-Israeli Youth Medical Cadets“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 29 · confirmed
+- **c7** לפי JTA, בלב הלילה החלו להגיע לטלפון של שחר זהבי הודעות טקסט על השאלה מה עושים בעניין האיטי.
+  - ציטוט: „The text messages started coming in to Shachar Zahavi’s cell phone in the middle of the night“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 6 · confirmed
+- **c8** לפי JTA, עד הבוקר כבר נערכו ההכנות לשילוח צוות סיוע ישראלי להאיטי.
+  - ציטוט: „By morning, preparations already were under way to dispatch an Israeli relief team to the devastated Caribbean nation.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 8 · confirmed
+- **c28** לפי JTA, אנשי סיוע בישראל חיכו תסכולם לדרך פתוחה להאיטי.
+  - ציטוט: „In Israel late last week, frustrated aid workers idled as they waited for a clear route into Haiti to be established.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 19 · confirmed
+- **c10** לפי ה-Jewish Journal, ביום שישי הצוות של IsraAid עדיין ניסה למצוא דרך להיכנס להאיטי מהרפובליקה הדומיניקנית.
+  - ציטוט: „dispatched a team of 15—including doctors, nurses, paramedics and logistics experts—to the neighboring Dominican Republic, where on Friday they were trying to find ways into Haiti.“
+  - [Jewish Journal](https://jewishjournal.com/israel/75811/) · שורה 9 · confirmed
+- **c11** זהבי סיפר שהצוות שוקל לטוס מהרפובליקה הדומיניקנית או לשכור אוטובוס או רכבי שטח ולנסוע דרך הגבול.
+  - ציטוט: „we’re looking at two options: flying from the Dominican Republic to Haiti, or renting a bus or a couple of 4x4s and driving through the border“
+  - [Jewish Journal](https://jewishjournal.com/israel/75811/) · שורה 10 · confirmed
+- **c12** לפי ה-Jewish Journal, ארגון אמריקאי בשם Operation Blessing שלח ממיאמי מכולה עם ציוד רפואי וסיוע שישמש את הצוות.
+  - ציטוט: „an American group, Operation Blessing, had shipped a container full of medical and relief supplies from Miami to Port-au-Prince for the relief team to use“
+  - [Jewish Journal](https://jewishjournal.com/israel/75811/) · שורה 11 · confirmed
+- **c21** לפי JTA, אלן שניידר מ-IsraAID אמר שבמשימות קודמות בצ'אד, סרי לנקה, מיאנמר, קניה וגאורגיה לא ראה הרס בהיקף כזה.
+  - ציטוט: „I’ve been to Chad, Sri Lanka, Myanmar, Kenya and Georgia on IsraAID missions, and I’ve never ever seen anything of this scale“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 31 · confirmed
+- **c19** לפי JTA, צוות IsraAID/FIRST טיפל בילדה בת שש שחולצה מההריסות כמעט שישה ימים אחרי הרעידה והצילו אותה.
+  - ציטוט: „A 6 year old girl, Jessica Hartelin, was just pulled from the rubble by locals nearly six days after the earthquake“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 9 · confirmed
+- **c20** לפי ה-Jewish Journal, ילדה בת שש שחולצה מההריסות שישה ימים אחרי הרעידה טופלה במרפאת IsraAID ואז הועברה לבית החולים השדה של צה"ל.
+  - ציטוט: „a 6-year-old girl pulled from the rubble six days after the earthquake struck Haiti was treated in the IsraAID clinic before being transferred to the IDF field hospital.“
+  - [Jewish Journal](https://jewishjournal.com/news/worldwide/75861/) · שורה 8 · confirmed
+- **c41** לפי אתר הספרייה היהודית הווירטואלית, מטפלים מבית החולים אלי"ן הגיעו עם צוות IsraAID, וילדה בת חמש שנקטעה רגלה החלה ללכת בעזרת קביים.
+  - ציטוט: „until therapists from ALYN Hospital came with the IsraAID relief team. Within minutes after being provided with crutches, treated and taught to stand, Simmorville began to walk.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 24 · confirmed
+- **c22** זהבי אמר שצוותי IsraAid נושאים תמיד דגל ישראל ותולים אותו בכל מקום עבודה, ואינם פועלים מתחת לרדאר.
+  - ציטוט: „We always carry an Israeli flag and hang it wherever we work. We don’t do anything under the radar“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 28 · confirmed
+- **c23** זהבי אמר שחשוב להם להראות שהם באים מטעם העם הישראלי.
+  - ציטוט: „It’s important for us to show that we come on behalf of the Israeli people, and people should know we’re there for them.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 28 · confirmed
+- **c26** דני בירן מנציגות ישראל באו"ם אמר שזה כנראה טוב לדימוי של ישראל, אך אין זו הסיבה היחידה לפעולה.
+  - ציטוט: „I am sure it is good for the Israeli image, but we’re not doing it only because of this“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 27 · confirmed
+- **c36** לפי אתר הספרייה היהודית הווירטואלית, ב-14 בינואר המריאו משלחת של 220 איש בשני מטוסי 747 שהוחכרו מאל על.
+  - ציטוט: „two 747 jets leased from El-Al took off from Israel carrying a 220-person delegation made up of volunteers, doctors and soldiers“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 8 · confirmed
+- **c38** לפי אתר הספרייה היהודית הווירטואלית, המשלחת הראשונה נחתה בפורט-או-פרנס ב-15 בינואר 2010 והקימה את מרכז הפעילות שלה בשדה כדורגל ליד שדה התעופה.
+  - ציטוט: „This first delegation landed in the capital of Port-Au-Princ on January 15, 2010, and established its operation center in a soccer field near the airport.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 10 · confirmed
+- **c27** לפי JTA, חמשת הפראמדיקים של מד"א הגיעו לפורט-או-פרנס רק ביום שני, ביבשה אחרי נחיתה ברפובליקה הדומיניקנית.
+  - ציטוט: „It took until Monday for the team of five Magen David Adom paramedics to get to Port-au-Prince, which they reached overland after landing in the Dominican Republic.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 20 · confirmed
+- **c17** לפי JTA, צה"ל הקים בית חולים שדה ליד אצטדיון כדורגל, ואחד המקומות היחידים בעיר שבהם ניתן היה לקבל טיפול רפואי מתקדם.
+  - ציטוט: „the IDF team set up a field hospital near a soccer stadium to treat survivors. It was one of the only places Haitians could receive advanced medical treatment in the city.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 12 · confirmed
+- **c18** ביום שבת ילדו רופאים ישראלים בבית החולים תינוק, ואמו אמרה שתקרא לו ישראל.
+  - ציטוט: „On Saturday, Israeli doctors at the hospital delivered a baby boy whose grateful mother said she’d name the boy Israel.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 16 · confirmed
+- **c39** לפי אתר הספרייה היהודית הווירטואלית, המשלחת טיפלה ביותר מ-1,110 חולים, ביצעה 319 ניתוחים מוצלחים והוליכה 16 לידות.
+  - ציטוט: „the delegation treated more than 1110 patients, conducted 319 successful surgeries, delivered 16 births including three by Cesarean sections and saved many from within the ruins.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 16 · confirmed
+- **c32** לפי JTA, צוות חילוץ של צה"ל הוציא גבר האיטי בחיים מההריסות ב-17 בינואר 2010 אחרי מאמץ של שמונה שעות.
+  - ציטוט: „After an eight-hour effort, the IDF rescue team pulled a Haitian man alive out of the rubble on Jan. 17, 2010.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 3 · confirmed
+- **c31** לפי ה-Jewish Journal, צוות ישראלי סייע בחילוץ שתי סטודנטיות שנקברו מתחת להריסות אוניברסיטה בפורט-או-פרנס.
+  - ציטוט: „An Israeli team helped rescue two students buried under the ruins of a university in Port-au-Prince.“
+  - [Jewish Journal](https://jewishjournal.com/news/worldwide/75861/) · שורה 5 · confirmed
+- **c29** לפי JTA, אנשי זק"א חילצו בחיים שמונה סטודנטים מהריסות בניין אוניברסיטה.
+  - ציטוט: „Before the week was over, ZAKA rescue workers had pulled out eight students alive from the wreckage of a collapsed university building.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 22 · confirmed
+- **c30** מתי גולדשטיין, ראש משלחת זק"א, תיאר את המצב כטירוף של ממש ואת מספר הגופות כבלתי נתפס.
+  - ציטוט: „You have to understand that the situation is true madness, and the more time passes, there are more and more bodies, in numbers that cannot be grasped.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 24 · confirmed
+- **c47** לפי ישראל21c, מדיניות IsraAID היא להישאר בשטח אחרי החירום ולהקים תוכניות שיקום לקהילה.
+  - ציטוט: „Its policy is to stay on the ground after the emergency to create and implement an infrastructure of programs to rehabilitate the affected community“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 9 · confirmed
+- **c52** זהבי אמר ש-IsraAID אינה ארגון של פגע וברח אלא נשארת לטווח ארוך כדי לעזור לנפגעי אסון לבנות מחדש את חייהם.
+  - ציטוט: „We are not a hit-and-run organization; we stay on longer term to help disaster victims rebuild their lives.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 26 · confirmed
+- **c40** לפי אתר הספרייה היהודית הווירטואלית, Tevel b'Tzedek בחסות IsraAID עסק בטיפול בפוסט-טראומה במחנות הפליטים בהאיטי.
+  - ציטוט: „Tevel b'Tzedek, under the auspices of IsraAID, is also involved in the ongoing humanitarian aid efforts in Haiti, especially post-trauma treatment in the refugee camps“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 22 · confirmed
+- **c48** זהבי סיפר שבהאיטי הפעילה IsraAID מתקן רפואי, תוכנית חקלאות, מרכז העצמה לנוער ותוכנית נגד אלימות מגדרית.
+  - ציטוט: „We have been running a medical facility, an agriculture program to help returning families earn a livelihood, a youth empowerment center to help teens reintegrate into the community, and a gender violence program“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 13 · confirmed
+- **c53** לפי ישראל21c, מתוך 1.5 מיליון שנעקרו מבתיהם בעקבות הרעידה, כ-85,000 נותרו בערי אוהלים זמניות ב-2015.
+  - ציטוט: „Of the 1.5 million citizens initially displaced by the earthquake, an estimated 85,000 remain in temporary tent cities.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 12 · confirmed
+- **c50** לפי ישראל21c, ב-2015 IsraAID הייתה הארגון הישראלי הלא ממשלתי היחיד שעדיין פעל בהאיטי.
+  - ציטוט: „IsraAID is the only Israeli NGO still operating in Haiti as of January 2015.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 16 · confirmed
+- **c51** לפי ישראל21c, זהבי אמר שרוב הכסף לתוכניות IsraAID בהאיטי מגיע מתרומות של פדרציות יהודיות בצפון אמריקה.
+  - ציטוט: „most of the money needed for IsraAID programs in Haiti is donated by Jewish federations in North America.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 22 · confirmed
+- **c49** לפי ישראל21c, התוכניות של IsraAID בהאיטי מועברות בהדרגה לארגונים האיטיים.
+  - ציטוט: „Gradually, each of these programs is being turned over to Haitian NGOs.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 14 · confirmed
+- **c55** בן קציר, ישראלי הדובר קריאולית האיטית, הגיע להאיטי ב-2010 ונשאר שנים אחדות.
+  - ציטוט: „Ben Katzir, IsraAID’s coordinator on the ground, is an Israeli who speaks Haitian Creole. He went to Haiti in 2010 and stayed for several years“
+  - [AJC, 2021](https://www.ajc.org/news/israeli-relief-workers-make-a-long-term-commitment-to-help-haitis-quake-survivors) · שורה 11 · confirmed
+- **c56** לפי ישראל21c, צוות IsraAID היה בהאיטי יותר משש שנים כשפגע הוריקן מתיו ב-2016, והגיע מיד אחרי הרעידה.
+  - ציטוט: „A crew from the nonprofit organization IsraAID has been in Haiti for more than six years, having arrived just after the January 2010 earthquake to help in rescue and recovery operations.“
+  - [Jewish Link](https://jewishlink.news/israelis-help-haitians-cope-after-devastating-hurricane/) · שורה 5 · confirmed
+- **c57** לפי ישראל21c, IsraAID ושותפה המקומי Prodev סיפקו ראשונים מזון ומים בסיטה סולייל בעקבות ההוריקן ב-2016.
+  - ציטוט: „IsraAID and local partner Prodev were the first to provide food and water for hundreds of children and their families at Cite Soleil“
+  - [Jewish Link](https://jewishlink.news/israelis-help-haitians-cope-after-devastating-hurricane/) · שורה 8 · confirmed
+- **c58** לפי ישראל21c, לישראל אין שגרירות תושבת בהאיטי.
+  - ציטוט: „Israel does not have a resident embassy in Haiti.“
+  - [Jewish Link](https://jewishlink.news/israelis-help-haitians-cope-after-devastating-hurricane/) · שורה 13 · confirmed
+- **c61** לפי ג'רוזלם פוסט, ב-2021 שלחה IsraAID צוות חירום להאיטי אחרי רעידת אדמה שגבתה מעל 1,200 חיים.
+  - ציטוט: „The Israeli NGO IsraAID has sent assistance to Haiti after a catastrophic earthquake claimed the lives of over 1,200 people, the organization said on Sunday.“
+  - [Jerusalem Post, IsraAID sends emergency response team to Haiti](https://m.jpost.com/international/israeli-ngo-israaid-sends-emergency-response-team-to-haiti-676816) · שורה 3 · confirmed
+- **c59** מנכ"ל IsraAID יותם פוליזר אמר שהאיטי היא אחד המקומות הפגיעים ביותר לאסונות בעולם.
+  - ציטוט: „Haiti is one of the most disaster-vulnerable places in the world and communities across the country have been through so much in recent years“
+  - [Jerusalem Post, IsraAID sends emergency response team to Haiti](https://m.jpost.com/international/israeli-ngo-israaid-sends-emergency-response-team-to-haiti-676816) · שורה 9 · confirmed
+- **c60** לפי פוליזר ובריאן סיגל, בגישת IsraAID עזרה ראשונה נפשית חיונית כמו מזון, מים ומחסה.
+  - ציטוט: „Providing psychological first aid is as essential as food, water and shelter.“
+  - [AJC, 2021](https://www.ajc.org/news/israeli-relief-workers-make-a-long-term-commitment-to-help-haitis-quake-survivors) · שורה 13 · confirmed
+- **c15** לפי אלן שניידר, חבר במשלחת, IsraAID הייתה הצוות הראשון בשטח בעת רעידת האדמה של 2010.
+  - ציטוט: „IsraAID had sent assistance to Haiti during its 2010 earthquake disaster and was the first team on the ground, according to Alan Schneider, a member of that mission.“
+  - [Jerusalem Post, IsraAID sends emergency response team to Haiti](https://m.jpost.com/international/israeli-ngo-israaid-sends-emergency-response-team-to-haiti-676816) · שורה 8 · confirmed
+- **c14** לפי JTA, צה"ל היה הצוות הישראלי הגדול הראשון שהגיע להאיטי.
+  - ציטוט: „The Israel Defense Forces was the first major Israeli team to arrive.“
+  - [JTA](https://www.jta.org/?p=433764) · שורה 12 · confirmed
+- **c35** לפי אתר הספרייה היהודית הווירטואלית, המשלחת הישראלית כללה 236 חברים, מהם 218 חיילים וקצינים ו-18 אזרחים.
+  - ציטוט: „The delegation's 236 members, including 218 IDF soldiers and officers and 18 civilians, returned to Ben-Gurion International Airport in Tel Aviv the following day.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 14 · confirmed
+- **c37** לפי ישראל21c, תוך 24 שעות מהרעידה שלח משרד החוץ הישראלי צוות של 220 איש.
+  - ציטוט: „Within 24 hours of the severe earthquake that rocked Haiti on January 12, 2010, Israel’s Ministry of Foreign Affairs sent a 220-person team of rescuers, disaster-management experts and medical personnel.“
+  - [Israel21c, חמש שנים אחרי הרעידה](https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/) · שורה 6 · confirmed
+- **c33** לפי ה-Jewish Journal, צה"ל הודיע ביום שלישי שבית החולים השדה וצוות החילוץ יישארו בהאיטי לפחות עוד חודש.
+  - ציטוט: „the IDF announced Tuesday that the Israeli field hospital and rescue crew will remain in Haiti for at least another month.“
+  - [Jewish Journal](https://jewishjournal.com/news/worldwide/75861/) · שורה 10 · confirmed
+- **c34** לפי אתר הספרייה היהודית הווירטואלית, צוות הרפואה והחילוץ של צה"ל סיים את פעילותו ב-27 בינואר 2010.
+  - ציטוט: „The IDF medical and rescue team concluded its operations on January 27, 2010.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti](https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html) · שורה 14 · confirmed
+- **c65** בפברואר 2010 פתחה IsraAID, יחד עם גופים אחרים כמו Operation Blessing, מרכז חינוך לילדים במחנה הפליטים פטיון-וויל, הגדול באזור פורט-או-פרנס.
+  - ציטוט: „In another Israeli relief effort in Haiti, IsraAID this week opened a child education center in the Petionville Refugee Camp – the largest refugee camp in Port-au-Prince.“
+  - [ISRAEL21c: "The resilience of the people is stronger than we expected"](https://archive.israel21c.org/?p=5891) · שורה 23 · confirmed
+- **c66** בפברואר 2010 פתחה IsraAID, יחד עם גופים אחרים כמו Operation Blessing, מרכז חינוך לילדים במחנה הפליטים פטיון-וויל, הגדול באזור פורט-או-פרנס.
+  - ציטוט: „Working closely with other agencies, such as Operation Blessing, JP-HRO and ProDev, the center will function in tents donated by the IDF which were used for their field hospital.“
+  - [ISRAEL21c: "The resilience of the people is stronger than we expected"](https://archive.israel21c.org/?p=5891) · שורה 24 · confirmed
+- **c-aud-20261127-1** בלילה שבין שבת לראשון, 17 בינואר, יילדו רופאים ישראלים בבית החולים תינוק, ואמו אמרה שתקרא לו ישראל.
+  - ציטוט: „Overnight Saturday, Israeli doctors delivered a baby boy“
+  - [Israel21c, 'Israel' is born in IDF field hospital, January 18, 2010](https://archive.israel21c.org/israel-is-born-in-idf-field-hospital/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** שחר זהבי עמד אז בראש IsraAID, שהייתה אז גוף מתאם של 17 ארגוני סיוע ישראליים ויהודיים.
+  - ציטוט: „chairman of IsraAid, a coordinating organization for 17 Israeli and Jewish humanitarian groups“
+  - [JTA](https://www.jta.org/?p=433764) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src2** Jewish Virtual Library, Israel Humanitarian Operations: Earthquake Relief Efforts in Haiti · reference · https://jewishvirtuallibrary.org/jsource/Society_&_Culture/IsrAidHaiti.html
+- **src3** JTA · press · https://www.jta.org/?p=433764
+- **src4** AJC, 2021 · organisation · https://www.ajc.org/news/israeli-relief-workers-make-a-long-term-commitment-to-help-haitis-quake-survivors
+- **src5** Jerusalem Post, IsraAID sends emergency response team to Haiti · press · https://m.jpost.com/international/israeli-ngo-israaid-sends-emergency-response-team-to-haiti-676816
+- **src6** Israel21c, חמש שנים אחרי הרעידה · press · https://archive.israel21c.org/five-years-post-quake-israel-is-still-helping-haiti-heal/
+- **src7** Jewish Journal · press · https://jewishjournal.com/israel/75811/
+- **src8** Jewish Journal · press · https://jewishjournal.com/news/worldwide/75861/
+- **src9** Jewish Link · press · https://jewishlink.news/israelis-help-haitians-cope-after-devastating-hurricane/
+- **src10** ISRAEL21c: "The resilience of the people is stronger than we expected" · press · https://archive.israel21c.org/?p=5891
+- **src9001** Israel21c, 'Israel' is born in IDF field hospital, January 18, 2010 · press · https://archive.israel21c.org/israel-is-born-in-idf-field-hospital/
+
+## תמונות (17)
+
+- **m1** אישה האיטית מחזיקה בזרועותיה תינוק שזה עתה נולד, ולצדה רופאה וחיילת ישראליות; לפי התיאור זה התינוק הראשון שנולד בבית החולים השדה של צה"ל בפורט-או-פרנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_First_Baby_Delivered_at_IDF_Field_Hospital_in_Haiti%2C_Jan_2010.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m2** כלבי חילוץ של יחידת עוקץ עם מחסומי פה שוכבים על האדמה ליד חיילים, לפני ההמראה להאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Canine_Search_and_Rescue_Team_Prepares_to_Depart.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m3** חילוץ גבר האיטי מההריסות על אלונקה צהובה בידי אנשי צוות חילוץ של צה"ל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building%2C_Jan_2010.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m4** חיילי צוות חילוץ ישראלי צועדים בין הריסות וגזע עץ שנפל, בדרכם לאוניברסיטה בפורט-או-פרנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Search_and_Rescue_Team_at_Port-au-Prince_University.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m5** שני רופאים עם פנסי ראש מנתחים באור חלש בבית החולים השדה של צה"ל בהאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Medical_Aid_Team_Performing_Surgery_in_Haiti_Field_Hospital.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m6** אנשי צוות חילוץ בקסדות צהובות רכונים סביב גבר האיטי שוכב על אלונקה בתוך ההריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces This photo was taken with Nikon D3 · רישיון: CC BY 2.0
+- **m7** כלב חילוץ וחייל מחפשים ניצולים בין גושי בטון בהריסות מטה האו"ם בהאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Canine_Search_and_Rescue_at_Collapsed_UN_Building.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m8** אנשי צוות חילוץ נושאים על אלונקה גבר האיטי שחולץ מהריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building_%282%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m9** אנשי חילוץ ישראלים מוציאים גבר האיטי מההריסות, ועל מדיהם דגלי ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Rescue_of_a_Haitian_Man_from_Government_Building_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m10** קצין עם מגפון ובאפוד כתום מדבר אל קהל חיילים בשטח עם הגעת המשלחת; לפי התיאור זה אל"ם דדי שמחי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_to_Haiti_Field_Briefing.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m11** משאיות ומלגזות טוענות ציוד על משטחים לקראת יציאת המשלחת להאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Organizing_Equipment_for_the_Aid_Delegation_to_Haiti_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m12** חיילים וכלבי חילוץ בין קורות עץ והריסות, לצד אזרחים; לפי התיאור זו הכנה להקמת בית חולים שדה בפורט-או-פרנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Team_Preparing_to_Set_Up_Field_Hospital.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m13** אנשי המשלחת הישראלית יורדים במדרגות מטוס של אל על עם הנחיתה בפורט-או-פרנס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Delegation_Arrival_in_Haiti.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m14** מלגזה מעמיסה משטחי בקבוקי מים בבסיס, ובסביבתה חיילים ומשאיות, לקראת יציאת המשלחת להאיטי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Organizing_Equipment_for_the_Aid_Delegation_to_Haiti.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m27** האיטים עקורים בעיר אוהלים בפורט-או-פרנס, ליד ארמון הנשיא, 24 בינואר 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:100124F-7951C-112_%284303743315%29.jpg · Wikimedia Commons · קרדיט: US Air Force from USA · רישיון: Public domain
+- **m28** תצלום לוויין של אזור עירוני בהאיטי אחרי רעידת האדמה של 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:2010_Haiti_Earthquake_%28After%29.jpg · Wikimedia Commons · קרדיט: U.S. Geological Survey · רישיון: CC0
+- **m29** תצלום לוויין של אותו אזור עירוני בהאיטי, לפני רעידת האדמה של 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:2010_Haiti_Earthquake_%28Before%29.jpg · Wikimedia Commons · קרדיט: U.S. Geological Survey · רישיון: CC0
+
+## סרטונים (4)
+
+- **m15** ראיון חדשותי של ILTV עם יותם פוליזר מ-IsraAID על פעילות הארגון בסיוע לאחר רעידת האדמה בהאיטי. · https://www.youtube.com/watch?v=w_4jVAmmRH8 · ILTV Israel News
+- **m16** סרטון על מאמצי הסיוע של IsraAID, המתאם את התגובה האזרחית הישראלית בהאיטי בינואר 2010. · https://www.youtube.com/watch?v=gjTi3zldm6o · Nir Zahavi
+- **m17** סרטון על משלחת IsraAID ו-FIRST להאיטי. · https://www.youtube.com/watch?v=EdmgRK8Jyio · Roy Rosenfeld
+- **m18** הצלם ג'ארד לטו מדבר על האיטי ועל IsraAID, לפי כותרת הסרטון. · https://www.youtube.com/watch?v=3VLmDesa4Ik · SILVIA GOLANI
+
+## מחלוקות (5)
+
+- כמה בני אדם מתו ברעידת האדמה?
+  - לפי אתר הספרייה היהודית הווירטואלית, כ-320,000 איש מתו ברעידה ובפעזורי המשנה ‹c2›
+  - לפי ישראל21c, לפחות 230,000 האיטים מתו ‹c3›
+- מי היה הצוות הישראלי הראשון בשטח?
+  - לפי אלן שניידר, חבר במשלחת, IsraAID הייתה הצוות הראשון בשטח ‹c15›
+  - לפי JTA, צה"ל היה הצוות הישראלי הגדול הראשון שהגיע להאיטי ‹c14›
+- כמה אנשים היו במשלחת הישראלית הרשמית?
+  - לפי אתר הספרייה היהודית הווירטואלית, במשלחת היו 236 חברים: 218 חיילים וקצינים ו-18 אזרחים ‹c35›
+  - לפי אותו אתר, המשלחת שהמריאה ב-14 בינואר מנתה 220 איש ‹c36›
+- מתי יצאה המשלחת הרשמית?
+  - לפי אתר הספרייה היהודית הווירטואלית, היא המריאה ב-14 בינואר ‹c36›
+  - לפי ישראל21c, משרד החוץ שלח צוות של 220 איש תוך 24 שעות מהרעידה ‹c37›
+- עד מתי נשאר בית החולים השדה של צה"ל?
+  - לפי ה-Jewish Journal, צה"ל הודיע ביום שלישי שבית החולים השדה וצוות החילוץ יישארו לפחות עוד חודש ‹c33›
+  - לפי אתר הספרייה היהודית הווירטואלית, הצוות סיים את פעילותו ב-27 בינואר 2010 ‹c34›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.thetower.org/?p=52568
+- מחלוקת שנרשמה במחקר: הטענה שהארגון "הגיע ראשון": הצוות הממשלתי בהובלת צה"ל נחת בפורט או פרנס ב-15.1.2010, ומקורות מזכירים שמשלחות אזרחיות עדיין חיפשו דרך להיכנס. לא נמצא מקור שמאשר שIsraAID הגיעה לפניו, ולכן הניסוח "ראשון" דורש זהירות.
+- מחלוקת שנרשמה במחקר: מועד ההגעה של IsraAID: עדות של משתתף (אלן שניידר) מדברת על יציאה כעבור יומיים, אחרי סירובים אמריקניים לאפשר עלייה למטוסים וטיסת צ'רטר לסנטו דומינגו. לא נמצא תאריך הגעה מוחלט ממקור עצמאי.
+- מחלוקת שנרשמה במחקר: גודל הצוות: ויקיפדיה מדברת על 15 איש, ואילו הצוות הממשלתי מנה כ-220. אלה שני צוותים שונים ולא סתירה.

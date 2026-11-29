@@ -1,0 +1,274 @@
+# דף מידע: הרב אברהם יהושע השל צעד בסלמה לצד מרטין לותר קינג למען זכות ההצבעה
+
+`abraham-heschel-selma-march-king` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (61)
+
+- **c3** אברהם יהושע השל היה תיאולוג ופילוסוף יהודי, ומודעותו החברתית הובילה אותו להשתתף בתנועה לזכויות האזרח.
+  - ציטוט: „Abraham Joshua Heschel was a Jewish theologian and philosopher with a social consciousness that led him to participate in the civil rights movement.“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 3 · confirmed
+- **c4** השל נולד ב-1907 בוורשה, פולין, להרב משה מרדכי ולרייזל פרלוב השל.
+  - ציטוט: „Heschel was born in 1907 in Warsaw, Poland, to Rabbi Moshe Mordecai and Reizel Perlow Heschel.“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 4 · confirmed
+- **c29** השל איבד את אמו ושלוש מאחיותיו בשואה.
+  - ציטוט: „He lost his mother and three sisters and saw himself as“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 12 · confirmed
+- **c8** במרץ 1965 נענה השל לקריאתו של קינג למנהיגים דתיים להצטרף לצעדה מסלמה למונטגומרי למען זכות הצבעה.
+  - ציטוט: „In March 1965, Heschel responded to King’s call for religious leaders to join the Selma to Montgomery March for voting rights.“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 7 · confirmed
+- **c14** לאחר שחזר אמר השל כי הצעדה מסלמה למונטגומרי הייתה עבור רבים מחאה ותפילה, וכי הרגיש שרגליו מתפללות.
+  - ציטוט: „For many of us the march from Selma to Montgomery was about protest and prayer.“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 9 · confirmed
+- **c17** חוק זכויות ההצבעה אושר בקונגרס ונחתם בידי הנשיא לאחר צעדת סלמה.
+  - ציטוט: „the Voting Rights Act was passed by Congress and signed by the president following the Selma march“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 12 · confirmed
+- **c1** התצלום האיקוני נלקח במצעד סלמה ב-21 במרץ 1965.
+  - ציטוט: „This iconic image was taken at the March on Selma on March 21, 1965.“
+  - [Heschel Center / JTS, March on Selma](https://heschel.jtsa.edu/march-on-selma/) · שורה 2 · confirmed
+- **c27** השל נולד למשפחה חסידית בוורשה, ונקרא על שם אבי-אבי-סבו, האפטא רב.
+  - ציטוט: „was a born to a Chasidic family in Warsaw who named him after a revered great-great-grandfather, the Apter Rav.“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 4 · confirmed
+- **c5** השל לימד בוורשה ובלונדון לפני שהיגר לארצות הברית ב-1940.
+  - ציטוט: „Heschel taught in Warsaw and London before emigrating to the United States in 1940.“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 4 · confirmed
+- **c28** השל יצא מגרמניה רק כמה חודשים לפני פרוץ המלחמה, בזכות הצעת מלגה ב-Hebrew Union College הרפורמי באוהיו.
+  - ציטוט: „He got out of Germany only a few months before the outbreak of war, rescued by the offer of a fellowship at the Reform Hebrew Union College in Ohio, Cincinnati.“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 9 · confirmed
+- **c15** אביה של סוזנה השל הגיע ב-1940 כפליט מאירופה הנאצית, שם תיאולוגים נוצרים רבים הכריזו שישו ארי ולא יהודי.
+  - ציטוט: „My father arrived in 1940 as a refugee from Nazi Europe, where all too many Christian theologians were declaring Jesus an Aryan, not a Jew“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 10 · confirmed
+- **c30** ב-1943 השתתף השל בצעדת רבנים בוושינגטון כדי ללחוץ על ממשלת ארצות הברית לעשות יותר למען היהודים בחו"ל.
+  - ציטוט: „When he took part in a rabbis’ march in Washington in 1943 to lobby the American government to do more for their brethren abroad“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 13 · confirmed
+- **c34** לפי היסטוריון, ב-1943 השתתף השל ב"צעדת הרבנים" בוושינגטון, שבה צעדה משלחת של כ-400 רבנים.
+  - ציטוט: „in 1943, he participated in the “Rabbi’s March” in Washington when a delegation of about 400 rabbis marched through the streets“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 16 · confirmed
+- **c58** לפי PBS, השל פעל למען זכויות יהודי ברית המועצות ובמועצה הוותיקנית השנייה לחץ בכוח נגד תורות כנסייתיות שהשפילו יהודים.
+  - ציטוט: „He campaigned for the rights of Jews in the Soviet Union, and at the Second Vatican Council, in the 1960s, he lobbied hard against church teachings that demeaned Jews or anticipated their conversion.“
+  - [PBS Religion & Ethics, Abraham Joshua Heschel](https://www.pbs.org/wnet/religionandethics/?p=1789) · שורה 30 · confirmed
+- **c61** לפי מכון קינג בסטנפורד, השל נשא את נאום הפתיחה בכנס הלאומי על דת וגזע בשיקגו ב-14 בינואר 1963, ושם נשא קינג דברים אף הוא.
+  - ציטוט: „In his opening address at the National Conference on Religion and Race in Chicago on 14 January 1963, at which King was also a featured speaker“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 6 · confirmed
+- **c6** בנאום הפתיחה שלו בכנס הלאומי על דת וגזע בשיקגו אמר השל כי "בעיית הכושי" היא מתנת אלוהים לאמריקה, מבחן ליושרה שלה והזדמנות רוחנית מופלאה.
+  - ציטוט: „Seen in the light of our religious tradition, the Negro problem is God’s gift to America, the test of our integrity, a magnificent spiritual opportunity“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 6 · confirmed
+- **c31** השל יצא למאבק בגזענות, שאותה כינה "שטניזם".
+  - ציטוט: „Acting on his words, he threw himself into the fight against racism which he condemned as “satanism”.“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 15 · confirmed
+- **c20** לפי סוזנה השל, כשהשל וקינג נפגשו ב-1963 הם חשו קשר מיידי למרות הבדלים גדולים ברקע שלהם.
+  - ציטוט: „When they met in 1963, they felt an instant bond, despite the enormous differences in their backgrounds“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 4 · confirmed
+- **c7** בנובמבר 1963 הביע קינג הסכמה עמוקה עם מטרתו של השל, המאבק נגד יחס ברית המועצות ליהודיה.
+  - ציטוט: „King expressed his deep accord with Heschel’s cause—which was to stand against the Soviet Union’s treatment of its Jewish population“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 7 · confirmed
+- **c45** לפי סוזנה השל, בטלוויזיה בבית ראו מפגינים שחורים שלווים שהתייחסו אליהם באכזריות, עם כלבים אכזריים וזרנוקי מים.
+  - ציטוט: „There were images of peaceful black demonstrators who were being treated horribly, with some vicious dogs and water hoses“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 5 · confirmed
+- **c47** לפי סוזנה השל, ביום שישי אחר הצהריים הגיעה למשפחה מברק שהזמין את אביה לצעדה בסלמה.
+  - ציטוט: „we received a telegram asking my father to come to the march in Selma.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 8 · confirmed
+- **c36** לפי זליצר, השל לא הלך לצעדה הראשונה בסלמה אלא לאחרונה, כמה שבועות מאוחר יותר.
+  - ציטוט: „not the first march, but the last one, a few weeks later where religious leaders come as a show of support.“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 24 · confirmed
+- **c12** הנשיא לינדון ג'ונסון הכריז זה עתה "We Shall Overcome", ואישור חוק זכויות ההצבעה בקונגרס היה צפוי להגיע במהירות.
+  - ציטוט: „President Lyndon Johnson had just declared, “We Shall Overcome,” and congressional passage of the Voting Rights Act would come quickly.“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 7 · confirmed
+- **c50** לפי סוזנה השל, כשבא אביה לסלמה לצעדה, הוא ואחרים ישנו בבית משפחת ג'קסון.
+  - ציטוט: „When my father came to Selma for the march, he and others slept at the Jackson home.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 14 · confirmed
+- **c60** לפי סוזנה השל, קינג, כומר ורב התפללו כל אחד בדרכו בבית ג'קסון בבוקר הצעדה, וכולם אמרו תהילים רגע לפני תחילת הצעדה.
+  - ציטוט: „They each said psalms just before the march began.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 22 · confirmed
+- **c22** בתצלום המפורסם מתחילת צעדת זכות ההצבעה ב-1965 נראים השל וקינג עונדים עטרות פרחים הוואיות.
+  - ציטוט: „the photograph of my father in Selma with Martin Luther King at the start of the Voting Rights March of 1965, both men adorned with Hawaiian leis“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 9 · confirmed
+- **c48** לפי סוזנה השל, הצעדה לא הייתה כמו "יום ראשון הדמים" שהתרחש כמה שבועות קודם, ולא הייתה רגע של אימה.
+  - ציטוט: „It wasn’t like Bloody Sunday, which was a few weeks earlier.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 9 · confirmed
+- **c11** לפי סוזנה השל, הצעדה הייתה גם מחאה פוליטית וגם רגע דתי עמוק, עם התכנסות יוצאת דופן של נזירות, כמרים ורבנים מכל רחבי ארצות הברית.
+  - ציטוט: „an extraordinary gathering of nuns, priests, rabbis, black and white, a range of political views, from all over the United States.“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 5 · confirmed
+- **c18** לפי סוזנה השל, הליכה על גשר אדמונד פטוס, הנקרא על שם גנרל קונפדרטי, פתחה דלת והזמינה את כל האמריקאים להתאחד נגד הפרדה וגזענות.
+  - ציטוט: „Walking across the Edmund Pettus Bridge (named for a Confederate general) opened a door, inviting all Americans to join in unity against segregation and racism.“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 15 · confirmed
+- **c23** לפי סוזנה השל, אנדרו יאנג סיפר לה שפעילי זכויות אזרח רבים נשאו בכיסם עותק מספרו של השל על הנביאים בעת הצעדה.
+  - ציטוט: „Andrew Young once told me that many civil rights workers carried copies of my father’s book on the prophets in their pockets as they marched.“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 9 · confirmed
+- **c40** השל שמר תיאורים שכתבו רבנים ואנשים פשוטים שנענו אף הם לקריאת קינג להגיע לסלמה, והם חלק מאוסף השל בדיוק.
+  - ציטוט: „Rabbi Heschel saved accounts written by several of the rabbis and laypeople who had also answered Dr. King’s call to come to Selma.“
+  - [Duke University Rubenstein Library blog, 14.1.2015](https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/) · שורה 3 · confirmed
+- **c43** ברברה קרסנר, אם לחמישה, הלכה לסלמה למרות שנאמר לנשים שלא כדאי להגיע.
+  - ציטוט: „She went despite being told that women were being discouraged from going to Selma.“
+  - [Duke University Rubenstein Library blog, 14.1.2015](https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/) · שורה 4 · confirmed
+- **c42** לפי יומנו של הרב טייטלבאום, הרבנים ערכו בסלמה תפילת שבת וסיימו אותה בשירת אדון עולם בניגון של "We Shall Overcome".
+  - ציטוט: „We sang the closing hymn, Adon Olam, to the melody of ‘We Shall Overcome.’“
+  - [Duke University Rubenstein Library blog, 14.1.2015](https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/) · שורה 5 · confirmed
+- **c41** לפי רב שהשתתף בצעדה, הכיפה, שכונתה "כובע חופש" בפי השחורים, הפכה בסלמה לסימן הוקרה ולפריט מבוקש.
+  - ציטוט: „Called ‘freedom cap’ by the Negroes, it became a mark of distinction in Selma—and the hottest item on the market.“
+  - [Duke University Rubenstein Library blog, 14.1.2015](https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/) · שורה 5 · confirmed
+- **c13** לפי סוזנה השל, אביה אמר שקינג סיפר לו שזה היום הגדול בחייו.
+  - ציטוט: „He said that King told him it was the greatest day in his life“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 8 · confirmed
+- **c2** את משפטו של השל מצטטים לעיתים בשגגה כ"מתפלל ברגליו" (praying with his feet).
+  - ציטוט: „It is sometimes misquoted as “praying with his feet.”“
+  - [Heschel Center / JTS, March on Selma](https://heschel.jtsa.edu/march-on-selma/) · שורה 5 · confirmed
+- **c21** לפי סוזנה השל, בזכות ידידותו עם אביה קינג דיבר בתוקף למען יהודי ברית המועצות, בעד מדינת ישראל ונגד מלחמת וייטנאם.
+  - ציטוט: „Dr. King, through his friendship with my father, spoke out vociferously on behalf of Soviet Jews, in support of the State of Israel and against the war in Vietnam.“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 5 · confirmed
+- **c9** כשקינג נשא את נאומו נגד מלחמת וייטנאם בכנסיית ריברסייד ב-4 באפריל 1967, השל נאם אחריו.
+  - ציטוט: „When King delivered his famous address against the Vietnam War at Riverside Church on 4 April 1967, Heschel followed him as a speaker“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 7 · confirmed
+- **c55** השל היה בין האמריקאים הבולטים הראשונים שיצאו בפומבי נגד מעורבות ארצות הברית במלחמה בדרום מזרח אסיה.
+  - ציטוט: „Heschel was one of the first prominent Americans to publicly fulminate against United States participation in the war in Southeast Asia.“
+  - [Jewish Journal](https://jewishjournal.com/orange_county/7241/) · שורה 14 · confirmed
+- **c32** בפגישה עם הנרי קיסינג'ר שאל אותו השל כיצד הוא, כיהודי טוב, יכול לנהל מלחמה כזו.
+  - ציטוט: „How could you as a good Jew prosecute a war like this?“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 15 · confirmed
+- **c33** אחרי מלחמת ששת הימים הגן השל על ישראל מפני רדיקלים שהאשימו אותה בהיותה שלוחה של המערב האימפריאליסטי.
+  - ציטוט: „But he defended Israel after the Six-Day War when radicals were accusing it of being an outcrop of the imperialist West“
+  - [The Jewish Chronicle, The militant mystic who marched with Martin Luther King](https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03) · שורה 16 · confirmed
+- **c25** במרץ 1968, כשקינג נכנס לאולם כנס האסיפה הרבנית, הרבנים קמו, שילבו זרועות ושרו "We Shall Overcome" בעברית לכבודו.
+  - ציטוט: „the rabbis stood up, linked arms and sang “We Shall Overcome” in Hebrew, as a tribute to him.“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 11 · confirmed
+- **c10** קינג אמר מאוחר יותר שהרב השל הוא אחד האנשים הרלוונטיים בכל עת, שתמיד עומד עם תובנות נבואיות.
+  - ציטוט: „Rabbi Heschel is one of the persons who is relevant at all times, always standing with prophetic insights“
+  - [Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua](https://kinginstitute.stanford.edu/heschel-abraham-joshua) · שורה 8 · confirmed
+- **c26** לפי סוזנה השל, אביה קרא מזמור בהלווייתו של קינג.
+  - ציטוט: „that terrible spring, my father read a psalm at Dr. King’s funeral.“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 11 · confirmed
+- **c59** השל מת ב-23 בדצמבר 1972 בגיל 65.
+  - ציטוט: „Heschel died, on December 23, 1972. He was just 65 years old.“
+  - [PBS Religion & Ethics, Abraham Joshua Heschel](https://www.pbs.org/wnet/religionandethics/?p=1789) · שורה 36 · confirmed
+- **c38** בעת מותו ב-1972 היה השל אחת הדמויות היהודיות הבולטות ביותר במדינה.
+  - ציטוט: „at the time of his death in 1972, Heschel was one of the most prominent Jewish figures in the country“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 12 · confirmed
+- **c56** לפי PBS, השל נחשב נרחבות לאחת הדמויות הדתיות האמריקאיות הגדולות במאה האחרונה, רב, תיאולוג, פעיל חברתי ומיסטיקן שהוערך בידי נוצרים כמו יהודים.
+  - ציטוט: „Heschel is widely considered to be one of the greatest American religious figures of the last century“
+  - [PBS Religion & Ethics, Abraham Joshua Heschel](https://www.pbs.org/wnet/religionandethics/?p=1789) · שורה 1 · confirmed
+- **c24** לפי סוזנה השל, הנשיא ברק אובמה ציטט כמה פעמים את דברי השל עם שובו מסלמה.
+  - ציטוט: „on several occasions President Barack Obama has quoted my father’s words when he returned from Selma“
+  - [JTA, Their Feet Were Praying, 10.1.2012](https://www.jta.org/2012/01/10/ny/their-feet-were-praying) · שורה 10 · confirmed
+- **c39** בקמפיין לסנאט ב-2020 הופיעה תמונתו של השל עם קינג במרכז פרסומת של ראפאל וורנוק וג'ון אוסוף, שהוא יהודי.
+  - ציטוט: „When Warnock was running for the Senate in Georgia in 2020, he and Senator Jon Ossoff, [who is Jewish], did an ad together“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 31 · confirmed
+- **c44** לפי פרופסור אריק מאיירס מדיוק, השתתפות יהודים רבים בתנועה לזכויות האזרח עיצבה דור שלם של יהודים אמריקאים.
+  - ציטוט: „The participation of so many Jews in the civil rights movement was formative for an entire generation of American Jews.“
+  - [Duke University Rubenstein Library blog, 14.1.2015](https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/) · שורה 2 · confirmed
+- **c52** לפי סוזנה השל, יהודים רבים אמרו שיהודים צריכים לדאוג רק ליהודים אחרים ולא להתערב בתנועה לזכויות האזרח.
+  - ציטוט: „there were a lot of Jews who said, for example, that Jews should only be concerned about other Jews, don’t get involved in the Civil Rights Movement“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 24 · confirmed
+- **c49** לפי סוזנה השל, עמיתיו של אביה בסמינר לא הצטרפו אליו לסלמה.
+  - ציטוט: „His colleagues at the seminary didn’t go with him to Selma.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 11 · confirmed
+- **c51** לפי סוזנה השל, הניו יורק טיימס פרסם למחרת את התצלום בלי אביה, כלומר גזר אותו החוצה.
+  - ציטוט: „the New York Times printed the photograph without my father. They cut him out.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 19 · confirmed
+- **c16** סוזנה השל כתבה שחבל שנוכחותו של אביה אינה נכללת בסרט "Selma".
+  - ציטוט: „What a pity that my father’s presence is not included in “Selma.”“
+  - [JTA, Susannah Heschel, 18.1.2015](https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews) · שורה 13 · confirmed
+- **c37** לפי אתר אוניברסיטת ברנדייס, כשהצטרף לקינג בצעדה ב-1965 אמר השל שהרגיש שהוא מתפלל ברגליו.
+  - ציטוט: „When he joined King in the 1965 march from Selma to Montgomery for voting rights, Heschel said he felt like he was“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 11 · confirmed
+- **c53** לפי אחד המקורות, בסוף ההפגנה שאל עיתונאי את השל על רגשותיו, והוא ענה: "הרגליים שלי התפללו".
+  - ציטוט: „At the end of the demonstration, a journalist asked Heschel to describe his feelings about marching with King.“
+  - [Jewish Journal](https://jewishjournal.com/orange_county/7241/) · שורה 6 · confirmed
+- **c35** לפי ראיון עם ההיסטוריון ג'וליאן זליצר, בינואר 1963 הזמין קינג את השל לדבר בכנס על דת וגזע בשיקגו.
+  - ציטוט: „And then in January 1963, King invited Heschel to be a speaker at a conference on religion and race in Chicago.“
+  - [Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022](https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html) · שורה 23 · confirmed
+- **c46** לפי סוזנה השל, הכנס על דת וגזע בשיקגו, שבו פגש השל את קינג לראשונה, אורגן בידי הוועידה הלאומית של נוצרים ויהודים.
+  - ציטוט: „My father went to Chicago to give a speech at a conference on religion and race that had been organized by the National Conference of Christians and Jews.“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · שורה 7 · confirmed
+- **c-aud-20261127-1** באוקטובר 1938 עצר אותו הגסטפו וגירש אותו מגרמניה לפולין, ובהמשך הגיע לארצות הברית בזכות מינוי ב-Hebrew Union College הרפורמי בסינסינטי שבאוהיו.
+  - ציטוט: „deported to Poland“
+  - [Heschel Center, Jewish Theological Seminary, Heschel timeline](https://heschel.jtsa.edu/?p=12) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי מכון קינג בסטנפורד, את הכנס יזמה קואליציה של המועצה הלאומית של הכנסיות, מועצת בתי הכנסת של אמריקה והוועידה הלאומית הקתולית לרווחה
+  - ציטוט: „Initiated by a coalition of the National Council of the Churches“
+  - [Stanford King Institute, National Conference on Religion and Race](https://kinginstitute.stanford.edu/national-conference-religion-and-race) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי סוזנה השל, גברת ג'קסון סיפרה לה שבבוקר הצעדה ראתה בסלון ביתה את קינג, את אביה הרב השל וכומר מתפללים כל אחד בדרכו בפינה אחרת של החדר.
+  - ציטוט: „there she saw Dr. King praying in one corner of the room“
+  - [Moment Magazine, interview with Susannah Heschel](https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** Stanford Martin Luther King Jr. Research and Education Institute, Heschel, Abraham Joshua · reference · https://kinginstitute.stanford.edu/heschel-abraham-joshua
+- **src2** The Jewish Chronicle, The militant mystic who marched with Martin Luther King · press · https://www.thejc.com/judaism/the-militant-mystic-who-marched-with-martin-luther-king-ghalpu03
+- **src3** JTA, Susannah Heschel, 18.1.2015 · press · https://www.jta.org/2015/01/18/ideas/op-ed-what-selma-meant-to-the-jews
+- **src4** Heschel Center / JTS, March on Selma · organisation · https://heschel.jtsa.edu/march-on-selma/
+- **src5** Brandeis University, The Rabbi Who Brought Progressive Politics and Judaism Together, 2022 · reference · https://www.brandeis.edu/jewish-experience/jewish-america/2022/january/heschel-zelizer-mlk.html
+- **src6** PBS Religion & Ethics, Abraham Joshua Heschel · reference · https://www.pbs.org/wnet/religionandethics/?p=1789
+- **src7** JTA, Their Feet Were Praying, 10.1.2012 · press · https://www.jta.org/2012/01/10/ny/their-feet-were-praying
+- **src8** Moment Magazine, interview with Susannah Heschel · press · https://momentmag.com/susannah-heschel-on-the-legacy-of-her-father-rabbi-abraham-joshua-heschel-and-the-civil-rights-movement/
+- **src9** Duke University Rubenstein Library blog, 14.1.2015 · reference · https://blogs.library.duke.edu/rubenstein/2015/01/14/jewish-voices-selma-montgomery-march/
+- **src10** Jewish Journal · press · https://jewishjournal.com/orange_county/7241/
+- **src9001** Heschel Center, Jewish Theological Seminary, Heschel timeline · organisation · https://heschel.jtsa.edu/?p=12
+- **src9002** Stanford King Institute, National Conference on Religion and Race · organisation · https://kinginstitute.stanford.edu/national-conference-religion-and-race
+
+## תמונות (16)
+
+- **m1** שורת צועדים אוחזים זרוע בזרוע ועונדים עטרות פרחים, והרב השל בזקנו הלבן שני מימין, בצעדה מסלמה למונטגומרי ב-21 במרץ 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Joshua_Heschel_in_Selma_to_Montgomery_march.jpg · Wikimedia Commons · קרדיט: Associated Press · רישיון: Public domain
+- **m7** הרב אברהם יהושע השל מגיש למרטין לותר קינג פסלון של פרס, בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Heschel_with_MLK.jpg · Wikimedia Commons · קרדיט: Official U.S. photograph · רישיון: Public domain
+- **m9** דיוקן של הרב אברהם יהושע השל, 1964.
+  - מקור: https://commons.wikimedia.org/wiki/File:Heschel2.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m10** כומר, מרטין לותר קינג ורעייתו וילדי משפחת אבנתי צועדים בחזית צעדת סלמה–מונטגומרי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abernathy_Children_on_front_line_leading_the_SELMA_TO_MONTGOMERY_MARCH_for_the_RIGHT_TO_VOTE.JPG · Wikimedia Commons · קרדיט: Abernathy Family · רישיון: Public domain
+- **m11** צילום אוויר של טור הצועדים ברחוב במונטגומרי, 25 במרץ 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aerial_Photograph_of_March_as_it_Approaches_Court_Street_-_DPLA_-_c01bd58db6f3d4e0dbb97c247a5b8ec1.jpg · Wikimedia Commons · קרדיט: Department of Defense. Department of the Army. Fort Benning, Georgia. 9/18/1947 · רישיון: Public domain
+- **m14** צועדים ברחוב ליד בתים בצעדה מסלמה למונטגומרי, מרץ 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Civil_Rights_Marchers_Selma_to_Montgomery_March_%287222972614%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: TradingCardsNPS · רישיון: CC BY 2.0
+- **m15** שלט היסטורי ליד גשר אדמונד פטוס בסלמה, אלבמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edmund_Pettus_Bridge_-_Historic_Sign_-_Selma%2C_Alabama_%2827810728191%29.jpg · Wikimedia Commons · קרדיט: Tony Webster from Minneapolis, Minnesota, United States · רישיון: CC BY-SA 2.0
+- **m16** שלט אתר היסטורי לאומי על גשר אדמונד פטוס בסלמה, אלבמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Edmund_Pettus_Bridge_-_National_Historic_Landmark_%2827808790671%29.jpg · Wikimedia Commons · קרדיט: Tony Webster from Minneapolis, Minnesota, United States · רישיון: CC BY-SA 2.0
+- **m17** שחזור מודרני של צעדת סלמה–מונטגומרי, בדרך אל בניין הקפיטול של אלבמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:March_from_Selma_to_Montgomery_recreating_the_important_Civil_Rights_event_that_happened_in_1965%2C_ended_with_this_walk_up_to_the_Alabama_Capitol_in_Montgomery_and_passed_by_the_Dexter_Avenue_Memorial_LCCN2010637549.tif · Wikimedia Commons · קרדיט: Carol M. Highsmith · רישיון: Public domain
+- **m19** שלט דרכים של "מסלול ההיסטורי של צעדות סלמה–מונטגומרי".
+  - מקור: https://commons.wikimedia.org/wiki/File:Selma_to_Montgomery_marches_-_historic_route-RZ.jpg · Wikimedia Commons · קרדיט: Markuskun · רישיון: Public domain
+- **m21** צועדים בהארלם שבניו יורק עם כרזה "אנו צועדים עם סלמה!", 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:We_March_With_Selma_cph.3c35695.jpg · Wikimedia Commons · קרדיט: Stanley Wolfson, New York World Telegram &amp; Sun · רישיון: Public domain
+- **m22** שוטרי מדינה עומדים מול צועדים על גשר סלמה ביום ראשון הדמים, מרץ 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Two_Minute_Warning%22_by_Spider_Martin.jpg · Wikimedia Commons · קרדיט: Spider Martin · רישיון: Public domain
+- **m23** אישה שוכבת על הקרקע בצעדה בסלמה, כפי שפורסם בעיתון בירמינגהם ניוז, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amelia_Boynton_Robinson_on_the_ground.jpg · Wikimedia Commons · קרדיט: Spider Martin · רישיון: Public domain
+- **m24** שוטרי אלבמה ממתינים למפגינים ליד גשר אדמונד פטוס ביום ראשון הדמים, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bloody_Sunday-officers_await_demonstrators.jpeg · Wikimedia Commons · קרדיט: U.S. Department of Justice · רישיון: Public domain
+- **m25** שוטרים נוהרים לעבר מפגינים שנפלו על הקרקע בסלמה, מרץ 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Lewis_attacked.jpg · Wikimedia Commons · קרדיט: Spider Martin · רישיון: Public domain
+- **m26** שוטרי מדינה במסכות גז וקסדות חוסמים את הדרך למונטגומרי, סלמה, 1965.
+  - מקור: https://commons.wikimedia.org/wiki/File:Troopers_in_gas_masks_bar_road_to_Montgomery.jpg · Wikimedia Commons · קרדיט: Spider Martin · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m2** סוזנה השל, בתו של הרב, משתתפת באירוע לציון 50 שנה לחוק זכויות ההצבעה ומדברת על סלמה ביהדות. · https://www.youtube.com/watch?v=9-2ri6E52_M · GBH Forum Network
+- **m3** קטע שבו סוזנה השל מספרת על יחסיו של אביה עם מרטין לותר קינג. · https://www.youtube.com/watch?v=yIWQU_yq34k · The Center for Media and The Moving Image
+- **m4** סרט תיעודי על הרב מפולין שצעד עם קינג בסלמה ב-1965 ועל המשפט "הרגליים שלי התפללו". · https://www.youtube.com/watch?v=hakkoRhySBA · Tollega
+- **m5** קטע מסרט תיעודי בהכנה על חייו ועולמו של השל ועל הקשר בינו לבין קינג. · https://www.youtube.com/watch?v=spz-hn0AdSs · Steve Brand, Ways & Means Productions
+- **m6** הרב שאול ברמן משוחח עם הרב סת' וינברג על חוויית סלמה 1965 ועל ההיבט ההלכתי של מעורבות השל בצדק חברתי. · https://www.youtube.com/watch?v=hjtO133NSmA · Yeshivat Chovevei Torah
+
+## מחלוקות (2)
+
+- מה בדיוק אמר השל על התפילה בצעדה?
+  - לפי JTA, כשחזר אמר השל שהרגיש שרגליו מתפללות ‹c14›
+  - לפי אתר אוניברסיטת ברנדייס, אמר השל שהרגיש שהוא מתפלל ברגליו ‹c37›
+  - לפי Jewish Journal, בסוף ההפגנה שאל אותו עיתונאי מה הוא מרגיש, והוא ענה: "הרגליים שלי התפללו" ‹c53›
+- מי הזמין את השל לכנס בשיקגו, ומי ארגן אותו?
+  - לפי ההיסטוריון ג'וליאן זליצר, בינואר 1963 הזמין קינג את השל לדבר בכנס ‹c35›
+  - לפי מכון קינג בסטנפורד, את הכנס יזמה קואליציה של המועצה הלאומית של הכנסיות, מועצת בתי הכנסת של אמריקה והוועידה הלאומית הקתולית לרווחה ‹c46, c-aud-20261127-2›
+  - לפי מכון קינג בסטנפורד, השל נשא את נאום הפתיחה בכנס וגם קינג דיבר בו ‹c61›
+
+## מה לא נמצא
+
+- בתצלום האיקוני ממצעד סלמה ב-21 במרץ 1965 צועדים, משמאל לימין: ג'ון לואיס, נזירה לא מזוהה, ראלף אברנתי, מרטין לותר קינג הבן, ראלף בנץ', אברהם יהושע השל והכומר פרד שאטלסוורת'.
+- במרץ 1965 נענה השל לקריאתו של קינג למנהיגים דתיים להצטרף לצעדה מסלמה למונטגומרי למען זכות ההצבעה. הצעדה הייתה עבורו חוויה רוחנית ממלאת, והוא סיפר שכשצעד לצד קינג הרגיש ש"רגליו מתפללות".
+
+## הערות מהדרך
+
+- הערת האתר בדף: מרטין לותר קינג תמך בישראל. ב-25 במרץ 1968, עשרה ימים לפני שנרצח, דיבר בכינוס השנתי של הכנסת הרבנים (Rabbinical Assembly), ארגון הרבנים הקונסרבטיבים, ואמר: "שלום לישראל פירושו ביטחון, ועלינו לעמוד בכל כוחנו כדי להגן על זכותה להתקיים ועל שלמותה הטריטוריאלית." מי שצעד עם השל בסלמה עמד גם לצד ישראל.
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://cdn.jwa.org/media/abraham-joshua-heschel-on-selma-march-1965
+- המקור לא נפתח בהורדה: https://www.algemeiner.com/?p=255748
+- מחלוקת שנרשמה במחקר: The wording of Heschel's famous remark varies between sources: 'I felt my legs were praying', 'my feet were praying', and the misquote 'praying with my feet'.
+- מחלוקת שנרשמה במחקר: Heschel is missing from the 2014 film Selma, and the film's critics dispute how it portrays the Jewish participation.

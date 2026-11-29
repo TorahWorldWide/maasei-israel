@@ -1,0 +1,327 @@
+# דף מידע: נעמי סטוצ'ינר הקימה ברעננה את בית איזי שפירא לזכר אביה, למען אנשים עם מוגבלות
+
+`beit-issie-shapiro-disability-support` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c1** בית איזי שפירא היא עמותה הפועלת לשינוי באיכות חייהם של אנשים עם מוגבלויות ושל בני משפחותיהם.
+  - ציטוט: „בית איזי שפירא היא עמותה הפועלת לשינוי באיכות חייהם של אנשים עם מוגבלויות ובני משפחותיהם“
+  - [כל זכות, עמוד בית איזי שפירא](https://www.kolzchut.org.il/he/בית_איזי_שפירא) · שורה 1 · confirmed
+- **c6** אתר eJewishPhilanthropy מגדיר את בית איזי שפירא כעמותה ישראלית בתחום המוגבלות.
+  - ציטוט: „Israeli disability nonprofit Beit Issie Shapiro inaugurates new“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 2 · confirmed
+- **c9** בשנת 1980 פתח בית איזי שפירא ברעננה מרכז קטן לחינוך מיוחד בקהילה עבור 16 ילדים עם מוגבלויות קוגניטיביות מורכבות.
+  - ציטוט: „opening a small, community-based special education center in Ra’anana for 16 children with complex cognitive disabilities“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 6 · confirmed
+- **c7** נעמי סטוצ'ינר גדלה בג'והנסבורג עם הוריה האורתודוקסים איזי ולוסי שפירא, שלימדו אותה את חשיבות החמלה הנתמכת במעשים טובים.
+  - ציטוט: „Stuchiner was imbued with the ethical principles of her Orthodox parents, Issie and Lucie Shapiro“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 41 · confirmed
+- **c10** לפי קרן עזריאלי, בית איזי שפירא הוקם ב-1980 בידי נעמי סטוצ'ינר לזכר אביה.
+  - ציטוט: „Founded in 1980 by Naomi Stuchiner in memory of her father, Issie Shapiro“
+  - [קרן עזריאלי, Beit Issie Shapiro: Changing Lives](https://azrielifoundation.org/?p=123758) · שורה 4 · confirmed
+- **c58** משרד החינוך הודיע כי פרס ישראל למפעל חיים ינתן לנעמי סטוצ'ינר, מייסדת בית איזי שפירא.
+  - ציטוט: „the Israel Prize for lifetime achievement will be awarded to Naomi Stuchiner, the founder of Beit Issie Shapiro.“
+  - [Jerusalem Post, מייסד בית איזי שפירא יקבל את פרס ישראל על מפעל חיים](https://m.jpost.com/israel-news/beit-issie-shapiro-founder-to-get-israel-prize-for-lifetime-achievement-621503) · שורה 26 · confirmed
+- **c13** איזי שפירא היה מהגר חדש מדרום אפריקה; הפרויקט הובל בידי ילדיו אחרי מותו בנסיעת גיוס כספים בארצות הברית.
+  - ציטוט: „Inspired by the vision of Issie Shapiro, a recent immigrant from South Africa, the project was led by his children following his death during a fundraising trip to the United States.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 6 · confirmed
+- **c44** לדברי סשה וייס, פעילות הארגון סייעה להקים 180 מרכזי התערבות מוקדמת ברחבי ישראל מאז הקמתו.
+  - ציטוט: „has also helped establish 180 early intervention centers across Israel since its founding, Weiss said.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 10 · confirmed
+- **c4** נעמי סטוצ'ינר ייסדה את בית איזי שפירא לפני כמעט 40 שנה (נכון ל-2020); על פי העיתון, זהו ארגון ישראלי שמטרתו לשפר את חייהם של ילדים ומבוגרים עם מוגבלויות.
+  - ציטוט: „Naomi Stuchiner founded Beit Issie Shapiro almost 40 years ago, an Israeli organization dedicated to improving the life of children and adults with disabilities.“
+  - [Jerusalem Post, מייסד בית איזי שפירא יקבל את פרס ישראל על מפעל חיים](https://m.jpost.com/israel-news/beit-issie-shapiro-founder-to-get-israel-prize-for-lifetime-achievement-621503) · שורה 2 · confirmed
+- **c11** לפי ה-Jerusalem Post משנת 2006, סטוצ'ינר הקימה את העמותה ב-1981 והיא סיפקה בתחילה מספר מצומצם של שירותים.
+  - ציטוט: „In 1981 Stuchiner started the fledgling charity, providing a handful of services to“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 39 · confirmed
+- **c5** לפי ה-Jerusalem Post, בית איזי שפירא הוא מוסד ישראלי מוביל ברעננה שקיבל בשנת 2012 מעמד ייעוצי מיוחד במועצה הכלכלית-חברתית של האו"ם.
+  - ציטוט: „was awarded "special consultative status" to the UN’s Economic and Social Council (ECOSOC) in 2012“
+  - [Jerusalem Post, האו"ם פונה לישראל לייעוץ בנושא שילוב אנשים עם מוגבלות](https://m.jpost.com/business-and-innovation/un-turns-to-israel-for-advice-on-inclusion-of-disabled-449388) · שורה 2 · confirmed
+- **c50** לפי ה-Jewish Journal (2025), 3,000 אנשים מקבלים טיפולים בבית איזי שפירא מדי חודש, כולל בבתי הספר שלהם.
+  - ציטוט: „3,000 people are receiving therapies monthly in Beit Issie Shapiro, including in their schools“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 15 · confirmed
+- **c57** הארגון קיבל ב-2012 מעמד ייעוצי מיוחד במועצה הכלכלית-חברתית של האו"ם והאו"ם פנה אליו לייעוץ בנושא שילוב.
+  - ציטוט: „Seeking insights on inclusion, the UN has turned to Beit Issie Shapiro“
+  - [Jerusalem Post, האו"ם פונה לישראל לייעוץ בנושא שילוב אנשים עם מוגבלות](https://m.jpost.com/business-and-innovation/un-turns-to-israel-for-advice-on-inclusion-of-disabled-449388) · שורה 9 · confirmed
+- **c12** לפי ה-Jerusalem Post, נעמי החליטה ב-1980, אחרי מות אביה איזי שפירא, להקים את הארגון לכבודו.
+  - ציטוט: „In 1980, after her father Issie Shapiro passed away, she decided to establish the Beit Issie Shapiro organization in his honor.“
+  - [Jerusalem Post, מייסד בית איזי שפירא יקבל את פרס ישראל על מפעל חיים](https://m.jpost.com/israel-news/beit-issie-shapiro-founder-to-get-israel-prize-for-lifetime-achievement-621503) · שורה 30 · confirmed
+- **c8** אביה של סטוצ'ינר הוביל את הקמת בית הארחה סלווין סגל, מוסד המגורים והטיפול היהודי הראשון בדרום אפריקה לאנשים עם מוגבלות.
+  - ציטוט: „Her father spearheaded the establishment of the Selwin Segal Hostel, South Africa's first Jewish residential treatment facility for the disabled.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 42 · confirmed
+- **c15** סטוצ'ינר עלתה לישראל ועבדה כעובדת סוציאלית בשכונה ענייה בתל אביב, שם יצרה את מעון היום הראשון באזור לאמהות עובדות.
+  - ציטוט: „made aliya and began working as a social worker in a poor Tel Aviv neighborhood, where she created the area's first daycare center for working mothers.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 43 · confirmed
+- **c14** לפי ה-Jewish Journal, איזי שפירא מת מהתקף לב כמה שבועות אחרי תחילת נסיעת גיוס כספים, ומשפחתו המשיכה את חלומו.
+  - ציטוט: „Tragically, only a few weeks into a fundraising trip, he died of a heart attack.“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 14 · confirmed
+- **c2** הארגון נוסד לזכרו של איזי שפירא ובהמשך לדרכו ולפילוסופיית החיים שלו.
+  - ציטוט: „הארגון נוסד לזכרו של איזי שפירא ז"ל ובהמשך לדרכו ולפילוסופית החיים שלו“
+  - [כל זכות, עמוד בית איזי שפירא](https://www.kolzchut.org.il/he/בית_איזי_שפירא) · שורה 1 · confirmed
+- **c3** שירותי העמותה ניתנים לילדים ולמבוגרים עם נכויות התפתחותיות, ובהן מוגבלות שכלית התפתחותית בינונית עד קשה, אוטיזם ותסמונת דאון.
+  - ציטוט: „ילדים ומבוגרים עם נכויות התפתחותיות, כולל מוגבלות שכלית התפתחותית בינונית עד קשה, אוטיזם, תסמונת דאון“
+  - [כל זכות, עמוד בית איזי שפירא](https://www.kolzchut.org.il/he/בית_איזי_שפירא) · שורה 1 · confirmed
+- **c25** לפי כתבה משנת 2006, הארגון מציע 13 קטגוריות של תוכניות ושירותים לאנשים עם מוגבלות התפתחותית.
+  - ציטוט: „Today, it offers 13 categories of programs and services for the "developmentally disabled,"“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 47 · confirmed
+- **c26** לפי כתבה משנת 2006, התוכניות והשירותים מיועדים לילדים מגיל שישה חודשים עד 12 שנים.
+  - ציטוט: „The programs and services cover children from six months to 12 years old.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 49 · confirmed
+- **c16** לדברי חנה ימין-צ'רקי, ילדים עם מוגבלות בישראל נוהגים להשתלב במרכזי התערבות מוקדמת נפרדים, בעוד בני גילם ללא מוגבלות הולכים למעונות רגילים.
+  - ציטוט: „children with disabilities in Israel typically attend separate Early Intervention Centers, while their peers without disabilities go to standard daycare programs“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 24 · confirmed
+- **c27** לפי כתבה משנת 2006, הצוות גאה במרכז להתערבות מוקדמת, הראשון בישראל, המטפל בבעיות התפתחות בגיל צעיר.
+  - ציטוט: „The staff at Beit Issie are particularly proud of the Early Intervention Center - the first in Israel“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 52 · confirmed
+- **c28** לפי כתבה משנת 2006, רבים מ"בוגרי" המרכז להתערבות מוקדמת עברו לגנים רגילים ולמסגרות חינוך כלליות אחרות.
+  - ציטוט: „Many of its "graduates" have gone on to regular kindergartens and other mainstream educational programs.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 59 · confirmed
+- **c36** לדברי לרנר, ילדה בת שנה וחצי שלא יכלה לשאת משקל על רגליה עמדה בעזרה וחייכה תוך שבועות ספורים מתחילת תוכנית שילבה שיקום מוטורי וטיפול רגשי.
+  - ציטוט: „Within a couple of weeks, she was standing with assistance and smiling and happy.“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 35 · confirmed
+- **c30** בית איזי הקים מרכז ללמידה מוקדמת לילדים ערבים בעיר הסמוכה קלנסווה.
+  - ציטוט: „Beit Issie has set up an Early Learning Center for Arab children in the nearby town of Kalansua.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 62 · confirmed
+- **c45** לדברי וייס, בית איזי עבד על ניסוח חוק התערבות מוקדמת, שהתקבל ב-2000 ומעניק לכל פעוט עם מוגבלות גישה למעונות להתערבות מוקדמת.
+  - ציטוט: „Beit Issie worked to craft Israel’s Law of Early Intervention, which was passed in 2000 and grants all toddlers with disabilities in Israel access to Early Intervention Daycares.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 11 · confirmed
+- **c47** לדברי לרנר, הארגון הקים קואליציה של כ-60 גופים (הורים, אנשי מקצוע ועמותות) לקידום חקיקה.
+  - ציטוט: „הקמנו קואליציה של כ־60 גופים – הורים, אנשי מקצוע ועמותות“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 5 · confirmed
+- **c48** בין החוקים שהארגון קידם: חוק מעונות יום שיקומיים, חוק להרחבת ימי ההיעדרות להורים לילדים עם מוגבלויות וחוקים בתחום ההנגשה.
+  - ציטוט: „חוק מעונות יום שיקומיים, חוק להרחבת ימי ההיעדרות להורים לילדים עם מוגבלויות וחוקים בתחום ההנגשה“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 6 · confirmed
+- **c46** לדברי מנכ"ל הארגון עמיר לרנר, הארגון שינה עד היום 15 חוקים ותקנות מהותיים המעניקים זכויות חדשות לאלפי משפחות.
+  - ציטוט: „עד היום שינינו 15 חוקים ותקנות מהותיים – שמעניקים זכויות חדשות לאלפי משפחות“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 5 · confirmed
+- **c29** לדברי ג'ודס, את חדר הסנוזלן הראשון בישראל בנו בבית איזי, ונערך שם המחקר הראשון בעולם עליו.
+  - ציטוט: „The Snoezelen was developed in Holland, but we built the first one in Israel and conducted the first research on it in the world“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 74 · confirmed
+- **c72** בדף הארגון מובאת עדות של מטופל שמתאר תהליך עמוק של שינוי תודעה והפיכת חרדות לשמחות קטנות בזכות הטיפול.
+  - ציטוט: „זה תהליך עמוק של שינוי תודעה, הפיכת חרדות לשמחות קטנות והפיכת התמודדות לא נעימה ובלתי עבירה מבחינתי לאפשרית“
+  - [בית איזי שפירא, פרסום של הארגון](https://www.beitissie.org.il/kb/digital/toilet-training/files/assets/basic-html/page-2.html) · שורה 86 · confirmed
+- **c17** לדברי המנהלת ג'ין ג'ודס, לילדים עם מוגבלות קשה יש קשיי אכילה, ובהם בעיות בליעה וחוסר תחושה בפה.
+  - ציטוט: „These children have difficulties eating - some with problems swallowing, others with a lack of sensation in their mouths“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 56 · confirmed
+- **c21** מרפאת השיניים בבית איזי שפירא הוקמה כדי לתת טיפול איכותי בקהילה לאנשים עם מוגבלויות שאינם יכולים להיות מטופלים במרפאות רגילות.
+  - ציטוט: „לתת טיפול איכותי בקהילה לאנשים עם מוגבלויות שונות שאינם יכולים לקבל טיפול במרפאות רגילות“
+  - [כל זכות, מרפאת השיניים](https://www.kolzchut.org.il/he/טיפולי_שיניים_לאנשים_עם_מוגבלויות_במרפאת_בית_איזי_שפירא) · שורה 15 · confirmed
+- **c24** לפי כתבה משנת 2006, מרפאת השיניים מציעה טיפול שיניים מלא באמצעות יותר מ-100 רופאי שיניים ושיננים מתנדבים.
+  - ציטוט: „offers full dental care, provided by more than 100 volunteer dentists and hygienists.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 69 · confirmed
+- **c22** צוות מרפאת השיניים כולל 12 רופאים, ובהם מומחים לשיקום הפה, לאורתודנטיה ולהרדמה כללית.
+  - ציטוט: „צוות המרפאה כולל 12 רופאים, ביניהם מומחית לרפואת שיניים לילדים ונוער, מומחה לאורתודנטיה, מומחה לשיקום הפה“
+  - [כל זכות, מרפאת השיניים](https://www.kolzchut.org.il/he/טיפולי_שיניים_לאנשים_עם_מוגבלויות_במרפאת_בית_איזי_שפירא) · שורה 17 · confirmed
+- **c23** המרפאה פועלת ברישיון ובפיקוח של משרד הבריאות והיא מונגשת ומותאמת.
+  - ציטוט: „המרפאה פועלת ברישיון ופיקוח של משרד הבריאות, והיא מותאמת ומונגשת בכל המובנים“
+  - [כל זכות, מרפאת השיניים](https://www.kolzchut.org.il/he/טיפולי_שיניים_לאנשים_עם_מוגבלויות_במרפאת_בית_איזי_שפירא) · שורה 16 · confirmed
+- **c73** למי שמתקשים לממן טיפול במרפאת השיניים ניתן סיוע מקרן התמיכה למשפחות של בית איזי שפירא.
+  - ציטוט: „ניתן סיוע במימון מקרן התמיכה למשפחות של בית איזי שפירא“
+  - [כל זכות, מרפאת השיניים](https://www.kolzchut.org.il/he/טיפולי_שיניים_לאנשים_עם_מוגבלויות_במרפאת_בית_איזי_שפירא) · שורה 45 · confirmed
+- **c56** לדברי ג'ודס, הארגון חילק ב-2005 מלגות בסך 250,000 שקל, ואף ילד אינו נדחה בשל חוסר יכולת לשלם.
+  - ציטוט: „We have a scholarship fund, and we gave out NIS 250,000 in scholarships in 2005,“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 80 · confirmed
+- **c31** בית הספר לחינוך מיוחד של הארגון ברעננה משרת ילדים בני שש עד שתים עשרה עם מוגבלויות פיזיות ושכליות מורכבות.
+  - ציטוט: „serves children aged six to twelve with complex physical and intellectual disabilities who face significant barriers in learning, communication, and mobility“
+  - [אתר בית איזי שפירא, בית הספר לחינוך מיוחד](https://beitissie.org.il/en/education/beit-issie-shapiro-special-education-school/) · שורה 5 · confirmed
+- **c32** לפי אתר הארגון, שימוש בתוכנת Grid המצמידה סמלים למילים אפשר לריאה, ילדה בת 11 עם מוגבלות קוגניטיבית, להתבטא ולעסוק באוריינות.
+  - ציטוט: „thanks to Beit Issie’s innovative use of Grid software, which pairs symbols with words, Rhea can now express herself“
+  - [אתר בית איזי שפירא, בית הספר לחינוך מיוחד](https://beitissie.org.il/en/education/beit-issie-shapiro-special-education-school/) · שורה 19 · confirmed
+- **c33** קבוצת ההנהגה הצעירה היא קבוצה של כעשרה תלמידי תיכון עם מוגבלויות פיזיות וקוגניטיביות הנפגשת מדי שבוע ברעננה, ואחת מחמש קבוצות של מרכז המנהיגות.
+  - ציטוט: „The Beit Issie Young Leadership Group is a group of about 10 high-schoolers with a spectrum of physical and cognitive disabilities that meet weekly“
+  - [JNS](https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/) · שורה 11 · confirmed
+- **c35** גדי רוטשילד בן ה-16 למד במרכז להתערבות מוקדמת של בית איזי עד גיל 3 ומשתתף בקבוצת ההנהגה הצעירה מאז חטיבת הביניים.
+  - ציטוט: „he attended the Beit Issie Early Intervention Center until he was 3.“
+  - [JNS](https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/) · שורה 17 · confirmed
+- **c19** לפי הלשכה המרכזית לסטטיסטיקה, ב-2022 אחד מכל תשעה תושבים בישראל בקירוב מוכר כאדם עם מוגבלות הזקוק להתאמות נגישות.
+  - ציטוט: „one in nine Israeli residents (approximately) has been recognized by state institutions as a person with a disability“
+  - [JNS](https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/) · שורה 10 · confirmed
+- **c20** בני נוער מקבוצת ההנהגה הצעירה סיפרו שחסרות הוראות ברורות לבעלי לקות שמיעה או ראייה, שחסרים מקלטים נגישים ושאין סימון ברור של המקלטים הנגישים.
+  - ציטוט: „not having instructions available clearly for those with hearing or sight impairments; a lack of bomb shelters with accessibility; and a lack of clear marking of designation“
+  - [JNS](https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/) · שורה 14 · confirmed
+- **c34** הקבוצה תכננה והפעילה קמפיין מודעות ציבורי על נגישות מקלטים, שרץ ברשתות החברתיות ובערוץ 12.
+  - ציטוט: „plan, create and implement a full public-awareness campaign that ran on social media and National Israel television on Channel 12.“
+  - [JNS](https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/) · שורה 16 · confirmed
+- **c39** קמפוס בית רז נקרא על שם רז פישר, ילד לשעבר בבית איזי שמת בגיל 4.
+  - ציטוט: „It is named after Raz Fisher, a former Beit Issie child who died when he was 4.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 15 · confirmed
+- **c40** תמר פישר, אמו של רז, אמרה שההורים הגיעו לפרויקט כי הרגישו אחריות לתת להורים חדשים מקום של תקווה.
+  - ציטוט: „We came to this project as parents because we felt we had a responsibility to give these new parents a place of hope.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 16 · confirmed
+- **c43** לפי מעריב, הקמפוס הוקם בשיתוף קרן בוקסמבאום, הג'וינט, משרד הרווחה ומשרד החינוך.
+  - ציטוט: „הקמפוס הוקם בשיתוף עם קרן בוקסמבאום, הג'וינט, משרד הרווחה ומשרד החינוך“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 12 · confirmed
+- **c38** לפי eJewishPhilanthropy, בספטמבר יקלוט הקמפוס החדש 80 ילדים, 40 עם מוגבלות ו-40 בלעדיה, מגיל לידה עד 3.
+  - ציטוט: „the campus will welcome 80 children — 40 with and 40 without disabilities — from infants to age 3“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 8 · confirmed
+- **c67** לפי קרן עזריאלי, בבית רז ילדים עם ובלי מוגבלות משחקים ולומדים יחד מגיל שישה חודשים.
+  - ציטוט: „Beit Raz sees children with and without disabilities playing and learning together, from the age of six months old.“
+  - [קרן עזריאלי, Beit Issie Shapiro: Changing Lives](https://azrielifoundation.org/?p=123758) · שורה 6 · confirmed
+- **c42** לפי לרנר, פיילוט שהושלם לאחרונה מצא ששילוב ילדים עם ובלי מוגבלות במעון משולב מניב תועלת גדולה בהרבה לכל הילדים, למשפחותיהם ולקהילה.
+  - ציטוט: „integrating children with and without disabilities in an inclusive daycare framework yields far greater benefits for all children, their families and the community.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 19 · confirmed
+- **c41** הקמפוס כולל גם את מרכז וואהל לטיפול ואת המרכז הלאומי החדש לבריאות הנפש והרגש לאנשים עם מוגבלויות ולמשפחותיהם.
+  - ציטוט: „The campus also includes the Wohl Therapy Center and Israel’s new National Center for Emotional and Mental Health for individuals with disabilities and their families.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 14 · confirmed
+- **c65** לפי קרן עזריאלי, בית איזי הקים את המרכז הלאומי הראשון בישראל לבריאות הנפש לאנשים עם מוגבלויות, עם טיפול, התערבות בטראומה והכשרת מתמחים בפסיכולוגיה קלינית.
+  - ציטוט: „Beit Issie has established Israel’s first National Mental Health Center for People with Disabilities“
+  - [קרן עזריאלי, Beit Issie Shapiro: Changing Lives](https://azrielifoundation.org/?p=123758) · שורה 7 · confirmed
+- **c75** לדברי לרנר, הארגון מקבל אישור ממשרד הבריאות להפוך למרכז התמחות בן ארבע שנים בפסיכולוגיה קלינית.
+  - ציטוט: „We’re receiving certification from the Ministry of Health to become a four-year residency center for clinical psychology.“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 45 · confirmed
+- **c71** לרנר שירת בחיל האוויר כנווט ומשמש מנכ"ל בית איזי שפירא מאז 2020.
+  - ציטוט: „לרנר שירת בתפקיד נווט בטייסת הפנטומים. הוא משמש מנכ"ל בית איזי שפירא מאז 2020“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 26 · confirmed
+- **c37** לדברי לרנר, הארגון עבד בתחילת המלחמה עם קהילה מקריית שמונה שפונתה, ובהם ילדים על הספקטרום.
+  - ציטוט: „we worked with a specific community from Kiryat Shmona, all of them with children on the spectrum who were all evacuated together“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 37 · confirmed
+- **c69** עם פרוץ המלחמה עם איראן פתח הארגון קו חם לאנשי מקצוע בתחום המוגבלות, והמטפלים נשארו בקשר אישי עם משפחות.
+  - ציטוט: „Beit Issie opened a hotline for disabilities professionals to offer them support and guidance“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 23 · confirmed
+- **c70** לדברי לרנר, ביום פרוץ המלחמה יצרו קשר עם כל אחת מהמשפחות והמטופלים כדי לוודא שהם בטוחים ולהתחיל לספק מענה.
+  - ציטוט: „ביום שפרצה המלחמה יצרנו קשר עם כל אחת מהמשפחות והמטופלים שלנו“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 14 · confirmed
+- **c18** לדברי עמיר לרנר, המצוקה הרגשית של ילדים ומבוגרים עם מוגבלות לא תמיד נראית לעין אך היא עמוקה מאוד.
+  - ציטוט: „המצוקה הרגשית של ילדים ומבוגרים עם מוגבלות לא תמיד נראית לעין, אבל היא עמוקה מאוד“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 8 · confirmed
+- **c53** לדברי לרנר, יותר מ-90,000 אנשי מקצוע עברו הכשרה בבית איזי לאורך השנים.
+  - ציטוט: „Over 90,000 professionals have passed through Beit Issie over the years, receiving training in fields that are relevant to rehabilitation“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 49 · confirmed
+- **c54** לדברי לרנר, 40% מתקציב הארגון מגיעים מפילנתרופיה, 30% מתמיכה ממשלתית ו-30% מהכנסה עצמית ממכירת שירותים.
+  - ציטוט: „40% comes from philanthropy, 30% from government support and the remaining 30% is self-generated through sales of services“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 22 · confirmed
+- **c74** לפי מעריב, מודל ההכנסות של הארגון כולל 30% הכנסות ממשלתיות ו-30% הכנסות עצמיות מטיפולים, הכשרות ומחקר.
+  - ציטוט: „מודל עסקי מגוון ויציב: 30% הכנסות ממשלתיות, 30% הכנסות עצמיות (כגון טיפולים, הכשרות ומחקר)“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 28 · confirmed
+- **c55** לפי כתבה משנת 2006, ההכנסה המדווחת של המרכז ב-2004 הייתה 6,622,500 דולר ממענקי ממשלה, תורמים והכשרות.
+  - ציטוט: „With a reported 2004 income of $6,622,500 from government subsidies, local and international donors, training and continuing education courses“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 77 · confirmed
+- **c60** לפי מעריב, הארגון נחשב למודל לחיקוי ונכלל בדוחות של אונסק"ו.
+  - ציטוט: „הארגון נחשב כיום למודל לחיקוי ונכלל בדוחות יוקרתיים של אונסק"ו“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 29 · confirmed
+- **c62** פארק חברים, שהוקם בעזרת ארגון Let All the Children Play, הוא המגרש המשחקים הנגיש והמשלב הראשון בישראל לילדים עם ובלי מוגבלות ומשמש מודל בעולם.
+  - ציטוט: „Friendship Park – Israel's first inclusive and accessible playground for children with and without disabilities, which serves as a model for similar projects worldwide“
+  - [Jerusalem Post, האו"ם פונה לישראל לייעוץ בנושא שילוב אנשים עם מוגבלות](https://m.jpost.com/business-and-innovation/un-turns-to-israel-for-advice-on-inclusion-of-disabled-449388) · שורה 11 · confirmed
+- **c63** נשיאת Down Syndrome International שיבחה את המוסד וביקשה שהארגון יפעל גם בהודו.
+  - ציטוט: „approached Maor to commend the institution on its work and expressed her interest that the organization come to her country, India“
+  - [Jerusalem Post, האו"ם פונה לישראל לייעוץ בנושא שילוב אנשים עם מוגבלות](https://m.jpost.com/business-and-innovation/un-turns-to-israel-for-advice-on-inclusion-of-disabled-449388) · שורה 20 · confirmed
+- **c61** לדברי לרנר, אוניברסיטת פלורידה הבינלאומית רכשה מהארגון את תוכנית "The Art of Living" לשילוב אנשים עם מוגבלות באוניברסיטה.
+  - ציטוט: „They’ve purchased a program from us called ‘The Art of Living.’ It supports the inclusion of people with disabilities within a university environment“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 51 · confirmed
+- **c66** לפי קרן עזריאלי, הארגון פועל כמוקד משאבים עולמי ומכשיר אנשי מקצוע באפריקה, אירופה וצפון ודרום אמריקה.
+  - ציטוט: „training professionals across Africa, Europe, and North and South America“
+  - [קרן עזריאלי, Beit Issie Shapiro: Changing Lives](https://azrielifoundation.org/?p=123758) · שורה 9 · confirmed
+- **c64** לפי פרסום הארגון, יש לו שיתופי פעולה עם 30 מדינות.
+  - ציטוט: „מעגלי השפעה בארץ ובעולם | שיתופי פעולה עם 30 מדינות“
+  - [בית איזי שפירא, פרסום של הארגון](https://www.beitissie.org.il/kb/digital/toilet-training/files/assets/basic-html/page-2.html) · שורה 7 · confirmed
+- **c59** הארגון השיק את פרס שלומות בסך 25,000 דולר להוקרת מצוינות בטיפול רגשי לאנשים עם מוגבלות.
+  - ציטוט: „a $25,000 award recognizing excellence in emotional therapy for people with disabilities“
+  - [Jewish Journal, יוני 2025](https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/) · שורה 57 · confirmed
+- **c49** לפי כתבה משנת 2006, הארגון משפיע על 16,000 אנשים מקומית, ארצית ובעולם.
+  - ציטוט: „She has guided its evolution into a pace-setting facility that impacts 16,000 people locally, nationally, and worldwide.“
+  - [Jerusalem Post, Enabling the disabled](https://www.jpost.com/features/enabling-the-disabled-14925) · שורה 40 · confirmed
+- **c51** לדברי וייס, הארגון משפיע על יותר מ-500,000 איש בעולם מדי שנה.
+  - ציטוט: „the organization affects over 500,000 people worldwide each year, Weiss said.“
+  - [eJewishPhilanthropy, יוני 2025](https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/) · שורה 12 · confirmed
+- **c52** לפי ועדת פרס ישראל (2020), בית איזי שפירא משפיע לטובה על חייהם של יותר ממחצית המיליון ישראלים מדי שנה.
+  - ציטוט: „in less than 40 years, Issie Shapiro has become a center that positively influences the lives of over half a million Israelis every year.“
+  - [Jerusalem Post, מייסד בית איזי שפירא יקבל את פרס ישראל על מפעל חיים](https://m.jpost.com/israel-news/beit-issie-shapiro-founder-to-get-israel-prize-for-lifetime-achievement-621503) · שורה 34 · confirmed
+- **c68** לפי מעריב, בית רז מאפשר שילוב חינוכי בגיל הרך לילדים עם וללא מוגבלות מגיל שנה עד 3.
+  - ציטוט: „ילדים עם וללא מוגבלות בגילֵי שנה עד 3 במודל חינוכי משולב“
+  - [מעריב, הארגון שנולד מחדש במלחמה מול איראן](https://www.maariv.co.il/economy/israel/article-1211432) · שורה 11 · confirmed
+- **c76** לפי אתר בית איזי שפירא, ב-1980 פתח הארגון מרכז קהילתי קטן לחינוך מיוחד ברעננה.
+  - ציטוט: „In 1980, Beit Issie Shapiro launched a groundbreaking initiative in Israel by opening a small, community-based“
+  - [Beit Issie Shapiro (official website)](https://beitissie.org.il/en/26604/) · שורה 2 · confirmed
+
+## מקורות (13)
+
+- **src1** כל זכות, עמוד בית איזי שפירא · official · https://www.kolzchut.org.il/he/בית_איזי_שפירא
+- **src2** eJewishPhilanthropy, יוני 2025 · press · https://ejewishphilanthropy.com/israeli-disability-nonprofit-beit-issie-shapiro-inaugurates-new-inclusive-campus/
+- **src3** Jerusalem Post, Enabling the disabled · press · https://www.jpost.com/features/enabling-the-disabled-14925
+- **src4** קרן עזריאלי, Beit Issie Shapiro: Changing Lives · organisation · https://azrielifoundation.org/?p=123758
+- **src5** Jerusalem Post, מייסד בית איזי שפירא יקבל את פרס ישראל על מפעל חיים · press · https://m.jpost.com/israel-news/beit-issie-shapiro-founder-to-get-israel-prize-for-lifetime-achievement-621503
+- **src6** Jerusalem Post, האו"ם פונה לישראל לייעוץ בנושא שילוב אנשים עם מוגבלות · press · https://m.jpost.com/business-and-innovation/un-turns-to-israel-for-advice-on-inclusion-of-disabled-449388
+- **src7** Jewish Journal, יוני 2025 · press · https://jewishjournal.com/community/382242/working-with-children-with-disabilities-during-wartime-in-israel/
+- **src8** מעריב, הארגון שנולד מחדש במלחמה מול איראן · press · https://www.maariv.co.il/economy/israel/article-1211432
+- **src9** בית איזי שפירא, פרסום של הארגון · organisation · https://www.beitissie.org.il/kb/digital/toilet-training/files/assets/basic-html/page-2.html
+- **src10** כל זכות, מרפאת השיניים · official · https://www.kolzchut.org.il/he/טיפולי_שיניים_לאנשים_עם_מוגבלויות_במרפאת_בית_איזי_שפירא
+- **src11** אתר בית איזי שפירא, בית הספר לחינוך מיוחד · organisation · https://beitissie.org.il/en/education/beit-issie-shapiro-special-education-school/
+- **src12** JNS · press · https://www.jns.org/wire/raanana-youth-ensuring-bomb-shelters-accessible-for-those-with-disabilities/
+- **src13** Beit Issie Shapiro (official website) · organisation · https://beitissie.org.il/en/26604/
+
+## תמונות (20)
+
+- **m1** שני גברים עומדים ושוחחים ליד בריכת הידרותרפיה מוגנת, עם מנוף הרמה בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.118_%287005809597%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m2** ילד, אישה וגבר מרחרח זר פרחים מתחת לשלט באנגלית: "Chosen as Israel's Most Effective Not-for-Profit".
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.022_%286859688722%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m3** אישה מבוגרת לוחצת יד לגבר בחוץ, ואישה נוספת עומדת לידם, בסמוך לשלט נגישות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.010_%286859687938%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m4** אישה וגבר הולכים במסדרון, ולצדם קיר משחק חושי צבעוני עם צינורות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.083_%287005807747%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m5** קבוצת אנשים עומדת ליד שולחן ארוך ואורזת מארזי מתנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.112_%287005809877%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m6** אישה מצביעה על שלט עם הכיתוב "בית איזי שפירא – לשינוי באיכות חייהם של אנשים עם מוגבלויות", וגבר עומד לידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.147_%286859692766%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m7** ילדים יושבים במעגל בכיתה, מבוגרת מחזיקה דף, וגבר יושב איתם על כיסא נמוך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.064_%287005808499%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m8** אישה וגבר עומדים ליד חלון זכוכית, ומאחוריו נראים אנשים בבריכה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.045_%287005806811%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m9** גבר בכיסא גלגלים ממונע משוחח עם גבר אחר, ומאחוריהם שלט של בית איזי שפירא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.124_%286859692582%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m10** גבר יושב ליד שני ילדים קטנים, שאחד מהם מחזיק את אוזניו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.062_%286859690444%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m11** גבר ואישה בחדר טיפולים עם מנורת רופא ובובת תרמיל צבעונית על הכיסא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.091_%286859689808%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m12** ילד מושיט יד אל גבר המחזיק זר פרחים, ואישה מחייכת עומדת ביניהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.018_%287005805881%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m13** ארבעה אנשים עומדים ושוחחים בחוץ ליד חניה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.006_%287005806417%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m19** נשיא המדינה ראובן ריבלין ואישה עומדים עם מסכות ליד שלטי בית איזי שפירא ברעננה, ינואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_tour_in_the_special_education_that_works_also_during_the_Corona_period%2C_January_2021_%28KBG_GPO7001_1%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m20** הנשיא ריבלין מבקר בחדר חושים מואר בבית איזי שפירא ברעננה; מטפלת מחזיקה פעוט, ינואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_tour_in_the_special_education_that_works_also_during_the_Corona_period%2C_January_2021_%28KBG_GPO7004_1%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m21** ילד מצביע ומדבר, ובידו טאבלט, ליד הנשיא ריבלין בכיתה בבית איזי שפירא, ינואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_tour_in_the_special_education_that_works_also_during_the_Corona_period%2C_January_2021_%28KBG_GPO7005%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m22** הנשיא ריבלין יושב בכיתה בין תלמידים בבית איזי שפירא, ינואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_tour_in_the_special_education_that_works_also_during_the_Corona_period%2C_January_2021_%28KBG_GPO7006%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m23** אישה וגבר משוחחים בגן משחקים צבעוני בבית איזי שפירא ברעננה, בביקור ב-20 במרץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Issie_Shapiro_No.081_%286859690790%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m25** ילד יושב בחדר סנוזלן עם עמודי בועות מוארים וסיבים אופטיים; חדר חושים כללי, לא בבית איזי שפירא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lieblingsplatz_eines_Kindes_im_Snoezelenraum.jpg · Wikimedia Commons · קרדיט: Dr. Krista Mertens · רישיון: CC BY-SA 4.0
+- **m26** חדר רב-חושי עם בריכת כדורים, עמוד בועות וסיבים אופטיים; דוגמה כללית לחדר כזה, לא בבית איזי שפירא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sala_Multisensorial.jpg · Wikimedia Commons · קרדיט: Diana Carolina Cepeda Villela · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m14** ראיון בערוץ 12 עם נעמי סטוצ'ינר, מייסדת בית איזי שפירא וכלת פרס ישראל, במסגרת שבוע המצוינות. · https://www.youtube.com/watch?v=8hqBimtd_KA · YouTube
+- **m15** סרט של הארגון על עצמו: נעמי סטוצ'ינר, המייסדת, מספרת כיצד התחיל בית איזי שפירא מחלומו של איזי שפירא. · https://www.youtube.com/watch?v=4xAXWccmkjw · Beit Issie Shapiro - בית איזי שפירא
+- **m16** סרט של AIPAC על עבודת בית איזי שפירא, מרכז מוביל לילדים ולמבוגרים עם מוגבלויות. · https://www.youtube.com/watch?v=bYwxqnhbHS8 · AIPAC
+- **m17** טקס פרס ישראל תש"פ (2020) לנעמי סטוצ'ינר, מייסדת בית איזי שפירא. · https://www.youtube.com/watch?v=E7bTY9TUcrc · YouTube
+- **m18** סרט של הארגון על עצמו: שחיית תינוקות בבית איזי שפירא ברעננה. · https://www.youtube.com/watch?v=AmwFu5Brltc · Beit Issie Shapiro - בית איזי שפירא
+
+## מחלוקות (2)
+
+- על כמה אנשים הארגון משפיע?
+  - כתבה משנת 2006: 16,000 אנשים, מקומית, ארצית ובעולם ‹c49›
+  - סשה וייס: יותר מ-500,000 איש בעולם מדי שנה ‹c51›
+  - ועדת פרס ישראל (2020): יותר ממחצית המיליון ישראלים מדי שנה ‹c52›
+- מאיזה גיל מתקבלים ילדים לבית רז?
+  - eJewishPhilanthropy: מגיל ינקות עד גיל 3. ‹c38›
+  - קרן עזריאלי: מגיל שישה חודשים ‹c67›
+  - מעריב: מגיל שנה עד 3 ‹c68›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה הוקם בית איזי שפירא? · https://beitissie.org.il/en/26604/
+- המקור לא נפתח בהורדה: https://beitissie.org.il/wp-content/uploads/2025/07/eJewishPhilanthropy-Israeli-disability
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/InnovativeIsrael/ScienceTech/Pages/Israeli-NGO-to-advise-UN-6
+- מחלוקת שנרשמה במחקר: המספר 30,000 איש בשנה מופיע רק בפרסום ישן של הארגון ללא תאריך. מקורות אחרים, ובהם ועדת פרס ישראל, מדברים על למעלה מ-500,000 איש בשנה, וסיקור אחר מזכיר 3,000 מטופלים בחודש ו-10,000 ילדים ומשפחות בשנה.
+- מחלוקת שנרשמה במחקר: שנת ההקמה: 1980 לפי פרסום הארגון, 1984 לפי כל זכות.
+- מחלוקת שנרשמה במחקר: לא אומת בחיפוש שפרס ישראל הוענק בשנת 2018. הכתבה של Jerusalem Post על המייסד טרם נבדקה לגבי השנה ופרטי הפרס.

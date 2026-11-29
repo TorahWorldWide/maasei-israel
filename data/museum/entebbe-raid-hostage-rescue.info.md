@@ -1,0 +1,396 @@
+# דף מידע: קומנדו ישראלי חילץ את בני הערובה של טיסת אייר פרנס החטופה בשדה התעופה באנטבה
+
+`entebbe-raid-hostage-rescue` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c36** לפי JNS, יוני נתניהו, בן 30, אחיו הבכור של ראש הממשלה בנימין נתניהו, פיקד על סיירת מטכ"ל והיה החייל הישראלי היחיד שנהרג במבצע.
+  - ציטוט: „was the commander of the Israel Defense Forces’ elite Sayeret Matkal (General Staff Reconnaissance) unit and the only Israeli soldier killed in the operation.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 14 · confirmed
+- **c76** לפי בלוג ב-Times of Israel, יחידת קומנדו מיוחדת בפיקודו של סא"ל יוני נתניהו בן ה-30, אחיו הבכור של בנימין נתניהו, נבחרה לתקוף את שדה התעופה.
+  - ציטוט: „A special commando unit led by 30-year-old Lt. Col. Yoni Netanyahu, older brother of future Prime Minister Benjamin Netanyahu, was selected to storm the airport.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 16 · confirmed
+- **c2** ב-27 ביוני 1976 חטפו מחבלים פלסטינים וגרמנים טיסה של אייר פרנס מתל אביב לפריז, ועל סיפונה 248 נוסעים, לפי JNS.
+  - ציטוט: „On June 27, 1976, Palestinian and German terrorists hijacked an Air France flight en route from Tel Aviv to Paris, carrying 248 passengers.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 8 · confirmed
+- **c3** החוטפים הפרידו בין הנוסעים הישראלים והיהודים לבין שאר בני הערובה.
+  - ציטוט: „The terrorists separated the Israeli and Jewish passengers from the other hostages.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 9 · confirmed
+- **c20** לפי JNS, ישראל הסכימה להיכנס למשא ומתן כדי לקנות זמן, ובמקביל הכינה את מבצע החילוץ.
+  - ציטוט: „Israel ultimately agreed to enter negotiations to buy time while simultaneously preparing the rescue mission“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 10 · confirmed
+- **c44** לפי גינס, בני הערובה ששרדו הוטסו לישראל דרך נאירובי שבקניה.
+  - ציטוט: „the surviving hostages were flown to Israel via Nairobi, Kenya.“
+  - [Guinness World Records, Shortest hostage rescue](https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue) · שורה 18 · confirmed
+- **c48** לפי My Jewish Learning, ב-3 ביולי 1976 פשט צה"ל על שדה התעופה באנטבה ושחרר את בני הערובה של טיסה 139 של אייר פרנס.
+  - ציטוט: „On July 3, 1976, the Israeli Defense Force swept into the airport in Entebbe, Uganda and freed the hostages of Air France Flight 139.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 11 · confirmed
+- **c49** לפי JNS, הפשיטה על שדה התעופה באנטבה הסתיימה בהצלחה בשעות המוקדמות של 4 ביולי 1976.
+  - ציטוט: „the successful raid on Entebbe Airport in the early hours of July 4, 1976.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 10 · confirmed
+- **c23** לפי Ynetnews, כ-200 לוחמים היו על המטוסים, בפיקודו של תת-אלוף דן שומרון, לימים רמטכ"ל.
+  - ציטוט: „Around 200 commandos were on board the planes, led by Brigadier General and the future IDF chief of staff Dan Shomron.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 65 · confirmed
+- **c1** משרד החוץ של ישראל ציין 50 שנה ל"מבצע אנטבה", שבו חולצו 102 בני ערובה מאוגנדה.
+  - ציטוט: „Israel’s Foreign Ministry on Saturday marked the 50th anniversary of “Operation Entebbe,” in which 102 hostages were rescued from Uganda.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 7 · confirmed
+- **c45** לפי ה-Washington Post, כפי שצוטט במועצת הביטחון ב-14 ביולי 1976, הנשיא פורד שיבח במהירות את ישראל על חילוץ 103 בני ערובה משדה תעופה באוגנדה.
+  - ציטוט: „especially after President Ford quickly commended Israel for rescuing 103 hostages held at a Ugandan airport.“
+  - [UN Security Council, 1943rd meeting record (S/PV.1943), July 1976](https://digitallibrary.un.org/record/86951/files/S_PV-1943-EN.pdf) · שורה 46 · confirmed
+- **c6** לפי Ynetnews, חוטפים פלסטינים וגרמנים שעלו בתחנת הביניים באתונה חטפו את המטוס, שהיו בו 206 נוסעים ואנשי צוות, והורו לטייס לטוס ללוב ומשם לאוגנדה.
+  - ציטוט: „Palestinian and German hijackers who boarded the stopover in Athens hijacked the plane, with 206 passengers and crew members, and directed the pilot to fly to Libya and then to Uganda.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 54 · confirmed
+- **c5** לפי My Jewish Learning, המטוס, שהיו בו 254 נוסעים, הוסט לבנגזי שבלוב לתדלוק ומשם לאנטבה שבאוגנדה.
+  - ציטוט: „They diverted the aircraft, which had 254 passengers, to Benghazi, Libya for refueling, and then flew to Entebbe, Uganda“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 15 · confirmed
+- **c4** שר החוץ של אוגנדה אמר במועצת הביטחון שהחוטפים היו חברי החזית העממית לשחרור פלסטין (PFLP).
+  - ציטוט: „the hijackers of the aircraft were members of the Popular Front for the Liberation of Palestine (PFLP)“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c7** שר החוץ של אוגנדה אמר במועצת הביטחון שב-28 ביוני נמסר לנשיא עמין שמטוס צרפתי חטוף עם 250 איש על סיפונו מקיף מעל אנטבה.
+  - ציטוט: „a hijacked French plane with 250 persons on board was circling over Entebbe“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c8** לדברי שר החוץ של אוגנדה, למטוס החטוף נותרו רק 15 דקות דלק והוא ביקש רשות לנחות.
+  - ציטוט: „having. only 15 minutes’ fuel left, and was seeking permission to land“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c71** נציג צרפת אמר שהרשויות הצרפתיות, כשנודע להן על החטיפה, הנחו שגרירויות, ובהן זו בקמפאלה, לפעול כדי שהמטוס יקבל רשות לנחות.
+  - ציטוט: „The French authorities, when informed of this hijacking, alerted some of their embassies, including that in Kampala, asking them to take steps for the plane to be given permission to land“
+  - [UN Security Council, 1940th meeting record (S/PV.1940), July 1976](https://digitallibrary.un.org/record/86948/files/S_PV-1940-EN.pdf) · שורה 47 · confirmed
+- **c9** לפי Ynetnews, עם הנחיתה באנטבה נלקח המטוס לטרמינל הישן, כקילומטר וחצי מהטרמינל הפעיל, ונותרו בו דלק לכ-20 דקות בלבד.
+  - ציטוט: „the plane was taken to the old terminal, about a kilometer and a half away from the active terminal, with only about 20 minutes of fuel left.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 58 · confirmed
+- **c10** לפי Ynetnews, נשיא אוגנדה עידי אמין הגיע לפגוש את החוטפים ואת בני הערובה.
+  - ציטוט: „Ugandan President Idi Amin arrived to meet the hijackers and the hostages.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 58 · confirmed
+- **c11** לפי Ynetnews, אמין אמר לחוטפים שהם ידידיו ואורחיו.
+  - ציטוט: „told the hijackers, "You are my friends and guests."“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 58 · confirmed
+- **c18** לפי My Jewish Learning, אמין מעולם לא הודה במעורבות בחטיפה, אך שימש מתווך בין החוטפים לממשלת ישראל.
+  - ציטוט: „Though Amin never admitted involvement in the hijacking, he functioned as an intermediary between the hijackers and the Israeli government.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 17 · confirmed
+- **c14** לפי Ynetnews, החוטף הגרמני שהופקד על ההפרדה קרא רשימה של 83 יהודים והורה לכל הישראלים לקחת את מטענם ולעבור לחדר הסמוך.
+  - ציטוט: „The German hijacker, who was responsible for the selection, read a list of 83 Jews in a heavy German accent and ordered all Israelis to take their luggage and move to the adjacent room.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 61 · confirmed
+- **c15** לפי Ynetnews, חלק מבני הערובה הלא-יהודים חזרו לפריז באותו יום.
+  - ציטוט: „Some of the non-Jewish hostages returned to Paris on the same day.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 61 · confirmed
+- **c16** שר החוץ של אוגנדה אמר שב-30 ביוני הסכימו החוטפים לשחרר 47 בני ערובה, ובהם קשישים, חולים וכמה ילדים.
+  - ציטוט: „the hijackers agreed to release 47 hostages including the old, the sick and some children.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c73** לפי בלוג ב-Times of Israel, הטייס הצרפתי מישל בקוס סירב לעזוב כשהמחבלים נתנו לו ולצוותו להיפרד אחרי ההפרדה של בני הערובה היהודים.
+  - ציטוט: „When the terrorists gave him and his crew the chance to leave after separating the Jewish hostages, Bacos refused.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 26 · confirmed
+- **c12** לפי Ynetnews, החוטפים הציבו אולטימטום לממשלות ישראל, צרפת ומערב גרמניה: אם 53 מחבלים לא ישוחררו עד 1 ביולי בשעה 14:00, יפגעו קשות בבני הערובה.
+  - ציטוט: „they issued an ultimatum to the governments of Israel, France and West Germany: if 53 terrorists were not released by July 1 at 2 pm“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 59 · confirmed
+- **c13** לפי Ynetnews, בין דרישות החוטפים הייתה שחרורו של קוזו אוקמוטו, מחבל יפני שהיה מעורב בטבח נמל התעופה לוד במאי 1972, שבו נהרגו 24 בני אדם.
+  - ציטוט: „Among their demands was the release of Kozo Okamoto, the Japanese terrorist involved in the Lod Airport massacre in May 1972, in which 24 people were killed.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 60 · confirmed
+- **c19** לפי My Jewish Learning, ראש הממשלה יצחק רבין ושר הביטחון שמעון פרס הובילו את הטיפול במשבר, ותכננו להיראות כמנהלים משא ומתן כדי לקנות זמן לחילוץ חשאי.
+  - ציטוט: „Their plan was to appear to negotiate with Amin and the PFLP in order to buy time to coordinate a covert rescue mission.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 19 · confirmed
+- **c17** לפי My Jewish Learning, החזית העממית האריכה את המועד האחרון ב-72 שעות מפני שחשבה שישראל מוכנה ברצינות למשא ומתן, וזה היה חיוני לתכנון החילוץ.
+  - ציטוט: „thinking that the Israelis were serious in their willingness to negotiate, the PFLP extended their deadline by 72 hours, which was crucial in planning the rescue mission.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 20 · confirmed
+- **c21** לפי My Jewish Learning, חלק מבני הערובה ששוחררו מסרו למוסד מידע על מקום הימצאם של בני הערובה היהודים ועל פריסת המחבלים.
+  - ציטוט: „Some of these freed hostages provided information to the Mossad about where the Jewish hostages were being held, and where the terrorists were placed.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 21 · confirmed
+- **c22** לפי Ynetnews, ב-3 ביולי 1976, עוד לפני אישור התוכנית בישיבת ממשלה, המריאו ארבעה מטוסי הרקולס משארם א-שייח'.
+  - ציטוט: „On July 3, 1976, even before the plan was officially approved in a government meeting, four Hercules planes took off from the Sharm El-Sheikh Airport.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 65 · confirmed
+- **c24** לפי My Jewish Learning, ארבעה מטוסי תובלה ישראליים ובואינג 707 יצאו משארם א-שייח' שבסיני בשעה 15:00.
+  - ציטוט: „four Israeli transport planes and a Boeing 707 set out at 3:00 in the afternoon from Sharm el-Sheikh, in the Sinai“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 24 · confirmed
+- **c25** לפי מוקי בצר, סגנו של יוני נתניהו, המטוס הראשון נשא 34 לוחמים במרצדס ובשני לנד רוברים מוסוות עם לוחיות רישוי אוגנדיות.
+  - ציטוט: „The first plane carried 34 fighters in Mercedes and two Land Rovers, disguised and with Ugandan license plates.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 66 · confirmed
+- **c53** לפי אוגנדה, בשעה 21:20 GMT נחתו בהפתעה באנטבה שלושה מטוסי תובלה ישראליים, בלי רשות ממשלת אוגנדה.
+  - ציטוט: „three Zionist Israeli transport planes landed by surprise and without any authority from the Ugandan Government at Entebbe International Airport“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c26** לפי בלוג ב-Times of Israel, כשחייל אוגנדי הגיב, נאלצו הלוחמים הישראלים להסיר את ההסוואה מוקדם מהמתוכנן.
+  - ציטוט: „But when a Ugandan guard reacted, the Israeli soldiers had no choice but to break cover early.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 18 · confirmed
+- **c30** לפי גינס, כוח תקיפה של 200 לוחמים פשט על הבניין שבו הוחזקו בני הערובה.
+  - ציטוט: „An assault group consisting of 200 troops stormed the building where the hostages were being held“
+  - [Guinness World Records, Shortest hostage rescue](https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue) · שורה 18 · confirmed
+- **c37** לפי My Jewish Learning, יוני נתניהו, המפקד הבכיר במבצע, נורה בחזהו בקרב על הבניין שבו הוחזקו בני הערובה.
+  - ציטוט: „Yoni, the leading commander in the operation, was shot in the chest in the gun battle to take over the building holding the hostages.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 30 · confirmed
+- **c33** לפי Ynetnews, שלושה אזרחים נהרגו במבצע: אידה בורוכוביץ' מאש המחבלים, פסקו כהן בחילופי האש, וז'אן-ז'אק מימוני שנורה בטעות בידי חיילי צה"ל.
+  - ציטוט: „three civilians were killed in the rescue operation - Ida Borochovitch, killed by terrorist fire; Pasco Cohen, who was killed in the shootout and Jean-Jacques Maimoni, who was accidentally shot by IDF soldiers.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 97 · confirmed
+- **c31** לפי גינס, בקרב נהרגו חיילים אוגנדים, שבעה חוטפים, שלושה בני ערובה ומפקד כוח התקיפה.
+  - ציטוט: „after a 35-minute battle in which a number of Ugandan soldiers, seven hijackers, three hostages and the leader of the assault force were killed“
+  - [Guinness World Records, Shortest hostage rescue](https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue) · שורה 18 · confirmed
+- **c34** לפי Ynetnews, חייל צה"ל סורין הרשקו נפצע קשה במבצע ונותר משותק.
+  - ציטוט: „IDF soldier Sorin Hershko was seriously injured in the operation and left paralyzed.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 97 · confirmed
+- **c77** לפי בלוג ב-Times of Israel, דורה בלוך, שנלקחה לבית חולים לפני הפשיטה, נרצחה בידי חיילים אוגנדים למחרת.
+  - ציטוט: „A fourth, Dora Bloch, who had been taken to a hospital before the raid, was murdered by Ugandan soldiers the next day.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 22 · confirmed
+- **c32** לפי My Jewish Learning, שלושה בני ערובה נהרגו באש צולבת, ונפגע רביעי, שהוחזק בבית חולים באוגנדה, נהרג מאוחר יותר בידי חיילים אוגנדים.
+  - ציטוט: „Three hostages were killed in the crossfire, and a fourth victim, being held at a Ugandan hospital, was later killed by Ugandan soldiers.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 26 · confirmed
+- **c43** לפי גינס, ב-4 ביולי 1976 ביצעו כוחות ישראליים את מבצע החילוץ הצבאי המלא הקצר ביותר של מאה בני ערובה, רובם ישראלים או יהודים, שהוחזקו בידי חוטפים פרו-פלסטינים באנטבה.
+  - ציטוט: „On 4 July 1976, Israeli forces executed the shortest full-scale military rescue of one hundred hostages, mostly Israelis or Jews, held by pro-Palestinian hijackers at Entebbe Airport, Uganda.“
+  - [Guinness World Records, Shortest hostage rescue](https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue) · שורה 18 · confirmed
+- **c42** לפי Ynetnews, מאות אנשים רקדו במעגלים במרכז הכיכר ונופפו בדגלי ישראל כשבני הערובה הגיעו לישראל.
+  - ציטוט: „Hundreds of people danced in circles at the center of the square, waving national flags.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 94 · confirmed
+- **c40** לפי Ynetnews, פרס אמר שהרגע הקשה ביותר היה קבלת הבשורה על מות אחד מטובי לוחמי ישראל.
+  - ציטוט: „The hardest moment was when we received the news of the death of one of Israel's finest“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 102 · confirmed
+- **c41** לפי Ynetnews, ראש הממשלה רבין אמר שכל ישראלי עוסק כעת בקרב, ושגם בנסיעה לחו"ל הוא למעשה חייל הלוחם בטרור.
+  - ציטוט: „Every Israeli is currently engaged in battle. Even when he travels abroad, he is essentially a soldier fighting against terror, perhaps without realizing it.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 95 · confirmed
+- **c39** לפי Ynetnews, יוני נתניהו נקבר בהר הרצל, ובין המלווים היו ראש הממשלה רבין ושר הביטחון פרס.
+  - ציטוט: „Yoni Netanyahu was laid to rest on Mount Herzl. Among the many mourners were Prime Minister Rabin and Defense Minister Shimon Peres.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 101 · confirmed
+- **c38** לפי JNS, המבצע נקרא במקור "מבצע ברק" ולימים "מבצע אנטבה" בתקשורת, ושמו שונה ל"מבצע יונתן" לכבוד נתניהו.
+  - ציטוט: „The daring mission, originally code-named “Operation Thunderbolt” and later dubbed “Operation Entebbe” by the media, was renamed “Operation Yonatan” in his honor.“
+  - [JNS, Israel marks 50 years since Entebbe rescue mission, 2026](https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission) · שורה 15 · confirmed
+- **c74** לפי בלוג ב-Times of Israel, צרפת העניקה לבקוס את לגיון הכבוד.
+  - ציטוט: „For this moral courage, France awarded him the Legion of Honour.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 28 · confirmed
+- **c56** לפי מכתב ארגון האחדות האפריקאית מ-6 ביולי 1976, כפי שצוטט ב-Daily Monitor, ועידת מנהיגי הארגון במאוריציוס החליטה לבקש כינוס דחוף של מועצת הביטחון בעקבות הפלישה לאוגנדה.
+  - ציטוט: „The Assembly of Heads of State and Government of the OAU in Mauritius received information concerning the invasion of Uganda by Israeli commandos and had decided to request the Security Council to meet urgently“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 12 · confirmed
+- **c55** סדר היום של מועצת הביטחון בנושא היה תלונתו של ראש ממשלת מאוריציוס, יו"ר ארגון האחדות האפריקאית, על "מעשה תוקפנות" של ישראל נגד אוגנדה.
+  - ציטוט: „Complaint by the Prime Minister of Mauritius, current Chairman of the Organization of African Unity, of the “act of aggression” by Israel against the Republic of Uganda“
+  - [UN Security Council, 1940th meeting record (S/PV.1940), July 1976](https://digitallibrary.un.org/record/86948/files/S_PV-1940-EN.pdf) · שורה 19 · confirmed
+- **c57** מועצת הביטחון קיימה את ישיבתה ה-1939 בניו יורק ביום שישי, 9 ביולי 1976.
+  - ציטוט: „Held in New York, on Friday, 9 July 1976, at 3.30 p.m.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 17 · confirmed
+- **c75** לפי My Jewish Learning, עמין ניסה להביא את מועצת הביטחון לגנות את המבצע בטענה שישראל פגעה בריבונות אוגנדה.
+  - ציטוט: „Idi Amin tried to get the UN Security Council to condemn the operation, claiming that Israel had intruded into Uganda’s sovereignty.“
+  - [My Jewish Learning, Operation Entebbe](https://www.myjewishlearning.com/article/operation-entebbe/) · שורה 29 · confirmed
+- **c50** שר החוץ של אוגנדה טען במועצת הביטחון שבהתקפה על הבניין הרגו הפולשים שבעה חוטפים, חלק מבני הערובה ומספר חיילים אוגנדים.
+  - ציטוט: „As a result of this attack on the building, the invaders killed seven hijackers and some hostages and a number of Ugandan soldiers, injuring many others as well.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c51** אוגנדה דרשה במועצת הביטחון פיצוי מלא מישראל על הנזק לחיים ולרכוש.
+  - ציטוט: „Uganda demands full compensation from Israel for the damage to life and property caused during its invasion.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c58** מזכ"ל האו"ם קורט ולדהיים אמר במועצה שחובתו לדבוק בעיקרון השלמות הטריטוריאלית והריבונות של כל מדינה.
+  - ציטוט: „I consider that it is my obligation to uphold the principle of the territorial integrity and sovereignty of every State.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 31 · confirmed
+- **c69** לפי Daily Monitor, טנזניה הציגה טיוטת החלטה בחסות בנין, לוב וטנזניה שדרשה מהמועצה לגנות את הפרת ריבונות אוגנדה בידי ישראל.
+  - ציטוט: „He went on to introduce a draft resolution sponsored by Benin, Libyan and Tanzania.“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 41 · confirmed
+- **c70** לפי Daily Monitor, בסיום הדיונים החליטו כל הצדדים שלא לדחוף להצבעה על אף אחת משתי טיוטות ההחלטה.
+  - ציטוט: „As the Council concluded its deliberations on the two draft resolutions all the parties decided not to push for a vote on the any of the resolutions.“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 48 · confirmed
+- **c27** לפי Ynetnews, כל המבצע על אדמת אוגנדה נמשך 51 דקות בלבד.
+  - ציטוט: „The entire operation on Ugandan soil was executed in just 51 minutes.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 83 · confirmed
+- **c28** לפי בלוג ב-Times of Israel, כל המבצע נמשך 58 דקות בלבד עד שהמטוס האחרון המריא.
+  - ציטוט: „By the time the last aircraft took off, the entire operation had lasted just 58 minutes.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 20 · confirmed
+- **c29** לפי גינס, כל הפשיטה נמשכה שעתיים בלבד מתחילתה ועד סופה.
+  - ציטוט: „the entire raid took only two hours from start to finish.“
+  - [Guinness World Records, Shortest hostage rescue](https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue) · שורה 18 · confirmed
+- **c46** לפי בלוג ב-Times of Israel, קומנדו ישראלי חילץ 103 בני ערובה מידי מחבלים פלסטינים וגרמנים באנטבה.
+  - ציטוט: „In just 58 minutes, Israeli commandos stormed Uganda’s Entebbe Airport and rescued 103 hostages from the hands of Palestinian and German terrorists.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 8 · confirmed
+- **c47** לפי ידיעות אחרונות מ-4 ביולי, כפי שצוטט ב-Ynetnews, צה"ל חילץ 106 נוסעים מהמטוס החטוף באוגנדה.
+  - ציטוט: „In a daring operation, the IDF rescued the 106 passengers from the hijacked plane in Uganda.“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · שורה 90 · confirmed
+- **c52** שר החוץ של אוגנדה טען שאין זה נכון, כפי שנטען בחוגים השלטוניים בישראל, שאוגנדה שיתפה פעולה עם החוטפים.
+  - ציטוט: „It is not therefore true to say, as has been alleged by the ruling circles in Israel, that Uganda collaborated with the hijackers.“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · שורה 32 · confirmed
+- **c54** לפי בלוג ב-Times of Israel, המטוס הוסט לאנטבה שבאוגנדה, שם קיבל הדיקטטור עידי אמין את המחבלים בברכה.
+  - ציטוט: „The flight was diverted to Entebbe, Uganda, where dictator Idi Amin welcomed the terrorists.“
+  - [Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight](https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/) · שורה 11 · confirmed
+- **c72** לפי הטייס הצרפתי מישל בקוס, כפי שצוטט במועצת הביטחון מה-New York Times, חיילים אוגנדים לא החליפו מעולם את החוטפים.
+  - ציטוט: „Commander Bacos said ‘Ugandan soldiers were never substituted for the hijackers’“
+  - [UN Security Council, 1940th meeting record (S/PV.1940), July 1976](https://digitallibrary.un.org/record/86948/files/S_PV-1940-EN.pdf) · שורה 36 · confirmed
+- **c59** לפי מכתב עמין למועצת הביטחון, כפי שצוטט ב-Daily Monitor, הפלישה הישראלית תוכננה היטב בשיתוף פעולה מלא של מדינות נוספות, ובהן קניה והמעצמות המערביות.
+  - ציטוט: „The Israel invasion had been well-planned with the full co-operation of some other countries, including Kenya and the Western powers.“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 21 · confirmed
+- **c60** נציג קניה באו"ם דחה את הטענות שלקניה הייתה ידיעה מוקדמת ושיתפה פעולה עם ישראל, לפי Daily Monitor.
+  - ציטוט: „The Israeli aggression came as a complete surprise to Kenya, contrary to some baseless accusations that Kenya had had prior knowledge of it and had collaborated with Israel.“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 29 · confirmed
+- **c61** נציג ישראל באו"ם, חיים הרצוג, אמר שישראל קיבלה אחריות מלאה ובלעדית על הפעולה ושאף ממשלה אחרת לא הייתה שותפה לתכנון או לביצוע, לפי Daily Monitor.
+  - ציטוט: „Israel accepted full and sole responsibility for the action and that no other government was at any stage party to the planning or the execution of the operation.“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 26 · confirmed
+- **c63** נציג גינאה טען במועצה שלמבצע היו מטרות מלבד שחרור בני הערובה.
+  - ציטוט: „We are convinced that this operation had aims other than the liberation of the hostages.“
+  - [UN Security Council, 1940th meeting record (S/PV.1940), July 1976](https://digitallibrary.un.org/record/86948/files/S_PV-1940-EN.pdf) · שורה 41 · confirmed
+- **c64** נציג צרפת אמר ב-14 ביולי 1976 שלכאורה התקפת הפתע של כוח חמוש על שדה תעופה זר, להשגת מטרה באלימות, הפרה את המשפט הבינלאומי.
+  - ציטוט: „the surprise attack by an armed force on a foreign airport for the purpose of achieving an objective by violence indeed constituted a violation of international law.“
+  - [UN Security Council, 1943rd meeting record (S/PV.1943), July 1976](https://digitallibrary.un.org/record/86951/files/S_PV-1943-EN.pdf) · שורה 50 · confirmed
+- **c65** נציג צרפת אמר שהתערבות ישראל נועדה לשחרר אזרחים ישראלים שהוחזקו יחד עם אזרחים צרפתים תחת סחטנות איומה.
+  - ציטוט: „The Israeli intervention had the purpose and the effect of freeing certain Israeli citizens who, together with French citizens, were being subjected to the most detestable kind of blackmail“
+  - [UN Security Council, 1943rd meeting record (S/PV.1943), July 1976](https://digitallibrary.un.org/record/86951/files/S_PV-1943-EN.pdf) · שורה 52 · confirmed
+- **c66** נציג צרפת אמר שאם הייתה הפרה של ריבונות אוגנדה, היא לא נועדה לפגוע בשלמותה הטריטוריאלית או בעצמאותה.
+  - ציטוט: „If there was a violation of the sovereignty of Uganda, it was not in order to infringe the territorial integrity or the independence of that country“
+  - [UN Security Council, 1943rd meeting record (S/PV.1943), July 1976](https://digitallibrary.un.org/record/86951/files/S_PV-1943-EN.pdf) · שורה 52 · confirmed
+- **c68** לפי Daily Monitor, ארה"ב אמרה במועצה שדרישות הזכות להגן על אזרחים התקיימו בבירור במקרה אנטבה.
+  - ציטוט: „The requirements of that right to protect nationals were clearly met in the Entebbe case“
+  - [Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off](https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868) · שורה 38 · confirmed
+- **c-aud-20261128-3** לפי JNS, המבצע נקרא במקור "מבצע כדור הרעם", ובתקשורת "מבצע אנטבה".
+  - ציטוט: „מבצע כדור הרעם ב-1976“
+  - [Walla News, military affairs article](https://www.walla.co.il/news/military/3669673) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה
+  - ציטוט: „three Zionist Israeli transport planes landed by surprise“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** Ynetnews: ארבעה מטוסי הרקולס
+  - ציטוט: „four Hercules planes took off from the Sharm El-Sheikh Airport“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** לפי Air & Space Forces Magazine, כוח הפריצה של יוני נתניהו, שפשט על הבניין שבו הוחזקו בני הערובה, מנה 29 לוחמים.
+  - ציטוט: „Yoni and his assault force of 29 would be on the first C-130.“
+  - [Air & Space Forces Magazine, Entebbe, December 2010](https://www.airandspaceforces.com/article/1210entebbe/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה
+  - ציטוט: „three Zionist Israeli transport planes landed by surprise“
+  - [UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976](https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Ynetnews: ארבעה מטוסי הרקולס
+  - ציטוט: „four Hercules planes took off from the Sharm El-Sheikh Airport“
+  - [Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world](https://www.ynetnews.com/magazine/article/r1leshms3) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** JNS, Israel marks 50 years since Entebbe rescue mission, 2026 · press · https://www.jns.org/news/israel-news/israel-marks-50-years-since-entebbe-rescue-mission
+- **src2** Times of Israel blogs, Sabine Sterk, Entebbe: When courage took flight · press · https://blogs.timesofisrael.com/entebbe-when-courage-took-flight/
+- **src3** Guinness World Records, Shortest hostage rescue · press · https://www.guinnessworldrecords.com/world-records/shortest-hostage-rescue
+- **src4** My Jewish Learning, Operation Entebbe · reference · https://www.myjewishlearning.com/article/operation-entebbe/
+- **src5** Ynetnews, Operation Thunderbolt: The Israeli hostage rescue mission that stunned the world · press · https://www.ynetnews.com/magazine/article/r1leshms3
+- **src6** UN Security Council, 1943rd meeting record (S/PV.1943), July 1976 · official · https://digitallibrary.un.org/record/86951/files/S_PV-1943-EN.pdf
+- **src7** UN Security Council, 1939th meeting record (S/PV.1939), 9.7.1976 · official · https://digitallibrary.un.org/record/86947/files/S_PV-1939-EN.pdf
+- **src8** UN Security Council, 1940th meeting record (S/PV.1940), July 1976 · official · https://digitallibrary.un.org/record/86948/files/S_PV-1940-EN.pdf
+- **src9** Daily Monitor (Uganda), How the world took sides in Uganda vs Israel face-off · press · https://monitor.co.ug/uganda/magazines/people-power/how-the-world-took-sides-in-uganda-vs-israel-face-off-1901868
+- **src9003** Walla News, military affairs article · press · https://www.walla.co.il/news/military/3669673
+- **src9004** Air & Space Forces Magazine, Entebbe, December 2010 · press · https://www.airandspaceforces.com/article/1210entebbe/
+
+## תמונות (32)
+
+- **m1** מרצדס כהה עם לוחית רישוי מוסווית בתוך תא המטען של מטוס הרקולס, ולצדה לוחמים וחבר צוות אוויר; לפי התיאור, אלה לוחמי סיירת מטכ"ל והרכב שבו הטעו את האוגנדים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt._IV.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** שלט זיכרון בטרמינל הישן של שדה התעופה באנטבה, עם דגלי אוגנדה וישראל וטקסט באנגלית על החילוץ ב-4 ביולי 1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Entebbe-international-airport-2009-004.jpg · Wikimedia Commons · קרדיט: LTC David Konop, United States Army Africa (SETAF), Public Affairs Officer · רישיון: Public domain
+- **m3** רבין ופרס על המסלול ליד מטוס, בין אנשים שבהם צעיר בחולצה מצוירת, בקבלת פני החטופים ששוחררו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_V.jpg · Wikimedia Commons · קרדיט: אורי הרצל צחיק / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m4** קהל צפוף של אנשים בחדר עם תקרת עץ ומיקרופון מורם, בקבלת הפנים לחטופים ששוחררו; לפי התיאור נראים בו גד יעקבי, פרס ורבין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XXII.jpg · Wikimedia Commons · קרדיט: Avi Simchoni / Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m5** שמעון פרס עומד ונואם מול מיקרופונים במסיבת עיתונאים אחרי המבצע, ולצדו שני קצינים; לפי התיאור הם דן שומרון ומוטה גור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XIX.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m6** פרס ורבין משוחחים עם אנשים לצד מטוס בקבלת פני החטופים ששוחררו מאנטבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_VII.jpg · Wikimedia Commons · קרדיט: אורי הרצל צחיק / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m7** פרס לוחץ יד לאישה שירדה מהמטוס, ורבין עומד לצדו, בקבלת פני החטופים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_X.jpg · Wikimedia Commons · קרדיט: אורי הרצל צחיק / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m8** מטוס הרקולס נוסע על המסלול; לפי התיאור זה מטוס שנחת בנתב"ג בתום המבצע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XVII.jpg · Wikimedia Commons · קרדיט: אורי הרצל צחיק / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m9** פרס ורבין משוחחים עם אדם במדי טייס לצד מטוס, בקבלת פני החטופים ששוחררו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XI.jpg · Wikimedia Commons · קרדיט: אורי הרצל צחיק / IDF Spokesperson's Unit · רישיון: CC BY-SA 3.0
+- **m10** פרס ורבין עומדים בחוץ בין קצינים ואנשים נוספים; לפי התיאור נמצאים שם גם פורן, גזית, פלד ובראון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XVIII.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m16** קבלת פנים בבית הנשיא ב-1986, במלאת עשר שנים למבצע: הרשקו, לוחם שנפצע, בכיסא גלגלים, והנשיא הרצוג צועד לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aura_Herzog_IDF_Archive_I.jpg · Wikimedia Commons · קרדיט: נועם ערמון - Bamahane photographer · רישיון: CC BY-SA 3.0
+- **m17** חיבוק בין אישה לגבר בקבלת הפנים לחטופי אנטבה עם נחיתתם בנתב"ג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Avi_Simchoni._IX.jpg · Wikimedia Commons · קרדיט: Avi Simchoni · רישיון: CC BY-SA 3.0
+- **m18** שלושה מטוסי הרקולס C-130 של חיל האוויר האמריקאי ליד הטרמינל הישן באנטבה, 1994.
+  - מקור: https://commons.wikimedia.org/wiki/File:Entebbe_Airport_DF-ST-02-03033.jpg · Wikimedia Commons · קרדיט: MSGT Rose Reynolds · רישיון: Public domain
+- **m19** מגדל הבקרה של הטרמינל הישן בשדה התעופה אנטבה, ובתחתיתו שלט בדגלי אוגנדה וישראל; צולם ב-2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Entebbe-international-airport-2009-002.jpg · Wikimedia Commons · קרדיט: LTC David Konop, United States Army Africa (SETAF), Public Affairs Officer · רישיון: Public domain
+- **m20** ראש מגדל הבקרה של הטרמינל הישן באנטבה, עם סימנים קטנים על הקיר; צולם ב-2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Entebbe-international-airport-2009-003.jpg · Wikimedia Commons · קרדיט: LTC David Konop, United States Army Africa (SETAF), Public Affairs Officer · רישיון: Public domain
+- **m21** בנימין נתניהו משוחח עם סורין הרשקו, אחד מלוחמי המבצע שנפצעו, בבית הנשיא בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Benjamin_Netanyahu_and_Sorin_Hershko.jpg · Wikimedia Commons · קרדיט: Yaakov Saar · רישיון: CC BY-SA 3.0
+- **m23** נוסע שחזר מאנטבה מנופף בידו ליד מטוס הרקולס, ואישה לצדו במבט מתוח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Hostages_Rescued_from_Entebbe_Airport.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: CC BY-SA 3.0
+- **m24** קצין משטרה מפנה דרך בקהל לחטופים החוזרים, ליד מטוס הרקולס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Officer_Clears_the_Way.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m25** ישראלים שרים ורוקדים בנמל התעופה בן גוריון בהמתנה לשובם של חטופי אנטבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Rejoicing_Israelis.jpg · Wikimedia Commons · קרדיט: Yaakov Saar · רישיון: CC BY-SA 3.0
+- **m26** מטוס הרקולס נוחת בנמל התעופה בן גוריון ועל סיפונו נוסעי אייר פראנס שחולצו, 4 ביולי 1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Rescue_Plane_Lands.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m27** נוסעים שחולצו מנופפים לקהל בצאתם מבטן מטוס ההרקולס בנמל התעופה בן גוריון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Rescued_Air_France_Passengers.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m28** אחד החטופים מתאחד עם בני משפחתו אחרי החזרה מאנטבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Reunion.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m29** לוח הנצחה למבצע אנטבה מתחת לגשר הנשרים בתל אביב, עם התאריך 4.7.1976.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Entebbe_memorial_in_Tel_Aviv.JPG · Wikimedia Commons · קרדיט: Avi1111 dr. avishai teicher · רישיון: CC BY-SA 3.0
+- **m30** יצחק רבין צועד בין האורחים בקבלת פנים בבית הנשיא למשתתפי המבצע, 1986.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XX.jpg · Wikimedia Commons · קרדיט: נועם ערמון - Bamahane photographer · רישיון: CC BY-SA 3.0
+- **m31** בנימין נתניהו רכון אל סורין הרשקו, אחד מפצועי המבצע, בקבלת הפנים בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Thunderbolt_XXI.jpg · Wikimedia Commons · קרדיט: נועם ערמון - Bamahane photographer · רישיון: CC BY-SA 3.0
+- **m32** בני משפחתה של דורה בלוך, שנהרגה באנטבה, בביקור ליד קברה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Dora_Bloch%27s_Family_Pays_Last_Respects.jpg · Wikimedia Commons · קרדיט: Nino Herman · רישיון: CC BY-SA 3.0
+- **m33** אילן הר טוב, בנה של דורה בלוך, אחת מבני הערובה שנרצחו באוגנדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Ilan_Har_Tuv.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: CC BY-SA 3.0
+- **m34** ראש הממשלה בנימין נתניהו ורעייתו שרה ליד קבר יוני נתניהו בהר הרצל, בטקס האזכרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_P.M._Netanyahu_at_Memorial_Service_for_Yoni.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m35** קברו של יוני נתניהו, ולצדו קברו של דוד אלעזר, בבית הקברות בהר הרצל.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Elazar_grave.JPG · Wikimedia Commons · קרדיט: Reuvenk · רישיון: Public domain
+- **m36** אתר הצילומים של הסרט "מבצע יונתן" בנמל התעופה בן גוריון: צוות צילום ומטוס הרקולס ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_On_the_Set_of_%27Mivtsa_Yonatan%27.jpg · Wikimedia Commons · קרדיט: https://www.flickr.com/people/69061470@N05 · רישיון: CC BY-SA 3.0
+- **m37** הפסל איתי זלאיט מעצב ראש של פסל לזכר יוני נתניהו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Itay_Zalait_sculpts_the_head_of_the_Jonathan_Netanyahu_statue.jpg · Wikimedia Commons · קרדיט: Itay Zalait - איתי זלאיט · רישיון: CC BY-SA 4.0
+- **m38** פסל יוני נתניהו ליד הטרמינל הישן בשדה התעופה באנטבה, בין שלטי זיכרון בעברית ובאנגלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_statue_of_Jonathan_Netanyahu_at_Entebbe_International_Airport_in_Uganda%3B_sculptor_Itay_Zalait_%288%29.jpg · Wikimedia Commons · קרדיט: Itay Zalait - איתי זלאיט · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m11** כתבה של כאן חדשות במלאת 45 שנה למבצע אנטבה, על חטיפת מטוס אייר פראנס ועל בני הערובה באוגנדה. · https://www.youtube.com/watch?v=_nq-AKfkMNI · כאן | חדשות - תאגיד השידור הישראלי
+- **m12** הווידאופדיה של החדשות על מבצע אנטבה: חטיפת מטוס אייר פרנס, המשא ומתן הכושל ושחרור החטופים. · https://www.youtube.com/watch?v=5BFe9weVqBA · החדשות
+- **m13** טקס המדינה לציון 50 שנה למבצע אנטבה בהשתתפות הנשיא הרצוג. · https://www.youtube.com/watch?v=Thv7_w4Z8Vo · חדשות NWS
+- **m14** ראיון עם שלמה עובדיה, הנווט המוביל במבצע אנטבה, מטייסות חיל האוויר. · https://www.youtube.com/watch?v=1HFgVqxVe8g · Yakov Horin
+- **m15** כאן חינוכית מספרת על יוני נתניהו, מפקד סיירת מטכ"ל שפיקד על כוח החילוץ באנטבה. · https://www.youtube.com/watch?v=iW0PVTlFjYg · כאן חינוכית
+
+## מחלוקות (10)
+
+- כמה נוסעים היו על המטוס החטוף?
+  - JNS: 248 נוסעים ‹c2›
+  - My Jewish Learning: 254 נוסעים ‹c5›
+  - Ynetnews: 206 נוסעים ואנשי צוות ‹c6›
+  - שר החוץ של אוגנדה: 250 איש ‹c7›
+- כמה דלק נותר במטוס כשנחת באנטבה?
+  - שר החוץ של אוגנדה: 15 דקות בלבד ‹c8›
+  - Ynetnews: כ-20 דקות ‹c9›
+- באיזה תאריך הייתה הפשיטה?
+  - My Jewish Learning: 3 ביולי 1976 ‹c48›
+  - JNS: היא הסתיימה בשעות המוקדמות של 4 ביולי 1976 ‹c49›
+  - גינס: 4 ביולי 1976 ‹c43›
+- כמה זמן נמשך המבצע?
+  - Ynetnews: המבצע על אדמת אוגנדה נמשך 51 דקות ‹c27›
+  - בלוג ב-Times of Israel: 58 דקות, עד שהמטוס האחרון המריא ‹c28›
+  - גינס: הפשיטה כולה נמשכה שעתיים ‹c29›
+- כמה בני ערובה חולצו?
+  - משרד החוץ של ישראל: 102 ‹c1›
+  - גינס: מאה ‹c43›
+  - ה-Washington Post, כפי שצוטט במועצת הביטחון: 103 ‹c45›
+  - בלוג ב-Times of Israel: 103 ‹c46›
+  - ידיעות אחרונות מ-4 ביולי, כפי שצוטט ב-Ynetnews: 106 נוסעים ‹c47›
+- האם אוגנדה שיתפה פעולה עם החוטפים?
+  - שר החוץ של אוגנדה: לא נכון שאוגנדה שיתפה פעולה עם החוטפים, כפי שנטען בחוגים השלטוניים בישראל ‹c52›
+  - בלוג ב-Times of Israel: הדיקטטור עידי אמין קיבל את המחבלים בברכה ‹c54›
+  - הטייס מישל בקוס, כפי שצוטט במועצה מה-New York Times: חיילים אוגנדים לא החליפו מעולם את החוטפים ‹c72›
+- האם מדינות נוספות סייעו לישראל?
+  - מכתב עמין, כפי שצוטט ב-Daily Monitor: הפלישה תוכננה בשיתוף פעולה מלא של מדינות נוספות, ובהן קניה והמעצמות המערביות ‹c59›
+  - נציג קניה, לפי Daily Monitor: לקניה לא הייתה ידיעה מוקדמת והיא לא שיתפה פעולה עם ישראל ‹c60›
+  - נציג ישראל חיים הרצוג, לפי Daily Monitor: ישראל קיבלה אחריות מלאה ובלעדית, ואף ממשלה אחרת לא הייתה שותפה ‹c61›
+- תוקפנות או חילוץ מוצדק?
+  - נציג גינאה: למבצע היו מטרות מלבד שחרור בני הערובה ‹c63›
+  - נציג צרפת: לכאורה, התקפת פתע של כוח חמוש על שדה תעופה זר הפרה את המשפט הבינלאומי ‹c64›
+  - נציג צרפת: ההתערבות נועדה לשחרר אזרחים ישראלים שהוחזקו עם אזרחים צרפתים תחת סחטנות איומה, ואם הייתה הפרה של ריבונות אוגנדה, היא לא נועדה לפגוע בשלמותה או בעצמאותה ‹c65, c66›
+  - ארה"ב, לפי Daily Monitor: דרישות הזכות להגן על אזרחים התקיימו בבירור באנטבה ‹c68›
+- כמה מטוסי תובלה ישראליים נחתו באנטבה?
+  - שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה ‹c-aud-20261128-5›
+  - Ynetnews: ארבעה מטוסי הרקולס ‹c-aud-20261128-6›
+- כמה מטוסי תובלה ישראליים נחתו באנטבה?
+  - שר החוץ של אוגנדה במועצת הביטחון: שלושה מטוסי תובלה ‹c-aud-20261128-2›
+  - Ynetnews: ארבעה מטוסי הרקולס ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- הדף לא יודע אם וכיצד אושרה התוכנית בישיבת הממשלה אחרי שהמטוסים המריאו
+- הדף לא יודע מה עלה בגורל דרישת הפיצוי של אוגנדה
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.nli.org.il/en/discover/history/events-israeli-history/operation-entebbe
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/event/Entebbe-raid
+- מחלוקת שנרשמה במחקר: Number of hostages: sources give 102 rescued, but the total held varies (103 to 106) depending on who is counted (the crew, and the hostages released before the raid).
+- מחלוקת שנרשמה במחקר: Date: 3 July (takeoff) or 4 July (landing and raid), depending on the time zone and on what is counted.
+- מחלוקת שנרשמה במחקר: Casualties: some say Israel's only casualty was Yonatan Netanyahu, others add three hostages who were killed. Dora Bloch was taken to a hospital in Kampala before the raid and murdered afterwards, so she is not counted among those rescued.
+- מחלוקת שנרשמה במחקר: Legality: Uganda and the OAU called the raid an act of aggression against its sovereignty. The US and France took a different line and defended it in whole or in part.

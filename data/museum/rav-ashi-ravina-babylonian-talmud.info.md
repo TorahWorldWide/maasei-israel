@@ -1,0 +1,275 @@
+# דף מידע: רב אשי ורבינא אספו את תורת חכמי בבל וערכו את התלמוד הבבלי
+
+`rav-ashi-ravina-babylonian-talmud` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (62)
+
+- **c1** לפי האנציקלופדיה היהודית, רב אשי היה אמורא בבלי מפורסם (352–427), שחידש את ישיבת סורא והיה העורך הראשון של התלמוד הבבלי.
+  - ציטוט: „A celebrated Babylonian amora; born 352; died 427; reestablished the academy at Sura, and was the first editor of the Babylonian Talmud.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 6 · confirmed
+- **c33** לפי חב"ד, רב אשי, מנהיג העם היהודי, היה בעל שלוש תכונות: כוח מדיני מהשלטונות הבבליים, הכרה כגדול תורה וכן עושר.
+  - ציטוט: „Rav Ashi, the leader of the Jewish people, had the three qualities necessary for this endeavor: supreme political power granted him by the Babylonian authorities,“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 9 · confirmed
+- **c13** לפי האנציקלופדיה היהודית, רב אשי הפך את סורא למרכז הרוחני של יהודי בבל.
+  - ציטוט: „Ashi not only elevated Sura till it became the intellectual center of the Babylonian Jews, but contributed to its material grandeur also.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 10 · confirmed
+- **c30** לפי חב"ד, רב אשי שזר את תורתם של יותר מ-500 חכמים.
+  - ציטוט: „He wove the teachings of more than 500 scholars into an intricate tapestry“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 26 · confirmed
+- **c11** לפי האנציקלופדיה היהודית, המפעל שהחל רב אשי נמשך שני דורות והושלם בידי רבינא, ראש ישיבת סורא, שמת ב-499.
+  - ציטוט: „The work begun by Ashi was continued by the two succeeding generations, and completed by Rabina, another president of the college in Sura, who died in 499.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 9 · confirmed
+- **c36** לפי חב"ד, העם היהודי קיבל אז את התלמוד הבבלי כסמכות ההלכתית הסופית.
+  - ציטוט: „At that point, the Jewish people accepted that the Babylonian Talmud, composed of the Mishnah and the Gemara, was the final halachic authority.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 10 · confirmed
+- **c39** לפי מאמר באתר חב"ד בעברית, העריכה הגדולה והמסכמת של התלמוד הבבלי נעשתה בידי רב אשי ורבינא.
+  - ציטוט: „העריכה הגדולה והמסכמת נעשתה על ידי רב אשי ורבינא, שהיו“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 9 · confirmed
+- **c50** לפי מאמר חב"ד, עריכת התלמוד נעשתה בישיבת סורא, מתא מחסיא, בידי רבינא ורב אשי.
+  - ציטוט: „עריכת התלמוד נעשתה בישיבת סורא – מתא מחסיא – על ידי רבינא ורב אשי.“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 48 · confirmed
+- **c17** לפי חב"ד, התלמוד כולל 2,711 דפים (5,422 עמודים), רובם בטקסט צפוף וסתום.
+  - ציטוט: „It consists of 2,711 folios, or 5,422 pages, mostly written in dense, cryptic text.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 3 · confirmed
+- **c22** לפי חב"ד, הישיבה התלמודית הגדולה הראשונה בבבל נוסדה בידי רב.
+  - ציטוט: „The first major Talmudic seminary in Babylon was founded by Rav.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 11 · confirmed
+- **c25** לפי חב"ד, רב הונא ורב חסדא לא הגיעו להסכמה ורב חסדא עזב את הישיבה, מכה גדולה למעמד סורא.
+  - ציטוט: „They could not come to an agreement, and Rav Chisda ended up leaving the academy.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 17 · confirmed
+- **c3** לפי האנציקלופדיה היהודית, ישיבת סורא הייתה סגורה מאז מות חסדא (309), אך תחת רב אשי חזרה לכל חשיבותה הקודמת.
+  - ציטוט: „It had been closed since Ḥisda's death (309), but under Ashi it regained all its old importance.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 7 · confirmed
+- **c23** לפי חב"ד, שנתיים אחרי מות שמואל נהרדעא נחרבה בידי כנופיית שודדים ולא שוקמה.
+  - ציטוט: „two years after the passing of Shmuel, the city of Neherda’a was destroyed by a band of brigands, never to be restored.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 13 · confirmed
+- **c24** לפי חב"ד, החלה התפצלות: חכמים גדולים הקימו ישיבות משלהם במקום להתכנס במקום מרכזי אחד.
+  - ציטוט: „It seems that a process of fragmentation had begun to occur, whereby great scholars established academies of their own, rather than congregating in one centralized location.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 14 · confirmed
+- **c31** לפי חב"ד, באמצע המאה הרביעית רדיפות נוצריות בארץ ישראל גרמו לשאר החכמים להגר לבבל.
+  - ציטוט: „By the middle of the Fourth Century, Christian persecution in Eretz Israel caused the remainder of the sages to immigrate to Babylonia.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 7 · confirmed
+- **c32** לפי חב"ד, החומר התלמודי לא נכתב בתחילה, והמשימה לסדרו נותרה למסדרי התלמוד, רב אשי ורבינא השני.
+  - ציטוט: „This task was left for the codifiers of the Talmud, Rav Ashi and Ravina II.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 7 · confirmed
+- **c40** לפי רש"י, כפי שמצוטט במאמר חב"ד, עד ימי רב אשי ורבינא לא הייתה גמרא על הסדר, אלא כל אחד אמר את טעמו כששאלה נשאלה בבית המדרש.
+  - ציטוט: „עד ימיהם [של רב אשי ורבינא] לא הייתה גמרא על הסדר, אלא כשהייתה שאלה נשאלת בטעם המשנה בבית המדרש“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 10 · confirmed
+- **c2** לפי האנציקלופדיה היהודית, שמאי אבי רב אשי היה אדם עשיר ולמדן, תלמיד הישיבה בנרש ליד סורא, שבראשה עמד פפא תלמיד רבא.
+  - ציטוט: „Simai, Ashi's father, was a rich and learned man, a student of the college at Naresh, near Sura, which was directed by Papa, Raba's disciple.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 6 · confirmed
+- **c21** לפי חב"ד, עזר לרב אשי שהיה עשיר ושחי חיים ארוכים, ואולי תכונתו הבולטת הייתה היכולת לאחד את גדולי המוחות.
+  - ציטוט: „It certainly helped that Rav Ashi was wealthy and that he lived a long life, but perhaps his most notable quality was his ability to unite“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 9 · confirmed
+- **c14** לפי האנציקלופדיה היהודית, רב אשי בנה מחדש את ישיבת רב ואת בית הכנסת שלידה, בלי לחסוך בהוצאות ובפיקוח אישי.
+  - ציטוט: „He rebuilt Rab's academy and the synagogue connected with it; sparing no expense, and personally superintending their reconstruction (Shab. 11a).“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 10 · confirmed
+- **c26** לפי חב"ד, במשך מאתיים שנה אף ישיבה לא הגיעה לגבהי סורא בימי רב, עד רב אשי, שישיבתו הייתה במתא מחסיא, פרבר של סורא.
+  - ציטוט: „For two centuries, no single seminary reached the heights of Sura under Rav. Until Rav Ashi. His academy was in Mata Mechasiya, a suburb of Sura.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 20 · confirmed
+- **c27** לפי חב"ד, רב אשי טרח במשך עשרות שנים להתיידד עם חכמי כל הישיבות בבבל.
+  - ציטוט: „Rav Ashi had made a point—over several decades—of befriending the scholars in all the academies dotted around Babylon.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 21 · confirmed
+- **c28** לפי חב"ד, פעמיים בשנה, במשך חודש שלם, התכנסו במתא מחסיא רבבות חכמים ללמוד.
+  - ציטוט: „Twice a year the sleepy suburb of Mata Mechasiya would transform for an entire month as tens of thousands of scholars descended on the place to study and share.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 22 · confirmed
+- **c29** לפי חב"ד, התלמוד מצהיר שמימי רבי עד רב אשי לא היה זמן שבו כל חכמי התורה נאספו במקום אחד.
+  - ציטוט: „Since the days of Rebbi (Rabbi Judah the Prince, editor of the Mishnah) until Ravi Ashi, there was never a comparable time when all the Torah sages were convened in one place.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 25 · confirmed
+- **c4** לפי האנציקלופדיה היהודית, רב אשי עשה את איסוף ההסברים למשנה, לאחר בחינה ביקורתית, תחת השם "גמרא", לעבודת חייו.
+  - ציטוט: „Ashi made it the labor of his life to collect after critical scrutiny, under the name of“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 7 · confirmed
+- **c41** לפי רש"י, רב אשי ורבינא סידרו את שמועות האמוראים שלפניהם וקבעו אותן לפי סדר המסכתות ליד המשנה המתאימה.
+  - ציטוט: „ורב אשי ורבינא סידרו שמועות אמוראין שלפניהן, וקבעו על סדר המסכתות, כל אחד ואחד אצל המשנה הראויה והשנויה לה“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 10 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, רב אשי השלים את המלאכה יחד עם תלמידיו והחכמים שהתכנסו בסורא לכלה.
+  - ציטוט: „Conjointly with his disciples and the scholars who gathered in Sura for the“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 8 · confirmed
+- **c9** לפי האנציקלופדיה היהודית, מה שכנראה היסטורי בתיאור המסורתי הוא שרב אשי עיבד את החיבור פעמיים.
+  - ציטוט: „Probably all that is historical in this statement is that Ashi actually revised the work twice“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 9 · confirmed
+- **c34** לפי חב"ד, רב אשי עסק קרוב ל-60 שנה עם חכמים נוספים בעריכת הגמרא, בטיוטה ראשונה ובהעתק סופי.
+  - ציטוט: „he spent close to 60 years in conjunction with other sages editing the voluminous material known as the Gemara, making a first draft and then a final copy.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 9 · confirmed
+- **c6** לפי האנציקלופדיה היהודית, יחסו הטוב של המלך יזדגרד הראשון וההכרה בסמכותו מצד הישיבות בנהרדעא ובפומבדיתא סייעו מאוד למפעל.
+  - ציטוט: „The kindly attitude of King Yezdegerd I., as well as the devoted and respectful recognition of his authority by the academies of Nehardea and Pumbedita, greatly favored the undertaking.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 8 · confirmed
+- **c47** לפי מאמר חב"ד, מצב היהודים באימפריה הסאסאנית היה נוח בדרך כלל.
+  - ציטוט: „מצבם של היהודים באימפריה הסאסאנית היה נוח בדרך כלל“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 10 · confirmed
+- **c35** לפי חב"ד, רב אשי נפטר ב-426, ורבינא השני, שמת ב-500, המשיך בעריכה הסופית.
+  - ציטוט: „After Rav Ashi passed away in 426 CE, Ravina II, who died in 500 CE, continued the final editing and halachic writing.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 10 · confirmed
+- **c38** לפי חב"ד, התלמוד עבר דרך ארוכה: מסידור בעל פה בידי אביי ורבא, לכתיבה עיקרית בידי רב אשי ולהלכות סופיות בידי רבינא השני.
+  - ציטוט: „It had been a long journey, from oral arrangement by Abaye and Rava, to major writing by Rav Ashi, final halachos by Ravina II“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 13 · confirmed
+- **c15** לפי האנציקלופדיה היהודית, בנו של רב אשי, טביומי, הועמד בתפקידו של אביו רק ב-455, עשרים ושמונה שנים אחרי מות אביו.
+  - ציטוט: „but it was not until 455, twenty-eight years after his father's death, that he was invested with the position“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 11 · confirmed
+- **c44** לפי הרמב"ם, אחרי בית דינו של רב אשי, שחיבר את הגמרא ונגמרה בימי בנו, ישראל התפזרו בארצות רבות.
+  - ציטוט: „ואחר בית-דין של רב אשי שחיבר הגמרא וגמרו בימי בנו, נתפזרו ישראל בכל הארצות פיזור יתר“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 28 · confirmed
+- **c16** לפי חב"ד, היו שני תלמודים, ירושלמי ובבלי, והם חיבורים שונים מאוד.
+  - ציטוט: „There were actually two Talmuds: Jerusalem and Babylonian. They are quite different works.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 1 · confirmed
+- **c42** לפי הרמב"ם, כשהשלים רב אשי לחבר את התלמוד, גודל החיבור ותועלתו העצומה הם עדות נאמנה עליו.
+  - ציטוט: „כשהשלים רב אשי לחבר חבור התלמוד כמו שהוא לפנינו, הייתה הפלגת חיבורו“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 12 · confirmed
+- **c54** לפי רבי יצחק אייזיק הלוי, כפי שמצוטט במאמר חב"ד, התלמוד כולו כפי שהוא לפנינו הוא לפי סידורו של רב אשי וסיעתו.
+  - ציטוט: „התלמוד כולו כפי שהוא לפנינו הוא כפי סידורו של רב אשי וסיעתו בימיו“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 33 · confirmed
+- **c45** לפי מאמר חב"ד, התלמוד התקבל כמקור המוסמך והיחיד של כלל ההלכה.
+  - ציטוט: „התלמוד התקבל כמקור המוסמך והיחיד של כלל ההלכה.“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 15 · confirmed
+- **c18** לפי חב"ד, אי אפשר לדמיין את היהדות כפי שאנו מכירים אותה בלי התלמוד.
+  - ציטוט: „Judaism as we know it today would be unimaginable without the Talmud.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 4 · confirmed
+- **c12** לפי האנציקלופדיה היהודית, האמירה שרב אשי ורבינא הם סוף הוראה מתייחסת בבירור לעבודתם בעריכת התלמוד הבבלי.
+  - ציטוט: „an evident reference to the work of these two in editing the Babylonian Talmud“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 9 · confirmed
+- **c53** לפי מאמר חב"ד, רב אשי ורבינא הם חותמי התלמוד במובן שאחריהם לא הייתה לחכמי ההלכה סמכות להכניס דינים חדשים.
+  - ציטוט: „זאת אומרת, רב אשי ורבינא הם חותמי התלמוד במובן זה שאחריהם שוב לא הייתה נתונה סמכות בידי חכמי ההלכה“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 60 · confirmed
+- **c43** לפי הרמב"ם, רבינא ורב אשי וחבריהם היו סוף גדולי חכמי ישראל המעתיקים תורה שבעל פה.
+  - ציטוט: „נמצא רבינא ורב אשי וחבריהם סוף גדולי חכמי ישראל המעתיקים תורה שבעל-פה“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 26 · confirmed
+- **c46** לפי הכסף משנה (רבי יוסף קארו), כמו שבחתימת המשנה, אפשר שמיום חתימת התלמוד התקבל שדורות אחרונים לא יחלקו על הראשונים.
+  - ציטוט: „ואפשר לאמור שמיום חתימת המשנה קיימו וקיבלו שדורות האחרונים לא יחלקו על הראשונים“
+  - [he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה](https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm) · שורה 57 · confirmed
+- **c55** לפי ריצ'רד קלמין (1986), שאלת עריכת התלמוד, השלבים האחרונים בעיצוב המסמך, היא בעיה שכל לומד תלמוד חייב להתמודד איתה.
+  - ציטוט: „The problem of the redaction of the Talmud, the final stages of the process by which the document before us assumed its present shape, is one which every student of the Talmud must eventually face.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 32 · confirmed
+- **c10** לפי האנציקלופדיה היהודית, אין בתלמוד עצמו אמירה שמאפשרת להכריע אם העריכה נכתבה בימי רב אשי.
+  - ציטוט: „Even the question as to whether this editorial work was written down, and thus, whether the putting of the Babylonian Talmud into writing took place under Ashi or not“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 9 · confirmed
+- **c58** לפי קלמין, בעבודתו המוקדמת קיבל אלבק את הדעה המסורתית על תפקידו הייחודי של רב אשי בעריכה הסופית.
+  - ציטוט: „However, in Albeck's earlier work, he accepts the traditional view of Rav Ashi's unique role in the final editing of the Talmud.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 38 · confirmed
+- **c56** לפי קלמין, הליבני מציין שהתקופה בין מות רב אשי ב-427 למות רבינא המאוחר ב-501 היא כשליש מתקופת האמוראים.
+  - ציטוט: „in 427 and the death of the later Ravina in 501 represents approximately one-third of the total duration of the amoraic period“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 48 · confirmed
+- **c57** לפי קלמין, הליבני טוען שהחומר שאפשר לתארך בוודאות לתקופה שאחרי רב אשי הוא פחות מ-5 אחוז מתרומת האמוראים לתלמוד.
+  - ציטוט: „claims that the material which can be dated with certainty to this period adds up to less than 5 percent of the total amoraic contribution to the Talmud.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 48 · confirmed
+- **c37** לפי חב"ד, תוספות הסבוראים לתלמוד הבבלי מהוות פחות מ-2% מהטקסט.
+  - ציטוט: „In all, the Rabanan Savoroi’s total additions to the Babylonian Talmud comprise less than 2% of the text.“
+  - [Chabad.org, What Is the Babylonian Talmud?](https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm) · שורה 12 · confirmed
+- **c48** לפי מאמר חב"ד, בסוף תקופת האמוראים, בסוף שלטון יזדגרד השני, התחוללה הרעה משמעותית ליהודים.
+  - ציטוט: „אולם בסוף ימי האמוראים התחוללה הרעה משמעותית ליהודים - בסוף שלטונו של יזדגרד השני.“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 12 · confirmed
+- **c49** לפי מאמר חב"ד, המלך פירוז הראשון גזר להרוג שלושה מראשי הקהילה היהודית, ובהם ראש הגולה.
+  - ציטוט: „הלה, בין היתר, גזר על הוצאתם להורג של שלושה מראשי הקהילה היהודית - ראש הגולה“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 13 · confirmed
+- **c60** לפי קלמין, נראה שהחכמים סבלו מרדיפה כלשהי מצד הפרסים בתקופה שאחרי רב אשי.
+  - ציטוט: „It does appear that the rabbis suffered some sort of persecution at the hands of the Persians during this period.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 60 · confirmed
+- **c61** לפי קלמין, כל המקורות היהודיים על הרדיפות נכתבו מאות שנים אחרי האירועים.
+  - ציטוט: „However, it should be noted that all of the relevant Jewish sources were composed several hundred years after the events they describe.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 60 · confirmed
+- **c62** לפי קלמין, מקורות גאוניים קובעים שהרדיפות לא החלו עד שנת 455.
+  - ציטוט: „according to which the persecutions did not begin until 455 C.E.“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 60 · confirmed
+- **c51** לפי מאמר חב"ד, רבינא האחרון נפטר בשנת 474, ואחריו חלה ירידה בישיבת סורא.
+  - ציטוט: „אולם אחרי פטירתו של רבינא האחרון בשנת ד'רל"ד (474)“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 48 · confirmed
+- **c7** לפי האנציקלופדיה היהודית, כהונתו של רב אשי בראשות ישיבת סורא נמשכה כנראה חמישים ושתיים שנה.
+  - ציטוט: „A particularly important element in Ashi's success was the length of his tenure of office as head of the Sura Academy, which must have lasted fifty-two years,“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 8 · confirmed
+- **c8** לפי האנציקלופדיה היהודית, המסורת הגזימה, כנראה לשם עיגול, ל-60 שנות כהונה.
+  - ציטוט: „but which tradition, probably for the sake of round numbers, has exaggerated into sixty.“
+  - [Jewish Encyclopedia, ערך Ashi](https://www.jewishencyclopedia.com/articles/1945-ashi) · שורה 8 · confirmed
+- **c20** לפי חב"ד, עריכת התלמוד נמשכה כמה דורות אחרי רב אשי, אך הוא יצר את הגוף העיקרי.
+  - ציטוט: „The process of editing the Talmud continued for several generations after Rav Ashi, but he created the main body.“
+  - [Chabad.org, Who Compiled the Babylonian Talmud](https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm) · שורה 8 · confirmed
+- **c52** לפי מאמר חב"ד, התלמוד המשיך להיערך ולהשתכלל עד סוף ימי הסבוראים.
+  - ציטוט: „למעשה, התלמוד עדיין היה בתהליך של עריכה ושל שיכלול וזאת עד סוף ימי הסבוראים.“
+  - [he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד](https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm) · שורה 22 · confirmed
+- **c59** לפי פלדבלום, כפי שמצוטט אצל קלמין, הדעה הרבנית הרווחת היא שהתלמוד נערך עריכה אחידה שהושלמה עד סוף המאה החמישית.
+  - ציטוט: „The prevalent Rabbinic view … assumes a uniform redaction of the Talmud completed by the close of the fifth century“
+  - [Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf) · שורה 42 · confirmed
+- **c-aud-20261128-1** לפי האנציקלופדיה יודאיקה, בשנת 351 נקם המפקד הרומי אורסיקינוס ביהודי טבריה, ציפורי ולוד, וזו הייתה תחילת סופו של הלימוד התורני המאורגן בארץ ישראל.
+  - ציטוט: „the Roman commander Ursicinus wreaked vengeance on the Jews of Tiberias, Sepphoris, and Lydda“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Talmud, Jerusalem](https://www.jewishvirtuallibrary.org/talmud-jerusalem) · audit 2026-11-28 · confirmed
+
+## מקורות (7)
+
+- **src1** Jewish Encyclopedia, ערך Ashi · reference · https://www.jewishencyclopedia.com/articles/1945-ashi
+- **src2** Chabad.org, What Is the Babylonian Talmud? · organisation · https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm
+- **src3** Chabad.org, Who Compiled the Babylonian Talmud · organisation · https://www.chabad.org/library/article_cdo/aid/5522526/jewish/Who-Compiled-the-Babylonian-Talmud.htm
+- **src4** he.chabad.org, מאמר על רב אשי ורבינא סוף הוראה · organisation · https://he.chabad.org/library/article_cdo/aid/3035463/jewish/-.htm
+- **src5** he.chabad.org, מאמר על תקופת האמוראים וחתימת התלמוד · organisation · https://he.chabad.org/library/article_cdo/aid/3041080/jewish/-.htm
+- **src6** Richard Kalmin, 'The Post-Rav Ashi Amoraim', AJS Review (Cambridge University Press) · reference · https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CEDB649A59D040CB7172FE43074687CB/S0364009400001689a.pdf/the-post-rav-ashiamoraim-transition-or-continuity-a-study-of-the-role-of-the-final-generations-of-amoraim-in-the-redaction-of-the-talmud.pdf
+- **src9001** Jewish Virtual Library (Encyclopaedia Judaica), Talmud, Jerusalem · reference · https://www.jewishvirtuallibrary.org/talmud-jerusalem
+
+## תמונות (13)
+
+- **m1** כתב יד של התלמוד הבבלי שהועתק בצרפת ב־1342 בידי שלמה בן שמשון, מוצג בבית התפוצות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Babylonian_Talmud%2C_1342.jpg · Wikimedia Commons · קרדיט: Sodabottle · רישיון: CC BY-SA 3.0
+- **m2** העמוד הראשון של מסכת קידושין בכתב יד מינכן 95 של התלמוד הבבלי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bavli_Kiddushin_Munich_95.jpg · Wikimedia Commons · קרדיט: שלמה בן שמשון · רישיון: Public domain
+- **m3** דף ב ע"א של מסכת ברכות בדפוס, עם גמרא במרכז ומפרשים סביבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Berakhot2a.jpg · Wikimedia Commons · קרדיט: Widow and Brothers Romm, Vilna · רישיון: Public domain
+- **m4** עמוד השער של מסכת בבא מציעא בתלמוד הבבלי, מהדורת וילנא, 1897.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasVol19Cover.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m5** עמוד שער של מסכת ראש השנה בתלמוד הבבלי, מהדורת וילנא, עם מסגרת של עמודים ואריות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Babylonischer_Talmud_-_Titelblatt_der_Wilnaer_Ausgabe_%281880_-_1886%29.jpg · Wikimedia Commons · קרדיט: sf2000 · רישיון: Public domain
+- **m6** דף מודפס מהתלמוד הבבלי בדפוס וילנא, עם תרשימים גאומטריים בשוליים.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasIllustration2.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m7** ספר פתוח של התלמוד הבבלי בדפוס וילנא, עם תרשימים בשולי העמודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasOpenBook2.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m8** עמוד שער של מסכת ראש השנה בתלמוד הבבלי, מהדורת וילנא, 1897.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasVol7Cover.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m9** דף מודפס מהתלמוד הבבלי בדפוס וילנא, ובו הטקסט במרכז והפירושים סביבו.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasPage.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m10** עמוד שער דהוי מכרך של התלמוד הבבלי, ובו הכיתוב ברוסית על היתר הצנזורה בקייב ב־1895.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasCensored.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m11** דף מודפס של מסכת ראש השנה בתלמוד הבבלי, מהדורת וילנא.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasPage2.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m12** עמוד שער של מסכת עירובין בתלמוד הבבלי, מהדורת וילנא, 1897.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasVol4Cover.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+- **m13** דף מודפס של מסכת פסחים בתלמוד הבבלי, מהדורת וילנא.
+  - מקור: https://commons.wikimedia.org/wiki/File:VilniusShasPage3.jpg · Wikimedia Commons · קרדיט: Edited by Widow Romm and Brothers of Vilna, 1897; Photo made by user:Makshes · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m14** שיעור על הקדמת הרמב"ם למשנה, בנושא עריכת התלמוד ומטרותיו. · https://www.youtube.com/watch?v=HGkEU8c20jc · עיתים לתורה
+- **m15** שיעור של הרב זוהר מיכאלי על המימרה "רב אשי ורבינא סוף הוראה" ועל דברי רש"י עליה. · https://www.youtube.com/watch?v=U2D_8xbxwSY · ישיבת רועה ישראל - יצהר
+- **m16** שיעור של הרב יוחאי כהן על משמעות "רב אשי ורבינא סוף הוראה" ועל חתימת התלמוד לפי הכסף משנה. · https://www.youtube.com/watch?v=Ss3BSbUS5fQ · רבי יוחאי כהן | דרך האמת בתורה
+- **m17** הרצאה של ד"ר יגאל בן־נון על השאלה אם התלמוד נוצר בכתב או בעל פה ואיך נערך. · https://www.youtube.com/watch?v=FUkD3BR5qA4 · Alex Tseitlin
+- **m18** הרצאה קצרה של הנרי אברמסון על הרקע להיווצרות התלמוד הבבלי. · https://www.youtube.com/watch?v=9Cmxtg7Riik · Henry Abramson
+
+## מחלוקות (4)
+
+- כמה שנים כיהן רב אשי ועסק בעריכה?
+  - לפי האנציקלופדיה היהודית, כהונתו בראשות ישיבת סורא נמשכה כנראה חמישים ושתיים שנה ‹c7›
+  - לפי האנציקלופדיה היהודית, המסורת הגזימה, כנראה לשם עיגול, ל-60 שנות כהונה ‹c8›
+  - לפי חב"ד, רב אשי עסק קרוב ל-60 שנה בעריכת הגמרא ‹c34›
+- באיזו שנה נפטר רב אשי?
+  - לפי האנציקלופדיה היהודית, בשנת 427 ‹c1›
+  - לפי חב"ד, בשנת 426 ‹c35›
+  - לפי קלמין, בדברי הליבני, בשנת 427 ‹c56›
+- באיזו שנה נפטר רבינא המאוחר?
+  - לפי האנציקלופדיה היהודית, בשנת 499 ‹c11›
+  - לפי חב"ד, בשנת 500 ‹c35›
+  - לפי מאמר חב"ד, בשנת 474 ‹c51›
+  - לפי קלמין, בדברי הליבני, בשנת 501 ‹c56›
+- האם העריכה הושלמה בימי רב אשי או נמשכה אחריו?
+  - לפי חב"ד, העריכה נמשכה כמה דורות אחרי רב אשי, אך הוא יצר את הגוף העיקרי ‹c20›
+  - לפי מאמר חב"ד, התלמוד המשיך להיערך ולהשתכלל עד סוף ימי הסבוראים ‹c52›
+  - לפי פלדבלום, כפי שמצוטט אצל קלמין, הדעה הרבנית הרווחת היא שהתלמוד נערך עריכה אחידה שהושלמה עד סוף המאה החמישית ‹c59›
+
+## מה לא נמצא
+
+- אין בתלמוד עצמו אמירה שמכריעה אם העריכה נכתבה בימי רב אשי
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 0 official/court/press/book sources
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Ashi
+- מחלוקת שנרשמה במחקר: המסורת (אגרת רב שרירא גאון, רש"י) רואה ברב אשי ורבינא את עורכי התלמוד, והמחקר המודרני חולק על היקף עריכתם. לפי אחת הדעות עיקר העריכה נעשה בדורות מאוחרים יותר, בידי הסבוראים.
+- מחלוקת שנרשמה במחקר: יש מחלוקת אם 'רבינא' הוא רבינא הראשון, בן דורו של רב אשי, או רבינא השני (האחרון), שנפטר בשנת 499 לערך.
+- מחלוקת שנרשמה במחקר: לפי Britannica יש ויכוח אם רב אשי עצמו ערך את הגמרא או אחרים. לפי Jewish Encyclopedia אי אפשר להכריע מן התלמוד אם הכתיבה נעשתה בימיו.
+- מחלוקת שנרשמה במחקר: הכותרת מדברת על 'ישיבת מתא מחסיא'. במקורות שמצאתי בחיפוש רב אשי קשור לסורא, ורבינא לא נקשר בהם בבירור למתא מחסיא.

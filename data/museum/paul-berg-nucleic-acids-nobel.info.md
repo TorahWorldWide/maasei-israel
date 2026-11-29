@@ -1,0 +1,322 @@
+# דף מידע: פול ברג חיבר DNA משני אורגניזמים, הוביל את כנס אסילומר וזכה בפרס נובל לכימיה
+
+`paul-berg-nucleic-acids-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c14** ברג סיים תואר ראשון בביוכימיה בפנסילבניה סטייט ב-1948 וקיבל דוקטורט בביוכימיה מקייס ווסטרן ריזרב ב-1952.
+  - ציטוט: „After earning his undergraduate degree in biochemistry from Pennsylvania State University in 1948, he received a PhD in biochemistry from Case Western Reserve University in Ohio in 1952“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 6 · confirmed
+- **c3** לפי JTA, ברג בן ה-54 מאוניברסיטת סטנפורד קיבל מחצית מהפרס, שסכומו 215 אלף דולר.
+  - ציטוט: „Paul Berg, 54, of Stanford University, was awarded half the $215.000 prize“
+  - [JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980](https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry) · שורה 3 · confirmed
+- **c4** ברג נולד ב-30 ביוני 1926 בברוקלין, ניו יורק, בן להורים יהודים מהגרים מרוסיה.
+  - ציטוט: „Berg was born June 30, 1926, in Brooklyn, New York, the son of Jewish Russian immigrants.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 9 · confirmed
+- **c1** פרס נובל לכימיה לשנת 1980 הוענק לברג על מחקריו היסודיים בביוכימיה של חומצות גרעין, תוך התייחסות מיוחדת ל-DNA רקומביננטי.
+  - ציטוט: „for his fundamental studies of the biochemistry of nucleic acids, with particular regard to recombinant-DNA“
+  - [Nobel Foundation, Paul Berg – Facts](https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/) · שורה 6 · confirmed
+- **c22** לפי הקרן, ברג יצר בכך את מולקולת ה-DNA הראשונה המורכבת מחלקים מאורגניזמים שונים.
+  - ציטוט: „Berg thereby created the first DNA molecule made of parts from different organisms.“
+  - [Nobel Foundation, Paul Berg – Facts](https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/) · שורה 11 · confirmed
+- **c16** זמן קצר אחרי שחיבר DNA משני אורגניזמים, ברג התמודד עם חששות ציבוריים מיצירת מגפות חדשות.
+  - ציטוט: „Soon after he first combined DNA from two different organisms, Berg faced public fears that inserting the genes of one organism into the DNA of another would lead to the creation of new plagues“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 5 · confirmed
+- **c35** לפי סטנפורד, ברג הוביל קריאה למורטוריום וולונטרי מונע על מחקר הנדסה גנטית.
+  - ציטוט: „Berg led the call for a pre-emptive, voluntary moratorium on genetic engineering research“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 6 · confirmed
+- **c36** כנס אסילומר בנושא DNA רקומביננטי, שאורגן על ידי ברג, מקסין סינגר וריצ'רד רובלין, התקיים בפברואר 1975.
+  - ציטוט: „The Asilomar Conference on Recombinant DNA Molecules, organized by Berg, Maxine Singer, and Richard Roblin, met in February 1975.“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 5 · confirmed
+- **c44** ביום האחרון של הכנס הסכימו המשתתפים שהמחקר יימשך, אך תחת הגבלות מחמירות.
+  - ציטוט: „Participants agreed on the final day of the conference that research should continue, but under stringent restrictions.“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 14 · confirmed
+- **c30** לפי הקרן, שיטתו של ברג פתחה את הדרך ליצירת חיידקים המייצרים חומרים לתרופות.
+  - ציטוט: „opened the way to creating bacteria that produce substances used in medicines“
+  - [Nobel Foundation, Paul Berg – Facts](https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/) · שורה 11 · confirmed
+- **c21** לפי הקרן, ב-1972 הצליח ברג להחדיר DNA של חיידק ל-DNA של הנגיף.
+  - ציטוט: „Paul Berg succeeded in inserting DNA from a bacterium into the virus“
+  - [Nobel Foundation, Paul Berg – Facts](https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/) · שורה 11 · confirmed
+- **c23** לפי מכון ההיסטוריה של המדע, ניסוי שחבור הגנים פורץ הדרך של ברג נערך ב-1971.
+  - ציטוט: „In 1971 Berg’s landmark gene-splicing experiment opened the door to the invention of recombinant DNA technology.“
+  - [Science History Institute, Paul Berg](https://www.sciencehistory.org/education/scientific-biographies/paul-berg/) · שורה 2 · confirmed
+- **c62** הנשיא רונלד רייגן העניק לברג ב-1983 את המדליה הלאומית למדע.
+  - ציטוט: „Then-President Ronald Reagan presented Berg with the National Medal of Science in 1983.“
+  - [The Scientist, 2023](https://www.the-scientist.com/godfather-of-genetic-engineering-paul-berg-dies-at-96-71036) · שורה 13 · confirmed
+- **c7** ברג סיפר ל-JTA שגדל בשכונת סי גייט בברוקלין, שם נערכה לו בר מצווה.
+  - ציטוט: „Berg said that he grew up in the Sea Gate section of Brooklyn where he was Bar Mirzvahed“
+  - [JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980](https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry) · שורה 8 · confirmed
+- **c10** ברג סיפר שמורה בתיכון, סופי וולף, הקימה תוכנית חוגי מדע אחרי הלימודים שעוררה בו את האהבה למדע.
+  - ציטוט: „Her love of young people and interest in science led her to start an after school program of science clubs.“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 1 · confirmed
+- **c11** ברג סיפר שחש צורך לתרום למאמץ המלחמתי והתגייס לצי כדי להיות טייס.
+  - ציטוט: „I felt it necessary to be part of the war effort and I enlisted in the Navy to be a flyer“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 2 · confirmed
+- **c12** ברג סיפר שהיה בין הראשונים שהדגימו במבחנה שקופניות של חומצה פולית וויטמין B12 משתתפים בתהליכי חילוף חומרים של פחמן אחד.
+  - ציטוט: „I was among the first to demonstrate, in vitro, that folic acid and vitamin B12 cofactors participated in these processes.“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 4 · confirmed
+- **c13** ברג סיפר שבקופנהגן גילה עם וולפגנג יוקליק אנזים חדש שיצר נוקלאוזיד טריפוספטים להרכבת חומצות גרעין.
+  - ציטוט: „In Copenhagen, Wolfgang Joklik and I discovered a new enzyme that created the nucleoside triphospates for nucleic acid assembly“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 5 · confirmed
+- **c15** ברג סיפר שעבר לסטנפורד כדי לסייע לקורנברג להקים את המחלקה החדשה לביוכימיה.
+  - ציטוט: „to help Kornberg set up the new department of biochemistry“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 6 · confirmed
+- **c75** ברג סייע להקים את המחלקה החדשה לביוכימיה בסטנפורד יחד עם ארתור קורנברג, שזכה אף הוא בנובל.
+  - ציטוט: „He helped create the new biochemistry department along with another future Nobel laureate, Arthur Kornberg“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 11 · confirmed
+- **c66** ברג כיהן כראש המחלקה לביוכימיה בסטנפורד בין 1969 ל-1974.
+  - ציטוט: „Berg served as chair of the Department of Biochemistry from 1969 to 1974.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 21 · confirmed
+- **c28** ברג סיפר שהגה את הרעיון להשתמש ב-SV40 להחדרת גנים חדשים לתאי יונקים.
+  - ציטוט: „Soon after I returned to Stanford, I conceived of using SV40 as a means for introducing new genes into mammalian cells“
+  - [Nobel Foundation, Paul Berg – Biographical](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html) · שורה 6 · confirmed
+- **c27** לפי מכון ההיסטוריה של המדע, הלולאות של ה-DNA נחתכו במקום אחד באמצעות האנזים EcoRI.
+  - ציטוט: „the loops were each cut in one place by an enzyme, EcoRI“
+  - [Science History Institute, Paul Berg](https://www.sciencehistory.org/education/scientific-biographies/paul-berg/) · שורה 10 · confirmed
+- **c29** לפי The Scientist, צוותו של ברג החדיר קטע DNA של E. coli לגנום של SV40 והפיק גן פעיל.
+  - ציטוט: „His team successfully inserted a DNA segment from Escherichia coli into the genome of simian virus 40 and produced a functional gene.“
+  - [The Scientist, 2023](https://www.the-scientist.com/godfather-of-genetic-engineering-paul-berg-dies-at-96-71036) · שורה 8 · confirmed
+- **c5** לפי Chemistry World, ברג נולד בארה"ב להורים יהודים שהיגרו מרוסיה, והיה הראשון שהחדיר DNA מאורגניזם אחד לאחר.
+  - ציטוט: „Born in the US to Jewish immigrants from Russia, Berg was the first to introduce DNA from one organism into another.“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 4 · confirmed
+- **c17** לפי ספריית הרפואה הלאומית, חששות הציבור הוזנו על ידי תרחישי מדע בדיוני.
+  - ציטוט: „Public fears were fed by science fiction scenarios“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 2 · confirmed
+- **c18** ברג כתב שהיו השערות שחיידקים תמימים בדרך כלל ישתנו לגורמי מחלה בבני אדם.
+  - ציטוט: „there were speculations that normally innocuous microbes could be changed into human pathogens“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 14 · confirmed
+- **c19** עוד לפני פרסום מאמרו מ-1972, עמיתו רוברט פולק חשש שעובדי מעבדה יהיו בסיכון אם רקומביננטים עם גנים של גידולים יגיעו לתרביות.
+  - ציטוט: „Pollack worried that lab workers might be at risk if recombinants containing tumor genes“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 3 · confirmed
+- **c20** ברג כתב שמדענים חששו שחיידקים הנושאים DNA של SV40 יברחו ויגרמו סרטן, ולכן דחו את הניסויים.
+  - ציטוט: „Several scientists feared that bacteria carrying SV40 DNA might escape and cause cancer in people infected“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 6 · confirmed
+- **c31** ברג כתב שמי שהשמיע את האזהרה על הניסויים החדשים לא היו פוליטיקאים או עיתונאים אלא מדענים.
+  - ציטוט: „The people who sounded the alarm about this new line of experimentation were not politicians, religious groups or journalists, as one might expect: they were scientists.“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 3 · confirmed
+- **c34** ברג כתב שבאמצע 1974 הוביל ועדה שהעבירה את החששות לנשיא האקדמיה הלאומית למדעים של ארה"ב.
+  - ציטוט: „Earlier, in mid-1974, I had led a committee that communicated those concerns to the president of the US National Academy of Sciences“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 7 · confirmed
+- **c32** המכתב המכונה "מכתב ברג" התפרסם ב-Science ב-26 ביולי 1974.
+  - ציטוט: „The letter appeared in Science on July 26, 1974“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 4 · confirmed
+- **c33** לפי ספריית הרפואה הלאומית, המורטוריום הוולונטרי, הראשון בתולדות המדע, נשמר על ידי כולם.
+  - ציטוט: „the voluntary moratorium--the first in the history of science--was universally observed“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 4 · confirmed
+- **c37** הכנס נערך במרכז הכנסים אסילומר בפסיפיק גרוב, קליפורניה.
+  - ציטוט: „held at the Asilomar Conference Center in Pacific Grove, California, in February 1975“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 3 · confirmed
+- **c38** לפי ספריית הרפואה הלאומית, בכנס השתתפו קבוצה בינלאומית של 150 מדענים וכן עורכי דין.
+  - ציטוט: „In addition to an international group of 150 scientists, the participants included lawyers“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 5 · confirmed
+- **c39** ברג כתב שבכנס השתתפו כ-140 מדענים, עורכי דין, עיתונאים ופקידי ממשל.
+  - ציטוט: „the approximately 140 participants included scientists, lawyers, journalists and government officials“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 10 · confirmed
+- **c43** ברג כתב שסדר היום של הכנס בן שלושת הימים חייב היה להתמקד בהערכת הסיכונים.
+  - ציטוט: „the agenda for the three-day meeting had to focus on an assessment of the risks“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 20 · confirmed
+- **c47** ברג כתב שהדיון התהפך כשהוצע להעריך סיכון לכל סוג ניסוי ולהחיל הנחיות בטיחות לפי רמת הסיכון.
+  - ציטוט: „What turned the debate around was the suggestion to assign a risk estimate to the different types of experiments envisaged“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 13 · confirmed
+- **c45** המלצות הכנס היו הבסיס להנחיות הרשמיות בארה"ב שפורסמו ביולי 1976.
+  - ציטוט: „The recommendations formed the basis of the official US guidelines on research involving recombinant DNA, issued in July 1976.“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 14 · confirmed
+- **c54** לפי בריטניקה, אחת התוצאות המעשיות הראשונות של הטכנולוגיה הייתה זן חיידקים המכיל את הגן להורמון האינסולין.
+  - ציטוט: „One of the earliest practical results of recombinant technology was the development of a strain of bacteria containing the gene for producing the mammalian hormone insulin.“
+  - [Encyclopaedia Britannica, Paul Berg](https://www.britannica.com/biography/Paul-Berg) · שורה 15 · confirmed
+- **c53** לפי פרופסור פי ג'יי אוץ, אינסולין לחולי סוכרת מגיע ממקור רקומביננטי, וזה התאפשר בזכות עבודתו של ברג.
+  - ציטוט: „If you write an order for insulin for a diabetic patient, that insulin is coming from a recombinant source“
+  - [Stanford Daily, 22.2.2023](https://stanforddaily.com/2023/02/22/paul-berg-stanford-professor-and-nobel-laureate-dies-at-96/) · שורה 12 · confirmed
+- **c52** לפי מגזין סטנפורד, תגליותיו של ברג סייעו להקים את תעשיית הביוטק והובילו לחיסונים נגד הפטיטיס ולאינסולין סינתטי.
+  - ציטוט: „discoveries helped launch the biotech industry and led to such advances as hepatitis vaccines and synthetic insulin“
+  - [Stanford Magazine, Recombinant DNA pioneer and Nobelist](https://stanfordmag.org/contents/recombinant-dna-pioneer-and-nobelist) · שורה 10 · confirmed
+- **c51** ברג כתב שהורמונים, חיסונים, תרופות וכלי אבחון משפרים את הפרקטיקה הרפואית.
+  - ציטוט: „Hormones, vaccines, therapeutic agents and diagnostic tools are enhancing medical practice.“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 17 · confirmed
+- **c50** ברג כתב שבלי כלי ה-DNA הרקומביננטי לא היה נקבע רצף גנום של האדם או של אורגניזם אחר.
+  - ציטוט: „Without the tools of recombinant DNA there would be no human or any other genome sequence.“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 7 · confirmed
+- **c74** פרופסור פול באביצקה מפן סטייט אמר שהעקרונות של חיתוך DNA באנזימי הגבלה וחיבורו בליגאז חוללו מהפכה בניסויים בביולוגיה מולקולרית.
+  - ציטוט: „The fundamental principles of cutting DNA with restriction enzymes and pasting them together with DNA ligase revolutionised the way everyone in the field of molecular biology conducts experiments“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 12 · confirmed
+- **c73** חתן נובל בריאן קובילקה אמר שהוא נהנה מהיכולת לתפעל DNA למטרות מעשיות.
+  - ציטוט: „I definitely benefited from being able to manipulate DNA for practical purposes“
+  - [Stanford Daily, 22.2.2023](https://stanforddaily.com/2023/02/22/paul-berg-stanford-professor-and-nobel-laureate-dies-at-96/) · שורה 10 · confirmed
+- **c49** ברג כתב שבמשך 33 שנה מאז אסילומר נערכו ניסויים רבים ב-DNA רקומביננטי ללא תקריות מדווחות.
+  - ציטוט: „In the 33 years since Asilomar, researchers around the world have carried out countless experiments with recombinant DNA without reported incident.“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 15 · confirmed
+- **c48** ברג כתב שלא תועד סיכון לבריאות הציבור מיישומי טכנולוגיית ה-DNA הרקומביננטי.
+  - ציטוט: „No documented hazard to public health has been attributable to the applications of recombinant DNA technology.“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 14 · confirmed
+- **c2** המחצית השנייה של פרס הנובל לכימיה 1980 ניתנה במשותף לוולטר גילברט ולפרדריק סנגר.
+  - ציטוט: „the other half jointly to Walter Gilbert and Frederick Sanger“
+  - [Nobel Foundation, The Nobel Prize in Chemistry 1980](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/index.html) · שורה 13 · confirmed
+- **c6** JTA תיאר את ברג ואת גילברט כשני מדענים יהודים אמריקאים שאבותיהם הגיעו לארה"ב מאוקראינה.
+  - ציטוט: „Two Jewish American scientists whose torebears come to the United States from the Ukraine“
+  - [JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980](https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry) · שורה 2 · confirmed
+- **c61** ברג זכה ב-1980 בפרס לסקר למדע בסיסי על שכפול גנים.
+  - ציטוט: „Berg also won the Lasker Award in Basic Science in 1980 for cloning genes“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 14 · confirmed
+- **c64** ב-2005 קיבל ברג את פרס מורשת הביוטכנולוגיה מקרן המורשת הכימית.
+  - ציטוט: „In 2005 Paul Berg received the Biotechnology Heritage Award from the Chemical Heritage Foundation“
+  - [Science History Institute, Paul Berg](https://www.sciencehistory.org/education/scientific-biographies/paul-berg/) · שורה 17 · confirmed
+- **c63** ברג היה חבר באקדמיה הלאומית למדעים, באקדמיה האמריקאית לאמנויות ולמדעים ובחברה המלכותית של לונדון.
+  - ציטוט: „Paul Berg had memberships in the National Academy of Science, the American Academy of Arts and Sciences, the Royal Society of London“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 33 · confirmed
+- **c65** ברג זכה פעמיים בפרס הנרי קייזר להוראה מצטיינת בבית הספר לרפואה של סטנפורד.
+  - ציטוט: „He twice won the Henry J. Kaiser Award for Excellence in Teaching at the Stanford School of Medicine.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 24 · confirmed
+- **c8** ברג הרצה במשך עשרה ימים במכון ויצמן ברחובות ב-1971.
+  - ציטוט: „Berg lectured for 10 days at the Weizmann Institute in Rehovoth in 1971.“
+  - [JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980](https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry) · שורה 8 · confirmed
+- **c9** ברג אמר ל-JTA שישראל היא נס ומדינה מדהימה לאור מה שהצליחה להשיג.
+  - ציטוט: „It is a miracle and an astonishing country when one sees what they have been able to achieve.“
+  - [JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980](https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry) · שורה 9 · confirmed
+- **c60** לפי עמיתיו, ברג סירב תמיד לרשום פטנט על ממצאיו ושיתף מידע לפני פרסום.
+  - ציטוט: „He always declined to patent his findings and shared information in advance of publication, a rarity in an often-secretive field.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 13 · confirmed
+- **c59** לפי Chemistry World, ברג העריך שסטנפורד הרוויחה יותר ממאה מיליון דולר במשך 17 שנה מהפטנטים על DNA רקומביננטי.
+  - ציטוט: „Berg estimated that Stanford probably earned more than $100 million over the course of 17 years from these patents.“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 18 · confirmed
+- **c58** ברג חלק על התיאור שלו כ"אבי ההנדסה הגנטית" ואמר שהם עשו רק את הצעד הראשון.
+  - ציטוט: „we made only the first step and everybody else seized immediately on this new technology“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 17 · confirmed
+- **c67** ברג גייס יותר מ-50 מיליון דולר לבניין מרכז בקמן, שנפתח ב-1989, וניהל את המרכז עד 2000.
+  - ציטוט: „He raised more than $50 million for the building, which opened in 1989, and he served as director of the center until 2000“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 21 · confirmed
+- **c76** ברג גייס 4 מיליון דולר למרכז לי קא שינג ללמידה וידע.
+  - ציטוט: „Berg raised $4 million for the Li Ka Shing Center for Learning and Knowledge“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 23 · confirmed
+- **c55** לפי Chemistry World, ברג פרסם מעל 200 מאמרים מדעיים ופרש מהמחקר ב-2000.
+  - ציטוט: „He published over 200 scientific articles throughout his career, retiring from research in 2000.“
+  - [Chemistry World, 2023](https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article) · שורה 5 · confirmed
+- **c68** ב-2004 ברג קידם את הצעה 71 בקליפורניה, שהקימה את המכון לרפואה רגנרטיבית של קליפורניה.
+  - ציטוט: „in 2004 he promoted California Proposition 71, which created the California Institute of Regenerative Medicine“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 16 · confirmed
+- **c69** ברג היה אחד מ-20 חתני נובל שחתמו ב-2004 על מכתב פתוח שהאשים את ממשל בוש בהסתמכות על מדע גרוע.
+  - ציטוט: „Berg was one of 20 Nobel laureates who signed a 2004 open letter accusing the Bush administration of citing bad science to support policy decisions.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 18 · confirmed
+- **c71** לפי מגזין סטנפורד, אשתו של ברג, מילדרד, הלכה לעולמה לאחר 74 שנות נישואים.
+  - ציטוט: „Berg was predeceased by his wife of 74 years, Mildred.“
+  - [Stanford Magazine, Recombinant DNA pioneer and Nobelist](https://stanfordmag.org/contents/recombinant-dna-pioneer-and-nobelist) · שורה 14 · confirmed
+- **c70** ברג מת ב-15 בפברואר בביתו בקמפוס סטנפורד, בגיל 96.
+  - ציטוט: „died Feb. 15 at his home on the Stanford University campus, surrounded by loved ones. He was 96.“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · שורה 1 · confirmed
+- **c46** ברג כתב שהכנס הגיע למסקנתו לא בלי התנגדות חריפה של חלק ממשתתפיו הבולטים.
+  - ציטוט: „not without outspoken opposition from some of its more notable participants“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 13 · confirmed
+- **c56** ברג כתב שנשמעה ביקורת על כך שכנס אסילומר לא דן בהשלכות האתיות והמשפטיות של הנדסה גנטית בצמחים, בבעלי חיים ובבני אדם.
+  - ציטוט: „An often-voiced criticism of the Asilomar Conference discussions was the failure to consider the ethical and legal implications of genetic engineering of plants, animals and humans.“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 20 · confirmed
+- **c57** ברג כתב שבשנות ה-70 נשמעה ביקורת על מדענים שנטלו הנהגה בעיצוב מדיניות בענייני ציבור.
+  - ציטוט: „Frequently heard in the 1970s were criticisms of scientists for assuming leadership in formulating policies that were matters of public concern.“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 18 · confirmed
+- **c40** לפי ספריית הרפואה הלאומית, 16 עיתונאים סיקרו את הכנס בן ארבעת הימים.
+  - ציטוט: „to help consider legal and ethical issues, and 16 journalists to cover the four-day event“
+  - [US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980](https://profiles.nlm.nih.gov/spotlight/cd/feature/dna) · שורה 5 · confirmed
+- **c41** ברג כתב שיותר מ-10% מהמשתתפים היו מהתקשורת.
+  - ציטוט: „more than 10% of the participants were from the news media“
+  - [Nobel Foundation, Paul Berg – Article](https://nobelprize.org/prizes/chemistry/1980/berg/article) · שורה 23 · confirmed
+- **c42** במאמר אחר כתב ברג שכ-15% מהמשתתפים באסילומר היו מהתקשורת.
+  - ציטוט: „Because some 15% of the participants at Asilomar were from the media“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · שורה 19 · confirmed
+- **c72** לפי The Scientist, אשתו של ברג מתה ב-2021 לאחר כמעט 75 שנות נישואים.
+  - ציטוט: „His wife of nearly 75 years preceded him in death in 2021.“
+  - [The Scientist, 2023](https://www.the-scientist.com/godfather-of-genetic-engineering-paul-berg-dies-at-96-71036) · שורה 14 · confirmed
+- **c77** לפי המאמר המקורי של ברג ועמיתיו ב-PNAS משנת 1972, קטע ה-DNA שהוחדר לנגיף SV40 הכיל גנים של הנגיף למבדה ואת אופרון הגלקטוז של החיידק E. coli.
+  - ציטוט: „DNA segment containing lambda phage genes and the galactose operon“
+  - [Jackson, Symons & Berg, PNAS 1972 (PMC abstract)](https://pmc.ncbi.nlm.nih.gov/articles/PMC389671) · שורה 6 · confirmed
+- **c-aud-20261127-1** בפברואר 1975 נערך כנס אסילומר בנושא DNA רקומביננטי, שאורגן על ידי ברג, דייוויד בולטימור, סידני ברנר, ריצ'רד רובלין ומקסין סינגר.
+  - ציטוט: „David Baltimore, Sydney Brenner, Richard Roblin and Maxine Singer“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בפברואר 1975 ארגן עם דייוויד בולטימור, סידני ברנר, ריצ'רד רובלין ומקסין סינגר את כנס אסילומר, ושם הוחלט שהמחקר יימשך תחת הגבלות מחמירות.
+  - ציטוט: „David Baltimore, Sydney Brenner, Richard Roblin and Maxine Singer“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ברג כתב שהצוות שלו החדיר לגנום של SV40 קטע DNA שהכיל שלושה גנים של החיידק E. coli האחראים לחילוף החומרים של הסוכר גלקטוז.
+  - ציטוט: „we inserted a segment of DNA containing three Escherichia coli genes responsible for the metabolism of the sugar galactose into the genome of the Simian Virus“
+  - [Nature, Berg, Asilomar and building trust in biotechnology](https://www.nature.com/articles/455290a/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** הוא סיים תואר ראשון בביוכימיה בפנסילבניה סטייט ב-1948, וקיבל דוקטורט בביוכימיה מאוניברסיטת ווסטרן ריזרב (כיום קייס ווסטרן ריזרב) ב-1952.
+  - ציטוט: „his doctorate from Western Reserve University in 1952“
+  - [Stanford Medicine, obituary of Paul Berg, 2023](https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Chemistry World, 2023 · press · https://chemistryworld.com/news/nobel-laureate-and-recombinant-dna-pioneer-paul-berg-dies/4017034.article
+- **src2** JTA, Two Jewish scientists share in Nobel Prize for chemistry, 1980 · press · https://jta.org/archive/two-jewish-scientists-share-in-nobel-prize-for-chemistry
+- **src3** Stanford Medicine, obituary of Paul Berg, 2023 · organisation · https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html
+- **src4** Nobel Foundation, Paul Berg – Facts · official · https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/
+- **src5** US National Library of Medicine, Recombinant DNA Technologies and Researchers' Responsibilities, 1973-1980 · official · https://profiles.nlm.nih.gov/spotlight/cd/feature/dna
+- **src6** Nature, Berg, Asilomar and building trust in biotechnology · press · https://www.nature.com/articles/455290a/
+- **src7** Science History Institute, Paul Berg · reference · https://www.sciencehistory.org/education/scientific-biographies/paul-berg/
+- **src8** The Scientist, 2023 · press · https://www.the-scientist.com/godfather-of-genetic-engineering-paul-berg-dies-at-96-71036
+- **src9** Nobel Foundation, Paul Berg – Biographical · official · https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/berg-bio.html
+- **src10** Nobel Foundation, Paul Berg – Article · official · https://nobelprize.org/prizes/chemistry/1980/berg/article
+- **src11** Encyclopaedia Britannica, Paul Berg · reference · https://www.britannica.com/biography/Paul-Berg · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src12** Stanford Daily, 22.2.2023 · press · https://stanforddaily.com/2023/02/22/paul-berg-stanford-professor-and-nobel-laureate-dies-at-96/
+- **src13** Stanford Magazine, Recombinant DNA pioneer and Nobelist · press · https://stanfordmag.org/contents/recombinant-dna-pioneer-and-nobelist
+- **src14** Nobel Foundation, The Nobel Prize in Chemistry 1980 · official · https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1980/index.html
+- **src15** Jackson, Symons & Berg, PNAS 1972 (PMC abstract) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC389671
+
+## תמונות (8)
+
+- **m1** דיוקן שחור-לבן של פול ברג בחליפה ועניבה; לפי תיאור Commons, צולם ב-1980, בשנה שבה זכה בפרס לסקר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Berg_in_1980.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m2** פול ברג מבוגר, עם משקפיים וחליפה, מחייך מול בניין משרדים; לפי תיאור Commons, צולם ב-2008 באירוע של קרן המורשת הכימית בפילדלפיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Paul_Berg_HD2008_t55_long_view.JPG · Wikimedia Commons · קרדיט: Douglas A. Lockard · רישיון: CC BY-SA 3.0
+- **m10** צילום קבוצתי של חתני פרס נובל ובני זוגם עם המלכה בטריקס, 1983
+  - מקור: https://commons.wikimedia.org/wiki/File:Queen_Beatrix_meets_Nobel_Laureates_in_1983.jpg · Wikimedia Commons · קרדיט: Croes, Rob C. for Anefo · רישיון: CC BY-SA 3.0 nl
+- **m12** פנים הקפלה באסילומר בפסיפיק גרוב: שורות מושבי עץ מול במה וקורות עץ בתקרה
+  - מקור: https://commons.wikimedia.org/wiki/File:Asilomar_Chapel_interior_-_2023-02-21.jpg · Wikimedia Commons · קרדיט: The wub · רישיון: CC BY-SA 4.0
+- **m13** בניין הקפלה במתחם הכנסים אסילומר, מבנה אבן ועץ בין עצים
+  - מקור: https://commons.wikimedia.org/wiki/File:Asilomar_chapel.jpg · Wikimedia Commons · קרדיט: Heatherawalls · רישיון: CC0
+- **m14** צילום ישן בשחור-לבן של בקתת עץ באסילומר בפסיפיק גרוב, מתוך העבר של המקום
+  - מקור: https://commons.wikimedia.org/wiki/File:Asilomar_in_Pacific_Grove.jpg · Wikimedia Commons · קרדיט: Louis S. Slevin · רישיון: Public domain
+- **m15** מבנה "פיראטס דן" ממגורי אסילומר, בנוי עץ ואבן
+  - מקור: https://commons.wikimedia.org/wiki/File:California-06571_-_Pirate%27s_Den_%2821740083661%29.jpg · Wikimedia Commons · קרדיט: Dennis G. Jarvis · רישיון: CC BY-SA 2.0
+- **m16** מבנה הקבלה הראשי במתחם אסילומר, עם קירות אבן וחניה לפניו
+  - מקור: https://commons.wikimedia.org/wiki/File:California-06573_-_Main_Reception_Building_%2821719205552%29.jpg · Wikimedia Commons · קרדיט: Dennis G. Jarvis · רישיון: CC BY-SA 2.0
+
+## סרטונים (5)
+
+- **m3** ראיון רשמי של אתר פרס נובל עם פול ברג, זוכה פרס נובל לכימיה 1980, מדצמבר 2001. · https://www.youtube.com/watch?v=O8UnEgewRzg · Nobel Prize
+- **m4** ברג מספר במרצה של iBiology כיצד יצר את מולקולת ה-DNA הרקומביננטית הראשונה. · https://www.youtube.com/watch?v=u-_10gnpdxI · iBiology Science Stories
+- **m5** ברג מספר ללארי גולדשטיין כיצד החששות מ-DNA רקומביננטי הובילו למדיניות מדעית. · https://www.youtube.com/watch?v=QSKe15I4vyM · iBiology Science Stories
+- **m6** ראיון עם ברג על חייו במדע, במסגרת חגיגות המאה של האגודה האמריקאית לביוכימיה וביולוגיה מולקולרית. · https://www.youtube.com/watch?v=CitSWk1HweQ · American Society for Biochemistry and Molecular Biology (ASBMB)
+- **m7** מחווה של איגוד בוגרי הרפואה בסטנפורד לברג (1926–2023), ממקימי המחלקה לביוכימיה ושותף בפרס נובל. · https://www.youtube.com/watch?v=2eDrVCPp-0I · Stanford Medicine Alumni Association
+
+## מחלוקות (6)
+
+- באיזו שנה נערך ניסוי חיבור ה-DNA?
+  - קרן נובל: ב-1972 הצליח ברג להחדיר DNA של חיידק ל-DNA של הנגיף ‹c21›
+  - מכון ההיסטוריה של המדע: הניסוי נערך ב-1971 ‹c23›
+- כמה ימים נמשך כנס אסילומר?
+  - ספריית הרפואה הלאומית: ארבעה ימים ‹c40›
+  - ברג, באתר נובל: שלושה ימים ‹c43›
+- כמה משתתפים היו בכנס?
+  - ספריית הרפואה הלאומית: 150 מדענים מכמה ארצות, וגם עורכי דין ‹c38›
+  - ברג כתב שבכנס השתתפו כ-140 איש, ובהם מדענים, עורכי דין, עיתונאים ופקידי ממשל. ‹c39›
+- איזה חלק מהמשתתפים היו מהתקשורת?
+  - ספריית הרפואה הלאומית: 16 עיתונאים סיקרו את הכנס ‹c40›
+  - ברג, באתר נובל: יותר מ-10% מהמשתתפים ‹c41›
+  - ברג, ב-Nature: כ-15% מהמשתתפים ‹c42›
+- כמה שנים נמשכו נישואיו של ברג?
+  - מגזין סטנפורד: 74 שנות נישואים ‹c71›
+  - The Scientist: כמעט 75 שנות נישואים, עד מותה ב-2021 ‹c72›
+- מאיפה הגיעו בני משפחתו של ברג?
+  - סטנפורד ו-Chemistry World: הוריו היו יהודים שהיגרו מרוסיה ‹c4, c5›
+  - JTA: אבותיו הגיעו לארה"ב מאוקראינה ‹c6›
+
+## מה לא נמצא
+
+- לא ידוע לנו מה בדיוק לימד ברג בעשרת הימים במכון ויצמן
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): איזה DNA הוחדר לנגיף SV40? · https://pmc.ncbi.nlm.nih.gov/articles/PMC389671
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: במחלוקת הציבורית על הסיכונים של DNA רקומביננטי (1974–1976), חלק מהמדענים התנגדו להסדרה שהוצעה באסילומר.
+- מחלוקת שנרשמה במחקר: מקורות שונים מציינים את מקום הולדתו כברוקלין או כניו יורק בכלל.
+- מחלוקת שנרשמה במחקר: ברג אמריקאי ולא ישראלי, והשייכות לאתר היא בזכות היותו יהודי.

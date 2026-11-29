@@ -1,0 +1,361 @@
+# דף מידע: אלי ויזל שרד את אושוויץ, שבר עשר שנות שתיקה ב"הלילה" וזכה בנובל לשלום
+
+`elie-wiesel-fighting-indifference` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c1** אלי ויזל היה סופר יהודי יליד רומניה, שיצירותיו הן עדות מפוכחת ונלהבת להשמדת יהדות אירופה במלחמת העולם השנייה.
+  - ציטוט: „Romanian-born Jewish writer, whose works provide a sober yet passionate testament of the destruction of European Jewry during World War II“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 3 · confirmed
+- **c5** סיגט הוכנסה לשואה רק עם הפלישה הגרמנית במארס 1944, אף שהונגריה הייתה בת בריתה של גרמניה הנאצית.
+  - ציטוט: „it was not until the Germans invaded in March 1944 that the town was brought into the Holocaust“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 5 · confirmed
+- **c6** עד אפריל 1944 היהודים הוגטאו, וב-15 במאי החלו הגירושים לאושוויץ.
+  - ציטוט: „By April they were ghettoized, and on May 15 the deportations to Auschwitz began.“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 5 · confirmed
+- **c7** עם ההגעה לאושוויץ נרצחו בתא גזים אמו ואחותו הצעירה של ויזל.
+  - ציטוט: „Upon arrival, Elie Wiesel's mother and younger sister were murdered in a gas chamber.“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 11 · confirmed
+- **c23** ויזל נשבע לשתוק עשר שנים על חוויותיו בשואה, ופרסם את ספרו הראשון רק ב-1956.
+  - ציטוט: „Wiesel vowed to be silent about his Holocaust experiences for ten years, and he did not publish his first book until 1956.“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 22 · confirmed
+- **c27** לפי AP, "הלילה" החל באמצע שנות ה-50 כסיפור של 800 עמודים ביידיש וקוצר לפחות מ-300 עמודים במהדורה בארגנטינה.
+  - ציטוט: „It began in the mid-1950s as an 800-page story in Yiddish, was trimmed to under 300 pages for an edition released in Argentina“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 9 · confirmed
+- **c33** לפי ישראל היום, "הלילה" מכר עד כה יותר מעשרה מיליון עותקים והפך לאחד הספרים המזוהים ביותר עם השואה.
+  - ציטוט: „מכר עד כה יותר מעשרה מיליון עותקים ברחבי העולם והפך לאחד מהספרים המזוהים ביותר עם השואה“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 7 · confirmed
+- **c50** ב-14 באוקטובר 1986 הודיע יו"ר ועדת נובל הנורבגית אגיל אארוויק שוויזל יקבל את פרס נובל לשלום.
+  - ציטוט: „On October 14, 1986, Egil Aarvik, chair of the Norwegian Nobel Committee, announced that Elie Wiesel would receive the 1986 Nobel Peace Prize.“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 19 · confirmed
+- **c59** ויזל אמר בנאומו שפעולה היא התרופה היחידה לאדישות, הסכנה הערמומית מכולן.
+  - ציטוט: „And action is the only remedy to indifference: the most insidious danger of all.“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 13 · confirmed
+- **c3** ויזל נולד ב-30 בספטמבר 1928 בסיגט שברומניה ונפטר ב-2 ביולי 2016 בניו יורק.
+  - ציטוט: „born September 30, 1928, Sighet, Romania—died July 2, 2016, New York, New York, U.S.“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 3 · confirmed
+- **c4** ילדותו המוקדמת של ויזל עברה בקהילה חסידית קטנה בסיגט, בקיום סגור למדי של תפילה והתבוננות.
+  - ציטוט: „spent in a small Hasidic community in the town of Sighet, was a rather hermetic existence of prayer and contemplation“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 5 · confirmed
+- **c8** לפי אתר היסטורי, בהגעה לאושוויץ בחר ד"ר יוזף מנגלה את ויזל ואת אביו לעבודות כפייה, והם הגיעו למפעל הגומי בבונה.
+  - ציטוט: „Upon arrival there, Wiesel and his father were selected by SS Dr. Josef Mengele for slave labor and wound up at the nearby Buna rubber factory.“
+  - [The History Place, 'The Perils of Indifference', 12.4.1999](https://www.historyplace.com/speeches/wiesel.htm) · שורה 4 · confirmed
+- **c20** ויזל נחתם במספר A-7713 ושוחרר ב-1945.
+  - ציטוט: „Tattooed with the number A-7713, he was freed in 1945“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 22 · confirmed
+- **c9** לפי אתר היסטורי, ויזל הצעיר קיבל 25 מלקות על עבירה קלה.
+  - ציטוט: „At one point, young Wiesel received 25 lashes of the whip for a minor infraction.“
+  - [The History Place, 'The Perils of Indifference', 12.4.1999](https://www.historyplace.com/speeches/wiesel.htm) · שורה 5 · confirmed
+- **c10** ויזל ואביו נאלצו לעבוד שמונה חודשים לפני שהועברו למחנות ריכוז נוספים סמוך לסוף המלחמה.
+  - ציטוט: „They were forced to work for eight months before being transferred to a series of other concentration camps near the war“
+  - [JTA, Elie Wiesel obituary, 2.7.2016](https://www.jta.org/?p=1212664) · שורה 10 · confirmed
+- **c17** בהרצאת נובל תיאר ויזל את האסירים כמי שנותרו חשופים מרכוש וקשרים אנושיים, בריק חברתי ותרבותי.
+  - ציטוט: „Stripped of possessions, all human ties severed, the prisoners found themselves in a social and cultural void.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 9 · confirmed
+- **c18** בהרצאת נובל סיפר ויזל שלילה אחר לילה נעלמו תהלוכות אינסופיות בלהבות שהאירו את השמיים.
+  - ציטוט: „Night after night, seemingly endless processions vanished into the flames, lighting up the sky.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 9 · confirmed
+- **c11** לפי אתר פרס נובל, בתחילת 1945 הוצעדו ויזל ואביו במצעד מוות לבוכנוואלד, ושם נדבק האב בדיזנטריה.
+  - ציטוט: „In early 1945, the two were forced on a death march to Buchenwald concentration camp, where Wiesel’s father became infected by dysentery.“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 11 · confirmed
+- **c12** לפי אתר פרס נובל, האב מת זמן קצר לאחר ההגעה לבוכנוואלד, ב-29 בינואר.
+  - ציטוט: „He died shortly after their arrival on 29 January.“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 11 · confirmed
+- **c13** לפי אנציקלופדיה בריטניקה, האב מת בבוכנוואלד ב-28 בינואר, וויזל שוחרר משם באפריל.
+  - ציטוט: „where his father died on January 28 and from which Wiesel was liberated in April“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 5 · confirmed
+- **c16** ויזל בן השבע עשרה היה עדיין בחיים כשחיילי בעלות הברית שחררו את המחנה ב-11 באפריל.
+  - ציטוט: „However, seventeen-year-old Elie was still alive when Allied soldiers liberated the camp on 11 April.“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 11 · confirmed
+- **c21** אחרי השחרור שהה ויזל כמה שנים בבית יתומים צרפתי, עבר לפריז ולמד ספרות ופילוסופיה בסורבון.
+  - ציטוט: „Wiesel spent a few years in a French orphanage, then landed in Paris. He studied literature and philosophy at the Sorbonne“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 23 · confirmed
+- **c22** בהרצאת נובל תיאר ויזל צעיר בפריז אחרי המלחמה שאמו, אביו ואחותו הקטנה נעלמו, והוא לבדו ועל סף ייאוש.
+  - ציטוט: „His mother, his father, his small sister are gone. He is alone. On the verge of despair.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 7 · confirmed
+- **c19** בהרצאת נובל אמר ויזל שאחרי המלחמה האנשים סביבם סירבו להקשיב, ומי שהקשיב סירב להאמין.
+  - ציטוט: „And then too, the people around us refused to listen; and even those who listened refused to believe“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 24 · confirmed
+- **c24** הסופר הצרפתי פרנסואה מוריאק עודד את ויזל לשבור את שתיקתו ולשתף בחוויותיו.
+  - ציטוט: „French author Francois Mauriac, winner of the 1952 Nobel in literature, encouraged Wiesel to break his vowed silence about the concentration camps and start sharing his experiences.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 25 · confirmed
+- **c25** לפי ישראל היום, מוריאק, חתן פרס נובל לספרות, דחק בוויזל לכתוב מחדש בצרפתית גרסה מקוצרת של ספרו.
+  - ציטוט: „פגש בחתן פרס נובל לספרות הצרפתי פרנסואה מוריאק, וזה דחק בו לכתוב מחדש ובצרפתית גירסה מחודשת ומקוצצת של ספרו“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 8 · confirmed
+- **c26** ספרו הראשון של ויזל נכתב ביידיש, "והעולם שתק", והיה תיאור ארוך של חייו באושוויץ.
+  - ציטוט: „Written in Yiddish, that initial book, Un di Velt hot geshvign (and the world remained silent), was a lengthy account of Wiesel“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 23 · confirmed
+- **c28** לפי AP, הספר קוצר שוב לפחות מ-200 עמודים לשוק הצרפתי, ופורסם בארצות הברית ב-1960 בקצת יותר מ-100 עמודים.
+  - ציטוט: „cut again to under 200 pages for the French market and finally published in the United States, in 1960, at just over 100 pages.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 9 · confirmed
+- **c30** ויזל סיפר בראיון ב-2002 שההדפסה הראשונה של התרגום האנגלי ב-1960 מנתה 3,000 עותקים.
+  - ציטוט: „The English translation came out in 1960, and the first printing was 3,000 copies.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 14 · confirmed
+- **c31** לפי ישראל היום, סוכנו הספרותי של ויזל, ג'ורג' בורכארד, סיפר שאף אחד לא רצה אז לדבר על השואה.
+  - ציטוט: „אף אחד לא רצה לדבר על השואה באותם ימים“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 10 · confirmed
+- **c32** לפי ישראל היום, משפט אייכמן ב-1961 החדיר את השואה לשיח המרכזי בארצות הברית.
+  - ציטוט: „אז משפט אייכמן החדיר את השואה לשיח המרכזי“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 14 · confirmed
+- **c35** "הלילה" מבוסס ישירות על חוויותיו אך בנוי כרומן, מה שהוביל לוויכוח מתמשך על סיווגו.
+  - ציטוט: „“Night” was based directly on his experiences, but structured like a novel, leading to an ongoing debate over how to categorize it.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 18 · confirmed
+- **c34** המבקרת רות פרנקלין כתבה ש"הלילה" הוא התיאור המזעזע ביותר של השואה שקראה.
+  - ציטוט: „is the most devastating account of the Holocaust that I have ever read“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 11 · confirmed
+- **c37** לפי AP, ב-2006 תרגום חדש החזיר את "הלילה" לרשימות רבי המכר.
+  - ציטוט: „In 2006, a new translation returned “Night” to the best-seller lists“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 19 · confirmed
+- **c38** לפי ישראל היום, "הלילה" עלה שוב לגדולה ב-2007 כשנבחר לספר החודש של אופרה ווינפרי.
+  - ציטוט: „שעלה שוב לגדולה ב־2007, כשנבחר לספר החודש על ידי אופרה ווינפרי“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 20 · confirmed
+- **c39** לפי אתר היסטורי, ויזל כתב למעלה מ-40 ספרים, ובהם "הלילה" שפורסם לראשונה ב-1960.
+  - ציטוט: „Wiesel has written over 40 books including Night, a harrowing chronicle of his Holocaust experience, first published in 1960.“
+  - [The History Place, 'The Perils of Indifference', 12.4.1999](https://www.historyplace.com/speeches/wiesel.htm) · שורה 7 · confirmed
+- **c40** לפי ישראל היום, ויזל כתב יותר מ-50 ספרים.
+  - ציטוט: „ויזל כתב יותר מ־50 ספרים - כמות שלא תיאמן“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 6 · confirmed
+- **c41** ויזל הגיע לארצות הברית ב-1956 ואזרח בה ב-1963.
+  - ציטוט: „Wiesel went to the United States in 1956 and was naturalized in 1963.“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 6 · confirmed
+- **c42** ב-1978 מינה הנשיא ג'ימי קרטר את ויזל ליושב ראש הוועדה הנשיאותית לשואה.
+  - ציטוט: „In 1978 U.S. Pres. Jimmy Carter named Wiesel chairman of the President’s Commission on the Holocaust“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · שורה 9 · confirmed
+- **c43** ויזל אמר שלא כל קורבנות השואה היו יהודים, אך כל היהודים היו קורבנות.
+  - ציטוט: „He said that although all the victims of the Holocaust were not Jewish, all Jews were victims.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 29 · confirmed
+- **c44** ב-19 באפריל 1985 העניק הנשיא רייגן לוויזל את מדליית הזהב של הקונגרס.
+  - ציטוט: „April 19, 1985 President Ronald Reagan presented Elie Wiesel with the Congressional Gold Medal.“
+  - [USHMM, Exploring Night as Literature (Night speeches)](https://www.ushmm.org/m/pdfs/USHMM-Night-Speeches.pdf) · שורה 2 · confirmed
+- **c46** בטקס קבלת המדליה ביקש ויזל מרייגן לא לבקר בבית הקברות בביטבורג, ואמר שמקומו עם הקורבנות.
+  - ציטוט: „That place, Mr. President, is not your place. Your place is with the victims of the SS“
+  - [USHMM, Exploring Night as Literature (Night speeches)](https://www.ushmm.org/m/pdfs/USHMM-Night-Speeches.pdf) · שורה 4 · confirmed
+- **c47** רייגן ביקר בבית הקברות בביטבורג למרות מחאות בינלאומיות.
+  - ציטוט: „Reagan visited the cemetery, in Bitburg, despite international protests.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 33 · confirmed
+- **c48** בפתיחת מוזיאון השואה בוושינגטון אמר ויזל שמילותיו חרוטות באבן בכניסה למבנה.
+  - ציטוט: „And now my words are here engraved in stone at the entrance to this edifice.“
+  - [USHMM, Exploring Night as Literature (Night speeches)](https://www.ushmm.org/m/pdfs/USHMM-Night-Speeches.pdf) · שורה 6 · confirmed
+- **c49** ויזל אמר שכיהודי הוא קורא לעשות משהו לעצירת שפיכות הדמים ביוגוסלביה לשעבר.
+  - ציטוט: „As a Jew I am saying that we must do something to stop the bloodshed in that country!“
+  - [USHMM, Exploring Night as Literature (Night speeches)](https://www.ushmm.org/m/pdfs/USHMM-Night-Speeches.pdf) · שורה 8 · confirmed
+- **c78** בנאומו ב-1999 בבית הלבן אמר ויזל שבהתערבות בקוסובו העולם לא שתק הפעם אלא הגיב.
+  - ציטוט: „But this time, the world was not silent. This time, we do respond. This time, we intervene.“
+  - [The History Place, 'The Perils of Indifference', 12.4.1999](https://www.historyplace.com/speeches/wiesel.htm) · שורה 34 · confirmed
+- **c51** נימוק הפרס: ויזל נבחר כשליח לאנושות, ומסרו הוא של שלום, כפרה וכבוד.
+  - ציטוט: „for being a messenger to mankind: his message is one of peace, atonement and dignity“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 7 · confirmed
+- **c52** מועמדותו של ויזל זכתה לתמיכה של זוכי נובל קודמים, ובהם וילי ברנדט.
+  - ציטוט: „which included backing from previous Nobel laureates such as German political leader Willy Brandt“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 31 · confirmed
+- **c70** לפי EBSCO, התגובה הציבורית לפרס הייתה חיובית, ביחס רציני יותר מאשר חגיגי.
+  - ציטוט: „public reaction to Wiesel’s award was favorable, although his selection was acknowledged with serious respect more than exuberant celebration“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 32 · confirmed
+- **c53** לפי EBSCO, הפרס נמסר בטקס באולם האולה של אוניברסיטת אוסלו ב-10 בדצמבר 1986.
+  - ציטוט: „The prize was formally given to Wiesel in ceremonies held at Oslo University’s Aula Festival Hall on December 10, 1986.“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 19 · confirmed
+- **c54** לפי אתר פרס נובל, נאום הקבלה נישא ב-10 בדצמבר 1986 בעיריית אוסלו.
+  - ציטוט: „Elie Wiesel held his Acceptance Speech on 10 December 1986, in the Oslo City Hall, Norway.“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 1 · confirmed
+- **c55** בנאום הקבלה אמר ויזל שהכבוד שייך לכל הניצולים וילדיהם ולעם היהודי שעם גורלו הזדהה תמיד.
+  - ציטוט: „this honor belongs to all the survivors and their children, and through us, to the Jewish people with whose destiny I have always identified“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 5 · confirmed
+- **c56** בנאום הקבלה שאל ויזל אם יש לו זכות לייצג את ההמונים שנספו, והשיב שאין.
+  - ציטוט: „It frightens me because I wonder: do I have the right to represent the multitudes who have perished?“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 4 · confirmed
+- **c57** ויזל אמר בנאומו שנשבע לא לשתוק כשבני אדם סובלים ומושפלים, ושניטרליות מסייעת לעושק ולא לקורבן.
+  - ציטוט: „And that is why I swore never to be silent whenever and wherever human beings endure suffering and humiliation. We must always take sides. Neutrality helps the oppressor, never the victim.“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 10 · confirmed
+- **c58** בנאומו אמר ויזל שניסה לשמר את הזיכרון ולהילחם במי שרוצים לשכוח.
+  - ציטוט: „That I have tried to keep memory alive, that I have tried to fight those who would forget“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 9 · confirmed
+- **c60** לפי אתר פרס נובל, ויזל ראה במאבק באדישות מאבק לשלום.
+  - ציטוט: „Elie Wiesel saw the struggle against indifference as a struggle for peace.“
+  - [NobelPrize.org, Elie Wiesel – Facts (biography)](https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/) · שורה 12 · confirmed
+- **c61** בנאום הקבלה אמר ויזל שהאפרטהייד נתעב בעיניו כמו אנטישמיות.
+  - ציטוט: „Apartheid is, in my view, as abhorrent as anti-Semitism.“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 11 · confirmed
+- **c62** בנאום הקבלה אמר ויזל שהוא רגיש למצוקת הפלסטינים אך מוקיע את שיטותיהם, ושאלימות וטרור אינם התשובה.
+  - ציטוט: „there are the Palestinians to whose plight I am sensitive but whose methods I deplore. Violence and terrorism are not the answer.“
+  - [NobelPrize.org, נאום קבלת הפרס, 10.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/) · שורה 12 · confirmed
+- **c63** בהרצאת נובל אמר ויזל שאם משהו יכול להציל את האנושות, זה הזיכרון.
+  - ציטוט: „Memory saved the Besht, and if anything can, it is memory that will save humanity.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 5 · confirmed
+- **c64** בהרצאת נובל שאל ויזל אם נכשלו, והשיב שהוא חושב כך לעתים קרובות.
+  - ציטוט: „Have we failed? I often think we have.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 25 · confirmed
+- **c65** בהרצאת נובל אמר ויזל שמפני שהוא זוכר הוא מתייאש, ומפני שהוא זוכר חובתו לדחות את הייאוש.
+  - ציטוט: „Because I remember, I despair. Because I remember, I have the duty to reject despair.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 30 · confirmed
+- **c66** בהרצאת נובל אמר ויזל שאולי אין בכוחנו למנוע עוול, אך לעולם אסור שנחדל למחות.
+  - ציטוט: „There may be times when we are powerless to prevent injustice, but there must never be a time when we fail to protest.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 31 · confirmed
+- **c67** בהרצאת נובל אמר ויזל שלישראל, אחרי אלפיים שנות גלות ו-38 שנות ריבונות, עדיין אין שלום.
+  - ציטוט: „And then there is Israel, which after two thousand years of exile and thirty-eight years of sovereignty still does not have peace.“
+  - [NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986](https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture) · שורה 27 · confirmed
+- **c68** בהיותו באוסלו בילה ויזל שעות בטלפון בעידוד יהודים מסורבי עלייה מברית המועצות.
+  - ציטוט: „he spent hours on the telephone encouraging Jews who had been denied permission to emigrate from the Soviet Union“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 32 · confirmed
+- **c71** לפי EBSCO, ויזל השתמש בפרס נובל כדי להקים ב-1987 את קרן אלי ויזל לאנושות.
+  - ציטוט: „Wiesel used his Nobel Prize to establish in 1987 the Elie Wiesel Foundation for Humanity.“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 33 · confirmed
+- **c72** לפי Times of Israel, קרן אלי ויזל לאנושות הוקמה ב-1988 ועסקה בשנאה ובסכסוכים אתניים בעולם.
+  - ציטוט: „The Elie Wiesel Foundation for Humanity, which he established in 1988, explored the problems of hatred and ethnic conflicts around the world.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 40 · confirmed
+- **c77** ויזל קיבל גם את מדליית החירות הנשיאותית האמריקנית ואת דרגת גראנד-קרואה של לגיון הכבוד הצרפתי.
+  - ציטוט: „He also received the U.S. Presidential Medal of Freedom and the rank of Grand-Croix in France“
+  - [JTA, Elie Wiesel obituary, 2.7.2016](https://www.jta.org/?p=1212664) · שורה 9 · confirmed
+- **c74** ויזל אמר בראיון שהאכזבה הגדולה בחייו הייתה ש"שום דבר לא השתנה", וציין שנותרה בעולם אדישות רבה מדי.
+  - ציטוט: „Too much indifference in the world, to the Other, his pain, and anguish, and hope.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 43 · confirmed
+- **c79** ראש ממשלת ישראל נתניהו אמר שמדינת ישראל והעם היהודי מתאבלים מרות על מות ויזל.
+  - ציטוט: „The State of Israel and the Jewish People bitterly mourn the passing of Elie Wiesel“
+  - [JTA, Elie Wiesel obituary, 2.7.2016](https://www.jta.org/?p=1212664) · שורה 6 · confirmed
+- **c36** לפי ישראל היום, ליאון ויזלטיר כתב ב-1974 שוויזל שומר את הפצע אושוויץ פתוח בזריית מלח על כל ניסיון שיקום.
+  - ציטוט: „הפרויקט האישי שלו הוא לשמור את הפצע ששמו אושוויץ פתוח, על ידי זריית מלח עקבית על כל ניסיון שיקום“
+  - [ישראל היום, הספר שלא עזב את אלי ויזל](https://www.israelhayom.co.il/article/394693) · שורה 17 · confirmed
+- **c69** לפי EBSCO, מתנגדים מסוימים האשימו את ויזל שלא דיבר בנחרצות מספיק נגד מדיניות ישראל כלפי הפלסטינים.
+  - ציטוט: „Some dissenters found fault with Wiesel for not speaking out more boldly against Israel’s policies toward the Palestinians.“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 32 · confirmed
+- **c75** ויזל היה תומך ותיק בישראל, אך ננזף לעתים על קרבתו לראש הממשלה נתניהו.
+  - ציטוט: „Wiesel was a longtime supporter of Israel although he was criticized at times for his closeness to Prime Minister Benjamin Netanhayu.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 37 · confirmed
+- **c76** פרשן הארץ רוג'ר אלפר כתב לוויזל שנתניהו הוא ראש הממשלה שלו, ושוויזל אינו אזרח ישראלי ואינו חי בה.
+  - ציטוט: „Netanyahu is my prime minister. You are not an Israeli citizen. You do not live here.“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 38 · confirmed
+- **c73** ויזל אמר שהפסיד 15.2 מיליון דולר מכספי הקרן בפרשת מיידוף, וכן השקעות אישיות.
+  - ציטוט: „Wiesel said he ended up losing $15.2 million in foundation funds, plus his and his wife“
+  - [Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016](https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/) · שורה 41 · confirmed
+- **c29** לפי EBSCO, שנתיים אחר כך קיצר ויזל את הספר לכ-100 עמודים, תרגם לצרפתית ופרסם כ-La Nuit ב-1958.
+  - ציטוט: „Two years later, he radically shortened the volume to about one hundred pages, translated it into French, and published it as La Nuit (1958).“
+  - [EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize](https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize) · שורה 23 · confirmed
+- **c80** לפי אנציקלופדיית השואה של מוזיאון השואה בוושינגטון, ויזל ואביו הועברו מאושוויץ לבוכנוואלד, ושם מת האב.
+  - ציטוט: „He and his father were later transported from Auschwitz to Buchenwald, where his father died.“
+  - [USHMM, Holocaust Encyclopedia, Elie Wiesel](https://encyclopedia.ushmm.org/index.php/content/en/article/elie-wiesel) · שורה 11 · confirmed
+- **c81** לפי אתר הקרן עצמה, אלי ומריון ויזל הקימו את הקרן ב-1987, זמן קצר אחרי שאלי זכה בפרס נובל לשלום.
+  - ציטוט: „Elie and Marion Wiesel founded The Elie Wiesel Foundation in 1987, shortly after Elie won the Nobel Peace Prize.“
+  - [The Elie Wiesel Foundation for Humanity, About the Foundation](https://eliewieselfoundation.org/about-the-foundation/) · שורה 1 · confirmed
+- **c82** לפי ספריית רייגן הנשיאותית, הנשיא רייגן הגיש לאלי ויזל את מדליית הזהב של הקונגרס ב-19 באפריל 1985.
+  - ציטוט: „[At this point the President presented Elie Wiesel with the Congressional Gold Medal.]“
+  - [Ronald Reagan Presidential Library, Remarks on Presenting the Congressional Gold Medal to Elie Wiesel, April 19, 1985](https://www.reaganlibrary.gov/research/speeches/41985a) · שורה 14 · confirmed
+- **c-aud-20261127-1** ויזל, בן שש עשרה, היה עדיין בחיים כשחיילי בעלות הברית שחררו את המחנה ב-11 באפריל.
+  - ציטוט: „born September 30, 1928, Sighet, Romania“
+  - [Encyclopaedia Britannica, Elie Wiesel](https://www.britannica.com/print/article/643360) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** פרשן הארץ רוגל אלפר כתב לוויזל: "נתניהו הוא ראש הממשלה שלי. אתה לא אזרח ישראלי. אתה לא חי כאן".
+  - ציטוט: „From Rogel Alpher in Haaretz:“
+  - [The Algemeiner, Haaretz's Pitiful Attack on Elie Wiesel](https://www.algemeiner.com/?p=255909) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** הונגריה הייתה בת בריתה של גרמניה הנאצית. כבר ביולי–אוגוסט 1941 גורשו מהונגריה מאות מיהודי סיגט, ורבים מהם נרצחו בקמניץ-פודולסק, אבל רוב יהודי העיר נפגעו רק אחרי הפלישה הגרמנית במארס 1944.
+  - ציטוט: „In July–August 1941, hundreds of Jews from Sighet were deported from Hungary.“
+  - [USHMM Holocaust Encyclopedia, Sighet](https://encyclopedia.ushmm.org/content/en/article/sighet) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Encyclopaedia Britannica, Elie Wiesel · reference · https://www.britannica.com/print/article/643360 · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** NobelPrize.org, Elie Wiesel – Facts (biography) · official · https://www.nobelprize.org/prizes/peace/1986/wiesel/facts/
+- **src3** EBSCO Research Starters, Wiesel Receives the Nobel Peace Prize · reference · https://www.ebsco.com/research-starters/history/wiesel-receives-nobel-peace-prize
+- **src4** Times of Israel, Elie Wiesel: the survivor who endured, educated, was never silent, 2.7.2016 · press · https://www.timesofisrael.com/elie-wiesel-the-survivor-who-endured-educated-was-never-silent-never-gave-up/
+- **src5** ישראל היום, הספר שלא עזב את אלי ויזל · press · https://www.israelhayom.co.il/article/394693
+- **src6** NobelPrize.org, נאום קבלת הפרס, 10.12.1986 · official · https://www.nobelprize.org/prizes/peace/1986/wiesel/acceptance-speech/
+- **src7** The History Place, 'The Perils of Indifference', 12.4.1999 · press · https://www.historyplace.com/speeches/wiesel.htm
+- **src8** JTA, Elie Wiesel obituary, 2.7.2016 · press · https://www.jta.org/?p=1212664
+- **src9** NobelPrize.org, הרצאת נובל 'Hope, Despair and Memory', 11.12.1986 · official · https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture
+- **src10** USHMM, Exploring Night as Literature (Night speeches) · organisation · https://www.ushmm.org/m/pdfs/USHMM-Night-Speeches.pdf
+- **src11** USHMM, Holocaust Encyclopedia, Elie Wiesel · organisation · https://encyclopedia.ushmm.org/index.php/content/en/article/elie-wiesel
+- **src12** The Elie Wiesel Foundation for Humanity, About the Foundation · organisation · https://eliewieselfoundation.org/about-the-foundation/
+- **src13** Ronald Reagan Presidential Library, Remarks on Presenting the Congressional Gold Medal to Elie Wiesel, April 19, 1985 · official · https://www.reaganlibrary.gov/research/speeches/41985a
+- **src9001** The Algemeiner, Haaretz's Pitiful Attack on Elie Wiesel · press · https://www.algemeiner.com/?p=255909
+- **src9002** USHMM Holocaust Encyclopedia, Sighet · official · https://encyclopedia.ushmm.org/content/en/article/sighet
+
+## תמונות (25)
+
+- **m1** אסירים כחושים בדרגשי עץ רבי־קומות במחנה בוכנוואלד, בצילום מימי השחרור באפריל 1945.
+  - מקור: https://commons.wikimedia.org/wiki/File:Buchenwald_Slave_Laborers_Liberation.jpg · Wikimedia Commons · קרדיט: Private H. Miller. (Army) · רישיון: Public domain
+- **m3** דיוקן של אלי ויזל מדבר, שיערו האפור פרוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_Wiesel_2009.jpg · Wikimedia Commons · קרדיט: Вени Марковски · רישיון: CC BY 3.0
+- **m4** אלי ויזל מחייך בעניבת פפיון, בצילום מוושינגטון מדצמבר 1996.
+  - מקור: https://commons.wikimedia.org/wiki/File:ELIE_WIESEL_%285112581267%29.jpg · Wikimedia Commons · קרדיט: John Mathew Smith &amp; www.celebrity-photos.com from Laurel Maryland, USA · רישיון: CC BY-SA 2.0
+- **m6** אלי ויזל ורעייתו מריון על רקע קיר אדום בנשף Time 100 של 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_Wiesel_and_wife_Marion_2012_Shankbone.JPG · Wikimedia Commons · קרדיט: David Shankbone · רישיון: CC BY 3.0
+- **m7** פגישה בחדר הסגלגל: הנשיא רייגן יושב מול אורחים, ואחד מהם מדבר בידיים פשוטות. לפי תיאור הקובץ, בפגישה השתתפו אלי ויזל ומנהיגים יהודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Meeting_with_Elie_Wiesel_and_Peggy_Tishman_and_Jewish_Leaders_in_Oval_Office_-_DPLA_-_32f7dbbbd3b15f144a5f3d055f21f765.jpg · Wikimedia Commons · קרדיט: President (1981-1989 : Reagan). White House Photographic Office. 1981-1989 · רישיון: Public domain
+- **m8** שלט בפארק פרס נובל בעיר יוג'ין שבאורגון, ועליו דיוקנו של אלי ויזל וציטוט על שלום, ובו נזכר פרס נובל לשלום של 1986.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_Wiesel_-_1986_Nobel_Peace_Prize_Recipient.jpg · Wikimedia Commons · קרדיט: Rick Obst · רישיון: CC BY 2.0
+- **m9** אלי ויזל בצילום משותף עם אישה ועם גבר שעל תג השם שלו כתוב Alexander Mash..., ולפי תיאור הקובץ זהו ד"ר משקביץ'.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Mashkevitch_and_Nobel_Peace_Prize_Winner_Elie_Wiesel.JPG · Wikimedia Commons · קרדיט: Sbakuria · רישיון: Public domain
+- **m10** שתי לוחות זיכרון בעברית וברומנית על קיר בית בסיגט, שבו נולד אלי ויזל וחי בילדותו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_wiesel_house_in_sighet02.jpg · Wikimedia Commons · קרדיט: Vberger · רישיון: Public domain
+- **m11** הנשיא אובמה לוחץ את ידו של אלי ויזל בקבלת פנים בבית הלבן לכבוד חודש המורשת היהודית האמריקנית ב־2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:JAHM_2011.jpg · Wikimedia Commons · קרדיט: White House · רישיון: Public domain
+- **m12** הנשיא אובמה ואלי ויזל מתבוננים בתערוכה במוזיאון השואה בוושינגטון, בצילום מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:P042312PS-0037_%287161179640%29.jpg · Wikimedia Commons · קרדיט: The White House from Washington, DC · רישיון: Public domain
+- **m18** אלי ויזל בצילום מנשף Time 100, מאי 2010, שיערו האפור פרוע והוא מחייך קלות על רקע אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:5.2.10ElieWieselByDavidShankbone.jpg · Wikimedia Commons · קרדיט: User:David Shankbone · רישיון: CC BY-SA 3.0
+- **m19** דיוקן שחור־לבן של אלי ויזל בחליפה ועניבה, מצולם בכנס ניצולי ברגן־בלזן בבית התפוצות.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_convention_of_victims_who_survived_the_Holocaust_in_the_Bergen_Belzen_concentration_camp_was_held_at_the_diaspora_museum_Beit_Hatfutzot_%28FL45830174%29.jpg · Wikimedia Commons · קרדיט: Dan Hadani · רישיון: CC BY 4.0
+- **m20** אלי ויזל יושב ליד שולחן באולם מלא אנשים, בכנס ניצולי ברגן־בלזן בבית התפוצות.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_convention_of_victims_who_survived_the_Holocaust_in_the_Bergen_Belzen_concentration_camp_was_held_at_the_diaspora_museum_Beit_Hatfutzot_%28FL45830233%29.jpg · Wikimedia Commons · קרדיט: Dan Hadani · רישיון: CC BY 4.0
+- **m23** דיוקן של אלי ויזל מול מדף ספרים, בצילום משנת 1966.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_Wiesel%2C_head-and-shoulders_portrait%2C_1966.jpg · Wikimedia Commons · קרדיט: Gotfryd, Bernard, photographer · רישיון: Public domain
+- **m24** אלי ויזל מדבר ומניע את ידיו מול מיקרופון, בפורום הכלכלי העולמי בדאבוס, ינואר 2003.
+  - מקור: https://commons.wikimedia.org/wiki/File:Elie_Wiesel.jpg · Wikimedia Commons · קרדיט: World Economic Forum from Cologny, Switzerland · רישיון: CC BY-SA 2.0
+- **m25** אלי ויזל בתצלום קבוצתי עם חברי מועצת השוויון והכבוד ההדדי בפורום הכלכלי העולמי, 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:HER_Council.JPG · Wikimedia Commons · קרדיט: Erumaz · רישיון: Public domain
+- **m27** עץ עם שלט "עץ החיים לזכר אלי ויזל ז"ל", 2 ביולי 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53794_the_tree_of_life_in_the_name_of_elie_wiesel.jpg · Wikimedia Commons · קרדיט: דר' אבישי טייכר · רישיון: CC BY 2.5
+- **m29** הנשיא ג'ורג' בוש לוחץ את ידו של אלי ויזל על גרם מדרגות, באירוע יום הזיכרון לשואה, 18 באפריל 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_George_W._Bush_Is_Greeted_by_Elie_Wiesel.jpg · Wikimedia Commons · קרדיט: Series: Photographs Related to the George W. Bush Administration, 1/20/2001 - 1/20/2009 Collection: Records of the White · רישיון: Public domain
+- **m31** בית כנסת צהוב ואדום בסיגט, רומניה, בצילום ביום גשום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sighet_synagogue_%28cropped%2C_lightened%29.JPG · Wikimedia Commons · קרדיט: Vberger, this version cropped and lightened by SlimVirgin from File:Sighet synagogue.JPG · רישיון: Public domain
+- **m32** אלי ויזל וצבי גיל מתחבקים בכנס למורשת ניצולי השואה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Zvi_%26eli_wiesel_stockholm.conference_JPG.JPG · Wikimedia Commons · קרדיט: Gil family · רישיון: CC BY-SA 3.0
+- **m34** חזית בית אלי ויזל ברחוב טודור ולדימירסקו 1 בסיגט, רומניה, שבו פועל כיום בית זיכרון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Casa_Elie_Wiesel_din_Sighet_%283%29.JPG · Wikimedia Commons · קרדיט: Țetcu Mircea Rareș · רישיון: CC BY-SA 3.0 ro
+- **m35** החזית הארוכה של בית אלי ויזל בסיגט, עם שני לוחות זיכרון על הקיר מימין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Casa_Elie_Wiesel_din_Sighet_%285%29.JPG · Wikimedia Commons · קרדיט: Țetcu Mircea Rareș · רישיון: CC BY-SA 3.0 ro
+- **m37** בית הולדתו של אלי ויזל בסיגט, בצילום ביום גשום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli_wiesel_house_in_sighet01.jpg · Wikimedia Commons · קרדיט: Vberger · רישיון: Public domain
+- **m38** בית אלי ויזל בפינת הרחוב בסיגט, בית כחול־לבן עם גג רעפים.
+  - מקור: https://commons.wikimedia.org/wiki/File:EliWieselHouse-0092a.jpg · Wikimedia Commons · קרדיט: Idobi · רישיון: CC BY-SA 4.0
+- **m39** מבט על העיר מרמרושסיגט (סיגט) והרים ברקע, בצילום ישן מהמאה ה־19.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kepek_a_Keleti-Karpatokbol..._Bilder_aus_den_Ostkarpaten..._Budapest%2C_Birkholz%2C_Vayda_und_Preszburg%2C_s.d._Album_de_32_phot._des_Carpathes_orientales_par_K._Divald%2C_donateur_en_1888_-_btv1b8553806v_%2827_of_37%29.jpg · Wikimedia Commons · קרדיט: Divald, Karol (1830-1897). Photographe. Donateur · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m13** נאום הקבלה של אלי ויזל בטקס פרס נובל לשלום באולה של אוניברסיטת אוסלו, 10 בדצמבר 1986. · https://www.youtube.com/watch?v=tu-63eViNPo · JK
+- **m14** נאום "סכנות האדישות" של ויזל בבית הלבן ב־12 באפריל 1999. · https://www.youtube.com/watch?v=JpXmRiGst4k · AmericanRhetoric.com
+- **m15** כתבה של כאן 11 (רשות השידור לשעבר) על מותו של אלי ויזל ועל המורשת שהשאיר. · https://www.youtube.com/watch?v=okOIjbAw_H4 · כאן 11 - תאגיד השידור הישראלי
+- **m16** דיווח של CNN על מותו של אלי ויזל, ניצול שואה וזוכה פרס נובל לשלום, בגיל 87. · https://www.youtube.com/watch?v=1QQlKx5qtrg · CNN
+- **m17** ערב עיון של מכון ון ליר בירושלים לזכר אלי ויזל, במלאות חמש שנים למותו. · https://www.youtube.com/watch?v=VHJ_gmTAoII · The Van Leer Jerusalem Institute - מכון ון ליר בירושלים
+
+## מחלוקות (3)
+
+- באיזה תאריך מת אביו של ויזל?
+  - לפי אתר פרס נובל: ב-29 בינואר, זמן קצר אחרי ההגעה לבוכנוואלד ‹c12›
+  - לפי אנציקלופדיה בריטניקה: ב-28 בינואר, בבוכנוואלד ‹c13›
+- כמה עמודים היו בגרסה הצרפתית?
+  - לפי AP: פחות מ-200 עמודים ‹c28›
+  - לפי EBSCO: כ-100 עמודים, בספר La Nuit שיצא ב-1958 ‹c29›
+- כמה ספרים כתב ויזל?
+  - לפי The History Place: למעלה מ-40 ספרים ‹c39›
+  - לפי ישראל היום: יותר מ-50 ספרים ‹c40›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): איפה ובאילו נסיבות מת אביו של ויזל? · https://encyclopedia.ushmm.org/index.php/content/en/article/elie-wiesel
+- מחלוקת d7 יושבה (settle 24.11): באיזו שנה הוקמה קרן אלי ויזל לאנושות? · https://eliewieselfoundation.org/about-the-foundation/
+- מחלוקת d9 יושבה (settle 24.11): מתי קיבל ויזל את מדליית הקונגרס מרייגן? · https://www.reaganlibrary.gov/research/speeches/41985a
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/nobel_prizes/peace/laureates/1986/press.html
+- המקור לא נפתח בהורדה: https://www.pbs.org/eliewiesel/nobel/presentation.html
+- המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
+- מחלוקת שנרשמה במחקר: הכותרת 'The Perils of Indifference' שייכת לנאום הבית הלבן מ-1999, לא להרצאת הנובל ('Hope, Despair and Memory'); יש להקפיד על ההבחנה.
+- מחלוקת שנרשמה במחקר: המשפט 'פעולה היא התרופה היחידה לאדישות' מופיע בנאום קבלת הפרס, ולא בהרצאה.
+- מחלוקת שנרשמה במחקר: מקורות מציינים את תאריך הלידה 30.9.1928, וחלקם מציינים רק את שנת 1928.
+- מחלוקת שנרשמה במחקר: ויזל ספג ביקורת על עמדות מסוימות, למשל ביקורו של רייגן בביטבורג, ועל עמדותיו בנוגע לישראל.

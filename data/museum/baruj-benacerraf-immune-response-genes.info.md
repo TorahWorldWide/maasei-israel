@@ -1,0 +1,261 @@
+# דף מידע: ברוך בנאסראף גילה את הגנים שעוזרים למערכת החיסון להבחין בין עצמי לזר
+
+`baruj-benacerraf-immune-response-genes` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (57)
+
+- **c1** בנאסראף נולד ב-29 באוקטובר 1920 בקראקס, ונפטר ב-2 באוגוסט 2011 בבוסטון; לפי בריטניקה הוא פתולוג ואימונולוג אמריקני יליד ונצואלה.
+  - ציטוט: „Baruj Benacerraf, (born October 29, 1920, Caracas, Venezuela—died August 2, 2011, Boston, Massachusetts, U.S.), Venezuelan-born American pathologist and immunologist“
+  - [Encyclopaedia Britannica, Baruj Benacerraf](https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf) · שורה 18 · confirmed
+- **c2** בנאסראף סיפר באוטוביוגרפיה שנולד בקראקס ב-29 באוקטובר 1920 למוצא יהודי-ספרדי.
+  - ציטוט: „I was born in Caracas, Venezuela, on October 29, 1920 of Spanish-Jewish ancestry.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c26** פרס נובל לפיזיולוגיה או לרפואה 1980 הוענק במשותף לבנאסראף, ז'אן דוסה וג'ורג' סנל על תגליות בנוגע למבנים שנקבעים גנטית על פני התא ומסדירים תגובות חיסוניות.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1980 was awarded jointly to Baruj Benacerraf, Jean Dausset and George D. Snell“
+  - [NobelPrize.org, פרס נובל לפיזיולוגיה או לרפואה 1980](https://www.nobelprize.org/nobel_prizes/medicine/laureates/1980/) · שורה 13 · confirmed
+- **c20** לפי JCI, בנאסראף הבחין שחלק משרקני הים מעורבי הזנים הגיבו לאנטיגנים וחלק לא.
+  - ציטוט: „He observed that some, but not all, randomly bred guinea pigs responded to antigens.“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 52 · confirmed
+- **c17** בנאסראף סיפר שקבע כי התגובתיות לאנטיגנים כאלה נשלטת על ידי גנים אוטוזומליים דומיננטיים שנקראו גני תגובה חיסונית (Ir).
+  - ציטוט: „I determined that responsiveness to these or other similar antigens is controlled by dominant autosomal genes termed immune response (Ir) genes.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c22** לפי JCI, בנאסראף ועמיתיו המשיכו והראו שגני Ir קשורים ל-MHC ואף מקודדים למולקולות MHC.
+  - ציטוט: „went on to show that Ir genes were linked to the MHC and indeed coded for MHC molecules.“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 52 · confirmed
+- **c30** לפי בריטניקה, ממצאיו סייעו להבהיר את המנגנונים שבבסיס מחלות אוטואימוניות כמו טרשת נפוצה וראומטואיד ארתריטיס.
+  - ציטוט: „findings also helped elucidate the mechanisms underlying autoimmune diseases, such as multiple sclerosis and rheumatoid arthritis,“
+  - [Encyclopaedia Britannica, Baruj Benacerraf](https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf) · שורה 20 · confirmed
+- **c40** לפי JCI, החל מ-1956 ובמשך שלושים שנה הכשיר בנאסראף למעלה מ-80 חוקרים לאחר דוקטורט ותלמידי מחקר.
+  - ציטוט: „Beginning in 1956 and continuing for the next thirty years, Benacerraf trained over 80 postdoctoral fellows and graduate students.“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 54 · confirmed
+- **c12** בנאסראף החל את הקריירה המחקרית שלו בפברואר 1948 במעבדה של אלווין קבט, שהציע לו מלגה.
+  - ציטוט: „Following an interview with Elvin Kabat, who offered me a Fellowship in his laboratory, I started my research career in February, 1948.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c3** לפי Jewish Journal, בנאסראף נולד בקראקס להורים יהודים ספרדים ועבר עם משפחתו לפריז ב-1925.
+  - ציטוט: „Benacerraf was born in Caracas, Venezuela, to Sephardic Jewish parents and moved to Paris with his family in 1925.“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 10 · confirmed
+- **c11** בנאסראף סיפר שסבל באסתמה כילד ופיתח סקרנות עמוקה לתופעות אלרגיות, ומכאן עניינו באימונולוגיה.
+  - ציטוט: „I had suffered from bronchial asthma as a child and had developed a deep curiosity in allergic phenomena.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c49** לפי AAI, בנאסראף עבר לארצות הברית ב-1940.
+  - ציטוט: „He grew up in Paris but moved to the United States in 1940 and attended college at Columbia University.“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 2 · confirmed
+- **c50** לפי Harvard Gazette, בנאסראף הגיע לארצות הברית ב-1939.
+  - ציטוט: „raised in pre-World War II Paris, he came to the United States in 1939.“
+  - [Harvard Gazette, 2011](https://news.harvard.edu/gazette/story/2011/08/baruj-benacerraf-nobel-laureate-90) · שורה 7 · confirmed
+- **c54** לפי דנה-פארבר, בגלל מוצאם היהודי נמלטה משפחתו מאירופה והצטרפה אליו בניו יורק.
+  - ציטוט: „because of their Jewish heritage, his family fled Europe and joined him in New York.“
+  - [Dana-Farber, הודעה לעיתונות, 2011](https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader) · שורה 13 · confirmed
+- **c6** בנאסראף סיפר שלא הבין שקבלה לבית ספר לרפואה בארצות הברית של 1942 היא משימה קשה במיוחד עבור מי שבעל רקע אתני וזר כמוהו.
+  - ציטוט: „I did not realize, however, that admission to Medical School was a formidable undertaking for someone with my ethnic and foreign background in the United States of 1942.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c7** למרות רקורד אקדמי מצוין בקולומביה, בנאסראף נדחה על ידי בתי ספר רבים לרפואה שאליהם פנה, לדבריו.
+  - ציטוט: „In spite of an excellent academic record at Columbia, I was refused admission by the numerous medical schools I applied to“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c8** לפי Harvard Gazette, באוטוביוגרפיה שלו תיאר בנאסראף את מכסות היהודים והעוינות כלפי זרים שנתקל בהן, ואת דחייתו על ידי 25 בתי ספר לרפואה, כולל הרווארד.
+  - ציטוט: „he discussed the anti-Semitic quota systems and anti-foreigner bias he encountered in being rejected by 25 medical schools, including Harvard.“
+  - [Harvard Gazette, 2011](https://news.harvard.edu/gazette/story/2011/08/baruj-benacerraf-nobel-laureate-90) · שורה 7 · confirmed
+- **c9** לפי Jewish Journal, בנאסראף נדחה על ידי בתי ספר מובילים לרפואה בארצות הברית בגלל מכסות נגד יהודים, ובהמשך לימד בשניים מהם.
+  - ציטוט: „He was rejected by top U.S. medical schools because of their quota systems against Jews, but later served on the faculty of two of them.“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 10 · confirmed
+- **c10** בנאסראף סיפר שללא החסד והתמיכה של ג'ורג' בייקמן, אביו של חבר קרוב, היה בלתי אפשרי עבורו ללמוד רפואה.
+  - ציטוט: „would have found it impossible to study medicine except for the kindness and support of George W. Bakeman, father of a close friend“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c13** בנאסראף סיפר שאחרי שש שנים בפריז הבין שכזר בצרפת יתקשה לפתח קריירה מדעית ולהקים מעבדה עצמאית.
+  - ציטוט: „After six years in Paris, I began to realize that as a foreigner to France, in spite of my French education, I would experience continuous difficulties“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c14** בנאסראף הודה ללואיס תומאס שהציע לו משרת פרופסור חבר לפתולוגיה בבית הספר לרפואה של אוניברסיטת ניו יורק.
+  - ציטוט: „I am deeply grateful to Lewis Thomas who offered me an appointment as Assistant Professor of Pathology at New York University School of Medicine“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c15** בנאסראף סיפר שהחליט להקדיש את עצמו אך ורק למעבדתו ולתלמידיו ולצמצם את עיסוקיו העסקיים.
+  - ציטוט: „I made the decision to devote myself solely to my laboratory and my students and to curtail my business career“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c19** לפי אתר נובל, סנל ודוסה הראו קודם לכן שגנים השולטים בדחיית תאים זרים קיימים באזורים דומים בעכברים ובבני אדם.
+  - ציטוט: „George Snell and Jean Dausset had previously shown that genes that govern rejection of foreign cells exist in similar areas in mice and in people.“
+  - [NobelPrize.org, עמוד עובדות על בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/facts/) · שורה 9 · confirmed
+- **c16** בנאסראף סיפר שתצפיות בבעלי חיים מעורבי זנים שחוסנו באנטיגנים עם הטרוגניות מוגבלת הראו חלוקה לשתי קבוצות: מגיבים ולא-מגיבים.
+  - ציטוט: „I made the observation that random bred animals immunized with antigens with restricted heterogeneity, such as hapten conjugates of poly L-lysine distribute themselves into two groups, responders and nonresponders.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c21** לפי JCI, בניסויי הרבעה הראה בנאסראף שהיכולת להגיב לאנטיגן נקבעת על ידי לוקוס גנטי הפועל באופן אוטוזומלי דומיננטי.
+  - ציטוט: „He went on to show, through inbreeding experiments, that the ability to respond to antigen was determined by a genetic locus that acted in an autosomal dominant fashion.“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 52 · confirmed
+- **c24** לפי AAI, המחקרים נעשו במקור בשרקני ים עם פרד קנטור, ברני לוין, אירה גרין ובילי פול.
+  - ציטוט: „These studies, originally done in guinea pigs with Fred Kantor, Bernie Levine, Ira Green, and Bill Paul“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 2 · confirmed
+- **c25** לפי AAI, יו מקדוויט הרחיב את המחקרים בעכברים וגילה שהגנים הרלוונטיים ממופים ל-MHC.
+  - ציטוט: „were later extended by Hugh McDevitt in mice to reveal that the relevant genes mapped to the MHC“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 2 · confirmed
+- **c29** לפי בריטניקה, נמצאו לאחר מכן יותר מ-30 גני Ir, וחומר גנטי זה נקבע כחלק מקומפלקס ההיסטוקומפטביליות הראשי.
+  - ציטוט: „More than 30 Ir genes were subsequently found, and that genetic material was determined to be part of the major histocompatibility complex“
+  - [Encyclopaedia Britannica, Baruj Benacerraf](https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf) · שורה 20 · confirmed
+- **c28** ועדת נובל ציינה שהגנים של ה-MHC הם מערכת זיהוי עצמי מתוחכמת המאפשרת למערכת החיסון לא לפגוע בתאי הגוף עצמו.
+  - ציטוט: „Achieving this requires a sophisticated self-identification system, and this is centered on a collection of genes called the major histocompatibility complex.“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 6 · confirmed
+- **c31** לפי הספד ב-Jewish Journal, עבודתו הסבירה מדוע חלק מהאנשים מתגוננים טוב יותר מפני זיהום ומדוע חלקם בסיכון גבוה יותר למחלות אוטואימוניות.
+  - ציטוט: „explained why some people were better able to defend themselves against infection than others and why certain people were at greater risk“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 7 · confirmed
+- **c32** לפי אותו הספד, עבודתו הורחבה להבנת תגובות חיסוניות בהשתלות איברים ולהסבר מדוע הגוף דוחה לעיתים איבר זר.
+  - ציטוט: „extended to understanding immunological reactions in organ transplants, explaining why the body would often reject a foreign organ“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 7 · confirmed
+- **c35** לפי BMJ, בנאסראף הסביר מדוע חלק מהאנשים מצליחים יותר להילחם בזיהומים ובגידולים.
+  - ציטוט: „who explained why some people are better at fighting infections and tumours“
+  - [BMJ, הספד, 2011](https://www.bmj.com/content/343/bmj.d5298) · שורה 10 · confirmed
+- **c33** לפי נשיא דנה-פארבר אדוארד בנץ, תגליותיו של בנאסראף על השליטה הגנטית במערכת החיסון איפשרו חלק גדול ממה שידוע היום על תהליכי מחלה בסיסיים כמו זיהום, מחלות אוטואימוניות וסרטן.
+  - ציטוט: „made possible much of what we now know about basic disease processes such as infection, autoimmune disorders, and cancer“
+  - [Harvard Gazette, 2011](https://news.harvard.edu/gazette/story/2011/08/baruj-benacerraf-nobel-laureate-90) · שורה 6 · confirmed
+- **c34** לפי בנץ, עבודתו עיצבה תחומים מהשתלות איברים ועד טיפול באיידס ופיתוח חיסונים טיפוליים לסרטן.
+  - ציטוט: „His work has shaped everything from organ transplantation, to AIDS treatment, to, most recently, the development of therapeutic cancer vaccines.“
+  - [Harvard Gazette, 2011](https://news.harvard.edu/gazette/story/2011/08/baruj-benacerraf-nobel-laureate-90) · שורה 6 · confirmed
+- **c36** בנאסראף סיפר שב-1968 עבר לבת'סדה לניהול המעבדה לאימונולוגיה של המכון הלאומי לאלרגיה ומחלות זיהומיות.
+  - ציטוט: „to assume the Directorship of the Laboratory of Immunology of the National Institute of Allergy and Infectious Disease in Bethesda, where I moved in 1968“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 1 · confirmed
+- **c37** בנאסראף סיפר שב-1970 הציע לו הדיקן רוברט אברט את הקתדרה לפתולוגיה בבית הספר לרפואה של הרווארד.
+  - ציטוט: „In 1970, Dean Robert Ebert offered me the Chair of Pathology at Harvard Medical School.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 2 · confirmed
+- **c38** בנאסראף סיפר שהראו בהרווארד כיצד אלוריאקטיביות נובעת מכך שתאי T מחויבים לזהות אנטיגן בהקשר של תוצרי גנים של MHC עצמי.
+  - ציטוט: „demonstrated how alloreactivity arises as a consequence of the commitment of T lymphocytes to recognize antigen in the context of autologous MHC gene products.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 2 · confirmed
+- **c39** לפי JCI, זמן קצר לאחר הגעתו להרווארד ייסד בנאסראף תוכנית לימודים מתקדמים באימונולוגיה, הוותיקה ביותר בבית הספר שמעניקה תארים.
+  - ציטוט: „Not long after his arrival, he founded a graduate program in immunology, the oldest degree-conferring graduate program at Harvard Medical School“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 54 · confirmed
+- **c52** לפי JTA, פרס נובל בסך 211,000 דולר חולק בין שלושת הזוכים.
+  - ציטוט: „Jean Dausett, 64, of the Immunological Laboratory of St. Louis Hospital of Paris University, and Benacerraf will share the award of $211,000.“
+  - [JTA, 1980](https://www.jta.org/archive/sephardic-jew-shares-1980-nobel-prize-in-the-field-of-physiology) · שורה 4 · confirmed
+- **c5** JTA דיווחה שבנאסראף הוא היהודי הספרדי הראשון שזכה בפרס נובל.
+  - ציטוט: „has become the first Sephardic Jew to win a Nobel Prize“
+  - [JTA, 1980](https://www.jta.org/archive/sephardic-jew-shares-1980-nobel-prize-in-the-field-of-physiology) · שורה 2 · confirmed
+- **c23** לפי JCI, ג'ורג' סנל אמר לפי הדיווחים שרק קומץ מדענים הבינו את העבודה הזו ועוד פחות העריכו את אופייה המהפכני.
+  - ציטוט: „George Snell, the eminent mouse geneticist, reportedly said that only a handful of scientists understood this work and fewer still appreciated its transformative nature.“
+  - [Journal of Clinical Investigation, הספד](https://www.jci.org/articles/view/60570) · שורה 52 · confirmed
+- **c51** לפי בריטניקה, בנאסראף נבחר לאקדמיה הלאומית למדעים ב-1973 וזכה במדליית המדע הלאומית ב-1990.
+  - ציטוט: „Benacerraf was elected to the National Academy of Sciences (1973) and was awarded the National Medal of Science (1990).“
+  - [Encyclopaedia Britannica, Baruj Benacerraf](https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf) · שורה 21 · confirmed
+- **c41** לפי Jewish Journal, ב-1980 נכנס בנאסראף לניהול מכון סידני פארבר "בתקופה של סערה ניהולית" והחזיר אותו לבולטות מחקרית וארגונית.
+  - ציטוט: „He took over the Sidney Farber Cancer Institute (now the Dana-Farber Cancer Institute) in 1980 “at a time of administrative turmoil” and brought it back to research and organizational prominence.“
+  - [Jewish Journal, הספד, 2011](https://jewishjournal.com/judaism/obituaries/94766/) · שורה 8 · confirmed
+- **c42** לפי דוד נתן, בנאסראף הגיע לדנה-פארבר בתקופה של הנהגה מפוצלת, והמוסד התחזק מאוד בעקבות כך.
+  - ציטוט: „Baruj came to Dana-Farber in a time of fractured leadership. We needed Baruj and he came through for us.“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 6 · confirmed
+- **c44** לפי AAI, בנאסראף תרם את כל כספי פרס נובל כדי להתחיל קמפיין גיוס כספים עבור דנה-פארבר.
+  - ציטוט: „Months after accepting the DFCI position, Baruj won the Nobel and donated all the proceeds to initiate a fund raising campaign for the DFCI.“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 8 · confirmed
+- **c45** לפי דנה-פארבר, תרומות גדלו מאוד בתקופת נשיאותו, ואיפשרו למלא את המבנים החדשים בציוד ובכוח אדם מדעי ורפואי.
+  - ציטוט: „Donor gifts increased tremendously during his presidency, enabling Dana-Farber to fill its new buildings with the latest in research and clinical equipment“
+  - [Dana-Farber, הודעה לעיתונות, 2011](https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader) · שורה 9 · confirmed
+- **c46** בנאסראף כיהן כנשיא דנה-פארבר עד 1992, לפי תוספת שכתב בעצמו ב-2005.
+  - ציטוט: „I was appointed President of the Dana-Farber Cancer Institute in 1980, a position in which I served until 1992.“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · שורה 9 · confirmed
+- **c47** לפי AAI, בנאסראף פרש מנשיאות המכון ב-1991.
+  - ציטוט: „he transformed this institution into one of the premier cancer centers and medical research organizations in the world before stepping down in 1991“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 4 · confirmed
+- **c48** לפי בריטניקה, בנאסראף היה נשיא המכון בשנים 1980–1991.
+  - ציטוט: „He also was president (1980–91) of the Sidney Farber Cancer Institute (now the Dana-Farber Cancer Institute) in Boston.“
+  - [Encyclopaedia Britannica, Baruj Benacerraf](https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf) · שורה 21 · confirmed
+- **c57** לפי דנה-פארבר, ב-1991 הוקמה מלגת בנאסראף לציון 10 שנות נשיאותו.
+  - ציטוט: „The Benacerraf Fellowship: Established in 1991 in recognition of Benacerraf's 10th anniversary as president of the Institute“
+  - [Dana-Farber, הודעה לעיתונות, 2011](https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader) · שורה 26 · confirmed
+- **c58** לפי דנה-פארבר, חבר תורמים על שמו הוקם ב-2008 כדי להוקיר תורמים למכון.
+  - ציטוט: „This group, created in 2008, recognizes the contributions of Dana-Farber donors“
+  - [Dana-Farber, הודעה לעיתונות, 2011](https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader) · שורה 29 · confirmed
+- **c4** לפי JTA, בנאסראף היה חבר במועצת הנגידים של מכון ויצמן ברחובות, ישראל, במשך שש שנים.
+  - ציטוט: „He has been a member of the Board of Governors of the Weizmann Institute in Rehovot, Israel for six years“
+  - [JTA, 1980](https://www.jta.org/archive/sephardic-jew-shares-1980-nobel-prize-in-the-field-of-physiology) · שורה 6 · confirmed
+- **c55** לפי AAI, למי שלא הכירו היטב בנאסראף יכול היה להיראות מרוחק, עם "פורמליות אירופית" ישנה שלא תמיד משכה.
+  - ציטוט: „To those who did not know him well, Baruj could be an aloof figure, with an old “European formality” that was not always engaging.“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 4 · confirmed
+- **c56** לפי דוד נתן, בנאסראף דרש נאמנות מלאה בתמורה לתמיכתו ולעצותיו המצוינות.
+  - ציטוט: „He was a man who demanded total loyalty in return for his support and excellent advice.“
+  - [American Association of Immunologists, In Memoriam, 10-11.2011](https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf) · שורה 6 · confirmed
+- **c59** לפי המכון הסרטני דנה-פארבר, בנאסראף כיהן כנשיא המכון בשנים 1980–1992.
+  - ציטוט: „as its president from 1980-92“
+  - [Dana-Farber, הודעה לעיתונות, 2011](https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader) · שורה 4 · confirmed
+- **c-aud-20261127-1** לפי אדוארד בנץ, שהיה נשיא דנה-פארבר בעת מותו של בנאסראף, תגליותיו אפשרו חלק גדול ממה שידוע היום על זיהום, מחלות אוטואימוניות וסרטן.
+  - ציטוט: „current President Edward J. Benz, Jr., MD, has agreed to remain as president until her arrival“
+  - [Dana-Farber Cancer Institute, Laurie H. Glimcher, MD, named President of Dana-Farber Cancer Institute, 2016](https://www.dana-farber.org/newsroom/news-releases/2016/laurie-h-glimcher-md-named-president-of-dana-farber-cancer-institute) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי אתר פרס נובל, גני ה-MHC הם מערכת זיהוי עצמי שמאפשרת למערכת החיסון לא לפגוע בתאי הגוף עצמו.
+  - ציטוט: „Achieving this requires a sophisticated self-identification system“
+  - [NobelPrize.org, Speed read: Seeking signs of compatibility (Physiology or Medicine 1980)](https://www.nobelprize.org/prizes/medicine/1980/speedread/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Encyclopaedia Britannica, Baruj Benacerraf · reference · https://www.britannica.com/EBchecked/topic/60347/Baruj-Benacerraf · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** NobelPrize.org, האוטוביוגרפיה של בנאסראף · official · https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/
+- **src3** NobelPrize.org, פרס נובל לפיזיולוגיה או לרפואה 1980 · official · https://www.nobelprize.org/nobel_prizes/medicine/laureates/1980/
+- **src4** Journal of Clinical Investigation, הספד · press · https://www.jci.org/articles/view/60570
+- **src6** Jewish Journal, הספד, 2011 · press · https://jewishjournal.com/judaism/obituaries/94766/
+- **src7** American Association of Immunologists, In Memoriam, 10-11.2011 · organisation · https://www.aai.org/AAISite/media/About/In-Memoriam/BENACERRAF_Baruj_AAI_NL_October-November_p13-17.pdf
+- **src8** Harvard Gazette, 2011 · press · https://news.harvard.edu/gazette/story/2011/08/baruj-benacerraf-nobel-laureate-90
+- **src9** Dana-Farber, הודעה לעיתונות, 2011 · organisation · https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader
+- **src10** NobelPrize.org, עמוד עובדות על בנאסראף · official · https://www.nobelprize.org/prizes/medicine/1980/benacerraf/facts/
+- **src11** BMJ, הספד, 2011 · press · https://www.bmj.com/content/343/bmj.d5298
+- **src12** JTA, 1980 · press · https://www.jta.org/archive/sephardic-jew-shares-1980-nobel-prize-in-the-field-of-physiology
+- **src9001** Dana-Farber Cancer Institute, Laurie H. Glimcher, MD, named President of Dana-Farber Cancer Institute, 2016 · organisation · https://www.dana-farber.org/newsroom/news-releases/2016/laurie-h-glimcher-md-named-president-of-dana-farber-cancer-institute
+- **src9002** NobelPrize.org, Speed read: Seeking signs of compatibility (Physiology or Medicine 1980) · official · https://www.nobelprize.org/prizes/medicine/1980/speedread/
+
+## תמונות (17)
+
+- **m1** דיוקן בשחור-לבן של ברוך בנאסראף, גבר בחליפה ועניבה כהה, מול תריסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruj_Benacerraf_1969.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m8** בניין מכון דנה-פארבר בבוסטון, צילום בשחור-לבן מנקודת מבט גבוהה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana-Farber_Cancer_Center.jpg · Wikimedia Commons · קרדיט: Dana Farber Cancer Center · רישיון: Public domain
+- **m9** מכון דנה-פארבר, תחנת הכוח וחניון בית החולים בריגהאם בבוסטון, מרץ 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana-Farber%2C_power_plant%2C_and_parking_garage%2C_March_2013.jpg · Wikimedia Commons · קרדיט: mararie · רישיון: CC BY-SA 2.0
+- **m11** מכון דנה-פארבר בבוסטון, עם שלטי יום השנה ה-60 על החניון
+  - מקור: https://commons.wikimedia.org/wiki/File:DanaFarber.JPG · Wikimedia Commons · קרדיט: Thomas Steiner · רישיון: CC BY-SA 2.5
+- **m12** בניין המחקר של מכון דנה-פארבר עם שלטי מרכז מרקוט לחקר הסרטן
+  - מקור: https://commons.wikimedia.org/wiki/File:DanaFarber.jpg · Wikimedia Commons · קרדיט: Ɱ · רישיון: CC BY-SA 3.0
+- **m13** מכון דנה-פארבר בבוסטון, מבט מהרחוב אל מגדל הזכוכית
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana%E2%80%93Farber_Cancer_Institute_%2854954487999%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+- **m14** בניין מעבדות המחקר על שם לואיס ב' מאייר של מכון דנה-פארבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana%E2%80%93Farber_Cancer_Institute_Louis_B_Mayer_Research_Laboratories_Building.jpg · Wikimedia Commons · קרדיט: EgorovaSvetlana · רישיון: CC BY-SA 4.0
+- **m15** אמיל פריי עם אחות וילד מטופל; פריי היה הרופא הראשי של מכון דנה-פארבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Nci-vol-1838-300_Emil_Frei.jpg · Wikimedia Commons · קרדיט: National Cancer Institue · רישיון: Public domain
+- **m16** מרכז יאווקי לטיפול בסרטן של מכון דנה-פארבר, שדרות ברוקליין 450, בוסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Yawkey_Center_for_Cancer_Care_-_Dana%E2%80%93Farber_Cancer_Institute_%2854954488019%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+- **m17** גלויה ישנה של בית הספר לרפואה של הרווארד בבוסטון, מבט אל הבניין המרכזי ואל מעקה המרפסת
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvard_Medical_School%2C_Boston%2C_Mass_%28NYPL_b12647398-74267%29.tiff · Wikimedia Commons · קרדיט: Detroit Publishing Company · רישיון: Public domain
+- **m18** פיזיולוגית יושבת במעבדה בהרווארד בין 1918 ל-1924, לצד בקבוקי כימיקלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Elizabeth_M._Bright%2C_sitting_in_lab_%283321953921%29.jpg · Wikimedia Commons · קרדיט: Smithsonian Institution from United States Uploaded by Magnus Manske · רישיון: No restrictions
+- **m20** הבניין המרכזי של בית הספר לרפואה של הרווארד בבוסטון, מעבר לדשא
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvard_Medical_School_%2854954429258%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+- **m21** גלויה ישנה של בית הספר לרפואה של הרווארד: דשא מרכזי ובניינים משני צדדיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvard_Medical_School_Wellcome_V0049885.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m22** גלויה צבעונית של בית הספר לרפואה של הרווארד, רחוב לונגווד, בוסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvard_Medical_School%2C_Boston%2C_Mass_%2864041%29.jpg · Wikimedia Commons · קרדיט: Tichnor Bros. Inc., Boston, Mass. · רישיון: Public domain
+- **m23** בניין בית הספר לרפואה של הרווארד ברחוב נורת' גרוב, בערך 1878
+  - מקור: https://commons.wikimedia.org/wiki/File:HarvardMedical-1878.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m24** מבט מלמעלה על חצר בית הספר לרפואה של הרווארד ועל מבני אזור לונגווד הסמוכים, בחורף
+  - מקור: https://commons.wikimedia.org/wiki/File:Longwood_Medical_area_HMS.jpg · Wikimedia Commons · קרדיט: SBAmin · רישיון: CC BY-SA 3.0
+- **m25** גלויה משנת 1906: בית הספר לרפואה של הרווארד בבוסטון, מבט מהמדשאה
+  - מקור: https://commons.wikimedia.org/wiki/File:Harvard_Medical_College%2C_Boston%2C_Mass_%28NYPL_b12647398-68826%29.tiff · Wikimedia Commons · קרדיט: Scan by NYPL · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** כתבת חדשות מ-1980 עם ראיונות עם ז'אן דוסה, ג'ורג' סנל וברוך בנאסראף על זכייתם בפרס נובל. · https://www.youtube.com/watch?v=f8m8W7P-b3c · Quentin Melson
+- **m4** ויליאם פול, מנשיאי האגודה האמריקנית לאימונולוגים, מספר בראיון על עבודתו עם בנאסראף (חלק 1). · https://www.youtube.com/watch?v=U2kCrhobTws · The American Association of Immunologists (AAI)
+- **m5** המשך הראיון של האגודה האמריקנית לאימונולוגים עם ויליאם פול על העבודה עם בנאסראף (חלק 2). · https://www.youtube.com/watch?v=bfryubKeu6o · The American Association of Immunologists (AAI)
+- **m6** שיחה של כתב העת Journal of Clinical Investigation עם ויליאם פול, שהתחיל את הכשרתו באימונולוגיה במעבדתו של בנאסראף. · https://www.youtube.com/watch?v=-YegNFs_A4Y · Journal of Clinical Investigation
+- **m7** הספד של קבוצת Biocon לבנאסראף, חתן פרס נובל שתרם להבנת האופן שבו מערכת החיסון מזהה את הגוף. · https://www.youtube.com/watch?v=oJDvnaLgev0 · Biocon Group
+
+## מחלוקות (1)
+
+- באיזו שנה הגיע בנאסראף לארצות הברית?
+  - לפי AAI, בשנת 1940 ‹c49›
+  - לפי Harvard Gazette, בשנת 1939 ‹c50›
+
+## מה לא נמצא
+
+- למרות רקורד אקדמי מצוין בקולומביה, בנאסראף נדחה על ידי בתי ספר רבים לרפואה, ובזכות תמיכתו של ג'ורג' בייקמן, אביו של חבר קרוב, התקבל ולמד רפואה ב-Medical College of Virginia בריצ'מונד ‹c7›.
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): באיזו שנה פרש בנאסראף מנשיאות דנה-פארבר? · https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- בחילוץ: 1 מתוך 58 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: כתיב השם בעברית משתנה (בנאסרף או בנאסראף)
+- מחלוקת שנרשמה במחקר: בנאסראף אמר שלדעתו הוא הספרדי-יהודי הראשון שזכה בנובל. זו טענה אישית מראיון ל-JTA ולא קביעה עצמאית
+- מחלוקת שנרשמה במחקר: הפרס חולק עם ז'אן דוסה וג'ורג' סנל, ולכן הגילוי אינו שלו בלבד
+- מחלוקת שנרשמה במחקר: יש לבדוק אם ההספדים מציינים שהמשפחה עברה לפריז ב-1925 כפי שנמסר בחיפוש

@@ -1,0 +1,317 @@
+# דף מידע: ש"י עגנון זכה ב-1966 בפרס נובל לספרות, הסופר העברי הראשון שזכה בו
+
+`agnon-literature-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c50** לפי JTA, עגנון הוא הסופר הקלאסי הבולט של ישראל, שהיווה חוליית קישור בין הספרות העברית בת דורו לספרות העברית של תקופות קודמות.
+  - ציטוט: „Mr. Agnon is Israel’s foremost classical writer who has served as a link between the Hebrew literature of this generation and the vast expanse of Hebrew literature of earlier periods.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 3 · confirmed
+- **c2** רדיו קול ישראל הודיע כי ש"י עגנון, הסופר העברי הישראלי, זכה בפרס נובל לספרות לשנת 1966.
+  - ציטוט: „Kol Israel radio announced today that S.Y. Agnon, the Israeli Hebrew writer, has been awarded the 1966 Nobel Prize for Literature.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 2 · confirmed
+- **c1** נימוק הפרס לעגנון היה: על אמנות הסיפור המאופיינת עמוקות שלו, עם מוטיבים מחיי העם היהודי.
+  - ציטוט: „for his profoundly characteristic narrative art with motifs from the life of the Jewish people“
+  - [NobelPrize.org, פרס נובל לספרות 1966, שמואל יוסף עגנון](https://www.nobelprize.org/prizes/literature/1966/agnon/) · שורה 6 · confirmed
+- **c7** עגנון היה הישראלי הראשון שזכה בפרס נובל בכל תחום, והוא עדיין הסופר היחיד בשפה העברית שקיבל את פרס נובל לספרות.
+  - ציטוט: „Agnon was the first Israeli to win a Nobel in any field, and he remains the only Hebrew-language author ever to have received the Nobel Prize in literature.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 2 · confirmed
+- **c17** עגנון, יהודי אדוק מאוד, פתח את דבריו באמירה שיהודי אינו יכול ליהנות מפגישה עם מלך בלי ברכה מתאימה.
+  - ציטוט: „Mr. Agnon, who is a deeply devout Jew, opened his remarks by noting that a Jew could not enjoy an occasion of meeting a king without an appropriate blessing.“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 6 · confirmed
+- **c15** עגנון חלק את הפרס עם המשוררת והמחזאית היהודייה נלי זקס, פליטה גרמנייה שנמלטה לשוודיה.
+  - ציטוט: „Agnon shared the $60,000 prize with Jewish poet and playwright Nelly Sachs, a German refugee who fled to Sweden.“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 32 · confirmed
+- **c13** מלך שוודיה גוסטב השישי אדולף העניק את פרס נובל לספרות לשנת 1966 לשני הזוכים היהודים.
+  - ציטוט: „King Gustav VI Adolf, of Sweden, presented last night the 1966 Nobel Prize for Literature to the two Jewish co-winners“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 2 · confirmed
+- **c16** בטקס ישב עגנון, ישראלי יליד גליציה, כשהוא חבוש כיפת קטיפה על בגדי הטקס הרשמיים.
+  - ציטוט: „Mr. Agnon, the Galician-born Israeli, wearing a velvet yarmulke atop his formal, white-tie attire“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 4 · confirmed
+- **c37** בישראל נתפסה זכייתו של עגנון כהישג דיפלומטי גדול וכהזדמנות למדינה הצעירה למשוך תשומת לב כגורם תרבותי בעולם.
+  - ציטוט: „In Israel, Agnon’s award was viewed as a major diplomatic coup, and a ripe opportunity for the young state to gain attention as a cultural force on the world stage.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 2 · confirmed
+- **c14** עגנון, בן 78, כותב עברית, ונלי זקס, בת 75, כותבת גרמנית, והשניים חולקים את פרס נובל בסך 60,000 דולר.
+  - ציטוט: „Mr. Agnon, 78, writes in Hebrew; Miss Sachs, 75, writes in German. They share the $60,000 Nobel Prize award.“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 2 · confirmed
+- **c45** מלבד פרס נובל זכה עגנון פעמיים בפרס ביאליק (1934 ו-1950) ופעמיים בפרס ישראל לספרות (1954 ו-1958).
+  - ציטוט: „Agnon was twice awarded both the Bialik Prize for literature (1934 and 1950) and the Israel Prize for literature (1954 and 1958).“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 36 · confirmed
+- **c46** עגנון נותר חתן פרס הספרות הישראלי היחיד, ודמותו מופיעה על שטר 50 השקלים לצד קטע מנאום הקבלה שלו.
+  - ציטוט: „Agnon remains Israel's sole literature laureate, canonized by the NIS 50 bill which bears his image alongside an excerpt of his Nobel Prize acceptance speech.“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 50 · confirmed
+- **c51** לפי אתר פרס נובל, עגנון נולד ב-17 ביולי 1888 בבוצ'אץ'.
+  - ציטוט: „Born: 17 July 1888, Buczacz, Austria-Hungary (now Buchach, Ukraine)“
+  - [NobelPrize.org, פרס נובל לספרות 1966, שמואל יוסף עגנון](https://www.nobelprize.org/prizes/literature/1966/agnon/) · שורה 3 · confirmed
+- **c68** עגנון נולד למשפחה אמידה ומתורבתת שבה התקיימו זו לצד זו תרבות יהודית מסורתית ותרבות אירופית מודרנית.
+  - ציטוט: „He was born to an affluent and urbane family where traditional Jewish culture dwelt side by side with modern European culture.“
+  - [המכון לתרגום ספרות עברית (ITHL), שמואל יוסף עגנון](https://www.ithl.org.il/?p=715) · שורה 5 · confirmed
+- **c54** לפי אתר נובל, עגנון עבר ליפו ב-1907, ושש שנים לאחר מכן עבר לגרמניה, שם הכיר את אשתו.
+  - ציטוט: „In 1907, Agnon moved to Jaffa, Palestine. Six years later, he moved to Germany where he met his wife“
+  - [NobelPrize.org, פרס נובל לספרות 1966, שמואל יוסף עגנון](https://www.nobelprize.org/prizes/literature/1966/agnon/) · שורה 10 · confirmed
+- **c55** לפי JTA, עגנון הגיע לפלשתינה ב-1909 והתיישב בירושלים.
+  - ציטוט: „Born in Galicia in 1888, he came to Palestine in 1909, and settled in Jerusalem.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 4 · confirmed
+- **c56** לפי הרב בוסקילה, עגנון עבר לפלשתינה כמהגר צעיר ב-1908.
+  - ציטוט: „When reading Agnon, who moved to Palestine as a young immigrant in 1908“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 10 · confirmed
+- **c57** ב-1908 פרסם עגנון בארץ ישראל את סיפורו הראשון, עגונות, בשם העט עגנון.
+  - ציטוט: „In 1908 he published his first story in Eretz Israel, Agunot (Forsaken Souls), using the pseudonym Agnon.“
+  - [המכון לתרגום ספרות עברית (ITHL), שמואל יוסף עגנון](https://www.ithl.org.il/?p=715) · שורה 6 · confirmed
+- **c58** לפי אתר נובל, עגנון חי בגרמניה עד 1924, אז חזרה המשפחה לפלשתינה לאחר ששרפה הרסה את ביתם.
+  - ציטוט: „Six years later, he moved to Germany where he met his wife and lived until 1924“
+  - [NobelPrize.org, פרס נובל לספרות 1966, שמואל יוסף עגנון](https://www.nobelprize.org/prizes/literature/1966/agnon/) · שורה 10 · confirmed
+- **c70** לפי Jewish Press, ספרייתו היקרה של עגנון נהרסה שוב במאורעות 1929 בירושלים.
+  - ציטוט: „Agnon resettled in Jerusalem where, again, his valuable library was destroyed during the Arab riots of 1929.“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 34 · confirmed
+- **c42** עגנון הועמד לראשונה כמועמד לפרס נובל באוגוסט 1951 ולא זכה עד 1966.
+  - ציטוט: „an August 1951 air letter written from Stockholm when Agnon was nominated for the first time as a candidate for the Nobel Prize“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 13 · confirmed
+- **c44** איש העסקים העשיר זלמן שוקן היה תומך ומו"ל של עגנון, ולימים מילא תפקיד מרכזי בקידומו לפרס נובל.
+  - ציטוט: „a wealthy businessman who became his admirer, supporter, publisher and literary patron who would later play a leading role in promoting him for the Nobel Prize.“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 32 · confirmed
+- **c12** עגנון נעשה מוכר יותר בעולם כשרוב יצירותיו יצאו בשנה הקודמת בהוצאת פישר ורלאג במערב גרמניה, ולפי הדיווח ההוצאה טיפלה גם בהיבטים הטכניים של מועמדותו.
+  - ציטוט: „he became more widely known to the world when most of his works were published last year by West Germany’s Fisher Verlag.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 7 · confirmed
+- **c41** לפי Jewish Press, אוסטרלינג פעל מאחורי הקלעים לדחיית התנגדות פוליטית למתן פרס הספרות לשני יהודים ציונים.
+  - ציטוט: „Österling had played a leading role in deflecting political opposition to awarding the Nobel Prize in Literature to two Zionist Jews.“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 14 · confirmed
+- **c39** בגיל כמעט 80 היה עגנון מבוגר בהרבה מזוכה טיפוסי בפרס נובל לספרות.
+  - ציטוט: „Significantly, at nearly 80, Agnon was much older than the typical Nobel laureate in literature.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 2 · confirmed
+- **c38** לפי הרב סקס, עגנון שמח לקבל את הפרס שחיפש במשך עשרות שנים.
+  - ציטוט: „It may be safely said that he was happy to receive the Nobel Prize, an award that he had sought for decades.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 2 · confirmed
+- **c11** לפי JTA, עגנון נשאר רגוע למרות הפתעתו הברורה כששמע על הזכייה.
+  - ציטוט: „Mr. Agnon remained calm, despite his evident surprise, saying“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 6 · confirmed
+- **c36** לפי הרב סקס, עם הודעת הזכייה אמר עגנון שיכולת לכתוב משפט אחד כראוי בעברית שווה את כל הפרסים בעולם.
+  - ציטוט: „To be able to write a single sentence properly in Hebrew is worth all the prizes in the world.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 2 · confirmed
+- **c11x** ראש הממשלה לוי אשכול שלח לעגנון ברכות, ושר החינוך זלמן ארן ביקר בביתו של הסופר.
+  - ציטוט: „Premier Levi Eshkol sent his congratulations to Mr. Agnon, and Education Minister Zalman Aranne called at the writer’s home.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 6 · confirmed
+- **c5** עגנון הפך בזכייתו לחתן פרס נובל הראשון של המדינה היהודית.
+  - ציטוט: „with the announcement that he had won the Nobel Prize for Literature, becoming the Jewish state's first Nobel Prize laureate“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 25 · confirmed
+- **c6** לפי הרב דניאל בוסקילה, עגנון היה הסופר הראשון בשפה העברית שזכה בפרס נובל.
+  - ציטוט: „the European-born boy originally known as Shmuel Yosef Czaczkes became the first-ever Hebrew language writer to be awarded a Nobel Prize.“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 9 · confirmed
+- **c9** הפרס נחשב לא רק הוקרה לסופר העברי החשוב ביותר אלא גם הוקרה לספרות הישראלית בכלל.
+  - ציטוט: „The award was considered not only as a tribute to the foremost Hebrew writer but also one to Israeli literature in general.“
+  - [JTA, דיווח על הכרזת הזכייה, אוקטובר 1966](https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon) · שורה 5 · confirmed
+- **c3** לפי ה-Jerusalem Post, ב-18 באוקטובר 1966 הביא עגנון גאווה גדולה למדינת ישראל עם ההודעה שזכה בפרס נובל לספרות.
+  - ציטוט: „On October 18, 1966, Israeli author Shmuel Yosef Agnon brought great pride and nachas (joy) to the State of Israel“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 25 · confirmed
+- **c40** מכיוון שהטקס נקבע לשבת חנוכה, הוא נדחה בשביל עגנון, שראה עצמו נציג העם היהודי כולו.
+  - ציטוט: „Because the award ceremony was scheduled for Shabbat Chanukah, it had to be delayed for Agnon who, viewing himself as a representative of the entire Jewish people“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 6 · confirmed
+- **c23** לפי הרב בוסקילה, ב-10 בדצמבר 1966 הסתיימה השבת בשטוקהולם בשעה 15:55, והותירה לעגנון, לאשתו ולבתו 35 דקות להגיע לאולם הקונצרטים.
+  - ציטוט: „On Dec. 10, 1966, Shabbat in Stockholm ended at 3:55 p.m. This gave Israeli writer S.Y. Agnon; his wife, Esther; and their daughter, Emunah, exactly 35 minutes“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 5 · confirmed
+- **c24** עם צאת השבת התפלל עגנון ערבית ועשה הבדלה למשפחתו.
+  - ציטוט: „Agnon prayed the evening Maariv service, made Havdalah for his family“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 6 · confirmed
+- **c25** כדי לחסוך זמן התגלח עגנון בלימוזינה בדרך לטקס.
+  - ציטוט: „To save time, Agnon shaved in the limo.“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 6 · confirmed
+- **c26** הקהל הבחין שבמקום כובע צילינדר חבש עגנון כיפת קטיפה שחורה.
+  - ציטוט: „the audience noticed that in place of a top hat, Agnon had a black velvet yarmulke perched atop his head.“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 7 · confirmed
+- **c62** לפי בתו אמונה ירון, רבים לא האמינו שעגנון יהודי שומר מצוות, אף שכיפה שחורה גדולה כיסתה תמיד את ראשו.
+  - ציטוט: „There are many who did not believe that my father was an observant Jew, even though a big black kippah always covered his head.“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 12 · confirmed
+- **c32** אף שיש תקדים לחלוקת פרס הספרות, זה נדיר, ועד היום זו הייתה הפעם האחרונה שהוא חולק.
+  - ציטוט: „Although there is precedent for the literature prize being divided, it is not common to do so, and to date, this was the last time it was done.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 4 · confirmed
+- **c20** יו"ר ועדת הנובל של האקדמיה אמר כי מטרת איחוד הזוכים היא לכבד סופרים שכותבים בשפות שונות אך מאוחדים בקרבה רוחנית.
+  - ציטוט: „to honor writers who, though writing in different languages, are united in spiritual kinship and complement each other“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 11 · confirmed
+- **c19** בשם האקדמיה השוודית אמר לעגנון ד"ר אינגוואר אנדרסון שהם מכבדים בו שילוב של מסורת ונבואה, של אגדה וחוכמה.
+  - ציטוט: „We honor in you a combination of tradition and prophecy, of saga and wisdom.“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 9 · confirmed
+- **c21** אוסטרלינג שיבח את עגנון על שילוב של ריאליזם ומיסטיקה עם שירה מוזרה כמו באגדות, המזכירה את מוטיבי התנ"ך של שאגאל.
+  - ציטוט: „strange, fairy-like poetry reminiscent of Chagall’s motifs from the Old Testament“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 12 · confirmed
+- **c34** עגנון נשא את החלק הפותח של הנאום בעברית, ואת הנוסח המלא קראו בשמו באנגלית.
+  - ציטוט: „Agnon’s solution was to deliver the opening section in Hebrew, after which the full text would be read on his behalf in English.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 6 · confirmed
+- **c18** עגנון תיאר בקצרה את חייו וציין שגם בנעוריו בגליציה ראה את עצמו תמיד כיהודי מירושלים.
+  - ציטוט: „He sketched his own life briefly, noting that, even in his youth in Galicia, he had always regarded himself as“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 8 · confirmed
+- **c29** לפי ה-Jerusalem Post, עגנון סיפר בנאומו שכתב את שירו הראשון בגיל חמש מגעגועים לאביו, שנעדר בענייני מסחר.
+  - ציטוט: „he wrote his first song at the sprightly age of five, out of longing for his father who was away on business“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 37 · confirmed
+- **c27** בנאום הקבלה מנה עגנון את מוריו בשירה ובספרות, ובראשם כתבי הקודש, שמהם למד לצרף אותיות.
+  - ציטוט: „First and foremost, there are the Sacred Scriptures, from which I learned to combine letters.“
+  - [Jewish Journal, עגנון וזקס](https://jewishjournal.com/culture/213022/) · שורה 8 · confirmed
+- **c28** לפי ה-Jerusalem Post, עגנון אמר שליבו אומר לו שמקורות היהדות שהזכיר אחראים לכך שזכה בפרס נובל.
+  - ציטוט: „And my heart tells me that they are responsible for my being honored with the Nobel Prize.“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 40 · confirmed
+- **c22** בארוחה החגיגית הוגשה לעגנון ארוחה כשרה שהוכנה במיוחד, על צלחת שלא שימשה קודם ותאמה לכלי האוכל המלכותיים.
+  - ציטוט: „Mr. Agnon was served a specially prepared kosher meal on a plate never used previously but matching the royal dinnerware.“
+  - [JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966](https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden) · שורה 10 · confirmed
+- **c30** לפי הרב ג'פרי סקס, עגנון ניצל את מעמד קבלת הפרס לשיחה ממושכת עם המלך גוסטב.
+  - ציטוט: „Agnon, however, took the opportunity to engage in an extended discussion with King Gustav.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 4 · confirmed
+- **c66** עגנון מת ארבע שנים לאחר שקיבל את פרס נובל.
+  - ציטוט: „Agnon died four years after receiving the Nobel Prize.“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 31 · confirmed
+- **c71** לאחר מותו נקבר עגנון בהר הזיתים בירושלים.
+  - ציטוט: „After his death and burial on the Mount of Olives in Jerusalem“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 36 · confirmed
+- **c47** זכרו של עגנון חי בשדרות שי עגנון בירושלים ובבית כנסת על שמו סמוך לביתו הישן בתלפיות.
+  - ציטוט: „His memory also lives on in Jerusalem's Sderot Shai Agnon, in a synagogue named after him a few blocks away from his old home in Talpiot“
+  - [Jerusalem Post, כתבה על עגנון והנובל](https://www.jpost.com/features/in-thespotlight/article-287757) · שורה 51 · confirmed
+- **c48** בשנת 2007 נבחרה יצירתו של עגנון בין עשר היצירות החשובות בספרות העברית המודרנית.
+  - ציטוט: „In 2007, his work was named among the ten most important in modern Hebrew literature.“
+  - [המכון לתרגום ספרות עברית (ITHL), שמואל יוסף עגנון](https://www.ithl.org.il/?p=715) · שורה 8 · confirmed
+- **c31** לפי הרב סקס, עגנון לא היה מרוצה מהרעיון לחלוק את הפרס עם זקס.
+  - ציטוט: „The highly acclaimed author was not happy about the idea of sharing the prize with Sachs“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 4 · confirmed
+- **c33** לפי הרב סקס, שר החוץ אבא אבן סבר שעליו לתרום לעיצוב נאומו של עגנון.
+  - ציטוט: „Abba Eban, then foreign minister of Israel, thought that he ought to have a hand in crafting Agnon’s speech“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 6 · confirmed
+- **c35** לפי הרב סקס, מבחינה רטורית נוסח נאומו של עגנון מוזר בעליל.
+  - ציטוט: „As a piece of rhetoric, Agnon’s text is decidedly bizarre.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 6 · confirmed
+- **c65** לפי Jewish Press, חלק גדול מיצירתו של עגנון הפך לבלתי נגיש אפילו לקוראי עברית בישראל.
+  - ציטוט: „However, much of his work has become inaccessible, even to Hebrew readers in Israel“
+  - [Jewish Press, Saul Jay Singer, עגנון ונלי זקס](https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/) · שורה 36 · confirmed
+- **c52** לפי הרב סקס, ברשומות ההיסטוריות עגנון נולד בקיץ 1887.
+  - ציטוט: „It is a matter of historical record that he was born in the summer of 1887.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 6 · confirmed
+- **c53** לפי הרב סקס, עגנון טען שנולד בתשעה באב 1888, והטשטוש בשנת הלידה קשור כנראה לניסיונות להתחמק מגיוס.
+  - ציטוט: „This birth year obfuscation was likely related to draft-dodging efforts.“
+  - [Institute for Jewish Ideas and Ideals, מאמר על עגנון](https://www.jewishideas.org/print/pdf/node/2846) · שורה 6 · confirmed
+- **c72** לפי כתב העת AJS Review של הוצאת אוניברסיטת קיימברידג', באוקטובר 1912 עלה הסופר העברי שמואל יוסף עגנון, בן ה-24, על ספינה בנמל יפו בדרכו לברלין.
+  - ציטוט: „In October 1912, the twenty-four-year-old Hebrew writer Shmuel Yosef Agnon embarked on a ship in the port of Jaffa“
+  - [AJS Review (Cambridge University Press), Agnon in Germany 1912-1924: A Chapter of a Biography](https://www.cambridge.org/core/journals/ajs-review/article/agnon-in-germany19121924-a-chapter-of-a-biography/9A9D4CC23314DC15B5822CA67DDBB8B6) · שורה 20 · confirmed
+- **c76** ב-6 ביוני 1924 פרצה שרפה בביתו בבאד הומבורג.
+  - ציטוט: „ב־6 ביוני 1924, כשנה לאחר מכן, פרצה דליקה בביתו של עגנון“
+  - [ynet: האוצר הגנוז של עגנון: לראשונה ייחשפו הדפים ששרדו את האש](https://www.ynet.co.il/articles/0,7340,L-4942702,00.html) · שורה 8 · confirmed
+- **c77** כל כתבי היד שלו ואוסף ספריו עלו באש.
+  - ציטוט: „In 1924 fire swept his home and destroyed all his books and manuscripts“
+  - [המכון לתרגום ספרות עברית (ITHL), שמואל יוסף עגנון](https://www.ithl.org.il/?p=715) · שורה 7 · confirmed
+- **c78** כל כתבי היד שלו ואוסף ספריו עלו באש.
+  - ציטוט: „האש כילתה את כתבי היד של עגנון“
+  - [ynet: האוצר הגנוז של עגנון: לראשונה ייחשפו הדפים ששרדו את האש](https://www.ynet.co.il/articles/0,7340,L-4942702,00.html) · שורה 8 · confirmed
+- **c81** עגנון היה לחתן פרס נובל הראשון של המדינה היהודית.
+  - ציטוט: „Agnon became Israel's first Nobel laureate when he received the literature prize in 1966.“
+  - [iEducation (israeled.org): S.Y. Agnon (1888-1970)](https://israeled.org/s-y-agnon-1888-1970) · שורה 1 · confirmed
+- **c82** במאי 1967 יצא עגנון לסיור בארצות הברית.
+  - ציטוט: „It was May 23, 1967, just a few months after Agnon was awarded the Nobel Prize in Literature.“
+  - [Jewish Journal: Agnon's 1967 trip to America](https://jewishjournal.com/?p=353381) · שורה 8 · confirmed
+- **c83** במאי 1967 יצא עגנון לסיור בארצות הברית.
+  - ציטוט: „in 1967 – on his first and only trip to America – Israeli author S.Y. Agnon stood before 1000 Americans“
+  - [Jewish Journal: Agnon's 1967 trip to America](https://jewishjournal.com/?p=353381) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי הארץ, עגנון הועמד לראשונה כמועמד לפרס נובל כבר ב-1947, אך זכה בפרס רק ב-1966.
+  - ציטוט: „had been formally suggested for the prize in 1947, 1949, 1951 and 1965“
+  - [Haaretz, War of the Words: The Intrigues Behind Israel's First Nobel Prize Win, 2017-01-23](https://www.haaretz.com/israel-news/culture/2017-01-23/ty-article/the-intrigues-behind-s-y-agnons-nobel-prize-win/0000017f-e864-dc91-a17f-fceda9610000) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי הארץ, ההחלטה הסופית על הזכייה התקבלה ב-20 באוקטובר 1966, ובסיום הישיבה הודיע אוסטרלינג לעיתונאים על הזוכים
+  - ציטוט: „The final decision was made on October 20 by vote“
+  - [Haaretz, War of the Words: The Intrigues Behind Israel's First Nobel Prize Win, 2017-01-23](https://www.haaretz.com/israel-news/culture/2017-01-23/ty-article/the-intrigues-behind-s-y-agnons-nobel-prize-win/0000017f-e864-dc91-a17f-fceda9610000) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** JTA, דיווח על הכרזת הזכייה, אוקטובר 1966 · press · https://www.jta.org/archive/israel-radio-reports-nobel-prize-in-literature-voted-to-s-y-agnon
+- **src2** NobelPrize.org, פרס נובל לספרות 1966, שמואל יוסף עגנון · official · https://www.nobelprize.org/prizes/literature/1966/agnon/
+- **src3** Institute for Jewish Ideas and Ideals, מאמר על עגנון · press · https://www.jewishideas.org/print/pdf/node/2846
+- **src4** JTA, עגנון וזקס מקבלים את הפרס ממלך שוודיה, דצמבר 1966 · press · https://jta.org/archive/s-y-agnon-miss-sachs-presented-with-nobel-prize-by-king-of-sweden
+- **src5** Jerusalem Post, כתבה על עגנון והנובל · press · https://www.jpost.com/features/in-thespotlight/article-287757
+- **src6** Jewish Press, Saul Jay Singer, עגנון ונלי זקס · press · https://jewishpress.com/nelly-sachs-and-shai-agnon-joint-recipients-of-the-nobel-prize-in-literature/
+- **src7** המכון לתרגום ספרות עברית (ITHL), שמואל יוסף עגנון · organisation · https://www.ithl.org.il/?p=715
+- **src9** Jewish Journal, עגנון וזקס · press · https://jewishjournal.com/culture/213022/
+- **src10** AJS Review (Cambridge University Press), Agnon in Germany 1912-1924: A Chapter of a Biography · reference · https://www.cambridge.org/core/journals/ajs-review/article/agnon-in-germany19121924-a-chapter-of-a-biography/9A9D4CC23314DC15B5822CA67DDBB8B6
+- **src11** ynet: האוצר הגנוז של עגנון: לראשונה ייחשפו הדפים ששרדו את האש · press · https://www.ynet.co.il/articles/0,7340,L-4942702,00.html
+- **src12** iEducation (israeled.org): S.Y. Agnon (1888-1970) · reference · https://israeled.org/s-y-agnon-1888-1970
+- **src13** Jewish Journal: Agnon's 1967 trip to America · press · https://jewishjournal.com/?p=353381
+- **src9001** Haaretz, War of the Words: The Intrigues Behind Israel's First Nobel Prize Win, 2017-01-23 · press · https://www.haaretz.com/israel-news/culture/2017-01-23/ty-article/the-intrigues-behind-s-y-agnons-nobel-prize-win/0000017f-e864-dc91-a17f-fceda9610000
+
+## תמונות (25)
+
+- **m1** דיוקן שחור-לבן של ש"י עגנון הקשיש חבוש כיפה שחורה; לפי תיאור Commons צולם ב-1966 בביתו בירושלים, כזוכה פרס נובל לספרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%95%D7%A8%D7%98%D7%A8%D7%98_%D7%A9%22%D7%99_%D7%A2%D7%92%D7%A0%D7%95%D7%9F_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Israeli GPO photographer · רישיון: Public domain
+- **m2** ארון הקבורה של עגנון נישא בידי אנשים במדים ובכובעים, בין קהל עומד, בדרך ללוויה בהר הזיתים בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Funeral_of_Shmuel_Yosef_Agnon_III.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: Public domain
+- **m3** דיוקן ישן מטושטש של ש"י עגנון, משנת 1921 לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Shmuel_Yosef_Agnon_Portrait_1921.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** ארון הקבורה עטוף בדגל ירושלים ובדגל ישראל, מוצג בחדר מועצת העירייה בירושלים, וסביבו עומדים אנשים וזרי פרחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Funeral_of_Shmuel_Yosef_Agnon_II.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: Public domain
+- **m5** דוד בן גוריון והרב הצבאי הראשי שלמה גורן צועדים בין קהל וצלמים בהלוויית עגנון בהר הזיתים, לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Funeral_of_Shmuel_Yosef_Agnon_I.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: Public domain
+- **m6** ש"י עגנון, חבוש כיפה ומשקפיים, כותב בעט על דפים ליד שולחן עם מנורה; לפי Commons צולם ב-1966.
+  - מקור: https://commons.wikimedia.org/wiki/File:Shai_agnon715.jpg · Wikimedia Commons · קרדיט: צילום: יכין הירש. אוסף דן הדני, הספרייה הלאומית · רישיון: Public domain
+- **m7** ש"י עגנון, ברוך קורצווייל ואורי צבי גרינברג עומדים יחד באירוע, מימין לשמאל לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Zvi_Greenberg%2C_Baruch_Kurzweil_and_Shai_Agnon.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m8** השם "עגנון" באותיות עבריות שחורות על שלט כתובת ברחוב ש"י עגנון בירושלים, לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Shmuel_Yosef_Agnon_%286852748585%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m9** בול אוקראיני-ישראלי משנת 2021 עם דיוקן של שמואל יוסף עגנון (1888–1970).
+  - מקור: https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1938.jpg · Wikimedia Commons · קרדיט: Roysma · רישיון: Public domain
+- **m10** נלי זקס מסדרת את עניבת הפפיון של עגנון בהכנות לחגיגות פרס נובל בשטוקהולם, לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nelly-Sachs-Samuel-Agnon.jpg · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: Public domain
+- **m17** מעטפה אוקראינית משנת 2008 עם דיוקן של עגנון וחותמת בוצ'אץ'
+  - מקור: https://commons.wikimedia.org/wiki/File:AgnonCover.jpg · Wikimedia Commons · קרדיט: Post of Ukraine, designer Heorhiy Varkach / Художник Георгий Варкач; originally scanned and uploaded by Vizu · רישיון: Public domain
+- **m18** שלט הרחוב "Agnonweg" בבאד הומבורג שבגרמניה, ובו הסבר קצר על עגנון
+  - מקור: https://commons.wikimedia.org/wiki/File:Agnonweg_Bad_Homburg_1.jpg · Wikimedia Commons · קרדיט: Der wilde bernd · רישיון: CC BY-SA 4.0
+- **m20** כריכת התרגום הגרמני של ספר מאת עגנון, "חנותו של מר לובלין", בהוצאת קיפנהויאר בלייפציג
+  - מקור: https://commons.wikimedia.org/wiki/File:Buchcover_Herrn_Lublins_Laden.jpg · Wikimedia Commons · קרדיט: Andreas Wolf 01 · רישיון: CC BY-SA 4.0
+- **m21** שלטי הרחוב "שדרות ש"י עגנון" ו"רחוב דוד פרישמן" בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Frishman_and_Shay_Agnon.jpg · Wikimedia Commons · קרדיט: zeevveez · רישיון: CC BY 2.0
+- **m22** אנדרטה לזכר עגנון בפארק הקור בבאד הומבורג, מעשה ידי דינה קונצה, 1993
+  - מקור: https://commons.wikimedia.org/wiki/File:Denkmal_Samuel_Agnon_Bad_Homburg.jpg · Wikimedia Commons · קרדיט: Karsten Ratzke · רישיון: Public domain
+- **m26** מגירת כרטיסיות עם הביבליוגרפיה של עגנון בארכיון הספרייה הלאומית בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:NLI_VIEW_486357_4778952911578_1675062349.jpg · Wikimedia Commons · קרדיט: יעל י · רישיון: CC BY-SA 3.0
+- **m28** ש"י עגנון בכיפה ומשקפיים, מחזיק עט ליד המצח
+  - מקור: https://commons.wikimedia.org/wiki/File:Writer_Shay_Agnon_003994219.jpg · Wikimedia Commons · קרדיט: Jachin Hirsch · רישיון: Public domain
+- **m29** בית המדרש להנצחת עגנון בתלפיות, ירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%9E%D7%93%D7%A8%D7%A9_%D7%9C%D7%94%D7%A0%D7%A6%D7%97%D7%AA_%D7%A2%D7%92%D7%A0%D7%95%D7%9F_%286857001499%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m30** דיפלומת פרס נובל של שמואל יוסף עגנון, 1966, בשפה השוודית
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%93%D7%99%D7%A4%D7%9C%D7%95%D7%9E%D7%AA_%D7%A0%D7%95%D7%91%D7%9C_%D7%A2%D7%92%D7%A0%D7%95%D7%9F.JPG · Wikimedia Commons · קרדיט: gal oren / גל אורן · רישיון: CC BY-SA 3.0
+- **m34** טלפון שחור ישן עם חוגה ופנקס פתוח, מוצגים בבית עגנון בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A2%D7%92%D7%A0%D7%95%D7%9F_%D7%9E%D7%9E%D7%AA%D7%99%D7%9F_%D7%9C%D7%98%D7%9C%D7%A4%D7%95%D7%9F.JPG · Wikimedia Commons · קרדיט: Isaac shweky · רישיון: CC BY-SA 3.0
+- **m35** הסופר ש"י עגנון עם הרב פרופ' פינחס פלאי ופנינה פלאי בביתם
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%99%D7%A0%D7%97%D7%A1_%D7%95%D7%A4%D7%A0%D7%99%D7%A0%D7%94_%D7%A4%D7%9C%D7%90%D7%99_%D7%A2%D7%9D_%D7%94%D7%A1%D7%95%D7%A4%D7%A8_%D7%A2%D7%92%D7%A0%D7%95%D7%9F%2C_%D7%91%D7%91%D7%99%D7%AA%D7%9D.jpg · Wikimedia Commons · קרדיט: שמעון נהר · רישיון: CC BY-SA 3.0
+- **m36** שולחן הכתיבה של עגנון בבית עגנון: מכונת כתיבה, ספרים וחפצים אישיים
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%9B%D7%AA%D7%99%D7%91%D7%94_%D7%A9%D7%9C_%D7%94%D7%A1%D7%95%D7%A4%D7%A8_%D7%A9%22%D7%99_%D7%A2%D7%92%D7%A0%D7%95%D7%9F.JPG · Wikimedia Commons · קרדיט: Isaac shweky · רישיון: CC BY-SA 3.0
+- **m38** גשר על נהר סטריפה בבוצ'אץ' בחורף, בצילום משנת 1915 לערך
+  - מקור: https://commons.wikimedia.org/wiki/File:Strassenbr%C3%BCcke_%C3%BCber_die_Strypa%2C_im_s%C3%BCdlichen_Teile_von_BUCZACZ_wurde_von_den_Russen_gelegentlich_des_R%C3%BCckzuges_am_2.IV.1915_vollkommen_abgebrannt_und_von_der_eigenen_Pionierkompagnie_in_3_Tagen_wieder_%28BildID_15534693%29.jpg · Wikimedia Commons · קרדיט: K.u.k. Kriegspressequartier, Lichtbildstelle - Wien · רישיון: Public domain
+- **m39** גלויה ישנה של בוצ'אץ': הגשר על נהר סטריפה, לפני מלחמת העולם הראשונה
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D1%87%D0%B0%D1%87._%D0%9C%D1%96%D1%81%D1%82_%D0%BD%D0%B0_%D0%A1%D1%82%D1%80%D0%B8%D0%BF%D1%96_-_Buczacz._Most_na_Strypie.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY-SA 4.0
+- **m40** כיכר מיידן וולי, הכיכר המרכזית של בוצ'אץ' (בעבר כיכר הרינוק), בשנת 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Rynok_square._Buchach._26.10.2013.jpg · Wikimedia Commons · קרדיט: Бучач-Львів · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m11** דיווח של כאן חדשות על הענקת פרס נובל לעגנון בחנוכה, עם קטעים מדבריו בעברית על בימת הטקס בשוודיה. · https://www.youtube.com/watch?v=Rf4VOFEnS9o · כאן | חדשות - תאגיד השידור הישראלי
+- **m12** קטע מארכיון המדינה שבו עגנון מתבשר בשידור חי על זכייתו בפרס נובל לספרות. · https://www.youtube.com/watch?v=z2AkzCKAiMw · לני פנסו-ניר
+- **m13** נאום הקבלה של עגנון בטקס פרס נובל בשטוקהולם ב-10 בדצמבר 1966, בהעלאת בית עגנון בירושלים. · https://www.youtube.com/watch?v=ST8J9vrBvoA · Beit Agnon בית עגנון בירושלים
+- **m14** תיעוד ארכיוני של הענקת פרס נובל לסופר ש"י עגנון. · https://www.youtube.com/watch?v=pBm2ZaE4Av0 · Ron Nostalgy
+- **m15** סרט דוקומנטרי של כאן 11 על חייו של עגנון, זוכה פרס נובל לספרות עברית, על נישואיו לאסתר ועל יחסיהם. · https://www.youtube.com/watch?v=L0alFJmTftM · כאן 11 - תאגיד השידור הישראלי
+
+## מחלוקות (2)
+
+- באיזו שנה נולד עגנון?
+  - לפי אתר פרס נובל, עגנון נולד ב-17 ביולי 1888 ‹c51›
+  - לפי הרב סקס, ברשומות ההיסטוריות עגנון נולד בקיץ 1887 ‹c52›
+  - לפי הרב סקס, עגנון עצמו טען שנולד בתשעה באב 1888, והטשטוש קשור כנראה לניסיונות להתחמק מגיוס ‹c53›
+- באיזו שנה הגיע עגנון לארץ ישראל לראשונה?
+  - לפי אתר נובל, עגנון עבר ליפו ב-1907 ‹c54›
+  - לפי הרב בוסקילה, עגנון עבר לפלשתינה ב-1908 ‹c56›
+  - לפי JTA, עגנון הגיע לפלשתינה ב-1909 ‹c55›
+
+## מה לא נמצא
+
+- לפי הרב סקס, שר החוץ אבא אבן סבר שעליו לתרום לעיצוב נאומו של עגנון, אך עגנון השיב לו, כפי שמסופר, שכאשר יקבל את פרס נובל יוכל לכתוב את נאום הקבלה שלו, וכתב את נאומו בעצמו.
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): באיזו שנה עבר עגנון לגרמניה? · https://www.cambridge.org/core/journals/ajs-review/article/agnon-in-germany19121924-a-chapter-of-a-biography/9A9D4CC23314DC15B5822CA67DDBB8B6
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://nli.org.il/en/archives/NNL_ARCHIVE_AL990036076040205171/NLI
+- המקור לא נפתח בהורדה: https://www.britannica.com/biography/S-Y-Agnon
+- מחלוקת שנרשמה במחקר: תאריך הלידה: 8.8.1887 (לפי התאריך העברי) לעומת 17.7.1888 במקורות אחרים.
+- מחלוקת שנרשמה במחקר: הפרס חולק עם נלי זקס, ולכן עגנון לא זכה בו לבדו.
+- מחלוקת שנרשמה במחקר: הניסוח 'הסופר העברי הראשון' מדויק יותר מ'הישראלי הראשון בספרות'. מקורות מסוימים כותבים שהוא הישראלי הראשון שזכה בנובל בכל תחום.

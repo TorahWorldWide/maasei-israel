@@ -1,0 +1,272 @@
+# דף מידע: סידני ברנר והפיכת תולעת ה-C. elegans לאורגניזם מודל
+
+`sydney-brenner-c-elegans-model` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (53)
+
+- **c21** פרס נובל ברפואה או פיזיולוגיה לשנת 2002 הוענק במשותף לסידני ברנר, ה' רוברט הורביץ וג'ון סולסטון.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 2002 was awarded jointly to Sydney Brenner, H. Robert Horvitz and John E. Sulston“
+  - [NobelPrize.org, פרס נובל ברפואה 2002 – סיכום](https://www.nobelprize.org/prizes/medicine/2002/summary/) · שורה 13 · confirmed
+- **c12** ברנר סיפר שהתעניין במערכת העצבים ורצה למצוא מערכת ניסויית פשוטה שתראה כיצד נבנים מוחות.
+  - ציטוט: „I was far more interested in finding a simple experimental system which might tell me how brains were constructed“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 14 · confirmed
+- **c15** לפי Nature, ברנר בחר בתולעת כי היא מורכבת יותר מאורגניזמים מובנים כמו חיידקים, אך פשוטה מספיק למחקר מעמיק.
+  - ציטוט: „Brenner chose the worm because it was more complex than other well-understood organisms, such as bacteria, yet still simple enough to study in depth.“
+  - [BioEd Online / Nature News, 2019](https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/) · שורה 4 · confirmed
+- **c16** לפי אנציקלופדיית בריטניקה, התולעת שקופה, מה שמאפשר לעקוב אחר חלוקות תאים במיקרוסקופ, מתרבה במהירות וזולה לתחזוקה.
+  - ציטוט: „Moreover, the animal is transparent, which allows scientists to follow cell divisions under a microscope; it reproduces quickly; and it is inexpensive to maintain.“
+  - [Encyclopaedia Britannica, Sydney Brenner](https://www.britannica.com/biography/Sydney-Brenner) · שורה 21 · confirmed
+- **c14** לפי Nature, אחד מהישגיו הבולטים של ברנר היה הפיכת תולעת הנמטודה C. elegans למערכת מודל למחקר מחלות אדם בשנות ה-60 וה-70, מה שפתח תחום מחקר חדש.
+  - ציטוט: „Among Brenner’s most notable achievements was turning the Caenorhabditis elegans nematode worm into a model system for human-disease research in the 1960s and 1970s, which sparked a new field of research.“
+  - [BioEd Online / Nature News, 2019](https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/) · שורה 3 · confirmed
+- **c20** לפי קרן סימונס, סולסטון והורביץ, פוסט-דוקטורנטים במעבדה, עקבו אחר שושלת כל 959 התאים של התולעת הבוגרת ושל תאי עובר.
+  - ציטוט: „Sulston and Robert Horvitz, another postdoctoral fellow in the lab, also traced the lineage of all 959 cells of the adult worm as well as those of embryo cells.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 15 · confirmed
+- **c3** לפי ארכיון ההיסטוריה של דרום אפריקה, ברנר נולד בגרמיסטון, סמוך ליוהנסבורג, להורים יהודים ב-13 בינואר 1927.
+  - ציטוט: „Sydney Brenner was born in Germiston, close to Johannesburg, to Jewish parents on 13 January 1927.“
+  - [South African History Online, Sydney Brenner](https://www.sahistory.org.za/people/sydney-brenner) · שורה 2 · confirmed
+- **c40** לפי הלאופולדינה, התולעת באורך מילימטר אחד, שקופה וחיה כ-20 ימים.
+  - ציטוט: „The worm is just one millimetre long, is transparent and has a life expectancy of 20 days.“
+  - [Leopoldina, Sydney Brenner](https://www.leopoldina.org/en/members/member-list/detail/sydney-brenner) · שורה 16 · confirmed
+- **c18** לפי קרן סימונס, ב-1974, עשר שנים אחרי תחילת העבודה על התולעת, ברנר פרסם מאמר שתיאר כ-300 מוטנטים.
+  - ציטוט: „In 1974, 10 years after beginning work on the worm, Brenner published a paper describing some 300 mutants.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 13 · confirmed
+- **c53** לפי קרן סימונס, מאמר 1974 היה המאמר המשפיע ביותר של ברנר, עם יותר מ-6,000 ציטוטים.
+  - ציטוט: „This proved to be his most influential paper, having garnered more than 6,000 citations to date.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 13 · confirmed
+- **c44** לפי Nature, מאגר PubMed מונה כ-15,000 מאמרים בעשור האחרון שמזכירים את התולעת.
+  - ציטוט: „research database PubMed lists some 15,000 papers published in the past decade that include a reference to the worm“
+  - [BioEd Online / Nature News, 2019](https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/) · שורה 4 · confirmed
+- **c47** לפי הלאופולדינה, ב-1963 ברנר תיאר בבקשה את התולעת כאורגניזם טוב למחקרו.
+  - ציטוט: „In 1963, Brenner described the worm, in an application, as a good organism for his research.“
+  - [Leopoldina, Sydney Brenner](https://www.leopoldina.org/en/members/member-list/detail/sydney-brenner) · שורה 16 · confirmed
+- **c1** ברנר סיפר שהוריו היו מהגרים יהודים ממזרח אירופה: אביו הגיע לדרום אפריקה מליטא ב-1910 ואמו מלטביה ב-1922.
+  - ציטוט: „My parents were Jewish immigrants from Eastern Europe; my father came to South Africa from Lithuania in 1910, my mother, from Latvia, in 1922.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 2 · confirmed
+- **c5** ברנר סיפר שאביו היה סנדלר ושביתם הראשון היה בחדרים בחלקה האחורי של החנות שלו.
+  - ציטוט: „My father was a shoe repairer and our first home was in some rooms at the back of his shop.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 2 · confirmed
+- **c6** ברנר סיפר שמועצת העיירה גרמיסטון העניקה לו מלגה של 60 פאונד בשנה שאפשרה לו ללמוד רפואה באוניברסיטת ויטווטרסראנד ביוהנסבורג.
+  - ציטוט: „the Town Council of Germiston gave me a bursary of 60 pounds per year that allowed me to go to the University of the Witwatersrand in Johannesburg to study medicine“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 4 · confirmed
+- **c7** ברנר סיפר שבשנתו האחרונה ללימודי הרפואה נכשל ברפואה, בקושי עבר כירורגיה, וקיבל ציון מצטיין במיילדות וגינקולוגיה.
+  - ציטוט: „In my final year I failed Medicine, scraped through Surgery but got a First Class in the third subject, Obstetrics and Gynecology.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 6 · confirmed
+- **c8** ברנר סיפר שבאוקספורד הוא וחבריו היו זרים פי שלושה: מדענים, סטודנטים למחקר וקולוניאלים.
+  - ציטוט: „I and the others were outsiders three times over; we were scientists, we were research students and we were colonials.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 7 · confirmed
+- **c9** ברנר סיפר שברגע שראה את מודל ה-DNA ושמע על זיווג הבסיסים הבין שזה המפתח לבעיות שנראו בלתי פתירות בביולוגיה.
+  - ציטוט: „The moment I saw the model and heard about the complementing base pairs I realized that it was the key to understanding all the problems in biology we had found intractable“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 9 · confirmed
+- **c10** ברנר סיפר שפרנסיס קריק פעל להשגת משרה עבורו ביחידה של מועצת המחקר הרפואי בקיימברידג', ובדצמבר 1956 עזב לאנגליה.
+  - ציטוט: „Francis worked hard to get me an appointment at the Medical Research Council Unit in Cambridge and in December 1956 we left South Africa for a new career in England.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 14 · confirmed
+- **c11** ברנר סיפר שחלק משרד עם קריק במשך 20 שנה ושמשיחותיהם נולדו רעיונות רבים, נכונים ולא נכונים.
+  - ציטוט: „I spent 20 years sharing an office with Francis Crick and many new and exciting ideas (both right and wrong) were generated from our conversations.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 14 · confirmed
+- **c51** קריק כתב שברנר היה טוב ממנו בהמצאת ניסויים חדשים, ושהוא עצמו שימש בעיקר כמבקר ומבהיר.
+  - ציטוט: „He was much better than I at thinking up novel experiments. My role was more that of a critic and clarifier.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 7 · confirmed
+- **c23** לפי קרן סימונס, הניסוי המפורסם ביותר של ברנר, ב-1960 עם פרנסואה ז'קוב במעבדת מזלסון בקלטק, הוכיח את קיומו של mRNA.
+  - ציטוט: „Brenner’s most famous experiment, carried out in 1960 with French biologist François Jacob in Matthew Meselson’s laboratory at the California Institute of Technology, demonstrated the existence of messenger RNA“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 10 · confirmed
+- **c24** לפי Asian Scientist, ב-1961 ברנר, קריק ואחרים השתמשו במערכת בקטריופאג' כדי להראות שהקוד הגנטי מורכב משלשות שאינן חופפות.
+  - ציטוט: „In 1961, Brenner, Crick and others used a bacteriophage system to show that the genetic code is composed of non-overlapping triplets.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 21 · confirmed
+- **c22** לפי Nature, ברנר יחד עם קריק ואחרים הראה שהקוד הגנטי בנוי משלשות נוקלאוטידים הנקראות קודונים.
+  - ציטוט: „alongside Francis Crick and others, he worked out that the genetic code of DNA is made up of a series of triplets of nucleotides called codons“
+  - [BioEd Online / Nature News, 2019](https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/) · שורה 5 · confirmed
+- **c52** לפי Nature, ב-1964 ברנר היה חבר מייסד של ארגון EMBO.
+  - ציטוט: „In 1964, Brenner became a founding member of the European Molecular Biology Organization“
+  - [BioEd Online / Nature News, 2019](https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/) · שורה 9 · confirmed
+- **c13** לפי קרן סימונס, ברנר כתב לפרוץ שהוא רוצה 'לביית' אורגניזם מטאזואי קטן כדי לחקור התפתחות ישירות.
+  - ציטוט: „like to tame a small metazoan organism to study development directly.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 12 · confirmed
+- **c19** לפי קרן סימונס, מעבדתו של ברנר מיפתה את חיווט מערכת העצבים של התולעת במיקרוסקופ אלקטרונים, מה שהוביל ב-1986 למונוגרפיה בת 340 עמודים.
+  - ציטוט: „Brenner’s lab also began mapping the wiring of the worm’s nervous system using electron microscopy, an epic endeavor that led to a 340-page monograph in 1986“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 15 · confirmed
+- **c17** לפי בריטניקה, מוות תאים מתוכנת מסלק 131 תאים ב-C. elegans, כך שבבוגרים נותרים 959 תאי גוף.
+  - ציטוט: „programmed cell death eliminates 131 cells in C. elegans, so that adults wind up with 959 body cells“
+  - [Encyclopaedia Britannica, Sydney Brenner](https://www.britannica.com/biography/Sydney-Brenner) · שורה 21 · confirmed
+- **c42** לפי Asian Scientist, החוקרים זיהו גנים השולטים במוות תאים מתוכנת בתולעים, ופתחו דרך לחקר ויסותו בבני אדם.
+  - ציטוט: „The researchers identified genes that control programmed cell death in worms, laying the ground for studying its regulation in humans.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 26 · confirmed
+- **c41** לפי הלאופולדינה, הבנת מוות תאים חשובה לרפואה כי תהליכי אפופטוזה מעורבים במחלות רבות, כולל מחלות לב ומחלות ניווניות.
+  - ציטוט: „Insights into cell death are very important for medicine, because apoptotic processes are involved in many diseases, such as heart disease and neurodegenerative conditions like Alzheimer’s and Parkinson’s diseases.“
+  - [Leopoldina, Sydney Brenner](https://www.leopoldina.org/en/members/member-list/detail/sydney-brenner) · שורה 17 · confirmed
+- **c27** לפי רשימת הלאופולדינה, ברנר קיבל ב-1987 את פרס הארווי של הטכניון – מכון טכנולוגי לישראל.
+  - ציטוט: „1987 Harvey Prize, Technion - Israel Institute of Technology“
+  - [Leopoldina, Sydney Brenner](https://www.leopoldina.org/en/members/member-list/detail/sydney-brenner) · שורה 37 · confirmed
+- **c28** לפי Asian Scientist, בביקור בסינגפור ב-1984 אמר ברנר לראש הממשלה לי קואן יו שאם לא יעשו מוסד מחקר כזה יישארו אומה של טכנאים.
+  - ציטוט: „Prime Minister, if you don’t do something like this, you will remain a nation of technicians.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 34 · confirmed
+- **c30** לפי קרן סימונס, בעידודו של ברנר ממשלת סינגפור התמקדה במחקר ביולוגי בסיסי, פתחה מכון ב-1987 והשלימה את הביופוליס ב-2003.
+  - ציטוט: „With Brenner’s encouragement, the Singapore government chose to focus on basic biological research, opening the Institute for Molecular and Cell Biology in 1987 and completing Biopolis, a 2.5-million-square-foot research complex, in 2003.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 27 · confirmed
+- **c29** לפי Asian Scientist, ב-2003 ברנר הוכרז אזרח כבוד של סינגפור על תרומתו לשילוב המדינה במפת המחקר הביו-רפואי העולמית.
+  - ציטוט: „In 2003, he was made an honorary citizen in recognition of his contributions towards putting Singapore on the biomedical research world map.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 35 · confirmed
+- **c34** לפי Genome Research, גנום הפוגו רוצף ופורסם ב-2002 בידי קונסורציום בינלאומי שהוקם והובל בידי ברנר.
+  - ציטוט: „The whole-genome of fugu was sequenced and published in 2002 (Aparicio et al. 2002) by an international consortium assembled and led by Sydney“
+  - [Genome Research, Sydney Brenner—a personal perspective, 2019](https://genome.cshlp.org/content/29/6/vii.short) · שורה 11 · confirmed
+- **c33** לפי Asian Scientist, ברנר כינה את גנום הפוגו 'הגנום המוזל' משום שהציע הנחה של 90 אחוזים בעלות הריצוף.
+  - ציטוט: „Brenner dubbed it the “discount genome,” as it offered researchers a 90 percent discount on the cost of sequencing.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 30 · confirmed
+- **c32** לפי Asian Scientist, ברנר פיתח עם סם אלטר שיטה לריצוף מקבילי של מולקולות DNA על חרוזים מיקרוסקופיים.
+  - ציטוט: „Together with Applied Biosystems founder Sam Eletr, he developed a technique for sequencing large numbers of DNA molecules in parallel by anchoring them to microscopic beads.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 31 · confirmed
+- **c45** ברנר סיפר שב-1995 ייסד את המכון למדעים מולקולריים במימון מתנה מחברת פיליפ מוריס.
+  - ציטוט: „In 1995, I founded The Molecular Sciences Institute with a gift from the Philip Morris Company“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 15 · confirmed
+- **c46** לפי בריטניקה, ב-1996 ברנר ייסד את המכון למדעים מולקולריים שבקליפורניה.
+  - ציטוט: „In 1996 he founded the California-based Molecular Sciences Institute“
+  - [Encyclopaedia Britannica, Sydney Brenner](https://www.britannica.com/biography/Sydney-Brenner) · שורה 20 · confirmed
+- **c38** ברנר כתב שמדען צריך להישפט לפי איכות האנשים שעזר לגדל ולא לפי פרסים או כבוד.
+  - ציטוט: „I believe that a scientist should be judged by the quality of the people he has helped to produce and not by prizes or other honours bestowed on him.“
+  - [NobelPrize.org, Sydney Brenner – Biographical, 2002](https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/) · שורה 16 · confirmed
+- **c50** לפי Asian Scientist, ברנר היה נשוי למאי 58 שנים עד מותה ב-2010.
+  - ציטוט: „Brenner, who was married to his wife May for 58 years until her death in 2010“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 43 · confirmed
+- **c39** לפי Asian Scientist, ברנר מת בסינגפור ב-5 באפריל 2019 בגיל 92.
+  - ציטוט: „died on April 5, 2019 in Singapore. He was 92.“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 9 · confirmed
+- **c37** לפי קרן סימונס, ברנר רואה במינויו למנהל המעבדה ב-1979 אחת הטעויות הגדולות בחייו.
+  - ציטוט: „In 1979, Brenner became director of the LMB, a move he considers one of the worst mistakes of his life.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 25 · confirmed
+- **c35** לפי קרן סימונס, מתנגדי גישת הריצוף של אזורים מקודדים טענו שהיא תחמיץ אזורים לא מקודדים השולטים בביטוי גנים.
+  - ציטוט: „Opponents argued this approach would miss noncoding regions that include sequences controlling gene expression.“
+  - [Simons Foundation, Science Lives: Sydney Brenner](https://www.simonsfoundation.org/?p=9492) · שורה 23 · confirmed
+- **c36** לפי Genome Research, ברנר ענה בהומור שהוא שינה את דעתו ועכשיו הוא חושב ש-98% מהגנום האנושי הם 'זבל'.
+  - ציטוט: „No, I have changed my mind. Now I think that only 98% of the human genome is junk.“
+  - [Genome Research, Sydney Brenner—a personal perspective, 2019](https://genome.cshlp.org/content/29/6/vii.short) · שורה 13 · confirmed
+- **c54** סידני ברנר היה לפי המכלול ביולוג יהודי-דרום אפריקאי, ואחד משלושת זוכי פרס נובל ברפואה או פיזיולוגיה לשנת 2002.
+  - ציטוט: „Sydney Brenner was born in Germiston, close to Johannesburg, to Jewish parents on 13 January 1927.“
+  - [South African History Online: Sydney Brenner](https://sahistory.org.za/people/sydney-brenner) · שורה 2 · confirmed
+- **c55** סידני ברנר היה לפי המכלול ביולוג יהודי-דרום אפריקאי, ואחד משלושת זוכי פרס נובל ברפואה או פיזיולוגיה לשנת 2002.
+  - ציטוט: „In 2002 Brenner, H. Robert Horvitz and John E. Sulston were awarded the Nobel Prize for Physiology or Medicine“
+  - [South African History Online: Sydney Brenner](https://sahistory.org.za/people/sydney-brenner) · שורה 9 · confirmed
+- **c56** לפי המכלול, האב היגר כדי לחמוק מגיוס לצבא הצאר.
+  - ציטוט: „And my father actually left to escape conscription to the army“
+  - [Web of Stories: Sydney Brenner, interview (my father came from Lithuania)](https://www.webofstories.com/play/13214) · שורה 40 · confirmed
+- **c57** לפי המכלול, האב היגר כדי לחמוק מגיוס לצבא הצאר.
+  - ציטוט: „My father came from Lithuania, and he came to South Africa in 1910.“
+  - [Web of Stories: Sydney Brenner, interview (my father came from Lithuania)](https://www.webofstories.com/play/13214) · שורה 40 · confirmed
+- **c61** לפי המכלול, הוא הדריך את ממשלת סינגפור בשלבים הראשונים של המחקר הביו-רפואי שלה.
+  - ציטוט: „Brenner had been advising the Singapore government on scientific policy since the early 1980s“
+  - [Asian Scientist, הספד, 2019](https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/) · שורה 33 · confirmed
+- **c62** לפי המכלול, נמטודה קרובה נקראת היום על שמו: Caenorhabditis brenneri.
+  - ציטוט: „was honored in 2007, when a closely related nematode—C. brenneri—was named after him.“
+  - [Salk Institute: Inside Salk, In memoriam (Sydney Brenner)](https://insidearchive.salk.edu/fall-2019/in-memoriam/) · שורה 7 · confirmed
+- **c63** לפי המכלול, ברנר היה הראשון שהשתמש, ב-1965, בתולעת הנימית C. elegans לצורכי מחקר גנטי, נוירוביולוגי וביולוגיה התפתחותית.
+  - ציטוט: „By about 1965, I managed to free myself from that and started this serious work on the nematode.“
+  - [Lasker Foundation: Sydney Brenner, Genetic code, C. elegans and recombinant DNA](https://laskerfoundation.org/winners/genetic-code-c-elegans-and-recombinant-dna/) · שורה 101 · confirmed
+- **c64** לפי המכלול, ברנר היה הראשון שהשתמש, ב-1965, בתולעת הנימית C. elegans לצורכי מחקר גנטי, נוירוביולוגי וביולוגיה התפתחותית.
+  - ציטוט: „He turned to embryonic development and the nervous system.“
+  - [Lasker Foundation: Sydney Brenner, Genetic code, C. elegans and recombinant DNA](https://laskerfoundation.org/winners/genetic-code-c-elegans-and-recombinant-dna/) · שורה 9 · confirmed
+
+## מקורות (13)
+
+- **src2** NobelPrize.org, פרס נובל ברפואה 2002 – סיכום · official · https://www.nobelprize.org/prizes/medicine/2002/summary/
+- **src3** NobelPrize.org, Sydney Brenner – Biographical, 2002 · official · https://www.nobelprize.org/prizes/medicine/2002/brenner/biographical/
+- **src4** BioEd Online / Nature News, 2019 · press · https://bioedonline.org/news/nature-news-archive/geneticist-sydney-brenner-who-made-tiny-worm-a-scientific-legend-dies/
+- **src5** Encyclopaedia Britannica, Sydney Brenner · reference · https://www.britannica.com/biography/Sydney-Brenner · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src6** Simons Foundation, Science Lives: Sydney Brenner · press · https://www.simonsfoundation.org/?p=9492
+- **src7** South African History Online, Sydney Brenner · reference · https://www.sahistory.org.za/people/sydney-brenner
+- **src8** Leopoldina, Sydney Brenner · organisation · https://www.leopoldina.org/en/members/member-list/detail/sydney-brenner
+- **src9** Asian Scientist, הספד, 2019 · press · https://www.asianscientist.com/2019/04/topnews/sydney-brenner-nobel-laureate-dies-92-c-elegans-obituary/
+- **src10** Genome Research, Sydney Brenner—a personal perspective, 2019 · press · https://genome.cshlp.org/content/29/6/vii.short
+- **src11** South African History Online: Sydney Brenner · reference · https://sahistory.org.za/people/sydney-brenner
+- **src12** Web of Stories: Sydney Brenner, interview (my father came from Lithuania) · video · https://www.webofstories.com/play/13214
+- **src13** Salk Institute: Inside Salk, In memoriam (Sydney Brenner) · organisation · https://insidearchive.salk.edu/fall-2019/in-memoriam/
+- **src14** Lasker Foundation: Sydney Brenner, Genetic code, C. elegans and recombinant DNA · organisation · https://laskerfoundation.org/winners/genetic-code-c-elegans-and-recombinant-dna/
+
+## תמונות (28)
+
+- **m2** ברנר בכיסא גלגלים מדבר עם שני גברים ליד קיר תערוכה עם שערי כתבי עת; לפי Commons, בסיור במטה BGI בשנזן, נובמבר 2010.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wang_Jian_showing_Sydney_Brenner_around_BGI.jpg · Wikimedia Commons · קרדיט: Scotted400 · רישיון: CC BY-SA 4.0
+- **m4** ברנר עומד מול לוח לבן עם מחשב נייד ומדבר; לפי Commons, באוקינאווה בדצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sydney_Brenner_OIST_2008_%2833208371153%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m5** תקריב של פניו של סידני ברנר בעת דיבור; לפי Commons, באוקינאווה בדצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sydney_Brenner_OIST_2008_%2833208371153%29_%28cropped%29_%282%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m6** ברנר מרצה מול קהל, ועל הלוח שמאחוריו רשומות נוסחאות וגרף; לפי Commons, באוקינאווה בדצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sydney_Brenner_OIST_2008_%2833635364660%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m7** ברנר מדבר ומחווה בידו בכיתה, כשחלק מהקהל נראה מאחור; לפי Commons, באוקינאווה בדצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sydney_Brenner_OIST_2008_%2833863699182%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m8** ברנר עומד ליד לוח לבן ומדבר אל קהל סטודנטים; לפי Commons, באוקינאווה בדצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sydney_Brenner_OIST_2008_%2833635369620%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m9** ברנר יושב בקהל באירוע בחוץ, בין אנשים נוספים; לפי Commons, בטקס ההשקה של המכון באוקינאווה ב-2011 עם אקיטו אאימה וטורסטן ויזל.
+  - מקור: https://commons.wikimedia.org/wiki/File:OIST_Inauguration_Ceremony_2011%2C_Akito_Arima%2C_Sydney_Brenner%2C_and_Torsten_Wiesel_%2833893830242%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m10** ברנר מחייך קלות בין אנשים היושבים בטקס בחוץ; לפי Commons, טקס ההשקה של המכון באוקינאווה ב-2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:OIST_Inauguration_Ceremony_2011%2C_Akito_Arima%2C_Sydney_Brenner%2C_and_Torsten_Wiesel_%2834010250946%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m11** ברנר מחזיק מיקרופון ומדבר ליד שלט של המכון; לפי Commons, בסימפוזיון באוקינאווה ב-2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brenner_Symposium_%2833921446571%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m12** ברנר עם מיקרופון בידו ליד שלט של המכון; לפי Commons, בסימפוזיון באוקינאווה ב-2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brenner_Symposium_%2833921444151%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m13** צילום קבוצתי של ברנר עם מקל הליכה, עומד בין אנשים בחדר; לפי Commons, בפגישה עם ראש ממשלת יפן טארו אאסו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Japan_Taro_Aso_%2833178352854%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m14** תולעי C. elegans חיות במיקרוסקופ, עם נוירונים זוהרים בירוק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Varbuss.jpg · Wikimedia Commons · קרדיט: Heiti Paves · רישיון: CC BY-SA 3.0
+- **m20** סידני ברנר מרצה בפני קהל באולם הרצאות במכון למדע וטכנולוגיה באוקינאווה, דצמבר 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:Winter_Course_%2833635368590%29.jpg · Wikimedia Commons · קרדיט: OIST from Onna Village, Japan · רישיון: CC BY 2.0
+- **m21** צילום מיקרוסקופ אלקטרונים של מעי תולעת C. elegans שנדבקה בחיידק Bacillus thuringiensis.
+  - מקור: https://commons.wikimedia.org/wiki/File:%27%27Caenorhabditis_elegans%27%27_intestine_infected_with_%27%27Bacillus_thuringiensis%27%27.jpg · Wikimedia Commons · קרדיט: Joe Lange, Schulenburg Lab · רישיון: CC BY-SA 4.0
+- **m22** תולעת C. elegans במיקרוסקופ, עם גרעיני תאים זוהרים בצהוב ובכחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:2007_May.tif · Wikimedia Commons · קרדיט: Ploscompbiol · רישיון: CC BY-SA 4.0
+- **m23** תולעת C. elegans בוגרת במיקרוסקופ, גופה שקוף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg · Wikimedia Commons · קרדיט: The original uploader was Kbradnam at English Wikipedia. (Original text: Zeynep F. Altun, Editor of www.wormatlas.org) · רישיון: CC BY-SA 2.5
+- **m24** איור אנטומי של נמטודה מתוך כתב עת זואולוגי משנת 1900.
+  - מקור: https://commons.wikimedia.org/wiki/File:Archives_de_zoologie_exp%C3%A9rimentale_et_g%C3%A9n%C3%A9rale_%281900%29_%2820139214309%29.jpg · Wikimedia Commons · קרדיט: Centre national de la recherche scientifique (France); Lacaze-Duthiers, Henri de, 1821-1901 · רישיון: No restrictions
+- **m25** תולעי C. elegans בשדה ראייה עגול של מיקרוסקופ.
+  - מקור: https://commons.wikimedia.org/wiki/File:C._elegans_we_looked_in_class.jpg · Wikimedia Commons · קרדיט: Cannedfoods · רישיון: CC BY 4.0
+- **m26** תולעי C. elegans על צלחת גידול, בצילום דרך מיקרוסקופ סטריאו.
+  - מקור: https://commons.wikimedia.org/wiki/File:C._elegans%2C_model_organism_in_life_sciences_%2828703152561%29.jpg · Wikimedia Commons · קרדיט: ZEISS Microscopy from Germany · רישיון: CC BY 2.0
+- **m27** שלוש תולעי C. elegans שקופות במיקרוסקופ, עם ביצים סמוך לאחת מהן.
+  - מקור: https://commons.wikimedia.org/wiki/File:C._elegns_DIC_l.jpg · Wikimedia Commons · קרדיט: kdfj · רישיון: CC BY-SA 3.0
+- **m28** תולעת C. elegans שקופה, שמאגרי השומן בה נצבעו באדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Caenorhabditis_elegans_Oil-Red-o.tif · Wikimedia Commons · קרדיט: Tormikotkas · רישיון: CC BY-SA 3.0
+- **m29** תולעי C. elegans על צלחת גידול, בשדה ראייה עגול של מיקרוסקופ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Caenorhabditis_elegans_under_a_light_microscope_01.jpg · Wikimedia Commons · קרדיט: Gannu03 · רישיון: CC BY-SA 4.0
+- **m31** תולעת C. elegans מסולסלת הזוהרת בירוק במיקרוסקופ פלואורסצנציה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fluorescence_microscopic_nematode.jpg · Wikimedia Commons · קרדיט: Dineshbabudb · רישיון: CC BY-SA 4.0
+- **m32** תולעי C. elegans בשלבי התפתחות שונים, ובשלושה מהנוירונים שלהן סמן ירוק זוהר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Varbussid.jpg · Wikimedia Commons · קרדיט: Heiti Paves · רישיון: CC BY-SA 4.0
+- **m33** דיוקן של ג'ון סאלסטון, זקן לבן ומשקפיים, מחייך קלות.
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Sulston_%282008%29.jpg · Wikimedia Commons · קרדיט: Arienette22 · רישיון: CC BY-SA 3.0
+- **m35** סר ג'ון סאלסטון נשען על מעקה במרפסת, ברקע עצים ואגם.
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Sulston_copy.jpg · Wikimedia Commons · קרדיט: Jane Gitschier · רישיון: CC BY 2.5
+- **m36** ג'ון סאלסטון מחייך, יושב ליד שולחן עם ניירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:John_Sulston.jpg · Wikimedia Commons · קרדיט: PLoS · רישיון: CC BY 3.0
+- **m37** ג'ון סאלסטון עומד ליד קיר עץ, עם תג שם על החזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sulston%2C_John_Edward_%281942%29.jpg · Wikimedia Commons · קרדיט: John Wilbanks · רישיון: CC BY-SA 2.0
+
+## סרטונים (5)
+
+- **m15** ריאיון של קרן סימונס עם ברנר, שבו הוא מדבר על העבודה עם התולעת C. elegans. · https://www.youtube.com/watch?v=eFsobd3zY9s · Simons Foundation
+- **m16** ברנר מספר ב-Web of Stories על הקשר בין פרויקט הגנום האנושי לבין C. elegans. · https://www.youtube.com/watch?v=E5ueJJUJh7Q · Web of Stories - Life Stories of Remarkable People
+- **m17** ברנר מספר ב-Web of Stories על התפטרותו מניהול המעבדה ועל חזרתו להתעניין במערכת העצבים. · https://www.youtube.com/watch?v=k4jkg9ygHeI · Web of Stories - Life Stories of Remarkable People
+- **m18** ריאיון של כאן חינוכית עם ברנר בביתו באנגליה, על אביו, על תולעים ועל חשיבות ההומור. · https://www.youtube.com/watch?v=0a9jiz78ALg · כאן חינוכית
+- **m19** סרטון על דרכה של C. elegans אל פרס נובל, מעבודתם החלוצית של ברנר וחבריו. · https://www.youtube.com/watch?v=GQkb8_2SB5I · Medicine & Health
+
+## מחלוקות (2)
+
+- מתי ברנר התחיל לעבוד עם התולעת?
+  - הלאופולדינה: ב-1963 תיאר ברנר בבקשה את התולעת כאורגניזם טוב למחקרו ‹c47›
+  - לפי המכלול, ברנר היה הראשון שהשתמש, ב-1965, בתולעת הנימית C. elegans לצורכי מחקר גנטי, נוירוביולוגי וביולוגיה התפתחותית. ‹c63, c64›
+  - קרן סימונס: מאמר 1974 פורסם עשר שנים אחרי תחילת העבודה על התולעת ‹c18›
+- באיזו שנה נוסד המכון למדעים מולקולריים?
+  - ברנר עצמו: ב-1995 ‹c45›
+  - בריטניקה: ב-1996 ‹c46›
+
+## מה לא נמצא
+
+- לפי קרן סימונס, בעידודו של ברנר פתחה ממשלת סינגפור ב-1987 את המכון לביולוגיה מולקולרית ותאית (Institute for Molecular and Cell Biology).
+
+## הערות מהדרך
+
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: ברנר יהודי יליד דרום אפריקה, לא ישראלי; הקשר ליהדות מבוסס על מוצא ההורים (ליטא ולטביה).
+- מחלוקת שנרשמה במחקר: כתיב שם נעורי אמו משתנה בין מקורות (Blacher/Blecher).
+- מחלוקת שנרשמה במחקר: הספד אחד (Pocklington Post) מתאר את הפרס כעל חלוקת תאים, בניגוד לנימוק הרשמי של נובל (התפתחות איברים ומוות תאי מתוכנת).
+- מחלוקת שנרשמה במחקר: הפרס חולק עם הורביץ וסלסטון; הקרדיט להקמת המודל מיוחס לברנר, אך שותפים רבים תרמו.

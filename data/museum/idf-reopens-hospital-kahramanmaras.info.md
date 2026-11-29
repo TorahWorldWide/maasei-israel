@@ -1,0 +1,300 @@
+# דף מידע: משלחת צה"ל פתחה מחדש בית חולים נטוש בקהרמאנמרש שבטורקיה, ומאות פצועים טופלו בו
+
+`idf-reopens-hospital-kahramanmaras` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c39** צה"ל הוביל 31 משלחות חיפוש והצלה בחו"ל במהלך 40 השנים האחרונות.
+  - ציטוט: „The IDF has led 31 search and rescue delegations abroad over the past 40 years.“
+  - [JNS, 8.2.2023](https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital) · שורה 24 · confirmed
+- **c12** ב-6 בפברואר 2023 פקדה רעידת אדמה בעוצמה 7.8 את דרום ומרכז טורקיה ואת צפון סוריה ומערבה.
+  - ציטוט: „On February 6, 2023, a Mw 7.8 earthquake struck southern and central Turkey and northern and western Syria.“
+  - [Cambridge (Disaster Medicine and Public Health Preparedness), The Turkish earthquake: adapting a relevant medical relief response mode](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FAAFC0344D4A1E95497F40377F6BE8AB/S1935789324002969a.pdf/the-turkish-earthquake-adapting-a-relevant-medical-relief-response-mode.pdf) · שורה 32 · confirmed
+- **c1** משלחת הסיוע הרפואי הגיעה לטורקיה ב-8 בפברואר 2023, בעקבות רעידות האדמה בדרום המדינה שהרגו ופצעו עשרות אלפים.
+  - ציטוט: „The medical aid delegation arrived in Turkey on Wednesday, February 8, 2023, following the earthquakes in the south of the country that killed and injured tens of thousands.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 5 · confirmed
+- **c42** לפי אנדולו, דיפלומט בשגרירות ישראל באנקרה מסר שישראל שלחה צוות סיוע של 450 איש ובית חולים שדה.
+  - ציטוט: „On Wednesday, Israel has dispatched a relief team of 450 people and a field hospital to the earthquake-affected areas in Türkiye“
+  - [Anadolu Agency, פברואר 2023](https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017) · שורה 16 · confirmed
+- **c2** המשלחת סייעה בפתיחה מחדש של בית חולים מקומי בעיר קהרמאנמרש, ושם נתנו חבריה טיפול רפואי לפצועים.
+  - ציטוט: „The delegation assisted in reopening a local hospital in the city of Kahramanmaraş, where its members provided medical treatment to the wounded.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 5 · confirmed
+- **c66** לפי צה"ל, בית החולים הוקם בבניין מרכז רפואי נטוש, וטופל בו בין השאר ילד פליט סורי בן 4 שהוריו נהרגו ברעידה.
+  - ציטוט: „which was set up in an abandoned medical centre building, including a four-year-old Syrian refugee whose parents were killed in the quake.“
+  - [Australian Jewish News, שיבת המשלחת](https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/) · שורה 10 · confirmed
+- **c5** לפי צה"ל, במשך שבעה ימים של מאמץ רצוף טיפלה המשלחת ביותר מ-470 אזרחים פצועים, בהם כ-150 ילדים וכ-50 מטופלי שיניים.
+  - ציטוט: „the delegation treated over 470 injured civilians, including approximately 150 children and approximately 50 dental patients.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 7 · confirmed
+- **c32** ראש הממשלה נתניהו אמר למשלחת החוזרת שכל ישראל גאה בה.
+  - ציטוט: „All of Israel is proud of you, I am proud of you. I salute you. Welcome back home“
+  - [Times of Israel liveblog, שיבת המשלחת](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 5 · confirmed
+- **c16** משלחת של חיילי חיל הרפואה והלוגיסטיקה של צה"ל הייתה אמורה לצאת לטורקיה ביום רביעי בבוקר כדי להקים בית חולים שדה.
+  - ציטוט: „An Israel Defense Forces delegation of medical and logistics corps troops was set to depart for Turkey Wednesday morning to establish a field hospital“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 6 · confirmed
+- **c22** צה"ל כינה את מבצע הסיוע "ענפי זית".
+  - ציטוט: „The military has dubbed the aid operation “Olive Branches.”“
+  - [Times of Israel, פברואר 2023](https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/) · שורה 30 · confirmed
+- **c45** ד"ר אלה שאייר כתבה שחברי המשלחת התגוררו בקומה הרביעית של בית החולים הנטוש בקהרמאנמרש, עיר בדרום טורקיה הקרובה לגבול הסורי.
+  - ציטוט: „אנחנו מתגוררים בקומה הרביעית של בית החולים שננטש, בעיר קהרמאנמרש, עיר השוכנת בגובה 700 מטר, בדרומה של טורקיה וקרובה לגבול הסורי.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 93 · confirmed
+- **c63** המשלחת הרפואית פעלה בפיקוד סגן הקצין הרפואי הראשי, אל"ם ד"ר תומר קולר.
+  - ציטוט: „The medical aid delegation is commanded by the deputy chief medical officer, Col. Dr. Tomer Kolar.“
+  - [Science.co.il, סיכום ביניים של משלחת ענפי הזית](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 10 · confirmed
+- **c11** בית החולים הוקם בידי צה"ל בקהרמאנמרש, מוקד אחת משתי רעידות האדמה שהרסו את דרום טורקיה ואת סוריה השכנה.
+  - ציטוט: „It was set up by the Israel Defense Forces in Kahramanmaraş, the epicenter of one of two massive earthquakes that devastated southern Turkey and neighboring Syria on Monday.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 3 · confirmed
+- **c24** נכון לשעות הערב המאוחרות של יום שלישי מספר ההרוגים ברעידה בטורקיה ובסוריה היה לפחות 7,100.
+  - ציטוט: „The earthquake death toll was at least 7,100 people in both Turkey and Syria as of late Tuesday.“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 46 · confirmed
+- **c29** נכון לערב יום חמישי מספר ההרוגים ברעידה בטורקיה ובסוריה היה כמעט 20,000.
+  - ציטוט: „The earthquake death toll was nearly 20,000 people in both Turkey and Syria as of Thursday evening.“
+  - [Times of Israel, פברואר 2023](https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/) · שורה 48 · confirmed
+- **c15** לפי המאמר, יותר מ-100 מדינות וארגונים בין-לאומיים הפעילו תגובה רחבה וחסרת תקדים.
+  - ציטוט: „More than 100 nations and international organizations mounted a massive, unprecedented response.“
+  - [Cambridge (Disaster Medicine and Public Health Preparedness), The Turkish earthquake: adapting a relevant medical relief response mode](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FAAFC0344D4A1E95497F40377F6BE8AB/S1935789324002969a.pdf/the-turkish-earthquake-adapting-a-relevant-medical-relief-response-mode.pdf) · שורה 32 · confirmed
+- **c17** צה"ל מסר שהמשלחת תמנה כ-230 איש, בהם מומחי חילוץ, חובשים צבאיים ורופאים, אחיות ופרמדיקים ממשרד הבריאות.
+  - ציטוט: „the IDF said the delegation would comprise some 230 people, including search and rescue experts, military medics, and Health Ministry doctors, nurses, and paramedics.“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 7 · confirmed
+- **c4** במשלחת השתתפו גם נציגי מגן דוד אדום, משרד הבריאות וגופים נוספים.
+  - ציטוט: „Also participating in the delegation were representatives from Magen David Adom (MDA), the Ministry of Health and additional bodies.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 6 · confirmed
+- **c18** את משלחת בית חולים השדה הוביל מפקד חטיבת החילוץ של פיקוד העורף, אל"ם אלעד אדרי.
+  - ציטוט: „The field hospital delegation was to be led by the commander of the Home Front Command Search and Rescue Brigade, Col. Elad Edri.“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 24 · confirmed
+- **c19** את ההכנות הוביל סגן ראש חיל הרפואה, אל"ם ד"ר תומר קולר, שעתיד היה להיות בשטח ולנהל את בית החולים.
+  - ציטוט: „The preparations were led by the deputy chief of the Medical Corps, Col. Dr. Tomer Koller, who will also be on the ground to manage the hospital.“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 25 · confirmed
+- **c55** אחות מהדסה, אביטל דותן, נבחרה לטוס עם משלחת צה"ל לטורקיה והשתתפה בהקמת בית חולים שדה ובתפעולו.
+  - ציטוט: „אביטל דותן, אחות היחידה להתאוששות וטיפול נמרץ בהדסה, נבחרה לטוס עם משלחת צה״ל לטורקיה, שם היא שותפה בהקמת ותפעול בית חולים שדה.“
+  - [מעריב, כתבה מהשטח](https://www.maariv.co.il/news/health/Article-980746) · שורה 4 · confirmed
+- **c26** לפי צה"ל, 15 מטוסי מטען של חיל האוויר הטיסו מאות טונות של ציוד וכ-230 משתתפים לטורקיה כדי להקים את בית החולים.
+  - ציטוט: „The IDF said 15 Air Force cargo planes ferried hundreds of tons of equipment and some 230 participants“
+  - [Times of Israel, פברואר 2023](https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/) · שורה 15 · confirmed
+- **c61** המשלחת הרפואית הביאה לטורקיה 7 טון ציוד רפואי ייעודי לחדרי ניתוח, מיון, קליטה וטיפול נמרץ.
+  - ציטוט: „המשלחת הרפואית העבירה עמה לשטח טורקיה 7 טון של ציוד רפואי ייעודי לחדרי ניתוח, מיון, קליטה וטיפול נמרץ“
+  - [בחדרי חרדים, פברואר 2023](https://www.bhol.co.il/news/1501727) · שורה 23 · confirmed
+- **c3** המשלחת הרפואית כללה כ-150 רופאים, אחיות, מנתחים, מרדימים, טכנאי רנטגן, טכנאי מעבדה, פרמדיקים ואנשי לוגיסטיקה רפואית.
+  - ציטוט: „The medical aid delegation included approximately 150 doctors, nurses, surgeons, anesthesiologists, X-ray technicians, laboratory technicians, paramedics and medical logistics personnel.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 6 · confirmed
+- **c13** לפי המאמר, בהנחיית רשויות הבריאות המקומיות הוחלט שהגישה היעילה ביותר היא לתמוך במתקן רפואי קיים ולא להקים מתקן שדה עצמאי.
+  - ציטוט: „Under guidance of the local health authorities, it was determined that the most effective approach would be to support an existing medical facility rather than establishing a“
+  - [Cambridge (Disaster Medicine and Public Health Preparedness), The Turkish earthquake: adapting a relevant medical relief response mode](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FAAFC0344D4A1E95497F40377F6BE8AB/S1935789324002969a.pdf/the-turkish-earthquake-adapting-a-relevant-medical-relief-response-mode.pdf) · שורה 32 · confirmed
+- **c14** לפי המאמר, צוותי סיוע צריכים להגיע לאזור אסון רק לאחר בקשה רשמית ולפעול בתיאום מלא עם המדינה המארחת.
+  - ציטוט: „Teams responding to disaster zones should arrive only after a formal request and deploy after full coordination with the local country.“
+  - [Cambridge (Disaster Medicine and Public Health Preparedness), The Turkish earthquake: adapting a relevant medical relief response mode](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FAAFC0344D4A1E95497F40377F6BE8AB/S1935789324002969a.pdf/the-turkish-earthquake-adapting-a-relevant-medical-relief-response-mode.pdf) · שורה 34 · confirmed
+- **c47** לפי הכותבת, הצוות המקומי של בית החולים עזב את המבנה ברעש הראשון ולא חזר לעבוד בו.
+  - ציטוט: „הצוות המקומי של בית החולים עזב את המבנה ברעש הראשון ולא חזר יותר לעבוד בו.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 96 · confirmed
+- **c48** לפי הכותבת, רופאים מתנדבים מכל טורקיה הגיעו לתפוס את מקומם, אך בית החולים לא נפתח.
+  - ציטוט: „רופאים מתנדבים מכל טורקיה הגיעו לתפוס את מקומם, אך בית החולים לא נפתח.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 96 · confirmed
+- **c49** לפי הכותבת, קומה אחת מתחת לפני הקרקע בבית החולים הייתה מלאה בשקיות שחורות על הרצפה.
+  - ציטוט: „קומה מינוס אחת בבית החולים מאוכלסת בשקיות שחורות המונחות על הרצפה.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 99 · confirmed
+- **c40** רופא מהמשלחת סיפר לאנדולו שהם נכנסו לבית החולים והוא היה נטוש, והביאו איתם צוות וציוד כולל חדרי מיון, התאוששות וניתוח, מרפאת שיניים ומחלקת רנטגן.
+  - ציטוט: „We entered the hospital and it was deserted … We brought with us medical staff and equipment, including emergency rooms, recovery rooms, operations, a dental clinic, and a radiology department“
+  - [Anadolu Agency, פברואר 2023](https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017) · שורה 6 · confirmed
+- **c46** לפי הכותבת, המבנה שבו התאכסנו נבדק בידי מהנדסים ישראלים ונמצא בטוח, למרות סדקים בקירות וארונות שנפלו.
+  - ציטוט: „המבנה שבו אנחנו מתאכסנים נבדק על ידי מהנדסים ישראלים ונמצא בטוח, למרות הסדקים בקירות והארונות הנפולים בחדרים.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 93 · confirmed
+- **c33** בית החולים פועל במלואו מאז יום שישי בבוקר ומספק טיפול החל מטיפול נמרץ ורפואת ילדים ועד ניתוחים כלליים ואורתופדיה.
+  - ציטוט: „The hospital, which has been fully operational since Friday morning, provides a range of care, from intensive care and pediatrics to general surgery and orthopedics.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 3 · confirmed
+- **c50** הכותבת דיווחה שביום אחד טופלו כ-140 איש ושמחולצים מההריסות המשיכו להגיע.
+  - ציטוט: „רק היום טופלו כ-140 איש. מחולצים מהריסות לא מפסיקים להגיע.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 102 · confirmed
+- **c51** לפי הכותבת, היחידה לטיפול נמרץ ומחלקת האשפוז התמלאו, והבניין שננטש התמלא בחיים.
+  - ציטוט: „היחידה לטיפול נמרץ מתמלאת, וכך גם מחלקת האשפוז. הבניין שננטש מתמלא בחיים“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 103 · confirmed
+- **c52** לפי הכותבת, חדר המיון הטורקי הזמני המשיך לפעול, אך יותר ויותר מקרים הופנו ישירות לצוות הישראלי.
+  - ציטוט: „חדר המיון הטורקי במבנה הזמני עדיין ממשיך לעבוד, אבל יותר ויותר מקרים מופנים אלינו ישירות“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 104 · confirmed
+- **c6** בנוסף בוצעו 10 ניתוחים כירורגיים ואורתופדיים.
+  - ציטוט: „In addition, 10 surgical and orthopedic operations were performed.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 7 · confirmed
+- **c7** המשלחת טיפלה גם בפצועים סורים ששהו בטורקיה בעת רעידות האדמה.
+  - ציטוט: „The delegation also treated wounded Syrians who were in Turkey at the time of the earthquakes.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 7 · confirmed
+- **c41** רופא מהמשלחת הישראלית אמר לאנדולו שמאז הגעתם טיפלו ביותר מ-250 חולים, לא רק מהרעידה אלא גם מחולי כרוני.
+  - ציטוט: „Since we arrived here, we have provided treatment to more than 250 patients, not only from the earthquake, but also from chronic diseases“
+  - [Anadolu Agency, פברואר 2023](https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017) · שורה 7 · confirmed
+- **c27** לפי צה"ל, עד יום חמישי בערב חילצו כוחות החילוץ 17 אזרחים טורקים מההריסות.
+  - ציטוט: „have so far pulled out 17 Turkish civilians from the rubble, the Israel Defense Forces said Thursday evening.“
+  - [Times of Israel, פברואר 2023](https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/) · שורה 12 · confirmed
+- **c57** המשלחת חילצה את רידבאן בן ה-9, המחולץ ה-19 שלה והשלישי בחיים ממשפחתו.
+  - ציטוט: „רידבאן הוא המחולץ ה-19 של המשלחת והשלישי בחיים מאותה המשפחה.“
+  - [בחדרי חרדים, פברואר 2023](https://www.bhol.co.il/news/1501727) · שורה 25 · confirmed
+- **c58** רופא ילדים מומחה מהמשלחת הישראלית טיפל ברידבאן במהלך החילוץ המורכב.
+  - ציטוט: „קיבל רידבאן טיפול רפואי על ידי רופא ילדים מומחה מהמשלחת הישראלית“
+  - [בחדרי חרדים, פברואר 2023](https://www.bhol.co.il/news/1501727) · שורה 24 · confirmed
+- **c36** צוותי החילוץ של צה"ל הוציאו גם את גופותיהם של שאול ופורטונה צנודיוגלו, ראשי הקהילה היהודית באנטקיה.
+  - ציטוט: „They also retrieved the bodies of Saul and Fortuna Cenudioglu, the elderly heads of the Jewish community in Antakya.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 5 · confirmed
+- **c64** לפי צה"ל, מספר ההצלות היה חסר תקדים בהשוואה למשימות חילוץ קודמות של הצבא.
+  - ציטוט: „This is an unprecedented number of rescues compared to previous IDF rescue missions“
+  - [Australian Jewish News, שיבת המשלחת](https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/) · שורה 4 · confirmed
+- **c59** ילד סורי בן 4 שטופל במשלחת איבד את הוריו והיה היחיד ששרד ממשפחתו.
+  - ציטוט: „הילד איבד את הוריו והוא היחידי ששרד מבין בני משפחתו.“
+  - [בחדרי חרדים, פברואר 2023](https://www.bhol.co.il/news/1501727) · שורה 27 · confirmed
+- **c60** אח במשלחת נתן לילד חטיף חלווה ממנות הקרב של חברי המשלחת כדי להרגיע אותו בעת הטיפול.
+  - ציטוט: „כדי להרגיע את הילד בעת הטיפול בו, נתן לו האח חטיף חלווה ממנות הקרב של חברי המשלחת.“
+  - [בחדרי חרדים, פברואר 2023](https://www.bhol.co.il/news/1501727) · שורה 27 · confirmed
+- **c67** אחיו של הילד הסורי אמר לאח ישראלי: אתם הישראלים מטפלים בנו טוב יותר מבני עמנו.
+  - ציטוט: „You Israelis treat us better than our people.“
+  - [Australian Jewish News, שיבת המשלחת](https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/) · שורה 12 · confirmed
+- **c44** לפי הרופא, ילד סורי בן 4-5 הגיע לבית החולים אחרי חמישה ימים מתחת להריסות בלי מזון ומים.
+  - ציטוט: „He further said that a Syrian child, between the ages of 4 and 5, arrived at the hospital after being under the rubble for five days without food or drink.“
+  - [Anadolu Agency, פברואר 2023](https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017) · שורה 11 · confirmed
+- **c35** לפי סגן ראש הנציגות, ילד בן 4 שחולץ על ידי צוותים ישראליים הגיע למיון במצב קר מאוד ובטמפרטורה נמוכה, וטופל בידי צוות המיון והטיפול הנמרץ.
+  - ציטוט: „He arrived in a very cold state with low temperature at the emergency department,” wrote Markman.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 4 · confirmed
+- **c43** לפי הרופא, צוותים רפואיים טורקיים הגיעו לבית החולים ביומיים האחרונים והחלו לעבוד יחד לטיפול בפצועים.
+  - ציטוט: „He said Turkish medical teams came to the hospital in the past two days, and started working together to treat the injured.“
+  - [Anadolu Agency, פברואר 2023](https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017) · שורה 10 · confirmed
+- **c56** לפי יומנה של דותן, הצוותים הטורקיים נכנסו לעניינים ועבדו יחד עם הצוות הישראלי כדי שהטיפול יימשך אחרי עזיבתו.
+  - ציטוט: „הטורקים ממש נכנסים פה לעניינים, לאחר הפוגה, מסדרים את המחלקה בסדר שלהם ואנחנו עובדים יחד איתם“
+  - [מעריב, כתבה מהשטח](https://www.maariv.co.il/news/health/Article-980746) · שורה 9 · confirmed
+- **c53** הכותבת כתבה שהצוות מתחיל לחשוב על ימי שגרה ועל העברת השרביט לצוותים המקומיים.
+  - ציטוט: „ואנחנו מתחילים לחשוב על ימים של שגרה והעברת השרביט לצוותים המקומיים“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 105 · confirmed
+- **c54** הכותבת סיכמה שבית החולים עובר החייאה מוצלחת ושלדעתה לא יצאו לחינם.
+  - ציטוט: „בית החולים עובר החייאה מוצלחת. נראה לי שלא יצאנו לחינם.“
+  - [Ynet, עדות רופא מהמשלחת](https://www.ynet.co.il/health/article/skycgt00aj) · שורה 106 · confirmed
+- **c8** קולונל ד"ר תומר קולר אמר שהמשלחת סיימה את משימתה אחרי שמונה ימים שבהם טיפלה בכ-470 אזרחים חולים ופצועים, בעבודה כתף אל כתף עם הצוותים הטורקיים.
+  - ציטוט: „Our mission ended today, following eight days during which we treated about 470 sick and wounded civilians, working shoulder-to-shoulder with the Turkish teams with one shared goal - to save lives.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 14 · confirmed
+- **c10** המשלחת חזרה לישראל במטוסי חיל האוויר.
+  - ציטוט: „The delegation returned to Israel aboard IAF aircraft.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 8 · confirmed
+- **c65** נתניהו אמר למשלחת שהביאה כבוד גדול למדינת ישראל.
+  - ציטוט: „You brought great honour to the State of Israel.“
+  - [Australian Jewish News, שיבת המשלחת](https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/) · שורה 5 · confirmed
+- **c9** ראש אגף טכנולוגיה ולוגיסטיקה, אלוף מישל יאנקו, אמר לחברי המשלחת שהם גילמו את הפנים האמיתיות ביותר של צה"ל ושל מדינת ישראל.
+  - ציטוט: „You embodied the truest face of the IDF and the State of Israel.“
+  - [Israel National News, חזרת המשלחת, פברואר 2023](https://www.israelnationalnews.com/news/367533) · שורה 13 · confirmed
+- **c21** גלסברג אמר שזו שעה קשה לעם הטורקי ושישראל גאה שהיא יכולה לבוא לסייע.
+  - ציטוט: „This is a difficult hour for the Turkish nation, and we are proud that we can come and assist“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 28 · confirmed
+- **c38** לפי לשכת הנשיא, ארדואן הודה להרצוג על איחוליו ועל משימת ההצלה, והדגיש שהסיוע יסייע מאוד לכוחות הרבים הפועלים בשטח.
+  - ציטוט: „Erdoğan thanked Herzog for his good wishes and for the rescue mission and underscored that this assistance will greatly aid the many forces“
+  - [JNS, 8.2.2023](https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital) · שורה 31 · confirmed
+- **c68** משלחת של איחוד הצלה קיצרה את משימתה וחזרה לישראל מוקדם מטעמי ביטחון.
+  - ציטוט: „a delegation from the United Hatzolah emergency response organisation cut short its mission and returned to Israel early over security concerns.“
+  - [Australian Jewish News, שיבת המשלחת](https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/) · שורה 15 · confirmed
+- **c23** מקורות סוריים הכחישו בתוקף שביקשו סיוע מישראל, ודובר צה"ל רן כוכב אמר שהצבא אינו מעורב בסיוע אפשרי לסוריה.
+  - ציטוט: „But Syrian sources vigorously denied requesting aid from Israel, and IDF spokesman Ran Kochav told reporters that the military was not involved in potential aid to Syria.“
+  - [Times of Israel, 8.2.2023](https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake) · שורה 43 · confirmed
+- **c62** לפי Science.co.il, צוות החילוץ מנה כ-150 איש והצוות הרפואי 250 איש.
+  - ציטוט: „The rescue team includes about 150 people and the medical team includes 250 people.“
+  - [Science.co.il, סיכום ביניים של משלחת ענפי הזית](https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php) · שורה 9 · confirmed
+- **c25** משלחת שנייה של צה"ל שנחתה ביום רביעי הקימה בן לילה בית חולים שדה בפאתי קהרמאנמרש.
+  - ציטוט: „Meanwhile, a second IDF delegation that landed in the country on Wednesday established a field hospital on the outskirts of the city of Kahramanmaraş overnight.“
+  - [Times of Israel, פברואר 2023](https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/) · שורה 14 · confirmed
+- **c31** לפי גורמים ישראליים, בית חולים השדה טיפל עד כה ב-412 איש וימשיך לפעול לפחות עד סוף השבוע.
+  - ציטוט: „According to Israeli officials, the field hospital has so far treated 412 people. It will continue to operate at least until the end of this week.“
+  - [Times of Israel liveblog, שיבת המשלחת](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 9 · confirmed
+- **c34** סגן ראש נציגות ישראל בטורקיה כתב ביום ראשון שיותר מ-300 איש טופלו בבית החולים שהקימה ישראל.
+  - ציטוט: „More than 300 people have been treated in a field hospital set up by Israel in Turkey, the deputy chief of Israel’s mission in Turkey wrote on Sunday.“
+  - [Algemeiner, 12.2.2023](https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/) · שורה 2 · confirmed
+- **c30** לפי TOI, צוותי החילוץ הצליחו לחלץ 19 אזרחים טורקים מתחת להריסות.
+  - ציטוט: „The search and rescue teams managed to rescue 19 Turkish civilians from under the rubble.“
+  - [Times of Israel liveblog, שיבת המשלחת](https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/) · שורה 6 · confirmed
+
+## מקורות (13)
+
+- **src1** JNS, 8.2.2023 · press · https://www.jns.org/israel-news/idf-delegation-lands-in-turkey-prepares-to-set-up-field-hospital
+- **src2** Cambridge (Disaster Medicine and Public Health Preparedness), The Turkish earthquake: adapting a relevant medical relief response mode · reference · https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/FAAFC0344D4A1E95497F40377F6BE8AB/S1935789324002969a.pdf/the-turkish-earthquake-adapting-a-relevant-medical-relief-response-mode.pdf
+- **src3** Israel National News, חזרת המשלחת, פברואר 2023 · press · https://www.israelnationalnews.com/news/367533
+- **src4** Anadolu Agency, פברואר 2023 · press · https://aa.com.tr/en/environment/doctors-from-israel-continue-treating-earthquake-victims-in-turkiye/2818017
+- **src5** Australian Jewish News, שיבת המשלחת · press · https://www.australianjewishnews.com/idf-rescue-delegation-returns-from-quake-hit-turkey/
+- **src6** Times of Israel liveblog, שיבת המשלחת · press · https://www.timesofisrael.com/liveblog_entry/all-of-israel-is-proud-of-you-pm-tells-idf-rescue-delegation-returning-from-turkey/
+- **src7** Times of Israel, 8.2.2023 · press · https://www.timesofisrael.com/idf-to-set-up-field-hospital-in-turkey-to-treat-injured-in-earthquake
+- **src8** Times of Israel, פברואר 2023 · press · https://timesofisrael.com/idf-teams-rescue-10-civilians-in-quake-hit-south-turkey-set-up-field-hospital/
+- **src9** Ynet, עדות רופא מהמשלחת · press · https://www.ynet.co.il/health/article/skycgt00aj
+- **src10** Science.co.il, סיכום ביניים של משלחת ענפי הזית · press · https://science.co.il/hi/turkish/articles/20230212-Hanukoglu.php
+- **src11** Algemeiner, 12.2.2023 · press · https://www.algemeiner.com/2023/02/12/more-than-300-patients-treated-in-israeli-field-hospital-in-turkey-diplomat-says/
+- **src12** מעריב, כתבה מהשטח · press · https://www.maariv.co.il/news/health/Article-980746
+- **src13** בחדרי חרדים, פברואר 2023 · press · https://www.bhol.co.il/news/1501727
+
+## תמונות (18)
+
+- **m1** צילום קבוצתי גדול של אנשי המשלחת, עם דגל ישראל ודגל טורקיה והרים מושלגים ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_64%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** אנשי המשלחת עומדים במחנה האוהלים, ודגל ישראל ודגל טורקיה מונפים לפניהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_65%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m3** חייל כורע ליד ציוד חילוץ, מסור חשמלי וארגזי כלים פזורים לפניו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_49%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m4** צוות רפואי בחלוקים כחולים מצטלם יחד במסדרון בית חולים, מתחת לשלט בטורקית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_67%29.webp · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m5** רופאה בחלוק כחול עם סטטוסקופ מדברת עם עמיתים בתוך בית חולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_199%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m6** קטע מסרטון צה"ל: לוחמי חילוץ עם קסדות בין הריסות, ובכתובית 7 ימים ו-19 מחולצים חיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_159%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m7** אנשי חילוץ עם קסדות צועדים בחשכה בין הריסות מבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_19%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m8** מבט מלמעלה על מחנה ובו אוהלים, מבנים עם גגות אדומים ומשאיות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_60%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m9** קטע מסרטון צה"ל: אנשי חילוץ של פיקוד העורף הולכים עם כלב ברחוב ליד בניינים הרוסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_189%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m10** צוות רפואי מטפל בחולה מוטל, ועל חולצת אחד מהם כתוב "בית חולים שדה".
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_13%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m11** חיילים וחיילות מחפשים ומסדרים ציוד בחדר טיפולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_80%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m12** קטע מסרטון צה"ל: חיילת עם דגל ישראל על השרוול מסדרת תרופות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_251%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m13** קטע מסרטון צה"ל: שתי אחיות בחלוקים כחולים מכינות ציוד רפואי, ובכתובית: לראשונה נתנה המשלחת מענה רפואי בבית חולים מקומי בקהרמאנמרש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_186%29.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m14** רופא עם כיפה וסטטוסקופ ועמו שני אנשי צוות מטפלים בחולה במיטה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_28%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m21** חזית נמל התעופה קהרמאנמרש, עם דגלי טורקיה, 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Airport_20210405.jpg · Wikimedia Commons · קרדיט: Sakhalinio · רישיון: CC BY-SA 4.0
+- **m22** מבט אווירי על בניינים הרוסים במחוז הטאי שבטורקיה אחרי הרעידה, 19 בפברואר 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatay_i_Tyrkiet_efter_jordsk%C3%A6lvet_2023.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m23** פרחים ושלטי הזדהות על גדר שגרירות טורקיה בטביליסי אחרי הרעידות, 12 בפברואר 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:2023-02-12_Floral_tributes_at_Embassy_of_Turkey_in_Tbilisi_%281%29.jpg · Wikimedia Commons · קרדיט: Yuri Samoylov · רישיון: CC BY-SA 4.0
+- **m25** תצלום לוויין לילי של דרום טורקיה בשעות שאחרי הרעידות, 7 בפברואר 2023, כשחלקים מהאזור נותרו ללא חשמל
+  - מקור: https://commons.wikimedia.org/wiki/File:Earthquakes_Cause_Power_Outages_in_T%C3%BCrkiye_%28CIRA_2023-02-07_-_202301082349_n20-snpp_viirs_dnb_turkeyearthquakes_nolabels0%29.png · Wikimedia Commons · קרדיט: JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m15** דיווח על כך שמשלחת הרפואה של צה"ל פתחה בית חולים בקהרמאנמרש והחלה לטפל בפצועים. · https://www.youtube.com/watch?v=ZxR14kH-ic8 · Hellenic media group - Hmg Hellas Radio Group
+- **m16** סיכום משלחת "ענפי זית" בסרט של צה"ל על עצמו. · https://www.youtube.com/watch?v=7GSBXNguo_k · עדכוני צה"ל
+- **m17** יומן מסע בסרט של צה"ל על עצמו: תיעוד משלחת "ענפי זית" לטורקיה אחרי רעידת האדמה. · https://www.youtube.com/watch?v=48V-mJeJ-NE · חדשות NWS
+- **m18** צילומי פעילות משלחת "ענפי זית" בטורקיה, בקרדיט דובר צה"ל. · https://www.youtube.com/watch?v=e78zUk1fE8E · חדשות NWS
+- **m19** דיווח של חדשות כיפה עם תמונות של המשלחת הישראלית לטורקיה, בקרדיט דובר צה"ל. · https://www.youtube.com/watch?v=CenxCrghFPg · חדשות כיפה
+
+## מחלוקות (5)
+
+- כמה אנשים מנתה המשלחת?
+  - Israel National News: המשלחת הרפואית כללה כ-150 איש ‹c3›
+  - צה"ל, לפי Times of Israel: כ-230 איש, כולל מומחי חילוץ ‹c17, c26›
+  - Science.co.il: הצוות הרפואי מנה 250 איש, וצוות החילוץ כ-150 ‹c62›
+  - דיפלומט בשגרירות ישראל, לפי אנדולו: צוות סיוע של 450 איש ‹c42›
+- בית חולים שדה חדש, או בית חולים קיים?
+  - Times of Israel: משלחת שנייה הקימה בן לילה בית חולים שדה בפאתי קהרמאנמרש ‹c25›
+  - מאמר ב-Cambridge: הוחלט לתמוך במתקן רפואי קיים, ולא להקים מתקן שדה ‹c13›
+  - רופא מהמשלחת, לאנדולו: נכנסו לבית חולים נטוש והביאו אליו צוות וציוד ‹c40›
+- כמה אנשים טופלו בבית החולים?
+  - צה"ל: יותר מ-470 אזרחים פצועים ‹c5›
+  - גורמים ישראליים: 412 עד אותו שלב ‹c31›
+  - סגן ראש נציגות ישראל, ביום ראשון: יותר מ-300 ‹c34›
+  - רופא מהמשלחת, לאנדולו: יותר מ-250 ‹c41›
+- כמה אזרחים חולצו מההריסות?
+  - צה"ל, עד יום חמישי בערב: 17 ‹c27›
+  - Times of Israel ו"בחדרי חרדים": 19 ‹c30, c57›
+- כמה ימים עבד בית החולים?
+  - צה"ל: שבעה ימים של מאמץ רצוף ‹c5›
+  - אל"ם ד"ר תומר קולר: שמונה ימים, ובהם כ-470 מטופלים ‹c8›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://research.umkc.edu/segal/publications/if-you-rebuild-it-they-will-come-contribution
+- מחלוקת שנרשמה במחקר: מספר המטופלים משתנה בין המקורות: 180, 300+, 412, 470 ואפילו כמעט 500, לפי מועד הדיווח.
+- מחלוקת שנרשמה במחקר: 470 מופיע כמטופלי חדר מיון בשישה ימים (מאמר אקדמי) וכפצועים אזרחיים בשבעה ימים (הדובר הצבאי, Israel National News).
+- מחלוקת שנרשמה במחקר: חלק מהמקורות מתארים בית חולים נטוש שהופעל מחדש, ואחרים מתארים בית חולים שדה באוהלים, והפעילות כללה חלק מכל אחד.

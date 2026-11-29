@@ -1,0 +1,346 @@
+# דף מידע: אמנון שעשוע וזיו אבירם הקימו את מובילאיי: מצלמה אחת ברכב שמזהה סכנה בכביש
+
+`shashua-aviram-mobileye-collision-warning` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c1** מובילאיי נוסדה ב-1999 על ידי פרופ' אמנון שעשוע, שהפך את מחקרו האקדמי באוניברסיטה העברית למערכת ראייה מונוקולרית.
+  - ציטוט: „Mobileye was founded in 1999, by Prof. Amnon Shashua, when he evolved his academic research at the Hebrew University into a monocular vision system“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 9 · confirmed
+- **c77** מובילאיי מתוארת כחברה ישראלית המפתחת טכנולוגיית רכב אוטונומי מבוססת ראייה ומערכות סיוע לנהג.
+  - ציטוט: „Prof. Amnon Shashua is the CEO and co-founder of Mobileye, an Israeli company that develops vision-based self-driving car technology and advanced driver-assistance systems.“
+  - [פרס דן דוד, פרופ' אמנון שעשוע](https://dandavidprize.org/laureates/prof-amnon-shashua/) · שורה 2 · confirmed
+- **c13** בזמן שהתעשייה הניחה שיידרשו מכ"ם או שתי מצלמות, שעשוע הראה שאפשר להפיק מידע רב מתמונה של מצלמה אחת.
+  - ציטוט: „Shashua demonstrated that a wealth of information could be extracted from the image of a single camera“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 53 · confirmed
+- **c14** מצלמה בחזית הרכב מצלמת את הכביש ומערכת ראייה ממוחשבת מנתחת נתיבים, רכבים, הולכי רגל, תמרורים וסכנות אחרות בזמן אמת.
+  - ציטוט: „A camera mounted at the front of the vehicle captures the road, while a computer vision system analyzes lanes, vehicles, pedestrians, traffic signs and other potential hazards in real time.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 58 · confirmed
+- **c16** אינטל רכשה את החברה ב-15.3 מיליארד דולר, האקזיט הגדול בתולדות ההייטק הישראלי באותה עת.
+  - ציטוט: „Intel acquired the company for $15.3 billion, at the time the largest exit in the history of Israeli high-tech.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 62 · confirmed
+- **c20** בהודעת אינטל ממרץ 2017 נמסר שהיא תרכוש את כל מניות מובילאיי ב-63.54 דולר למניה, בשווי הון של כ-15.3 מיליארד דולר.
+  - ציטוט: „a subsidiary of Intel will commence a tender offer to acquire all of the issued and outstanding ordinary shares of Mobileye for $63.54 per share in cash, representing an equity value of approximately $15.3 billion“
+  - [Intel, הודעה לעיתונות על רכישת Mobileye, 13.3.2017](https://www.intc.com/news-events/press-releases/detail/243/intel-to-acquire-mobileye) · שורה 7 · confirmed
+- **c18** נכון ליולי 2026, מעל 250 מיליון כלי רכב יוצרו עם טכנולוגיית EyeQ של מובילאיי, ביותר מ-1,400 דגמים.
+  - ציטוט: „As of July 2026, more than 250 million vehicles worldwide had been produced with Mobileye’s EyeQ technology, with its systems incorporated into more than 1,400 vehicle models.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 66 · confirmed
+- **c17** אחרי הרכישה אבירם פרש, שעשוע הפך למנכ"ל, והמטה ומרכז הפיתוח נשארו בירושלים.
+  - ציטוט: „Following the acquisition, Aviram stepped down, Shashua became CEO, and Mobileye’s headquarters and primary R&D center remained in Jerusalem.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 63 · confirmed
+- **c57** ב-22 במרץ 2023 משרד החינוך הכריז על שעשוע כזוכה פרס ישראל למפעל חיים.
+  - ציטוט: „the State of Israel’s Ministry of Education named Prof. Amnon Shashua, Mobileye’s founder, president and CEO, as the recipient of the Israel Prize for Lifetime Achievement“
+  - [Mobileye, פרס ישראל לשעשוע](https://www.mobileye.com/news/israel-prize-awarded-to-mobileye-founder-prof-amnon-shashua/) · שורה 15 · confirmed
+- **c4** בעת ייסוד החברה רווחה בתעשייה האמונה שדרושים חיישני מכ"ם יקרים כדי לבצע את הפונקציות הנדרשות.
+  - ציטוט: „the industry was dominated by the belief that expensive radar sensors were necessary in order to perform the necessary functions“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 14 · confirmed
+- **c37** לדברי אבירם, התפיסה הכללית הייתה שמכ"ם הוא הטכנולוגיה הנכונה ומערכת ראייה נחשבה לטכנולוגיה לא אמינה.
+  - ציטוט: „A vision system was considered unreliable technology.“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 22 · confirmed
+- **c62** הציוד היקר והמסורבל של מערכות סיוע קודמות הגביל את השימוש בהן לרכבי יוקרה.
+  - ציטוט: „The cost of this equipment has in the past restricted their use to high-end vehicles.“
+  - [European Patent Office, European Inventor Award 2019, מועמדים לסיום](https://epo.org/learning-events/european-inventor/finalists/2019/shashua.html) · שורה 55 · confirmed
+- **c32** אבירם אמר שהנהגים אחראים ל-93% מהתאונות, ושבכל שנה נהרגים בכבישים 1.5 מיליון איש ו-50 מיליון נוספים נפצעים.
+  - ציטוט: „we drivers are responsible for 93% of the accidents, and road fatalities are a plague - 1.5 million fatalities a year in road accidents and 50 million more injured.“
+  - [Globes, 13.3.2017](https://en.globes.co.il/en/article-intel-buying-mobileye-for-15b-1001180593) · שורה 46 · confirmed
+- **c44** לפי ג'רוזלם פוסט, בעולם יש 1.5 מיליון הרוגים ו-15 מיליון פצועים בשנה בתאונות דרכים.
+  - ציטוט: „Worldwide, there are 1.5 million road deaths and 15 million injuries annually as a result of car accidents.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 30 · confirmed
+- **c61** לפי הרשות האירופית לפטנטים ונתוני ארגון הבריאות העולמי, מעל מיליון איש מתים מדי שנה בתאונות דרכים.
+  - ציטוט: „Over one million people die each year in road accidents, according to statistics from the World Health Organization.“
+  - [European Patent Office, European Inventor Award 2019, מועמדים לסיום](https://epo.org/learning-events/european-inventor/finalists/2019/shashua.html) · שורה 55 · confirmed
+- **c48** מאז קום המדינה נהרגו בתאונות דרכים 35,000 איש, יותר ב-50% מחללי המלחמות והטרור.
+  - ציטוט: „Since the founding of the state, 35,000 people have been killed in car crashes, or 50 percent more than those who fell in war and by terrorism.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 15 · confirmed
+- **c25** המייסדים שאפו להגביר את בטיחות הכבישים בכך שיסייעו למנוע התנגשויות, ולא רק להפחית את חומרת הפציעות.
+  - ציטוט: „The two aimed to use technology to increase road safety by helping avoid collisions, as opposed to mitigating the severity of collision-related injuries on which the auto industry was focused at the time.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 4 · confirmed
+- **c67** שעשוע שירת בחיל השריון בצה"ל ולחם במלחמת לבנון הראשונה, ואז החל ללמוד באוניברסיטת תל אביב ב-1982.
+  - ציטוט: „His academic journey began at Tel Aviv University in 1982, a week after his discharge from the IDF’s Armored Corp, where he’d recently served in the First Lebanon War.“
+  - [אוניברסיטת תל אביב, בוגר](https://english.tau.ac.il/tau_alumnus_amnon_shashua) · שורה 43 · confirmed
+- **c50** שעשוע נשאל בכנס בסוף 1998 על ידי יצרן רכב אם שתי מצלמות יכולות לזהות מיקום של רכב.
+  - ציטוט: „Shashua, a Hebrew University computer science professor, recalls being asked at a conference in late 1998 by a car maker whether two cameras could identify the location of a vehicle.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 45 · confirmed
+- **c10** ב-1999, לפי ynet, שעשוע הוזמן לפגישה עם בכירי תעשיית הרכב ביפן.
+  - ציטוט: „In 1999, Prof. Amnon Shashua, a computer vision researcher at the Hebrew University of Jerusalem, was invited to meet with automotive industry executives in Japan.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 46 · confirmed
+- **c11** לפי אבירם, החברה היפנית נתנה לשעשוע 250 אלף דולר לפיתוח הוכחת היתכנות.
+  - ציטוט: „Ziv Aviram, who would later co-found Mobileye with him, told ynet that the Japanese company gave Shashua $250,000 to develop a proof of concept.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 51 · confirmed
+- **c51** ההחלטה להקים את החברה התקבלה כששעשוע ואבירם היו בטיול אופנועים בנגב.
+  - ציטוט: „The decision was taken when the two were on a motorbike trip in the Negev.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 52 · confirmed
+- **c3** אבירם היה אחראי על התפעול, הכספים ויחסי המשקיעים, ושעשוע על הטכנולוגיה, המחקר והפיתוח והחזון האסטרטגי.
+  - ציטוט: „Aviram was responsible for the operations, finance and investor relations and Shashua for the technology, R&D, and the strategic vision of the company.“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 9 · confirmed
+- **c52** אבירם פנה בעזרת מתווך ל-100 אנשים אמידים כדי לגייס כסף ראשוני.
+  - ציטוט: „So, with the help of a broker, he approached 100 persons with money.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 92 · confirmed
+- **c12** אבירם סיפר שהם לקחו סטודנט, בנו מחשב והציגו ליפנים קונספט כעבור ארבעה חודשים.
+  - ציטוט: „We took a student, built a computer and presented the company in Japan with a concept four months later“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 51 · confirmed
+- **c5** לפי מובילאיי, שעשוע הוכיח שפונקציות בטיחות קריטיות כמו בלימת חירום אוטומטית ומשימות תפיסה אחרות אפשר לבצע במצלמה אחת.
+  - ציטוט: „Shashua proved that critical safety functions such as Automatic Emergency Braking (AEB) and basically all perception tasks could be achieved using a single camera (mono vision).“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 14 · confirmed
+- **c26** לפי הטיימס אוף ישראל, המצלמה בעלת העדשה האחת נוצרה בהשראת הראייה האנושית, המשתמשת בעין אחת לתפיסת עומק.
+  - ציטוט: „which uses just one eye for depth perception such as shading, texture and motion“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 5 · confirmed
+- **c63** אלגוריתמים בחומרה משווים כל 27 אלפיות השנייה שינויים בגודל ובמיקום של עצמים קרובים ומחשבים מהירות ומסלול.
+  - ציטוט: „Sophisticated algorithms that are built into the hardware compare changes in the relative size and position of nearby objects every 27 milliseconds and calculate their speed and trajectory.“
+  - [European Patent Office, European Inventor Award 2019, מועמדים לסיום](https://epo.org/learning-events/european-inventor/finalists/2019/shashua.html) · שורה 56 · confirmed
+- **c60** לפי הפטנטים האירופי, שעשוע וצוותו פיתחו מערכת סיוע לנהג עם עדשה אחת ובינה מלאכותית לזיהוי סכנות בזמן אמת.
+  - ציטוט: „developed an advanced driver assistance system that uses a single-lens camera and cutting-edge artificial intelligence to spot and avoid traffic hazards in real time.“
+  - [European Patent Office, European Inventor Award 2019, מועמדים לסיום](https://epo.org/learning-events/european-inventor/finalists/2019/shashua.html) · שורה 54 · confirmed
+- **c7** לפי מובילאיי, ההחלטה לתכנן שבב משלה נחשבה רדיקלית ואפילו מסוכנת, אך ההנהלה ראתה בה הכרחית.
+  - ציטוט: „This was considered a rather radical and even risky decision, but Mobileye’s leadership felt it was critical in order to achieve their ambitious goals.“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 12 · confirmed
+- **c54** אבירם סיפר שמומחים אמרו להם לוותר על "הטיפשות" של פיתוח שבב משלהם.
+  - ציטוט: „Experts told us, get off this stupidity of making your own chip.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 110 · confirmed
+- **c6** שבב ה-EyeQ1 הראשון, שרץ על תהליך של 180 ננומטר, נדגם ב-2004.
+  - ציטוט: „The first SoC, EyeQ1 running on 180 nanometer process, was sampled in 2004.“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 12 · confirmed
+- **c40** אבירם הסביר שהחברה בחרה למכור שבב לספקי חלקים כמו דלפי ומגנה, שיבנו סביבו מערכת ליצרני הרכב.
+  - ציטוט: „we'll make a chip and sell it to auto parts manufacturers like Delphi, Magna, Mentor, and TMW“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 24 · confirmed
+- **c29** החברה קיבלה השקעה של 130 מיליון דולר מגולדמן סאקס ב-2007 והונפקה בניו יורק ב-2014.
+  - ציטוט: „The company received an investment of $130 million from Goldman Sachs in 2007 and listed shares on the New York Stock Exchange in 2014“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 18 · confirmed
+- **c38** אבירם סיפר שההסכמים הראשונים לייצור, עם ג'נרל מוטורס, וולוו ו-BMW, נחתמו ב-2007.
+  - ציטוט: „got our first manufacturing agreements in 2007 with General Motors, Volvo, and BMW“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 22 · confirmed
+- **c70** כשלקוחות ראו מערכת במצלמה אחת מזהה עצמים שונים, דבר שנחשב בלתי אפשרי, הם הפסיקו את המכרז ועבדו עם מובילאיי.
+  - ציטוט: „When the clients witnessed a single-camera system able to detect various objects - something considered impossible until then - they stopped their bid for ADAS and began working with MobilEye.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/433) · שורה 11 · confirmed
+- **c31** לדברי אנליסט, הטכנולוגיה של מצלמה אחת זולה יותר ומאפשרת התקנה מהירה וקלה.
+  - ציטוט: „is cheaper and allows a quick and easy installation of the camera, which simplifies the process“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 12 · confirmed
+- **c71** לפי מכון ויצמן, מוצרי מובילאיי זולים יותר ממתחרים, כ-100–150 דולר ליצרני רכב ו-600–1,000 דולר לבעלי רכב פרטיים.
+  - ציטוט: „MobilEye products are cheaper than their competitors, at about $100-150 for car manufacturers; individual car owners can purchase the product for about $600-1,000.“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/433) · שורה 15 · confirmed
+- **c41** אבירם סיפר שב-2014 הרגולטורים באירופה דרשו מיצרני הרכב בלימת חירום כתנאי לדירוג בטיחות גבוה.
+  - ציטוט: „when the regulators in Europe told the auto manufacturers, 'If you want four or five safety points, you have to have preconditioned emergency braking“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 26 · confirmed
+- **c76** לפי שעשוע, הרגולטור הוא שמכתיב את חדירת המערכות בקביעת כללים שלפיהם כל רכב חדש חייב להיות מצויד בהן.
+  - ציטוט: „It is the regulator who dictates these systems' penetration by setting rules whereby every new vehicle must be equipped with them.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 140 · confirmed
+- **c47** תקנה של משרד התחבורה מחייבת התקנת המכשיר בכל כלי רכב כבד מעל 3.5 טון החל מ-1 בנובמבר.
+  - ציטוט: „A Transportation Ministry regulation requires all heavy vehicles over 3.5 tons to install this device as of November 1.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 38 · confirmed
+- **c46** לפי נתוני חברת ביטוח שבדק אקטואר, המכשיר מקטין תאונות בחצי.
+  - ציטוט: „Insurance company data audited by an actuary show the device cuts accidents by half.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 37 · confirmed
+- **c22** לפי תיאור החברה בהודעה, הטכנולוגיה שלה מקטינה סיכוני תאונות ומצילה חיים.
+  - ציטוט: „The Company's technology keeps passengers safer on the roads, reduces the risks of traffic accidents, saves lives“
+  - [Intel, הודעה לעיתונות על רכישת Mobileye, 13.3.2017](https://www.intc.com/news-events/press-releases/detail/243/intel-to-acquire-mobileye) · שורה 26 · confirmed
+- **c27** לפי נתוני מובילאיי, כ-15.7 מיליון רכבים ברחבי העולם מותקנת בהם מצלמת החברה.
+  - ציטוט: „Some 15.7 million vehicles worldwide have Mobileye’s camera installed“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 13 · confirmed
+- **c43** לפי גלובס (ספטמבר 2016), מערכות מובילאיי מותקנות ב-13 מיליון כלי רכב.
+  - ציטוט: „Its systems are installed in 13 million vehicles around the world“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 5 · confirmed
+- **c45** לפי ג'רוזלם פוסט, המכשיר הותקן ב-12 מיליון כלי רכב ברחבי העולם.
+  - ציטוט: „It has been installed in 12 million vehicles around the world, including Israel, the US, Japan and Korea.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 35 · confirmed
+- **c42** לדברי שעשוע, באוגוסט 2014 החזיקה מובילאיי ב-90% מהשוק.
+  - ציטוט: „In August 2014, Mobileye had 90% of the market.“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 30 · confirmed
+- **c55** לפי שעשוע, מובילאיי נמצאת ב-90 אחוז מכלי הרכב החדשים בעולם.
+  - ציטוט: „We are now in 90 percent of the new vehicles in the world.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 138 · confirmed
+- **c69** לפי מכון ויצמן, מובילאיי שלטה ב-80 אחוז משוק מערכות הסיוע לנהג במצלמה אחת.
+  - ציטוט: „it controls an 80 percent share of the single-camera ADAS market“
+  - [מכון ויצמן, Weizmann Compass](https://www.weizmann.ac.il/WeizmannCompass/node/433) · שורה 16 · confirmed
+- **c59** לפי מובילאיי, יותר מ-130 מיליון כלי רכב נבנו עם טכנולוגיית החברה.
+  - ציטוט: „To date, more than 130 million vehicles worldwide have been built with Mobileye technology inside.“
+  - [Mobileye, פרס ישראל לשעשוע](https://www.mobileye.com/news/israel-prize-awarded-to-mobileye-founder-prof-amnon-shashua/) · שורה 22 · confirmed
+- **c53** באוגוסט 2014 גייסה מובילאיי 890 מיליון דולר בהנפקה.
+  - ציטוט: „The pinnacle came in August 2014 when Mobileye raised an unprecedented $890m.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 96 · confirmed
+- **c15** ב-2014 מובילאיי הונפקה בבורסת ניו יורק, בהנפקה הגדולה אי פעם של חברה ישראלית עד אז, לפי ynet.
+  - ציטוט: „In 2014, Mobileye went public on the New York Stock Exchange in what was then the largest IPO ever by an Israeli company.“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 62 · confirmed
+- **c28** לפי הטיימס אוף ישראל, ההכנסות ב-2016 היו 358 מיליון דולר והרווח עלה ל-108 מיליון דולר.
+  - ציטוט: „Mobileye’s revenue in 2016 totaled $358 million, up from $241 million a year earlier. Profits rose to $108 million from $68 million.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 18 · confirmed
+- **c24** מחיר הרכישה היה פרמיה של 35 אחוז על שווי השוק של מובילאיי.
+  - ציטוט: „at a price that represented 35 percent premium to the market value of Mobileye“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 3 · confirmed
+- **c34** לפי גלובס, כל אחד מהמייסדים מחזיק בכ-7% מהחברה וצפוי לקבל כמיליארד דולר במזומן.
+  - ציטוט: „Each of them holds about 7% of the company (including options, which are now in the money) which means that each will receive about $1 billion cash.“
+  - [Globes, The Mobileye billionaires, 2017](https://en.globes.co.il/en/article-the-mobileye-winners-1001180719) · שורה 10 · confirmed
+- **c21** הארגון המשותף ימוקם בישראל בראשות פרופ' אמנון שעשוע, ממייסדי מובילאיי.
+  - ציטוט: „will be headquartered in Israel and led by Prof. Amnon Shashua, Mobileye’s Co-Founder, Chairman and CTO.“
+  - [Intel, הודעה לעיתונות על רכישת Mobileye, 13.3.2017](https://www.intc.com/news-events/press-releases/detail/243/intel-to-acquire-mobileye) · שורה 10 · confirmed
+- **c8** במרץ 2017 היו במובילאיי מעל 750 עובדים, ובהמשך מעל 2,500 עובדים במשרה מלאה.
+  - ציטוט: „In March 2017, Mobileye had over 750 employees whereas today there are over 2500 employees in a full time capacity.“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 18 · confirmed
+- **c9** ההכנסות עלו מקצת יותר מ-350 מיליון דולר בסוף 2016 לכמעט מיליארד דולר בסוף 2020.
+  - ציטוט: „Revenue as well went from just over $350 million at the end of 2016, to close to $1B at the end of 2020“
+  - [Mobileye, עמוד About](https://www.mobileye.com/il-en/about/) · שורה 18 · confirmed
+- **c75** מובילאיי, BMW ואינטל הודיעו שיעלו יחד 40 כלי רכב אוטונומיים לכבישי ארה"ב ואירופה.
+  - ציטוט: „Mobileye, BMW and Intel announced they would together put 40 self-driven cars on US and European roads later this year.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 186 · confirmed
+- **c19** ב-yנט נמסר שבחודש יוני הודיעה מובילאיי על תוכניות להפעיל שירות רובוטקסי משלה בארצות הברית החל מ-2027.
+  - ציטוט: „In June, Mobileye took another step, announcing plans to operate its own robotaxi service in the United States beginning in 2027“
+  - [Ynetnews, פריצות דרך](https://www.ynetnews.com/tech-and-digital/article/4ti3o726p) · שורה 71 · confirmed
+- **c33** בספטמבר 2016 גלובס בחר במובילאיי כחברה הישראלית של העשור.
+  - ציטוט: „In September 2016, Mobileye was named by "Globes" Israeli company of the decade.“
+  - [Globes, 13.3.2017](https://en.globes.co.il/en/article-intel-buying-mobileye-for-15b-1001180593) · שורה 46 · confirmed
+- **c36** גלובס תיאר את שעשוע ואבירם כשניים מיזמי הטכנולוגיה הישראלים המצליחים ביותר בכל הזמנים.
+  - ציטוט: „They are two of the most successful Israeli entrepreneurs of all time.“
+  - [Globes, The Mobileye billionaires, 2017](https://en.globes.co.il/en/article-the-mobileye-winners-1001180719) · שורה 6 · confirmed
+- **c66** ביום העצמאות 2017 שעשוע נבחר להדליק משואה בטקס הממלכתי בהר הרצל.
+  - ציטוט: „On Israeli Independence Day 2017, Shashua was chosen for one of the highest honors in Israeli society, to light a torch at the national ceremony on Mt. Herzl.“
+  - [פרס דן דוד, פרופ' אמנון שעשוע](https://dandavidprize.org/laureates/prof-amnon-shashua/) · שורה 9 · confirmed
+- **c65** שעשוע וצוותו היו מועמדים לגמר פרס הממציא האירופי 2019 של הרשות האירופית לפטנטים.
+  - ציטוט: „Shashua and his team from Mobileye were finalists in the European Inventor Awards of 2019, awarded by the European Patent Office.“
+  - [פרס דן דוד, פרופ' אמנון שעשוע](https://dandavidprize.org/laureates/prof-amnon-shashua/) · שורה 9 · confirmed
+- **c72** ב-2022 שעשוע קיבל את פרס Mobility Innovator מהיכל התהילה של הרכב.
+  - ציטוט: „Shashua received the Mobility Innovator Award from the Automotive Hall of Fame“
+  - [Automotive Hall of Fame, Amnon Shashua](https://automotivehalloffame.org/honoree/amnon-shashua/) · שורה 34 · confirmed
+- **c58** שעשוע זכה על תרומתו לתעשיית ההייטק בישראל, להשפעתו על בטיחות הרכב ובינה מלאכותית ולפילנתרופיה.
+  - ציטוט: „Shashua was honored for his groundbreaking contributions to the tech industry in Israel, his global impact on automotive safety and applied artificial intelligence, and his philanthropy.“
+  - [Mobileye, פרס ישראל לשעשוע](https://www.mobileye.com/news/israel-prize-awarded-to-mobileye-founder-prof-amnon-shashua/) · שורה 16 · confirmed
+- **c68** שעשוע ומשפחתו תרמו כ-60 מיליון דולר למטרות פילנתרופיות.
+  - ציטוט: „To date, he and his family have donated about $60 million to philanthropic causes, including scholarships at TAU.“
+  - [אוניברסיטת תל אביב, בוגר](https://english.tau.ac.il/tau_alumnus_amnon_shashua) · שורה 20 · confirmed
+- **c56** אורקם, סטארט-אפ שהוקם ב-2010 על ידי שעשוע ואבירם, פועל בקומה התחתונה של בניין מובילאיי בהר חוצבים.
+  - ציטוט: „On the bottom floor of Mobileye's building, in Jerusalem's Har Hotzvim, there is a start-up, Orcam, founded in 2010 by Shashua and Aviram.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 179 · confirmed
+- **c35** סטארט-אפ קודם של שעשוע, קוגניטנס, נמכר ב-2007 ב-20 מיליון דולר להקסגון, פחות ממה שהושקע בו.
+  - ציטוט: „CogniTens developed vision and measurement systems for quality control in the vehicle and aircraft industries, but it was sold in 2007 for $20 million (less than had been invested in it) to Swedish company Hexagon.“
+  - [Globes, The Mobileye billionaires, 2017](https://en.globes.co.il/en/article-the-mobileye-winners-1001180719) · שורה 8 · confirmed
+- **c30** לפי הטיימס אוף ישראל, צפויים אתגרים, בעיקר מחברות כמו גוגל המפתחות טכנולוגיות משבשות בתחום.
+  - ציטוט: „There are challenges ahead, however, especially from companies like Google that are developing disruptive technologies in the field.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 32 · confirmed
+- **c78** לפי אנליסט, ללא אינטל מובילאיי הייתה עלולה לעמוד בפני תחרות גוברת מצד אנבידיה, גוגל ואחרות.
+  - ציטוט: „Mobileye could have continued on the path it was on, but would have faced steadily increasing competition from Nvidia, Google, and others.“
+  - [Times of Israel, 2017](https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/) · שורה 30 · confirmed
+- **c39** אבירם סיפר שאחרי כמעט חצי שנה חזרו ללקוח והציגו לו קונספט ראשוני.
+  - ציטוט: „We went back to that customer after almost half a year, and demonstrated an initial concept to him.“
+  - [Globes, מובילאיי חברת ההייטק של העשור](https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039) · שורה 20 · confirmed
+- **c49** לפי ג'רוזלם פוסט, הכנסות 2016 צפויות להסתכם בכ-350 מיליון דולר ורווח של כ-200 מיליון.
+  - ציטוט: „whose revenues in 2016 will total about $350 million, generating some $200m.“
+  - [Jerusalem Post / Jerusalem Report](https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703) · שורה 40 · confirmed
+- **c-aud-20261127-1** לפי מגזין מכון ויצמן, הרעיון של שעשוע נשען על הראייה האנושית: אם האדם תופס עומק גם כשרק עין אחת שלו פעילה, גם מצלמה אחת יכולה להספיק.
+  - ציטוט: „If the human eye can acquire depth perception and provide warning even when only one eye is active“
+  - [Weizmann Institute of Science, Weizmann Compass, 'When basic science drives invention'](https://www.weizmann.ac.il/WeizmannCompass/sections/people-behind-the-science/when-basic-science-drives-invention) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Mobileye, עמוד About · organisation · https://www.mobileye.com/il-en/about/
+- **src2** פרס דן דוד, פרופ' אמנון שעשוע · official · https://dandavidprize.org/laureates/prof-amnon-shashua/
+- **src4** Ynetnews, פריצות דרך · press · https://www.ynetnews.com/tech-and-digital/article/4ti3o726p
+- **src5** Intel, הודעה לעיתונות על רכישת Mobileye, 13.3.2017 · official · https://www.intc.com/news-events/press-releases/detail/243/intel-to-acquire-mobileye
+- **src6** Mobileye, פרס ישראל לשעשוע · organisation · https://www.mobileye.com/news/israel-prize-awarded-to-mobileye-founder-prof-amnon-shashua/
+- **src7** Globes, מובילאיי חברת ההייטק של העשור · press · https://en.globes.co.il/en/article-globes-names-mobileye-tech-co-of-the-decade-1001155039
+- **src8** European Patent Office, European Inventor Award 2019, מועמדים לסיום · official · https://epo.org/learning-events/european-inventor/finalists/2019/shashua.html
+- **src9** Globes, 13.3.2017 · press · https://en.globes.co.il/en/article-intel-buying-mobileye-for-15b-1001180593
+- **src10** Jerusalem Post / Jerusalem Report · press · https://www.jpost.com/jerusalem-report/creating-an-automobile-revolution-478703
+- **src11** Times of Israel, 2017 · press · https://www.timesofisrael.com/pricey-mobileye-buy-puts-intel-in-fast-lane-of-competitive-industry/
+- **src12** אוניברסיטת תל אביב, בוגר · reference · https://english.tau.ac.il/tau_alumnus_amnon_shashua
+- **src13** מכון ויצמן, Weizmann Compass · press · https://www.weizmann.ac.il/WeizmannCompass/node/433
+- **src14** Globes, The Mobileye billionaires, 2017 · press · https://en.globes.co.il/en/article-the-mobileye-winners-1001180719
+- **src15** Automotive Hall of Fame, Amnon Shashua · press · https://automotivehalloffame.org/honoree/amnon-shashua/
+- **src9001** Weizmann Institute of Science, Weizmann Compass, 'When basic science drives invention' · organisation · https://www.weizmann.ac.il/WeizmannCompass/sections/people-behind-the-science/when-basic-science-drives-invention
+
+## תמונות (24)
+
+- **m1** הלוגו הכחול של מובילאיי: אות m מעוצבת ומתחתיה השם באנגלית.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%95%D7%91%D7%99%D7%9C%D7%90%D7%99%D7%99_%D7%9C%D7%95%D7%92%D7%95_%D7%9E%D7%A8%D7%95%D7%91%D7%A2.png · Wikimedia Commons · קרדיט: Gideon at Mobileye · רישיון: CC BY-SA 4.0
+- **m2** רכב Zeekr 001 אפור עם סימון מובילאיי, שהוצג בתערוכת IAA Summit 2023 במינכן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye_Zeekr_001%2C_IAA_Summit_2023%2C_Munich_%28P1120233-RR%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m3** רכב Zeekr 001 אפור עם סימון מובילאיי, מאחור ומהצד, בביתן תערוכה ב-IAA Summit 2023 במינכן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye%2C_IAA_Summit_2023%2C_Munich_%28P1120214%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m4** מצלמה של מובילאיי תלויה בחלון הקדמי של רכב, ומאחוריה עובר אדם ברחוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:MobileyeCamera.jpg · Wikimedia Commons · קרדיט: Ranbar · רישיון: CC BY-SA 4.0
+- **m5** שלושה אנשים בחליפות עומדים מול כרזה כחולה עם סמל מובילאיי, מתוך ביקור של השגריר במובילאיי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824987707262%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m6** ארבעה אנשים עומדים ליד רכב לבן עם מצלמות על השמשה ומדברים, מתחת לשלט מובילאיי, בביקור של השגריר במובילאיי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824738214069%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m7** שני גברים יושבים ברכב לבן ומביטים במחשב לוח, ומעל להם מצלמות מותקנות בשמשה הקדמית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824810280870%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m8** רכב אאודי לבן עם מצלמות על השמשה נוסע בכביש, ושני גברים יושבים בו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824479036823%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m9** פרופ' אמנון שעשוע יושב בחדר העבודה שלו, ליד שולחן עמוס ומדף ספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Amnon_Shashua.jpg · Wikimedia Commons · קרדיט: Arielinson · רישיון: CC BY-SA 4.0
+- **m10** אמנון שעשוע משוחח עם אנשים באירוע חוצות, מתוך חגיגת 4 ביולי של שגרירות ארה"ב בירושלים ב-2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:247th_U.S._Independence_Day_Celebration_in_Jerusalem%2C_July_3_2023_29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m16** מיניבוס אוטונומי בעמדת מובילאיי בתערוכת IAA במינכן, 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:IAA_2021%2C_Munich_%28IAA10137%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m17** מיניבוס אוטונומי של VDL ושפלר עם הכיתוב "driven by Mobileye", בתערוכת IAA Summit במינכן, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:IAA_Summit_2023%2C_Munich_%28P1110691%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m21** אאודי לבנה עם מצלמות מותקנות נוסעת בכביש, מתוך ביקור השגריר במובילאיי
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824479037003%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m22** אנשים סביב שולחן ישיבות, ועל המסך שקופית של מובילאיי מפברואר 2016
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824479038583%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m23** שני גברים לוחצים ידיים מול כרזה כחולה של מובילאיי
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2824987707082%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m25** גבר יוצא מאאודי לבנה עם מצלמות על השמשה, בחניון מתחת ללוגו מובילאיי
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2825079555646%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m27** גבר מחזיק חפץ קטן ושקוף ומראה אותו לשלושה אנשים, ליד מדפי מכשירים
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador%27s_visit_to_Mobileye_%2825105889735%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY 2.0
+- **m29** Zeekr 001 עם סימון מובילאיי בעמדת החברה בתערוכת IAA Mobility במינכן, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:IAA_Mobility_2023%2C_Munich_%28P1110372%29.jpg · Wikimedia Commons · קרדיט: Matti Blume · רישיון: CC BY-SA 4.0
+- **m31** רכב אוטונומי של מובילאיי נוסע בפריז, וברקע שער הניצחון, דצמבר 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye_autonomous_vehicles_at_the_Arc_de_Triomphe.jpg · Wikimedia Commons · קרדיט: Yossi Masa · רישיון: CC BY-SA 4.0
+- **m32** צי רכבים אוטונומיים של מובילאיי בחניון בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye%27s_autonomous_vehicle_fleet_in_Jerusalem.jpg · Wikimedia Commons · קרדיט: Ilan Ben Oudiz · רישיון: CC BY-SA 4.0
+- **m33** רכב אוטונומי של מובילאיי בניו יורק, ובמרחק פסל החירות
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye%27s_autonomous_vehicle_in_New_York_City%2C_United_States.jpg · Wikimedia Commons · קרדיט: Gilvan Cameino · רישיון: CC BY-SA 4.0
+- **m34** רכב אוטונומי של מובילאיי בפריז בלילה, ומאחוריו מגדל אייפל
+  - מקור: https://commons.wikimedia.org/wiki/File:Mobileye%27s_autonomous_vehicle_in_Paris%2C_France.jpg · Wikimedia Commons · קרדיט: Yossi Masa · רישיון: CC BY-SA 4.0
+- **m35** מכשיר מובילאיי על לוח המחוונים, עם תצוגה של נתיב ורכב לפנים
+  - מקור: https://commons.wikimedia.org/wiki/File:MobileyeScreen.jpg · Wikimedia Commons · קרדיט: Ranbar · רישיון: CC BY-SA 4.0
+- **m38** זיו אבירם, דיוקן רשמי: יושב על כיסא בז'קט כחול
+  - מקור: https://commons.wikimedia.org/wiki/File:Ohad_Romano_-_Ziv_Aviram_official.jpg · Wikimedia Commons · קרדיט: אוהד רומנו · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m11** הרצאה של פרופ' אמנון שעשוע בכנס דה מרקר 2016 על הרכב האוטונומי ועל מערכת מובילאיי שמתריעה בפני הנהג בזמן אמת, סרט של הארגון על עצמו. · https://www.youtube.com/watch?v=j7E1_zDPx0s · Mobileye
+- **m12** ראיון עם פרופ' אמנון שעשוע בכנס כלכליסט 2017 על רכישת מובילאיי בידי אינטל ועל האתגרים בפיתוח רכב אוטונומי. · https://www.youtube.com/watch?v=Yo7u1sztDno · Amnon Shashua
+- **m13** ראיון ב-CNBC עם מנכ"ל מובילאיי אמנון שעשוע על פיצול החברה מאינטל ועל תוכניות ההנפקה. · https://www.youtube.com/watch?v=PYduUWDQyuY · CNBC Television
+- **m14** מייסד מובילאיי אמנון שעשוע משתף מתובנותיו על בניית חברה מצליחה והחדשנות בתרבותה. · https://www.youtube.com/watch?v=KEb8aiTomzY · Ecosystem Global
+- **m15** סקירה של Consumer Reports על Mobileye 560, מכשיר להתקנה בדיעבד שמזהיר את הנהג מפני סכנות בכביש. · https://www.youtube.com/watch?v=_eqaLw3s12I · Consumer Reports
+
+## מחלוקות (7)
+
+- כמה אנשים נפצעים בשנה בתאונות דרכים בעולם?
+  - זיו אבירם אמר: 50 מיליון בשנה ‹c32›
+  - ג'רוזלם פוסט כתב: 15 מיליון בשנה ‹c44›
+- כמה אנשים נהרגים בשנה בתאונות דרכים בעולם?
+  - זיו אבירם אמר: 1.5 מיליון בשנה ‹c32›
+  - ג'רוזלם פוסט כתב: 1.5 מיליון בשנה ‹c44›
+  - הרשות האירופית לפטנטים, לפי ארגון הבריאות העולמי: מעל מיליון בשנה ‹c61›
+- מתי נשאל שעשוע על מצלמות לזיהוי רכב, 1998 או 1999?
+  - ג'רוזלם פוסט: בכנס בסוף 1998, כששאל אותו יצרן רכב ‹c50›
+  - ynet: ב-1999, בפגישה עם בכירי תעשיית הרכב ביפן ‹c10›
+- כמה זמן עבר עד שהציגו ליפנים קונספט?
+  - אבירם, לפי ynet: כעבור ארבעה חודשים ‹c12›
+  - אבירם, לפי גלובס: אחרי כמעט חצי שנה ‹c39›
+- איזה נתח שוק החזיקה מובילאיי?
+  - שעשוע, לפי גלובס: 90% מהשוק באוגוסט 2014 ‹c42›
+  - שעשוע, לפי ג'רוזלם פוסט: 90 אחוז מכלי הרכב החדשים בעולם ‹c55›
+  - מכון ויצמן: 80 אחוז משוק מערכות הסיוע לנהג במצלמה אחת ‹c69›
+- בכמה כלי רכב הותקנה מערכת מובילאיי ב-2016–2017?
+  - גלובס (ספטמבר 2016): 13 מיליון ‹c43›
+  - ג'רוזלם פוסט: 12 מיליון ‹c45›
+  - נתוני מובילאיי, לפי הטיימס אוף ישראל (2017): כ-15.7 מיליון ‹c27›
+- מה היה הרווח של מובילאיי ב-2016?
+  - הטיימס אוף ישראל: 108 מיליון דולר ‹c28›
+  - ג'רוזלם פוסט: רווח צפוי של כ-200 מיליון דולר ‹c49›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.cs.huji.ac.il/w~shashua/brief-bio.html
+- מחלוקת שנרשמה במחקר: ויקיפדיה ומקורות אחרים מתארים את שעשוע כמייסד, ואבירם כמייסד משותף; חלוקת הקרדיט משתנה בין מקורות
+- מחלוקת שנרשמה במחקר: סכום ההדגמה הראשונה (כ-250 אלף דולר ממימון יפני) מופיע במקור אחד ודורש אימות
+- מחלוקת שנרשמה במחקר: תפקידו הנוכחי של שעשוע במובילאיי (מעבר הנהגה מתוכנן ב-2026) לא אומת

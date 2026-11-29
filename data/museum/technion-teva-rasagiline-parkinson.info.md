@@ -1,0 +1,360 @@
+# דף מידע: חוקרי הטכניון יודעים ופינברג פיתחו עם טבע את אזילקט, תרופה לחולי פרקינסון
+
+`technion-teva-rasagiline-parkinson` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (88)
+
+- **c33** לפי פינברג, הרסגילין פותחה על ידו ועל ידי יודעים בפקולטה לרפואה בטכניון בחיפה, בשיתוף טבע ישראל.
+  - ציטוט: „developed by the author together with Professor Moussa Youdim at the Rappaport Faculty of Medicine, Technion, Haifa, Israel, in conjunction with Teva Pharmaceuticals, Israel“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 10 · confirmed
+- **c19** הפרופסורים מוסא יודעים וג'ון פינברג מהטכניון בחיפה פיתחו את התרופה יחד עם טבע, לפי Israel21c ב-2006.
+  - ציטוט: „Professors Moussa Youdim and John Finberg of the Technion-Israel Institute of Technology in Haifa“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 7 · confirmed
+- **c52** כלכליסט מתאר את יודעים ופינברג כשני יהודים ציונים שנולדו וחיו בחו"ל ועלו לישראל.
+  - ציטוט: „הוא סיפורם של שני יהודים ציונים שנולדו וחיו“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 115 · confirmed
+- **c34** לפי פינברג, רסגילין פועלת בכך שהיא מעכבת את פירוק הדופמין בסטריאטום, וניתנת כטיפול בודד בשלב מוקדם.
+  - ציטוט: „Rasagiline exerts its anti-Parkinsonian effect by inhibiting the oxidative breakdown of DA in the striatum, and can be used both as monotherapy in the early stages of the disease“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 30 · confirmed
+- **c7** לפי הודעת טבע מ-17.5.2006, אזילקט אושרה באירופה ובישראל ב-2005 ושווקה שם בהצלחה.
+  - ציטוט: „It was approved in Europe and Israel in 2005, where it has been successfully launched.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 9 · confirmed
+- **c1** לפי רשומת ה-FDA, התרופה Azilect (Rasagiline Mesylate) של חברת Teva אושרה ב-16 במאי 2006 (בקשה מספר 021641).
+  - ציטוט: „Azilect (Rasagiline Mesylate) Tablet Company: Teva Pharmaceuticals Application No.: 021641 Approval Date: 05/16/2006“
+  - [FDA Drugs@FDA, Drug Approval Package NDA 021-641 Azilect, 16.5.2006](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2006/021641s000_azilecttoc.cfm) · שורה 17 · confirmed
+- **c69** ב-2016 ערך הטכניון באירוע מועצת הנגידים מחווה למפתחי אזילקט, פרופ' אמריטוס יודעים ופינברג.
+  - ציטוט: „The main event of the opening night was a special tribute to the developers of the drug Azilect“
+  - [Technion, Technion Board Celebrates Azilect, 2016](https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/) · שורה 5 · confirmed
+- **c80** גלובס מדווח שיודעים קיבל ב-2022 את פרס ישראל למדעי החיים.
+  - ציטוט: „ביוכימאי, חוקר מחלות ניווניות של המוח ומייסד חממת יודעים פארמה לחברות מכשור רפואי. ב־2022 קיבל פרס ישראל למדעי החיים“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 31 · confirmed
+- **c53** יודעים אמר לכלכליסט ב-2008 שמחקר על המולקולה החל ב-1978 באנגליה, ופינברג הצטרף שנה לאחר מכן.
+  - ציטוט: „בשנת 1978 בזמן שהייתי באנגליה, אחת הסטודנטית שלי ערכה מחקר במולקולה.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 123 · confirmed
+- **c6** לפי הודעת טבע, המחקרים כללו מעל 1,600 חולים והראו שהתרופה במינון יומי יעילה ונסבלת היטב.
+  - ציטוט: „These studies in over 1,600 patients demonstrated that AZILECT® given once daily was effective, and well-tolerated“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 10 · confirmed
+- **c15** לפי הודעת טבע ב-2006, מחלת הפרקינסון פוגעת בדרך כלל באנשים מעל גיל 50.
+  - ציטוט: „The disease, which usually affects people over the age of 50“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 19 · confirmed
+- **c44** לפי הג'רוזלם פוסט ב-2008, פרקינסון פוגע בדרך כלל באנשים מעל גיל 60.
+  - ציטוט: „An estimated four million people worldwide suffer from the disease, which usually affects people over the age of 60.“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 11 · confirmed
+- **c16** לפי הודעת טבע ב-2006, כ-4 מיליון בני אדם בעולם חולים בפרקינסון, מהם כמיליון בארה"ב.
+  - ציטוט: „is estimated to affect some 4 million people worldwide, of which approximately one million in the U.S.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 19 · confirmed
+- **c31** לפי מאמר של פינברג, כל הטיפולים הזמינים בפרקינסון הם סימפטומטיים, למרות מאמץ גדול למצוא תרופות שיעכבו את אובדן הנוירונים.
+  - ציטוט: „All currently available treatments are symptomatic (Table 1), despite a large effort to find new drugs which can counteract the accelerated rate of neuronal loss“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 10 · confirmed
+- **c32** לפי פינברג, טיפול ב-L-dopa הוא היעיל ביותר לתסמינים אך מלווה בתופעות לוואי מוטוריות ופסיכיאטריות חמורות.
+  - ציטוט: „remains the most effective symptomatic treatment, although its use is accompanied by serious motor, psychiatric and other side effects“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 10 · confirmed
+- **c21** חולה הפרקינסון פול קנופף סיפר ב-2006 שהוא שוכח לעיתים ליטול את התרופות ונגמרות לו, ולכן הוא נושא כדורים איתו.
+  - ציטוט: „I often forget and run out. I carry pills with me.“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 5 · confirmed
+- **c72** לפי גלובס ב-2026, יודעים נולד באיראן, נשלח בגיל 12 לפנימייה באנגליה ולמד רפואה, ביוכימיה ופסיכיאטריה.
+  - ציטוט: „יליד איראן, נשלח כבר בגיל 12 ללמוד בפנימייה באנגליה“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 18 · confirmed
+- **c50** כלכליסט מתאר את מוסא יודעים כיהודי ממוצא איראני שנשלח לבדו לאנגליה בגיל 12 ללמוד.
+  - ציטוט: „מוסא יודעים, יהודי ממוצא איראני, צאצא לשושלת פרסית ענפה, עזב את בית אביו בגיל 12 ונשלח לבדו לאנגליה כדי לרכוש השכלה.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 115 · confirmed
+- **c23** לפי Israel21c, יודעים נולד באיראן, התחנך בבריטניה ובקנדה והתעניין בפרמקולוגיה ובנוירוכימיה בגלל סיבה אישית מאוד.
+  - ציטוט: „Youdim, born in Iran and educated in Great Britain and Canada, developed his interest in pharmacology and neurochemistry as a young scientist for a very personal reason“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 15 · confirmed
+- **c25** לפי Israel21c, יודעים הוזמן לעזוב את אנגליה ולהקים את המחלקה לפרמקולוגיה בטכניון, ועבודתו על התרכובת נקטעה.
+  - ציטוט: „That work was interrupted when he was invited to leave England to come to Israel to found the pharmacology department at the Technion.“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 20 · confirmed
+- **c73** לפי גלובס, יודעים עלה לישראל ב-1977 והתמקם בחיפה כדי להקים את המחלקה לפרמקולוגיה בטכניון.
+  - ציטוט: „ב־1977 עלה לישראל והתמקם בחיפה כדי להקים את המחלקה לפרמקולוגיה בטכניון“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 18 · confirmed
+- **c51** לפי כלכליסט, ג'ון פינברג נולד באנגליה ועלה לישראל לאחר מלחמת ששת הימים.
+  - ציטוט: „נולד באנגליה ועלה לארץ לאחר מלחמת ששת הימים“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 115 · confirmed
+- **c49** לפי כלכליסט, ג'ון פינברג, אחד משני מפתחי התרופה, איבד את אביו למחלת הפרקינסון.
+  - ציטוט: „פינברג, אחד משני החוקרים שפיתחו את התרופה איבד את אביו כתוצאה מאותה מחלה.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 113 · confirmed
+- **c54** פינברג אמר לכלכליסט שהתחיל לעבוד על תרופת הפרקינסון באקראי, ללא קשר למחלת אביו.
+  - ציטוט: „אני בכלל התחלתי לעבוד על התרופת הפרקינסון באופן מקרי, בלי כל קשר למחלה של אבא שלי.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 123 · confirmed
+- **c24** לפי Israel21c, יודעים נתקל בתרופה נגד דיכאון שהייתה יעילה אך בעלת תופעת לוואי שהפכה אותה כמעט לבלתי ניתנת לשיווק.
+  - ציטוט: „While investigating existing drugs against depression, he encountered a drug that was effective, but had a side effect that made it essentially unmarketable“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 16 · confirmed
+- **c68** טכניון: בשנות ה-70 פיתחו יודעים ופינברג את הרסגילין, שנמצאה יעילה במניעת מות נוירונים במוח, ומכך התפתחה אזילקט של טבע (דיווח 2016).
+  - ציטוט: „In the 1970s, Youdim and Finberg developed a drug called Rasagiline, which was found to be effective in preventing the death of neurons in the brain.“
+  - [Technion, Technion Board Celebrates Azilect, 2016](https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/) · שורה 6 · confirmed
+- **c75** יודעים סיפר שתכנן להפוך את התרופה למסחרית כדי לקנות מעמד במדינה החדשה.
+  - ציטוט: „אני אהפוך אותה למסחרית, וכך אקנה לי מעמד במדינה החדשה“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 13 · confirmed
+- **c22** לפי Israel21c, אזילקט נועדה לעזור לחסום את פירוק הדופמין, חומר המשמש לאיתות תאי השולט בתנועת השרירים.
+  - ציטוט: „is designed to help block the breakdown of dopamine, an important chemical for the cellular signaling that controls muscle movement“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 9 · confirmed
+- **c35** לפי המאמר, במינונים טיפוליים הרסגילין כמעט אינה מעכבת MAO-A ואינה מחזקת את השפעות הטירמין, כלומר אינה גורמת ל"אפקט הגבינה".
+  - ציטוט: „Therapeutic doses of the drug which inhibit brain MAO-B by 95% or more cause minimal inhibition of MAO-A, and do not potentiate the pressor or other pharmacological effects of tyramine.“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 7 · confirmed
+- **c36** לפי פינברג, רסגילין נטולת הפעילות דמוית האמפטמין של קודמתה סלגילין.
+  - ציטוט: „Rasagiline is a selective MAO-B inhibitor which is devoid of the amphetamine-like actions of its predecessor, selegiline.“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 83 · confirmed
+- **c26** לפי Israel21c, ב-1979 פנה יודעים לראשונה לטבע עם הרעיון לפתח את התרכובת שלו לטיפול בפרקינסון, ונדחה.
+  - ציטוט: „It was in 1979 when he first approached Teva with the idea of developing his compound into a treatment for“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 21 · confirmed
+- **c55** יודעים אמר לכלכליסט שב-1981 הוצעה התרופה לטבע והחברה לא התעניינה בה.
+  - ציטוט: „בשנת 1981 הוצעה התרופה לטבע, אבל החברה לא היתה מעוניינת בה.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 125 · confirmed
+- **c77** יודעים סיפר ב-2026 שבשנות ה-80 פנה לטבע פעמיים ללא עניין, ורק ב-1986 החליט אלי הורביץ לשתף פעולה.
+  - ציטוט: „והם לא התעניינו. רק בשנת 1986 החליט אלי הורביץ“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 34 · confirmed
+- **c27** לפי Israel21c, ב-1987 טבע הייתה גדולה ויציבה יותר והתעניינה בפיתוח תרופות חדשות, והשיתוף עם הטכניון החל.
+  - ציטוט: „By 1987, times had changed. Teva was larger, more financially stable, and became interested in getting into the complicated and expensive business of creating new drugs.“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 24 · confirmed
+- **c56** לפי יודעים בכלכליסט, ד"ר רות לוי, אז המדענית הראשית של טבע, התלהבה מהתרופה והחליטה לדחוף את פיתוחה.
+  - ציטוט: „אז מדענית ראשית בחברת טבע, התלהבה מהתרופה והחליטה לדחוף את פיתוחה.“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 126 · confirmed
+- **c57** לפי יודעים, הפיתוח לא היה אפשרי בלי מנכ"ל טבע אלי הורביץ, שהחליט שטבע תפתח גם תרופת מקור בישראל ולא רק גנריקה.
+  - ציטוט: „שהחליט שחשוב שטבע לא רק תתמקד בשוק הגנריקה, אלא גם שתפתח תרופת מקור בישראל“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 127 · confirmed
+- **c4** לפי הודעת טבע ב-2006, אזילקט פותחה בידי טבע על בסיס מחקר שמקורו בטכניון – מכון טכנולוגי לישראל.
+  - ציטוט: „AZILECT® was developed by Teva based on research originating from the Technion Israel Institute of Technology.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 15 · confirmed
+- **c5** לפי הודעת טבע, האישור של FDA התבסס על שלושה מחקרים קליניים גדולים, רב-מרכזיים, כפולי סמיות ומבוקרי פלסבו.
+  - ציטוט: „Approval for AZILECT® was based on data from three large, multicenter, multinational, double-blind, randomized, placebo-controlled clinical studies.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 10 · confirmed
+- **c8** לפי הודעת טבע מ-2006, התרופה שווקה אז ב-13 מדינות באיחוד האירופי בשיתוף חברת Lundbeck.
+  - ציטוט: „In the EU, it is now marketed in 13 countries in collaboration with Lundbeck A/S as part of a long-term strategic alliance between the two companies.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 9 · confirmed
+- **c3** לפי גלובס ב-2006, התרופה אושרה גם כטיפול בודד בשלב מוקדם של המחלה וגם כטיפול משלים ללבודופה בשלבים בינוניים עד מתקדמים.
+  - ציטוט: „The drug is approved both as initial monotherapy in early Parkinson's disease patients and as adjunct therapy to levodopa in moderate-to-advanced stages of the disease.“
+  - [Globes, FDA approves Teva's Azilect as Parkinson's therapy, 2006](https://en.globes.co.il/en/article-1000093134) · שורה 8 · confirmed
+- **c12** מנכ"ל טבע ישראל מקוב אמר ב-2006 שאזילקט ממלאת צורך שלא נענה, כי היא משלבת יעילות, מינון נוח פעם ביום וסבילות טובה.
+  - ציטוט: „AZILECT® fills an important unmet need, offering a new treatment which uniquely combines efficacy, convenient once-daily dosing and good tolerability.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 5 · confirmed
+- **c29** פרופ' וורן אולנוב ממאונט סיני אמר ב-2006 שהמטופלים יכולים לצפות לטיפול יעיל חדש שמשפר תסמינים ומציע מינון פשוט פעם ביום.
+  - ציטוט: „Patients can now look forward to an effective new treatment option that improves symptoms and offers the simplicity of once-daily dosing.“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 31 · confirmed
+- **c10** לפי גלובס ב-2006, אזילקט היא תרופת המקור השנייה של טבע, אחרי קופקסון לטיפול בטרשת נפוצה.
+  - ציטוט: „Azilect is Teva's second ethical drug. The first was Copaxone, which has become a leading treatment for multiple sclerosis.“
+  - [Globes, FDA approves Teva's Azilect as Parkinson's therapy, 2006](https://en.globes.co.il/en/article-1000093134) · שורה 15 · confirmed
+- **c13** במאי 2006 הודיעה טבע שהחלה במחקר קליני גדול (ADAGIO) לבדיקת השפעת אזילקט על האטת התקדמות הפרקינסון.
+  - ציטוט: „We have recently embarked on a large clinical study (ADAGIO), to investigate the impact of AZILECT® on slowing the progression of Parkinson's disease.“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 6 · confirmed
+- **c41** לפי הג'רוזלם פוסט, מחקר ADAGIO טיפל ב-1,176 חולים בשלב מוקדם ב-129 מרכזים רפואיים ב-14 מדינות במשך 18 חודשים.
+  - ציטוט: „The ADAGIO study, which treated 1,176 patients with early Parkinson's at 129 medical centers in 14 countries over a period of 18 months“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 9 · confirmed
+- **c42** לפי הג'רוזלם פוסט, קבוצות הטיפול קיבלו אזילקט והתקדמותן הושוותה לקבוצות ביקורת.
+  - ציטוט: „The treatment groups received Azilect, and their progress was compared with control groups.“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 9 · confirmed
+- **c37** לפי פינברג, במחקר ADAGIO חולים שקיבלו 1 מ"ג ליום במשך 18 חודשים היו במצב קליני טוב יותר משמעותית מאלה שקיבלו 9 חודשים בלבד.
+  - ציטוט: „patients who received the drug at 1 mg daily for 18 months finished the trial period in a significantly better clinical status than those who received it for only 9 months“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 81 · confirmed
+- **c38** לפי פינברג, ב-ADAGIO ההשפעה לא הייתה מובהקת במינון של 2 מ"ג.
+  - ציטוט: „although this effect was not significant at a dose of 2 mg“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 81 · confirmed
+- **c40** לפי הג'רוזלם פוסט ב-2008, אזילקט פותחה על ידי פרופ' יודעים ופינברג מהטכניון, ותוצאות ADAGIO הראו האטה של התקדמות הפרקינסון, דבר ראשון מסוגו.
+  - ציטוט: „to be effective at slowing the progression of the chronic and fatal neurological disease, a first for any drug“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 8 · confirmed
+- **c48** לפי כלכליסט ב-17.6.2008, טבע הודיעה אתמול שאזילקט מסוגלת להאט את התפשטות המחלה.
+  - ציטוט: „אתמול הודיעה חברת טבע כי התרופה מסוג אזילקט מסוגלת להאט את התפשטות המחלה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 147 · confirmed
+- **c45** לפי הג'רוזלם פוסט, טבע התכוונה להגיש את תוצאות המחקר לרשויות הרגולציה בארה"ב ובאירופה.
+  - ציטוט: „Teva intends to submit these results to the regulatory authorities in the US and Europe.“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 13 · confirmed
+- **c64** יודעים אמר ב-2008 שתוצאות הניסוי רק מעכבות את התפשטות המחלה אצל מי שכבר חלה.
+  - ציטוט: „הן רק מעכבות את התפשטות המחלה אצל מי שכבר חלה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 119 · confirmed
+- **c65** יודעים אמר ב-2008 שאין זיהוי מוקדם של המחלה, ושעם האבחנה כבר אבדו יותר ממחצית הנוירונים החשובים.
+  - ציטוט: „ברגע שחולה מזוהה כמי שלקה בפרקינסון, זה כבר מאוחר מדי, היות שהוא כבר הספיק לאבד יותר ממחצית הניורונים החשובים במוח“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 119 · confirmed
+- **c62** פינברג אמר ב-2008 שהניסוי הקליני האחרון לא בוצע על ידם ולכן אין להם יד בתוצאות עצמן.
+  - ציטוט: „הניסוי הקליני האחרון לא בוצע כלל על ידינו, לכן אין לנו יד ורגל בתוצאות עצמן“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 117 · confirmed
+- **c58** לפי כלכליסט, הצלחת התרופה הכניסה את הטכניון לרשימה המצומצמת של מוסדות בעולם שפיתחו תרופת מקור.
+  - ציטוט: „הצלחתה של התרופה הכניסה את הטכניון לרשימה המצומצמת של מוסדות בעולם שהצליחו לפתח תרופת מקור“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 129 · confirmed
+- **c28** יודעים אמר ל-Israel21c שהצוות התחרה בחברות תרופות גדולות מתוך מעבדה קטנה בישראל וניצח אותן.
+  - ציטוט: „we have competed with major drug companies, and have beaten them at their own game“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 12 · confirmed
+- **c60** יודעים אמר לכלכליסט ב-2008 ששמונה חברות גדולות ניסו לפתח תרופה לפרקינסון וכולן נכשלו.
+  - ציטוט: „לא פחות משמונה חברות גדולות ניסו לפתח תרופה לפרקינסון וכולן נכשלו“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 129 · confirmed
+- **c63** יודעים אמר לכלכליסט שמדובר בתרופה כחול לבן שכולם יכולים להתגאות בה.
+  - ציטוט: „מדובר בתרופה כחול לבן, שכולם יכולים להתגאות בה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 117 · confirmed
+- **c46** יו"ר האגודה הישראלית לפרקינסון דניאל נוימן אמר ב-2008 שכישראלים הם גאים שהתקווה לחולי פרקינסון בעולם יוצאת מישראל.
+  - ציטוט: „as Israelis, we are proud that the hope for all the world's Parkinson patients emanates from Israel“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 14 · confirmed
+- **c66** כלכליסט כתב ב-2008 שההישג המדעי עשוי לזכות את שני החוקרים בפרס נובל, והם מסרבים להתייחס לכך.
+  - ציטוט: „כאמור, ההישג המדעי של שני החוקרים בתחום הפרקינסון עשוי לזכותם בפרס נובל ברפואה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 171 · confirmed
+- **c70** מנכ"ל טבע ארז ויגודמן כתב ב-2016 שהחוקרים הקלו על סבלם של חולים רבים וסיפקו ימים טובים לאלפי אנשים.
+  - ציטוט: „you should be proud of your work, which has alleviated the suffering of many patients and that has provided good days for thousands of people living in the shadow of this disease.“
+  - [Technion, Technion Board Celebrates Azilect, 2016](https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/) · שורה 7 · confirmed
+- **c71** נשיא הטכניון פרופ' פרץ לביא אמר ב-2016 שלאזילקט יש מקום של כבוד בהיכל התהילה של הטכניון.
+  - ציטוט: „Azilect has pride of place in the the Technion Hall of Fame.“
+  - [Technion, Technion Board Celebrates Azilect, 2016](https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/) · שורה 8 · confirmed
+- **c76** יודעים סיפר שהוקם מרכז מצוינות למחלות ניווניות של המוח, ושעמותה לפרקינסון בארה"ב העניקה מענק.
+  - ציטוט: „הקמנו מרכז מצוינות למחלות ניווניות של המוח, והעמותה לפרקינסון“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 27 · confirmed
+- **c74** יודעים סיפר לגלובס שאחרי העלייה הבטיחו לו תקציבים ולא קיבל אותם, ולאשתו נערמו קשיים בהליך הגיור.
+  - ציטוט: „לא נתנו לי את התקציבים שהובטחו לי, אבל גרוע מכך, לאשתי עשו בעיות עם הגיור“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 22 · confirmed
+- **c47** נוימן אמר ב-2008 שבשנה הקודמת האגודה ניסתה ולא הצליחה לשכנע את ועדת סל התרופות של משרד הבריאות לכלול את אזילקט.
+  - ציטוט: „Last year, we tried but failed to persuade the Health Ministry's public committee that recommends new drugs for inclusion in the basket of health services“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 15 · confirmed
+- **c43** לפי הג'רוזלם פוסט ב-2008, טבע הישראלית מחזיקה בזכויות על אזילקט.
+  - ציטוט: „Israel's Teva Pharmaceutical Industries Ltd. has the rights to Azilect“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · שורה 10 · confirmed
+- **c59** כלכליסט דיווח ב-2008 שהתמלוגים שיקבל הטכניון יהיו נמוכים יותר מאשר בקופקסון, כי אזילקט הועברה לטבע בשלב מוקדם.
+  - ציטוט: „ולכן התמלוגים להם יזכה הטכניון יהיו נמוכים יותר“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 129 · confirmed
+- **c67** כלכליסט צפה ב-2008 שטבע תיהנה ממכירות של מיליארד דולר ושהחוקרים לא יהפכו למיליונרים.
+  - ציטוט: „אף שהם בעצמם לא יהפכו למיליונרים, טבע תיהנה ממכירות של מיליארד דולר“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 103 · confirmed
+- **c78** לפי גלובס ב-2026, הרסגילין הניבה לטבע לפחות 2.5 מיליארד דולר, ויודעים והטכניון קיבלו עליה תמלוגים.
+  - ציטוט: „היא הניבה לחברה 2.5 מיליארד דולר לפחות, ויודעים והטכניון קיבלו עליה תמלוגים“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 33 · confirmed
+- **c79** גלובס כתב שבמחלוקת בין יודעים לרשות המסים נחשף שהוא עצמו הרוויח מהתרופה לפחות 10 מיליון דולר.
+  - ציטוט: „במסגרת מחלוקת בין יודעים לרשות המסים, נחשף בעבר שהוא עצמו הרוויח ממנה לפחות 10 מיליון דולר“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 33 · confirmed
+- **c39** במאמר מצוין שג'ון פינברג הוא מגלה שותף של רסגילין ומרוויח כספית ממכירות התרופה.
+  - ציטוט: „Conflict of interest: John Finberg is a co-discoverer of rasagiline and benefits financially from sales of the drug.“
+  - [PMC article on rasagiline (PMC3721659)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659) · שורה 98 · confirmed
+- **c82** יודעים אמר לכלכליסט שפיתוח התרופה נגד אלצהיימר (Ladostigil) החל עם טבע, אך טבע ויתרה והוא ממשיך לבד.
+  - ציטוט: „טבע החליטה לוותר על פיתוח התרופה ולכן אני ממשיך לפתח את התרופה לבד“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 121 · confirmed
+- **c81** יודעים אמר ב-2026 שבצוותו פרסמו 900 מאמרים עם 80 אלף ציטוטים, אך הטכניון החליט שמדען צריך לפרוש.
+  - ציטוט: „פרסמנו 900 מאמרים עם 80 אלף ציטוטים וזכינו בפרסים, אבל הם החליטו שמדען צריך לפרוש“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · שורה 36 · confirmed
+- **c9** לפי הודעת טבע, אזילקט היא המוצר השני מתוך מאגר המוצרים החדשניים של טבע.
+  - ציטוט: „AZILECT® is the second product to come out of Teva's substantial pipeline of innovative products“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 9 · confirmed
+- **c11** לפי Israel21c ביוני 2006, אזילקט היא התרופה השלישית שפיתחה טבע.
+  - ציטוט: „Azilect is the third drug to be developed by Teva, today a multi-million dollar manufacturer of generic pharmaceuticals.“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 27 · confirmed
+- **c30** לפי Israel21c ב-2006, טבע ערכה מחקר על כ-1,500 חולים לבדיקת האטת ההתקדמות של המחלה.
+  - ציטוט: „on 1500 patients by Teva studying the drug“
+  - [Israel21c, Azilect – the one-a-day Parkinson's pill](https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/) · שורה 32 · confirmed
+- **c14** לפי הודעת טבע, תופעות הלוואי של אזילקט כטיפול בודד כוללות כאבי מפרקים וקלקול קיבה.
+  - ציטוט: „Side effects of AZILECT® as monotherapy include arthralgia and dyspepsia“
+  - [Teva press release, 17.5.2006](https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx) · שורה 14 · confirmed
+- **c61** יודעים אמר לכלכליסט שבניגוד לתרופות אחרות, לאזילקט כמעט אין תופעות לוואי.
+  - ציטוט: „בניגוד לתרופות אחרות, לאזילקט כמעט ואין תופעות לוואי“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · שורה 129 · confirmed
+- **c-aud-20261127-2** יודעים בכלכליסט (2008): ב-1978, כשהיה באנגליה
+  - ציטוט: „בשנת 1978 בזמן שהייתי באנגליה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** גלובס (2026): יודעים עלה ב-1977 והביא איתו את המולקולה מאוקספורד
+  - ציטוט: „המולקולה שהגיע איתה מאוקספורד“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** הג'רוזלם פוסט ב-2008: כן, התרופה הראשונה שהוכחה כמאטה את המחלה
+  - ציטוט: „a first for any drug“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ועדה מייעצת של ה-FDA ב-2011: פה אחד, טבע לא הביאה מספיק ראיות לכך שהתרופה מאטה את התקדמות המחלה
+  - ציטוט: „voted unanimously that Teva“
+  - [Bloomberg Law, FDA Advisory Panel Says Azilect Not Effective to Delay Parkinson's Disease, Oct. 2011](https://news.bloomberglaw.com/pharma-and-life-sciences/fda-advisory-panel-says-azilect-not-effective-to-delay-parkinsons-disease) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** יודעים אמר ב-2008 שהפיתוח של תרופה נגד אלצהיימר בשם Ladostigil התחיל עם טבע, אבל טבע ויתרה עליה והוא ממשיך לבד. לפי גלובס ב-2026, התרופה מוסחרה אחר כך לחברת אברהם פארמה ולא הצליחה שם.
+  - ציטוט: „שמסחרו אותה שוב לחברת אברהם פארמה אך היא לא הצליחה שם“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-1** יודעים בכלכליסט (2008): ב-1978, כשהיה באנגליה
+  - ציטוט: „בשנת 1978 בזמן שהייתי באנגליה“
+  - [Calcalist, interview on the development of Azilect](https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** קורות החיים של פרס ישראל: יודעים עלה לישראל בתחילת 1977 והקים את המחלקה לפרמקולוגיה בטכניון
+  - ציטוט: „עלה פרופסור יודעים לישראל והקים את המחלקה החדשה“
+  - [Ministry of Education, Israel Prize 2022, Prof. Moussa Youdim CV](https://meyda.education.gov.il/files/prasisrael/2022/musa.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** גלובס (2026): יודעים עלה ב-1977 והביא איתו את המולקולה מאוקספורד
+  - ציטוט: „המולקולה שהגיע איתה מאוקספורד“
+  - [Globes, interview with Prof. Youdim (Hebrew), 2026](https://www.globes.co.il/news/article.aspx?did=1001558257) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** הג'רוזלם פוסט ב-2008: כן, התרופה הראשונה שהוכחה כמאטה את המחלה
+  - ציטוט: „a first for any drug“
+  - [Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's](https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ועדה מייעצת של ה-FDA ב-2011: פה אחד, טבע לא הביאה מספיק ראיות לכך שהתרופה מאטה את התקדמות המחלה
+  - ציטוט: „voted unanimously that Teva“
+  - [Bloomberg Law, FDA Advisory Panel Says Azilect Not Effective to Delay Parkinson's Disease, Oct. 2011](https://news.bloomberglaw.com/pharma-and-life-sciences/fda-advisory-panel-says-azilect-not-effective-to-delay-parkinsons-disease) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** PMC article on rasagiline (PMC3721659) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC3721659
+- **src2** Israel21c, Azilect – the one-a-day Parkinson's pill · press · https://archive.israel21c.org/azilect-the-one-a-day-parkinsons-pill/
+- **src3** Calcalist, interview on the development of Azilect · press · https://www.calcalist.co.il/articles/0,7340,L-3082023,00.html
+- **src4** Teva press release, 17.5.2006 · organisation · https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2006/Teva-Announces-FDA-Grants-Approval-of-Azilect-Rasagiline-for-Parkinsons-Disease/default.aspx
+- **src5** FDA Drugs@FDA, Drug Approval Package NDA 021-641 Azilect, 16.5.2006 · official · https://www.accessdata.fda.gov/drugsatfda_docs/nda/2006/021641s000_azilecttoc.cfm
+- **src6** Technion, Technion Board Celebrates Azilect, 2016 · organisation · https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/
+- **src7** Globes, interview with Prof. Youdim (Hebrew), 2026 · press · https://www.globes.co.il/news/article.aspx?did=1001558257
+- **src8** Jerusalem Post, Israeli drug is world's first proven to slow Parkinson's · press · https://www.jpost.com/Health-and-Sci-Tech/Science-And-Environment/Israeli-drug-is-worlds-first-proven-to-slow-Parkinsons
+- **src9** Globes, FDA approves Teva's Azilect as Parkinson's therapy, 2006 · press · https://en.globes.co.il/en/article-1000093134
+- **src9002** Bloomberg Law, FDA Advisory Panel Says Azilect Not Effective to Delay Parkinson's Disease, Oct. 2011 · press · https://news.bloomberglaw.com/pharma-and-life-sciences/fda-advisory-panel-says-azilect-not-effective-to-delay-parkinsons-disease
+- **src9003** Ministry of Education, Israel Prize 2022, Prof. Moussa Youdim CV · official · https://meyda.education.gov.il/files/prasisrael/2022/musa.pdf
+
+## תמונות (9)
+
+- **m1** פרופסור מוסה יודעים, חוקר מוח, יושב ליד שולחן עם פסל לצידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mussa_yodim.jpg · Wikimedia Commons · קרדיט: צלם קובי קלמנוביץ · רישיון: CC BY-SA 3.0
+- **m2** מתקן טבע הראשון בפתח תקווה, ליד כביש ז'בוטינסקי, עם שלט ״טבע אסיה״ על הגדר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Petah_tikva_teva_factory.jpg · Wikimedia Commons · קרדיט: Shlomo Katzav · רישיון: CC BY-SA 4.0
+- **m8** שקופית על רסג'ילין בהרצאה בכנס בסאו פאולו, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:2017_First_Amparo_Workshop_207.jpg · Wikimedia Commons · קרדיט: Sturm · רישיון: CC BY-SA 4.0
+- **m9** נוסחת המבנה הדו-ממדית של רסג'ילין
+  - מקור: https://commons.wikimedia.org/wiki/File:Rasagiline_2D-Skeletal.png · Wikimedia Commons · קרדיט: Chemligand · רישיון: CC0
+- **m10** מודל כדור-ומקל של מולקולת רסג'ילין, החומר הפעיל באזילקט
+  - מקור: https://commons.wikimedia.org/wiki/File:Rasagiline_molecule_ball.png · Wikimedia Commons · קרדיט: Jynto (more from this user) · רישיון: CC0
+- **m11** מודל ממלא-מרחב של מולקולת רסג'ילין
+  - מקור: https://commons.wikimedia.org/wiki/File:Rasagiline_molecule_spacefill.png · Wikimedia Commons · קרדיט: Jynto (more from this user) · רישיון: CC0
+- **m15** מטה טבע ברמת החיל
+  - מקור: https://commons.wikimedia.org/wiki/File:Teva_HQ%2C_Ramat_HaHayal.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m16** מפעל טבע בכפר סבא
+  - מקור: https://commons.wikimedia.org/wiki/File:Teva_Kfar_Sava_1.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m17** מפעל טבע בהר חוצבים, ירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:TevaFactoryJerusalem9.jpg · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m3** הפרופסור מוסה יודעים מדבר על תרופות פורצות דרך לאלצהיימר ולפרקינסון. · https://www.youtube.com/watch?v=I9MgLWJ01J8 · YouTube
+- **m4** הפרופסור מוסה יודעים מציג טיפולים במחלות ניווניות של המוח, ובהן פרקינסון ואלצהיימר. · https://www.youtube.com/watch?v=GIW19gEfZpo · YouTube
+- **m5** הפרופסור מוסה יודעים מדבר על תרופות לפרקינסון ולאלצהיימר. · https://www.youtube.com/watch?v=fUiPM7qTEaQ · YouTube
+- **m6** ד״ר סילביה מנדל מהפקולטה לרפואה בטכניון מדברת על מחקר מחלות ניווניות של המוח. · https://www.youtube.com/watch?v=dSF59ndZh8I · technionmedschool
+- **m7** סרטון השקה של התרופה אזילקט. · https://www.youtube.com/watch?v=7mjhVyC33E8 · YouTube
+
+## מחלוקות (8)
+
+- מתי פנה יודעים לטבע, ומתי התחיל שיתוף הפעולה?
+  - Israel21c: ב-1979 פנה לראשונה לטבע ונדחה, והשיתוף התחיל ב-1987 ‹c26, c27›
+  - יודעים בכלכליסט: ב-1981 הוצעה התרופה לטבע והחברה לא התעניינה ‹c55›
+  - יודעים בגלובס: בשנות ה-80 פנה פעמיים בלי עניין, ורק ב-1986 החליט אלי הורביץ לשתף פעולה ‹c77›
+- כמה תרופות מקור פיתחה טבע לפני אזילקט?
+  - טבע: אזילקט היא המוצר השני מתוך המוצרים החדשניים של החברה ‹c9›
+  - גלובס: אזילקט היא תרופת המקור השנייה של טבע, אחרי קופקסון ‹c10›
+  - Israel21c: אזילקט היא התרופה השלישית שפיתחה טבע ‹c11›
+- מאיזה גיל פרקינסון פוגע בדרך כלל?
+  - טבע ב-2006: בדרך כלל באנשים מעל גיל 50 ‹c15›
+  - הג'רוזלם פוסט ב-2008: בדרך כלל באנשים מעל גיל 60 ‹c44›
+- כמה חולים השתתפו במחקר ההאטה?
+  - Israel21c ב-2006: כ-1,500 חולים ‹c30›
+  - הג'רוזלם פוסט: 1,176 חולים ‹c41›
+- האם לאזילקט יש תופעות לוואי?
+  - טבע: תופעות הלוואי כטיפול יחיד כוללות כאבי מפרקים וקלקול קיבה ‹c14›
+  - יודעים בכלכליסט: בניגוד לתרופות אחרות, לאזילקט כמעט אין תופעות לוואי ‹c61›
+- מתי ואיפה התחיל המחקר על המולקולה?
+  - יודעים בכלכליסט (2008): ב-1978, כשהיה באנגליה ‹c-aud-20261127-2›
+  - גלובס (2026): יודעים עלה ב-1977 והביא איתו את המולקולה מאוקספורד ‹c-aud-20261127-4›
+- מתי ואיפה התחיל המחקר על המולקולה?
+  - יודעים בכלכליסט (2008): ב-1978, כשהיה באנגליה ‹c-aud-20261127-1›
+  - קורות החיים של פרס ישראל: יודעים עלה לישראל בתחילת 1977 והקים את המחלקה לפרמקולוגיה בטכניון ‹c-aud-20261127-2›
+  - גלובס (2026): יודעים עלה ב-1977 והביא איתו את המולקולה מאוקספורד ‹c-aud-20261127-3›
+- האם מחקר ADAGIO הוכיח שאזילקט מאטה את התקדמות הפרקינסון?
+  - הג'רוזלם פוסט ב-2008: כן, התרופה הראשונה שהוכחה כמאטה את המחלה ‹c-aud-20261127-4›
+  - ועדה מייעצת של ה-FDA ב-2011: פה אחד, טבע לא הביאה מספיק ראיות לכך שהתרופה מאטה את התקדמות המחלה ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לפי Israel21c, יודעים התעניין בפרמקולוגיה ובנוירוכימיה כמדען צעיר מסיבה אישית מאוד: אביו סבל מדיכאון.
+
+## הערות מהדרך
+
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.eurekalert.org/pub_releases/2003-01/asft-npd011303.php
+- המקור לא נפתח בהורדה: https://meyda.education.gov.il/files/prasisrael/2022/musa.pdf
+- מחלוקת שנרשמה במחקר: The sources differ on when Youdim first approached Teva (1979 per Israel21c, 1970s per the Technion) and on the sequence of events: the Technion says Teva rejected him and later agreed in 1987, while a Calcalist piece says Teva gave up and he continued alone.
+- מחלוקת שנרשמה במחקר: The ADAGIO trial's claim that the drug slows disease progression is disputed; Youdim himself said it only slows progression in those already ill.
+- מחלוקת שנרשמה במחקר: Wikipedia's account says the Technion eventually assigned its rights to Teva; check this against a primary source.
+- מחלוקת שנרשמה במחקר: FDA approval date: 16.5.2006 (FDA package) versus 17.5.2006 (press coverage).
+- מחלוקת שנרשמה במחקר: One Israel21c page spells Finberg as Feinberg.

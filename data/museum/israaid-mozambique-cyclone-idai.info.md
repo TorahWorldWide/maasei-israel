@@ -1,0 +1,276 @@
+# דף מידע: IsraAID הישראלי במוזמביק אחרי ציקלון איידאי: מים, רפואה והגנה ליותר מ-9,500 איש
+
+`israaid-mozambique-cyclone-idai` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (53)
+
+- **c42** IsraAID הוא ארגון סיוע הומניטרי בינלאומי מבוסס ישראל, שנוסד ב-2001 ופעל ביותר מ-60 מדינות.
+  - ציטוט: „IsraAID is an international non-governmental humanitarian aid organization based in Israel. Since we were founded in 2001, our teams have worked in emergency and long-term development settings in more than 60 countries around the world.“
+  - [IsraAID, Who we are](https://israaid.org/?page_id=24) · שורה 5 · confirmed
+- **c1** ארגון הסיוע ההומניטרי הישראלי IsraAID שיגר צוות חירום למוזמביק לאחר שהוכתה בציקלון איידאי.
+  - ציטוט: „Israeli humanitarian NGO IsraAID is dispatching an emergency response team to Mozambique, after it was hit by the devastating Cyclone Idai“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 5 · confirmed
+- **c3** העיר בֵּירָה, הרביעית בגודלה במוזמביק, ספגה פגיעה ישירה, כמעט כולה נהרסה ונותקה כמעט לחלוטין בגלי סערה.
+  - ציטוט: „leaving it 90 percent destroyed and almost completely cut off by storm surges of 18 feet“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 7 · confirmed
+- **c17** IsraAID החל ב-20 במרץ לשגר צוות חירום בן 10 אנשים, ובשבוע שלאחר מכן נשלחו עוד אנשים.
+  - ציטוט: „began dispatching a 10-person emergency response team on March 20 and more were sent this week.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 7 · confirmed
+- **c18** בשיתוף רשויות מקומיות וארגוני סיוע אחרים, הישראלים חילקו ציוד בסיסי, העניקו עזרה ראשונה נפשית וסייעו להחזיר גישה למי שתייה בטוחים.
+  - ציטוט: „In cooperation with local authorities and other relief organizations, the Israelis have been distributing basic supplies, delivering psychological first aid and helping to restore access to safe drinking water.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 9 · confirmed
+- **c35** צוות החירום של IsraAID פעל במוזמביק מאז איידאי והעניק תוכניות מים, תברואה, היגיינה, הגנה ורפואה ליותר מ-9,500 איש.
+  - ציטוט: „providing water, sanitation and hygiene, protection, and medical programs to more than 9,500 people.“
+  - [ISRAEL21c, אפריל 2019](https://archive.israel21c.org/?p=97569) · שורה 7 · confirmed
+- **c37** לדברי פוליצר, צוות IsraAID המשיך לפעול במחוזות סופלה ובוזי שבמרכז המדינה, שעדיין נזקקים לסיוע דחוף.
+  - ציטוט: „IsraAID’s team in Mozambique is continuing its work in the provinces of Sofala and Buzi in the center of the country, which are still in need of urgent assistance“
+  - [ISRAEL21c, אפריל 2019](https://archive.israel21c.org/?p=97569) · שורה 12 · confirmed
+- **c46** פוליצר זכה בפרס ברונפמן, פרס של 100 אלף דולר לפעיל הומניטרי מתחת לגיל 50, על עבודתו ועבודת הארגון.
+  - ציטוט: „Polizer is being honored for his and the group’s work with the Bronfman Prize — a $100,000 award launched in 2004 and given to a humanitarian activist younger than 50.“
+  - [eJewishPhilanthropy](https://ejewishphilanthropy.com/israaids-yotam-polizer-announced-as-charles-bronfman-prize-recipient/) · שורה 11 · confirmed
+- **c13** לפי ג'רוזלם פוסט, הציקלון חצה את מוזמביק ב-14 במרץ, ימים אחרי גשמים בלתי פוסקים.
+  - ציטוט: „IsraAID is sending a response team to Mozambique in the wake of a Cyclone Idai, which tore across the country on March 14, days after incessant rains.“
+  - [Jerusalem Post, מרץ 2019](https://www.jpost.com/International/IsraAID-response-team-heading-to-Mozambique-584119) · שורה 25 · confirmed
+- **c2** לפי האו"ם, הציקלון נחשב לאסון הגרוע ביותר שפקד אי פעם את חצי הכדור הדרומי.
+  - ציטוט: „thought to be the worst ever disaster to strike the southern hemisphere, according to the United Nations“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 5 · confirmed
+- **c19** דובר IsraAID סיפר שבבֵּירָה לרוב המבנים, כולל בית החולים, נפגעו הגגות, ועצים רבים נפלו.
+  - ציטוט: „In Beira, where Cyclone Idai made landfall, most buildings, including the hospital, have had their roofs damaged, lots of trees have fallen, and many roads aren’t in a great state.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 12 · confirmed
+- **c20** לדברי הדובר, מחוץ לעיר המצב חמור יותר, ושטחים נרחבים עדיין מוצפים ואינם נגישים ביבשה.
+  - ציטוט: „Outside of the city, the situation is even bleaker, with large areas still under water and inaccessible by land.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 13 · confirmed
+- **c6** דובר אונר"ף אמר שאלפים נאבקים על חייהם כשהם יושבים על גגות ועל עצים, ובהם משפחות וילדים רבים.
+  - ציטוט: „Many people are in desperate situations, several thousands are fighting for their lives at the moment sitting on rooftops, in trees and other elevated areas“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 9 · confirmed
+- **c11** נשיא מוזמביק פיליפה ניוסי אמר שמספר המתים עשוי לעבור את 1,000 וששות אלפים רבים נפגעו.
+  - ציטוט: „Mozambique’s President Filipe Nyusi said that the death toll could surpass 1,000 with hundreds of thousands impacted by the storm.“
+  - [JNS, מרץ 2019](https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/) · שורה 14 · confirmed
+- **c4** היו חששות שיותר מ-1,000 בני אדם יקפחו את חייהם באסון.
+  - ציטוט: „destroyed everything in its path, leaving homes, crops and infrastructure in ruins, and fears that over 1,000 people will have died in the tragedy“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 6 · confirmed
+- **c12** מזכ"ל האו"ם גוטרש הביע צער על אובדן החיים, ההרס והעקירה בעקבות הגשמים והשיטפונות.
+  - ציטוט: „is saddened by the loss of life, destruction of property and displacement of people due to the heavy rains and flooding“
+  - [JNS, מרץ 2019](https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/) · שורה 12 · confirmed
+- **c8** לפי הדיווח, IsraAID הודיע ביום רביעי שבכוונתו לשלוח צוות למוזמביק, שנפגעה מאיידאי ב-14 במרץ.
+  - ציטוט: „announced on Wednesday that it is planning to send a response team to Mozambique this week after the African country was hit by Cyclone Idai on March 14“
+  - [JNS, מרץ 2019](https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/) · שורה 7 · confirmed
+- **c5** IsraAID התכוון לחלק ציוד סיוע, להעניק עזרה ראשונה נפשית ולהחזיר גישה למי שתייה בטוחים לקהילות שנפגעו.
+  - ציטוט: „IsraAID is set to distribute relief supplies, deliver psychological first aid and restore access to safe drinking water to affected communities in Mozambique“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 8 · confirmed
+- **c54** לדברי דובר IsraAID, צוות בריאות הנפש יתמוך בקהילות שנפגעו וצוות המים יתקין מערכות סינון ויחלק ערכות היגיינה.
+  - ציטוט: „Our mental-health team will work to support communities affected, and our WASH [water, sanitation and hygiene] team will also soon begin implementing water-filtration systems and delivering hygiene kits“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 23 · confirmed
+- **c53** לפי Behold Israel, IsraAID פעל כמגיב ראשון ושלח סיוע וצוות תמיכה נפשית מיד לאחר הציקלון.
+  - ציטוט: „acted as a first responder, sending relief, aid and a psychological support delegation right after the cyclone hit.“
+  - [ASSIST News](https://www.assistnews.net/?p=19603) · שורה 5 · confirmed
+- **c31** ארגון נתן שלח צוות רפואי מישראל למוזמביק ב-26 במרץ בשיתוף ה-JDC והקהילה היהודית במוזמביק.
+  - ציטוט: „NATAN- International Humanitarian Aid sent a medical team from Israel to Mozambique on March 26, in partnership with the JDC and Honen Dalim – the Jewish Community of Mozambique.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 36 · confirmed
+- **c55** מנכ"ל JDC אמר שהסיוע לניצולים ותחילת תהליך ההחלמה חיוניים בדרך ארוכה להתאוששות.
+  - ציטוט: „The imperative to aid survivors and begin their healing process is crucial on what will be a very long road to recovery.“
+  - [Israel Hayom, 24.3.2019](https://www.israelhayom.com/2019/03/24/jdc-israaid-to-supply-disaster-relief-to-mozambique/) · שורה 47 · confirmed
+- **c27** מהנדס המים של IsraAID טיהר מי שתייה אישיים של משפחות עקורות באמצעות מערכת הסינון הישראלית NUF.
+  - ציטוט: „IsraAID’s WASH engineer purified the personal water supplies of displaced families using the Israeli-made NUF Filtration system.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 24 · confirmed
+- **c38** IsraAID חילק מערכות סינון מים ביתיות למאות משפחות שמקור המים היחיד שלהן הוא מאגר מים רדוד.
+  - ציטוט: „IsraAID has distributed household water-filtration systems to provide safe water access for hundreds of families whose only water source is a shallow pool of groundwater.“
+  - [JNS, 2019](https://www.jns.org/israaid-provides-relief-to-mozambique-recovering-slowly-from-cyclone-idai/) · שורה 10 · confirmed
+- **c26** לאחר הערכת צרכים ראשונית שלח IsraAID צוות רפואי של רופאים ואחיות מתנדבים ממרכז הרפואי שיבא, שהגיע בערב ה-26 במרץ.
+  - ציטוט: „After an initial needs assessment, IsraAID sent for a medical team of volunteer doctors and nurses from Sheba Medical Center, who arrived the evening of March 26.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 21 · confirmed
+- **c32** צוות נתן סייע ליולדת מיד לאחר שהועברה במסוק למחוז נהמטנדה.
+  - ציטוט: „The NATAN team assisted a woman in labor immediately after transfer by helicopter to th Nhamatanda District.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 40 · confirmed
+- **c24** ב-25 במרץ פגש IsraAID משפחות שאיבדו את בתיהן ושהו במקלט זמני בתיכון סמורה מאשל, הגדול בעיר.
+  - ציטוט: „On March 25, IsraAID met families who had lost their homes and were staying in a temporary shelter in the city’s biggest high school, Samora Machel.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 17 · confirmed
+- **c25** נעמה גורודישר, ראש משלחת IsraAID במוזמביק, סיפרה שמנהלת בית הספר הקדישה את כל זמנה לשלום המשפחות עד שהועברו למחנה חדש.
+  - ציטוט: „dedicated all of her time to making sure the displaced families were safe and taken care of until they were moved to a new camp built by the local authorities“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 19 · confirmed
+- **c22** יותר מ-143 אלף ילדים לא הצליחו ללכת לבית הספר.
+  - ציטוט: „More than 143,000 children have been unable to attend school.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 16 · confirmed
+- **c23** בשיתוף משרד החינוך המקומי, צוות IsraAID הכשיר מורים ופסיכולוגים חינוכיים לקראת החזרה ללימודים.
+  - ציטוט: „In partnership with the local Ministry of Education, IsraAID’s team is training for teachers and educational psychologists to prepare for the return to school.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 16 · confirmed
+- **c28** הצלב האדום והסהר האדום הזהירו שהניצולים ניצבים מול "פצצה מתקתקת" של מחלות.
+  - ציטוט: „warned that survivors of the cyclone face “a ticking bomb” of disease and called for renewed efforts to address the worsening health situation in Mozambique.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 27 · confirmed
+- **c41** IsraAID הודיע שהוא שולח את פרופ' אלי שוורץ, מומחה למחלות זיהומיות, לסייע במעל 1,000 מקרי כולרה שדווחו.
+  - ציטוט: „IsraAID announced it was sending a leading doctor to assist with the over 1,000 reported cases of cholera, Prof. Eli Schwartz, a leading infectious disease specialist.“
+  - [ASSIST News](https://www.assistnews.net/?p=19603) · שורה 7 · confirmed
+- **c29** בעקבות מקרי כולרה בבֵּירָה הצטרף פרופ' אלי שוורץ מצוות הרפואי של IsraAID לצוות המשימה המקומי למאבק בכולרה.
+  - ציטוט: „infectious diseases specialist Dr. Eli Schwartz, a member of IsraAID’s medical team from Sheba Medical Center, has joined the local Cholera Task Force“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 29 · confirmed
+- **c30** יותם פוליצר, מנכ"ל משותף של IsraAID, אמר שהצוות נפגש עם הגברת הראשונה איסורה ניוסי, שתהיה שותפה קרובה, ושהארגון יעבוד שם לטווח ארוך.
+  - ציטוט: „met with First Lady Isaura Nyusi, who is going to be our close partner in this mission. We’re going to work there for the long term.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 31 · confirmed
+- **c33** IsraAID התכונן להגיב לציקלון קנת', שפגע בצפון מוזמביק ב-25 באפריל והרג לפחות 38 בני אדם.
+  - ציטוט: „which hit northern Mozambique as a category four cyclone on April 25, killing at least 38 people“
+  - [ISRAEL21c, אפריל 2019](https://archive.israel21c.org/?p=97569) · שורה 5 · confirmed
+- **c36** פוליצר אמר שמוזמביק מעולם לא נפגעה משתי סערות בעוצמה כזו באותה עונה.
+  - ציטוט: „Mozambique has never been hit by two storms of this magnitude in the same season.“
+  - [ISRAEL21c, אפריל 2019](https://archive.israel21c.org/?p=97569) · שורה 10 · confirmed
+- **c43** הארגון מצהיר שהוא נשאר מחויב לקהילות גם אחרי שהמשבר מוסר מהכותרות.
+  - ציטוט: „IsraAID remains dedicated to crisis-affected communities as they walk the long road to recovery. Even after the crisis fades from the public eye“
+  - [IsraAID, Who we are](https://israaid.org/?page_id=24) · שורה 11 · confirmed
+- **c44** שחר זהבי סיפר ש-IsraAID קם ביוזמתו ויוזמת אחרים, והוא ניהל אותו 16 שנה עד 2016.
+  - ציטוט: „The concept for establishing an international humanitarian aid organization, Israaid, emerged with Zahavi and others as its founders.“
+  - [Ynetnews, על שחר זהבי](https://www.ynetnews.com/magazine/article/rylzkr4mn) · שורה 63 · confirmed
+- **c45** יותם פוליצר היה העובד השני של IsraAID אחרי המייסד שחר זהבי, והארגון מונה כ-320 עובדים ב-14 מדינות.
+  - ציטוט: „Polizer was IsraAid’s second employee, after founder Shachar Zahavi. Now, the organization has a budget of approximately $20 million and 320 employees spread across 14 countries.“
+  - [eJewishPhilanthropy](https://ejewishphilanthropy.com/israaids-yotam-polizer-announced-as-charles-bronfman-prize-recipient/) · שורה 11 · confirmed
+- **c7** ב-2018 צוותי החירום של IsraAID הגיעו ל-26,300 בני אדם ברחבי העולם.
+  - ציטוט: „In 2018, IsraAID emergency response teams reached 26,300 people worldwide, providing them with safe drinking water, psychological and community support and relief following natural disasters.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 10 · confirmed
+- **c52** IsraAID הגיב קודם לכן לאסונות נוספים, כמו הוריקנים בארצות הברית ושריפות בקליפורניה.
+  - ציטוט: „The last two years saw the organization responding to multiple disasters, such as Hurricanes Florence, Michael and Harvey and the northern California wildfires in the United States.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 11 · confirmed
+- **c47** צ'ארלס ברונפמן אמר שהארגון הוא פילנתרופיה יזמית ולא גוף ממשלתי, ושהוא בדרך כלל הראשון להגיע לאזורי משבר.
+  - ציטוט: „IsraAid is not a government operation, it’s an entrepreneurial philanthropy“
+  - [eJewishPhilanthropy](https://ejewishphilanthropy.com/israaids-yotam-polizer-announced-as-charles-bronfman-prize-recipient/) · שורה 13 · confirmed
+- **c15** לפי ישראל21c, הציקלון פגע בחוף מוזמביק ב-15 במרץ ופגע בלמעלה משני מיליון בני אדם.
+  - ציטוט: „More than two million lives have been affected by Cyclone Idai, a deadly storm that crashed into the coast of the African nation of Mozambique on March 15.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 5 · confirmed
+- **c10** לפחות 200 בני אדם אושרו כמתים בעקבות הציקלון עצמו.
+  - ציטוט: „At least 200 people have been confirmed dead as a result of the cyclone itself, with many more affected by losses in infrastructure and agriculture.“
+  - [JNS, מרץ 2019](https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/) · שורה 13 · confirmed
+- **c16** איידאי גרם לכ-746 מקרי מוות מאושרים במוזמביק, בזימבבואה ובמלאווי.
+  - ציטוט: „Idai has caused some 746 confirmed deaths in Mozambique, Zimbabwe and Malawi“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 6 · confirmed
+- **c9** לפי תוכנית המזון העולמית, לפחות 1.7 מיליון בני אדם נפגעו בנתיב הישיר של הציקלון במוזמביק, ועוד 920 אלף במלאווי.
+  - ציטוט: „preliminary projections indicate that at least 1.7 million people were affected in the direct path of the cyclone in Mozambique, with a further 920,000 in Malawi.“
+  - [JNS, מרץ 2019](https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/) · שורה 10 · confirmed
+- **c14** לפי ההערכות, יותר מ-2.6 מיליון בני אדם בשלוש מדינות נפגעו מהסערה.
+  - ציטוט: „More than 2.6 million people across the three countries are thought to be affected by the powerful storm.“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/) · שורה 7 · confirmed
+- **c34** לפי ישראל21c, איידאי הותיר 1.85 מיליון בני אדם נזקקים במרכז המדינה.
+  - ציטוט: „after Cyclone Idai devastated the center of the country in March, leaving 1.85 million people in need.“
+  - [ISRAEL21c, אפריל 2019](https://archive.israel21c.org/?p=97569) · שורה 6 · confirmed
+- **c21** לפי דובר IsraAID, יותר מ-141 אלף איש שוהים ב-143 מקלטים בארבעת האזורים המושפעים העיקריים.
+  - ציטוט: „more than 141,000 people are staying in 143 shelters across the four main affected regions of Mozambique“
+  - [ISRAEL21c, מרץ 2019](https://archive.israel21c.org/?p=96692) · שורה 15 · confirmed
+- **c40** לפי ASSIST News, יותר מ-160 אלף איש במוזמביק עקורים.
+  - ציטוט: „Hundreds were killed and more than 160,000 people in Mozambique are currently displaced.“
+  - [ASSIST News](https://www.assistnews.net/?p=19603) · שורה 4 · confirmed
+- **c56** IsraAID הוקם כארגון גג של גופי חילוץ, רפואה וסיוע יהודיים וישראליים.
+  - ציטוט: „Founded in 2001 by Shahar Zehavi, IsraAid brings together all of the professional Israeli and Jewish aid organizations“
+  - [ISRAEL21c: Saving lives in the wake of natural disasters](https://archive.israel21c.org/?p=5892) · שורה 7 · confirmed
+- **c-aud-20261127-1** לפי דוברת ארגון המטאורולוגיה העולמי של האו"ם, אם הערכות מספר ההרוגים יתממשו, איידאי יהיה אחד האסונות הגרועים ביותר הקשורים במזג האוויר שפקדו את חצי הכדור הדרומי.
+  - ציטוט: „se estas estimativas forem concretizadas, então podemos dizer que este é um dos piores desastres climáticos“
+  - [Notícias ao Minuto (citing ONU News), Idai apontado como um dos piores desastres climáticos no hemisfério sul, March 2019](https://www.noticiasaominuto.com/mundo/1219361/idai-apontado-como-um-dos-piores-desastres-climaticos-no-hemisferio-sul) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לדבריו, הצוות המשיך לפעול במחוז סופלה שבמרכז המדינה, ובכלל זה בנפת בוזי, שעדיין נזקקים לסיוע דחוף.
+  - ציטוט: „rescued by boat from a flooded area of Buzi district“
+  - [Israel Hayom, 24.3.2019](https://www.israelhayom.com/2019/03/24/jdc-israaid-to-supply-disaster-relief-to-mozambique/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** IsraAID, Who we are · organisation · https://israaid.org/?page_id=24
+- **src2** ISRAEL21c, מרץ 2019 · press · https://archive.israel21c.org/israaid-sends-emergency-team-to-cyclone-swept-mozambique/
+- **src3** ISRAEL21c, מרץ 2019 · press · https://archive.israel21c.org/?p=96692
+- **src4** ISRAEL21c, אפריל 2019 · press · https://archive.israel21c.org/?p=97569
+- **src5** eJewishPhilanthropy · press · https://ejewishphilanthropy.com/israaids-yotam-polizer-announced-as-charles-bronfman-prize-recipient/
+- **src7** Jerusalem Post, מרץ 2019 · press · https://www.jpost.com/International/IsraAID-response-team-heading-to-Mozambique-584119
+- **src8** JNS, מרץ 2019 · press · https://www.jns.org/israaid-sending-response-team-to-mozambique-after-devastating-cyclone-flooding/
+- **src9** ASSIST News · press · https://www.assistnews.net/?p=19603
+- **src10** Israel Hayom, 24.3.2019 · press · https://www.israelhayom.com/2019/03/24/jdc-israaid-to-supply-disaster-relief-to-mozambique/
+- **src11** JNS, 2019 · press · https://www.jns.org/israaid-provides-relief-to-mozambique-recovering-slowly-from-cyclone-idai/
+- **src12** Ynetnews, על שחר זהבי · press · https://www.ynetnews.com/magazine/article/rylzkr4mn
+- **src13** ISRAEL21c: Saving lives in the wake of natural disasters · press · https://archive.israel21c.org/?p=5892
+- **src9001** Notícias ao Minuto (citing ONU News), Idai apontado como um dos piores desastres climáticos no hemisfério sul, March 2019 · press · https://www.noticiasaominuto.com/mundo/1219361/idai-apontado-como-um-dos-piores-desastres-climaticos-no-hemisferio-sul
+
+## תמונות (27)
+
+- **m1** תצלום לוויין של שטפונות באזור בֵּירָה, שבו השטחים המוצפים מסומנים באדום ומסביב מופיעים שמות נהרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Idai_floods_near_Beira_2019-3-19_by_ESA_Copernicus_Sentinel-1.jpg · Wikimedia Commons · קרדיט: Copernicus Sentinel-1 -satellite (modified Copernicus Sentinel data (2019), processed by ESA, CC BY-SA 3.0 IGO) · רישיון: CC BY-SA 3.0 igo
+- **m2** תצלום לוויין של אזור בֵּירָה ושל פנים היבשה אחרי הציקלון, ובו שטחים רחבים של מים חומים בין עננים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beira_area_after_cyclone_Idai_20190321.jpg · Wikimedia Commons · קרדיט: EOSDIS Worldview — Aqua/MODIS · רישיון: Public domain
+- **m3** צילום אוויר של שכונות צפופות בבֵּירָה, מוזמביק, ובהן בתים הרוסים, ב-26 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Destroyed_houses_in_Beira%2C_Mozambique_%289409%29.jpg · Wikimedia Commons · קרדיט: Rein Skullerud/WFP · רישיון: CC BY 2.0
+- **m5** שני תצלומי לוויין זה לצד זה של אזור בֵּירָה במוזמביק, מ-24 בפברואר ומ-25 במרץ 2019, שבהם נראים שטחים מוצפים אחרי הציקלון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Widespread_Flooding_Remains_Evident_in_Mozambique_After_Idai_%28NESDIS_2019-03-28%29.jpg · Wikimedia Commons · קרדיט: NOAA · רישיון: Public domain
+- **m9** אנשים שנעקרו מבתיהם בגלל שיטפונות אוכלים במחנה פינוי בבנגולה שבמלאווי, 12 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Displaced_people_in_Bangula_evacuation_camp.jpg · Wikimedia Commons · קרדיט: L. Masina/VOA · רישיון: Public domain
+- **m10** מפת מסלול של הציקלון איידאי מעל תעלת מוזמביק ויבשת אפריקה, עם נקודות במרווחי שש שעות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Idai_2019_path.png · Wikimedia Commons · קרדיט: Hurricane Noah · רישיון: Public domain
+- **m11** מפת כמויות הגשם מהציקלון איידאי: האזור האדום והכהה סביב בֵּירָה וצ'ימויו במוזמביק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Idai_mrg_2019079.png · Wikimedia Commons · קרדיט: NASA Earth Observatory images by Lauren Dauphin and Joshua Stevens, using iMERG data from the Global Precipitation Missi · רישיון: Public domain
+- **m12** תצלום לוויין של הציקלון איידאי בתעלת מוזמביק, 10 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tropical_Cyclone_Idai_in_the_Mozambique_Channel_%28NESDIS_2019-03-11%29.jpg · Wikimedia Commons · קרדיט: NOAA · רישיון: Public domain
+- **m13** תצלום לוויין של אזור בֵּירָה ופנים היבשה לפני פגיעת הציקלון ב-15 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beira_area_before_cyclone_Idai_20190311.jpg · Wikimedia Commons · קרדיט: EOSDIS Worldview — Aqua/MODIS · רישיון: Public domain
+- **m23** גבר נושא צרור מוטות עץ על כתפו בצ'ימנימני שבזימבבואה, אחרי שהציקלון איידאי הרס את ביתו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Almost_home.jpg · Wikimedia Commons · קרדיט: Manfidza · רישיון: CC BY-SA 4.0
+- **m24** אנשים חופרים באדמה אדומה אחרי מפולת בצ'ימנימני שבזימבבואה, 22 במרץ 2019, בחיפוש אחר נעדר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Finding_a_victim_from_the_landslides_after_Idai.png · Wikimedia Commons · קרדיט: Columbus Mavhunga/VOA · רישיון: Public domain
+- **m25** כביש הרוס בצ'ימנימני שבזימבבואה, שבו עברו מי שהביאו סיוע לנפגעי הציקלון איידאי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Its_not_an_easy_road-the_road_to_Cyclone_IDAI.jpg · Wikimedia Commons · קרדיט: Manfidza · רישיון: CC BY-SA 4.0
+- **m26** אנשי חיל האוויר האמריקאי ליד מטוס הרקולס C-130J בבסיס בג'יבוטי, 26 במרץ 2019, לפני העמסת ציוד סיוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:190326-F-RP963-0417_%2832649558347%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m27** תא הטייס של מטוס הרקולס C-130J בזמן נחיתה בבֵּירָה, 28 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190328-F-IZ285-0627_%2832649557947%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m28** חלל המטען של מטוס הרקולס C-130J אחרי העמסת אספקה ומזון בנמל התעופה של מפוטו, 29 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190329-F-PS957-0790_%2832649557877%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m29** איש צוות אווירי יושב בצללית על רמפת מטוס הרקולס C-130J בשקיעה, 30 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190330-F-IZ285-0141_%2847592016571%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m31** איש חיל האוויר האמריקאי מתקין גלגלות רצפה בתוך מטוס מטען C-17, 2 באפריל 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190402-F-PS957-0285_%2832649602417%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m32** משטחי קרטונים עטופים ומחוזקים ברצועות בתוך מטוס C-17, מוכנים לטיסה לבֵּירָה.
+  - מקור: https://commons.wikimedia.org/wiki/File:190402-F-PS957-0976_%2847592060621%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m33** משטחי מזון וציוד של תוכנית המזון העולמית בתוך מטוס C-17, וחיילים יושבים לצדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:190402-F-PS957-1368_%2832649602087%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m34** חייל אמריקאי מכוון מלגזה בשדה תעופה במפוטו, 4 באפריל 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190404-F-RP963-0238_%2847592060401%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m35** תקריב של חייל אמריקאי עם אוזניות מגן, מכוון עבודה במפוטו, 4 באפריל 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190404-F-RP963-0288_%2832649601417%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m36** חיילים אמריקאים ועובדי סיוע מקומיים פורקים דליים כחולים של סיוע הומניטרי ממשאית במוזמביק, 4 באפריל 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190404-F-RP963-0422_%2847592060041%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m37** חיילים אמריקאים ואיש USAID מרכיבים משטחי סיוע הומניטרי לשינוע במטוס, 4 באפריל 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:190404-F-RP963-0639_%2833715040608%29.jpg · Wikimedia Commons · קרדיט: USAFRICOM from Stuttgart, Germany · רישיון: CC BY 2.0
+- **m38** שקיות מזון ומוצרים שנתרמו לנפגעי הציקלון איידאי בהררה שבזימבבואה, 19 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Donated_goods_for_victims_of_Cyclone_Idai.jpg · Wikimedia Commons · קרדיט: Columbus Mavhunga/VOA · רישיון: Public domain
+- **m39** מתנדבים מעמיסים תרומות על משאיות בדרך לצ'ימנימני שבזימבבואה, 19 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Volunteers_transferring_goods_to_Chimanimani.jpg · Wikimedia Commons · קרדיט: Columbus Mavhunga/VOA · רישיון: Public domain
+- **m40** תצלום לוויין של הציקלון איידאי מערבית למדגסקר, בדרכו למוזמביק, 13 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cyclone_Idai_west_of_Madagascar.jpg · Wikimedia Commons · קרדיט: ESA · רישיון: Attribution
+- **m41** תצלום לוויין של הציקלון איידאי בשיא עוצמתו הראשון, 11 במרץ 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Idai_2019-03-11_1059Z.jpg · Wikimedia Commons · קרדיט: NASA - Suomi NPP Satellite · רישיון: Public domain
+
+## סרטונים (3)
+
+- **m6** סרט של IsraAID על עצמו: פעילות הארגון במוזמביק אחרי שהציקלון איידאי הרג כמעט 600 איש ופגע ביותר מ-2 מיליון. · https://www.youtube.com/watch?v=cc-yJaFx27w · IsraAID
+- **m7** כתבה של ILTV Israel News על שליחת צוות החירום של IsraAID למוזמביק מיד אחרי הציקלון. · https://www.youtube.com/watch?v=Ozky0C2PvGg · ILTV Israel News
+- **m8** סרטון קצר של Beyond The Headlines על פעילות IsraAID בעקבות הציקלון איידאי במוזמביק. · https://www.youtube.com/watch?v=ooNt_QH62nU · Beyond The Headlines
+
+## מחלוקות (4)
+
+- באיזה תאריך פגע הציקלון במוזמביק?
+  - לפי JNS, מוזמביק נפגעה מאיידאי ב-14 במרץ ‹c8›
+  - לפי ג'רוזלם פוסט, הציקלון חצה את מוזמביק ב-14 במרץ ‹c13›
+  - לפי ישראל21c, הציקלון פגע בחוף מוזמביק ב-15 במרץ ‹c15›
+- כמה בני אדם מתו?
+  - לפי JNS, לפחות 200 בני אדם אושרו כמתים בעקבות הציקלון עצמו ‹c10›
+  - לפי ישראל21c, איידאי גרם לכ-746 מקרי מוות מאושרים במוזמביק, בזימבבואה ובמלאווי ‹c16›
+- כמה בני אדם נפגעו מהציקלון?
+  - לפי תחזיות ראשוניות של תוכנית המזון העולמית, לפחות 1.7 מיליון בני אדם נפגעו בנתיב הישיר של הציקלון במוזמביק, ועוד 920 אלף במלאווי. ‹c9›
+  - לפי ההערכות, יותר מ-2.6 מיליון בני אדם בשלוש מדינות ‹c14›
+  - לפי ישראל21c, למעלה משני מיליון בני אדם ‹c15›
+  - לפי ישראל21c, איידאי הותיר 1.85 מיליון בני אדם נזקקים במרכז המדינה ‹c34›
+- כמה בני אדם נעקרו מבתיהם במוזמביק?
+  - לפי דובר IsraAID, יותר מ-141 אלף איש שוהים ב-143 מקלטים בארבעת האזורים העיקריים שנפגעו ‹c21›
+  - לפי ASSIST News, יותר מ-160 אלף איש במוזמביק עקורים ‹c40›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/as-death-toll-soars-in-mozambique-flooding-israel-pledges-ai
+- מחלוקת שנרשמה במחקר: מספרי ההרוגים שונים בין המקורות: בין 200 בדיווחים מוקדמים ל-746 ול-603 בדוח מאוחר של IsraAID, ועד כ-1,000 נעדרים והרוגים.
+- מחלוקת שנרשמה במחקר: המייסדים: שחר זהבי, ולפי חלק מהמקורות גם מולי דור.
+- מחלוקת שנרשמה במחקר: נתוני ההיקף (מעל 9,500 מוטבים) מדווחים על ידי IsraAID עצמו.

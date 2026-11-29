@@ -1,0 +1,283 @@
+# דף מידע: הרלב"ג המציא את מטה יעקב למדידת גובה כוכבים, והאפיפיור ביקש את תרגומו ללטינית
+
+`gersonides-jacobs-staff` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c2** לפי מאמר ב-Stanford Encyclopedia of Philosophy, לוי בן גרשום (ראשי תיבות: רלב"ג) היה פילוסוף יהודי מימי הביניים.
+  - ציטוט: „Perhaps no other medieval Jewish philosopher has been so maligned over the centuries as Gersonides (Levi ben Gerson, acronym Ralbag).“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 8 · confirmed
+- **c21** לפי האנציקלופדיה הביוגרפית, גרסוניידס ידוע אולי יותר מכול בהמצאת מטה יעקב.
+  - ציטוט: „Gersonides is perhaps best known for his invention of the Jacob's Staff.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 12 · confirmed
+- **c4** לפי MacTutor, לוי בן גרשום חי באורנג', עיר שבימיו לא הייתה חלק מצרפת.
+  - ציטוט: „We know that Levi ben Gerson lived in Orange, a town which today is in France but this was not so when he lived there.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 38 · confirmed
+- **c24** לפי האנציקלופדיה הביוגרפית, המכשיר שימש למדידת גובה הכוכבים מעל האופק.
+  - ציטוט: „Gersonides' instrument was used to measure the heights of stars above the horizon.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 12 · confirmed
+- **c25** לפי האנציקלופדיה הביוגרפית, המכשיר היה מוט ארוך ועליו לוחית מחליקה, שאפשר בעזרתה למצוא את המרחק בין כוכבים.
+  - ציטוט: „It consisted of a long rod, along which a plate slides, that could be used to find the distance between stars.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 12 · confirmed
+- **c28** לפי האנציקלופדיה, החומר על המכשיר תורגם ללטינית ב-1342 לבקשת האפיפיור קלמנס השישי.
+  - ציטוט: „The material contained in these chapters was translated into Latin in 1342 at the request of Pope Clement VI and survives in a number of manuscripts.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 12 · confirmed
+- **c29** לפי MacTutor, החלק האסטרונומי של 'מלחמות ה'' תורגם ללטינית לבקשת האפיפיור קלמנס השישי ב-1340.
+  - ציטוט: „The astronomy part was translated into Latin at the request of Pope Clement VI in“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 133 · confirmed
+- **c31** לפי האנציקלופדיה, החלקים האסטרונומיים של 'מלחמות ה'' תורגמו ללטינית עוד בימי חייו.
+  - ציטוט: „The astronomical parts of The Wars were translated into Latin during Gersonides' lifetime.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 9 · confirmed
+- **c65** לפי האנציקלופדיה הביוגרפית, אחד מכתשי הירח, 'רבי לוי', נקרא על שמו.
+  - ציטוט: „One of the craters of the Moon, Rabbi Levi, is named after him.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 9 · confirmed
+- **c5** לפי האנציקלופדיה הביוגרפית, מלבד נסיעות אחדות לאביניון הוא ככל הנראה חי את כל חייו באורנג'.
+  - ציטוט: „Though Gersonides made several trips to Avignon, he most likely spent his entire life in Orange.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 8 · confirmed
+- **c22** לפי MacTutor, הוא המציא את מטה יעקב, מכשיר למדידת המרחק הזוויתי בין גרמי שמים.
+  - ציטוט: „He invented Jacob's staff, an instrument to measure the angular distance between celestial objects.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 112 · confirmed
+- **c33** לפי MacTutor, חיבור 'מלחמות ה'' נמשך שתים עשרה שנה, מ-1317 עד נובמבר 1328.
+  - ציטוט: „which took him twelve years to compose beginning in“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 127 · confirmed
+- **c36** לפי Stanford Encyclopedia, ב-1317 החל לכתוב מסה על בעיית הבריאה, שהתפתחה לימים ל'מלחמות ה''.
+  - ציטוט: „In 1317 Gersonides began an essay on the problem of creation.“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 36 · confirmed
+- **c1** לפי אנציקלופדיה ביוגרפית של אסטרונומים, לוי בן גרשום (גרסוניידס) כמעט לא כתב על עצמו, ומעט נכתב עליו בידי בני דורו.
+  - ציטוט: „Gersonides left few letters and does not talk about himself in his writings“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 8 · confirmed
+- **c3** לפי MacTutor, ידוע מעט על חייו, ומה שחלק מההיסטוריונים טוענים בוודאות נתון לעיתים במחלוקת אצל אחרים.
+  - ציטוט: „Yet little is known of his life and what some historians claim as certain, is sometimes disputed by others.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 29 · confirmed
+- **c18** לפי MacTutor, לוי נשא לאישה את אחות יהודה דלספילס, ולא נשמר תיעוד על ילדים מהנישואין.
+  - ציטוט: „he married the sister of Judah Delesfils, whom we mentioned above, so was distantly related to his wife“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 54 · confirmed
+- **c13** לפי MacTutor, אין עדות היכן קיבל הכשרה מדעית, ולכן מומחים רבים סבורים שהיה אוטודידקט בנושאים אלה.
+  - ציטוט: „There is no evidence where he could have received a scientific training, however, so many experts believe that he was self-taught in these topics.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 50 · confirmed
+- **c14** לפי MacTutor, התיאוריה הנפוצה ביותר היא שהתפרנס מידיעותיו הרפואיות.
+  - ציטוט: „As to his profession, the most common theory is that he made a living from his medical expertise“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 50 · confirmed
+- **c15** לפי האנציקלופדיה הביוגרפית, יש עדות שאולי עסק במקצוע המסורתי של משפחתו, הלוואה בריבית.
+  - ציטוט: „There is some evidence that he may have followed the traditional occupation of his family, moneylending.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 8 · confirmed
+- **c7** לפי MacTutor, מלך צרפת פיליפ הנאה גירש את היהודים מצרפת ב-1306 ותפס את רכושם, אך לוי לא נפגע מכך.
+  - ציטוט: „seizing their property and confiscating all money owed to them, but Levi was not affected.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 40 · confirmed
+- **c8** לפי MacTutor, גם בפרובנס היה קשה ליהודים, ולוי כתב בהקדמה ל'מלחמות ה'' (1329) על סבלם.
+  - ציטוט: „However, even in Provence Jews had a difficult time and Levi wrote in Preface to“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 40 · confirmed
+- **c9** לפי MacTutor, לוי כתב בהקדמה ל'מלחמות ה'' שסבל היהודים עז עד שהוא מונע מחשבה והגות.
+  - ציטוט: „are so intense that they render meditation impossible.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 44 · confirmed
+- **c10** לפי האנציקלופדיה, האפיפיורים באביניון נקטו מדיניות סובלנית כלפי היהודים, והחיים היצירתיים של היהודים פרחו, בעיקר בפילוסופיה ובתאולוגיה.
+  - ציטוט: „The popes in Avignon had a lenient policy toward the Jews, whose creative life flourished, particularly in philosophy and theology.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 8 · confirmed
+- **c35** לפי Stanford Encyclopedia, 'מלחמות ה'' הושלם ב-1329 לאחר שנים עשרה שנות עבודה.
+  - ציטוט: „was completed in 1329; it had been twelve years in the making.“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 36 · confirmed
+- **c37** לפי Stanford Encyclopedia, ב-136 פרקים סוקר גרסוניידס ביקורתית תיאוריות אסטרונומיות בנות זמנו, מרכיב טבלאות אסטרונומיות ומתאר אחת מהמצאותיו.
+  - ציטוט: „In 136 chapters Gersonides reviews and criticizes astronomical theories of the day, compiles astronomical tables, and describes one of his astronomical inventions.“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 33 · confirmed
+- **c20** לפי האנציקלופדיה הביוגרפית, מה שהבדיל אותו מקודמיו הפילוסופים היהודים היה שליטתו המעמיקה במתמטיקה, יחד עם אמונתו בדיוק התצפיות במכשירים טובים.
+  - ציטוט: „what distinguished Gersonides from his Jewish philosophical predecessors was his reliance upon and consummate knowledge of mathematics“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 10 · confirmed
+- **c38** לפי MacTutor, התשוקה שלו למכשירים אסטרונומיים מדויקים נבעה מרצון לוודא שכל מודל תאורטי תואם את התצפית.
+  - ציטוט: „So Levi's passion for accurate astronomical instruments came from a desire to make sure that any proposed theoretical model was actually in accord with observation“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 156 · confirmed
+- **c39** לפי האנציקלופדיה, בתצפיותיו העדיף לא פעם את תצפיותיו שלו על פני אלה של תלמי, ואמר זאת במפורש.
+  - ציטוט: „Often, his observations do not agree with those of Ptolemy, and in those cases he tells us explicitly that he prefers his own.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 11 · confirmed
+- **c23** לפי האנציקלופדיה, הוא קרא למכשיר 'מגלה עמוקות', ובני דורו הנוצרים קראו לו Bacullus Jacobi (מטה יעקב).
+  - ציטוט: „and which was called Bacullus Jacobi (Jacob's staff) by his Christian contemporaries“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 12 · confirmed
+- **c26** לפי MacTutor, המטה כלל שישה או שבעה לוחות מנוקבים שהחליקו לאורכו, וכל לוח היה חלק שלם מאורך המטה כדי להקל על החישוב.
+  - ציטוט: „with six or seven perforated tablets which could slide along the staff, each tablet being an integral fraction of the staff length to facilitate calculation“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 115 · confirmed
+- **c44** לפי האנציקלופדיה, הציע שיפורים רבים לאסטרולבּ ועסק גם במצלמה אפלה, ששימשה אותו לתצפיות בליקויים.
+  - ציטוט: „Gersonides was interested in other instruments as well, including the astrolabe for which he suggested several refinements, and the camera obscura.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 13 · confirmed
+- **c45** לפי MacTutor, תכנן סולם רוחבי לקריאת חמישה עשר של מעלה על מעגל האסטרולבּ.
+  - ציטוט: „A striking example is the design of a transversal scale for reading fifteenths of degrees on the graduated outer circle of an astrolabe.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 118 · confirmed
+- **c43** לפי MacTutor, תיאר מודל גאומטרי לתנועת הירח וערך תצפיות בירח, בשמש ובכוכבי הלכת בעזרת מצלמה אפלה.
+  - ציטוט: „He described a geometrical model for the motion of the Moon and made other astronomical observations of the Moon, Sun and planets using a camera obscura.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 169 · confirmed
+- **c42** לפי MacTutor, לאחר שצפה בליקוי חמה ב-1337 הציע תיאוריה חדשה לשמש ובדק אותה בתצפיות נוספות.
+  - ציטוט: „After he had observed this event he proposed a new theory of the Sun, which he proceeded to test by further observations.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 166 · confirmed
+- **c48** לפי MacTutor, הוא מתח ביקורת על מודל תלמי ובנה מודל משלו של גלגלים מוצקים המופרדים בשכבות נוזל, וכל גלגל מונע בידי שכל בלתי חומרי.
+  - ציטוט: „Levi considers that these solid spheres are separated by layers of fluid that lubricate their motions, each sphere being moved by an immaterial intelligence.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 183 · confirmed
+- **c49** לפי MacTutor, מודל הירח שלו ביטל אפיציקלים והתאים לתצפית טוב בהרבה ממודל תלמי.
+  - ציטוט: „His lunar model, however, is very interesting for he was able to eliminate epicycles and come up with a model which agreed with observation much better than that of“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 196 · confirmed
+- **c40** לפי MacTutor, דחיית מערכת תלמי הראתה אומץ ועוז רוח, מול מודל מקובל מאוד של היקום.
+  - ציטוט: „certainly shows his strength of character that he was prepared to argue against such a deeply held standard model of the universe“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 158 · confirmed
+- **c41** לפי האנציקלופדיה, הוא דן בקצרה במודל ההליוצנטרי ודחה אותו לטובת גאוצנטריות.
+  - ציטוט: „It is interesting to note that Gersonides briefly discusses, and then dismisses, the heliocentric model of the Universe before rejecting it in favor of geocentrism“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 11 · confirmed
+- **c46** לפי האנציקלופדיה, פרק 99 בספר החמישי כולל טבלאות אסטרונומיות שהוזמנו בידי כמה אנשי כמורה נוצרים.
+  - ציטוט: „Chapter 99 of Book 5, part 1, contains astronomical tables commissioned by several Christian clerics.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 14 · confirmed
+- **c47** לפי MacTutor, הפרק ה-99 כולל טבלאות אסטרונומיות שנערכו לקו הגבהים של אורנג' ב-1320.
+  - ציטוט: „chapter of Book V consists of astronomical tables made for the meridian of Orange in“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 205 · confirmed
+- **c30** לפי MacTutor, התרגום הלטיני כולל תיקונים מאוחרים שערך לוי ביצירה.
+  - ציטוט: „but this translation includes later revisions of the work by Levi.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 135 · confirmed
+- **c11** לפי MacTutor, לוי הקדיש אחת מיצירותיו לאפיפיור קלמנס השישי, ויצירה אחרת נכתבה לבקשת פיליפ מויטרי, בישוף מו.
+  - ציטוט: „He dedicated one of his works to Pope Clement VI, one of the Avignon popes, and another work was requested by Philip of Vitry, Bishop of Meaux.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 48 · confirmed
+- **c19** לפי האנציקלופדיה הביוגרפית, תרומתו המדעית העיקרית של גרסוניידס הייתה באסטרונומיה, ויצירותיו היו מוכרות לבני דורו, יהודים ונוצרים.
+  - ציטוט: „Gersonides' major scientific contributions were in the area of astronomy; his works were known by his contemporaries, both Jewish and Christian.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 9 · confirmed
+- **c12** לפי MacTutor, איסאק דה לאטס כתב עליו בהקדמה לאחד מספריו שכתב חיבורים יקרי ערך רבים.
+  - ציטוט: „The great prince, our master Levi ben Gershon, was the author of many valuable works.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 49 · confirmed
+- **c32** לפי האנציקלופדיה, פרקי האסטרונומיה הושמטו במהדורה הראשונה המודפסת של 'מלחמות ה'' אך שרדו בארבעה כתבי יד.
+  - ציטוט: „Although the astronomy chapters were conceived as an integral part of the work, they were omitted in the first printed edition of The Wars but have survived in four manuscripts.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 9 · confirmed
+- **c58** לפי MacTutor, בחיבורו 'מעשה חושב' השתמש באינדוקציה, והוא אחד הטקסטים המוקדמים ביותר שעשו זאת.
+  - ציטוט: „In proofs, he uses induction making this one of the earliest texts to use this important technique.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 63 · confirmed
+- **c60** לפי MacTutor, בחיבור על סינוסים הוכיח את משפט הסינוסים למשולשים מישוריים, אך לא היה הראשון להציגו.
+  - ציטוט: „suggested that the sine theorem be named after Levi but he was not the first to present the theorem, which was known to“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 96 · confirmed
+- **c66** לפי Stanford Encyclopedia, גרסוניידס הוא הפילוסוף היהודי הראשון שהשתמש בשיטה האנליטית־סכולסטית.
+  - ציטוט: „Gersonides is the first Jewish philosopher to use this analytic, scholastic method.“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 37 · confirmed
+- **c67** לפי Stanford Encyclopedia, פירושו לספר איוב, שהושלם ב-1325, היה מיצירותיו הפופולריות ביותר.
+  - ציטוט: „His commentary on the Book of Job, completed in 1325, proved to be one of his most popular works“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 34 · confirmed
+- **c62** לפי MacTutor, רק בשנים האחרונות קיבל גרסוניידס את מקומו הראוי בהיסטוריה של הפילוסופיה.
+  - ציטוט: „Only in recent years has Gersonides received his rightful place in the history of philosophy.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 223 · confirmed
+- **c27** לפי MacTutor, שיטתו לבניית הסקאלה של מטה יעקב נכונה תאורטית, אך דורשת מדידות קשות במיוחד, ולכן אולי מעולם לא יושמה.
+  - ציטוט: „We note that while Levi's method for constructing the scale is theoretically correct, it requires making measurements that seem extremely difficult, so perhaps the theory was never put into practice.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 124 · confirmed
+- **c50** לפי MacTutor, חלק מאמונותיו היו רחוקות מהאמת, כגון אמונתו על דרך החלב.
+  - ציטוט: „Of course these beliefs were well wide of the truth such as his belief that the“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 194 · confirmed
+- **c52** לפי האנציקלופדיה, גרסוניידס היה תומך נלהב באסטרולוגיה שיפוטית, בעלת תפקיד חשוב בהשקפותיו על רצון חופשי והשגחה.
+  - ציטוט: „Gersonides was also an avid supporter of judicial astrology, which plays an important role in his philosophical views on free will and providence.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 16 · confirmed
+- **c53** לפי האנציקלופדיה, חיבור התחזית על הצטרפות שבתאי וצדק הותחל בידי גרסוניידס, אולי לבקשת האפיפיור קלמנס השישי, והושלם בידי מתרגמו ואחיו שלמה.
+  - ציטוט: „was started by Gersonides (possibly at the request of Pope Clement VI) and completed by his Latin translator, Peter of Alexander, and Levi's brother, Solomon.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 16 · confirmed
+- **c54** לפי האנציקלופדיה, גרסוניידס מת ב-1344, שנה לפני מאורע ההצטרפות שחזה במרץ 1345.
+  - ציטוט: „Gersonides himself died in 1344, a year before the event in question.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 16 · confirmed
+- **c55** לפי האנציקלופדיה, המגפה השחורה שהגיעה לאירופה ב-1347 קיבלה אישורים אסטרולוגיים רבים מהתחזית.
+  - ציטוט: „The Black Death, which arrived in Europe in 1347, was thus provided with numerous astrological credentials.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 16 · confirmed
+- **c69** לפי Stanford Encyclopedia, ב-1348 הצהרת הפקולטה לרפואה של אוניברסיטת פריז דיווחה על הצטרפות שבתאי וצדק, שנתפסה כמפיצה מוות ואסון.
+  - ציטוט: „The official statement of the medical faculty of the University of Paris, presented to the king in 1348, reported on the conjunction of Saturn and Jupiter“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 61 · confirmed
+- **c56** לפי MacTutor, עבודתו המדעית של לוי עמדה לא פעם בסתירה ליהדות.
+  - ציטוט: „It is important to realise that Levi's scientific work was often in conflict with Judaism.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 207 · confirmed
+- **c57** לפי MacTutor, כתב בהקדמה ל'מלחמות ה'' שהתורה אינה יכולה למנוע מאיתנו להחשיב כאמת את מה שהשכל מניע אותנו להאמין.
+  - ציטוט: „The Law cannot prevent us from considering to be true that which our reason urges us to believe.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 210 · confirmed
+- **c64** לפי Stanford Encyclopedia, אחד מיריביו כינה את ספרו הראשי 'מלחמות נגד ה''.
+  - ציטוט: „Indeed, his major philosophical work, Sefer Milhamot Ha-Shem (The War of the Lord, 1329), was called“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 8 · confirmed
+- **c63** לפי Stanford Encyclopedia, צוטט תדיר, גם אם רק כדי לבקרו.
+  - ציטוט: „He has been constantly quoted (even if only to be criticized), and, through the works of Hasdai Crescas and others“
+  - [Stanford Encyclopedia of Philosophy, ערך Gersonides](https://plato.stanford.edu/entries/gersonides/) · שורה 8 · confirmed
+- **c61** לפי MacTutor, יצירתו הפילוסופית של גרסוניידס נדחתה בעוד פירושיו תפסו מקום מרכזי בתאולוגיה היהודית.
+  - ציטוט: „Whereas his commentaries occupied a central place in Jewish theology, his philosophical work was rejected.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 223 · confirmed
+- **c16** לפי MacTutor, כמעט כל ההיסטוריונים מאמינים שלא ידע לקרוא לטינית.
+  - ציטוט: „almost all historians believe that he could not read Latin.“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · שורה 50 · confirmed
+- **c17** לפי האנציקלופדיה הביוגרפית, ייתכן שהייתה לו ידיעת קריאה בלטינית.
+  - ציטוט: „He may have had a reading knowledge of Latin; he appears to manifest an awareness of contemporary scholastic discussions.“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 8 · confirmed
+- **c34** לפי האנציקלופדיה הביוגרפית, 'מלחמות ה'' הושלם ב-1329.
+  - ציטוט: „his major philosophical opus, which was completed in 1329“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · שורה 9 · confirmed
+- **c-aud-20261128-1** החומר על המכשיר, בפרקים 4–11 של החלק האסטרונומי של 'מלחמות ה'', תורגם ללטינית לבקשת האפיפיור קלמנס השישי.
+  - ציטוט: „translated into Latin in 1342 at the request of Pope“
+  - [Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides](https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** MacTutor: ב-1342
+  - ציטוט: „at the request of the bishop of Meaux, he wrote“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה יודאיקה: ב-1343
+  - ציטוט: „In 1343, Levi composed a second book on arithmetic for Philip of Vitry, bishop of Meaux.“
+  - [Encyclopaedia Judaica, 'Levi ben Gershom', via Encyclopedia.com](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/levi-ben-gershom) · audit 2026-11-28 · confirmed
+
+## מקורות (4)
+
+- **src1** Stanford Encyclopedia of Philosophy, ערך Gersonides · reference · https://plato.stanford.edu/entries/gersonides/
+- **src2** Biographical Encyclopedia of Astronomers, McGill (RASI), ערך Gersonides · reference · https://islamsci.mcgill.ca/RASI/BEA/Gersonides_BEA.htm
+- **src3** MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson · reference · https://mathshistory.st-andrews.ac.uk/Biographies/Levi/
+- **src9001** Encyclopaedia Judaica, 'Levi ben Gershom', via Encyclopedia.com · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/levi-ben-gershom
+
+## תמונות (10)
+
+- **m1** מטה יעקב מן המאה ה-17 מוצג בתערוכה: מוט ארוך ועליו שלוש לוחיות היכולות לנוע לאורכו (מוזיאון לנדסמוזאום וירטמברג, שטוטגרט).
+  - מקור: https://commons.wikimedia.org/wiki/File:Jakobsstab_1rhb.jpg · Wikimedia Commons · קרדיט: Rudolf H. Boettcher · רישיון: CC BY-SA 4.0
+- **m2** מטה יעקב מעץ: מוט אנכי מסומן בקנה מידה, ועליו ארבע לוחיות אופקיות במגדלים שונים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Onderdeel_van_Jacobsstaf-_vierkante_meetstok%2C_anoniem%2C_ca_1789%2C_MAS.jpg · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: CC0
+- **m3** שרטוט בעיפרון של אסטרולב, מטה יעקב (Cross Staff) ומכשיר נוסף לניווט, על פי תיאורו של אדמונד גנטר מ-1624.
+  - מקור: https://commons.wikimedia.org/wiki/File:Navigation%3B_an_astrolabe%2C_a_cross-staff%2C_and_a_back-staff_or_Wellcome_V0025084ET.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m4** מטה יעקב מעץ מונח על מפת ים ישנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Navigation_Cross_Staff_map_Mayflower_II_ship_1956.jpg · Wikimedia Commons · קרדיט: EgorovaSvetlana · רישיון: CC BY-SA 4.0
+- **m5** שרטוט של מטה יעקב ושל מלח המחזיק במכשיר, על פי תיאורו של אדמונד גנטר מ-1624.
+  - מקור: https://commons.wikimedia.org/wiki/File:Navigation%3B_a_cross-staff_or_cross-bow%2C_and_a_sailor_using_t_Wellcome_V0025084EB.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m6** מטה יעקב במוזיאון: מוט כהה ועליו שתי לוחיות נחושת, על רקע שחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cross-staff-MnM_11_NA_5-IMG_5989-black.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 3.0 fr
+- **m7** מטה יעקב: מוט כהה ועליו שתי לוחיות נחושת, על רקע לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cross-staff-MnM_11_NA_5-IMG_5989-white.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 3.0 fr
+- **m8** מטה יעקב: מוט מסומן ועליו שתי לוחיות, על רקע שחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cross-staff-MnM_11_NA_5-IMG_5990-black.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 3.0 fr
+- **m9** מטה יעקב: מוט מסומן ועליו שתי לוחיות, על רקע לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Cross-staff-MnM_11_NA_5-IMG_5990-white.jpg · Wikimedia Commons · קרדיט: Rama · רישיון: CC BY-SA 3.0 fr
+- **m10** שרטוט של מטה יעקב מסוג Hood, מודפס בגופן ישן, עם מוט ארוך ולוחית צולבת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hood-cross_staff.png · Wikimedia Commons · קרדיט: Thomas Blundeville · רישיון: Public domain
+
+## סרטונים (3)
+
+- **m11** הרצאה של ישיבת אור תורה מחנים על חייו, משנתו ומפעליו של הרלב"ג, פרשן, אסטרונום ומתמטיקאי. · https://www.youtube.com/watch?v=QseX7ZpiL3k · ישיבת אור תורה מחנים
+- **m12** סרטון של Frum Reporter על הרלב"ג כ"הרב הראשון על הירח". · https://www.youtube.com/watch?v=8Fw-XkJ1Z8g · Frum Reporter
+- **m13** קטע מסדרה על מכשירי ניווט, המוקדש למטה יעקב (Cross-Staff). · https://www.youtube.com/watch?v=W20A-bFx77s · YouTube
+
+## מחלוקות (5)
+
+- באיזו שנה תורגם החלק האסטרונומי ללטינית?
+  - האנציקלופדיה הביוגרפית של האסטרונומים: ב-1342 ‹c28›
+  - MacTutor: ב-1340 ‹c29›
+- האם ידע לקרוא לטינית?
+  - MacTutor: כמעט כל ההיסטוריונים מאמינים שלא ידע ‹c16›
+  - האנציקלופדיה הביוגרפית: ייתכן שידע לקרוא לטינית ‹c17›
+- מתי הושלם 'מלחמות ה''?
+  - MacTutor: בנובמבר 1328 ‹c33›
+  - האנציקלופדיה הביוגרפית ו-Stanford Encyclopedia: ב-1329 ‹c34, c35›
+- כמה לוחיות היו על המטה?
+  - האנציקלופדיה הביוגרפית: לוחית מחליקה אחת ‹c25›
+  - MacTutor: שישה או שבעה לוחות מנוקבים ‹c26›
+- באיזו שנה נכתב 'הרמוניה של מספרים'?
+  - MacTutor: ב-1342 ‹c-aud-20261128-1›
+  - האנציקלופדיה יודאיקה: ב-1343 ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- לא ידוע היכן למד מדעים
+- לא ידוע בוודאות ממה התפרנס: מרפואה או מהלוואה בריבית
+- לא נשמר תיעוד על ילדים
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 3 sources used
+- אזהרת מקורות: only 0 official/court/press/book sources
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Levi-ben-Gershom
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Clement-VI
+- מחלוקת שנרשמה במחקר: שנת התרגום הלטיני: MacTutor נוקב ב-1340, ואילו McGill/BEA ומאמר ב-Project MUSE נוקבים ב-1342, אחרי בחירת קלמנס השישי לאפיפיור.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור הקובע ששמו של המתרגם של פרקי המכשיר ידוע. המקורות מציינים את פטרוס מאלכסנדריה כמתרגם החיבור על ניבוי, לא של פרקי המכשיר.
+- מחלוקת שנרשמה במחקר: לא ברור אם התרגום נעשה 'לבקשת' האפיפיור או שהוקדש לו מיוזמת לוי: McGill אומר 'at the request', ואילו מאמר MUSE מדבר על 'הקדשה'.

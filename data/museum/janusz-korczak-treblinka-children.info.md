@@ -1,0 +1,368 @@
+# דף מידע: יאנוש קורצ'אק דחה מחבוא בצד הארי וצעד עם כמאתיים ילדים לרכבת לטרבלינקה
+
+`janusz-korczak-treblinka-children` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c2** לפי יד ושם, קורצ'אק היה סופר, רופא ילדים ופדגוג.
+  - ציטוט: „He was an author, a pediatrician and a pedagogue.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 11 · confirmed
+- **c25** לפי ארכיון USHMM, יאנוש קורצ'אק הוא שם העט של הנריק גולדשמיט, רופא וסופר יהודי-פולני.
+  - ציטוט: „Janusz Korczak was the pen name of Henryk Goldszmit, a Polish Jewish doctor and author.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 29 · confirmed
+- **c4** לפי יד ושם, ב-1911–1912 קורצ'אק נעשה מנהל בית היתומים "דום סיירוט" בוורשה, שתוכנן על ידו עבור ילדים יהודים.
+  - ציטוט: „In 1911–1912 he became the director of Dom Sierot, the orphanage of his own design for Jewish children in Warsaw.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c10** לפי יד ושם, כשהגרמנים הקימו ב-1940 את גטו ורשה, בית היתומים נאלץ לעבור אליו, וקורצ'אק הלך עם הילדים אף שהוצע לו שוב ושוב מקלט בצד ה"ארי".
+  - ציטוט: „Korczak went with the children even though he had repeatedly been offered shelter on the “Aryan side”.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 15 · confirmed
+- **c11** לפי יד ושם, בתקופת הגטו קורצ'אק הלך מדלת לדלת וקיבץ נדבות של מזון, בגדים חמים ותרופות לילדים.
+  - ציטוט: „Korczak went from door to door and begged for food, warm clothes and medicines for the children.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 15 · confirmed
+- **c15** לפי יד ושם, ב-5 באוגוסט 1942 עלה קורצ'אק עם הילדים על הרכבת לטרבלינקה, ושם יחד עם סטפה, כ-12 אנשי צוות וכ-200 ילדים הם נספו בתאי הגזים.
+  - ציטוט: „On the 5th of August 1942, he boarded the train with the children to Treblinka where together with Stefa, about 12 members of his orphanage's staff and around 200 children, all went to their deaths in the gas chambers.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 17 · confirmed
+- **c54** לפי aboutholocaust.org, קורצ'אק היה סופר, רופא ילדים ומגן על זכויות הילד יהודי-פולני, ולמרות הצעות להבטיח את ביטחונו ליווה את הילדים לטרבלינקה באוגוסט 1942.
+  - ציטוט: „Despite offers to guarantee his safety, he accompanied the children in his care to the Treblinka death camp in August 1942.“
+  - [aboutholocaust.org, Who was Dr Janusz Korczak](https://aboutholocaust.org/en/facts/who-was-dr-janusz-korczak-and-why-did-he-choose-to-go-to-treblinka-with-the-children-of-his-orphanage-in-the-warsaw-ghetto) · שורה 2 · confirmed
+- **c31** לפי USHMM, בסוף יולי 1942 הציעו חברים פולנים של קורצ'אק להסתירו או להשיג לו תעודות מזויפות, אך הוא ואנשי צוותו החליטו שלא להציל את עצמם ולהמשיך לטפל בילדים.
+  - ציטוט: „He and his staff decided they would not attempt to save themselves.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 38 · confirmed
+- **c56** לפי aboutholocaust.org, ב-1940 נאלץ קורצ'אק יחד עם 350,000 יהודי ורשה לגור בגטו, ועד קיץ 1942 מנה בית היתומים כ-200 ילדים.
+  - ציטוט: „By the summer of 1942, the orphanage had a population of around 200.“
+  - [aboutholocaust.org, Who was Dr Janusz Korczak](https://aboutholocaust.org/en/facts/who-was-dr-janusz-korczak-and-why-did-he-choose-to-go-to-treblinka-with-the-children-of-his-orphanage-in-the-warsaw-ghetto) · שורה 5 · confirmed
+- **c52** לפי ג'רוזלם פוסט, פסל של בוריס סקציר ביד ושם בירושלים מכבד את קורצ'אק ואת מעשיו.
+  - ציטוט: „A sculpture in Jerusalem's Yad Vashem by Boris Saktsier honors Korczak and his actions.“
+  - [Jerusalem Post, They were all his children](https://www.jpost.com/Christian-News/They-were-all-his-children-463461) · שורה 36 · confirmed
+- **c1** לפי יד ושם, יאנוש קורצ'אק נולד בשם הנריק גולדשמיט ב-22 ביולי 1878 למשפחה יהודית מתבוללת בוורשה, פולין.
+  - ציטוט: „Janusz Korczak was born Henryk Goldszmit on July 22nd, 1878 to an assimilated Jewish family in Warsaw, Poland.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 11 · confirmed
+- **c3** לפי יד ושם, אביו של קורצ'אק, עורך דין בולט ומקור ההכנסה היחיד של משק הבית, מת לאחר מחלה ב-1896.
+  - ציטוט: „When Korczak's father, a prominent lawyer and the sole source of income of the household, died after illness in 1896“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c76** לפי יד ושם, קורצ'אק נולד בוורשה למשפחה יהודית מתבוללת והקדיש את חייו לטיפול בילדים, בפרט יתומים.
+  - ציטוט: „Born in Warsaw to an assimilated Jewish family, Korczak dedicated his life to caring for children, particularly orphans.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 11 · confirmed
+- **c59** לפי My Jewish Learning, קורצ'אק ראה עצמו פולני ויהודי כאחד והיה פעיל בשתי הקהילות.
+  - ציטוט: „Korczak identified as a Pole and as a Jew, and was active in both communities.“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 22 · confirmed
+- **c78** לפי יד ושם, סטפה וילצ'ינסקה פגשה את קורצ'אק ב-1909 והשניים החלו לעבוד יחד.
+  - ציטוט: „In 1909, she met Korczak and the two began working together.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 12 · confirmed
+- **c5** לפי יד ושם, קורצ'אק הקים "רפובליקה של ילדים" עם פרלמנט קטן, בית משפט ועיתון משלה.
+  - ציטוט: „He established a 'republic for children' with its own small parliament, law-court and newspaper and reduced his other duties as a doctor.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c27** לפי USHMM, הילדים בבית היתומים כינסו באופן קבוע בית דין לשמוע תלונות ולעשות צדק.
+  - ציטוט: „The young residents regularly convened a court to hear grievances and dispense justice.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 30 · confirmed
+- **c19** לפי יד ושם, בששת החודשים הראשונים של בית היתומים קורצ'אק האשים את עצמו שש פעמים בעבירות שונות בבית הדין של הילדים.
+  - ציטוט: „Korczak accused himself six times for different infractions during the first six months of the orphanage.“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 64 · confirmed
+- **c68** לפי הבלוג ב-Times of Israel, ספרו של קורצ'אק "זכותו של הילד לכבוד" יצא ב-1925 בתקופה שבה ענישה גופנית הייתה מקובלת.
+  - ציטוט: „At a time when corporal punishment was acceptable for parents to inflict upon disobedient children, Korczak’s 1925 masterpiece, “The Child’s Right to Respect”, was published“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 18 · confirmed
+- **c75** לפי יד ושם, ניצול השואה יצחק בלפר, שגדל בבית היתומים, סיפר שהגיע אליו בגיל שבע ולמד אצל קורצ'אק שמונה שנים.
+  - ציטוט: „I was seven years old when I arrived at the orphanage, and was granted the opportunity to be educated under him for eight of the most important years of my life.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 6 · confirmed
+- **c65** לפי בלוג ב-Times of Israel, ב-1933 העניקה ממשלת פולין לקורצ'אק את הצלב הכסוף של Polonia Restituta.
+  - ציטוט: „In 1933 the Polish government bestowed upon him the Silver Cross of Polonia Restituta, (Reborn Poland).“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 20 · confirmed
+- **c39** לפי המוזיאון, ב-1937 הוענק לקורצ'אק "זר הדפנה הזהב" של האקדמיה הפולנית לספרות.
+  - ציטוט: „In 1937, Korczak was awarded the Golden Laurel of the Polish Academy of Literature for his work, a marker of his growing prestige as an educator and author.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 18 · confirmed
+- **c6** לפי יד ושם, בשנות ה-30 הייתה לקורצ'אק תוכנית רדיו שנשמעה ברחבי פולין עד שנסגרה בשל האנטישמיות הגוברת בפולין.
+  - ציטוט: „During the 1930s he had his own radio program which was widely broadcasted throughout Poland until it was closed down due to growing antisemitism in Poland.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c28** לפי USHMM, עליית האנטישמיות בפולין באמצע שנות ה-30 גרמה לקורצ'אק לאבד את תפקידו כמגיש רדיו.
+  - ציטוט: „Rising antisemitism in Poland in the mid-1930s caused Korczak to lose this position.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 32 · confirmed
+- **c7** לפי יד ושם, ב-1934 וב-1936 קורצ'אק נסע לפלשתינה בשלטון המנדט הבריטי, שהה בקיבוץ עין חרוד וצפה במערכת החינוך בקיבוץ.
+  - ציטוט: „In 1934 and in 1936 Korczak traveled to Palestine under the British Mandate, stayed in kibbutz Ein Harod and observed the educational system in the kibbutz.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c81** לפי יד ושם, בשנות ה-30 ביקרה סטפה בפלשתינה שלוש פעמים בין 1931 ל-1938 ושהתה בקיבוץ עין חרוד.
+  - ציטוט: „Stefa visited Palestine three times between 1931 and 1938. She stayed at Kibbutz Ein Harod.“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 33 · confirmed
+- **c9** לפי יד ושם, בסוף נובמבר 1939 סירב קורצ'אק לענוד את הסרט הלבן עם מגן הדוד ולהסיר את מדי קצין הצבא הפולני שלו, אף שנכלא לזמן מה.
+  - ציטוט: „Korczak refused to wear the armband or remove his Polish officer uniform even though he had been imprisoned for some time.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 14 · confirmed
+- **c40** לפי המוזיאון, לאחר שהתלונן במטה הגסטפו על חייל גרמני שהחרים עגלת תפוחי אדמה, נעצר קורצ'אק משום שלא ענד את הכוכב, הוכה ונזרק לתא כלא.
+  - ציטוט: „He was cut off as he was seized by guards, beaten, and thrown into a prison cell.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 20 · confirmed
+- **c42** לפי המוזיאון, רופא מצא נוזל בריאותיו של קורצ'אק לאחר המאסר ואמר לו שזה סימן לאי-ספיקת לב.
+  - ציטוט: „a doctor found he had fluid in his lungs and told Korczak this was a sign of heart failure.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 23 · confirmed
+- **c41** לפי המוזיאון, חודש לאחר שחרורו מהכלא שאלו ילדי בית היתומים את קורצ'אק מדוע צעק על הגרמנים והאם פחד.
+  - ציטוט: „Upon being released a month later, the children of the orphanage, excited to see Korczak, asked why he shouted at the Germans and if he was scared during his ordeal.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 20 · confirmed
+- **c12** לפי יד ושם, בתחילת 1940 היו בבית היתומים כ-150 ילדים.
+  - ציטוט: „At the beginning of 1940 there were about 150 children in the orphanage.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 14 · confirmed
+- **c29** לפי USHMM, בסתיו 1940 הקימו השלטונות הגרמניים את גטו ורשה, והרעב והמחלות גרמו לעשרות אלפי מקרי מוות והותירו ילדים רבים יתומים וללא השגחה.
+  - ציטוט: „Starvation and disease caused dozens of thousands of deaths, leaving many children orphaned and unattended.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 33 · confirmed
+- **c44** לפי המוזיאון, ביומנו עקב קורצ'אק אחר הירידה במשקל ילדיו, והכיר כרופא בכך שהעייפות שלו עצמו נובעת מתת-תזונה, עם פחות מ-800 קלוריות ביום.
+  - ציטוט: „he too recognized that his own fatigue and deterioration were signs of malnutrition that came with receiving less than 800 calories per day.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 26 · confirmed
+- **c14** לפי יד ושם, בגטו המשיך בית היתומים לפעול לפי הסדרי התקופה שלפני המלחמה, והילדים המשיכו להשתתף בניהול המוסד ובמשפטים ציבוריים.
+  - ציטוט: „The orphanage continued to operate according to the arrangements that characterized it in the pre-war period, and the children continued to take part in the administration of the institution and in conducting public trials.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 16 · confirmed
+- **c21** לפי יד ושם, ב-15 ביולי 1942 שלח קורצ'אק הזמנות להצגה בבית היתומים.
+  - ציטוט: „On the 15th of July 1942, Korczak sent out invitations for the performance.“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 75 · confirmed
+- **c20** לפי יד ושם, ההצגה האחרונה בבית היתומים, "הדואר" של טאגור, הועלתה בידי כיתת התיאטרון של 1942 בזמן הגירוש הגדול בגטו.
+  - ציטוט: „The play was staged in the orphanage by the theater class of 1942 during the big deportation taking place in the ghetto.“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 112 · confirmed
+- **c45** לפי המוזיאון, ב-18 ביולי 1942 הציגו ילדי בית היתומים את ההצגה האחרונה שלהם, "הדואר".
+  - ציטוט: „On July 18, 1942, Korczak’s orphans performed what would be their final play, entitled _The Post Office_.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 28 · confirmed
+- **c16** לפי יד ושם, אנשי עין חרוד סידרו לסטפניה וילצ'ינסקה (סטפה) אישורים לצאת מפולין, אך היא סירבה ועברה עם קורצ'אק והילדים לגטו.
+  - ציטוט: „the people of Ein Harod managed to arrange papers for Stefania to leave Poland, but she refused to do so and moved with Korczak and the children into the ghetto.“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 33 · confirmed
+- **c32** לפי USHMM, בבוקר 5 או 6 באוגוסט 1942 הגיעה משטרה גרמנית והורתה לצוות לפנות את הבניין.
+  - ציטוט: „On the morning of August 5 or 6, German police suddenly arrived and ordered Korczak’s staff to evacuate their building.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 39 · confirmed
+- **c50** לפי ג'רוזלם פוסט, קורצ'אק הלביש את הילדים בבגדיהם הטובים ביותר ונשאר איתם כל הזמן.
+  - ציטוט: „Instead he dressed them up in their best clothes and stayed with them the entire time, making sure they would never feel alone.“
+  - [Jerusalem Post, They were all his children](https://www.jpost.com/Christian-News/They-were-all-his-children-463461) · שורה 26 · confirmed
+- **c70** לפי הבלוג ב-Times of Israel, קורצ'אק אמר לילדים שהם נוסעים ברכבת למקום כפרי ונעים עם הרבה אוויר צח.
+  - ציטוט: „He had told the children that they were going on a train to a lovely pastoral place with plenty of fresh air.“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 28 · confirmed
+- **c80** לפי יד ושם, הילדים צעדו בשורות אל נקודת האיסוף באומשלגפלאץ כשקורצ'אק בראשם.
+  - ציטוט: „They marched in rows to the Umschlagplatz gathering point, with Korczak in the lead.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 13 · confirmed
+- **c17** לפי יד ושם, ב-5 באוגוסט 1942 צעדה סטפה עם קורצ'אק, ילדי בית היתומים ושאר הצוות אל נקודת הגירוש.
+  - ציטוט: „On August 5th, 1942, she marched with Korczak, the children of the orphanage, and the rest of the staff to the point of deportation“
+  - [יד ושם, מערך שיעור על קורצ'אק](https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak) · שורה 33 · confirmed
+- **c33** לפי USHMM, עדויות מתארות את צעדת הקבוצה ברחבי הגטו כמסודרת ומכובדת.
+  - ציטוט: „Witness accounts describe the group’s march through the ghetto as orderly and dignified.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 39 · confirmed
+- **c48** לפי שיר של המשורר ולדיסלב שלנגל שהמוזיאון מצטט, בזמן הצעדה רץ אליו אדם ואמר שהר ברנדט חתם על שחרורו, וקורצ'אק המשיך לצעוד בבוז.
+  - ציטוט: „Sir, Herr Brandt here has signed your release!“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 57 · confirmed
+- **c72** לפי הבלוג ב-Times of Israel, חייל נאצי זיהה את קורצ'אק והציע להצילו בשליחתו לטרזינשטט, אך הוא סירב.
+  - ציטוט: „He approached Dr. Korczak and told him he could save him from Treblinka by sending him instead to the concentration camp of Theresienstadt“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 30 · confirmed
+- **c34** לפי USHMM, הילדים ומטפליהם נהרגו כמעט בוודאות ביום שבו הגיעו לטרבלינקה.
+  - ציטוט: „The children and their caretakers were almost certainly all killed the day they arrived at Treblinka.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 43 · confirmed
+- **c64** לפי My Jewish Learning, מיכל ורובלבסקי, מורה שקורצ'אק עזר לו למצוא עבודה, אמר שההחלטה האחרונה ללכת עם הילדים לרכבת הייתה חלק מטבעו של קורצ'אק.
+  - ציטוט: „As for that last decision to go with the children to Treblinka, it was part of his nature. It was who he was.“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 29 · confirmed
+- **c57** לפי aboutholocaust.org, אין דרך לדעת בוודאות מדוע בחר ללוות את הילדים, אך כתביו מציבים תמיד את צורכי הילד בראש.
+  - ציטוט: „We have no way of knowing for sure why he chose to do so, but his writings consistently place the need of the child as paramount.“
+  - [aboutholocaust.org, Who was Dr Janusz Korczak](https://aboutholocaust.org/en/facts/who-was-dr-janusz-korczak-and-why-did-he-choose-to-go-to-treblinka-with-the-children-of-his-orphanage-in-the-warsaw-ghetto) · שורה 6 · confirmed
+- **c47** לפי המוזיאון, יומנו של קורצ'אק הוברח החוצה בידי חבר לאחר שגורש.
+  - ציטוט: „Korczak’s diary, which was smuggled out by a friend after he had been deported, included these among the last lines he ever wrote:“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 29 · confirmed
+- **c13** לפי יד ושם, בגטו כתב קורצ'אק יומן עם רשימות, זיכרונות והתבוננויות; היומן פורסם בפולין ב-1958.
+  - ציטוט: „In the ghetto, Korczak wrote a diary with notes, memories and observations; in it he portrayed his inner world and personal view on life in the ghetto. This diary was published in Poland in 1958.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 16 · confirmed
+- **c36** לפי מוזיאון מלחמת העולם השנייה, מבין 17,000 האבנים בבית הקברות הסמלי באתר הזיכרון בטרבלינקה רק אחת נושאת שם של אדם יחיד, ושם נרשם קורצ'אק.
+  - ציטוט: „Among the 17,000 stones standing as a symbolic cemetery at the Treblinka memorial, only one bears the name of an individual:“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 8 · confirmed
+- **c24** לפי יד ושם, ב-9 באוגוסט 2015 נערך אירוע "עפיפונים לקורצ'אק" שבו ניצולי שואה ובני נוער הנציחו את המחנך ואת הילדים שבטיפולו.
+  - ציטוט: „Kites for Korczak: Holocaust Survivors and Youth Honor Memory of Educator and the Children in His Care“
+  - [יד ושם, טקס זיכרון בכיכר קורצ'אק, 9.8.2015](https://www.yadvashem.org/events/09-august-2015.html) · שורה 8 · confirmed
+- **c38** המוזיאון מצטט את ולדיסלב שפילמן בספרו "הפסנתרן": ערכו האמיתי של קורצ'אק לא היה במה שכתב אלא בכך שחי כפי שכתב.
+  - ציטוט: „Korczak’s true value was not in what he wrote but in the fact that he lived as he wrote.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 9 · confirmed
+- **c35** לפי USHMM, קורצ'אק היה גאה במוצאו הפולני ובזהותו היהודית כאחד, והקהילות הפולנית והיהודית מצדיעות לו.
+  - ציטוט: „Korczak was equally proud of his Polish nationality and his Jewish identity.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 44 · confirmed
+- **c60** לפי My Jewish Learning, חלק מהאולטרא-אורתודוקסים בקהילה היהודית בוורשה טענו שבית היתומים המתקדם היה פולני מדי, אף שקיים כשרות ושבת וחגים.
+  - ציטוט: „Among the ultra-Orthodox, there were some who claimed that the progressive orphanage–though it observed the basic rules of traditional Judaism, by keeping kosher and celebrating the Sabbath and Jewish holidays–was too Polish.“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 23 · confirmed
+- **c55** לפי aboutholocaust.org, קורצ'אק נולד בשם הנריק גולדשמיט ב-1879.
+  - ציטוט: „Born Henryk Goldszmit in 1879, the son of a prominent Warsaw lawyer“
+  - [aboutholocaust.org, Who was Dr Janusz Korczak](https://aboutholocaust.org/en/facts/who-was-dr-janusz-korczak-and-why-did-he-choose-to-go-to-treblinka-with-the-children-of-his-orphanage-in-the-warsaw-ghetto) · שורה 3 · confirmed
+- **c58** לפי My Jewish Learning, קורצ'אק נולד בשם הנריק גולדשמיט למשפחה יהודית חילונית בוורשה ב-1878 או ב-1879, משום שאביו לא רשם את לידתו.
+  - ציטוט: „Januz Korczak was born Henryk Goldszmit to a secular Jewish family in Warsaw, in 1878 or 1879 (his father failed to register his birth, hence the uncertainty).“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 11 · confirmed
+- **c26** לפי USHMM, ב-1911 קורצ'אק קיבל תפקיד בהנהלת בית יתומים יהודי חדש בוורשה.
+  - ציטוט: „In 1911, Korczak took a position leading a new Jewish orphanage in Warsaw.“
+  - [USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק](https://encyclopedia.ushmm.org/narrative/62999) · שורה 30 · confirmed
+- **c77** לפי יד ושם, ב-1912 נעשה קורצ'אק מנהל בית יתומים יהודי בוורשה.
+  - ציטוט: „In 1912, Korczak became the director of a Jewish orphanage in Warsaw.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 11 · confirmed
+- **c61** לפי My Jewish Learning, קורצ'אק ביקר בפלשתינה פעמיים בשנות ה-30.
+  - ציטוט: „He visited Palestine twice in the 1930s.“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 24 · confirmed
+- **c66** לפי הבלוג ב-Times of Israel, בכל שנה בין 1934 ל-1936 נסע קורצ'אק לפלשתינה.
+  - ציטוט: „Each year from 1934-1936 he traveled to Palestine and was immensely impressed with the kibbutzim“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 21 · confirmed
+- **c8** לפי יד ושם, כשהמצב בפולין החמיר קורצ'אק החליט לעלות לפלשתינה וב-1939 נפגש עם יצחק גרינבוים מהסוכנות היהודית להתייעץ על תוכניות ההגירה.
+  - ציטוט: „When the situation worsened in Poland, Korczak decided to immigrate to Palestine, and in 1939 met with Yitzhak Gruenbaum, a member of the Jewish Agency, to consult with him about plans for immigration.“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · שורה 12 · confirmed
+- **c67** לפי הבלוג ב-Times of Israel, ב-1936 הוזמן קורצ'אק לעבור לפלשתינה, אך סירב כי לא רצה לנטוש את ילדי בית היתומים.
+  - ציטוט: „But Dr. Korczak refused the offer because he would not abandon the children in his orphanage.“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 23 · confirmed
+- **c79** לפי יד ושם, ב-5 באוגוסט 1942, בגל גירושים בן חודשיים, אספו הנאצים את קורצ'אק, וילצ'ינסקה ו-200 ילדי בית היתומים.
+  - ציטוט: „On 5 August 1942, during a two-month wave of deportations from the ghetto, the Nazis rounded up Korczak, Wilczynska and the 200 children of the orphanage.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 13 · confirmed
+- **c46** לפי המוזיאון, ב-6 באוגוסט 1942 הגיעו הנאצים לבית היתומים כדי לגרש לטרבלינקה את קורצ'אק, עמיתיו וכמעט 200 יתומי דום סיירוט.
+  - ציטוט: „On August 6, 1942, the Nazis descended on Korczak’s orphanage to deport him, his co-workers, and the nearly 200 orphans of Dom Sierot to Treblinka.“
+  - [המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death](https://www.nationalww2museum.org/node/133108) · שורה 29 · confirmed
+- **c23** לפי מאגר השמות של יד ושם, קורצ'אק נרצח בשואה, ומקום המוות הרשום הוא טרבלינקה, פולין, בתאריך 06/08/1942.
+  - ציטוט: „Henryk Janusz was murdered in the Shoah. Place of death: Treblinka, Poland, 06/08/1942.“
+  - [יד ושם, מאגר שמות הנספים: רשומת קורצ'אק](https://collections.yadvashem.org/en/names/13919330) · שורה 100 · confirmed
+- **c51** לפי ג'רוזלם פוסט, קורצ'אק הושמד בטרבלינקה ב-7 באוגוסט 1942.
+  - ציטוט: „On August 7, 1942, Korczak was exterminated in the Treblinka death camp.“
+  - [Jerusalem Post, They were all his children](https://www.jpost.com/Christian-News/They-were-all-his-children-463461) · שורה 35 · confirmed
+- **c74** לפי יד ושם (7.8.2017), ב-8 באוגוסט 2017 מלאו 75 שנים לגירוש קורצ'אק, סטפה וילדי בית היתומים מגטו ורשה לטרבלינקה.
+  - ציטוט: „Tomorrow, 8 August 2017, marks the 75th anniversary of the deportation of Janusz Korczak, Stefa Wilczynska and the children of their orphanage, from the Warsaw ghetto to Treblinka.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · שורה 2 · confirmed
+- **c63** לפי My Jewish Learning, 192 יתומים ועשרה אנשי צוות, כולל קורצ'אק, נהרגו עם הגעתם לטרבלינקה.
+  - ציטוט: „192 orphans and ten staff members, including Korczak“
+  - [My Jewish Learning, Janusz Korczak](https://www.myjewishlearning.com/?p=20746) · שורה 28 · confirmed
+- **c71** לפי הבלוג ב-Times of Israel, קורצ'אק היהודי, שנולד כהנריק גולדשמיט, סירב להצעה והגיע לטרבלינקה עם 196 יתומים, ספרים וצעצועים.
+  - ציטוט: „Dr. Janusz Korczak, the Jew born as Henryk Goldszmit, refused the offer and arrived at Teblinka with his 196 orphans, books and toys in hand.“
+  - [Times of Israel (בלוג), The life and death of Henryk Goldszmit](https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/) · שורה 31 · confirmed
+- **c-aud-20261127-3** יד ושם (הודעה לעיתונות): ב-1909
+  - ציטוט: „In 1909, she met Korczak and the two began working together.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** יד ושם (חומר לימוד): ב-1910
+  - ציטוט: „There, in 1910, he met Stefania Wilczyńska (Stefa)“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-1** ספרו "זכותו של הילד לכבוד" יצא ב-1929. לפי בלוג ב-Times of Israel, הוא יצא בתקופה שבה ענישה גופנית הייתה מקובלת.
+  - ציטוט: „The book was issued only the once during Korczak's lifetime – in 1929.“
+  - [University of Warsaw, Korczak Digital Repository, Prawo dziecka do szacunku](https://korczak.ckc.uw.edu.pl/items/show/84) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** יד ושם (הודעה לעיתונות): ב-1909
+  - ציטוט: „In 1909, she met Korczak and the two began working together.“
+  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** יד ושם (חומר לימוד): ב-1910
+  - ציטוט: „There, in 1910, he met Stefania Wilczyńska (Stefa)“
+  - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד) · official · https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html
+- **src2** USHMM, האנציקלופדיה של השואה: בית היתומים ברחוב קרוכמלנה / יאנוש קורצ'אק · reference · https://encyclopedia.ushmm.org/narrative/62999
+- **src3** aboutholocaust.org, Who was Dr Janusz Korczak · reference · https://aboutholocaust.org/en/facts/who-was-dr-janusz-korczak-and-why-did-he-choose-to-go-to-treblinka-with-the-children-of-his-orphanage-in-the-warsaw-ghetto
+- **src4** Jerusalem Post, They were all his children · press · https://www.jpost.com/Christian-News/They-were-all-his-children-463461
+- **src5** יד ושם, הודעה לעיתונות, 7.8.2017 · official · https://yadvashem.org/press-release/07-august-2017-16-58.html
+- **src6** My Jewish Learning, Janusz Korczak · reference · https://www.myjewishlearning.com/?p=20746
+- **src7** יד ושם, מערך שיעור על קורצ'אק · official · https://yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak
+- **src8** Times of Israel (בלוג), The life and death of Henryk Goldszmit · press · https://blogs.timesofisrael.com/the-life-and-death-of-henryk-goldszmit/
+- **src9** המוזיאון הלאומי למלחמת העולם השנייה (ניו אורלינס), Defiance in the Face of Death · press · https://www.nationalww2museum.org/node/133108
+- **src10** יד ושם, טקס זיכרון בכיכר קורצ'אק, 9.8.2015 · official · https://www.yadvashem.org/events/09-august-2015.html
+- **src11** יד ושם, מאגר שמות הנספים: רשומת קורצ'אק · official · https://collections.yadvashem.org/en/names/13919330
+- **src9001** University of Warsaw, Korczak Digital Repository, Prawo dziecka do szacunku · reference · https://korczak.ckc.uw.edu.pl/items/show/84
+
+## תמונות (27)
+
+- **m1** צילום ישן בשחור-לבן: יאנוש קורצ'אק ומישה ורובלבסקי בין ילדים מבית היתומים "דום סיירוט" בוורשה, בחוץ מתחת לעצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak_Misza_Wr%C3%B3blewski.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m2** פסל ברונזה כהה ביד ושם בירושלים: דמות זקנה מוקפת ילדים בשורות צפופות, ועל הפסל אבנים קטנות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Vashem_BW_2-2.jpg · Wikimedia Commons · קרדיט: Yad_Vashem_BW_2.JPG: Berthold Werner derivative work: Itzuvit (talk) · רישיון: Public domain
+- **m3** דיוקן של יאנוש קורצ'אק מגלויה שהופצה בוורשה ב-1933: גבר מקריח עם משקפיים עגולים וזקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak_%28cropped%29.jpg · Wikimedia Commons · קרדיט: portret bezautorski · רישיון: Public domain
+- **m4** דיוקן בשחור-לבן של יאנוש קורצ'אק: גבר מקריח עם משקפיים, זקן, חליפה ועניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak.PNG · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: Public domain
+- **m5** דיוקן גרעיני של יאנוש קורצ'אק משנת 1933, מתוך העיתון "נאש פשגלונד".
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak_1933.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m6** טופס רישום רופאים שמילא קורצ'אק (הנריק גולדשמיט) ב-1940 בוורשה בהוראת השלטונות הגרמנים, עם תצלומו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak_karta_ewidencyjna_1940.jpg · Wikimedia Commons · קרדיט: General Government · רישיון: Public domain
+- **m12** תזמורת ילדים מבית היתומים "דום סיירוט" בוורשה, ובמרכזה יאנוש קורצ'אק, 1923
+  - מקור: https://commons.wikimedia.org/wiki/File:Dom_Sierot_orkiestra_pod_batut%C4%85_Janusza_Korczaka_1923.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m15** אחות מודדת גובה של ילד בגטו ורשה; ייתכן שהצילום מבית היתומים של קורצ'אק
+  - מקור: https://commons.wikimedia.org/wiki/File:Warsaw_Ghetto_002_opieka_nad_dzieckiem.jpg · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: Public domain
+- **m16** יאנוש קורצ'אק עם מורי בית הספר בעין חרוד
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%90%D7%A0%D7%95%D7%A9_%D7%A7%D7%95%D7%A8%D7%A6%27%D7%A7_%D7%91%D7%A2%D7%99%D7%9F_%D7%97%D7%A8%D7%95%D7%93.jpg · Wikimedia Commons · קרדיט: צפורה דוד · רישיון: CC0
+- **m17** אבן הזיכרון ליאנוש קורצ'אק והילדים בטרבלינקה, עם פרחים ונר
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A6%D7%91%D7%AA_%D7%99%D7%90%D7%A0%D7%95%D7%A9_%D7%A7%D7%95%D7%A8%D7%A6%D7%B3%D7%A7_%D7%98%D7%A8%D7%91%D7%9C%D7%99%D7%A0%D7%A7%D7%94.jpg · Wikimedia Commons · קרדיט: Eran · רישיון: CC BY-SA 4.0
+- **m19** ילדים באולם בית היתומים "דום סיירוט" בוורשה, 1940
+  - מקור: https://commons.wikimedia.org/wiki/File:Dom_Sierot_1940.jpg · Wikimedia Commons · קרדיט: "Foto Forbert" · רישיון: Public domain
+- **m20** אחד מבנייני המושבה "רוז'יצ'קה" בוואבר שבוורשה, בית עץ בצילום ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Kolonia_R%C3%B3%C5%BCyczka_Janusz_Korczak_Marysin_Wawerski.jpg · Wikimedia Commons · קרדיט: Nieznany/unknown · רישיון: Public domain
+- **m21** בניין בית הספר למסחר ברחוב חלודנה 33 בוורשה, ובפתחו עוברי אורח
+  - מקור: https://commons.wikimedia.org/wiki/File:Pa%C5%84stwowa_Szko%C5%82a_Handlowa_M%C4%99ska_im._J._i_M._Roesler%C3%B3w_w_Warszawie_ul._Ch%C5%82odna_33.jpg · Wikimedia Commons · קרדיט: nieznany/unknown · רישיון: Public domain
+- **m22** לוח זיכרון ליד תיאטרון הבובות "לאלקה" בוורשה, במקום המושב האחרון של בית היתומים של קורצ'אק
+  - מקור: https://commons.wikimedia.org/wiki/File:Tablica_Dom_Sierot_Janusza_Korczaka_Teatr_Lalka.JPG · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m23** טקס חנוכת בית הילדים של האגודה "נאש דום" בוורשה, 1929
+  - מקור: https://commons.wikimedia.org/wiki/File:Nasz_Dom_-_dom_dziecka_%28Warszawa%2C_1929%29.jpg · Wikimedia Commons · קרדיט: Unknown · רישיון: Public domain
+- **m24** בול ישראלי מ-1962 ועליו דיוקנו של יאנוש קורצ'אק וילדים
+  - מקור: https://commons.wikimedia.org/wiki/File:J._Korczak.jpg · Wikimedia Commons · קרדיט: Israelische Postverwaltung · רישיון: Public domain
+- **m25** לוח זיכרון בוורשה לעיתון "מאלי פשגלנד" של קורצ'אק, ברחוב נובוליפקי
+  - מקור: https://commons.wikimedia.org/wiki/File:Tablica_Ma%C5%82y_przegl%C4%85d_Pa%C5%82ac_Mostowskich_Nowolipki.JPG · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m26** ציור קיר של עפרונות צבעוניים במעבר בניין ברחוב אנדרס 27 בוורשה, לזכר קורצ'אק
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Warszawa_Andersa_27%2C_mural_Janusz_Korczak%2C_1.jpg · Wikimedia Commons · קרדיט: Cybularny · רישיון: CC0
+- **m27** פסל אבן "לזכר יאנוש קורצ'אק" מאת לוץ הולנד, בגן הפסלים בכמניץ, סביבות 1976
+  - מקור: https://commons.wikimedia.org/wiki/File:Chemnitz_Skulpturengarten_Holland_F%C3%BCr_Janusz_Korczak.jpg · Wikimedia Commons · קרדיט: Photo: Andreas Praefcke · רישיון: CC BY 3.0
+- **m28** קבר סמלי של סטפניה וילצ'ינסקה בבית העלמין היהודי בוורשה
+  - מקור: https://commons.wikimedia.org/wiki/File:Stefania_Wilczynska_8.JPG · Wikimedia Commons · קרדיט: Cezary p · רישיון: CC BY-SA 4.0
+- **m29** דיוקן ישן של סטפניה וילצ'ינסקה, סטפה
+  - מקור: https://commons.wikimedia.org/wiki/File:Stefania_Wilczy%C5%84ska.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m30** אנדרטה ליאנוש קורצ'אק ולסטפה וילצ'ינסקה ביער יהדות פולין בהר הרוח
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%90%D7%A0%D7%93%D7%A8%D7%98%D7%AA_%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%99%D7%90%D7%A0%D7%95%D7%A9_%D7%A7%D7%95%D7%A8%D7%A6%27%D7%90%D7%A7_%D7%91%D7%99%D7%A2%D7%A8_%D7%99%D7%94%D7%93%D7%95%D7%AA_%D7%A4%D7%95%D7%9C%D7%99%D7%9F_%D7%91%D7%94%D7%A8_%D7%94%D7%A8%D7%95%D7%97.jpg · Wikimedia Commons · קרדיט: אבישי טייכר. The original uploader was Avi1111 at Hebrew Wikipedia. · רישיון: CC BY-SA 2.5
+- **m31** בניין בית הילדים "נאש דום" בשדרות זיעדנוצ'ניה 34 בוורשה, שנבנה ב-1927
+  - מקור: https://commons.wikimedia.org/wiki/File:Nasz_Dom_orphanage_in_Warsaw_front_01.JPG · Wikimedia Commons · קרדיט: Krysiul · רישיון: CC BY-SA 3.0 pl
+- **m32** בית היתומים לשעבר של קורצ'אק ברחוב יקטורובסקה 6 בוורשה
+  - מקור: https://commons.wikimedia.org/wiki/File:Dom_Sierot_i_Korczakianum_ulica_Jaktorowska_6.JPG · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY-SA 3.0 pl
+- **m33** בניין בית היתומים ברחוב יקטורובסקה 6 בוורשה, צילום מ-2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Dom_Sierot_w_Warszawie_2024.jpg · Wikimedia Commons · קרדיט: Adrian Grycuk · רישיון: CC BY 3.0 pl
+- **m35** פסל של קורצ'אק עם ילדים במרפסת בית היתומים ברחוב יקטורובסקה 6 בוורשה
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak%27s_monument_at_6_Jaktorowska_Street_in_Warsaw_-_04.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+- **m37** בית היתומים של קורצ'אק ברחוב יקטורובסקה 6 בוורשה, החזית הצפונית
+  - מקור: https://commons.wikimedia.org/wiki/File:Janusz_Korczak%27s_orphanage_at_6_Jaktorowska_Street_in_Warsaw_-_02.jpg · Wikimedia Commons · קרדיט: Jolanta Dyr · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m7** קטע מהסרט "התקוממות" על דמותו של קורצ'אק בבית היתומים ועד עלייתו עם הילדים לרכבת לטרבלינקה. · https://www.youtube.com/watch?v=f-xnLOgvHno · אלישבע רונן
+- **m8** סרטון היסטורי על ההצעה שהוצעה לקורצ'אק באוגוסט 1942 להציל את עצמו ועל בחירתו להישאר עם ילדיו עד הסוף. · https://www.youtube.com/watch?v=8PV8WaiE1J0 · History Unread
+- **m9** סרטון על ורשה באוגוסט 1942, על סירובו של קורצ'אק להינצל ועל עלייתו לרכבת עם כ-200 יתומים. · https://www.youtube.com/watch?v=jteVmUBOxWI · History capsules
+- **m10** סרט תיעודי של סמיון וינוקור על קורות חייו ותפיסת עולמו של קורצ'אק. · https://www.youtube.com/watch?v=jOXkwLzhD18 · ArvutOrg
+- **m11** סרט דוקומנטרי המבוסס על עדויות של מחנך ושלושה חניכים על ילדותם בבית היתומים של קורצ'אק. · https://www.youtube.com/watch?v=wRWt_CsUefg · Madene Shachar
+
+## מחלוקות (8)
+
+- באיזו שנה נולד קורצ'אק?
+  - יד ושם: ב-22 ביולי 1878 ‹c1›
+  - aboutholocaust.org: ב-1879 ‹c55›
+  - My Jewish Learning: ב-1878 או ב-1879, כי אביו לא רשם את לידתו ‹c58›
+- באיזו שנה נעשה מנהל בית היתומים?
+  - יד ושם (חומר לימוד): ב-1911–1912 ‹c4›
+  - USHMM: ב-1911 ‹c26›
+  - יד ושם (הודעה לעיתונות): ב-1912 ‹c77›
+- כמה פעמים ומתי ביקר בפלשתינה?
+  - יד ושם: ב-1934 וב-1936 ‹c7›
+  - My Jewish Learning: פעמיים בשנות ה-30 ‹c61›
+  - בלוג ב-Times of Israel: בכל שנה, בין 1934 ל-1936 ‹c66›
+- האם רצה לעלות לפלשתינה?
+  - יד ושם: הוא החליט לעלות, וב-1939 נפגש עם יצחק גרינבוים מהסוכנות היהודית כדי להתייעץ על ההגירה ‹c8›
+  - בלוג ב-Times of Israel: ב-1936 הוזמן לעבור לפלשתינה, וסירב כי לא רצה לנטוש את הילדים ‹c67›
+- מתי היו הגירוש והמוות בטרבלינקה?
+  - יד ושם: הגירוש והעלייה לרכבת היו ב-5 באוגוסט 1942 ‹c15, c79›
+  - USHMM: המשטרה הגיעה בבוקר 5 או 6 באוגוסט 1942 ‹c32›
+  - המוזיאון הלאומי למלחמת העולם השנייה: הנאצים הגיעו לבית היתומים ב-6 באוגוסט 1942 ‹c46›
+  - מאגר השמות של יד ושם: תאריך המוות הרשום הוא 6 באוגוסט 1942 ‹c23›
+  - ג'רוזלם פוסט: הוא הושמד ב-7 באוגוסט 1942 ‹c51›
+  - יד ושם (2017): ב-8 באוגוסט 2017 מלאו 75 שנים לגירוש ‹c74›
+- כמה ילדים וכמה אנשי צוות הלכו איתו?
+  - יד ושם: כ-200 ילדים, כ-12 אנשי צוות, וסטפה ‹c15›
+  - יד ושם (הודעה לעיתונות): 200 ילדים ‹c79›
+  - המוזיאון הלאומי למלחמת העולם השנייה: כמעט 200 יתומים ‹c46›
+  - My Jewish Learning: 192 יתומים ועשרה אנשי צוות, כולל קורצ'אק ‹c63›
+  - בלוג ב-Times of Israel: 196 יתומים ‹c71›
+- באיזו שנה פגש קורצ'אק את סטפה וילצ'ינסקה?
+  - יד ושם (הודעה לעיתונות): ב-1909 ‹c-aud-20261127-3›
+  - יד ושם (חומר לימוד): ב-1910 ‹c-aud-20261127-4›
+- באיזו שנה פגש קורצ'אק את סטפה וילצ'ינסקה?
+  - יד ושם (הודעה לעיתונות): ב-1909 ‹c-aud-20261127-2›
+  - יד ושם (חומר לימוד): ב-1910 ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- אי אפשר לדעת בוודאות מדוע בחר קורצ'אק ללוות את הילדים
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://yadvashem.org/odot_pdf/Microsoft
+- המקור לא נפתח בהורדה: https://eng.ipn.gov.pl/en/news/9763,Janusz-Korczak.html
+- המקור לא נפתח בהורדה: https://www.70voices.org.uk/content/day27
+- מחלוקת שנרשמה במחקר: תאריך הלקיחה: 5 או 6 באוגוסט 1942 (USHMM ו-IPN מציינים את שני התאריכים, יד ושם מציין 5.8 באירועי הזיכרון וב-6.8 במאגר השמות)
+- מחלוקת שנרשמה במחקר: מספר הילדים: כ-192 עד 200, וחלק מהמקורות מציינים 196
+- מחלוקת שנרשמה במחקר: מי הציע לו מסתור: חברים פולנים (יד ושם, IPN) או ארגון זגוטה (לפי ויקיפדיה בלבד, ולא אומת במקור ראשוני)
+- מחלוקת שנרשמה במחקר: מותו לא מתועד במדויק: הערכה שנרצח בתאי הגזים בטרבלינקה זמן קצר אחרי ההגעה

@@ -1,0 +1,313 @@
+# דף מידע: AiVF הישראלית בנתה "אמבריולוג דיגיטלי" שעוזר לבחור עוברים בהפריה חוץ-גופית
+
+`aivf-ai-ivf-success-rates` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c48** לפי פוקס ניוז, AIVF היא חברת טכנולוגיית פוריות שבסיסה בתל אביב, ישראל, והיא שואפת לשפר את סיכויי ההצלחה של הפריה חוץ-גופית.
+  - ציטוט: „AIVF, a reproductive technology company based in Tel Aviv, Israel, aims to improve the odds.“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 7 · confirmed
+- **c33** לפי Ynetnews, AiVF נוסדה ב-2018 על ידי גלבוע וזיידמן, ואליהם הצטרפו מומחים נוספים ובהם פרופ' שלמה משיח ופרופ' דן אריאלי.
+  - ציטוט: „AiVF was founded in 2018 by Gilboa and Seidman, and other experts joined them, including Prof. Shlomo Mashiach“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 64 · confirmed
+- **c11** לפי גלובס, החברה נוסדה על ידי האמבריולוגית ד״ר דניאלה גלבוע, המנכ״לית, ומומחה הפוריות פרופ' דניאל זיידמן.
+  - ציטוט: „The company was founded by embryologist CEO Dr. Daniella Gilboa and fertility expert Prof. Daniel Seidman.“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 41 · confirmed
+- **c49** גלבוע אמרה שאחוזי ההצלחה של הפריה חוץ-גופית הם כ-23% עד 25% בכל קבוצות הגיל, כלומר רק אחד מחמישה מסתיים בהריון.
+  - ציטוט: „Success rates are about 23% to 25% across all age groups, which means only one in five result in pregnancy“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 11 · confirmed
+- **c2** לפי ג'רוזלם פוסט, פלטפורמת EMA משלבת בינה מלאכותית, ראייה ממוחשבת ומאגרי נתונים גדולים כדי לשפר את שיעורי ההצלחה של טיפולי הפריה חוץ-גופית.
+  - ציטוט: „EMA TM combines AI, computer vision and large data sets to improve patient success rates for IVF treatments“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 13 · confirmed
+- **c1** ב-29 באפריל 2021 דווח כי חברת AiVF הישראלית קיבלה את סימון CE האירופי לייצוא ולמכירה של פלטפורמת האמבריולוגיה הדיגיטלית שלה, המבוססת על בינה מלאכותית, באזור הכלכלי האירופי.
+  - ציטוט: „developer AViF received Europe's CE certification mark to export and sell its AI-based digital embryology management platform within the European Economic Area“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 13 · confirmed
+- **c53** לפי פוקס ניוז, הטכנולוגיה של AIVF הייתה בשימוש באירופה, בדרום-מזרח אסיה ובדרום אמריקה.
+  - ציטוט: „technology is right now in use in Europe, Southeast Asia and South America“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 53 · confirmed
+- **c55** גלבוע אמרה שבטיפול מסורתי נדרשים בממוצע שלושה עד חמישה טיפולים להשגת הריון.
+  - ציטוט: „it takes an average of three to five treatments to achieve pregnancy“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 59 · confirmed
+- **c56** גלבוע אמרה שעם AIVF הממוצע הוא 1.6 טיפולים.
+  - ציטוט: „but with AIVF, the average is 1.6 treatments“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 59 · confirmed
+- **c24** לפי קלקליסט ביוני 2021, AiVF נוסדה ב-2018 ויש לה את מאגר תמונות העוברים ונתוני המטופלות הגדול בעולם.
+  - ציטוט: „AiVF, which was founded in 2018, currently has the largest database of embryo images and correlating patient data in the world.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 31 · confirmed
+- **c79** ב-19 בדצמבר 2023, לפי אתר החברה, AIVF נבחרה על ידי CB Insights ל-50 חברות הבריאות הדיגיטלית המבטיחות ביותר ב-2023.
+  - ציטוט: „AIVF was selected by CB Insights to be included in the exclusive 50 Most Promising Digital Health Companies of 2023“
+  - [אתר AIVF (החברה)](https://www.aivf.co/) · שורה 38 · confirmed
+- **c66** לפי מעריב, AiVF הוקמה ב-2018 על ידי דניאלה גלבוע, אמבריולוגית וביו-סטטיסטיקאית, ופרופ' דני זיידמן.
+  - ציטוט: „AiVF הוקמה בשנת 2018 על ידי דניאלה גלבוע, אמבריולוגית וביו-סטטיסטיקאית, ועל ידי פרופ' דני זיידמן“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 10 · confirmed
+- **c28** לפי Ynetnews, רק אחד מכל ארבעה עוברים נולד בפועל, ונשים נאלצות לחזור שוב ושוב לטיפולים כואבים.
+  - ציטוט: „Only one embryo in four is actually born, and women are forced to return repeatedly for painful treatments“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 52 · confirmed
+- **c39** גלבוע סיפרה על מטופלת שעברה 10 מחזורי טיפול, שעוברייה נראו מושלמים למומחים בישראל ובכל זאת אף הריון לא צלח.
+  - ציטוט: „Gilboa recounts the story of a patient who underwent 10 treatment cycles, the embryos that were conceived in the lab appeared to be perfect to the leading experts in Israel“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 76 · confirmed
+- **c9** פרופ' דניאל זיידמן, שותף-מייסד ומנהל רפואי ב-AiVF, אמר שהערכת עוברים בשיטה המסורתית נעשית ידנית ואינה מבוססת נתונים ובינה מלאכותית.
+  - ציטוט: „Traditional embryo evaluation technique is performed manually and is not AI-data driven“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 17 · confirmed
+- **c20** בדיקת PGT-A הנעשית באמצעות ביופסיה בכל עובר עלולה להיות גוזלת זמן, ומיקרו-מניפולציה מאתגרת שעלולה לפגוע בעוברים ולמנוע את קליטתם ברחם.
+  - ציטוט: „PGT-A is done by biopsying each embryo, a process that could be time-consuming and challenging micromanipulation that may damage the embryos and prevent them from successfully implanting in the uterus.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 28 · confirmed
+- **c31** גלבוע אמרה שבישראל אין הבנה אמיתית של הצורך כי הפריה חוץ-גופית זמינה לכולם, אך בארצות הברית המצב הפוך.
+  - ציטוט: „In Israel they do not really understand the need, since IVF is available to everyone, but in the U.S. the picture is totally the opposite.“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 62 · confirmed
+- **c32** גלבוע אמרה שבארצות הברית ל-90% מהאוכלוסייה אין גישה להפריה חוץ-גופית בגלל העלות הגבוהה.
+  - ציטוט: „There, 90% of the population has no access to IVF because of the high cost of the process“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 62 · confirmed
+- **c50** לפי מנכ״לית AiVF, בארצות הברית המרפאות הקיימות יכולות לספק רק 20% מהביקוש להפריה חוץ-גופית.
+  - ציטוט: „In the U.S., only 20% of the demand for IVF can be met by existing clinics, said the CEO of AIVF, which is based in Israel.“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 12 · confirmed
+- **c30** דניאלה גלבוע סיפרה ש-ההתחלה הייתה בעבודת הדוקטורט שלה, שהפכה לסטארט-אפ.
+  - ציטוט: „The initiative to establish the company came from Daniella Gilboa, an embryologist and biostatistician who has for years been involved with the process of IVF.“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 60 · confirmed
+- **c40** גלבוע אמרה שבשלב הראשון לימדו את הבינה המלאכותית לסווג כמו אמבריולוג, ושזה הוביל ב-2018 למאמר שפורסם בכתב העת NATURE.
+  - ציטוט: „we taught the AI technology to classify like an embryologist, and this led to the first publication of an article in NATURE magazine in 2018“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 97 · confirmed
+- **c67** לפי מעריב, זיידמן הוא רופא בכיר בשיבא ובאסותא ואחד ממומחי הפוריות הבכירים בארץ.
+  - ציטוט: „רופא בכיר בשיבא ובאסותא ואחד ממומחי הפוריות הבכירים והחשובים בארץ“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 10 · confirmed
+- **c62** השיטה של AiVF מבוססת על סרטוני התפתחות של עוברים בחממה לאורך חמישה ימים, המציגים את אבני הדרך של התפתחות העובר.
+  - ציטוט: „Over five days, the video shows the milestones of embryo development.“
+  - [IEEE Spectrum](https://spectrum.ieee.org/how-ai-is-transforming-assisted-reproductive-technology) · שורה 157 · confirmed
+- **c73** לפי ביזפורטל, הטכנולוגיה נקראת EMA (Embryologist Management Assistant) ומשתמשת במאגרי נתונים ממרפאות בישראל וברחבי העולם.
+  - ציטוט: „הטכנולוגיה, שנקראת EMA (Embryologist Management Assistant; בעברית אמא), משתמשת במאגרי נתונים ממרפאות בישראל וברחבי העולם“
+  - [ביזפורטל, דניאלה גלבוע ו-AiVF](https://www.bizportal.co.il/BizTech/news/article/805880) · שורה 6 · confirmed
+- **c52** בתוכנת EMA כל עובר מקבל ציון מספרי, והרופא או האמבריולוג מקבל את ההחלטה הסופית.
+  - ציטוט: „Each embryo gets a numeric score. The clinician can then make the final decision.“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 25 · confirmed
+- **c44** גלבוע אמרה שהמערכת תומכת בתהליך קבלת ההחלטות ואינה מחליפה החלטות של רופאים.
+  - ציטוט: „This is a system that supports and assists the decision-making process and does not replace decisions made by doctors“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 110 · confirmed
+- **c37** לפי Ynetnews, נאספו עד אז מיליון תמונות עוברים, 200,000 סרטונים ונתונים רפואיים על 400,000 מטופלות ומטופלים.
+  - ציטוט: „So far one million images of embryos and 200,000 videos and medical data on 400,000 patients have been collected“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 69 · confirmed
+- **c16** לפי קלקליסט, מחקר של AiVF הישראלית טוען שאפשר להפיק מאפיינים גנטיים של עוברים באמצעות טכנולוגיות ראייה ממוחשבת מבוססות בינה מלאכותית.
+  - ציטוט: „A study conducted by Israeli startup AiVF claims that genetic characteristics in embryos can be extracted using AI-based computer vision technologies.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 24 · confirmed
+- **c18** המחקר הושלם יחד עם חוקרים בהובלת ד״ר מרקוס מסגר ממרפאת IVIRMA בוולנסיה שבספרד.
+  - ציטוט: „together with researchers led by Dr. Marcos Meseguer from the IVIRMA clinic in Valencia, Spain“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 24 · confirmed
+- **c26** המחקר הרטרוספקטיבי התבסס על 2,500 עוברים עם תוצאות PGT-A.
+  - ציטוט: „based on a retrospective study involving 2,500 embryos with PGT-A results“
+  - [Startups Magazine](https://startupsmagazine.co.uk/article-israeli-startup-proves-ai-and-computer-vision-remove-need-cell-biopsy-testing-embryos) · שורה 4 · confirmed
+- **c21** לפי המחקר, EMA זיהתה הבדלים מובהקים בין עוברים אנאופלואידים לאאופלואידים בחמשת ימי ההתפתחות הראשונים; עוברים אנאופלואידים הגיעו לאבני דרך מאוחר יותר.
+  - ציטוט: „Aneuploid embryos were significantly more likely to reach each specific embryo developmental event later than euploid embryos“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 29 · confirmed
+- **c19** דניאלה גלבוע אמרה שפלטפורמת EMA יכולה לקבוע אוטומטית ובאמינות את מצב הפלואידיות של העובר, בלי ביופסיה פולשנית.
+  - ציטוט: „AiVF's EMA platform can automatically and reliably determine an embryo's ploidy status“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 27 · confirmed
+- **c22** ד״ר מרקוס מסגר אמר שתוצאות הבדיקה הגנטית לוקחות כמה ימים ומכריחות מטופלות להקפיא את כל העוברים ולעכב את הטיפול.
+  - ציטוט: „take several days to produce because of the genetic analysis, which forces patients to freeze all their embryos and delay their infertility treatment“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 30 · confirmed
+- **c17** המחקר הוצג בשבוע של 28 ביוני 2021 בכנס השנתי של האגודה האירופית לרבייה אנושית ואמבריולוגיה.
+  - ציטוט: „presented this week at the annual European Society of Human Reproduction and Embryology conference“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 24 · confirmed
+- **c23** פרופ' דניאל זיידמן, שהשתתף במחקר, אמר שהשיטה מבוססת הבינה המלאכותית תחולל מהפכה מוחלטת באופן ביצוע הפריה חוץ-גופית בעולם.
+  - ציטוט: „the AI-based method presented here for the first time will totally revolutionize the way IVF is performed worldwide by offering an objective and accurate way to improve live birth rates.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 30 · confirmed
+- **c3** דניאלה גלבוע, מנכ״לית ושותפה-מייסדת של AiVF, אמרה באפריל 2021 שכ-30% מכלל טיפולי ההפריה החוץ-גופית מתבצעים באירופה ושהמרפאות מתקשות לעמוד בביקוש.
+  - ציטוט: „Some 30% of all IVF treatments take place in Europe, and clinics have difficulty meeting the demand for treatment“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 14 · confirmed
+- **c6** לפי גלבוע, שוק ההפריה החוץ-גופית באירופה הוא הגדול בעולם, עם יותר ממיליון טיפולים בשנה ב-1,200 מרפאות ושוק המוערך ב-4.5 מיליארד דולר.
+  - ציטוט: „which is the largest in the world with more than one million treatments performed annually in 1,200 clinics, and a market estimated at $4.5 billion“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 14 · confirmed
+- **c5** באפריל 2021 התנהלו בארצות הברית ניסויים קליניים בתקווה לקבל אישור FDA.
+  - ציטוט: „Clinical trials are currently underway in the US in hopes of earning FDA approval.“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 14 · confirmed
+- **c15** ביוני 2022, לאחר שלוש שנות מחקר ופיתוח, הפלטפורמה פעלה באירופה ובאסיה, לפי גלובס.
+  - ציטוט: „After three years of extensive research and development, the platform is now operational across Europe and Asia.“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 45 · confirmed
+- **c64** מעריב דיווח שחברת AiVF הישראלית חתמה על הסכם שיתוף פעולה עם Genea Biomedx, ספקית גלובלית של מכשירים רפואיים למעבדות הפריה חוץ-גופית.
+  - ציטוט: „חתמה על הסכם לשיתוף פעולה עם חברת Genea Biomedx, ספקית גלובלית של מכשירים רפואיים למעבדות הפריה חוץ גופית (IVF)“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 4 · confirmed
+- **c54** גלבוע אמרה שיש דיווחים על עלייה של 30% בשיעורי ההצלחה של הפריה חוץ-גופית במרפאות.
+  - ציטוט: „We have reports that clinics have seen a 30% increase in IVF success rates“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 56 · confirmed
+- **c78** לפי אתר החברה, ד״ר דיוויד וולש ממרפאת First IVF באירלנד אמר שהטכנולוגיה הגדילה את שיעורי ההריון להעברה קפואה בעד 30%.
+  - ציטוט: „AIVF AI technology has increased our pregnancy rates per frozen transfer by up to 30%, increasing the probability of success for patients.“
+  - [אתר AIVF (החברה)](https://www.aivf.co/) · שורה 50 · confirmed
+- **c77** לפי אתר החברה, ד״ר לואיס בטיסטה ממרפאת Perfetto בברזיל דיווח על קשר בין ציון AIVF של 8.6 ומעלה לבין שיעור השרשה של 65% בעוברים.
+  - ציטוט: „Our experience has demonstrated a correlation between AIVF scores of 8.6 or higher and a remarkable 65% embryo implantation rate“
+  - [אתר AIVF (החברה)](https://www.aivf.co/) · שורה 47 · confirmed
+- **c60** גלבוע הזהירה מפני כפל פשוט של פי שלושה בשיעור ההצלחה המסורתי, כי הריון תלוי בגיל ובגורמים נוספים.
+  - ציטוט: „simple multiplication is not the way to compare the two methods“
+  - [IEEE Spectrum](https://spectrum.ieee.org/how-ai-is-transforming-assisted-reproductive-technology) · שורה 145 · confirmed
+- **c42** אריאלי אמר שאישה שיודעת שתזדקק לשני מחזורי טיפול ולא לארבעה-חמישה יכולה לתכנן הריון טוב יותר.
+  - ציטוט: „If a woman knows that instead of four to five cycles of IVF she will need only two, then we have increased the ability to plan a pregnancy“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 90 · confirmed
+- **c10** ב-22 ביוני 2022 הודיעה AiVF הישראלית על השלמת סבב A בסך 25 מיליון דולר בהובלת Insight Partners.
+  - ציטוט: „it has completed a $25 million Series A financing round led by Insight Partners“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 41 · confirmed
+- **c12** לפי גלובס, החברה תשתמש בכסף שגייסה כדי להרחיב את כוח האדם ולפתח פתרונות דיגיטליים נוספים לטיפולי פוריות.
+  - ציטוט: „expand its work force, and develop additional digital fertility care solutions“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 42 · confirmed
+- **c13** ג'ף הורינג, המנהל השותף ב-Insight Partners, אמר שהחלום להביא ילד לעולם נעשה בר-השגה יותר עבור רבים.
+  - ציטוט: „The dream of having a child has become more achievable for many“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 43 · confirmed
+- **c7** יחד עם אישור ה-CE מינתה החברה את פרופ' דן אריאלי, מומחה לכלכלה התנהגותית, לתפקיד הקצין ההתנהגותי הראשי שלה.
+  - ציטוט: „also appointed an expert in the field of behavioral economics, Prof. Dan Ariely, as its new chief behavioral officer“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 15 · confirmed
+- **c41** דן אריאלי הוא הקצין ההתנהגותי הראשי של החברה, תפקיד שעוסק בהשפעת התהליך החדש על האנושות ובעיקר על נשים.
+  - ציטוט: „Ariely is the chief behavioral officer at the company“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 84 · confirmed
+- **c63** גלבוע אמרה שבעזרת אמבריולוג דיגיטלי אפשר יהיה להקים מרפאות בקלות רבה יותר ושיותר אנשים ייהנו מהפריה חוץ-גופית.
+  - ציטוט: „Once you have a digital embryologist, then you could set up clinics much easier“
+  - [IEEE Spectrum](https://spectrum.ieee.org/how-ai-is-transforming-assisted-reproductive-technology) · שורה 164 · confirmed
+- **c75** במעריב דווח שבזמן מלחמה AIVF הקימה פורום מומחים לנשים המנסות להרות ולמטופלות הפריה חוץ-גופית בישראל, בימים של חוסר ודאות, בלבול וחרדה.
+  - ציטוט: „נרתמת למען קהילת מטופלות ה-IVF בישראל בימים אלו של חוסר וודאות, בלבול וחרדה“
+  - [מעריב, פורום טיפולי פוריות בזמן מלחמה](https://www.maariv.co.il/business/tech/article-1048630) · שורה 4 · confirmed
+- **c76** הפורום התכנס און ליין בימי שני בשעה 21:00 ללא עלות וללא צורך בהרשמה מראש.
+  - ציטוט: „המפגש הינו ללא עלות כמובן ולא נדרשת הרשמה מראש“
+  - [מעריב, פורום טיפולי פוריות בזמן מלחמה](https://www.maariv.co.il/business/tech/article-1048630) · שורה 7 · confirmed
+- **c43** Ynetnews העלה שאלה אתית: האם מעורבות בינה מלאכותית בקבלת ההחלטות תוביל לדור ילדים שונה מאלה שנולדו באופן טבעי.
+  - ציטוט: „Will the involvement of AI in the decision-making process of bringing children into the world lead to a generation of children who are different from those who were born naturally?“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 108 · confirmed
+- **c46** זיידמן הודה שקשה לגוון את התמהיל האתני במאגר, מפני שהטכנולוגיה יקרה ומוטה לטובת עשירים.
+  - ציטוט: „We are trying to diversify the ethnic mix, and this is not easy, since this is a very expensive technology and is skewed towards the wealthy“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 112 · confirmed
+- **c45** לפי Ynetnews, החברה מתכננת להרחיב את מאגר הנתונים כך שיכלול נתונים מאימהות ועוברים מאסיה, כולל הודו.
+  - ציטוט: „the company plans to expand its database to include data from mothers and embryos from Asia, including India.“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 111 · confirmed
+- **c57** ד״ר שהין גדיר, מומחה פוריות בקליפורניה, ציין כסיכון אפשרי של בינה מלאכותית בהפריה חוץ-גופית טעויות בדירוג עוברים שעלולות להשפיע על התוצאות.
+  - ציטוט: „Some of the risks and limitations of artificial intelligence in an IVF setting and laboratory include errors in grading of embryos that could potentially affect outcomes“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 48 · confirmed
+- **c58** גדיר אמר שמכיוון שאמבריולוגים מעטים וקשים להכשרה, טכנולוגיה כזו תתקבל בברכה.
+  - ציטוט: „Since embryologists are very limited and hard to train, this technology would be very welcomed.“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 38 · confirmed
+- **c25** ביוני 2021 החברה עדיין הייתה בתהליך קבלת אישור FDA.
+  - ציטוט: „The company is still in the process of receiving FDA approval.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html) · שורה 31 · confirmed
+- **c14** לפי גלובס, מחקר קליני במרפאות באירופה ובארצות הברית מצא שפלטפורמת EMA מהירה פי 50 מאמבריולוג במרפאה ומדויקת ב-48% יותר ממנו.
+  - ציטוט: „Clinical research in IVF clinics in Europe and the US found that the EMA platform performs 50 times faster and is 48% more accurate than an embryologist in the clinic.“
+  - [Globes, גיוס 25 מיליון דולר בהובלת Insight Partners](https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929) · שורה 45 · confirmed
+- **c65** לפי מעריב, על פי נתונים ממרפאות המשתמשות בפתרונות AiVF, שיעור ההריונות גדל ב-48% והזמן שהרופאים מקדישים למטופלות גדל ב-40%.
+  - ציטוט: „על פי נתונים שהתקבלו ממרפאות IVF שמשתמשות בפתרונותיה שיעור ההריונות גדל ב-48% והזמן שהרופאים מקדישים למטופלות גדל ב-40%“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 6 · confirmed
+- **c72** לפי ביזפורטל, בזמן הסבב החברה גייסה סכום כולל של 31 מיליון דולר.
+  - ציטוט: „עד כה, החברה גייסה סכום כולל של 31 מיליון דולר“
+  - [ביזפורטל, דניאלה גלבוע ו-AiVF](https://www.bizportal.co.il/BizTech/news/article/805880) · שורה 5 · confirmed
+- **c68** לפי מעריב, החברה גייסה מאז הקמתה 34 מיליון דולר מקרן אינסייט, אדם נוימן, פרופ' דן אריאלי ורופאים מובילים בתחום הפריון.
+  - ציטוט: „החברה גייסה מהקמתה 34 מיליון דולר מקרן אינסייט, אדם נוימן, פרופ' דן אריאלי, ושורת רופאים מובילים בתחום הפריון“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 10 · confirmed
+- **c34** לפי Ynetnews, בזמן הכתבה העסיקה AiVF 11 אנשים במשרדיה בתל אביב.
+  - ציטוט: „AiVF currently employs 11 people at its offices in Tel Aviv“
+  - [Ynetnews, Can AI help end the misery of infertility?](https://www.ynetnews.com/business/article/rkZ00GLMF00) · שורה 67 · confirmed
+- **c74** לפי ביזפורטל, בזמן הסבב הפלטפורמה עברה את האישורים הרגולטוריים הנדרשים באירופה, והחברה העסיקה כ-30 עובדים בישראל ובאירופה.
+  - ציטוט: „עברה את האישורים הרגולטוריים הנדרשים באירופה. החברה מעסיקה כיום כ-30 עובדים במשרדים בישראל ובאירופה“
+  - [ביזפורטל, דניאלה גלבוע ו-AiVF](https://www.bizportal.co.il/BizTech/news/article/805880) · שורה 7 · confirmed
+- **c69** לפי מעריב, בזמן הכתבה AiVF העסיקה 45 עובדים בישראל, בארצות הברית ובאירופה.
+  - ציטוט: „AiVF מעסיקה כיום 45 עובדים בישראל, ארה"ב ואירופה ומגייסת עובדים נוספים.“
+  - [מעריב, הסכם עם Genea Biomedx](https://www.maariv.co.il/business/tech/Article-1009756) · שורה 10 · confirmed
+- **c8** לפי ג'רוזלם פוסט, טיפולי הפריה חוץ-גופית בארצות הברית עלו באופן מסורתי כ-20,000 דולר, בכחמישה סבבי טיפול.
+  - ציטוט: „in the US traditionally cost around $20,000, with around five rounds of treatment.“
+  - [Jerusalem Post, על אישור CE](https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702) · שורה 17 · confirmed
+- **c51** לפי פוקס ניוז ו-American Society of Reproductive Medicine, מחיר סבב הפריה חוץ-גופית בארצות הברית הוא בממוצע יותר מ-12,000 דולר.
+  - ציטוט: „averaging more than $12,000 per session, according to the American Society of Reproductive Medicine“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · שורה 5 · confirmed
+- **c-aud-20261127-1** אירופה, דרום-מזרח אסיה, דרום אמריקה (2023)
+  - ציטוט: „technology is right now in use in Europe, Southeast Asia and South America“
+  - [Fox News, ראיון עם ד"ר זיידמן](https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Fox News, ראיון עם ד"ר זיידמן · press · https://www.foxnews.com/health/ai-babies-technology-helping-fertility-docs-choose-best-embryos-ivf
+- **src2** Ynetnews, Can AI help end the misery of infertility? · press · https://www.ynetnews.com/business/article/rkZ00GLMF00
+- **src3** Globes, גיוס 25 מיליון דולר בהובלת Insight Partners · press · https://en.globes.co.il/en/article-israeli-ai-based-ivf-software-co-aivf-raises-25m-1001415929
+- **src4** Jerusalem Post, על אישור CE · press · https://www.jpost.com/health-science/israeli-ivf-treatment-developer-earns-ce-approval-for-ai-based-solution-666702
+- **src5** Calcalist CTech, 2021 · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3911202,00.html
+- **src6** אתר AIVF (החברה) · organisation · https://www.aivf.co/
+- **src7** מעריב, הסכם עם Genea Biomedx · press · https://www.maariv.co.il/business/tech/Article-1009756
+- **src8** IEEE Spectrum · press · https://spectrum.ieee.org/how-ai-is-transforming-assisted-reproductive-technology
+- **src9** ביזפורטל, דניאלה גלבוע ו-AiVF · press · https://www.bizportal.co.il/BizTech/news/article/805880
+- **src10** Startups Magazine · press · https://startupsmagazine.co.uk/article-israeli-startup-proves-ai-and-computer-vision-remove-need-cell-biopsy-testing-embryos
+- **src11** מעריב, פורום טיפולי פוריות בזמן מלחמה · press · https://www.maariv.co.il/business/tech/article-1048630
+
+## תמונות (22)
+
+- **m6** תרשים של שלבי הפריה חוץ-גופית: איסוף ביציות וזרע, ערבוב בצלחת פטרי והחזרה לרחם
+  - מקור: https://commons.wikimedia.org/wiki/File:2902_IVF-02.jpg · Wikimedia Commons · קרדיט: OpenStax College · רישיון: CC BY 3.0
+- **m7** המחשה גרפית של הפריה חוץ-גופית: ביצית, צלחת פטרי והחזרה לרחם
+  - מקור: https://commons.wikimedia.org/wiki/File:Blausen_0060_AssistedReproductiveTechnology.png · Wikimedia Commons · קרדיט: BruceBlaus. When using this image in external sources it can be cited as: Blausen.com staff (2014). "Medical gallery of · רישיון: CC BY 3.0
+- **m8** שקופית הדגמה של דרגות איכות של עוברים בשלב ארבעה תאים, 1993
+  - מקור: https://commons.wikimedia.org/wiki/File:Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg · Wikimedia Commons · קרדיט: K. Hardy · רישיון: CC BY 4.0
+- **m9** עובדת מעבדה בבגדי ניתוח מול מיקרוסקופ וצלחות פטרי במעבדת הפריה חוץ-גופית
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Indira_Ganeshan_during_IVF_Procedure.jpg · Wikimedia Commons · קרדיט: Fertilityexpertdelhi · רישיון: CC BY-SA 4.0
+- **m10** רופאה מחזיקה שני תינוקות שזה עתה נולדו, בתמונה ממרפאת פוריות
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Indira_Ganeshan_IVF_Expert.jpg · Wikimedia Commons · קרדיט: Fertilityexpertdelhi · רישיון: CC BY-SA 4.0
+- **m13** ציוד להעברת עוברים ולהפריה חוץ-גופית לבעלי חיים בתערוכה
+  - מקור: https://commons.wikimedia.org/wiki/File:ET_%26_IVF_equipments.jpg · Wikimedia Commons · קרדיט: Vis M · רישיון: CC BY-SA 4.0
+- **m14** עובר אנושי בשלב ארבעה תאים במיקרוסקופ
+  - מקור: https://commons.wikimedia.org/wiki/File:Human_Embryo.png · Wikimedia Commons · קרדיט: Dr Elena Kontogianni · רישיון: CC0
+- **m15** הזרקת זרע לתוך ביצית אנושית במיקרוסקופ
+  - מקור: https://commons.wikimedia.org/wiki/File:ICSI_intracytoplasmic_sperm_injection.png · Wikimedia Commons · קרדיט: Dr Elena Kontogianni · רישיון: CC0
+- **m16** ביצית מוחזקת בפיפטה בזמן הזרקת זרע, בתצלום מיקרוסקופ בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Icsi.JPG · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m17** אינפוגרפיקה של שלבי טיפול ההפריה החוץ-גופית, מגירוי שחלתי ועד בדיקת היריון
+  - מקור: https://commons.wikimedia.org/wiki/File:In_Vitro_Fertilization_%28IVF%29_-_English.png · Wikimedia Commons · קרדיט: https://zealthy.in/en · רישיון: CC BY-SA 4.0
+- **m18** הזרקת זרע לתוך ביצית (ICSI) בתצלום מיקרוסקופ
+  - מקור: https://commons.wikimedia.org/wiki/File:In_vitro_fertilization.jpg · Wikimedia Commons · קרדיט: Dovidena · רישיון: CC BY-SA 4.0
+- **m19** אמבריולוגית יושבת ליד מיקרוסקופ במעבדת הפריה חוץ-גופית
+  - מקור: https://commons.wikimedia.org/wiki/File:IVF_Lab_Photo_DrVandanaBansal.jpg · Wikimedia Commons · קרדיט: Salmanansarrii · רישיון: CC BY-SA 4.0
+- **m21** המחשה גרפית של מחזור הפריה חוץ-גופית, מאיסוף הביציות ועד החזרת העובר לרחם
+  - מקור: https://commons.wikimedia.org/wiki/File:IVF.jpg · Wikimedia Commons · קרדיט: http://www.scientificanimations.com · רישיון: CC BY-SA 4.0
+- **m22** שולחן דיונים בבית הלבן בפגישה על נגישות לטיפולי הפריה חוץ-גופית, 29 בפברואר 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Jennifer_Klein%2C_Assistant_to_the_President_and_Director_of_the_Gender_Policy_Council%2C_moderates_a_Roundtable_Discussion_on_Access_to_IVF_%28In_vitro_fertilisation%29_Services_at_the_White_House_on_February_29%2C_2024.jpg · Wikimedia Commons · קרדיט: The White House · רישיון: Public domain
+- **m24** ביצית אנושית עם קליפת הזונה פלוסידה, בתצלום מיקרוסקופ
+  - מקור: https://commons.wikimedia.org/wiki/File:Oocyte_with_Zona_pellucida_%2827771482282%29.jpg · Wikimedia Commons · קרדיט: ZEISS Microscopy from Germany · רישיון: CC BY-SA 2.0
+- **m25** תרשים של אבחון גנטי טרום השרשה: תרבית עוברים, ביופסיה, בדיקת תאים והחזרת העובר
+  - מקור: https://commons.wikimedia.org/wiki/File:PGD_process.png · Wikimedia Commons · קרדיט: Bananapancake212 · רישיון: CC BY-SA 4.0
+- **m26** מעבדת הפריה חוץ-גופית עם תא עבודה נקי ומיקרוסקופים
+  - מקור: https://commons.wikimedia.org/wiki/File:Wings_Ivf_Lab_equipment_H.jpg · Wikimedia Commons · קרדיט: Dr.jayesh amin · רישיון: CC BY-SA 3.0
+- **m27** מיקרוסקופ סטריאו עם מצלמה בתוך תא עבודה במעבדת הפריה חוץ-גופית
+  - מקור: https://commons.wikimedia.org/wiki/File:Wings_Ivf_lab_instruments.jpg · Wikimedia Commons · קרדיט: Dr.jayesh amin · רישיון: CC BY-SA 3.0
+- **m28** רופאה מחזיקה שני תינוקות בחדר במרפאה
+  - מקור: https://commons.wikimedia.org/wiki/File:Z7713463095636_bb15d056dfcea65c4847c3f6ec25d19b.jpg · Wikimedia Commons · קרדיט: Katyvu28 · רישיון: CC0
+- **m29** רופא ורופאה במסכות מחזיקים יילוד, תצלום שחור-לבן מרוסיה של שנות ה-80 על הילדה הראשונה שנולדה בברית המועצות בהפריה חוץ-גופית, מוסקבה, 1986
+  - מקור: https://commons.wikimedia.org/wiki/File:Lukin_Kalinina01.jpg · Wikimedia Commons · קרדיט: AlexanderJustus92 · רישיון: CC BY-SA 4.0
+- **m30** בניין אחוזה מלבנים אדומות בבורן הול שבקיימברידג'שייר
+  - מקור: https://commons.wikimedia.org/wiki/File:Bourn_Hall%2C_Cambridgeshire.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY-SA 2.0
+- **m31** עובר בן יומיים בן ארבעה תאים שווי גודל, במיקרוסקופ
+  - מקור: https://commons.wikimedia.org/wiki/File:4cell_embryo.tif · Wikimedia Commons · קרדיט: Nina Sesina · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m1** דניאלה גלבוע, מייסדת-שותפה ומנכ"לית AIVF, מדברת עם CTech של כלכליסט בכנס AISrael 2024 על השפעת הבינה המלאכותית על הפריה חוץ-גופית. · https://www.youtube.com/watch?v=0iIGDrgjZaw · CTech by Calcalist
+- **m2** כתבה על AIVF, סטארט-אפ ישראלי המשתמש בבינה מלאכותית ובלמידה עמוקה כדי לשדרג טיפולי הפריה חוץ-גופית. · https://www.youtube.com/watch?v=CTHSxqIO3fc · StartupHub AI
+- **m3** ראיון בעברית בפודקאסט "הפרלמנט של נמרוד" עם דניאלה גלבוע, מנכ"לית ומייסדת-שותפה של AiVF, על המהפכה בטכנולוגיית ההפריה החוץ-גופית. · https://www.youtube.com/watch?v=wG-EYT26SrU · נמרוד הבדלה
+- **m4** ראיון עם דניאלה גלבוע, מייסדת AIVF, על השימוש בבינה מלאכותית לשיפור תהליך ההפריה החוץ-גופית. · https://www.youtube.com/watch?v=04KMJJWVsGg · Advocate Channel
+- **m5** סרט של החברה על עצמה: הצגת EMA, מערכת הפעלה מבוססת בינה מלאכותית למרפאות ולמעבדות הפריה חוץ-גופית. · https://www.youtube.com/watch?v=RHaDkR0l-wU · AIVF Ltd
+
+## מחלוקות (4)
+
+- מה פירוש הנתון 48%?
+  - לפי גלובס, מחקר קליני מצא ש-EMA מדויקת ב-48% יותר מאמבריולוג, ומהירה ממנו פי 50 ‹c14›
+  - לפי מעריב, במרפאות שמשתמשות בפתרונות החברה שיעור ההריונות גדל ב-48% ‹c65›
+- כמה כסף גייסה החברה בסך הכול?
+  - לפי ביזפורטל, בזמן סבב A גייסה החברה 31 מיליון דולר בסך הכול ‹c72›
+  - לפי מעריב, מאז הקמתה גייסה החברה 34 מיליון דולר ‹c68›
+- כמה אנשים עובדים בחברה?
+  - לפי Ynetnews, 11 אנשים במשרדים בתל אביב ‹c34›
+  - לפי ביזפורטל, כ-30 עובדים בישראל ובאירופה ‹c74›
+  - לפי מעריב, 45 עובדים בישראל, בארצות הברית ובאירופה ‹c69›
+- כמה עולה הפריה חוץ-גופית בארצות הברית?
+  - לפי ג'רוזלם פוסט, טיפולי הפריה חוץ-גופית בארצות הברית עלו באופן מסורתי כ-20,000 דולר, בכחמישה סבבי טיפול. ‹c8›
+  - לפי פוקס ניוז ו-American Society of Reproductive Medicine, בממוצע יותר מ-12,000 דולר לסבב ‹c51›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://al-monitor.com/originals/2022/07/israeli-tech-companies-take-fertility-treatments-
+- מחלוקת שנרשמה במחקר: הנתונים על דיוק גבוה ב-38%–48%, על מהירות פי 50 ועל 1.6 טיפולים עד הריון הם נתוני החברה, ואף מקור עצמאי לא אימת אותם.
+- מחלוקת שנרשמה במחקר: מחקר ESHRE היה רטרוספקטיבי, ולא ברור אם הוא פורסם בכתב עת עם ביקורת עמיתים.
+- מחלוקת שנרשמה במחקר: לא אומת אישור FDA, ולכן המצב בארה"ב אינו ברור.
+- מחלוקת שנרשמה במחקר: נתוני Dealroom מצביעים על ירידה בכוח האדם בשנה האחרונה, ולא ברור מהו מצב החברה כיום.

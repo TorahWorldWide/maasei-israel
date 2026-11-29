@@ -1,0 +1,333 @@
+# דף מידע: רות גרובר ליוותה כאלף פליטים מאיטליה למקלט בארצות הברית, והם נשארו בה
+
+`ruth-gruber-refugees-fort-ontario` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c3** לפי ה-Forward, רות גרובר הייתה עיתונאית וצלמת יהודייה אמריקנית שמתה ב-17 בנובמבר 2016 בגיל 105.
+  - ציטוט: „The American Jewish journalist and photographer Ruth Gruber, who died on Thursday, November 17 at age 105“
+  - [Forward, Remembering Ruth Gruber, 2016](https://forward.com/culture/354875/remembering-ruth-gruber-photographer-journalist-and-symbol-of-courage/) · שורה 3 · confirmed
+- **c72** לפי אנציקלופדיית JWA, גרובר נולדה ב-30 בספטמבר 1911 בברוקלין להוריה, מהגרים יהודים מרוסיה.
+  - ציטוט: „Gruber was born on September 30, 1911, in Brooklyn, the fourth of five children of David and Gussie (Rockower) Gruber, Russian Jewish immigrants“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 8 · confirmed
+- **c1** לפי JWA, שר הפנים הרולד איקס בחר בסופרת ובעיתונאית היהודייה-אמריקנית רות גרובר לצאת למשימה חשאית ללוות את הפליטים לארצות הברית.
+  - ציטוט: „Secretary of the Interior Harold Ickes chose the Jewish-American writer and journalist, Ruth Gruber, to go on a secret mission to escort the refugees to the United States“
+  - [Jewish Women's Archive, This Week in History, 3.8.1944](https://jwa.org/thisweek/aug/03/1944/ruth-gruber) · שורה 3 · confirmed
+- **c2** המסע הסתיים בהגעת הפליטים לנמל ניו יורק ב-3 באוגוסט 1944 ובמקלט שניתן להם בבסיס צבא ישן באוסוגו, ניו יורק.
+  - ציטוט: „the refugees' arrival in New York harbor on August 3, 1944 and their being given sanctuary on an old army base in Oswego, New York“
+  - [Jewish Women's Archive, This Week in History, 3.8.1944](https://jwa.org/thisweek/aug/03/1944/ruth-gruber) · שורה 3 · confirmed
+- **c67** לפי NPS, פורט אונטריו שימש בשנים 1944–1946 כמקלט היחיד בארצות הברית לפליטים יהודים שברחו מהשואה.
+  - ציטוט: „From 1944 to 1946, it served as the only shelter in the United States for Jewish refugees fleeing the Holocaust.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 5 · confirmed
+- **c56** לפי JTA, רק הוראה מיוחדת של הנשיא טרומן מנעה את גירושם של הפליטים בדצמבר 1945.
+  - ציטוט: „Only a special directive by President Truman prevented their deportation in December, 1945.“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 5 · confirmed
+- **c57** לפי NPS, הפליטים התיישבו ברחבי המדינה והפכו לרופאים, מוזיקאים, מעצבי שיער, מטפלים ובמאים.
+  - ציטוט: „They settled across the country, getting married, having families, and becoming doctors, musicians, hairdressers, therapists, and filmmakers.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 12 · confirmed
+- **c11** לפי ה-USHMM, ב-12 ביוני 1944 הכריז רוזוולט רשמית על תוכניתו ליצור "נמל חופשי" לפליטים בפורט אונטריו באוסוגו.
+  - ציטוט: „On June 12, 1944, President Franklin D. Roosevelt formally announced his plan to create a free port for refugees at Fort Ontario in Oswego, New York.“
+  - [USHMM, FDR Shelters Refugees in Oswego, NY](https://newspapers.ushmm.org/events/fdr-shelters-refugees-in-oswego-ny) · שורה 5 · confirmed
+- **c12** גרובר סיפרה שבינואר 1944 החליט רוזוולט לפתוח את שערי ארצות הברית ולקבל 1,000 פליטי מלחמה.
+  - ציטוט: „In January 1944, Roosevelt decided we should open our doors and take in 1,000 war refugees.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 10 · confirmed
+- **c14** לפי טיימס אוף ישראל, בגלל מכסות ההגירה המחמירות של הקונגרס השתמש רוזוולט בסמכותו המבצעת כדי להזמין 1,000 פליטים כ"אורחיו".
+  - ציטוט: „because of the strict quota system enforced by the US Congress, president Franklin D. Roosevelt used his executive authority to invite 1,000 refugees to be his “guests”“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 4 · confirmed
+- **c37** לפי JTA, גרובר הפכה לסמל של תקווה וישועה בעיני הפליטים, והם כינו אותה "אימא רות".
+  - ציטוט: „she became their symbol of hope and salvation in America“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 7 · confirmed
+- **c64** לפי אנציקלופדיית JWA, ספריית המוזיאון באוסוגו נקראת על שם גרובר.
+  - ציטוט: „In her honor the museum library is called The Dr. Ruth Gruber Library and Resource Center.“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 16 · confirmed
+- **c19** לפי טיימס אוף ישראל, מתוך יותר מ-3,000 מועמדים עלו 982 פליטים על האונייה הנרי גיבונס ויצאו מנאפולי ביולי 1944.
+  - ציטוט: „Culled from over 3,000 applicants, 982 refugees boarded the transport ship Henry Gibbons and sailed from Naples in July 1944.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 5 · confirmed
+- **c5** חוק ג'ונסון-ריד משנת 1924 הנהיג הגבלות חדות על הגירה.
+  - ציטוט: „The Johnson-Reed Act of 1924 had implemented sharp restrictions on immigration.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 7 · confirmed
+- **c4** לפי שירות הפארקים הלאומיים, עד 1944 ממשלת ארצות הברית לא עשתה מאמץ מתואם לעזור ליהודים להימלט מרצח העם הנאצי.
+  - ציטוט: „Until 1944, the United States government made no concerted effort to help Jews escape Nazi genocide.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 7 · confirmed
+- **c6** לפי NPS, בשנים הראשונות של המלחמה פקידי מחלקת המדינה בהנהגת סגן המזכיר ברקינרידג' לונג הערימו בכוונה קשיים על מאמצי סיוע לפליטים יהודים.
+  - ציטוט: „during the first few years of the war, State Department officials under Assistant Secretary Breckinridge Long purposely obstructed efforts to assist Jewish refugees.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 7 · confirmed
+- **c9** לפי Aish, פליטים מיוגוסלביה זרמו לאיטליה בקצב של 1,800 בשבוע והפריעו לצבא האמריקני.
+  - ציטוט: „Yugoslavian refugees were streaming into Italy at the rate of 1,800 a week, getting in the way of a tired American military“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 22 · confirmed
+- **c8** לפי NPS, בתחילת 1944 עובדי משרד האוצר שכנעו את הנשיא רוזוולט לנסות לעזור.
+  - ציטוט: „Finally, in early 1944, employees at the Treasury Department persuaded President Franklin D. Roosevelt to try to help.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 7 · confirmed
+- **c10** לפי Aish, שישה ימים אחרי ביקורו של מורגנטאו בבית הלבן יצר רוזוולט את מועצת הפליטים למלחמה, ואחרי חודשים אחדים נקבע רשמית המקלט בניו יורק.
+  - ציטוט: „Six days later, Roosevelt created the War Refugee Board, and several months later, the decision to create an emergency refugee shelter in New York became official.“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 29 · confirmed
+- **c73** לפי אתר Consider the Source, מחנה הפליטים הוקם בידי מועצת הפליטים למלחמה, ואילו רשות ההעברה למלחמה ניהלה את חיי היום-יום.
+  - ציטוט: „The War Relocation Authority (WRA), which had experience running Japanese Relocation Centers, managed daily camp life.“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 28 · confirmed
+- **c68** לפי אנציקלופדיית JWA, ה-New York Times דיווח שבגיל 20 הייתה גרובר בעלת הדוקטורט הצעירה בעולם.
+  - ציטוט: „The New York Times reported that, at age twenty, she was the youngest PhD in the world.“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 9 · confirmed
+- **c69** לפי טיימס אוף ישראל, ה-New York Times דיווח ב-1932 שגרובר היא בעלת הדוקטורט הגרמני הצעירה ביותר, ולא בעולם.
+  - ציטוט: „She not only was graduated with honors but at 20 years of age she is now the youngest German Doctor of Philosophy.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 26 · confirmed
+- **c16** לפי אנציקלופדיית JWA, איקס בחר בגרובר לטוס לאירופה במשימה חשאית ללוות את הפליטים לאמריקה.
+  - ציטוט: „Gruber was selected by Ickes to fly to Europe on a secret mission to escort the refugees to America.“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 14 · confirmed
+- **c17** איקס אמר לגרובר שיעניקו לה דרגת "גנרל מדומה", כדי שבמקרה של שבי הנאצים יחויבו לתת לה מזון ומחסה.
+  - ציטוט: „You’re going to be given the rank of simulated general“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 14 · confirmed
+- **c18** גרובר סיפרה לאיקס שמישהו צריך להיות עם הפליטים במסעם ולתפוס את ידם.
+  - ציטוט: „Somebody has to be with them on their journey. Somebody has to take their hand.“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 31 · confirmed
+- **c25** גרובר סיפרה שעדיפות ניתנה למי שברחו ממחנות ריכוז ומחנות עבודה נאציים.
+  - ציטוט: „priority was given to people who had escaped from Nazi concentration camps and slave labor camps“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 6 · confirmed
+- **c28** לפי טיימס אוף ישראל, הפליטים נאלצו לחתום על מסמך שלפיו יחזרו לאירופה בתום המלחמה ולא ניתן להם מעמד חוקי.
+  - ציטוט: „All refugees were forced to sign a document stating they would return to Europe after the war ended and weren’t provided with legal status for their stay in the US.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 7 · confirmed
+- **c30** לפי Aish, שיירה של 16 ספינות חיל ומטען ו-13 ספינות מלחמה יצאה מנאפולי ב-20 ביולי 1944.
+  - ציטוט: „On July 20, 1944, a US naval convoy of 16 troop and cargo ships escorted by 13 warships set sail from Naples“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 58 · confirmed
+- **c31** לפי טיימס אוף ישראל, בהפלגה בים התיכון חלפו מעל האונייה 30 מטוסים נאציים.
+  - ציטוט: „The ship was sailing in the Mediterranean when 30 Nazi planes flew over.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 12 · confirmed
+- **c32** לפי Aish, קברניט הנרי גיבונס שחרר עשן שחור לצורך הסוואה והאונייה לא הותקפה.
+  - ציטוט: „The captain of the Henry Gibbins released black smoke to act as a camouflage, and thankfully, the ship was not attacked.“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 62 · confirmed
+- **c36** בדרכם מנאפולי תיעדה גרובר את סיפורי הפליטים על האופן שבו שרדו.
+  - ציטוט: „Escorting the refugees by ship from Naples, Italy, Gruber recorded their stories of how they had survived.“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · שורה 15 · confirmed
+- **c38** לפי JTA, גרובר ארגנה שיעורי אנגלית וטיפלה בחולי ים, והיא דוברת גרמנית ויידיש.
+  - ציטוט: „Fluent in German and Yiddish, she organized English lessons, cared for the seasick and taught at least one refugee her first English song“
+  - [JTA, obituary of Ruth Gruber, 2016](https://www.jta.org/?p=1283353) · שורה 7 · confirmed
+- **c35** בספרה סיפרה גרובר על רב שערך תפילה כשהאונייה חלפה על פני פסל החירות.
+  - ציטוט: „Gruber recalls a rabbi conducting a service as the boat passed the Statue of Liberty“
+  - [Jewish Women's Archive, This Week in History, 3.8.1944](https://jwa.org/thisweek/aug/03/1944/ruth-gruber) · שורה 4 · confirmed
+- **c39** לפי אתר Consider the Source, עם ההגעה לפורט אונטריו ניצבו הפליטים מול גדר תיל בגובה שישה רגל.
+  - ציטוט: „guests were faced with a six-foot barbed wire fence“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 26 · confirmed
+- **c43** לפי Aish, תושבי אוסוגו החלו להעביר חלב ואוכל דרך הגדר והפליטים נרגעו.
+  - ציטוט: „when smiling Oswego residents began passing milk and food through the fence, the refugees finally began to calm down“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 82 · confirmed
+- **c42** לפי ה-Forward, דורית שכטר סיפרה שאחרי הסגר בן חודשיים נכנסה לגן ילדים.
+  - ציטוט: „After a two months’ long quarantine, she entered kindergarten“
+  - [Forward, Reuniting Refugees Upstate](https://forward.com/culture/5310/reuniting-refugees-upstate/) · שורה 5 · confirmed
+- **c44** לפי NPS, מבוגרים עבדו במחנה או באוסוגו הסמוכה והילדים נסעו באוטובוסים לבתי ספר ציבוריים מקומיים.
+  - ציטוט: „Adults worked either at the camp or in nearby Oswego, and children rode buses to the local public schools.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 9 · confirmed
+- **c45** לפי אתר Consider the Source, הפליטים לא הורשו בדרך כלל לחפש עבודה מחוץ למחנה.
+  - ציטוט: „refugees were generally not allowed to seek employment outside the camp“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 39 · confirmed
+- **c46** לפי Aish, ילדים נרשמו לבתי ספר ציבוריים אך מבוגרים לא יכלו להשיג עבודה.
+  - ציטוט: „Children were enrolled in public schools, but adults could not obtain jobs.“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 89 · confirmed
+- **c47** הפליט וולטר גרינברג אמר שהרגיש שהונה ושהיה צריך להיות חופשי.
+  - ציטוט: „I felt deceived. I felt that I should have been free.“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 27 · confirmed
+- **c48** הפליט מוריס קמחי אמר, לפי Aish, שהפליטים היו בבועת ביטחון ולא רדפו אותם למוות בכל רגע.
+  - ציטוט: „We were in a bubble of safety; we weren’t being chased to death at every moment“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 96 · confirmed
+- **c49** לפי ה-USHMM, אלינור רוזוולט ביקרה במחנה ב-20 בספטמבר 1944.
+  - ציטוט: „On September 20, 1944, First Lady Eleanor Roosevelt made a well-publicized visit to the camp“
+  - [USHMM, FDR Shelters Refugees in Oswego, NY](https://newspapers.ushmm.org/events/fdr-shelters-refugees-in-oswego-ny) · שורה 7 · confirmed
+- **c53** לפי Aish, באפריל 1945 כתבה גרובר דוח על המחנה וטענה שיש לקבל את תושביו.
+  - ציטוט: „In April 1945, Ruth Gruber compiled a report about the camp, concluding with her firm belief that its“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 106 · confirmed
+- **c54** לפי טיימס אוף ישראל, בדצמבר 1945 הובאו הפליטים לקנדה וקיבלו ויזות לארצות הברית.
+  - ציטוט: „In December 1945, the refugees were taken to Canada and given visas to the US.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 19 · confirmed
+- **c51** לפי טיימס אוף ישראל, החלטת טרומן להעניק לפליטים אזרחות מיוחסת לעבודת מנהל המחנה ד"ר ג'וזף סמארט ולאלינור רוזוולט.
+  - ציטוט: „President Harry S. Truman’s decision to bestow citizenship to the refugees is attributed to the work of camp director Dr. Joseph Smart and Eleanor Roosevelt, who took up the cause.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 18 · confirmed
+- **c58** לפי My Jewish Learning, ד"ר אלכס מרגוליס, שהגיע כנער מיוגוסלביה, סייע בפיתוח ה-CAT וה-MRI.
+  - ציטוט: „One, Dr. Alex Margulies, who came as a teenager from Yugoslavia, helped develop the CAT-scan and the MRI.“
+  - [My Jewish Learning, Ruth Gruber](https://www.myjewishlearning.com/article/ruth-gruber/) · שורה 21 · confirmed
+- **c59** בפגישת האיחוד של 1984 אמר המושל מריו קואומו שהפליטים החזירו כל חוב שהיה להם למדינה.
+  - ציטוט: „Whatever debt the (Oswego) refugees had to this state, they have repaid.“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 14 · confirmed
+- **c71** לפי JTA, במפגש האיחוד ב-1984 חזרו רבים מהנוכחים לכנות את גרובר "אימא רות".
+  - ציטוט: „her title of “Mother Ruth” was repeated by many of those at the reunion“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 7 · confirmed
+- **c66** לפי ה-Forward, הספר Haven עובד בשנת 2011 לסרט טלוויזיה בכיכובה של נטשה ריצ'רדסון.
+  - ציטוט: „was adapted in 2011 as a TV movie starring Natasha Richardson as improbably tall, British version of Gruber.“
+  - [Forward, Remembering Ruth Gruber, 2016](https://forward.com/culture/354875/remembering-ruth-gruber-photographer-journalist-and-symbol-of-courage/) · שורה 7 · confirmed
+- **c70** לפי טיימס אוף ישראל, זו הייתה הפעם היחידה שבה הביאה ארצות הברית פליטים יהודים בהיקף גדול.
+  - ציטוט: „the only time the US brought Jewish refugees en masse“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 3 · confirmed
+- **c62** לפי JWA, סיפור הפליטים הסתיים באושר עבורם אך על חשבון אחרים שחיכו במחנות עקורים באירופה.
+  - ציטוט: „While the story ended happily for these refugees, sadly it came at the expense of others waiting in displaced persons camps in Europe.“
+  - [Jewish Women's Archive, This Week in History, 3.8.1944](https://jwa.org/thisweek/aug/03/1944/ruth-gruber) · שורה 5 · confirmed
+- **c63** לפי Aish, ד"ר שום ממוזיאון Safe Haven אומר שהיסטוריונים רואים במבצע פרק מביך בהיסטוריה האמריקנית.
+  - ציטוט: „says modern historians actually view the rescue operation as an embarrassing chapter in American history“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 123 · confirmed
+- **c60** גרובר אמרה שאלף פליטים מפצים במקצת על האלפים שאפשר היה להציל.
+  - ציטוט: „One thousand helps make up for the thousands we could have saved.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 20 · confirmed
+- **c61** לפי JTA, גרובר נשארה משוכנעת עד סוף חייה שארצות הברית יכלה להציל פליטים רבים יותר.
+  - ציטוט: „Until the end of her life, Gruber remained convinced that the United States could have saved many more refugees.“
+  - [JTA, obituary of Ruth Gruber, 2016](https://www.jta.org/?p=1283353) · שורה 9 · confirmed
+- **c13** לפי Aish, מחנה אוסוגו הוקם בפברואר 1944 בהחלטה פוליטית.
+  - ציטוט: „Created in February 1944 in a landmark political decision, the Oswego refugee camp“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 13 · confirmed
+- **c20** לפי JWA, רוזוולט תכנן לאפשר ל-984 פליטים להישאר בארצות הברית עד תום הלחימה.
+  - ציטוט: „Roosevelt planned to allow the 984 refugees to reside in the United States only until the end of hostilities“
+  - [Jewish Women's Archive, This Week in History, 3.8.1944](https://jwa.org/thisweek/aug/03/1944/ruth-gruber) · שורה 5 · confirmed
+- **c21** לפי JTA, 872 מהפליטים היו יהודים והשאר קתולים, פרוטסטנטים, יוונים אורתודוקסים או ילידי נישואי תערובת.
+  - ציטוט: „872 of the refugees were Jewish, and the rest were Catholic, Protestant, Greek Orthodox, or of mixed marriages“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 3 · confirmed
+- **c22** לפי Aish, רק 874 מתוך 982 הפליטים שנבחרו היו יהודים.
+  - ציטוט: „only 874 of the 982 hand-picked refugees were Jewish“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 44 · confirmed
+- **c24** לפי אתר Consider the Source, 93% מהפליטים היו יהודים, 187 מהם מתחת לגיל 16 ו-116 מעל גיל 60.
+  - ציטוט: „93% were Jewish. 187 were under the age of sixteen; 116 were over the age of 60.“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 20 · confirmed
+- **c29** לפי גרובר, השיירה כללה 29 ספינות, כ-15 מהן ספינות מלחמה.
+  - ציטוט: „We were part of a whole convoy. There were 29 ships, about 15 of them were warships.“
+  - [Times of Israel, The woman who launched 1,000 Jewish refugees](https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/) · שורה 11 · confirmed
+- **c33** לפי אתר Consider the Source, חציית האוקיינוס על הנרי גיבונס ארכה שבועיים.
+  - ציטוט: „The ocean crossing aboard the USS Henry Gibbins, a troop transport ship, took two weeks, under the constant threat of German U-boats.“
+  - [Consider the Source NY, Safe Haven: Fort Ontario](https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario) · שורה 21 · confirmed
+- **c55** לפי NPS, טרומן הורה ב-1946 שתושבי פורט אונטריו יקבלו ויזות.
+  - ציטוט: „Despite public pushback, President Harry S. Truman ordered that Fort Ontario’s residents receive visas in 1946.“
+  - [National Park Service, Fort Ontario](https://www.nps.gov/places/fort-ontario.htm) · שורה 12 · confirmed
+- **c74** לפי JTA, הפליטים הפליגו מנאפולי על סיפון אוניית החיילים הנרי גיבינס.
+  - ציטוט: „Sailing from Naples on the troopship Henry Gibbins“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · שורה 4 · confirmed
+- **c78** הסיפור עובד לסרט טלוויזיה בשם Haven, ש-CBS שידרה ב-2001.
+  - ציטוט: „In 2001, the book was made into a two-part CBS mini-series starring the late Natasha Richardson as Ruth.“
+  - [The Jewish Press: Holding Their Hands](https://jewishpress.com/holding-their-hands/) · שורה 8 · confirmed
+- **c79** המחנה היה ויתור סמלי בלבד של רוזוולט, ולא שינוי משמעותי במדיניות.
+  - ציטוט: „was a token gesture of rescue“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · שורה 13 · confirmed
+- **c80** המחנה היה ויתור סמלי בלבד של רוזוולט, ולא שינוי משמעותי במדיניות.
+  - ציטוט: „President Roosevelt agreed to admit just one token group of 982 refugees.“
+  - [Aish: Barbed Wire Haven](https://www.hnn.us/article/fdrs-token-jewish-refugee-shelter) · שורה 17 · confirmed
+- **c81** בחודש הראשון לא הורשו הפליטים לעזוב את המחנה
+  - ציטוט: „They were placed under quarantine for four weeks—no refugees were permitted to leave the camp and visitors were not allowed.“
+  - [Carole G. Vogel: Oswego, New York: Wartime Haven for Jewish Refugees](https://carolegvogel.com/magazine-articles/oswego-new-york-wartime-haven-for-jewish-refugees/) · שורה 22 · confirmed
+- **c-aud-20261127-1** לפי JWA, השחקנית נטשה ריצ'רדסון גילמה את רות בסדרה.
+  - ציטוט: „The actress Natasha Richardson played Ruth“
+  - [Jewish Women's Archive, Encyclopedia, Ruth Gruber](https://jwa.org/encyclopedia/article/gruber-ruth) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי Aish, רוזוולט הקים את מועצת הפליטים למלחמה בינואר 1944, וההחלטה על המקלט נעשתה רשמית כעבור כמה חודשים
+  - ציטוט: „several months later, the decision to create an emergency refugee shelter in New York became official“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי JTA, בינואר 1946 קיבלה הקבוצה הראשונה, 98 פליטים, ויזות בניאגרה שבקנדה
+  - ציטוט: „Ninety-eight refugees from the refugee shelter at Fort Ontario, Oswego, N.Y.,“
+  - [JTA, First Contingent of Fort Ontario Refugees Enter U.S., January 20, 1946](https://www.jta.org/archive/first-contingent-of-fort-ontario-refugees-enter-u-s-advance-group-arrives-in-new-york) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי My Jewish Learning, ד"ר אלכס מרגוליס, יליד בלגרד שביוגוסלביה (1921), סייע בפיתוח ה-CAT וה-MRI.
+  - ציטוט: „born in Belgrade in the former Yugoslavia“
+  - [RSNA, RSNA Mourns the Passing of Esteemed Radiologist Alexander R. Margulis, MD, September 2018](https://www.rsna.org/en/news/2018/september/rsna-mourns-alexander-margulis-md) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי Aish, ב-1944 זרמו פליטים מיוגוסלביה לאיטליה בקצב של 1,800 בשבוע, והם הפריעו לצבא האמריקני.
+  - ציטוט: „Yugoslavian refugees were streaming into Italy at the rate of 1,800 a week“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי טיימס אוף ישראל, הפליטים עלו על האונייה הנרי גיבינס ויצאו לדרך ביולי 1944.
+  - ציטוט: „Sailing from Naples on the troopship Henry Gibbins“
+  - [JTA, The Oswego refugees are reunited after 40 years, 1984](https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי Aish, הקברניט של הנרי גיבינס שחרר עשן שחור כדי להסוות את האונייה, והיא לא הותקפה.
+  - ציטוט: „The captain of the Henry Gibbins released black smoke to act as a camouflage“
+  - [Aish, Barbed Wire Haven](https://aish.com/barbed-wire-haven/) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src1** Forward, Remembering Ruth Gruber, 2016 · press · https://forward.com/culture/354875/remembering-ruth-gruber-photographer-journalist-and-symbol-of-courage/
+- **src2** Jewish Women's Archive, Encyclopedia, Ruth Gruber · reference · https://jwa.org/encyclopedia/article/gruber-ruth
+- **src3** Jewish Women's Archive, This Week in History, 3.8.1944 · reference · https://jwa.org/thisweek/aug/03/1944/ruth-gruber
+- **src4** National Park Service, Fort Ontario · official · https://www.nps.gov/places/fort-ontario.htm
+- **src5** JTA, The Oswego refugees are reunited after 40 years, 1984 · press · https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years
+- **src6** USHMM, FDR Shelters Refugees in Oswego, NY · reference · https://newspapers.ushmm.org/events/fdr-shelters-refugees-in-oswego-ny
+- **src7** Times of Israel, The woman who launched 1,000 Jewish refugees · press · https://www.timesofisrael.com/the-woman-who-launched-1000-jewish-refugees/
+- **src9** Aish, Barbed Wire Haven · press · https://aish.com/barbed-wire-haven/
+- **src10** Consider the Source NY, Safe Haven: Fort Ontario · press · https://considerthesourceny.org/teaching-holocaust-and-genocide/us-and-holocaust/case-studies/safe-haven-fort-ontario
+- **src11** JTA, obituary of Ruth Gruber, 2016 · press · https://www.jta.org/?p=1283353
+- **src12** Forward, Reuniting Refugees Upstate · press · https://forward.com/culture/5310/reuniting-refugees-upstate/
+- **src13** My Jewish Learning, Ruth Gruber · reference · https://www.myjewishlearning.com/article/ruth-gruber/
+- **src14** The Jewish Press: Holding Their Hands · press · https://jewishpress.com/holding-their-hands/
+- **src15** Aish: Barbed Wire Haven · press · https://www.hnn.us/article/fdrs-token-jewish-refugee-shelter
+- **src16** Carole G. Vogel: Oswego, New York: Wartime Haven for Jewish Refugees · other · https://carolegvogel.com/magazine-articles/oswego-new-york-wartime-haven-for-jewish-refugees/
+- **src9001** JTA, First Contingent of Fort Ontario Refugees Enter U.S., January 20, 1946 · press · https://www.jta.org/archive/first-contingent-of-fort-ontario-refugees-enter-u-s-advance-group-arrives-in-new-york
+- **src9002** RSNA, RSNA Mourns the Passing of Esteemed Radiologist Alexander R. Margulis, MD, September 2018 · organisation · https://www.rsna.org/en/news/2018/september/rsna-mourns-alexander-margulis-md
+
+## תמונות (13)
+
+- **m1** נשים וילדים נרשמים במחנה הפליטים בפורט אונטריו, אוגוסט 1944; על חזה אחת הנשים תלויה תווית צבאית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Refugees_Registering_at_the_Fort_Ontario_Refugee_Camp%2C_Oswego%2C_New_York%2C_08-1944.jpg · Wikimedia Commons · קרדיט: Hikaru Iwasaki- Photographer. Department of the Interior. War Relocation Authority. Fort Ontario Emergency Refugee Shelt · רישיון: Public domain
+- **m2** מבנה אבן עם גג רעפים ומאחוריו אגם ומגדלור, במקלט הפליטים החירום בפורט אונטריו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario%2C_Safe_Haven_for_World_War_II_Refugees.jpg · Wikimedia Commons · קרדיט: Jojomojopete · רישיון: CC BY-SA 4.0
+- **m3** לוחית ברונזה על אבן ובה תולדות המצודה פורט אונטריו, שבה שכן מקלט הפליטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario%2C_Safe_Haven_for_Refugees.jpg · Wikimedia Commons · קרדיט: Jojomojopete · רישיון: CC BY-SA 4.0
+- **m4** עותק מודפס של הצהרה בשם "Departure for the United States of America", שבה הפליטים מקבלים את תנאי ההגעה לפורט אונטריו ואת החובה לשוב לארצם בתום המלחמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Departure_for_the_United_States_of_America_-_DPLA_-_a2158e0287e76b982f16fa988fd38153.jpg · Wikimedia Commons · קרדיט: Department of the Interior. Office of the Secretary. 1849 · רישיון: Public domain
+- **m5** שלט של מוזיאון ומרכז החינוך Safe Haven, ובו הכיתוב Fort Ontario Emergency Refugee Shelter.
+  - מקור: https://commons.wikimedia.org/wiki/File:Safe_Haven.jpg · Wikimedia Commons · קרדיט: Jojomojopete · רישיון: CC BY-SA 4.0
+- **m12** מבנה אבן דו-קומתי עם מרפסת עמודים בתוך פורט אונטריו שבאוסוגו, ניו יורק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_2.jpg · Wikimedia Commons · קרדיט: Ad Meskens · רישיון: CC BY-SA 3.0
+- **m13** חומת האבן המכוסה דשא של פורט אונטריו, ובמרכזה שער מקושת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_3.jpg · Wikimedia Commons · קרדיט: Ad Meskens · רישיון: CC BY-SA 3.0
+- **m14** חומות האבן של פורט אונטריו מזווית אחרת, עם דגל ארצות הברית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_4.jpg · Wikimedia Commons · קרדיט: Ad Meskens · רישיון: CC BY-SA 3.0
+- **m15** תותח על גבעת דשא בפורט אונטריו; ברקע האגם ומגדלור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_5.jpg · Wikimedia Commons · קרדיט: Ad Meskens · רישיון: CC BY-SA 3.0
+- **m16** מבט אוויר על פורט אונטריו, האגם והמזח.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_and_Light_House.jpg · Wikimedia Commons · קרדיט: Jacknayr · רישיון: CC BY-SA 4.0
+- **m17** מבט אוויר על פורט אונטריו ועל העיר אוסוגו שמאחוריו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_and_Oswego.jpg · Wikimedia Commons · קרדיט: Jacknayr · רישיון: CC BY-SA 4.0
+- **m18** בית אבן ומדשאות בתוך פורט אונטריו, בצהריים שמשיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_Clouds.jpg · Wikimedia Commons · קרדיט: Samantha Decker · רישיון: CC BY-SA 3.0
+- **m19** חצר פורט אונטריו מכוסה שלג, דצמבר 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fort_Ontario_Dec_2018.jpg · Wikimedia Commons · קרדיט: Danno74 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m6** רות גרובר מדברת ב-2010 על מקלט הפליטים בפורט אונטריו. · https://www.youtube.com/watch?v=VsCmQbWILco · YouTube
+- **m7** רות גרובר מספרת, במסגרת ארכיון הראיונות של קרן שואה של USC, על הקמת מועצת הפליטים למלחמה. · https://www.youtube.com/watch?v=3on6AmWBRWo · YouTube
+- **m8** ז'ורנל קולנוע מהתקופה בשם "US Haven from War" על פליטים יהודים מאירופה שהובאו לארצות הברית, באתר הארכיון CriticalPast. · https://www.youtube.com/watch?v=YR2wGC5xeig · CriticalPast
+- **m9** כתבה של ה-Saturday Evening Post על 982 הפליטים מ-18 מדינות שהתקבלו בפורט אונטריו, המקלט היחיד לפליטים בארצות הברית במלחמה. · https://www.youtube.com/watch?v=WyAN1O3Dv7M · The Saturday Evening Post
+- **m10** סרטון על 982 הניצולים שמצאו מקלט בפורט אונטריו. · https://www.youtube.com/watch?v=uoHT4jSZsaM · YouTube
+
+## מחלוקות (8)
+
+- מתי החליט רוזוולט, ומתי הוקם המקלט?
+  - לפי Aish, רוזוולט הקים את מועצת הפליטים למלחמה בינואר 1944, וההחלטה על המקלט נעשתה רשמית כעבור כמה חודשים ‹c13, c-aud-20261127-2›
+  - לפי ה-USHMM, רוזוולט הכריז רשמית על המקלט ב-12 ביוני 1944 ‹c11›
+- כמה פליטים היו?
+  - לפי טיימס אוף ישראל, 982 פליטים עלו על האונייה ‹c19›
+  - לפי JWA, רוזוולט תכנן לאפשר ל-984 פליטים להישאר עד תום הלחימה ‹c20›
+- כמה מהפליטים היו יהודים?
+  - לפי JTA, 872 היו יהודים, והשאר קתולים, פרוטסטנטים, יוונים אורתודוקסים או ילידי נישואי תערובת ‹c21›
+  - לפי Aish, 874 מתוך 982 היו יהודים ‹c22›
+  - לפי Consider the Source, 93% מ-982 הפליטים היו יהודים, ומכלל הפליטים 187 היו מתחת לגיל 16 ו-116 מעל גיל 60. ‹c24›
+- כמה ספינות היו בשיירה?
+  - גרובר סיפרה על 29 ספינות, כ-15 מהן ספינות מלחמה ‹c29›
+  - לפי Aish, 16 ספינות חיל ומטען ו-13 ספינות מלחמה ‹c30›
+- כמה זמן נמשך ההסגר בכניסה למחנה?
+  - בחודש הראשון לא הורשו הפליטים לעזוב את המחנה ‹c81›
+  - לפי ה-Forward, רות גרובר סיפרה שדוריס שכטר עברה סגר בן חודשיים. ‹c42›
+- האם המבוגרים הורשו לעבוד מחוץ למחנה?
+  - לפי NPS, מבוגרים עבדו במחנה או באוסוגו הסמוכה ‹c44›
+  - לפי Consider the Source, בדרך כלל לא הורשו לחפש עבודה מחוץ למחנה ‹c45›
+  - לפי Aish, המבוגרים לא יכלו להשיג עבודה ‹c46›
+- מתי קיבלו הפליטים ויזות?
+  - לפי JTA, בינואר 1946 קיבלה הקבוצה הראשונה, 98 פליטים, ויזות בניאגרה שבקנדה ‹c54, c-aud-20261127-3›
+  - לפי JTA, הוראה של טרומן מנעה את גירושם בדצמבר 1945 ‹c56›
+  - לפי NPS, טרומן הורה ב-1946 לתת להם ויזות ‹c55›
+- הדוקטורט הצעיר בעולם, או רק בגרמניה?
+  - לפי אנציקלופדיית JWA, ה-New York Times דיווח שבגיל 20 היא הייתה בעלת הדוקטורט הצעירה בעולם ‹c68›
+  - לפי טיימס אוף ישראל, ה-New York Times דיווח ב-1932 שהיא בעלת הדוקטורט הגרמני הצעירה ביותר, ולא בעולם ‹c69›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d4 יושבה (settle 24.11): מאיזה נמל הפליגו? · https://www.jta.org/archive/special-to-the-jta-the-oswego-refu-gees-are-reunited-after-40-years
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.yadvashem.org/odot_pdf/Microsoft
+- מחלוקת שנרשמה במחקר: שם האונייה: Henry Gibbins או Henry Gibbons
+- מחלוקת שנרשמה במחקר: נמל היציאה: נאפולי, ברי או אברסה
+- מחלוקת שנרשמה במחקר: תאריך ההגעה: 3, 4 או 5 באוגוסט 1944
+- מחלוקת שנרשמה במחקר: מספר הפליטים: 982 לעומת 'כאלף', ומתוכם 918 יהודים
+- מחלוקת שנרשמה במחקר: שנת סגירת המקלט: 1945 או 1946
+- מחלוקת שנרשמה במחקר: מעסיקה ב-1947: הראלד טריביון או ניו יורק פוסט

@@ -1,0 +1,347 @@
+# דף מידע: סילבן אדמס ו-IsraAID חילצו מאפגניסטן רוכבות, שופטות ועיתונאים מידי הטליבאן
+
+`israaid-afghanistan-evacuation-167` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c14** סילבן אדמס הוא איש עסקים ופילנתרופ ישראלי-קנדי.
+  - ציטוט: „I was a guest of Israeli-Canadian businessman and philanthropist Sylvan Adams, the Self-Appointed Ambassador at Large for Israel“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 15 · confirmed
+- **c16** אדמס הוא בן לניצולי שואה, והוא הסכים מיד לבקשה.
+  - ציטוט: „Adams, the son of Holocaust survivors, immediately agreed.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 16 · confirmed
+- **c27** אדמס פנה ל-IsraAID, ארגון סיוע הומניטרי בינלאומי שמושבו בישראל.
+  - ציטוט: „Adams contacted IsraAID, an international non-governmental humanitarian aid organization based in Israel.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 35 · confirmed
+- **c3** המפונים הגיעו לאלבניה לאחר שפונו מאפגניסטן, אחרי שארצות הברית עזבה את המדינה באוגוסט והטליבאן השתלטו על קאבול.
+  - ציטוט: „They arrived in Albania after being evacuated from Afghanistan, after the US left the country in August and the Taliban took Kabul.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 5 · confirmed
+- **c15** בשיא נסיגת ארה"ב מאפגניסטן פנה אל אדמס עיתונאי ספורט וביקש שיפעיל קשרים כדי לחלץ קבוצת רוכבות צעירות מהכאוס.
+  - ציטוט: „When, at the height of the U.S. pullout from Afghanistan, a sports journalist reached out to ask if he could pull a few strings to help extract a group of young women cyclists from the chaos“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 16 · confirmed
+- **c36** פעילי IsraAID הובילו את הנשים האפגניות בהסעה יבשתית עד גבולה של מדינה שכנה ללא שם.
+  - ציטוט: „The IsraAID operatives took the Afghan women by ground transport and escorted them to the border of an unnamed, neighboring country.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 41 · confirmed
+- **c55** זו הייתה ההתפנות השנייה מאפגניסטן שתיאם IsraAID; הראשונה כללה 42 נשים, נערות ובני משפחה שהגיעו לאיחוד האמירויות ב-6 בספטמבר.
+  - ציטוט: „It is the second evacuation from Afghanistan coordinated by the Israeli humanitarian aid organization; the first involved the rescue of 42 vulnerable women, girls and family members, who arrived in the United Arab Emirates on September 6.“
+  - [Jewish Press, 13.10.2021](https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13) · שורה 6 · confirmed
+- **c52** לפי ה-Jerusalem Report, אדמס, שמימן את המשימה, הרכיב עם IsraAID קבוצה שנייה של 125 אפגנים, בהם שופטות, רוכבות וחברות נבחרת רובוטיקה.
+  - ציטוט: „Adams, who generously sponsored the mission, then put together a second group, together with IsraAID, of another 125 Afghans, including female judges, cyclists, members of a female robotics team“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 56 · confirmed
+- **c53** הקבוצה השנייה טסה משדה התעופה במזאר-א-שריף שבצפון אפגניסטן, במטוס שכור על ידי אדמס, לאלבניה.
+  - ציטוט: „The second group flew from Mazār-i-Sharīf Airport in northern Afghanistan in a plane chartered by Adams to Albania, another Muslim country.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 57 · confirmed
+- **c7** לפי Jewish Insider, המבצע חילץ 167 אזרחים אפגנים מהשתלטות הטליבאן על ארצם.
+  - ציטוט: „That is at least one of the lessons learned from an operation last month to extract 167 Afghan nationals from the Taliban takeover of their country.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 9 · confirmed
+- **c69** נשיא ה-UCI הודה לאדמס, שהציג את הפרויקט ל-IsraAID ומימן את הפינוי, ול-IsraAID ולמנכ"לו.
+  - ציטוט: „and of course, IsraAID and its CEO Yotam Politzer, and Sylvan Adams who presented the project to IsraAID and financed the evacuation.“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 31 · confirmed
+- **c25** בסוף אוגוסט 2021 קיבל יותם פוליצר, מנכ"ל IsraAID, שלוש שיחות: השנייה מאדמס על הרוכבות, והשלישית מפעיל בלסבוס שידע דרך למעבר בטוח מאפגניסטן.
+  - ציטוט: „The second, from Adams, was about the cyclists. The third was from an activist in Lesbos, Greece, who said he knew a way to secure safe passage for people out of Afghanistan, if he needed.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 22 · confirmed
+- **c54** לפי Jewish Press, המבצע המורכב ב-2 באוקטובר 2021 הוחל והובל על ידי פעילים, ובוצע בסיוע הארגון הישראלי IsraAID.
+  - ציטוט: „The complex operation on October 2 was initiated and led by activists and facilitated by the Israeli NGO IsraAID.“
+  - [Jewish Press, 13.10.2021](https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13) · שורה 5 · confirmed
+- **c19** בתקופת שלטונם בסוף שנות ה-90 ובתחילת שנות ה-2000, הטליבאן נודעו לשמצה במעשי דיכוי נגד נשים.
+  - ציטוט: „When the Taliban controlled Afghanistan in the late 1990s and early 2000s, they were notorious for their repressive acts against women.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 31 · confirmed
+- **c21** לפי Velo, אחרי עשורים של מלחמה החלה רכיבת האופניים להשתרש באפגניסטן, ונשים ארגנו את המרוץ הראשון שלהן ב-2017.
+  - ציטוט: „After decades of war, cycling was starting to take foothold in Afghanistan, and women organized their first race in 2017.“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 28 · confirmed
+- **c20** אדמס אמר כי נבחרת הרוכבות האפגניות הייתה מבוהלת, ובאפגניסטן אפשר להיהרג על רכיבה על אופניים.
+  - ציטוט: „They were in a situation in a country like Afghanistan, where you could be killed for riding your bicycle.“
+  - [Algemeiner, 12.10.2021](https://www.algemeiner.com/2021/10/12/israeli-canadian-israaid-helped-evacuate-165-refugees-from-afghanistan-in-spy-novel-operation/) · שורה 3 · confirmed
+- **c13** סילבן אדמס, שותף בבעלות על נבחרת האופניים הלאומית של ישראל, חשף ב-12 באוקטובר 2021 פרטים חדשים על משימה שסייעה לרוכבות אפגניות ולאחרים להימלט משלטון הטליבאן.
+  - ציטוט: „Sylvan Adams, co-owner of the Israeli national cycling team, revealed new details Tuesday of a mission that helped Afghan women cyclists and others to escape Taliban rule“
+  - [Algemeiner, 12.10.2021](https://www.algemeiner.com/2021/10/12/israeli-canadian-israaid-helped-evacuate-165-refugees-from-afghanistan-in-spy-novel-operation/) · שורה 2 · confirmed
+- **c18** לפי ה-Jerusalem Report, כמה חודשים קודם לכן קיבל אדמס שיחה מעיתונאי אופניים, שפנה מטעם חבר אמריקאי שהיה מאמן בנבחרת האופניים של הנשים באפגניסטן.
+  - ציטוט: „Several months ago, Adams received a phone call from a cycling journalist asking on behalf of an American friend who had been a coach with the Afghan“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 33 · confirmed
+- **c22** לפי Velo, כשהממשלה האפגנית נפלה, עיתונאי שלח הודעות דחופות לאנשי הקבוצה Israel Start-Up Nation וביקש עזרה בחילוץ.
+  - ציטוט: „Just weeks ago, as the U.S.-backed government in Afghanistan was collapsing under Taliban pressure, a journalist sent urgent SMS messages to contacts at WorldTour team Israel Start-Up Nation.“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 4 · confirmed
+- **c17** אדמס סיפר שלא היה לו ניסיון בדבר כזה, אך קיבל משימה והתחייב להשלים אותה.
+  - ציטוט: „I had no experience doing such a thing, but she gave me a job to do“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 17 · confirmed
+- **c28** לפי ה-Jerusalem Report, צוותי IsraAID פעלו במצבי חירום ובפיתוח ארוך טווח ביותר מ-50 מדינות.
+  - ציטוט: „IsraAID teams have worked in emergency and long-term development settings in more than 50 countries around the world.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 36 · confirmed
+- **c26** לפי פוליצר, IsraAID פועל בדרך כלל בסיוע לפליטים אחרי שברחו ממדינותיהם או בזירות אסון טבע, ולא בחילוץ מתוך משברים מדיניים.
+  - ציטוט: „IsraAID, he explained, is active in assisting refugees only after they have fled their countries of origin or being on the ground following natural disasters.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 23 · confirmed
+- **c24** דנה הרמן, שחיה בין לונדון לתל אביב, כתבה לפני שנתיים ב-New York Times על נבחרת הרובוטיקה האפגנית ושמרה איתן על קשר.
+  - ציטוט: „Harman, who lives between London and Tel Aviv, wrote about the team two years ago for The New York Times and had stayed in touch with them ever since.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 19 · confirmed
+- **c23** הבמאית התיעודית רוני אבולעפיה מתל אביב נקלעה למבצע כשחברתה, העיתונאית דנה הרמן, חיפשה בקבוצת ווטסאפ מי שמשתמש באפליקציית Signal.
+  - ציטוט: „Roni Aboulafia, a documentary filmmaker from Tel Aviv, was drawn into the crisis in a similarly arbitrary way.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 18 · confirmed
+- **c29** IsraAID גייס פעילים אפגנים בשטח ותכנן במקור להטיס את המפונים מקאבול לגרמניה.
+  - ציטוט: „IsraAID engaged Afghan operatives on the ground in Afghanistan and had originally planned to fly them to Germany from Kabul.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 38 · confirmed
+- **c30** לפי Jewish Insider, מישהו מהקבוצה שמע על טיסה של גוף תקשורת גרמני שיוצאת משדה התעופה בקאבול, וניסו להעלות עליה את הנערות.
+  - ציטוט: „Someone in the circumstantial group of rescuers heard about a German media outlet with a flight leaving from Kabul airport“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 25 · confirmed
+- **c31** לפי Velo, בימי הפינוי האמריקאי האחרונים טס לקאבול מטוס שכור שאדמס שילם עליו, כדי לפנות כמה שיותר אנשים, בהם רוכבות אפגניות.
+  - ציטוט: „a charter plane paid for by Adams flew to Kabul to help evacuate as many as possible, including dozens of female Afghan cyclists“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 19 · confirmed
+- **c32** לפי Jewish Insider, כשפיגוע התאבדות פגע בשדה התעופה ב-26 באוגוסט 2021 והרג עשרות, הבין פוליצר שנדרשת חלופה.
+  - ציטוט: „But when a suicide bombing struck the airport on Aug. 26, killing dozens, Polizer realized they needed an alternative option.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 25 · confirmed
+- **c33** לפי AFP, ב-26 באוגוסט 2021 פיגוע התאבדות שנטלה עליו אחריות המדינה האסלאמית פגע בהמון מחוץ לשדה התעופה בקאבול והרג כמעט 200 איש.
+  - ציטוט: „a suicide bombing claimed by the Islamic State group tore through the crowd outside the airport, killing nearly 200 people.“
+  - [International Business Times, 2021](https://www.ibtimes.com/haunted-holocaust-israeli-group-helps-fleeing-afghans-3384831) · שורה 20 · confirmed
+- **c34** פוליצר, בעזרת קשריו ביוון, יצר מסלול יבשתי שקיווה שיהיה בטוח, דרך מחסומי הטליבאן עד הגבול.
+  - ציטוט: „Polizer managed to create what he hoped was a safe land route through Taliban checkpoints to the border.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 27 · confirmed
+- **c35** לפי Jewish Insider, לחצי מהאנשים לא היו דרכונים, והקבוצה גייסה דיפלומט אפגני גולה שעדיין החזיק מכונה להדפסת דרכונים אפגניים.
+  - ציטוט: „Half of the individuals had no passports, prompting the group to enlist the help of a dispossessed Afghan diplomat who still had a machine to print Afghan passports.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 28 · confirmed
+- **c77** פוליצר סיפר שהמחלצים הסתובבו בסמטאות העיר כדי לאסוף אנשים מהמסתור בלי לעורר חשד.
+  - ציטוט: „had to do rounds around the city in alleys to pick up these people and try not to create any suspicious movement“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 7 · confirmed
+- **c37** אדמס אינו יכול לנקוב בשם המדינה השכנה משום ש-IsraAID עשוי להשתמש בעתיד במסדרון הזה למשימות נוספות.
+  - ציטוט: „Adams cannot name the country because IsraAID may use this corridor in the future for other missions to free Afghans.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 42 · confirmed
+- **c38** לפי NoCamels, הקבוצה קיבלה בסוף אישור מנשיא טג'יקיסטן, ופעילי סיוע ישראלים פגשו את הנערות בבירה דושנבה.
+  - ציטוט: „The team eventually received permission from the president of Tajikistan and Israeli aid workers met the girls in the capital of Dushanbe.“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 9 · confirmed
+- **c39** לפי ה-Jerusalem Report, בהגיעם לגבול נתקלו המחלצים בכוחות טליבאן שכיוונו רובים לראשי האפגנים.
+  - ציטוט: „When they reached the border, they encountered Taliban forces, who aimed their rifles at the heads of the Afghan escapees.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 45 · confirmed
+- **c40** אדמס סיפר שברגע מסוים בגבול כיוונו אנשי הטליבאן את נשקם לראשי הנמלטים.
+  - ציטוט: „To get them out at one point they had the guns of the Taliban at the border, trained at their heads.“
+  - [Algemeiner, 12.10.2021](https://www.algemeiner.com/2021/10/12/israeli-canadian-israaid-helped-evacuate-165-refugees-from-afghanistan-in-spy-novel-operation/) · שורה 7 · confirmed
+- **c41** לפי ה-Jerusalem Report, דקות אחרי שיחת הטלפון לנשיא המדינה השכנה חצתה הקבוצה בת 42 הנשים, הנערות ובני המשפחה את הגבול לחופש.
+  - ציטוט: „Minutes after the call was made, the group of 42 women, girls, and family members walked across the border to safety and freedom.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 49 · confirmed
+- **c42** הקבוצה הורשתה להישאר במדינה השכנה רק 24 שעות, ואדמס ו-IsraAID נאלצו למצוא לה יעד המשך.
+  - ציטוט: „The group was permitted to stay in the country for only 24 hours, and Adams and IsraAID had to find a place for them to go.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 50 · confirmed
+- **c4** בספטמבר 2021 לקח IsraAID חלק בפינוי של 42 נשים ונערות אפגניות לאיחוד האמירויות.
+  - ציטוט: „In September, IsraAID took part in the evacuation of 42 Afghan women and girls to the United Arab Emirates.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 6 · confirmed
+- **c43** לפי Jewish Insider, הקבוצה הראשונה בת 42 האנשים הגיעה לאבו דאבי באיחוד האמירויות ב-6 בספטמבר 2021, ועד אז כבר נודע שישראלים מארגנים חילוצים.
+  - ציטוט: „The initial group of 42 people eventually reached Abu Dhabi, in the United Arab Emirates, on Sept. 6“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 28 · confirmed
+- **c44** לפי דיווח ב-NoCamels, בהסתמך על דיוויד קופר מארגון CIJA, טג'יקיסטן והאמירויות הסכימו לקבל זמנית את קבוצה של 41 פליטים, בתנאי שמדינה שלישית תבטיח קליטה קבועה.
+  - ציטוט: „Tajikistan and the UAE had agreed to admit the group of 41 refugees temporarily, but only if a a third country would guarantee to take them permanently.“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 20 · confirmed
+- **c45** אדמס סיפר שהאמירויות, כששמעו שקבוצה ישראלית מוציאה נערות מוסלמיות מאפגניסטן, רצו להיות שותפות דווקא משום שהקבוצה ישראלית.
+  - ציטוט: „The Emirates, when they heard that an Israeli group was taking out Muslim girls from Afghanistan they wanted to be our partner, specifically because we were Israeli,“
+  - [Algemeiner, 12.10.2021](https://www.algemeiner.com/2021/10/12/israeli-canadian-israaid-helped-evacuate-165-refugees-from-afghanistan-in-spy-novel-operation/) · שורה 9 · confirmed
+- **c46** לפי NoCamels, מדובר במשימת החילוץ המשותפת הראשונה של ישראל והאמירויות, שנה אחרי הסכמי אברהם.
+  - ציטוט: „The joint rescue mission is said to be the first-ever between Israel and the United Arab Emirates just one year after the two countries normalized diplomatic ties in the Abraham Accords.“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 13 · confirmed
+- **c47** פוליצר סיפר שתוך ימים הייתה בידיו רשימה של עוד 125 אנשים שרצו נואשות לצאת מאפגניסטן.
+  - ציטוט: „said Polizer, describing how within days he had a list of another 125 people desperate to leave“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 29 · confirmed
+- **c2** בין המפונים היו שופטים, רוכבי אופניים מקצועיים, עיתונאים, מגישי טלוויזיה, פעילי זכויות אדם, קרובי דיפלומטים אפגנים, אמנים, אנשי אכיפת חוק ומדענים.
+  - ציטוט: „The group of evacuees included judges, professional cyclists, journalists, TV presenters, human rights activists, relatives of Afghan diplomats, artists, law enforcement officers and scientists.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 4 · confirmed
+- **c48** בניסיון השני, כשהקבוצה הגיעה בשלושה אוטובוסים לגבול באותו מסלול, הטליבאן סירבו לאפשר להם לחצות.
+  - ציטוט: „We thought we had it all figured out and put them on three buses following the same route, but when they arrived at the border this time, the Taliban refused to let them cross.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 29 · confirmed
+- **c49** לפי Jewish Insider, אחרי שהוכוונו לבית מסתור ליד קונדוז, הוקפו תוך שעות בלוחמי טליבאן שהורו להם לעזוב את האזור מיד.
+  - ציטוט: „but within hours were surrounded by Taliban militants who ordered them to immediately leave the area.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 30 · confirmed
+- **c50** כשנהג מונית שהעביר דרכונים נעצר והדרכונים הוחרמו, גויס מוחמד ג'אוויד חאן להחזירם.
+  - ציטוט: „but when the taxi driver was arrested and the passports confiscated, Khan was enlisted to get them back.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 38 · confirmed
+- **c51** חאן סיפר שהטליבאן האשימו אותו בסחר בבני אדם, אך שכנע אותם שזה הדרכון שלו ושעליו לקחת גם את האחרים.
+  - ציטוט: „They accused me of human trafficking, but I convinced them it was my passport and that I needed to take the others too“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 40 · confirmed
+- **c66** בארוחת ערב במנהטן בניו יורק, בעת עצרת האו"ם, נכחו נציגי קרן משפחתית יהודית בעלת קשרים ל-IsraAID.
+  - ציטוט: „Among the guests were representatives of a Jewish family foundation with connections to IsraAID.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 50 · confirmed
+- **c67** כשנשאל אם יאפשר כניסה זמנית לקבוצת הפליטים, ראש ממשלת אלבניה אדי רמה הסכים מיד.
+  - ציטוט: „Asked if he would allow this group of refugees’ temporary entry into his country, he immediately agreed.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 50 · confirmed
+- **c56** אדמס סיפר שאחד הרגעים המרגשים היה המפגש עם המשפחה היהודית האחרונה שנותרה באפגניסטן, שיצאה עם הקבוצה השנייה.
+  - ציטוט: „One of the most moving moments, he says, was when he met the last Jewish family living in Afghanistan, which had departed with the second group.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 60 · confirmed
+- **c1** ארגון הסיוע ההומניטרי IsraAID תיאם, לדברי הארגון, את פינוי 125 אפגנים פגיעים דרך אלבניה בתחילת אוקטובר 2021.
+  - ציטוט: „Humanitarian aid group IsraAID coordinated the evacuation of 125 vulnerable Afghans via Albania earlier this month, the NGO said on Wednesday.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 3 · confirmed
+- **c6** בינתיים IsraAID דאג לצרכים הבסיסיים של 125 הפליטים באלבניה, וכן של למעלה מ-1,000 פליטים שכבר שהו במדינה.
+  - ציטוט: „In the interim, IsraAID has been working to provide necessities to the 125 refugees in Albania, as well as over 1,000 already in the country.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 9 · confirmed
+- **c68** באלבניה אדמס הביא לרוכבות חולצות של קבוצת Israel Start-up Nation, יצא איתן לרכיבה וישב עם הפליטים לשמוע את סיפורי הבריחה.
+  - ציטוט: „There, he delivered Team Israel Start-up Nation jerseys to the women cyclists, took them for a bike ride, and sat down with all of the refugees“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 59 · confirmed
+- **c64** פאטמה סארוהאת, בת 19, רוכבת מהראט, השאירה מאחור את הוריה ואחיה.
+  - ציטוט: „I also felt sorrow for Fatima Sarohat, one of the cyclists from Herat. At only 19, she left behind her parents and siblings.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 45 · confirmed
+- **c65** רומאיסה ח'טיבי, בת 23, שלמדה רפואה בהראט, לא יודעת מה צפוי לה.
+  - ציטוט: „Romaisa Khatibi, 23, who was studying medicine in Herat, is also unsure of her future.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 47 · confirmed
+- **c5** לפי IsraAID, המפונים צפויים להיקלט לטווח ארוך במדינות כמו קנדה, צרפת ושווייץ.
+  - ציטוט: „The refugees are expected to be resettled in the long term in countries such as Canada, France and Switzerland, IsraAID said.“
+  - [Jerusalem Post, 12.10.2021](https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856) · שורה 7 · confirmed
+- **c57** לפי אדמס, 38 רוכבות נקלטו בשווייץ, בוויזות שהושגו בסיוע איגוד האופניים העולמי.
+  - ציטוט: „Thirty-eight cyclists were resettled in Switzerland, with visas procured via the help of cycling's governing federation, the UCI, which Adams recruited to this mission.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 67 · confirmed
+- **c59** אדמס פועל כדי שיתר המפונים ייקלטו בקנדה כמבקשי מקלט.
+  - ציטוט: „Adams is working to arrange for the remainder to be resettled as refugee claimants in Canada.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 68 · confirmed
+- **c78** לפי Israel Between the Lines, הפליטים שפונו החזיקו במעמדות בכירים בחברה האפגנית כרופאים, שופטים, אמנים, עיתונאים, דיפלומטים, מדענים ופעילי זכויות אדם.
+  - ציטוט: „the group of esteemed refugees, who held powerful positions in Afghan society as doctors, judges, artists, journalists, diplomats, scientists, and human rights activists“
+  - [Israel Between the Lines, 20.10.2021](https://israelbetweenthelines.com/2021/10/20/israel-initiates-two-missions-to-aid-afghans/) · שורה 4 · confirmed
+- **c79** לפי Jewish Press, רבות מהנשים והנערות שפונו שימשו סמל להעצמה נשית ולמנהיגות.
+  - ציטוט: „Many of the women and girls among them have served as symbols of female empowerment and leadership.“
+  - [Jewish Press, 13.10.2021](https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13) · שורה 8 · confirmed
+- **c73** לפי AFP, במבצע נפרד של ארגון Transit Initiatives, בסיוע קרן ישראלית, 278 אנשים שפונו למזאר-א-שריף מצאו בסוף מקום בטוח ברחבי העולם עד ינואר 2022.
+  - ציטוט: „It took four nerve-racking months, but by January the 278 people who had been evacuated to Mazar-i-Sharif found safe locations around the world.“
+  - [International Business Times, 2021](https://www.ibtimes.com/haunted-holocaust-israeli-group-helps-fleeing-afghans-3384831) · שורה 24 · confirmed
+- **c72** פוליצר הודה, בין היתר, לקבוצת פעילות מרחבי העולם בראשות העיתונאית דנה הרמן, שיזמה את המבצע.
+  - ציטוט: „the group of strong women activists from around the world led by journalist Danna Harman, who initiated this operation“
+  - [Jewish Press, 13.10.2021](https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13) · שורה 12 · confirmed
+- **c71** אדמס אמר שהוא מסופק מכך שסייע לשנות את גורל הרוכבות האפגניות ולהציע להן סיכוי לחיים רגילים, פוריים ומאושרים.
+  - ציטוט: „I am gratified to have helped change the fate of our group of Afghan women cyclists, and to offer them a chance at a normal, productive, happy life.“
+  - [Jewish Press, 13.10.2021](https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13) · שורה 13 · confirmed
+- **c74** אדמס אמר שקבוצת ישראלים יהודים הצילה מוסלמים מאפגניסטן והכניסה אותם בסיוע מדינה מוסלמית נוספת.
+  - ציטוט: „Here we were – a group of Israeli Jews saving Muslims from Afghanistan and bringing them in with the aid of another Muslim country.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 54 · confirmed
+- **c70** לפי Velo, יש עדיין רוכבים צעירים ומשפחותיהם שנותרו כלואים באפגניסטן ולא הצליחו לצאת.
+  - ציטוט: „Sources also say there are still young cyclists and their families trapped inside Afghanistan who were unable to get out.“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 26 · confirmed
+- **c61** קרובי משפחה שנשארו מאחור סובלים מהטרדות של השליטים החדשים, בעיקר בגלל שמועות שישראלים סייעו בבריחה.
+  - ציטוט: „relatives left behind now face harassment from the country’s new rulers, particularly because of rumors that their escape was facilitated by Israelis.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 41 · confirmed
+- **c62** חאן אמר שלישראלים וליהודים יש שם רע במדינתו.
+  - ציטוט: „Israelis and Jews have a bad name in our country,“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 42 · confirmed
+- **c63** אחד הפליטים תיאר שהשאיר מאחור אישה ותינוק בן 10 ימים, משום שהטליבאן חיפשו אותו.
+  - ציטוט: „My heart broke for one man, whose face showed pure pain as he described leaving behind his wife and 10-day-old baby.“
+  - [Jewish Insider, אוקטובר 2021](https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/) · שורה 44 · confirmed
+- **c8** לפי סילבן אדמס, כפי שדווח ב-Jerusalem Report, 167 אפגנים הוצאו מאפגניסטן במבצעים החשאיים האלה.
+  - ציטוט: „To date, Adams reports, 167 Afghans were taken out from Afghanistan in these covert missions.“
+  - [Jerusalem Report, Jerusalem Post, 2021](https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706) · שורה 66 · confirmed
+- **c9** לפי הודעה לעיתונות של איגוד האופניים העולמי (UCI) מיום שני, 165 אפגנים פונו מידי הטליבאן בסיוע קהילת האופניים הבינלאומית.
+  - ציטוט: „the UCI sent out a press release confirming the successful evacuation of 165 Afghans who, with the help of many within the international cycling community, were able to escape the clutches of the Taliban.“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 7 · confirmed
+- **c10** לפי Euronews, איגוד האופניים העולמי (UCI) מסר שסייע בפינוי 165 פליטים מאפגניסטן, בהם רוכבות, עיתונאים ופעילי זכויות אדם.
+  - ציטוט: „UCI said it helped in the evacuation of 165 refugees from Afghanistan which included female cyclists, journalists and human rights campaigners“
+  - [Euronews, 12.10.2021](https://www.euronews.com/2021/10/12/us-afghanistan-conflict-cycling) · שורה 15 · confirmed
+- **c11** לפי Israel Between the Lines, פעילים ישראלים וארגונים יהודיים פינו כ-170 אפגנים לאחר השתלטות הטליבאן.
+  - ציטוט: „Israeli activists and Jewish organizations have managed to evacuate about 170 Afghans to support their escape from the recent Taliban takeover.“
+  - [Israel Between the Lines, 20.10.2021](https://israelbetweenthelines.com/2021/10/20/israel-initiates-two-missions-to-aid-afghans/) · שורה 1 · confirmed
+- **c12** לפי AFP, ארגון IsraAID הישראלי, בסיוע הפילנתרופ הקנדי-ישראלי סילבן אדמס, סייע לכמעט 200 אפגנים בסיכון להגיע למקום בטוח.
+  - ציטוט: „Aided by Canadian-Israeli philanthropist Sylvan Adams, the Israeli non-government group IsraAID utilised its experience and connections to help nearly 200 at-risk Afghans reach safe shores.“
+  - [International Business Times, 2021](https://www.ibtimes.com/haunted-holocaust-israeli-group-helps-fleeing-afghans-3384831) · שורה 13 · confirmed
+- **c80** לפי NoCamels, משימת הפינוי הראשונה יזומה ומתואמת על ידי ארגון הסיוע הישראלי IsraAID וארגונים יהודיים נוספים.
+  - ציטוט: „daring rescue mission initiated and coordinated by the Israeli humanitarian aid organization IsraAID and other Jewish groups.“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 2 · confirmed
+- **c58** לפי נשיא ה-UCI דויד לפרטיינט, שווייץ הסכימה לקבל 38 אפגנים מבין המפונים.
+  - ציטוט: „UCI president David Lappartient said that Switzerland agreed to accept 38 Afghans among those who were evacuated“
+  - [Velo / Outside, 2021](https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon) · שורה 29 · confirmed
+- **c75** לפי Euronews, הפליטים שהגיעו לאירופה דרך אלבניה ייקלטו במדינות כמה, ובהן שווייץ (38 איש), קנדה, צרפת, ישראל וארצות הברית.
+  - ציטוט: „with 38 being welcomed by the Switzerland government while others will head to Canada, France, Israel and the United States.“
+  - [Euronews, 12.10.2021](https://www.euronews.com/2021/10/12/us-afghanistan-conflict-cycling) · שורה 17 · confirmed
+- **c76** לפי NoCamels, בספטמבר 2021 מקורות אמרו ל-Times of Israel שישראל אינה מציעה לקלוט פליטים על אדמתה.
+  - ציטוט: „sources told The Times of Israel that Israel was not offering to resettle any refugees on Israeli soil.“
+  - [NoCamels, ספטמבר 2021](https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/) · שורה 25 · confirmed
+- **c-aud-20261127-1** סילבן אדמס הוא איש עסקים ופילנתרופ ישראלי-קנדי ובן לניצולי שואה, שבזמן המבצע היה הבעלים של קבוצת האופניים המקצוענית הישראלית Israel Start-Up Nation, ו-IsraAID הוא ארגון סיוע הומניטרי בינלאומי שמושבו בישראל.
+  - ציטוט: „Sylvan Adams has chosen to step back from his day-to-day involvement and will no longer speak on behalf of the team“
+  - [Cyclingnews, Israel Premier Tech to change name and rebrand for 2026 with owner Sylvan Adams stepping back, 6 Oct 2025](https://www.cyclingnews.com/news/moving-away-from-its-current-israeli-identity-israel-premier-tech-to-change-name-and-rebrand-for-2026-with-owner-sylvan-adams-stepping-back) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** בזמן המבצע היה סילבן אדמס הבעלים של קבוצת האופניים המקצוענית הישראלית Israel Start-Up Nation.
+  - ציטוט: „Sylvan Adams has chosen to step back from his day-to-day involvement and will no longer speak on behalf of the team“
+  - [Cyclingnews, Israel Premier Tech to change name and rebrand for 2026 with owner Sylvan Adams stepping back, 6 Oct 2025](https://www.cyclingnews.com/news/moving-away-from-its-current-israeli-identity-israel-premier-tech-to-change-name-and-rebrand-for-2026-with-owner-sylvan-adams-stepping-back) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** Jewish Insider, אוקטובר 2021 · press · https://jewishinsider.com/2021/10/afghans-fleeing-israelis-rescued/
+- **src2** Jerusalem Report, Jerusalem Post, 2021 · press · https://www.jpost.com/jerusalem-report/how-were-the-afghan-women-cyclists-saved-684706
+- **src3** Jerusalem Post, 12.10.2021 · press · https://www.jpost.com/middle-east/israelis-secretly-evacuated-167-afghans-681856
+- **src4** Jewish Press, 13.10.2021 · press · https://jewishpress.com/news/chessed-and-tzedaka/israeli-humanitarians-help-evacuate-125-vulnerable-afghans/2021/10/13
+- **src5** Velo / Outside, 2021 · press · https://velo.outsideonline.com/news/road/the-incredible-back-story-of-how-young-female-cyclists-were-evacuated-out-of-afghanistan/?scope=anon
+- **src6** Algemeiner, 12.10.2021 · press · https://www.algemeiner.com/2021/10/12/israeli-canadian-israaid-helped-evacuate-165-refugees-from-afghanistan-in-spy-novel-operation/
+- **src7** International Business Times, 2021 · press · https://www.ibtimes.com/haunted-holocaust-israeli-group-helps-fleeing-afghans-3384831
+- **src8** NoCamels, ספטמבר 2021 · press · https://nocamels.com/2021/09/israel-initiative-afghan-women-uae-israaid/
+- **src9** Israel Between the Lines, 20.10.2021 · press · https://israelbetweenthelines.com/2021/10/20/israel-initiates-two-missions-to-aid-afghans/
+- **src10** Euronews, 12.10.2021 · press · https://www.euronews.com/2021/10/12/us-afghanistan-conflict-cycling
+- **src9001** Cyclingnews, Israel Premier Tech to change name and rebrand for 2026 with owner Sylvan Adams stepping back, 6 Oct 2025 · press · https://www.cyclingnews.com/news/moving-away-from-its-current-israeli-identity-israel-premier-tech-to-change-name-and-rebrand-for-2026-with-owner-sylvan-adams-stepping-back
+
+## תמונות (13)
+
+- **m1** דיוקן של סילבן אדאמס, מחייך, עם משקפיים על ראשו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sylvan_Adams_%2849445772907%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Matty Stern / U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m2** סילבן אדאמס בחולצת אלוף העולם על הפודיום באליפות העולם ברכיבת גרן פונדו של ה-UCI ב-2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sylvan_Adams_-_2023_UCI_Gran_Fondo_World_Championships.jpg · Wikimedia Commons · קרדיט: Cs-wolves · רישיון: CC BY-SA 4.0
+- **m9** קבוצת הרכיבה המקצוענית ישראל סטארט אפ ניישן עם נשיא המדינה, בית הנשיא, נובמבר 2021
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Beit_HaNassi%2C_November_2021_%28GPOHA1_0392%29.jpg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m10** זוג רוכבים על אופני טנדם במסלול הוולודרום הלאומי בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Tandem_Competition_in_the_Israeli_national_velodrome_in_Tel-Aviv.jpg · Wikimedia Commons · קרדיט: Ophirh22 · רישיון: CC BY-SA 4.0
+- **m11** פודיום אליפות ישראל ברכיבת כביש 2016, עם רוכבי קבוצת סייקלינג אקדמי וסילבן אדמס
+  - מקור: https://commons.wikimedia.org/wiki/File:2016_Israel_road_race_championship_Men_podium_2.jpg · Wikimedia Commons · קרדיט: The devious diesel · רישיון: CC BY-SA 4.0
+- **m14** פודיום באליפות העולם ברכיבת גרן פונדו של ה-UCI בגלזגו, 2023: סילבן אדמס במקום הראשון
+  - מקור: https://commons.wikimedia.org/wiki/File:The_podium_-_2023_UCI_Gran_Fondo_World_Championships_%28Men%27s_Medio_Fondo%2C_65%E2%80%9369%29.jpg · Wikimedia Commons · קרדיט: Cs-wolves · רישיון: CC BY-SA 4.0
+- **m15** פודיום עילית גברים במרוץ אורים 2019, עם רוכבים בחולצות סייקלינג אקדמי
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A8%D7%95%D7%A5_%D7%90%D7%95%D7%A8%D7%99%D7%9D_2019_%D7%A4%D7%95%D7%93%D7%99%D7%95%D7%9D_%D7%A2%D7%99%D7%9C%D7%99%D7%AA_%D7%92%D7%91%D7%A8%D7%99%D7%9D.jpg · Wikimedia Commons · קרדיט: The devious diesel · רישיון: CC BY-SA 4.0
+- **m16** אופני כביש תלויים על קיר באחסון האופניים בוולודרום הלאומי בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Sylvan_Adams_Tel_Aviv%2C_Facilities_08.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m17** רוכבים מתאמנים על אופני אימון מול מסכי נתונים בוולודרום בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Sylvan_Adams_Tel_Aviv%2C_Facilities_14.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m18** אולם הוולודרום הלאומי בתל אביב: מסלול הרכיבה העץ והמבנה הפלדה שמעליו
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Sylvan_Adams_Tel_Aviv%2C_Roof_Construction_07.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m19** מבנה הוולודרום הלאומי בתל אביב מבחוץ, מעל מסלול ריצה
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Sylvan_Adams_Tel_Aviv%2C_Roof_Construction_15.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m20** חזית הוולודרום הלאומי ע"ש סילבן אדמס בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Tel_Aviv_Sylvan_Adams_-_General_View_07.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m21** חולצות רכיבה, מדליות ואופניים מעוצבים בתצוגה על קיר בוולודרום בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:Velodrome_Tel_Aviv_Sylvan_Adams_-_General_View_13.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m3** דיווח של Canadian Jewish News על האופן שבו סילבן אדאמס סייע בחילוץ רוכבות האופניים האפגניות. · https://www.youtube.com/watch?v=PayPv1qZMb4 · The Canadian Jewish News
+- **m4** סילבן אדאמס מגלה פרטים על המאמץ הבינלאומי לחילוץ רוכבות האופניים של אפגניסטן, בראיון של Canadian Jewish News. · https://www.youtube.com/watch?v=9ZiVGPoId4k · The Canadian Jewish News
+- **m5** דיווח של Canadian Jewish News על מאמץ החילוץ הישראלי-קנדי, ועל טיסת הפליטים שנחתה באלבניה ב-2 באוקטובר. · https://www.youtube.com/watch?v=fI4MM_R0UNo · The Canadian Jewish News
+- **m6** סרטון של AIPAC על האופן שבו IsraAID וישראלים סייעו לקבוצת נשים אפגניות צעירות לברוח מאפגניסטן. · https://www.youtube.com/watch?v=T3_npt96wN8 · AIPAC
+- **m7** דיווח של i24NEWS English על הפילנתרופ סילבן אדאמס ועל חילוץ רוכבת אופניים אפגנית שתצטרף לנבחרת ישראל. · https://www.youtube.com/watch?v=lD8BORaZaPU · i24NEWS English
+
+## מחלוקות (7)
+
+- כמה אנשים פונו בסך הכול?
+  - Jewish Insider: 167 אזרחים אפגנים ‹c7›
+  - סילבן אדמס, לפי ה-Jerusalem Report: 167 אפגנים ‹c8›
+  - איגוד האופניים העולמי (UCI), לפי Velo ו-Euronews: 165 ‹c9, c10›
+  - Israel Between the Lines: כ-170 ‹c11›
+  - AFP: כמעט 200 ‹c12›
+- כמה נהרגו בפיגוע בשדה התעופה בקאבול ב-26 באוגוסט?
+  - Jewish Insider: עשרות ‹c32›
+  - AFP: כמעט 200 איש ‹c33›
+- מי יזם והוביל את המבצע?
+  - Jewish Press: המבצע הוחל והובל על ידי פעילים, בסיוע IsraAID ‹c54›
+  - NoCamels: משימת הפינוי הראשונה יזומה ומתואמת על ידי IsraAID וארגונים יהודיים נוספים ‹c80›
+  - פוליצר: קבוצת פעילות בראשות דנה הרמן יזמה את המבצע ‹c72›
+- מי היו 38 הנקלטים בשווייץ?
+  - אדמס: 38 רוכבות ‹c57›
+  - נשיא ה-UCI דויד לפרטיינט: 38 אפגנים מבין המפונים ‹c58›
+  - Euronews: 38 איש ‹c75›
+- מה הייתה תוכנית הטיסה הראשונה?
+  - ה-Jerusalem Report: להטיס את המפונים מקאבול לגרמניה ‹c29›
+  - Jewish Insider: להעלות את הנערות על טיסה של גוף תקשורת גרמני מקאבול ‹c30›
+  - Velo: מטוס שכור שאדמס שילם עליו טס לקאבול ‹c31›
+- האם ישראל הייתה יעד קליטה?
+  - Euronews: ישראל בין המדינות שיקלטו את הפליטים ‹c75›
+  - NoCamels, לפי מקורות ל-Times of Israel בספטמבר 2021: ישראל אינה מציעה לקלוט פליטים על אדמתה ‹c76›
+- כמה אנשים היו בקבוצה הראשונה?
+  - ה-Jerusalem Report ו-Jewish Press: 42 נשים, נערות ובני משפחה ‹c41, c55›
+  - NoCamels, בהסתמך על דיוויד קופר מ-CIJA: 41 פליטים ‹c44›
+
+## מה לא נמצא
+
+- אדמס לא מסר רשמית את שם המדינה השכנה שדרכה עברה הקבוצה הראשונה
+- הדף לא יודע כמה עלה המבצע; ידוע רק שאדמס מימן אותו
+- הדף לא יודע היכן נקלטו בסוף כל המפונים; אדמס עדיין פעל לקליטתם בקנדה
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://uci.org/pressrelease/the-uci-supports-afghan-cycling-community-and-helps-with-the-
+- המקור לא נפתח בהורדה: https://koret.org/?p=3572
+- מחלוקת שנרשמה במחקר: מספר המפונים: 167 (42 לאמירויות ו-125 לאלבניה) מול 165 לפי אדמס וה-UCI, והכותרת של ג'רוזלם פוסט מדברת על 167 בעוד הגוף על 125.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שבו שופטות רוכבות על אופניים. שופטות ורוכבות הוצגו כשתי קבוצות בין המפונים.
+- מחלוקת שנרשמה במחקר: לא נמצא דף ראשוני של איסראייד עצמה, וה-UCI הוא המקור הראשוני הקרוב ביותר.

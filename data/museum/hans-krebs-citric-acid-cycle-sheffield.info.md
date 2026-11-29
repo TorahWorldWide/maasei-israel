@@ -1,0 +1,286 @@
+# דף מידע: הנס קרבס, פליט יהודי מגרמניה, פענח בשפילד את מחזור חומצת הלימון וזכה בפרס נובל
+
+`hans-krebs-citric-acid-cycle-sheffield` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c1** הנס אדולף קרבס נולד בהילדסהיים שבגרמניה ב-25 באוגוסט 1900.
+  - ציטוט: „Sir Hans Adolf Krebs was born at Hildesheim, Germany, on August 25th, 1900.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 1 · confirmed
+- **c37** נימוק פרס נובל לקרבס היה על גילוי מחזור חומצת הלימון.
+  - ציטוט: „for his discovery of the citric acid cycle“
+  - [NobelPrize.org, פרס נובל לרפואה 1953, דף הזוכה](https://www.nobelprize.org/prizes/medicine/1953/krebs/) · שורה 20 · confirmed
+- **c13** במכתבו להופקינס מ-24 באפריל 1933 כתב קרבס שמפני שהוא יהודי איבד את משרתו ואת כל האפשרות לעבוד בגרמניה.
+  - ציטוט: „Because I am Jewish, I have lost not only my position, but also all possibility to work in Germany.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 83 · confirmed
+- **c20** לפי הקולג' המלכותי לרופאים, סר פרדריק גאולנד הופקינס, ראש מעבדת הביוכימיה בקיימברידג' ונשיא החברה המלכותית, הזמין את קרבס לעבוד במעבדתו.
+  - ציטוט: „Sir Frederick Gowland Hopkins, who was head of the biochemistry laboratory at Cambridge, and at that time president of The Royal Society, invited Krebs to work in his laboratory.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 24 · confirmed
+- **c19** ב-29 באפריל 1933 כתב הופקינס לקרבס שהוא מעריך את עבודתו כל כך שהוא רוצה בהחלט לעזור לו.
+  - ציטוט: „I admire your work so much that I absolutely wish to help you.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 94 · confirmed
+- **c22** בתחילת יוני 1933 עמיתיו של קרבס ארזו את מכשיריו, כולל שני אמבטי ורבורג ו-24 מנומטרים, ב-16 ארגזי עץ ובמספר מזוודות ושלחו אותם לאנגליה.
+  - ציטוט: „his loyal co-workers pack his instruments, including two Warburg baths and 24 manometers, into 16 wooden crates and several suitcases and ship them to England.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 112 · confirmed
+- **c26** ב-1935 מונה קרבס למרצה לפרמקולוגיה באוניברסיטת שפילד, וב-1938 למרצה האחראי על המחלקה לביוכימיה שהוקמה שם.
+  - ציטוט: „In 1935, he was appointed Lecturer in Pharmacology at the University of Sheffield, and in 1938 Lecturer-in-Charge of the Department of Biochemistry then newly founded there.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 5 · confirmed
+- **c27** לפי המחלקה לביוכימיה בקיימברידג', בשפילד, בשיתוף פעולה עם וויליאם ג'ונסון, פענח קרבס את רצף התגובות שכינו מחזור חומצת הלימון.
+  - ציטוט: „It was there, in collaboration with William Johnson, that he resolved the sequence of reactions that they called the citric acid cycle.“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 3 · confirmed
+- **c31** לפי אתר פרס נובל, מולקולות עתירות אנרגיה כימית במחזור הומרו בסופו של דבר ל-ATP, המספק אנרגיה כימית לתהליכים ביוכימיים אחרים בתא.
+  - ציטוט: „The latter are ultimately converted into adenosine triphosphate (ATP), which provides chemical energy to facilitate other biochemical processes in the cell.“
+  - [NobelPrize.org, פרס נובל לרפואה 1953, דף הזוכה](https://www.nobelprize.org/prizes/medicine/1953/krebs/) · שורה 23 · confirmed
+- **c30** לפי אתר פרס נובל, ב-1937 הצליח קרבס להציג תמונה שלמה של חלק חשוב במטבוליזם, מחזור חומצת הלימון.
+  - ציטוט: „in 1937 Hans Krebs was able to present a complete picture of an important part of metabolism—the citric acid cycle.“
+  - [NobelPrize.org, פרס נובל לרפואה 1953, דף הזוכה](https://www.nobelprize.org/prizes/medicine/1953/krebs/) · שורה 23 · confirmed
+- **c38** לפי המחלקה לביוכימיה בקיימברידג', קרבס זכה בפרס נובל לפיזיולוגיה או רפואה ב-1953 על גילוי מחזור חומצת הלימון, במשותף עם פריץ אלברט ליפמן.
+  - ציטוט: „Nobel Prize in Physiology or Medicine 1953 for his discovery of the citric acid cycle, shared with Fritz Albert Lipmann.“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 1 · confirmed
+- **c40** לפי אוניברסיטת פרייבורג, ב-1958 הוענק לקרבס תואר אבירות על ידי המלכה אליזבת השנייה והוא קיבל את התואר סר.
+  - ציטוט: „In 1958 Krebs was knighted by Queen Elizabeth II and received the title Sir.“
+  - [אוניברסיטת פרייבורג, דף על הנס קרבס](https://uni-freiburg.de/en/?p=3780) · שורה 7 · confirmed
+- **c2** לפי רשומת הלאופולדינה, קרבס נולד לאביו היהודי ג'ורג' קרבס, רופא אף אוזן וגרון, ולאמו אלמה.
+  - ציטוט: „Hans Krebs was born to Jewish otolaryngologist Georg Krebs and his wife Alma in Hildesheim, Germany, on 25 August 1900.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 17 · confirmed
+- **c4** לפי הקולג' המלכותי לרופאים, שני הוריו של קרבס היו יהודים ללא זיקה דתית, ואביו היה שקוע לחלוטין בתרבות הגרמנית.
+  - ציטוט: „Both his parents were Jewish but they had no religious association, and particularly his father was completely immersed in German culture.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 10 · confirmed
+- **c5** לפי הלאופולדינה, קרבס היה רופא וביוכימאי גרמני-בריטי.
+  - ציטוט: „Hans Krebs was a German-British physician and biochemist.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 15 · confirmed
+- **c62** לפי אוטוביוגרפיית נובל, קרבס קיבל תואר דוקטור ברפואה מאוניברסיטת המבורג ב-1925.
+  - ציטוט: „he took, in 1925, his M.D. degree at the University of Hamburg“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 2 · confirmed
+- **c63** לפי אוניברסיטת פרייבורג, קרבס קיבל את הדוקטורט שלו בהמבורג ב-1924.
+  - ציטוט: „He earned his doctorate in Hamburg in 1924 and worked as assistant to Otto Warburg“
+  - [אוניברסיטת פרייבורג, דף על הנס קרבס](https://uni-freiburg.de/en/?p=3780) · שורה 4 · confirmed
+- **c6** ב-1926 מונה קרבס לעוזרו של פרופסור אוטו ורבורג במכון קייזר וילהלם לביולוגיה בברלין-דהלם, ונשאר שם עד 1930.
+  - ציטוט: „In 1926 he was appointed Assistant to Professor Otto Warburg at the Kaiser Wilhelm Institute for Biology at Berlin-Dahlem, where he remained until 1930.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 2 · confirmed
+- **c69** לפי ChemistryViews, עבודתו של קרבס התמקדה בשאלה פשוטה לכאורה: כיצד תאים מפרקים חומרי מזון ואילו תוצרי ביניים נוצרים.
+  - ציטוט: „His work remained centered on a seemingly simple question: How do cells break down nutrients and what intermediate products are produced?“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 8 · confirmed
+- **c8** לפי הלאופולדינה, קרבס עשה את ההביליטציה בפרייבורג ב-1932 וגילה יחד עם קורט הנזלייט את מחזור האוריאה (מחזור קרבס-הנזלייט).
+  - ציטוט: „There he habilitated in 1932 and, together with Kurt Henseleit, discovered the urea cycle, also called the Krebs-Henseleit cycle.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 22 · confirmed
+- **c70** לפי הלאופולדינה, מחזור קרבס-הנזלייט (מחזור האוריאה) ומחזור קרבס (מחזור חומצת הלימון) נקראים על שמו.
+  - ציטוט: „The Krebs-Henseleit cycle (urea cycle) and the Krebs cycle (citric acid cycle) are named after him.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 15 · confirmed
+- **c9** לפי הקולג' המלכותי לרופאים, עבודתו על סינתזת השתנן הקנתה לקרבס מיד מוניטין בינלאומי ומינוי כ-Privat Dozent באוניברסיטת פרייבורג.
+  - ציטוט: „This work earned Krebs almost immediately a great international reputation and led to his appointment as Privat Dozent in the University of Freiburg.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 22 · confirmed
+- **c59** לפי הקולג' המלכותי לרופאים, קרבס הציג בטכניקת פרוסות הרקמה מצע חדש המדמה פלזמת דם, ששימש לאחר מכן בהרחבה ברחבי העולם.
+  - ציטוט: „A major advance in this technique was the introduction by Krebs of a new medium, which simulated blood plasma as closely as possible with respect to many of its constituents.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 20 · confirmed
+- **c11** לפי הקולג' המלכותי לרופאים, תוך שלושה חודשים משעלה היטלר לשלטון הודחו או הושעו כל המרצים האקדמיים שהיו בני הגזע היהודי.
+  - ציטוט: „Within three months of Hitler’s assumption of power all academic teachers who were of the Jewish race were either dismissed or placed on leave“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 23 · confirmed
+- **c12** במכתב ממשרד החינוך, שצוטט ב-ChemistryViews, נאמר שכל בני הגזע היהודי המועסקים בשירות המדינה או במוסדות חינוך יושעו עד להחלטה נוספת.
+  - ציטוט: „all members of the Jewish race (regardless of their religion) who are employed in the civil service or educational facilities will be suspended until a further decision is made.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 71 · confirmed
+- **c18** ב-12 באפריל 1933 הושעה קרבס מיידית על ידי דיקן הפקולטה לרפואה, הכירורג א' רהן.
+  - ציטוט: „Immediate suspension of Hans Krebs by the Dean of the Medical Faculty, surgeon E. Rehn.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 70 · confirmed
+- **c10** לפי הלאופולדינה, קרבס, שבא ממשפחת רופאים יהודית, קיבל תחילה חופשה מכופה בעקבות חוק ה-1933.
+  - ציטוט: „Hans Krebs, who came from a Jewish family of doctors, was initially given a leave of absence.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 23 · confirmed
+- **c17** לפי הלאופולדינה, ב-15 ביולי 1933 הודיע רקטור אוניברסיטת פרייבורג לקרבס על פיטוריו הסופיים מכל תפקידי האוניברסיטה.
+  - ציטוט: „On 15 July 1933, the rector of the University of Freiburg finally informed him of his dismissal from all university duties.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 23 · confirmed
+- **c56** ב-22 באפריל 1933 סנגר אלברט סנט-גיורגי על קרבס בקיימברידג' לאחר שהסכים לתת לו דגימה של חומצה אסקורבית.
+  - ציטוט: „Szent-Györgi had agreed to this and also advocated for Krebs in Cambridge.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 77 · confirmed
+- **c57** ב-26 באפריל 1933 הציע אוטו ורבורג לקרבס, אם יאבד את משרתו, לשמש אורח מדעי בברלין עם דירה, חדר עבודה וכ-250 מרק בחודש.
+  - ציטוט: „If you lose your position, I could likely hire you here as a scientific guest and give you an apartment, a study, and about 250 Marks a month.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 89 · confirmed
+- **c23** ב-24 ביוני 1933 הציע הופקינס לקרבס מלגת רוקפלר של 300 לירות בשנה, סכום שלדעתו היה נמוך מדי למדען כמוהו.
+  - ציטוט: „Hopkins is only able to offer a Rockefeller stipend of 300 British pounds (a year!), an amount he considers to be too little for a scientist like Krebs.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 126 · confirmed
+- **c21** לפי JTA, קרבס הורשה להוציא מגרמניה הנאצית רק 10 מרקים, אך הצליח להעביר חלק גדול מציוד המעבדה שלו.
+  - ציטוט: „Krebs was allowed to bring only 10 Marks out of Nazi Germany but fortunately was able to transport much of his laboratory equipment.“
+  - [סוכנות הידיעות היהודית (JTA), הספד: סר הנס קרבס מת בגיל 81](https://www.jta.org/archive/sir-hans-krebs-dead-at-81) · שורה 3 · confirmed
+- **c58** ב-14 ביוני 1933 כתב אביו של קרבס מכתב פרידה ובו ביטא תקווה שבנו יקבל בחו"ל יותר הכרה ומזל ממה שקיבל במולדתו.
+  - ציטוט: „I hope you get even more recognition and luck abroad than you have so far obtained in your homeland!“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 106 · confirmed
+- **c25** לפי ChemistryViews, ב-28 ביוני 1933 עבר קרבס לקיימברידג', והרכישה הראשונה שלו הייתה אופניים משומשים ב-3 לירות.
+  - ציטוט: „Move to Cambridge. His first investment is a used bicycle for 3 pounds.“
+  - [ChemistryViews, על הנס קרבס](https://www.chemistryviews.org/?p=41121) · שורה 128 · confirmed
+- **c64** לפי בית הרנק, זמן קצר לאחר עליית הנאצים לשלטון עזב קרבס, שבא ממשפחה יהודית, את גרמניה ולמד שוב בבריטניה, הפעם ביוכימיה.
+  - ציטוט: „Shortly after the Nazis come to power, Krebs, who stems from a Jewish family, leaves Germany and enrols as a student again in Great Britain, this time in biochemistry.“
+  - [בית הרנק, החברה על שם מקס פלאנק, הנס קרבס](https://www.harnackhaus-berlin.mpg.de/history/science-in-the-lecture-hall/hans-krebs?c=4511342) · שורה 7 · confirmed
+- **c24** לפי המחלקה לביוכימיה בקיימברידג', קרבס הגיע ביולי 1933 ושימש מדגים במחלקה עד 1935, אז עבר לשפילד.
+  - ציטוט: „Krebs arrived in July 1933, becoming a Demonstrator in the Department of Biochemistry, a post he held until 1935 when he moved to Sheffield.“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 3 · confirmed
+- **c60** לפי הקולג' המלכותי לרופאים, אלברט סנט-גיורגי הראה שקצב החמצון בשריר גדל מאוד בהוספת חומצה סוקצינית או חומצות דיקרבוקסיליות קשורות.
+  - ציטוט: „It had also been shown by Albert Szent-Györgyi that the rate of oxidation in muscle preparations was greatly increased by adding succinic acid or related dicarboxylic acids“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 28 · confirmed
+- **c28** לפי המחלקה לביוכימיה בקיימברידג', קרבס וג'ונסון מדדו את הירידה בקצב המטבוליזם של תרחיף שריר חזה יונה טרי וטחון, ומצאו שהוספת מלח של חומצת לימון האריכה את 'חיי' הדגימה פי שלושה.
+  - ציטוט: „They measured the decline in metabolic rate of a suspension of fresh, minced pigeon breast and found that adding a salt of citric acid extended the 'life' of the sample by three-fold.“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 3 · confirmed
+- **c29** לפי המחלקה לביוכימיה בקיימברידג', הם הראו שמעורב מסלול מחזורי שבכל סיבוב מחדש חומצת לימון ומשחרר ATP, מטבע האנרגיה העיקרי של התא.
+  - ציטוט: „They were able to show that a cyclical pathway was involved that with each turn regenerates citric acid and releases ATP, the cell's primary energy currency.“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 3 · confirmed
+- **c61** לפי הקולג' המלכותי לרופאים, סיבוב אחד של המחזור מייצר שתי מולקולות פחמן דו-חמצני ומלווה בצריכת שתי מולקולות חמצן.
+  - ציטוט: „One turn of the cycle brings about the production of two molecules of carbon dioxide associated with the consumption of two molecules of oxygen.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 29 · confirmed
+- **c32** לפי הקולג' המלכותי לרופאים, המחזור אחראי לחמצון רוב המזון לפחמן דו-חמצני ומים, והוא המסלול החימצוני העיקרי ברוב צורות החיים מחיידקים ועד יונקים.
+  - ציטוט: „This cycle is responsible for the oxidation of most of our food to carbon dioxide and water, and is the main oxidative pathway in most forms of life from bacteria to mammals.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 30 · confirmed
+- **c33** לפי הקולג' המלכותי לרופאים, בעורך Nature הודיע לקרבס, בגלל עומס מאמרים, שלא יוכל לפרסם את מכתבו ויעץ לו להגיש אותו למקום אחר.
+  - ציטוט: „The editor of Nature informed Krebs that, owing to congestion of papers, they could not publish his letter at the time, and advised him to submit his paper elsewhere.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 30 · confirmed
+- **c34** לפי הלאופולדינה, בגלל דחיית Nature יכול היה קרבס לפרסם את עבודתו רק בכתב עת פחות יוקרתי.
+  - ציטוט: „This meant that Krebs could only publish his work in a less prestigious journal.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 31 · confirmed
+- **c35** לפי הקולג' המלכותי לרופאים, המאמר נשלח לכתב העת Enzymologia, שפרסם אותו כמה חודשים לאחר ההגשה.
+  - ציטוט: „This paper, or a greatly expanded version of it, was in fact sent to the journal Enzymologia, which published it a few months after submission.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 31 · confirmed
+- **c36** לפי הקולג' המלכותי לרופאים, ניסוח מחזור חומצות הטריקרבוקסיל היה אחד מאבני הדרך החשובות ביותר בהתפתחות הביוכימיה.
+  - ציטוט: „It is no exaggeration to say that the formulation of the tricarboxylic acid cycle was one of the most important milestones in the development of biochemistry.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 31 · confirmed
+- **c45** קרבס קיבל אזרחות בריטית ימים ספורים לאחר פרוץ המלחמה ב-1939, וחלק גדול מפעילותו בשנים שאחר כך היה קשור למאמץ המלחמתי.
+  - ציטוט: „Krebs became a British citizen a few days after the outbreak of war in 1939, and a large part of his activities during the following years was connected with the war effort.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 32 · confirmed
+- **c46** לפי הקולג' המלכותי לרופאים, בעזרת סרבני מצפון קבע קרבס באופן כמותי את הכמות המינימלית של ויטמין C הנחוצה למניעת צפדינה.
+  - ציטוט: „By making use of conscientious objectors, he established quantitatively the minimum amounts of vitamin C required for the prevention of scurvy.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 33 · confirmed
+- **c47** לפי הקולג' המלכותי לרופאים, תוצאות הניסויים של קרבס הראו ש-30 מיליגרם ויטמין C ביום מותירים מרווח ביטחון נרחב.
+  - ציטוט: „especially the fact that 30 milligrams of vitamin C a day allow an ample margin of safety“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 33 · confirmed
+- **c48** לפי הקולג' המלכותי לרופאים, ב-1944 החליטה מועצת המחקר הרפואי להקים באוניברסיטת שפילד יחידה למחקר בחילוף חומרים תאי, בניהולו של קרבס.
+  - ציטוט: „In 1944 the Medical Research Council decided to set up a unit for research in cell metabolism at the University of Sheffield, with Krebs as its director.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 34 · confirmed
+- **c49** לפי אוטוביוגרפיית נובל, ב-1945 הועלה קרבס לדרגת פרופסור ולמנהל יחידת מחקר של מועצת המחקר הרפואי שהוקמה במחלקתו.
+  - ציטוט: „In 1945 this appointment was raised to that of Professor, and of Director of a Medical Research Council’s research unit established in his Department.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 6 · confirmed
+- **c68** קרבס נבחר ב-1947 לחבר החברה המלכותית של לונדון.
+  - ציטוט: „Krebs was elected a Fellow of the Royal Society of London in 1947.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 9 · confirmed
+- **c41** לפי הלאופולדינה, קרבס קיבל פרסים רבים, ובהם פרס לסקר למחקר רפואי בסיסי (1953), המדליה המלכותית (1954) ומדלית קופלי (1961).
+  - ציטוט: „Krebs received numerous other awards, including the Albert Lasker Award for Basic Medical Research (1953), Royal Medal of the Royal Society London (1954), Copley Medal (1961)“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 26 · confirmed
+- **c42** ב-1966 הוכתר קרבס כאזרח כבוד של עיר הולדתו הילדסהיים, לפי הלאופולדינה.
+  - ציטוט: „In 1966, Hans Krebs became an honorary citizen of his native city of Hildesheim.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 19 · confirmed
+- **c43** לפי הלאופולדינה, ב-2012 נקרא רחוב על שמו של קרבס בפרייבורג.
+  - ציטוט: „In addition, a street was named after him in Freiburg in 2012.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 19 · confirmed
+- **c50** ב-1954 מונה קרבס לפרופסור ויטלי לביוכימיה באוניברסיטת אוקספורד.
+  - ציטוט: „In 1954 he was appointed Whitley Professor of Biochemistry in the University of Oxford“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 6 · confirmed
+- **c66** לפי הקולג' המלכותי לרופאים, כנראה לא היה קל לקרבס להשתלב באוקספורד, לפחות בהתחלה.
+  - ציטוט: „Krebs probably found it not too easy to fit into Oxford, at least at first.“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 37 · confirmed
+- **c67** לפי הקולג' המלכותי לרופאים, כשקרבס התייעץ עם רודולף פיטרס לפני המעבר לאוקספורד, פיטרס סבר שקרבס אינו האדם האידיאלי לתפקיד.
+  - ציטוט: „Peters thought that Krebs was not the ideal person for the post“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 36 · confirmed
+- **c51** לפי הקולג' המלכותי לרופאים, בתקופת אוקספורד התגלה מחזור הגליאוקסילאט, שינוי של מחזור חומצת הלימון.
+  - ציטוט: „A major scientific advance made during the Oxford period was the discovery of a new cycle, the glyoxylate cycle, which is a modification of the citric acid cycle“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 38 · confirmed
+- **c52** ב-1957 פרסם קרבס בשיתוף ה' ל' קורנברג סקירה על טרנספורמציות אנרגיה בחומר חי.
+  - ציטוט: „Among his many publications is the remarkable survey of energy transformations in living matter, published in 1957, in collaboration with H. L. Kornberg“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 8 · confirmed
+- **c54** לפי הלאופולדינה, קרבס מת ב-22 בנובמבר 1981 באוקספורד, ועד סמוך למותו היה פעיל מדעית.
+  - ציטוט: „Hans Krebs passed away on 22 November 1981 in Oxford, where he was still scientifically active shortly before his death.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 20 · confirmed
+- **c3** לפי JTA, קרבס היה פליט יהודי מגרמניה שהפך לאחד המדענים המובהקים של בריטניה, ומת באוקספורד בגיל 81.
+  - ציטוט: „Sir Hans Krebs, a German Jewish refugee who became one of Britain’s most distinguished scientists, has died in Oxford at the age of 81.“
+  - [סוכנות הידיעות היהודית (JTA), הספד: סר הנס קרבס מת בגיל 81](https://www.jta.org/archive/sir-hans-krebs-dead-at-81) · שורה 2 · confirmed
+- **c39** לפי JTA, קרבס הוזמן לבריטניה לאחר עליית היטלר לשלטון והיה פרופסור לביוכימיה באוניברסיטאות שפילד ואוקספורד.
+  - ציטוט: „He was invited to Britain after Hitler came to power and became a professor of biochemistry at Sheffield and Oxford Universities.“
+  - [סוכנות הידיעות היהודית (JTA), הספד: סר הנס קרבס מת בגיל 81](https://www.jta.org/archive/sir-hans-krebs-dead-at-81) · שורה 2 · confirmed
+- **c53** לפי הקולג' המלכותי לרופאים, קרבס הכשיר מספר רב של ביוכימאים והשפעתו על התפתחות הביוכימיה, בארץ ובעולם, הייתה עמוקה.
+  - ציטוט: „his influence on the development of biochemistry both nationally and internationally was profound“
+  - [הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס](https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs) · שורה 41 · confirmed
+- **c44** לפי אוניברסיטת פרייבורג, קרבס היה אחד מהחוקרים הגרמנים-יהודים המעטים שהצליחו להמשיך בקריירה ללא הפרעה לאחר גירושם מגרמניה הנאצית.
+  - ציטוט: „Krebs was one of the few German-Jewish scholars who were able to continue their careers without interruption after banishment from Nazi Germany.“
+  - [אוניברסיטת פרייבורג, דף על הנס קרבס](https://uni-freiburg.de/en/?p=3780) · שורה 7 · confirmed
+- **c71** קרבס נישא ב-1938 למרגרט סיסילי פילדהאוס מוויקרסלי שביורקשייר.
+  - ציטוט: „He married Margaret Cicely Fieldhouse, of Wickersley, Yorkshire, in 1938.“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 10 · confirmed
+- **c65** לפי הלאופולדינה, בנו של קרבס, ג'ון קרבס, הוא פרופסור לזואולוגיה באוקספורד וחבר בבית הלורדים.
+  - ציטוט: „His son John Krebs is a zoology professor at Oxford and a member of the House of Lords.“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 18 · confirmed
+- **c15** לפי המחלקה לביוכימיה בקיימברידג', קרבס פוטר ממשרתו במרפאה הרפואית של אוניברסיטת פרייבורג באפריל 1933.
+  - ציטוט: „a post from which he was dismissed in April 1933“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · שורה 3 · confirmed
+- **c14** לפי אוטוביוגרפיית נובל, ביוני 1933 הממשלה הנציונל-סוציאליסטית סיימה את העסקתו של קרבס.
+  - ציטוט: „In June 1933, the National Socialist Government terminated his appointment“
+  - [NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953)](https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/) · שורה 4 · confirmed
+- **c16** לפי הלאופולדינה, קרבס כבר ברח לאנגליה ב-10 ביוני 1933 בגלל החוק נגד מדענים יהודים.
+  - ציטוט: „He had already fled to England on 10 June 1933 for this very reason“
+  - [הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס](https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs) · שורה 23 · confirmed
+- **c-aud-20261128-1** לפי אותו מקור, הם הראו שמעורב כאן מסלול מחזורי.
+  - ציטוט: „They were able to show that a cyclical pathway was involved“
+  - [המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס](https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** בנו, ג'ון קרבס, הוא פרופסור אמריטוס לזואולוגיה באוקספורד וחבר בבית הלורדים.
+  - ציטוט: „Emeritus Professor of Zoology, Department of Biology“
+  - [University of Oxford, Future of Food programme, Professor Lord John Krebs](https://futureoffood.ox.ac.uk/people/john-krebs) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** NobelPrize.org, אוטוביוגרפיה של הנס קרבס (פרס נובל 1953) · official · https://www.nobelprize.org/prizes/medicine/1953/krebs/biographical/
+- **src2** NobelPrize.org, פרס נובל לרפואה 1953, דף הזוכה · official · https://www.nobelprize.org/prizes/medicine/1953/krebs/
+- **src3** ChemistryViews, על הנס קרבס · press · https://www.chemistryviews.org/?p=41121
+- **src4** הקולג' המלכותי לרופאים בלונדון, Inspiring Physicians: סר הנס אדולף קרבס · reference · https://history.rcplondon.ac.uk/inspiring-physicians/sir-hans-adolf-krebs
+- **src5** המחלקה לביוכימיה, אוניברסיטת קיימברידג', הנס אדולף קרבס · organisation · https://www.bioc.cam.ac.uk/about-us/history/nobel-prizes/hans-adolf-krebs
+- **src6** אוניברסיטת פרייבורג, דף על הנס קרבס · organisation · https://uni-freiburg.de/en/?p=3780
+- **src7** הלאופולדינה (האקדמיה הלאומית הגרמנית למדעים), רשומת החבר סר הנס אדולף קרבס · organisation · https://www.leopoldina.org/en/members/member-list/detail/sir-hans-adolf-krebs
+- **src8** סוכנות הידיעות היהודית (JTA), הספד: סר הנס קרבס מת בגיל 81 · press · https://www.jta.org/archive/sir-hans-krebs-dead-at-81
+- **src9** בית הרנק, החברה על שם מקס פלאנק, הנס קרבס · organisation · https://www.harnackhaus-berlin.mpg.de/history/science-in-the-lecture-hall/hans-krebs?c=4511342
+- **src9001** University of Oxford, Future of Food programme, Professor Lord John Krebs · organisation · https://futureoffood.ox.ac.uk/people/john-krebs
+
+## תמונות (5)
+
+- **m1** דיוקן בשחור-לבן של הנס אדולף קרבס, זוכה פרס נובל לפיזיולוגיה או רפואה ב-1953, מביט הצידה ומרכיב משקפיים עגולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hans_Adolf_Krebs.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m2** ארבעה אנשים בלבוש חגיגי משוחחים בחדר; לפי תיאור Commons זהו קבלת פנים לזוכי פרס נובל ב-1953, ובה הנס קרבס ורעייתו מרגרט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fritz_Albert_Lipmann%2C_Hans_Krebs_with_wives_1953.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m3** דיוקן בשחור-לבן של הנס אדולף קרבס, זוכה פרס נובל 1953, בחיתוך צר יותר של אותו צילום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hans_Adolf_Krebs_%28cropped%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** דיוקן נובל הרשמי של הנס קרבס, עם חתימתו בכתב יד מתחת לתמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Krebs_Nobel.jpg · Wikimedia Commons · קרדיט: Nobel Foundation · רישיון: Public domain
+- **m5** תרשים צבעוני של חומרי הביניים במחזור קרבס ושל המולקולות שנוצרות מהם, כגון חומצות אמינו וסטרולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Krebs_cycle_elements_as_precursors.jpg · Wikimedia Commons · קרדיט: Mertmetin96 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m6** פרופ' סיימון פוסטר מאוניברסיטת שפילד מציג את הנס קרבס ואת חשיבותו לעיר שפילד. · https://www.youtube.com/watch?v=eouhDT4_PKA · The University of Sheffield Player
+- **m7** סרטון אנימציה של אוניברסיטת שפילד על הנס קרבס, על מחזור קרבס ועל מורשתו באוניברסיטה. · https://www.youtube.com/watch?v=8cuRVNwrAYg · The University of Sheffield Player
+- **m8** סיכום בן חמש דקות של ניסוי מחזור קרבס ושל הדרך שבה קרבס גילה אותו. · https://www.youtube.com/watch?v=sLu7oGGy2cw · biologyexams4u
+- **m9** סרטון על חייו של סר הנס אדולף קרבס, ביוכימאי יליד גרמניה וזוכה פרס נובל 1953, ועל תגליותיו היסודיות. · https://www.youtube.com/watch?v=KXHFCvPjaJk · Ben Freasier
+- **m10** פרופ' סיימון פוסטר מספר על KrebsFest, אירוע באוניברסיטת שפילד לזכר קרבס, ועל יצירות אמנות שהוזמנו לו במיוחד. · https://www.youtube.com/watch?v=VMjnUF8eYP4 · The University of Sheffield Player
+
+## מחלוקות (4)
+
+- מתי הושעה ופוטר קרבס בפרייבורג?
+  - ChemistryViews: ב-12 באפריל 1933 הושעה מיידית על ידי דיקן הפקולטה לרפואה ‹c18›
+  - המחלקה לביוכימיה בקיימברידג': הוא פוטר ממשרתו במרפאה הרפואית של האוניברסיטה באפריל 1933 ‹c15›
+  - אוטוביוגרפיית נובל: ביוני 1933 סיימה הממשלה הנציונל-סוציאליסטית את העסקתו ‹c14›
+  - הלאופולדינה: ב-15 ביולי 1933 הודיע לו הרקטור על פיטוריו הסופיים ‹c17›
+- באיזו שנה קיבל קרבס את תואר הדוקטור בהמבורג?
+  - אוטוביוגרפיית נובל: ב-1925 ‹c62›
+  - אוניברסיטת פרייבורג: ב-1924 ‹c63›
+- מתי הגיע קרבס לאנגליה ולקיימברידג'?
+  - הלאופולדינה: כבר ב-10 ביוני 1933 ברח לאנגליה ‹c16›
+  - לפי ChemistryViews, ב-28 ביוני 1933 עבר קרבס לקיימברידג', והרכישה הראשונה שלו הייתה אופניים משומשים ב-3 לירות. ‹c25›
+  - המחלקה לביוכימיה בקיימברידג': הוא הגיע ביולי 1933 ‹c24›
+- מתי הוקמה יחידת המחקר בשפילד ומתי נעשה קרבס פרופסור?
+  - הקולג' המלכותי לרופאים: ב-1944 החליטה מועצת המחקר הרפואי להקים את היחידה בניהולו ‹c48›
+  - אוטוביוגרפיית נובל: ב-1945 הועלה לדרגת פרופסור ולמנהל היחידה שהוקמה במחלקתו ‹c49›
+
+## מה לא נמצא
+
+- לפי הקולג' המלכותי לרופאים, קרבס שלח את מכתבו ל-Nature ביוני 1937, והעורך הודיע לו שבגלל עומס מאמרים לא יוכל לפרסמו אז ויעץ לו להגישו למקום אחר; המאמר נשלח ל-Enzymologia, שפרסם אותו כמה חודשים לאחר ההגשה.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.bioc.cam.ac.uk/about-us/history/the-sir-william-dunn-institute/the-academic-as
+- מחלוקת שנרשמה במחקר: תאריך הפיטורים בשנת 1933: אפריל (חופשה כפויה), יוני (לפי נובל) או 15 ביולי (לפי הלאופולדינה)
+- מחלוקת שנרשמה במחקר: תאריך המעבר לשפילד: 1935 לפי נובל ו-RCP, ואילו קיימברידג' מציינת פרופסורה רק ב-1945
+- מחלוקת שנרשמה במחקר: המאמר נדחה לפי הדיווחים בנייצ'ר ופורסם ב-Enzymologia; יש לאמת זאת במקור ראשוני
+- מחלוקת שנרשמה במחקר: קרבס בנה על עבודות קודמות של סנט-ג'ורג'י, קנופ ומרטיוס

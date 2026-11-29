@@ -1,0 +1,389 @@
+# דף מידע: אלברט סבין, בן להורים יהודים מפולין, פיתח חיסון פומי לפוליו שכמעט הכחיד את המחלה
+
+`albert-sabin-oral-polio-vaccine` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c2** סבין נולד להורים יהודים בפולין ב-1906.
+  - ציטוט: „Albert Bruce Sabin was born to Jewish parents in Poland in 1906 and came to the United States in 1921“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 13 · confirmed
+- **c8** סבין קיבל תואר דוקטור לרפואה מאוניברסיטת ניו יורק ב-1931 ומיד החל לחקור את הפוליו.
+  - ציטוט: „He received his M.D. from New York University in 1931 and immediately began research on polio“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 4 · confirmed
+- **c18** הוא התכוון לעשות זאת באמצעות בידוד זן מוטנטי של נגיף הפוליו שאינו מסוגל לגרום למחלה.
+  - ציטוט: „This he intended to accomplish by isolating a mutant form of the polio virus that was incapable of producing the disease.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 10 · confirmed
+- **c20** עד 1957 זיהה סבין שלושה זני נגיף מוחלשים שהיו מוכנים לניסויים קטנים בבני אדם.
+  - ציטוט: „By 1957, Sabin had identified three strains of attenuated viruses that were ready for small experimental trials in humans.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 29 · confirmed
+- **c21** סבין ושותפיו למחקר בלעו בעצמם את הנגיפים החיים הלא-מסוכנים לפני שניסו אותם על אחרים.
+  - ציטוט: „Sabin and his research associates first ingested the live avirulent viruses themselves before they experimented on other human subjects.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 11 · confirmed
+- **c44** החיסון של סבין ניתן דרך הפה ולא נזקק למנות מעקב.
+  - ציטוט: „Sabin’s vaccine could be taken orally and never needed any follow-up doses.“
+  - [Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World](https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/) · שורה 40 · confirmed
+- **c45** החיסון הפומי זול וקל יותר למתן, ולכן מתאים יותר לקמפיינים של חיסון המוני.
+  - ציטוט: „The oral vaccine is cheaper and is easier to administer; therefore, it is more suitable for mass immunization campaigns.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 33 · confirmed
+- **c48** מאז שהחיסון נכנס לשימוש נרחב, הפוליו כמעט הוכחד בחצי הכדור המערבי.
+  - ציטוט: „Since it became widely used, polio has virtually been eradicated from the Western Hemisphere.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 83 · confirmed
+- **c4** סבין נולד ב-26 באוגוסט 1906 בביאליסטוק שבפולין.
+  - ציטוט: „Dr. Sabin was born on August 26, 1906, in Bialystok, Poland.“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 2 · confirmed
+- **c46** לפי EBSCO, בין 1970 ל-1990 מנע החיסון הפומי ברחבי העולם לפי הערכה 5 מיליון מקרי שיתוק.
+  - ציטוט: „Worldwide, the oral vaccine prevented an estimated 5 million cases of paralytic poliomyelitis between 1970 and 1990.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 32 · confirmed
+- **c57** סבין קיבל את מדליית המדע הלאומית מהנשיא ניקסון ב-1970.
+  - ציטוט: „Dr. Sabin received the National Medal of Science from President Nixon in 1970.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 92 · confirmed
+- **c59** רונלד רייגן העניק לסבין ב-1986 את מדליית החירות הנשיאותית.
+  - ציטוט: „The Presidential Medal of Freedom was given to Dr. Sabin by Ronald Reagan in 1986“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 111 · confirmed
+- **c6** לפי Aish, משפחת סבין, כמו יהודים רבים, סבלה מאנטישמיות עזה ואיום האלימות היה תמיד קרוב.
+  - ציטוט: „Like many Jews, the Sabins faced intense anti-Semitism; the threat of violence was never far away.“
+  - [Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World](https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/) · שורה 18 · confirmed
+- **c5** סבין היגר לארצות הברית עם הוריו ב-1921 כדי להימלט מרדיפות המכוונות נגד יהודים.
+  - ציטוט: „He emigrated to the United States with his parents in 1921 in order to avoid the persecutions directed against Jews.“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 2 · confirmed
+- **c3** לפי סמיתסוניאן, סבין וג'ונאס סולק היו שני צעירים יהודים שגדלו באזור ניו יורק בתקופת השפל הגדול.
+  - ציטוט: „They were two young Jewish men who grew up just a few years apart in the New York area during the Great Depression“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 2 · confirmed
+- **c9** במחצית הראשונה של המאה ה-20 חיו האמריקאים בפחד ממחלת הפוליו המשתקת, שלא הבינו אותה ולא ידעו כיצד לבלום אותה.
+  - ציטוט: „Americans lived in fear of the incurable paralytic poliomyelitis (polio) disease, which they barely understood and knew not how to contain.“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 4 · confirmed
+- **c10** בתי חולים רבים סירבו לקבל חולים שהאמינו שנדבקו בפוליו.
+  - ציטוט: „Worse, many hospitals refused to admit patients who were believed to have contracted polio“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 5 · confirmed
+- **c11** בראשית שנות ה-50 נדבקו בפוליו 25,000 עד 50,000 איש בשנה, ו-3,000 מתו ממנו ב-1952.
+  - ציטוט: „By the early 1950s, 25,000 to 50,000 people were becoming infected each year, and 3,000 died from polio in 1952.“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 7 · confirmed
+- **c13** לפי אחד המקורות, בשנות ה-50 שותקו בכל שנה עד כ-16 אלף איש, רובם ילדים.
+  - ציטוט: „By the 1950’s, as many as sixteen thousand individuals, most of them children, were being paralyzed by the disease each year.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 18 · confirmed
+- **c12** הריאות הברזל הצילו חיים אך הפכו לתזכורת חזותית מאיימת להשלכות ההרסניות של המחלה.
+  - ציטוט: „The iron lungs saved lives, but became an intimidating visual reminder of polio’s often devastating effects.“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 5 · confirmed
+- **c16** סבין ופיטר אוליצקי גילו שהפוליו בבני אדם אינו נכנס דרך האף, כפי שהוצע קודם לכן.
+  - ציטוט: „They also discovered that polio in humans does not enter through the nose as previously posited“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 27 · confirmed
+- **c15** סבין ועוזריו נסעו לחדרי מתים באוהיו, באינדיאנה ובמערב וירג'יניה ב-1940 וביצעו נתיחות לאחר המוות של כל קורבן פוליו שיכלו.
+  - ציטוט: „Sabin and his assistants personally travelled to morgues in Ohio, Indiana, and West Virginia during an epidemic in 1940 to perform autopsies on every polio fatality they could.“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · שורה 37 · confirmed
+- **c14** בסינסינטי גילה סבין שנגיף הפוליו לא רק גדל ברקמה עצבית אלא חי גם במעיים הדקים.
+  - ציטוט: „It was there that he proved that polio viruses not only grew in nervous tissue, as was generally assumed, but that they lived in the small intestines.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 8 · confirmed
+- **c17** סבין החליט להפוך את מעי האדם לסביבה עוינת לנגיף הפוליו.
+  - ציטוט: „Sabin resolved to make the human gut a hostile environment for it.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 10 · confirmed
+- **c19** הניסויים כללו כתשעת אלפים קופים ויותר ממאה שימפנזים, ואפשרו לסבין לבודד נגיפי פוליו מוטנטיים נדירים.
+  - ציטוט: „These meticulously performed experiments, which involved approximately nine thousand monkeys and more than one hundred chimpanzees, finally enabled Sabin to isolate rare mutant polioviruses“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 28 · confirmed
+- **c39** לפי הקרן הלאומית לשיתוק ילדים (March of Dimes), סבין קיבל כ-1.5 מיליון דולר למחקר הפוליו בשנים 1952–1961.
+  - ציטוט: „Dr. Sabin received around $1.5 million to support his research on polio from 1952 to 1961.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 36 · confirmed
+- **c22** קבוצת מתנדבים, ובהם אשתו וילדיו של סבין, קיבלה את החיסון בתוצאות מעודדות.
+  - ציטוט: „A small group of volunteers, including Sabin’s own wife and children, were fed the vaccine with promising results.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 29 · confirmed
+- **c23** לפי סמיתסוניאן, סבין ערך ניסויים באסירים בכלא פדרלי בשילִיקוֹת'י שבאוהיו; כל שלושים האסירים פיתחו נוגדנים ואיש לא חלה.
+  - ציטוט: „All thirty prisoners developed antibodies to the virus strains with none taking ill, and the trials were deemed successful.“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 15 · confirmed
+- **c27** לפי טיים, סבין דיווח על נסיגה אחת בלבד: חלק מהנגיף השתנה בגופי הנבדקים לצורה מעט אלימה.
+  - ציטוט: „some of the virus changed in the subjects’ bodies to a somewhat virulent form.“
+  - [TIME archive, Medicine: Next, the Live Vaccine](https://time.com/archive/6826255/medicine-next-live-vaccine) · שורה 12 · confirmed
+- **c79** סבין טען, לפי טיים, שחסינות מפני פוליו נמשכה באסקימואים 40 שנה לאחר המפגש האחרון עם הנגיף.
+  - ציטוט: „In one of their isolated communities immunity against polio was shown to have endured for 40 years after the last previous encounter with the virus.“
+  - [TIME archive, Medicine: Next, the Live Vaccine](https://time.com/archive/6826255/medicine-next-live-vaccine) · שורה 8 · confirmed
+- **c28** סבין היה מוכן למבחנים בקנה מידה גדול, אך לא יכול היה לערוך אותם בארצות הברית.
+  - ציטוט: „At this point Sabin was ready for large-scale tests, but he could not carry them out in the United States.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 11 · confirmed
+- **c29** לפי סמיתסוניאן, ארצות הברית לא התירה ניסויים גדולים יותר, ולכן בדק סבין את החיסון ברוסיה, במזרח גרמניה ובמדינות קטנות יותר בגוש הסובייטי.
+  - ציטוט: „so he tested his vaccine in Russia, East Germany and some smaller Soviet Bloc countries“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 15 · confirmed
+- **c31** לפי אוניברסיטת סינסינטי, מיכאיל צ'ומקוב בדק את החיסון על 10 מיליון ילדים ברוסיה ב-1959, והניסוי הוכיח שהחיסון הפומי בטוח.
+  - ציטוט: „oral vaccine on 10 million children in Russia in 1959. This vaccine trial proved that the oral vaccine was safe to use.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 73 · confirmed
+- **c75** סבין, מסינסינטי, הגיע לישראל כדי לייעץ לרשויות הבריאות הישראליות בשימוש בחיסון.
+  - ציטוט: „Dr. Albert Sabin, of Cincinnati, who developed live polio vaccine, arrived here last night to advise Israeli health authorities on its use.“
+  - [JTA archive, U.S. scientist to advise Israel on use of live polio vaccine](https://www.jta.org/archive/u-s-scientist-to-advise-israel-on-use-of-live-polio-vaccine) · שורה 2 · confirmed
+- **c74** לפי JTA, הניסויים הראשונים בחיסון החי בישראל נערכו בהצלחה בשני יישובים שיתופיים, כך מסר משרד הבריאות.
+  - ציטוט: „The first experiments with live vaccine in Israel have been conducted successfully in two collective settlements, the Ministry of Health revealed today.“
+  - [JTA archive, U.S. scientist to advise Israel on use of live polio vaccine](https://www.jta.org/archive/u-s-scientist-to-advise-israel-on-use-of-live-polio-vaccine) · שורה 2 · confirmed
+- **c76** בשני קיבוצים ישראליים קיבלו מחצית מהילדים חיסון חי ומחציתם מים טהורים; איש לא סבל מתופעות לוואי והחיידקים הדביקו וחיסנו גם אחרים שלא חוסנו.
+  - ציטוט: „In the experiments conducted in two Israeli kibbutzim, half of the children were given live vaccine and half were given pure water.“
+  - [JTA archive, U.S. scientist to advise Israel on use of live polio vaccine](https://www.jta.org/archive/u-s-scientist-to-advise-israel-on-use-of-live-polio-vaccine) · שורה 4 · confirmed
+- **c77** פקידי משרד הבריאות ציינו שישראל אינה מתכוונת להחליף את חיסון סולק בחיסון החי כל עוד המידע עליו לא מתואם על ידי ארגון הבריאות העולמי.
+  - ציטוט: „officials of the Ministry indicated that Israel does not intend substituting the live vaccine for Sal’s shots as long as information on the live vaccine is not coordinated by the World Health Organization“
+  - [JTA archive, U.S. scientist to advise Israel on use of live polio vaccine](https://www.jta.org/archive/u-s-scientist-to-advise-israel-on-use-of-live-polio-vaccine) · שורה 3 · confirmed
+- **c34** בסינסינטי קיבלו הילדים כפית סירופ בטעם דובדבן שהוספו אליו טיפות חיסון, במקום זריקה.
+  - ציטוט: „they received a spoonful of cherry-flavored syrup with drops of the vaccine added“
+  - [Public Library of Cincinnati and Hamilton County, Cincinnati and the Sabin Oral Polio Vaccine](https://chpl.org/blogs/post/cincinnati-polio-vaccine-history/) · שורה 6 · confirmed
+- **c35** לפי ספריית סינסינטי, בשמונה ימים באפריל-מאי 1960 קיבלו כ-80,000 ילדי גן בסינסינטי מנה חינם של החיסון.
+  - ציטוט: „Over the course of eight days, April 25 to May 1,1960, about 80,000 Cincinnati preschool-age children“
+  - [Public Library of Cincinnati and Hamilton County, Cincinnati and the Sabin Oral Polio Vaccine](https://chpl.org/blogs/post/cincinnati-polio-vaccine-history/) · שורה 5 · confirmed
+- **c38** לפי ספריית סינסינטי, בעקבות מבצע החיסון ב-1960 הושמד נגיף הפוליו מאוכלוסיית העיר.
+  - ציטוט: „Due to the 1960 vaccination campaign in Cincinnati, the polio virus was eradicated from the city’s population.“
+  - [Public Library of Cincinnati and Hamilton County, Cincinnati and the Sabin Oral Polio Vaccine](https://chpl.org/blogs/post/cincinnati-polio-vaccine-history/) · שורה 17 · confirmed
+- **c47** מאז השימוש הנרחב בחיסון ירד מספר מקרי השיתוק בארצות הברית בחדות, לפחות מעשרה בשנה בממוצע.
+  - ציטוט: „the number of paralytic poliomyelitis cases in the United States has dropped precipitously, eventually averaging fewer than ten per year“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 32 · confirmed
+- **c49** ב-1994 הוכרז שהפוליו הוכחד ביבשת אמריקה הודות לשני החיסונים.
+  - ציטוט: „In 1994, polio was declared eradicated from the Americas thanks to the two vaccines.“
+  - [American Association of Immunologists, Polio Vaccine: From Basic Research to Near-Eradication, 12.8.2026](https://news.aai.org/2026/08/12/polio-vaccine-from-basic-research-to-near-eradication/) · שורה 52 · confirmed
+- **c65** לפי Aish, יותר מ-100,000 איש כתבו לסבין, וילדי בית ספר התנדבו לעזור לו לספור את המכתבים ולענות להם.
+  - ציטוט: „Over 100,000 people wrote to Dr. Sabin. Local school children volunteered to help him count the letters and reply to them.“
+  - [Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World](https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/) · שורה 47 · confirmed
+- **c80** הצלחת חיסון הפוליו הניבה לסבין כבוד רב בבית ובחו"ל.
+  - ציטוט: „The success of his polio vaccine brought Sabin many honors at home and abroad.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 16 · confirmed
+- **c58** בציטוט הרשמי של הפרס נאמר שהחיסון שלו הסיר את הפוליו כאיום עיקרי על בריאות האדם.
+  - ציטוט: „His vaccine is credited with eliminating polio as a major threat to human health in the official award citation.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 92 · confirmed
+- **c61** ב-2012 נבחר סבין ל"אוהיואני גדול" על עבודתו החלוצית בפיתוח חיסון הפוליו הפומי החי.
+  - ציטוט: „was named as a Great Ohioan for his pioneering work in developing the oral, live polio vaccine that helped eliminate polio from most countries“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 119 · confirmed
+- **c71** לפי מכון סבין, בשנים 1970–1972 כיהן סבין כנשיא מכון ויצמן למדע.
+  - ציטוט: „From 1970 until 1972, Dr. Sabin served as President of the Weizmann Institute of Science“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 8 · confirmed
+- **c73** סבין היה נשיא מכון ויצמן הראשון שנדרש להיות בעצמו מדען.
+  - ציטוט: „He served until 1972 and was the first president required to be a scientist himself.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 95 · confirmed
+- **c78** סבין הפך לתומך שלום ופעל נגד מחלות הבערות והעוני.
+  - ציטוט: „He became an advocate for peace and fought the diseases of ignorance and poverty“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 9 · confirmed
+- **c67** לפי Aish, ב-1983 אובחן סבין כסובל משיתוק עולה.
+  - ציטוט: „In 1983, Dr. Sabin was diagnosed with ascending paralysis“
+  - [Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World](https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/) · שורה 46 · confirmed
+- **c68** סבין מת ב-3 במרץ 1993; אשתו הלואיזה מתה ב-12 באוקטובר 2016.
+  - ציטוט: „Dr. Sabin died on March 3, 1993. His wife, Heloisa, died on October 12, 2016.“
+  - [Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin](https://sabin.org/about/our-history/dr-albert-b-sabin) · שורה 10 · confirmed
+- **c69** מכון סבין לחיסונים הוקם ב-1993 על ידי חברים וקולגות ותיקים בראשות הלואיזה סבין, אלמנתו.
+  - ציטוט: „his longtime friends and colleagues, led by Heloisa Sabin, his widow, and Dr. H.R. Shepherd, the Founding Chairman, established the Sabin Vaccine Institute in 1993“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 116 · confirmed
+- **c51** לעיתים הנגיף החי מתמוטט לצורה גורמת מחלה ועלול לגרום לשיתוק אצל המחוסן.
+  - ציטוט: „Occasionally, the live virus mutates to a disease-causing (virulent) form as it multiplies in the vaccinated person.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 34 · confirmed
+- **c50** ממשלת ארצות הברית המליצה ב-1999 לחזור לחיסון המוזרק כדי למנוע סיכוי שמחוסן ידבק בפוליו מהנגיף המוחלש בחיסון של סבין.
+  - ציטוט: „the U.S. government recommended a return to IPV in 1999 to avoid any chance of a recipient contracting polio from the attenuated virus in the Sabin vaccine“
+  - [American Association of Immunologists, Polio Vaccine: From Basic Research to Near-Eradication, 12.8.2026](https://news.aai.org/2026/08/12/polio-vaccine-from-basic-research-to-near-eradication/) · שורה 52 · confirmed
+- **c52** חיסון סולק זוהם בטעות בנגיפי פוליו חיים ואלימים, שגרמו למוות או למחלה קשה למאות ילדי בית ספר.
+  - ציטוט: „was accidently contaminated with some live virulent polioviruses which subsequently brought death or severe illness to several hundred school children“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 14 · confirmed
+- **c53** לפי AAI, באירוע קאטר 56 ילדים פיתחו שיתוק, וחמישה מהם מתו.
+  - ציטוט: „Worse, 56 children developed the paralytic form of the disease, resulting in five deaths.“
+  - [American Association of Immunologists, Polio Vaccine: From Basic Research to Near-Eradication, 12.8.2026](https://news.aai.org/2026/08/12/polio-vaccine-from-basic-research-to-near-eradication/) · שורה 41 · confirmed
+- **c54** סולק גינה ב-1973 את החיסון של סבין כבלתי בטוח וניסה לשכנע את הציבור לחזור לחיסון שלו.
+  - ציטוט: „in 1973 as being unsafe and tried to persuade the public to use his vaccine again“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 15 · confirmed
+- **c56** לפי סמיתסוניאן, סולק מקבל את הקרדיט על סיום מכת הפוליו משום שחיסונו יצא ראשון לשוק.
+  - ציטוט: „Although Jonas Salk is credited with ending the scourge of polio because his killed-virus vaccine was first to market“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 20 · confirmed
+- **c7** לפי ציר הזמן של אוניברסיטת סינסינטי, משפחת סבין נשארה בביאליסטוק עד 1920 ואז עשתה את המסע המפרך לארצות הברית.
+  - ציטוט: „Albert Sabin’s family remained in Bialystok until 1920 when they made the arduous journey to join the rest of their family in the United States.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 11 · confirmed
+- **c25** לפי AAI, הניסוי הראשון של סבין, בחורף 1954–55, נערך על 30 אסירים בכלא פדרלי באוהיו.
+  - ציטוט: „Sabin’s first trial, in the winter of 1954–55, was on 30 prisoners at the United States Industrial Reformatory in Chilicothe, Ohio“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · שורה 40 · confirmed
+- **c26** לפי טיים ב-1955, מתוך 30 מתנדבים בכלא באוהיו קיבלו 26 טיפה זעירה מזן אחד של נגיף הפוליו.
+  - ציטוט: „Of 30 volunteers (between the ages of 21 and 30), 26 got a minute droplet of a single strain of polio virus“
+  - [TIME archive, Medicine: Next, the Live Vaccine](https://time.com/archive/6826255/medicine-next-live-vaccine) · שורה 11 · confirmed
+- **c24** לפי אנציקלופדיה, בשנים 1955–1957 נתן סבין את החיסון למאות אסירים ללא תופעות לוואי מזיקות.
+  - ציטוט: „For two years (1955-1957) he gave the vaccine to hundreds of prison inmates with no harmful effects.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 11 · confirmed
+- **c30** לפי AAI, שנתיים אחר כך שכנע סבין את ברית המועצות לאפשר ניסוי שדה גדול פי חמישה מניסוי סולק, עם 10 מיליון משתתפים ללא קבוצת ביקורת.
+  - ציטוט: „Sabin was able to convince the Soviet Union to allow a field trial of his live-virus vaccine using five times the number of children involved in the Salk trial“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · שורה 43 · confirmed
+- **c33** לפי אנציקלופדיה, הבדיקות המוצלחות בברית המועצות הגיעו לכ-145 מיליון איש עד 1960.
+  - ציטוט: „The highly successful vaccination tests in the Soviet Union reached about 145 million people by 1960.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 45 · confirmed
+- **c36** לפי אוניברסיטת סינסינטי, ב-24 באפריל 1960 קיבלו יותר מ-20,000 ילדים את החיסון, ותוך שבועיים יותר מ-180,000 ילדי האזור.
+  - ציטוט: „Within two weeks, over 180,000 of the region's children ages 3 months to 6 years received the vaccine.“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · שורה 76 · confirmed
+- **c40** לפי אנציקלופדיה, החיסון הפך זמין לציבור ב-1961 לאחר ארבע שנות ניסויים ברחבי העולם.
+  - ציטוט: „It became available to the public in 1961 following four years of worldwide tests.“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 71 · confirmed
+- **c41** לפי EBSCO, ב-1962 הורשו כל שלושת הזנים של סבין לשימוש כללי על ידי שירות הבריאות הציבורי האמריקאי.
+  - ציטוט: „In 1962, after four years of deliberation by the United States Public Health Service, all three of Sabin’s vaccine strains were licensed for general use.“
+  - [EBSCO Research Starters, Sabin develops oral polio vaccine](https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine) · שורה 30 · confirmed
+- **c43** לפי סמיתסוניאן, ב-1963 הפך החיסון של סבין לחיסון הסטנדרטי ולזה ששימש במאמץ למגר את הפוליו בעולם.
+  - ציטוט: „In 1963, it became the standard vaccine, and the one used in the effort to eradicate polio around the world.“
+  - [Smithsonian Magazine, Salk, Sabin and the Race Against Polio](https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/) · שורה 18 · confirmed
+- **c63** לפי Aish, לא סולק ולא סבין רשמו פטנט על החיסונים, אף שהיו יכולים להתעשר.
+  - ציטוט: „Neither Jonas Salk nor Albert Sabin ever patented their vaccines, even though doing so could have made them unimaginably wealthy.“
+  - [Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World](https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/) · שורה 45 · confirmed
+- **c70** לפי אנציקלופדיה, סבין מונה לנשיא מכון ויצמן בישראל ב-1972 ועזב את התפקיד שנתיים לאחר מכן.
+  - ציטוט: „He was appointed president of the Weizmann Institute in Israel in 1972. Although he left that position two years later“
+  - [Encyclopedia.com, Albert Bruce Sabin](https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin) · שורה 42 · confirmed
+- **c81** אלברט סבין, חוקר רפואי פולני-אמריקאי, ידוע בעיקר כמי שפיתח את חיסון הפוליו הפומי.
+  - ציטוט: „best known for developing the live, orally-administered vaccine“
+  - [The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist](https://jewishpress.com/?p=16454) · שורה 5 · confirmed
+- **c82** אלברט סבין, חוקר רפואי פולני-אמריקאי, ידוע בעיקר כמי שפיתח את חיסון הפוליו הפומי.
+  - ציטוט: „the development of the oral polio vaccine“
+  - [The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist](https://libapps.libraries.uc.edu/liblog/?p=8015) · שורה 2 · confirmed
+- **c83** ב-1986 העניק לו רונלד רייגן את מדליית החירות הנשיאותית, ובאותה שנה קיבל על החיסון את עיטור ידידות העמים של ברית המועצות.
+  - ציטוט: „The Presidential Medal of Freedom was given to Dr. Sabin by Ronald Reagan in 1986“
+  - [The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist](https://libapps.libraries.uc.edu/liblog/?p=8015) · שורה 7 · confirmed
+- **c84** ב-1986 העניק לו רונלד רייגן את מדליית החירות הנשיאותית, ובאותה שנה קיבל על החיסון את עיטור ידידות העמים של ברית המועצות.
+  - ציטוט: „Order of the Friendship Among Peoples Medal in 1986, its highest civilian honor.“
+  - [The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist](https://jewishpress.com/?p=16454) · שורה 13 · confirmed
+- **c85** ב-1983 חלה סבין במחלה שגרמה לו שיתוק.
+  - ציטוט: „After Sabin developed calcification of the cervical spine in 1983“
+  - [The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist](https://jewishpress.com/?p=16454) · שורה 41 · confirmed
+- **c-aud-20261127-1** החיסון ניתן דרך הפה, בסדרה ראשונית של שלוש מנות.
+  - ציטוט: „Approximately 50% of vaccine recipients develop antibody to all three serotypes after a single dose of OPV“
+  - [CDC MMWR (ACIP), Poliomyelitis Prevention in the United States](https://www.cdc.gov/mmwr/preview/mmwrhtml/00046568.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי JTA בנובמבר 1972, הוא פרש מהנשיאות ב-1 בינואר 1973, אחרי כשלוש שנים בתפקיד
+  - ציטוט: „will retire Jan. 1, 1973 from the presidency of the Weizmann Institute of Science“
+  - [JTA, Sabin to Retire as Weizmann Institute President; Ill Health Cited as Reason, 29 Nov 1972](https://www.jta.org/archive/sabin-to-retire-as-weizmann-institute-president-ill-health-cited-as-reason) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** באוקטובר 1956 דיווח שפיתח חיסון משלושה זנים מוחלשים, שניתן דרך הפה ליותר מ-50 מתנדבים.
+  - ציטוט: „when it was administered orally to over 50 volunteers“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ציר הזמן של אוניברסיטת סינסינטי: סבין ופיטר אוליצקי, במחקרם המשותף בשנים 1934–1937
+  - ציטוט: „They also discovered that polio in humans does not enter through the nose as previously posited“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק בנתיחות בסינסינטי ב-1940 אישרו סבין ועוזריו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף
+  - ציטוט: „the poliovirus entered the body via the gastrointestinal tract rather than the nasal route“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי מכון ההיסטוריה של המדע, יותר מ-15 מיליון איש בברית המועצות ב-1959, ועוד כ-77 מיליון ילדים עד סוף 1960
+  - ציטוט: „an additional 77 million children in the Soviet Union“
+  - [Science History Institute, Distillations, Political Ills](https://www.sciencehistory.org/stories/magazine/political-ills/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** גם לחיסון המתחרה היו כשלים. ב-1955 שחררה חברת קאטר מנות של חיסון סולק שהנגיף בהן לא הומת כראוי, והן הכילו נגיף פוליו חי.
+  - ציטוט: „Cutter Laboratories had released a batch of 120,000 doses of the IPV that contained live poliovirus.“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** אלברט סבין נולד ב-26 באוגוסט 1906 בביאליסטוק, שהייתה אז חלק מהאימפריה הרוסית וכיום היא בפולין, להורים יהודים.
+  - ציטוט: „born August 26, 1906 in Bialystok which was then a part of Russia“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** הוא נולד להורים יהודים בביאליסטוק, אז חלק מרוסיה וכיום בפולין, ב-1906. ב-1931 קיבל תואר דוקטור לרפואה מאוניברסיטת ניו יורק, ומיד החל לחקור את הפוליו.
+  - ציטוט: „born August 26, 1906 in Bialystok which was then a part of Russia“
+  - [University of Cincinnati Libraries, Biographical Timeline of Sabin](https://sites.libraries.uc.edu/sabin/time-line) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-10** לפי AAI, באירוע קאטר פיתחו 56 ילדים מחוסנים שיתוק, וחמישה מהם מתו; עוד חמישה ילדים מתו ו-113 שותקו אחרי שנדבקו ממחוסנים.
+  - ציטוט: „Another five children died and 113 were paralyzed after contracting polio from one of the vaccine recipients.“
+  - [AAI, Polio: Part III—The Vaccine](https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-11** ב-1971 העניק לו הנשיא ניקסון את מדליית המדע הלאומית לשנת 1970.
+  - ציטוט: „culminating in the development of the vaccine which has eliminated poliomyelitis as a major threat to human health“
+  - [The American Presidency Project, Remarks Presenting the National Medal of Science Awards for 1970, May 21, 1971](https://www.presidency.ucsb.edu/documents/remarks-presenting-the-national-medal-science-awards-for-1970) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src2** Smithsonian Magazine, Salk, Sabin and the Race Against Polio · press · https://www.smithsonianmag.com/history/salk-sabin-and-the-race-against-polio-169813703/
+- **src3** Sabin Vaccine Institute, The Legacy of Dr. Albert B. Sabin · organisation · https://sabin.org/about/our-history/dr-albert-b-sabin
+- **src4** Encyclopedia.com, Albert Bruce Sabin · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/albert-bruce-sabin
+- **src5** EBSCO Research Starters, Sabin develops oral polio vaccine · reference · https://www.ebsco.com/research-starters/history/sabin-develops-oral-polio-vaccine
+- **src6** Aish.com, Eradicating Polio: When Two Jewish Researchers Changed the World · press · https://aish.com/eradicating-polio-when-two-jewish-researchers-changed-the-world/
+- **src7** University of Cincinnati Libraries, Biographical Timeline of Sabin · organisation · https://sites.libraries.uc.edu/sabin/time-line
+- **src8** AAI, Polio: Part III—The Vaccine · organisation · https://www.aai.org/About/History/History-Articles-Keep-for-Hierarchy/Polio-Part-III%E2%80%94The-Vaccine
+- **src9** TIME archive, Medicine: Next, the Live Vaccine · press · https://time.com/archive/6826255/medicine-next-live-vaccine
+- **src10** JTA archive, U.S. scientist to advise Israel on use of live polio vaccine · press · https://www.jta.org/archive/u-s-scientist-to-advise-israel-on-use-of-live-polio-vaccine
+- **src11** Public Library of Cincinnati and Hamilton County, Cincinnati and the Sabin Oral Polio Vaccine · organisation · https://chpl.org/blogs/post/cincinnati-polio-vaccine-history/
+- **src12** American Association of Immunologists, Polio Vaccine: From Basic Research to Near-Eradication, 12.8.2026 · organisation · https://news.aai.org/2026/08/12/polio-vaccine-from-basic-research-to-near-eradication/
+- **src13** The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist · press · https://jewishpress.com/?p=16454
+- **src14** The Jewish Press: Albert Sabin, Eminent Virologist and Passionate Zionist · press · https://libapps.libraries.uc.edu/liblog/?p=8015
+- **src9001** CDC MMWR (ACIP), Poliomyelitis Prevention in the United States · official · https://www.cdc.gov/mmwr/preview/mmwrhtml/00046568.htm
+- **src9002** JTA, Sabin to Retire as Weizmann Institute President; Ill Health Cited as Reason, 29 Nov 1972 · press · https://www.jta.org/archive/sabin-to-retire-as-weizmann-institute-president-ill-health-cited-as-reason
+- **src9003** Science History Institute, Distillations, Political Ills · organisation · https://www.sciencehistory.org/stories/magazine/political-ills/
+- **src9004** The American Presidency Project, Remarks Presenting the National Medal of Science Awards for 1970, May 21, 1971 · official · https://www.presidency.ucsb.edu/documents/remarks-presenting-the-national-medal-science-awards-for-1970
+
+## תמונות (25)
+
+- **m1** צילום שחור-לבן של אלברט סייבין יושב ליד מיקרוסקופ במעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Bruce_Sabin_in_EID_Journal.jpg · Wikimedia Commons · קרדיט: Not stated · רישיון: Public domain
+- **m2** אלברט סייבין ורעייתו יוצאים מבניין בסלסומג'ורה טרמה שבאיטליה, ואנשים מוחאים כפיים סביבם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sabin_Salsomaggiore_Terme.jpg · Wikimedia Commons · קרדיט: Collezione Biblioteca Comunale G.D. Romagnosi, Salsomaggiore Terme · רישיון: Public domain
+- **m4** אלברט סייבין ורעייתו אלואיסה בטקס נישואיהם ב-1972, בצילום ישן מעיתון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Sabin_1972.jpg · Wikimedia Commons · קרדיט: Marc7000 · רישיון: CC0
+- **m5** בניין בית החולים לילדים על שם אלברט סייבין בפורטלזה שבברזיל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hospital_Infantil_Albert_Sabin.jpg · Wikimedia Commons · קרדיט: Jangadeiro Online · רישיון: CC BY-SA 3.0 br
+- **m6** פסל ראש של אלברט סייבין במכון בוטנטן בסאו פאולו, ולצדו שלט הסבר בפורטוגזית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Instituto_Butantan_2016_085_-_Albert_Sabin.jpg · Wikimedia Commons · קרדיט: Photograph by Mike Peel (www.mikepeel.net). · רישיון: CC BY-SA 4.0
+- **m7** מצבת קברו של סייבין בבית הקברות הלאומי ארלינגטון, ועליה הכיתוב "סגן-אלוף, חיל הרפואה".
+  - מקור: https://commons.wikimedia.org/wiki/File:Lt._Col._Albert_B._Sabin_%2818974711170%29.jpg · Wikimedia Commons · קרדיט: Arlington National Cemetery · רישיון: Public domain
+- **m8** קבוצת אנשים עומדת מול קיר עם פסלי ראש בטקס היכל התהילה של הקרן לשיתוק ילדים בוורם ספרינגס ב-1958; בין המשתתפים סייבין, אלינור רוזוולט, יונאס סולק ובזיל או'קונור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt%2C_Albert_Sabin%2C_Jonas_Salk%2C_and_Basil_O%27Connor_at_The_Infantile_Paralysis_Hall_of_Fame_in_Warm..._-_NARA_-_196188.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m10** אלברט סייבין לוחץ יד למוריס סטרונג, מזכ"ל וועידת ריו-92, ליד כרזה עם כדור הארץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albert_Sabin_e_Maurice_Strong_conversam_%E2%80%93_Rio-92_%E2%80%93_1992_%E2%80%93_Guilherme_Pinto.jpeg · Wikimedia Commons · קרדיט: Guilherme Pinto · רישיון: Public domain
+- **m11** לוח שיש באיטלקית בגן בפירנצה, שהוצב ב-1992 ומודה לפלמינג ולסייבין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Borgo_allegri%2C_giardino_di_borgo_allegri%2C_lapide_a_fleming_e_sabin%2C_1992%2C_02.jpg · Wikimedia Commons · קרדיט: Francesco Bini · רישיון: CC BY-SA 4.0
+- **m12** רוברט גאלו (משמאל) ואלברט סייבין (מימין) מחייכים במשרד, בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gallo%2C_Robert_C._and_Sabin%2C_Albert_b..jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m13** סייבין וגאלו יושבים על ספה ושוחחים, ומאחוריהם לוחות הוקרה על הקיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gallo%2C_Robert_and_Sabin%2C_Albert.jpg · Wikimedia Commons · קרדיט: Unknown photographer · רישיון: Public domain
+- **m19** בטקס הענקת תארים במכון ויצמן, בוגרת לוחצת יד לגבר בגלימה אקדמית ומקבלת גליל תעודה; הנשיא בטקס היה אלברט סבין
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL45782637%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m20** אלברט סבין, נשיא מכון ויצמן, בגלימת טקס, יושב על הבמה ליד גבר בחליפה בטקס במכון
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL45782688%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m21** בטקס במכון ויצמן, הבוגרים יושבים בגלימות על הבמה ואיש בגלימה עומד ליד הדוכן, מתחת לשלט המכון
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL61530851%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m22** שלושה גברים יושבים על במת הטקס במכון ויצמן; מימין סבין בגלימה עם סמל המכון
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL61530914%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m23** איש בגלימת טקס נואם ליד הדוכן במכון ויצמן, מתחת לדיוקן גדול ולשלט המכון
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL61531322%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m26** בטקס במכון ויצמן, בוגר מקבל את התעודה מאיש בגלימה, ובצד גליל תעודות מוכנים על הדוכן
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Feinberg_Graduate_School_of_the_Weizmann_Institute_recently_awarded_42_PhD%27s_and_17_M.Sc._Degrees_%28FL61531603%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m27** מצבת קברו של אלברט ב. סבין, סגן-אלוף בחיל הרפואה של צבא ארצות הברית (1906–1993), בבית הקברות הלאומי ארלינגטון
+  - מקור: https://commons.wikimedia.org/wiki/File:180227_social-media-images_albert-sabin.jpg · Wikimedia Commons · קרדיט: Arlington National Cemetery · רישיון: Public domain
+- **m28** בניין התיכון המדעי על שם א. ב. סבין בבולוניה שבאיטליה, כפי שהוא נראה מהרחוב
+  - מקור: https://commons.wikimedia.org/wiki/File:LiceoSabin_VistaMatteotti.jpg · Wikimedia Commons · קרדיט: RicCianc · רישיון: CC BY-SA 4.0
+- **m30** חיסון מוזרק מודרני נגד פוליו מומת, במזרק מוכן ובאריזתו
+  - מקור: https://commons.wikimedia.org/wiki/File:Boostrix-IPV_vaccine.jpg · Wikimedia Commons · קרדיט: Whispyhistory · רישיון: CC BY-SA 4.0
+- **m31** טיפות חיסון פוליו על קוביות סוכר בלשכת הבריאות בבון, גרמניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025952-0015%2C_Bonn%2C_Gesundheitsamt%2C_Schutzimpfung.jpg · Wikimedia Commons · קרדיט: Jens Gathmann · רישיון: CC BY-SA 3.0 de
+- **m32** מדען ב-CDC בכפפות מעבדה מבצע בדיקה מולקולרית לסוגי נגיף הפוליו
+  - מקור: https://commons.wikimedia.org/wiki/File:Cdc-wDxFn_dBEC0-unsplash.jpg · Wikimedia Commons · קרדיט: Centers for Disease Control and Prevention (CDC)/ Holly Patrick, MS, MPH · רישיון: Public domain
+- **m35** ג'ונאס סולק משוחח עם דוד בן-גוריון בירושלים, 1 במאי 1959
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Gurion_-_Jonas_Salk_-_Jerusalem_1959.jpg · Wikimedia Commons · קרדיט: Fritz Cohen · רישיון: Public domain
+- **m36** ג'ונאס סולק, מפתח חיסון הפוליו המוזרק, בשדה התעופה בקופנהגן, מול מטוסי SAS
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Jonas_Edward_Salk%2C_creator_of_Salk_polio_vaccine%2C_at_Copenhagen_Airport.jpg · Wikimedia Commons · קרדיט: SAS Scandinavian Airlines · רישיון: Public domain
+- **m37** ג'ונאס סולק, אלינור רוזוולט ובייזיל או'קונור ליד פסלי ראשים בהיכל התהילה של הקרן לשיתוק ילדים בוורם ספרינגס, ג'ורג'יה
+  - מקור: https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt%2C_Jonas_Salk%2C_and_Basil_O%27Connor_at_The_Infantile_Paralysis_Hall_of_Fame_in_Warm_Springs%2C_Georgia_-_NARA_-_196184.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m14** כתבת ארכיון של תחנת WCPO על סייבין, חוקר בית החולים לילדים שחיסונו הפומי הציל מיליוני ילדים משיתוק ומוות. · https://www.youtube.com/watch?v=CczONxBOF_8 · WCPO 9
+- **m15** כתבת ארכיון של WCPO על "יום ראשון של סייבין" בסינסינטי, שבו קיבלו ילדים את החיסון הפומי בהפצתו הציבורית הראשונה בארצות הברית. · https://www.youtube.com/watch?v=zoPlMOQR-z4 · WCPO 9
+- **m16** צילומי ארכיון של ניסוי המוני בחיסון הפוליו הפומי של סייבין במחוז דייד. · https://www.youtube.com/watch?v=AfilVwOGyak · CriticalPast
+- **m17** סרט תיעודי קצר מ-1993, "אלברט סייבין: חיים במדע", שהפיקו אנשי המרכז לביואתיקה באוניברסיטת ניו יורק. · https://www.youtube.com/watch?v=jfaoDW1gyuM · NYU Center for Bioethics
+- **m18** קטע מראיון היסטוריה בעל פה עם סייבין מ-1979, שערכו ד"ר בניסון וד"ר פלסון במרכז וינקלר של אוניברסיטת סינסינטי. · https://www.youtube.com/watch?v=IwDx3-A7IBY · UCWinklerCenter
+
+## מחלוקות (7)
+
+- באיזו שנה היגרה משפחת סבין לארצות הברית?
+  - לפי מכון סבין, המשפחה היגרה לארצות הברית ב-1921 ‹c5›
+  - לפי ציר הזמן של אוניברסיטת סינסינטי, המשפחה נשארה בביאליסטוק עד 1920, ואז יצאה למסע המפרך לארצות הברית ‹c7›
+- כמה אסירים השתתפו בניסויים הראשונים?
+  - לפי סמיתסוניאן, שלושים אסירים בכלא בשיליקות'י, וכולם פיתחו נוגדנים ‹c23›
+  - לפי AAI, הניסוי הראשון, בחורף 1954–55, נערך על 30 אסירים בכלא פדרלי באוהיו ‹c25›
+  - לפי טיים ב-1955, מתוך 30 מתנדבים בכלא באוהיו, 26 קיבלו טיפה זעירה מזן אחד של הנגיף ‹c26›
+  - לפי אנציקלופדיה, בשנים 1955–1957 נתן סבין את החיסון למאות אסירים, ללא תופעות לוואי מזיקות ‹c24›
+- כמה אנשים חוסנו בברית המועצות ובמקומות אחרים?
+  - לפי AAI, סבין שכנע את ברית המועצות לאפשר ניסוי שדה עם 10 מיליון משתתפים, גדול פי חמישה מניסוי סולק, ללא קבוצת ביקורת ‹c30›
+  - לפי אוניברסיטת סינסינטי, 10 מיליון ילדים ברוסיה ב-1959 ‹c31›
+  - לפי מכון ההיסטוריה של המדע, יותר מ-15 מיליון איש בברית המועצות ב-1959, ועוד כ-77 מיליון ילדים עד סוף 1960 ‹c33, c-aud-20261127-6›
+- כמה ילדים חוסנו בסינסינטי ב-1960?
+  - לפי ספריית סינסינטי, כ-80,000 ילדי גן בשמונה ימים באפריל-מאי ‹c35›
+  - לפי אוניברסיטת סינסינטי, יותר מ-20,000 ילדים ב-24 באפריל, ותוך שבועיים יותר מ-180,000 ילדי האזור ‹c36›
+- מתי אושר החיסון בארצות הברית או הפך לסטנדרטי?
+  - לפי אנציקלופדיה, החיסון הפך זמין לציבור ב-1961, אחרי ארבע שנות ניסויים ברחבי העולם ‹c40›
+  - לפי EBSCO, ב-1962 הורשו כל שלושת הזנים לשימוש כללי על ידי שירות הבריאות הציבורי האמריקאי ‹c41›
+  - לפי סמיתסוניאן, ב-1963 הפך החיסון לסטנדרטי, ולזה ששימש במאמץ העולמי למגר את הפוליו ‹c43›
+- מתי כיהן סבין כנשיא מכון ויצמן?
+  - לפי מכון סבין, בשנים 1970–1972 ‹c71›
+  - לפי JTA בנובמבר 1972, הוא פרש מהנשיאות ב-1 בינואר 1973, אחרי כשלוש שנים בתפקיד ‹c70, c-aud-20261127-2›
+- מי גילה שנגיף הפוליו אינו נכנס לגוף דרך האף, ומתי?
+  - ציר הזמן של אוניברסיטת סינסינטי: סבין ופיטר אוליצקי, במחקרם המשותף בשנים 1934–1937 ‹c-aud-20261127-4›
+  - AAI: הניסוי עם אוליצקי ב-1936 נראה כמאשר שהפוליו היא מחלה של מערכת העצבים בלבד; רק בנתיחות בסינסינטי ב-1940 אישרו סבין ועוזריו שהנגיף נכנס דרך מערכת העיכול ולא דרך האף ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 11 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.britannica.com/biography/Albert-Bruce-Sabin
+- מחלוקת שנרשמה במחקר: שנת ההגירה לארה"ב: 1921 לעומת 1922 לפי מקורות שונים
+- מחלוקת שנרשמה במחקר: תחילת נשיאות מכון ויצמן: 1969 לעומת 1970
+- מחלוקת שנרשמה במחקר: מספר הילדים שחוסנו בסינסינטי ב-1960: כ-80 אלף לעומת כ-180 אלף
+- מחלוקת שנרשמה במחקר: היקף הניסויים העולמיים: כ-80 מיליון ילדים לעומת למעלה מ-100 מיליון בני אדם
+- מחלוקת שנרשמה במחקר: המחלה לא מוגרה לחלוטין; 'כמעט מיגר' הוא הניסוח המדויק, ולחיסון הפומי יש גם סיכון נדיר לפוליו הנגזר מהחיסון

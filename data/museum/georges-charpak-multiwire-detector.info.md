@@ -1,0 +1,392 @@
+# דף מידע: ז'ורז' שרפק, ניצול דכאו, המציא גלאי חלקיקים רב-חוטי וזכה בפרס נובל
+
+`georges-charpak-multiwire-detector` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (79)
+
+- **c13** הוריו של שרפק ואחיו הצעיר עזבו את פולין והתיישבו בפריז ב-1932.
+  - ציטוט: „Les parents de Georges et son jeune frère Saül, dit André, quittent la Pologne et s’installent à Paris en 1932.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c15** אחרי הכיבוש הגרמני ב-1940 נקלעה המשפחה לרדיפת היהודים, אך סירבה לענוד את הטלאי הצהוב וחיה בשמות בדויים.
+  - ציטוט: „They were caught up in the persecution of Jews after the German occupation of 1940, but refused to wear the yellow star and lived under false names.“
+  - [Times Higher Education, Georges Charpak, 1924-2010](https://www.timeshighereducation.com/node/105781) · שורה 9 · confirmed
+- **c18** ב-15 בפברואר 1943 התגייס שרפק לתנועת ההתנגדות הפנימית הצרפתית 'פרנק-טיר א פרטיזן'.
+  - ציטוט: „s’engage dans le mouvement de résistance intérieure française Francs-Tireurs et Partisans“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c20** שרפק נעצר ב-10 באוגוסט 1943 בידי המשטרה הצרפתית במונפלייה.
+  - ציטוט: „Georges Charpak est arrêté le 10 août 1943 par la police française à Montpellier.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c26** שרפק נכלא בידי שלטונות וישי ב-1943 ונשלח למחנה הריכוז דכאו.
+  - ציטוט: „he was imprisoned by the Vichy authorities in 1943 and deported to the Dachau concentration camp“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 6 · confirmed
+- **c2** ב-1968 פיתח ז'ורז' שרפק את החדר הפרופורציונלי הרב-חוטי, דרך יעילה יותר לגלות חלקיקים.
+  - ציטוט: „In 1968 Georges Charpak developed the multiwire proportional chamber, which represented a more effective way of detecting particles.“
+  - [NobelPrize.org, עמוד הזוכה ז'ורז' שרפק](https://nobelprize.org/laureate/142) · שורה 9 · confirmed
+- **c71** שרפק הצטרף ל-CERN ב-1959 ופרש ממנו ב-1991.
+  - ציטוט: „before joining CERN in 1959, from which he retired in 1991“
+  - [Physics World, Georges Charpak 1924-2010](https://physicsworld.com/a/georges-charpak-1924-2010/) · שורה 9 · confirmed
+- **c40** ההתקן אפשר לרשום עד מיליון מסלולי חלקיקים בשנייה במקום מעטים.
+  - ציטוט: „It allowed scientists to record up to 1 million particle tracks per second rather than just a few.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 6 · confirmed
+- **c48** בין הגילויים שנעשו בהתקנים המבוססים על החדר הרב-חוטי: חלקיקי W ו-Z ב-CERN וקווארק הטופ בפרמילאב.
+  - ציטוט: „were the elementary particles known as W and Z, both found at CERN, and the top quark detected at Fermilab in Chicago“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 7 · confirmed
+- **c1** הנימוק לפרס נובל של שרפק: על המצאתו ופיתוחו של גלאי חלקיקים, ובפרט החדר הפרופורציונלי הרב-חוטי.
+  - ציטוט: „for his invention and development of particle detectors, in particular the multiwire proportional chamber“
+  - [NobelPrize.org, עמוד הזוכה ז'ורז' שרפק](https://nobelprize.org/laureate/142) · שורה 6 · confirmed
+- **c37** אחרי שהחל לעבוד ב-CERN בז'נבה ב-1959, עבר שרפק להתמקד בפיזיקת חלקיקים באנרגיה גבוהה.
+  - ציטוט: „After Georges went to work at CERN in Geneva in 1959, he switched his scientific interest to high-energy particle physics.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 5 · confirmed
+- **c72** גלאי עיוור להדרונים הודגם ב-CERN ב-13 באוקטובר 1992, יום לפני שהוכרז על זכייתו של שרפק בנובל.
+  - ציטוט: „They demonstrated it in a particle beam at CERN on 13 October 1992—the day before the Royal Swedish Academy of Sciences announced that Georges had been awarded the Nobel Prize in Physics“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 11 · confirmed
+- **c6** שרפק סיפר שהמשפחה הייתה יהודית בעיקרה ודיברה יידיש כמו כל תושבי סרני, העיירה שבה נולד בפועל לדבריו.
+  - ציטוט: „Nous étions surtout juifs et nous parlions yiddish comme tous les gens de Sarny, le Shtetl où je suis réellement né“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c12** שרפק תיאר את העיירה כמקום שבו התנאים שנכפו על היהודים, שהיוו שלושה רבעים מהאוכלוסייה, היו קשים.
+  - ציטוט: „C’était une petite ville où les conditions faites aux juifs, qui représentaient les trois quarts de la population, étaient difficiles.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c14** שרפק הגיע לצרפת עם הוריו כשהיה בן שבע.
+  - ציטוט: „Charpak came to France with his parents when he was seven years old.“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 6 · confirmed
+- **c16** ב-15 ביולי 1942 הזהיר חבר את שרפק מפני פשיטה שתוכננה ל-16 ביולי (מצוד ה'ולודרום ד'איב'), ושרפק התריע בפני בת דודתו.
+  - ציטוט: „Le 15 juillet 1942 Jean Demarq, dont le père est policier, prévient Georges qu’une rafle est prévue le 16 juillet 1942“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c17** משפחת שרפק עזבה את פריז עם מסמכים מזויפים על שם שרפנטייה.
+  - ציטוט: „La famille Charpak est hébergée chez Alain Durvie dès le 15 juillet, et quitte Paris le lendemain munie de faux papiers au nom de Charpentier.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c19** שרפק ארגן מרד של חיילים במחנה נוער והפיץ כרוזים נגד ממשלת וישי וגיוס העבודה הכפוי.
+  - ציטוט: „Georges Charpak organise la rébellion des soldats du chantier de jeunesse et met en place la distribution de tracts à l’école des cadres des chantiers de Jeunesse.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c21** ב-23 בדצמבר 1943 נידון שרפק לקנס של 2000 פרנק ולשנתיים מאסר בגין פעילות קומוניסטית.
+  - ציטוט: „Il est déféré devant la cour spéciale et condamné le 23 décembre 1943 à 2000 francs d’amende et deux ans de prison pour menées communistes.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c22** בבית הסוהר במונפלייה השתתף שרפק במרד אסירים שסירבו להעברת שניים מהם לגרמניה.
+  - ציטוט: „Dans la nuit du 20 au 21 décembre il participe à la prison de Montpellier à la révolte des prisonniers qui refusent le départ de deux d’entre eux pour l’Allemagne.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c23** בכלא המרכזי של אייס לימד שרפק את חבריו פיזיקה ומתמטיקה.
+  - ציטוט: „Georges Charpak dispense des cours de physique et mathématiques à ses compagnons.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c24** שרפק השתתף ב-19 בפברואר 1944 בניסיון בריחה קולקטיבי כדי להצטרף ללוחמי המחתרת.
+  - ציטוט: „Il participe le 19 février 1944 à la tentative d’évasion collective afin de rejoindre les maquis.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c25** בעקבות כישלון הבריחה, ב-23 בפברואר 1944 הוצאו להורג 12 אנשים.
+  - ציטוט: „En représailles 12 hommes sont fusillés le 23 février 1944.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 4 · confirmed
+- **c27** ב-30 במאי 1944 נמסר שרפק לשלטונות הגרמנים, שהובילו אותו לקומפייאן.
+  - ציטוט: „Il est remis le 30 mai 1944 aux autorités allemandes qui le conduisent à Compiègne.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c28** שרפק הגיע לדכאו ב-20 ביוני 1944 ונרשם שם תחת המספר 73251.
+  - ציטוט: „il arrive au camp de concentration nazi de Dachau le 20 juin 1944, il y est enregistré sous le matricule 73251.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c29** במחנה המשנה לנדסברג בנו האסירים מסלול המראה למטוסי סילון בעזרת את ומכוש.
+  - ציטוט: „Les déportés y construisent, avec pelles et pioches, une piste d’envol pour les avions à réaction.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c30** בזמן צעדת המוות נבחר שרפק לחפור את בורות הקבורה למתים.
+  - ציטוט: „Georges Charpak est désigné pour creuser les fosses pour les morts.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c31** שרפק שוחרר ב-30 באפריל 1945 באלך.
+  - ציטוט: „Georges Charpak est libéré le 30 avril 1945 à Allach.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c33** שרפק כתב שהפיזיקה מילאה את זיכרונו ועזרה לו להדחיק את מה שבחר לקבור.
+  - ציטוט: „La physique à fort opportunément rempli ma mémoire, tenant en respect ce que j’ai préféré enfouir.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c32** רק עם שובו מהגירוש נודע לשרפק שהתקבל ללימודים בבית הספר למכרות.
+  - ציטוט: „Ce n’est qu’à son retour de déportation qu’il apprend qu’il est admis.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c34** שרפק הפך לאזרח צרפתי ב-1946, והוריו היגרו לצרפת כשהיה בן 7.
+  - ציטוט: „Georges Charpak était devenu citoyen français en 1946 (ses parents ont immigré en France quand il avait 7 ans)“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 11 · confirmed
+- **c70** לפי הגיליון הביוגרפי הצרפתי, שרפק נישא לדומיניק וידאל ב-1952.
+  - ציטוט: „Il épouse en 1952 Dominique née Vidal, trois enfants vont naitre.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 6 · confirmed
+- **c38** ב-1961 הוכיחה קבוצתו שהמיואון הוא רק בן דוד כבד של האלקטרון.
+  - ציטוט: „In 1961 his group demonstrated that the muon was only a heavy cousin of the electron and not a separate particle of the nucleus.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 5 · confirmed
+- **c42** ככל שהאנרגיות עלו, ניתוח הצילומים מתא הבועות הפך מייגע יותר ויותר.
+  - ציטוט: „mais au fur et à mesure que les énergies accessibles augmentent, l'analyse des photographies devient de plus en plus fastidieuse.“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 18 · confirmed
+- **c43** בתחילה היו אלה לרוב נשות הדוקטורנטים שבדקו את הצילומים בחיפוש אחר אירועים נדירים.
+  - ציטוט: „Dans les premiers temps, ce seront souvent les femmes des doctorants qui auront pour tâche d'examiner ces photos à la recherche d'événements rares.“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 22 · confirmed
+- **c44** שרפק החליט לבנות גלאי מסוג חדש.
+  - ציטוט: „C'est là que Georges Charpak se met en tête de construire un nouveau type de détecteur“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 23 · confirmed
+- **c45** הגלאי היה גלאי גז בהשראת צינור גייגר-מולר המפורסם.
+  - ציטוט: „Ce sera un détecteur à gaz inspiré par le célèbre tube Geiger-Müller“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 25 · confirmed
+- **c3** החדר הרב-חוטי מכיל חוטי מתכת מקבילים רבים המוקפים בגז.
+  - ציטוט: „The multiwire chamber contains many parallel metal wires surrounded by a gas.“
+  - [NobelPrize.org, עמוד הזוכה ז'ורז' שרפק](https://nobelprize.org/laureate/142) · שורה 9 · confirmed
+- **c4** כשחלקיקים נכנסים לחדר, אלקטרונים בגז משתחררים בשרשרת, ובחוטים נוצרים זרמים שנרשמים ומעובדים במחשבים.
+  - ציטוט: „When particles enter, electrons in the gas are liberated in cascading fashion. Currents are generated in the wires and are registered and processed using computers.“
+  - [NobelPrize.org, עמוד הזוכה ז'ורז' שרפק](https://nobelprize.org/laureate/142) · שורה 9 · confirmed
+- **c46** שרפק התקין כמה שורות חוטים במישורים בזוויות שונות וחיבר אותם ישירות למחשבים.
+  - ציטוט: „Georges Charpak a repris ce concept mais, lui, installe plusieurs rangées de fils formant des plans à angles différents et il connecte ces fils directement à des ordinateurs.“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 28 · confirmed
+- **c55** בנאום הקבלה אמר שרפק שתרומתו היא אמנות האריגה במרחב של חוטים דקים המגלים חלקיקים טעונים הנוצרים בהתנגשויות גרעיניות באנרגיה גבוהה.
+  - ציטוט: „the art of weaving in space thin wires detecting the whisper of nearby flying charged particles produced in high-energy nuclear collisions“
+  - [Times Higher Education, Georges Charpak, 1924-2010](https://www.timeshighereducation.com/node/105781) · שורה 13 · confirmed
+- **c39** החדר הרב-חוטי הגיע לקצב ספירה גבוה עד פי אלף מגלאים קיימים כמו תא הבועות.
+  - ציטוט: „it could achieve a counting rate up to a thousand times higher than existing detectors, such as the bubble chamber.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 6 · confirmed
+- **c41** לפי פיזיקס וורלד, החדר הגדיל את מהירות איסוף הנתונים פי 1000 לעומת טכניקות קודמות.
+  - ציטוט: „His multiwire proportional chamber increased the data collection speed by a factor of 1000 compared with previous techniques.“
+  - [Physics World, Georges Charpak 1924-2010](https://physicsworld.com/a/georges-charpak-1924-2010/) · שורה 7 · confirmed
+- **c74** המצאת החדר הרב-חוטי אפשרה איסוף נתונים מהיר פי אלף מהשיטות הצילומיות הישנות.
+  - ציטוט: „enabling the collection of data a thousand times faster than with the old photographic methods“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 7 · confirmed
+- **c76** ההתקן חולל מהפכה בפיזיקת האנרגיות הגבוהות, וחוקרים החלו להשתמש בקצבי התנגשות גבוהים בהרבה.
+  - ציטוט: „The device ushered in a revolution in high-energy physics; researchers began using much higher particle collision rates“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 6 · confirmed
+- **c53** לפי CERN Courier, המצאת החדר הרב-חוטי חוללה מהפכה בפיזיקת החלקיקים והכניסה את התחום לעידן האלקטרוני.
+  - ציטוט: „revolutionized particle physics, taking the field into the electronic age.“
+  - [CERN Courier, הספד לז'ורז' שרפק, 2010](https://cerncourier.com/?p=9302) · שורה 17 · confirmed
+- **c73** לפי ציטוט האקדמיה השוודית, בזכות עבודתו יכלו פיזיקאי חלקיקים להתמקד באינטראקציות נדירות מאוד.
+  - ציטוט: „largely due to his work, particle physicists have been able to focus their interest on very rare particle interactions“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 7 · confirmed
+- **c47** לפי פוטורה-סיאנס, בלי המצאתו של שרפק היה בלתי אפשרי לגלות את בוזוני W ו-Z.
+  - ציטוט: „Sans cette invention de Charpak, il aurait été impossible de découvrir les bosons W et Z0 prédits par la théorie électrofaible.“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 33 · confirmed
+- **c49** מנכ"ל CERN רולף הוייר אמר שבלי הליכיו של שרפק, ובראשם החדר הרב-חוטי, תוכנית ה-LHC הייתה במידה רבה בלתי אפשרית כיום.
+  - ציטוט: „Sans les procédés qu'il a mis au point, en particulier la chambre proportionnelle multifils qu'il a inventée en 1968, on peut affirmer que le programme LHC serait en grande partie impossible aujourd'hui“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 34 · confirmed
+- **c56** לפי טיימס הייר אדיוקיישן, שרפק היה בין מי שהביאו לפיתוח מאיץ ההדרונים הגדול של ימינו.
+  - ציטוט: „It was this that made him one of the pioneering figures responsible for the development of today's Large Hadron Collider.“
+  - [Times Higher Education, Georges Charpak, 1924-2010](https://www.timeshighereducation.com/node/105781) · שורה 15 · confirmed
+- **c51** לגלאי יש יישומים ברפואה, בביולוגיה ובתעשייה.
+  - ציטוט: „It also has applications in medicine, biology, and industry.“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 7 · confirmed
+- **c50** אחת מהצלחותיו הבולטות ברפואה היא מערכת EOS, המציגה את כל עצמות השלד בתלת-ממד בשתי צילומי רנטגן במינון נמוך.
+  - ציטוט: „L'un de ses succès les plus brillants dans ce domaine est probablement le système EOS qui visualise tous les os du squelette en 3D avec seulement deux radiographies à faibles doses.“
+  - [Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils](https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/) · שורה 37 · confirmed
+- **c54** שרפק פיתח לאחרונה גלאי ראדון שעשוי לסייע בחיזוי רעידות אדמה.
+  - ציטוט: „More recently, he developed a radon detector that could help predict earthquakes.“
+  - [Physics World, Georges Charpak 1924-2010](https://physicsworld.com/a/georges-charpak-1924-2010/) · שורה 8 · confirmed
+- **c52** האקדמיה השוודית הכירה בפרס לא רק בתרומתו של שרפק למדע אלא גם לחברה.
+  - ציטוט: „the Swedish Academy recognized not only Charpak’s contribution to science but also to society.“
+  - [CERN Courier, הספד לז'ורז' שרפק, 2010](https://cerncourier.com/?p=9302) · שורה 18 · confirmed
+- **c57** ב-1978 ביטל שרפק את השתתפותו בכנס בדובנה בברית המועצות במחאה על מאסרו של הפיזיקאי יורי אורלוב.
+  - ציטוט: „in 1978 Georges canceled his participation in a congress in Dubna, Soviet Union, to protest the imprisonment of physicist Yuri Orlov.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 14 · confirmed
+- **c65** שרפק היה נלהב מהפצת המדע וכתב כמה ספרים כדי להנגיש את הפיזיקה לקהל הרחב.
+  - ציטוט: „He was passionate about popularizing science, and he wrote several books to make physics accessible to the general public.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 15 · confirmed
+- **c59** שרפק היה ממיזמי 'ידיים בבצק' (La main à la pâte) שהושקה ב-1995 בידי האקדמיה למדעים לקידום הוראת המדעים בבית הספר היסודי.
+  - ציטוט: „lancée en 1995 par l’Académie des sciences. Cette opération a pour but de promouvoir l’enseignement des sciences à l’école primaire.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 8 · confirmed
+- **c60** לאחר מות אמו החליט שרפק להשקיע בשימור מחנה ברן.
+  - ציטוט: „décide de s’investir dans la préservation du camp de Brens“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 8 · confirmed
+- **c68** שרפק מת ב-29 בספטמבר 2010 בפריז.
+  - ציטוט: „He died on 29 September 2010 in Paris.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 3 · confirmed
+- **c67** מחברי ההספד בפיזיקס טודיי תיארו אותו כהומניסט דגול, נלהב, יצירתי, פתוח וחושב.
+  - ציטוט: „We will fondly remember this great humanist who was highly enthusiastic, creative, open minded, and thoughtful.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 17 · confirmed
+- **c10** לפי גיליון ביוגרפי צרפתי, שרפק נולד רשמית ב-1 באוגוסט 1924 בדומברוביצה שבפולין.
+  - ציטוט: „Georges, Hersz Charpak est né officiellement le 01 aout 1924 à Dabrovica en Pologne.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c8** לפי ההספד בפיזיקס טודיי, שרפק נולד בדומברוביצה שבפולין ב-8 במרץ 1924, ובשנת 1932 עברה משפחתו לפריז.
+  - ציטוט: „Georges was born in Dabrovica, Poland, on 8 March 1924, and in 1932 he and his family moved to Paris.“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 4 · confirmed
+- **c9** לפי נאום שנשא שרפק שנה קודם, הוא נולד ב-8 במרץ 1924, אף שהתאריך תועד עד אז כ-1 באוגוסט.
+  - ציטוט: „According to a speech he gave last year, Georges Charpak was born in the Polish village of Dabrovica, now in the Ukraine, on 8 March 1924“
+  - [Times Higher Education, Georges Charpak, 1924-2010](https://www.timeshighereducation.com/node/105781) · שורה 8 · confirmed
+- **c11** לפי הגיליון הביוגרפי, שרפק עצמו מציין שנולד ב-8 במרץ 1924.
+  - ציטוט: „Georges Charpak indique être né le 08 mars 1924.“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · שורה 2 · confirmed
+- **c35** לפי פיזיקס טודיי, שרפק קיבל דוקטורט בפיזיקה גרעינית ב-1954.
+  - ציטוט: „where he earned his PhD in nuclear physics in 1954“
+  - [Physics Today, הספד לז'ורז' שרפק](https://physicstoday.aip.org/obituaries/georges-charpak) · שורה 4 · confirmed
+- **c36** לפי האנציקלופדיה היהודית, שרפק קיבל דוקטורט ב-1955 מהקולג' דה פרנס.
+  - ציטוט: „He received a Ph.D. in 1955 from the College de France, Paris“
+  - [Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges) · שורה 7 · confirmed
+- **c77** ז'ורז' שרפק נולד להורים יהודים, ומשפחתו עזבה את פולין והתיישבה בפריז ב-1932.
+  - ציטוט: „Georges moved to Paris with his family in 1932 when he was seven.“
+  - [CERN Courier: Georges Charpak obituary](https://cerncourier.com/?p=9345) · שורה 4 · confirmed
+- **c78** ז'ורז' שרפק נולד להורים יהודים, ומשפחתו עזבה את פולין והתיישבה בפריז ב-1932.
+  - ציטוט: „to a Polish/ Ukrainian Jewish family who moved to Paris when he was seven years old.“
+  - [CERN Courier: Georges Charpak obituary](https://www.mediatheque.lindau-nobel.org/laureates/charpak/cv) · שורה 2 · confirmed
+- **c79** הוא נישא לדומיניק וידאל.
+  - ציטוט: „married Dominique Vidal, 1953“
+  - [Encyclopedia.com: Charpak, Georges 1924-](https://encyclopedia.com/arts/educational-magazines/charpak-georges-1924) · שורה 6 · confirmed
+- **c80** נולדו להם שלושה ילדים.
+  - ציטוט: „children: Yves, Nathalie, Serge“
+  - [Encyclopedia.com: Charpak, Georges 1924-](https://encyclopedia.com/arts/educational-magazines/charpak-georges-1924) · שורה 6 · confirmed
+- **c81** ב-1989 קיבל את פרס הפיזיקה של חלקיקים ואנרגיות גבוהות של האגודה הפיזיקלית האירופית.
+  - ציטוט: „For the development of detectors: multiwire proportional chambers, drift chambers and several other gaseous detectors“
+  - [EPS High Energy and Particle Physics Division: The High Energy and Particle Physics Prizes (1989 entry, Georges Charpak)](https://eps-hepp.web.cern.ch/hepp-prize-awards.php) · שורה 45 · confirmed
+- **c82** ב-1989 קיבל את פרס הפיזיקה של חלקיקים ואנרגיות גבוהות של האגודה הפיזיקלית האירופית.
+  - ציטוט: „high-energy and particle-physics prize, 1989“
+  - [EPS High Energy and Particle Physics Division: The High Energy and Particle Physics Prizes (1989 entry, Georges Charpak)](https://www.encyclopedia.com/arts/educational-magazines/charpak-georges-1924) · שורה 9 · confirmed
+- **c83** ב-1999 קיבל את פרס צלחת הזהב של האקדמיה האמריקאית להישגים.
+  - ציטוט: „Awards Council member Leon Lederman presents the Golden Plate Award to Dr. Georges Charpak, recipient of the Nobel Prize in Physics, at a luncheon ceremony in Budapest.“
+  - [American Academy of Achievement: Leon Lederman, Ph.D. (1999 photo caption; Charpak is listed under 1999 in the Golden Plate honorees)](https://achievement.org/achiever/leon-lederman-ph-d/) · שורה 19 · confirmed
+- **c84** ב-1999 קיבל את פרס צלחת הזהב של האקדמיה האמריקאית להישגים.
+  - ציטוט: „1999: (Left) Leon Lederman with delegates at the American Academy of Achievement's Inaugural International Achievement Summit in Budapest, Hungary.“
+  - [American Academy of Achievement: Leon Lederman, Ph.D. (1999 photo caption; Charpak is listed under 1999 in the Golden Plate honorees)](https://achievement.org/achiever/leon-lederman-ph-d/) · שורה 19 · confirmed
+- **c85** בסן-ז'ניס-פואיי, ליד CERN, יש רחוב על שמו.
+  - ציטוט: „might not be the only French street named in honour of the late Georges Charpak“
+  - [CERN Bulletin: Georges Charpak street sign unveiled (Saint-Genis-Pouilly, 2011)](https://repository.cern/records/ekg2n-xtp82) · שורה 7 · confirmed
+- **c86** ב-1972 יזם שרפק, יחד עם דניאלה עמאטי, עצומה נגד מלחמת וייטנאם.
+  - ציטוט: „the Italian Daniele Amati; and the Polish-born French detector specialist (and later Nobel laureate) Georges Charpak“
+  - [Physics in Perspective: Hof, Ienna, Turchetti, The Protest that Never Was: Silencing Political Activism at CERN Before and During the Vietnam War](https://link.springer.com/article/10.1007/s00016-024-00317-6) · שורה 65 · confirmed
+- **c87** ב-1972 יזם שרפק, יחד עם דניאלה עמאטי, עצומה נגד מלחמת וייטנאם.
+  - ציטוט: „Three staff members had drafted the petition: the Polish theoretician Jacek Prentki;“
+  - [Physics in Perspective: Hof, Ienna, Turchetti, The Protest that Never Was: Silencing Political Activism at CERN Before and During the Vietnam War](https://link.springer.com/article/10.1007/s00016-024-00317-6) · שורה 65 · confirmed
+- **c-aud-20261127-1** הגיליון הביוגרפי הצרפתי: ב-1952
+  - ציטוט: „Il épouse en 1952 Dominique née Vidal“
+  - [AFMD 44, גיליון ביוגרפי: Charpak Georges](https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** Contemporary Authors (Encyclopedia.com): ב-1953
+  - ציטוט: „married Dominique Vidal, 1953“
+  - [Encyclopedia.com: Charpak, Georges 1924-](https://encyclopedia.com/arts/educational-magazines/charpak-georges-1924) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src2** AFMD 44, גיליון ביוגרפי: Charpak Georges · organisation · https://afmd44.org/wp-content/FichesBIO/pdf/CHARPAK_GEORGES.pdf
+- **src3** Times Higher Education, Georges Charpak, 1924-2010 · press · https://www.timeshighereducation.com/node/105781
+- **src4** Encyclopedia.com, Charpak, Georges (אנציקלופדיה יהודית) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/charpak-georges
+- **src5** NobelPrize.org, עמוד הזוכה ז'ורז' שרפק · official · https://nobelprize.org/laureate/142
+- **src6** Physics World, Georges Charpak 1924-2010 · press · https://physicsworld.com/a/georges-charpak-1924-2010/
+- **src7** Physics Today, הספד לז'ורז' שרפק · press · https://physicstoday.aip.org/obituaries/georges-charpak
+- **src8** Futura-Sciences, Georges Charpak et la chambre proportionnelle multifils · press · https://www.futura-sciences.com/sciences/actualites/physique-georges-charpak-chambre-proportionnelle-multifils-25390/
+- **src9** CERN Courier, הספד לז'ורז' שרפק, 2010 · organisation · https://cerncourier.com/?p=9302
+- **src10** CERN Courier: Georges Charpak obituary · organisation · https://cerncourier.com/?p=9345
+- **src11** CERN Courier: Georges Charpak obituary · organisation · https://www.mediatheque.lindau-nobel.org/laureates/charpak/cv
+- **src12** Encyclopedia.com: Charpak, Georges 1924- · reference · https://encyclopedia.com/arts/educational-magazines/charpak-georges-1924
+- **src13** EPS High Energy and Particle Physics Division: The High Energy and Particle Physics Prizes (1989 entry, Georges Charpak) · organisation · https://eps-hepp.web.cern.ch/hepp-prize-awards.php
+- **src14** EPS High Energy and Particle Physics Division: The High Energy and Particle Physics Prizes (1989 entry, Georges Charpak) · organisation · https://www.encyclopedia.com/arts/educational-magazines/charpak-georges-1924
+- **src15** American Academy of Achievement: Leon Lederman, Ph.D. (1999 photo caption; Charpak is listed under 1999 in the Golden Plate honorees) · organisation · https://achievement.org/achiever/leon-lederman-ph-d/
+- **src16** CERN Bulletin: Georges Charpak street sign unveiled (Saint-Genis-Pouilly, 2011) · organisation · https://repository.cern/records/ekg2n-xtp82
+- **src17** Physics in Perspective: Hof, Ienna, Turchetti, The Protest that Never Was: Silencing Political Activism at CERN Before and During the Vietnam War · reference · https://link.springer.com/article/10.1007/s00016-024-00317-6
+
+## תמונות (43)
+
+- **m1** שני דיוקנאות של ז'ורז' שרפק: צילום בשחור-לבן של סטודיו הרקור משמאל, ודיוקן צבעוני משמאל לו, שבו הוא יושב ליד ציוד מעבדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:CHARPAK_Georges-24x50-2005.jpg · Wikimedia Commons · קרדיט: Studio Harcourt · רישיון: CC BY 3.0
+- **m2** דיוקן של ז'ורז' שרפק, קשיש לבן שיער בחליפה וחצ'קט, בפסטיבל הבינלאומי לגאוגרפיה ב-1998.
+  - מקור: https://commons.wikimedia.org/wiki/File:Georges_Charpak-FIG_1998.jpg · Wikimedia Commons · קרדיט: Photographe de la Ville de Saint-Dié-des-Vosges, dans le cadre de sa mission ; scan par Ji-Elle · רישיון: CC BY-SA 4.0
+- **m3** ז'ורז' שרפק יושב ליד שולחן ערוך לצד רמי קנאפו בפסטיבל הבינלאומי לגאוגרפיה בסן-דיה-דה-ווז' באוקטובר 1997.
+  - מקור: https://commons.wikimedia.org/wiki/File:Georges_Charpak-FIG_1997.jpg · Wikimedia Commons · קרדיט: DIRFIG · רישיון: CC BY-SA 4.0
+- **m4** שלושה גברים עובדים סביב חדר רב-חוטי במעבדה. לפי תיאור הקובץ, בתמונה ז'ורז' שרפק, פביו סאולי וז'אן-קלוד סנטיאר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Georges_Charpak%2C_Fabio_Sauli_et_Jean-Claude_Santiard_with_the_multiwire_chamber.jpg · Wikimedia Commons · קרדיט: CERNPhotoLab · רישיון: CC BY 4.0
+- **m5** פנים צריף עץ עם דרגשי שינה מעץ בקומות. בתיאור הקובץ מצוטט שרפק על סולידריות בין האסירים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Baraques_%288274353919%29.jpg · Wikimedia Commons · קרדיט: Nicolas Vollmer from Munich [Allemagne] · רישיון: CC BY 2.0
+- **m11** שלטי רחוב "רחוב ז'ורז' שרפק" ברן, בצרפתית ובברטונית, עם הכיתוב "פיזיקאי, פרס נובל 1992"
+  - מקור: https://commons.wikimedia.org/wiki/File:Rue_Georges_Charpak%2C_Rennes%2C_2022.jpg · Wikimedia Commons · קרדיט: Envel Le Hir · רישיון: CC BY-SA 4.0
+- **m12** שער הכניסה למחנה דכאו עם הכיתוב "Arbeit macht frei", כפי שנראה היום
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_01.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m13** מגדל שמירה במחנה דכאו, צילום בשחור-לבן של אתר ההנצחה
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_02.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m14** שורת צפצפות ושטח החצץ של מחנה דכאו, כפי שהוא נראה היום
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_03.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m15** תיל דוקרני בגדר מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_05.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m16** תנורי שרפה במחנה דכאו, כפי שהם נשמרו באתר ההנצחה
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_06.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m17** ארובת לבנים מעל גגות בניינים באתר ההנצחה בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:20210721_dachau_jpeg_07.jpg · Wikimedia Commons · קרדיט: Seandaros · רישיון: CC0
+- **m20** חייל אמריקאי מוקף ניצולים במחנה דכאו ביום השחרור, 29 באפריל 1945
+  - מקור: https://commons.wikimedia.org/wiki/File:American_Soldier_is_surrounded_by_survivors_at_the_newly_liberated_Dachau_concentration_camp%2C_April_29%2C_1945_in_Dachau%2C_Germany.jpg · Wikimedia Commons · קרדיט: The National Guard · רישיון: CC BY 2.0
+- **m21** צריפים משוחזרים במחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Baracche_Dachau.JPG · Wikimedia Commons · קרדיט: ippazio · רישיון: CC BY-SA 3.0
+- **m22** מעיל של טרוס חלסינג, ניצולת מחנות רוונסבריק ודכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Coat_from_Truus_Gelsing%2C_prisoner_in_concentration_camp_Ravensbr%C3%BCck_en_Dachau._Surviver_of_the_death_march.jpg · Wikimedia Commons · קרדיט: Ozzy Chatgris · רישיון: CC BY-SA 4.0
+- **m23** מסדרון בבונקר האסירים במחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Bunker.JPG · Wikimedia Commons · קרדיט: Fijnlijn · רישיון: Public domain
+- **m24** מבנה בטון באתר ההנצחה של מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_%285987291522%29.jpg · Wikimedia Commons · קרדיט: Erik Drost · רישיון: CC BY 2.0
+- **m25** גדר תיל ומגדל שמירה במחנה דכאו, בצילום צבעוני
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_%289813220366%29.jpg · Wikimedia Commons · קרדיט: Gary Todd from Xinzheng, China · רישיון: CC0
+- **m26** תעלה, גדר תיל ומגדל שמירה בהיקף מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_%289813271123%29.jpg · Wikimedia Commons · קרדיט: Gary Todd from Xinzheng, China · רישיון: CC0
+- **m27** צריף משוחזר עם דרגשי עץ בקומות במחנה דכאו, 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_-_bunk_beds.jpg · Wikimedia Commons · קרדיט: Keimzelle · רישיון: CC0
+- **m28** יסודות הצריפים במחנה דכאו, צילום משנת 2001
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_Barracks_Foundations_%289813189995%29.jpg · Wikimedia Commons · קרדיט: Gary Todd from Xinzheng, China · רישיון: CC0
+- **m29** בניין הכניסה למחנה דכאו ושער הברזל שבו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_entrance.jpg · Wikimedia Commons · קרדיט: Nacaru · רישיון: CC BY-SA 4.0
+- **m30** שער הברזל של מחנה דכאו מבפנים, עם הכיתוב "Arbeit macht frei"
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_gate.jpg · Wikimedia Commons · קרדיט: Nacaru · רישיון: CC BY-SA 4.0
+- **m31** שדרה בין מבנים באתר ההנצחה בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_01.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m32** שביל לצד גדר ומבנים באתר ההנצחה בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_04.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m33** רחבת המסדרים של מחנה דכאו וחזית אנדרטה, כפי שהיא נראית היום
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_07.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m34** צריף וצפצפות לצד רחבת המסדרים בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_08.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m35** קיר האנדרטה עם כתובות בארבע שפות ברחבת מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_12.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m36** חזית בניין השירות הראשי במחנה דכאו מעל רחבת החצץ
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_13.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m37** קפלה בין עצי צפצפה באתר ההנצחה בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_15.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m38** יסודות הצריפים ושורת צפצפות בדכאו בסתיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_16.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m40** שביל לאורך הגדר ומגדל שמירה במחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_19.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m41** אנדרטה עם מנורה ומגן דוד ולוח "קבר אלפים" באתר ההנצחה של דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_concentration_camp_memorial_buildings_and_location_21.jpg · Wikimedia Commons · קרדיט: Netha Hussain · רישיון: CC0
+- **m42** דגם של מחנה דכאו ושורות הצריפים בתערוכה, צילום משנת 2001
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_Model_%289813195854%29.jpg · Wikimedia Commons · קרדיט: Gary Todd from Xinzheng, China · רישיון: CC0
+- **m43** פסל ההנצחה ובנייני המוזיאון בדכאו, צילום משנת 2001
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_Museum_and_Memorial_%289813221806%29.jpg · Wikimedia Commons · קרדיט: Gary Todd from Xinzheng, China · רישיון: CC0
+- **m44** גדר תיל, תעלה ומגדל שמירה במחנה דכאו, 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:06.06.2010._Dachau_-_KZ_Gedenkst%C3%A4tte_-_panoramio_%2811%29.jpg · Wikimedia Commons · קרדיט: Sandor Bordas · רישיון: CC BY-SA 3.0
+- **m45** תעלה לצד גדר התיל של מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:2503_-_KZ_Dachau_-_Trench.JPG · Wikimedia Commons · קרדיט: Andrew Bossi · רישיון: CC BY-SA 2.5
+- **m46** גדר חשמלית ותיל על קיר באתר ההנצחה בדכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:D-BY-Dachau_-_KZ-Gedenkst%C3%A4tte_Dachau_3208.JPG · Wikimedia Commons · קרדיט: ANKAWÜ · רישיון: CC BY-SA 3.0
+- **m48** מבט לאורך גדר התיל החיצונית של מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_%28exterior_fences%29.jpg · Wikimedia Commons · קרדיט: E4024 · רישיון: CC BY-SA 4.0
+- **m49** עמוד בטון, פנס ותיל דוקרני בהיקף מחנה דכאו, בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Concentration_Camp_Perimeter_Fence.jpg · Wikimedia Commons · קרדיט: Tim-desser · רישיון: CC0
+- **m50** מגדל שמירה במחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Guard_Tower_%2814778000824%29.jpg · Wikimedia Commons · קרדיט: Rennett Stowe from USA · רישיון: CC BY 2.0
+- **m51** גדר ההיקף של מחנה דכאו בין עצי ליבנה, קיץ 2004
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau_Perimeter_Fence.JPG · Wikimedia Commons · קרדיט: AndrewHorne · רישיון: Public domain
+- **m52** מגדל עם פתח כניסה וסמל בהיקף מחנה דכאו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dachau%2C_Germany_%285987291454%29.jpg · Wikimedia Commons · קרדיט: Erik Drost · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m6** ראיון רשמי של אתר פרס נובל עם ז'ורז' שרפק, זוכה פרס נובל בפיזיקה 1992, שנערך ב-6 בדצמבר 2001. · https://www.youtube.com/watch?v=PDO3TCxJ7gQ · Nobel Prize
+- **m7** סרט על מקורות החדר הרב-חוטי, שהמציא שרפק ב-1968 כשעבד ב-CERN. · https://www.youtube.com/watch?v=mWXzqYnOEFI · Invention Création
+- **m8** קטע מתוכנית הטלוויזיה הצרפתית 'שליח מיוחד' מ-2 בדצמבר 1993, ובו כתבה קצרה על ז'ורז' שרפק. · https://www.youtube.com/watch?v=st2Do0ZN2EI · Ina Styles
+- **m9** סרט תיעודי שבו שרפק ופיזיקאים צרפתים נוספים מספרים על דרכם ועל עבודתם. · https://www.youtube.com/watch?v=uBlPR2836LI · bonnetbidaud.tv
+- **m10** סרט על סיפור חייו של שרפק, יליד אזור רובנה, זוכה הנובל לעתיד, ועל השפות שידע. · https://www.youtube.com/watch?v=pLU1usjElO0 · Boris Lozhkin
+
+## מחלוקות (3)
+
+- מתי נולד שרפק?
+  - הגיליון הביוגרפי הצרפתי: רשמית ב-1 באוגוסט 1924 ‹c10›
+  - ההספד בפיזיקס טודיי: ב-8 במרץ 1924 ‹c8›
+  - שרפק עצמו, לפי נאום שנשא ולפי הגיליון הביוגרפי: ב-8 במרץ 1924, אף שעד אז נרשם התאריך כ-1 באוגוסט ‹c9, c11›
+- באיזו שנה קיבל שרפק את הדוקטורט?
+  - פיזיקס טודיי: ב-1954, בפיזיקה גרעינית ‹c35›
+  - האנציקלופדיה היהודית: ב-1955, מהקולג' דה פרנס ‹c36›
+- באיזו שנה נישא שרפק לדומיניק וידאל?
+  - הגיליון הביוגרפי הצרפתי: ב-1952 ‹c-aud-20261127-1›
+  - Contemporary Authors (Encyclopedia.com): ב-1953 ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- שרפק הזהיר את בת דודתו ז'נין (הניה) פרידמן לפני מצוד ה'ולודרום ד'איב' ב-16 ביולי 1942, אך משפחת פרידמן לא הצליחה לברוח וכולם גורשו; רק ז'נין שרדה את הגירוש לאושוויץ.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/physics/1992/summary/
+- המקור לא נפתח בהורדה: https://www.britannica.com/biography/Georges-Charpak
+- המקור לא נפתח בהורדה: https://cds.cern.ch/journal/CERNBulletin/2010/40/News%20Articles/1296015?ln=en
+- המקור לא נפתח בהורדה: https://blogs.nature.com/blog/physicist_georges_charpak_dies/
+- המקור לא נפתח בהורדה: https://museedelaresistanceenligne.org/personnedetail_pdf.php?id=25259
+- מחלוקת שנרשמה במחקר: תאריך הלידה: רוב המקורות נותנים 1.8.1924, ו-Times Higher Education מציין תיקון ל-8.3.1924
+- מחלוקת שנרשמה במחקר: מקום הלידה: דברוביצה (Dąbrowica) בפולין, ואילו מקורות אחרים מציינים Dubrovytsia בוולין, אוקראינה
+- מחלוקת שנרשמה במחקר: מועד הגירוש לדכאו: רוב המקורות 1944, מקורות אחדים 1943 (שנת המעצר בידי וישי)
+- מחלוקת שנרשמה במחקר: האזרחות והזיקה לישראל: שרפק היה צרפתי יליד פולין ממשפחה יהודית, לא ישראלי; ההצדקה להכללה היא היותו יהודי
+- מחלוקת שנרשמה במחקר: טענה בודדת באתר armenian-history.com על מוצא ארמני סותרת את כל המקורות האחרים ואינה אמינה

@@ -1,0 +1,359 @@
+# דף מידע: רדיפיין מיט הישראלית מדפיסה בתלת-ממד סטייק מהצומח שמוגש במסעדות ונמכר בחנויות באירופה
+
+`redefine-meat-3d-printed-steak` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c2** רדיפיין מיט היא סטארט-אפ ישראלי שמייצר תחליפי בשר ללא מרכיבים מן החי בהדפסה תלת-ממדית.
+  - ציטוט: „Israeli startup Redefine Meat Ltd., which produces 3D-printed animal-free meat substitutes, announced on Tuesday“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html) · שורה 26 · confirmed
+- **c12** החברה הישראלית נוסדה ב-2018 בידי אשחר בן-שטרית ואדם להב.
+  - ציטוט: „the Israeli company, which was founded in 2018 by Eshchar Ben-Shitrit and Adam Lahav, has raised a total of $35 million.“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html) · שורה 26 · confirmed
+- **c16** המדפסות הקנייניות של החברה לוקחות שלושה תערובות צמחיות, אלט-שריר, אלט-שומן ואלט-דם, ומשלבות אותן לסטייק צמחי רב-שכבתי.
+  - ציטוט: „take three plant-based ingredient blends — known as Alt-Muscle, Alt-Fat and Alt-Blood — and put them together to create a multi-layered plant-based steak.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 17 · confirmed
+- **c46** לפי BGR, מסעדות בלונדון, ברלין ואמסטרדם מגישות כעת את הסטייקים המודפסים בתלת-ממד.
+  - ציטוט: „Restaurants in London, Berlin, and Amsterdam now carry the 3D-printed steaks the company has become known for.“
+  - [BGR, 11.2021](https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/) · שורה 7 · confirmed
+- **c48** לפי BGR, מסעדות בבעלות השף המפורסם מרקו פיירו ווייט יציעו את תחליף הבשר.
+  - ציטוט: „restaurants owned by celebrity chef Marco Pierre White will offer the meat alternative“
+  - [BGR, 11.2021](https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/) · שורה 7 · confirmed
+- **c60** מיולי 2024 סטייק הדגל של החברה זמין בבריטניה דרך Ocado ובשווייץ דרך Coop.
+  - ציטוט: „From July, the start-up’s flagship steak became available in the UK via online-only retailer Ocado and in Switzerland via Coop.“
+  - [FoodNavigator, 12.8.2024](https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category) · שורה 2 · confirmed
+- **c35** רדיפיין מיט השלימה סבב גיוס סדרה A בהיקף 29 מיליון דולר בהובלת Happiness Capital ו-Hanaco Ventures, בהשתתפות CPT Capital ומשקיעים בינלאומיים נוספים.
+  - ציטוט: „has completed a $29 million Series A financing round led by Happiness Capital and Hanaco Ventures and with the participation of CPT Capital and other international investors.“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 41 · confirmed
+- **c74** לפי EIT Food, החברה הייתה הזוכה בשנה הראשונה של תוכנית RFS של הארגון.
+  - ציטוט: „It was the winner in the first year of the programme.“
+  - [EIT Food](https://eitfood.eu/impact-story/eshchar-ben-shitrit-redefine-meat) · שורה 10 · confirmed
+- **c4** תחליפי בשר טחון צמחיים קיימים בשוק כמה שנים, אך חיקוי נתח בשר אמיתי התגלה כאתגר גדול בהרבה.
+  - ציטוט: „Plant-based ground meat varieties have been available on the market for several years but mimicking an actual cut of meat“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 31 · confirmed
+- **c5** יצירת סטייק צמחי ריאליסטי נחשבת נרחבות לגביע הקדוש של תעשיית הבשר החלופי.
+  - ציטוט: „Creating a realistic meatless steak is widely considered to be the holy grail of the alternative meat industry“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 30 · confirmed
+- **c6** לדברי המנכ"ל, בקטגוריית הבקר יש מגוון גדול של מוצרים שתחליפי הבשר אינם מספקים.
+  - ציטוט: „In the beef category, today there is a huge variety of products not catered for with alternative meat.“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 11 · confirmed
+- **c69** לפי Food Dive, חברות אחרות שאינן משתמשות בהדפסה תלת-ממדית כבר עסקו בתחליפי סטייק, וביאונד מיט ואימפוסיבל פודס אמרו שהן עובדות על סטייקים.
+  - ציטוט: „In the United States, both Beyond Meat and Impossible Foods have said they were working on developing steaks.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 28 · confirmed
+- **c71** לפי ארגון המזון והחקלאות של האו"ם, ב-2018 לבדה נשחטו כ-302 מיליון בקר, 69 מיליארד תרנגולות ו-1.5 מיליארד חזירים לצורכי בשר.
+  - ציטוט: „some 302 million cattle, 69 billion chickens, and 1.5 billion pigs were slaughtered for their meat in 2018 alone.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 74 · confirmed
+- **c72** לפי הערכת ה-FAO, בעלי החיים בעולם אחראים ל-14.5% מכלל פליטות גזי החממה האנתרופוגניות.
+  - ציטוט: „The FAO estimates that global livestock is responsible for 14.5% of all anthropogenic greenhouse gas emissions.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 77 · confirmed
+- **c11** לפי EIT Food, בן-שטרית עסק בעבר בעריכת דין בבית המשפט העליון בישראל ואחר כך עבר לעולם הטכנולוגיה.
+  - ציטוט: „After practicing law in the Supreme Court of Israel, Eshchar pivoted into the world of technology“
+  - [EIT Food](https://eitfood.eu/impact-story/eshchar-ben-shitrit-redefine-meat) · שורה 3 · confirmed
+- **c7** אחרי שהפך לאב, בן-שטרית עשה מה שחשב בעבר לבלתי אפשרי: הוא הפסיק לאכול בשר (לפי Food Dive, כשבנו הבכור נולד לפני חמש וחצי שנים).
+  - ציטוט: „And he did something he once thought impossible: He gave up meat.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 14 · confirmed
+- **c9** לפי Food Dive, ביום שבו נולד בנו השני, לפני שנתיים וחצי, בן-שטרית עזב את תפקידו כמנהל מוצר בעולם ההדפסה התלת-ממדית.
+  - ציטוט: „he quit his job as a product manager in the 3D printing world“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 15 · confirmed
+- **c10** בן-שטרית סיפר שהוא גר בכפר קטן ליד ירושלים ושהוא נעשה נחוש למצוא דרך ליהנות מבשר בלי לפגוע בבעלי חיים.
+  - ציטוט: „Living near Jerusalem in a small village, I became deeply motivated to find a way to enjoy meat without harming animals.“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 3 · confirmed
+- **c70** בן-שטרית עצמו צמחוני, ולכן נפסל מלהיות טועם רשמי בחברה.
+  - ציטוט: „Since Ben-Shitrit himself is vegetarian, he has been disqualified from being a formal taster at the company.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 42 · confirmed
+- **c13** בראיון מנובמבר 2024 אמר בן-שטרית שהוא הקים את רדיפיין מיט עם שותפו אדם לפני שבע שנים.
+  - ציטוט: „Seven years ago, I co-founded Redefine Meat with my partner, Adam“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 3 · confirmed
+- **c15** לדברי בן-שטרית, יצירת סטייק ללא בשר שדומה לשריר של בעל חיים דורשת מדפסת תלת-ממדית מיוחדת.
+  - ציטוט: „To make a meatless steak that resembles the muscle of an animal requires the use of a special 3D printer“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 33 · confirmed
+- **c14** לדברי בן-שטרית, איש לא החזיק מדפסת כזו עד כה, והחברה פיתחה אותה בשנתיים האחרונות.
+  - ציטוט: „Until now, nobody had this kind of printer and we developed it in the past two years.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 34 · confirmed
+- **c17** החברה השתמשה במדפסת תלת-ממד תעשייתית קניינית ובכמה חומרים כדי להדפיס את הסטייק שכבה אחר שכבה.
+  - ציטוט: „It then used a proprietary industrial-scale 3D food printer and multiple materials to print the steak, layer by layer.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 36 · confirmed
+- **c21** לפי Food Dive, המדפסת יכולה להדפיס בנקודות קטנות ממילימטר מתוך שלושת המרכיבים הצמחיים שמחקים רכיבי סטייק.
+  - ציטוט: „The printer that Redefine Meat has designed uses the three plant-based ingredients that mimic different components of steak and can print in dots tinier than a millimeter.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 32 · confirmed
+- **c1** רדיפיין מיט היא חברה ישראלית שמושבה ברחובות, והיא חשפה את ה"אלט-סטייק" שלדבריה משחזר את המרקם, הטעם והמראה של בשר אמיתי בטכנולוגיית הדפסה תלת-ממדית שהוגשה בה בקשת פטנט.
+  - ציטוט: „Redefine Meat, an Israeli company based in Rehovot, has unveiled the“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 27 · confirmed
+- **c20** הסטייק עשוי משילוב של חלבוני סויה ואפונה, שומן קוקוס ושמן חמניות, עם צבעים וטעמים טבעיים.
+  - ציטוט: „The steak itself is made out of a combination of soy and pea proteins, coconut fat and sunflower oil, along with natural colors and flavors.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 37 · confirmed
+- **c24** בן-שטרית אמר שהחברה לא יצרה מרכיבים חדשים, בעיקר כדי שלא יהיו מכשולים בדרך לשוק.
+  - ציטוט: „the company has not formed any novel ingredients — mainly so there are no impediments in getting to market, he said.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 36 · confirmed
+- **c18** בעבודה עם שפים, טכנולוגי מזון וקצבים מיפתה רדיפיין מיט דיגיטלית יותר מ-70 פרמטרים חושיים.
+  - ציטוט: „Working together with leading chefs, food technologists and butchers, Redefine Meat digitally mapped over 70 sensorial parameters to craft its meatless wonder.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 35 · confirmed
+- **c19** רדיפיין מיט שיתפה פעולה עם מומחית הטעמים ג'יבודן, עם קצבים, שפים וטכנולוגי מזון כדי למפות דיגיטלית יותר מ-70 פרמטרים חושיים.
+  - ציטוט: „Redefine collaborated with taste expert Givaudan, butchers, chefs and food technologists to digitally map over 70 sensorial parameters into Alt-Steak products“
+  - [Meat+Poultry, 2020](https://www.meatpoultry.com/articles/23386-redefine-meat-unveils-alt-steak-using-3d-meat-printing) · שורה 4 · confirmed
+- **c22** בן-שטרית אמר שהמדפסת הפיקה נתח בשר בודד שמשקלו כחמישה פאונד.
+  - ציטוט: „Ben-Shitrit said the printer has made a single piece of meat that weighs about five pounds.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 32 · confirmed
+- **c23** לפי 3DPrint.com, ב-2020 השיגה החברה מהירות הדפסה של 10 קילוגרם בשעה.
+  - ציטוט: „by 2020, it had achieved a printing speed of 10 kilograms per hour“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 8 · confirmed
+- **c3** לפי Food Dive, החברה הישראלית מתכננת לבחון את תחליף הסטייק הצמחי שלה במסעדות, והמייסד והמנכ"ל אשחר בן-שטרית אומר שהוא נראה, מתבשל וטעים כמו המקור.
+  - ציטוט: „The Israeli company plans to test its plant-based alternative, which founder and CEO Eshchar Ben-Shitrit says looks, cooks and tastes like the real thing“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 2 · confirmed
+- **c27** לדברי בן-שטרית, הרעיון של סטייק צמחי התקבל עד כה בברכה אצל הקצבים שהחברה עובדת איתם.
+  - ציטוט: „Ben-Shitrit said the company and the idea of plant-based steak has so far been embraced by the butchers.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 42 · confirmed
+- **c44** החברה ערכה בתל אביב טעימה עיוורת של מוצריה הצמחיים בקרב אוכלי בשר, ולפי FoodNavigator השיגה שיעור קבלה של יותר מ-90%.
+  - ציטוט: „blind tasting of its plant-based products to meat-eaters in Tel Aviv. The company secured over a 90% acceptance rate.“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 21 · confirmed
+- **c43** בן-שטרית אמר שבטעימה עיוורת, יותר מ-90% מבין יותר מ-600 אוכלי הבשר נדהמו באמת שהבשר שאכלו לא בא מבעל חיים.
+  - ציטוט: „with over 90% of the 600-plus meat-eaters involved genuinely astonished that the meat they were eating did not come from an animal“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 22 · confirmed
+- **c28** לפי Food Dive, החברה הודיעה שהאלט-סטייק ייבחן במסעדות יוקרה בישראל, גרמניה ושווייץ עוד באותה שנה.
+  - ציטוט: „would be tested at some high-end restaurants in Israel, Germany and Switzerland later this year.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 16 · confirmed
+- **c31** בן-שטרית אמר ב-2020 שהסטייק יגיע לסופרמרקטים ב-2022, למסעדות בישראל באותה שנה ולמסעדות באירופה בתחילת השנה הבאה.
+  - ציטוט: „in supermarkets in 2022 but already in restaurants in Israel this year, and in restaurants in Europe early next year“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 38 · confirmed
+- **c33** לדברי בן-שטרית, בתחילה האלט-סטייק יהיה בערך באותו מחיר כמו מקבילותיו מבשר מסורתי.
+  - ציטוט: „initially, the Alt-Steak will be roughly the same price as traditional meat equivalents.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492) · שורה 38 · confirmed
+- **c42** בינואר 2021 חתמה רדיפיין מיט על הסכם ראשון עם מפיץ הבשר הישראלי בסט מייסטר.
+  - ציטוט: „Last month, Redefine Meat signed its first-ever deal with Israeli meat distributor Best Meister.“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 47 · confirmed
+- **c45** לפי גלובס, החברה קיבלה אישור רגולטורי לשיווק בישראל ובסינגפור, ובשלב הראשון המוצרים יימכרו למסעדות.
+  - ציטוט: „The company has won regulatory approval for marketing in Israel and Singapore and in the first stage products will be sold to restaurants.“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 47 · confirmed
+- **c40** לפי גלובס, זה סבב סדרה A הגדול ביותר אי פעם של חברת תחליפי בשר, והוא מביא את סך הגיוסים של החברה ל-38 מיליון דולר.
+  - ציטוט: „This is the largest ever Series A financing round by a meat alternatives company and brings to $38 million the amount raised by Redefine Meat.“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 45 · confirmed
+- **c36** לפי גלובס, הכסף יאפשר להשיק מוצרים באירופה, אסיה וצפון אמריקה ולהקים מפעל ייצור בישראל.
+  - ציטוט: „The new funds will allow the company to move forward with plans to launch its products on international markets in Europe, Asia, and North America and to set up a production plant in Israel.“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 41 · confirmed
+- **c38** לפי FoodNavigator, החברה אמרה שהגיוס הוא צעד משמעותי לקראת הפיכתה לחברת הבשר החלופי הגדולה בעולם עד 2030.
+  - ציטוט: „towards becoming the world’s biggest alternative meat company by 2030, in closing a Series A funding round worth $29m (€24m).“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 1 · confirmed
+- **c52** לפי 3DPrint.com, החברה גייסה 135 מיליון דולר כדי לקדם את חזונה לשינוי מערכת המזון.
+  - ציטוט: „has raised $135 million to further its vision of transforming the food system and meeting the growing demand for non-conventional meat sources“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 3 · confirmed
+- **c54** לפי 3DPrint.com, סבב ההרחבה הושלם בפועל ב-23 באוגוסט 2021, אף שהדבר פורסם בגלובס בינואר 2022.
+  - ציטוט: „the multi-million dollar Series A extension funding round was actually completed on August 23, 2021“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 4 · confirmed
+- **c64** בן-שטרית הסביר שמודל העסקי הוא מכירת מדפסות התלת-ממד התעשייתיות של החברה למפיצי בשר.
+  - ציטוט: „As our business model is to sell our industrial-scale 3D alt meat printers to meat distributors“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 31 · confirmed
+- **c41** בן-שטרית אמר שהחברה רוצה לשנות את האמונה שבשר טעים יכול לבוא רק מבעלי חיים.
+  - ציטוט: „We want to change the belief that tasty meat can only come from animals and we have all the foundation stones to turn this into reality“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · שורה 46 · confirmed
+- **c62** לפי BGR, הבשר המודפס מיועד לחקות כיום סטייק פלנק, הידוע גם כבאבט.
+  - ציטוט: „Right now, the 3D-printed meat is designed to mimic flank steak, which is also known as bavette.“
+  - [BGR, 11.2021](https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/) · שורה 14 · confirmed
+- **c47** לפי Tech Brew, הסטארט-אפ הישראלי הרחיב לאירופה עם יותר מ-30 מסעדות בלונדון, ברלין ואמסטרדם.
+  - ציטוט: „Israeli startup Redefine Meat, which 3D-prints plant-based steaks, expanded into Europe, with 30+ restaurants in London, Berlin, and Amsterdam.“
+  - [Morning Brew / Tech Brew, 17.11.2021](https://www.techbrew.com/stories/2021/11/17/3d-printed-steaks-are-now-being-served-at-restaurants-across-europe) · שורה 4 · confirmed
+- **c49** לפי BGR, שלוש מסעדות נוספות באזור לונדון יגישו את מוצרי רדיפיין מיט במחיר של 20 עד 30 לירות שטרלינג.
+  - ציטוט: „three other restaurants in the London area will serve Redefine Meat for £20 to £30.“
+  - [BGR, 11.2021](https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/) · שורה 8 · confirmed
+- **c55** לפי 3DPrint.com, מוצרי החברה מוגשים ב-86 מסעדות, מלונות ובארים בישראל.
+  - ציטוט: „Today, New-Meat products thrive in 86 Israeli restaurants, hotels, and bars“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 11 · confirmed
+- **c61** לפי FoodNavigator, מוצרי החברה זמינים בשירותי מזון בתשע מדינות, וזו הפעם הראשונה שסטייק הפלנק נמכר ישירות לצרכנים באירופה.
+  - ציטוט: „Already available via foodservice across nine countries, the launches mark the first time that the flank steak has been made available direct to European consumers.“
+  - [FoodNavigator, 12.8.2024](https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category) · שורה 3 · confirmed
+- **c58** בן-שטרית אמר ב-2024 שהחברה הציגה את הסטייק המודפס הראשון בעולם ושהיא מוכרת אותו כעת בחמש מדינות.
+  - ציטוט: „We even introduced the world’s first 3D-printed steak, which we now sell in five countries.“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 4 · confirmed
+- **c78** בן-שטרית אמר ב-2024 שסטייק הצמח של החברה עולה כיום בערך כמו סטייק מן החי.
+  - ציטוט: „Right now, our plant-based steak costs about the same as an animal steak“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 35 · confirmed
+- **c63** בן-שטרית אמר שתיק המוצרים יכלול נתחי בקר שונים כמו אנטרקוט, פילה, סירלוין וחזה.
+  - ציטוט: „Our portfolio will include different whole cuts of beef, such as entrecôte, fillet, sirloin, and brisket.“
+  - [FoodNavigator, 17.2.2021](https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year) · שורה 12 · confirmed
+- **c65** בן-שטרית אמר שהחברה לא תעבוד בעתיד הקרוב על סוג בשר אחר מלבד בקר.
+  - ציטוט: „Ben-Shitrit said the company is not going to be working on any other kind of meat in the near future.“
+  - [Food Dive](https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/) · שורה 45 · confirmed
+- **c56** לפי 3DPrint.com, החברה קיבלה ביקורות מצוינות משפים יוקרתיים ושפי מישלן, בהם מרקו פיירו ווייט.
+  - ציטוט: „Redefine Meat has gotten top reviews from high-end and Michelin-star chefs, including legendary British chef Marco Pierre White“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 11 · confirmed
+- **c73** לפי הערכת החברה, אדם שאוכל המבורגר פעמיים בשבוע לאורך חייו יחסוך במעבר למוצריה 43.5 טונות שווה ערך פחמן דו-חמצני ו-14,600 ליטר מים.
+  - ציטוט: „Redefine Meat estimates the carbon savings of moving to its meat as 43.5 tonnes of carbon dioxide-equivalent (CO2e) and water savings of 14,600 litres.“
+  - [EIT Food](https://eitfood.eu/impact-story/eshchar-ben-shitrit-redefine-meat) · שורה 11 · confirmed
+- **c26** בתיאור החברה נטען שהבשר החלופי שלה בר-קיימא ב-95% יותר, בריא משמעותית יותר וזול מבקר.
+  - ציטוט: „alt-meat is 95% more sustainable, significantly healthier and costs less than beef.“
+  - [Refrigerated & Frozen Foods, 2020](https://www.refrigeratedfrozenfood.com/articles/99379-redefine-meat-unveils-worlds-first-plant-based-steaks-using-industrial-3d-printing) · שורה 8 · confirmed
+- **c75** לפי 3DPrint.com, החברה גדלה מעשרה עובדים ב-2019 ל-140 בשנת הכתבה, כולל צוות חדש באירופה.
+  - ציטוט: „the company went from only ten employees in 2019 to 140 this year, including a new team in Europe.“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 12 · confirmed
+- **c76** לדברי שותף ב-Hanaco Ventures, החברה גדלה מ-8 עובדים ליותר מ-40 במהלך 2020 למרות אתגרי הקורונה.
+  - ציטוט: „have watched the company rapidly grow from eight people to more than 40, despite the challenges of Covid-19“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html) · שורה 34 · confirmed
+- **c66** לפי FoodNavigator, התנגדות גוברת באירופה לתחליפי בשר שמוגדרים כמזון אולטרה-מעובד מקשה על השגת רכישות חוזרות במגזר.
+  - ציטוט: „Achieving that higher repeat purchase rate has been made more challenging for the sector by a growing pushback in Europe against meat alternatives that they class as ultra-processed foods (UPFs).“
+  - [FoodNavigator, 12.8.2024](https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category) · שורה 16 · confirmed
+- **c67** לפי סקר של EIT Food Consumer Observatory בקרב כמעט 10,000 איש ב-17 מדינות באירופה, 54% אומרים שהם נרתעים מקניית מוצרים כמו המבורגרים ונקניקיות צמחיים בגלל החשש שהם מזון אולטרה-מעובד.
+  - ציטוט: „which surveyed nearly 10,000 people across 17 European countries, 54% say they’re deterred from adding products like plant-based burgers, sausages and mince to supermarket trollies“
+  - [FoodNavigator, 12.8.2024](https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category) · שורה 17 · confirmed
+- **c68** בן-שטרית הודה שהחברה היא חברת טכנולוגיה, ואמר שהתהליכים שלה שקופים.
+  - ציטוט: „We have to be honest, we are a technology company“
+  - [FoodNavigator, 12.8.2024](https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category) · שורה 20 · confirmed
+- **c53** לפי 3DPrint.com, סך הגיוסים של החברה עד אז עלה על 170 מיליון דולר.
+  - ציטוט: „bringing its total funding to date to over $170 million.“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 4 · confirmed
+- **c77** לפי כתבה אחת, בן-שטרית ייסד את החברה בנס ציונה.
+  - ציטוט: „Founded by Ben-Sheetrit in Ness Ziona, the company creates a variety of new meat products“
+  - [Calcalist CTech, Eshchar Ben-Shitrit profile](https://www.calcalistech.com/ctechnews/article/hjphkaqm9) · שורה 69 · confirmed
+- **c8** בראיון ב-2024 אמר בן-שטרית שהפסיק לאכול בשר לפני כעשר שנים.
+  - ציטוט: „a father of three, and I stopped eating meat about 10 years ago“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 3 · confirmed
+- **c59** לפי EIT Food, פחות משנה אחרי ההשקה המסחרית נמצאים מוצרי החברה כמעט באלף נקודות שירות מזון.
+  - ציטוט: „In less than 12 months since commercially launching in the UK, Germany, Netherlands, France, and Israel, today almost 1,000 food service locations are serving New Meat.“
+  - [EIT Food](https://eitfood.eu/impact-story/eshchar-ben-shitrit-redefine-meat) · שורה 6 · confirmed
+- **c51** לפי 3DPrint.com, מוצרי החברה זמינים ביותר מ-120 מסעדות בישראל, הולנד, גרמניה ובריטניה.
+  - ציטוט: „New-Meat products can be found in over 120 restaurants in Israel, the Netherlands, Germany, and the UK.“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · שורה 3 · confirmed
+- **c57** בן-שטרית אמר בנובמבר 2024 שמוצרי החברה נמצאים בכ-5,000 מסעדות ברחבי אירופה.
+  - ציטוט: „our products in around 5,000 restaurants across Europe“
+  - [Food Manufacture, 25.11.2024](https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat) · שורה 4 · confirmed
+- **c37** ההון החדש נועד לתמוך בהשקה מסחרית ובצמיחה בינלאומית ב-2021, עם השלמת מתקן ייצור גדול למדפסות התלת-ממד התעשייתיות.
+  - ציטוט: „support its commercial launch and international growth in 2021, on the back of the slated completion of a large-scale production facility“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html) · שורה 27 · confirmed
+- **c50** לפי Tech Brew, החברה שואפת להיות ב"אלפי" מסעדות ברחבי אירופה עד סוף השנה הבאה.
+  - ציטוט: „Redefine Meat aims to be in “thousands” of restaurants across Europe by the end of next year“
+  - [Morning Brew / Tech Brew, 17.11.2021](https://www.techbrew.com/stories/2021/11/17/3d-printed-steaks-are-now-being-served-at-restaurants-across-europe) · שורה 5 · confirmed
+- **c-aud-20261127-1** לפי הערכה מעודכנת של ה-FAO מ-2023, ב-2015 בעלי החיים בעולם היו אחראים לכ-12% מכלל פליטות גזי החממה שנגרמות בידי אדם.
+  - ציטוט: „equal to around 12 percent of all anthropogenic GHG emissions“
+  - [FAO Newsroom, New FAO report maps pathways towards lower livestock emissions, 8 December 2023](https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי 3DPrint.com: ב-86 מסעדות, מלונות וברים בישראל
+  - ציטוט: „Today, New-Meat products thrive in 86 Israeli restaurants, hotels, and bars“
+  - [3DPrint.com, 2022](https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי גלובס: ב-200 מסעדות בישראל
+  - ציטוט: „The company's products are currently available in 200 restaurants in Israel“
+  - [Globes, 3D printed plant-based steak co Redefine Meat raises $135m, 23 January 2022](https://en.globes.co.il/en/article-3d-printed-plant-based-steak-co-redefine-meat-raises-135m-1001399617) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי גלובס: 38 מיליון דולר
+  - ציטוט: „brings to $38 million the amount raised by Redefine Meat“
+  - [Globes, 2021](https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי כלכליסט (CTech): 35 מיליון דולר
+  - ציטוט: „has raised a total of $35 million“
+  - [Calcalist CTech, 2021](https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** Calcalist CTech, 2021 · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3894074,00.html
+- **src2** Food Dive · press · https://www.fooddive.com/news/redefine-meat-wants-to-disrupt-meat-industry-with-3d-printed-alt-steak/580842/
+- **src3** BGR, 11.2021 · press · https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/
+- **src4** FoodNavigator, 12.8.2024 · press · https://www.foodnavigator.com/Article/2024/08/12/Redefine-Meat-aim-to-dominate-plant-based-category
+- **src5** Globes, 2021 · press · https://en.globes.co.il/en/article-3d-printed-steak-co-redefine-meat-raises-29m-1001360859
+- **src6** EIT Food · organisation · https://eitfood.eu/impact-story/eshchar-ben-shitrit-redefine-meat
+- **src7** Jerusalem Post, 2020 · press · https://www.jpost.com/food-recipes/worlds-first-3d-printed-steak-to-hit-israeli-restaurants-this-year-633492
+- **src8** FoodNavigator, 17.2.2021 · press · https://www.foodnavigator.com/Article/2021/02/17/Redefine-Meat-prepares-for-European-launch-with-29m-boost-Our-alt-meat-products-will-hit-Switzerland-and-Germany-mid-year
+- **src9** Food Manufacture, 25.11.2024 · press · https://www.foodmanufacture.co.uk/Article/2024/11/25/interview-with-eshchar-ben-shitrit-co-founder-of-redefine-meat
+- **src10** Meat+Poultry, 2020 · press · https://www.meatpoultry.com/articles/23386-redefine-meat-unveils-alt-steak-using-3d-meat-printing
+- **src11** 3DPrint.com, 2022 · press · https://3dprint.com/288390/redefine-meat-picks-up-135m-to-expand-3d-printed-fake-meat-production/
+- **src12** Morning Brew / Tech Brew, 17.11.2021 · press · https://www.techbrew.com/stories/2021/11/17/3d-printed-steaks-are-now-being-served-at-restaurants-across-europe
+- **src13** Refrigerated & Frozen Foods, 2020 · press · https://www.refrigeratedfrozenfood.com/articles/99379-redefine-meat-unveils-worlds-first-plant-based-steaks-using-industrial-3d-printing
+- **src14** Calcalist CTech, Eshchar Ben-Shitrit profile · press · https://www.calcalistech.com/ctechnews/article/hjphkaqm9
+- **src9001** FAO Newsroom, New FAO report maps pathways towards lower livestock emissions, 8 December 2023 · official · https://www.fao.org/newsroom/detail/new-fao-report-maps-pathways-towards-lower-livestock-emissions/
+- **src9002** Globes, 3D printed plant-based steak co Redefine Meat raises $135m, 23 January 2022 · press · https://en.globes.co.il/en/article-3d-printed-plant-based-steak-co-redefine-meat-raises-135m-1001399617
+
+## תמונות (23)
+
+- **m1** שלושה שיפודים עם קבבים טבעוניים של Redefine Meat על צלחת לבנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kababim.jpg · Wikimedia Commons · קרדיט: עמית לונן · רישיון: CC0
+- **m2** המבורגר בלחמנייה עם גבינה וחסה; לפי תיאור התפריט הקציצה היא של Redefined Meat.
+  - מקור: https://commons.wikimedia.org/wiki/File:Vegan_Pamela_-_Patty%26Bun_2025-11-16.jpg · Wikimedia Commons · קרדיט: Andy Li · רישיון: CC0
+- **m3** נשיא המדינה יצחק הרצוג ואשתו במעבדה של Redefine Meat בחלוקים לבנים, מול קרשי חיתוך עם נתחי בשר צמחי ובקבוקי שמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Rehovot%2C_June_2023_%28GPOHZ07%29.jpeg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m4** נשיא המדינה הרצוג ואשתו מקשיבים להסבר של עובד החברה ליד ציוד המפעל, כולם בחלוקים עם סמל Redefine Meat.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Rehovot%2C_June_2023_%28GPOHZ05%29.jpeg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m5** עובד של Redefine Meat מסביר להרצוג ולאשתו ליד שולחן עם נתחי בשר צמחי, בקבוקי שמן וספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Rehovot%2C_June_2023_%28GPOHZ06%29.jpeg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m11** מדף מקרר בסופרמרקט עם סלטים צמחוניים ארוזים, שנמכרים כתחליף לסלטי בשר
+  - מקור: https://commons.wikimedia.org/wiki/File:17-11-22-vegetarischer-Fleischsalat-RalfR.jpg · Wikimedia Commons · קרדיט: Ralf Roletschek · רישיון: GFDL 1.2
+- **m12** קציצות שטוחות מקטניות, בסגנון סטייק, עם רוטב לבן ועלי פטרוזיליה
+  - מקור: https://commons.wikimedia.org/wiki/File:Bean_stakes.JPG · Wikimedia Commons · קרדיט: Bearas · רישיון: CC BY-SA 3.0
+- **m13** פרוסות דקות של חזיר צמחי על קרש חיתוך, בטעימה בתערוכה בצרפת, ינואר 2025
+  - מקור: https://commons.wikimedia.org/wiki/File:Chiffonnade_de_jambon_v%C3%A9g%C3%A9tal.jpg · Wikimedia Commons · קרדיט: Cecile.danjou · רישיון: CC BY 4.0
+- **m14** נקניקיות מרגז צמחיות צלויות על צלחת, בטעמי לבנון
+  - מקור: https://commons.wikimedia.org/wiki/File:Merguez_v%C3%A9g%C3%A9tales_grill%C3%A9es_aux_saveurs_du_Liban.jpg · Wikimedia Commons · קרדיט: Cecile.danjou · רישיון: CC BY 4.0
+- **m15** מוצרי בשר צמחי על מדף בסופרמרקט בווינה, אוסטריה
+  - מקור: https://commons.wikimedia.org/wiki/File:Pflanzlicher_Fleischersatz.jpg · Wikimedia Commons · קרדיט: Tischbeinahe · רישיון: CC BY-SA 4.0
+- **m16** מוצרי בשר צמחי במדף הבשר של סניף סייפוויי בקמפבל, קליפורניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Plant_based_meat_on_sale_at_Safeway.jpg · Wikimedia Commons · קרדיט: Grendelkhan · רישיון: CC BY-SA 4.0
+- **m17** נתחי עוף צמחי מוקפצים בשמן זית ומוגשים עם עלים, ממוצר של לייטלייף
+  - מקור: https://commons.wikimedia.org/wiki/File:Smart_Tenders_1.jpg · Wikimedia Commons · קרדיט: Mx. Granger · רישיון: CC0
+- **m20** תקריב של פרוסות פסטרמה צמחית בגוון אדום-כתום
+  - מקור: https://commons.wikimedia.org/wiki/File:Veganic_Pastrami.jpg · Wikimedia Commons · קרדיט: Editor2564879 · רישיון: CC BY 4.0
+- **m21** שני סטייקים צמחיים צלויים עם פסי גריל, מוגשים עם שעועית ירוקה
+  - מקור: https://commons.wikimedia.org/wiki/File:Veganic_Tender_Steaks.jpg · Wikimedia Commons · קרדיט: Editor2564879 · רישיון: CC BY 4.0
+- **m22** המבורגר עם קציצת Beyond Meat, גבינה וסלט, שהוגש במסעדה בבריטניה, ינואר 2025
+  - מקור: https://commons.wikimedia.org/wiki/File:Bacon_Plant_2.0_with_green_salad_-_Honest_Burgers_2025-01-20.jpg · Wikimedia Commons · קרדיט: Andy Li · רישיון: CC0
+- **m23** שתי קציצות גולמיות של Beyond Burger באריזה שקופה
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_Burger_1.jpg · Wikimedia Commons · קרדיט: Mx. Granger · רישיון: CC0
+- **m25** שתי קציצות Beyond Burger לא צלויות על צלחת
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_burger_sin_hacer.jpg · Wikimedia Commons · קרדיט: Koffermejia · רישיון: CC BY-SA 4.0
+- **m26** קציצת Beyond Burger צלויה על גבינה, לצד לחמנייה עם טבעות בצל
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_burger_ya_hecha.jpg · Wikimedia Commons · קרדיט: Koffermejia · רישיון: CC BY-SA 4.0
+- **m27** קריעי ג'רקי צמחי של Beyond Meat, המשווק בארצות הברית
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_Meat_jerky.jpg · Wikimedia Commons · קרדיט: Mx. Granger · רישיון: CC0
+- **m28** המבורגר Beyond Meat עם עגבנייה, חמוצים ורוטב, במסעדת זקאים בישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_Meat.jpg · Wikimedia Commons · קרדיט: Ofer Kor · רישיון: CC BY-SA 4.0
+- **m29** אריזה של ארבע נקניקיות צמחיות גולמיות של Beyond Meat
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_Sausage_1.jpg · Wikimedia Commons · קרדיט: Mx. Granger · רישיון: CC0
+- **m30** שתי נקניקיות צמחיות של Beyond Meat, מטוגנות ומוגשות בלחמניות
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_Sausage_2.jpg · Wikimedia Commons · קרדיט: Mx. Granger · רישיון: CC0
+- **m31** המבורגר Beyond עם צ'יפס במסעדה באלמריה, ספרד
+  - מקור: https://commons.wikimedia.org/wiki/File:Hamburguesa_Beyond.jpg · Wikimedia Commons · קרדיט: Eduardo Milla · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m6** דיווח של בלומברג על המדפסת התלת-ממדית של Redefine Meat שנועדה להפיק סטייק צמחי שמן ועסיסי. · https://www.youtube.com/watch?v=52tr56ZBCGw · Bloomberg News
+- **m7** דיווח של TomoNews מרחובות על הסטארט-אפ הישראלי שטוען שהמציא את הסטייק המודפס בתלת-ממד הראשון בעולם מחומרים ללא בשר. · https://www.youtube.com/watch?v=a9LazLBedmc · TomoNews US
+- **m8** סרטון של 3DPrint.com שבו השף אסף גרניט מבקר ב-Redefine Meat, מבשל עם הסטייק הצמחי ולומד על טכנולוגיית ההדפסה. · https://www.youtube.com/watch?v=4RvP3iNzpKc · 3DPrint.com
+- **m9** כתבה של Inside Edition על הסטארט-אפ הישראלי ועל תהליך ייצור הבשר החלופי מסויה ורכיבים נוספים. · https://www.youtube.com/watch?v=tXksi9gynQE · Inside Edition
+- **m10** דיווח של News Direct על סטייק מודפס בתלת-ממד שנעשה מ"שומן, דם ושריר" צמחיים. · https://www.youtube.com/watch?v=Y8rdVitx1Xc · News Direct
+
+## מחלוקות (8)
+
+- כמה כסף גייסה החברה בסך הכול?
+  - לפי גלובס, סבב סדרה A הביא את סך הגיוסים ל-38 מיליון דולר ‹c40›
+  - לפי 3DPrint.com, סך הגיוסים עד 2022 עלה על 170 מיליון דולר ‹c53›
+- איפה שוכנת החברה?
+  - לפי Jerusalem Post, ברחובות ‹c1›
+  - לפי כתבה בכלכליסט, בן-שטרית ייסד את החברה בנס ציונה ‹c77›
+- מתי בן-שטרית הפסיק לאכול בשר?
+  - לפי Food Dive, כשבנו הבכור נולד, חמש וחצי שנים לפני הכתבה ‹c7›
+  - בראיון מ-2024 אמר שהפסיק לפני כעשר שנים ‹c8›
+- מתי נוסדה החברה?
+  - לפי כלכליסט, ב-2018 ‹c12›
+  - בראיון מנובמבר 2024 אמר בן-שטרית שהקים אותה שבע שנים קודם לכן ‹c13›
+- בכמה מסעדות נמצאים המוצרים?
+  - לפי EIT Food, פחות משנה אחרי ההשקה המסחרית, כמעט באלף נקודות שירות מזון ‹c59›
+  - לפי 3DPrint.com, ביותר מ-120 מסעדות בישראל, בהולנד, בגרמניה ובבריטניה ‹c51›
+  - בן-שטרית אמר בנובמבר 2024: בכ-5,000 מסעדות ברחבי אירופה ‹c57›
+- כמה עובדים היו לחברה בתחילת הדרך?
+  - לפי 3DPrint.com, עשרה עובדים ב-2019 ‹c75›
+  - לפי שותף ב-Hanaco Ventures, 8 עובדים בתחילת 2020 ‹c76›
+- בכמה מסעדות בישראל הוגשו מוצרי החברה בינואר 2022?
+  - לפי 3DPrint.com: ב-86 מסעדות, מלונות וברים בישראל ‹c-aud-20261127-2›
+  - לפי גלובס: ב-200 מסעדות בישראל ‹c-aud-20261127-3›
+- כמה כסף גייסה החברה בסך הכול אחרי סבב סדרה A בפברואר 2021?
+  - לפי גלובס: 38 מיליון דולר ‹c-aud-20261127-4›
+  - לפי כלכליסט (CTech): 35 מיליון דולר ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לדברי רדיפיין מיט, האלט-סטייק מיוצר בטכנולוגיית הדפסה תלת-ממדית שהוגשה עליה בקשת פטנט.
+- בפברואר 2021 דווח שהחברה מתכננת להקים מפעל ייצור בישראל, ושהשלמת מתקן ייצור גדול למדפסות התלת-ממד התעשייתיות שלה צפויה בהמשך אותה שנה.
+- ב-2020 אמר בן-שטרית שהסטייק יגיע לסופרמרקטים ב-2022, ולמסעדות בישראל כבר באותה שנה.
+- הדף לא יודע אם החברה הגיעה ל"אלפי" מסעדות באירופה עד סוף 2022, כמו שקיוותה
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: לא נמצא כיסוי של Times of Israel או של 2025–2026 על מצב החברה, ולכן צריך לוודא את הסטטוס העדכני.
+- מחלוקת שנרשמה במחקר: יש גרסאות שונות על מיקום המשרדים: רחובות או תל אביב.
+- מחלוקת שנרשמה במחקר: הטענה של 90% פחות פליטות גזי חממה היא טענה של החברה ולא נתון עצמאי.
+- מחלוקת שנרשמה במחקר: מקורות מסוימים מציינים 'מעל 200 מסעדות' בישראל, ונתון זה לא אומת במקור עצמאי.
+- מחלוקת שנרשמה במחקר: לא אומת לפי הדפים שנמצאו שהמייסדים יהודים. יש לחפש מקור שמתאר את החברה כישראלית או את המייסדים כיהודים (למשל Times of Israel או Globes).

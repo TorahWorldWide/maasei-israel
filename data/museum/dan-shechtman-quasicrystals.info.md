@@ -1,0 +1,389 @@
+# דף מידע: דן שכטמן ראה במיקרוסקופ סימטריה אסורה, ספג לעג, ושינה את הגדרת הגביש
+
+`dan-shechtman-quasicrystals` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c1** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס נובל בכימיה לשנת 2011 לדן שכטמן.
+  - ציטוט: „The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Chemistry for 2011 to“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 2 · confirmed
+- **c2** שכטמן הוא אזרח ישראלי, יליד 1941 בתל אביב.
+  - ציטוט: „Dan Shechtman, Israeli citizen. Born 1941 in Tel Aviv, Israel.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 16 · confirmed
+- **c21** דניאל שכטמן הוא כימאי ישראלי שנולד ב-24 בינואר 1941 וזכה בפרס נובל בכימיה 2011 על גילוי הקוואזי-גבישים.
+  - ציטוט: „Daniel Shechtman (born January 24, 1941, Palestine [now Tel Aviv–Yafo, Israel]) is an Israeli chemist who was awarded the 2011 Nobel Prize for Chemistry“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 12 · confirmed
+- **c3** בבוקר 8 באפריל 1982 הופיעה במיקרוסקופ האלקטרונים של שכטמן תמונה שנוגדת את חוקי הטבע.
+  - ציטוט: „On the morning of 8 April 1982, an image counter to the laws of nature appeared in Dan Shechtman’s electron microscope.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 7 · confirmed
+- **c5** התמונה של שכטמן הראתה שהאטומים בגביש שלו ארוזים בדפוס שאינו יכול לחזור על עצמו.
+  - ציטוט: „Shechtman’s image, however, showed that the atoms in his crystal were packed in a pattern that could not be repeated.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 8 · confirmed
+- **c39** שכטמן סיפר בראיון להארץ שאנשים פשוט צחקו עליו.
+  - ציטוט: „People just laughed at me,” Shechtman recalled in an interview this year with Israeli newspaper Haaretz“
+  - [Al Jazeera, 5.10.2011](https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize) · שורה 10 · confirmed
+- **c6** במהלך הגנתו על ממצאיו התבקש שכטמן לעזוב את קבוצת המחקר שלו.
+  - ציטוט: „In the course of defending his findings, he was asked to leave his research group.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 8 · confirmed
+- **c17** שכטמן התבקש לעזוב את קבוצת המחקר שלו במכון הלאומי לתקנים, ורק ב-1984 הצליח לפרסם את ממצאיו.
+  - ציטוט: „Shechtman was asked to leave his research group at the National Bureau of Standards, and it was not until 1984 that he was able to publish his findings.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 15 · confirmed
+- **c57** ב-1992 האיגוד הבינלאומי לקריסטלוגרפיה שינה את הגדרת הגביש כך שתכלול קוואזי-גבישים.
+  - ציטוט: „Finally, in 1992, the International Union of Crystallography changed the definition of crystal to include quasicrystals.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 18 · confirmed
+- **c44** לפי אל-ג'זירה, שכטמן עבד בארצות הברית ב-1982 כשראה אטומים בגביש יוצרים דפוס חמש-צלעי שאינו חוזר על עצמו.
+  - ציטוט: „Shechtman, now 70 years old, was working in the United States in 1982 when he observed atoms in a crystal he had made form a five-sided pattern“
+  - [Al Jazeera, 5.10.2011](https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize) · שורה 7 · confirmed
+- **c63** לפי הטכניון, בשבתון בג'ונס הופקינס (בתוכנית משותפת עם NBS) למד שכטמן סגסוגות אלומיניום-מתכת מעבר שהתמצקו במהירות.
+  - ציטוט: „In 1981-l983 he was on Sabbatical at the Johns Hopkins University, where he studied rapidly solidified aluminum transition metal alloys (joint program with NBS).“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 5 · confirmed
+- **c34** מאמרו של שכטמן פורסם סוף סוף ב-Physical Review Letters בנובמבר 1984 ומאז הפך לאחד המאמרים המצוטטים ביותר בספרות המדעית.
+  - ציטוט: „Shechtman’s paper – which was finally published in Physical Review Letters in November 1984 – has since become one of the most-cited research articles in the scientific literature.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 9 · confirmed
+- **c71** לפי בריטניקה, שכטמן קיבל תואר שני ב-1968 ודוקטורט ב-1972 בהנדסת חומרים בטכניון.
+  - ציטוט: „He then earned a master’s (1968) and a doctoral degree (1972) in materials engineering from Technion.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 13 · confirmed
+- **c62** לפי הטכניון, ב-1975 הצטרף שכטמן למחלקה למדע והנדסה של חומרים בטכניון.
+  - ציטוט: „In 1975 he joined the department of materials science & engineering at Technion.“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 5 · confirmed
+- **c4** האמינו שבכל חומר מוצק האטומים ארוזים בגבישים בדפוסים סימטריים החוזרים על עצמם מחזורית שוב ושוב.
+  - ציטוט: „In all solid matter, atoms were believed to be packed inside crystals in symmetrical patterns that were repeated periodically over and over again.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 7 · confirmed
+- **c47** בגבישים יכולה להיות סימטריה סיבובית כפולה, משולשת, מרובעת ושישית, אך לעולם לא חמישית.
+  - ציטוט: „With crystals, you can have two-fold, three-fold, four-fold, and six-fold rotational symmetry ─ but never five.“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 14 · confirmed
+- **c29** לפי פול שטיינהרדט, במשך 200 שנה הייתה תפיסה די מוצקה של מהו גביש.
+  - ציטוט: „"For 200 years, we had a pretty firm idea of what a crystal is," says Paul Steinhardt, a professor of physics at Princeton University.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 12 · confirmed
+- **c24** לפי NPR, מדען ישראלי בשם דניאל שכטמן עבד בפרויקט במימון משרד ההגנה האמריקאי שחיפש חומרים חריגים במכון הלאומי לתקנים.
+  - ציטוט: „An Israeli scientist named Daniel Shechtman was working on a U.S. Defense Department-funded project to search for unusual materials at what was then the National Bureau of Standards“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 14 · confirmed
+- **c13** שכטמן ועמיתיו ערבבו אלומיניום ומנגן ביחס של כשש לאחד, חיממו עד להתכה וקירררו במהירות בחזרה למצב מוצק.
+  - ציטוט: „Shechtman and his colleagues mixed aluminum and manganese in a roughly six-to-one proportion; they then heated the mixture and, once it melted, rapidly cooled it back into the solid state.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 14 · confirmed
+- **c25** שכטמן סיפר שספר את הנקודות, היו 10 נקודות, ואמר לעצמו שזה לא יכול להיות.
+  - ציטוט: „And I counted, and there were 10 spots. And I said, 'No, cannot be!' And I counted the other way“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 15 · confirmed
+- **c79** לפי אתר נובל, שכטמן גילה דפוס עקיפה סדיר שלא התאים לשום מבנה החוזר על עצמו מחזורית.
+  - ציטוט: „he discovered a regular diffraction pattern that did not match any periodically repeated structure.“
+  - [NobelPrize.org, עובדות על דן שכטמן](https://www.nobelprize.org/prizes/chemistry/2011/shechtman/facts/) · שורה 10 · confirmed
+- **c14** לפי בריטניקה, במיקרוסקופ אלקטרונים מצא שכטמן שהסגסוגת המוצקה מציגה באופן בלתי צפוי סימטריה חמישית, כלומר סיבוב ב-72 מעלות מחזיר את אותו מבנה.
+  - ציטוט: „Using an electron microscope, Shechtman found that the solidified alloy unexpectedly displayed fivefold symmetry; that is, rotating it by 72° (360°/5) reproduced the same structure.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 14 · confirmed
+- **c80** לפי האקדמיה השוודית, היחס בין מרחקים שונים בין אטומים בקוואזי-גבישים קשור ליחס הזהב.
+  - ציטוט: „In quasicrystals, for instance, the ratio of various distances between atoms is related to the golden mean.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 10 · confirmed
+- **c51** שכטמן סיפר שראש המעבדה הניח על שולחנו ספר על עקיפה ואמר שמה שהוא טוען נוגד כל מה שפורסם.
+  - ציטוט: „The head of the laboratory where I worked put a book on diffraction on my table and told me I should take it“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 7 · confirmed
+- **c45** ראש קבוצת המחקר של שכטמן נתן לו ספר על גבישים והציע שיקרא אותו.
+  - ציטוט: „The head of Shechtman’s own research group gave him a textbook on crystallography and suggested that he read it.“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 23 · confirmed
+- **c26** לפי שכטמן, ראש הקבוצה שלו אמר לו שהוא בושה לקבוצה ושהוא לא יכול לשאת את הבושה.
+  - ציטוט: „You are a disgrace to our group, and I cannot bear this disgrace.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 17 · confirmed
+- **c18** הכימאי האמריקאי לינוס פאולינג היה עז במיוחד ואמר שאין קוואזי-גבישים, רק קוואזי-מדענים.
+  - ציטוט: „American chemist Linus Pauling was particularly vehement, saying, “There are no quasicrystals, only quasi-scientists.”“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 15 · confirmed
+- **c35** פאולינג הציע שדפוס ההעקיפה נגרם מחמישה גבישים המסובבים ב-72 מעלות זה ביחס לזה.
+  - ציטוט: „Pauling, for example, suggesting that the observed diffraction pattern was caused by five crystals rotated by 72 degrees relative to one other“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 8 · confirmed
+- **c78** ב-1981 הקריסטלוגרף אלן לינדזי מקאיי חזה את קיומם של מבנים כאלה.
+  - ציטוט: „In 1981, crystallographer Alan Lindsay Mackay predicted the existence of such structures.“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 19 · confirmed
+- **c54** שכטמן אמר על פאולינג שהיה מדען מזהיר אך חסר ענווה וחשב שהוא יודע הכול.
+  - ציטוט: „Pauling was a brilliant scientist, but lacked humility and thought he knew everything,” said Shechtman.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 12 · confirmed
+- **c42** שכטמן אמר שכמדען צעיר, כשפאולינג מתווכח איתו כשווה והוא יודע שפאולינג טועה, זו לא תחושה רעה.
+  - ציטוט: „When you’re a young scientist, and you’re faced with perhaps the top international scientist, Professor Linus Pauling… and he argues with you as an equal“
+  - [Al Jazeera, 5.10.2011](https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize) · שורה 17 · confirmed
+- **c7** לפי האקדמיה השוודית, שכטמן נאלץ לנהל מאבק עז נגד המדע המבוסס.
+  - ציטוט: „Dan Shechtman had to fight a fierce battle against established science.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 6 · confirmed
+- **c48** שכטמן בדק ובדק שוב במשך שנתיים שהכול נכון, ובסוף פרסם מאמר.
+  - ציטוט: „For two years, he checked and double-checked that everything was correct, and in the end, managed to publish a paper.“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 17 · confirmed
+- **c27** שכטמן נלחם שנתיים כדי להוכיח שזו לא טעות, ולא הצליח לפרסם עד שהצטרף לעמיתים מוערכים.
+  - ציטוט: „For two years, Shechtman fought to prove it wasn't a mistake. But he couldn't get his findings published until finally he teamed up with some respected colleagues.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 19 · confirmed
+- **c32** לפי Physics World, כתב העת Journal of Applied Physics דחה את המאמר המקורי של שכטמן בנימוק שהוא לא יעניין את הפיזיקאים הקוראים אותו.
+  - ציטוט: „The Journal of Applied Physics, for example, rejected Shechtman’s original paper detailing the discovery on the grounds that it would not interest the physicists who read the journal.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 2 · confirmed
+- **c53** ב-1984 תקציר המאמר המקורי הוגש ונתקבל ב-Physical Review Letters היוקרתי.
+  - ציטוט: „In 1984, a summary of the original article on quasicrystals was submitted and accepted by the prestigious Physical Review Letters“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 9 · confirmed
+- **c28** לפי ג'ון קאן, בשנה שאחרי הפרסום נראו 300 מאמרים מכל העולם.
+  - ציטוט: „Cahn says they saw 300 papers over the next year from people around the world.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 23 · confirmed
+- **c19** ב-1987 שכטמן זוכה מחדש כשמדענים בצרפת וביפן יצרו קוואזי-גבישים גדולים מספיק כדי לבחון אותם בקרני רנטגן.
+  - ציטוט: „In 1987 Shechtman was vindicated when scientists in France and Japan made quasicrystals that were large enough to be examined with X-rays.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 15 · confirmed
+- **c58** תוצאות מחקר 1987 הוצגו בכנס קריסטלוגרפיה בינלאומי באוסטרליה באותה שנה.
+  - ציטוט: „The results of the 1987 study were presented at an international crystallography congress in the same year in Australia.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 18 · confirmed
+- **c20** בהמשך אותה שנה טבעו הפיזיקאי האמריקאי פול שטיינהרדט והפיזיקאי הישראלי דב לוין את המונח קוואזי-גביש.
+  - ציטוט: „Later that year American physicist Paul Steinhardt and Israeli physicist Dov Levine coined the term quasicrystal to describe Shechtman’s discovery.“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 15 · confirmed
+- **c31** שטיינהרדט סיפר שהדפוס שחישב והדפוס של שכטמן תאמו להפליא.
+  - ציטוט: „Sitting on my desk was the pattern we had computed, and the two agreed beautifully.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 26 · confirmed
+- **c55** שכטמן סיפר שפאולינג שלח לו מכתב שהציע לפרסם יחד מאמר מדעי.
+  - ציטוט: „Once, Pauling sent him a letter proposing that that the two publish a scientific article together“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 14 · confirmed
+- **c56** שכטמן אמר שכשפאולינג מת, הרעיון של קוואזי-מחזוריות בגבישים כבר התקבל כמעט לחלוטין.
+  - ציטוט: „When he died, the quaisperiodicity of crystals had already become nearly totally accepted,” said Shechtman.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 15 · confirmed
+- **c46** ב-1992 האיגוד הבינלאומי לקריסטלוגרפיה שינה את הגדרת הגביש באופן שמתייחס לסוגיית הקוואזי-גבישים.
+  - ציטוט: „In 1992, the International Union of Crystallography altered its definition of a crystal in a way that addresses the quasicrystal issue“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 26 · confirmed
+- **c37** לדברי רני דיהל, הגילוי שינה את החשיבה על חומר גבישי ואף חייב הגדרה חדשה למונח "גביש".
+  - ציטוט: „This discovery completely changed how we think of crystalline matter and even necessitated a new definition for the term ‘crystal’.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 14 · confirmed
+- **c66** לפי האגודה האמריקאית של הטכניון, בסוף המחקר התקבל, ושינה את עצם הגדרת הגביש והצית שפע של ספרים ומחקרים על הקוואזי-גביש.
+  - ציטוט: „But eventually his research was accepted, changing the very definition of a crystal, and sparking reams of scientific books and research about the quasicrystal.“
+  - [American Technion Society, Faces of the Technion](https://ats.org/about/faces-of-the-technion/distinguished-professor-emeritus-dan-shechtman/) · שורה 142 · confirmed
+- **c36** הפיזיקאי רונאן מקגרת' אמר ששכטמן הצליח לשכנע את הקהילה שצדק לאורך כל הדרך.
+  - ציטוט: „He managed to convince the community that he was correct all along. It is right that Shechtman alone is awarded.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 13 · confirmed
+- **c41** לדברי רון ליפשיץ מאוניברסיטת תל אביב, שכטמן התמודד עם הספקנות באופן מדעי וג'נטלמני והשיב למבקריו דרך המדע.
+  - ציטוט: „He dealt with the scepticism in a very scientific and gentlemanly manner and answered his critics as every scientist should – through science.“
+  - [Al Jazeera, 5.10.2011](https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize) · שורה 13 · confirmed
+- **c9** לפי האקדמיה, חברה שוודית מצאה קוואזי-גבישים בסוג מסוים של פלדה, שם הם מחזקים את החומר כמו שריון.
+  - ציטוט: „A Swedish company has also found quasicrystals in a certain form of steel, where the crystals reinforce the material like armor.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 11 · confirmed
+- **c30** לגבישים המלאכותיים האלה יש תכונות כמו קשיחות וחלקלקות חריגות, ולכן אפשר להשתמש בהם במכונות גילוח ובמחבתות מסוימות נגד הידבקות.
+  - ציטוט: „These man-made crystals have strange properties, like unusual hardness and slipperiness, so they can be used in shavers and certain nonstick frying pans.“
+  - [NPR, 5.10.2011](https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance) · שורה 27 · confirmed
+- **c67** לפי האגודה האמריקאית של הטכניון, לקוואזי-גביש יש שימושים כמו ציפויי מחבתות נגד הידבקות ופלדה עמידה בפני קורוזיה בציוד כירורגי.
+  - ציטוט: „protective coatings for nonstick frying pans, corrosion-resistant steel used in surgical equipment, and other innovative products.“
+  - [American Technion Society, Faces of the Technion](https://ats.org/about/faces-of-the-technion/distinguished-professor-emeritus-dan-shechtman/) · שורה 142 · confirmed
+- **c43** שלושה עשורים אחרי הגילוי, קוואזי-גבישים עמידים לחום ולחלודה נכנסים לכלים כמו מנועים ומחבתות.
+  - ציטוט: „Three decades after Shechtman’s discovery, non-stick, rust-free, heat-resistant quasicrystals are finding their way into tools from LEDs to engines and frying pans.“
+  - [Al Jazeera, 5.10.2011](https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize) · שורה 20 · confirmed
+- **c8** פסיפסים לא-מחזוריים באלהמברה שבספרד ובמקדש דרב-אי אימאם באיראן עזרו למדענים להבין כיצד נראים קוואזי-גבישים ברמה האטומית.
+  - ציטוט: „Aperiodic mosaics, such as those found in the medieval Islamic mosaics of the Alhambra Palace in Spain and the Darb-i Imam Shrine in Iran, have helped scientists understand what quasicrystals look like at the atomic level.“
+  - [NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/) · שורה 9 · confirmed
+- **c50** כיום דווח ואושר קיומם של מאות קוואזי-גבישים מלאכותיים.
+  - ציטוט: „Nowadays, hundreds of man-made quasicrystals have been reported and confirmed.“
+  - [Lindau Nobel Laureate Meetings, בלוג](https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/) · שורה 28 · confirmed
+- **c59** לפי FAPESP, שכטמן הוא הישראלי השני שזוכה בנובל בכימיה בתוך שנתיים והרביעי בעשור.
+  - ציטוט: „Shechtman is the second Israeli to win the Nobel Prize in Chemistry in an interval of just two years and the fourth in a decade.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 25 · confirmed
+- **c60** שכטמן ייחס את הצלחת ישראל בפרסי נובל להשקעה שישראל השקיעה בכל תחומי המדע.
+  - ציטוט: „This is due to the investment Israel has made in all areas of sciences,” Shechtman commented“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 26 · confirmed
+- **c38** שכטמן זכה בפרס וולף לפיזיקה ב-1999.
+  - ציטוט: „He was also awarded the Wolf Prize for Physics in 1999.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 15 · confirmed
+- **c65** ב-1996 נבחר שכטמן לחבר באקדמיה הישראלית למדעים.
+  - ציטוט: „1996 Elected member of the Israel Academy of Sciences.“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 27 · confirmed
+- **c68** שכטמן יצר והעביר בטכניון את אחד הקורסים הפופולריים בקמפוס, יזמות טכנולוגית.
+  - ציטוט: „He created and taught one of the most popular courses on campus, Technological Entrepreneurship.“
+  - [American Technion Society, Faces of the Technion](https://ats.org/about/faces-of-the-technion/distinguished-professor-emeritus-dan-shechtman/) · שורה 144 · confirmed
+- **c61** שכטמן אמר שניהל בחיפה פרויקט חינוך מדעי המיועד לילדי גן.
+  - ציטוט: „Shechtman also stated that he conducted a science education project in Haifa, focused on children in kindergarten.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 27 · confirmed
+- **c69** שכטמן התמודד ב-2014 על נשיאות ישראל וקיבל רק קול אחד בכנסת כשראובן ריבלין נבחר.
+  - ציטוט: „Shechtman runs for president of Israel in 2014 but receives only one vote in the Knesset as Reuven Rivlin is elected.“
+  - [israeled.org, דן שכטמן נולד ב-24.1.1941](https://israeled.org/nobel-laureate-dan-shechtman-born) · שורה 8 · confirmed
+- **c11** לפי אתר נובל, שכטמן עשה את הגילוי שזכה בפרס באוניברסיטת ג'ונס הופקינס בבולטימור בתחילת שנות ה-80.
+  - ציטוט: „He made his Nobel Prize-awarded discovery at Johns Hopkins University in Baltimore, Maryland in the early 1980s.“
+  - [NobelPrize.org, עובדות על דן שכטמן](https://www.nobelprize.org/prizes/chemistry/2011/shechtman/facts/) · שורה 8 · confirmed
+- **c12** לפי בריטניקה, ב-1982 שכטמן היה בשבתון במכון הלאומי לתקנים בגיתרסבורג שבמרילנד.
+  - ציטוט: „In 1982, while on sabbatical at the National Bureau of Standards (now the National Institute of Standards and Technology) in Gaithersburg, Maryland“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · שורה 14 · confirmed
+- **c15** לפי Physics World, האטומים בגביש של שכטמן היו ארוזים בדפוס שאינו חוזר על עצמו ובכל זאת בעל סימטריה סיבובית "10-קיפולית".
+  - ציטוט: „However, Shechtman found that the atoms in his crystal were packed in a pattern that could not be repeated and yet had “10-fold” rotational symmetry.“
+  - [Physics World, 2011](https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/) · שורה 3 · confirmed
+- **c52** לפי FAPESP, ב-1983 הגיש שכטמן את המאמר הראשון המתאר את הגילוי לכתב עת כימי.
+  - ציטוט: „In 1983, Shechtman submitted the first article describing the discovery to a chemical journal.“
+  - [Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים](https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063) · שורה 8 · confirmed
+- **c81** לפי הטכניון, שכטמן קיבל את התואר הראשון ב-1966, את התואר השני ב-1968 ואת הדוקטורט ב-1972.
+  - ציטוט: „Shechtman received his BSc, MSc, and PhD from Technion in 1966, 1968, and 1972, respectively.“
+  - [Technion, Who is Dan Shechtman?](https://www.technion.ac.il/en/blog/2011/10/who-is-dan-shechtman/) · שורה 26 · confirmed
+- **c82** לפי NIST, שכטמן עשה את הגילוי שזיכה אותו בפרס נובל ב-1982, בזמן שבתון של שנתיים ב-NIST.
+  - ציטוט: „he made his Nobel-winning discovery in 1982 while on a two-year sabbatical at NIST.“
+  - [NIST, NIST and Nobel: Dan Shechtman](https://www.nist.gov/nist-and-nobel/dan-shechtman) · שורה 9 · confirmed
+- **c84** כילד הוקסם מ"האי המסתורי" של ז'ול ורן וקרא אותו פעמים רבות.
+  - ציטוט: „which I read 25 times as a boy“
+  - [Technion President's Report (reprint of Haaretz): Clear as crystal](https://ver2015.presidentsreport.technion.ac.il/?p=213) · שורה 37 · confirmed
+- **c85** כילד הוקסם מ"האי המסתורי" של ז'ול ורן וקרא אותו פעמים רבות.
+  - ציטוט: „the hero of the French author Jules Verne's 1874 book, 'The Mysterious Island.'“
+  - [Technion President's Report (reprint of Haaretz): Clear as crystal](https://www.nist.gov/node/1109886) · שורה 10 · confirmed
+- **c86** הוא אמר שהיה נושא ללעג ולהרצאות על יסודות הקריסטלוגרפיה.
+  - ציטוט: „I was a subject of ridicule and lectures about the basics of crystallography.“
+  - [Iowa State University Inside: Nobel Prize news, Oct. 6, 2011](https://archive.inside.iastate.edu/2011/1006/nobel.php) · שורה 10 · confirmed
+- **c89** לפני כן זכה בפרס רוטשילד (1990), בפרס ויצמן (1993), בפרס ישראל (1998), בפרס וולף בפיזיקה (1999) ובפרס אמינוף (2000).
+  - ציטוט: „1990 Rothschild Prize in Engineering“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 20 · confirmed
+- **c90** לפני כן זכה בפרס רוטשילד (1990), בפרס ויצמן (1993), בפרס ישראל (1998), בפרס וולף בפיזיקה (1999) ובפרס אמינוף (2000).
+  - ציטוט: „1993 Weizmann Science Award“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 19 · confirmed
+- **c91** לפני כן זכה בפרס רוטשילד (1990), בפרס ויצמן (1993), בפרס ישראל (1998), בפרס וולף בפיזיקה (1999) ובפרס אמינוף (2000).
+  - ציטוט: „1998 Israel Prize in Physics“
+  - [הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן](https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/) · שורה 18 · confirmed
+- **c-aud-20261127-1** לפי שכטמן, ראש קבוצת המחקר שלו אמר לו שהוא בושה לקבוצה ושהוא לא יכול לשאת את הבושה.
+  - ציטוט: „Shechtman was asked to leave his research group at the National Bureau of Standards“
+  - [Encyclopaedia Britannica, Daniel Shechtman](https://www.britannica.com/biography/Daniel-Shechtman) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** NobelPrize.org / האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות, 5.10.2011 · official · https://www.nobelprize.org/prizes/chemistry/2011/press-release/
+- **src2** Encyclopaedia Britannica, Daniel Shechtman · reference · https://www.britannica.com/biography/Daniel-Shechtman · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src3** Al Jazeera, 5.10.2011 · press · https://www.aljazeera.com/news/2011/10/5/israeli-scientist-wins-nobel-chemistry-prize
+- **src4** Agência FAPESP, שכטמן מתאר את המאבק בהכרה בקוואזי-גבישים · press · https://agencia.fapesp.br/nobel-laureate-in-chemistry-describes-the-quest-to-have-quasicrystals-recognized/16063
+- **src5** הטכניון, הפקולטה למדע והנדסה של חומרים, פרופ' דן שכטמן · organisation · https://materials.technion.ac.il/en/team/distinguished-prof-emeritus-dan-shechtman/
+- **src6** Physics World, 2011 · press · https://physicsworld.com/a/quasicrystal-discovery-bags-2011-chemistry-nobel/
+- **src8** israeled.org, דן שכטמן נולד ב-24.1.1941 · press · https://israeled.org/nobel-laureate-dan-shechtman-born
+- **src9** Lindau Nobel Laureate Meetings, בלוג · press · https://www.lindau-nobel.org/blog-adversity-quasicrystals-and-a-nobel-the-forbidden-fivefold-symmetry-that-was/
+- **src10** NPR, 5.10.2011 · press · https://www.npr.org/2011/10/05/141087726/nobel-winning-chemist-fought-hard-for-acceptance
+- **src11** NobelPrize.org, עובדות על דן שכטמן · official · https://www.nobelprize.org/prizes/chemistry/2011/shechtman/facts/
+- **src12** American Technion Society, Faces of the Technion · organisation · https://ats.org/about/faces-of-the-technion/distinguished-professor-emeritus-dan-shechtman/
+- **src13** Technion, Who is Dan Shechtman? · official · https://www.technion.ac.il/en/blog/2011/10/who-is-dan-shechtman/
+- **src14** NIST, NIST and Nobel: Dan Shechtman · official · https://www.nist.gov/nist-and-nobel/dan-shechtman
+- **src15** Technion President's Report (reprint of Haaretz): Clear as crystal · press · https://ver2015.presidentsreport.technion.ac.il/?p=213
+- **src16** Technion President's Report (reprint of Haaretz): Clear as crystal · press · https://www.nist.gov/node/1109886
+- **src17** Iowa State University Inside: Nobel Prize news, Oct. 6, 2011 · official · https://archive.inside.iastate.edu/2011/1006/nobel.php
+
+## תמונות (49)
+
+- **m1** דן שכטמן מחייך מול רקע כחול, בראיונות עם זוכי פרס נובל 2011 באולם אולה מאגנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Nobel_interviews_KVA-DSC_8049.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m2** דן שכטמן מול וילון אדום-זהוב במסיבת העיתונאים של זוכי פרס נובל 2011 באקדמיה המלכותית השוודית למדעים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7728.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m3** צילום שחור-לבן מ-1985 במכון הלאומי לתקנים (NIST): חמישה גברים סביב שולחן עם דגם מקלות וכדורים ותצלומי מיקרוסקופ, וגבר שישי עומד מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dan_Shechtman_in_1985.jpg · Wikimedia Commons · קרדיט: Phillip Westcott, National Institute of Standards and Technology · רישיון: Public domain
+- **m4** דן שכטמן בסטוקהולם ביוני 2016, בוחן מכשיר בידו על רקע מים וגינה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dan_Shechtman_%28Nobel_Chemistry_2011%29_in_Stockholm%2C_June_2016.jpg · Wikimedia Commons · קרדיט: Betsythedevine · רישיון: CC BY-SA 4.0
+- **m5** דן שכטמן מחזיק בידיו דגם גיאומטרי של מוט שחור בצורת גוף רב-פאונים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dan_Shechtman.jpg · Wikimedia Commons · קרדיט: Technion - Israel Institute of Technology · רישיון: CC BY-SA 3.0
+- **m6** דן שכטמן משוחח עם הלנה נדר באירוע של SBPC.
+  - מקור: https://commons.wikimedia.org/wiki/File:SBPC_-_Helena_Nader_e_Daniel_Shechtman_%287638029198%29.jpg · Wikimedia Commons · קרדיט: Universidade de Brasília from Brasília, Brasil · רישיון: CC BY 2.0
+- **m7** דניאל שכטמן מחייך בחליפה ובעניבה כחולה, בצילום מיולי 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:SBPC_-_Daniel_Shechtman.jpg · Wikimedia Commons · קרדיט: UnB Agência · רישיון: CC BY 2.0
+- **m8** דן שכטמן מחייך, ובפינת התמונה מדליית נובל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dan_shartman.jpg · Wikimedia Commons · קרדיט: פרס א.מ.ת · רישיון: CC BY-SA 3.0
+- **m9** דן שכטמן מדבר מול רקע כחול בראיונות עם זוכי פרס נובל 2011 באולם אולה מאגנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Nobel_interviews_KVA-DSC_8039.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m10** דן שכטמן מחייך ומביט הצידה מול וילון אדום-זהוב במסיבת העיתונאים של פרס נובל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7721.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m11** דן שכטמן יושב ליד זוכה נובל נוסף בפיזיקה, סול פרלמוטר, מול וילון אדום-זהוב במסיבת העיתונאים של פרס נובל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7827.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m12** נשיא ישראל ראובן ריבלין ודן שכטמן מחזיקים יחד תיקייה של זוכי פרס וולף 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosted_the_winners_declaration_event_of_the_2018_Wolf_Prize%2C_February_2018_%286355%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m13** דן שכטמן במסיבת העיתונאים של זוכי פרס נובל 2011, מול וילון אדום-זהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7748.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m21** הנשיא הרצוג ושכטמן מחזיקים יחד את תיקיית זוכי פרס וולף 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Beit_HaNassi%2C_February_2023_%28GPOABG_1607%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m22** שכטמן ועוד ארבעה זוכי פרס נובל 2011 עומדים מאחורי השולחן במסיבת העיתונאים באקדמיה המלכותית השוודית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7700.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m23** שכטמן בפרופיל, עם סיכת פרס נובל בדש, מול וילון אדום-זהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7760.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m24** שישה זוכי נובל 2011 יושבים ליד השולחן במסיבת העיתונאים, ושכטמן שלישי משמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7773.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m26** שכטמן מביט הצידה לצד סול פרלמוטר וברייאן שמידט בשולחן מסיבת העיתונאים של נובל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7781.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m27** שכטמן מדבר מול מיקרופונים במסיבת העיתונאים של נובל 2011, וכריסטופר סימס מאזין לצדו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7802.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m29** שכטמן לוחץ יד לאיש שניגש אליו ליד השולחן במסיבת העיתונאים של נובל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_7915.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m31** דובר ליד דוכן האקדמיה המלכותית השוודית למדעים, ומאחוריו זוכי נובל 2011 ליד השולחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_8262.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m32** אולם מסיבת העיתונאים של נובל 2011 באקדמיה השוודית, מהשורות האחוריות של הקהל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2011-Press_Conference_KVA-DSC_8269.jpg · Wikimedia Commons · קרדיט: Holger Motzkau · רישיון: CC BY-SA 3.0
+- **m33** הנשיא ראובן ריבלין לוחץ ידיים באירוע הכרזת זוכי פרס וולף 2018, 12 בפברואר 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosted_the_winners_declaration_event_of_the_2018_Wolf_Prize%2C_February_2018_%286299%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m34** הנשיא ריבלין ושני גברים נוספים יושבים עם מסכות בבית הנשיא, בטקס פרס וולף של פברואר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_2021_Wolf_Prize_winners_award_ceremony%2C_February_2021_%28GPOMN1_9254%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m35** דובר ליד דוכן בבית הנשיא באירוע פרס וולף של פברואר 2021, והנשיא ריבלין יושב בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_2021_Wolf_Prize_winners_award_ceremony%2C_February_2021_%28GPOMN1_9303%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m36** הנשיא ריבלין ושלושה אחרים מצטלמים במסכות עם תיקיית זוכי פרס וולף 2021, ושכטמן מימין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_2021_Wolf_Prize_winners_award_ceremony%2C_February_2021_%28GPOMN1_9372%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m37** הנשיא ריבלין ורעייתו נחמה עם אורחים באירוע "מדע ודעת" במרץ 2018, ושכטמן עומד מימין.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_hosting_the_Mada_VeDaat_event%2C_March_2018_%283430%29.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m38** שכטמן מחזיק ספר אמנות בביקור שגריר ארה"ב בטכניון, יחד עם נשיא הטכניון ואחרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Visit_to_Technion_No_3.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Tel Aviv · רישיון: CC BY-SA 2.0
+- **m39** שכטמן באולפן תוכנית הרדיו "פרלמנט שישי", 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%93%D7%9F_%D7%A9%D7%9B%D7%98%D7%9E%D7%9F_%D7%91%D7%90%D7%95%D7%9C%D7%A4%D7%9F_%D7%AA%D7%9B%D7%A0%D7%99%D7%AA_%D7%94%D7%A8%D7%93%D7%99%D7%95_%22%D7%A4%D7%A8%D7%9C%D7%9E%D7%A0%D7%98_%D7%A9%D7%99%D7%A9%D7%99%22_%D7%A2%D7%9D_%D7%A8%D7%95%D7%A2%D7%99_%D7%9B%22%D7%A5_%282016%29.jpg · Wikimedia Commons · קרדיט: TYPE O LUCRATIVE · רישיון: CC BY-SA 4.0
+- **m40** אולם ההרצאה של שכטמן במכון לכימיה באוניברסיטה בסקופיה, מלמעלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_03.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m41** שכטמן ומארח עומדים ליד לוח ירוק לפני ההרצאה בסקופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_04.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m42** שכטמן עומד ליד פרח סחלב כשהמארח מדבר למיקרופון, בהרצאה בסקופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_07.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m43** שכטמן מוחא כפיים ליד שולחן ירוק בהרצאה בסקופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_09.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m44** קהל סטודנטים ומבוגרים באולם ההרצאה של שכטמן בסקופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_10.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m45** שכטמן מרצה מאחורי שולחן ירוק במכון לכימיה בסקופיה, מבט מלמעלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%B4%D0%B0%D0%B2%D0%B0%D1%9A%D0%B5_%D0%BD%D0%B0_%D0%94%D0%B0%D0%BD_%D0%A8%D0%B5%D1%85%D1%82%D0%BC%D0%B0%D0%BD_%D0%B2%D0%BE_%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82%D0%BE%D1%82_%D0%B7%D0%B0_%D1%85%D0%B5%D0%BC%D0%B8%D1%98%D0%B0%2C_%D0%9F%D0%9C%D0%A4%2C_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_11.jpg · Wikimedia Commons · קרדיט: Dandarmkd · רישיון: CC BY-SA 4.0
+- **m47** תבנית עקיפת אלקטרונים של קוואזי-גביש עשרתי מסגסוגת Al-Cu-Fe-Cr, מעבודה של 2002–2003 ולא מהניסוי של שכטמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Al-Cu-Fe-Cr_decagonal_quasicrystal_diffraction_pattern.tif · Wikimedia Commons · קרדיט: Ldm1954 · רישיון: CC BY-SA 4.0
+- **m48** לוקה בינדי, ולרי קריאצ'קו ופול שטיינהרדט (משמאל לימין) במסע לצ'וקוטקה, 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bindi%2C_Kryachko%2C_Steinhardt.JPG · Wikimedia Commons · קרדיט: Paul Steinhardt · רישיון: CC BY-SA 4.0
+- **m49** חברי משלחת צ'וקוטקה 2011 בראשות פול שטיינהרדט, ליד רכב שטח כתום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Chukotka_Expedition_2011.tif · Wikimedia Commons · קרדיט: Paul Steinhardt · רישיון: CC BY-SA 4.0
+- **m51** תרשים של שרשרת פיבונאצ'י, קוואזי-גביש חד-ממדי שנבנה בשיטת חתוך-והטל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fibonacci_chain_%E2%80%93_one-dimensional_quasicrystal.png · Wikimedia Commons · קרדיט: Jacobolus · רישיון: CC BY-SA 4.0
+- **m53** תבנית עקיפת אלקטרונים של קוואזי-גביש איקוסהדרלי Zn-Mg-Ho, עם שכבה גרפית של הקרנת 5-קובייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ho-Mg-Zn_E8-5Cube.png · Wikimedia Commons · קרדיט: Materialscientist (original image) Jgmoxness (derivative work) · רישיון: CC BY-SA 3.0
+- **m54** תבנית עקיפת אלקטרונים של איקוסהדריט, הקוואזי-גביש הטבעי הראשון, לאורך ציר סימטריה חמישי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Icosahedrite_Diffraction_Pattern.jpg · Wikimedia Commons · קרדיט: Paul Steinhardt · רישיון: CC BY-SA 4.0
+- **m55** ריצוף פנרוז בתרשים צבעוני של מעוינים ירוקים וכחולים, עם עיגולים אדומים לאורך קווים בו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kv%C3%A1zikrist%C3%A1ly-s%C3%ADkok_a_Penrose-csemp%C3%A9ben.jpg · Wikimedia Commons · קרדיט: Laszlovszky András · רישיון: Public domain
+- **m57** גרפיקה של ריצוף המחומשים של אלכסנדר בראון, בדוגמת כוכב עשרה-קודקודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pentagon_tile_by_Alexander_Braun_pt27.png · Wikimedia Commons · קרדיט: Alexander Braun Atumtem · רישיון: CC BY-SA 3.0
+- **m58** הדמיית מחשב של מבנה קוואזי-גביש בצבע נחושת, ממודל פתוח של LEAP 71.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rendering_of_quasicrystal_lattice_structure.jpg · Wikimedia Commons · קרדיט: LinKayser · רישיון: CC BY-SA 4.0
+- **m59** הדמיית מחשב של מבנה קוואזי-גביש מעוינים בצבעי סגול ונחושת, ממודל פתוח של LEAP 71.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rendering_of_quasicrystal_structure.jpg · Wikimedia Commons · קרדיט: LinKayser · רישיון: CC BY-SA 4.0
+- **m60** הדמיה תלת-ממדית של גג וירינגה, משטח שנוצר מריצוף פנרוז בהגבהת קודקודים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Wieringa_Roof.jpg · Wikimedia Commons · קרדיט: Qubeat · רישיון: CC BY-SA 4.0
+- **m61** הדמיית ריצוף תלת-ממדי מתלת-עשרוני מעוינים, גוף בן 30 פאות מעוינות.
+  - מקור: https://commons.wikimedia.org/wiki/File:3D_TIling_Rhombi_Triacontahedron.jpg · Wikimedia Commons · קרדיט: Francoise Delpérée · רישיון: CC0
+- **m62** הדמיית ריצוף פנרוז מסוג P2 אחרי שמונה שלבי פירוק סביב קודקוד "שמש".
+  - מקור: https://commons.wikimedia.org/wiki/File:AnimSun_13.png · Wikimedia Commons · קרדיט: PrzemekMajewski · רישיון: CC BY-SA 4.0
+- **m66** בניין צ'רצ'יל בטכניון, חיפה, בצילום חיצוני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Churchillbuilding.jpg · Wikimedia Commons · קרדיט: Nil pat13 · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m14** ראיון של אתר פרס נובל עם שכטמן, שמתאר את התגובות, הטובות והרעות, לגילוי שלו. · https://www.youtube.com/watch?v=i1evm-rCApY · Nobel Prize
+- **m15** הרצאתו של שכטמן בטכניון, שלוקחת את הצופים בזמן: מהגילוי ב-1982 ויומן המעבדה שבו תיעד אותו. · https://www.youtube.com/watch?v=lUUF-dnekOg · הטכניון - מכון טכנולוגי לישראל
+- **m16** הרצאת הנובל של שכטמן, "גילוי הקוואזי-גבישים", בביקורו ב-KTH. · https://www.youtube.com/watch?v=ga71v4nofVM · KTHLearningLab
+- **m17** סרט של הטכניון על שיחת הטלפון משטוקהולם ב-5 באוקטובר 2011, שבה נודע לשכטמן על זכייתו בפרס נובל בכימיה. · https://www.youtube.com/watch?v=EgcPEmbHbTM · הטכניון - מכון טכנולוגי לישראל
+- **m18** שכטמן מתראיין באולפן ערוץ הכנסת ומספר על התעניינותו במדע מגיל צעיר. · https://www.youtube.com/watch?v=n2hya1Ib0ho · ערוץ כנסת 99
+
+## מחלוקות (3)
+
+- היכן נעשה הגילוי?
+  - לפי אתר נובל, באוניברסיטת ג'ונס הופקינס בבולטימור, בתחילת שנות ה-80 ‹c11›
+  - לפי בריטניקה, ב-1982 היה שכטמן בשבתון במכון הלאומי לתקנים בגיתרסבורג שבמרילנד ‹c12›
+- איזו סימטריה נצפתה?
+  - לפי בריטניקה, סימטריה חמישית: סיבוב ב-72 מעלות מחזיר את אותו מבנה ‹c14›
+  - לפי Physics World, סימטריה סיבובית "10-קיפולית" בדפוס שאינו חוזר על עצמו ‹c15›
+- לאיזה כתב עת נשלח המאמר הראשון?
+  - לפי Physics World, כתב העת Journal of Applied Physics דחה את המאמר המקורי ‹c32›
+  - לפי FAPESP, ב-1983 הגיש שכטמן את המאמר הראשון לכתב עת כימי ‹c52›
+
+## מה לא נמצא
+
+- הדף לא יודע את שמו של ראש קבוצת המחקר שביקש משכטמן לעזוב
+- שכטמן נלחם שנתיים כדי להוכיח שזו לא טעות, ולא הצליח לפרסם עד שחבר לעמיתים מוערכים, ובהם המחבר-השותף ג'ון קאן ממעבדת מכון התקנים.
+- הדף לא יודע אם המאמר המשותף שהציע פאולינג נכתב אי פעם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבל שכטמן תואר שני? · https://www.technion.ac.il/en/blog/2011/10/who-is-dan-shechtman/
+- מחלוקת d3 יושבה (settle 24.11): באיזו שנה נעשה הגילוי? · https://www.nist.gov/nist-and-nobel/dan-shechtman
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://www.aip.org/news/aip-congratulates-daniel-shechtman-winner-2011-nobel-prize-chemis
+- מחלוקת שנרשמה במחקר: תאריך הגילוי: 8.4.1982 לפי שכטמן, אך הפרסום המדעי היה ב-1984 (Shechtman, Blech, Gratias, Cahn, Physical Review Letters).
+- מחלוקת שנרשמה במחקר: הגילוי נעשה בזמן שהייתו של שכטמן בג'ונס הופקינס/NBS בארה"ב, אך הוא מיוחס לטכניון ולישראל, שם למד, לימד וחזר אליו.
+- מחלוקת שנרשמה במחקר: הציטוט של פאולינג על 'קוואזי-מדענים' מובא במקורות שונים בנוסחים מעט שונים.
+- מחלוקת שנרשמה במחקר: מידת ההתנגדות בקרב כלל הקהילה המדעית לעומת פאולינג ומנהל קבוצתו נתונה לפרשנות. חלק מהמקורות מדגישים גם את תרומתם של אחרים, כמו אילן בלך ושל פרסי מקביל בקריסטלוגרפיה.
+- מחלוקת שנרשמה במחקר: היקף היישומים המעשיים של הקוואזי-גבישים מוגבל לפי פטרישיה ת'יל מאיווה סטייט.

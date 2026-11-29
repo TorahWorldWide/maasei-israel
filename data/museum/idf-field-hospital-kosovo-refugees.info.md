@@ -1,0 +1,298 @@
+# דף מידע: צה"ל הקים בית חולים שדה לפליטי קוסובו במקדוניה, ו-12 תינוקות נולדו בו
+
+`idf-field-hospital-kosovo-refugees` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (67)
+
+- **c1** ב-6 באפריל 1999 יצאה משלחת רפואית של צה"ל למקדוניה כדי לטפל בפליטים מקוסובו.
+  - ציטוט: „An Israel Defense Forces medical mission flies to Macedonia (now North Macedonia) to care for refugees from sectarian violence in Kosovo.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 2 · confirmed
+- **c20** בתוך ימים מתחילת ההפצצות נעו אלבנים בהמוניהם דרומה ודרום-מערבה אל מקדוניה ואלבניה העניות.
+  - ציטוט: „Within days of the air assault, Albanians were on the move en masse, heading mostly south and southwest into the impoverished countries of Macedonia and Albania.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 17 · confirmed
+- **c21** באפריל 1999 הכילה מקדוניה, בת 2 מיליון תושבים, יותר מ-200,000 פליטים, ואלבניה הכילה 400,000 פליטים.
+  - ציטוט: „Macedonia, a nation of 2 million, now wheezes under the strain of more than 200,000 refugees, while Albania’s more than 3 million citizens, the poorest in Europe, cope with 400,000 refugees.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 18 · confirmed
+- **c23** ב-4 באפריל 1999 החליט הקבינט הישראלי בהחלטה מהירה לתרום בית חולים שדה לשבועיים, בעלות של כ-1.3 מיליון דולר.
+  - ציטוט: „On April 4, the Israeli Cabinet made a snap decision to contribute a field hospital for two weeks, at a cost of roughly $1.3 million.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 20 · confirmed
+- **c28** שישה מטוסי מטען של צה"ל המריאו עם חלקי בית החולים, שמיכות ואוהלים.
+  - ציטוט: „Six IDF cargo airplanes were soon airborne, laden with pieces of the hospital, plus blankets and tents.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 24 · confirmed
+- **c25** למחרת הציעו להם גורמים מקדונים להקים את בית החולים בסטנקובץ, 10 מייל צפונית לסקופיה.
+  - ציטוט: „The next day, the Macedonian officials advised them to set up shop at Stenkovec — 10 miles north of Skopje, the Macedonian capital“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 21 · confirmed
+- **c52** ברזדה הוקם ב-1999 במטוס שדה התעופה סטנקובץ צפונית לסקופיה כמחנה מעבר, ונאט"ו הקים אותו בתגובה לכ-50,000 קוסובארים שנתקעו בשדה בוצי בגבול בבלאצה.
+  - ציטוט: „Brazda was NATO's emergency response to the plight of some 50,000 Kosovars who were stranded in a muddy field on the Kosovo-Macedonian border at Blace.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 4 · confirmed
+- **c55** אל"ם חזי לוי היה מפקד בית החולים השדה של צה"ל במחנה.
+  - ציטוט: „Colonel Hezi Levi -- commander of the Israeli Defense Forces' field hospital -- says it is clear now that Brazda is turning into more than just an emergency transit facility:“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 9 · confirmed
+- **c14** בבית החולים השדה נולדו בתקופת המשימה שנים-עשר תינוקות.
+  - ציטוט: „Twelve babies were born at the hospital during this period.“
+  - [JTA, צוות רפואי מבית החולים השדה חוזר לישראל, אפריל 1999](https://www.jta.org/archive/medical-staff-from-an-israeli-army-field-hospital) · שורה 2 · confirmed
+- **c35** המחלקה הילדית משכה את מרב תשומת הלב, והצוות הישראלי ילד שם 11 תינוקות עד יום ראשון שלפני פרסום הכתבה; אחת מהן, שרה בריישה, קיבלה שם יהודי מאמה האלבנית המוסלמית מתוך הכרת תודה לרופאים.
+  - ציטוט: „As of Sunday, the Israeli team had already delivered 11 babies. Among them is 1-week-old Sara Berisha, whose Albanian Moslem mother gave her a Jewish name out of gratitude to her Israeli doctors.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 29 · confirmed
+- **c12** לפי JTA, הצוות הרפואי חזר לישראל ביום חמישי אחרי משימה הומניטרית של 17 ימים במחנה ברזדה ליד הגבול עם קוסובו.
+  - ציטוט: „following a 17-day humanitarian mission at the Brazde refugee camp near the border with Kosovo.“
+  - [JTA, צוות רפואי מבית החולים השדה חוזר לישראל, אפריל 1999](https://www.jta.org/archive/medical-staff-from-an-israeli-army-field-hospital) · שורה 2 · confirmed
+- **c6** לפי israeled.org, בית החולים טיפל ביותר מ-1,560 איש במשך 16 ימים והפנה חלק מהמטופלים למרפאות ראשוניות שהוקמו במחנה ובסביבתו.
+  - ציטוט: „The hospital treats more than 1,560 people over 16 days and refers some patients to primary clinics established in and around the camp.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 4 · confirmed
+- **c13** לפי JTA, בזמן המשימה טיפל הצוות בכ-1,500 פליטים אלבנים, ו-140 מהם אושפזו.
+  - ציטוט: „the staff treated some 1,500 ethnic Albanian refugees, of which 140 were hospitalized.“
+  - [JTA, צוות רפואי מבית החולים השדה חוזר לישראל, אפריל 1999](https://www.jta.org/archive/medical-staff-from-an-israeli-army-field-hospital) · שורה 2 · confirmed
+- **c45** יואכים גרדמן, דיקן בית הספר לסיעוד באוניברסיטת מינסטר, אמר שמרגש אותו כגרמני לעבוד בצמוד לישראלים.
+  - ציטוט: „“This is so touching for me, as a German, to be working so closely with the Israelis,” said Joachim Gardemann, dean of the nursing school at the University of Munster in Germany.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 8 · confirmed
+- **c46** גרדמן קרא לישראלים "אלופי עולם" בבתי חולים שדה צבאיים, והציג בגאווה סיכת מגן דוד אדומה שקיבל מהם.
+  - ציטוט: „Gardemann, who proudly displays a red Star of David pin given him by his Israeli colleagues, touts them as “world champions” of army field hospitals.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 13 · confirmed
+- **c18** ב-24 במרץ 1999 החל נאט"ו להפציץ את יוגוסלביה, פדרציה של סרביה ומונטנגרו.
+  - ציטוט: „On March 24, NATO launched its bombardment of Yugoslavia — a federation of two republics, Serbia and Montenegro.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 16 · confirmed
+- **c19** בתגובה להפצצות האיץ נשיא יוגוסלביה סלובודן מילושביץ' את ריקון קוסובו, שבה 90 אחוז מ-2 מיליון התושבים היו אלבנים.
+  - ציטוט: „In response, Yugoslav President Slobodan Milosevic accelerated the emptying of Kosovo, where 90 percent of the 2 million inhabitants had been Albanian.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 16 · confirmed
+- **c16** לפי כתבת JTA מאפריל 1999, כ-700,000 אלבנים מקוסובו נעקרו מבתיהם בחודש האחרון, וישראל מילאה חלל קריטי במקדוניה בהקמת בית חולים שדה של הצבא לפליטים.
+  - ציטוט: „Approximately 700,000 Albanians from Kosovo are said to have been uprooted in the past month — and Israel filled a critical void in neighboring Macedonia by setting up an army field hospital for refugees.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 6 · confirmed
+- **c22** זרם הפליטים הציף את הרשויות המקומיות וארגוני הסיוע הבינלאומיים, והם ביקשו עזרה.
+  - ציטוט: „It wasn’t long before the flow overwhelmed local authorities and international relief agencies. They appealed for help.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 19 · confirmed
+- **c3** המשלחת יצאה מישראל ארבעה ימים אחרי שמשרד החוץ הישראלי שלח משלוח סיוע דחוף של תרופות, ציוד רפואי, מעילים ואוהלים לפליטי קוסובו.
+  - ציטוט: „The mission leaves Israel four days after the Israeli Foreign Ministry sent an emergency relief shipment of medicine, medical equipment, jackets and tents for Kosovo refugees.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 3 · confirmed
+- **c7** ישראל ראתה במתן סיוע הומניטרי למי שנזקקו מדיניות רשמית משנת 1958, כשהקימה את מאש"ב במשרד החוץ.
+  - ציטוט: „Israel made the provision of humanitarian aid to those in need its official policy in 1958 when it created the Foreign Ministry’s Agency for International Development Cooperation, MASHAV.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 6 · confirmed
+- **c24** שני פקידים מהשגרירות הישראלית באתונה נשלחו למקדוניה להכין את הקרקע.
+  - ציטוט: „Two officials from the Israeli Embassy in Athens were dispatched north to Macedonia to lay the groundwork.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 21 · confirmed
+- **c26** באותו זמן שהו במחנה רק 2,000 פליטים, והישראלים התפלאו על הבחירה.
+  - ציטוט: „At that time, however, the camp housed only 2,000 refugees. So the Israelis were a bit mystified.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 22 · confirmed
+- **c27** יעקב דיין, אחד משני המתאמים הישראליים והבכיר השני בשגרירות באתונה, סיפר שהבטיחו לו 30,000 פליטים בתוך שבוע, ותוך יומיים-שלושה הגיעו כבר ל-30,000.
+  - ציטוט: „“They assured us that within a week, there would be 30,000 refugees,” said Jacob Dayan, one of the two Israeli coordinators and the No. 2 at the Athens embassy.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 23 · confirmed
+- **c2** לפי israeled.org, המשלחת מנתה 70 אנשים, ובהם 12 רופאים בהתמחויות שונות, רובם ותיקי מבצעי סיוע אחרים.
+  - ציטוט: „The 70-person mission includes 12 physicians of various specialties, most of whom are veterans of other relief operations.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 2 · confirmed
+- **c29** לפי הכתבה, בית החולים הוקם ב-6 באפריל בידי משלחת ישראלית של 80 איש (רופאים, אחיות וחובשים, חלקם בצבא סדיר וחלקם מילואימניקים) שעבדו בלי הפסקה כל הלילה.
+  - ציטוט: „the entire Israeli contingent of 80 — including doctors, nurses and medics; some of them army staff, others reserves — worked feverishly through the night, erecting the hospital.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 24 · confirmed
+- **c30** בשעה 14:00 למחרת, ב-7 באפריל, פתח בית החולים את שעריו.
+  - ציטוט: „By 2 p.m. the next day, they were open for business.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 25 · confirmed
+- **c57** לפי RFE/RL, בית החולים הישראלי הוקם תוך 20 שעות, פחות מיומיים אחרי שישראל החליטה לשלוח אותו.
+  - ציטוט: „It was erected in just 20 hours, less than two days after Israel made the decision to send it to Brazda last week.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 11 · confirmed
+- **c48** ישראל הקימה בתי חולים בקמבודיה ב-1979 וברואנדה ב-1994, ושלחה צוות חילוץ לקניה אחרי הפיגוע בשגרירות ארה"ב בנאירובי.
+  - ציטוט: „In addition to setting up hospitals in Cambodia in 1979 and Rwanda in 1994, Israel sent a rescue team to Kenya after the terrorist bombing of the U.S. Embassy in Nairobi last year.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 12 · confirmed
+- **c49** לדברי הישראלים, ההתמחות בבתי חולים שדה נולדה מהכרח, בגלל מלחמות ופיגועים רבים ב-51 שנות קיומה של המדינה היהודית.
+  - ציטוט: „It is a specialty borne out of necessity, say the Israelis, what with so many wars and grisly terrorist acts in the Jewish state’s 51 years of existence.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 14 · confirmed
+- **c50** רון מאור, מנתח צבאי בן 14 שנות שירות שכבר שירת בנאירובי, אמר שהחברה הישראלית יודעת לאלתר ולהיות יצירתית ושאינה צריכה הרבה בירוקרטיה כדי לפעול דחוף.
+  - ציטוט: „“One of the greatest things about Israeli society is our ability to improvise and be creative,” said Ron Maor, a 14-year army surgeon who also served in Nairobi.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 15 · confirmed
+- **c33** בבית החולים היה מקום ל-100 מיטות, וכל אוהל שימש ייעוד אחר: מיון, ניתוחים, צילומי רנטגן ומעבדה.
+  - ציטוט: „There is room for 100 beds, and each tent serves a special purpose — emergency room, surgery, X-rays, laboratory, etc.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 28 · confirmed
+- **c58** לפי RFE/RL, בבית החולים היו חדר מיון, שתי מחלקות (קשישים ויילודים עם אינקובטורים), מעבדה, מכשיר רנטגן, מכשיר אולטרסאונד ובית מרקחת מצויד.
+  - ציטוט: „It has an emergency room and two hospital wards, one for elderly people and one for newborn babies, complete with incubators.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 12 · confirmed
+- **c4** לפי israeled.org, המשלחת הקימה במחנה פליטים חדר מיון המסוגל לטפל במאות מטופלים ביום.
+  - ציטוט: „Operating in a refugee camp, the medical mission establishes an emergency room capable of treating several hundred patients per day“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 4 · confirmed
+- **c5** לפי israeled.org, בית החולים השדה יכול לבצע ניתוחים בסיסיים בתחומי טראומה, אורתופדיה וגינקולוגיה.
+  - ציטוט: „a field hospital that can provide basic trauma, orthopedic and gynecological surgeries.“
+  - [israeled.org: 6.4.1999, IDF sends medical mission to Macedonia](https://israeled.org/idf-sends-medical-mission-to-macedonia) · שורה 4 · confirmed
+- **c31** לפי הכתבה מאפריל 1999, הצוות הישראלי טיפל סביב השעון בכ-200 מטופלים ביום, בהם פליטים שהובאו באוטובוסים מ-10 מחנות פליטים במקדוניה.
+  - ציטוט: „Working round-the-clock, the Israelis treat about 200 patients a day, including refugees bused in from the 10 refugee camps scattered around Macedonia.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 26 · confirmed
+- **c59** לפי RFE/RL ב-14 באפריל, בית החולים טיפל בכ-150 מטופלים ביום וילד שבעה תינוקות.
+  - ציטוט: „The tent hospital treats about 150 patients per day and has delivered seven babies.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 13 · confirmed
+- **c32** במתחם בית החולים, בקצה המערבי של המחנה, שרר סדר ושקט יחסי לעומת המחנה הרועש.
+  - ציטוט: „the hospital compound, set on the camp’s western edge, is almost surreal in its order and tranquillity.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 27 · confirmed
+- **c60** אל"ם לוי סיפר שהצוות אבחן וניתח אישה בת 80 עם כאבי בטן שהתברר שסבלה מדלקת התוספתן, ואחר כך ישבה בשמש.
+  - ציטוט: „We've had yesterday an appendectomy to an 80-year old lady who came with abdominal pain. And we diagnosed it. We operated on her. It was appendicitis.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 14 · confirmed
+- **c34** לדברי הישראלים, חסרו להם תרופות ומתקנים לטיפול במחלות כרוניות כמו מחלות לב, אפילפסיה וסוכרת.
+  - ציטוט: „What they lack, the Israelis say, is medicine and facilities to treat chronic illnesses, such as heart disease, epilepsy and diabetes.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 28 · confirmed
+- **c37** החובשת יעל גולדמן, בת 20, ילדה את שרה בריישה וטיפלה בתאומים שהיו במצב קריטי באינקובטור צבאי ישראלי.
+  - ציטוט: „Monitoring their condition is Yael Goldman, a 20-year-old army medic. She also delivered Sara Berisha.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 32 · confirmed
+- **c36** ב-15 באפריל הגיעו למחנה תאומים בני שלושה חודשים שסבלו מתת-תזונה קשה וזיהום בדרכי הנשימה.
+  - ציטוט: „On April 15, twin 3-month-old boys arrived in the camp, suffering severe malnutrition and respiratory infection.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 30 · confirmed
+- **c38** גולדמן, בשליחות הראשונה שלה בחו"ל, אמרה שביהודים עברו שנאה רבה ושקשה לראות זאת קורה לאחרים, ולכן הרגישה שעליה לעשות משהו.
+  - ציטוט: „“Jews have been through so much hatred, it’s difficult to watch it happening to others. So when I was given an opportunity to help, I felt I had to do something.”“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 33 · confirmed
+- **c11** גורמים ישראליים ארגנו פעילויות לילדי הפליטים במחנה ברזדה.
+  - ציטוט: „Israeli officials are organizing activities for young refugees at the Brazde refugee camp.“
+  - [JTA, בית חולים שדה של צבא ישראל במקדוניה, אפריל 1999](https://jta.org/archive/an-israeli-army-field-hospital-operating-in-macedonia) · שורה 2 · confirmed
+- **c54** חיילים בריטים של נאט"ו הקימו בלילה אחד את 500 האוהלים הראשונים במחנה, עבור פליטים שהיו ימים בגשם בלי מחסה ואוכל.
+  - ציטוט: „In just one night, British NATO soldiers already in the country erected the first 500 tents at Stenkovec, providing the first bit of civilization for refugees who had been out in the rain, without shelter or food, for many days.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 5 · confirmed
+- **c53** לפי RFE/RL ב-14 באפריל 1999, כ-25,000 פליטים אלבנים שהו במחנה המעבר ברזדה בסטנקובץ.
+  - ציטוט: „Muharemi is one of the estimated 25,000 ethnic Albanian refugees from Kosovo now in the Brazda refugee transit camp, which was established last week at the Stenkovec airfield“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 3 · confirmed
+- **c39** במחנה סטנקובץ הגיעו מדי יום אוטובוסים של אלבנים רעבים וטראומטיים, ותור האוכל מנה תמיד מאות.
+  - ציטוט: „At the Stenkovec camp, busloads of hungry, traumatized Albanians arrive daily. The food line is never less than hundreds deep.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 34 · confirmed
+- **c40** במחנה לא היו שירותים ניידים אלא קרשי עץ מנוקבים מעל בורות, וריח של צואה אדם עמד באוויר.
+  - ציטוט: „there are no portable toilets, only holed-out wood planks across large pits; the scent of human waste pervades the camp.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 35 · confirmed
+- **c61** פליטים שרואיינו ב-RFE/RL הביעו שביעות רצון מהשירותים בברזדה; התלונות העיקריות היו מחסור במקלחות ושעמום.
+  - ציטוט: „Refugees interviewed by RFE/RL expressed satisfaction with the services offered in Brazda. The main complaints are a lack of showers and of boredom.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 22 · confirmed
+- **c62** סטודנטית לכלכלה מפריסטינה, בת 22, התלוננה בחריפות שבמחנה חיים "כמו חיות".
+  - ציטוט: „At the start of the 21st century, we are living like animals here. It is so bad.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 24 · confirmed
+- **c41** הרופא דן אנגלהרד, פרופסור בהדסה, צפה שעם עליית הטמפרטורות יפרצו מגפות כמו חצבת, פוליו ודיזנטריה.
+  - ציטוט: „But as the temperature warms, there will likely be epidemics such as measles, polio and dysentery, said pediatrician Engelhard, a professor at Hadassah-Hebrew University Medical Center in Jerusalem.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 36 · confirmed
+- **c42** לדברי אנגלהרד, גורמים מקדונים וארגוני סיוע התעכבו באספקת תברואה וחיסונים, והילדים חשופים במיוחד.
+  - ציטוט: „Macedonian officials and relief agencies have been slow to provide good sanitation and immunization; without it, children in particular are vulnerable to diarrhea, vomiting, and skin infections, he said.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 37 · confirmed
+- **c47** אנגלהרד, רופא ילדים ומילואימניק שכבר שירת בבתי חולים שדה ישראליים בקמבודיה וברואנדה, אמר שאי אפשר להשוות את קוסובו לשואה, אך התמונות של אלבנים מגורשים לרכבות מזכירות אותה.
+  - ציטוט: „But you can’t compare this with the Holocaust. No way. The Nazis tried to kill every Jew. However, when we see these pictures of Albanians forced out of their homes and into trains, it certainly reminds us of the Holocaust.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 10 · confirmed
+- **c51** מאור אמר שהפליטים "בני מזל" יותר מסביו וסבתו בפולין ובהונגריה בזמן המלחמה, כי לאלבנים יש מאמץ בינלאומי לעזור להם.
+  - ציטוט: „“These refugees are luckier than my grandparents were in Poland and Hungary during the war,” said Maor, the army surgeon.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 40 · confirmed
+- **c63** לפי UNHCR, ביום שני 12 באפריל 1999 פונו במסגרת תוכנית פינוי הומניטרית כ-1,300 פליטים ממקדוניה לגרמניה, ישראל, נורווגיה וטורקיה; הפליטים שפונו לישראל היו בעיקר מקרים רפואיים מיוחדים שטופלו תחילה בבית החולים השדה הישראלי בברזדה.
+  - ציטוט: „The refugees evacuated to Israel were mainly special medical cases who were treated initially in the Israeli field hospital in Brazda camp.“
+  - [UNHCR, Kosovo Crisis Update](https://www.unhcr.org/news/kosovo-crisis-update-39) · שורה 14 · confirmed
+- **c56** לוי אמר ב-14 באפריל שישראל שלחה באותו יום כ-100 פליטים במטוס לישראל, ושלדעתו המחנה יפעל לפחות כמה שבועות.
+  - ציטוט: „we've also sent about 100 refugees today to Israel by aircraft. Israel was willing to accept them. So it's my guess it's going to last a few weeks, at least until there is any solution.“
+  - [Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City](https://www.rferl.org/amp/1091060.html) · שורה 10 · confirmed
+- **c15** שני פליטים מקוסובו קיבלו אישור לטוס לישראל עם הצוות, כחלק מקבוצה של 111 פליטים אלבנים שהגיעה לישראל שבוע קודם.
+  - ציטוט: „who had received permission to join a group of 111 ethnic Albanian refugees who arrived in Israel last week.“
+  - [JTA, צוות רפואי מבית החולים השדה חוזר לישראל, אפריל 1999](https://www.jta.org/archive/medical-staff-from-an-israeli-army-field-hospital) · שורה 2 · confirmed
+- **c43** המנדט הישראלי של שבועיים עמד לפוג, והצוות היה צפוי לעזוב ביום חמישי.
+  - ציטוט: „Their two-week mandate expires soon, and they were expected to ship out Thursday.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 38 · confirmed
+- **c10** אנשי הצוות אמרו שהם רוצים להישאר באתר עד שיגיעו צוותי החלפה ממדינות אחרות.
+  - ציטוט: „said they want to remain at the site until replacement teams arrived from other countries.“
+  - [JTA, בית חולים שדה של צבא ישראל במקדוניה, אפריל 1999](https://jta.org/archive/an-israeli-army-field-hospital-operating-in-macedonia) · שורה 2 · confirmed
+- **c8** בית חולים שדה של צבא ישראל במקדוניה דחה את חזרתו לישראל מיום שני ליום חמישי.
+  - ציטוט: „An Israeli army field hospital operating in Macedonia postponed its return to Israel from Monday to Thursday.“
+  - [JTA, בית חולים שדה של צבא ישראל במקדוניה, אפריל 1999](https://jta.org/archive/an-israeli-army-field-hospital-operating-in-macedonia) · שורה 2 · confirmed
+- **c17** מתקן רפואי שני, של הצלב האדום הגרמני, הוקם בתוך שבוע אחרי בית החולים הישראלי.
+  - ציטוט: „A second medical facility followed within a week, operated by the German Red Cross.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 6 · confirmed
+- **c44** את הטיפול בבית החולים עמדו להעביר הגרמנים וצוות שהגיע מטייוואן.
+  - ציטוט: „the Germans and a newly arrived team from Taiwan will take over hospital care.“
+  - [Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו](https://jewishjournal.com/?p=1630) · שורה 39 · confirmed
+- **c9** לפי JTA, בית החולים הוקם במחנה הפליטים ברזדה ב-6 באפריל כדי לתת שירותים רפואיים לאלבנים אתניים שנמלטו מקוסובו.
+  - ציטוט: „which was set up in the Brazde refugee camp on April 6 to provide medical services for ethnic Albanians fleeing Kosovo“
+  - [JTA, בית חולים שדה של צבא ישראל במקדוניה, אפריל 1999](https://jta.org/archive/an-israeli-army-field-hospital-operating-in-macedonia) · שורה 2 · confirmed
+- **c-aud-20261128-3** בכתבת RFE/RL מ-14 באפריל סיפר אל"ם לוי שישראל שלחה כ-100 פליטים במטוס לישראל; לפי UNHCR, הפינוי לישראל נערך ביום שני, 12 באפריל.
+  - ציטוט: „On Monday UNHCR coordinated the evacuation of just over 1,300 refugees from Macedonia to Germany, Israel, Norway and Turkey.“
+  - [UNHCR, Kosovo Crisis Update](https://www.unhcr.org/news/kosovo-crisis-update-39) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ישראל כבר הקימה בתי חולים לפליטים קמבודים בתאילנד ב-1979 ולפליטים רואנדים בגומה שבזאיר ב-1994, ושלחה צוות חילוץ לקניה אחרי הפיגוע בשגרירות ארה"ב בנאירובי.
+  - ציטוט: „These contributions enabled the Israeli government to equip 5 medical teams and send them to Thailand“
+  - [Prehospital and Disaster Medicine (Cambridge Core), Medical mission to a refugee camp in Thailand](https://www.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/medical-mission-to-a-refugee-camp-in-thailand/06A6C186194FF413309637E5C607B613) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** אנגלהרד, רופא ילדים ומילואימניק, כבר שירת בבתי חולים שדה ישראליים לפליטים קמבודים בתאילנד ולפליטים רואנדים בגומה שבזאיר.
+  - ציטוט: „treated at the Israeli Army field hospital in the disaster region of Goma, Zaire, during the summer of 1994“
+  - [Hebrew University (CRIS), Diarrheal epidemics among Rwandan refugees in 1994](https://cris.huji.ac.il/en/publications/diarrheal-epidemics-among-rwandan-refugees-in-1994-management-and/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** יואכים גרדמן, דיקן בית הספר לסיעוד באוניברסיטה למדעים שימושיים של מינסטר (FH Münster), אמר שמרגש אותו כגרמני לעבוד בצמוד לישראלים.
+  - ציטוט: „Humanitarian Assistance Competence Center, University of Applied Sciences, Münster“
+  - [Europe PMC, Gardemann J., Primary health care in complex humanitarian emergencies, Croat Med J 2002;43(2)](https://europepmc.org/article/MED/11885039) · audit 2026-11-28 · confirmed
+
+## מקורות (9)
+
+- **src1** israeled.org: 6.4.1999, IDF sends medical mission to Macedonia · press · https://israeled.org/idf-sends-medical-mission-to-macedonia
+- **src2** Jewish Journal, כתבה על סיוע ישראלי לפליטי קוסובו · press · https://jewishjournal.com/?p=1630
+- **src3** Radio Free Europe/Radio Liberty, Macedonia: Refugee Camp Operates Like Small City · press · https://www.rferl.org/amp/1091060.html
+- **src4** JTA, צוות רפואי מבית החולים השדה חוזר לישראל, אפריל 1999 · press · https://www.jta.org/archive/medical-staff-from-an-israeli-army-field-hospital
+- **src5** JTA, בית חולים שדה של צבא ישראל במקדוניה, אפריל 1999 · press · https://jta.org/archive/an-israeli-army-field-hospital-operating-in-macedonia
+- **src6** UNHCR, Kosovo Crisis Update · official · https://www.unhcr.org/news/kosovo-crisis-update-39
+- **src9001** Prehospital and Disaster Medicine (Cambridge Core), Medical mission to a refugee camp in Thailand · reference · https://www.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/medical-mission-to-a-refugee-camp-in-thailand/06A6C186194FF413309637E5C607B613
+- **src9002** Hebrew University (CRIS), Diarrheal epidemics among Rwandan refugees in 1994 · reference · https://cris.huji.ac.il/en/publications/diarrheal-epidemics-among-rwandan-refugees-in-1994-management-and/
+- **src9003** Europe PMC, Gardemann J., Primary health care in complex humanitarian emergencies, Croat Med J 2002;43(2) · reference · https://europepmc.org/article/MED/11885039
+
+## תמונות (17)
+
+- **m6** גשר רכבת על נהר לים בסרביה, אחרי תקיפה אווירית ב-13 באפריל 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Bistrica_railroad_bridge_over_LIm_river_Serbia_post_strike_damage_presentation_at_briefing_May_1_1999.jpg · Wikimedia Commons · קרדיט: NATO, US-Government · רישיון: CC BY-SA 4.0
+- **m7** שר ההגנה האמריקני נואם בפני חיילים בבסיס רמשטיין, גרמניה, 8 באפריל 1999, בשל גשר האוויר ההומניטרי לפליטים באלבניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990408-D-2987S-156.jpg · Wikimedia Commons · קרדיט: Helene C. Stikkel · רישיון: Public domain
+- **m8** קצין נחתים אמריקני יושב עם ילדים אלבנים במחנה התקווה ליד פייר שבאלבניה, 4 במאי 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990504-F-3968S-001.jpg · Wikimedia Commons · קרדיט: Staff Sgt. Angela Stafford, U.S. Air Force · רישיון: Public domain
+- **m9** שני ילדי פליטים צופים בפריקת ציוד סיוע ממסוקים של צי ארה"ב במחנה התקווה באלבניה, 13 במאי 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990513-F-5920L-001.jpg · Wikimedia Commons · קרדיט: Senior Airman Michelle Leonard, U.S. Air Force · רישיון: Public domain
+- **m10** מפה מוצגת עם נתיבי טיסה של מטוסי נאט"ו מעל יוגוסלביה ב-1999, עם כיתובים בסרבית
+  - מקור: https://commons.wikimedia.org/wiki/File:NATO_agression_on_Yugolsavia_1999_flight_path.JPG · Wikimedia Commons · קרדיט: Orjen · רישיון: CC BY-SA 4.0
+- **m11** צילום אווירי של עקורים באזור מליששבה שבקוסובו, אפריל 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990410-O-0000M-002.jpg · Wikimedia Commons · קרדיט: U.S. Department of Defense · רישיון: Public domain
+- **m12** צילום אווירי של עקורים בהרים ליד לפוסניק שבקוסובו, אפריל 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990417-O-0000K-002.jpg · Wikimedia Commons · קרדיט: U.S. Department of Defense · רישיון: Public domain
+- **m13** שרת הבריאות האמריקנית דונה שלאלה מחזיקה תינוק של פליטים מקוסובו, ניו ג'רזי, 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Donna_Shalala_holds_a_Kosovo_refugee_infant.jpg · Wikimedia Commons · קרדיט: Series: Combined Military Service Digital Photographic Files, 1982 - 2007 Record Group 330: Records of the Office of the · רישיון: Public domain
+- **m15** פליטים מקוסובו עולים לאוטובוס ליד מטוס 747 של טאואר אייר בדרך לפורט דיקס, ארה"ב
+  - מקור: https://commons.wikimedia.org/wiki/File:Kosavar_refugees_load_onto_a_bus_enroute_to_Fort_Dix%2C_New_Jersey._A_Tower_Air_747_loaded_with_Kosovar_refugees_landed_at_McGuire_Air_Force_Base%2C_New_Jersey%2C_on_May_5%2C_1999._This_mis_-_DPLA_-_9e79a41f0b5c47d421652e15c02036f0.jpeg · Wikimedia Commons · קרדיט: Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 · רישיון: Public domain
+- **m16** ילד מול אוהלי מחנה פליטים, צילום מתוך פרויקט על פליטים סרבים ולא-אלבנים מקוסובו
+  - מקור: https://commons.wikimedia.org/wiki/File:Kosovo-metohija-koreni-duse003.jpg · Wikimedia Commons · קרדיט: Dozetdarko at Serbian Wikipedia · רישיון: CC BY-SA 3.0 rs
+- **m19** צילום אווירי של טור עקורים ליד דולבו, אפריל 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990420-O-9999M-001.jpg · Wikimedia Commons · קרדיט: U.S. Department of Defense · רישיון: Public domain
+- **m25** אנשים סביב מדורה ליד אוהלים, צילום מתוך פרויקט על פליטים סרבים ולא-אלבנים מקוסובו
+  - מקור: https://commons.wikimedia.org/wiki/File:Kosovo-metohija-koreni-duse004.jpg · Wikimedia Commons · קרדיט: Dozetdarko at Serbian Wikipedia · רישיון: CC BY-SA 3.0 rs
+- **m26** מחנה פליטים ליד קוקס שבאלבניה, בשטח מכרה ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Kukes_Refugee_Camp.jpg · Wikimedia Commons · קרדיט: User:Albinfo · רישיון: CC BY-SA 3.0
+- **m27** צילום אווירי של עקורים באזור מליששבה שבקוסובו, 9 באפריל
+  - מקור: https://commons.wikimedia.org/wiki/File:Malisevo_area_internally_displaced_persons_1999.jpg · Wikimedia Commons · קרדיט: NATO · רישיון: Public domain
+- **m28** ציור של ילד פליט מפריסטינה שנתלה על קיר במרכז הפליטים בברזדה, מקדוניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Refugee_child_drawing.jpg · Wikimedia Commons · קרדיט: NATO · רישיון: Public domain
+- **m29** כיכר סקנדרבג בקוקס שבאלבניה בזמן בריחת הקוסובארים, 1999
+  - מקור: https://commons.wikimedia.org/wiki/File:Sheshi_Skenderbej_Bashkia_Kukes_gjate_Eksodit_te_kosovareve_1999.JPG · Wikimedia Commons · קרדיט: Jonuz Kola · רישיון: CC BY-SA 4.0
+- **m31** נשיא ארה"ב קלינטון ורעייתו צועדים עם ילדים פליטים במחנה סטנקובץ 1 ליד סקופיה, מקדוניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Clintons_Stenkovic_1_Refugee_Camp_%28cropped1%29.jpg · Wikimedia Commons · קרדיט: William Vasta · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m1** דיווח של AP על הגעת מטוס סיוע ישראלי עם אספקה לפליטי קוסובו במקדוניה. · https://www.youtube.com/watch?v=OGniwSptyUQ · AP Archive
+- **m2** דיווח של AP על טיסה מיוחדת שבה מאה פליטים מקוסובו יצאו ממקדוניה לתל אביב. · https://www.youtube.com/watch?v=CQaeFvVLWWA · AP Archive
+- **m3** דיווח של AP על הבטחת ישראל לקלוט מאה פליטים נוספים מקוסובו שהוטסו אליה. · https://www.youtube.com/watch?v=cXbfKkpWsnk · AP Archive
+- **m4** דיווח של AP על מחנות הפליטים הצפופים במקדוניה ועל האפשרות שאלפי פליטים יועברו מהם. · https://www.youtube.com/watch?v=te7kvG6m3A8 · AP Archive
+- **m5** דיווח של AP על החשש של רופאים ועובדי סיוע מהמצב הרפואי המידרדר בקרב פליטי קוסובו במקדוניה. · https://www.youtube.com/watch?v=hKZ3x5XUmTo · AP Archive
+
+## מחלוקות (5)
+
+- כמה אנשים מנתה המשלחת הישראלית?
+  - לפי israeled.org: 70 אנשים, ובהם 12 רופאים ‹c2›
+  - לפי Jewish Journal: 80 איש, רופאים, אחיות וחובשים ‹c29›
+- מתי הוקם ונפתח בית החולים?
+  - לפי JTA: הוקם במחנה ברזדה ב-6 באפריל ‹c9›
+  - לפי Jewish Journal: הוקם ב-6 באפריל ופתח את שעריו ב-7 באפריל בשעה 14:00 ‹c29, c30›
+- בכמה מטופלים טיפל בית החולים ביום?
+  - לפי Jewish Journal: כ-200 מטופלים ביום, סביב השעון ‹c31›
+  - לפי RFE/RL ב-14 באפריל: כ-150 מטופלים ביום ‹c59›
+- כמה ימים פעל בית החולים?
+  - לפי israeled.org: 16 ימים ‹c6›
+  - לפי JTA: משימה של 17 ימים ‹c12›
+- בכמה פליטים טיפל בית החולים?
+  - לפי israeled.org: ביותר מ-1,560 איש ‹c6›
+  - לפי JTA: בכ-1,500 פליטים, ו-140 מהם אושפזו ‹c13›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/15310041/
+- המקור לא נפתח בהורדה: https://core-prod.cambridgecore.org/core/journals/prehospital-and-disaster-medicine/articl
+- המקור לא נפתח בהורדה: https://jinsa.org/?p=2180
+- מחלוקת שנרשמה במחקר: המשימה הייתה בצפון מקדוניה (מחנה ברזדה ליד סטנקוביץ' ליד סקופיה) ולא בקוסובו או באלבניה, ולכן הניסוח "פליטים שנמלטו מקוסובו" נכון אך אין לכתוב שבית החולים היה בקוסובו.
+- מחלוקת שנרשמה במחקר: המקורות נבדלים במועד: החלטת הממשלה ב-4.4, יציאה ב-6.4, והקמת בית החולים תוך כ-20 שעות.
+- מחלוקת שנרשמה במחקר: ייתכן שיש פערים בין מקורות במספר אנשי הצוות (כ-70 חיילים, מהם 12 רופאים) ובמיקום המדויק (ברזדה או סטנקוביץ').

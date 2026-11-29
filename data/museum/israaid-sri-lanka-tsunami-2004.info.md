@@ -1,0 +1,359 @@
+# דף מידע: ישראייד שלחה לסרי לנקה צוות ישראלי שהקים מטבחים ומרפאה לניצולי הצונאמי
+
+`israaid-sri-lanka-tsunami-2004` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c64** לפי S8, הצונאמי של 26.12.2004 הרג יותר מ-200,000 איש.
+  - ציטוט: „displaced by the Dec. 26, 2004, tsunami, which killed more than 200,000 people“
+  - [JTA, ארכיון](https://www.jta.org/archive/an-israeli-aid-group-helped-launch-a-photo) · שורה 2 · confirmed
+- **c6** הקמפיין הישראלי לאסון דרום-מזרח אסיה הובל על ידי ישראייד, גוף מתאם של ארגונים ישראליים ויהודיים.
+  - ציטוט: „spearheaded by IsraAID, the coordinating body of Israeli and Jewish NGOs“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 9 · confirmed
+- **c1** הצוות הישראלי שיצא לסרי לנקה לפי ISRAEL21c כלל 14 אנשי צוות רפואי ולוגיסטי.
+  - ציטוט: „The Israeli team that left for Sri Lanka this week included 14 medical and logistical personnel.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 15 · confirmed
+- **c5** הצוות הביא איתו תרופות, ציוד למטבח ואוהלים.
+  - ציטוט: „The team will be bringing pharmaceuticals, kitchen supplies and tents.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 16 · confirmed
+- **c28** אחד המחנות הוקם על ידי ישראייד וכלל מטבח שהפעילו טבחים מקומיים, מרפאה ואזור לטיפול בילדים יתומים ואבודים.
+  - ציטוט: „One of the relief camps was established by IsraAID, and includes three main components: a kitchen run by local cooks, an infirmary and an area for orphaned and lost children to receive the care and attention they need.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 268 · confirmed
+- **c32** את הקמפיין מימנו ישראלים וקהילות יהודיות באירופה ובאמריקה.
+  - ציטוט: „Israelis, and European and American Jewish communities are providing the funding for the campaign.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 272 · confirmed
+- **c50** שחר זהבי, בן 29 ישראלי, הפסיק ללמוד סמסטר כדי לעבוד בסרי לנקה ואמר שהצונאמי גזל ממנו את הסמסטר.
+  - ציטוט: „I lost this semester to the tsunami, but what can you do“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 268 · confirmed
+- **c51** זהבי הוא סטודנט שנה שנייה באוניברסיטת תל אביב ומייסד ישראייד.
+  - ציטוט: „Zahavi is in his second year at Tel Aviv University, majoring in African studies. But he is also the founder of IsraAid“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 267 · confirmed
+- **c2** לפי ISRAEL21c, הצוות עתיד היה לעבוד בעיר מטרה שבדרום סרי לנקה ולהניח תשתית לפרויקטים ישראליים ויהודיים עתידיים של רפואת חירום והאכלה.
+  - ציטוט: „They will be working in the southern city of Matara and laying the groundwork for future Israeli and Jewish emergency medical and feeding projects in the field.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 15 · confirmed
+- **c44** עלות הארוחות ליום הייתה 100,000 רופי, והתפריט כלל אורז, עדשים או תפוחי אדמה, ירקות ודגים משומרים או מיובשים.
+  - ציטוט: „The cost of meals per day was Rs 100,000 and the normal menu consists of rice, dhal or potatoes, vegetables, canned or dry fish.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 5 · confirmed
+- **c46** במרפאה טיפלו רופאים ישראלים בכ-100 מטופלים מדי יום.
+  - ציטוט: „The medical camp had Israeli doctors treating around 100 patients everyday.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 8 · confirmed
+- **c63** לפי S2, הצונאמי השאיר מעל 250,000 הרוגים, 125,000 פצועים וכמעט שני מיליון חסרי בית.
+  - ציטוט: „leaving in its wake over 250,000 dead, 125,000 injured and almost two million homeless“
+  - [ISRAEL21c, "Israel's post-tsunami work in Sri Lanka bears fruit"](https://archive.israel21c.org/?p=3729) · שורה 6 · confirmed
+- **c61** לפי S6, נהרגו כ-270,000 איש בצונאמי, בהם כמעט 31,000 בסרי לנקה.
+  - ציטוט: „It is estimated that 270,000 people died in the massive tsunami, including nearly 31,000 in Sri Lanka“
+  - [Arutz Sheva (Israel National News)](https://www.israelnationalnews.com/news/84468) · שורה 9 · confirmed
+- **c33** ממשלת סרי לנקה ניסתה להתאושש מאובדן של יותר מ-30,000 איש בצונאמי.
+  - ציטוט: „The Sri Lankan government is frantically trying to recover from losing more than 30,000 people to the tsunami.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 273 · confirmed
+- **c52** לפי זהבי, ישראייד מורכב מכ-30 ארגונים, והוא פועל כמרכז מתאם ביניהם.
+  - ציטוט: „IsraAID consists of some 30 organizations, each one doing different aspects of humanitarian aid.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 274 · confirmed
+- **c74** זהבי מתגורר במושב בעמק חפר, כפר שסביו ניצולי השואה סייעו לבנות.
+  - ציטוט: „lives on Moshav Emek Hefer 20 minutes north of Tel Aviv – a village his Holocaust survivor grandparents helped build“
+  - [ISRAEL21c, "The man with a passion for helping strangers in distress"](https://archive.israel21c.org/?p=107887) · שורה 44 · confirmed
+- **c53** זהבי אינו מקבל משכורת, וכל המימון מגיע מתורמים פרטיים בישראל ובחו"ל.
+  - ציטוט: „Zahavi does not receive a salary, and all the funding comes from private donors, both in Israel and abroad.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 275 · confirmed
+- **c16** רופאים ישראלים היו בין אנשי הרפואה הזרים הראשונים שהגיעו לסרי לנקה לאחר הצונאמי.
+  - ציטוט: „Israeli doctors were among the first foreign medical personnel to reach Sri Lanka in the aftermath of Sunday’s devastating tsunami that left thousands dead in that country alone.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 4 · confirmed
+- **c17** פרופ' אבי רבקינד מהדסה אמר שקיבלו טלפון שהם נחוצים ושלוש שעות אחר כך היו בשדה התעופה.
+  - ציטוט: „We got a phone call that we were needed, and three hours later we were at the airport“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 5 · confirmed
+- **c18** רבקינד טס לסרי לנקה בליל ראשון עם שלושה רופאים נוספים מהדסה המתמחים בחילוץ, טראומה ורפואת ילדים.
+  - ציטוט: „Rivkind flew to the battered country on Sunday night, along with three other Hadassah physicians, who specialize in rescue operations, trauma and pediatrics.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 6 · confirmed
+- **c23** רבקינד סיפר שממשלת סרי לנקה ביקשה ממנו לבקר באזור הדרומי שנפגע קשה ולהעריך צרכים רפואיים והומניטריים.
+  - ציטוט: „he had been asked by the Sri Lankan government to visit the hard-hit southern region of the country, and evaluate the medical and humanitarian needs.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 9 · confirmed
+- **c19** ישראל גייסה כ-150 רופאי צבא וצוותי חילוץ והצלה שתכננו להקים בית חולים שדה בסרי לנקה.
+  - ציטוט: „Israel had also mobilized some 150 army doctors and rescue and relief teams who were to planning to set up a field hospital in Sri Lanka.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 7 · confirmed
+- **c20** ממשלת סרי לנקה דחתה את ההצעה לבית חולים שדה, ולכן ישראל צמצמה את היקף המשלחת ההומניטרית המתוכננת.
+  - ציטוט: „The Sri Lankan government, however, declined that offer of help, leading Israel to reduce the scope of its planned humanitarian mission.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 7 · confirmed
+- **c22** המטוס שיצא בליל שלישי נשא 10,000 שמיכות, 3,680 ליטר מים, 12 טון מזון, 17.5 טון מזון לתינוקות ויותר מתשעה טון תרופות.
+  - ציטוט: „A plane that left overnight Tuesday to Sri Lanka contained 10,000 blankets, 3680 liters of mineral water, 12 tons of food, 17.5 tons of baby food, and over nine tons of medicine.“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 8 · confirmed
+- **c11** משלוח של 70 טון מישראל הגיע לסרי לנקה מארגון לתת, ובו 250 אלף טבליות לטיהור מים.
+  - ציטוט: „A 70-ton shipment from Israel arrived in Sri Lanka from the Israeli charity organization Coah Latet Meir Panim, transporting 250,000 water-purifying tablets“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 14 · confirmed
+- **c12** לפי מקורות בסרי לנקה, לתת סיפק את הסיוע הגדול ביותר עד אז מארגון אזרחי כלשהו.
+  - ציטוט: „According to Sri Lankan sources, Latet provided the largest aid thus far from any civilian organization.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 14 · confirmed
+- **c14** מגן דוד אדום הרכיב וציייד מרפאת שדה עצמאית לאזור האסון.
+  - ציטוט: „The organization has also assembled and equipped a self-standing field clinic for the disaster zone.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 13 · confirmed
+- **c13** ישראל סיפקה סיוע גם למדינות שאין לה עמן יחסים דיפלומטיים, כמו סרי לנקה ואינדונזיה.
+  - ציטוט: „Israel is currently providing aid to some countries with which it does not have diplomatic relations, such as Sri Lanka and Indonesia.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 7 · confirmed
+- **c38** לפי Sunday Times של סרי לנקה, קבוצת ישראלים שביקרו בסרי לנקה כתיירים יזמה את מבצע הסיוע.
+  - ציטוט: „This relief operation was initiated by a group of Israeli's who had visited Sri Lanka as tourists and wanted to help those affected by the tsunami.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 3 · confirmed
+- **c49** הישראלים שמימנו את הפרויקט פנו לגדעון בכרך, מנהל חברת Hadar Gulf, והביעו רצון לסייע לסרי לנקה.
+  - ציטוט: „The Israeli's who funded this project had contacted Gideon Bacharach, General Manager of Hadar Gulf Ltd and expressed their interest to assist Sri Lanka after the tsunami disaster.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 10 · confirmed
+- **c25** ישראייד תיאם את מאמצי ארגוני הסיוע הישראליים והיהודיים, ובהם מגן דוד אדום, AJC ובני ברית.
+  - ציטוט: „IsraAID, the Israel forum for international humanitarian aid, is coordinating efforts of many of the Israeli and Jewish relief organizations“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 17 · confirmed
+- **c39** מטוס מטען של אל על הביא משלחת של 15 איש, ציוד רפואי וציוד מטבח לסרי לנקה בשבוע השני של ינואר.
+  - ציטוט: „A special El-Al cargo plane carrying a delegation of 15 people, medical equipment and kitchen facilities arrived in Sri Lanka in the second week of January.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 3 · confirmed
+- **c9** לפי זהבי, הצעד הראשון היה פתיחת מרכז לסיוע תזונתי בסרי לנקה בתיאום עם משרד החוץ הישראלי.
+  - ציטוט: „the first step was the opening this week of a center for nutritional aid in Sri Lanka in coordination with Israel’s Foreign Affairs Ministry.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 11 · confirmed
+- **c7** שחר זהבי, מייסד ישראייד, אמר שהאכלת אנשים היא בראש סדר העדיפויות בחודשים הקרובים.
+  - ציטוט: „Feeding people is the top priority for the coming months“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 10 · confirmed
+- **c8** זהבי אמר שאנשים זקוקים לתחנות שבהן יקבלו ארוחות, כי אינם במצב להכין אוכל בעצמם.
+  - ציטוט: „People need stations to go to for meals since they’re not in a position to prepare food for themselves.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 10 · confirmed
+- **c4** לצד המרפאה תוכננו שלושה מטבחים גדולים שיגישו ארוחות מזינות לאלפי אנשים שנותרו ללא בית.
+  - ציטוט: „Alongside the clinic, three large kitchens will be erected offering nutritious meals to thousands of people left homeless.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 16 · confirmed
+- **c41** המבצע החל ב-13 בינואר בבָּלָפִּיטִיָה עם מטבח נייד, מתקן רפואי בחוץ ומרכז לייעוץ טראומה.
+  - ציטוט: „The entire operation began on January 13 in Balapitiya, with a fully operational mobile kitchen, outdoor medical facility and a trauma-counseling centre.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 4 · confirmed
+- **c10** למרכז היה מטבח שתרמה חברה ישראלית ומתנדבים מהזרוע ההומניטרית של התנועה הקיבוצית ומגן דוד אדום.
+  - ציטוט: „has a kitchen donated by an Israeli company and volunteers provided by the humanitarian arm of the kibbutz movement and Magen David Adom (MDA), Israel’s rescue organization.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 12 · confirmed
+- **c42** איגוד בוגרי בית הספר למלונאות של ציילון וגילדת השפים של סרי לנקה התנדבו להפעיל את המטבחים הניידים.
+  - ציטוט: „The Ceylon Hotel School Graduates Association (CHSGA) and the Chefs Guild of Sri Lanka volunteered to operate the mobile kitchens as their contribution in the tsunami relief efforts.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 4 · confirmed
+- **c43** המטבחים הניידים סיפקו ארוחות צהריים וערב למחנות סמוכים, עד 3,200 ארוחות ביום.
+  - ציטוט: „The mobile kitchens provided lunch and dinner for those in nearby camps, catering up to 3,200 meals per day.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 5 · confirmed
+- **c45** לדברי סגן נשיא איגוד הבוגרים, המחנות שנהנו מהפרויקט היו היחידים בסרי לנקה שקיבלו תזונה מאוזנת מידי שפים מקצועיים.
+  - ציטוט: „out of all the camps in Sri Lanka, the camps that benefited from this project were the only ones in Sri Lanka to receive a balanced nutritious diet made by professional chefs“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 6 · confirmed
+- **c3** המרפאה בשטח הייתה אמורה להציע לתושבים סיוע רפואי בדגש על רפואת ילדים ומחלות זיהומיות.
+  - ציטוט: „The field clinic they are setting up will offer locals medical assistance with an emphasis on pediatrics and infectious diseases.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 16 · confirmed
+- **c47** לפי הרופא הראשי של מגן דוד אדום, רוב המטופלים סבלו מפצעים, שפעת, שיעול וברונכיטיס.
+  - ציטוט: „According to the chief doctor of the Magen David Adum/Jewish Red Cross, most of the patients were treated for wounds, flu, cough and bronchitis.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 8 · confirmed
+- **c36** כלבים משוטטים תקפו ילדים חסרי בית, ורבים מהם ננשכו.
+  - ציטוט: „Dogs roaming free have attacked the homeless children, and many have been bitten.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 275 · confirmed
+- **c27** ישראל הקימה שני מחנות סיוע בסרי לנקה ושלחה פסיכולוגים ומומחי טראומה לסייע לקורבנות הצונאמי ב-26 בדצמבר.
+  - ציטוט: „Israel set up two relief camps in Sri Lanka last week and dispatched numerous psychologists and trauma experts to help victims of the Dec. 26 tsunami.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 267 · confirmed
+- **c35** צוות מגן דוד אדום בן תשעה אנשי רפואה במחנה השני טיפל ביותר מ-1,000 מטופלים.
+  - ציטוט: „The team, which includes nine medical professionals, has been operating there since early last week and has attended to over 1,000 patients“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 275 · confirmed
+- **c48** מרכז הייעוץ לטראומה עוטר בציורי ילדי המחנות, ונערכו בו משחקים ופעילויות לילדים.
+  - ציטוט: „The trauma-counseling centre was decorated with pictures drawn by the children in the camps, and games and such activities were worked out for the children.“
+  - [Sunday Times (סרי לנקה), 23.1.2005](https://sundaytimes.lk/050123/ft/14.html) · שורה 9 · confirmed
+- **c56** לפי J., הצוות הפעיל שתי מרפאות והיו בו מומחים לטיפול בפוסט-טראומה שעזרו גם לילדים להפסיק להרטיב.
+  - ציטוט: „They’re operating two clinics and have experts on post-traumatic stress disorder there, working with the local population.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 279 · confirmed
+- **c29** שר הבריאות של ישראל שלח צוות פסיכולוגים בעקבות בקשה של שגריר סרי לנקה בישראל.
+  - ציטוט: „Israel’s Health Minister dispatched the team of psychologists, after a plea from the Sri Lankan ambassador to Israel.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 269 · confirmed
+- **c30** משלחת בת חמישה חברים בראשות ד"ר יהודה ברוך ממרכז אברבנאל נבחרה לייצג את ישראל ולהכשיר צוותים מקומיים במשך שבוע.
+  - ציטוט: „A five-member delegation headed by Dr. Yehuda Baruch, director-general of the Abarbanel Mental Health Center, was chosen to represent Israel and train local teams over the period of a week.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 270 · confirmed
+- **c34** צוות ישראייד תכנן להישאר בסרי לנקה כל עוד המימון והממשלה מאפשרים.
+  - ציטוט: „The IsraAID team plans to remain in Sri Lanka as long as possible, while finances and the government allow their presence.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 274 · confirmed
+- **c54** זהבי אמר שצוותים ישראליים היו בין העובדים הראשונים שהגיעו אחרי הצונאמי ושמרו על נוכחות רצופה.
+  - ציטוט: „Zahavi said Israeli teams were among the first relief workers to arrive after the tsunami and they have maintained a continuous presence there since the disaster first struck.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 277 · confirmed
+- **c55** מרכז מזון בהפעלה ישראלית חילק אלפי ארוחות בשבוע לצד סיוע רפואי.
+  - ציטוט: „Not only were Israeli doctors providing medical help, but an Israeli-run food center was distributing thousands of meals a week.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 278 · confirmed
+- **c62** הצוות הישראלי באזור גאל בסרי לנקה עבד בשיתוף עם סוכנויות סיוע בינלאומיות וקבוצות מקומיות.
+  - ציטוט: „The Israeli team in the Galle region of Sri Lanka is working closely with international aid agencies, as well as with local aid groups“
+  - [Arutz Sheva (Israel National News)](https://www.israelnationalnews.com/news/84468) · שורה 10 · confirmed
+- **c60** ישראייד הפעילה גם תוכניות לחיזוק תפקיד נשים בפרנסת המשפחה ולשיקום פסיכו-חברתי.
+  - ציטוט: „IsraAID is also running programs helping women play a more substantive role in their families' sustenance“
+  - [Arutz Sheva (Israel National News)](https://www.israelnationalnews.com/news/84468) · שורה 8 · confirmed
+- **c57** זהבי אמר שהמקומיים אסירי תודה ושהוא שומע בכל מקום עד כמה הישראלים נפלאים.
+  - ציטוט: „People there are so thankful, everywhere I turn, I hear how wonderful the Israelis are“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 282 · confirmed
+- **c58** זהבי אמר שאנשים נדהמים שלמרות הסכסוך במזרח התיכון, הישראלים באו לעזור להם.
+  - ציטוט: „people are always amazed that with the Middle East conflict and with all our troubles, we still came to help them.“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · שורה 283 · confirmed
+- **c15** ראש הממשלה אריאל שרון שיבח את תגובת הציבור הישראלי לאסון בדרום-מזרח אסיה.
+  - ציטוט: „Prime Minister Ariel Sharon praised the Israeli public’s response to the disaster in Southeast Asia“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 43 · confirmed
+- **c65** ישראייד השיקה תערוכה של 1,000 תצלומים של מפגשים בין מתנדבים לבין סרילנקים עקורים, בשנת האזכרה הראשונה.
+  - ציטוט: „IsraAid is launching the exhibit of 1,000 photographs depicting encounters between volunteers and Sri Lankans displaced by the Dec. 26, 2004, tsunami“
+  - [JTA, ארכיון](https://www.jta.org/archive/an-israeli-aid-group-helped-launch-a-photo) · שורה 2 · confirmed
+- **c66** באחד המקורות נטען שישראל הציעה סיוע מתוך אמונה שהדבר יסייע לחמם את היחסים המדיניים עם הודו שדחתה סיוע חיצוני.
+  - ציטוט: „The official also revealed that Israel had offered its assistance out of a belief that this would help warm political relations with neighboring India, which rejected outside aid.“
+  - [ISRAEL21c, "Israel's post-tsunami work in Sri Lanka bears fruit"](https://archive.israel21c.org/?p=3729) · שורה 24 · confirmed
+- **c67** גולדמן ממרכז ללימודי קואופרטיבים אמר שחלק גדול מהסיוע יוצר תלות.
+  - ציטוט: „Much of the assistance that is given creates dependency.“
+  - [ISRAEL21c, "Israel's post-tsunami work in Sri Lanka bears fruit"](https://archive.israel21c.org/?p=3729) · שורה 21 · confirmed
+- **c31** גל לוסקי מישראייד אמרה שהארגון יתמקד ברווחת הילדים ובהאכלת 5,000 איש ביום.
+  - ציטוט: „She said the organization will focus mainly on watching out for the children’s welfare and getting 5,000 people fed per day.“
+  - [J. The Jewish News of Northern California](https://jweekly.com/?p=47847) · שורה 271 · confirmed
+- **c73** לפי ISRAEL21c, זהבי הקים את ישראייד ב-2001 כקואליציה לא רשמית של ארגונים הומניטריים קטנים.
+  - ציטוט: „In 2001, Zahavi started IsraAID as an informal coalition of small humanitarian NGOs.“
+  - [ISRAEL21c, "The man with a passion for helping strangers in distress"](https://archive.israel21c.org/?p=107887) · שורה 8 · confirmed
+- **c24** ארגון לתת שלח לסרי לנקה מטוס גדול עם 18 טון ציוד.
+  - ציטוט: „sent a jumbo plane to Sri Lanka with 18 tons of equipment“
+  - [ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims"](https://archive.israel21c.org/?p=3568) · שורה 14 · confirmed
+- **c80** 14 אנשי רפואה ולוגיסטיקה
+  - ציטוט: „The Israeli team that left for Sri Lanka this week included 14 medical and logistical personnel.“
+  - [ISRAEL21c, דצמבר 2004 או ינואר 2005](https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/) · שורה 15 · confirmed
+- **c81** שחר זהבי ומולי דור
+  - ציטוט: „IsraAID was founded in 2001 by Shachar Zahavi, Mully Dor, and Meira Aboulafia“
+  - [ISRAEL21c: Explore the progress of 6 Humanitarian Aid Organizations in Israel](https://archive.israel21c.org/?p=112674) · שורה 21 · confirmed
+- **c-aud-20261127-1** לפי ISRAEL21c, ישראל סיפקה סיוע גם לכמה מדינות שאין לה עמן יחסים דיפלומטיים, כמו אינדונזיה. הכתבה מנתה ביניהן גם את סרי לנקה, אבל סרי לנקה חידשה את יחסיה הדיפלומטיים עם ישראל כבר ב-2000.
+  - ציטוט: „Israel and Sri Lanka resumed diplomatic ties.“
+  - [JTA, Israel and Sri Lanka resumed diplomatic ties, May 5, 2000](https://www.jta.org/archive/israel-and-sri-lanka-resumed-diplomatic-ties-the) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי ISRAEL21c ב-2020, הוא התגורר במושב בעמק חפר, כפר שסביו ניצולי השואה סייעו לבנות.
+  - ציטוט: „a village his Holocaust survivor grandparents helped build“
+  - [ISRAEL21c, The man with a passion for helping strangers in distress, September 22, 2020](https://archive.israel21c.org/the-man-with-a-passion-for-helping-strangers-in-distress/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** באותה עת זהבי לא קיבל משכורת, וכל המימון הגיע מתורמים פרטיים בישראל ובחו"ל.
+  - ציטוט: „Zahavi does not receive a salary“
+  - [J. The Jewish News of Northern California, 29.4.2005](https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ISRAEL21c: מעל 250,000 הרוגים
+  - ציטוט: „over 250,000 dead“
+  - [ISRAEL21c, Israel's post-tsunami work in Sri Lanka bears fruit, 2008](https://archive.israel21c.org/israels-post-tsunami-work-in-sri-lanka-bears-fruit/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** Geoscience Australia (גוף ממשלתי): יותר מ-227,000 הרוגים
+  - ציטוט: „killed over 227“
+  - [Geoscience Australia, 10 years after the Indian Ocean Tsunami: What have we learned?, 2014](https://ga.gov.au/news/ten-years-on-2004-indian-ocean-tsunami/10-years-after-the-indian-ocean-tsunami-what-have-we-learned) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** לפי J., במחנה שבו פעל צוות מגן דוד אדום תקפו כלבים משוטטים ילדים חסרי בית, ורבים מהם ננשכו.
+  - ציטוט: „Dogs roaming free have attacked the homeless children, and many have been bitten.“
+  - [J. The Jewish News of Northern California, Israeli aid teams set up camps in Sri Lanka, January 21, 2005](https://jweekly.com/2005/01/21/israeli-aid-teams-set-up-camps-in-sri-lanka/) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src2** JTA, ארכיון · press · https://www.jta.org/archive/an-israeli-aid-group-helped-launch-a-photo
+- **src3** ISRAEL21c, דצמבר 2004 או ינואר 2005 · press · https://archive.israel21c.org/israel-at-forefront-of-tsunami-relief-campaign/
+- **src4** J. The Jewish News of Northern California · press · https://jweekly.com/?p=47847
+- **src5** J. The Jewish News of Northern California, 29.4.2005 · press · https://jweekly.com/2005/04/29/israeli-finds-relief-in-helping-disaster-victims/
+- **src6** Sunday Times (סרי לנקה), 23.1.2005 · press · https://sundaytimes.lk/050123/ft/14.html
+- **src7** ISRAEL21c, "Israel's post-tsunami work in Sri Lanka bears fruit" · press · https://archive.israel21c.org/?p=3729
+- **src8** Arutz Sheva (Israel National News) · press · https://www.israelnationalnews.com/news/84468
+- **src9** ISRAEL21c, "The man with a passion for helping strangers in distress" · press · https://archive.israel21c.org/?p=107887
+- **src10** ISRAEL21c, "Israel sends doctors, supplies to aid tsunami victims" · press · https://archive.israel21c.org/?p=3568
+- **src11** ISRAEL21c: Explore the progress of 6 Humanitarian Aid Organizations in Israel · press · https://archive.israel21c.org/?p=112674
+- **src9001** JTA, Israel and Sri Lanka resumed diplomatic ties, May 5, 2000 · press · https://www.jta.org/archive/israel-and-sri-lanka-resumed-diplomatic-ties-the
+- **src9002** ISRAEL21c, The man with a passion for helping strangers in distress, September 22, 2020 · press · https://archive.israel21c.org/the-man-with-a-passion-for-helping-strangers-in-distress/
+- **src9003** ISRAEL21c, Israel's post-tsunami work in Sri Lanka bears fruit, 2008 · press · https://archive.israel21c.org/israels-post-tsunami-work-in-sri-lanka-bears-fruit/
+- **src9004** Geoscience Australia, 10 years after the Indian Ocean Tsunami: What have we learned?, 2014 · official · https://ga.gov.au/news/ten-years-on-2004-indian-ocean-tsunami/10-years-after-the-indian-ocean-tsunami-what-have-we-learned
+- **src9005** J. The Jewish News of Northern California, Israeli aid teams set up camps in Sri Lanka, January 21, 2005 · press · https://jweekly.com/2005/01/21/israeli-aid-teams-set-up-camps-in-sri-lanka/
+
+## תמונות (32)
+
+- **m4** מפת עולם שבה צבועות המדינות שנפגעו מרעידת האדמה והצונאמי של 2004
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Tsunami_casualties_and_damage.png · Wikimedia Commons · קרדיט: Coinmanj · רישיון: CC BY-SA 3.0
+- **m6** גזעי עצים שהושלכו על חוף באיי אנדמן, לפי הארכיון אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Andaman3.jpg · Wikimedia Commons · קרדיט: Vedil · רישיון: CC BY-SA 4.0
+- **m7** תצלום מכ"ם של לוויין Envisat מאיי אנדמן ההודיים, 28 בדצמבר 2004, יומיים אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Detail_of_India%27s_remote_Andaman_islands_showing_the_effects_of_the_tsunami_ESA205399.tiff · Wikimedia Commons · קרדיט: European Space Agency · רישיון: CC BY-SA 3.0 igo
+- **m9** אירוע זיכרון באצ'ה שבאינדונזיה, עשר שנים אחרי הצונאמי של 2004
+  - מקור: https://commons.wikimedia.org/wiki/File:Kristen_Bauer_hosts_a_reception_to_reflect_on_life_in_Aceh_after_the_2004_Indian_Ocean_earthquake_and_tsunami_disaster%3B_December_2014_%2815%29.jpg · Wikimedia Commons · קרדיט: USAID Indonesia · רישיון: Public domain
+- **m11** אנשים בעיר מאלה שבמלדיביים ברחוב מוצף מיד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Mal%C3%A9_after_tsunami.jpg · Wikimedia Commons · קרדיט: Oblivious at English Wikipedia · רישיון: CC BY-SA 3.0
+- **m12** מטוסים בשדה התעופה הבינלאומי של מאלה שבמלדיביים אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Mal%C3%A9_International_Airport_after_the_tsunami_hit_the_Maldives.jpg · Wikimedia Commons · קרדיט: ╚ DD╔ from Male, Maldives · רישיון: CC BY-SA 2.0
+- **m14** קו חוף במלדיביים מלא פסולת לפני הניקוי, 2005
+  - מקור: https://commons.wikimedia.org/wiki/File:Shoreline_following_2004_tsunami%2C_before_clean-up._Maldives_2005._Photo-_AusAID_%2810720911455%29.jpg · Wikimedia Commons · קרדיט: Department of Foreign Affairs and Trade · רישיון: CC BY 2.0
+- **m16** חיילים סרי לנקים ליד טנדר שנסחף בין הריסות עצים ובתים אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_1_%2816396974791%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m17** הריסות בתים לצד כביש בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_10_%2816398716455%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m18** בית הרוס בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_2_%2816397795282%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m19** סירה שנזרקה אל שפת הכביש בחוף סרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_3_%2816398725285%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m20** חיילים בין הריסות בית בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_4_%2815778682613%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m21** אוטובוס שנסחף אל קרחת יער מוריקה בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_5_%2816397790962%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m22** קהל מתאסף ליד גשר שקרס בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_6_%2816211313880%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m23** תושבים מתקבצים ליד פסי רכבת וגשר שנהרסו בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_7_%2816398719715%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m24** ערימות פסולת משני צדי כביש בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_8_%2815778677503%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m25** אנשים על חומת אדמה וגשר שנהרס ליד בנייני מגורים בסרי לנקה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:2004_Sri_Lanka_Tsunami_9_%2816398717875%29.jpg · Wikimedia Commons · קרדיט: MediaJet · רישיון: CC BY-SA 4.0
+- **m26** מתנדב תאילנדי עם מסכה ורדיו בין הריסות אחרי הצונאמי, תאילנד 2005
+  - מקור: https://commons.wikimedia.org/wiki/File:Aftermath_of_tsunami._Thailand_2005._Photo-_AusAID_%2810665673204%29.jpg · Wikimedia Commons · קרדיט: AusAID · רישיון: CC BY 2.0
+- **m27** הגל פוגע בחוף באו נאנג שבתאילנד, ואנשים נמלטים ממנו
+  - מקור: https://commons.wikimedia.org/wiki/File:2004-tsunami_balanced.jpg · Wikimedia Commons · קרדיט: 2004-tsunami.jpg: David Rydevik (email: david.rydevik at gmail dot com), Stockholm, Sweden. derivative work: Wilfredor ( · רישיון: Public domain
+- **m28** צוות הצלה דרום קוריאני בין הריסות בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%991.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m29** אנשי הצלה בין הריסות בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9910.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m30** צוות הצלה קוריאני מתייעץ ליד מבנה שקרס בתאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9911.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m31** אנשי הצלה ועובד מקומי מול מלון שניזוק בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9912.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m33** אנשי הצלה וחפירה בין הריסות בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9914.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m34** צוותי הצלה תאילנדיים וקוריאנים מפנים נפגע מהריסות בתאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9915.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m35** צוותי הצלה במדי הגנה לבנים מחפשים בין הריסות בניין בתאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9916.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m39** אנשי הצלה קוריאנים מפנים נפגע בין ההריסות בתאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%992.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m40** אנשי הצלה בעבודה על ההריסות בתאילנד, מבט מלמעלה
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9920.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m41** צוותים מחפשים בין הריסות מבנים בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9921.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m43** אנשי הצלה קוריאנים ובני המקום נערכים לפעולה בין ההריסות בתאילנד
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%9923.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m46** רחוב חנויות הרוס ומלא פסולת בתאילנד אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%994.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+- **m47** צוות הצלה קוריאני עולה על מסוק משטרה תאילנדי
+  - מקור: https://commons.wikimedia.org/wiki/File:041231%EC%A4%91%EC%95%99119%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80_%EC%84%9C%EB%82%A8%EC%95%84%EC%8B%9C%EC%95%84_%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC_%EC%B6%9C%EB%8F%995.jpg · Wikimedia Commons · קרדיט: 최광모 · רישיון: CC BY-SA 4.0
+
+## סרטונים (3)
+
+- **m1** סרט של ישראייד על עצמו, העוסק בפעילות הסיוע של הארגון בסרי לנקה אחרי הצונאמי של 2004. · https://www.youtube.com/watch?v=5TQINV_ZAv4 · IsraAID
+- **m2** סרטון של ארגון בני ברית העוסק בתגובה המשותפת שלו ושל ישראייד לצונאמי של 2004 במזרח אסיה. · https://www.youtube.com/watch?v=E7cK5e0wNa0 · B’nai B’rith International
+- **m3** ראיון עם שחר זהבי מישראייד על עבודתו ההומניטרית, ובהם סיוע בסרי לנקה לאחר הצונאמי של 2004. · https://www.youtube.com/watch?v=q8SvsRXVmSc · THE AVRUM ROSENSWEIG SHOW: JEWS, ISRAEL & HUMANITY
+
+## מחלוקות (8)
+
+- כמה אנשים היו במשלחת?
+  - ISRAEL21c: 14 אנשי צוות רפואי ולוגיסטי ‹c1›
+  - 14 אנשי רפואה ולוגיסטיקה ‹c80›
+  - Sunday Times של סרי לנקה: משלחת של 15 איש ‹c39›
+- איפה פעל הצוות?
+  - ISRAEL21c: בעיר מטרה שבדרום סרי לנקה ‹c2›
+  - Sunday Times של סרי לנקה: בבלפיטיה ‹c41›
+- כמה נהרגו בסרי לנקה?
+  - J.: יותר מ-30,000 איש ‹c33›
+  - Arutz Sheva: כמעט 31,000 איש ‹c61›
+- כמה נהרגו בצונאמי בסך הכול?
+  - ISRAEL21c: מעל 250,000 ‹c63›
+  - Arutz Sheva: כ-270,000 ‹c61›
+  - JTA: יותר מ-200,000 ‹c64›
+- כמה ארוחות ביום?
+  - גל לוסקי מישראייד: הארגון יתמקד בהאכלת 5,000 איש ביום ‹c31›
+  - Sunday Times של סרי לנקה: עד 3,200 ארוחות ביום ‹c43›
+- מי הקים את ישראייד?
+  - שחר זהבי ומולי דור ‹c81›
+  - ISRAEL21c: שחר זהבי ‹c73›
+- כמה ציוד שלח ארגון לתת?
+  - ISRAEL21c, כתבה אחת: משלוח של 70 טון ‹c11›
+  - ISRAEL21c, כתבה אחרת: מטוס גדול עם 18 טון ‹c24›
+- כמה נהרגו בצונאמי בסך הכול?
+  - ISRAEL21c: מעל 250,000 הרוגים ‹c-aud-20261127-4›
+  - Geoscience Australia (גוף ממשלתי): יותר מ-227,000 הרוגים ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לא ידוע אם שלושת המטבחים הגדולים שתוכננו אכן הוקמו כולם
+- לא ידוע מתי בדיוק עזב הצוות של ישראייד את סרי לנקה
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/AboutIsrael/Pages/Israel-humanitarian-aid.aspx
+- מחלוקת שנרשמה במחקר: גודל הצוות: חלק מהמקורות מדברים על 14 אנשי צוות, ואחרים על 16 מתנדבים
+- מחלוקת שנרשמה במחקר: מגן דוד אדום שלח משלחת נפרדת של כ-9 אנשי צוות לבלפיטיה, ואין ודאות שמדובר באותו מבצע
+- מחלוקת שנרשמה במחקר: מקורות שונים מתארים את הגוף כאיסראייד או כפורום הישראלי לסיוע הומניטרי בינלאומי (IFA), שפעל תחת מטריית איסראייד
+- מחלוקת שנרשמה במחקר: התאריך המדויק להקמת איסראייד מתואר בעיקר כ-2001, והרישום כעמותה ב-2007
+- מחלוקת שנרשמה במחקר: המקורות הישראליים מציגים את הפעולה כמשימה הראשונה של איסראייד, אך זה נתמך בעיקר במקור אחד

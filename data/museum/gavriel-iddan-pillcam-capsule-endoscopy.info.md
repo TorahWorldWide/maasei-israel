@@ -1,0 +1,370 @@
+# דף מידע: גבריאל אידן, מהנדס ישראלי מרפאל, המציא מצלמה בגודל גלולה שמצלמת את המעי הדק
+
+`gavriel-iddan-pillcam-capsule-endoscopy` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (85)
+
+- **c29** ב-1981 יצא גבריאל אידן לשבתון מתפקידו כמהנדס בכיר במדור התכן האלקטרו-אופטי של רפאל, זרוע המו"פ של משרד הביטחון הישראלי.
+  - ציטוט: „In 1981, Gavriel Iddan took a sabbatical from his regular position as a senior engineer at the electro optical design section of Rafael, the research and development (R&D) branch of the Israeli Ministry of Defense.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c30** שכנו של אידן בבוסטון, איתן סקפה, היה גסטרואנטרולוג ישראלי ששהה גם הוא שם בשבתון.
+  - ציטוט: „His neighbor, Eitan Scapa, an Israeli gastroenterologist spent his sabbatical in a medical institution in Boston as well.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c31** סקפה הסביר לאידן שטכנולוגיית סיבים אופטיים משאירה את המעי הדק מחוץ להישג ידם של הבדיקות הרפואיות.
+  - ציטוט: „Scapa explained to Iddan that the technology of fiber optics left the small bowel out of reach for medical inspection.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c1** המצאן הישראלי גבריאל אידן פיתח מצלמה בגודל גלולה לאנדוסקופיה אלחוטית, ולפי המכון האירופי לפטנטים היא פתחה אפשרויות חדשות באבחון מערכת העיכול.
+  - ציטוט: „Israeli inventor Gavriel Iddan's development of a pill-sized camera for wireless capsule endoscopy opened up a world of new possibilities in the field of gastrointestinal diagnostics.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 5 · confirmed
+- **c8** המטופל בולע את הקפסולה, והיא עוברת, כמתוכנן, בבטחה במערכת העיכול.
+  - ציטוט: „The patient in need of diagnostics swallows the capsule, which then, as designed, safely travels through the“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 11 · confirmed
+- **c9** הקפסולה שולחת אותות לחיישנים שעל גוף המטופל.
+  - ציטוט: „The PillCam SB capsule contains a transmitter that sends signals to sensors worn by the patient.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 12 · confirmed
+- **c6** ב-1998 הקים אידן במשותף את Given Imaging כדי לשווק את אב הטיפוס החדש שלו.
+  - ציטוט: „In 1998, Mr. Iddan co-founded Given Imaging to market his new prototype.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 10 · confirmed
+- **c40** לפי סקירה ב-PMC, מירון הקים את Given Imaging ב-1998.
+  - ציטוט: „Then Meron founded Given Imaging in 1998. He defined the company“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c16** אידן שימש מנהל הטכנולוגיה הראשי של חברת Given Imaging ביוקנעם, ישראל.
+  - ציטוט: „As the chief technology officer of the five-year-old medical-device company Given Imaging in Yokneam, Israel“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 3 · confirmed
+- **c13** אנדוסקופיה אלחוטית בקפסולה הפכה לסטנדרט העולמי לאבחון המעי הדק, לפי המכון האירופי לפטנטים.
+  - ציטוט: „establishing wireless capsule endoscopy as the global standard for small bowel diagnostics“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 13 · confirmed
+- **c66** גבריאל אידן נולד בחיפה ב-1941, מהנדס אלקטרו-אופטי ובוגר הטכניון.
+  - ציטוט: „Gavriel Iddan, born in Haifa in 1941, was an electro-optical engineer (whatever that is) and a graduate of the Technion in Haifa.“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 8 · confirmed
+- **c62** ב-2001 אושרה גלולת הפילקאם לשימוש בישראל, בארצות הברית ובהמשך גם באירופה.
+  - ציטוט: „בשנת 2001, גלולת הפילקאם (PillCam) אושרה לשימוש בישראל, בארצות הברית ובהמשך גם באירופה.“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 83 · confirmed
+- **c12** לפי המכון האירופי לפטנטים, קפסולת PillCam SB שימשה כמעט 1.5 מיליון פעמים ביותר מ-5,000 מוסדות רפואיים ביותר מ-75 מדינות.
+  - ציטוט: „the PillCam SB video capsule has been used close to 1.5 million times by more than 5,000 medical facilities in more than 75 countries“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 13 · confirmed
+- **c32** ב-1993 אידן העלה את הרעיון לפצל את המערכת לשלושה חלקים.
+  - ציטוט: „In 1993, Iddan came up with the brilliant idea to split the system into three parts.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c2** גסטרוסקופים וקולונוסקופים אפשרו לבדוק את 1.2 המטרים העליונים ואת 1.8 המטרים התחתונים של מערכת העיכול, אבל 6 המטרים האמצעיים, המעי הדק, נשארו קשים יותר להגעה.
+  - ציטוט: „Gastroscopes and colonoscopes enabled medical practitioners to explore the highest 1.2 m and the lowest 1.8 m of the human digestive tract, but the middle 6 m, constituting the small intestine, remained more difficult to approach.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 8 · confirmed
+- **c3** לעיתים נאלצו רופאים להשתמש בניתוח גישוש לאבחון המעי הדק, גישה מסוכנת ולא נוחה מאוד למטופלים.
+  - ציטוט: „At times doctors were forced to use exploratory surgery for small bowel diagnostics, an approach both risky and substantially uncomfortable for patients.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 9 · confirmed
+- **c17** לפי מנכ"ל Given, גבריאל מירון, אידן הבין שאפשר ליצור 'טיל' בליעה שישדר תמונות.
+  - ציטוט: „Dr. Iddan realized he could make an ingestible“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 4 · confirmed
+- **c49** המהנדס הישראלי גבריאל אידן, באופן עצמאי, העלה רעיון לפצל את המערכת לשלושה חלקים.
+  - ציטוט: „Independently in Israel, optical engineer Gavriel Iddan had the idea of splitting the system into three parts“
+  - [Science Museum Group, First wireless capsule endoscope to be swallowed by a person](https://collection.sciencemuseumgroup.org.uk/objects/co8819639) · שורה 11 · confirmed
+- **c5** באמצע שנות ה-90 השיק המצאן הישראלי גבריאל אידן שינוי בגסטרואנטרולוגיה כשפיתח את הרעיון של אנדוסקופיה אלחוטית בקפסולה.
+  - ציטוט: „In the mid 1990s, Israeli inventor Gavriel Iddan launched a transformation in the field of gastroenterology by pioneering the idea of wireless capsule endoscopy.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 10 · confirmed
+- **c60** עידן סיפר שהתחיל את הניסויים יחד עם חברים מרפאל ובדק את הקונספט על עוף קפוא שקנה בסופר.
+  - ציטוט: „התחלתי את הניסויים שלי יחד עם חברים מרפאל. מצאתי את עצמי בודק את הקונספט של הפיתוח על עוף קפוא שקניתי בסופר“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 81 · confirmed
+- **c35** רכיבי CCD צורכים הרבה אנרגיה, וסוללות מיניאטוריות איפשרו לכל היותר 10 דקות שידור.
+  - ציטוט: „However, the CCD elements consume a lot of energy and miniature batteries would permit at best 10 min transmission time.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c33** אידן נתקל במאמר של אריק פוסום בכתב עת להנדסה אופטית.
+  - ציטוט: „While reading a journal on optical engineering (1), Iddan came across an article by Eric Fossum.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c34** שבבי CMOS צורכים רק אחוז אחד מהאנרגיה שצורכים רכיבי CCD.
+  - ציטוט: „This would happen for multiple reasons not the least that they consume just one percent the amount of energy of CCDs.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c36** ב-1994 פגש אידן את גבריאל מירון, שגייס את הכספים ואת הפיזיקאים והמהנדסים המוכשרים.
+  - ציטוט: „In 1994, Gavriel Iddan met Gavriel Meron who precisely did that, namely raised the necessary funds and recruited the talented physicists and engineers“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c37** דב אבני, שעבד שנים רבות ברפאל, הוטל עליו ליצור מחדש מצלם, מקור אור ולמזער את כל הרכיבים.
+  - ציטוט: „Avni was charged to create de novo an imager, a light source and miniaturize all the components.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c38** מומחה מוביל בתאגיד סרנוף חזה שיהיה בלתי אפשרי ליצור תמונות חדות בטכנולוגיית CMOS.
+  - ציטוט: „The leading research expert of the Sarnoff Corporation predicted that it would be impossible to generate sharp images with CMOS technology“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c39** אבני ידע שמהנדסים בטאואר סמיקונדקטור במגדל העמק פתרו את הבעיה.
+  - ציטוט: „Avni though, knew that engineers at Tower Semiconductor (Migdal Haemek, Israel) had solved this problem.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c58** מצלמת הקפסולה פותחה בידי Photobit, חברה קליפורנית.
+  - ציטוט: „was developed by Photobit, a California company that produces image sensors first pioneered by“
+  - [Discover, כרך 21 גיליון 7, יולי 2000](https://ericfossum.com/Articles/Cumulative%20Articles%20about%20EF/Pill%20Camera%20in%20DISCOVER%20Vol.htm) · שורה 8 · confirmed
+- **c48** ב-1997 שתי קבוצות חוקרים, בישראל ובלונדון, איחדו כוחות להשלמת פיתוח הקפסולה.
+  - ציטוט: „In 1997, two groups of researchers working separately on a solution to these issues in Israel and London joined forces“
+  - [Science Museum Group, First wireless capsule endoscope to be swallowed by a person](https://collection.sciencemuseumgroup.org.uk/objects/co8819639) · שורה 8 · confirmed
+- **c41** מירון פגש את פול סוויין ב-1997 בבירמינגהם והשניים החליטו לאחד כוחות.
+  - ציטוט: „Meron met Swain in 1997 at the United European Gastroenterology Week (UEGW) in Birmingham. They decided to join forces.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 12 · confirmed
+- **c57** פול סוויין מבית החולים רויאל לונדון היה אחד מפותחי הכדור ומתנדב בניסויים בבני אדם.
+  - ציטוט: „says Dr. Paul Swain of the Royal London Hospital, one of the developers of the pill and also a volunteer in the human trials.“
+  - [Discover, כרך 21 גיליון 7, יולי 2000](https://ericfossum.com/Articles/Cumulative%20Articles%20about%20EF/Pill%20Camera%20in%20DISCOVER%20Vol.htm) · שורה 5 · confirmed
+- **c43** פול סוויין היה האדם הראשון בעולם שבלע קפסולת אנדוסקופיה.
+  - ציטוט: „Paul Swain received the honor to be the first human on planet earth to swallow a capsule endoscope.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 12 · confirmed
+- **c44** סקפה הכניס אנדוסקופ ללא הרדמה לסוויין והזיז בעזרת לולאה את הקפסולה אל התריסריון.
+  - ציטוט: „Scapa passed an endoscope without sedation into Swain and with a snare moved the capsule into the duodenum.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 12 · confirmed
+- **c54** עשרה מתנדבים בריאים בלעו את הקפסולות בניסוי הראשוני.
+  - ציטוט: „Ten healthy volunteers swallowed the high-tech capsules, which are slightly larger than an antibiotic capsule“
+  - [Seattle Times, 'A transmitter pill to swallow', 25.5.2000](https://archive.seattletimes.com/archive/20000525/4022958/a-transmitter-pill-to-swallow-camera-records-digestive-tract) · שורה 13 · confirmed
+- **c85** המאמר פורסם ב-Nature ב-25 במאי 2000 על ידי אידן, מירון, גלוחובסקי וסוויין.
+  - ציטוט: „by Gavriel Iddan, Gavriel Meron, Arkady Glukhovsky and Paul Swain. Nature, 25 May 2000, p 417.“
+  - [Discover, כרך 21 גיליון 7, יולי 2000](https://ericfossum.com/Articles/Cumulative%20Articles%20about%20EF/Pill%20Camera%20in%20DISCOVER%20Vol.htm) · שורה 15 · confirmed
+- **c50** לאחר הפרסום ב-2000 הקפסולה זכתה לסיקור תקשורתי רחב שהשווה אותה לצוללת המיניאטורית בסרט 'המסע המופלא'.
+  - ציטוט: „attracted widespread media coverage which enthusiastically compared it to the miniaturised submarine“
+  - [Science Museum Group, First wireless capsule endoscope to be swallowed by a person](https://collection.sciencemuseumgroup.org.uk/objects/co8819639) · שורה 12 · confirmed
+- **c7** קפסולת PillCam SB במידות 11 על 26 מ"מ ובמשקל 3.7 גרם כוללת שבב מצלמת וידאו, שש נוריות LED, שתי סוללות סילבר-אוקסיד ומשדר רדיו.
+  - ציטוט: „Measuring 11 mm by 26 mm and weighing 3.7 grams, the PillCam SB capsule contains an imaging chip video camera, six LEDs, two silver-oxide batteries, and a radio transmitter.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 11 · confirmed
+- **c10** לפי המכון האירופי לפטנטים, הנתונים מועברים בקצב של שתי תמונות לשנייה, כ-50,000 תמונות בסך הכול.
+  - ציטוט: „which is transmitted at the rate of two images per second-- approximately 50,000 images in total.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 12 · confirmed
+- **c79** לפי Discover, הקפסולה משדרת עד 6 שעות וידאו ואז יוצאת מהגוף בדרך העיכול הרגילה.
+  - ציטוט: „the capsule transmits up to 6 hours of video, after which it exits the body in the usual digestive fashion“
+  - [Discover, כרך 21 גיליון 7, יולי 2000](https://ericfossum.com/Articles/Cumulative%20Articles%20about%20EF/Pill%20Camera%20in%20DISCOVER%20Vol.htm) · שורה 6 · confirmed
+- **c11** לפי המכון האירופי לפטנטים, במהלך 8.5 שעות הבדיקה המטופל יכול לנוע כרגיל, והבדיקה אינה דורשת הכנת מעיים או הרדמה.
+  - ציטוט: „During the capsule's 8.5-hour exploration, the patient can move around normally. The procedure requires no bowel preparation or sedation.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 12 · confirmed
+- **c20** לפי Forward, לאחר שמונה שעות הרופא מוריד מהמקלט כמעט 60,000 תמונות למחשב.
+  - ציטוט: „After eight hours, the patient returns to the doctor, who downloads nearly 60,000 images from the receiver to a computer.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 8 · confirmed
+- **c28** כל מצלמה חד-פעמית עולה 450 דולר, ובתי חולים משלמים 17,500 דולר על כל עמדת עבודה ו-5,450 דולר על מקליט.
+  - ציטוט: „Each disposable camera costs $450, and doctors and hospitals spend $17,500 on each workstation needed for the procedure and $5,450 for a recorder.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 21 · confirmed
+- **c18** לפי גסטרואנטרולוגים אמריקאים, הקפסולה חוללה מהפכה באבחון הפרעות במעי הדק, שקשה לראותן בצילומי רנטגן או בשיטות אנדוסקופיות פולשניות יותר.
+  - ציטוט: „has revolutionized the diagnosis of small-intestine disorders, which are difficult to visualize via X-rays or other, more invasive endoscopic methods, American gastroenterologists say“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 5 · confirmed
+- **c19** ד"ר אשר קורנבלוט, גסטרואנטרולוג במנהטן, אמר שהקפסולה מאפשרת לראות את פנים המעי הדק בבהירות רבה ולא רק צללים בצילום רנטגן.
+  - ציטוט: „allows us to see the interior of the small intestine with great clarity, not just shadows on an X-ray“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 6 · confirmed
+- **c22** לפי מירון, ניתוח נתונים של 691 מטופלים ב-32 מחקרים הראה שהקפסולה אפשרה לרופאים לאבחן בעיות במעי הדק בכ-60% מהמטופלים.
+  - ציטוט: „analyses of data from 691 patients in 32 studies revealed that the capsule enabled doctors to diagnose a variety of small intestine problems in about 60% of the patients.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 11 · confirmed
+- **c23** לפי מירון, כל שאר הטכנולוגיות יחד מצאו את מקור הבעיה רק ב-40% מהמטופלים.
+  - ציטוט: „All the other technologies combined could find the source of the problem in only 40% of the patients.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 11 · confirmed
+- **c64** לדברי פרופ' אורי קופילוב משיבא, הגלולה רגישה יותר ממדידת MRI בזיהוי ממצאים דלקתיים בקרוהן.
+  - ציטוט: „הגלולה רגישה יותר בזיהוי ממצאים דלקתיים בהשוואה לבדיקת MRI, ומאפשרת גילוי מחלה בשלב מוקדם יותר מעבר לאבחון.“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 87 · confirmed
+- **c82** לדברי ד"ר לורנס קסלברנר, הגלולה מצילת חיים כי בלעדיה רבים לא היו עושים קולונוסקופיה.
+  - ציטוט: „הגלולה הזו מצילת חיים כי בלעדיה, הרבה מאוד אנשים לא היו עושים בדיקות קולונוסקופיה“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 89 · confirmed
+- **c46** לפי כותב הסקירה, אידן סיפר לו שרופא אמר לו שבזכות הקפסולה הצליח להציל חיי מטופל.
+  - ציטוט: „Because of your capsule, I was able to save a patient’s life! Iddan had realized his dream.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 12 · confirmed
+- **c21** ביולי נתן ה-FDA לחברה אישור למכור את הקפסולה כאבחון קו ראשון בבעיות של המעי הדק.
+  - ציטוט: „In July, the Food and Drug Administration gave the firm permission to sell the camera-pill as a first-line diagnosis in the evaluation of small intestine problems.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 10 · confirmed
+- **c86** לפי Forward, החברה מתכננת לפתח את הקפסולה לאבחון בעיות בקיבה ובושט.
+  - ציטוט: „Given plans to develop the capsule to diagnose problems in the stomach and in the esophagus“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 16 · confirmed
+- **c26** עד יוני כ-600 בתי חולים ומרפאות בארצות הברית הציעו את טכנולוגיית הקפסולה למטופלים.
+  - ציטוט: „As of June, some 600 hospitals and medical offices in the United States offered the capsule technology to patients.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 20 · confirmed
+- **c27** כ-32,000 אמריקאים בלעו את הקפסולה, יחד עם 20,000 נוספים בשאר העולם.
+  - ציטוט: „Some 32,000 Americans have gulped down the camera-pill, along with another 20,000 people in the rest of the world.“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 20 · confirmed
+- **c70** לפי Jewish Link, כיום מבוצעות בעולם יותר משני מיליון בדיקות קפסולה בשנה.
+  - ציטוט: „At this time, over 2 million capsule endoscopies are performed annually worldwide.“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 14 · confirmed
+- **c63** החברה נרכשה על ידי מדטרוניק, שהשאירה את הפיתוח והייצור בישראל.
+  - ציטוט: „נרכשה לאחר מספר שנים על ידי תאגיד מדטרוניק העולמי וזו בצעד חסר תקדים השאירה את הפיתוח והייצור בישראל“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 83 · confirmed
+- **c65** לפי ynet, הפילקאם היא גאווה ישראלית שנבלעת כיום על ידי מיליוני בני אדם בעולם.
+  - ציטוט: „גלולת הפילקאם היא גאווה ישראלית, שנכנסה לרשימת ההמצאות הישראליות של כל הזמנים, נבלעת כיום על ידי מיליוני בני אדם ברחבי העולם“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 94 · confirmed
+- **c24** לפי הרופאים, המכשיר אינו יכול לטפל בבעיות שהוא מוצא.
+  - ציטוט: „But the device cannot treat the problems it finds, doctors point out“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 13 · confirmed
+- **c56** לקפסולה אין כלים כירורגיים כמו באנדוסקופ קונבנציונלי לביופסיות, לטיפול בדימום או להסרת פוליפים.
+  - ציטוט: „Nor is the capsule fitted with surgical tools like a conventional endoscope to take biopsies, treat bleeding lesions or remove polyps.“
+  - [Seattle Times, 'A transmitter pill to swallow', 25.5.2000](https://archive.seattletimes.com/archive/20000525/4022958/a-transmitter-pill-to-swallow-camera-records-digestive-tract) · שורה 21 · confirmed
+- **c55** חוקרים אחרים אמרו שהקפסולה, לפחות בצורתה הנוכחית, מוגבלת מכדי להחליף אנדוסקופים.
+  - ציטוט: „But they said the capsule, at least in its current form, is too limited to replace endoscopes“
+  - [Seattle Times, 'A transmitter pill to swallow', 25.5.2000](https://archive.seattletimes.com/archive/20000525/4022958/a-transmitter-pill-to-swallow-camera-records-digestive-tract) · שורה 5 · confirmed
+- **c51** החיסרון העיקרי של PillCam וממשיכיה הוא היעדר שליטה בתנועה.
+  - ציטוט: „The main drawback of the PillCam and its successors is the lack of control of movement“
+  - [Science Museum Group, First wireless capsule endoscope to be swallowed by a person](https://collection.sciencemuseumgroup.org.uk/objects/co8819639) · שורה 13 · confirmed
+- **c52** העלות הגבוהה יחסית של ההתקנים החד-פעמיים מנעה מהם להתעלות על אנדוסקופיה קונבנציונלית.
+  - ציטוט: „the relatively high cost of the disposable devices have prevented them from overtaking conventional endoscopy“
+  - [Science Museum Group, First wireless capsule endoscope to be swallowed by a person](https://collection.sciencemuseumgroup.org.uk/objects/co8819639) · שורה 13 · confirmed
+- **c25** לפי Forward, בכ-1% מהמטופלים הקפסולה עלולה להיתקע בהיצרות או בחסימה במעי הדק.
+  - ציטוט: „the capsule might get stuck at a stricture or an obstruction in the small intestine“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 14 · confirmed
+- **c69** לפי Jewish Link, אחת לכ-1,000 בדיקות הקפסולה נתקעת וצריך לאחזר אותה.
+  - ציטוט: „Once in about 1,000 procedures the capsule gets stuck and has to be retrieved in some fashion.“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 12 · confirmed
+- **c67** לפי המאמר, שכנו של אידן פיתח מחלה בקיבה ואידן הבין שאין טכנולוגיה לבדיקת המעי הדק.
+  - ציטוט: „His neighbor, Dr. Scappa, developed some type of stomach ailment and Iddan became aware that there was no technology available“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 8 · confirmed
+- **c15** לפי Forward, ד"ר גבריאל אידן הוא מהנדס מכונות שעבד על התקני הדמיה ברפאל, חברת מחקר ופיתוח ישראלית בבעלות ממשלתית.
+  - ציטוט: „Dr. Gavriel J. Iddan is a mechanical engineer who worked on imaging devices for Rafael, an Israeli government-owned research and development company“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 2 · confirmed
+- **c77** לפי סקירה ב-PMC, הפטנט המקורי של אידן ניתן ב-1997 ותיאר שבב CCD שהיה גדול מדי וצרך יותר מדי אנרגיה.
+  - ציטוט: „The original patent of Gavriel Iddan (awarded in 1997) envisioned a CCD chip, which was too bulky and consumed too much energy.“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 11 · confirmed
+- **c78** לפי Jewish Link, הפטנט על הקפסולה ניתן ב-1999 במסגרת Given Imaging.
+  - ציטוט: „Ultimately the device, capsule endoscopy, was created under the aegis of a new biotechnology company, Given Imaging, with a patent in 1999.“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 10 · confirmed
+- **c42** לפי סוויין, אבות טיפוס עובדים הופקו בינואר 1999 על ידי קבוצת המו"פ של Given Imaging בראשות ד"ר ארקדי גלוחובסקי.
+  - ציטוט: „working prototypes were produced in January 1999 by the Given Imaging R&D group headed by Dr. Arkady Glukhovsky“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 12 · confirmed
+- **c61** לפי ynet, פרופ' סקפה ביצע את הניסויים הקליניים הראשונים בבני אדם, והגלולה הראשונה נבלעה במרפאתו הפרטית ברמת השרון.
+  - ציטוט: „פרופ' סקפה ביצע את הניסויים הקליניים הראשונים בבני אדם והגלולה הראשונה נבלעה במרפאה הפרטית שלו ברמת השרון“
+  - [Ynet בריאות](https://www.ynet.co.il/health/article/rJYFe5niu) · שורה 82 · confirmed
+- **c80** לפי Forward, במשך שמונה שעות המצלמה מצלמת שתי תמונות בשנייה.
+  - ציטוט: „For eight hours, the camera takes internal pictures at a rate of two frames per second“
+  - [Forward, 'An Ingestible Missile Helps Target Disease'](https://forward.com/news/7098/an-ingestible-missile-helps-target-disease) · שורה 8 · confirmed
+- **c87** גבריאל אידן, מהנדס ישראלי שעבד ברפאל, הוא הממציא של האנדוסקופיה האלחוטית בקפסולה.
+  - ציטוט: „Israeli inventor Gavriel Iddan's development of a pill-sized camera for wireless capsule endoscopy“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 5 · confirmed
+- **c88** גבריאל אידן, מהנדס ישראלי שעבד ברפאל, הוא הממציא של האנדוסקופיה האלחוטית בקפסולה.
+  - ציטוט: „Iddan took a sabbatical from his regular position as a senior engineer at the electro optical design section of Rafael“
+  - [PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796) · שורה 10 · confirmed
+- **c90** הכרה: מועמד לפרס הממציא האירופי, 2011
+  - ציטוט: „US, Israeli and Indian scientists behind turbines for power generation in shallow or sluggish water, miniscule camera technology for endoscopy and an ultraviolet technique for water disinfectant are also nominated under a non-European section.“
+  - [Phys.org (AFP): Europe unveils life-enhancing 2011 inventors award shortlist](https://phys.org/news/2011-03-europe-unveils-life-enhancing-inventors-award.amp) · שורה 13 · confirmed
+- **c91** אידן ראה שאפשר למזער טכנולוגיית טילים למוצר רפואי.
+  - ציטוט: „Iddan had worked on the seeker, or the “eye” of the missile, which captures the targets and guides it“
+  - [ISRAEL21c: Camera-in-a-pill gives a closer look](https://archive.israel21c.org/camera-in-a-pill-gives-a-closer-look/) · שורה 4 · confirmed
+- **c92** ב-PillCam SB אין צורך בהרדמה.
+  - ציטוט: „The procedure requires no bowel preparation or sedation.“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · שורה 12 · confirmed
+- **c94** ב-8 בדצמבר 2013 הודיעה קוביידיין על הסכם לרכוש את Given Imaging ב-30 דולר למניה במזומן.
+  - ציטוט: „Covidien will acquire all of the outstanding shares of Given Imaging for $30.00 per share in cash.“
+  - [Covidien and Given Imaging (SEC Form 6-K, exhibit 99.4): press release, December 8, 2013](https://www.sec.gov/Archives/edgar/data/0001126140/000117891313003546/exhibit_99-4.htm) · שורה 12 · confirmed
+- **c95** מהנדס אלקטרו-אופטי
+  - ציטוט: „Gavriel Iddan, born in Haifa in 1941, was an electro-optical engineer (whatever that is)“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 8 · confirmed
+- **c96** אידן יצר אב טיפוס ב-1998, אחרי כמעט עשרים שנות עבודה על הרעיון
+  - ציטוט: „By 1998, he had developed a prototype for an ingestible wireless capsule“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 10 · confirmed
+- **c97** אידן יצר אב טיפוס ב-1998, אחרי כמעט עשרים שנות עבודה על הרעיון
+  - ציטוט: „This began his 20-year quest to solve the problem.“
+  - [Jewish Link, Health Link](https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy) · שורה 8 · confirmed
+- **c98** אין צורך בהרדמה, אבל צריך הכנת מעיים
+  - ציטוט: „without sedation or gas insufflation“
+  - [PubMed Central: colon capsule endoscopy article (PMC5438790)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438790) · שורה 14 · confirmed
+- **c99** אין צורך בהרדמה, אבל צריך הכנת מעיים
+  - ציטוט: „laxative bowel preparation is crucial“
+  - [PubMed Central: colon capsule endoscopy article (PMC5438790)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438790) · שורה 141 · confirmed
+- **c-aud-20261127-1** קוביידיין השלימה את הרכישה בפברואר 2014, והחברה עברה לידי מדטרוניק כשזו רכשה את קוביידיין ב-2015. לפי כתבה ב-ynet שפורסמה בשיתוף מדטרוניק, מדטרוניק השאירה את הפיתוח והייצור בישראל.
+  - ציטוט: „Covidien plc (NYSE: COV) today announced that it has closed its acquisition of Given Imaging Ltd.“
+  - [Medtronic newsroom, Covidien Completes Acquisition of Given Imaging, 27 Feb 2014](https://news.medtronic.com/2014-02-27-Covidien-Completes-Acquisition-of-Given-Imaging) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** מדטרוניק (2021): יותר מארבעה מיליון מטופלים בעולם
+  - ציטוט: „has impacted more than 4 million patients worldwide“
+  - [Medtronic newsroom, PillCam SB3 HOME 510(k) clearance, 15 Nov 2021](https://news.medtronic.com/2021-11-15-Medtronic-announces-510-k-clearance-for-PillCam-TM-Small-Bowel-3-HOME-endoscopy-procedure) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** דף המוצר של מדטרוניק: יותר מ-3.5 מיליון בדיקות בעולם
+  - ציטוט: „More than 3,5 million procedures performed globally using PillCam“
+  - [Medtronic, Capsule endoscopy product page (South Africa)](https://www.medtronic.com/covidien/en-za/products/capsule-endoscopy.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** המכון האירופי לפטנטים (2011): כמעט 1.5 מיליון שימושים
+  - ציטוט: „used close to 1.5 million times by more than 5,000 medical facilities“
+  - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src2** PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796
+- **src3** European Patent Office, European Inventor Award 2011, Gavriel Iddan · official · https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan
+- **src4** Forward, 'An Ingestible Missile Helps Target Disease' · press · https://forward.com/news/7098/an-ingestible-missile-helps-target-disease
+- **src5** Jewish Link, Health Link · press · https://jewishlink.news/monthly-sections/health-link-new/52788-cancer-in-israel-capsule-endoscopy
+- **src6** Ynet בריאות · press · https://www.ynet.co.il/health/article/rJYFe5niu
+- **src8** Science Museum Group, First wireless capsule endoscope to be swallowed by a person · reference · https://collection.sciencemuseumgroup.org.uk/objects/co8819639
+- **src9** Discover, כרך 21 גיליון 7, יולי 2000 · press · https://ericfossum.com/Articles/Cumulative%20Articles%20about%20EF/Pill%20Camera%20in%20DISCOVER%20Vol.htm
+- **src10** Seattle Times, 'A transmitter pill to swallow', 25.5.2000 · press · https://archive.seattletimes.com/archive/20000525/4022958/a-transmitter-pill-to-swallow-camera-records-digestive-tract
+- **src11** Phys.org (AFP): Europe unveils life-enhancing 2011 inventors award shortlist · press · https://phys.org/news/2011-03-europe-unveils-life-enhancing-inventors-award.amp
+- **src12** ISRAEL21c: Camera-in-a-pill gives a closer look · press · https://archive.israel21c.org/camera-in-a-pill-gives-a-closer-look/
+- **src13** Covidien and Given Imaging (SEC Form 6-K, exhibit 99.4): press release, December 8, 2013 · official · https://www.sec.gov/Archives/edgar/data/0001126140/000117891313003546/exhibit_99-4.htm
+- **src14** PubMed Central: colon capsule endoscopy article (PMC5438790) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC5438790
+- **src9001** Medtronic newsroom, Covidien Completes Acquisition of Given Imaging, 27 Feb 2014 · organisation · https://news.medtronic.com/2014-02-27-Covidien-Completes-Acquisition-of-Given-Imaging
+- **src9002** Medtronic newsroom, PillCam SB3 HOME 510(k) clearance, 15 Nov 2021 · organisation · https://news.medtronic.com/2021-11-15-Medtronic-announces-510-k-clearance-for-PillCam-TM-Small-Bowel-3-HOME-endoscopy-procedure
+- **src9003** Medtronic, Capsule endoscopy product page (South Africa) · organisation · https://www.medtronic.com/covidien/en-za/products/capsule-endoscopy.html
+
+## תמונות (13)
+
+- **m1** מטופלת במיטת בית חולים עם רצועה ומקליט נייד על החזה, ורופא רוכן אליה, בבדיקת אנדוסקופיה בקפסולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m2** רופא בודק מטופלת שוכבת עם רצועת חיישנים על החזה, ואנשי צוות עומדים לידם, בבדיקת אנדוסקופיה בקפסולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy1.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m3** רופא מתקין או בודק את הרצועה והמקליט על גוף מטופלת בזמן בדיקת אנדוסקופיה בקפסולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy2.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m4** צילום רנטגן של הבטן שבו הקפסולה נראית בתוך המעי הגס, וסביבה כבלי האנטנה של מקלט הנתונים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_im_Colon_ascendens_mit_Sensor-Belt_84W_-_CR_ap_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 4.0
+- **m5** צילום רנטגן של האגן שבו נראית קפסולת אנדוסקופיה כגוש מתכתי קטן בתוך המעיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_im_Roentgenbild_83W_-_CR_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 4.0
+- **m6** צילום רנטגן של הבטן שבו הקפסולה מסומנת בעיגול אדום ליד עמוד השדרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_im_Roentgenbild_80M_-_CR_ap_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 4.0
+- **m7** קפסולת אנדוסקופיה משומשת, שנסרקה ליד סרגל. בקצה השקוף שלה נראים רכיבים אלקטרוניים ירוקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:CapsuleEndoscope.jpg · Wikimedia Commons · קרדיט: No machine-readable author provided. Euchiasmus assumed (based on copyright claims). · רישיון: Public domain
+- **m8** מטופלת שוכבת במיטת בית חולים עם מקליט נייד על החזה ועירוי ביד, במהלך בדיקת אנדוסקופיה בקפסולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy4.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m9** מטופלת יושבת במיטה ובידה כוסית, ואנשי צוות מקיפים אותה, בזמן בליעת הקפסולה לבדיקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy3.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m10** מקליט נייד שנתלה על גוף המטופלת ומציג תמונה חיה מהקפסולה, ולצדו חיישנים וכבלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Capsule_Endoscopy5.jpg · Wikimedia Commons · קרדיט: Janak Bhatta · רישיון: CC BY-SA 4.0
+- **m17** צילום רנטגן של הבטן התחתונה שבו נראית קפסולת מצלמה עמוק בצד שמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_im_Roentgenbild_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 3.0
+- **m19** צילום רנטגן של הבטן שבו נראית קפסולת בהקרנה על המעי הגס העולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_im_Roentgenbild_18W_-_CR_ap_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 4.0
+- **m23** צילום רנטגן של הבטן ועמוד השדרה, ובו קפסולה במעי הגס היורד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kapselendoskopie_in_der_Abdomenuebersicht_-_Kolon_descendens_80W_-_CR_ap_-_001.jpg · Wikimedia Commons · קרדיט: Hellerhoff · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m11** סרטון של המכון האירופי לפטנטים על גבריאל אידן ועל מצלמת הגלולה לאנדוסקופיה אלחוטית, בהקשר פרס הממציא האירופי. · https://www.youtube.com/watch?v=tSfPpO427fk · European Patent Office
+- **m12** סרטון של הנציבות האירופית עם דיוקן של גבריאל אידן והמצאתו, מצלמה בגודל גלולה לאנדוסקופיה אלחוטית. · https://www.youtube.com/watch?v=vYNRrj3SrNo · European Commission
+- **m13** דיווח של ערוץ Smithsonian על ה-PillCam, מצלמה זעירה הנבלעת ומצלמת שתי תמונות בשנייה כדי ליצור מפת תמונות של פנים הגוף. · https://www.youtube.com/watch?v=Lp7Ic47DRJQ · Smithsonian Channel
+- **m14** סרט של חברת Given Imaging על עצמה: סיפורו של מטופל שעבר בדיקה בקפסולת PillCam ESO. · https://www.youtube.com/watch?v=H5XXJE58FFA · Given Imaging International
+- **m15** קטע קצר מתוכנית של ארגון FOI קנדה, שמזכיר שאידן זכה ב-2011 בפרס הממציא האירופי על ההמצאה. · https://www.youtube.com/watch?v=C7fHrSO2qyA · FOICanada
+
+## מחלוקות (11)
+
+- איך ומתי פגש אידן את סקפה?
+  - סקירה ב-PMC: ב-1981, בשבתון בבוסטון, כששניהם היו שכנים ‹c29, c30›
+  - Jewish Link: שכנו של אידן חלה במחלה בקיבה, ואז אידן הבין שאין טכנולוגיה לבדיקת המעי הדק ‹c67›
+- איזה מהנדס הוא אידן?
+  - Forward: מהנדס מכונות שעבד על התקני הדמיה ברפאל ‹c15›
+  - מהנדס אלקטרו-אופטי ‹c95›
+- מתי ניתן הפטנט?
+  - סקירה ב-PMC: הפטנט המקורי ניתן ב-1997, ותיאר שבב CCD גדול מדי שצרך יותר מדי אנרגיה ‹c77›
+  - Jewish Link: הפטנט ניתן ב-1999, במסגרת Given Imaging ‹c78›
+- מי הקים את Given Imaging?
+  - המכון האירופי לפטנטים: אידן הקים אותה ב-1998 יחד עם אחרים ‹c6›
+  - סקירה ב-PMC: מירון הקים אותה ב-1998 ‹c40›
+- מתי נוצר אב הטיפוס?
+  - אידן יצר אב טיפוס ב-1998, אחרי כמעט עשרים שנות עבודה על הרעיון ‹c96, c97›
+  - סוויין: אבות טיפוס עובדים הופקו בינואר 1999 בידי צוות המו"פ של Given Imaging, בראשות ד"ר ארקדי גלוחובסקי ‹c42›
+- איפה נבלעה הקפסולה הראשונה?
+  - סקירה ב-PMC: פול סוויין היה האדם הראשון בעולם שבלע קפסולת אנדוסקופיה ‹c43›
+  - ynet: פרופ' סקפה ערך את הניסויים הראשונים בבני אדם, והגלולה הראשונה נבלעה במרפאתו הפרטית ברמת השרון ‹c61›
+- כמה זמן נמשכת הבדיקה?
+  - המכון האירופי לפטנטים: 8.5 שעות ‹c11›
+  - Forward: שמונה שעות ‹c80›
+  - Discover: הקפסולה משדרת עד 6 שעות וידאו ‹c79›
+- כמה תמונות נאספות בבדיקה?
+  - המכון האירופי לפטנטים: כ-50,000 תמונות ‹c10›
+  - Forward: כמעט 60,000 תמונות ‹c20›
+- האם צריך להכין את המעיים לפני הבדיקה?
+  - המכון האירופי לפטנטים: לא, אין צורך בהכנת מעיים או בהרדמה ‹c11›
+  - אין צורך בהרדמה, אבל צריך הכנת מעיים ‹c98, c99›
+- באיזו תדירות הקפסולה נתקעת?
+  - Forward: בכ-1% מהמטופלים ‹c25›
+  - Jewish Link: בערך בבדיקה אחת מתוך 1,000 ‹c69›
+- בכמה מטופלים או בדיקות שימשה הפילקאם?
+  - מדטרוניק (2021): יותר מארבעה מיליון מטופלים בעולם ‹c-aud-20261127-2›
+  - דף המוצר של מדטרוניק: יותר מ-3.5 מיליון בדיקות בעולם ‹c-aud-20261127-3›
+  - המכון האירופי לפטנטים (2011): כמעט 1.5 מיליון שימושים ‹c-aud-20261127-4›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- אזהרת מקורות: 2 Wikipedia pages among the sources
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://technionuk.org/?p=21925
+- מחלוקת שנרשמה במחקר: שנת ההמצאה: Forward מציין 1994, ואילו EPO וויקיפדיה מציינים אב-טיפוס ב-1998 (ייתכן שהכוונה לרעיון לעומת אב-טיפוס)
+- מחלוקת שנרשמה במחקר: מי הקים את Given Imaging: מקורות מציינים שאידן היה שותף להקמה ב-1998, ואחרים מציינים שהחברה נוסדה על ידי גבריאל מרון וחברת Rafael Development Corporation על בסיס פטנט שנרכש מרפאל
+- מחלוקת שנרשמה במחקר: הנתון של 'מעל ארבעה מיליון מטופלים' לא אומת במקור ראשוני בחיפוש; יש לחפש נתון עדכני בדפי Medtronic או Given Imaging
+- מחלוקת שנרשמה במחקר: תפקיד פול סוויין (Royal London Hospital) בפיתוח ובניסוי הראשון בבני אדם לצד אידן

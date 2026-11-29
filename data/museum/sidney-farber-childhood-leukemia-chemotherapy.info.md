@@ -1,0 +1,344 @@
+# דף מידע: סידני פרבר נתן לילדים חולי לוקמיה את ההפוגות הראשונות והקים את קרן ג'ימי
+
+`sidney-farber-childhood-leukemia-chemotherapy` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (83)
+
+- **c8** באמצע שנות הארבעים פרבר היה פתולוג בבית החולים לילדים של בוסטון.
+  - ציטוט: „In the mid-1940s, Farber was a pathologist at Boston's Children's Hospital.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 8 · confirmed
+- **c3** לפי המאמר, לפני כחצי מאה אבחנה של לוקמיה אצל ילד נחשבה לגזר דין מוות.
+  - ציטוט: „Half a century ago, a diagnosis of leukemia in a child was considered a death sentence.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 5 · confirmed
+- **c17** לפי דנה-פרבר, בנובמבר 1947 פרבר ניסה את אמינופטרין על 16 ילדים חולים קשה בלוקמיה, ו-10 מהם הגיעו להפוגות זמניות.
+  - ציטוט: „In November 1947, Farber tried the drug on a group of 16 children who were seriously ill with leukemia. Temporary remissions were achieved in 10 of them.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 13 · confirmed
+- **c37** כדי להגן על פרטיותו, פרבר התעקש שהילד יזוהה רק בשם "ג'ימי".
+  - ציטוט: „To safeguard his privacy, Farber insisted that the boy be identified only as“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 23 · confirmed
+- **c48** קרן ג'ימי היא ארגון הצדקה העיקרי של המכון, והיא נקראת על שם אחד מילדיו החולים.
+  - ציטוט: „the Jimmy Fund, the principal charity of the Institute, named for one of its child patients.“
+  - [Dana-Farber Cancer Institute, היסטוריית המכון](https://www.dana-farber.org/about/history) · שורה 9 · confirmed
+- **c32** לפי המאמר, כיום כ-85% מהילדים המאובחנים במחלה שהייתה קטלנית מחלימים.
+  - ציטוט: „Today, approximately 85% of children diagnosed with this once fatal disease are cured.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 5 · confirmed
+- **c18** לפי המאמר ב-PMC, ב-16 בדצמבר 1947 צוות פרבר החל לתת אמינופטרין מדי יום לילד בן 8 חולה קשה בלוקמיה חריפה.
+  - ציטוט: „the Farber team began, on 16 December 1947, daily administration of the antifolate aminopterin to a critically ill 8-year-old boy with acute leukemia“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 19 · confirmed
+- **c19** מבין 16 הילדים, ל-10 היו הפוגות חסרות תקדים, 2 לא הגיבו ו-4 מתו תוך חודשים ספורים.
+  - ציטוט: „Among the 16 children receiving this novel agent, 10 had unprecedented remissions in the weeks and months following treatment; 2 did not experience remission and 4 died within a few months.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 20 · confirmed
+- **c59** פרס לאסקר ניתן לפרבר על שימוש מקורי באמינופטרין ובמתוטרקסט בלוקמיה חריפה בילדים ועל מנהיגותו בחיפוש אחר חומרים כימיים נגד סרטן.
+  - ציטוט: „For original use of aminopterin and methotrexate in the control of acute childhood leukemia, and for his constant leadership in the search for chemical agents against cancer.“
+  - [Lasker Foundation, Farber, Sidney, Therapy for childhood leukemia](https://laskerfoundation.org/winners/therapy-for-childhood-leukemia/) · שורה 4 · confirmed
+- **c1** לפי דנה-פרבר, הפרוגנוזה של לוקמיה נותרה קודרת כפי שהייתה כשהמחלה תוארה לראשונה ב-1845: מוות, לעיתים כואב, בדרך כלל תוך שבועות מהאבחון.
+  - ציטוט: „the prognosis was as grim as it had been when the disease was first described in 1845: death, often painful, usually within weeks of diagnosis.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 9 · confirmed
+- **c2** לפי דנה-פרבר, מלבד הקלה קצרה בטיפול בקורטיזון, כמעט לא היה מה שרופאים יכלו להציע לילדים חולי לוקמיה.
+  - ציטוט: „There was essentially nothing, other than a brief respite with cortisone therapy, that doctors could offer young leukemia patients.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 10 · confirmed
+- **c4** סקירה של יותר מ-200 מקרים לא מטופלים של לוקמיה חריפה בילדים מאותה תקופה מצאה שההישרדות החציונית מהתסמין הראשון ועד המוות הייתה 3.9 חודשים.
+  - ציטוט: „A review of more than 200 untreated cases of acute pediatric leukemia from this period found that median survival, from the first symptom to death, was 3.9 months.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 11 · confirmed
+- **c5** בין 1926 ל-1947 רק 3 מתוך 150 מבוגרים וילדים עם לוקמיה חריפה שטופלו בבית החולים Memorial בניו יורק שרדו שנה.
+  - ציטוט: „Between 1926 and 1947, only 3 of 150 adult and pediatric patients with acute leukemias treated at New York's Memorial Hospital survived for a year“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 11 · confirmed
+- **c11** פרבר נולד ב-1903 בבאפלו, ניו יורק, והיה השלישי מבין 14 ילדים.
+  - ציטוט: „Sidney Farber was born in 1903 in Buffalo, N.Y., the third oldest of 14 children.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 19 · confirmed
+- **c7** המעבדה של פרבר הייתה קטנה, לחה ובעלת אוורור לקוי, ומוקמה במרתף הבניין.
+  - ציטוט: „His tiny, damp and poorly ventilated lab was in the basement of the building“
+  - [Blood Cancer UK](https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/) · שורה 7 · confirmed
+- **c6** לפי Blood Cancer UK, פרבר נרגש ומתוסכל ממספר הילדים שמתו מלוקמיה החליט ב-1947 לעבור מנתיחות לאחר המוות לחקר כימיקלים וטיפול בחולים.
+  - ציטוט: „Moved and frustrated by the number of children dying from leukaemia, in 1947 he decided to make a professional change“
+  - [Blood Cancer UK](https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/) · שורה 7 · confirmed
+- **c14** פרבר סבר שאם יימצא תרופה החוסמת כימית חומצה פולית, היא תעצור את ייצור מח העצם החריג הקשור ללוקמיה.
+  - ציטוט: „If a drug could be found that chemically blocks folic acid, he reasoned, it would shut down the production of the abnormal marrow associated with leukemia.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 12 · confirmed
+- **c15** פרבר, דיאמונד ושלושה עוזרי מחקר נתנו חומצה פולית ל-90 חולים בסרטן מתקדם, כולל לוקמיה חריפה.
+  - ציטוט: „and their three research assistants administered folic acid from SubbaRow's laboratory to 90 patients with late-stage cancers, including acute leukemia.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 17 · confirmed
+- **c16** בניגוד לתחזיות, חומצה פולית האיצה את התהליך הלוקמי במידה חסרת תקדים וגרמה למוות פתאומי בכל החולים.
+  - ציטוט: „they found that folic acid actually accelerated the leukemic process to an unprecedented degree, leading to sudden mortality in all patients.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 17 · confirmed
+- **c21** הצוות כיוון את המינון היומי של אמינופטרין בטווח של 0.25 עד 1.0 מ"ג.
+  - ציטוט: „adjusting the daily dose of aminopterin within a range of 0.25 to 1.0 mg“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 20 · confirmed
+- **c79** פרבר וצוותו הראו לראשונה שאפשר לדכא התרבות של תאים ממאירים ולהחזיר תפקוד תקין של מח העצם בילדים עם לוקמיה חריפה.
+  - ציטוט: „demonstrated for the first time that it was possible to suppress proliferation of malignant cells and to restore normal bone-marrow function in children with acute leukemia.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 21 · confirmed
+- **c72** פרבר השיג את ההפוגה הקלינית הראשונה שדווחה אי פעם בכימותרפיה ללוקמיה בילדים.
+  - ציטוט: „Farber had achieved the first clinical remission with chemotherapy ever reported for childhood leukemia.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 7 · confirmed
+- **c22** החוקרים הדגישו שהשינויים היו זמניים ולוו בתופעות לוואי חמורות הקשורות לתרופה.
+  - ציטוט: „They emphasized that these profound changes were temporary and were accompanied by serious drug-related side effects“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 21 · confirmed
+- **c23** פרבר דיווח על התוצאות בגיליון 3 ביוני 1948 של כתב העת New England Journal of Medicine.
+  - ציטוט: „Farber reported these results in the June 3, 1948, issue of the New England Journal of Medicine.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 14 · confirmed
+- **c24** לפי דנה-פרבר, חלק גדול מהקהילה המדעית הגיב לדיווח בשילוב של חוסר אמון והתנגדות.
+  - ציטוט: „many in the scientific community reacted to the news with a mixture of disbelief and resistance.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 14 · confirmed
+- **c25** לפי דנה-פרבר, גילוי כזה מפתולוג צעיר במעבדת מרתף עם מעט כסף, צוות וציוד נתפס כיומרני.
+  - ציטוט: „for a young pathologist working in a basement lab to make a discovery of such magnitude, with little in the way of funds, staff or scientific equipment, was seen as presumptuous.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 16 · confirmed
+- **c26** מרופאים ברחבי ניו אינגלנד ואחר כך ברחבי המדינה הגיעו שיחות, מברקים ומכתבים, ופרבר ענה לכל אחד אישית.
+  - ציטוט: „Calls, telegrams, and letters poured in from practitioners throughout New England and, later, around the country, asking for help or advice. Farber answered each one personally.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 17 · confirmed
+- **c27** במחקר המשך על כ-60 ילדים יותר ממחצית החולים חוו הפוגות חשובות עם הישרדות מעבר לצפוי.
+  - ציטוט: „More than half of these patients experienced important remissions, similar to those seen in the 10 patients in the first study, with periods of survival well beyond expectation.“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 21 · confirmed
+- **c30** צוות של דמשק בטאפטס דיווח על הפוגות ב-10 מתוך 32 חולי לוקמיה שטופלו בנוגד חומצה פולית.
+  - ציטוט: „reported remissions in 10 out of 32 patients with leukemia who were treated with an antifolate for at least a week“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 24 · confirmed
+- **c78** לפי Blood Cancer UK, פרבר המשיך לראות הפוגות מוצלחות ויותר חולים ומשפחות הגיעו למרפאתו.
+  - ציטוט: „he continued to see more successful remissions and many more patients and their families travelled to his clinic.“
+  - [Blood Cancer UK](https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/) · שורה 16 · confirmed
+- **c35** מועדון ה-Variety של ניו אינגלנד הקים את קרן המחקר לסרטן ילדים והחל לממן את המרפאה החיצונית הקטנה של פרבר.
+  - ציטוט: „The club established the Children's Cancer Research Foundation and began funding Farber's small outpatient clinic at Children's Hospital.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 25 · confirmed
+- **c41** פרבר ובל קוסטר מהמועדון חיפשו במחלקות בית החולים נציג שימשוך תשומת לב לגיוס כספים למחקר סרטן.
+  - ציטוט: „Farber and Bill Koster, a member of the Variety Club, scouted the wards of Children's Hospital to find a representative who could bring attention to fundraising for cancer research.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 23 · confirmed
+- **c38b** הם מצאו את איינר גוסטפסון, ילד שטופל בצורה נדירה של לימפומה.
+  - ציטוט: „They discovered Einar Gustafson, a young boy undergoing treatment for a rare form of lymphoma.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 23 · confirmed
+- **c39** לפי מאמר ב-PMC, מנחה התוכנית ראלף אדוארדס ביקש מהמאזינים לתרום, וב-8 דקות שידור גויסו 231,000 דולר.
+  - ציטוט: „host Ralph Edwards urged listeners to contribute money for the Children's Cancer Research Fund, raising $231,000 throughout an eight-minute broadcast.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 24 · confirmed
+- **c38** לפי דנה-פרבר, השידור גייס כמעט רבע מיליון דולר, והקרן שונתה לקרן ג'ימי.
+  - ציטוט: „The broadcast netted nearly a quarter of a million dollars for the Variety Club of New England Children's Cancer Research Foundation, which was renamed the Jimmy Fund.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 27 · confirmed
+- **c45** קבוצת הבייסבול בוסטון בְּרייבס בחרה בקרן ג'ימי כנהנית ממיזמי גיוס הכספים הקהילתיים שלה.
+  - ציטוט: „The Boston Braves Club, a member of the National Baseball League, selected the Jimmy Fund as the beneficiary of its community-based fundraising initiatives.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 24 · confirmed
+- **c46** לאחר שהברייבס עברו למילווקי, הרד סוקס של בוסטון הפכו את קרן ג'ימי לארגון הצדקה המועדף עליהם.
+  - ציטוט: „After the Braves relocated to Milwaukee, the Boston Red Sox, their American League counterparts, designated the Jimmy Fund as their preferred philanthropy“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 24 · confirmed
+- **c47** בניין ג'ימי פנד בן ארבע הקומות נפתח ב-1952 בעלות של 1.47 מיליון דולר.
+  - ציטוט: „the four-story Jimmy Fund Building, which opened in 1952 at a cost of $1.47 million.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 28 · confirmed
+- **c40** לפי מאמר ב-PMC, ג'ימי אובחן עם לימפומה של ברקיט ולא עם לוקמיה, והוא נרפא.
+  - ציטוט: „was diagnosed with Burkitt lymphoma, not acute undifferentiated leukemia, and he was cured.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 23 · confirmed
+- **c43** לפי Blood Cancer UK, הילד, ששמו האמיתי איינר, שרד את הסרטן וחי עד גיל 65.
+  - ציטוט: „the child whose real name was Einar, survived his cancer and went on to live until the age of 65.“
+  - [Blood Cancer UK](https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/) · שורה 19 · confirmed
+- **c44** ב-1998 איינר גוסטפסון זרק את הכדור הטקסי הראשון במשחק רד סוקס נגד ינקיז בפנוויי פארק.
+  - ציטוט: „In 1998, Einar Gustafson deviated from the traditional selection of mayors, Olympic gold medalists, and other notable figures by throwing the ceremonial first pitch at a Boston Red Sox-New York Yankee game at Fenway Park.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 25 · confirmed
+- **c51** לפי Healio ואתר דנה-פרבר, תחת הרעיון של "טיפול כולל" פרבר סבר שכל הטיפול בחולים צריך להינתן במקום אחד.
+  - ציטוט: „Under the banner of total care, Farber felt that all care for patients should be provided in one location, according to the Dana-Farber website.“
+  - [Healio, Sidney Farber: 1903-1973, 25.3.2012](https://www.healio.com/news/hematology-oncology/20120325/sidney-farber-1903-1973) · שורה 27 · confirmed
+- **c52** באמצע שנות ה-50 פרבר שכנע את בית החולים לילדים להקצות לו קומת אשפוז שלמה ליישום עקרונותיו.
+  - ציטוט: „In the mid-1950s, he persuaded Children's Hospital to give him an entire inpatient floor on which to put his principles into practice.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 39 · confirmed
+- **c53** המודל הפך לתקן בטיפול בסרטן ילדים ברחבי העולם.
+  - ציטוט: „It has since become the standard for pediatric cancer care worldwide.“
+  - [Healio, Sidney Farber: 1903-1973, 25.3.2012](https://www.healio.com/news/hematology-oncology/20120325/sidney-farber-1903-1973) · שורה 28 · confirmed
+- **c54** ב-1955 גילה פרבר שאקטינומיצין D וקרינה יכולים לגרום להפוגה בגידול וילמס, סרטן כליות בילדים.
+  - ציטוט: „notably the 1955 discovery that the antibiotic actinomycin D and radiation therapy could produce remission in Wilms' tumor, a pediatric cancer of the kidneys.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 40 · confirmed
+- **c55** עד סוף המאה קבוצת המחקר הלאומית של גידול וילמס השיגה שיעור הישרדות של 90% בילדים עם הגידול.
+  - ציטוט: „The National Wilms Tumor Study Group achieved an impressive 90% survival rate in children with Wilms' tumors by the end of the century“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 33 · confirmed
+- **c56** החל מראשית שנות ה-50 ועד מותו ב-1973 פרבר היה מציג מרכזי בדיונים בקונגרס על תקציבי מחקר הסרטן.
+  - ציטוט: „Beginning in the early 1950s, and continuing until his death in 1973, Farber became a star presenter at Congressional hearings on appropriations for cancer research.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 41 · confirmed
+- **c57** בין 1957 ל-1967 תקציב המכון הלאומי לסרטן זינק מ-48 מיליון ל-176 מיליון דולר.
+  - ציטוט: „Between 1957 and 1967, the annual budget of the National Cancer Institute, the government's primary funder of cancer research, jumped from $48 million to $176 million.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 46 · confirmed
+- **c75** פעילותו של פרבר תרמה ליצירת תוכנית קבוצות הניסויים הקליניים והמרכז הלאומי לשירותי כימותרפיה במכון הלאומי לסרטן.
+  - ציטוט: „His advocacy played a vital role in creating the Clinical Trials Cooperative Group Program and the Chemotherapy National Service Center within the National Cancer Institute (NCI).“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 38 · confirmed
+- **c58** לפי Whonamedit, הקונגרס הקצה 5 מיליון דולר להקמת המרכז הלאומי לשירותי כימותרפיה במכון הלאומי לסרטן.
+  - ציטוט: „Congress responded by appropriating $5 million to the National Cancer Institute to establish the Chemotherapy National Service Center.“
+  - [Whonamedit? A dictionary of medical eponyms, Farber](https://www.whonamedit.com/doctor.cfm/468.html) · שורה 13 · confirmed
+- **c77** לפי Blood Cancer UK, אמינופטרין פותח אחר כך למתוטרקסט, שהוא פחות רעיל ונפוץ כיום בכימותרפיה.
+  - ציטוט: „This was later developed to methotrexate which is less toxic and is commonly used today in chemotherapy treatment.“
+  - [Blood Cancer UK](https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/) · שורה 14 · confirmed
+- **c31** מתוטרקסט, שיעילותו דומה אך תופעות הלוואי שלו פחותות מאלה של אמינופטרין, הוא עד היום רכיב סטנדרטי בטיפול בלוקמיה לימפובלסטית חריפה.
+  - ציטוט: „methotrexate, which has comparable effectiveness but fewer adverse effects than aminopterin, remains a standard component of the treatment of acute lymphoblastic leukemia“
+  - [PubMed Central, מאמר על פרבר](https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710) · שורה 26 · confirmed
+- **c34** בראשית שנות ה-60 ההישרדות החציונית בלוקמיה חריפה הייתה מתחת לשנה, ופחות מ-1% מהילדים שרדו ללא המחלה.
+  - ציטוט: „during the early 1960s, the median survival for acute leukemia was under one year, with fewer than 1% of children surviving without the illness.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 31 · confirmed
+- **c33** לפי מאמר ב-PMC, מאז המחקר של פרבר הישרדות ללא מחלה עלתה מ-0% לכ-80%.
+  - ציטוט: „the prevailing disease-free survival has risen from 0% to approximately 80%, marking a distinctive accomplishment“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 31 · confirmed
+- **c28** לפי מל מאן ב-OncoDaily, פרבר לא ריפא לוקמיה בילדים אלא הוכיח שאפשר לטפל בה.
+  - ציטוט: „He did not cure childhood leukemia. He proved it could be treated.“
+  - [OncoDaily, Mel Mann on Sidney Farber](https://oncodaily.com/voices/mel-mann-629431) · שורה 15 · confirmed
+- **c29** לפי מל מאן, ההפוגות היו קצרות ורוב הילדים חזרו לחלות, אך ההוכחה הייתה שאפשר לטפל בסרטן בתרופה.
+  - ציטוט: „The remissions were short. Most children relapsed. But the proof was there: cancer could be treated with a drug.“
+  - [OncoDaily, Mel Mann on Sidney Farber](https://oncodaily.com/voices/mel-mann-629431) · שורה 12 · confirmed
+- **c66** ב-1969 הורחבה אמנת המכון כך שיעניק שירותים לחולים בכל גיל.
+  - ציטוט: „In 1969, the Institute's charter was expanded to provide services to patients of all ages.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 48 · confirmed
+- **c68** תמיכתה ארוכת הטווח של קרן צ'ארלס דנה הוכרה בשם המכון הנוכחי, דנה-פרבר, ב-1983.
+  - ציטוט: „The long-term support of the Charles A. Dana Foundation was acknowledged by incorporating the Institute under its present name in 1983.“
+  - [Dana-Farber Cancer Institute, היסטוריית המכון](https://www.dana-farber.org/about/history) · שורה 4 · confirmed
+- **c69** לפי המכון, חוקרי דנה-פרבר תרמו לפיתוח של 35 מתוך 75 תרופות לסרטן שאושרו לאחרונה על ידי ה-FDA.
+  - ציטוט: „Dana-Farber researchers have contributed to the development of 35 of 75 cancer drugs recently approved by the FDA for use in cancer patients.“
+  - [Dana-Farber Cancer Institute, היסטוריית המכון](https://www.dana-farber.org/about/history) · שורה 6 · confirmed
+- **c60** לפי קרן לאסקר, הפרס ניתן על הפיכת הייאוש של רופאים ומדענים כלפי סרטן למחקר נמרץ ופורה.
+  - ציטוט: „In recognition of his success in converting the early hopelessness and defeatism of physicians and medical scientists toward cancer into vigorous and productive research.“
+  - [Lasker Foundation, Farber, Sidney, Therapy for childhood leukemia](https://laskerfoundation.org/winners/therapy-for-childhood-leukemia/) · שורה 5 · confirmed
+- **c62** לפי מאמר ב-PMC, פרבר קיבל את פרס Gold-Headed Cane ב-1972.
+  - ציטוט: „receiving the esteemed Gold-Headed Cane Award in 1972“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 44 · confirmed
+- **c73** פרבר פרסם יותר מ-270 ספרים ומאמרי מחקר לאורך הקריירה שלו.
+  - ציטוט: „authored more than 270 influential books and research articles throughout his distinguished career“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 42 · confirmed
+- **c74** פרבר אמר בכתבה מ-1971 שמי שחוזה תאריך לגילוי אינו עוד מדען.
+  - ציטוט: „Any man who predicts a date for discovery is no longer a scientist“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 49 · confirmed
+- **c70** לפי מחברי מאמר ב-PMC, תרומותיו של פרבר זכו להכרה פחותה ממה שהגיע לו.
+  - ציטוט: „his monumental contributions to pediatric pathology and oncology have received relatively lesser recognition than he deserved.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 17 · confirmed
+- **c12** לפי מאמר ב-PMC, פרבר נולד ב-30 בספטמבר 1903 לסיימון ומטילדה פרבר.
+  - ציטוט: „Farber, born in Buffalo, New York, on September 30, 1903, to Simon and Matilda Farber“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 20 · confirmed
+- **c13** לפי Healio, פרבר נולד ב-20 בספטמבר 1903 והיה השלישי מבין 14 ילדים.
+  - ציטוט: „Farber was born on Sept. 20, 1903, in Buffalo, N.Y., and was the third of 14 children.“
+  - [Healio, Sidney Farber: 1903-1973, 25.3.2012](https://www.healio.com/news/hematology-oncology/20120325/sidney-farber-1903-1973) · שורה 11 · confirmed
+- **c20** לפי מאמר ב-PMC, שישה מקרים לא הראו תגובה לטיפול וארבעה ילדים מתו מהמחלה.
+  - ציטוט: „Six cases demonstrated no response to the treatment, and four had passed away due to the illness.“
+  - [Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/) · שורה 29 · confirmed
+- **c49** לפי אתר דנה-פרבר, ב-1947 פרבר ייסד את קרן המחקר לסרטן ילדים.
+  - ציטוט: „In 1947, Sidney Farber, MD, founded the Children's Cancer Research Foundation, dedicated to providing compassionate, state-of-the-art treatment to children with cancer“
+  - [Dana-Farber Cancer Institute, היסטוריית המכון](https://www.dana-farber.org/about/history) · שורה 3 · confirmed
+- **c50** לפי LITFL, ב-1948 נוסדה קרן המחקר לסרטן ילדים.
+  - ציטוט: „1948 – Founded the Children's Cancer Research Foundation (CCRF)“
+  - [Life in the Fast Lane (LITFL), Sidney Farber](https://litfl.com/sidney-farber/) · שורה 7 · confirmed
+- **c80** סידני פרבר היה פתולוג וחוקר סרטן ילדים, ועל שמו נקרא כיום מכון הסרטן דנה-פרבר.
+  - ציטוט: „The institute was formally rebranded as the Dana-Farber Cancer Institute (DFCI) in 1983.“
+  - [Cureus (via Europe PMC): Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11440578/fullTextXML) · שורה 30 · confirmed
+- **c81** סידני פרבר היה פתולוג וחוקר סרטן ילדים, ועל שמו נקרא כיום מכון הסרטן דנה-פרבר.
+  - ציטוט: „In 1929, he became the first full-time pathologist at Children's Hospital.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 20 · confirmed
+- **c82** כדי לממן את המחקר נולדה קרן ג'ימי, שנקראה על שם ילד חולה שהופיע בתוכנית רדיו ב-1948.
+  - ציטוט: „In May 1948, at the CCRF, the renowned program on radio known as 'Truth or Consequences' featured 'Jimmy,' who was a cancer patient about 12 years of age.“
+  - [Cureus (via Europe PMC): Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11440578/fullTextXML) · שורה 8 · confirmed
+- **c83** כדי לממן את המחקר נולדה קרן ג'ימי, שנקראה על שם ילד חולה שהופיע בתוכנית רדיו ב-1948.
+  - ציטוט: „which was renamed the Jimmy Fund.“
+  - [Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD](https://www.dana-farber.org/about/history/sidney-farber) · שורה 27 · confirmed
+- **c84** ב-22 במאי 1948 הופיע איינר, נער בן 12, בתוכנית הרדיו Truth or Consequences.
+  - ציטוט: „On May 22, 1948, radio star Ralph Edwards was to ask for donations on a broadcast of his radio show“
+  - [New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill](https://newenglandhistoricalsociety.com/jimmy-fund-jimmy-survives-gives-ted-williams-thrill) · שורה 11 · confirmed
+- **c85** ב-22 במאי 1948 הופיע איינר, נער בן 12, בתוכנית הרדיו Truth or Consequences.
+  - ציטוט: „Einar Gustafson, a 12-year-old boy whom Dr. Farber had dubbed "Jimmy" to protect his privacy.“
+  - [New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill](https://sabr.org/gamesproj/game/may-23-1948-boston-braves-win-two-jimmy-fund) · שורה 4 · confirmed
+- **c86** הצלחת קרן ג'ימי הובילה את פרבר להבין את חשיבות השיווק בקידום הידע המדעי על מחלות.
+  - ציטוט: „Farber's realization of the marketing significance in furthering scientific understanding of diseases“
+  - [PubMed Central: Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440578/) · שורה 48 · confirmed
+- **c87** ב-1974 שונה שם הקרן למרכז הסרטן סידני פרבר, וב-1976 למכון הסרטן סידני פרבר.
+  - ציטוט: „The Children's Cancer Research Foundation is renamed the Sidney Farber Cancer Center in honor of its founder.“
+  - [Dana-Farber Cancer Institute: Milestones in the History of Dana-Farber and the Jimmy Fund](https://www.dana-farber.org/about/history/timeline) · שורה 31 · confirmed
+- **c88** ב-1974 שונה שם הקרן למרכז הסרטן סידני פרבר, וב-1976 למכון הסרטן סידני פרבר.
+  - ציטוט: „Two years later, the name is again modified, becoming the Sidney Farber Cancer Institute.“
+  - [Dana-Farber Cancer Institute: Milestones in the History of Dana-Farber and the Jimmy Fund](https://www.dana-farber.org/about/history/timeline) · שורה 31 · confirmed
+- **c89** פרבר קיבל גם את פרס Gold-Headed Cane.
+  - ציטוט: „1972 Sidney Farber“
+  - [American Society for Investigative Pathology: Gold-Headed Cane Award recipients](https://www.asip.org/?p=3052) · שורה 86 · confirmed
+- **c90** ב-30 במרץ 1973 מת פרבר מדום לב בעודו עובד במשרדו.
+  - ציטוט: „Regrettably, he succumbed to cardiac arrest while on duty on March 30, 1973“
+  - [PubMed Central: Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440578/) · שורה 21 · confirmed
+- **c91** ב-30 במרץ 1973 מת פרבר מדום לב בעודו עובד במשרדו.
+  - ציטוט: „He died while working in his office on March 30, 1973.“
+  - [Healio, Sidney Farber: 1903-1973, 25.3.2012](https://www.healio.com/news/hematology-oncology/20120325/sidney-farber-1903-1973) · שורה 36 · confirmed
+- **c-aud-20261127-1** לפי האגודה האמריקאית להמטולוגיה, פרבר ניסה חומצה פולית אצל כמה ילדים, אך היא נכשלה ונראה שאף החמירה את מצבם.
+  - ציטוט: „He tried it in some children, and it failed and seemingly made them worse.“
+  - [American Society of Hematology, 'Curing Pediatric ALL' (50 Years in Hematology)](https://www.hematology.org/about/history/50-years/curing-pediatric-all) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי Mass Moments, 231,485 דולר עד סוף הקיץ הראשון
+  - ציטוט: „By the end of the first summer, the Jimmy Fund had raised $231,485.51.“
+  - [Mass Humanities, Mass Moments, 'June 8, 1951'](https://www.massmoments.org/moment-details.html?mid=169) · audit 2026-11-27 · confirmed
+
+## מקורות (18)
+
+- **src2** Dana-Farber Cancer Institute, היסטוריה: Sidney Farber, MD · organisation · https://www.dana-farber.org/about/history/sidney-farber
+- **src3** PubMed Central, מאמר על פרבר · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC3343710
+- **src4** Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy (PMC) · reference · https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11440578/
+- **src5** Dana-Farber Cancer Institute, היסטוריית המכון · organisation · https://www.dana-farber.org/about/history
+- **src6** Lasker Foundation, Farber, Sidney, Therapy for childhood leukemia · official · https://laskerfoundation.org/winners/therapy-for-childhood-leukemia/
+- **src7** Blood Cancer UK · organisation · https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/
+- **src8** Healio, Sidney Farber: 1903-1973, 25.3.2012 · press · https://www.healio.com/news/hematology-oncology/20120325/sidney-farber-1903-1973
+- **src9** Whonamedit? A dictionary of medical eponyms, Farber · reference · https://www.whonamedit.com/doctor.cfm/468.html
+- **src10** OncoDaily, Mel Mann on Sidney Farber · press · https://oncodaily.com/voices/mel-mann-629431
+- **src11** Life in the Fast Lane (LITFL), Sidney Farber · reference · https://litfl.com/sidney-farber/
+- **src12** Cureus (via Europe PMC): Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy · reference · https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11440578/fullTextXML
+- **src13** New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill · organisation · https://newenglandhistoricalsociety.com/jimmy-fund-jimmy-survives-gives-ted-williams-thrill
+- **src14** New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill · organisation · https://sabr.org/gamesproj/game/may-23-1948-boston-braves-win-two-jimmy-fund
+- **src15** PubMed Central: Dr. Sidney Farber (1903-1973): Founder of Pediatric Pathology and the Father of Modern Chemotherapy · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC11440578/
+- **src16** Dana-Farber Cancer Institute: Milestones in the History of Dana-Farber and the Jimmy Fund · official · https://www.dana-farber.org/about/history/timeline
+- **src17** American Society for Investigative Pathology: Gold-Headed Cane Award recipients · organisation · https://www.asip.org/?p=3052
+- **src9001** American Society of Hematology, 'Curing Pediatric ALL' (50 Years in Hematology) · organisation · https://www.hematology.org/about/history/50-years/curing-pediatric-all
+- **src9002** Mass Humanities, Mass Moments, 'June 8, 1951' · organisation · https://www.massmoments.org/moment-details.html?mid=169
+
+## תמונות (11)
+
+- **m1** צילום ישן בגווני ספיה של רופא לבוש חלוק לבן שמראה צעצוע קטן לילד שיושב עם הגב למצלמה. לפי תיאור Commons זהו סידני פרבר, מייסד קרן המחקר לסרטן ילדים של בית החולים לילדים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Sidney_Farber_nci-vol-1926-300.jpg · Wikimedia Commons · קרדיט: Unknown photographer/artist · רישיון: Public domain
+- **m2** פסל ברונזה של שחקן בייסבול שמרכין את מבטו אל ילד, ליד שער B של פנוויי פארק. לפי תיאור Commons זהו פסל ג'ימי פנד של טד וויליאמס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ted_Williams_Jimmy_Fund_Statue_Franc_Talarico_Gate_B_Entrance_Fenway_Park_Boston_Red_Sox_Van_Ness_Street.jpg · Wikimedia Commons · קרדיט: EgorovaSvetlana · רישיון: CC BY-SA 4.0
+- **m3** פסל ג'ימי פנד של טד וויליאמס עומד על במה מתחת לשלט "Fenway Park, Gate B" בקיר לבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ted_Williams_Jimmy_Fund_Statue_by_Franc_Talarico_Gate_B_Entrance_Fenway_Park_Boston_Red_Sox_Van_Ness_Street.jpg · Wikimedia Commons · קרדיט: EgorovaSvetlana · רישיון: CC BY-SA 4.0
+- **m9** בניין לבנים רב־קומות בבוסטון בצילום שחור-לבן ישן; לפי תיאור הארכיון, מרכז דנה-פרבר
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana-Farber_Cancer_Center.jpg · Wikimedia Commons · קרדיט: Dana Farber Cancer Center · רישיון: Public domain
+- **m12** מבני מכון דנה-פרבר באזור לונגווד בבוסטון, עם דגלונים של "60 שנה"
+  - מקור: https://commons.wikimedia.org/wiki/File:DanaFarber.JPG · Wikimedia Commons · קרדיט: Thomas Steiner · רישיון: CC BY-SA 2.5
+- **m13** בניין מרכז מרקוט למחקר הסרטן, עם שלט "בוסטון רד סוקס וקרן ג'ימי, שותפות מאז 1953"
+  - מקור: https://commons.wikimedia.org/wiki/File:DanaFarber.jpg · Wikimedia Commons · קרדיט: Ɱ · רישיון: CC BY-SA 3.0
+- **m16** פינת בניין המעבדות על שם לואיס ב' מאייר של מכון דנה-פרבר, מתחת לשמיים כחולים
+  - מקור: https://commons.wikimedia.org/wiki/File:Dana%E2%80%93Farber_Cancer_Institute_Louis_B_Mayer_Research_Laboratories_Building.jpg · Wikimedia Commons · קרדיט: EgorovaSvetlana · רישיון: CC BY-SA 4.0
+- **m18** רופא בחלוק לבן ואחות עם ילד חולה ליד שולחן עם צעצועים; לפי הארכיון, הרופא הוא אמיל פריי
+  - מקור: https://commons.wikimedia.org/wiki/File:Nci-vol-1838-300_Emil_Frei.jpg · Wikimedia Commons · קרדיט: National Cancer Institue · רישיון: Public domain
+- **m19** מלחי הצי האמריקאי מציירים עם ילדים חולים בביקור במרפאת קרן ג'ימי, בוסטון, יוני 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_070629-N-8110K-003_Chief_Aviation_Ordnanceman_Rich_Holmes%2C_attached_to_the_amphibious_assault_ship_USS_Wasp_%28LHD_1%29%2C_displays_his_artistic_abilities_to_some_young_patients_during_a_Caps_for_Kids_visit_to_the_Jimmy_Fund.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Chief Mass Communication Specialist Dave Kaylor · רישיון: Public domain
+- **m20** מלחי הצי האמריקאי משחקים עם ילדים חולים במרפאת קרן ג'ימי במכון דנה-פרבר, בוסטון, יוני 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_070629-N-8110K-005_Sailors_assigned_to_amphibious_assault_ship_USS_Wasp_%28LHD_1%29_spend_time_with_young_patients_during_a_Caps_for_Kids_visit_to_the_Jimmy_Fund_Clinic_at_the_Dana-Farber_Cancer_Institute_in_Boston.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Chief Mass Communication Specialist Dave Kaylor · רישיון: Public domain
+- **m21** כניסת המרכז לטיפול בסרטן על שם יאווקי, שדרות ברוקליין 450, בוסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Yawkey_Center_for_Cancer_Care_-_Dana%E2%80%93Farber_Cancer_Institute_%2854954488019%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m4** סרט על חייו של ד"ר סידני פרבר, אבי הכימותרפיה המודרנית. · https://www.youtube.com/watch?v=5I4EqcSJrYw · YouTube
+- **m5** סרט של דנה-פרבר על עצמו, לרגל חגיגות 75 שנה למכון. לפי התיאור, המכון הוקם ב-1947 בידי סידני פרבר בשם קרן המחקר לסרטן ילדים. · https://www.youtube.com/watch?v=nO_iOTuj4vo · Dana-Farber Cancer Institute
+- **m6** סידהרתה מוקרג'י מספר על סידני פרבר, בסרטון של מכון דנה-פרבר. · https://www.youtube.com/watch?v=bMjyZnsRXp0 · YouTube
+- **m7** פרק 2 בסדרה "הקיסר של כל המחלות", העוסק בניסיון לטפל בסרטן. · https://www.youtube.com/watch?v=jS52rRvUdZk · YouTube
+- **m8** סרט לזכרו של סידני פרבר, שנקרא בו אבי הכימותרפיה. · https://www.youtube.com/watch?v=diDtQLZlQXg · YouTube
+
+## מחלוקות (5)
+
+- באיזה יום נולד פרבר?
+  - לפי מאמר ב-PMC, ב-30 בספטמבר 1903 ‹c12›
+  - לפי Healio, ב-20 בספטמבר 1903 ‹c13›
+- מתי התחיל הניסוי באמינופטרין?
+  - לפי דנה-פרבר, בנובמבר 1947 ‹c17›
+  - לפי מאמר ב-PMC, ב-16 בדצמבר 1947, עם ילד בן 8 ‹c18›
+- מה קרה לילדים שלא הגיעו להפוגה?
+  - לפי מאמר ב-PubMed Central, 2 לא הגיבו ו-4 מתו תוך חודשים ספורים ‹c19›
+  - לפי מאמר אחר ב-PMC, שישה לא הראו תגובה לטיפול וארבעה מתו מהמחלה ‹c20›
+- כמה כסף גויס בעקבות שידור הרדיו?
+  - לפי דנה-פרבר, כמעט רבע מיליון דולר ‹c38›
+  - לפי Mass Moments, 231,485 דולר עד סוף הקיץ הראשון ‹c39, c-aud-20261127-2›
+- באיזו שנה נוסדה קרן המחקר לסרטן ילדים?
+  - לפי אתר דנה-פרבר, ב-1947, בידי פרבר ‹c49›
+  - לפי LITFL, ב-1948 ‹c50›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://blog.dana-farber.org/insight/2013/11/learning-from-history/
+- המקור לא נפתח בהורדה: https://wnyc.org/people/sidney-farber/
+- מחלוקת שנרשמה במחקר: האבחנה של 'ג'ימי' (אינר גוסטפסון): לוקמיה לפי גרסה אחת, לימפומה של בורקיט לפי מקורות אחרים; לפי מקורות אלה הוא החלים
+- מחלוקת שנרשמה במחקר: תאריך שידור הרדיו שגייס את התרומות (אביב או 22.5.1948)
+- מחלוקת שנרשמה במחקר: שנת התואר ברפואה של פרבר (הרווארד 1927 לפי WNYC, בפאלו 1923 לפי LITFL)
+- מחלוקת שנרשמה במחקר: ההפוגות היו זמניות ופרבר עצמו הזהיר ב-1949 מלהצהיר על ריפוי
+- מחלוקת שנרשמה במחקר: פרבר נחשב אבי הכימותרפיה המודרנית, אך האמינופטרין פותח במקור במעבדות Lederle ובעבודה של יל-אל סוברו (Yellapragada Subbarow)

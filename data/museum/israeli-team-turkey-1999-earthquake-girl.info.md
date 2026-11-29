@@ -1,0 +1,273 @@
+# דף מידע: מחלצי פיקוד העורף הוציאו 12 ניצולים מהריסות טורקיה ב-1999, ובהם שירן בת ה-9
+
+`israeli-team-turkey-1999-earthquake-girl` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c51** לפי Dei'ah veDibur, צוות החילוץ הישראלי הוא חלק מפיקוד העורף, שהוקם אחרי מלחמת המפרץ.
+  - ציטוט: „The rescue team sent by Israel is part of the Home Front Command (Pikud Ha'Oref) that was set up after the Gulf War.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 18 · confirmed
+- **c9** לפי JTA, רוב 330 חברי צוות החילוץ הישראלי הם אנשי מילואים בצבא, ובהם אופר פומרנץ.
+  - ציטוט: „Like most of the 330 members of Israel’s world-renowned rescue team, Pomeranz is a reserve in the army.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c8** לפי JTA, ב-17 באוגוסט, שעות אחרי רעידת האדמה שנמשכה 45 שניות ליד איסטנבול, ישראל גייסה את יחידת החילוץ המיוחדת שלה כדי לאתר ניצולים.
+  - ציטוט: „It was Aug. 17, just hours after the ground shook for 45 devastating seconds near Istanbul, and Israel was mobilizing its special rescue unit to help find survivors.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c57** לפי ynetnews מ-2023, שירן הייתה בת 9 ב-17 באוגוסט 1999 ושהתה עם משפחתה במלון דירות קטן כשהרעידה פגעה.
+  - ציטוט: „Shiran, who was nine years old on August 17 of 1999, was staying with her family in a small apartment hotel when the quake hit,“
+  - [Ynetnews, Israeli survivor of 1999 Turkey earthquake](https://www.ynetnews.com/magazine/article/r1aa7hcni) · שורה 50 · confirmed
+- **c1** לפי JTA, צוותי חילוץ ישראליים הצילו ילדה ישראלית בת 9 שהייתה לכודה ארבעה ימים בהריסות רעידת האדמה בטורקיה.
+  - ציטוט: „Israeli rescue teams saved a 9-year-old Israeli girl who had been trapped for four days in earthquake rubble in Turkey.“
+  - [JTA, ארכיון, אוגוסט 1999](https://www.jta.org/archive/israeli-rescue-teams-saved-a-9-year-old-israeli-girl) · שורה 2 · confirmed
+- **c3** לפי JTA, אופר פומרנץ היה מעורב אישית בחילוץ שני אנשים, ובהם שירן פרנקו, ילדה ישראלית בת 9 שחולצה בחיים מההריסות לאחר חמישה ימים.
+  - ציטוט: „He was personally involved in the rescue of two people, including Shiran Franco, the 9-year-old Israeli girl who was dramatically pulled out of the rubble alive after five days.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c4** לפי JTA, יחידת החילוץ הישראלית חילצה בסך הכול 12 אנשים והוציאה 156 גופות מתחת לבניינים שהתמוטטו.
+  - ציטוט: „In total, the unit rescued 12 people and pulled 156 bodies from beneath destroyed buildings.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c26** ראש ממשלת טורקיה בולנט אג'ביט אמר: "אני רוצה להביע את תודתי לכל העם היהודי על תמיכתם".
+  - ציטוט: „I want to express my gratitude to all of the Jewish people for their support.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 8 · confirmed
+- **c61** לפי מעריב מ-2023, במבצע "חבל הצלה" ב-1999 חילץ פיקוד העורף 12 ניצולים חיים, ובהם הילדה בת ה-9 שירן פרנקו.
+  - ציטוט: „במבצע בשנת 99’, שכונה מבצע “חבל הצלה”, חילץ פיקוד העורף 12 ניצולים חיים ולכודים“
+  - [מעריב, 2023, חברי משלחת החילוץ בטורקיה מספרים](https://www.maariv.co.il/news/world/Article-979859) · שורה 12 · confirmed
+- **c62** לפי מעריב, בית חולים שדה שהוקם באזור ב-1999 טיפל ב-1,200 פצועים.
+  - ציטוט: „בית חולים שדה שהוקם באזור טיפל ב־1,200 פצועים“
+  - [מעריב, 2023, חברי משלחת החילוץ בטורקיה מספרים](https://www.maariv.co.il/news/world/Article-979859) · שורה 12 · confirmed
+- **c39** לפי ynet, משפחת פרנקו הייתה בטורקיה בחופשת אוגוסט כשהרעידה פקדה אותה.
+  - ציטוט: „רעידת האדמה בקיץ 1999 תפסה את משפחת פרנקו בחופשת אוגוסט בטורקיה.“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 2 · confirmed
+- **c18** לפי J. ב-20 באוגוסט 1999, רעידת האדמה בעוצמה 7.4 הרגה לפחות 3,500 בני אדם ופצעה 16,000.
+  - ציטוט: „The devastating 7.4-magnitude quake killed at least 3,500 people, injured 16,000 and left countless others missing.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 267 · confirmed
+- **c46** לפי ynet, רעידת 1999 גבתה יותר מ-17 אלף הרוגים וכ-44 אלף פצועים, ו-100 אלף בניינים קרסו.
+  - ציטוט: „יותר מ־17 אלף הרוגים וכ־44 אלף פצועים. 100 אלף בניינים קרסו.“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 2 · confirmed
+- **c65** לפי ישראל היום מ-2019, דוד פרץ, מחלץ ביחידה, תיאר הרס בלתי נתפס בטורקיה: כביש של חמישה קילומטרים ללא בניין שלם.
+  - ציטוט: „ההרס היה בלתי נתפס. תארו לעצמכם כביש של חמישה קילומטרים שבו אין בניין אחד שלם.“
+  - [ישראל היום, החילוץ הדרמטי](https://www.israelhayom.co.il/article/685043?amp=1) · שורה 7 · confirmed
+- **c24** לפי J., לפי נשיא הפדרציה הספרדית האמריקאית, לא נראה שמי מ-23,000 יהודי טורקיה נהרג או נפצע ברעידה.
+  - ציטוט: „None of Turkey’s 23,000 Jews — most of whom live in Istanbul — appear to have been killed or injured in the disaster“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 269 · confirmed
+- **c17** לפי J., הרמטכ"ל שאול מופז הורה לפיקוד העורף להכין את צוותי החילוץ המיוחדים מיד עם היוודע האסון.
+  - ציטוט: „Chief of General Staff Lt.-Gen. Shaul Mofaz instructed the Israel Defense Force’s Home Front Command to prepare the special rescue teams as soon as news of Tuesday morning’s disaster arrived.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 266 · confirmed
+- **c16** לפי J., ישראל שלחה לטורקיה 200 חיילים ואנשי רפואה בליל יום שלישי כדי לחפש ניצולים ולעזור לפצועים.
+  - ציטוט: „Israel sent 200 soldiers and medical personnel to Turkey on Tuesday night to dig through rubble for survivors and help the wounded following the massive earthquake.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 265 · confirmed
+- **c29** לפי הסוציולוג משה ליסק בדברי ה-Christian Science Monitor, תוך שבע שעות הכוחות הישראליים כבר היו בטורקיה.
+  - ציטוט: „"In seven hours, they were already in Turkey," adds Professor Lissak.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 18 · confirmed
+- **c20** לפי J., שלושה מטוסי הרקולס ומטוס מטען הוטסו עם צוות החילוץ, ציוד תקשורת, כלבים וכ-30 רופאים וחובשים.
+  - ציטוט: „Three air force C-130s and a cargo jet were filled with members of the rescue team, communications equipment, canine units, and about 30 doctors and medics.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 279 · confirmed
+- **c21** לפי J., הציוד כלל כלי עבודה כבדים וציוד ייעודי, כולל כריות אוויר, מגבהים פנאומטיים וחותכים.
+  - ציטוט: „Equipment included heavy machinery to help sift through the rubble and specially designed equipment, including heavy-duty balloons and pneumatic jacks and cutters“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 280 · confirmed
+- **c27** לפי ה-Christian Science Monitor מנובמבר 1999, אל"ם אודי בן-אורי, ראש היחידה הארצית לחילוץ בצה"ל, הוביל את חייליו במשימה הרביעית שלהם בחו"ל בתוך שלושה חודשים.
+  - ציטוט: „As chief of the Israel Defense Forces (IDF) National Rescue Unit, Col. Ben-Uri was leading his troops on their fourth overseas mission in three months“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 5 · confirmed
+- **c28** לפי ה-Christian Science Monitor, רוב יחידתו של בן-אורי מורכבת ממילואימניקים, רבים מהם מהנדסי בניין שמסוגלים להעריך איך קרס מבנה.
+  - ציטוט: „Indeed, most of Ben-Uri's unit is made up of reservists, many of them civil engineers with training that enables them to quickly assess how a building collapsed“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 16 · confirmed
+- **c19** לפי J., הצוות הישראלי היה כוח החילוץ הזר הגדול ביותר שהגיע לזירה ביום שלישי.
+  - ציטוט: „Israel’s team was the largest foreign force to arrive on the scene Tuesday.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 273 · confirmed
+- **c22** לפי J., עד ערב יום רביעי שלחו לפחות 19 מדינות יותר מ-2,300 מחלצים לטורקיה.
+  - ציטוט: „At least 19 countries had sent more than 2,300 rescue workers to Turkey by Wednesday night.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 271 · confirmed
+- **c23** לפי J., נשיא ישראל עזר ויצמן התקשר לנשיא טורקיה סולימאן דמירל כדי להציע תמיכה.
+  - ציטוט: „Israeli President Ezer Weizman telephoned his Turkish counterpart Suleyman Demirel to offer his support.“
+  - [J. The Jewish News of Northern California, 20.8.1999](https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/) · שורה 275 · confirmed
+- **c13** לפי JTA, פומרנץ הצטרף ליחידה ב-1989 וכבר היה בעבר באסונות, ובהם טילי סקאד במלחמת המפרץ ב-1991 והמרכז היהודי בבואנוס איירס ב-1994.
+  - ציטוט: „He helped rescue Israelis trapped in buildings hit by Iraqi Scud missiles during the 1991 Gulf War and worked at the bombed-out Jewish community center in Buenos Aires in 1994.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c10** לפי JTA, עד השעה 22:00 ביום שלישי פומרנץ כבר צעד בעיר צ'ינארג'יק שנהרסה ברעידה.
+  - ציטוט: „By 10 p.m. on Tuesday, as Pomeranz took his first steps through the earthquake-ravaged city of Cinarcik, his vacation was a distant memory.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c14** לפי JTA, כמהנדס הראשי של היחידה, תפקידו של פומרנץ היה לברר איך נראו הבניינים לפני שקרסו.
+  - ציטוט: „As chief engineer, Pomeranz’s job was to figure out what the buildings looked like before they collapsed.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c44** לפי ynet, אשכנזי סיפר שהיו כ-100 מחלצים שחולקו לצוותים של זוגות, ושחשש למשוך את הילדה החוצה ופעל לאט.
+  - ציטוט: „היינו כ־100 מחלצים שחולקו לצוותים של זוגות. פתאום זיהינו ילדה קטנה וחלשה“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 20 · confirmed
+- **c6** לפי JTA, המחלצים נרתעו מלהתחיל לקדוח באתר של שירן מחשש לפגוע בה.
+  - ציטוט: „Rescuers were reluctant to start drilling away for fear of hurting her.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c5** לפי JTA, פומרנץ, למרות דרגתו הגבוהה, תפס פטישון והחל לקדוח בעצמו באתר חילוצה של שירן.
+  - ציטוט: „Despite his high rank, he grabbed a jackhammer and began drilling.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c63** לפי מעריב, ערן מגן שימש ב-1999 מפקד פלוגה ב' של פיקוד העורף, פלוגה שהשתתפה בחילוצה של שירן פרנקו.
+  - ציטוט: „מגן, שב־99’ שימש כמפקד פלוגה ב’ של פיקוד העורף, פלוגה שהשתתפה בין היתר בחילוצה של פרנקו“
+  - [מעריב, 2023, חברי משלחת החילוץ בטורקיה מספרים](https://www.maariv.co.il/news/world/Article-979859) · שורה 17 · confirmed
+- **c42** לפי ynet, פרופ' יצחק (איציק) אשכנזי, רופא שהיה בין המחלצים, סיפר שכיוון פנס לעבר זוג עיניים אדומות בחושך ונרתע, ושירן זחלה לאחור מפחד.
+  - ציטוט: „וכשכיוונתי אותו ימינה ראיתי זוג עיניים אדומות, בוהקות בחושך. נרתעתי.“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 14 · confirmed
+- **c43** לפי ynet, אשכנזי סיפר ששירן שמעה ממנו שהוא מישראל ושבא לקחת אותה הביתה.
+  - ציטוט: „אמרתי לך שאני מישראל, שבאתי לקחת אותך הביתה“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 22 · confirmed
+- **c2** לפי JTA, רופאים אמרו ששירן פרנקו הייתה מיובשת אך במצב טוב כשהגיעו אליה מוקדם בבוקר יום שבת.
+  - ציטוט: „Doctors said Shiran Franco was dehydrated but in good condition when they reached her early Saturday morning.“
+  - [JTA, ארכיון, אוגוסט 1999](https://www.jta.org/archive/israeli-rescue-teams-saved-a-9-year-old-israeli-girl) · שורה 2 · confirmed
+- **c15** לפי JTA, חיילים רבים פרצו בבכי כששירן פרנקו הוצאה מההריסות, ואילו פומרנץ הגיב במקצועיות קרירה.
+  - ציטוט: „Many of the soldiers broke down in tears when Franco was dramatically pulled out, but Pomeranz reacted with the same stoic professionalism“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c40** לפי ynet, שירן שרדה חמישה ימים מתחת להריסות, ואחיה התאום אריה, אביה יצחק וסביה סמי ומרים נהרגו; רק היא ואמה איריס ניצלו.
+  - ציטוט: „שירן שרדה בנס חמישה ימים ארוכים מתחת להריסות. אחיה התאום אריה, אביה יצחק, סבה וסבתה סמי ומרים - נהרגו. רק היא ואמה, איריס, ניצלו.“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 16 · confirmed
+- **c49** לפי Dei'ah veDibur, אמה של שירן, איריס, היחידה ששרדה מלבדה, חולצה אחרי 36 שעות.
+  - ציטוט: „Only her mother Iris survived, rescued after 36 hours.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 17 · confirmed
+- **c50** לפי Dei'ah veDibur, שירן לא השתתפה בלוויות ביום שני כי טרם נאמר לה על מות בני משפחתה.
+  - ציטוט: „The levayas were held on Monday, though Shiran did not participate as she had not yet been told of the deaths.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 17 · confirmed
+- **c25** לפי ה-Christian Science Monitor, כוחות צה"ל הצילו 12 בני אדם אחרי רעידת האדמה באוגוסט בטורקיה, וצוותי חילוץ טורקיים וזרים רבים פנו אליהם להכוונה.
+  - ציטוט: „This August, the IDF's expertise allowed them to save 12 people after Turkey's catastrophic earthquake, which had Turkish and many foreign rescue teams looking to the Israelis for direction on how best to do the job.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 8 · confirmed
+- **c52** לפי Dei'ah veDibur, ביום שני, שישה ימים אחרי הרעידה, חילצו אנשי הצוות הישראלי ילד טורקי בן שלוש, איסמאיל צ'ימן, בצ'ינארג'יק.
+  - ציטוט: „Monday afternoon, six days after the earthquake, Israeli team members also pulled out a three-year-old Turkish boy from beneath the ruins.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 19 · confirmed
+- **c53** לפי Dei'ah veDibur, אביו ושלוש אחיותיו של איסמאיל נהרגו, והוא שהה יותר משישה ימים לבדו מתחת למרפסת שקרסה.
+  - ציטוט: „The boy, Ismail Cimen, whose father and three sisters were killed in the quake, spent more than six days alone in a dark nook under a collapsed balcony.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 20 · confirmed
+- **c66** לפי ישראל היום, פרץ סיפר שהיחידה חילצה בטורקיה אדם שהיה כלוא שלושה ימים בבניין בן ארבע קומות, בלי אוכל או מים.
+  - ציטוט: „מצאנו אותו לבסוף, הוא היה שלושה ימים כלוא מתחת לבניין בלי אוכל או מים“
+  - [ישראל היום, החילוץ הדרמטי](https://www.israelhayom.co.il/article/685043?amp=1) · שורה 11 · confirmed
+- **c34** לפי ה-Irish Times, ילדה טורקייה בת 11 שנקברה חיה מתחת להריסות חולצה על ידי חיילים ישראלים בצ'ינארג'יק, והם חפרו 17 שעות כדי להגיע אליה.
+  - ציטוט: „An 11-year-old Turkish girl buried alive beneath the rubble was rescued yesterday by Israeli soldiers. They dug for 17 hours to reach the girl“
+  - [Irish Times, אוגוסט 1999](https://www.irishtimes.com/culture/girl-11-rescued-after-17-hour-dig-1.218898) · שורה 3 · confirmed
+- **c35** לפי ה-Irish Times, רופא בצוות הישראלי אמר שמפתיע שהילדה הטורקייה שרדה.
+  - ציטוט: „"It's surprising that she managed to survive," said one member of the Israeli team, a doctor.“
+  - [Irish Times, אוגוסט 1999](https://www.irishtimes.com/culture/girl-11-rescued-after-17-hour-dig-1.218898) · שורה 4 · confirmed
+- **c36** לפי JTA מ-1 בפברואר 2000, אליף גונדוז בת ה-11 ביליתה ארבעה ימים לכודה מתחת להריסות בצ'ינארג'יק לפני שצוות החילוץ הגיע אליה.
+  - ציטוט: „Alif Gondoz, 11, spent four days trapped beneath rubble in the city of Cinarcik before the rescue team reached her.“
+  - [JTA, 1.2.2000](https://www.jta.org/2000/02/01/default/quake-survivor-reunited-with-israeli-rescuers) · שורה 3 · confirmed
+- **c37** לפי JTA, גונדוז איבדה את כל משפחתה הקרובה ברעידה והגיעה לישראל עם שתי דודות להמשך שיקום.
+  - ציטוט: „Gondoz, who lost all of her immediate family in the quake, arrived in Israel this week accompanied by two aunts to continue her rehabilitation.“
+  - [JTA, 1.2.2000](https://www.jta.org/2000/02/01/default/quake-survivor-reunited-with-israeli-rescuers) · שורה 4 · confirmed
+- **c38** לפי JTA, גונדוז הובאה לישראל על ידי הג'וינט האמריקאי, שמעניק סיוע הומניטרי מתמשך לנפגעי הרעידה בטורקיה.
+  - ציטוט: „Gondoz was brought to Israel by the American Jewish Joint Distribution Committee, which has provided ongoing humanitarian aid to earthquake victims in Turkey.“
+  - [JTA, 1.2.2000](https://www.jta.org/2000/02/01/default/quake-survivor-reunited-with-israeli-rescuers) · שורה 5 · confirmed
+- **c11** לפי JTA, פומרנץ מספר שהאוכלוסייה הטורקית המקומית הייתה מוצפת הכרת תודה על עבודת החיילים הישראלים.
+  - ציטוט: „Pomeranz recalls how the local Turkish population was overwhelmed with gratitude by the work done by the Israeli troops.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c12** לפי JTA, עשרות אזרחים טורקים מריעים מחאו כפיים לכל חילוץ מוצלח והריעו לחיילים כשיצאו הביתה.
+  - ציטוט: „Dozens of cheering Turkish citizens applauded each successful rescue and cheered gratefully as the soldiers headed for home.“
+  - [JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey](https://jta.org/?p=402267) · שורה 2 · confirmed
+- **c55** לפי Dei'ah veDibur, צוותי החילוץ ורופאי הצבא קיימו בצ'ינארג'יק טקס אזכרה ל-11 ישראלים ולעשרות אלפי טורקים שנהרגו.
+  - ציטוט: „In Cinarcik, the IDF rescue teams and army doctors held a memorial service for the 11 Israelis and tens of thousands of Turks who perished.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 22 · confirmed
+- **c54** לפי Dei'ah veDibur, ישראל הציעה לשקם חלק מהאזור שנפגע ברעידה.
+  - ציטוט: „Israel offered to rehabilitate part of the area damaged by the earthquake.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 13 · confirmed
+- **c33** לפי ה-Christian Science Monitor, מאמצי הסיוע של צה"ל משמשים סוג של דיפלומטיה שקטה עבור ישראל ברחבי העולם.
+  - ציטוט: „And such efforts are acting as a sort of quiet diplomacy for Israel around the globe.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 7 · confirmed
+- **c32** לפי ה-Christian Science Monitor, בפיגוע בשגרירות ארה"ב בנאירובי באוגוסט 1998 ישראל השתלטה על מבצע החיפוש וההצלה.
+  - ציטוט: „When terrorists blew up the US Embassy in Nairobi, Kenya, in August 1998, killing 257 people, it was Israel that took control of the search-and-rescue operation.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 8 · confirmed
+- **c64** לפי מעריב, חילוצה של שירן פרנקו נצרב בזיכרון הישראלי בזכות התמונות המרגשות.
+  - ציטוט: „ונצרבה גם בזיכרון הישראלי בזכות התמונות המרגשות של חילוצה של הילדה שירן פרנקו“
+  - [מעריב, 2023, חברי משלחת החילוץ בטורקיה מספרים](https://www.maariv.co.il/news/world/Article-979859) · שורה 8 · confirmed
+- **c67** לפי ישראל היום, פרץ זכה לאות הוקרה על פועלו באירוע.
+  - ציטוט: „במשך כמה שנים שמרו הצדדים על קשר, אך זה לבסוף התנתק. על פועלו באירוע זכה דוד לאות הוקרה.“
+  - [ישראל היום, החילוץ הדרמטי](https://www.israelhayom.co.il/article/685043?amp=1) · שורה 12 · confirmed
+- **c41** לפי ynet מ-2019, מאז הרעידה חלפו 20 שנה ושירן בגרה, שיקמה את חייה, התגייסה לצבא, נישאה והביאה ילדים.
+  - ציטוט: „20 שנה חלפו מאז. היא בגרה. שיקמה את חייה. התגייסה לצבא. נישאה והביאה ילדים.“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 16 · confirmed
+- **c45** לפי ynet, אשכנזי סיפר שבגיל 50 השתחרר מהצבא וקיבל הצעה מאוניברסיטת הרווארד לנהל צוות אסונות וטרור בבית הספר לבריאות הציבור, ושראה בשירן טריגר משמעותי לכך.
+  - ציטוט: „בגיל 50 השתחררתי מהצבא וקיבלתי הצעה מאוניברסיטת הרווארד - לנהל צוות של אסונות וטרור במסגרת בית הספר לבריאות הציבור“
+  - [ynet, 'המלאך שלי ואני'](https://www.ynet.co.il/health/article/5604450) · שורה 25 · confirmed
+- **c30** לפי ה-Christian Science Monitor, כתב הצבאי זאב שיף מהארץ אמר שליחידה טובה אבל היא עולה הון.
+  - ציטוט: „"They have a good unit, but it costs a fortune," says Zeev Schiff, one of Israel's foremost military-affairs reporters at the Haaretz newspaper.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 21 · confirmed
+- **c31** לפי ה-Christian Science Monitor, שיף אמר שעלות מאמץ החילוץ באוגוסט בטורקיה הייתה גבוהה מאוד.
+  - ציטוט: „The cost for the August rescue effort in Turkey, he says, was extremely high.“
+  - [Christian Science Monitor, 15.11.1999, Israel earns a name for rescues](https://www.csmonitor.com/1999/1115/p1s2.html) · שורה 22 · confirmed
+- **c68** לפי ישראל היום, פרץ סיפר שאחרי החזרה מטורקיה הוא וחלק מהחבורה סבלו מטראומה, והוא חזר לתלם רק אחרי חצי שנה.
+  - ציטוט: „היתה לי ולחלק מהחבר'ה טראומה. רק אחרי חצי שנה חזרתי לתלם“
+  - [ישראל היום, החילוץ הדרמטי](https://www.israelhayom.co.il/article/685043?amp=1) · שורה 12 · confirmed
+- **c48** לפי Dei'ah veDibur, הצוות הישראלי הציל ילדה ישראלית בת 9, שירן פרנקו, שהייתה לכודה ארבעה ימים מתחת להריסות; אחיה התאום, אביה וסביה נהרגו.
+  - ציטוט: „There was high drama as the Israeli rescue team saved a 9- year-old Israeli girl, Shiran Franco, who had been trapped for four days beneath rubble.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 17 · confirmed
+- **c58** לפי ynetnews, משלחת חיפוש והצלה ישראלית חילצה אותה אחרי 5 ימים, אך אביה, אחיה וסביה לא שרדו.
+  - ציטוט: „An Israeli search and rescue expedition was dispatched to Turkey and managed to retrieve her after 5 days but her Father, brother and grandparents did not survive.“
+  - [Ynetnews, Israeli survivor of 1999 Turkey earthquake](https://www.ynetnews.com/magazine/article/r1aa7hcni) · שורה 50 · confirmed
+- **c47** לפי Dei'ah veDibur מ-25 באוגוסט 1999, צוותי צה"ל חילצו 12 ניצולים וגילו 146 גופות בשלושה אתרים מאז הגיעו ביום רביעי הקודם.
+  - ציטוט: „The IDF teams rescued 12 survivors and uncovered 146 bodies at three sites since they arrived there last Wednesday.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 14 · confirmed
+- **c56** לפי Dei'ah veDibur, הרשויות הטורקיות העריכו אז שכ-40,000 בני אדם נהרגו, והמספר הסופי עלול להיות גבוה יותר.
+  - ציטוט: „Turkish authorities are now estimating that some 40,000 perished. However, this is not a final number and the final count may be even higher.“
+  - [Dei'ah veDibur, 1999](https://www.chareidi.org/archives5759/kisovo/aquake2.htm) · שורה 16 · confirmed
+- **c60** לפי ynetnews, רעידת 1999 גבתה למעלה מ-18,000 חיים.
+  - ציטוט: „Shiran Franco, who miraculously survived of the 1999 Turkey earthquake which claimed over 18,000 lives“
+  - [Ynetnews, Israeli survivor of 1999 Turkey earthquake](https://www.ynetnews.com/magazine/article/r1aa7hcni) · שורה 41 · confirmed
+
+## מקורות (11)
+
+- **src1** Dei'ah veDibur, 1999 · press · https://www.chareidi.org/archives5759/kisovo/aquake2.htm
+- **src2** JTA, Behind the Headlines: Israeli rescuer dropped everything to save lives amid rubble in Turkey · press · https://jta.org/?p=402267
+- **src3** Ynetnews, Israeli survivor of 1999 Turkey earthquake · press · https://www.ynetnews.com/magazine/article/r1aa7hcni
+- **src4** JTA, ארכיון, אוגוסט 1999 · press · https://www.jta.org/archive/israeli-rescue-teams-saved-a-9-year-old-israeli-girl
+- **src5** Christian Science Monitor, 15.11.1999, Israel earns a name for rescues · press · https://www.csmonitor.com/1999/1115/p1s2.html
+- **src6** מעריב, 2023, חברי משלחת החילוץ בטורקיה מספרים · press · https://www.maariv.co.il/news/world/Article-979859
+- **src7** ynet, 'המלאך שלי ואני' · press · https://www.ynet.co.il/health/article/5604450
+- **src8** J. The Jewish News of Northern California, 20.8.1999 · press · https://jweekly.com/1999/08/20/israel-rescue-team-aids-turkey-quake-victims/
+- **src9** ישראל היום, החילוץ הדרמטי · press · https://www.israelhayom.co.il/article/685043?amp=1
+- **src10** Irish Times, אוגוסט 1999 · press · https://www.irishtimes.com/culture/girl-11-rescued-after-17-hour-dig-1.218898
+- **src11** JTA, 1.2.2000 · press · https://www.jta.org/2000/02/01/default/quake-survivor-reunited-with-israeli-rescuers
+
+## תמונות (6)
+
+- **m1** מפת עוצמות הרעידה של רעידת האדמה ב-17 באוגוסט 1999 במערב טורקיה, עם אזור הקרע סביב איסטנבול ואיזמיט.
+  - מקור: https://commons.wikimedia.org/wiki/File:1999_%C4%B0zmit_earthquake.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC0
+- **m2** ערימת הריסות בין בניינים בקומות באזור ילובה אחרי הרעידה; בניין אחד קרס כולו.
+  - מקור: https://commons.wikimedia.org/wiki/File:August_17%2C_1999_Izmit_earthquake_Yalova.jpg · Wikimedia Commons · קרדיט: NOAA National Geophysical Data Center · רישיון: Public domain
+- **m3** בניין צהוב נטוי וקרוס חלקית ליד בית לבנים שנשאר עומד, בכביש בין אדאפזארי לדוזג'ה.
+  - מקור: https://commons.wikimedia.org/wiki/File:August_17%2C_1999_Izmit_earthquake_Duzce.jpg · Wikimedia Commons · קרדיט: NOAA National Geophysical Data Center · רישיון: Public domain
+- **m4** עמוד בטון שנסדק ונהרס במפעל ליד איזמיט, וגבר מחזיק לוח עם הכיתוב "Factory near Izmit".
+  - מקור: https://commons.wikimedia.org/wiki/File:August_17%2C_1999_Izmit_earthquake_Kocaeli.jpg · Wikimedia Commons · קרדיט: NOAA National Geophysical Data Center · רישיון: Public domain
+- **m5** בניין מגורים נוטה בחדות ושברי בניין הרוס סמוכים בדגירמנדרה שבחוף, וקבוצת אנשים עומדת ברחוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:August_17%2C_1999_Izmit_earthquake_Degirmendere.jpg · Wikimedia Commons · קרדיט: NOAA National Geophysical Data Center · רישיון: Public domain
+- **m6** בניין בית ספר ביובג'יק שקירותיו קרסו וחושפים כיתה עם ספסלים ולוח, ושברי חלונות ומעקה מוטלים בחזית.
+  - מקור: https://commons.wikimedia.org/wiki/File:August_17%2C_1999_Izmit_earthquake_Yuvacik.jpg · Wikimedia Commons · קרדיט: NOAA National Geophysical Data Center · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m7** כתבה של כאן 11 חוזרת לחילוץ הדרמטי של שירן פרנקו ולמשפחה שנקברה מתחת למבנה שקרס ברעידת האדמה בטורקיה. · https://www.youtube.com/watch?v=3xKTGAyYzkw · כאן | חדשות - תאגיד השידור הישראלי
+- **m8** מבזק חדשות מיוחד של "מבט" מ-21.8.1999, בהגשת גלעד עדין, על חילוץ הילדה שירן פרנקו מהריסות הרעידה בטורקיה. · https://www.youtube.com/watch?v=WIFbiGsqnBM · Dinostalgic 90'
+- **m9** סיכום חדשות ערוץ 2 מ-17.8.1999 על רעידת האדמה במחוז איזמיט ועל משלחת החילוץ שישראל שלחה. · https://www.youtube.com/watch?v=vDl-IjMCTII · החדשות הישנות
+- **m10** מהדורת "מהיום למחר" מ-19.8.1999 עם דיווח מטורקיה על רעידת האדמה. · https://www.youtube.com/watch?v=Q3BxaQgXGEA · קלטות מכוסות אבק
+- **m11** סרט של פיקוד העורף על משלחת החילוץ שלו לטורקיה באוגוסט 1999. · https://www.youtube.com/watch?v=xVmhtpPkK6A · פיקוד העורף - הערוץ הרשמי
+
+## מחלוקות (3)
+
+- כמה ימים הייתה שירן לכודה מתחת להריסות?
+  - JTA, בדיווח מאוגוסט 1999: ארבעה ימים ‹c1›
+  - Dei'ah veDibur: ארבעה ימים ‹c48›
+  - JTA, בכתבה על אופר פומרנץ: חמישה ימים ‹c3›
+  - ynet: חמישה ימים ‹c40›
+  - ynetnews: 5 ימים ‹c58›
+- כמה גופות הוציאה היחידה הישראלית מההריסות?
+  - JTA: 156 גופות ‹c4›
+  - Dei'ah veDibur, ב-25 באוגוסט 1999: 146 גופות, בשלושה אתרים ‹c47›
+- כמה בני אדם נהרגו ברעידה?
+  - J., ב-20 באוגוסט 1999: לפחות 3,500 הרוגים ו-16,000 פצועים ‹c18›
+  - Dei'ah veDibur: הרשויות הטורקיות העריכו אז כ-40,000 הרוגים, ואמרו שהמספר עלול לעלות ‹c56›
+  - ynet: יותר מ-17 אלף הרוגים וכ-44 אלף פצועים ‹c46›
+  - ynetnews: למעלה מ-18,000 הרוגים ‹c60›
+
+## מה לא נמצא
+
+- הדף לא יודע כמה עלה מבצע החילוץ: שיף אמר רק שהעלות הייתה גבוהה מאוד
+- הדף לא יודע אם הצעתה של ישראל לשקם חלק מהאזור יצאה לפועל
+- הדף לא יודע איך נמשך השיקום של אליף גונדוז בישראל
+
+## הערות מהדרך
+
+- מחלוקת שנרשמה במחקר: גיל הילדה: רוב המקורות כותבים 9 (שירן פרנקו), פוסט אחד מ-1999 כותב 10, ו-Irish Times מתאר ילדה טורקית בת 11 שחולצה אחרי 17 שעות.
+- מחלוקת שנרשמה במחקר: משך הכליאה של שירן: ארבעה ימים לפי דיווחים אחדים, חמישה ימים לפי JTA ו-ynet.
+- מחלוקת שנרשמה במחקר: לא ברור אם הילדה שבכותרת היא שירן פרנקו או ילדה אחרת. צריך לוודא מול המקורות לפני הכתיבה.
+- מחלוקת שנרשמה במחקר: לא נמצא מקור ראשוני רשמי, כמו דו"ח של פיקוד העורף או של משרד החוץ, על מספר המחולצים. הדיווחים נעים בין 12 ל-14.

@@ -1,0 +1,275 @@
+# דף מידע: IsraAID שלח 20 אנשי חילוץ, סיוע וטראומה לרעידת האדמה באמטריצ'ה שבאיטליה
+
+`israaid-amatrice-earthquake-2016` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (60)
+
+- **c61** לפי אתר IsraAID, הארגון הוא ארגון הומניטרי בין-לאומי שאינו ממשלתי ומבוסס בישראל; הוא הוקם ב-2001 ופעל, לפי האתר, ביותר מ-60 מדינות.
+  - ציטוט: „IsraAID is an international non-governmental humanitarian aid organization based in Israel. Since we were founded in 2001, our teams have worked“
+  - [IsraAID, האתר הרשמי](https://www.israaid.org/) · שורה 5 · confirmed
+- **c9** לפי דוח של IsraAID, ב-24 באוגוסט 2016 פקדה את מרכז איטליה רעידת אדמה בעוצמה 6.2, שבה נהרגו 296 בני אדם ונעקרו כ-4,000.
+  - ציטוט: „On August 24, 2016, a 6.2 magnitude earthquake struck central Italy, killing 296 people and displacing some 4,000 individuals.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 11 · confirmed
+- **c29** לפי Israel21c, ארגון הסיוע הישראלי שלח משלחת של 20 איש, כולל חוליית חיפוש והצלה, עובדי סיוע ומומחי טראומה, בלילה של 25 באוגוסט.
+  - ציטוט: „sent a 20-member delegation including a search-and-rescue squad, relief workers and trauma specialists to Italy on the night of August 25.“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 5 · confirmed
+- **c31** לפי Israel21c, הישראלים בנו מחנות מחסה זמניים, חילקו מזון ופריטים אחרים וייעצו למשפחות שכולות ולצוותי הצלה איטלקיים שסבלו מתשישות ומלחץ חריף.
+  - ציטוט: „The Israelis have been building temporary shelter camps, distributing food and non-food items, and providing counseling to grieving families as well as to Italian rescue teams suffering from burnout and acute stress.“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 12 · confirmed
+- **c13** לפי IsraAID, מאז 2016 הארגון נשאר בשטח ופועל עם השותפה Legacoop Lazio לחיזוק מוכנות לאסונות וחוסן בקהילה.
+  - ציטוט: „Since 2016, IsraAID has remained on the ground working with our partner, Legacoop Lazio, to bolster disaster readiness measures and improve resiliency within the community“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 12 · confirmed
+- **c4** IsraAID הודיע שישלח מיד צוות סיוע והצלה לאזורים שנפגעו במרכז איטליה, עם מיקוד בעיירות אמטריצ'ה, פסקארה דל טרונטו ואקומולי.
+  - ציטוט: „IsraAID will immediately send a disaster response and relief team to the affected areas in Central Italy, focusing on the towns of Amatrice, Pescara del Tronto, and Accumoli.“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 26 · confirmed
+- **c23** לפי ה-Jerusalem Post ב-27 באוגוסט 2016, IsraAID שלח צוות של 20 איש, אנשי חיפוש והצלה, סיוע וטראומה, והוא ארגון הסיוע ההומניטרי הזר היחיד בשטח.
+  - ציטוט: „IsraAid has dispatched a 20-member staff of search and rescue, relief and trauma specialists, and is currently the only foreign humanitarian non-profit, non-governmental aid organization on the ground.“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · שורה 23 · confirmed
+- **c14** לפי IsraAID, הסניף המקומי של Legacoop בלאציו והארגון הקימו יחד את CoopAID, קולקטיב לשיפור מערכות בריאות הנפש והתמיכה הפסיכוסוציאלית.
+  - ציטוט: „came together and created CoopAID-- a collective focused on improving the mental health and psychosocial support systems to continue the processing efforts since 2016“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 6 · confirmed
+- **c42** לפי Ynetnews (Reuters), מוקד הרעידה היה בקומונה אקומולי, ולפחות 40 רעידות משנה הורגשו בערים כמו רומא, נאפולי ופירנצה.
+  - ציטוט: „The epicenter was located in the commune of Accumoli, and at least 40 aftershocks were felt in cities such as Rome, Naples, and Florence.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 16 · confirmed
+- **c2** לפי IsraAID, בשעות הראשונות לאחר הרעידה הרשויות התקשו להגיע לאזור הכפרי ולא היה ברור כמה אנשים עדיין קבורים.
+  - ציטוט: „Authorities are struggling to reach the rural area, and there are no clear indications of the number of people still buried.“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 24 · confirmed
+- **c27** לפי ה-Jerusalem Post, היו דיווחים על קולות ניצולים מתחת להריסות, אך בגלל מרחק האזור חסר לפקידים לעיתים ציוד כבד להזזת האבנים הגדולות.
+  - ציטוט: „There were multiple reports of voices of survivors coming from deep under the rubble, but because of the remoteness of the area, officials often lacked the heavy equipment to remove the biggest stones.“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · שורה 30 · confirmed
+- **c45** לפי Ynet בצהרי יום הרעידה, מספר ההרוגים עלה ל-38 וכ-150 בני אדם היו נעדרים.
+  - ציטוט: „מספר ההרוגים ברעידת האדמה במרכז איטליה עלה בצהריים (יום ד') ל-38, אבל כ-150 בני אדם נעדרים“
+  - [Ynet, אוגוסט 2016](https://www.ynet.co.il/articles/mobile/0,7340,L-4845705,00.html) · שורה 3 · confirmed
+- **c32** לפי Israel21c ב-28 באוגוסט 2016, באמטריצ'ה לבדה נהרגו 230 תושבים ותיירים.
+  - ציטוט: „In the town of Amatrice alone, 230 residents and tourists have lost their lives.“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 9 · confirmed
+- **c33** לפי Israel21c ב-28 באוגוסט 2016, ספירת ההרוגים באזור כולו עמדה על 290; הקורבן הצעיר בן חמישה חודשים והמבוגר בן 93.
+  - ציטוט: „Throughout the affected region, including Rome, the count now stands at 290 dead; the youngest victim was five months old and the oldest was 93.“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 10 · confirmed
+- **c11** לפי דוח של IsraAID, 296 בני אדם נהרגו ויותר מ-4,000 נעקרו מבתיהם באזורי לאציו, מארקה, אומבריה ואברוצו.
+  - ציטוט: „296 people lost their lives, and more than 4,000 were displaced in the regions of Lazio, Marche, Umbria and Abruzzo.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 26 · confirmed
+- **c3** לפי IsraAID, לאחר הנזק הנרחב ורעידות המשנה היה חשש לפגיעה נפשית בילדים ובקהילות כולן.
+  - ציטוט: „After extensive damage and continued aftershocks, there are also fears of psychological impacts on children and communities at large.“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 24 · confirmed
+- **c6** לפי IsraAID, הצוות התכנן להתמקד בשלוש פעולות: חיפוש והצלה, סיוע חירום ותמיכה פסיכוסוציאלית.
+  - ציטוט: „team will focus on the following three activities: 1. Search and Rescue 2. Emergency Aid 3. Psychosocial Support“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 26 · confirmed
+- **c10** לפי דוח של IsraAID, צוות החירום של הארגון הגיע פחות מ-36 שעות אחרי הרעידה, עם אנשי חיפוש והצלה לאיתור ניצולים ומומחי תמיכה פסיכוסוציאלית.
+  - ציטוט: „emergency response team arrived less than 36 hours after the earthquake hit, bringing search and rescue professionals to locate survivors“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 26 · confirmed
+- **c24** לפי מנהל ומייסד IsraAID שחר זהבי, הארגון הצליח לשלוח את הצוות בזכות תמיכת קרן משפחת טד אריסון.
+  - ציטוט: „IsraAID was able to send the team thanks to the support of The Ted Arison Family Foundation“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 7 · confirmed
+- **c57** לפי The Jewish Link, נתניהו הציע לשלוח לאיטליה צוותי החלמה וחיפוש והצלה מצה"ל.
+  - ציטוט: „He also offered to send recovery and search-and-rescue teams from the Israeli military.“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · שורה 8 · confirmed
+- **c25** לפי ה-Jerusalem Post, הצוות לבוש בכחול וכתום ופועל לצד עמיתיו האיטלקים.
+  - ציטוט: „The team, wearing blue and orange, is working alongside their local Italian counterparts.“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · שורה 24 · confirmed
+- **c50** לפי חבר צוות IsraAID, אחד ממחסי הקהילה הוקם בתוך 24 שעות מהרעידה.
+  - ציטוט: „Gabiza headed to one of the community shelters that was erected within 24 hours of the quake.“
+  - [eJewishPhilanthropy, 2016](https://ejewishphilanthropy.com/israaid-is-building-shelters-and-providing-emotional-support-in-italy) · שורה 6 · confirmed
+- **c49** לפי eJewishPhilanthropy, סקאי הוא כפר קטן שרוב תושביו קשישים, ולפחות 80 תושבים חיפשו מקלט במחסה הקהילתי.
+  - ציטוט: „Scai is a small village with the vast majority of residents being elderly. At least 80 residents are now seeking safety in the community shelter.“
+  - [eJewishPhilanthropy, 2016](https://ejewishphilanthropy.com/israaid-is-building-shelters-and-providing-emotional-support-in-italy) · שורה 10 · confirmed
+- **c47** לפי חבר צוות IsraAID מיקי נועם אלון, הנס גבריאלה גביזה, בן 82, ישן בביתו כשהרעידה פגעה, חלק מביתו קרס והקירות נסדקו.
+  - ציטוט: „Gabiza was asleep at home when the quake hit leaving part of his house completely collapsed and walls filled with cracks.“
+  - [eJewishPhilanthropy, 2016](https://ejewishphilanthropy.com/israaid-is-building-shelters-and-providing-emotional-support-in-italy) · שורה 5 · confirmed
+- **c48** לפי חבר צוות IsraAID מיקי נועם אלון, חבר צוות של הארגון עזר לגביזה למצוא מקום לשבת והביא לו שמיכה חמה ומים.
+  - ציטוט: „Immediately an IsraAID team member helped him to find a place to sit, offered him a warm blanket and some water.“
+  - [eJewishPhilanthropy, 2016](https://ejewishphilanthropy.com/israaid-is-building-shelters-and-providing-emotional-support-in-italy) · שורה 8 · confirmed
+- **c37** לפי Ynetnews, הפסיכולוגית סילבנה ווינר, שנולדה ברומא ועלתה לישראל בגיל 20, הייתה בין הראשונים שגויסו לצוות.
+  - ציטוט: „psychologist Silvana Winer who was born in Rome and immigrated to Israel at age 20.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 12 · confirmed
+- **c38** לפי Ynetnews, באמטריצ'ה ווינר פועלת בתיאום הדוק עם הצלב האדום המקומי ועם הצוות הרפואי של הקרבינייריה.
+  - ציטוט: „Winer works in close coordination with the local Red Cross and the Medical Personal of the Italian Carabinieri.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 17 · confirmed
+- **c39** לפי Ynetnews, תפקידה של ווינר לעבוד לצד צוותי ההצלה בעת שחושפים גופות ולסייע למשפחות לזהות את יקיריהן שנקברו תחת ההריסות.
+  - ציטוט: „Her role is to work side by side with the rescue teams as they uncover bodies and assist families to identify loved ones trapped under the ruins.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 17 · confirmed
+- **c40** לפי Ynetnews, צוות מטפלי הטראומה של IsraAID ליווה משפחות בכל התהליך, מזיהוי הגופות ועד החלטות על קבורה והלוויה.
+  - ציטוט: „dedicated team of professional trauma therapists assists families throughout the process from the identification of bodies to decisions about the burial and funeral arrangements“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 25 · confirmed
+- **c53** לפי JTA, IsraAID הביא מישראל לאיטליה צוות פסיכולוגים שהוכשרו להתמודדות עם השלכות הפרעת דחק פוסט-טראומטית.
+  - ציטוט: „IsraAID brought to Italy from Israel a team of psychologists trained in dealing with the effects of Post Traumatic Stress Disorder.“
+  - [The Forward, 2016](https://forward.com/news/breaking-news/359144/italian-jews-and-israel-help-homeless-earthquake-victims/) · שורה 14 · confirmed
+- **c7** לפי IsraAID, במצבים כאלה תמיכה פסיכו-סוציאלית מוקדמת קריטית להחלמה ולמניעת טראומה.
+  - ציטוט: „In these situations, early psycho-social support is critical to both recovery and trauma-prevention.“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 28 · confirmed
+- **c41** לפי Ynetnews, תמיכה פסיכו-סוציאלית וייעוץ אבל חיוניים לקידום חוסן קהילתי ולמניעת הפרעת דחק פוסט-טראומטית, אף שלעיתים מתעלמים מהם.
+  - ציטוט: „psycho-social support and grief counseling are crucial in helping to promote community resiliency and in preventing Post Traumatic Stress Disorder (PTSD).“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 29 · confirmed
+- **c28** לפי ה-Jerusalem Post, הקהילה היהודית הגדולה באיטליה, ברומא, פתחה מבצע תרומות דם והתחייבה לגייס כסף לנפגעי הרעידה.
+  - ציטוט: „largest Jewish community began a blood drive and vowed to raise money to help the victims of the quake“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · שורה 26 · confirmed
+- **c51** לפי JTA, משלחת של איגוד הקהילות היהודיות באיטליה (UCEI) ו-IsraAID ביקרה באזור הרעידה וחילקה שמיכות termיות, מעילים, נעליים ותנורים ניידים.
+  - ציטוט: „A delegation from the Union of Italian Jewish Communities, or UCEI, and IsraAID visited the earthquake zone in recent days and delivered thermal blankets, jackets, shoes, portable heaters and other material“
+  - [The Forward, 2016](https://forward.com/news/breaking-news/359144/italian-jews-and-israel-help-homeless-earthquake-victims/) · שורה 11 · confirmed
+- **c12** לפי דוח של IsraAID, הארגון מחויב מאז לתמיכה בהתאוששות לטווח ארוך של אמטריצ'ה והסביבה.
+  - ציטוט: „Since then, IsraAID has been committed to supporting the long-term recovery of Amatrice and the surrounding area.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 26 · confirmed
+- **c15** לפי IsraAID, צוות הארגון באמטריצ'ה הפעיל "play-mobile" שנוסע מבית ספר לבית ספר ומציע לילדים מרחב בטוח להביע את רגשותיהם.
+  - ציטוט: „The play-mobile travels from school to school, offering a safe space for children to play out ther feelings“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 15 · confirmed
+- **c17** לפי IsraAID, חלק גדול מהפרויקט מתמקד בשיפור היכולת של מנהיגים מקומיים, בעיקר עובדים סוציאליים ומטפלים, לתמוך באוכלוסייה פגיעה אם יתרחש משבר נוסף.
+  - ציטוט: „Much of the project focuses on improving the capacity of the local leaders, especially social workers and therapists, to support vulnerable members of the population should another crisis strike.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 13 · confirmed
+- **c18** לפי IsraAID, ביחד עם הפדרציה השיתופית Legacoop תוכננה הכשרה שנועדה לתת תמיכה ארוכת טווח ל-30 מתנדבים בטכניקות תמיכה נפשית וקידום החלמה.
+  - ציטוט: „implement a training program to provide long-term, sustainable support to 30 volunteers, focusing on psychological support techniques and mechanisms to promote recovery.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 42 · confirmed
+- **c19** לפי IsraAID, פרויקט CoopAID הוצג במושב המליאה של הכנס הלאומי של Legacoop שנערך ברומא באפריל.
+  - ציטוט: „This project was featured in the plenary session of the recent Legacoop National Conference, hosted in Rome in April“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 7 · confirmed
+- **c8** לפי GlobalGiving, הפרויקט גייס יחד עם מקורות מימון נוספים די כסף למימון הפעילויות המתוכננות ואינו מקבל עוד תרומות.
+  - ציטוט: „Combined with other sources of funding, this project raised enough money to fund the outlined activities and is no longer accepting donations.“
+  - [GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID](https://www.globalgiving.org/projects/italy-earthquake-response/) · שורה 47 · confirmed
+- **c20** אנה, עובדת סוציאלית ומנהלת הפרויקט ב-Legacoop Sociali Lazio, אמרה שההכשרה סייעה להעצים את משאבי הקואופרטיבים ואת הרשת בין אנשי הצוות.
+  - ציטוט: „This training has helped enhance the resources of the cooperatives, facilitating new paths and the network between the staff.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 37 · confirmed
+- **c21** מסימו, עובד סוציאלי מקלבריה, אמר שההכשרה של IsraAID עזרה למשתתפים להבין איך לנהל את הרגשות שלהם ושל אנשים במצבי אסון טבע.
+  - ציטוט: „You have helped us understand how things shoud be done, how to manage our emotions and those of the people facing situations of natural calamity.“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · שורה 35 · confirmed
+- **c26** לפי ה-Jerusalem Post ב-27 באוגוסט 2016, לפחות 281 בני אדם מתו ועוד מאות נעדרים.
+  - ציטוט: „At least 281 people died and hundreds more remain missing.“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · שורה 28 · confirmed
+- **c58** לפי The Jewish Link מ-1 בספטמבר 2016, נהרגו לפחות 267 בני אדם, יותר ממחציתם באמטריצ'ה.
+  - ציטוט: „killing at least 267 people. Over half of the confirmed fatalities were in Amatrice, a historic hilltop town that was brimming with visitors“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · שורה 6 · confirmed
+- **c34** לפי Israel21c, רשות ההגנה האזרחית האיטלקית מסרה ש-2,500 איש שוכנו במחנות לעקורים לאחר שבתיהם נהרסו.
+  - ציטוט: „said 2,500 people are sheltered in displaced-persons camps after their homes were destroyed.“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 11 · confirmed
+- **c59** לפי The Jewish Link, בהתאם לרשויות באיטליה כ-2,100 איש מצאו מקלט במחנות זמניים ליד האזורים שנפגעו.
+  - ציטוט: „Some 2,100 people have taken refuge in temporary camps near the affected areas, according to Italian authorities.“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · שורה 7 · confirmed
+- **c46** לפי Ynet ביום הרעידה, כ-2,500 בני אדם נותרו ללא קורת גג באמטריצ'ה והרשויות פרסו אוהלים ופינו חלק מהם לערים אחרות.
+  - ציטוט: „כ-2,500 בני אדם נותרו ללא קורת גג באמטריצ'ה, והרשויות פורסות באזור אוהלים ומפנות חלק מחסרי הבית לערים אחרות במרכז איטליה“
+  - [Ynet, אוגוסט 2016](https://www.ynet.co.il/articles/mobile/0,7340,L-4845705,00.html) · שורה 5 · confirmed
+- **c44** לפי Ynet ביום הרעידה, ישראל הציעה סיוע לאיטליה, אך איטליה הודתה על ההצעה והבהירה שאינה זקוקה לו כעת.
+  - ציטוט: „ישראל הציעה הבוקר לאיטליה סיוע בעקבות הרעש, אך איטליה הודתה על ההצעה והבהירה כי היא אינה זקוקה כעת לסיוע.“
+  - [Ynet, אוגוסט 2016](https://www.ynet.co.il/articles/mobile/0,7340,L-4845705,00.html) · שורה 16 · confirmed
+- **c56** לפי The Jewish Link, לאחר הצעות סיוע של ראש הממשלה נתניהו והנשיא ריבלין הגיע לאיטליה ארגון סיוע ישראלי המתמחה בהתמודדות עם אסונות.
+  - ציטוט: „Following offers of aid from Israeli Prime Minister Benjamin Netanyahu and President Reuven Rivlin, an Israeli humanitarian group specializing in disaster response has arrived in Italy“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · שורה 4 · confirmed
+- **c30** לפי Israel21c ב-28 באוגוסט 2016, צוות IsraAID הוא כרגע הקבוצה הזרה היחידה מסוגה שעוזרת לעמיתים האיטלקים בשטח.
+  - ציטוט: „the IsraAID team currently is the only foreign group of its kind helping Italian counterparts on the ground in the wake of a 6.2 magnitude earthquake“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · שורה 6 · confirmed
+- **c35** לפי Ynetnews (Reuters) מ-29 באוגוסט 2016, IsraAID, ארגון הסיוע הבינלאומי הישראלי, היה הראשון בשטח באיטליה אחרי הרעידה.
+  - ציטוט: „IsraAID, the Israeli international aid organization, was the first on the ground in Italy after the devastating earthquake there on August 24“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 4 · confirmed
+- **c36** לפי Ynetnews, אנשי החירום של IsraAID היו בכוננות כבר בתוך שעות מהרעידה, והארגון היה ארגון הסיוע הזר הראשון בשטח.
+  - ציטוט: „IsraAID was the first foreign aid organization on the ground in Italy to help survivors.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · שורה 7 · confirmed
+- **c55** לפי The Jewish Link (TheTower) מ-1 בספטמבר 2016, צוות IsraAID בן 20 החברים היה ארגון הסיוע ההומניטרי הזר הראשון שעזר לעמיתים המקומיים באפיצנטר.
+  - ציטוט: „was the first foreign humanitarian NGO to help local counterparts with recovery efforts at the earthquake epicenter, Jewish Philanthropy reported.“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · שורה 5 · confirmed
+- **c-aud-20261127-2** Israel21c: המשלחת נשלחה בלילה של 25 באוגוסט
+  - ציטוט: „to Italy on the night of August 25“
+  - [Israel21c, IsraAID sends help to earthquake-struck Italy, 2016](https://archive.israel21c.org/?p=78524) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** דוח של IsraAID: הצוות הגיע פחות מ-36 שעות אחרי הרעידה
+  - ציטוט: „arrived less than 36 hours after the earthquake hit“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** לפי IsraAID, בשנים שאחרי 2016 נשאר הארגון בשטח ופעל עם השותפה Legacoop Lazio לחיזוק המוכנות לאסונות והחוסן בקהילה.
+  - ציטוט: „Since 2016, IsraAID has remained on the ground working with our partner, Legacoop Lazio“
+  - [GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017](https://www.globalgiving.org/projects/italy-earthquake-response/reports/) · audit 2026-11-27 · confirmed
+- **c-aud-20261128-1** Jerusalem Post: ב-27 באוגוסט 2016 היה הארגון ההומניטרי הזר הלא-ממשלתי היחיד בשטח
+  - ציטוט: „is currently the only foreign humanitarian non-profit, non-governmental aid organization on the ground“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** Ynetnews: הארגון הזר הראשון בשטח באיטליה
+  - ציטוט: „IsraAID was the first foreign aid organization on the ground in Italy to help survivors.“
+  - [Ynetnews, 2016](https://www.ynetnews.com/articles/0,7340,L-4847702,00.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Jerusalem Post: ב-27 באוגוסט 2016 היה הארגון ההומניטרי הזר הלא-ממשלתי היחיד בשטח
+  - ציטוט: „is currently the only foreign humanitarian non-profit, non-governmental aid organization on the ground“
+  - [Jerusalem Post, אוגוסט 2016](https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** JewishLink: הארגון ההומניטרי הזר הלא-ממשלתי הראשון שסייע במוקד הרעידה
+  - ציטוט: „was the first foreign humanitarian NGO to help local counterparts with recovery efforts at the earthquake epicenter“
+  - [The Jewish Link, 2016](https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** IsraAID, האתר הרשמי · organisation · https://www.israaid.org/
+- **src2** GlobalGiving, דוחות התקדמות של IsraAID באיטליה, 2016–2017 · organisation · https://www.globalgiving.org/projects/italy-earthquake-response/reports/
+- **src3** Israel21c, IsraAID sends help to earthquake-struck Italy, 2016 · press · https://archive.israel21c.org/?p=78524
+- **src4** GlobalGiving, דף פרויקט Italy Earthquake Response של IsraAID · organisation · https://www.globalgiving.org/projects/italy-earthquake-response/
+- **src5** Jerusalem Post, אוגוסט 2016 · press · https://www.jpost.com/diaspora/israeli-aid-organization-gives-relief-at-italian-quake-epicenter-466161
+- **src6** The Jewish Link, 2016 · press · https://jewishlink.news/report-israaid-is-first-foreign-ngo-assisting-rescue-efforts-in-italy-after-deadly-earthquake/
+- **src7** Ynetnews, 2016 · press · https://www.ynetnews.com/articles/0,7340,L-4847702,00.html
+- **src8** Ynet, אוגוסט 2016 · press · https://www.ynet.co.il/articles/mobile/0,7340,L-4845705,00.html
+- **src9** eJewishPhilanthropy, 2016 · press · https://ejewishphilanthropy.com/israaid-is-building-shelters-and-providing-emotional-support-in-italy
+- **src10** The Forward, 2016 · press · https://forward.com/news/breaking-news/359144/italian-jews-and-israel-help-homeless-earthquake-victims/
+
+## תמונות (11)
+
+- **m1** מצילים בווסטים כתומים וכבאים עומדים על ערימות הריסות בין בניינים שקרסו בעיירה אמטריצ'ה לאחר רעידת האדמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:2016_Amatrice_earthquake_%282%29.jpg · Wikimedia Commons · קרדיט: Leggi il Firenzepost · רישיון: CC BY 3.0
+- **m2** בית מרקחת בעיירה אמטריצ'ה ולצדו ערימת אבנים מבניין שקרס, ברחוב מכוסה הריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_-_farmacia_%2829033930040%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m3** אנשי הצלה בין הריסות בעיירה אמטריצ'ה, ומאחוריהם מגדל פעמון שנותר עומד.
+  - מקור: https://commons.wikimedia.org/wiki/File:2016_Amatrice_earthquake.jpg · Wikimedia Commons · קרדיט: Leggi il Firenzepost · רישיון: CC BY 3.0
+- **m4** צוותי הצלה וקהל עומדים סביב בית שקרס בכפר ריו ליד אמטריצ'ה, שם נחלצה בחיים אישה בשם פאולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Rio_%28Amatrice%29_estrazione_di_un_sopravvissuto_%2829321782115%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m5** צלם טלוויזיה עם חצובה בשעת בין ערביים ליד גבעות הריסות שנותרו מבתים באמטריצ'ה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_%2829287934846%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m6** ערימת הריסות באור אדום בלילה, ומאחוריה בית שגגו קרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_%2828698701104%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m7** גבעת הריסות ליד בניינים פגועים באור שקיעה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_%2829321896475%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m8** בית שקרס חלקית מעל ערימת הריסות, תחת שמיים מעוננים חלקית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_%2828700804943%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m9** קרע מתמונה של דמות בעלת זקן בתוך ערימת אבנים וחלקי גג שבורים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_-_macerie_%2828700843713%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m10** מבנה שקרס חלקית מעל ערימת אבנים, בצילום קרוב באור אדמדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Terremoto_centro_Italia_2016_-_Amatrice_-_macerie_%2828698738104%29.jpg · Wikimedia Commons · קרדיט: terremocentroitalia terremocentroitalia from Italia · רישיון: CC BY 2.0
+- **m16** כלב חילוץ ומטפל בצה"ל מחפשים ניצולים בין הריסות בניין בהאיטי, ינואר 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Canine_Search_and_Rescue_at_Collapsed_UN_Building.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+
+## סרטונים (5)
+
+- **m11** כתבה בחדשות הטלוויזיה האזוריות באיטליה מ-1 בספטמבר 2016 על רעידת האדמה באמטריצ'ה ועל הסיוע הבינלאומי של IsraAID, עם דברי סברינה מגריס. · https://www.youtube.com/watch?v=Lq5Opo_Ng3w · Ecole Universitaire Internationale
+- **m12** דיווח של AP Archive מ-24 באוגוסט 2016 על עבודות ההצלה באמטריצ'ה אחרי הרעידה החזקה במרכז איטליה. · https://www.youtube.com/watch?v=PmyD7x-lSPQ · AP Archive
+- **m13** דיווח של AP Archive מ-25 באוגוסט 2016 על מאמצי ההצלה וההתמודדות עם ההריסות באמטריצ'ה. · https://www.youtube.com/watch?v=0gFfbjfCD-k · AP Archive
+- **m14** דיווח של ABC News על רעידות משנה שמקשות על מאמצי ההצלה בעיירה אמטריצ'ה. · https://www.youtube.com/watch?v=qszsTyGz_cw · ABC News
+- **m15** חומר גלם של AP Archive מ-24 באוגוסט 2016 על חילוץ גבר וילדה מההריסות באיטליה. · https://www.youtube.com/watch?v=oJ1OFjK9c_A · AP Archive
+
+## מחלוקות (7)
+
+- כמה בני אדם נהרגו ברעידה?
+  - לפי IsraAID: 296 הרוגים. ‹c9›
+  - ה-Jerusalem Post ב-27 באוגוסט 2016: לפחות 281 הרוגים ועוד מאות נעדרים ‹c26›
+  - Israel21c ב-28 באוגוסט 2016: 290 הרוגים באזור כולו ‹c33›
+  - The Jewish Link ב-1 בספטמבר 2016: לפחות 267 הרוגים, יותר ממחציתם באמטריצ'ה ‹c58›
+- כמה אנשים שוכנו במחנות או נשארו בלי קורת גג?
+  - Israel21c בשם ההגנה האזרחית האיטלקית: 2,500 איש שוכנו במחנות לעקורים ‹c34›
+  - The Jewish Link בשם הרשויות באיטליה: כ-2,100 איש מצאו מקלט במחנות זמניים ‹c59›
+  - Ynet ביום הרעידה: כ-2,500 בני אדם נשארו בלי קורת גג באמטריצ'ה ‹c46›
+- האם איטליה ביקשה או קיבלה סיוע מישראל?
+  - Ynet ביום הרעידה: ישראל הציעה סיוע, ואיטליה הודתה והבהירה שכרגע אינה זקוקה לו ‹c44›
+  - The Jewish Link: אחרי הצעות הסיוע של נתניהו והנשיא ריבלין הגיע לאיטליה ארגון סיוע ישראלי שמתמחה באסונות ‹c56›
+- האם IsraAID היה ארגון הסיוע הזר הראשון בשטח, או היחיד?
+  - ה-Jerusalem Post ב-27 באוגוסט 2016: נכון לאותו מועד, ארגון הסיוע ההומניטרי הזר היחיד בשטח שאינו ממשלתי ואינו למטרות רווח. ‹c23›
+  - Israel21c ב-28 באוגוסט 2016: כרגע הקבוצה הזרה היחידה מסוגה שעוזרת לאיטלקים בשטח ‹c30›
+  - Ynetnews לפי Reuters: הארגון היה הראשון בשטח, ארגון הסיוע הזר הראשון ‹c35, c36›
+  - The Jewish Link ב-1 בספטמבר 2016: ארגון הסיוע ההומניטרי הזר הראשון שעזר לעמיתים המקומיים במוקד הרעידה ‹c55›
+- מתי יצאה משלחת IsraAID לאיטליה ומתי הגיעה?
+  - Israel21c: המשלחת נשלחה בלילה של 25 באוגוסט ‹c-aud-20261127-2›
+  - דוח של IsraAID: הצוות הגיע פחות מ-36 שעות אחרי הרעידה ‹c-aud-20261127-4›
+- האם IsraAID היה הארגון הזר היחיד בזירה, או הראשון?
+  - Jerusalem Post: ב-27 באוגוסט 2016 היה הארגון ההומניטרי הזר הלא-ממשלתי היחיד בשטח ‹c-aud-20261128-1›
+  - Ynetnews: הארגון הזר הראשון בשטח באיטליה ‹c-aud-20261128-2›
+- האם IsraAID היה הארגון הזר היחיד בזירה, או הראשון?
+  - Jerusalem Post: ב-27 באוגוסט 2016 היה הארגון ההומניטרי הזר הלא-ממשלתי היחיד בשטח ‹c-aud-20261128-3›
+  - JewishLink: הארגון ההומניטרי הזר הלא-ממשלתי הראשון שסייע במוקד הרעידה ‹c-aud-20261128-4›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: הטענה 'ארגון הסיוע הזר היחיד' לא נמצאה באף מקור. המקורות כותבים 'הראשון' (first foreign NGO on the ground).
+- מחלוקת שנרשמה במחקר: תזמון ההגעה: חלק מהמקורות כותבים פחות מ-36 שעות אחרי הרעידה וחלק כותבים תוך 24 שעות.
+- מחלוקת שנרשמה במחקר: רוב המקורות על היקף הפעילות הם דוחות של IsraAID עצמו או עיתונות יהודית שהסתמכה עליו. לא נמצא מקור איטלקי רשמי (הגנת האזרח או הצלב האדום) שמאשר את תפקידו.
+- מחלוקת שנרשמה במחקר: בישראל דווח בתחילה שאיטליה הודתה לישראל וסירבה לעזרה ממשלתית. זו הצעת סיוע ממשלתי, ואינה סותרת את פעולת הארגון הלא-ממשלתי.

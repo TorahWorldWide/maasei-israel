@@ -1,0 +1,352 @@
+# דף מידע: משלחת פיקוד העורף וזק"א בטורקיה: חילוץ ניצולים, איתור ראשי קהילת אנטקיה ושמירת מגילות אסתר
+
+`zaka-home-front-turkey-rescue` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c7** לפי TPS, משלחת של 150 אנשי חירום ישראלים נמצאת בטורקיה ומסייעת במאמצי חיפוש והצלה.
+  - ציטוט: „A delegation of 150 Israeli emergency workers are in Turkey assisting in search and rescue efforts.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 29 · confirmed
+- **c8** לפי TPS, המשלחת מורכבת מחיילי פיקוד העורף הישראלי ומחברי זק"א, ארגון ההתנדבות הישראלי לתגובת חירום.
+  - ציטוט: „The delegation is made up of Israeli Homefront Command soldiers and members of ZAKA, Israel’s volunteer emergency response organization.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 29 · confirmed
+- **c11** לפי JNS, המשלחת הישראלית הייתה מהראשונות שהגיעו לטורקיה והצליחה לחלץ 19 ניצולים מההריסות.
+  - ציטוט: „The Israeli delegation was one of the first to arrive in Turkey and succeeded in rescuing 19 survivors from the ruins.“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 2 · confirmed
+- **c2** לפי Ynetnews, צוות חילוץ ישראלי שהגיע לאנטקיה ביום רביעי מצא את גופותיהם של שאול ופורטונה ג'נודי בהריסות ביתם.
+  - ציטוט: „An Israeli rescue team that arrived in Antakya, Turkey on Wednesday found the bodies of Shaul and Fortuna Cenudioglu inside of the rubble of their home“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/skemsbz6o) · שורה 40 · confirmed
+- **c18** לפי ynet, צוות החילוץ איתר שתי גופות במקום שבו נערכו חיפושים אחרי בני הזוג שאול ופורטונה ג'נודי, ראשי הקהילה היהודית בעיר.
+  - ציטוט: „איתר שתי גופות במקום שבו נערכו חיפושים אחרי בני הזוג שאול ופורטונה ג'נודי, ראשי הקהילה היהודית בעיר“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 117 · confirmed
+- **c32** לפי JDN, במהלך החיפושים הגיע אל הכוח אזרח טורקי יהודי מהקהילה באנטקיה ובידיו שתי מגילות אסתר עתיקות בנות מאות שנים מבית הכנסת.
+  - ציטוט: „הגיע אל הכוח אזרח טורקי יהודי מהקהילה היהודית באנטקיה, ובידיו ממצא היסטורי שהוחזק בבית הכנסת בקהילה: שתי מגילות אסתר עתיקות בנות מאות שנים.“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 263 · confirmed
+- **c35** לפי JDN, בתיאום עם רב הקהילה היהודית באיסטנבול, הרב מנדי חיטריק, המגילות נשמרו בידי משלחת זק"א.
+  - ציטוט: „בתאום עם רב הקהילה היהודית באיסטנבול הרב מנדי חיטריק נשמרו המגילות בידי משלחת“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 266 · confirmed
+- **c37** לפי מפקד צוות זק"א, מיד אחרי החזרה לארץ הוא מסר בהתרגשות את המגילות לנציג הקהילה היהודית באיסטנבול שהגיע לישראל.
+  - ציטוט: „מיד לאחר חזרתנו ארצה פגשתי בנציג הקהילה היהודית באיסטנבול שהגיע לארץ ומסרתי לו בהתרגשות גדולה את המגילות והזיכרון שנותר מהקהילה“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 267 · confirmed
+- **c12** לפי Israel National News, עצם ההגעה לאזור האסון בדרום מזרח טורקיה הייתה מאתגרת מאוד בגלל מצב הכבישים, והצוותים הגיעו אליו ביום רביעי בערב.
+  - ציטוט: „Simply reaching the disaster-struck region in southeastern Turkey proved hugely challenging given the state of the roads, but the teams finally reached there on Wednesday evening.“
+  - [Israel National News, פברואר 2023](https://www.israelnationalnews.com/news/367200) · שורה 5 · confirmed
+- **c38** לפי ynet, כוחות פיקוד העורף חילצו בחיים בלילה גבר בן 65 מהריסות מבנה בעיר קהרמנמרש.
+  - ציטוט: „הלילה (רביעי) כוחות החילוץ של פיקוד העורף חילצו בחיים גבר בן 65, שאותר בהריסות מבנה בעיר קרמנמרש שבטורקיה.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 115 · confirmed
+- **c57** לפי JNS, תעודת הערכה מנשיא טורקיה ארדואן הוגשה ביום שלישי למפקד יחידת החילוץ הלאומית של צה"ל, גולן ווך.
+  - ציטוט: „A certificate of appreciation from Turkish President Recep Tayyip Erdogan was presented on Tuesday to the commander of the Israel Defense Forces’ National Rescue Unit, Col. (Ret.) Golan Vach“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 7 · confirmed
+- **c4** לפי TPS, גופות שאול ואשתו פורטונה נמצאו בהריסות ביום רביעי והיו הנפגעים היהודים הראשונים ברעידה.
+  - ציטוט: „The bodies of Saul and his wife, Fortuna, were found in the rubble on Wednesday, becoming the earthquake’s first Jewish casualties.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 38 · confirmed
+- **c67** לפי JTA, סאול ופורטונה נהרגו כשבניינם קרס ברעידה הראשונה מבין שתי רעידות עזות ביום שני.
+  - ציטוט: „Saul and Fortuna Cenudioglu were killed when their building collapsed in the first of two massive earthquakes that struck southeastern Turkey on Monday, sparking a humanitarian disaster.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 4 · confirmed
+- **c65** לפי ה-Jewish Chronicle, הרעידה הייתה בעוצמה של 7.8.
+  - ציטוט: „Saul and Fortuna Cenudioğlu were killed after a giant 7.8 magnitude quake hit Turkey and Syria in the early hours of Monday morning.“
+  - [The Jewish Chronicle, פברואר 2023](https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql) · שורה 2 · confirmed
+- **c66** לפי כיתוב התמונה ב-Forward, הרעידה נמדדה בעוצמה של 7.7.
+  - ציטוט: „The earthquake was measured at 7.7 magnitude.“
+  - [Forward, 9.2.2023](https://forward.com/fast-forward/535618/stalwart-of-antakya-jewish-community-confirmed-dead-in-turkey-quake-as-search-continues) · שורה 1 · confirmed
+- **c61** לפי ynet, מספר ההרוגים בטורקיה ובסוריה הגיע ליותר מ-16 אלף.
+  - ציטוט: „מספר ההרוגים בטורקיה ובסוריה כבר הגיע ליותר מ-16 אלף“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 80 · confirmed
+- **c62** לפי Ynetnews, הרעידה והאחזור הרגו יותר מ-15,000 בטורקיה ובסוריה.
+  - ציטוט: „and series of aftershocks that hit Turkey and Syria, killing more than 15,000.“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 49 · confirmed
+- **c63** לפי TPS, מספר ההרוגים הרשמי בטורקיה ובסוריה עבר את 20,000 בליל חמישי.
+  - ציטוט: „The official death toll from Turkey and Syria passed 20,000 on Thursday night.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 48 · confirmed
+- **c64** לפי ה-Jewish Chronicle, מספר ההרוגים המצטבר בטורקיה ובסוריה עומד על 22,368.
+  - ציטוט: „The combined death toll in Turkey and Syria now stands at 22,368.“
+  - [The Jewish Chronicle, פברואר 2023](https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql) · שורה 12 · confirmed
+- **c26** לפי JTA, יהודים חיים בעיר, שנקראה בעת העתיקה אנטיוכיה, כמעט 2,500 שנה, מאז הקמתה בימי האימפריה הסלאוקית.
+  - ציטוט: „Jews have been present in the city, known in antiquity as Antioch, for nearly 2,500 years, since its founding under the Seleucid Empire.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 15 · confirmed
+- **c27** לפי JTA, בשנה שעברה מספר היהודים בעיר צנח ל-14 בלבד, והצעיר שבהם מעל גיל 60.
+  - ציטוט: „by last year their number had dwindled to only 14, the youngest of whom was over 60.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 16 · confirmed
+- **c25** לפי JTA, בבית הכנסת של הקהילה, בן יותר מ-130 שנה, נמצא נזק חמור.
+  - ציטוט: „the community’s more than 130-year-old synagogue in a severely damaged state“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 14 · confirmed
+- **c3** לפי JTA, מותו של שאול ג'נודי, נשיא הקהילה היהודית הקטנה באנטקיה, אושר ביום שישי, יום אחרי שגופת אשתו הוצאה מההריסות.
+  - ציטוט: „Saul Cenudioglu, the president of the small Jewish community in Antakya, Turkey, was confirmed dead on Friday, a day after his wife’s body had been pulled from the wreckage of their apartment building.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 3 · confirmed
+- **c22** לפי JTA, סאול ג'נודי נולד באנטקיה ב-1941, כשהיה בעיר קהילה יהודית גדולה בהרבה.
+  - ציטוט: „Saul Cenudioglu was born in Antakya in 1941, back when the city had a much larger Jewish community.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 8 · confirmed
+- **c69** לפי ה-Jewish Chronicle, ג'נודי חי באנטקיה מאז לידתו ב-1941 והפעיל עסק משפחתי לטקסטיל.
+  - ציטוט: „Mr Cenudioğlu has lived in Antakya since his birth in 1941 and operated a family textiles business.“
+  - [The Jewish Chronicle, פברואר 2023](https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql) · שורה 5 · confirmed
+- **c21** לפי בן דודו, בני הזוג הם אנשים פשוטים וטובי לב בשנות ה-70 לחייהם, והקור במקום עז.
+  - ציטוט: „simple, kind people in their 70s, and it's freezing cold over there“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 55 · confirmed
+- **c16** לפי ynet, צוות החילוץ הגיע לבניין שקרס ברעידה, שבו התגוררו ראש הקהילה היהודית ורעייתו, שהוגדרו כנעדרים מרגע הקריסה.
+  - ציטוט: „צוות החילוץ הגיע לבניין שקרס ברעידה, שבו התגוררו ראש הקהילה היהודית ורעייתו שהוגדרו כנעדרים מרגע הקריסה.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 118 · confirmed
+- **c19** לפי Ynetnews, אחיו של סאול, עזרא, הודיע לרשויות על המיקום המדויק של בני הזוג לאחר ששמע קולות מתוך ההריסות.
+  - ציטוט: „Cenudioglu's brother, Ezra, who the one who alerted the authorities of the exact location of the couple after hearing voices emerging from the rubble.“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 53 · confirmed
+- **c20** בן דודו יוסי סיפר ל-Ynet שעזרא זעק לעזרה כדי לחלץ את אחיו, חי או מת, כדי שיזכה לפחות לקבורה ראויה.
+  - ציטוט: „his brother Ezra was crying out for help to retrieve his brother dead or alive, so at least he would be granted proper burial!“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 54 · confirmed
+- **c10** לפי JNS, צה"ל שלח 230 מומחים רפואיים ומומחי חירום להקמת בית חולים שדה בקהרמנמרש, בנוסף לצוות של 150 אנשי פיקוד העורף.
+  - ציטוט: „The IDF sent 230 medical and emergency response experts to set up a field hospital in Kahramanmaraş, in addition to a 150-member Home Front Command team.“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 8 · confirmed
+- **c14** לפי TPS, חברי המשלחת עברו בדרכם בכפרים שנהרסו כליל ובמאות משפחות שנהרסו לחלוטין.
+  - ציטוט: „The members of the delegation traveled along a route until they reached their destination, they passed villages that were completely destroyed, hundreds of families that were completely destroyed.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 36 · confirmed
+- **c53** לפי ויינגרטן, המחלצים הישראלים ציפו לראות בתים הרוסים אך לא רחובות וכפרים שלמים בהריסות.
+  - ציטוט: „the Israeli rescuers expected to see destroyed houses, but not entire streets and villages in ruins“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 35 · confirmed
+- **c39** לפי ynet, באנטקיה שבמחוז האטיי חולץ בן 79 שהיה לכוד שלושה ימים בין הריסות מבנה שקרס.
+  - ציטוט: „חילוץ מרגש אירע באנטקיה שבמחוז האטיי, שם חולץ בן 79, שגם הוא היה לכוד שלושה ימים בין הריסות מבנה שקרס.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 120 · confirmed
+- **c40** לפי ynet, הקשיש חסן יוצ'ה עטף את רגליו בפיסות בד כדי להתחמם בקור המקפיא.
+  - ציטוט: „הקשיש, חסן יוצ'ה, עטף פיסות בד על רגליו כדי להתחמם בקור המקפיא.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 121 · confirmed
+- **c41** לפי ynet, יוצ'ה אמר למחלצים שנכדו היה חצי מטר ממנו ונשם.
+  - ציטוט: „יש לי נכד חצי מטר מהמקום שמצאתם אותי, הוא נשם“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 124 · confirmed
+- **c42** לפי ynet, בעקבות דבריו נמשכו פעולות החילוץ במטרה לאתר את הנכד.
+  - ציטוט: „בעקבות זאת נמשכו פעולות החילוץ, במטרה לאתר את הנכד.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 125 · confirmed
+- **c43** לפי ynet, באנטקיה חולצה ילדה קטנה, ואביה הוצא בחיים מההריסות שעתיים קודם.
+  - ציטוט: „חדשות טובות נוספות מאנטקיה הגיעו בדמות חילוץ של ילדה קטנה, שאביה הוצא בחיים מההריסות שעתיים לפני כן.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 126 · confirmed
+- **c44** נילי עזריאל, מבין המחלצים, סיפרה לאולפן ynet שחילצו אישה אחרי 16 שעות והיא נשארת אופטימית.
+  - ציטוט: „חילצנו אישה אחרי 16 שעות. אני אופטימית עד שיגידו לנו להפסיק. אני מאמינה שעוד נצליח למצוא אנשים בחיים“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 92 · confirmed
+- **c60** לפי צה"ל, כך דווח ב-Israel National News, המשלחת ההומניטרית חילצה עשרה אנשים ביממה האחרונה.
+  - ציטוט: „According to the IDF, the humanitarian aid delegation has so far rescued ten people in the disaster-stricken area over the past day.“
+  - [Israel National News, פברואר 2023](https://www.israelnationalnews.com/news/367200) · שורה 9 · confirmed
+- **c51** ויינגרטן אמר שכשהמחלצים מוצאים מישהו חי זו שמחה עצומה.
+  - ציטוט: „the rescuers, when they find someone alive, is an incredible joy“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 33 · confirmed
+- **c52** ויינגרטן אמר שאחרי שלושה-ארבעה ימים מתחת להריסות הנצולים היו מתים לולא המחלצים שהגיעו עם כלים מיוחדים שאין להם.
+  - ציטוט: „After three to four days under the ruins he would have died for sure if you hadn’t come because you came with special tools that they don’t have, and you saved them“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 33 · confirmed
+- **c54** ויינגרטן הדגיש את שיתוף הפעולה בין צוותי סיוע ממדינות שונות: כל משלחת שחסר לה כלי מביאה אחרת.
+  - ציטוט: „Each one tries to help the other do the best in order to save one more soul“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 42 · confirmed
+- **c45** לפי ynet, מומחים אומרים ש-90% מהמחולצים בחיים מרעידות אדמה מחולצים ב-72 השעות הראשונות, והן כבר חלפו.
+  - ציטוט: „אבל מומחים אומרים ש-90% המחולצים בחיים מרעידות אדמה מחולצים ב-72 השעות הראשונות - ואלו כבר חלפו.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 136 · confirmed
+- **c73** לפי JDN, מתנדבי המשלחת הישראלית המשיכו במאמצים לאתר סימני חיים ולחלץ אזרחים נוספים מההריסות.
+  - ציטוט: „בשלב זה ממשיכים מתנדבי המשלחת הישראלית בטורקיה במאמצים לאיתור סימני חיים וחילוץ אזרחים נוספים מתוך ההריסות.“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/news/israel/1907855/) · שורה 21 · confirmed
+- **c46** לפי ynet, בעיר אדנה כוחות סיוע הקימו עמדות תה והגיעה משאית מזון עם פסטה, אורז ומרק ירקות לתושבים שנותרו ללא כלום.
+  - ציטוט: „כוחות הסיוע הקימו עמדות תה, ומשאית עם מזון הגיעה לרחוב כדי לספק מנות פסטה, אורז ומרק ירקות לתושבים שנותרו ללא כלום.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 153 · confirmed
+- **c47** לפי ynet, לצד משאית האוכל הוקם אוהל לסיוע רפואי ראשוני ועשרות אוהלים שמשמשים בית לאזרחים.
+  - ציטוט: „לצד משאית האוכל הוקם אוהל לסיוע רפואי ראשוני, כשלצידו הוקמו עשרות אוהלים שמשמשים בית לאזרחים חסרי האונים.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 154 · confirmed
+- **c49** לפי ynet, במרכז העזרה הראשונה בעיר נורדאגי כוחות ההצלה מסייעים למאות פצועים ששרדו.
+  - ציטוט: „במרכז העזרה הראשונה בעיר נורדאגי מסייעים כוחות ההצלה למאות הפצועים ששרדו את התופת.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 142 · confirmed
+- **c50** ויינגרטן מזק"א אמר ש"בכל מקום שהולכים רואים אבל", ואין מה לאכול לאנשים שרק בפיג'מה יצאו מהבית.
+  - ציטוט: „Wherever you go, you see mourning. People who see all their loved ones disappear. Fear in the eyes, fear of the future. There is nothing to eat.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 31 · confirmed
+- **c55** ויינגרטן אמר שאנשים נמצאים בקור ימים מעל ומתחת להריסות ועלולים למות מהיפותרמיה.
+  - ציטוט: „People are in the cold for days under and above the ruins. They will die from hypothermia“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 44 · confirmed
+- **c48** אדם בשם עבדו סיפר ל-ynet שמשפחה שלמה של הורים וארבעה ילדים, שכנים שלו, לא שרדה.
+  - ציטוט: „משפחה שלמה של הורים וארבעה ילדים לא שרדה.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 171 · confirmed
+- **c70** לפי JTA, גופת פורטונה נמצאה בידי צוות של צה"ל שנשלח לכתובת בני הזוג כחלק מהמשלחת הישראלית.
+  - ציטוט: „Fortuna’s body was found by a team from the Israel Defense Forces that was combing the devastated city as part of the Israeli relief delegation and had been dispatched to the Cenudioglus’ address.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 6 · confirmed
+- **c17** לפי ynet, המחלצים פעלו בתנאים קשים במשך שעות עד לאיתור שתי הגופות.
+  - ציטוט: „המחלצים פעלו בתנאים קשים במשך שעות, עד לאיתור שתי הגופות.“
+  - [ynet, פברואר 2023](https://www.ynet.co.il/news/article/hklllmfpj) · שורה 119 · confirmed
+- **c6** לפי Ynetnews, הגופות חולצו במבצע מורכב שכלל צוות חילוץ מיוחד של חיילי צה"ל ומתנדבי זק"א.
+  - ציטוט: „The bodies were recovered following a complex operation that included the special search-and-rescue team made up of IDF soldiers and ZAKA volunteers.“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 52 · confirmed
+- **c13** לפי JDN, אחרי ארבעה ימים של מאמצים והגעה בדרכים מורכבות, ובתום 48 שעות של חיפושים אינטנסיביים בלילה, אותרה גופת ראש הקהילה באנטקיה.
+  - ציטוט: „לאחר ארבעה ימים של מאמצים וניסיונות הגעה בדרכים מורכבות, ובתום 48 שעות של חיפושים אינטנסיביים בשעות הלילה אותרה גופתו של ראש הקהילה באנטקיה שבטורקיה“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/news/israel/1907855/) · שורה 18 · confirmed
+- **c15** לפי JDN, הצוותים עמלו כל הלילה, ועד סמוך לשעה 04:00 הצליחו לחלץ את גופת ראש הקהילה מבין ההריסות.
+  - ציטוט: „במשך כל שעות הלילה עמלו הצוותים במקום להוצאת גופתו וסמוך לשעה 04:00 הצליחו לחלץ את גופתו מבין ההריסות“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/news/israel/1907855/) · שורה 19 · confirmed
+- **c71** לפי Ynetnews, הגופות הוצאו מההריסות במבצע מורכב והמשפחה עודכנה.
+  - ציטוט: „The bodies were removed from the wreckage in a complex operation and the family has been notified.“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/skemsbz6o) · שורה 41 · confirmed
+- **c68** לפי הרב חיטריק, גופות בני הזוג בדרך מאנטקיה לאיסטנבול, שם צפויה להתקיים הלוויה.
+  - ציטוט: „The couple’s bodies are currently on their way from Antakya to Istanbul, where a funeral is set to take place, Rabbi Mendy Chitrik told the JC.“
+  - [The Jewish Chronicle, פברואר 2023](https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql) · שורה 3 · confirmed
+- **c33** לפי JDN, האזרח אמר שראש הקהילה היה האחרון שהפעיל את בית הכנסת, ועכשיו אין מי שישמור על הזיכרונות ההיסטוריים של הקהילה.
+  - ציטוט: „ראש הקהילה היה האחרון שהפעיל את בית הכנסת, עכשיו שנפטר אין מי שישמור על הזכרונות ההיסטורים של הקהילה“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 264 · confirmed
+- **c34** לפי JDN, האזרח ציין את הקרבה לסוריה ואת החשש שהמגילות ייפלו לידיים הלא נכונות.
+  - ציטוט: „לאור הקרבה שלנו לסוריה והפחד שהמגילות האלה יפלו לידיים הלא נכונות“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 264 · confirmed
+- **c36** לפי מפקד צוות זק"א, המגילות נשמרו כדי שמורשת הקהילה היהודית באנטקיה תמשיך להתקיים גם לאחר שהקהילה בת 2300 השנים נחרבה.
+  - ציטוט: „על מנת שהמורשת של הקהילה היהודית באנטקיה תמשיך להתקיים גם לאחר שהקהילה בת 2300 שנים נחרבה“
+  - [JDN, פברואר 2023](https://www.jdn.co.il/j_world/jworld/1913796/) · שורה 267 · confirmed
+- **c72** לפי JNS, תעודת ההערכה מארדואן הוגשה ביום הזיכרון, הנחגג מדי שנה יום לפני יום העצמאות.
+  - ציטוט: „The certificate from Erdogan was presented on Memorial Day, which is observed every year the day before Independence Day.“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 14 · confirmed
+- **c58** ראש ממשלת ישראל נתניהו אמר למחלצים שהם הביאו כבוד גדול למדינת ישראל.
+  - ציטוט: „You went on behalf of the country and you brought great honor to the State of Israel.“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 11 · confirmed
+- **c59** סגן שגריר ישראל בטורקיה, נדב מרקמן, אמר שחברי המשלחת פעלו באומץ ובמקצועיות.
+  - ציטוט: „The members of the Israeli delegation acted bravely and professionally.“
+  - [JNS, 26.4.2023](https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake) · שורה 15 · confirmed
+- **c23** אחייניתו אלה, שנולדה וגדלה באנטקיה, סיפרה ל-JTA שהיה מנהיג בעל חזון המחויב לקהילה היהודית ולערכיה.
+  - ציטוט: „visionary leader committed to the Jewish community and the values it represents“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 9 · confirmed
+- **c24** הרב מנדי חיטריק מאיסטנבול אמר ל-JTA שסאול ג'נודי היה עמוד תווך של הקהילה היהודית העתיקה של אנטקיה.
+  - ציטוט: „Our friend Saul Cenudi was a pillar of the ancient Jewish community of Antakya“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 11 · confirmed
+- **c31** לפי וינגרטן, שאר יהודי אנטקיה התפזרו בטורקיה, ברובם לאיסטנבול.
+  - ציטוט: „all of them dispersed in Turkey,” mostly to Istanbul, Weingarten said“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 39 · confirmed
+- **c30** לפי ה-Jewish Chronicle, שאר יהודי העיר פונו לאיסטנבול מיד אחרי הרעידה, ובכך הסתיימה היסטוריה בת 2,500 שנה.
+  - ציטוט: „The remainder of the city’s Jewish community were evacuated to Istanbul in the quake’s immediate aftermath, ending a 2,500 year history.“
+  - [The Jewish Chronicle, פברואר 2023](https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql) · שורה 11 · confirmed
+- **c29** נשיא הקהילה היהודית בטורקיה, יצחק איברהימזאדה, כתב בטוויטר שזהו סופו של סיפור אהבה בן 2500 שנה.
+  - ציטוט: „The end of a 2500 year old love story,” the Turkish Jewish Community’s president, Ishak Ibrahimzade wrote on Twitter.“
+  - [Forward, 9.2.2023](https://forward.com/fast-forward/535618/stalwart-of-antakya-jewish-community-confirmed-dead-in-turkey-quake-as-search-continues) · שורה 15 · confirmed
+- **c56** ויינגרטן אמר שבישראל יש 60,000-80,000 בתים שאינם מחוזקים, ושהוא חושש מאוד.
+  - ציטוט: „We in Israel know that we are not ready for the next earth disaster. There are 60,000-80,000 houses that are not reinforced.“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 47 · confirmed
+- **c28** לפי וינגרטן מזק"א, הקהילה היהודית באנטקיה הייתה קהילה של 11 משפחות קטנות מאוד בראשות סאול ג'נודי.
+  - ציטוט: „a community of 11 really small families,” led by Saul Cenudioglu“
+  - [TPS, 9.2.2023](https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/) · שורה 38 · confirmed
+- **c9** לפי JTA, יותר מ-500 מחלצים ישראלים הגיעו לטורקיה ופועלים לצד יותר מ-30,000 עובדי הצלה.
+  - ציטוט: „Over 500 Israeli rescue workers have arrived in Turkey and are working alongside the more than 30,000 relief workers who have descended on the affected zone since Monday.“
+  - [JTA, פברואר 2023](https://www.jta.org/?p=1827539) · שורה 7 · confirmed
+- **c1** לפי Ynetnews, ראש הקהילה היהודית באנטקיה שנעדר אחרי רעידת האדמה נמצא מת ביום חמישי יחד עם אשתו.
+  - ציטוט: „The head of the Jewish community of Antakya in southern Turkey who went missing after the devastating earthquake that shook the region was found dead on Thursday along with his wife.“
+  - [Ynetnews, פברואר 2023](https://www.ynetnews.com/article/s19c2sgps) · שורה 42 · confirmed
+- **c5** לפי Forward, גורלו של שאול ג'נודי עדיין לא היה ידוע, ואילו מותה של אשתו פורטונה אושר ביום חמישי בבוקר.
+  - ציטוט: „The fate of Saul Cenudioglu, the president of the small Jewish community in Antakya, remains unknown, while his wife Fortuna was confirmed dead Thursday morning“
+  - [Forward, 9.2.2023](https://forward.com/fast-forward/535618/stalwart-of-antakya-jewish-community-confirmed-dead-in-turkey-quake-as-search-continues) · שורה 3 · confirmed
+- **c74** לפי המכון הגאולוגי של ארצות הברית (USGS), רצף רעידות האדמה בקהרמנמרש היה בעוצמה של 7.8 וב-7.5, והוא פקד את האזור שליד נורדאגי שבטורקיה ב-6 בפברואר 2023.
+  - ציטוט: „The M7.8 and M7.5 Kahramanmaraş Earthquake Sequence struck near Nurdağı, Turkey (Türkiye) on February 6, 2023.“
+  - [USGS, Magnitude 7.8 Earthquake near Nurdağı, Turkey](https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-nurdagi-turkey) · שורה 3 · confirmed
+
+## מקורות (12)
+
+- **src1** TPS, 9.2.2023 · press · https://tps.co.il/articles/israeli-emergency-crew-in-turkey-wherever-you-go-you-see-mourning/
+- **src2** JNS, 26.4.2023 · press · https://www.jns.org/news/turkish-president-honors-israeli-rescue-workers-who-saved-lives-after-earthquake
+- **src3** Ynetnews, פברואר 2023 · press · https://www.ynetnews.com/article/skemsbz6o
+- **src4** ynet, פברואר 2023 · press · https://www.ynet.co.il/news/article/hklllmfpj
+- **src5** JDN, פברואר 2023 · press · https://www.jdn.co.il/j_world/jworld/1913796/
+- **src6** Israel National News, פברואר 2023 · press · https://www.israelnationalnews.com/news/367200
+- **src7** JTA, פברואר 2023 · press · https://www.jta.org/?p=1827539
+- **src8** The Jewish Chronicle, פברואר 2023 · press · https://www.thejc.com/news/world/leader-of-turkish-jewish-community-found-dead-following-earthquake-sy00myql
+- **src9** Forward, 9.2.2023 · press · https://forward.com/fast-forward/535618/stalwart-of-antakya-jewish-community-confirmed-dead-in-turkey-quake-as-search-continues
+- **src10** Ynetnews, פברואר 2023 · press · https://www.ynetnews.com/article/s19c2sgps
+- **src11** JDN, פברואר 2023 · press · https://www.jdn.co.il/news/israel/1907855/
+- **src12** USGS, Magnitude 7.8 Earthquake near Nurdağı, Turkey · official · https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-nurdagi-turkey
+
+## תמונות (25)
+
+- **m1** אישה במעיל לבן עם סמל דגל ישראל מוסרת חפץ קטן לגבר מזוקן במחלקת רנטגן בבית חולים בטורקיה, לפי השלטים בטורקית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Olive_Branches_Search_and_Rescue_Delegation%2C_February_2023_%28IDF_36%29.jpeg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** מבנה בית חולים בהאטאי שקרס חלקית ברעידת האדמה, ושברי בטון מפוזרים לפניו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatay_E%C4%9Fitim_ve_Ara%C5%9Ft%C4%B1rma_Hastanesi_-_6_%C5%9Eubat_Depremi_Sonras%C4%B1.jpg · Wikimedia Commons · קרדיט: Mustafa Kuzugüdemn · רישיון: CC0
+- **m8** מבט אווירי על מחוז האטאי בטורקיה, 19 בפברואר 2023: בניינים הרוסים בין בתים שנותרו עומדים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hatay_i_Tyrkiet_efter_jordsk%C3%A6lvet_2023.jpg · Wikimedia Commons · קרדיט: U.S. Department of State from United States · רישיון: Public domain
+- **m9** עמוד בטון סדוק בבניין שניזוק בשדרות אטאטורק, קהרמנמרש, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_Atat%C3%BCrk_Bulvar_seen_in_2024_8214.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m10** מסגד עם גג בשיפוץ בקהרמנמרש, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8216.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m11** דוכנים במבני מכולה ושלט מסעדה: אזור קניות מאולתר בקהרמנמרש, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8227.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m12** סמטה מלאה פסולת ובתים פגועים בקהרמנמרש, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kahramanmara%C5%9F_Earthquake_effects_seen_in_2024_8235.jpg · Wikimedia Commons · קרדיט: Dosseman · רישיון: CC BY-SA 4.0
+- **m13** בניין שקרס בדיארבקיר, ואמבולנס ומנוף לפניו, אחרי הרעידה של 6 בפברואר 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Gaziantep_Earthquake-Diyarbakir_1.jpg · Wikimedia Commons · קרדיט: Mahmut Bozarslan (Voice of America) · רישיון: Public domain
+- **m14** בניין רב־קומות שקרס חלקית בדיארבקיר, בלילה, אחרי הרעידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_Earthquake_Damage_2.jpg · Wikimedia Commons · קרדיט: Mahmut Bozarslan (VOA)/VOA TURKICE · רישיון: Public domain
+- **m15** מחפר ואנשי הצלה ליד הריסות בניין שקרס בדיארבקיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_Earthquake_Damage_3.jpg · Wikimedia Commons · קרדיט: VOA · רישיון: Public domain
+- **m16** קהל אנשים בבגדי גשם ובאפודים על הריסות בניין שקרס בדיארבקיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_Earthquake_Damage_4.jpg · Wikimedia Commons · קרדיט: VOA · רישיון: Public domain
+- **m17** ערפל ואבק ברחוב בגזיאנטפ אחרי קריסת בניין.
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_Earthquake_Damage_5.jpg · Wikimedia Commons · קרדיט: VOA · רישיון: Public domain
+- **m19** אדם עומד על ערמת הריסות בלילה, ליד שלט "CENTER".
+  - מקור: https://commons.wikimedia.org/wiki/File:2023_Turkey_earthquake.jpg · Wikimedia Commons · קרדיט: Mahmut Bozarslan (VOA) · רישיון: Public domain
+- **m20** מנוף ליד בניין נטוי בגזיאנטפ, אחרי רעידת האדמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.7FE.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m21** בניין שקרס חלקית בגזיאנטפ, אחרי רעידת האדמה.
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.%C4%B1mg.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m22** אנשי חילוץ וציוד כבד על הריסות בניין שקרס, מאחורי סרט משטרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:7.8_earthquake_in_Gaziantep%2C_Turkey.%C4%B1mgg.jpg · Wikimedia Commons · קרדיט: YG01 · רישיון: CC0
+- **m23** מחפרים, מנוף ואנשי צוות ליד הריסות בניין בשכונת הוזורבלרי שבאדנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_01.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m24** מנוף צהוב ואנשים על ערמת הריסות בין בנייני מגורים, באזור הוזורבלרי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_03.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m25** ערמת הריסות מתחת לגג מתכת, ומחלצים רחוקים על ההריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_06.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m26** כרית אדומה בצורת לב בין שברי בטון בהריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_08.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m27** צעצוע כחול להתאמת צורות בין שברי בטון בהריסות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Huzurevleri_Kapali_Semt_Pazari_and_around_%28Earthquake%29_09.jpg · Wikimedia Commons · קרדיט: Viktor Lazić · רישיון: CC BY-SA 4.0
+- **m30** סדק באדמה אחרי רעידה בעוצמה 7.8, גולבאשי, מחוז עדיאמן.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_cracked_land_after_the_7%2C8_magnitude_earthquake_in_Turkey.jpg · Wikimedia Commons · קרדיט: Adem · רישיון: CC BY-SA 4.0
+- **m31** מתנדב אפט בירליק ומתנדב חצי הסהר האדום הטורקי באוהל מחסן עם משטחי אספקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Afet_Birlik_ve_Gen%C3%A7_K%C4%B1z%C4%B1lay_G%C3%B6n%C3%BCll%C3%BCs%C3%BC.jpg · Wikimedia Commons · קרדיט: Yıldırımlar07 · רישיון: CC BY-SA 4.0
+- **m33** הר עם חורבות בפסגה, כפי שנראה מאנטקיה, תצלום לא מתוארך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Antakya_12.jpg · Wikimedia Commons · קרדיט: Vikiçizer · רישיון: CC BY-SA 4.0
+- **m36** תצלום לוויין של אנטקיה בלילה: אורות העיר ב-4 בפברואר 2023, ואחרי הרעידה ב-8 בפברואר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dark_Nights_in_Antakya_%28SVS31224%29.tiff · Wikimedia Commons · קרדיט: NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen, Lauren Dauphin, Kathryn Hansen · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** ערוץ 14 מלווה את משלחת פיקוד העורף בדרכה לטורקיה ומשמיע את תחושות המחלצים לאחר אסון רעידת האדמה. · https://www.youtube.com/watch?v=3B0t4H3ZW1Q · C14
+- **m4** כאן חדשות: יחידת החילוץ הישראלית מתחילה לפעול בדרום טורקיה, בעיר הרוסה שבה גם אנשי פיקוד העורף ואיחוד הצלה לא ראו הרס כזה. · https://www.youtube.com/watch?v=VK5HdP4gzOE · כאן | חדשות - תאגיד השידור הישראלי
+- **m5** יומן מסע של חדשות NWS המתעד את הכנת משלחת החילוץ "ענפי זית" של צה"ל לטורקיה ואת דרכה אליה. · https://www.youtube.com/watch?v=48V-mJeJ-NE · חדשות NWS
+- **m6** i24NEWS: מומחי חילוץ של צה"ל וציודם הגיעו לטורקיה לחפש ניצולים. · https://www.youtube.com/watch?v=71_tnGLZ3lQ · i24NEWS English
+- **m7** i24NEWS: ראיון עם מפקד גדוד 979, סגן אלוף יואב עופן, על המאמצים הישראליים להצלת חיים ברעידת האדמה בטורקיה וסוריה. · https://www.youtube.com/watch?v=Y5HI4x_QV5k · i24NEWS English
+
+## מחלוקות (8)
+
+- כמה אנשים נהרגו ברעידה?
+  - לפי ynet: יותר מ-16 אלף בטורקיה ובסוריה ‹c61›
+  - לפי Ynetnews: יותר מ-15,000 בטורקיה ובסוריה ‹c62›
+  - לפי TPS: המספר הרשמי עבר את 20,000 בליל חמישי ‹c63›
+  - לפי ה-Jewish Chronicle: 22,368 במצטבר ‹c64›
+- כמה יהודים היו בקהילה באנטקיה?
+  - לפי JTA: 14 יהודים בשנה שלפני הרעידה ‹c27›
+  - לפי וינגרטן מזק"א: 11 משפחות קטנות מאוד ‹c28›
+- בני כמה היו בני הזוג ג'נודי?
+  - לפי בן הדוד: בשנות ה-70 לחייהם ‹c21›
+  - לפי JTA: סאול ג'נודי נולד ב-1941 ‹c22›
+- כמה אנשים מנתה המשלחת הישראלית?
+  - לפי TPS: 150 אנשי חירום ‹c7›
+  - לפי JTA: יותר מ-500 מחלצים ישראלים ‹c9›
+  - לפי JNS: 230 מומחים רפואיים ומומחי חירום לבית החולים השדה, ועוד 150 אנשי פיקוד העורף ‹c10›
+- באיזה יום נמצאו הגופות?
+  - לפי Ynetnews: הצוות הגיע ביום רביעי ומצא את הגופות, וראש הקהילה נמצא מת יחד עם אשתו ביום חמישי ‹c1, c2›
+  - לפי TPS: הגופות נמצאו ביום רביעי ‹c4›
+  - לפי JTA: מותו של שאול אושר ביום שישי, יום אחרי שגופת אשתו הוצאה מההריסות ‹c3›
+- האם שתי הגופות הוצאו יחד?
+  - לפי Ynetnews: שתי הגופות הוצאו במבצע מורכב אחד ‹c6, c71›
+  - לפי Forward: מותה של פורטונה אושר ביום חמישי בבוקר, וגורלו של שאול עדיין לא היה ידוע ‹c5›
+  - לפי JTA: גופת אשתו הוצאה יום לפני שמותו אושר ‹c3›
+- כמה זמן נמשכו החיפושים אחרי בני הזוג?
+  - לפי JDN: ארבעה ימים של מאמצים, ובסופם 48 שעות של חיפושים בלילה ‹c13›
+  - לפי ynet: שעות של עבודה בתנאים קשים ‹c17›
+- בת כמה שנים הייתה הקהילה היהודית באנטקיה?
+  - לפי JTA: כמעט 2,500 שנה ‹c26›
+  - לפי מפקד צוות זק"א: 2,300 שנה ‹c36›
+
+## מה לא נמצא
+
+- לא ידוע אם הנכד של חסן יוצ'ה נמצא
+- לא ידוע מה שמו של האזרח היהודי שהביא את המגילות
+- לא ידוע אם ההלוויה באיסטנבול התקיימה
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): מה הייתה עוצמת הרעידה? · https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-nurdagi-turkey
+- המקור לא נפתח בהורדה: https://zakaworld.org/turkey-earthquake-2023/
+- המקור לא נפתח בהורדה: https://www.dailyalert.org/rss/Mainissues.php?id=85654
+- מחלוקת שנרשמה במחקר: הדיווחים אינם אחידים לגבי משך הדרך (שלושה ימים) ותאריכי ההגעה המדויקים; המקורות שנמצאו מדברים על יציאה בלילה מנבטים, נחיתה באדנה ביום שלישי ודרכים חסומות ומושלגות. יש לאמת את 'שלושת הימים' מול מקור ראשוני.
+- מחלוקת שנרשמה במחקר: מספר החולצים והפרטים משתנים בין הדיווחים.

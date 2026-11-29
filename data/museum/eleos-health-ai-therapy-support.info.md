@@ -1,0 +1,287 @@
+# דף מידע: Eleos הישראלית בנתה בינה מלאכותית למטפלים, ובניסוי הדיכאון והחרדה ירדו יותר
+
+`eleos-health-ai-therapy-support` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c9** Eleos Health היא חברה ישראלית שנוסדה ב-2020 על ידי אלון יפה, אלון רבינוביץ' ודרור זייד.
+  - ציטוט: „Eleos Health is an Israeli company founded in 2020 by Alon Joffe, Alon Rabinovich, and Dror Zaide“
+  - [Calcalist, מייסדי Eleos Health](https://www.calcalistech.com/ctechnews/article/sybphzyqp) · שורה 66 · confirmed
+- **c4** מנהלי Eleos אמרו שמטפלים מתארים את התיעוד כמכה הגדולה בחייהם, ושהם מבלים בו בממוצע יום שלם בשבוע.
+  - ציטוט: „Clinicians say that documentation is the bane of their existence. They usually spend on average one day a week only on documentation.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 30 · confirmed
+- **c17** לפי המחקר, הפלטפורמה מסכמת ומתמללת את מפגש הטיפול ומספקת למטפלים משוב על שימוש בפרקטיקות מבוססות ראיות.
+  - ציטוט: „This AI platform summarizes and transcribes the therapy session, provides feedback to therapists on the use of evidence-based practices“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 24 · confirmed
+- **c19** לפי המחקר, תובנות ואינדיקטורים מהפגישה ומטיפול מבוסס מדידה מסוכמים לטיוטת רשומה, שהמטפל יכול להגיש או לערוך.
+  - ציטוט: „Insights and key indicators from the session data and measurement-based care are summarized into a progress note draft, which the therapist can then submit or edit as needed“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 108 · confirmed
+- **c22** המחקר נערך בתוכנית החוץ-אשפוזית למבוגרים במרכז Ozark שבמיזורי, ארצות הברית.
+  - ציטוט: „This study was conducted at the adult outpatient program at the Ozark Center, Missouri, United States.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 105 · confirmed
+- **c25** הדיכאון והחרדה ירדו ב-34% וב-29% בקבוצת הבינה המלאכותית, לעומת 20% ו-8% בטיפול הרגיל.
+  - ציטוט: „Depression and anxiety symptoms were reduced by 34% and 29% in the AI platform group versus 20% and 8% for TAU, respectively“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c53** לפי יפה, מוצר החברה מותקן אצל כ-130 לקוחות, ארגונים שמספקים טיפול נפשי לעשרות אלפי מטופלים.
+  - ציטוט: „Joffe says the company's product is installed by about 130 customers, who are organizations that provide mental health care to tens of thousands of patients.“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · שורה 46 · confirmed
+- **c13** החברה נוסדה ב-2020 כשרבינוביץ', אלון יפה ודרור זייד השתתפו בתוכנית זל ליזמות באוניברסיטת רייכמן.
+  - ציטוט: „was founded in 2020 when Rabinovich, CEO Alon Joffe, and COO Dror Zaide participated at Reichman University’s (formerly the IDC) Zell Entrepreneurship Program“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 33 · confirmed
+- **c52** סבב C הביא את סך הגיוסים של Eleos ליותר מ-120 מיליון דולר.
+  - ציטוט: „This round brings the total amount raised by Eleos to over $120 million.“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · שורה 42 · confirmed
+- **c2** לפי המחקר, מרכזי בריאות הנפש מוצפים בהפניות ובמצוקה מוגברת בקהילות שהם משרתים.
+  - ציטוט: „Mental health centers are inundated by referrals and increased distress in the communities they support“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 30 · confirmed
+- **c71** לפי המאמר, מרפאות קהילתיות מתמודדות עם רשימות המתנה ארוכות יותר של מטופלים עם קשיים נפשיים חמורים יותר.
+  - ציטוט: „With community-based clinics facing longer waitlists of patients presenting with more serious mental health difficulties“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 196 · confirmed
+- **c3** לפי המחקר, המטפלים במרכזים קהילתיים ניצבים בפני נטל תיעוד ונטל אדמיניסטרטיבי חסרי תקדים.
+  - ציטוט: „the therapists in community-based centers face unprecedented documentation and administrative burden“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 30 · confirmed
+- **c5** לפי Menlo Ventures, מעל 90% מספקי הטיפול בבריאות הנפש מדווחים על סימני שחיקה.
+  - ציטוט: „Over 90% of behavioral health providers report symptoms of burnout.“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 4 · confirmed
+- **c6** לפי Menlo Ventures, כוח העבודה בבריאות הנפש לא הדביק את הגידול בביקוש, ולכן הספקים נתונים ללחץ משמעותי.
+  - ציטוט: „the size of the mental health workforce has not kept up—putting significant stress on providers as they handle the influx of patients“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 3 · confirmed
+- **c65** לפי Menlo Ventures, בשנים האחרונות עלה מספר מפגשי בריאות הנפש ב-20% ל-330 מיליון בשנה בארה"ב.
+  - ציטוט: „While the number of mental health sessions has surged 20% to 330 million sessions per year in the U.S. alone“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 3 · confirmed
+- **c7** אלון רבינוביץ' סיפר שכשהחברה התחילה לעבוד פרצה הקורונה, הביקוש זינק והיה גל ענק של פניות לשירותי בריאות הנפש.
+  - ציטוט: „We started working and then COVID hit, and demand skyrocketed, there was a tsunami for mental health services.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 46 · confirmed
+- **c12** לפי Menlo Ventures, המייסדים שירתו בצבא הישראלי וראו מקרוב את חשיבות הטיפול בעמיתים עם פוסט-טראומה.
+  - ציטוט: „Having previously served in the Israeli military, they saw firsthand the importance of treatment for their colleagues with PTSD“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 10 · confirmed
+- **c11** לפי רבינוביץ', אלון ודרור חוו מקרוב חיילים שלהם שמתמודדים עם בעיות נפשיות, אלון ביחידה 669 ודרור כמפעיל רחפן.
+  - ציטוט: „Both Alon and Dror have experienced firsthand their soldiers dealing with mental health conditions, Alon in the IDF’s unit 669, the combat search and rescue unit, and Dror as a drone operator.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 34 · confirmed
+- **c14** אלון יפה, המנכ"ל, אמר ש-Eleos הוקמה לאחר שהמייסדים ראו מקרוב את החסמים האדמיניסטרטיביים העצומים העומדים בפני מטפלים.
+  - ציטוט: „We started Eleos after personally witnessing the immense administrative barriers facing clinicians“
+  - [Calcalist, מייסדי Eleos Health](https://www.calcalistech.com/ctechnews/article/sybphzyqp) · שורה 71 · confirmed
+- **c10** לייסדים הצטרפה מאוחר יותר ד"ר שירי שדה שרביט, פסיכולוגית קלינית.
+  - ציטוט: „who were later joined by Dr. Shiri Sade Sharvit, a clinical psychologist“
+  - [Calcalist, מייסדי Eleos Health](https://www.calcalistech.com/ctechnews/article/sybphzyqp) · שורה 66 · confirmed
+- **c61** הפסיכולוגית שירי שרביט כיהנה כקצינה קלינית ראשית וניהלה צוות של שבעה פסיכולוגים קליניים.
+  - ציטוט: „to serve as the company’s Chief Clinical Officer heading a team of seven, in-house, clinical psychologists“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 38 · confirmed
+- **c8** Eleos היא סטארטאפ ישראלי שמשתמש בלמידת מכונה כדי לשפר בריאות נפש וטיפול בשיחה.
+  - ציטוט: „an Israeli startup that is looking to improve mental health and talk therapy by using machine learning“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 25 · confirmed
+- **c77** לפי Axios, Eleos מנתחת שיחות בין ספקים למטופלים באמצעות בינה מלאכותית, בהסכמת שני הצדדים.
+  - ציטוט: „Boston-based Eleos analyzes conversations between behavioral health providers and patients using AI, with both parties' consent.“
+  - [Axios Pro, 8.11.2023](https://www.axios.com/pro/health-tech-deals/2023/11/08/eleos-health-raises-40m-series-b-quantify-therapy-voice-analysis-mental-health) · שורה 10 · confirmed
+- **c78** לפי Menlo Ventures, המשתמשים בודקים ועורכים את התיעוד ש-Eleos מייצרת, והתוכנה לומדת עם הזמן את סגנון הספק.
+  - ציטוט: „Users review and edit the documentation that Eleos generates, which, in turn, allows the software to learn more about each provider’s style and preferences over time.“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 7 · confirmed
+- **c16** לפי רבינוביץ', המערכת מנתחת את נתוני הפגישה ועוזרת למטפלים להיות יעילים יותר באמצעות יצירה אוטומטית של רשומות קליניות, חיסכון בזמן והפחתת שחיקה.
+  - ציטוט: „We analyze the data of the session and we help clinicians to be more efficient by auto-generating clinical notes, saving them time, and reducing burnout.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 26 · confirmed
+- **c15** רבינוביץ' אמר שהחברה לא באה להחליף מטפלים אלא להעצים אותם בבינה מלאכותית ממוקדת אדם.
+  - ציטוט: „We are not here to replace therapists, we are here to empower them with human-centered AI.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 25 · confirmed
+- **c66** רבינוביץ' אמר שאין כוונה להחליף אדם בלולאה, אלא לספק למטפלים כלים ואותות.
+  - ציטוט: „We will not replace a human in the loop. This is very important to say, we are just giving them aids and signals that they might want to take a look into“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 49 · confirmed
+- **c68** לפי רבינוביץ', הגישה לנתונים מוגנת בסיסמאות מחמירות ובאימות דו-שלבי.
+  - ציטוט: „All the passwords are very strict and everything is accessed through two-factor authentication.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 41 · confirmed
+- **c21** המשתתפים במחקר היו 47 מבוגרים שהופנו לטיפול קוגניטיבי-התנהגותי אישי חוץ-אשפוזי עקב אבחנה עיקרית של הפרעת דיכאון או חרדה.
+  - ציטוט: „Participants were 47 adults referred for outpatient, individual cognitive behavioral therapy for a main diagnosis of a depressive or anxiety disorder.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 24 · confirmed
+- **c23** 23 משתתפים חולקו אקראית לקבוצת פלטפורמת הבינה המלאכותית ו-24 לטיפול הרגיל.
+  - ציטוט: „with 23 randomized to the AI platform group, and 24 to TAU“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c39** שישה מטפלים השתתפו בקבוצת הבינה המלאכותית ושמונה מטפלים בקבוצת הטיפול הרגיל.
+  - ציטוט: „A total of 6 therapists participated in the AI group, and they treated between 1 to 6 clients; 8 therapists provided interventions in the TAU group, treating between 1 to 4 clients.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 117 · confirmed
+- **c20** מטפלי קבוצת Eleos קיבלו הדרכה של 45 דקות על הפלטפורמה.
+  - ציטוט: „Therapists in the Eleos group received a 45-minute training on the platform“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 109 · confirmed
+- **c24** משתתפי קבוצת הבינה המלאכותית נכחו בממוצע ב-67% יותר מפגשים מקבוצת הטיפול הרגיל (5.24 לעומת 3.14).
+  - ציטוט: „Participants in the AI group attended, on average, 67% (mean 5.24, SD 2.31) more sessions compared to those in TAU (mean 3.14, SD 1.99).“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c74** גודל האפקט בדיכאון היה גדול בקבוצת הבינה המלאכותית (0.82) וקטן בטיפול הרגיל (0.34).
+  - ציטוט: „Depression symptoms were reduced by 34% with Eleos, compared to 20% for TAU, with a large effect size for the AI group (d=0.82) versus a small effect size for the TAU group (d=0.34).“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 121 · confirmed
+- **c75** גודל האפקט בחרדה היה 0.78 בקבוצת Eleos לעומת 0.14 בטיפול הרגיל.
+  - ציטוט: „Anxiety symptoms were reduced by 29% with Eleos, compared to 8% for TAU, with a larger effect size for Eleos (d=0.78) versus a small effect size for the TAU group (d=0.14).“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 121 · confirmed
+- **c26** מטפלים שהשתמשו בפלטפורמה הגישו את רשומות הטיפול בממוצע 55 שעות מוקדם יותר ממטפלי קבוצת הביקורת.
+  - ציטוט: „therapists using the AI platform submitted their progress notes, on average, 55 hours earlier than therapists in the TAU group“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c30** אחד המטפלים בקבוצת הבינה המלאכותית כתב שהמערכת אפשרה יותר זמן לעבוד עם המטופל במקום להיות מול המחשב ולתעד.
+  - ציטוט: „It allowed for more time to engage with the client rather than being on the computer working on documentation.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 165 · confirmed
+- **c29** אף מטפל או מטופל לא פרש מהמחקר.
+  - ציטוט: „None of the therapists or clients withdrew from the study.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 165 · confirmed
+- **c35** החוקרים כתבו שזהו הניסוי הקליני המבוקר הראשון שמדווח על היתכנות, קבילות ויעילות של פלטפורמה מבוססת בינה מלאכותית לשיפור טיפול התנהגותי.
+  - ציטוט: „This study is the first RCT to report the feasibility, acceptability, and efficacy of an AI-powered platform designed to improve behavioral therapy through data and therapist feedback.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 196 · confirmed
+- **c60** ב-2021 הטמיעה Eleos את הפתרון אצל יותר מtens ארגוני ספקים מובילים, כולל Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.
+  - ציטוט: „Eleos has already deployed its solution with over a dozen leading provider organizations such as Solvista Health, Achieve, Yeshiva University, and ReachLink.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 39 · confirmed
+- **c62** לפי Axios, Eleos עובדת באופן בלעדי עם ספקי בריאות קהילתיים ומרכזי בריאות פדרליים שמשרתים אוכלוסיות ואזורים עם שירותי רפואה לא מספקים.
+  - ציטוט: „Eleos works exclusively with community health providers and Federally Qualified Health Centers, which serve medically underserved geographies and populations.“
+  - [Axios Pro, 8.11.2023](https://www.axios.com/pro/health-tech-deals/2023/11/08/eleos-health-raises-40m-series-b-quantify-therapy-voice-analysis-mental-health) · שורה 12 · confirmed
+- **c46** לפי הדיווח, ב-2023 Eleos ניתחה יותר מ-3 מיליון דקות של מפגשי טיפול וחסכה יותר מ-300 ימי תיעוד.
+  - ציטוט: „The company has analyzed more than 3 million minutes of therapy sessions year-to-date in 2023, saving more than 300 days of documentation time across all providers and organizations.“
+  - [Globes, גיוס 40 מיליון דולר בסדרה B, 2023](https://en.globes.co.il/en/article-ai-behavioral-health-co-eleos-health-raises-40m-1001462070) · שורה 44 · confirmed
+- **c44** לפי Menlo Ventures, זמני התיעוד ירדו ביותר מ-50% ושביעות הרצון של הספקים עלתה משמעותית.
+  - ציטוט: „With Eleos, documentation times have dropped by more than 50% and provider job satisfaction increased significantly.“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 9 · confirmed
+- **c45** לפי Menlo Ventures, ספקים מתארים את Eleos כ"משנה חיים" ואומרים שיהיו הרוסים אם יקחו אותה מהם.
+  - ציטוט: „Providers describe Eleos as “life-changing” and say that they’d “be devastated if you took it away.”“
+  - [Menlo Ventures, השקעה ב-Eleos](https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/) · שורה 9 · confirmed
+- **c55** עם השקת Eleos Compliance, הכלי מסמן שגיאות תיעוד אפשריות לפני שיגרמו לקנסות או להחזרי תשלום.
+  - ציטוט: „Eleos Compliance flags potential documentation errors before they can trigger costly fines or payment claw-backs.“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · שורה 47 · confirmed
+- **c59** ב-2021 הושג גיוס Seed של 6 מיליון דולר בהובלת קרן aMoon הישראלית.
+  - ציטוט: „which secured $6 million in its Seed round this past September led by Israel’s largest health-tech fund aMoon“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 32 · confirmed
+- **c47** ב-2023 הודיעה Eleos Health, סטארטאפ ישראלי, על גיוס של 40 מיליון דולר בסבב B.
+  - ציטוט: „Eleos Health, an Israeli startup that develops automated healthtech solutions, has announced a $40 million Series B funding round.“
+  - [Calcalist, מייסדי Eleos Health](https://www.calcalistech.com/ctechnews/article/sybphzyqp) · שורה 65 · confirmed
+- **c48** סבב B בהובלת Menlo Ventures כלל גם את F-Prime Capital, Eight Roads, Arkin Digital Health, SamsungNEXT ו-ION.
+  - ציטוט: „completion of a $40 million Series B financing round led by Menlo Ventures, with participation from F-Prime Capital, Eight Roads, Arkin Digital Health, SamsungNEXT and ION“
+  - [Globes, גיוס 40 מיליון דולר בסדרה B, 2023](https://en.globes.co.il/en/article-ai-behavioral-health-co-eleos-health-raises-40m-1001462070) · שורה 41 · confirmed
+- **c49** הסבב הביא את סך הגיוסים של Eleos Health ל-68 מיליון דולר.
+  - ציטוט: „This round brings the total amount raised by Eleos Health to $68 million.“
+  - [Globes, גיוס 40 מיליון דולר בסדרה B, 2023](https://en.globes.co.il/en/article-ai-behavioral-health-co-eleos-health-raises-40m-1001462070) · שורה 41 · confirmed
+- **c51** בינואר 2025 הושלם סבב C של 60 מיליון דולר בהובלת Greenfield Partners.
+  - ציטוט: „completion of a $60 million Series C financing round led by Greenfield Partners“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · שורה 42 · confirmed
+- **c54** בינואר 2025 לחברה היו 160 עובדים, כמחציתם בישראל.
+  - ציטוט: „Eleos has 160 employees, about half of whom are in Israel.“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · שורה 46 · confirmed
+- **c80** ד"ר דיוויד שולקין, שר ותיקי המלחמה לשעבר וחבר בדירקטוריון Eleos, מאמין שחדשנות טכנולוגית חיונית לקיימות מערכת הבריאות האמריקאית.
+  - ציטוט: „Former VA Secretary and current Eleos Board Member Dr. David Shulkin believes smart tech innovation is crucial to the overall sustainability of the U.S. healthcare system“
+  - [Healthcare IT Today, 1.12.2023](https://www.healthcareittoday.com/2023/12/01/behavioral-health-ai-leader-eleos-health-raises-40m-series-b-round-to-expand-careops-automation-footprint/) · שורה 15 · confirmed
+- **c67** רבינוביץ' תיאר תוכנית עתידית לציון סיכון אובדני חזוי.
+  - ציטוט: „One such example is having a suicidal risk score, a predictive score.“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · שורה 48 · confirmed
+- **c31** החוקרים ציינו שגודל המדגם הקטן ואורך המחקר הם מגבלות חשובות של הניסוי.
+  - ציטוט: „The small sample size and the length of the study are important limitations of this trial, particularly compared to other studies involving AI or digital tools.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 200 · confirmed
+- **c32** לפי המחקר, תסמיני הדיכאון והחרדה של המשתתפים היו ברובם קלים עד בינוניים בתחילת הטיפול.
+  - ציטוט: „the study participants presented with baseline depression and anxiety symptoms that were mostly mild to moderate in severity“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 200 · confirmed
+- **c73** רוב המשתתפים היו לבנים (94%) ו-6% היו היספנים או לטינים.
+  - ציטוט: „Most participants were White (44/47, 94%), and 6% (3/47) were Hispanic or Latino.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 39 · confirmed
+- **c40** החלוקה האקראית נעשתה ברמת המטפל, אחרי מתן הסכמה.
+  - ציטוט: „were randomized at the therapist level to either the Eleos or TAU group after consent“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 105 · confirmed
+- **c41** המטפלים יכלו לבחור לאיזו קבוצה במחקר להצטרף.
+  - ציטוט: „Therapists could choose which study arm they wanted to join“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 117 · confirmed
+- **c27** לא נמצא הבדל בין הקבוצות בשביעות הרצון מהטיפול ובתפיסת התועלת שלו אחרי חודשיים.
+  - ציטוט: „No group difference was found in 2-month treatment satisfaction and perceived helpfulness.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c33** שניים מהחוקרים הם עובדי Eleos Health, שסיפקה את הפלטפורמה.
+  - ציטוט: „SSS and EG are employees of Eleos Health Inc, which provided the AI platform used in this study.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 204 · confirmed
+- **c43** פרוטוקול המחקר אושר על ידי ועדת המחקר של מרכז Ozark, ועדת הלסינקי של Freeman Health System ומחלקת בריאות הנפש של מדינת מיזורי.
+  - ציטוט: „The RCT protocol was reviewed and approved by the Ozark Center’s Research Committee, the Freeman Health System Institutional Research Board, and the State of Missouri Department of Mental Health“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 37 · confirmed
+- **c37** לפי תוצאות המאמר, 72 מבוגרים הוצעו להשתתף ו-47 (65%) נתנו הסכמה.
+  - ציטוט: „A total of 72 adults who had been recommended outpatient CBT for a main diagnosis of a depressive or anxiety disorder were offered to participate in this study, of whom 47 (65%) provided their consent.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 117 · confirmed
+- **c38** לפי תקציר המחקר, 72 מטופלים אותרו ו-47 מהם (67%) הסכימו להשתתף.
+  - ציטוט: „A total of 72 patients were approached, of whom 47 (67%) agreed to participate.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 25 · confirmed
+- **c36** לפי החוקרים, הנוכחות בטיפול הייתה גבוהה פי 2 והשיפור בתסמינים טוב פי 3 עד 4 בקרב מטופלים בליווי הפלטפורמה.
+  - ציטוט: „The study found that patient attendance in treatment supported by the AI platform was 2 times higher, and improvement in symptoms was 3 to 4 times better in these patients, compared to patients receiving TAU.“
+  - [Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos)](https://www.jmir.org/2023/1/e46781) · שורה 196 · confirmed
+- **c56** לפי הדיווח, החברה העסיקה כ-95 עובדים ברחבי העולם, עלייה של 56% לעומת השנה הקודמת.
+  - ציטוט: „Today, the company employs approximately 95 people worldwide (a 56% increase compared to last year).“
+  - [Calcalist, מייסדי Eleos Health](https://www.calcalistech.com/ctechnews/article/sybphzyqp) · שורה 70 · confirmed
+- **c81** לפי הודעת Eleos Health על סבב ההשקעה מסדרה B, בשנת 2023 הפלטפורמה התרחבה כך שהיא משרתת 23 מדינות בארצות הברית.
+  - ציטוט: „expanding to serve 23 states“
+  - [Eleos Health, Series B funding announcement](https://eleos.health/press-releases/eleos-health-series-b-funding-announcement/) · שורה 10 · confirmed
+- **c-aud-20261127-1** לפי יפה, בינואר 2025 היה המוצר מותקן אצל כ-130 ארגונים שמטפלים בעשרות אלפי מטופלים.
+  - ציטוט: „Joffe says the company's product is installed by about 130 customers“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי יפה, בינואר 2025 היה המוצר מותקן אצל כ-130 לקוחות, ארגונים שמטפלים בעשרות אלפי מטופלים.
+  - ציטוט: „Joffe says the company's product is installed by about 130 customers“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** דרור זייד, ממייסדי Eleos Health, כיהן בתחילת הדרך כסמנכ"ל התפעול (COO), ובינואר 2025 כמנהל ההכנסות הראשי (CRO) של החברה.
+  - ציטוט: „founded in 2020 by CEO Alon Joffe, CTO Alon Rabinovich and CRO Dror Zaide“
+  - [Globes, גיוס 60 מיליון דולר בסדרה C](https://en.globes.co.il/en/article-1001500113) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** שרביט כיהנה כמנהלת הקלינית הראשית של החברה (Chief Clinical Officer) וניהלה צוות של שבעה פסיכולוגים קליניים בחברה.
+  - ציטוט: „Chief Clinical Officer heading a team of seven, in-house, clinical psychologists“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** Axios (2023): החברה עובדת רק עם ספקי בריאות קהילתיים ומרכזי בריאות פדרליים
+  - ציטוט: „Eleos works exclusively with community health providers and Federally Qualified Health Centers“
+  - [Axios Pro, 8.11.2023](https://www.axios.com/pro/health-tech-deals/2023/11/08/eleos-health-raises-40m-series-b-quantify-therapy-voice-analysis-mental-health) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** רבינוביץ' ב-Calcalist (2021): מערכות בריאות ומרפאות קהילתיות הן שני הפלחים העיקריים
+  - ציטוט: „Health systems and community behavioral health clinics are the two main segments“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** עד סוף 2021 הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.
+  - ציטוט: „To date, Eleos has already deployed its solution with over a dozen leading provider organizations“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · audit 2026-11-27 · confirmed
+
+## מקורות (9)
+
+- **src1** Calcalist, מייסדי Eleos Health · press · https://www.calcalistech.com/ctechnews/article/sybphzyqp
+- **src2** Calcalist, Unlocking mental health therapy with AI, 2021 · press · https://www.calcalistech.com/articles/0,7340,L-3924591,00.html
+- **src3** Journal of Medical Internet Research, 2023, Vol 25, e46781 (מחקר אקראי של פלטפורמת Eleos) · reference · https://www.jmir.org/2023/1/e46781
+- **src4** Globes, גיוס 60 מיליון דולר בסדרה C · press · https://en.globes.co.il/en/article-1001500113
+- **src5** Menlo Ventures, השקעה ב-Eleos · organisation · https://menlovc.com/perspective/empowering-behavioral-health-providers-with-ai-our-investment-in-eleos/
+- **src6** Axios Pro, 8.11.2023 · press · https://www.axios.com/pro/health-tech-deals/2023/11/08/eleos-health-raises-40m-series-b-quantify-therapy-voice-analysis-mental-health
+- **src7** Healthcare IT Today, 1.12.2023 · press · https://www.healthcareittoday.com/2023/12/01/behavioral-health-ai-leader-eleos-health-raises-40m-series-b-round-to-expand-careops-automation-footprint/
+- **src8** Globes, גיוס 40 מיליון דולר בסדרה B, 2023 · press · https://en.globes.co.il/en/article-ai-behavioral-health-co-eleos-health-raises-40m-1001462070
+- **src9** Eleos Health, Series B funding announcement · organisation · https://eleos.health/press-releases/eleos-health-series-b-funding-announcement/
+
+## תמונות (5)
+
+- **m6** בית הספר לפסיכולוגיה על שם ברוך איבשר באוניברסיטת רייכמן בהרצליה
+  - מקור: https://commons.wikimedia.org/wiki/File:Baruch_Ivcher_school_of_Psychology_8077.jpg · Wikimedia Commons · קרדיט: יעקב · רישיון: CC0
+- **m7** סטודנטים וחצר דשא בקמפוס אוניברסיטת רייכמן בהרצליה
+  - מקור: https://commons.wikimedia.org/wiki/File:Beinthumi.JPG · Wikimedia Commons · קרדיט: Gilabrand · רישיון: CC BY-SA 3.0
+- **m8** שלט "I ♥ RUNI" בקמפוס אוניברסיטת רייכמן
+  - מקור: https://commons.wikimedia.org/wiki/File:I_Love_RUNI.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m10** אולמות הלימוד עופר בקמפוס אוניברסיטת רייכמן
+  - מקור: https://commons.wikimedia.org/wiki/File:Ofer_lecture_halls_8070.jpg · Wikimedia Commons · קרדיט: יעקב · רישיון: CC0
+- **m15** טקס הענקת תארים באוניברסיטת רייכמן, בוגרים וקהל באצטדיון
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A4%D7%A8%D7%95%D7%A4%27_%D7%90%D7%95%D7%A8%D7%99%D7%90%D7%9C_%D7%A8%D7%99%D7%99%D7%9B%D7%9E%D7%9F_%D7%91%D7%98%D7%A7%D7%A1_%D7%94%D7%A2%D7%A0%D7%A7%D7%AA_%D7%AA%D7%90%D7%A8%D7%99%D7%9D.jpg · Wikimedia Commons · קרדיט: Adi Cohen Zedek (עדי כהן צדק) · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m1** סרט של הארגון על עצמו: שיחה של ראש הצוות הקליני של Eleos עם ד"ר סיימון רגו ממערכת הבריאות מונטיפיורי על המחקר שפורסם ב-JMIR. · https://www.youtube.com/watch?v=lqrhiSBipnU · Eleos Health
+- **m2** ראיון בפודקאסט CareTalk עם אלון יפה, מייסד ומנכ"ל Eleos Health, על בינה מלאכותית ועתיד בריאות הנפש. · https://www.youtube.com/watch?v=8MSn-re0hYE · CareTalk: Healthcare. Unfiltered. Podcast
+- **m3** ראיון עם אלון יפה, מנכ"ל Eleos Health, על האופן שבו בינה מלאכותית מקטינה עומס אדמיניסטרטיבי על מטפלים ומרחיבה את הגישה לטיפול. · https://www.youtube.com/watch?v=ITIwkdG1z0w · Slice of Healthcare Network
+- **m4** שיחה בין אלון יפה למטפלת שירי איר ממרכז McKay-Dee לבריאות הנפש, שמשתמשת ב-Eleos, על העצמת מטפלים. · https://www.youtube.com/watch?v=w4F5AoE_zWU · Behavioral Health Tech
+- **m5** הרצאה של אלון יפה במכון רוזנמן של UCSF על גישור הפער בין מטופלים למטפלים בבריאות הנפש. · https://www.youtube.com/watch?v=3ZPJZGA0x0k · UCSF Rosenman Institute
+
+## מחלוקות (3)
+
+- כמה מהמוזמנים הסכימו להשתתף?
+  - לפי פרק התוצאות במאמר, 72 מבוגרים הוזמנו ו-47 מהם (65%) הסכימו ‹c37›
+  - לפי תקציר המאמר, 72 אותרו ו-47 מהם (67%) הסכימו ‹c38›
+- בכמה גבוהה יותר הייתה הנוכחות בטיפול?
+  - לפי נתוני המחקר, 67% יותר מפגשים בממוצע (5.24 לעומת 3.14) ‹c24›
+  - לפי ניסוח החוקרים, נוכחות גבוהה פי 2 ושיפור בתסמינים טוב פי 3 עד 4 ‹c36›
+- האם Eleos עובדת רק עם ספקים קהילתיים?
+  - Axios (2023): החברה עובדת רק עם ספקי בריאות קהילתיים ומרכזי בריאות פדרליים ‹c-aud-20261127-5›
+  - רבינוביץ' ב-Calcalist (2021): מערכות בריאות ומרפאות קהילתיות הן שני הפלחים העיקריים ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- דרור זייד, ממייסדי Eleos Health, כיהן בתחילת הדרך כסמנכ"ל התפעול (COO), ובינואר 2025 כמנהל ההכנסות הראשי (CRO) של החברה.
+- לפי כתבה מ-8 בנובמבר 2023, החברה העסיקה באותו מועד כ-95 עובדים ברחבי העולם, עלייה של 56% לעומת השנה הקודמת.
+- לא ידוע אם הציון לסיכון אובדני חזוי פותח בפועל
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): באיזה היקף פועלת הפלטפורמה? · https://eleos.health/press-releases/eleos-health-series-b-funding-announcement/
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: תוצאות המחקר מבוססות על 47 משתתפים בלבד, ללא מיסוך, ובשיתוף עובדי החברה; לא נמצאה שחזור בלתי תלוי גדול.
+- מחלוקת שנרשמה במחקר: המדד הראשי במחקר היה היתכנות וקבילות; דיכאון וחרדה היו מדדים משניים.
+- מחלוקת שנרשמה במחקר: לא נמצא הבדל בשביעות הרצון של המטופלים בין הקבוצות.
+- מחלוקת שנרשמה במחקר: כמה מהמקורות, כמו Ynet ו-Calcalist, לא נבדקו לעומק, ואין ודאות שהם עוסקים ב-Eleos.

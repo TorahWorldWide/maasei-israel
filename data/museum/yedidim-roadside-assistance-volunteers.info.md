@@ -1,0 +1,341 @@
+# דף מידע: ידידים: מתנדבים ישראלים שעוזרים בחינם לנהגים תקועים ולאנשים במצוקה
+
+`yedidim-roadside-assistance-volunteers` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c1** הכתבה מציגה את מתנדבי ידידים כמתנדבים ישראלים שנותנים יד למי שזקוק לעזרה.
+  - ציטוט: „Meet the Israeli volunteers giving those in need a helping hand“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 1 · confirmed
+- **c2** אדם ישראלי שנתקע בדרך יצר את ארגון ההתנדבות הארצי ידידים, שזכה בפרס הנשיא.
+  - ציטוט: „Getting stuck on the road led an Israeli man to create a nationwide volunteering organization, Yedidim, which won the President’s Award this year.“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 9 · confirmed
+- **c3** ארגון ידידים, גוף ההתנדבות הגדול בישראל, עוזר לנהגים במצוקה ובמקרי חירום ללא תשלום.
+  - ציטוט: „The Yedidim organization, the largest volunteer body in Israel, helps drivers in need and in cases of emergency at no cost“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 37 · confirmed
+- **c28** המתנדבים מחלצים אנשים ממעליות, עוזרים לקשישים ולנזקקים בתיקוני בית דחופים, מספקים ציוד חירום ומחלצים רכבים.
+  - ציטוט: „Yedidim volunteers also rescue people stuck in elevators, help the elderly or impoverished with small, urgent home repairs, deliver emergency supplies and extract vehicles.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 32 · confirmed
+- **c13** ישראל אלמסי המציא את הרעיון לידידים כשהרכב שלו נתקע ביום חורף גשום ואף אחד לא עצר לעזור לו.
+  - ציטוט: „came up with the idea for Yedidim when his car got stuck one rainy, winter day and no-one stopped to help him“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 30 · confirmed
+- **c27** כיום העמותה מנוהלת על ידי המנכ"ל ישראל אלמסי והתרחבה למגוון שירותים לא רפואיים.
+  - ציטוט: „Today, the nonprofit is run by CEO Israel Almasi and has grown to provide a wide range of non-medical services“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 30 · confirmed
+- **c32** אף אחד בארגון, עד למנכ"ל, אינו מקבל שכר.
+  - ציטוט: „No one, from the most part-time volunteer to the CEO, gets a single shekel in compensation.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 36 · confirmed
+- **c26** לפי מגזין ESRA, הארגון הוקם ב-2006 בידי הרב מאיר וינר, בהשראת ארגון חברים בארה"ב.
+  - ציטוט: „It was established in 2006 by Rabbi Meir Weiner, modeled after“
+  - [ESRA Magazine](https://www.magazine.esra.org.il/posts/entry/friends-of-the-road.html) · שורה 10 · confirmed
+- **c25** לפי מעריב, העמותה הוקמה ב-2006 ומעניקה עזרה ראשונה לא רפואית בדרכים ובבתים 24 שעות ביממה.
+  - ציטוט: „הוקמה בשנת 2006 והינה ארגון ייחודי המעניק עזרה ראשונה, שאינה רפואית, בדרכים ובבתים, 24 שעות ביממה“
+  - [מעריב, 2020](https://www.maariv.co.il/news/israel/article-807198) · שורה 12 · confirmed
+- **c6** לפי ISRAEL21c (2024), 65 אלף מתנדבים הפכו את ידידים לארגון ההתנדבות הגדול בארץ.
+  - ציטוט: „today, in fact, 65,000 of them, making Yedidim the biggest volunteer organization in the country“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 32 · confirmed
+- **c10** לפי ערוץ 7, לארגון יש 6,500 מתנדבים המחולקים למחוזות ולמרחבים.
+  - ציטוט: „6,500 מתנדבים יש היום לארגון, והם מחולקים למחוזות ומרחבים.“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 64 · confirmed
+- **c42** לפי ג'רוזלם פוסט, המוקדנים מקבלים בממוצע 18,000 קריאות בשבוע.
+  - ציטוט: „YEDIDIM DISPATCHERS field an average of 18,000 calls a week.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 53 · confirmed
+- **c68** לפי ISRAEL21c, ידידים קיבל השנה את פרס הנשיא להתנדבות.
+  - ציטוט: „this year Yedidim received the President’s Award for Volunteerism“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 18 · confirmed
+- **c14** אלמסי סיפר שחיכה שעה וחצי שמישהו יעצור ויעזור לו.
+  - ציטוט: „I waited for an hour and a half for someone to stop and help“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 11 · confirmed
+- **c17** לפי ערוץ 7, המקרה נחרת באלמסי והוא החליט שמה שקרה לו לא יקרה לאחרים.
+  - ציטוט: „המקרה הזה נחרת בו והוא החליט שאם זה קרה לו, זה לא יקרה לאחרים“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 43 · confirmed
+- **c19** לפי ג'רוזלם פוסט, אלמסי הקים קבוצת וואטסאפ כדי שתקועים יוכלו לפנות למישהו.
+  - ציטוט: „and started adding people to the group so others who got stuck could reach someone for help“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 25 · confirmed
+- **c18** לפי ISRAEL21c, אלמסי פתח קבוצת וואטסאפ ומצא שאנשים רבים מוכנים לעזור.
+  - ציטוט: „Soon after, he opened a WhatsApp group and realized that this was not true and many people would be willing to lend a hand in such a situation“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 32 · confirmed
+- **c22** לפי ג'רוזלם פוסט, מאיר וינר ומתנדבים ביקשו לסייע לנהגים בכביש 443, שנזרקו עליהם אבנים כמעט מדי יום.
+  - ציטוט: „Motivated by a desire to offer assistance to Israelis stuck on dangerous roads, Weiner and a small group of volunteers began assisting drivers on Highway 443“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 29 · confirmed
+- **c24** לפי ערוץ 7, כשהגיעו קריאות מכביש 443 הם השתדלו למהר ולעזור.
+  - ציטוט: „אם הייתה מתקבלת קריאה מכביש 443 הסמוך, הם היו משתדלים למהר ולעזור“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 7 · confirmed
+- **c20** לפי ג'רוזלם פוסט, מאיר וינר שמע על אלמסי, ומסר לו את ניהול הקבוצה.
+  - ציטוט: „He was then told of Yedidim and approached Winer, who told Almasi he could take charge of the group.“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 26 · confirmed
+- **c21** לפי ערוץ 7, כשנולד הוואטסאפ הקבוצה של וינר שקעה, ואלמסי החיה אותה מחדש.
+  - ציטוט: „כשנולד הווטסאפ, הקבוצה שקעה. אלמסי הקים את הארגון לתחייה.“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 7 · confirmed
+- **c29** לפי מעריב, הארגון מסייע בהתנעת רכבים, במילוי נוזלים ובפתיחת רכבים נעולים ללא נזק.
+  - ציטוט: „התנעת רכבים, מילוי מים/ שמן/ דלק בכבישים מהירים ומסוכנים ואף פתיחת רכבים נעולים באמצעות ציוד מקצועי וללא כל נזק“
+  - [מעריב, 2020](https://www.maariv.co.il/news/israel/article-807198) · שורה 13 · confirmed
+- **c30** לפי ג'רוזלם פוסט, המתנדבים פועלים 24 שעות ביממה, שישה ימים בשבוע.
+  - ציטוט: „And they do it all 24 hours a day, six days a week.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 33 · confirmed
+- **c31** ידידים אינו פועל בשבת ובחגים או בשטחי הרשות הפלסטינית.
+  - ציטוט: „Yedidim does not operate on Shabbat or Jewish holidays, or in territories controlled by the PA“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 34 · confirmed
+- **c41** מוקדנים מתנדבים עונים לקריאות בעברית, אנגלית, ערבית ורוסית.
+  - ציטוט: „At any given time, five to 20 volunteer operators take calls in Hebrew, English, Arabic and Russian.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 47 · confirmed
+- **c40** הקריאה מועברת לצוותי מתנדבים מקומיים המחוברים בקבוצות וואטסאפ או באפליקציה ייעודית.
+  - ציטוט: „The call is then forwarded on to local teams of volunteers who are connected through WhatsApp groups or a dedicated app.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 51 · confirmed
+- **c65** לפי מעריב, רשת yellow הטמיעה באפליקציה לחצן חילוץ של ידידים לפתיחת קריאה במוקד.
+  - ציטוט: „הוטמע באפליקציית yellow לחצן החילוץ של עמותת ידידים, המאפשר פתיחת קריאה במוקד“
+  - [מעריב, 2020](https://www.maariv.co.il/news/israel/article-807198) · שורה 4 · confirmed
+- **c43** לפי ג'רוזלם פוסט, המתנדבים מגיבים לכ-6,000 קריאות בשבוע של אנשים במצוקה.
+  - ציטוט: „Across Israel, volunteers are able to respond to approximately 6,000 calls a week from people in distress.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 55 · confirmed
+- **c44** לפי ISRAEL21c, 2,000 עד 3,000 פונים מבקשים עזרה מדי יום מכל המגזרים.
+  - ציטוט: „Volunteers and the 2,000 to 3,000 callers who ask for assistance daily come from all sectors of the population.“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 34 · confirmed
+- **c45** אלמסי אמר שהארגון שואף להגיע לקריאה תוך 13 דקות לכל היותר.
+  - ציטוט: „the organization aims to arrive at a call in a maximum of 13 minutes“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 60 · confirmed
+- **c46** לפי ג'רוזלם פוסט, ידידים מקווים לקצר את זמן התגובה הממוצע מ-28:40 לכ-13 דקות.
+  - ציטוט: „Yedidim hopes this will help cut its average event response time from 28:40 to about 13 minutes.“
+  - [Jerusalem Post](https://www.jpost.com/israel-news/bird-to-provide-free-scooter-rides-to-yedidim-volunteers-676775) · שורה 6 · confirmed
+- **c47** תוך 15 דקות מהקריאה הגיעו שלושה אופנועים והחליפו צמיג תוך פחות מחמש דקות.
+  - ציטוט: „three motorcycles arrived at his location and in less than five minutes they had affixed his spare tire“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 51 · confirmed
+- **c58** לפי ISRAEL21c, בתוך 20 דקות הגיע מתנדב עם מטען נייד והחייה את הרכב של יואל.
+  - ציטוט: „In 20 minutes, someone arrived with a portable battery charger and Yoel was able to drive to the nearest gas station“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 19 · confirmed
+- **c48** אלמסי אמר שיש לארגון 16 אופנועים שנתרמו ושהיעד הוא 5,000.
+  - ציטוט: „We now have 16 motorcycles that were donated to us, and our goal is to have 5,000“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 78 · confirmed
+- **c39** לפי ISRAEL21c, המתנדבים בגילאי 16 עד 89 ועוברים קורס הכשרה בתחזוקת רכב.
+  - ציטוט: „Volunteers range in age from 16 to 89 and all undergo a training course on car maintenance.“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 33 · confirmed
+- **c37** כל מתנדב עובר הכשרה בסיסית של שלוש שעות הכוללת החלפת צמיגים.
+  - ציטוט: „Every volunteer must complete three hours of basic training, which includes technical instruction on changing tires“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 70 · confirmed
+- **c36** בארגון אין עובדים בשכר, כולל אלמסי, שעובד כמנהל פרויקטים בחברת כרטיסי אשראי.
+  - ציטוט: „There are no paid employees in the nonprofit group, including Almasi, whose day job is as a project manager at a credit-card company.“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 33 · confirmed
+- **c33** המתנדבים חייבים לרכוש בעצמם את הציוד שלהם.
+  - ציטוט: „In fact, volunteers must buy their own equipment.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 37 · confirmed
+- **c34** לפי בישנסקי, מתנדב ממוצע מוציא 800 עד 1,000 שקל מכספו על ציוד.
+  - ציטוט: „According to Bishansky, the average volunteer spends NIS 800 to 1,000 of their own money on equipment.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 41 · confirmed
+- **c35** ידידים מנהל משא ומתן עם ספקים כדי שהמתנדבים יקנו ציוד בהנחה.
+  - ציטוט: „Yedidim negotiates with suppliers who import equipment and sell to volunteers at a discount“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 39 · confirmed
+- **c66** לפי מעריב, yellow תרמה לעמותה למעלה מ-1,000 ערכות חילוץ למתנדבים.
+  - ציטוט: „תרמה yellow לעמותה למעלה מ-1,000 ערכות חילוץ למתנדבים, שיסייעו בקריאות של אזרחים במצוקה“
+  - [מעריב, 2020](https://www.maariv.co.il/news/israel/article-807198) · שורה 17 · confirmed
+- **c67** חברת Bird תאפשר למתנדבים לנסוע בקורקינטים בחינם באמצעות קוד קופון מיוחד באפליקציה.
+  - ציטוט: „to reach distressed callers quickly by typing a special coupon code into the Bird app“
+  - [Jerusalem Post](https://www.jpost.com/israel-news/bird-to-provide-free-scooter-rides-to-yedidim-volunteers-676775) · שורה 6 · confirmed
+- **c69** לפי ערוץ 7, עד לא מזמן הארגון לא הסכים לקבל תרומות.
+  - ציטוט: „אבל עד לא מזמן הם גם לא הסכימו לקבל תרומות“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 199 · confirmed
+- **c4** לפי ynetnews, ידידים נחשב לגוף ההתנדבות הגדול בישראל, עם למעלה מ-56 אלף מתנדבים.
+  - ציטוט: „Yedidim is considered the largest volunteering body in Israel, with over 56,000 volunteers.“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 58 · confirmed
+- **c54** אלמסי אמר שבממוצע מחלצים חמישה עד שמונה ילדים ביום מרכבים נעולים.
+  - ציטוט: „We extricate five to eight children from locked cars a day on average“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 17 · confirmed
+- **c49** לפי ג'רוזלם פוסט, ב-2019 חילצו מתנדבי ידידים 1,500 ילדים מרכבים נעולים.
+  - ציטוט: „in 2019 alone, Yedidim volunteers rescued 1,500 children from inside locked cars“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 56 · confirmed
+- **c50** לפי ג'רוזלם פוסט (2018), ב-2017 חולצו 697 ילדים מרכבים נעולים.
+  - ציטוט: „there are some 8,500 volunteers around the country who in 2017 rescued 697 children from locked cars.“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 27 · confirmed
+- **c51** לפי מגזין ESRA, ב-2018 חולצו 1,110 ילדים מרכבים נעולים.
+  - ציטוט: „1,110 children were rescued from locked cars in 2018.“
+  - [ESRA Magazine](https://www.magazine.esra.org.il/posts/entry/friends-of-the-road.html) · שורה 11 · confirmed
+- **c52** לפי אלמסי (ynetnews), ידידים חילצו יותר מ-5,000 ילדים שננעלו ברכב בשנה האחרונה.
+  - ציטוט: „rescued over 5,000 children who were locked in a vehicle in the last year“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 59 · confirmed
+- **c53** לפי אלמסי (2021), בשלוש השנים האחרונות חולצו יותר מ-5,000 ילדים.
+  - ציטוט: „In the past three years, we’ve rescued more than 5,000 kids“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 17 · confirmed
+- **c63** בטילי הגז במאי 2021 ידידים עזרו לאנשים להפעיל חלונות ודלתות של מרחבים מוגנים, כ-6,000 מהם.
+  - ציטוט: „huge, heavy metal hardware that becomes difficult to move when not in use – and unstuck some 6,000 of them“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 22 · confirmed
+- **c64** לפי אלמסי, ב-2020 היו יותר מ-400,000 אירועים הקשורים לקורונה, כולל הובלת עשרות אלפי סלי מזון ותרופות.
+  - ציטוט: „In 2020, we had more than 400,000 Covid-related events, such as the transport of tens of thousands of food baskets, medicines and games“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 21 · confirmed
+- **c38** מתנדבים נבחרים התאמנו לאחרונה עם הצבא ופיקוד העורף לסייע בקריסת בניין או בחירום לאומי.
+  - ציטוט: „A select group of Yedidim volunteers recently trained with the army and Pikud HaOref“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 73 · confirmed
+- **c59** לפי ice, בהוראת רבנים נפתח מוקד ידידים בשבת ובחג שמחת תורה.
+  - ציטוט: „ובהוראת רבנים, נפתח מוקד ידידים כבר במהלך השבת וחג שמחת תורה“
+  - [ice.co.il](https://www.ice.co.il/auto/news/article/983587) · שורה 14 · confirmed
+- **c60** לפי ice, מתנדבים עסקו שעות רבות ביום ובלילה בפינוי הרוגים תוך שמירה על כבודם.
+  - ציטוט: „עסקו שעות רבות בפינוי, ביום ובלילה, תוך שמירה על כבוד ההרוגים והנרצחים“
+  - [ice.co.il](https://www.ice.co.il/auto/news/article/983587) · שורה 15 · confirmed
+- **c62** ידידים סייעו להסיע חיילי מילואים לבסיסים ולשנע ציוד ואוכל ללוחמים ולתושבי הדרום.
+  - ציטוט: „הסעת חיילי מילואים לבסיסים ולאזורי כינוס, שינוע ציוד ואוכל ללוחמים ולתושבי הדרום“
+  - [ice.co.il](https://www.ice.co.il/auto/news/article/983587) · שורה 16 · confirmed
+- **c55** לפי ISRAEL21c, אלמסי ראה מאות רכבים חונים ליד בסיסי צבא אחרי 7 באוקטובר.
+  - ציטוט: „after seeing hundreds of cars parked on the side of the road outside army bases post October 7“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 22 · confirmed
+- **c57** אלמסי הסביר שיש לשלוח שני מתנדבים, כדי שאחד יוביל את הרכב והשני יחזור.
+  - ציטוט: „two volunteers have to be dispatched so that one can drive the car to its destination and be transported back“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 27 · confirmed
+- **c56** פרויקט החזרת הרכבים סייע להחזיר אלפי רכבים למשפחות חיילי המילואים.
+  - ציטוט: „which has helped get thousands of cars returned to the families of reservist soldiers“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 25 · confirmed
+- **c12** לפי ISRAEL21c, 60 אלף מתנדבי ידידים ענו לקריאות הקשורות למלחמה ולסיוע מעשי ברחבי ישראל.
+  - ציטוט: „60,000 Yedidim volunteers answer war-related calls for practical aid throughout Israel.“
+  - [ISRAEL21c, ארכיון הנושא ידידים](https://archive.israel21c.org/topic/yedidim/) · שורה 5 · confirmed
+- **c75** לפי ג'רוזלם פוסט, מתנדב מוסלמי הגיע לעזור למשפחה דתית מבני ברק.
+  - ציטוט: „Recently, a Muslim volunteer came to assist a religious family from Bnei Brak.“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 95 · confirmed
+- **c76** אלמסי אמר שערבים, נוצרים, יהודים, דתיים וחילונים מתאחדים בעזרה הדדית.
+  - ציטוט: „Arabs, Christians, Jews, religious or secular, we succeed in a time of the worst catastrophe to close the gaps and unite people in helping each other“
+  - [ISRAEL21c](https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/) · שורה 35 · confirmed
+- **c77** לפי ערוץ 7, בסיס המתנדבים החל מהמגזר החרדי אך כיום כולם משתתפים, גם נשים.
+  - ציטוט: „בסיס המתנדבים החל מהמגזר החרדי, אבל היום כולם נמצאים בו, אפילו כמה נשים“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 214 · confirmed
+- **c78** לפי אלמסי, נוער בסיכון ובעלי מוגבלויות משולבים במוקד וברשת המתנדבים.
+  - ציטוט: „Almasi says that at-risk youth and people with physical disabilities are integrated“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 35 · confirmed
+- **c79** סטארטאח פיתחו עבור ידידים שירות לכבדי שמיעה וחירשים שלא יכלו להשתמש בשירות.
+  - ציטוט: „שכבדי שמיעה וחירשים אינם יכולים להשתמש בשירות שהם מציעים“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 227 · confirmed
+- **c70** לפי ערוץ 7, לנשים הארגון נותן עדיפות ותמיד יגיע לתת דלק, כבלים או עזרה בהחלפת גלגל.
+  - ציטוט: „תמיד יגיעו לתת להן דלק, כבלים או סיוע בהחלפת גלגל“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 73 · confirmed
+- **c80** אלמסי אמר שהמטרה היא חצי מיליון מתנדבים, מתנדב בכל בניין.
+  - ציטוט: „My goal is to have half a million volunteers, a volunteer in each building“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 41 · confirmed
+- **c74** לפי בלוג בטיימס אוף ישראל, אחרי 45 דקות של המתנה לידידים התקשרו לחבר לעצה.
+  - ציטוט: „But after 45 minutes, we called a friend in the neighborhood for advice.“
+  - [Times of Israel, בלוג, אלן סילברסטיין](https://blogs.timesofisrael.com/am-echad-lev-echad-israeli-jewish-values-in-action/) · שורה 13 · confirmed
+- **c73** לפי ערוץ 7, מתנדב המתין 20 דקות ואף ניידת משטרה לא הגיעה.
+  - ציטוט: „20 דקות חלפו, אפילו קצת יותר, אבל אף ניידת לא הגיעה“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 13 · confirmed
+- **c71** לפי ערוץ 7, המתנדבים נותנים מכל הלב אך לא מוכנים להיות מנוצלים.
+  - ציטוט: „החברים כאן נותנים מכל הלב, אבל לא מוכנים להיות מנוצלים“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 75 · confirmed
+- **c72** סוריה אמר שמתנדבים מזהים ניצול ומנצלים את ההזדמנות ללמד שוב את הפונים.
+  - ציטוט: „But we know how to detect that and use the opportunity to teach them again“
+  - [Ynetnews, כתבת מגזין](https://www.ynetnews.com/magazine/article/s1gw11xfnh) · שורה 75 · confirmed
+- **c15** אלמסי אמר לג'רוזלם פוסט שחיכה שעה וחצי בגשם לרכב אחר.
+  - ציטוט: „an hour and a half in the rain for another car to come“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 22 · confirmed
+- **c16** לפי ערוץ 7, אלמסי חיכה שעתיים, רטוב וקפוא, עד שהגיע המושיע.
+  - ציטוט: „רק אחרי שעתיים, כשהוא רטוב, קופא מקור ומתוסכל, הגיע המושיע.“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · שורה 41 · confirmed
+- **c23** לפי ג'רוזלם פוסט (2018), וינר הקים את ידידים בזמן האינתיפאדה השנייה כדי לעזור למי שנתקע ביהודה ושומרון.
+  - ציטוט: „Founded by Meir Winer during the Second Intifada in order to help people whose cars got stuck in the West Bank“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 20 · confirmed
+- **c8** לפי ג'רוזלם פוסט (2018), ידידים הם קבוצה של 8,500 מתנדבים ברחבי הארץ.
+  - ציטוט: „He was part of Yedidim, a group of 8,500 volunteers around the country who are only a phone call away“
+  - [Jerusalem Post](https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557) · שורה 19 · confirmed
+- **c9** לפי מגזין ESRA, יש 18,073 מתנדבים ברחבי הארץ, גברים ונשים.
+  - ציטוט: „There are 18,073 volunteers across the country, both men and women“
+  - [ESRA Magazine](https://www.magazine.esra.org.il/posts/entry/friends-of-the-road.html) · שורה 10 · confirmed
+- **c5** לפי ג'רוזלם פוסט (2020), יש 20 אלף מתנדבי ידידים ברחבי הארץ.
+  - ציטוט: „Hermon to Eilat, there are 20,000 Yedidim (“Friends”) volunteers at the ready“
+  - [Jerusalem Post](https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009) · שורה 27 · confirmed
+- **c7** לפי ג'רוזלם פוסט, בידידים יש יותר מ-36 אלף מתנדבים.
+  - ציטוט: „and has more than 36,000 volunteers. It provides assistance 24/7 to help people stuck on roads and in buildings“
+  - [Jerusalem Post](https://www.jpost.com/israel-news/bird-to-provide-free-scooter-rides-to-yedidim-volunteers-676775) · שורה 4 · confirmed
+- **c11** לפי ISRAEL21c (2021), ידידים גייס כ-36 אלף מתנדבים בכל הארץ, מוכנים לכל מקרה חירום לא רפואי.
+  - ציטוט: „Yedidim has recruited some 36,000 volunteers up and down the country, ready to aid in any non-medical emergency, big or small.“
+  - [United with Israel](https://unitedwithisrael.org/?p=398201) · שורה 14 · confirmed
+- **c-aud-20261127-1** מספר המתנדבים גדל עם השנים, ומקורות שונים מדווחים על מספרים שונים: ערוץ 7 ב-2018 על 6,500, ynetnews על למעלה מ-56 אלף ו-ISRAEL21c ב-2024 על 65 אלף.
+  - ציטוט: „6,500 מתנדבים יש היום לארגון“
+  - [ערוץ 7](https://www.inn.co.il/news/366404) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** Jerusalem Post · press · https://jpost.com/israel-news/meet-the-israeli-volunteers-giving-those-in-need-a-helping-hand-619009
+- **src2** United with Israel · press · https://unitedwithisrael.org/?p=398201
+- **src3** Ynetnews, כתבת מגזין · press · https://www.ynetnews.com/magazine/article/s1gw11xfnh
+- **src4** ISRAEL21c · press · https://archive.israel21c.org/yedidim-soldiers-mom-grateful-to-israeli-roadside-angels/
+- **src5** ESRA Magazine · press · https://www.magazine.esra.org.il/posts/entry/friends-of-the-road.html
+- **src6** מעריב, 2020 · press · https://www.maariv.co.il/news/israel/article-807198
+- **src7** ערוץ 7 · press · https://www.inn.co.il/news/366404
+- **src8** Jerusalem Post · press · https://m.jpost.com/israel-news/report-from-gaza-the-volunteer-who-rescued-me-558557
+- **src9** ice.co.il · press · https://www.ice.co.il/auto/news/article/983587
+- **src10** Jerusalem Post · press · https://www.jpost.com/israel-news/bird-to-provide-free-scooter-rides-to-yedidim-volunteers-676775
+- **src11** ISRAEL21c, ארכיון הנושא ידידים · press · https://archive.israel21c.org/topic/yedidim/
+- **src12** Times of Israel, בלוג, אלן סילברסטיין · press · https://blogs.timesofisrael.com/am-echad-lev-echad-israeli-jewish-values-in-action/
+
+## תמונות (14)
+
+- **m1** אדם עומד ליד דוכן ונואם באולם עם דגלי ישראל, והקהל יושב מולו; לפי תיאור Commons, הנשיא הרצוג ורעייתו אירחו נציגי ידידים לרגל 30 שנה לארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_and_Michal_Herzog_hosting_the_Yedidim_-_Roadside_Assistance%2C_April_2022_%28GPOHA1_4073%29.jpg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m2** קהל יושב באולם עם חלונות ויטראז' ומקשיב לנואם ליד הדוכן; לפי תיאור Commons, זה אירוח נציגי ידידים בבית הנשיא לרגל 30 שנה לארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_and_Michal_Herzog_hosting_the_Yedidim_-_Roadside_Assistance%2C_April_2022_%28GPOHA1_4074%29.jpg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m3** תמונה קבוצתית של אנשים עם מסכות ותגי זיהוי, ובהם גבר בחליפה כחולה במרכז ושוטר בקצה, מול קיר אבן; לפי Commons, זה טקס לאנשי ידידים מצטיינים בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_hosts_the_outstanding_people_of_Yedidim_-_Roadside_Assistance_ceremony%2C_February_2022_%28GPOABG_3211%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m4** גבר עם משקפיים וחליפה כחולה מדבר ליד דוכן, ולצדו דגלי ישראל; לפי Commons, זה הנשיא הרצוג בטקס לאנשי ידידים מצטיינים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_hosts_the_outstanding_people_of_Yedidim_-_Roadside_Assistance_ceremony%2C_February_2022_%28GPOABG_3013%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m5** תמונה קבוצתית של אנשים עם מסכות ותגי זיהוי, ובמרכזם גבר בחליפה כחולה ואישה בשחור, מול קיר אבן ודגלים; לפי Commons, זה טקס לאנשי ידידים מצטיינים בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_hosts_the_outstanding_people_of_Yedidim_-_Roadside_Assistance_ceremony%2C_February_2022_%28GPOABG_3239%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m6** קבוצת אנשים עם מסכות ותגים מצטלמת בשורות מול קיר אבן; לפי Commons, זה טקס לאנשי ידידים מצטיינים בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_hosts_the_outstanding_people_of_Yedidim_-_Roadside_Assistance_ceremony%2C_February_2022_%28GPOABG_3202%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m7** קבוצה גדולה עם מסכות ותגי זיהוי בשרוכים סגולים מצטלמת במדרגות מול קיר אבן; לפי Commons, זה טקס לאנשי ידידים מצטיינים בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_hosts_the_outstanding_people_of_Yedidim_-_Roadside_Assistance_ceremony%2C_February_2022_%28GPOABG_3231%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m8** שישה אנשים עומדים יחד באולם, ואחד מהם מחזיק תעודה ומגן; לפי Commons, זה טקס פרס ירושלים לאחדות 2024 בבית הנשיא.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%96%D7%95%D7%9B%D7%99_%D7%A4%D7%A8%D7%A1_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_%D7%9C%D7%90%D7%97%D7%93%D7%95%D7%AA_2024_%284%29.jpg · Wikimedia Commons · קרדיט: Maayan Toaf · רישיון: CC BY-SA 3.0
+- **m9** גבר רכון מעל מנוע פתוח של רכב לבן ברחוב ומחזיק סוללה לצדו; לפי Commons, זה מתנדב ידידים המטפל ברכב אחרי קריאה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%AA%D7%A0%D7%93%D7%91_%D7%A9%D7%9C_%D7%A2%D7%9E%D7%95%D7%AA%D7%AA_%D7%99%D7%93%D7%99%D7%93%D7%99%D7%9D_%D7%A1%D7%99%D7%95%D7%A2_%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D%2C_%D7%9E%D7%98%D7%A4%D7%9C_%D7%91%D7%A8%D7%9B%D7%91_%D7%9C%D7%90%D7%97%D7%A8_%D7%A7%D7%A8%D7%99%D7%90%D7%94.jpg · Wikimedia Commons · קרדיט: Hanay · רישיון: CC BY-SA 4.0
+- **m10** מדבקה של ידידים 1230 עם הכיתוב "רכב מתנדב" על שמשה אחורית של רכב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stickers_in_Petah_Tikva%2C_May_2024_12.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m19** מדבקות ידידים 1230 ו"ידידים ליחידת מרכבה" 4X4 על שמשה אחורית של רכב שטח, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%93%D7%99%D7%93%D7%99%D7%9D_%D7%91%D7%93%D7%A8%D7%9A_-_%D7%92%27%D7%99%D7%A4.jpg · Wikimedia Commons · קרדיט: Yoram Shoval · רישיון: CC BY-SA 4.0
+- **m20** הנשיא הרצוג מעניק את אות הנשיא להתנדבות לשנת 2022 לאישה על במה, בין אנשים נוספים
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_awarding_the_%C2%ABThe_Presidential_Volunteer_Medal%C2%BB_for_the_year_2022%2C_June_2022_%28GPOKBG_1%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m21** הנשיא הרצוג מעניק את אות הנשיא להתנדבות בבית הנשיא, 2023
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Beit_HaNassi%2C_June_2023_%28GPOHZ0_6888%29.jpg · Wikimedia Commons · קרדיט: Haim Zach · רישיון: CC BY-SA 3.0
+- **m22** הנשיא הרצוג מחזיק את אות הנשיא להתנדבות לצד מקבל האות, 2022
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%95%D7%A1%D7%99_%D7%A2%D7%A8%D7%91%D7%9C%D7%99%D7%9A_%D7%9E%D7%A7%D7%91%D7%9C_%D7%90%D7%AA_%D7%90%D7%95%D7%AA_%D7%94%D7%A0%D7%A9%D7%99%D7%90_%D7%9C%D7%9E%D7%AA%D7%A0%D7%93%D7%91.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m12** כתבה בסדרה "הארץ הטובה" בערוץ 12, שבה סיוון רהב מאיר מלווה את מנכ"ל ידידים ישראל אלמסי. · https://www.youtube.com/watch?v=PSZ6JPTb2Hk · ידידים - סיוע בדרכים 1230
+- **m13** כתבה במהדורת סוף השבוע של ערוץ 12 על מתנדבי ידידים ועל ההתנדבות לעזרה לזולת. · https://www.youtube.com/watch?v=AnZK8aZ1KI4 · DiBURiM דיבורים-מיתוג עסקי ובניית אתרים
+- **m14** ראיון בערוץ 14 עם מנכ"ל ידידים ישראל אלמסי על פעילות הארגון. · https://www.youtube.com/watch?v=qxq7hlNe3Yc · ידידים - סיוע בדרכים 1230
+- **m15** ראיון בערוץ 12 עם מנכ"ל ידידים ישראל אלמסי על היערכות מיוחדת של הארגון לסערה. · https://www.youtube.com/watch?v=e_XiSiePDsE · ידידים - סיוע בדרכים 1230
+- **m16** סרט של הארגון על עצמו: מתנדבי ידידים חילצו בחולון פעוט שננעל בשגגה ברכב. · https://www.youtube.com/watch?v=-3hN6RkhOi0 · ידידים - סיוע בדרכים 1230
+
+## מחלוקות (4)
+
+- כמה זמן חיכה אלמסי לעזרה?
+  - אלמסי סיפר ל-United with Israel שחיכה שעה וחצי ‹c14›
+  - אלמסי אמר לג'רוזלם פוסט שחיכה שעה וחצי בגשם ‹c15›
+  - לפי ערוץ 7, הוא חיכה שעתיים, רטוב וקפוא ‹c16›
+- איך ובאיזה הקשר נולד הארגון?
+  - לפי United with Israel ו-ISRAEL21c, אדם ישראלי שנתקע בדרך, ישראל אלמסי, יצר את ידידים ‹c2, c13›
+  - לפי ג'רוזלם פוסט (2018), וינר הקים את ידידים בזמן האינתיפאדה השנייה, כדי לעזור למי שנתקע ביהודה ושומרון ‹c23›
+  - לפי ג'רוזלם פוסט, וינר ומתנדבים ביקשו לסייע לנהגים בכביש 443, שנזרקו עליהם אבנים כמעט מדי יום ‹c22›
+  - לפי מגזין ESRA, הרב מאיר וינר הקים את הארגון ב-2006, בהשראת ארגון חברים בארה"ב, ולפי מעריב העמותה הוקמה ב-2006 ‹c25, c26›
+- כמה מתנדבים יש בידידים?
+  - ג'רוזלם פוסט (2018): 8,500 מתנדבים ‹c8›
+  - ערוץ 7: 6,500 מתנדבים ‹c10›
+  - מגזין ESRA: 18,073 מתנדבים ומתנדבות ‹c9›
+  - ג'רוזלם פוסט (2020): 20 אלף מתנדבים ‹c5›
+  - ג'רוזלם פוסט: יותר מ-36 אלף מתנדבים ‹c7›
+  - ISRAEL21c (2021): כ-36 אלף מתנדבים ‹c11›
+  - ynetnews: יותר מ-56 אלף מתנדבים ‹c4›
+  - תקציר ב-ISRAEL21c: 60 אלף מתנדבי ידידים עונים לקריאות הקשורות למלחמה. ‹c12›
+  - ISRAEL21c (2024): 65 אלף מתנדבים ‹c6›
+- כמה ילדים חולצו מרכבים נעולים?
+  - ג'רוזלם פוסט (2018): 697 ילדים ב-2017 ‹c50›
+  - מגזין ESRA: 1,110 ילדים ב-2018 ‹c51›
+  - ג'רוזלם פוסט: 1,500 ילדים ב-2019 ‹c49›
+  - אלמסי (2021): יותר מ-5,000 ילדים בשלוש השנים האחרונות ‹c53›
+  - אלמסי ל-ynetnews: יותר מ-5,000 ילדים בשנה האחרונה ‹c52›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מספר המתנדבים משתנה בין המקורות: 20-36 אלף בכתבות ישנות, 28 אלף ב-2020, 56 אלף, 60 אלף במלחמה. לא מצאתי מקור שמאשר 65 אלף, ויש לבדוק אותו מול אתר העמותה.
+- מחלוקת שנרשמה במחקר: ההקמה מיוחסת למאיר ויינר ב-2006 במודיעין עילית. יש לוודא את הפרטים מול מקור ראשוני.
+- מחלוקת שנרשמה במחקר: הסיוע ניתן בכל שעות היממה פרט לשבתות וחגים, ולכן ייתכן שהניסוח "24 שעות ביממה" אינו מדויק לגמרי.

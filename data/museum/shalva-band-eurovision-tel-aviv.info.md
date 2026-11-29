@@ -1,0 +1,324 @@
+# דף מידע: להקת שלווה של מוזיקאים עם מוגבלויות ויתרה על "הכוכב הבא" בגלל השבת ועלתה לבמת האירוויזיון
+
+`shalva-band-eurovision-tel-aviv` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c3** אלפי מעריצי האירוויזיון שיבחו את הלהקה בטוויטר אחרי ההופעה; חבריה הם מוזיקאים עם מוגבלויות.
+  - ציטוט: „thousands of Eurovision fans took to Twitter to praise the band, whose members are made up of musicians with disabilities.“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 8 · confirmed
+- **c18** הלהקה הוקמה ב-2005 במסגרת תוכנית הטיפול במוזיקה של ארגון שלווה ומאז הופיעה ברחבי הארץ.
+  - ציטוט: „The group began in 2005 as part of the Shalva organization's music therapy program and has since performed around the country.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 36 · confirmed
+- **c20** שלווה היא העמותה הישראלית לטיפול והכללה של אנשים עם מוגבלויות, והיא סייעה לאנשים עם מוגבלויות ולמשפחותיהם.
+  - ציטוט: „Shalva, the Israel Association for the Care and Inclusion of Persons with Disabilities helped disabled individuals and their families.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 38 · confirmed
+- **c38** לפני הפרישה נחשבה הלהקה למתמודדת מובילה לייצג את ישראל באירוויזיון בתל אביב.
+  - ציטוט: „The talented and inspirational Shalva Band is considered a top contender to represent Israel at the Eurovision Song Contest in Tel Aviv this year.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 26 · confirmed
+- **c22** נטע ברזילי זכתה באירוויזיון בשנה הקודמת, ובכך אפשרה למדינה היהודית לארח את התחרות ב-2019.
+  - ציטוט: „Israel's contestant Netta Barzilai won last year's contest enabling the Jewish state to host Eurovision for 2019.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 40 · confirmed
+- **c16** הלהקה הגיעה לגמר "הכוכב הבא", תחרות ישראלית שקובעת מי ייצג את המדינה באירוויזיון.
+  - ציטוט: „The band made it to the finals of The Rising Star, an Israeli contest that determines who represents the country at the Eurovision.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 33 · confirmed
+- **c33** הלהקה הודיעה לקשת שהיא פורשת מ"הכוכב הבא", אף שכבר הבטיחה מקום בגמר, מסיבות דתיות.
+  - ציטוט: „Though the group had already earned a spot in the show's finale, which is set to air live on February 12, The Shalva Band dropped out of the competition for religious reasons.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858) · שורה 30 · confirmed
+- **c34** הזוכה בתוכנית מחויב להשתתף בחזרה חיה ומצולמת לגמר האירוויזיון שתתקיים בשבת, וכמה מחברי הלהקה שומרי מצוות.
+  - ציטוט: „The winner of the show is obligated to participate in a live, filmed rehearsal for the Eurovision finale which will take place on Shabbat, and several members of the group are religiously observant.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858) · שורה 31 · confirmed
+- **c55** חלק מחברי הלהקה הם יהודים דתיים השומרים שבת, ולכן הלהקה פרשה מהתחרות.
+  - ציטוט: „This week they decided to withdraw from the competition, as some of its members are religious Jews who observe Shabbat.“
+  - [Eurovisionworld, פברואר 2019](https://eurovisionworld.com/esc/israel-shalva-left-the-next-star-but-will-perform-in-eurovision-2019-semi-final-2) · שורה 1 · confirmed
+- **c32** כאן הזמינה את הלהקה להופיע כמופע ביניים בחצי הגמר השני, שישודר חי ב-16 במאי בתל אביב.
+  - ציטוט: „A spokeswoman for KAN told The Jerusalem Post Wednesday that it invited the band to appear as an interval act during the show, which will be held live on May 16 in Tel Aviv.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858) · שורה 28 · confirmed
+- **c2** הלהקה עלתה לבמה ביום חמישי כאמנית אורחת וביצעה את השיר "A Million Dreams".
+  - ציטוט: „took to the stage Thursday as guest artists, performing the song “A Million Dreams.”“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 7 · confirmed
+- **c6** הלהקה קיבלה תשואות עומדות ארוכות בסוף ההופעה, והמנחה בר רפאלי נראתה כמי שמתאפקת לא לבכות.
+  - ציטוט: „The group received a long standing ovation at the end of their act, and host Bar Refaeli appeared to be holding back tears as she remarked on their performance.“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 15 · confirmed
+- **c43** הלהקה התגבשה דרך הקשר למרכז הילדים הלאומי שלווה בירושלים וקיבלה באופן עקבי ציונים גבוהים.
+  - ציטוט: „The group, which came together through its connection to the Shalva National Children's Center in Jerusalem, has consistently received top scores from the judges and the studio audience for its performances.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 53 · confirmed
+- **c14** הלהקה ביצעה גרסה לשיר A Million Dreams מהסרט "שואומן – מלך הקרקס".
+  - ציטוט: „The band performed a rendition of A Million Dreams from the film The Greatest Showman.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 31 · confirmed
+- **c52** שלווה מספקת שירותים ותוכניות לאלפי אנשים עם מוגבלויות מינקות עד בגרות ולמשפחותיהם.
+  - ציטוט: „provides services and programming for thousands of people with disabilities from infancy to adulthood and their families“
+  - [The Forward, פברואר 2019](https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/) · שורה 15 · confirmed
+- **c57** לפי כתבה בקוולר, הלהקה הוקמה על ידי המתופף שי בן שושן, ותיק צה"ל שנפצע בראשו בשירותו.
+  - ציטוט: „The Shalva Band was started by drummer Shai Ben Shushan, an IDF veteran who became disabled after sustaining a head injury during his military service.“
+  - [Kveller, 2019](https://www.kveller.com/?p=71918) · שורה 9 · confirmed
+- **c47** שי, מנהל הלהקה, סייע בהקמתה אחרי החלמה ארוכה מפציעה קשה בשירותו בצה"ל.
+  - ציטוט: „They're joined on stage by Shai, the band's manager, who helped found the group after a long recovery from a serious injury during his IDF service“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 66 · confirmed
+- **c53** לפי פורוורד, ישראל השתתפה באירוויזיון 42 פעמים מאז הופעתה הראשונה ב-1973.
+  - ציטוט: „Israel has participated in Eurovision 42 times since its first appearance in 1973.“
+  - [The Forward, פברואר 2019](https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/) · שורה 17 · confirmed
+- **c54** לפי אתר Eurovisionworld, ישראל השתתפה באירוויזיון 41 פעמים מאז הופעת הבכורה ב-1973.
+  - ציטוט: „Israel has participated 41 times in Eurovision since debut in 1973.“
+  - [Eurovisionworld, פברואר 2019](https://eurovisionworld.com/esc/israel-shalva-left-the-next-star-but-will-perform-in-eurovision-2019-semi-final-2) · שורה 10 · confirmed
+- **c50** הלהקה הפכה במהירות למועדפת הקהל והצופים, והשופטים שיבחו את מקצועיותה ואת הצליל הנקי שלה.
+  - ציטוט: „Judges praised the band for their professionalism and clean, pure sound.“
+  - [The Forward, פברואר 2019](https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/) · שורה 13 · confirmed
+- **c44** אחרי הביצוע השני שלה הלהקה קיבלה 100% אישור מהשופטים והקהל.
+  - ציטוט: „the band received an unheard-of 100% approval from the judges and audience.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 57 · confirmed
+- **c39** כמה מחברי הלהקה שומרי מצוות ואינם מוכנים להתחייב לעבוד בליל שישי או בשבת.
+  - ציטוט: „But several members of the band are religiously observant, and are not willing to commit to working on Friday night or Saturday.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 32 · confirmed
+- **c8** משתתפי האירוויזיון נדרשים להופיע על הבמה בחזרה הגנרלית, שנערכת ביום שישי בערב, 24 שעות לפני הגמר.
+  - ציטוט: „Eurovision contestants are required to perform onstage in the general rehearsal, which will be held on Friday evening — 24 hours before the tournament’s final.“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 25 · confirmed
+- **c40** לפי מקור, החזרה השמלה של יום שישי משמשת גם את חברי חבר השופטים וגם כגיבוי לשידור החי במוצאי שבת.
+  - ציטוט: „The Friday evening dress rehearsal serves two additional purposes: It is what the jury members from all participating countries view before casting their votes, and it is recorded to be used in case of any technical difficulties or problems during the live Saturday night broadcast.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 40 · confirmed
+- **c41** דובר איגוד השידור האירופאי אמר שכל המשדרים מתחייבים לכללי התחרות, כולל חובת נוכחות בכל החזרות ובשידורים החיים.
+  - ציטוט: „These rules include the obligation of attendance across all rehearsals and live shows, for delegation members and contestants,” he told the Post on Wednesday.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 44 · confirmed
+- **c56** כאן ואף שרת התרבות ניסו לשכנע את איגוד השידור האירופאי לאפשר ללהקה לדלג על החזרות לטובת הופעה מוקלטת, אך לפי הדיווחים האיגוד התעקש.
+  - ציטוט: „The Israeli broadcaster KAN and even the Israeli Minister of Culture tried to convince EBU to allow Shalva to skip those dress rehearsals in favour of a pre-recorded performance“
+  - [Eurovisionworld, פברואר 2019](https://eurovisionworld.com/esc/israel-shalva-left-the-next-star-but-will-perform-in-eurovision-2019-semi-final-2) · שורה 3 · confirmed
+- **c48** שרת התרבות מירי רגב פנתה לאירוויזיון בבקשה לגמישות, אך לפי הדיווחים נדחתה.
+  - ציטוט: „Israel’s culture minister, Miri Regev, appealed to Eurovision to be more flexible but reportedly was rebuffed.“
+  - [The Forward, פברואר 2019](https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/) · שורה 9 · confirmed
+- **c49** הלהקה פנתה למכון צומת כדי לבדוק מיקרופונים וכלים ידידותיים לשבת, אך המכון היסס לקחת את הפרויקט בשל "חילול שבת המוני", לפי ישראל היום.
+  - ציטוט: „The institute reportedly was reluctant to take on the project due to the “mass desecration of Shabbat” that the rehearsals would entail, Israel Hayom reported.“
+  - [The Forward, פברואר 2019](https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/) · שורה 12 · confirmed
+- **c37** הזמר עומר אדם סירב אף הוא להופיע בגמר בגלל השבת.
+  - ציטוט: „KAN approached Israeli singer Omer Adam about appearing at the finale, but he turned the opportunity down over Shabbat as well.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858) · שורה 38 · confirmed
+- **c36** בהודעת כאן נאמר שסיסמת האירוויזיון היא "Dare to Dream", ושלווה העזה לחלום ותאגיד השידור שמח לסייע להגשמת חלומות.
+  - ציטוט: „“The slogan of the Eurovision is 'Dare to Dream,'” KAN said in a statement Wednesday, “and Shalva dared to dream, and the Israel Public Broadcasting Corporation is happy it can help dreams come true.”“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858) · שורה 34 · confirmed
+- **c19** שבוע לפני האירוויזיון, ביום העצמאות, הלהקה הופיעה בטקס המרכזי בירושלים.
+  - ציטוט: „A week before the Eurovision, on Yom Haatzmaut, Israel's Independence Day they performed at the main ceremony in Jerusalem.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 37 · confirmed
+- **c63** בישראל היום דווח שהלהקה, המורכבת מאמנים בעלי צרכים מיוחדים, עלתה לראשונה על הבמה באקספו ועשתה חזרה.
+  - ציטוט: „חברי הלהקה, שמורכבת מאמנים בעלי צרכים מיוחדים, עלו אתמול לראשונה על הבמה“
+  - [ישראל היום, מאי 2019](https://www.israelhayom.co.il/article/657841) · שורה 20 · confirmed
+- **c26** בעיתון נמסר שהלהקה קיימה מסיבת עיתונאים באקספו תל אביב ביום רביעי בערב, זמן קצר אחרי החזרה הראשונה על הבמה.
+  - ציטוט: „held a press conference at the Expo Tel Aviv on Wednesday evening, shortly after the first on-stage rehearsal for their appearance at the second semifinal.“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 26 · confirmed
+- **c28** הסולנית דינה סמטה אמרה שלא הגיעו לשם כפי שרצו, אך בכל זאת בחרו בהם לייצג את מדינת ישראל, וזה כבוד גדול.
+  - ציטוט: „“But even so, they chose us to represent the State of Israel, and who we are, and to share our message – and for us it's a great honor.”“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 29 · confirmed
+- **c65** המתופף יוסף עובדיה אמר שהם מרגישים שעם ישראל איתם ושהם הולכים להפציץ.
+  - ציטוט: „אנחנו מרגישים שעם ישראל איתנו, ואנחנו הולכים להפציץ“
+  - [ישראל היום, מאי 2019](https://www.israelhayom.co.il/article/657841) · שורה 22 · confirmed
+- **c66** בישראל היום נכתב שעבור רבים מהצופים הופעת הלהקה תהיה גולת הכותרת של הערב.
+  - ציטוט: „אבל עוד קודם לכן, על החלק האמנותי תופקד הערב להקת שלוה, ועבור רבים מהצופים זו תהיה גולת הכותרת“
+  - [ישראל היום, מאי 2019](https://www.israelhayom.co.il/article/657841) · שורה 19 · confirmed
+- **c1** להקת שלווה, המורכבת ברובה מצעירים עם מוגבלויות שונות, הופיעה בחצי הגמר של האירוויזיון בתל אביב ביום חמישי.
+  - ציטוט: „The Shalva Band, comprised mostly of young adults with various disabilities, performed at the semi-finals of the Eurovision Song Contest in Tel Aviv Thursday.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 29 · confirmed
+- **c21** מיליונים צפו בחצי הגמר השני של האירוויזיון ביום חמישי בערב.
+  - ציטוט: „Millions watched Thursday night's second semi-final for the Eurovision contest which features musicians from various countries, mostly Europe.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 39 · confirmed
+- **c68** הלהקה עלתה לבמה רגע לפני הקראת הזוכות בחצי הגמר השני.
+  - ציטוט: „רגע לפני הקראת הזוכות בחצי הגמר השני של האירוויזיון, עלתה על הבמה להקת שלווה וביצעה את השיר“
+  - [כיפה, מאי 2019](https://www.kipa.co.il/חדשות/940918-%D7%A6%D7%A4%D7%95-%D7%94%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A9%D7%9C-%D7%9C%D7%94%D7%A7%D7%AA-%D7%A9%D7%9C%D7%95%D7%95%D7%94-%D7%91%D7%90%D7%A8%D7%95%D7%95%D7%99%D7%96%D7%99%D7%95%D7%9F-%D7%94%D7%93%D7%94%D7%99%D7%9D-%D7%90%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/) · שורה 1 · confirmed
+- **c27** הלהקה אמורה לעלות לבמה כמופע ביניים בזמן שהקולות נספרים.
+  - ציטוט: „The group will go on stage as the interval act, while the votes are being cast and counted.“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 27 · confirmed
+- **c30** שרה סמואלס, גיטריסטית הלהקה ובתם של מייסדי מרכז שלווה, אמרה שמילות השיר מסכמות היטב את המסר של הלהקה.
+  - ציטוט: „Sara Samuels, the band's guitarist and daughter of the Shalva Center's founders, said the lyrics sum up the band's message well.“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 44 · confirmed
+- **c13** הלהקה בת שמונה חברים וכוללת ישראלים עם עיוורון, תסמונת דאון ומוגבלויות פיזיות והתפתחותיות אחרות; היא קראה לצופים לא להפסיק לחלום.
+  - ציטוט: „the eight-piece band, which includes Israelis with blindness, Down syndrome and other physical and developmental disabilities, called on spectators to never stop dreaming.“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 30 · confirmed
+- **c67** ההופעה הסעירה את היושבים באולם והקהל עמד על רגליו ומחא כפיים בהתלהבות.
+  - ציטוט: „ההופעה הסעירה את היושבים באולם, וגרמה לקהל לעמוד על הרגליים ולמחוא קפיים בהתלהבות“
+  - [כיפה, מאי 2019](https://www.kipa.co.il/חדשות/940918-%D7%A6%D7%A4%D7%95-%D7%94%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A9%D7%9C-%D7%9C%D7%94%D7%A7%D7%AA-%D7%A9%D7%9C%D7%95%D7%95%D7%94-%D7%91%D7%90%D7%A8%D7%95%D7%95%D7%99%D7%96%D7%99%D7%95%D7%9F-%D7%94%D7%93%D7%94%D7%99%D7%9D-%D7%90%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/) · שורה 1 · confirmed
+- **c4** ההופעה הרגשית זכתה לשבחים רבים מצופים בישראל ומחוצה לה.
+  - ציטוט: „An emotional performance by the Shalva Band at Thursday’s Eurovision second semifinal earned widespread praise from viewers in both Israel and abroad“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 6 · confirmed
+- **c15** ראש הממשלה בנימין נתניהו שיתף את ההופעה ברשתות החברתיות וכתב שהלהקה ריגשה את העולם.
+  - ציטוט: „Among the many that shared Shalva's special interval performance on social media was Prime Minister Benjamin Netanyahu, who stated, 'you moved the world!'“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 32 · confirmed
+- **c70** חשבון האירוויזיון הרשמי בטוויטר כתב שהלהקה היא מהאקטים האהובים ביותר בישראל.
+  - ציטוט: „They’re one the most beloved musical acts in Israel. And it’s not because they inspire us to think differently about challenges and acceptance.“
+  - [כיפה, מאי 2019](https://www.kipa.co.il/חדשות/940918-%D7%A6%D7%A4%D7%95-%D7%94%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A9%D7%9C-%D7%9C%D7%94%D7%A7%D7%AA-%D7%A9%D7%9C%D7%95%D7%95%D7%94-%D7%91%D7%90%D7%A8%D7%95%D7%95%D7%99%D7%96%D7%99%D7%95%D7%9F-%D7%94%D7%93%D7%94%D7%99%D7%9D-%D7%90%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/) · שורה 10 · confirmed
+- **c10** לפי הדירקטור האמנותי שי בן שושן, אחרי ההופעה הלהקה קיבלה הזמנות רבות להופיע בחו"ל.
+  - ציטוט: „On Friday, the band’s artistic director, Shai Ben Shushan told Army Radio that despite forgoing participation in the song contest, they had received numerous invitations to play shows abroad“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 33 · confirmed
+- **c11** בן שושן הדגיש שאם הלהקה תצא לסיבוב הופעות, היא לא תזנח את מטרתה לסייע להנגשת החיים לישראלים עם מוגבלויות.
+  - ציטוט: „But Ben Shushan stressed that if the band decided to go on tour, they would not abandon their goal of helping make life accessible to disabled Israelis.“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 39 · confirmed
+- **c12** בן שושן אמר שהתגובה הלבבית של הציבור חשובה ללהקה הרבה יותר מהאירוויזיון.
+  - ציטוט: „“The heart-warming response from the public is so much more important to us than Eurovision,” he said.“
+  - [Times of Israel, 17.5.2019](https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/) · שורה 40 · confirmed
+- **c71** הלהקה הופיעה עם מוזיקאים מאיחוד האמירויות בביצוע וירטואלי של "Bridge Over Troubled Water" שנועד להעביר מסר של אחדות ושלום.
+  - ציטוט: „performed with musicians from the United Arab Emirates in a moving rendition of Simon and Garfunkel's “Bridge Over Troubled Water,” intended to send a message of unity, peace and cooperation.“
+  - [Jerusalem Post, 2020](https://www.jpost.com/middle-east/shalva-band-performs-with-uae-musicians-in-unity-concert-662035) · שורה 11 · confirmed
+- **c25** לדברי בן שושן, היום ברחוב אנשים רוצים לחבק את חברי הלהקה לא בגלל גימיק אלא כי הם טובים במה שהם עושים.
+  - ציטוט: „“Today, when we walk in the street, the Israeli people want to embrace us – not because we're a gimmick, but because we're good at what we do.”“
+  - [Jerusalem Post, 16.5.2019](https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994) · שורה 50 · confirmed
+- **c45** שתי הסולניות של הלהקה, דינה מהודו ואנאל מצרפת, עיוורות.
+  - ציטוט: „Deena, an immigrant from India, and Annael, an immigrant from France – the band's lead singers – are both blind.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 64 · confirmed
+- **c46** ליוסף יש תסמונת וויליאמס, ליאיר ולטל תסמונת דאון, וגיא לקוי ראייה.
+  - ציטוט: „Yosef has Williams syndrome, Yair and Tal have Down syndrome, and Guy is visually impaired.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 65 · confirmed
+- **c31** סמואלס אמרה שאנשים אמרו שהם משוגעים לעשות את זה, אבל הם עשו את זה.
+  - ציטוט: „“People said we were crazy to do this,” she said, “but we did it.”“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 45 · confirmed
+- **c59** לפי קוולר, הלהקה הופיעה בעבר באירופה ובארה"ב ואף לפני נשיא ישראל, ומתאמנת ארבע פעמים בשבוע.
+  - ציטוט: „For the past few years, they’ve toured in Europe and the U.S. and have even performed in front of Israel’s president. The band practices four times a week“
+  - [Kveller, 2019](https://www.kveller.com/?p=71918) · שורה 11 · confirmed
+- **c60** בבלוג בטיימס אוף ישראל נטען שזו אירוניה, כי אתר האירוויזיון מציג "הכלה, גיוון ואחדות" ככותרת ראשית.
+  - ציטוט: „This is quite ironic, since the annual song contest includes “Inclusion, Diversity, and Unity” as a headline on its official website.“
+  - [Times of Israel Blogs, Shlomo Brody, 2019](https://blogs.timesofisrael.com/when-shalva-chose-shabbat-over-eurovision/) · שורה 7 · confirmed
+- **c61** הבלוגר שלמה ברודי כתב שההצעה להופיע כמופע אורח ולא כמתחרים היא "התגלמות של להיות אזרח סוג ב'".
+  - ציטוט: „While a nice gesture, this is the epitome of being a second-class citizen.“
+  - [Times of Israel Blogs, Shlomo Brody, 2019](https://blogs.timesofisrael.com/when-shalva-chose-shabbat-over-eurovision/) · שורה 19 · confirmed
+- **c62** הבלוגר כתב שהאשמה היא בישראל, שלא עשתה די להבטיח הכללה של משתתפים דתיים באירועי תרבות וספורט.
+  - ציטוט: „Ultimately, the shame rests with Israel for not doing more to ensure inclusion of religious participants in cultural and sports events.“
+  - [Times of Israel Blogs, Shlomo Brody, 2019](https://blogs.timesofisrael.com/when-shalva-chose-shabbat-over-eurovision/) · שורה 20 · confirmed
+- **c42** שמונת חברי הלהקה כבשו את לב השופטים ואת חלק גדול מהציבור הישראלי.
+  - ציטוט: „The eight band members have easily won over the hearts and minds of the show's panel of judges – and of a wide swath of the Israeli public.“
+  - [Jerusalem Post, פברואר 2019](https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198) · שורה 52 · confirmed
+- **c58** לפי קוולר, בלהקה 15 חברים עם מוגבלויות שונות.
+  - ציטוט: „The band has 15 members, with different disabilities.“
+  - [Kveller, 2019](https://www.kveller.com/?p=71918) · שורה 10 · confirmed
+- **c29** לפי ג'רוזלם פוסט, הלהקה פרשה מהגמר כשהבינה שתצטרך להשתתף בחזרות בשבת כדי להופיע באירוויזיון.
+  - ציטוט: „The band made it to the finals of the show, but ultimately dropped out when they realized they would have to participate in rehearsals on Shabbat in order to perform at the Eurovision.“
+  - [Jerusalem Post, מאי 2019](https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798) · שורה 31 · confirmed
+- **c77** להקת שלווה היא להקה ישראלית של מוזיקאים עם מוגבלויות, שהוקמה ב-2005 בתוכנית הטיפול במוזיקה של שלווה, העמותה הישראלית לטיפול והכללה של אנשים עם מוגבלויות.
+  - ציטוט: „What began as a unique outlet for talented Shalva program participants in 2005“
+  - [Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives](https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives) · שורה 3 · confirmed
+- **c78** להקת שלווה היא להקה ישראלית של מוזיקאים עם מוגבלויות, שהוקמה ב-2005 בתוכנית הטיפול במוזיקה של שלווה, העמותה הישראלית לטיפול והכללה של אנשים עם מוגבלויות.
+  - ציטוט: „their musical talents were discovered and developed through Shalva's music therapy program“
+  - [Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives](https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives) · שורה 3 · confirmed
+- **c79** להקת שלווה היא להקה ישראלית של מוזיקאים עם מוגבלויות, שהוקמה ב-2005 בתוכנית הטיפול במוזיקה של שלווה, העמותה הישראלית לטיפול והכללה של אנשים עם מוגבלויות.
+  - ציטוט: „Shalva, is the Israel Association for Care and Inclusion of Persons with Disabilities.“
+  - [Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives](https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives) · שורה 2 · confirmed
+- **c80** מייסד: שי בן שושן
+  - ציטוט: „The Shalva Band was started by drummer Shai Ben Shushan.“
+  - [Kveller: You Need to Know This Israeli Band of Young Musicians With Disabilities](https://www.kveller.com/you-need-to-know-this-israeli-band-of-young-musicians-with-disabilities/) · שורה 9 · confirmed
+- **c81** מאז: 2005
+  - ציטוט: „What began as a unique outlet for talented Shalva program participants in 2005“
+  - [Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives](https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives) · שורה 3 · confirmed
+- **c82** היא הוקמה כחלק ממסע השיקום האישי שלו.
+  - ציטוט: „He went through rehab at Shalva and emerged from that experience wanting to give back to those who had helped him.“
+  - [JTA: The Shalva Band comes to America](https://www.jta.org/2019/12/02/ny/the-shalva-band-comes-to-america) · שורה 5 · confirmed
+- **c83** היא הוקמה כחלק ממסע השיקום האישי שלו.
+  - ציטוט: „He credits the formation of the band with giving him the power to recover.“
+  - [JTA: The Shalva Band comes to America](https://www.jta.org/2019/12/02/ny/the-shalva-band-comes-to-america) · שורה 5 · confirmed
+- **c86** הנשיא דונלד טראמפ חיבק שם את חבריה.
+  - ציטוט: „At the conclusion of the song, members of the band rushed to embrace the President.“
+  - [RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump](https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video) · שורה 19 · confirmed
+- **c87** הנשיא דונלד טראמפ חיבק שם את חבריה.
+  - ציטוט: „The President encouraged participants of the Hollywood, Florida conference to vote for him in 2020“
+  - [RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump](https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video) · שורה 5 · confirmed
+- **c90** דינה סמטה עלתה לישראל בגיל עשר ממניפור שבהודו.
+  - ציטוט: „Dina, who immigrated from Manipur, India to Israel at age 10, said she learned Hebrew through music.“
+  - [Kveller, 2019](https://www.kveller.com/?p=71918) · שורה 10 · confirmed
+- **c-aud-20261127-1** בדצמבר 2019 ביצעה הלהקה את "God Bless America" בכנס המועצה הישראלית-אמריקאית בהוליווד שבפלורידה, ובסוף השיר רצו חבריה לחבק את הנשיא דונלד טראמפ.
+  - ציטוט: „At the conclusion of the song, members of the band rushed to embrace the President.“
+  - [RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump](https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src2** Times of Israel, 17.5.2019 · press · https://www.timesofisrael.com/the-real-winners-of-the-second-eurovision-semifinal-shalva-band-wows-the-world/
+- **src3** Jerusalem Post, 16.5.2019 · press · https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994
+- **src4** Jerusalem Post, פברואר 2019 · press · https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198
+- **src5** Jerusalem Post, פברואר 2019 · press · https://www.jpost.com/Israel-News/Shalva-Band-to-get-its-Eurovision-moment-after-all-579858
+- **src6** Eurovisionworld, פברואר 2019 · press · https://eurovisionworld.com/esc/israel-shalva-left-the-next-star-but-will-perform-in-eurovision-2019-semi-final-2
+- **src7** The Forward, פברואר 2019 · press · https://forward.com/schmooze/418847/shalva-band-disabilities-eurovision-shabbat/
+- **src8** Kveller, 2019 · press · https://www.kveller.com/?p=71918
+- **src9** ישראל היום, מאי 2019 · press · https://www.israelhayom.co.il/article/657841
+- **src10** Jerusalem Post, מאי 2019 · press · https://www.jpost.com/israel-news/shalva-band-at-eurovision-our-dreams-have-come-true-589798
+- **src11** כיפה, מאי 2019 · press · https://www.kipa.co.il/חדשות/940918-%D7%A6%D7%A4%D7%95-%D7%94%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%A9%D7%9C-%D7%9C%D7%94%D7%A7%D7%AA-%D7%A9%D7%9C%D7%95%D7%95%D7%94-%D7%91%D7%90%D7%A8%D7%95%D7%95%D7%99%D7%96%D7%99%D7%95%D7%9F-%D7%94%D7%93%D7%94%D7%99%D7%9D-%D7%90%D7%AA-%D7%90%D7%99%D7%A8%D7%95%D7%A4%D7%94/
+- **src12** Jerusalem Post, 2020 · press · https://www.jpost.com/middle-east/shalva-band-performs-with-uae-musicians-in-unity-concert-662035
+- **src13** Times of Israel Blogs, Shlomo Brody, 2019 · press · https://blogs.timesofisrael.com/when-shalva-chose-shabbat-over-eurovision/
+- **src14** Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives · organisation · https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives
+- **src15** Kveller: You Need to Know This Israeli Band of Young Musicians With Disabilities · press · https://www.kveller.com/you-need-to-know-this-israeli-band-of-young-musicians-with-disabilities/
+- **src16** JTA: The Shalva Band comes to America · press · https://www.jta.org/2019/12/02/ny/the-shalva-band-comes-to-america
+- **src17** RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump · press · https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video
+
+## תמונות (24)
+
+- **m1** חברי להקת שלווה על הבמה בכנס המועצה הישראלית-אמריקאית בפלורידה בדצמבר 2019, כשהנשיא טראמפ מוחא להם כפיים לצדם.
+  - מקור: https://commons.wikimedia.org/wiki/File:President_Trump_at_the_Israeli_American_Council_National_Summit_%2849193831342%29.jpg · Wikimedia Commons · קרדיט: The White House from Washington, DC · רישיון: Public domain
+- **m2** שתי זמרות לבושות לבן על במה מוארת, עם עשן ופרחים ססגוניים ברקע ומתופף מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9C%D7%94%D7%A7%D7%AA_%D7%A9%D7%9C%D7%95%D7%94.webp · Wikimedia Commons · קרדיט: COTV46 · רישיון: CC BY-SA 4.0
+- **m3** הנשיא יצחק הרצוג מחבק שתי זמרות מלהקת שלווה בסוכת הארגון בירושלים, בספטמבר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Jerusalem%2C_September_2021_%28KBG_GPO203%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m4** חזית ביתן 2 באקספו תל אביב, אחד ממתחמי האירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Expo_Tel_Aviv_-_Pavilion_2_-_20190227_13.jpg · Wikimedia Commons · קרדיט: TaBaZzz · רישיון: CC BY-SA 4.0
+- **m12** מיכל הרצוג ומריה דה לורדס אלסיואר דה לאסו באולם הכניסה של מרכז שלוה בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Herzog_and_Alc%C3%ADvar_visit_Shalva_2.jpg · Wikimedia Commons · קרדיט: Image courtesy of the Spokesperson unit of the President of Israel To view all images uploaded courtesy of the Israeli P · רישיון: CC BY-SA 4.0
+- **m14** נשיא המדינה יצחק הרצוג ורעייתו מיכל בסוכת שלוה בירושלים, ספטמבר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Jerusalem%2C_September_2021_%28KBG_GPO200%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m15** מיכל הרצוג מחבקת צעירה בסוכת שלוה בירושלים, לצד הנשיא יצחק הרצוג, ספטמבר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Jerusalem%2C_September_2021_%28KBG_GPO202%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m16** שחרור בלונים סגולים בסוכת שלוה בירושלים, בביקור הנשיא הרצוג, ספטמבר 2021.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Jerusalem%2C_September_2021_%28KBG_GPO205%29.jpg · Wikimedia Commons · קרדיט: Kobi Gideon · רישיון: CC BY-SA 3.0
+- **m17** קלמן סמואלס עם בנו יוסי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kalman_and_yossi-2.jpg · Wikimedia Commons · קרדיט: שלוה123 · רישיון: CC BY-SA 4.0
+- **m19** בית נחשון, מרכז הילדים של שלוה, ברחוב אבן דנן 6 בהר נוף, ירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:SHALVA_Center_in_Jerusalem.JPG · Wikimedia Commons · קרדיט: Klaryo · רישיון: CC BY-SA 4.0
+- **m22** המרכז הלאומי של שלוה בירושלים, שנפתח בספטמבר 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%A8%D7%9B%D7%96_%D7%94%D7%9C%D7%90%D7%95%D7%9E%D7%99_%D7%A9%D7%9C%D7%95%D7%94.jpg · Wikimedia Commons · קרדיט: Talb1983 · רישיון: CC BY-SA 4.0
+- **m24** קלמן סמואלס, מייסד ונשיא שלוה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Kalman_Samuels_-_SHALVA_Founder_and_Chairman.jpg · Wikimedia Commons · קרדיט: Klaryo · רישיון: CC BY-SA 4.0
+- **m25** מסגרת צילום של אירוויזיון 2019 עם הכיתוב "Dare to Dream" בחוף אלמה בתל אביב, ויפו ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eurovision_Song_Contest_sign%2C_Alma_Beach%2C_2019_%2801%29.jpg · Wikimedia Commons · קרדיט: Bahnfrend · רישיון: CC BY-SA 4.0
+- **m26** נטע ברזילי על הבמה בטקס הפתיחה של אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Netta_Barzilai_at_the_Eurovision_2019.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger · רישיון: CC BY-SA 4.0
+- **m28** נציגת אלבניה בחזרה הגנרלית של גמר אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:Albania_-_Jonida_Maliqi_at_Grand_Final_dress_rehearsals_-_EuroVisionary.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, Eurovision Norway, EuroVisionary · רישיון: CC BY-SA 4.0
+- **m31** נציגת ארמניה על במת האירוויזיון 2019, בחזרה לקראת חצי הגמר השני.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019-Armenia.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger · רישיון: CC BY-SA 4.0
+- **m32** נציגת אוסטרליה על במת האירוויזיון 2019, בחזרה לקראת חצי הגמר הראשון.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC-Australia-2019-KateMiller-Heidke-001.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, Eurovision Norway, EuroVisionary · רישיון: CC BY-SA 4.0
+- **m34** נציגת אוסטריה יושבת על הבמה בחזרה לקראת חצי הגמר השני של אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019-Austria.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger · רישיון: CC BY-SA 4.0
+- **m35** נציג קרואטיה עם כנפיים מוזהבות בחזרה לקראת חצי הגמר השני של אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019-Croatia.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger · רישיון: CC BY-SA 4.0
+- **m36** נציגת סרביה בחזרה הגנרלית של גמר אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC_2019_-_Nevena_Bo%C5%BEovi%C4%87_-_Serbia_01.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, EuroVisionary · רישיון: CC BY-SA 4.0
+- **m38** נציגי פורטוגל על במת האירוויזיון 2019, בחזרה לקראת חצי הגמר הראשון.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019-Portugal.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger · רישיון: CC BY-SA 4.0
+- **m41** צ'ינגיז, נציג אזרבייג'ן, בחזרה לקראת גמר אירוויזיון 2019 בתל אביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019_-_Azerbaijan_01.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, Eurovision Norway, EuroVisionary · רישיון: CC BY-SA 4.0
+- **m43** צ'ינגיז, נציג אזרבייג'ן, מול משולש מואר בחזרה לקראת גמר אירוויזיון 2019.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019_-_Azerbaijan_04.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, Eurovision Norway, EuroVisionary · רישיון: CC BY-SA 4.0
+- **m44** ZENA, נציגת בלארוס, עם שני רקדנים בחזרה לקראת גמר אירוויזיון 2019 בתל אביב.
+  - מקור: https://commons.wikimedia.org/wiki/File:ESC2019_-_Belarus_01.jpg · Wikimedia Commons · קרדיט: Martin Fjellanger, Eurovision Norway, EuroVisionary · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m5** הקלטת ההופעה של להקת שלווה בשיר "A Million Dreams" כמופע ביניים בחצי הגמר השני של אירוויזיון 2019, בערוץ הרשמי של התחרות. · https://www.youtube.com/watch?v=EhRewe-uEIw · Eurovision Song Contest
+- **m6** שידור כאן 11 של הופעת להקת שלווה בחצי הגמר השני של אירוויזיון 2019 בתל אביב. · https://www.youtube.com/watch?v=N6kaBOS3xuo · כאן 11 - תאגיד השידור הישראלי
+- **m7** כתבת ynet על החזרות לחצי הגמר: להקת שלווה עולה לבמה בביצוע מרגש ל-"A Million Dreams". · https://www.youtube.com/watch?v=FpxCcg7R93M · ynet
+- **m8** סרט של הארגון על עצמו: להקת שלווה מבצעת את "A Million Dreams" כמופע ביניים בחצי הגמר השני של אירוויזיון 2019. · https://www.youtube.com/watch?v=4HWaldJt5Bc · Shalva National Center שלוה הערוץ הרשמי
+- **m9** סרטון על דרכה של להקת שלווה בתוכנית "הכוכב הבא לאירוויזיון", שמונה נגנים ומוזיקאים, בהם חברים עם מוגבלויות. · https://www.youtube.com/watch?v=WZhmq4jSNkc · Omer Bashari
+
+## מחלוקות (3)
+
+- כמה חברים יש בלהקה?
+  - ג'רוזלם פוסט: שמונה חברים ‹c13, c42›
+  - קוולר: 15 חברים עם מוגבלויות שונות ‹c58›
+- כמה פעמים ישראל השתתפה באירוויזיון?
+  - פורוורד: 42 פעמים מאז 1973 ‹c53›
+  - Eurovisionworld: 41 פעמים מאז 1973 ‹c54›
+- מה בדיוק היה מחייב לחלל שבת?
+  - ג'רוזלם פוסט, מאי 2019: החזרות בשבת ‹c29›
+  - ג'רוזלם פוסט, פברואר 2019: חזרה חיה ומצולמת לגמר שתתקיים בשבת ‹c34›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: ההופעה הייתה כאורחת בהפסקה ולא כמתמודדת: הלהקה פרשה מהמסלול התחרותי בשל חזרות בשבת, ולא נבחרה לייצג את ישראל
+- מחלוקת שנרשמה במחקר: חלק מהסיקור מתאר אותה כאילו 'עלתה לאירוויזיון' ללא הבחנה זו

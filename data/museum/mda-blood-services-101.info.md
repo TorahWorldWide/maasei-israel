@@ -1,0 +1,399 @@
+# דף מידע: מגן דוד אדום: מצריף בתל אביב ב-1930 למוקד 101 ולשירות הדם של כל ישראל
+
+`mda-blood-services-101` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c1** מגן דוד אדום הוא שירות האמבולנסים הרשמי של ישראל, שירות הדם וסוכנות ההצלה באסונות.
+  - ציטוט: „is Israel's official ambulance serivce, blood services and disaster rescue agency“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 5 · confirmed
+- **c11** בארץ ישראל תחת המנדט לא היו שירותי עזרה ראשונה או אמבולנסים, והדבר הפך לבעייתי במיוחד אחרי מהומות 1929.
+  - ציטוט: „had neither first aid nor ambulance services, which became particularly problematic after the murderous Arab riots of 1929“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 9 · confirmed
+- **c3** מד"א הוקם ב-7 ביוני 1930 בתל אביב בידי שבעה רופאים ישראלים, כשירות רפואי חירום בחדר אחד בצריף רעוע.
+  - ציטוט: „Magen David Adom (MDA) was founded on June 7, 1930, in Tel Aviv by seven Israeli doctors who set up a one-room emergency medical service in a dilapidated hut.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 5 · confirmed
+- **c53** מד"א מפעיל אמבולנסים, יחידות טיפול נמרץ, מסוקי אוויר, את מוקד החירום 101, שירותי הדם הלאומיים ואת הבנק הלאומי לחלב אם.
+  - ציטוט: „operating ambulances, intensive care units, medevac helicopters, the 101 emergency dispatch center, the National Blood Services and the National Human Milk Bank“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 43 · confirmed
+- **c49** מד"א מכשיר אלפי חובשים מדי שנה, מספק את כל הדם בישראל ופועל ביבשה, באוויר ובים.
+  - ציטוט: „It trains thousands of medics each year, supplies all of Israel’s blood, and responds by land, air, and sea.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 45 · confirmed
+- **c13** ביתו הראשון של מד"א היה צריף רעוע בפינת רחוב רוטשילד ונחלת בנימין.
+  - ציטוט: „MDA's first home was a dilapidated hut on the corner of Rothschild and Nahalat Benyamin streets“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 10 · confirmed
+- **c12** תחת המנדט הבריטי לא היו ליהודים שירותי רפואה בהיקף כלל-ארצי.
+  - ציטוט: „Under the British Mandate of 1920, Jews had no territorial-wide medical services.“
+  - [Times of Israel Blogs, Michali Cohen, Cycling through Israel's emergency response history](https://blogs.timesofisrael.com/cycling-through-israels-emergency-response-history/) · שורה 8 · confirmed
+- **c10** ביישובים יהודיים תחת המנדט הבריטי חסרו שירותי עזרה ראשונה בסיסיים ביותר בזמן שערבים תקפו במהומות קטלניות ב-1929.
+  - ציטוט: „Jewish towns in the British Mandate lacked even the most elementary first-aid services as Arabs attacked in deadly riots.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 2 · confirmed
+- **c8** לפי אתר Israel Education, הרעיון לשירות רפואי דחוף לקהילה היהודית החל ב-1915, כשד"ר משה ארלנגר הקים אגודה לסיוע רפואי ליהודים שנפצעו ונפלו בשבי במלחמת העולם הראשונה.
+  - ציטוט: „Dr. Moses Erlanger, a Jewish ophthalmologist from Luzerne, Switzerland, created an association to provide medical services for Jews who were captured and wounded during the First World War.“
+  - [Israel Education, June 7, 1930](https://israeled.org/magen-david-adom/) · שורה 2 · confirmed
+- **c9** לפי המאמר, האגודה האמריקנית-ישראלית לנומיסמטיקה רואה ככל הנראה ב-1919 את שנת הקמת מד"א.
+  - ציטוט: „the American-Israel Numismatic Association apparently considers 1919 as the year of MDA’s founding“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 50 · confirmed
+- **c21** לפי ספריית המקורות היהודית, זרעי מד"א בארץ ישראל נזרעו בפגישה בפילדלפיה באוקטובר 1918 בהשתתפות בן-גוריון, גולדה מאיר והנרייטה סולד.
+  - ציטוט: „The first seeds of Magen David Adom in Israel were planted at a meeting held in Philadelphia in October 1918, attended by David Ben-Gurion, Golda Meir and Henrietta Szold.“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 9 · confirmed
+- **c6** אנשי רפואה נפגשו בתל אביב ב-7 ביוני 1930 בהנהגת ד"ר משולם לבונטין כדי לדון בצורך בשירות תגובה רפואית מהירה.
+  - ציטוט: „medical professionals in Tel Aviv met under the leadership of Dr. Meshulam Levontin to discuss the need for a rapid medical response service“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 47 · confirmed
+- **c5** לפי המאמר, הולדתו בפועל של מד"א מיוחסת לרוב לאחות קרן טננבאום.
+  - ציטוט: „The actual birth of MDA is most frequently credited to nurse Karen Tenenbaum“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 9 · confirmed
+- **c14** לפי ynet, זמן קצר אחרי היווסדו פתח מד"א את קורס העזרה הראשונה הראשון שלו, ובינואר 1931 נכנס לשירות האמבולנס הראשון.
+  - ציטוט: „Soon afterward, MDA opened its first first-aid course, and in January 1931 its first ambulance entered service.“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 47 · confirmed
+- **c15** לפי המאמר, ב-24 ביוני 1931 נסע אמבולנס מד"א הראשון מביתו של לבונטין לביתו של מאיר דיזנגוף, ראש עיריית תל אביב.
+  - ציטוט: „on June 24, 1931 the first MDA ambulance traveled from Levontin’s home to the home of Meir Dizengoff, then mayor of Tel Aviv“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 14 · confirmed
+- **c16** קבוצת מד"א שנייה הוקמה בחיפה ב-1931 ושלישית בירושלים ב-1934.
+  - ציטוט: „A second MDA group formed in Haifa in 1931 and a third in Jerusalem in 1934.“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 11 · confirmed
+- **c17** לפי המאמר ב-Jewish Press, סניפי מד"א נוספים נפתחו בחיפה ב-1933 ובירושלים ב-1934.
+  - ציטוט: „Additional MDA branches were opened in Haifa (1933) and Jerusalem (1934)“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 15 · confirmed
+- **c19** ב-1935 התאחדו קבוצות מד"א ברחבי הארץ לארגון רפואי חירום ארצי שהשרת את הציבור ואת ההגנה, עם כמה עשרות מתנדבים ומשאית קטנה שהוסבה לאמבולנס.
+  - ציטוט: „MDA groups around the country united to form a national emergency medical organization, serving both the public and the Haganah.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 14 · confirmed
+- **c20** מד"א גדל בעקבות גל המהומות השני של 1936–1939, טיפל בפצועים והדריך את ההגנה ואת המשטרה העזר בעזרה ראשונה.
+  - ציטוט: „MDA grew in the wake of a second wave of anti-Jewish riots as the organization cared for the wounded and gave first-aid training to the Haganah and auxiliary police.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 17 · confirmed
+- **c81** לפי המאמר, אבן הפינה למטה החדש של מד"א בתל אביב הונחה בינואר 1936.
+  - ציטוט: „MDA’s cornerstone for its new Tel Aviv headquarters was laid in January 1936.“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 15 · confirmed
+- **c82** לפי Israel Education, אבן הפינה למטה החדש של מד"א בתל אביב הונחה בדצמבר 1934.
+  - ציטוט: „In December 1934, Magen David Adom laid the cornerstone for new headquarters in Tel Aviv.“
+  - [Israel Education, June 7, 1930](https://israeled.org/magen-david-adom/) · שורה 4 · confirmed
+- **c24** ב-12 ביולי 1950 העבירה הכנסת את חוק מגן דוד אדום, שהגדיר את הארגון כאגודת הצלב האדום הלאומית של ישראל.
+  - ציטוט: „On July 12, 1950, the Knesset passed the Magen David Adom Law which designated the organization as Israel’s national Red Cross society“
+  - [Israel Education, June 7, 1930](https://israeled.org/magen-david-adom/) · שורה 4 · confirmed
+- **c23** ביולי 1950 אישרה הכנסת את חוק מגן דוד אדום, הקובע שמד"א ישמש אגודת הצלב האדום הלאומית של ישראל בהתאם לאמנות ז'נבה.
+  - ציטוט: „In July 1950, the Knesset (Israel's Parliament) ratified the Magen David Adom Law, which states that Magen David Adom will function as Israel's National Red Cross Society“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 14 · confirmed
+- **c25** המנדט שבחוק לא כלל מימון ממשלתי, ולכן תורמים אמריקנים הגבירו את מאמציהם לספק למד"א ציוד.
+  - ציטוט: „The mandate did not provide government funding, so American donors stepped up their efforts to supply MDA with the necessary equipment.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 27 · confirmed
+- **c27** לפי כל זכות, מגן דוד אדום הוא ארגון ההצלה הלאומי המוכר בחוק בישראל מראשית הקמת המדינה.
+  - ציטוט: „מגן דוד אדום בישראל הוא ארגון ההצלה הלאומי המוכר על ידי החוק בישראל, מראשית הקמת המדינה.“
+  - [כל זכות, מגן דוד אדום (מד"א)](https://www.kolzchut.org.il/he/%D7%9E%D7%92%D7%9F_%D7%93%D7%95%D7%93_%D7%90%D7%93%D7%95%D7%9D_(%D7%9E%D7%93%22%D7%90)) · שורה 1 · confirmed
+- **c26** לפי ynet, מד"א מחויב לטפל בכל נזקק ללא הבדל דת, גזע, לאום או מין.
+  - ציטוט: „maintaining its commitment to treating anyone in need, regardless of religion, race, nationality or gender“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 49 · confirmed
+- **c28** בשגרה מפעיל מד"א אמבולנסים וניידות טיפול נמרץ למתן סעד חיים מתקדם במצבי חירום רפואיים, כולל החייאה.
+  - ציטוט: „הפעלת אמבולנסים וניידות לטיפול נמרץ, להגשת סעד חיים מתקדם במצבי חירום רפואיים, כולל טיפולי החייאה“
+  - [כל זכות, מגן דוד אדום (מד"א)](https://www.kolzchut.org.il/he/%D7%9E%D7%92%D7%9F_%D7%93%D7%95%D7%93_%D7%90%D7%93%D7%95%D7%9D_(%D7%9E%D7%93%22%D7%90)) · שורה 21 · confirmed
+- **c30** מאחורי כל שיחה למוקד 101 עומד מוקדן בעל הכשרה רפואית, חובש או פרמדיק, שאוסף מידע קריטי תוך כדי סיוע למתקשר.
+  - ציטוט: „is a call taker with medical training — a medic or paramedic capable of gathering critical information“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 49 · confirmed
+- **c31** המוקדן מבקש מהמתקשר שם ומספר טלפון, כך שאם השיחה מתנתקת מד"א יכול לחזור אליו.
+  - ציטוט: „That means that if the call is disconnected, MDA can call back.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 55 · confirmed
+- **c32** אם המתקשר לא יודע למסור מיקום ברור, אפשר לשלוח לו SMS או הודעת וואטסאפ עם קישור לשיתוף המיקום.
+  - ציטוט: „If a caller cannot provide a clear location, an SMS or WhatsApp message can be sent containing a link that allows them to share their location.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 68 · confirmed
+- **c35** מוקד מד"א יכול לקבל מהמתקשרים מידע כולל תמונות ווידאו מזירת התאונה.
+  - ציטוט: „MDA's dispatch center can receive information from callers including pictures and video from the scene.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 75 · confirmed
+- **c33** לפי מד"א, מתקשרים בשפה אחרת, כולל אנגלית, רוסית וערבית, יכולים לעבור לאנשי צוות מוכשרים רפואית דוברי אותה שפה.
+  - ציטוט: „callers who speak another language — including English, Russian or Arabic — can be transferred to medically trained personnel who speak that language.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 82 · confirmed
+- **c39** בשנות ה-90 תכנן מד"א אחת ממערכות השיגור המקיפות הראשונות בעולם; אלוף (מיל') יוחנן גור פיקח על פיתוח פלטפורמה פנימית בשם "יורם".
+  - ציטוט: „Maj. Gen. (res.) Yochanan Gur, who had managed logistics for the IDF, supervised the development of an in-house platform called Yoram“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 19 · confirmed
+- **c40** מערכת השיגור מזהה את המגיב הקרוב ביותר, פרמדיק באמבולנס, חובש על אופנוע או מתנדב קרוב, ושולחת אותו אוטומטית.
+  - ציטוט: „a dispatch model that identifies the closest responder, whether a paramedic in an ambulance, a medic on a motorcycle, or a trained volunteer nearby, and dispatches them automatically.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 20 · confirmed
+- **c41** סביב תחילת המילניום השיק מד"א רשת מתנדבים ארצית של מגיבים ראשונים הפועלת 24/7.
+  - ציטוט: „launched one of the most influential systems in Israeli civic life: the 24/7 volunteer first-responder network“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 24 · confirmed
+- **c38** לדברי פרופ' אלי יפה, סגן מנהל קהילה במד"א, מרגע מענה לשיחה ועד שאמבולנס יוצא לדרך חולפות פחות מ-10 שניות.
+  - ציטוט: „From the moment a call is answered to the moment an ambulance is on the road, it’s less than 10 seconds.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 22 · confirmed
+- **c42** לפי הכתבה, המערכת קיצרה דקות קריטיות מזמני התגובה והצילה אלפי חיים.
+  - ציטוט: „The system shaved critical minutes off response times, saving thousands of lives.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 26 · confirmed
+- **c29** מד"א מארגן התרמות דם, בודק ומסווג את המנות, מכין מרכיבי דם ופלסמה, מחזיק עתודות לחירום ומספק דם לבתי חולים.
+  - ציטוט: „ארגון התרמות דם, בדיקת המנות וסיווגן, הכנת מרכיבי דם ופלסמה, החזקת עתודות דם ומרכיביו לעת חירום ואספקתם לבתי חולים“
+  - [כל זכות, מגן דוד אדום (מד"א)](https://www.kolzchut.org.il/he/%D7%9E%D7%92%D7%9F_%D7%93%D7%95%D7%93_%D7%90%D7%93%D7%95%D7%9D_(%D7%9E%D7%93%22%D7%90)) · שורה 25 · confirmed
+- **c59** קרן מרקוס מאטלנטה תרמה 25 מיליון דולר להקמת מרכז שירותי דם חדש ברמלה במרץ 2015.
+  - ציטוט: „The Atlanta based Marcus Foundation donated $25 million to the MDA for the construction of a new blood services center located in Ramle, Israel in March 2015.“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 16 · confirmed
+- **c58** ב-2 במאי 2022 נחנך בראשון הלאומי מרכז דם תת-קרקעי ומוגן ראשון בעולם, מרכז מרקוס ברמלה, שהוקם כמעט כולו בתמיכה אמריקנית.
+  - ציטוט: „On May 2, 2022, the world’s first subterranean, shielded national blood center was dedicated. The Marcus National Blood Services Center in Ramla was made possible almost entirely by American support.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 59 · confirmed
+- **c55** במלחמת לבנון השנייה ב-2006 טיפל מד"א ביותר מ-2,600 נפגעים, סיפק יותר מ-20,000 מנות דם והביא סיוע הומניטרי ליותר מ-30,000 איש במקלטים.
+  - ציטוט: „MDA treated more than 2,600 victims, supplied more than 20,000 blood units, and brought humanitarian aid to more than 30,000 people in bomb shelters.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 49 · confirmed
+- **c56** במלחמת עזה ב-2009 מד"א הגיע ל-1,180 אירועי ירי רקטות וטיפל ב-770 נפגעים; הודות לצוותיו נהרגו רק ארבעה אזרחים.
+  - ציטוט: „racing to the scene of 1,180 rocket attacks and treating 770 casualties. Thanks to MDA EMTs and paramedics, only four civilians lost their lives.“
+  - [American Friends of Magen David Adom, History](https://www.afmda.org/about-afmda/history/) · שורה 51 · confirmed
+- **c37** בזמן מלחמה מד"א משתמש במערכות מבוססות חיישנים שיכולות לספק מידע על אתרי נפילת טילים.
+  - ציטוט: „During wartime, MDA uses sensor-based systems that can provide information about missile impact sites.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 97 · confirmed
+- **c43** הקריאות הראשונות ב-7 באוקטובר 2023 הגיעו עם שחר, ותוך דקות מוקד 101 הוצף.
+  - ציטוט: „The first emergency calls came at dawn on Oct. 7, 2023. Within minutes, the 101 dispatch center was overwhelmed.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 35 · confirmed
+- **c36** לפי הסרטון, ב-7 באוקטובר התהליך נשאר זהה אך היכולת המבצעית בשטח ובמוקדים הוכפלה תוך דקות.
+  - ציטוט: „The underlying emergency process remained the same that morning, according to the video, but the operational capacity in the field and dispatch centers doubled within minutes.“
+  - [Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system](https://www.ynetnews.com/jewish-world/article/b1uujradmg) · שורה 91 · confirmed
+- **c44** לדברי מנכ"ל מד"א אלי בין, צוותי מד"א טיפלו ביום אחד בכמעט 1,000 פצועים.
+  - ציטוט: „Our teams treated nearly 1,000 wounded people in a single day“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 39 · confirmed
+- **c47** לדברי בין, שירותי הדם של מד"א אספו באותו יום כ-5,000 מנות דם.
+  - ציטוט: „Our blood services collected about 5,000 units of blood that day alone“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 41 · confirmed
+- **c45** לדברי בין, שבעה אנשי מד"א נרצחו, שניים נפצעו אנושות ורבים נוספים נפגעו בניסיון להגיע לפצועים.
+  - ציטוט: „Seven MDA personnel were murdered,” Bin adds. “Two were critically wounded, and many more were harmed while trying to reach the wounded.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 40 · confirmed
+- **c46** ב-7 באוקטובר 14 אמבולנסים ניזוקו, שלושה מהם נהרסו כליל.
+  - ציטוט: „In addition to the devastating human losses, 14 ambulances sustained damage, with three entirely destroyed.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 40 · confirmed
+- **c48** לפי ג'רוזלם פוסט, מד"א מפעיל כיום כמעט 2,000 רכבי הצלה, 650 אופנועי חירום, 250 רכבי תגובה מהירה, חמש מסוקים, חמישה אמבולנסי טיפול דחוף ושתי סירות הצלה.
+  - ציטוט: „Today, MDA operates nearly 2,000 rescue vehicles, 650 emergency motorcycles, 250 rapid-response cars, five helicopters, five urgent-care ambulances, and two rescue boats.“
+  - [Jerusalem Post, article 879493](https://www.jpost.com/health-and-wellness/article-879493) · שורה 45 · confirmed
+- **c54** מד"א מכשיר מדי שנה עשרות אלפי מתנדבים, עובדי רפואה, בני נוער ואנשי הציבור בעזרה ראשונה והחייאה.
+  - ציטוט: „MDA also trains tens of thousands of volunteers, medical workers, youth and members of the public each year in first aid and CPR.“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 56 · confirmed
+- **c80** אירוע יום השנה ה-96 נערך במטה הארצי של מד"א ברמלה.
+  - ציטוט: „Held at the organization’s national headquarters in Ramla, the event on Sunday evening brought together patients reunited with the teams that saved their lives“
+  - [JNS, Magen David Adom marks 96 years of saving lives in Israel](https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel) · שורה 8 · confirmed
+- **c60** יוסף כהן בן ה-8 מעסאל זכה להכרה: מגיבי מד"א זיהו שכאב הראש החמור שלו הוא מצב מסכן חיים.
+  - ציטוט: „Among those recognized was 8-year-old Yosef Cohen of Asael, whose life was saved after MDA responders identified his severe headache as a life-threatening emergency“
+  - [JNS, Magen David Adom marks 96 years of saving lives in Israel](https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel) · שורה 12 · confirmed
+- **c61** דניאל סויסה מפתח תקווה שרד דום לב אחרי ששכן, בהדרכת מוקדני מד"א, התחיל החייאה.
+  - ציטוט: „Attendees also heard the story of Daniel Suissa of Petah Tikvah, who survived cardiac arrest after a neighbor, guided by MDA dispatchers, began CPR“
+  - [JNS, Magen David Adom marks 96 years of saving lives in Israel](https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel) · שורה 13 · confirmed
+- **c62** חייו של קובי הרשטל, מתנדב מד"א וחייל צה"ל שנפצע אנושות בעזה, ניצלו בין היתר בעזרת עירויי דם מלא דחופים.
+  - ציטוט: „his life was saved in part through emergency transfusions of whole blood“
+  - [JNS, Magen David Adom marks 96 years of saving lives in Israel](https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel) · שורה 14 · confirmed
+- **c63** ג'פרי גרין בן ה-62 מבאר שבע, שתרם לאחרונה את יחידת הדם ה-100 שלו, זכה להערכה מיוחדת.
+  - ציטוט: „A special recognition was presented to Jeffrey Green, 62, of Beersheva, who recently donated his 100th unit of blood.“
+  - [JNS, Magen David Adom marks 96 years of saving lives in Israel](https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel) · שורה 16 · confirmed
+- **c65** לדברי מנכ"ל מד"א אלי בין, הארגון הפך לאחד מארגוני שירותי הרפואה הדחופה המתקדמים בעולם.
+  - ציטוט: „Magen David Adom has become one of the most advanced emergency medical service organizations in the world,“
+  - [Ynetnews, Magen David Adom marks 96 years of lifesaving work](https://www.ynetnews.com/health_science/article/bygmgzbwmg) · שורה 58 · confirmed
+- **c71** לפי המאמר, הצלב האדום ממשיך לסרב להכיר במגן דוד כסמל לגיטימי, אף שהכיר רשמית בסהר האדום המוסלמי ב-1929.
+  - ציטוט: „the IRC continues to refuse to recognize the Magen David as a legitimate symbol even though it officially recognized the Muslim“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 6 · confirmed
+- **c4** לפי המאמר, היא כינסה קבוצה של שבעה רופאים יהודים ב-7 ביוני 1930.
+  - ציטוט: „she assembled a group of seven Jewish doctors“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 10 · confirmed
+- **c76** לפי ספריית המקורות היהודית, שירותי האמבולנסים וניידות הטיפול הנמרץ כוללים מעל 500 כלי רכב.
+  - ציטוט: „Ambulance and mobile-intensive-care-unit services, with over 500 vehicles in the MDA Fleet.“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 18 · confirmed
+- **c78** לפי הבלוג, למד"א סירה לתמיכת חיים בכנרת ושני מסוקי מדווק.
+  - ציטוט: „an emergent life support boat in the Sea of Galilee, and two Medevac helicopters“
+  - [Times of Israel Blogs, Michali Cohen, Cycling through Israel's emergency response history](https://blogs.timesofisrael.com/cycling-through-israels-emergency-response-history/) · שורה 23 · confirmed
+- **c73** לפי ספריית המקורות היהודית, מד"א מופעל בידי כ-990 עובדים בשכר.
+  - ציטוט: „Magen David Adom is operated by some 990 paid employees“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 23 · confirmed
+- **c83** לפי ספריית המקורות היהודית, מד"א מופעל גם בידי כ-6,000 מתנדבים, שרובם כוח מילואים המופעל בחירום או בצורך מיוחד.
+  - ציטוט: „and by some 6,000 volunteers (youth and adult). Most of the latter comprise a reserve force to be activated in times of emergency or special need.“
+  - [Jewish Virtual Library, Magen David Adom](https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html) · שורה 24 · confirmed
+- **c74** לפי האנציקלופדיה יודאיקה, מד"א העסיק 1,500 עובדים ב-2006, וכוח המתנדבים מנה יותר מ-5,000 ב-1991 ו-10,000 ב-2006.
+  - ציטוט: „mda employed 1,500 workers in 2006, while its volunteer force numbered more than 5,000 in 1991 and 10,000 in 2006.“
+  - [Encyclopedia.com, Magen David Adom (Encyclopaedia Judaica)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/magen-david-adom) · שורה 7 · confirmed
+- **c22** לפי המאמר, נשיא דרום אפריקה פאול קרוגר, שמימן את המיזם בראשיתו, התיר לחיל האמבולנסים להשתמש במגן דוד כסמל במקום הצלב האדום הרגיל.
+  - ציטוט: „South African President Paul Kruger, who provided initial funding for the enterprise, granted permission to the corps to use the Magen David as its emblem instead of the standard red cross.“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 3 · confirmed
+- **c84** נכון ל-2021 מגיעות למוקד כ-2.7 מיליון שיחות חירום רפואיות בשנה.
+  - ציטוט: „In 2021, more than 2.7 million calls were fielded.“
+  - [American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded](https://www.guidestar.org/profile/13-1790719) · שורה 39 · confirmed
+- **c86** הכרה: פרס השירות ההומניטרי הבינלאומי של הצלב האדום האמריקני
+  - ציטוט: „received the American Red Cross’ International Humanitarian Service Award“
+  - [The Times of Israel Blogs: Magen David Adom: Israel's Lifesaving Shield](https://blogs.timesofisrael.com/magen-david-adom-israels-lifesaving-shield/) · שורה 9 · confirmed
+- **c87** המקורות מספרים בדרכים שונות מי הקים את הארגון.
+  - ציטוט: „while others attribute it to a nurse named Karen Tenenbaum“
+  - [Israel Education, June 7, 1930](https://israeled.org/magen-david-adom/) · שורה 4 · confirmed
+- **c88** המקורות מספרים בדרכים שונות מי הקים את הארגון.
+  - ציטוט: „Dr. Meshulam Levontin, commander of the medical unit of the Zion Mule Corps during World War I“
+  - [Israel Education, June 7, 1930](https://israeled.org/magen-david-adom/) · שורה 4 · confirmed
+- **c89** ב-22 ביוני 2006 הכיר הצלב האדום הבינלאומי במד"א, והוא התקבל כחבר מלא בפדרציה הבינלאומית.
+  - ציטוט: „On June 22, the Society was recognized by the International Committee of the Red Cross“
+  - [U.S. Government Publishing Office: Congressional Record, Vol. 152 (2006), Part 11 (statement by Rep. Ros-Lehtinen)](https://www.govinfo.gov/content/pkg/CRECB-2006-pt11/html/CRECB-2006-pt11-Pg14839-2.htm) · שורה 1 · confirmed
+- **c91** משולם לבונטין, שהקים את הארגון כאגודת מתנדבים עם סניף אחד בתל אביב
+  - ציטוט: „The leader of the founding group was Levontin (1886-1957), who had studied medicine at Moscow University,“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 11 · confirmed
+- **c92** משולם לבונטין, שהקים את הארגון כאגודת מתנדבים עם סניף אחד בתל אביב
+  - ציטוט: „They decided to establish a quick response volunteer emergency medical association“
+  - [Jewish Press, The Origins of Magen David Adom](https://jewishpress.com/the-origins-of-magen-david-adom/) · שורה 10 · confirmed
+- **c-aud-20261127-1** לפי ארגון התורמים האמריקני של מד"א, מד"א אוסף, מעבד ומאחסן 97% מאספקת הדם הלאומית של ישראל ואת כל הדם שצה"ל צריך.
+  - ציטוט: „Magen David Adom collects, processes, and stores 97% of Israel's national blood supply and the entirety required by the Israel Defense Forces“
+  - [American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded](https://www.guidestar.org/profile/13-1790719) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** היום מפעיל מד"א את מוקד החירום 101 ואת שירותי הדם הלאומיים, ולפי ארגון התורמים האמריקני שלו הוא אוסף ומעבד 97% מאספקת הדם של ישראל.
+  - ציטוט: „Magen David Adom collects, processes, and stores 97% of Israel's national blood supply“
+  - [American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded](https://www.guidestar.org/profile/13-1790719) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** כ-97% מאספקת הדם בישראל
+  - ציטוט: „Magen David Adom collects, processes, and stores 97% of Israel's national blood supply“
+  - [American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded](https://www.guidestar.org/profile/13-1790719) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ב-2016 תרמה קרן מרקוס מאטלנטה 25 מיליון דולר להקמת מרכז שירותי דם חדש ברמלה.
+  - ציטוט: „The Atlanta-based Marcus Foundation donated the funds to build a new blood services center“
+  - [JTA, Magen David Adom gets $25M, its largest gift ever, for Israel blood center, March 2, 2016](https://www.jta.org/2016/03/02/israel/magen-david-adom-gets-25m-its-largest-gift-ever-for-israel-blood-center) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-2021 נענו במוקד יותר מ-2.7 מיליון שיחות.
+  - ציטוט: „In 2021, more than 2.7 million calls were fielded.“
+  - [American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded](https://www.guidestar.org/profile/13-1790719) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Jewish Virtual Library, Magen David Adom · reference · https://www.jewishvirtuallibrary.org/jsource/Health/mda1.html
+- **src2** Jewish Press, The Origins of Magen David Adom · press · https://jewishpress.com/the-origins-of-magen-david-adom/
+- **src3** American Friends of Magen David Adom, History · organisation · https://www.afmda.org/about-afmda/history/
+- **src4** Ynetnews, Magen David Adom marks 96 years of lifesaving work · press · https://www.ynetnews.com/health_science/article/bygmgzbwmg
+- **src5** Jerusalem Post, article 879493 · press · https://www.jpost.com/health-and-wellness/article-879493
+- **src7** Times of Israel Blogs, Michali Cohen, Cycling through Israel's emergency response history · press · https://blogs.timesofisrael.com/cycling-through-israels-emergency-response-history/
+- **src8** Israel Education, June 7, 1930 · press · https://israeled.org/magen-david-adom/
+- **src9** כל זכות, מגן דוד אדום (מד"א) · official · https://www.kolzchut.org.il/he/%D7%9E%D7%92%D7%9F_%D7%93%D7%95%D7%93_%D7%90%D7%93%D7%95%D7%9D_(%D7%9E%D7%93%22%D7%90)
+- **src10** Ynetnews, What happens when you call 101? Inside Magen David Adom's emergency dispatch system · press · https://www.ynetnews.com/jewish-world/article/b1uujradmg
+- **src11** Encyclopedia.com, Magen David Adom (Encyclopaedia Judaica) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/magen-david-adom
+- **src12** JNS, Magen David Adom marks 96 years of saving lives in Israel · press · https://www.jns.org/news/israel-news/magen-david-adom-marks-96-years-of-saving-lives-in-israel
+- **src13** American Friends of Magen David Adom (GuideStar profile): In 2021, more than 2.7 million calls were fielded · organisation · https://www.guidestar.org/profile/13-1790719
+- **src14** The Times of Israel Blogs: Magen David Adom: Israel's Lifesaving Shield · press · https://blogs.timesofisrael.com/magen-david-adom-israels-lifesaving-shield/
+- **src15** U.S. Government Publishing Office: Congressional Record, Vol. 152 (2006), Part 11 (statement by Rep. Ros-Lehtinen) · official · https://www.govinfo.gov/content/pkg/CRECB-2006-pt11/html/CRECB-2006-pt11-Pg14839-2.htm
+- **src9001** JTA, Magen David Adom gets $25M, its largest gift ever, for Israel blood center, March 2, 2016 · press · https://www.jta.org/2016/03/02/israel/magen-david-adom-gets-25m-its-largest-gift-ever-for-israel-blood-center
+
+## תמונות (44)
+
+- **m1** אמבולנס של מגן דוד אדום וחובש מוציאים חולה שוכבת על אלונקה מתוך האמבולנס, בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_Magen_David_Adom_ambulance_in_action_%28FL45823470%29.jpg · Wikimedia Commons · קרדיט: Ilan Ossendryver · רישיון: CC BY 4.0
+- **m2** שני אמבולנסים של מגן דוד אדום חונים מתחת לסככה ליד שלט "מגן דוד אדום פתח תקווה".
+  - מקור: https://commons.wikimedia.org/wiki/File:A_Magen_David_Adom_ambulance_in_action_%28FL45823430%29.jpg · Wikimedia Commons · קרדיט: Ilan Ossendryver · רישיון: CC BY 4.0
+- **m3** אמבולנס של מגן דוד אדום חונה ברחוב, ולידו אדם עומד ליד אלונקה שעליה שוכבת חולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_Magen_David_Adom_ambulance_in_action_%28FL45823402%29.jpg · Wikimedia Commons · קרדיט: Ilan Ossendryver · רישיון: CC BY 4.0
+- **m4** בול ישראלי לציון 25 שנה למגן דוד אדום, ובו איור של אמבולנס עם מגן דוד אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_25th_anniversary.jpg · Wikimedia Commons · קרדיט: Designed by ג.המורי · רישיון: Public domain
+- **m5** אמבולנס צהוב של מגן דוד אדום ברחוב עירוני בפתח תקווה, בצילום משנת 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_03.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m6** אמבולנס טיפול נמרץ צהוב של מגן דוד אדום, ובצדו כתוב "Mobile Intensive Care Unit", חונה ליד צמחייה בפתח תקווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_07.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m9** אמבולנס צהוב של מגן דוד אדום מאחור, עם הכיתוב "Ambulance" והמספר 101, בצומת ברחוב בפתח תקווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_06.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m10** אמבולנס של מגן דוד אדום ליד שלט רחוב "Rothschild St.", בצילום מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_09.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m11** אמבולנס צהוב של מגן דוד אדום, עם הכיתוב "Ambulance", ברחוב ליד רמזור אדום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_02.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m12** אמבולנס של מגן דוד אדום, ובו המספר 101 והכיתוב "פראמדיק", ברחוב עם בנייני מגורים גבוהים ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_05.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m13** אמבולנס צהוב של מגן דוד אדום מאחור, עם הכיתוב "Ambulance" והמספר 101, בצד רחוב בפתח תקווה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Magen_David_Adom_ambulance_in_Petah_Tikva%2C_April_2024_04.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m19** ניידת תרומת דם צהובה של מגן דוד אדום בשוק מחנה יהודה בירושלים, לקראת יום כיפור
+  - מקור: https://commons.wikimedia.org/wiki/File:119291_jerusalem_-_blood_donation_in_mahane_yehuda_market_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: שלמה רודד · רישיון: CC BY 2.5
+- **m20** דגם מטוס מקרטון עם מגן דוד והכיתוב "עזרה" ברחוב בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:127309_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: פוטו לוי · רישיון: Public domain
+- **m21** מתנדבות ומתנדבים של מגן דוד אדום בירושלים יושבים בין עצים, ולידם אלונקות
+  - מקור: https://commons.wikimedia.org/wiki/File:127310_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: אברהם מלבסקי · רישיון: Public domain
+- **m22** תחנת מגן דוד אדום בערד, ובחזיתה חונים רכבים
+  - מקור: https://commons.wikimedia.org/wiki/File:127314_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: דפנאי איש שלום · רישיון: Public domain
+- **m23** ניידת של מגן דוד אדום, סניף הנגב בנירעם, ולידה גבר ואישה בלבן
+  - מקור: https://commons.wikimedia.org/wiki/File:127316_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: לזר דינר · רישיון: Public domain
+- **m24** מתנדבות מגן דוד אדום צועדות בתל אביב בעצרת גיוס, ובראשן שלט "התגייסו!"
+  - מקור: https://commons.wikimedia.org/wiki/File:127319_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: זולטן קלוגר - לעמ · רישיון: Public domain
+- **m25** אמבולנסים של מגן דוד אדום בבית לחם, לצד מסגד, בטקס חג המולד שאבטחו לראשונה
+  - מקור: https://commons.wikimedia.org/wiki/File:127451_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m26** עשרות אמבולנסים וכבאיות בנמל התעופה בן גוריון בעת נחיתת המטוס החטוף של סבנה
+  - מקור: https://commons.wikimedia.org/wiki/File:127452_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m27** חמישה אמבולנסים חדשים של מגן דוד אדום בשורה, תרומת ידידי מד"א בחו"ל
+  - מקור: https://commons.wikimedia.org/wiki/File:127453_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m28** ילדים ומבוגרים יושבים בחצר מול "בית מגן דוד אדום"; לפי הארכיון, בסניף חיפה
+  - מקור: https://commons.wikimedia.org/wiki/File:127456_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m29** אמבולנס של מגן דוד אדום בקיבוץ בנגב בימי מלחמת העצמאות
+  - מקור: https://commons.wikimedia.org/wiki/File:127459_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown · רישיון: Public domain
+- **m30** מתנדבי מגן דוד אדום מתאמנים בהרכבת מסכות גז בפרוץ מלחמת העולם השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:127474_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m31** שורת נשים במדים עם תיקי כתף עומדות בסדר; לפי הארכיון, פעילות מד"א בפרוץ מלחמת העולם השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:127475_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m32** אמבולנס מאולתר של מד"א בחיפה, עם מגן דוד על דלתו, לצד אוטובוס; לפי הארכיון, אסף פצועים מפצצה שהושלכה על אוטובוס יהודי ב-1938
+  - מקור: https://commons.wikimedia.org/wiki/File:127476_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m33** בניין עץ עם מגן דוד אדום על קירו, התחנה הראשונה של מגן דוד אדום בתל אביב
+  - מקור: https://commons.wikimedia.org/wiki/File:127483_red_star_of_david_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m34** האמבולנס הראשון של מגן דוד אדום: משאית לבנה עם תא סגור ומגן דוד על דלתה
+  - מקור: https://commons.wikimedia.org/wiki/File:127487_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m35** מתנדבות מד"א בראשון לציון במסדר חגיגי בגן המושבה, עם פתיחת הסניף המקומי
+  - מקור: https://commons.wikimedia.org/wiki/File:127503_red_star_of_david_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m37** שני מדי נשים של מגן דוד אדום על בובות תצוגה, אחד אפור ואחד לבן, עם מגן דוד רקום
+  - מקור: https://commons.wikimedia.org/wiki/File:128725_rishon_lezion_museum_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: ישראל פרקר · רישיון: CC BY 2.5
+- **m38** צוות מד"א מוביל פצוע על אלונקה ממסוק צבאי במנחת בית החולים רמב"ם, במלחמת לבנון השנייה
+  - מקור: https://commons.wikimedia.org/wiki/File:2nd_Lebanese_War%2CAdmission_of_casualties_%2CRambam_Hospital%27s_Helipad.jpg · Wikimedia Commons · קרדיט: פיוטר פליטר -צלם ביה"ח · רישיון: CC BY-SA 4.0
+- **m40** אמבולנס ג'יפ של מגן דוד אדום בירושלים, 1964; על דלתו שלט מתנה מידידים נוצרים מהולנד
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambulances%2C_Bestanddeelnr_255-2266.jpg · Wikimedia Commons · קרדיט: Willem van de Poll · רישיון: CC0
+- **m45** שני ילדים פצועים על אלונקות באמבולנס עם צוות רפואי בדרכם לבית החולים רמב"ם בחיפה, אחרי הפיגוע באוטובוס בית הספר באביבים
+  - מקור: https://commons.wikimedia.org/wiki/File:Avivim_school_bus_bombing_IV.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: Public domain
+- **m46** שוטרים מעבירים ילד פצוע על אלונקה לאמבולנס ממתין, אחרי הפיגוע באוטובוס בית הספר באביבים
+  - מקור: https://commons.wikimedia.org/wiki/File:Avivim_school_bus_bombing_VII.jpg · Wikimedia Commons · קרדיט: Moshe Milner · רישיון: Public domain
+- **m49** חובשת של מגן דוד אדום ותורמת דם בקניון ברמת גן, 2009
+  - מקור: https://commons.wikimedia.org/wiki/File:BloodDonorIsrael.jpg · Wikimedia Commons · קרדיט: איתן טלEtan Tal · רישיון: CC BY 3.0
+- **m50** ארון דפיברילטור צהוב של מגן דוד אדום בפארק ברמת גן, 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:Defibrillators_in_Ramat_Gan%2C_March_2024_01.jpg · Wikimedia Commons · קרדיט: Chenspec · רישיון: CC BY-SA 4.0
+- **m53** אישה בחלוק לבן מטפלת בשני תורמי דם השוכבים בכיסאות תרומה; בלוח השנה שבקיר 1972
+  - מקור: https://commons.wikimedia.org/wiki/File:Donating_blood_at_the_Magen_David_Adom_%28FL45975623%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m58** צוות מגן דוד אדום מוביל אלונקה לאמבולנס במעבר ארז, מאי 2011, ולידו אישה
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Humanitarian_Passage_through_the_Erez_Crossing.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m60** אנשי חירום עם אפודי מגן דוד אדום מטפלים בפצוע על אלונקה בשדה, אחרי ירי רקטות מעזה
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Israel_Under_Fire_from_Rocket_Attacks_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m61** תחנת מגן דוד אדום באשדוד: בניין אדום ושלט "מד"א" עם מגן דוד
+  - מקור: https://commons.wikimedia.org/wiki/File:Mada-ashdod.JPG · Wikimedia Commons · קרדיט: Yaakov2 · רישיון: Attribution
+- **m63** בניין מגן דוד אדום באשדוד, בצילום מספטמבר 2024
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%A0%D7%99%D7%99%D7%9F_%D7%9E%D7%92%D7%9F_%D7%93%D7%95%D7%93_%D7%90%D7%93%D7%95%D7%9D_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93%2C_%D7%A1%D7%A4%D7%98%D7%9E%D7%91%D7%A8_2024.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m64** מתנדבת של הצלב האדום אוספת תרומות מעובר אורח בעיר מקסיקו, 1974; סמל הצלב האדום על הכרטיסים
+  - מקור: https://commons.wikimedia.org/wiki/File:013843-019_COLECTA_DE_LA_CRUZ_ROJA_EN_LAS_OFICINAS_CENTRALES_DEL_D.D.F._marzo_13_1974_%2846072932312%29.jpg · Wikimedia Commons · קרדיט: Gobierno CDMX · רישיון: CC0
+- **m65** שולחן התרמה של הצלב האדום עם שלטי צלב אדום במקסיקו, 1974
+  - מקור: https://commons.wikimedia.org/wiki/File:013843-036_COLECTA_DE_LA_CRUZ_ROJA_EN_LAS_OFICINAS_CENTRALES_DEL_D.D.F._marzo_13_1974_%2845398969224%29.jpg · Wikimedia Commons · קרדיט: Gobierno CDMX · רישיון: CC0
+- **m66** מתנדבות של הצלב האדום עם פחיות תרומה ברחוב באסטלי שבניקרגואה, 1984
+  - מקור: https://commons.wikimedia.org/wiki/File:0HINDS5-R1-E044.jpg · Wikimedia Commons · קרדיט: Harold E. Hinds, Jr. · רישיון: CC BY-SA 3.0
+- **m67** מתנדב בווסט עם סמל הסהר האדום ליד ילדים קוראים בספר באיראן
+  - מקור: https://commons.wikimedia.org/wiki/File:10th_students_Crescent_camp_of_University_of_Nishapur_05.jpg · Wikimedia Commons · קרדיט: Sonia Sevilla · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m14** סרט של הארגון על עצמו, שמציג את שרשרת הצלת החיים בישראל, משיחת החירום למוקד 101 ועד הגעת כונני תגובה מידית. · https://www.youtube.com/watch?v=JW9uk01qhXw · Magen David Adom
+- **m15** סרט של ידידי מד"א באמריקה, עם קטעים נבחרים מחנוכת מרכז שירותי הדם הלאומי ע"ש מרקוס ברמלה ב-2 במאי 2022. · https://www.youtube.com/watch?v=xsLvsG6Rhcs · American Friends of Magen David Adom
+- **m16** סרט של הארגון על עצמו: כתב CNN וולף בליצר מבקר בבנק הדם הלאומי המוגן ע"ש מרקוס ברמלה. · https://www.youtube.com/watch?v=rtTPRld4aM4 · Magen David Adom
+- **m17** סרט של ידידי מד"א באמריקה, שמציג סיור ועבודה יומיומית במרכז שירותי הדם הלאומי ע"ש מרקוס. · https://www.youtube.com/watch?v=mzdMPG6txd4 · American Friends of Magen David Adom
+- **m18** סרט של הארגון על עצמו: התרמת דם משותפת של שירותי הדם של מד"א ובית החולים הווטרינרי, בראיון בתוכנית "שש עם עודד בן עמי" בקשת 12. · https://www.youtube.com/watch?v=QAMFnslPwyo · Magen David Adom
+
+## מחלוקות (8)
+
+- מתי התחיל הרעיון של מד"א?
+  - לפי Israel Education, ב-1915, כשד"ר משה ארלנגר הקים אגודה לסיוע רפואי ליהודים שנפצעו ונפלו בשבי במלחמת העולם הראשונה ‹c8›
+  - לפי Jewish Press, האגודה האמריקנית-ישראלית לנומיסמטיקה רואה ככל הנראה ב-1919 את שנת ההקמה ‹c9›
+  - לפי ידידי מד"א באמריקה, מד"א הוקם ב-7 ביוני 1930 ‹c3›
+- מי הקים את מד"א ב-1930?
+  - לפי ידידי מד"א באמריקה, שבעה רופאים ישראלים ‹c3›
+  - לפי Jewish Press, האחות קרן טננבאום, שכינסה שבעה רופאים יהודים ושלה מיוחסת לרוב הולדתו של מד"א ‹c4, c5›
+  - לפי ynet, אנשי רפואה שנפגשו בהנהגת ד"ר משולם לבונטין ‹c6›
+  - משולם לבונטין, שהקים את הארגון כאגודת מתנדבים עם סניף אחד בתל אביב ‹c91, c92›
+- מתי יצא האמבולנס הראשון?
+  - לפי ynet, בינואר 1931 ‹c14›
+  - לפי Jewish Press, ב-24 ביוני 1931, בנסיעה מביתו של לבונטין לביתו של ראש עיריית תל אביב מאיר דיזנגוף ‹c15›
+- מתי נפתח הסניף בחיפה?
+  - לפי ספריית המקורות היהודית, ב-1931, וירושלים ב-1934 ‹c16›
+  - לפי Jewish Press, ב-1933, וירושלים ב-1934 ‹c17›
+- מתי הונחה אבן הפינה למטה בתל אביב?
+  - לפי Jewish Press, בינואר 1936 ‹c81›
+  - לפי Israel Education, בדצמבר 1934 ‹c82›
+- כמה כלי רכב ואמבולנסים יש למד"א?
+  - לפי ג'רוזלם פוסט, כמעט 2,000 רכבי הצלה, ובנוסף 650 אופנועים ו-250 רכבי תגובה מהירה ‹c48›
+  - לפי ספריית המקורות היהודית, מעל 500 כלי רכב באמבולנסים ובניידות טיפול נמרץ ‹c76›
+- כמה מסוקים מפעיל מד"א?
+  - לפי ג'רוזלם פוסט, חמישה ‹c48›
+  - לפי בלוג בטיימס אוף ישראל, שני מסוקי מדווק, ולצידם סירה לתמיכת חיים בכנרת ‹c78›
+- כמה עובדים ומתנדבים יש למד"א?
+  - לפי ספריית המקורות היהודית, כ-990 עובדים בשכר וכ-6,000 מתנדבים, שרובם כוח מילואים לחירום ‹c73, c83›
+  - לפי האנציקלופדיה יודאיקה, 1,500 עובדים ב-2006, ויותר מ-5,000 מתנדבים ב-1991 ו-10,000 ב-2006 ‹c74›
+
+## מה לא נמצא
+
+- לפי Jewish Press, נשיא דרום אפריקה פאול קרוגר מימן מיזם בראשיתו והתיר לחיל אמבולנסים להשתמש במגן דוד כסמל, אבל המקורות כאן לא מסבירים איך זה קשור למד"א בארץ ישראל
+
+## הערות מהדרך
+
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://afmda.org/news/israels-health-minister-introduces-legislation-to-make-mda-the-offi
+- מחלוקת שנרשמה במחקר: מי הקים את מד"א ב-1930: שבעה רופאים/צעירים בתל אביב, משולם ליבונטין, או האחות קארן טננבאום – המקורות חלוקים.
+- מחלוקת שנרשמה במחקר: היקף מנות הדם השנתי: כ-280,000 בערך אנציקלופדי ישן לעומת כ-300,000 במקורות עדכניים.
+- מחלוקת שנרשמה במחקר: מד"א אינו מפעיל את מוקד החירום היחיד: קיים גם מוקד 1221 של איחוד הצלה, וחקיקה להפיכת מד"א למוקד הרשמי נדונה ולא אומת אם אושרה.
+- מחלוקת שנרשמה במחקר: תאריך ההתחלה: 1930 לפי רוב המקורות, אך יש הנוקבים בשורשים קודמים (פילדלפיה 1918).

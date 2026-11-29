@@ -1,0 +1,305 @@
+# דף מידע: אמה לזרוס עזרה לפליטים יהודים וכתבה את השיר שנחרט בבסיס פסל החירות
+
+`emma-lazarus-new-colossus-refugees` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c41** לפי JTA, אמה לזרוס, סופרת ופעילה יהודייה, נולדה בניו יורק ב-1849.
+  - ציטוט: „On this day in 1849, Jewish writer and activist Emma Lazarus was born in New York City.“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 3 · confirmed
+- **c13** לפי ארכיון הנשים היהודיות, לזרוס הייתה משוררת וסופרת מפורסמת בעולם שיצרה את דמות הסופר היהודי-האמריקני.
+  - ציטוט: „Emma Lazarus (1849-1887), an internationally known poet and essayist, created the role of the American Jewish writer.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 4 · confirmed
+- **c17** ב-1881 וב-1882, כשפליטים יהודים זרמו לנמל ניו יורק, לזרוס הקדישה את עצמה לסייע להם.
+  - ציטוט: „In 1881 and 1882, when Jewish refugees streamed into New York Harbor, Lazarus dedicated herself to aiding them“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 13 · confirmed
+- **c18** היא ביקרה את הפליטים במקלט שיף באי וורד, לימדה אותם אנגלית ב-YMHA, התנדבה בחברת העזרה למהגרים עברים והייתה ממייסדי המכון הטכני העברי.
+  - ציטוט: „she visited them at the Schiff Refuge on Ward’s Island, taught them English at the YMHA, volunteered at the Hebrew Emigrant Aid Society (HEAS), co-founded the Hebrew Technical Institute“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 13 · confirmed
+- **c22** ב-1883 כתבה לזרוס את 'הקולוסוס החדש' כדי לגייס כסף לבניית בסיס הפסל.
+  - ציטוט: „In 1883, Lazarus wrote “The New Colossus” to raise money to build the pedestal for a new Statue of Liberty.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 17 · confirmed
+- **c9** ב-1903 נחרטו מילים מהסונטה על לוחית שהוצבה על הקיר הפנימי של בסיס פסל החירות.
+  - ציטוט: „in 1903, words from the sonnet were inscribed on a plaque and placed on the inner wall of the pedestal of the Statue of Liberty.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 3 · confirmed
+- **c1** אמה לזרוס נולדה ב-22 ביולי 1849 בניו יורק למשפחה עשירה של מזקקי סוכר ממוצא יהודי ספרדי-פורטוגלי, לפי שירות הפארקים הלאומיים.
+  - ציטוט: „Born on July 22, 1849 in New York City to a wealthy sugar refining family of Portuguese Sephardic Jewish descent“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 6 · confirmed
+- **c46** בלואר איסט סייד שבניו יורק פועל תיכון על שמה, המותאם ללומדי אנגלית.
+  - ציטוט: „the Emma Lazarus High School on the Lower East Side is tailored to English language learners“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 23 · confirmed
+- **c14** לזרוס הייתה הרביעית משבעת ילדיהם של אסתר ומוזס לזרוס.
+  - ציטוט: „Born on July 22, 1849, Emma Lazarus was the fourth of Esther (Nathan) and Moses Lazarus’s seven children.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 6 · confirmed
+- **c42** לפי JTA, לזרוס הייתה יהודייה אמריקנית מהדור החמישי, וכמה מאבותיה היו בין 23 היהודים הספרדים שהגיעו לניו יורק ב-13 בספטמבר 1654.
+  - ציטוט: „Lazarus was a fifth-generation American Jew: Her ancestors were among the 23 Sephardic Jews who arrived in New York on Sept. 13, 1654“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 13 · confirmed
+- **c15** אביה, סוחר סוכר מצליח, תמך בכתיבתה ופרסם את ספרה הראשון כשהייתה בת שבע-עשרה בלבד.
+  - ציטוט: „Her father, a successful sugar merchant, supported her writing by publishing, when she was only seventeen, Poems and Translations“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 6 · confirmed
+- **c49** לפי JTA, לזרוס גדלה באופן חילוני ולא הייתה קשובה במיוחד לסוגיות של הקהילה היהודית.
+  - ציטוט: „Lazarus grew up secular and was not especially attuned to Jewish communal issues.“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 16 · confirmed
+- **c53** לפי קרן השירה, קריאת הרומן 'דניאל דרונדה' של ג'ורג' אליוט עוררה את לזרוס להתבונן בתרבותה שלה.
+  - ציטוט: „Reading George Eliot’s novel Daniel Deronda, with its exploration of Jewish identity, stirred Lazarus to consider her own heritage.“
+  - [Poetry Foundation, Emma Lazarus](https://www.poetryfoundation.org/poets/emma-lazarus) · שורה 1 · confirmed
+- **c31** בקיץ 1877 עלייה באנטישמיות מנומסת בניו יורק ובסביבתה ערערה את אשליותיה של לזרוס לגבי קבלת היהודים באמריקה.
+  - ציטוט: „That summer, a chilling rise of genteel anti-Semitism in New York and environs dismantled Lazarus’s illusions“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 12 · confirmed
+- **c16** הפרעות ברוסיה בראשית שנות ה-80 של המאה ה-19 היו נקודת מפנה בזהותה כמשוררת ובחייה האישיים.
+  - ציטוט: „But it was an outbreak of antisemitism in Eastern Europe, manifested in the Russian pogroms of the early 1880s, that would become a watershed“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 13 · confirmed
+- **c2** באי וורד שימשה לזרוס עוזרת למהגרים יהודים שהוחזקו בידי פקידי ההגירה של קסל גארדן.
+  - ציטוט: „At Ward's Island, she worked as an aide for Jewish immigrants who had been detained by Castle Garden immigration officials.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 6 · confirmed
+- **c34** כשעבדה עם פליטים באי וורד התלוצצה לזרוס וצטטה את השאלה מה היו אומרים חבריה מהחברה הגבוהה אילו ראו אותה שם.
+  - ציטוט: „What would my society friends say if they saw me here?“
+  - [American Jewish Archives, Emma Lazarus: Writings and Philanthropy](https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/) · שורה 6 · confirmed
+- **c38** ב-14 באוקטובר 1882 פרצה מהומה בקרב מהגרים יהודים באי וורד, שזרמו מרוסיה בקצב של כ-2,000 לחודש.
+  - ציטוט: „rioting broke out among Jewish immigrants, who were flooding New York from Russia at the rate of about 2,000 per month“
+  - [Jewish Currents, October 14: Emma Lazarus on Ward's Island](https://jewishcurrents.org/october-14-emma-lazarus-wards-island) · שורה 12 · confirmed
+- **c40** לפי ההיסטוריון דרק פנסלר, המהומה טלטלה קשות את לזרוס.
+  - ציטוט: „Emma Lazarus, the celebrated bard of free immigration, was badly shaken [by the riot]“
+  - [Jewish Currents, October 14: Emma Lazarus on Ward's Island](https://jewishcurrents.org/october-14-emma-lazarus-wards-island) · שורה 15 · confirmed
+- **c3** גורל היהודים הרוסים שפגשה שם נגע ללבה מאוד, והחוויות האלה השפיעו על כתיבתה.
+  - ציטוט: „She was deeply moved by the plight of the Russian Jews she met there and these experiences influenced her writing.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 6 · confirmed
+- **c33** בנוגע לתנאי הפליטים הרוסים בניו יורק הדגישה לזרוס שהגיע הזמן למעשים ולא למילים.
+  - ציטוט: „the time has come for actions rather than words“
+  - [American Jewish Archives, Emma Lazarus: Writings and Philanthropy](https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/) · שורה 5 · confirmed
+- **c19** היא אף הקימה קרן משלה כדי לסייע לפליטים להתיישב ולמצוא עבודה.
+  - ציטוט: „She even started her own fund to help them settle and find jobs.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 13 · confirmed
+- **c35** לזרוס סייעה להקים בניו יורק את המכון הטכני העברי להכשרה מקצועית למהגרים יהודים חסרי כל.
+  - ציטוט: „She also helped establish the Hebrew Technical Institute in New York to provide vocational training for destitute Jewish immigrants.“
+  - [American Jewish Archives, Emma Lazarus: Writings and Philanthropy](https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/) · שורה 7 · confirmed
+- **c20** בסדרה של חמישה-עשר מכתבים פתוחים (נובמבר 1882 עד פברואר 1883) קראה לזרוס ליהודים אמריקנים מתבוללים לתמוך בנדיבות בפליטים ממזרח אירופה.
+  - ציטוט: „In this series of fifteen open letters (November 1882 - February 1883), Lazarus challenged assimilated American Jews to recognize their privileged status“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 15 · confirmed
+- **c39** הטור השבועי של לזרוס קרא ליהודים אמריקנים ותיקים, שלזרוס הייתה מהדור הרביעי שלהם, לאמץ את הפליטים.
+  - ציטוט: „a weekly column that urged established American Jews (Lazarus was fourth-generation) to embrace the refugees“
+  - [Jewish Currents, October 14: Emma Lazarus on Ward's Island](https://jewishcurrents.org/october-14-emma-lazarus-wards-island) · שורה 12 · confirmed
+- **c32** לפי ארכיון היהודים האמריקני, לזרוס ייסדה ב-1883 את החברה לשיפור והתיישבות של יהודי מזרח אירופה, אך הארגון קרס בשנה שלאחר מכן.
+  - ציטוט: „Lazarus founded the Society for the Improvement and Colonization of East European Jews in 1883, meeting with Jewish philanthropists to gain support; despite her efforts, the organization collapsed the following year.“
+  - [American Jewish Archives, Emma Lazarus: Writings and Philanthropy](https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/) · שורה 5 · confirmed
+- **c25** בשהותה באנגליה ובצרפת נפגשה עם מנהיגים יהודים כדי לגייס כסף לארגון הסיוע החדש שלה לפליטים ממזרח אירופה.
+  - ציטוט: „she met Jewish leaders to raise money for her new aid organization, the Society for the Colonisation and Improvement of Eastern European Refugees“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 21 · confirmed
+- **c47** לפי אסתר שור, ב-1882 לזרוס הייתה האמריקנית המפורסמת הראשונה שהציגה בפומבי את הטיעון למדינה יהודית.
+  - ציטוט: „the first well-known American publicly to make the case for a Jewish state“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 18 · confirmed
+- **c50** לפי אנציקלופדיה בריטניקה, לזרוס הייתה מצדדת מוקדמת במולדת יהודית בפלשתינה.
+  - ציטוט: „She was an early advocate of a Jewish homeland in Palestine.“
+  - [Encyclopaedia Britannica, Emma Lazarus](https://www.britannica.com/biography/Emma-Lazarus) · שורה 9 · confirmed
+- **c67** אזרחי צרפת נתנו את הפסל לאזרחי ארצות הברית לציון מחויבות שתי המדינות לחירות.
+  - ציטוט: „The citizens of France gave the statue to the citizens of the United States in commemoration of both countries' commitment to“
+  - [University of Houston, Digital History, Emma Lazarus](https://www.digitalhistory.uh.edu/voices/lazarus.cfm) · שורה 7 · confirmed
+- **c44** לפי JTA, השיר הוזמן במסגרת גיוס כספים לבניית בסיס הפסל, מתנה גדולה מצרפת.
+  - ציטוט: „The poem was commissioned as part of a fundraiser to support building a pedestal for a large-scale gift from France: the Statue of Liberty.“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 19 · confirmed
+- **c4** ב-1883 ויליאם מקסוול אוורטס והסופרת קונסטנס קארי הריסון ביקשו מלזרוס להלחין סונטה למכירה פומבית לטובת בסיס הפסל.
+  - ציטוט: „William Maxwell Evarts and author Constance Cary Harrison asked Lazarus to compose a sonnet for the“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 7 · confirmed
+- **c5** המכירה הייתה מכירה פומבית של אמנות וספרות לגיוס כספים לבסיס הפסל, בניהול הוועדה האמריקנית לפסל החירות.
+  - ציטוט: „an art and literary auction to raise funds for the Statue's pedestal run by the American Committee for the Statue of Liberty“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 7 · confirmed
+- **c57** לפי ספרייה דיגיטלית של אוניברסיטת יוסטון, כשהוצע לה לכתוב על הפסל בהקשר של המהגרים היהודים האהובים עליה, הסכימה לנסות.
+  - ציטוט: „But when it was suggested that she write about her in the context of her beloved Jewish immigrants, she agreed to try.“
+  - [University of Houston, Digital History, Emma Lazarus](https://www.digitalhistory.uh.edu/voices/lazarus.cfm) · שורה 11 · confirmed
+- **c52** לפי קרן השירה, לזרוס סירבה תחילה ואחר כך כתבה סונטה המנציחה את מצוקת המהגרים.
+  - ציטוט: „She initially declined and then wrote a sonnet commemorating the plight of immigrants.“
+  - [Poetry Foundation, Emma Lazarus](https://www.poetryfoundation.org/poets/emma-lazarus) · שורה 2 · confirmed
+- **c6** לאחר המכירה הסונטה התפרסמה ב'ניו יורק וורלד' של ג'וזף פוליצר וגם ב'ניו יורק טיימס'.
+  - ציטוט: „After the auction, the sonnet appeared in Joseph Pulitzer's New York World as well as The New York Times.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 7 · confirmed
+- **c10** לאחר הפופולריות הראשונית הסונטה דעכה לאיטה מזיכרון הציבור.
+  - ציטוט: „After its initial popularity, the sonnet slowly faded from public memory.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 3 · confirmed
+- **c23** השיר נשכח, ובחנוכת הפסל ב-1886 לא הוקרא ולא הוזכר.
+  - ציטוט: „Soon, however, it faded from view, and when the Statue was dedicated in 1886, her poem was neither read nor mentioned.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 18 · confirmed
+- **c29** בספטמבר 1887 חזרה לניו יורק חולה אנושה ומתה ב-19 בנובמבר 1887.
+  - ציטוט: „In September 1887, she returned to New York gravely ill, and she died on November 19, 1887.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 22 · confirmed
+- **c7** לזרוס מתה בניו יורק ב-19 בנובמבר 1887, ככל הנראה מלימפומה של הודג'קין.
+  - ציטוט: „She died in New York City on November 19, 1887, most likely from Hodgkin's lymphoma“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 7 · confirmed
+- **c12** לפי שירות הפארקים, לזרוס נקברה בבית הקברות בית עולם של קהילת שארית ישראל בקיפרס היל שבקווינס.
+  - ציטוט: „was buried in New York City at Congregation Shearith Israel's Beth Olom Cemetery in Cypress Hills, Queens.“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 7 · confirmed
+- **c48** לפי JTA, קברה של לזרוס נמצא בבית העלמין בית עולם בקיפרס היל שבברוקלין.
+  - ציטוט: „Her grave can be found at Beth Olam Cemetery in Cypress Hills, Brooklyn.“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 21 · confirmed
+- **c8** ב-1901, כ-14 שנים לאחר מותה, מצאה חברתה ג'ורג'ינה סקיילר בחנות ספרים ספר ובו הסונטה.
+  - ציטוט: „It was not until 1901, approximately 14 years after Lazarus's death, that Georgina Schuyler, a friend of hers, found a book containing the sonnet in a bookshop“
+  - [National Park Service, Statue of Liberty National Monument, Emma Lazarus](https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm) · שורה 3 · confirmed
+- **c24** לפי ארכיון הנשים היהודיות, חברתה ג'ורג'ינה סקיילר יזמה להציב לוחית פליז עם השיר בתוך בסיס הפסל.
+  - ציטוט: „did her friend Georgina Schuyler undertake to mount a brass plaque with the poem inside the pedestal of the Statue of Liberty“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 18 · confirmed
+- **c58** לפי אותו מקור, הצבת הלוחית בבסיס נמשכה שנתיים של ביורוקרטיה, ובזכות התמדתם של סקיילר וגילדר הושלמה.
+  - ציטוט: „It took two years of red tape, but in the end, because of the persistence of Schuyler and Gilder, the plaque found its place within the pedestal“
+  - [University of Houston, Digital History, Emma Lazarus](https://www.digitalhistory.uh.edu/voices/lazarus.cfm) · שורה 12 · confirmed
+- **c27** רק בשנות ה-30, בעידן של מכסות הגירה מגבילות, הוחזר 'הקולוסוס החדש' למחזור למען ההגירה.
+  - ציטוט: „Only in the 1930s, in an age of restrictive immigration quotas, was “The New Colossus” brought back into circulation for the pro-immigration cause.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 27 · confirmed
+- **c45** לוחית לכבוד לזרוס נחשפה בפארק בטרי ב-5 באוקטובר 1955.
+  - ציטוט: „A plaque honoring Lazarus was unveiled at Battery Park on Oct. 5, 1955“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 22 · confirmed
+- **c28** בימיה נקראה לזרוס יותר מכל סופר יהודי אחר במאה שלה, לפי ארכיון הנשים היהודיות.
+  - ציטוט: „Lazarus was read by more American readers than any other Jewish writer of her century.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 26 · confirmed
+- **c21** על הציונות שלה לגלגו עליה יהודים מסורתיים ויהודים רפורמים כאחד, לפי ארכיון הנשים היהודיות.
+  - ציטוט: „For her Zionism, she was ridiculed both by traditionalist Jews, who were put off by her secular patriotism, and by Reform Jews, who feared charges of dual nationality.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 15 · confirmed
+- **c54** לפי ה-Jewish Press, תמיכתה בשיבת יהודים לארץ ישראל זיכתה אותה בעוינות של יהודים רפורמים ושל אורתודוקסים.
+  - ציטוט: „earned her the enmity of both Reform Jews, who accused her of dual nationality, and right-wing Orthodox Jews, who were keenly critical of her secular patriotism“
+  - [The Jewish Press, The Judaism, Zionism and Jewish Poems of Emma Lazarus](https://jewishpress.com/the-judaism-zionism-and-jewish-poems-of-emma-lazarus/) · שורה 28 · confirmed
+- **c66** לפי ה-Jewish Press, גם כשאימצה את יהדותה נותרה לזרוס מבקרת חריפה של הפרקטיקה האורתודוקסית ושל יהודים אורתודוקסים.
+  - ציטוט: „she remained a bitter critic of Orthodox practice and Orthodox Jews“
+  - [The Jewish Press, The Judaism, Zionism and Jewish Poems of Emma Lazarus](https://jewishpress.com/the-judaism-zionism-and-jewish-poems-of-emma-lazarus/) · שורה 15 · confirmed
+- **c30** מבין כל המספידים, רק עורך 'אמריקן הברו' פיליפ קואן הזכיר את הציונות שלה.
+  - ציטוט: „Among all her eulogists, only Philip Cowen, editor of the American Hebrew, mentioned her Zionism.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 22 · confirmed
+- **c26** אחיותיה של לזרוס התעלמו מהוראותיה הברורות ופרסמו את שיריה בעלי הנושא היהודי ואת תרגומיה בכרך שני נפרד.
+  - ציטוט: „Lazarus’s sisters ignored her clear instructions, segregating her Jewish-themed poems and translations in a second volume.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · שורה 25 · confirmed
+- **c55** אחותה אנה לזרוס ג'ונסטון, שהתנצרה, כתבה שיש נטייה בציבור להגזים בצד העברי ביצירתה, דבר שהיא מצטערת עליו מאוד.
+  - ציטוט: „There has been a tendency on the part of the public to over emphasize the Hebraic strain of her work“
+  - [The Jewish Press, The Judaism, Zionism and Jewish Poems of Emma Lazarus](https://jewishpress.com/the-judaism-zionism-and-jewish-poems-of-emma-lazarus/) · שורה 59 · confirmed
+- **c43** לפי JTA, ספר שיריה הראשון פורסם באופן פרטי בידי אביה כשהייתה בת 16.
+  - ציטוט: „first book of poems was privately published by her father when she was 16“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · שורה 14 · confirmed
+- **c37** לפי ארכיון היהודים האמריקני, אביה פרסם בעצמו את ספרה הראשון ב-1886.
+  - ציטוט: „self-published her first book in 1886, which was titled Poems and Translations Written Between the Ages of Fourteen and Seventeen“
+  - [American Jewish Archives, Emma Lazarus: Writings and Philanthropy](https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/) · שורה 3 · confirmed
+- **c70** לפי שירות הפארקים הלאומיים של ארה"ב, הלוחית משנת 1903 שבבסיס פסל החירות עשויה מארד.
+  - ציטוט: „The 1903 bronze plaque located in the pedestal of the Statue of Liberty.“
+  - [National Park Service, Statue of Liberty, The New Colossus](https://www.nps.gov/stli/learn/historyculture/colossus.htm) · שורה 3 · confirmed
+- **c73** לדברי ג'ון קנינגהם, השיר הוא שקבע לצמיתות את תפקיד פסל החירות כמי שמקבל את פני המהגרים, באופן לא רשמי.
+  - ציטוט: „that permanently stamped on Miss Liberty the role of unofficial greeter of incoming immigrants.“
+  - [St. Louis Jewish Light: Your huddled what? White House aide Stephen Miller doesn't think the Statue of Liberty has much to do with immigration](https://stljewishlight.org/news/world-news/your-huddled-what-white-house-aide-stephen-miller-doesnt-think-the-statue-of-liberty-has-much-to-do-with-immigration/) · שורה 10 · confirmed
+- **c75** ב-2019, בממשל טראמפ הראשון, קן קוצ'ינלי שינה שורה מהשיר כדי לתמוך בכלל "הנטל הציבורי".
+  - ציטוט: „Give me your tired and your poor who can stand on their own two feet and who will not become a public charge,“
+  - [Common Dreams: 'Give Me Your Tired and Your Poor Who Can Stand on Their Own Two Feet': Top Trump Official](https://www.commondreams.org/news/2019/08/13/give-me-your-tired-and-your-poor-who-can-stand-their-own-two-feet-top-trump-official) · שורה 12 · confirmed
+- **c76** ב-2019, בממשל טראמפ הראשון, קן קוצ'ינלי שינה שורה מהשיר כדי לתמוך בכלל "הנטל הציבורי".
+  - ציטוט: „Acting Director of U.S. Citizenship and Immigration Services Ken Cuccinelli“
+  - [Common Dreams: 'Give Me Your Tired and Your Poor Who Can Stand on Their Own Two Feet': Top Trump Official](https://www.commondreams.org/news/2019/08/13/give-me-your-tired-and-your-poor-who-can-stand-their-own-two-feet-top-trump-official) · שורה 8 · confirmed
+- **c-aud-20261127-1** לפי ארכיון הנשים היהודיות, אביה פרסם ב-1866 את ספרה הראשון, "Poems and Translations: Written Between the Ages of Fourteen and Sixteen", ומהדורה מורחבת שלו יצאה לאור באופן מסחרי בשנה שאחריה.
+  - ציטוט: „Poems and Translations: Written Between the Ages of Fourteen and Sixteen (1866)“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** JTA: היא גדלה באופן חילוני ולא הייתה קשובה במיוחד לסוגיות של הקהילה היהודית, עד שהכול השתנה ב-1881–1882.
+  - ציטוט: „Lazarus grew up secular and was not especially attuned to Jewish communal issues“
+  - [JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025](https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ארכיון הנשים היהודיות (בעדכון אסתר שור): היא חונכה לשמור את יום הכיפורים ואת פסח, והסיפור על התעוררותה המאוחרת לזהותה היהודית אחרי הפרעות הוא מיתוס.
+  - ציטוט: „Neither myth was true; both had a tenacious grip on her legacy.“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ארכיון הנשים היהודיות: בספטמבר 1887.
+  - ציטוט: „In September 1887, she returned to New York gravely ill“
+  - [Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus](https://jwa.org/encyclopedia/article/lazarus-emma) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** רשומת הארכיון SNAC (לפי אוסף המסמכים של לזרוס באגודה ההיסטורית היהודית האמריקנית): ב-31 ביולי 1887, כשהייתה חולה קשה בסרטן.
+  - ציטוט: „She returned to New York on July 31, 1887 seriously ill with cancer.“
+  - [SNAC Cooperative, Lazarus, Emma, 1849-1887 (biographical record)](https://snaccooperative.org/view/3220324) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** JTA, 11 fascinating facts about Emma Lazarus, 22.7.2025 · press · https://www.jta.org/2025/07/22/ny/11-fascinating-facts-about-emma-lazarus-the-jewish-writer-who-gave-voice-to-the-statue-of-liberty
+- **src2** Jewish Women's Archive, Encyclopedia of Jewish Women, Emma Lazarus · reference · https://jwa.org/encyclopedia/article/lazarus-emma
+- **src3** National Park Service, Statue of Liberty National Monument, Emma Lazarus · official · https://www.nps.gov/stli/learn/historyculture/emma-lazarus.htm
+- **src4** Poetry Foundation, Emma Lazarus · reference · https://www.poetryfoundation.org/poets/emma-lazarus
+- **src5** American Jewish Archives, Emma Lazarus: Writings and Philanthropy · organisation · https://www.americanjewisharchives.org/snapshots/emma-lazarus-writings-and-philanthropy/
+- **src6** Jewish Currents, October 14: Emma Lazarus on Ward's Island · press · https://jewishcurrents.org/october-14-emma-lazarus-wards-island
+- **src7** Encyclopaedia Britannica, Emma Lazarus · reference · https://www.britannica.com/biography/Emma-Lazarus · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src8** University of Houston, Digital History, Emma Lazarus · reference · https://www.digitalhistory.uh.edu/voices/lazarus.cfm
+- **src10** The Jewish Press, The Judaism, Zionism and Jewish Poems of Emma Lazarus · press · https://jewishpress.com/the-judaism-zionism-and-jewish-poems-of-emma-lazarus/
+- **src11** National Park Service, Statue of Liberty, The New Colossus · official · https://www.nps.gov/stli/learn/historyculture/colossus.htm
+- **src12** St. Louis Jewish Light: Your huddled what? White House aide Stephen Miller doesn't think the Statue of Liberty has much to do with immigration · press · https://stljewishlight.org/news/world-news/your-huddled-what-white-house-aide-stephen-miller-doesnt-think-the-statue-of-liberty-has-much-to-do-with-immigration/
+- **src13** Common Dreams: 'Give Me Your Tired and Your Poor Who Can Stand on Their Own Two Feet': Top Trump Official · press · https://www.commondreams.org/news/2019/08/13/give-me-your-tired-and-your-poor-who-can-stand-their-own-two-feet-top-trump-official
+- **src9001** SNAC Cooperative, Lazarus, Emma, 1849-1887 (biographical record) · official · https://snaccooperative.org/view/3220324
+
+## תמונות (18)
+
+- **m1** תחריט של דיוקן אישה צעירה בפרופיל, שיער אסוף ויקה לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emmalazarusengraving.jpg · Wikimedia Commons · קרדיט: T. Johnson and W. Kurtz · רישיון: Public domain
+- **m2** דיוקן מוחרט של אמה לזרוס, עם חתימתה בכתב יד מתחתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emma_Lazarus_-_engraved_by_T._Johnson_%3B_photographed_by_W._Kurtz._LCCN99402695.jpg · Wikimedia Commons · קרדיט: Kurtz, William, 1833-1904, photographer · רישיון: Public domain
+- **m3** דיוקן מוחרט של אמה לזרוס, עם חתימתה בכתב יד מתחתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emma_Lazarus_-_engraved_by_T._Johnson_%3B_photographed_by_W._Kurtz._LCCN99402695.tif · Wikimedia Commons · קרדיט: Kurtz, William, 1833-1904, photographer · רישיון: Public domain
+- **m4** לוחית מתכת ועליה הטקסט של השיר "הקולוסוס החדש" ובתחתיתה הקדשה לזכרה של אמה לזרוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_New_Colossus.jpg · Wikimedia Commons · קרדיט: Threefingered · רישיון: CC BY-SA 4.0
+- **m5** לוחית עם השיר "הקולוסוס החדש" של אמה לזרוס, במוזיאון שבתוך בסיס פסל החירות; הלוחית הוצבה ב-1903.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emma_Lazarus_plaque.jpg · Wikimedia Commons · קרדיט: melanzane1013 · רישיון: Public domain
+- **m11** חתימתה בכתב יד של אמה לזרוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emmalazarussignature.png · Wikimedia Commons · קרדיט: T. Johnson and W. Kurtz · רישיון: Public domain
+- **m12** בית הספר על שם אמה לזרוס (P.S. 268) בברוקלין, ניו יורק, בצילום מודרני.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lazarus_PS_268_Clarkson_jeh.JPG · Wikimedia Commons · קרדיט: Jim.henderson · רישיון: CC0
+- **m15** הפגנת מחאה בשדה התעופה של דטרויט ב-29 בינואר 2017, ובה שלטים עם שורות מהשיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:January_2017_DTW_emergency_protest_against_Muslim_ban_-_39.jpg · Wikimedia Commons · קרדיט: Gregory Varnum · רישיון: CC BY-SA 4.0
+- **m16** כתב היד של הסונטה "הקולוסוס החדש", מתאריך 1883.
+  - מקור: https://commons.wikimedia.org/wiki/File:New_Colossus_manuscript_Lazarus.jpg · Wikimedia Commons · קרדיט: Emma Lazarus (1883 manuscript) · רישיון: Public domain
+- **m17** לפיד פסל החירות המקורי מזכוכית צבעונית ונחושת, בתצוגה במוזיאון על האי.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_01.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m18** תחריט ישן של ראש פסל החירות והיד הזקורה.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_02.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m19** פסל חזה של אדואר דה לבולאיי ותצלום שלו בויטרינה במוזיאון פסל החירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_03.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m20** דגמים של הצעות שונות לבסיס פסל החירות, בתצוגה במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_04.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m21** אוזן מגבס, דגם מתצוגת המוזיאון של פסל החירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_05.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m22** דגם גבס של חלק מהפסל במסגרת עץ עם כלי מדידה, בתצוגה במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_06.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m23** לוח נחושת מוכה בפטיש עם כלי עבודה, בתצוגה על בניית פסל החירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_07.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m24** בובות, צעצועים ודגם לגו בדמות פסל החירות בויטרינה במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_08.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+- **m25** מסכת נחושת ענקית של פני פסל החירות, בתצוגה במוזיאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:1-Museo_de_la_Estatua_de_la_Libertad-2023_09.jpg · Wikimedia Commons · קרדיט: Alberto-g-rovi · רישיון: CC BY 3.0
+
+## סרטונים (5)
+
+- **m6** סרט של האגודה ההיסטורית היהודית האמריקנית על פרויקט רב-שנתי שבוחן את סיפורה של אמה לזרוס. · https://www.youtube.com/watch?v=ChhnZLO32mo · American Jewish Historical Society
+- **m7** סרטון מתוך התערוכה "אמה לזרוס: משוררת הגולים" במוזיאון המורשת היהודית. · https://www.youtube.com/watch?v=ONmCVERPLy0 · Museum of Jewish Heritage
+- **m8** סרטון של הקונגרס היהודי העולמי על לזרוס, אחת הסופרות היהודיות-אמריקניות הראשונות הידועות, ועל שירה החקוק על פסל החירות. · https://www.youtube.com/watch?v=uhG2iDsRwkU · World Jewish Congress
+- **m9** הרצאה קצרה של הנרי אברמסון על חייה ופועלה של אמה לזרוס, מחברת "הקולוסוס החדש". · https://www.youtube.com/watch?v=yOADcKX3FaQ · Henry Abramson
+- **m10** אנימציה של TED-Ed שמפרשת את השיר "הקולוסוס החדש" של אמה לזרוס. · https://www.youtube.com/watch?v=NaKUuk78L1A · TED-Ed
+
+## מחלוקות (6)
+
+- מתי ובאיזה גיל יצא ספרה הראשון?
+  - ארכיון הנשים היהודיות: אביה פרסם את ספרה הראשון כשהייתה בת שבע-עשרה ‹c15›
+  - JTA: אביה פרסם את ספר שיריה הראשון באופן פרטי כשהייתה בת 16 ‹c43›
+  - לפי ארכיון הנשים היהודיות, אביה פרסם ב-1866 את ספרה הראשון, "Poems and Translations: Written Between the Ages of Fourteen and Sixteen", ומהדורה מורחבת שלו יצאה לאור באופן מסחרי בשנה שאחריה. ‹c37, c-aud-20261127-1›
+- מאיזה דור של יהודי אמריקה היא הייתה?
+  - Jewish Currents: מהדור הרביעי של היהודים האמריקנים הוותיקים ‹c39›
+  - JTA: יהודייה אמריקנית מהדור החמישי ‹c42›
+- היכן היא קבורה?
+  - שירות הפארקים: בבית העולם של קהילת שארית ישראל בקיפרס היל שבקווינס ‹c12›
+  - JTA: בבית העלמין בית עולם בקיפרס היל שבברוקלין ‹c48›
+- מתי קם הארגון שלה ומתי נסעה לגייס לו כסף?
+  - ארכיון היהודים האמריקני: היא ייסדה את החברה ב-1883 ‹c32›
+  - בנסיעתה הראשונה לאירופה, ב-1883, נפגשה באנגליה ובצרפת עם מנהיגים יהודים כדי לגייס כסף לארגון הסיוע החדש שלה לפליטים ממזרח אירופה, Society for the Colonisation and Improvement of Eastern European Refugees. ‹c25›
+- האם לזרוס גדלה באופן חילוני והתעוררה לזהותה היהודית רק אחרי הפרעות ברוסיה?
+  - JTA: היא גדלה באופן חילוני ולא הייתה קשובה במיוחד לסוגיות של הקהילה היהודית, עד שהכול השתנה ב-1881–1882. ‹c-aud-20261127-2›
+  - ארכיון הנשים היהודיות (בעדכון אסתר שור): היא חונכה לשמור את יום הכיפורים ואת פסח, והסיפור על התעוררותה המאוחרת לזהותה היהודית אחרי הפרעות הוא מיתוס. ‹c-aud-20261127-3›
+- מתי חזרה לזרוס החולה לניו יורק ב-1887?
+  - ארכיון הנשים היהודיות: בספטמבר 1887. ‹c-aud-20261127-4›
+  - רשומת הארכיון SNAC (לפי אוסף המסמכים של לזרוס באגודה ההיסטורית היהודית האמריקנית): ב-31 ביולי 1887, כשהייתה חולה קשה בסרטן. ‹c-aud-20261127-5›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- הערת האתר בדף: אמה לזרוס כתבה את השיר ב-1883 למכירה פומבית שגייסה כסף לכן של פסל החירות. לפני כן עבדה באי וארד כעוזרת למהגרים יהודים שעוכבו בידי פקידי ההגירה של קאסל גרדן, ואת הפליטים היהודים מרוסיה שפגשה שם היא נשאה איתה לשיר. ב-1903 נקבעו מילות השיר על לוח בכן הפסל. המהגרים של אז עברו בדיקה מסודרת בכניסה. מ-1892 עברו אותה באי אליס. באוגוסט 2019 ניסח מחדש קן קוצ'ינלי, ממלא מקום ראש שירותי ההגירה של ארה"ב, את השורה המפורסמת: "תנו לי את העייפים ואת העניים שלכם שיכולים לעמוד על רגליהם ושלא ייפלו לנטל על הציבור". השיר נכתב על פליטים יהודים עניים שנכנסו לאמריקה בדרך מסודרת. מי שמשתמש בו היום כסיסמה לגבולות פתוחים מוציא אותו מהקשרו.
+- מחלוקת d5 יושבה (settle 24.11): ממה עשויה הלוחית בבסיס הפסל? · https://www.nps.gov/stli/learn/historyculture/colossus.htm
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://ajhs.org/wp-content/uploads/Among-The-Russian-Refugees.pdf
+- המקור לא נפתח בהורדה: https://poets.org/poet/emma-lazarus
+- מחלוקת שנרשמה במחקר: השיר נכתב לגיוס כספים לכן הפסל ולא בהזמנת מעצבי הפסל, והוא לא מזכיר את הפסל במפורש.
+- מחלוקת שנרשמה במחקר: השיר נחקק על לוח רק ב־1903, אחרי מותה ב־1887, והיה כמעט נשכח לפני כן.
+- מחלוקת שנרשמה במחקר: מקורות חלוקים בחלקם בפרטי התאריכים והנסיבות של ביקוריה הראשונים באי ווארד.
+- מחלוקת שנרשמה במחקר: מחלוקת פרשנית על מידת הקשר של השיר ליהודים מול המהגרים בכלל.

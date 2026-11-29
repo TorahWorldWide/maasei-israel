@@ -1,0 +1,298 @@
+# דף מידע: ג'וזף גיטלר אסף ארוחות עודפות מאולמות אירועים בסובארו שלו, ומזה צמחה לקט ישראל
+
+`leket-israel-food-rescue` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (64)
+
+- **c1** ג'וזף גיטלר עלה לישראל מניו יורק בשנת 2000 ועד מהרה התוודע לנתוני העוני במדינה.
+  - ציטוט: „Joseph Gitler immigrated to Israel from New York in 2000 and soon became acquainted with the statistics of poverty in the State of Israel.“
+  - [Leket Israel, About the Organization](https://www.leket.org/en/about-leket/) · שורה 8 · confirmed
+- **c4** ב-2003 החל גיטלר, מהגר חדש מניו יורק, להציל ארוחות מאולמות אירועים כמבצע התנדבותי של איש אחד, כמענה לפרדוקס של רעב ועוני גוברים לצד בזבוז מזון משמעותי.
+  - ציטוט: „started rescuing meals from catering halls as a one-man volunteer operation to respond to the paradox of growing hunger and poverty in Israel“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 9 · confirmed
+- **c23** ב-2010 התמזגה "משולחן לשולחן" עם בנק המזון של לקט והפכה ללקט ישראל – הבנק הלאומי למזון.
+  - ציטוט: „In 2010, Table to Table merged with The Leket Food Bank to become Leket Israel – the National Food Bank.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 37 · confirmed
+- **c5** לפי כתבה, גיטלר הוא יהודי יליד אמריקה שעלה לישראל ב-2000 והתיישב ברעננה.
+  - ציטוט: „Gitler, a 36-year-old American-born Jew, made aliyah in 2000 and settled in the affluent city of Ra’anana“
+  - [eJewishPhilanthropy, Fighting Hunger Through Food Rescue](https://ejewishphilanthropy.com/fighting-hunger-through-food-rescue/) · שורה 9 · confirmed
+- **c3** גיטלר החל להציל ארוחות מאולמות אירועים ומקפטריות של חברות, מתוך מכונית הסובארו שלו.
+  - ציטוט: „Joseph Gitler started rescuing meals from catering halls and corporate cafeterias out of his Subaru car.“
+  - [Leket Israel, History of Leket Israel](https://www.leket.org/en/leket-history/) · שורה 3 · confirmed
+- **c6** לפי הכתבה, לקט הוא ארגון ישראלי המשתמש באסטרטגיה של הצלת מזון.
+  - ציטוט: „Leket is an Israeli organization that employs a hunger-fighting strategy called food rescue“
+  - [eJewishPhilanthropy, Fighting Hunger Through Food Rescue](https://ejewishphilanthropy.com/fighting-hunger-through-food-rescue/) · שורה 7 · confirmed
+- **c30** ב-2024 הצילה לקט שני מיליון ארוחות מבושלות מבסיסי צה"ל, מלונות וחברות קייטרינג, ואספה 31,402 טונות תוצרת חקלאית.
+  - ציטוט: „In 2024, it rescued 2 million cooked meals from IDF bases, hotels, and catering companies, and collected 31,402 tons (69.1 million pounds) of agricultural produce.“
+  - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · שורה 62 · confirmed
+- **c2** בשנת 2003 הוקם "משולחן לשולחן", המבשר של לקט ישראל, במטרה להציל מזון עודף, למנוע בזבוז ולסייע בפתרון בעיית הביטחון התזונתי.
+  - ציטוט: „In 2003, Table to Table, the precursor to Leket Israel, was established with the goal of rescuing nutritious surplus food, preventing food waste and helping to eliminate the problem of food insecurity.“
+  - [Leket Israel, About the Organization](https://www.leket.org/en/about-leket/) · שורה 9 · confirmed
+- **c19** לפי לקט, היא מצילה תוצרת חקלאית מיותר מ-700 חקלאים ברחבי הארץ.
+  - ציטוט: „Today, we rescue agricultural produce from over 700 farmers throughout the country.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 29 · confirmed
+- **c13** לפי כתבה, גיטלר זעזע מכמות המזון המבוזבז שראה בחתונות ובחגיגות אחרות.
+  - ציטוט: „was shocked at the amount of food waste he saw at weddings and other celebrations“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · שורה 5 · confirmed
+- **c8** במסעו בארץ למד גיטלר שמזון הולך לאיבוד, שאין מאמץ לאומי מתואם להצלתו, ושהגורמים האחראים מוכנים לתרום אותו.
+  - ציטוט: „Everywhere he went, he learned that food was going to waste, that there was no coordinated national effort to save such food and bring it to the people who needed it“
+  - [JTA](https://www.jta.org/?p=1785961) · שורה 9 · confirmed
+- **c11** גיטלר סיפר שבארגונים העוסקים במזון כמעט איש לא חשב מה עושים במזון עודף או פגום.
+  - ציטוט: „What do we do with excess food? With damaged food? No one was thinking about it“
+  - [Canadian Jewish News, Food bank does more than fill bellies](https://thecjn.ca/news/food-bank-fill-bellies) · שורה 15 · confirmed
+- **c12** גיטלר נסע לקנדה ללמוד את פעילות Second Harvest, בנק מזון לאומי.
+  - ציטוט: „He went to Canada to study the operations of Second Harvest, a national food bank.“
+  - [JTA](https://www.jta.org/?p=1785961) · שורה 11 · confirmed
+- **c14** לול תרנגולות ישן הוסב למחסן הראשון של לקט, ובו חמישה מקררים סטנדרטיים.
+  - ציטוט: „An old chicken coop was converted into Leket’s first warehouse. The open space contained 5 standard sized refrigerators.“
+  - [Leket Israel, History of Leket Israel](https://www.leket.org/en/leket-history/) · שורה 5 · confirmed
+- **c53** גיטלר אמר שמהיום הראשון הוחלט שלקט מחלקת מזון לארגונים ולא מאכילה את העניים ישירות.
+  - ציטוט: „From day one, we made a decision to distribute that food to agencies who feed the poor, so we don't feed the poor directly“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 58 · confirmed
+- **c64** לפי לקט, המיקוד היחיד שלה הוא הצלת מזון בריא עודף והעברתו לנזקקים דרך עמותות שותפות.
+  - ציטוט: „Leket Israel’s sole focus is rescuing healthy, surplus food and delivering it to those in need through partner nonprofit organizations.“
+  - [Leket Israel, About the Organization](https://www.leket.org/en/about-leket/) · שורה 2 · confirmed
+- **c58** גיטלר אמר שהארגונים השותפים קטנים ומתקשים, ועלות מזון גדולה נעלמת מתקציבם.
+  - ציטוט: „The agencies we work with are small and struggling, and suddenly a large drain on their key budget disappears,“
+  - [Jerusalem Post, Joseph Gitler profile](https://www.jpost.com/israel-news/culture/8-days-of-olim-shining-their-light-on-israel-joseph-gitler-517705) · שורה 34 · confirmed
+- **c55** ב-2007 הצטרף ללקט היזם גידי כרוך עם כישורים לוגיסטיים, ונחשב נקודת מפנה.
+  - ציטוט: „A major turning point came in 2007, when hi-tech entrepreneur Gidi Kroch joined Leket upon his return from the US, bringing onboard his logistical skills.“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · שורה 7 · confirmed
+- **c15** ב-2014 שריפה במערכת החשמל של המרכז הלוגיסטי של לקט כילתה את הבניין על כל תכולתו.
+  - ציטוט: „In 2014, a fire in the electrical system of the Leket Israel Logistics Center consumed the building along with everything inside.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 16 · confirmed
+- **c16** לאחר השריפה עברה לקט למקום זמני ברמות השבים וחזרה לפעול תוך שלושה ימים.
+  - ציטוט: „we moved to a temporary location not too far away in Ramot Hashavim and were back up and running within 3 days“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 16 · confirmed
+- **c17** ב-2014 ההנהגה הבכירה של צה"ל פנתה ללקט וביקשה סיוע בעקבות כמות המזון העצומה הנזרקת.
+  - ציטוט: „the IDF General Staff of 20 senior officers presented to Leket Israel on the staggering amount of food being thrown away and asked for assistance“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 41 · confirmed
+- **c18** לפי לקט, צה"ל נותר עד היום תורם המזון המבושל הגדול ביותר שלה.
+  - ציטוט: „To this day, the IDF remains Leket Israel’s largest cooked food donor.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 41 · confirmed
+- **c20** בית הספר הראשון שקיבל מזון מבושל מלקט היה תיכון עתיד אופקים בדרום.
+  - ציטוט: „The first school to receive cooked food from Leket Israel was the Atid Ofakim High School in southern Israel.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 33 · confirmed
+- **c21** גיטלר סיפר שלקט שיתפה פעולה עם בסיס צבא ליד אופקים, וכ-150 ילדים משתתפים מדי יום בתוכנית אחר הצהריים.
+  - ציטוט: „we partnered with an army base that is close to Ofakim, where the school was, and we now have 150 kids in this after-school program every day“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 65 · confirmed
+- **c22** לדברי גיטלר, הילדים נשארים בבית הספר, חלקם ניגשים לבגרות ומשרתים ביחידות צבא טובות יותר.
+  - ציטוט: „The end result is that these kids are now staying and some of them are doing Bagrut (matriculation) and going to better army units.“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 66 · confirmed
+- **c60** נועם לוזן, תלמיד שקיבל מזון מבושל מלקט, סיפר שארוחות בריאות סייעו לו לסיים לימודים ולהתגייס לצה"ל.
+  - ציטוט: „He shared that having healthy, nurturing meals helped him finish his studies and enlist in the IDF.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 35 · confirmed
+- **c57** באילת משתתפים בתוכנית 19 מלונות, ומדי יום מחולקות בעיר אלף ארוחות מוצלות.
+  - ציטוט: „In Eilat alone, 19 hotels participate in the program, and a thousand rescued meals are distributed daily in the city.“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · שורה 18 · confirmed
+- **c39** לקט מפיקה מרקים מעודפי תוצרת חקלאית ומחלקה אותם לנזקקים, בעיקר לקשישים.
+  - ציטוט: „Production of a variety of high-quality soups made from surplus agricultural produce, distributed to people in need, primarily the elderly.“
+  - [Leket Israel, History of Leket Israel](https://www.leket.org/en/leket-history/) · שורה 37 · confirmed
+- **c40** לפי כתבה, כמעט 100 אלף יחידות מרק חולקו לקשישים נזקקים.
+  - ציטוט: „To date, almost 100,000 half-liter soup units have been distributed and delivered to needy elderly.“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · שורה 22 · confirmed
+- **c38** ב-2020 בעקבות הקורונה החלה לקט תוכנית רכישת ארוחות מקייטרינג והעברתן ישירות לקשישים תושבי בית.
+  - ציטוט: „Leket began partnering with caterers and started a meal purchase program providing direct service delivery to housebound elderly“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 56 · confirmed
+- **c37** עם פרוץ מלחמת חרבות ברזל עברה לקט למצב חירום לתמיכה בתושבי הדרום, מפונים, חקלאים ועמותות.
+  - ציטוט: „Following the outbreak of the Swords of Iron War in October, Leket shifted to emergency mode to support residents of the South, evacuees, farmers, nonprofits, and others in need.“
+  - [Leket Israel, History of Leket Israel](https://www.leket.org/en/leket-history/) · שורה 41 · confirmed
+- **c36** לפי טיימס אוף ישראל, בחודשי המלחמה הראשונים אבדו 228 אלף טונות תוצרת חקלאית.
+  - ציטוט: „During the first months of the war, 228,000 tons of agricultural produce were lost as fields were declared closed military zones“
+  - [Times of Israel, food waste report](https://www.timesofisrael.com/annual-food-waste-amounts-to-thousands-of-shekels-per-household-report/) · שורה 15 · confirmed
+- **c24** ב-23 באוקטובר 2018, לאחר 10 שנות לובינג נרחב, עבר חוק מתן מזון במליאת הכנסת.
+  - ציטוט: „On October 23 rd, 2018, after 10 years of extensive lobbying, the Food Donation Act was passed in the Knesset plenary.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 51 · confirmed
+- **c26** תיקון לחוק מתן מזון מחייב גופים ציבוריים ומוסדות ממשלה לתרום עודפי מזון לארגונים לחלוקה לאוכלוסיות מוחלשות.
+  - ציטוט: „requiring public bodies and government institutions to donate their surplus food to aid organizations for distribution to vulnerable populations“
+  - [Leket Israel, History of Leket Israel](https://www.leket.org/en/leket-history/) · שורה 43 · confirmed
+- **c27** הדו"ח הראשון על בזבוז והצלת מזון בישראל פורסם ב-2016 בשיתוף BDO.
+  - ציטוט: „Leket Israel’s first Food Waste and Rescue Report was published in 2016, in collaboration with BDO.“
+  - [Leket Israel, 20 years of rescuing fresh, nutritious food](https://www.leket.org/en/?p=47496) · שורה 49 · confirmed
+- **c31** לפי הדו"ח, ב-2024 זרקה ישראל 2.6 מיליון טונות מזון בשווי 26.2 מיליארד שקל, 39% מכלל המזון שיוצר.
+  - ציטוט: „In 2024, Israel discarded 2.6 million tons of food worth NIS 26.2 billion (USD $7B), equal to 39% of all food produced in the country“
+  - [Leket Israel with BDO, 10th Annual Food Waste and Rescue Report](https://www.leket.org/en/food-waste-and-rescue-report/) · שורה 7 · confirmed
+- **c33** כמחצית מהמזון המבוזבז ניתנת להצלה וראויה לאכילה, בשווי של כ-9.9 מיליארד שקל.
+  - ציטוט: „roughly half of it is rescuable and suitable for consumption, valued at approximately NIS 9.9 billion (USD $2.7b)“
+  - [Leket Israel with BDO, 10th Annual Food Waste and Rescue Report](https://www.leket.org/en/food-waste-and-rescue-report/) · שורה 12 · confirmed
+- **c32** לפי הדו"ח, כ-1.5 מיליון תושבים, כ-485 אלף משקי בית, חיים באי-ביטחון תזונתי.
+  - ציטוט: „about 1.5 million residents in Israel, roughly 485,000 households, live with food insecurity“
+  - [Leket Israel with BDO, 10th Annual Food Waste and Rescue Report](https://www.leket.org/en/food-waste-and-rescue-report/) · שורה 7 · confirmed
+- **c34** לפי הדו"ח, כל שקל המושקע בהצלת מזון מניב 10.7 שקלים בערך כלכלי.
+  - ציטוט: „every NIS invested in food rescue generates NIS 10.7 in economic value.“
+  - [Leket Israel with BDO, 10th Annual Food Waste and Rescue Report](https://www.leket.org/en/food-waste-and-rescue-report/) · שורה 19 · confirmed
+- **c35** לפי לקט, מאז דו"ח מבקר המדינה ב-2015 היא הובילה שינוי משמעותי במדיניות ובמודעות הציבורית.
+  - ציטוט: „Since the publication of the State Comptroller’s report in 2015, which highlighted the lack of comprehensive government policy on the subject, Leket has led significant change in both policy and public awareness.“
+  - [Leket Israel with BDO, 10th Annual Food Waste and Rescue Report](https://www.leket.org/en/food-waste-and-rescue-report/) · שורה 8 · confirmed
+- **c52** ב-2025 השיקה הממשלה לראשונה תוכנית לאומית להפחתת אובדן מזון בהובלת המשרד להגנת הסביבה.
+  - ציטוט: „In 2025, for the first time, the government launched a national plan to reduce food loss, led by the Ministry of Environmental Protection in cooperation with the Ministry of Agriculture.“
+  - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · שורה 54 · confirmed
+- **c44** גיטלר אמר שלקט מזינה לא רק יהודים אלא גם מוסלמים, דרוזים, בדואים ופליטים אפריקאים.
+  - ציטוט: „we're talking about feeding not just Jews but Muslims, Druze, Bedouins, African refugees living in Tel Aviv“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 172 · confirmed
+- **c45** לפי כתבה, 20 מעובדות לקט הן נשים ערביות-ישראליות שמרוויחות מעל שכר המינימום ובעלות הטבות בריאות מלאות.
+  - ציטוט: „20 members of its paid staff are Israeli-Arab women who for the first time are earning more than the minimum wage and have full health benefits“
+  - [eJewishPhilanthropy, Fighting Hunger Through Food Rescue](https://ejewishphilanthropy.com/fighting-hunger-through-food-rescue/) · שורה 12 · confirmed
+- **c7** גיטלר אמר שהארגון נתפס בעיני לא-יהודים כארגון יהודי, אך הוא רוצה שיחשבו עליו כארגון ישראלי.
+  - ציטוט: „but we really want people to think of us as an Israeli organization“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 174 · confirmed
+- **c28** לפי אתר לקט, ב-2025 שותפות הארגון מעבירות מזון ל-470,000 ישראלים נזקקים בשבוע.
+  - ציטוט: „346 nonprofit partner agencies that receive food from Leket Israel and deliver it to 470,000 Israelis in need per week“
+  - [Leket Israel, About the Organization](https://www.leket.org/en/about-leket/) · שורה 23 · confirmed
+- **c29** לפי כתבה בחסות לקט, ב-2024 סיפקה לקט מזון מזין ליותר מ-415,000 אנשים בשבוע.
+  - ציטוט: „In 2024, Leket Israel provided nutritious food to over 415,000 people every week.“
+  - [Ynetnews, From waste to rescue: How Leket Israel is nourishing a nation](https://www.ynetnews.com/article/byg0g11vqgx) · שורה 52 · confirmed
+- **c62** לפי כתבה מ-2017, לקט מספקת מזון ליותר מ-175,000 איש בשבוע.
+  - ציטוט: „Leket provides food for more than 175,000 people per week in its quest to aid the quarter of Israel's population that lives below the poverty line.“
+  - [Jerusalem Post, Joseph Gitler profile](https://www.jpost.com/israel-news/culture/8-days-of-olim-shining-their-light-on-israel-joseph-gitler-517705) · שורה 31 · confirmed
+- **c63** לפי גיטלר, כ-140,000 איש, כולל דרוזים, בדואים ונוצרים, נהנים מלקט מדי שבוע.
+  - ציטוט: „About 140,000 people, including Druze, Bedouins and Christians, benefit each week from Leket Israel’s largesse, Gitler said.“
+  - [JTA](https://www.jta.org/?p=1785961) · שורה 25 · confirmed
+- **c41** ב-2014 זכה גיטלר בפרס בונה ציון של נפש בנפש בקטגוריית קהילה וארגונים ללא כוונת רווח.
+  - ציטוט: „In 2014, Gitler was a recipient of the Nefesh B'Nefesh Bonei Zion Prize for Community and Non-Profit.“
+  - [Jerusalem Post, Joseph Gitler profile](https://www.jpost.com/israel-news/culture/8-days-of-olim-shining-their-light-on-israel-joseph-gitler-517705) · שורה 33 · confirmed
+- **c43** גידי כרוך נבחר ב-2020 לאחד היהודים המשפיעים בעולם.
+  - ציטוט: „Kroch, who was chosen as one of the most influential Jews worldwide in 2020, described the chairman Gitler as“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · שורה 8 · confirmed
+- **c46** גיטלר קרא לממשלה להגדיל את מימונה ללקט, הנע כיום סביב 5-10% מהתקציב השנתי.
+  - ציטוט: „He urges the new government to increase its funding of Leket, which is currently 5-10% of its 14 million dollar annual budget.“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 33 · confirmed
+- **c49** לפי כתבה בחסות לקט, ישראל מדורגת אחרונה בין מדינות ה-OECD ביישום מדיניות להצלת מזון.
+  - ציטוט: „ישראל מדורגת אחרונה מבין מדינות ה־OECD בכל הקשור ליישום מדיניות להצלת מזון.“
+  - [Ynet, כתבה על לקט ישראל](https://www.ynet.co.il/article/s1jkizvuo) · שורה 69 · confirmed
+- **c56** לפי דו"ח, סגירת פער הביטחון התזונתי באמצעות שוברים או רכישה ישירה תעלה לממשלה 4.3 מיליארד שקל בשנה.
+  - ציטוט: „To fully close the food insecurity gap in Israel through food stamps or direct food purchases, the government would need to spend NIS 4.3 billion ($1.2b) annually.“
+  - [Ynetnews, From waste to rescue: How Leket Israel is nourishing a nation](https://www.ynetnews.com/article/byg0g11vqgx) · שורה 56 · confirmed
+- **c50** מנכ"ל לקט גידי כרוך כינה את ממצאי הדו"ח "כישלון לאומי" ללא הצדקה מוסרית, סביבתית, חברתית או כלכלית.
+  - ציטוט: „Gidi Kroch, CEO of Leket Israel, called the findings a “national failure with no moral, environmental, social, or economic justification.”“
+  - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · שורה 56 · confirmed
+- **c51** חן הרצוג מ-BDO כינה את היעדר תקציב להצלת מזון "כישלון מתמשך" וקרא לכלול מימון בתקציב 2026.
+  - ציטוט: „He called the lack of budget allocation for food rescue “an ongoing failure” and urged the government to include funding for the plan in the 2026 state budget.“
+  - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · שורה 61 · confirmed
+- **c47** גיטלר העריך ב-2019 שמימון הממשלה יהיה כ-5% עד 7% מהתקציב.
+  - ציטוט: „In 2019, I think the percentage of government funding will be about 5-7%.“
+  - [Jerusalem Post, Jerusalem Report, Feeding Israel's hungry](https://jpost.com/jerusalem-report/feeding-israels-hungry-584853) · שורה 75 · confirmed
+- **c65** הכרה: נציגת ישראל ברשת העולמית לבנקי מזון, מ-2011
+  - ציטוט: „GFN Certified Member since 2011“
+  - [The Global FoodBanking Network: Israel (Leket Israel)](https://www.foodbanking.org/global-reach/israel/) · שורה 5 · confirmed
+- **c66** חברות קייטרינג זרקו כמויות עצומות של אוכל בסוף אירועים.
+  - ציטוט: „We would go to weddings and celebrations of friends and see how much food was being thrown away“
+  - [Aish: Rescuing Israel's Wasted Food](https://aish.com/rescuing-israels-wasted-food/) · שורה 17 · confirmed
+- **c68** החוק פוטר תורמי מזון, עמותות, עובדיהן ומתנדביהן מאחריות פלילית ואזרחית, בתנאי שהם עומדים בדרישות בטיחות המזון שקבע משרד הבריאות.
+  - ציטוט: „from criminal and civil liability, provided they adhere to the food safety requirements set forth by the Ministry of Health“
+  - [Yeshiva World News: Knesset Passes Food Donation Act](https://www.theyeshivaworld.com/?p=1609356) · שורה 6 · confirmed
+- **c69** החוק פוטר תורמי מזון, עמותות, עובדיהן ומתנדביהן מאחריות פלילית ואזרחית, בתנאי שהם עומדים בדרישות בטיחות המזון שקבע משרד הבריאות.
+  - ציטוט: „absolves food donors, non-profit organizations and staff and volunteers at the non-profit organizations“
+  - [Yeshiva World News: Knesset Passes Food Donation Act](https://www.theyeshivaworld.com/?p=1609356) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי כתבה משנת 2011, 20 מהעובדות בשכר בלקט היו נשים ערביות-ישראליות שהרוויחו לראשונה מעל שכר המינימום והיו להן הטבות בריאות מלאות.
+  - ציטוט: „April 26, 2011“
+  - [eJewishPhilanthropy, Fighting Hunger Through Food Rescue](https://ejewishphilanthropy.com/fighting-hunger-through-food-rescue/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי כתבה משנת 2022, באילת השתתפו בתוכנית 19 מלונות, ומדי יום חולקו בעיר אלף ארוחות מוצלות.
+  - ציטוט: „In Eilat alone, 19 hotels participate in the program, and a thousand rescued meals are distributed daily in the city.“
+  - [Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank](https://jpost.com/jerusalem-report/article-702792) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-22 באוקטובר 2018, אחרי 10 שנים של לובינג נרחב, עבר חוק עידוד תרומות מזון במליאת הכנסת.
+  - ציטוט: „22 באוקטובר 2018“
+  - [Reshumot, Sefer HaChukim 2752, חוק עידוד תרומות מזון, התשע"ט-2018, 29 October 2018](https://fs.knesset.gov.il/20/law/20_lsr_518938.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** מנכ"ל לקט, גידי כרוך, כינה את ממצאי הדו"ח השנתי העשירי של לקט ו-BDO, על נתוני 2024, "כישלון לאומי", בלי הצדקה מוסרית, סביבתית, חברתית או כלכלית.
+  - ציטוט: „10th Annual Food Waste and Rescue Report by Leket Israel and BDO“
+  - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · audit 2026-11-27 · confirmed
+
+## מקורות (18)
+
+- **src1** Leket Israel, About the Organization · organisation · https://www.leket.org/en/about-leket/
+- **src2** Leket Israel, 20 years of rescuing fresh, nutritious food · organisation · https://www.leket.org/en/?p=47496
+- **src3** eJewishPhilanthropy, Fighting Hunger Through Food Rescue · press · https://ejewishphilanthropy.com/fighting-hunger-through-food-rescue/
+- **src4** Leket Israel, History of Leket Israel · organisation · https://www.leket.org/en/leket-history/
+- **src5** Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry · press · https://www.ynetnews.com/article/hkua2hfzzx
+- **src7** Jerusalem Post, Jerusalem Report, Leket: Israel's National Food Bank · press · https://jpost.com/jerusalem-report/article-702792
+- **src8** JTA · press · https://www.jta.org/?p=1785961
+- **src9** Canadian Jewish News, Food bank does more than fill bellies · press · https://thecjn.ca/news/food-bank-fill-bellies
+- **src10** Jerusalem Post, Jerusalem Report, Feeding Israel's hungry · press · https://jpost.com/jerusalem-report/feeding-israels-hungry-584853
+- **src11** Jerusalem Post, Joseph Gitler profile · press · https://www.jpost.com/israel-news/culture/8-days-of-olim-shining-their-light-on-israel-joseph-gitler-517705
+- **src12** Times of Israel, food waste report · press · https://www.timesofisrael.com/annual-food-waste-amounts-to-thousands-of-shekels-per-household-report/
+- **src13** Leket Israel with BDO, 10th Annual Food Waste and Rescue Report · organisation · https://www.leket.org/en/food-waste-and-rescue-report/
+- **src14** Ynetnews, From waste to rescue: How Leket Israel is nourishing a nation · press · https://www.ynetnews.com/article/byg0g11vqgx
+- **src15** Ynet, כתבה על לקט ישראל · press · https://www.ynet.co.il/article/s1jkizvuo
+- **src16** The Global FoodBanking Network: Israel (Leket Israel) · organisation · https://www.foodbanking.org/global-reach/israel/
+- **src17** Aish: Rescuing Israel's Wasted Food · press · https://aish.com/rescuing-israels-wasted-food/
+- **src18** Yeshiva World News: Knesset Passes Food Donation Act · press · https://www.theyeshivaworld.com/?p=1609356
+- **src9001** Reshumot, Sefer HaChukim 2752, חוק עידוד תרומות מזון, התשע"ט-2018, 29 October 2018 · official · https://fs.knesset.gov.il/20/law/20_lsr_518938.pdf
+
+## תמונות (21)
+
+- **m1** מתנדבים בכפפות אריזה מניחים ומסדרים קרטונים במחסן, במהלך אריזת תרומות מזון לקראת ראש השנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_10.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m2** השגריר נידס מחזיק שקית תוצרת במחסן של לקט ישראל, מעל ארגז גדול מלא שקיות ירקות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_15.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m3** שני גברים מעבירים זה לזה קרטונים בערימה במחסן של לקט ישראל, מתחת לשלט הארגון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_22.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m4** גבר בחולצה כחולה מרים ארגז תפוחים מערימת ארגזי פירות במחסן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_17.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m5** גבר בחולצה כחולה מחייך ומחזיק רימון מול טלפון שמצלם אותו, ומאחוריו שלט לקט ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_26.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m6** קבוצה של חמישה אנשים מצטלמת ברגע אחד מול שלט לקט ישראל, מעל ארגזי רימונים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_23.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m7** גבר בחולצה כחולה משוחח עם עובדת לקט ישראל ליד ארגז גדול של שקיות ירקות, וצלם מאחוריהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_14.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m8** חמישה גברים מחזיקים שקי תפוחי אדמה במחסן, מתחת לשלט תודה לחקלאים ולשותפים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_12.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m9** קבוצת מתנדבות בכפפות מחזיקות שקיות תוצרת ומצטלמות ליד ארגז ירוק גדול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_07.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m10** אנשים צועדים במחסן של לקט ישראל מתחת ללוגו הארגון, וגבר בחולצה שחורה צוחק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_03.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m11** שני גברים מצטלמים מחובקים מחוץ למחסן, ובו ארגזים אדומים וארגזי פירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_02.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m12** שלושה גברים מחזיקים שקי תפוחי אדמה במחסן, וברקע ערימות תוצרת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_11.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m13** גבר בחולצה כחולה מסתכל בתוך שקית עם לוגו לקט ישראל, ואנשים עומדים סביבו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_25.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m14** שני גברים מחייכים ומחזיקים שקי תפוחי אדמה, ומאחוריהם ערימות שקים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_09.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m20** שני גברים לוחצים ידיים מול מרכז הלוגיסטיקה של לקט ישראל, ליד ערימות ארגזים אדומים וארגזי פירות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_01.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m21** שיחה במחסן של לקט ישראל, מתחת לשלט הארגון, כשעובדים עומדים ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_04.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m23** אורחים צועדים במסדרון המחסן של לקט ישראל, ומאחוריהם תצלום ענק של שדה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_06.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m24** גברים בוחנים תפוחי אדמה אדומים בארגז עץ גדול במחסן של לקט ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_08.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m25** גבר בחולצה כחולה שולף שקיות סלק מארגז גדול במחסן של לקט ישראל, וצלם מאחוריו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_13.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m26** שני גברים מחייכים מעל ארגז תפוחים במחסן של לקט ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_16.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m27** שני גברים משוחחים מעל ארגז רימונים, מתחת לשלט תודה לחקלאים ולשותפים במחסן לקט ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ambassador_Nides_volunteers_at_Leket_Israel._The_Ambassador_packaged_food_donations_for_needy_families_in_Israel_for_Rosh_HaShana._September_20%2C_2022_18.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m15** דיווח של ILTV Israel News מסיור מאחורי הקלעים בלקט ישראל, ארגון הצלת המזון הגדול בישראל. · https://www.youtube.com/watch?v=KYcao1PbzCw · ILTV Israel News
+- **m16** דיווח של ILTV על שיתוף הפעולה בין לקט ישראל לא.ד.י טכנולוגיות להארכת חיי המדף של ירקות שניצלו והפיכתם למנות. · https://www.youtube.com/watch?v=hG7cw2DU100 · ILTV Israel News
+- **m17** ראיון של מנכ"ל לקט ישראל גידי כרוך בערוץ 20 על הארגון והרעיון שמאחורי הצלת מזון. · https://www.youtube.com/watch?v=bMHD22ORUB4 · Leket Israel
+- **m18** נשיא המדינה, עובדי בית הנשיא ואנשי לקט ישראל, ובהם ג'וזף גיטלר וגידי כרוך, אורזים חבילות מזון למשפחות נזקקות לקראת פסח. · https://www.youtube.com/watch?v=wUg7KYIn6GU · ראובן (רובי) ריבלין - נשיא מדינת ישראל ה-10
+- **m19** ראיון של הידברות עם ג'וזף גיטלר, מייסד לקט ישראל, על העברת פירות וירקות לנזקקים לפני שהם נזרקים. · https://www.youtube.com/watch?v=NOE11t3JkIw · הידברות
+
+## מחלוקות (3)
+
+- כמה אנשים מקבלים מזון דרך לקט בשבוע היום?
+  - אתר לקט: ב-2025 השותפות של הארגון מעבירות מזון ל-470,000 ישראלים נזקקים בשבוע ‹c28›
+  - כתבה בחסות לקט: ב-2024 סיפקה לקט מזון ליותר מ-415,000 אנשים בשבוע ‹c29›
+- כמה אנשים נהנו מלקט בשבוע, בשנים קודמות?
+  - כתבה מ-2017: יותר מ-175,000 איש בשבוע ‹c62›
+  - גיטלר: כ-140,000 איש בשבוע, כולל דרוזים, בדואים ונוצרים ‹c63›
+- איזה חלק מהתקציב מגיע מהממשלה?
+  - גיטלר העריך ב-2019: כ-5% עד 7% מהתקציב ‹c47›
+  - גיטלר, כשקרא להגדיל את המימון: סביב 5-10% מהתקציב השנתי ‹c46›
+
+## מה לא נמצא
+
+- הדף לא יודע מתי בדיוק נסע גיטלר לקנדה ללמוד את Second Harvest
+- לול תרנגולות ישן הוסב למחסן הראשון של לקט, ובו חמישה מקררים בגודל סטנדרטי.
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: שנת עלייתו של גיטלר לישראל: 1999, 2000 או 2001, לפי המקור
+- מחלוקת שנרשמה במחקר: מספרי העובדים, הרכבים והמתנדבים משתנים בין פרופילים משנים שונות
+- מחלוקת שנרשמה במחקר: דוחות בזבוז המזון הם של לקט עצמה, בהכנת BDO, והנתונים הם הערכות

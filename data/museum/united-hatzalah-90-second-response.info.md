@@ -1,0 +1,313 @@
+# דף מידע: אלי ביר הקים את איחוד הצלה: מתנדבים על אופנועים שמגיעים תוך דקות ומטפלים בחינם
+
+`united-hatzalah-90-second-response` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (68)
+
+- **c16** לפי אתר הארגון, אלי ביר נולד בישראל להורים אמריקנים, ובגיל צעיר היה עד לפיגוע הטרור הראשון שלו.
+  - ציטוט: „Eli was born in Israel to American parents, and at a young age, he witnessed his first terror attack.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 55 · confirmed
+- **c15** לפי אתר הארגון, אלי ביר הקים את איחוד הצלה ישראל ב-2006 והוא משמש כיום מייסד הארגון.
+  - ציטוט: „Eli founded United Hatzalah Israel in 2006 and currently serves as Founder“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 54 · confirmed
+- **c1** לפי האתר הרשמי של איחוד הצלה, הארגון הוא שירות הרפואה החירום ההתנדבותי העצמאי והלא-רווחי הגדול ביותר בישראל, המטפל בכל נזקק בחינם.
+  - ציטוט: „United Hatzalah is Israel’s largest independent, non-profit volunteer emergency medical service that serves anyone in need of care, entirely for free.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 5 · confirmed
+- **c43** ביר סיפר בראיון ל-Jewish Press שבגיל 16 היה באמבולנס בקריאה לילד בן שבע שנחנק מנקניקייה, ושלקח להם 21 דקות להגיע.
+  - ציטוט: „When I was 16, I was on an ambulance going to an emergency call for a seven-year-old boy choking on a hotdog.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 7 · confirmed
+- **c18** לפי אתר הארגון, כשביר הקים ב-2006 את איחוד הצלה באיחוד קבוצות הצלה מקומיות, חלקן בחרו שלא להצטרף לארגון הארצי החדש.
+  - ציטוט: „When Eli Beer founded United Hatzalah of Israel in 2006 by uniting the local Hatzalah groups across Israel, some chose not to join the new national organization.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 86 · confirmed
+- **c14** לפי אתר הארגון, איחוד הצלה הוקם על בסיס הערך היהודי של קדושת החיים ועל מודל "הצלה" המוכר הפועל בקהילות יהודיות בעולם.
+  - ציטוט: „United Hatzalah was established based on the Jewish value of the sanctity of life and on the well-known Hatzalah model, working within larger Jewish communities around the world.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 89 · confirmed
+- **c8** לפי אתר הארגון, מערכת הזימון מזהה מיד את המתנדבים הקרובים ביותר לאירוע ומזניקה אותם.
+  - ציטוט: „our dispatch system immediately identifies the volunteers closest to the incident and dispatches them to respond.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 9 · confirmed
+- **c35** לפי אתר הארגון, ביר הנהיג את ה"אמבולייק", אופנוע עם ציוד רפואי, שמתנדבים פזורים ברחבי הארץ משתמשים בו גם לצרכיהם היומיומיים.
+  - ציטוט: „These are used by volunteers who are dispersed throughout the country and can use the ambucycles for their daily needs“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 57 · confirmed
+- **c5** לפי אתר הארגון, מטרת איחוד הצלה היא להגיע לכל מטופל תוך 90 שניות מהקריאה במקרים שבהם הזמן קריטי, כמו התקף לב, שבץ, הלם אנפילקטי, חנק או דימום.
+  - ציטוט: „Our goal is to reach every patient within 90 seconds of a call where time is of the essence to save lives from a heart attack, stroke, anaphylactic shock, choking or bleeding.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 10 · confirmed
+- **c9** לפי אתר הארגון, איחוד הצלה מעניק טיפול רפואי חירום לכל אדם בישראל, ללא תשלום.
+  - ציטוט: „United Hatzalah provides emergency medical care to everyone and anyone in Israel, entirely free of charge.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 17 · confirmed
+- **c13** לפי אתר הארגון, איחוד הצלה משרת את כל תושבי ישראל, ובהם יהודים, נוצרים, מוסלמים ודרוזים.
+  - ציטוט: „We proudly serve all people in Israel, including Jews, Christians, Muslims, Druze, and others.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 7 · confirmed
+- **c2** לפי אתר הארגון (בגרסתו העדכנית), לאיחוד הצלה יותר מ-8,600 מתנדבים מוכשרים ברחבי ישראל ורשת של למעלה מ-1,800 כלי רכב לשעת חירום.
+  - ציטוט: „United Hatzalah has more than 8,600 trained volunteers across Israel, supported by a national network of over 1,800 emergency vehicles“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 13 · confirmed
+- **c37** לפי אתר הארגון, ביר זכה בפרסים רבים, ובהם יזם חברתי השנה בישראל ופרס הנשיא מידי הנשיא שמעון פרס.
+  - ציטוט: „He has received numerous awards, including Social Entrepreneur of the Year in Israel and the Israel President’s Prize from President Shimon Peres“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 59 · confirmed
+- **c50** לפי Algemeiner ב-2023, ביר היה בן חמש כשהיה עד לפיצוץ אוטובוס בפיגוע בשכונתו בירושלים.
+  - ציטוט: „Beer, 49, was five-years-old when he witnessed a bus explode during a terrorist attack in his neighborhood in Jerusalem“
+  - [Algemeiner, כתבה על אלי ביר ואיחוד הצלה](https://www.algemeiner.com/?p=659072) · שורה 4 · confirmed
+- **c42** לפי אשוקה, האמבולנס לקח יותר מעשרים דקות להגיע לילד בן 7 שנחנק מנקניקייה, בגלל עומסי תנועה.
+  - ציטוט: „Due to traffic and road congestion, the ambulance took over twenty minutes to get to the scene.“
+  - [Ashoka, המסע של אלי ביר](https://ashoka.org/en/story/revolutionizing-emergency-response-elis-journey) · שורה 5 · confirmed
+- **c44** ביר סיפר שהרופא גר במרחק שני בלוקים בלבד מהילד שנחנק, אך איש לא התקשר אליו.
+  - ציטוט: „The doctor lived only two blocks away, but no one called him.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 8 · confirmed
+- **c40** לפי אשוקה, עומסי התנועה בישראל הופכים את נסיעתו המהירה של רכב חירום לכמעט בלתי אפשרית.
+  - ציטוט: „Israel still faces issues of traffic congestion that make it nearly impossible for an emergency vehicle to travel quickly.“
+  - [Ashoka, פרופיל אלי ביר](https://www.ashoka.org/en/fellow/eli-beer) · שורה 6 · confirmed
+- **c38** לפי פרופיל של אשוקה על ביר, למדינת ישראל אין מערכת קריאות חירום מרכזית.
+  - ציטוט: „Despite the obvious risks of living in an often chaotic and dangerous area, the state has no centralized emergency call system.“
+  - [Ashoka, פרופיל אלי ביר](https://www.ashoka.org/en/fellow/eli-beer) · שורה 6 · confirmed
+- **c17** לפי אתר הארגון, ביר הוא אחד מ-15 מייסדי "הצלה ירושלים", שהוחלפה לימים לשם "הצלה ישראל".
+  - ציטוט: „Eli Beer is one of the 15 founders of Hatzalah Jerusalem, which was later renamed Hatzalah Israel.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 53 · confirmed
+- **c47** ביר סיפר שהארגון החל עם 15 מתנדבים ורעיון להגיב לקריאות חירום.
+  - ציטוט: „We started with 15 volunteers and the idea to respond to emergency calls.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 10 · confirmed
+- **c46** ביר סיפר שקנה סורקי משטרה כדי לקבל קריאות חירום ללא רשות.
+  - ציטוט: „So, I used the technique invented in Israel called chutzpah and bought police scanners to get their emergency calls without their permission.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 12 · confirmed
+- **c45** ביר סיפר שכשהציעו למד"א לחלוק קריאות חירום, איגוד העובדים סירב בתוקף וגירש אותם מהחדר.
+  - ציטוט: „We went to their union, but they adamantly refused. They threw us out of the room.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 11 · confirmed
+- **c52** מנכ"ל הארגון משה טייטלבאום סיפר לערוץ 7 שבמלחמת לבנון השנייה ב-2006 היו כ-300 מתנדבי הצלה ברחבי הארץ.
+  - ציטוט: „במלחמת לבנון השנייה, בשנת 2006, היו בערך 300 מתנדבי הצלה ברחבי הארץ.“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 12 · confirmed
+- **c53** לפי טייטלבאום, אלי ביר, נשיא הארגון, ראה שאיש לא מכיר את השני ותהה מדוע לא להתאחד ולהקים קבוצה אחת.
+  - ציטוט: „אלי ביר, נשיא הארגון, ראה שאף אחד לא מכיר את השני ותהה מדוע לא להתאחד ולהקים קבוצה אחת“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 12 · confirmed
+- **c33** לפי אתר הארגון, כל מגיב שמוזנק לחירום מטעם איחוד הצלה הוא מתנדב שאינו מקבל תגמול.
+  - ציטוט: „Every United Hatzalah responder who is dispatched to respond to an emergency is a volunteer who is trained by United Hatzalah and does not receive any compensation“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 69 · confirmed
+- **c58** לפי טייטלבאום, האופנועים מכוונים בעיקר לערים שיש בהן בעיות תנועה.
+  - ציטוט: „אנחנו מכוונים את האופנועים בעיקר לערים שיש בהן בעיות תנועה.“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 26 · confirmed
+- **c56** לפי טייטלבאום, הכוננים עושים קורס הכשרה של חצי שנה, פעמיים בשבוע, במסלול ערב.
+  - ציטוט: „יש כמובן את ההכשרה של הכוננים, שעושים קורס של חצי שנה פעמיים בשבוע במסלול ערב.“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 23 · confirmed
+- **c29** לפי אתר הארגון, איחוד הצלה רשום ומוסמך על ידי משרד הבריאות כגוף מענה רפואי חירום.
+  - ציטוט: „United Hatzalah is registered and certified by the Ministry of Health as an emergency medical response agency“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 72 · confirmed
+- **c36** לפי אתר הארגון, ביר היה הראשון ליישם מענה נפשי מיידי של מגיבים ראשונים אחרי אירועים טראומטיים, והקים את יחידת הפסיכוטראומה.
+  - ציטוט: „He was also the first to implement the concept of first responders providing immediate psychological support after traumatic incidents, founding the Psychotrauma Unit.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 58 · confirmed
+- **c78** ביר אמר ל-Jewish Press שמטרתו היא תגובה תוך 90 שניות בכל מקום בישראל.
+  - ציטוט: „My goal is a 90-second response everywhere in Israel. I won’t rest until that happens.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 36 · confirmed
+- **c76** לפי Jewish Link ב-2023, הביוגרפיה הרשמית "90 Seconds" נקראת כך משום חלומו של ביר להגיע לכל מקרה חירום בישראל בתוך 90 שניות או פחות.
+  - ציטוט: „to signify Beer’s dream of arriving at any medical emergency in Israel in 90 seconds or less.“
+  - [Jewish Link, הביוגרפיה הרשמית של אלי ביר](https://jewishlink.news/official-biography-of-eli-beer-founder-of-united-hatzalah-of-israel-to-be-released-march-16/) · שורה 5 · confirmed
+- **c3** לפי עמוד האודות של הארגון, איחוד הצלה מגיב ל-2,000 מקרי חירום רפואיים ביום, לרוב בתוך דקות, עם יעד של 90 שניות.
+  - ציטוט: „we respond to 2,000 medical emergencies per day, often arriving within minutes, with a goal of 90 seconds.“
+  - [United Hatzalah, About (האתר הרשמי)](https://israelrescue.org/about/) · שורה 2 · confirmed
+- **c71** לפי אשוקה, זמני התגובה ירדו מתחת לשלוש דקות, ובמטרופולינים גדולים הגיעו עד 90 שניות.
+  - ציטוט: „Emergency response times fell below three minutes and went as low as 90 seconds in major metro areas“
+  - [Ashoka, המסע של אלי ביר](https://ashoka.org/en/story/revolutionizing-emergency-response-elis-journey) · שורה 8 · confirmed
+- **c65** לפי אתר הארגון כפי שצוטט ב-Algemeiner ב-2023, זמן התגובה הממוצע קצר משלוש דקות ברחבי ישראל ו-90 שניות באזורים מטרופוליניים.
+  - ציטוט: „the organization’s average response time is less than 3 minutes across Israel and 90 seconds in metropolitan areas, according to its website.“
+  - [Algemeiner, כתבה על אלי ביר ואיחוד הצלה](https://www.algemeiner.com/?p=659072) · שורה 8 · confirmed
+- **c63** המתנדב נועם ליפשין סיפר שהגיע לאדם שהתמוטט במושב רגבה בתוך דקה וחצי ומצא אותו ללא דופק ונשימה.
+  - ציטוט: „הגעתי לשם בתוך דקה וחצי וראיתי אדם שוכב על הרצפה בלי דופק ונשימה“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 5 · confirmed
+- **c80** רפאל פוך, דובר הארגון, סיפר ל-JNS שבקריאה באפרת הוא ומתנדב נוסף היו המגיבים היחידים כ-40 דקות עד שהגיע אמבולנס.
+  - ציטוט: „I found myself and another United Hatzalah volunteer to be the only responders at the incident for some 40 minutes.“
+  - [JNS, איחוד הצלה מקדם את המטה ואת צי הרכבים](https://www.jns.org/united-hatzalah-advances-its-headquarters-and-life-saving-fleet-for-israels-70th/) · שורה 20 · confirmed
+- **c54** לפי טייטלבאום, בארגון מתנדבים חילונים, חרדים, דתיים, ערבים ודרוזים הפועלים יחד.
+  - ציטוט: „כי יש לנו היום מתנדבים חילונים, חרדים, דתיים, ערבים, דרוזים“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 13 · confirmed
+- **c55** לפי טייטלבאום, בתחילת הדרך התנדבות נשים לא הייתה מקובלת בציבור החרדי.
+  - ציטוט: „בהתחלה הייתה בעיה עם נשים, זה לא היה מקובל בציבור החרדי.“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 19 · confirmed
+- **c61** לפי טייטלבאום, עלות החזקת כל מתנדב היא עשרות אלפי שקלים בשנה.
+  - ציטוט: „העלות של כל מתנדב היא עשרות אלפי שקלים בשנה.“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · שורה 47 · confirmed
+- **c23** לפי אתר הארגון, ב-2023 רשם איחוד הצלה ישראל תמיכה בסך 144 מיליון דולר (533 מיליון ש"ח) לפי תקני חשבונאות ישראליים.
+  - ציטוט: „In 2023, United Hatzalah Israel (the operating organization on the ground) recorded $144M (533M ILS) of support under Israeli accounting standards.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 26 · confirmed
+- **c24** לפי אתר הארגון, התמיכה הממשלתית והעירונית בארגון ב-2023 הסתכמה ב-2.6 מיליון דולר (9.5 מיליון ש"ח).
+  - ציטוט: „government and municipal support ($2.6M / 9.5M ILS in 2023)“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 28 · confirmed
+- **c26** לפי אתר הארגון ודיווחי Charity Navigator, מעל 85% מההוצאות של Friends of United Hatzalah בשלוש השנים עד סוף 2024 הוקדשו לפעילות מצילת חיים.
+  - ציטוט: „our program expense ratio shows that over 85% of our spending over the past three years has supported supported lifesaving operations“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 32 · confirmed
+- **c19** לפי אתר הארגון, ב-7 באוקטובר יותר מ-1,500 מתנדבי איחוד הצלה עזבו את משפחותיהם ומיהרו לאזורים שהותקפו.
+  - ציטוט: „On October 7th, over 1,500 United Hatzalah volunteers left their families and rushed to the areas under attack.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 75 · confirmed
+- **c22** לפי אתר הארגון, נהלים רשמיים הגבילו כניסה למקומות מסוימים ב-7 באוקטובר, ובכל זאת מתנדבי איחוד הצלה נכנסו כדי להציל חיים.
+  - ציטוט: „While official protocols restricted entry into certain locations, UH volunteers felt compelled to act and selflessly went in to save lives.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 76 · confirmed
+- **c20** לפי אתר הארגון, מתנדבי איחוד הצלה טיפלו ביותר מ-3,000 נפגעים ב-7 באוקטובר ובימים שאחריו.
+  - ציטוט: „treating over 3,000 victims on that day and in the days that followed“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 56 · confirmed
+- **c21** לפי אתר הארגון, שני מתנדבי איחוד הצלה נהרגו בעת שטיפלו בנפגעים ב-7 באוקטובר.
+  - ציטוט: „2 United Hatzalah volunteers were killed while treating victims“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 77 · confirmed
+- **c34** לפי אתר הארגון, איחוד הצלה שלח צוותי מתנדבים לחו"ל באסונות גדולים, ובהם המלחמה באוקראינה, רעידות האדמה בטורקיה ובמרוקו ואסונות בנפאל ובפוארטו ריקו.
+  - ציטוט: „it has sent volunteer teams abroad during major crises, including the war in Ukraine, the earthquakes in Turkey and Morocco, and disasters in Nepal and Puerto Rico“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 79 · confirmed
+- **c67** לפי Algemeiner ב-2023, מתנדבי הארגון היו לאחרונה בטורקיה לסייע אחרי רעידת האדמה של החודש הקודם.
+  - ציטוט: „they were most recently in Turkey to help in the aftermath of last month’s deadly earthquake“
+  - [Algemeiner, כתבה על אלי ביר ואיחוד הצלה](https://www.algemeiner.com/?p=659072) · שורה 13 · confirmed
+- **c68** לפי ביר, מתנדבי איחוד הצלה בטורקיה התמודדו עם איומי ביטחון מצד תושבים מתוסכלים שקרוביהם נותרו נעדרים.
+  - ציטוט: „United Hatzalah volunteers also faced security threats from residents who were getting frustrated as their family members remained missing.“
+  - [Algemeiner, כתבה על אלי ביר ואיחוד הצלה](https://www.algemeiner.com/?p=659072) · שורה 14 · confirmed
+- **c77** לפי Jewish Press, ביר קיבל פרסים רבים, ובהם מנהיג גלובלי צעיר של הפורום הכלכלי העולמי ופרס הנשיא להתנדבות בישראל.
+  - ציטוט: „Beer’s dedication to saving lives has earned him numerous awards, including the World Economic Forum’s Young Global Leaders in Davos, the Presidential Award for Volunteerism in Israel“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 4 · confirmed
+- **c73** לפי אשוקה, אלי ביר נבחר ב-2013 לעמית אשוקה והקים רשת מתנדבים רפואיים שממלאת את הפער בין הקריאה לבין הגעת אנשי המקצוע.
+  - ציטוט: „As a social entrepreneur, Eli Beer (Ashoka Fellow, elected in 2013) has created a strong network of volunteer emergency medical helpers“
+  - [Ashoka, המסע של אלי ביר](https://ashoka.org/en/story/revolutionizing-emergency-response-elis-journey) · שורה 3 · confirmed
+- **c75** לפי קרן פרס ג'נסיס, ביר נאם בפורום הכלכלי העולמי בדאבוס וקיבל פרסים רבים על שירות הומניטרי.
+  - ציטוט: „He has spoken at the World Economic Forum in Davos and received numerous awards for humanitarian service“
+  - [Genesis Prize Foundation, אלי ביר](https://www.genesisprize.org/about/leadership/eli-beer) · שורה 10 · confirmed
+- **c74** לפי קרן פרס ג'נסיס, אלי ביר הוא מייסד ונשיא איחוד הצלה ישראל, שירות הרפואה החירום ההתנדבותי הגדול בעולם.
+  - ציטוט: „Eli Beer is the visionary founder and president of United Hatzalah of Israel, the world’s largest fully volunteer emergency medical service.“
+  - [Genesis Prize Foundation, אלי ביר](https://www.genesisprize.org/about/leadership/eli-beer) · שורה 8 · confirmed
+- **c27** לפי אתר הארגון, קבוצת SFI העניקה לאיחוד הצלה את חותם מידות להצלחה בכל אחת משלוש השנים האחרונות.
+  - ציטוט: „has given UH its Midot Seal of Effectiveness each of the last three years“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 49 · confirmed
+- **c69** לפי Algemeiner, ביר חלה בקורונה במרץ 2020 ועבר חוויה של סכנת חיים.
+  - ציטוט: „The father-of-five had his own near-death experience in March 2020 when he was diagnosed with coronavirus“
+  - [Algemeiner, כתבה על אלי ביר ואיחוד הצלה](https://www.algemeiner.com/?p=659072) · שורה 17 · confirmed
+- **c28** לפי אתר הארגון, מנכ"ל איחוד הצלה ישראל הוא פרופ' אהוד דוידסון.
+  - ציטוט: „The CEO of United Hatzalah Israel is Prof. Ehud Davidson.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 52 · confirmed
+- **c6** הארגון מודה באתר שלו שהוא עדיין לא השיג זמן תגובה של 90 שניות בכל מקום, ושיש אזורים שבהם הוא קרוב ליעד.
+  - ציטוט: „There are some areas where we are near to achieving our goal of consistent 90 second response time coverage.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 11 · confirmed
+- **c7** לפי אתר הארגון, זמני התגובה בפועל משתנים לפי מיקום, תנועה, צפיפות המתנדבים ליד המטופל וסוג החירום.
+  - ציטוט: „Actual response times vary depending on location, traffic, density of a volunteer(s) near the patient and the type of emergency.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 10 · confirmed
+- **c39** לפי אשוקה, מגן דוד אדום זמין ברוב האזורים העירוניים, אך הדבר משאיר פערי שירות באזורים כפריים.
+  - ציטוט: „Magen David Adom, the Israeli equivalent of the Red Cross, is available in most urban areas to send ambulances to accident victims, but that leaves gaps in service in rural areas.“
+  - [Ashoka, פרופיל אלי ביר](https://www.ashoka.org/en/fellow/eli-beer) · שורה 6 · confirmed
+- **c31** לפי אתר הארגון, איחוד הצלה ביקש מממשלת ישראל לאפשר שיתוף מיידי ומלא של כל קריאת חירום בין כל ארגוני ההצלה.
+  - ציטוט: „United Hatzalah has requested that the Government of Israel allow every emergency call to be immediately and fully shared among every life-saving organization“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 74 · confirmed
+- **c32** לפי אתר הארגון, איחוד הצלה הציע חקיקה להקמת מספר חירום ארצי יחיד, בדומה ל-911 בארה"ב.
+  - ציטוט: „United Hatzalah has proposed legislation to create a single national emergency number, similar to 911 in the United States“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 87 · confirmed
+- **c30** לפי אתר הארגון, איחוד הצלה ומד"א משלימים זה את זה בדרך כלל, ואיחוד הצלה מנצל את רשת המתנדבים, הצי והטכנולוגיה כדי להגיע ראשון לאירועים.
+  - ציטוט: „The two organizations are generally complementary, as UH leverages its volunteer network, its fleet of vehicles and its proprietary technology to arrive at emergencies first.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 73 · confirmed
+- **c41** לפי פרופיל אשוקה, צוות האמבולנס של ביר לקח יותר ממחצית השעה להגיע לילד שנחנק.
+  - ציטוט: „While on duty, Eli’s ambulance team took more than half an hour to get to a choking child.“
+  - [Ashoka, פרופיל אלי ביר](https://www.ashoka.org/en/fellow/eli-beer) · שורה 10 · confirmed
+- **c48** ביר סיפר שלא הכיר את "הצלה" באמריקה ולא היה לו קשר אליה כשהקים את הארגון.
+  - ציטוט: „No. There was no Internet then, and I didn’t know of or have any connection to Hatzalah in America.“
+  - [Jewish Press, ראיון עם אלי ביר](https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/) · שורה 10 · confirmed
+- **c49** לפי אשוקה, ביר שמע על מודל "הצלה" שהחל בקהילות חסידיות בברוקלין בשנות ה-60.
+  - ציטוט: „Eli had heard of the Hatzalah model that started among Hasidic communities in Brooklyn in the 1960s“
+  - [Ashoka, המסע של אלי ביר](https://ashoka.org/en/story/revolutionizing-emergency-response-elis-journey) · שורה 6 · confirmed
+- **c4** לפי אתר הארגון, איחוד הצלה מקבל בממוצע 14,400 קריאות חירום בשבוע ברחבי ישראל, לא כולל תקופות שבהן עלה מספר הקריאות בשל המלחמה בעזה.
+  - ציטוט: „United Hatzalah receives an average of 14,400 emergency calls per week across Israel.“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · שורה 8 · confirmed
+- **c-aud-20261128-1** אלי ביר נולד בישראל להורים אמריקנים, ולפי אתר הארגון הוא מייסד איחוד הצלה, שירות הרפואה החירום ההתנדבותי העצמאי הגדול בישראל.
+  - ציטוט: „United Hatzalah is Israel’s largest independent, non-profit volunteer emergency medical service“
+  - [United Hatzalah, שאלות נפוצות (האתר הרשמי)](https://israelrescue.org/frequently-asked-questions/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** משה טייטלבאום, שהיה אז מנכ"ל הארגון, סיפר לערוץ 7 שבמלחמת לבנון השנייה, ב-2006, היו בארץ כ-300 מתנדבי הצלה.
+  - ציטוט: „מנכ"ל הארגון בשלוש השנים האחרונות“
+  - [ערוץ 7, יעד של 5,000 מתנדבים](https://www.inn.co.il/news/337164) · audit 2026-11-28 · confirmed
+
+## מקורות (10)
+
+- **src1** United Hatzalah, שאלות נפוצות (האתר הרשמי) · organisation · https://israelrescue.org/frequently-asked-questions/
+- **src2** Jewish Press, ראיון עם אלי ביר · press · https://jewishpress.com/interview-with-united-hatzalah-founder-eli-beer/
+- **src3** Algemeiner, כתבה על אלי ביר ואיחוד הצלה · press · https://www.algemeiner.com/?p=659072
+- **src4** Ashoka, המסע של אלי ביר · press · https://ashoka.org/en/story/revolutionizing-emergency-response-elis-journey
+- **src5** Ashoka, פרופיל אלי ביר · press · https://www.ashoka.org/en/fellow/eli-beer
+- **src6** JNS, איחוד הצלה מקדם את המטה ואת צי הרכבים · press · https://www.jns.org/united-hatzalah-advances-its-headquarters-and-life-saving-fleet-for-israels-70th/
+- **src7** ערוץ 7, יעד של 5,000 מתנדבים · press · https://www.inn.co.il/news/337164
+- **src8** Jewish Link, הביוגרפיה הרשמית של אלי ביר · book · https://jewishlink.news/official-biography-of-eli-beer-founder-of-united-hatzalah-of-israel-to-be-released-march-16/
+- **src9** United Hatzalah, About (האתר הרשמי) · organisation · https://israelrescue.org/about/
+- **src10** Genesis Prize Foundation, אלי ביר · press · https://www.genesisprize.org/about/leadership/eli-beer
+
+## תמונות (23)
+
+- **m1** אדם בחליפה כחולה נשען על אופנוע כתום של איחוד הצלה, על רקע קיר עם סמלי הארגון; לפי התיאור, אלי ביר, מייסד הארגון ונשיאו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli_Beer_at_United_Hazala_Gala_2024.jpg · Wikimedia Commons · קרדיט: United Hatzalah of Israel · רישיון: CC BY 2.0
+- **m2** אדם עם מיקרופון, לבוש אפוד כתום של איחוד הצלה, על במה; לפי התיאור, אלי ביר באירוע של הארגון ב-2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli_Beer.jpg · Wikimedia Commons · קרדיט: United Hatzalah of Israel · רישיון: CC BY 2.0
+- **m3** אדם באפוד חובש של איחוד הצלה מחבק אדם נוסף על במה, מאחור; לפי התיאור, אלי ביר ו-ישי ריבו באירוע של הארגון ב-2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Eli_Beer_and_Ishay_Ribo.jpg · Wikimedia Commons · קרדיט: United Hatzalah of Israel · רישיון: CC BY 2.0
+- **m4** אנשי צוות בסרבלים כתומים מובילים אלונקה אל מסוק, בפינוי מוטס של איחוד הצלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:United_Hatzalah_Flight_Paramedics1.webp · Wikimedia Commons · קרדיט: Spokesperson unit of the United Hatzalah photographer · רישיון: CC BY-SA 4.0
+- **m5** שני פרמדיקים בסרבלים כתומים צופים במסוק שנוחת, בפינוי מוטס של איחוד הצלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:United_Hatzalah_Flight_Paramedics2.webp · Wikimedia Commons · קרדיט: Spokesperson unit of the United Hatzalah photographer · רישיון: CC BY-SA 4.0
+- **m6** חובשים ואנשי הצלה מתקבצים סביב מסוק צבאי בעת פינוי מוטס.
+  - מקור: https://commons.wikimedia.org/wiki/File:United_Hatzalah_of_Israel_Helicopter_Rescue.jpg · Wikimedia Commons · קרדיט: Mattyp783 · רישיון: CC BY-SA 4.0
+- **m7** מתנדב באפוד ובקסדה כורע ומגן על ראשו בצד הדרך, ליד רכב כתום של איחוד הצלה עם דלת פתוחה.
+  - מקור: https://commons.wikimedia.org/wiki/File:United_Hatzalah%2C_October_2023_64.jpeg · Wikimedia Commons · קרדיט: Spokesperson unit of the United Hatzalah photographer · רישיון: CC BY-SA 4.0
+- **m8** מתנדבים באפודים כתומים שוכבים וכורעים על הקרקע בלילה, ליד רכב חירום.
+  - מקור: https://commons.wikimedia.org/wiki/File:United_Hatzalah%2C_October_2023_73.jpg · Wikimedia Commons · קרדיט: Spokesperson unit of the United Hatzalah photographer · רישיון: CC BY-SA 4.0
+- **m14** נשיא המדינה יצחק הרצוג ורעייתו עם מתנדבי איחוד הצלה בשטח כינוס הכוחות בדרום, נובמבר 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_South_District_of_Israel%2C_November_2023_%28ABG_3825%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m15** נשיא המדינה הרצוג ורעייתו בתמונה קבוצתית עם עשרות מתנדבי איחוד הצלה מתחת לאוהל כתום, נובמבר 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_South_District_of_Israel%2C_November_2023_%28ABG_3863%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m17** תקריב של מתנדבי איחוד הצלה לצד נשיא המדינה ורעייתו מתחת לאוהל הארגון, נובמבר 2023.
+  - מקור: https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_South_District_of_Israel%2C_November_2023_%28ABG_3906%29.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m19** לחיצת יד מחוץ למטה איחוד הצלה בירושלים בביקור השגריר האמריקאי ג'ק לו, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_02.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m20** אורחים ומארחים צועדים ברחוב ליד מטה איחוד הצלה, וברקע רכבי הארגון הכתומים, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_03.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m22** אופנוע איחוד הצלה כתום עם מספר 1607 ותיבת ציוד אחורית, חונה במטה הארגון בירושלים, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_06.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m24** שני גברים מצטלמים בחצר מטה איחוד הצלה, ומאחוריהם אופנוע הארגון, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_09.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m26** שיחה ליד מוקד הזימון הלאומי של איחוד הצלה, שנראה מאחורי הזכוכית, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_12.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m28** שניים מתבוננים דרך הזכוכית אל חדר מוקד הזימון הלאומי של איחוד הצלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_14.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m29** במרכז השליטה והבקרה של איחוד הצלה: אורחים ומארחים ליד עמדות המוקדנים, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_15.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m30** בחדר השליטה והבקרה של איחוד הצלה: מסכים, טלפונים ומוקדן בעבודה, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_17.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m32** גבר מסביר על עמדת עבודה בחדר הבקרה של איחוד הצלה, ומאחוריו שלט הארגון הכתום.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_19.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m34** שיחה בין אורחים ומארחים בחדר הבקרה של איחוד הצלה, ליד עמדות המוקדנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_22.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m35** מוקדן מדבר בטלפון בחדר הבקרה של איחוד הצלה, ומסביבו אורחים מחייכים, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_24.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m36** מציגים דגם מוקטן של אופנוע בתוך קופסת זכוכית, ליד דגל ישראל ודגל איחוד הצלה, אוקטובר 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jack_Lew_Visits_United_Hatzalah_Headquarters%2C_October_2024_26.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m9** סרט של הארגון על עצמו, "להציל חיים ב-90 שניות", על יעד זמן התגובה של איחוד הצלה. · https://www.youtube.com/watch?v=2OwA_dx3MSI · United Hatzalah
+- **m10** סרט תיעודי על אלי ביר, "90 שניות", בערוץ 14 באנגלית, שהארגון העלה לערוץ שלו. · https://www.youtube.com/watch?v=nqIQwKmovCw · United Hatzalah
+- **m11** סרט של הארגון על עצמו: חשיפת מרכז חירום ניד לטריאז' ולוגיסטיקה, בשם "90 שניות". · https://www.youtube.com/watch?v=mH-S5XSUrQ4 · United Hatzalah
+- **m12** סרט של הארגון על עצמו: מערכת זימון מבוססת בינה מלאכותית של איחוד הצלה. · https://www.youtube.com/watch?v=fybmTE9AgmA · United Hatzalah
+- **m13** הרצאת TED של אלי ביר, "האמבולנס המהיר ביותר? אופנוע", על הקמת הארגון ועל אמבולנסי האופנוע. · https://www.youtube.com/watch?v=d0LQCXCiW8g · TED
+
+## מחלוקות (3)
+
+- כמה זמן לקח לאמבולנס להגיע לילד שנחנק?
+  - ביר, בראיון ל-Jewish Press: 21 דקות ‹c43›
+  - אשוקה, בכתבה על המסע של ביר: יותר מעשרים דקות ‹c42›
+  - אשוקה, בפרופיל של ביר: יותר מחצי שעה ‹c41›
+- האם ביר הכיר את מודל "הצלה" האמריקני?
+  - ביר, ל-Jewish Press: לא הכיר אותו ולא היה לו קשר אליו כשהקים את הארגון ‹c48›
+  - אשוקה: ביר שמע על מודל "הצלה" שהתחיל בקהילות חסידיות בברוקלין בשנות ה-60 ‹c49›
+  - אתר הארגון: הארגון נבנה על מודל "הצלה" המוכר מקהילות יהודיות בעולם ‹c14›
+- לכמה קריאות הארגון מגיב?
+  - עמוד האודות של הארגון: 2,000 מקרי חירום ביום ‹c3›
+  - לפי אתר הארגון, איחוד הצלה מקבל בממוצע 14,400 קריאות חירום בשבוע ברחבי ישראל (כ-2,000 ביום), לא כולל תקופות שבהן עלה מספר הקריאות בשל המלחמה בעזה. ‹c4›
+
+## מה לא נמצא
+
+- הדפים לא אומרים באיזה חלק מהקריאות המתנדבים מגיעים בפועל תוך 90 שניות
+- ביר סיפר שבגיל 16 היה באמבולנס בקריאה לילד בן שבע שנחנק מנקניקייה, שלקח להם 21 דקות להגיע, ושרופא שגר בסמוך בדק את הילד וביקש להביא סדין כדי לכסות אותו, כי לא היה עוד מה לעשות.
+- לפי אתר הארגון, שני מתנדבי איחוד הצלה, עוואד דראושה ודולב יהוד, נהרגו ב-7 באוקטובר בזמן שטיפלו בנפגעים.
+- לפי אתר הארגון, איחוד הצלה ביקש מממשלת ישראל לאפשר שיתוף מיידי ומלא של כל קריאות החירום, ולא נמסר אם הבקשה התקבלה; הארגון גם הציע חקיקה להקמת מספר חירום ארצי אחד, ולפי האתר מערכת אחידה כזו עדיין לא הוקמה.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.weforum.org/people/eli-beer
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%90%D7%99%D7%97%D7%95%D7%93_%D7%94%D7%A6%D7%9C%D7%94
+- מחלוקת שנרשמה במחקר: 90 שניות מוצג כיעד של הארגון ובערים גדולות בלבד. הממוצע הארצי המדווח הוא כ-3 דקות. לא מצאתי בדיקה עצמאית של הנתון, והוא מגיע בעיקר מהארגון.
+- מחלוקת שנרשמה במחקר: מספר המתנדבים משתנה בין מקורות: כ-5,000, כ-6,000, מעל 6,500, כ-8,000 ומעל 8,600.
+- מחלוקת שנרשמה במחקר: התאריך והנסיבות של תחילת הפעילות של ביר שונים בין מקורות: בגיל 17 לעומת פרויקט קהילתי ב-15 מתנדבים. המיזוג של 2006 הוא אירוע נפרד.
+- מחלוקת שנרשמה במחקר: המכלול מזכיר פילוג מ"הצלה ישראל" ומחלוקת עם רבנים שפרשו. יש לאמת זאת במקור ראשוני.

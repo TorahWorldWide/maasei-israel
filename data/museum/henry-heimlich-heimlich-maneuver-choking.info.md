@@ -1,0 +1,319 @@
+# דף מידע: הנרי היימליך, מנתח יהודי מסינסינטי, פרסם ב-1974 שיטה להצלת נחנקים שנקראה על שמו
+
+`henry-heimlich-heimlich-maneuver-choking` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c35** הידברות מתארת את הנרי יהודה היימליך כדוקטור יהודי אמריקני, ממציא השיטה המפורסמת להצלה מחנק.
+  - ציטוט: „הדוקטור היהודי אמריקני הנרי יהודה היימליך – ממציא השיטה המפורסמת להצלת חיים במקרי חנק שנקראה על שמו“
+  - [הידברות, כתבה על פטירתו של היימליך](https://www.hidabroot.org/article/215430) · שורה 10 · confirmed
+- **c31** היימליך, מנתח חזה, התנגש לעתים קרובות עם המימסד הרפואי.
+  - ציטוט: „A thoracic surgeon who often feuded with the established medical community“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 5 · confirmed
+- **c70** לפי AP, היימליך היה מנהל המחלקה הכירורגית בבית החולים היהודי בסינסינטי ב-1974 כשהמציא את הטיפול בנחנקים.
+  - ציטוט: „Heimlich was director of surgery at Jewish Hospital in Cincinnati in 1974 when he devised the treatment for choking victims that made his name a household word.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 5 · confirmed
+- **c17** בתמרון המציל עומד מאחורי הנחנק ומניח את צד האגודל של אגרוף מתחת לסרעפת, ולחיצה חדה אמורה לדחוף אוויר מהריאות ולהוציא את החסימה.
+  - ציטוט: „The Heimlich Maneuver called for the rescuer to stand behind the choking victim, apply the thumb-side of a fist to a spot just under the diaphragm and between the lungs.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 11 · confirmed
+- **c1** ב-1 ביוני 1974 פורסמה בכתב העת הרפואי Emergency Medicine הטכניקה למניעת חנק שהמציא המנתח הנרי היימליך מסינסינטי.
+  - ציטוט: „On June 1, 1974, the stop-choking technique invented by Cincinnati surgeon Henry J. Heimlich is published in the medical journal Emergency Medicine.“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 3 · confirmed
+- **c71** התמרון אומץ על ידי רשויות בריאות הציבור, חברות תעופה ואיגודי מסעדות.
+  - ציטוט: „The manoeuvre was adopted by public health authorities, airlines and restaurant associations“
+  - [The Scotsman, הספד להיימליך, 2016](https://www.scotsman.com/news/obituary-dr-henry-heimlich-creator-life-saving-manoeuvre-choking-victims-1459669) · שורה 14 · confirmed
+- **c8** לפי רויטרס, היימליך המציא תמרון שמיוחס לו הצלת אלפי נחנקים.
+  - ציטוט: „Henry Heimlich, the medical maverick who came up with a maneuver credited with saving thousands of choking victims“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 3 · confirmed
+- **c32** ה-Jerusalem Post מגדיר את היימליך כרופא יהודי שהמציא תמרון להצלת נחנקים.
+  - ציטוט: „Heimlich, Jewish doctor who devised maneuver to save choking victims, dies“
+  - [Jerusalem Post, 'Heimlich, Jewish doctor who devised maneuver to save choking victims, dies', 18.12.2016](https://m.jpost.com/diaspora/heimlich-jewish-doctor-who-devised-maneuver-to-save-choking-victims-dies-475682) · שורה 1 · confirmed
+- **c40** NPR: היימליך זוכה לקרדיט על הצלת אלפי אנשים מחנק בזכות השיטה שהפיץ ב-1974.
+  - ציטוט: „thanks to the method he popularized in 1974“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 7 · confirmed
+- **c22** ב-1984 הוענק להיימליך פרס לסקר היוקרתי לשירות הציבור.
+  - ציטוט: „In 1984, Heimlich was given the prestigious Lasker Award for public service.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 18 · confirmed
+- **c14** החוכמה המקובלת באותה תקופה הייתה להכות שוב ושוב על גבו של אדם שנאבק עם חסימה בדרכי הנשימה.
+  - ציטוט: „The popular wisdom at the time called for repeatedly slapping the back of person struggling with an obstruction of the passage to the lungs.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 9 · confirmed
+- **c3** לפי היסטורי.קום, הטיפול הרפואי המקצועי המקובל היה טרכאוסטומיה, החדרת מחט תת-עורית רחבה לקנה הנשימה ליצירת נתיב אוויר זמני.
+  - ציטוט: „The established professional medical treatment would be a tracheostomy, which involves the insertion of a large-caliber hypodermic needle into the trachea to provide a temporary airway“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 4 · confirmed
+- **c15** היימליך, שהיה אז בבית החולים היהודי בסינסינטי, האמין שמכות על הגב עלולות לדחוף את החסימה עמוק יותר.
+  - ציטוט: „But Heimlich, who was then at Jewish Hospital in Cincinnati, believed the back slaps could force the blockage deeper.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 10 · confirmed
+- **c12** היימליך הגה את הטכניקה ב-1974 לאחר שקרא על שיעור המוות הגבוה במסעדות, שתחילה יוחס להתקפי לב ובהמשך התברר שנגרם מנחנקות מאוכל.
+  - ציטוט: „Heimlich came up with the ground-breaking technique in 1974 after reading about the high rate of deaths in restaurants that first were attributed to heart attacks“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 7 · confirmed
+- **c38** היימליך סיפר שמה שדחף אותו להמציא את השיטה היו דיווחים על אלפי מקרי מוות מחנק ששמע עליהם.
+  - ציטוט: „מה שדחף אותו להמציא את השיטה היו הדיווחים על אלפי מקרים של מוות בעקבות חנק, עליהם שמע.“
+  - [הידברות, כתבה על פטירתו של היימליך](https://www.hidabroot.org/article/215430) · שורה 14 · confirmed
+- **c60** במשך השנתיים שלאחר מכן הוביל היימליך צוות חוקרים בבית החולים היהודי בסינסינטי.
+  - ציטוט: „During the next two years, he led a team of researchers at Jewish Hospital in Cincinnati.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 8 · confirmed
+- **c5** הניסויים נערכו על ארבעה כלבי ביגל, וכל כלב עבר את אותו טיפול יותר מ-20 פעמים.
+  - ציטוט: „Experiments were performed on four Beagles, with each getting the same treatment more than 20 times.“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 6 · confirmed
+- **c16** כדי להוכיח את שיטתו לקח היימליך כלבי מעבדה מורדמים וחסם את קנה הנשימה שלהם בחתיכות בשר קשורות בחוטים למקרה חירום.
+  - ציטוט: „he took anesthetized lab dogs, blocked their windpipes with hunks of meat attached to strings in case of emergency“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 10 · confirmed
+- **c61** לפי AP, היימליך בדק את הטכניקה בהחדרת צינור עם בלון בקצהו לדרכי הנשימה של כלב מורדם.
+  - ציטוט: „He successfully tested the technique by putting a tube with a balloon at one end down an“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 8 · confirmed
+- **c6** תמרון היימליך כולל דחיפה פנימה ומעלה על בטנם של נחנקים, ולפי האתר הפך לשיטה המועדפת להצלת חיים.
+  - ציטוט: „The Heimlich maneuver, which involves thrusting inward and upward on the abdomen of choking victims, becomes the go-to method for saving lives.“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 3 · confirmed
+- **c13** אדם רגיל יכול להיות גיבור בעזרת התמרון, שאינו דורש ציוד, כוח רב או יותר מאימון מינימלי.
+  - ציטוט: „it requires no equipment, no great strength and only minimal training.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 8 · confirmed
+- **c2** היימליך שיתף את ממצאיו הבלתי רשמיים במאמר שכתב לגיליון יוני 1974 של כתב העת.
+  - ציטוט: „Heimlich shared his informal findings in an essay he wrote for the June 1974 issue of the journal called“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 4 · confirmed
+- **c4** היימליך כתב במאמרו שהוא מאמין שההיגיון שבמושג והממצאים הנוחים מצדיקים הפצה לציבור.
+  - ציטוט: „I believe the logic of the concept and the favorable findings warrant public dissemination.“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 5 · confirmed
+- **c41** היימליך סיפר ל-NPR שהשם שנתן לשיטה כשתיאר אותה בכתב עת רפואי ביוני 1974 היה Subdiaphragmatic pressure.
+  - ציטוט: „he assigned the method when he described it in a medical journal in June of 1974.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 13 · confirmed
+- **c42** היימליך סיפר שעורכי כתב העת של האגודה הרפואית האמריקנית (JAMA) התקשרו אליו והציעו לקרוא לשיטה על שמו בשל החיים הרבים שניצלו.
+  - ציטוט: „the editors of the Journal of the American Medical Association called me, and they said,“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 14 · confirmed
+- **c49** לפי קורנל, נחנק אחד ניצל בשיטתו שבוע בלבד לאחר פרסום הממצאים.
+  - ציטוט: „A choking victim was saved by his method just a week after his findings were published.“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 9 · confirmed
+- **c18** אדם במדינת וושינגטון שהציל שכן זכה לקרדיט כמי שהשתמש ראשון בתמרון, זמן קצר לאחר שקרא עליו בעיתון.
+  - ציטוט: „was credited with being the first person to use the Heimlich Maneuver shortly after reading a newspaper story about it.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 13 · confirmed
+- **c19** היימליך הכריזמטי קידם את הטכניקה באופן אינטנסיבי, כולל הופעות בתוכניות לילה עם ג'וני קרסון ודיוויד לטרמן.
+  - ציטוט: „The charismatic doctor also busily promoted the technique, including appearances on late-night television talk shows with Johnny Carson and David Letterman.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 13 · confirmed
+- **c21** הצלב האדום האמריקני המליץ בתחילה על התמרון רק כשיטה משנית לצד טפיחות על הגב.
+  - ציטוט: „The American Red Cross recommended it only as a secondary method to back-slapping.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 17 · confirmed
+- **c23** שנה אחר כך, ב-1985, אמר המנתח הכללי של ארה"ב סי. אוורט קופ שיש להשתמש בשיטת היימליך כ"שיטה היחידה".
+  - ציטוט: „A year later C. Everett Koop, then the U.S. surgeon general, said the Heimlich method should be“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 18 · confirmed
+- **c24** ב-1986 המליץ הצלב האדום רשמית על התמרון כטכניקה העיקרית נגד חנק, אך ב-2006 הפך את ההחלטה.
+  - ציטוט: „In 1986, it was officially recommended as the primary anti-choking technique by the Red Cross, although the organization would reverse that decision in 2006“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 19 · confirmed
+- **c43** לדברי היימליך, עד 1980 זכה התמרון לבולטות מספקת כדי להופיע כערך במילונים בשפות זרות.
+  - ציטוט: „By 1980, he said, the Heimlich maneuver had gained enough prominence to be an entry in foreign-language dictionaries.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 15 · confirmed
+- **c7** לפי היסטורי.קום, הטכניקה הצילה עשרות אלפי חיים בחצי המאה שלאחר מכן, ו-1 ביוני מוכר מדי שנה כיום התמרון הלאומי של היימליך.
+  - ציטוט: „The technique went on to save tens of thousands of lives in the next half-century. June 1 is now recognized annually as National Heimlich Maneuver Day.“
+  - [History.com, 'Heimlich maneuver for choking published', 1.6.1974](https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published) · שורה 7 · confirmed
+- **c10** היימליך עצמו אמר שהתמרון שנקרא על שמו הציל יותר מ-100,000 חיים.
+  - ציטוט: „Heimlich said the manuever which was named after him saved more than 100,000 lives.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 5 · confirmed
+- **c34** לפי ה-Jerusalem Post, מקובל להניח שבארה"ב לבדה הציל התמרון יותר מ-100,000 חיים.
+  - ציטוט: „In just the US, the maneuver is thought to have saved more than 100,000 lives.“
+  - [Jerusalem Post, 'Heimlich, Jewish doctor who devised maneuver to save choking victims, dies', 18.12.2016](https://m.jpost.com/diaspora/heimlich-jewish-doctor-who-devised-maneuver-to-save-choking-victims-dies-475682) · שורה 30 · confirmed
+- **c37** לפי הערכות, שיטת היימליך הצילה את חייהם של למעלה מ-50,000 איש בארצות הברית בלבד.
+  - ציטוט: „על פי ההערכות, הצילה שיטת היימליך את חייהם של למעלה מ-50,000 איש רק בארצות הברית.“
+  - [הידברות, כתבה על פטירתו של היימליך](https://www.hidabroot.org/article/215430) · שורה 12 · confirmed
+- **c52** היימליך הוכנס להיכל התהילה להנדסה ולמדע ב-1984 ולהיכל התהילה הבינלאומי לבטיחות ובריאות ב-1993.
+  - ציטוט: „his induction into the Engineering and Science Hall of Fame in 1984 and into the Safety and Health Hall of Fame International in 1993.“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 18 · confirmed
+- **c62** היימליך אמר ל-AP: "אני יודע שהתמרון מציל חיים, ואני רוצה שישתמשו בו ויזכרו אותו".
+  - ציטוט: „I know the maneuver saves lives, and I want it to be used and remembered,“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 12 · confirmed
+- **c56** היימליך נולד ב-3 בפברואר 1920 בווילמינגטון שבדלאוור ומת ב-17 בדצמבר 2016 בסינסינטי בגיל 96.
+  - ציטוט: „Born: 3 February, 1920 in Wilmington, Delaware. Died: 17 December, 2016, in The Christ Hospital, Cincinnati, Ohio, aged 96.“
+  - [The Scotsman, הספד להיימליך, 2016](https://www.scotsman.com/news/obituary-dr-henry-heimlich-creator-life-saving-manoeuvre-choking-victims-1459669) · שורה 6 · confirmed
+- **c53** היימליך, יליד וילמינגטון שבדלאוור, קיבל תואר ראשון באוניברסיטת קורנל ב-1939.
+  - ציטוט: „Heimlich, a native of Wilmington, Delaware, received his A.B. from the College of Arts and Sciences in 1939“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 19 · confirmed
+- **c69** במלחמת העולם השנייה שלח הצי האמריקני את היימליך ב-1942 לצפון-מערב סין לטפל בכוחות סיניים ואמריקניים מאחורי קווי היפנים.
+  - ציטוט: „During World War II, the U.S. Navy sent him to northwest China in 1942 to treat Chinese and American forces behind Japanese lines in the Gobi Desert.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 28 · confirmed
+- **c55** בשירותו בצי האמריקני בסין במלחמת העולם השנייה פיתח היימליך טיפול חדשני בקורבנות טרכומה.
+  - ציטוט: „While serving with the U.S. Navy in China during World War II, he developed an innovative treatment for victims of trachoma“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 13 · confirmed
+- **c45** לפי משפחתו, כמנתח צעיר היה היימליך האמריקני הראשון שתכנן וביצע החלפה מלאה של איבר.
+  - ציטוט: „As a young surgeon, Dad was the first American to devise and perform a total organ replacement.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 19 · confirmed
+- **c51** שסתום הניקוז החזי של היימליך, שהוצג ב-1964, הציל לפי קורנל חיים של אלפי חיילים אמריקנים וווייטנאמים שנורו בחזה.
+  - ציטוט: „Introduced in 1964, the Heimlich Chest Drain Valve saved the lives of thousands of American and Vietnamese soldiers shot in the chest.“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 14 · confirmed
+- **c30** מיוחסת להיימליך גם המצאת שסתום הנושא את שמו, המונע מילוי חלל החזה באוויר במקרי טראומה.
+  - ציטוט: „Heimlich also was credited with inventing a valve that bears his name and is used to prevent air from filling the chest cavity in trauma cases.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 27 · confirmed
+- **c54** היימליך ייסד את מכון היימליך בסינסינטי, ארגון ללא כוונת רווח, ושימש נשיאו וחוקר בו.
+  - ציטוט: „He also founded and was president of and a researcher at the Heimlich Institute in Cincinnati, a nonprofit that celebrates creativity in medical innovation.“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 20 · confirmed
+- **c44** ב-2016 השתמש היימליך בתמרון בבית הגמלאים להצלת אישה בת 87 שהחלה להיחנק מהמבורגר בארוחת ערב.
+  - ציטוט: „an 87-year-old woman who began choking on a hamburger during dinner.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 16 · confirmed
+- **c11** היימליך טען שבמאי 2016 השתמש בתמרון בעצמו על דיירת אחרת בבית הגמלאים בסינסינטי שבו התגורר.
+  - ציטוט: „He claimed to have used it himself last May on another resident of the Cincinnati retirement home where he lived.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 5 · confirmed
+- **c9** היימליך מת בבית החולים כריסט בסינסינטי מסיבוכים של התקף לב מסיבי שעבר ביום שני, לפי הודעת משפחתו.
+  - ציטוט: „died at Christ Hospital in Cincinnati of complications from a massive heart attack he suffered on Monday, his family said in a statement.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 4 · confirmed
+- **c20** לקח למימסד הרפואי יותר מעשור לאמץ את התמרון, בין השאר משום שלא נערכו ניסויים רשמיים בבני אדם.
+  - ציטוט: „It took more than a decade for the medical establishment to adopt the Heimlich Maneuver, partly because there had been no official human trials.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 17 · confirmed
+- **c74** בין 1986 ל-2006 המליץ הצלב האדום על תמרון היימליך לסיוע לנחנקים.
+  - ציטוט: „Between 1986 and 2006, the Red Cross recommended the Heimlich manoeuvre to assist choking victims.“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 13 · confirmed
+- **c75** דובר הצלב האדום מסר ב-2018 שההמלצה מבוססת על סקירות ספרות מדעית לפיהן מכות גב, לחיצות בטן ולחיצות חזה יעילות באותה מידה.
+  - ציטוט: „This recommendation is based on reviews of scientific literature suggesting that back blows, abdominal thrusts and chest compressions are equally effective“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 11 · confirmed
+- **c76** ארגונים רפואיים אמריקניים נוספים, ביניהם איגוד הלב האמריקני, ממליצים על לחיצות בטן בלבד בסגנון היימליך.
+  - ציטוט: „Other leading US medical and first-aid groups, including the American Heart Association, the American College of Emergency Physicians and the National Safety Council all advise people to use Heimlich-style abdominal thrusts only“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 19 · confirmed
+- **c73** היימליך הרבה שנים גינה את שילוב השיטות, בטענה שמכות עלולות לדחוף חפץ שנתקע בקנה הנשימה.
+  - ציטוט: „spent decades condemning the mixture of methods, arguing that the blows could actually drive an object lodged in“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 5 · confirmed
+- **c72** בניו של היימליך, ג'נט ופיל, ילדיו הבוגרים של ד"ר הנרי היימליך, טוענים שהכשרת הצלב האדום עלולה לסכן נחנקים.
+  - ציטוט: „say Janet and Phil Heimlich, adult children of the late Dr Henry Heimlich, whose namesake manoeuvre to help choking victims was developed in 1974.“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 3 · confirmed
+- **c77** מחקר מ-1982 שמצא שמכת גב עלולה להפוך מצב לחסימה מלאה ממומן בחלקו על ידי ארגון שהיימליך ייסד, ולכן נוסתה הביקורת עליו.
+  - ציטוט: „The study however, has been challenged: It was partially funded by a nonprofit organisation Dr Henry founded.“
+  - [The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018](https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre) · שורה 18 · confirmed
+- **c25** טענות היימליך שיש להשתמש בתמרון גם באסתמה ובטביעה נדחו על ידי גורמים כמו הצלב האדום והאגודה הרפואית האמריקנית.
+  - ציטוט: „claims that were dismissed by authorities such as the Red Cross and the American Medical Association.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 20 · confirmed
+- **c64** לפי AP, לא הצלב האדום ולא איגוד הלב האמריקני תומכים בדעתו של היימליך שהתמרון יכול להציל טובעים, והם ממליצים על החייאה.
+  - ציטוט: „that using the maneuver to remove water from the lungs could save drowning victims. They recommend CPR.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 17 · confirmed
+- **c47** הצלב האדום וארגונים נוספים אמרו שלטובעים יש לתת הנשמה מפה לפה ולא את תמרון היימליך.
+  - ציטוט: „the Red Cross and other organizations have also said drowning victims should get mouth-to-mouth resuscitation rather than the Heimlich maneuver.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 22 · confirmed
+- **c26** היימליך פגע באמינותו כשתמך בטיפול במלריה, בטענה שהחום הגבוה של המלריה מגרה את מערכת החיסון נגד איידס, סרטן וליים.
+  - ציטוט: „Heimlich damaged his credibility further by espousing malaria therapy, saying the high fevers of malaria stimulated the“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 21 · confirmed
+- **c27** המרכז האמריקני לבקרת מחלות דחה את תיאוריית המלריה של היימליך.
+  - ציטוט: „The U.S. Centers for Disease Control and Prevention discounted that theory“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 22 · confirmed
+- **c66** מומחים רפואיים אמרו שהזרקת מלריה למטופלים מסוכנת, וביקרו את היימליך על מחקרי מלריותרפיה בחולי HIV בסין.
+  - ציטוט: „Medical experts have said injecting patients with malaria would be dangerous and have criticized Heimlich for conducting studies involving malariotherapy on HIV patients in China.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 23 · confirmed
+- **c65** היימליך ספג ביקורת חריפה על תיאוריה שלפיה הזרקת סוג ניתן לריפוי של מלריה תעורר חסינות בחולי HIV.
+  - ציטוט: „But he drew sharp criticism for his theory that injecting patients with a curable form of malaria could trigger immunity in patients with the HIV virus that causes AIDS.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 23 · confirmed
+- **c46** היימליך הודה שערך מחקר על טיפול במלריה בחולי HIV בסין, ואמר ל-Boston.com ב-2014 שהרעיון ראוי למחקר.
+  - ציטוט: „Heimlich has acknowledged performing such research on HIV patients in China, telling Boston.com in 2014 that he feels the idea deserves to be researched.“
+  - [NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies) · שורה 21 · confirmed
+- **c67** בנו פיטר היימליך היה אחד מהמבקרים הקולניים ביותר של אביו.
+  - ציטוט: „One of his most vocal critics has been his son, Peter Heimlich.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 26 · confirmed
+- **c28** המבקר החריף ביותר של היימליך היה בנו פיטר, שניגן בעבר בלהקה בשם Choke וכתב מוזיקה לסרט הקידום של אביו.
+  - ציטוט: „His fiercest critic turned out to be son Peter, who had once played in a band called Choke and done the music for“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 24 · confirmed
+- **c68** פיטר הפיץ תחילה ביקורת אנונימית על אביו ובהמשך דיבר נגדו בגלוי ברשת ובראיונות.
+  - ציטוט: „He initially circulated anonymous criticisms of his father before openly speaking out against him online and in media interviews.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 26 · confirmed
+- **c29** ד"ר אדוארד פטריק, משתף פעולה ותיק שמת ב-2009, פרסם ב-2003 הודעה לעיתונות שבה טען שהוא מפתח שותף של התמרון.
+  - ציטוט: „Dr. Edward Patrick, a longtime collaborator who died in 2009, issued a press release in 2003 saying he was the co-developer of the Heimlich Maneuver.“
+  - [The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016](https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/) · שורה 26 · confirmed
+- **c59** היימליך אמר ל-AP בפברואר 2014 שאלפי מקרי מוות שנתיים מחנק הניעו אותו ב-1972 לחפש פתרון.
+  - ציטוט: „told The Associated Press in a February 2014 interview that thousands of deaths reported annually from choking prompted him in 1972 to seek a solution.“
+  - [ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016](https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/) · שורה 8 · confirmed
+- **c39** לאחר שניסה את השיטה על כלבים פרסם היימליך את ממצאיו, והטכניקה אומצה במהרה על ידי רשויות רפואה, חברות תעופה ובתי עסק.
+  - ציטוט: „לאחר שניסה את השיטה על כלבים, פרסם את הממצאים בעולם הרפואה, והטכניקה אומצה במהרה על ידי רשויות הרפואה, חברות התעופה ובתי עסק שונים.“
+  - [הידברות, כתבה על פטירתו של היימליך](https://www.hidabroot.org/article/215430) · שורה 14 · confirmed
+- **c50** האגודה הרפואית האמריקנית אישרה את התמרון ב-1975, והוא פורסם בהרחבה על ידי איגודי מזון ורשויות בריאות הציבור.
+  - ציטוט: „The maneuver was endorsed by the American Medical Association in 1975 and was widely publicized by food service industry associations and public health authorities“
+  - [Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016](https://news.cornell.edu/index.php/node/286980) · שורה 10 · confirmed
+- **c-aud-20261128-2** במלחמת העולם השנייה שירת בצי האמריקני, ובמדבר גובי שבסין טיפל בחיילים סינים ואמריקנים מאחורי קווי האויב.
+  - ציטוט: „treated Chinese and American soldiers behind enemy lines in the Gobi desert“
+  - [Weill Cornell Medicine Alumni, In Memoriam: Henry J. Heimlich, M.D. '43, Dec. 2016](https://alumni.weill.cornell.edu/programs-events/news/memoriam-henry-j-heimlich-md-43) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** היימליך ל-NPR ב-1999: הוא קרא לה Subdiaphragmatic pressure, ושמו הוצמד לה רק אחר כך
+  - ציטוט: „its original term: subdiaphragmatic pressure“
+  - [NPR, Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies, Dec. 17, 2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies-at-96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** המאמר המקורי ב-Emergency Medicine: השיטה כבר נקראת בו "שיטת היימליך"
+  - ציטוט: „Should you use, or learn of anyone, using, the Heimlich method“
+  - [Henry J. Heimlich, "Pop Goes the Cafe Coronary", Emergency Medicine, June 1974 (scan)](https://gwern.net/doc/biology/1974-heimlich.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ב-1941 קיבל תואר ראשון באוניברסיטת קורנל.
+  - ציטוט: „received his bachelor's degree from Cornell University in 1941“
+  - [Weill Cornell Medicine Alumni, In Memoriam: Henry J. Heimlich, M.D. '43, Dec. 2016](https://alumni.weill.cornell.edu/programs-events/news/memoriam-henry-j-heimlich-md-43) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** היימליך ל-NPR ב-1999: הוא קרא לה Subdiaphragmatic pressure, ושמו הוצמד לה רק אחר כך
+  - ציטוט: „its original term: subdiaphragmatic pressure“
+  - [NPR, Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies, Dec. 17, 2016](https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies-at-96) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** המאמר המקורי ב-Emergency Medicine: השיטה כבר נקראת בו "שיטת היימליך"
+  - ציטוט: „Should you use, or learn of anyone, using, the Heimlich method“
+  - [Henry J. Heimlich, "Pop Goes the Cafe Coronary", Emergency Medicine, June 1974 (scan)](https://gwern.net/doc/biology/1974-heimlich.pdf) · audit 2026-11-28 · confirmed
+
+## מקורות (12)
+
+- **src1** הידברות, כתבה על פטירתו של היימליך · press · https://www.hidabroot.org/article/215430
+- **src2** The Forward, 'Henry Heimlich, Jewish Doctor Who Created Eponymous Anti-Choking Method, Dies at 96', 17.12.2016 · press · https://forward.com/news/breaking-news/357438/henry-heimlich-jewish-doctor-who-created-eponymous-anti-choking-method-dies/
+- **src3** ABC7 / AP, 'Henry Heimlich, creator of life-saving maneuver, dies at 96', 17.12.2016 · press · https://abc7.com/post/henry-heimlich-creator-of-life-saving-maneuver-dies-at-96/1661312/
+- **src4** History.com, 'Heimlich maneuver for choking published', 1.6.1974 · reference · https://www.history.com/this-day-in-history/june-1/heimlich-maneuver-for-choking-published
+- **src5** The Scotsman, הספד להיימליך, 2016 · press · https://www.scotsman.com/news/obituary-dr-henry-heimlich-creator-life-saving-manoeuvre-choking-victims-1459669
+- **src6** Jerusalem Post, 'Heimlich, Jewish doctor who devised maneuver to save choking victims, dies', 18.12.2016 · press · https://m.jpost.com/diaspora/heimlich-jewish-doctor-who-devised-maneuver-to-save-choking-victims-dies-475682
+- **src7** NPR, 'Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies', 17.12.2016 · press · https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies
+- **src8** Cornell Chronicle, 'Dr. Henry Heimlich, inventor of lifesaving maneuver, dies at 96', דצמבר 2016 · organisation · https://news.cornell.edu/index.php/node/286980
+- **src9** The Star, 'The controversy surrounding the Heimlich manoeuvre', 25.7.2018 · press · https://www.thestar.com.my/lifestyle/health/2018/07/25/controversy-heimlich-manouevre
+- **src9001** Weill Cornell Medicine Alumni, In Memoriam: Henry J. Heimlich, M.D. '43, Dec. 2016 · organisation · https://alumni.weill.cornell.edu/programs-events/news/memoriam-henry-j-heimlich-md-43
+- **src9003** Henry J. Heimlich, "Pop Goes the Cafe Coronary", Emergency Medicine, June 1974 (scan) · other · https://gwern.net/doc/biology/1974-heimlich.pdf
+- **src9004** NPR, Henry Heimlich, The Man Behind The Life-Saving Maneuver, Dies, Dec. 17, 2016 · press · https://www.npr.org/sections/thetwo-way/2016/12/17/505986552/dr-heimlich-creator-of-live-saving-maneuver-dies-at-96
+
+## תמונות (8)
+
+- **m1** רישום בדיו של אדם העומד מאחורי אישה ומחבק את בטנה, המחשה של תמרון הלחיצות בבטן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Heimlich-manoeuver.jpg · Wikimedia Commons · קרדיט: Image created by Rama · רישיון: CC BY-SA 3.0 fr
+- **m2** מכשיר פלסטיק בצורת מלקחיים מעוקלים בשם ChokeSaver, התקן נגד חנק ששווק ב-1972.
+  - מקור: https://commons.wikimedia.org/wiki/File:ChokeSaver_%2833495865113%29.jpg · Wikimedia Commons · קרדיט: The U.S. Food and Drug Administration · רישיון: Public domain
+- **m3** איור של בית החזה ושל זוג ידיים קפוצות, עם חץ ועיגול ירוק שמסמנים את נקודת הלחיצה בין בית החזה לטבור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abdominal_thrusts%2C_point_of_applying.jpg · Wikimedia Commons · קרדיט: US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100 · רישיון: Public domain
+- **m4** חיילת במדי הצבא מתרגלת תמרון היימליך על בובת אימון בכיתה, בין חיילים אחרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Angeline_Sanchez%2C_a_newly_joined_Texas_State_Guardsman%2C_practices_the_Heimlich_Maneuver_on_a_dummy.jpg · Wikimedia Commons · קרדיט: Sgt. 1st Class Malcolm McClendon · רישיון: Public domain
+- **m5** איור משני חלקים: משמאל בית החזה עם עיגול ירוק שמסמן את נקודת הלחיצה, ומימין אדם העומד מאחורי אדם מורכן ולוחץ על בטנו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abdominal_thrusts_against_choking.jpg · Wikimedia Commons · קרדיט: US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100 · רישיון: Public domain
+- **m6** איור של אדם העומד מאחורי אדם מורכן, אגרופו על בטנו, וחץ שמראה את כיוון הלחיצה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abdominal_thrusts.jpg · Wikimedia Commons · קרדיט: US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100 · רישיון: Public domain
+- **m7** איור של תמרון הלחיצות בבטן נגד חנק, עם סימון נקודת הלחיצה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abdominal_thrusts_against_choking_%28cropped%29.jpg · Wikimedia Commons · קרדיט: US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100 · רישיון: Public domain
+- **m8** איור של בית החזה וידיים קפוצות, שמסמן את נקודת הלחיצה בתמרון הלחיצות בבטן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abdominal_thrusts%2C_point_of_applying_%28cropped%29.jpg · Wikimedia Commons · קרדיט: US ARMY MEDICAL DEPARTMENT CENTER AND SCHOOL FORT SAM HOUSTON, TEXAS 78234-6100 · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m9** כתבה של CNN מ-1990 על האופן שבו הנרי היימליך המציא ב-1974 את התמרון שלו. · https://www.youtube.com/watch?v=is1hN_xzgzM · CNN
+- **m10** דיווח של הניו יורק דיילי ניוז על הפעם הראשונה שבה היימליך השתמש בתמרון שלו כדי להציל אישה בת 87 שנחנקה. · https://www.youtube.com/watch?v=JZuxoxNZefY · New York Daily News
+- **m11** היימליך מדגים את התמרון בתוכנית של ג'וני קרסון ב-1980. · https://www.youtube.com/watch?v=liAK-sZnl5c · UrbanArtLA
+- **m12** ראיון עם ד"ר היימליך בהנחיית ד"ר מקדוגל ומרי מקדונו. · https://www.youtube.com/watch?v=HNQ1sh6j7cg · Dr. McDougall Health & Medical Center
+- **m13** דיווח על כך שהיימליך, בגיל 96, השתמש בתמרון שנקרא על שמו להצלת אדם נחנק. · https://www.youtube.com/watch?v=h3yWQ50MnBM · USA NEWS
+
+## מחלוקות (5)
+
+- כמה חיים הציל התמרון?
+  - היימליך עצמו: יותר מ-100,000 חיים ‹c10›
+  - ה-Jerusalem Post: מקובל להניח שבארה"ב לבדה יותר מ-100,000 ‹c34›
+  - הידברות, לפי הערכות: יותר מ-50,000 בארה"ב בלבד ‹c37›
+  - היסטורי.קום: עשרות אלפי חיים בחצי המאה שאחרי הפרסום ‹c7›
+  - רויטרס ו-NPR: אלפי נחנקים ‹c8, c40›
+- מתי נולד הרעיון: 1972 או 1974?
+  - הפורוורד: היימליך הגה את הטכניקה ב-1974 ‹c12›
+  - היימליך ל-AP ב-2014: ב-1972 החל לחפש פתרון, ובשנתיים הבאות הוביל צוות חוקרים ‹c59, c60›
+- איך נבדקה הטכניקה על כלבים?
+  - הפורוורד: קנה הנשימה של כלבים מורדמים נחסם בחתיכות בשר שנקשרו בחוטים למקרה חירום ‹c16›
+  - AP: לדרכי הנשימה של כלב מורדם הוחדר צינור עם בלון בקצהו ‹c61›
+- כמה מהר אומץ התמרון?
+  - הידברות: הטכניקה אומצה במהרה בידי רשויות רפואה, חברות תעופה ובתי עסק ‹c39›
+  - קורנל: האגודה הרפואית האמריקנית אישרה את התמרון ב-1975 ‹c50›
+  - הפורוורד: לממסד הרפואי לקח יותר מעשור לאמץ את התמרון ‹c20›
+- איך נקראה השיטה במאמר המקורי מ-1974?
+  - היימליך ל-NPR ב-1999: הוא קרא לה Subdiaphragmatic pressure, ושמו הוצמד לה רק אחר כך ‹c-aud-20261128-2›
+  - המאמר המקורי ב-Emergency Medicine: השיטה כבר נקראת בו "שיטת היימליך" ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- אין מספר מדויק ומוסכם של האנשים שהתמרון הציל
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.Gwern.net/doc/biology/1974-heimlich.pdf
+- המקור לא נפתח בהורדה: https://www.pbs.org/newshour/health/dr-heimlich-got-maneuver
+- המקור לא נפתח בהורדה: https://businessinsider.in/Dr-Heimlich-Is-Horrified-By-The-Red-Cross-Protocol-For-Saving-C
+- מחלוקת שנרשמה במחקר: הוויכוח האם יש להעדיף מכות בגב ולחיצות בטן (הצלב האדום, מאז 2006) או רק לחיצות בטן (היימליך ומשפחתו, ובעבר ה-AHA).
+- מחלוקת שנרשמה במחקר: המאמר של 1974 היה מאמר דעה לא פורמלי שנשען על ניסויים בבעלי חיים, והשם 'תמרון היימליך' הופיע לראשונה בעריכה ב-JAMA ב-12.8.1974.
+- מחלוקת שנרשמה במחקר: היימליך טען שהשיטה הצילה מעל 100,000 בני אדם, והערכות אחרות נמוכות יותר (למשל מעל 50,000 בארה"ב).
+- מחלוקת שנרשמה במחקר: הצעתו להשתמש בלחיצות בטן בטביעה ותיאורי מקרים שהציג שנויים במחלוקת, ויש טענות לזיוף.
+- מחלוקת שנרשמה במחקר: הצעתו מאוחר יותר לטפל בחולי איידס בהדבקה במלריה זכתה לביקורת חריפה.

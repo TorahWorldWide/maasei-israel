@@ -1,0 +1,303 @@
+# דף מידע: צ'חנובר והרשקו מהטכניון גילו איך התא מסמן חלבונים להשמדה, וזכו בפרס נובל
+
+`ciechanover-hershko-ubiquitin-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c1** פרס נובל בכימיה לשנת 2004 הוענק במשותף לאהרון צ'חנובר, אברם הרשקו וארווין רוז.
+  - ציטוט: „The Nobel Prize in Chemistry 2004 was awarded jointly to Aaron Ciechanover, Avram Hershko and Irwin Rose“
+  - [NobelPrize.org, סיכום פרס נובל בכימיה 2004](https://www.nobelprize.org/prizes/chemistry/2004/summary/) · שורה 24 · confirmed
+- **c4** אהרון צ'חנובר נולד ב-1947 בחיפה והוא אזרח ישראלי.
+  - ציטוט: „Aaron Ciechanover, born 1947 (57 years) in Haifa, Israel (Israeli citizen).“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 15 · confirmed
+- **c5** אברם הרשקו נולד ב-1937 בקרצג שבהונגריה והוא אזרח ישראלי.
+  - ציטוט: „Avram Hershko, born 1937 (67 years) in Karcag, Hungary (Israeli citizen).“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 16 · confirmed
+- **c6** ארווין רוז נולד ב-1926 בניו יורק והוא אזרח אמריקני.
+  - ציטוט: „Irwin Rose, born 1926 (78 years) in New York, USA (American citizen).“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 17 · confirmed
+- **c14** חלק גדול מהעבודה נעשה בחופשות שבתון שבהן הרשקו וצ'חנובר מהטכניון עבדו עם רוז במרכז הסרטן פוקס צ'ייס בפילדלפיה.
+  - ציטוט: „Avram Hershko and Aaron Ciechanover of the Technion (Israel Institute of Technology) spent with Irwin Rose at the Fox Chase Cancer Center in Philadelphia, USA.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 8 · confirmed
+- **c11** לפי ועדת נובל, פירוק חלבונים נחשב זמן רב לפחות חשוב מהבנת ייצורם.
+  - ציטוט: „the reverse, the degradation of proteins, has long been considered less important.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 6 · confirmed
+- **c13** בסוף שנות ה-70 ובתחילת שנות ה-80, בסדרת מחקרים ביוכימיים, הראו שלושת הזוכים שפירוק חלבונים בתא מתרחש בסדרת תגובות מדורגות.
+  - ציטוט: „in a series of epoch-making biochemical studies in the late 1970s and early 1980s, succeeded in showing that protein degradation in cells takes place in a series of step-wise reactions“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 8 · confirmed
+- **c3** התווית שמסמנת חלבון להשמדה היא מולקולה בשם יוביקוויטין, שנצמדת לחלבון ומלווה אותו אל הפרוטאזום.
+  - ציטוט: „The label consists of a molecule called ubiquitin. This fastens to the protein to be destroyed, accompanies it to the proteasome“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 9 · confirmed
+- **c24** לפי ועדת נובל, פגמים במערכת הפירוק עלולים לגרום למחלות שונות, כולל סוגי סרטן מסוימים.
+  - ציטוט: „Defects in the system can lead to various diseases including some types of cancer.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 3 · confirmed
+- **c7** בזמן הפרס הרשקו היה פרופסור מכובד במכון רפפורט למחקר במדעי הרפואה בטכניון בחיפה.
+  - ציטוט: „Distinguished Professor at the Rappaport Family Institute for Research in Medical Sciences at the Technion (Israel Institute of Technology), Haifa, Israel.“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 16 · confirmed
+- **c18** הפריצה המכרעת במחקר דווחה בשני מאמרים שצ'חנובר, הרשקו ורוז פרסמו ב-1980.
+  - ציטוט: „The decisive breakthrough in the research was reported in two works that Ciechanover, Hershko and Rose published in 1980.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 14 · confirmed
+- **c26** לפי ועדת נובל, התרופה Velcade, מעכבת פרוטאזום, בניסויים קליניים ואושרה לטיפול במיאלומה נפוצה.
+  - ציטוט: „One drug already in clinical trials is the proteasome inhibitor Velcade (PS341) which is approved for treatment of multiple myeloma.“
+  - [NobelPrize.org, מידע מדעי מתקדם, 2004 (PDF)](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2004-1.pdf) · שורה 18 · confirmed
+- **c15** לפי ועדת נובל, הרשקו החליט ב-1977 לעבור למיצוי של תאי דם אדומים לא בשלים (רטיקולוציטים).
+  - ציטוט: „After taking his doctorate, Avram Hershko had studied energy-dependent protein degradation in liver cells, but decided in 1977 to transfer to the reticulocyte extract described above.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 13 · confirmed
+- **c27** הרשקו כתב באוטוביוגרפיה שנולד ב-31 בדצמבר 1937 בקרצג שבהונגריה.
+  - ציטוט: „I was born on December 31, 1937, in Karcag, Hungary.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 1 · confirmed
+- **c30** הרשקו סיפר שב-1942 אביו, יהודי, נלקח על ידי הצבא ההונגרי לעבודות כפייה יחד עם גברים יהודים נוספים.
+  - ציטוט: „In 1942, my father was taken by the Hungarian Army to serve as a forced laborer, in the company of other Jewish men.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 2 · confirmed
+- **c29** הרשקו סיפר שסביו וסבתו מצד אמו נספו בשואה יחד עם 360,000 יהודי הונגריה וכמעט שני שלישים מיהודי קרצג.
+  - ציטוט: „My maternal grandparents perished in the Holocaust, along with 360,000 Hungarian Jews and almost two-thirds of the Jewish people of Karcag.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 3 · confirmed
+- **c28** הרשקו סיפר שמשפחתו חיה שלוש שנים בבודפשט ועלתה לישראל ב-1950.
+  - ציטוט: „the family lived for three years in Budapest, where my father found job as a schoolteacher. The family emigrated to Israel in 1950.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 3 · confirmed
+- **c31** צ'חנובר כתב שנולד בחיפה באוקטובר 1947, חודש לפני שהאו"ם הכיר בישראל כמדינה עצמאית.
+  - ציטוט: „I was born in Haifa, a port city in the northern part of Israel, in October 1947, one month before Israel was recognized by the United Nations“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · שורה 1 · confirmed
+- **c32** צ'חנובר סיפר שהוריו ראו חשיבות רבה בחינוכו כיהודי ישראלי גאה במדינה עצמאית.
+  - ציטוט: „It was extremely important for my parents to educate us as a new breed of proud Israeli Jews in their own independent country.“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · שורה 3 · confirmed
+- **c33** צ'חנובר כתב שאמו מתה ב-1958 ואביו ב-1964.
+  - ציטוט: „I lost both of my parents: my mother died in 1958 and my father in 1964.“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · שורה 5 · confirmed
+- **c2** לפי האקדמיה המלכותית השוודית למדעים, בניגוד לעניין הרב בייצור חלבונים בתא, לא רבים מהחוקרים התעניינו בפירוק חלבונים.
+  - ציטוט: „But as to the breaking down of proteins, not so many researchers were interested.“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 7 · confirmed
+- **c10** לפי ועדת נובל, תא אנושי מכיל כמאה אלף חלבונים שונים.
+  - ציטוט: „A human cell contains some hundred thousand different proteins.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 2 · confirmed
+- **c12** לפי ועדת נובל, סימפסון זיהה לראשון (ב-1953) שרוב פירוק החלבונים בתוך התא דורש אנרגיה מטבולית.
+  - ציטוט: „most intracellular protein degradation requires metabolic energy and this was first detected by Simpson“
+  - [NobelPrize.org, מידע מדעי מתקדם, 2004 (PDF)](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2004-1.pdf) · שורה 4 · confirmed
+- **c64** לפי קרן לסקר, הרשקו תהה מדוע תגובה שמשחררת אנרגיה דורשת ATP.
+  - ציטוט: „Hershko wondered why an inherently energy-producing reaction consumed ATP.“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 12 · confirmed
+- **c37** הרשקו כתב שחזר מסן פרנסיסקו לישראל ב-1971.
+  - ציטוט: „I returned from San Francisco to Israel in 1971.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 15 · confirmed
+- **c38** לפי קרן לסקר, הרשקו חזר לישראל ב-1972 והצטרף לטכניון.
+  - ציטוט: „In 1972, Avram returned to Israel where he joined the Technion“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 80 · confirmed
+- **c39** הרשקו סיפר שכל הפקולטה לרפואה בטכניון שכנה זמנית במנזר ישן בן שתי קומות.
+  - ציטוט: „The whole Faculty of Medicine was housed, on a temporary basis, in an old two-floor monastery.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 15 · confirmed
+- **c40** הרשקו סיפר שחברה ביוכימאית מירושלים אמרה לו שלא כדאי שרוב המעבדה שלו תעבוד על נושא חסר סיכוי.
+  - ציטוט: „she told me that I should not have most of my laboratory working on a hopeless subject“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 15 · confirmed
+- **c41** הרשקו סיפר שקיבל מענק מה-NIH, הראשון מחמש תקופות מענק רצופות.
+  - ציטוט: „I wrote it and got the grant, the first of five consecutive grant periods supported by the NIH.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 15 · confirmed
+- **c35** צ'חנובר כתב שבנובמבר 1976, לאחר שחרורו מהצבא, החל את לימודי הדוקטורט אצל הרשקו.
+  - ציטוט: „So in November of 1976, after my discharge from the national military service and a two-month driving trip across the USA, I started my graduate studies with Avram Hershko.“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · שורה 9 · confirmed
+- **c36** לפי קרן לסקר, צ'חנובר הצטרף למעבדת הרשקו כסטודנט לתואר מתקדם ב-1977.
+  - ציטוט: „In 1977, Ciechanover entered Hershko’s lab as a graduate student, and joined attempts to understand this process.“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 17 · confirmed
+- **c16** צ'חנובר והרשקו גילו שאפשר לחלק את המיצוי לשתי חלקיקים (פרקציות), שכל אחת מהן לא פעילה לבדה.
+  - ציטוט: „Aaron Ciechanover and Avram Hershko discovered that the extract could be divided into two fractions, each inactive on its own.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 13 · confirmed
+- **c65** לפי קרן לסקר, החוקרים הרתיחו את הפרקציה כדי להפריד את הגורם הנדרש לפירוק מהמוגלובין השופע.
+  - ציטוט: „After many conventional but unsuccessful attempts to separate the substance required for protein degradation from the abundant hemoglobin, the researchers took an unusual step: They boiled the fraction.“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 18 · confirmed
+- **c17** ב-1978 דיווחו החוקרים שהרכיב הפעיל באחת הפרקציות הוא פוליפפטיד עמיד לחום במשקל מולקולרי של 9000 בלבד, שכינו APF-1.
+  - ציטוט: „In 1978 the researchers reported that the active component of one fraction was a heat-stable polypeptide with a molecular weight of only 9000 which they termed APF-1“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 13 · confirmed
+- **c42** הרשקו סיפר שמומחה לחלבונים בטכניון אמר להם שהגורם שלהם אינו יכול להיות חלבון, אך הם מצאו שהוא חלבון.
+  - ציטוט: „we consulted a protein expert at the Technion who told us that our factor cannot be a protein“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 17 · confirmed
+- **c43** הרשקו כתב שב-1976 השתתף בכנס פוגרטי בבית הספר הלאומי לבריאות, שבו נכח גם רוז.
+  - ציטוט: „In 1976, I attended a Fogarty meeting on a quite general subject at the National Institutes of Health.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 18 · confirmed
+- **c44** לפי וילקינסון, הרשקו ורוז נפגשו לראשונה בכנס של קרן פוגרטי ב-1977.
+  - ציטוט: „Hershko and Rose first met at a Fogarty Foundation meeting in 1977 where they discovered their mutual interests in ATP-dependent proteolysis.“
+  - [PMC, מאמר מדעי על מערכת היוביקוויטין, אתר ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097) · שורה 12 · confirmed
+- **c46** הרשקו סיפר בהרצאתו שהגילוי שנוצר קשר אמיד קוולנטי בין יוביקוויטין לחלבון המטרה נעשה יחד עם רוז בקיץ 1979 בפילדלפיה.
+  - ציטוט: „the discovery that a covalent amide bond is formed between ubiquitin and the substrate protein was made together with Ernie Rose in that summer in Philadelphia.“
+  - [NobelPrize.org, הרצאת נובל של הרשקו (PDF)](https://nobelprize.org/uploads/2018/06/hershko-lecture.pdf) · שורה 24 · confirmed
+- **c19** במאמר השני הוכח שמולקולות APF-1 רבות יכולות להיקשר לאותו חלבון מטרה, תופעה שנקראה פולי-יוביקוויטינציה.
+  - ציטוט: „In the second work it was further shown that many APF-1 molecules could be bound to the same target protein; the latter phenomenon was termed polyubiquitination.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 15 · confirmed
+- **c47** לפי וילקינסון, היה ספקנות ניכרת כלפי הפרדיגמה החדשה כשהמאמרים פורסמו.
+  - ציטוט: „These papers drew powerful conclusions from fairly simple biochemical experiments, but at the time there was considerable skepticism of this new paradigm.“
+  - [PMC, מאמר מדעי על מערכת היוביקוויטין, אתר ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097) · שורה 23 · confirmed
+- **c45** הרשקו כתב שהמחלוקות היחידות ביניהם היו כשרוז סירב להיות שותף למאמר שבו תרם תרומה משמעותית.
+  - ציטוט: „Our only disputes were when he refused to be co-author of work to which he actually made significant contributions.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 20 · confirmed
+- **c62** לפי וילקינסון, רוז היה פטרון ותורם אינטלקטואלי הרבה מעבר למה שמעיד מספר מאמריו המשותפים.
+  - ציטוט: „Rose was a patron and intellectual contributor far beyond what might be indicated by his authorship on the papers of that era.“
+  - [PMC, מאמר מדעי על מערכת היוביקוויטין, אתר ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097) · שורה 12 · confirmed
+- **c20** בין 1981 ל-1983 גיבשו צ'חנובר, הרשקו ורוז את ההשערה של תיוג היוביקוויטין רב-השלבי באמצעות בידוד שלוש פעילויות אנזימטיות, E1, E2 ו-E3.
+  - ציטוט: „Between 1981 and 1983, Ciechanover, Hershko and Rose worked out the multi-step ubiquitin-tagging hypothesis by isolating and characterizing three separate enzyme activities, E1, E2 and E3.“
+  - [NobelPrize.org, מידע מדעי מתקדם, 2004 (PDF)](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2004-1.pdf) · שורה 8 · confirmed
+- **c21** אנזים E3 הוא שקובע אילו חלבונים בתא יסומנו להשמדה בפרוטאזומים.
+  - ציטוט: „It is the specificity of the E3 enzyme that determines which proteins in the cell are to be marked for destruction in the proteasomes.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 17 · confirmed
+- **c63** לפי קרן לסקר, ב-1985 הראה הרשקו שמולקולות יוביקוויטין רבות מתחברות לחלבונים בשרשרת.
+  - ציטוט: „In 1985, Hershko showed that the many ubiquitin molecules add to proteins by linking together“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 25 · confirmed
+- **c23** לפי ועדת נובל, תא אנושי מכיל כ-30,000 פרוטאזומים, מבנים דמויי חבית שמפרקים כמעט כל חלבון לפפטידים קצרים.
+  - ציטוט: „A human cell contains about 30,000 proteasomes: these barrel-formed structures can break down practically all proteins to 7-9-amino-acid-long peptides.“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 21 · confirmed
+- **c22** לפי ועדת נובל, עד 30% מהחלבונים החדשים בתא מפורקים בפרוטאזומים כי אינם עוברים את בקרת האיכות של התא.
+  - ציטוט: „we now know that up to 30% of the newly-synthesised proteins in a cell are broken down via the proteasomes“
+  - [NobelPrize.org, מידע פופולרי, 2004](https://www.nobelprize.org/prizes/chemistry/2004/popular-information/) · שורה 19 · confirmed
+- **c55** הרשקו כתב בהרצאתו שהמתחם שנקרא ציקלוזום נקרא כך בשל גודלו הגדול ותפקידיו החשובים בוויסות מחזור התא.
+  - ציטוט: „We called this ubiquitin ligase complex the cyclosome, to denote its large size and important roles in cell cycle regulation“
+  - [NobelPrize.org, הרצאת נובל של הרשקו (PDF)](https://nobelprize.org/uploads/2018/06/hershko-lecture.pdf) · שורה 18 · confirmed
+- **c48** לפי קרן לסקר, זו הייתה הראיה הברורה הראשונה שהצמדת יוביקוויטין לחלבונים חיונית לפירוקם בתא חי.
+  - ציטוט: „This was the first clear evidence that attaching ubiquitin to proteins is essential for their degradation in a living cell.“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 31 · confirmed
+- **c25** לפי ועדת נובל, כשהפירוק אינו פועל כראוי חולים, למשל בסרטן צוואר הרחם ובסיסטיק פיברוזיס.
+  - ציטוט: „When the degradation does not work correctly, we fall ill. Cervical cancer and cystic fibrosis are two examples.“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 10 · confirmed
+- **c54** לפי הטכניון (2024), הגילויים הובילו להבנה עמוקה יותר של מחלות הנגרמות מהפרעות בפירוק חלבונים, כולל סרטן, סיסטיק פיברוזיס, דלקות ומחלות נוירולוגיות.
+  - ציטוט: „These discoveries led to a deeper understanding of diseases caused by disruptions in protein degradation, including cancer, cystic fibrosis, inflammation, and neurological diseases.“
+  - [הטכניון, Nobel Prize Winners Mark 20th Anniversary, 10.2024](https://www.technion.ac.il/en/2024/10/nobel-prize-winners-mark-20th-anniversary/) · שורה 10 · confirmed
+- **c8** ארווין רוז היה מומחה במחלקה לפיזיולוגיה וביופיזיקה בבית הספר לרפואה של אוניברסיטת קליפורניה באירווין.
+  - ציטוט: „Specialist at the Department of Physiology and Biophysics, College of Medicine, University of California, Irvine, USA.“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 17 · confirmed
+- **c9** סכום הפרס היה 10 מיליון כתר שוודי, שיחולק שווה בשווה בין הזוכים.
+  - ציטוט: „Prize amount: SEK 10 million, will be shared equally among the Laureates.“
+  - [NobelPrize.org, הודעה לעיתונות, 6.10.2004](https://www.nobelprize.org/prizes/chemistry/2004/press-release/) · שורה 18 · confirmed
+- **c50** לפי ynet, שני הישראלים הרשקו וצ'חנובר קיבלו את פרס נובל בטקס חגיגי בסטוקהולם, לאחר שההכרזה ניתנה באוקטובר.
+  - ציטוט: „הישראלים פרופ' אברהם הרשקו ופרופ' אהרון צ'חנובר, יחד עם עמיתם האמריקני פרופ' ארווין רוז, קיבלו הערב (ו') בטקס חגיגי ומלא הוד בסטוקהולם, שבדיה“
+  - [ynet, הרשקו וצ'חנובר קיבלו את הפרס](https://www.ynet.co.il/articles/0,7340,L-3016630,00.html) · שורה 3 · confirmed
+- **c51** לפי ynet, עד אז זכו בפרס נובל חמישה ישראלים נוספים מלבד צ'חנובר והרשקו.
+  - ציטוט: „עד היום, מלבד צ'חנובר והרשקו, זכו בפרס חמישה ישראלים נוספים“
+  - [ynet, הרשקו וצ'חנובר קיבלו את הפרס](https://www.ynet.co.il/articles/0,7340,L-3016630,00.html) · שורה 10 · confirmed
+- **c52** לפי הטכניון (2024), המחקר של הרשקו, צ'חנובר ורוז החל בשנות ה-70.
+  - ציטוט: „The pioneering research of Distinguished Professor Hershko and Distinguished Professor Ciechanover and their Nobel co-recipient, Professor Irwin Rose, began in the 1970s.“
+  - [הטכניון, Nobel Prize Winners Mark 20th Anniversary, 10.2024](https://www.technion.ac.il/en/2024/10/nobel-prize-winners-mark-20th-anniversary/) · שורה 7 · confirmed
+- **c60** הרשקו כתב שכשעלה לישראל ב-1950 היה פחות מגיל 13.
+  - ציטוט: „This was not too difficult for children (I was less than 13 at that time), but it was more difficult for my parents.“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · שורה 5 · confirmed
+- **c61** לפי קרן לסקר, הרשקו היה בן 13 כשהמשפחה עלתה לישראל ב-1950.
+  - ציטוט: „In 1950, when Avram was 13, the family emigrated to Israel.“
+  - [קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין](https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/) · שורה 78 · confirmed
+- **c34** צ'חנובר כתב במקום אחר שמאז מות אביו (1963-1975) לא היה לו בית יציב.
+  - ציטוט: „During all the years since the death of my father (1963-1975), I did not have a real stable home“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · שורה 8 · confirmed
+- **c66** לפי המאמר של פינלי, צ'חנובר ווארשבסקי (Cell, 1984), קו התאים המוטנטי ts85, ששימש במחקר, הוא קו תאי עכבר.
+  - ציטוט: „We show that the mouse cell line ts85, a previously isolated cell cycle mutant, is temperature-sensitive“
+  - [Caltech Authors, Finley, Ciechanover & Varshavsky, Thermolability of ubiquitin-activating enzyme from the mammalian cell cycle mutant ts85 (Cell, 1984)](https://authors.library.caltech.edu/records/17eky-8z796) · שורה 10 · confirmed
+- **c-aud-20261128-6** הפריצה המכרעת דווחה בשני מאמרים שצ'חנובר והרשקו פרסמו ב-1980, השני שבהם יחד עם רוז.
+  - ציטוט: „Hershko, A., Ciechanover, A., Heller, H., Haas, A. L. & Rose, I. A. (1980)“
+  - [Keith D. Wilkinson, The discovery of ubiquitin-dependent proteolysis, PNAS 2005 (PMC1266097)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** חלק גדול מהעבודה נעשה במעבדתו של רוז במרכז הסרטן פוקס צ'ייס בפילדלפיה: הרשקו עשה שם שבתון ב-1977–1978, ובשנים הבאות שהו שם הרשקו וצ'חנובר כמה חודשים בכל קיץ.
+  - ציטוט: „Avram spent a sabbatical in his laboratory in 1977-1978, and I joined him for the first time for several months in the summer of 1978“
+  - [NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** ארווין רוז נולד ב-1926 בניו יורק, היה אזרח אמריקני ומת ב-2015.
+  - ציטוט: „Family members said he died in his sleep early Tuesday in Deerfield, Mass.“
+  - [UC Irvine News, Nobel laureate Irwin Rose dead at 88, 2 June 2015](https://news.uci.edu/2015/06/02/nobel-laureate-irwin-rose-dead-at-88/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** אהרון צ'חנובר כתב שנולד בחיפה באוקטובר 1947, חודש לפני שעצרת האו"ם החליטה על הקמת מדינה יהודית ומדינה ערבית בארץ ישראל.
+  - ציטוט: „Independent Arab and Jewish States and the Special International Regime for the City of Jerusalem“
+  - [UN General Assembly Resolution 181 (II), 29 November 1947 (text at Yale Law School Avalon Project)](https://avalon.law.yale.edu/20th_century/res181.asp) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** הרשקו כתב באוטוביוגרפיה: 360,000 יהודי הונגריה
+  - ציטוט: „along with 360,000 Hungarian Jews“
+  - [NobelPrize.org, אברם הרשקו, אוטוביוגרפיה](https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** מוזיאון השואה האמריקני (USHMM): כ-550,000 יהודים שחיו בהונגריה
+  - ציטוט: „The Nazis and their Hungarian collaborators murdered approximately 550,000 Jews living in Hungary during the Holocaust.“
+  - [USHMM Holocaust Encyclopedia, The Holocaust in Hungary](https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary) · audit 2026-11-28 · confirmed
+
+## מקורות (16)
+
+- **src1** NobelPrize.org, סיכום פרס נובל בכימיה 2004 · official · https://www.nobelprize.org/prizes/chemistry/2004/summary/
+- **src2** NobelPrize.org, הודעה לעיתונות, 6.10.2004 · official · https://www.nobelprize.org/prizes/chemistry/2004/press-release/
+- **src3** NobelPrize.org, מידע פופולרי, 2004 · official · https://www.nobelprize.org/prizes/chemistry/2004/popular-information/
+- **src4** קרן לסקר, פרס לסקר 2000 על מערכת היוביקוויטין · organisation · https://laskerfoundation.org/winners/ubiquitin-system-for-regulated-protein-degradation/
+- **src5** NobelPrize.org, מידע מדעי מתקדם, 2004 (PDF) · official · https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2004-1.pdf
+- **src6** NobelPrize.org, אברם הרשקו, אוטוביוגרפיה · official · https://www.nobelprize.org/prizes/chemistry/2004/hershko/biographical/
+- **src7** NobelPrize.org, אהרן צ'חנובר, אוטוביוגרפיה · official · https://www.nobelprize.org/prizes/chemistry/2004/ciechanover/biographical/
+- **src8** PMC, מאמר מדעי על מערכת היוביקוויטין, אתר ncbi.nlm.nih.gov · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097
+- **src9** NobelPrize.org, הרצאת נובל של הרשקו (PDF) · official · https://nobelprize.org/uploads/2018/06/hershko-lecture.pdf
+- **src10** הטכניון, Nobel Prize Winners Mark 20th Anniversary, 10.2024 · organisation · https://www.technion.ac.il/en/2024/10/nobel-prize-winners-mark-20th-anniversary/
+- **src11** ynet, הרשקו וצ'חנובר קיבלו את הפרס · press · https://www.ynet.co.il/articles/0,7340,L-3016630,00.html
+- **src13** Caltech Authors, Finley, Ciechanover & Varshavsky, Thermolability of ubiquitin-activating enzyme from the mammalian cell cycle mutant ts85 (Cell, 1984) · reference · https://authors.library.caltech.edu/records/17eky-8z796
+- **src9004** Keith D. Wilkinson, The discovery of ubiquitin-dependent proteolysis, PNAS 2005 (PMC1266097) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC1266097/
+- **src9005** UC Irvine News, Nobel laureate Irwin Rose dead at 88, 2 June 2015 · organisation · https://news.uci.edu/2015/06/02/nobel-laureate-irwin-rose-dead-at-88/
+- **src9006** UN General Assembly Resolution 181 (II), 29 November 1947 (text at Yale Law School Avalon Project) · official · https://avalon.law.yale.edu/20th_century/res181.asp
+- **src9007** USHMM Holocaust Encyclopedia, The Holocaust in Hungary · organisation · https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary
+
+## תמונות (14)
+
+- **m1** דיוקן מקרוב של אהרון צ'חנובר, עם מיקרופון קטן על הלחי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aaron_Ciechanover_01.JPG · Wikimedia Commons · קרדיט: Bengt Oberger · רישיון: CC BY-SA 4.0
+- **m2** דיוקן בשחור-לבן של אהרון צ'חנובר בחולצה כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aaron_Ciechanover_1.jpg · Wikimedia Commons · קרדיט: Sharon Gabay · רישיון: CC BY-SA 4.0
+- **m3** פרופ' אהרון צ'חנובר נואם בטכניון, בפברואר 2018, ומחווה בידיו ליד מיקרופון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aaron_Ciechanover_Speaking_at_the_Technion%2C_February_2018_%28cropped%29.jpg · Wikimedia Commons · קרדיט: DanielTahar · רישיון: CC BY-SA 4.0
+- **m4** פרופ' אהרון צ'חנובר נואם בטכניון, בפברואר 2018, מול שלט הטכניון ודגל ישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aaron_Ciechanover_Speaking_at_the_Technion%2C_February_2018.jpg · Wikimedia Commons · קרדיט: DanielTahar · רישיון: CC BY-SA 4.0
+- **m5** דיוקן של אהרון צ'חנובר, זוכה פרס נובל בכימיה, שצולם ב-2004 על ידי לשכת העיתונות הממשלתית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Nobel_Laureate_Aaron_Ciechanover.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m6** דיוקן של פרופ' אברהם הרשקו, זוכה פרס נובל בכימיה, בחליפה כהה ובעניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Nobel_Laureate_Avram_Hershko.jpg · Wikimedia Commons · קרדיט: Amos Ben Gershom · רישיון: CC BY-SA 3.0
+- **m7** לוחית זיכרון מוזהבת עם השם Avram Hershko והשנה 2004, בכתב הונגרי, בפסל פארק ויגנר באגר שבהונגריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Avram_Hershko%2C_Eger.JPG · Wikimedia Commons · קרדיט: Rakás · רישיון: CC BY-SA 4.0
+- **m8** דיוקן של אברהם הרשקו מחייך, בסוודר כחול על רקע כחול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Avram_Hershko.jpg · Wikimedia Commons · קרדיט: Sharon Gabay · רישיון: CC BY-SA 4.0
+- **m14** שלושת זוכי פרס נובל בכימיה לשנת 2004 יושבים ליד שולחן מול שלט האקדמיה המלכותית השוודית למדעים; על השולחן שלטי שמות של רוז והרשקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel2004chemistrylaurets.JPG · Wikimedia Commons · קרדיט: Photograph by Avi Blizovsky · רישיון: CC BY-SA 3.0
+- **m18** אהרון צ'חנובר (בכימיה) ולינדה באק (ברפואה), זוכי נובל 2004, יושבים באוטובוס בניו יורק בדרך לאירוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:AaronCiechanoverLindaBuck.jpg · Wikimedia Commons · קרדיט: Betsythedevine aka Betsy Devine · רישיון: CC BY-SA 3.0
+- **m19** אהרון צ'חנובר מרצה באודיטוריום בברזיליה, בידיים מורמות ובמיקרופון ראש.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pr%C3%AAmio_Nobel_de_Qu%C3%ADmica_faz_palestra_na_UnB_3.jpg · Wikimedia Commons · קרדיט: Agência Brasil Fotografias · רישיון: CC BY 2.0
+- **m20** אהרון צ'חנובר מרצה בברזיליה בפני שלט "Nobel Prize", 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pr%C3%AAmio_Nobel_de_Qu%C3%ADmica_faz_palestra_na_UnB_7.jpg · Wikimedia Commons · קרדיט: Agência Brasil Fotografias · רישיון: CC BY 2.0
+- **m21** אהרון צ'חנובר מרצה ב"ימי נובל" בירוואן, אפריל 2016; על המסך שקופית על רפואה מותאמת אישית.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D4%B1%D5%B0%D5%A1%D6%80%D5%B8%D5%B6_%D5%89%D5%AB%D5%AD%D5%A1%D5%B6%D5%B8%D5%BE%D5%A5%D6%80_%D4%B5%D6%80%D6%87%D5%A1%D5%B6%D5%B8%D6%82%D5%B4.jpg · Wikimedia Commons · קרדיט: Գարվիք · רישיון: CC BY-SA 4.0
+- **m24** אנדרטת "עץ המדעים" בסגד, ובה לוח אבן עם רשימת זוכי נובל, ביניהם אהרון צ'חנובר, כימיה 2004.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ady_Platz%2C_Baum_der_Wissenschaften%2C_Denkmal%2C_2023_Szeged.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m9** הטכניון מסביר את פרס נובל בכימיה 2004 ואת פירוק חלבוני הגוף באמצעות יוביקוויטין, בעבודת הרשקו וצ'חנובר. · https://www.youtube.com/watch?v=y6tGVaWMr8g · הטכניון - מכון טכנולוגי לישראל
+- **m10** הסבר של אהרון צ'חנובר על פירוק חלבונים בתיווך יוביקוויטין, בסרטון של הטכניון. · https://www.youtube.com/watch?v=2ubaTVoQ6oU · הטכניון - מכון טכנולוגי לישראל
+- **m11** הרצאה של פרופ' אברהם הרשקו בטכניון על הסיבות והדרך שבהן מתפרקים חלבונים בתאים. · https://www.youtube.com/watch?v=X918IWGsqyE · הטכניון - מכון טכנולוגי לישראל
+- **m12** הרצאה של הרשקו בסדרת הטכניון "תגליות מדעיות המשנות את פני המאה", על פירוק חלבונים בגוף. · https://www.youtube.com/watch?v=1rQMFocJN8k · הטכניון - מכון טכנולוגי לישראל
+- **m13** ראיון של האקדמיה הלאומית הישראלית למדעים עם פרופ' אברהם הרשקו, על דרכו במחקר מלימודי הרפואה ואילך. · https://www.youtube.com/watch?v=6lUUiPhGFzo · The Israel Academy of Sciences and Humanities
+
+## מחלוקות (7)
+
+- מתי החל המחקר שהוביל לגילוי?
+  - ועדת נובל: בסוף שנות ה-70 ובתחילת שנות ה-80 ‹c13›
+  - הטכניון (2024): המחקר החל בשנות ה-70 ‹c52›
+- באיזו שנה החל צ'חנובר את הדוקטורט אצל הרשקו?
+  - צ'חנובר כתב: בנובמבר 1976, לאחר שחרורו מהצבא ‹c35›
+  - קרן לסקר: הוא הצטרף למעבדה ב-1977 ‹c36›
+- באיזו שנה חזר הרשקו לישראל?
+  - הרשקו כתב שחזר מסן פרנסיסקו ב-1971 ‹c37›
+  - קרן לסקר: הוא חזר ב-1972 והצטרף לטכניון ‹c38›
+- באיזו שנה נפגשו הרשקו ורוז בכנס פוגרטי?
+  - הרשקו כתב שב-1976 השתתף בכנס פוגרטי, ושרוז נכח בו ‹c43›
+  - וילקינסון: השניים נפגשו לראשונה בכנס של קרן פוגרטי ב-1977 ‹c44›
+- בן כמה היה הרשקו כשעלה לישראל?
+  - הרשקו כתב שהיה פחות מגיל 13 ‹c60›
+  - קרן לסקר: הוא היה בן 13 ‹c61›
+- באיזו שנה מת אביו של צ'חנובר?
+  - צ'חנובר כתב שאביו מת ב-1964 ‹c33›
+  - במקום אחר כתב שמאז מות אביו, בשנים 1963–1975, לא היה לו בית יציב ‹c34›
+- כמה מיהודי הונגריה נרצחו בשואה?
+  - הרשקו כתב באוטוביוגרפיה: 360,000 יהודי הונגריה ‹c-aud-20261128-3›
+  - מוזיאון השואה האמריקני (USHMM): כ-550,000 יהודים שחיו בהונגריה ‹c-aud-20261128-4›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d6 יושבה (settle 24.11): האם התאים המוטנטיים היו של עכבר או של אוגר? · https://authors.library.caltech.edu/records/17eky-8z796
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Avram-Hershko
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Aaron-Ciechanover
+- מחלוקת שנרשמה במחקר: כתיב שמו של הרשקו משתנה בין המקורות: אברם, אברהם ו-Avraham.
+- מחלוקת שנרשמה במחקר: מקורות שונים נותנים שנים שונות להכרה כפרופסור מן המניין או כפרופסור מכובד בטכניון (1980 לעומת 1998).
+- מחלוקת שנרשמה במחקר: העבודה המכרעת נעשתה בעיקר במעבדתו של רוז בפילדלפיה בארה"ב, ולא בטכניון, ורוז, שאינו ישראלי, שותף מלא בפרס. צריך לנסח בהתאם את הטענה 'זכו מהטכניון'.
+- מחלוקת שנרשמה במחקר: ynet ומקורות נוספים דיווחו על הפרס כפרס הנובל הראשון במדעים לישראלים (צ'חנובר והרשקו), אבל צריך לוודא את הניסוח, כי קדמו להם פרסי נובל לספרות ולשלום.

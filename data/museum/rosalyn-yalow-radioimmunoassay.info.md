@@ -1,0 +1,312 @@
+# דף מידע: רוזלין ילו והרדיואימונואסיי
+
+`rosalyn-yalow-radioimmunoassay` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c2** רוזלין ילו נולדה ב-19 ביולי 1921 בניו יורק ונפטרה ב-30 במאי 2011, והייתה פיזיקאית רפואית אמריקאית.
+  - ציטוט: „Rosalyn S. Yalow (born July 19, 1921, New York, New York, U.S.—died May 30, 2011, New York) was an American medical physicist“
+  - [Encyclopaedia Britannica, Rosalyn S. Yalow](https://www.britannica.com/biography/Rosalyn-Yalow) · שורה 8 · confirmed
+- **c60** ב-14 באוקטובר 1977 קיבלה ילו את השיחה מסטוקהולם על הזכייה בפרס נובל.
+  - ציטוט: „On the morning of October 14, 1977, after a sleepless night, Yalow received the phone call from Stockholm she had desired.“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 42 · confirmed
+- **c4** לפי ארכיון הנשים היהודיות, ילו נולדה למשפחה יהודית ב-1921 בברונקס, ניו יורק, וקיבלה דוקטורט בפיזיקה.
+  - ציטוט: „She was born into a Jewish family in 1921 in the Bronx, New York, and received a doctorate from Urbana University in Physics.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 4 · confirmed
+- **c20** ב-1950 מונתה ילו לפיזיקאית וסגנית ראש שירות הרדיואיזוטופים בבית החולים ועזבה את ההוראה.
+  - ציטוט: „In 1950, she was appointed physicist and assistant chief of the hospital“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 15 · confirmed
+- **c22** ילו חיפשה שותף מחקר עם ניסיון רפואי ומצאה את סולומון ברסון, רופא צעיר בבית החולים של ה-VA.
+  - ציטוט: „She began a search for a research partner who had medical experience and found Solomon Berson, a young doctor at the VA hospital.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 17 · confirmed
+- **c23** במשך 22 שנה עבדו ילו וברסון יחד בשימוש באיזוטופים רדיואקטיביים לחקר מה שקורה בגוף האדם.
+  - ציטוט: „For the next 22 years Yalow and Berson worked together using radioactive isotopes to study what happens inside the human body.“
+  - [Science History Institute, Rosalyn Yalow and Solomon Berson](https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/) · שורה 18 · confirmed
+- **c1** הנימוק לפרס נובל היה "על פיתוח רדיואימונואסיי של הורמוני פפטיד".
+  - ציטוט: „for the development of radioimmunoassays of peptide hormones“
+  - [NobelPrize.org, Rosalyn Yalow, פרס נובל לרפואה 1977](https://www.nobelprize.org/prizes/medicine/1977/yalow/) · שורה 6 · confirmed
+- **c39** לפי הערכה שצוטטה בהרצאת נובל, ב-1975 ביצעו בארצות הברית לבדה יותר מ-4000 מעבדות קליניות בדיקות רדיואימונואסיי.
+  - ציטוט: „in 1975, in the United States alone, over 4000 hospital and non-hospital clinical laboratories performed radioimmunoassays of all kinds“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 14 · confirmed
+- **c24** ילו סיפרה בהרצאת נובל שמ-1950 ועד מותו ב-1972 ד"ר סולומון ברסון היה שותפה למסע המדעי.
+  - ציטוט: „From 1950 until his untimely death in 1972, Dr. Solomon Berson was joined with me in this scientific adventure“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 2 · confirmed
+- **c57** פרס לסקר למחקר רפואי בסיסי, שזכתה בו ב-1976 בגיל 55, היה היוקרתי בפרסיה לפני הנובל.
+  - ציטוט: „The most prestigious of her awards was the Albert Lasker Prize for Basic Medical Research, which she won in 1976 at age 55.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 25 · confirmed
+- **c75** ב-1988 קיבלה ילו את המדליה הלאומית למדע.
+  - ציטוט: „In 1988, she was awarded the National Medal of Science and in 1993 she was inducted into the National“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 31 · confirmed
+- **c6** לפי מכון ההיסטוריה של המדע, ילו נולדה בשם רוזלין סוסמן וגדלה בעיר ניו יורק, במנהטן.
+  - ציטוט: „Yalow was born Rosalyn Sussman and grew up in New York City on Manhattan“
+  - [Science History Institute, Rosalyn Yalow and Solomon Berson](https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/) · שורה 6 · confirmed
+- **c7** הוריה של ילו, מהגרים ממזרח אירופה, רצו שתקבל את ההשכלה שנמנעה מהם.
+  - ציטוט: „Her parents, immigrants from Eastern Europe, wanted her to have the education that had been denied them.“
+  - [Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011](https://jwa.org/blog/remembering-rosalyn-s-yalow) · שורה 3 · confirmed
+- **c8** ילו תכננה להיות מורה עד שבגיל 17 קראה ביוגרפיה של מארי קירי ומצאה בה מופת.
+  - ציטוט: „Yalow planned to become a teacher until, at 17, she read a biography of Marie Curie and found her role model.“
+  - [Jewish Women's Archive, This Week in History, 8.12.1977](https://jwa.org/thisweek/dec/08/1977/rosalyn-s-yalow) · שורה 5 · confirmed
+- **c9** הרצאה של אנריקו פרמי ב-1939 על ביקוע גרעיני חיזקה את הנחישות של ילו להתמסר למדע הגרעיני.
+  - ציטוט: „A 1939 lecture by Italian scientist Enrico Fermi on nuclear fission, which had just been discovered by Otto Hahn, Lise Meitner, and Fritz Strassmann“
+  - [Science History Institute, Rosalyn Yalow and Solomon Berson](https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/) · שורה 9 · confirmed
+- **c10** לאחר שסיימה את הנטר קולג' ב-1941, אוניברסיטה אחר אוניברסיטה דחו את בקשתה ללימודים מתקדמים.
+  - ציטוט: „she was turned down by one university after another. Only one admissions office was honest enough to admit the real reason“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 9 · confirmed
+- **c11** לפי ארכיון הנשים היהודיות, משרד קבלה אחד הודה שסבר כי כיהודייה וכאישה לא תמצא עבודה בתחום.
+  - ציטוט: „they believed that, as a Jew and a woman, she would never get a job in the field.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 9 · confirmed
+- **c12** לפי ארכיון הנשים היהודיות, קצין קבלה הסביר את הסיבה האמיתית לדחייתה: היא מניו יורק, יהודייה ואישה.
+  - ציטוט: „She is from New York. She is Jewish. She is a woman.“
+  - [Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011](https://jwa.org/blog/remembering-rosalyn-s-yalow) · שורה 4 · confirmed
+- **c13** ילו קיבלה משרת מזכירה באוניברסיטת קולומביה והתכוננה ללימודי ערב.
+  - ציטוט: „Rosalyn accepted a secretarial job at Columbia University and prepared to take night classes.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 10 · confirmed
+- **c14** בסוף הקיץ, ממש לפני תחילת העבודה, ילו קיבלה הצעה מאוניברסיטת אילינוי באורבנה.
+  - ציטוט: „At the end of the summer, just before she was scheduled to begin working, Yalow received an offer from the University of Illinois at Urbana.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 12 · confirmed
+- **c15** באורבנה הייתה ילו בת העשרים האישה היחידה מבין 400 אנשי סגל ועוזרי הוראה, ואחת משלושה יהודים בלבד.
+  - ציטוט: „At Urbana, twenty-year-old Rosalyn was the only woman among 400 faculty and teaching assistants and one of only three Jews.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 13 · confirmed
+- **c16** לפי ארכיון הנשים היהודיות, ילו ואהרון ילו נישאו ב-6 ביוני 1943.
+  - ציטוט: „The two struck up a friendship that developed into a romance. On June 6, 1943, they were married.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 13 · confirmed
+- **c17** לפי מוזיאון הנשים הלאומי, אהרון ילו היה לבעלה ב-1942.
+  - ציטוט: „She and Aaron Yalow—who would become her husband in 1942—were among the few Jews in the program“
+  - [National Women's History Museum, Rosalyn Yalow](https://www.womenshistory.org/node/2475) · שורה 15 · confirmed
+- **c18** בני הזוג ילו קיבלו תארי דוקטור בפיזיקה יחד ב-1945.
+  - ציטוט: „The Yalows received their doctorates in physics together in 1945.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 14 · confirmed
+- **c19** ב-1947 בתי החולים של מינהל המסחר הוותיקים (VA) פתחו תוכנית מחקר לשימוש בחומרים רדיואקטיביים לאבחון וטיפול במחלות.
+  - ציטוט: „In 1947, the Veterans Administration hospitals had launched a research program to explore the use of radioactive substances for the diagnosis and treatment of disease.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 15 · confirmed
+- **c21** לפי אנציקלופדיה.קום, ילו קיבלה כמשרד קטן חדר שירות שהוסב בבית החולים, ובו הקימה את אחת ממעבדות הרדיואיזוטופים הראשונות באמריקה.
+  - ציטוט: „she was given as her small office a converted janitor's closet in the hospital wing“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 25 · confirmed
+- **c25** לפי הרצאת נובל, ד"ר ארתור מירסקי שיער שסוכרת בהתבגרות אינה נובעת מחסר בהפרשת אינסולין.
+  - ציטוט: „Dr. I. Arthur Mirsky had hypothesized that maturity-onset diabetes might not be due to a deficiency of insulin secretion“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 2 · confirmed
+- **c26** כדי לבדוק את ההשערה חקרו ילו וברסון את חילוף החומרים של אינסולין מסומן ב-131I לאחר מתן תוך-ורידי לנבדקים סוכרתיים ולא-סוכרתיים.
+  - ציטוט: „To test this hypothesis we studied the metabolism of 131I-labeled insulin following intravenous administration to non-diabetic and diabetic subjects“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 2 · confirmed
+- **c27** ילו וברסון הבחינו שאינסולין רדיואקטיבי נעלם לאט יותר מהפלזמה של מטופלים שקיבלו אינסולין.
+  - ציטוט: „We observed that radioactive insulin disappeared more slowly from the plasma of patients who had received insulin“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 2 · confirmed
+- **c30** לפי בריטניקה, ילו וברסון שיערו שאינסולין זר גרם לייצור נוגדנים.
+  - ציטוט: „Yalow and Berson theorized that the foreign insulin stimulated the production of antibodies“
+  - [Encyclopaedia Britannica, Rosalyn S. Yalow](https://www.britannica.com/biography/Rosalyn-Yalow) · שורה 10 · confirmed
+- **c29** לפי אתר פרס נובל, קודם לכן סברו שהמחלה נגרמת מחסר באינסולין.
+  - ציטוט: „Previously it was thought that the disease was caused by a lack of insulin.“
+  - [NobelPrize.org, Rosalyn Yalow, פרס נובל לרפואה 1977](https://www.nobelprize.org/prizes/medicine/1977/yalow/) · שורה 11 · confirmed
+- **c28** לפי אתר פרס נובל, ילו וברסון הוכיחו שסוכרת מסוג 2 נגרמת משימוש לא יעיל של הגוף באינסולין.
+  - ציטוט: „they were able to prove that type 2 diabetes is caused by the body's inefficient use of insulin“
+  - [NobelPrize.org, Rosalyn Yalow, פרס נובל לרפואה 1977](https://www.nobelprize.org/prizes/medicine/1977/yalow/) · שורה 11 · confirmed
+- **c31** ילו סיפרה שהמאמר המקורי נדחה על ידי Science ובתחילה גם על ידי Journal of Clinical Investigation.
+  - ציטוט: „The original paper de- scribing these findings was rejected by Science and initially rejected by the Journal of Clinical Investigation“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 4 · confirmed
+- **c33** לפי אנציקלופדיה.קום, מאמרם נדחה בכתבי עת מובילים כולל Science, כי רוב המדענים סברו שמולקולות אינסולין קטנות מכדי לייצר נוגדנים.
+  - ציטוט: „found the article rejected by several leading periodicals including Science, because most scientists believed that insulin molecules were too small to manufacture antibodies“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 34 · confirmed
+- **c32** ילו סיפרה שהושג פשרה עם העורכים לפני קבלת המאמר, שבה הושמטו המילים "insulin antibody" מהכותרת.
+  - ציטוט: „A compromise with the editors eventually resulted in acceptance of the paper, but only after we omitted“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 4 · confirmed
+- **c34** לפי אנציקלופדיה.קום, המאמר פורסם בפברואר 1956 ב-Journal of Clinical Investigation.
+  - ציטוט: „Berson and Yalow got their article published in the February 1956 Journal of Clinical Investigation.“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 34 · confirmed
+- **c35** ילו סיפרה שב-1959 הושגה מדידת אינסולין בפלזמה אנושית לא מוצקת.
+  - ציטוט: „finally in 1959 to the measurement of insulin in unextracted human plasma“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 8 · confirmed
+- **c36** לפי פיזיקס טודיי, עד 1959 הצליחו ילו וברסון ליישם בפועל את מדידת האינסולין בפלזמה האנושית.
+  - ציטוט: „By 1959 they were able to put to practical use the measurement of plasma insulin in humans.“
+  - [Physics Today, הספד לרוזלין סוסמן ילו, 2011](https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow) · שורה 7 · confirmed
+- **c42** לפי אנציקלופדיית Embryo, לפני ה-RIA שיטות מדידה דרשו דגימות דם גדולות, לעיתים גדולות מדי לאיסוף.
+  - ציטוט: „Before the RIA was developed, other methods that detected or measured small concentrations of biochemical substances required large samples of blood—often too large for researchers to collect.“
+  - [Embryo Project Encyclopedia (ASU), Radioimmunoassay](https://embryo.asu.edu/pages/radioimmunoassay-0) · שורה 3 · confirmed
+- **c41** לפי אנציקלופדיית Embryo, עם פיתוח ה-RIA ניתן היה לגלות ולמדוד חומרים ביוכימיים מטיפת דם אחת.
+  - ציטוט: „With the development of RIA, researchers could use a single drop of blood to detect and measure the concentration of some biochemical substances.“
+  - [Embryo Project Encyclopedia (ASU), Radioimmunoassay](https://embryo.asu.edu/pages/radioimmunoassay-0) · שורה 3 · confirmed
+- **c40** ילו תיארה את רגישות השיטה: ניתן למדוד גסטרין בכמות של 0.1 פיקוגרם למיליליטר.
+  - ציטוט: „As little as 0.1 pg gastrin/ml of incubation mixture, i.e., 0.05 picomolar gastrin, is readily measurable.“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 10 · confirmed
+- **c48** לפי אנציקלופדיה.קום, ילו וברסון תיארו את השיטה כרגישה דיה לזהות קוביית סוכר שהמסה באגם אירי, וסיירו בארצות הברית לקידומה.
+  - ציטוט: „Praising it as sensitive enough to detect a sugar cube dissolved in Lake Erie, they traveled across the U.S., aggressively promoting it“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 35 · confirmed
+- **c37** ילו סיפרה שההצגה הראשונה של מדידות הורמונים בשיטת RIA כמעט לא זכתה לתשומת לב.
+  - ציטוט: „Two decades ago, when bioassay procedures were in the forefront, the first presentation on the potential of hormonal measurements by radioimmuno- assay (16) went virtually unnoticed.“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 12 · confirmed
+- **c38** ילו סיפרה שלפני 1965 התפרסמו מעט מאמרים ממעבדות אחרות בכתבי עת אמריקאיים באנדוקרינולוגיה ובסוכרת.
+  - ציטוט: „Only an occasional paper other than those from our laboratory appeared in prominent American journals of endo- crinology and diabetes before 1965“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 12 · confirmed
+- **c47** לפי ארכיון הנשים היהודיות, RIA שימשה באלפי מעבדות בארצות הברית ומחוצה לה.
+  - ציטוט: „and was used in thousands of laboratories in the United States and abroad.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 19 · confirmed
+- **c43** לפי ארכיון הנשים היהודיות, נעשה שימוש ב-RIA לאבחון מוקדם בתינוקות עם בלוטת תריס לא פעילה ובכך נמנעו מוגבלויות שכליות.
+  - ציטוט: „In particular, RIA was used to make an early diagnosis in babies with underactive thyroid glands, thus preventing intellectual disabilities.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 18 · confirmed
+- **c44** ילו ציינה ש-RIA של אנטיגן הפטיטיס הפך לשיטה המועדפת לבדיקת דם נגוע בבנקי דם בארצות הברית.
+  - ציטוט: „RIA of hepatitis-associated-antigen (59, 60) has become the method of choice for testing for infected blood in Red Cross and other blood banks in the United States“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 38 · confirmed
+- **c76** לפי אנציקלופדיה.קום, בגלל מחקרה נוקו בנקי הדם האמריקאיים מפלזמה נגועה בהפטיטיס.
+  - ציטוט: „American blood banks have been cleared of hepatitis-infected plasma.“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 49 · confirmed
+- **c45** לפי בריטניקה, השיטה אפשרה סינון דם בבנקי דם לנגיף ההפטיטיס וקביעת מינונים יעילים של תרופות ואנטיביוטיקה.
+  - ציטוט: „This made possible such practical applications as the screening of blood in blood banks for hepatitis virus and the determination of effective dosage levels of drugs and antibiotics.“
+  - [Encyclopaedia Britannica, Rosalyn S. Yalow](https://www.britannica.com/biography/Rosalyn-Yalow) · שורה 10 · confirmed
+- **c50** לפי אנציקלופדיה.קום, ילו וברסון לא ביקשו לרשום פטנט על תהליך ה-RIA.
+  - ציטוט: „Yalow and Berson did not seek to patent the RIA process.“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 39 · confirmed
+- **c51** לפי ארכיון הנשים היהודיות, ילו לא הצטערה שלא רשמה פטנט על RIA, ואילו עשתה זאת הייתה הופכת לעשירה.
+  - ציטוט: „Had she done so, she would have been a rich woman.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 33 · confirmed
+- **c49** לפי פיזיקס טודיי, טכניקת RIA הוחלפה במידה רבה בשיטות פלואורסצנטיות, אך אימונואסיי עדיין משמש בבדיקות דם שגרתיות.
+  - ציטוט: „Radioimmunoassay testing has now been largely replaced with fluorescent techniques; however, immunoassay is still used in routine blood tests.“
+  - [Physics Today, הספד לרוזלין סוסמן ילו, 2011](https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow) · שורה 7 · confirmed
+- **c58** לפי פיזיקס טודיי, פרס לסקר נחשב בעיני רבים מבשר לפרס נובל.
+  - ציטוט: „In 1976 Rosalyn was presented with the Albert Lasker Basic Medical Research Award, considered by many to be a precursor to the Nobel Prize.“
+  - [Physics Today, הספד לרוזלין סוסמן ילו, 2011](https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow) · שורה 8 · confirmed
+- **c59** לפי אנציקלופדיה.קום, סיכוייה של ילו לזכות בנובל נחשבו קלושים ואפילו חברי ועדת נובל זלזלו בהם.
+  - ציטוט: „her chances were considered slim; even members of the Nobel committee derided her chances“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 40 · confirmed
+- **c3** לפי אנציקלופדיה בריטניקה, ילו הייתה מקבלת משותפת של פרס נובל לפיזיולוגיה או רפואה לשנת 1977, יחד עם אנדרו שאלי ורוג'ר גילמן.
+  - ציטוט: „joint recipient (with Andrew V. Schally and Roger Guillemin) of the 1977 Nobel Prize for Physiology or Medicine“
+  - [Encyclopaedia Britannica, Rosalyn S. Yalow](https://www.britannica.com/biography/Rosalyn-Yalow) · שורה 8 · confirmed
+- **c67** ילו חלקה את הפרס עם שני מדענים אחרים שהוכרו על עבודתם בייצור הורמונים במוח.
+  - ציטוט: „She shared it with two other scientists, who were honored for their work on hormone production in the brain.“
+  - [Science History Institute, Rosalyn Yalow and Solomon Berson](https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/) · שורה 33 · confirmed
+- **c68** ברסון לא קיבל את הפרס כי פרסי נובל ניתנים רק לחיים, והוא מת ב-1972.
+  - ציטוט: „Since Nobel Prizes are only given to the living, Yalow received the award without Berson, who died in 1972.“
+  - [Science History Institute, Rosalyn Yalow and Solomon Berson](https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/) · שורה 33 · confirmed
+- **c80** בהרצאת נובל ילו אמרה על ברסון שהלוואי שהיה כאן לחלוק את הרגע.
+  - ציטוט: „Would that he were here to share this moment.“
+  - [NobelPrize.org, הרצאת נובל (PDF), 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) · שורה 2 · confirmed
+- **c69** לפי ארכיון הנשים היהודיות, ילו הייתה האישה השנייה בארצות הברית שזכתה בנובל לפיזיולוגיה או רפואה.
+  - ציטוט: „Rosalyn Yalow was the second woman in the United States to win a Nobel Prize in Physiology or Medicine.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 4 · confirmed
+- **c61** לפי ארכיון הנשים היהודיות, ב-8 בדצמבר 1977 הפכה ילו לאישה האמריקאית הראשונה, יליד ארצות הברית ובעלת השכלה אמריקאית, שקיבלה פרס נובל במדע.
+  - ציטוט: „On December 8, 1977, Rosalyn Yalow became the first American-born and American-trained woman to receive a Nobel Prize in science“
+  - [Jewish Women's Archive, This Week in History, 8.12.1977](https://jwa.org/thisweek/dec/08/1977/rosalyn-s-yalow) · שורה 4 · confirmed
+- **c70** לפי ארכיון הנשים היהודיות, ילו הייתה האישה היהודייה האמריקאית הראשונה שנולדה בארצות הברית וקיבלה פרס נובל.
+  - ציטוט: „and the first American-born Jewish woman to receive a Nobel Prize“
+  - [Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011](https://jwa.org/blog/remembering-rosalyn-s-yalow) · שורה 7 · confirmed
+- **c71** בנאום הקבלה זיכתה ילו את מנטוריה, כולל ד"ר פאילה.
+  - ציטוט: „Yalow credited her mentors, including Dr. Failla, in her acceptance speech“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 43 · confirmed
+- **c64** לפי ארכיון הנשים היהודיות, ילו התייחסה להישגיה כאישה בטקסי הצגת פרס נובל באוסלו, נורווגיה.
+  - ציטוט: „At the Nobel Prize presentation ceremonies in Oslo, Norway, Rosalyn Yalow commented on her achievements as a woman“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 26 · confirmed
+- **c52** לאחר מות ברסון ילו קראה למעבדה בשמו, והיא הייתה מנהלת המעבדה מ-1969.
+  - ציטוט: „she decided eventually to christen her radioimmunoassay facility, of which she had become director in 1969, the Solomon A. Berson Research Laboratory“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 38 · confirmed
+- **c56** ילו שמרה על לוח עבודה של שישים עד שמונים שעות בשבוע.
+  - ציטוט: „She routinely maintained a work schedule of sixty to eighty hours per week.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 21 · confirmed
+- **c53** לפי ארכיון הנשים היהודיות, מדיניות ה-VA חייבה נשים לעזוב לאחר חמישה חודשי היריון, אך ילו התעלמה ממנה.
+  - ציטוט: „According to policy at the VA, women had to leave once they were five months pregnant, but Yalow ignored it.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 21 · confirmed
+- **c54** בנה הבכור של ילו, בנימין, נולד ב-1952.
+  - ציטוט: „Rosalyn and Aaron Yalow had their first child, a son, Benjamin, born in 1952.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 21 · confirmed
+- **c55** בתה אלנה נולדה ב-1954 וילו פעלה באותו אופן.
+  - ציטוט: „When she gave birth to her daughter, Elanna, in 1954, she followed the same procedure.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 21 · confirmed
+- **c72** לפי פיזיקס טודיי, ילו לא הגדירה את עצמה פמיניסטית, אך נשים מדענים רבות ראו בה מופת.
+  - ציטוט: „Although Rosalyn would never classify herself as a feminist, many women scientists saw her as a role model, just as she viewed Marie Curie.“
+  - [Physics Today, הספד לרוזלין סוסמן ילו, 2011](https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow) · שורה 11 · confirmed
+- **c73** לפי אנציקלופדיה.קום, ילו ביקרה אפליה מתקנת וסירבה לפרס אשת השנה של Ladies' Home Journal.
+  - ציטוט: „she criticized reverse discrimination, and refused the Woman of the Year award of Ladies' Home Journal because she thought men and women should compete on equal terms“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 47 · confirmed
+- **c74** לפי אנציקלופדיה.קום, ילו אמרה שמעולם לא נתנה להתנהגות מפלה כלפיה כיהודייה לשלוט בה.
+  - ציטוט: „Asked if she ever felt stifled by the discrimination against her as a Jewish woman, she responded that she never let such behavior control her.“
+  - [Encyclopedia.com, Yalow, Rosalyn (1921—)](https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921) · שורה 50 · confirmed
+- **c79** לפי אתר אילינוי, ילו אמרה לתלמידים שרעיונות חדשים נדחים בתחילה ומאוחר יותר הופכים לדוגמה אם צודקים.
+  - ציטוט: „Initially, new ideas are rejected. Later they become dogma, if you're right.“
+  - [University of Illinois Grainger College of Engineering, היכל התהילה, Rosalyn S. Yalow](https://grainger.illinois.edu/alumni/hall-of-fame/rosalyn-yalow) · שורה 7 · confirmed
+- **c78** ילו נפטרה ב-30 במאי 2011 בגיל 89.
+  - ציטוט: „She continued to respond to mail from students and give brief interviews until she died on May 30, 2011, at the age of 89.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 36 · confirmed
+- **c77** בית ספר צ'רטר נפתח בברונקס ב-2015 ונקרא על שמה של ילו, אחרי מותה.
+  - ציטוט: „A few years after Yalow died, in 2015, a K-5 grade charter school opened in the Bronx where she grew up and was named in her honor.“
+  - [Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow](https://jwa.org/encyclopedia/article/yalow-rosalyn) · שורה 37 · confirmed
+- **c-aud-20261127-1** רוזלין ילו (1921–2011) הייתה פיזיקאית רפואית אמריקאית, וב-13 באוקטובר 1977 נודע לה על זכייתה בפרס נובל.
+  - ציטוט: „Dr. Yalow at the Bronx Veterans Administration Hospital, Oct. 13, 1977“
+  - [PBS NewsHour, Happy birthday, Dr. Rosalyn S. Yalow, 2015](https://www.pbs.org/newshour/health/happy-birthday-dr-rosalyn-s-yalow-woman-revolutionized-endocrinology) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-13 באוקטובר 1977 נודע לילו על זכייתה בפרס נובל.
+  - ציטוט: „Dr. Yalow at the Bronx Veterans Administration Hospital, Oct. 13, 1977“
+  - [PBS NewsHour, Happy birthday, Dr. Rosalyn S. Yalow, 2015](https://www.pbs.org/newshour/health/happy-birthday-dr-rosalyn-s-yalow-woman-revolutionized-endocrinology) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי ארכיון הנשים היהודיות, כשקיבלה בדצמבר 1977 את פרס הנובל לפיזיולוגיה או רפואה, הפכה ילו לאישה הראשונה ילידת ארצות הברית ובעלת הכשרה אמריקאית שקיבלה פרס נובל במדע.
+  - ציטוט: „became the first American-born and American-trained woman to receive a Nobel Prize in science“
+  - [Jewish Women's Archive, This Week in History, 8.12.1977](https://jwa.org/thisweek/dec/08/1977/rosalyn-s-yalow) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** אמה הייתה מהגרת ואביה בא מהלואר איסט סייד שבניו יורק, והם רצו שתקבל את ההשכלה שנמנעה מהם.
+  - ציטוט: „an immigrant mother and a father from New York's Lower East Side“
+  - [PBS NewsHour, Happy birthday, Dr. Rosalyn S. Yalow, 2015](https://www.pbs.org/newshour/health/happy-birthday-dr-rosalyn-s-yalow-woman-revolutionized-endocrinology) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Encyclopaedia Britannica, Rosalyn S. Yalow · reference · https://www.britannica.com/biography/Rosalyn-Yalow · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** Encyclopedia.com, Yalow, Rosalyn (1921—) · reference · https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/yalow-rosalyn-1921
+- **src3** Jewish Women's Archive, Emily Taitz ו-Tamar Fields, Rosalyn Yalow · reference · https://jwa.org/encyclopedia/article/yalow-rosalyn
+- **src4** Science History Institute, Rosalyn Yalow and Solomon Berson · organisation · https://www.sciencehistory.org/education/scientific-biographies/rosalyn-yalow-and-solomon-berson/
+- **src5** NobelPrize.org, Rosalyn Yalow, פרס נובל לרפואה 1977 · official · https://www.nobelprize.org/prizes/medicine/1977/yalow/
+- **src6** NobelPrize.org, הרצאת נובל (PDF), 8.12.1977 · official · https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf
+- **src7** Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011 · press · https://jwa.org/blog/remembering-rosalyn-s-yalow
+- **src8** Jewish Women's Archive, This Week in History, 8.12.1977 · reference · https://jwa.org/thisweek/dec/08/1977/rosalyn-s-yalow
+- **src9** National Women's History Museum, Rosalyn Yalow · organisation · https://www.womenshistory.org/node/2475
+- **src10** University of Illinois Grainger College of Engineering, היכל התהילה, Rosalyn S. Yalow · organisation · https://grainger.illinois.edu/alumni/hall-of-fame/rosalyn-yalow
+- **src11** Physics Today, הספד לרוזלין סוסמן ילו, 2011 · press · https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow
+- **src12** Embryo Project Encyclopedia (ASU), Radioimmunoassay · reference · https://embryo.asu.edu/pages/radioimmunoassay-0
+- **src9001** PBS NewsHour, Happy birthday, Dr. Rosalyn S. Yalow, 2015 · press · https://www.pbs.org/newshour/health/happy-birthday-dr-rosalyn-s-yalow-woman-revolutionized-endocrinology
+
+## תמונות (13)
+
+- **m1** אישה במעיל לבן יושבת ליד שולחן מעבדה ומחזיקה פיפטה ארוכה, ומאחוריה מדפי בקבוקי כימיקלים; לפי תיאור Commons זו ד"ר רוזלין ילו בבית החולים של מינהל הוותיקים בברונקס, ב-13 באוקטובר 1977, אחרי ששמעה על זכייתה בנובל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rosalyn_Yalow.jpg · Wikimedia Commons · קרדיט: US Information Agency (see image credits at the end) · רישיון: Public domain
+- **m2** אישה במעיל לבן עם סמל בית חולים של מינהל הוותיקים בברונקס יושבת במעבדה ליד מכשיר מדידה ומבחנות; לפי Commons זו רוזלין ילו, בצילום של לין גילברט.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rosalyn_Sussman_Yalow_%C2%A9Lynn_Gilbert.jpg · Wikimedia Commons · קרדיט: Lynn Gilbert · רישיון: CC BY-SA 4.0
+- **m8** רוזלין ילו (משמאל) בקהל מול בניין בפתיחת מפגש הרפואה, יוני 1978
+  - מקור: https://commons.wikimedia.org/wiki/File:1978_Medizin_26._Juni_bis_30._Juni%3B_Vor_der_Er%C3%B6ffnung-_vor_dem_Stadttheater%3B_im_Vordergrund-_links_Rosalyn_Yalow%2C_Mitte_Ehepaar_Albert_Szent-Gy%C3%B6rgyi_v_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._111214.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m9** דיוקן בשחור-לבן של רוזלין ילו
+  - מקור: https://commons.wikimedia.org/wiki/File:Rosalyn_S._Yalow_Nlm_nlmuid-101441455.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m10** רוזלין ילו מחייכת ומחזיקה מדליית פרס בתוך קופסתה, צילום עיתונות מ-1977
+  - מקור: https://commons.wikimedia.org/wiki/File:Rosalyn_Yalow_1977.jpg · Wikimedia Commons · קרדיט: Keystone · רישיון: Public domain
+- **m11** צילום ישן של בית החולים של מינהל הוותיקים בברונקס, ניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:Bronx_VA_Hospital_-_DPLA_-_199fb08aa7e6c3c72438b23eec64e59d.jpg · Wikimedia Commons · קרדיט: Department of Veterans Affairs. Veterans Health Administration. 1991 · רישיון: Public domain
+- **m14** גלויה ישנה של בריכת הכמרים ובניינים אחרים בבית החולים לוותיקים בברונקס
+  - מקור: https://commons.wikimedia.org/wiki/File:Four_Chaplains%27_Memorial_Pool%2C_Bronx_Veterans_Hospital%2C_Bronx%2C_New_York_City_%286875843418%29.jpg · Wikimedia Commons · קרדיט: Boston Public Library · רישיון: CC BY 2.0
+- **m17** צילום אוויר ישן של בית החולים של הוותיקים בברונקס והשכונה סביבו
+  - מקור: https://commons.wikimedia.org/wiki/File:New_York_-_Bronx_-_DPLA_-_621ab5362db569de55835b97e7fa5e3d.jpg · Wikimedia Commons · קרדיט: War Department. Army Air Forces. 6/20/1941-9/26/1947 · רישיון: Public domain
+- **m18** בניין בית החולים של לשכת הוותיקים בברונקס מלמעלה, צילום מראשית המאה העשרים
+  - מקור: https://commons.wikimedia.org/wiki/File:New_York_-_Bronx_-_NARA_-_68145897.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m22** יחידת "צבא הקרקע" של סטודנטיות מהנטר קולג', ניו יורק, 1918
+  - מקור: https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-_Hunter_College_-_Land_Army_unit%2C_Hunter_College%2C_New_York_City_-_NARA_-_26426822.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m23** שיעור אלחוט לסטודנטיות בהנטר קולג', ניו יורק, פברואר 1918
+  - מקור: https://commons.wikimedia.org/wiki/File:Colleges_and_Universities_-_Hunter_College_-_Teaching_girls_wireless_at_Hunters_College%2C_New_York_City_-_NARA_-_26426824.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author or not provided · רישיון: Public domain
+- **m24** סטודנטית ליד ציוד רדיו בהנטר קולג', מימי מלחמת העולם הראשונה
+  - מקור: https://commons.wikimedia.org/wiki/File:Helen_Campbell_studying_radio_science_at_Hunter_College_LC-DIG-ggbain-24344.tif · Wikimedia Commons · קרדיט: Bain News Service · רישיון: Public domain
+- **m25** בניין הנטר קולג' במנהטן, מבט מבעד לעלי סתיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Jenmedia_images_hunter_college_manhattan_cropped_1.jpg · Wikimedia Commons · קרדיט: J.S.Campbell,Jenmedia · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m3** כתבה של MSNBC מסדרת "7 Days of Genius" על רוזלין סוסמן ילו, האישה הראשונה ילידת ארצות הברית שזכתה בפרס נובל לרפואה. · https://www.youtube.com/watch?v=Kk7ViRvJquM · MS NOW
+- **m4** סרט של CUNY TV מסדרת "CUNY Laureates" על ילו, שזכתה ב-1977 בנובל לפיזיולוגיה ולרפואה על פיתוח רדיואימונואסיי להורמוני פפטיד. · https://www.youtube.com/watch?v=giYE7CxmDbA · CUNY TV Digital Series
+- **m5** הקונגרס היהודי העולמי מוקיר את ילו, ומספר על המכשולים שעמדו בפני האישה הפיזיקאית הגרעינית בדרכה למדע. · https://www.youtube.com/watch?v=VCG9S6wMmdA · World Jewish Congress
+- **m6** סרט של ORSIF על ילו (1921–2011), האישה היחידה בין מאות גברים בתוכנית לתואר מתקדם בפיזיקה ב-1941, ועל עבודתה בברונקס. · https://www.youtube.com/watch?v=-Ca3KqdKmE0 · ORSIF
+- **m7** קטע מ-1997 על הכנסתה של ילו להיכל התהילה של WITI, כחלוצת רפואה וחתנית פרס נובל. · https://www.youtube.com/watch?v=OWDWz1AMnAc · WITI
+
+## מחלוקות (0)
+
+- אין
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: ילו אמריקאית ילידת ניו יורק, לא ישראלית: היא שייכת לאתר רק בגלל מוצאה היהודי
+- מחלוקת שנרשמה במחקר: הפרס ניתן לה ולא לסולומון ברסון, כי הוא מת ב-1972 ופרס נובל אינו מוענק לאחר המוות, אף שהשיטה פותחה בשיתוף ביניהם
+- מחלוקת שנרשמה במחקר: הפרס חולק עם גילמין ושאלי על מחקר אחר, ולא על הרדיואימונואסיי שלהם
+- מחלוקת שנרשמה במחקר: JWA כתב "Urbana University" במקום אוניברסיטת אילינוי באורבנה-שמפיין (כנראה טעות)

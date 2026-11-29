@@ -1,0 +1,282 @@
+# דף מידע: גולדה מאיר חזרה מאפריקה והקימה את מש״ב, שהכשירה מאות אלפי אנשים במדינות מתפתחות
+
+`golda-meir-mashav-founding` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (70)
+
+- **c6** ב-1958, עם שובה מסיור באפריקה, גולדה מאיר, שרת החוץ של ישראל, כבר דיברה על נחישות ישראל לסייע למדינות אפריקה החדשות בפיתוח הכלכלי.
+  - ציטוט: „Mrs. Meir reiterated Israel’s determination to assist the new African states in their economic development and said Israeli experts would soon be at work on such projects.“
+  - [JTA, 31.3.1958](https://www.jta.org/archive/israel-determined-to-help-new-african-states-golda-meir-declares) · שורה 3 · confirmed
+- **c11** לפי חסקל, בנסיעה מאיר נכנסה בעצמה לקהילות כדי לראות מה האתגרים.
+  - ציטוט: „went into the communities first hand to see what the challenges were“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 3 · confirmed
+- **c12** לפי חסקל, מאיר חזרה מהנסיעה עם הכרה עמוקה בצורך להקים סוכנות לפיתוח בינלאומי.
+  - ציטוט: „came back with a very deep conviction to establish an international development agency“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 3 · confirmed
+- **c20** ב-1958 הקימה גולדה מאיר, שרת החוץ, במשרדה מדור לשיתוף פעולה טכני בראשות חנן אינור.
+  - ציטוט: „In 1958 Golda Meir, then Minister of Foreign Affairs, established a section for technical cooperation in her Ministry headed by Hanan Aynor“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 40 · confirmed
+- **c21** ב-1960 הפך המדור למחלקה עצמאית, ששמה שונה בהמשך למרכז לשיתוף פעולה בינלאומי (מש״ב).
+  - ציטוט: „In 1960 the section became an independent department called the Department for International Assistance and Cooperation, whose name was later changed to the Center for International Cooperation (MASHAV).“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 40 · confirmed
+- **c1** מש״ב היא אגף במשרד החוץ ומשמשת כסוכנות הסיוע הלאומית של ישראל, האחראית על מדיניות סיוע החוץ למדינות מתפתחות.
+  - ציטוט: „הינה אגף במשרד החוץ ומשמשת כסוכנות הסיוע הלאומית של ישראל, המופקדת על גיבוש, הובלה ויישום של מדיניות סיוע החוץ למדינות מתפתחות“
+  - [gov.il, אתר מש"ב, משרד החוץ](https://www.gov.il/he/departments/units/mashav) · שורה 4 · confirmed
+- **c3** מש״ב מקיימת הדרכות ויעוץ למדינות מתפתחות בנושאים שבהם לישראל יתרון יחסי, כמו חקלאות, בריאות, חינוך והעצמת נשים.
+  - ציטוט: „מש''ב מקיימת הדרכות ויעוץ למדינות מתפתחות בנושאים שונים בהם יש לישראל יתרון יחסי : חקלאות על כל מרכיביה, בריאות, חינוך, העצמת נשים“
+  - [gov.il, אתר מש"ב, משרד החוץ](https://www.gov.il/he/departments/units/mashav) · שורה 5 · confirmed
+- **c4** לפי אתר מש״ב, מאז הקמתה הכשירה מש״ב כ-300,000 איש ואישה מרחבי העולם המתפתח.
+  - ציטוט: „מאז היווסדה הכשירה מש''ב כ-300,000 אלף איש ואישה מרחבי העולם המתפתח“
+  - [gov.il, אתר מש"ב, משרד החוץ](https://www.gov.il/he/departments/units/mashav) · שורה 7 · confirmed
+- **c2** לפי אתר מש״ב, היא נוסדה ב-1958, עשר שנים אחרי הכרזת העצמאות, לפי חזונו של בן-גוריון וביוזמתה של שרת החוץ גולדה מאיר.
+  - ציטוט: „נוסדה ב-1958 , עשר שנים בלבד לאחר הכרזת עצמאותה של ישראל , על פי חזונו של ראש הממשלה הראשון בן-גוריון וביוזמתה של שרת החוץ דאז גולדה מאיר.“
+  - [gov.il, אתר מש"ב, משרד החוץ](https://www.gov.il/he/departments/units/mashav) · שורה 4 · confirmed
+- **c26** מרכז הכרמל הבינלאומי להכשרה על שם גולדה מאיר הוקם ב-1961 להכשרת נשים ממדינות מתפתחות.
+  - ציטוט: „the Center was established in 1961 to train women from developing countries, promote their involvement in community services, and increase their contribution to the development of their countries“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 75 · confirmed
+- **c43** מרכז ההכשרה הראשון של מש״ב נפתח ב-1961 בהר הכרמל.
+  - ציטוט: „The first MASHAV training center was opened in 1961 on Mount Carmel.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 33 · confirmed
+- **c51** ב-1958 הקימה ממשלת ישראל את מש״ב, כעשור לאחר העצמאות ולפני הקמת USAID ותוכנית הפיתוח של האו״ם.
+  - ציטוט: „In 1958, just a decade after Israel’s own independence and before organizations such as USAID and the United Nations Development Programme were created, the government established MASHAV“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 2 · confirmed
+- **c68** לפי הפורוורד, ב-1958 ישראל הייתה מדינה צעירה שנאבקה לקלוט פליטים ובכל זאת השיקה יוזמה לשיתוף ידע עם מדינות חדשות באפריקה ובאסיה.
+  - ציטוט: „Nonetheless, that year it launched an ambitious initiative aimed at sharing its nation-building know-how with newly nascent countries in Africa and Asia that were gaining independence from colonial powers.“
+  - [Forward, Past and Present: Israel's Impact on the Developing World](https://forward.com/israel/127233/past-and-present-israel-s-impact-on-the-develop) · שורה 11 · confirmed
+- **c22** המדיניות בעקבות אי-הזמנת ישראל לוועידת בנדונג הובילה מקבלי החלטות להבין שעליהם לתת תשומת לב רבה יותר למדינות העולם השלישי ולפתח קשרים עם מדינות אפריקה.
+  - ציטוט: „Policy makers realized that they must pay much more attention to third world countries and develop ties with the emerging African countries.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 21 · confirmed
+- **c19** דוד הכהן, שנשלח לבורמה ב-1953 כציר הראשון של ישראל, היה מאבות התוכניות לשיתוף פעולה טכני.
+  - ציטוט: „One of the fathers of technical cooperation programs was David Hacohen, who went to Burma in 1953 as Israel’s first envoy.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 39 · confirmed
+- **c24** העם היהודי, שסבל מאפליה ורדיפות, חש קרבה לעמי אפריקה שסבלו מאפליה ומסחר העבדים.
+  - ציטוט: „The Jewish people, who had suffered racial discrimination, humiliation, and persecution, felt a closeness to the African peoples“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 26 · confirmed
+- **c25** בתחילת 1958 ביקרה מאיר לראשונה באפריקה, בליבריה, סנגל, ניגריה, גאנה ועבר הירדן.
+  - ציטוט: „Early in 1958 Golda Meir, then Foreign Minister, went to Africa for the first time, visiting Liberia, Senegal, Nigeria, Ghana, and the Ivory Coast.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 35 · confirmed
+- **c41** לפי ג'רוזלם פוסט, גיל חסקל, ראש מש״ב, מספר שב-1957 גולדה מאיר חזרה מסיור באפריקה נחרדת מהעוני ומיחס הנשים.
+  - ציטוט: „In 1957, Golda Meir, Israel's then foreign minister, returned from a tour of Africa and was horrified at the general poverty and at the way women were treated.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 27 · confirmed
+- **c7** הצנחן יעקב צור, שליווה את מאיר בסיור, אמר לעיתונאים שמספר שרים אפריקאים בשטחים הצרפתיים הוזמנו לבקר בישראל.
+  - ציטוט: „told newsmen that a number of African Ministers in the French territories had been invited to visit Israel“
+  - [JTA, 31.3.1958](https://www.jta.org/archive/israel-determined-to-help-new-african-states-golda-meir-declares) · שורה 4 · confirmed
+- **c50** לפי טיימס אוף ישראל, גולדה מאיר שכנעה את בן-גוריון שלישראל יש חובה מוסרית ופוליטית לחלוק ידע עם מדינות צעירות.
+  - ציטוט: „then-foreign minister Golda Meir persuaded prime minister David Ben-Gurion that Israel had an obligation — moral as well as political — to share its knowledge, experience and technical innovation with other young nations in the developing world.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 1 · confirmed
+- **c13** לפי פיטר פאם, מש״ב נוסדה יותר מחמש שנים לפני שסוכנות USAID החלה לפעול.
+  - ציטוט: „MASHAV was founded more than five years before USAID was up and running.“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 6 · confirmed
+- **c31** בשנת הפעילות הראשונה, 1958-9, הגיעו לישראל 137 משתתפי קורסים ונשלחו לחו״ל שמונים מומחים ישראלים.
+  - ציטוט: „During MASHAV’s first year of operations, 1958-9, 137 course participants came to Israel: 52% from Asia and 43% from Africa. Eighty Israeli experts were sent abroad“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 89 · confirmed
+- **c18** ישראל הייתה מהמדינות הראשונות שסייעו למדינות אפריקה מיד לאחר עצמאותן, בעיקר בהכשרת כוח אדם ולא בהענקת כספים.
+  - ציטוט: „Israel is a donor state in Africa, and was one of the first countries to aid the African nations immediately after they gained independence.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 8 · confirmed
+- **c15** חסקל הסביר שלישראל לא היו משאבי טבע ואיתגרי ביטחון רבים מצד שכניה, ולכן היא יכולה לספק ניסיון ייחודי למדינות מתפתחות.
+  - ציטוט: „with no natural resources and considerable security challenges from its neighbors“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 7 · confirmed
+- **c27** אחד העקרונות של מש״ב: לנהוג לפי העיקרון שמומחים ישראלים יעזבו כשהמקומיים יוכלו להמשיך את הפרויקט בעצמם.
+  - ציטוט: „Once the local inhabitants would be able to continue the project themselves the Israeli experts would leave.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 67 · confirmed
+- **c28** מש״ב קבעה עיקרון להימנע מפרויקטי ראווה גדולים ולהתחיל בפרויקטים קטנים ובינוניים.
+  - ציטוט: „To avoid large, showcase projects but rather to start with small and medium-sized ones which can be expanded at a later date.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 66 · confirmed
+- **c29** עיקרון נוסף: לא להתנות סיוע בשיקולים פוליטיים, אך לצפות שהמדינות יעריכו את הסיוע.
+  - ציטוט: „Not to condition aid on political considerations but to expect recipient countries to appreciate the aid, be more understanding of Israel’s situation, and to promote friendly relations.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 65 · confirmed
+- **c30** בין 1958 ל-1971 שירתו את מש״ב 4,341 מומחים, מהם 2,763 נשלחו לאפריקה.
+  - ציטוט: „Between 1958 and 1971, 4341 experts served MASHAV, 2763 of whom were sent to Africa.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 90 · confirmed
+- **c32** עד הניתוק ב-1973 נשלחו לאפריקה 34 רופאי עיניים בפרויקט שערך פרופ' מיכלסון.
+  - ציטוט: „Until relations were terminated in 1973, 34 ophthalmologists were sent to Africa and remained for an average of two years each.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 87 · confirmed
+- **c54** בשנות ה-60 סייעה מש״ב בבניית בתי חולים, שדות תעופה, אוניברסיטאות וכבישים כמעט בכל מדינה באפריקה.
+  - ציטוט: „During the 1960s, as 35 African countries moved from being colonies to independent nations, MASHAV helped to build hospitals, airports, universities and roads in almost every African state.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 6 · confirmed
+- **c56** מספר המומחים הישראלים באפריקה היה כה גדול שהוקמו שני בתי ספר לילדים ישראלים, אחד במזרח אפריקה ואחד במערבה.
+  - ציטוט: „two schools were set up for Israeli children, one in East Africa and one in the west“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 6 · confirmed
+- **c44** המרכז בחיפה, שנוסד ב-1961, היה המוסד הראשון בעולם שעסק בהעצמת נשים.
+  - ציטוט: „Founded in Haifa in 1961, the Golda Meir Mount Carmel International Training Center (MCTC) was the first institution in the world to deal with the empowerment of women.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 48 · confirmed
+- **c42** לפי חסקל, ב-1961 ארגנה מאיר כנס בינלאומי לנשים והזמינה 66 נשים מכל העולם.
+  - ציטוט: „so in 1961 she organized an international conference for women, inviting 66 women from all over the world.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 29 · confirmed
+- **c45** כיום כל קורס נמשך שלושה עד ארבעה שבועות והמשתתפים מגיעים מ-140 מדינות.
+  - ציטוט: „Today, each course is about three to four weeks in duration, and participants come from 140 countries.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 36 · confirmed
+- **c58** בוגרי הקורסים של מש״ב כוללים, לפי חסקל, שרים, שרי חוץ, חברי פרלמנט, שופטים ושוטרים רבים.
+  - ציטוט: „Graduates, according to Haskel, include plenty of ministers, foreign ministers, parliamentarians, judges and police officers.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 19 · confirmed
+- **c46** כ-50% מעבודת מש״ב מתבצעת באזורי העוני של אפריקה, וגם הורחבה לאמריקה הלטינית ולנפאל, מיאנמר, קמבודיה ולאוס.
+  - ציטוט: „Around 50% of MASHAV's work in carried out in the poverty-stricken areas of Africa, but it has also expanded into Latin America, Nepal, Myanmar, Cambodia and Laos.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 41 · confirmed
+- **c47** במדינות לשעבר של ברית המועצות אימנו מומחים ישראלים את האוכלוסייה בהיערכות לחירום ובטיפול בפוסט-טראומה.
+  - ציטוט: „Israeli experts trained the local population in emergency preparedness and post-trauma treatment.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 42 · confirmed
+- **c14** לפי פאם, בשנות ה-50 וה-60 ישראל הייתה בין המדינות הפעילות ביותר באפריקה, תורמת מרכזית עם שגרירים ב-33 מדינות.
+  - ציטוט: „Israel, Pham added, was one of the most active countries in Africa during the 1950s and 1960s, serving as a major donor and having ambassadors active in thirty-three countries.“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 6 · confirmed
+- **c35** בשנת 2009 ישראל קיימה יחסים דיפלומטיים עם 40 מדינות באפריקה.
+  - ציטוט: „At present (2009), Israel has diplomatic relations with 40 countries in Africa.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 95 · confirmed
+- **c16** בדצמבר 2017 חתמה מש״ב על מזכר הבנות עם USAID להצטרפות לתוכנית Power Africa.
+  - ציטוט: „In December 2017, MASHAV signed a memorandum of understanding with USAID to join the United States’ Power Africa program“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 8 · confirmed
+- **c23** מאיר כתבה באוטוביוגרפיה שלה שהיא גאה בתוכנית השיתוף הבינלאומי ובסיוע לאפריקה יותר מכל פרויקט אחר.
+  - ציטוט: „I am more proud of the international cooperation program and the assistance we give to the nations of Africa than any other project we took on ourselves to carry out.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 28 · confirmed
+- **c38** אבא אבן אמר שהסיוע של מש״ב אינו כלי לפעילות פוליטית אלא יש לראותו בהקשרו האנושי.
+  - ציטוט: „the aid provided by MASHAV is not a tool for political activity but should be considered in its human context.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 48 · confirmed
+- **c9** לפי מאמר המועצה האטלנטית, ישראל הקימה את מש״ב עשר שנים אחרי הקמתה, וזו סייעה לאומים נזקקים במשך שישה עשורים.
+  - ציטוט: „Ten years after its founding, Israel established MASHAV—Israel’s Agency for International Development Cooperation—that has over the past six decades helped nations in need.“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · שורה 1 · confirmed
+- **c53** ספר לציון 60 שנה למש״ב מתאר כיצד ישראל הקטנה יישמה את עקרון תיקון עולם היהודי.
+  - ציטוט: „paints a moving picture of the way tiny Israel has put the Jewish principle of Tikkun Olam (healing the world) into practice.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 4 · confirmed
+- **c34** מדינות אפריקה החלו לנתק יחסים עם ישראל בשנות ה-70 והתהליך הגיע לשיאו ב-1973; שלושים מדינות, פרט למלאווי, לסוטו וסוואזילנד, ניתקו יחסים.
+  - ציטוט: „Thirty African countries – all except for Malawi, Lesotho, and Swaziland – terminated their relations with Israel“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 92 · confirmed
+- **c33** כשזמביה ניתקה יחסים ב-1973, ישראל החזירה הביתה את צוות שמונת המומחים שניהל את הפרויקט החקלאי.
+  - ציטוט: „When Zambia cut off diplomatic relations with Israel in 1973, Israel brought home the eight-man team of experts running the project.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 86 · confirmed
+- **c71** ישראל קיצצה בחדות בתקציב הסיוע ב-1973, כשרבים מהנהנים ניתקו יחסים בעקבות מלחמת יום הכיפורים.
+  - ציטוט: „Israel slashed its foreign aid budget drastically in 1973, when many of the beneficiaries of its assistance sided with the Arabs and severed ties with Jerusalem“
+  - [Forward, Past and Present: Israel's Impact on the Developing World](https://forward.com/israel/127233/past-and-present-israel-s-impact-on-the-develop) · שורה 28 · confirmed
+- **c37** לאחר הניתוק נטען שמש״ב נכשלה ולא מנעה את גירוש ישראל ממרבית מדינות אפריקה.
+  - ציטוט: „It was claimed that MASHAV had failed to achieve its goals and had not prevented Israel from being thrown out of most of the African countries.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 47 · confirmed
+- **c39** חנן אינור הודה בהרצאה שמש״ב לא הייתה אלטרואיסטית לחלוטין, ושישראל הייתה מבודדת פוליטית וזקוקה לחברים.
+  - ציטוט: „MASHAV was not completely altruistic. Countries and the relations between them are never altruistic. As a country we were politically isolated and we needed friends.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 55 · confirmed
+- **c69** המאמר מציין שיוזמת ישראל לא הייתה אלטרואיסטית לגמרי: ישראל קיוותה שהיא תזכה לתמיכה בינלאומית ותפחית את בידודה הפוליטי.
+  - ציטוט: „Of course, Israel’s initiative wasn’t completely selfless. It hoped that its outreach program would garner international support and help lessen its political isolation.“
+  - [Forward, Past and Present: Israel's Impact on the Developing World](https://forward.com/israel/127233/past-and-present-israel-s-impact-on-the-develop) · שורה 15 · confirmed
+- **c36** בקרב ישראלים נשמעה הדרישה להתנות סיוע בעמדה אוהדת לישראל, והדבר נדחה על ידי קובעי המדיניות.
+  - ציטוט: „Several Israeli ambassadors to Africa, members of the Knesset, and the Israeli media demanded that aid be conditioned on a position sympathetic toward Israel.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 45 · confirmed
+- **c59** חסקל אמר שישראל אינה מתנה את הסיוע, אך רואה בו עדות לידידות וגם מצפה לידידות ולמערכת יחסים טובה.
+  - ציטוט: „But without conditioning it, we do see the whole process of development cooperation as a testimony of friendship and good relations“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 20 · confirmed
+- **c61** שגריר ישראל בגואטמלה מתי כהן הניח שהחלטת נשיא הונדורס להכיר בירושלים הושפעה מקורס מש״ב שלקח בו חלק.
+  - ציטוט: „has no doubt that Honduran President Juan Orlando Hernandez’s decision to recognize Jerusalem as Israel’s capital was influenced by his visit to Israel as a young man to take part in a MASHAV course on leadership.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 23 · confirmed
+- **c63** בוגרים לשעבר של מש״ב באל סלבדור כתבו מאמרים והפגינו תמיכה בישראל במהלך מבצע עופרת יצוקה, כך סיפר כהן.
+  - ציטוט: „but former MASHAV graduates in the country stepped up to write newspaper articles and to demonstrate in support of the Jewish state.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 27 · confirmed
+- **c60** לפי עיתון, אי אפשר להוכיח קשר סיבתי בין חוויית מש״ב של בכירים ליחס אוהד לירושלים.
+  - ציטוט: „Causal links cannot, of course, be proven between the MASHAV experiences of people who have gone onto senior positions in their countries and favorable attitudes to Jerusalem“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 21 · confirmed
+- **c62b** פאטו בנסודה, תובעת בית הדין הפלילי הבינלאומי, השתתפה בכנס של מש״ב ובדצמבר הודיעה על בסיס סביר לפתוח בחקירה על פשעי מלחמה ישראליים.
+  - ציטוט: „she announced that there was a “reasonable basis” to open a war crimes probe into Israeli military actions in the Gaza Strip and Hamas“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 28 · confirmed
+- **c48** לפי ג'רוזלם פוסט, מש״ב תלויה כליל בתקציב המדינה.
+  - ציטוט: „but the organization is totally dependent on the state budget's allotting them enough money.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 43 · confirmed
+- **c40** ב-2007 עבדו רק ארבעה ישראלים בשלוש מדינות באפריקה במשימות ארוכות טווח.
+  - ציטוט: „in 2007 only 4 Israelis were working in three African countries in such frameworks.“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 102 · confirmed
+- **c57** השנה שעברה סבלה מש״ב ממשבר הכספי הגדול ביותר שלה, שאילץ אותה לצמצם את פעילותה בחו״ל כמעט לאפס.
+  - ציטוט: „Last year, the organization suffered its biggest financial crisis to date which forced it to cut back its overseas activities almost to zero.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 8 · confirmed
+- **c65** ישראל נמצאת נמוך ברשימת מדינות ה-OECD בהיקף הסיוע לעולם המתפתח.
+  - ציטוט: „These days, Israel comes low on the list of OECD nations in the aid it provides to developing countries.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 31 · confirmed
+- **c70** בהיקף שנתי, ישראל מוציאה רק 0.048% מההכנסה הלאומית הגולמית על סיוע פיתוח, לפי מחקר של אוניברסיטת תל אביב וקרן פירס.
+  - ציטוט: „Israel currently spends only 0.048% of its gross national income on overseas development assistance.“
+  - [Forward, Past and Present: Israel's Impact on the Developing World](https://forward.com/israel/127233/past-and-present-israel-s-impact-on-the-develop) · שורה 29 · confirmed
+- **c5** בעקבות הצטרפותה של ישראל ל-OECD ב-2010 עליה להקדיש חלק מתקציבה לסיוע חוץ, אך היא עדיין אינה עומדת ביעד שנקבע.
+  - ציטוט: „בשל הצטרפותה של ישראל ב-2010 לארגון ה-OECD עליה להקדיש חלק מתקציבה לסיוע חוץ , אך עדיין אינה עומדת ביעד שנקבע.“
+  - [gov.il, אתר מש"ב, משרד החוץ](https://www.gov.il/he/departments/units/mashav) · שורה 6 · confirmed
+- **c49** לפי המאמר, מנהלת המרכז ביקרה באפריקה עשר שנים לאחר הקמתו, ונוכחה שדבר לא השתנה.
+  - ציטוט: „She was discouraged and frustrated to see that absolutely nothing had changed.“
+  - [Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation](https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929) · שורה 50 · confirmed
+- **c52** לפי טיימס אוף ישראל, מש״ב הכשירה עד היום יותר מ-300,000 איש מ-140 מדינות מתפתחות.
+  - ציטוט: „MASHAV has to date trained more than 300,000 people from 140 nations in the developing world.“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 3 · confirmed
+- **c17** לפי מאמר JCPA, מאז הקמתה ב-1958 העניקה מש״ב הדרכה מקצועית ל-230,000 משתתפי קורסים מ-140 מדינות מתפתחות.
+  - ציטוט: „Since its establishment in 1958 it has provided professional guidance for 230,000 course participants from 140 developing countries in Africa, Asia and Latin America“
+  - [JCPA/JCFA, Fifty Years of MASHAV Activity](https://jcfa.org/article/fifty-years-of-mashav-activity/) · שורה 5 · confirmed
+- **c64** לפי טיימס אוף ישראל, לאחר מלחמת יום הכיפורים 1973 כל מדינות אפריקה פרט לארבע ניתקו יחסים עם ישראל.
+  - ציטוט: „Thus, all but four African countries cut off relations with Israel after the 1973 Yom Kippur“
+  - [Times of Israel](https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/) · שורה 29 · confirmed
+- **c77** ישראל לא הוזמנה לוועידת בנדונג ב-1955 בדרישת מדינות ערב, שאיימו להחרים את הוועידה אם ישראל תוזמן.
+  - ציטוט: „none of the Arab States would attend the conference if Israel were seated“
+  - [Jewish Telegraphic Agency: Israel Eliminated from Asian-African Parley Under Pressure (1954)](https://www.jta.org/archive/israel-eliminated-from-asian-african-parley-under-pressure) · שורה 5 · confirmed
+- **c-aud-20261127-1** USAID הוקמה בנובמבר 1961, כשלוש שנים אחרי מש״ב.
+  - ציטוט: „Executive Order 10973, November 3, 1961, specified the terms for the establishment of the Agency for International Development.“
+  - [US Department of State, Office of the Historian, FRUS 1961–63 vol. IX, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v09/d117) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי גיל חסקל, שעמד אז בראש מש״ב, מאיר נכנסה בעצמה לקהילות בנסיעה, וחזרה עם הכרה עמוקה בצורך להקים סוכנות לפיתוח בינלאומי.
+  - ציטוט: „deputy director general of Israel’s Ministry of Foreign Affairs and head of MASHAV“
+  - [Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others](https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** פאטו בנסודה, שהייתה אז התובעת הראשית של בית הדין הפלילי הבינלאומי, השתתפה בכנס של מש״ב, ובדצמבר 2019 הודיעה כי יש "בסיס סביר" לפתוח בחקירת פשעי מלחמה בנוגע לפעולות הצבא הישראלי ברצועת עזה ולחמאס, וכן לבנייה הישראלית בהתנחלויות בגדה המערבית.
+  - ציטוט: „On 20 December 2019, International Criminal Court (ICC) Prosecutor, Fatou Bensouda, announced“
+  - [Coalition for the International Criminal Court, ICC progress towards the opening of an investigation into the situation in Palestine, 16 January 2020](https://coalitionfortheicc.org/news/20200116/opening-investigation-situation-palestine) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src1** JTA, 31.3.1958 · press · https://www.jta.org/archive/israel-determined-to-help-new-african-states-golda-meir-declares
+- **src2** Atlantic Council, MASHAV: How at 10, Israel was Busy Helping Others · press · https://www.atlanticcouncil.org/blogs/new-atlanticist/mashav-how-at-10-israel-was-busy-helping-others/
+- **src3** JCPA/JCFA, Fifty Years of MASHAV Activity · press · https://jcfa.org/article/fifty-years-of-mashav-activity/
+- **src4** gov.il, אתר מש"ב, משרד החוץ · official · https://www.gov.il/he/departments/units/mashav
+- **src5** Jerusalem Post, Mashav: Israel's Agency for International Development Cooperation · press · https://jpost.com/Business-and-Innovation/Tech/Mashav-Israels-Agency-for-International-Development-Cooperation-469929
+- **src6** Times of Israel · press · https://www.timesofisrael.com/trade-instead-of-aid-as-export-markets-shrink-israel-looks-to-developing-world/
+- **src7** Forward, Past and Present: Israel's Impact on the Developing World · press · https://forward.com/israel/127233/past-and-present-israel-s-impact-on-the-develop
+- **src9** Jewish Telegraphic Agency: Israel Eliminated from Asian-African Parley Under Pressure (1954) · press · https://www.jta.org/archive/israel-eliminated-from-asian-african-parley-under-pressure
+- **src9001** US Department of State, Office of the Historian, FRUS 1961–63 vol. IX, doc. 117 · official · https://history.state.gov/historicaldocuments/frus1961-63v09/d117
+- **src9002** Coalition for the International Criminal Court, ICC progress towards the opening of an investigation into the situation in Palestine, 16 January 2020 · organisation · https://coalitionfortheicc.org/news/20200116/opening-investigation-situation-palestine
+
+## תמונות (8)
+
+- **m1** שלט עם הלוגו של מש״ב, סוכנות ישראל לשיתוף פעולה בינלאומי במשרד החוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848591237431%29_%28cropped%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m2** אנשים סביב שולחן עגול בחדר ישיבות, ובמסכים שמאחוריהם כותרת של מפגש מש״ב–USAID.
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848591457221%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m3** פגישה סביב שולחן במשרד החוץ, ובצד החדר שלט של מש״ב ושלט של USAID.
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848591238106%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m14** מרכז אילנות, מרכז ההדרכה של מש״ב בשפיים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mashav_Shfayim.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m16** גולדה מאיר בין אנשי משלחת, ובהם אפריקאים, בשדה תעופה
+  - מקור: https://commons.wikimedia.org/wiki/File:Four_African_heads_of_state_flew_to_Dakar_to_report_on_their_Middle_East_peace_mission_which_they_say_has_resulted_in_complete_understanding_of_the_problems_facing_the_Arab_States_and_Israel_%28FL45966568%29.jpg · Wikimedia Commons · קרדיט: IPPA photographer · רישיון: CC BY 4.0
+- **m18** פגישה סביב שולחן ארוך במשרד החוץ בירושלים, עם דגלי ישראל וארצות הברית, באוגוסט 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848590700976%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m20** שני גברים חותמים על מסמכים ליד דגלונים של ארצות הברית וישראל בטקס חתימת מזכר הבנות, 2019
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848590701561%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+- **m21** נואם ליד דוכן משרד החוץ של ישראל באולם, ומאחוריו דגלי ארצות הברית וישראל, בטקס מזכר הבנות ב-2019
+  - מקור: https://commons.wikimedia.org/wiki/File:USAID_Administrator_Mark_Green_visit_to_Israel%2C_Aug._2019_%2848590702286%29.jpg · Wikimedia Commons · קרדיט: U.S. Embassy Jerusalem · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m4** סרט תיעודי של העמותה להנצחת זכרה של גולדה מאיר על תקופתה כשרת החוץ. · https://www.youtube.com/watch?v=XPBewWY6PNM · Pmo2012
+- **m5** אירוע של המועצה האטלנטית לציון 60 שנה למש״ב, סוכנות הפיתוח הבינלאומי של ישראל. · https://www.youtube.com/watch?v=heeF598ZZJw · AtlanticCouncil
+- **m6** סרט של מש״ב על עצמה, על מרכזי ההכשרה ובניית היכולות שלה בישראל. · https://www.youtube.com/watch?v=FkDBVXIC0VU · Mashav MFA
+- **m7** סרט של ליגת הידידות אמריקה–ישראל על מש״ב ועל קידום החדשנות באפריקה. · https://www.youtube.com/watch?v=d1uEAJWvypI · America-Israel Friendship League
+- **m8** סרט של מש״ב על עצמה, על הכשרות בנושא שוויון מגדרי במרכז ההכשרה שלה. · https://www.youtube.com/watch?v=LkRZYvKyiDo · Mashav MFA
+
+## מחלוקות (2)
+
+- כמה אנשים הכשירה מש״ב?
+  - אתר מש״ב: כ-300,000 איש ואישה ‹c4›
+  - טיימס אוף ישראל: יותר מ-300,000, מ-140 מדינות ‹c52›
+  - מאמר JCPA: 230,000 משתתפי קורסים מ-140 מדינות ‹c17›
+- כמה מדינות אפריקה ניתקו יחסים ב-1973?
+  - מאמר JCPA: שלושים מדינות, כולן פרט למלאווי, לסוטו וסוואזילנד ‹c34›
+  - טיימס אוף ישראל: כל מדינות אפריקה פרט לארבע ‹c64›
+
+## מה לא נמצא
+
+- אי אפשר לדעת אם הקורסים של מש״ב שינו את יחסם של בוגרים בכירים לישראל
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://new.embassies.gov.il/angola/en/node/6152
+- המקור לא נפתח בהורדה: https://new.embassies.gov.il/angola/en/mashav
+- המקור לא נפתח בהורדה: https://new.embassies.gov.il/cameroon/en/node/2900
+- מחלוקת שנרשמה במחקר: תאריך סיור גולדה מאיר באפריקה: חלק מהמקורות (Atlantic Council, Forward) מציינים 1957, אחרים 1958
+- מחלוקת שנרשמה במחקר: שגרירות ישראל באנגולה מציינת השקה בסוף 1957, בעוד רוב המקורות מציינים הקמה ב-1958
+- מחלוקת שנרשמה במחקר: המקורות הרשמיים מייחסים את החזון גם לבן-גוריון ולא רק לגולדה מאיר

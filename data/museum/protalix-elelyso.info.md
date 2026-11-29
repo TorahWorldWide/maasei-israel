@@ -1,0 +1,299 @@
+# דף מידע: פרוטליקס הישראלית גידלה בתאי גזר אנזים לחולי גושה, וה-FDA אישר אותו
+
+`protalix-elelyso` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c19** מדענים בחברה הביוטכנולוגית הישראלית פרוטליקס פיתחו שיטה ליצור בתאי גזר את האנזים האנושי החסר לחולים, על ידי החדרת הגן המקודד לחלבון לתאים.
+  - ציטוט: „Scientists at the Israeli biotechnology company Protalix Biotherapeutics developed a method to create the human enzyme that these patients lack in carrot cells, by inserting a gene that encodes the protein into the cells.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 2 · confirmed
+- **c40** החברות מסרו שזו התרופה הראשונה מתאי צמח שמקורה במערכת ProCellEx של פרוטליקס שמושבה בכרמיאל בישראל.
+  - ציטוט: „the first approved plant cell-expressed drug derived from Carmiel, Israel-based Protalix's ProCellEx manufacturing system, using genetically engineered carrot cells.“
+  - [Drug Store News, 2012](https://drugstorenews.com/pharmacy/fda-approves-pfizer-protalix-drug-gaucher-disease) · שורה 44 · confirmed
+- **c5** לחולי גושה חסר אנזים חשוב, מה שגורם להצטברות מסוכנת של חומרים שומניים בכבד, בטחול ובמערכת העצבים.
+  - ציטוט: „People with Gaucher lack an important enzyme, which leads to the dangerous buildup of fatty chemicals in the liver, spleen and nervous system.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 9 · confirmed
+- **c12** הפרעות באספקת טיפולים מאושרים פגעו בחולי גושה מאז 2009 במדינות רבות, כולל ארצות הברית.
+  - ציטוט: „Supply disruptions of approved ERTs have been affecting those living with Gaucher disease since 2009 in multiple countries including the U.S.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 148 · confirmed
+- **c8** פייזר ופרוטליקס הודיעו שה-FDA אישר את אלליסו (טליגלוצראז אלפא) כטיפול חלופי באנזים לטיפול ארוך טווח במבוגרים עם אבחנה מאושרת של גושה מסוג 1.
+  - ציטוט: „approved ELELYSO™ (taliglucerase alfa) for injection, an enzyme replacement therapy (ERT) for the long-term treatment of adults with a confirmed diagnosis of type 1 Gaucher disease“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 137 · confirmed
+- **c18** לראשונה אישר ה-FDA תרופה המיוצרת בתא צמח מהונדס גנטית.
+  - ציטוט: „For the first time, the US Food and Drug Administration (FDA) today has approved a drug produced in a genetically engineered plant cell.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 1 · confirmed
+- **c30** ישראל מהווה נתח גדול יחסית מהשוק כי יהודים אשכנזים נפגעים מהמחלה באופן לא פרופורציונלי.
+  - ציטוט: „Israel represents a relatively large slice of the pie, as Ashkenazi Jews are disproportionately affected by the disease.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 7 · confirmed
+- **c59** פרוטליקס התקשרה עם פייזר בבלעדיות עולמית, מלבד ישראל, שבה שמרה פרוטליקס על זכויות בלעדיות.
+  - ציטוט: „Protalix has partnered with Pfizer for the exclusive worldwide commercialization of the drug, except in Israel, where Protalix retained exclusive rights.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 19 · confirmed
+- **c31** דוד אביעזר הוא נשיא ומנכ"ל פרוטליקס שבכרמיאל, והוא אופטימי לגבי תרופות נוספות מגזר בצנרת החברה.
+  - ציטוט: „David Aviezer, president and chief executive of Protalix in Carmiel, is quite optimistic about the other carrot-made drugs in the company’s pipeline.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 8 · confirmed
+- **c9** אלליסו היא התרופה הראשונה שאושרה המבוססת על ביטוי בתאי צמח, והיא נגזרת ממערכת הייצור הקניינית של פרוטליקס, ProCellEx, בתאי גזר מהונדסים גנטית.
+  - ציטוט: „It is also the first approved plant cell-expressed drug that is derived from ProCellEx®, Protalix's proprietary manufacturing system, using genetically engineered carrot cells.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 138 · confirmed
+- **c56** בהשקה תומחרה אלליסו ב-150,000 דולר לשנת טיפול, 25 אחוז פחות מ-200,000 הדולר של ססרזים.
+  - ציטוט: „At launch, Elelyso was priced at $150,000 for a year of therapy, which is 25% lower than Cerezyme’s $200,000 price tag.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 11 · confirmed
+- **c29** שישים אחוז מהרווחים ממכירות בארצות הברית יעברו לפייזר, שחתמה על הסכם עם פרוטליקס ב-2009.
+  - ציטוט: „Sixty per cent of the profits from US sales will go to the pharmaceutical giant Pfizer, which made a deal with Protalix in 2009.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 7 · confirmed
+- **c53** ניסוי קליני מכריע בשלב III, ששימש בסיס להגשת הבקשה לאישור, הושלם בספטמבר 2009.
+  - ציטוט: „a pivotal Phase III clinical trial, which served as the basis for the NDA submission, was completed in September 2009.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 7 · confirmed
+- **c38** גושה מאופיינת בחבורות, עייפות, אנמיה, מיעוט טסיות דם והגדלה של הכבד והטחול.
+  - ציטוט: „a lysosomal storage disease characterized by bruising, fatigue, anemia, low blood platelets, and enlargement of the liver and spleen.“
+  - [Pharmacy Times, 2012](https://www.pharmacytimes.com/view/new-orphan-drug-for-gaucher-disease-made-with-plant-cells) · שורה 3 · confirmed
+- **c43** גושה עלולה לגרום לנזק לאיברים או למוות ופוגעת בערך באחד מכל 50,000 עד 100,000 איש.
+  - ציטוט: „It can cause organ damage or death and affects about one in 50,000 to 100,000 people.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 5 · confirmed
+- **c46** לפי ה-FDA, גושה מסוג 1 פוגעת בכ-6,000 איש בארצות הברית.
+  - ציטוט: „The drug specifically treats Type 1 Gaucher disease, which affects about 6,000 people in the United States, the FDA said.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 8 · confirmed
+- **c35** בארצות הברית כאחד ממאה אנשים נשאים של הסוג הנפוץ של גושה, ושיעור הנשאים בקרב יהודים אשכנזים הוא 8.9 אחוזים.
+  - ציטוט: „Approximately 1 in 100 people in the United States are carriers of the most common type of Gaucher disease (type 1). The carrier rate among Ashkenazi Jews is 8.9%.“
+  - [Pharmacy Times, 2012](https://www.pharmacytimes.com/view/new-orphan-drug-for-gaucher-disease-made-with-plant-cells) · שורה 6 · confirmed
+- **c7** כבר היו בשוק שתי תרופות אחרות לטיפול בגושה.
+  - ציטוט: „There are already two other drugs on the market to treat Gaucher.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 8 · confirmed
+- **c61** לפי GlobalData, המחסור העולמי בססרזים בין 2009 ל-2010 נבע מאירוע זיהום ויראלי במתקן של ג'נזיים במסצ'וסטס.
+  - ציטוט: „global shortage of Cerezyme between 2009 and 2010, which resulted from a viral contamination incident at Genzyme’s Allston Landing facility in Massachusetts.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 7 · confirmed
+- **c10** דוד אביעזר, מנכ"ל פרוטליקס, אמר שהתשוקה של החברה לפתח את התרופה נבעה מהניסיון האישי עם בני משפחה וחברים החיים עם המחלה.
+  - ציטוט: „At Protalix, our passion to develop ELELYSO was strongly driven by our personal experience with family members and friends who have to live with this disease every day,“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 147 · confirmed
+- **c55** תאי הגזר המהונדסים מתורבתים בשקיות פלסטיק חד-פעמיות של 800 ליטר.
+  - ציטוט: „the recombinant carrot cells used to express the human protein are cultured in disposable 800-liter plastic bags.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 10 · confirmed
+- **c23** מבנית אלליסו דומה לססרזים של ג'נזיים, אך זולה יותר לייצור כי תרביות תאי בעלי חיים דורשות תחזוקה רבה.
+  - ציטוט: „Structurally, Elelyso resembles Genzyme’s Cerezyme, but it’s cheaper to produce because of the high maintenance that animal-cell cultures require.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 4 · confirmed
+- **c24** וירוסים ופתוגנים אחרים שמזהמים מלאי של תאי יונקים אינם מהווים איום על תרביות תאי צמח.
+  - ציטוט: „Further, viruses and other pathogens that contaminate mammalian stocks don’t threaten plan-cell cultures.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 4 · confirmed
+- **c20** בניסויים קליניים, חולים שטופלו באנזים הצליחו לפחות כמו מי שקיבלו את הטיפול החלופי הקיים, ססרזים.
+  - ציטוט: „Patients treated with the resulting enzyme (taliglucerase alfa) in clinical trials fared at least as well as those given another enzyme-replacement therapy on the market, Cerezyme.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 2 · confirmed
+- **c58** במחקר מעבר בן תשעה חודשים, חולים שעברו מססרזים לאלליסו נשארו יציבים.
+  - ציטוט: „The nine-month switchover study, which compared the efficacy and safety of Elelyso to that of Cerezyme, showed that patients who switched from Cerezyme to Elelyso remained stable.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 14 · confirmed
+- **c57** לפי GlobalData, לא היו חששות ליעילות או לבטיחות התרופה.
+  - ציטוט: „there were no efficacy or safety concerns associated with the product.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 13 · confirmed
+- **c2** פרוטליקס מציגה את אלליסו, המיוצרת מתאי גזר, כתרופה הראשונה שאושרה על ידי ה-FDA והמיוצרת מצמח מהונדס גנטית.
+  - ציטוט: „Protalix hails Elelyso – which is made from carrot cells — as the first FDA-approved drug made from a genetically engineered plant.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 8 · confirmed
+- **c54** ה-FDA וה-EMA העניקו שניהם לאלליסו מעמד של תרופת יתום.
+  - ציטוט: „The FDA and the EMA both granted Elelyso orphan drug status.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 7 · confirmed
+- **c44** ה-FDA מסר שלאלליסו ניתן מעמד של תרופת יתום, כלומר היא מטפלת במצב הפוגע בפחות מ-200,000 איש בארצות הברית.
+  - ציטוט: „The FDA said Elelyso had been granted orphan status, meaning it treats a condition or disease that affects fewer than 200,000 people in the United States.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 7 · confirmed
+- **c45** עם האישור מקבלות החברות שבע שנות בלעדיות שיווקית.
+  - ציטוט: „Now that the drug is approved, the companies get seven years of marketing exclusivity.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 7 · confirmed
+- **c1** התרופה אלליסו פותחה על ידי חברת פרוטליקס ביותרפיוטיקס הישראלית ורשיונה ניתן לענקית התרופות פייזר.
+  - ציטוט: „The new medication is called Elelyso and it was developed by Israel’s Protalix BioTherapeutics and licensed to pharma giant Pfizer.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 5 · confirmed
+- **c52** אלליסו תשווק על ידי פייזר ברישיון מהחברה הישראלית פרוטליקס.
+  - ציטוט: „to be marketed by global pharma giant Pfizer (NYSE: PFE) under license from Israeli firm Protalix BioTherapeutics (NYSE-AMEX: PLX).“
+  - [The Pharma Letter, 2012](https://www.thepharmaletter.com/pharma-news/pfizer-s-elelyso-approved-in-usa-for-gaucher-disease-celebrex-settlement) · שורה 69 · confirmed
+- **c3** לפי דיווח בבלומברג, פייזר שילמה לפרוטליקס 60 מיליון דולר עבור הסכם בלעדי למכירת התרופה בכל העולם מלבד ישראל.
+  - ציטוט: „Pfizer paid Protalix $60 million for an exclusive agreement to sell the drug except in Israel, according to a report in Bloomberg.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 6 · confirmed
+- **c4** לפי אותו דיווח, פייזר הסכימה לשלם לפרוטליקס 55 מיליון דולר נוספים עבור עמידה בדרישות רגולטוריות מסוימות.
+  - ציטוט: „The report also said that Pfizer agreed to pay Protalix $55 million for meeting certain regulatory requirements.“
+  - [ISRAEL21c, 2012](https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/) · שורה 6 · confirmed
+- **c47** פייזר אמרה שתתמחר את התרופה 25 אחוז מתחת לססרזים של ג'נזיים, שנמכרת בכ-200,000 דולר בשנה.
+  - ציטוט: „Pfizer said it would price the drug 25 percent below Genzyme's Cerezyme, which sells for about $200,000 a year, according to Genzyme's website.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 10 · confirmed
+- **c13** פייזר תשאף לשמור מלאי של 24 חודשי אספקה בשלבי ייצור שונים עבור חולים אמריקאים שנרשמה להם אלליסו.
+  - ציטוט: „which will endeavor to maintain a continuously restocked 24 months of supply at various stages of production for U.S. patients prescribed ELELYSO.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 148 · confirmed
+- **c48** פייזר אמרה בתדריך שתשמור מלאי של 24 חודשים כדי לשרת את 1,500 עד 2,000 החולים המטופלים בארצות הברית.
+  - ציטוט: „Pfizer will try to minimize supply disruptions for patients by keeping 24 months of inventory on hand to serve all the 1,500 to 2,000 patients currently treated for Gaucher in the United States“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 13 · confirmed
+- **c14** פייזר תכסה 100 אחוז מההשתתפות העצמית בתרופה עבור חולים זכאים בעלי ביטוח בריאות מסחרי.
+  - ציטוט: „Pfizer will provide an assistance program covering 100 percent of prescription co-pay expenses for eligible patients on ELELYSO who have commercial health insurance.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 149 · confirmed
+- **c17** דיים נגוין מפייזר אמרה שאלליסו היא תוספת חשובה לתיק התרופות הנדירות של פייזר.
+  - ציטוט: „ELELYSO is an important addition to Pfizer's rare disease portfolio.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 156 · confirmed
+- **c49** שייר, יצרנית התרופה המתחרה ויפריב, אמרה שבשבוע שקדם לכך לא קיבלה אישור FDA לייצר את תרופתה במתקן חדש במסצ'וסטס.
+  - ציטוט: „Shire Plc, which makes a rival Gaucher drug called Vpriv, last week said it had failed to win FDA approval to manufacture its drug at a new facility in Lexington, Massachusetts.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 12 · confirmed
+- **c51** תרופה חדשה עשויה להפחית חששות מחסור בשוק גושה בהיקף של 2 מיליארד דולר.
+  - ציטוט: „A new drug could ease shortage worries in the $2 billion Gaucher market“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 4 · confirmed
+- **c50** אנליסטים העריכו שהמחיר הנמוך ושיווק פייזר יעזרו לתרופה לזכות בנתח משמעותי משוק גושה, שצפוי להגיע ל-4.5 מיליארד דולר עד 2016.
+  - ציטוט: „a significant share of the Gaucher market, which is expected to reach $4.5 billion by 2016.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 9 · confirmed
+- **c16** רונדה בויירס מהקרן הלאומית לגושה אמרה שהיא שמחה שלקהילה יהיו אפשרויות טיפול נוספות, במיוחד לאור מחסורי האספקה בשנים האחרונות.
+  - ציטוט: „I am delighted that the Gaucher community will have another treatment option. It is especially important for this group of patients who have suffered from supply shortages in recent years,“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 158 · confirmed
+- **c22** לפי Nature, בויירס מקווה שאלליסו תסייע למנוע מחסורי תרופות כמו אלה של 2009 ו-2011, כשחולים נשענו על ססרזים בלבד.
+  - ציטוט: „She hopes that Elelyso will help to prevent drug shortages like those in 2009 and 2011, when patients relied on Cerezyme alone.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 3 · confirmed
+- **c37** ג'ולי בייץ מה-FDA אמרה בהצהרה שהאישור מראה את מחויבות ה-FDA לפיתוח טיפולים למחלות נדירות.
+  - ציטוט: „Julie Beitz, director of the FDA’s Office of Drug Evaluation III, said in a statement.“
+  - [Pharmacy Times, 2012](https://www.pharmacytimes.com/view/new-orphan-drug-for-gaucher-disease-made-with-plant-cells) · שורה 10 · confirmed
+- **c26** מדענים ויצרנים המפתחים אנזימים, נוגדנים וחיסונים בצמחים אומרים שאישור אלליסו עשוי להפוך את התהליך הרגולטורי לפשוט יותר עבורם.
+  - ציטוט: „scientists and drug manufacturers developing other therapeutic enzymes, antibodies and vaccines in plants say that Elelyso’s approval may make the regulatory process more straightforward for them“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 5 · confirmed
+- **c25** ב-2006 משרד החקלאות האמריקאי אישר חיסון לתרנגולות שיוצר בתאי צמח.
+  - ציטוט: „In 2006, the US Department of Agriculture approved of a chicken vaccine produced in plant cells.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 5 · confirmed
+- **c27** האנליסטית ריטו בראל אמרה לפני ההכרזה שאישור התרופה יהיה הוכחת היתכנות גדולה לכל הפלטפורמה.
+  - ציטוט: „If this drug gets approval it would be a huge proof of concept for the entire platform.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 6 · confirmed
+- **c42** מניית פרוטליקס, חברת ביופארמה ישראלית קטנה, זינקה בכמעט 23 אחוז ל-7.60 דולר במסחר שאחרי הסגירה בעקבות האישור.
+  - ציטוט: „Shares of tiny Israeli biopharmaceutical company Protalix jumped nearly 23 percent to $7.60 in after-market trading“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 3 · confirmed
+- **c11** אביעזר אמר שהחברה מאמינה שהבשורה היא הכרה בטכנולוגיית ייצור תאי הצמח של פרוטליקס.
+  - ציטוט: „We also believe that this great news is a recognition of our technology, which is a plant cell manufacturing system from Protalix.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · שורה 147 · confirmed
+- **c33** אביעזר אמר שהאישור מוכיח את כוחה של הטכנולוגיה לייצר מספר רב של חלבונים.
+  - ציטוט: „This approval demonstrates a proof of concept for the power of this technology to make a large number of proteins,“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 8 · confirmed
+- **c32** מוקדם יותר השנה פרוטליקס החלה לתכנן ניסויים קליניים בשלב I לחלבון לטיפול במחלת פברי.
+  - ציטוט: „Earlier this year, Protalix began to plan for phase I clinical trials on their protein to treat another enzyme-related disorder, Fabry disease.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 8 · confirmed
+- **c41** ה-FDA אישר את התרופה לאחר שדחה אותה בשנה הקודמת וביקש מהחברות נתונים נוספים.
+  - ציטוט: „The Food and Drug Administration approved the intravenous drug, known chemically as taliglucerase alfa, after rejecting it last year and asking the companies for more data.“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 2 · confirmed
+- **c62** GlobalData אינה צופה שאלליסו תדחק את ססרזים ממעמד מובילת השוק.
+  - ציטוט: „GlobalData does not anticipate that Elelyso will displace Cerezyme as the market leader in Gaucher disease“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 21 · confirmed
+- **c60** לפי GlobalData, לא סביר שאלליסו תהיה מחוללת הכנסות משמעותית לפרוטליקס.
+  - ציטוט: „Ultimately, the state of competition in the Gaucher disease treatment market makes it unlikely that Elelyso will be a significant revenue generator for Protalix.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 23 · confirmed
+- **c63** לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי.
+  - ציטוט: „U.S. drug regulators gave the nod on Tuesday to Protalix Biotherapeutics Inc and Pfizer Inc's experimental biotech drug“
+  - [Fox News, 2012](https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher) · שורה 1 · confirmed
+- **c64** לפי Drug Store News, פייזר ופרוטליקס הודיעו על האישור ביום רביעי.
+  - ציטוט: „Pfizer and Protalix BioTherapeutics announced Wednesday the approval of Elelyso (taliglucerase alfa)“
+  - [Drug Store News, 2012](https://drugstorenews.com/pharmacy/fda-approves-pfizer-protalix-drug-gaucher-disease) · שורה 43 · confirmed
+- **c65** לפי Nature, יצרניות שתי התרופות האחרות, ג'נזיים ושייר, מייצרות את האנזימים בתאי יונקים.
+  - ציטוט: „Manufacturers of the two other Gaucher drugs — Genzyme in the US and Shire in Ireland — produce their therapeutic enzymes in mammalian cells.“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 4 · confirmed
+- **c66** לפי GlobalData, ססרזים מיוצרת בתאי שחלה של אוגר סיני וויפריב בקו תאי פיברובלסט אנושי.
+  - ציטוט: „This is in contrast to Cerezyme and Vpriv, which are expressed using Chinese hamster ovary (CHO) cells and a human fibroblast cell line respectively.“
+  - [BioSpace, GlobalData](https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease) · שורה 9 · confirmed
+- **c21** בויירס סיפרה שבמחסור בתרופה חולים שהתסמינים שלהם נשלטו שנים סבלו מבעיות עצם ומעייפות קשה, וחלקם אושפזו.
+  - ציטוט: „People whose symptoms had been controlled for years were having bone issues and terrible fatigue, some went the hospital,“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · שורה 3 · confirmed
+- **c-aud-20261127-1** לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי
+  - ציטוט: „New York, NY/Carmiel, Israel, May 1, 2012“
+  - [SEC, Protalix 8-K Exhibit 99.1, 1 May 2012](https://sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** כבר היו בשוק שתי תרופות אחרות של טיפול חלופי באנזים לגושה, אימיגלוצראז וולגלוצראז.
+  - ציטוט: „There are currently two other ERTs approved for Gaucher disease in the U.S., imiglucerase and velaglucerase.“
+  - [News-Medical, 2.5.2012](https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** FDA, הראשונה מתאי צמח מהונדסים גנטית
+  - ציטוט: „approved a drug produced in a genetically engineered plant cell“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** דוד אביעזר (בעת האישור ב-2012)
+  - ציטוט: „Mr. Manor will assume office on November 2, 2014, when Dr. Aviezer will retire.“
+  - [BioSpace, Protalix appoints Moshe Manor as President and CEO, Sept 2014](https://www.biospace.com/protalix-biotherapeutics-inc-appoints-b-moshe-manor-b-as-president-and-ceo) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** בזמן האישור ב-2012 היה דוד אביעזר נשיא ומנכ"ל פרוטליקס שבכרמיאל.
+  - ציטוט: „Mr. Manor will assume office on November 2, 2014, when Dr. Aviezer will retire.“
+  - [BioSpace, Protalix appoints Moshe Manor as President and CEO, Sept 2014](https://www.biospace.com/protalix-biotherapeutics-inc-appoints-b-moshe-manor-b-as-president-and-ceo) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** פייזר, בכל העולם מלבד ברזיל (מאז 2015; קודם לכן מלבד ישראל)
+  - ציטוט: „We have licensed to Pfizer the global rights for Elelyso, excluding Brazil.“
+  - [SEC, Protalix BioTherapeutics Form 10-K FY2020](https://www.sec.gov/Archives/edgar/data/1006281/000155837021003681/plx-20201231x10k.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** ההסכם נחתם ב-2009, ולפיו שישים אחוז מהרווחים ממכירות בארצות הברית עברו לפייזר; ב-2015 שונה ההסכם, ומאז פייזר מקבלת את כל ההכנסות ונושאת בכל ההוצאות מחוץ לברזיל.
+  - ציטוט: „Under the amendment, Pfizer gets 100 percent of all expenses and revenue globally, except for Brazil.“
+  - [BioSpace, Protalix Sells Back ELELYSO Rights to Pfizer for $46 Million, Oct 2015](https://www.biospace.com/protalix-sells-back-elelyso-rights-to-pfizer-for-46-million) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** בתחילת 2012 התחילה פרוטליקס לתכנן ניסויים קליניים בשלב I לחלבון לטיפול במחלת פברי.
+  - ציטוט: „Earlier this year, Protalix began to plan for phase I clinical trials on their protein“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** אביעזר היה אופטימי לגבי תרופות נוספות מגזר שהיו אז בפיתוח בחברה.
+  - ציטוט: „is quite optimistic about the other carrot-made drugs in the company’s pipeline“
+  - [Nature blog, 2012](https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src1** Nature blog, 2012 · press · https://blogs.nature.com/blog/first-plant-made-drug-on-the-market/
+- **src2** Drug Store News, 2012 · press · https://drugstorenews.com/pharmacy/fda-approves-pfizer-protalix-drug-gaucher-disease
+- **src3** ISRAEL21c, 2012 · press · https://archive.israel21c.org/fda-approves-israeli-made-gaucher-drug-elelyso/
+- **src4** News-Medical, 2.5.2012 · press · https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx
+- **src5** BioSpace, GlobalData · press · https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease
+- **src6** Pharmacy Times, 2012 · press · https://www.pharmacytimes.com/view/new-orphan-drug-for-gaucher-disease-made-with-plant-cells
+- **src7** Fox News, 2012 · press · https://www.foxnews.com/health/fda-approves-new-drug-for-gaucher
+- **src8** The Pharma Letter, 2012 · press · https://www.thepharmaletter.com/pharma-news/pfizer-s-elelyso-approved-in-usa-for-gaucher-disease-celebrex-settlement
+- **src9001** SEC, Protalix 8-K Exhibit 99.1, 1 May 2012 · official · https://sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm
+- **src9002** BioSpace, Protalix appoints Moshe Manor as President and CEO, Sept 2014 · press · https://www.biospace.com/protalix-biotherapeutics-inc-appoints-b-moshe-manor-b-as-president-and-ceo
+- **src9003** SEC, Protalix BioTherapeutics Form 10-K FY2020 · official · https://www.sec.gov/Archives/edgar/data/1006281/000155837021003681/plx-20201231x10k.htm
+- **src9004** BioSpace, Protalix Sells Back ELELYSO Rights to Pfizer for $46 Million, Oct 2015 · press · https://www.biospace.com/protalix-sells-back-elelyso-rights-to-pfizer-for-46-million
+
+## תמונות (16)
+
+- **m1** מבט על העיר כרמיאל מרחוק, בתים ובניינים בין גבעות, מתוך תיאור הצילום: מבט מהמכמנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Karmiel_-_Israel_2008.jpg · Wikimedia Commons · קרדיט: אני צילמתי את התמונה כמעקב אחרי התפתחות העיר · רישיון: CC BY-SA 3.0
+- **m2** מבט על כרמיאל מכיוון מזרח, שכונות מגורים על מדרון מול הרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Carmiel_from_East.jpg · Wikimedia Commons · קרדיט: Oyoyoy · רישיון: CC BY-SA 3.0
+- **m3** מיקרוגרף בהגדלה גבוהה של רקמת עצם נמקית במחלת גושה, בצביעת H&E.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaucher_disease_-_very_high_mag.jpg · Wikimedia Commons · קרדיט: Nephron · רישיון: CC BY-SA 3.0
+- **m4** תרשים של מחלת גושה: חסימת הפירוק של גלוקוזילצרמיד בליזוזום, לצד תמונות מיקרוסקופ של תאים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ijms-18-00441-g001-550.webp · Wikimedia Commons · קרדיט: Stirnemann, J.; Belmatoug, N.; Camou, F.; Serratrice, C.; Froissart, R.; Caillaud, C.; Levade, T.; Astudillo, L.; Serrat · רישיון: CC BY 4.0
+- **m9** מיקרוגרף בהגדלה בינונית של רקמת עצם בחולה בגושה, בצביעת H&E
+  - מקור: https://commons.wikimedia.org/wiki/File:Gaucher_disease_-_intermed_mag.jpg · Wikimedia Commons · קרדיט: Nephron · רישיון: CC BY-SA 3.0
+- **m10** מתחם מפעל של פייזר בלטינה שבאיטליה, 2006
+  - מקור: https://commons.wikimedia.org/wiki/File:2006_05_05_Pfizer_Latina_Italy_039_%2851091865319%29.jpg · Wikimedia Commons · קרדיט: János Korom Dr. &gt;17 Million views from Wien, Austria · רישיון: CC BY-SA 2.0
+- **m11** מגדל מים עם סמל פייזר במפעל בלטינה שבאיטליה, 2006
+  - מקור: https://commons.wikimedia.org/wiki/File:2006_05_05_Pfizer_Latina_Italy_050_%2851091876822%29.jpg · Wikimedia Commons · קרדיט: János Korom Dr. &gt;17 Million views from Wien, Austria · רישיון: CC BY-SA 2.0
+- **m12** מבנה מעבדות של פייזר בקיימברידג', מסצ'וסטס
+  - מקור: https://commons.wikimedia.org/wiki/File:2017_Pfizer%2C_610_Main_Street_North%2C_Cambridge%2C_Massachusetts.jpg · Wikimedia Commons · קרדיט: Beyond My Ken · רישיון: CC BY-SA 4.0
+- **m13** כניסה למטה פייזר העולמי בניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:Pfizer_head.JPG · Wikimedia Commons · קרדיט: w:ru:jenix89 (talk | contribs) · רישיון: CC BY-SA 3.0
+- **m14** יחידת מחקר קליני של פייזר בניו הייבן, קונטיקט
+  - מקור: https://commons.wikimedia.org/wiki/File:Pfizer_New_Haven_Clinical_Research_Unit_%2854106004456%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 2.0
+- **m15** מרכז העיר כרמיאל, צילום מ-18.9.2005
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Lev_Karmiel%22_center_-_panoramio.jpg · Wikimedia Commons · קרדיט: Zvika Monar · רישיון: CC BY 3.0
+- **m16** מבט היסטורי על כרמיאל: מבנים נמוכים ובית בלוקים בשטח פתוח, בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:119066_karmiel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: בראון ורנר · רישיון: Public domain
+- **m17** רחוב בכרמיאל עם בניין מגורים ארוך והר ברקע, בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:119069_karmiel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: יעקב חרל"פ · רישיון: Public domain
+- **m18** בנייה בכרמיאל: מבנים בהקמה מול הרים, בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:119071_karmiel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: רלף קנלר · רישיון: Public domain
+- **m19** מבנים קלים על רקע גבעה בכרמיאל, בשחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:119072_karmiel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: אלכס סטרז'מיסטר · רישיון: Public domain
+- **m20** שכונת וילות בכרמיאל, תצלום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:119077_karmiel_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: אפרים ארני · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m5** ניתוח פיננסי של ערוץ Griffonomics על פרוטליקס ועל גידול תרופה למחלה נדירה בגזר. · https://www.youtube.com/watch?v=UYHN7P_gfFo · Griffonomics
+- **m6** דיווח של Rare Disease Report על קבלת תעודת כשרות לאלליסו של פייזר. · https://www.youtube.com/watch?v=ZohPOIW6kl8 · Rare Disease Report
+- **m7** ראיון של Rare Disease Report עם בכיר בפייזר על מחויבות החברה לחולי גושה. · https://www.youtube.com/watch?v=o110UDehqHU · Rare Disease Report
+- **m8** הרצאה על בטיחות ויעילות ארוכות טווח של טליגלוצראז אלפא בילדים עם גושה. · https://www.youtube.com/watch?v=Mq4DkYGRGAQ · SERGG Southeast Regional Genetics Group
+
+## מחלוקות (3)
+
+- באיזה יום פורסם אישור ה-FDA?
+  - לפי פוקס ניוז, הרגולטורים האמריקאים אישרו את התרופה ביום שלישי ‹c63›
+  - לפי ההודעה המשותפת של פייזר ופרוטליקס, שהוגשה ל-SEC, ההודעה על האישור פורסמה ב-1 במאי 2012, יום שלישי ‹c64, c-aud-20261127-1›
+- באילו שנים היה מחסור בססרזים?
+  - לפי Nature, היו מחסורים ב-2009 וב-2011, כשחולים נשענו על ססרזים בלבד ‹c22›
+  - לפי GlobalData, המחסור העולמי בססרזים היה בין 2009 ל-2010 ‹c61›
+- באילו תאים מיוצרות התרופות הקיימות לגושה?
+  - לפי Nature, ג'נזיים ושייר מייצרות את האנזימים בתאי יונקים ‹c65›
+  - לפי GlobalData, ססרזים מיוצרת בתאי שחלה של אוגר סיני, וויפריב בקו תאי פיברובלסט אנושי ‹c66›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://protalixbiotherapeutics.gcs-web.com/node/6561
+- המקור לא נפתח בהורדה: https://europeanpharmaceuticalreview.com/?p=12622
+- המקור לא נפתח בהורדה: https://genengnews.com/gen-news-highlights/protalix-pfizer-report-fda-approval-of-plant-de
+- המקור לא נפתח בהורדה: https://www.popsci.com/science/article/2012-05/first-plant-derived-biologic-drug-approved-
+- מחלוקת שנרשמה במחקר: שאלה אם התרופה הצמחית הראשונה: מקורות מכנים אותה הראשונה מתאי צמח שאושרה ב-FDA, וההגדרה מדויקת רק לתרופה שמבוססת על תאי צמח בתרבית
+- מחלוקת שנרשמה במחקר: ה-FDA דחה את הבקשה תחילה במכתב תגובה מלא ב-2011, ואישר רק לאחר השלמת נתונים
+- מחלוקת שנרשמה במחקר: לא נמצא מקור שמציין במפורש שהחברה ישראלית מעבר לאזכור כרמיאל, ולכן כדאי להוסיף מקור כזה, למשל דף החברה

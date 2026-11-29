@@ -1,0 +1,280 @@
+# דף מידע: אלף פארמס מרחובות גידלה סטייק מתאי הפרה לוסי וקיבלה אישור למכור אותו בישראל
+
+`aleph-farms-cultivated-meat` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (70)
+
+- **c33** לפי Ynetnews, אלף פארמס הוקמה ב-2017 בידי דידייה טוביה, ד"ר נטע לבון ופרופ' שולמית לבנברג מהטכניון.
+  - ציטוט: „Alpeh Farms was founded in 2017 by Didier Toubia, Dr. Neta Lavon, Prof. Shulamit Levenberg from the Technion University“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 71 · confirmed
+- **c79** לפי Jewish News, המוצרים של החברה הרחובותית מבוססים על תאי התחלה מביצית מופרית של פרת אנגוס שחורה בשם לוסי.
+  - ציטוט: „The cellular agriculture company’s products are made from starter cells that come from a fertilised egg, sourced from a premium Black Angus cow named Lucy.“
+  - [Jewish News (בריטניה), 2024](https://www.jewishnews.co.uk/israels-aleph-farms-makes-history-as-worlds-first-cultivated-beef-approved-for-sale/amp/) · שורה 6 · confirmed
+- **c29** לפי Ynetnews, וגם לפי החברה, הסטייק עשוי מתאים של פרת אנגוס שחורה בשם לוסי.
+  - ציטוט: „This is a thin piece of steak which, according to the company, is made from cells of a fine black Angus cow named Lucy“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 58 · confirmed
+- **c10** לפי Times of Israel, הרקמה גדלה במיכלים הפועלים כמתסיסים, בדומה לאלה שבמבשלת בירה.
+  - ציטוט: „The tissue is grown in tanks that act as fermenters, similar to those in a brewery.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 23 · confirmed
+- **c4** בינואר 2024 דיווח אתר Times of Israel כי משרד הבריאות אמר ביום רביעי שישראל אישרה לראשונה בעולם מכירה של בשר מתורבת על בסיס בקר.
+  - ציטוט: „In a world first, Israel has approved the sale of cultured meat based on beef, the Health Ministry said Wednesday.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 6 · confirmed
+- **c69** לפי Green Queen (2026), אלף פארמס הישראלית קיבלה אישור מרשות המזון של סינגפור, כמעט ארבע שנים לאחר הגשת הבקשה.
+  - ציטוט: „The Israeli startup has secured regulatory approval from the Singapore Food Agency (SFA), nearly four years after filing its application.“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 5 · confirmed
+- **c12** לפי Times of Israel, טוביה הקים את אלף פארמס ב-2017 עם פרופ' שולמית לבנברג מהטכניון וחממת הפוד-טק הישראלית The Kitchen של קבוצת שטראוס.
+  - ציטוט: „Toubia co-founded Aleph in 2017 with Prof. Shulamit Levenberg of the Biomedical Engineering Faculty at the Technion – Israel Institute of Technology, alongside Israeli food-tech incubator The Kitchen, a part of the Strauss Group.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 35 · confirmed
+- **c65** לפי vegconomist, החברה מפעילה מפעל בן 65 אלף רגל רבוע ברחובות, הכולל מתקן ייצור פיילוט שעבר בדיקת GMP.
+  - ציטוט: „The company operates a 65,000-square-foot plant in Rehovot, Israel, which includes a pilot production facility that passed a Good Manufacturing Practices (GMP) inspection“
+  - [vegconomist](https://vegconomist.com/cultivated-cell-cultured-biotechnology/cultivated-meat/aleph-farms-worlds-first-approval-cultivated-beef-petit-steak-israeli-restaurants/) · שורה 11 · confirmed
+- **c83** טוביה הסביר שבחר בבקר כי מבחינת קרקע, מים ופליטות גזי חממה בקר הוא הנושא שיש לטפל בו.
+  - ציטוט: „in terms of land, water, greenhouse gas emissions, you name it, beef is really the issue to take care of“
+  - [AgFunderNews, ינואר 2024](https://agfundernews.com/breaking-aleph-farms-nabs-worlds-first-pre-market-approval-for-cultivated-beef) · שורה 14 · confirmed
+- **c57** לפי כלכליסט, גידול בשר אחראי להערכות לכ-16.5% מפליטות גזי החממה בעולם.
+  - ציטוט: „גידול בשר אחראי לפי ההערכות לכ־16.5% מפליטות גזי החממה בעולם“
+  - [כלכליסט](https://www.calcalist.co.il/calcalistech/article/r1p4xbskh) · שורה 141 · confirmed
+- **c68** לפי vegconomist, תעשיית הבקר גורמת לנזק סביבתי משמעותי, בין היתר בפליטת מתאן ופליטות מזיקות אחרות.
+  - ציטוט: „the beef industry is inflicting significant environmental damage, not only through releasing methane and other harmful emissions“
+  - [vegconomist](https://vegconomist.com/cultivated-cell-cultured-biotechnology/cultivated-meat/aleph-farms-worlds-first-approval-cultivated-beef-petit-steak-israeli-restaurants/) · שורה 17 · confirmed
+- **c21** טוביה אמר ל-Globes שבשר מתורבת יכול לגדול ללא תלות בכמות המים או בקרקע הפורייה במדינה, ולכן מתאים מאוד למזרח התיכון.
+  - ציטוט: „Cultured meat can grow regardless of the amount of water or the amount of fertile land in the country, and is therefore very suitable for the Middle East region“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 12 · confirmed
+- **c14** דידייה טוביה, מנכ"ל אלף פארמס, אמר כי התמודדות עם אתגרים משותפים כמו ביטחון תזונתי היא הדרך הטובה להבטיח שגשוג במזרח התיכון ובאזורים התלויים ביבוא מזון, בעיקר באסיה.
+  - ציטוט: „We believe that addressing joint challenges like food security is the best way to ensure the prosperity of the Middle East and other parts of the world that rely heavily on massive food imports“
+  - [Food Safety News, ינואר 2024](https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/) · שורה 9 · confirmed
+- **c23** לפי Globes, אלף פארמס הוקמה על בסיס מחקרה של פרופ' שולמית לבנברג מהטכניון ומנוהלת בידי המנכ"ל טוביה, אחד המייסדים.
+  - ציטוט: „Aleph Farms was founded based on the research of Prof. Shulamit Levenberg of the Technion and is managed by CEO Toubia, who is one of the cofounders.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 15 · confirmed
+- **c34** לפי Ynetnews, החברה הציגה ב-2018 את סטייק הבקר המתורבת הראשון בעולם וב-2021 את סטייק האנטרקוט המתורבת הראשון בעולם.
+  - ציטוט: „The company introduced the world's first cultured beef steak in 2018, and the world's first cultured entrecote steak in 2021.“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 71 · confirmed
+- **c30** לפי החברה, מלבד תאים שמקורם באחת מהביציות המופרות של לוסי אין רכיבים מן החי בתהליך הייצור או במוצר הסופי.
+  - ציטוט: „Apart from cells derived from one of Lucy's fertilized eggs, there are no animal-derived components in the production process or in the final product,“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 61 · confirmed
+- **c46** לפי ynet, הנתח עשוי מתאים של פרת אנגוס שחור בשם לוסי, שלא עברו שינוי גנטי או אימורטליזציה.
+  - ציטוט: „הוא עשוי מתאים של פרה מזן אנגוס שחור בשם לוסי, אשר לא עברו שום שינוי גנטי או תהליך של אימורטליזציה (הנצחה)“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 146 · confirmed
+- **c78** לפי נטע לבון, ב-2021 עברה החברה למצע גידול נטול רכיבים מן החי.
+  - ציטוט: „We moved to a fully animal-component-free growth medium in 2021, addressing one of the most-cited barriers to cost“
+  - [AgFunderNews, 2026](https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators) · שורה 15 · confirmed
+- **c84** לפי AgFunderNews, המוצר פותח ללא סרום עוברי בקר השנוי במחלוקת, עם תאי אנגוס שחור וחלבוני סויה וחיטה.
+  - ציטוט: „Aleph is using cells from a premium Black Angus cow along with soy and wheat proteins to create the product, which was developed without the ever-controversial fetal bovine serum in the mix.“
+  - [AgFunderNews, ינואר 2024](https://agfundernews.com/breaking-aleph-farms-nabs-worlds-first-pre-market-approval-for-cultivated-beef) · שורה 10 · confirmed
+- **c61** לפי החברה, לא נעשה שימוש באנטיביוטיקה בייצור.
+  - ציטוט: „Aleph Farms said no antibiotics are used in production.“
+  - [Food Safety News, ינואר 2024](https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/) · שורה 10 · confirmed
+- **c1** לפי הנחיית משרד הבריאות, 'נתח דק מתרבית תאי בקר' הוא מוצר מזון חדש המכיל רכיב צמחי שמקורו בסויה יחד עם תאים שמקורם בבקר, הגדלים בתנאי תרבית תאים.
+  - ציטוט: „הוא מוצר מזון חדש המכיל רכיב צמחי שמקורו מסויה יחד עם תאים שמקורם בבקר הגדלים בתנאי תרבית תאים“
+  - [משרד הבריאות, שירות המזון הארצי, הנחיה מ-19.1.2025](https://www.gov.il/BlobFolder/policy/fcs-666314624/he/files_regulation_fcs_fcs-666314624.pdf) · שורה 2 · confirmed
+- **c18** לפי Globes, בקר מהווה רק כ-20% מהמוצר הראשון של החברה, והמרקם מסופק גם על ידי סויה וחיטה.
+  - ציטוט: „Beef makes up only about 20% of the company's first product, and the texture is also provided by soy and wheat.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 10 · confirmed
+- **c20** טוביה אמר ל-Globes שהמוצר ייחודי בין המוצרים המאושרים כי הוא מוצר בקר עם מרקם של סטייק, מתאים שלא שונו גנטית.
+  - ציטוט: „Our product is unique among the approved products because it is a beef product with the texture of a steak with our cells that are not genetically modified“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 11 · confirmed
+- **c2** לפי הנחיית משרד הבריאות, על סמך המידע שהוגש החליטה ועדת מזון חדש ב-6.12.2023 להמליץ על אישור רישום המזון החדש.
+  - ציטוט: „על סמך המידע שהוגש הועדה החליטה להמליץ על אישור רישום המזון החדש בתאריך6/12/2023“
+  - [משרד הבריאות, שירות המזון הארצי, הנחיה מ-19.1.2025](https://www.gov.il/BlobFolder/policy/fcs-666314624/he/files_regulation_fcs_fcs-666314624.pdf) · שורה 2 · confirmed
+- **c7** לפי הודעת אלף פארמס, משרד הבריאות הנפיק לה בדצמבר מכתב 'ללא שאלות' (No Questions) למותג Aleph Cuts, כלומר המוצר מוכר כבטוח.
+  - ציטוט: „In a statement, Aleph Farms said the ministry in December issued it a “no questions” letter for its Aleph Cuts brand, meaning the product is recognized as safe.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 10 · confirmed
+- **c26** לפי משרד הבריאות, האישור ניתן במסגרת פיילוט משותף עם רשות החדשנות לבחינת חלבונים אלטרנטיביים.
+  - ציטוט: „The approval has been awarded as part of a pilot program of the Ministry with the Innovation Authority to examine alternative proteins“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 18 · confirmed
+- **c49** לדברי ד"ר חממא, נבחנו גורמים כמו טוקסיקולוגיה, אלרגניות, הרכב תזונתי ובטיחות מיקרוביולוגית וכימית.
+  - ציטוט: „האישור מגיע לאחר שנבחנו מגוון גורמים קריטיים, ביניהם טוקסיקולוגיה, אלרגניות, הרכב תזונתי, בטיחות מיקרוביולוגית וכימית של המזון החדש“
+  - [ישראל היום](https://www.israelhayom.co.il/food/food-news/article/15114694) · שורה 12 · confirmed
+- **c3** לפי הנחיית משרד הבריאות, המזון החדש מאושר לשיווק במנת צריכה שלא תעלה על 300 גרם ליום, ואינו מאושר לשיווק בקטגוריות מזון אחרות.
+  - ציטוט: „כשמנת צריכה לא תעלה על300 .גרם ליום, ואינו מאושר לשיווק בקטגוריות מזון אחרות“
+  - [משרד הבריאות, שירות המזון הארצי, הנחיה מ-19.1.2025](https://www.gov.il/BlobFolder/policy/fcs-666314624/he/files_regulation_fcs_fcs-666314624.pdf) · שורה 8 · confirmed
+- **c6** סינגפור וארצות הברית אישרו בעבר מכירת עוף מתורבת, וישראל היא הראשונה שאישרה בקר.
+  - ציטוט: „In the past Singapore and the US have approved cultured chicken for sale, but Israel is the first to give beef the go-ahead.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 8 · confirmed
+- **c82** לפי AgFunderNews, זהו האישור הראשון אי פעם למוצר בשר מתורבת שאינו עוף, והראשון לחברת בשר מתורבת במזרח התיכון.
+  - ציטוט: „The pre-approval is the first-ever green light for a non-chicken cultivated meat product; it’s also the first approval for a cultivated meat company in the Middle East.“
+  - [AgFunderNews, ינואר 2024](https://agfundernews.com/breaking-aleph-farms-nabs-worlds-first-pre-market-approval-for-cultivated-beef) · שורה 3 · confirmed
+- **c40** לפני כתיבת חוות הדעת ביקר הרב לאו במפעל ברחובות, שמע על תהליכי הייצור ובחן אותם מקרוב.
+  - ציטוט: „הרב לאו ביקר במפעל בעיר רחובות, שם שמע מהנהלת המפעל על תהליכי הייצור של הבשר המתורבת ובחן אותם מקרוב“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 127 · confirmed
+- **c11** לפי Times of Israel, פסיקת הרב הראשי האשכנזי דוד לאו התבססה בעיקר על כך שהבשר מתורבת מתאי גזע שנלקחו מביצית מופרית ולא מתאי רקמת שריר.
+  - ציטוט: „Lau’s ruling was based primarily on the fact that Aleph, along with several other companies, uses a process in which its meat is cultivated from stem cells taken from fertilized egg rather than from cells of muscle tissue.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 26 · confirmed
+- **c41** הרב לאו ציין שאם הבשר המתורבת ישווק כבשר או יהיה דומה לבשר בטעמו וריחו, יש מקום להחמיר ולהגדירו ככשר אך לא כפרווה לעניין עירוב עם חלב.
+  - ציטוט: „יש מקום להחמיר ולהגדירו ככשר אך לא כמוצר פרווה לעניין עירובו, בישולו ואכילתו עם מוצרי חלב“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 130 · confirmed
+- **c42** לפי ynet, נייר עמדה של ארגון רבני צהר קבע שבשר מתורבת שיוצר מתאים במעבדה אינו בשרי.
+  - ציטוט: „נייר עמדה של ארגון רבני צהר קבע כי בשר מתורבת שיוצר מתאים במעבדה אינו בשרי“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 136 · confirmed
+- **c43** ynet העלה שאלה אם יהיה מותר למסעדה כשרה להגיש את הבשר המתורבת עם מוצרי חלב, כך שתיאורטית אפשר יהיה להגיש צ'יזבורגר כשר.
+  - ציטוט: „האם יהיה מותר למסעדה כשרה להגיש את הבשר המתורבת עם מוצרי חלב, כך שמבחינה תיאורטית יהיה אפשר להגיש צ'יזבורגר כשר?“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 140 · confirmed
+- **c67** לפי vegconomist, החברה קיבלה פסיקה מהרב הראשי לישראל שהסטייק כשר, ופועלת לקבלת תעודת חלאל.
+  - ציטוט: „Aleph Farms has already obtained a ruling from the Chief Rabbi of Israel declaring its cultivated steak as kosher, and it is working to achieve Halal certification“
+  - [vegconomist](https://vegconomist.com/cultivated-cell-cultured-biotechnology/cultivated-meat/aleph-farms-worlds-first-approval-cultivated-beef-petit-steak-israeli-restaurants/) · שורה 14 · confirmed
+- **c48** ד"ר זיוה חממא, מנהלת המחלקה לניהול סיכונים במזון, אמרה שהאישור הופך את ישראל למדינה הראשונה בעולם שמאשרת תרבית תאי בקר כמזון ולמובילה עולמית בתחום.
+  - ציטוט: „אישור זה הופך את ישראל למדינה הראשונה בעולם שמאשרת תרבית תאי בקר כמזון ומובילה עולמית בתחום“
+  - [ישראל היום](https://www.israelhayom.co.il/food/food-news/article/15114694) · שורה 12 · confirmed
+- **c32** רונית אשל מרשות החדשנות אמרה שזהו יום היסטורי ושהרשות גאה להיות חלק מההצלחה.
+  - ציטוט: „This is a historic day and we are proud to be part of the success.“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 69 · confirmed
+- **c31** אלה וולדמן-רנצר מ-GFI ישראל אמרה שהאישור הוא נקודת מפנה למערכת המזון הישראלית והעולמית.
+  - ציטוט: „a turning point for the Israeli and global food system“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 67 · confirmed
+- **c63** ברוס פרידריך מ-Good Food Institute אמר שהוא נרגש שצרכנים בישראל יוכלו בקרוב לרכוש את המוצרים, כמו בארה"ב ובסינגפור.
+  - ציטוט: „We’re thrilled that consumers in Israel will soon be able, like those in the U.S. and Singapore, to purchase these delicious products.“
+  - [Food Safety News, ינואר 2024](https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/) · שורה 16 · confirmed
+- **c62** יפעת גבריאל, ראשת הרגולציה באלף פארמס, אמרה ש-2024 עשויה להיות שנת ציון דרך בהסדרה ובמסחור של בשר מתורבת.
+  - ציטוט: „Yifat Gavriel, chief of regulatory affairs, quality assurance, and product safety at Aleph Farms, said 2024 could be a landmark year in regulating and commercializing cultivated meat.“
+  - [Food Safety News, ינואר 2024](https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/) · שורה 11 · confirmed
+- **c80** טוביה כתב בלינקדאין שחלק מחברי הצוות ובני משפחותיהם מעורבים ישירות במלחמה, ולכן לא ראוי לחגוג.
+  - ציטוט: „Some people on our team and their family members are directly involved, including by risking their lives fighting for freedom and democracy.“
+  - [Jewish News (בריטניה), 2024](https://www.jewishnews.co.uk/israels-aleph-farms-makes-history-as-worlds-first-cultivated-beef-approved-for-sale/amp/) · שורה 9 · confirmed
+- **c24** לפי Globes (ינואר 2024), החברה הוקמה בחממת הפוד-טק The Kitchen וגייסה 140 מיליון דולר, בין היתר מ-Peregrine Ventures, שטראוס, מילניום פוד טק וקרן VisVires הסינגפורית.
+  - ציטוט: „The company was founded in The Kitchen food-tech incubator and has raised $140 millionm from Peregrine Ventures, Strauss, Millennium Food Tech (TASE: MIFT), Singapore's VisVires New Protein Fund“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 15 · confirmed
+- **c35** לפי Ynetnews, מאז הקמתה גייסה החברה כ-140 מיליון דולר, בין היתר מ-Cargill ומליאונרדו דיקפריו.
+  - ציטוט: „Since it was established, the company has raised about 140 million dollars, with the notary funders being international food giant Cargill and Leonardo DiCaprio“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 71 · confirmed
+- **c38** לפי GFI ישראל, ב-2022 הושקעו 454 מיליון דולר בחברות ישראליות בתחום, כ-15 אחוז מההשקעות העולמיות.
+  - ציטוט: „$454 million were invested in Israeli companies in the field which make up 15 percent of global investments in 2022“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 82 · confirmed
+- **c17** לפי Globes, בשלב הראשון תמכור החברה למספר קטן של מסעדות במחירים הדומים לסטייקים פרימיום, לדברי המנכ"ל טוביה.
+  - ציטוט: „In the first stage, the company will sell only to a small number of restaurants to prices similar to prime cut premium steaks says Aleph Farms CEO Didier Toubia.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 8 · confirmed
+- **c9** יואב רייזלר מאלף פארמס אמר כי בהשקה הראשונית Aleph Cuts יתומחר בדומה לבקר קונבנציונלי פרימיום.
+  - ציטוט: „At the time of our soft launch, Aleph Cuts will be priced similarly to premium conventional beef“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 22 · confirmed
+- **c22** טוביה אמר ל-Globes שהחברה עובדת לא מעט עם איחוד האמירויות ושהעבודה הזו לא נפגעה בגלל המלחמה.
+  - ציטוט: „We work quite a bit with the UAE, and this work has not been harmed as a result of the war.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 12 · confirmed
+- **c59** לפי TechCrunch, אלף פארמס הגישה בקשה לאישור בשוויץ ב-26 ביולי 2023.
+  - ציטוט: „This followed Aleph’s application submitted July 26 for regulatory approval in Switzerland.“
+  - [TechCrunch, 17.1.2024](https://techcrunch.com/2024/01/17/aleph-farms-cultivated-beef-process-regulatory-approval-israel) · שורה 7 · confirmed
+- **c74** טוביה אמר ל-Green Queen שקו הייצור בסינגפור אמור לפעול בחציון הראשון של 2027, עם השקה אצל מסעדות נבחרות.
+  - ציטוט: „We are targeting our Singapore production line to be operational in the first half of 2027, launching with select restaurant partners“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 8 · confirmed
+- **c36** לפי Ynetnews, יצרניות הבשר המתורבת ניצבות בפני שני אתגרים משמעותיים: היקף הייצור והתמחור.
+  - ציטוט: „the producers in the field face two significant challenges: the scale of production, which needs to be on a satisfactory scale to be a real alternative to animal-based meat“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 74 · confirmed
+- **c19** לפי Globes, עלויות הייצור גבוהות מאוד והחברה אינה צופה להיות רווחית בקרוב.
+  - ציטוט: „Even so, the production costs are very high, and the company does not expect to be profitable anytime soon.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 10 · confirmed
+- **c53** כלכליסט ציין ביולי 2023 כי לפי הערכה אחת בשר מתורבת עולה בערך 180 עד 900 דולר לקילוגרם לייצור.
+  - ציטוט: „לפי הערכה אחת, בשר מתורבת עולה בערך 180 עד 900 דולר לקילוגרם לייצור“
+  - [כלכליסט](https://www.calcalist.co.il/calcalistech/article/r1p4xbskh) · שורה 136 · confirmed
+- **c54** לפי כלכליסט, הבשר המתורבת במוצר הסופי לא מגיע לרוב למחצית כמות החומר.
+  - ציטוט: „הבשר המתורבת במוצר הסופי לא מגיע לרוב למחצית כמות החומר“
+  - [כלכליסט](https://www.calcalist.co.il/calcalistech/article/r1p4xbskh) · שורה 138 · confirmed
+- **c55** רונית אשל מרשות החדשנות אמרה לכלכליסט שבעשור הקרוב לפחות לא ניתן יהיה לצרוך נתח שהוא 100% בשר מתורבת.
+  - ציטוט: „בעשור הקרוב לפחות לא נוכל לצרוך נתח שהוא 100% בשר מתורבת“
+  - [כלכליסט](https://www.calcalist.co.il/calcalistech/article/r1p4xbskh) · שורה 148 · confirmed
+- **c8** לפי Times of Israel, החברה עדיין צריכה לעבור הליך בירוקרטי לפני שהמוצרים יהיו זמינים לרכישה.
+  - ציטוט: „The company still faces a bureaucratic process before the products are available for purchase.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 17 · confirmed
+- **c75** לפי AgFunderNews (2026), אלף פארמס מורשית למכור סטייקים בישראל מאז 2023 אך נותנת עדיפות לשווקים אחרים.
+  - ציטוט: „While Aleph Farms has been cleared to sell its steaks in Israel since 2023, it is prioritizing other markets first, said Toubia.“
+  - [AgFunderNews, 2026](https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators) · שורה 5 · confirmed
+- **c51** ישראל היום ציין שבעבר פרסם שאיטליה אסרה שימוש במזון מתורבת.
+  - ציטוט: „לא מכבר פרסמנו כאן ב"ישראל היום" כי איטליה אסרה שימוש במזון מתורבת“
+  - [ישראל היום](https://www.israelhayom.co.il/food/food-news/article/15114694) · שורה 16 · confirmed
+- **c73** לפי Green Queen, המעבר לאסטרטגיה קלת נכסים הוביל לכמה סבבי פיטורים.
+  - ציטוט: „The shift to an asset-light strategy has, however, led to multiple rounds of layoffs, including one earlier this year.“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 29 · confirmed
+- **c76** לפי AgFunderNews, אלף פארמס פיטרה לאחרונה חברי צוות בעקבות תוכנית להעביר ייצור בישראל ממתקן הפיילוט לצדדים שלישיים, כך אישר טוביה.
+  - ציטוט: „Aleph has recently laid off some team members following plans to shift production in Israel from its pilot facility to third parties, he confirmed.“
+  - [AgFunderNews, 2026](https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators) · שורה 9 · confirmed
+- **c72** לפי גבריאל, אלף פארמס עברה למודל ייצור במיקור חוץ, כך שדרישות ה-GMP יחולו על אתר השותף.
+  - ציטוט: „We have since moved to an outsourced manufacturing model, so the same GMP standards and regulatory expectations will apply to the partner site instead.“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 28 · confirmed
+- **c77** לפי טוביה, ניתוח טכנו-כלכלי עצמאי מצביע על שולי רווח גולמי של 47% בשוויון מחירים עם בקר רגיל ועל עלות ייצור של 6.45 דולר לפאונד.
+  - ציטוט: „This projects a 47% gross margin at price parity with conventional beef, a unit production cost of $6.45 per pound, and a payback period in 2.5 years.“
+  - [AgFunderNews, 2026](https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators) · שורה 17 · confirmed
+- **c13** לפי Times of Israel, הסטארט-אפ גייס עד אז כ-120 מיליון דולר ממשקיעים פרטיים וציבוריים, בהם השחקן ליאונרדו דיקפריו.
+  - ציטוט: „To date, the startup has raised a total of about $120 million from a number of private and public investors such as actor and environmental activist Leonardo DiCaprio.“
+  - [Times of Israel, ינואר 2024](https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/) · שורה 35 · confirmed
+- **c71** לפי Green Queen, החברה גייסה עד כה 147 מיליון דולר ומפעילה מפעל ברחובות בקיבולת ראשונית של 10 טון סטייק מתורבת בשנה.
+  - ציטוט: „The startup, which has raised $147M to date, operates a 65,000 sq ft plant in Rehovot, with a capacity to initially produce 10 tonnes of cultivated steak annually.“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 27 · confirmed
+- **c70** לפי Green Queen, אישור סינגפור בא אחרי האישור לבקר המתורבת במדינת הבית בדצמבר 2023.
+  - ציטוט: „It follows the December 2023 clearance for the cultivated beef in its home country“
+  - [Green Queen, 2026](https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/) · שורה 5 · confirmed
+- **c60** יפעת גבריאל מאלף פארמס אמרה שהאישור מותנה בהנחיות סימון ושיווק של משרד הבריאות ובהשלמת בדיקת GMP למתקן הייצור הפיילוט.
+  - ציטוט: „subject to specific directions for labeling and marketing provided by the Israeli Ministry of Health and the completion of a Good Manufacturing Practices (GMP) inspection for our pilot production facility“
+  - [Food Safety News, ינואר 2024](https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/) · שורה 12 · confirmed
+- **c16** לפי Globes, אלף פארמס עדיין נדרשת לאישור לקו הייצור שלה, וההליכים צפויים להסתיים בחודשים הקרובים כך שהמוצרים יהיו זמינים עד אמצע 2024.
+  - ציטוט: „Aleph Farms still has to receive approval for its production line with procedures expected to be completed in the coming few months so that the products will be available for sale by mid-2024.“
+  - [Globes, 17.1.2024](https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008) · שורה 8 · confirmed
+- **c37** לפי Ynetnews, בראיון מ-2022 העריך טוביה שמוצרי אלף פארמס יגיעו לחנויות ב-2025 או 2026.
+  - ציטוט: „In the same interview, Toubia estimated that Aleph Farms products will reach stores in 2025 or 2026.“
+  - [Ynetnews](https://www.ynetnews.com/health_science/article/hkuym4hkp) · שורה 75 · confirmed
+- **c44** לפי ynet, החברה הישראלית אלף פארמס הודיעה ביום רביעי שקיבלה ממשרד הבריאות אישור רגולטורי ראשון מסוגו.
+  - ציטוט: „חברת הפוד-טק הישראלית אלף פארמס (Aleph Farms) הודיעה אתמול (יום ד') כי קיבלה אישור רגולטורי ראשון מסוגו ממשרד הבריאות“
+  - [ynet יהדות](https://www.ynet.co.il/judaism/article/b1r8116uta) · שורה 109 · confirmed
+- **c-aud-20261128-1** לפי טוביה, ניתוח טכנו-כלכלי עצמאי צופה עלות ייצור של 6.45 דולר לפאונד ושולי רווח גולמי של 47%, במחיר זהה לבקר רגיל.
+  - ציטוט: „This projects a 47% gross margin at price parity with conventional beef, a unit production cost of $6.45 per pound“
+  - [AgFunderNews, 2026](https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators) · audit 2026-11-28 · confirmed
+
+## מקורות (14)
+
+- **src1** Ynetnews · press · https://www.ynetnews.com/health_science/article/hkuym4hkp
+- **src2** Jewish News (בריטניה), 2024 · press · https://www.jewishnews.co.uk/israels-aleph-farms-makes-history-as-worlds-first-cultivated-beef-approved-for-sale/amp/
+- **src3** Times of Israel, ינואר 2024 · press · https://www.timesofisrael.com/in-world-first-israel-approves-cultured-beef-for-sale-to-the-public/
+- **src4** Green Queen, 2026 · press · https://www.greenqueen.com.hk/aleph-farms-lab-grown-meat-cultivated-beef-singapore-approval-launch/
+- **src5** vegconomist · press · https://vegconomist.com/cultivated-cell-cultured-biotechnology/cultivated-meat/aleph-farms-worlds-first-approval-cultivated-beef-petit-steak-israeli-restaurants/
+- **src6** AgFunderNews, ינואר 2024 · press · https://agfundernews.com/breaking-aleph-farms-nabs-worlds-first-pre-market-approval-for-cultivated-beef
+- **src7** כלכליסט · press · https://www.calcalist.co.il/calcalistech/article/r1p4xbskh
+- **src8** Globes, 17.1.2024 · press · https://en.globes.co.il/en/article-israel-approves-marketing-of-aleph-farms-cultured-steak-1001468008
+- **src9** Food Safety News, ינואר 2024 · press · https://www.foodsafetynews.com/2024/01/israel-approves-sale-of-aleph-farms-cultivated-beef/
+- **src10** ynet יהדות · press · https://www.ynet.co.il/judaism/article/b1r8116uta
+- **src11** AgFunderNews, 2026 · press · https://agfundernews.com/aleph-farms-plans-2027-cultivated-beef-launch-in-singapore-after-securing-green-light-from-regulators
+- **src12** משרד הבריאות, שירות המזון הארצי, הנחיה מ-19.1.2025 · official · https://www.gov.il/BlobFolder/policy/fcs-666314624/he/files_regulation_fcs_fcs-666314624.pdf
+- **src13** ישראל היום · press · https://www.israelhayom.co.il/food/food-news/article/15114694
+- **src14** TechCrunch, 17.1.2024 · press · https://techcrunch.com/2024/01/17/aleph-farms-cultivated-beef-process-regulatory-approval-israel
+
+## תמונות (1)
+
+- **m1** הלוגו הרשמי של חברת אלף פארמס: שם החברה באותיות כהות-ירוקות וסמל עגול בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Aleph_Farms.logo.png · Wikimedia Commons · קרדיט: Aleph Farms · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m2** דיווח של WION על כך שאלף פארמס קיבלה אישור רגולטורי בישראל למכור סטייק שגדל מתאי פרה. · https://www.youtube.com/watch?v=m-mElbALGoc · WION
+- **m3** תיעוד מלשכת ראש הממשלה: בנימין נתניהו מבקר במפעל של אלף פארמס וטועם בשר מתורבת. · https://www.youtube.com/watch?v=7wGhh0VL_GE · IsraeliPM
+- **m4** ראיון עם דידייה טוביה, מייסד-שותף ומנכ"ל אלף פארמס, בפרק בסדרה Future of Foods Interviews. · https://www.youtube.com/watch?v=QJsRh5wz3UY · Future of Foods Interviews
+- **m5** סרט של הארגון על עצמו: אלף פארמס מציגה את עצמה כמי שקובעת רף חדש בבשר שגדל מתאים. · https://www.youtube.com/watch?v=txFN1qr1dWU · Aleph Farms
+- **m6** סרט של הטכניון בבריטניה על פרופ' שולמית לבנברג, מייסדת-שותפה של אלף פארמס. · https://www.youtube.com/watch?v=uoIdDSU68eE · Technion UK
+
+## מחלוקות (3)
+
+- כמה כסף גייסה אלף פארמס?
+  - Times of Israel (ינואר 2024): כ-120 מיליון דולר ‹c13›
+  - Globes (ינואר 2024): 140 מיליון דולר ‹c24›
+  - Ynetnews: כ-140 מיליון דולר מאז ההקמה ‹c35›
+  - Green Queen (2026): 147 מיליון דולר עד כה ‹c71›
+- מתי ניתן האישור בישראל, והאם מתקן הפיילוט עבר בדיקת GMP?
+  - משרד הבריאות: ועדת מזון חדש המליצה לאשר ב-6.12.2023 ‹c2›
+  - החברה: מכתב "ללא שאלות" ניתן בדצמבר ‹c7›
+  - Green Queen: האישור בישראל ניתן בדצמבר 2023 ‹c70›
+  - יפעת גבריאל מהחברה: האישור מותנה בהשלמת בדיקת GMP למתקן הפיילוט ‹c60›
+- מתי המוצר יגיע לצרכנים?
+  - Globes (ינואר 2024): עד אמצע 2024 ‹c16›
+  - טוביה בראיון מ-2022, לפי Ynetnews: לחנויות ב-2025 או 2026 ‹c37›
+  - טוביה ל-Green Queen: בסינגפור, במסעדות נבחרות, בחציון הראשון של 2027 ‹c74›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://agriexchange.apeda.gov.in/MarketReport/Reports/Israeli%20Government%20Finds%20Cult
+- מחלוקת שנרשמה במחקר: תאריך האישור: מכתב 'No Questions' הונפק בדצמבר 2023 והוכרז בינואר 2024, וחלק מהדיווחים כותבים 2023.
+- מחלוקת שנרשמה במחקר: האם מדובר באישור שיווק מלא או באישור טרום-שיווק: כלכליסט כותב שנדרש עוד רישוי לקו הייצור, וחלק מהעיתונות כותבת שהאישור סלל את הדרך לשיווק.
+- מחלוקת שנרשמה במחקר: 'הראשון בעולם' נכון לבקר מתורבת בלבד. סינגפור וארה"ב אישרו קודם עוף מתורבת.
+- מחלוקת שנרשמה במחקר: המוצר הוא היברידי (תאי בקר עם מטריצה צמחית מסויה וחיטה), ולא בשר מתורבת טהור.
+- מחלוקת שנרשמה במחקר: כשרות: הרב לאו פסק שהבשר פרווה, ונייר עמדה של צוהר קבע שאינו בשרי.
+- מחלוקת שנרשמה במחקר: המוצר טרם שווק בפועל. סינגפור מתכננת השקה במסעדות ב-2027.

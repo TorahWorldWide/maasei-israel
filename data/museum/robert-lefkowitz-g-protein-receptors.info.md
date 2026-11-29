@@ -1,0 +1,338 @@
+# דף מידע: רוברט לפקוביץ חשף את הקולטנים שדרכם פועלות תרופות רבות, וזכה בנובל לכימיה
+
+`robert-lefkowitz-g-protein-receptors` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (81)
+
+- **c11** לפקוביץ הוא אזרח ארה"ב, יליד 1943 בניו יורק, שקיבל תואר דוקטור לרפואה מאוניברסיטת קולומביה ב-1966.
+  - ציטוט: „Robert J. Lefkowitz, U.S. citizen. Born 1943 in New York, NY, USA. M.D. 1966 from Columbia University“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 16 · confirmed
+- **c30** לפקוביץ כתב שהוא ואלווין רוט יהודים ושניהם למדו בבתי ספר תיכוניים ציבוריים בעיר ניו יורק.
+  - ציטוט: „We are Jewish and we were educated in New York City public high schools.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 1 · confirmed
+- **c2** במשך זמן רב נותר בגדר תעלומה כיצד תאים מסוגלים לחוש את סביבתם.
+  - ציטוט: „For a long time, it remained a mystery how cells could sense their environment.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 9 · confirmed
+- **c4** לפקוביץ החל להשתמש ברדיואקטיביות ב-1968 כדי לאתר קולטנים של תאים.
+  - ציטוט: „Lefkowitz started to use radioactivity in 1968 in order to trace cells’ receptors.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 10 · confirmed
+- **c18** בשנות ה-80 החליט לפקוביץ שקבוצתו תנסה למצוא את הגן המקודד לקולטן הבטא.
+  - ציטוט: „In the 1980s, Lefkowitz decides that his research group should try to find the gene that codes for the beta receptor.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 25 · confirmed
+- **c19** באותה תקופה לפקוביץ גייס את הרופא הצעיר בריאן קובילקה.
+  - ציטוט: „At about the same time, Lefkowitz hires a young doctor, Brian Kobilka.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 26 · confirmed
+- **c7** החוקרים הבינו שקיימת משפחה שלמה של קולטנים הדומים במבנה ופועלים באותו אופן.
+  - ציטוט: „They realized that there is a whole family of receptors that look alike and function in the same manner.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 11 · confirmed
+- **c8** לפי האקדמיה, כמחצית מכל התרופות פועלות באמצעות קולטנים מצומדי חלבון G.
+  - ציטוט: „About half of all medications achieve their effect through G-protein–coupled receptors.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 12 · confirmed
+- **c41** בקיץ 1972 גויס לפקוביץ על ידי המרכז הרפואי של דיוק לפתח תוכנית ב"קרדיולוגיה מולקולרית".
+  - ציטוט: „In the summer of 1972, I was recruited by Duke University Medical Center to join their faculty to develop a program in“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 30 · confirmed
+- **c48** לפקוביץ הדריך יותר מ-200 מתמחים.
+  - ציטוט: „One has been the trainees whom I have mentored, more than 200 at this point.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 35 · confirmed
+- **c3** ממה מורכבים הקולטנים ואיך הם פועלים נותר סמוי ברוב המאה ה-20.
+  - ציטוט: „But what these receptors actually consisted of and how they worked remained obscured for most of the 20th Century.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 9 · confirmed
+- **c12** בשנות ה-40 בחן המדען האמריקאי ריימונד אהלקוויסט כיצד איברים שונים מגיבים לחומרים דמויי אדרנלין.
+  - ציטוט: „In the 1940s, the American scientist Raymond Ahlquist examined how different organs react to various adrenalin-like substances.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 14 · confirmed
+- **c14** מדענים שחשדו שאדרנלין פועל דרך עצבים שיתקו את מערכת העצבים של חיות מעבדה, אך השפעת האדרנלין נשארה.
+  - ציטוט: „Because they suspected that adrenalin worked via nerves in the body, they paralyzed the nervous system of laboratory animals.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 12 · confirmed
+- **c13** הקולטנים היו קשים לאיתור כי הם מעטים יחסית ובעיקר שקועים בדופן התא.
+  - ציטוט: „they are relatively few in number and they also are mostly encapsulated within the wall of the cell“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 15 · confirmed
+- **c55** לפי דיוק, מדענים בכירים באותה תקופה פקפקו בעצם קיומם של קולטנים על פני התא.
+  - ציטוט: „Many senior scientists at that time doubted whether cell surface receptors for chemical signals even existed.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 24 · confirmed
+- **c32** לפקוביץ נולד ב-1943 וגדל בברונקס, במתחם דירות בשם פארקצ'סטר.
+  - ציטוט: „I was born in 1943 and raised in the Bronx, in a high rise apartment complex known as Parkchester“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 3 · confirmed
+- **c33** עוד בכיתה ג' או ד' החליט שרופא המשפחה שלו הוא מודל לחיקוי מקצועי.
+  - ציטוט: „By the third or fourth grade of elementary school I had decided that he was my occupational role model.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 5 · confirmed
+- **c34** לפקוביץ סיפר שהוא הזוכה השמיני בפרס נובל בוגר תיכון ברונקס למדעים.
+  - ציטוט: „I am the 8th Nobel Laureate to have graduated from this school“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 9 · confirmed
+- **c35** הוא סיים את לימודיו בקולומביה ב-1962 בגיל 19 ועבר לבית הספר לרפואה של האוניברסיטה.
+  - ציטוט: „graduating in 1962 at the age of 19, and moving uptown to the Columbia University College of Physicians and Surgeons.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 12 · confirmed
+- **c15** לפקוביץ סיים את לימודיו בשיא מלחמת וייטנאם ושירת בשירות הבריאות הציבורי של ארה"ב במכוני הבריאות הלאומיים.
+  - ציטוט: „he does his military service in the US Public Health Service at a federal research institution, the National Institutes of Health“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 18 · confirmed
+- **c36** הוא הצטרף לשירות הבריאות הציבורי כדי להימנע משירות בווייטנאם, והוצב לשנתיים במכוני הבריאות הלאומיים.
+  - ציטוט: „join the commissioned corps of officers in the United States Public Health Service and to be assigned for two years to clinical and laboratory duties at the National Institutes of Health“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 17 · confirmed
+- **c5** הוא חיבר איזוטופ של יוד להורמונים שונים ובזכות הקרינה חשף כמה קולטנים.
+  - ציטוט: „He attached an iodine isotope to various hormones, and thanks to the radiation, he managed to unveil several receptors“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 10 · confirmed
+- **c37** לפקוביץ סיפר שבשנתו הראשונה במעבדה נכשל כמעט בכל מה שניסה.
+  - ציטוט: „Lacking any prior meaningful laboratory experience, I spent my first year failing at virtually everything I tried and not handling this very well.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 19 · confirmed
+- **c16** שנה חלפה ללא התקדמות, ולפקוביץ, שלא ממש רצה לעסוק במחקר, החל להתייאש.
+  - ציטוט: „A year passes, yet he makes no progress, and Lefkowitz, who really was not that keen on doing research in the first place, begins to despair.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 20 · confirmed
+- **c38** לפקוביץ סיפר שמותו של אביו וכשלונותיו במעבדה הפכו את 1968–69 לאחת השנים הקשות בחייו.
+  - ציטוט: „His death, combined with my repeated failures in the laboratory during 1968–69, made this one of the most difficult years of my life.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 20 · confirmed
+- **c39** בקיץ 1969 הניסויים שלו החלו להניב פרי.
+  - ציטוט: „Then, during the summer of 1969, my experiments began to bear some fruit.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 21 · confirmed
+- **c17** ב-1970 פרסם לפקוביץ מאמרים בשני כתבי עת מובילים, PNAS ו-Science.
+  - ציטוט: „In 1970, he publishes articles in two prestigious journals, Proceedings of the National Academy of Sciences (PNAS) and Science“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 21 · confirmed
+- **c40** בתחילת 1971 החל לפקוביץ במאמץ להוכיח את קיומם של קולטנים בטא-אדרנרגיים.
+  - ציטוט: „in the early months of 1971 I began the quest to prove the existence of β-adrenergic receptors“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 27 · confirmed
+- **c74** לפי בריטניקה, ב-1972 פרסם לפקוביץ דוח על טיהור חלבון הקולטן הבטא-אדרנרגי מלב כלבים.
+  - ציטוט: „he published a report detailing his purification of beta-adrenergic receptor protein from heart muscle cells (cardiomyocytes) in dogs.“
+  - [Encyclopaedia Britannica, ערך על רוברט לפקוביץ](https://www.britannica.com/biography/Robert-Lefkowitz) · שורה 45 · confirmed
+- **c42** באביב 1974, יחד עם מארק קארון, פיתח לפקוביץ בדיקת קשירה רדיואקטיבית לקולטן הבטא-אדרנרגי.
+  - ציטוט: „in work with postdoc Marc Caron in the spring of 1974, we succeeded in developing [3H]dihydroalprenolol.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 31 · confirmed
+- **c43** לדבריו, הפיתוח פתח לראשונה את הדלת למחקר ישיר של הקולטנים.
+  - ציטוט: „This was a watershed event because it finally opened the door to direct study of the receptors.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 31 · confirmed
+- **c56** לפי דיוק, בראשית שנות ה-80 הכניסה המעבדה חלבון קולטן לתאים שלא הגיבו לאדרנלין, והם החלו להגיב.
+  - ציטוט: „In the early 1980s, Lefkowitz’s lab incorporated a cell surface protein that attached to adrenaline into cells that wouldn't normally have responded to adrenaline.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 25 · confirmed
+- **c20** בשנות ה-80 איתור גן מסוים בגנום העצום היה קשה ואיטי.
+  - ציטוט: „trying to find a particular gene in the body’s enormous genome is a bit like trying to find a needle in a haystack“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 28 · confirmed
+- **c47** לפי לפקוביץ, קובילקה הצטרף למעבדתו כעמית בקרדיולוגיה ב-1984 ועזב לסטנפורד ב-1989.
+  - ציטוט: „Brian Kobilka, joined my lab as a cardiology fellow in 1984 and left for Stanford in 1989.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 35 · confirmed
+- **c6** קובילקה, שהצטרף זה מכבר, קיבל על עצמו את האתגר לבודד את הגן של הקולטן הבטא-אדרנרגי מתוך הגנום האנושי העצום.
+  - ציטוט: „The newly recruited Kobilka accepted the challenge to isolate the gene that codes for the β-adrenergic receptor from the gigantic human genome.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 11 · confirmed
+- **c64** לפי סניידרמן, קובילקה קיבל החלטה נועזת, ואחדים חשבו שהיא מטורפת, לשכפל את הקולטן בגישה גנומית.
+  - ציטוט: „Brian made the bold, and some thought harebrained, decision to clone the β-receptor through a genomic approach.“
+  - [Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012](https://www.jci.org/articles/view/60816) · שורה 86 · confirmed
+- **c57** לפי דיוק, באמצע שנות ה-80 שכפלה המעבדה את הגן של קולטן האדרנלין, מה שפתח תחום חדש במחקר תרופות.
+  - ציטוט: „In the mid-1980s, the lab was able to clone the gene for the adrenaline receptor“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 26 · confirmed
+- **c21** ניתוח הגן הראה שהקולטן מורכב משבע סליליות, כלומר הוא כנראה חוצה את דופן התא שבע פעמים.
+  - ציטוט: „it reveals that the receptor consists of seven long and fatty (hydrophobic) spiral strings“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 28 · confirmed
+- **c22** לפקוביץ תיאר מאוחר יותר את הגילוי כ"רגע אאוריקה אמיתי".
+  - ציטוט: „Robert Lefkowitz later described this as a “real eureka moment”.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 30 · confirmed
+- **c44** בקבוצתו בודדו כל ארבעת תת-הסוגים הידועים של הקולטנים האדרנרגיים ושוכפלו הגנים שלהם, מה שחשף דמיון לרודופסין.
+  - ציטוט: „the isolation of all four of the then known adrenergic receptor subtypes; cloning of their cDNAs revealing the homology with rhodopsin“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 33 · confirmed
+- **c26** מיפוי הגנום האנושי חשף קרוב לאלף גנים המקודדים לקולטנים מצומדי חלבון G.
+  - ציטוט: „The mapping of the human genome has revealed close to a thousand genes that code for GPCRs.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 41 · confirmed
+- **c28** קולטן בודד יכול לזהות כמה הורמונים שונים מחוץ לתא.
+  - ציטוט: „a single receptor can recognize several different hormones on the outside of the cell.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 42 · confirmed
+- **c23** לאחר בידוד הגן עבר קובילקה לסטנפורד ושם ניסה לצלם את הקולטן, מטרה שרוב הקהילה המדעית ראתה כבלתי ניתנת להשגה.
+  - ציטוט: „There he set out to create an image of the receptor – an unattainable goal in the opinion of most of the scientific community“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 33 · confirmed
+- **c24** קולטנים מצומדי חלבון G הם מטבעם ניידים מאוד, אך בתוך גביש הם צריכים להישאר כמעט בלי תנועה, ולכן גיבושם הוא אתגר.
+  - ציטוט: „GPCRs are by nature very mobile (they transmit signals by moving), but inside a crystal they have to remain almost completely still.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 35 · confirmed
+- **c25** לקובילקה נדרשו יותר משני עשורים למצוא פתרון לבעיות הצילום.
+  - ציטוט: „It took Kobilka over two decades to find a solution to all these problems.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 36 · confirmed
+- **c9** ב-2011 קובילקה וצוותו צילמו את הקולטן הבטא-אדרנרגי ברגע שבו הורמון מפעיל אותו.
+  - ציטוט: „in 2011, Kobilka achieved another break-through; he and his research team captured an image of the β-adrenergic receptor“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 13 · confirmed
+- **c66** לפי סניידרמן, קולטנים מצומדי חלבון G מאותתים בשני מסלולים: דרך חלבוני G ודרך בטא-ארסטין.
+  - ציטוט: „This led to the understanding that GPCRs utilize two major signaling mechanisms“
+  - [Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012](https://www.jci.org/articles/view/60816) · שורה 92 · confirmed
+- **c58** לפי דיוק, בטא-ארסטין נקשר לקולטן ומעמעם את רגישותו או מכבה אותו זמנית.
+  - ציטוט: „A molecule called beta arrestin binds to the G-coupled receptor and dampens its sensitivity or even turns it off temporarily.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 27 · confirmed
+- **c65** לפי סניידרמן, ב-2004 הגה לפקוביץ את רעיון הליגנד "מוטה" וביום שלמחרת השיג 12 ליגנדים לקולטן אנגיוטנסין.
+  - ציטוט: „By the next day, he had already called the investigators and secured all 12 of their ligands to the angiotensin receptor“
+  - [Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012](https://www.jci.org/articles/view/60816) · שורה 93 · confirmed
+- **c45** לפקוביץ ועמיתיו מצאו ליגנדים שמעוררים איתות דרך בטא-ארסטין ובו בזמן חוסמים תגובות של חלבון G.
+  - ציטוט: „Working initially with the angiotensin AngII1A receptor we found peptide ligands that could stimulate β-arrestin mediated signaling while serving as antagonists for G protein mediated responses“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 34 · confirmed
+- **c46** לפקוביץ הקים יחד עם הווארד רוקמן מדיוק את חברת טרבנה.
+  - ציטוט: „I co-founded a company called Trevena with my Duke colleague Howard Rockman.“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 34 · confirmed
+- **c27** לפי האקדמיה, כמחצית מהתרופות, ובהן חוסמי בטא ותרופות אנטי-היסטמיניות ופסיכיאטריות, פועלות דרך הקולטנים האלה.
+  - ציטוט: „Around half of all medications act through these receptors, among them beta blockers, antihistamines and various kinds of psychiatric medications.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 9 · confirmed
+- **c54** לפי דיוק, הקולטנים שבהם עסקו הם יעד של תרופות מרשם כמו אנטי-היסטמינים, תרופות לכיב וחוסמי בטא.
+  - ציטוט: „They are being recognized for their work on a class of cell surface receptors that have become the target of prescription drugs“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 13 · confirmed
+- **c29** הידע על מבנה הקולטן המופעל צפוי להועיל בעתיד לפיתוח תרופות חדשות.
+  - ציטוט: „Such knowledge will be very useful in the future for the development of new pharmaceutical drugs.“
+  - [NobelPrize.org, מידע פופולרי על פרס הכימיה 2012](https://www.nobelprize.org/prizes/chemistry/2012/popular-information/) · שורה 38 · confirmed
+- **c1** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס נובל בכימיה לשנת 2012.
+  - ציטוט: „The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Chemistry for 2012 to“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 2 · confirmed
+- **c10** סכום הפרס הוא 8 מיליון כתר שוודי, שיחולק שווה בשווה בין שני הזוכים.
+  - ציטוט: „The Prize amount: SEK 8 million, to be shared equally between the Laureates.“
+  - [NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012](https://www.nobelprize.org/prizes/chemistry/2012/press-release/) · שורה 18 · confirmed
+- **c60** הזוכים יקבלו את הפרס בטקס בסטוקהולם ב-10 בדצמבר.
+  - ציטוט: „They will receive the Nobel Prize in Stockholm at a Dec. 10 ceremony.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 20 · confirmed
+- **c50** לפקוביץ מנה בין פרסיו את מדליית המדע הלאומית ופרס שו, שניהם ב-2007.
+  - ציטוט: „The National Medal of Science (2007); The Shaw Prize in Life Science and Medicine (2007)“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 38 · confirmed
+- **c51** לפקוביץ מנה את פרס ההישג המחקרי של איגוד הלב האמריקאי (2009) ופרס BBVA (2010).
+  - ציטוט: „Research Achievement Award, American Heart Association (2009); BBVA Foundation Frontiers of Knowledge Award (2010)“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 38 · confirmed
+- **c62** לפי סניידרמן, לפקוביץ זכה ביותר מ-60 פרסים חשובים.
+  - ציטוט: „Bob has been widely recognized with more than 60 important awards, of which 10 are represented here“
+  - [Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012](https://www.jci.org/articles/view/60816) · שורה 56 · confirmed
+- **c49** לפי לפקוביץ, הוא הפך לחוקר של מכון הווארד יוז ב-1976.
+  - ציטוט: „I became an HHMI Investigator 37 years ago in 1976“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · שורה 37 · confirmed
+- **c53** לפי דיוק, הוא אחד החוקרים הוותיקים בהיסטוריה של מכון הווארד יוז (36 שנים).
+  - ציטוט: „one of the longest-serving Howard Hughes Medical Institute Investigators in history (36 years)“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 18 · confirmed
+- **c52** לפי דיוק, לפקוביץ העביר את כל 39 שנות הקריירה המחקרית שלו במרכז הרפואי של דיוק.
+  - ציטוט: „has spent his entire 39-year research career at the Duke University Medical Center“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 12 · confirmed
+- **c61** דיקן בית הספר לרפואה של דיוק אמרה שלפקוביץ השפיע השפעה עמוקה על הקריירות של יותר מ-200 סטודנטים ועמיתי פוסט-דוקטורט.
+  - ציטוט: „he has had a profound influence on the careers of more than 200 students and postdoctoral fellows.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 17 · confirmed
+- **c73** הבלוגר טען שקשירת מולקולה קטנה לקולטן היא אינטראקציה מולקולרית כמו כל דבר בכימיה, בתגובה לעוררין על כך שהפרס שייך לכימיה.
+  - ציטוט: „Binding of a small molecule to a GPCR is as much of a molecular interaction as anything in chemistry.“
+  - [Scientific American, The Curious Wavefunction, 10.10.2012](https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/) · שורה 17 · confirmed
+- **c59** לפי דיוק, קובילקה היה עמית פוסט-דוקטורט בקרדיולוגיה בדיוק בין 1984 ל-1989.
+  - ציטוט: „Kobilka was a post-doctoral fellow in cardiology at Duke from 1984 to 1989 and part of Lefkowitz's lab.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 19 · confirmed
+- **c82** לפי דיוק, קובילקה הצטרף לסגל סטנפורד ב-1990.
+  - ציטוט: „He joined the faculty of medicine and molecular and cellular physiology at Stanford in 1990.“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · שורה 19 · confirmed
+- **c69** לפי בלוג של סיינטיפיק אמריקן, כ-30% מכלל התרופות מכוונות לקולטנים מצומדי חלבון G.
+  - ציטוט: „GPCRs are also immensely important in medicine and are the target of about 30% of all drugs.“
+  - [Scientific American, The Curious Wavefunction, 10.10.2012](https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/) · שורה 7 · confirmed
+- **c72** לפי הבלוגר, ב-12 השנים האחרונות פוענחו יותר מttuzin מבנים גבישיים של קולטנים מצומדי חלבון G.
+  - ציטוט: „In the last 12 years more than a dozen GPCR crystal structures have been resolved.“
+  - [Scientific American, The Curious Wavefunction, 10.10.2012](https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/) · שורה 15 · confirmed
+- **c84** לפי הקרן הלאומית למדע (NSF), מדליית המדע הלאומית הוענקה ללפקוביץ מידי הנשיא ג'ורג' בוש באולם המזרחי של הבית הלבן ב-29 בספטמבר 2008.
+  - ציטוט: „Presented by President George W. Bush in the East Room of the White House on September 29, 2008.“
+  - [National Science Foundation, National Medal of Science – Robert J. Lefkowitz](https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-j-lefkowitz) · שורה 8 · confirmed
+- **c85** רוברט לפקוביץ, יליד ניו יורק ב-1943 ובעל תואר דוקטור לרפואה מאוניברסיטת קולומביה, זכה ב-2012 בפרס נובל בכימיה יחד עם בריאן קובילקה.
+  - ציטוט: „Robert Joseph Lefkowitz, 1943–, American physician, b. New York, N.Y., M.D. Columbia, 1966.“
+  - [Encyclopedia.com: Lefkowitz, Robert Joseph](https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/lefkowitz-robert-joseph) · שורה 5 · confirmed
+- **c86** רוברט לפקוביץ, יליד ניו יורק ב-1943 ובעל תואר דוקטור לרפואה מאוניברסיטת קולומביה, זכה ב-2012 בפרס נובל בכימיה יחד עם בריאן קובילקה.
+  - ציטוט: „Lefkowitz shared the 2012 Nobel Prize for Chemistry with Brian Kobilka for their studies of G-protein-coupled receptors.“
+  - [Encyclopedia.com: Lefkowitz, Robert Joseph](https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/lefkowitz-robert-joseph) · שורה 5 · confirmed
+- **c87** הכרה: פרס נובל בכימיה 2012, עם קובילקה
+  - ציטוט: „Lefkowitz shared the 2012 Nobel Prize for Chemistry with Brian Kobilka for their studies of G-protein-coupled receptors.“
+  - [Encyclopedia.com: Lefkowitz, Robert Joseph](https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/lefkowitz-robert-joseph) · שורה 5 · confirmed
+- **c88** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס נובל בכימיה לשנת 2012, ולפקוביץ זכה בו יחד עם קובילקה.
+  - ציטוט: „The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Chemistry for 2012 to Robert J. Lefkowitz,“
+  - [Royal Swedish Academy of Sciences: Nobelpriset i kemi 2012](https://kva.se/en/news/nobelpriset-i-kemi-2012-2) · שורה 1 · confirmed
+- **c89** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס נובל בכימיה לשנת 2012, ולפקוביץ זכה בו יחד עם קובילקה.
+  - ציטוט: „Stanford University School of Medicine, Stanford, CA, USA“
+  - [Royal Swedish Academy of Sciences: Nobelpriset i kemi 2012](https://kva.se/en/news/nobelpriset-i-kemi-2012-2) · שורה 1 · confirmed
+- **c90** ב-2021 פרסם לפקוביץ ספר זכרונות.
+  - ציטוט: „The memoir will be available from Pegasus Books on February 2, 2021“
+  - [Duke University School of Medicine: Everything Reminds Me of a Story: Nobel Laureate Bob Lefkowitz, MD, publishes memoir](https://medschool.duke.edu/about-us/news-and-communications/med-school-blog/%E2%80%9Ceverything-reminds-me-story%E2%80%9D-nobel-laureate-bob-lefkowitz-md-publishes-memoir) · שורה 16 · confirmed
+- **c91** יש לו חמישה ילדים.
+  - ציטוט: „Even more importantly for Bob is his dear family — 5 children, 4 grandchildren, and his wife Lynn (Figure 13).“
+  - [Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012](https://www.jci.org/articles/view/60816) · שורה 97 · confirmed
+- **c92** ב-2021 פרסם לפקוביץ ספר זכרונות בשם A Funny Thing Happened on the Way to Stockholm: The Adrenaline-Fueled Adventures of an Accidental Scientist..
+  - ציטוט: „A Funny Thing Happened on the Way to Stockholm: The Adrenaline-Fueled Adventures of an Accidental Scientist“
+  - [Duke Trinity College of Arts & Sciences: A Funny Thing Happened on the Way to Stockholm (listed under 2021, Pegasus Books)](https://trinity.duke.edu/books/funny-thing-happened-way-stockholm-adrenaline-fueled-adventures-accidental-scientist) · שורה 1 · confirmed
+- **c-aud-20261127-1** לפי סניידרמן, לפקוביץ הגה את רעיון הליגנד ה"מוטה" כשקרא על ליגנד לקולטן אנגיוטנסין, וביום שלמחרת השיג 12 ליגנדים לקולטן; הממצאים הראשונים פורסמו ב-2003.
+  - ציטוט: „Contributed by Robert J. Lefkowitz, July 18, 2003“
+  - [Wei H. et al., PNAS 100(19):10782–10787, 2003 (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC196880/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי בריטניקה, ב-1972, כשעבד בבוסטון במעבדתו של אדגר הבר, פרסם לפקוביץ דוח על טיהור חלבון הקולטן הבטא-אדרנרגי מתאי שריר הלב של כלבים, אך לדבריו התברר בשנים שלאחר מכן שהאתרים שסימן אז לא היו קולטנים אמיתיים.
+  - ציטוט: „the sites being labeled lacked many of the properties that would be expected for true physiological receptor binding sites“
+  - [NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ](https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי דיוק, נכון לאוקטובר 2012 העביר לפקוביץ את כל 39 שנות הקריירה המחקרית שלו במרכז הרפואי של דיוק.
+  - ציטוט: „has spent his entire 39-year research career at the Duke University Medical Center“
+  - [Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012](https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** NobelPrize.org, הודעה לעיתונות של האקדמיה המלכותית השוודית למדעים, 10.10.2012 · official · https://www.nobelprize.org/prizes/chemistry/2012/press-release/
+- **src3** NobelPrize.org, האוטוביוגרפיה של רוברט לפקוביץ · official · https://www.nobelprize.org/prizes/chemistry/2012/lefkowitz/auto-biography/
+- **src4** NobelPrize.org, מידע פופולרי על פרס הכימיה 2012 · official · https://www.nobelprize.org/prizes/chemistry/2012/popular-information/
+- **src5** Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012 · organisation · https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize
+- **src6** Encyclopaedia Britannica, ערך על רוברט לפקוביץ · reference · https://www.britannica.com/biography/Robert-Lefkowitz · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src7** Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012 · press · https://www.jci.org/articles/view/60816
+- **src8** Scientific American, The Curious Wavefunction, 10.10.2012 · press · https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/
+- **src9** National Science Foundation, National Medal of Science – Robert J. Lefkowitz · official · https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-j-lefkowitz
+- **src10** Encyclopedia.com: Lefkowitz, Robert Joseph · reference · https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/lefkowitz-robert-joseph
+- **src11** Royal Swedish Academy of Sciences: Nobelpriset i kemi 2012 · official · https://kva.se/en/news/nobelpriset-i-kemi-2012-2
+- **src12** Duke University School of Medicine: Everything Reminds Me of a Story: Nobel Laureate Bob Lefkowitz, MD, publishes memoir · official · https://medschool.duke.edu/about-us/news-and-communications/med-school-blog/%E2%80%9Ceverything-reminds-me-story%E2%80%9D-nobel-laureate-bob-lefkowitz-md-publishes-memoir
+- **src13** Duke Trinity College of Arts & Sciences: A Funny Thing Happened on the Way to Stockholm (listed under 2021, Pegasus Books) · official · https://trinity.duke.edu/books/funny-thing-happened-way-stockholm-adrenaline-fueled-adventures-accidental-scientist
+- **src9001** Wei H. et al., PNAS 100(19):10782–10787, 2003 (PMC) · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC196880/
+
+## תמונות (17)
+
+- **m2** רוברט לפקוביץ מדבר מול מיקרופון, בחליפה אפורה ובעניבה כחולה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_J._Lefkowitz_%2850367963397%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m3** לפקוביץ, זוכה פרס נובל בכימיה 2012, מדבר ומניע את ידיו; לפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Lefkowitz_1_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m4** לפקוביץ, זוכה פרס נובל בכימיה 2012, מדבר מול מיקרופון כשידיו פרושות; לפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Lefkowitz_2_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m5** בריאן קובילקה ורוברט לפקוביץ, זוכי פרס נובל בכימיה 2012, זה לצד זה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brian_Kobilka_and_Robert_Lefkowitz_1_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m6** עמוד זיכרון עם לוחית לכבוד לפקוביץ, זוכה פרס נובל בכימיה 2012, בשדרת זוכי פרס נובל; הכיתוב מזכיר את עבודתו על קולטנים מצומדי חלבון G.
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_77544_a_column_in_honor_of_the_nobel_laureate.jpg · Wikimedia Commons · קרדיט: ישראל פרקר Israel Preker · רישיון: CC BY 2.5
+- **m7** זוכי פרס נובל 2012, ובהם לפקוביץ וקובילקה, יושבים מאחורי שולחן עם שלטי שמות בטקס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_winners_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m8** זוכי פרס נובל 2012 בכלכלה, בכימיה ובפיזיקה, ובהם לפקוביץ, עומדים ליד השולחן ומתכוננים לשבת.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_4628_%288252485517%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m9** זוכי פרס נובל 2012, ובהם לפקוביץ, צועדים על במה ליד שולחן עם פרחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_4623_%288253557200%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m10** הדמיה תלת-ממדית של קולטן מוסקריני M2 אנושי בדופן התא, מצומד לחלבון G.
+  - מקור: https://commons.wikimedia.org/wiki/File:Muscarinic_receptor_M2_coupled_to_protein_G_-_6OIK.png · Wikimedia Commons · קרדיט: Vcilleros · רישיון: CC BY-SA 4.0
+- **m11** תרשים של קולטן מצומד חלבון G בדופן התא, עם הורמון, תת-יחידות של חלבון G ואדנילט ציקלאז.
+  - מקור: https://commons.wikimedia.org/wiki/File:G-protein-coupled_receptor.png · Wikimedia Commons · קרדיט: Bensaccount at English Wikipedia · רישיון: Public domain
+- **m12** איור של קולטנים מצומדי חלבון G החוצים את דופן התא שבע פעמים, ובהם הקולטן הבטא-אדרנרגי.
+  - מקור: https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_G_Protein_Coupled_Receptor_%28GPCR%29.png · Wikimedia Commons · קרדיט: explorebiology · רישיון: CC BY 4.0
+- **m18** דיוקן קרוב של בריאן קובילקה בסוודר כחול, בחוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brian_Kobilka_%28649437151%29.jpg · Wikimedia Commons · קרדיט: Charles Parnot · רישיון: CC BY-SA 2.0
+- **m19** בריאן קובילקה, זוכה פרס נובל בכימיה 2012, מחייך בחליפה אפורה ובעניבה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brian_Kobilka_1_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m20** בריאן קובילקה, זוכה פרס נובל בכימיה 2012, מדבר מול מיקרופון; לפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brian_Kobilka_2_2012.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m22** בריאן קובילקה בסטנפורד ב-2024, עומד במעבדה ליד מכשירים ובקבוקי תמיסה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Brian_Kobilka_by_Christopher_Michel_6-20-24.jpg · Wikimedia Commons · קרדיט: Christopher Michel · רישיון: CC BY 4.0
+- **m23** רכבת חד-פסית בין מבנים במרכז הרפואי של אוניברסיטת דיוק בדרהאם, צפון קרוליינה, 2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:2008-07-24_Duke_Hospital_PRT_1.jpg · Wikimedia Commons · קרדיט: Ildar Sagdejev (Specious) · רישיון: CC BY-SA 4.0
+- **m24** בניין הכימיה הישן בקמפוס אוניברסיטת דיוק בדרהאם, צפון קרוליינה, 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Duke_University_Old_Chemistry_Building_in_July_2025.jpg · Wikimedia Commons · קרדיט: Sdkb · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m13** ראיון רשמי של פרס נובל עם לפקוביץ וקובילקה, זוכי פרס נובל בכימיה 2012, מ-6 בדצמבר 2012. · https://www.youtube.com/watch?v=CoKCFbl5wEE · Nobel Prize
+- **m14** מסיבת עיתונאים באוניברסיטת דיוק ב-10 באוקטובר 2012, שבה לפקוביץ מגיב להכרזה על זכייתו בפרס נובל בכימיה. · https://www.youtube.com/watch?v=M4GwXoidyx0 · Duke University
+- **m15** ראיון בכתב העת Journal of Clinical Investigation עם לפקוביץ, זוכה פרס נובל בכימיה 2012 על מחקרו בקולטנים מצומדי חלבון G. · https://www.youtube.com/watch?v=QyZ2rFztNIA · Journal of Clinical Investigation
+- **m16** הרצאה של לפקוביץ ב-iBiology על איתות של קולטנים מצומדי חלבון G ועל תפקיד הבטא-ארסטין. · https://www.youtube.com/watch?v=OPYqpYZ7xL4 · iBiology Techniques
+- **m17** לפקוביץ משוחח בכנס זוכי נובל בלינדאו עם הקומיקאי המדעי בריאן מאלו על ההתרגשות שבגילוי. · https://www.youtube.com/watch?v=YPUH_Zph3gQ · Lindau Nobel Laureate Meetings
+
+## מחלוקות (3)
+
+- כמה שנים היה לפקוביץ חוקר של מכון הווארד יוז?
+  - לפקוביץ: הוא הפך לחוקר של המכון ב-1976 ‹c49›
+  - דיוק: 36 שנים ‹c53›
+- מתי עזב קובילקה את המעבדה של לפקוביץ ועבר לסטנפורד?
+  - לפקוביץ: קובילקה עזב לסטנפורד ב-1989 ‹c47›
+  - דיוק: קובילקה היה עמית פוסט-דוקטורט בדיוק בין 1984 ל-1989 ‹c59›
+  - דיוק: קובילקה הצטרף לסגל סטנפורד ב-1990 ‹c82›
+- איזה חלק מהתרופות פועל דרך קולטנים מצומדי חלבון G?
+  - האקדמיה השוודית: כמחצית מכל התרופות ‹c8›
+  - בלוג בסיינטיפיק אמריקן: כ-30% מכלל התרופות ‹c69›
+
+## מה לא נמצא
+
+- הבלוגר בסיינטיפיק אמריקן כתב, ברשומה שפרסם עם הכרזת פרס נובל לכימיה לשנת 2012, כי ב-12 השנים שקדמו לכך פוענחו יותר מתריסר מבנים גבישיים של קולטנים מצומדי חלבון G.
+- ב-2021 פרסם לפקוביץ ספר זכרונות בשם A Funny Thing Happened on the Way to Stockholm: The Adrenaline-Fueled Adventures of an Accidental Scientist..
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבל לפקוביץ את מדליית המדע הלאומית? · https://www.nsf.gov/honorary-awards/national-medal-science/recipients/robert-j-lefkowitz
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://www.iucr.org/people/nobel-prize/lefkowitz
+- מחלוקת שנרשמה במחקר: המקורות לא חולקים על עיקרי העובדות. עם זאת, לפקוביץ הוא אמריקאי יהודי ולא ישראלי, ולכן הכללתו באתר נשענת על מוצאו היהודי. הפרס נחלק שווה בשווה בינו לבין בריאן קובילקה, ויש להקפיד לא לייחס לו את כל הגילוי.

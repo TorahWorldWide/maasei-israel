@@ -1,0 +1,287 @@
+# דף מידע: וולטר קוהן, ילד פליט מווינה, פיתח את תורת פונקציונל הצפיפות וזכה בנובל בכימיה
+
+`walter-kohn-density-functional-theory` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (70)
+
+- **c8** לפי האנציקלופדיה הקנדית, קוהן גורש מהגימנסיה האקדמית זמן קצר אחרי סיפוח אוסטריה על ידי גרמניה הנאצית במרץ 1938.
+  - ציטוט: „was expelled soon after the Nazi German takeover of Austria in the Anschluss of March 1938“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 31 · confirmed
+- **c11** לפי אוניברסיטת קליפורניה בסנטה ברברה, ה-Kindertransport הציל את וולטר ואת אחותו מינה יחד עם כ-10,000 ילדים נוספים, רובם יהודים.
+  - ציטוט: „The effort saved young Walter and Minna, along with some 10,000 other predominately Jewish children“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 4 · confirmed
+- **c13** לפי האנציקלופדיה הקנדית, הוריו של קוהן, סלומון וגיטל, לא הצליחו לברוח ונרצחו מאוחר יותר באושוויץ.
+  - ציטוט: „His parents, Salomon and Gittel, were unable to escape and were later killed at Auschwitz.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 32 · confirmed
+- **c35** במאמרם הראשון מ-1964 הציגו הוהנברג וקוהן ניסוח מחדש מדויק ווריאציוני של תורת הקוונטים הרב-גופית, שבו פונקציות הגל הוחלפו בצפיפות אלקטרונים אחת התלויה במקום.
+  - ציטוט: „Hohenberg and Kohn presented an exact, variational reformulation of many-body quantum theory in which the usual set of multi-variable wave functions was replaced by a single position-dependent density of electrons.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 16 · confirmed
+- **c42** מאז שנות ה-80 משתמשים כימאים בשיטה כדי לחזות תכונות של אטומים ומולקולות מורכבים.
+  - ציטוט: „has been used by chemists to predict the properties of complex atoms and molecules“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c2** וולטר קוהן נולד ב-9 במרץ 1923 בווינה.
+  - ציטוט: „Walter was born on 9 March 1923 in Vienna“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 4 · confirmed
+- **c45** לפי האנציקלופדיה הקנדית, התורה הפכה לשימושית רחבות בפיזיקה, בכימיה, בביוכימיה, במדעי החומרים ובהנדסה.
+  - ציטוט: „It has since become widely used in the fields of physics and chemistry, biochemistry, material sciences, engineering and beyond.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 39 · confirmed
+- **c46** לפי האנציקלופדיה הקנדית, קוהן זכה יחד עם ג'ון פופל בפרס נובל בכימיה ב-1998.
+  - ציטוט: „For his work on density functional theory, Kohn was named a co-recipient, with John Pople, of the Nobel Prize in Chemistry in 1998.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 39 · confirmed
+- **c49** לפי פיזיקס טודיי, ב-1979 גויס קוהן לאוניברסיטת קליפורניה בסנטה ברברה כמנהלו המייסד של המכון לפיזיקה תאורטית.
+  - ציטוט: „In 1979 he was recruited by the University of California, Santa Barbara, to be the founding director of the Institute for Theoretical Physics“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 10 · confirmed
+- **c4** לפי ההספד של האקדמיה הלאומית למדעים, קוהן נולד ב-1923 למשפחה יהודית משכילה ממעמד הביניים בווינה.
+  - ציטוט: „Walter Kohn was born in 1923 into a well educated, middle class Jewish family in Vienna.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 6 · confirmed
+- **c7** לפי האנציקלופדיה הקנדית, אביו של קוהן ניהל הוצאה לאור שהפיקה גלויות אמנותיות.
+  - ציטוט: „His father ran a publishing company that produced artistic postcards“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 31 · confirmed
+- **c10** לפי ההספד בפיזיקס טודיי, קוהן התקבל לגימנסיה יהודית שבה שני מורים יוצאי דופן עוררו בו עניין במדע.
+  - ציטוט: „he was able to enroll in a Jewish gymnasium where two remarkable teachers awoke his interest in science“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 4 · confirmed
+- **c9** לפי האנציקלופדיה הקנדית, ביום שאחרי ליל הבדולח נפרץ בית משפחת קוהן, וולטר נעצר בדרכו הביתה מבית הספר ושוחרר מאוחר יותר.
+  - ציטוט: „The day after Kristallnacht (9-10 November 1938), the Kohn family home was broken into and Walter himself was arrested on the way home from school, but later released.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 32 · confirmed
+- **c12** לפי ChemistryViews, קוהן ברח בזכות מבצע ה-Kindertransport וחי אצל משפחה מאמצת בסאסקס שבבריטניה.
+  - ציטוט: „He escaped thanks to the Kindertransport operation and lived with a surrogate family in Sussex, UK“
+  - [ChemistryViews, Walter Kohn obituary, 2016](https://www.chemistryviews.org/?p=38237) · שורה 7 · confirmed
+- **c14** לפי ההספד של האקדמיה הלאומית למדעים, קוהן נכלא כזר אויב במאי 1940 יחד עם עשרות אלפי תושבים זרים באנגליה.
+  - ציטוט: „he was interned as an enemy alien in May 1940, along with tens of thousands of foreign residents in England“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 6 · confirmed
+- **c15** לפי האנציקלופדיה הקנדית, קוהן הוחזק בארבעה מחנות כליאה בניו ברנזוויק ובקוויבק במשך שנה וחצי.
+  - ציטוט: „Kohn was held at four internment camps in New Brunswick and Quebec over the course of a year and a half.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 34 · confirmed
+- **c16** לפי ההספד של האקדמיה הלאומית למדעים, בית ספר שפעל במחנה אפשר לקוהן להמשיך ללמוד פיזיקה ומתמטיקה.
+  - ציטוט: „Especially important for Walter was a camp school where he was able to continue studying physics and mathematics.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 6 · confirmed
+- **c17** לפי האנציקלופדיה הקנדית, קוהן קנה ספר לימוד במתמטיקה ובפיזיקה בשכר שהרוויח מכריתת עצים.
+  - ציטוט: „Kohn also purchased a math and physics textbook with the wages he earned from his work cutting trees.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 34 · confirmed
+- **c19** לפי ההספד של האקדמיה הלאומית למדעים, הרטה וברונו מנדל הזמינו את קוהן ואת ידידו יוזף אייזינגר לגור איתם בטורונטו.
+  - ציטוט: „He and his life-long friend and fellow Viennese refugee Josef (Terry) Eisinger were invited by Hertha and Bruno Mendel to live with them in Toronto“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 8 · confirmed
+- **c20** לפי האנציקלופדיה הקנדית, קוהן שוחרר ממחנה N לידי משפחת מנדל בטורונטו בינואר 1942.
+  - ציטוט: „In January 1942, Kohn was released from Camp N into the care of the Mendel family in Toronto“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 35 · confirmed
+- **c18** לפי ההספד של האקדמיה הלאומית למדעים, חייו של קוהן השתנו באופן מכריע בסתיו 1941.
+  - ציטוט: „Life changed decisively for Walter in the fall of 1941.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 8 · confirmed
+- **c21** לפי ההספד של האקדמיה הלאומית למדעים, ליאופולד אינפלד יעץ לקוהן ללמוד בתוכנית המתמטיקה-פיזיקה בטורונטו.
+  - ציטוט: „advised him to major in the rigorous Math-Physics program at the University of Toronto“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 8 · confirmed
+- **c22** לפי האנציקלופדיה הקנדית, דיקן הפקולטה העניק לקוהן פטור מיוחד שהסיר את לימודי הכימיה מדרישות התוכנית.
+  - ציטוט: „In the end, the Dean of Arts and Sciences gave him a special dispensation to enter the program, removing chemistry from the course requirements.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 35 · confirmed
+- **c23** לפי דברי קוהן, לאחר כמה ניסיונות התקבל לחיל הרגלים הקנדי בשנה האחרונה של מלחמת העולם השנייה.
+  - ציטוט: „was finally accepted into the Canadian Infantry Corps during the last year of World War II“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 22 · confirmed
+- **c24** לפי אוניברסיטת טורונטו, קוהן השלים תואר ראשון במתמטיקה ובפיזיקה ב-1945.
+  - ציטוט: „he was able to complete a bachelor of arts in math and physics in 1945 (University College)“
+  - [University of Toronto, Remembering U of T's Walter Kohn](https://www.utoronto.ca/news/remembering-u-t-s-walter-kohn) · שורה 9 · confirmed
+- **c25** ב-1946 עבר קוהן להרווארד, שם ג'וליאן שווינגר הפך למנחה הדוקטורט שלו.
+  - ציטוט: „In 1946 he moved to Harvard University, where Julian Schwinger became his PhD adviser.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 4 · confirmed
+- **c26** תוך שנתיים בלבד סיים קוהן את עבודת הדוקטורט שלו על התיאור הקוונטי-מכני של התנגשויות של גרעינים קלים.
+  - ציטוט: „In just two years, he completed his PhD thesis on the quantum mechanical description of collisions of light nuclei“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 4 · confirmed
+- **c27** עבודתו המוקדמת של קוהן הייתה במכניקה תאורטית ובתורת השדה הקוונטית, ובמהרה פנה לתורת מצב המוצק.
+  - ציטוט: „Although his earliest work was in theoretical mechanics and quantum field theory, Walter quickly turned toward solid-state theory.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 11 · confirmed
+- **c52** לפי ChemistryViews, לאחר פוסט-דוקטורט במכון נילס בוהר בקופנהגן ב-1950 עבר קוהן לאוניברסיטת קרנגי מלון.
+  - ציטוט: „After a postdoctoral fellowship at the Niels Bohr Institute, Copenhagen, Denmark, in 1950, Kohn went to Carnegie Mellon University“
+  - [ChemistryViews, Walter Kohn obituary, 2016](https://www.chemistryviews.org/?p=38237) · שורה 8 · confirmed
+- **c51** לפי ההספד של האקדמיה הלאומית למדעים, קוהן חזר לקרנגי טק בסתיו 1952 ושם מילא תפקיד מרכזי בבניית תוכנית מחקר חזקה בפיזיקה של מצב מוצק.
+  - ציטוט: „Back in the U.S. at Carnegie Tech in the fall of 1952, Walter played a central role in building a strong research program in solid state physics.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 12 · confirmed
+- **c29** בעת שהותו בקרנגי טק פיתח קוהן תאוריה של חריגות בספקטרום הפונונים של מתכות, המכונה היום חריגות קוהן.
+  - ציטוט: „While at Carnegie Tech, he developed his theory of anomalies in the phonon spectra of metals, now known as the Kohn anomalies.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 11 · confirmed
+- **c28** לפי האנציקלופדיה הקנדית, קוהן שימש יועץ במעבדות בל בניו ג'רזי וחזר אליהן מדי קיץ במשך יותר מעשור.
+  - ציטוט: „he also took up research as a consultant at Bell Telephone Laboratories, in New Jersey, returning each summer for over a decade.“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 37 · confirmed
+- **c53** ב-1960 עבר קוהן לקמפוס החדש שהוקם של אוניברסיטת קליפורניה בסן דייגו.
+  - ציטוט: „Walter remained at Carnegie Tech until 1960 when he moved to the newly created campus of the University of California at San Diego.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 14 · confirmed
+- **c54** קוהן עמד בראש המחלקה לפיזיקה בסן דייגו בתקופת התפתחותה המוקדמת.
+  - ציטוט: „He chaired the physics department at San Diego during its early development.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 14 · confirmed
+- **c30** קוהן קיבל ב-1961 את פרס אוליבר באקלי של האגודה האמריקאית לפיזיקה.
+  - ציטוט: „Oliver E. Buckley Condensed Matter Physics Prize, American Physical Society (1961)“
+  - [The Canadian Encyclopedia, Walter Kohn](https://thecanadianencyclopedia.ca/en/article/walter-kohn) · שורה 41 · confirmed
+- **c31** לפי הקרן של פרס נובל, מכניקת הקוונטים דורשת חישובים מסובכים מאוד במערכות מורכבות כמו מולקולות.
+  - ציטוט: „However, quantum mechanics requires very complicated calculations for complex systems such as molecules.“
+  - [Nobel Foundation, Walter Kohn facts](https://www.nobelprize.org/prizes/chemistry/1998/kohn/facts/) · שורה 9 · confirmed
+- **c32** לפי ההספד של האקדמיה הלאומית למדעים, הושקע מאמץ רב בהרחבת שיטות הפרטורבציה לבעיות רב-גופיות, שבהן האינטראקציות חזקות והקירובים הפרטורבטיביים בעייתיים.
+  - ציטוט: „A great deal of effort was spent in trying to extend these methods to many-body problems in nuclear and solid-state physics where the interactions are strong and perturbative approximations are problematic.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 16 · confirmed
+- **c33** לפי הוהנברג, הוא פגש את קוהן ב-1963 כשהיה בפוסט-דוקטורט בפריז.
+  - ציטוט: „I first met Walter Kohn in 1963 when I was a fresh Ph.D. spending a post-doc year in Paris“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c34** לפי הוהנברג, קוהן הזמין אותו להצטרף לפרויקט מחקר חדש.
+  - ציטוט: „he did me the honor of inviting me to join him in a new research project he was undertaking“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c38** לפי הקרן של פרס נובל, אפשר להתבונן בצפיפות הממוצעת של האלקטרונים במרחב במקום לעקוב אחר תנועת כל אלקטרון.
+  - ציטוט: „Instead, one could look at the average density of electrons in the space.“
+  - [Nobel Foundation, Walter Kohn facts](https://www.nobelprize.org/prizes/chemistry/1998/kohn/facts/) · שורה 9 · confirmed
+- **c36** המערכות שאליהן ניתן היה ליישם את התוצאה כללו מספר גדול כרצונך של אלקטרונים בנוכחות סידורים שרירותיים של גרעיני אטומים.
+  - ציטוט: „The systems to which it could be applied consisted of arbitrarily large numbers of electrons in the presence of arbitrary arrangements of atomic nuclei.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 16 · confirmed
+- **c37** משפט הוהנברג-קוהן חל באותה מידה גם על מולקולות כימיות מכל מורכבות.
+  - ציטוט: „this Hohenberg-Kohn theorem applied equally well to chemical molecules of arbitrary complexity.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 16 · confirmed
+- **c39** קוהן ולו שם ניסחו מחדש את תאוריית הוהנברג-קוהן כמערכת מדויקת של משוואות הרטרי-פוק מוכללות המבוטאות כולן בצפיפות האלקטרונים.
+  - ציטוט: „Walter and his new postdoctoral associate Lu Sham recast the Hohenberg-Kohn theory in terms of an exact set of generalized quantum many-body (Hartree-Fock) equations expressed once again entirely in terms of the electron density.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c40** השיטה מניבה פתרונות מקורבים שימושיים ללא קושי גדול מזה של שיטת הרטרי-פוק המקובלת, אך בדיוק טוב יותר באופן משמעותי.
+  - ציטוט: „with no more difficulty than the more conventional Hartree-Fock method, but with significantly better accuracy“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c43** רק עם בוא המחשבים המהירים והחזקים הפכה תורת פונקציונל הצפיפות לשיטת הבחירה החזויה במחקר בפיזיקה ובכימיה של חומרים.
+  - ציטוט: „with the advent of fast powerful computers, that density functional theory became the predictive method of choice for research in materials physics and chemistry“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 20 · confirmed
+- **c44** לפי החברה המלכותית, הגישה של קוהן פישטה מאוד את החישובים הדרושים להבנת קשרי האלקטרונים בין אטומים בתוך מולקולות.
+  - ציטוט: „His approach greatly simplified the computations needed to understand the electron bonding between atoms within molecules.“
+  - [Royal Society, Walter Kohn ForMemRS](https://royalsociety.org/people/walter-kohn-11767) · שורה 2 · confirmed
+- **c41** מאמרי הוהנברג-קוהן וקוהן-שם נרשמו ב-2005 על ידי רדנר כפרסומים המצוטטים ביותר בהיסטוריה של Physical Review.
+  - ציטוט: „were listed by Redner [13] in 2005 as the most highly cited publications in the 100-plus year history of the Physical Review“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c72** לפי הוהנברג, המאמר שכתב עם קוהן הוא השני בהיקף הציטוטים בהיסטוריה של Physical Review.
+  - ציטוט: „coauthor of the second most cited paper in the history of Physical Review“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 18 · confirmed
+- **c1** וולטר קוהן קיבל מחצית מפרס נובל בכימיה על פיתוח תורת פונקציונל הצפיפות.
+  - ציטוט: „Half of prize for his development of the density-functional theory“
+  - [Royal Society, Walter Kohn ForMemRS](https://royalsociety.org/people/walter-kohn-11767) · שורה 7 · confirmed
+- **c73** לפי ChemistryViews, פרס נובל הוענק לקוהן ולפופל על תרומתם להבנת התכונות האלקטרוניות של חומרים.
+  - ציטוט: „contributions to the understandings of the electronic properties of materials“
+  - [ChemistryViews, Walter Kohn obituary, 2016](https://www.chemistryviews.org/?p=38237) · שורה 6 · confirmed
+- **c48** לפי ההספד של האקדמיה הלאומית למדעים, כשלושים שנה אחרי הגילוי, לאחר שחשיבותו התבהרה, הוענק לקוהן פרס נובל בכימיה.
+  - ציטוט: „Thirty years later, once the vast importance of this theory had become clear, he was awarded a Nobel Prize in Chemistry for this discovery.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 4 · confirmed
+- **c71** לפי הוהנברג, המאמר שפרסמו באביב 1964 היה אחת משתי עבודות שוועדת נובל ציינה בהענקת הפרס.
+  - ציטוט: „was one of two works cited by the Nobel Committee in awarding the 1998 Chemistry Prize to Walter“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 18 · confirmed
+- **c69** לפי אוניברסיטת טורונטו, קוהן היה אחד מחמישה זוכי נובל שלמדו באוניברסיטה.
+  - ציטוט: „One of five Nobel laureates to have graduated from U of T“
+  - [University of Toronto, Remembering U of T's Walter Kohn](https://www.utoronto.ca/news/remembering-u-t-s-walter-kohn) · שורה 4 · confirmed
+- **c70** לפי אוניברסיטת קליפורניה בסנטה ברברה, קוהן היה הראשון מבין שישה זוכי נובל של האוניברסיטה מאז 1998.
+  - ציטוט: „the first of six Nobel laureates at UC Santa Barbara since 1998“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 7 · confirmed
+- **c55** לפי אוניברסיטת קליפורניה בסנטה ברברה, המכון לפיזיקה תאורטית הושק למעשה על ידי קוהן.
+  - ציטוט: „the Institute for Theoretical Physics (ITP), as it was then known, was essentially launched by Kohn“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 12 · confirmed
+- **c57** לפי אוניברסיטת קליפורניה בסנטה ברברה, המכון התפתח במהירות לאחד ממרכזי המחקר המובילים בפיזיקה ומוּדל בעולם.
+  - ציטוט: „quickly developed into one of the leading research centers in physics, and has since been widely emulated internationally“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 12 · confirmed
+- **c56** לפי ההספד של האקדמיה הלאומית למדעים, המכון הפך במהרה ליעד מועדף על מדענים מכל העולם.
+  - ציטוט: „the ITP quickly became a destination of choice for scientists throughout the world“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 22 · confirmed
+- **c58** לפי ג'ים לנגר, עלייתה של אוניברסיטת סנטה ברברה לאוניברסיטת מחקר בולטת בעולם נבעה במידה רבה ממוניטין המכון.
+  - ציטוט: „The rise of UCSB as an internationally prominent research university was due in large part to the growing reputation of the ITP.“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 14 · confirmed
+- **c59** המכון שוכן כיום בבניין בשם Kohn Hall, הנושא את שמו של קוהן.
+  - ציטוט: „Now situated in a building, Kohn Hall, that bears his name“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 12 · confirmed
+- **c63** קוהן אמר בנאום הנובל שלו שיש לו זהות יהודית חזקה.
+  - ציטוט: „I want to mention that I have a strong Jewish identity“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 22 · confirmed
+- **c64** לפי אוניברסיטת טורונטו, קוהן פעל נגד מרוץ החימוש הגרעיני, הפיק סרט תיעודי על אנרגיית שמש והקים תוכנית ללימודי יהדות באוניברסיטת קליפורניה בסן דייגו.
+  - ציטוט: „He campaigned against the nuclear arms race, produced a documentary on solar power and established a program in Judaic Studies at the University of California, San Diego.“
+  - [University of Toronto, Remembering U of T's Walter Kohn](https://www.utoronto.ca/news/remembering-u-t-s-walter-kohn) · שורה 12 · confirmed
+- **c67** ב-1978 נישא קוהן בשנית למארה וישניאק, בתו של הצלם רומן וישניאק ופליטה יהודייה מרדיפות הנאצים כמוהו.
+  - ציטוט: „Walter was remarried in 1978, to Mara Vishniac, the daughter of the photographer Roman Vishniac and, like Walter, a Jewish refugee from Nazi oppression.“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · שורה 20 · confirmed
+- **c61** קוהן פעל בקהילה המדעית להגנה על זכויות האדם של מדענים ברחבי העולם.
+  - ציטוט: „He was active in efforts in the scientific community to defend the human rights of scientists worldwide.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 15 · confirmed
+- **c68** ב-2001 היה קוהן הדובר הראשון בהרצאות טמפלטון על מדע, דת וחוויית האדם.
+  - ציטוט: „In 2001, he was the inaugural speaker for the Templeton Research Lectures on Science, Religion, and the Human Experience“
+  - [UC Santa Barbara, In Memoriam: Walter Kohn, 2016](https://news.ucsb.edu/2016/016736/memoriam-walter-kohn) · שורה 17 · confirmed
+- **c62** לפי החברה המלכותית, ב-2005 הפיק קוהן יחד עם אחרים סרט לימודי על אנרגיית השמש בהקראת ג'ון קליס.
+  - ציטוט: „a classroom documentary on solar power narrated by John Cleese“
+  - [Royal Society, Walter Kohn ForMemRS](https://royalsociety.org/people/walter-kohn-11767) · שורה 3 · confirmed
+- **c3** קוהן מת בביתו בסנטה ברברה, קליפורניה, ב-19 באפריל 2016.
+  - ציטוט: „Walter Kohn, a giant of 20th-century theoretical physics, died at his home in Santa Barbara, California, on 19 April 2016.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 3 · confirmed
+- **c60** קוהן היה מנהיג של מאמץ סגל לנתק את הקשר בין אוניברסיטת קליפורניה למעבדות הנשק הגרעיני בלוס אלמוס ובליברמור, מאמץ שעד כה לא צלח.
+  - ציטוט: „He was a leader of the (so far unsuccessful) faculty effort to sever the link between the University of California and the US nuclear weapons laboratories at Los Alamos and Livermore.“
+  - [Physics Today (AIP), obituary](https://physicstoday.aip.org/obituaries/walter-kohn) · שורה 15 · confirmed
+- **c76** הוריו היהודים היו סלומון וגיטל קוהן.
+  - ציטוט: „He was born as Walter Samuel Gerst Kohn on March 9, 1923, in Vienna, Austria, to Salomon and Gittel Kohn.“
+  - [Encyclopedia.com: Kohn, Walter](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kohn-walter) · שורה 8 · confirmed
+- **c77** במאי 2009 נשא הרצאה באוניברסיטת בר-אילן, כשקיבל ממנה תואר דוקטור לשם כבוד.
+  - ציטוט: „receiving an honorary doctorate in Bar-Ilan in May 2009“
+  - [הידען: Within 25 years we must abandon oil, gas and coal and rely mainly on sun and wind](https://hayadan.com/walter-kuhn-urge-to-move-to-wind-and-solar-energy-1312099) · שורה 5 · confirmed
+- **c-aud-20261127-1** לפי ההספד של האקדמיה הלאומית למדעים, קרנגי טק הציע לו משרה מסתיו 1950, אבל הוא דחה את המעבר לפיטסבורג ובינואר 1951 נסע עם משפחתו למכון נילס בוהר בקופנהגן, ונשאר שם עד קיץ 1952.
+  - ציטוט: „Institute for Theoretical Physics in Copenhagen in January 1951“
+  - [National Academy of Sciences, Biographical Memoir of Walter Kohn](https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src2** The Canadian Encyclopedia, Walter Kohn · reference · https://thecanadianencyclopedia.ca/en/article/walter-kohn
+- **src3** UC Santa Barbara, In Memoriam: Walter Kohn, 2016 · organisation · https://news.ucsb.edu/2016/016736/memoriam-walter-kohn
+- **src4** National Academy of Sciences, Biographical Memoir of Walter Kohn · reference · https://www.nasonline.org/wp-content/uploads/2024/06/kohn-walter.pdf
+- **src5** Physics Today (AIP), obituary · press · https://physicstoday.aip.org/obituaries/walter-kohn
+- **src6** ChemistryViews, Walter Kohn obituary, 2016 · press · https://www.chemistryviews.org/?p=38237
+- **src7** University of Toronto, Remembering U of T's Walter Kohn · organisation · https://www.utoronto.ca/news/remembering-u-t-s-walter-kohn
+- **src8** Nobel Foundation, Walter Kohn facts · official · https://www.nobelprize.org/prizes/chemistry/1998/kohn/facts/
+- **src9** Royal Society, Walter Kohn ForMemRS · official · https://royalsociety.org/people/walter-kohn-11767
+- **src10** Encyclopedia.com: Kohn, Walter · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kohn-walter
+- **src11** הידען: Within 25 years we must abandon oil, gas and coal and rely mainly on sun and wind · press · https://hayadan.com/walter-kuhn-urge-to-move-to-wind-and-solar-energy-1312099
+
+## תמונות (10)
+
+- **m1** קוהן מדבר בהרצאה באוניברסיטת גראץ שבאוסטריה, בתמונת פנים מקרוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:WalterKohnGraz21042006_1.jpg · Wikimedia Commons · קרדיט: Jtk33 · רישיון: CC BY-SA 3.0
+- **m2** וולטר קוהן, חובש ברט שחור ומחייך, בפגישת חתני פרס נובל בלינדאו ב-3 ביולי 2012.
+  - מקור: https://commons.wikimedia.org/wiki/File:Walter_Kohn.jpg · Wikimedia Commons · קרדיט: Markus Pössel (User name: Mapos) · רישיון: CC BY-SA 3.0
+- **m3** קוהן עומד ליד דוכן הרצאה עם מיקרופונים וזר פרחים אדומים ומדבר בחיוך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Walter_Kohn_in_May_4_2008.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY-SA 3.0
+- **m4** קוהן עומד באולם הרצאות באוניברסיטת גראץ שבאוסטריה, ומולו יושבים מאזינים.
+  - מקור: https://commons.wikimedia.org/wiki/File:WalterKohnGraz21042006.jpg · Wikimedia Commons · קרדיט: Jtk33 · רישיון: CC BY-SA 3.0
+- **m5** חתימה בכתב יד: "Best wishes, W. Kohn".
+  - מקור: https://commons.wikimedia.org/wiki/File:Walter_Kohn_Autograph.jpg · Wikimedia Commons · קרדיט: Walter Kohn, digitalization by Hindustanilanguage · רישיון: CC BY-SA 3.0
+- **m11** שלט על עמוד תאורה בקמפוס אוניברסיטת קליפורניה בסנטה ברברה לציון זכייתו של וולטר קוהן בנובל בכימיה, 1998
+  - מקור: https://commons.wikimedia.org/wiki/File:UCSB-NobelBanner-WalterKohn.png · Wikimedia Commons · קרדיט: No machine-readable author provided. Alanmak~commonswiki assumed (based on copyright claims). · רישיון: CC BY 2.5
+- **m12** בניין מכון קליפורניה למערכות ננו בקמפוס אוניברסיטת קליפורניה בסנטה ברברה, עם ציור קיר גדול בחזיתו
+  - מקור: https://commons.wikimedia.org/wiki/File:California_NanoSystems_Institute_%28CNSI%29_building_with_mural_at_the_University_of_California%2C_Santa_Barbara%2C_Goleta%2C_California_LCCN2013632013.tif · Wikimedia Commons · קרדיט: Carol M. Highsmith · רישיון: Public domain
+- **m13** חוף גולטה ומבנים של אוניברסיטת קליפורניה בסנטה ברברה ברקע, 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Goleta_Beach_%282013%29_03.JPG · Wikimedia Commons · קרדיט: Nandaro · רישיון: CC BY-SA 3.0
+- **m15** מבט אווירי על חוף דרום מחוז סנטה ברברה, ובו אוניברסיטת קליפורניה בסנטה ברברה, גולטה והרים ברקע
+  - מקור: https://commons.wikimedia.org/wiki/File:SBSouthCoast.jpg · Wikimedia Commons · קרדיט: Antandrus at English Wikipedia · רישיון: CC BY-SA 3.0
+- **m16** שביל ומדשאות בקמפוס אוניברסיטת קליפורניה בסנטה ברברה
+  - מקור: https://commons.wikimedia.org/wiki/File:UCSB_02.JPG · Wikimedia Commons · קרדיט: Superchilum · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m6** ראיון עם וולטר קוהן, חתן פרס נובל בכימיה לשנת 1998. · https://www.youtube.com/watch?v=hsXFn3ehLeQ · YouTube
+- **m7** ראיון של UCTV באוניברסיטת קליפורניה בסן דייגו: איוון שולר מארח את קוהן, חתן פרס נובל בכימיה 1998, לשיחה על עבודתו שזכתה בפרס. · https://www.youtube.com/watch?v=2zrZDFT1NAk · University of California Television (UCTV)
+- **m8** ראיון עם פרופ' וולטר קוהן בכנס חתני פרס נובל ה-54 בלינדאו, גרמניה, 2004. · https://www.youtube.com/watch?v=x4jBsxzIZHg · YouTube
+- **m9** ראיון מלא עם וולטר קוהן, מבלוג וידאו שתיעד את מפגש חתני הנובל בלינדאו ב-2013. · https://www.youtube.com/watch?v=c12VA8JxBlQ · YouTube
+- **m10** הרצאתו של קוהן בהרצאה השנתית ה-15 לזכר פוצ'ה וונקטסווארלו ב-2012, באוניברסיטת AAMU. · https://www.youtube.com/watch?v=gwIxxJ7tEuU · AAMUPhysics
+
+## מחלוקות (2)
+
+- מתי יצא קוהן ממחנה הכליאה לטורונטו?
+  - ההספד של האקדמיה הלאומית למדעים: חייו השתנו באופן מכריע בסתיו 1941 ‹c18›
+  - האנציקלופדיה הקנדית: הוא שוחרר ממחנה N לידי משפחת מנדל בינואר 1942 ‹c20›
+- כמה מצוטט המאמר של הוהנברג וקוהן?
+  - ההספד של האקדמיה הלאומית למדעים: ב-2005 רשם רדנר את מאמרי הוהנברג-קוהן וקוהן-שם כמצוטטים ביותר בהיסטוריה של Physical Review ‹c41›
+  - הוהנברג, בפיזיקס טודיי: המאמר שלו ושל קוהן הוא השני בהיקף הציטוטים ‹c72›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/chemistry/1998/8811-the-nobel-prize-in-chemistry-1998/
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1998/illpres/density.html
+- המקור לא נפתח בהורדה: https://www.nobelprize.org/prizes/chemistry/1998/8805-density-methods
+- המקור לא נפתח בהורדה: https://www.britannica.com/topic/Walter-Kohn
+- מחלוקת שנרשמה במחקר: הכתיב בעברית משתנה: קון או קוהן
+- מחלוקת שנרשמה במחקר: מקורות מסוימים מציינים אותו כפיזיקאי אוסטרי-אמריקאי, ואחרים כבעל אזרחות קנדית ואמריקאית, והוא אינו ישראלי; הזיקה לאתר היא יהודית
+- מחלוקת שנרשמה במחקר: פרטים על מועד עזיבת וינה והחזקתו בבריטניה ובקנדה שונים מעט בין מקורות
+- מחלוקת שנרשמה במחקר: הפרס חולק עם ג'ון פופל, וחלק מהמשקיפים הופתעו שפיזיקאי קיבל פרס בכימיה

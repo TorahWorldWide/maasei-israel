@@ -1,0 +1,341 @@
+# דף מידע: עדה יונת, שכינו אותה "שוטת הכפר", פענחה את מבנה הריבוזום וזכתה בפרס נובל
+
+`ada-yonath-ribosome-structure` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c53** לפי אתר פרס נובל, יונת זכתה בפרס נובל בכימיה ב-2009 יחד עם ונקטרמן רמאקרישנן ותומס שטייץ.
+  - ציטוט: „Yonath was awarded the Nobel Prize in Chemistry in 2009, along with crystallographers Venkatraman Ramakrishnan and Thomas A. Steitz.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 29 · confirmed
+- **c2** לפי אתר פרס נובל, עדה יונת נולדה בירושלים ב-1939 להורים יהודים עניים, ומשפחתה שכרה חדר אחד בדירה עם שתי משפחות נוספות.
+  - ציטוט: „Ada Yonath was born in Jerusalem in 1939 to poor Jewish parents. Her family rented a single room in an apartment with two other families.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 4 · confirmed
+- **c16** יונת מספרת שבסוף שנות ה-70 הייתה חוקרת צעירה במכון ויצמן עם תוכנית שאפתנית לשפוך אור על שאלה מרכזית בנוגע לתאים חיים.
+  - ציטוט: „At the end of the 1970s, I was a young researcher at the Weizmann Institute with an ambitious plan to shed light on one of the major outstanding questions concerning living cells“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 5 · confirmed
+- **c17** יונת מספרת שהמסע נמשך יותר משני עשורים, ובמהלכו נתקלה באי-אמון ואף בלעג בקהילה המדעית הבין-לאומית.
+  - ציטוט: „This was the beginning of a long quest that took over two decades, in which I was met with reactions of disbelief and even ridicule in the international scientific community.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 5 · confirmed
+- **c20** לפי אתר פרס נובל, יונת מצטטת את עצמה: תוארה כחולמנית, כבעלת פנטזיות ואפילו כשוטה הכפר.
+  - ציטוט: „I was described as a dreamer, a fantasist, even as the village idiot.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 25 · confirmed
+- **c42** יונת מספרת שב-2000 וב-2001 פרסמו את המבנים התלת-ממדיים המלאים הראשונים של שתי תת-היחידות של הריבוזום החיידקי.
+  - ציטוט: „Then, in 2000 and 2001, we published the first complete three-dimensional structures of both subunits of the bacterial ribosome.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 10 · confirmed
+- **c57** לפי בריטניקה, עדה יונת, שנולדה בירושלים ב-1939, היא קריסטלוגרפית חלבונים ישראלית.
+  - ציטוט: „Ada Yonath, born in Jerusalem in 1939, is an Israeli protein crystallographer.“
+  - [Encyclopaedia Britannica, Ada Yonath](https://www.britannica.com/biography/Ada-Yonath) · שורה 20 · confirmed
+- **c59** לפי אתר פרס נובל, בעת הזכייה הייתה יונת משויכת למכון ויצמן למדע ברחובות, ישראל.
+  - ציטוט: „Affiliation at the time of the award: Weizmann Institute of Science, Rehovot, Israel“
+  - [NobelPrize.org, עובדות על עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/) · שורה 5 · confirmed
+- **c63** לפי אנציקלופדיה יודאיקה, יונת זכתה בפרס ישראל בכימיה לשנת 2002.
+  - ציטוט: „She was the winner of the 2002 Israel Prize in chemistry.“
+  - [Encyclopedia.com, Yonath, Ada (Encyclopaedia Judaica)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yonath-ada) · שורה 9 · confirmed
+- **c1** עדה יונת מספרת שנולדה בירושלים ב-1939 למשפחה ענייה שחלקה דירה שכורה בת ארבעה חדרים עם שתי משפחות נוספות וילדיהן.
+  - ציטוט: „I was born in Jerusalem in 1939 to a poor family that shared a rented fourroom apartment with two additional families and their children.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 1 · confirmed
+- **c3** לפי מכון ויצמן, בילדותה גרה עדה יונת בדירה בת ארבעה חדרים שמשפחתה חלקה עם עוד שלוש משפחות וילדיהן.
+  - ציטוט: „As a young child, Prof. Ada Yonath lived in a four-room apartment that her family shared with another three families and their children.“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 39 · confirmed
+- **c6** לפי אתר פרס נובל, הוריה של יונת היגרו מפולין; אביה היה רב, והמשפחה ניסתה להתפרנס מניהול חנות מכולת.
+  - ציטוט: „Her parents had emigrated from Poland. Although her father was a rabbi, her family tried to make a living by running a grocery store.“
+  - [NobelPrize.org, עובדות על עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/) · שורה 9 · confirmed
+- **c4** בגיל חמש ניסתה יונת למדוד את גובה המרפסת הקטנה של הבית בעזרת רהיטים מתוך הדירה.
+  - ציטוט: „Already at five, I was actively investigating the world. In one of my experiments I tried to measure the height of our tiny balcony using the furniture from inside the apartment.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 1 · confirmed
+- **c5** בניסוי המרפסת היא טיפסה על המבנה שבנתה, נפלה לחצר האחורית ושברה את ידה.
+  - ציטוט: „Hence, I climbed up on my construct, fell down to the back yard on the ground floor and broke my arm“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 1 · confirmed
+- **c8** יונת מספרת שהוריה, למרות העוני והיעדר השכלה פורמלית, עשו מאמץ רב כדי שתקבל חינוך הולם.
+  - ציטוט: „despite the poverty of my parents and the lack of formal education, they went out of their way so that I could obtain a proper education“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 2 · confirmed
+- **c9** יונת מספרת שאביה אושפז ונותח פעמים רבות, ושמת כשהייתה בת 11.
+  - ציטוט: „My father was frequently hospitalized and operated on, and when I was 11 years old he died.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 3 · confirmed
+- **c10** יונת מספרת שבגיל זה החלה לעזור לאמה בעבודות כמו ניקיון, שמרטפות ומתן שיעורים פרטיים לילדים צעירים.
+  - ציטוט: „I had all types of jobs, cleaning, babysitting and providing private tuition to younger children.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 3 · confirmed
+- **c11** יונת מספרת שכעבור שנה אמה החליטה לעבור לתל אביב כדי להיות קרובה לאחיותיה.
+  - ציטוט: „consequently a year later my mother decided to move to another city, Tel Aviv, in order to be closer to her sisters“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 3 · confirmed
+- **c12** לפי אתר פרס נובל, בתל אביב לימדה יונת תלמידים אחרים מתמטיקה וכימיה ואף ניקתה את מעבדת הכימיה בתמורה לשכר לימוד.
+  - ציטוט: „Yonath taught other students math and chemistry and even cleaned the chemistry lab in exchange for tuition.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 12 · confirmed
+- **c13** יונת מספרת שלמדה באוניברסיטה העברית בירושלים לתואר ראשון ושני בכימיה, ביוכימיה וביופיזיקה.
+  - ציטוט: „I enrolled to the Hebrew University of Jerusalem. There I completed my undergraduate and M.Sc. studies in chemistry, biochemistry and biophysics.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 4 · confirmed
+- **c14** יונת מספרת שבסוף 1970, לאחר המחקר הפוסט-דוקטורלי, חזרה למכון ויצמן.
+  - ציטוט: „After completing my postdoctoral research, at the end of 1970, I returned to the Weizmann Institute.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 4 · confirmed
+- **c15** יונת מספרת שבמכון ויצמן יזמה והקימה את מעבדת הקריסטלוגרפיה הביולוגית הראשונה בישראל, שכמעט עשור הייתה היחידה בתחומה.
+  - ציטוט: „There, I initiated and established the first biological crystallography laboratory in Israel, which for almost a decade was the only laboratory for such studies.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 4 · confirmed
+- **c75** לפי מכון ויצמן, יונת הקימה במכון את מעבדת הקריסטלוגרפיה הביולוגית הראשונה בישראל, ובמשך כמעט עשור היחידה, לפענוח מבני חלבונים.
+  - ציטוט: „There, she established the first (and for almost a decade the only) biological crystallography laboratory in Israel for solving protein structures.“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 11 · confirmed
+- **c18** יונת מתארת שהריבוזום מורכב מחלבונים ומשרשראות RNA, מורכב ביותר, גמיש ולא יציב וחסר סימטריה פנימית, ולכן הגיבוש שלו היה משימה קשה ביותר.
+  - ציטוט: „The ribosome is a complex of proteins and RNA chains; its structure is extraordinarily intricate; it is unusually flexible, unstable and lacks internal symmetry, all making crystallization an extremely formidable task.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 7 · confirmed
+- **c19** יונת מספרת שכשתיארה את תוכניותיה לפענח את מבנה הריבוזום, מדענים נכבדים רבים הגיבו בסרקזם ובאי-אמון.
+  - ציטוט: „when I described my plans to determine the ribosome structure many distinguished scientists responded with sarcasm and disbelief“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 8 · confirmed
+- **c21** לפי אתר פרס נובל, יונת נחשבה לחולמנית או לשוטה על שניסתה לגבש ריבוזום.
+  - ציטוט: „Yonath was considered a dreamer or a fool for trying.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 19 · confirmed
+- **c31** יונת מספרת שההשראה למחקרה הגיעה ממאמר על דובים בתרדמת חורף, שאורזים את הריבוזומים שלהם בסדר מופתי רגע לפני התרדמת.
+  - ציטוט: „My inspiration came from an article on hibernating bears that pack their ribosomes in an orderly way in their cells just before hibernation“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 8 · confirmed
+- **c24** יונת מספרת שהחלה את המחקר בשיתוף פרופ' ויטמן ממכון מקס פלנק בברלין, שתמך בו מבחינה אקדמית וכספית.
+  - ציטוט: „I began these studies in collaboration with Prof. H.G. Wittmann of the Max Planck Institute for Molecular Genetics in Berlin, who supported these studies academically and financially.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 6 · confirmed
+- **c26** יונת מספרת שבמקביל החזיקה מעבדה במכון ויצמן, בתחילה בתקציב צנוע ובמענק מהמכון הלאומי לבריאות בארה"ב.
+  - ציטוט: „In parallel I maintained my laboratory at the Weizmann Institute, initially with a very modest budget and a grant given by the USA National Institute of Health (NIH).“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 6 · confirmed
+- **c74** יונת מודה למקס פלנק ולוויטמן על שהפיקו את הריבוזומים והגבישים ומימנו את חלומה.
+  - ציטוט: „to the Max Planck Society, especially the late Prof H.G. Wittmann for co-initiating this project, for producing the ribosome and their crystals and for financing my dream“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 15 · confirmed
+- **c32** יונת מספרת שפיתחה מערכת ניסוי ייחודית המבוססת על ריבוזומים מחיידקים עמידים החיים בסביבות קיצוניות כמו ים המלח, מעיינות חמים וכורים אטומיים.
+  - ציטוט: „I developed a unique experimental system based on ribosomes taken from the hardy bacteria living the extreme environments of the Dead Sea, thermal springs and atomic piles.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 8 · confirmed
+- **c33** לפי אתר פרס נובל, הדרך לגבישים לקחה 25,000 ניסיונות וכללה את התובנה שריבוזומים מאורגניזמים החיים בתנאים קשים עמידים יותר בזמן הגיבוש.
+  - ציטוט: „It took 25,000 tries – and the revelation that ribosomes from organisms that live under harsh conditions would be hardier during crystallisation.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 23 · confirmed
+- **c28** יונת מספרת שבתחילת שנות ה-80, בעבודה במכון ויצמן ובמכון מקס פלנק, יצרו את מיקרו-הגבישים הראשונים של ריבוזום.
+  - ציטוט: „At the start of the 1980s, working at both the Weizmann Institute in Israel and the Max Planck Institute in Germany, we created the first ribosome micro crystals.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 8 · confirmed
+- **c36** לפי אתר פרס נובל, השלב הבא היה למצוא דרך להעביר קרני רנטגן דרך הגביש בלי לפגוע במבנהו.
+  - ציטוט: „The next step was to figure out a way to pass X-rays through the crystal without damaging its structure.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 24 · confirmed
+- **c37** יונת מספרת שבמהלך מחקרה פיתחה כמה טכניקות חדשות שנמצאות היום בשימוש נרחב במעבדות לביולוגיה מבנית ברחבי העולם.
+  - ציטוט: „In the course of my research, I developed a number of new techniques that are today widely used in structural biology labs around the world.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 9 · confirmed
+- **c40** יונת מספרת שבאמצע שנות ה-90, משהוכחה היתכנות הקריסטלוגרפיה של ריבוזומים, קבוצות ממוסדות מובילים החלו במאמצים מקבילים.
+  - ציטוט: „In the mid-1990s, once we proved the feasibility of ribosome crystallography, several groups from leading universities or research institutions initiated parallel efforts.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 10 · confirmed
+- **c41** לפי מכון ויצמן, עד סוף שנות ה-90 הצליחה יונת לשבור את מחסום הרזולוציה בזכות שיפורים בגבישים ובמתקני גילוי עקיפת קרני הרנטגן.
+  - ציטוט: „By the end of the 1990s, Yonath had succeeded in breaking the resolution barrier, thanks to improvements both in the crystals and in the facilities for detecting the X-ray diffraction.“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 20 · confirmed
+- **c44** לפי בריטניקה, יונת קבעה את המבנה האטומי של תת-היחידה הקטנה של הריבוזום של Thermus thermophilus ברזולוציה של 3.3 אנגסטרם.
+  - ציטוט: „She also successfully determined the atomic structure of the small ribosomal subunit of Thermus thermophilus (a bacterium widely used in genetics research), obtaining a structural resolution of 3.3 angstroms“
+  - [Encyclopaedia Britannica, Ada Yonath](https://www.britannica.com/biography/Ada-Yonath) · שורה 47 · confirmed
+- **c43** לפי אנציקלופדיה יודאיקה, מגזין Science דירג את קביעת מבני תת-היחידות של הריבוזום כאחת ההתפתחויות המדעיות החשובות של השנה.
+  - ציטוט: „an accomplishment ranked by the prestigious Science magazine as among the most important scientific developments of the year“
+  - [Encyclopedia.com, Yonath, Ada (Encyclopaedia Judaica)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yonath-ada) · שורה 8 · confirmed
+- **c48** יונת מספרת שמחקרה הוביל להבנה מפורטת של פעולת כמה מהאנטיביוטיקות הנפוצות ביותר.
+  - ציטוט: „it has led to a detailed understanding of the actions of some of the most widely prescribed antibiotics“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 6 · confirmed
+- **c47** לפי אנציקלופדיה יודאיקה, יונת חשפה את אופני הפעולה של יותר מtuzin משפחות אנטיביוטיקה ובכך סללה דרך לתכנון תרופות מבוסס מבנה.
+  - ציטוט: „She then revealed the modes of action of over a dozen antibiotic families, thus paving the way for structure base drug design.“
+  - [Encyclopedia.com, Yonath, Ada (Encyclopaedia Judaica)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yonath-ada) · שורה 8 · confirmed
+- **c49** יונת מספרת שממצאיה עשויים לסייע בפיתוח תרופות אנטיבקטריאליות יעילות יותר ולתת למדענים כלים חדשים במאבק בחיידקים עמידים לאנטיביוטיקה.
+  - ציטוט: „My findings may not only aid in the development of more efficient antibacterial drugs, but could give scientists new weapons in the fight against antibiotic resistant bacteria“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 6 · confirmed
+- **c76** לפי משרד החינוך, הבנת האופן שבו הריבוזום מייצר חלבונים עשויה לשפוך אור על הקשר בין פגמים בחלבונים לבין מחלות.
+  - ציטוט: „הבנת הדרך שבה הריבוזום מייצר חלבונים עשויה לשפוך אור על הקשר שבין פגמים שונים הנוצרים בחלבונים ובין התחוללותן של מחלות שונות“
+  - [משרד החינוך, עדה יונת](https://pop.education.gov.il/tchumey_daat/chemistry/high-school/pedagogy/Ada-Yonath) · שורה 4 · confirmed
+- **c51** יונת מספרת שזיהו באזור בריבוזום המודרני שנראה כשריד של המנגנון הקדום ליצירת קשרים פפטידיים, שהוליד את החיים.
+  - ציטוט: „We have identified a region within the contemporary ribosome that seems to be the vestige of the primordial apparatus for producing peptide bonds and essentially giving rise to life.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 13 · confirmed
+- **c61** לפי בריטניקה, יונת זכתה גם בפרס לואיזה גרוס הורוביץ ב-2005, בפרס פאול ארליך ולודוויג דרמשטטר ב-2007 ובפרס אלברט איינשטיין למדע ב-2008.
+  - ציטוט: „she received numerous other honours and awards throughout her career, including the Louisa Gross Horwitz Prize for Biology or Biochemistry in 2005, the Paul Ehrlich and Ludwig Darmstaedter Prize in 2007, and the Albert Einstein World Award of Science in 2008“
+  - [Encyclopaedia Britannica, Ada Yonath](https://www.britannica.com/biography/Ada-Yonath) · שורה 48 · confirmed
+- **c80** לפי בריטניקה, יונת נבחרה לאקדמיה הישראלית למדעים ולמדעים ב-2000 ולאקדמיה הלאומית האמריקאית למדעים ב-2003.
+  - ציטוט: „Yonath was elected a member of the Israel Academy of Sciences and Humanities in 2000 and the U.S. National Academy of Sciences in 2003.“
+  - [Encyclopaedia Britannica, Ada Yonath](https://www.britannica.com/biography/Ada-Yonath) · שורה 48 · confirmed
+- **c67** לפי ה-Forward, יונת סיפרה שכשהתקשרו אליה בנוגע לנובל חשבה שמישהו עושה ממנה צחוק.
+  - ציטוט: „received the phone call several days ago informing her that was shortlisted for the Nobel Prize in Chemistry, she thought someone was playing a joke on her.“
+  - [The Forward, A Jewish Nobel Prize Winner's Gift to Girls](https://forward.com/life/116364/a-jewish-nobel-prize-winners-gift-to-girls) · שורה 3 · confirmed
+- **c54** לפי ynet, יונת חולקת עם שטייץ ורמאקרישנן פרס של 10 מיליון קרונות שוודיות.
+  - ציטוט: „עדה יונת תחלוק פרס בגובה של 10 מיליון קרונות שבדיות“
+  - [ynet](https://www.ynet.co.il/articles/0,7340,L-3786652,00.html) · שורה 4 · confirmed
+- **c52** לפי מכון ויצמן, פרס נובל בכימיה הוענק ב-10 בדצמבר לפרופ' עדה יונת ממכון ויצמן למדע.
+  - ציטוט: „The Nobel Prize in Chemistry was awarded on December 10 to Prof. Ada Yonath of the Weizmann Institute of Science.“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 10 · confirmed
+- **c55** לפי מכון ויצמן, יונת היא האישה הראשונה שזוכה בנובל בכימיה בתוך 45 שנים.
+  - ציטוט: „Prof. Yonath is the first woman to receive a Nobel Prize in Chemistry in the past 45 years“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 10 · confirmed
+- **c56** לפי ynet, יונת היא האזרח הישראלי התשיעי שזכה בפרס נובל והמדען החמישי.
+  - ציטוט: „עדה יונת היא האזרח הישראלי התשיעי הזוכה בפרס נובל, והמדען החמישי בסך הכל.“
+  - [ynet](https://www.ynet.co.il/articles/0,7340,L-3786652,00.html) · שורה 13 · confirmed
+- **c64** יונת מספרת שהענקת פרס נובל חשפה את הריבוזום לציבור, עוררה עניין מדעי אמיתי והלהיבה את דמיונם של צעירים רבים.
+  - ציטוט: „Awarding the Nobel Prize exposed the ribosome to the public. It stimulated true scientific interest and turned on the imagination of many youngsters.“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 14 · confirmed
+- **c65** יונת מספרת שבגלל שיערה המתולתל נולד בישראל פתגם חדש על ראש מלא ריבוזומים.
+  - ציטוט: „As I have curly hair, there is a new saying in Israel“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 14 · confirmed
+- **c66** לפי מכון ויצמן, בכנס בירדן ניגשה אל יונת חוקרת איראנית צעירה עם כיסוי ראש כדי לחבק אותה ולספר כמה סיפור חייה חשוב לה.
+  - ציטוט: „a headscarfed young researcher who only wanted a minute to hug Yonath and tell how much her life story meant to her, an Iranian woman.“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 44 · confirmed
+- **c23** יונת מספרת שהתחזיות הפסימיות על המחקר הוכחו כשגויות: הריבוזומים חיים ובועטים, וכך גם היא.
+  - ציטוט: „Indeed, to my satisfaction, these predictions were proven wrong, the ribosomes are alive and kicking (so am I)“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 12 · confirmed
+- **c72** לפי אתר פרס נובל, עדה יונת הלכה לעולמה ב-31 באוגוסט 2026.
+  - ציטוט: „Ada Yonath passed away on 31 August 2026.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 32 · confirmed
+- **c34** לפי אתר פרס נובל, בתחילת שנות ה-80 הצליחה יונת לגבש חיידק תרמופילי בשם Geobacillus stearothermophilus.
+  - ציטוט: „In the early 1980s, Yonath finally managed to crystallise a thermophile bacteria known as Geobacillus stearothermophilus.“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 23 · confirmed
+- **c35** לפי בריטניקה, יונת ביצעה את המחקרים המוקדמים באמצעות ריבוזומים מהחיידק Bacillus stearothermophilus.
+  - ציטוט: „She conducted these early studies using ribosomes from the bacterium Bacillus stearothermophilus.“
+  - [Encyclopaedia Britannica, Ada Yonath](https://www.britannica.com/biography/Ada-Yonath) · שורה 46 · confirmed
+- **c29** לפי יונת, שיטת ההכנה של ריבוזום בר-גיבוש פותחה במכון ויצמן על ידי פרופ' עדה זמיר, רות מיסקין ודייוויד אליסון.
+  - ציטוט: „had been developed at the Weizmann Institute by Prof. Ada Zamir, Ruth Miskin and David Ellison“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 8 · confirmed
+- **c30** לפי מכון ויצמן, שיטת ההכנה של ריבוזום בר-גיבוש פותחה במכון על ידי עדה זמיר, רות מיסקין, נחום סוננברג, דייוויד אלסון ומאיר וילצ'ק.
+  - ציטוט: „had been developed at the Weizmann Institute by Profs. Ada Zamir, Ruth Miskin, Nahum Sonenberg, David Elson and Meir Wilchek“
+  - [מכון ויצמן, פרס נובל בכימיה 2009](https://heb.wis-wander.weizmann.ac.il/node/1616) · שורה 18 · confirmed
+- **c38** לפי אתר פרס נובל, יונת פיתחה את שיטת הקריו-ביו-קריסטלוגרפיה.
+  - ציטוט: „The answer was cryo-bio-crystallography. Yonath developed this method“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 24 · confirmed
+- **c69** יונת מספרת שהגילויים הם שיא של 20 שנות מחקר.
+  - ציטוט: „These discoveries are clearly a high point in 20 years of research“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 11 · confirmed
+- **c68** לפי דן שכטמן בישראל היום, יונת עמלה 15 שנה על הכנת דגם מבנה הריבוזום.
+  - ציטוט: „הקדישה את חייה למדע, פשוטו כמשמעו. 15 שנים עמלה על הכנת הדגם של מבנה הריבוזום“
+  - [ישראל היום](https://www.israelhayom.co.il/article/548393) · שורה 9 · confirmed
+- **c45** יונת מספרת שמאז פרסום הממצאים ב-Nature ב-2001 חשפו את אופן הפעולה של כמעט כל האנטיביוטיקות שמכוונות לריבוזום.
+  - ציטוט: „Since these findings were published in Nature, in 2001, we have revealed the means of action of almost all of the antibiotics that target the ribosome“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · שורה 11 · confirmed
+- **c46** לפי אתר פרס נובל, יונת הראתה כיצד פועלות יותר מ-20 אנטיביוטיקות.
+  - ציטוט: „Still at the Weizmann Institute, Yonath has gone on to demonstrate how more than 20 antibiotics function“
+  - [NobelPrize.org, Women Who Changed Science: Ada Yonath](https://nobelprize.org/womenwhochangedscience/stories/ada-yonath) · שורה 30 · confirmed
+- **c81** לפי אוניברסיטת גתה בפרנקפורט, עדה יונת והארי נולר קיבלו את פרס פאול ארליך ולודוויג דרמשטטר לשנת 2007.
+  - ציטוט: „Paul Ehrlich and Ludwig Darmstaedter Prize 2007“
+  - [Goethe University Frankfurt, Paul Ehrlich and Ludwig Darmstaedter Prize, 2007 laureates](https://www.uni-frankfurt.de/96892529/Preistr%C3%A4ger_2007?locale=en) · שורה 1 · confirmed
+- **c85** לפי המכלול, הפעלת קריסטלוגרפיה על ריבוזומים נחשבה קשה ואף בלתי אפשרית.
+  - ציטוט: „כאשר יונת החלה במחקר, מרבית המדענים סברו כי לא ניתן ליצור גבישים ממבנה כה מורכב ובלתי יציב כמו הריבוזום.“
+  - [i24NEWS: כתבה על פטירתה של עדה יונת](https://www.i24news.co.il/news/science-and-technology/artc-a4cd34d0) · שורה 8 · confirmed
+- **c87** לפי המכלול, היא פגשה בכנס מדעי את הנס גינטר ויטמן, נשיא מכון מקס פלנק לגנטיקה מולקולרית.
+  - ציטוט: „flew to a conference in Canada, where she met Hans Guenther Wittmann“
+  - [הידען (Hayadan): Translate a dream – Ada Yonath](https://hayadan.com/to-translate-a-dream-ada-yonath-0103102) · שורה 22 · confirmed
+- **c88** לפי המכלול, ב-2012 הביעה יונת חשש שחברות התרופות לא ישקיעו בפיתוח אנטיביוטיקה חדשה משיקולים כלכליים.
+  - ציטוט: „חברות התרופות לא אוהבות להשקיע במחקר ופיתוח של אנטיביוטיקת חדשות.“
+  - [הידען: עדה יונת בכנס Life Science Baltics בווילנה (13.9.2012)](http://www.hayadan.org.il/ada-yonath-vilnius-130912/) · שורה 7 · confirmed
+- **c89** לפי המכלול, ב-2012 הביעה יונת חשש שחברות התרופות לא ישקיעו בפיתוח אנטיביוטיקה חדשה משיקולים כלכליים.
+  - ציטוט: „אנשים לוקחים אנטיביוטיקה שבועיים שלושה, בעוד שיש תרופות אחרות לסכרת, לחץ דם, כולסטרול“
+  - [הידען: עדה יונת בכנס Life Science Baltics בווילנה (13.9.2012)](http://www.hayadan.org.il/ada-yonath-vilnius-130912/) · שורה 8 · confirmed
+- **c-aud-20261127-1** לפי מכון מקס פלנק לגנטיקה מולקולרית, היינץ-גינטר ויטמן, מחלוצי חקר הריבוזום, גייס את יונת, והיא עבדה איתו כמה שנים על גיבוש ריבוזומים ועל ניתוח מבנם.
+  - ציטוט: „He recruited Ada Yonath, who worked for several years with him on ribosome crystallization and structural analysis.“
+  - [Max Planck Institute for Molecular Genetics, History](https://www.molgen.mpg.de/history) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** אתר פרס נובל: יונת פיתחה את שיטת הקריו-ביו-קריסטלוגרפיה
+  - ציטוט: „The answer was cryo-bio-crystallography. Yonath developed this method“
+  - [NobelPrize.org, Women who changed science: Ada Yonath](https://www.nobelprize.org/womenwhochangedscience/stories/ada-yonath) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ פיתח את השיטה ב-1988, והוא ויונת שיתפו פעולה כדי ליישם אותה על גבישי ריבוזום
+  - ציטוט: „he and Yonath collaborated to show that this method allowed data collection from crystals of ribosomal subunits“
+  - [NobelPrize.org, V. Ramakrishnan, Nobel Lecture, 2009](https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** יונת מספרת שבסוף שנות ה-90 שברו את מחסום הרזולוציה היא וגם מי שהשתמשו במערכות הניסוי שלה, בזכות שיפורים בגבישים, במתקנים לגילוי עקיפת קרני רנטגן ובדרכים לקביעת הפאזות.
+  - ציטוט: „we as well as those who used our experimental systems succeeded in breaking the resolution barrier“
+  - [NobelPrize.org, אוטוביוגרפיה של עדה יונת](https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src2** NobelPrize.org, Women Who Changed Science: Ada Yonath · official · https://nobelprize.org/womenwhochangedscience/stories/ada-yonath
+- **src3** NobelPrize.org, אוטוביוגרפיה של עדה יונת · official · https://www.nobelprize.org/prizes/chemistry/2009/yonath/auto-biography/
+- **src4** Encyclopaedia Britannica, Ada Yonath · reference · https://www.britannica.com/biography/Ada-Yonath · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src5** NobelPrize.org, עובדות על עדה יונת · official · https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/
+- **src6** Encyclopedia.com, Yonath, Ada (Encyclopaedia Judaica) · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/yonath-ada
+- **src7** מכון ויצמן, פרס נובל בכימיה 2009 · organisation · https://heb.wis-wander.weizmann.ac.il/node/1616
+- **src8** משרד החינוך, עדה יונת · official · https://pop.education.gov.il/tchumey_daat/chemistry/high-school/pedagogy/Ada-Yonath
+- **src9** The Forward, A Jewish Nobel Prize Winner's Gift to Girls · press · https://forward.com/life/116364/a-jewish-nobel-prize-winners-gift-to-girls
+- **src10** ynet · press · https://www.ynet.co.il/articles/0,7340,L-3786652,00.html
+- **src11** ישראל היום · press · https://www.israelhayom.co.il/article/548393
+- **src12** Goethe University Frankfurt, Paul Ehrlich and Ludwig Darmstaedter Prize, 2007 laureates · official · https://www.uni-frankfurt.de/96892529/Preistr%C3%A4ger_2007?locale=en
+- **src13** i24NEWS: כתבה על פטירתה של עדה יונת · press · https://www.i24news.co.il/news/science-and-technology/artc-a4cd34d0
+- **src14** הידען (Hayadan): Translate a dream – Ada Yonath · press · https://hayadan.com/to-translate-a-dream-ada-yonath-0103102
+- **src15** הידען: עדה יונת בכנס Life Science Baltics בווילנה (13.9.2012) · press · http://www.hayadan.org.il/ada-yonath-vilnius-130912/
+- **src9001** Max Planck Institute for Molecular Genetics, History · organisation · https://www.molgen.mpg.de/history
+- **src9002** NobelPrize.org, Women who changed science: Ada Yonath · official · https://www.nobelprize.org/womenwhochangedscience/stories/ada-yonath
+- **src9003** NobelPrize.org, V. Ramakrishnan, Nobel Lecture, 2009 · official · https://www.nobelprize.org/uploads/2018/06/ramakrishnan_lecture.pdf
+
+## תמונות (21)
+
+- **m1** אישה מבוגרת ושיערה אפור ומתולתל מרצה ליד דוכן שעליו הכיתוב EPFL, ידה מורמת באמצע דיבור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ada_Yonath.jpg · Wikimedia Commons · קרדיט: Alain Herzog · רישיון: CC BY-SA 4.0
+- **m2** דיוקן של עדה יונת, אישה מבוגרת עם שיער אפור מתולתל וחולצה שחורה, שצולם בביקור באוניברסיטת קראלה בהודו ב-2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ada_E._Yonath.jpg · Wikimedia Commons · קרדיט: Hareesh N. Nampoothiri · רישיון: CC BY-SA 3.0
+- **m4** עדה יונת מדברת למיקרופונים במסיבת עיתונאים במשרד המדע והטכנולוגיה של ברזיל, ומאחוריה עומדים גברים בחליפות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ada_Yonath_0817111040_RNA6496Agencia_Brasil.JPG · Wikimedia Commons · קרדיט: Renato Araújo / ABr · רישיון: CC BY 3.0 br
+- **m5** עדה יונת מרצה ליד דוכן באולם גרהרד שמידט במכון ויצמן ברחובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Professor_Ada_E._Yonath_lecturing_at_the_Weizmann_Institute_of_Science%2C_2025_Israel_Wikipedians_Meetup.jpg · Wikimedia Commons · קרדיט: מקף־עברי · רישיון: CC BY-SA 4.0
+- **m6** דיוקן של עדה יונת, שצולם ב-16 בינואר 2013 בקרן המורשת הכימית בפילדלפיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ada_Yonath_2013_January_CHF.jpg · Wikimedia Commons · קרדיט: Staff photographer · רישיון: CC BY-SA 3.0
+- **m7** אישה מתולתלת מתבוננת במכשור מעבדה מתכתי, ובהשתקפות מאחוריה נראית דמות נוספת שלה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ada_Yonath_Weizmann_Institute_of_Science.jpg · Wikimedia Commons · קרדיט: Miki Koren, Weizmann Institute of Science · רישיון: CC BY-SA 3.0
+- **m8** עדה יונת במסיבת העיתונאים של זוכי פרס נובל בכימיה 2009 באקדמיה המלכותית השוודית למדעים, על רקע וילון אדום עם כתב יד זהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:AdaYonath.jpg · Wikimedia Commons · קרדיט: Nobel_Prize_2009-Press_Conference_KVA-03.jpg: Prolineserver (talk) derivative work: TheCuriousGnome (talk) · רישיון: CC BY-SA 3.0
+- **m9** עדה יונת במסיבת העיתונאים של פרס נובל 2009, ידה על לחיה והיא מביטה קדימה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-15.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m10** עדה יונת במסיבת העיתונאים של פרס נובל 2009, אצבעותיה על שפתיה והיא מביטה בריכוז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-17.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m11** עדה יונת במסיבת העיתונאים של פרס נובל 2009 מצלמת במצלמה קומפקטית שמסתירה חלק מפניה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-13.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m12** עדה יונת במסיבת העיתונאים של פרס נובל 2009, ידה מונחת על פניה והיא מחייכת קלות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-16.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m13** אירוע בפקולטה להנדסה ביוטכנולוגיה ומזון בטכניון, שבו עדה יונת יושבת ליד שולחן ואיש מדבר מאחורי הדוכן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Technion_DSC_8764_%2813319316694%29.jpg · Wikimedia Commons · קרדיט: Mark Nakasone from Haifa, Israel, Israel · רישיון: CC BY 2.0
+- **m19** מסיבת עיתונאים של זוכי פרס נובל 2009 באקדמיה המלכותית השוודית למדעים, עדה יונת יושבת בין שאר הזוכים ליד שולחן
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-02.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m20** עדה יונת יושבת בין שני זוכי פרס נובל בכימיה 2009 במסיבת עיתונאים באקדמיה המלכותית השוודית למדעים
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-03.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m21** עדה יונת יושבת ליד שולחן עם שלושה גברים, לפי הארכיון הרשקוביץ עם הפרופסורים אומן, צ'חנובר ויונת
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%97%D7%AA%D7%A0%D7%99_%D7%A4%D7%A8%D7%A1_%D7%A0%D7%95%D7%91%D7%9C.jpg · Wikimedia Commons · קרדיט: Hershkow · רישיון: CC BY-SA 4.0
+- **m22** עץ אלון בכיכר אדי בסגד שבהונגריה, "עץ המדעים", ועליו לוח זיכרון לזוכי פרס נובל, ובהם עדה יונת
+  - מקור: https://commons.wikimedia.org/wiki/File:Ady_Platz%2C_Baum_der_Wissenschaften%2C_2023_Szeged.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m23** לוח השיש של "עץ המדעים" בסגד, ועליו שמות תשעה זוכי פרס נובל, ובהם עדה יונת
+  - מקור: https://commons.wikimedia.org/wiki/File:Ady_Platz%2C_Baum_der_Wissenschaften%2C_Denkmal_von_Mih%C3%A1ly_Fritz%2C_2023_Szeged.jpg · Wikimedia Commons · קרדיט: Globetrotter19 · רישיון: CC BY-SA 4.0
+- **m25** קיר שמות ושביל בקמפוס מכון ויצמן ברחובות
+  - מקור: https://commons.wikimedia.org/wiki/File:120303_weizmann_institute_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m26** אולם תצוגה במרכז המבקרים ע"ש לוינסון במכון ויצמן, עם שולחנות מסך מגע
+  - מקור: https://commons.wikimedia.org/wiki/File:120309_weizmann_institute_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m27** חצר עם מזרקה ושבילים בקמפוס מכון ויצמן ברחובות
+  - מקור: https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8811.JPG · Wikimedia Commons · קרדיט: Deror_avi · רישיון: CC BY-SA 4.0
+- **m28** מעבר מקורה וצמחייה בין מבנים בקמפוס מכון ויצמן
+  - מקור: https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8940.JPG · Wikimedia Commons · קרדיט: Deror_avi · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m14** דב אלבוים מראיין את פרופ' עדה יונת בתוכנית של כאן חינוכית, לאחר זכייתה בפרס ישראל על עבודתה בנושא הריבוזומים ולפני זכייתה בפרס נובל. · https://www.youtube.com/watch?v=_gWtBZ82EL4 · כאן חינוכית
+- **m15** כתבה של כאן חדשות על חייה ופועלה של עדה יונת, כלת פרס נובל לכימיה, ביום הלווייתה בגיל 87. · https://www.youtube.com/watch?v=AujMu1iyCmM · כאן | חדשות - תאגיד השידור הישראלי
+- **m16** ראיון עם עדה יונת לרגל זכייתה בפרס א.מ.ת 2006 על מחקריה החלוציים בקביעת מבנה הריבוזום, בסרט של הארגון על עצמו. · https://www.youtube.com/watch?v=J2KUQtAbyts · EmetPrize
+- **m17** הרצאתה של עדה יונת באוניברסיטה הפתוחה על פרס נובל בכימיה 2009, שחלקה עם סטייץ ורמאקרישנן. · https://www.youtube.com/watch?v=xAxvq8lYowI · The Open University of Israel
+- **m18** פרופ' אפרים קציר ופרופ' חרמונה שורק מראיינים בכאן חינוכית את עדה יונת על חקר החלבון ועל ביולוגיה מבנית. · https://www.youtube.com/watch?v=ODEI_uyLmls · כאן חינוכית
+
+## מחלוקות (6)
+
+- באיזו דירה גדלה יונת, ועם כמה משפחות?
+  - יונת עצמה: דירה שכורה בת ארבעה חדרים, עם שתי משפחות נוספות ‹c1›
+  - אתר פרס נובל: המשפחה שכרה חדר אחד בדירה, עם שתי משפחות נוספות ‹c2›
+  - מכון ויצמן: דירה בת ארבעה חדרים, עם עוד שלוש משפחות ‹c3›
+- באיזה חיידק גובשו הריבוזומים הראשונים?
+  - אתר פרס נובל: Geobacillus stearothermophilus ‹c34›
+  - בריטניקה: Bacillus stearothermophilus ‹c35›
+- מי פיתח במכון ויצמן את שיטת הכנת הריבוזום לגיבוש?
+  - יונת: עדה זמיר, רות מיסקין ודייוויד אליסון ‹c29›
+  - מכון ויצמן: עדה זמיר, רות מיסקין, נחום סוננברג, דייוויד אלסון ומאיר וילצ'ק ‹c30›
+- כמה זמן נמשך המחקר?
+  - יונת: יותר משני עשורים ‹c17›
+  - יונת: הגילויים הם שיא של 20 שנות מחקר ‹c69›
+  - דן שכטמן בישראל היום: 15 שנה של עבודה על דגם מבנה הריבוזום ‹c68›
+- אופן הפעולה של כמה אנטיביוטיקות היא חשפה?
+  - יונת: כמעט כל האנטיביוטיקות שמכוונות לריבוזום ‹c45›
+  - אתר פרס נובל: יותר מ-20 אנטיביוטיקות ‹c46›
+  - אנציקלופדיה יודאיקה: יותר מתריסר משפחות של אנטיביוטיקה ‹c47›
+- מי פיתח את שיטת הקריו-קריסטלוגרפיה ששימשה לגבישי הריבוזום?
+  - אתר פרס נובל: יונת פיתחה את שיטת הקריו-ביו-קריסטלוגרפיה ‹c-aud-20261127-2›
+  - ונקטרמן רמאקרישנן בהרצאת הנובל שלו: הקון הופ פיתח את השיטה ב-1988, והוא ויונת שיתפו פעולה כדי ליישם אותה על גבישי ריבוזום ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לא ידוע באיזו שנה בדיוק התחיל המחקר על הריבוזום. ידוע רק שהתחיל בסוף שנות ה-70
+- לפי ynet, יונת חלקה עם שטייץ ורמאקרישנן פרס בגובה 10 מיליון קרונות שוודיות.
+
+## הערות מהדרך
+
+- מחלוקת d7 יושבה (settle 24.11): באיזו שנה זכתה בפרס דרמשטטר? · https://www.uni-frankfurt.de/96892529/Preistr%C3%A4ger_2007?locale=en
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: הביטוי 'שוטת הכפר' לא נמצא באף מקור שנבדק; יש לאתר מקור לספקנות כלפיה או להסיר את הניסוח מהכותרת.
+- מחלוקת שנרשמה במחקר: דף Jewish Virtual Library מציין שנות חיים 1932–2026 ופטירה ב-31.8.2026, בעוד נובל, Britannica וויקיפדיה מציינים לידה ב-22.6.1939; ידיעת הפטירה (i24 ו-Jewish Virtual Library) לא אומתה במקור נוסף.
+- מחלוקת שנרשמה במחקר: יונת עצמה מזכירה בקורות חייה את תרומת עמיתים במכון ויצמן (עדה זמיר, רות מיסקין, דייוויד אליסון) לשיטת הגבשה; הפרס חולק עם רמקרישנן וסטייץ.

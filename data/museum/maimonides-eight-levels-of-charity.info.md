@@ -1,0 +1,298 @@
+# דף מידע: הרמב״ם מדרג שמונה מעלות בצדקה, ובראשן: לחזק את העני עד שלא יצטרך לבריות
+
+`maimonides-eight-levels-of-charity` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (53)
+
+- **c39** באתר חב״ד מוצג הרמב״ם כרבי משה בן מימון, ומפורסמת תרגומו של אליהו טוגר למשנה תורה.
+  - ציטוט: „By Rabbi Moshe ben Maimon ("Maimonides"); translated by Eliyahu Touger“
+  - [Chabad.org, Writings by Maimonides](https://www.chabad.org/library/article_cdo/aid/889863/jewish/Writings-by-Maimonides.htm) · שורה 159 · confirmed
+- **c40** באתר חב״ד נכתב שהרמב״ם הוא המפורסם בחכמי ימי הביניים היהודים ושינה את פני היהדות.
+  - ציטוט: „The most renowned of the Jewish medieval scholars, Maimonides indelibly changed the face of Judaism.“
+  - [Chabad.org, Writings by Maimonides](https://www.chabad.org/library/article_cdo/aid/889863/jewish/Writings-by-Maimonides.htm) · שורה 175 · confirmed
+- **c1** הרמב״ם במשנה תורה, הלכות מתנות עניים י:ז, מונה שמונה מעלות בצדקה, זו למעלה מזו, והמעלה הגדולה שאין למעלה ממנה היא החזקת ישראל שמך.
+  - ציטוט: „שמנה מעלות יש בצדקה זו למעלה מזו, מעלה גדולה שאין למעלה ממנה זה המחזיק ביד ישראל שמך ונותן לו מתנה או הלואה“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c2** לפי הרמב״ם, המעלה העליונה כוללת גם שותפות עם העני או מציאת מלאכה עבורו, כדי לחזק את ידו עד שלא יצטרך לשאול מן הבריות.
+  - ציטוט: „או עושה עמו שותפות או ממציא לו מלאכה כדי לחזק את ידו עד שלא יצטרך לבריות לשאול“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c30** במאמר של פיליפ ליברמן נכתב שסביב 1177 אחיו של הרמב״ם דוד נספה בים סוף, בעת שהרמב״ם היה בתהליך עלייה בהנהגת הקהילה היהודית המצרית בקהיר.
+  - ציטוט: „Around 1177, while Maimonides was rising in prominence as head of the Egyptian Jewish community in Cairo, his brother David perished in the Red Sea“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 3 · confirmed
+- **c31** לפי ליברמן, הלכות מתנות עניים פורסמו כמה שנים אחרי האסון, כחלק מחיבורו הגדול של הרמב״ם, משנה תורה.
+  - ציטוט: „published several years after the calamity as part of what he calls“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 4 · confirmed
+- **c42** לפי הידברות, הרמב״ם מפרט בהלכות מתנות עניים את שמונה מעלות הצדקה ומדרג אותן מהגבוהה אל הנמוכה.
+  - ציטוט: „הרמב"ם מפרט את שמונה מעלות הצדקה, כשהוא מדרג אותן מהמעלה הגבוהה ביותר ועד הנמוכה ביותר“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 10 · confirmed
+- **c38** פיליפ ליברמן הוא פרופסור ללימודי יהדות באוניברסיטת ונדרבילט.
+  - ציטוט: „PHILLIP I. LIEBERMAN is a professor of Jewish studies at Vanderbilt University.“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 34 · confirmed
+- **c34** ליברמן מציין שבמצרים של ימי הביניים שותפויות עסקיות היו הרחבה של יחסים אישיים ארוכי שנים ושל אמון רב.
+  - ציטוט: „In medieval Egypt, business partnerships were extensions of personal relationships, honed over long periods and only the result of great trust.“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 12 · confirmed
+- **c33** לדברי ליברמן, אחד מאבני הבסיס לדרך זו הוא שבגניזה הקהירית נמצאים מסמכים רבים המזהים אנשים מסוימים כמי שנמנים עם הנותנים ולא עם הלוקחים.
+  - ציטוט: „the Cairo Geniza contains many documents that identify certain individuals as“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 10 · confirmed
+- **c41** באתר חב״ד מצוטט הרמב״ם: שמונה מעלות צדקה, וגדולה שבהן היא תמיכה ביהודי באמצעות מתנה או הלוואה.
+  - ציטוט: „There are eight levels of charity, each greater than the next. The greatest level, above which there is no greater, is to support a fellow Jew by endowing him with a gift or loan“
+  - [Chabad.org, Writings by Maimonides](https://www.chabad.org/library/article_cdo/aid/889863/jewish/Writings-by-Maimonides.htm) · שורה 165 · confirmed
+- **c3** הרמב״ם מסתמך על הפסוק "והחזקת בו גר ותושב וחי עמך" ומפרש אותו כהחזקה בעני עד שלא יפול ויצטרך.
+  - ציטוט: „ועל זה נאמר והחזקת בו גר ותושב וחי עמך כלומר החזק בו עד שלא יפול ויצטרך“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c32** ליברמן מציין שהמעלה העליונה מוקדשת לא למי שנולד לעוני אלא למי שנפל לעוני.
+  - ציטוט: „the top spot is devoted not to one who was born into poverty, structurally, but to one who has“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 8 · confirmed
+- **c4** במעלה השנייה הנותן אינו יודע למי נתן והעני אינו יודע ממי לקח, והרמב״ם רואה בכך מצווה לשמה.
+  - ציטוט: „פחות מזה הנותן צדקה לעניים ולא ידע למי נתן ולא ידע העני ממי לקח, שהרי זו מצוה לשמה“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c5** הרמב״ם מביא כדוגמה את לשכת חשאים שהיתה במקדש, שבה נתנו הצדיקים בחשאי והעניים בני טובים התפרנסו ממנה בחשאי.
+  - ציטוט: „כגון לשכת חשאים שהיתה במקדש, שהיו הצדיקים נותנין בה בחשאי והעניים בני טובים מתפרנסין ממנה בחשאי“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c16** לפי התרגום, הרמב״ם מתאר את לשכת חשאים במקדש כמקום שבו הצדיקים נתנו בסתר והעניים מבתים אמידים התפרנסו בסתר.
+  - ציטוט: „the secret chamber which was in the Temple, to which the righteous would give secretly and from which the poor of the wealthy families would support themselves secretly“
+  - [Sefaria, שמונה מעלות בצדקה של הרמב״ם](https://voices.sefaria.org/sheets/117331) · שורה 6 · confirmed
+- **c29** לפי המאמר, הרמב״ם אומר שדומה למעלה השנייה הנותן לקופת צדקה כללית.
+  - ציטוט: „Maimonides explicitly indicates that “similar to [giving with mutual anonymity] is one who gives to the community chest for tzedakah.”“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 29 · confirmed
+- **c6** הרמב״ם קובע שאין לתת לקופה של צדקה אלא אם יודעים שהממונה עליה נאמן וחכם ויודע להנהיג כשורה.
+  - ציטוט: „אלא אם כן יודע שהממונה נאמן וחכם ויודע להנהיג כשורה“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c7** במעלה השלישית הנותן יודע למי נתן והעני אינו יודע ממי לקח, כגדולי החכמים שהשליכו מעות בפתחי העניים בסתר.
+  - ציטוט: „פחות מזה שידע הנותן למי יתן ולא ידע העני ממי לקח, כגון גדולי החכמים שהיו הולכין בסתר ומשליכין המעות בפתחי העניים“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c8** במעלה הרביעית העני יודע ממי לקח והנותן אינו יודע, כגדולי החכמים שצררו מעות בסדיניהם.
+  - ציטוט: „פחות מזה שידע העני ממי נטל ולא ידע הנותן, כגון גדולי החכמים שהיו צוררים המעות בסדיניהן ומפשילין לאחוריהן“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c17** לפי התרגום, גדולי החכמים קשרו כסף בסדינים והורידו אותם מאחוריהם והעניים באו ולקחו, כדי שלא ירגישו בושה.
+  - ציטוט: „who would bundle money in their sheets and lower them behind them and [then] the poor would come and take [the money], so that they would not feel embarrassment“
+  - [Sefaria, שמונה מעלות בצדקה של הרמב״ם](https://voices.sefaria.org/sheets/117331) · שורה 10 · confirmed
+- **c9** לפי הרמב״ם, בשיטה זו העניים באו ונטלו כדי שלא תהיה להם בושה.
+  - ציטוט: „ובאין העניים ונוטלין כדי שלא יהיה להן בושה“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c10** המעלה החמישית היא לתת לעני בידו לפני שישאל, והשישית היא לתת לו אחרי שישאל.
+  - ציטוט: „פחות מזה שיתן לו בידו קודם שישאל. פחות מזה שיתן לו אחר שישאל.“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c20** המעלה החמישית לפי התרגום היא לתת לעני בידו לפני שישאל.
+  - ציטוט: „Lower than that is when one gives it to him in his hand before he asks.“
+  - [Sefaria, שמונה מעלות בצדקה של הרמב״ם](https://voices.sefaria.org/sheets/117331) · שורה 12 · confirmed
+- **c11** המעלה השביעית היא לתת פחות מן הראוי בסבר פנים יפות, והשמינית והנמוכה היא לתת בעצב.
+  - ציטוט: „פחות מזה שיתן לו פחות מן הראוי בסבר פנים יפות. פחות מזה שיתן לו בעצב.“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 13 · confirmed
+- **c18** המעלה השביעית לפי התרגום היא נתינה של פחות מהראוי בסבר פנים יפות.
+  - ציטוט: „Lower than that is when he gives him less than what is fit, [but] with a pleasant demeanor.“
+  - [Sefaria, שמונה מעלות בצדקה של הרמב״ם](https://voices.sefaria.org/sheets/117331) · שורה 16 · confirmed
+- **c19** המעלה האחרונה לפי התרגום היא נתינה בעצב.
+  - ציטוט: „Lower than that is when he gives it to him sadly.“
+  - [Sefaria, שמונה מעלות בצדקה של הרמב״ם](https://voices.sefaria.org/sheets/117331) · שורה 18 · confirmed
+- **c43** הידברות מצטטת את הרמב״ם: הנותן לעני בפנים רעות מאבד את זכותו אפילו נתן אלף זהובים.
+  - ציטוט: „כל הנותן צדקה לעני בסבר פנים רעות ופניו כבושות בקרקע, אפילו נתן לו אלף זהובים אבד זכותו והפסידה“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 13 · confirmed
+- **c44** הידברות מצטטת את הרמב״ם שמי שאין בידו לתת יפייס את העני בדברים.
+  - ציטוט: „שאל העני ממך ואין בידך כלום ליתן לו - פייסהו בדברים“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 15 · confirmed
+- **c45** הידברות מצטטת את הרמב״ם שמי שכופה אחרים לתת צדקה שכרו גדול משכר הנותן.
+  - ציטוט: „הכופה אחרים ליתן צדקה ומעשה אותן, שכרו גדול משכר הנותן“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 17 · confirmed
+- **c46** לפי הידברות, הצדקה הגבוהה ביותר מסייעת לאדם להתפרנס בכבוד ולהפוך לעצמאי בלי להזדקק לעזרת אחרים בעתיד.
+  - ציטוט: „הצדקה הגבוהה ביותר היא לסייע לאדם באופן שיאפשר לו להתפרנס בכבוד ולהפוך לעצמאי, מבלי להזדקק לעזרת אחרים בעתיד.“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 21 · confirmed
+- **c47** לפי הידברות, זו צדקה שמבקשת לפתור את שורש הבעיה ולא רק את הסימפטומים.
+  - ציטוט: „זוהי צדקה המבקשת לפתור את שורש הבעיה ולא רק את הסימפטומים.“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 133 · confirmed
+- **c48** הידברות מביאה דוגמה מעשית לעזרה בדרגה העליונה: סיוע במציאת עבודה באמצעות קשרים אישיים או מקצועיים.
+  - ציטוט: „סיוע במציאת עבודה באמצעות קשרים אישיים או מקצועיים.“
+  - [Hidabroot, article on the laws of charity](https://www.hidabroot.org/article/1209052) · שורה 26 · confirmed
+- **c21** לפי הרמב״ם כפי שמצוטט במאמר, המעלה העליונה היא תמיכה ביהודי הנופל, לפני שיהפוך לתלוי בבקשת עזרה.
+  - ציטוט: „The highest level of all is the one who supports the hand of a Jew who is falling and gives to him“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 31 · confirmed
+- **c22** המאמר מדגיש שהמעלה העליונה היא צדקה מונעת, ושהדרכים המנויות בה — מתנה, הלוואה, שותפות והעסקה — מסודרות בסדר עולה של ביטחון.
+  - ציטוט: „The specific implementations — gifts, loans, partnerships, employment — are listed in increasing order of the level of security each affords.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 33 · confirmed
+- **c23** המאמר טוען שמתנה עלולה להיגמר, אבל הלוואה גדולה יותר ועשויה לממן עסק, ושותפות עלולה להיכשל.
+  - ציטוט: „A gift can run out; a loan would be for a larger amount, and might finance a business; a partnership might fail“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 33 · confirmed
+- **c35** ליברמן מצביע על כך שהמעלה העליונה מקובלת לעיתים כקריקטורה בהשוואה למשל "תן לאדם דג".
+  - ציטוט: „This highest level of charity is often caricatured as“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 6 · confirmed
+- **c36** לפי ליברמן, ספר הלכות מתנות עניים אינו עוסק בהכחדת העוני אלא ביחס מלא חמלה ודחיפות לעניים.
+  - ציטוט: „Laws of Gifts to the Poor is concerned not with how to end poverty for good, or even how to move those born into it out of it“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 23 · confirmed
+- **c37** ליברמן מצטט מחקר של פלטפורמת ERIN בפיטסבורג על 1.1 מיליון הפניות, לפיו המלצות אישיות מניבות מועמדים איכותיים.
+  - ציטוט: „according to a study of 1.1 million referrals by ERIN, an employee-referral platform in Pittsburgh, personal referrals make high-quality candidates“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · שורה 26 · confirmed
+- **c12** הדף מצטט את הרמב״ם, משנה תורה, הלכות מתנות עניים י:ז, ומפנה להשוואה אל שולחן ערוך, יורה דעה רמ״ט.
+  - ציטוט: „Rambam, Mishneh Torah, Laws of Gifts to the Poor 10:7 (cf. Shulchan Aruch, Yoreh Deah, 249: 6-13)“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 1 · confirmed
+- **c13** הדף מפרסם את הרמב״ם בתרגום של AJWS ושואל איזה תפקיד ממלאת הבושה בסולם המעלות.
+  - ציטוט: „1. In Rambam's ladder of giving, what role does shame play in his hierarchy?“
+  - [Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7](https://www.sefaria.org.il/sheets/115340) · שורה 19 · confirmed
+- **c26** המאמר מבקר את המעלה השנייה, שבה אף אחד מהצדדים אינו מכיר את השני, וטוען שהיא חוזרת על פרשנות שאולי אינה נכונה.
+  - ציטוט: „The second level, where neither the donor nor the recipient know each other, however, repeats what may be an incorrect interpretation.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 23 · confirmed
+- **c27** המאמר טוען שבחברה בלתי אישית אנונימיות עלולה להחריף את בעיות העוני.
+  - ציטוט: „In a depersonalized society, lacking the strong network of personal relationships that once served as a social safety net, anonymity can exacerbate the problems of poverty.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 27 · confirmed
+- **c28** המאמר מציין בעיה נוספת בנתינה אנונימית: היא מחזקת הססנות לדבר על תפקיד הכסף בחברה.
+  - ציטוט: „Another problem with anonymous giving is that it feeds into a sense of reticence about discussing the role of money in our society.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 28 · confirmed
+- **c24** לדעת המאמר, ההסבר המקובל כמעט בכל מקום הוא שנותן בעצב הוא מי שאינו רוצה לתת או נותן בחוסר רצון.
+  - ציטוט: „The nearly universal explanation of this passage is that a person who gives out of sadness is one who is unwilling to give, or who gives grudgingly.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 13 · confirmed
+- **c25** המאמר מציע פרשנות אחרת: אולי הנותן בעצב עצוב על מצבם של העניים ונותן רק כשהוא נרגש.
+  - ציטוט: „One who gives out of sadness may be sad at the plight of the poor, and give only when moved to sadness.“
+  - [MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading](https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/) · שורה 15 · confirmed
+- **c57** המעלה העליונה: לעזור לעני להיות עצמאי
+  - ציטוט: „מַעֲלָה גְּדוֹלָה שֶׁאֵין לְמַעְלָה מִמֶּנָּה זֶה הַמַּחֲזִיק בְּיַד יִשְׂרָאֵל שֶׁמָּךְ וְנוֹתֵן לוֹ מַתָּנָה אוֹ הַלְוָאָה“
+  - [Sefaria: משנה תורה, הלכות מתנות עניים י׳:ז׳ (דף מקורות: שמונה מעלות בצדקה של הרמב״ם)](https://chiburim.sefaria.org.il/sheets/117331?set-language-cookie=) · שורה 3 · confirmed
+- **c58** המעלה העליונה: לעזור לעני להיות עצמאי
+  - ציטוט: „כדי לחזק את ידו עד שלא יצטרך לבריות לשאול“
+  - [כיפה: פרשת אמור – שבת פעמונים](https://www.kipa.co.il/יהדות/פרשת-השבוע/פרשת-אמור/%d7%a4%d7%90%d7%94-2010/?amp=1) · שורה 10 · confirmed
+- **c60** לפי הרמב״ם, הרמה הגבוהה היא מתנה, הלוואה או שותפות שיביאו את המקבל לעצמאות.
+  - ציטוט: „המחזיק ביד ישראל שֶׁמָּךְ ונותן לו מתנה או הלוואה, או עושה עמו שותפות, או ממציא לו מלאכה“
+  - [כיפה: פרשת אמור – שבת פעמונים](https://www.kipa.co.il/יהדות/פרשת-השבוע/פרשת-אמור/%d7%a4%d7%90%d7%94-2010/?amp=1) · שורה 10 · confirmed
+- **c61** לפי הרמב״ם, הרמה הגבוהה היא מתנה, הלוואה או שותפות שיביאו את המקבל לעצמאות.
+  - ציטוט: „כדי לחזק את ידו עד שלא יצטרך לבריות לשאול“
+  - [כיפה: פרשת אמור – שבת פעמונים](https://www.kipa.co.il/יהדות/פרשת-השבוע/פרשת-אמור/%d7%a4%d7%90%d7%94-2010/?amp=1) · שורה 10 · confirmed
+- **c-aud-20261127-1** פיליפ ליברמן (Sapir): דוד נספה בסביבות 1177, והלכות מתנות עניים פורסמו כמה שנים אחרי כן
+  - ציטוט: „published several years after the calamity“
+  - [Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025](https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ספריית פוזן: דוד מת בסביבות 1177, והוא פרנס את אחיו בתקופה שבה כתב את משנה תורה, כלומר מותו חל בזמן הכתיבה
+  - ציטוט: „David supported his scholarly brother during the period when he was writing the Mishneh Torah.“
+  - [The Posen Library of Jewish Culture and Civilization, David ben Maymūn](https://www.posenlibrary.com/node/12460) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** האנציקלופדיה יודאיקה (בספרייה היהודית הווירטואלית): דוד טבע בשנה שאחרי 1168, ומשנה תורה חובר ב-1180
+  - ציטוט: „His brother David drowned in the Indian Ocean while on a business trip.“
+  - [Jewish Virtual Library (Encyclopaedia Judaica), Moses Maimonides](https://www.jewishvirtuallibrary.org/maimonides-moses) · audit 2026-11-27 · confirmed
+
+## מקורות (10)
+
+- **src1** Chabad.org, Writings by Maimonides · organisation · https://www.chabad.org/library/article_cdo/aid/889863/jewish/Writings-by-Maimonides.htm
+- **src2** Sefaria, Rambam Mishneh Torah, Laws of Gifts to the Poor 10:7 · press · https://www.sefaria.org.il/sheets/115340
+- **src4** Sapir Journal, Phillip Lieberman, Jewish Masterpiece: Laws of Gifts to the Poor, 2025 · press · https://sapirjournal.org/money/2025/jewish-masterpiece-laws-of-gifts-to-the-poor/
+- **src5** Hidabroot, article on the laws of charity · press · https://www.hidabroot.org/article/1209052
+- **src6** Sefaria, שמונה מעלות בצדקה של הרמב״ם · press · https://voices.sefaria.org/sheets/117331
+- **src7** MyJewishLearning, Maimonides' Eight Levels: A Contemporary Reading · press · https://www.myjewishlearning.com/article/maimonides-eight-levels-a-comtemporary-reading/
+- **src8** Sefaria: משנה תורה, הלכות מתנות עניים י׳:ז׳ (דף מקורות: שמונה מעלות בצדקה של הרמב״ם) · reference · https://chiburim.sefaria.org.il/sheets/117331?set-language-cookie=
+- **src9** כיפה: פרשת אמור – שבת פעמונים · press · https://www.kipa.co.il/יהדות/פרשת-השבוע/פרשת-אמור/%d7%a4%d7%90%d7%94-2010/?amp=1
+- **src9001** The Posen Library of Jewish Culture and Civilization, David ben Maymūn · reference · https://www.posenlibrary.com/node/12460
+- **src9002** Jewish Virtual Library (Encyclopaedia Judaica), Moses Maimonides · reference · https://www.jewishvirtuallibrary.org/maimonides-moses
+
+## תמונות (41)
+
+- **m1** פסל ברונזה של הרמב״ם יושב ובידו ספר, על בסיס אבן בקורדובה, ספרד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ben_Maim%C3%B3nides._C%C3%B3rdoba%2C_Espa%C3%B1a-eue.jpg · Wikimedia Commons · קרדיט: Lmbuga (Luis Miguel Bugallo Sánchez) · רישיון: CC BY-SA 4.0
+- **m2** תקריב לפני פסל הרמב״ם מברונזה בקורדובה: פנים מזוקנות וכובע גדול.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonides_statue_-_Cordoba.jpg · Wikimedia Commons · קרדיט: David Baron · רישיון: CC BY-SA 2.0
+- **m3** פסל הרמב״ם בקורדובה, ובסמוך אליו פנס רחוב וקיר צהבהב.
+  - מקור: https://commons.wikimedia.org/wiki/File:10488_Cordoba_11_Jewish_Quarter_Maimonides_%2811967548236%29.jpg · Wikimedia Commons · קרדיט: Howard Lifshitz from Buffalo Grove, ILUSA · רישיון: CC BY 2.0
+- **m4** פסל הרמב״ם בקורדובה מלפנים, על בסיס אבן ועליו שלט וכתובת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Statue_of_Maimonides_-_C%C3%B3rdoba.JPG · Wikimedia Commons · קרדיט: José Luiz · רישיון: CC BY-SA 3.0
+- **m5** פסל הרמב״ם מברונזה בסמטה בקורדובה, של הפסל אמדאו רואיס אולמוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonides_Memorial-C%C3%B3rdoba-2.jpg · Wikimedia Commons · קרדיט: Yair Haklai · רישיון: CC BY-SA 3.0
+- **m6** פסל הרמב״ם בקורדובה בסמטה לבנה, ומעליו צמחייה מטפסת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Statue_of_Maimonides_%286113309216%29.jpg · Wikimedia Commons · קרדיט: Andrew Wilkinson from London · רישיון: CC BY-SA 2.0
+- **m7** פסל הרמב״ם בקורדובה מלפנים, ליד פנס ודלת עץ אדומה.
+  - מקור: https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_-_Maim%C3%B3nides_3.jpg · Wikimedia Commons · קרדיט: Zarateman · רישיון: CC0
+- **m8** תקריב של פסל הרמב״ם בקורדובה: דמות יושבת ובידה ספר.
+  - מקור: https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_-_Maim%C3%B3nides_2.jpg · Wikimedia Commons · קרדיט: Zarateman · רישיון: CC0
+- **m9** פסל הרמב״ם בקורדובה מלפנים, מעל בסיס האבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonides_Memorial-C%C3%B3rdoba.jpg · Wikimedia Commons · קרדיט: Yair haklai · רישיון: CC BY-SA 3.0
+- **m10** פסל הרמב״ם בחצר קטנה בקורדובה העתיקה, ומאחוריו קירות לבנים וצמחייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Memorial_to_Maimonides%2C_old_Cordoba_%2829216433883%29.jpg · Wikimedia Commons · קרדיט: Richard Mortel from Riyadh, Saudi Arabia · רישיון: CC BY 2.0
+- **m11** פסל הרמב״ם מברונזה ברובע היהודי של קורדובה, ובו דמות יושבת ובידה ספר.
+  - מקור: https://commons.wikimedia.org/wiki/File:A_statue_of_Maimonides.jpg · Wikimedia Commons · קרדיט: Jerzy Kociatkiewicz · רישיון: CC BY-SA 2.0
+- **m12** פסל הרמב״ם בקורדובה מזווית צדדית, ועליו עלי יסמין לבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Estatua_de_Maim%C3%B3nides_%28C%C3%B3rdoba%29.jpg · Wikimedia Commons · קרדיט: Jl FilpoC · רישיון: CC BY-SA 4.0
+- **m13** פסל הרמב״ם ברובע היהודי של קורדובה, מול דלת עץ אדומה.
+  - מקור: https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba-Juder%C3%ADa-Maim%C3%B3nides-20110917.jpg · Wikimedia Commons · קרדיט: Daniel Villafruela · רישיון: CC BY-SA 3.0
+- **m14** פסל הרמב״ם ברובע היהודי של קורדובה, מול קיר לבן וקיר צהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:10487_Cordoba_10_Jewish_Quarter_Maimonides_%2811967550126%29.jpg · Wikimedia Commons · קרדיט: Howard Lifshitz from Buffalo Grove, ILUSA · רישיון: CC BY 2.0
+- **m20** קבר הרמב״ם בטבריה, יוני 2023: מצבה מכוסה בד כהה, ומתפלל יושב לידה.
+  - מקור: https://commons.wikimedia.org/wiki/File:20230627TEVARIARAMBAM.jpg · Wikimedia Commons · קרדיט: Moriah Levin · רישיון: CC BY-SA 4.0
+- **m21** דף בכתב ידו של הרמב״ם מגניזת קהיר, המאה ה-12, בתערוכה במכון העולם הערבי בפריז.
+  - מקור: https://commons.wikimedia.org/wiki/File:Commentary_on_the_Mishnah_Torah_%2852050395658%29.jpg · Wikimedia Commons · קרדיט: Herman Pijpers · רישיון: CC BY 2.0
+- **m23** פסל גבס של הרמב״ם עם טורבן וזקן, בתצלום ארכיוני ישן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonides_crop1.jpg · Wikimedia Commons · קרדיט: Monozigote · רישיון: CC0
+- **m25** חתימת הרמב״ם בכתב ידו, בכתב יד ממצרים של המאה ה-12 שבספריית בודליאנה באוקספורד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maimonidessign.jpg · Wikimedia Commons · קרדיט: w:Maimonides · רישיון: Public domain
+- **m26** עמוד מעוטר מ״היד החזקה״ בכתב יד משנת 1472 שבמוזיאון הבריטי, בדפוס צבעוני משנת 1904.
+  - מקור: https://commons.wikimedia.org/wiki/File:Manuscript_of_Moses_Maimonides._Colour_photogravure%2C_1904._Wellcome_V0003790.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m27** דף בכתב ידו של הרמב״ם, ביהודית-ערבית באותיות עבריות, בספריית אוניברסיטת קיימברידג׳.
+  - מקור: https://commons.wikimedia.org/wiki/File:Manuscript_page_by_Maimonides_Arabic_in_Hebrew_letters.jpg · Wikimedia Commons · קרדיט: Cambridge University Library · רישיון: Public domain
+- **m28** דיוקן הרמב״ם בטורבן ובשרשרת עם מדליון, תחריט מודפס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Moses_Maimonides._Photogravure._Wellcome_V0003789.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m29** דיוקן הרמב״ם בתוך מדליון עם סרטים, תחריט מתוך Thesaurus antiquitatum sacrarum.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif · Wikimedia Commons · קרדיט: Blaisio Ugolino · רישיון: Public domain
+- **m31** עמוד מכתב יד של משנה תורה, ובשורה התחתונה חתימת הרמב״ם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Signature_of_Maimonides_from_Misneh_Torah_Wellcome_M0004209.jpg · Wikimedia Commons · קרדיט: Moshe ben Maimon · רישיון: CC BY 4.0
+- **m32** ציור קיר של סולומון סוזה בשוק מחנה יהודה בירושלים, ובו פנים עם טורבן על תריס חנות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Solomon_Souza_in_Mahane_Yehuda_Market_-_Rambam.jpg · Wikimedia Commons · קרדיט: Nizzan Cohen · רישיון: CC BY 4.0
+- **m33** משנה תורה בכתב יד מעוטר: הועתק בספרד ועוטר בפרוג׳ה, כ-1400, הספרייה הלאומית בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Spanish_Mishneh_Torah_manuscript.jpg · Wikimedia Commons · קרדיט: Maimonides (text); Isaac (copist), Matteo di Ser Cambio (illumination) · רישיון: Public domain
+- **m34** שבר מגניזת קהיר ובו מילים בערבית ובתרגומן הרומאנסי באותיות עבריות, שיוחס לרמב״ם.
+  - מקור: https://commons.wikimedia.org/wiki/File:T-S_NS_163.57.jpg · Wikimedia Commons · קרדיט: Maimonides · רישיון: Public domain
+- **m35** הבד המכסה את קבר הרמב״ם בטבריה, עם הכתובת ״ממשה עד משה לא קם כמשה״.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tomb_marker_of_Rabbi_Moses_ben_Maimon.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m36** מבט אל הגבעות ואל העיר טבריה מאזור קברי טבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%91%D7%98%D7%91%D7%A8%D7%99%D7%94_%D7%A7%D7%91%D7%A8_%D7%94%D7%A8%D7%9E%D7%91%27%D7%9D_Maimonides%27_tomb.jpg · Wikimedia Commons · קרדיט: שי2 · רישיון: CC BY-SA 4.0
+- **m37** חגיגת סיום לימוד הרמב״ם היומי, תש״ע, בירושלים: אולם מלא ובימה עם שלט.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%9D_%D7%94%D7%A8%D7%9E%D7%91%D7%9D_%D7%AA%D7%A9%D7%A2.JPEG · Wikimedia Commons · קרדיט: יוסי פורמנסקי · רישיון: CC BY-SA 3.0
+- **m39** הכניסה לקבר הרמב״ם בטבריה: גג לבן מחודד ושלט הכוונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A7%D7%91%D7%A8_%D7%94%D7%A8%D7%9E%D7%91%D7%9D_Maimonides_tomb.jpg · Wikimedia Commons · קרדיט: שי2 · רישיון: CC BY-SA 4.0
+- **m41** פתח בית הכנסת של הרמב״ם בקהיר: דלת ברזל מעוטרת ומעליה לוחות הברית וכתובת.
+  - מקור: https://commons.wikimedia.org/wiki/File:By_ovedc_-_Synagogue_of_Moses_Maimonides_-_2.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m42** חצר בית הכנסת של הרמב״ם בקהיר: קירות אבן, דלת עץ ופנסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:By_ovedc_-_Synagogue_of_Moses_Maimonides_-_3.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m43** פתח וחצר מרוצפת בבית הכנסת של הרמב״ם בקהיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:By_ovedc_-_Synagogue_of_Moses_Maimonides_-_4.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m44** חזית בית הכנסת של הרמב״ם בקהיר: חלונות קשתיים וגדר שחורה.
+  - מקור: https://commons.wikimedia.org/wiki/File:By_ovedc_-_Synagogue_of_Moses_Maimonides_-_7.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m45** בית הכנסת של הרמב״ם בקהיר, ומאחוריו צריח מסגד.
+  - מקור: https://commons.wikimedia.org/wiki/File:By_ovedc_-_Synagogue_of_Moses_Maimonides_-_8.jpg · Wikimedia Commons · קרדיט: Ovedc · רישיון: CC BY-SA 4.0
+- **m49** כרך מודפס פתוח של משנה תורה בתערוכה במוזיאון היהודי בהונגריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hungarian_Jewish_Museum%2C_Halakha-2.jpg · Wikimedia Commons · קרדיט: Szilas · רישיון: Public domain
+- **m51** שבר מכתב יד של משנה תורה עם מגיד משנה, שנמצא בכריכת ספר מאיטליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Italy_M58_18_1567-3.jpg · Wikimedia Commons · קרדיט: Yale Law Library · רישיון: CC BY 2.0
+- **m52** הספר הראשון של משנה תורה בכתב יד מדרום גרמניה, 1310, עם מסגרת מעוטרת וחיות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishneh_Torah%2C_manuscript.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m53** שני כרכים מהסדרה ״רמב״ם לעם״ של מוסד הרב קוק: משנה תורה והקדמות לפירוש המשנה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_La%27am.jpg · Wikimedia Commons · קרדיט: Biegel · רישיון: CC BY-SA 4.0
+- **m54** סדרת ״רמב״ם לעם״ של מוסד הרב קוק, 20 כרכים על מדף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_Laam_full_set.jpg · Wikimedia Commons · קרדיט: Biegel · רישיון: CC BY-SA 4.0
+- **m55** עמוד ראשון של כתב יד מעוטר של משנה תורה, בצילום שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Mishneh_Torah_of_Maimonides%3B_folio_1_Wellcome_M0006559.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m15** שיעור בסדרת הרמב״ם היומי על הלכות מתנות עניים פרק י׳, העוסק בשמונה מעלות הצדקה. · https://www.youtube.com/watch?v=lLF8S7xSRfw · כל התורה לכל יהודי
+- **m16** שיעור על הלכות מתנות עניים פרקים ח–י, ובהם הצגת שמונה המעלות והמעלה העליונה של החזקת היד בהלוואה או בשותפות. · https://www.youtube.com/watch?v=Zdo5NsbWWwo · לראות | הגאולה במציאות העולם עם הרב שמריה הראל
+- **m17** דברי הרב דוד סיד על צדקה, מתוך הרמב״ם הלכות מתנות עניים י:ז-ח, על שמונה המעלות. · https://www.youtube.com/watch?v=gqSEV2gcoBM · Adath Israel Toronto
+- **m18** עיון בשמונה מעלות הצדקה של הרמב״ם, ובהן הרעיון של עזרה שמקנה לעני עצמאות. · https://www.youtube.com/watch?v=XchmxQqWjzI · Alex Elkin
+- **m19** סרטון באנגלית בן עשר דקות על שמונה מעלות הצדקה של הרמב״ם, מהשלב הנמוך אל העליון. · https://www.youtube.com/watch?v=xZEd5xn8cMM · Everything Jewish - 10 Minutes at a Time
+
+## מחלוקות (3)
+
+- מה פירוש "לתת בעצב" במעלה האחרונה?
+  - לפי המאמר ב-MyJewishLearning, ההסבר המקובל כמעט בכל מקום הוא שמי שנותן בעצב אינו רוצה לתת, או נותן בלי רצון ‹c24›
+  - המאמר ב-MyJewishLearning מציע אפשרות אחרת: אולי הנותן עצוב על מצבם של העניים, ונותן רק כשהוא נרגש ‹c25›
+- האם נכון לפרש את המעלה השנייה כנתינה שבה שני הצדדים אינם מכירים זה את זה?
+  - הרמב״ם: הנותן אינו יודע למי נתן והעני אינו יודע ממי לקח, וזו מצווה לשמה ‹c4›
+  - המאמר ב-MyJewishLearning טוען שהקריאה הזאת חוזרת על פרשנות שאולי אינה נכונה ‹c26›
+- מתי נספה דוד אחי הרמב״ם, והאם זה היה לפני כתיבת משנה תורה או בזמן כתיבתו?
+  - פיליפ ליברמן (Sapir): דוד נספה בסביבות 1177, והלכות מתנות עניים פורסמו כמה שנים אחרי כן ‹c-aud-20261127-1›
+  - ספריית פוזן: דוד מת בסביבות 1177, והוא פרנס את אחיו בתקופה שבה כתב את משנה תורה, כלומר מותו חל בזמן הכתיבה ‹c-aud-20261127-2›
+  - האנציקלופדיה יודאיקה (בספרייה היהודית הווירטואלית): דוד טבע בשנה שאחרי 1168, ומשנה תורה חובר ב-1180 ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- הדף אינו יודע באיזו שנה בדיוק פורסמו הלכות מתנות עניים, רק שזה היה כמה שנים אחרי מות דוד, לפי ליברמן
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: Sources order the middle levels differently: the Jewish Virtual Library list reverses two middle levels compared with the Mishneh Torah text.
+- מחלוקת שנרשמה במחקר: Rabbi Yisrael Meir Kagan disputed the claim that loans and partnerships rank higher than outright charity.
+- מחלוקת שנרשמה במחקר: A commentator (Mabit, Kiryat Sefer) says the Torah explicitly requires the ranking only for the first level, and that the rest are rabbinic in origin.
+- מחלוקת שנרשמה במחקר: The 'deed' is a legal and ethical teaching, not an operation. I did not find documentation of a measured result for the poor, only its influence in halacha and teaching.

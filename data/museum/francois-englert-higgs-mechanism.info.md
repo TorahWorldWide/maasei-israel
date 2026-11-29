@@ -1,0 +1,336 @@
+# דף מידע: פרנסואה אנגלר, ילד יהודי שהוסתר בשואה, הסביר איך חלקיקים מקבלים מסה וזכה בנובל
+
+`francois-englert-higgs-mechanism` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (80)
+
+- **c1** אנגלר נולד ב-6 בנובמבר 1932 באטרבק (בבריסל) למשפחה של מהגרים יהודים מפולין.
+  - ציטוט: „He was born on 6 November 1932 in Etterbeek (Brussels), to a family of Jewish immigrants from Poland.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 3 · confirmed
+- **c44** האקדמיה המלכותית השוודית הכריזה ב-8 באוקטובר 2013 שאנגלר והיגס יחלקו את פרס נובל בפיזיקה על התיאוריה של האופן שבו חלקיקים רוכשים מסה.
+  - ציטוט: „François Englert and Peter W. Higgs are jointly awarded the Nobel Prize in Physics 2013 for the theory of how particles acquire mass.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 9 · confirmed
+- **c16** לפי CERN Courier, אנגלר ואחיו הבכור מארק היו ילדים נסתרים ומצאו מקלט בכפר, תוך סיכון רב למסתירים.
+  - ציטוט: „During World War II, François and his older brother Marc became enfants cachés – hidden children – finding refuge in the countryside at great risk to those who sheltered them.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 3 · confirmed
+- **c10** אנגלר סיפר שהוא, הוריו ואחיו שרדו את המלחמה בבלגיה.
+  - ציטוט: „My parents, my brother and I survived the war in Belgium.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 3 · confirmed
+- **c30** לפי PBS NOVA, ב-1964 פרסמו ברוט ואנגלר מאמר שתיאר דרך לשנות סוג של תיאוריות יאנג-מילס.
+  - ציטוט: „In 1964, Belgian physicists Robert Brout and Francois Englert published a paper describing a way to modify a class of so-called Yang-Mills theories.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 9 · confirmed
+- **c31** לפי PBS NOVA, בהוספת שדה אנרגיה חדש לתיאוריות הקיימות אפשר היה להקנות מסה לחלקיקים תת-אטומיים.
+  - ציטוט: „By adding a new field of energy to the existing theories, they found, they could give subatomic particles mass.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 9 · confirmed
+- **c37** ב-4 ביולי 2012 אושרה התיאוריה בגילוי חלקיק היגס במעבדת CERN.
+  - ציטוט: „On 4 July 2012, at the CERN laboratory for particle physics, the theory was confirmed by the discovery of a Higgs particle.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 12 · confirmed
+- **c54** לפי רויטרס, אנגלר הוא פרופסור יהודי בלגי באוניברסיטת תל אביב וניצול שואה.
+  - ציטוט: „Francois Englert, a Belgian Jewish professor at Tel Aviv University and a Holocaust survivor, won a share the Nobel Prize in physics.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 3 · confirmed
+- **c27** לפי Physics Today, ברוט ואנגלר היו הראשונים שפרסמו פתרון רלטיביסטי, ומאמרם הוגש ל-Physical Review Letters ב-26 ביוני 1964.
+  - ציטוט: „Brout and Englert were the first to publish a relativistic solution. Submitted to Physical Review Letters on 26 June 1964“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 15 · confirmed
+- **c57** לפי Jüdische Allgemeine, אנגלר מחזיק מ-1984 בקתדרת סאקלר בבית הספר לפיזיקה ואסטרונומיה באוניברסיטת תל אביב.
+  - ציטוט: „Seit 1984 hat Englert zudem die Sackler-Professur an der School of Physics and Astronomy an der Universität Tel Aviv inne.“
+  - [Jüdische Allgemeine, 2013](https://www.juedische-allgemeine.de/kultur/theoretiker-des-gottesteilchens) · שורה 6 · confirmed
+- **c2** לפי אנגלר, הוריו היגרו מפולין ב-1924 עם אחיו, שהיה אז בן כמה חודשים.
+  - ציטוט: „My parents emigrated from Poland in 1924 with my brother, who was a few months old.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 2 · confirmed
+- **c3** לפי אנגלר, הוריו הקימו חנות טקסטיל והגיעו לחיים סבירים עד שגרמניה הנאצית פלשה לבלגיה במאי 1940.
+  - ציטוט: „They worked hard, set up a textile shop and managed to reach a rather decent life when in May 1940, Nazi Germany invaded Belgium“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 2 · confirmed
+- **c4** אנגלר סיפר שנאלץ לענוד, כמו כל היהודים שלא יכלו להסתיר את זהותם, את טלאי הכוכב היהודי.
+  - ציטוט: „I was compelled to wear, as all Jews who could not hide their identity, the distinctive Star of David.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 2 · confirmed
+- **c5** לפי אנגלר, כמה חודשים לאחר מכן החלו הנאצים לגרש יהודים למחנות ריכוז שבהם נרצחו.
+  - ציטוט: „the Nazis started the deportation of Jews to concentration camps where they were murdered.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 2 · confirmed
+- **c6** אנגלר סיפר שהופרד מהוריו כדי להגדיל את סיכויי ההישרדות, וטופל בידי קמיל ולואיז ז'ורדן, בעלי בית קפה-מסעדה בלוסטן.
+  - ציטוט: „Separated from them to increase my chances of survival, I was taken care of by Camille and Louise Jourdan, the owners of a cafe-restaurant in Lustin“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 4 · confirmed
+- **c7** לפי אנגלר, הכומר ורנון הציג את המשפחה בפני תושבי הכפר כנוצרים, ואף הטביל אותו כדי שיוכל ללמוד בקולג' הקתולי.
+  - ציטוט: „he presented us to the village inhabitants as Christians; he went as far as baptising me so that I could attend the Catholic College“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 4 · confirmed
+- **c8** לפי אנגלר, הכומר רשם את אחיו, לבוש גלימת כמורה מזויפת, לבית ספר לסמינריסטים.
+  - ציטוט: „he enrolled my brother, dressed in a fake soutane, at a seminarist school as if preparing him for priesthood.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 4 · confirmed
+- **c11** לפי אנגלר, אנשים שלא הכירו אותם סייעו להם והסתירו אותם.
+  - ציטוט: „We were helped and hidden by people who did not even know us“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 3 · confirmed
+- **c9** לפי אנגלר, המשפחה ברחה מלוסטן בעקבות הלשנה, התאחדה באנביואה ושהתה שם עד סוף המלחמה.
+  - ציטוט: „our family, fleeing from Lustin after a denunciation, reunited and stayed to the end of the war“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 4 · confirmed
+- **c15** לפי אוניברסיטת צ'פמן, אנגלר שוחרר בידי הצבא האמריקאי באנביואה-רוז'יון, ובשנת 1998 מסר עדות למכון שואה של USC.
+  - ציטוט: „He was liberated by the U.S. Army at Annevoie-Rouillon, Belgium. In 1998, he gave his testimony to the USC Shoah Foundation Institute.“
+  - [Chapman University Holocaust Education blog, 11.10.2013](https://blogs.chapman.edu/holocaust-education/2013/10/11/chapman-universitys-nobel-prize-recipient-a-hidden-child-of-the-holocaust/) · שורה 2 · confirmed
+- **c12** אנגלר סיפר שהישרדות הוריו הוכתמה באובדן מוחלט של משפחתם הפולנית, שנרצחה בפולין בידי הנאצים הגרמנים.
+  - ציטוט: „Their survival was tragically marred by the complete disappearance of their Polish family, murdered in Poland by the German Nazis.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 5 · confirmed
+- **c17** לפי CERN Courier, זו הייתה חוויה טראומטית לילד כה צעיר, שאנגלר שמר לעצמו זמן רב.
+  - ציטוט: „For a child so young, it was a traumatic experience, which François long kept to himself.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 3 · confirmed
+- **c18** אנגלר סיפר שאחרי המלחמה זכרונות השנים הקודמות עוד רדפו את סיוטי שנתו, אך הוא תפקד היטב בבית הספר.
+  - ציטוט: „while memories of past years still haunted the nightmares of my sleep, I functioned well at school.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 6 · confirmed
+- **c19** אנגלר סיפר שב-1955 קיבל תואר בהנדסה אלקטרו-מכנית.
+  - ציטוט: „So in 1955 I got my degree in electrical-mechanical engineering.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 6 · confirmed
+- **c20** אנגלר סיפר שמימן את לימודיו כעוזר בפוליטכניון, וקיבל תואר שני בפיזיקה ב-1958 ודוקטורט ב-1959.
+  - ציטוט: „I was able to finance new studies and got my Physics Masters Degree in 1958 and my PhD in 1959.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 6 · confirmed
+- **c21** אנגלר סיפר שהוצעה לו משרה לשנתיים באוניברסיטת קורנל בארצות הברית כעמית מחקר של הפרופסור הצעיר רוברט ברוט.
+  - ציטוט: „I was offered a two-year position in the United States at Cornell University, Ithaca (NY), as Research Associate for the young Professor Robert Brout.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 7 · confirmed
+- **c22** אנגלר סיפר שברוט השתקע באוניברסיטה החופשית של בריסל, קיבל אזרחות בלגית, והשניים ניהלו יחד את קבוצת הפיזיקה התאורטית.
+  - ציטוט: „He eventually acquired Belgian nationality and together we directed the theoretical physics group at the ULB.“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 9 · confirmed
+- **c65** לפי CERN Courier, אנגלר וברוט הביאו מקורנל תרבות בלתי פורמלית של דלת פתוחה לכל מי שרצה לדון בפיזיקה.
+  - ציטוט: „the door was always open to anyone who wanted to discuss physics.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 6 · confirmed
+- **c64** לפי CERN Courier, רק ב-1980 הקימו אנגלר וברוט רשמית את קבוצת הפיזיקה התאורטית.
+  - ציטוט: „Only later, in 1980, would they formally found the Theoretical Physics group – a generic name chosen to avoid dissecting physics into separate specialities.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 4 · confirmed
+- **c24** לפי PBS NOVA, המודל הסטנדרטי לא הסביר מדוע לחלקיקים היסודיים יש מסה ולא שהם חסרי מסה.
+  - ציטוט: „It did not explain why the smallest and most fundamental particles had mass, instead of being massless, which seemed to be a more natural state of affairs.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 8 · confirmed
+- **c23** לפי Physics Today, מסגרת יאנג-מילס נראתה כמחייבת שכל הכוחות בין חלקיקים יתווכו בידי בוזונים חסרי מסה.
+  - ציטוט: „But the otherwise promising Yang–Mills framework seemed to require that all interparticle forces be mediated by massless bosons.“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 11 · confirmed
+- **c26** לפי Physics Today, גולדסטון נראה כמוכיח שהגישה תניב בהכרח בוזונים חסרי מסה וספין שכנראה אינם קיימים.
+  - ציטוט: „But a year later, Jeffrey Goldstone seemed to prove that the approach would inevitably yield massless, spinless bosons that evidently did not exist.“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 12 · confirmed
+- **c25** לפי CERN Courier, בזמן המאמר של אנגלר וברוט תורת השדות הקוונטית יצאה מהאופנה.
+  - ציטוט: „by the time of François’s and Robert’s seminal paper, QFT itself had fallen out of fashion.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 12 · confirmed
+- **c32** לפי CERN Courier, המנגנון שמצאו הוגש ביוני 1964 במאמר שהראה בדיאגרמות כיצד בוזוני כיול יכולים לרכוש מסה.
+  - ציטוט: „The mechanism they found was submitted to Physical Review Letters in June 1964, in a paper that showed diagrammatically how gauge bosons could acquire mass.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 7 · confirmed
+- **c33** לפי CERN Courier, המאמר הקצר של אנגלר וברוט היה שלם להפליא וכלל שבירת סימטריה ספונטנית בידי שדה סקלרי יסודי.
+  - ציטוט: „That short paper by François and Robert was in fact remarkably complete: it included the basic spontaneous symmetry breaking by a fundamental scalar field, as is now standard“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 8 · confirmed
+- **c35** לפי רויטרס, עבודתם של היגס ואנגלר מראה כיצד חלקיקים מקבלים מסה באינטראקציה עם שדה בלתי נראה, וככל שהאינטראקציה חזקה יותר הם כבדים יותר.
+  - ציטוט: „Higgs’ and Englert’s work shows how elementary particles inside atoms gain mass by interacting with an invisible field pervading all of space – and the more they interact, the heavier they become.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 13 · confirmed
+- **c36** לפי רויטרס, בלי מנגנון היגס כל החלקיקים היו נעים במהירות האור ואטומים לא היו קיימים.
+  - ציטוט: „Without the Higgs mechanism all particles would travel at the speed of light and atoms would not exist.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 5 · confirmed
+- **c78** לפי Physics Today, ב-1967 ניסח וויינברג תיאוריה שאיחדה את הכוח האלקטרומגנטי והחלש ונעזר במנגנון ברוט-אנגלר-היגס.
+  - ציטוט: „In 1967 Steven Weinberg formulated a gauge-invariant theory that encompassed the electromagnetic and the weak nuclear force.“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 18 · confirmed
+- **c34** לפי הנובל, החלקיק מקורו בשדה בלתי נראה שממלא את כל החלל.
+  - ציטוט: „This particle originates from an invisible field that fills up all space.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 11 · confirmed
+- **c38** לפי הנובל, שתי קבוצות מחקר של כ-3,000 מדענים כל אחת, ATLAS ו-CMS, חילצו את חלקיק היגס ממיליארדי התנגשויות חלקיקים.
+  - ציטוט: „Two research groups of some 3,000 scientists each, ATLAS and CMS, managed to extract the Higgs particle from billions of particle collisions in the LHC.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 12 · confirmed
+- **c39** לפי Physics Today, שני גלאים עצמאיים, ATLAS ו-CMS, דיווחו כל אחד על שיא ריקבון בולט באותה מסה, 125–126 GeV.
+  - ציטוט: „two independent particle detectors, ATLAS and CMS, at the Large Hadron Collider each reported a telltale decay peak at the same mass, 125–126 GeV/c2.“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 6 · confirmed
+- **c79** לפי הנובל, מאיץ ה-LHC הוא כנראה המכונה הגדולה והמורכבת ביותר שבנה האדם.
+  - ציטוט: „CERN’s particle collider, LHC (Large Hadron Collider), is probably the largest and the most complex machine ever constructed by humans.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 12 · confirmed
+- **c75** מנכ"ל CERN רולף הוייר אמר שגילוי הבוזון הוא שיא של עשרות שנים של מאמץ אינטלקטואלי של אנשים רבים בעולם.
+  - ציטוט: „the culmination of decades of intellectual effort by many people around the world“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 20 · confirmed
+- **c76** לפי רויטרס, פרשנים מסוימים, אך לא מדענים, כינו את החלקיק "חלקיק האלוהים".
+  - ציטוט: „Some commentators – though not scientists – have called it the “God particle”, for its role in turning the Big Bang into an ordered cosmos.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 12 · confirmed
+- **c72** לפי הנובל, המודל הסטנדרטי מתאר רק חומר נראה, שהוא חמישית בלבד מכלל החומר ביקום.
+  - ציטוט: „Another reason is that the model only describes visible matter, which only accounts for one fifth of all matter in the cosmos.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 13 · confirmed
+- **c46** נימוק הפרס: על הגילוי התאורטי של מנגנון שתורם להבנת מקור המסה של חלקיקים תת-אטומיים.
+  - ציטוט: „for the theoretical discovery of a mechanism that contributes to our understanding of the origin of mass of subatomic particles“
+  - [Nobel Prize Foundation, François Englert facts, 2013](https://www.nobelprize.org/prizes/physics/2013/englert/facts/) · שורה 6 · confirmed
+- **c45** סכום הפרס הוא 8 מיליון כתר שוודי, שיחולק שווה בשווה בין הזוכים.
+  - ציטוט: „Prize amount: SEK 8 million, to be shared equally between the Laureates.“
+  - [Nobel Prize Foundation, press release, 8.10.2013](https://www.nobelprize.org/prizes/physics/2013/press-release/) · שורה 21 · confirmed
+- **c48** לפי JTA, ההכרזה התעכבה בשעה כי האקדמיה עדיין הייתה בישיבה.
+  - ציטוט: „The announcement was delayed for an hour. The Royal Swedish Academy of Sciences, which decides the winners in a majority vote on the day of the announcement“
+  - [St. Louis Jewish Light (JTA), 2013](https://stljewishlight.org/?p=158980) · שורה 6 · confirmed
+- **c47** אנגלר אמר לעיתונאים בקישור טלפוני לשטוקהולם שהוא מאושר מאוד לקבל את ההכרה בפרס יוצא הדופן.
+  - ציטוט: „I am very, very happy to have the recognition of this extraordinary award.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 19 · confirmed
+- **c40** לפי Physics Today, בשל פער של כמעט חצי מאה בין התיאוריה לניסוי כינתה ועדת האקדמיה את מסיבת העיתונאים "סוף סוף כאן".
+  - ציטוט: „Given the near-half-century gap between theory and experiment, the RSAS physics committee fittingly titled its press conference on the morning of the prize announcement “Here at last!”“
+  - [Physics Today (AIP), 2013](https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel) · שורה 7 · confirmed
+- **c52** לפי PBS NOVA, נראה שהאקדמיה הכירה בכך שאנגלר וברוט הגיעו ראשונים, ואילו היגס היה הראשון שקישר את השדה לחלקיק.
+  - ציטוט: „it appears that the Swedish Academy of Science acknowledged that Englert and Brout got there first, while Higgs was the first to associate the new field with a particle.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 16 · confirmed
+- **c53** לפי רויטרס, היגס היה הראשון שחזה במפורש את קיומו של חלקיק חדש.
+  - ציטוט: „the now 84-year-old Higgs followed just a couple of weeks later and was the first to explicitly predict the existence of a new particle.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 24 · confirmed
+- **c68** לפי אנגלר, ברוט הלך לעולמו ב-3 במאי 2011 ולא זכה לראות את גילוי הבוזון ב-CERN ואת הענקת הנובל.
+  - ציטוט: „He passed away on May 3, 2011 after a prolonged illness and missed the remarkable discovery of the Standard Model scalar boson at CERN“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 13 · confirmed
+- **c71** לפי בלוג צ'פמן, הפרס כיבד גם את האנשים שעזרו לאנגלר לשרוד את השואה.
+  - ציטוט: „it honored too those individuals who helped him survive the Holocaust, ordinary people who enabled a Jewish child to one day accomplish the truly extraordinary.“
+  - [Chapman University Holocaust Education blog, 11.10.2013](https://blogs.chapman.edu/holocaust-education/2013/10/11/chapman-universitys-nobel-prize-recipient-a-hidden-child-of-the-holocaust/) · שורה 10 · confirmed
+- **c55** לפי ה-Jewish Chronicle, אנגלר הוא מדען יהודי שזכה בפרס נובל בפיזיקה.
+  - ציטוט: „A Jewish scientist has received a Nobel Prize in physics for his groundbreaking work on the origins of subatomic particles.“
+  - [The Jewish Chronicle, 2013](https://www.thejc.com/news/world/holocaust-survivor-wins-nobel-in-physics-lcldj6kr) · שורה 1 · confirmed
+- **c58** לפי אוניברסיטת תל אביב, לאנגלר יש "קשרי מחקר הדוקים" עמה זה 30 שנה.
+  - ציטוט: „Englert, 80, has had “close research ties” with Tel Aviv University for 30 years, the university said.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 9 · confirmed
+- **c56** ב-2004 זכו אנגלר, היגס וברוט בפרס וולף הישראלי, הנחשב קרש קפיצה לנובל.
+  - ציטוט: „In 2004, Englert, Higgs and Robert Brout won Israel’s Wolf Prize, which is seen as a stepping-stone to the Nobel.“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 9 · confirmed
+- **c77** לפי Jüdische Allgemeine, אנגלר לימד וחקר באוניברסיטה החופשית של בריסל עד פרישתו ב-1998.
+  - ציטוט: „Englert lehrte und forschte bis zu seiner Emeritierung 1998 an der Université libre de Bruxelles.“
+  - [Jüdische Allgemeine, 2013](https://www.juedische-allgemeine.de/kultur/theoretiker-des-gottesteilchens) · שורה 6 · confirmed
+- **c69** אנגלר סיפר שקבוצתו הציגה את הרעיון של התפשטות מעריכית קדומה של היקום, שכונתה מאוחר יותר אינפלציה.
+  - ציטוט: „There we introduced the idea of a primordial exponential expansion of the universe, later called inflation“
+  - [Nobel Prize Foundation, François Englert biography](https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html) · שורה 11 · confirmed
+- **c66** לפי CERN Courier, הם הסבירו את אחידות הטמפרטורה ברקע הקוסמי בשלב התפשטות ראשוני מהיר, תרחיש שכינו "היקום הסיבתי".
+  - ציטוט: „Their explanation relied on a fast initial expansion phase, a scenario they called the “causal universe”.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 9 · confirmed
+- **c59** לפי CERN Courier, ההכרה הרשמית הגיעה באיחור: פרס קרן המחקר בכבידה (1978), פרס פרנקי (1982), פרס האגודה האירופית לפיזיקה (1997), פרס וולף (2004) ופרס סאקוראי (2010).
+  - ציטוט: „It began with the Gravity Research Foundation award (1978), followed by the Francqui Prize (1982), the European Physical Society Prize (1997), the Wolf Prize (2004) and the Sakurai Prize (2010).“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 10 · confirmed
+- **c67** לפי CERN Courier, הסנאט הבלגי עודד להקים את מרכז ברוט-אנגלר-למטר, משותף לכמה אוניברסיטאות בבלגיה.
+  - ציטוט: „the Belgian Senate, later joined by the Brussels Region, encouraged the formation of the Brout–Englert–Lemaître (BEL) Centre“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 13 · confirmed
+- **c70** לפי אוניברסיטת צ'פמן, אנגלר היה פרופסור אורח מכובד וחבר מייסד במכון ללימודי קוונטים שלה.
+  - ציטוט: „Dr. François Englert, Distinguished Visiting Professor in Residence and founding member of Chapman’s Institute for Quantum Studies, had received the Nobel Prize in Physics.“
+  - [Chapman University Holocaust Education blog, 11.10.2013](https://blogs.chapman.edu/holocaust-education/2013/10/11/chapman-universitys-nobel-prize-recipient-a-hidden-child-of-the-holocaust/) · שורה 1 · confirmed
+- **c63** אנגלר מת ב-18 ביוני בעיר אוקל, באזור בריסל, בגיל 93.
+  - ציטוט: „François Englert died on 18 June in Uccle, in the Brussels region, aged 93.“
+  - [CERN Courier, obituary, 2026](https://cerncourier.com/a/francois-englert-1932-2026/) · שורה 2 · confirmed
+- **c49** לפי רויטרס, חלק מהפיזיקאים הופתעו שלא ניתנה הכרה לצוותי CERN שגילו את החלקיק.
+  - ציטוט: „Some physicists were surprised that there was no recognition for the CERN teams that discovered the new particle“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 21 · confirmed
+- **c50** לפי רויטרס, צוואתו של אלפרד נובל מגבילה את הפרס לשלושה אנשים לכל היותר.
+  - ציטוט: „The will of Swedish dynamite millionaire Alfred Nobel limits the award to a maximum of three people“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 22 · confirmed
+- **c51** קיבל סיפר שאינו מופתע שהוא ועמיתיו לא נכללו בפרס, כי מאמרם היה האחרון מבין השלושה שפורסמו ב-Physical Review Letters ב-1964.
+  - ציטוט: „our paper was unquestionably the last of the three to be published in Physical Review Letters in 1964 – though we naturally regard our treatment as the most thorough and complete“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 26 · confirmed
+- **c41** לפי PBS NOVA, בגלל אי-ודאויות שנותרו, פרס נובל על חיזוי בוזון היגס כבר ב-2012 היה מוקדם מדי.
+  - ציטוט: „Because of these residual uncertainties, awarding a Nobel Prize for the successful prediction of the Higgs boson in 2012 would have been premature.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 12 · confirmed
+- **c42** לפי PBS NOVA, עדיין קיימת אפשרות שהחלקיק שהתגלה אינו בוזון היגס.
+  - ציטוט: „There remains some possibility that the newly-discovered-particle is not the Higgs boson.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 14 · confirmed
+- **c43** לפי PBS NOVA, אי אפשר להעניק את הפרס לאחר המוות, והיגס ואנגלר שניהם בשנות ה-80 לחייהם.
+  - ציטוט: „The prize cannot be awarded posthumously, and both Higgs and Englert are in their 80s.“
+  - [PBS NOVA, 2013](https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize) · שורה 15 · confirmed
+- **c13** לפי הנובל, משפחתו הייתה ממוצא יהודי, ובמהלך הכיבוש הגרמני של בלגיה הסתיר אנגלר את שורשיו היהודיים ונסתר בבתי יתומים שונים.
+  - ציטוט: „His family was of Jewish origin and during the German occupation of Belgium during World War II, Englert concealed his Jewish roots and hid at different orphanages.“
+  - [Nobel Prize Foundation, François Englert facts, 2013](https://www.nobelprize.org/prizes/physics/2013/englert/facts/) · שורה 9 · confirmed
+- **c14** לפי Jüdische Allgemeine, בזמן הכיבוש הנאצי הסתיר אנגלר את זהותו היהודית וחי בבתי ילדים ובבתי יתומים בדינאן, לוסטן וסטומון.
+  - ציטוט: „Während der Besetzung Belgiens durch die Nazis verbarg er seine jüdische Identität und lebte in Kinderheimen und Waisenhäusern in Dinant, Lustin, Stoumont und schließlich“
+  - [Jüdische Allgemeine, 2013](https://www.juedische-allgemeine.de/kultur/theoretiker-des-gottesteilchens) · שורה 6 · confirmed
+- **c74** לפי JNS, אנגלר נולד למשפחה יהודית בלגית ושרד את השואה בהסתרת זהותו היהודית ובחיים בבתי יתומים ובבתים שונים בבלגיה.
+  - ציטוט: „Englert, 80, was born to a Belgian Jewish family and survived the Holocaust by hiding his Jewish identity and living in various Belgian orphanages and homes.“
+  - [The Algemeiner, 8.10.2013](https://www.algemeiner.com/2013/10/08/nobel-prize-shared-by-belgian-jewish-physicist/) · שורה 46 · confirmed
+- **c73** לפי רויטרס, החומר האפל מהווה יותר מרבע מהיקום.
+  - ציטוט: „Scientists are now grappling with other mysteries such as understanding the nature of dark matter, which accounts for more than a quarter of the universe“
+  - [The Forward, 8.10.2013](https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/) · שורה 18 · confirmed
+- **c80** לפי אוניברסיטת תל אביב, אנגלר משויך לבית הספר לפיזיקה ולאסטרונומיה על שם ריימונד ובברלי סאקלר מאז 1984.
+  - ציטוט: „has been affiliated with the Raymond and Beverly Sackler School of Physics and Astronomy since 1984“
+  - [Tel Aviv University, Sackler Professor Wins Nobel Prize](https://english.tau.ac.il/node/1337) · שורה 5 · confirmed
+- **c81** ב-2013 זכה אנגלר בפרס נסיך אסטוריאס למחקר טכני ומדעי, יחד עם היגס ו-CERN.
+  - ציטוט: „have been jointly awarded the 2013 Prince of Asturias Award for Technical and Scientific Research“
+  - [University of Edinburgh School of Physics and Astronomy: Peter Higgs receives award for scientific research](https://www.ph.ed.ac.uk/news/peter-higgs-receives-award-scientific-research-05-06-13) · שורה 1 · confirmed
+- **c82** ב-2013 זכה אנגלר בפרס נסיך אסטוריאס למחקר טכני ומדעי, יחד עם היגס ו-CERN.
+  - ציטוט: „Peter Higgs, François Englert and European Organization for Nuclear Research CERN“
+  - [University of Edinburgh School of Physics and Astronomy: Peter Higgs receives award for scientific research](https://www.fpa.es/en/princess-of-asturias-awards/laureates/2013-peter-higgs-francois-englert-and-la-organizacion-europea-para-la-investigacion-nuclear-cern/) · שורה 7 · confirmed
+- **c83** בצו מלכותי מ-8 ביולי 2013 העניק לו המלך אלברט השני תואר ברון.
+  - ציטוט: „By Royal Decree of 8 July 2013, King Albert II awarded him the personal and hereditary title of Baron.“
+  - [Focus on Belgium: François Englert, theorist of elementary particles](https://focusonbelgium.be/en/Do%20you%20know%20these%20Belgians/francois-englert-theorist-elementary-particles) · שורה 6 · confirmed
+- **c-aud-20261127-1** לפי אנגלר, הכומר וארנון מאנביואה, כפר קטן אחר בארדנים שבו התאחדה המשפחה אחרי שברחה מלוסטן בעקבות הלשנה, הציג את המשפחה בפני תושבי אנביואה כנוצרים, ואף הטביל את אנגלר כדי שיוכל ללמוד בקולג' הקתולי.
+  - ציטוט: „And to the memory of priest Warnon of Annevoie“
+  - [NobelPrize.org, François Englert – Biographical, 2013](https://www.nobelprize.org/prizes/physics/2013/englert/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי אוניברסיטת תל אביב, אנגלר היה משויך לבית הספר לפיזיקה ולאסטרונומיה על שם ריימונד ובברלי סאקלר החל מ-1984.
+  - ציטוט: „has been affiliated with the Raymond and Beverly Sackler School of Physics and Astronomy since 1984“
+  - [Tel Aviv University, Sackler Professor Wins Nobel Prize](https://english.tau.ac.il/node/1337) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src1** CERN Courier, obituary, 2026 · press · https://cerncourier.com/a/francois-englert-1932-2026/
+- **src2** Nobel Prize Foundation, press release, 8.10.2013 · official · https://www.nobelprize.org/prizes/physics/2013/press-release/
+- **src3** Nobel Prize Foundation, François Englert biography · official · https://www.nobelprize.org/nobel_prizes/physics/laureates/2013/englert-bio.html
+- **src4** PBS NOVA, 2013 · press · https://www.pbs.org/wgbh/nova/article/higgs-and-englert-win-physics-nobel-prize
+- **src5** The Forward, 8.10.2013 · press · https://forward.com/news/breaking-news/185237/francois-englert-belgian-holocaust-survivor-wins-p/
+- **src6** Physics Today (AIP), 2013 · press · https://physicstoday.aip.org/news/francois-englert-and-peter-higgs-share-2013-physics-nobel
+- **src7** Jüdische Allgemeine, 2013 · press · https://www.juedische-allgemeine.de/kultur/theoretiker-des-gottesteilchens
+- **src8** Chapman University Holocaust Education blog, 11.10.2013 · organisation · https://blogs.chapman.edu/holocaust-education/2013/10/11/chapman-universitys-nobel-prize-recipient-a-hidden-child-of-the-holocaust/
+- **src9** Nobel Prize Foundation, François Englert facts, 2013 · official · https://www.nobelprize.org/prizes/physics/2013/englert/facts/
+- **src10** St. Louis Jewish Light (JTA), 2013 · press · https://stljewishlight.org/?p=158980
+- **src11** The Jewish Chronicle, 2013 · press · https://www.thejc.com/news/world/holocaust-survivor-wins-nobel-in-physics-lcldj6kr
+- **src13** The Algemeiner, 8.10.2013 · press · https://www.algemeiner.com/2013/10/08/nobel-prize-shared-by-belgian-jewish-physicist/
+- **src14** Tel Aviv University, Sackler Professor Wins Nobel Prize · official · https://english.tau.ac.il/node/1337
+- **src15** University of Edinburgh School of Physics and Astronomy: Peter Higgs receives award for scientific research · organisation · https://www.ph.ed.ac.uk/news/peter-higgs-receives-award-scientific-research-05-06-13
+- **src16** University of Edinburgh School of Physics and Astronomy: Peter Higgs receives award for scientific research · organisation · https://www.fpa.es/en/princess-of-asturias-awards/laureates/2013-peter-higgs-francois-englert-and-la-organizacion-europea-para-la-investigacion-nuclear-cern/
+- **src17** Focus on Belgium: François Englert, theorist of elementary particles · official · https://focusonbelgium.be/en/Do%20you%20know%20these%20Belgians/francois-englert-theorist-elementary-particles
+- **src9001** NobelPrize.org, François Englert – Biographical, 2013 · official · https://www.nobelprize.org/prizes/physics/2013/englert/biographical/
+
+## תמונות (15)
+
+- **m3** פרנסואה אנגלר מדבר מול מיקרופון, ולפניו שלט עם שמו, במסיבת עיתונאים של חתני פרס נובל בדצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7472_%2811253451693%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m4** פרנסואה אנגלר מדבר מול מיקרופון, ולפניו שלט עם שמו, במסיבת עיתונאים של חתני פרס נובל בדצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7508_%2811253360805%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m6** פרנסואה אנגלר יושב ליד שולחן ופורש את ידיו בעת דיבור, ולפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7510_%2811253359385%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m10** שני דיוקנאות זה לצד זה של חתני פרס נובל לפיזיקה 2013, פרנסואה אנגלר (משמאל) ופיטר היגס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_laureates_Englert_and_Higgs.png · Wikimedia Commons · קרדיט: Victor Blacus · רישיון: CC BY-SA 3.0
+- **m11** פיטר היגס ופרנסואה אנגלר יושבים זה לצד זה ליד שולחן, ולפני כל אחד מהם שלט עם שמו, במסיבת עיתונאים של חתני נובל בפיזיקה.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7502_%2811253392096%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m12** פיטר היגס ופרנסואה אנגלר יושבים זה לצד זה ליד שולחן, ולפני כל אחד מהם שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7568_%2811253453943%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m18** אנגלר (רביעי משמאל) ועמיתיו זוכי פרס סאקוראי 2010: קיבל, גורלניק, הייגן ברוט
+  - מקור: https://commons.wikimedia.org/wiki/File:AIP-Sakurai-best.JPG · Wikimedia Commons · קרדיט: Jason Socrates Bardi · רישיון: Public domain
+- **m19** תצלום קבוצתי של זוכי פרסי האגודה האמריקנית לפיזיקה, 2010, ובהם אנגלר
+  - מקור: https://commons.wikimedia.org/wiki/File:APS_Winners.JPG · Wikimedia Commons · קרדיט: self · רישיון: Public domain
+- **m20** פרנסואה אנגלר מחייך, ומאחוריו נוף של בתים וגבעות בישראל, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:Francois_Englert.jpg · Wikimedia Commons · קרדיט: The original uploader was Pnicolet at English Wikipedia. · רישיון: CC BY-SA 3.0
+- **m22** חתני פרס נובל 2013 יושבים בשורה ליד שולחן במסיבת עיתונאים באקדמיה המלכותית השוודית, אנגלר מימין
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_1_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m32** אירועי התנגשות מועמדים לבוזון היגס שתועדו בגלאים CMS ו-ATLAS ב-LHC
+  - מקור: https://commons.wikimedia.org/wiki/File:Candidate_Higgs_Events_in_ATLAS_and_CMS.png · Wikimedia Commons · קרדיט: CERN for the ATLAS and CMS Collaborations · רישיון: CC BY-SA 3.0
+- **m33** הדמיית נתונים של התנגשות פרוטונים בגלאי CMS, שבה נוצר בוזון היגס
+  - מקור: https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg · Wikimedia Commons · קרדיט: Lucas Taylor / CERN · רישיון: CC BY-SA 3.0
+- **m35** תרשים פיינמן: התנגשות פרוטונים יוצרת בוזון היגס שמתפרק לארבעה לפטונים
+  - מקור: https://commons.wikimedia.org/wiki/File:Higgs4Lepton.png · Wikimedia Commons · קרדיט: MuonRay · רישיון: CC BY-SA 3.0
+- **m36** איור של המודל הסטנדרטי: קווארקים, לפטונים, נושאי כוח ובוזון היגס במרכז
+  - מקור: https://commons.wikimedia.org/wiki/File:Standard_Model_From_Fermi_Lab.jpg · Wikimedia Commons · קרדיט: Fermi National Accelerator Laboratory · רישיון: Public domain
+- **m37** רוברט ברוט, פיזיקאי באוניברסיטה החופשית של בריסל, בתצלום שחור-לבן
+  - מקור: https://commons.wikimedia.org/wiki/File:Robert_Brout.jpg · Wikimedia Commons · קרדיט: Pnicolet at en.wikipedia · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m13** דיווח של euronews על הענקת פרס נובל לפיזיקה 2013 לפיטר היגס ולפרנסואה אנגלר על התיאוריה של חלקיק היגס. · https://www.youtube.com/watch?v=FgxMMTsMORQ · euronews
+- **m14** ULB TV, ערוץ האוניברסיטה החופשית של בריסל, מביא את התגובות הראשונות לאחר ההכרזה ב-8 באוקטובר על זכייתו של אנגלר בנובל. · https://www.youtube.com/watch?v=nAIoWvh5VsU · ULB TV
+- **m15** דיווח של nrg על פרופ' אנגלר, יהודי בלגי שהרצה באוניברסיטת תל אביב באפריל והציג את המחקר שזיכה אותו בנובל. · https://www.youtube.com/watch?v=apBewL_ZTSw · nrg
+- **m16** CERN מביא ראיון עם אנגלר בביקורו הראשון במעבדה מאז חלק את פרס נובל בפיזיקה עם היגס, על בוזוני היגס וסופר-סימטריה. · https://www.youtube.com/watch?v=cQR2ydJJM3U · CERN
+- **m17** אנגלר מספר בראיון של ארגון פרס נובל איך נודע לו שזכה בפרס. · https://www.youtube.com/watch?v=mDvdRD5F9nM · Nobel Prize
+
+## מחלוקות (2)
+
+- היכן הוסתר אנגלר בילדותו?
+  - אנגלר עצמו סיפר שטיפלו בו קמיל ולואיז ז'ורדן, בעלי בית קפה-מסעדה בלוסטן ‹c6›
+  - לפי קרן נובל, הוא נסתר בבתי יתומים שונים ‹c13›
+  - לפי Jüdische Allgemeine, הוא חי בבתי ילדים ובבתי יתומים בדינאן, לוסטן וסטומון ‹c14›
+  - לפי JNS, הוא חי בבתי יתומים ובבתים שונים בבלגיה ‹c74›
+- איזה חלק מהיקום נשאר מחוץ למודל הסטנדרטי?
+  - לפי הנובל, החומר הנראה שהמודל מתאר הוא חמישית בלבד מכלל החומר ביקום ‹c72›
+  - לפי רויטרס, החומר האפל מהווה יותר מרבע מהיקום ‹c73›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- הערת האתר בדף: בזמן השואה, כשפרנסואה אנגלר הסתתר כילד יהודי בבלגיה, כומר הציג את המשפחה כנוצרים והטביל אותו, כדי שיוכל ללמוד בבית ספר קתולי ולהינצל. טבילה שנעשתה לילד כדי להציל את חייו אינה המרת דת. הוא נשאר יהודי, והוא עצמו מציג את עצמו כניצול שואה יהודי.
+- מחלוקת d3 יושבה (settle 24.11): מתי החל אנגלר לכהן באוניברסיטת תל אביב? · https://english.tau.ac.il/node/1337
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מקובל לכנות את המנגנון 'מנגנון היגס', אך אנגלר ובראוט פרסמו את המאמר לפני היגס, ולכן יש המציעים את השם BEHGHK, שכולל גם את גורליק, הייגן וקיבל.
+- מחלוקת שנרשמה במחקר: הנובל ניתן רק לאנגלר ולהיגס. בראוט נפטר ב-2011 והפרס אינו ניתן לאחר המוות.
+- מחלוקת שנרשמה במחקר: דף הביוגרפיה של קרן נובל מציין שנה שגויה למותו, 2011, ככל הנראה בלבול עם בראוט. ההספדים מציינים שנפטר ב-18.6.2026.
+- מחלוקת שנרשמה במחקר: מקום הלידה מופיע לפי קרן נובל כאטרבק, ובמקורות אחרים כבריסל.
+- מחלוקת שנרשמה במחקר: הרשימה המדויקת של מקומות ההסתתרות שונה בין מקורות.
+- מחלוקת שנרשמה במחקר: אנגלר בלגי ולא ישראלי. הוא מתאים לאתר כיהודי, ויש לו קשר לאוניברסיטת תל אביב לפי מקור אחד שמופיע ברשימה.

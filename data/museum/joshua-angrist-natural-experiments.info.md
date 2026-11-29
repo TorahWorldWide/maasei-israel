@@ -1,0 +1,298 @@
+# דף מידע: יהושע אנגריסט הפך הגרלות ותאריכי לידה לניסויים טבעיים, וזכה בנובל בכלכלה
+
+`joshua-angrist-natural-experiments` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (74)
+
+- **c1** האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס הנובל בכלכלה לשנת 2021 לדיוויד קארד, ליהושע אנגריסט ולגידו אימבנס.
+  - ציטוט: „has decided to award the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2021 to David Card“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 1 · confirmed
+- **c63** לפי The Tech, אנגריסט הצטרף לסגל MIT ב-1996 והוא פרופסור פורד לכלכלה מאז 2008.
+  - ציטוט: „Angrist joined the MIT faculty in 1996, and has served as the Ford Professor of Economics at MIT since 2008.“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 8 · confirmed
+- **c50** ISRAEL21c דיווח שאנגריסט הוא בעל אזרחות כפולה, אמריקאית וישראלית.
+  - ציטוט: „Ohio-born Angrist, a 61-year-old dual American and Israeli citizen, specializes in econometrics and labor and education economics.“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 6 · confirmed
+- **c2** שאלות רבות במדעי החברה עוסקות בסיבה ותוצאה, וקשה לענות עליהן כי אין לנו דבר שישמש להשוואה.
+  - ציטוט: „These questions are difficult to answer because we have nothing to use as a comparison.“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 2 · confirmed
+- **c3** חתני הפרס הראו שאפשר לענות על שאלות כאלה באמצעות ניסויים טבעיים.
+  - ציטוט: „this year’s Laureates have shown that it is possible to answer these and similar questions using natural experiments“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 3 · confirmed
+- **c9** ועדת הנובל תיארה ניסויים טבעיים כמצבים המתרחשים בחיים האמיתיים ומזכירים ניסויים אקראיים.
+  - ציטוט: „Their solution is to use natural experiments – situations arising in real life that resemble randomised experiments.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 2 · confirmed
+- **c22** ועדת הנובל קבעה שעבודת חתני הפרס חוללה מהפכה במחקר האמפירי במדעי החברה.
+  - ציטוט: „The work of the Laureates has revolutionised empirical research in the social sciences“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 14 · confirmed
+- **c5** לפי האקדמיה, אנגריסט נולד ב-1960 בקולומבוס, אוהיו, וקיבל דוקטורט מפרינסטון ב-1989.
+  - ציטוט: „Joshua D. Angrist, born 1960 in Columbus, Ohio, USA. Ph.D. 1989 from Princeton University, USA.“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 10 · confirmed
+- **c16** לפי ועדת הנובל, אנגריסט עבד עם עמיתו אלן קרוגר (שנפטר) במאמר דרך שהראה כיצד אפשר לבחון את השפעת שנות לימוד על הכנסה.
+  - ציטוט: „Joshua Angrist and his colleague Alan Krueger (now deceased) showed how this could be done in a landmark article.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 6 · confirmed
+- **c4** באמצע שנות ה-90 פתרו אנגריסט ואימבנס בעיה מתודולוגית והראו כיצד אפשר להסיק מסקנות מדויקות על סיבה ותוצאה מניסויים טבעיים.
+  - ציטוט: „In the mid-1990s, Joshua Angrist and Guido Imbens solved this methodological problem, demonstrating how precise conclusions about cause and effect can be drawn from natural experiments.“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 5 · confirmed
+- **c31** לפי The Tech, ב-1990 ניצל אנגריסט את הגרלת הגיוס מתקופת וייטנאם כדי להעריך את השפעת השירות הצבאי על הכנסה לאורך החיים.
+  - ציטוט: „in 1990, Angrist leveraged the Vietnam-era draft lottery to estimate the effect of military service on lifetime earnings“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 13 · confirmed
+- **c55** לפי MIT Technology Review, אנגריסט עזב את התיכון אחרי כיתה י"א לאחר שמילא את מינימום הדרישות.
+  - ציטוט: „Angrist left high school after the 11th grade, having completed the bare minimum of coursework needed to graduate.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 11 · confirmed
+- **c53** לפי The Tech, אנגריסט עבר לישראל לאחר התואר הראשון, הפך לאזרח והחל לימודי תארים מתקדמים.
+  - ציטוט: „After completing his bachelor’s degree, he moved to Israel, becoming a citizen and starting graduate studies.“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 17 · confirmed
+- **c54** לפי The Tech, אנגריסט עזב את לימודיו ושירת שנתיים בצבא הישראלי לפני שחזר לארצות הברית לסיים בפרינסטון.
+  - ציטוט: „He left his graduate studies and served two years in the Israeli Army before moving back to the US to complete his studies at Princeton.“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 17 · confirmed
+- **c8** לפי ועדת הנובל, לא ניתן לערוך ניסוי אקראי שיקבע מי ילמד בבית ספר תיכון ומי לא.
+  - ציטוט: „we cannot have a randomised experiment determining who gets to attend upper-secondary school and who does not“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 2 · confirmed
+- **c29** לפי MIT Technology Review, אי אפשר לשבץ תלמידים באופן אקראי לבתי ספר כדי לבדוק את השפעתם, ולכן אנגריסט נשען על ניסויים טבעיים.
+  - ציטוט: „Scholars can’t answer questions like this by randomly assigning students to schools themselves and studying the results.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 6 · confirmed
+- **c30** לפי MIT Technology Review, השוואת ציונים בין בתי ספר עלולה להטעות, כי מחוזות מובילים אולי מושכים משפחות עם תלמידים מוכנים יותר.
+  - ציטוט: „it could just be that the top-rated school districts attract a greater proportion of families with well-prepared students.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 3 · confirmed
+- **c32** לפי MIT Technology Review, אנגריסט מצא שגברים לבנים שגויסו ושירתו בראשית שנות ה-70 הרוויחו כ-15 אחוזים פחות בראשית שנות ה-80.
+  - ציטוט: „Ultimately, Angrist found that white men who were drafted and served in the early 1970s earned about 15 percent less in the early 1980s than counterparts who were not drafted and never served.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 22 · confirmed
+- **c11** בארצות הברית ילדים רשאים לעזוב את בית הספר בגיל 16 או 17, בהתאם למדינה.
+  - ציטוט: „In the US, children can leave school when they turn 16 or 17, depending on the state where they go to school.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 6 · confirmed
+- **c12** אנגריסט וקרוגר השוו בין נולדים ברבעון הראשון לרבעון הרביעי של השנה, ומצאו שהקבוצה הראשונה שהתה פחות זמן בלימודים.
+  - ציטוט: „When Angrist and Krueger compared people born in the first and fourth quarters of the year, they saw that the first group had, on average, spent less time in education.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 6 · confirmed
+- **c14** ועדת הנובל ציינה כי ההשפעה הסיבתית הייתה חזקה מהמתאם בין השכלה להכנסה, שעמד על שבעה אחוזים, וזה היה מפתיע.
+  - ציטוט: „It was surprising that this effect was stronger than the association between education and income, which amounted to seven per cent.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 6 · confirmed
+- **c33** לפי MIT Technology Review, ב-1991 פרסמו אנגריסט וקרוגר מאמר על השכלה והכנסה שנחשב לדוגמה לימודית לניסוי טבעי.
+  - ציטוט: „Soon after, in 1991, he and Krueger published a paper on the relationship between education and earnings that remains a textbook example of a natural experiment“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 23 · confirmed
+- **c17** לפי ועדת הנובל, אנגריסט ואימבנס הראו כיצד ניסויים טבעיים מובילים למסקנות מדויקות על סיבה ותוצאה.
+  - ציטוט: „Joshua Angrist and Guido Imbens showed how natural experiments can be used to arrive at precise conclusions about cause and effect.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 12 · confirmed
+- **c19** לפי קורות החיים של אנגריסט, המאמר על אפקט הטיפול הממוצע המקומי עם אימבנס פורסם ב-Econometrica במרץ 1994.
+  - ציטוט: „Identification and Estimation of Local Average Treatment Effects,” (with Guido Imbens), Econometrica, March 1994.“
+  - [MIT Economics, קורות חיים של אנגריסט, מרץ 2025](https://economics.mit.edu/sites/default/files/2025-03/Vita_Mar2025.pdf) · שורה 10 · confirmed
+- **c18** לפי MIT Technology Review, מאמר מ-1994 של אנגריסט ואימבנס ניסח את הרעיון שהאפקט הממוצע של מדיניות נמדד בעיקר לפי השפעתה על אנשים שאחרת לא היו נחשפים לנסיבות שעודדה.
+  - ציטוט: „The paper formalized the idea that the average effect of, say, a new government policy is best measured by its influence on people who otherwise never would have found themselves in the circumstances it encouraged.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 27 · confirmed
+- **c67** לפי MIT Technology Review, מומחה האקונומטריקה ויטני ניואי כינה את מאמרו של אנגריסט ואימבנס מ-1994 אחד המאמרים הטובים ביותר באקונומטריקה בעשור.
+  - ציטוט: „That’s probably one of the very best papers over a 10-year span in econometrics“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 29 · confirmed
+- **c36** לפי MIT Technology Review, אנגריסט לא המציא את השיטות מעין-הניסוייות, שהתפשטו מהשמונים בידי קבוצת כלכלנים בולטים כולל אלן קרוגר.
+  - ציטוט: „they were largely popularized from the 1980s onward by a group of prominent economists including Alan Krueger“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 8 · confirmed
+- **c57** לפי ISRAEL21c, אנגריסט היה מרצה בכיר באוניברסיטה העברית מ-1991 עד 1996.
+  - ציטוט: „was a senior lecturer at the Hebrew University of Jerusalem from 1991 to 1996“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 9 · confirmed
+- **c58** לפי קורות החיים שלו, אנגריסט היה מרצה בכיר במחלקה לכלכלה באוניברסיטה העברית בשנים 1991-95.
+  - ציטוט: „Senior Lecturer in Economics, Hebrew University Economics Department, 1991-95.“
+  - [MIT Economics, קורות חיים של אנגריסט, מרץ 2025](https://economics.mit.edu/sites/default/files/2025-03/Vita_Mar2025.pdf) · שורה 2 · confirmed
+- **c56** ב-1994 שירת אנגריסט בקבוצת עבודה של משרד האוצר הישראלי ליחסי שוק העבודה הישראלי-פלסטיני.
+  - ציטוט: „In 1994, Angrist served on the Israeli Finance Ministry’s Working Group on Israeli-Palestinian Labor Market Relations.“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 9 · confirmed
+- **c34** לפי MIT Technology Review, בישראל מוגבלות כיתות ל-40 תלמידים, ואנגריסט ולבי ניצלו זאת לבחינת השפעת גודל כיתה.
+  - ציטוט: „In Israel, classes are capped at 40 students.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 26 · confirmed
+- **c35** לפי MIT Technology Review, אנגריסט ולבי מצאו שכיתות קטנות הניבו שיפור משמעותי בחשבון ובקריאה אצל תלמידי כיתה ה'.
+  - ציטוט: „Angrist and Lavy found that smaller class sizes generated “significant and substantial” gains in math and reading achievement among the fifth-graders“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 26 · confirmed
+- **c59** פרופ' ויקטור לבי מהאוניברסיטה העברית אמר שאנגריסט הוא ידיד נאמן של מדינת ישראל.
+  - ציטוט: „Joshua Angrist is a loyal friend of the State of Israel and of Hebrew University.“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 10 · confirmed
+- **c27** לפי MIT Technology Review, אנגריסט בנה מעין מעבדה וירטואלית לכלכלה שבה הוא מפיק תשובות מדויקות לשאלות חברתיות קשות.
+  - ציטוט: „Angrist has built a kind of virtual laboratory of economics, where he generates precise answers to difficult social questions.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 2 · confirmed
+- **c28** לפי MIT Technology Review, אנגריסט מסתמך על נתונים אמפיריים בלבד המאירים קשרים סיבתיים בחברה.
+  - ציטוט: „Angrist uses only empirical data that illuminate causal relationships in society.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 2 · confirmed
+- **c44** לפי MIT Technology Review, ב-2011 השיק אנגריסט יחד עם אוטור ופאראג פתאק את היוזמה לאפקטיביות בתי ספר ואי-שוויון (SEII).
+  - ציטוט: „In 2011, along with Autor and fellow MIT economist Parag Pathak, he launched the School Effectiveness and Inequality Initiative (SEII)“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 36 · confirmed
+- **c48** לפי The Tech, אנגריסט אמר שבבתי ספר צ'ארטר מתקבלים מועמדים בהגרלה, וזהו המפתח לאקראיות.
+  - ציטוט: „some applicants to charter schools are admitted by lottery, and that turns out to be the key“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 20 · confirmed
+- **c45** לפי MIT Technology Review, דו"ח מ-2009 מצא שבתי ספר צ'ארטר מסוימים בבוסטון הניבו עלייה ממוצעת של כ-15 אחוזונים במבחני מתמטיקה בחטיבת הביניים.
+  - ציטוט: „In a 2009 report, they found that certain Boston charter schools had produced an average gain of roughly 15 percentile points for middle-school students on the state math exams.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 38 · confirmed
+- **c47** לפי MIT Technology Review, מושל מסצ'וסטס ראש עיריית בוסטון אימצו עמדות ידידותיות יותר לצ'ארטר זמן קצר אחרי פרסום המחקר.
+  - ציטוט: „Both Massachusetts governor Deval Patrick and Boston mayor Thomas Menino adopted more charter-friendly positions soon after the research was released“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 43 · confirmed
+- **c46** לפי MIT Technology Review, אנגריסט סבור שבתי ספר צ'ארטר שונים זה מזה מכדי להצדיק מסקנות גורפות.
+  - ציטוט: „Angrist thinks charter schools may be too different from one another to justify sweeping conclusions“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 39 · confirmed
+- **c38** לפי MIT Technology Review, אסתר דופלו, שאנגריסט הנחה, אמרה שהתמקדותו בהטיית הבחירה הניעה אותה לערוך ניסויי שדה.
+  - ציטוט: „spurred her to go beyond his techniques and conduct actual field experiments“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 10 · confirmed
+- **c39** לפי דיוויד אוטור ב-MIT Technology Review, אנגריסט הצליח לענות על שאלות שאחרים לא חשבו שאפשר לענות עליהן באופן אמפירי.
+  - ציטוט: „figured out how to answer questions other people didn’t think could be answered“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 30 · confirmed
+- **c37** לפי MIT Technology Review, אנגריסט היה בין 100 הכלכלנים המצוטטים ביותר בעולם, על פי הפדרל ריזרב של סנט לואיס.
+  - ציטוט: „As of August, he was one of the 100 most-cited economists in the world, according to the Federal Reserve Bank of St. Louis“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 7 · confirmed
+- **c49** לפי The Tech, אנגריסט פקפק בכך שכלי דאטה ו-AI מחוללים מהפכה באקונומטריקה, וציין שהכלים הללו נדירות מרכזיים.
+  - ציטוט: „that those tools are revolutionizing econometrics as much as some of the other fields where they’re used“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 21 · confirmed
+- **c7** יו"ר ועדת הפרס אמר שמחקרם של אנגריסט ואימבנס ושל קארד שיפר מאוד את היכולת לענות על שאלות סיבתיות מרכזיות, לתועלת רבה לחברה.
+  - ציטוט: „Their research has substantially improved our ability to answer key causal questions, which has been of great benefit to society“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 6 · confirmed
+- **c10** לפי האקדמיה, המסגרת שיצרו אנגריסט ואימבנס שינתה מן היסוד את גישת החוקרים לשאלות אמפיריות על בסיס ניסויים טבעיים או ניסויי שדה אקראיים.
+  - ציטוט: „The framework they created has radically changed how researchers approach empirical questions using data from natural experiments or randomised field experiments.“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 8 · confirmed
+- **c20** לפי ועדת הנובל, המסגרת של אנגריסט ואימבנס אומצה בהרחבה בידי חוקרים העובדים עם נתונים תצפיתיים.
+  - ציטוט: „The framework developed by Angrist and Imbens has been widely adopted by researchers who work with observational data.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 14 · confirmed
+- **c21** לפי ועדת הנובל, הבהרת ההנחות הדרושות לביסוס קשר סיבתי הגבירה את השקיפות והאמינות של מחקר אמפירי.
+  - ציטוט: „By clarifying the assumptions necessary to establish a causal relationship, their framework has also increased the transparency“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 14 · confirmed
+- **c6** סכום הפרס הוא 10 מיליון כתר שוודי, מחציתו לקארד והמחצית השנייה במשותף לאנגריסט ולאימבנס.
+  - ציטוט: „Prize amount: 10 million Swedish kronor, with one half to David Card and the other half jointly to Joshua Angrist and Guido Imbens.“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 14 · confirmed
+- **c24** לפי האקדמיה, מחקרי קארד הראו בין השאר שהעלאת שכר המינימום אינה מובילה בהכרח לפחות משרות.
+  - ציטוט: „The results showed, among other things, that increasing the minimum wage does not necessarily lead to fewer jobs.“
+  - [האקדמיה המלכותית השוודית למדעים, 11.10.2021](https://www.kva.se/en/news/ekonomipriset-2021-2/) · שורה 4 · confirmed
+- **c23** לפי ועדת הנובל, בראשית שנות ה-90 הדעה המקובלת בקרב כלכלנים הייתה ששכר מינימום גבוה מפחית תעסוקה.
+  - ציטוט: „In the early 1990s, the conventional wisdom among economists was that higher minimum wages lead to lower employment because they increase wage costs for businesses.“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 8 · confirmed
+- **c66** לפי NBER, שלושת הזוכים היו שותפים בתוכנית לימודי העבודה של NBER, שקארד ניהל כמעט עשור.
+  - ציטוט: „All three were affiliated with the NBER Labor Studies Program, which Card directed for nearly a decade.“
+  - [NBER, אוקטובר 2021](https://www.nber.org/news/joshua-angrist-david-card-and-guido-imbens-awarded-2021-nobel-prize) · שורה 4 · confirmed
+- **c60** לפי ISRAEL21c, אנגריסט הוא הישראלי ה-13 שזוכה בנובל והשלישי בכלכלה.
+  - ציטוט: „Now he has become the 13th Israeli to win the coveted award, and the third to win it in economics.“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 11 · confirmed
+- **c64** לפי The Tech, אנגריסט הוא חבר הסגל השמיני של MIT שזוכה בנובל בכלכלה.
+  - ציטוט: „Angrist is the eighth MIT faculty member to win the Nobel Prize in Economic Sciences.“
+  - [The Tech (MIT), 14.10.2021](https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist) · שורה 24 · confirmed
+- **c65** לפי קורות החיים של אנגריסט, הוא נבחר לחבר באקדמיה הלאומית למדעים באפריל 2023 וקיבל תואר דוקטור לשם כבוד מאוברלין ביוני 2022.
+  - ציטוט: „Elected Member, National Academy of Sciences, April 2023. Honorary Degrees, Oberlin College, June 2022“
+  - [MIT Economics, קורות חיים של אנגריסט, מרץ 2025](https://economics.mit.edu/sites/default/files/2025-03/Vita_Mar2025.pdf) · שורה 18 · confirmed
+- **c43** קארד אמר שאחד הסודות להצלחתו של אנגריסט הוא עקשנותו.
+  - ציטוט: „One of the secrets of his success is his tenacity“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 35 · confirmed
+- **c40** לפי MIT Technology Review, חלק מהכלכלנים מצאו אמפיריציזם טהור זר, וכלכלנים צעירים העובדים בדרכו של אנגריסט ספגו ביקורת.
+  - ציטוט: „some younger economists working in the mode of Angrist, Card, and Krueger have drawn criticism“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 32 · confirmed
+- **c41** לפי MIT Technology Review, מאמר ב-New Republic מ-2007 גינה את "משחק הסלון האקדמי" של חוקרים חדשים העושים שימוש בניסויים טבעיים.
+  - ציטוט: „A 2007 article in the New Republic decried the “academic parlor game” played by new scholars using natural experiments.“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 32 · confirmed
+- **c42** אנגריסט אמר שהייתה התנגדות בעשור האחרון לטענה שהוא ותלמידיו עוסקים בכלים ולא בשאלות, וסבר שזה לא הוגן.
+  - ציטוט: „There has been some pushback in the last 10 years, that guys like me, or my students, or my school of thought—that we’re all about the tools and not about the questions“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 33 · confirmed
+- **c13** לפי ועדת הנובל, אנגריסט וקרוגר מצאו שהשפעתה של שנת לימוד נוספת על ההכנסה היא תשעה אחוזים.
+  - ציטוט: „the effect of an additional year of education on income was nine per cent“
+  - [Nobel Prize Committee, Popular science background, 2021](https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf) · שורה 6 · confirmed
+- **c15** לפי MIT Technology Review, אנגריסט וקרוגר מצאו ששנת לימוד נוספת שווה כ-7.5 אחוזים יותר בשכר שנתי.
+  - ציטוט: „an additional year of education was worth about 7.5 percent more in annual earnings“
+  - [MIT Technology Review, 2.1.2013](https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/) · שורה 24 · confirmed
+- **c61** לפי ISRAEL21c, אנגריסט יתחלק עם אימבנס במחצית מסכום הפרס, שצוין כ-1.14 מיליון דולר.
+  - ציטוט: „He will share half the $1.14 million prize money with Imbens for their“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 7 · confirmed
+- **c68** הוא נולד למשפחה יהודית באוהיו, ולפי ISRAEL21c הוא בעל אזרחות אמריקאית וישראלית.
+  - ציטוט: „Ohio-born Angrist, a 61-year-old dual American and Israeli citizen,“
+  - [ISRAEL21c, אוקטובר 2021](https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/) · שורה 6 · confirmed
+- **c69** הוא נולד למשפחה יהודית באוהיו, ולפי ISRAEL21c הוא בעל אזרחות אמריקאית וישראלית.
+  - ציטוט: „Mr. Angrist was born in Columbus, Ohio, and moved to Pittsburgh for his parents' work.“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://www.post-gazette.com/business/career-workplace/2021/10/18/Joshua-Angrist-Nobel-Prize-in-economics-Pittsburgh-Allderdice-High-School-grad-Shadyside-Squirrel-Hill/stories/202110150064) · שורה 35 · confirmed
+- **c70** הוא נולד למשפחה יהודית באוהיו, ולפי ISRAEL21c הוא בעל אזרחות אמריקאית וישראלית.
+  - ציטוט: „He attended the Hebrew Institute and grew up at Congregation Dor Hadash where he celebrated his bar mitzvah.“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/) · שורה 3 · confirmed
+- **c71** הוא נולד למשפחה יהודית וגדל בפיטסבורג.
+  - ציטוט: „He attended the Hebrew Institute and grew up at Congregation Dor Hadash where he celebrated his bar mitzvah.“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/) · שורה 3 · confirmed
+- **c72** הוא נולד למשפחה יהודית וגדל בפיטסבורג.
+  - ציטוט: „an Israeli-American economist who grew up in Pittsburgh“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/) · שורה 1 · confirmed
+- **c73** הוא נולד למשפחה יהודית וגדל בפיטסבורג.
+  - ציטוט: „Growing up, Mr. Angrist went to synagogue with his family“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://www.post-gazette.com/business/career-workplace/2021/10/18/Joshua-Angrist-Nobel-Prize-in-economics-Pittsburgh-Allderdice-High-School-grad-Shadyside-Squirrel-Hill/stories/202110150064) · שורה 40 · confirmed
+- **c77** השניים קיבלו מחצית מסכום של 10 מיליון כתר שוודי, שהם 1.14 מיליון דולר, והשאר הלך לקארד
+  - ציטוט: „The winners of the economics prize will share prize money of 10 million kronor ($1.1 million), with Card getting half of it“
+  - [Fortune: Nobel Prize in economics 2021 (Card, Angrist, Imbens)](https://fortune.com/2021/10/11/nobel-prize-economics-david-card-joshua-angrist-guido-imbens/) · שורה 9 · confirmed
+- **c78** השניים קיבלו מחצית מסכום של 10 מיליון כתר שוודי, שהם 1.14 מיליון דולר, והשאר הלך לקארד
+  - ציטוט: „The winners share 10 million Swedish crowns ($1.14 million).“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/) · שורה 2 · confirmed
+- **c79** אנגריסט ואימבנס קיבלו יחד מחצית מסכום הפרס של 10 מיליון כתר שוודי (1.14 מיליון דולר), והשאר הלך לזוכה השלישי, קארד.
+  - ציטוט: „The winners of the economics prize will share prize money of 10 million kronor ($1.1 million), with Card getting half of it“
+  - [Fortune: Nobel Prize in economics 2021 (Card, Angrist, Imbens)](https://fortune.com/2021/10/11/nobel-prize-economics-david-card-joshua-angrist-guido-imbens/) · שורה 9 · confirmed
+- **c80** אנגריסט ואימבנס קיבלו יחד מחצית מסכום הפרס של 10 מיליון כתר שוודי (1.14 מיליון דולר), והשאר הלך לזוכה השלישי, קארד.
+  - ציטוט: „The winners share 10 million Swedish crowns ($1.14 million).“
+  - [ISRAEL21c: Israeli-American economist wins Nobel Prize](https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/) · שורה 2 · confirmed
+- **c-aud-20261127-1** קורות החיים של אנגריסט: באפריל 2023
+  - ציטוט: „Elected Member, National Academy of Sciences, April 2023“
+  - [MIT Economics, קורות חיים של אנגריסט, מרץ 2025](https://economics.mit.edu/sites/default/files/2025-03/Vita_Mar2025.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** האקדמיה הלאומית למדעים: הבחירה הוכרזה ב-2 במאי 2023
+  - ציטוט: „announced today the election of 120 members“
+  - [National Academy of Sciences, 2023 NAS Election, May 2, 2023](https://www.nasonline.org/news/2023-nas-election/) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** האקדמיה המלכותית השוודית למדעים, 11.10.2021 · official · https://www.kva.se/en/news/ekonomipriset-2021-2/
+- **src2** The Tech (MIT), 14.10.2021 · press · https://thetech.com/2021/10/14/2021-econ-nobel-memorial-angrist
+- **src4** ISRAEL21c, אוקטובר 2021 · press · https://archive.israel21c.org/israeli-american-economist-wins-nobel-prize/
+- **src5** Nobel Prize Committee, Popular science background, 2021 · official · https://www.nobelprize.org/uploads/2021/10/popular-economicsciencesprize2021-2.pdf
+- **src6** MIT Technology Review, 2.1.2013 · press · https://www.technologyreview.com/2013/01/02/180812/the-natural-experimenter/amp/
+- **src7** MIT Economics, קורות חיים של אנגריסט, מרץ 2025 · official · https://economics.mit.edu/sites/default/files/2025-03/Vita_Mar2025.pdf
+- **src8** NBER, אוקטובר 2021 · organisation · https://www.nber.org/news/joshua-angrist-david-card-and-guido-imbens-awarded-2021-nobel-prize
+- **src9** ISRAEL21c: Israeli-American economist wins Nobel Prize · press · https://www.post-gazette.com/business/career-workplace/2021/10/18/Joshua-Angrist-Nobel-Prize-in-economics-Pittsburgh-Allderdice-High-School-grad-Shadyside-Squirrel-Hill/stories/202110150064
+- **src10** ISRAEL21c: Israeli-American economist wins Nobel Prize · press · https://jewishchronicle.timesofisrael.com/former-pittsburgher-awarded-nobel-prize-in-economics/
+- **src11** Fortune: Nobel Prize in economics 2021 (Card, Angrist, Imbens) · press · https://fortune.com/2021/10/11/nobel-prize-economics-david-card-joshua-angrist-guido-imbens/
+- **src9001** National Academy of Sciences, 2023 NAS Election, May 2, 2023 · official · https://www.nasonline.org/news/2023-nas-election/
+
+## תמונות (8)
+
+- **m1** יהושע אנגריסט מדבר בראיון, כפי שנראה בתמונה מתוך סרטון משנת 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Joshua_Angrist_-_2011.jpg · Wikimedia Commons · קרדיט: MeJudice · רישיון: CC BY 3.0
+- **m2** צילום קבוצתי של חתני פרס נובל אמריקנים לשנת 2022 בקבלת הפנים של שגרירות ארצות הברית בשוודיה; אנגריסט נמנה עם הנוכחים לפי תיאור הקובץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_2022_Group_-_52637857287.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m3** בניין המחלקה לכלכלה ב-MIT בקיימברידג', מסצ'וסטס, בין עצים בצבעי סתיו.
+  - מקור: https://commons.wikimedia.org/wiki/File:MIT_Department_of_Economics_-_Morris_and_Sophie_Chang_Building_%28Building_E52%29_%2854960815443%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+- **m9** גידו אימבנס, שותפו של אנגריסט לפרס נובל, בצילום דיוקן משנת 2025.
+  - מקור: https://commons.wikimedia.org/wiki/File:Guido_Imbens_2025_Reprocessed.jpg · Wikimedia Commons · קרדיט: Cmichel67 · רישיון: CC BY-SA 4.0
+- **m11** גידו אימבנס מחייך ומחווה בידיו בזמן הרצאה באוניברסיטת בראון, 3 במרץ 2022.
+  - מקור: https://commons.wikimedia.org/wiki/File:Guido_Imbens_Lemley_Lecture_2.jpg · Wikimedia Commons · קרדיט: Filetime · רישיון: CC0
+- **m13** דיוויד קארד, שחולק עם אנגריסט את פרס נובל בכלכלה 2021, בראיון של אוניברסיטת ברקלי על הפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:David_Card_-_Nobel_prize_interview_screenshot.png · Wikimedia Commons · קרדיט: Roxanne Makasdjian and Alan Toth for the University of California, Berkeley · רישיון: CC BY 3.0
+- **m14** מסיבת עיתונאים בהכרזה על פרס נובל בכלכלה בשנת 2008, באקדמיה המלכותית השוודית למדעים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel2008Economics_news_conference1.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+- **m15** חתני פרס נובל בכלכלה, בכימיה ובפיזיקה יושבים בשורה במסיבת עיתונאים בשטוקהולם, 2009.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2009-Press_Conference_KVA-02.jpg · Wikimedia Commons · קרדיט: Prolineserver (talk) · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m4** דיווח של רויטרס על זכייתם של קארד, אנגריסט ואימבנס בנובל בכלכלה 2021 על פיתוח "ניסויים טבעיים". · https://www.youtube.com/watch?v=AwCRJ6lnHSQ · Reuters
+- **m5** ערוץ פרס נובל מביא את תגובתו הראשונה של אנגריסט בראיון טלפוני, אחרי שישן בזמן שמסטוקהולם התקשרו אליו. · https://www.youtube.com/watch?v=Bh_CXgAdou8 · Nobel Prize
+- **m6** דיווח של ynet על זכייתו של ג'ושוע אנגריסט, פרופסור ב-MIT, בחצי מפרס הנובל בכלכלה יחד עם גידו אימבנס. · https://www.youtube.com/watch?v=XfMFqUBGHKI · ynet
+- **m7** כתבה של חדשות כאן על זכייתו בנובל של החוקר האמריקני-ישראלי אנגריסט. · https://www.youtube.com/watch?v=qDF1Fdk5eCQ · כאן | חדשות - תאגיד השידור הישראלי
+- **m8** דיווח של סוכנות AFP על הענקת פרס נובל לכלכלה לדיוויד קארד, ליהושע אנגריסט ולגידו אימבנס. · https://www.youtube.com/watch?v=og3iJU7ifR4 · AFP News Agency
+
+## מחלוקות (3)
+
+- כמה מוסיפה שנת לימוד נוספת להכנסה, לפי אנגריסט וקרוגר?
+  - ועדת הנובל: תשעה אחוזים ‹c13›
+  - MIT Technology Review: כ-7.5 אחוזים יותר בשכר השנתי ‹c15›
+- מה הסכום שחולק לאנגריסט ולאימבנס?
+  - ISRAEL21c: השניים מתחלקים במחצית מסכום הפרס, שצוין כ-1.14 מיליון דולר ‹c61›
+  - השניים קיבלו מחצית מסכום של 10 מיליון כתר שוודי, שהם 1.14 מיליון דולר, והשאר הלך לקארד ‹c77, c78›
+- מתי נבחר אנגריסט לאקדמיה הלאומית למדעים של ארצות הברית?
+  - קורות החיים של אנגריסט: באפריל 2023 ‹c-aud-20261127-1›
+  - האקדמיה הלאומית למדעים: הבחירה הוכרזה ב-2 במאי 2023 ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- אנגריסט ואימבנס קיבלו יחד מחצית מסכום הפרס של 10 מיליון כתר שוודי (1.14 מיליון דולר), והשאר הלך לזוכה השלישי, קארד.
+
+## הערות מהדרך
+
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.timesofisrael.com/israeli-american-joshua-angrist-among-trio-to-win-nobel-priz
+- המקור לא נפתח בהורדה: https://www.aljazeera.com/news/2021/10/11/nobel-prize-in-economics-goes-to-natural-experim
+- המקור לא נפתח בהורדה: https://www.britannica.com/money/Joshua-Angrist
+- המקור לא נפתח בהורדה: https://www.ubs.com/global/en/our-firm/what-we-do/our-brand/nobel-perspectives/laureates/j
+- מחלוקת שנרשמה במחקר: שנת הפרסום של Mostly Harmless Econometrics מופיעה כ-2008 במקור אחד וכ-2009 באחר
+- מחלוקת שנרשמה במחקר: הנובל ניתן במשותף לאנגריסט ולאימבנס, ושיטת ה-LATE פותחה בשיתוף ביניהם, כך שאין לייחס אותה לאנגריסט לבדו
+- מחלוקת שנרשמה במחקר: אנגריסט הוא אמריקאי יליד אוהיו ובעל אזרחות כפולה, ולכן הגדרתו כ'ישראלי' תלויה באזרחותו ובשנות מגוריו בישראל

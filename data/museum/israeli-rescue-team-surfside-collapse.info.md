@@ -1,0 +1,320 @@
+# דף מידע: צוות חילוץ ישראלי חיפש בהריסות סרפסייד במשמרות של 12 שעות ועזר לאתר את הקורבנות
+
+`israeli-rescue-team-surfside-collapse` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (69)
+
+- **c9** מבצע "יד עוזרת" בראשות מפקד יחידת החילוץ הלאומית בפיקוד העורף של צה"ל, אל"ם (מיל') גולן וך.
+  - ציטוט: „is led by the commander of the National Rescue Unit in the IDF’s Home Front Command, Col. (res.) Golan Vach“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 3 · confirmed
+- **c71** ישראל שלחה צוות הנדסה מובחר של צה"ל לפלורידה לסייע בהתאוששות מקריסת בניין בסרפסייד.
+  - ציטוט: „Israel has sent an elite IDF engineering team to Florida to help in recovery efforts following the collapse of a 12-story condo in Surfside“
+  - [JNS, 2021](https://www.jns.org/israel-sends-emergency-rescue-team-to-florida-disaster-site/) · שורה 7 · confirmed
+- **c50** מגדלי צ'מפליין סאות' בן 12 הקומות קרס באמצע הלילה, כשהדיירים ישנו.
+  - ציטוט: „The 12-story oceanfront Champlain Towers South pancaked in the middle of the night Thursday as residents slept.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 23 · confirmed
+- **c70** חברים רבים בקהילה היהודית המקומית היו בין הנפגעים בסרפסייד, וישראל התחייבה לסייע בחיפוש ובזיהוי.
+  - ציטוט: „Many members of the local Jewish community were among those affected by the tragedy in Surfside, near Miami Beach“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 24 · confirmed
+- **c4** דובר צה"ל לתקשורת הבינלאומית אמר שהצוות נחת, הלך ישר לאתר ועבד בשתי משמרות של 12 שעות כל אחת.
+  - ציטוט: „It landed and went directly to the site, working in two shifts of 12 hours each.“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 15 · confirmed
+- **c17** וך סיפר שהצוותים למדו את מבנה הבניין עוד בישראל ובנו מודלים תלת-ממדיים של המגדל בן ה-40.
+  - ציטוט: „Vach said the teams studied the structure of Champlain Tower South while still in Israel and built 3D models of the 40-year-old high-rise.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 19 · confirmed
+- **c21** לפי Algemeiner, צוות "יד עוזרת" של צה"ל איתר 81 נעדרים עד עזיבתו את האתר ב-11 ביולי.
+  - ציטוט: „The IDF team of the rescue operation “Helping Hand,” which arrived 72 hours after the June 24 disaster, recovered 81 missing people by the time they left the Surfside site on July 11.“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 4 · confirmed
+- **c27** לפי AP, ראש מחוז מיאמי-דייד הודתה לצוות על "מסירות בלתי מתפשרת" והעניקה לו "מפתח המחוז" של כבוד.
+  - ציטוט: „thanked the battalion for their "unrelenting dedication" and presented them with an honorary "key to the county."“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 47 · confirmed
+- **c8** לפי צה"ל, המשלחת בראשות אל"ם (מיל') גולן וך כוללת 10 קציני מילואים מפיקוד העורף, כולם מומחי הנדסה.
+  - ציטוט: „According to the IDF, the delegation is headed by Col. (res.) Golan Vach, and consists of 10 reserve officers from the Home Front Command, all top experts in engineering.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 9 · confirmed
+- **c6** לפי דיווח של רויטרס, יחידת החילוץ הלאומית הגיעה למיאמי מוקדם ביום ראשון, שלושה ימים אחרי שהבניין קרס בלילה.
+  - ציטוט: „Vach’s team, the National Rescue Unit, arrived in Miami early on Sunday, three days after Champlain Tower South partially collapsed without warning while people slept early on Thursday.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 9 · confirmed
+- **c53** לפי דובר צה"ל, בבניין בן 40 שנה היו 12 דירות בכל קומה ו-196 דיירים, ובשל השעה המאוחרת רובם היו בבית.
+  - ציטוט: „The building was 40 years old, with 12 apartments on each floor, of different sizes. There were 196 people living in the building.“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 16 · confirmed
+- **c14** וך אמר שהבניין קרס באופן יוצא דופן, מבחוץ פנימה ובארבעה חלקים, כשקומה נופלת על קומה, מה שיצר אזור מאתגר במיוחד למחלצים.
+  - ציטוט: „The building collapsed unusually as it collapsed from outside into itself, in four parts, one floor caved into another creating a particularly challenging area“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 8 · confirmed
+- **c31** לפי AP, הצוות אסף מידע ממשפחות הנעדרים, רבים מהן יהודיות, כדי לבנות מודל חדר-חדר של מקומות השינה בעת הקריסה.
+  - ציטוט: „They also gathered information from families of the missing, many of whom were Jewish, to build a room-by-room model laying out where people would have been sleeping during the pre-dawn collapse.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 57 · confirmed
+- **c69** לפי CBS Miami, צה"ל שלח את הצוות אחרי שיחות בין המושל דסנטיס, ראש ממשלת ישראל ושר הביטחון, ותושבי סרפסייד ביקשו אותו.
+  - ציטוט: „The Israeli defense force sent the team after talks between Governor Ron DeSantis, the Israeli Prime Minister, and Israel's Minister of Defense.“
+  - [CBS Miami, 2021](https://www.cbsnews.com/miami/news/israel-search-team-frustrating-wait-families-surfside-condo-collapse/) · שורה 15 · confirmed
+- **c44** מושל פלורידה דסנטיס אמר שהם הביאו צוות קטן מישראל כי משפחות רבות של נעדרים רצו בכך.
+  - ציטוט: „A lot of the families who have unaccounted-for loved ones, wanted that,' Florida Governor Ron DeSantis told a news conference on Sunday.“
+  - [Jerusalem Post, 2021](https://jpost.com/international/israeli-mexican-rescuers-bring-experience-to-miami-building-collapse-672221) · שורה 35 · confirmed
+- **c59** ראש ממשלת ישראל נפתלי בנט שוחח עם המושל דסנטיס והורה לכל גופי הממשלה לסייע בכל דרישה.
+  - ציטוט: „Israeli Prime Minister Naftali Bennett spoke with Florida Gov. Ron DeSantis on Saturday evening, conveying condolences on behalf of the Israeli public.“
+  - [JNS, 2021](https://www.jns.org/israel-sends-emergency-rescue-team-to-florida-disaster-site/) · שורה 11 · confirmed
+- **c45** שר התפוצות נחמן שי אמר לדסנטיס שישראל הביאה את מיטב אנשיה, שנבחרו בקפידה ובעלי ניסיון רלוונטי מאירועים קודמים.
+  - ציטוט: „We brought you our best people. We chose carefully each one of these individuals, who come with relevant experiences from past events.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 30 · confirmed
+- **c60** מאז שנות ה-80 שלחה ישראל 30 משלחות של צה"ל ופיקוד העורף לסיוע בחיפוש והצלה במדינות שונות.
+  - ציטוט: „Since the 1980s, Israel has sent 30 delegations from the IDF and Home Front Command to provide search-and-rescue aid to countries“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 13 · confirmed
+- **c36** וך אמר שהעובדה שאמריקה ביקשה מהם לבוא הייתה כבוד וזכות גדולים.
+  - ציטוט: „The fact that America asked us to come was a great honor and privilege for us.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 66 · confirmed
+- **c58** המשלחת בראשות אל"ם (מיל') גולן וך כללה גם נציג משרד החוץ גיא גלעדי, לשעבר סגן הקונסול הכללי בישראל במיאמי.
+  - ציטוט: „The delegation is being led by Col. (res.) Golan Vach, commander of the National Rescue Unit in the IDF Home Front Command, and includes Foreign Ministry representative Guy Giladi“
+  - [JNS, 2021](https://www.jns.org/israel-sends-emergency-rescue-team-to-florida-disaster-site/) · שורה 8 · confirmed
+- **c3** לפי AP, הצוות הישראלי הצטרף לכוחות מרחבי ארה"ב וסייע לצוותי מיאמי ומיאמי-דייד בעבודה במשמרות של 12 שעות.
+  - ציטוט: „The Israeli team joined other task forces from around the United States to assist the teams from Miami and Miami-Dade County, working 12-hour shifts.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 56 · confirmed
+- **c61** יחידת החילוץ הלאומית של צה"ל הגיעה לסרפסייד יחד עם צוות טראומה ומשבר של איחוד הצלה, ארגון רפואי ישראלי.
+  - ציטוט: „The IDF’s National Search and Rescue Unit, along with members of the Psychotrauma and Crisis Response Unit of United Hatzalah, an Israeli emergency medical services organization, arrived in Surfside on Sunday morning.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 9 · confirmed
+- **c62** איחוד הצלה שלח שישה חברי יחידת טראומה ומשבר וכלב טיפולי כדי לסייע למשפחות ולקהילה, לא כדי לחפש.
+  - ציטוט: „the organization sent six members of its Psychotrauma and Crisis Response Unit (PCRU), along with a therapy dog, who worked with families and community members to help them process their grief.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 22 · confirmed
+- **c15** לפי Algemeiner, צוות הניתוח של יחידה 9900 באגף המודיעין של צה"ל, המתמחה במודיעין חזותי, בנה מודל תלת-ממדי שהדמה את אופן קריסת הבניין בן ה-40.
+  - ציטוט: „built a three-dimensional (3-D) model to replicate the way the 40-year-old building collapsed.“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 10 · confirmed
+- **c30** לפי AP, הצוות הישראלי השתמש בתוכניות הבניין כדי ליצור תמונות תלת-ממדיות מפורטות של אתר האסון.
+  - ציטוט: „The Israeli team used blueprints of the building to create detailed 3D images of the disaster site to aid in the search.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 57 · confirmed
+- **c72** לפי קצין אוכלוסייה בפיקוד העורף, צוות הפיקוד חקר את המשפחות כדי לאסוף מידע על מיקום כל אדם בדירה.
+  - ציטוט: „the Home Front Command team is playing a role in questioning the families to help gather information about who was located in each room of the apartment“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 22 · confirmed
+- **c38** וך אמר שהצוות מחפש את חדרי השינה כי האנשים ישנו.
+  - ציטוט: „We are looking for the bedrooms because people were sleeping“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 21 · confirmed
+- **c33** לפי JNS, הצוות יצר קואורדינטות בנות 12 ספרות למיקום כל חדר, עם טעות מוערכת של מטר אחד.
+  - ציטוט: „The team has generated 12-digit coordinates of the current location of each room, meaning they have an accurate mapping estimation with a margin of error of 1 meter (3.3 feet).“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 18 · confirmed
+- **c34** דובר צה"ל אמר בעצב שנמצאו יותר גופות הודות לשיטת המיפוי.
+  - ציטוט: „We can say with a lot of sadness that more bodies were found because of that“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 19 · confirmed
+- **c35** וך אמר שכולם העריכו שייקח חודשים למצוא את הגופות, אך כעת מדברים על ימים.
+  - ציטוט: „“Everyone, including myself, estimated that it would take months to find the bodies. But now we’re talking about days.”“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 67 · confirmed
+- **c1** וץ, מפקד הצוות הישראלי, אמר שמאז הגעתם עבדו בשתי משמרות של 12 שעות כל אחת.
+  - ציטוט: „Since we arrived, we have extensively worked in two shifts of 12-hours each.“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 6 · confirmed
+- **c18** לפי וך, הישראלים העבירו כל שעת ערות בחיטוט בערימת ההריסות או בפגישות עם משפחות הנעדרים, עם הפסקות שינה של שעתיים-שלוש.
+  - ציטוט: „the Israelis have spent every waking hour either sifting through the four-story pile of debris or meeting with the families of the missing, with two- to three-hour breaks for sleep, Vach said.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 17 · confirmed
+- **c19** מחצית מהצוות הישראלי נפגשה עם משפחות הקורבנות והמחצית השנייה חיפשה ללא הרף בערימת ההריסות.
+  - ציטוט: „Half of the Israeli team met with victims’ families, while the other half searched relentlessly through the rubble pile at the site.“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 4 · confirmed
+- **c40** לפי וך, המחלצים נאלצו לחדור מטרים של בטון כדי להגיע לחדרי השינה ולחפש חללים שבהם ייתכן שניצלו שורדים.
+  - ציטוט: „the crews must penetrate meters of concrete in an effort to reach the bedrooms and search for possible cavities where survivors may have found a measure of protection“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 25 · confirmed
+- **c29** לפי AP, הצוותים חיפשו בחום הקיץ העז ובגשם שוטף, והפסיקו רק כשנצפה ברק בקרבת מקום.
+  - ציטוט: „They have searched through South Florida's intense summer heat, and in pouring rain, pausing only when lightning was spotted nearby.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 56 · confirmed
+- **c37** וך אמר שזה אחד המצבים הקשים והמורכבים ביותר שראה, והוא מפקד היחידה ארבע שנים.
+  - ציטוט: „It’s one of the most difficult and complicated situations that I’ve ever seen“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 16 · confirmed
+- **c2** בסוף משמרות של 12 שעות חברי הצוות הישראלי נפגשו כדי לשוחח ולעכל את המשימה הקשה.
+  - ציטוט: „At the end of their 12-hour shifts, members of the Israeli team meet to talk and process their laborious task.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 31 · confirmed
+- **c68** מפקד הצוות הישראלי אמר למשפחות שהצוות יכול לחפש כל נעדר ולמצוא כל אדם בכל דירה.
+  - ציטוט: „We can search for every one of your loved ones missing. We can find each person in each apartment,“
+  - [Miami Herald editorial via Yahoo, 2021](https://news.yahoo.com/hope-dims-israeli-rescue-team-210129004.html) · שורה 12 · confirmed
+- **c55** ראש עיריית סרפסייד ברקט סיפר שמפקד הצוות הישראלי אמר למשפחות בלי היסוס שהמחלצים המקומיים עושים בדיוק את הדבר הנכון.
+  - ציטוט: „The commander from the Israeli team did not hesitate, turned around and said, 'They've been doing exactly the right thing.'“
+  - [Jerusalem Post, 2021](https://jpost.com/international/israeli-mexican-rescuers-bring-experience-to-miami-building-collapse-672221) · שורה 18 · confirmed
+- **c41** וך אמר שהצוות לא ויתר על התקווה ושמדי יום הוא מוצא חללים וערוצים חדשים בשכבות ההריסות.
+  - ציטוט: „But the team has not given up hope, he stresses, saying that every day it finds new spaces and channels within the layers of debris.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 33 · confirmed
+- **c46** אלעד אדרי ממשלחת צה"ל אמר שאחרי רעידת האדמה בהאיטי חילצו מישהו אחרי 108 שעות, ולכן עדיין יש סיכוי.
+  - ציטוט: „After the earthquake in Haiti, we rescued someone after 108 hours. So there is still a chance.“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 15 · confirmed
+- **c49** השר שי היה פחות אופטימי ואמר לחדשות 13 שהסיכוי למצוא מישהו חי קטן.
+  - ציטוט: „But Shai was less optimistic, telling Channel 13 news that “the chance [of finding anyone alive] is small.”“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 17 · confirmed
+- **c73** וך אמר שהשיחות עם המשפחות קשות ושהצוות מחויב לשקיפות מולן ככל שהסיכוי למצוא ניצולים הולך ופוחת.
+  - ציטוט: „his team was committed to being transparent with them as the possibility of finding victims alive grows slimmer.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 29 · confirmed
+- **c63** לפי The Media Line, ברשויות המקומיות הודיעו ביום רביעי שמטרת החיפוש אינה עוד חילוץ אלא איתור גופות.
+  - ציטוט: „On Wednesday, local authorities announced that the main objective of search teams was no longer rescue but recovery, and that the missing victims are presumed to be dead.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 49 · confirmed
+- **c64** לפי AP, הרשויות הגיעו למסקנה שאין "סיכוי לחיים" בהריסות הנותרות, אך הלחץ נותר לאתר קורבנות כדי שהמשפחות יוכלו לקבור את יקיריהן.
+  - ציטוט: „While authorities have concluded that there was "no chance of life" in the remaining rubble, the pressure remains for search crews to find victims so families can lay their loved ones to rest.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 53 · confirmed
+- **c26** לפי NBC Miami, הקריסה גבתה 98 הרוגים, וצוות מישראל בראשות אל"ם גולן וך עבד שבועיים על ערימת ההריסות.
+  - ציטוט: „The Champlain Towers collapse killed 98 people. An army of search and rescue professionals scoured the wreckage“
+  - [NBC Miami, 2021](https://nbcmiami.com/news/local/israeli-search-and-rescue-commander-compares-surfside-experience-to-responding-to-terror-attack/3166313) · שורה 7 · confirmed
+- **c22** וך אמר ל-Palm Beach Post שהוא עצמו מצא 20 מהקורבנות.
+  - ציטוט: „Vach, who said he personally found 20 of the victims, told The Palm Beach Post.“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 3 · confirmed
+- **c23** וך מצא באתר שלט עם השם "הרב A.D. Davis", ותוך 20 דקות הצוות איתר את הרב.
+  - ציטוט: „Vach found a plaque at the site that read “Rabbi A.D. Davis,” and within 20 minutes, his team had located the rabbi“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 7 · confirmed
+- **c24** וך סיפר שפגישות עם משפחות הנעדרים, עיון בתמונותיהם ולימוד חפציהם האישיים עזרו לו לדעת למי שייכים הנמצאים.
+  - ציטוט: „Meeting up with the members of the families of the missing victims, studying their photographs and learning about their individual possessions“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 6 · confirmed
+- **c25** קרובי משפחה של אסטל הדאיה בת ה-54 אישרו שזוהתה כקורבן ה-98 והאחרון של הקריסה.
+  - ציטוט: „On Monday, relatives of 54-year-old Estelle Hedaya confirmed that she had been identified as the 98th and final victim of the collapse.“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 5 · confirmed
+- **c32** מפקד כבאות מיאמי-דייד הכיר בצוות הישראלי כחברי כבוד במחלקתו.
+  - ציטוט: „Miami-Dade Fire Rescue Chief Alan Cominsky honored the team as honorary members of his department.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 51 · confirmed
+- **c28** חברי כוחות החילוץ שחיפשו באתר מסביב לשעון עמדו משני צדי הרחוב ולחצו ידיים לצוות הישראלי בפרידה.
+  - ציטוט: „Members of the task forces that have been searching the site 24 hours a day since the June 24 collapse lined both sides of the street, shaking hands and bidding farewell to the Israeli team.“
+  - [Ynetnews, יולי 2021](https://www.ynetnews.com/article/bj7ssddt00) · שורה 52 · confirmed
+- **c67** וך אמר ב-2023 שאירועים קשים כמו סרפסייד מוסיפים לחוסן ונותנים כוח להתמודד עם אירועים דומים.
+  - ציטוט: „Horrible incidents like Surfside add something to our resilience, and it allows us, it gives us the strength to face similar incidents like these“
+  - [NBC Miami, 2021](https://nbcmiami.com/news/local/israeli-search-and-rescue-commander-compares-surfside-experience-to-responding-to-terror-attack/3166313) · שורה 9 · confirmed
+- **c42** לפי גורם ישראלי, יותר משני תריסרים מתוך 150 הנעדרים היו יהודים בעלי קשרים לישראל.
+  - ציטוט: „More than two dozen of the 150 unaccounted for were Jewish and had links to Israel, according to an Israeli official.“
+  - [Inquirer News (Reuters/AP), 2021](https://newsinfo.inquirer.net/?p=1453381) · שורה 18 · confirmed
+- **c43** לפי The Media Line, היה ידוע שבין הנעדרים תושבים יהודים רבים, ובהם 20 ישראלים.
+  - ציטוט: „It was known that many Jewish residents, including 20 Israelis, were among the missing.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 9 · confirmed
+- **c56** המחלצים הישראלים הגיעו מצה"ל, כולל כ-10 קציני מילואים מפיקוד העורף ואנשי משרד החוץ, לפי הודעת צה"ל.
+  - ציטוט: „The Israeli rescuers come from the Israeli Defense Forces, the country's military, including about 10 reserve officers from the Home Front Command, along with Foreign Ministry personnel“
+  - [Jerusalem Post, 2021](https://jpost.com/international/israeli-mexican-rescuers-bring-experience-to-miami-building-collapse-672221) · שורה 46 · confirmed
+- **c10** בימים שלאחר מכן הצטרפו למשלחת עוד חמישה קצינים.
+  - ציטוט: „Over the past few days, another five officers joined the delegation.“
+  - [Algemeiner, 30.6.2021](https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/) · שורה 3 · confirmed
+- **c11** לפי Algemeiner, הצוות כלל כ-15 קציני מילואים, מומחי הנדסה וטיפול חברתי.
+  - ציטוט: „The team included about 15 reserve officers who are top experts in engineering and social care.“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · שורה 4 · confirmed
+- **c12** לפי JNS, המשלחת מנתה 15 חברים שסייעו לכוחות המגיבים בעזרת מיפוי תלת-ממדי ופעלו גם לתמיכה במשפחות הנעדרים.
+  - ציטוט: „Now, it is made up of 15 members, who are both helping first responders using the 3D mapping and conducting a humanitarian effort to support the families of the missing.“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 11 · confirmed
+- **c13** לפי דובר צה"ל, שבעה קצינים נוספים הצטרפו לצוות.
+  - ציטוט: „Seven more officers then joined the team, he said.“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 16 · confirmed
+- **c5** לפי The Media Line, עד יום שישי כבר היה צוות ישראלי באתר, ובחן את השכבות העליונות של ההריסות במשמרות של 12 שעות.
+  - ציטוט: „By Friday, an Israeli task force was onsite, sifting through the upper layers of rubble in 12-hour shifts.“
+  - [Jewish Journal, 2021](https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/) · שורה 8 · confirmed
+- **c7** לפי Times of Israel, צוות מומחי חילוץ ישראלים הצטרף ביום ראשון לעובדים אמריקאים באתר הבניין שקרס חלקית ביום חמישי.
+  - ציטוט: „A team of Israeli search-and-rescue specialists joined American workers on Sunday at the site of a Florida apartment building that partially collapsed on Thursday“
+  - [Times of Israel, 2021](https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/) · שורה 6 · confirmed
+- **c16** JNS כתב שצוות ניתוח מיחידה 9990 באגף המודיעין של צה"ל, המתמחה במודיעין חזותי, בנה מפה תלת-ממדית של הבניין שקרס.
+  - ציטוט: „members of an analysis team from the IDF Intelligence Directorate’s Unit 9990, which specializes in visual intelligence, built a three-dimensional map of the collapsed building.“
+  - [JNS, 2021](https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/) · שורה 10 · confirmed
+- **c47** לפי מיאמי הרלד, מפקד הצוות סיפר למשפחות שצוותו מצא ניצולים שבוע אחרי רעידת האדמה בהאיטי ב-2010.
+  - ציטוט: „the 10-member team’s commander told relatives his team found survivors a week after the deadly Haiti earthquake in 2010.“
+  - [Miami Herald editorial via Yahoo, 2021](https://news.yahoo.com/hope-dims-israeli-rescue-team-210129004.html) · שורה 8 · confirmed
+- **c48** וך אמר ל-CBS Miami שלפני עשור מצא בהאיטי ב-2010 אדם חי בנסיבות דומות, בן 64.
+  - ציטוט: „Ten years ago I found a man in similar circumstances alive in Haiti in 2010. We saved him, he was 64 years old,“
+  - [CBS Miami, 2021](https://www.cbsnews.com/miami/news/israel-search-team-frustrating-wait-families-surfside-condo-collapse/) · שורה 14 · confirmed
+- **c74** לפי המכון הלאומי לתקנים וטכנולוגיה של ארצות הברית (NIST), ב-24 ביוני 2021 קרס חלקית מגדל Champlain Towers South, בניין מגורים בן 12 קומות בסרפסייד שבפלורידה.
+  - ציטוט: „On June 24, 2021, Champlain Towers South, a 12-floor condominium in Surfside, Florida, partially collapsed“
+  - [NIST, Champlain Towers South Collapse](https://www.nist.gov/disaster-and-failure-studies/champlain-towers-south-collapse) · שורה 6 · confirmed
+- **c-aud-20261127-1** צה"ל, כפי שדיווח Algemeiner: הצוות הוציא 81 נעדרים עד שעזב ב-11 ביולי
+  - ציטוט: „recovered 81 missing people by the time they left the Surfside site on July 11“
+  - [Algemeiner, 26.7.2021](https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** גולן וך ל-Israel National News: רוב הנעדרים אותרו בידי הצוות הישראלי, אבל החילוץ נעשה בעיקר בידי הצוותים האמריקאיים
+  - ציטוט: „the extraction of the missing people was done mainly by the American teams“
+  - [Israel National News, 30.7.2021](https://www.israelnationalnews.com/news/310863) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** וך, שפיקד אז על היחידה זה ארבע שנים, אמר שזה אחד המצבים הקשים והמורכבים ביותר שראה.
+  - ציטוט: „Vach, who has commanded his unit for four years, said on Tuesday.“
+  - [Reuters via Inquirer.net, Israeli commander describes harrowing Florida condo rescue operation, 6.2021](https://newsinfo.inquirer.net/1453381/israeli-commander-describes-harrowing-florida-condo-rescue-operation) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Algemeiner, 30.6.2021 · press · https://www.algemeiner.com/2021/06/30/there-is-always-hope-israeli-rescue-unit-continues-to-help-search-for-survivors-of-surfside-condo-collapse/
+- **src2** JNS, 2021 · press · https://www.jns.org/israel-sends-emergency-rescue-team-to-florida-disaster-site/
+- **src3** Times of Israel, 2021 · press · https://www.timesofisrael.com/idf-delegation-begins-work-at-florida-disaster-site-as-death-toll-rises-to-9/
+- **src4** JNS, 2021 · press · https://www.jns.org/an-inside-look-at-the-israeli-rescue-effort-in-surfside/
+- **src5** Inquirer News (Reuters/AP), 2021 · press · https://newsinfo.inquirer.net/?p=1453381
+- **src6** Algemeiner, 26.7.2021 · press · https://www.algemeiner.com/2021/07/26/idf-says-it-recovered-over-80-percent-of-missing-victims-in-surfside-condo-collapse/
+- **src7** Ynetnews, יולי 2021 · press · https://www.ynetnews.com/article/bj7ssddt00
+- **src8** Jewish Journal, 2021 · press · https://jewishjournal.com/news/338564/israeli-expertise-brings-closure-to-surfside-disaster-in-matter-of-days/
+- **src9** CBS Miami, 2021 · press · https://www.cbsnews.com/miami/news/israel-search-team-frustrating-wait-families-surfside-condo-collapse/
+- **src10** Jerusalem Post, 2021 · press · https://jpost.com/international/israeli-mexican-rescuers-bring-experience-to-miami-building-collapse-672221
+- **src11** Miami Herald editorial via Yahoo, 2021 · press · https://news.yahoo.com/hope-dims-israeli-rescue-team-210129004.html
+- **src12** NBC Miami, 2021 · press · https://nbcmiami.com/news/local/israeli-search-and-rescue-commander-compares-surfside-experience-to-responding-to-terror-attack/3166313
+- **src13** NIST, Champlain Towers South Collapse · official · https://www.nist.gov/disaster-and-failure-studies/champlain-towers-south-collapse
+- **src9001** Israel National News, 30.7.2021 · press · https://www.israelnationalnews.com/news/310863
+- **src9002** Reuters via Inquirer.net, Israeli commander describes harrowing Florida condo rescue operation, 6.2021 · press · https://newsinfo.inquirer.net/1453381/israeli-commander-describes-harrowing-florida-condo-rescue-operation
+
+## תמונות (20)
+
+- **m1** אנשי צוותי חילוץ, ובהם חייל במדי צה"ל ירוקים, עומדים בין ההריסות ומפנים פסולת בדליים.
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Surfside_condominium_building_collapse%2C_June_2021._III.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m2** חייל במדים ירוקים וקסדה כתומה עומד על ערימת הריסות לצד מחלצים נוספים, ומאחוריהם עגורן.
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Surfside_condominium_building_collapse%2C_June_2021._VI.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m3** בלילה, מחלצים במדים ירוקים וקסדות צהובות רכונים על ההריסות ומחפשים בין הפסולת, לצד דליים.
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Surfside_condominium_building_collapse%2C_June_2021._V.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m9** שרידי הבניין שקרס בסרפסייד, אוקטובר 2021, עם מוטות ברזל תלושים
+  - מקור: https://commons.wikimedia.org/wiki/File:Remains_of_the_Collapsed_Florida_Surfside_Condo_%282021-10-04%29.jpg · Wikimedia Commons · קרדיט: Steve Jurvetson · רישיון: CC BY 2.0
+- **m10** מראה אווירי של הבניין שקרס ושל רכבי חירום סביבו, בשעת בין ערביים
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_1.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department. The original uploader was TheEpicGhosty at English Wikipedia. · רישיון: Public domain
+- **m11** החלק שנותר עומד מהבניין שקרס, בלילה, מעל ערימת הריסות
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_2.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department · רישיון: Public domain
+- **m12** כבאים מחפשים ניצולים בין ההריסות של הבניין שקרס בלילה
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_3.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department. The original uploader was TheEpicGhosty at English Wikipedia. · רישיון: Public domain
+- **m13** מבט נוסף על הבניין שקרס חלקית, עם אנשי חילוץ בשטח
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_4.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department · רישיון: Public domain
+- **m14** אנשי כבאות מיאמי-דייד עם כלבי חיפוש לפני כניסה להריסות, בלילה
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_5.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department · רישיון: Public domain
+- **m15** ההריסות ביום: רכבים פגועים, אזור ישיבה בחוץ ומחלצים עם כלב חיפוש
+  - מקור: https://commons.wikimedia.org/wiki/File:Surfside_condominium_collapse_photo_from_Miami-Dade_Fire_Rescue_6.jpg · Wikimedia Commons · קרדיט: Miami-Dade Fire Rescue Department. The original uploader was TheEpicGhosty at English Wikipedia. · רישיון: Public domain
+- **m16** מודל תלת-ממדי של יחידה 9900 הממפה את הבניין שקרס, בשימוש משלחת פיקוד העורף
+  - מקור: https://commons.wikimedia.org/wiki/File:IDF_Aid_Mission_to_Surfside_condominium_building_collapse%2C_June_2021._IV.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m17** אנשי משלחת החילוץ של פיקוד העורף על ההריסות בסרפסייד
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A9%D7%9C%D7%97%D7%AA_%D7%94%D7%97%D7%99%D7%9C%D7%95%D7%A5_%D7%A9%D7%9C_%D7%94%D7%99%D7%97%D7%A6%22%27%D7%90_%D7%91%D7%A1%D7%A8%D7%A4%D7%A1%D7%99%D7%99%D7%93_%D7%9E%D7%99%D7%90%D7%9E%D7%99.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m18** מגדלי צ'מפליין סאות' בסרפסייד, מבט מקצה רחוב 87, לפני הקריסה
+  - מקור: https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_%2887th_Terrace_view%2C_Surfside%2C_Miami%2C_FL%29.png · Wikimedia Commons · קרדיט: Mapillary user "Microsoft" · רישיון: CC BY-SA 4.0
+- **m19** מגדלי צ'מפליין סאות' בסרפסייד מגובה הרחוב, לפני הקריסה
+  - מקור: https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg · Wikimedia Commons · קרדיט: Mapillary user "Microsoft" · רישיון: CC BY-SA 4.0
+- **m20** משאית וציוד חילוץ והצלה של פיקוד העורף בהדגמה, 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Home_Front_Command_Continuing_Education_Program_%286%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m21** חיילים ולוחמות של פיקוד העורף מקשיבים להדרכה על ציוד חילוץ, 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Home_Front_Command_Continuing_Education_Program_%287%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m22** לוחמות פיקוד העורף ליד ציוד חילוץ והצלה בהכשרה, 2012
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Home_Front_Command_Continuing_Education_Program.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m23** פגישה של משלחת סיוע של פיקוד העורף ביפן, 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_Acting_in_Japan_%285%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m24** לוחמות של פיקוד העורף בין חורבות בטון ומוטות ברזל, סדרוט, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Search_and_Rescue_Team_Deal_with_Rocket_Damage_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m25** לוחמת של פיקוד העורף עם קסדה ומשקפי מגן בין הריסות, 2007
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Search_and_Rescue_Team_Deal_with_Rocket_Damage.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m4** רויטרס: מפקד יחידת החילוץ הישראלית, אל"ם גולן וך, מתאר את פעולת החילוץ באתר הקריסה בפלורידה. · https://www.youtube.com/watch?v=SLyVIvtX2F0 · Reuters
+- **m5** דיווח של AP על אנשי חילוץ ישראלים שמשתתפים במבצע החיפוש וההצלה בסרפסייד, פלורידה. · https://www.youtube.com/watch?v=77hrq_wr7tg · Associated Press
+- **m6** ILTV: המשלחת הישראלית מצטרפת למאמצי החיפוש וההצלה בסרפסייד. · https://www.youtube.com/watch?v=w2l1uhyZrwU · ILTV Israel News
+- **m7** WSVN: מפקד משלחת החילוץ הישראלית מספר שנמצאו גופות נוספות באתר הקריסה בסרפסייד. · https://www.youtube.com/watch?v=7ptSYm9UHOw · WSVN-TV
+- **m8** CBS Miami: קולונלים בצוות החילוץ הישראלי הוכרו כחברי כבוד בכבאות מיאמי-דייד, לאחר שסייעו בחיפושים. · https://www.youtube.com/watch?v=sYQaY5r_3gM · CBS Miami
+
+## מחלוקות (6)
+
+- כמה מהנעדרים היו ישראלים או בעלי קשר לישראל?
+  - לפי גורם ישראלי, יותר משני תריסרים מתוך 150 הנעדרים היו יהודים בעלי קשרים לישראל ‹c42›
+  - לפי The Media Line, בין הנעדרים היו 20 ישראלים ‹c43›
+- כמה אנשים מנתה המשלחת הישראלית?
+  - לפי צה"ל, 10 קציני מילואים מפיקוד העורף ‹c8›
+  - לפי הודעת צה"ל, כ-10 קציני מילואים ואנשי משרד החוץ ‹c56›
+  - לפי Algemeiner, בימים שלאחר מכן הצטרפו עוד חמישה קצינים, והצוות כלל כ-15 קציני מילואים ‹c10, c11›
+  - לפי JNS, המשלחת מנתה 15 חברים, ולפי דובר צה"ל הצטרפו שבעה קצינים נוספים ‹c12, c13›
+- מתי הגיע הצוות הישראלי לאתר?
+  - לפי The Media Line, עד יום שישי כבר היה צוות ישראלי באתר ‹c5›
+  - לפי רויטרס ו-Times of Israel, הצוות הגיע ביום ראשון ‹c6, c7›
+- איזו יחידה בנתה את המודל התלת-ממדי?
+  - לפי Algemeiner, יחידה 9900 ‹c15›
+  - JNS כתב שצוות ניתוח מיחידה 9990 באגף המודיעין של צה"ל, המתמחה במודיעין חזותי, בנה מפה תלת-ממדית של הבניין שקרס, אם כי באותה כתבה מפקד הצוות מתואר כמפקד צוות 9900. ‹c16›
+- כמה זמן אחרי רעידת האדמה בהאיטי נמצא ניצול?
+  - אלעד אדרי אמר שחילצו מישהו אחרי 108 שעות ‹c46›
+  - לפי מיאמי הרלד, המפקד סיפר למשפחות שהצוות מצא ניצולים שבוע אחרי הרעידה ‹c47›
+  - וך אמר ל-CBS Miami שמצא בהאיטי ב-2010 אדם חי, בן 64 ‹c48›
+- מה היה חלקו של הצוות הישראלי באיתור הקורבנות ובחילוצם?
+  - צה"ל, כפי שדיווח Algemeiner: הצוות הוציא 81 נעדרים עד שעזב ב-11 ביולי ‹c-aud-20261127-1›
+  - גולן וך ל-Israel National News: רוב הנעדרים אותרו בידי הצוות הישראלי, אבל החילוץ נעשה בעיקר בידי הצוותים האמריקאיים ‹c-aud-20261127-2›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזה תאריך קרס הבניין? · https://www.nist.gov/disaster-and-failure-studies/champlain-towers-south-collapse
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: גודל המשלחת: דיווחים מזכירים 10 קצינים ודיווחים אחרים 15 אנשים
+- מחלוקת שנרשמה במחקר: לא אותר מקור ראשוני שמפרט את המשמרות; ציון 12 שעות מבוסס על דברי המפקד בעיתונות
+- מחלוקת שנרשמה במחקר: מספר הנעדרים שנמצאו (81 או מעל 80%) מבוסס על נתוני צה"ל

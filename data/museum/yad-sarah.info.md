@@ -1,0 +1,321 @@
+# דף מידע: יד שרה: משאפים שנקנו לשכנים בירושלים הפכו ליותר ממאה סניפי השאלה
+
+`yad-sarah` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (66)
+
+- **c1111** בחורף ירושלמי קשה דפקו בערבים בדלתו של אורי לופוליאנסקי ושאלו אם יש לו מכשיר אינהלציה.
+  - ציטוט: „כמעט כל ערב מישהו דפק מהר, אם יש אינלציה, כי הרופא אמר, אם יש אינלציה, אז אפשר להשאיר אותה בבת, אם לא, מיד לקחת אותה לבית חולים.“
+  - [הידברות (יוטיוב), ריאיון עם מייסד יד שרה, עלה 28.10.2021](https://www.youtube.com/watch?v=ScWYJNWxLHM) · שורה 47 · confirmed
+- **c005** הוא ואשתו מיכל קנו כמה משאפים כדי להשאיל אותם לחולי השכונה.
+  - ציטוט: „בני הזוג לופוליאנסקי קנו מספר משאפים, כדי להשאיל אותם לחולים בשכונתם.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 2 · confirmed
+- **c006** תושבי השכונה החלו להביא לבני הזוג מכשירים, הליכונים, קביים וכיסאות גלגלים.
+  - ציטוט: „תושבי השכונה החלו להביא להם מכשירים, עזרים רפואיים, הליכונים, קביים, כיסאות גלגלים ואביזרים רבים נוספים.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 2 · confirmed
+- **c444** לפי הודעת האבל של הארגון מ-8 בינואר 2026 פעלו בה 7,500 מתנדבים ב-127 סניפים.
+  - ציטוט: „7,500 מתנדבי יד שרה ב-127 סניפיה בכל הארץ כואבים ואבלים בשבר הגדול.“
+  - [יד שרה, הודעת אבל, 8.1.2026](https://yad-sarah.net/posts/%D7%94%D7%AA%D7%99%D7%99%D7%AA%D7%9E%D7%A0%D7%95) · שורה 11 · confirmed
+- **c003** הוא ואשתו מיכל קנו כמה משאפים כדי להשאיל אותם לחולי השכונה.
+  - ציטוט: „בשנת תשל"ו (1976) ייסד עם אשתו מיכל את עמותת "יד שרה"“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 2 · confirmed
+- **c314** המחזור הכספי השנתי המדווח של יד שרה ב-2024 עמד על 150,896,000 ש״ח.
+  - ציטוט: „המחזור הכספי השנתי המדווח האחרון (2024) , עמד על ₪150,896,000.“
+  - [מפתח התקציב, הסדנא לידע ציבורי](https://next.obudget.org/i/org/association/580030104) · שורה 19 · confirmed
+- **c173** רשימת מקבלי פרס ישראל לשנת תשנ״ד (1994), כפי שמפרסם הגוף המעניק, כוללת את "יד שרה" בתחום תרומה מיוחדת לחברה ולמדינה.
+  - ציטוט: „## תשנ"ד 1994 מקבלי פרס ישראל בשנת תשנ"ד“
+  - [אתר פרס ישראל, משרד החינוך](https://israel-prize.education.gov.il/israel-prize-recipients/tashnat-tashnag) · שורה 95 · confirmed
+- **c1080** אורי לופוליאנסקי נולד בחיפה ב-1951.
+  - ציטוט: „Lupolianski was born in Haifa in 1951 and served in the Israel Defense Forces as a medic. He later moved to Jerusalem, where he was a teacher in a religious school.“
+  - [The Times of Israel, 8.1.2026](https://www.timesofisrael.com/uri-lupolianski-only-ultra-orthodox-mayor-of-jerusalem-dies-at-74) · שורה 18 · confirmed
+- **c1110** לפי מה שסיפר בריאיון שעלה ליוטיוב ב-28.10.2021, משפחתו הגיעה לירושלים בחורף קשה, ולדבריו זה היה 46 שנה לפני הריאיון.
+  - ציטוט: „כשאנחנו באנו לירושלים, זה היה חורף קשה, לפני 46 שנה.“
+  - [הידברות (יוטיוב), ריאיון עם מייסד יד שרה, עלה 28.10.2021](https://www.youtube.com/watch?v=ScWYJNWxLHM) · שורה 36 · confirmed
+- **c1112** הוא סיפר שהציע לאשתו לקנות מכסף כיס שניים־שלושה מכשירי אינהלציה ולהשאיל אותם.
+  - ציטוט: „ואז דיברתי עם אשתי ואמרתי, אולי נקנה מהכסף כיס, נקנה איזה שניים, שלושה, כמו שאנחנו משאילים. חלב ולחם ומלפפון, שיהיה מכשירי אינלציה כדי לעזור לאנשים.“
+  - [הידברות (יוטיוב), ריאיון עם מייסד יד שרה, עלה 28.10.2021](https://www.youtube.com/watch?v=ScWYJNWxLHM) · שורה 49 · confirmed
+- **c138** לפי כתבה מ-2013, אביו פרש ומכר ב-1976 את חנותו, ונתן לבנו די כסף להתחיל את הארגון.
+  - ציטוט: „After Lupolianski’s father retired and sold his shop in 1976, he gave his son enough money to begin the Yad Sarah Organization.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 9 · confirmed
+- **c350** ספר מ-2025 מאת יעקב ויטנברג, יועץ ארגוני ומתנדב ביד שרה, מוסיף שהמרכז הראשון הוקם ברחוב הנביאים בירושלים בזכות תרומת האב.
+  - ציטוט: „לב פתוח יד מושטת - סיפורה של יד שרה -1976-2025“
+  - [לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025](https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92) · שורה 1 · confirmed
+- **c356** הגרסה שבפי המייסד עצמו היא שאנשים באו אליו, והספר של ויטנברג מספר גרסה שלישית: השאלת מכשיר אינהלציה שנשאר מיותר בביתו.
+  - ציטוט: „בזכות תרומתו של יעקב לופוליאנסקי, אביו של אורי, הוקם המרכז הראשון של יד שרה ברחוב הנביאים, על שם שרה לופוליאנסקי, סבתו של אורי שנספתה בשואה.“
+  - [לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025](https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92) · שורה 78 · confirmed
+- **c331** לפי ארגון הידידים של יד שרה בניו יורק (לא מצאנו את שנת הפרסום), יותר מ-150 סוגי ציוד רפואי זמינים להשאלה לטווח קצר.
+  - ציטוט: „More than 150 different kinds of medical equipment is available for short-term loan. Equipment may be borrowed from any branch.“
+  - [Friends of Yad Sarah, Lending of Medical and Rehabilitative Equipment](https://friendsofyadsarah.org/what-we-do/lending-of-medical-and-rehabilitative-equipment) · שורה 27 · confirmed
+- **c332** אפשר ללוות מכל סניף, ומבקשים פיקדון שמוחזר.
+  - ציטוט: „A refundable deposit is requested.“
+  - [Friends of Yad Sarah, Lending of Medical and Rehabilitative Equipment](https://friendsofyadsarah.org/what-we-do/lending-of-medical-and-rehabilitative-equipment) · שורה 27 · confirmed
+- **c140** בכתבה מ-2013 נכתב שיד שרה יכולה לספק יותר מ-270,000 פריטים לטווח קצר בחינם, ולרוב נדרש פיקדון קטן.
+  - ציטוט: „Today, Yad Sarah can provide more than 270,000 items of medical and rehabilitative equipment on a short-term basis to anyone in Israel who needs it, free of charge (though a small security deposit is often required).“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 11 · confirmed
+- **c1125** בכתבה של כאן 11 שעלתה ליוטיוב ב-14.3.2021 סועדת מטפלת את חנה, בת יותר מתשעים, בביתה, והכתבה מלווה את הציוד שיוצא ממרכזים של יד שרה אל הבתים.
+  - ציטוט: „הציוד הזה בעצם יוצא ממרכזים הלוגיסטיים של יד צרה, הפרוסים בכל רחבי הארץ, מגיעים על ידי ניידות מיוחדות, אנשים, טכנאים שמכירים, יודעים להרכיב את הציוד הזה,“
+  - [כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021](https://www.youtube.com/watch?v=QWj-P5j60gw) · שורה 18 · confirmed
+- **c1124** לפי הכתבה, בשנה שקדמה לשידורה עלה הביקוש לאשפוז בית במאות אחוזים.
+  - ציטוט: „אנחנו ראינו בשנה האחרונה עלייה דרמטית של מאות אחוזים באנשים שרוצים להישאר בבית עם חמצן, עם מיטת בית חולים, עם מנוף הרמה לחולה, עם הרבה מאוד ציוד.“
+  - [כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021](https://www.youtube.com/watch?v=QWj-P5j60gw) · שורה 15 · confirmed
+- **c1143** בסרט התדמית של הארגון, שעלה ליוטיוב ב-2009, נמסר שמתנדבים בהדרכת מעט אנשי סגל מקצועיים מתחזקים ומתקנים את כל הציוד.
+  - ציטוט: „מתנדבים המודרכים על ידי מספר אנשי סגל מקצועיים, ממונים על תחזוקת כל הציוד ביד שרה ועל תיכונו.“
+  - [סרט תדמית של יד שרה, עלה 10.11.2009](https://www.youtube.com/watch?v=TbLsV5MVLew) · שורה 26 · confirmed
+- **c729** לפי אתר הארגון, 2025, בבתי המלאכה מעבירים ציוד מוחזר לבקרה, לחיטוי ולתיקון לפני שהוא עובר לשואל הבא.
+  - ציטוט: „בתי המלאכה הממוקמים בסניפי יד שרה, מאפשרים למתנדבים להעביר את הציוד המוחזר למערך בקרה, סטרליזציה ובמקרה הצורך תיקון וחידוש המוצר לפני העברתו לשואל הבא.“
+  - [יד שרה, שירותי יד שרה, 5.11.2025](https://yad-sarah.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%93-%D7%A9%D7%A8%D7%94) · שורה 12 · confirmed
+- **c153** כתבה מ-2013 כתבה שיד שרה נוסדה ב-1976 בחדר אחד.
+  - ציטוט: „Founded in 1976 in one room, Yad Sarah now has 100 branches countrywide with thousands of volunteers“
+  - [Arizona Jewish Post, Phyllis Braun, 5.4.2013](https://azjewishpost.com/2013/israel-at-65-yad-sarah-provides-lifeline-to-elderly-disabled) · שורה 3 · confirmed
+- **c376** לפי הספר, הסניף הראשון מחוץ לירושלים נפתח ב-1977 בחיפה, ובתוך שבע שנים היו 15 סניפים.
+  - ציטוט: „בשנת 1977 נפתח הסניף הראשון מחוץ לירושלים , בחיפה. המשתמשים נתבקשו להשאיר פיקדון בלבד, ולראשונה התהוותה תפיסה: שירות חברתי חיוני , הניתן מתוך אמון, כבוד ואחריות.“
+  - [לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025](https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92) · שורה 188 · confirmed
+- **c383** לפי הספר, הסניף הראשון מחוץ לירושלים נפתח ב-1977 בחיפה, ובתוך שבע שנים היו 15 סניפים.
+  - ציטוט: „מ-סניף אחד ל-15 סניפים תוך 7 שנים , תהליך צמיחה חסר תקדים, מונע כולו על ידי אהבת האדם ותחושת שליחות עמוקה.“
+  - [לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025](https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92) · שורה 213 · confirmed
+- **c1135** בסרט התדמית של הארגון, שעלה ליוטיוב ב-2009, נמסר על כ-90 סניפים.
+  - ציטוט: „כיום ישנם כ-90 סניפים של יד שרה בכל רחבי הארץ.“
+  - [סרט תדמית של יד שרה, עלה 10.11.2009](https://www.youtube.com/watch?v=TbLsV5MVLew) · שורה 14 · confirmed
+- **c133** באותה שנה תיארה כתבה אחרת ארגון של כ-6,000 מתנדבים ביותר ממאה סניפים, שנחשב בה לארגון המתנדבים הגדול בישראל.
+  - ציטוט: „Hayun is one of roughly 6,000 volunteers spread across more than 100 branches of Yad Sarah, the largest volunteer-staffed organization in Israel.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 5 · confirmed
+- **c317** מפתח התקציב מדרג את יד שרה שלישית במספר המתנדבים בין הארגונים הפעילים בתחום הבריאות והצלת חיים.
+  - ציטוט: „זהו הארגון ה-3 במספר המתנדבים מבין הארגונים הפעילים בתחום.“
+  - [מפתח התקציב, הסדנא לידע ציבורי](https://next.obudget.org/i/org/association/580030104) · שורה 22 · confirmed
+- **c293** העמותה נרשמה ב-24.6.1983.
+  - ציטוט: „תאריך רישום ‎24.06.1983‎“
+  - [אתר תאגידים, מבוסס רשם העמותות, תיק 580030104](https://taagidim.co.il/nonprofit/580030104) · שורה 3 · confirmed
+- **c315** לפי מפתח התקציב (לא מצאנו את שנת הפרסום) זה השישי בגובהו בין הארגונים הפעילים בתחום, והחציון בתחום הוא 721,030 ש״ח.
+  - ציטוט: „זהו הארגון ה-6 בגובה המחזור הכספי המדווח מבין הארגונים הפעילים בתחום.“
+  - [מפתח התקציב, הסדנא לידע ציבורי](https://next.obudget.org/i/org/association/580030104) · שורה 20 · confirmed
+- **c743** לפי אתר הארגון, 2025, רוב השירותים ניתנים בחינם או במחיר מסובסד.
+  - ציטוט: „רוב השירותים בחינם או במחיר מסובסד. לרשותכם מידע בדפי השירות באתר. לכל שאלה אפשר להתקשר למרכז המידע והשירות 6444*“
+  - [יד שרה, שירותי יד שרה, 5.11.2025](https://yad-sarah.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%93-%D7%A9%D7%A8%D7%94) · שורה 119 · confirmed
+- **c816** לפי ג'רוזלם פוסט מ-2021, בהסתמך על ניו יורק טיימס, הפסידה יד שרה 1.5 מיליון דולר שהשקיעה אצל ברני מיידוף.
+  - ציטוט: „The American branch of Elem, an Israeli organization that helps youth in distress, lost $850,000 it invested with him, according to The New York Times, as did Yad Sarah, the Israeli medical charity, which reported losses of $1.5 million.“
+  - [The Jerusalem Post, Hannah Brown, 15.4.2021](https://www.jpost.com/j-spot/scammer-of-the-tribe-bernie-madoff-ripped-off-jewish-orgs-around-world-665153) · שורה 3 · confirmed
+- **c3001** רשימת הגוף המעניק (שנים תשנ"ג–תשנ"ט 1993-1999): שם "יד שרה" · הכותרת הקרובה מעל: מקבלי פרס ישראל בשנת תשנ"ד
+  - ציטוט: „שם "יד שרה"“
+  - [אתר פרס ישראל, משרד החינוך](https://israel-prize.education.gov.il/israel-prize-recipients/tashnat-tashnag) · שורה 177 · confirmed
+- **c008** לפי מקור ראשון קיבל לופוליאנסקי את הפרס בשם הארגון.
+  - ציטוט: „ב-1994 קיבל לופוליאנסקי בשם "יד שרה" את פרס ישראל.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 2 · confirmed
+- **c820** אגודת יד שרה ומייסדה אורי לופוליאנסקי זכו באות הנשיא להתנדבות.
+  - ציטוט: „**אגודת "יד שרה" ומייסדה אורי לופוליאנסקי** על היוזמה והפעילות רבת ההיקף בתחום השיקום והסיעוד הרפואי בישראל“
+  - [בית הנשיא, רשימת הזוכים באות הנשיא להתנדבות](https://www.president.gov.il/winners-list) · שורה 119 · confirmed
+- **c821** הזכייה ניתנה על היוזמה והפעילות רבת ההיקף בתחום השיקום והסיעוד הרפואי.
+  - ציטוט: „על היוזמה והפעילות רבת ההיקף בתחום השיקום והסיעוד הרפואי בישראל“
+  - [בית הנשיא, רשימת הזוכים באות הנשיא להתנדבות](https://www.president.gov.il/winners-list) · שורה 120 · confirmed
+- **c147** ב-2005 הוכרה יד שרה כיועצת רשמית למועצה הכלכלית-חברתית של האו״ם.
+  - ציטוט: „In 2005, it was recognized as an official advisor to the United Nation’s Economic and Social Council.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 17 · confirmed
+- **c011** לופוליאנסקי נבחר למועצת העיר ירושלים ב-1989.
+  - ציטוט: „לופוליאנסקי נבחר לראשונה לחברות במועצת עיריית ירושלים בשנת 1989.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 7 · confirmed
+- **c012** בשנים 1993–2003 כיהן כסגנו של ראש העיר אהוד אולמרט.
+  - ציטוט: „ובשנים 1993–2003, היה סגן ראש העירייה אהוד אולמרט.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 7 · confirmed
+- **c013** ביוני 2003 ניצח את ניר ברקת ונבחר לראש העיר.
+  - ציטוט: „בבחירות שנערכו ביוני 2003 ניצח בבחירות את ניר ברקת ונבחר לקדנציה מלאה.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 7 · confirmed
+- **c1074** הוא כיהן בתפקיד עד 2008, ולפי ה-Times of Israel הוא עדיין, ב-2026, ראש העיר החרדי הראשון והיחיד.
+  - ציטוט: „Lupolianski was the capital’s first, and so far only, ultra-Orthodox mayor, serving in the post between 2003 and 2008.“
+  - [The Times of Israel, 8.1.2026](https://www.timesofisrael.com/uri-lupolianski-only-ultra-orthodox-mayor-of-jerusalem-dies-at-74) · שורה 7 · confirmed
+- **c402** הספר "לב פתוח יד מושטת" מספר על מתנדבת בת 72 בשם ר.נ, שאספה הליכון בבאר שבע ונסעה באוטובוס כדי להעביר אותו בעצמה לאישה בת 87 ליד דימונה.
+  - ציטוט: „המתנדבת ר. נ, בת 72 בעצמה, אספה הליכון מבאר שבע ונסעה באוטובוס כדי להעבירו בעצמה.“
+  - [לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025](https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92) · שורה 331 · confirmed
+- **c1130** בכתבה של כאן 11 שעלתה ליוטיוב ב-14.3.2021 סועדת מטפלת את חנה, בת יותר מתשעים, בביתה, והכתבה מלווה את הציוד שיוצא ממרכזים של יד שרה אל הבתים.
+  - ציטוט: „חנה, בת יותר מתשעים, אתי קלטה סועדת אותה.“
+  - [כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021](https://www.youtube.com/watch?v=QWj-P5j60gw) · שורה 6 · confirmed
+- **c1131** נהג בשם דוד נוסע עם מזרן להזמנה, ובשנה האחרונה הוא נמצא הרבה על הכביש.
+  - ציטוט: „אז אנחנו בדרך לגברת שהזמינה מזרן, שנקרא איתן אחד. בשנה האחרונה דוד נמצא הרבה על הכביש.“
+  - [כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021](https://www.youtube.com/watch?v=QWj-P5j60gw) · שורה 22 · confirmed
+- **c1132** הוא אמר שאנשים יודעים איך נכנסים לבית חולים אבל לא איך יוצאים משם.
+  - ציטוט: „בהחלט, ולו מהסיבה הפשוטה שבבית החולים יש את המחלות. אנשים יודעים איך הם נכנסים לבית חולים ולא יודעים איך יוצאים משם.“
+  - [כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021](https://www.youtube.com/watch?v=QWj-P5j60gw) · שורה 24 · confirmed
+- **c014** באפריל 2010 נעצר לופוליאנסקי בחשד לקבלת שוחד כדי לקדם את פרויקט הבנייה הולילנד.
+  - ציטוט: „באפריל 2010 נעצר לופוליאנסקי בחשד לקבלת שוחד על מנת לקדם את פרויקט הבנייה "הולילנד".“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 8 · confirmed
+- **c090** בית המשפט המחוזי בתל אביב הרשיע אותו במרץ 2014 בשלוש עבירות שוחד.
+  - ציטוט: „לופוליאנסקי הורשע בחודש מרס בשלוש עבירות שוחד: כמיליון וחצי שקלים שהועברו אליו באמצעות ארגון "יד שרה", כ-40 אלף שקלים אותם קיבל בנו מעד המדינה, שמואל דכנר ז"ל וקבלת כספים לבניית בית כנסת מעד המדינה בסך של כ-950 אלף שקלים“
+  - [N12, עזרי עמרם, 19.6.2014](https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm) · שורה 21 · confirmed
+- **c040** לפי סיכום הפרשה באתר הממשלה, כל כספי השוחד ניתנו כתרומות ליד שרה ותרומה נוספת לישיבה שמנהל בנו.
+  - ציטוט: „כל כספי השוחד שקיבל לופוליאנסקי ניתנו בתרומות לארגון "יד שרה" שלופוליאנסקי הוא ממקימיו ובתרומה נוספת לישיבה המנוהלת על ידי בנו.“
+  - [אתר הממשלה, פרשת הולילנד (פסקי הדין בעליון)](https://www.gov.il/he/pages/roots_2010) · שורה 23 · confirmed
+- **c075** השופט דוד רוזן כתב שלופוליאנסקי לא לקח את הכסף לכיסו ושהקדיש את חייו לעשיית מעשי צדקה וחסד.
+  - ציטוט: „השופט דוד רוזן הדגיש כי לופוליאנסקי לא לקח את הכסף לכיסו וכתב בגזר הדין כי "לא מדובר בפושע רגיל השקוע אך ורק בעולם הסיאוב והפשע.“
+  - [N12, עזרי עמרם, 19.6.2014](https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm) · שורה 7 · confirmed
+- **c076** השופט דוד רוזן כתב שלופוליאנסקי לא לקח את הכסף לכיסו ושהקדיש את חייו לעשיית מעשי צדקה וחסד.
+  - ציטוט: „הוא הקדיש את חייו לעשיית מעשי צדקה וחסד.“
+  - [N12, עזרי עמרם, 19.6.2014](https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm) · שורה 7 · confirmed
+- **c3003** קביעת השופט רוזן בגזר הדין על העצמתו, המקום הנכון למשפט שבממצא 8
+  - ציטוט: „עם זאת, גם משלא נטל כספי שוחד לכיסו, כספי השוחד שימשו להעצמתו והגדלת כוחו והשפעתו“
+  - [N12, עזרי עמרם, 19.6.2014](https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm) · שורה 8 · confirmed
+- **c080** רוזן נמנע מהטלת חילוט על הכספים שהועברו ליד שרה ולישיבה.
+  - ציטוט: „עם זאת, השופט רוזן נמנע מהטלת חילוט על הכספים, שהועברו ל"יד שרה" ולישיבה.“
+  - [N12, עזרי עמרם, 19.6.2014](https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm) · שורה 10 · confirmed
+- **c036** בית המשפט העליון הכריע בסוף 2015.
+  - ציטוט: „בסוף שנת 2015 ניתנה הכרעתו של בית המשפט העליון בפרשת הולילנד. בית המשפט העליון אמנם התערב בחלק מקביעות בית המשפט המחוזי, אך הותיר על כנן את הרשעתם של הנאשמים בשר ודם כולם במרבית עבירות השחיתות החמורות בהן הורשעו.“
+  - [אתר הממשלה, פרשת הולילנד (פסקי הדין בעליון)](https://www.gov.il/he/pages/roots_2010) · שורה 13 · confirmed
+- **c064** ההרשעה נותרה על כנה, ועונש המאסר הומר בשישה חודשי עבודות שירות בשל מצבו הרפואי.
+  - ציטוט: „אורי לופוליאנסקי הגיע היום (ג') לבית המשפט העליון בציפייה לזיכוי, אך הרשעתו בלקיחת שוחד נותרה על כנה.“
+  - [Ynet, תלם יהב, 29.12.2015](https://www.ynet.co.il/articles/0,7340,L-4745523,00.html) · שורה 3 · confirmed
+- **c502** ההרשעה נותרה על כנה, ועונש המאסר הומר בשישה חודשי עבודות שירות בשל מצבו הרפואי.
+  - ציטוט: „בית המשפט העליון המיר את העונש של ראש עיריית ירושלים לשעבר משש שנות מאסר לשישה חודשים שיומרו בשישה חודשי עבודות שירות.“
+  - [ערוץ 7, חיים לב, 29.12.2015](https://www.inn.co.il/news/312974) · שורה 2 · confirmed
+- **c001** הוא נפטר בינואר 2026 בגיל 74.
+  - ציטוט: „הלילה (חמישי) הלך לעולמו אורי לופוליאנסקי – מייסד עמותת יד שרה וראש עיריית ירושלים לשעבר, בגיל 74.“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 1 · confirmed
+- **c156** כתבה אמריקנית מ-2013 מספרת את ההתחלה אחרת: מורה צעיר בתיכון שאל מכשיר אדים משכן עבור ילד חולה, והמילה יצאה.
+  - ציטוט: „Uri Lupolianski, a young Jerusalem high school teacher, borrowed a vaporizer from a neighbor for a sick child. Word got out.“
+  - [Arizona Jewish Post, Phyllis Braun, 5.4.2013](https://azjewishpost.com/2013/israel-at-65-yad-sarah-provides-lifeline-to-elderly-disabled) · שורה 5 · confirmed
+- **c004** מקור ראשון כתב בינואר 2026 שהעמותה נקראה על שם סבתו של לופוליאנסקי, שנספתה בשואה.
+  - ציטוט: „שנקראה על שם סבתו שנספתה בשואה“
+  - [מקור ראשון, כתב מקור ראשון, 8.1.2026](https://www.makorrishon.co.il/news/local/article/228216) · שורה 2 · confirmed
+- **c139** כתבה מ-2013 מוסיפה שמדובר בסבתו מצד האב, שרה.
+  - ציטוט: „The non-profit is named after Lupolianski’s paternal grandmother, Sarah, who had died in the Holocaust. The word “yad,” which literally means “hand,” signifies a remembrance or a memorial.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 9 · confirmed
+- **c096** תחקיר של רביב דרוקר מ-2011 כתב שהעמותה נקראת על שם אימו.
+  - ציטוט: „לא במקרה קיבלו אורי לופוליאנסקי והעמותה שהקים על שם אימו שרה, את פרס ישראל.“
+  - [תחקיר יד שרה, הבלוג של רביב דרוקר, 4.5.2011](https://drucker10.net?p=669) · שורה 2 · confirmed
+- **c519** ארגון הידידים כותב (לא מצאנו את שנת הפרסום) שהתקציב ממומן כמעט כולו מתרומות, יותר מ-70 אחוז מהן בישראל, וללא סיוע ממשלתי שוטף.
+  - ציטוט: „Yad Sarah’s annual operating budget is financed almost completely by donations, over 70 percent of which are raised within Israel. No ongoing government assistance is received.“
+  - [Friends of Yad Sarah, About Yad Sarah](https://friendsofyadsarah.org/about-us/about-yad-sarah) · שורה 5 · confirmed
+- **c135** ב-2013 אמר מאיר מאייר, מתנדב וסגן יו״ר יד שרה, שאין מימון ממשלתי לתקציב של 23 מיליון דולר בשנה.
+  - ציטוט: „explains Meir Meyer, a volunteer and vice chairman of Yad Sarah as he led a tour of American journalists around the bustling, ultra-modern headquarters, located on Herzl Street, in the heart of Jerusalem.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 6 · confirmed
+- **c144** ב-2013 אמר מאיר מאייר, מתנדב וסגן יו״ר יד שרה, שאין מימון ממשלתי לתקציב של 23 מיליון דולר בשנה.
+  - ציטוט: „Meir notes that Yad Sarah receives no government funding to meet its $23 million a year operating budget; virtually all of its money comes from donations, 80 percent from within Israel.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 13 · confirmed
+- **c318** מפתח התקציב רושם לפי שלוש השנים האחרונות שהוא מכסה (לא מצאנו את שנת הפרסום) 27,163,734 ש״ח מכספי המדינה.
+  - ציטוט: „סך הכנסות הארגון מכספי המדינה בשלוש השנים האחרונות הוא ₪27,163,734, מתוכם ₪5,048 בהתקשרויות ו-₪27,158,686 בתמיכות.“
+  - [מפתח התקציב, הסדנא לידע ציבורי](https://next.obudget.org/i/org/association/580030104) · שורה 23 · confirmed
+- **c1137** בסרט התדמית, שעלה ליוטיוב ב-2009, נאמר יותר מ-250 מיליון דולר בשנה.
+  - ציטוט: „חוסכת יד שרה לכלכלת המדינה יותר מ-250 מיליון דולר מדי שנה בהוצאות בריאות וסיבוב.“
+  - [סרט תדמית של יד שרה, עלה 10.11.2009](https://www.youtube.com/watch?v=TbLsV5MVLew) · שורה 17 · confirmed
+- **c143** כתבה מ-2013 הביאה אומדן של יותר מ-320 מיליון דולר, וכתבה אחרת מאותה שנה, 400 מיליון דולר בשנה.
+  - ציטוט: „In doing so, it’s estimated the organization saves the Israeli economy more than $320 million in hospital expenditures and long-term healthcare costs.“
+  - [St. Louis Jewish Light, Ellen Futterman, 10.4.2013](https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs) · שורה 12 · confirmed
+- **c427** מאמר באתר טבע מ-2019 כתב כ-3 מיליארד דולר על ימי אשפוז.
+  - ציטוט: „בהם מוצעים אלפי פריטי ציוד רפואי שיקומי לטיפול ביתי חיוני. כך חוסכת יד שרה לקופת המדינה כ-3 מיליארד דולר על ימי אשפוז.“
+  - [טבע, הכירו את יד שרה, 1.1.2019](https://www.teva.co.il/caregivers/association/association-articles/yad-sara) · שורה 17 · confirmed
+- **c-aud-20261127-1** לפי JTA בדצמבר 2008, ארגון הידידים האמריקני של יד שרה החזיק ב-2006 השקעה של 1.5 מיליון דולר בקרן Ascot Partners של עזרא מרקין, שאיבדה את כל נכסיה בפרשת ברני מיידוף; יד שרה עדיין בדקה אז את העניין.
+  - ציטוט: „had $1.5 million invested with J. Ezra Merkin's Ascot Partners“
+  - [JTA, Jacob Berkman, "Yad Sarah lost $1.5 million in Madoff scandal", 16.12.2008](https://www.jta.org/?p=456768) · audit 2026-11-27 · confirmed
+
+## מקורות (24)
+
+- **src1** הידברות (יוטיוב), ריאיון עם מייסד יד שרה, עלה 28.10.2021 · video · https://www.youtube.com/watch?v=ScWYJNWxLHM
+- **src2** מקור ראשון, כתב מקור ראשון, 8.1.2026 · press · https://www.makorrishon.co.il/news/local/article/228216
+- **src3** יד שרה, הודעת אבל, 8.1.2026 · press · https://yad-sarah.net/posts/%D7%94%D7%AA%D7%99%D7%99%D7%AA%D7%9E%D7%A0%D7%95
+- **src4** מפתח התקציב, הסדנא לידע ציבורי · official · https://next.obudget.org/i/org/association/580030104
+- **src5** אתר פרס ישראל, משרד החינוך · official · https://israel-prize.education.gov.il/israel-prize-recipients/tashnat-tashnag
+- **src6** The Times of Israel, 8.1.2026 · press · https://www.timesofisrael.com/uri-lupolianski-only-ultra-orthodox-mayor-of-jerusalem-dies-at-74
+- **src7** St. Louis Jewish Light, Ellen Futterman, 10.4.2013 · press · https://stljewishlight.org/world-news/israeli-nonprofit-sets-global-standard-for-helping-citizens-with-special-needs
+- **src8** לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025 · press · https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92
+- **src9** Friends of Yad Sarah, Lending of Medical and Rehabilitative Equipment · press · https://friendsofyadsarah.org/what-we-do/lending-of-medical-and-rehabilitative-equipment
+- **src10** כאן 11, משחקי הכיס (בערוץ יד שרה), עלה 14.3.2021 · video · https://www.youtube.com/watch?v=QWj-P5j60gw
+- **src11** סרט תדמית של יד שרה, עלה 10.11.2009 · video · https://www.youtube.com/watch?v=TbLsV5MVLew
+- **src12** יד שרה, שירותי יד שרה, 5.11.2025 · press · https://yad-sarah.net/%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99-%D7%99%D7%93-%D7%A9%D7%A8%D7%94
+- **src13** Arizona Jewish Post, Phyllis Braun, 5.4.2013 · press · https://azjewishpost.com/2013/israel-at-65-yad-sarah-provides-lifeline-to-elderly-disabled
+- **src14** אתר תאגידים, מבוסס רשם העמותות, תיק 580030104 · official · https://taagidim.co.il/nonprofit/580030104
+- **src15** The Jerusalem Post, Hannah Brown, 15.4.2021 · press · https://www.jpost.com/j-spot/scammer-of-the-tribe-bernie-madoff-ripped-off-jewish-orgs-around-world-665153
+- **src16** בית הנשיא, רשימת הזוכים באות הנשיא להתנדבות · official · https://www.president.gov.il/winners-list
+- **src17** N12, עזרי עמרם, 19.6.2014 · press · https://www.mako.co.il/news-law/legal/Article-31892a9b2a2b641004.htm
+- **src18** אתר הממשלה, פרשת הולילנד (פסקי הדין בעליון) · official · https://www.gov.il/he/pages/roots_2010
+- **src19** Ynet, תלם יהב, 29.12.2015 · press · https://www.ynet.co.il/articles/0,7340,L-4745523,00.html
+- **src20** ערוץ 7, חיים לב, 29.12.2015 · press · https://www.inn.co.il/news/312974
+- **src21** תחקיר יד שרה, הבלוג של רביב דרוקר, 4.5.2011 · press · https://drucker10.net?p=669
+- **src22** Friends of Yad Sarah, About Yad Sarah · press · https://friendsofyadsarah.org/about-us/about-yad-sarah
+- **src23** טבע, הכירו את יד שרה, 1.1.2019 · press · https://www.teva.co.il/caregivers/association/association-articles/yad-sara
+- **src9001** JTA, Jacob Berkman, "Yad Sarah lost $1.5 million in Madoff scandal", 16.12.2008 · press · https://www.jta.org/?p=456768
+
+## תמונות (24)
+
+- **m1** אולם השאלת הציוד הרפואי בבית יד שרה בירושלים: מדפים, כיסא גלגלים ועמדות שירות ממוספרות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_House_medical_equipment_lending_center.jpg · Wikimedia Commons · קרדיט: Yoninah · רישיון: CC BY-SA 4.0
+- **m2** בית יד שרה, המטה הראשי בירושלים, ומגדל המדרגות המתפתל שלו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_House%2C_Jerusalem.jpg · Wikimedia Commons · קרדיט: Yoninah · רישיון: CC BY-SA 4.0
+- **m3** שלט בכניסה לשכונת רמות פולין בירושלים: יד שרה, השאלת ציוד רפואי שיקומי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_signpost.jpg · Wikimedia Commons · קרדיט: Yoninah · רישיון: CC BY-SA 3.0
+- **m6** חדר המדרגות של בית יד שרה בירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_Staircase_%287667248056%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m7** אורי לופוליאנסקי, מייסד יד שרה, נואם ב-2006, כשהיה ראש עיריית ירושלים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Uri_Lupolianski%2C_2006.jpg · Wikimedia Commons · קרדיט: The original uploader was Gilabrand at English Wikipedia. · רישיון: CC BY 2.5
+- **m8** מרכז יד שרה בירושלים בלילה, בצילום מ-2005.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah.jpg · Wikimedia Commons · קרדיט: יעוז. The original uploader was יעוז at Hebrew Wikipedia. · רישיון: Public domain
+- **m9** מגדל המדרגות של בית יד שרה, מבט מלמטה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Herzl_blvd_124_Yad_Sarah_House_stairs.jpg · Wikimedia Commons · קרדיט: Utilisateur:Djampa · רישיון: CC BY-SA 4.0
+- **m10** בית יד שרה במבט מהר הרצל, 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Yad_Sarah_House_P1060111.JPG · Wikimedia Commons · קרדיט: Utilisateur:Djampa · רישיון: CC BY-SA 4.0
+- **m12** עמדה של יד שרה במרכז הרפואי רמב״ם בחיפה, 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:RambamYadSarah8078.JPG · Wikimedia Commons · קרדיט: יעקב · רישיון: CC BY-SA 3.0
+- **m13** בית יד שרה ברעננה, 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_Raanana_1.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m15** בית בגנו בבני ברק, שבו שוכן גם סניף של יד שרה, 2024.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beit_Bagno_in_Bnei_Brak_-_Mazor%2C_Yad_Sara_and_Yad_LaBanim.jpg · Wikimedia Commons · קרדיט: Nizzan Cohen · רישיון: CC BY 4.0
+- **m16** מלקט, מכשיר עזר להרמת חפצים. לפי תיאור הקובץ בוויקישיתוף, מתוצרת יד שרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Reacher_Assistive_Technology.JPG · Wikimedia Commons · קרדיט: Eddau · רישיון: CC0
+- **m17** ראש עיריית ירושלים אורי לופוליאנסקי (מימין) בביקור בעיריית טורונטו, נובמבר 2003.
+  - מקור: https://commons.wikimedia.org/wiki/File:Courtesy_call_with_Mayor_Lupolianski_of_Jerusalem_%28S2311_fl1712_it0015%29.jpg · Wikimedia Commons · קרדיט: Jose San Juan/City of Toronto · רישיון: Attribution
+- **m25** פסל מתכת בכניסה לבית יד שרה בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Agam_sculpture%2C_Yad-Sarah_House%2C_Jerusalem.jpg · Wikimedia Commons · קרדיט: יעקב אגם, ישראלי, נולד ב-1928 · רישיון: CC BY-SA 3.0
+- **m26** פסל אריה ליד בית יד שרה בשדרות הרצל 124 בירושלים
+  - מקור: https://commons.wikimedia.org/wiki/File:Jerusalem_Herzl_blvd_124_Yad_Sarah_House_lion.jpg · Wikimedia Commons · קרדיט: Utilisateur:Djampa · רישיון: CC BY-SA 4.0
+- **m27** ידית אדומה של מושיט מדף, סוג של עזר יומיומי
+  - מקור: https://commons.wikimedia.org/wiki/File:Grabber_reacher_handle_IMG_0501.JPG · Wikimedia Commons · קרדיט: Eddau · רישיון: CC0
+- **m28** מושיטים באריזה למכירה, מסוג העזרים היומיומיים
+  - מקור: https://commons.wikimedia.org/wiki/File:Grabber_reacher_IMG_0499.JPG · Wikimedia Commons · קרדיט: Eddau · רישיון: CC0
+- **m29** גבר משתמש במושיט להורדת כלי מארון מטבח, מוצר שיוצר ביד שרה
+  - מקור: https://commons.wikimedia.org/wiki/File:Reacher_Assistive_Technology_a.jpg · Wikimedia Commons · קרדיט: Eddau · רישיון: CC0
+- **m30** בית יד שרה ברעננה, מבט מרחוק
+  - מקור: https://commons.wikimedia.org/wiki/File:Ranananaa013.jpg · Wikimedia Commons · קרדיט: Ori~ · רישיון: Attribution
+- **m31** בית יד שרה ברעננה, חזית הבניין
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_Raanana_2.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+- **m32** רחוב בירושלים עם שלג על הכביש, צילום ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:106910_jerusalem_PikiWiki_Israel.png · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m34** גרפיטי "ירושלהם" על ארון חשמל ברחוב בירושלים; לפי תיאור הקובץ, הדמות המצוירת היא אורי לופוליאנסקי
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%94%D7%9D_%283226431050%29.jpg · Wikimedia Commons · קרדיט: zeevveez from Jerusalem, Israel · רישיון: CC BY 2.0
+- **m39** מושיט צהוב מתוצרת Steel Grip, מכשיר עזר מסוג העזרים היומיומיים
+  - מקור: https://commons.wikimedia.org/wiki/File:36_inch_reach_extender.jpg · Wikimedia Commons · קרדיט: Shmuser · רישיון: CC BY-SA 4.0
+- **m40** בית יד שרה ברעננה
+  - מקור: https://commons.wikimedia.org/wiki/File:Yad_Sarah_Raanana_3.jpg · Wikimedia Commons · קרדיט: דוד שי · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m20** המייסד, אורי לופוליאנסקי, מספר בריאיון על הערבים שבהם דפקו בדלתו וביקשו אינהלציה. · https://www.youtube.com/watch?v=ScWYJNWxLHM · הידברות
+- **m21** כתבה של כאן 11 מלווה ציוד של יד שרה בדרך אל בית מטופלת. · https://www.youtube.com/watch?v=QWj-P5j60gw · יד שרה מכל הלב (כתבה של כאן 11)
+- **m22** סרט התדמית של יד שרה, 2009. סרט של הארגון על עצמו. · https://www.youtube.com/watch?v=TbLsV5MVLew · יד שרה מכל הלב
+- **m23** סרטון של ארגון הידידים על פעילות יד שרה בשנה האחרונה. סרט של הארגון על עצמו. · https://www.youtube.com/watch?v=DjYiwGi6nZs · Friends of Yad Sarah
+- **m24** ריאיון עם מנכ״ל יד שרה, מוישי כהן, לרגל 45 שנה לארגון. מערוץ הארגון. · https://www.youtube.com/watch?v=Qb27xhRg3UU · יד שרה מכל הלב
+
+## מחלוקות (4)
+
+- איך בדיוק התחיל הכול?
+  - המייסד עצמו, בריאיון מ-2021: אנשים באו ודפקו בדלתו בערבים ושאלו אם יש אינהלציה ‹c1111›
+  - כתבה אמריקנית מ-2013: מורה צעיר בתיכון שאל מכשיר אדים משכן עבור ילד חולה, והמילה יצאה ‹c156›
+  - הספר של ויטנברג, 2025: הכול התחיל בהשאלת מכשיר אינהלציה שנשאר מיותר בביתו ‹c356›
+- על שם מי נקראת יד שרה?
+  - מקור ראשון, 2026: על שם סבתו של לופוליאנסקי, שנספתה בשואה ‹c004›
+  - כתבה מ-2013: על שם סבתו מצד האב, שרה ‹c139›
+  - תחקיר של רביב דרוקר, 2011: על שם אימו ‹c096›
+- האם המדינה מממנת את יד שרה?
+  - ארגון הידידים: התקציב ממומן כמעט כולו מתרומות, ללא סיוע ממשלתי שוטף ‹c519›
+  - מאיר מאייר, סגן יו״ר יד שרה, ב-2013: אין מימון ממשלתי לתקציב של 23 מיליון דולר בשנה ‹c135, c144›
+  - מפתח התקציב: 27,163,734 ש״ח מכספי המדינה בשלוש השנים האחרונות שהוא מכסה, רובם בתמיכות ‹c318›
+- כמה חוסכת יד שרה למשק?
+  - סרט התדמית של הארגון, 2009: יותר מ-250 מיליון דולר בשנה ‹c1137›
+  - כתבה מ-2013: יותר מ-320 מיליון דולר ‹c143›
+  - כתבה אחרת מ-2013: 400 מיליון דולר בשנה ‹c153›
+  - אתר טבע, 2019: כ-3 מיליארד דולר על ימי אשפוז ‹c427›
+
+## מה לא נמצא
+
+- למה העמותה נרשמה רק ב-1983, כשהפעילות החלה ב-1976: המקורות אינם מסבירים את הפער.
+- כמה מכשירים הושאלו בשנים הראשונות: המקורות מביאים רק את דברי המייסד על שניים־שלושה מכשירים.
+
+## הערות מהדרך
+
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור

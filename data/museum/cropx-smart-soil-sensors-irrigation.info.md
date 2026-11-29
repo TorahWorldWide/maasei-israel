@@ -1,0 +1,320 @@
+# דף מידע: קרופ-אקס הישראלית טמנה חיישנים באדמה, והשדות קיבלו פחות מים ויותר יבול
+
+`cropx-smart-soil-sensors-irrigation` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c1** CropX מוגדרת כספקית ישראלית של טכנולוגיית השקיה אדפטיבית מתקדמת, שבשימוש בעשרים חוות אמריקאיות.
+  - ציטוט: „CropX, an Israeli provider of advanced adaptive irrigation technology currently in use on 20 American farms.“
+  - [ISRAEL21c, גיוס של 10 מיליון דולר](https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/) · שורה 5 · confirmed
+- **c19** לפי הכתבה, ל-CropX 28 עובדים בנתניה, והיא נוסדה ב-2015 על ידי יצחק בנטוויץ' שאינו פעיל עוד בחברה.
+  - ציטוט: „CropX, which has 28 employees in Netanya, was founded in 2015 by Isaac Bentwich, who is no longer active in the company.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 11 · confirmed
+- **c25** צח, מנכ"ל CropX, נולד בישראל וגדל בארה"ב, חזר לישראל לשירות צבאי והיה טייס תובלה בחיל האוויר שבע שנים.
+  - ציטוט: „Tzach, 46, returned to Israel for his military service and became a pilot in the air force, flying transport aircraft for seven years.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 7 · confirmed
+- **c27** החיישנים דמויי פטרייה ומותקנים באדמה על ידי החקלאים עצמם.
+  - ציטוט: „The hardware part of the system is mushroom-like sensors that are installed in the ground by the farmers themselves“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 9 · confirmed
+- **c28** החיישנים אוספים אוטומטית נתוני קרקע כמו לחות, מליחות וטמפרטורה ושולחים אותם לענן.
+  - ציטוט: „the sensors automatically collect data on the soil — e.g., moisture, salinity and temperature — and send it to the cloud“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 10 · confirmed
+- **c9** CropX השלימה פרויקט פיילוט באריזונה בשיתוף חברת ההשקעות IAF.
+  - ציטוט: „CropX recently completed a pilot project in Arizona in cooperation with the IAF investment company“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 17 · confirmed
+- **c10** הניסוי נמשך שישה חודשים על חלקה עגולה של 500 דונם עם מערכת השקיה ניידת.
+  - ציטוט: „The trial took six months on a round 500-dunam (125-acre) plot equipped with a mobile irrigation system“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 17 · confirmed
+- **c12** לדברי החברה, בסוף הניסוי התברר שהמערכת הישראלית חסכה 40% ממי ההשקיה.
+  - ציטוט: „The company says that at the end of the trial, it turned out that the Israeli system had saved 40% of the irrigation water“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 17 · confirmed
+- **c14** ייעול ההשקיה אִפשר לגדל יבול נוסף בתקופת הפיילוט, שהניב 10% יותר יבולים.
+  - ציטוט: „Streamlining irrigation made it possible to grow an additional crop during the pilot period, which yielded 10% more crops“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 18 · confirmed
+- **c15** ההכנסה מהחלקה עלתה ב-10%, מ-280,000 דולר ל-310,000 דולר.
+  - ציטוט: „a direct addition of 10% to the revenue from the parcel (from $280,000 to $310,000)“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 18 · confirmed
+- **c2** לדברי מנכ"ל CropX תומר צח, כשמראים לחקלאים את הנתונים הם מופתעים לגלות שלא השקו ולא דישנו מספיק.
+  - ציטוט: „When we show them the data, however, they are stunned to discover that they didn't irrigate and fertilize enough.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 5 · confirmed
+- **c58** לפי טכקראנץ', CropX נוסדה ב-2013.
+  - ציטוט: „Founded in 2013, CropX is rolling out a new-generation“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 10 · confirmed
+- **c26** לפי טיימס אוף ישראל, CropX נוסדה ב-2014 ופיתחה מערכת חומרה ותוכנה המשתמשת בביג דאטה, למידת מכונה וענן.
+  - ציטוט: „CropX, founded in 2014, developed a hardware and software system that uses the power of big data, machine learning and cloud technology to boost agricultural output.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 9 · confirmed
+- **c6** נכון לכתבה פרסה CropX 2,000 חיישנים, ומערכותיה פרוסות ב-40 מדינות.
+  - ציטוט: „CropX has deployed 2,000 sensors to date, and its systems are deployed in 40 countries“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 7 · confirmed
+- **c3** לפי הכתבה, הטכנולוגיה חוסכת 40% ממי ההשקיה ומגדילה את היבולים ב-10%.
+  - ציטוט: „This saves 40% of irrigation water, while increasing crops by 10%.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 6 · confirmed
+- **c61** רשות החדשנות מתארת פתרון תוכנה מבוסס ענן עם חיישנים אלחוטיים שמגדיל יבולים וחוסך מים ואנרגיה.
+  - ציטוט: „Cloud based software solutions integrated with wireless sensors, which boosts crops yield and saves water and energy.“
+  - [רשות החדשנות, CropX Technologies Ltd](https://innovationisrael.org.il/en/importWinner/515282002) · שורה 18 · confirmed
+- **c36** לפי הכתבה, באדמה יש אזורים שנשארים שטופים ואחרים שנשארים מיובשים.
+  - ציטוט: „Some swathes of land are left swamped, while others are left dehydrated.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 7 · confirmed
+- **c37** לפי הכתבה, השקיה לא מבדילה מניבה יבולים קטנים יותר ועלולה לגרום לנגר כימי שמאיים על חיי מים ועל איכות מי השתייה.
+  - ציטוט: „This method of undifferentiated irrigation not only yields smaller harvests, but can lead to chemical runoffs that threaten aquatic life and the quality of drinking water.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 7 · confirmed
+- **c30** לדברי צח, השקיית יתר מבזבזת מים ופוגעת ביבול, ותפוחי אדמה למשל עלולים להירקב מעודף מים.
+  - ציטוט: „If you over-irrigate you waste water and hurt your crop — potatoes, for example, can rot if there is too much water.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 27 · confirmed
+- **c17** לפי צח, כשמסתכלים מלמעלה הנתונים מגיעים מאוחר מדי, ולרוב עוברים שבועות עד שרואים משהו על עלי הצמח.
+  - ציטוט: „When you look from above, the figures come too late. It usually takes weeks before you see something on the plant's leaves“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 14 · confirmed
+- **c40** לדברי בנטוויץ', רק ארבעה אחוזים מהחוות המושקות משתמשים בהשקיית טיפות הישראלית, אף שהיא משפרת יבולים ומוזילה עלויות.
+  - ציטוט: „Only four percent of irrigated farms use the Israeli-invented drip irrigation system, even though it improves yields and reduces costs, says Bentwich.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 12 · confirmed
+- **c41** לפי הכתבה, 85 אחוז מהחוות המושקות משתמשים בהשקיית פיבוט.
+  - ציטוט: „Meanwhile, 85 percent of irrigated farms use pivot irrigation“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 12 · confirmed
+- **c44** בנטוויץ', רופא בהכשרתו, החל להבין את הבעיה כשהמשפחה שהתה בניו זילנד שנתיים וחצי בטיול עולמי.
+  - ציטוט: „Bentwich, a doctor by training and entrepreneur by profession, began to understand this problem when he and his family were on a world tour and decided to stop in New Zealand for two and half years.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 13 · confirmed
+- **c35** יצחק בנטוויץ' תואר כמנכ"ל CropX, חברת אנליטיקה חקלאית ישראלית.
+  - ציטוט: „says Isaac Bentwich, CEO of CropX, an Israeli agricultural analytics company that is applying their know-how to the problem“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 6 · confirmed
+- **c20** צח הצטרף לחברה כמנכ"ל ב-2016.
+  - ציטוט: „Tzach joined the company as CEO in 2016.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 11 · confirmed
+- **c65** לדברי צח, החברה שאליה הצטרף ב-2017 עסקה בניהול השקיה בלבד.
+  - ציטוט: „The company I joined back in 2017 did irrigation management, and only irrigation management“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 2 · confirmed
+- **c4** הטכנולוגיה של CropX מבוססת על שתילת חיישנים באדמה בנקודות ספציפיות בשדות.
+  - ציטוט: „CropX's technology is based on planting sensors in the soil at specific points in the crop fields.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 7 · confirmed
+- **c38** החיישנים פועלים על סוללה ויכולים להחזיק עד ארבע שנים, והחקלאים מונחים באפליקציה היכן להציבם.
+  - ציטוט: „farmers know exactly where to place the battery-powered sensors that can last up to four years.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 9 · confirmed
+- **c16** חיישני CropX ניטעים באדמה על ידי החקלאי עצמו, בעוד חברות אחרות דורשות לעיתים נטיעה מקצועית ביוקר רב יותר.
+  - ציטוט: „CropX's technology combines sensors planted in the soil by the farmer himself - other companies often require professional planting at greater cost.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 14 · confirmed
+- **c7** החיישנים, שחקלאים יכולים להטמין בקלות, מודדים לחות בקרקע, מליחות הקרקע וטמפרטורה בעומקים שונים.
+  - ציטוט: „The sensors, which farmers can implant easily, measure data on humidity in the soil, the soil's salinity, and the temperature at various depths.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 15 · confirmed
+- **c63** לפי ממשלת דרום אוסטרליה, חיישן CropX הוא חיישן קיבוליות ללחות, טמפרטורה ומוליכות חשמלית, שמודד בעומק 20 ו-46 סנטימטר.
+  - ציטוט: „CropX is a capacitance sensor for soil moisture, temperature and electrical conductivity. It takes measurements at 20cm and 46cm.“
+  - [ממשלת דרום אוסטרליה (PIRSA), Soil analysis sensor – CropX](https://pir.sa.gov.au/research/agtech/find_solutions/products/cropx) · שורה 274 · confirmed
+- **c5** לחיישנים יש חיבור אלחוטי למערכת שאוספת ומנתחת נתונים.
+  - ציטוט: „The sensors have a wireless connection to a system that collects and analyzes data.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 7 · confirmed
+- **c8** חיישן אחד יכול לנטר קטע שדה של 20 עד 80 דונם.
+  - ציטוט: „One sensor can monitor a section of field with 20-80 dunam (5-20 acres)“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 15 · confirmed
+- **c62** החברה מפיקה מפות השקיה ומפעילה אוטומטית את כמות המים הנכונה בחלקים שונים של אותו שדה.
+  - ציטוט: „The company also generates irrigation maps and automatically applies the right amount of water to different parts of the same field.“
+  - [רשות החדשנות, CropX Technologies Ltd](https://innovationisrael.org.il/en/importWinner/515282002) · שורה 18 · confirmed
+- **c60** מוצרי CropX עובדים עם מערכות פיבוט קיימות, שהחלפתן יקרה לחקלאים.
+  - ציטוט: „that are already used on a majority of commercial farms today, and that would be costly for farmers to replace.“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 6 · confirmed
+- **c52** CropX הציגה גרסה חדשה של החיישנים שמקצרת את זמן ההתקנה מ-20 דקות לארבע.
+  - ציטוט: „CropX also unveiled a new version of its soil sensors that drastically reduces installation time from 20 minutes to four minutes.“
+  - [ISRAEL21c, גיוס של 10 מיליון דולר](https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/) · שורה 7 · confirmed
+- **c59** החיישן החדש מוברג באדמה ומותקן כראוי בכארבע דקות.
+  - ציטוט: „one that can be screwed into the ground, and properly installed in about four minutes.“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 10 · confirmed
+- **c11** CropX חילקה שדה אספסת ל-20 חלקים שווים, וכל חלק גודל בתנאי השקיה ודישון שונים.
+  - ציטוט: „CropX divided an alfalfa field into 20 equal portions, with each portion grown under different irrigation and fertilizing conditions.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 17 · confirmed
+- **c13** כמות המים שנחסכה הוערכה ב-190 מיליון ליטר, שווה ערך ל-76 בריכות אולימפיות.
+  - ציטוט: „the water saved was estimated at 190 million liters - 50 million gallons, equivalent to 76 Olympic swimming pools“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 17 · confirmed
+- **c47** לפי ISRAEL21c, חיסכון המים לבדו הוא מעל 30%, כיוון שמשחררים לקרקע רק את הכמויות הנדרשות.
+  - ציטוט: „By sensing levels in the soil, only the exact amounts that are needed are released into the soil. Water savings alone is over 30%.“
+  - [ISRAEL21c, 'How an Israeli startup is transforming agriculture, one drop at a time'](https://archive.israel21c.org/how-an-israeli-startup-is-transforming-the-world-of-agriculture-one-drop-of-water-at-a-time/) · שורה 8 · confirmed
+- **c39** לפי הכתבה, בעזרת התוכנה חקלאים יכולים להפחית את צריכת המים ב-25 אחוז.
+  - ציטוט: „Using CropX software, farmers can reduce their water consumption by 25 percent“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 10 · confirmed
+- **c53** לפי ISRAEL21c, חיישני הקרקע הזולים יכולים להגדיל יבולים תוך הפחתת צריכת המים בשליש.
+  - ציטוט: „Its low-cost soil sensors can increase crop yields while cutting water usage by one third.“
+  - [ISRAEL21c, גיוס של 10 מיליון דולר](https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/) · שורה 8 · confirmed
+- **c57** לפי דיווח החברה, בעונה האחרונה עלו היבולים עד 10 בושלים לאקר תירס תוך שימוש ב-30% פחות מים.
+  - ציטוט: „yields increased up to 10 bushels per acre of corn, using 30% less water than in prior seasons, the company reports.“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 9 · confirmed
+- **c74** לפי ההודעה, משתמשי CropX יכולים להפחית מי השקיה עד 50% תוך הגנה על התפוקה ואף שיפורה.
+  - ציטוט: „Users of the CropX system can reduce irrigation water by up to 50% while still protecting, and even improving, the productivity of their fields.“
+  - [Israel Trade Australia, 27.11.2024](https://israeltrade.org.au/2024/11/27/cropx-launches-a-new-era-of-sustainable-irrigation-in-australia/) · שורה 4 · confirmed
+- **c75** בניו זילנד, Dairy Holdings, קולקטיב חלב על פני יותר מ-20,000 הקטר, השתמשה ב-CropX כדי להפחית השקיה ב-30%.
+  - ציטוט: „In New Zealand, Dairy Holdings, a dairy collective that covers over 20,000 hectares, has used CropX as a key tool to reduce irrigation use by 30%“
+  - [Israel Trade Australia, 27.11.2024](https://israeltrade.org.au/2024/11/27/cropx-launches-a-new-era-of-sustainable-irrigation-in-australia/) · שורה 5 · confirmed
+- **c42** לפי הכתבה, החיסכון לחקלאים הוא לפחות פי שלושה מעלות השימוש ב-CropX, וההטבות מתקבלות כבר בקציר הראשון.
+  - ציטוט: „Savings to farmers are at least three times the cost of using CropX, and the benefits are reaped within the first harvest.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 15 · confirmed
+- **c43** המחיר הנמוך נע בין 4 ל-18 דולר לאקר.
+  - ציטוט: „the low price point (between $4 and $18 per acre)“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 15 · confirmed
+- **c56** לפי הכתבה, הטכנולוגיה בשימוש ב-20 חוות גידולי שורה בארבע מדינות בארה"ב, בהיקף של כ-5,000 אקר.
+  - ציטוט: „CropX tech is already being used at 20 row crop farms in four states in the U.S., encompassing some 5,000 acres.“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 9 · confirmed
+- **c32** צח סיפר שהמכירות בארה"ב החלו לפני שנה וחצי, ושבשנת 2018 החלו מכירות בינלאומיות, למשל באוסטרליה.
+  - ציטוט: „We started selling 1.5 years ago in the US. In 2018 we started international sales, like Australia, where water is expensive.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 26 · confirmed
+- **c50** טכנולוגיית CropX התרחבה בעולם, לרבות ארה"ב, אמריקה הלטינית וניו זילנד.
+  - ציטוט: „technology has expanded globally, in countries including the United States, Latin America, and New Zealand“
+  - [ISRAEL21c, 'How an Israeli startup is transforming agriculture, one drop at a time'](https://archive.israel21c.org/how-an-israeli-startup-is-transforming-the-world-of-agriculture-one-drop-of-water-at-a-time/) · שורה 10 · confirmed
+- **c33** לדברי צח, גם עיריות בארה"ב משתמשות במוצר במתקני טיפול במים.
+  - ציטוט: „We even have municipalities in the US that use our produce for water treatment facilities.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 32 · confirmed
+- **c48** לפי הכתבה, CropX נמצאת בשותפות עם נאס"א.
+  - ציטוט: „CropX is also in a partnership with NASA.“
+  - [ISRAEL21c, 'How an Israeli startup is transforming agriculture, one drop at a time'](https://archive.israel21c.org/how-an-israeli-startup-is-transforming-the-world-of-agriculture-one-drop-of-water-at-a-time/) · שורה 10 · confirmed
+- **c49** לפי הכתבה, עם נרמול היחסים בין ישראל לאיחוד האמירויות, האיחוד מעוניין כעת להתאים את CropX.
+  - ציטוט: „As Israel and the UAE have progressed to normalized relations, the UAE is now interested in adapting CropX.“
+  - [ISRAEL21c, 'How an Israeli startup is transforming agriculture, one drop at a time'](https://archive.israel21c.org/how-an-israeli-startup-is-transforming-the-world-of-agriculture-one-drop-of-water-at-a-time/) · שורה 10 · confirmed
+- **c66** לדברי צח, הלקוחות ביקשו ניהול דישון, הגנת גידולים, דיווח יבולים וסיור בשדות, ולכן החברה החליטה לקנות ולשלב חברות.
+  - ציטוט: „At that point our customers were asking for fertilizer management, crop protection, crop reporting, scouting and a bunch of other activities.“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 3 · confirmed
+- **c67** שבע רכישות בחמש שנים הפכו את CropX מסטארטאפ השקיה מדויקת לפלטפורמה רחבה.
+  - ציטוט: „What followed was one of the most high-profile buying sprees in agriculture, with seven acquisitions in five years taking CropX from a precision irrigation startup“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 5 · confirmed
+- **c73** לפי ישראל טרייד אוסטרליה, טכנולוגיית ההתאדות-דליחה מקורה ברכישת Tule Technologies ב-2022.
+  - ציטוט: „The evapotranspiration technology came from CropX’s 2022 acquisition of Tule Technologies“
+  - [Israel Trade Australia, 27.11.2024](https://israeltrade.org.au/2024/11/27/cropx-launches-a-new-era-of-sustainable-irrigation-in-australia/) · שורה 7 · confirmed
+- **c76** לפי הודעת החברה, CropX משיקה באוסטרלזיה חיישן לניטור צריכת המים של הצמחים בזמן אמת בשדה באמצעות התאדות-דליחה.
+  - ציטוט: „launching throughout the Australasia region a first-of-its-kind sensor for monitoring the real-time plant water use in a field through evapotranspiration (ET)“
+  - [Israel Trade Australia, 27.11.2024](https://israeltrade.org.au/2024/11/27/cropx-launches-a-new-era-of-sustainable-irrigation-in-australia/) · שורה 3 · confirmed
+- **c69** הרכישה האחרונה, של Acclym הישראלית בספטמבר 2025, מכניסה את CropX לתחום דיווח קיימות.
+  - ציטוט: „The latest acquisition—of Israel-based Acclym in Sept 2025—takes CropX into new territory“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 26 · confirmed
+- **c78** לפי AgFunderNews, רוב לקוחות CropX הם גופים עסקיים בחקלאות כמו סוחרים, קמעונאים ומעבדים.
+  - ציטוט: „most customers are agribusinesses (dealers, ag retailers, processors/off takers, agronomic service providers)“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 29 · confirmed
+- **c77** צח יושב בישראל, ולדבריו ל-CropX יש משרדים ברחבי העולם.
+  - ציטוט: „who is based in Israel but notes that CropX has offices around the world“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 47 · confirmed
+- **c23** לדברי צח, חיישנים רבים ויכולות חישוב יאפשרו להרכיב את מאגר נתוני הקרקע הגדול בעולם.
+  - ציטוט: „make it possible to assemble the world's largest database of soil data“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 9 · confirmed
+- **c24** תוכניות העתיד של החברה כוללות הרחבה למידע עבור חברות ביטוח שמבטחות יבולים.
+  - ציטוט: „Future plans include expansion to information for insurance companies that insure crops.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 20 · confirmed
+- **c21** לפי הכתבה, CropX גייסה 1.3 מיליון דולר בסבב הזרע ועוד 10 מיליון דולר בסבב A ביוני 2015.
+  - ציטוט: „CropX raised $1.3 million in its seed round and $10 million more in its Series A round in June 2015.“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 11 · confirmed
+- **c54** סבב ההשקעה הורחב מ-9 ל-10 מיליון דולר כדי להיענות לעניין המשקיעים.
+  - ציטוט: „led the investment round, which was extended from $9 million to $10 million to accommodate investor interest.“
+  - [ISRAEL21c, גיוס של 10 מיליון דולר](https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/) · שורה 10 · confirmed
+- **c55** לפי טכקראנץ', בוש ופלקס הוסיפו מיליון דולר לסבב A, שהסתכם כעת ב-10 מיליון דולר.
+  - ציטוט: „added $1 million in venture funding to the Series A round for CropX, which now totals $10 million.“
+  - [TechCrunch, 12.4.2016](https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently) · שורה 2 · confirmed
+- **c22** בין המשקיעים ב-CropX נמנים Innovation Endeavors של אריק שמידט, לשעבר מנכ"ל גוגל, וקרן Finistere Ventures.
+  - ציטוט: „Investors in CropX include former Google CEO Eric Schmidt's Innovation Endeavors; US venture capital fund Finistere Ventures“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 12 · confirmed
+- **c46** לפי הכתבה, סבב A שנסגר ביוני הסתכם ב-9 מיליון דולר, ובו השתתפו גם GreenSoil ו-OurCrowd.
+  - ציטוט: „GreenSoil and OurCrowd also participated in the Series A fundraising round that closed in June at $9 million.“
+  - [Times of Israel Blogs, Lauren Blanchard](https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/) · שורה 10 · confirmed
+- **c18** השקעה אסטרטגית של איי.סי.אל (כימיקלים לישראל) במאי הייתה ההשקעה הראשונה שלה בחקלאות מדייקת, ולדברי צח היא משמעותית.
+  - ציטוט: „Israel Chemicals' first investment in precise agriculture. Tzach says that the investment is significant“
+  - [Globes English, 'CropX sensors tell farmers how to irrigate and fertilize'](https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173) · שורה 13 · confirmed
+- **c70** לדברי צח, CropX מרחיבה את סבב C בעיקר כדי לממן רכישות נוספות ולא פעילות שוטפת.
+  - ציטוט: „CropX is extending its Series C, mainly to fund additional acquisitions rather than day-to-day operations“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 34 · confirmed
+- **c34** צח מנה כאתגרים גיוס כספים, חדירה לשוק ומכירות, וציין שתקלות חומרה עלולות לקחת זמן לתיקון.
+  - ציטוט: „Fundraising, market penetration and sales. Also our product is a mix of hardware and software, and hardware can be challenging because issues with hardware can take time to fix.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 44 · confirmed
+- **c71** לדברי צח, בחיפזון לרכוש חברות רבות CropX עשתה טעויות, אך למדה את הלקח.
+  - ציטוט: „CropX made mistakes during its rush to acquire so many companies in such a short space of time, says Tzach, but has learned its lesson.“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 45 · confirmed
+- **c68** לדברי צח, רוב החברות שנרכשו היו רווחיות, ומתוך שבע רק אחת הייתה במצוקה.
+  - ציטוט: „Most of the companies we acquired were profitable. Out of our seven companies, only one was in distress.“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 7 · confirmed
+- **c51** בנטוויץ' תואר כמנכ"ל של חברה ישראלית שבסיסה בתל אביב, שתשתמש בשותפויות האסטרטגיות להאצת פיתוח המוצר.
+  - ציטוט: „CropX CEO Isaac Bentwich said the Tel Aviv-based company plans to use the strategic partnerships to accelerate product development“
+  - [ISRAEL21c, גיוס של 10 מיליון דולר](https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/) · שורה 6 · confirmed
+- **c29** לדברי צח, ניסויים בארה"ב הראו שהמוצר חוסך 40% מהמים ומגדיל את היבול ב-10%.
+  - ציטוט: „We have shown that our product saves 40% of water and increases yield by 10%.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 27 · confirmed
+- **c72** לפי AgFunderNews, CropX רכשה את Tule Technologies בינואר 2023.
+  - ציטוט: „Tule Technologies (US) – Jan 2023 – Precision irrigation startup with above-canopy evapotranspiration measurement technology.“
+  - [AgFunderNews, ראיון על הצמיחה והרכישות של CropX](https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine) · שורה 53 · confirmed
+- **c31** לפי הראיון, החברה גייסה 11 מיליון דולר בסבב A וגייסת כעת סבב B.
+  - ציטוט: „The firm has raised $11 million in a Series A round and is now raising Series B.“
+  - [Times of Israel, ראיון עם מנכ"ל CropX](https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/) · שורה 24 · confirmed
+- **c79** לפי אתר CropX עצמה, החברה נוסדה ב-2013 בניו זילנד.
+  - ציטוט: „CropX was founded in 2013 in New Zealand“
+  - [CropX, About us](https://cropx.com/about-us/) · שורה 18 · confirmed
+
+## מקורות (11)
+
+- **src1** ISRAEL21c, גיוס של 10 מיליון דולר · press · https://archive.israel21c.org/israeli-ag-tech-innovator-reaps-10m-investment/
+- **src2** Globes English, 'CropX sensors tell farmers how to irrigate and fertilize' · press · https://en.globes.co.il/en/article-farmers-blind-to-what-happens-under-the-soil-1001264173
+- **src3** Times of Israel, ראיון עם מנכ"ל CropX · press · https://www.timesofisrael.com/leading-a-startup-dictates-a-life-of-agony-and-pain-cropx-ceo-says/
+- **src4** TechCrunch, 12.4.2016 · press · https://techcrunch.com/2016/04/12/bosch-flextronics-back-cropx-to-help-farmers-feed-the-world-efficiently
+- **src5** רשות החדשנות, CropX Technologies Ltd · official · https://innovationisrael.org.il/en/importWinner/515282002
+- **src6** Times of Israel Blogs, Lauren Blanchard · press · https://blogs.timesofisrael.com/saving-every-drop-agtech-company-could-prevent-future-droughts/
+- **src7** AgFunderNews, ראיון על הצמיחה והרכישות של CropX · press · https://agfundernews.com/cropx-and-the-case-for-consolidation-in-agtech-we-are-an-ma-machine
+- **src8** ממשלת דרום אוסטרליה (PIRSA), Soil analysis sensor – CropX · official · https://pir.sa.gov.au/research/agtech/find_solutions/products/cropx
+- **src9** ISRAEL21c, 'How an Israeli startup is transforming agriculture, one drop at a time' · press · https://archive.israel21c.org/how-an-israeli-startup-is-transforming-the-world-of-agriculture-one-drop-of-water-at-a-time/
+- **src10** Israel Trade Australia, 27.11.2024 · organisation · https://israeltrade.org.au/2024/11/27/cropx-launches-a-new-era-of-sustainable-irrigation-in-australia/
+- **src11** CropX, About us · organisation · https://cropx.com/about-us/
+
+## תמונות (10)
+
+- **m7** תעלת השקיה לצד שדה חרוש ושטוף במים בפיליפינים
+  - מקור: https://commons.wikimedia.org/wiki/File:01641jfSanta_Catalina_Cruz_Pambilog_Farm_Market_San_Luis_Pampanga_Roadsfvf_02.JPG · Wikimedia Commons · קרדיט: Judgefloro · רישיון: Public domain
+- **m8** מבט מהאוויר על שדות עגולים של מערכות השקיה צירית
+  - מקור: https://commons.wikimedia.org/wiki/File:Aerial_photo_of_center_pivot_irrigations_systems_%289364%29.jpg · Wikimedia Commons · קרדיט: John A. Kelley, USDA Natural Resources Conservation Service · רישיון: Public domain
+- **m9** מתז משקה עצי פרי בצילום שחור-לבן ישן
+  - מקור: https://commons.wikimedia.org/wiki/File:Berri_Orchard_-_Irrigation_Sprinklers%28GN09240%29.jpg · Wikimedia Commons · קרדיט: State Government Photographer · רישיון: CC0
+- **m10** משאבת באר וצינורות השקיה בשדות כותנה בהודו
+  - מקור: https://commons.wikimedia.org/wiki/File:Borewell_pump_and_irrigation_pipes_in_a_Raichur%2C_India_agricultural_fields_growing_cotton.jpg · Wikimedia Commons · קרדיט: User: Vraj Acharya, WELL Labs · רישיון: CC BY-SA 4.0
+- **m11** חיישן לחות קרקע לבן עם כבל, מונח בדשא
+  - מקור: https://commons.wikimedia.org/wiki/File:272_soilmoisture.JPG · Wikimedia Commons · קרדיט: Christianjhart1 · רישיון: CC0
+- **m12** תחנת מדידה עם חיישן לחות קרקע בשדה עשב, ליד אגן החזקת מים בהמבורג
+  - מקור: https://commons.wikimedia.org/wiki/File:M%C3%BChlenau_-_Messeinrichtung.jpg · Wikimedia Commons · קרדיט: Karbohut · רישיון: CC BY-SA 4.0
+- **m13** מד לחות קרקע ידני לגינון, מונח על דשא
+  - מקור: https://commons.wikimedia.org/wiki/File:Soil_moisture_sensor.JPG · Wikimedia Commons · קרדיט: Sealman · רישיון: CC BY-SA 4.0
+- **m15** מכשיר ישן למדידת לחות קרקע
+  - מקור: https://commons.wikimedia.org/wiki/File:%D5%80%D5%B8%D5%B2%D5%A1%D5%BB%D6%80%D5%A1%D5%B9%D5%A1%D6%83.JPG · Wikimedia Commons · קרדיט: Chaojoker · רישיון: CC BY-SA 3.0
+- **m16** מערכת השקיה צירית ניידת משקה שדה ירוק על אדמה אדומה
+  - מקור: https://commons.wikimedia.org/wiki/File:-_panoramio_-_Luciano_Ohse_%281%29.jpg · Wikimedia Commons · קרדיט: Luciano Ohse · רישיון: CC BY-SA 3.0
+- **m17** מתז של מערכת השקיה צירית מפזר מים על צמחי כותנה בטקסס
+  - מקור: https://commons.wikimedia.org/wiki/File:Center_Pivot_LEPA_Irrigation_Bubbler.jpg · Wikimedia Commons · קרדיט: Nelsonirrigation · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m1** תומר צח, מנכ"ל CropX, מציג בראיון של Startup Nation Central כיצד החיישן מספק לחקלאים נתונים בזמן אמת על השדות שלהם. · https://www.youtube.com/watch?v=4_eHfxxgVMw · Startup Nation Central
+- **m2** קלב מאיירס מראיין את נציגי CropX על המעבר של החקלאות לעידן הנתונים הגדולים. · https://www.youtube.com/watch?v=BCL_fb4mRQI · ARISE
+- **m3** תומר צח, מנכ"ל CropX, מציג את החברה בכנס NOAH 2019 בתל אביב. · https://www.youtube.com/watch?v=of9j1PYr9qs · NOAHConference
+- **m4** תומר צח מרצה על "האינטרנט של הקרקע" בכנס Innovate Israel של UK Israel Business. · https://www.youtube.com/watch?v=dbklh4yxsNs · UK Israel Business
+- **m5** סרטון מוצר של החברה עצמה, שמציג את היתרונות של CropX: חיסכון במים, מניעת נגר, ייעול הדישון והגדלת היבול. · https://www.youtube.com/watch?v=rwvmx5o77Cs · CropX
+
+## מחלוקות (5)
+
+- מתי הצטרף תומר צח כמנכ"ל?
+  - גלובס: ב-2016 ‹c20›
+  - צח עצמו ב-AgFunderNews: ב-2017 ‹c65›
+- היכן שוכנת החברה?
+  - גלובס: בנתניה, עם 28 עובדים ‹c19›
+  - ISRAEL21c: בתל אביב ‹c51›
+- כמה מי השקיה חוסכת הטכנולוגיה?
+  - גלובס, ולדברי צח בטיימס אוף ישראל: 40% ‹c3, c29›
+  - Times of Israel Blogs: 25% ‹c39›
+  - ISRAEL21c: מעל 30%, ובכתבה אחרת שליש ‹c47, c53›
+  - דיווח החברה בטכקראנץ': 30% פחות מים בגידול תירס ‹c57›
+  - Israel Trade Australia: עד 50% ‹c74›
+- מתי נרכשה Tule Technologies?
+  - AgFunderNews: בינואר 2023 ‹c72›
+  - Israel Trade Australia: ב-2022 ‹c73›
+- מה היה היקף סבב A?
+  - גלובס: 10 מיליון דולר, ביוני 2015 ‹c21›
+  - טיימס אוף ישראל: 11 מיליון דולר ‹c31›
+  - Times of Israel Blogs: 9 מיליון דולר, שנסגרו ביוני ‹c46›
+  - טכקראנץ': 10 מיליון דולר, אחרי תוספת של בוש ופלקס ‹c55›
+
+## מה לא נמצא
+
+- המקורות לא אומרים באיזו שנה נערך הפיילוט באריזונה
+- המקורות לא מוסרים כמה חקלאים משתמשים היום במערכת; המספר האחרון הוא 2,000 חיישנים, נכון לכתבה בגלובס
+- המקורות לא מפרטים מה עושה השותפות עם נאס"א
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה נוסדה CropX? · https://cropx.com/about-us/
+- מחלוקת שנרשמה במחקר: הנתון 'כ-40% חיסכון' הוא נתון ממוצע שהחברה מפרסמת, ולא ממחקר עצמאי. הניסוי העצמאי של DTN באינדיאנה הראה כ-28%, ותוצאות אחרות של החברה נעות בין כשליש ל-68%.
+- מחלוקת שנרשמה במחקר: מועד ההקמה אינו אחיד בין המקורות (2013 או 2015), וטומר צח אינו מייסד אלא מנכ"ל מ-2017.
+- מחלוקת שנרשמה במחקר: לא נמצא מחקר שפורסם בביקורת עמיתים שמאמת את החיסכון.

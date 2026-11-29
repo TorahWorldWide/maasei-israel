@@ -1,0 +1,343 @@
+# דף מידע: ברנרד לאון והמהנדס ברוך ברקוביץ' פיתחו הלם בזרם ישר שמחזיר לב לקצב תקין
+
+`bernard-lown-dc-defibrillator` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (72)
+
+- **c1** לפי הספד ב-New York Times, ד"ר ברנרד לאון, קרדיולוג מהרווארד, המציא את הדפיברילטור היעיל הראשון.
+  - ציטוט: „Dr. Bernard Lown, the Harvard cardiologist who invented the first effective heart defibrillator and was one of a group of co-founders of an international organization“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 5 · confirmed
+- **c2** לאון עזב את ליטא בגיל 14 עם משפחתו היהודית כדי להימלט מרדיפות הנאצים.
+  - ציטוט: „he left Lithuania at age 14 with his Jewish family to avoid Nazi persecution“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 8 · confirmed
+- **c7** לאון נולד באוטנה שבליטא ב-7 ביוני 1921 להוריו ניסן ובלה.
+  - ציטוט: „Bernard Lown was born in Utena, Lithuania, on June 7, 1921, to Nisson and Bella“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 15 · confirmed
+- **c13** לפני שנות ה-60 אפשר היה לעשות מעט כדי למנוע מוות פתאומי מהפרעות קצב, והחולים הוחזקו במיטה שבועות.
+  - ציטוט: „Before the 1960s, little could be done to prevent it, and patients were usually confined to bed for several weeks.“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 4 · confirmed
+- **c14** לאון מצא שזרם חילופין עלול לגרום פגיעה בלב ואף למוות.
+  - ציטוט: „found that AC could cause cardiac injuries and even lead to death“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 5 · confirmed
+- **c18** לפי NYU Tandon, ברקוביץ' הגה את הרעיון שזרם ישר יהיה בטוח ויעיל יותר, ועבודתו עם לאון הניבה פטנט ב-1962.
+  - ציטוט: „Working with a fellow researcher, Bernard Lown, he began a series of experiments that culminated in a 1962 patent for a DC defibrillator“
+  - [NYU Tandon, Engineers with Heart](https://engineering.nyu.edu/news/engineers-heart) · שורה 15 · confirmed
+- **c19** ב-1961 מצא לאון שצורת גל מסוימת של זרם ישר הפסיקה פbusiness פרפור חדרים והחזירה קצב תקין בלי לפגוע בלב או בשריר השלד.
+  - ציטוט: „Lown found that a specific direct current (DC) waveform consistently reversed VF, restoring a normal heart beat without injuring heart or skeletal muscle.“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 42 · confirmed
+- **c22** פריקה חשמלית קצרה תוזמנה כך שתינתן מחוץ לתקופה פגיעה בתרשים הלב, ובכך נמנע פרפור חדרים.
+  - ציטוט: „A short electrical discharge was timed to be given outside of a vulnerable period of the electrocardiographic QT interval“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 7 · confirmed
+- **c23** לאון הפעיל שוקים דרך דופן החזה של 11 חולים, חלקם סמוך למוות, והחזיר קצב תקין לכולם.
+  - ציטוט: „He administered jolts through the chest walls of 11 patients, some near death, and restored normal heartbeats to all.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 22 · confirmed
+- **c25** המכשיר יוצר על ידי American Optical, ועד 1964 אלפי בתי חולים צוידו בו.
+  - ציטוט: „He had the device manufactured by the American Optical Company, and by 1964 thousands of hospitals were equipped with it“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 22 · confirmed
+- **c58** לאון וצ'אזוב קיבלו באוסלו את הפרס בשם הארגון.
+  - ציטוט: „received the prize in Oslo on behalf of the organization“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 11 · confirmed
+- **c62** ערב קבלת פרס נובל לשלום התמוטט עיתונאי רוסי בלחץ לב, ולאון וצ'אזוב סייעו להחיותו ולהצילו.
+  - ציטוט: „a Russian journalist collapses from cardiac arrest at a press conference. Lown and Chazov help resuscitate the reporter and save his life.“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 32 · confirmed
+- **c15** בניסויים בבעלי חיים ב-1959 מצא לאון, יחד עם ברוך ברקוביץ', שזרם חילופין גרם לכוויות בשריר השלד ובשריר הלב.
+  - ציטוט: „In animal experiments, Lown working with Baruch Berkowitz (of the American Optical Company) found that AC caused burns to skeletal and heart muscle“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 41 · confirmed
+- **c4** לפי ה-New York Times, אחד מסביו של לאון היה רב בליטא.
+  - ציטוט: „A grandfather of his had been a rabbi in Lithuania.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 15 · confirmed
+- **c3** לאון סיפר שחלק מבני משפחתו נהרגו בשואה ושהגיע לארצות הברית כנער.
+  - ציטוט: „Some members of my family were destroyed in the Holocaust. I came to this country as a boy.“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 7 · confirmed
+- **c8** המשפחה היגרה למיין ב-1935, ואביו ניהל שם מפעל נעליים בפיטספילד.
+  - ציטוט: „The family emigrated to Maine in 1935, and his father ran a shoe factory there, in Pittsfield.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 16 · confirmed
+- **c9** לאון קיבל תואר ראשון בזואולוגיה מאוניברסיטת מיין ב-1942 ותואר ברפואה מג'ונס הופקינס ב-1945.
+  - ציטוט: „in zoology at the University of Maine in 1942 and his medical degree from Johns Hopkins University in 1945.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 16 · confirmed
+- **c11** בג'ונס הופקינס הושעה לאון מהלימודים בשל ארגון הרצאה של רופא שחור על בריאות בקהילה השחורה.
+  - ציטוט: „Lown was suspended from school for organizing a lecture by a Black physician on public health issues in the Black community“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 12 · confirmed
+- **c12** לאון התמחה בקרדיולוגיה בבית החולים ברייהאם בהנחיית ד"ר סמואל לוין.
+  - ציטוט: „he trained in cardiology at the Brigham under the mentorship of Dr. Samuel A. Levine, a leading specialist in the field“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 6 · confirmed
+- **c77** בתקופת המקארתיזם גויס לאון למלחמת קוריאה, שוחרר, וגויס מחדש כטוראי לאחר שסירב למסור שמות ארגונים שעבד איתם למען שלום וצדק חברתי.
+  - ציטוט: „then redrafted as a private when he refused to name organizations with whom he had worked for peace and social justice“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 18 · confirmed
+- **c42** מנוחה קפדנית במיטה נשאה שיעור תמותה של עד 35%.
+  - ציטוט: „carried a mortality rate as high as 35%“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 7 · confirmed
+- **c43** ב-1952 המליצו לאון ולוין ב-JAMA שחולים ינוחו בכורסה ולא במיטה.
+  - ציטוט: „In 1952, he and Dr. Samuel A. Levine recommended in The Journal of the American Medical Association that patients with congestive heart disease recuperate in an armchair, not a bed“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 19 · confirmed
+- **c38** לוין ולאון העמידו חולים בכיסא ביום השני, לתרעומת רופאים אחרים.
+  - ציטוט: „Levine and Lown got patients up in a chair on the second day, much to the chagrin of other physicians“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 7 · confirmed
+- **c41** לפי אתר Life in the Fast Lane, טיפול כיסא הקטין משמעותית את משך האשפוז והפחית את התמותה המוקדמת ב-2/3.
+  - ציטוט: „which significantly reduced hospital length of stay and reducing early mortality by 2/3“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 4 · confirmed
+- **c29** בזמנו האמינו שפרפורים אחראים ל-40 אחוז מחצי מיליון התקפי הלב הקטלניים בארצות הברית מדי שנה.
+  - ציטוט: „At the time, they were believed to be responsible for 40 percent of the half-million fatal heart attacks in the United States every year.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 7 · confirmed
+- **c21** לפי ה-New York Times, ניסיונות קודמים בזרם חילופין היו חסרי דיוק מכדי להימנע מנקודות הפגיעות במחזור הלב ולעיתים קרובות הסתיימו במוות.
+  - ציטוט: „jolts of alternating current to correct irregularities were too imprecise to avoid them and often proved fatal“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 21 · confirmed
+- **c17** לפי קרן קרנגי, לאון המציא את הדפיברילטור בזרם ישר אחרי שתהה מדוע דפיברילטור מוקדם בזרם חילופין לא הציל אחד מחוליו.
+  - ציטוט: „invented the modern, direct-current defibrillator after puzzling over the failure of an early, alternate-current defibrillator to save one of his patients“
+  - [Carnegie Corporation of New York, Great Immigrants](https://www.carnegie.org/awards/honoree/bernard-lown/) · שורה 5 · confirmed
+- **c20** לאון מצא שפרפור חדרים שכיח פי 10 אחרי קרדיוורסיה בזרם חילופין מאשר בזרם ישר.
+  - ציטוט: „He noted that the incidence of VF was 10x more frequent after AC than DC cardioversion.“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 42 · confirmed
+- **c24** לפי אתר Life in the Fast Lane, המכונה של לאון הייתה הראשונה שהופעלה בהצלחה על בני אדם בבית החולים ברייהאם.
+  - ציטוט: „was the first to be used successfully on a humans at Peter Bent Brigham Hospital“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 43 · confirmed
+- **c26** לאון פרסם ב-1962 את ניסויי הדפיברילציה פורצי הדרך שלו בדו"ח לאגודה האמריקאית למחקר קליני.
+  - ציטוט: „Dr. Lown disclosed his breakthrough experiments on defibrillation in 1962 in a report to the American Society for Clinical Investigation.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 21 · confirmed
+- **c30** לפי ה-New York Times, הפריצה הפכה לטכניקה מצילת חיים ברחבי העולם ועזרה לאפשר ניתוחי לב פתוח.
+  - ציטוט: „The breakthrough, after decades of failed or flawed alternatives by others, became a lifesaving technique worldwide and helped make open-heart surgery possible.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 8 · confirmed
+- **c31** הפריצה פתחה עידן של טכניקות החייאה, כולל קוצבי לב ודפיברילטורים מושתלים מודרניים.
+  - ציטוט: „modern pacemakers and defibrillators implanted in the chests of heart patients that automatically detect and correct abnormal rhythms“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 8 · confirmed
+- **c76** לפי אוניברסיטת הרווארד, פיתוח הדפיברילטור בזרם ישר, הקרדיוורטר, הציל חיים רבים ברחבי העולם.
+  - ציטוט: „also known as the cardioverter, in 1962 has saved countless lives worldwide“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 12 · confirmed
+- **c34** סגן הנשיא לשעבר דיק צ'ייני, שסבל מחולי לב עשרות שנים והושתל לו קוצב ודפיברילטור ב-2001, הוא כנראה הנהנה הבולט ביותר מההתקדמות הזו.
+  - ציטוט: „Former Vice President Dick Cheney, who was plagued by coronary disease and heart attacks for decades and had a sophisticated pacemaker and defibrillator implanted in 2001“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 9 · confirmed
+- **c36** לאון ארגן אחת מיחידות הטיפול הנמרץ הכלילי הראשונות, שהתמקדה במניעת הפרעות קצב, בבית החולים ברייהאם בבוסטון.
+  - ציטוט: „Dr. Lown organizes one of the first coronary care units focused on prevention of heart rhythm disorders at the Peter Brigham Hospital in Boston.“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 24 · confirmed
+- **c37** לאון ואחרים הבינו שאחיות יכולות להיות מיומנות באותה מידה בשימוש בלידוקאין ואף בדפיברילציה.
+  - ציטוט: „Lown and others realized that nurses could be just as competent in using lidocaine or even defibrillation.“
+  - [Hektoen International](https://hekint.org/?p=40917) · שורה 8 · confirmed
+- **c79** לאון הוכיח את התפקיד הקריטי של האשלגן בצמצום סיכון הרעילות של דיגיטליס.
+  - ציטוט: „demonstrated the critical role of potassium reducing risk of toxicity“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 5 · confirmed
+- **c80** ב-1973 דיווח לאון ששינה טובה יותר מתרופות לב חזקות רבות בשליטה בקצב לב מסוכן.
+  - ציטוט: „In 1973, he reported that sleep was better than many potent cardiac drugs in controlling dangerous heartbeats“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 23 · confirmed
+- **c48** לאון סיפר שפיליפ נואל-בייקר לימד אותו שאיום המוות האמיתי בעולם אינו לבבי אלא גרעיני.
+  - ציטוט: „I had been working so hard on sudden death, but Phillip Noel-Baker taught me that the real death threat in the world was not cardiac, but nuclear.“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 22 · confirmed
+- **c46** ב-1961 הקים לאון יחד עם אחרים את 'רופאים לאחריות חברתית' כדי לארגן רופאים אמריקאים נגד איום המלחמה הגרעינית.
+  - ציטוט: „In 1961, as Cold War tensions mounted with the Soviet Union, Lown co-founded Physicians for Social Responsibility“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 11 · confirmed
+- **c51** ב-1980 הקימו שבעה רופאים אמריקאים וסובייטים, ובהם לאון, את IPPNW, הארגון הבינלאומי של רופאים למניעת מלחמה גרעינית.
+  - ציטוט: „In 1980, seven American and Soviet physicians, including Dr. Lown and Dr. Yevgeny I. Chazov“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 10 · confirmed
+- **c61** לאון וצ'אזוב, נשיאיו המשותפים של IPPNW, נפגשו עם מיכאיל גורבצ'וב.
+  - ציטוט: „IPPNW Co-Presidents Lown and Chazov meet with Mikhail Gorbachev“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 33 · confirmed
+- **c57** ועדת נובל הנורבגית אמרה שהארגון עשה שירות רב לאנושות בהפצת מידע מוסמך וביצירת מודעות לתוצאות הקטסטרופליות של מלחמה אטומית.
+  - ציטוט: „This organization has performed a considerable service to mankind by spreading authoritative information and by creating a public awareness of the catastrophic consequences of atomic warfare“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 11 · confirmed
+- **c63** לפי ה-New York Times, לאון הקים את SatelLife USA, שבשנת 1991 שיגר לוויין תקשורת לסיוע בהכשרה רפואית ובמידע לאלפי רופאים באפריקה ואסיה.
+  - ציטוט: „launched a communications satellite in 1991 to help provide online medical training and information to thousands of doctors and health care workers in Africa and Asia.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 24 · confirmed
+- **c66** ג'וזף ברין סיפר שלאון שכנע את ברית המועצות להסב טיל בליסטי ולשגר את מכשירו.
+  - ציטוט: „he persuaded the USSR to repurpose a ballistic missile and to launch his device“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 17 · confirmed
+- **c74** ב-2008 הוקמה בהרווארד תוכנית 'חוקרי לאון' להכשרת מדענים ואנשי בריאות הציבור מאפריקה, אסיה ואמריקה הלטינית.
+  - ציטוט: „was established at Harvard Chan School to train scientists and public health professionals from Africa, Asia, and Latin America.“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 13 · confirmed
+- **c69** גשר בין לואיסטון לאובורן נקרא על שם לאון, 'גשר השלום ברנרד לאון'.
+  - ציטוט: „a bridge between Lewiston and Auburn is named the Bernard Lown Peace Bridge.“
+  - [Maine Public, 2021](https://www.mainepublic.org/post/dr-bernard-lown-lewiston-high-grad-who-was-awarded-nobel-peace-prize-dies-99) · שורה 14 · confirmed
+- **c75** לאון אמר בראיון ב-2008 שהוא רוצה לטעות, כי מהטעות הוא לומד איך לצדוק.
+  - ציטוט: „I want to be wrong, because by being wrong, I learn how to be right“
+  - [Maine Public, 2021](https://www.mainepublic.org/post/dr-bernard-lown-lewiston-high-grad-who-was-awarded-nobel-peace-prize-dies-99) · שורה 11 · confirmed
+- **c71** לאון ואשתו לואיז היו נשואים 73 שנה; היא מתה ב-2019.
+  - ציטוט: „Lown and his wife Louise were married for 73 years; she died in 2019.“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 18 · confirmed
+- **c72** לאון מת ב-16 בפברואר 2021 בביתו בצ'סטנאט היל שבמסצ'וסטס, בגיל 99.
+  - ציטוט: „died on February 16, 2021 at his home in Chestnut Hill, Mass. He was 99.“
+  - [Harvard Chan School, הודעת פטירה, 2021](https://hsph.harvard.edu/?p=40567) · שורה 7 · confirmed
+- **c73** לפי נכדתו, לאון סבל מסיבוכי אי ספיקת לב ונדבק בדלקת ריאות.
+  - ציטוט: „She said he had experienced complications of congestive heart failure and had contracted pneumonia.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 6 · confirmed
+- **c59** מבקרים מערביים שמרנים כינו את מנהיגי הארגון נאיביים וטענו שפעולתו שירתה את התעמולה הסובייטית.
+  - ציטוט: „conservative Western critics called its leaders naïve, maintaining that its work played into the hands of Soviet propagandists.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 12 · confirmed
+- **c60** הפרס נחשב שנוי במחלוקת במיוחד משום שצ'אזוב היה רופאם האישי של מנהיגי הקרמלין והתבטא בעבר נגד אנדריי סחרוב.
+  - ציטוט: „was the personal physician to Kremlin leaders and had, a decade earlier, spoken out against the only other Soviet recipient of the Nobel Peace Prize“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 13 · confirmed
+- **c6** לפי אתר Life in the Fast Lane, לאון היגר לארצות הברית ב-1935 בגיל 13.
+  - ציטוט: „1935 – Emigrated to the United States at the age of 13“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 8 · confirmed
+- **c5** לפי PA, לאון עבר ב-1935 עם אביו, רב, ללואיסטון שבמיין.
+  - ציטוט: „moved in 1935 with his father, a rabbi, to Lewiston, Maine, where a bridge now bears his name“
+  - [Breaking News / PA, 2021](https://www.breakingnews.ie/world/tributes-for-cardiologist-who-invented-defibrillator-and-campaigned-for-peace-1082452.html) · שורה 13 · confirmed
+- **c10** לפי אתר Life in the Fast Lane, לאון קיבל ב-1942 תואר ראשון בקלאסיקה מאוניברסיטת מיין.
+  - ציטוט: „1942 – B.A. (summa cum laude) in the classics from the University of Maine“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 9 · confirmed
+- **c27** לפי אתר Life in the Fast Lane, לאון הוא מפתח הדפיברילטור בזרם ישר והקרדיוורטר (1961).
+  - ציטוט: „The original developer of the DC defibrillator and the cardioverter (1961)“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 2 · confirmed
+- **c28** לפי PA, לאון המציא ב-1962 את הדפיברילטור בזרם ישר, הקרדיוורטר, המשתמש בהלם חשמלי כדי להחזיר את הלב לפעום.
+  - ציטוט: „In 1962, Dr Lown invented the direct-current defibrillator, or cardioverter, which uses electric shocks to get hearts to resume beating.“
+  - [Breaking News / PA, 2021](https://www.breakingnews.ie/world/tributes-for-cardiologist-who-invented-defibrillator-and-campaigned-for-peace-1082452.html) · שורה 6 · confirmed
+- **c39** לפי מכון לאון, המחקר של לאון אתגר את הנוהג להשכיב חולי התקף לב במיטה 4-6 שבועות.
+  - ציטוט: „challenging the conventional wisdom of keeping heart attack patients on bed rest for 4-6 weeks“
+  - [Lown Institute, Dr. Bernard Lown](https://lowninstitute.org/about/dr-bernard-lown/) · שורה 16 · confirmed
+- **c47** לפי PA, לאון הקים את 'רופאים לאחריות חברתית' ב-1960.
+  - ציטוט: „founding Physicians for Social Responsibility in 1960 and later co-founding International Physicians for the Prevention of Nuclear War in the 1980s“
+  - [Breaking News / PA, 2021](https://www.breakingnews.ie/world/tributes-for-cardiologist-who-invented-defibrillator-and-campaigned-for-peace-1082452.html) · שורה 7 · confirmed
+- **c52** לפי ה-New York Times, עד 1985 הארגון אסף 135,000 חברים ב-41 מדינות.
+  - ציטוט: „the group had gathered 135,000 members in 41 countries by 1985, when it won the peace prize.“
+  - [Bowdoin College, הספד](https://obituaries.bowdoin.edu/bernard-lown-h88/) · שורה 10 · confirmed
+- **c53** לפי PA, בשיאו היו לארגון יותר מ-200,000 חברים וסניפים ביותר מ-60 מדינות.
+  - ציטוט: „At its peak, the group had more than 200,000 members and chapters in more than 60 countries.“
+  - [Breaking News / PA, 2021](https://www.breakingnews.ie/world/tributes-for-cardiologist-who-invented-defibrillator-and-campaigned-for-peace-1082452.html) · שורה 11 · confirmed
+- **c64** לפי אתר Life in the Fast Lane, לאון הקים את SATELLIFE ב-1987.
+  - ציטוט: „1987 – Founded ‘SATELLIFE’ to provide health workers in developing nations free information services through satellite and Internet technologies“
+  - [Life in the Fast Lane, Bernard Lown](https://litfl.com/bernard-lown/) · שורה 26 · confirmed
+- **c84** שותף: המהנדס ברוך ברקוביץ', American Optical
+  - ציטוט: „Barouh Berkovits had been developing a DC defibrillator while working for the American Optical Corporation“
+  - [PubMed Central (NIH): Cardioversion: Past, Present, and Future](https://pmc.ncbi.nlm.nih.gov/articles/PMC2782563/) · שורה 44 · confirmed
+- **c91** ב-1982 שמעו 100 מיליון צופים סובייטים לראשונה דיון בלתי ערוך על תוצאות מלחמה גרעינית.
+  - ציטוט: „The Soviet-produced program, already aired in June to an estimated 100 million viewers in the USSR,“
+  - [The Harvard Crimson: Professors discuss nuke war effects in (October 13, 1982)](https://www.thecrimson.com/article/1982/10/13/professors-discuss-nuke-war-effects-in) · שורה 3 · confirmed
+- **c92** ב-1982 שמעו 100 מיליון צופים סובייטים לראשונה דיון בלתי ערוך על תוצאות מלחמה גרעינית.
+  - ציטוט: „Soviet and U.S. physicians from IPPNW appear on Soviet television for an unprecedented live, unedited discussion“
+  - [IPPNW: IPPNW World Congresses](https://www.ippnw.org/ippnw-milestones) · שורה 6 · confirmed
+- **c93** ב-1997 נוסד ProCor, כדי לסייע לרופאים במדינות מתפתחות.
+  - ציטוט: „Founded by Dr. Bernard Lown in 1997“
+  - [Idealist: ProCor (Brookline) nonprofit profile](https://www.idealist.org/en/nonprofit/9e3214db9e2b438c874fe0623ba4e526-procor-brookline) · שורה 54 · confirmed
+- **c94** לאון קיבל 21 תארי כבוד מאוניברסיטאות בארצות הברית ומחוצה לה.
+  - ציטוט: „He received 21 honorary doctorates from universities in the U.S. and around the world“
+  - [University of Maine Honors College: Bernard Lown Initiatives](https://honors.umaine.edu/?p=21485) · שורה 3 · confirmed
+- **c-audit-1** לפי סקירה היסטורית ב-Circulation: Arrhythmia and Electrophysiology, לאון היה הראשון במערב ששילב דפיברילציה וקרדיוורסיה עם ניידות ובטיחות.
+  - ציטוט: „He was the first in the West to combine defibrillation and cardioversion with portability and safety.“
+  - [PubMed Central (NIH): Cardioversion: Past, Present, and Future](https://pmc.ncbi.nlm.nih.gov/articles/PMC2782563/) · audit 27.11 · confirmed
+- **c-aud-20261127-1** טיים, יולי 1982: כ-50 מיליון צופים (הערכה)
+  - ציטוט: „an unprecedented hourlong program watched by an estimated 50 million people“
+  - [Time, 'Soviet Union: Eye Opener', 12.7.1982](https://time.com/archive/6859427/soviet-union-eye-opener/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** הרווארד קרימזון, אוקטובר 1982: כ-100 מיליון צופים (הערכה)
+  - ציטוט: „already aired in June to an estimated 100 million viewers in the USSR“
+  - [Harvard Crimson, 13.10.1982](https://www.thecrimson.com/article/1982/10/13/professors-discuss-nuke-war-effects-in/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** IPPNW, הארגון עצמו: 100 מיליון צופים סובייטים
+  - ציטוט: „Seen by 100 million Soviet viewers, the program is later broadcast in the US.“
+  - [IPPNW: IPPNW World Congresses](https://www.ippnw.org/ippnw-milestones) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** Bowdoin College, הספד · organisation · https://obituaries.bowdoin.edu/bernard-lown-h88/
+- **src2** Harvard Chan School, הודעת פטירה, 2021 · organisation · https://hsph.harvard.edu/?p=40567
+- **src3** Hektoen International · reference · https://hekint.org/?p=40917
+- **src5** NYU Tandon, Engineers with Heart · press · https://engineering.nyu.edu/news/engineers-heart
+- **src6** Life in the Fast Lane, Bernard Lown · reference · https://litfl.com/bernard-lown/
+- **src7** Lown Institute, Dr. Bernard Lown · organisation · https://lowninstitute.org/about/dr-bernard-lown/
+- **src8** Carnegie Corporation of New York, Great Immigrants · organisation · https://www.carnegie.org/awards/honoree/bernard-lown/
+- **src9** Maine Public, 2021 · press · https://www.mainepublic.org/post/dr-bernard-lown-lewiston-high-grad-who-was-awarded-nobel-peace-prize-dies-99
+- **src10** Breaking News / PA, 2021 · press · https://www.breakingnews.ie/world/tributes-for-cardiologist-who-invented-defibrillator-and-campaigned-for-peace-1082452.html
+- **src11** PubMed Central (NIH): Cardioversion: Past, Present, and Future · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC2782563/
+- **src12** The Harvard Crimson: Professors discuss nuke war effects in (October 13, 1982) · press · https://www.thecrimson.com/article/1982/10/13/professors-discuss-nuke-war-effects-in
+- **src13** IPPNW: IPPNW World Congresses · organisation · https://www.ippnw.org/ippnw-milestones
+- **src14** Idealist: ProCor (Brookline) nonprofit profile · other · https://www.idealist.org/en/nonprofit/9e3214db9e2b438c874fe0623ba4e526-procor-brookline
+- **src15** University of Maine Honors College: Bernard Lown Initiatives · other · https://honors.umaine.edu/?p=21485
+- **src9001** Time, 'Soviet Union: Eye Opener', 12.7.1982 · press · https://time.com/archive/6859427/soviet-union-eye-opener/
+- **src9002** Harvard Crimson, 13.10.1982 · press · https://www.thecrimson.com/article/1982/10/13/professors-discuss-nuke-war-effects-in/
+
+## תמונות (22)
+
+- **m1** ד"ר ברנרד לאון (מימין) בטקס חנוכת "גשר השלום ברנרד לאון", לצד ראש עיריית אובורן ג'ון ג'נקינס וראש עיריית לואיסטון לורן גילברט, כך לפי תיאור Commons.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lown_Peace_Bridge_Dedication_2008.jpg · Wikimedia Commons · קרדיט: Fredric Lown · רישיון: CC BY-SA 3.0
+- **m2** תרשים בפורטוגזית של מעגל חשמלי ובו סוללה, קבל, סליל ולב, המסביר את פעולת הדפיברילטור שהגה ברנרד לאון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Desfibrilador-lown.png · Wikimedia Commons · קרדיט: FSogumo · רישיון: CC BY-SA 3.0
+- **m3** המחשה של קרדיוורסיה: רופא עומד ליד מכונה עם מסך, ולחולה השוכב במיטה מוצמדים שני רפידות על החזה וקו עירוי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Blausen_0169_Cardioversion.png · Wikimedia Commons · קרדיט: BruceBlaus. When using this image in external sources it can be cited as: Blausen.com staff (2014). "Medical gallery of · רישיון: CC BY 3.0
+- **m4** תרשים של מיקום שתי אלקטרודות על חזה האדם משני צדי הלב בעת דפיברילציה או קרדיוורסיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Defibrillation_Electrode_Position.jpg · Wikimedia Commons · קרדיט: PhilippN · רישיון: CC BY-SA 3.0
+- **m10** דוכן "Don't test" בקונגרס האירופי החמישי של רופאים למניעת מלחמה גרעינית, קובנטרי, 1990
+  - מקור: https://commons.wikimedia.org/wiki/File:%22Don%27t_test%22_stall_at_Fifth_IPPNW_European_Congress%2C_Coventry_Wellcome_L0075313.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m11** דיון פאנל של רופאי IPPNW מול שלט "רופאי IPPNW נגד WAA" בוקרסדורף, אוקטובר 1988
+  - מקור: https://commons.wikimedia.org/wiki/File:%27IPPNW-%C3%84rzte_gegen_WAA%27_-_Demo_in_Wackersdorf_gegen_die_Wiederaufarbeitungsanlage_Wackersdorf_%28WAA%29.JPG · Wikimedia Commons · קרדיט: NowakW · רישיון: CC BY 3.0
+- **m13** פאנל תחת שלט ארגון הרופאים הבינלאומי למניעת מלחמה גרעינית ושלט פרס נובל לשלום
+  - מקור: https://commons.wikimedia.org/wiki/File:International_Physicians_for_the_Prevention_of_Nuclear_War_Wellcome_L0075338.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m14** הקונגרס השני של הרופאים נגד מלחמה גרעינית, קיימברידג', 1982
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_2nd_congress_Cambridge_1982.jpg · Wikimedia Commons · קרדיט: Helena Melezínková · רישיון: CC BY-SA 4.0
+- **m15** תמונה קבוצתית של משתתפי הקונגרס הרביעי של IPPNW מול מטוס של חברת התעופה ההונגרית
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_4th_Congress%2C_group_photograph_Wellcome_L0075309.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m16** כניסה לסימפוזיון האירופי הרביעי של IPPNW, שטרסבורג, 1988
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_4th_European_Symposium%2C_1988_Wellcome_L0075354.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m17** דוכן הסטודנטים בכנס השנתי השמיני של IPPNW במונטריאול, 1988
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_8th_Annual_Conference%2C_1988_Wellcome_L0075345.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m18** אירוע קמפיין "הפסקת אש" של IPPNW על במה בחוץ, 1989
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_Cease-fire_campaign%2C_1989._Wellcome_L0075360.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m19** צועדים עם שלט קמפיין "הפסקת אש – עצרו פיצוצים גרעיניים" של IPPNW, 1989
+  - מקור: https://commons.wikimedia.org/wiki/File:IPPNW_Cease-fire_campaign%2C_1989._Wellcome_L0075361.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m20** ציור קיר בברלין: "בריאות לכולם בעולם ללא נשק גרעיני", 1989
+  - מקור: https://commons.wikimedia.org/wiki/File:Mural_in_Berlin_in_1989.jpg · Wikimedia Commons · קרדיט: Aad van der Drift · רישיון: CC BY 2.0
+- **m21** טקס הפתיחה של הקונגרס האירופי החמישי של IPPNW בקתדרלת קובנטרי, 1990
+  - מקור: https://commons.wikimedia.org/wiki/File:Opening_ceremony_for_Fifth_IPPNW_European_Congress%2C_Coventry_Wellcome_L0075317.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m22** מושב מליאה בקונגרס השלישי של IPPNW, 1981; על השולחן שלטי השמות של אולוף פלמה וג'ורג'י ארבטוב
+  - מקור: https://commons.wikimedia.org/wiki/File:Plenaire_zitting_van_het_3e_congres_van_International_Physicians_for_the_Prevention_of_Nuclear_War_%28IPPNW%29_in_de_VU_in_Amsterdam%2C_Bestanddeelnr_360070_002.tif · Wikimedia Commons · קרדיט: Bogaerts, Rob / Anefo · רישיון: CC0
+- **m23** מצבת קברו של יבגני צ'אזוב בבית הקברות נובודביצ'י במוסקבה
+  - מקור: https://commons.wikimedia.org/wiki/File:20260401_Novodevichy_cemetery_%28Moscow%29_03_%2817806%29.jpg · Wikimedia Commons · קרדיט: missing name · רישיון: CC BY 4.0
+- **m24** לוחית ברונזה בקלן המציינת את הקונגרס העולמי השישי של IPPNW שנערך במקום ב-1986
+  - מקור: https://commons.wikimedia.org/wiki/File:Messeturm_K%C3%B6ln_-_Plakette_am_Messeturm_zur_Erinnerung_an_die_Geschichte_der_Rheinhallen-1718.jpg · Wikimedia Commons · קרדיט: Raimond Spekking · רישיון: CC BY-SA 4.0
+- **m25** כניסת מרכז שפירו לקרדיולוגיה בבית החולים ברייהאם ונשים, בוסטון
+  - מקור: https://commons.wikimedia.org/wiki/File:Carl_J._and_Ruth_Shapiro_Cardiovascular_Center_entrance.jpg · Wikimedia Commons · קרדיט: See-ming Lee · רישיון: CC BY-SA 2.0
+- **m26** מכונת אלקטרוקרדיוגרף ראשונה בניו אינגלנד ליד מיטת חולה, בית החולים פיטר בנט ברייהאם, 1913
+  - מקור: https://commons.wikimedia.org/wiki/File:First_electrocardiograph_machine_in_New_England%2C_cable_leads_to_lab%2C_Peter_Bent_Brigham_Hospital%2C_Boston_Herald-Traveler%2C_1913%2C_from_the_Digital_Commonwealth_-_1_22_10_001264_0004_A.tif · Wikimedia Commons · קרדיט: Boston Herald-Traveler · רישיון: Public domain
+- **m27** מבט מכיכר הנלון אל בית החולים פיטר בנט ברייהאם, 28 ביולי 1948
+  - מקור: https://commons.wikimedia.org/wiki/File:Hanlon_Square_looking_to_Peter_Bent_Brigham_Hospital_-TP062-_%286082760536%29.jpg · Wikimedia Commons · קרדיט: Boston City Archives from West Roxbury, United States · רישיון: CC BY 2.0
+- **m29** חזית בניין פיטר בנט ברייהאם בבוסטון, בסתיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Peter_Bent_Brigham_Building_-_Brigham_and_Women%E2%80%99s_Hospital_%2854954488249%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m5** כתבה ברוסית שנעשתה עם מותו של ברנרד לאון בגיל 99, ומציגה אותו כממציא הדפיברילטור היעיל הראשון. · https://www.youtube.com/watch?v=FIUL56-B7XE · Будь! Здоров!
+- **m6** סרט תיעודי על חייו ופועלו של ד"ר ברנרד לאון, שהפיק מכון לאון. · https://www.youtube.com/watch?v=NANtjWG9CnY · Lown Institute
+- **m7** ראיון עם לאון, שמספר בו על טיפול הכיסא ב-1952 ועל טעות רפואית גדולה שהוא חשף וסייע להפוך. · https://www.youtube.com/watch?v=FH_YZqIJMY0 · Malcolm Maclure
+- **m8** הרצאה באוניברסיטת שיקגו שבה לאון מציג את זיכרונותיו, "Prescription for Survival". · https://www.youtube.com/watch?v=svBbFpbZ7cQ · The University of Chicago
+- **m9** ראיון בפודקאסט Humankind עם לאון, מייסד תנועת הרופאים למניעת מלחמה גרעינית, על הקמת הארגון ועל פרס נובל לשלום. · https://www.youtube.com/watch?v=3noZCY7AA5M · Humankind Podcast
+
+## מחלוקות (8)
+
+- באיזה גיל היגר לאון לארצות הברית?
+  - לפי הודעת הפטירה של הרווארד, הוא עזב את ליטא בגיל 14 ‹c2›
+  - לפי אתר Life in the Fast Lane, הוא היגר ב-1935 בגיל 13 ‹c6›
+- מי היה הרב במשפחה?
+  - לפי ה-New York Times, אחד מסביו היה רב בליטא ‹c4›
+  - לפי PA, אביו היה רב, ועמו עבר ב-1935 ללואיסטון שבמיין ‹c5›
+- באיזה תחום קיבל לאון תואר ראשון?
+  - לפי ההספד, בזואולוגיה, מאוניברסיטת מיין ב-1942 ‹c9›
+  - לפי אתר Life in the Fast Lane, בקלאסיקה, מאוניברסיטת מיין ב-1942 ‹c10›
+- באיזו שנה פותח הדפיברילטור בזרם ישר?
+  - לפי אתר Life in the Fast Lane, ב-1961 ‹c27›
+  - לפי PA, ב-1962 ‹c28›
+- באיזו שנה הוקם "רופאים לאחריות חברתית"?
+  - לפי הודעת הפטירה של הרווארד, ב-1961 ‹c46›
+  - לפי PA, ב-1960 ‹c47›
+- כמה חברים ובכמה מדינות היו ל-IPPNW?
+  - לפי ה-New York Times, עד 1985 היו לארגון 135,000 חברים ב-41 מדינות ‹c52›
+  - לפי PA, בשיאו היו לארגון יותר מ-200,000 חברים וסניפים ביותר מ-60 מדינות ‹c53›
+- מתי נוסד SatelLife?
+  - לפי אתר Life in the Fast Lane, ב-1987 ‹c64›
+  - לפי ה-New York Times, הלוויין שוגר ב-1991, בלי שנת ייסוד ‹c63›
+- כמה צופים סובייטים ראו את השידור ב-1982?
+  - טיים, יולי 1982: כ-50 מיליון צופים (הערכה) ‹c-aud-20261127-1›
+  - הרווארד קרימזון, אוקטובר 1982: כ-100 מיליון צופים (הערכה) ‹c-aud-20261127-2›
+  - IPPNW, הארגון עצמו: 100 מיליון צופים סובייטים ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- לא ברור מה בדיוק היה חלקו של כל אחד מהשניים ברעיון: קרן קרנגי מייחסת את ההמצאה ללאון, ו-NYU Tandon מייחס את רעיון הזרם הישר לברקוביץ'
+- המקורות לא מוסרים מתי בדיוק טופלו 11 החולים הראשונים ומי היו
+
+## הערות מהדרך
+
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.hsph.harvard.edu/news/magazine/lown-new-pathways/
+- המקור לא נפתח בהורדה: https://www.beckershospitalreview.com/uncategorized/dr-bernard-lown-creator-of-1st-effecti
+- המקור לא נפתח בהורדה: https://wsbtv.com/news/trending/bernard-lown-harvard-cardiologist-antiwar-activist-dead-99
+- מחלוקת שנרשמה במחקר: ייחוס ההמצאה: מקורות מדברים על לאון כממציא, אחרים מדגישים שהמעגל הוא של המהנדס ברוך ברקוביץ' (American Optical) ושלאון הוא שהוכיח את צורת הגל וטבע את 'קרדיוורסיה'.
+- מחלוקת שנרשמה במחקר: ברקוביץ' אמר בשנות ה-70 שקיבל את המעגל מבוהומיל פלשקה בפראג, טענה יחידה ולא מאומתת.
+- מחלוקת שנרשמה במחקר: תאריך השימוש הראשון בבני אדם: 1961 בבית החולים פיטר בנט בריגהאם לפי מקורות מסוימים, ו-1962 בקליבלנד קליניק לפי אחרים.
+- מחלוקת שנרשמה במחקר: איות שם הלידה (Latz / Lac) ושם המהנדס (Berkovits / Berkowitz) משתנה בין מקורות.
+- מחלוקת שנרשמה במחקר: הקשר הישראלי/יהודי: לאון יהודי יליד ליטא ואמריקאי, ולא ישראלי.

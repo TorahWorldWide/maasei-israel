@@ -1,0 +1,410 @@
+# דף מידע: אמיל ברלינר בנה מיקרופון לטלפון ותקליט שטוח שהפך לתקן ההקלטות
+
+`emile-berliner-microphone-gramophone-disc` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (85)
+
+- **c13** ברלינר סבר שאחד החסרונות של הטלפון הוא המשדר שלו.
+  - ציטוט: „To his inquiring mind one of the instrument's weaknesses was its transmitter.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c14** ברלינר יצר סוג חדש של משדר, מעין מיקרופון, שהגביר את עוצמת הקול המשודר.
+  - ציטוט: „a type of microphone, which increased the volume of the transmitted voice“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c47** המיקרופון של ברלינר הצליח עד כדי כך שהחליף את המיקרופון הקודם בטלפונים של בל.
+  - ציטוט: „His work on microphones was so successful that it replaced the earlier microphone used by Alexander Graham Bell for his telephone systems.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c23** ב-8 בנובמבר 1887 ניתן לברלינר פטנט על הגרמופון, מכשיר להקלטה ולשחזור צלילים.
+  - ציטוט: „On Nov. 8, 1887, Berliner was granted a patent for the gramophone, a device to record and reproduce sounds.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 35 · confirmed
+- **c28** תקליטיו השטוחים של ברלינר החליפו בסופו של דבר את הגלילים השבריריים והמסורבלים של אדיסון.
+  - ציטוט: „His flat-disc recordings eventually replaced the more fragile and unwieldy Edison cylinders as consumers' sound technology of choice.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c49** עיצוב התקליט השטוח של ברלינר הפך לתקן להקלטות מסחריות המיוצרות בהמוניהן ולמבשר של התקליטור הדיגיטלי.
+  - ציטוט: „His flat-disc design for the gramophone has became the standard for mass-produced commercial sound recordings and was the precursor of“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c24** לפי אנציקלופדיה.קום, ברלינר רשם פטנט על המכשיר כ"גרמופון" ב-26 בספטמבר 1887.
+  - ציטוט: „On September 26, 1887, Berliner patented his entire playback apparatus as the“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 10 · confirmed
+- **c41** לפי אנציקלופדיה.קום ובהסתמך על ביוגרפיה קנדית, צו מניעה מ-25 ביוני 1900 מנע מברלינר לשווק בארצות הברית, ולכן הקים חברה במונטריאול.
+  - ציטוט: „According to a biography on Berliner offered by the Canadian Communications Foundation, an injunction filed by Seaman National against Berliner Gramophone on June 25, 1900, prevented Berliner from further marketing“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 15 · confirmed
+- **c64** ב-1929 ברלינר קיבל מדליה ממכון פרנקלין.
+  - ציטוט: „an article on Medal Day, in which Berliner received a medal“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 24 · confirmed
+- **c66** ברלינר הוכנס להיכל התהילה הלאומי של ממציאים כממציא המיקרופון שהיה חלק מטלפוני בל הראשונים, וגרמופונו היה נגן התקליטים הראשון שהשתמש בדיסקים.
+  - ציטוט: „Emile Berliner invented the microphone that became part of the first Bell telephones, and his gramophone was the first record player to use disks.“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · שורה 4 · confirmed
+- **c11** לפי ספריית הקונגרס, ב-1876, בחגיגות המאה לארצות הברית, ראה ברלינר בוושינגטון הדגמה של הטלפון של אלכסנדר גרהם בל.
+  - ציטוט: „That was the year of the American centennial celebrations, and among the outstanding events that took place in Washington was a demonstration of the new telephone of Alexander Graham Bell.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c12** לפי אנציקלופדיה.קום, בל הציג את הטלפון בתערוכה בפילדלפיה לרגל חגיגות המאה ב-1876.
+  - ציטוט: „In 1876, Alexander Graham Bell presented his telephone at an exhibition at the centennial celebration in Philadelphia.“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 9 · confirmed
+- **c1** אמיל ברלינר נולד בהנובר שבגרמניה ב-20 במאי 1851.
+  - ציטוט: „Emile (originally Emil) Berliner was born in Hanover, Germany, on May 20, 1851.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c4** אביו של ברלינר היה סוחר ובקי בתלמוד, ואמו הייתה מוזיקאית חובבת.
+  - ציטוט: „His father was a merchant and a Talmudic scholar, and his mother was an amateur musician.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c8** ברלינר היגר לארצות הברית ב-1870, בהיותו כבן פחות מ-20, כדי להימנע מגיוס במלחמת צרפת-פרוסיה.
+  - ציטוט: „not yet 20 years old, emigrated to the USA in 1870 to avoid conscription during the Franco-Prussian War“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · שורה 35 · confirmed
+- **c9** ברלינר היגר לאמריקה ב-1870 ועבד כפקיד בחנות מכולת וסדקית בוושינגטון.
+  - ציטוט: „Born in Hanover, Germany, in 1851, Berliner immigrated to America in 1870 where he had an opportunity to clerk in a dry-goods store in Washington, D.C.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 25 · confirmed
+- **c10** בניו יורק קיבל ברלינר משרה כאיש ניקיון כללי במעבדה של קונסטנטין פלברג, מגלה הסכרין.
+  - ציטוט: „obtaining a position as general cleanup man in the laboratory of Constantine Fahlberg, the discoverer of saccharine“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c15** ברלינר כתב בעצמו את בקשת ה-caveat למשרד הפטנטים, ללא עורך פטנטים.
+  - ציטוט: „Berliner wrote it himself without the aid of a patent attorney“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c16** לפי היכל התהילה הלאומי של ממציאים, ברלינר מכר את הפטנט שלו תמורת 50,000 דולר לחברת בל טלפון הצעירה.
+  - ציטוט: „Berliner sold his patent for $50,000 to the fledgling Bell Telephone Company.“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · שורה 5 · confirmed
+- **c18** לפי הספרייה הלאומית הגרמנית, הסכום שקיבל מבל העניק לברלינר עצמאות כלכלית להמשיך בעבודתו כממציא.
+  - ציטוט: „a sum which allowed him the financial independence to keep pursuing his work as an inventor“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · שורה 35 · confirmed
+- **c19** ב-1881, בעבודתו בבוסטון, ברלינר הפך לאזרח אמריקני ובאותה שנה נישא לקורה אדלר.
+  - ציטוט: „While working in Boston in 1881, Berliner became an American citizen and in the same year married a young woman of German descent named Cora Adler.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c20** לפי ספריית הקונגרס, ב-1884 ברלינר החליט לפעול כחוקר וממציא עצמאי.
+  - ציטוט: „In 1884 Berliner decided to set himself up as a private researcher and inventor, his cherished dream.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c26** לפי היכל התהילה, הגרמופון של ברלינר השתמש בתקליט שטוח ולא בגליל שהציע אדיסון.
+  - ציטוט: „Berliner's gramophone differed from its contemporaries in that it used a flat disk to record sound rather than the cylinder proposed by Edison.“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · שורה 5 · confirmed
+- **c70** לפי הספרייה הלאומית הגרמנית, אדיסון לא הצליח אז להגיע לדגם מוגמר שמתפקד, ותקליטיו לא נועדו לייצור המוני.
+  - ציטוט: „somewhat later than his American colleague Thomas Edison, who at the time however was unable to come up with a functioning completed model“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · שורה 36 · confirmed
+- **c30** לפי אנציקלופדיה.קום, ברלינר הציג את השיטה הצדדית, שבה המחט נעה משמאל לימין.
+  - ציטוט: „Berliner introduced the lateral method, whereby, the needle moves from left to right in vibrating rhythm.“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 10 · confirmed
+- **c29** לפי DPMA, הכתיבה הצדדית בחריץ סלילי אפשרה לשפר את הצליל, להרחיב את טווחו ולשכפל בקלות רבה יותר.
+  - ציטוט: „It made it possible to improve the sound, expand the range of the sound and, on top of that, was easier to duplicate.“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 15 · confirmed
+- **c25** המעבר לתקליטים שטוחים שיפר את איכות הצליל, והתקליטים השטוחים ניתנו לייצור המוני בעלות נמוכה בהרבה.
+  - ציטוט: „Not only did this improve sound quality, but the flat discs could be mass-produced at a much lower cost“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 33 · confirmed
+- **c31** לפי סמואל ברילבסקי, ברלינר ראה בגרמופון מכשיר לבידור ביתי, בעוד אחרים התמקדו בשימוש משרדי להכתבה.
+  - ציטוט: „From the beginning, Berliner saw it as a home-entertainment device“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 34 · confirmed
+- **c32** ב-16 במאי 1888 נשא ברלינר הרצאה על הגרמופון במכון פרנקלין.
+  - ציטוט: „Published speech by Berliner delivered to the Franklin Institute on May 16, 1888, about the gramophone.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 22 · confirmed
+- **c33** ברלינר אמר במכון פרנקלין שדורות עתידיים יוכלו לדחוס לעשרים דקות תמונת קול של חיים שלמים.
+  - ציטוט: „Future generations will be able to condense within the space of twenty minutes a tone picture of a single lifetime.“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · שורה 33 · confirmed
+- **c34** בנסיעה לגרמניה ב-1889 הדגים ברלינר את הגרמופון וסיכם עם חברת הצעצועים קמרר ורינהרדט על ייצורו.
+  - ציטוט: „On a trip to Germany in 1889, Berliner demonstrated his gramophone and made an agreement with the toy firm of Kammerer and Reinhardt“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 37 · confirmed
+- **c35** לפי אנציקלופדיה.קום, ב-1893 גייס ברלינר השקעות מחברים ומכרים והקים את חברת הגרמופון של ארצות הברית.
+  - ציטוט: „In 1893, Berliner secured investment from friends and acquaintances to found the United States Gramophone Company“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 11 · confirmed
+- **c37** ב-1896 אלדריג' ג'ונסון הציג מנוע קפיץ במקום ידית הסיבוב, והמכירות השתפרו בצורה דרמטית.
+  - ציטוט: „when Eldridge R. Johnson of New Jersey introduced a wind-up spring motor to replace the tedious hand-crank in 1896, sales improved dramatically.“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 11 · confirmed
+- **c43** הסמל המסחרי של ברלינר, שאומץ מאוחר יותר על ידי RCA, היה ציור של כלב המאזין ל"קול אדוניו".
+  - ציטוט: „His trademark, later adopted by RCA, was an amusing painting of a dog listening to“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · שורה 6 · confirmed
+- **c27** ברלינר לא המציא את טכנולוגיית הצליל המוקלט, אך חידושיו הובילו להפצתה ההמונית.
+  - ציטוט: „Although Berliner did not invent recorded sound technology, his innovations led to its mass distribution.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c46** התקליטים שפורסמו הם אחד הניסיונות המוצלחים הראשונים לשווק בהמוניהם הקלטות פופולריות.
+  - ציטוט: „The published records represent one of the first successful attempts to mass-market and commercially distribute popular sound recordings.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 14 · confirmed
+- **c50** לפי DPMA, במשך כמעט 100 שנה תקליט הוויניל נשאר טכנולוגיית ההשמעה הסטנדרטית.
+  - ציטוט: „For almost 100 years, the vinyl record remained the standard technology of sound reproduction for everyone“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 24 · confirmed
+- **c52** ב-1900 בִתו הצעירה אליס חלתה קשה, ובעקבות זאת ברלינר יצא למאבק בתמותה הגבוהה של תינוקות וילדים.
+  - ציטוט: „Because of this illness Berliner campaigned against the high mortality rate of babies and young children.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c55** ב-1909 ברלינר תרם כספים לבניין מרפאה בסנטוריום לשחפת בוושינגטון גרוב, שהוקדש לזכר אביו.
+  - ציטוט: „In 1909 he donated funds for an infirmary building at the Starmont Tuberculosis Sanitarium in Washington Grove, Maryland, dedicated to the memory of his father.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c54** ב-1919 ברלינר וחבריו פרסמו ספר איורים וחרוזים על ילדים שמזניחים ניקיון.
+  - ציטוט: „In 1919 he and some of his associates wrote and published a book of colored drawings with accompanying rhymes illustrating what happens to children who neglect cleanliness.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c53** ב-1924 ברלינר הקים את הלשכה לחינוך לבריאות לקידום היגיינה וחינוך לבריאות לאמהות ולילדים.
+  - ציטוט: „In 1924, he inaugurated the Bureau of Health Education to promote public hygiene and health education for mothers and children.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c71** לפי היכל התהילה, ב-1911 ברלינר הקים את מלגת אסתר ברלינר (על שם אמו) לנשים כשירות להמשך מחקר מדעי.
+  - ציטוט: „In 1911 he established the Esther Berliner (his mother) Fellowship to give qualified women the opportunity to continue scientific research.“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · שורה 6 · confirmed
+- **c56** הציונות הייתה עניין נוסף שברלינר היה מעורב בו עמוקות.
+  - ציטוט: „Zionism was another cause that involved Emile Berliner deeply.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c58** לפי ג'ואיש פרס, ברלינר היה נשיא המחוז הציוני של וושינגטון ותורם גדול למוסדות בארץ ישראל, ובהם האוניברסיטה העברית.
+  - ציטוט: „A president of the Washington Zionist district and a large contributor to institutions in Eretz Yisrael, particularly Hebrew University and the Palestine Restoration Fund“
+  - [The Jewish Press, 10.10.2017](https://www.jewishpress.com/sections/the-jew-who-invented-the-telephone-and-the-record-player/2017/10/10/) · שורה 7 · confirmed
+- **c63** ב-1926 ברלינר קיבל פטנט על אריחים אקוסטיים.
+  - ציטוט: „In 1926 he obtained Patent 1,573,475 for these tiles.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 12 · confirmed
+- **c57** ברלינר היה ציוני, לצד היותו מלחין, אקוסטיקאי, חלוץ תעופה ופעיל בריאות הציבור.
+  - ציטוט: „Berliner was a composer, acoustician, aviation pioneer, public-health advocate and Zionist“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 17 · confirmed
+- **c65** לפי ג'ואיש פרס, הנשיא הובר שיבח את ברלינר.
+  - ציטוט: „Berliner, who was lauded by President Hoover as“
+  - [The Jewish Press, 10.10.2017](https://www.jewishpress.com/sections/the-jew-who-invented-the-telephone-and-the-record-player/2017/10/10/) · שורה 12 · confirmed
+- **c68** אמיל ברלינר מת ב-3 באוגוסט 1929, בשנתו ה-79.
+  - ציטוט: „Emile Berliner died on August 3, 1929, in his seventy-ninth year.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 14 · confirmed
+- **c60** לפי ג'ואיש פרס, ברלינר הפך מאוחר יותר לאגנוסטי אך נשאר יהודי גאה.
+  - ציטוט: „Though he later became an agnostic, he remained a proud Jew“
+  - [The Jewish Press, 10.10.2017](https://www.jewishpress.com/sections/the-jew-who-invented-the-telephone-and-the-record-player/2017/10/10/) · שורה 6 · confirmed
+- **c69** לפי DPMA, קלרה, בתו של יוסף ברלינר, נרצחה כיהודייה במחנה הריכוז תרזיינשטט ב-1943.
+  - ציטוט: „Klara was murdered as a Jew in the Theresienstadt concentration camp in 1943“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 26 · confirmed
+- **c67** לפי ג'ואיש פרס, מדהים שהאיש הגדול הזה כמעט נשכח.
+  - ציטוט: „It is simply incredible that this great man has been all but forgotten.“
+  - [The Jewish Press, 10.10.2017](https://www.jewishpress.com/sections/the-jew-who-invented-the-telephone-and-the-record-player/2017/10/10/) · שורה 12 · confirmed
+- **c51** לפי DPMA, ניסוח הפטנטים של ברלינר לא היה מפורט ומקיף, ולכן חקייני רבים עקפו את ההגנה בקלות יחסית.
+  - ציטוט: „since his patent claims were neither very detailed nor comprehensive, the protection could be circumvented relatively easily by many imitators“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 20 · confirmed
+- **c39** ביוני 1900 צו מניעה סגר את חברת ברלינר גרמופון בפילדלפיה והשאיר את ברלינר בלי דרך לפעול.
+  - ציטוט: „In June 1900, a court injunction shut down the Berliner Gramophone Company of Philadelphia and left Emile Berliner with no way to operate.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 39 · confirmed
+- **c40** ברלינר העביר את זכויות הפטנט לג'ונסון, שהקים את חברת ויקטור, ושמר בה עניין כספי.
+  - ציטוט: „Berliner passed his patent rights to Johnson, who formed the Victor Talking Machine Company, in which Berliner retained a financial interest.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 40 · confirmed
+- **c42** לפי אנציקלופדיה.קום, נכדו של ברלינר הסביר שסבו בחר במונטריאול בשל מיקומה האסטרטגי.
+  - ציטוט: „He explained that his grandfather chose to set up in Montreal because of that city“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 15 · confirmed
+- **c45** לפי אנציקלופדיה.קום, החברה במונטריאול ייצרה 2,000 תקליטים בשנתה הראשונה ומכרה מעל שני מיליון תקליטים ב-1901.
+  - ציטוט: „manufactured 2,000 records during its first year of business, and sold over two million records in 1901“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 16 · confirmed
+- **c5** לפי גילוי הדעת של ספריית הקונגרס, ברלינר היה אחד משלושה עשר ילדים, ושניים מהם מתו בינקותם.
+  - ציטוט: „He was one of thirteen children born to Samuel and Sarah Fridman Berliner, two of whom died in infancy.“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · שורה 10 · confirmed
+- **c7** לפי אנציקלופדיה.קום, אביו של ברלינר היה איש מכירות ואמו טיפלה בו ובעשרה אחיו.
+  - ציטוט: „His father, Samuel, was a salesman, while his mother, Sarah, cared for young Emile and his ten siblings.“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 6 · confirmed
+- **c17** לפי אנציקלופדיה.קום, ברלינר מכר את הזכויות לחברת בל בבוסטון תמורת 75,000 דולר, ויש מקורות שמדווחים על 50,000.
+  - ציטוט: „Berliner sold the rights to his invention to the Bell Telephone Company of Boston three months later for $75,000 (some sources report $50,000).“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 9 · confirmed
+- **c73** לפי המשרד הגרמני לפטנטים וסימני מסחר (DPMA), אמיל ברלינר נולד בהנובר ב-1851.
+  - ציטוט: „Emil Berliner was born in Hanover in 1851“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 15 · confirmed
+- **c74** לפי המשרד הגרמני לפטנטים וסימני מסחר (DPMA), הפטנט האמריקאי על הגרמופון ניתן ב-8 בנובמבר 1887.
+  - ציטוט: „The invention became better known under the title of its American patent, also granted effective November 8, 1887“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 5 · confirmed
+- **c78** הוא נולד ב-1851 למשפחת סוחרים יהודית.
+  - ציטוט: „V Samuel (1813–72), Kaufmann und Schriftgelehrter, S des Moses (1786–1854)“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.deutsche-biographie.de/sfz3947.html) · שורה 83 · confirmed
+- **c79** הוא נולד ב-1851 למשפחת סוחרים יהודית.
+  - ציטוט: „Elektroingenieur, * 20.5.1851 Hannover, † 3.8.1929 Washington.“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.deutsche-biographie.de/sfz3947.html) · שורה 80 · confirmed
+- **c80** נולד: 1851, למשפחה יהודית
+  - ציטוט: „Elektroingenieur, * 20.5.1851 Hannover, † 3.8.1929 Washington.“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.deutsche-biographie.de/sfz3947.html) · שורה 80 · confirmed
+- **c81** נולד: 1851, למשפחה יהודית
+  - ציטוט: „Being of Jewish heritage, he gave financial support for the rebuilding of Palestine“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 19 · confirmed
+- **c85** ארץ ישראל: מתומכי האוניברסיטה העברית
+  - ציטוט: „Being of Jewish heritage, he gave financial support for the rebuilding of Palestine and was instrumental in the founding of the Hebrew University of Jerusalem.“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 19 · confirmed
+- **c86** הוא נולד למשפחת סוחרים יהודית.
+  - ציטוט: „V Samuel (1813–72), Kaufmann und Schriftgelehrter, S des Moses (1786–1854)“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.deutsche-biographie.de/sfz3947.html) · שורה 83 · confirmed
+- **c87** הוא נולד למשפחת סוחרים יהודית.
+  - ציטוט: „Being of Jewish heritage, he gave financial support for the rebuilding of Palestine“
+  - [Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 19 · confirmed
+- **c88** אחר כך עזב את בל והמשיך לעבוד כחוקר וממציא עצמאי.
+  - ציטוט: „He left the company in 1884 to return to Washington to pursue his dream of becoming a private inventor.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 31 · confirmed
+- **c89** בארצות הברית הקים, בכסף של משקיעים, את חברת הגרמופון של ארצות הברית.
+  - ציטוט: „Returning to America, Berliner entered into an agreement with several New York backers“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 37 · confirmed
+- **c90** בארצות הברית הקים, בכסף של משקיעים, את חברת הגרמופון של ארצות הברית.
+  - ציטוט: „the more lucrative United States Gramophone Company in Washington, D.C.“
+  - [Library of Congress Information Bulletin, Audrey Fischer](https://loc.gov/loc/lcib/1106/berliner.html) · שורה 37 · confirmed
+- **c91** בדצמבר 1898 ייסד ברלינר עם אחיו יוסף את דויטשה גרמופון בהנובר.
+  - ציטוט: „Deutsche Grammophon was founded in Hanover on December 6, 1898.“
+  - [Deutsche Grammophon: Company history](https://deutschegrammophon.com/en/company) · שורה 2 · confirmed
+- **c92** בדצמבר 1898 ייסד ברלינר עם אחיו יוסף את דויטשה גרמופון בהנובר.
+  - ציטוט: „Its directors are Emil Berliner, the inventor of the record and the gramophone, and his brother Joseph.“
+  - [Deutsche Grammophon: Company history](https://deutschegrammophon.com/en/company) · שורה 2 · confirmed
+- **c95** לפי DPMA, קלרה, בתו של אחיו יוסף, נרצחה כיהודייה במחנה הריכוז תרזיינשטט ב-1943.
+  - ציטוט: „Joseph Berliner's daughter and heiress Klara was murdered as a Jew in the Theresienstadt concentration camp in 1943.“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · שורה 26 · confirmed
+- **c96** עבד בחברת בל עד 1883 וחזר לוושינגטון כחוקר עצמאי
+  - ציטוט: „After returning to the U.S., Berliner left the telephone business in 1883 and set to work in his Washington laboratory.“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · שורה 10 · confirmed
+- **c97** ב-1908, מלגת המחקר שרה ברלינר
+  - ציטוט: „In honor of his mother, he established the Sarah Berliner Research Fellowship for physics, biology, and chemistry in 1908.“
+  - [EBSCO Research Starters: Emile Berliner](https://www.ebsco.com/research-starters/biography/emile-berliner/) · שורה 27 · confirmed
+- **c-aud-20261127-1** הספרייה הלאומית הגרמנית: אדיסון לא הצליח אז להגיע לדגם מוגמר שמתפקד, ותקליטיו לא נועדו לייצור המוני
+  - ציטוט: „who at the time however was unable to come up with a functioning completed model“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** DPMA: עשר שנים קודם לכן הציג אדיסון את הפונוגרף שלו, והקדים את שארל קרו עם מכשיר מתפקד
+  - ציטוט: „Edison beat him to it with a working device“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי DPMA, התקליט נשאר טכנולוגיית ההשמעה הסטנדרטית עד שהפורמטים הדיגיטליים כבשו את שוק המוזיקה משנות ה-80, אך מוויניל יוצר רק משנות ה-50.
+  - ציטוט: „It was only with the production from vinyl since the 1950s“
+  - [German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent](https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ספריית הקונגרס: בעקבות הצעת עבודה כפקיד בחנות, ואולי גם מרצון להימנע משירות צבאי; הוא יצא מהנובר בסוף מרץ 1870
+  - ציטוט: „perhaps by a desire to escape the military duty“
+  - [Library of Congress, Emile Berliner Collection finding aid (PDF)](https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** הספרייה הלאומית הגרמנית: כדי להימנע מגיוס במלחמת צרפת-פרוסיה
+  - ציטוט: „emigrated to the USA in 1870 to avoid conscription during the Franco-Prussian War“
+  - [German National Library, Emil Berliner](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** היכל התהילה: ב-1911, מלגה על שם אמו, לנשים כשירות להמשך מחקר מדעי
+  - ציטוט: „In 1911 he established the Esther Berliner (his mother) Fellowship“
+  - [National Inventors Hall of Fame, Emile Berliner](https://www.invent.org/inductees/emile-berliner) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** אנציקלופדיה.קום, בהסתמך על ביוגרפיה קנדית: צו מניעה מ-25 ביוני 1900 מנע ממנו לשווק בארצות הברית
+  - ציטוט: „an injunction filed by Seaman National against Berliner Gramophone on June 25, 1900“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** האנציקלופדיה הקנדית: הפעילות במונטריאול קדמה לצו – פטנט קנדי ב-1897, וייצור תקליטים מ-2 בינואר 1900
+  - ציטוט: „Berliner took out a Canadian patent on his invention 24 Feb 1897“
+  - [The Canadian Encyclopedia, Edward B. Moogk, Berliner Gramophone Company, 2013](https://thecanadianencyclopedia.ca/en/article/berliner-gramophone-company-emc) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** לפי אנציקלופדיה.קום, נכדו הסביר שסבו בחר במונטריאול בשל מיקומה האסטרטגי
+  - ציטוט: „He explained that his grandfather chose to set up in Montreal because of that city“
+  - [Encyclopedia.com, Emile Berliner](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src3** Library of Congress, Emile Berliner Collection finding aid (PDF) · official · https://tile.loc.gov/storage-services/service/gdc/gdcfindingaidpdfs/rs011001/rs011001.pdf
+- **src4** Library of Congress Information Bulletin, Audrey Fischer · official · https://loc.gov/loc/lcib/1106/berliner.html
+- **src5** Encyclopedia.com, Emile Berliner · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/emile-berliner
+- **src6** National Inventors Hall of Fame, Emile Berliner · official · https://www.invent.org/inductees/emile-berliner
+- **src7** German National Library, Emil Berliner · reference · https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-berliner-emil-en.html
+- **src8** German Patent and Trade Mark Office (DPMA), Berliner's Gramophone patent · official · https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone
+- **src9** The Jewish Press, 10.10.2017 · press · https://www.jewishpress.com/sections/the-jew-who-invented-the-telephone-and-the-record-player/2017/10/10/
+- **src10** Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile · reference · https://www.deutsche-biographie.de/sfz3947.html
+- **src11** Deutsche Biographie (Neue Deutsche Biographie): Berliner, Emile · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/emile-berliner
+- **src12** Deutsche Grammophon: Company history · official · https://deutschegrammophon.com/en/company
+- **src13** EBSCO Research Starters: Emile Berliner · reference · https://www.ebsco.com/research-starters/biography/emile-berliner/
+- **src9001** The Canadian Encyclopedia, Edward B. Moogk, Berliner Gramophone Company, 2013 · reference · https://thecanadianencyclopedia.ca/en/article/berliner-gramophone-company-emc
+
+## תמונות (36)
+
+- **m1** דיוקן שחור-לבן של אמיל ברלינר, גבר מבוגר עם משקפיים וחליפה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m2** צילום ישן של אמיל ברלינר ואישה עם מעטה ראש לבן במכונית פתוחה.
+  - מקור: https://commons.wikimedia.org/wiki/File:EmileBerliner.jpg · Wikimedia Commons · קרדיט: Photographer not credited · רישיון: Public domain
+- **m3** אמיל ברלינר יושב ליד שולחן במעבדה ועובד על תקליט דיסק, ולצדו מיקרוסקופ ובקבוקונים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner_a_son_bureau.jpg · Wikimedia Commons · קרדיט: Archives du Musée des ondes Émile-Berliner · רישיון: Public domain
+- **m4** אמיל ברלינר עומד ליד דגם של מכשיר ההקלטה הראשון שהמציא, עם דיסק שטוח, צופר גדול ותקליט על השולחן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner_with_phonograph.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m6** דיוקן של אמיל ברלינר מאוסף ביין, עם הכיתוב "Emile Berliner" על הנגטיב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner_LCCN2014717588.tif · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m7** אמיל ברלינר יושב ליד שולחן ומניח יד על מיקרופון עגול, לצד מיקרופון נוסף.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner%2C_%284-12-27%29_LCCN2016843021.tif · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m8** אמיל ברלינר מביט הצידה, ולפניו על השולחן שני מיקרופונים עגולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner%2C_4-12-27_LCCN2016843020.tif · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m10** תווית של תקליט גרמופון מוקדם, עם כתב יד של שם הקטע ושם המנגן בטרומבון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Berliner_Gramophone_3301Z.png · Wikimedia Commons · קרדיט: Arthur Pryor · רישיון: Public domain
+- **m16** דיוקן חזה של אמיל ברלינר הצעיר מהאטלייה של מלן וקנירים בהנובר, בערך 1871
+  - מקור: https://commons.wikimedia.org/wiki/File:1871_circa_M%C3%B6hlen_%26_Knirim%2C_Hannover%2C_Brustbild-Fotografie_Emil_Berliner.jpg · Wikimedia Commons · קרדיט: Möhlen &amp; Knirim, Hannover · רישיון: Public domain
+- **m17** פועלים עומדים סביב מכונות בבית החרושת לגרמופון של ברלינר בהנובר, גרמניה
+  - מקור: https://commons.wikimedia.org/wiki/File:Berliner_Grammophon_Hannover.jpg · Wikimedia Commons · קרדיט: Library of Congress, Reinhold Lessmann, postprocessed Stern at German Wikipedia · רישיון: Public domain
+- **m20** אמיל ברלינר יושב ליד שולחן עבודה במשרד, לצד אישה שכותבת, 1915
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_Berline%2C_%281915%29_LCCN2016852737.jpg · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m21** אמיל ברלינר עומד ליד מחרטה בבית מלאכה, ועל המחרטה שני גלילי מתכת, 1915
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_Berline%2C_1915_LCCN2016852736.jpg · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m22** אמיל ברלינר וגב' אנגל עומדים מול בניין, בצילום מאוסף נשיונל פוטו
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_Berliner_%26_Mrs._Engle_LOC_npcc.03524.jpg · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m23** דיוקן של אמיל ברלינר בכובע ובמשקפיים, 15 בפברואר 1921
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_Berliner%2C_2-15-21_LOC_npcc.03523.jpg · Wikimedia Commons · קרדיט: National Photo Company Collection · רישיון: Public domain
+- **m24** אמיל ברלינר יושב ליד שולחן ומניח יד על קופסת עץ, שלפי הכיתוב היא אחד המיקרופונים הראשונים שהמציא, 1927
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner_avec_un_des_premiers_micros_qu%27il_inventa_il_y_a_50_ans_%28Pacific%29_-_btv1b531788299.jpg · Wikimedia Commons · קרדיט: Agence Rol. Agence photographique (commanditaire) · רישיון: Public domain
+- **m25** אמיל ברלינר עומד ליד ויקטרולה בארון עץ, שעל גביה צופר, ועל הכיתוב שלו גם אחד הגרמופונים המוקדמים שלו
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner_with_a_Victor_Victrola_Credenza_and_with_one_of_his_early_gramophones_LCCN2016888262.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m26** אמיל ברלינר עומד ליד ויטרינה במוזיאון ומחזיק קופסת עץ, בצילום של אנדרווד ואנדרווד
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner%2C_full-length_portrait%2C_standing%2C_facing_left%29_-_Underwood_%26_Underwood_LCCN94504493.jpg · Wikimedia Commons · קרדיט: Underwood &amp; Underwood. · רישיון: Public domain
+- **m27** אמיל ברלינר יושב על ספה עם נכדתו קורה אן ברלינר ומחזיק מיקרופון עגול, ליד מקלט עם צופר, 1927
+  - מקור: https://commons.wikimedia.org/wiki/File:Emile_Berliner%2C_inventeur_du_microphone_et_sa_petite-fille_Cora_Ann_Berliner_%28Pacific%29_-_btv1b53180457p.jpg · Wikimedia Commons · קרדיט: Agence Rol. Agence photographique (commanditaire) · רישיון: Public domain
+- **m28** מבט אווירי על מפעל RCA ויקטור במונטריאול, שהיה מפעל הגרמופון של ברלינר לפני שהפך לחלק מ-RCA ויקטור
+  - מקור: https://commons.wikimedia.org/wiki/File:F%C3%A1brica_Berliner_en_Montreal.jpg · Wikimedia Commons · קרדיט: Dr. Nipper · רישיון: CC BY 4.0
+- **m29** אמיל ברלינר יושב מול מיקרופון עגול ומחזיק דף, בצילום לרגל מדליית הזהב של מכון פרנקלין
+  - מקור: https://commons.wikimedia.org/wiki/File:Inventor_of_microphone_to_receive_Franklin_Gold_Medal._On_May_15th%2C_Emile_Berliner%2C_Washington_Scientist%2C_will_appear_for_the_third_time_%28...%29_the_Franklin_Institute_of_Philadelphia%2C_this_LCCN2016889301.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing, photographer · רישיון: Public domain
+- **m30** גרמופון צעצוע עם ידית וצופר מסביבות 1890 של קמר ורַיינהַרט, באוסף מוזיאון המדע בבריטניה
+  - מקור: https://commons.wikimedia.org/wiki/File:K%C3%A4mmer_and_Reinhardt_Gramophone.jpg · Wikimedia Commons · קרדיט: Science Museum · רישיון: CC0
+- **m31** תקליט זיכרון חד-צדדי בן 7 אינצ'ים מ-1902 בסדרת Gramophone Commemorate Plate, עם דיוקן זוג מלכותי
+  - מקור: https://commons.wikimedia.org/wiki/File:Museo_del_disco_d_epoca%2C_Sogliano_al_Rubicone_09_Disco_Emile_Berliner_monofacciale_da_7_pollici.jpg · Wikimedia Commons · קרדיט: Museo del disco d'epoca · רישיון: CC0
+- **m33** איור של מכשיר הקלטה מתוך פטנט אמריקני 534,543 של ברלינר, 1895
+  - מקור: https://commons.wikimedia.org/wiki/File:Berliner_opptakar_us_patent_534%2C543_1995.png · Wikimedia Commons · קרדיט: Emil Berliner · רישיון: Public domain
+- **m36** תצוגת קבע במוזיאון הגלים אמיל ברלינר במונטריאול, עם שלט "Berliner's Gram-o-phone", גרמופונים ושלט ויקטור עם הכלב
+  - מקור: https://commons.wikimedia.org/wiki/File:Berliner_Gramophone_display.jpg · Wikimedia Commons · קרדיט: Dr. Nipper · רישיון: CC BY-SA 4.0
+- **m37** פסל הכלב המפורסם עם גרמופון דגם A בתצוגה במוזיאון הגלים אמיל ברלינר, ומאחוריו מדפי מקלטי רדיו
+  - מקור: https://commons.wikimedia.org/wiki/File:Dauerausstellung_im_Mus%C3%A9e_des_ondes_Emile_Berliner.jpg · Wikimedia Commons · קרדיט: Dr. Nipper · רישיון: CC BY-SA 4.0
+- **m38** בניין מפעל חברת ברלינר גרם-או-פון במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Emil_Berliner_Fabrik.jpg · Wikimedia Commons · קרדיט: Dr. Nipper · רישיון: CC BY-SA 4.0
+- **m39** ראש ניגון מכני של ויקטרולה, כתוב עליו Victor Talking Machine, מונח על תקליט, בתצוגת המוזיאון במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Membrane_mecanique.jpg · Wikimedia Commons · קרדיט: Vercasson.mathilde · רישיון: CC BY-SA 4.0
+- **m40** ראש ניגון חשמלי של ויקטרולה אורתופונית על תקליט, בתצוגת המוזיאון במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Membrane_%C3%A9lectrique.jpg · Wikimedia Commons · קרדיט: Vercasson.mathilde · רישיון: CC BY-SA 4.0
+- **m42** תקליטים בגדלים וצבעים שונים על שולחן תצוגה מתחת לכרזה "Le Gramophone" במוזיאון ברלינר במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_ondes_%C3%89mile-Berliner.jpg · Wikimedia Commons · קרדיט: Guerinf · רישיון: CC BY-SA 4.0
+- **m43** כרזה ליתוגרפית ישנה לפרסום הפונוגרף של אדיסון, עם צופר גדול וקהל באולם
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Edison_concert_phonograph_Have_you_heard_it%3F_LCCN99472463.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+- **m44** גרמופון צעצוע של אמיל ברלינר מ-1889, באוסף מוזיאון הגלים אמיל ברלינר במונטריאול
+  - מקור: https://commons.wikimedia.org/wiki/File:Toy_Gramophone_Kaemmer_und_Reinhardt.jpg · Wikimedia Commons · קרדיט: Dr. Nipper · רישיון: CC BY-SA 4.0
+- **m45** רחוב לנואר במונטריאול ב-1912, עם בניין RCA ושלט "The Home of the Victrola" וכרכרה רתומה לסוס
+  - מקור: https://commons.wikimedia.org/wiki/File:Vue_de_la_rue_Lenoir_en_1912_avec_l_immeuble_RCA.jpg · Wikimedia Commons · קרדיט: Archives du Musée des ondes Émile-Berliner · רישיון: Public domain
+- **m46** תקליט שחור של E. Berliner's Gramophone עם הקלטה של המנון קטלוניה בביצוע מקהלה מברצלונה
+  - מקור: https://commons.wikimedia.org/wiki/File:Els_Segadors_-_Himno_Catalan%2C_disc_70rpm.jpg · Wikimedia Commons · קרדיט: Sguastevi · רישיון: CC BY-SA 3.0
+- **m47** שתי עובדות בחדר המטריצות של חברת ברלינר גרמופון במונטריאול, בין ארונות תקליטים וגרמופונים, 1910
+  - מקור: https://commons.wikimedia.org/wiki/File:Salle_des_matrices%2C_Berliner_Gramophone_Company%2C_Montreal%2C_QC%2C_1910.JPG · Wikimedia Commons · קרדיט: AnonymousUnknown author · רישיון: Public domain
+- **m48** שני צדדי תקליט גרמופון עם הקלטה של אנריקו קרוסו מ-1906, שנדפס בהנובר בערך ב-1907 עד 1909
+  - מקור: https://commons.wikimedia.org/wiki/File:Schellackplatte_1908.jpg · Wikimedia Commons · קרדיט: Mediatus · רישיון: CC BY-SA 3.0
+- **m49** תקליט צעצוע קטן מגומי קשיח של קמר ורַיינהַרט, שהשיר "Twinkle, twinkle, little star" בו מיוחס לקולו של ברלינר
+  - מקור: https://commons.wikimedia.org/wiki/File:Twinkle_little_star%2C_Berliner.png · Wikimedia Commons · קרדיט: Emile Berliner, Kämmer &amp; Reinhardt · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m11** דיווח רויטרס באתר TheMarker על מדען ששחזר את ההקלטה הראשונה בעולם של ממציא הגרמופון, לפני 122 שנה. · https://www.youtube.com/watch?v=jgGfCQv-DxE · TheMarker Online
+- **m12** סרטון על אמיל ברלינר ולידת תעשיית ההקלטות. · https://www.youtube.com/watch?v=fGhhvohTz0E · YouTube
+- **m13** סרטון על החידוש של ברלינר: שטוח את הגליל לדיסק. · https://www.youtube.com/watch?v=w_g4cAXkz80 · YouTube
+- **m14** סרטון הסבר על ברלינר, ממציא הגרמופון והתקליט השטוח, ועל תרומתו להקלטת שמע מודרנית. · https://www.youtube.com/watch?v=Ip128QFDHUQ · YouTube
+- **m15** סרטון על אמיל ברלינר ועל תולדות מכשיר ההקלטה, הפונוגרף. · https://www.youtube.com/watch?v=RBjKc6HiZb8 · YouTube
+
+## מחלוקות (9)
+
+- כמה אחים היו לו, ובמה עסק אביו?
+  - ספריית הקונגרס: הוא היה אחד משלושה עשר ילדים, ושניים מהם מתו בינקותם; אביו היה סוחר ובקי בתלמוד ‹c4, c5›
+  - אנציקלופדיה.קום: אביו היה איש מכירות, ואמו טיפלה בו ובעשרה אחיו ‹c7›
+- היכן ראה את ההדגמה של הטלפון של בל?
+  - ספריית הקונגרס: בוושינגטון ‹c11›
+  - אנציקלופדיה.קום: בל הציג את הטלפון בתערוכה בפילדלפיה ‹c12›
+- בכמה מכר את הפטנט לבל?
+  - היכל התהילה הלאומי של ממציאים: 50,000 דולר ‹c16›
+  - אנציקלופדיה.קום: 75,000 דולר, ויש מקורות שמדווחים על 50,000 ‹c17›
+- מתי עזב את בל ופעל כממציא עצמאי?
+  - ספריית הקונגרס: ב-1884 החליט לפעול כחוקר וממציא עצמאי ‹c20›
+  - עבד בחברת בל עד 1883 וחזר לוושינגטון כחוקר עצמאי ‹c96›
+- למה הקים חברה במונטריאול?
+  - אנציקלופדיה.קום, בהסתמך על ביוגרפיה קנדית: צו מניעה מ-25 ביוני 1900 מנע ממנו לשווק בארצות הברית ‹c41›
+  - לפי אנציקלופדיה.קום, נכדו הסביר שסבו בחר במונטריאול בשל מיקומה האסטרטגי ‹c42›
+- מתי הוקמה המלגה, ועל שם מי?
+  - היכל התהילה: ב-1911, מלגה על שם אמו, לנשים כשירות להמשך מחקר מדעי ‹c71, c-aud-20261127-6›
+  - ב-1908, מלגת המחקר שרה ברלינר ‹c97›
+- האם היה לאדיסון מכשיר הקלטה מתפקד כשברלינר הציג את הגרמופון ב-1887?
+  - הספרייה הלאומית הגרמנית: אדיסון לא הצליח אז להגיע לדגם מוגמר שמתפקד, ותקליטיו לא נועדו לייצור המוני ‹c-aud-20261127-1›
+  - DPMA: עשר שנים קודם לכן הציג אדיסון את הפונוגרף שלו, והקדים את שארל קרו עם מכשיר מתפקד ‹c-aud-20261127-2›
+- למה היגר ברלינר לארצות הברית ב-1870?
+  - ספריית הקונגרס: בעקבות הצעת עבודה כפקיד בחנות, ואולי גם מרצון להימנע משירות צבאי; הוא יצא מהנובר בסוף מרץ 1870 ‹c-aud-20261127-4›
+  - הספרייה הלאומית הגרמנית: כדי להימנע מגיוס במלחמת צרפת-פרוסיה ‹c-aud-20261127-5›
+- למה הקים חברה במונטריאול?
+  - אנציקלופדיה.קום, בהסתמך על ביוגרפיה קנדית: צו מניעה מ-25 ביוני 1900 מנע ממנו לשווק בארצות הברית ‹c-aud-20261127-7›
+  - האנציקלופדיה הקנדית: הפעילות במונטריאול קדמה לצו – פטנט קנדי ב-1897, וייצור תקליטים מ-2 בינואר 1900 ‹c-aud-20261127-8›
+  - לפי אנציקלופדיה.קום, נכדו הסביר שסבו בחר במונטריאול בשל מיקומה האסטרטגי ‹c-aud-20261127-9›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): היכן נולד ברלינר? · https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone
+- מחלוקת d6 יושבה (settle 24.11): מתי ניתן הפטנט על הגרמופון? · https://www.dpma.de/en/explore/milestones/inventions-that-made-history/gramophone
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20080924005739/http:/memory.loc.gov/ammem/berlh
+- המקור לא נפתח בהורדה: https://lemelson.mit.edu/resources/emile-berliner
+- המקור לא נפתח בהורדה: https://www.britannica.com/biography/Emil-Berliner
+- המקור לא נפתח בהורדה: https://jewishcurrents.org/march-4-berliners-microphone
+- מחלוקת שנרשמה במחקר: פטנט המיקרופון הפחמי: בית משפט פסק שהשימוש בפחם במשדר הוא המצאתו של אדיסון, וברלינר זכה להכרה בעיקר על המיקרופון המבוסס על מגע רופף.
+- מחלוקת שנרשמה במחקר: המיקרופון שלו נבנה לטלפון, ואין הסכמה אם הוא 'ממציא המיקרופון' או אחד ממפתחיו, לצד יוז ואדיסון.
+- מחלוקת שנרשמה במחקר: הגרמופון (1887) הוא תקליט דיסק שטוח עם חריץ רוחבי. התקליט נולד בניגוד לגליל של אדיסון, אבל הרעיון של דיסק הוצע קודם על ידי שארל קרו.
+- מחלוקת שנרשמה במחקר: בתיאורים מסוימים הוא מוצג כאגנוסטי, ובאחרים כיהודי גאה וציוני.

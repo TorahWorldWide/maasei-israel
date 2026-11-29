@@ -1,0 +1,353 @@
+# דף מידע: משלחת צה"ל הקימה מרפאת שדה בעיר מינאמיסנריקו ביפן אחרי הצונאמי ומסרה אותה לעיר
+
+`japan-field-hospital-2011` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c21** ראש הממשלה נתניהו הציע במהירות סיוע לנפגעי רעידת האדמה ביפן ב-11 במרץ 2011.
+  - ציטוט: „Israeli Prime Minister Benjamin Netanyahu quickly offered aid to the victims of the massive earthquake in Japan on March 11, 2011“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 7 · confirmed
+- **c5** בשעה 3 אחר הצהריים בקירוב זוהתה רעידת אדמה עזה מזרחית ליפן, והוכרזה אזהרת צונאמי חמורה לתושבי החוף.
+  - ציטוט: „At roughly 3 pm, a massive earthquake was detected not far east of Japan, triggering an immediate severe tsunami warning for the residents of the coast.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 3 · confirmed
+- **c6** האזהרה הרשמית דיברה על גל של שישה מטרים, אך הצונאמי בפועל היה גבוה בכמעט פי שלושה.
+  - ציטוט: „The problem was that while the official warning spoke of a six-meter (20 feet) wave, the actual tsunami was almost three times higher.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 4 · confirmed
+- **c8** לדברי ראש העיר סאטו, הקהילה איבדה 831 איש ו-70 אחוז מהמבנים נהרסו עד היסוד.
+  - ציטוט: „We lost 831 members of our small community, with 70 percent of the buildings razed to the ground.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 5 · confirmed
+- **c24** ב-28 במרץ הגיעה משלחת פיקוד העורף וחיל הרפואה של צה"ל למינאמיסנריקו שבמחוז מיאגי.
+  - ציטוט: „On March 28, the IDF Home Front Command and Medical Corps aid delegation to Japan arrived at Minami Sanriku in the Miyagi prefecture, a city handling many displaced persons.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 12 · confirmed
+- **c25** למחרת פתחה המשלחת מרפאה מתקדמת עם מחלקות ילדים, כירורגיה, יולדות וגינקולוגיה, א.א.ג, אופטומטריה, מעבדה, בית מרקחת ויחידת טיפול נמרץ.
+  - ציטוט: „The following day, they opened an advanced medical clinic featuring pediatrics, surgical, maternity and gynecological, and otolaryngology wards, an optometry department, a laboratory, a pharmacy and an intensive care unit.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 12 · confirmed
+- **c40** לפי ה-Jerusalem Post, הצוות טיפל ביותר מ-200 מטופלים בשבועיים ואז סיים את משימתו.
+  - ציטוט: „After treating more than 200 patients in two weeks, the IDF medical team had finished their mission.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 81 · confirmed
+- **c42** ב-10 באפריל, חודש אחרי האסון, עזבה המשלחת את יפן לאחר שמסרה לרשויות המקומיות בית חולים שדה פעיל.
+  - ציטוט: „On April 10, a month after the disaster, the delegation left Japan, having handed over a functioning field hospital to the local authorities.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 19 · confirmed
+- **c47** שנתיים אחרי הצונאמי חנכו תושבי מינאמיסנריקו פסל לכבוד הסיוע שנתנה ישראל לעיר.
+  - ציטוט: „Two years after a tsunami devastated the eastern seaboard of Japan, the people of Minamisanriku, inaugurated a statue Tuesday honoring the assistance Israel provided the city“
+  - [Algemeiner: Japanese Town Inaugurates Statue to Honor Israeli Aid](https://www.algemeiner.com/?p=95291) · שורה 45 · confirmed
+- **c48** הפסל נוצר על ידי האמן הישראלי דוד סוסנה והוצב מול משרדי העירייה ובתי החולים הישראליים הזמניים בעיר.
+  - ציטוט: „the statue was produced by Israeli artist David Susanna, and was installed in front of the municipal offices and temporary Israeli hospitals established in the city.“
+  - [Algemeiner: Japanese Town Inaugurates Statue to Honor Israeli Aid](https://www.algemeiner.com/?p=95291) · שורה 46 · confirmed
+- **c62** לפי ה-Jerusalem Post, רעידת האדמה הגדולה במזרח יפן גבתה יותר מ-18,000 חיים.
+  - ציטוט: „Now, four years after the Great East Japan Earthquake which claimed more than 18,000 lives“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 88 · confirmed
+- **c4** לפי JNS, ב-11 במרץ 2011 חיו בכפר הדייגים מינאמיסנריקו 12,000 איש.
+  - ציטוט: „ordinary winter day with gray skies for the 12,000 people living in the fishing village of Minamisanriku“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 2 · confirmed
+- **c7** ראש העיר סאטו סיפר שנסחף למדרגות ושבר שתי צלעות.
+  - ציטוט: „I was swept to a staircase and broke two ribs“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 4 · confirmed
+- **c9** הכבישים נחסמו או נהרסו, רשת החשמל והרשת הסלולרית קרסו ואספקת המים הופרעה.
+  - ציטוט: „Roads were either blocked or just destroyed; the power grid and cellular network were down, and the water supply was disrupted.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 6 · confirmed
+- **c10** לדברי הרופא המקומי נישיזאווה, רק אחרי שבוע הגיעו צוותי רפואה נוספים, והמתקנים הרפואיים היו הרוסים.
+  - ציטוט: „Only after a week did more medical teams arrive, totaling 20 specialists; the problem was that all the medical facilities had been decimated.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 7 · confirmed
+- **c11** סגן ראש המשלחת צוקרמן סיפר שבבית החולים המקומי נשאר רק המבנה, והכול נשטף ונשרף.
+  - ציטוט: „אבל לא נשאר בו כלום מעבר למבנה. הכול נשטף ונשרף.“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c12** לדברי צוקרמן, כמעט לא נשארו רופאים בעיירה, בוודאי לא מומחים, ונותרו רק מתמחים.
+  - ציטוט: „כמעט ולא נשארו רופאים בעיירה, בעיקר לא רופאים מומחים. נותרו רק מספר מתמחים“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c54** לפי Algemeiner, ישראל הייתה אחת המדינות הראשונות שהציעו עזרה ליפן מיד אחרי האסון.
+  - ציטוט: „Israel was one of the first countries to offer its help to Japan in the immediate aftermath of the tragedy.“
+  - [Algemeiner: Japanese Town Inaugurates Statue to Honor Israeli Aid](https://www.algemeiner.com/?p=95291) · שורה 47 · confirmed
+- **c14** ממשלת יפן התנתה סיוע זר בכך שהצוותים יביאו ציוד משלהם, וישראל הייתה המדינה היחידה שעמדה בכך בהתראה קצרה.
+  - ציטוט: „The government of Japan made any foreign assistance contingent on having the teams bring their own equipment, and Israel was the only country that could meet that requirement on such short notice.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 9 · confirmed
+- **c17** לפי ה-Jerusalem Post, שגריר ישראל ביפן ביקש ממונדן לברר אם רשות מקומית תסכים לקבל צוות רפואי של צה"ל.
+  - ציטוט: „Israeli Ambassador to Japan Nissim Ben-Shitrit had asked Monden if any municipal government could accept such a team.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 52 · confirmed
+- **c18** לפי ה-Jerusalem Post, בשנות ה-60 איסאמו סאטו בן ה-23 מיפן רצה מאוד להתקבל לקיבוץ בישראל.
+  - ציטוט: „In the1960s, a 23-year-old young man from Japan, Isamu Sato, desperately wanted to stay in a kibbutz in Israel.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 25 · confirmed
+- **c19** לפי ה-Jerusalem Post, ראש העיר סאטו נזכר בהבטחתו מישראל לפני עשרות שנים לקדם ידידות בין המדינות, והחליט לקבל את המשלחת.
+  - ציטוט: „Then he remembered the promise that he had made in Israel decades ago that he would promote friendship between Israel and Japan.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 61 · confirmed
+- **c20** לראש העיר סאטו נאמר שהצוות יגיע כיחידה עצמאית כך שהקהילה המארחת לא תצטרך לספק מזון או צרכים אחרים.
+  - ציטוט: „Mayor Sato was told that the team would arrive as a self-contained unit so that the receiving community would not have to provide food or other necessities.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 54 · confirmed
+- **c36** לפי צוקרמן, ביפן קיים חוק האוסר קבלת טיפול רפואי ממטפלים זרים.
+  - ציטוט: „ביפן, למשל, ישנו חוק האוסר קבלת טיפול רפואי ממטפלים זרים, שאינם תושבי המקום.“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c15** הפרלמנט היפני קיים דיון מיוחד כדי להעניק לחברי המשלחת היתר מיוחד לטפל במקומיים.
+  - ציטוט: „The Japanese parliament also held a special session to issue the members of the Israeli delegation with a special permit that would allow them to treat the locals.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 10 · confirmed
+- **c22** ב-21 במרץ הגיעה למחוז מיאגי משלחת רפואית מקדימה של פיקוד העורף, שני רופאים וקצין, להערכת הצרכים.
+  - ציטוט: „On March 21, the Israel Ministry of Foreign Affairs communicated that a preliminary IDF Homefront Command medical delegation, comprising two doctors and a Homefront Command officer, arrived in the Miyagi prefecture“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 10 · confirmed
+- **c3** ישראל שלחה גם סיוע, משמיכות ומעילים ועד שירותים כימיים, לכ-500,000 אנשים שנותרו חסרי בית בעקבות האסון.
+  - ציטוט: „Israel is sending aid, ranging from blankets and coats to chemical toilets, to the roughly 500,000 people left homeless by the disaster.“
+  - [eJewishPhilanthropy, מרץ 2011](https://ejewishphilanthropy.com/israel-establishing-field-hospital-in-japan/) · שורה 4 · confirmed
+- **c23** משלוח הציוד הראשוני כלל 10,000 מעילים, 6,000 שמיכות, 8,000 זוגות כפפות ו-150 שירותים ניידים.
+  - ציטוט: „The initial aid shipment of essential items included 10,000 coats, 6,000 blankets, 8,000 pairs of gloves and 150 portable toilets“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 11 · confirmed
+- **c2** המתקן הרפואי שוכן בעיר מינאמיסנריקו, 310 מייל צפונית לטוקיו, ולפי הדיווח יאויש בכ-50 רופאי צה"ל.
+  - ציטוט: „The medical facility is located in the city of Minamisanriku, 310 miles north of Tokyo, and will be staffed by about 50 Israel Defense Forces physicians.“
+  - [eJewishPhilanthropy, מרץ 2011](https://ejewishphilanthropy.com/israel-establishing-field-hospital-in-japan/) · שורה 3 · confirmed
+- **c13** לפי JNS, משלחת צה"ל הייתה משלחת הסיוע הזרה הראשונה שהגיעה לאתר.
+  - ציטוט: „It was the first foreign-relief delegation to arrive at the site.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 9 · confirmed
+- **c34** המשלחת הביאה מישראל את כל הציוד, אפילו דלק, כי אנשים לא יכלו להגיע לרופא בגלל שאזל להם הדלק.
+  - ציטוט: „אפילו דלק הבאנו מהארץ, משום שיש כאן אנשים שלא יכולים לראות רופא, פשוט כי אזל להם הדלק“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c29** המשלחת כללה רופאים, אחיות, מומחי רנטגן ואת כל הציוד הדרוש, והחלה מיד להקים בית חולים שדה.
+  - ציטוט: „It comprised doctors, nurses, X-ray specialists and all the necessary equipment. They immediately began setting up a field hospital.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 11 · confirmed
+- **c27** לפי ה-Jerusalem Post, הצוות מנה כמעט 50 איש: רופאים, אחיות, רוקחים ואף מתורגמנים דוברי יפנית.
+  - ציטוט: „The team comprised a group of nearly 50 members – doctors, nurses, pharmacists and even interpreters who spoke Japanese.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 73 · confirmed
+- **c26** סגן ראש המשלחת סיפר שאת המרכז הרפואי במינאמיסנריקו הקימו תוך ארבע שעות מרגע ההגעה למקום.
+  - ציטוט: „את המרכז הרפואי בעיירה מנימי סן ריקו הקמנו בתוך ארבע שעות מרגע שהגענו למקום.“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c28** במינאמיסנריקו, שאיבדה את רוב התשתיות שלה, הוקמה מרפאת חירום משישה מבנים טרומיים.
+  - ציטוט: „An emergency clinic with six prefab buildings would be built in Minamisanriku, which had lost most of its infrastructure.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 67 · confirmed
+- **c59** ארגון ה-JDC שיתף פעולה עם בית החולים השדה של צה"ל וסיפק ציוד כמו מכשיר הנשמה לתינוקות, אולטרסאונד נייד ותרופות.
+  - ציטוט: „will be providing equipment such as an infant ventilator and portable ultrasound as well as life-saving antibiotics and other medications.“
+  - [JDC, 24.3.2011](https://jdcambassadorscircle.blogspot.com/2011/03/jdc-partners-with-idf-field-hospital-in.html) · שורה 10 · confirmed
+- **c31** המטופל הראשון במרפאה היה ראש העיר, שנבדק על ידי מפקד המשלחת הרפואית, אל"ם ד"ר אופיר כהן-מרום.
+  - ציטוט: „He was examined by the commander of the medical delegation, deputy to the IDF Chief Medical Officer, Col. Dr. Ofir Cohen-Marom.“
+  - [Jewish Virtual Library, Israel Humanitarian Operations](https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html) · שורה 12 · confirmed
+- **c32** לפי כתבת וואלה, ראש העיר ביקש צילום רנטגן לבדיקת צלעותיו, ונמצא שאין לו שברים.
+  - ציטוט: „הוא נחבל בצלעותיו כשגל הצונאמי שטף את החוף, והוא מבקש צילום רנטגן כדי לבדוק אם יש לו שברים. הוא נבדק ונמצא כי אין לו שברים.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 19 · confirmed
+- **c33** רופא מהמשלחת שהוכשר בהולדה החל לערוך ביקורי בית ליולדות, בליווי אחות מקומית.
+  - ציטוט: „the Israeli delegation had a doctor trained in delivering babies, and after he had learned of the situation, he began making house calls, accompanied by a local female nurse.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 17 · confirmed
+- **c30** נישיזאווה אמר שהמומחיות של הישראלים הייתה מדהימה ושהכול פעל במהירות שיא.
+  - ציטוט: „Their expertise was amazing, and they had everything up and running at record speed.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 12 · confirmed
+- **c37** לפי כתבת וואלה, נאסר על המשלחת לתת לחולים תרופות ישראליות שאינן מוכרות ביפן.
+  - ציטוט: „כך לדוגמה נאסר עלינו לתת לחולים תרופות ישראליות אם הן לא מוכרות ביפן.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 25 · confirmed
+- **c38** לפי כתבת וואלה, ביום הרביעי הגיעו למרפאה מעט חולים ומשעות הצהריים כמעט לא היה זרם חולים.
+  - ציטוט: „בסך הכל הגיעו מעט חולים, ומשעות הצהריים יש הפסקה כמעט מוחלטת בזרם החולים.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 26 · confirmed
+- **c55** לפי ה-Jerusalem Post, ב-7 באפריל פקדה את האזור רעידת משנה בעוצמה 7.4.
+  - ציטוט: „on April 7, a big afterquake, magnitude 7.4 on the Richter scale, hit the area.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 60 · confirmed
+- **c61** חברי המשלחת קבעו שאם הקרינה המצטברת תעלה על 30 מיליראם, יתפנו מהאזור.
+  - ציטוט: „הכוונה היא להחלטה שאם כמות הקרינה המצטברת תעלה על 30 מיליראם, נתפנה מהאזור.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 6 · confirmed
+- **c39** חברי המשלחת שיחקו משחק כדורגל עם ילדים מקומיים.
+  - ציטוט: „They even played a soccer game with local children.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 79 · confirmed
+- **c51** לפי דוח משרד החוץ היפני, הפעילות החלקה של המשלחת לא הייתה אפשרית ללא עזרת העיר קוריהארה.
+  - ציטוט: „A report compiled by the Japanese Foreign Ministry a few months later stated that the IDF medical team's smooth operation in Minamisanriku could not have been possible without the assistance from Kurihara City.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 87 · confirmed
+- **c65** לפי כתבת וואלה, ראש עיריית קוריארה למד באוניברסיטת חיפה לפני 38 שנים ומאז מכבד את הישראלים.
+  - ציטוט: „ראש עיריית קוריארה, שלפני 38 שנים למד באוניברסיטת חיפה ומאז מכבד את הישראלים“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 44 · confirmed
+- **c66** לפי כתבת וואלה, כל רשתות התקשורת היפניות סיקרו את פעילות המשלחת בהרחבה.
+  - ציטוט: „כל רשתות התקשורת היפניות סיקרו את פועלנו בהרחבה.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 68 · confirmed
+- **c41** הצוות הציע לתרום את כל הציוד שהביא, כמו מכשיר רנטגן ומכשיר אולטרסאונד נייד.
+  - ציטוט: „They offered to donate all the equipment they had brought in, such as X-ray machine and portable ultrasound unit.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 82 · confirmed
+- **c43** לפי כתבת וואלה, המשלחת השאירה ציוד רב שנתרם על ידי משרד החוץ לתושבי העיר.
+  - ציטוט: „והשארנו ציוד רב, שנתרם על ידי משרד החוץ לתושבי העיר“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 60 · confirmed
+- **c45** במסיבת הפרידה אמר ראש העיר סאטו שהמרפאה שהשאירו תהיה אבן יסוד בשיקום העיר.
+  - ציטוט: „The clinic you left behind will be a cornerstone in the restoration of our city, which suffered a major disaster.“
+  - [Jerusalem Post](https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509) · שורה 83 · confirmed
+- **c44** לפי כתבת וואלה, ראש העיר הבטיח שמתחם המרפאה ישמש בסיס לבית החולים המקומי החדש במקום זה שנהרס.
+  - ציטוט: „אשר מבטיח לנו כי מתחם המרפאה יהווה, החל ביום חמישי, את הבסיס לבית החולים המקומי החדש“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 63 · confirmed
+- **c57** ראש העיר סאטו אמר שהאתגר הגדול הוא לשקם את תחושת הקהילה.
+  - ציטוט: „Our biggest challenge is getting back up and recreating the sense of community“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 21 · confirmed
+- **c46** היום ניצבת באתר בית החולים לשעבר אנדרטה שתרמה ישראל.
+  - ציטוט: „Today, a memorial stands on the grounds of the former facility, donated by Israel.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 19 · confirmed
+- **c49** ראש העיר סיפר שבשנה שעברה שלחו תושבי העיר לשגרירות ישראל מכתב תודה לכל הישראלים.
+  - ציטוט: „Last year, we wrote a letter of thanks to all Israelis and had it sent to the Israeli embassy.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 22 · confirmed
+- **c50** נישיזאווה אמר שישראל תיזכר תמיד כמדינה הראשונה שבאה לעזרתם ונתנה להם תחושה של קשר לשאר העולם.
+  - ציטוט: „will always be remembered as the first country that came to our rescue and gave us the feeling that we are connected to the rest of the world.“
+  - [Algemeiner / JNS, 1.4.2021](https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/) · שורה 24 · confirmed
+- **c58** שגרירת ישראל ביפן אמרה שהיה להם הכבוד לסייע לתושבים ולהיות הראשונים שסיפקו סיוע רפואי.
+  - ציטוט: „היה לנו הכבוד לסייע לתושבים המקומיים לפני 10 שנים ולהיות הראשונים שמספקים סיוע רפואי.“
+  - [מעריב, לרגל עשור לאסון פוקושימה](https://www.maariv.co.il/news/world/article-827681) · שורה 8 · confirmed
+- **c1** לפי eJewishPhilanthropy, ישראל הקימה את בית החולים השדה הראשון שהוקם ביפן על ידי מדינה זרה בעקבות רעידת האדמה והצונאמי.
+  - ציטוט: „Israel is stepping up its assistance to Japan by establishing the first field hospital set up by an outside country in order to provide assistance following the recent earthquake and tsunami.“
+  - [eJewishPhilanthropy, מרץ 2011](https://ejewishphilanthropy.com/israel-establishing-field-hospital-in-japan/) · שורה 2 · confirmed
+- **c53** לפי מאמר ב-American Journal of Disaster Medicine, המשלחת הרפואית הייתה הצוות הזר הראשון שנפרס ביפן.
+  - ציטוט: „After well-coordinated diplomatic efforts, our medical delegation was the first foreign team to deploy in Japan.“
+  - [American Journal of Disaster Medicine: Global responsibility in mass casualty events: The Israeli experience in Japan](https://wmpllc.org/ojs/index.php/ajdm/article/view/2085) · שורה 12 · confirmed
+- **c52** לפי כתבת וואלה, המשלחת הישראלית הייתה המשלחת הזרה היחידה באזור.
+  - ציטוט: „למעשה, אנו המשלחת הזרה היחידה פה וזה בהחלט כבוד רב למדינת ישראל.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 26 · confirmed
+- **c63** לפי צוקרמן, לפני האסון מנתה מינאמיסנריקו כ-17,000 איש וכעת נותרו בה כ-2,000.
+  - ציטוט: „לפני האסון, מנימי סן ריקו מנתה כ- 17,000 איש, אך כעת נותרו בה רק כ-2,000 איש.“
+  - [מקור ראשון / nrg, ראיון עם סגן ראש המשלחת](https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html) · שורה 86 · confirmed
+- **c64** לפי כתבת וואלה, ראש העיר סיפר שמחצית מ-17 אלף התושבים נהרגו או נעלמו ומחצית מהניצולים חסרי בית.
+  - ציטוט: „הוא מספר לנו שמחצית מ?17 אלף תושבי המקום נהרגו או נעלמו ושמחצית מהניצולים הם חסרי בית.“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 19 · confirmed
+- **c16** לפי כתבת וואלה, היפנים הנפיקו אישור מיוחד שמאפשר לרופאים זרים לטפל ביפנים.
+  - ציטוט: „הם הנפיקו אישור מיוחד המאפשר לרופאים זרים לטפל ביפנים!“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · שורה 44 · confirmed
+- **c67** לפי הוועדה היפנית לקידום מחקר רעידות אדמה, ב-7 באפריל 2011 בשעה 23:32 (שעון יפן) אירעה רעידת אדמה בעוצמה 7.1.
+  - ציטוט: „On April 7, 2011 at 23:32 (JST), there was a M7.1 earthquake“
+  - [Headquarters for Earthquake Research Promotion (Japan), Earthquake Off-shore of Miyagi Prefecture on April 7](https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm) · שורה 2 · confirmed
+- **c-aud-20261127-1** ב-10 באפריל, יומה האחרון בעיר, מסרה המשלחת לרשויות המקומיות בית חולים שדה פעיל, וב-12 באפריל חזרה לישראל.
+  - ציטוט: „returned to Israel today“
+  - [eJewishPhilanthropy, IDF Aid Delegation to Japan Returns Home, April 12, 2011](https://ejewishphilanthropy.com/idf-aid-delegation-to-japan-returns-home/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי יומן של חבר המשלחת בוואלה, ב-10 באפריל נפרדה המשלחת ממינאמיסנריקו, ולמחרת, חודש בדיוק אחרי הצונאמי, יצאה לטוקיו ומשם לנמל התעופה.
+  - ציטוט: „אנו משכימים ויוצאים לדרך הארוכה לטוקיו“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ב-14 במרץ 2011 הודיע משרד הבריאות היפני למחוזות שנפגעו שבעלי רישיון רפואי זר רשאים לבצע את הטיפול הרפואי ההכרחי המינימלי.
+  - ציטוט: „外国の医師資格を有する者が、必要最小限の医療行為を行うことを認める旨、被災都道府県に通知“
+  - [Japan Ministry of Health, Labour and Welfare, notices issued March 14, 2011 (平成23年3月14日)](https://www.mhlw.go.jp/stf/houdou/2r98520000015nly.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** משרד הבריאות היפני: ב-14 במרץ 2011 הותר לבעלי רישיון רפואי זר לבצע באזורי האסון טיפול רפואי הכרחי מינימלי
+  - ציטוט: „外国の医師資格を有する者が、必要最小限の医療行為を行うことを認める旨、被災都道府県に通知“
+  - [Japan Ministry of Health, Labour and Welfare, notices issued March 14, 2011 (平成23年3月14日)](https://www.mhlw.go.jp/stf/houdou/2r98520000015nly.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-11 במרץ 2011 חיו בעיר החוף מינאמיסנריקו כ-17,000 איש.
+  - ציטוט: „with a population of about 17,000“
+  - [WBUR Here & Now, Japan Earthquake, March 14, 2011](https://www.wbur.org/hereandnow/2011/03/14/japan-earthquake) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** משרד החוץ היפני: 53 חברי משלחת, ובהם 14 רופאים ו-7 אחיות
+  - ציטוט: „一行53名“
+  - [Japan Ministry of Foreign Affairs, Parliamentary Vice-Minister Kikuta's visit to Miyagi, April 4, 2011](https://www.mofa.go.jp/mofaj/annai/honsho/seimu/kikuta/miyagi_110404/gaiyo.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי כתבת וואלה מ-2011, ראש עיריית קוריהארה למד באוניברסיטת חיפה 38 שנים קודם לכן, ומאז הוא מכבד את הישראלים.
+  - ציטוט: „שלפני 38 שנים למד באוניברסיטת חיפה“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** וואלה (2011): ראש עיריית קוריהארה למד באוניברסיטת חיפה 38 שנים קודם לכן
+  - ציטוט: „שלפני 38 שנים למד באוניברסיטת חיפה“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** לפי המטה היפני לקידום מחקר רעידות אדמה, ב-7 באפריל 2011 בשעה 23:32 (שעון יפן) אירעה רעידת אדמה בעוצמה 7.1.
+  - ציטוט: „On April 7, 2011 at 23:32 (JST), there was a M7.1 earthquake“
+  - [Headquarters for Earthquake Research Promotion (Japan), Earthquake Off-shore of Miyagi Prefecture on April 7](https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src1** Jewish Virtual Library, Israel Humanitarian Operations · reference · https://www.jewishvirtuallibrary.org/jsource/Society_&_Culture/japan031111.html
+- **src2** Algemeiner / JNS, 1.4.2021 · press · https://www.algemeiner.com/2021/04/01/we-will-never-forget-israels-help/
+- **src3** Jerusalem Post · press · https://jpost.com/opinion/promise-fulfilled-israeli-medical-team-in-japan-398509
+- **src4** Algemeiner: Japanese Town Inaugurates Statue to Honor Israeli Aid · press · https://www.algemeiner.com/?p=95291
+- **src5** מקור ראשון / nrg, ראיון עם סגן ראש המשלחת · press · https://www.makorrishon.co.il/nrg/online/54/ART2/230/931.html
+- **src6** eJewishPhilanthropy, מרץ 2011 · press · https://ejewishphilanthropy.com/israel-establishing-field-hospital-in-japan/
+- **src7** JDC, 24.3.2011 · organisation · https://jdcambassadorscircle.blogspot.com/2011/03/jdc-partners-with-idf-field-hospital-in.html
+- **src8** וואלה! חדשות · press · https://news.walla.co.il/item/1817662
+- **src9** מעריב, לרגל עשור לאסון פוקושימה · press · https://www.maariv.co.il/news/world/article-827681
+- **src10** American Journal of Disaster Medicine: Global responsibility in mass casualty events: The Israeli experience in Japan · press · https://wmpllc.org/ojs/index.php/ajdm/article/view/2085
+- **src11** Headquarters for Earthquake Research Promotion (Japan), Earthquake Off-shore of Miyagi Prefecture on April 7 · official · https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm
+- **src9001** eJewishPhilanthropy, IDF Aid Delegation to Japan Returns Home, April 12, 2011 · press · https://ejewishphilanthropy.com/idf-aid-delegation-to-japan-returns-home/
+- **src9002** Japan Ministry of Health, Labour and Welfare, notices issued March 14, 2011 (平成23年3月14日) · official · https://www.mhlw.go.jp/stf/houdou/2r98520000015nly.html
+- **src9003** WBUR Here & Now, Japan Earthquake, March 14, 2011 · press · https://www.wbur.org/hereandnow/2011/03/14/japan-earthquake
+- **src9004** Japan Ministry of Foreign Affairs, Parliamentary Vice-Minister Kikuta's visit to Miyagi, April 4, 2011 · official · https://www.mofa.go.jp/mofaj/annai/honsho/seimu/kikuta/miyagi_110404/gaiyo.html
+
+## תמונות (28)
+
+- **m1** חיילים בתוך מרפאת שדה בבניין טרומי, עם מיטות, ווילונות וציוד רפואי. לפי התיאור, חיילי חיל הרפואה מקימים את המרפאה במינאמיסנריקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_Arrives_in_Minamisanriku_%282%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m2** שורת מבנים טרומיים וכלי רכב בכביש, ועל המבנים שלטים "I.D.F. Medical Center Israel". לפי התיאור, זו מרפאת השדה של צה"ל במינאמיסנריקו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_Arrives_in_Minamisanriku_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m3** חיילים מניפים דגל ישראל על עמוד ליד מבנה טרומי ועליו שלט "Reception".
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_Arrives_in_Minamisanriku.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces This photo was taken with Canon EOS-1D Mark IV · רישיון: CC BY 2.0
+- **m4** חברי המשלחת ואנשים יפנים עומדים בשורה בראש מורכן, בטקס פתיחת המרפאה לפי התיאור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Opening_Ceremony_of_IDF_Field_Clinic_in_Japan.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m5** חיילים ואנשי צוות בלילה, עם תרמילים, עוברים רישום לפני היציאה. לפי התיאור, משלחת צה"ל ליפן יצאה מבסיס נבטים ב-26 במרץ 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Aid_Delegation_to_Japan_Leaves_Israel_%282%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m6** חיילים בלילה מקבלים מסמכים מחיילות עם אפודים כתומים לפני היציאה. לפי התיאור, זו המשלחת ליפן בבסיס נבטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Aid_Delegation_to_Japan_Leaves_Israel_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY-SA 2.0
+- **m7** קצינים ישראלים ואנשים יפנים עומדים זה לצד זה ליד מבנים טרומיים, בטקס. לפי התיאור, המשלחת חוזרת הביתה ב-11 באפריל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_to_Japan_Returns_Home.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m8** חיילים וחיילות בלילה ליד מעקה צהוב, בקבלת מסמכים ושקית עם כיתוב "רפואה של...". לפי התיאור, זו יציאת המשלחת ליפן מבסיס נבטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Aid_Delegation_to_Japan_Leaves_Israel.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m9** קצינים ישראלים ואנשים יפנים עומדים בטקס, ואחד מהם מחזיק מפתח גדול על לוח. לפי התיאור, המשלחת חוזרת הביתה ב-11 באפריל 2011.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Aid_Delegation_to_Japan_Returns_Home_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m10** אדם עם כיפה וציציות מכין בצק על משטח במטבח. לפי התיאור, זה הרב צבי מנדלסבך, בהכנות לשבת בקוריהארה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Preparing_Challah_in_Japan_%281%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m11** גבר מזוקן עם כיפה עומד במאפייה ליד מערבל בצק. לפי התיאור, זה מחלות הכנות לשבת של חברי המשלחת בקוריהארה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Preparing_Challah_in_Japan_%282%29.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m12** שני קצינים ישראלים בתוך מטוס. לפי התיאור, המשלחת נחתה בטוקיו ב-27 במרץ 2011 אחרי טיסה של 14 שעות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Commander_and_Deputy_Commander_of_the_Japan_Delegation.jpg · Wikimedia Commons · קרדיט: Israel Defense Forces · רישיון: CC BY 2.0
+- **m13** קצינים ישראלים מצדיעים בטקס בהאנגר, ולצדם שני אנשים בחליפות. לפי התיאור, זה טקס קבלת הפנים למשלחת שנחתה בנבטים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Reception_Ceremony_for_IDF_Aid_Delegation_to_Japan_Landing_in_Israel.jpg · Wikimedia Commons · קרדיט: Michael Shvadron / Israel Defense Forces · רישיון: CC BY 2.0
+- **m19** כבאית ורכב שנמחצו בצונאמי של 2011, מוצגים באולם התצוגה של בית הספר היסודי לשעבר קדונוואקי באישינומאקי
+  - מקור: https://commons.wikimedia.org/wiki/File:Former_Kadowaki_Elementary_School_-_2026_May_4_various_01.jpg · Wikimedia Commons · קרדיט: Nesnad · רישיון: CC BY 4.0
+- **m20** בית הספר היסודי אוקאווה באישינומאקי, מחוז מיאגי, שנהרס בצונאמי של 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:Ishinomaki_Ohkawa_%287002675588%29.jpg · Wikimedia Commons · קרדיט: iwaryo from Tokyo, Japan · רישיון: CC BY 2.0
+- **m21** בית הספר היסודי אוקאווה באישינומאקי בסוף מרץ 2012, שנה אחרי הצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Okawa_Elementary_School_after_Tsunami_2012.jpg · Wikimedia Commons · קרדיט: Ishiyamakazuhiro · רישיון: CC BY-SA 3.0
+- **m22** מבנה ההגנה האזרחית לשעבר במינאמיסנריקו, שלד הפלדה האדום שנותר מהצונאמי, בצילום מ-2021
+  - מקור: https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%B8%89%E9%99%B8%E6%97%A7%E9%98%B2%E7%81%BD%E5%AF%BE%E7%AD%96%E5%BA%81%E8%88%8E20210717-IMG_4403.jpg · Wikimedia Commons · קרדיט: くろふね · רישיון: CC BY 4.0
+- **m23** שלד הפלדה של מבנה ההגנה האזרחית במינאמיסנריקו אחרי הצונאמי, ואנשים עומדים לידו
+  - מקור: https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%B8%89%E9%99%B8%E7%94%BA%E9%98%B2%E7%81%BD%E5%AF%BE%E7%AD%96%E5%BA%81%E8%88%8E_-_panoramio_%281%29.jpg · Wikimedia Commons · קרדיט: Yoshio Kohara · רישיון: CC BY 3.0
+- **m24** בניין שנהרס בצונאמי של 2011 במחוז מיאגי, מבט מלמעלה
+  - מקור: https://commons.wikimedia.org/wiki/File:Gymnasium_of_Kesennuma_Koyo_High_School_after_2011_Great_Eastern_Japan_Earthquake.jpg · Wikimedia Commons · קרדיט: Yasu (talk) · רישיון: CC BY-SA 3.0
+- **m25** בניין לבן לצד כביש במינאמיסנריקו, בסביבה שהצונאמי הרס, בצילום מינואר 2013
+  - מקור: https://commons.wikimedia.org/wiki/File:Minamisanriku_20130107075000_%288678724592%29.jpg · Wikimedia Commons · קרדיט: inunami · רישיון: CC BY 2.0
+- **m26** מבט מהאוויר על שברי בתים וסירות צפים בים אחרי רעידת האדמה והצונאמי ביפן
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_USS_Preble_%28Image_3_of_4%29.jpg · Wikimedia Commons · קרדיט: DVIDSHUB · רישיון: CC BY 2.0
+- **m27** סירות דיג נסחפות באוקיינוס השקט מול חופי יפן, 14 במרץ 2011
+  - מקור: https://commons.wikimedia.org/wiki/File:US_Navy_110314-N-XXXXX-002_Boats_are_seen_adrift_in_the_Pacific_Ocean_off_the_coast_of_Japan.jpg · Wikimedia Commons · קרדיט: U.S. Navy photo by Chief Intelligence Specialist Michael Rouse · רישיון: Public domain
+- **m29** משאית הפוכה וערימות הריסות ליד שלולית גדולה באזור שנפגע מהצונאמי, מקום לא מזוהה
+  - מקור: https://commons.wikimedia.org/wiki/File:Wrecks_and_ruins_after_the_2011_T%C5%8Dhoku_earthquake_20110617_12.jpg · Wikimedia Commons · קרדיט: Banzai Hiroaki · רישיון: CC BY 2.0
+- **m33** שלדי רכבים כבדים הפוכים בין הריסות ומים, באזור שנפגע מהצונאמי
+  - מקור: https://commons.wikimedia.org/wiki/File:Wrecks_and_ruins_after_the_2011_T%C5%8Dhoku_earthquake_20110617_16.jpg · Wikimedia Commons · קרדיט: Banzai Hiroaki · רישיון: CC BY 2.0
+- **m35** מבנה אנדרטת הזיכרון לאסון 3.11 בעיר מינאמיסנריקו, מחוז מיאגי, בצילום מהשנים האחרונות
+  - מקור: https://commons.wikimedia.org/wiki/File:Minamisanriku_311_Memorial.jpg · Wikimedia Commons · קרדיט: Yasu (talk) · רישיון: CC BY-SA 3.0
+- **m36** רכב לבן מעוך שנפגע בצונאמי, מוצג בתערוכה במחוז מיאגי
+  - מקור: https://commons.wikimedia.org/wiki/File:Former_Kadowaki_Elementary_School_-_2026_May_4_various_02.jpg · Wikimedia Commons · קרדיט: Nesnad · רישיון: CC BY 4.0
+- **m37** כיתות שנהרסו בצונאמי של 2011 בבית הספר היסודי אוקאווה באישינומאקי, מחוז מיאגי
+  - מקור: https://commons.wikimedia.org/wiki/File:Devastated_classrooms_at_Ishinomaki_Municipal_Okawa_Elementary_School.jpg · Wikimedia Commons · קרדיט: Yasu (talk) · רישיון: CC BY-SA 3.0
+- **m38** מחפרים מפנים הריסות ליד מבנה בית ספר שנפגע בצונאמי, מחוז מיאגי
+  - מקור: https://commons.wikimedia.org/wiki/File:Okawa_Elementary_School_after_Tsunami.JPG · Wikimedia Commons · קרדיט: ChiefHira · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m14** דובר צה"ל מדווח על היערכות משלחת פיקוד העורף וחיל הרפואה ליציאה למחוז מיאגי ביפן. · https://www.youtube.com/watch?v=a6tzD_t15hk · Israel Defense Forces
+- **m15** המשלחת נחתה בשדה תעופה בטוקיו ב-27 במרץ אחרי טיסה של 14 שעות, בדיווח של צה"ל על עצמו. · https://www.youtube.com/watch?v=gAY37stWvz4 · Israel Defense Forces
+- **m16** צוות צה"ל מטפל בתינוקת בת 11 חודשים שנותרה חסרת בית בעקבות הצונאמי, בסרט של צה"ל על עצמו. · https://www.youtube.com/watch?v=PZP08lIFHtM · Israel Defense Forces
+- **m17** סגנית שר החוץ של יפן מבקרת במרפאת צה"ל במינאמיסנריקו, בסרטון של צה"ל על עצמו. · https://www.youtube.com/watch?v=xPwIRYspJQc · Israel Defense Forces
+- **m18** חברי המשלחת מבלים עם ילדים מקומיים בעיר מינאמיסנריקו, בסרטון של צה"ל על עצמו. · https://www.youtube.com/watch?v=eIGM3mXwgoA · Israel Defense Forces
+
+## מחלוקות (6)
+
+- האם המשלחת הישראלית הייתה הראשונה, או היחידה?
+  - eJewishPhilanthropy: ישראל הקימה את בית החולים השדה הראשון שמדינה זרה הקימה ביפן אחרי האסון ‹c1›
+  - JNS: משלחת צה"ל הייתה משלחת הסיוע הזרה הראשונה שהגיעה למקום ‹c13›
+  - American Journal of Disaster Medicine: המשלחת הרפואית הייתה הצוות הזר הראשון שנפרס ביפן ‹c53›
+  - וואלה: המשלחת הישראלית הייתה המשלחת הזרה היחידה באזור ‹c52›
+  - Algemeiner: ישראל הייתה אחת המדינות הראשונות שהציעו עזרה ‹c54›
+- כמה אנשים היו במשלחת?
+  - משרד החוץ היפני: 53 חברי משלחת, ובהם 14 רופאים ו-7 אחיות ‹c2, c-aud-20261127-6›
+  - Jerusalem Post: כמעט 50 איש, ובהם רופאים, אחיות, רוקחים ומתורגמנים ‹c27›
+- כמה תושבים היו בעיר, וכמה נהרגו?
+  - ראש העיר סאטו, לפי JNS: הקהילה איבדה 831 איש ‹c8›
+  - צוקרמן: לפני האסון היו בעיר כ-17,000 איש, ונשארו בה כ-2,000 ‹c63›
+  - ראש העיר, לפי וואלה: מחצית מ-17 אלף התושבים נהרגו או נעלמו ‹c64›
+- האם נשברו לראש העיר צלעות?
+  - ראש העיר סאטו, לפי JNS: הוא שבר שתי צלעות ‹c7›
+  - וואלה: צילום רנטגן במרפאה הראה שאין לו שברים ‹c32›
+- איזה ראש עיר היה קשור לישראל, ומה הקשר?
+  - Jerusalem Post: איסאמו סאטו, אז צעיר יפני בן 23, רצה בשנות ה-60 להתקבל לקיבוץ בישראל ‹c18›
+  - וואלה (2011): ראש עיריית קוריהארה למד באוניברסיטת חיפה 38 שנים קודם לכן ‹c65, c-aud-20261127-8›
+- האם היה אסור לרופאים זרים לטפל, או שניתן היתר?
+  - צוקרמן: חוק ביפן אוסר לקבל טיפול רפואי ממטפלים זרים ‹c36›
+  - משרד הבריאות היפני: ב-14 במרץ 2011 הותר לבעלי רישיון רפואי זר לבצע באזורי האסון טיפול רפואי הכרחי מינימלי ‹c15, c-aud-20261127-4›
+  - וואלה: היפנים הנפיקו אישור מיוחד שמאפשר לרופאים זרים לטפל ביפנים ‹c16›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d4 יושבה (settle 24.11): מה הייתה עוצמת רעידת המשנה באפריל? · https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.jewishvirtuallibrary.org/idf-tsunami-earthquake-relief-efforts-in-japan
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/23921856/
+- מחלוקת שנרשמה במחקר: הטענה שהיה בית החולים השדה הראשון של מדינה זרה מקורה בעיקר בשגריר ישראל ובמקורות ישראליים, ואין לה אימות עצמאי.
+- מחלוקת שנרשמה במחקר: תאריך הפתיחה משתנה בין המקורות: הגעה ב-28.3.2011 ופתיחה רשמית ב-29.3.2011.
+- מחלוקת שנרשמה במחקר: גודל המשלחת מדווח כ-53 או 58 אנשים.
+- מחלוקת שנרשמה במחקר: ישראל נתנה תחילה סיוע בצורת צוות של חמישה רופאים, וכנראה שהיפנים דחו בתחילה את ההצעה הרחבה.

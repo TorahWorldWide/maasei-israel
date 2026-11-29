@@ -1,0 +1,297 @@
+# דף מידע: סלבדור לוריה, פליט יהודי מאיטליה, הראה עם מקס דלבריק שמוטציות בחיידקים קורות באקראי
+
+`salvador-luria-bacterial-mutations` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c1** סלבדור לוריה היה ביולוג איטלקי-אמריקאי שזכה ב-1969, יחד עם מקס דלבריק ואלפרד הרשי, בפרס נובל לפיזיולוגיה או רפואה על מחקר בבקטריופאגים.
+  - ציטוט: „was an Italian-born American biologist who, along with Max Delbrück and Alfred Day Hershey, won the Nobel Prize for Physiology or Medicine in 1969“
+  - [Encyclopaedia Britannica, Salvador Luria](https://www.britannica.com/biography/Salvador-Luria) · שורה 7 · confirmed
+- **c3** לוריה נולד למשפחה יהודית בטורינו, איטליה, ב-13 באוגוסט 1912.
+  - ציטוט: „Salvador Edward Luria was born to a Jewish family in Turin, Italy, on August 13, 1912“
+  - [American Association of Immunologists, Salvador E. Luria](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/SalvadorELuria) · שורה 8 · confirmed
+- **c4** לפי MIT Technology Review, חוקי הגזע מנעו מלוריה מלגת מחקר באיטליה ולכן עזב לפריז ב-1938.
+  - ציטוט: „Race laws barred him from a research fellowship in Italy, so he left for Paris in 1938.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 5 · confirmed
+- **c22** ב-1943 פרסמו לוריה, אז באוניברסיטת אינדיאנה, ודלבריק, אז בוונדרבילט, ניתוח של מוטציות ב-E. coli המקנות עמידות בפני וירוסים חיידקיים.
+  - ציטוט: „In 1943, Salvador Luria, then at Indiana University, and Max Delbrück, then at Vanderbilt, published an analysis of mutations in Escherichia coli conferring resistance to infection by bacterial viruses“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 9 · confirmed
+- **c28** לוריה ודלבריק הסיקו שהעמידות לפאג T1 בזן E. coli B נבעה ממוטציות ספונטניות שאינן תלויות בחשיפה לווירוס.
+  - ציטוט: „Luria and Delbrück concluded that resistance to the bacteriophage used in these experiments (T1 phage), for this particular bacterial strain (E. coli B), resulted from spontaneous mutations independent of exposure to the virus.“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 19 · confirmed
+- **c2** לוריה נולד בטורינו שבצפון איטליה, בן שני במשפחה יהודית ממעמד נמוך-בינוני.
+  - ציטוט: „Salvatore Luria was born in the Northern Italian city of Turin, the second son of a lower-middle-class Jewish family.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 10 · confirmed
+- **c5** מוסוליני העביר ביולי 1938 חוקי גזע שהגבילו את השתתפות היהודים בחיים הציבוריים.
+  - ציטוט: „When Benito Mussolini passed a set of race laws that restricted the participation of Jews in public life in July 1938“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 11 · confirmed
+- **c6** כשהצבא הגרמני פלש ביוני 1940, לוריה נסע באופניים למרסיי כדי להשיג ויזה אמריקאית.
+  - ציטוט: „When the German army invaded in June 1940, Luria traveled by bicycle to Marseilles to acquire an American immigration visa“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 5 · confirmed
+- **c8** לוריה נכנס לנמל ניו יורק ב-12 בספטמבר 1940 עם 52 דולר והבגדים שעל גופו.
+  - ציטוט: „he entered New York Harbor on 12 September 1940 with $52 and the clothes on his back.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 111 · confirmed
+- **c7** לפי האוטוביוגרפיה שלו, היו ללוריה 52 דולר במזומן ובגד אחד, והוא היה במצב טוב יותר מרבים מ-800 הפליטים האחרים באונייה.
+  - ציטוט: „he had $52 in cash and one suit, making him better off than many of the other 800 refugees on the ship.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 5 · confirmed
+- **c9** בניו יורק, בעזרת פרמי, קיבל לוריה מלגה מקרן רוקפלר ועבד בקולג' לרופאים ומנתחים של אוניברסיטת קולומביה.
+  - ציטוט: „In New York, assisted by Fermi, Luria got a Rockefeller Foundation fellowship, and worked at the College of Physicians and Surgeons at Columbia University.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 6 · confirmed
+- **c10** בבקשתו לאזרחות שינה לוריה את שמו הפרטי מ-Salvatore ל-Salvador והוסיף שם אמצעי Edward.
+  - ציטוט: „On his application for citizenship, Luria changed his first name from the Italian “Salvatore” to the Spanish spelling “Salvador” and added the English middle name “Edward.”“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 12 · confirmed
+- **c15** בזמן הניסוי חלק מהמדענים סברו שאינטראקציות בין בקטריופאגים לחיידקים המארחים יכולות לעורר בחיידקים עמידות לפאגים.
+  - ציטוט: „but some scientists believed that interactions between bacteriophages — viruses that attack bacteria — and their bacterial hosts could somehow induce bacterial resistance to the phages.“
+  - [Live Science, Science history: experiment shows mutations arise spontaneously](https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943) · שורה 14 · confirmed
+- **c17** לוריה ציין בסקירה מ-1947 שהבקטריולוגיה הייתה אחד מהמעוזים האחרונים של הלמרקיזם.
+  - ציטוט: „In a 1947 review, Luria noted that bacteriology had been “one of the last strongholds of Lamarckism,”“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 19 · confirmed
+- **c14** שתי ההשערות שנבדקו: הווירוסים גורמים ישירות להתפתחות העמידות בחיידקים, או שהעמידות תלויה בשינוי גנטי קיים מראש והווירוסים רק בוחרים את החיידקים העמידים.
+  - ציטוט: „the viruses act directly on the bacteria they encounter to elicit or activate the resistance mechanism, or 2) the resistance depends on pre-existing genetic change“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 11 · confirmed
+- **c11** לפי Live Science, בדצמבר 1940 פגש דלבריק במעבדת קולד ספרינג הארבור בניו יורק את לוריה, רופא יהודי-איטלקי.
+  - ציטוט: „In December 1940, at Cold Spring Harbor Laboratory in New York, Delbrück met Luria, an Italian-Jewish doctor.“
+  - [Live Science, Science history: experiment shows mutations arise spontaneously](https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943) · שורה 23 · confirmed
+- **c12** לפי אנציקלופדיה דיסקברי הביוגרפית, לוריה פגש את דלבריק בכנס בפילדלפיה בדצמבר 1940.
+  - ציטוט: „In December 1940 he met Delbrüiick at a conference in Philadelphia, Pennsylvania, and began a collaboration that was to last many years.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 112 · confirmed
+- **c13** לפי ספריית הרפואה הלאומית, לוריה פגש את דלבריק בפגישה השנתית של האגודה הפיזיקלית האמריקאית בדצמבר 1940.
+  - ציטוט: „Luria finally met Max Delbrück at the annual meeting of the American Physical Society in December 1940.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 7 · confirmed
+- **c41** בסוף 1941 עבד לוריה עם תומס אנדרסון וצילם בין הראשונים תמונות מיקרוסקופ אלקטרונים של בקטריופאגים ומדד במדויק את גודלם.
+  - ציטוט: „At the end of 1941, Luria worked with biophysicist Thomas Anderson to take some of the first electron microscope pictures of bacteriophage and accurately measure their size.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 7 · confirmed
+- **c19** לוריה הבין שמוטציות בחיידקים אפשר לראות כמקבילות לזכיות בג'קפוט.
+  - ציטוט: „Luria realized that mutations in bacteria could be considered analogous to jackpots.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 17 · confirmed
+- **c20** לפי Live Science, לוריה הבין שאפשר להשתמש בסטטיסטיקה כדי להבחין בין מוטציות אקראיות למוטציות שהפאגים גורמים להן.
+  - ציטוט: „He realized statistics could be used to distinguish between random mutations and ones induced by the phages“
+  - [Live Science, Science history: experiment shows mutations arise spontaneously](https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943) · שורה 25 · confirmed
+- **c27** לפי מאמר Genetics, מוטציה בדור מוקדם בתרבית של 10 הכפלות הייתה מניבה עד 1,024 תאים עמידים בסוף הגידול, אפקט שנקרא "ג'קפוט".
+  - ציטוט: „if the culture were to involve 10 cell doublings, a mutation in the first such doubling would yield up to 1,024 resistant cells at the end of the culture“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 15 · confirmed
+- **c21** בינואר 1943 עבר לוריה לבלומינגטון, אינדיאנה, כדי להתחיל ללמד באוניברסיטת אינדיאנה.
+  - ציטוט: „In January 1943, Luria moved to Bloomington, Indiana, to begin teaching in the Botany and Bacteriology Department at Indiana University.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 14 · confirmed
+- **c24** לפי Live Science, הם מילאו צינורות ב-E. coli, חשפו את החיידקים לפאגים וגידלו אותם בהדרגה על לוחות.
+  - ציטוט: „They filled a bunch of tubes with E. coli and then exposed the bacteria to phages and serially cultured them on plates.“
+  - [Live Science, Science history: experiment shows mutations arise spontaneously](https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943) · שורה 29 · confirmed
+- **c25** בשמונה תרביות מקבילות קטנות נעה השונות במספר החיידקים העמידים מ-40.8 עד 3,498.
+  - ציטוט: „this value ranged from a low of 40.8 to a high of 3,498 (their Table 2)“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 14 · confirmed
+- **c26** בשלושה ניסויים של 10 דגימות מתרבית גדולה אחת הייתה השונות נמוכה בהרבה: 15, 27 ו-3.8.
+  - ציטוט: „They found the variances in the number of resistant bacteria were much lower for each of the three experiments: 15, 27, and 3.8.“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 14 · confirmed
+- **c30** לפי אתר נובל, ב-1943 הוכיחו לוריה ודלבריק בחקירות סטטיסטיות שחיידקים, כמו אורגניזמים מורכבים יותר, מתפתחים באמצעות מוטציות.
+  - ציטוט: „in 1943 Luria and Delbrück proved through statistical investigations that bacteria, like more complex organisms, develop via mutations.“
+  - [NobelPrize.org, Salvador E. Luria – facts](https://www.nobelprize.org/prizes/medicine/1969/luria/facts/) · שורה 9 · confirmed
+- **c31** לפי ספריית הרפואה הלאומית, העבודה סיפקה ראיה סטטיסטית לקיום גנים בחיידקים וביססה מיקרובים כנושאי מחקר מתאימים לגנטיקה.
+  - ציטוט: „This work provided statistical evidence for the existence of genes in bacteria, and thus established microbes as suitable subjects for genetics research.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 7 · confirmed
+- **c32** לפי מאמר Genetics, המחקר סייע לפתח את מושג המוטציה האקראית.
+  - ציטוט: „This study facilitated the development of the concept of random mutation, meaning that the mutation occurs through chemical mechanisms not directly influenced by the functional consequences of the mutation.“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 22 · confirmed
+- **c33** ההיסטוריון תומס ברוק מזהה את מאמר 1943 כמסמך המכונן של הגנטיקה החיידקית המודרנית.
+  - ציטוט: „historian Thomas Brock identifies it as the founding document of modern bacterial genetics.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 19 · confirmed
+- **c34** לפי MIT Technology Review, עבודתם של לוריה, דלבריק והרשי הראתה שחיידקים מפתחים עמידות לבקטריופאגים דרך מוטציות אקראיות, וזה הוביל לפיצוץ במחקר הגנטיקה החיידקית.
+  - ציטוט: „showed that bacteria develop resistance to bacteriophages through random mutations—the same phenomenon that helps drive evolution in more complex organisms.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 6 · confirmed
+- **c35** לפי אנדרו מארי, המאמר הראה שניתוח סטטיסטי אלגנטי יכול להאיר תהליכים ביולוגיים שאי אפשר לצפות בהם ישירות.
+  - ציטוט: „it showed that elegant statistical analysis could illuminate biological processes that could not be directly observed“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 28 · confirmed
+- **c40** דלבריק ולוריה הכניסו לחקר הבקטריופאגים מושגים גנטיים ושיטות כמותיות קפדניות.
+  - ציטוט: „Delbrück and Luria introduced into this field genetic concepts and rigorous quantitative methods.“
+  - [NobelPrize.org, Press release 1969](https://www.nobelprize.org/prizes/medicine/1969/press-release/) · שורה 13 · confirmed
+- **c39** סביב השלושה צמחה באופן בלתי פורמלי "קבוצת הפאג" שמרכזה במעבדה הביולוגית בקולד ספרינג הארבור.
+  - ציטוט: „A school, the so-called “phage group” informally grew up around Delbrück, Hershey and Luria, with a geographic center at the Biological Laboratory in Cold Spring Harbor“
+  - [NobelPrize.org, Press release 1969](https://www.nobelprize.org/prizes/medicine/1969/press-release/) · שורה 15 · confirmed
+- **c42** לוריה היה הראשון שגילה את תופעת ההגבלה-שינוי (restriction-modification), שבה חיידקים מגנים על עצמם בשינוי ה-DNA של הפאגים הפולשים.
+  - ציטוט: „was also the first to discover the restriction-modification phenomenon, in which bacteria protect themselves by altering the DNA of their phage invaders.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 6 · confirmed
+- **c44** בשנות ה-60 חוקרים אחרים גילו שהשינויים נבעו מאנזימי הגבלה חיידקיים שפירקו DNA ויראלי כמנגנון הגנה.
+  - ציטוט: „other researchers discovered that the temporary changes were the result of bacterial restriction enzymes that degraded viral DNA as a defense mechanism.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 24 · confirmed
+- **c45** ב-1953 פרסם לוריה את General Virology, ספר הלימוד המקיף הראשון בתחום.
+  - ציטוט: „That year, Luria published General Virology, the first comprehensive textbook in the field.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 28 · confirmed
+- **c36** פרס נובל ניתן לשלושה: דלבריק, הרשי ולוריה, על תגליותיהם בנוגע למנגנון ההעתקה והמבנה הגנטי של וירוסים.
+  - ציטוט: „Karolinska Institutet has decided to award the Nobel Prize in Physiology or Medicine for 1969 jointly to“
+  - [NobelPrize.org, Press release 1969](https://www.nobelprize.org/prizes/medicine/1969/press-release/) · שורה 2 · confirmed
+- **c37** נימוק הפרס: על תגליותיהם בנוגע למנגנון ההעתקה והמבנה הגנטי של וירוסים.
+  - ציטוט: „Prize motivation: “for their discoveries concerning the replication mechanism and the genetic structure of viruses”“
+  - [NobelPrize.org, Salvador E. Luria – facts](https://www.nobelprize.org/prizes/medicine/1969/luria/facts/) · שורה 6 · confirmed
+- **c38** לפי הוועדה, דלבריק, הרשי ולוריה הניחו את היסודות שעליהם נשענת הביולוגיה המולקולרית המודרנית.
+  - ציטוט: „Delbrück, Hershey and Luria have set the solid foundations on which modern molecular biology rests.“
+  - [NobelPrize.org, Press release 1969](https://www.nobelprize.org/prizes/medicine/1969/press-release/) · שורה 9 · confirmed
+- **c60** באוקטובר 1969, יום אחרי הכרזת הנובל, הצהיר לוריה שיתרום חלק מכספי הפרס לתנועת השלום.
+  - ציטוט: „The next day, his Nobel Prize was announced, and Luria declared that he would donate part of his prize money to the peace movement.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 38 · confirmed
+- **c64** לוריה זכה גם בפרס לואיזה גרוס הורוויץ של אוניברסיטת קולומביה ב-1969 ובפרס לנגי של האקדמיה ללינצ'י ב-1965.
+  - ציטוט: „Luria was honored with Columbia University's Louisa Gross Horwitz Prize (1969), the Lenghi Prize of the Accademia dei Lincei (1965) and several honorary doctorates.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 17 · confirmed
+- **c63** ספרו Life: The Unfinished Experiment זכה ב-1974 בפרס הספר הלאומי.
+  - ציטוט: „This book was a critical success and won the National Book Award in 1974.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 39 · confirmed
+- **c65** ב-1991 קיבל לוריה את מדליית המדע הלאומית.
+  - ציטוט: „* [National Medal of Science](https://www.aai.org/About/History/Notable-Members/Distinguished-Scientific-Awards), 1991“
+  - [American Association of Immunologists, Salvador E. Luria](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/SalvadorELuria) · שורה 30 · confirmed
+- **c46** הסטודנט הראשון של לוריה היה ג'יימס ווטסון.
+  - ציטוט: „Luria also played a role in the establishment of molecular biology, as his first graduate student was James D. Watson.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 9 · confirmed
+- **c47** לוריה הדריך זוכי נובל כמו ג'יימס ווטסון, דייוויד בולטימור, סוסומו טונגאווה ופיליפ שארפ.
+  - ציטוט: „He mentored a lineup of Nobel Prize winners that included James Watson, David Baltimore ‘61, Susumu Tonegawa, and Phillip Sharp, HM ‘96.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 1 · confirmed
+- **c50** ב-1964 מונה לוריה לפרופסור סדג'וויק לביולוגיה ב-MIT.
+  - ציטוט: „in 1964 he became Sedgwick Professor of Biology at the M. I. T.“
+  - [NobelPrize.org, Luria – autobiographical/biographical](https://www.nobelprize.org/prizes/medicine/1969/luria/biographical/) · שורה 2 · confirmed
+- **c51** לפי אנציקלופדיה דיסקברי, ב-1966 מונה לוריה לפרופסור הראשון ע"ש וויליאם תומפסון סדג'וויק לביולוגיה.
+  - ציטוט: „In 1966, he was named the first William Thompson Sedgwick Professor of Biology“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 35 · confirmed
+- **c52** לפי MIT Technology Review, ב-1972 הוביל לוריה מאמץ לגייס מענק של 4.4 מיליון דולר מהמכון הלאומי לסרטן להקמת מרכז המחקר לסרטן ב-MIT.
+  - ציטוט: „In 1972, Luria led the Institute’s effort to secure a $4.4 million grant from the newly formed National Cancer Institute to start the MIT Center for Cancer Research“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 3 · confirmed
+- **c53** לפי MIT Technology Review, לוריה ניהל את מרכז הסרטן מפתיחתו ב-1973 עד 1985.
+  - ציטוט: „he directed from its opening in 1973 until 1985“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 3 · confirmed
+- **c55** לפי אנציקלופדיה דיסקברי, לוריה שימש מנהל מרכז הסרטן של MIT מ-1972 עד פרישתו ב-1985.
+  - ציטוט: „Luria served as the director of MIT’s Center for Cancer Research from 1972 until he retired in 1985.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 35 · confirmed
+- **c48** לפי אנציקלופדיה דיסקברי, לוריה נישא ב-1945 לזלה הורוויץ ובנם דניאל נולד ב-1948.
+  - ציטוט: „In 1945, Luria married Zella Hurwitz, the only female graduate student in the Department of Psychology. Their son Daniel was born in 1948.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 15 · confirmed
+- **c49** לפי ספריית הרפואה הלאומית, ילדם היחיד של לוריה וזלה, דניאל, נולד ב-1949.
+  - ציטוט: „Luria married Zella Hurwitz, a psychologist, in 1945. Their only child, Daniel, was born in 1949.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 10 · confirmed
+- **c66** לוריה מת בלקסינגטון, מסצ'וסטס, ב-6 בפברואר 1991 מהתקף לב.
+  - ציטוט: „Luria died in Lexington, Massachusetts, on February 6, 1991, of a heart attack.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 18 · confirmed
+- **c56** לפי אנציקלופדיה דיסקברי, חקירה בת שנתיים של ה-FBI לא מצאה פעילות קומוניסטית או חתרנית, אך לוריה נשלל ממנו דרכון ב-1952.
+  - ציטוט: „A two-year investigation yielded no evidence of Communist or other subversive activity, but Luria was nevertheless denied a passport in 1952.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 32 · confirmed
+- **c57** לפי אנציקלופדיה דיסקברי, ב-1951 סורב ללוריה דרכון בגלל אקטיביזם פוליטי.
+  - ציטוט: „In 1951 Luria was refused a passport as a result of his outspoken political activism.“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · שורה 116 · confirmed
+- **c58** לפי איגוד האימונולוגים האמריקאי, ב-1953 נשלל מלוריה דרכון לנסוע להרצאה בכנס מדעי באוקספורד.
+  - ציטוט: „Luria, in 1953, was denied a passport to deliver a paper at a scientific meeting in Oxford, England.“
+  - [American Association of Immunologists, Salvador E. Luria](https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/SalvadorELuria) · שורה 10 · confirmed
+- **c61** ימים ספורים אחרי הזכייה התברר ששמו של לוריה ברשימה שחורה של המכונים הלאומיים לבריאות שאסרה עליו לייעץ במענקים.
+  - ציטוט: „Nixon’s administration had blacklisted him from advising the NIH on scientific grants, apparently because of his vocal role in mobilizing faculty and public sentiment against the Vietnam War.“
+  - [MIT Technology Review, The Free Thinker, 23.8.2011](https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/) · שורה 2 · confirmed
+- **c62** לפי ספריית הרפואה הלאומית, לוריה היה מבקר חריף של הפלישה הישראלית ללבנון ושל ההתערבות האמריקאית בווייטנאם.
+  - ציטוט: „He was also an active participant in the peace movement and was an outspoken critic of the Israeli invasion of Lebanon and the American intervention in Vietnam.“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · שורה 14 · confirmed
+- **c68** לפי מאמר Genetics, זן ה-E. coli שבחרו לוריה ודלבריק חסר מנגנון CRISPR-Cas פעיל, כנראה במקרה.
+  - ציטוט: „the E. coli strain selected by Luria and Delbrück for their experiments lacked an operative CRISPR-Cas mechanism“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 26 · confirmed
+- **c69** לפי Live Science, מחקר עדכני מצביע שאילו נבחרה מערכת חיידק-פאג אחרת, כמו כזו שמשתמשת ב-CRISPR, התוצאות הסטטיסטיות לא היו ברורות כל כך.
+  - ציטוט: „if the team had chosen a different bacterium and phage system to study — such as one that used the bacterial immune system CRISPR to fight off phages — the statistical results would not have been so clear-cut.“
+  - [Live Science, Science history: experiment shows mutations arise spontaneously](https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943) · שורה 35 · confirmed
+- **c70** ביומתמטיקאים שכללו מאז את ההבנה של התפלגויות מתמטיות שמתארות את תהליך המוטציה טוב יותר מזו שבה השתמשו לוריה ודלבריק.
+  - ציטוט: „biomathematicians have refined understanding of mathematical distributions that better describe the mutational process than the one adopted by Luria and Delbrück“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 30 · confirmed
+- **c72** מאמר ב-Phys Biol (2017) טוען שהניסוי הקלאסי של לוריה ודלבריק אינו שולל אבולוציה למרקיאנית.
+  - ציטוט: „Luria-Delbrück, revisited: the classic experiment does not rule out Lamarckian evolution.“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 50 · confirmed
+- **c73** מנגנוני עמידות המבוססים על שינויים יציבים בתעתוק, בחילוף חומרים או ברכישת חומר גנטי מבחוץ לא נבדקו במחקר מ-1943.
+  - ציטוט: „Mechanisms of resistance that depend on relatively stable changes in transcription, metabolism, or acquisition of new genetic material from sources outside the cell all represent pathways not addressed in the study from 1943.“
+  - [Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/) · שורה 32 · confirmed
+- **c54** לפי בריטניקה, לוריה הפך ב-1974 למנהל מרכז המחקר לסרטן ב-MIT.
+  - ציטוט: „In 1974 he became director of the Center for Cancer Research at MIT.“
+  - [Encyclopaedia Britannica, Salvador Luria](https://www.britannica.com/biography/Salvador-Luria) · שורה 21 · confirmed
+- **c-aud-20261127-1** הם גידלו תרביות מקבילות רבות בלי פאגים, ורק בסוף פיזרו דגימות מכל מבחנה על לוחות אגר שעליהם פוזרו פאגים מראש.
+  - ציטוט: „Samples of bacteria from each test tube were then spread on agar plates upon which phage had been previously spread.“
+  - [Harvard FAS Scalar, The River Divides into Thousands of Branches, ch. 2: Luria and Delbrück show that bacteria are subject to natural selection](https://scalar.fas.harvard.edu/the-river-divides-into-thousands-of-branches/chapter-2-luria-and-delbrck-show-that-bacteria-are-subject-to-natural-selection) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ב-1952 דיווחו לוריה ותלמידת המחקר שלו מרי הומן על סוג חדש של שונות גנטית, שכינו "מושרית על ידי המאכסן", ושנודעה מאוחר יותר כתופעת ההגבלה-שינוי.
+  - ציטוט: „Rather, they had found a new type of genetic variation“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** בדצמבר 1940, בפגישה השנתית של האגודה הפיזיקלית האמריקאית בפילדלפיה, פגש לוריה את מקס דלבריק.
+  - ציטוט: „at the annual meeting of the American Physical Society in December 1940“
+  - [National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview](https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אנציקלופדיה דיסקברי, חקירה בת שנתיים של ה-FBI לא מצאה נגד לוריה ראיות לפעילות קומוניסטית או חתרנית, ובכל זאת ב-1952 סורב לו דרכון.
+  - ציטוט: „but Luria was nevertheless denied a passport in 1952“
+  - [Encyclopedia.com, Luria, Salvador Edward (Salvatore)](https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ב-1938 החלה ממשלת מוסוליני לחוקק חוקים אנטישמיים, שהגבילו את השתתפות היהודים בחיים הציבוריים.
+  - ציטוט: „In 1938, the Italian government under Benito Mussolini began to legislate and enforce antisemitic regulations.“
+  - [United States Holocaust Memorial Museum, Holocaust Encyclopedia: Italy](https://encyclopedia.ushmm.org/content/en/article/italy) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** ב-1991, לאחר מותו, הוענקה לו מדליית המדע הלאומית.
+  - ציטוט: „Posthumous award.“
+  - [National Science Foundation, National Medal of Science recipients: Salvador E. Luria](https://www.nsf.gov/honorary-awards/national-medal-science/recipients/salvador-e-luria) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Encyclopaedia Britannica, Salvador Luria · reference · https://www.britannica.com/biography/Salvador-Luria · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** American Association of Immunologists, Salvador E. Luria · organisation · https://www.aai.org/About/History/Notable-Members/Nobel-Laureates/SalvadorELuria
+- **src3** MIT Technology Review, The Free Thinker, 23.8.2011 · press · https://www.technologyreview.com/2011/08/23/192177/the-free-thinker/
+- **src4** Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC) · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/
+- **src5** Encyclopedia.com, Luria, Salvador Edward (Salvatore) · reference · https://www.encyclopedia.com/people/medicine/medicine-biographies/salvador-edward-luria
+- **src6** National Library of Medicine, Profiles in Science, Salvador Luria – Biographical Overview · official · https://profiles.nlm.nih.gov/spotlight/ql/feature/biographical-overview
+- **src8** Live Science, Science history: experiment shows mutations arise spontaneously · press · https://www.livescience.com/planet-earth/evolution/science-history-experiment-shows-mutations-arise-spontaneously-supporting-pillar-of-darwinian-evolution-nov-20-1943
+- **src9** NobelPrize.org, Salvador E. Luria – facts · official · https://www.nobelprize.org/prizes/medicine/1969/luria/facts/
+- **src10** NobelPrize.org, Press release 1969 · official · https://www.nobelprize.org/prizes/medicine/1969/press-release/
+- **src11** NobelPrize.org, Luria – autobiographical/biographical · official · https://www.nobelprize.org/prizes/medicine/1969/luria/biographical/
+- **src9001** Harvard FAS Scalar, The River Divides into Thousands of Branches, ch. 2: Luria and Delbrück show that bacteria are subject to natural selection · other · https://scalar.fas.harvard.edu/the-river-divides-into-thousands-of-branches/chapter-2-luria-and-delbrck-show-that-bacteria-are-subject-to-natural-selection
+- **src9002** United States Holocaust Memorial Museum, Holocaust Encyclopedia: Italy · official · https://encyclopedia.ushmm.org/content/en/article/italy
+- **src9003** National Science Foundation, National Medal of Science recipients: Salvador E. Luria · official · https://www.nsf.gov/honorary-awards/national-medal-science/recipients/salvador-e-luria
+
+## תמונות (15)
+
+- **m1** צילום בלתי רשמי בשחור-לבן של לוריה ליד שולחנו ב-MIT, כנראה בזמן קבלת פרס נובל ב-1969.
+  - מקור: https://commons.wikimedia.org/wiki/File:Salvador_E._Luria_ca.1969.jpg · Wikimedia Commons · קרדיט: Provided by U.S. National Library of Medicine - please see here for more information. · רישיון: Public domain
+- **m3** שני גברים עומדים בחדר, אחד מהם לוריה והשני רולה דייר, לשעבר מנהל המכונים הלאומיים לבריאות, בצילום משנות ה-60 לערך.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rolla_Dyer_and_Salvador_Luria_ca._1963.jpg · Wikimedia Commons · קרדיט: Silverman, Sam · רישיון: Public domain
+- **m4** לוריה נואם ליד דוכן עם מיקרופונים בכנס חתני פרס נובל ברפואה ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Er%C3%B6ffnung-_Salvador_E._Luria_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118123b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m5** לוריה מדבר ומניף יד ליד דוכן עם מיקרופונים בפתיחת הכנס ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Er%C3%B6ffnung-_Salvador_E._Luria_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118123a.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m6** לוריה במשקפי שמש על סיפון ספינה, ליד ניקולאס טינברגן, בכנס ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Maik%C3%A4ferrede_in_Farbe-_Salvador_E._Luria%2C_Nikolaas_Tinbergen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118152v.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m7** צללית של לוריה ליד הדוכן מול שקף על תעלות קולצין בהרצאה בכנס ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Er%C3%B6ffnung-_Salvador_E._Luria_beim_Vortrag_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118119a.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m8** לוריה מרצה בחיוך ליד דוכן מול שקף על תעלות קולצין בכנס ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Er%C3%B6ffnung-_Salvador_E._Luria_beim_Vortrag_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118119b.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m9** לוריה יושב ליד שולחן ארוך באולם מלא משתתפים בכנס ב-1981.
+  - מקור: https://commons.wikimedia.org/wiki/File:31._Tagung_1981_%2829.6.-3.7.%29_Mediziner%3B_Pressekonferenz-_Salvador_E._Luria_am_Tisch_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118125c.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+- **m10** צילום ישן של מקס דלבריק, שותפו של לוריה לניסוי, כצעיר יושב בחליפה על ספסל בחוץ.
+  - מקור: https://commons.wikimedia.org/wiki/File:Max_Delbruck.jpg · Wikimedia Commons · קרדיט: Jonathan Delbruck · רישיון: Public domain
+- **m11** דיוקן בשחור-לבן של מקס דלבריק, שותפו של לוריה לניסוי, בקרדיגן סרוג וכוס בידו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maxdelbr%C3%BCck-cr.jpg · Wikimedia Commons · קרדיט: The original uploader was MalteAhrens at German Wikipedia. · רישיון: CC BY-SA 3.0
+- **m17** צילום קבוצתי של פיזיקאים בכינוס בקופנהגן, אביב 1932; בין המשתתפים מקס דלבריק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Copenhagen_spring_conference_1932.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m18** צילום קבוצתי של פיזיקאים באזכרה לניילס בוהר בקופנהגן, יולי 1963, עם שמות המצולמים בכתב יד; בין הנוכחים מקס דלבריק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bohr%2CNiels_Commemoration_Meeting_1963_Copenhagen.jpg · Wikimedia Commons · קרדיט: GFHund · רישיון: Public domain
+- **m19** לוח זיכרון בברלין-דהלם שמזכיר את מקס דלבריק ואת ליזה מייטנר, שבבניין עבדו בשנים 1932–1937 ו-1913–1938
+  - מקור: https://commons.wikimedia.org/wiki/File:Freie_Universitaet_Berlin_-_Gedenktafel_fuer_Lise_Meitner_und_Max_Delbrueck.jpg · Wikimedia Commons · קרדיט: Axel Mauruszat · רישיון: CC BY 2.0 de
+- **m22** פסל ראש מברונזה של מקס דלבריק מעשה ידי האנס שייב, 2003, מול מרכז התקשורת על שמו בברלין-בוך
+  - מקור: https://commons.wikimedia.org/wiki/File:Hans_Scheib_-_B%C3%BCste_Max_Delbr%C3%BCck.jpg · Wikimedia Commons · קרדיט: Axel Mauruszat · רישיון: CC BY 3.0 de
+- **m23** הרוזנת סונייה ברנדוט מגישה חיפושית מאי לאלפרד הרשי, ועוד חתני פרס נובל מאחוריו, בכנס בלינדאו, 1975
+  - מקור: https://commons.wikimedia.org/wiki/File:25._Jubil%C3%A4umstagung_1975_Medizin%3B_Maik%C3%A4ferrede-_Gr%C3%A4fin_Sonja_Bernadotte_%C3%BCbergibt_Maik%C3%A4fer_an_Alfred_D._Hershey%2C_dahinter_Sir_John_C._Eccles%2C_Gerald_Ed_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._103708r.jpeg · Wikimedia Commons · קרדיט: Willy Pragher · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m12** ראיון עם סלבטורה אדואדו לוריה משנת 1986, זוכה פרס נובל ברפואה ב-1969. · https://www.youtube.com/watch?v=OhS890VpiPc · YouTube
+- **m13** ג'יימס ווטסון מספר על לוריה ועל תגובת אוניברסיטת אינדיאנה לישירותו. · https://www.youtube.com/watch?v=ExUb_i9pJGA · Web of Stories - Life Stories of Remarkable People
+- **m14** פרנסואה ז'קוב מדבר על סלבדור לוריה בראיון מסדרת Web of Stories. · https://www.youtube.com/watch?v=dNptPNpiGto · Web of Stories - Life Stories of Remarkable People
+- **m15** שיחה עם רנה סליה, מחברת הביוגרפיה של לוריה, על חייו כביולוג מהגר באמריקה של המלחמה הקרה. · https://www.youtube.com/watch?v=fCN0WE8-VPg · Perspectives on Sci Tech Med
+- **m16** הסבר על ניסוי לוריה-דלבריק שהראה שמוטציות חדשות בחיידקים מתרחשות באופן ספונטני. · https://www.youtube.com/watch?v=slfLeKqE3Bg · The Explorer's Guide to Biology
+
+## מחלוקות (1)
+
+- מתי הפך לוריה למנהל מרכז הסרטן ב-MIT?
+  - לפי MIT Technology Review, עם פתיחת המרכז ב-1973, ועד 1985 ‹c53›
+  - לפי בריטניקה, ב-1974 ‹c54›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: השם: Salvatore (ויקיפדיה) לעומת Salvador (אתר נובל, בריטניקה)
+- מחלוקת שנרשמה במחקר: ניסוי לוריה–דלבריק הוטל בספק על ידי קיירנס ואחרים (מוטציות אדפטיביות), אך מתנגדים טוענים שהממצאים עומדים
+- מחלוקת שנרשמה במחקר: לוריה אינו ישראלי; היותו יהודי יליד איטליה ואזרח אמריקאי (1947) הוא הבסיס להכללה
+- מחלוקת שנרשמה במחקר: הפרס היה משותף עם דלבריק והרשי, והנימוק הרשמי הוא מנגנון שכפול הנגיפים ומבנהם הגנטי, ולא ניסוי המוטציות בלבד

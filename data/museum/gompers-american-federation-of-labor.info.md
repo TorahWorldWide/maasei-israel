@@ -1,0 +1,310 @@
+# דף מידע: סמואל גומפרס והקמת הפדרציה האמריקנית של העבודה
+
+`gompers-american-federation-of-labor` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c1** לפי משרד העבודה האמריקאי, סמואל גומפרס, יצרן סיגרים במקצועו, הפך ב-1886 לנשיאה הראשון של הפדרציה האמריקנית של העבודה שהוקמה זה עתה.
+  - ציטוט: „Samuel Gompers was a cigarmaker who, in 1886, became the first president of the newly-formed American Federation of Labor.“
+  - [U.S. Department of Labor, Hall of Honor: Samuel Gompers](https://www.dol.gov/general/aboutdol/hallofhonor/1989_gompers) · שורה 105 · confirmed
+- **c7** לפי ארכיון הנשים היהודיות, גומפרס נולד ב-1850 למשפחה יהודית בלונדון, הבכור מבין חמישה בנים.
+  - ציטוט: „Samuel Gompers was born in 1850 to a Jewish family in London, the oldest of five sons.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 2 · confirmed
+- **c8** לפי ארכיון הנשים היהודיות, בגיל 10 עזב גומפרס את בית הספר לשוק העבודה, תחילה כשוליית סנדלר ואחר כך כיצרן סיגרים לצד אביו.
+  - ציטוט: „At age 10, Gompers left school for the workforce, first apprenticing as a shoemaker and then joining his father as a cigar maker.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 2 · confirmed
+- **c9** לפי ארכיון הנשים היהודיות, ב-1863 היגרה משפחת גומפרס לניו יורק, שם המשיך גומפרס לגלגל סיגרים, תחילה בבית הדירות שלהם בלואר איסט סייד.
+  - ציטוט: „In 1863, the Gompers family immigrated to New York City, where Gompers continued as a cigar roller, first at home in their Lower East Side tenement“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 2 · confirmed
+- **c16** לפי The Jewish Press (2022), הפדרציה האמריקנית של העבודה נוסדה בדצמבר 1886 כבריתם של איגודי מקצוע, והפכה לאיגוד הגדול בארה"ב במחצית הראשונה של המאה ה-20.
+  - ציטוט: „which was founded in December 1886 as an alliance of craft unions and became the largest union in the United States for the first half of the 20th century.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 2 · confirmed
+- **c35** לפי Jewish Currents, בכהונת גומפרס בת 37 השנים בראש הפדרציה נקבעו נהלים למשא ומתן קיבוצי ולחוזי עבודה.
+  - ציטוט: „During Gompers’ 37-year tenure at the AFL’s helm, procedures for collective bargaining and labor-management contracts were established“
+  - [Jewish Currents, The American Federation of Labor](https://jewishcurrents.org/the-american-federation-of-labor) · שורה 12 · confirmed
+- **c51** לפי אנציקלופדיה.קום, גומפרס חזר לניו יורק ופתח את המטה הלאומי של הפדרציה, והוא שכר מארגנים במשרה מלאה לגייס עובדים בלתי מאוגדים.
+  - ציטוט: „Gompers managed it well during its first years and soon was able to hire full-time union organizers who would meet with non-unionized workers and urge them to band together and join the AFL.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 24 · confirmed
+- **c12** לפי ארכיון הנשים היהודיות, בהנהגתו גדלה הפדרציה לארגון העבודה הגדול בעולם, מ-50,000 חברים ב-1886 לכמעט 3 מיליון ב-1924.
+  - ציטוט: „Under his leadership, the AFL grew into the largest labor federation in the world, from 50,000 members in 1886 to nearly 3 million in 1924.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 3 · confirmed
+- **c56** לפי אנציקלופדיה.קום, ב-1938 פרש מהפדרציה ארגון ה-CIO ובשנת 1955 התאחדו השניים לפדרציה AFL-CIO, שנותרה איגוד האיגודים הגדול בארה"ב.
+  - ציטוט: „The two groups united in 1955 to become the AFL-CIO, which remained the largest grouping of unions in the United States into the early part of the twenty-first century.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 39 · confirmed
+- **c30** לפי The Jewish Press, גומפרס נולד בשם שמואל גומפרץ בבית דירות של פועלים במזרח לונדון להורים ספרדים-הולנדים עניים.
+  - ציטוט: „Born Shmuel Gumpertz in a working-class tenement in the East End of London to poor Sephardic Dutch parents“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 13 · confirmed
+- **c43** לפי אנציקלופדיה.קום, גומפרס נולד ב-27 בינואר 1850 בלונדון למשפחה שעזבה את הולנד.
+  - ציטוט: „The family had left the Netherlands and settled in London, England, by the time Samuel was born on January 27, 1850.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 12 · confirmed
+- **c59** לפי EBSCO, אוכלוסיית ארה"ב גדלה מ-50 מיליון ב-1880 ל-76 מיליון עד 1900, בעקבות הגירה המונית.
+  - ציטוט: „Stimulated by the arrival of millions of immigrants, the U.S. population spiraled from fifty million in 1880 to seventy-six million by 1900.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 21 · confirmed
+- **c60** לפי EBSCO, ככל שהתעשיות והמפעלים גדלו, העובדים התרחקו מההנהלה ומהשליטה בעבודתם.
+  - ציטוט: „As industries changed and factories grew in size, workers found themselves increasingly distanced from management and from the control of their work.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 23 · confirmed
+- **c46** לפי אנציקלופדיה.קום, בשנות ה-80 של המאה ה-19 בעלי החברות התייחסו לעובדים רע משום שהתחרות על מקומות עבודה הייתה עזה.
+  - ציטוט: „Company owners treated workers poorly because they saw that competition for jobs was fierce.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 19 · confirmed
+- **c47** לפי אנציקלופדיה.קום, גומפרס סבר שקבוצת ארגוני מקצוע הפועלים יחד תהיה דרך יעילה לדרוש שינוי.
+  - ציטוט: „Gompers thought that a group of skilled-trades organizations working together would be an effective way for unions to campaign for change.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 20 · confirmed
+- **c26** לפי The Jewish Press, ב-1875 נבחר גומפרס לנשיא הסניף המקומי של איגוד יצרני הסיגרים, והנהיג שם דמי חבר גבוהים, קרן שביתה והטבות למקרי אבטלה, מחלה ומוות.
+  - ציטוט: „Elected president of his local (1875), he inaugurated a high dues structure, established a strike fund, and instituted worker benefits for unemployment, illness and death.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 16 · confirmed
+- **c57** לפי אנציקלופדיה.קום, ב-1877, שנתיים אחרי שנבחר לנשיא, הנהיג גומפרס מבנה חדש באיגוד עם שרשרת פיקוד ברורה ויעדים מוצהרים.
+  - ציטוט: „In 1877, two years after becoming president, Gompers introduced a new set-up for the union.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 17 · confirmed
+- **c38** לפי מרכז תיאודור רוזוולט, גומפרס פגש את תיאודור רוזוולט בעת מאבק ב-1882 להצעת חוק לאסור ייצור סיגרים בבתי דירות בניו יורק.
+  - ציטוט: „Samuel Gompers met Theodore Roosevelt while campaigning for an 1882 bill to ban cigar manufacturing in New York tenement buildings.“
+  - [Theodore Roosevelt Center, Samuel Gompers](https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers) · שורה 4 · confirmed
+- **c48** לפי אנציקלופדיה.קום, ב-1881 ייצג גומפרס את איגוד יצרני הסיגרים בכינוס הקונגרס הלאומי של העבודה בפיטסבורג, ושם נולדה ה-FOTLU.
+  - ציטוט: „In 1881 he represented his cigar makers' union at a meeting of the National Labor Congress in Pittsburgh, Pennsylvania.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 20 · confirmed
+- **c72** לפי סקירת העבודה החודשית של לשכת סטטיסטיקת העבודה (1981), בכינוס 1881 בפיטסבורג אמר גומפרס שהוא רוצה להניח יסוד איתן לפדרציה אמיתית של איגודי מקצוע.
+  - ציטוט: „but to lay the foundation for a superstructure that would be solid, and that would be a true federation of trade unions“
+  - [U.S. Bureau of Labor Statistics, Monthly Labor Review, November 1981](https://www.bls.gov/opub/mlr/1981/11/art4full.pdf) · שורה 4 · confirmed
+- **c73** לפי סקירת העבודה החודשית, גומפרס היה חבר בוועדה המחוקקת של הפדרציה הקודמת (FOTLU) בארבע מחמש שנות קיומה.
+  - ציטוט: „So although Samuel Gompers was a member of the committee in four of the five years that the early Federation existed“
+  - [U.S. Bureau of Labor Statistics, Monthly Labor Review, November 1981](https://www.bls.gov/opub/mlr/1981/11/art4full.pdf) · שורה 8 · confirmed
+- **c74** לפי סקירת העבודה החודשית, בפדרציה הקודמת לא היה גומפרס הפקיד המוביל, בניגוד למעמדו בפדרציה האמריקנית של העבודה שירשה אותה.
+  - ציטוט: „he was never the leading official of this organization, as he became of its succes- sor.“
+  - [U.S. Bureau of Labor Statistics, Monthly Labor Review, November 1981](https://www.bls.gov/opub/mlr/1981/11/art4full.pdf) · שורה 8 · confirmed
+- **c10** לפי ארכיון הנשים היהודיות, עד 1886 היה גומפרס סגן נשיא של איגוד יצרני הסיגרים הבינלאומי והיה מעורב בהקמת הפדרציה של האיגודים המאורגנים (FOTLU).
+  - ציטוט: „By 1886, he was a vice-president of the international union and had been involved in founding the Federation of Organized Trades and Labor Unions (FOTLU).“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 3 · confirmed
+- **c49** לפי אנציקלופדיה.קום, ה-FOTLU פעלה להשגת יום עבודה בן שמונה שעות, ובמאי 1886 שבתו כ-200,000 עובדים שביתה של יום אחד למטרה זו.
+  - ציטוט: „FOTLU worked to secure an eight-hour workday for its members, and in May 1886 some 200,000 employees went on a one-day strike with this goal in mind.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 20 · confirmed
+- **c62** לפי EBSCO, ועידת הפדרציה ב-1884 קיבלה החלטה שאחרי 1 במאי 1886 שמונה שעות יהוו יום עבודה.
+  - ציטוט: „The federation, at its 1884 convention, had adopted a resolution asserting that after May 1, 1886, eight hours should constitute a working day.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 27 · confirmed
+- **c63** לפי EBSCO, ב-4 במאי 1886 בכיכר היימרקט בשיקגו נזרקה פצצה לעבר שוטרים שניסו לפזר עובדים מפגינים.
+  - ציטוט: „On May 4 in Chicago’s Haymarket Square, police attempted to disperse a group of workers demonstrating for labor causes when a dynamite bomb was thrown into the crowd.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 28 · confirmed
+- **c64** לפי EBSCO, שפיכות הדמים בהיימרקט עוררה גל של אנטי-רדיקליות שכמעט פגע אנושות בתנועה לשמונה שעות עבודה.
+  - ציטוט: „This bloodshed precipitated a wave of antiradicalism that almost fatally damaged the eight-hour movement.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 28 · confirmed
+- **c33** לפי Jewish Currents, הפדרציה הייתה תנועת פורשים שהקימו פעילי איגודים שהתאכזבו מאבירי העבודה.
+  - ציטוט: „The AFL was a breakaway movement, established by union activists who had grown disgruntled with the Knights of Labor (K of L), a national association.“
+  - [Jewish Currents, The American Federation of Labor](https://jewishcurrents.org/the-american-federation-of-labor) · שורה 12 · confirmed
+- **c34** לפי Jewish Currents, אבירי העבודה הואשמו בפגיעה באוטונומיה של האיגודים ונחשדו בקנוניה עם הבעלים לספק עבודה בשכר נמוך משכר האיגודים.
+  - ציטוט: „The K of L was accused of undermining union autonomy and was suspected of conspiring with ownership to provide labor at wages below the going union rate.“
+  - [Jewish Currents, The American Federation of Labor](https://jewishcurrents.org/the-american-federation-of-labor) · שורה 12 · confirmed
+- **c65** לפי EBSCO, בכינוס מיוחד בפילדלפיה נאמר כי מטרתו להגן על הארגונים מפעולתו הזדונית של גורם באבירי העבודה שהתפאר בהכרח השמדת איגודי המקצוע.
+  - ציטוט: „to protect our respective organizations from the malicious work of an element [in the Knights of Labor] who openly boast that trade unions must be destroyed.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 29 · confirmed
+- **c66** לפי EBSCO, אבירי העבודה דחו באוקטובר 1886 את ה"הסכם" שהוצע להם.
+  - ציטוט: „The Knights of Labor rejected the “treaty” in October, 1886.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 30 · confirmed
+- **c75** לפי מסמכי פרויקט כתבי גומפרס, ב-26 באפריל 1886 פורסמה קריאה לכינוס של נושאי משרה באיגודים לאומיים ובינלאומיים.
+  - ציטוט: „Document 1: Call for a Conference of National and International Union Officers, April 26, 1886“
+  - [Samuel Gompers Papers, University of Maryland – AFL founding documents](https://gompers.umd.edu/AFL founding.htm) · שורה 5 · confirmed
+- **c76** לפי מסמכי פרויקט כתבי גומפרס, ב-10 בנובמבר 1886 פורסמה קריאה לוועידה של כל איגודי המקצוע בארה"ב ובקנדה.
+  - ציטוט: „Document 2: Call for a convention of All Trade Unions in the United States and Canada, November 10, 1886“
+  - [Samuel Gompers Papers, University of Maryland – AFL founding documents](https://gompers.umd.edu/AFL founding.htm) · שורה 6 · confirmed
+- **c31** לפי Jewish Currents, הפדרציה האמריקנית של העבודה נוסדה ב-8 בדצמבר 1886 בידי 26 איגודי מקצוע.
+  - ציטוט: „The American Federation of Labor was founded by 26 craft unions on this date in 1886.“
+  - [Jewish Currents, The American Federation of Labor](https://jewishcurrents.org/the-american-federation-of-labor) · שורה 12 · confirmed
+- **c11** לפי ארכיון הנשים היהודיות, כשה-FOTLU הפכה ב-1886 לפדרציה האמריקנית של העבודה נבחר גומפרס לנשיאהּ הראשון וכיהן עד מותו, פרט לשנת פגרה אחת ב-1895.
+  - ציטוט: „When the FOTLU became the American Federation of Labor in 1886, Gompers was elected its first president, a position he held for the rest of his life except for a one year sabbatical in 1895.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 3 · confirmed
+- **c77** לפי מסמכי פרויקט כתבי גומפרס, העיתון New-York Tribune דיווח ב-11 בדצמבר 1886 על בחירתו של גומפרס לנשיא הפדרציה.
+  - ציטוט: „Document 4: New-York Tribune report on Gompers' election as AFL president, Dec. 11, 1886“
+  - [Samuel Gompers Papers, University of Maryland – AFL founding documents](https://gompers.umd.edu/AFL founding.htm) · שורה 8 · confirmed
+- **c40** לפי מרכז תיאודור רוזוולט, גומפרס דגל באיגודנות "טהורה ופשוטה", שלפיה איגודים נלחמים בעד תנאי עבודה ושכר טובים יותר לחבריהם.
+  - ציטוט: „He was an advocate for “pure and simple” unionism, the idea that labor unions should fight for better working conditions and higher wages for their members.“
+  - [Theodore Roosevelt Center, Samuel Gompers](https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers) · שורה 6 · confirmed
+- **c5** לפי פרויקט כתבי גומפרס, גומפרס היה תומך נלהב של שעות עבודה קצרות יותר, שכר גבוה יותר, תנאי עבודה בטוחים והיגייניים ומשא ומתן קיבוצי עם מעסיקים.
+  - ציטוט: „He was a passionate advocate of shorter hours, higher wages, safe and sanitary working conditions, and collective bargaining with employers.“
+  - [Samuel Gompers Papers project, biography](https://gompers.umd.edu/bio.htm) · שורה 4 · confirmed
+- **c6** לפי פרויקט כתבי גומפרס, גומפרס האמין שאיגודי מקצוע חזקים ובעלי מימון איתן יאנישו את התעשייה, יגנו על האינטרסים של העובדים ויאפשרו להם להשכיל את עצמם.
+  - ציטוט: „And he believed that strong, well-financed trade unions would humanize industry, protect workers' interests, and in the process, create opportunities for workers to educate themselves“
+  - [Samuel Gompers Papers project, biography](https://gompers.umd.edu/bio.htm) · שורה 4 · confirmed
+- **c2** לפי משרד העבודה האמריקאי, גומפרס העדיף גישות מקומיות לבעיות העובדים ופעל בתוך המוסדות האמריקניים ולא נגדם.
+  - ציטוט: „He favored indigenous approaches to workers' problems, preferring to operate within American institutions rather than in opposition to them.“
+  - [U.S. Department of Labor, Hall of Honor: Samuel Gompers](https://www.dol.gov/general/aboutdol/hallofhonor/1989_gompers) · שורה 105 · confirmed
+- **c27** לפי The Jewish Press, גומפרס ראה בסוציאליזם הפך לאיגודנות והיה כל חייו תומך במשא ומתן לשיפור תנאי העובדים בתוך המערכת הקפיטליסטית.
+  - ציטוט: „Gompers believed that socialism was antithetical to unionism and he remained a lifelong advocate of negotiating for improved workers’ conditions within the capitalist system.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 6 · confirmed
+- **c69** לפי EBSCO, בהנהגת גומפרס נמנעה הפדרציה מטקטיקות רדיקליות והעדיפה רפורמות חקיקה באמצעות לובינג.
+  - ציטוט: „Under the leadership of Samuel Gompers, the AFL avoided radical tactics and instead pursued legislative reforms through lobbying.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 3 · confirmed
+- **c53** לפי אנציקלופדיה.קום, בהנהגת גומפרס הצליחה הפדרציה לקיים מחאות יעילות יותר שלא התפרצו לאלימות.
+  - ציטוט: „Under his leadership, the AFL was able to carry out more effective protests that did not erupt in violence.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 33 · confirmed
+- **c3** דף היכל הכבוד של משרד העבודה מצטט את גומפרס: כדי להיות חופשיים, לעובדים חייבת להיות ברירה, והם צריכים לשמור בידיהם את הזכות לקבוע באילו תנאים יעבדו.
+  - ציטוט: „To be free, the workers must have choice. To have choice they must retain in their own hands the right to determine under what conditions they will work.“
+  - [U.S. Department of Labor, Hall of Honor: Samuel Gompers](https://www.dol.gov/general/aboutdol/hallofhonor/1989_gompers) · שורה 104 · confirmed
+- **c58** לפי EBSCO, הפדרציה האמריקנית של העבודה הייתה הניסיון היעיל הראשון לארגן עובדים בעלי מקצוע ברמה לאומית.
+  - ציטוט: „The American Federation of Labor—the first effective attempt to organize workers in skilled trades at a national level—became one of the most famous and influential labor unions in the United States.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 11 · confirmed
+- **c71** לפי EBSCO, ב-1897 יצאה הפדרציה ממשבר העשור עם 265,000 חברים ודומיננטיות בלתי מעורערת בתנועת העבודה האמריקנית.
+  - ציטוט: „It emerged from that decade’s great depression in 1897 with 265,000 members and uncontested dominance in the American labor movement.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 32 · confirmed
+- **c14** לפי ארכיון הנשים היהודיות, במלחמת העולם הראשונה כיהן גומפרס במועצה להגנה לאומית, וסייע בגיוס כוח העבודה ובפיתוח מדיניות פרו-עובדית בממשלה.
+  - ציטוט: „During WWI, Gompers served on the Council of National Defense, helping to mobilize the wartime workforce and to develop pro-labor policies in the government.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 5 · confirmed
+- **c28** לפי The Jewish Press, גומפרס גייס תמיכה בנשיא וילסון במלחמת העולם הראשונה, ווילסון הפך לנשיא הראשון שתמך באיגודים עצמאיים ובמשא ומתן קיבוצי.
+  - ציטוט: „Wilson and Gompers maintained a symbiotic relationship whereby Gompers mobilized important labor support for Wilson during World War I and Wilson became the first president to support independent trade unions and collective bargaining.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 27 · confirmed
+- **c15** לפי ארכיון הנשים היהודיות, בסוף המלחמה מינה וילסון את גומפרס לוועדה לחקיקת עבודה בינלאומית בוועידת השלום בוורסיי, ושם סייע להקים את ארגון העבודה הבינלאומי.
+  - ציטוט: „At the end of the war, Wilson appointed Gompers to the Commission on International Labor Legislation at the Versailles Peace Conference, where Gompers helped found the International Labor Organization.“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 5 · confirmed
+- **c25** לפי The Jewish Press, ב-19 בנובמבר 1917, בוועידתה בבאפלו, העבירה הפדרציה החלטה המאמצת את הצהרת בלפור.
+  - ציטוט: „At its convention in Buffalo, N.Y., the AFL passed a resolution on November 19, 1917, embracing the Balfour Declaration.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 28 · confirmed
+- **c4** לפי פרויקט כתבי גומפרס באוניברסיטת מרילנד, גומפרס כיהן כנשיא הפדרציה האמריקנית של העבודה כמעט ארבעים שנה, בין 1886 ל-1924, והיה מנהיג איגודי המקצוע והדובר המרכזי של העובדים במדינה.
+  - ציטוט: „Samuel Gompers was president of the American Federation of Labor for almost forty years, between 1886 and 1924, and the nation's leading trade unionist and labor spokesman.“
+  - [Samuel Gompers Papers project, biography](https://gompers.umd.edu/bio.htm) · שורה 1 · confirmed
+- **c42** לפי מרכז תיאודור רוזוולט, גומפרס היה מוכר ברחבי המדינה כלוחם למען גברים ונשים עובדים.
+  - ציטוט: „He was nationally known as a fighter on behalf of working men and women.“
+  - [Theodore Roosevelt Center, Samuel Gompers](https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers) · שורה 8 · confirmed
+- **c21** לפי The Jewish Press, גומפרס לא הסתיר את לידתו היהודית אך לא ראה עצמו יהודי, וזיהה את עצמו קודם כול כאמריקני.
+  - ציטוט: „Gompers always identified first and foremost as an American and, although he never attempted to hide the coincidence of his Jewish birth, he did not consider himself to be a Jew.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 19 · confirmed
+- **c44** לפי אנציקלופדיה.קום, גומפרס מת בסן אנטוניו, טקסס, ב-13 בדצמבר 1924, אחרי נסיעה אחרונה למקסיקו באותה שנה.
+  - ציטוט: „Gompers made a final trip to Mexico in 1924 and died in San Antonio, Texas, on December 13.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 38 · confirmed
+- **c41** לפי מרכז תיאודור רוזוולט, גומפרס נפטר ב-13 בספטמבר 1924 בבית חולים בסן אנטוניו, טקסס.
+  - ציטוט: „Samuel Gompers died on September 13, 1924, while hospitalized in San Antonio, Texas.“
+  - [Theodore Roosevelt Center, Samuel Gompers](https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers) · שורה 8 · confirmed
+- **c29** לפי The Jewish Press, גומפרס קבע שההלוויה שלו תהיה חילונית לגמרי, והיא הפכה לאירוע לאומי.
+  - ציטוט: „as he specifically prescribed a wholly secular funeral, which became a national event.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 32 · confirmed
+- **c18** לפי The Jewish Press, חוקרים בני זמננו רבים מבקרים את הפדרציה כסמל ל"איגודנות מקצועית": היא ראתה עצמה תנועה של עובדים מיומנים עילית והימנעה ממאמץ לארגן מיעוטים, נשים ועובדי מפעלים.
+  - ציטוט: „Indeed, it considered itself to be a movement of elite skilled workers and it declined to expend effort and material resources to organize minorities, women and factory workers.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 4 · confirmed
+- **c19** לפי The Jewish Press, מבקרים טוענים שתוכניתו של גומפרס כמעט לא התאימה לעובדים הבלתי מאורגנים, שהיו רוב כוח העבודה.
+  - ציטוט: „critics suggest that his program had little validity for unorganized workers, the greatest part of the labor force.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 4 · confirmed
+- **c52** לפי אנציקלופדיה.קום, אבירי העבודה, שנוסדו ב-1869, כללו עובדים בלתי מיומנים, בניגוד לפדרציה שייצגה רק עובדים מיומנים.
+  - ציטוט: „Founded in 1869, the Knights included unskilled workers in its membership, unlike the AFL, which only represented skilled workers like carpenters, plasterers, and other tradespeople.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 26 · confirmed
+- **c70** לפי EBSCO, הקמת הפדרציה העמיקה את הפער בין עובדים מיומנים לבלתי מיומנים.
+  - ציטוט: „but it also meant that the wedge between skilled and unskilled labor was formalized and strenghtened.“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 32 · confirmed
+- **c20** לפי The Jewish Press, גומפרס התנגד להתערבות פדרלית במקום העבודה, עד כדי התנגדות לחוקי פיצויים לעובדים.
+  - ציטוט: „He eschewed federal intervention in the workplace to the point that he opposed workers’ compensation laws“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 7 · confirmed
+- **c22** לפי The Jewish Press, בהנהגת גומפרס מילאה הפדרציה תפקיד מוביל בהעברת חוקים להגבלת הגירה, ובהם חוק המכסות החירום של 1921 וחוק ההגירה של 1924, שהגבילו בחדות הגירה יהודית.
+  - ציטוט: „Under his leadership, the AFL played a leading role in helping to pass immigration restriction laws, including the 1921 Emergency Quota Act and the Immigration Act of 1924, which sharply limited Jewish immigration.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 22 · confirmed
+- **c23** לפי The Jewish Press, גומפרס היה תומך מוביל בחוק ההדרה של הסינים משנת 1882, שהכותב מכנה קנאי ושנאת זרים.
+  - ציטוט: „If anything, he bore particular animus against Chinese immigrants and he was a leading proponent of the bigoted and xenophobic Chinese Exclusion Law of 1882“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 25 · confirmed
+- **c24** לפי The Jewish Press, גומפרס התנגד בתחילה לאיגוד העברי המאוחד כמפלג מטבעו, אך עם הזמן התפשר עם האיגודים היהודיים.
+  - ציטוט: „Gompers, who believed that the only specialized groups to be accepted should be different trade groups, initially opposed the United Hebrew Trades as inherently divisive.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 21 · confirmed
+- **c13** לפי ארכיון הנשים היהודיות, גישתו של גומפרס לאיגודי מקצוע הביאה אותו לעימות עם אבירי העבודה, הארגון המוביל הקודם.
+  - ציטוט: „This approach brought him into conflict with the Knights of Labor (the previous leading labor organization) and later with industrial unionists“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · שורה 4 · confirmed
+- **c54** לפי אנציקלופדיה.קום, בעלי עסקים הקימו את איגוד היצרנים הלאומי (NAM), שניהל נגד הפדרציה קרבות משפטיים מוגדרים-מימון.
+  - ציטוט: „Business owners formed the National Association of Manufacturers (NAM), which fought well-funded legal battles against the AFL and other unions.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 34 · confirmed
+- **c67** לפי EBSCO, ב-8 בדצמבר 1886 כינסו האיגודים כינוס נוסף שכוון ל"פדרציה אמריקנית" של כל האיגודים הלאומיים והבינלאומיים.
+  - ציטוט: „The trade unions then convened another meeting on December 8 for the purpose of drawing “the bonds of unity much closer together between all the trade unions of America”“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · שורה 30 · confirmed
+- **c45** לפי אנציקלופדיה.קום, גומפרס הקים את הפדרציה האמריקנית של העבודה, ארגון של איגודי מקצוע, וכיהן כנשיאהּ ארבעים שנה.
+  - ציטוט: „He founded the American Federation of Labor (AFL), an organization of trade unions, and served as its president for forty years.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 9 · confirmed
+- **c55** לפי אנציקלופדיה.קום, ב-1920 מנתה הפדרציה ארבעה מיליון חברים וגומפרס עדיין עמד בראשה.
+  - ציטוט: „By 1920 the AFL had four million members, and Gompers was still its dedicated leader as well as a national figurehead for the labor movement.“
+  - [Encyclopedia.com, Gompers, L. Samuel](https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel) · שורה 38 · confirmed
+- **c39** לפי מרכז תיאודור רוזוולט, גומפרס כיהן כנשיא הפדרציה מ-1886 עד 1894 ושוב מ-1896 עד מותו ב-1924.
+  - ציטוט: „Gompers served as president of the AFL from 1886 to 1894 and again from 1896 until his death in 1924.“
+  - [Theodore Roosevelt Center, Samuel Gompers](https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers) · שורה 6 · confirmed
+- **c17** לפי The Jewish Press, גומפרס נבחר בוועידת היסוד של הפדרציה לנשיאהּ במשרה מלאה, ונבחר מחדש מדי שנה (פרט ל-1894–95) עד מותו.
+  - ציטוט: „Gompers was elected the AFL’s full-time president at its founding convention and was reelected every year (except for 1894-95) until his death.“
+  - [The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022](https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17) · שורה 2 · confirmed
+- **c78** לפי ספריית הקונגרס, סמואל גומפרס נולד באזור ספיטלפילדס שבלונדון ב-27 בינואר 1850.
+  - ציטוט: „was born in the Spitalfields area of London on January 27, 1850“
+  - [Library of Congress, Inside Adams blog, Samuel Gompers](https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/) · שורה 1 · confirmed
+- **c79** לפי ספריית הקונגרס, גומפרס נפטר ב-13 בדצמבר 1924 בטקסס.
+  - ציטוט: „Gompers died on December 13, 1924 in Texas.“
+  - [Library of Congress, Inside Adams blog, Samuel Gompers](https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/) · שורה 9 · confirmed
+- **c-aud-20261128-4** לפי ארכיון הנשים היהודיות, כבר ב-1886 היה גומפרס סגן נשיא של איגוד יצרני הסיגרים הבינלאומי.
+  - ציטוט: „By 1886, he was a vice-president of the international union“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** וושינגטון די. סי. (מ-1897; קודם לכן ניו יורק ואינדיאנפוליס)
+  - ציטוט: „In 1897, the AFL relocated from Indianapolis, Indiana to Washington D.C.“
+  - [National Park Service, American Federation of Labor Building](https://www.nps.gov/places/american-federation-of-labor-building.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** ארכיון הנשים היהודיות: 50,000 חברים ב-1886
+  - ציטוט: „from 50,000 members in 1886 to nearly 3 million in 1924“
+  - [Jewish Women's Archive, Samuel Gompers](https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** Dictionary of American History: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000
+  - ציטוט: „In all, 42 delegates from 25 labor organizations assembled, claiming to represent over 315,000 members.“
+  - [Dictionary of American History via Encyclopedia.com, American Federation of Labor](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-federation-labor) · audit 2026-11-28 · confirmed
+
+## מקורות (13)
+
+- **src1** U.S. Department of Labor, Hall of Honor: Samuel Gompers · official · https://www.dol.gov/general/aboutdol/hallofhonor/1989_gompers
+- **src2** Jewish Women's Archive, Samuel Gompers · reference · https://jwa.org/teach/livingthelegacy/biographies/gompers-samuel
+- **src3** The Jewish Press, The Jewishness and Zionism of Samuel Gompers, 17.8.2022 · press · https://jewishpress.com/sections/features/features-on-jewish-world/the-jewishness-and-zionism-of-samuel-gompers/2022/08/17
+- **src4** Jewish Currents, The American Federation of Labor · press · https://jewishcurrents.org/the-american-federation-of-labor
+- **src5** Encyclopedia.com, Gompers, L. Samuel · reference · https://encyclopedia.com/social-sciences/news-wires-white-papers-and-books/gompers-l-samuel
+- **src6** EBSCO Research Starters, American Federation of Labor · reference · https://ebsco.com/research-starters/history/american-federation-labor
+- **src7** Theodore Roosevelt Center, Samuel Gompers · reference · https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Samuel-Gompers
+- **src8** U.S. Bureau of Labor Statistics, Monthly Labor Review, November 1981 · official · https://www.bls.gov/opub/mlr/1981/11/art4full.pdf
+- **src9** Samuel Gompers Papers, University of Maryland – AFL founding documents · official · https://gompers.umd.edu/AFL founding.htm
+- **src10** Samuel Gompers Papers project, biography · reference · https://gompers.umd.edu/bio.htm
+- **src11** Library of Congress, Inside Adams blog, Samuel Gompers · official · https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/
+- **src9001** National Park Service, American Federation of Labor Building · official · https://www.nps.gov/places/american-federation-of-labor-building.htm
+- **src9002** Dictionary of American History via Encyclopedia.com, American Federation of Labor · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-federation-labor
+
+## תמונות (4)
+
+- **m1** דיוקן צילום בשחור-לבן של גבר עם משקפיים קטנים ועניבת פפיון, מתוארך ל-1911; לפי תיאור Commons – סמואל גומפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gompers-Samuel-LOC.jpg · Wikimedia Commons · קרדיט: Elmer Chickering · רישיון: Public domain
+- **m2** גבר מבוגר עם משקפיים ועניבת פפיון עומד ליד כיסא בתצלום סטודיו; לפי תיאור Commons – סמואל גומפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gompers%2C_Samuel_LOC_hec.14761.jpg · Wikimedia Commons · קרדיט: Harris &amp; Ewing Collection · רישיון: Public domain
+- **m3** שני גברים בחליפות עומדים ברחוב, אחד בכובע רחב שוליים ואחד בכובע באולר; לפי תיאור Commons – סמואל גומפרס (הפדרציה האמריקנית של העבודה) וג'ון מיטשל (איגוד כורי הפחם המאוחד).
+  - מקור: https://commons.wikimedia.org/wiki/File:Gompers-Mitchell.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m4** שני גברים מבוגרים יושבים על ספה; לפי תיאור Commons – המועמד לנשיאות רוברט לה פולט וסמואל גומפרס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Lafollette-and-gompers-240919.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m5** סרטון של המוזיאון הלאומי להיסטוריה אמריקנית על סמואל גומפרס (1850–1924), שהשתמש באיגודי מקצוע כדי להעצים עובדים. · https://www.youtube.com/watch?v=XdZIUcdiRgw · National Museum of American History
+- **m6** סרטון לימודי של NBC News Learn על עליית איגודי העובדים באמריקה של סוף המאה ה-19, על רקע שעות עבודה ארוכות ושכר נמוך. · https://www.youtube.com/watch?v=2xrnu_7dRrY · NBC News Learn
+- **m7** הסבר של טום ריצ'י על עליית הפדרציה האמריקנית של העבודה בסוף המאה ה-19 כברית של עובדים מיומנים. · https://www.youtube.com/watch?v=BQI_BldZeQk · Tom Richey
+- **m8** סטיבן קופקין מסביר על חייו של גומפרס, מנהיג משפיע של תנועת העבודה האמריקנית. · https://www.youtube.com/watch?v=kzEuc4noNqI · Stephen Koppekin
+- **m9** תיעוד חדשותי של British Pathé משנת 1918 ממנהיג העבודה האמריקני סמואל גומפרס. · https://www.youtube.com/watch?v=Y1sewoTRSOA · British Pathé
+
+## מחלוקות (4)
+
+- כמה שנים עמד גומפרס בראש הפדרציה?
+  - Jewish Currents: 37 שנים ‹c35›
+  - פרויקט כתבי גומפרס: כמעט ארבעים שנה, בין 1886 ל-1924 ‹c4›
+  - אנציקלופדיה.קום: ארבעים שנה ‹c45›
+- כמה חברים היו בפדרציה בשיאה בימי גומפרס?
+  - ארכיון הנשים היהודיות: מ-50,000 ב-1886 לכמעט 3 מיליון ב-1924 ‹c12›
+  - אנציקלופדיה.קום: ארבעה מיליון ב-1920 ‹c55›
+- האם הייתה הפסקה בנשיאותו, ומתי?
+  - מרכז תיאודור רוזוולט: נשיא מ-1886 עד 1894, ושוב מ-1896 עד מותו ‹c39›
+  - ארכיון הנשים היהודיות: כיהן עד מותו, פרט לשנת פגרה אחת ב-1895 ‹c11›
+  - The Jewish Press: נבחר מחדש מדי שנה פרט ל-1894–95 ‹c17›
+- כמה חברים היו בפדרציה בשנת היסוד, 1886?
+  - ארכיון הנשים היהודיות: 50,000 חברים ב-1886 ‹c-aud-20261128-2›
+  - Dictionary of American History: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000 ‹c-aud-20261128-3›
+
+## מה לא נמצא
+
+- לפי EBSCO, ב-8 בדצמבר 1886 כינסו האיגודים כינוס נוסף שכוון ל"פדרציה אמריקנית" של כל האיגודים הלאומיים והבינלאומיים.
+- לפי EBSCO, לפי "ההסכם" שהוצע לאבירי העבודה הם לא יארגנו, בלי הסכמת הפדרציה, מקצועות שיש בהם איגודים, ולא יתערבו בשביתות של חברי הפדרציה, ואבירי העבודה דחו אותו באוקטובר 1886.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): היכן נולד גומפרס? · https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/
+- מחלוקת d5 יושבה (settle 24.11): מתי נפטר גומפרס ב-1924? · https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://gompers.umd.edu/index.htm
+- המקור לא נפתח בהורדה: https://www.govinfo.gov/content/pkg/CRI-1986/html/CRI-1986-AMERICAN-FEDERATION-OF-LABOR.ht
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Samuel-Gompers
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/topic/American-Federation-of-Labor
+- מחלוקת שנרשמה במחקר: Sources differ on his death date: 13.12.1924 (Britannica), 11.12.1924 (Wikipedia) and September 1924 (Roosevelt Center, probably an error).
+- מחלוקת שנרשמה במחקר: Some sources say the AFL was founded in November 1886 and others on 8.12.1886 at the Columbus convention. The Gompers Papers documents point to December.
+- מחלוקת שנרשמה במחקר: Gompers was president from 1886 to 1924 except for 1895, so he was not continuously in office. He is also criticised because the AFL excluded unskilled workers, minorities and women, and because he opposed Chinese immigration.
+- מחלוקת שנרשמה במחקר: The family's origin is given as Amsterdam (Dutch Jewish). Some sources use the surname Gumpertz.

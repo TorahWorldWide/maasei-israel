@@ -1,0 +1,331 @@
+# דף מידע: הרמב״ם סידר את ההלכה היהודית בספר אחד בעברית: משנה תורה, 14 ספרים לפי נושאים
+
+`maimonides-mishneh-torah-code` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c3** לפי Chabad.org, הרמב״ם נולד בסביבות 1135 בקורדובה שבאזור אנדלוסיה בספרד.
+  - ציטוט: „Maimonides was born circa 1135, in Cordoba, in the Andalusia region of Spain.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 2 · confirmed
+- **c72** לפי הספרייה הלאומית של ישראל, הרמב״ם נחשב לאחד מגדולי המהפכנים והמנהיגים היהודים בכל הזמנים.
+  - ציטוט: „is considered one of the greatest Jewish thinkers and leaders of all time“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · שורה 3 · confirmed
+- **c30** לפי Chabad.org, לפני הרמב״ם, כדי לדעת את ההלכה היה צריך ללמוד את התלמוד כולו.
+  - ציטוט: „Prior to Maimonides, in order to know Jewish law, one would have to learn the entire Talmud.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 25 · confirmed
+- **c35** לפי My Jewish Learning, לפי עדותו של הרמב״ם עצמו הוא השקיע עשר שנים של כתיבה ועריכה בלתי פוסקות במשנה תורה, שהושלם ב-1180.
+  - ציטוט: „By his own account, Maimonides invested ten years of incessant drafting, revising, and editing in this tour de force, which was finally completed in 1180.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 16 · confirmed
+- **c40** לפי My Jewish Learning, משנה תורה כולל 14 ספרים המסודרים לפי נושאים וחובקים את כל תחומי ההלכה, מדיני נזיקין ועד עבודת הקודש.
+  - ציטוט: „The Mishneh Torah itself comprises 14 sections, arranged thematically, which encompass the range of Jewish law, from torts to ritual worship.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 21 · confirmed
+- **c43** לפי סטנפורד, הרמב״ם כתב בעברית פשוטה למדי, שאפשר לשלוט בה לאחר מעט לימוד.
+  - ציטוט: „He wrote in a fairly simple Hebrew that could be mastered after some study“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 37 · confirmed
+- **c56** לפי My Jewish Learning, משנה תורה הופץ ברחבי העולם היהודי תוך שנים מפרסומו וזכה לשבחים מיידיים ממקומות רבים.
+  - ציטוט: „The Mishneh Torah was widely disseminated throughout the Jewish world within years of its publication, and it drew immediate praise from many quarters.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 53 · confirmed
+- **c59** לפי My Jewish Learning, ביותר מ-800 השנים מאז חיבורו נותר משנה תורה ללא מתחרה בבהירותו וברוחב היקפו.
+  - ציטוט: „in the more than 800 years since its composition, the Mishneh Torah remains matchless in its lucidity and breadth“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 11 · confirmed
+- **c37** לפי סטנפורד, משנה תורה הושלם בסביבות 1178 ונחשב לקודקס ההלכתי הגדול ביותר שנכתב.
+  - ציטוט: „The resulting law code, known as the Mishneh Torah (Repetition of the Law, completed c. 1178) is considered to be the greatest Jewish law code ever written.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 37 · confirmed
+- **c14** לפי Chabad.org, הרמב״ם התיישב בפוסטאט, היא קהיר העתיקה, ושם חי עד פטירתו.
+  - ציטוט: „Later, he settled in Fustat, today known as Old Cairo, where he lived until his passing.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 7 · confirmed
+- **c63** לפי Chabad.org, באביב 1984 קרא הרבי מליובאוויטש, ר׳ מנחם מנדל שניאורסון, להוסיף ללימוד היומי של כל יהודי לימוד יומי בחיבורי הרמב״ם.
+  - ציטוט: „In the spring of 1984, the Rebbe, Rabbi Menachem Mendel Schneerson, of righteous memory, called for an innovative addition to the daily study schedule“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 36 · confirmed
+- **c4** לפי סטנפורד, אביו מימון היה רב, שופט ומנהיג קהילה בולט, שלמד אצל גדולי חכמי דורו.
+  - ציטוט: „His father Maimon was a prominent rabbi, judge, and communal leader, who had studied with the great rabbinical scholars of his generation.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 13 · confirmed
+- **c5** לפי Chabad.org, אביו של הרמב״ם, מימון, היה צאצא ישיר של דוד המלך ודיין בבית הדין הרבני בעיר.
+  - ציטוט: „His father Maimon, a direct descendant of King David, was a judge in the“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 5 · confirmed
+- **c7** לפי סטנפורד, כשהרמב״ם היה בן כעשר כבשו האלמוחאדים חלק גדול מדרום ספרד, והם לא היו סובלניים בתחילה כלפי יהודים ונוצרים.
+  - ציטוט: „But when he was around ten years old, much of southern Spain was conquered by the Almohads, who were not initially tolerant of Jews and Christians.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 14 · confirmed
+- **c8** לפי הספרייה הלאומית, ב-1148, בעקבות פלישת האלמוחאדים, ברח הרמב״ם עם משפחתו למרוקו.
+  - ציטוט: „In 1148, following the Almohad invasion (Muslim Berbers who came from North Africa), Maimonides and his family fled to Morocco“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · שורה 5 · confirmed
+- **c10** לפי הספרייה הלאומית, יש הטוענים שבתקופה זו המיר הרמב״ם את דתו לאיסלאם כדי להציל את חייו, אך המשיך בסתר לקיים מצוות.
+  - ציטוט: „Some claim that during this period Maimonides converted to Islam to save his life but secretly continued to observe the Jewish commandments.“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · שורה 5 · confirmed
+- **c11** לפי סטנפורד, היסטוריונים ערבים מספרים שמשפחת מימון הומרה בכפייה לאיסלאם, וטענה זו מקובלת על היסטוריונים רבים כיום.
+  - ציטוט: „Arab historians relate that the Maimon family was forcibly converted to Islam, a claim that many historians accept today.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 15 · confirmed
+- **c12** לפי Chabad.org, לא מצא הרמב״ם מקום מתאים בספרד, ועבר עם אביו ואחיו הצעיר דוד לפאס שבמרוקו לחמש שנים.
+  - ציטוט: „Not finding anything suitable in Spain, he and his father and younger brother, David, moved to Fez, Morocco, for five years.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 7 · confirmed
+- **c13** לפי Chabad.org, ב-1165 ביקר הרמב״ם בארץ ישראל ואחר כך עבר לאלכסנדריה שבמצרים.
+  - ציטוט: „In 4925 (1165 C.E.), he visited the land of Israel and then moved to Alexandria, Egypt.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 7 · confirmed
+- **c20** לפי Chabad.org, במצרים פרנס אחיו דוד, סוחר שייבא יהלומים מהודו, את הרמב״ם.
+  - ציטוט: „In Egypt, Maimonides was supported by his brother David, a merchant who imported diamonds from India.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 8 · confirmed
+- **c21** לפי Chabad.org, אביו, אשתו ושניים מבניו של הרמב״ם מתו בתוך שנתיים, החל מ-1166.
+  - ציטוט: „Tragedy befell him when his father, wife and two of his sons died within a span of two years, starting in 1166.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 9 · confirmed
+- **c22** לפי Chabad.org, ב-1171 טבע אחיו דוד כשספינתו טבעה בדרכה להודו.
+  - ציטוט: „Several years later, in 1171, his brother David drowned when his ship sunk en route to India.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 9 · confirmed
+- **c24** לפי סטנפורד, הרמב״ם סירב מטעמי עיקרון לקבל שכר מהקהילה כרב, משום שהאמין שההלכה אוסרת על רבנים לקבל כסף.
+  - ציטוט: „He refused on principle to receive a salary from the community as their rabbi, for he believed that Jewish law forbade rabbis from accepting money.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 44 · confirmed
+- **c25** לפי Chabad.org, ללא תמיכת אחיו החל הרמב״ם לעסוק ברפואה ונאבק לכלכל את עצמו.
+  - ציטוט: „Without the support of his brother, he began practicing medicine and struggled to support himself and“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 10 · confirmed
+- **c26** לפי Chabad.org, בשנות החמישים לחייו מונה הרמב״ם לרופא אישי על ידי אחד מאנשי החצר ואחר כך לרופאו של צלאח א-דין, סולטן מצרים וסוריה.
+  - ציטוט: „Maimonides was appointed as a personal physician by a royal courtier and then to Saladin, the sultan of Egypt and Syria.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 11 · confirmed
+- **c15** לפי Chabad.org, הרמב״ם החל לכתוב את פירוש המשנה בגיל 23 וסיים אותו כעבור שבע שנים, בעת ששהה בפוסטאט (קהיר) שבמצרים.
+  - ציטוט: „He began writing it at the age of 23 and completed it seven years later while living in Fustat (Cairo), Egypt.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 12 · confirmed
+- **c17** לפי Chabad.org, פירוש המשנה נכתב בערבית באותיות עבריות.
+  - ציטוט: „for that reason, the commentary was written in Arabic but with Hebrew lettering.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 17 · confirmed
+- **c18** לפי Chabad.org, פירוש המשנה היה הפירוש הראשון לכל ששת סדרי המשנה, ואפשר לתארו כתמצית של התלמוד הבבלי.
+  - ציטוט: „was a monumental work, the first commentary on all six orders of the Mishnah, and can be described as a synopsis of the Babylonian Talmud“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 12 · confirmed
+- **c19** לפי Chabad.org, פירוש המשנה שימש קרש קפיצה ליצירת המופת של הרמב״ם, משנה תורה.
+  - ציטוט: „This work served as a springboard for his magnum opus, Mishneh Torah.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 12 · confirmed
+- **c32** לפי Chabad.org, כדי ללמוד את הלכות שבת דרך התלמוד היה צריך לחפש בעשרות מסכתות.
+  - ציטוט: „in order to study the laws of Shabbat by exploring the Talmud, one needs to search through tens of tractates“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 26 · confirmed
+- **c31** לפי Chabad.org, הכרעות התלמוד ופירושיו לא היו מסודרים באופן אנציקלופדי והגיוני מוקפד, ולכן המחקר בהם היה קשה ביותר.
+  - ציטוט: „were not organized in a strictly encyclopedic, logical fashion, making research extremely taxing“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 26 · confirmed
+- **c34** לפי My Jewish Learning, הרמב״ם ציין שטלטולי החיים בגולה מנעו מחכמים והדיוטות כאחד להבין את הספרות התלמודית העצומה.
+  - ציטוט: „the trials and tribulations of life in the Diaspora had deprived scholars and laymen alike of the ability to understand and assimilate the vast talmudic literature“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 18 · confirmed
+- **c29** לפי Chabad.org, הרמב״ם סבר שעיקרי התורה שבעל פה הולכים ונשכחים, ולכן הגיע הזמן לכתוב חיבור סמכותי.
+  - ציטוט: „Maimonides felt that the key tenets of the Oral Law were fading from memory, and therefore the time was ripe to set pen to paper and compose an authoritative work.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 17 · confirmed
+- **c36** לפי סטנפורד, לאחר סיום פירוש המשנה עמל הרמב״ם יומם ולילה עשר שנים על חיבור קודקס הלכתי מקיף.
+  - ציטוט: „After completing his Commentary on the Mishnah, Maimonides worked night and day for ten years to compose his own comprehensive law code.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 37 · confirmed
+- **c28** לפי Chabad.org, בגיל 42, בעודו עובד על משנה תורה, מונה הרמב״ם לנגיד של הקהילה היהודית במצרים.
+  - ציטוט: „At the age of 42, while still working on the Mishneh Torah, Maimonides was appointed Nagid of the Egyptian Jewish community.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 25 · confirmed
+- **c49** לפי My Jewish Learning, בכתיבת משנה תורה השמיט הרמב״ם במכוון ציטוטי מקורות והסיר כל עקבות של ויכוח תלמודי.
+  - ציטוט: „In drafting the Mishneh Torah, Maimonides purposefully omitted bibliographic citations and excised all traces of talmudic debate.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 48 · confirmed
+- **c44** לפי Chabad.org, משנה תורה הוא החיבור היחיד שהרמב״ם חיבר בעברית.
+  - ציטוט: „Most of the opposition was aimed at Mishneh Torah, the only work he composed in Hebrew.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 36 · confirmed
+- **c38** לפי Chabad.org, משנה תורה הוא חיבור בן ארבעה עשר כרכים, קודיפיקציה הגיונית ושיטתית של ההלכה היהודית.
+  - ציטוט: „The fourteen volume work is a logical systematic codification of Jewish law.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 24 · confirmed
+- **c41** לפי Chabad.org, הרמב״ם היה הראשון שמיין את כל התורה שבעל פה.
+  - ציטוט: „Maimonides was the first one to index the entire body of Oral Law“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 27 · confirmed
+- **c42** לפי Chabad.org, הרמב״ם מבאר באופן שיטתי, ברור ותמציתי את ההלכה למעשה, ללא המשא ומתן המסובך האופייני לתלמוד.
+  - ציטוט: „He systematically explains the bottom line of halacha in a clear and concise manner, free of the tangled back-and-forth characteristic of the Talmud.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 17 · confirmed
+- **c45** לפי My Jewish Learning, משנה תורה כולל תחומי הלכה שאינם נוהגים בתקופה שאחרי החורבן או מחוץ לארץ ישראל, כמו הלכות קורבנות וחקלאות.
+  - ציטוט: „a striking feature of the Mishneh Torah, which was presumably intended as a guide to practical knowledge and observance, is the inclusion of entire realms of halakha not applicable in the post-Temple era“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 47 · confirmed
+- **c47** לפי סטנפורד, הרמב״ם מורה בחיבורו אילו מזונות לאכול ואילו להימנע מהם, מתי להתעמל, וכיצד לחיות חיים בריאים.
+  - ציטוט: „Maimonides tells his readers what foods to eat and what foods to avoid, when to exercise and when not to exercise, and in general, how to live a healthy life.“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · שורה 42 · confirmed
+- **c48** לפי My Jewish Learning, הרמב״ם ראה בחיבורו ספרייה של לימוד יהודי והציע שמי שילמד אותו לא יזדקק לספרים אחרים.
+  - ציטוט: „He envisioned his work as a library of Jewish scholarship and suggested that one who studied his code would have no need of consulting other books.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 46 · confirmed
+- **c51** לפי My Jewish Learning, בספר המצוות מנה הרמב״ם את 613 המצוות המסורתיות שבתורה וחילק אותן למצוות עשה ולא תעשה.
+  - ציטוט: „In Sefer Ha-Mitzvot, Maimonides enumerates the traditional 613 mitzvot of the Torah, dividing them into positive and negative precepts“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 19 · confirmed
+- **c69** לפי Chabad.org, בספריית בודליאן באוקספורד שמור כתב יד (Huntington 80) של שני הספרים הראשונים של משנה תורה, מדע ואהבה.
+  - ציטוט: „Additionally, the Bodleian Library in Oxford contains a manuscript (known as Huntington 80) of the first two volumes of Mishneh Torah, Madda, and Ahava.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 39 · confirmed
+- **c57** לפי My Jewish Learning, משנה תורה עורר כתיבת פירושים רבים יותר מכמעט כל חיבור הלכתי אחר.
+  - ציטוט: „the Mishneh Torah inspired the composition of more commentaries than almost any other piece of halakhic literature.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 54 · confirmed
+- **c58** לפי My Jewish Learning, משנה תורה לא הפך לקודקס מכריע ולא דחק את הקלאסיקות, אך שינה ללא ספק את נוף לימוד ההלכה ויישומה.
+  - ציטוט: „Although the Mishneh Torah did not achieve the status of a definitive code or displace the classics of Jewish scholarship, it undeniably changed the landscape of halakhic study and practice.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 55 · confirmed
+- **c62** לפי הספרייה הלאומית, השפעת הרמב״ם על ההלכה הספרדית הייתה עצומה והוא מוערץ גם בקרב יהודי אשכנז, אף שחלקם חלקו עליו.
+  - ציטוט: „His influence on Sephardi Halakha was immense and he is revered among Ashkenazi Jews as well, even though some disagreed with him.“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · שורה 10 · confirmed
+- **c64** לפי Chabad.org, הצעת הרבי ללימוד יומי ברמב״ם התקבלה בהתלהבות על ידי עשרות אלפים.
+  - ציטוט: „This suggestion was enthusiastically accepted by tens of thousands“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 37 · confirmed
+- **c65** לפי Chabad.org, בתי חולים ובתי ספר רבים ברחבי העולם נקראים על שם הרמב״ם.
+  - ציטוט: „Today, many hospitals and schools across the globe are named after Maimonides“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 2 · confirmed
+- **c67** לפי הספרייה הלאומית, הרמב״ם נפטר ב-1204 בגיל 69 ונקבר בטבריה לפי בקשתו.
+  - ציטוט: „He died in 1204 at the age of 69. At his request, he was buried in Tiberias.“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · שורה 6 · confirmed
+- **c66** לפי Chabad.org, קברו של הרמב״ם בטבריה הוא עד היום יעד לתפילה ולתחנונים.
+  - ציטוט: „To this day, his resting place is a destination for prayer and supplication“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 54 · confirmed
+- **c52** לפי My Jewish Learning, הרמב״ם נתקל בהתנגדות עזה לפרסום משנה תורה, בעיקר בגלל שיטתו ההלכתית החדשנית.
+  - ציטוט: „Maimonides encountered fierce opposition to his publication of the Mishneh Torah, mainly in response to its innovative halakhic methodology.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 50 · confirmed
+- **c53** לפי My Jewish Learning, הראב״ד מפוסקייר היה המתנגד הנלהב ביותר של הרמב״ם.
+  - ציטוט: „Rabbi Abraham ben David (RaBaD) of Posquières was his most passionate opponent;“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 51 · confirmed
+- **c54** לפי My Jewish Learning, אחרים האשימו את הרמב״ם בניסיון להחליף את התלמוד ובהחלשת שרשרת המסורת.
+  - ציטוט: „Others accused Maimonides of attempting to supplant the Talmud and of weakening the chain of tradition.“
+  - [My Jewish Learning, The Mishneh Torah](https://www.myjewishlearning.com/article/the-mishneh-torah/) · שורה 51 · confirmed
+- **c55** לפי Chabad.org, מבקריו סברו שהרחיק לכת בהעלאת התורה שבעל פה על הכתב ופגע בקהלו בכך שלא הביא את מקורות פסקיו.
+  - ציטוט: „His critics felt that he had gone too far in transcribing and elucidating the Oral Law, and had done a disservice to his audience by not supplying the sources for his rulings.“
+  - [Chabad.org, 20 Maimonides Facts You Should Know](https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm) · שורה 36 · confirmed
+- **c6** לפי Chabad.org, כשהיה בן שלוש עשרה נאלצה משפחתו לברוח מקורדובה כשכת איסלאמית קנאית השתלטה על העיר.
+  - ציטוט: „At the age of thirteen, his family was forced to flee Cordoba when a fanatic Islamic sect took control of the city“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 6 · confirmed
+- **c16** לפי Chabad.org (מאמר הביוגרפיה), בשנות העשרים לחייו החל הרמב״ם לכתוב את פירושיו למשנה, ואותם סיים כעשר שנים אחר כך.
+  - ציטוט: „In his mid-20s, he began authoring numerous volumes on the Mishnah, which he completed around ten years later.“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 17 · confirmed
+- **c-aud-20261128-7** Chabad.org: ב-1171
+  - ציטוט: „in 1171, his brother David drowned“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** סטנפורד: ב-1177
+  - ציטוט: „drowned on one of his business voyages in 1177“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** Chabad.org: כן, אחרי שמונה לרופא אישי של אחד מאנשי החצר, הוא מונה לרופאו של צלאח א-דין
+  - ציטוט: „then to Saladin, the sultan of Egypt and Syria“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** סטנפורד: לא, הוא לא היה הרופא האישי של צלאח א-דין, אלא אחד הרופאים שטיפלו במשפחתו ובשריו
+  - ציטוט: „one of the physicians who treated“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · audit 2026-11-28 · confirmed
+- **c2026112813** לפי Chabad.org, הרמב״ם נולד בקורדובה שבספרד בי״ד בניסן, ערב פסח, שנת ד׳תתצ״ה (1135).
+  - ציטוט: „Moshe was born in Cordoba, Spain, on the 14th of Nissan (the eve of Passover) of the year 4895“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · שורה 5 · confirmed
+- **c-aud-20261128-1** Chabad.org: בי״ד בניסן ד׳תתצ״ה (1135), לפי המסורת המקובלת
+  - ציטוט: „on the 14th of Nissan (the eve of Passover) of the year 4895“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה לפילוסופיה של סטנפורד: ב-1138
+  - ציטוט: „born to a distinguished family in Cordova, Spain in 1138“
+  - [Stanford Encyclopedia of Philosophy, Maimonides](https://plato.stanford.edu/entries/maimonides/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** הרמב״ם עצמו, בקולופון לפירוש המשנה כפי שמביאה ישיבת הר עציון: הוא היה בן שלושים בשנת 1479 לשטרות (1168), כלומר נולד בסביבות 1138
+  - ציטוט: „I completed it in Egypt when I was thirty years old in the year 1479 of the Seleucid era“
+  - [Yeshivat Har Etzion (VBM), The Life of Maimonides and His Halakhic Works](https://etzion.org.il/en/philosophy/great-thinkers/rambam/life-maimonides-and-his-halakhic-works) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** הספרייה הלאומית: בן 69
+  - ציטוט: „He died in 1204 at the age of 69“
+  - [הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon)](https://nli.org.il/en/discover/judaism/figures/maimonides) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד ב-1138, כלומר מת בגיל 66 בערך
+  - ציטוט: „born to a distinguished family in Cordova, Spain in 1138“
+  - [Stanford Encyclopedia of Philosophy, Maimonides](https://plato.stanford.edu/entries/maimonides/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** Chabad.org: ב-1171
+  - ציטוט: „in 1171, his brother David drowned“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** סטנפורד: ב-1177
+  - ציטוט: „drowned on one of his business voyages in 1177“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-8** ספריית פוזן: בסביבות 1177
+  - ציטוט: „Around the year 1177, David died while abroad“
+  - [The Posen Library of Jewish Culture and Civilization](https://www.posenlibrary.com/node/12460) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-9** Chabad.org: כן, אחרי שמונה לרופא אישי של אחד מאנשי החצר, הוא מונה לרופאו של צלאח א-דין
+  - ציטוט: „then to Saladin, the sultan of Egypt and Syria“
+  - [Chabad.org, Maimonides: His Life and Works](https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-10** סטנפורד: לא, הוא לא היה הרופא האישי של צלאח א-דין, אלא אחד הרופאים שטיפלו במשפחתו ובשריו
+  - ציטוט: „one of the physicians who treated“
+  - [Stanford, Maimonides texts](https://bartholomew.stanford.edu/authors/maimonidestext.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-11** ישיבת הר עציון: הוא היה הרופא האישי של הווזיר אל-פאדל
+  - ציטוט: „personal physician of the vizier al-Fadil“
+  - [Yeshivat Har Etzion (VBM), The Life of Maimonides and His Halakhic Works](https://etzion.org.il/en/philosophy/great-thinkers/rambam/life-maimonides-and-his-halakhic-works) · audit 2026-11-28 · confirmed
+- **c2026112814** היקף: 14 ספרים, 83 נושאים, 1,000 פרקים
+  - ציטוט: „The 14 Books of Mishneh Torah comprise 83 layers of Law and 1000 chapters.“
+  - [Chabad Research: Maimonides articles and projects](https://chabadresearch.net/articles/maimonides) · שורה 20 · confirmed
+- **c2026112815** הוא רצה לכתוב גם ספר מקורות, אך הדבר לא עלה בידו.
+  - ציטוט: „Sadly, Maimonides never was able to publish such a supplemental work.“
+  - [The Jewish Link: Two Interesting Letters from Maimonides](https://jewishlink.news/two-interesting-letters-from-maimonides/) · שורה 16 · confirmed
+- **c2026112816** יש בו 14 ספרים, 83 נושאים ו-1,000 פרקים.
+  - ציטוט: „The 14 Books of Mishneh Torah comprise 83 layers of Law and 1000 chapters.“
+  - [Chabad Research: Maimonides articles and projects](https://chabadresearch.net/articles/maimonides) · שורה 20 · confirmed
+
+## מקורות (10)
+
+- **src1** Chabad.org, 20 Maimonides Facts You Should Know · organisation · https://www.chabad.org/library/article_cdo/aid/5753268/jewish/20-Maimonides-Facts-You-Should-Know.htm
+- **src2** הספרייה הלאומית, Maimonides (Rabbi Moses Ben Maimon) · official · https://nli.org.il/en/discover/judaism/figures/maimonides
+- **src3** Chabad.org, Maimonides: His Life and Works · organisation · https://www.chabad.org/library/article_cdo/aid/75991/jewish/Maimonides-His-Life-and-Works.htm
+- **src4** My Jewish Learning, The Mishneh Torah · press · https://www.myjewishlearning.com/article/the-mishneh-torah/
+- **src5** Stanford, Maimonides texts · reference · https://bartholomew.stanford.edu/authors/maimonidestext.html
+- **src9001** Stanford Encyclopedia of Philosophy, Maimonides · reference · https://plato.stanford.edu/entries/maimonides/
+- **src9002** Yeshivat Har Etzion (VBM), The Life of Maimonides and His Halakhic Works · organisation · https://etzion.org.il/en/philosophy/great-thinkers/rambam/life-maimonides-and-his-halakhic-works
+- **src9003** The Posen Library of Jewish Culture and Civilization · book · https://www.posenlibrary.com/node/12460
+- **src9004** Chabad Research: Maimonides articles and projects · organisation · https://chabadresearch.net/articles/maimonides
+- **src9005** The Jewish Link: Two Interesting Letters from Maimonides · press · https://jewishlink.news/two-interesting-letters-from-maimonides/
+
+## תמונות (10)
+
+- **m1** פסל ברונזה של הרמב״ם יושב ומחזיק ספר, בקורדובה עיר הולדתו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Maim%C3%B2nides.jpg · Wikimedia Commons · קרדיט: No machine-readable author provided. Makinal~commonswiki assumed (based on copyright claims). · רישיון: CC BY-SA 3.0
+- **m2** כיסוי קבר שעליו כתובת בעברית, ובה השם משה בן מימון, מעל קברו של הרמב״ם בטבריה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Tomb_marker_of_Rabbi_Moses_ben_Maimon.jpg · Wikimedia Commons · קרדיט: Davidbena · רישיון: CC BY-SA 4.0
+- **m3** גלויה ישנה עם איור בשחור־לבן של הרמב״ם חבוש מצנפת וזקן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Postcard_portrait_of_Maimonides_by_Meir_Kunstadt%2C_early_1900s.jpg · Wikimedia Commons · קרדיט: Meir Kunstadt · רישיון: Public domain
+- **m4** מבנה לבן בצורת אוהל מעל קברו של הרמב״ם בטבריה, ובו שלט הכוונה לקבר.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A7%D7%91%D7%A8_%D7%94%D7%A8%D7%9E%D7%91%D7%9D_Maimonides_tomb.jpg · Wikimedia Commons · קרדיט: שי2 · רישיון: CC BY-SA 4.0
+- **m5** הדפס דיוקן של הרמב״ם חבוש מצנפת, עם כיתוב בעברית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Moses_Maimonides._Photogravure._Wellcome_V0003789.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m6** קברו של הרמב״ם בטבריה, ארון מכוסה בד כהה, ולידו אדם יושב וקורא.
+  - מקור: https://commons.wikimedia.org/wiki/File:20230627TEVARIARAMBAM.jpg · Wikimedia Commons · קרדיט: Moriah Levin · רישיון: CC BY-SA 4.0
+- **m7** ציור צבעי מודרני של הרמב״ם עם מצנפת ירוקה וסגולה, מאת הילה בן יצחק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rambam_Rabbi_Moshe_Ben_Maimon_Maimonides.jpg · Wikimedia Commons · קרדיט: הילה בן יצחק · רישיון: CC BY-SA 4.0
+- **m8** כתב יד מאויר של משנה תורה, שהועתק בספרד וצויר בפרוג'ה בסביבות 1400.
+  - מקור: https://commons.wikimedia.org/wiki/File:Spanish_Mishneh_Torah_manuscript.jpg · Wikimedia Commons · קרדיט: Maimonides (text); Isaac (copist), Matteo di Ser Cambio (illumination) · רישיון: Public domain
+- **m9** דף מאויר מכתב יד של הספר הראשון במשנה תורה, מדרום גרמניה, 1310.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishneh_Torah%2C_manuscript.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m10** עמודים מצוירים בזהב וכחול מכתב יד של משנה תורה, בצילום של העתק מוצג.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg · Wikimedia Commons · קרדיט: Maimonides (text); Mateo da Cambio (illumination) · רישיון: Public domain
+
+## סרטונים (4)
+
+- **m11** פרק בסדרה "הנשר הגדול" של כאן 11 על חיי הרמב״ם במצרים ועל חיבור משנה תורה. · https://www.youtube.com/watch?v=NsZ8xyeaEk4 · כאן 11 - תאגיד השידור הישראלי
+- **m12** סרטון של Chabad.org המסביר מיהו הרמב״ם ומדוע משנה תורה נחשב לספר שכל יהודי צריך להכיר. · https://www.youtube.com/watch?v=dpMkdjYKCj8 · Chabad.org
+- **m13** תוכנית של הידברות לקראת הילולת הרמב״ם, על חייו, על קברו בישראל ועל הכינוי "הנשר הגדול". · https://www.youtube.com/watch?v=kU1Do142Tb4 · הידברות
+- **m15** סרטון של JewishHistoryDotOrg על סיפור חייו של הרמב״ם, מלידתו בקורדובה ובריחתו מפני האלמוחאדים. · https://www.youtube.com/watch?v=mrW8sork1yw · JewishHistoryDotOrg
+
+## מחלוקות (9)
+
+- בן כמה היה הרמב״ם כשהאלמוחאדים הגיעו והמשפחה ברחה?
+  - Chabad.org: המשפחה נאלצה לברוח מקורדובה כשהיה בן שלוש עשרה ‹c6›
+  - סטנפורד: האלמוחאדים כבשו חלק גדול מדרום ספרד כשהיה בן כעשר ‹c7›
+- כמה זמן נמשכה כתיבת פירוש המשנה?
+  - Chabad.org (מאמר "20 עובדות"): שבע שנים, והוא סיים אותו בפוסטאט ‹c15›
+  - Chabad.org (מאמר הביוגרפיה): כעשר שנים ‹c16›
+- מתי הושלם משנה תורה?
+  - My Jewish Learning: ב-1180 ‹c35›
+  - סטנפורד: בסביבות 1178 ‹c37›
+- באיזו שנה טבע דוד, אחיו של הרמב״ם?
+  - Chabad.org: ב-1171 ‹c-aud-20261128-7›
+  - סטנפורד: ב-1177 ‹c-aud-20261128-8›
+- האם הרמב״ם היה רופאו של צלאח א-דין?
+  - Chabad.org: כן, אחרי שמונה לרופא אישי של אחד מאנשי החצר, הוא מונה לרופאו של צלאח א-דין ‹c-aud-20261128-10›
+  - סטנפורד: לא, הוא לא היה הרופא האישי של צלאח א-דין, אלא אחד הרופאים שטיפלו במשפחתו ובשריו ‹c-aud-20261128-11›
+- באיזו שנה נולד הרמב״ם?
+  - Chabad.org: בי״ד בניסן ד׳תתצ״ה (1135), לפי המסורת המקובלת ‹c-aud-20261128-1›
+  - האנציקלופדיה לפילוסופיה של סטנפורד: ב-1138 ‹c-aud-20261128-2›
+  - הרמב״ם עצמו, בקולופון לפירוש המשנה כפי שמביאה ישיבת הר עציון: הוא היה בן שלושים בשנת 1479 לשטרות (1168), כלומר נולד בסביבות 1138 ‹c-aud-20261128-3›
+- בן כמה היה הרמב״ם במותו ב-1204?
+  - הספרייה הלאומית: בן 69 ‹c-aud-20261128-4›
+  - האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד ב-1138, כלומר מת בגיל 66 בערך ‹c-aud-20261128-5›
+- באיזו שנה טבע דוד, אחיו של הרמב״ם?
+  - Chabad.org: ב-1171 ‹c-aud-20261128-6›
+  - סטנפורד: ב-1177 ‹c-aud-20261128-7›
+  - ספריית פוזן: בסביבות 1177 ‹c-aud-20261128-8›
+- האם הרמב״ם היה רופאו של צלאח א-דין?
+  - Chabad.org: כן, אחרי שמונה לרופא אישי של אחד מאנשי החצר, הוא מונה לרופאו של צלאח א-דין ‹c-aud-20261128-9›
+  - סטנפורד: לא, הוא לא היה הרופא האישי של צלאח א-דין, אלא אחד הרופאים שטיפלו במשפחתו ובשריו ‹c-aud-20261128-10›
+  - ישיבת הר עציון: הוא היה הרופא האישי של הווזיר אל-פאדל ‹c-aud-20261128-11›
+
+## מה לא נמצא
+
+- המקורות לא מוסרים באיזו שנה בדיוק התחיל הרמב״ם לכתוב את משנה תורה, רק את שנת ההשלמה ואת משך הכתיבה
+- לא ברור אם משפחת הרמב״ם אכן הומרה לאיסלאם
+
+## הערות מהדרך
+
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 15 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Moses-Maimonides
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://he.wikisource.org/wiki/רמב"ם_הקדמה_למשנה_תורה_(מסירת_תורה_שבעל_פה)
+- בחילוץ: 3 מתוך 72 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: תאריך סיום הכתיבה אינו אחיד: 1180 בכמה מקורות, ובאחרים כ-1175 או טווח של 1170–1180.
+- מחלוקת שנרשמה במחקר: התיאור 'הקודקס הראשון' שנוי במחלוקת. היו לפניו קודקסים הלכתיים כמו הלכות גדולות והלכות פסוקות, והחידוש בספרו הוא ההיקף והשיטתיות.
+- מחלוקת שנרשמה במחקר: חלק מהספר, ובעיקר 'בעברית ברורה', נכתב בעברית משנאית. הספר זכה לביקורת, בעיקר מהראב״ד ומחכמי ספרד, על השמטת המקורות.

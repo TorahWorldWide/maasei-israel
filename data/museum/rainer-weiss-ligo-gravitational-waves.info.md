@@ -1,0 +1,316 @@
+# דף מידע: ריינר וייס ברח מהנאצים כילד, הגה את LIGO, והגלאי קלט לראשונה גלי כבידה
+
+`rainer-weiss-ligo-gravitational-waves` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (76)
+
+- **c36** לפי MIT News, וייס חלק את פרס נובל בפיזיקה על עבודה זו ב-2017.
+  - ציטוט: „He shared the Nobel Prize in Physics for this work in 2017.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 7 · confirmed
+- **c73** לפי MIT News, פרופ' גלות מדעית: וייס, שנולד בברלין ב-1932, ברח עם משפחתו מגרמניה הנאצית לפראג ומשם היגר לניו יורק.
+  - ציטוט: „The young family fled Nazi Germany to Prague and then emigrated to New York City“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 23 · confirmed
+- **c61** לפי JTA ב-2017, וייס נולד בברלין לאם לא-יהודייה ולאב יהודי.
+  - ציטוט: „Weiss, 85, was born in Berlin to a non-Jewish mother and a Jewish father.“
+  - [Jewish Journal, Scientist who fled Nazis among Nobel Prize physics winners, 2017](https://jewishjournal.com/culture/225355/scientist-fled-nazis-among-nobel-prize-physics-winners/) · שורה 12 · confirmed
+- **c2** לפי אתר פרס נובל, אביו של וייס היה ממוצא יהודי, והמשפחה ברחה מהנאציזם לארצות הברית.
+  - ציטוט: „His father was of Jewish descent, and the family fled Nazism to the United States.“
+  - [NobelPrize.org, Rainer Weiss facts, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/facts/) · שורה 32 · confirmed
+- **c12** וייס סיפר שהמשפחה הגיעה לארצות הברית בינואר 1939 ונחתה בניו יורק.
+  - ציטוט: „The family came to the United States in January 1939, landing in New York.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 3 · confirmed
+- **c24** וייס סיפר שב-1966 התבקש ללמד קורס מתקדם ביחסות כללית.
+  - ציטוט: „In 1966 I was asked to teach a graduate general relativity course.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 29 · confirmed
+- **c37** לפי MIT News, לפני חמישה עשורים רעיון המכשיר היה תרגיל בכיתה ב-MIT שהגה וייס.
+  - ציטוט: „five decades ago, the instrument concept was an MIT class exercise conceived by Weiss.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 14 · confirmed
+- **c35** לפי MIT News, וייס הגה את LIGO לגילוי אדוות במרחב-זמן הידועות כגלי כבידה.
+  - ציטוט: „Weiss conceived of the Laser Interferometer Gravitational-Wave Observatory (LIGO) for detecting ripples in space-time known as gravitational waves“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 7 · confirmed
+- **c30** לפי מאמר הגילוי, ב-14 בספטמבר 2015 שני גלאי LIGO צפו בו-זמנית באות גלי כבידה חולף.
+  - ציטוט: „On September 14, 2015 at 09:50:45 UTC the two detectors of the Laser Interferometer Gravitational-Wave Observatory simultaneously observed a transient gravitational-wave signal.“
+  - [Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016](https://arxiv.org/abs/1602.03837) · שורה 3 · confirmed
+- **c31** לפי מאמר הגילוי, זו הגילוי הישיר הראשון של גלי כבידה והתצפית הראשונה במיזוג של זוג חורים שחורים.
+  - ציטוט: „This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.“
+  - [Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016](https://arxiv.org/abs/1602.03837) · שורה 3 · confirmed
+- **c42** לפי MIT News, לאחר תמיכת הקרן הלאומית למדע, LIGO החלה בנייה באמצע שנות ה-90 בהנפורד שבוושינגטון ובליווינגסטון שבלואיזיאנה.
+  - ציטוט: „After receiving support from the National Science Foundation, LIGO broke ground in the mid-1990s, constructing interferometric detectors in Hanford, Washington, and in Livingston, Louisiana.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 17 · confirmed
+- **c25** וייס סיפר שאותו קורס ביחסות כללית הוליד ניסוי מחשבתי שהפך ב-1972 לניסוי אמיתי לגילוי גלי כבידה ממקורות אסטרונומיים.
+  - ציטוט: „The same graduate course in general relativity led to a gedanken experiment which became a real experiment in 1972 to try to detect gravitational waves from astronomical sources.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 38 · confirmed
+- **c53** לפי הניו יורק טיימס, וייס השיג מימון מ-MIT לבניית אב-טיפוס קטן ב-1972.
+  - ציטוט: „Dr. Weiss secured enough funding from M.I.T. to build a small-scale prototype in 1972.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 15 · confirmed
+- **c1** לפי אתר פרס נובל, ריינר וייס נולד בברלין; אביו היה רופא ופסיכואנליטיקאי ואמו שחקנית.
+  - ציטוט: „Rainer Weiss was born in Berlin, where his father was a doctor and psychoanalyst and his mother an actress.“
+  - [NobelPrize.org, Rainer Weiss facts, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/facts/) · שורה 32 · confirmed
+- **c8** וייס סיפר באוטוביוגרפיה שאביו בא ממשפחה יהודית-גרמנית אמידה בברלין, בעלת קשרים למשפחת ראתנאו.
+  - ציטוט: „My father came from a well-off German Jewish family in Berlin with connections to the Rathenau family“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 1 · confirmed
+- **c60** לפי הניו יורק טיימס, אביו של וייס, שהיה יהודי, נחטף בידי הנאצים זמן קצר לפני לידתו.
+  - ציטוט: „Just before Rainer was born, his father, who was Jewish, was abducted by the Nazis.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 28 · confirmed
+- **c9** וייס סיפר שלאביו היו קשיים עם חדירת נאצים לבית החולים שבו עבד.
+  - ציטוט: „My father had gotten into difficulties with Nazis infiltrators at his hospital“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 2 · confirmed
+- **c10** וייס סיפר שרגע מכריע היה בספטמבר 1938, כשצ'מברליין העניק את הסודטים להיטלר ופתח למעשה את צ'כוסלובקיה לנאצים.
+  - ציטוט: „A critical moment came in September of 1938 when Chamberlain gave Sudetenland to Hitler and effectively opened Czechoslovakia to the Nazis.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 2 · confirmed
+- **c11** וייס סיפר שמשפחת סטיקס מסנט לואיס ערבה כספית לכעשרת אלפים יהודים בעלי מקצועות חופשיים, כדי שיוכלו להיכנס לארצות הברית.
+  - ציטוט: „We were extremely lucky in gaining the support of the Stix family of St Louis who gave bond for about ten thousand Jews who were professionals to gain favored entry to the United States.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 2 · confirmed
+- **c13** וייס סיפר שלאביו לקח כארבע שנים לעבור את בחינות מדינת ניו יורק להסמכה כרופא.
+  - ציטוט: „It took my father about 4 years to pass the New York State examinations to practice as a medical doctor.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 3 · confirmed
+- **c14** וייס סיפר שבנעוריו הרוויח מעט כסף מתיקון מכשירי רדיו ומכשירי אלקטרוניקה אחרים.
+  - ציטוט: „I made pocket change by fixing radios and other broken electronics.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 5 · confirmed
+- **c15** וייס סיפר ש-MIT קיבל אותו כסטודנט שנה ראשונה ב-1950.
+  - ציטוט: „MIT accepted me as a Freshman in 1950.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 8 · confirmed
+- **c17** וייס סיפר שבאביב 1953 הפך לטכנאי אלקטרוניקה במעבדת הקרן האטומית של פרופ' ג'רולד זכריאס ב-MIT.
+  - ציטוט: „In the spring of 1953 I became an electronics technician in the Atomic Beam Laboratory of Physics Professor Jerrold Zacharias“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 13 · confirmed
+- **c18** וייס סיפר ששעון הצזיום שפותח במעבדה שווק מסחרית ונעשה תקן הזמן של לשכת התקנים.
+  - ציטוט: „The clock was commercialized by the National Company and then became the standard of time for the Bureau of Standards“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 14 · confirmed
+- **c21** וייס סיפר שרצה לעבוד עם פרופ' רוברט דיקי בפרינסטון, שהתעניין בכבידה.
+  - ציטוט: „but I wanted to work with Professor Robert Dicke at Princeton who had become interested in gravitation“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 23 · confirmed
+- **c22** וייס סיפר שהניסוי בפרינסטון לא הצליח, אך שנתיים בפרינסטון היו חשובות מאוד להתפתחותו המדעית.
+  - ציטוט: „Even though the experiment was unsuccessful, the two years at Princeton were profoundly important in my scientific development.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 25 · confirmed
+- **c23** לפי האוטוביוגרפיה של וייס, ב-1965 הזמין אותו זכריאס לחזור ל-MIT כחבר סגל במחלקה לפיזיקה.
+  - ציטוט: „In 1965 Jerrold invited me to come back to MIT as a faculty member in the Physics department“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 26 · confirmed
+- **c70** לפי MIT News, וייס הצטרף לסגל הפיזיקה של MIT ב-1964.
+  - ציטוט: „A member of the MIT physics faculty since 1964, Weiss was known as a committed mentor and teacher, as well as a dedicated researcher.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 10 · confirmed
+- **c20** וייס סיפר שאשתו רבקה הייתה פיזיולוגית של צמחים בהרווארד.
+  - ציטוט: „My wife, Rebecca, was a plant physiologist at Harvard“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 22 · confirmed
+- **c49** לפי הניו יורק טיימס, בשנות ה-60 המאוחרות, בהוראת קורס ביחסות כללית ב-MIT, וייס, אמריקאי יליד גרמניה, שרטט לראשונה את הרעיון שהפך לפרויקט LIGO.
+  - ציטוט: „Dr. Weiss, a German-born American, was teaching a course in general relativity at M.I.T. in the late 1960s when he first sketched out the idea that would become the LIGO project.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 10 · confirmed
+- **c39** וייס אמר ל-MIT News ב-2017 שהרעיון הראשוני נבע מהשאלה מהו הדבר הפשוט ביותר שיראה לסטודנטים השפעה של גל כבידה.
+  - ציטוט: „What's the simplest thing I can think of to show these students that you could detect the influence of a gravitational wave?“
+  - [Space.com, Nobel prize winner and gravitational wave pioneer Rainer Weiss dies at 92, 2025](https://www.space.com/astronomy/nobel-prize-winner-and-gravitational-wave-pioneer-rainer-weiss-dies-at-92) · שורה 13 · confirmed
+- **c7** לפי אתר פרס נובל, גלי כבידה הם כמו אדוות במרחב-זמן ארבע-ממדי, המתרחשות כשעצמים בעלי מסה מאיצים.
+  - ציטוט: „These are like ripples in a four-dimensional spacetime that occur when objects with mass accelerate.“
+  - [NobelPrize.org, Rainer Weiss facts, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/facts/) · שורה 34 · confirmed
+- **c51** לפי הניו יורק טיימס, וייס שיער שגלי כבידה מותחים ודוחסים את המרחב, ותכנן מכשיר שימדוד את ההפרעות האלה.
+  - ציטוט: „Knowing that the waves should stretch and squeeze space as they traveled through it, he envisioned a device that would measure those disruptions.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 12 · confirmed
+- **c6** לפי אתר פרס נובל, בגלאי משתמשים בטכנולוגיית לייזר כדי למדוד שינויים קטנים באורך שנגרמים מגלי כבידה.
+  - ציטוט: „In this detector laser technology is used to measure small changes in length caused by gravitational waves.“
+  - [NobelPrize.org, Rainer Weiss facts, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/facts/) · שורה 34 · confirmed
+- **c26** וייס סיפר שבין 1967 ל-1982 הוא וצוותו טסו כ-20 טיסות בלון למדידת קרינת הרקע הקוסמית.
+  - ציטוט: „Between 1967 and 1982 we flew around 20 flights, first to measure the spectrum and then the isotropy of the cosmic background radiation.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 33 · confirmed
+- **c58** לפי הניו יורק טיימס, בניסויי הבלונים קבעו וייס ומילנר-מולנר את טמפרטורת קרינת הרקע ל-2.73 קלווין.
+  - ציטוט: „they established the temperature of the background radiation to be 2.73 degrees kelvin above absolute zero“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 23 · confirmed
+- **c27** וייס סיפר שהיה יושב ראש קבוצת העבודה המדעית של COBE.
+  - ציטוט: „I became the COBE science working group chairman, in part since I was the oldest“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 37 · confirmed
+- **c28** וייס סיפר שמאת'ר וסמוט, שני מדענים מ-COBE, זכו בפרס נובל בפיזיקה ב-2006.
+  - ציטוט: „For these discoveries, two COBE scientists, Mather and George Smoot, won the Nobel Prize in Physics in 2006.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 37 · confirmed
+- **c29** וייס סיפר שעד אמצע שנות ה-80 הוא עסק יותר בפרויקט גילוי גלי הכבידה, וסטפן מאייר השתלט על מחקר קרינת הרקע.
+  - ציטוט: „By the mid-1980s, Stephan Meyer took over the cosmic background radiation research and I became more involved with the gravitational wave detection project“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 38 · confirmed
+- **c40** לפי MIT News, ב-1976 שיתף וייס פעולה עם קיפת'ורן, והשניים יצרו שיתוף פעולה בין MIT לקלטק.
+  - ציטוט: „To realize the audacious design, Weiss teamed up in 1976 with physicist Kip Thorne“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 16 · confirmed
+- **c54** לפי הניו יורק טיימס, ת'ורן, תאורטיקן שהיה בתחילה ספקן, הפך לתומך נלהב בפרויקט.
+  - ציטוט: „Dr. Thorne, a theorist who was initially skeptical that the detector could be built, became an enthusiastic supporter of the project“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 15 · confirmed
+- **c41** לפי MIT News, ב-1979 הצטרף רונלד דרבר מאוניברסיטת גלזגו למאמץ בקלטק.
+  - ציטוט: „in 1979, the late Scottish physicist Ronald Drever, then of the University of Glasgow, joined the effort at Caltech“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 16 · confirmed
+- **c71** לפי Physics World, ב-1979 מימנה הקרן הלאומית למדע את קלטק ו-MIT לפתח את ההצעה לבניית LIGO.
+  - ציטוט: „In 1979 the National Science Foundation funded Caltech and MIT to develop the proposal to build LIGO.“
+  - [Physics World, הספד על Rainer Weiss, 2025](https://physicsworld.com/?p=123569) · שורה 5 · confirmed
+- **c38** לפי MIT News, LIGO הוא מערכת של שני גלאים זהים הנמצאים במרחק 1,865 מייל זה מזה.
+  - ציטוט: „LIGO is a system of two identical detectors located 1,865 miles apart.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 14 · confirmed
+- **c64** לפי Physics World, בנייה של שני גלאי LIGO החלה ב-1990 והמתקנים נפתחו ב-2002.
+  - ציטוט: „Construction of two LIGO detectors – one in Hanford, Washington and the other at Livingston, Louisiana, each of which featured arms 4 km long – began in 1990, with the facilities opening in 2002.“
+  - [Physics World, הספד על Rainer Weiss, 2025](https://physicsworld.com/?p=123569) · שורה 6 · confirmed
+- **c55** לפי הניו יורק טיימס, הקרן הלאומית למדע השקיעה בפיתוח LIGO יותר ממיליארד דולר.
+  - ציטוט: „The NSF spent more than $1 billion developing LIGO“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 17 · confirmed
+- **c69** לפי LIGO, ויטקומב אמר שוייס היה האדם הראשון שחזה גלאי גדול וזיהה כמעט את כל הבעיות שיש להתגבר עליהן.
+  - ציטוט: „Most people recognize that he was the first person to envision a large detector and to identify (almost) all of the problems that would need to be overcome.“
+  - [LIGO Caltech, הודעה על פטירתו של Rainer Weiss, 27.8.2025](https://www.ligo.caltech.edu/news/ligo20250827) · שורה 7 · confirmed
+- **c56** לפי הניו יורק טיימס, כ-1,500 מדענים מכ-100 מוסדות ב-18 מדינות עובדים על פרויקטי LIGO ו-Virgo.
+  - ציטוט: „Altogether, about 1,500 scientists from about 100 institutions in 18 countries work on the LIGO and Virgo projects.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 20 · confirmed
+- **c32** לפי מאמר הגילוי, האות נצפה ביחס אות-לרעש 24 ובשיעור אזעקת שווא של פחות מאירוע אחד ל-203,000 שנים.
+  - ציטוט: „The signal was observed with a matched-filter signal-to-noise ratio of 24 and a false alarm rate estimated to be less than 1 event per 203 000 years“
+  - [Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016](https://arxiv.org/abs/1602.03837) · שורה 3 · confirmed
+- **c33** לפי מאמר הגילוי, המקור נמצא במרחק זוהר של כ-410 מגה-פארסק.
+  - ציטוט: „The source lies at a luminosity distance of $410^{+160}_{-180}$ Mpc“
+  - [Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016](https://arxiv.org/abs/1602.03837) · שורה 3 · confirmed
+- **c67** לפי Space.com, האות GW150914 נוצר מהתנגשות ומיזוג חורים שחורים במרחק 1.4 מיליארד שנות אור.
+  - ציטוט: „The signal, designated GW150914, was the result of two black holes colliding and merging 1.4 billion light-years away.“
+  - [Space.com, Nobel prize winner and gravitational wave pioneer Rainer Weiss dies at 92, 2025](https://www.space.com/astronomy/nobel-prize-winner-and-gravitational-wave-pioneer-rainer-weiss-dies-at-92) · שורה 8 · confirmed
+- **c68** לפי Space.com, איינשטיין היה משוכנע שהאדוות חלשות מכדי שמכשיר כלשהו על כדור הארץ יוכל לגלותן.
+  - ציטוט: „Einstein had been convinced that these ripples in spacetime were so faint that no apparatus on Earth could ever be sensitive enough to detect them“
+  - [Space.com, Nobel prize winner and gravitational wave pioneer Rainer Weiss dies at 92, 2025](https://www.space.com/astronomy/nobel-prize-winner-and-gravitational-wave-pioneer-rainer-weiss-dies-at-92) · שורה 9 · confirmed
+- **c3** הנמקת פרס נובל לוייס: על תרומות מכריעות לגלאי LIGO ולתצפית בגלי כבידה.
+  - ציטוט: „for decisive contributions to the LIGO detector and the observation of gravitational waves“
+  - [NobelPrize.org, Rainer Weiss facts, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/facts/) · שורה 29 · confirmed
+- **c63** לפי JTA, וייס זכה בחצי מהפרס בסך 1.1 מיליון דולר, ובריש ות'ורן חלקו את החצי השני.
+  - ציטוט: „Weiss won half of the $1.1 million prize, with Barish and Thorne sharing the other half.“
+  - [Jewish Journal, Scientist who fled Nazis among Nobel Prize physics winners, 2017](https://jewishjournal.com/culture/225355/scientist-fled-nazis-among-nobel-prize-physics-winners/) · שורה 9 · confirmed
+- **c62** לפי JTA, שלושה מדענים אמריקאים זכו בנובל בפיזיקה, ואחד מהם ברח מהנאצים עם הוריו.
+  - ציטוט: „Three American scientists were awarded the Nobel Prize in Physics, including one who fled the Nazis with his parents“
+  - [Jewish Journal, Scientist who fled Nazis among Nobel Prize physics winners, 2017](https://jewishjournal.com/culture/225355/scientist-fled-nazis-among-nobel-prize-physics-winners/) · שורה 6 · confirmed
+- **c72** לפי הניו יורק טיימס, חבר ועדת נובל אמר עם ההכרזה שכעת עדים לשחר תחום חדש: אסטרונומיית גלי כבידה.
+  - ציטוט: „We now witness the dawn of a new field: gravitational wave astronomy“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 9 · confirmed
+- **c45** לפי MIT News, ב-2016 קיבל וייס את פרס פורצי הדרך המיוחד בפיזיקה יסודית, פרס גרובר בקוסמולוגיה, פרס שאו באסטרונומיה ופרס קאבלי באסטרופיזיקה, כולם במשותף עם דרבר ות'ורן.
+  - ציטוט: „In 2016, Weiss received a Special Breakthrough Prize in Fundamental Physics, the Gruber Prize in Cosmology, the Shaw Prize in Astronomy, and the Kavli Prize in Astrophysics, all shared with Drever and Thorne.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 27 · confirmed
+- **c46** לפי MIT News, וייס שיתף גם את פרס אסטוריאס לקידמה טכנית ומדעית עם ת'ורן, בריש ושיתוף הפעולה המדעי של LIGO.
+  - ציטוט: „He also shared the Princess of Asturias Award for Technical and Scientific Research with Thorne, Barry Barish of Caltech, and the LIGO Scientific Collaboration.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 27 · confirmed
+- **c43** לפי MIT News, וייס אמר במסיבת עיתונאים ב-MIT שהגילוי הוא עבודתם של אנשים רבים רבים שמילאו תפקידים מכריעים.
+  - ציטוט: „The discovery has been the work of a large number of people, many of whom played crucial roles“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 19 · confirmed
+- **c44** לפי MIT News, בכסף מפרס נובל הקים וייס את מלגת בריש-וייס לתמיכה במחקר סטודנטים במחלקה לפיזיקה ב-MIT.
+  - ציטוט: „With the money he received from the Nobel Prize, Weiss established the Barish-Weiss Fellowship to support student research in the MIT Department of Physics.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 26 · confirmed
+- **c34** לפי MIT News, וייס נפטר ב-25 באוגוסט (2025) בגיל 92.
+  - ציטוט: „a renowned experimental physicist and Nobel laureate whose groundbreaking work confirmed a longstanding prediction about the nature of the universe, passed away on Aug. 25.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 6 · confirmed
+- **c47** לפי MIT News, פרופ' פיטר פישר אמר שוייס היה יוצר שני תחומים: מדידות קרינת הרקע הקוסמית וגלי כבידה.
+  - ציטוט: „Rai held a singular position in science: He was the creator of two fields“
+  - [Space.com, Nobel prize winner and gravitational wave pioneer Rainer Weiss dies at 92, 2025](https://www.space.com/astronomy/nobel-prize-winner-and-gravitational-wave-pioneer-rainer-weiss-dies-at-92) · שורה 17 · confirmed
+- **c48** לפי MIT News, קיפ ת'ורן אמר על וייס שהוא האדם המשפיע ביותר בהפרש גדול שהתחום ראה.
+  - ציטוט: „He really is, by a large margin, the most influential person this field has seen.“
+  - [MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025](https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826) · שורה 42 · confirmed
+- **c16** וייס סיפר שנכשל בכל הקורסים שלו ב-MIT ונאלץ לעזוב כסטודנט.
+  - ציטוט: „The result was I failed all my courses at MIT and had to leave as a student.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 12 · confirmed
+- **c19** וייס סיפר ששעון המזרקה האטומי לא עבד; הניסיון הראשון נעשה במערכת ואקום אנכית בגובה כ-3 מטרים.
+  - ציטוט: „Unfortunately, the fountain clock did not work. The first attempt was made in a vertical vacuum system about 3 meters high.“
+  - [NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס)](https://nobelprize.org/prizes/physics/2017/weiss/biographical/) · שורה 18 · confirmed
+- **c50** לפי הניו יורק טיימס, ג'וזף ובר טען שמצא דרך לגלות גלי כבידה בגלילי אלומיניום, אך איש לא הצליח לשחזר את הניסויים.
+  - ציטוט: „Years earlier, the physicist Joseph Weber said he had found a way to detect gravitational waves, measuring how they compressed and elongated along the lengths of large aluminum cylinders. But no one could replicate the experiments.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 11 · confirmed
+- **c52** לפי הניו יורק טיימס, אף שהרעיון היה נכון, היתכנותו נתקלה בהתנגדות רבה.
+  - ציטוט: „Though the project idea was sound, its feasibility encountered a great deal of resistance.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 14 · confirmed
+- **c65** לפי Physics World, לאחר כמעט עשור של פעילות לא התגלו גלים, ולכן ב-2011 שודרגו שני המצפים לרגישות גבוהה פי עשרה.
+  - ציטוט: „After almost a decade of operation, however, no waves had been detected so in 2011 the two observatories were upgraded to make them 10 times more sensitive than before.“
+  - [Physics World, הספד על Rainer Weiss, 2025](https://physicsworld.com/?p=123569) · שורה 6 · confirmed
+- **c59** לפי הניו יורק טיימס, היו שסברו שוייס היה צריך לחלוק את פרס נובל של 2006 על COBE.
+  - ציטוט: „Some thought that Dr. Weiss should have shared in that prize.“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 26 · confirmed
+- **c66** לפי Physics World, האינטרפרומטר גילה גלי כבידה משני חורים שחורים ממוזגים במרחק של כ-1.3 מיליארד שנות אור.
+  - ציטוט: „the interferometer detected gravitational waves from two merging black holes some 1.3 billion light-years from Earth“
+  - [Physics World, הספד על Rainer Weiss, 2025](https://physicsworld.com/?p=123569) · שורה 7 · confirmed
+- **c57** לפי הניו יורק טיימס, הגילוי של 2015 נבע מהתנגשות ומיזוג של שני חורים שחורים לפני כ-1.3 מיליארד שנים.
+  - ציטוט: „created by the collision and merging of two black holes about 1.3 billion years ago“
+  - [MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025](https://www.space.mit.edu/?p=17793) · שורה 7 · confirmed
+- **c74** לפי המחלקה לפיזיקה ב-MIT, וייס חזר ל-MIT כפרופסור עוזר ב-1964.
+  - ציטוט: „before returning to MIT as an assistant professor in 1964“
+  - [MIT Department of Physics, MIT physicist Rainer Weiss shares Nobel Prize in physics](https://physics.mit.edu/news/mit-physicist-rainer-weiss-shares-nobel-prize-in-physics) · שורה 29 · confirmed
+- **c-aud-20261128-6** המחלקה לפיזיקה ב-MIT: ב-1964, כפרופסור עוזר
+  - ציטוט: „returning to MIT as an assistant professor in 1964“
+  - [MIT Department of Physics, MIT physicist Rainer Weiss shares Nobel Prize in physics](https://physics.mit.edu/news/mit-physicist-rainer-weiss-shares-nobel-prize-in-physics) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT
+  - ציטוט: „In 1965 Jerrold invited me to come back to MIT as a faculty member in the Physics department“
+  - [NobelPrize.org, Rainer Weiss – Biographical, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/biographical/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** המחלקה לפיזיקה ב-MIT: ב-1964, כפרופסור עוזר
+  - ציטוט: „returning to MIT as an assistant professor in 1964“
+  - [MIT Department of Physics, MIT physicist Rainer Weiss shares Nobel Prize in physics](https://physics.mit.edu/news/mit-physicist-rainer-weiss-shares-nobel-prize-in-physics) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT
+  - ציטוט: „In 1965 Jerrold invited me to come back to MIT as a faculty member in the Physics department“
+  - [NobelPrize.org, Rainer Weiss – Biographical, 2017](https://www.nobelprize.org/prizes/physics/2017/weiss/biographical/) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src1** MIT News, Professor Emeritus Rainer Weiss dies at 92, 26.8.2025 · organisation · https://news.mit.edu/2025/professor-emeritus-rainer-weiss-dies-0826
+- **src2** Jewish Journal, Scientist who fled Nazis among Nobel Prize physics winners, 2017 · press · https://jewishjournal.com/culture/225355/scientist-fled-nazis-among-nobel-prize-physics-winners/
+- **src3** NobelPrize.org, Rainer Weiss facts, 2017 · official · https://www.nobelprize.org/prizes/physics/2017/weiss/facts/
+- **src4** NobelPrize.org, Rainer Weiss biographical (אוטוביוגרפיה של וייס) · official · https://nobelprize.org/prizes/physics/2017/weiss/biographical/
+- **src5** Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016 · official · https://arxiv.org/abs/1602.03837
+- **src6** MIT Kavli Institute, קישור להספד ב-New York Times על Rainer Weiss, 2025 · press · https://www.space.mit.edu/?p=17793
+- **src7** Space.com, Nobel prize winner and gravitational wave pioneer Rainer Weiss dies at 92, 2025 · press · https://www.space.com/astronomy/nobel-prize-winner-and-gravitational-wave-pioneer-rainer-weiss-dies-at-92
+- **src8** Physics World, הספד על Rainer Weiss, 2025 · press · https://physicsworld.com/?p=123569
+- **src9** LIGO Caltech, הודעה על פטירתו של Rainer Weiss, 27.8.2025 · organisation · https://www.ligo.caltech.edu/news/ligo20250827
+- **src10** MIT Department of Physics, MIT physicist Rainer Weiss shares Nobel Prize in physics · official · https://physics.mit.edu/news/mit-physicist-rainer-weiss-shares-nobel-prize-in-physics
+- **src9002** NobelPrize.org, Rainer Weiss – Biographical, 2017 · official · https://www.nobelprize.org/prizes/physics/2017/weiss/biographical/
+
+## תמונות (13)
+
+- **m1** ריינר וייס עומד על במה ליד מסך הקרנה, אחרי הרצאה בתיאטרון אפולו בעיר אלמריה בספרד, ביוני 2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rainer_Weiss_after_a_conference_in_Almer%C3%ADa.jpg · Wikimedia Commons · קרדיט: Ismael Olea · רישיון: CC BY 4.0
+- **m2** תקריב של ריינר וייס מדבר ליד מיקרופון, בצילום מאירועי חתני פרס נובל בפיזיקה 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rainer_Weiss_EM1B8841_%2824027015857%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m3** תקריב של ריינר וייס מביט הצידה, בצילום מאירועי חתני פרס נובל בפיזיקה 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rainer_Weiss_EM1B8815_%2838176300314%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m4** ריינר וייס מדבר ליד מיקרופון, בצילום מאירועי חתני פרס נובל בפיזיקה 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rainer_Weiss_EM1B8838_%2824027009147%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m5** ריינר וייס עומד על במה ופורש ידיים, מול מסך שכתוב עליו "Beyond the Cradle", באירוע ב-MIT ב-2018.
+  - מקור: https://commons.wikimedia.org/wiki/File:Beyond_the_Cradle_2018_%2826165405417%29.jpg · Wikimedia Commons · קרדיט: MIT Media Lab · רישיון: CC BY 2.0
+- **m6** ריינר וייס בפרופיל, מוקף באנשים, בקבלת הפנים של שגרירות ארצות הברית בשוודיה לחתני נובל ב-6 בדצמבר 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2838889755221%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m7** אדם חותם על תצלומים סביב שולחן עץ בקבלת פנים, ובין הנוכחים ריינר וייס מחייך מאחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2838174207924%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m8** ריינר וייס, עם משקפיים ומקטורן טוויד, עומד בקהל בקבלת הפנים לחתני נובל 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2838889755231%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m9** ריינר וייס משוחח בהתלהבות עם אדם נוסף בקבלת הפנים לחתני נובל 2017.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2838174207634%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m10** תשעה גברים עומדים בשורה מול רקע שחור בקבלת הפנים לחתני נובל 2017, וריינר וייס הוא השלישי משמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2838859356982%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m11** חתני פרס נובל 2017 ואישה בחולצה אדומה מצטלמים יחד מול רקע שחור, וריינר וייס השלישי משמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2825018121078%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m12** אדם מזוקן חותם על תצלום בקבלת פנים, וריינר וייס מחייך בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2825018121768%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+- **m13** חתני פרס נובל 2017 עומדים ומשוחחים בחבורה, וריינר וייס ראשון משמאל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_6_Dec_2017_007_copy_%2827113150399%29.jpg · Wikimedia Commons · קרדיט: US Embassy Sweden · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m14** ראיון רשמי של אתר פרס נובל עם ריינר וייס, חתן הפרס בפיזיקה 2017, מה-6 בדצמבר 2017. · https://www.youtube.com/watch?v=qUAB3Zn4bK0 · Nobel Prize
+- **m15** דיווח של euronews על הענקת פרס נובל בפיזיקה 2017 לוייס, לבריש ולת'ורן על תרומתם ל-LIGO. · https://www.youtube.com/watch?v=v0kdITUrUEA · euronews
+- **m16** הרצאת הנובל של ריינר וייס, "LIGO וגלי כבידה", שנישאה ב-8 בדצמבר 2017 באולם אולה מגנה בשטוקהולם. · https://www.youtube.com/watch?v=BgICZnAo04A · Nobel Prize
+- **m17** דיווח של סקיי ניוז על הודעת הקרן הלאומית למדע על גילוי גלי הכבידה. · https://www.youtube.com/watch?v=zpusGtb_wL8 · Sky News
+- **m18** פרק מהפודקאסט של Xapiens at MIT על סיפורו של וייס, מהבריחה מהנאצים ועד פרס נובל. · https://www.youtube.com/watch?v=cxMlhsdXX60 · Xapiens at MIT
+
+## מחלוקות (4)
+
+- מתי החלה בניית גלאי LIGO?
+  - לפי Physics World, הבנייה של שני גלאי LIGO, בהנפורד שבוושינגטון ובליווינגסטון שבלואיזיאנה, החלה ב-1990. ‹c64›
+  - לפי MIT News, באמצע שנות ה-90, אחרי תמיכת הקרן הלאומית למדע ‹c42›
+- כמה רחוק היה מיזוג החורים השחורים שנקלט ב-2015?
+  - לפי Physics World, במרחק של כ-1.3 מיליארד שנות אור ‹c66›
+  - לפי Space.com, במרחק של 1.4 מיליארד שנות אור ‹c67›
+  - לפי הניו יורק טיימס, המיזוג קרה לפני כ-1.3 מיליארד שנים ‹c57›
+- באיזו שנה חזר וייס ל-MIT כחבר סגל?
+  - המחלקה לפיזיקה ב-MIT: ב-1964, כפרופסור עוזר ‹c-aud-20261128-6›
+  - וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT ‹c-aud-20261128-7›
+- באיזו שנה חזר וייס ל-MIT כחבר סגל?
+  - המחלקה לפיזיקה ב-MIT: ב-1964, כפרופסור עוזר ‹c-aud-20261128-1›
+  - וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT ‹c-aud-20261128-2›
+
+## מה לא נמצא
+
+- וייס כותב שהמשפחה זכתה לתמיכתה של משפחת סטיקס מסנט לואיס, שערבה לכעשרת אלפים יהודים בעלי מקצועות חופשיים כדי שיזכו לכניסה מועדפת לארצות הברית, ושהמשפחה הגיעה לארצות הברית בינואר 1939 ונחתה בניו יורק.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה הצטרף וייס לסגל MIT? · https://physics.mit.edu/news/mit-physicist-rainer-weiss-shares-nobel-prize-in-physics
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/print/article/2109545
+- מחלוקת שנרשמה במחקר: אמו של וייס הייתה פרוטסטנטית ואביו יהודי, ולכן לפי ההלכה הוא אינו יהודי. מקורות כמו Jewish Virtual Library מגדירים אותו כיהודי או כפליט יהודי, ויש להכריע בניסוח.
+- מחלוקת שנרשמה במחקר: מקורות שונים נבדלים בפרטי נתיב הבריחה: אחדים מציינים שהמשפחה עזבה לפראג אחרי שחרור האב, ואחרים קושרים זאת להסכם מינכן ב-1938. הנתיב הכללי עקבי: ברלין, פראג, ניו יורק בינואר 1939.
+- מחלוקת שנרשמה במחקר: וייס חלק את הנובל עם קיפ ת'ורן וברי בריש. גילוי LIGO הוא מאמץ של אלפי חוקרים, ולכן הייחוס ל"הגה ועזר להוביל" ולא ל"גילה" לבדו מדויק יותר.

@@ -1,0 +1,298 @@
+# דף מידע: מבצע שלמה: ישראל העלתה בתוך 36 שעות יותר מ-14,000 יהודי אתיופיה
+
+`operation-solomon-ethiopian-jews` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (60)
+
+- **c46** לפי ישראל היום, מבצע שלמה היה מבצע העלייה השלישי מאתיופיה לישראל, אחרי מבצע משה ב-1984 ומבצע יהושע ב-1985.
+  - ציטוט: „Operation Solomon was the third aliyah mission from Ethiopia to Israel. It was preceded by Operation Moses in 1984 and Operation Joshua in 1985.“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 47 · confirmed
+- **c6** לפי הסוכנות היהודית, ב-1991 אתיופיה הייתה שקועה במלחמת אזרחים בת עשורים ועמדה בפני רעב.
+  - ציטוט: „In 1991, Ethiopia had been embroiled in a decades-long civil war and was facing a famine.“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 6 · confirmed
+- **c7** לפי הסוכנות היהודית, כוחות המורדים התקדמו לעבר אדיס אבבה והיהודים שם, מה שעורר דאגה רבה בקרב הגופים הישראליים והיהודיים-אמריקאיים בשטח.
+  - ציטוט: „Rebel forces were advancing toward Addis Ababa and the Jews there, causing grave concern among Israeli and American-Jewish agencies on the ground in Ethiopia.“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 6 · confirmed
+- **c2** לפי הסוכנות היהודית, בתוך 36 שעות ב-24–25 במאי 1991 הועלו בחשאי מאדיס אבבה לישראל יותר מ-14,300 יהודי אתיופיה.
+  - ציטוט: „Within 36 hours on May 24-25, 1991, more than 14,300 Ethiopian Jews were covertly airlifted from Addis Ababa to Israel during Operation Solomon“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 4 · confirmed
+- **c3** לפי הג'וינט (JDC), באותו סוף שבוע 34 מטוסים ישראליים ביצעו 40 טיסות רצופות, ובסך הכול הגיעו לישראל קצת יותר מ-14,000 יהודי אתיופיה.
+  - ציטוט: „That weekend, 34 Israeli planes made 40 continuous flights, and just over 14,000 Ethiopian Jews were brought to safety in Israel“
+  - [JDC, Operation Solomon](https://www.jdc.org/operation-solomon/) · שורה 6 · confirmed
+- **c42** לפי הסוכנות היהודית, המבצע החל למחרת ההסכם, וימים ספורים לאחר שהסתיים נפלה אדיס אבבה בידי המורדים.
+  - ציטוט: „Operation Solomon started the next day and a few days after the Operation was completed, Addis Ababa fell to the rebels.“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 7 · confirmed
+- **c52** לפי הסוכנות היהודית, הסוכנות וממשלת ישראל היו הגורמים המרכזיים בתכנון המבצע וביצועו.
+  - ציטוט: „The Jewish Agency along with the Government of Israel were the main players in planning and executing Operation Solomon“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 9 · confirmed
+- **c1** לפי ישראל היום, המבצע החשאי התקיים ב-24–25 במאי 1991: 14,325 יהודי אתיופיה הועלו מאדיס אבבה לישראל בטיסות רצופות של 35 כלי טיס ישראליים.
+  - ציטוט: „The covert military operation took place on May 24-25, 1991, when 14,325 Ethiopian Jews were airlifted from Addis Ababa to Israel on nonstop flights involving 35 Israeli aircraft“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 46 · confirmed
+- **c4** לפי הג'וינט, מבצע שתוכנן להימשך 48 שעות הושלם ב-36 שעות בלבד.
+  - ציטוט: „In the end, what was designed to take 48 hours was completed in just 36“
+  - [JDC, Operation Solomon](https://www.jdc.org/operation-solomon/) · שורה 7 · confirmed
+- **c21** לפי ישראל היום, יהדות ארה"ב התגייסה וגייסה 35 מיליון דולר תוך שעות ספורות כדי לשלם את התשלום שדרשה ממשלת אתיופיה.
+  - ציטוט: „American Jewry mobilized in support of the operation, raising $35 million in just a few hours to cover the payment demanded by the Ethiopian government.“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 50 · confirmed
+- **c23** לפי הקריה האקדמית אונו, יהודים אמריקאים תרמו 35 מיליון דולר ותרמו רבות למאמץ הכספי והציבורי, וכך אפשרו את תחילת המבצע.
+  - ציטוט: „American Jews contributed greatly to the financial and advocacy efforts, donating $35 million to the cause, enabling Operation Solomon to begin.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 7 · confirmed
+- **c8** לפי ארכיון הג'וינט, היה חשש שההתקוממות תיצור מצב מסוכן שבו יהודי אתיופיה ייתפסו בקרב אש צולבת.
+  - ציטוט: „There was also fear that the unrest could create a dangerous situation, with Ethiopian Jews being caught in the crossfire.“
+  - [ארכיון JDC, Special Video of Operation Solomon](https://archives.jdc.org/?p=30376) · שורה 4 · confirmed
+- **c9** לפי Israel National News, אתיופיה אסרה על יהודיה לעלות לישראל.
+  - ציטוט: „Ethiopia had prohibited its Jews from making aliyah (immigration) to Israel“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 5 · confirmed
+- **c11** לפי תוכנית לימודים של הקריה האקדמית אונו, ב-1991 שלטונו של מנגיסטו היילה מריאם עמד לקרוס, וישראל זיהתה בכך הזדמנות חסרת תקדים להביא את שארית בני בטא ישראל.
+  - ציטוט: „Israel recognized that this transition offered an unparalleled opportunity to bring the remaining Beta Israel from Ethiopia.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 4 · confirmed
+- **c17** לפי Jewish Press, עד אותה נקודה היה מנגיסטו מוכן לדון בהגירת היהודים רק תמורת נשק.
+  - ציטוט: „Up to that point, Mengistu was only willing to discuss their emigration in exchange for weapons.“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 7 · confirmed
+- **c10** לפי הג'רוזלם פוסט, ישראל ואתיופיה חידשו ב-1989 את היחסים הדיפלומטיים לאחר 16 שנות נתק, ובעקבות זאת כמה מאות יהודים עלו מדי חודש במסגרת איחוד משפחות.
+  - ציטוט: „Israel and Ethiopia renewed diplomatic ties in 1989 after 16 years of separation, which allowed several hundred Jews to immigrate to Israel monthly in a family reunification program“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 5 · confirmed
+- **c59** לפי הג'וינט, הארגון סייע במו"מ ובתכנון ההצלה, שבאה בעקבות תוכניות בריאות ורווחה שהפעיל עבור יהודי אתיופיה שהתאספו באדיס אבבה.
+  - ציטוט: „JDC helped to negotiate and plan the rescue, which came on the heels of comprehensive health and welfare programs“
+  - [JDC, Operation Solomon](https://www.jdc.org/operation-solomon/) · שורה 5 · confirmed
+- **c47** לפי ה-Jewish Chronicle, מבצע משה, שקדם למבצע שלמה באמצע שנות ה-80, הציל בחשאי כ-8,000 יהודי אתיופיה.
+  - ציטוט: „Operation Solomon, which followed the Operation Moses rescue of some 8,000 Ethiopian Jews in secret in the mid-1980s, was an ambitious and daring plan.“
+  - [The Jewish Chronicle, May 24 1991: Dramatic airlift to Israel](https://www.thejc.com/on-this-day-operation-solomon-1.23232) · שורה 2 · confirmed
+- **c12** לפי הקריה האקדמית אונו, בהנהגת ראש הממשלה יצחק שמיר ישראל החלה כבר ב-1990 בתכנון חשאי להעלות כמה שיותר יהודי אתיופיה.
+  - ציטוט: „Under the leadership of Prime Minister Yitzchak Shamir, Israel had already begun its covert plans in 1990, aiming to airlift as many Ethiopian Jews as possible.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 4 · confirmed
+- **c13** לפי JNS, אבי מזרחי, בן 38, נשלח לאתיופיה בספטמבר 1990 כדי להכין את הקרקע למבצע שנערך כשישה חודשים אחר כך.
+  - ציטוט: „A year earlier, in September of 1990, the 38-year-old was sent to Ethiopia to help set the stage for the mission that would take place six months later.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 13 · confirmed
+- **c19** לפי הקריה האקדמית אונו, סוזן פולק, מנהלת AAEJ באדיס אבבה, פעלה להדגיש את דחיפות המבצע וגייסה תמיכה של ממשלת ארה"ב.
+  - ציטוט: „The director of the AAEJ in Addis Ababa, Susan Pollack, intervened to stress the urgency of the mission, drawing support from the U.S. government.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 5 · confirmed
+- **c18** לפי Jewish Press, הנשיא בוש שלח את הסנאטור רודי בושוויץ כשליח מיוחד לפגישה עם ממשלת אתיופיה כדי לסייע לישראל בארגון מבצע האוויר.
+  - ציטוט: „U.S. Senator Rudy Boschwitz was sent as a special emissary by Pres. Bush to meet with the Ethiopian government to aid Israel in arranging the airlift.“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 8 · confirmed
+- **c15** לפי הקריה האקדמית אונו, הנשיא בוש שלח מכתב לנשיא המכהן של אתיופיה ב-22 במאי 1991, וההסכם הושג למחרת, ב-23 במאי.
+  - ציטוט: „U.S. President George Bush sent a letter to Acting President of Ethiopia Tesfaye Gebre-Kida on May 22, 1991, and an agreement was reached the very next day, on May 23.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 6 · confirmed
+- **c14** לפי הסוכנות היהודית, לאחר שהנשיא ג'ורג' בוש האב שלח מכתב לנשיא אתיופיה החדש טספיי גבר קידאן, הושג ב-23 במאי הסכם שאפשר ליהודים לצאת מאתיופיה בבת אחת.
+  - ציטוט: „After President George H.W. Bush sent a letter to the new Ethiopian President, Tesfaye Gebre Kidan, an agreement was reached on May 23, allowing Jews to leave Ethiopia all at once.“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 7 · confirmed
+- **c16** לפי Jewish Press, ממשלת אתיופיה התירה סוף סוף לכל היהודים לצאת בבת אחת, במידה רבה בזכות מכתב מנשיא ארה"ב ג'ורג' בוש האב.
+  - ציטוט: „The Ethiopian government finally allowed all the Jews to leave the country at once in great part due to a letter from U.S. President George H.W. Bush.“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 7 · confirmed
+- **c22** לפי Israel National News, הקהילה היהודית גייסה כמעט מיד 35 מיליון דולר כדי לשלם לממשלת אתיופיה תמורת היתר ליהודים לצאת.
+  - ציטוט: „$35 million was raised almost immediately by the Jewish community to pay the Ethiopian government so it would let the Jews leave.“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 9 · confirmed
+- **c20** לפי ג'רוזלם פוסט, ממשלת אתיופיה קיבלה כ-35 מיליון דולר, בסיוע תרומות מהקהילה היהודית בתפוצות, בעיקר מאמריקאים, תמורת מעבר בטוח.
+  - ציטוט: „The local government was paid roughly $35 million, with the assistance of donations from the diaspora Jewish community, namely Americans, to secure their safe passage.“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 8 · confirmed
+- **c51** לפי JNS, בעבודה משותפת עם הסוכנות היהודית, הג'וינט, משרד החוץ, המוסד וצה"ל סייעו גם פדרציות צפון אמריקה והאגודה האמריקאית ליהודי אתיופיה.
+  - ציטוט: „The Jewish Agency for Israel, the American Jewish Joint Distribution Committee (JDC), the Israeli Ministry of Foreign Affairs, the Mossad and the Israel Defense Forces all worked alongside“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 9 · confirmed
+- **c27** לפי ישראל היום, בשבועות שקדמו למבצע הסוכנות היהודית והג'וינט פיקחו על זיהוי היהודים הזכאים לעלות ועל הנפקת מסמכים כדי שבני משפחה יישארו יחד.
+  - ציטוט: „In the weeks leading up to Operation Solomon, The Jewish Agency and the JDC oversaw the identification of those Ethiopian Jews who were eligible to make Aliyah“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 52 · confirmed
+- **c28** לפי JNS, בשל מגבלות משקל הונחו העולים להשאיר את חפציהם בבית, מלבד כמה פריטי יודאיקה.
+  - ציטוט: „Because of weight limits, they were instructed to leave their belongings at home, save for a few Judaica items.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 15 · confirmed
+- **c26** לפי Israel National News, יהודי המקום התכנסו בשגרירות ישראל והוסעו באוטובוסים אל המטוסים.
+  - ציטוט: „Local Jews were gathered at the Israeli embassy and bused to the planes.“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 14 · confirmed
+- **c25** לפי הג'וינט, בשיתוף שגרירות ישראל סיפק הארגון מזון ודלק ותיאם את ההסעות למטוסים.
+  - ציטוט: „In cooperation with the Israeli embassy, JDC provided food and fuel, coordinated transportation to the planes, and more.“
+  - [JDC, Operation Solomon](https://www.jdc.org/operation-solomon/) · שורה 6 · confirmed
+- **c34** לפי ג'רוזלם פוסט, אבי מזרחי, שליח לשעבר, היה בעת המבצע אחראי על פעילות שדה התעופה באתיופיה מטעם הסוכנות היהודית.
+  - ציטוט: „says former shaliach (emissary) Avi Mizrahi, who at the time of Operation Solomon was in charge of Ethiopian airport operations for The Jewish Agency“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 13 · confirmed
+- **c44** מזרחי סיפר ל-JNS שאיש לא דחף כדי להיות ראשון בתור ושלא שמע ילד אחד בוכה, אף שהיו ילדים רבים.
+  - ציטוט: „Nobody pushed or shoved to be first in line; I never heard a single child cry, even though there were many of them.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 19 · confirmed
+- **c24** לפי Jewish Press, המבצע לא פורסם בתקשורת בזכות צו איסור פרסום תחת הצנזורה הצבאית.
+  - ציטוט: „The operation itself was not publicized by media, thanks to a gag order under military censorship.“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 9 · confirmed
+- **c29** לפי JNS, חיל האוויר הישראלי ואל על פרקו את המושבים ממטוסיהם כדי להכניס כמה שיותר נוסעים.
+  - ציטוט: „with the Israeli Air Force and its national carrier El Al having stripped its planes of seats to cram in as many souls on board as possible“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 7 · confirmed
+- **c30** לפי Israel National News, חיל האוויר הפעיל לפחות שישה מטוסי בואינג 707 ו-18 מטוסי הרקולס, שיכולים לשאת 18,000 איש.
+  - ציטוט: „No fewer than six Boeing 707 planes and 18 Hercules planes, capable of carrying 18,000 people, were deployed by the IAF for the mission“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 11 · confirmed
+- **c31** לפי ג'רוזלם פוסט, מאות חיילי צה"ל לבושי אזרחי סייעו בביצוע המבצע והובילו את ההמונים מאדיס אבבה לנמל התעופה בן גוריון.
+  - ציטוט: „Hundreds of IDF soldiers, dressed in civilian clothing, helped carry out the mission, transporting the masses from Addis Ababa to Ben Gurion Airport.“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 9 · confirmed
+- **c32** לפי Israel National News, הרמטכ"ל לשעבר בני גנץ השתתף במבצע והוביל את הפעולה הקרקעית כמפקד יחידת שלדג של חיל האוויר.
+  - ציטוט: „Former IDF Chief of Staff Lt. Gen. Benny Gantz also took part in the mission, leading the ground operation as commander of the IAF's elite Shaldag commando force.“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 19 · confirmed
+- **c33** לפי Israel National News, אלוף אביהו בן-נון היה מפקד חיל האוויר בעת המבצע.
+  - ציטוט: „said Maj. Gen. Avihu Bin-Nun, who was the commander of the IAF at the time of the operation“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 7 · confirmed
+- **c5** לפי ארכיון הג'וינט, המבצע תוכנן במקור כפינוי של 10 עד 15 ימים, אחר כך קוצר ל-48 שעות, ובפועל הסתיים עד צהריים של יום שבת.
+  - ציטוט: „Originally designed as a 10-to 15-day evacuation and then whittled down to 48 hours, Operation Solomon was so meticulously executed that by midday Saturday it was done.“
+  - [ארכיון JDC, Special Video of Operation Solomon](https://archives.jdc.org/?p=30376) · שורה 5 · confirmed
+- **c35** לפי Transportation History, מטוס בואינג 747 של אל על יצא מאתיופיה ב-24 במאי עם 1,122 נוסעים.
+  - ציטוט: „One of these planes, an El Al Israel Airlines Boeing 747, flew out of Ethiopia on May 24 with a total of 1,122 passengers on board.“
+  - [Transportation History, 24.5.2017](https://transportationhistory.org/2017/05/24/today-in-transportation-history-1991-operation-solomon) · שורה 4 · confirmed
+- **c38** לפי Israel Forever Foundation, ב-24 במאי 1991 נקבע שיא עולמי בעומס נוסעים בטיסה אחת, כשמטוס 747 של אל על נשא 1,122 נוסעים לישראל.
+  - ציטוט: „The operation set a world record for single-flight passenger load on May 24, 1991 when an El Al 747 carried 1,122 passengers to Israel“
+  - [Israel Forever Foundation](https://israelforever.org/news/operation_solomon/) · שורה 4 · confirmed
+- **c36** לפי הסוכנות היהודית, כל המושבים הוסרו ולפחות 1,078 בני אדם היו על מטוס אחד, כולל שני תינוקות שנולדו בטיסה.
+  - ציטוט: „All the seats had been removed, and at least 1,078 people were on board, including two babies born in-flight.“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · שורה 8 · confirmed
+- **c40** לפי Jewish Press, חמש נשים הרות ילדו במטוס, והן ויילודיהן הועברו לבית החולים מיד עם הגעתן לישראל.
+  - ציטוט: „five pregnant women gave birth on the plane“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 10 · confirmed
+- **c43** לפי Israel National News, כשהמטוס הראשון נחת בישראל קיבלו את פני העולים ראש הממשלה יצחק שמיר ומנהיגים נוספים.
+  - ציטוט: „As the first plane landed in Tel Aviv, then-Prime Minister Yitzhak Shamir and other leaders greeted the new immigrants.“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 16 · confirmed
+- **c45** מזרחי סיפר שכשהעולים נחתו בישראל הם מיד נישקו את האדמה.
+  - ציטוט: „And when they landed in Israel, they immediately kissed the ground“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 20 · confirmed
+- **c41** לפי Jewish Press, עם ההגעה 140 נוסעים חלשים קיבלו טיפול רפואי עוד על המסלול.
+  - ציטוט: „Upon arrival 140 frail passengers received medical care while still on the tarmac“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 10 · confirmed
+- **c48** לפי JNS וגורמים שהיו מעורבים, מבצע שלמה היה עד אז מבצע העלייה הגדול והמורכב ביותר.
+  - ציטוט: „it was also the largest and most complex aliyah mission to date, according to those involved.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 8 · confirmed
+- **c49** לפי ג'רוזלם פוסט, המבצע נערך בסתר, ומאז הוגדר הצלחה הומניטרית גדולה.
+  - ציטוט: „This mission was carried out in secret to avoid further complications from the ongoing problems in the area, and has since been deemed a major humanitarian success.“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 10 · confirmed
+- **c50** מנכ"לית הסוכנות היהודית אמירה אהרונוביץ' אמרה ב-2021, ביובל השלושים למבצע, שהוא מזכיר שכל עם ישראל ערבים זה לזה.
+  - ציטוט: „This milestone anniversary of Operation Solomon serves as a crucial reminder for Israel and global Jewry that all of the Jewish people are responsible for one another.“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 51 · confirmed
+- **c53** לפי ישראל היום ב-2021, במשך יותר מ-40 שנה סייעו הסוכנות היהודית וממשלת ישראל ליותר מ-95,000 יהודי אתיופיה לעלות לישראל.
+  - ציטוט: „For more than 40 years, the Jewish Agency and the Israeli government have assisted over 95,000 Ethiopian Jews to move to Israel.“
+  - [ישראל היום, 25.5.2021](https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon) · שורה 53 · confirmed
+- **c54** לפי JNS, כשלושים שנה אחרי המבצע רחלי תדסה מלכאי, שעלתה בו בגיל 8, מנהלת עמותה שמעצימה נשים אתיופיות.
+  - ציטוט: „Today, Racheli Tadesa Malkai runs a successful nonprofit organization that encourages and empowers Ethiopian women to become independent and self-sufficient in their personal and professional lives.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 24 · confirmed
+- **c55** לפי JNS, עם הגעתה לישראל התבקשה מלכאי להחליף את שמה האתיופי, אמבת, בשם שבו היא נקראת היום.
+  - ציטוט: „upon arriving in Israel, she was asked to change the Ethiopian name her parents gave her, Amevet, to the one she goes by today.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 31 · confirmed
+- **c56** מלכאי סיפרה ל-JNS שלדור המבוגר היה קשה יותר להסתגל לחיים בישראל.
+  - ציטוט: „The older generation had more of a difficult time acclimating to life in Israel.“
+  - [JNS, Two of the 14,325 stories behind Operation Solomon](https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/) · שורה 29 · confirmed
+- **c61** לפי Jewish Press, המבצע הציל 14,500 יהודי אתיופיה ב-24 וב-25 במאי.
+  - ציטוט: „It seemed impossible at the time, but Operation Solomon rescued 14,500 Ethiopian Jews on May 24 and May 25“
+  - [Jewish Press, 24.5.2016](https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24) · שורה 4 · confirmed
+- **c62** לפי Israel National News, במבצע שנערך ב-24 במאי 1991 הועלו 14,500 יהודי אתיופיה ב-34 מטוסים בתוך 36 שעות.
+  - ציטוט: „saw 14,500 Ethiopian Jews airlifted to Israel by 34 planes in 36 hours“
+  - [Israel National News](https://www.israelnationalnews.com/News/News.aspx/195786) · שורה 4 · confirmed
+- **c37** לפי הקריה האקדמית אונו, אחד המטוסים נשא 1,008 בני אדם, שיא עולמי שלא נשבר למספר הנוסעים הגדול ביותר בטיסה אחת.
+  - ציטוט: „One of these aircraft carried 1,008 people – an unbroken world record for the most passengers on a single flight.“
+  - [הקריה האקדמית אונו](https://www.ono.ac.il/eng/?p=31375) · שורה 7 · confirmed
+- **c39** לפי ה-Jewish Chronicle, עד שבעה תינוקות נולדו במהלך הטיסות.
+  - ציטוט: „Mmore people came off the planes than on, as up to seven babies were born during the flights.“
+  - [The Jewish Chronicle, May 24 1991: Dramatic airlift to Israel](https://www.thejc.com/on-this-day-operation-solomon-1.23232) · שורה 4 · confirmed
+- **c58** אבי מזרחי אמר בראיון ב-2021 ששוב יותר מ-14,000 יהודי אתיופיה הגיעו לישראל בתוך 24 שעות.
+  - ציטוט: „More than 14,000 Ethiopian Jews were spared from decades of waiting, arriving in Israel via air shuttles within 24 hours“
+  - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 14 · confirmed
+
+## מקורות (12)
+
+- **src1** ישראל היום, 25.5.2021 · press · https://israelhayom.com/2021/05/25/israel-marks-30-years-since-operation-solomon
+- **src2** הסוכנות היהודית · organisation · https://jewishagency.org/?p=27604
+- **src3** JDC, Operation Solomon · organisation · https://www.jdc.org/operation-solomon/
+- **src4** הקריה האקדמית אונו · press · https://www.ono.ac.il/eng/?p=31375
+- **src5** ארכיון JDC, Special Video of Operation Solomon · organisation · https://archives.jdc.org/?p=30376
+- **src6** Israel National News · press · https://www.israelnationalnews.com/News/News.aspx/195786
+- **src7** Jewish Press, 24.5.2016 · press · https://jewishpress.com/news/breaking-news/on-this-day-in-1991-idf-makes-a-miracle-with-operation-solomon/2016/05/24
+- **src8** Jerusalem Post, היסטוריה · press · https://www.jpost.com/history/article-855393
+- **src9** The Jewish Chronicle, May 24 1991: Dramatic airlift to Israel · press · https://www.thejc.com/on-this-day-operation-solomon-1.23232
+- **src10** JNS, Two of the 14,325 stories behind Operation Solomon · press · https://www.jns.org/two-of-the-14325-stories-behind-operation-solomon/
+- **src11** Transportation History, 24.5.2017 · reference · https://transportationhistory.org/2017/05/24/today-in-transportation-history-1991-operation-solomon
+- **src12** Israel Forever Foundation · organisation · https://israelforever.org/news/operation_solomon/
+
+## תמונות (23)
+
+- **m1** אנשים רבים יושבים צפופים על רצפת מטוס, בלי מושבים, ורבים מהם מוחאים כפיים. לפי התיאור, מדובר בטיסת אל על מאדיס אבבה לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_I.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m2** אריאל שרון ואהוד ברק, שהיה אז הרמטכ"ל, משוחחים בקרב קבוצת אנשים, ומאחוריהם אוטובוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XVIII.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m3** הרמטכ"ל אהוד ברק, במדי צה"ל ובמשקפי שמש, מחייך ומשוחח עם עולה מאתיופיה לבוש לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_VII.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m4** נשים וילדים בלבוש לבן יורדים במדרגות מטוס, ולפי התיאור הם מגיעים לנמל התעופה בן גוריון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XI.jpg · Wikimedia Commons · קרדיט: IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m5** עולים מאתיופיה, בהם אישה עם פעוטה בידיה, יורדים במדרגות מטוס אחרי נחיתתם בבסיס חיל האוויר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_Ethiopian_immigrants_coming_off_a_Boeing_jet.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m6** אישה עם תינוק קשור על גבה עומדת מתחת לאוהל, ולפי התיאור זה מחנה המעבר באתיופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XV.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m7** חייל בלבוש צבאי מטפל בילדה שנושאת תינוק בוכה, ולצדם אוטובוס ושולחן עם כיבוד, במחנה המעבר באתיופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XIV.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m8** אישה מחזיקה פעוט בוכה ומגישה לו כוס, ועל בגדה מדבקה עם המספר 2. ברקע חיילים, במחנה המעבר באתיופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XII.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m9** יצחק שמיר ודוד לוי בתוך קהל צלמים ואנשים, ולידם עולה מאתיופיה וילד, בקבלת הפנים לעולים החדשים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_V.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m10** ילד בכובע ובז'קט כהה עומד ליד אוטובוס אדום, ובידו צרור שערות לבן. לפי התיאור, זה מחנה המעבר באתיופיה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_X.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m11** ילדה מכסה את פניה בבד פסים ועומדת ליד ברזים ומשטח שטיפה בשטח פתוח, לפי התיאור לקראת הטיסה לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_IV.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m17** אנשי צוות סייעו לעולים מאתיופיה לרדת מהמטוס בבסיס חיל האוויר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_GROUND_CREWS_HELPING_FIRST_OF_%22OPERATION_SOLOMON%27_IMMIGRANTS.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m18** קצין צה"ל מסייע לעולים מאתיופיה לצאת ממטוס הרקולס בבסיס חיל האוויר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_IDF_OFFICER_HELPING_ELDERLY_ETHIOPIANS_OUT_OF_THE_HERCULES_AIRPLANE.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m20** עולים מאתיופיה צועדים אל האוטובוסים מתחת לזנב מטוס הרקולס בבסיס חיל האוויר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_LINE_OF_ETHIOPIAN_IMMIGRANTS_STREAMING_OUT_OF_THE_HERCULES.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m21** עולים מאתיופיה עם דגלי ישראל במרכז הקליטה בחדרה, בהמתנה לראש הממשלה שמיר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_NEW_IMMIGRANTS_FROM_ETHIOPIA_AT_A_HADERA_ABSORPTION_CENTER.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m22** עולים מאתיופיה יוצאים מבטן מטוס הרקולס בדרכם אל האוטובוסים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_OPERATION_SOLOMON.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m23** ראש הממשלה יצחק שמיר לוחץ ידיים לעולים מאתיופיה במרכז הקליטה בחדרה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_%28GPO%29_-_PM_YITZHAK_SHAMIR_GREETS_NEW_IMMIGRANTS.jpg · Wikimedia Commons · קרדיט: Tsvika Israeli · רישיון: CC BY-SA 3.0
+- **m24** אישה רוחצת ידיים במתקן מים שהקים צה"ל לקראת הטיסה לישראל, ופעוט בוכה נאחז בה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_III.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m25** יהודי אתיופיה שותים ונרחצים ליד ברזים לקראת הטיסה לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_VI.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m26** יהודי אתיופיה שוכבים על מזרנים לקראת הטיסה לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_VIII.jpg · Wikimedia Commons · קרדיט: Michael Zarfati · רישיון: CC BY-SA 3.0
+- **m27** חייל ואישה עם ילד בזרועותיה ליד אוטובוס במחנה המעבר באתיופיה, לפני הטיסה לישראל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon_IDF_Archives_XIII.jpg · Wikimedia Commons · קרדיט: הרצל כונסארי - IDF Spokesperson's Unit photographer · רישיון: CC BY-SA 3.0
+- **m28** ילדה עולה מחייכת ואוחזת כוס, בתצלום מודפס שצולם עם ההגעה לאילת.
+  - מקור: https://commons.wikimedia.org/wiki/File:Operation_Solomon1.JPG · Wikimedia Commons · קרדיט: ראובן זלץ · רישיון: CC BY 3.0
+- **m31** מטוס הרקולס ורכב צבאי על מסלול, בתצלום מימי מבצע שלמה, 1991.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A2%D7%9E%D7%99_%D7%91%D7%A8%D7%92%D7%9E%D7%9F_%D7%91%D7%9E%D7%91%D7%A6%D7%A2_%D7%A9%D7%9C%D7%9E%D7%94%2C_%D7%90%D7%AA%D7%99%D7%95%D7%A4%D7%99%D7%94_1991.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m12** סרטון מהחדשות של ערוץ 1 מ-26 במאי 1991 על מבצע שלמה. · https://www.youtube.com/watch?v=TN7kDKZSb60 · Groucho -il
+- **m13** שידור חדשות מ-25 במאי 1991 על מבצע שלמה. · https://www.youtube.com/watch?v=jh9g1I-Gzdw · YouTube
+- **m14** הווידאופדיה של חדשות 2 על העלייה מאתיופיה ועל המבצע החשאי של 1991. · https://www.youtube.com/watch?v=SV6qsZtq8cw · החדשות
+- **m15** סרטון של הקונגרס היהודי העולמי על 36 השעות של המבצע, ב-24–25 במאי 1991. · https://www.youtube.com/watch?v=Bvy0ltOPQuE · World Jewish Congress
+- **m16** תיעוד מהמבצע ב-1991, שצולם ועובד על ידי גלן שטיין. · https://www.youtube.com/watch?v=TTrYLlk6W38 · Glenn Stein
+
+## מחלוקות (5)
+
+- כמה יהודי אתיופיה הועלו במבצע?
+  - ישראל היום: 14,325 ‹c1›
+  - הסוכנות היהודית: יותר מ-14,300 ‹c2›
+  - הג'וינט: קצת יותר מ-14,000 ‹c3›
+  - Jewish Press ו-Israel National News: 14,500 ‹c61, c62›
+- כמה מטוסים השתתפו במבצע?
+  - ישראל היום: 35 כלי טיס ישראליים ‹c1›
+  - הג'וינט: 34 מטוסים ישראליים, שביצעו 40 טיסות ‹c3›
+  - Israel National News: 34 מטוסים ‹c62›
+- כמה נוסעים היו על המטוס העמוס ביותר?
+  - Transportation History ו-Israel Forever Foundation: 1,122 נוסעים במטוס 747 של אל על ‹c35, c38›
+  - הסוכנות היהודית: לפחות 1,078 בני אדם ‹c36›
+  - לפי הקריה האקדמית אונו, אחד המטוסים נשא 1,008 בני אדם, ולדבריה זהו שיא עולמי שלא נשבר למספר הנוסעים הגדול ביותר בטיסה אחת. ‹c37›
+- כמה תינוקות נולדו במהלך הטיסות?
+  - הסוכנות היהודית: שני תינוקות על מטוס אחד ‹c36›
+  - ה-Jewish Chronicle: עד שבעה תינוקות ‹c39›
+  - Jewish Press: חמש נשים ילדו במטוס ‹c40›
+- כמה זמן ארך המבצע?
+  - הסוכנות היהודית, הג'וינט ו-Israel National News: 36 שעות ‹c2, c4, c62›
+  - ארכיון הג'וינט: המבצע הסתיים עד צהרי יום שבת ‹c5›
+  - אבי מזרחי, בראיון ב-2021: בתוך 24 שעות ‹c58›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://www.idf.il/en/minisites/humanitarian-missions/today-in-history-idf-airlifts-14-500
+- המקור לא נפתח בהורדה: https://ejewishphilanthropy.com/operation-solomon-a-look-back-in-photos/
+- מחלוקת שנרשמה במחקר: מספר העולים: 14,325 (רוב המקורות), 14,500 (צה"ל) או מעל 14,000 (JDC).
+- מחלוקת שנרשמה במחקר: מספר המטוסים: 35 (רוב המקורות) או 34 (צה"ל).
+- מחלוקת שנרשמה במחקר: מספר הנוסעים בטיסה השוברת שיא: 1,088, 1,122 או 1,008, לפי המקור.
+- מחלוקת שנרשמה במחקר: משך המבצע המתוכנן: 10–15 ימים לפי מקור אחד, או 48 שעות לפי JDC.
+- מחלוקת שנרשמה במחקר: המסמך הרשמי הראשוני, כגון מקור ממשלתי או מכתבי ארה"ב, לא אותר בחיפוש. אפשר לחפש אותו בארכיון צה"ל, במשרד החוץ או בכנסת.

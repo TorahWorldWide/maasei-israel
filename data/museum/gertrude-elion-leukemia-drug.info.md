@@ -1,0 +1,298 @@
+# דף מידע: גרטרוד אליון פיתחה את אחת התרופות המוצלחות הראשונות ללוקמיה בילדים ותרופה שאפשרה השתלות איברים
+
+`gertrude-elion-leukemia-drug` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (67)
+
+- **c55** לפי Blood Cancer UK, אליון נולדה בניו יורק ב-1918 להורים יהודים מהגרים ממזרח אירופה.
+  - ציטוט: „Born in New York in 1918 to Jewish immigrants from Eastern Europe“
+  - [Blood Cancer UK, Gertrude Elion: how one woman's determination transformed cancer treatment](https://bloodcancer.org.uk/news/gertrude-elion-how-one-womans-determination-transformed-cancer-treatment/) · שורה 6 · confirmed
+- **c14** פרס נובל לפיזיולוגיה או רפואה 1988 הוענק במשותף לבלק, לאליון ולהיצ'ינגס על תגליותיהם בעקרונות חשובים לטיפול תרופתי.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1988 was awarded jointly to Sir James W. Black, Gertrude B. Elion and George H. Hitchings“
+  - [NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1988](https://www.nobelprize.org/prizes/medicine/1988/summary/) · שורה 13 · confirmed
+- **c1** אליון כתבה שסבה, שאהבה מאוד, מת מסרטן כשהייתה בת 15, ושהדבר הניע אותה לעשות משהו שעשוי להוביל לריפוי המחלה.
+  - ציטוט: „my grandfather, whom I loved dearly, died of cancer when I was 15. I was highly motivated to do something that might eventually lead to a cure for this terrible disease.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 3 · confirmed
+- **c44** לפי המוזיאון הלאומי להיסטוריית נשים, היצ'ינגס שכר את אליון כעוזרת מעבדה שנתיים אחרי שהחל לעבוד בברוז וולקאם ב-1942.
+  - ציטוט: „Two years later, he hired Elion as a lab assistant.“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 22 · confirmed
+- **c48** לפי PBS, אליון שמעה על ברוז וולקאם דרך אביה, וב-1944 היצ'ינגס שכר אותה במקום ב-50 דולר לשבוע.
+  - ציטוט: „In 1944, on her father's suggestion, she went to Burroughs Wellcome for an interview. George Hitchings (b. 1905) hired her on the spot for $50 a week.“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 2 · confirmed
+- **c16** לפי ארכיון הנשים היהודיות, אליון סייעה לפתח את הכימותרפיה הראשונה ללוקמיה בילדים ואת התרופה המדכאת חיסון שאפשרה השתלות איברים.
+  - ציטוט: „She helped develop the first chemotherapy for childhood leukemia, the immunosuppressant that made organ transplantation possible, the first effective anti-viral medication“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 6 · confirmed
+- **c50** לפי PBS, בשילוב עם תרופות אחרות הגיעו הרופאים בסופו של דבר לשיעור ריפוי של כ-80 אחוז עם 6-MP.
+  - ציטוט: „Eventually doctors would learn to use 6-MP in combination with other drugs and reach a cure rate of about 80 percent.“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 5 · confirmed
+- **c34** לפי האקדמיה הלאומית למדעים, אליון בילתה 39 שנים בברוז וולקאם והפכה ב-1967 לראש המחלקה לתרפיה ניסויית.
+  - ציטוט: „spent the next 39 years at Burroughs Wellcome, becoming head of the Department of Experimental Therapy in 1967“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 12 · confirmed
+- **c30** לפי האקדמיה הלאומית למדעים, ה-FDA אישר את 6MP בסוף 1953, עשרה חודשים בלבד אחרי תחילת הניסויים הקליניים.
+  - ציטוט: „the U.S. Food and Drug Administration approved its use late in 1953—only 10 months after clinical trials began“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 9 · confirmed
+- **c22** לפי ארכיון הנשים היהודיות, אליון הייתה האישה הראשונה שהוכנסה להיכל התהילה הלאומי של ממציאים ב-1991.
+  - ציטוט: „In 1991, she was the first woman inducted into the National Inventors Hall of Fame.“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 14 · confirmed
+- **c42** לפי המוזיאון הלאומי להיסטוריית נשים, אליון הייתה בתם של מהגרים יהודים שהגיעו לארה"ב כבני נוער.
+  - ציטוט: „She was the daughter of Jewish immigrants, her parents each having come to the U.S. as teenagers.“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 8 · confirmed
+- **c18** לפי ארכיון הנשים היהודיות, אביה של אליון בא משושלת ארוכה של רבנים.
+  - ציטוט: „Her father came from a long line of rabbis.“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 9 · confirmed
+- **c2** לפי אליון, אביה השקיע רבות בשוק ההון ופשט רגל בקריסת 1929.
+  - ציטוט: „had invested heavily in the stock market, and in the crash of 1929 had gone into bankruptcy“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 4 · confirmed
+- **c3** אליון כתבה שאלמלא הנטר קולג' היה מכללה חינמית, ייתכן שלא הייתה מקבלת השכלה גבוהה.
+  - ציטוט: „Had it not been that Hunter College was a free college, and that my grades were good enough for me to enter it, I suspect I might never have received a higher education.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 4 · confirmed
+- **c32** אליון סיפרה שאיש לא לקח אותה ברצינות ושתהו מדוע רצתה להיות כימאית כשאף אישה לא עסקה בכך.
+  - ציטוט: „Nobody took me seriously. They wondered why in the world I wanted to be a chemist when no women were doing that.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 11 · confirmed
+- **c56** לפי Blood Cancer UK, חיפוש עבודה בתחום הכימיה שנשלט על ידי גברים היה קשה.
+  - ציטוט: „Looking for a job within the male-dominated chemistry field was tough.“
+  - [Blood Cancer UK, Gertrude Elion: how one woman's determination transformed cancer treatment](https://bloodcancer.org.uk/news/gertrude-elion-how-one-womans-determination-transformed-cancer-treatment/) · שורה 12 · confirmed
+- **c59** לפי אנציקלופדיה דוט קום, אליון נדחתה על ידי 15 בתי ספר לתארים מתקדמים כשביקשה עוזרות מחקר במעבדה.
+  - ציטוט: „Elion was rejected by a total of 15 graduate schools when she applied for a laboratory assistantship.“
+  - [Encyclopedia.com, Elion, Gertrude B. (1918–1999)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999) · שורה 15 · confirmed
+- **c6** אליון עבדה כעוזרת מעבדה אצל כימאי שלא יכול היה לשלם לה משכורת באותה עת, כי חשבה שהניסיון שווה זאת.
+  - ציטוט: „Although he was unable to pay me any salary at that time, I decided that the experience would be worthwhile.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 6 · confirmed
+- **c7** אליון כתבה שהגיעה לשכר של 20 דולר בשבוע אחרי שנה וחצי באותה עבודה.
+  - ציטוט: „I stayed there for a year and a half and was finally making the magnificent sum of $20 a week.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 6 · confirmed
+- **c5** אליון סיפרה שהייתה האישה היחידה בכיתת התואר השני שלה בכימיה ושאיש לא הפריע לכך.
+  - ציטוט: „I was the only female in my graduate chemistry class but no one seemed to mind, and I did not consider it at all strange.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 6 · confirmed
+- **c9** אליון עבדה בבקרת איכות אנליטית בחברת מזון גדולה, עבודה שמצאה חוזרת על עצמה.
+  - ציטוט: „I did analytical quality control work for a major food company.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 8 · confirmed
+- **c33** לפי האקדמיה הלאומית למדעים, בתפקיד אנליטי מוקדם עבודתה של אליון כללה מדידת חומציות של חמוצים וצבע של מיונז.
+  - ציטוט: „her job included the measurement of the acidity of pickles and the color of mayonnaise“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 12 · confirmed
+- **c38** אליון כתבה בהערות להרצאה שנדרשו שבע שנים של עבודות שונות עד שמחסור בגברים אפשר לה להוכיח את עצמה.
+  - ציטוט: „It's true it took seven years of various jobs, including a year in graduate school and two years of high school teaching before the shortage of men in civilian jobs gave me the opportunity to prove myself.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 32 · confirmed
+- **c10** אליון סיפרה שהיצ'ינגס אפשר לה ללמוד במהירות ולקחת אחריות הולכת וגדלה כשהייתה מוכנה.
+  - ציטוט: „Dr. Hitchings permitted me to learn as rapidly as I could and to take on more and more responsibility when I was ready for it.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 8 · confirmed
+- **c12** אליון תיארה את העבודה המוקדמת כחקר גבולות חדשים, כשידוע היה מעט מאוד על ביוסינתזה של חומצות גרעין ועל האנזימים הקשורים בה.
+  - ציטוט: „We were exploring new frontiers, since very little was known about nucleic acid biosynthesis or the enzymes involved with it.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 10 · confirmed
+- **c43** לפי המוזיאון הלאומי להיסטוריית נשים, בשנות ה-50 אליון והיצ'ינגס פיתחו שיטה שיטתית לתכנון תרופות רציונלי, בניגוד לגישות הניסוי והטעייה.
+  - ציטוט: „Elion and George Hitchings developed a systematic method for rational drug design, as opposed to the much less efficient and relatively haphazard trial and error approaches“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 3 · confirmed
+- **c71** לפי אנציקלופדיה דוט קום, אליון הייתה כנראה האישה היחידה בתפקיד בכיר בחברת תרופות גדולה, ולפי הדיווחים הרגישה שלא חוותה אפליה בברוז וולקאם.
+  - ציטוט: „Probably the only woman to hold a top-ranking position in a major pharmaceutical company, in 1967 and for many years after, she is said to have felt that she experienced no discrimination at Burroughs Wellcome.“
+  - [Encyclopedia.com, Elion, Gertrude Belle (Notable Scientists / World of Chemistry)](https://www.encyclopedia.com/science/news-wires-white-papers-and-books/elion-gertrude-belle) · שורה 9 · confirmed
+- **c21** לפי ארכיון הנשים היהודיות, תרכובות פורין ונגזרותיהן שימשו לעכב צמיחה של תאים פתוגניים על ידי חסימת הסינתזה של חומצות גרעין מסוימות.
+  - ציטוט: „purine compounds and their derivatives were used to inhibit the growth of such cells by blocking the synthesis of certain nucleic acids“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 12 · confirmed
+- **c31** לפי האקדמיה הלאומית למדעים, עד 1949 אליון סינתזה פורין שעיכב צמיחה בלוקמיה של עכברים, ובורצ'נל טיפל בו בארבעה חולים, ושניים מהם נכנסו להפוגה.
+  - ציטוט: „Joseph Burchenal at Sloan Kettering Institute in New York used to treat four patients with chronic granulocytic leukemia, two of whom went into remission“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 16 · confirmed
+- **c62** לפי אנציקלופדיה דוט קום, בניסויים הראשונים התרופה הייתה רעילה, אך אחרי שיפורים פעלה ביעילות ובבטחה.
+  - ציטוט: „During initial trials, the drug did indeed prove to be toxic. After refinements, however, it performed effectively and safely.“
+  - [Encyclopedia.com, Elion, Gertrude B. (1918–1999)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999) · שורה 23 · confirmed
+- **c29** לפי האקדמיה הלאומית למדעים, לייצור 6MP אליון החליפה אטום חמצן בטבעת הפורין באטום גופרית.
+  - ציטוט: „To make the successful 6MP, Trudy replaced an oxygen atom on the purine ring with a sulfur atom.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 9 · confirmed
+- **c28** לפי האקדמיה הלאומית למדעים, 6-מרקפטופורין היה האנטגוניסט הראשון של פורינים שהועיל בטיפול בלוקמיה לימפובלסטית חריפה בילדים.
+  - ציטוט: „The 6-mercaptopurine (6MP) became the first purine antagonist to be useful in the treatment of acute lymphoblastic leukemia in children.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 9 · confirmed
+- **c45** לפי המוזיאון הלאומי להיסטוריית נשים, אליון בילתה שש שנים בבדיקת השילוב היעיל ביותר של 6-MP עם תרופות אחרות נגד לוקמיה בילדים, וכיום גישה זו מרפאה את רוב החולים.
+  - ציטוט: „she spent six years researching the most effective combination of 6-MP with other drugs to battle childhood leukemia, and today this approach is able to cure most patients“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 29 · confirmed
+- **c57** לפי Blood Cancer UK, היום מרקפטופורין משמש לטיפול בלוקמיה לימפובלסטית חריפה ובלוקמיה פרומיאלוציטית חריפה, ואחראי לעלייה בשיעורי ההישרדות בסרטן דם בילדים.
+  - ציטוט: „is responsible for the greatly increased survival rates we see today in childhood blood cancer.“
+  - [Blood Cancer UK, Gertrude Elion: how one woman's determination transformed cancer treatment](https://bloodcancer.org.uk/news/gertrude-elion-how-one-womans-determination-transformed-cancer-treatment/) · שורה 26 · confirmed
+- **c66** לפי הרווארד SITN, 6-MP משפיע זמנית גם על תאים מתחלקים תקינים כמו תאי מערכת החיסון, זקיקי שיער ומערכת העיכול, מה שמסביר תופעות לוואי של כימותרפיה.
+  - ציטוט: „Unfortunately, normally proliferating cells, such as cells of the immune system, hair follicles, and digestive system, are also temporarily affected by this drug“
+  - [Harvard SITN, Gertrude Elion: Forging the path towards a cure for cancer](https://sites.harvard.edu/sitn/?p=19853) · שורה 6 · confirmed
+- **c51** לפי PBS, עד 1961 ניסו השתלות כליה בבני אדם, ובעזרת אימוראן החולים החלו לשרוד.
+  - ציטוט: „By 1961, kidney transplants on humans were attempted, and soon, with the help of Imuran, patients were surviving.“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 6 · confirmed
+- **c47** לפי המוזיאון הלאומי להיסטוריית נשים, בשנות ה-60 אליון והיצ'ינגס הראו שתרופות הפוגעות ב-DNA של חיידקים ווירוסים יכולות להילחם במחלות זיהומיות, ומכאן הגיעו פירימתמין וטרימתופרים.
+  - ציטוט: „In the 1960s, Elion and Hitchings established that drugs targeting bacterial and viral DNA could be used to fight infectious diseases.“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 31 · confirmed
+- **c13** אליון כתבה שמונתה ב-1967 לראש המחלקה לתרפיה ניסויית ונשארה בתפקיד עד פרישתה ב-1983.
+  - ציטוט: „in 1967 I was appointed Head of the Department of Experimental Therapy, a position which I held until I retired in 1983“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 13 · confirmed
+- **c52** לפי PBS, בתחילת שנות ה-70 צוותה של אליון פיתח את אקיקלוביר, יעיל נגד הרפס, שלבקת חוגרת ווירוס אפשטיין-בר.
+  - ציטוט: „in the early 1970s Elion's team developed acyclovir (trade name Zovirax), effective against herpes, shingles, and Epstein-Barr virus“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 7 · confirmed
+- **c46** לפי המוזיאון הלאומי להיסטוריית נשים, אקיקלוביר סונתז תחילה על ידי מדען אחר, ואליון היא שקבעה כיצד בדיוק הוא פועל.
+  - ציטוט: „Though initially synthesized by another scientist, Elion was the one to determine exactly how it worked.“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 34 · confirmed
+- **c53** לפי PBS, אליון פרשה ב-1983 ותוך שנה היחידה שלה השתמשה בשיטותיה לפיתוח AZT, התרופה הראשונה שאושרה בארה"ב לטיפול ב-HIV.
+  - ציטוט: „Elion retired in 1983 and within a year her former unit used her methods to develop AZT, the first drug licensed in the United States to treat HIV.“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 7 · confirmed
+- **c65** לפי אנציקלופדיה דוט קום, רוב התרופות שהמציאה אליון נכללות ברשימת התרופות החיוניות של ארגון הבריאות העולמי.
+  - ציטוט: „Most of the drugs she invented are included in the World Health Organization's list of essential drugs.“
+  - [Encyclopedia.com, Elion, Gertrude B. (1918–1999)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999) · שורה 36 · confirmed
+- **c39** אליון כתבה שהסיפוק מלראות אנשים מבריאים ממחלות כמו לוקמיה, אי ספיקת כליות ודלקת מוח הרפס אינו ניתן לתיאור במילים.
+  - ציטוט: „The thrill of seeing people get well who might otherwise have died of diseases like leukemia, kidney failure, and herpes virus encephalitis cannot be described in words.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 33 · confirmed
+- **c54** לפי PBS, ועדת נובל ציינה שהזוכים הציגו גישה רציונלית יותר לפיתוח תרופות, בניגוד לשינוי כימי של תוצרי טבע.
+  - ציטוט: „While drug development had earlier mainly been built on chemical modification of natural products, they introduced a more rational approach based on the understanding of basic biochemical and physiological processes.“
+  - [PBS, A Science Odyssey, Gertrude Elion](https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html) · שורה 7 · confirmed
+- **c72** לפי אנציקלופדיה דוט קום, ועדת נובל מעטות מכבדת מפתחי תרופות, ובשנת 1988 הוענק הפרס לאליון ולהיצ'ינגס על סדרת תרופות חשובות.
+  - ציטוט: „The Nobel Prize Committee rarely honors the work of scientists who develop new drugs.“
+  - [Encyclopedia.com, Elion, Gertrude Belle (Notable Scientists / World of Chemistry)](https://www.encyclopedia.com/science/news-wires-white-papers-and-books/elion-gertrude-belle) · שורה 6 · confirmed
+- **c15** אליון נשאה את הרצאת הנובל שלה ב-8 בדצמבר 1988 במכון קרולינסקה בשטוקהולם.
+  - ציטוט: „Gertrude B. Elion held her Nobel Lecture on 8 December 1988, at Karolinska Institutet, Stockholm.“
+  - [NobelPrize.org, הרצאת נובל של אליון, 1988](https://www.nobelprize.org/prizes/medicine/1988/elion/lecture/) · שורה 14 · confirmed
+- **c25** לפי ארכיון הנשים היהודיות, אליון קיבלה את פרס קיין של האגודה האמריקנית לחקר הסרטן ב-1985.
+  - ציטוט: „the American Association of Cancer Research Cain Award (1985)“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 14 · confirmed
+- **c36** לפי האקדמיה הלאומית למדעים, אליון קיבלה את פרס קיין של האגודה האמריקנית לחקר הסרטן ב-1984.
+  - ציטוט: „the Cain Award from the American Association for Cancer Research in 1984“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 25 · confirmed
+- **c23** לפי ארכיון הנשים היהודיות, אליון קיבלה לצד פרס נובל עשרים תארי כבוד.
+  - ציטוט: „In addition to the 1988 Nobel Prize and twenty honorary doctoral degrees, Elion received the Garvan Medal“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 14 · confirmed
+- **c27** לפי האקדמיה הלאומית למדעים, אליון החזיקה ב-45 פטנטים וב-23 תארי כבוד.
+  - ציטוט: „as well as holder of 45 patents, 23 honorary degrees, and a long list of other honors“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 6 · confirmed
+- **c67** לפי הרווארד SITN, אליון קיבלה 26 תארי כבוד.
+  - ציטוט: „Dr. Elion received 26 honorary doctorate degrees, the National Medal of Science, admission into the Royal Society, and the Nobel Prize in Medicine.“
+  - [Harvard SITN, Gertrude Elion: Forging the path towards a cure for cancer](https://sites.harvard.edu/sitn/?p=19853) · שורה 8 · confirmed
+- **c64** לפי אנציקלופדיה דוט קום, אליון החזיקה ביותר מ-40 פטנטים, נדירות בקרב נשים.
+  - ציטוט: „Gertrude Elion held over 40 patents, a rarity for a woman.“
+  - [Encyclopedia.com, Elion, Gertrude B. (1918–1999)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999) · שורה 36 · confirmed
+- **c24** לפי ארכיון הנשים היהודיות, אליון דאגה שעובדיה יקבלו קרדיט על עבודתם במקום לקחת אותו לעצמה כראש המעבדה.
+  - ציטוט: „ensuring they received credit for their work instead of taking the credit she would normally be given as head of the lab where the work was done“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 6 · confirmed
+- **c35** אליון אמרה שמה שכיוונו אליו היה להבריא אנשים, וסיפוק זה גדול בהרבה מכל פרס.
+  - ציטוט: „What we were aiming at was getting people well, and the satisfaction of that is much greater than any prize you can get.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 22 · confirmed
+- **c19** לפי ארכיון הנשים היהודיות, אליון איבדה אתארוסה ולא נישאה מעולם.
+  - ציטוט: „During this period, she also suffered the death of her fiancé and never married.“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 11 · confirmed
+- **c69** לפי Massive Science, אליון הטילה ספק שהייתה מצליחה כל כך אילו היו לה ילדים.
+  - ציטוט: „Elion expressed doubt that she would have been so successful if she had children“
+  - [Massive Science, Gertrude Elion, science hero of drug discovery](https://massivesci.com/articles/gertrude-elion-science-hero-drug-discovery/) · שורה 23 · confirmed
+- **c40** לפי האקדמיה הלאומית למדעים, אליון התמוטטה בהליכתה היומית, נלקחה לבית החולים באוניברסיטת צפון קרוליינה בצ'אפל היל ומתה בגיל 81.
+  - ציטוט: „Trudy collapsed and was taken to the University of North Carolina Hospital in Chapel Hill, where she died at midnight at age eighty-one.“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · שורה 34 · confirmed
+- **c8** לפי אליון, היא קיבלה תואר שני במדעים בכימיה ב-1941.
+  - ציטוט: „obtained my Master of Science degree in chemistry in 1941“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 7 · confirmed
+- **c11** אליון כתבה שבחרה להישאר בעבודתה ולוותר על הדוקטורט.
+  - ציטוט: „I made what was then a critical decision in my life, to stay with my job and give up the pursuit of a doctorate.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · שורה 9 · confirmed
+- **c20** לפי ארכיון הנשים היהודיות, אליון נאלצה לעזוב את התוכנית לדוקטורט כשדיקן המכללה הציב בפניה בחירה בין לימודיה לעבודתה.
+  - ציטוט: „She began the doctoral program at Brooklyn Polytechnic but was forced to leave after two years when the college dean made her choose between her education and her job.“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 11 · confirmed
+- **c58** לפי אנציקלופדיה דוט קום, אליון קיבלה אישור FDA ל-6MP ב-1953, וב-1975 סינתזה עם היצ'ינגס את אקיקלוביר, הטיפול היעיל הראשון בהרפס.
+  - ציטוט: „In 1975, Elion and Hitchings synthesized the drug acyclovir, the first effective treatment for herpes.“
+  - [Encyclopedia.com, Elion, Gertrude B. (1918–1999)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999) · שורה 29 · confirmed
+- **c26** לפי ארכיון הנשים היהודיות, אליון מתה ביום ראשון, 21 בפברואר 1999, בצ'אפל היל שבצפון קרוליינה.
+  - ציטוט: „Gertrude Elion died on Sunday, February 21, 1999, in Chapel Hill, North Carolina, where she lived.“
+  - [Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion](https://jwa.org/encyclopedia/article/elion-gertrude-belle) · שורה 15 · confirmed
+- **c70** לפי אנציקלופדיה דוט קום, אליון מתה ב-20 בפברואר 1999 בצ'אפל היל.
+  - ציטוט: „She died on February 20, 1999, in Chapel Hill, North Carolina.“
+  - [Encyclopedia.com, Elion, Gertrude Belle (Notable Scientists / World of Chemistry)](https://www.encyclopedia.com/science/news-wires-white-papers-and-books/elion-gertrude-belle) · שורה 13 · confirmed
+- **c73** לפי המוזיאון הלאומי להיסטוריה של נשים בארצות הברית, אליון קיבלה תואר שני במדעים ב-1941.
+  - ציטוט: „finally earning her Master of Science in 1941“
+  - [National Women's History Museum, Gertrude B. Elion](https://www.womenshistory.org/node/2423) · שורה 17 · confirmed
+- **c-aud-20261127-1** לפי האקדמיה הלאומית למדעים, היא פיתחה שתיים מהתרופות המוצלחות הראשונות ללוקמיה, וגם את אזתיופרין, שמונע דחייה של השתלות כליה.
+  - ציטוט: „an agent to prevent the rejection of kidney transplants“
+  - [National Academy of Sciences, Biographical Memoir, Gertrude B. Elion](https://nap.nationalacademies.org/read/9977/chapter/3) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי המוזיאון הלאומי להיסטוריית נשים, אליון והיצ'ינגס הראו שתרופות שפוגעות ב-DNA של חיידקים ווירוסים יכולות להילחם במחלות זיהומיות.
+  - ציטוט: „Elion and Hitchings established that drugs targeting bacterial and viral DNA could be used to fight infectious diseases“
+  - [National Women's History Museum, Gertrude B. Elion biography, 2025](https://www.womenshistory.org/education-resources/biographies/Gertrude-Elion) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי אליון, אביה היגר מליטא לארה"ב בגיל 12, ואמה הגיעה בגיל 14.
+  - ציטוט: „My father emigrated from Lithuania to the United States at the age of 12.“
+  - [NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון](https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/) · audit 2026-11-27 · confirmed
+
+## מקורות (13)
+
+- **src1** Blood Cancer UK, Gertrude Elion: how one woman's determination transformed cancer treatment · organisation · https://bloodcancer.org.uk/news/gertrude-elion-how-one-womans-determination-transformed-cancer-treatment/
+- **src2** NobelPrize.org, פרס נובל לפיזיולוגיה או רפואה 1988 · official · https://www.nobelprize.org/prizes/medicine/1988/summary/
+- **src3** NobelPrize.org, Gertrude B. Elion – Biographical, האוטוביוגרפיה של אליון · official · https://www.nobelprize.org/prizes/medicine/1988/elion/biographical/
+- **src4** National Women's History Museum, Gertrude B. Elion · reference · https://www.womenshistory.org/node/2423
+- **src5** PBS, A Science Odyssey, Gertrude Elion · reference · https://www.pbs.org/wgbh/aso/databank/entries/dm50le.html
+- **src6** Jewish Women's Archive, Encyclopedia, Gertrude Belle Elion · reference · https://jwa.org/encyclopedia/article/elion-gertrude-belle
+- **src7** National Academy of Sciences, Biographical Memoir, Gertrude B. Elion · reference · https://nap.nationalacademies.org/read/9977/chapter/3
+- **src8** Encyclopedia.com, Elion, Gertrude B. (1918–1999) · reference · https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/elion-gertrude-b-1918-1999
+- **src9** Encyclopedia.com, Elion, Gertrude Belle (Notable Scientists / World of Chemistry) · reference · https://www.encyclopedia.com/science/news-wires-white-papers-and-books/elion-gertrude-belle
+- **src10** Harvard SITN, Gertrude Elion: Forging the path towards a cure for cancer · press · https://sites.harvard.edu/sitn/?p=19853
+- **src11** NobelPrize.org, הרצאת נובל של אליון, 1988 · official · https://www.nobelprize.org/prizes/medicine/1988/elion/lecture/
+- **src12** Massive Science, Gertrude Elion, science hero of drug discovery · press · https://massivesci.com/articles/gertrude-elion-science-hero-drug-discovery/
+- **src9001** National Women's History Museum, Gertrude B. Elion biography, 2025 · organisation · https://www.womenshistory.org/education-resources/biographies/Gertrude-Elion
+
+## תמונות (13)
+
+- **m3** דיוקן שחור-לבן של גרטרוד אליון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nci-vol-8236-300_Gertrude_Elion.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m4** אישה וגבר בחלוקי מעבדה ליד שולחן עבודה עמוס כלי זכוכית וציוד; לפי תיאור הקובץ, צילום של הצמד היצ'ינגס ואליון.
+  - מקור: https://commons.wikimedia.org/wiki/File:George_Hitchings_and_Gertrude_Elion_1948.jpg · Wikimedia Commons · קרדיט: GlaxoSmithKline plc · רישיון: CC BY 4.0
+- **m9** אליון במעבדה, בחלוק לבן עם סמל Wellcome, מחזיקה דגם מולקולרי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Gertrude_Elion_Wellcome_L0034256.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m10** אליון מחייכת במעבדה, לבושה חלוק לבן ועניבת צוואר בגוון בז'.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_Gertrude_Elion_Wellcome_L0034255.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m11** דיוקן שמן של גרטרוד אליון על רקע צהוב, צויר ב-1990 בידי סר רוי קלן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gertrude_Elion._Oil_painting_by_Sir_Roy_Calne%2C_1990._Wellcome_L0024105.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m14** גבר ואישה בחלוקי מעבדה מחזיקים דגמים מולקולריים מול לוח עם נוסחאות; לפי תיאור הקובץ, היצ'ינגס ואליון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Hitchings_and_Elion_Wellcome_L0034259.jpg · Wikimedia Commons · קרדיט: Will &amp; Deni McIntyre · רישיון: CC BY 4.0
+- **m21** היצ'ינגס ואליון, זוכי פרס נובל, בחלוקי מעבדה מחזיקים דגמים מולקולריים מול לוח עם נוסחאות כימיות
+  - מקור: https://commons.wikimedia.org/wiki/File:Hitchings_and_Elion_Wellcome_L0034253.jpg · Wikimedia Commons · קרדיט: Will &amp; Deni McIntyre · רישיון: CC BY 4.0
+- **m22** היצ'ינגס ואליון, זוכי פרס נובל, מחייכים במעבדה ומחזיקים דגמים מולקולריים
+  - מקור: https://commons.wikimedia.org/wiki/File:Hitchings_and_Elion_Wellcome_L0034254.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m23** ציור קיר של גרטרוד בל אליון בבית החולים ואל ד'הברון
+  - מקור: https://commons.wikimedia.org/wiki/File:Pioneres_Gertrude_Belle_Elion.jpg · Wikimedia Commons · קרדיט: Joandrés · רישיון: CC BY-SA 4.0
+- **m24** ג'ורג' היצ'ינגס יושב עם ספר פתוח בידיו
+  - מקור: https://commons.wikimedia.org/wiki/File:G._Hitchings._Wellcome_L0000749.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m25** ג'ורג' היצ'ינגס בחלוק מעבדה ליד ציוד מעבדה במעבדות ברוז וולקאם בבקנהאם, קנט
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr_George_H._Hitchings_at_Wellcome_Beckenham_Wellcome_L0075222.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m29** צילום של איור: מפעל הכימיקלים של ברוז וולקאם בטאקהו, ניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:%27Burroughs_Wellcome_Chemical_and_Galenical_works%27%2C_New_York._Wellcome_M0008629.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m30** איור של חדר מעבדה כימית במעבדות המחקר של ברוז וולקאם בטאקהו, ניו יורק
+  - מקור: https://commons.wikimedia.org/wiki/File:Chemical_Laboratory_room_Wellcome_L0041460.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m15** סרטון של פרס נובל על אליון, שיצרה תרופות כדי להקל על סבל אנושי. · https://www.youtube.com/watch?v=whqx0aE_3QY · Nobel Prize
+- **m16** ראיון מלא עם אליון באקדמיה להישגים (Academy of Achievement), מחזור 1989. · https://www.youtube.com/watch?v=kamweFBx0iU · Academy of Achievement
+- **m17** כתבה בסדרה CUNY Laureates של CUNY TV על אליון, בוגרת הנטר קולג'. · https://www.youtube.com/watch?v=Cr2VD3E_Ixk · CUNY TV
+- **m18** סרט של קרן ברוז וולקאם על מורשתה של אליון, ובו הנסיעה לשטוקהולם לטקס הנובל. · https://www.youtube.com/watch?v=qqza99M1b3s · Burroughs Wellcome Fund
+- **m19** קטע שבו אליון מדברת על מחקר האיידס והסרטן, עם רקע על פיתוח אציקלוביר. · https://www.youtube.com/watch?v=TuJBNtgrWkc · iSTEM Care
+
+## מחלוקות (6)
+
+- למה עזבה אליון את הדוקטורט?
+  - אליון כתבה שבחרה להישאר בעבודתה ולוותר על הדוקטורט ‹c11›
+  - ארכיון הנשים היהודיות כותב שנאלצה לעזוב את התוכנית לדוקטורט, כשדיקן המכללה הציב בפניה בחירה בין הלימודים לעבודה ‹c20›
+- מתי פותח אקיקלוביר?
+  - PBS: בתחילת שנות ה-70 ‹c52›
+  - אנציקלופדיה דוט קום: ב-1975, יחד עם היצ'ינגס, כטיפול היעיל הראשון בהרפס ‹c58›
+- באיזו שנה קיבלה אליון את פרס קיין?
+  - ארכיון הנשים היהודיות: 1985 ‹c25›
+  - האקדמיה הלאומית למדעים: 1984 ‹c36›
+- כמה תארי כבוד קיבלה אליון?
+  - ארכיון הנשים היהודיות: עשרים ‹c23›
+  - האקדמיה הלאומית למדעים: 23 ‹c27›
+  - הרווארד SITN: 26 ‹c67›
+- כמה פטנטים החזיקה אליון?
+  - האקדמיה הלאומית למדעים: 45 ‹c27›
+  - אנציקלופדיה דוט קום: יותר מ-40 ‹c64›
+- מתי מתה אליון?
+  - ארכיון הנשים היהודיות: ביום ראשון, 21 בפברואר 1999, בצ'אפל היל שבצפון קרוליינה ‹c26›
+  - אנציקלופדיה דוט קום: ב-20 בפברואר 1999, בצ'אפל היל ‹c70›
+
+## מה לא נמצא
+
+- לפי האקדמיה הלאומית למדעים, עד 1949 סינתזה אליון פורין שעיכב צמיחה בלוקמיה של עכברים, וג'וזף בורצ'נל ממכון סלואן קטרינג טיפל בו בארבעה חולים בלוקמיה גרנולוציטית כרונית, ושניים מהם נכנסו להפוגה.
+- לפי ארכיון הנשים היהודיות, אליון סייעה לפתח את התרופה המדכאת חיסון שאפשרה השתלות איברים, והארכיון מזהה את התרופה להשתלות כליה כאזתיופרין. לפי PBS, אזתיופרין הוא האימוראן: עד 1961 ניסו השתלות כליה בבני אדם, ובעזרת האימוראן החולים החלו לשרוד, כך שהמקורות מקשרים בין השתיים.
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה קיבלה אליון תואר שני? · https://www.womenshistory.org/node/2423
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: תאריך אישור/רישום 6-MP: 1953 לפי מקורות אחדים, פטנט ב-1954 לפי אחרים
+- מחלוקת שנרשמה במחקר: אליון לא סיימה דוקטורט, ובמקורות מסוימים מצוין שנדחתה על ידי 15 מוסדות; הפרטים משתנים
+- מחלוקת שנרשמה במחקר: הקרדיט משותף: הצ'ינגס ובלאק שותפים בנובל, ואזתיופרין נבדק קלינית ע"י חוקרים אחרים (Calne, Murray)
+- מחלוקת שנרשמה במחקר: היא אמריקאית ולא ישראלית; הקשר לאתר הוא מוצאה היהודי (הוריה מהגרים יהודים מליטא ופולין)

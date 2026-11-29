@@ -1,0 +1,283 @@
+# דף מידע: ריטה לוי-מונטלצ׳יני: מעבדה בחדר השינה תחת חוקי הגזע, גורם גדילת העצב ופרס נובל
+
+`rita-levi-montalcini-nerve-growth` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (59)
+
+- **c1** פרס נובל לפיזיולוגיה או רפואה לשנת 1986 הוענק במשותף לסטנלי כהן ולריטה לוי-מונטלצ׳יני.
+  - ציטוט: „The Nobel Prize in Physiology or Medicine 1986 was awarded jointly to Stanley Cohen and Rita Levi-Montalcini“
+  - [NobelPrize.org, Nobel Prize in Physiology or Medicine 1986](https://www.nobelprize.org/prizes/medicine/1986/summary/) · שורה 9 · confirmed
+- **c2** לוי-מונטלצ׳יני נולדה בטורינו שבאיטליה למשפחה יהודית אמידה.
+  - ציטוט: „Rita Levi-Montalcini was born in Turin, Italy, to a wealthy Jewish family.“
+  - [NobelPrize.org, Rita Levi-Montalcini facts](https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/) · שורה 9 · confirmed
+- **c10** חוקי הגזע של מוסוליני מ-1938 אסרו על מי שאינו ארי לעסוק בקריירה מקצועית או אקדמית.
+  - ציטוט: „when Mussolini’s newly published 1938 Race Laws forbade any non-Aryan from having a professional or academic career.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 21 · confirmed
+- **c11** היא בנתה מעבדה בחדר השינה, ויצרה סכינים מחטי תפירה והשתמשה במספריים של רופא עיניים ובפינצטה של שען.
+  - ציטוט: „She built a laboratory in her bedroom, fashioning scalpels from sewing needles, using an ophthalmologist’s tiny scissors and a watchmaker’s forceps.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 29 · confirmed
+- **c14** לוי-מונטלצ׳יני והמבורגר זיהו חומר בגידול שאותו כינו גורם גדילת העצב (NGF).
+  - ציטוט: „Levi-Montalcini and Hamburger figured out the cause: a substance in the tumour that they named nerve growth factor (NGF).“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 44 · confirmed
+- **c15** הביוכימאי סטנלי כהן, עמיתה באוניברסיטת וושינגטון, הצליח לבודד את ה-NGF מהגידול.
+  - ציטוט: „From that point, biochemist Stanley Cohen, her colleague at Washington University, was able to isolate the NGF, a protein subunit, from the tumour.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 44 · confirmed
+- **c16** ה-NGF היה הראשון מבין גורמי גדילת תאים רבים שמדענים מצאו בבעלי חיים.
+  - ציטוט: „NGF was the first of many cell-growth factors scientists would find in animals.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 46 · confirmed
+- **c18** ב-2001 קיבלה את אחד מאותות הכבוד הגבוהים באיטליה כשהפכה לסנאטורית לכל החיים.
+  - ציטוט: „She received one of Italy’s highest honours in 2001 when she became a senator for life“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 51 · confirmed
+- **c5** לוי-מונטלצ׳יני מתה בגיל 103 והפכה לזוכת הנובל שחיה הכי הרבה שנים.
+  - ציטוט: „Levi-Montalcini died aged 103 years, thereby becoming the longest-living Nobel Laureate.“
+  - [NobelPrize.org, Rita Levi-Montalcini facts](https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/) · שורה 9 · confirmed
+- **c23** לפי JWA, באוניברסיטת וושינגטון ב-1951 העלתה לראשונה את ההשערה לקיומו של גורם גדילת העצב.
+  - ציטוט: „It was at Washington University, in 1951, that Levi-Montalcini first hypothesized the existence of the nerve growth factor.“
+  - [Jewish Women's Archive, This Week in Jewish Women's History, 13.10.1986](https://jwa.org/thisweek/oct/13/1986/rita-levi-montalcini) · שורה 3 · confirmed
+- **c35** לפי JTA, היא באה ממשפחה של אינטלקטואלים יהודים איטלקים בטורינו.
+  - ציטוט: „comes from a family of Italian Jewish intellectuals in Turin.“
+  - [JTA, Nobel laureate's life shaped by the fate of the Jewish people](https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people) · שורה 2 · confirmed
+- **c8** היא גדלה אצל אב סמכותני שהתנגד בתוקף להשכלת נשים מעבר לבית ספר לעידון.
+  - ציטוט: „Rita Levi-Montalcini was raised by an authoritarian father who strongly disapproved of women’s education beyond finishing school“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 9 · confirmed
+- **c9** היא דחסה לשמונה חודשים שנים של לימודי יוונית, לטינית ומתמטיקה ואז נכנסה לבית הספר לרפואה באוניברסיטת טורינו.
+  - ציטוט: „she crammed years’ worth of Greek, Latin and mathematics into eight months, and then entered medical school at the University of Turin.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 19 · confirmed
+- **c7** לוי-מונטלצ׳יני החלה את הקריירה המדעית שלה בסכנה, כיהודייה באיטליה הפשיסטית.
+  - ציטוט: „Rita Levi-Montalcini began her scientific career in danger, as a Jew in Fascist Italy.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 2 · confirmed
+- **c39** לפי JTA, היא התחננה בפני חקלאים לביצים "לילדים נזקקים" והפיקה מהן עוברים לעבודתה.
+  - ציטוט: „She begged for eggs “for needy children” from farmers and extracted the embryos for her work.“
+  - [JTA, Nobel laureate's life shaped by the fate of the Jewish people](https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people) · שורה 7 · confirmed
+- **c12** כיהודים, היא וג׳וזפה לוי לא יכלו לפרסם בכתבי עת איטלקיים, ותוצאותיהם פורסמו בכתבי עת זרים בראשית שנות הארבעים.
+  - ציטוט: „As Jews, they couldn’t publish in Italian journals, but their results were published in foreign journals in the early 1940s.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 33 · confirmed
+- **c13** כשהגרמנים פלשו והחלו לאסוף יהודים, היא ומשפחתה נסעו דרומה בשמות בדויים.
+  - ציטוט: „When the Germans invaded and started rounding up Jews, she and her family travelled south under false names.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 35 · confirmed
+- **c38** לפי JTA, הוריה היו אנשי משפחה אנטי-פשיסטית, ולכן חיו במחבוא בפירנצה בשם בדוי לוביזאטו.
+  - ציטוט: „they were forced to live clandestinely in Florence under the assumed name of Lovisato“
+  - [JTA, Nobel laureate's life shaped by the fate of the Jewish people](https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people) · שורה 6 · confirmed
+- **c28** לפי האנציקלופדיה, ב-1947 הזמין אותה ויקטור המבורגר להצטרף אליו באוניברסיטת וושינגטון.
+  - ציטוט: „In 1947 Victor Hamburger, then director of the zoology department at Washington University in St. Louis, invited Levi-Montalcini to join him.“
+  - [Shalvi/Hyman Encyclopedia of Jewish Women, Rita Levi-Montalcini](https://jwa.org/encyclopedia/article/levi-montalcini-rita) · שורה 12 · confirmed
+- **c29** לפי נובל, המבורגר הזמין אותה לסנט לואיס ב-1946, והיא נשארה שם 30 שנה.
+  - ציטוט: „Her future was secured in 1946, when Viktor Hamburger himself, curious about their conflicting results, invited her to the Washington University in St. Louis, Missouri.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 37 · confirmed
+- **c30** לפי מרכז בקר, בספטמבר 1947 קיבלה את הזמנת המבורגר לשתף פעולה כחוקרת עמיתה.
+  - ציטוט: „In September 1947 Rita Levi-Montalcini accepted Hamburger’s invitation to collaborate with him as a research associate.“
+  - [Washington University School of Medicine, Becker Library, Rita Levi-Montalcini](https://beckerexhibits.wustl.edu/mowihsp/bios/levi_montalcini.htm) · שורה 11 · confirmed
+- **c49** היא והמבורגר גילו שתאי עצב רבים מתים בהתפתחות רגילה.
+  - ציטוט: „Together, they found that many nerve cells die during normal development, and that limb amputations heighten this loss.“
+  - [The Scientist, Action at a Distance, Circa Early 1950s](https://www.the-scientist.com/foundations/action-at-a-distance-circa-early-1950s-68203) · שורה 23 · confirmed
+- **c50** היא השתילה גידולים על הקרום סביב עובר והוכיחה שהם עדיין מעודדים צמיחת עצבים.
+  - ציטוט: „Levi-Montalcini transplanted tumors onto the membrane around an embryo, where they were only connected to the developing animal by a common blood supply, and demonstrated that the tumors could still encourage neural growth.“
+  - [The Scientist, Action at a Distance, Circa Early 1950s](https://www.the-scientist.com/foundations/action-at-a-distance-circa-early-1950s-68203) · שורה 25 · confirmed
+- **c3** ב-1952 הצליחה לבודד חומר שנלקח מגידולים בעכברים וגרם לצמיחה נמרצת של מערכת העצבים בעוברי תרנגולת.
+  - ציטוט: „In 1952 she succeeded in isolating a substance harvested from tumors in mice that caused vigorous nervous system growth in chicken embryos.“
+  - [NobelPrize.org, Rita Levi-Montalcini facts](https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/) · שורה 11 · confirmed
+- **c51** לפי פייטרו קליסאנו, גילוי גורמי הגדילה הראשונים היה פריצת דרך בתחום המסרים החוץ-תאיים.
+  - ציטוט: „The discovery of these first growth factors was a “breakthrough in the field of extracellular messengers,”“
+  - [The Scientist, Action at a Distance, Circa Early 1950s](https://www.the-scientist.com/foundations/action-at-a-distance-circa-early-1950s-68203) · שורה 30 · confirmed
+- **c4** גילוי גורמי הגדילה העמיק את ההבנה של בעיות רפואיות כמו מומים, שיטיון סנילי, ריפוי איטי של פצעים ומחלות גידול.
+  - ציטוט: „The discovery of what are now known as growth factors has provided a deeper understanding of medical problems like deformities, senile dementia, delayed wound healing, and tumor diseases.“
+  - [NobelPrize.org, Rita Levi-Montalcini facts](https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/) · שורה 11 · confirmed
+- **c53** לפי JTA, העבודה של לוי-מונטלצ׳יני וכהן הניחה יסודות למחקר בסרטן, פרקינסון ו-ALS.
+  - ציטוט: „laid the foundations for research into cancer, Parkinson’s, and ALS.“
+  - [JTA, The Nobel-winning scientist who wouldn't let the Nazis keep her down, 2015](https://jta.org/jewniverse/2015/the-nobel-winning-scientist-who-wouldnt-let-the-nazis-keep-her-down) · שורה 3 · confirmed
+- **c22** לפי JWA, היא זכתה בנובל ב-13 באוקטובר 1986.
+  - ציטוט: „Rita Levi-Montalcini’s pioneering work on nerve growth earned her the Nobel Prize in Physiology or Medicine on October 13, 1986.“
+  - [Jewish Women's Archive, This Week in Jewish Women's History, 13.10.1986](https://jwa.org/thisweek/oct/13/1986/rita-levi-montalcini) · שורה 2 · confirmed
+- **c6** הרצאת הנובל שלה נישאה ב-8 בדצמבר 1986 במכון קרולינסקה בשטוקהולם.
+  - ציטוט: „Rita Levi-Montalcini held her Nobel Lecture on 8 December 1986, at Karolinska Institutet, Stockholm.“
+  - [NobelPrize.org, Nobel Lecture, Rita Levi-Montalcini, 1986](https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/lecture/) · שורה 17 · confirmed
+- **c25** ב-1986 הוענק לה ולכהן פרס לסקר למחקר רפואי.
+  - ציטוט: „In 1986, she and Cohen were awarded the Albert Lasker Medical Research Award.“
+  - [Jewish Women's Archive, This Week in Jewish Women's History, 13.10.1986](https://jwa.org/thisweek/oct/13/1986/rita-levi-montalcini) · שורה 4 · confirmed
+- **c21** לוי-מונטלצ׳יני אמרה שאילולא הופלתה לרעה או נרדפה, לא הייתה מקבלת את פרס נובל.
+  - ציטוט: „If I had not been discriminated against or had not suffered persecution, I would never have received the Nobel Prize.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 54 · confirmed
+- **c47** ב-1987 הוענק לה מדל המדע הלאומי של ארה״ב, וב-1988 פורסמה האוטוביוגרפיה שלה.
+  - ציטוט: „In 1987 she was awarded the National Medal of Science, and an autobiographical work, In Praise of Imperfection, was published in 1988.“
+  - [Encyclopaedia Britannica, Rita Levi-Montalcini](https://www.britannica.com/biography/Rita-Levi-Montalcini) · שורה 21 · confirmed
+- **c48** ציטוט מדל המדע הלאומי: פריצת דרך בנוירוביולוגיה בגילוי גורם גדילת העצב והשפעתו על המערכת העצבית הסימפתטית.
+  - ציטוט: „For a major breakthrough in neurobiology by her discovery of the Nerve Growth Factor and its effect on the growth of the sympathetic nervous system“
+  - [National Medal of Science, Rita Levi-Montalcini](https://nationalmedals.org/?p=1498) · שורה 1 · confirmed
+- **c26** היא הייתה האישה הראשונה שנבחרה לאקדמיה האפיפיורית למדעים ברומא.
+  - ציטוט: „She also became the first woman ever named to membership in the Pontifical Academy of Sciences in Rome.“
+  - [Jewish Women's Archive, This Week in Jewish Women's History, 13.10.1986](https://jwa.org/thisweek/oct/13/1986/rita-levi-montalcini) · שורה 4 · confirmed
+- **c17** היא ייסדה את המכון לביולוגיה של התא ברומא וכיהנה כמנהלת הראשונה שלו, וייסדה ב-2002 את המכון האירופי לחקר המוח.
+  - ציטוט: „she founded and was the first director of the Institute of Cell Biology in Rome. She founded the European Brain Research Institute in 2002.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 49 · confirmed
+- **c54** היא ייסדה ב-1992 קרן חינוך, ולפי המאמר הקרן תמכה ביותר מ-12,000 נשים וילדים.
+  - ציטוט: „to this day her charity has supported more than 12,000 women and children.“
+  - [Blue Stocking Society, Nobel Laureate Rita Levi-Montalcini: the discovery of Nerve Growth Factor, 22.9.2018](https://blue-stocking.org.uk/2018/09/22/nobel-laureate-rita-levi-montalcini-the-discovery-of-nerve-growth-factor/) · שורה 9 · confirmed
+- **c55** ב-1999 מינה אותה ארגון המזון והחקלאות של האו״ם לאחד מארבעת שגרירי ה-FAO הראשונים במאבק ברעב.
+  - ציטוט: „In 1999, the Food and Agriculture Organization of the United Nations named Rita Levi-Montalcini one of its first four FAO Ambassadors“
+  - [Washington University School of Medicine, Becker Library, Rita Levi-Montalcini](https://beckerexhibits.wustl.edu/mowihsp/bios/levi_montalcini.htm) · שורה 14 · confirmed
+- **c19** ב-2006, בגיל 97, הייתה לה ההצבעה המכרעת בפרלמנט האיטלקי במחלוקת תקציב.
+  - ציטוט: „In 2006, at the age of 97, she held the deciding vote in the Italian parliament in a budget dispute.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 53 · confirmed
+- **c20** היא איימה למשוך את תמיכתה אלא אם הממשלה תבטל את ההחלטה לקצץ במימון המדע.
+  - ציטוט: „She threatened to withdraw her support unless the government reversed its decision to cut science funding.“
+  - [NobelPrize.org, Women who changed science: Rita Levi-Montalcini](https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini) · שורה 53 · confirmed
+- **c37** לפי מקורות אחרים, נולדה למשפחה יהודית ספרדית בטורינו.
+  - ציטוט: „Levi-Montalcini was born in 1909 to a Sephardic Jewish family in Turin, Italy.“
+  - [Blue Stocking Society, Nobel Laureate Rita Levi-Montalcini: the discovery of Nerve Growth Factor, 22.9.2018](https://blue-stocking.org.uk/2018/09/22/nobel-laureate-rita-levi-montalcini-the-discovery-of-nerve-growth-factor/) · שורה 4 · confirmed
+- **c31** לפי האנציקלופדיה היהודית, היא נשארה באוניברסיטה עשרים ושש שנים.
+  - ציטוט: „offered her a post as lecturer at the university, where she remained for twenty-six years, continuing“
+  - [Shalvi/Hyman Encyclopedia of Jewish Women, Rita Levi-Montalcini](https://jwa.org/encyclopedia/article/levi-montalcini-rita) · שורה 12 · confirmed
+- **c33** לפי JTA, עבודת הנובל נבעה מעבודה שהושלמה בארה״ב ב-1951, גילוי ה-NGF.
+  - ציטוט: „Her Nobel Prize stemmed from work completed in the U.S. in 1951: discovery of NGF, a protein growth factor that stimulates nerve cell development.“
+  - [JTA, Nobel laureate's life shaped by the fate of the Jewish people](https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people) · שורה 10 · confirmed
+- **c42** לפי JTA, היא הייתה האישה הראשונה באקדמיה האפיפיורית ב-1968 האישה השישית באקדמיה האמריקאית למדעים.
+  - ציטוט: „in 1968, the sixth woman to gain admittance to the American Academy of Science.“
+  - [JTA, Nobel laureate's life shaped by the fate of the Jewish people](https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people) · שורה 9 · confirmed
+- **c44** לפי מרכז בקר, ב-1975 הייתה האישה הראשונה שהותקנה באקדמיה המדעית האפיפיורית.
+  - ציטוט: „In 1975 Levi-Montalcini became the first woman to be installed in the Pontifical Scientific Academy.“
+  - [Washington University School of Medicine, Becker Library, Rita Levi-Montalcini](https://beckerexhibits.wustl.edu/mowihsp/bios/levi_montalcini.htm) · שורה 14 · confirmed
+- **c45** לפי בריטניקה, ב-1962 הקימה את המכון לביולוגיה של התא ברומא.
+  - ציטוט: „Levi-Montalcini established the Institute of Cell Biology in Rome in 1962“
+  - [Encyclopaedia Britannica, Rita Levi-Montalcini](https://www.britannica.com/biography/Rita-Levi-Montalcini) · שורה 21 · confirmed
+- **c46** לפי מרכז בקר, ב-1969 הקימה את מעבדת הביולוגיה של התא של המועצה הלאומית למחקר ברומא וניהלה אותה עד 1979.
+  - ציטוט: „In 1969 she established the Laboratory of Cell Biology of the Italian National Research Council in Rome, serving as its director until 1979“
+  - [Washington University School of Medicine, Becker Library, Rita Levi-Montalcini](https://beckerexhibits.wustl.edu/mowihsp/bios/levi_montalcini.htm) · שורה 11 · confirmed
+- **c63** לפי מאמר אקדמי שפורסם ב-PubMed Central, אביה של ריטה לוי-מונטלצ׳יני, אדמו לוי, היה מהנדס מוכשר, ואמה, אדלה מונטלצ׳יני, הייתה ציירת מחוננת.
+  - ציטוט: „Her father, Adamo Levi, was a talented engineer, and her mother, Adele Montalcini, a gifted painter.“
+  - [PubMed Central (NIH), article on Rita Levi-Montalcini](https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620) · שורה 9 · confirmed
+- **c64** לפי מאמר אקדמי שפורסם ב-PubMed Central, ב-1947 הצטרפה ריטה למעבדתו של ויקטור המבורגר בסנט לואיס שבמיזורי.
+  - ציטוט: „In 1947, Rita joined the laboratory of Viktor Hamburger in St. Louis, MO.“
+  - [PubMed Central (NIH), article on Rita Levi-Montalcini](https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620) · שורה 12 · confirmed
+- **c66** ב-2001 מינה אותה נשיא איטליה צ׳אמפי לסנאטורית לכל החיים.
+  - ציטוט: „Dal primo agosto 2001 era senatrice a vita, nominata da Carlo Azeglio Ciampi“
+  - [Il Post: È morta Rita Levi-Montalcini](https://www.ilpost.it/2012/12/30/e-morta-rita-levi-montalcini/) · שורה 8 · confirmed
+- **c67** ב-2001 מינה אותה נשיא איטליה צ׳אמפי לסנאטורית לכל החיים.
+  - ציטוט: „La scienziata è stata nominata senatore a vita dal presidente della Repubblica Carlo Azeglio Ciampi il 1 agosto del 2001.“
+  - [Il Post: È morta Rita Levi-Montalcini](https://www.media.inaf.it/2012/12/30/e-morta-rita-levi-montalcini/) · שורה 2 · confirmed
+- **c70** ראש עיריית רומא אמר במותה שזהו אובדן גדול "לכל האנושות".
+  - ציטוט: „Rome Mayor Gianni Alemanno, announcing her death in a statement, called it a great loss "for all of humanity."“
+  - [NBC News/AP: Nobel-winning biologist Rita Levi-Montalcini dies at 103](https://www.nbcnews.com/id/50324234) · שורה 3 · confirmed
+- **c71** סוגיית התרופה קרונסיאל של חברת התרופות פידיה עוררה ביקורת עליה.
+  - ציטוט: „Rita Levi Montalcini non prese mai direttamente le distanze né da Della Valle né dal Cronassial“
+  - [Giornalettismo: Rita Levi Montalcini e la bufala del Nobel comprato](https://www.giornalettismo.com/rita-levi-montalcini-e-la-bufala-del-nobel-comprato/) · שורה 18 · confirmed
+- **c74** הורים יהודים איטלקים ששורשיהם מגיעים לימי האימפריה הרומית
+  - ציטוט: „Her parents both traced their roots as Italian Jews to the Roman Empire.“
+  - [Miriam's Cup: 2013: Rita Levi-Montalcini](https://www.miriamscup.com/2013-levi-montalcini-rita/) · שורה 2 · confirmed
+- **c75** 30 שנה
+  - ציטוט: „What began as a short stay turned into a sojourn of 30 years.“
+  - [Encyclopedia.com (Women in World History): Levi-Montalcini, Rita (b. 1909)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/levi-montalcini-rita-b-1909) · שורה 23 · confirmed
+- **c76** האישה העשירית, ב-1968
+  - ציטוט: „In 1968, Levi-Montalcini was elected to the U.S. National Academy of Sciences, only the tenth woman to be honored“
+  - [Encyclopedia.com (Women in World History): Levi-Montalcini, Rita (b. 1909)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/levi-montalcini-rita-b-1909) · שורה 31 · confirmed
+- **c-aud-20261127-1** ב-1952 נסעה למכון לביופיזיקה בריו דה ז׳ניירו כדי ללמוד את שיטת תרביות הרקמה, לצורך חקר החומר המסתורי שהפריש הגידול.
+  - ציטוט: „She traveled to the Institute of Biophysics in Rio de Janeiro to learn the technique in 1952“
+  - [Encyclopedia.com (Women in World History): Levi-Montalcini, Rita (b. 1909)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/levi-montalcini-rita-b-1909) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** PNAS, 1954: כהן, לוי-מונטלצ׳יני והמבורגר דיווחו על בידוד הגורם מגידולי סרקומה בעכברים
+  - ציטוט: „A nerve growth-stimulating factor isolated from sarcoma as 37 and 180“
+  - [PubMed Central (NIH), article on Rita Levi-Montalcini](https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי בריטניקה, בזמן הכיבוש הגרמני של איטליה (1943–45) נאלצה להסתתר בפירנצה בגלל מוצאה היהודי.
+  - ציטוט: „forced into hiding in Florence during the German occupation of Italy (1943–45) because of her Jewish ancestry“
+  - [Encyclopaedia Britannica, Rita Levi-Montalcini](https://www.britannica.com/biography/Rita-Levi-Montalcini) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ב-1988 פורסם התרגום האנגלי של האוטוביוגרפיה שלה, In Praise of Imperfection.
+  - ציטוט: „Translated by Luigi Attardi. NY: Basic Books, 1988“
+  - [Encyclopedia.com (Women in World History): Levi-Montalcini, Rita (b. 1909)](https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/levi-montalcini-rita-b-1909) · audit 2026-11-27 · confirmed
+
+## מקורות (20)
+
+- **src1** NobelPrize.org, Nobel Prize in Physiology or Medicine 1986 · official · https://www.nobelprize.org/prizes/medicine/1986/summary/
+- **src2** NobelPrize.org, Rita Levi-Montalcini facts · official · https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/facts/
+- **src3** NobelPrize.org, Women who changed science: Rita Levi-Montalcini · official · https://nobelprize.org/stories/women-who-changed-science/rita-levi-montalcini
+- **src4** Jewish Women's Archive, This Week in Jewish Women's History, 13.10.1986 · organisation · https://jwa.org/thisweek/oct/13/1986/rita-levi-montalcini
+- **src5** JTA, Nobel laureate's life shaped by the fate of the Jewish people · press · https://www.jta.org/archive/special-to-the-jta-nobel-laureates-life-shaped-by-the-fate-of-the-jewish-people
+- **src6** Shalvi/Hyman Encyclopedia of Jewish Women, Rita Levi-Montalcini · reference · https://jwa.org/encyclopedia/article/levi-montalcini-rita
+- **src7** Washington University School of Medicine, Becker Library, Rita Levi-Montalcini · organisation · https://beckerexhibits.wustl.edu/mowihsp/bios/levi_montalcini.htm
+- **src8** The Scientist, Action at a Distance, Circa Early 1950s · press · https://www.the-scientist.com/foundations/action-at-a-distance-circa-early-1950s-68203
+- **src10** JTA, The Nobel-winning scientist who wouldn't let the Nazis keep her down, 2015 · press · https://jta.org/jewniverse/2015/the-nobel-winning-scientist-who-wouldnt-let-the-nazis-keep-her-down
+- **src11** NobelPrize.org, Nobel Lecture, Rita Levi-Montalcini, 1986 · official · https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/lecture/
+- **src12** Encyclopaedia Britannica, Rita Levi-Montalcini · reference · https://www.britannica.com/biography/Rita-Levi-Montalcini · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src13** National Medal of Science, Rita Levi-Montalcini · official · https://nationalmedals.org/?p=1498
+- **src14** Blue Stocking Society, Nobel Laureate Rita Levi-Montalcini: the discovery of Nerve Growth Factor, 22.9.2018 · press · https://blue-stocking.org.uk/2018/09/22/nobel-laureate-rita-levi-montalcini-the-discovery-of-nerve-growth-factor/
+- **src15** PubMed Central (NIH), article on Rita Levi-Montalcini · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620
+- **src16** Il Post: È morta Rita Levi-Montalcini · press · https://www.ilpost.it/2012/12/30/e-morta-rita-levi-montalcini/
+- **src17** Il Post: È morta Rita Levi-Montalcini · press · https://www.media.inaf.it/2012/12/30/e-morta-rita-levi-montalcini/
+- **src18** NBC News/AP: Nobel-winning biologist Rita Levi-Montalcini dies at 103 · press · https://www.nbcnews.com/id/50324234
+- **src19** Giornalettismo: Rita Levi Montalcini e la bufala del Nobel comprato · press · https://www.giornalettismo.com/rita-levi-montalcini-e-la-bufala-del-nobel-comprato/
+- **src20** Miriam's Cup: 2013: Rita Levi-Montalcini · other · https://www.miriamscup.com/2013-levi-montalcini-rita/
+- **src21** Encyclopedia.com (Women in World History): Levi-Montalcini, Rita (b. 1909) · reference · https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/levi-montalcini-rita-b-1909
+
+## תמונות (12)
+
+- **m1** ריטה לוי-מונטלצ׳יני בצילום שחור-לבן, מחווה ביד ומחייכת, בביקור בלונד שבשוודיה ב-1986.
+  - מקור: https://commons.wikimedia.org/wiki/File:Rita_Levi-Montalcini_%281986%29.jpg · Wikimedia Commons · קרדיט: Kurt Hagblom, Firma Hagblom-Foto, restored by Adam Cuerden · רישיון: Public domain
+- **m2** לוי-מונטלצ׳יני בגיל 99, עומדת ליד דוכן הרצאות עם מיקרופון, בכנס NGF בקיבוץ כפר בלום ב-2008.
+  - מקור: https://commons.wikimedia.org/wiki/File:NGF_%2708_Rita_Levi-Montalcini.jpg · Wikimedia Commons · קרדיט: audrey_sel · רישיון: CC BY-SA 2.0
+- **m5** לוי-מונטלצ׳יני המבוגרת, בשמלה שחורה, בין גברים בחליפות בחדר מפואר; לפי התיאור בין הנוכחים סקלפארו, נפוליטאנו, צ׳אמפי, רוביה וצ׳חנובר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Napolitano_Montalcini_Scalfaro_Ciampi_Rubbia_Ciachanoviev.jpg · Wikimedia Commons · קרדיט: Photo: Presidenza della Repubblica ItalianaEdit, crop, blur, color, modify: Lucas · רישיון: Attribution
+- **m6** מכתב רשמי מאוניברסיטת טורינו מ-18 באוקטובר 1938 על השעיית ד״ר ריטה לוי מתפקידה כעוזרת מתנדבת במרפאה למחלות עצבים ונפש, בעקבות חוקי הגזע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Espulsione_di_Rita_Levi_Montalcini%2C_assistente_volontaria.jpg · Wikimedia Commons · קרדיט: Azzo Azzi, University of Turin · רישיון: Public domain
+- **m12** דיוקן צילום ישן של ריטה לוי, עם חתימתה, שצורף לבקשת הרשמה ללימודי רפואה באוניברסיטת טורינו ב-31 באוקטובר 1930.
+  - מקור: https://commons.wikimedia.org/wiki/File:Fototessera_di_Rita_Levi_Montalcini_all%27atto_dell%27immatricolazione_all%27Universit%C3%A0.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m13** מצבת האחיות פאולה וריטה לוי-מונטלצ׳יני בבית הקברות המונומנטלי בטורינו, עם אבנים שהונחו לפי מסורת יהודית.
+  - מקור: https://commons.wikimedia.org/wiki/File:Levi-Montalcini%27s_grave.jpg · Wikimedia Commons · קרדיט: Mastrocom · רישיון: CC BY-SA 4.0
+- **m14** ציור קיר של לוי-מונטלצ׳יני בסדרה "Pioneres" בבית החולים ואל ד׳הברון בברצלונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Pioneres_Rita_Levi-Montalcini.jpg · Wikimedia Commons · קרדיט: Joandrés · רישיון: CC BY-SA 4.0
+- **m15** דיוקן מצויר של לוי-מונטלצ׳יני בתערוכה חיצונית על נשים ששינו את העולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ritratto_Rita_Levi_Montalcini.jpg · Wikimedia Commons · קרדיט: Hitrandil · רישיון: CC BY-SA 4.0
+- **m16** סטנלי כהן, שחלק עם לוי-מונטלצ׳יני את פרס נובל ב-1986, בצילום משנת 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Stanley_Cohen_in_2007.jpg · Wikimedia Commons · קרדיט: NICHD/National Institutes of Health · רישיון: Public domain
+- **m18** לוי-מונטלצ׳יני המבוגרת, בבגדים שחורים ולבנים וענק פנינים, בצילום שנלקח בסן ג׳מיני שבאיטליה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ritalevimontalcini.jpg · Wikimedia Commons · קרדיט: Jollyroger · רישיון: CC BY-SA 2.5
+- **m20** סטנלי כהן, שחלק עם לוי-מונטלצ׳יני את פרס נובל לפיזיולוגיה או רפואה ב-1986, בדיוקן שחור-לבן.
+  - מקור: https://commons.wikimedia.org/wiki/File:Stanley_Cohen_Nobel.webp · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m21** שעון הקמפוס בקמפוס של אוניברסיטת וושינגטון בסנט לואיס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Clocktower_on_s40.jpg · Wikimedia Commons · קרדיט: me · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m7** ביוגרפיה של דקה מאת אתר פרס נובל על לוי-מונטלצ׳יני, שחלקה עם סטנלי כהן את פרס נובל לפיזיולוגיה או רפואה ב-1986. · https://www.youtube.com/watch?v=5yIuagIN2tQ · Nobel Prize
+- **m8** הרצאת הנובל של לוי-מונטלצ׳יני, "גורם גדילת העצב: שלושים וחמש שנים אחרי", שנישאה ב-8 בדצמבר 1986. · https://www.youtube.com/watch?v=C3Nx4xj_R24 · Nobel Prize
+- **m9** קטע מראיון עם לוי-מונטלצ׳יני, חתנית פרס נובל לרפואה 1986, מאתר פרס נובל. · https://www.youtube.com/watch?v=3dMQv0xcxQc · Nobel Prize
+- **m10** דיווח של euronews על מותה של לוי-מונטלצ׳יני בגיל 103, שהתמודדה עם רדיפת יהודים בפשיזם האיטלקי כדי לעסוק במחקר. · https://www.youtube.com/watch?v=SXjt5GI5qEQ · euronews
+- **m11** סרטון של הקונגרס היהודי העולמי על לוי-מונטלצ׳יני, שגורשה מהאוניברסיטה בגלל חוקי 1938 וזכתה בנובל ב-1986. · https://www.youtube.com/watch?v=LiK4jQaw3wE · World Jewish Congress
+
+## מחלוקות (6)
+
+- מאיזו משפחה יהודית באה?
+  - NobelPrize.org: משפחה יהודית אמידה בטורינו ‹c2›
+  - JTA: משפחה של אינטלקטואלים יהודים איטלקים בטורינו ‹c35›
+  - הורים יהודים איטלקים ששורשיהם מגיעים לימי האימפריה הרומית ‹c74›
+  - Blue Stocking Society: משפחה יהודית ספרדית בטורינו ‹c37›
+- כמה שנים נשארה בסנט לואיס?
+  - 30 שנה ‹c29, c75›
+  - האנציקלופדיה היהודית: 26 שנה ‹c31›
+- באיזו שנה התגלה גורם גדילת העצב?
+  - JWA: ב-1951 העלתה לראשונה את ההשערה לקיומו ‹c23›
+  - JTA: הגילוי הושלם בארה״ב ב-1951 ‹c33›
+  - PNAS, 1954: כהן, לוי-מונטלצ׳יני והמבורגר דיווחו על בידוד הגורם מגידולי סרקומה בעכברים ‹c3, c-aud-20261127-2›
+- איזו אישה במספר הייתה באקדמיה הלאומית למדעים של ארה״ב?
+  - JTA: האישה השישית ‹c42›
+  - האישה העשירית, ב-1968 ‹c76›
+- מתי נכנסה לאקדמיה האפיפיורית למדעים?
+  - לפי JTA, לוי-מונטלצ׳יני הייתה האישה הראשונה שהתקבלה לאקדמיה האפיפיורית למדעים, וב-1968 הייתה האישה השישית שהתקבלה לאקדמיה האמריקנית למדעים. ‹c42›
+  - מרכז בקר: ב-1975, האישה הראשונה שהותקנה בה ‹c44›
+- מתי הוקמו המכון או המעבדה לביולוגיה של התא ברומא?
+  - בריטניקה: ב-1962 הקימה את המכון לביולוגיה של התא ברומא ‹c45›
+  - מרכז בקר: ב-1969 הקימה את מעבדת הביולוגיה של התא של המועצה הלאומית למחקר, וניהלה אותה עד 1979 ‹c46›
+
+## מה לא נמצא
+
+- לוי-מונטלצ׳יני מתה ב-30 בדצמבר 2012 ברומא, איטליה, בגיל 103, והייתה לזוכת פרס הנובל שחיה הכי הרבה שנים.
+- ג׳וזפה לוי, המנחה שלה בבית הספר לרפואה, היה כמוה יהודי, ולכן לא יכלו לפרסם בכתבי עת איטלקיים, ותוצאותיהם המשותפות פורסמו בכתבי עת זרים בראשית שנות הארבעים.
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): מי היה אביה? · https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620
+- מחלוקת d3 יושבה (settle 24.11): באיזו שנה הגיעה לאוניברסיטת וושינגטון? · https://pmc.ncbi.nlm.nih.gov/articles/PMC3589620
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- מחלוקת שנרשמה במחקר: לוי-מונטלצ'יני היא איטלקייה יהודייה (אזרחית איטליה וארה"ב), לא ישראלית; הקשר לאתר הוא יהדותה בלבד.
+- מחלוקת שנרשמה במחקר: מועד הגילוי: תצפיות הגידול ב-1948, וההכרזה על ה-NGF ב-1951–1952. המקורות נבדלים.
+- מחלוקת שנרשמה במחקר: חלקו של סטנלי כהן: Britannica מייחסת לו בידוד ה-NGF מהגידול, ו-JWA מתארת עבודה משותפת בין 1953 ל-1959. ויקטור המילטון לא קיבל את הפרס.
+- מחלוקת שנרשמה במחקר: שנת המעבר לארה"ב: 1946 או 1947, לפי המקור.

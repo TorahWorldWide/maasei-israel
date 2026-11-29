@@ -1,0 +1,339 @@
+# דף מידע: יניב מאור וטבל בנו רובוטים מעופפים שקוטפים פירות בפרדסים שחסרים בהם קוטפים
+
+`tevel-aerobotics-fruit-picking-drones` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (73)
+
+- **c28** טבל, סטארט-אפ ישראלי, פיתחה רובוטים אוטונומיים מעופפים (FAR) שממריאים מתחנת בסיס.
+  - ציטוט: „Israeli startup Tevel Aerobotics Technologies has developed flying autonomous robots (FARs) that take off from a base station“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 10 · confirmed
+- **c43** לפי ה-Jewish Chronicle, טבל היא סטארט-אפ שמבוסס בתל נוף שבמרכז ישראל.
+  - ציטוט: „Tevel Aerobotics, a startup based in Tel Nof, central Israel, has developed the world’s only flying autonomous robots (FARs) that pick fruit.“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 6 · confirmed
+- **c51** לפי AgFunder News, טבל נוסדה ב-2016 על ידי המהנדס יניב מאור כדי לפתור את הזמינות הפוחתת של עבודה ידנית בחקלאות הפירות.
+  - ציטוט: „Founded in 2016 by computer engineer Yaniv Maor, the Israeli ag robotics startup set out to solve one of the most pressing problems in modern fruit farming“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 4 · confirmed
+- **c6** המכונה משתמשת בזרוע מכנית עם אחיזה כדי לקחת במהירות פירות מהעצים אחד אחד ולהניח אותם במכל על הקרקע.
+  - ציטוט: „The machine uses a gripper-ended mechanical claw to quickly take fruits from trees one by one, and put them in a bin on the ground.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 23 · confirmed
+- **c45** לפי ה-Jewish Chronicle, הרובוטים פועלים כיום באיטליה, בצ'ילה, בארה"ב ובישראל.
+  - ציטוט: „Its robots are currently operating in Italy, Chile and the United States, as well as Israel.“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 10 · confirmed
+- **c47** מאור אמר שטבל אינה תחליף לעבודה אנושית אלא פתרון למחסור בכוח אדם.
+  - ציטוט: „We’re not a substitute for labour, we are a solution for the labour shortage“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 16 · confirmed
+- **c16** לפי כלכליסט, טבל נוסדה ב-2016, שוכנת במרכז ישראל ומפתחת רחפנים אוטונומיים עם זרוע מכנית באורך מטר.
+  - ציטוט: „Founded in 2016 and based in central Israel, Tevel is a developer of autonomous drones that are equipped with a one-meter long mechanical claw“
+  - [Calcalist CTech](https://www.calcalistech.com/ctech/articles/0,7340,L-3757774,00.html) · שורה 20 · confirmed
+- **c63** לפי אתר טבל, הרובוטים משנים את שיטות הקטיף בפרדסים באיטליה, בארה"ב, בצ'ילה ובישראל.
+  - ציטוט: „these futuristic robots are transforming fruit harvesting practices in orchards around the world, from Italy to the United States, Chile, Israel, and beyond“
+  - [אתר טבל](https://www.tevel-tech.com/) · שורה 4 · confirmed
+- **c38** לפי ישראל21c, לטבל כ-20 שיתופי פעולה בארה"ב ובאירופה, כולל איטליה וקליפורניה.
+  - ציטוט: „Tevel has about 20 collaborations in the United States and Europe, including Italy, California and (soon) Washington State.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 45 · confirmed
+- **c31** טבל התחילה עם תפוחים ומאז הוסיפה אפרסקים, נקטרינות, שזיפים ומשמשים.
+  - ציטוט: „Tevel started with apples, but has since added peaches, nectarines, plums and apricots.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 27 · confirmed
+- **c1** לפי הבנק העולמי, כאחוז אחד בלבד מכלל העובדים בישראל מועסקים בחקלאות.
+  - ציטוט: „just 1 percent or so of all Israeli workers are employed in the field, according to the“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 9 · confirmed
+- **c65** לפי Future Farming, צעירים ישראלים שהוצע להם סכום ניכר לעבוד בפרדסים לא החזיקו מעמד אפילו יום שלם.
+  - ציטוט: „Young Israelis were offered a considerable sum of money to work in orchards, yet none of them lasted even a full day because they all found the work too difficult.“
+  - [Future Farming](https://futurefarming.com/tech-in-focus/fruit-picking-drones-by-tevel-aerobotics-technologies) · שורה 32 · confirmed
+- **c52** לפי ארגון המזון והחקלאות של האו"ם, מספר עובדי הפרדסים ירד אולי בחצי בעשורים האחרונים בעוד ייצור הפירות הוכפל.
+  - ציטוט: „the relative number of orchard workers may have halved over the past two decades; however, fruit production has doubled over the same period“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 5 · confirmed
+- **c2** לדברי מאור, בארה"ב, בסין, ביפן ובאירופה קיים פער גובר בין צריכת פירות הגדלה לבין כוח אדם חקלאי הולך ומצטמצם.
+  - ציטוט: „there is an increasing gap between fruit consumption, which is growing, and farming manpower, which is declining“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 19 · confirmed
+- **c36** לפי ישראל21c, בארה"ב העובדים המקסיקנים שהיוו את עיקר הקוטפים לא חזרו אחרי המגפה.
+  - ציטוט: „In the US, the Mexican workers who made up the bulk of the industry’s pickers have not been returning post-pandemic.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 40 · confirmed
+- **c72** לפי הפורום הכלכלי העולמי, הגבלות הנסיעה בקורונה מנעו מעובדים עונתיים לחצות גבולות, וחלק מהחקלאים פנו לרחפני בינה מלאכותית.
+  - ציטוט: „COVID-19 travel restrictions have prevented seasonal workers crossing borders, so some farmers are turning to AI drones to pick their crops.“
+  - [World Economic Forum, 2021](https://www.weforum.org/stories/2021/02/flying-ai-robot-harvest-fresh-fruit/) · שורה 6 · confirmed
+- **c3** לפי הכתבה, חלק גדול מהפרי נשאר תלוי על העצים משום שאין מספיק אנשים לקטוף אותו כשהוא בשל.
+  - ציטוט: „much of the fruit is left hanging on the trees because there are not enough people to pick it when it is ripe“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 19 · confirmed
+- **c27** לפי ישראל21c, כיום יותר מ-10% מהפירות בעולם אינם נקטפים.
+  - ציטוט: „Even today, more than 10% of all fruit worldwide cannot be harvested“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 7 · confirmed
+- **c26** לפי ישראל21c, פירות שנרקבים על העצים או על הקרקע עולים למגדלים כ-30 מיליארד דולר במכירות בשנה.
+  - ציטוט: „Fruit rotting on trees or on the ground costs farmers some $30 billion in sales a year.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 5 · confirmed
+- **c40** מאור סיפר שלפני כעשר שנים צפה בסרט תיעודי בטלוויזיה על משבר כוח האדם בחקלאות בישראל.
+  - ציטוט: „Ten years ago, I was watching a TV documentary about the labor crisis in agriculture in Israel.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 50 · confirmed
+- **c41** לפי ישראל21c, מאור אינו חקלאי במקצועו אלא מנהל טכנולוגיה בעל ניסיון בראיית מכונה ואלקטרו-אופטיקה.
+  - ציטוט: „Maor isn’t a farmer by trade; he’s a tech executive whose experience is in machine vision and electro-optics for consumer electronics and defense applications.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 49 · confirmed
+- **c54** מאור סיפר שלמד הנדסת מחשבים והנדסת מערכות בטכניון.
+  - ציטוט: „I graduated from Technion, where I studied computer engineering and system engineering.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 9 · confirmed
+- **c55** מאור סיפר שכוח המחשוב והאלגוריתמים לא היו חזקים מספיק בעבר לפתרון רובוטי לקטיף.
+  - ציטוט: „Processing power and algorithms were just not strong enough back then; the complexity was just too much.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 10 · confirmed
+- **c56** מאור סיפר שחשב על רובוטים מעופפים, כתב פטנט והחל את דרכה של החברה.
+  - ציטוט: „So that’s when I began to think about flying robots, wrote the patent, and started the journey of this company.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 11 · confirmed
+- **c66** לפי Future Farming, טבל נוסדה באוקטובר 2016 ונקראת על שם בתו של מאור.
+  - ציטוט: „4 years after founding Tevel (named after his daughter) in October 2016“
+  - [Future Farming](https://futurefarming.com/tech-in-focus/fruit-picking-drones-by-tevel-aerobotics-technologies) · שורה 32 · confirmed
+- **c20** אייל דשא הצטרף לחברה לאחר שאחיו עוז, שייסד אותה יחד עם מאור, נפטר באוקטובר 2017.
+  - ציטוט: „Desheh joined the company after his brother, Oz, who had founded the company with Maor, passed away in October 2017.“
+  - [Calcalist CTech, גיוס של 20 מיליון דולר](https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html) · שורה 24 · confirmed
+- **c57** מאור סיפר שאחד השותפים המייסדים, עוז דשא, נפטר מסרטן בימים הראשונים של החברה.
+  - ציטוט: „One of the co-founders, Oz [Desheh], passed away from cancer; that was a very challenging time for us.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 13 · confirmed
+- **c4** טבל אומרת שפיתחה מכונה מעופפת אוטומטית שיכולה לבצע את קטיף הפירות העתיר העבודה במהירות וביעילות.
+  - ציטוט: „says it has come up with an automated flying machine that can do the labor-intensive fruit-picking quickly and efficiently“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 13 · confirmed
+- **c44** לפי ה-Jewish Chronicle, ארבעה או שמונה רובוטים מחוברים בכבל לפלטפורמה ניידת.
+  - ציטוט: „either four or eight tethered to a mobile platform“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 9 · confirmed
+- **c42** לפי ה-Jewish Chronicle, המכונות מרחפות ליד העץ וקוטפות פרי בסיבוב עדין של זרועות יניקה.
+  - ציטוט: „with a gentle twist of their suction arms and carefully deposit them in a collection bin.“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 2 · confirmed
+- **c5** לדברי מאור, המכונה של טבל משלבת ראייה בינה מלאכותית, אלגוריתמים של איזון, תמרון וחישה, רכיבים מכניים, חיישנים ומעבד חזק.
+  - ציטוט: „Tevel’s machine integrates artificial intelligence vision, balancing, maneuvering and perception algorithms, along with mechanical features, sensors and a strong processor, Maor said.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 21 · confirmed
+- **c7** לדברי מאור, הרחפן אוטונומי לחלוטין ונדרש מפעיל רק לצורך בדיקה.
+  - ציטוט: „is totally autonomous and only needs an operator for inspection, he added“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 27 · confirmed
+- **c8** לפי הכתבה, אב הטיפוס של טבל יודע לזהות תפוזים וזני תפוחים רבים.
+  - ציטוט: „So far, it can detect oranges and many varieties of apples“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 28 · confirmed
+- **c24** לפי הג'רוזלם פוסט, חברה ישראלית פיתחה רחפן אוטונומי שיכול לקטוף פירות או לבצע דילול וגיזום בפרדסי תפוחים ותפוזים.
+  - ציטוט: „An Israeli company has developed an autonomous drone that can pick fruit or be used for thinning and pruning tasks in apple and orange orchards.“
+  - [Jerusalem Post](https://jpost.com/jpost-tech/israeli-drone-can-pick-your-fruit-for-you-583038) · שורה 24 · confirmed
+- **c53** בחציון השני של השנה שעברה ערכה החברה הישראלית את ניסויי השטח המסחריים הראשונים שלה בפרדס תפוחים באיטליה.
+  - ציטוט: „the Israeli company conducted its first commercial field trials in an Italian apple orchard, with particularly promising results“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 7 · confirmed
+- **c58** מאור סיפר שבניסוי באיטליה הרובוטים עבדו ברציפות חמישה שבועות וקטפו פרי.
+  - ציטוט: „but we worked there non-stop for five weeks and we picked fruit“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 24 · confirmed
+- **c59** מאור סיפר שבאמצע הפיילוט הרובוטים הפכו לטובים אף יותר מהקוטפים האנושיים.
+  - ציטוט: „by the middle of the pilot we became even better than the human pickers“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 25 · confirmed
+- **c60** לדברי מאור, בקטיף סלקטיבי הרובוט היה טוב משמעותית ועקבי יותר מקוטפים אנושיים, עם הפרש של יותר מ-10% בדירוג.
+  - ציטוט: „When picking fruit selectively [FAR] was significantly better than human pickers, and also more consistent; there was more than 10% difference in grading.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 26 · confirmed
+- **c37** לדברי מאור, באיטליה הרובוטים קטפו שווה או טוב יותר מהקוטפים האנושיים.
+  - ציטוט: „The robots picked equal to or better than the human pickers.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 41 · confirmed
+- **c19** לפי כלכליסט, ספר ההזמנות של טבל מורכב ברובו מלקוחות בצפון אמריקה ובאירופה, ויש גם הזמנות מסין, יפן, דרום קוריאה וברזיל.
+  - ציטוט: „with orders also coming in from China, Japan, South Korea, and Brazil“
+  - [Calcalist CTech, גיוס של 20 מיליון דולר](https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html) · שורה 23 · confirmed
+- **c61** מאור סיפר שבשנה הנוכחית יש לטבל כ-20 רובוטים ושבשנה הבאה מתוכננות מאות יחידות.
+  - ציטוט: „This year we have about 20 robots. Next year we plan to have hundreds of units in operation.“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 33 · confirmed
+- **c30** לפי ישראל21c, ההתקנה אורכת שעה עד שעתיים, ואנשי טבל נשארים שבוע כדי להכשיר את החקלאי.
+  - ציטוט: „Setup takes one to two hours, with Tevel personnel sticking around for a week to train the farmer how to operate the system.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 20 · confirmed
+- **c33** טבל גובה דמי שירות (SaaS) הכוללים את כל העלויות עבור החקלאי.
+  - ציטוט: „Tevel charges a software-as-a-service (SaaS) fee that includes all the costs for the farmer.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 35 · confirmed
+- **c34** מאור מעריך שרובוט אחד יכול לכסות הקטר אחד במהלך עונת קציר.
+  - ציטוט: „Maor estimates that a single robot can cover one hectare (2.5 acres) over the course of a harvesting season.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 36 · confirmed
+- **c15** לפי הכתבה, מטרת החברה היא להיות חברת שירות שמקימה מיזמים משותפים עם מגדלים כשותפים מקומיים.
+  - ציטוט: „The firm’s aim is to be a service company, setting up joint ventures with growers as local partners“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 33 · confirmed
+- **c73** ג'ון וייט, מנכ"ל מרום אורצ'רדס, מהחוות הראשונות שהשתמשו ברובוטים הקוטפים, אמר שנדרשים קוטפים אמינים ושיש לשלם שכר ולארגן ויזות, דיור ואוכל.
+  - ציטוט: „said John White, CEO of Marom Orchards, one of the first fruit farms to use the new flying robot pickers“
+  - [World Economic Forum, 2021](https://www.weforum.org/stories/2021/02/flying-ai-robot-harvest-fresh-fruit/) · שורה 22 · confirmed
+- **c35** מאור אמר שהסיבה העיקרית אינה החיסכון אלא העובדה שאנשים פשוט אינם זמינים.
+  - ציטוט: „But the main reason is not the savings, but because the people are simply not available.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 39 · confirmed
+- **c18** את החברה מובילים המייסד והמנכ"ל יניב מאור והיו"ר אייל דשא, לשעבר יו"ר ישראכרט וסמנכ"ל הכספים של טבע ושל צ'ק פוינט.
+  - ציטוט: „The company is led by founder and CEO Yaniv Maor and chairman Eyal Desheh, the former chairman of Isracard and CFO of Teva Pharmaceuticals and Check Point.“
+  - [Calcalist CTech, גיוס של 20 מיליון דולר](https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html) · שורה 22 · confirmed
+- **c21** שני קרנות ישראליות, מאבריק ונצ'רס ו-OurCrowd, מחזיקות יחד ב-27% ממניות טבל.
+  - ציטוט: „Tevel’s other shareholders are Israeli funds Maverick Ventures and OurCrowd, which together own 27% of the company“
+  - [Calcalist CTech, גיוס של 20 מיליון דולר](https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html) · שורה 25 · confirmed
+- **c50** לפי AgFunder News, טבל סגרה סבב גיוס מוסדי ראשון של 20 מיליון דולר ממשקיעים ובהם קובוטה ו-AgFunder.
+  - ציטוט: „Tevel announced the close of its first institutional funding round, raising $20 million from investors including Kubota, Forbon, and AgFunder“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 3 · confirmed
+- **c71** לפי הפורום הכלכלי העולמי, חברה ישראלית, טבל, המציאה רובוט אוטונומי מעופף שמשתמש בבינה מלאכותית לזיהוי וקטיף פירות.
+  - ציטוט: „Now an Israeli company, Tevel Aerobotics Technologies, has invented a flying autonomous robot (FAR) which uses artificial intelligence (AI) to identify and pick fruit.“
+  - [World Economic Forum, 2021](https://www.weforum.org/stories/2021/02/flying-ai-robot-harvest-fresh-fruit/) · שורה 14 · confirmed
+- **c70** לפי The Robot Report, ב-2020 הדגימה טבל קטיף פירות בשילוב ראייה ובינה מלאכותית ברחפן קשור.
+  - ציטוט: „In 2020, Tevel Aerobotics demonstrated the ability to use a tethered drone to pick ripe fruit using vision and AI.“
+  - [The Robot Report, RBR50 2021](https://www.therobotreport.com/rbr50-company-2021/tevel-aerobotics-technologies/) · שורה 13 · confirmed
+- **c64** לפי אתר טבל, החברה זכתה בפרסים והוקרה יוקרתיים בתחומי החקלאות והרובוטיקה.
+  - ציטוט: „Recipients of the most esteemed competition awards and recognition in agriculture and robotics“
+  - [אתר טבל](https://www.tevel-tech.com/) · שורה 26 · confirmed
+- **c14** מאור אמר שחזון החברה הוא להפוך את קטיף הפירות מפרקטיקה ידנית מסורתית לתהליך טכנולוגי מתקדם.
+  - ציטוט: „Our vision is to transform fruit harvesting from the traditional manual practice to an advanced technological process.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 35 · confirmed
+- **c48** מאור צופה שבעתיד פחות אנשים יעבדו בקטיף ויותר יעבדו בניהול הרובוטים, ניתוח הנתונים וקבלת החלטות.
+  - ציטוט: „In the future fewer people will work in picking and more will work managing the robots, analysing the data and making decisions.“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 17 · confirmed
+- **c46** לפי ה-Jewish Chronicle, הרובוטים עדיין איטיים מהקוטפים האנושיים ומסוגלים לקטוף כטון, חצי ממה שאדם קוטף.
+  - ציטוט: „The Tevel robots aren’t yet as fast as human pickers. They can currently manage about a ton, half as much as a person.“
+  - [The Jewish Chronicle](https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf) · שורה 14 · confirmed
+- **c17** לפי כלכליסט, הרחפנים פועלים כרגע רק באור יום, והחברה עובדת על הוספת יכולות ראיית לילה.
+  - ציטוט: „The drones are currently only operational in daylight, but the company is working to give the drone night-vision capabilities to increase productivity.“
+  - [Calcalist CTech](https://www.calcalistech.com/ctech/articles/0,7340,L-3757774,00.html) · שורה 21 · confirmed
+- **c79** לפי DroneXL, ככל שהאוטומציה מתקדמת עולות שאלות לגבי עקירת מקומות עבודה.
+  - ציטוט: „Yet, as automation advances, questions linger about job displacement.“
+  - [DroneXL, 25.4.2025](https://dronexl.co/2025/04/25/drones-revolutionize-fruit-harvesting-ai/) · שורה 10 · confirmed
+- **c74** לפי הפורום הכלכלי העולמי, טבל מדגישה שהרובוטים נועדו להשלים קוטפים אנושיים ולא להחליף אותם.
+  - ציטוט: „Tevel insists its robots are designed to complement human fruit pickers rather than replace them.“
+  - [World Economic Forum, 2021](https://www.weforum.org/stories/2021/02/flying-ai-robot-harvest-fresh-fruit/) · שורה 30 · confirmed
+- **c9** טבל קיוותה למסחר את הרחפנים הראשונים שלה ב-2020.
+  - ציטוט: „Tevel hopes to commercialize its first drones in 2020.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 32 · confirmed
+- **c25** לפי הג'רוזלם פוסט, טבל עובדת על צי רחפנים מוגן בפטנט שהיא מקווה שיגיע לשוק עד 2020.
+  - ציטוט: „It is working on a patented fleet of drones, which it hopes will hit the market by 2020.“
+  - [Jerusalem Post](https://jpost.com/jpost-tech/israeli-drone-can-pick-your-fruit-for-you-583038) · שורה 26 · confirmed
+- **c12** לפי טיימס אוף ישראל, טבל נוסדה באוגוסט 2016 ומעסיקה כ-15 אנשים.
+  - ציטוט: „Tevel Aerobotics Technologies was founded in August 2016 and employs around 15 people.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 38 · confirmed
+- **c76** לפי Farmers Journal, החברה הישראלית נוסדה ב-2017 וגייסה לאחרונה 20 מיליון דולר.
+  - ציטוט: „The Israeli-based agtech company was founded in 2017 and recently secured $20m in investor funding.“
+  - [Farmers Journal](https://www.farmersjournal.ie/kubota-and-tevel-to-develop-flying-fruit-picking-robots-600406) · שורה 4 · confirmed
+- **c39** לפי ישראל21c, מצבת העובדים בטבל עומדת כיום על 56 ומתרחבת.
+  - ציטוט: „Staffing count is currently 56 and growing. The company’s chairman of the board is Eyal Desheh“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 46 · confirmed
+- **c13** לפי הכתבה, טבל סיימה סבב גיוס שני וגייסה כ-10 מיליון דולר בעזרת משקיעים מלאכים.
+  - ציטוט: „The company has just concluded its second round of investment, raising around $10 million thanks to the support of angel investors“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 38 · confirmed
+- **c49** לפי נתוני Pitchbook שצוטטו באלגמיינר, הגיוס של טבל עד כה עמד על 10 מיליון דולר.
+  - ציטוט: „Funding to date: $10 million, according to Pitchbook data“
+  - [Algemeiner, 30.7.2019](https://www.algemeiner.com/2019/07/30/from-apple-picking-to-security-details-six-israeli-companies-developing-specialized-drones/) · שורה 6 · confirmed
+- **c32** לפי ישראל21c, המערכת בפיתוח כחמש שנים והחברה גייסה כ-30 מיליון דולר.
+  - ציטוט: „the system has been in development for some five years and the company has raised around $30 million.“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 32 · confirmed
+- **c62** מאור סיפר שהחברה גייסה בסך הכול למעלה מ-30 מיליון דולר.
+  - ציטוט: „With funding, we’ve raised over $30 million overall, and this year in Q1, we will start a new investment round“
+  - [AgFunder News, ראיון עם יניב מאור](https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots) · שורה 34 · confirmed
+- **c10** לדברי מאור, שוק הקטיף העולמי מסתכם בכ-500 מיליארד דולר בשנה.
+  - ציטוט: „The worldwide market for fruit picking amounts to some $500 billion per year, he said.“
+  - [Times of Israel](https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/) · שורה 36 · confirmed
+- **c23** לפי כלכליסט, החברה טוענת לפוטנציאל של 3 מיליארד דולר מכירות שנתיות במכירה למגדלים בארה"ב ובאירופה ועוד 30 מיליארד דולר בשאר העולם.
+  - ציטוט: „The company claims it has a potential for $3 billion in annual sales to growers in the U.S. and Europe and an additional $30 billion in the rest of the world.“
+  - [Calcalist CTech, גיוס של 20 מיליון דולר](https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html) · שורה 30 · confirmed
+- **c29** לפי ישראל21c, הרובוטים של טבל יכולים לעבוד 24/7 בזמן הקציר.
+  - ציטוט: „Tevel’s robotic pickers can work 24/7 during the harvest“
+  - [ISRAEL21c](https://archive.israel21c.org/?p=121951) · שורה 11 · confirmed
+- **c68** לפי Future Farming, כל פלטפורמה אוטונומית משמשת מרכז לעד 6 רחפני קטיף.
+  - ציטוט: „autonomous platforms that each serve as a hub for up to 6 harvesting drones“
+  - [Future Farming](https://futurefarming.com/tech-in-focus/fruit-picking-drones-by-tevel-aerobotics-technologies) · שורה 34 · confirmed
+- **c77** לפי Farmers Journal, כל רכב מצויד בשישה רובוטים מעופפים.
+  - ציטוט: „Each vehicle is equipped with six flying robots.“
+  - [Farmers Journal](https://www.farmersjournal.ie/kubota-and-tevel-to-develop-flying-fruit-picking-robots-600406) · שורה 9 · confirmed
+
+## מקורות (14)
+
+- **src1** ISRAEL21c · press · https://archive.israel21c.org/?p=121951
+- **src2** The Jewish Chronicle · press · https://www.thejc.com/news/israel/robot-fruit-pickers-make-life-sweeter-for-struggling-farmers-d94o68sf
+- **src3** AgFunder News, ראיון עם יניב מאור · press · https://agfundernews.com/tevel-co-founder-yaniv-maor-talks-fruit-field-trials-with-flying-robots
+- **src4** Times of Israel · press · https://www.timesofisrael.com/startup-says-time-is-ripe-for-fleets-of-drones-to-help-farmers-pick-fruit/
+- **src5** Calcalist CTech · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3757774,00.html
+- **src6** אתר טבל · organisation · https://www.tevel-tech.com/
+- **src7** Future Farming · press · https://futurefarming.com/tech-in-focus/fruit-picking-drones-by-tevel-aerobotics-technologies
+- **src8** World Economic Forum, 2021 · press · https://www.weforum.org/stories/2021/02/flying-ai-robot-harvest-fresh-fruit/
+- **src9** Calcalist CTech, גיוס של 20 מיליון דולר · press · https://www.calcalistech.com/ctech/articles/0,7340,L-3866192,00.html
+- **src10** Jerusalem Post · press · https://jpost.com/jpost-tech/israeli-drone-can-pick-your-fruit-for-you-583038
+- **src11** The Robot Report, RBR50 2021 · press · https://www.therobotreport.com/rbr50-company-2021/tevel-aerobotics-technologies/
+- **src12** DroneXL, 25.4.2025 · press · https://dronexl.co/2025/04/25/drones-revolutionize-fruit-harvesting-ai/
+- **src13** Farmers Journal · press · https://www.farmersjournal.ie/kubota-and-tevel-to-develop-flying-fruit-picking-robots-600406
+- **src14** Algemeiner, 30.7.2019 · press · https://www.algemeiner.com/2019/07/30/from-apple-picking-to-security-details-six-israeli-companies-developing-specialized-drones/
+
+## תמונות (22)
+
+- **m7** מקל מסורתי לקטיף פירות, מוצג בתערוכה
+  - מקור: https://commons.wikimedia.org/wiki/File:A_depiction_of_stick_used_for_plucking_of_fruits.JPG · Wikimedia Commons · קרדיט: Thamizhpparithi Maari · רישיון: CC BY-SA 3.0
+- **m8** נערים מביאים סלי שזיפים לשקילה בחוות קטיף ליד קיימברידג', 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Boy_Scouts_bring_in_baskets_of_plums_for_weighing_on_the_fruit-picking_farm_near_Cambridge_in_1944._D16210.jpg · Wikimedia Commons · קרדיט: Ministry of Information Photo Division Photographer · רישיון: Public domain
+- **m9** נערי צופים קוטפים שזיפים, אחד מהם על סולם, במחנה קטיף ליד קיימברידג', 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Boy_Scouts_Pick_Fruit_For_Jam-_Life_at_a_Fruit-picking_Camp_Near_Cambridge%2C_Cambridgeshire%2C_England%2C_1944_D16206.jpg · Wikimedia Commons · קרדיט: Ministry of Information Photo Division Photographer · רישיון: Public domain
+- **m10** נער מרוקן סל שזיפים לחבית במחנה קטיף ליד קיימברידג', 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Boy_Scouts_Pick_Fruit_For_Jam-_Life_at_a_Fruit-picking_Camp_Near_Cambridge%2C_Cambridgeshire%2C_England%2C_1944_D16227.jpg · Wikimedia Commons · קרדיט: Ministry of Information Photo Division Photographer · רישיון: Public domain
+- **m12** קטיף פירות בפרדס עם סולמות, עגלה וארגזים, אוסטרליה, עד 1921
+  - מקור: https://commons.wikimedia.org/wiki/File:Clinton_Soldiers_Settlement_Estate_-_fruit_picking_%288315384861%29.jpg · Wikimedia Commons · קרדיט: Photographic Collection from Australia · רישיון: CC BY 2.0
+- **m13** קוטף קוקוסים מטפס על עץ דקל בעזרת חבל, מומבאי
+  - מקור: https://commons.wikimedia.org/wiki/File:Coconut_climber_in_Mumbai..jpg · Wikimedia Commons · קרדיט: Rudolph.A.furtado · רישיון: CC0
+- **m15** קוטף תפוחים עולה על סולם גבוה בפרדס בפטגוניה, ארגנטינה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cosecha_de_la_manzana_en_Allen%2C_Alto_Valle_del_R%C3%ADo_Negro_04.jpg · Wikimedia Commons · קרדיט: KehDon · רישיון: CC BY-SA 4.0
+- **m16** עובדים בקטיף תפוחים ידני: אחד על סולם ואחד ליד ארגז גדול, פטגוניה, ארגנטינה
+  - מקור: https://commons.wikimedia.org/wiki/File:Cosecha_de_la_manzana_en_Allen%2C_Alto_Valle_del_R%C3%ADo_Negro_05.jpg · Wikimedia Commons · קרדיט: KehDon · רישיון: CC BY-SA 4.0
+- **m20** נערה קוטפת תפוחים בפרדס באורגון, 1920
+  - מקור: https://commons.wikimedia.org/wiki/File:Girl_picking_apples_in_an_Oregon_orchard%2C_1920_%287951542998%29.jpg · Wikimedia Commons · קרדיט: OSU Special Collections &amp; Archives : Commons · רישיון: No restrictions
+- **m21** קבוצת קוטפים בפרדס תפוזים, חוות ריצ'רדס, צפון פומונה, קליפורניה, 1905
+  - מקור: https://commons.wikimedia.org/wiki/File:Group_of_fruit_pickers_picking_oranges_on_Richards_Ranch%2C_north_Pomona%2C_California%2C_1905_%28CHS-1662%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m22** קוטפי תפוזים בסירות ובסולמות בפרדס מוצף, קליפורניה, 1941
+  - מקור: https://commons.wikimedia.org/wiki/File:Orange_Harvest.jpg · Wikimedia Commons · קרדיט: Los Angeles Times · רישיון: CC BY 4.0
+- **m23** קוטפים ואורזים תפוזים בפרדס בסנטה אנה, כ-1900
+  - מקור: https://commons.wikimedia.org/wiki/File:Orange_fruit_pickers%2C_Santa_Ana%2C_ca.1900_%28CHS-154%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m24** קוטף נודד על סולם קוטף אגסים בפרדס ליד מדפורד, אורגון, 1944
+  - מקור: https://commons.wikimedia.org/wiki/File:Pear_picker_near_Medford%2C_Oregon_%283387284097%29.jpg · Wikimedia Commons · קרדיט: OSU Special Collections &amp; Archives : Commons · רישיון: No restrictions
+- **m26** קוטף תפוזים כורע ליד עץ, צילום צבעוני מראשית המאה העשרים
+  - מקור: https://commons.wikimedia.org/wiki/File:Picking_oranges-LCCN2008679609.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m27** קבוצה עם סלי פירות ובקבוקים, צילום היסטורי של קטיף פירות בחקלאות בישראל
+  - מקור: https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_5381_fruit-picking.jpg · Wikimedia Commons · קרדיט: אין מידע · רישיון: Public domain
+- **m28** שורות עצי פרי בסנט-פריבה-סן-מסמין, צרפת
+  - מקור: https://commons.wikimedia.org/wiki/File:Saint-Pryv%C3%A9-Saint-Mesmin_-_arboriculture_%282%29.jpg · Wikimedia Commons · קרדיט: Fab5669 · רישיון: CC BY-SA 4.0
+- **m29** אנשים ליד עצי פרי באזור אדוואל, קווינסלנד, כ-1915
+  - מקור: https://commons.wikimedia.org/wiki/File:StateLibQld_1_106604_Picking_fruit_in_Adavale_area%2C_ca._1915.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m30** קוטפת דובדבנים מצבא האדמה הנשי בבריטניה עם סל וקרס קטיף, 1915–1918
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Women%27s_Land_Army_in_Britain%2C_1915-1918_Q30846.jpg · Wikimedia Commons · קרדיט: Horace Nicholls · רישיון: Public domain
+- **m31** קוטפי נקטרינות עם דליים בין העצים בגן ליד קבר צ'ור-בכר, בוכרה, אוזבקיסטן
+  - מקור: https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D1%80-%D0%91%D0%B0%D0%BA%D1%80%2C_%D1%81%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%D0%B8_%D0%BD%D0%B5%D0%BA%D1%82%D0%B0%D1%80%D0%B8%D0%BD%D0%BE%D0%B2_%D0%B2_%D1%81%D0%B0%D0%B4%D1%83_%281%29.jpg · Wikimedia Commons · קרדיט: Nikolai Bulykin · רישיון: CC BY-SA 4.0
+- **m33** קטיף תפוחים בפרדס במחוז ברקלי, מערב וירג'יניה, עם קוטפים על סולמות וחביות מלאות
+  - מקור: https://commons.wikimedia.org/wiki/File:Apple_picking_in_Berkely_County%2C_West_Virginia_LCCN2012646374.jpg · Wikimedia Commons · קרדיט: Smith Brothers, photographer · רישיון: Public domain
+- **m34** תרמילאים בריטים קוטפים תפוחים בפרדס עם טרקטור ועגלת ארגזים, פלרבה, קווינסלנד, 2017
+  - מקור: https://commons.wikimedia.org/wiki/File:Apple_picking_in_Fleurbaix%2C_Queensland_on_ANZAC_Day_2017_01.jpg · Wikimedia Commons · קרדיט: Kgbo · רישיון: CC BY-SA 4.0
+- **m36** ילדה ליד עץ גדול עם סולם עץ, צילום ישן של קטיף תפוחים
+  - מקור: https://commons.wikimedia.org/wiki/File:Apple_Picking_Time_LCCN2004680343.jpg · Wikimedia Commons · קרדיט: Miscellaneous Items in High Demand, PPOC, Library of Congress · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m1** כתבה של חדשות כאן על רחפנים שקוטפים פירות במטעים ועל פיתוח ישראלי שמבטיח לחסוך לחקלאים בעלויות. · https://www.youtube.com/watch?v=SjNnq87XDbs · כאן | חדשות - תאגיד השידור הישראלי
+- **m2** פודי, חדשות האוכל עם ריטה גולדשטיין: רחפנים שמזהים לבד פרי בשל, מתקרבים אליו וקוטפים אותו בעדינות. · https://www.youtube.com/watch?v=5LRYBXV1NAY · פודי - Foody
+- **m3** אייל דשא, יו"ר טבל, בשיחה עם סופי שולמן בוועידת הכלכלה והתעשייה של כלכליסט 2020. · https://www.youtube.com/watch?v=FMRUfeheBuw · Calcalist | כלכליסט
+- **m4** סרט של הארגון על עצמו: חוות HMC מאמצת את הרובוטים המעופפים של טבל לקטיף פירות גלעיניים כמו אפרסקים. · https://www.youtube.com/watch?v=3oYw035gYyk · Tevel
+- **m5** סרט של הארגון על עצמו: עדות לקוח של מרקו ריבואירה, מנכ"ל קבוצת Rivoira Giovanni & Figli, לאחר הפיילוט המסחרי הראשון של טבל. · https://www.youtube.com/watch?v=xzOf4-WaXzE · Tevel
+
+## מחלוקות (6)
+
+- מתי נוסדה טבל?
+  - טיימס אוף ישראל: באוגוסט 2016 ‹c12›
+  - Future Farming: באוקטובר 2016 ‹c66›
+  - Farmers Journal: ב-2017 ‹c76›
+- כמה אנשים עובדים בטבל?
+  - טיימס אוף ישראל: כ-15 אנשים ‹c12›
+  - ישראל21c: 56 עובדים, ומספרם גדל ‹c39›
+- כמה כסף גייסה טבל?
+  - טיימס אוף ישראל: כ-10 מיליון דולר בסבב שני, בעזרת משקיעים מלאכים ‹c13›
+  - Pitchbook, כפי שצוטט באלגמיינר: 10 מיליון דולר עד אז ‹c49›
+  - AgFunder News: סבב מוסדי ראשון של 20 מיליון דולר ‹c50›
+  - ישראל21c: כ-30 מיליון דולר ‹c32›
+  - מאור: למעלה מ-30 מיליון דולר בסך הכול ‹c62›
+- כמה שווה שוק הקטיף?
+  - מאור: כ-500 מיליארד דולר בשנה בעולם ‹c10›
+  - החברה, לפי כלכליסט: פוטנציאל של 3 מיליארד דולר בשנה בארה"ב ובאירופה, ועוד 30 מיליארד דולר בשאר העולם ‹c23›
+- האם הרובוטים עובדים רק ביום או גם בלילה?
+  - כלכליסט: רק באור יום, ראיית לילה בפיתוח ‹c17›
+  - ישראל21c: הם יכולים לעבוד 24/7 בזמן הקציר ‹c29›
+- כמה רובוטים מחוברים לכל פלטפורמה?
+  - ה-Jewish Chronicle: ארבעה או שמונה ‹c44›
+  - Future Farming: עד שישה ‹c68›
+  - Farmers Journal: שישה ‹c77›
+
+## מה לא נמצא
+
+- הדף לא יודע באילו פרסים בדיוק זכתה טבל
+- טבל קיוותה למסחר את הרחפנים הראשונים שלה ב-2020, ולפי הג'רוזלם פוסט היא קיוותה שצי הרחפנים שלה, המוגן בפטנט, יגיע לשוק עד 2020 ‹c9›.
+- הדף לא יודע כמה רובוטים עובדים היום בפרדסים
+
+## הערות מהדרך
+
+- המקור לא נפתח בהורדה: https://www.tevel-tech.com/wp-content/uploads/2022/11/FINAL_Tevel-Aerobotics-Company-ID_9.
+- מחלוקת שנרשמה במחקר: ההספק: דיווח אחד מדבר על כטון קטיף, כחצי מקוטף אנושי, ואילו שיווק החברה מדבר על עבודה 24/7
+- מחלוקת שנרשמה במחקר: הטענה לחיסכון של עד 30% בעלויות עבודה מבוססת על דברי החברה ולא על נתונים בלתי תלויים
+- מחלוקת שנרשמה במחקר: שמות המייסדים אינם עקביים בין המקורות (Eyal Desheh לעומת Oz)
+- מחלוקת שנרשמה במחקר: חלק מהכיסוי הוא מ־2019 עד 2021, והיקף הפריסה המסחרית כיום לא אומת

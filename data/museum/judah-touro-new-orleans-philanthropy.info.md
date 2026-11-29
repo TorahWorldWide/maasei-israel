@@ -1,0 +1,326 @@
+# דף מידע: יהודה טורו הקים בניו אורלינס בית חולים לנזקקים והוריש כסף להקמת בית מחסה לעניים
+
+`judah-touro-new-orleans-philanthropy` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (71)
+
+- **c3** לפי שלט היסטורי, ב-1852 הקים הפילנתרופ היהודי-האמריקאי יהודה טורו, ותיק קרב ניו אורלינס, את בית החולים טורו כדי לטפל במלחים, מהגרים, עבדים ועניים מכל הגזעים והדתות.
+  - ציטוט: „On this site in 1852, Jewish American philanthropist, Judah Touro, a distinguished veteran of the Battle of New Orleans, established Touro Infirmary to care for seamen, immigrants, slaves, and the indigents of all races and religions.“
+  - [Duke Trinity, Migration Memorials: Touro Infirmary](https://migrationmemorials.trinity.duke.edu/items/touro-infirmary.html) · שורה 3 · confirmed
+- **c18** לפי Philanthropy Roundtable, טורו נולד ב-1775 בניופורט, רוד איילנד, כבן שני של הרב יצחק טורו, מנהיג בית הכנסת של ניופורט.
+  - ציטוט: „Born in 1775 in Newport, Rhode Island, Touro was the second son of Rabbi Isaac Touro, leader of Newport’s synagogue.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 12 · confirmed
+- **c25** לפי Philanthropy Roundtable, בתוך עשור הפך טורו לאחד האנשים העשירים ביותר בנמל.
+  - ציטוט: „Within a decade, he was one of the wealthiest men in the entrepot.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 16 · confirmed
+- **c5** לפי Philanthropy Roundtable, לאחר מותו נודע בית החולים בשם טורו אינפירמרי, והוא נותר בית החולים הקהילתי הדתי ללא כוונת רווח היחיד בניו אורלינס.
+  - ציטוט: „After his death, it became known as Touro Infirmary, and it remains the only nonprofit, faith-based community hospital in New Orleans.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c13** לפי השלט ההיסטורי, בית החולים עבר לרחוב פרייטניה ב-1882 וממשיך לספק שירותי בריאות לכל תושבי ניו אורלינס.
+  - ציטוט: „Touro Infirmary relocated to Prytania Street in 1882. As a full service hospital, Touro Infirmary continues to provide health care to all of New Orleans.“
+  - [Duke Trinity, Migration Memorials: Touro Infirmary](https://migrationmemorials.trinity.duke.edu/items/touro-infirmary.html) · שורה 3 · confirmed
+- **c10** בצוואתו הקצה טורו 80,000 דולר להקמת בית נדבות בניו אורלינס, במטרה לתרום למניעת קבצנות בעיר.
+  - ציטוט: „and with a view of contributing, as far as possible, to the prevention of mendicity in said city, the sum of eighty thousand dollars, (say $80,000)“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 36 · confirmed
+- **c12** לפי גלויה מסביבות 1911, בית החולים טורו והאגודה העברית לצדקה אורגנו ב-1850, כשטורו תרם 40,000 דולר להקמת בית החולים המקורי בבניין אחר.
+  - ציטוט: „The Touro Infirmary and Hebrew Benevolent Society was organized in 1850, Judah Touro donating $40,000, with which the original Infirmary was established in a building elsewhere.“
+  - [Historical Marker Database: Touro Infirmary](https://www.hmdb.org/m.asp?m=40487) · שורה 89 · confirmed
+- **c19** לפי אייש, יהודה טורו נולד בניופורט ב-16 ביוני 1775 לחזן יצחק טורו ולרינה הייז.
+  - ציטוט: „Judah Touro was born in Newport, Rhode Island, on June 16, 1775, to Chazan Isaac Touro and Reyna Hays.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 14 · confirmed
+- **c20** לפי My Jewish Learning, מלחמת העצמאות החריבה את שגשוגה של ניופורט, וילדותו של טורו עברה בעוני ובמחסור.
+  - ציטוט: „The Revolutionary War destroyed Newport’s prosperity, and Judah Touro’s childhood was marked by poverty and deprivation.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 12 · confirmed
+- **c70** לפי אייש, החזן יצחק טורו מת בקינגסטון, ג'מייקה, ב-8 בדצמבר 1783.
+  - ציטוט: „He died there on December 8, 1783.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 17 · confirmed
+- **c71** לפי אתר לואב, יצחק טורו כיהן בג'מייקה עד מותו ב-1784.
+  - ציטוט: „where Isaac officiated over a congregation until his death in 1784.“
+  - [Loeb Jewish Portraits: Judah Touro](https://loebjewishportraits.com/biography/judah-touro/) · שורה 4 · confirmed
+- **c21** לפי My Jewish Learning, מות אמו ב-1787 הותיר את טורו יתום בגיל 12.
+  - ציטוט: „Her death in 1787 left Judah Touro an orphan at the age of 12.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 12 · confirmed
+- **c22** לפי Philanthropy Roundtable, ב-1801 עזב טורו לנמל ניו אורלינס המשגשג, לאחר שתקוותיו להינשא נחסמו.
+  - ציטוט: „In 1801, his hopes of marriage firmly blocked, Judah left for the burgeoning port of New Orleans.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 14 · confirmed
+- **c23** לפי Philanthropy Roundtable, בניו אורלינס פתח טורו חנות שטיפלה במשלוחים ובסחורות עבור עמיתים בבוסטון.
+  - ציטוט: „There, he opened a store handling consignments and shipments for colleagues in Boston.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 15 · confirmed
+- **c26** לפי Philanthropy Roundtable, במלחמת 1812 התנדב טורו כטוראי במיליציית לואיזיאנה.
+  - ציטוט: „During the War of 1812, Touro volunteered as a private in the Louisiana Militia.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 16 · confirmed
+- **c27** לפי אייש, טורו נפצע קשה בקרב ניו אורלינס ונותר לכאורה מת, וחברו ריזין שפרד מצא אותו והציל את חייו.
+  - ציטוט: „He was seriously wounded during the Battle of New Orleans and was left for dead. A Christian friend and fellow soldier, Rezin Shepherd, found him and saved his life.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 24 · confirmed
+- **c30** לפי My Jewish Learning, למרות הצלחתו הכלכלית טורו זכר תמיד את עוני נעוריו וחי בצניעות.
+  - ציטוט: „Despite his financial success, Touro always remembered his youthful poverty and lived modestly.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 16 · confirmed
+- **c31** לפי אייש, טורו אמר על דירתו הקטנה שחסך הון בחסכנות קפדנית בעוד אחרים בזבזו הון בהוצאות מופרזות.
+  - ציטוט: „I have saved a fortune by strict economy, while others had spent one by their liberal expenditures.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 22 · confirmed
+- **c33** לפי Philanthropy Roundtable, ב-1824 הקים טורו ספרייה ציבורית חינמית.
+  - ציטוט: „In 1824, he erected a free public library.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c34** לפי Philanthropy Roundtable, טורו רכש בניין כנסייה נוצרית ונטל על עצמו את חובותיה, והתיר לקהילה להשתמש בו ללא שכר דירה לנצח.
+  - ציטוט: „He purchased a Christian church building and assumed its debts, while allowing the congregation to use the building rent-free in perpetuity.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c35** לפי Philanthropy Roundtable, כשחבר הציע למכור את הנכס למטרות מסחר השיב טורו שהוא ידיד הדת ולא יהרוס את הכנסייה כדי להגדיל את אמצעיו.
+  - ציטוט: „I am a friend to religion and I will not pull down the church to increase my means!“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c36** לפי Philanthropy Roundtable, בהשפעת דעותיו האבוליציוניסטיות של מעסיקו לשעבר בבוסטון, טורו קנה עבדים כדי לשחררם.
+  - ציטוט: „Influenced by the abolitionist views of his former Boston employer, he would also purchase slaves in order to manumit them.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c17** לפי אייש, יש תיעוד לצדקה שנתן טורו לכנסיות, לבתי נדבות, לבית חולים למלחים החולים בקדחת צהובה ולסיוע לנפגעי שריפה גדולה במובייל.
+  - ציטוט: „There are records of charity he gave for churches, almshouses, an infirmary for sailors suffering from yellow fever, and for the relief of victims of a large fire in Mobile, Alabama.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 28 · confirmed
+- **c38** לפי Philanthropy Roundtable, ב-1828 תמך טורו בייסוד בית הכנסת הראשון של ניו אורלינס.
+  - ציטוט: „In 1828, Touro supported the founding of New Orleans’ first synagogue“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 17 · confirmed
+- **c41** לפי אייש, גרשום קורשיט שכנע את טורו לממן בית כנסת חדש שיתבסס על ערכי התורה של הוריו.
+  - ציטוט: „he managed to persuade Touro to fund a new synagogue that would be built on the Torah values of Touro’s parents.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 36 · confirmed
+- **c39** לפי אייש, טורו הסכים לרכוש בניין שהוסב לבית כנסת שהכיל 470 מקומות ישיבה.
+  - ציטוט: „Touro agreed to purchase a building, which was then renovated into a synagogue that could seat 470 people.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 36 · confirmed
+- **c40** לפי אייש, ב-1851 בנה טורו בית ספר ליד בית הכנסת.
+  - ציטוט: „He also built a school next to the shul in 1851.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 37 · confirmed
+- **c4** לפי Philanthropy Roundtable, טורו ייסד בית מחסה לעניים, ובמהלך מגפת קדחת צהובה הקים בית חולים.
+  - ציטוט: „He founded a home for the poor, and during a yellow-fever epidemic, he established a hospital.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 18 · confirmed
+- **c14** לפי כהלר, בית החולים טורו בניו אורלינס הוקם בימי חייו של טורו.
+  - ציטוט: „The Touro Infirmary at New Orleans was established during his lifetime.“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 26 · confirmed
+- **c15** לפי My Jewish Learning, טורו ייסד גם את בית החולים היהודי של העיר, טורו אינפירמרי.
+  - ציטוט: „He also founded the city’s Jewish hospital, the Touro Infirmary.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 18 · confirmed
+- **c16** לפי אתר לואב, טורו תרם את הכסף להקמת בית החולים היהודי של ניו אורלינס, טורו אינפירמרי.
+  - ציטוט: „He next donated the money for the establishment of New Orleans’ Jewish hospital, the Touro Infirmary.“
+  - [Loeb Jewish Portraits: Judah Touro](https://loebjewishportraits.com/biography/judah-touro/) · שורה 10 · confirmed
+- **c11** בהספדו סיכם הרב יצחק לייזר שטורו חשב על עניי עירו והקים בית מחסה שיקבל אותם ביום מצוקתם.
+  - ציטוט: „He thought of the poor in his own city, and endowed a home of refuge to receive them in the day of their distress.“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 28 · confirmed
+- **c57** לפי אייש, ב-1853 חלה טורו וקרא לשני חבריו, שפרד וקורשיט, לשוחח על צוואתו.
+  - ציטוט: „in 1853, Touro fell ill and asked his two friends, Rezin Shephard, who had saved his life during the War of 1812, and Gershom Kursheedt“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 40 · confirmed
+- **c55** לפי אייש, טורו מת שבועיים לאחר כתיבת צוואתו בניו אורלינס ב-18 בינואר 1854.
+  - ציטוט: „Judah Touro died two weeks after writing his will in New Orleans on January 18, 1854 (18 Tevet).“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 51 · confirmed
+- **c8** בצוואתו הוריש טורו לייסוד בית החולים העברי של ניו אורלינס את הנכס שנרכב עבורו במכירת עיזבונו של ק. פולדינג, ושעליו עומד הבניין הידוע כ'טורו אינפירמרי'.
+  - ציטוט: „I give and bequeath to found the Hebrew Hospital of New Orleans the entire property purchased for me, at the succession sale of the late C. Paulding“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 34 · confirmed
+- **c48** לפי My Jewish Learning, טורו הוריש 100,000 דולר לשתי הקהילות ולאגודות צדקה יהודיות בניו אורלינס.
+  - ציטוט: „He left $100,000 to the two congregations and various Jewish benevolent associations in New Orleans.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 19 · confirmed
+- **c49** לפי My Jewish Learning, עוד 150,000 דולר הלכו לקהילות ולמוסדות צדקה יהודיים ב-18 ערים נוספות בארצות הברית.
+  - ציטוט: „Another $150,000 went to Jewish congregations and charitable institutions in 18 other cities around the United States“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 19 · confirmed
+- **c53** לפי אייש, בכספי הירושה הוחלט לבנות דיור לעניי ירושלים, והמבנים הפכו לשכונה היהודית הראשונה מחוץ לחומות העיר העתיקה, משכנות שאננים.
+  - ציטוט: „They decided to build housing for the poor of Jerusalem. The cluster of houses became the first Jewish neighborhood outside the old city walls, known as Mishkenot Sha’ananim.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 46 · confirmed
+- **c77** לפי אייש, טורו הוריש את יתרת העיזבון, בשווי כמעט חצי מיליון דולר, לידידו ותיק ריזין שפרד.
+  - ציטוט: „Touro left the residuary estate, valued at almost half a million dollars, to his old friend, Rezin Shepherd.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 50 · confirmed
+- **c59** לפי כהלר, בטקסי ההלוויה בניו אורלינס התחרו יהודים ונוצרים בהבעת צער וכבוד.
+  - ציטוט: „At the funeral exercises at New Orleans, Jew and Gentile vied with each other in their expressions of grief and respect“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 30 · confirmed
+- **c58** לפי אייש, גופתו הובאה לניופורט ונקברה בבית הקברות היהודי הישן לצד בני משפחתו.
+  - ציטוט: „His body was taken to Newport, where he was buried in the old Jewish cemetery alongside other family members.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 52 · confirmed
+- **c61** לפי האנציקלופדיה היהודית, בימיו לא נתן יהודי אמריקאי כה הרבה כל כך הרבה גופים ומטרות, וגם לא עשה זאת מי שאינו יהודי.
+  - ציטוט: „No American Jew had ever given so much to so many agencies and causes; nor had any non-Jew done so much in such varied ways.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 20 · confirmed
+- **c64** לפי אתר לואב, טורו הוא אבי הפילנתרופיה היהודית האמריקאית.
+  - ציטוט: „Judah Touro stands as the founding parent of American Jewish philanthropy.“
+  - [Loeb Jewish Portraits: Judah Touro](https://loebjewishportraits.com/biography/judah-touro/) · שורה 2 · confirmed
+- **c60** לפי כהלר, יוזמה להקים אנדרטה לזכרו הותקפה בחריפות שנים אחר כך כהפרה לכאורה של ההלכה היהודית.
+  - ציטוט: „A project to erect a monument to his memory was bitterly assailed, a few years later, as an alleged violation of Jewish law.“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 30 · confirmed
+- **c74** לפי אתר לואב, בני הדודים התאהבו ורצו להינשא, והייז התנגד וגירש את אחיינו מהעסק המשפחתי ומהבית.
+  - ציטוט: „The cousins had fallen in love and wished to marry. Hays disapproved of the relationship, and his decision to expel his nephew from the family business and home“
+  - [Loeb Jewish Portraits: Judah Touro](https://loebjewishportraits.com/biography/judah-touro/) · שורה 6 · confirmed
+- **c24** לפי כהלר, טורו הגיע לניו אורלינס, שהייתה אז עדיין בשליטה צרפתית, בפברואר 1802 לאחר הפלגה שנמשכה מאוקטובר.
+  - ציטוט: „where he arrived in February, 1802, after a voyage lasting from October.“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 16 · confirmed
+- **c1** לפי Philanthropy Roundtable, טורו נשאר יהודי אדוק, אף שרוב חייו היה ללא בית כנסת.
+  - ציטוט: „Touro remained a devout Jew, although for most of his life he was without a synagogue.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 17 · confirmed
+- **c32** לפי אייש, עד גיל כמעט 70 היה לטורו קשר קלוש ליהדות ולקהילה היהודית.
+  - ציטוט: „until he was almost 70, he had little connection to Judaism or to the Jewish community.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 27 · confirmed
+- **c72** לפי אייש, גרשום קורשיט הגיע לניו אורלינס מניו יורק ב-1840.
+  - ציטוט: „In 1840, Gershom Kursheedt arrived in New Orleans from New York.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 32 · confirmed
+- **c73** לפי My Jewish Learning, בסביבות 1847 התפתחה ידידות בין טורו לגרשום קורשיט מניו אורלינס, והוא ניהל מכתבים עם הרב יצחק לייזר.
+  - ציטוט: „Around 1847, Touro developed a friendship with Gershom Kursheedt of New Orleans, and conducted a correspondence with Rabbi Isaac Leeser of Philadelphia.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 18 · confirmed
+- **c56** לפי כהלר, צוואתו נחתמה ב-6 בינואר 1854, פחות משבועיים לפני מותו.
+  - ציטוט: „By his will, signed January 6, 1854, less than two weeks before his death“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 26 · confirmed
+- **c42** לפי Philanthropy Roundtable, בצוואתו הוריש טורו 500,000 דולר למוסדות ברחבי המדינה, ויותר ממחציתם הלכו למטרות לא יהודיות.
+  - ציטוט: „In his will, he bequeathed $500,000 to institutions around the country—more than half of which went to non-Jewish causes.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 21 · confirmed
+- **c43** לפי כהלר, טורו חילק בצוואתו יותר מחצי מיליון דולר, שני שלישים מהם למטרות לא יהודיות.
+  - ציטוט: „he dis- tributed upwards of half a million of dollars to charitable purposes, two-thirds of the sum to non-Jewish purposes.“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 26 · confirmed
+- **c45** לפי Philanthropy Roundtable, כאחוז מהתמ"ג, המתנות היו מגיעות לכשני מיליארד דולר היום.
+  - ציטוט: „As a percentage of GDP, these gifts would approximate $2 billion today.“
+  - [Philanthropy Roundtable, Hall of Fame: Judah Touro](https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/) · שורה 21 · confirmed
+- **c46** לפי אייש, 500,000 הדולר שהוריש טורו שווים עשרות מיליוני דולרים כיום.
+  - ציטוט: „In the final will, Touro bequeathed $500,000 to institutions around the country, which is worth tens of millions today.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 43 · confirmed
+- **c50** לפי My Jewish Learning, טורו הורה לחלק 60,000 דולר להקלת העוני ולחופש פולחן ליהודים בארץ ישראל.
+  - ציטוט: „He directed that $60,000 be dispensed to relieve poverty and provide freedom of worship to Jews in Palestine.“
+  - [My Jewish Learning: Judah Touro, American Jewish Philanthropist](https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/) · שורה 19 · confirmed
+- **c51** לפי אייש, טורו ייעד 50,000 דולר ליהודים עניים בארץ ישראל וקבע את קורשיט מבצע משותף עם משה מונטיפיורי.
+  - ציטוט: „Touro earmarked $50,000 for poor Jews in Palestine and assigned Kursheedt co-executor with Sir Moses Montefiore of this bequest.“
+  - [Aish: The Unknown Story of Judah Touro](https://aish.com/the-unknown-story-of-judah-touro/) · שורה 46 · confirmed
+- **c52** בנוסח הצוואה נכתב שטורו מוריש חמישים אלף דולר שישולמו באמצעות סר משה מונטיפיורי.
+  - ציטוט: „I therefore give and bequeath the sum of fifty thou- sand dollars, to be paid by my Executors for said object, through the said Sir Moses Montefiore“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · שורה 38 · confirmed
+- **c82** העיזבון העניק קרנות כמעט לכל הקהילות היהודיות בארצות הברית.
+  - ציטוט: „liberal endowments for nearly all the Jewish congregations of the country“
+  - [Jewish Encyclopedia: Touro, Judah](https://jewishencyclopedia.com/articles/14464-touro-judah) · שורה 13 · confirmed
+- **c83** תרומתו בסך 20,000 דולר לבית החולים היהודי בניו יורק, היום מאונט סיני, הובילה לפתיחתו ב-1855.
+  - ציטוט: „He donated $20,000 to the hospital that is now known as Mt. Sinai Hospital.“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://jewishlink.news/judah-touro-1775-1854/) · שורה 19 · confirmed
+- **c84** תרומתו בסך 20,000 דולר לבית החולים היהודי בניו יורק, היום מאונט סיני, הובילה לפתיחתו ב-1855.
+  - ציטוט: „In 1855, that vision came to fruition with the establishment of the 45-bed Jews' Hospital in New York“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://www.mountsinai.org/about-us/who-we-are/history) · שורה 75 · confirmed
+- **c85** בית החולים טורו ובית הכנסת טורו נקראים לזכרו, והם מהמורשות הבולטות שלו בעיר.
+  - ציטוט: „The united synagogue is named for (Judah) Touro.“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://jewishlink.news/judah-touro-1775-1854/) · שורה 13 · confirmed
+- **c86** בית החולים טורו ובית הכנסת טורו נקראים לזכרו, והם מהמורשות הבולטות שלו בעיר.
+  - ציטוט: „the Jewish hospital which Touro had founded and which has ever since carried his name“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/touro-judah) · שורה 8 · confirmed
+- **c88** אביה של בת דודתו אסר את הנישואים ושלח אותו להפלגת סחר לים התיכון
+  - ציטוט: „In 1798, Hays attempted to snuff out the romance by sending Touro on a lengthy trading voyage to the Mediterranean“
+  - [The Jewish Link: Money Can't Buy Me Love](https://jewishlink.news/money-can-t-buy-me-love/) · שורה 7 · confirmed
+- **c89** אביה של בת דודתו אסר את הנישואים ושלח אותו להפלגת סחר לים התיכון
+  - ציטוט: „Touro fell in love with his cousin Catherine Hays“
+  - [The Jewish Link: Money Can't Buy Me Love](https://jewishlink.news/money-can-t-buy-me-love/) · שורה 7 · confirmed
+- **c-aud-20261127-1** כהלר: בפברואר 1802, לאחר הפלגה שנמשכה מאוקטובר
+  - ציטוט: „Still in Spanish hands at the time of his arrival“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/touro-judah) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** אתר לואב: ב-1801, שנתיים לפני רכישת לואיזיאנה
+  - ציטוט: „In 1801, Touro moved to New Orleans“
+  - [Loeb Jewish Portraits: Judah Touro](https://loebjewishportraits.com/biography/judah-touro/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** אנציקלופדיה יודאיקה: 153,000 דולר למוסדות לא יהודיים, לעומת כ-321,000 דולר למטרות יהודיות
+  - ציטוט: „Gifts to non-Jewish institutions in New Orleans, Boston, and Newport totaled $153,000.“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/touro-judah) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי האנציקלופדיה יודאיקה, בימיו לא נתן יהודי אמריקאי כה הרבה לכל כך הרבה גופים ומטרות, וגם לא מי שאינו יהודי.
+  - ציטוט: „No American Jew had ever given so much to so many agencies and causes; nor had any non-Jew done so much in such varied ways.“
+  - [The Jewish Link: Judah Touro (1775-1854)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/touro-judah) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** 1852
+  - ציטוט: „On this site in 1852, Jewish American philanthropist, Judah Touro“
+  - [Historical Marker Database: Touro Infirmary](https://www.hmdb.org/m.asp?m=40487) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** נוסח הצוואה: חמישים אלף דולר, שישולמו באמצעות סר משה מונטיפיורי, ועוד עשרת אלפים דולר לאגודת הסיוע הצפון-אמריקאית ליהודים העניים בירושלים
+  - ציטוט: „North American Relief Society, for the Indigent Jews of Jerusalem“
+  - [Kohler, Judah Touro: Merchant and Philanthropist (PDF)](https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf) · audit 2026-11-27 · confirmed
+
+## מקורות (12)
+
+- **src2** Duke Trinity, Migration Memorials: Touro Infirmary · reference · https://migrationmemorials.trinity.duke.edu/items/touro-infirmary.html
+- **src3** Philanthropy Roundtable, Hall of Fame: Judah Touro · reference · https://www.philanthropyroundtable.org/hall-of-fame/judah-touro/
+- **src4** Kohler, Judah Touro: Merchant and Philanthropist (PDF) · book · https://ia902903.us.archive.org/32/items/judahtouromercha00kohler/judahtouromercha00kohler.pdf
+- **src5** Historical Marker Database: Touro Infirmary · press · https://www.hmdb.org/m.asp?m=40487
+- **src6** Aish: The Unknown Story of Judah Touro · press · https://aish.com/the-unknown-story-of-judah-touro/
+- **src7** My Jewish Learning: Judah Touro, American Jewish Philanthropist · press · https://www.myjewishlearning.com/article/judah-touro-american-jewish-philanthropist/
+- **src8** Loeb Jewish Portraits: Judah Touro · reference · https://loebjewishportraits.com/biography/judah-touro/
+- **src9** Jewish Encyclopedia: Touro, Judah · reference · https://jewishencyclopedia.com/articles/14464-touro-judah
+- **src10** The Jewish Link: Judah Touro (1775-1854) · press · https://jewishlink.news/judah-touro-1775-1854/
+- **src11** The Jewish Link: Judah Touro (1775-1854) · press · https://www.mountsinai.org/about-us/who-we-are/history
+- **src12** The Jewish Link: Judah Touro (1775-1854) · press · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/touro-judah
+- **src13** The Jewish Link: Money Can't Buy Me Love · press · https://jewishlink.news/money-can-t-buy-me-love/
+
+## תמונות (15)
+
+- **m1** דיוקן שמן סגלגל של יהודה טורו הקשיש, בכובע צילינדר ובמעיל שחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Judah_Touro_%281775-1854%29.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+- **m2** תצלום ישן של יהודה טורו בכובע צילינדר, בדיוקן סגלגל.
+  - מקור: https://commons.wikimedia.org/wiki/File:Judah_Touro_Tophat_Oval_Portrait.jpg · Wikimedia Commons · קרדיט: Photographer not credited · רישיון: Public domain
+- **m3** רישום דיוקן של יהודה טורו בכובע צילינדר, מתוך ספר משנת 1899.
+  - מקור: https://commons.wikimedia.org/wiki/File:Judah_Touro%2C_Benefactor_-_Hebrew_Education_Society_Touro_Hall%2C_Tenth_and_Carpenter_Streets%2C_Philadelphia_PA_%281899%29.jpg · Wikimedia Commons · קרדיט: Hebrew Education Society · רישיון: Public domain
+- **m4** רחוב פרייטניה בניו אורלינס בסביבת בית החולים טורו, עם עצי אלון, גשר הולכי רגל ואוטובוס צהוב.
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Infirmary%2C_New_Orleans%2C_Sept_2022_-_Prytania_Street_with_footbridge_and_schoolbus.jpg · Wikimedia Commons · קרדיט: Infrogmation of New Orleans · רישיון: CC BY-SA 4.0
+- **m5** פינת רחוב ברובע אפטאון בניו אורלינס, ובה שלט של טורו (Touro LCMC Health) ליד בניין בית החולים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prytania_Street%2C_Uptown_New_Orleans_Sept_2025_-_Touro_Infirmary.jpg · Wikimedia Commons · קרדיט: Infrogmation · רישיון: CC BY-SA 4.0
+- **m22** רחוב קאנל בניו אורלינס, 1860, ובמרחק בניין טורו
+  - מקור: https://commons.wikimedia.org/wiki/File:CanalStreetTouroBldg1860.jpg · Wikimedia Commons · קרדיט: T. Bailey · רישיון: Public domain
+- **m23** חריטה של בניין טורו ברחוב קאנל בניו אורלינס, 1873
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Building_New_Orleans_Jewells_Crescent_City_Illustrated_1873.jpg · Wikimedia Commons · קרדיט: Edwin L. Jewell · רישיון: Public domain
+- **m24** בניין טורו ברחוב קאנל בניו אורלינס, בתצלום משנות ה-70 עד ה-80 של המאה ה-19
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Building_NOLA_S_T_Blessing.jpg · Wikimedia Commons · קרדיט: Solomon T. Blessing · רישיון: Public domain
+- **m30** בית החולים טורו ברחוב פרייטניה בניו אורלינס, בראשית המאה ה-20
+  - מקור: https://commons.wikimedia.org/wiki/File:Old_Touro_Infirmary_Picayune_Guide_1904.jpg · Wikimedia Commons · קרדיט: Photographer not credited · רישיון: Public domain
+- **m32** שלט היסטורי של בית החולים טורו בניו אורלינס
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_-_Marker.jpg · Wikimedia Commons · קרדיט: Jrryjude · רישיון: CC BY-SA 3.0
+- **m34** הכניסה לבית החולים טורו בניו אורלינס, 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Entrance_July_2010.JPG · Wikimedia Commons · קרדיט: Infrogmation of New Orleans · רישיון: CC BY-SA 3.0
+- **m35** בית הכנסת טורו בניו אורלינס, הקרוי על שמו של יהודה טורו, 2025
+  - מקור: https://commons.wikimedia.org/wiki/File:2025_-_Touro_Synagogue%2C_New_Orleans_-_01.jpg · Wikimedia Commons · קרדיט: This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the · רישיון: CC BY-SA 4.0
+- **m39** שער הכניסה המעוטר בכוכב דוד של בית הכנסת טורו בניו אורלינס
+  - מקור: https://commons.wikimedia.org/wiki/File:2025_-_Touro_Synagogue%2C_New_Orleans_-_07.jpg · Wikimedia Commons · קרדיט: This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the · רישיון: CC BY-SA 4.0
+- **m41** בית החולים טורו בניו אורלינס ורחוב סמוך, 2010
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Here_Bike_New_Orleans_2010.jpg · Wikimedia Commons · קרדיט: Infrogmation of New Orleans · רישיון: CC BY-SA 3.0
+- **m43** מבט פנורמי על חצר בית החולים טורו בניו אורלינס, ינואר 1912
+  - מקור: https://commons.wikimedia.org/wiki/File:Touro_Infirmary_Courtyard_January_1912.jpg · Wikimedia Commons · קרדיט: Photographer not credited · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m6** קטע קצר ליום פטירתו של יהודה טורו ב-1854, על הפילנתרופ הידוע בנדיבותו. · https://www.youtube.com/watch?v=9gnNRo7p0wo · JewishAnytime
+- **m7** הרצאה קצרה של ד"ר הנרי אברמסון על חייו ופועלו של יהודה טורו, פילנתרופ אמריקאי במאה ה-19. · https://www.youtube.com/watch?v=UJ5BUVYf3kA · Henry Abramson
+- **m8** סרט על יהודה טורו כ"ממן המייסד של אמריקה", בהפקת Dallas Jewish Life. · https://www.youtube.com/watch?v=mK_BTybylVY · Judy Tashbook Safern
+- **m9** אדריאן ג'נה מספר על ההיסטוריה של הספרדים בדרום ארצות הברית, על יהודה טורו ועל בית הכנסת טורו בניו אורלינס. · https://www.youtube.com/watch?v=c1ltYronfqk · Sephardic Genealogy
+- **m10** סרט של בית החולים טורו על עצמו, לרגל 100 שנות לידות בו מאז 1922. · https://www.youtube.com/watch?v=QOcRlEN9FDA · Touro Infirmary
+
+## מחלוקות (10)
+
+- מתי מת האב, יצחק טורו?
+  - אייש: בקינגסטון, ג'מייקה, ב-8 בדצמבר 1783 ‹c70›
+  - אתר לואב: כיהן בג'מייקה עד מותו ב-1784 ‹c71›
+- מדוע עזב טורו את בוסטון?
+  - Philanthropy Roundtable: תקוותיו להינשא נחסמו, והוא עזב לניו אורלינס ‹c22›
+  - אתר לואב: דודו הייז התנגד לנישואיו לבת דודתו וגירש אותו מהעסק המשפחתי ומהבית ‹c74›
+  - אביה של בת דודתו אסר את הנישואים ושלח אותו להפלגת סחר לים התיכון ‹c88, c89›
+- מתי הגיע טורו לניו אורלינס?
+  - אתר לואב: ב-1801, שנתיים לפני רכישת לואיזיאנה ‹c22, c-aud-20261127-2›
+  - כהלר: בפברואר 1802, לאחר הפלגה שנמשכה מאוקטובר ‹c24, c-aud-20261127-1›
+- מה היה הקשר של טורו ליהדות?
+  - Philanthropy Roundtable: נשאר יהודי אדוק, אף שרוב חייו היה בלי בית כנסת ‹c1›
+  - אייש: עד גיל כמעט 70 היה לו קשר קלוש ליהדות ולקהילה היהודית ‹c32›
+- מתי נוצר הקשר עם גרשום קורשיט?
+  - אייש: קורשיט הגיע לניו אורלינס מניו יורק ב-1840 ‹c72›
+  - My Jewish Learning: הידידות התפתחה בסביבות 1847 ‹c73›
+- באיזו שנה הוקם בית החולים?
+  - שלט היסטורי: ב-1852 ‹c3›
+  - גלויה מסביבות 1911: ב-1850, יחד עם האגודה העברית לצדקה ‹c12›
+- מתי נכתבה הצוואה?
+  - אייש: טורו חלה ב-1853 וקרא לחבריו לשוחח על צוואתו ‹c57›
+  - כהלר: הצוואה נחתמה ב-6 בינואר 1854 ‹c56›
+- איזה חלק מהצוואה הלך למטרות לא יהודיות?
+  - Philanthropy Roundtable: יותר ממחצית מ-500,000 הדולר ‹c42›
+  - אנציקלופדיה יודאיקה: 153,000 דולר למוסדות לא יהודיים, לעומת כ-321,000 דולר למטרות יהודיות ‹c43, c-aud-20261127-3›
+- כמה שווה הצוואה במונחי היום?
+  - Philanthropy Roundtable: כאחוז מהתמ"ג, כשני מיליארד דולר ‹c45›
+  - אייש: עשרות מיליוני דולרים ‹c46›
+- כמה הוריש טורו ליהודים עניים בארץ ישראל?
+  - My Jewish Learning: 60,000 דולר, להקלת העוני ולחופש פולחן ‹c50›
+  - אייש: 50,000 דולר, וקורשיט מבצע משותף עם משה מונטיפיורי ‹c51›
+  - נוסח הצוואה: חמישים אלף דולר, שישולמו באמצעות סר משה מונטיפיורי, ועוד עשרת אלפים דולר לאגודת הסיוע הצפון-אמריקאית ליהודים העניים בירושלים ‹c52, c-aud-20261127-6›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://blog.nli.org.il/en/?p=176928
+- בחילוץ: 1 מתוך 77 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: שנת הקמת בית החולים: 1850 לפי HMDB ו-1852 לפי Duke
+- מחלוקת שנרשמה במחקר: סכומי התרומות והצוואה משתנים בין המקורות (100,000 או 500,000 דולר)
+- מחלוקת שנרשמה במחקר: סכום ההקצאה לבית המחסה (80,000 דולר) מופיע במקור אחד בלבד
+- מחלוקת שנרשמה במחקר: המקורות שמצאתי לא מציינים בבירור שהמרפאה הוקמה במיוחד לחולי קדחת צהובה; ההגדרה מבוססת בעיקר על ויקיפדיה

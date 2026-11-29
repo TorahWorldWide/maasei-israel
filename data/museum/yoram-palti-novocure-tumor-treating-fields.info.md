@@ -1,0 +1,346 @@
+# דף מידע: פרופ' יורם פלטי מהטכניון פיתח במרתף בחיפה שדות חשמליים נגד גידולי מוח, וה-FDA אישר
+
+`yoram-palti-novocure-tumor-treating-fields` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c5** לפי ynet, פלטי נולד בחיפה ולמד רפואה באוניברסיטה העברית ובהדסה, והוסמך כרופא וכדוקטור.
+  - ציטוט: „Born in Haifa, Palti studied medicine at the Hebrew University of Jerusalem and Hadassah, earning both an MD and a PhD.“
+  - [Ynetnews, breakthroughs](https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg) · שורה 50 · confirmed
+- **c8** לפי מאקו/N12 (2021), פלטי היה פרופסור לפיזיולוגיה וביופיזיקה בטכניון, ופיתח את המכשיר החשמלי נגד סרטן אחרי שיצא לגמלאות.
+  - ציטוט: „יורם פלטי היה פרופסור לפיזיולוגיה וביופיזיקה בטכניון, אבל את המכשיר החשמלי לריפוי סרטן פיתח כשיצא לגמלאות.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 10 · confirmed
+- **c4** ynet הציג את פלטי כמדען ישראלי שהפך חשמל לנשק חדש נגד סרטן.
+  - ציטוט: „How an Israeli scientist turned electricity into a new weapon against cancer“
+  - [Ynetnews, breakthroughs](https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg) · שורה 1 · confirmed
+- **c2** לפי נובוקיור, פרופ' יורם פלטי הקים מעבדה במרתף ביתו בחיפה, ישראל.
+  - ציטוט: „Prof. Yoram Palti sets up a laboratory in his basement in Haifa, Israel.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 9 · confirmed
+- **c1** לפי היסטוריית נובוקיור, פרופ' יורם פלטי גילה בשנת 2000 את השפעות שדות הטיפול בגידולים (TTFields) על תאי סרטן.
+  - ציטוט: „In the year 2000, he discovered the effects of Tumor Treating Fields (TTFields) on cancer cells.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 2 · confirmed
+- **c11** לפי Nature, על בסיס הרעיון וניסויי מבחנה ראשוניים פלטי ייסד את נובוקיור ב-2000.
+  - ציטוט: „On the basis of this concept and preliminary in vitro experiments, Palti founded Novocure in 2000.“
+  - [Nature (Outlook/Index), 2020](https://www.nature.com/articles/d43747-020-00266-2) · שורה 12 · confirmed
+- **c30** לפי Nature, הטיפול ניתן באמצעות מכשיר נייד לא פולשני שמעביר שדות חשמליים רציפים דרך מערכי מתמרים על העור באזור הגידול.
+  - ציטוט: „The therapy is administered via a noninvasive portable device that delivers continuous electric fields to the patient through transducer arrays placed on the skin in the region of the tumor“
+  - [Nature (Outlook/Index), 2020](https://www.nature.com/articles/d43747-020-00266-2) · שורה 9 · confirmed
+- **c19** לפי MIT Technology Review, גליובלסטומה היא סרטן מוח קטלני, מהיר גדילה, קשה לטיפול וכמעט תמיד קטלני.
+  - ציטוט: „The particularly lethal brain cancer known as glioblastoma multiforme is fast-growing, difficult to treat, and nearly always fatal“
+  - [MIT Technology Review, Electrifying Brain Tumors](https://www.technologyreview.com/s/416037/electrifying-brain-tumors/) · שורה 1 · confirmed
+- **c38** ב-14 באפריל 2011 הודיעה נובוקיור שה-FDA אישר את מערכת NovoTTF-100A לטיפול בחולים בוגרים עם גליובלסטומה לאחר חזרת הגידול בעקבות כימותרפיה.
+  - ציטוט: „Novocure today announced that the U.S. Food and Drug Administration (FDA) approved the NovoTTF-100A System (NovoTTF) for the treatment of adult patients with glioblastoma multiforme (GBM) brain tumors“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 1 · confirmed
+- **c60** לפי נובוקיור, ב-2015 אישר ה-FDA את הטיפול בגליובלסטומה שאובחנה לאחרונה.
+  - ציטוט: „The U.S. Food and Drug Administration approves Tumor Treating Fields therapy for the treatment of newly diagnosed glioblastoma under the Premarket Approval pathway.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 46 · confirmed
+- **c50** לפי מאמר JAMA, ניסוי EF-14 גייס 695 חולים ב-83 אתרים בצפון אמריקה, אירופה, דרום קוריאה וישראל.
+  - ציטוט: „recruited 695 patients at 83 sites in North America, Europe, the Republic of Korea, and Israel.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 41 · confirmed
+- **c53** לפי מאמר JAMA, חציון ההישרדות הכוללת היה 20.9 חודשים עם TTFields וטמוזולומיד לעומת 16.0 חודשים עם טמוזולומיד לבד.
+  - ציטוט: „Median overall survival was 20.9 months in the TTFields-temozolomide group vs 16.0 months in the temozolomide-alone group“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 24 · confirmed
+- **c76** לפי מאקו/N12 (2021), נובוקיור מעסיקה 1,200 עובדים בעולם, מרכז הפיתוח נשאר בחיפה וכל הייצור נעשה במפעל א.ל. אלקטרוניקה ביהוד.
+  - ציטוט: „הפיתוח התחיל במרתף של פלטי, והיום נובוקיור מעסיקה 1,200 עובדים בעולם כשמרכז הפיתוח נשאר בחיפה, וכל הייצור נעשה במפעל א.ל.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 18 · confirmed
+- **c64** לפי כתבת מאקו/N12 (2021), 3,600 חולי סרטן בעולם מחוברים למכשיר, שלפי הכתבה מגדיל פי 3 את סיכויי ההישרדות.
+  - ציטוט: „המראה החייזרי מרתיע בהתחלה, אבל 3,600 חולי סרטן ברחבי העולם מחוברים למכשיר זהה שמגדיל פי 3 את סיכוייהם לשרוד.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 5 · confirmed
+- **c62** לפי נובוקיור, ב-2022 קיבל פלטי את פרס ישראל על יזמות וחדשנות טכנולוגית.
+  - ציטוט: „Novocure founder Prof. Yoram Palti receives the Israel Prize in recognition of his entrepreneurship and technological innovation.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 69 · confirmed
+- **c21** לפי מאמר JAMA, גליובלסטומה היא גידול המוח הראשוני השכיח והאגרסיבי ביותר, בשכיחות שנתית של 3.19 ל-100 אלף.
+  - ציטוט: „Glioblastoma is the most common and aggressive primary brain tumor with an annual incidence of 3.19 per 100 000.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 32 · confirmed
+- **c22** לפי מאמר JAMA, כרבע מהחולים בלבד בחיים שנתיים לאחר האבחון, ו-5% עד 10% בחיים אחרי חמש שנים.
+  - ציטוט: „The disease course is typically rapid, with only approximately 1 in 4 patients alive 2 years after diagnosis, and only 5% to 10% of patients alive at 5 years.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 32 · confirmed
+- **c20** לפי MIT Technology Review, גם עם טיפול אגרסיבי חציון ההישרדות של חולי גליובלסטומה קצר משנתיים.
+  - ציטוט: „even with aggressive therapy, patients have a median survival time of less than two years.“
+  - [MIT Technology Review, Electrifying Brain Tumors](https://www.technologyreview.com/s/416037/electrifying-brain-tumors/) · שורה 1 · confirmed
+- **c24** לפי הודעת נובוקיור ב-2011, חציון ההישרדות מהאבחון הוא 15 חודשים בטיפול מיטבי, ומרגע חזרת הגידול רק שלושה עד ארבעה חודשים ללא טיפול יעיל נוסף.
+  - ציטוט: „The median overall survival time from initial diagnosis is 15 months with optimal therapy, and median survival from the time of tumor recurrence is only three to four months without additional effective treatment.“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 4 · confirmed
+- **c25** לפי גלובס (2016), תוחלת החיים הממוצעת במחלה הייתה שישה חודשים.
+  - ציטוט: „the average life expectancy for the disease was six months.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 43 · confirmed
+- **c23** לפי מאמר JAMA, מאז נקבע הטיפול הסטנדרטי (ניתוח, הקרנות עם טמוזולומיד ואחריהן טמוזולומיד) חל בטיפול במחלה התקדמות מועטה.
+  - ציטוט: „little progress has been made in the treatment of this disease.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 33 · confirmed
+- **c26** לפי ויליאם דויל, יו"ר נובוקיור, ההתקדמות האחרונה בטיפול בגידולי מוח הייתה כ-15 שנה קודם, עם כניסת הטמוזולומיד.
+  - ציטוט: „The last advance in treatment came about 15 years ago when doctors introduced temozolomide.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 23 · confirmed
+- **c6** לפי ynet, פלטי הוזמן ב-1971 לסייע בהקמת הפקולטה לרפואה של הטכניון.
+  - ציטוט: „he was invited in 1971 to help establish the Technion’s medical school“
+  - [Ynetnews, breakthroughs](https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg) · שורה 50 · confirmed
+- **c3** לפי נובוקיור, פלטי שלף את עבודת הדוקטורט שכתב כ-40 שנה קודם, על פיזור שדות חשמליים בסיבי עצב, וביקש ליישם אותה בסרטן.
+  - ציטוט: „He unearths his 40-year-old doctoral thesis on the distribution of electric fields in nerve fibers and seeks to apply it to cancer.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 9 · confirmed
+- **c9** לפי גלובס (אפריל 2016), פלטי בן ה-78 הגה את הרעיון בתקופת פרישתו.
+  - ציטוט: „The person behind the technology at Novocure is 78-year-old Professor Yoram Palti, who came up with the idea during his retirement.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 47 · confirmed
+- **c12** לפי גלובס, ההשקעה הראשונה בחברה, 300 אלף דולר, גויסה מחבר, לנארט פרלהאגן, לשעבר בכיר בחברות התרופות האירופיות פרמיטליה ומדה.
+  - ציטוט: „The first investment -- $300,000 -- was raised from a friend: Lennart Perlhagen, previously a senior executive at European pharma firms Pharmitalia and Meda AB.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 55 · confirmed
+- **c13** פלטי סיפר לגלובס שהיו חודשים שבהם שילם משכורות מכיסו הפרטי, כשהיה על פנסיה מהטכניון.
+  - ציטוט: „There were months when I paid salaries out of my own pocket though I was just on a Technion pension.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 57 · confirmed
+- **c27** לפי מאמר JAMA, TTFields הוא טיפול נגד חלוקת תאים שמפריע לחלוקת תאי הגליובלסטומה ולהרכבת האברונים באמצעות שדות חשמליים מתחלפים בעוצמה נמוכה.
+  - ציטוט: „Tumor-treating fields (TTFields) is an antimitotic treatment modality that interferes with glioblastoma cell division and organelle assembly by delivering low-intensity alternating electric fields to the tumor.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 14 · confirmed
+- **c29** לפי IEEE Spectrum, ברגע מסוים בחלוקת התא הוא מתעוות לצורת שעון חול, ואז השדה מתרכז במרכזו.
+  - ציטוט: „At one moment in the cell division process, the cell distorts into an hourglass shape.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 24 · confirmed
+- **c28** לפי IEEE Spectrum, אופטיון משתמש בתדר של 200 קילוהרץ שחודר לתאי גליובלסטומה אך לא לנוירונים ולתאי מוח תקינים אחרים.
+  - ציטוט: „Optune uses a frequency of 200 kilohertz to get inside glioblastoma cells, but the frequency doesn’t penetrate neurons and other normal brain cells.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 26 · confirmed
+- **c32** לפי IEEE Spectrum, מערכת אופטיון דורשת מהחולה ללבוש ארבעה מדבקות אלקטרודה על הראש ולשאת בתיק כתף מחולל שדה חשמלי במשקל 1.2 ק"ג.
+  - ציטוט: „The Optune system requires brain cancer patients to wear four adhesive electrode patches on their heads and carry a 1.2-kg electric field generator in a shoulder bag.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 13 · confirmed
+- **c33** לפי מאמר JAMA, כל הטיפול ניתן בבית ובמסגרת אמבולטורית.
+  - ציטוט: „All treatment was delivered on an outpatient basis and at home.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 42 · confirmed
+- **c15** פלטי סיפר שלא האמינו לו שהשיטה עובדת, כי היו הרבה שרלטנים שטענו לרפא מחלות בשדות חשמליים, וכתבי העת הרפואיים לא רצו לפרסם את עבודתו.
+  - ציטוט: „היו הרבה שרלטנים ומתחזים שניסו בעזרת שדות חשמליים כאלה ואחרים לרפא את כל המחלות שבעולם. הירחונים הרפואיים לא רצו לפרסם את זה“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 21 · confirmed
+- **c17** דנציגר סיפר שבפגישות אמרו לפלטי בפנים שהוא לא מבין בתחום ושמדובר בטרלול גדול.
+  - ציטוט: „ביחד היינו בפגישות שאמרו לו בפנים: 'הגלורי שלך כבר מאחוריך', 'אתה לא מבין בזה שום דבר', 'זה ממש טרלול אחד גדול'“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 22 · confirmed
+- **c16** לפי מנכ"ל נובוקיור אסף דנציגר, בשיחה עם בית החולים Memorial Sloan Kettering נאמר להם שהגליובלסטומה הוא הגידול הגרוע ביותר ושאסור להם לטפל בו.
+  - ציטוט: „דיברנו על הגליובלסטומה (גידול סרטני בראש) ואמרו שזה הגידול הכי גרוע, 'אסור לכם לטפל בו, לא תצליחו וגם אם תצליחו לא תוכיחו שזה באמת עבד'.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 22 · confirmed
+- **c46** לפי נובוקיור, ב-2003 החל הניסוי הקליני הראשון של החברה, בארבעה חולים בשווייץ.
+  - ציטוט: „Novocure begins its first clinical trial of Tumor Treating Fields therapy with four patients in Switzerland.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 18 · confirmed
+- **c45** לפי נובוקיור, ב-2007 קיבלה סימון CE לשיווק הטיפול בגליובלסטומה חדשה וחוזרת באיחוד האירופי.
+  - ציטוט: „Novocure receives the CE certificate to market Tumor Treating Fields therapy for the treatment of newly diagnosed and recurrent glioblastoma in the European Union (2007)“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 28 · confirmed
+- **c14** לפי גלובס, ב-2009 זרועות ההון סיכון של פייזר וג'ונסון אנד ג'ונסון ביצעו את ההשקעה הראשונה שלהן בנובוקיור.
+  - ציטוט: „When the VC arms of Pfizer and Johnson & Johnson made their first investment in“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 41 · confirmed
+- **c18** לפי מאקו/N12, פרופ' צביקה רם, מנהל המערך הנוירוכירורגי באיכילוב, היה הראשון בארץ שהכניס את חוליו לניסוי קליני במכשיר.
+  - ציטוט: „רם, המשמש כמנהל המערך הנוירוכירורגי בבית החולים, היה הראשון בארץ שהכניס את החולים שלו לניסוי קליני במכשיר“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 12 · confirmed
+- **c34** לפי הודעת נובוקיור ב-2011, בניסוי פיבוטלי אקראי של 237 חולים חולי NovoTTF השיגו חציון הישרדות דומה לכימותרפיה, פחות תופעות לוואי וציוני איכות חיים טובים יותר.
+  - ציטוט: „Results from a 237 patient randomized pivotal trial demonstrated that compared to patients treated with chemotherapy, NovoTTF treated patients achieved comparable median overall survival times, had fewer side effects, and reported improved quality of life scores.“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 3 · confirmed
+- **c37** לפי מאמר JAMA, בניסוי הפאזה 3 ב-237 חולים עם גליובלסטומה חוזרת לא נצפה הבדל בהישרדות, ושיעור התגובה האובייקטיבית היה 12% לעומת 7%.
+  - ציטוט: „Although no survival difference was observed, the higher objective response rate (12% vs 7%) suggested single-modality activity of TTFields.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 34 · confirmed
+- **c35** לפי הודעת נובוקיור, שיעור ההישרדות ללא התקדמות לאחר שישה חודשים היה 21% בקבוצת NovoTTF לעומת 15% בחולי הכימותרפיה.
+  - ציטוט: „The rate of progression free survival at six months (PFS6) was 21% in the NovoTTF group compared to 15% in chemotherapy patients.“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 8 · confirmed
+- **c39** לפי מכתב האישור של ה-FDA, בקשת ה-PMA למערכת NovoTTF-100A הוגשה ב-16 באוגוסט 2010.
+  - ציטוט: „Re: P100034 NovoTTF- IOA System Filed: August 16, 2010“
+  - [FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf) · שורה 2 · confirmed
+- **c40** מכתב ה-FDA מ-8 באפריל 2011 הודיע לנובוקיור שבקשת ה-PMA אושרה.
+  - ציטוט: „We are pleased to inform you that the PMA is approved.“
+  - [FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf) · שורה 2 · confirmed
+- **c41** לפי צו האישור של ה-FDA, המכשיר מיועד לחולים בני 22 ומעלה עם גליובלסטומה מאושרת היסטולוגית, לאחר חזרה בעקבות כימותרפיה.
+  - ציטוט: „THE DEVICE IS INDICATED FOR TREATMENT OF ADULT PATIENTS (22 YEARS OF AGE OR OLDER) WITH HISTOLOGICALLY- CONFIRMED GLIOBLASTOMA MULTIFORME, FOLLOWING HISTOLOGICALLY- OR RADIOLOGICALLY- CONFIRMED RECURRENCE“
+  - [FDA PMA database, P100034](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100034) · שורה 55 · confirmed
+- **c44** לפי נובוקיור, ב-2011 אישר ה-FDA את הטיפול בגליובלסטומה חוזרת, האישור המסחרי האמריקאי הראשון של החברה לאינדיקציה בסרטן.
+  - ציטוט: „The U.S. Food and Drug Administration approves Tumor Treating Fields therapy for treatment of recurrent glioblastoma under the Premarket Approval pathway.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 36 · confirmed
+- **c77** לפי גלובס (2016), בתחילה ה-FDA התיר למכור את המוצר רק בזהירות לחולי גליובלסטומה שמיצו את אפשרויות הטיפול האחרות.
+  - ציטוט: „though initially it was only allowed to cautiously sell its product to cancer patients with glioblastoma after they had exhausted all other treatment options.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 44 · confirmed
+- **c42** ה-FDA דרש כתנאי לאישור מחקר המשך שבו ייכללו 486 נבדקים, 243 בכל זרוע.
+  - ציטוט: „A total of 486 subjects will be enrolled, with 243 subjects per study arm.“
+  - [FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf) · שורה 4 · confirmed
+- **c43** שאלת מחקר ההמשך שה-FDA דרש היא האם ההישרדות בטיפול ב-NovoTTF אינה נחותה מהטיפול הסטנדרטי הטוב ביותר (כימותרפיה).
+  - ציטוט: „Is the overall survival of patients treated with NovoTTF-IOOA non-inferior to the survival of patients treated with the best standard of care (chemotherapy)?“
+  - [FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011](https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf) · שורה 4 · confirmed
+- **c49** לפי מאמר JAMA, ניסוי הפאזה 3 EF-14 החל ב-2009 והשווה טמוזולומיד לבדו לטמוזולומיד בשילוב TTFields בחולי גליובלסטומה.
+  - ציטוט: „In 2009, this randomized phase 3 clinical trial was initiated, comparing maintenance temozolomide alone with maintenance temozolomide in combination with TTFields among patients with glioblastoma.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 35 · confirmed
+- **c51** לפי מאמר JAMA, החולים חולקו אקראית ביחס 2:1 ל-TTFields עם טמוזולומיד (466) או לטמוזולומיד לבד (229).
+  - ציטוט: „Patients were randomized 2:1 to TTFields plus maintenance temozolomide chemotherapy (n = 466) or temozolomide alone (n = 229).“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 20 · confirmed
+- **c59** לפי נובוקיור, ב-2014 ועדת הנתונים העצמאית של EF-14 המליצה להפסיק את הניסוי בגלל הצלחה מוקדמת בניתוח הביניים.
+  - ציטוט: „The EF-14 Independent Data Monitoring Committee recommended stopping the trial because of early success at interim analysis of the data.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 42 · confirmed
+- **c58** לפי מאמר JAMA, 26 חולים (11%) מקבוצת הביקורת עברו לקבל TTFields אחרי דצמבר 2014, בעקבות פרסום הניתוח הביניים, והמחקר ניתח אותם בקבוצת הביקורת.
+  - ציטוט: „26 patients (11%) in the temozolomide-alone control group crossed over and received TTFields after December 2014, following release of the results of the interim analysis of the trial.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 58 · confirmed
+- **c52** לפי מאמר JAMA, חציון ההישרדות ללא התקדמות היה 6.7 חודשים עם TTFields וטמוזולומיד לעומת 4.0 חודשים עם טמוזולומיד לבד.
+  - ציטוט: „Median progression-free survival from randomization was 6.7 months in the TTFields-temozolomide group and 4.0 months in the temozolomide-alone group“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 24 · confirmed
+- **c54** לפי מאמר JAMA, בקבוצת TTFields עם טמוזולומיד 43% היו בחיים אחרי שנתיים, 26% אחרי שלוש שנים ו-13% אחרי חמש שנים.
+  - ציטוט: „the percentage of patients alive at 2 years from randomization was 43% (95% CI, 39%-48%); at 3 years, 26% (95% CI, 22%-31%), and at 5 years, 13% (95% CI, 9%-18%) in the TTFields plus temozolomide group“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 182 · confirmed
+- **c55** לפי מאמר JAMA, בקבוצת הטמוזולומיד לבד 31% היו בחיים אחרי שנתיים, 16% אחרי שלוש שנים ו-5% אחרי חמש שנים.
+  - ציטוט: „for the temozolomide-only group at 2 years was 31% (95% CI, 25%-38%; _P_< .001); at 3 years, 16% (95% CI, 12%-23%; _P_ = .009); and at 5 years, 5% (95% CI, 2%-11%; _P_ = .004)“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 182 · confirmed
+- **c56** לפי מאמר JAMA, הוספת TTFields לא נקשרה בעלייה משמעותית בתופעות לוואי מערכתיות (48% לעומת 44%).
+  - ציטוט: „The addition of TTFields to temozolomide therapy was not associated with any significant increase in rates of systemic adverse events compared with temozolomide therapy alone (48% vs 44%“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 212 · confirmed
+- **c57** לפי מאמר JAMA, גירוי עור קל עד בינוני נצפה ב-52% מהחולים המטופלים ב-TTFields, וחמור (דרגה 3) ב-2%.
+  - ציטוט: „mild to moderate skin irritation was observed in 52% of patients, and severe (grade 3) skin involvement occurred in 2%.“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 212 · confirmed
+- **c78** מנכ"ל נובוקיור אסף דנציגר אמר, לפי Nature, שאופטיון עם TMZ הוא הטיפול הראשון מזה יותר מעשור שמשפר משמעותית תוצאות בגליובלסטומה שאובחנה לאחרונה.
+  - ציטוט: „Optune plus TMZ is the first treatment in more than a decade to significantly improve outcomes for patients with newly diagnosed GBM.“
+  - [Nature (Outlook/Index), 2020](https://www.nature.com/articles/d43747-020-00266-2) · שורה 19 · confirmed
+- **c61** לפי נובוקיור, ב-2015 הונפקה החברה בבורסת נאסד"ק (Global Select Market).
+  - ציטוט: „Novocure goes public on the NASDAQ Global Select Market.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 48 · confirmed
+- **c63** לפי ynet, בניסוי PANOVA-3 ב-571 חולי סרטן לבלב מתקדם מקומית, הוספת Optune Pax לכימותרפיה העלתה את חציון ההישרדות מ-14.2 ל-16.2 חודשים.
+  - ציטוט: „In a Phase III trial called PANOVA-3, involving 571 patients with locally advanced pancreatic cancer, adding the Optune Pax device to chemotherapy increased median overall survival from 14.2 months to 16.2 months, a statistically significant improvement.“
+  - [Ynetnews, breakthroughs](https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg) · שורה 58 · confirmed
+- **c65** לפי מאקו/N12, כשנתיים לפני הכתבה התגלה גידול במוחו של אדי פלג, והוא עבר ניתוח, הקרנות וכימותרפיה, ואז קיבל המלצה על הטיפול החשמלי.
+  - ציטוט: „לפני כשנתיים התגלה במוחו של אדי פלג גידול סרטני, הוא עבר ניתוח, הקרנות וכימותרפיה אבל סרטן מהסוג הזה נוטה לחזור.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 4 · confirmed
+- **c66** לפי IEEE Spectrum, ג'סיקה מוריס, חולת גליובלסטומה, מתנהלת עם ראש מגולח מכוסה באלקטרודות המחוברות בחוטים למחולל גדול שהיא נושאת בתיק כתף.
+  - ציטוט: „Morris goes about her business with a shaved head plastered with electrodes, which are connected by wires to a bulky generator she carries in a shoulder bag.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 16 · confirmed
+- **c67** לפי IEEE Spectrum, בסריקות MRI של מוריס לא נראתה צמיחה חדשה של גידול מוח.
+  - ציטוט: „Her MRI scans haven’t shown any new brain tumor growth, and Morris wants to keep it that way.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 28 · confirmed
+- **c79** פרופ' צביקה רם מאיכילוב אמר שחברה קטנה במקור מישראל עשתה את המהפכה הרפואית הגדולה ביותר בעולם בשנים האחרונות.
+  - ציטוט: „חברה קטנה במקור מישראל עשתה את המהפכה הרפואית הגדולה ביותר בעולם בשנים האחרונות, עם טכנולוגיה שלא הייתה קיימת עד לפני מספר שנים“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 16 · confirmed
+- **c80** לפי גלובס (2016), הטכנולוגיה הפכה לאחת התרומות הישראליות המשמעותיות ביותר להתקדמות עולמית בשנים האחרונות.
+  - ציטוט: „As it turns out, the technology became one of the most significant Israeli contributions to global advances in recent years.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 42 · confirmed
+- **c7** לפי ynet, פלטי מת בינואר 2026 בגיל 89 ועד מותו היה פרופסור אמריטוס בפקולטה.
+  - ציטוט: „Until his death in January 2026 at the age of 89, he held the title of professor emeritus at the faculty.“
+  - [Ynetnews, breakthroughs](https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg) · שורה 50 · confirmed
+- **c72** לפי IEEE Spectrum, הטכנולוגיה התקבלה לאט בקרב רופאים.
+  - ציטוט: „Yet the technology has been slow to catch on.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 19 · confirmed
+- **c71** לפי IEEE Spectrum, פרופ' וולפגנג וויק מהיידלברג כתב בספקנות על TTFs, ולדבריו הרופאים אינם יודעים אילו חולים יגיבו הכי טוב לשדות, ולכן אופטיון פחות מושך כאפשרות טיפול.
+  - ציטוט: „Doctors don’t know which patients will respond best to the electric fields, he says, and that makes Optune a less appealing treatment option.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 21 · confirmed
+- **c10** לפי גלובס, נובוקיור נולדה כרעיון ב-1992 אך נוסדה בשנת 2000.
+  - ציטוט: „Novocure emerged as an idea in 1992, though it was founded in 2000.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 50 · confirmed
+- **c31** לפי הודעת נובוקיור ב-2011, מכשיר NovoTTF-100A שוקל כשישה פאונד (שלושה ק"ג).
+  - ציטוט: „The NovoTTF-100A device, which weighs about six pounds (three kilograms)“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 10 · confirmed
+- **c47** לפי נובוקיור, ב-2003 החל ניסוי פאזה 1/2 בגליובלסטומה מולטיפורמה.
+  - ציטוט: „A phase 1 / phase 2 trial investigating the safety and efficacy of Tumor Treating Fields therapy begins in glioblastoma multiforme, a form of advanced brain cancer.“
+  - [Novocure, our history](https://novocure.com/our-history) · שורה 20 · confirmed
+- **c48** לפי Nature, נובוקיור החלה את הניסויים הקליניים הראשונים בגליובלסטומה ב-2009.
+  - ציטוט: „Novocure launched its first clinical trials for GBM in 2009.“
+  - [Nature (Outlook/Index), 2020](https://www.nature.com/articles/d43747-020-00266-2) · שורה 18 · confirmed
+- **c36** לפי הודעת נובוקיור, שיעור התגובה של הגידול היה 14% בקבוצת NovoTTF לעומת 10% בחולי הכימותרפיה בניסוי.
+  - ציטוט: „patients treated with the NovoTTF had a 14% tumor response rate (RR) compared to 10% in chemotherapy treated patients in the trial“
+  - [EurekAlert news release](https://www.eurekalert.org/news-releases/896775) · שורה 8 · confirmed
+- **c68** לפי IEEE Spectrum, שנתיים אחרי תחילת הטיפול 43% מ-695 החולים שהשתמשו באופטיון היו בחיים, לעומת 30% בטיפול הסטנדרטי.
+  - ציטוט: „Two years after beginning treatment, 43 percent of 695 patients with glioblastoma who used Optune were still alive, compared to 30 percent of patients on the standard treatment regimen.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 20 · confirmed
+- **c69** לפי IEEE Spectrum, אחרי ארבע שנים שיעורי ההישרדות היו 17% בחולי אופטיון ו-10% באחרים.
+  - ציטוט: „Four years out, the survival rates are 17 percent for Optune patients and 10 percent for the others.“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · שורה 20 · confirmed
+- **c70** לפי הטבלה במאמר JAMA, הישרדות שנתית בשנה הרביעית הייתה 20% בקבוצת TTFields לעומת 8% בקבוצת הטמוזולומיד לבד.
+  - ציטוט: „| 4 | 20 (16-25) | 8 (4-14) | 12 (5-19) |“
+  - [Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14)](https://pmc.ncbi.nlm.nih.gov/articles/5820703) · שורה 196 · confirmed
+- **c74** לפי מאקו/N12, הוועדה המייעצת של ה-FDA קיצרה את הניסוי בסרטן ריאות בנימוק שאינו הוגן כלפי קבוצת הביקורת.
+  - ציטוט: „הניסוי בסרטן ריאות קוצר על ידי הוועדה המייעצת ל-FDA בנימוק שאינו הוגן כלפי קבוצת הביקורת.“
+  - [Mako / N12 Magazine, 2021](https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm) · שורה 79 · confirmed
+- **c75** לפי גלובס (2016), אחד מניסויי החברה נעצר כי הצליח יותר מדי.
+  - ציטוט: „Recently, one of the company's trials was stopped because it was too successful.“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · שורה 45 · confirmed
+- **c-aud-20261128-2** גלובס (2016): הוא הגה את הרעיון בתקופת פרישתו
+  - ציטוט: „who came up with the idea during his retirement“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** גלובס, באותה כתבה: נובוקיור נולדה כרעיון ב-1992
+  - ציטוט: „Novocure emerged as an idea in 1992“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** ויליאם דויל, יו"ר נובוקיור, אמר ל-IEEE Spectrum שהתדר הזה חודר לתאי הגליובלסטומה, אך לא לנוירונים ולתאי מוח תקינים אחרים.
+  - ציטוט: „Doyle says the secret lies in the frequency of the electric field“
+  - [IEEE Spectrum, Electric fields fight deadly brain tumors](https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-1** לפי AACR, פלטי מת ב-11 בינואר 2026 בגיל 88, ולפי ynet עד מותו היה פרופסור אמריטוס בפקולטה.
+  - ציטוט: „88 years old“
+  - [AACR, In Memoriam: Yoram Palti, 2026](https://www.aacr.org/professionals/membership/in-memoriam/yoram-palti/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** גלובס (2016): הוא הגה את הרעיון בתקופת פרישתו
+  - ציטוט: „who came up with the idea during his retirement“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** קורות החיים של פרס ישראל (2022): לקראת צאתו לגמלאות החל לחפש דרכים ליישם את הידע שצבר
+  - ציטוט: „לקראת צאתו לגמלאות החל פרופסור פלטי לחפש דרכים“
+  - [Israel Ministry of Education, Israel Prize 2022 CV: Prof. Yoram Palti](https://meyda.education.gov.il/files/prasisrael/2022/palti.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** גלובס, באותה כתבה: נובוקיור נולדה כרעיון ב-1992
+  - ציטוט: „Novocure emerged as an idea in 1992“
+  - [Globes, Novocure uses electrodes to treat brain tumors, 2016](https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662) · audit 2026-11-28 · confirmed
+
+## מקורות (13)
+
+- **src1** Ynetnews, breakthroughs · press · https://www.ynetnews.com/tech-and-digital/article/s14p3l2ozg
+- **src2** Mako / N12 Magazine, 2021 · press · https://www.mako.co.il/news-n12_magazine/2021_q3/Article-2329c13a68afb71026.htm
+- **src3** Novocure, our history · organisation · https://novocure.com/our-history
+- **src4** Nature (Outlook/Index), 2020 · press · https://www.nature.com/articles/d43747-020-00266-2
+- **src5** MIT Technology Review, Electrifying Brain Tumors · press · https://www.technologyreview.com/s/416037/electrifying-brain-tumors/
+- **src6** EurekAlert news release · press · https://www.eurekalert.org/news-releases/896775
+- **src7** Stupp et al., JAMA 318(23):2306-2316, 19.12.2017 (EF-14) · official · https://pmc.ncbi.nlm.nih.gov/articles/5820703
+- **src8** Globes, Novocure uses electrodes to treat brain tumors, 2016 · press · https://en.globes.co.il/en/article-novocure-uses-electrodes-to-treat-brain-tumors-1001120662
+- **src9** IEEE Spectrum, Electric fields fight deadly brain tumors · press · https://spectrum.ieee.org/electric-fields-fight-deadly-brain-tumors
+- **src10** FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011 · official · https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf
+- **src11** FDA PMA database, P100034 · official · https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P100034
+- **src9001** AACR, In Memoriam: Yoram Palti, 2026 · organisation · https://www.aacr.org/professionals/membership/in-memoriam/yoram-palti/
+- **src9002** Israel Ministry of Education, Israel Prize 2022 CV: Prof. Yoram Palti · official · https://meyda.education.gov.il/files/prasisrael/2022/palti.pdf
+
+## תמונות (2)
+
+- **m1** מבט מלמטה על בניין הפקולטה לרפואה של הטכניון בחיפה, מגדל לבן עם שני צריחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Technion_Faculty_of_Medicine.jpg · Wikimedia Commons · קרדיט: Golf Bravo · רישיון: Attribution
+- **m2** הכניסה לבניין למדעי הרפואה על שם משפחת רפפורט בטכניון, עם שלט הטכניון בצד.
+  - מקור: https://commons.wikimedia.org/wiki/File:The_Rappaport_Family_medical_sciences_building.jpg · Wikimedia Commons · קרדיט: unknown · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** כתבת חדשות חיפה על הוקרה מיוחדת לפרופסור יורם פלטי בכנס פסגת הרמב"ם 2022. · https://www.youtube.com/watch?v=UdRh4wdxwA4 · YouTube
+- **m4** סרטון בעברית על הטיפולים החדשניים שמפותחים בנובוקיור. · https://www.youtube.com/watch?v=FUQ-XCkvr8Y · YouTube
+- **m5** כתבה על "כובע" חשמלי לטיפול בסרטן המוח, שניסויים בו הניבו תוצאות מרשימות. · https://www.youtube.com/watch?v=Y_YI_4Mmmw0 · Onlooker UK
+- **m6** כתבה על חולי גליובלסטומה שמטופלים במכשיר אופטיון, טכנולוגיה שהחולים לובשים. · https://www.youtube.com/watch?v=n-NDHAmkqkU · Ivanhoe Web
+- **m7** כתבה על רופאים באוניברסיטת נורת'ווסטרן שמטפלים בסרטן מוח במכשיר אופטיון, כובע שמפעיל שדות חשמליים. · https://www.youtube.com/watch?v=gqmTAe918HE · Mashable Deals
+
+## מחלוקות (10)
+
+- מתי נולד הרעיון?
+  - נובוקיור: פלטי גילה את השפעת השדות על תאי סרטן בשנת 2000 ‹c1›
+  - גלובס: נובוקיור נולדה כרעיון ב-1992, ונוסדה בשנת 2000 ‹c10›
+- כמה שוקל המכשיר שהחולה נושא?
+  - הודעת נובוקיור מ-2011: מכשיר NovoTTF-100A שוקל כשלושה ק"ג ‹c31›
+  - IEEE Spectrum: המחולל של אופטיון בתיק הכתף שוקל 1.2 ק"ג ‹c32›
+- מתי החלו הניסויים הקליניים הראשונים בגליובלסטומה?
+  - נובוקיור: ב-2003 החל ניסוי פאזה 1/2 בגליובלסטומה ‹c47›
+  - Nature: הניסויים הקליניים הראשונים בגליובלסטומה החלו ב-2009 ‹c48›
+- מה היה שיעור התגובה של הגידול בניסוי בגליובלסטומה חוזרת?
+  - הודעת נובוקיור: 14% בקבוצת NovoTTF, לעומת 10% בכימותרפיה ‹c36›
+  - מאמר JAMA: 12% לעומת 7% ‹c37›
+- כמה חולים היו בחיים אחרי שנתיים בניסוי EF-14?
+  - מאמר JAMA: 43% עם השדות, לעומת 31% בטמוזולומיד לבד ‹c54, c55›
+  - IEEE Spectrum: 43% מחולי אופטיון, לעומת 30% בטיפול הסטנדרטי ‹c68›
+- מה היה שיעור ההישרדות אחרי ארבע שנים?
+  - IEEE Spectrum: 17% בחולי אופטיון, לעומת 10% באחרים ‹c69›
+  - הטבלה במאמר JAMA: 20% בקבוצת השדות, לעומת 8% בטמוזולומיד לבד ‹c70›
+- איזה ניסוי נעצר בגלל הצלחה, ומי עצר אותו?
+  - נובוקיור: ועדת הנתונים העצמאית של EF-14 המליצה ב-2014 להפסיק את הניסוי, בגלל הצלחה מוקדמת ‹c59›
+  - לפי מאקו/N12, הוועדה המייעצת ל-FDA קיצרה את הניסוי בסרטן ריאות בנימוק שהמשכו אינו הוגן כלפי קבוצת הביקורת. ‹c74›
+  - גלובס: אחד מניסויי החברה נעצר כי הצליח יותר מדי ‹c75›
+- האם הטיפול מגדיל פי 3 את סיכויי ההישרדות?
+  - כתבת מאקו (2021): המכשיר מגדיל פי 3 את סיכויי ההישרדות ‹c64›
+  - מאמר JAMA: חציון ההישרדות הכוללת היה 20.9 חודשים עם השדות, לעומת 16.0 חודשים בלעדיהם ‹c53›
+- האם פלטי הגה את הרעיון אחרי פרישתו מהטכניון או לקראתה?
+  - גלובס (2016): הוא הגה את הרעיון בתקופת פרישתו ‹c-aud-20261128-2›
+  - גלובס, באותה כתבה: נובוקיור נולדה כרעיון ב-1992 ‹c-aud-20261128-4›
+- האם פלטי הגה את הרעיון אחרי פרישתו מהטכניון או לקראתה?
+  - גלובס (2016): הוא הגה את הרעיון בתקופת פרישתו ‹c-aud-20261128-2›
+  - קורות החיים של פרס ישראל (2022): לקראת צאתו לגמלאות החל לחפש דרכים ליישם את הידע שצבר ‹c-aud-20261128-3›
+  - גלובס, באותה כתבה: נובוקיור נולדה כרעיון ב-1992 ‹c-aud-20261128-4›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://meyda.education.gov.il/files/prasisrael/2022/palti.pdf
+- מחלוקת שנרשמה במחקר: The date of the first patients: Novocure says 2000 (4 patients in Switzerland), and Ynet says a clinical trial in 2003.
+- מחלוקת שנרשמה במחקר: Globes says Palti came up with the idea in retirement, while other sources say he founded the company in 2000.
+- מחלוקת שנרשמה במחקר: Whether Palti is a Jew who has not converted: I found no biography that states this explicitly. The Israel Prize page and the Israeli press show he is Israeli, but check Jewish identity in a biography.
+- מחלוקת שנרשמה במחקר: The 2011 approval covered recurrent GBM only. Approval for newly diagnosed GBM came in October 2015.
+- מחלוקת שנרשמה במחקר: I did not verify the FDA URLs in the list. They are from memory and need a download check.

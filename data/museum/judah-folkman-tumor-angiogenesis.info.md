@@ -1,0 +1,316 @@
+# דף מידע: יהודה פולקמן גילה שגידולים סרטניים מגייסים כלי דם, ופתח דרך לתרופות חדשות
+
+`judah-folkman-tumor-angiogenesis` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (77)
+
+- **c18** ב-1971 פרסם פולקמן ב-New England Journal of Medicine מאמר מכונן שהציע שכל גדילת גידול תלויה באנגיוגנזה.
+  - ציטוט: „In 1971 Folkman published a seminal paper in the New England Journal of Medicine, proposing the hypothesis that all tumor growth is angiogenesis-dependent.“
+  - [WBUR, 15.1.2008](https://www.wbur.org/news/2008/01/15/cancer-researcher-folkman-dies) · שורה 8 · confirmed
+- **c23** לפי העיתון של ספיינטיפיק אמריקן, במשך כשני עשורים התייחסו עמיתיו של פולקמן אליו כאל מנודה ודחו את תיאוריתו.
+  - ציטוט: „For much of the next two decades Folkman was treated as a pariah by his peers, who dismissed his theory outright.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 8 · confirmed
+- **c48** לפי Nature Reviews Drug Discovery, בפברואר 2004 אישר ה-FDA את בבציזומב כטיפול קו ראשון בסרטן מעי גס גרורתי, האישור הראשון לתרופה שמכוונת לאנגיוגנזה של גידולים.
+  - ציטוט: „Bevacizumab was approved by the FDA as a first-line treatment for metastatic colorectal cancer in February 2004 — the first approval by the FDA of a therapeutic developed to target tumour angiogenesis.“
+  - [Nature Reviews Drug Discovery, 2004](https://www.nature.com/nrd/journal/v3/n5/abs/nrd1381.html) · שורה 5 · confirmed
+- **c51** לפי הארווארד גזט, יותר מ-1.2 מיליון חולים בעולם מקבלים כיום טיפול נוגד אנגיוגנזה.
+  - ציטוט: „More than 1.2 million patients worldwide are now receiving antiangiogenic therapy.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 29 · confirmed
+- **c5** פולקמן התקבל ללימודים בבית הספר לרפואה של הרווארד בגיל 19.
+  - ציטוט: „With this experience, he was accepted into Harvard Medical School at the age of 19.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 12 · confirmed
+- **c6** בעת שהיה סטודנט, פולקמן ועמית ב-MIT המציאו את קוצב הלב הראשון שניתן להשתלה.
+  - ציטוט: „Folkman and a colleague at the Massachusetts Institute of Technology (MIT) invented the first implantable heart pacemaker.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 12 · confirmed
+- **c7** באמצע ההתמחות שלו בבית החולים הכללי של מסצ'וסטס גויס פולקמן בפתאומיות לצי ושובץ למחקר על דם מלאכותי במתקן בבת'סדה.
+  - ציטוט: „Folkman was suddenly drafted into the Navy, assigned to do research on artificial blood at a facility in Bethesda, Md.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 13 · confirmed
+- **c12** לפי Cancer World, פולקמן הבחין שכאשר נוצרו גידולים בבלוטה מחוץ לגוף גדילתם הוגבלה, ואילו בעכבר חי הם גדלו בעוצמה.
+  - ציטוט: „Folkman observed that, when tumours formed in vitro within the gland, their growth was restricted.“
+  - [Cancer World, על האנגיוגנזה ככלי נגד סרטן](https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf) · שורה 4 · confirmed
+- **c13** לפי הארווארד גזט, כל הגידולים הקטנים היו בדיוק באותו גודל, ופולקמן הסיק שהדבר אינו טבעי.
+  - ציטוט: „All the little tumors were exactly the same size.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 15 · confirmed
+- **c11** הגידולים לא מתו: כשהושתלו בחזרה בעכברים המארחים הם התמשטרו במהירות וגדלו לנפח של יותר מ-1 סמ"ק.
+  - ציטוט: „When they were transplanted to their host mice, they rapidly vascularized and grew to more than 1 cm3.“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 13 · confirmed
+- **c14** לפי Cancer World, תרפיות הסרטן הרווחות באותה תקופה היו כימותרפיה והקרנות, שהרגו חסרי הבחנה תאים סרטניים ושאינם סרטניים.
+  - ציטוט: „The prevailing cancer treatments at the time involved chemotherapy and radiation, which indiscriminately killed both cancerous and non-cancerous cells.“
+  - [Cancer World, על האנגיוגנזה ככלי נגד סרטן](https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf) · שורה 4 · confirmed
+- **c20** עד תחילת שנות ה-70 הוכנסה לתפיסה המקובלת ההנחה שכלי הדם בגידול הם תגובה דלקתית לתאי גידול גוססים או נמקיים.
+  - ציטוט: „The conventional widsom was that tumor vasculature was an inflammatory reaction to dying or necrotic tumor cells.“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 30 · confirmed
+- **c17** הרווארד גזט מציין שפולקמן שירת שנים כמנתח ראשי ובמקביל המשיך במעבדה לפתח את תיאוריות האנגיוגנזה, ונתקל ב"בלתי אפשריים" כמו הסברה שלא ניתן לגדל תאי כלי דם בתרבית.
+  - ציטוט: „such as the conventional wisdom that blood vessel cells, endothelial cells, cannot be grown in culture. But he and Michael Gimbrone turned that common wisdom on its head“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 18 · confirmed
+- **c19** המאמר של 1971 הציג את המונח אנטי-אנגיוגנזה, שפירושו מניעת נביטה של כלי דם חדשים שהגידול מגייס.
+  - ציטוט: „This article also introduced the term anti-angiogenesis to mean the prevention of new vessel sprout from being recruited by a tumor.“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 17 · confirmed
+- **c77** מאמר בעברית מאתר מדע גדול, בקטנה מציין שלפני כ-50 שנה העלה יהודה פולקמן מהרווארד את ההשערה שגידולים יוצרים רשת כלי דם חדשים כדי לצמוח מעבר לגודל זעיר.
+  - ציטוט: „לפני כ-50 שנה העלה יהודה פולקמן, רופא חוקר מאוניברסיטת הרווארד, את ההשערה שכדי לצמוח מעבר לגודל של מילימטרים בודדים“
+  - [lbscience.org (עברית)](https://www.lbscience.org/?p=19036) · שורה 7 · confirmed
+- **c21** בשנות ה-70 סוקרי המכון הלאומי לסרטן דחו על הסף את בקשת המענק הראשונה של צוות פולקמן.
+  - ציטוט: „reviewers at the National Cancer Institute summarily turned them down“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 20 · confirmed
+- **c22** בנימוק הדחייה נכתב שגדילת גידול אינה יכולה להיות תלויה בגדילת כלי דם, כשם שזיהום אינו תלוי במוגלה.
+  - ציטוט: „Therefore, tumor growth cannot be dependent upon blood vessel growth any more than infection is dependent upon pus.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 21 · confirmed
+- **c68** בימיו הראשונים של פולקמן בכנסי סרטן, רוב הקהל היה קם ועוזב כשעלה לדבר.
+  - ציטוט: „That was far different from the early years, when he would rise to speak at cancer conferences only to see most of the audience get up and leave.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 36 · confirmed
+- **c25** אחד הרופאים נזכר שכששמע לראשונה על פולקמן תיארו אותו כמי שעובד על אי במפרץ בוסטון.
+  - ציטוט: „when I first heard of Judah Folkman, he was described as this guy in a hair shirt working on an island in Boston Harbor“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 23 · confirmed
+- **c26** לפי ספיינטיפיק אמריקן, כשמקורות המימון האחרים התייבשו נאלץ פולקמן לקבל 23 מיליון דולר מחברת הכימיקלים מונסנטו.
+  - ציטוט: „To continue his unpopular research after all other funding sources dried up, he was forced to take a hefty sum—$23 million—from chemical company Monsanto.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 8 · confirmed
+- **c29** פולקמן וצוותו הוכיחו ארבע נקודות: גידולים זקוקים לדם כדי לגדול, והם מגייסים מערכות כלי דם שמביאות דם טרי.
+  - ציטוט: „first, tumors do require blood to grow; second, tumors do recruit the blood vessel systems that bring in fresh blood;“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 22 · confirmed
+- **c30** מנגנון הגיוס כולל גורמי גדילה דמויי-הורמון שהגידול פולט.
+  - ציטוט: „the recruiting mechanism involves hormone-like growth factors emitted by the tumor“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 22 · confirmed
+- **c31** פולקמן וצוותו בודדו גורם אנגיוגני ב-1971.
+  - ציטוט: „He and his colleagues isolated an angiogenic factor in 1971“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 31 · confirmed
+- **c35** בשנות ה-90 מעבדת פולקמן גילתה ששני חלבונים טבעיים, אנגיוסטטין ואנדוסטטין, יכולים לחסום ביעילות אנגיוגנזה.
+  - ציטוט: „By the mid-1990s the tide turned in his favor when researchers in his lab discovered that two natural proteins, angiostatin and endostatin, could effectively block angiogenesis.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 11 · confirmed
+- **c32** אנגיוסטטין ואנדוסטטין התגלו במעבדת פולקמן בידי חוקר פוסט-דוקטורט צעיר, מייקל או'ריילי.
+  - ציטוט: „Two such factors, angiostatin and endostatin, were discovered in the Folkman laboratory by a young postdoctoral fellow“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 22 · confirmed
+- **c36** ב-1997 פרסמה קבוצתו ניסויים שבהם אנדוסטטין הקטין דרמטית גידולים ממאירים אגרסיביים על ידי חנק אספקת הדם שלהם.
+  - ציטוט: „In 1997 Folkman's group published a paper in which they described experiments showing that endostatin had dramatically reduced the sizes of aggressive malignant tumors by choking off their blood supplies.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 11 · confirmed
+- **c46** גנטק דיווחה על הצלחה בתרופה אווסטין, החוסמת את VEGF, אחד המגורים לצמיחת כלי דם.
+  - ציטוט: „Genentech Inc. reported success with a drug they named Avastin, which blocks the action of Veg-f, one of the stimulators of blood vessel growth.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 28 · confirmed
+- **c47** ניסויים קליניים הראו שעירוי קבוע של אווסטין מאריך את חייהם של חולים בסרטן המעי הגס.
+  - ציטוט: „Clinical trials showed that infusing regular doses of Avastin actually extends the lives of patients with colorectal cancer.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 28 · confirmed
+- **c78** לפי המאמר העברי, התרופה הראשונה שאושרה היא אווסטין, המכילה נוגדן המנטרל את VEGF.
+  - ציטוט: „התרופה הראשונה שאושרה לשימוש היא אווסטין, תרופה המכילה נוגדן המנטרל את ה-VEGF“
+  - [lbscience.org (עברית)](https://www.lbscience.org/?p=19036) · שורה 11 · confirmed
+- **c52** לפי הארווארד גזט, מחקר ממעבדת פולקמן הראה שטיפולים נוגדי אנגיוגנזה יכולים לעצור, ואף להפוך, ניוון מקולרי רטוב, ורבים מהמטופלים מצליחים לקרוא אותיות קטנות יותר בטבלת העיניים.
+  - ציטוט: „can be halted, and even reversed, by anti-angiogenesis treatments. Many of the patients treated with such drugs are able to read smaller letters on the eye charts“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 30 · confirmed
+- **c67** לפי Cancer World, תרופות נוגדות אנגיוגנזה אושרו ליותר מ-25 סוגי סרטן.
+  - ציטוט: „It took until 2004 for that strategy to be developed and reach the clinic, with the approval of the first angiogenesis inhibitor, bevacizumab, in 2004“
+  - [Cancer World, על האנגיוגנזה ככלי נגד סרטן](https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf) · שורה 2 · confirmed
+- **c49** לפי הארווארד גזט, יותר מ-10 מעכבי אנגיוגנזה אושרו על ידי ה-FDA, ותרופות כאלה אושרו ביותר מ-30 מדינות נוספות.
+  - ציטוט: „More than 10 angiogenesis inhibitors have been approved by the Food and Drug Administration, and anti-angiogenic drugs have received approvals in more than 30 other countries.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 29 · confirmed
+- **c53** פולקמן אמר ל-BusinessWeek ב-2005 שכל מטופליו מדווחים על כוח רב וחוזרים לעבודה.
+  - ציטוט: „All my patients comment on how much strength they have; they're all back at work.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 15 · confirmed
+- **c69** הארווארד גזט מציין שפולקמן היה חבר באקדמיה הלאומית למדעים, במכון לרפואה, באקדמיה האמריקאית לאמנויות ומדעים ובאגודה הפילוסופית האמריקאית.
+  - ציטוט: „Judah Folkman was a member of the National Academy of Sciences, the Institute of Medicine, the National Academy of Arts and Sciences, and the American Philosophical Society“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 37 · confirmed
+- **c59** במהלך עבודתו בצי שם לב פולקמן לכך שצינורות פלסטיק דולפים בהדרגה נוזלים על בסיס שמן.
+  - ציטוט: „While doing blood research for the Navy, Folkman had noticed that plastic tubing will gradually leak oil-based fluids“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 32 · confirmed
+- **c60** פולקמן ועמית במרכז הרפואי הימי הלאומי דיווחו לראשונה על שימוש בפולימרים מסיליקון להשתלה לשחרור מתמשך של תרופות.
+  - ציטוט: „Folkman and a colleague at the National Naval Medical Center, Bethesda, MD, first reported the use of silicone rubber implantable polymers for the sustained release of drugs.“
+  - [WBUR, 15.1.2008](https://www.wbur.org/news/2008/01/15/cancer-researcher-folkman-dies) · שורה 7 · confirmed
+- **c61** הדבר הוביל ישירות לפיתוח נורפלנט, אמצעי מניעה ארוך טווח הניתן באמצעות כמוסות פלסטיק מושתלות.
+  - ציטוט: „It led directly to the development of Norplant, the long-term contraceptive that is delivered via implantable plastic capsules.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 32 · confirmed
+- **c62** רוברט לנגר, מהנדס כימי שהיה בין חוקרי הפוסט-דוקטורט הראשונים של פולקמן, הוא כיום פרופסור מכון ב-MIT.
+  - ציטוט: „One of his early postdoctoral fellows, chemical engineer Robert Langer, now an Institute Professor at MIT“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 31 · confirmed
+- **c79** ג'יין מציין שפולקמן הציע להרצות שלוש הרצאות בקורס של ג'יין על מיקרו-סירקולציה של גידולים וכך עשה במשך 16 שנה.
+  - ציטוט: „He immediately accepted and offered to give not one but three lectures, which he continued to do for the next 16 years.“
+  - [Journal of Clinical Investigation, הספד/מחווה, 2008](https://jci.org/articles/view/35291) · שורה 54 · confirmed
+- **c74** לפי ג'יין (JCI), פולקמן ידוע כמייסד תחום חקר האנגיוגנזה, ונחשב רופא אכפתי, חוקר מבריק ומורה מעורר השראה.
+  - ציטוט: „Known widely as the founder of the field of angiogenesis research, he was a caring physician, a brilliant scholar, an inspiring teacher, and a true gentleman.“
+  - [Journal of Clinical Investigation, הספד/מחווה, 2008](https://jci.org/articles/view/35291) · שורה 51 · confirmed
+- **c1** יהודה פולקמן מת בפתאומיות ב-14 בינואר לאחר התקף לב בנמל התעופה הבינלאומי של דנוור, והיה בן 74.
+  - ציטוט: „died suddenly Monday (Jan. 14) after suffering a heart attack at the Denver International Airport in Denver. He was 74.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 1 · confirmed
+- **c76** פולקמן הותיר אישה, פאולה פריאל, שתי בנות ונכדה.
+  - ציטוט: „Folkman is survived by his wife, the former Paula Prial, with whom he lived in Brookline, Mass., two daughters, and one granddaughter.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 40 · confirmed
+- **c38** ב-1998 הפך פולקמן לסנסציה תקשורתית כשג'יימס ווטסון הצהיר בעמוד הראשון של ניו יורק טיימס שהוא מצפה שהסרטן ייפתר.
+  - ציטוט: „In 1998 Folkman became a media sensation when Nobel scientist James Watson, co-discoverer of the DNA double helix, declared on the front page of The New York Times“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 12 · confirmed
+- **c41** חברת EntreMed שברשותה הרישיון לאנגיוסטטין ואנדוסטטין ראתה את מחיר מניותיה מזנק בן לילה.
+  - ציטוט: „the Maryland company licensed to make and test angiostatin and endostatin, EntreMed Inc., saw its stock price skyrocket overnight.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 24 · confirmed
+- **c40** הארווארד גזט מציין שחוקרים עמיתים הגיבו בכעס וב'טינה' לפרסום, שהוביל גם לספקות לגבי שיקול דעתו של פולקמן.
+  - ציטוט: „Animosity within the profession“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 23 · confirmed
+- **c39** פולקמן אמר בראיון ב-2002 שהחדשות העלו ציפיות וביקוש לתרופות מעכבות אנגיוגנזה לפני שסיימו ניסויים קליניים.
+  - ציטוט: „raised expectations and demand for angiogenesis inhibitors before these drugs had completed testing in clinical trials.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 13 · confirmed
+- **c42** בניסויים קליניים בשלב I נראו רמזים ליעילות אך מספר החולים היה קטן והתוצאות לא מרשימות.
+  - ציטוט: „Hints of efficacy were seen in Phase I toxicity trials, but the number of patients was small and the results not impressive.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 25 · confirmed
+- **c43** בניסוי אחד רק ארבעה מתוך 42 חולים בסרטן של תאי עצב מייצרי הורמונים שקיבלו אנדוסטטין חוו הקלה ארוכת טווח.
+  - ציטוט: „including one in which only four of 42 patients suffering from cancers affecting hormone-producing nerve cells who were given endostatin experienced long-term relief.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 14 · confirmed
+- **c45** לאחר מכן המימון לניסויים קליניים כמעט התייבש, וחברות תרופות גדולות לא התגייסו לחדש את הבדיקות של אנדוסטטין ואנגיוסטטין.
+  - ציטוט: „the financial backing for clinical trials essentially dried up, and no major pharmaceutical firms stepped forward to resume clinical testing of endostatin and angiostatin.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 26 · confirmed
+- **c44** פולקמן היה נסער מאוד מכך שאיבד גישה לאנדוסטטין עבור מטופליו.
+  - ציטוט: „Folkman was extremely upset by losing access to endostatin for his patients.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 25 · confirmed
+- **c65** הבעיה העיקרית בפיתוח תרופות נוגדות אנגיוגנזה היא שגידולים עשויים לייצר מולקולות אנגיוגניות רבות.
+  - ציטוט: „The main problem in the development of antiangiogenic agents is that multiple angiogenic molecules may be produced by tumors“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 86 · confirmed
+- **c66** לפי Cancer World, טיפול ב-VEGF עלול לגרום לדימום, קרישי דם בעורקים, לחץ דם גבוה וריפוי פצעים מעוכב.
+  - ציטוט: „Treatment with VEGF- targeting angiogenesis inhibitors may result in bleeding, arterial clots, high blood pressure, delayed wound healing“
+  - [Cancer World, על האנגיוגנזה ככלי נגד סרטן](https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf) · שורה 8 · confirmed
+- **c50** לפי WBUR (על בסיס ביוגרפיה של בית החולים), מעכבי אנגיוגנזה אושרו ב-FDA לסרטן ולניוון מקולרי ואושרו גם ב-27 מדינות נוספות.
+  - ציטוט: „angiogenesis inhibitors have received FDA approval in the U.S. for cancer and for the treatment of macular degeneration and are also approved in 27 other countries.“
+  - [WBUR, 15.1.2008](https://www.wbur.org/news/2008/01/15/cancer-researcher-folkman-dies) · שורה 8 · confirmed
+- **c83** לפי Scientific American, במשך כשני עשורים התייחסו אליו עמיתיו כאל מנודה ודחו את תיאוריתו, אך הוא המשיך במחקרו.
+  - ציטוט: „For much of the next two decades Folkman was treated as a pariah by his peers, who dismissed his theory outright.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 8 · confirmed
+- **c85** איפה: בית החולים לילדים בבוסטון
+  - ציטוט: „From 1967 he served as surgeon-in-chief at Children's Hospital Boston for 14 years.“
+  - [Harvard Gazette: Cancer research pioneer Judah Folkman dies suddenly at 74](https://news.harvard.edu/gazette/story/2008/02/cancer-research-pioneer-judah-folkman-dies-suddenly-at-74) · שורה 11 · confirmed
+- **c86** הכרה: פרס וולף ברפואה, 1992
+  - ציטוט: „Wolf Prize Laureate in Medicine 1992“
+  - [Wolf Foundation: M. Judah Folkman](https://wolffund.org.il/m-judah-folkman/) · שורה 2 · confirmed
+- **c87** הכרה: פרס וולף ברפואה, 1992
+  - ציטוט: „for his discoveries which originated the concept and developed the field of angiogenesis research“
+  - [Wolf Foundation: M. Judah Folkman](https://wolffund.org.il/m-judah-folkman/) · שורה 7 · confirmed
+- **c90** הבן ליווה אותו בביקורים אצל חולים בבתי חולים.
+  - ציטוט: „Born in 1933 in Cleveland, Ohio, Folkman accompanied his father, a rabbi, on visits to hospital patients.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 11 · confirmed
+- **c91** כבר בגיל שבע ידע שהוא רוצה להיות רופא ולא ללכת בדרכי אביו.
+  - ציטוט: „By age seven, he knew he wanted to be a doctor, rather than follow in his father's footsteps“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 11 · confirmed
+- **c92** הוא רצה להציע לחולים מרפא, ולא רק נחמה.
+  - ציטוט: „so he could offer cures in addition to comfort“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 11 · confirmed
+- **c93** ב-1967, בגיל 34, מונה פולקמן למנתח הראשי של בית החולים לילדים בבוסטון.
+  - ציטוט: „But in 1967, when he was only 34, Folkman was recruited to become chief of surgery at Children's Hospital“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 17 · confirmed
+- **c94** הוא היה הפרופסור מן המניין הצעיר ביותר בתולדות בית הספר לרפואה של הרווארד.
+  - ציטוט: „Dr. Folkman was the youngest full professor in Harvard Medical School's history“
+  - [Ophthalmology Times: Colleagues mourn, celebrate pioneer Judah Folkman, MD](https://www.ophthalmologytimes.com/view/colleagues-mourn-celebrate-pioneer-judah-folkman-md) · שורה 11 · confirmed
+- **c95** חוקרים נוספים במעבדה מצאו עוד מעכבים.
+  - ציטוט: „Fumagillin was found by Ingber in the Folkman laboratory to inhibit endothelial cell proliferation“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 68 · confirmed
+- **c96** חוקרים נוספים במעבדה מצאו עוד מעכבים.
+  - ציטוט: „In 1994, D’Amato in the Folkman laboratory reported that thalidomide is an angiogenic inhibitor.“
+  - [PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה](https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723) · שורה 75 · confirmed
+- **c99** גם תלידומיד הגיע לחולים.
+  - ציטוט: „another antiangiogenic drug, thalidomide, was okayed by the FDA in 2006 for the treatment of multiple myeloma.“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · שורה 14 · confirmed
+- **c100** גם תלידומיד הגיע לחולים.
+  - ציטוט: „Celgene, which markets Thalomid, said the FDA granted accelerated approval on the basis of response rates.“
+  - [Scientific American: Father of Breakthrough Cancer Therapy Dies](https://patientcareonline.com/view/fda-okays-thalomiddecadron-newly-diagnosed-multiple-myeloma) · שורה 4 · confirmed
+- **c101** פולקמן שכנע רופא של חולה במיאלומה נפוצה לנסות אותו, ובניסוי שנערך הגיבו לטיפול כשליש מהנבדקים.
+  - ציטוט: „After several calls, he convinced Barlogie to ask Celgene“
+  - [D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst](https://www.damatolab.com/from-thalidomide-to-pomalyst) · שורה 12 · confirmed
+- **c102** פולקמן שכנע רופא של חולה במיאלומה נפוצה לנסות אותו, ובניסוי שנערך הגיבו לטיפול כשליש מהנבדקים.
+  - ציטוט: „for a total rate of response of 32 percent.“
+  - [D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10564685%20AND%20SRC:MED&resultType=core&format=json) · שורה 7 · confirmed
+- **c105** הרעיון הגיע גם לעיניים.
+  - ציטוט: „On June 30, 2006, the US FDA approved ranibizumab (Lucentis®) for the treatment of wet AMD.“
+  - [Lasker Foundation: anti-VEGF therapy for macular degeneration](https://laskerfoundation.org/?p=2017) · שורה 23 · confirmed
+- **c106** הרעיון הגיע גם לעיניים.
+  - ציטוט: „Judah Folkman (Harvard Medical School) suggested that restraining angiogenesis could thwart cancer.“
+  - [Lasker Foundation: anti-VEGF therapy for macular degeneration](https://laskerfoundation.org/?p=2017) · שורה 9 · confirmed
+- **c107** תרופה דומה, לוסנטיס, אושרה מאוחר יותר לטיפול בניוון מקולרי.
+  - ציטוט: „On June 30, 2006, the US FDA approved ranibizumab (Lucentis®) for the treatment of wet AMD.“
+  - [Lasker Foundation: anti-VEGF therapy for macular degeneration](https://laskerfoundation.org/?p=2017) · שורה 23 · confirmed
+- **c109** הוא זכה גם בפרס גרדנר הקנדי.
+  - ציטוט: „For his contributions to our understanding of the process of angiogenesis.“
+  - [Gairdner Foundation: M. Judah Folkman, 1991 Winner, Canada Gairdner International Award](https://gairdner.org/winner/m-judah-folkman) · שורה 10 · confirmed
+- **c110** ב-14 בינואר 2008 מת פולקמן בפתאומיות מהתקף לב בנמל התעופה של דנוור, בגיל 74.
+  - ציטוט: „died suddenly Monday (Jan. 14) after suffering a heart attack at the Denver International Airport in Denver.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · שורה 1 · confirmed
+- **c-aud-20261127-1** לפי Cancer World, טיפול בתרופות נוגדות אנגיוגנזה שמכוונות ל-VEGF עלול לגרום לדימום, לקרישי דם בעורקים, ללחץ דם גבוה ולריפוי פצעים מעוכב.
+  - ציטוט: „Treatment with VEGF- targeting angiogenesis inhibitors may result in bleeding, arterial clots, high blood pressure, delayed wound healing“
+  - [Cancer World, על האנגיוגנזה ככלי נגד סרטן](https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון ועמד מאחורי הכתבה
+  - ציטוט: „declared on the front page of The New York Times that he was "going to cure cancer in two years."“
+  - [Scientific American (AP), הספד, 2008](https://www.scientificamerican.com/article/father-of-breakthrough-ca/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ג'יימס ווטסון, במכתב לטיימס: לא. הוא אמר רק שאנדוסטטין ואנגיוסטטין ייכנסו לניסויים קליניים עד סוף השנה
+  - ציטוט: „is quite different“
+  - [National Association of Science Writers, ScienceWriters, Spring-Summer 1998, on the Kolata story](https://www.nasw.org/sites/default/files/sciencewriters/html/sprsu98tex/kolata.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** פולקמן שכנע רופא של חולה במיאלומה נפוצה לנסות אותו, ובניסוי שנערך בשלושה חולים הגיבו שניים מהם לטיפול בצורה דרמטית.
+  - ציטוט: „That request led to a three-patient clinical trial, in which two of the three patients had a dramatic response to the drug.“
+  - [D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst](https://www.damatolab.com/from-thalidomide-to-pomalyst) · audit 2026-11-27 · confirmed
+
+## מקורות (17)
+
+- **src2** WBUR, 15.1.2008 · press · https://www.wbur.org/news/2008/01/15/cancer-researcher-folkman-dies
+- **src3** Scientific American (AP), הספד, 2008 · press · https://www.scientificamerican.com/article/father-of-breakthrough-ca/
+- **src4** Nature Reviews Drug Discovery, 2004 · reference · https://www.nature.com/nrd/journal/v3/n5/abs/nrd1381.html
+- **src5** Harvard Gazette, הספד, 2008 · press · https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74
+- **src6** Cancer World, על האנגיוגנזה ככלי נגד סרטן · press · https://cancerworld.net/angiogenesis-how-cutting-the-blood-supply-became-a-tool-against-cancer/?print=pdf
+- **src7** PubMed Central, סקירה מדעית על Folkman והאנגיוגנזה · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC2268723
+- **src8** lbscience.org (עברית) · press · https://www.lbscience.org/?p=19036
+- **src9** Journal of Clinical Investigation, הספד/מחווה, 2008 · reference · https://jci.org/articles/view/35291
+- **src10** Harvard Gazette: Cancer research pioneer Judah Folkman dies suddenly at 74 · press · https://news.harvard.edu/gazette/story/2008/02/cancer-research-pioneer-judah-folkman-dies-suddenly-at-74
+- **src11** Wolf Foundation: M. Judah Folkman · organisation · https://wolffund.org.il/m-judah-folkman/
+- **src12** Ophthalmology Times: Colleagues mourn, celebrate pioneer Judah Folkman, MD · press · https://www.ophthalmologytimes.com/view/colleagues-mourn-celebrate-pioneer-judah-folkman-md
+- **src13** Scientific American: Father of Breakthrough Cancer Therapy Dies · press · https://patientcareonline.com/view/fda-okays-thalomiddecadron-newly-diagnosed-multiple-myeloma
+- **src14** D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst · organisation · https://www.damatolab.com/from-thalidomide-to-pomalyst
+- **src15** D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst · organisation · https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:10564685%20AND%20SRC:MED&resultType=core&format=json
+- **src16** Lasker Foundation: anti-VEGF therapy for macular degeneration · organisation · https://laskerfoundation.org/?p=2017
+- **src17** Gairdner Foundation: M. Judah Folkman, 1991 Winner, Canada Gairdner International Award · organisation · https://gairdner.org/winner/m-judah-folkman
+- **src9001** National Association of Science Writers, ScienceWriters, Spring-Summer 1998, on the Kolata story · organisation · https://www.nasw.org/sites/default/files/sciencewriters/html/sprsu98tex/kolata.htm
+
+## תמונות (11)
+
+- **m1** תרשים של מנגנון הפעולה של מעכבי אנגיוגנזה: בבציזומב נקשר ל-VEGF, וסוניטיניב וסורפניב חוסמים את הקולטנים שלו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Angiogenesis_Inhibitors_Image.tiff · Wikimedia Commons · קרדיט: Biolprof · רישיון: CC BY-SA 3.0
+- **m2** איור סכמטי שמשווה בין אנגיוגנזה, נביטה של כלי דם חדשים מכלי דם קיימים, לבין ואסקולוגנזה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Schematic_depiction_of_angiogenesis_and_vasculogenesis.png · Wikimedia Commons · קרדיט: Crossley RM, Johnson S, Tsingos E, Bell Z, Berardi M, Botticelli M, Braat QJS, Metzcar J, Ruscone M, Yin Y and Shuttlewo · רישיון: CC BY 4.0
+- **m3** הדמיה ממוחשבת של כלי דם חדשים שנובטים מכלי דם קיימים בין תאים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Angiogenesis_medical_animation_still.jpg · Wikimedia Commons · קרדיט: www.scientificanimations.com · רישיון: CC BY-SA 4.0
+- **m4** שלט הכניסה של בית החולים לילדים בבוסטון ובו עצים ומבנים ברקע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Boston_Childrens_Hospital_Longwood_Avenue.jpg · Wikimedia Commons · קרדיט: Kenneth C. Zirkel · רישיון: CC BY-SA 4.0
+- **m5** חזית אבן של בניין האנוול בבית החולים לילדים בבוסטון, עם עמודים, דגל אמריקאי ושמשיות צהובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Boston_Childrens_Hospital_Hunnewell_Building.jpg · Wikimedia Commons · קרדיט: Kenneth C. Zirkel · רישיון: CC BY-SA 4.0
+- **m11** מדליית פרס קייאו לרפואה, מוזהבת עם סרט כחול-אדום-לבן, מוצגת מאחורי זכוכית
+  - מקור: https://commons.wikimedia.org/wiki/File:Keio-Medical-Science-Prize.jpg · Wikimedia Commons · קרדיט: 榊原平 · רישיון: CC BY-SA 4.0
+- **m13** בניין 32 בקמפוס המטה של גנטק בדרום סן פרנסיסקו, צולם ב-2006
+  - מקור: https://commons.wikimedia.org/wiki/File:Genentechheadquarters.jpg · Wikimedia Commons · קרדיט: Coolcaesar at English Wikipedia · רישיון: CC BY-SA 3.0
+- **m14** שלושה משתתפים בפאנל, ביניהם נפוליאון פרארה ממעבדות גנטק
+  - מקור: https://commons.wikimedia.org/wiki/File:Laura_Perin%2C_Napoleone_Ferrara%2C_and_Matteo_Garbelotto.jpg · Wikimedia Commons · קרדיט: BAIA · רישיון: CC BY-SA 2.0
+- **m15** שלט כחול בדרום סן פרנסיסקו בצורת סליל DNA: "ערש הביוטכנולוגיה", בחסות גנטק
+  - מקור: https://commons.wikimedia.org/wiki/File:South_San_Francisco_gateway_sign.jpg · Wikimedia Commons · קרדיט: Coolcaesar at en.wikipedia · רישיון: CC BY-SA 3.0
+- **m16** תרשים בספרדית: תאים סרטניים בכחול ומסביבם כלי דם חדשים באדום, שנוצרו באנגיוגנזה
+  - מקור: https://commons.wikimedia.org/wiki/File:Angiogenesis.jpg · Wikimedia Commons · קרדיט: Posible2006 · רישיון: CC BY-SA 4.0
+- **m17** תרשים של אנגיוגנזה ברשת נימים: ריכוז VEGF בקצה הרשת, נבטים, נימים, עורק וווריד
+  - מקור: https://commons.wikimedia.org/wiki/File:Angiog%C3%A9nesis_VEGF.jpg · Wikimedia Commons · קרדיט: Dongying Chen, Martin A. Schwarz, Michael Simons · רישיון: CC BY 4.0
+
+## סרטונים (5)
+
+- **m6** יהודה פולקמן מרצה ומעדכן על ההתקדמות בתחום האנגיוגנזה בחמש השנים האחרונות, בסרטון של בית החולים לילדים בבוסטון. · https://www.youtube.com/watch?v=SQfehj8MiVw · Boston Children's Hospital
+- **m7** ראיון עם חוקר ממעבדתו של פולקמן על העבודה במעבדה בתקופה שבה רעיונותיו לא תמיד התקבלו בהערכה (חלק 1 בסדרה 'זוכרים את יהודה פולקמן'). · https://www.youtube.com/watch?v=vSVp-j0tN0Y · Boston Children's Hospital
+- **m8** ראיון על השפעתו של פולקמן על חקר הסרטן ומחלות נוספות (חלק 2 בסדרה 'זוכרים את יהודה פולקמן'). · https://www.youtube.com/watch?v=AH1CX-BeTaI · Boston Children's Hospital
+- **m9** כתבה של ערוץ הכבלים New England Cable News על פולקמן, כולל ראיון עם ד"ר וויליאם לי מקרן האנגיוגנזה. · https://www.youtube.com/watch?v=NEKqJNLVXZk · Angiogenesis Foundation
+- **m10** סרטון הוקרה של ACS CAN לפולקמן, שמת בתחילת 2008 ומוכר כמייסד תחום האנגיוגנזה. · https://www.youtube.com/watch?v=JzowFluEPzU · downstreamedia
+
+## מחלוקות (2)
+
+- בכמה מדינות נוספות אושרו מעכבי אנגיוגנזה?
+  - הארווארד גזט: ביותר מ-30 מדינות נוספות ‹c49›
+  - WBUR, על בסיס ביוגרפיה של בית החולים: ב-27 מדינות נוספות ‹c50›
+- האם ג'יימס ווטסון אמר לניו יורק טיימס שפולקמן ירפא את הסרטן בתוך שנתיים?
+  - ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון ועמד מאחורי הכתבה ‹c-aud-20261127-2›
+  - ג'יימס ווטסון, במכתב לטיימס: לא. הוא אמר רק שאנדוסטטין ואנגיוסטטין ייכנסו לניסויים קליניים עד סוף השנה ‹c-aud-20261127-3›
+
+## מה לא נמצא
+
+- גנטק דיווחה על הצלחה בתרופה אווסטין, החוסמת את VEGF, ולפי Nature Reviews Drug Discovery בבציזומב היא אווסטין, וה-FDA אישר אותה בפברואר 2004 כטיפול קו ראשון בסרטן מעי גס גרורתי.
+
+## הערות מהדרך
+
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/4938153/
+- המקור לא נפתח בהורדה: https://fi.edu/en/awards/laureates/judah-folkman
+- המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20090509090251/http://www.cancer.gov/ncicancerb
+- מחלוקת שנרשמה במחקר: תקופת כהונתו כמנתח ראשי: Scientific American מציין 1967–1981, ה-Harvard Gazette מציין 14 שנים
+- מחלוקת שנרשמה במחקר: בשנות ה-70 התגלית התקבלה בספקנות, והדרך לתרופה נמשכה יותר משלושה עשורים
+- מחלוקת שנרשמה במחקר: המקורות שנמצאו מציינים שאביו היה רב, אך לא ראיתי בהם ציון מפורש של זהותו היהודית. כדאי להוסיף מקור כזה, למשל Jewish Virtual Library או הספד בעיתונות יהודית
+- מחלוקת שנרשמה במחקר: הגילוי הוא של פולקמן ושל אחרים. התרופה פותחה בידי חברות, ולא בידיו

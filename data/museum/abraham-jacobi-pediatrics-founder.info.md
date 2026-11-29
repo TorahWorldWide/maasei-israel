@@ -1,0 +1,314 @@
+# דף מידע: אברהם יעקבי פתח את מרפאת הילדים הראשונה בארה״ב ונודע כאבי רפואת הילדים האמריקנית
+
+`abraham-jacobi-pediatrics-founder` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (64)
+
+- **c1** לפי אנציקלופדיה בריטניקה, יעקבי היה רופא יליד גרמניה שייסד את המרפאה הראשונה למחלות ילדים בארצות הברית (1860).
+  - ציטוט: „was a German-born physician who established the first clinic for diseases of children in the“
+  - [Encyclopaedia Britannica, Abraham Jacobi](https://www.britannica.com/biography/Abraham-Jacobi) · שורה 34 · confirmed
+- **c24** לפי אתר Life in the Fast Lane, יעקבי נחשב לרוב ל"אבי רפואת הילדים האמריקנית".
+  - ציטוט: „Jacobi is widely regarded as the “Father of American Pediatrics.”“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 2 · confirmed
+- **c45** לפי כתב העת, יעקבי נולד בפרוסיה ב-1831 וברח לאמריקה ב-1853 לאחר מאסר על השתתפותו במהפכות 1848.
+  - ציטוט: „Born in Prussia (now Germany) in 1831, Jacobi fled to America from his home country in 1853, after being imprisoned for his participation in the revolutions of 1848.“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 4 · confirmed
+- **c11** לפי אנציקלופדיה ביוגרפית, ב-1860 מונה יעקבי לקתדרה הראשונה לרפואת ילדים בקולג' הרפואי של ניו יורק, ושם פתח את המרפאה החינמית הראשונה לילדים.
+  - ציטוט: „In 1860 he was appointed to the first chair of pediatrics at the New York Medical College. There he opened the first free clinic for children.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 8 · confirmed
+- **c46** לפי כתב העת, יעקבי היה הראשון שהקים מרפאה חינמית לילדים בארצות הברית.
+  - ציטוט: „He was the first to create a free pediatric clinic in the United States“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 4 · confirmed
+- **c38** לפי האתר, ב-1912 נבחר יעקבי לנשיא איגוד הרופאים האמריקני, הרופא הראשון שנולד מחוץ לארצות הברית והיהודי הראשון בתפקיד.
+  - ציטוט: „the first foreign-born and Jewish physician to hold the role“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 20 · confirmed
+- **c31** לפי האתר, יעקבי היה פרופסור ראשון למחלות ילדים בקולג' הרפואי של ניו יורק ב-1861 והקים את המרפאה הפדיאטרית הראשונה ב-1862.
+  - ציטוט: „He was the first professor of childhood diseases at New York Medical College in 1861, established the first pediatric clinic in 1862,“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 22 · confirmed
+- **c33** לפי האתר, ב-1879 יעקבי הקים בהר סיני את מחלקת האשפוז הפדיאטרית הראשונה בעיר ניו יורק.
+  - ציטוט: „Established first inpatient pediatric ward in New York City at Mount Sinai“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 15 · confirmed
+- **c10** לפי אנציקלופדיה ביוגרפית, יעקבי נולד למשפחה ענייה מאוד בווסטפליה שבגרמניה.
+  - ציטוט: „Abraham Jacobi was born into a poverty-stricken family in Westphalia, Germany.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 6 · confirmed
+- **c25** לפי האתר, ב-1851 קיבל יעקבי תואר דוקטור לרפואה מאוניברסיטת בון.
+  - ציטוט: „1851 – Received MD from University of Bonn“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 6 · confirmed
+- **c27** לפי האתר, כסטודנט לרפואה הצטרף יעקבי לליגה הקומוניסטית לצד קרל מרקס וקרל שורץ.
+  - ציטוט: „As a medical student, he joined the Communist League alongside figures like Karl Marx and Carl Schurz“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 26 · confirmed
+- **c3** לפי בריטניקה, יעקבי נאסר בברלין ובקלן בשל השתתפותו בתנועה המהפכנית הגרמנית של 1848.
+  - ציטוט: „Because he took part in the German revolutionary movement (1848), Jacobi was imprisoned in“
+  - [Encyclopaedia Britannica, Abraham Jacobi](https://www.britannica.com/biography/Abraham-Jacobi) · שורה 51 · confirmed
+- **c26** לפי האתר, יעקבי נאסר כשנתיים באשמת בגידה בחמורה בשל פעילות מהפכנית.
+  - ציטוט: „imprisoned for two years on charges of high treason“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 5 · confirmed
+- **c28** לפי האתר, אחרי שנתיים בשלשלאות ובבידוד זוכה יעקבי במשפט הקומוניסטים בקלן ב-1852.
+  - ציטוט: „After two years in chains and solitary confinement, he was acquitted during the Cologne Communist Trial of 1852“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 26 · confirmed
+- **c5** לפי אנציקלופדיה יודאיקה, יעקבי נאסר אך ברח ב-1853 לארצות הברית.
+  - ציטוט: „He was imprisoned but escaped in 1853 to the United States.“
+  - [Encyclopedia.com, Jacobi, Abraham (ערך יהודי)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham) · שורה 6 · confirmed
+- **c29** לפי האתר, ב-1853 היגר יעקבי לארצות הברית ופתח פרקטיקה רפואית בניו יורק.
+  - ציטוט: „1853 – Emigrated to the U.S.; opened medical practice in New York City“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 7 · confirmed
+- **c6** לפי אנציקלופדיה יודאיקה, שנה אחרי בואו לניו יורק המציא יעקבי לרינגוסקופ, אך לא הצליח לרשום עליו פטנט.
+  - ציטוט: „A year later, in New York, he invented a laryngoscope, but failed to obtain a patent for his invention“
+  - [Encyclopedia.com, Jacobi, Abraham (ערך יהודי)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham) · שורה 6 · confirmed
+- **c43** לפי כתב העת AMA Journal of Ethics, יעקבי ראה ילדים חיים ועובדים בתנאים ירודים ולא בטוחים.
+  - ציטוט: „Seeing children living and toiling in substandard and unsafe conditions“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 2 · confirmed
+- **c21** לפי המאמר, כתבים רפואיים עתיקים עסקו במחלות ילדים רק במסגרת נושאים כלליים.
+  - ציטוט: „Medical writings from antiquity did include diseases in children but only in conjunction with general topics.“
+  - [PubMed Central, מאמר על יעקבי](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200641) · שורה 5 · confirmed
+- **c23** לפי המאמר, בית החולים הנפרד הראשון לילדים נוסד בפילדלפיה ב-1855.
+  - ציטוט: „The first separate pediatrics hospital was founded in Philadelphia in 1855.“
+  - [PubMed Central, מאמר על יעקבי](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200641) · שורה 18 · confirmed
+- **c2** לפי בריטניקה, ב-1860 הפך יעקבי לפרופסור למחלות ילדים בקולג' הרפואי של ניו יורק, בקתדרה הראשונה בנושא שהוקמה בארצות הברית.
+  - ציטוט: „became professor of children’s diseases at the New York Medical College in 1860, holding the first chair in the subject founded in the United States.“
+  - [Encyclopaedia Britannica, Abraham Jacobi](https://www.britannica.com/biography/Abraham-Jacobi) · שורה 59 · confirmed
+- **c9** לפי אנציקלופדיה יודאיקה, יעקבי ארגן את מחלקת הילדים בבית החולים הר סיני בניו יורק.
+  - ציטוט: „His activities included the organization of the children's ward at the Mount Sinai Hospital in New York.“
+  - [Encyclopedia.com, Jacobi, Abraham (ערך יהודי)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham) · שורה 7 · confirmed
+- **c32** לפי האתר, יעקבי ארגן מחלקת ילדים במרפאה החיצונית של הר סיני ב-1875 יחד עם אשתו מרי פטנם יעקבי.
+  - ציטוט: „by 1875, he and his wife, Mary Putnam Jacobi, MD (1842-1906), had organized a dedicated Children’s Department within its outpatient dispensary.“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 28 · confirmed
+- **c34** לפי האתר, המחלקה סיפקה טיפול מיוחד בתקופה שבה ילדים טופלו בדרך כלל במחלקות מבוגרים.
+  - ציטוט: „This ward provided specialized care in an era when children were commonly treated on adult wards“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 29 · confirmed
+- **c7** לפי אנציקלופדיה יודאיקה, יעקבי היה בין הראשונים שעמדו על הרתחת חלב.
+  - ציטוט: „Jacobi was one of the first to insist on the boiling of milk“
+  - [Encyclopedia.com, Jacobi, Abraham (ערך יהודי)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham) · שורה 7 · confirmed
+- **c48** לפי כתב העת, יעקבי דאג לאספקת חלב מפוסטר לתינוקות שלא יכלו לינוק.
+  - ציטוט: „And he worked to provide pasteurized milk to babies who could not breastfeed“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 4 · confirmed
+- **c8** לפי אנציקלופדיה יודאיקה, יעקבי היה בין הראשונים שתרגלו החדרת צינור לגרון (אינטובציה) במקום ניתוח קנה (טרכאוטומיה).
+  - ציטוט: „one of the first to practice intubation of the throat instead of performing a tracheotomy“
+  - [Encyclopedia.com, Jacobi, Abraham (ערך יהודי)](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham) · שורה 7 · confirmed
+- **c12** לפי אנציקלופדיה ביוגרפית, יעקבי לימד 32 שנה בקולג' לרופאים ולמנתחים אחרי שחזר אליו ב-1870.
+  - ציטוט: „In 1870 he returned to the College of Physicians and Surgeons, where he taught for 32 years.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 8 · confirmed
+- **c13** לפי אנציקלופדיה ביוגרפית, בזמן שרופאים אחרים יעצו לחולי שחפת בשכונות עוני לישון עם הראש על יציאות החירום, יעקבי שאל מדוע יש להשלים עם השכונות הללו.
+  - ציטוט: „While other physicians were telling tuberculosis patients in the stifling slums to sleep with their heads resting on the fire escapes, Abraham Jacobi was asking why the slums must be tolerated.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 14 · confirmed
+- **c39** לפי האתר, יעקבי טען שיש להילחם בשיפור בריאות הילדים באמצעות שינויים מערכתיים בתברואה, בדיור, בתזונה ובחינוך.
+  - ציטוט: „Jacobi believed that improving children’s health required systemic changes in sanitation, housing, nutrition, and education.“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 24 · confirmed
+- **c40** לפי האתר, יעקבי גינה טיפול מוסדי רחב היקף ביתומים.
+  - ציטוט: „He denounced large-scale institutional care for orphans, asserting“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 25 · confirmed
+- **c41** לפי האתר, למרות ניסיונות לגרשו ולהשתיקו, יעקבי התמיד ועודד רופאים לכהן בוועדות בתי ספר, מחלקות בריאות וגופי חקיקה.
+  - ציטוט: „Despite attempts to expel and silence him, Jacobi persisted, urging physicians to serve on school boards, health departments, and legislative bodies.“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 25 · confirmed
+- **c49** לפי כתב העת, בתגובה לטענת יצרני שימורים שיש להעסיק ילדים עד חצות, אמר יעקבי בציניות שיש לשמר את טריות התות גם אם הילדים יאבדו.
+  - ציטוט: „The freshness of the strawberry must be preserved even if the children perish.“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 4 · confirmed
+- **c36** לפי האתר, ב-1887 מונה יעקבי ליו"ר מועצת הבוחנים הרפואיים של מדינת ניו יורק ותמך בבחינות רישוי כתובות.
+  - ציטוט: „Appointed Chair, New York State Board of Medical Examiners; championed written medical licensure exams“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 17 · confirmed
+- **c16** לפי אנציקלופדיה ביוגרפית, יעקבי זכה לכבוד רב ונבחר פעמיים לנשיא האגודה האמריקנית לרפואת ילדים.
+  - ציטוט: „He was honored widely and was twice elected president of the American Pediatric Society“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 16 · confirmed
+- **c35** לפי האתר, יעקבי הקים ועמד בראש מדור מחלות ילדים של איגוד הרופאים האמריקני (AMA).
+  - ציטוט: „Founded and presided over the AMA Section on Diseases of Children“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 16 · confirmed
+- **c22** לפי המאמר, יעקבי נחשב לאבי רפואת הילדים האמריקנית; הוא ייסד ב-1861 את קתדרת רפואת הילדים בקולג' הרפואי של ניו יורק, ארגן אגודות וכתבי עת לרפואת ילדים.
+  - ציטוט: „established the pediatrics chair at the New York Medical College in 1861, organized several pediatric societies, began publication of several pediatric journals“
+  - [PubMed Central, מאמר על יעקבי](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200641) · שורה 18 · confirmed
+- **c14** לפי אנציקלופדיה ביוגרפית, ב-1894 הוזמן יעקבי לקתדרה לרפואת ילדים באוניברסיטת ברלין.
+  - ציטוט: „In 1894 Abraham Jacobi was invited to assume the chair of pediatrics at the University of Berlin.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 16 · confirmed
+- **c15** לפי אנציקלופדיה ביוגרפית, יעקבי סירב להצעה בנימוק אמונתו האיתנה בדמוקרטיה.
+  - ציטוט: „He declined this honor, giving as his reason his firm belief in democracy.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 16 · confirmed
+- **c37** לפי האתר, יעקבי סירב ב-1895 לקתדרה יוקרתית בברלין מתוך נאמנות לארצות הברית.
+  - ציטוט: „Declined prestigious professorship in Berlin out of loyalty to the U.S.“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 19 · confirmed
+- **c19** לפי אנציקלופדיה ביוגרפית, יעקבי נישא ב-1873 למרי פטנם, ולזוג נולדו שני ילדים.
+  - ציטוט: „She married the pediatrician in 1873, and they had two children.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 12 · confirmed
+- **c17** לפי אנציקלופדיה ביוגרפית, בשנות השמונים לחייו שרפה שרפה בביתו את רשומות חייו, כולל יומנים, הערות ומכתבים.
+  - ציטוט: „the fire at his home that burned his life's records, including diaries, notes, and letters, when he was in his 80s.“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 18 · confirmed
+- **c47** לפי כתב העת, יעקבי כתב או שיתף בכתיבת מאות מאמרים מדעיים שנאספו לאחר מותו ב-8 כרכים.
+  - ציטוט: „He wrote or co-wrote hundreds of scientific papers that were compiled after his death into 8 volumes“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 4 · confirmed
+- **c18** לפי אנציקלופדיה ביוגרפית, כתביו של יעקבי נאספו ברובם בקובץ Collectanea Jacobi בעריכת וויליאם רובינסון ב-1909.
+  - ציטוט: „His writings were numerous; most were gathered in Collectanea Jacobi by William J. Robinson (1909).“
+  - [Encyclopedia.com, Abraham and Mary Putnam Jacobi](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi) · שורה 18 · confirmed
+- **c44** לפי כתב העת, יעקבי השיב למבקרים שכינו את פעילותו סוציאליזם: חסרת טעם הקביעה שמדובר בסוציאליזם או קומוניזם.
+  - ציטוט: „It is useless to call that socialism or communism.“
+  - [AMA Journal of Ethics, מאמר היסטורי](https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf) · שורה 2 · confirmed
+- **c30** לפי האתר, ב-1859 מונה יעקבי לפרופסור לפתולוגיה ותרפיה של ילדים בקולג' הרפואי של ניו יורק.
+  - ציטוט: „Appointed Professor of Infantile Pathology and Therapeutics, New York Medical College“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · שורה 8 · confirmed
+- **c42** לפי אתר בית הספר לרפואה איקאהן, המחלקה לרפואת ילדים נוסדה ב-1878 על ידי יעקבי.
+  - ציטוט: „Established in 1878 by Abraham Jacobi, MD, the Jack and Lucy Clark Department of Pediatrics carries a compelling history“
+  - [Icahn School of Medicine, היסטוריה של המחלקה לרפואת ילדים](https://icahn.mssm.edu/about/departments-offices/pediatrics/history) · שורה 124 · confirmed
+- **c64** לפי האנציקלופדיה היהודית, אברהם יעקבי נולד בהרטום שליד מינדן שבווסטפאליה ב-6 במאי 1830.
+  - ציטוט: „born at Hartum, near Minden, Westphalia, May 6, 1830“
+  - [Jewish Encyclopedia, Jacobi, Abraham](https://www.jewishencyclopedia.com/articles/8468-jacobi-abraham) · שורה 3 · confirmed
+- **c65** אברהם יעקבי, רופא יליד גרמניה, נחשב לאבי רפואת הילדים האמריקנית.
+  - ציטוט: „His accomplishments in medicine were many and he became known as the Father of Pediatrics in this country.“
+  - [Icahn School of Medicine at Mount Sinai (Alumni): Giants of Sinai – Abraham Jacobi](https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi) · שורה 2 · confirmed
+- **c66** אברהם יעקבי, רופא יליד גרמניה, נחשב לאבי רפואת הילדים האמריקנית.
+  - ציטוט: „Abraham Jacobi was born in Germany in 1830.“
+  - [Icahn School of Medicine at Mount Sinai (Alumni): Giants of Sinai – Abraham Jacobi](https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi) · שורה 1 · confirmed
+- **c71** המעשה: מרפאת הילדים הראשונה בארה״ב
+  - ציטוט: „He established the first free children's clinic there, to help with his teaching.“
+  - [Icahn School of Medicine at Mount Sinai (Alumni): Giants of Sinai – Abraham Jacobi](https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi) · שורה 2 · confirmed
+- **c74** הוא זוכה במשפט הקומוניסטים בקלן ב-1852.
+  - ציטוט: „Nachdem er 1852 im Kölner Kommunistenprozeß freigesprochen wurde, entschloß er sich zur Emigration nach England“
+  - [JTA: Mark Centennial of Dr. Abraham Jacobi's Birth](https://www.deutsche-biographie.de/sfz36610.html) · שורה 99 · confirmed
+- **c75** זו הייתה מרפאת הילדים הראשונה בארצות הברית.
+  - ציטוט: „established the first free children's clinic there, to help with his teaching“
+  - [Icahn School of Medicine at Mount Sinai Archives: Abraham Jacobi](https://icahn.mssm.edu/about/srt/archives/collection/abraham-jacobi) · שורה 13 · confirmed
+- **c77** כמה מקורות מכנים אותו אבי רפואת הילדים האמריקנית.
+  - ציטוט: „Jacobi Medical Center is named after Dr. Abraham Jacobi, recognized as the father of American Pediatrics.“
+  - [Civil War Rx: The Father of American Pediatrics](https://www.jacobipeds.org/residency-program/chair/) · שורה 5 · confirmed
+- **c78** המרכז הרפואי יעקבי בניו יורק נקרא על שמו.
+  - ציטוט: „Jacobi Medical Center is named after Dr. Abraham Jacobi, recognized as the father of American Pediatrics.“
+  - [Civil War Rx: The Father of American Pediatrics](https://www.jacobipeds.org/residency-program/chair/) · שורה 5 · confirmed
+- **c79** המרכז הרפואי יעקבי בניו יורק נקרא על שמו.
+  - ציטוט: „Jacobi Medical Center in the Bronx, founded in 1955, was named in his honor.“
+  - [Jacobi Medical Center Pediatrics Residency Program: Chairman's Welcome](https://neonatology.net/gallery/people/abraham-jacobi-1830-1919/) · שורה 7 · confirmed
+- **c80** מילדיהם רק בת אחת, מרג'ורי, שרדה לבגרות.
+  - ציטוט: „though only her daughter Marjorie (born 1878) survived to adulthood.“
+  - [National Women's History Museum: Mary Putnam Jacobi](https://www.womenshistory.org/education-resources/biographies/mary-putnam-jacobi) · שורה 19 · confirmed
+- **c81** שלושה ילדים, ורק אחת, מרג'ורי, שרדה לבגרות
+  - ציטוט: „though only her daughter Marjorie (born 1878) survived to adulthood.“
+  - [National Women's History Museum: Mary Putnam Jacobi](https://www.womenshistory.org/education-resources/biographies/mary-putnam-jacobi) · שורה 19 · confirmed
+- **c-aud-20261127-1** לפי האתר, עוד כסטודנט לרפואה הצטרף לליגה הקומוניסטית, לצד קרל מרקס.
+  - ציטוט: „he joined the Communist League alongside figures like Karl Marx“
+  - [Life in the Fast Lane, Abraham Jacobi](https://litfl.com/abraham-jacobi/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי הביוגרפיה הגרמנית הלאומית, מפעלו המדעי של יעקבי קובץ כבר ב-1909, בחייו, בקובץ Collectanea Jacobi בן 8 הכרכים בעריכת ויליאם רובינסון.
+  - ציטוט: „Sein wissenschaftliches Werk wurde 1909 in den 8bändigen“
+  - [JTA: Mark Centennial of Dr. Abraham Jacobi's Birth](https://www.deutsche-biographie.de/sfz36610.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** לפי האתר, הוא היה היהודי הראשון בתפקיד.
+  - ציטוט: „Theophilus Parvin was born in Buenos Aires, Argentina“
+  - [Indiana University, First 200: Theophilus Parvin](https://first200.iu.edu/degree-recipients/parvin-theophilus.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** לפי אותו מאמר, בית החולים הנפרד הראשון לילדים בארצות הברית נוסד בפילדלפיה ב-1855.
+  - ציטוט: „Being the nation's first pediatric hospital“
+  - [Children's Hospital of Philadelphia, Our history](https://www.chop.edu/about-us/our-history) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** בריטניקה: יעקבי הקים את המרפאה הראשונה למחלות ילדים בארצות הברית (1860)
+  - ציטוט: „established the first clinic for diseases of children in the“
+  - [Encyclopaedia Britannica, Abraham Jacobi](https://www.britannica.com/biography/Abraham-Jacobi) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** בית החולים לילדים של פילדלפיה: בית החולים, הראשון לילדים בארצות הברית, נפתח ב-1855 עם 12 מיטות ומרפאה (dispensary)
+  - ציטוט: „Though we began with just 12 beds and a dispensary“
+  - [Children's Hospital of Philadelphia, Our history](https://www.chop.edu/about-us/our-history) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** Encyclopaedia Britannica, Abraham Jacobi · reference · https://www.britannica.com/biography/Abraham-Jacobi · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src2** Life in the Fast Lane, Abraham Jacobi · reference · https://litfl.com/abraham-jacobi/
+- **src4** AMA Journal of Ethics, מאמר היסטורי · press · https://journalofethics.ama-assn.org/sites/joedb/files/2025-08/mhst1-2509.pdf
+- **src5** Encyclopedia.com, Abraham and Mary Putnam Jacobi · reference · https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abraham-and-mary-putnam-jacobi
+- **src6** Encyclopedia.com, Jacobi, Abraham (ערך יהודי) · reference · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/jacobi-abraham
+- **src7** PubMed Central, מאמר על יעקבי · official · https://pmc.ncbi.nlm.nih.gov/articles/PMC1200641
+- **src8** Icahn School of Medicine, היסטוריה של המחלקה לרפואת ילדים · organisation · https://icahn.mssm.edu/about/departments-offices/pediatrics/history
+- **src9** Jewish Encyclopedia, Jacobi, Abraham · reference · https://www.jewishencyclopedia.com/articles/8468-jacobi-abraham
+- **src10** Icahn School of Medicine at Mount Sinai (Alumni): Giants of Sinai – Abraham Jacobi · organisation · https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi
+- **src11** JTA: Mark Centennial of Dr. Abraham Jacobi's Birth · press · https://www.deutsche-biographie.de/sfz36610.html
+- **src12** Icahn School of Medicine at Mount Sinai Archives: Abraham Jacobi · organisation · https://icahn.mssm.edu/about/srt/archives/collection/abraham-jacobi
+- **src13** Civil War Rx: The Father of American Pediatrics · other · https://www.jacobipeds.org/residency-program/chair/
+- **src14** Jacobi Medical Center Pediatrics Residency Program: Chairman's Welcome · organisation · https://neonatology.net/gallery/people/abraham-jacobi-1830-1919/
+- **src15** National Women's History Museum: Mary Putnam Jacobi · organisation · https://www.womenshistory.org/education-resources/biographies/mary-putnam-jacobi
+- **src9001** Indiana University, First 200: Theophilus Parvin · organisation · https://first200.iu.edu/degree-recipients/parvin-theophilus.html
+- **src9002** Children's Hospital of Philadelphia, Our history · organisation · https://www.chop.edu/about-us/our-history
+
+## תמונות (21)
+
+- **m1** דיוקן צילום בשחור-לבן של אברהם יעקבי הקשיש, חובש כובע רחב שוליים ולבוש מעיל כהה. לפי תיאור הצילום, הוא צולם ב-1912 מחוץ ל-City College בניו יורק.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Jacobi_1912.jpg · Wikimedia Commons · קרדיט: George Grantham Bain Collection (Library of Congress) · רישיון: Public domain
+- **m2** דיוקן צילום של אברהם יעקבי בגיל 85, שיער לבן וזקן מקריחים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._Abraham_Jacobi_at_85.jpg · Wikimedia Commons · קרדיט: Pach Bros. · רישיון: Public domain
+- **m3** דיוקן חרוט של יעקבי בגילוף קווים, עם חתימה בכתב יד בתחתית. לפי התיאור, מעשה ידיו של ג'יימס דייוויד סמילי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Jacobi_2.jpg · Wikimedia Commons · קרדיט: Smillie, James David, 1833-1909, artist · רישיון: Public domain
+- **m4** דיוקן צילום מודפס של יעקבי המבוגר, עם חתימה בכתב יד מתחת לתמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Jacobi_56431240R.jpg · Wikimedia Commons · קרדיט: Berlin Publishing Company · רישיון: Public domain
+- **m6** דיוקן חרוט של אברהם יעקבי עם זקן מלא, עמוד מתוך ספר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacobi.jpg · Wikimedia Commons · קרדיט: New York Times · רישיון: Public domain
+- **m8** דיוקן של יעקבי המבוגר עם שיער לבן וזקן, על רקע כהה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Portrait_of_Abraham_Jacobi_Wellcome_L0023794.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
+- **m9** צילום פורטרט של אברהם יעקבי עם זקן לבן ושיער פרוע.
+  - מקור: https://commons.wikimedia.org/wiki/File:Picture_of_Abraham_Jacobi.jpg · Wikimedia Commons · קרדיט: Patch Bros. · רישיון: Public domain
+- **m10** צילום פורטרט של אברהם יעקבי, עם הכיתוב "Dr. A. Jacobi" בראש התמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Dr._A._Jacobi_LCCN2014687374.tif · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m12** יעקבי, בכובע ובמעיל, עומד לצד פרופ' ג'ורג' מקאנני, ומאחוריהם בניין לבנים. השם נקרא מהכיתוב בתמונה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Prof._Geo._McAneny%2C_Dr._Jacobi_LCCN2014690785.jpg · Wikimedia Commons · קרדיט: Bain News Service, publisher · רישיון: Public domain
+- **m13** דיוקן מעומעם של יעקבי הקשיש. מתחת לתמונה חתימה בכתב יד ותאריך שנראה כנובמבר 1916.
+  - מקור: https://commons.wikimedia.org/wiki/File:Abraham_Jacobi_%28recto%29_-_DPLA_-_c0e40fa6ff6d3a70c9227864fb90849f.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m18** פסל ברונזה של דמויות על קיר אבן באולם גדול במרכז הרפואי ג'קובי בברונקס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacobi_Ambulatory_2.JPG · Wikimedia Commons · קרדיט: Chosi01 · רישיון: Public domain
+- **m19** בניין של המרכז הרפואי ג'קובי בניו יורק, בימינו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacobi_Ambulatory_Building.JPG · Wikimedia Commons · קרדיט: Chosi01 · רישיון: Public domain
+- **m20** מבט מלמעלה על המרכז הרפואי ג'קובי בשכונת מוריס פארק בברונקס, 2007.
+  - מקור: https://commons.wikimedia.org/wiki/File:Jacobi_Medical_Center%2C_The_Bronx_%28aerial_view%2C_2007%29.jpg · Wikimedia Commons · קרדיט: Zoirusha at English Wikipedia · רישיון: Public domain
+- **m22** תינוק כחוש מאוד בצילום מתוך הספר 'Diseases of children' מאת אברהם יעקבי, מהדורת 1910.
+  - מקור: https://commons.wikimedia.org/wiki/File:Diseases_of_children%3B_%281910%29_%2814577341440%29.jpg · Wikimedia Commons · קרדיט: Internet Archive Book Images · רישיון: No restrictions
+- **m23** מפת מנהטן משנת 1916: מתחם בית החולים הר סיני, ובו מסומנת 'מרפאת ילדים'.
+  - מקור: https://commons.wikimedia.org/wiki/File:%22MT._SINAI_HOSPITAL%22_with_proposed_buildings_map_in_1916%2C_from-_Bromley_Manhattan_Plate_120_publ._1916_%28cropped%29.jpg · Wikimedia Commons · קרדיט: George W. Bromley and Walter S. Bromley · רישיון: Public domain
+- **m24** איור של בית החולים הר סיני בניו יורק, מתוך ספר משנת 1891.
+  - מקור: https://commons.wikimedia.org/wiki/File:US-NY%281891%29_p594_NYC%2C_MOUNT-SINAI_HOSPITAL.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m25** בניין בית החולים הר סיני בשדרת לקסינגטון, בין הרחובות 66 ו-67, בצילום מתוך ספר משנת 1893.
+  - מקור: https://commons.wikimedia.org/wiki/File:%28King1893NYC%29_pg476_MOUNT-SINAI_HOSPITAL%2C_LEXINGTON_AVENUE%2C_EAST_66TH_AND_67TH_STREETS.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m26** בניין המרפאה ובית האחיות של בית החולים הר סיני ברחוב 67 המזרחי, מתוך ספר משנת 1893.
+  - מקור: https://commons.wikimedia.org/wiki/File:%28King1893NYC%29_pg477_MOUNT-SINAI_HOSPITAL_DISPENSARY_AND_NURSES%27_HOME%2C_151_EAST_67TH_STREET%2C_NEAR_LEXINGTON_AVENUE.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: Public domain
+- **m27** מפת מנהטן משנת 1891, ובה בית החולים הר סיני בשדרת לקסינגטון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bromley_Manhattan_Plate_28_publ._1891.jpg · Wikimedia Commons · קרדיט: George W. Bromley and Walter S. Bromley · רישיון: Public domain
+- **m29** בניין בית החולים לילדים על שם קראביס בשדרה החמישית במנהטן, בצילום מהרחוב בימינו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mount_Sinai_Kravis_Children%27s_Hospital_%2855494328897%29.jpg · Wikimedia Commons · קרדיט: ajay_suresh · רישיון: CC BY 4.0
+- **m30** גלויה צבעונית של בית החולים הר סיני בניו יורק, שנשלחה ב-1920.
+  - מקור: https://commons.wikimedia.org/wiki/File:PostcardNewYorkNYMountSinaiHospital1920.jpg · Wikimedia Commons · קרדיט: not known, no publisher information is given on either side of the postcard (both of which are shown in the store Web pa · רישיון: Public domain
+
+## סרטונים (3)
+
+- **m14** סרטון על ד"ר אברהם יעקבי, "אבי רפואת הילדים האמריקנית", לפי כותרתו. · https://www.youtube.com/watch?v=NN168vRpUl4 · YouTube
+- **m15** סרטון בטמילית על תולדות חייו של אברהם יעקבי, אבי רפואת הילדים האמריקנית, לפי כותרתו. · https://www.youtube.com/watch?v=Yzle_Hf89xU · YouTube
+- **m16** סרטון בטמילית על המורשת של אברהם יעקבי, אבי רפואת הילדים האמריקנית, לפי כותרתו. · https://www.youtube.com/watch?v=jMWtWZ12FVI · YouTube
+
+## מחלוקות (6)
+
+- באיזו שנה קיבל יעקבי את הקתדרה לרפואת ילדים בקולג' הרפואי של ניו יורק?
+  - בריטניקה: ב-1860 הפך לפרופסור למחלות ילדים, בקתדרה הראשונה בנושא בארצות הברית ‹c2›
+  - אנציקלופדיה ביוגרפית: ב-1860 מונה לקתדרה הראשונה לרפואת ילדים ‹c11›
+  - מאמר ב-PubMed Central: הוא ייסד את הקתדרה ב-1861 ‹c22›
+  - Life in the Fast Lane: ב-1859 מונה לפרופסור לפתולוגיה ותרפיה של ילדים ‹c30›
+  - Life in the Fast Lane: ב-1861 היה פרופסור ראשון למחלות ילדים ‹c31›
+- באיזו שנה הוקמה המרפאה הראשונה לילדים?
+  - בריטניקה: ב-1860 ‹c1›
+  - אנציקלופדיה ביוגרפית: עם מינויו לקתדרה ב-1860 ‹c11›
+  - Life in the Fast Lane: ב-1862 ‹c31›
+- באיזו שנה סירב יעקבי לקתדרה בברלין, ומדוע?
+  - אנציקלופדיה ביוגרפית: הוזמן ב-1894 וסירב בנימוק אמונתו האיתנה בדמוקרטיה ‹c14, c15›
+  - Life in the Fast Lane: סירב ב-1895 מתוך נאמנות לארצות הברית ‹c37›
+- כמה ילדים היו ליעקבי ולמרי פטנם?
+  - אנציקלופדיה ביוגרפית: שני ילדים ‹c19›
+  - שלושה ילדים, ורק אחת, מרג'ורי, שרדה לבגרות ‹c81›
+- מתי נוסדה מחלקת הילדים בהר סיני?
+  - Life in the Fast Lane: ב-1875 מחלקת ילדים במרפאה החיצונית, וב-1879 מחלקת אשפוז ‹c32, c33›
+  - בית הספר לרפואה איקאהן: המחלקה לרפואת ילדים נוסדה ב-1878 ‹c42›
+- האם המרפאה של יעקבי הייתה מרפאת הילדים הראשונה בארצות הברית?
+  - בריטניקה: יעקבי הקים את המרפאה הראשונה למחלות ילדים בארצות הברית (1860) ‹c-aud-20261127-5›
+  - בית החולים לילדים של פילדלפיה: בית החולים, הראשון לילדים בארצות הברית, נפתח ב-1855 עם 12 מיטות ומרפאה (dispensary) ‹c-aud-20261127-6›
+
+## מה לא נמצא
+
+- לפי הביוגרפיה הגרמנית הלאומית, מפעלו המדעי של יעקבי קובץ כבר ב-1909, בחייו, בקובץ Collectanea Jacobi בן 8 הכרכים בעריכת ויליאם רובינסון.
+
+## הערות מהדרך
+
+- מחלוקת d3 יושבה (settle 24.11): באיזו שנה נולד יעקבי? · https://www.jewishencyclopedia.com/articles/8468-jacobi-abraham
+- אזהרת מקורות: only 2 official/court/press/book sources
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- המקור לא נפתח בהורדה: https://alumni.icahn.mssm.edu/giants-of-sinai/abraham-jacobi
+- המקור לא נפתח בהורדה: https://sites.americanjewisharchives.org/media/docs/posters/abrahamJacobi.pdf
+- המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/4918670
+- המקור לא נפתח בהורדה: https://dec.hsls.pitt.edu/files/original/4f29047cbc7b4a6b439d55246f61be2dddc40d6a.pdf
+- מחלוקת שנרשמה במחקר: שנת הקמת המרפאה: 1860 (Britannica, Mount Sinai) מול 1862 (מקורות אחרים)
+- מחלוקת שנרשמה במחקר: המוסד: New York Medical College לעומת מרפאה לנשים וילדים (New York Infirmary) במסמך פיטסבורג
+- מחלוקת שנרשמה במחקר: היקף הטענה 'הראשונה בארה״ב': קיימות מרפאות ילדים מוקדמות יותר (למשל Philadelphia Children's Hospital, 1855), ולכן עדיף לנסח 'מרפאת הילדים הראשונה' בזהירות
+- מחלוקת שנרשמה במחקר: מועד הקמת מדור רפואת הילדים באיגוד הרפואי האמריקאי (1880 מול 1912)

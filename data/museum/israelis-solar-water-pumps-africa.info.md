@@ -1,0 +1,353 @@
+# דף מידע: העמותה הישראלית של סיון יערי שואבת מים נקיים בכוח השמש לכפרים באפריקה
+
+`israelis-solar-water-pumps-africa` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (86)
+
+- **c13** לפי ynet, יערי הקימה את הארגון לאחר שחזרה מביקור באפריקה, שם נחשפה לעוני, רעב ומחלות ולמחסור בתשתיות בסיסיות, בעיקר מים נקיים וחשמל.
+  - ציטוט: „את חדשנות: אפריקה הקימה יערי כשחזרה מביקור ביבשת השחורה, שם נחשפה לאוכלוסיות הנאבקות באקלים מתעתע, עוני כבד, רעב ומחלות“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 146 · confirmed
+- **c2** לפי ג'רוזלם פוסט, Innovation: Africa נוסדה ב-2008 והיא עמותה ישראלית שמשתמשת באנרגיה סולארית כדי לספק אור וחשמל לבתי ספר ולמרכזים רפואיים מנותקי רשת.
+  - ציטוט: „Founded in 2008, Innovation: Africa (iA) is an Israeli nonprofit organization that utilizes solar energy to provide light and electricity to off-grid schools and medical centers“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 4 · confirmed
+- **c1** Innovation: Africa היא עמותה ללא מטרת רווח שמספקת מים נקיים בכוח השמש לקהילות מרוחקות באפריקה שמדרום לסהרה.
+  - ציטוט: „Innovation: Africa is a non-profit transforming lives by delivering solar-powered clean water to remote communities across Sub-Saharan Africa.“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · שורה 3 · confirmed
+- **c19** בפרויקט מים הארגון קודח לאקוויפר עם קבלנים מקומיים, מתקין משאבה סולארית טבולה, בונה מגדל בגובה 10 מטר ומפזר את המים בכפר עד 15 ברזים.
+  - ציטוט: „Collaborating with local contractors, we drill into the aquifer, install a submersible solar pump, build a 10-meter tower, and distribute the water throughout the village to up to 15 taps.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 15 · confirmed
+- **c41** לפי JNS, בתחילת מאי נפתחו הברזים בכפר ניאמפנזה בזמביה, והמספר המצטבר של האנשים שחייהם השתנו מאז 2008 עבר 5 מיליון.
+  - ציטוט: „bringing the number of people whose lives have been transformed with access to clean water, light and electricity since its inception in 2008 to more than 5 million people.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 7 · confirmed
+- **c4** לפי שאלות נפוצות באתר הארגון, Innovation: Africa הוקמה ב-2008 על ידי המייסדת והמנכ"לית סיון יערי.
+  - ציטוט: „Innovation: Africa is a non-profit, non-governmental organization that was established in 2008, by its Founder & CEO, Sivan Yaari.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 34 · confirmed
+- **c6** לפי אתר הארגון, למעלה מ-400 מיליון איש באפריקה אינם נהנים מגישה למים נקיים ונותרים לכודים בעוני ובמחלות, בלי חינוך והזדמנויות כלכליות.
+  - ציטוט: „Over 400 million people across Africa do not have access to clean water. They remain trapped in poverty and disease, without education or economic opportunities.“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · שורה 11 · confirmed
+- **c9** לפי JNS, בעיקר נשים וילדים מופקדים על השגת מים ולעיתים הולכים מרחקים עצומים למקורות מים פתוחים שמזוהמים, מה שמותיר להם מעט זמן ללימודים.
+  - ציטוט: „Primarily, women and children are tasked with obtaining water, often walking staggering distances to reach open water sources that wind up being contaminated.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 12 · confirmed
+- **c12** יערי סיפרה שראתה אנשים הולכים שעות ברגל וחופרים בידיים בשלוליות כדי למצוא מעט מים מזוהמים.
+  - ציטוט: „ראיתי אותם הולכים שעות ברגל, חופרים עם הידיים בשלוליות, רק כדי למצוא קצת מים מזוהמים.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 99 · confirmed
+- **c10** מנהיג מקומי מהכפר ניאמפנזה בזמביה סיפר שהקהילה נאלצה לשתות ממקור מים שחלקו עם בעלי חיים.
+  - ציטוט: „We had to resort to drinking from a water source shared with livestock and other animals.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 11 · confirmed
+- **c11** לפי JNS, זמביה סובלת מהבצורת הקשה ביותר מזה שני עשורים לפחות, והוכרז בה מצב חירום לאומי.
+  - ציטוט: „Zambia is currently facing the worst drought to hit the country in at least the last two decades, and a state of national emergency has been declared.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 10 · confirmed
+- **c74** לפי ישראל21c, בפברואר 2017 פגשו יערי וצוותה בכפר אקויאם באוגנדה תושבים שלא אכלו שלושה ימים.
+  - ציטוט: „The scene was shocking: Villagers in Akuyam, Uganda, hadn’t eaten in three days when Sivan Ya’ari and her Innovation: Africa staff met them in February 2017“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · שורה 5 · confirmed
+- **c17** לפי ynet, יערי נולדה בראשון לציון למשפחה דלת אמצעים, לאב שעלה מאלג'יר ולאם שהגיעה מתוניס.
+  - ציטוט: „היא נולדה בראשון לציון למשפחה דלת אמצעים, אב שעלה מאלג'יר ואם שהגיעה מתוניס.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 172 · confirmed
+- **c18** לפי ynet, בגיל 20 קיבלה יערי הצעת עבודה מאיש העסקים הישראלי רפי נקש, בעלים של קבוצת ג'ורדאש.
+  - ציטוט: „בגיל 20 קיבלה הצעת עבודה מאיש העסקים הישראלי רפי נקש, הבעלים של קבוצת ג'ורדאש“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 183 · confirmed
+- **c16** יערי סיפרה שבהתמחות באו"ם בסנגל גילו שרוב המחוללים לא עבדו, כי לא היה דלק או שהם היו מקולקלים.
+  - ציטוט: „Our job was to make sure that everything was working. We found that most of the generators were not working for two reasons.“
+  - [Knowledge at Wharton, Bringing Israeli innovation to Africa](https://knowledge.wharton.upenn.edu/article/bringing-israeli-innovation-africa/) · שורה 8 · confirmed
+- **c14** לפי ynet, כסטודנטית חזרה יערי לכפר בטנזניה והתקינה במרפאה שני קולטי שמש.
+  - ציטוט: „כסטודנטית, היא חזרה לכפר בו ביקרה בטנזניה, והפעם הביאה עמה שני קולטי שמש, פאנלים סולאריים, אותם התקינה במרפאה.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 201 · confirmed
+- **c15** לפי ynet, קולטי השמש ייצרו חשמל ואיפשרו להכניס למרפאה מקרר לתרופות ולחיסונים.
+  - ציטוט: „קולטי השמש ייצרו חשמל ואפשרו הכנסת מקרר לתרופות וחיסונים.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 202 · confirmed
+- **c20** יערי תיארה את התהליך: קודחים למי התהום, בונים מגדל ובראשו מתקינים את הקולטים הסולאריים.
+  - ציטוט: „"קודחים למי התהום ואז בונים מגדל שבראשו מתקינים את קולטי השמש.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 212 · confirmed
+- **c21** לפי ג'רוזלם פוסט, הארגון שכר מעל 40 קבלנים מקומיים לקדוח לאקוויפר ולבנות מגדלים בני 10 מטר שמאכלסים את הפאנלים, מיכל המים והמשאבה.
+  - ציטוט: „To construct these systems, Innovation: Africa has engaged over 40 local contractors across its countries of operation to drill into the aquifer and construct 10-meter towers“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 6 · confirmed
+- **c29** לפי הארגון, לאחר קידוח מוצלח נשלחת דגימת מים למעבדה לניתוח מקיף.
+  - ציטוט: „Upon successful drilling, we collect a water sample and send it to a laboratory for comprehensive analysis.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 23 · confirmed
+- **c25** לפי ג'רוזלם פוסט, נקודות חלוקה נבנות בכל הכפר כדי שלכל חברי הקהילה, לעיתים עד 10,000 איש, תהיה גישה שווה למים.
+  - ציטוט: „Distribution points are constructed throughout a village to ensure that all community members, sometimes as many as 10,000 people, will have equal access to clean water.“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 7 · confirmed
+- **c23** לפי שאלות נפוצות באתר, פרויקט מים עולה עד 65,000 דולר לכפר של לפחות 3,000 איש.
+  - ציטוט: „This life-changing provision costs up to $65,000 for a village of a minimum of 3000 people.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 15 · confirmed
+- **c26** לפי JNS, כל אחד מיותר מ-1,000 הכפרים שהארגון חיבר שואב בממוצע 15,000 ליטר מים נקיים ביום.
+  - ציטוט: „each of the 1,000-plus African villages enabled by Innovation: Africa pumps 15,000 liters of clean water daily“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 17 · confirmed
+- **c40** יערי סיפרה על קידוח אחד שהצליח רק בניסיון ה-13, ואז התושבים פרצו בריקודים ובצעקות שמחה.
+  - ציטוט: „במקרה אחד קדחנו, ורק בפעם ה-13 הצלחנו להוציא מים מהאדמה.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 109 · confirmed
+- **c5** לפי אתר הארגון, הפעילות מונעת בטכנולוגיה ישראלית ובנתוני פרויקט בזמן אמת.
+  - ציטוט: „Powered by Israeli technology and real-time project data, we ensure transparent, lasting impact every step of the way.“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · שורה 3 · confirmed
+- **c65** יערי אמרה שהארגון קונה לפעילותו רק טכנולוגיה ישראלית, למשל סוללה וממיר ישראליים.
+  - ציטוט: „ולצורך הפעילות אנחנו קונים רק טכנולוגיה ישראלית. הבטרייה היא ישראלית, הממיר ישראלי“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 104 · confirmed
+- **c66** לפי פרסום בשגרירות טנזניה, "קופסת האנרגיה" של הארגון מכילה סוללות ליתיום-יון, ממיר, בקר טעינה ונורות לד, שכולם מיוצרים בישראל.
+  - ציטוט: „Inside, this small rectangular device has all the components needed to provide solar power to an entire school or a medical center with lithium-ion batteries, an inverter, control charger, and LED bulbs, which are all produced in Israel.“
+  - [שגרירות טנזניה בישראל, Israeli innovation makes an impact in Africa](https://il.tzembassy.go.tz/resources/view/israeli-innovation-makes-an-impact-in-africa) · שורה 9 · confirmed
+- **c27** לפי JNS, טכנולוגיית ניטור קניינית מזהה חריגות באספקת המים ומדווחת לצוות מקומי שיכול לטפל בבעיה.
+  - ציטוט: „Any aberrations in the water supply are immediately detected by its proprietary monitoring technology and reported to an in-country team that can address the problem.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 17 · confirmed
+- **c28** לפי אתר הארגון, מערכת הניטור מרחוק, שזכתה בפרס של האו"ם, מאפשרת לתורמים לעקוב בשידור חי אחר כמות המים שנשאבה או האנרגיה שהופקה.
+  - ציטוט: „Thanks to our UN-award-winning Remote Monitoring system, our donors have a satellite view of the village and track live, the amount of water pumped or solar produced at any given time.“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · שורה 22 · confirmed
+- **c63** לפי הארגון, 100% מכל תרומה מופנה לפרויקט, כי קבוצת תורמים מכסה את העלויות התפעוליות.
+  - ציטוט: „Every penny of your donation is directed towards a project, 100% of it. Thanks to a group of generous donors, all our overhead costs, including travel expenses and salaries, are covered.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 19 · confirmed
+- **c67** יערי סיפרה שבמרפאות תושבים מגיעים לטעון טלפונים סלולריים בתשלום של 10 עד 15 סנט, והכסף משמש לרכישת נורות והחלפת סוללות.
+  - ציטוט: „People come from the villages surrounding the clinic to charge their cell phones, paying 10 to 15 cents.“
+  - [Knowledge at Wharton, Bringing Israeli innovation to Africa](https://knowledge.wharton.upenn.edu/article/bringing-israeli-innovation-africa/) · שורה 23 · confirmed
+- **c30** לפי JNS, בניאמפנזה גויסו, שולמו והוכשרו 10 תושבים מקומיים בידי הקבלן המקומי.
+  - ציטוט: „In Nyamphanza, 10 local individuals were hired, paid and trained by the local contractor.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 14 · confirmed
+- **c31** לפי הארגון, המשתתפים בהכשרה מקבלים תעודת סיום שעוזרת להם בהזדמנויות תעסוקה עתידיות.
+  - ציטוט: „the trainees receive a certificate of completion which helps with future employment opportunities.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 58 · confirmed
+- **c37** דיקסון פירי מניאמפנזה למד בנייה בתוכנית ההכשרה ואמר שהוא מוכן ללמד אחרים את מה שלמד.
+  - ציטוט: „I am willing to teach other community members what I have learned“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 15 · confirmed
+- **c32** לפי JNS, התוכנית מלמדת מנהיגי קהילה, מנהלי פרויקטים ומהנדסים מקומיים לתחזק את הטכנולוגיות כדי שיהיו עצמאיים.
+  - ציטוט: „its program teaches local community leaders, project managers and engineers how to maintain the technologies given to them so they can be self-reliant.“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · שורה 14 · confirmed
+- **c33** לפי JNS, 24 עובדים מקומיים של הארגון הגיעו לישראל לקורס הכשרה בן שבועיים בחדשנות ובפיתוח קהילתי.
+  - ציטוט: „Moshi was one of the 24 local Innovation: Africa (IA) employees who came to Israel earlier this month for a two-week training course in innovation and community development.“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · שורה 12 · confirmed
+- **c51** לפי JNS, הארגון מעסיק צוות של 150 מהנדסים, רובם אפריקאים.
+  - ציטוט: „employing a team of 150 predominantly African engineers“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 16 · confirmed
+- **c50** לפי שאלות נפוצות באתר הארגון, יש לו מעל 140 עובדים במשרה מלאה, בהם מהנדסים ופקחי שטח, שבסיסם באפריקה.
+  - ציטוט: „We have over 140 dedicated full-time employees, including water, civil, and electrical engineers, field officers, and managers based in Africa“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 8 · confirmed
+- **c75** יערי אמרה שברוב הכפרים שאליהם מגיעים, הצוות הישראלי הוא הישראלים הראשונים שהתושבים פוגשים.
+  - ציטוט: „ברוב הכפרים שאליהם אנו מגיעים אנחנו הישראלים הראשונים שהם פוגשים.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 263 · confirmed
+- **c34** לפי הארגון, מים נקיים משפרים את בריאות התושבים, מבטלים מחלות הנישאות במים, מעלים את הנוכחות בבתי הספר ומשחררים נשים ממשימת הבאת המים.
+  - ציטוט: „Clean water not only enhances villagers’ health and eliminates waterborne diseases but also enables higher school attendance and frees women from the burdensome task of fetching water“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 25 · confirmed
+- **c35** לפי הארגון, בעקבות המים מתחילה להיווצר יציבות כלכלית: קמים עסקים כמו ייצור לבנים ותוכניות חקלאיות, ומוכרים עודפי ירקות בשווקים מקומיים.
+  - ציטוט: „economic stability begins to take place, as businesses are established, including brick-making and agricultural programs as they are able to grow vegetables and sell the surplus in local markets.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 51 · confirmed
+- **c36** הלן נג'ובו מניאמפנזה אמרה שבעזרת מים נקיים תוכל לגדל ירקות לאכילה ולמכירה ולהרוויח הכנסה.
+  - ציטוט: „with clean water, I will be able to farm vegetables for us to eat and sell to generate income.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 13 · confirmed
+- **c38** לפי JNS, באוגנדה התקנת פאנלים, משאבות, מיכלים וברזים הביאה מי שתייה נקיים לכפרים שתושביהם הלכו כשלוש שעות למים לא מזוהמים.
+  - ציטוט: „installing solar panels, solar pumps, water tanks and taps brought clean drinking water to villages where residents had to walk some three hours for access to non-contaminated water.“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · שורה 21 · confirmed
+- **c64** לפי ישראל21c, חוגג בר מצווה ישראלי תרם 18,000 דולר להפעלת בית ספר יסודי באוגנדה ל-1,000 תלמידים.
+  - ציטוט: „One Israeli bar mitzvah celebrant contributed $18,000 to power a primary school in Uganda for 1,000 students.“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · שורה 25 · confirmed
+- **c72** לפי ישראל21c, קרמוג'ה באוגנדה היא האזור שבו הציע הרצל, לפי הכתבה, שבריטניה תספק מקלט זמני ליהודים בסכנה ברוסיה ב-1903.
+  - ציטוט: „This region was where Zionist visionary Theodor Herzl proposed Great Britain might provide temporary refuge for Jews endangered in Russia in 1903.“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · שורה 35 · confirmed
+- **c39** אברהם נגובני מדרום אפריקה סיפר שתוך שישה חודשים הושלמו 11 פרויקטים ושנשים כבר לא צריכות ללכת מרחקים ארוכים למים.
+  - ציטוט: „In six months, we completed 11 projects. Now women don’t have to walk long distances to collect water.“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · שורה 22 · confirmed
+- **c61** לפי ג'רוזלם פוסט, הארגון שיתף פעולה עם יוניסף קמרון כדי לספק חשמל סולארי, מים נקיים ושירותי בריאות לעשרות אלפי פליטים.
+  - ציטוט: „NGO “Innovation: Africa” is teaming with UNICEF of Cameroon to provide solar power, clean water and healthcare to tens of thousands of refugees“
+  - [Jerusalem Post, Israeli NGO installs sustainable tech for African refugees](https://www.jpost.com/business-and-innovation/tech/israeli-ngo-installs-sustainable-tech-for-thousands-of-african-refugees-508674) · שורה 9 · confirmed
+- **c62** לפי ישראל21c, בין הנהנים מפרויקט המים בקמרון 250,000 פליטים מהרפובליקה המרכז-אפריקאית.
+  - ציטוט: „Among those benefiting from this project are 250,000 refugees from the Central African Republic.“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · שורה 32 · confirmed
+- **c55** לפי ynet, בשנה האחרונה חוברו עוד 230 כפרים למרות מגפת הקורונה.
+  - ציטוט: „רק בשנה האחרונה חוברו עוד 230 כפרים, למרות ועל אף מגפת הקורונה.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 166 · confirmed
+- **c76** יערי אמרה ל-JNS שלמרות שסייעו ליותר ממיליון איש, זו רק טיפה בים.
+  - ציטוט: „Although we’ve helped over 1 million people, it is only a drop in the ocean“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · שורה 32 · confirmed
+- **c57** לפי ישראל21c, שנה אחרי קבלת המעמד באו"ם זכה הארגון בפרס החדשנות בתערוכת הפיתוח של האו"ם בנאירובי.
+  - ציטוט: „the following year it won the Innovation Award at the UN Global South-South Development Expo in Nairobi.“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · שורה 29 · confirmed
+- **c69** יערי אמרה שמה שמדאיג אותה ביותר הוא קידוחים חוזרים שלא מוצאים מים, בזמן שהתושבים עוקבים בדאגה.
+  - ציטוט: „ומה שהכי גורם לי לדאוג זה כשאנחנו קודחים ולא מוצאים מים, פעם ועוד פעם, ובינתיים האנשים עוקבים בדאגה.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 108 · confirmed
+- **c68** יערי סיפרה שהמקדחה נשלחה לצעירה שאמרה שאין לה חלב ומים, אך לא הגיעה מהר מספיק, והתינוק מת אחרי יומיים.
+  - ציטוט: „שלחתי את המקדחה, אבל זה לא היה מהר מספיק, והתינוק שלה מת אחרי יומיים.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 111 · confirmed
+- **c47** יערי אמרה בראיון ל-ynet שעד אז הארגון סייע ליותר מ-500 כפרים, והוסיפה שזה נשמע הרבה אבל זה לא.
+  - ציטוט: „עד היום סייענו ליותר מ-500 כפרים. זה נשמע הרבה, אבל האמת שזה לא“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 86 · confirmed
+- **c70** יערי סיפרה שיש אנשים שאומרים לה שיש מספיק עוני בישראל ושואלים למה היא הולכת לאפריקה.
+  - ציטוט: „יש הרבה אנשים שאומרים לי 'למה את הולכת לאפריקה', או 'יש מספיק עוני פה בארץ'.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 116 · confirmed
+- **c71** יערי השיבה שכמי שחוותה עוני בישראל זה נכון, אך מצאה פתרון נגיש לעוני מסוג אחר.
+  - ציטוט: „כאחת שחוותה בעצמה עוני בישראל זה נכון, אבל מצאתי פתרון נגיש לעוני מסוג אחר.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 260 · confirmed
+- **c43** לפי שאלות נפוצות באתר הארגון, הפרויקטים השפיעו על למעלה מ-3.8 מיליון איש ב-10 מדינות באפריקה.
+  - ציטוט: „The projects have impacted over 3.8 million people across 10 African countries.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 36 · confirmed
+- **c44** לפי ג'רוזלם פוסט, הארגון השלים מעל 880 התקנות סולאריות ומי שתייה והשפיע על יותר מ-4.2 מיליון איש.
+  - ציטוט: „To date, Innovation: Africa has completed over 880 solar and water installations, impacting over 4.2 million people in Uganda, Malawi, Tanzania, Zambia, South Africa, Eswatini, Cameroon, DRC, Ethiopia and Senegal.“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 5 · confirmed
+- **c45** לפי ynet, לפחות שלושה מיליון איש באפריקה חבים את השיפור המשמעותי באיכות חייהם לישראלית אחת, סיון יערי.
+  - ציטוט: „לפחות שלושה מיליון איש באפריקה חייבים את השיפור המשמעותי באיכות חייהם לישראלית אחת,“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 78 · confirmed
+- **c46** לפי פרסום בשגרירות טנזניה (מתוך ג'רוזלם פוסט), הארגון השפיע על יותר ממיליון וחצי איש באפריקה.
+  - ציטוט: „has impacted more than 1.5 million lives across Africa, providing them with access to vaccines, light and water“
+  - [שגרירות טנזניה בישראל, Israeli innovation makes an impact in Africa](https://il.tzembassy.go.tz/resources/view/israeli-innovation-makes-an-impact-in-africa) · שורה 11 · confirmed
+- **c48** לפי ynet, יערי פועלת בשש מדינות אפריקאיות שבהן הוקמו נציגויות של העמותה עם צוות מקומי.
+  - ציטוט: „יערי פועלת בשש מדינות אפריקאיות שבהן גם הקימה נציגויות של העמותה עם צוות מקומי: אונגדה, מלאווי, טנזניה, קמרון, זמביה ודרום אפריקה.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 160 · confirmed
+- **c49** לפי שאלות נפוצות באתר הארגון, יש לו פרויקטים ב-10 מדינות באפריקה והוא מתרחב כעת לרואנדה.
+  - ציטוט: „We have projects across Uganda, Malawi, Tanzania, Zambia, South Africa, eSwatini, Cameroon, DRC, Ethiopia and Senegal and are currently expanding to Rwanda.“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · שורה 38 · confirmed
+- **c22** לפי אתר הארגון, ל-iA יותר מ-100 עובדים במשרה מלאה, בעיקר מהנדסים, והיא עובדת עם 50 קבלנים מקומיים.
+  - ציטוט: „iA has over 100 full-time employees, mainly engineers, and works with 50 local contractors across Africa.“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · שורה 24 · confirmed
+- **c52** לפי ג'רוזלם פוסט, לארגון צוות של יותר מ-130 עובדים, בהם יותר מ-80 הידרולוגים ומהנדסים.
+  - ציטוט: „Innovation: Africa has a team of over 130 dedicated employees, including more than 80 hydrologists, civil, water and electrical engineers“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 16 · confirmed
+- **c53** לפי JNS, עד 2027 הארגון מתכוון להגיע לכמעט 8 מיליון איש.
+  - ציטוט: „By 2027, Innovation: Africa aims to extend its reach to nearly 8 million people.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 9 · confirmed
+- **c54** לפי ג'רוזלם פוסט, בארבע השנים הבאות הארגון מתכנן להשלים עוד 1,200 פרויקטים ולהשפיע על 10 מיליון איש.
+  - ציטוט: „Over the next four years, it aims to complete an additional 1,200 projects to impact 10 million people“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · שורה 5 · confirmed
+- **c7** לפי JNS, יערי אמרה שלמרות אבן הדרך של 5 מיליון איש, יותר מ-400 מיליון איש באפריקה עדיין חיים בלי גישה למים נקיים.
+  - ציטוט: „Innovation: Africa founder and CEO Sivan Yaari says that although the 5 million milestone marks tremendous progress, more than 400 million people across Africa still live without any access to clean water.“
+  - [JNS, אבן דרך של 5 מיליון איש](https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives) · שורה 8 · confirmed
+- **c8** ביתר ynet יערי אמרה שגם באותו בוקר היו יותר מ-450 מיליון איש שהארגון עוד לא הגיע אליהם.
+  - ציטוט: „גם הבוקר היו עדיין יותר מ-450 מיליון איש שעוד לא הגענו אליהם.“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · שורה 86 · confirmed
+- **c78** לפי האנציקלופדיה Encyclopedia.com, ג'וזף צ'מברליין, שר המושבות הבריטי, הציע להרצל את רמת גואס נגישו ליד נairobi שבמזרח אפריקה.
+  - ציטוט: „Joseph Chamberlain, the British colonial secretary, offered Herzl the Guas Ngishu plateau near Nairobi in East Africa“
+  - [Encyclopedia.com, Uganda Scheme](https://www.encyclopedia.com:443/religion/encyclopedias-almanacs-transcripts-and-maps/uganda-scheme) · שורה 6 · confirmed
+- **c81** מייסדת: סיון יערי, מייסדת ומנכ"לית
+  - ציטוט: „גם סיוון יערי, מייסדת ומנכ"לית עמותת "אינוביישין אפריקה Innovation: Africa",“
+  - [מעריב: רגב הכריעה: אביגדור קהלני ושלום אסייג בין מדליקי המשואות בטקס יום העצמאות](https://www.maariv.co.il/news/israel/Article-995900) · שורה 15 · confirmed
+- **c82** יערי נבחרה להדליק משואה בטקס יום העצמאות ה-75 של ישראל ב-2023.
+  - ציטוט: „In 2023, she was chosen to light the torch at Israel's 75th Independence Day ceremony“
+  - [Innovation: Africa: Sivan Yaari](https://innoafrica.org/?p=912) · שורה 6 · confirmed
+- **c85** באוקטובר 2026 קיבלה תואר דוקטור לשם כבוד מאוניברסיטת בר-אילן, בגאלה ה-70 של האוניברסיטה.
+  - ציטוט: „The university also honored Russia's Chief Rabbi Berel Lazar, Africa Innovation founder Sivan Yaari“
+  - [JNS: Bar-Ilan marks 70 years with honorary degrees for Gal Gadot, Steve Witkoff](https://www.jns.org/news/israel-news/bar-ilan-marks-70-years-with-honorary-degrees-for-gal-gadot-steve-witkoff) · שורה 2 · confirmed
+- **c86** באוקטובר 2026 קיבלה תואר דוקטור לשם כבוד מאוניברסיטת בר-אילן, בגאלה ה-70 של האוניברסיטה.
+  - ציטוט: „Bar-Ilan University celebrated its 70th anniversary on Monday night with a gala in Ramat Gan“
+  - [JNS: Bar-Ilan marks 70 years with honorary degrees for Gal Gadot, Steve Witkoff](https://www.jns.org/news/israel-news/bar-ilan-marks-70-years-with-honorary-degrees-for-gal-gadot-steve-witkoff) · שורה 7 · confirmed
+- **c-aud-20261127-1** לפי ישראל21c, קרמוג'ה שבאוגנדה היא האזור שעליו דובר עם הרצל ב-1903 כמקלט אפשרי ליהודים, אבל השטח שהוצע אז להרצל היה במזרח אפריקה הבריטית, בקניה של היום, ולא באוגנדה.
+  - ציטוט: „not Uganda, as Chamberlain and others later erroneously called it“
+  - [Encyclopedia.com, Uganda Scheme](https://www.encyclopedia.com:443/religion/encyclopedias-almanacs-transcripts-and-maps/uganda-scheme) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי ג'רוזלם פוסט, המגדלים מחזיקים את הפאנלים ואת מיכל המים.
+  - ציטוט: „construct 10-meter towers which house the solar panels, water tank“
+  - [Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa](https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** ג'רוזלם פוסט, בציטוט של יערי: עשרות אלפי פליטים
+  - ציטוט: „to provide solar power, clean water and healthcare to tens of thousands of refugees“
+  - [Jerusalem Post, Israeli NGO installs sustainable tech for African refugees](https://www.jpost.com/business-and-innovation/tech/israeli-ngo-installs-sustainable-tech-for-thousands-of-african-refugees-508674) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-4** ישראל21c: 250,000 פליטים מהרפובליקה המרכז-אפריקאית
+  - ציטוט: „Among those benefiting from this project are 250,000 refugees from the Central African Republic.“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-5** ynet: יערי שלחה את המקדחה, אבל זה לא היה מהר מספיק
+  - ציטוט: „שלחתי את המקדחה, אבל זה לא היה מהר מספיק“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-6** YPO: יערי נסעה שש שעות דרומה כדי למלא טנדר בשעועית, תירס ומים, וכשחזרה כבר היה מאוחר מדי
+  - ציטוט: „the hurried six-hour drive south to pack a van with beans, maize and water“
+  - [YPO, Reaching the Next Village: Sivan Yaari's solar-powered path to water across Africa, March 12, 2026](https://www.ypo.org/2026/03/reaching-the-next-village-sivan-yaaris-solar-powered-path-to-water-across-africa/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-7** לפי ישראל21c, ב-2012 קיבל הארגון מעמד מייעץ מיוחד במועצה הכלכלית והחברתית של האו"ם (ECOSOC), ובשנה שאחריה זכה בפרס החדשנות בתערוכת הפיתוח של האו"ם בנאירובי.
+  - ציטוט: „iA was granted Special Consultative Status to the United Nations Economic and Social Council in 2012“
+  - [ISRAEL21c, Light and water flow to rural Africa due to Israeli tech](https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-8** שנים קודם לכן, בטקס לציון עשור לארגון, אמרה יערי ל-JNS שאף שהעמותה סייעה ליותר ממיליון איש, זו רק טיפה בים.
+  - ציטוט: „a 10-year anniversary for IA“
+  - [JNS, עשור של Innovation: Africa](https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-9** שאלות נפוצות באתר הארגון: עד 65,000 דולר לכפר של לפחות 3,000 איש
+  - ציטוט: „costs up to $65,000 for a village of a minimum of 3000 people“
+  - [Innovation: Africa, שאלות נפוצות](https://innoafrica.org/faq/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-10** דף הבית של הארגון: חסות על כפר שלם ב-85,000 דולר
+  - ציטוט: „Sponsor a village for $85,000“
+  - [Innovation: Africa, אתר הארגון](https://www.innoafrica.org) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-11** פרסום בשגרירות טנזניה (יוני 2019): יותר ממיליון וחצי איש
+  - ציטוט: „has impacted more than 1.5 million lives across Africa“
+  - [שגרירות טנזניה בישראל, Israeli innovation makes an impact in Africa](https://il.tzembassy.go.tz/resources/view/israeli-innovation-makes-an-impact-in-africa) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-12** יערי בראיון ל-ynet, כ-13 שנה אחרי הקמת הארגון: יותר מ-500 כפרים
+  - ציטוט: „שכבר 13 שנה מניעה את עמותת“
+  - [ynet, המלאכית של אפריקה – סיון יערי](https://www.ynet.co.il/article/BkINznzLO) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-13** לפי האנציקלופדיה Encyclopedia.com, ג'וזף צ'מברליין, שר המושבות הבריטי, הציע להרצל את רמת גואס נגישו שבמזרח אפריקה.
+  - ציטוט: „offered Herzl the Guas Ngishu plateau“
+  - [Encyclopedia.com, Uganda Scheme](https://www.encyclopedia.com:443/religion/encyclopedias-almanacs-transcripts-and-maps/uganda-scheme) · audit 2026-11-27 · confirmed
+
+## מקורות (15)
+
+- **src2** ynet, המלאכית של אפריקה – סיון יערי · press · https://www.ynet.co.il/article/BkINznzLO
+- **src3** Jerusalem Post, Innovation: Africa – using Israeli technology to transform Africa · press · https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-733792
+- **src4** Innovation: Africa, אתר הארגון · organisation · https://www.innoafrica.org
+- **src5** Innovation: Africa, שאלות נפוצות · organisation · https://innoafrica.org/faq/
+- **src6** JNS, אבן דרך של 5 מיליון איש · press · https://www.jns.org/wire/innoafrica-org/innovation-africa-marks-milestone-of-impacting-5m-lives
+- **src7** ISRAEL21c, Light and water flow to rural Africa due to Israeli tech · press · https://archive.israel21c.org/light-and-water-flow-to-rural-africa-due-to-israeli-tech/
+- **src8** Knowledge at Wharton, Bringing Israeli innovation to Africa · press · https://knowledge.wharton.upenn.edu/article/bringing-israeli-innovation-africa/
+- **src9** שגרירות טנזניה בישראל, Israeli innovation makes an impact in Africa · official · https://il.tzembassy.go.tz/resources/view/israeli-innovation-makes-an-impact-in-africa
+- **src10** JNS, עשור של Innovation: Africa · press · https://www.jns.org/feature/for-the-past-decade-innovation-africa-has-taught-developing-nations-how-to-improve-their-lives
+- **src11** Jerusalem Post, Israeli NGO installs sustainable tech for African refugees · press · https://www.jpost.com/business-and-innovation/tech/israeli-ngo-installs-sustainable-tech-for-thousands-of-african-refugees-508674
+- **src13** Encyclopedia.com, Uganda Scheme · reference · https://www.encyclopedia.com:443/religion/encyclopedias-almanacs-transcripts-and-maps/uganda-scheme
+- **src14** מעריב: רגב הכריעה: אביגדור קהלני ושלום אסייג בין מדליקי המשואות בטקס יום העצמאות · press · https://www.maariv.co.il/news/israel/Article-995900
+- **src15** Innovation: Africa: Sivan Yaari · organisation · https://innoafrica.org/?p=912
+- **src16** JNS: Bar-Ilan marks 70 years with honorary degrees for Gal Gadot, Steve Witkoff · press · https://www.jns.org/news/israel-news/bar-ilan-marks-70-years-with-honorary-degrees-for-gal-gadot-steve-witkoff
+- **src9001** YPO, Reaching the Next Village: Sivan Yaari's solar-powered path to water across Africa, March 12, 2026 · press · https://www.ypo.org/2026/03/reaching-the-next-village-sivan-yaaris-solar-powered-path-to-water-across-africa/
+
+## תמונות (5)
+
+- **m1** סיון יערי מדברת עם פועלים בסרבלים כתומים ליד מגדל מים בבנייה, בטנזניה.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%9F_%D7%99%D7%A2%D7%A8%D7%99_%D7%91%D7%98%D7%A0%D7%96%D7%A0%D7%99%D7%94.jpg · Wikimedia Commons · קרדיט: Innovation: Africa · רישיון: CC BY-SA 4.0
+- **m2** תצלום דיוקן של סיון יערי, מחייכת ועומדת על רקע אפור.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%9F_%D7%99%D7%A2%D7%A8%D7%99.jpg · Wikimedia Commons · קרדיט: Lior Sperandeo · רישיון: CC BY-SA 3.0
+- **m3** סיון יערי מחזיקה פאנל סולארי לצד גבר מקומי, ומאחוריהם מגדל מים וערימת לבנים.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%9F_%D7%9E%D7%A1%D7%A4%D7%A7%D7%AA_%D7%9C%D7%9B%D7%A4%D7%A8%D7%99%D7%9D_%D7%91%D7%90%D7%A4%D7%A8%D7%99%D7%A7%D7%94_%D7%90%D7%A0%D7%A8%D7%92%D7%99%D7%94_%D7%A1%D7%95%D7%9C%D7%A8%D7%99%D7%AA_%D7%91%D7%98%D7%9B%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA.jpg · Wikimedia Commons · קרדיט: Lior Sperandeo · רישיון: CC BY-SA 3.0
+- **m9** סיון יערי מקבלת פרס חדשנות מהאומות המאוחדות, בטקס שברקע שלט UNEP.
+  - מקור: https://commons.wikimedia.org/wiki/File:%D7%A1%D7%99%D7%95%D7%9F_%D7%9E%D7%A7%D7%91%D7%9C%D7%AA_%D7%90%D7%AA_%22%D7%A4%D7%A8%D7%A1_%D7%94%D7%97%D7%93%D7%A9%D7%A0%D7%95%D7%AA%22_%D7%9E%D7%94%D7%90%D7%95%D7%9E%D7%95%D7%AA_%D7%94%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%95%D7%AA.jpg · Wikimedia Commons · קרדיט: Lior Sperandeo · רישיון: CC BY-SA 3.0
+- **m10** מבט על כפר בהרים הירוקים של טנזניה, עם בתים קטנים ושדות בננות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Bumbuli.JPG · Wikimedia Commons · קרדיט: Shadrack Masaga · רישיון: CC BY-SA 3.0
+
+## סרטונים (5)
+
+- **m4** ראיון עם סיון יערי בערוץ i24NEWS (2020) על הבאת טכנולוגיה סולארית ומים מישראל לאפריקה, בהעלאת הארגון. · https://www.youtube.com/watch?v=96ANT8XmTN0 · Innovation: Africa
+- **m5** ראיון בחדשות ערוץ 2 עם סיון יערי, מייסדת Innovation: Africa, עם כתוביות באנגלית. · https://www.youtube.com/watch?v=-WYU-B5u3Y4 · Innovation: Africa
+- **m6** סרט של הארגון על עצמו: יערי מסבירה כיצד אנרגיית השמש הופכת לשאיבת מים נקיים (2022). · https://www.youtube.com/watch?v=uNkS_3YzAb0 · Innovation: Africa
+- **m7** חבר הכנסת לשעבר הרב דב ליפמן מבקר בפרויקט מים של Innovation Africa בכפר באוגנדה, שהותקן בטכנולוגיה ישראלית. · https://www.youtube.com/watch?v=PVAX76yVgWg · Dov Lipman
+- **m8** דיווח של ה-South Africa Jewish Report על זכייתה של סיון יערי בפרס ברטי לובנר ההומניטרי. · https://www.youtube.com/watch?v=v2EBrpJ7Pw8 · The SA Jewish Report
+
+## מחלוקות (9)
+
+- לכמה אנשים הגיע הארגון?
+  - JNS: יותר מ-5 מיליון איש מאז 2008 ‹c41›
+  - שאלות נפוצות באתר הארגון: למעלה מ-3.8 מיליון איש ב-10 מדינות ‹c43›
+  - ג'רוזלם פוסט: יותר מ-4.2 מיליון איש, במעל 880 התקנות ‹c44›
+  - ynet: לפחות שלושה מיליון איש ‹c45›
+  - פרסום בשגרירות טנזניה (יוני 2019): יותר ממיליון וחצי איש ‹c46, c-aud-20261127-11›
+- כמה כפרים חיבר הארגון?
+  - JNS: יותר מ-1,000 כפרים ‹c26›
+  - יערי בראיון ל-ynet, כ-13 שנה אחרי הקמת הארגון: יותר מ-500 כפרים ‹c47, c-aud-20261127-12›
+- בכמה מדינות באפריקה פועל הארגון?
+  - ynet: שש מדינות שבהן יש לעמותה נציגות עם צוות מקומי, ופרויקטים בעוד ארבע מדינות. ‹c48›
+  - שאלות נפוצות באתר הארגון: 10 מדינות, והארגון מתרחב עכשיו לרואנדה ‹c49›
+- כמה עובדים יש לארגון?
+  - אתר הארגון: יותר מ-100 עובדים במשרה מלאה, רובם מהנדסים, ו-50 קבלנים מקומיים ‹c22›
+  - שאלות נפוצות באתר הארגון: מעל 140 עובדים במשרה מלאה ‹c50›
+  - JNS: צוות של 150 מהנדסים ‹c51›
+  - ג'רוזלם פוסט: יותר מ-130 עובדים, בהם יותר מ-80 הידרולוגים ומהנדסים, וגם מעל 40 קבלנים מקומיים ‹c52, c21›
+- למה הארגון שואף להגיע?
+  - JNS: כמעט 8 מיליון איש עד 2027 ‹c53›
+  - ג'רוזלם פוסט: עוד 1,200 פרויקטים ו-10 מיליון איש בארבע השנים הבאות ‹c54›
+- כמה אנשים באפריקה עדיין בלי מים נקיים?
+  - אתר הארגון, וגם יערי ל-JNS: יותר מ-400 מיליון איש ‹c6, c7›
+  - יערי ל-ynet: יותר מ-450 מיליון איש שהארגון עוד לא הגיע אליהם ‹c8›
+- לכמה פליטים הגיע הפרויקט המשותף של העמותה ויוניסף בקמרון?
+  - ג'רוזלם פוסט, בציטוט של יערי: עשרות אלפי פליטים ‹c-aud-20261127-3›
+  - ישראל21c: 250,000 פליטים מהרפובליקה המרכז-אפריקאית ‹c-aud-20261127-4›
+- מה עשתה יערי כדי לעזור לאם הצעירה בקרמוג'ה?
+  - ynet: יערי שלחה את המקדחה, אבל זה לא היה מהר מספיק ‹c-aud-20261127-5›
+  - YPO: יערי נסעה שש שעות דרומה כדי למלא טנדר בשעועית, תירס ומים, וכשחזרה כבר היה מאוחר מדי ‹c-aud-20261127-6›
+- כמה עולה פרויקט מים לכפר?
+  - שאלות נפוצות באתר הארגון: עד 65,000 דולר לכפר של לפחות 3,000 איש ‹c-aud-20261127-9›
+  - דף הבית של הארגון: חסות על כפר שלם ב-85,000 דולר ‹c-aud-20261127-10›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d7 יושבה (settle 24.11): מי הציע את האזור באוגנדה ב-1903? · https://www.encyclopedia.com:443/religion/encyclopedias-almanacs-transcripts-and-maps/uganda-scheme
+- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מחלוקת שנרשמה במחקר: מספר הנהנים משתנה לפי מקור ותאריך: כ-1.3 מיליון (2019), כ-3.8 מיליון (שאלות נפוצות), כ-4.2 מיליון (JPost), מעל 5 מיליון (JNS) ומעל 5.2 מיליון (אתר הארגון); דף ארכיון בארגון מציין 5.7 מיליון.
+- מחלוקת שנרשמה במחקר: לא נמצא בדיקה עצמאית של מספרי ההשפעה; כולם דווחו על ידי הארגון או נאספו בשיתוף איתו.
+- מחלוקת שנרשמה במחקר: הנתון 'שישה מיליון' שבכותרת גבוה מהמספרים שנמצאו (עד כ-5.7 מיליון).
+- מחלוקת שנרשמה במחקר: הנתון לפי Forward (כ-130 פרויקטים, כמעט מיליון איש) ישן יותר ונמוך בהרבה.

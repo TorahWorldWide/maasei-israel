@@ -1,0 +1,344 @@
+# דף מידע: אריה ורשל ומייקל לויט לימדו את המחשב לדמות תגובות כימיות, וזכו בנובל לכימיה
+
+`warshel-levitt-chemistry-nobel` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (78)
+
+- **c1** פרס נובל בכימיה לשנת 2013 הוענק במשותף למרטין קרפלוס, מייקל לויט ואריה ורשל.
+  - ציטוט: „The Nobel Prize in Chemistry 2013 was awarded jointly to Martin Karplus, Michael Levitt and Arieh Warshel“
+  - [NobelPrize.org, פרס נובל בכימיה 2013, 9.10.2013](https://www.nobelprize.org/prizes/chemistry/2013/summary/) · שורה 13 · confirmed
+- **c8** אריה ורשל הוא אזרח ארצות הברית וישראל, נולד ב-1940 בקיבוץ שדה נחום וקיבל דוקטורט ב-1969 ממכון ויצמן.
+  - ציטוט: „Arieh Warshel, U.S. and Israeli citizen. Born 1940 in Kibbutz Sde-Nahum, Israel. Ph.D. 1969 from Weizmann Institute of Science, Rehovot, Israel.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 12 · confirmed
+- **c9** מייקל לויט הוא אזרח ארצות הברית, בריטניה וישראל, ונולד ב-1947 בפרטוריה שבדרום אפריקה.
+  - ציטוט: „Michael Levitt, U.S., British and Israeli citizen. Born 1947 in Pretoria, South Africa.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 11 · confirmed
+- **c12** לפי דיווח רויטרס ב'פורוורד', שלושה מדענים יהודים זכו בפרס נובל בכימיה על תוכנות מחשב המדמות תהליכים כימיים מורכבים.
+  - ציטוט: „Three Jewish scientists won the Nobel Prize for chemistry on Wednesday for pioneering work on computer programs that simulate complex chemical processes“
+  - [The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013](https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/) · שורה 3 · confirmed
+- **c13** לפי הדיווח, שלושת המדענים יהודים, וורשל בן 74.
+  - ציטוט: „All three scientists are Jewish. Warshel, 74, received“
+  - [The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013](https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/) · שורה 7 · confirmed
+- **c66** לפי דוח סטנפורד, ב-1967 תכננו לויט וורשל תוכנה שהשתמשה בפיזיקה ניוטונית לתיאור מבנה מולקולות גדולות במנוחה.
+  - ציטוט: „In 1967, Levitt and Warshel first designed a computer program that used traditional, Newtonion physics to describe the resting structure of large molecules based on their amino acid sequences.“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 26 · confirmed
+- **c62** לפי פיזיקס וורלד, לויט וורשל עבדו יחד במכון ויצמן ובקיימברידג' על מודלים של אנזימים.
+  - ציטוט: „Over the next few years, Levitt and Warshel worked together at the Weizmann Institute and the University of Cambridge with the aim of developing models of enzymes“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 6 · confirmed
+- **c67** לפי דוח סטנפורד, ב-1976 פרסמו לויט וורשל את המודל הממוחשב הראשון של תגובה אנזימטית.
+  - ציטוט: „In 1976, Levitt and Warshel published the first computerized model of an enzymatic reaction.“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 26 · confirmed
+- **c63** לפי רויטרס, האקדמיה אמרה שעבודתם העבירה את הכימיה למרחב הווירטואלי, וימי מידול התגובות בכדורי פלסטיק ומקלות חלפו.
+  - ציטוט: „said their work had effectively taken chemistry into cyberspace. Gone were the days of modelling reactions using plastic balls and sticks.“
+  - [The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013](https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/) · שורה 4 · confirmed
+- **c45** לפי USC, ב-1967 הצטרף ללוויט, אז סטודנט טרום-דוקטורט, לפיתוח תוכנה כללית.
+  - ציטוט: „He came up with an idea to write such a program in a general way, then in 1967 was joined by Michael Levitt, a pre-Ph.D. student.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 7 · confirmed
+- **c11** סכום הפרס הוא 8 מיליון כתרים שוודיים, שיחולקו שווה בשווה בין שלושת הזוכים.
+  - ציטוט: „Prize amount: SEK 8 million, to be shared equally between the Laureates.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 13 · confirmed
+- **c2** לפי האקדמיה השוודית, כימאים נהגו לבנות מודלים של מולקולות מכדורי פלסטיק ומקלות, ואילו כיום המידול נעשה במחשבים.
+  - ציטוט: „Chemists used to create models of molecules using plastic balls and sticks. Today, the modelling is carried out in computers.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 4 · confirmed
+- **c3** לפי האקדמיה, בעבר נאלצו כימאים לבחור בין פיזיקה קלאסית לקוונטית, והחוזק של הפיזיקה הקלאסית היה חישובים פשוטים שאפשרו לדמות מולקולות גדולות מאוד.
+  - ציטוט: „Previously, chemists had to choose to use either or. The strength of classical physics was that calculations were simple and could be used to model really large molecules.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 7 · confirmed
+- **c16** לפי הרקע המדעי, היתרון של שיטות הפוטנציאל הקלאסי הוא שאפשר לחשב אנרגיה בקלות ולחקור מערכות גדולות.
+  - ציטוט: „The advantage of the classical potential-based methods is that the energy can easily be evaluated and large systems can be studied.“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 11 · confirmed
+- **c4** החולשה של הפיזיקה הקלאסית הייתה שלא אפשרה לדמות תגובות כימיות, ולכן נדרשה לשם כך פיזיקה קוונטית.
+  - ציטוט: „Its weakness, it offered no way to simulate chemical reactions. For that purpose, chemists instead had to use quantum physics.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 7 · confirmed
+- **c17** לפי הרקע המדעי, אי אפשר להשתמש בשיטות הקלאסיות לחקר תגובות כימיות שבהן נוצרות מולקולות חדשות מהמגיבים.
+  - ציטוט: „Consequently they cannot be used for the study of chemical reactions where new molecules are formed from the reactants.“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 11 · confirmed
+- **c5** החישובים הקוונטיים דרשו כוח חישוב עצום ולכן התאימו רק למולקולות קטנות.
+  - ציטוט: „But such calculations required enormous computing power and could therefore only be carried out for small molecules.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 7 · confirmed
+- **c15** לפי האקדמיה השוודית, מידול תאורטי הוא כלי חשוב להשלמת הטכניקות הניסיוניות, משום ששאלות על פעולה קשה לענות עליהן בניסוי.
+  - ציטוט: „This makes theoretical modelling an important tool as a complement to the experimental techniques.“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 7 · confirmed
+- **c22** ורשל סיפר שנולד ב-20 בנובמבר 1940 בקיבוץ שדה נחום.
+  - ציטוט: „I was born on November 20, 1940 in Kibbutz Sde Nahum“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 1 · confirmed
+- **c49** לפי USC, משפחת ורשל שרדה את השואה בכך שהגיעה לפלשתינה הבריטית.
+  - ציטוט: „Tzvi Warshel, Rachel Spreicher and their family who survived the Holocaust did so by immigrating to the then-British-ruled Palestine.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 46 · confirmed
+- **c23** ורשל סיפר שהחל שירות צבאי באוגוסט 1958, תחילה כמומחה קשר במפקדת חטיבת גולני.
+  - ציטוט: „I started my army service in August 1958, first as a communication specialist (Morse transmission, etc.) in the headquarters of the famous Golani infantry brigade“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 7 · confirmed
+- **c24** ורשל סיפר שאחרי שהתקבל לטכניון בחר באקראי ללמוד כימיה והחל ללמוד ב-1962.
+  - ציטוט: „After being accepted to the Technion, I rather randomly chose to study chemistry and started my studies in 1962.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 8 · confirmed
+- **c44** לפי USC, בחירתו של ורשל בכימיה הייתה אקראית, ובסופו של דבר הפכה למשיכה לכל החיים שהגיעה לשיאה בנובל.
+  - ציטוט: „What started out as a random choice became a lifelong obsession that culminated in October when Warshel won the 2013 Nobel Prize for Chemistry.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 5 · confirmed
+- **c26** ורשל סיפר שעבר למכון ויצמן בסתיו 1966 והחל לפתח את מה שנודע כשדה הכוח העקבי (CFF).
+  - ציטוט: „I moved to the Weizmann Institute in fall 1966 and started to develop what became known as the consistent force field (CFF)“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 11 · confirmed
+- **c27** ורשל סיפר שבמכון ויצמן היה מחשב ייעודי בשם גולם, שאיפשר לו לחשב נגזרות מדויקות מאוד.
+  - ציטוט: „fortunately the Weizmann Institute had a specialized computer called the Golem“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 12 · confirmed
+- **c71** לפי דוח סטנפורד, מחשב הגולם של מכון ויצמן נבנה ב-1963 ונקרא על שם יצור מהפולקלור היהודי.
+  - ציטוט: „The computer at the institute, a machine custom built in 1963, was called Golem, after an inanimate creature in Jewish folklore.“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 33 · confirmed
+- **c29** ורשל סיפר שהוא ולויט פיתחו יחד תוכניות כוח-שדה קרטזי כלליות שאיפשרו להשתמש במכניקה מולקולרית.
+  - ציטוט: „we developed together the general CFF Cartesian force field programs that allowed one to use molecular mechanics (MM)“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 15 · confirmed
+- **c30** ורשל סיפר שאחרי הדוקטורט קיבל משרת פוסט-דוקטורט בהרווארד אצל מרטין קרפלוס.
+  - ציטוט: „I accepted a postdoctoral position at Harvard with Martin Karplus“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 18 · confirmed
+- **c70** לפי דוח סטנפורד, ב-1969 לקח ורשל את התוכנה למעבדתו של קרפלוס בהרווארד.
+  - ציטוט: „In 1969, Warshel took the computer program with him to the laboratory of Martin Karplus, PhD, at Harvard University.“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 38 · confirmed
+- **c61** לפי פיזיקס וורלד, ורשל הצטרף לקרפלוס בהרווארד ב-1970 והשניים החלו לשלב גישות קלאסיות וקוונטיות.
+  - ציטוט: „Warshel joined Karplus at Harvard in 1970 and the pair started to combine their classical and quantum approaches.“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 5 · confirmed
+- **c18** לפי הרקע המדעי, הצעד הראשון בפיתוח המידול הרב-סקאלי נעשה כשאריה ורשל בא לבקר את מרטין קרפלוס בהרווארד.
+  - ציטוט: „The first step in the development of multiscale modelling was taken when Arieh Warshel came to visit Martin Karplus at Harvard“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 13 · confirmed
+- **c19** ב-1976 הראו ורשל ולויט שאפשר לבנות סכמה כללית לחלוקה בין אלקטרונים המטופלים קלאסית לאלה המתוארים קוונטית.
+  - ציטוט: „as was shown a few years later, in 1976. Then Arieh Warshel and Michael Levitt showed that it is possible to construct a general scheme“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 15 · confirmed
+- **c74** לפי MRC LMB, ב-1976 הפיקו לויט וורשל את המודל הממוחשב הראשון של תגובה אנזימטית, שאיפשר לדמות כל תגובה כימית עם כל מולקולה.
+  - ציטוט: „In 1976, Michael and Arieh produced the first computerised model of an enzymatic reaction, a development that allowed any kind of chemical reaction to be simulated involving any molecule, irrespective of size.“
+  - [MRC LMB, Nobel Prize in Chemistry 2013](https://mrclmb.ac.uk/?p=972) · שורה 30 · confirmed
+- **c33** ורשל סיפר שהוביל לפריצת הדרך בפיתוח גישת QM/MM, שבה החלקים הקוונטי והקלאסי צומדו באופן עקבי.
+  - ציטוט: „This led to the breakthrough development of the QM/MM approach, where the QM and MM where consistently coupled in contrast to the previous QM+MM attempts.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 21 · confirmed
+- **c34** ורשל כתב שהשימוש בגישת QM/MM בדוגמנות התגובה הקטליטית של ליזוזים סלל את הדרך לכיוון הנוכחי במידול פעולת אנזימים.
+  - ציטוט: „the use of our QM/MM approach in modeling the catalytic reaction of lysozyme paved the way for the current direction in modeling enzyme action“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 22 · confirmed
+- **c20** במחקר על קיפול החלבון BPTI הוצג שאפשר לקבץ אטומים במערכת קלאסית ליחידות קשיחות ולטפל בהן כפסאודו-אטומים קלאסיים.
+  - ציטוט: „it was shown that it is possible to group atoms in a classical system into rigid units and to treat these as classical pseudoatoms.“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 19 · confirmed
+- **c75** לפי אתר לינדאו, לויט כתב שהיה מעניין לספר איך העזו להשמיט 90 אחוז מהאטומים.
+  - ציטוט: „How we dared to leave out 90 percent of the atoms is an interesting story.“
+  - [Lindau Nobel Laureate Meetings, Michael Levitt: a pioneer of computational biology](https://www.lindau-nobel.org/michael-levitt-a-pioneer-of-computational-biology/) · שורה 3 · confirmed
+- **c6** לפי האקדמיה, בסימולציה של קישור תרופה לחלבון המטרה, המחשב מבצע חישובים קוונטיים על האטומים המקיימים אינטראקציה עם התרופה, ואת שאר החלבון הגדול הוא מדמה בפיזיקה קלאסית.
+  - ציטוט: „For instance, in simulations of how a drug couples to its target protein in the body, the computer performs quantum theoretical calculations on those atoms in the target protein that interact with the drug.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 8 · confirmed
+- **c21** לפי הרקע המדעי, עבודתם פתחה שיתוף פעולה פורה בין תיאוריה לניסוי, שאיפשר לפתור בעיות שקודם לא היו פתירות.
+  - ציטוט: „But most importantly, it has opened up a fruitful cooperation between theory and experiment that has made many otherwise unsolvable problems solvable.“
+  - [האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013](https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf) · שורה 19 · confirmed
+- **c40** ורשל סיפר שבסוף 1987 לקח לו ולצוותו שבועיים בלבד להפוך את מבנה מרכז התגובה הפוטוסינתטי למנגנון פונקציונלי מפורט.
+  - ציטוט: „it took us only two weeks at the end of 1987 to convert the structure of the RC to a detailed functional mechanism.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 30 · confirmed
+- **c68** לפי דוח סטנפורד, עבודתו המוקדמת של לויט הובילה גם לשיטות מעשיות להאנשת נוגדנים, החיוניות לטיפול מודרני בסרטן כמו התרופה אווסטין.
+  - ציטוט: „It also led to practical methods for antibody humanization that are key for modern anticancer therapy, such as the drug Avastin.“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 21 · confirmed
+- **c7** לדברי האקדמיה, המחשב חשוב כיום לכימאים כמו מבחנה.
+  - ציטוט: „Today the computer is just as important a tool for chemists as the test tube.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 9 · confirmed
+- **c59** לפי פיזיקס וורלד, השלושה יקבלו את מדליותיהם בטקס בשטוקהולם ב-10 בדצמבר ויתחלקו ב-8 מיליון כתרים.
+  - ציטוט: „The trio will share the SEK 8m (£775,000) and will receive their medals at a ceremony in Stockholm on 10 December.“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 2 · confirmed
+- **c41** לפי הטכניון, ראש ממשלת ישראל בנימין נתניהו התקשר לוורשל לברך אותו.
+  - ציטוט: „Israel Prime Minister Benyamin Netanyahu called new Nobel laureate Arieh Warshel today“
+  - [הטכניון, ורשל, בוגר הטכניון, זוכה בנובל לכימיה 2013](https://www.technion.ac.il/en/2013/12/technion-graduate-arieh-warshel-wins-2013-nobel-prize-in-chemistry/) · שורה 7 · confirmed
+- **c77** המדען אלאן אספורו-גוזיק אמר לפיזיקס וורלד שקרפלוס, לויט וורשל הם חלוצים אמיתיים של הכימיה החישובית המודרנית.
+  - ציטוט: „Karplus, Levitt and Warshel are true pioneers of modern computational chemistry.“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 7 · confirmed
+- **c48** לפי USC, מאז 1976 נבחר ורשל לאקדמיה הלאומית למדעים ולאגודה המלכותית לכימיה ופרסם יותר מ-350 מאמרים.
+  - ציטוט: „Since arriving in 1976, Warshel has been elected to the National Academy of Sciences and the Royal Society of Chemistry, and has published more than 350 scientific papers.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 36 · confirmed
+- **c53** לפי USC Today, ורשל נבחר לעמית בחברת סלואן, בחברה לביופיזיקה, באגודה המלכותית לכימיה ולאקדמיה הלאומית למדעים.
+  - ציטוט: „Warshel has been named an Alfred P. Sloan fellow, a fellow of the Biophysical Society, a fellow of the Royal Society of Chemistry and a member of the National Academy of Sciences.“
+  - [USC Today, The Nobel Man](https://today.usc.edu/the-nobel-man/) · שורה 27 · confirmed
+- **c58** ורשל אמר שהוא מקווה שהנובל יסייע להשיג מימון נוסף לכימיה חישובית.
+  - ציטוט: „Warshel, for his part, says he hopes the Nobel will help unlock doors for additional funding for computational chemistry.“
+  - [USC Today, The Nobel Man](https://today.usc.edu/the-nobel-man/) · שורה 31 · confirmed
+- **c64** לפי רויטרס, היכולת למחשב תהליכים כימיים מורכבים עשויה לאפשר בעתיד לדמות יצור חי שלם ברמה המולקולרית.
+  - ציטוט: „Ultimately, the ability to computerise such complex chemical processes might make it possible to simulate a complete living organism at the molecular level“
+  - [The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013](https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/) · שורה 11 · confirmed
+- **c14** ורשל הוא אזרח ארצות הברית וישראל ופרופסור באוניברסיטת דרום קליפורניה בלוס אנג'לס.
+  - ציטוט: „Warshel, a U.S. and Israel citizen, is a professor at the University of Southern California, Los Angeles.“
+  - [The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013](https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/) · שורה 15 · confirmed
+- **c28** ורשל סיפר שבמלחמת ששת הימים לחם כקצין קשר של גדוד טנקים במילואים שכבש יחד עם גדוד נוסף את רמת הגולן.
+  - ציטוט: „During the Six-Day War, I fought as the communication officer of a reserve tank battalion that together with another battalion took the Golan Heights.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 15 · confirmed
+- **c50** ורשל הוא אזרח ארצות הברית וישראל ולחם בצה"ל כקצין קשר של גדוד טנקים.
+  - ציטוט: „A dual citizen of the United States and Israel, Warshel fought in the Israeli Army as communications officer of a tank regiment“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 49 · confirmed
+- **c51** לפי USC Today, ורשל נפגע באוזן הימנית מכדור סורי שהעיף את קסדתו ברמת הגולן ביום האחרון של הלחימה.
+  - ציטוט: „catching a Syrian bullet that blew off his helmet and nicked his right ear in the Golan Heights“
+  - [USC Today, The Nobel Man](https://today.usc.edu/the-nobel-man/) · שורה 3 · confirmed
+- **c52** לפי USC Dornsife, צלקת באוזנו הימנית של ורשל מזכירה כדור שפילח את קסדתו.
+  - ציטוט: „A scar on his right ear is a reminder of his close brush with death when a bullet pierced his helmet.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 49 · confirmed
+- **c31** ורשל סיפר שמלחמת יום הכיפורים, שבה לחם שוב ברמת הגולן, הייתה טראומטית עבורו.
+  - ציטוט: „The 1973 Yom Kippur War (where I fought in the Golan Heights again) was quite traumatic for me“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 20 · confirmed
+- **c35** ורשל סיפר שבפברואר 1976 עבר מקיימברידג' לאוניברסיטת דרום קליפורניה והחל לעבוד שם.
+  - ציטוט: „In February 1976 I moved from Cambridge to the University of Southern California (USC) and started my job there.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 25 · confirmed
+- **c43** לפי הטכניון, ורשל היה פרופסור חבר בוויצמן עד 1978, אז עבר לאוניברסיטת דרום קליפורניה.
+  - ציטוט: „was an associate professor at Weizmann until 1978, when he moved to the University of Southern California.“
+  - [הטכניון, ורשל, בוגר הטכניון, זוכה בנובל לכימיה 2013](https://www.technion.ac.il/en/2013/12/technion-graduate-arieh-warshel-wins-2013-nobel-prize-in-chemistry/) · שורה 9 · confirmed
+- **c65** לפי אנציקלופדיה בריטניקה, לויט הוא כימאי אמריקני-בריטי-ישראלי.
+  - ציטוט: „is an American British Israeli chemist who was awarded the 2013“
+  - [Encyclopaedia Britannica, Michael Levitt](https://www.britannica.com/biography/Michael-Levitt) · שורה 80 · confirmed
+- **c76** לפי אתר לינדאו, לויט התמיד בבקשתו להצטרף למעבדה ב-LMB בקיימברידג' גם לאחר שנדחה.
+  - ציטוט: „Michael Levitt persisted, asking to join LMB a year later, again without a clear result.“
+  - [Lindau Nobel Laureate Meetings, Michael Levitt: a pioneer of computational biology](https://www.lindau-nobel.org/michael-levitt-a-pioneer-of-computational-biology/) · שורה 8 · confirmed
+- **c72** לפי האקדמיה השוודית, לויט קיבל דוקטורט מקיימברידג' ב-1971.
+  - ציטוט: „Ph.D. 1971 from University of Cambridge, UK. Robert W. and Vivian K. Cahill Professor“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 11 · confirmed
+- **c73** לפי דוח סטנפורד, לויט קיבל דוקטורט מקיימברידג' ב-1972.
+  - ציטוט: „He received his PhD from Cambridge University in 1972 and was a postdoctoral scholar at the Weizmann Institute of Science, in Israel, from 1972“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 29 · confirmed
+- **c78** לפי פיזיקס וורלד, קרפלוס נולד בווינה ב-1930 והיגר עם משפחתו לארצות הברית ב-1938.
+  - ציטוט: „Karplus was born in Vienna in 1930 and immigrated to the US with his family in 1938.“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 9 · confirmed
+- **c10** מרטין קרפלוס הוא אזרח ארצות הברית ואוסטריה, ונולד ב-1930 בווינה.
+  - ציטוט: „Martin Karplus, U.S. and Austrian citizen. Born 1930 in Vienna, Austria.“
+  - [האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013](https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/) · שורה 10 · confirmed
+- **c46** ורשל סיפר שנסיינים בישראל שמעו על חישוב רעידות של מולקולות גדולות ואמרו שזה בלתי אפשרי.
+  - ציטוט: „There were experimentalists in Israel who heard I was taking big molecules and using our program to calculate vibrations“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 9 · confirmed
+- **c56** ורשל אמר שלדעת רבים בקהילה המדעית מידול ממוחשב בכימיה שימושי רק ליצירת תמונות יפות למאמרים.
+  - ציטוט: „Even as computer modeling improved with new technology, many in the scientific community believed that computer modeling in chemistry was only good for generating pretty images“
+  - [USC Today, The Nobel Man](https://today.usc.edu/the-nobel-man/) · שורה 11 · confirmed
+- **c32** ורשל סיפר שהגישה שלו ושל לויט לקיפול חלבונים זכתה לביקורת חריפה.
+  - ציטוט: „Incidentally, our approach was strongly criticized, implying that simpler amino acid chains would also fold similarly to our BPTI“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 20 · confirmed
+- **c36** ורשל סיפר שמודל המים שלו נדחה על ידי שלושה כתבי עת בהערות שופטים בלתי הגיוניות בעליל.
+  - ציטוט: „This completely reasonable model was rejected by three journals with entirely illogical referees“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 26 · confirmed
+- **c37** ורשל כתב שרוב הקהילה הביוכימית לא האמינה בקטליזה אלקטרוסטטית.
+  - ציטוט: „Significantly, the majority of the biochemical community did not believe in electrostatic catalysis“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 27 · confirmed
+- **c39** ורשל כתב שדוחות השופטים היו כמעט תמיד עוינים מאוד ושהמאבקים שלו עם השופטים הפכו לאגדיים.
+  - ציטוט: „The referee reports were almost always very hostile and my fight with referees became legendary“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 35 · confirmed
+- **c38** ורשל כתב שהרעיונות המרכזיים שלו נחשבו תחילה שגויים, אחר כך טריוויאליים, ויוחסו שוב ושוב לאחרים.
+  - ציטוט: „my key idea and results were originally considered to be incorrect and then termed as trivial ideas that were persistently attributed to others.“
+  - [NobelPrize.org, ביוגרפיה של אריה ורשל](https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html) · שורה 35 · confirmed
+- **c47** ורשל תיאר שהקהילה אמרה קודם שהעבודה בלתי אפשרית, כעבור כ-10 שנים שהיא טריוויאלית.
+  - ציטוט: „So this goes on for 10 years. Then they would say what you are doing is trivial.“
+  - [USC Dornsife, A Nobel Victory](https://dornsife.usc.edu/news/stories/a-nobel-victory/) · שורה 19 · confirmed
+- **c69** לפי דוח סטנפורד, לויט הוא אזרח ארצות הברית, בריטניה וישראל והפרס הוא 1.2 מיליון דולר.
+  - ציטוט: „Levitt, who holds U.S., British and Israeli citizenship, shares the $1.2 million prize with“
+  - [Stanford Report, Krista Conger, 9.10.2013](https://biox.stanford.edu/node/163) · שורה 9 · confirmed
+- **c60** לפי פיזיקס וורלד, לויט הוא אזרח ארצות הברית ובריטניה.
+  - ציטוט: „is a US and UK citizen working at Stanford University“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · שורה 2 · confirmed
+- **c42** לפי הטכניון, הפרס עמד על 8 מיליון כתרים, כ-1.25 מיליון דולר.
+  - ציטוט: „when awarding the prize of 8 million crowns ($1.25 million)“
+  - [הטכניון, ורשל, בוגר הטכניון, זוכה בנובל לכימיה 2013](https://www.technion.ac.il/en/2013/12/technion-graduate-arieh-warshel-wins-2013-nobel-prize-in-chemistry/) · שורה 5 · confirmed
+- **c79** לפי Encyclopedia.com, ורשל הוא פרופסור באוניברסיטת דרום קליפורניה משנת 1976.
+  - ציטוט: „He has been a professor at the Univ. of Southern California since 1976.“
+  - [Encyclopedia.com, Warshel, Arieh](https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/warshel-arieh) · שורה 5 · confirmed
+- **c-aud-20261127-1** הוא היה אזרח ארצות הברית ואוסטריה, ומת בדצמבר 2024.
+  - ציטוט: „died on Dec. 28, 2024, at his home in Cambridge, Mass.“
+  - [The Harvard Crimson, Nobel Laureate Martin Karplus '51 Remembered as Attentive Mentor, 'Pioneering' Chemist, 10 January 2025](https://www.thecrimson.com/article/2025/1/10/martin-karplus-obituary/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-2** לפי האוטוביוגרפיה של ורשל באתר פרס נובל, קרפלוס ביקר במכון ויצמן במחצית השנייה של 1969, וורשל הגיע להרווארד בתחילת 1970
+  - ציטוט: „Arriving in Harvard at the beginning of 1970“
+  - [NobelPrize.org, Arieh Warshel – Biographical, 2013](https://www.nobelprize.org/prizes/chemistry/2013/warshel/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261127-3** השלושה קיבלו את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.
+  - ציטוט: „will receive their medals at a ceremony in Stockholm on 10 December“
+  - [Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013](https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/) · audit 2026-11-27 · confirmed
+
+## מקורות (16)
+
+- **src1** NobelPrize.org, פרס נובל בכימיה 2013, 9.10.2013 · official · https://www.nobelprize.org/prizes/chemistry/2013/summary/
+- **src2** האקדמיה המלכותית השוודית למדעים, הודעה על פרס הנובל בכימיה 2013 · official · https://www.kva.se/en/news/nobelpriset-i-kemi-2013-2/
+- **src3** The Forward, Three Jews Share Nobel Prize for Work Using Computers for Chemistry, 9.10.2013 · press · https://forward.com/news/breaking-news/185286/three-jews-share-nobel-prize-for-work-using-comput/
+- **src4** Stanford Report, Krista Conger, 9.10.2013 · press · https://biox.stanford.edu/node/163
+- **src5** Physics World, Chemistry Nobel honours trio who combined classical and quantum physics, 2013 · press · https://physicsworld.com/a/chemistry-nobel-honours-trio-who-combined-classical-and-quantum-physics/
+- **src6** USC Dornsife, A Nobel Victory · organisation · https://dornsife.usc.edu/news/stories/a-nobel-victory/
+- **src7** האקדמיה המלכותית השוודית למדעים, Scientific Background, 2013 · official · https://nobelprize.org/uploads/2018/06/advanced-chemistryprize2013-1.pdf
+- **src8** NobelPrize.org, ביוגרפיה של אריה ורשל · official · https://www.nobelprize.org/nobel_prizes/chemistry/laureates/2013/warshel-bio.html
+- **src9** MRC LMB, Nobel Prize in Chemistry 2013 · organisation · https://mrclmb.ac.uk/?p=972
+- **src10** Lindau Nobel Laureate Meetings, Michael Levitt: a pioneer of computational biology · press · https://www.lindau-nobel.org/michael-levitt-a-pioneer-of-computational-biology/
+- **src11** הטכניון, ורשל, בוגר הטכניון, זוכה בנובל לכימיה 2013 · organisation · https://www.technion.ac.il/en/2013/12/technion-graduate-arieh-warshel-wins-2013-nobel-prize-in-chemistry/
+- **src12** USC Today, The Nobel Man · press · https://today.usc.edu/the-nobel-man/
+- **src13** Encyclopaedia Britannica, Michael Levitt · reference · https://www.britannica.com/biography/Michael-Levitt · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
+- **src14** Encyclopedia.com, Warshel, Arieh · reference · https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/warshel-arieh
+- **src9001** The Harvard Crimson, Nobel Laureate Martin Karplus '51 Remembered as Attentive Mentor, 'Pioneering' Chemist, 10 January 2025 · press · https://www.thecrimson.com/article/2025/1/10/martin-karplus-obituary/
+- **src9002** NobelPrize.org, Arieh Warshel – Biographical, 2013 · official · https://www.nobelprize.org/prizes/chemistry/2013/warshel/biographical/
+
+## תמונות (20)
+
+- **m1** דיוקן של אריה ורשל, מחבש משקפיים ולבוש חליפה וחולצה לבנה, על רקע שחור.
+  - מקור: https://commons.wikimedia.org/wiki/File:Arieh_Warshel_%2850372668511%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m2** דיוקן של אריה ורשל בדצמבר 2013, מחייך, לבוש חליפה כהה ועניבה אדומה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Arieh_Warshel_6_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m3** דיוקן של אריה ורשל בחולצה כחולה, בחוץ מול צמחייה.
+  - מקור: https://commons.wikimedia.org/wiki/File:Arieh_Warshel.jpg · Wikimedia Commons · קרדיט: AW_TW_PS.jpg: Catgunhome *derivative work: User:an-d · רישיון: CC BY 3.0
+- **m4** אריה ורשל יושב ליד שולחן במסיבת העיתונאים של זוכי נובל 2013 באקדמיה המלכותית השוודית למדעים, ולפניו שלט עם שמו.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7552_%2811253386895%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m5** אריה ורשל במסיבת העיתונאים של זוכי נובל 2013, מביט הצידה על רקע וילון עם עיטורי זהב.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7461_%2811253417206%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m6** אריה ורשל מחייך מאחורי שלט עם שמו במסיבת העיתונאים של זוכי נובל 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7557_%2811253385805%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m7** אריה ורשל יושב ליד מיקרופון ושלט עם שמו במסיבת העיתונאים של זוכי נובל 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7483_%2811253416446%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m8** זוכי פרסי נובל 2013 יושבים בשורה ליד שולחן במסיבת העיתונאים באקדמיה השוודית, בהם ורשל, לויט וקרפלוס, לפי השלטים שלפניהם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_3_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m9** זוכי פרסי נובל 2013 יושבים ליד שולחן במסיבת העיתונאים, ולפני כל אחד שלט עם שמו, ובהם ורשל, לויט וקרפלוס.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_2_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m16** אריה ורשל נואם ליד דוכן עם מחשב נייד בפסגת המדענים הצעירים הגלובלית בסינגפור, ינואר 2016.
+  - מקור: https://commons.wikimedia.org/wiki/File:Arieh_Warshel_at_GYSS_18Jan2016.jpg · Wikimedia Commons · קרדיט: Sinednov · רישיון: CC BY-SA 4.0
+- **m17** דיון פאנל בפסגת המדענים הצעירים בסינגפור, ינואר 2016, ובו אריה ורשל, הרביעי משמאל לפי תיאור הארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Panel_Discussion_at_GYSS_18Jan2016.jpg · Wikimedia Commons · קרדיט: Sinednov · רישיון: CC BY-SA 4.0
+- **m19** מייקל לויט מדבר ליד מיקרופון ושלט עם שמו במסיבת העיתונאים של זוכי נובל, דצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7567_%2811253381675%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m20** חברי ISMB לשנת 2015 על הבמה, ובהם מייקל לויט, האחרון מימין לפי תיאור הארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:ISMB_Fellows_2015.jpg · Wikimedia Commons · קרדיט: ismb · רישיון: CC BY 2.0
+- **m22** מייקל לויט בכנס האגודה הביופיזית, 2013, בחולצה סגולה באולם.
+  - מקור: https://commons.wikimedia.org/wiki/File:Michael_Levitt.jpg · Wikimedia Commons · קרדיט: Keilana · רישיון: Public domain
+- **m23** מייקל לויט מחייך בחליפה, עם סיכת פרס נובל בדש, במסיבת העיתונאים של זוכי 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_17_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m25** מייקל לויט מדבר ומחווה בידו במסיבת העיתונאים של זוכי נובל, דצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Prize_19_2013.jpg · Wikimedia Commons · קרדיט: Bengt Nyman · רישיון: CC BY 2.0
+- **m26** פאנל בשבוע הדיאלוג של נובל 2015, ובו מייקל לויט, הרביעי משמאל לפי תיאור הארכיון.
+  - מקור: https://commons.wikimedia.org/wiki/File:Nobel_Week_Dialogue_2015_Final_panel.JPG · Wikimedia Commons · קרדיט: Bengt Oberger · רישיון: CC BY-SA 4.0
+- **m27** מייקל לויט בחליפה כהה מול רקע כחול בפורום מדענים מובילים, 2026.
+  - מקור: https://commons.wikimedia.org/wiki/File:%E8%8E%B1%E7%BB%B4%E7%89%B9_20261030.jpg · Wikimedia Commons · קרדיט: Huangchinhsu · רישיון: CC BY-SA 4.0
+- **m28** מרטין קרפלוס בפרופיל, בסוודר כהה, במסיבת העיתונאים של זוכי נובל בכימיה, דצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7468_%2811253470303%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+- **m31** מרטין קרפלוס מדבר ומחווה בשתי ידיו במסיבת העיתונאים של זוכי נובל, דצמבר 2013.
+  - מקור: https://commons.wikimedia.org/wiki/File:DIMG_7548_%2811253376125%29.jpg · Wikimedia Commons · קרדיט: Bengt Nyman from Vaxholm, Sweden · רישיון: CC BY 2.0
+
+## סרטונים (5)
+
+- **m11** דיווח של הארץ על זכייתם של ורשל ולויט, ישראלים שהיגרו לארה"ב, בפרס נובל בכימיה יחד עם מרטין קרפלוס, על פיתוח מודלים למערכות כימיות מורכבות. · https://www.youtube.com/watch?v=_eNi_rpmH64 · Haaretz הארץ
+- **m12** דיווח של הארץ שבו בכיר באוניברסיטה העברית מספר שהמחקר שזיכה את ורשל ולויט בנובל בוצע בחלקו בישראל, במכון ויצמן. · https://www.youtube.com/watch?v=DXuxlibtffc · Haaretz הארץ
+- **m13** ראש הממשלה נתניהו מתקשר לברך את פרופ' אריה ורשל על זכייתו בפרס נובל בכימיה. · https://www.youtube.com/watch?v=BwxKcwhA0_w · IsraeliPM
+- **m14** ראיון טלפוני של אתר פרס נובל עם אריה ורשל לאחר ההודעה על זכייתו בנובל לכימיה 2013. · https://www.youtube.com/watch?v=OA2IQxL6Quo · Nobel Prize
+- **m15** ראיון בחדשות 2 עם מייקל לויט, חודש לפני קבלת הפרס בשטוקהולם, על הסיבה שבגללה עזב את ישראל. · https://www.youtube.com/watch?v=3IL2NEDVQpE · גדי דן
+
+## מחלוקות (5)
+
+- מתי הגיע ורשל לקרפלוס בהרווארד?
+  - לפי האוטוביוגרפיה של ורשל באתר פרס נובל, קרפלוס ביקר במכון ויצמן במחצית השנייה של 1969, וורשל הגיע להרווארד בתחילת 1970 ‹c70, c-aud-20261127-2›
+  - לפי פיזיקס וורלד, ורשל הצטרף לקרפלוס בהרווארד ב-1970 ‹c61›
+- מה אזרחויותיו של לויט?
+  - לפי האקדמיה השוודית ודוח סטנפורד, לויט הוא אזרח ארצות הברית, בריטניה וישראל ‹c9, c69›
+  - לפי פיזיקס וורלד, לויט הוא אזרח ארצות הברית ובריטניה ‹c60›
+- באיזו שנה קיבל לויט דוקטורט מקיימברידג'?
+  - לפי האקדמיה השוודית, ב-1971 ‹c72›
+  - לפי דוח סטנפורד, ב-1972 ‹c73›
+- מה קרה לקסדה של ורשל כשנפגע מהכדור?
+  - לפי USC Today, הכדור העיף את קסדתו ‹c51›
+  - לפי USC Dornsife, הכדור פילח את קסדתו ‹c52›
+- מה סכום הפרס בדולרים?
+  - לפי הטכניון, 8 מיליון כתרים הם כ-1.25 מיליון דולר ‹c42›
+  - לפי דוח סטנפורד, הפרס הוא 1.2 מיליון דולר ‹c69›
+
+## מה לא נמצא
+
+- לא נרשם
+
+## הערות מהדרך
+
+- מחלוקת d2 יושבה (settle 24.11): באיזו שנה עבר ורשל לאוניברסיטת דרום קליפורניה? · https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/warshel-arieh
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
+- בחילוץ: 4 מתוך 78 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
+- מחלוקת שנרשמה במחקר: המחקר הנובליסטי נעשה בעיקר במכון ויצמן, אך בזמן הזכייה ורשל עבד ב-USC ולויט בסטנפורד, ושניהם ציינו את הקשר לישראל
+- מחלוקת שנרשמה במחקר: אזרחותו של לויט מתוארת באופן שונה במקורות (אמריקנית, בריטית, ישראלית, דרום-אפריקאית), ושנת חזרתו לישראל מופיעה כ-1979 או כ-1980
+- מחלוקת שנרשמה במחקר: ורשל עבר ל-USC בשנת 1976 או 1978 לפי מקורות שונים

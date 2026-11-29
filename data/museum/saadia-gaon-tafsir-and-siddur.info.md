@@ -1,0 +1,268 @@
+# דף מידע: רס"ג תרגם את התורה לערבית וחיבר סידור, ותרגומו התפשט בקהילות היהודיות במזרח
+
+`saadia-gaon-tafsir-and-siddur` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (65)
+
+- **c1** לפי האנציקלופדיה היהודית, רס"ג נולד בדילאץ' שבמצרים העליונה בשנת 892 ומת בסורא בשנת 942.
+  - ציטוט: „born in Dilaẓ, Upper Egypt, 892; died at Sura 942.“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 23 · confirmed
+- **c10** לפי אליעזר שלוסברג, רס"ג עזב את מולדתו מצרים מסיבות לא ידועות ופנה לבבל, מרכז היצירה היהודית באותם ימים.
+  - ציטוט: „מסיבות בלתי ידועות עזב את מולדתו ושם פעמיו לבבל, מרכז היצירה היהודית באותם ימים.“
+  - [טללי אורות 13, מאמר על תרגום רס"ג](https://orot.ac.il/sites/default/files/tallelei-orot/13-06.pdf) · שורה 2 · confirmed
+- **c27** ספר "תפסיר" של רס"ג, תרגום התורה לערבית באותיות עבריות, חובר בקירוב בין 918 ל-942 לספירה, לפי אתר ספריא.
+  - ציטוט: „תרגום רב-השפעה של התורה לערבית באותיות עבריות שחיבר הרב סעדיה גאון במאה ה-10.“
+  - [Sefaria, Tafsir Rasag](https://www.sefaria.org/Tafsir_Rasag) · שורה 142 · confirmed
+- **c46** לפי האנציקלופדיה היהודית, סידור סעדיה כולל את כל הסדר לימי חול, שבתות ומועדים, עם הסברים בערבית.
+  - ציטוט: „It contains the entire ritual for week-days, Sabbaths, and festivals, with explanations in Arabic and“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 33 · confirmed
+- **c35** התרגום של רס"ג התפשט במהירות בקהילות יהודיות בקרוב המזרח, צפון אפריקה וספרד המוסלמית.
+  - ציטוט: „It was quickly disseminated throughout the Jewish communities of the Near East, North Africa and Muslim Spain.“
+  - [יד יצחק בן צבי, מאמר על רס"ג](https://ybz.org.il/wp-content/uploads/2021/12/1e1_compressed.pdf) · שורה 2 · confirmed
+- **c15** בשנת 928 מינה ראש הגולה דוד בן זכאי את סעדיה לגאון ישיבת סורא.
+  - ציטוט: „an important factor in the call to Sura which he received in 928“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 25 · confirmed
+- **c3** רס"ג נולד, לפי נתוני אתר על התורה, בשנת 882, ונפטר ב-18 במאי (26 באייר) 942.
+  - ציטוט: „– 882 - May 18 (26 Iyar), 942“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 31 · confirmed
+- **c38** לפי פולנדט, העדות החומרית לתפסיר כוללת מאות כתבי יד מלאים.
+  - ציטוט: „The material evidence consists of hundreds of full manuscripts“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 4 · confirmed
+- **c4** בספר "גלוי" טען סעדיה לייחוס יהודי עתיק וקדום, והוא ייחס עצמו למשפחת שלה בן יהודה.
+  - ציטוט: „lays stress upon his ancient Jewish lineage, claiming that he belonged to the noble family of Shelah, the son of Judah“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 23 · confirmed
+- **c11** בשנת 913, בשנתו העשרים, השלים סעדיה את יצירתו הגדולה הראשונה, מילון העברית שקרא לו "אגרון".
+  - ציטוט: „It was in his twentieth year (913) that Saadia completed his first great work, the Hebrew dictionary which he entitled“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 24 · confirmed
+- **c58** לפי האנציקלופדיה היהודית, מילון "אגרון" של סעדיה הפך ליסוד הלקסיקוגרפיה העברית.
+  - ציטוט: „His dictionary, primitive and merely practical as it was, became the foundation of Hebrew lexicography“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 39 · confirmed
+- **c13** לפי אתר על התורה, בקיץ 921 תכנן בן מאיר להכריז שחודשי מרחשוון וכסלו יהיו בני 29 יום, בניגוד לכללי הלוח של גאוני בבל, ורס"ג השתתף במערכה לשכנע שכל היהודים, גם בארץ ישראל, ינהגו לפי לוח גאוני בבל.
+  - ציטוט: „R. Saadia participated in an extensive campaign to ensure that all Jews, including those in Israel, would adhere to the calendar guidelines of the Babylonian Geonim.“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 65 · confirmed
+- **c12** לפי האנציקלופדיה היהודית, כשסעדיה למד על תקנת הלוח של בן מאיר, שסיכנה את אחדות היהדות, הוא שלח לו מיד אזהרה.
+  - ציטוט: „which was imperiling the unity of Judaism. Thereupon he immediately addressed a warning to him“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 24 · confirmed
+- **c16** לפי מאמרו של פולנדט, ב-928 מונה רס"ג לגאון ישיבת סורא, שבאותה עת עברה לבגדאד, המרכז המדיני של הח'ליפות העבאסית.
+  - ציטוט: „In 928 ce, Saadiah was appointed the gaon (head) of the Academy of Sura, which had by this time moved to Baghdad, the political centre of the Abbasid caliphate.“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 8 · confirmed
+- **c17** האנציקלופדיה היהודית מספרת שדוד בן זכאי מינה את סעדיה לגאון, והישיבה העתיקה שנוסדה בידי רב נכנסה לתקופה חדשה של פריחה.
+  - ציטוט: „He was made gaon by the exilarch David b. Zakkai; and the ancient academy, which had been founded by Rab, then entered upon a new period of brilliancy.“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 25 · confirmed
+- **c18** לפי אתר על התורה, עד תקופת רס"ג הגאונים כתבו בעיקר תשובות, ורס"ג שינה את תפקיד הגאון בכך שחיבר חיבורים רבים בז'אנרים רבים.
+  - ציטוט: „This was the exclusive literary output of the Geonim until the tenure of R. Saadia, who transformed the role of the Gaon by authoring numerous works in many genres.“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 20 · confirmed
+- **c28** רס"ג אמר במבוא לתרגומיו שהוא רצה זמן רב שבקרב בני אמונתו יימצא תרגום תורה שנעשה בידיו.
+  - ציטוט: „it had been my desire for a long time that among the people of our belief a translation of the Tora, composed by my own hands, shall be found“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 8 · confirmed
+- **c29** רס"ג לא היה הראשון שתרגם את המקרא לערבית, וכתביו מרמזים למסורות תרגום שקדמו לו.
+  - ציטוט: „He was not the first translator of the Hebrew Bible into Arabic, and a careful re-examination of his writings finds occasional allusions to translation traditions that preceded him.“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 8 · confirmed
+- **c30** לפי שלוסברג, ידועים תרגומים לערבית שנעשו לפני זמנו של רס"ג, וקטעים מהם התפרסמו בשנים האחרונות.
+  - ציטוט: „ידוע לנו על תרגומים שנעשו קודם זמנו, וקטעים מהם אף ראו אור בשנים האחרונות“
+  - [טללי אורות 13, מאמר על תרגום רס"ג](https://orot.ac.il/sites/default/files/tallelei-orot/13-06.pdf) · שורה 4 · confirmed
+- **c26** תרגום התורה לערבית של רס"ג, שנוצר בשליש הראשון של המאה העשירית, נוצר בתחילה כחלק מפירוש.
+  - ציטוט: „His translation of the Tora into Arabic, which was produced in the first third of the tenth century initially as part of a commentary“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 4 · confirmed
+- **c47** לפי אתר על התורה, רס"ג חיבר סידור פופולרי הכולל דיונים הלכתיים קצרים בדיני התפילה והחגים.
+  - ציטוט: „R. Saadia composed a popular prayer book, which includes short halakhic discussions of laws and customs relating to prayers and the holidays.“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 104 · confirmed
+- **c36** לפי פולנדט, התפסיר התפשט במהירות גם מעבר לקהילות אלה.
+  - ציטוט: „It spread quickly through the Jewish communities of the Near East, North Africa, and Muslim Spain and, indeed, well beyond these.“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 4 · confirmed
+- **c37** לפי פולנדט, התרגום של רס"ג הגיע אצל היהודים למעמד של הגרסה הערבית הסטנדרטית כמעט קאנונית של התנ"ך.
+  - ציטוט: „reached the status of the Arabic version of the Bible par excellence among Jews, becoming a standard, almost canonical, version“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 10 · confirmed
+- **c39** לפי פולנדט, כתב היד בסנט פטרסבורג, שהועתק כשישים שנה לאחר מות הגאון, שומר את התרגום בלשון המדויקת ביותר.
+  - ציטוט: „Not only was this manuscript copied about sixty years after the demise of the Gaon, it also preserves his translation in the most precise and accurate language.“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 10 · confirmed
+- **c44** לפי פולנדט, התרגום של רס"ג לתורה נשמר גם בכתבי יד נוצריים רבים באותיות ערביות ששימשו קהילות מונופיזיטיות.
+  - ציטוט: „is extant in many Christian manuscripts in Arabic letters which were used by Monophysite communities“
+  - [יד יצחק בן צבי, מאמר על רס"ג](https://ybz.org.il/wp-content/uploads/2021/12/1e1_compressed.pdf) · שורה 8 · confirmed
+- **c34** האנציקלופדיה היהודית מציינת שתרגום החומש נדפס בפוליגלוטות של קושטא (1546), פריז (1645) ולונדון (1657).
+  - ציטוט: „The translation of the Pentateuch is contained in the Polyglot Bibles of Constantinople (1546), Paris (1645), and London (1657)“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 30 · confirmed
+- **c42** לפי אתר על התורה, כתבי רס"ג נכתבו ערבית באותיות עבריות, בשיטת כתיב שאולי המציא והפכה לתקן ליהודים שכתבו ערבית במשך מאות שנים.
+  - ציטוט: „using an orthographic system which he may have invented (and which became the standard language for Jewish authors writing in Arabic-speaking countries for several centuries).“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 130 · confirmed
+- **c43** לפי פולנדט, הלשון ושיטת התעתיק של התרגום, מהערבית לאותיות עבריות, נעשו לדוגמה ולסמכות.
+  - ציטוט: „Its language and its system of transcribing Arabic into Hebrew characters became exemplary and authoritative.“
+  - [יד יצחק בן צבי, מאמר על רס"ג](https://ybz.org.il/wp-content/uploads/2021/12/1e1_compressed.pdf) · שורה 2 · confirmed
+- **c60** לפי טובי, בהוצאה השנייה של "האגרון" ו"ספר הגלוי" סעדיה הוסיף חלק ערבי, וכך נתן לגיטימציה לשימוש בערבית בשירה ובליטורגיה היהודית.
+  - ציטוט: „במעשהו זה הקנה רב סעדיה לגיטימאציה לשימוש בערבית במסגרת השירה והליטורגיה היהודיות“
+  - [אוניברסיטת תל אביב, תעודה כרך 15, טובי](https://humanities.tau.ac.il/sites/humanities.tau.ac.il/files/media_server/Jewish%20History/Teuda/Teuda-%20Vol%2015-%20English/Teuda-%20Vol%2015-%2004-%20Tobi.pdf) · שורה 10 · confirmed
+- **c41** לפי האנציקלופדיה היהודית, תרגום סעדיה הציג את הכתובים אפילו לבלתי מלומדים בצורה רציונלית שביקשה בהירות ועקביות מרבית.
+  - ציטוט: „presented the Scriptures even to the unlearned in a rational form which aimed at the greatest possible degree of clearness and consistency“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 38 · confirmed
+- **c40** לפי האנציקלופדיה היהודית, תרגום התנ"ך של סעדיה שימש במשך מאות שנים גורם חשוב בהחדרת התרבות הערבית לרוח היהודית.
+  - ציטוט: „it served for centuries as a potent factor in the impregnation of the Jewish spirit with Arabic culture“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 38 · confirmed
+- **c50** לפי האנציקלופדיה היהודית, מה שהניע את סעדיה לחבר את ספר האמונות והדעות היה צערו על הבלבול בענייני דת בקרב בני דורו.
+  - ציטוט: „His heart was grieved when he saw the confusion concerning matters of religion which prevailed among his contemporaries“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 42 · confirmed
+- **c48** לפי האנציקלופדיה היהודית, ספר "האמונות והדעות", שהושלם ב-933, הוא ההצגה השיטתית הראשונה והביסוס הפילוסופי של עיקרי היהדות.
+  - ציטוט: „the first systematic presentation and philosophic foundation of the dogmas of Judaism, completed in 933“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 34 · confirmed
+- **c51** לפי אתר על התורה, הספר האמונות והדעות היה בין ספרי הפילוסופיה הרבניים הנקראים והמשפיעים ביותר בימי הביניים.
+  - ציטוט: „has been among the most widely read and influential rabbinic books of philosophy from the Medieval Era.“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 99 · confirmed
+- **c52** לפי האנציקלופדיה היהודית, הקראות, שהחלה להשתרש כמאה וחמישים שנה קודם לכן, איימה, לדברי סעדיה, להכריע את היהדות הרבנית שישיבות בבל שלה החלו לאבד ממעמדן.
+  - ציטוט: „Karaism had within a century and a half become deeply rooted, while rabbinical Judaism, whose official heads, the academies of Babylonia, had begun to lose their importance“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 56 · confirmed
+- **c53** לפי האנציקלופדיה היהודית, סעדיה, בעל ידע רחב והשכלה חילונית, נאבק באויבי המסורת היהודית.
+  - ציטוט: „It was Saadia who, equipped with comprehensive knowledge, a thorough secular training, and an extraordinary literary activity, waged the battle against the foes of Jewish tradition“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 56 · confirmed
+- **c56** לפי פולנדט, רס"ג הקדיש אנרגיה רבה לפולמוס נגד הקראים ותנועות לא-רבניות אחרות.
+  - ציטוט: „He dedicated considerable energies to polemics against the Qaraites, a group that rejected central beliefs of Rabbinic Judaism, and other non-Rabbanite movements.“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · שורה 8 · confirmed
+- **c59** לפי האנציקלופדיה היהודית, דקדוק העברית של סעדיה הוא העתיק ביותר שידוע.
+  - ציטוט: „Of this Hebrew grammar, which is the oldest one known, fragments of greater or less extent have been preserved“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 31 · confirmed
+- **c57** לפי האנציקלופדיה היהודית, חשיבותו ההיסטורית של סעדיה נובעת בעיקר מביסוס אסכולה חדשה של פרשנות המקרא, שהתבססה על חקירה רציונלית של תוכן המקרא.
+  - ציטוט: „his importance in history is due primarily to his establishment of a new school of Biblical exegesis characterized by a rational investigation of the contents of the Bible“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 37 · confirmed
+- **c25** האנציקלופדיה היהודית קובעת שאחרי פילון סעדיה היה הסופר הגדול הראשון ביהדות שלאחר המקרא.
+  - ציטוט: „After Philo, Saadia was the first great writer in post-Biblical Judaism.“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 28 · confirmed
+- **c19** בעניין צוואה סירב סעדיה לחתום על פסק של ראש הגולה שחשב שאינו צודק.
+  - ציטוט: „In a probate case Saadia refused to sign a verdict of the exilarch which he thought unjust“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 25 · confirmed
+- **c20** בעקבות הסירוב פרצה מלחמה גלויה בין ראש הגולה לגאון.
+  - ציטוט: „open war broke out between the exilarch and the gaon“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 25 · confirmed
+- **c21** לפי אתר על התורה, ב-932 או ב-933 הודח רס"ג מתפקידו בשל המחלוקת עם ראש הגולה דוד בן זכאי.
+  - ציטוט: „In either 932 or 933, R. Saadia was removed from his post thanks to the controversy“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 251 · confirmed
+- **c22** לפי האנציקלופדיה היהודית, שבע השנים שסעדיה שהה בבגדאד, הרחק מהגאונות, לא הפסיקו את פעילותו הספרותית.
+  - ציטוט: „The seven years which Saadia spent in Bagdad, far from the gaonate, did not interrupt his literary activity.“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 27 · confirmed
+- **c23** לפי האנציקלופדיה היהודית, סעדיה הוחזר לתפקידו אך כיהן בו חמש שנים בלבד.
+  - ציטוט: „Saadia was reinstated in his office; but he held it for only five years.“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 27 · confirmed
+- **c24** לפי האנציקלופדיה היהודית, סעדיה מת בשנת 942 בגיל חמישים.
+  - ציטוט: „Saadia himself died, as noted above, in 942, at the age of fifty,“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 27 · confirmed
+- **c5** לפי האנציקלופדיה היהודית, אויבי סעדיה רמזו למקצוע הנחות של אביו ואף תיארו את אביו כנכרי.
+  - ציטוט: „allude to the low calling followed by his father, and speak of his parent as a non-Jew“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 23 · confirmed
+- **c6** לפי האנציקלופדיה היהודית, אויבי סעדיה הפיצו עליו סיפורים זדוניים על מוצאו, שכנראה לא היה להם בסיס.
+  - ציטוט: „enemies spread malicious stories, which probably had no basis in fact, regarding his origin“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · שורה 23 · confirmed
+- **c61** לפי אתר על התורה, אבן עזרא, בהקדמתו לפירוש התורה, לא היה שבע רצון מתכונה אחת בפירושו הארוך של רס"ג.
+  - ציטוט: „R. Avraham ibn Ezra (Introduction to Torah Commentary) was displeased with this feature of R. Saadia Gaon“
+  - [Al HaTorah, R. Saadia Gaon – Intellectual Profile](https://alhatorah.org/Commentators:R. Saadia Gaon) · שורה 336 · confirmed
+- **c62** לפי האנציקלופדיה לפילוסופיה של סטנפורד, רס"ג נולד כנראה בשנת 882 בדילאץ', כפר במחוז פיוּם שבמצרים.
+  - ציטוט: „Saadya was born in Ḍilaẓ, village in the Fayyūm district in Egypt, probably in 882.“
+  - [Stanford Encyclopedia of Philosophy, Saadya [Saadiah]](https://plato.stanford.edu/entries/saadya/) · שורה 41 · confirmed
+- **c-aud-20261128-1** האנציקלופדיה היהודית: הוא נולד ב-892 ומת בגיל חמישים
+  - ציטוט: „Saadia himself died, as noted above, in 942, at the age of fifty“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד כנראה ב-882, ולכן מת בגיל כשישים
+  - ציטוט: „Saadya was born in Ḍilaẓ, village in the Fayyūm district in Egypt, probably in 882.“
+  - [Stanford Encyclopedia of Philosophy, Saadya [Saadiah]](https://plato.stanford.edu/entries/saadya/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** האנציקלופדיה היהודית: בשנת 913, בשנתו העשרים
+  - ציטוט: „It was in his twentieth year (913) that Saadia completed his first great work“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** ספריית פוזן: בשנת 902, כשהיה עדיין צעיר
+  - ציטוט: „In 902, while still young, he composed the first Hebrew dictionary, the Egron“
+  - [The Posen Library of Jewish Culture and Civilization, Saadia Gaon](https://www.posenlibrary.com/node/12199) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** לפי פולנדט, הישיבה כבר עברה עד אז לבגדאד, המרכז המדיני של הח'ליפות העבאסית.
+  - ציטוט: „which had by this time moved to Baghdad, the political centre of the Abbasid caliphate“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** ספריא: בקירוב בין 918 ל-942
+  - ציטוט: „918 – 942 לספירה בקירוב“
+  - [Sefaria, Tafsir Rasag](https://www.sefaria.org/Tafsir_Rasag) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-7** פולנדט: בשליש הראשון של המאה העשירית
+  - ציטוט: „which was produced in the first third of the tenth century initially as part of a commentary“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · audit 2026-11-28 · confirmed
+- **c202611291** מי: גאון ישיבת סורא
+  - ציטוט: „בשנת 928 מונה לראש ישיבת סורא“
+  - [חב"ד: רב סעדיה גאון](https://he.chabad.org/library/article_cdo/aid/3085086/jewish/-.htm) · שורה 31 · confirmed
+- **c202611292** מי: גאון ישיבת סורא
+  - ציטוט: „David b. Zakkai thereupon appointed Saadiah head of the Sura academy in the spring of 928.“
+  - [Jewish Encyclopedia: Saadia b. Joseph (Sa'id al-Fayyumi)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saadiah-ben-joseph-gaon) · שורה 10 · confirmed
+- **c-aud-20261128-1** האנציקלופדיה היהודית: הוא נולד ב-892 ומת בגיל חמישים
+  - ציטוט: „Saadia himself died, as noted above, in 942, at the age of fifty“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-2** האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד כנראה ב-882, ולכן מת בגיל כשישים
+  - ציטוט: „Saadya was born in Ḍilaẓ, village in the Fayyūm district in Egypt, probably in 882.“
+  - [Stanford Encyclopedia of Philosophy, Saadya [Saadiah]](https://plato.stanford.edu/entries/saadya/) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-3** האנציקלופדיה היהודית: בשנת 913, בשנתו העשרים
+  - ציטוט: „It was in his twentieth year (913) that Saadia completed his first great work“
+  - [Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi)](https://www.jewishencyclopedia.com/articles/6043-fayyumi-al) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-4** ספריית פוזן: בשנת 902, כשהיה עדיין צעיר
+  - ציטוט: „In 902, while still young, he composed the first Hebrew dictionary, the Egron“
+  - [The Posen Library of Jewish Culture and Civilization, Saadia Gaon](https://www.posenlibrary.com/node/12199) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-5** ספריא: בקירוב בין 918 ל-942
+  - ציטוט: „918 – 942 לספירה בקירוב“
+  - [Sefaria, Tafsir Rasag](https://www.sefaria.org/Tafsir_Rasag) · audit 2026-11-28 · confirmed
+- **c-aud-20261128-6** פולנדט: בשליש הראשון של המאה העשירית
+  - ציטוט: „which was produced in the first third of the tenth century initially as part of a commentary“
+  - [Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג)](https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178) · audit 2026-11-28 · confirmed
+
+## מקורות (11)
+
+- **src2** Ronny Vollandt, manuscript cultures (אוניברסיטת המבורג) · press · https://journals.sub.uni-hamburg.de/hup4/mc/article/download/7/8/178
+- **src3** Jewish Encyclopedia, Saadia b. Joseph (Sa'id al-Fayyumi) · reference · https://www.jewishencyclopedia.com/articles/6043-fayyumi-al
+- **src4** טללי אורות 13, מאמר על תרגום רס"ג · press · https://orot.ac.il/sites/default/files/tallelei-orot/13-06.pdf
+- **src5** Sefaria, Tafsir Rasag · press · https://www.sefaria.org/Tafsir_Rasag
+- **src6** יד יצחק בן צבי, מאמר על רס"ג · press · https://ybz.org.il/wp-content/uploads/2021/12/1e1_compressed.pdf
+- **src7** Al HaTorah, R. Saadia Gaon – Intellectual Profile · reference · https://alhatorah.org/Commentators:R. Saadia Gaon
+- **src8** אוניברסיטת תל אביב, תעודה כרך 15, טובי · press · https://humanities.tau.ac.il/sites/humanities.tau.ac.il/files/media_server/Jewish%20History/Teuda/Teuda-%20Vol%2015-%20English/Teuda-%20Vol%2015-%2004-%20Tobi.pdf
+- **src9** Stanford Encyclopedia of Philosophy, Saadya [Saadiah] · reference · https://plato.stanford.edu/entries/saadya/
+- **src9001** The Posen Library of Jewish Culture and Civilization, Saadia Gaon · organisation · https://www.posenlibrary.com/node/12199
+- **src9002** חב"ד: רב סעדיה גאון · organisation · https://he.chabad.org/library/article_cdo/aid/3085086/jewish/-.htm
+- **src9003** Jewish Encyclopedia: Saadia b. Joseph (Sa'id al-Fayyumi) · reference · https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saadiah-ben-joseph-gaon
+
+## תמונות (2)
+
+- **m1** כתב יד ערבי פתוח, עם כותרות מזמורים בכתב ערבי בולט; לפי תיאור Commons הוא שייך לאוספי הלובר אבו דאבי, והקטגוריות שלו קושרות אותו לרס"ג ולספרי המקרא.
+  - מקור: https://commons.wikimedia.org/wiki/File:Egitto%2C_bibbia%2C_tradotta_in_arabo_da_saadia_ben_joseph_gaon%2C_1584-85_ca._%28bnf%29.jpg · Wikimedia Commons · קרדיט: Francesco Bini · רישיון: CC BY-SA 4.0
+- **m2** עמוד שער של עבודת דוקטורט בגרמנית מ-1934 על התרגום הערבי של סעדיה אל-פיומי לתהילים 90–106 ועל פירושו.
+  - מקור: https://commons.wikimedia.org/wiki/File:Ernst_Eisen_Sa%27adja_al-Fajj%C3%BBmi_1934_Titel.jpg · Wikimedia Commons · קרדיט: Unknown authorUnknown author · רישיון: Public domain
+
+## סרטונים (5)
+
+- **m3** שיעור של ד"ר אלמוג בהר על תפסיר רס"ג, תרגום התורה לערבית-יהודית. · https://www.youtube.com/watch?v=12Xec86tMp4 · אלמוג בהר Almog Behar / الموج بيهار
+- **m4** הרצאה של ד"ר אלמוג בהר בנושא ערבית-יהודית, בסדרת הרצאות במרכז למורשת היהדות באוניברסיטת תל אביב. · https://www.youtube.com/watch?v=PUTlumi6fFY · TAUVOD and המרכז למורשת היהדות ע"ש צימבליסטה
+- **m5** שיעור על רס"ג, גדול הגאונים, שפרץ דרך בתחומים רבים, ובהם כתיבת סידור התפילות. · https://www.youtube.com/watch?v=M4o9CFi3l9Y · ישיבת מעלה גלבוע
+- **m6** סרט של מטח על דמותו ומשנתו של רס"ג, מנהיג כלל יהודי. · https://www.youtube.com/watch?v=Rq_Mt0mwJng · מטח המרכז לטכנולוגיה חינוכית
+- **m7** קריאת תפסיר רס"ג לספר במדבר בנוסח תימן, כפי שנהגו לקרוא בקהילות תימן. · https://www.youtube.com/watch?v=UhBamQ24Gwg · יצחק נהרי
+
+## מחלוקות (5)
+
+- באיזו שנה הודח רס"ג מהגאונות?
+  - אתר על התורה: ב-932 או ב-933 ‹c21›
+  - האנציקלופדיה היהודית מספרת על מלחמה גלויה בינו לבין ראש הגולה, שבמסגרתה החרים כל אחד מהם את רעהו והכריז על הדחתו, ומציינת לכך את שנת 930. ‹c20›
+- מתי חובר תרגום התורה של רס"ג?
+  - ספריא: בקירוב בין 918 ל-942 ‹c-aud-20261128-6›
+  - פולנדט: בשליש הראשון של המאה העשירית ‹c-aud-20261128-7›
+- בן כמה היה רס"ג במותו ב-942?
+  - האנציקלופדיה היהודית: הוא נולד ב-892 ומת בגיל חמישים ‹c-aud-20261128-1›
+  - האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד כנראה ב-882, ולכן מת בגיל כשישים ‹c-aud-20261128-2›
+- באיזו שנה חיבר רס"ג את ה"אגרון"?
+  - האנציקלופדיה היהודית: בשנת 913, בשנתו העשרים ‹c-aud-20261128-3›
+  - ספריית פוזן: בשנת 902, כשהיה עדיין צעיר ‹c-aud-20261128-4›
+- מתי חובר תרגום התורה של רס"ג?
+  - ספריא: בקירוב בין 918 ל-942 ‹c-aud-20261128-5›
+  - פולנדט: בשליש הראשון של המאה העשירית ‹c-aud-20261128-6›
+
+## מה לא נמצא
+
+- לא ידוע למה עזב רס"ג את מצרים
+- לפי האנציקלופדיה היהודית, ארבע שנים לאחר 933, כלומר בשנת 937, התפייסו היריבים ורס"ג הוחזר לגאונות, שבה כיהן חמש שנים בלבד.
+- לפי אתר על התורה, אבן עזרא, בהקדמתו לפירוש התורה, לא היה שבע רצון מכך שרס"ג הכניס לפירושו הארוך דעות אחרות לפי חכמי הספירות, למשל בפירוש "יהי מאורות".
+
+## הערות מהדרך
+
+- מחלוקת d1 יושבה (settle 24.11): באיזו שנה נולד רס"ג? · https://plato.stanford.edu/entries/saadya/
+- 13 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Saadia-ben-Joseph
+- המקור לא נפתח בהורדה: https://www.csmc.uni-hamburg.de/publications/mc/files/articles/mc06-1codex-levy-6.pdf
+- מחלוקת שנרשמה במחקר: שנת הלידה: בריטניקה 882, האנציקלופדיה היהודית 892
+- מחלוקת שנרשמה במחקר: מועד המינוי לגאון סורא: 15 במאי או 22 במאי 928, לפי המקור
+- מחלוקת שנרשמה במחקר: האם התפסיר נכתב מלכתחילה כחלק מפירוש או כתרגום עצמאי
+- מחלוקת שנרשמה במחקר: "הסידור הראשון": סידור רב עמרם גאון קדם לסידור רס"ג, ולכן רס"ג מוגדר "הסידור השיטתי" או "הסידור הקדום ששרד"
+- מחלוקת שנרשמה במחקר: הסידור ושלמות נוסחו: הנוסח המוכר הוא מהדורת דוידזון-אסף-יואל (1941)

@@ -1,0 +1,268 @@
+# דף מידע: בידוד ה-THC לראשונה
+
+`raphael-mechoulam-thc-isolation` · נבנה מכני מתוך הדף המפורסם: העובדות, המקורות והמדיה שלו, בלי מחקר חדש · 29.11.2026
+
+דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
+
+## עובדות (64)
+
+- **c2** לפי החברה הבינלאומית למחקר קנבינואידים, משולם היה כימאי וחוקר ישראלי בולט, הידוע בעיקר בזכות עבודתו החלוצית במחקר הקנאביס.
+  - ציטוט: „Dr. Mechoulam was a preeminent Israeli chemist and researcher, best known for his pioneering work in the field of Cannabis research.“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 29 · confirmed
+- **c5** משולם נולד בבולגריה ב-1930 ועלה עם משפחתו לישראל ב-1949, ושם למד כימיה.
+  - ציטוט: „Mechoulam was born in Bulgaria in 1930 and immigrated in 1949 with his family to Israel, where he later studied chemistry.“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 12 · confirmed
+- **c17** ב-1962 ביקש משולם ממנהל מכון ויצמן עזרה בהשגת חשיש למחקר ממשטרה, לפי מוזיאון עולם הקנאביס.
+  - ציטוט: „In 1962, he asked the director at the Weizmann Institute“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 18 · confirmed
+- **c51** לפי החברה הבינלאומית למחקר קנבינואידים, עבודתו סללה דרך לתרופות וטיפולים חדשים בכאב כרוני, אפילפסיה וטרשת נפוצה.
+  - ציטוט: „His work paved the way for the development of new drugs and treatments in a range of medical conditions, including chronic pain, epilepsy, and multiple sclerosis.“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 30 · confirmed
+- **c22** משולם ועמיתיו, יחיאל גאוני וחביב אדרי, החלו מחקר מעמיק של התרכובות בחשיש.
+  - ציטוט: „Mechoulam and his colleagues (Dr. Yehiel Gaoni and Dr. Haviv Edery) began their in-depth study of the“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 25 · confirmed
+- **c25** ב-1 באפריל 1964 פרסם הצוות את ממצאיו במאמר ב-Journal of the American Chemical Society.
+  - ציטוט: „On April 1, 1964, they revealed their findings in a paper entitled“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 28 · confirmed
+- **c53** לפי ג'רוזלם פוסט, משולם זכה בפרס ישראל במדעים המדויקים - כימיה, ובפרס הארווי של הטכניון.
+  - ציטוט: „Twenty-three years ago, he was awarded the Israel Prize in Exact Sciences – Chemistry“
+  - [Jerusalem Post, מרץ 2023](https://www.jpost.com/israel-news/article-734028) · שורה 18 · confirmed
+- **c6** לפי טאבלט, משולם נולד ב-5 בנובמבר 1930 בסופיה, בולגריה, למשפחה יהודית ספרדית אמידה.
+  - ציטוט: „born into a well-to-do Sephardic Jewish family in Sofia, Bulgaria, on Nov. 5, 1930.“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 14 · confirmed
+- **c8** אביו של משולם היה רופא וראש בית החולים היהודי בסופיה.
+  - ציטוט: „His father was a physician and head of the Jewish hospital in their town of Sofia.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 12 · confirmed
+- **c10** לפי טאבלט, משולם קיבל תואר שני בביוכימיה מהאוניברסיטה העברית ב-1952 ודוקטורט ממכון ויצמן ב-1958.
+  - ציטוט: „In 1952, he received his Master of Science in biochemistry from the Hebrew University of Jerusalem and in 1958, his doctorate from the Weizmann Institute in Rehovot.“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 15 · confirmed
+- **c9** משולם קיבל דוקטורט ממכון ויצמן ברחובות, עם עבודת גמר בכימיה של סטרואידים.
+  - ציטוט: „He received his PhD at the Weizmann Institute in Rehovot, writing a thesis on the chemistry of steroids.“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 12 · confirmed
+- **c63** משולם אמר שבמדינה קטנה כמו ישראל, מי שרוצה לעשות עבודה משמעותית צריך לנסות משהו חדש.
+  - ציטוט: „In a small country like Israel, if you want to do significant work, you should try to do something novel“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 12 · confirmed
+- **c12** כשמשולם נכנס לתחום המחקר בשנות ה-60, מורפין וקוקאין כבר בודדו מצמחי האופיום והקוקה.
+  - ציטוט: „morphine and cocaine had long been isolated from opium and coca, the plants in which the compounds naturally occur“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 18 · confirmed
+- **c13** לפי משולם, המרכיב הפעיל בחשיש מעולם לא בודד בצורתו הטהורה, בעוד שמורפין וקוקאין כבר בודדו.
+  - ציטוט: „Morphine had been isolated from opium in the early 19th century and cocaine from coca leaves, but the active compound from hashish had never been isolated in pure form“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 12 · confirmed
+- **c15** בשנות ה-60 נתפס הקנאביס כסם משכר ללא יתרונות רפואיים, לפי ג'רוזלם פוסט.
+  - ציטוט: „it was regarded as a psychoactive drug for getting high but that had no medical benefits.“
+  - [Jerusalem Post, מרץ 2023](https://www.jpost.com/israel-news/article-734028) · שורה 3 · confirmed
+- **c16** לפי משולם, ה-NIH דחה את בקשת המענק שלו בטענה שהנושא אינו רלוונטי כי איש אינו מעשן מריחואנה בארה"ב.
+  - ציטוט: „Nobody smokes marijuana in the U.S., people do it in Mexico.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 15 · confirmed
+- **c65** לפי NPR, בתחילה הצוות השיג את המריחואנה למחקר מהמשטרה המקומית, כך אמר משולם.
+  - ציטוט: „his team acquired the marijuana needed for his research from the local police, he said.“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 22 · confirmed
+- **c18** לפי מוזיאון עולם הקנאביס, משולם קיבל בתחנת משטרה בתל אביב חמישה קילו חשיש מרוקאי שנתפס בהברחה מלבנון.
+  - ציטוט: „Mechoulam hopped on a bus to a police station in Tel Aviv, where he was given five kilos of Moroccan hashish that had been intercepted while being smuggled in from Lebanon.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 19 · confirmed
+- **c19** בתחילת שנות ה-60 משולם נתפס נושא חמישה קילוגרמים של חשיש באוטובוס מתל אביב לרחובות.
+  - ציטוט: „was caught carrying five kilograms of, as he called it,“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 3 · confirmed
+- **c20** בהמשך התברר למשולם ולמשטרה שבקשות לחומרים אסורים דורשות היתר ממשרד הבריאות, ושהעסקה עלולה הייתה להביא אותם לכלא.
+  - ציטוט: „any requests for illegal substances required a permit from the Ministry of Health and that their transaction could actually land them all in prison.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 20 · confirmed
+- **c21** לפי NPR, ב-1962 משולם וצוותו, אז במכון ויצמן, החלו להתמקד בסם.
+  - ציטוט: „in 1962, Mechoulam and his research team, then at the Weizmann Institute of Science in Israel, turned their focus to the drug“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 22 · confirmed
+- **c23** בשנה שלאחר בידוד ה-CBD, הצוות הצליח לראשונה לבודד ולמפות את מבנה ה-THC באמצעות ספקטרומטר תהודה מגנטית גרעינית.
+  - ציטוט: „Then, the following year, using a nuclear magnetic resonance spectrometer, they were able for the first time to isolate and map the structure of delta-9-tetrahydrocannabinol, better known as THC“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 25 · confirmed
+- **c24** לפי טאבלט, משולם היה הראשון בעולם שבודד את ה-THC, המרכיב בקנאביס שגורם לתחושת ה"היי".
+  - ציטוט: „The now-90-year-old scientist was first in the world to isolate tetrahydrocannabinol, or THC“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 9 · confirmed
+- **c31** לפי JNS, צוות משולם בידד חלק מהתרכובות העיקריות במריחואנה, רבות מהן לא היו מוכרות קודם, כולל THC.
+  - ציטוט: „was able to isolate some of the major compounds in marijuana, many of which had been previously unknown, including THC“
+  - [Algemeiner, 19.3.2015](https://www.algemeiner.com/2015/03/19/in-israel-medical-marijuana-research-far-from-stuck-in-the-weeds/) · שורה 6 · confirmed
+- **c26** כדי לבדוק על בני אדם, משולם לקח הביתה אבקת THC טהורה והזמין חברים לעוגה.
+  - ציטוט: „Mechoulam took a bunch of pure THC powder home and invited a group of friends over for cake“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 27 · confirmed
+- **c27** לפי משולם, נציגי NIH הגיעו לישראל ולקחו איתם 10 גרם THC מבודד, ורוב המחקר הראשוני בארה"ב נעשה בו.
+  - ציטוט: „We had 10 grams of THC isolated from hashish, so they took it back with them, and most of the initial research in the US was done with our THC“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 29 · confirmed
+- **c28** לפי משולם, ה-NIH תמך בעבודתו כמעט 45 שנה.
+  - ציטוט: „they supported my work for almost 45 years“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 15 · confirmed
+- **c37** ב-1980 הראה משולם שה-CBD יכול לטפל בהתקפים בחולי אפילפסיה.
+  - ציטוט: „Then, in 1980, Mechoulam showed that CBD, a cannabinoid swept up in the latest wellness trend, could treat seizures in epileptic patients.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 3 · confirmed
+- **c38** לפי משולם, במשך 35 שנה לא קרה דבר עם ה-CBD, עד שהורים גילו שהוא עוזר לילדיהם עם אפילפסיה.
+  - ציטוט: „Nothing happened for 35 years, and then some parents, not companies, discovered cannabidiol helps their children with pediatric epilepsy.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 15 · confirmed
+- **c40** חברת GW Pharmaceuticals פיתחה את אפידיולקס, התרופה הצמחית הראשונה מקנאביס, שאושרה בארה"ב ב-2018.
+  - ציטוט: „GW Pharmaceuticals took notice and developed Epidiolex, the first plant-based cannabis prescription drug, which was approved for sale in the U.S. in 2018“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 3 · confirmed
+- **c48** משרד הבריאות בישראל אישר לראשונה שימוש בקנאביס רפואי ב-1992.
+  - ציטוט: „Medical marijuana was first approved for use in Israel by the Ministry of Health in 1992.“
+  - [Algemeiner, 19.3.2015](https://www.algemeiner.com/2015/03/19/in-israel-medical-marijuana-research-far-from-stuck-in-the-weeds/) · שורה 9 · confirmed
+- **c49** לפי ג'רוזלם פוסט, בישראל יש יותר מ-110,000 בעלי רישיון קנאביס רפואי.
+  - ציטוט: „more than 110,000 license holders according to the Israeli Medical Cannabis Agency (IMCA)“
+  - [Jerusalem Post, מרץ 2023](https://www.jpost.com/israel-news/article-734028) · שורה 9 · confirmed
+- **c47** לפי מוזיאון עולם הקנאביס, בזכות עבודת משולם וצוותו ישראל הפכה למובילה עולמית במחקר קנאביס רפואי.
+  - ציטוט: „Thanks to the work of Mechoulam and his team, Israel has become the global leader in medical cannabis research.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 42 · confirmed
+- **c34** לפי מוזיאון עולם הקנאביס, האנדוקנבינואיד הראשון התגלה בדצמבר 1992.
+  - ציטוט: „led to their discovery of the first endocannabinoid (a cannabinoid-like chemical produced internally by the human body) in December 1992“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 35 · confirmed
+- **c35** לפי אדי פורטנוי, משולם ועמיתיו גילו בשנות ה-90 את מערכת האנדוקנבינואידים.
+  - ציטוט: „in the 1990s he and his colleagues discovered the endocannabinoid system, which regulates homeostasis“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 14 · confirmed
+- **c36** משולם היה חלוץ בחקר מערכת הקנבינואידים של הגוף, המייצרת כימיקלים דומים ל-THC לוויסות תיאבון, כאב ומערכת החיסון.
+  - ציטוט: „which produces chemicals similar to THC to help regulate appetite, manage pain and operate the immune system.“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 8 · confirmed
+- **c68** לפי משולם, אנאנדמיד מעולם לא ניתן לבני אדם כתרופה.
+  - ציטוט: „Anandamide has never been given to a human as a drug.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 20 · confirmed
+- **c67** לפי Discover, ניסויים בבני אדם לטיפול בספחת ובמחלת מעי דלקתית אמורים להתחיל בשנה שלאחר הראיון.
+  - ציטוט: „Trials in humans to treat psoriasis and inflammatory bowel disease are scheduled to begin next year.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 8 · confirmed
+- **c44** לפי מוזיאון עולם הקנאביס, משולם וצוותו זיהו וסינתזו מעל 100 תרכובות, ביניהן CBG ו-CBC.
+  - ציטוט: „identifying and synthesizing over 100 compounds, including cannabinoids like cannabigerol (CBG) and cannabichromene (CBC)“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 34 · confirmed
+- **c43** משולם היה הראשון שהציע ב-1998 את מושג "אפקט הפמליה".
+  - ציטוט: „Based on his research, Mechoulam was also the first to propose the concept of the so-called“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 40 · confirmed
+- **c41** ב-1993 פרסם משולם וצוותו ב-Nature ניתוח של אפר בקבר רומי מהמאה ה-4 של אישה צעירה שמתה בלידה.
+  - ציטוט: „In 1993, he and his team published a study in the journal Nature analyzing the ashes found in the 4th-century Roman tomb of a young woman who had died while giving birth.“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 28 · confirmed
+- **c42** הניתוח אישר את השערתו, ונתן את הראיה הפיזית הראשונה לשימוש בקנאביס במזרח התיכון הקדום.
+  - ציטוט: „An analysis showed his hunch was correct, providing the first ever physical evidence of the drug's use in the ancient Middle East.“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 30 · confirmed
+- **c11** משולם הפך לפרופסור מן המניין באוניברסיטה העברית ב-1972 ולפרופסור ליונל ג'ייקובסון לכימיה רפואית ב-1975.
+  - ציטוט: „Mechoulam became a full professor at Hebrew University in 1972 and was named the Lionel Jacobson Professor of Medicinal Chemistry in 1975“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 13 · confirmed
+- **c55** ב-1994 נבחר משולם לחבר באקדמיה הלאומית הישראלית למדעים ולרוח.
+  - ציטוט: „In 1994, he was elected to be a member of the Israel Academy of Sciences and Humanities.“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 11 · confirmed
+- **c56** משולם סייע להקים ב-2017 את המרכז הרב-תחומי לחקר הקנבינואידים באוניברסיטה העברית.
+  - ציטוט: „Mechoulam helped form The Hebrew University Multidisciplinary Center for Cannabinoid Research in 2017“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 5 · confirmed
+- **c60** לפי מוזיאון עולם הקנאביס, משולם פרסם כמעט 400 מאמרים מדעיים וקיבל כמה תארי כבוד.
+  - ציטוט: „Dr. Mechoulam has now published nearly 400 scientific articles and has been awarded several honorary degrees.“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 44 · confirmed
+- **c59** יום הולדתו ה-90 של משולם צוין בסימפוזיון בן ארבעה ימים בירושלים.
+  - ציטוט: „His 90th birthday was marked at a four-day symposium during the 31st International Cannabinoid Research Symposium“
+  - [Jerusalem Post, מרץ 2023](https://www.jpost.com/israel-news/article-734028) · שורה 17 · confirmed
+- **c3** משולם מת בגיל 92 בירושלים, לפי החברים האמריקאים של האוניברסיטה העברית.
+  - ציטוט: „Mechoulam, who was 92, died in Jerusalem early this month, according to American Friends of the Hebrew University.“
+  - [NPR, 27.3.2023](https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died) · שורה 11 · confirmed
+- **c4** לפי החברה הבינלאומית למחקר קנבינואידים, משולם הלך לעולמו בשלום ביום חמישי, 9 במרץ 2023, בביתו בירושלים.
+  - ציטוט: „Raphi passed away peacefully on Thursday, March 9th, 2023, in his Jerusalem home.“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 28 · confirmed
+- **c61** משולם נולד ב-5 בנובמבר 1930 ומת ב-9 במרץ 2023.
+  - ציטוט: „Dr. Raphael Mechoulam, cannabis and cannabinoids research pioneer (November 5, 1930–March 9, 2023)“
+  - [PubMed Central, מאמר הנצחה](https://pmc.ncbi.nlm.nih.gov/articles/PMC10288473/) · שורה 1 · confirmed
+- **c62** הלוויית משולם נקבעה ליום ראשון, 12 במרץ, בבית הלוויות הקהילתי בגבעת שאול בירושלים.
+  - ציטוט: „Services will be held on Sunday March 12 at 14:00 Israel time, at the Jerusalem Community Funeral Home, Givat Shaul, Jerusalem.“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 42 · confirmed
+- **c57** נשיא האוניברסיטה העברית אשר כהן אמר שרוב הידע האנושי והמדעי על קנאביס נצבר הודות לפרופ' משולם.
+  - ציטוט: „Most of the human and scientific knowledge about cannabis was accumulated thanks to Prof. Mechoulam“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 6 · confirmed
+- **c58** פרס משולם של החברה הבינלאומית למחקר קנבינואידים ב-2023 יהיה הפרס ה-24 הנישא בשמו.
+  - ציטוט: „The 2023 Mechoulam awardee will be the 24th award presented in his name.“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 40 · confirmed
+- **c45** משולם הצטער על כך שחוקי סמים מחמירים בארה"ב ובמקומות אחרים עצרו מחקר והרחיקו נגזרות קנאביס מהשוק.
+  - ציטוט: „he lamented that strict drug laws in the United States and elsewhere suppressed research and kept the derivatives of cannabis off the market“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 9 · confirmed
+- **c39** לפי משולם, האישור יכול היה להינתן 35 שנה קודם, והיה אפשר לעזור לאלפי ילדים.
+  - ציטוט: „Now, the approval could have been made 35 years ago, and we could have helped thousands of children.“
+  - [Discover Magazine, ראיון עם משולם](https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926) · שורה 15 · confirmed
+- **c66** לפי ג'רוזלם פוסט, מחקר קנאביס היה קל יותר לביצוע בישראל מאשר בארה"ב המגבילה יותר.
+  - ציטוט: „Still, cannabis research was easier to conduct in Israel than the more restrictive US.“
+  - [Jerusalem Post, מרץ 2023](https://www.jpost.com/israel-news/article-734028) · שורה 12 · confirmed
+- **c46** משולם אמר ל-New York Times ב-2017 שלישראל יש יותר ניסויים קליניים מאשר לארה"ב, וקרא לכך מגוחך.
+  - ציטוט: „Israel has more [clinical trials] than the United States at the moment, which is ridiculous.“
+  - [JTA, 10.3.2023](https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92) · שורה 10 · confirmed
+- **c50** לפי ריק דובלין, מטופלים ישראלים התלוננו על הבירוקרטיה במשרד הבריאות בנוגע לקנאביס רפואי.
+  - ציטוט: „he has also encountered many complaints from Israeli medical marijuana patients about the bureaucracy at the Ministry of Health.“
+  - [Algemeiner, 19.3.2015](https://www.algemeiner.com/2015/03/19/in-israel-medical-marijuana-research-far-from-stuck-in-the-weeds/) · שורה 25 · confirmed
+- **c52** לפי החברה הבינלאומית למחקר קנבינואידים, משולם קיבל את פרס הארווי ב-2019.
+  - ציטוט: „National Academy of Sciences Award in Chemical Sciences (2014) Harvey Prize (2019)“
+  - [International Cannabinoid Research Society, In Memoriam, מרץ 2023](https://www.icrs.com/in-memoriam-raphael-mechoulam) · שורה 27 · confirmed
+- **c54** לפי מוזיאון עולם הקנאביס, משולם זכה בפרס ישראל ובפרס הארווי ב-2020.
+  - ציטוט: „including the esteemed Israel Prize and Harvey Prize in 2020“
+  - [World of Cannabis Museum, Chemistry of Cannabinoids](https://worldofcannabis.museum/post/chemistry-of-cannabinoids) · שורה 44 · confirmed
+- **c64** משולם סיפר ל-JNS שהצוות קיבל חשיש לבנוני מהמשטרה, כי לא היה אז מריחואנה טרייה בישראל.
+  - ציטוט: „we got Lebanese hashish from the police, they were our suppliers, as there were no fresh marijuana in Israel at that time.“
+  - [Algemeiner, 19.3.2015](https://www.algemeiner.com/2015/03/19/in-israel-medical-marijuana-research-far-from-stuck-in-the-weeds/) · שורה 5 · confirmed
+- **c69** לפי טאבלט, ב-2019 משולם חקר תרכובות אנדוגניות הקשורות לאנאנדמיד, שגילה לפני יותר מ-20 שנה.
+  - ציטוט: „Mechoulam is currently investigating other endogenous compounds related to anandamide, the endocannabinoid he discovered more than 20 years ago“
+  - [Tablet Magazine, A Visit With Raphael Mechoulam](https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis) · שורה 35 · confirmed
+- **c71** לפי סקירה מדעית שפורסמה ב-PMC, אדמס בודד את ה-CBD כמוצק גבישי וקבע גם את הנוסחה המולקולרית שלו.
+  - ציטוט: „Adams isolated it as a crystalline solid and also determined its molecular formula.“
+  - [PMC review (PMC7891190) on the history of cannabidiol structure](https://pmc.ncbi.nlm.nih.gov/articles/PMC7891190) · שורה 12 · confirmed
+- **c-aud-20261127-1** יום הולדתו ה-90 צוין ב-2021 באירוע הסיום של הסימפוזיון הבינלאומי ה-31 לחקר קנבינואידים, שנערך באופן מקוון.
+  - ציטוט: „led the organizers to hold it virtually this year, also for the first time“
+  - [The Jerusalem Post, Father of cannabis celebrates 90th birthday at int'l cannabis conference, 2021-06-24](https://www.jpost.com/israel-news/father-of-cannabis-celebrates-90th-birthday-at-intl-cannabis-conference-671941) · audit 2026-11-27 · confirmed
+
+## מקורות (11)
+
+- **src1** International Cannabinoid Research Society, In Memoriam, מרץ 2023 · organisation · https://www.icrs.com/in-memoriam-raphael-mechoulam
+- **src2** JTA, 10.3.2023 · press · https://www.jta.org/2023/03/10/obituaries/raphael-mechoulam-israels-father-of-cannabis-research-dies-at-92
+- **src3** World of Cannabis Museum, Chemistry of Cannabinoids · reference · https://worldofcannabis.museum/post/chemistry-of-cannabinoids
+- **src5** Jerusalem Post, מרץ 2023 · press · https://www.jpost.com/israel-news/article-734028
+- **src6** Tablet Magazine, A Visit With Raphael Mechoulam · press · https://www.tabletmag.com/jewish-arts-and-culture/283486/raphael-mechoulam-israel-cannabis
+- **src7** NPR, 27.3.2023 · press · https://www.npr.org/2023/03/27/1166362081/raphael-mechoulam-cannabis-research-thc-died
+- **src8** Discover Magazine, ראיון עם משולם · press · https://www.discovermagazine.com/the-father-of-cannabis-research-on-the-untapped-potential-of-marijuana-as-40926
+- **src9** Algemeiner, 19.3.2015 · press · https://www.algemeiner.com/2015/03/19/in-israel-medical-marijuana-research-far-from-stuck-in-the-weeds/
+- **src10** PubMed Central, מאמר הנצחה · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC10288473/
+- **src11** PMC review (PMC7891190) on the history of cannabidiol structure · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC7891190
+- **src9001** The Jerusalem Post, Father of cannabis celebrates 90th birthday at int'l cannabis conference, 2021-06-24 · press · https://www.jpost.com/israel-news/father-of-cannabis-celebrates-90th-birthday-at-intl-cannabis-conference-671941
+
+## תמונות (9)
+
+- **m1** קשיש מרצה מאחורי דוכן של הסניף הישראלי של PDA; לפי תיאור Commons זהו רפאל משולם בכנס שנתי.
+  - מקור: https://commons.wikimedia.org/wiki/File:Raphael_Mechoulam_26122017.jpg · Wikimedia Commons · קרדיט: Sir Shurf · רישיון: CC BY-SA 4.0
+- **m2** דיוקן של רפאל משולם, לבוש חולצה כחולה, עומד מול מדף ספרים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Professor_Raphael_Mechoulam.jpg · Wikimedia Commons · קרדיט: en:User:Tzahy · רישיון: Attribution
+- **m3** נשיא המדינה ראובן ריבלין בתצלום קבוצתי עם חברי האקדמיה הלאומית הישראלית למדעים, ובהם רפאל משולם, ב-2015.
+  - מקור: https://commons.wikimedia.org/wiki/File:Presidents_of_the_Israel_Academy_of_Sciences_and_Humanities.jpg · Wikimedia Commons · קרדיט: Mark Neyman · רישיון: CC BY-SA 3.0
+- **m4** דיוקן בשחור-לבן של יחיאל גאוני, מעמיתיו של משולם במחקר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Yehiel_Gaoni.jpg · Wikimedia Commons · קרדיט: Israeli photographer · רישיון: CC BY-SA 4.0
+- **m5** מודל מולקולרי של ה-THC, המולקולה שבודדה במחקר.
+  - מקור: https://commons.wikimedia.org/wiki/File:Delta-9-tetrahydrocannabinol-from-tosylate-xtal-3D-balls.png · Wikimedia Commons · קרדיט: Ben Mills · רישיון: Public domain
+- **m6** שרטוט כימי של מבנה המולקולה דלתא-9-טטרהידרוקנבינול (THC).
+  - מקור: https://commons.wikimedia.org/wiki/File:Delta-9-tetrahydrocannabinol.png · Wikimedia Commons · קרדיט: No machine-readable author provided. Cacycle assumed (based on copyright claims). · רישיון: CC BY-SA 3.0
+- **m13** רפאל משולם (משמאל) ולומיר הנוש בתצלום בחוץ, לפני קיר אבן ועצים.
+  - מקור: https://commons.wikimedia.org/wiki/File:Mech_Han.jpg · Wikimedia Commons · קרדיט: Valery Dembitsky · רישיון: Public domain
+- **m14** קיר שמות אבן ושביל גינה במרכז המבקרים של מכון ויצמן למדע ברחובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:120303_weizmann_institute_PikiWiki_Israel.jpg · Wikimedia Commons · קרדיט: israel zeller ישראל זלר · רישיון: CC BY 2.5
+- **m16** שבילים, גינות ומזרקה בקמפוס מכון ויצמן למדע ברחובות.
+  - מקור: https://commons.wikimedia.org/wiki/File:Gardens_and_Buildings_at_the_Weizmann_Institute_of_Science_IMG_8811.JPG · Wikimedia Commons · קרדיט: Deror_avi · רישיון: CC BY-SA 4.0
+
+## סרטונים (5)
+
+- **m7** ראיון מלא עם רפאל משולם מיולי 2018, שצולם לסרט התיעודי "CBD Nation", על הקריירה שלו ועל גילוייו. · https://www.youtube.com/watch?v=0zznpj5iIT0 · David Jakubovic
+- **m8** סרט תיעודי "The Scientist" על חייו של משולם, מילדותו בבולגריה ועד מחקריו. · https://www.youtube.com/watch?v=csbJnBKqwIw · Fundacion CANNA
+- **m9** ראיון עם פרופ' רפי משולם, שבו הוא מספר איך נסע למשטרה וקיבל חמישה קילו חשיש. · https://www.youtube.com/watch?v=OJv9IiG7rpA · YouTube
+- **m10** פרק בפודקאסט The Cannabis Conversation, בראיון עם משולם, "אבי מחקר הקנאביס". · https://www.youtube.com/watch?v=MW8GDs89AU4 · The Cannabis Conversation
+- **m11** ראיון מלא עם פרופ' רפאל משולם על קנאביס רפואי, מטעם Live Doctors. · https://www.youtube.com/watch?v=sD1ZF0dE5nw · Live Doctors
+
+## מחלוקות (2)
+
+- באיזו שנה קיבל משולם את פרס הארווי?
+  - לפי החברה הבינלאומית למחקר קנבינואידים, ב-2019 ‹c52›
+  - לפי מוזיאון עולם הקנאביס, ב-2020 ‹c54›
+- איזה סוג חשיש קיבל משולם מהמשטרה?
+  - לפי מוזיאון עולם הקנאביס, חשיש מרוקאי שנתפס בהברחה מלבנון ‹c18›
+  - משולם סיפר ל-JNS שהצוות קיבל מהמשטרה חשיש לבנוני ‹c64›
+
+## מה לא נמצא
+
+- משולם לקח הביתה אבקת THC טהורה והזמין חברים לעוגה, שחלק מפרוסותיה הכילו 10 מ"ג THC; ההשפעות על כל אחד מהם היו שונות, אך כמעט לא היה ספק שזוהה החומר הנכון.
+
+## הערות מהדרך
+
+- מחלוקת d4 יושבה (settle 24.11): מי בודד לראשונה את ה-CBD? · https://pmc.ncbi.nlm.nih.gov/articles/PMC7891190
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- המקור לא נפתח בהורדה: https://www.chemistry.org.il/wp-content/uploads/2023/03/Raphael-Mechoulam-ZL.pdf
+- המקור לא נפתח בהורדה: https://www.bfhu.org/2023/03/14/hebrew-universitys-father-of-cannabis-research-dies-at-92/
+- המקור לא נפתח בהורדה: https://www.worldofcannabis.museum/amp/tdich-4-1-1964-thc-discovery
+- מחלוקת שנרשמה במחקר: מקום העבודה: חלק מהמקורות מציינים את מכון ויצמן ברחובות, אחרים את האוניברסיטה העברית; מאמר 1970 מציין את שניהם
+- מחלוקת שנרשמה במחקר: חלק מהמקורות מציינים גם את חביב אדרי כשותף למחקר, בעוד המאמר ב-JACS הוא של גאוני ומשולם בלבד
+- מחלוקת שנרשמה במחקר: סיפורים פופולריים (כגון עוגת החשיש) אינם מתועדים היטב
+- מחלוקת שנרשמה במחקר: המושג 'בידוד לראשונה' יכול להיות שנוי: THC בודד בצורה טהורה ופורסם מבנהו ב-1964, אך עבודות קודמות בעולם (למשל אדמס) בודדו CBD ו-CBN

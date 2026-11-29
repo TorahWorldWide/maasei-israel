@@ -826,9 +826,10 @@
  ],
  "unknowns": [
   {
-   "text": "According to the Jewish Press, South African President Paul Kruger funded an enterprise at its beginning and permitted an ambulance corps to use the Magen David as its emblem, but the sources here do not explain how this relates to MDA in the Land of Israel",
+   "text": "According to the Jewish Press, the red Magen David was first used as a symbol of medical aid during the Anglo-Boer War in South Africa (1899–1902), by an ambulance corps that Ben Zion Aaron founded in Johannesburg. South African President Paul Kruger gave the venture its first funding and let the corps use the Magen David as its emblem instead of the red cross",
    "claims": [
-    "c22"
+    "c22",
+    "c-aud-20261129-1"
    ]
   }
  ],
@@ -1451,6 +1452,15 @@
    "source": "src13",
    "quote": "In 2021, more than 2.7 million calls were fielded.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי Jewish Press, השימוש הראשון במגן דוד אדום כסמל לעזרה רפואית היה במלחמת הבורים בדרום אפריקה (1899–1902), בחיל אמבולנסים שהקים בן ציון אהרון ביוהנסבורג. נשיא דרום אפריקה פאול קרוגר מימן את המיזם בראשיתו והתיר לחיל להשתמש במגן דוד כסמל במקום הצלב האדום",
+   "source": "src2",
+   "quote": "when it was used by the Ambulance Corps founded by Ben Zion Aaron in Johannesburg as a first-aid corps to assist the Boer forces",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

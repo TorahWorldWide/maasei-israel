@@ -7,9 +7,10 @@
  "title": "Operation On Wings of Eagles – Bringing the Jews of Yemen to Israel",
  "trailer": [
   {
-   "text": "Operation Magic Carpet was a joint venture of the Israeli government, the American Jewish Joint Distribution Committee and the Jewish Agency.",
+   "text": "Operation On Wings of Eagles, better known by its nickname Operation Magic Carpet, was a joint venture of the Israeli government, the American Jewish Joint Distribution Committee and the Jewish Agency.",
    "claims": [
-    "c27"
+    "c27",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -270,9 +271,10 @@
       ]
      },
      {
-      "text": "James Wooten raised $50,000 by borrowing it from a travel agency associated with JDC.",
+      "text": "JDC turned to Alaska Airlines. Setting up the charter required at least $50,000, cash the airline did not have, and its president, James Wooten, raised it by borrowing from a travel agency associated with JDC.",
       "claims": [
-       "c31"
+       "c31",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1501,6 +1503,24 @@
    "quote": "This dramatic operation was run by the Jewish Agency with assistance from the American Joint Distribution Committee.",
    "status": "confirmed",
    "locator": "שורה 8"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "מבצע על כנפי נשרים, המוכר יותר בכינויו מבצע שטיח הקסמים, היה מיזם משותף של ממשלת ישראל, הג'וינט האמריקני והסוכנות היהודית.",
+   "source": "src6",
+   "quote": "more popularly known by its nickname, Operation Magic Carpet",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "הג'וינט פנה לאלסקה איירליינס. להקמת טיסות השכר נדרשו לפחות 50,000 דולר, כסף שלחברה לא היה, ונשיאה ג'יימס ווטן גייס אותו בהלוואה מסוכנות נסיעות הקשורה לג'וינט.",
+   "source": "src6",
+   "quote": "It would take at least $50,000 to set up the charter, cash that the Airline did not have.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

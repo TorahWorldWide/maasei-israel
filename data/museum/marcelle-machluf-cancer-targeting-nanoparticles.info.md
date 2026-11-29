@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (58)
+## עובדות (60)
 
 - **c7** פרופ' מרסל מכלוף היא חוקרת בטכניון, ולפי הטכניון היא חוקרת בעלת שם עולמי בתחומי הובלת תרופות, טיפול גנטי, תרפיה תאית והנדסת רקמות.
   - ציטוט: „Prof. Marcelle Machluf is a world-renowned researcher in the fields of drug delivery, gene therapy, cell therapy and tissue engineering.“
@@ -180,6 +180,12 @@
 - **c-aud-20261128-2** הפטנט על ליפוזומים מקרומי תאים (מכלוף וברונשטיין): תאריך קדימות 27 באוגוסט 2009
   - ציטוט: „2009-08-27“
   - [Google Patents, EP2470164, Liposomal compositions and uses of same](https://patents.google.com/patent/EP2470164) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.
+  - ציטוט: „Machluf began the research that led to NanoGhost in 2010 in her Technion lab“
+  - [Calcalist CTech, 2021, NanoGhost](https://www.calcalistech.com/ctech/articles/0,7340,L-3910667,00.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.
+  - ציטוט: „one of the leading bioengineers in Israel and the faculty dean of Biotechnology & Food Engineering at the Technion-Israel Institute of Technology“
+  - [Times of Israel, על חברת NanoGhost וגיוס ההון](https://www.timesofisrael.com/ghost-cell-startup-that-targets-deadliest-cancers-gets-funding-boost/) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -227,7 +233,7 @@
 
 ## הערות מהדרך
 
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/23786263/
 - המקור לא נפתח בהורדה: https://t3.technion.ac.il/researcher/machluf-marcelle/
 - מחלוקת שנרשמה במחקר: לא נמצא מקור שמאשר שהמחקר נוסה בבני אדם: הוא נותר פרה-קליני (בעכברים). לכן יש להיזהר בניסוח תוצאות לאנשים.

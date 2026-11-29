@@ -393,9 +393,10 @@
       ]
      },
      {
-      "text": "במשך חודש עבדו השניים, ובן-גוריון אז בן 70, על חיזוק הגוף ועל תנועות ההכנה לעמידת ראש.",
+      "text": "באחד המפגשים פלט בן-גוריון שמעולם, אפילו בילדותו, לא הצליח לעמוד על הראש. פלדנקרייז לא התעלם מההערה ובנה תוכנית: במשך חודש עבדו השניים, ובן-גוריון אז בן 70, על חיזוק הגוף ועל תנועות ההכנה לעמידת ראש.",
       "claims": [
-       "c34"
+       "c34",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1450,6 +1451,15 @@
    "quote": "I'm left to come to the opinion that the Feldenkrais method borders on quackery.",
    "status": "confirmed",
    "locator": "שורה 18"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "באחד המפגשים פלט בן-גוריון שמעולם, אפילו בילדותו, לא הצליח לעמוד על הראש. פלדנקרייז לא התעלם מההערה ובנה תוכנית: במשך חודש עבדו השניים, ובן-גוריון אז בן 70, על חיזוק הגוף ועל תנועות ההכנה לעמידת ראש.",
+   "source": "src6",
+   "quote": "let slip that he had never been able to stand on his head, even as a child",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

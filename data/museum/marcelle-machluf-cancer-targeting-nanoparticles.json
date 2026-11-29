@@ -7,10 +7,11 @@
  "title": "פרופ' מרסל מכלוף מהטכניון פיתחה \"ננו-גוסטס\" שמובילים טיפול ישירות אל תאי הסרטן",
  "trailer": [
   {
-   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי, ולפי טיימס אוף ישראל היא דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
+   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
    "claims": [
     "c7",
-    "c9"
+    "c9",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -194,9 +195,10 @@
    "paragraphs": [
     [
      {
-      "text": "לפי הכתבה, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
+      "text": "לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
       "claims": [
-       "c36"
+       "c36",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1094,6 +1096,24 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
+   "source": "src4",
+   "quote": "Machluf began the research that led to NanoGhost in 2010 in her Technion lab",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
+   "source": "src2",
+   "quote": "one of the leading bioengineers in Israel and the faculty dean of Biotechnology & Food Engineering at the Technion-Israel Institute of Technology",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

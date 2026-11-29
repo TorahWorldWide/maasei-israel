@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (80)
+## עובדות (81)
 
 - **c61** לפי GoodTherapy, פלדנקרייז היה פיזיקאי ישראלי שיישם את לימודי הפיזיקה בתחום הפסיכולוגיה.
   - ציטוט: „Moshe Feldenkrais was an Israeli physicist who applied the study of physics to the field of psychology.“
@@ -246,6 +246,9 @@
 - **c93** דיוויד גורסקי כתב שהשיטה דומה לריפוי באמונה ו"גובלת בשרלטנות".
   - ציטוט: „I'm left to come to the opinion that the Feldenkrais method borders on quackery.“
   - [Respectful Insolence (David Gorski): M.D. Anderson enters the blogosphere--and goes woo](https://www.respectfulinsolence.com/2009/08/05/md-anderson-enters-the-blogosphere-and-g/) · שורה 18 · confirmed
+- **c-aud-20261129-1** באחד המפגשים פלט בן-גוריון שמעולם, אפילו בילדותו, לא הצליח לעמוד על הראש. פלדנקרייז לא התעלם מההערה ובנה תוכנית: במשך חודש עבדו השניים, ובן-גוריון אז בן 70, על חיזוק הגוף ועל תנועות ההכנה לעמידת ראש.
+  - ציטוט: „let slip that he had never been able to stand on his head, even as a child“
+  - [National Library of Israel blog, Feldenkrais and Ben-Gurion](https://blog.nli.org.il/en/feldenkrais_ben-gurion) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -361,6 +364,7 @@
 
 ## הערות מהדרך
 
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: דרגות החגורה השחורה בג'ודו ותאריכיהן שונים בין מקורות (1936 מול 1938 לדרגה שנייה)
 - מחלוקת שנרשמה במחקר: יעילות השיטה שנויה במחלוקת מדעית: מחקרים מסוימים מצאו תועלת מוגבלת והשיטה מוגדרת בחלק מהמקורות כרפואה משלימה
 - מחלוקת שנרשמה במחקר: לא אימתתי במקור ראשוני ששיטתו נקראה במקור 'מבוססת על קשר גוף-נפש', והניסוח משתנה בין המקורות

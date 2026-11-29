@@ -377,7 +377,9 @@
    "disagreements": [
     "d6",
     "d3",
-    "d9005"
+    "d9005",
+    "d9006",
+    "d9007"
    ]
   },
   {
@@ -513,10 +515,11 @@
     ],
     [
      {
-      "text": "ב-1656 עמד במרכז העניין הסוחר אנטוניו רודריגס רובלס.",
+      "text": "לפי ה-Jewish Press, ב-1656, אחרי פרוץ המלחמה עם ספרד, הוחרם רכושו של הסוחר אנטוניו רודריגס רובלס כרכוש של נתין אויב, והוא זכה בפטור בטענה שאינו ספרדי אלא פורטוגלי \"מהאומה העברית\".",
       "claims": [
        "c58",
-       "c59"
+       "c59",
+       "c-aud-20261129-6"
       ]
      },
      {
@@ -852,6 +855,48 @@
      "says": "לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, ושר בפטיסטי יצא לקבל ממנו את הספרים",
      "claims": [
       "c-aud-20261128-10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9006",
+   "question": "האם מנשה הציג בעצמו את \"Humble Addresses\" בפני מועצת המדינה בסוף אוקטובר 1655?",
+   "versions": [
+    {
+     "says": "לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, וכומר בפטיסטי יצא לקבל ממנו את הספרים",
+     "claims": [
+      "c-aud-20261129-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9007",
+   "question": "מתי פורסם \"Humble Addresses\", הפנייה של מנשה לקרומוול?",
+   "versions": [
+    {
+     "says": "לפי ספריית אוניברסיטת לידס: פורסם לראשונה באמסטרדם ב-1651 והודפס מחדש בלונדון ב-1655",
+     "claims": [
+      "c-aud-20261129-3"
+     ]
+    },
+    {
+     "says": "לפי ראבון: החיבור פורסם ב-1655",
+     "claims": [
+      "c-aud-20261129-4"
+     ]
+    },
+    {
+     "says": "לפי ההיסטוריון אריאל חסיון: חיבור שנכתב זמן קצר לפני כן, ופנה ללורד פרוטקטור (1655)",
+     "claims": [
+      "c-aud-20261129-5"
      ]
     }
    ]
@@ -1582,6 +1627,60 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול",
+   "source": "src2",
+   "quote": "he presented this pamphlet in person to the Council of State at Whitehall",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, וכומר בפטיסטי יצא לקבל ממנו את הספרים",
+   "source": "src9004",
+   "quote": "At the end of October Menasseh waited outside the door as the Council of State",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי ספריית אוניברסיטת לידס: פורסם לראשונה באמסטרדם ב-1651 והודפס מחדש בלונדון ב-1655",
+   "source": "src8",
+   "quote": "petition was originally published in Amsterdam in 1651",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "לפי ראבון: החיבור פורסם ב-1655",
+   "source": "src2",
+   "quote": "Humble Addresses (1655)",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-5",
+   "text": "לפי ההיסטוריון אריאל חסיון: חיבור שנכתב זמן קצר לפני כן, ופנה ללורד פרוטקטור (1655)",
+   "source": "src9004",
+   "quote": "Among these books was probably a recently written work arguing the case for Jewish readmission",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-6",
+   "text": "לפי ה-Jewish Press, ב-1656, אחרי פרוץ המלחמה עם ספרד, הוחרם רכושו של הסוחר אנטוניו רודריגס רובלס כרכוש של נתין אויב, והוא זכה בפטור בטענה שאינו ספרדי אלא פורטוגלי \"מהאומה העברית\".",
+   "source": "src3",
+   "quote": "When his property was seized as that of an enemy alien after the outbreak of war with Spain in 1656, he successfully obtained an exemption",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

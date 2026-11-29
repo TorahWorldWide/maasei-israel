@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (89)
+## עובדות (95)
 
 - **c6** מנשה בן ישראל (1604–1657) היה רב יהודי, חוקר, פילוסוף, דיפלומט ומדפיס עברית.
   - ציטוט: „Menasseh ben Israel, rabbi, scholar, philosopher, diplomat and Hebrew printer, 1604-1657“
@@ -273,6 +273,24 @@
 - **c-aud-20261128-10** לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, ושר בפטיסטי יצא לקבל ממנו את הספרים
   - ציטוט: „At the end of October Menasseh waited outside the door as the Council of State“
   - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול
+  - ציטוט: „he presented this pamphlet in person to the Council of State at Whitehall“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, וכומר בפטיסטי יצא לקבל ממנו את הספרים
+  - ציטוט: „At the end of October Menasseh waited outside the door as the Council of State“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי ספריית אוניברסיטת לידס: פורסם לראשונה באמסטרדם ב-1651 והודפס מחדש בלונדון ב-1655
+  - ציטוט: „petition was originally published in Amsterdam in 1651“
+  - [Leeds University Library Special Collections, Short demurrer to the Jewes long discontinued remitter](https://library.leeds.ac.uk/special-collections/view/1205) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-4** לפי ראבון: החיבור פורסם ב-1655
+  - ציטוט: „Humble Addresses (1655)“
+  - [CDAMM, Menasseh ben Israel](https://www.cdamm.org/assets/articlePDFs/28728-menasseh-ben-israel.pdf) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-5** לפי ההיסטוריון אריאל חסיון: חיבור שנכתב זמן קצר לפני כן, ופנה ללורד פרוטקטור (1655)
+  - ציטוט: „Among these books was probably a recently written work arguing the case for Jewish readmission“
+  - [Ariel Hessayon, From Expulsion (1290) to Readmission (1656): Jews in England, JewishGen JCR-UK, 2006](https://www.jewishgen.org/jcr-uk/england/articles/1290_to_1656.htm) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-6** לפי ה-Jewish Press, ב-1656, אחרי פרוץ המלחמה עם ספרד, הוחרם רכושו של הסוחר אנטוניו רודריגס רובלס כרכוש של נתין אויב, והוא זכה בפטור בטענה שאינו ספרדי אלא פורטוגלי "מהאומה העברית".
+  - ציטוט: „When his property was seized as that of an enemy alien after the outbreak of war with Spain in 1656, he successfully obtained an exemption“
+  - [The Jewish Press, Rabbi Menashe ben Israel: the Chacham who opened England to Jews](https://jewishpress.com/rabbi-menashe-ben-israel-the-chacham-who-opened-england-to-jews/) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -325,7 +343,7 @@
 - **m16** סרטון על הרב מאמסטרדם ששכנע את אוליבר קרומוול. · https://www.youtube.com/watch?v=f_GWNkrWc_I · YouTube
 - **m17** סרטון על המהפכה הפרוטסטנטית באנגליה ועל פתיחת אנגליה מחדש ליהודים. · https://www.youtube.com/watch?v=yQPHH28eUdQ · YouTube
 
-## מחלוקות (10)
+## מחלוקות (12)
 
 - מתי הגיעו מכתבי ג'ון דיורי?
   - לפי ראבון: שני מכתבים הגיעו בסוף 1648 ‹c20›
@@ -358,6 +376,13 @@
 - האם מנשה הציג בעצמו את "Humble Addresses" בפני מועצת המדינה בסוף אוקטובר 1655?
   - לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול ‹c-aud-20261128-9›
   - לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, ושר בפטיסטי יצא לקבל ממנו את הספרים ‹c-aud-20261128-10›
+- האם מנשה הציג בעצמו את "Humble Addresses" בפני מועצת המדינה בסוף אוקטובר 1655?
+  - לפי ראבון: ב-31 באוקטובר 1655 הציג את החיבור בעצמו בפני המועצה בווייטהול ‹c-aud-20261129-1›
+  - לפי ההיסטוריון אריאל חסיון: מנשה המתין מחוץ לדלת, וכומר בפטיסטי יצא לקבל ממנו את הספרים ‹c-aud-20261129-2›
+- מתי פורסם "Humble Addresses", הפנייה של מנשה לקרומוול?
+  - לפי ספריית אוניברסיטת לידס: פורסם לראשונה באמסטרדם ב-1651 והודפס מחדש בלונדון ב-1655 ‹c-aud-20261129-3›
+  - לפי ראבון: החיבור פורסם ב-1655 ‹c-aud-20261129-4›
+  - לפי ההיסטוריון אריאל חסיון: חיבור שנכתב זמן קצר לפני כן, ופנה ללורד פרוטקטור (1655) ‹c-aud-20261129-5›
 
 ## מה לא נמצא
 
@@ -365,7 +390,7 @@
 
 ## הערות מהדרך
 
-- 12 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 18 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Menasseh_ben_Israel
 - המקור לא נפתח בהורדה: https://oajournals.fupress.net/index.php/cromohs/article/download/16492/14952?inline=1
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/%D7%A8%D7%91%D7%99_%D7%9E%D7%A0%D7%A9%D7%94_%D7%91%D7%9F_%D7%99%D7%A9%D7%A8%D7%90%D7%9C

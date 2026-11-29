@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (73)
+## עובדות (75)
 
 - **c27** לפי ג'רוזלם פוסט, המבצע נעשה במיזם משותף של ממשלת ישראל, הג'וינט האמריקני והסוכנות היהודית.
   - ציטוט: „The operation was done via a joint venture of the Israeli government, the American Jewish Joint Distribution Committee, and the Jewish Agency.“
@@ -225,6 +225,12 @@
 - **c24** לפי האנציקלופדיה, המבצע נוהל בידי הסוכנות היהודית בסיוע הג'וינט האמריקני.
   - ציטוט: „This dramatic operation was run by the Jewish Agency with assistance from the American Joint Distribution Committee.“
   - [Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com](https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation) · שורה 8 · confirmed
+- **c-aud-20261129-1** מבצע על כנפי נשרים, המוכר יותר בכינויו מבצע שטיח הקסמים, היה מיזם משותף של ממשלת ישראל, הג'וינט האמריקני והסוכנות היהודית.
+  - ציטוט: „more popularly known by its nickname, Operation Magic Carpet“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** הג'וינט פנה לאלסקה איירליינס. להקמת טיסות השכר נדרשו לפחות 50,000 דולר, כסף שלחברה לא היה, ונשיאה ג'יימס ווטן גייס אותו בהלוואה מסוכנות נסיעות הקשורה לג'וינט.
+  - ציטוט: „It would take at least $50,000 to set up the charter, cash that the Airline did not have.“
+  - [Aish.com, Alaska Airlines and the Jews of Yemen](https://aish.com/alaska-airlines-and-the-jews-of-yemen/) · audit 2026-11-29 · confirmed
 
 ## מקורות (14)
 
@@ -385,6 +391,7 @@
 
 ## הערות מהדרך
 
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: תחילת המבצע: דצמבר 1948 לפי הג'וינט ו-Encyclopedia Judaica, ויוני 1949 לפי חלק מהמקורות, שמתייחסים לשלב העיקרי.
 - מחלוקת שנרשמה במחקר: מספר העולים: כ-43,000 (הסוכנות ו-Encyclopedia Judaica), כ-46,600 (נתוני הג'וינט לפי טיסות), 48,818 (אלסקה) וכ-49,000 (הג'וינט ואלסקה), וכ-50,000 אם כוללים עולים שאינם מתימן.
 - מחלוקת שנרשמה במחקר: מידת ההצלחה: מחקר ביקורתי (Israel Studies, 2011) טוען שהסבל והקורבנות במחנות ובדרך נבעו בעיקר מכשלי הארגון של הג'וינט ושל ישראל, ושהמבצע הפך למיתוס.

@@ -863,9 +863,10 @@
      ]
     },
     {
-     "says": "מאמר של אנשי הצוות (לוי, מרין ואחרים): רק מטופלים שהועברו למוסד רפואי אחר קיבלו סיכום שחרור מודפס ודיסק ובו בדיקות ההדמיה שלהם",
+     "says": "מאמר של אנשי הצוות (לוי, מרין ואחרים): כל מטופל שהועבר למוסד רפואי אחר קיבל סיכום שחרור מודפס, חתום בידי הרופא המטפל, ודיסק ובו בדיקות ההדמיה שלו",
      "claims": [
-      "c-aud-20261127-2"
+      "c-aud-20261127-2",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1579,6 +1580,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "מאמר של אנשי הצוות (לוי, מרין ואחרים): כל מטופל שהועבר למוסד רפואי אחר קיבל סיכום שחרור מודפס, חתום בידי הרופא המטפל, ודיסק ובו בדיקות ההדמיה שלו",
+   "source": "src1",
+   "quote": "Each patient who was discharged to another medical facility had been issued a printed discharge summary signed by their attending physician as well as a CD ROM containing their imaging studies.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

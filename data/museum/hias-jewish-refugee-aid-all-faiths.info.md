@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (68)
+## עובדות (71)
 
 - **c6** HIAS מגדירה את עצמה ארגון הומניטרי יהודי בינלאומי שהתמודד עם אתגרים קשים רבים העומדים בפני עקורים לאורך תולדותיה.
   - ציטוט: „We’re an international Jewish humanitarian organization that has confronted and overcome many formidable challenges facing displaced people throughout our history.“
@@ -210,8 +210,17 @@
 - **c-aud-20261127-7** הם התיישבו ב-150 קהילות ב-38 מדינות בארצות הברית.
   - ציטוט: „HIAS found new homes for 3,600 in 150 communities in 38 states.“
   - [Center for Jewish History, HIAS Timeline](https://libguides.cjh.org/HIAS/Timeline) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי מארק הטפילד, 22 עובדי HIAS נספו במלחמה בזמן מילוי תפקידם.
+  - ציטוט: „Twenty-two HIAS employees perished during the war in the line of duty.“
+  - [UNHCR, Q&A: HIAS marks 130 years protecting the persecuted, 2011](https://www.unhcr.org/en-us/news/latest/2011/2/4d4ab6556/qa-jewish-agency-marks-130-years-protecting-persecuted.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי Religion News Service, רוברט בואורס, האיש שהואשם בירי, כתב לכאורה ברשתות החברתיות שהוא "מעריך" את רשימת בתי הכנסת ש-HIAS פרסמה כמשתתפים באירוע.
+  - ציטוט: „But Robert Bowers, the man accused of gunning down 11 congregants“
+  - [Religion News Service, 29.10.2018](https://religionnews.com/2018/10/29/pittsburgh-suspects-hatred-of-jews-hias-part-of-larger-anti-immigrant-surge/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע למבקשי מקלט מאוקראינה.
+  - ציטוט: „The following year, HIAS entered into its first partnership in decades with the UN High Commissioner for Refugees, to assist asylum seekers from Ukraine.“
+  - [HIAS, Our History](https://hias.org/who/our-history/) · audit 2026-11-29 · confirmed
 
-## מקורות (12)
+## מקורות (13)
 
 - **src1** HIAS, Our History · organisation · https://www.hias.org/history
 - **src2** HIAS, Who We Are · organisation · https://hias.org/who/
@@ -225,6 +234,7 @@
 - **src11** JTA: Google’s Brin gives $1 million to HIAS · press · https://www.jta.org/2009/10/25/lifestyle/googles-brin-gives-1-million-to-hias
 - **src12** JTA: JDL stages protests at HIAS, Jewish Agency offices claiming lack of action to rescue Falashas (9 September 1981) · press · https://www.jta.org/archive/jdl-stages-protests-at-hias-jewish-agency-offices-claiming-lack-of-action-to-rescue-falashas
 - **src9001** HIAS, Moving Towards Refugee Inclusion in Ukraine · organisation · https://hias.org/?p=19843
+- **src9002** HIAS, Our History · organisation · https://hias.org/who/our-history/
 
 ## תמונות (11)
 
@@ -286,14 +296,14 @@
 
 ## מה לא נמצא
 
-- לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע למבקשי מקלט באוקראינה.
+- לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו"ם לפליטים, כדי לסייע למבקשי מקלט מאוקראינה.
 - לפי HIAS, מאז אפריל 2023 חצו יותר ממיליון סודאנים לצ'אד, ו-HIAS ממשיכה לספק שירותים לפליטים ברחבי המדינה.
 
 ## הערות מהדרך
 
 - הערת האתר בדף: HIAS נוסד בניו יורק ב-1881 כדי לעזור ליהודים שברחו מפוגרומים ומעוני במזרח אירופה. היום אותו ארגון עוזר לפליטים בלי קשר לדת, ללאום או למוצא. בשנת 2025 קלט בארה"ב 3,729 פליטים, ובהם 1,545 מאפגניסטן. ב-2019 תבע HIAS, יחד עם שני ארגוני קליטה נוספים, את ממשל טראמפ על צו נשיאותי 13888, שנתן למדינות ולרשויות מקומיות זכות וטו על קליטת פליטים. בינואר 2020 שופט פדרלי במרילנד עצר את הצו. מהימין תוקפים את הארגון בגלל זה. ב-2024 אמר סטיב באנון, לשעבר יועץ של טראמפ, שארגונים כמו HIAS נמצאים שם כדי להחריף את "הפלישה" בגבול הדרומי. הצלת היהודים מהפוגרומים היא המעשה שבגללו הארגון באתר. הפעילות הפוליטית שלו היום שנויה במחלוקת, ואנחנו לא מאמצים אותה.
 - אזהרת מקורות: only 2 official/court/press/book sources
-- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.philanthropyroundtable.org/almanac/rescuing-refugees/
 - מחלוקת שנרשמה במחקר: תאריך ההקמה: HIAS מציג 1881, ואילו חוקרים מצביעים על ארגוני קודמים, והתאגדות רשמית ב-1902–1903 לפי חלק מהמקורות.
 - מחלוקת שנרשמה במחקר: Hebrew Emigrant Aid Society הוא ארגון נפרד שהוקם גם הוא ב-27.11.1881, ואין לבלבל בינו לבין HIAS.

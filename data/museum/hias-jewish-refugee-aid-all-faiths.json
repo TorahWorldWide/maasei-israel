@@ -248,9 +248,10 @@
     ],
     [
      {
-      "text": "מארק הטפילד: 22 עובדים",
+      "text": "לפי מארק הטפילד, 22 עובדי HIAS נספו במלחמה בזמן מילוי תפקידם.",
       "claims": [
-       "c25"
+       "c25",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -499,9 +500,10 @@
       ]
      },
      {
-      "text": "לפי Religion News Service, בואורס כתב לכאורה שהוא \"מעריך\" את רשימת בתי הכנסת ש-HIAS פרסמה כמשתתפים באירוע.",
+      "text": "לפי Religion News Service, רוברט בואורס, האיש שהואשם בירי, כתב לכאורה ברשתות החברתיות שהוא \"מעריך\" את רשימת בתי הכנסת ש-HIAS פרסמה כמשתתפים באירוע.",
       "claims": [
-       "c53"
+       "c53",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -699,10 +701,11 @@
  ],
  "unknowns": [
   {
-   "text": "לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו\"ם לפליטים, כדי לסייע למבקשי מקלט באוקראינה.",
+   "text": "לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו\"ם לפליטים, כדי לסייע למבקשי מקלט מאוקראינה.",
    "claims": [
     "c42",
-    "c-aud-20261127-5"
+    "c-aud-20261127-5",
+    "c-aud-20261129-3"
    ]
   },
   {
@@ -1263,6 +1266,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי מארק הטפילד, 22 עובדי HIAS נספו במלחמה בזמן מילוי תפקידם.",
+   "source": "src6",
+   "quote": "Twenty-two HIAS employees perished during the war in the line of duty.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי Religion News Service, רוברט בואורס, האיש שהואשם בירי, כתב לכאורה ברשתות החברתיות שהוא \"מעריך\" את רשימת בתי הכנסת ש-HIAS פרסמה כמשתתפים באירוע.",
+   "source": "src8",
+   "quote": "But Robert Bowers, the man accused of gunning down 11 congregants",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי HIAS, הפעילות בקניה נפתחה ב-2002, ובשנה שלאחר מכן יצר הארגון את שותפותו הראשונה מזה עשורים עם נציבות האו\"ם לפליטים, כדי לסייע למבקשי מקלט מאוקראינה.",
+   "source": "src9002",
+   "quote": "The following year, HIAS entered into its first partnership in decades with the UN High Commissioner for Refugees, to assist asylum seekers from Ukraine.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1338,6 +1368,13 @@
    "url": "https://hias.org/?p=19843",
    "kind": "organisation",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9002",
+   "label": "HIAS, Our History",
+   "url": "https://hias.org/who/our-history/",
+   "kind": "organisation",
+   "date": "2026-11-29"
   }
  ],
  "media": [

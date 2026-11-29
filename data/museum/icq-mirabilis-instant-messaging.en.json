@@ -4,7 +4,7 @@
  "deed": "ICQ — ארבעה ישראלים והמסרים המיידיים",
  "canonical_type": "team-invention",
  "year": "1996",
- "title": "Four young Israelis built ICQ, the instant messaging software, and sold it to AOL",
+ "title": "Four young Israelis built ICQ, the instant messaging software, and AOL bought it",
  "trailer": [
   {
    "text": "ICQ, software that made it possible to know at any moment whether friends were connected to the Web and free for a chat, was created in 1996 by Mirabilis, an Israeli software company.",
@@ -187,9 +187,10 @@
       ]
      },
      {
-      "text": "According to Vigiser, even before the move to the United States, which was meant for further development, the team had a working product after four months of working in secret, almost underground.",
+      "text": "According to Vigiser, after four months of working in secret, almost underground, the team had a working product.",
       "claims": [
-       "c19"
+       "c19",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -689,9 +690,10 @@
    "question": "How much was the additional sum, beyond $287 million?",
    "versions": [
     {
-     "says": "Globes, in the same article: an additional $120 million",
+     "says": "Globes, in the same article: $127 million based on company performance in the subtitle, but an additional $120 million in the body",
      "claims": [
-      "c3"
+      "c3",
+      "c-aud-20261129-2"
      ]
     },
     {
@@ -707,9 +709,10 @@
    "question": "How much did each founder receive from the deal?",
    "versions": [
     {
-     "says": "Globes: around $90 million for each of the four main shareholders",
+     "says": "Globes: around $90 million for each of the four main shareholders, three of the founders (Vigiser, Arik Vardi and Goldfinger) and investor Yossi Vardi, but not founder Amnon Amir",
      "claims": [
-      "c6"
+      "c6",
+      "c-aud-20261129-1"
      ]
     },
     {
@@ -1384,6 +1387,33 @@
    "source": "src9002",
    "quote": "has shut down, a message on the Russian-owned ICQ website said Wednesday.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ויגיזר, אחרי ארבעה חודשים של עבודה בחשאי, כמעט במחתרת, היה בידי הצוות מוצר עובד.",
+   "source": "src1",
+   "quote": "In four months of working in secret, in almost underground conditions, we had a working product.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "גלובס, באותה כתבה: 127 מיליון דולר לפי ביצועי החברה בכותרת המשנה, אבל 120 מיליון דולר נוספים בגוף הכתבה",
+   "source": "src3",
+   "quote": "$127 million based on company performance",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "גלובס: סביב 90 מיליון דולר לכל אחד מארבעת בעלי המניות העיקריים, שלושה מהמייסדים (ויגיזר, אריק ורדי וגולדפינגר) והמשקיע יוסי ורדי, אבל לא המייסד אמנון עמיר",
+   "source": "src3",
+   "quote": "Each of the four main shareholders will receive around $90 million.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

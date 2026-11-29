@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "hillel-golden-rule-shabbat-31a",
- "deed": "הלל הזקן ניסח את כלל הזהב — \"מה ששנוא עליך אל תעשה לחברך\"",
+ "deed": "Hillel the Elder summed up the entire Torah in one sentence — \"What is hateful to you, do not do to your fellow\"",
  "canonical_type": "idea-that-changed",
  "year": "המאה האחרונה שלפני הספירה",
  "title": "Hillel the Elder told a gentile, on one foot: \"What is hateful to thee, do not unto thy fellow man\", this is the whole Torah",
@@ -297,10 +297,11 @@
    "paragraphs": [
     [
      {
-      "text": "The man came on a Friday, while Hillel was washing his head, and Hillel wrapped himself and went out to him.",
+      "text": "According to the Talmud, some men made a bet among themselves that whoever managed to anger Hillel would receive four hundred zuz. One of them came on a Friday, while Hillel was washing his head, and Hillel wrapped himself and went out to him.",
       "claims": [
        "c202611284",
-       "c202611285"
+       "c202611285",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -310,9 +311,10 @@
       ]
      },
      {
-      "text": "According to My Jewish Learning, the man told Hillel that he had lost four hundred zuz because of him, and Hillel replied that he should be careful with his temper, for Hillel is worthy of having four hundred zuz and another four hundred zuz lost on his account, and Hillel will not be upset.",
+      "text": "According to My Jewish Learning, when the man saw that he had lost the bet, he told Hillel that he had lost four hundred zuz because of him, and Hillel replied that he should be careful with his temper, for Hillel is worthy of having four hundred zuz and another four hundred zuz lost on his account, and Hillel will not be upset.",
       "claims": [
-       "c32"
+       "c32",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -382,9 +384,10 @@
     ],
     [
      {
-      "text": "The prosbul protected the creditor against the loss of his property, and the needy against being refused a loan for fear of loss.",
+      "text": "According to the Jewish Encyclopedia, the most famous of Hillel's enactments was the prosbul, which insured the repayment of loans despite the law of release (Deuteronomy 15:1). The prosbul protected the creditor against the loss of his property, and the needy against being refused a loan for fear of loss.",
       "claims": [
-       "c27"
+       "c27",
+       "c-aud-20261129-3"
       ]
      }
     ],
@@ -1076,6 +1079,33 @@
    "quote": "ענוותנותו של הלל קרבנו תחת כנפי השכינה",
    "status": "confirmed",
    "locator": "שורה 1"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי My Jewish Learning, כשראה האיש שהפסיד בהתערבות, אמר להלל שהפסיד ארבע מאות זוז בגללו, והלל השיב לו להיזהר ברוחו, שכן ראוי הלל שיפסידו בגללו ארבע מאות זוז ועוד ארבע מאות זוז, והלל לא יקפיד.",
+   "source": "src8",
+   "quote": "Finally, seeing that he has lost the bet, the man says:",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי התלמוד, אנשים התערבו ביניהם שמי שיצליח להכעיס את הלל יקבל ארבע מאות זוז. אחד מהם בא ביום שישי, כשהלל חפף את ראשו, והלל התעטף ויצא אליו.",
+   "source": "src11",
+   "quote": "אמרו כל מי שילך ויקניט את הלל יטול ארבע מאות זוז",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי האנציקלופדיה היהודית, המפורסמת שבתקנות הלל היא הפרוזבול, שהבטיח את פירעון ההלוואות למרות דין השמטה (דברים ט\"ו 1). הפרוזבול הגן על המלווה מאובדן רכושו, ועל הנזקק מפני סירוב להלוות לו מחשש להפסד.",
+   "source": "src4",
+   "quote": "The most famous of his enactments was the Prosbul",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

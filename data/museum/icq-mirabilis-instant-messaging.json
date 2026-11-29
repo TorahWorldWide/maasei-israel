@@ -4,7 +4,7 @@
  "deed": "ICQ — ארבעה ישראלים והמסרים המיידיים",
  "canonical_type": "team-invention",
  "year": "1996",
- "title": "ארבעה צעירים ישראלים בנו את ICQ, תוכנת המסרים המיידיים, ומכרו אותה ל-AOL",
+ "title": "ארבעה צעירים ישראלים בנו את ICQ, תוכנת המסרים המיידיים, ו-AOL רכשה אותה",
  "trailer": [
   {
    "text": "ICQ, תוכנה שאפשרה לדעת בכל רגע אם החברים מחוברים לרשת ופנויים לשיחה, נוצרה ב-1996 על ידי מירביליס, חברת תוכנה ישראלית.",
@@ -187,9 +187,10 @@
       ]
      },
      {
-      "text": "לפי ויגיזר, עוד לפני המעבר לארצות הברית, שנועד להמשך הפיתוח, היה בידי הצוות מוצר עובד אחרי ארבעה חודשים של עבודה בחשאי, כמעט במחתרת.",
+      "text": "לפי ויגיזר, אחרי ארבעה חודשים של עבודה בחשאי, כמעט במחתרת, היה בידי הצוות מוצר עובד.",
       "claims": [
-       "c19"
+       "c19",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -689,9 +690,10 @@
    "question": "כמה היה הסכום הנוסף, מעבר ל-287 מיליון דולר?",
    "versions": [
     {
-     "says": "גלובס, באותה כתבה: 120 מיליון דולר נוספים",
+     "says": "גלובס, באותה כתבה: 127 מיליון דולר לפי ביצועי החברה בכותרת המשנה, אבל 120 מיליון דולר נוספים בגוף הכתבה",
      "claims": [
-      "c3"
+      "c3",
+      "c-aud-20261129-2"
      ]
     },
     {
@@ -707,9 +709,10 @@
    "question": "כמה קיבל כל מייסד מהעסקה?",
    "versions": [
     {
-     "says": "גלובס: סביב 90 מיליון דולר לכל אחד מארבעת בעלי המניות העיקריים",
+     "says": "גלובס: סביב 90 מיליון דולר לכל אחד מארבעת בעלי המניות העיקריים, שלושה מהמייסדים (ויגיזר, אריק ורדי וגולדפינגר) והמשקיע יוסי ורדי, אבל לא המייסד אמנון עמיר",
      "claims": [
-      "c6"
+      "c6",
+      "c-aud-20261129-1"
      ]
     },
     {
@@ -1384,6 +1387,33 @@
    "source": "src9002",
    "quote": "has shut down, a message on the Russian-owned ICQ website said Wednesday.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ויגיזר, אחרי ארבעה חודשים של עבודה בחשאי, כמעט במחתרת, היה בידי הצוות מוצר עובד.",
+   "source": "src1",
+   "quote": "In four months of working in secret, in almost underground conditions, we had a working product.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "גלובס, באותה כתבה: 127 מיליון דולר לפי ביצועי החברה בכותרת המשנה, אבל 120 מיליון דולר נוספים בגוף הכתבה",
+   "source": "src3",
+   "quote": "$127 million based on company performance",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "גלובס: סביב 90 מיליון דולר לכל אחד מארבעת בעלי המניות העיקריים, שלושה מהמייסדים (ויגיזר, אריק ורדי וגולדפינגר) והמשקיע יוסי ורדי, אבל לא המייסד אמנון עמיר",
+   "source": "src3",
+   "quote": "Each of the four main shareholders will receive around $90 million.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

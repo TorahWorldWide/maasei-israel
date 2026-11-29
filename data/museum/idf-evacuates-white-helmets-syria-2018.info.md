@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (69)
+## עובדות (70)
 
 - **c8** הקסדות הלבנות, או ההגנה האזרחית הסורית, הן קבוצת מתנדבים שמחלצת סורים שנפצעו בתקיפות באזורי המורדים.
   - ציטוט: „The White Helmets, or Syrian Civil Defense, are a group of volunteers who rescue Syrians wounded in attacks on rebel-held areas.“
@@ -213,6 +213,9 @@
 - **c63** לפי בילד כפי שדווח ב-ynet, 50 מאנשי הארגון שפונו יקבלו מעמד של מבקשי מקלט בברלין.
   - ציטוט: „50 מאנשי הארגון שפונו על ידי ישראל לסוריה יקבלו מעמד של מבקשי מקלט בברלין“
   - [Ynet, 22.7.2018](https://www.ynet.co.il/news/article/5314557) · שורה 12 · confirmed
+- **c-aud-20261129-1** לבקשת ארה"ב, קנדה ומדינות אירופה, ליווה צה"ל בלילה שבין שבת לראשון מאות מחברי הארגון ובני משפחותיהם דרך ישראל לירדן.
+  - ציטוט: „Israel has evacuated hundreds of members of the White Helmets civil defence group and their families“
+  - [Euronews, 22.7.2018](https://www.euronews.com/2018/07/22/israel-evacuates-hundreds-of-syria-s-white-helmets-to-jordan) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -291,6 +294,7 @@
 
 ## הערות מהדרך
 
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://embassies.gov.il/MFA/PressRoom/2018/Pages/Syrian-civilians-evacuated-from-war-zone
 - המקור לא נפתח בהורדה: https://www.pbs.org/newshour/world/israel-evacuates-syrian-volunteers-stranded-in-frontier
 - מחלוקת שנרשמה במחקר: מספר המפונים: צה"ל ודיווחים ראשונים דיברו על כ-800, ואילו שר החוץ הירדני אמר שנכנסו לירדן 422 מתנדבים.

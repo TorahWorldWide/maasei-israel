@@ -14,11 +14,12 @@
    ]
   },
   {
-   "text": "לבקשת ארה\"ב, קנדה ומדינות אירופה, ליווה צה\"ל בלילה שבין שבת לראשון את חברי הארגון ובני משפחותיהם דרך ישראל לירדן.",
+   "text": "לבקשת ארה\"ב, קנדה ומדינות אירופה, ליווה צה\"ל בלילה שבין שבת לראשון מאות מחברי הארגון ובני משפחותיהם דרך ישראל לירדן.",
    "claims": [
     "c51",
     "c53",
-    "c58"
+    "c58",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -1262,6 +1263,15 @@
    "quote": "50 מאנשי הארגון שפונו על ידי ישראל לסוריה יקבלו מעמד של מבקשי מקלט בברלין",
    "status": "confirmed",
    "locator": "שורה 12"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לבקשת ארה\"ב, קנדה ומדינות אירופה, ליווה צה\"ל בלילה שבין שבת לראשון מאות מחברי הארגון ובני משפחותיהם דרך ישראל לירדן.",
+   "source": "src7",
+   "quote": "Israel has evacuated hundreds of members of the White Helmets civil defence group and their families",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

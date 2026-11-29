@@ -129,7 +129,9 @@
     ]
    ],
    "media": [],
-   "disagreements": []
+   "disagreements": [
+    "d9005"
+   ]
   },
   {
    "id": "s2",
@@ -248,7 +250,8 @@
     "m2"
    ],
    "disagreements": [
-    "d9003"
+    "d9003",
+    "d9006"
    ]
   },
   {
@@ -496,7 +499,8 @@
    ],
    "media": [],
    "disagreements": [
-    "d3"
+    "d3",
+    "d9004"
    ]
   }
  ],
@@ -533,6 +537,60 @@
      "says": "Vollandt: in the first third of the tenth century",
      "claims": [
       "c-aud-20261128-7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9004",
+   "question": "How old was Saadia Gaon when he died in 942?",
+   "versions": [
+    {
+     "says": "Jewish Encyclopedia: he was born in 892 and died at the age of fifty",
+     "claims": [
+      "c-aud-20261128-1"
+     ]
+    },
+    {
+     "says": "Stanford Encyclopedia of Philosophy: he was probably born in 882, so he was about sixty when he died",
+     "claims": [
+      "c-aud-20261128-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9005",
+   "question": "In what year did Saadia compose the Egron?",
+   "versions": [
+    {
+     "says": "Jewish Encyclopedia: in 913, in his twentieth year",
+     "claims": [
+      "c-aud-20261128-3"
+     ]
+    },
+    {
+     "says": "Posen Library: in 902, while he was still young",
+     "claims": [
+      "c-aud-20261128-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9006",
+   "question": "When was Saadia's Torah translation composed?",
+   "versions": [
+    {
+     "says": "Sefaria: approximately between 918 and 942",
+     "claims": [
+      "c-aud-20261128-5"
+     ]
+    },
+    {
+     "says": "Vollandt: in the first third of the tenth century",
+     "claims": [
+      "c-aud-20261128-6"
      ]
     }
    ]
@@ -1037,6 +1095,60 @@
    "quote": "David b. Zakkai thereupon appointed Saadiah head of the Sura academy in the spring of 928.",
    "status": "confirmed",
    "locator": "שורה 10"
+  },
+  {
+   "id": "c-aud-20261128-1",
+   "text": "האנציקלופדיה היהודית: הוא נולד ב-892 ומת בגיל חמישים",
+   "source": "src3",
+   "quote": "Saadia himself died, as noted above, in 942, at the age of fifty",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-2",
+   "text": "האנציקלופדיה לפילוסופיה של סטנפורד: הוא נולד כנראה ב-882, ולכן מת בגיל כשישים",
+   "source": "src9",
+   "quote": "Saadya was born in Ḍilaẓ, village in the Fayyūm district in Egypt, probably in 882.",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-3",
+   "text": "האנציקלופדיה היהודית: בשנת 913, בשנתו העשרים",
+   "source": "src3",
+   "quote": "It was in his twentieth year (913) that Saadia completed his first great work",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-4",
+   "text": "ספריית פוזן: בשנת 902, כשהיה עדיין צעיר",
+   "source": "src9001",
+   "quote": "In 902, while still young, he composed the first Hebrew dictionary, the Egron",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-5",
+   "text": "ספריא: בקירוב בין 918 ל-942",
+   "source": "src5",
+   "quote": "918 – 942 לספירה בקירוב",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-6",
+   "text": "פולנדט: בשליש הראשון של המאה העשירית",
+   "source": "src2",
+   "quote": "which was produced in the first third of the tenth century initially as part of a commentary",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (76)
+## עובדות (75)
 
 - **c2** לפי יד ושם, קורצ'אק היה סופר, רופא ילדים ופדגוג.
   - ציטוט: „He was an author, a pediatrician and a pedagogue.“
@@ -228,9 +228,6 @@
 - **c-aud-20261127-1** ספרו "זכותו של הילד לכבוד" יצא ב-1929. לפי בלוג ב-Times of Israel, הוא יצא בתקופה שבה ענישה גופנית הייתה מקובלת.
   - ציטוט: „The book was issued only the once during Korczak's lifetime – in 1929.“
   - [University of Warsaw, Korczak Digital Repository, Prawo dziecka do szacunku](https://korczak.ckc.uw.edu.pl/items/show/84) · audit 2026-11-27 · confirmed
-- **c-aud-20261127-2** יד ושם (הודעה לעיתונות): ב-1909
-  - ציטוט: „In 1909, she met Korczak and the two began working together.“
-  - [יד ושם, הודעה לעיתונות, 7.8.2017](https://yadvashem.org/press-release/07-august-2017-16-58.html) · audit 2026-11-27 · confirmed
 - **c-aud-20261127-3** יד ושם (חומר לימוד): ב-1910
   - ציטוט: „There, in 1910, he met Stefania Wilczyńska (Stefa)“
   - [יד ושם, ביוגרפיה של יאנוש קורצ'אק (חומר לימוד)](https://www.yadvashem.org/education/educational-materials/lesson-plans/janusz-korczak/korczak-bio.html) · audit 2026-11-27 · confirmed
@@ -315,7 +312,7 @@
 - **m10** סרט תיעודי של סמיון וינוקור על קורות חייו ותפיסת עולמו של קורצ'אק. · https://www.youtube.com/watch?v=jOXkwLzhD18 · ArvutOrg
 - **m11** סרט דוקומנטרי המבוסס על עדויות של מחנך ושלושה חניכים על ילדותם בבית היתומים של קורצ'אק. · https://www.youtube.com/watch?v=wRWt_CsUefg · Madene Shachar
 
-## מחלוקות (8)
+## מחלוקות (7)
 
 - באיזו שנה נולד קורצ'אק?
   - יד ושם: ב-22 ביולי 1878 ‹c1›
@@ -348,9 +345,6 @@
 - באיזו שנה פגש קורצ'אק את סטפה וילצ'ינסקה?
   - יד ושם (הודעה לעיתונות): ב-1909 ‹c-aud-20261127-3›
   - יד ושם (חומר לימוד): ב-1910 ‹c-aud-20261127-4›
-- באיזו שנה פגש קורצ'אק את סטפה וילצ'ינסקה?
-  - יד ושם (הודעה לעיתונות): ב-1909 ‹c-aud-20261127-2›
-  - יד ושם (חומר לימוד): ב-1910 ‹c-aud-20261127-3›
 
 ## מה לא נמצא
 
@@ -358,7 +352,7 @@
 
 ## הערות מהדרך
 
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://yadvashem.org/odot_pdf/Microsoft
 - המקור לא נפתח בהורדה: https://eng.ipn.gov.pl/en/news/9763,Janusz-Korczak.html
 - המקור לא נפתח בהורדה: https://www.70voices.org.uk/content/day27

@@ -285,10 +285,11 @@
       ]
      },
      {
-      "text": "According to him, more than 13 million people were affected. According to Daily Sabah, the quake zone covered about 120,000 square kilometers.",
+      "text": "According to Noam-Alon, more than 13 million people were affected. According to Daily Sabah, the quake zone covered about 120,000 square kilometers.",
       "claims": [
        "c19",
-       "c-aud-20261127-1"
+       "c-aud-20261127-1",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -363,9 +364,10 @@
       ]
      },
      {
-      "text": "Hakki said that thanks to JDC-supported housing, the family had a safe and dry place to be together.",
+      "text": "Hakki Orhan, who was asleep beside Yasemin when the quake struck, said that thanks to JDC-supported housing, the family had a safe and dry place to be together.",
       "claims": [
-       "c37"
+       "c37",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -465,9 +467,10 @@
     ],
     [
      {
-      "text": "According to Wein, it is a great thing that a Jewish organization is helping other humans on the ground.",
+      "text": "According to Leora Wine, then JDC's director of disaster response, it is a great thing that a Jewish organization is helping other humans on the ground.",
       "claims": [
-       "c51"
+       "c51",
+       "c-aud-20261129-3"
       ]
      }
     ]
@@ -648,7 +651,7 @@
       ]
      },
      {
-      "text": "According to Wein, the JDC works in coordination with other bodies, and not to duplicate efforts.",
+      "text": "According to Wine, the JDC works in coordination with other bodies, and not to duplicate efforts.",
       "claims": [
        "c52"
       ]
@@ -791,7 +794,7 @@
      ]
     },
     {
-     "says": "eJewishPhilanthropy: Laura Wein arrived 33 hours after the earthquake",
+     "says": "eJewishPhilanthropy: Leora Wine arrived 33 hours after the earthquake",
      "claims": [
       "c24"
      ]
@@ -1541,6 +1544,33 @@
    "source": "src15",
    "quote": "The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize for life achievement, special contribution to society and state",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי נועם-אלון, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.",
+   "source": "src5",
+   "quote": "over 13 million people were affected",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "חקי אורהאן, שישן לצד יסמין כשהרעידה פגעה, סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות בו יחד.",
+   "source": "src9",
+   "quote": "Hakki and Yasemin Orhan were sleeping when they suddenly awoke",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי לאורה ויין, שהייתה אז מנהלת תגובת האסונות של הג'וינט, זה דבר מצוין שארגון יהודי עוזר לבני אדם אחרים בשטח.",
+   "source": "src10",
+   "quote": "Leora Wine, director of disaster response for the American Jewish Joint Distribution Committee (JDC)",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

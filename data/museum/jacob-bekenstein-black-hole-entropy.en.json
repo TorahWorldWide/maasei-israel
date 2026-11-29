@@ -7,10 +7,11 @@
  "title": "Jacob Bekenstein, an Israeli physicist, showed that black holes have entropy, and changed physics",
  "trailer": [
   {
-   "text": "According to HaMichlol, the scientific community at first received the idea dismissively, and Stephen Hawking also dismissed it.",
+   "text": "According to Kip Thorne, most of the leading black-hole physicists, Stephen Hawking among them, at first rejected the idea as nonsense.",
    "claims": [
     "c75",
-    "c76"
+    "c76",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -292,9 +293,10 @@
     ],
     [
      {
-      "text": "This limit is known as the Bekenstein bound.",
+      "text": "According to a post on a Scientific American blog, Bekenstein also proved that there is a maximum amount of information that can be stored in a finite region of space, a concept now known as the Bekenstein bound.",
       "claims": [
-       "c19"
+       "c19",
+       "c-aud-20261129-3"
       ]
      }
     ],
@@ -450,10 +452,11 @@
       ]
      },
      {
-      "text": "According to HaMichlol, he was a believing Jew who saw a connection between his faith and his scientific work.",
+      "text": "According to Hidabroot, he was a religious Jew who saw the world as the product of God's work, and said that the laws God set are what scientists enjoy discovering through scientific work.",
       "claims": [
        "c91",
-       "c92"
+       "c92",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1094,6 +1097,33 @@
    "quote": "Bekenstein (1972) only argues for the proportionality of entropy and area.",
    "status": "confirmed",
    "locator": "שורה 36"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי קיפ תורן, רוב הפיזיקאים המובילים בחקר החורים השחורים, ובהם סטיבן הוקינג, דחו בתחילה את הרעיון כשטות.",
+   "source": "src10",
+   "quote": "Nonsense, responded most of the leading black-hole physicists, including Hawking and me.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי הידברות, הוא היה יהודי דתי שראה בעולם תוצר של עבודת הקדוש ברוך הוא, ואמר שהחוקים שקבע הם מה שהמדענים נהנים לגלות בעבודה מדעית.",
+   "source": "src15",
+   "quote": "ואנחנו נהנים מאוד לגלות אותם בעבודה מדעית",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי פוסט בבלוג של Scientific American, בקנשטיין גם הוכיח שיש כמות מרבית של מידע שאפשר לאחסן באזור סופי של המרחב, ומושג זה ידוע היום כחסם בקנשטיין.",
+   "source": "src2",
+   "quote": "there is a maximum amount of information that can be stored in a finite region of space",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

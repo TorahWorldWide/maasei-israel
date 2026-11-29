@@ -69,9 +69,10 @@
   },
   {
    "label": "Written",
-   "value": "In Rome, in the late 70s",
+   "value": "In Rome, in the 70s CE (sources differ on the exact year)",
    "claims": [
-    "c34"
+    "c34",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -1307,6 +1308,15 @@
    "source": "src9003",
    "quote": "The primary fabrication was that the \"prophecy\" was not made by Josephus when he appeared as a captive before Vespasian",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ברומא, בשנות ה-70 (על השנה המדויקת יש גרסאות שונות)",
+   "source": "src6",
+   "quote": "Josephus's work was published in 75CE",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

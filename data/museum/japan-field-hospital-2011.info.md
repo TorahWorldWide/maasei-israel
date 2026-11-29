@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (73)
+## עובדות (74)
 
 - **c21** ראש הממשלה נתניהו הציע במהירות סיוע לנפגעי רעידת האדמה ביפן ב-11 במרץ 2011.
   - ציטוט: „Israeli Prime Minister Benjamin Netanyahu quickly offered aid to the victims of the massive earthquake in Japan on March 11, 2011“
@@ -225,6 +225,9 @@
 - **c-aud-20261127-9** לפי המטה היפני לקידום מחקר רעידות אדמה, ב-7 באפריל 2011 בשעה 23:32 (שעון יפן) אירעה רעידת אדמה בעוצמה 7.1.
   - ציטוט: „On April 7, 2011 at 23:32 (JST), there was a M7.1 earthquake“
   - [Headquarters for Earthquake Research Promotion (Japan), Earthquake Off-shore of Miyagi Prefecture on April 7](https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי כתבת וואלה, ראש עיריית מינאמיסנריקו, שהיה המטופל הראשון במרפאה, הבטיח שמתחם המרפאה ישמש בסיס לבית החולים המקומי החדש שיחליף את זה שנהרס בצונאמי.
+  - ציטוט: „הפציינט הראשון שלנו, אשר מבטיח לנו כי מתחם המרפאה יהווה“
+  - [וואלה! חדשות](https://news.walla.co.il/item/1817662) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -344,7 +347,7 @@
 ## הערות מהדרך
 
 - מחלוקת d4 יושבה (settle 24.11): מה הייתה עוצמת רעידת המשנה באפריל? · https://www.jishin.go.jp/main/chousa/11apr_miyagioki/p01h-e.htm
-- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.jewishvirtuallibrary.org/idf-tsunami-earthquake-relief-efforts-in-japan
 - המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/23921856/
 - מחלוקת שנרשמה במחקר: הטענה שהיה בית החולים השדה הראשון של מדינה זרה מקורה בעיקר בשגריר ישראל ובמקורות ישראליים, ואין לה אימות עצמאי.

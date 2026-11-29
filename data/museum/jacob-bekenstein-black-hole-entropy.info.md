@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (61)
+## עובדות (64)
 
 - **c23** לפי JTA, בקנשטיין היה בן להורים יהודים-פולנים במקסיקו, היה אזרח ישראלי ולימד באוניברסיטה העברית בירושלים 25 שנה.
   - ציטוט: „Bekenstein, the son of Polish-Jewish parents in Mexico, had Israeli citizenship and later taught at The Hebrew University in Jerusalem for 25 years.“
@@ -189,6 +189,15 @@
 - **c94** ב-1972
   - ציטוט: „Bekenstein (1972) only argues for the proportionality of entropy and area.“
   - [arXiv: Bekenstein-Hawking Entropy: A Brief Overview](https://ar5iv.arxiv.org/html/1708.05631) · שורה 36 · confirmed
+- **c-aud-20261129-1** לפי קיפ תורן, רוב הפיזיקאים המובילים בחקר החורים השחורים, ובהם סטיבן הוקינג, דחו בתחילה את הרעיון כשטות.
+  - ציטוט: „Nonsense, responded most of the leading black-hole physicists, including Hawking and me.“
+  - [arXiv: Black Hole Thermodynamics: Established Results, Unresolved Paradoxes, and Speculative Resolutions](https://ar5iv.labs.arxiv.org/html/2102.11209) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי הידברות, הוא היה יהודי דתי שראה בעולם תוצר של עבודת הקדוש ברוך הוא, ואמר שהחוקים שקבע הם מה שהמדענים נהנים לגלות בעבודה מדעית.
+  - ציטוט: „ואנחנו נהנים מאוד לגלות אותם בעבודה מדעית“
+  - [הידברות: הפיזיקאי הדתי יעקב בקנשטיין](https://www.hidabroot.org/article/152495) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי פוסט בבלוג של Scientific American, בקנשטיין גם הוכיח שיש כמות מרבית של מידע שאפשר לאחסן באזור סופי של המרחב, ומושג זה ידוע היום כחסם בקנשטיין.
+  - ציטוט: „there is a maximum amount of information that can be stored in a finite region of space“
+  - [Scientific American, Cocktail Party Physics, 2015](https://www.scientificamerican.com/blog/cocktail-party-physics/in-memoriam-jacob-bekenstein-1947-2015-and-black-hole-entropy/) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -260,6 +269,7 @@
 
 ## הערות מהדרך
 
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: שנת פרס וולף: רוב המקורות מציינים 2012, ומקורות אחדים מזכירים 1988 וייתכן שמדובר בפרס של הוקינג
 - מחלוקת שנרשמה במחקר: שנת פרס איינשטיין של APS: רוב המקורות אומרים 2015 והידען אומר 2014
 - מחלוקת שנרשמה במחקר: הקרדיט: בקנשטיין ניסח את הקשר בין אנטרופיה לשטח האופק, והוקינג חישב את הקבוע המספרי והראה את קרינת הוקינג, ובתחילה הוקינג התנגד לרעיון

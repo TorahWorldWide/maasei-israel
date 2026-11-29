@@ -285,10 +285,11 @@
       ]
      },
      {
-      "text": "לפי דבריו, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.",
+      "text": "לפי נועם-אלון, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.",
       "claims": [
        "c19",
-       "c-aud-20261127-1"
+       "c-aud-20261127-1",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -363,9 +364,10 @@
       ]
      },
      {
-      "text": "חקי סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות בו יחד.",
+      "text": "חקי אורהאן, שישן לצד יסמין כשהרעידה פגעה, סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות בו יחד.",
       "claims": [
-       "c37"
+       "c37",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -465,9 +467,10 @@
     ],
     [
      {
-      "text": "לפי ויין, זה דבר מצוין שארגון יהודי עוזר לבני אדם אחרים בשטח.",
+      "text": "לפי לאורה ויין, שהייתה אז מנהלת תגובת האסונות של הג'וינט, זה דבר מצוין שארגון יהודי עוזר לבני אדם אחרים בשטח.",
       "claims": [
-       "c51"
+       "c51",
+       "c-aud-20261129-3"
       ]
      }
     ]
@@ -1541,6 +1544,33 @@
    "source": "src15",
    "quote": "The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize for life achievement, special contribution to society and state",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי נועם-אלון, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.",
+   "source": "src5",
+   "quote": "over 13 million people were affected",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "חקי אורהאן, שישן לצד יסמין כשהרעידה פגעה, סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות בו יחד.",
+   "source": "src9",
+   "quote": "Hakki and Yasemin Orhan were sleeping when they suddenly awoke",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי לאורה ויין, שהייתה אז מנהלת תגובת האסונות של הג'וינט, זה דבר מצוין שארגון יהודי עוזר לבני אדם אחרים בשטח.",
+   "source": "src10",
+   "quote": "Leora Wine, director of disaster response for the American Jewish Joint Distribution Committee (JDC)",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

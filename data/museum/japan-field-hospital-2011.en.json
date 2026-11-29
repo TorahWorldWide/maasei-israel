@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "japan-field-hospital-2011",
- "deed": "Israel set up in Japan the first field hospital of a foreign country after the tsunami",
+ "deed": "Israel set up a field hospital in Japan for the victims of the tsunami",
  "canonical_type": "rescue-operation",
  "year": "2011",
  "title": "An IDF delegation set up a field clinic in the city of Minamisanriku in Japan after the tsunami and handed it over to the city",
@@ -533,9 +533,10 @@
       ]
      },
      {
-      "text": "According to a Walla report, the mayor promised that the clinic compound would serve as the basis for the new local hospital that would replace the one that was destroyed.",
+      "text": "According to a Walla report, the mayor of Minamisanriku, who had been the clinic's first patient, promised that the clinic compound would serve as the basis for the new local hospital replacing the one destroyed in the tsunami.",
       "claims": [
-       "c44"
+       "c44",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1341,6 +1342,15 @@
    "source": "src11",
    "quote": "On April 7, 2011 at 23:32 (JST), there was a M7.1 earthquake",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כתבת וואלה, ראש עיריית מינאמיסנריקו, שהיה המטופל הראשון במרפאה, הבטיח שמתחם המרפאה ישמש בסיס לבית החולים המקומי החדש שיחליף את זה שנהרס בצונאמי.",
+   "source": "src8",
+   "quote": "הפציינט הראשון שלנו, אשר מבטיח לנו כי מתחם המרפאה יהווה",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

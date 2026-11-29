@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (68)
+## עובדות (69)
 
 - **c1** לפי World History Encyclopedia, יוסף בן מתתיהו (36–100 לספירה) נולד בשם יוסף בן מתיתיהו והיה היסטוריון יהודי בן המאה הראשונה לספירה.
   - ציטוט: „Titus Flavius Josephus (36-100 CE), was born Yosef ben Matityahu and became a 1st-century CE Jewish historian.“
@@ -210,6 +210,9 @@
 - **c-aud-20261128-2** האנציקלופדיה יודאיקה: זו המצאה; ה'נבואה' נאמרה רק ב-69, בין מות גלבה להכרזה על אספסיאנוס כקיסר
   - ציטוט: „The primary fabrication was that the "prophecy" was not made by Josephus when he appeared as a captive before Vespasian“
   - [Encyclopaedia Judaica, Josephus Flavius, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0011_0_10345.html) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** ברומא, בשנות ה-70 (על השנה המדויקת יש גרסאות שונות)
+  - ציטוט: „Josephus's work was published in 75CE“
+  - [Boston University, Michael Zank: Josephus Flavius, The War of the Jews](https://www.bu.edu/mzank/Jerusalem/tx/JosephusWar.htm) · audit 2026-11-29 · confirmed
 
 ## מקורות (8)
 
@@ -281,7 +284,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: only 1 official/court/press/book sources
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/יוסף_בן_מתתיהו
 - מחלוקת שנרשמה במחקר: התאריך המדויק של כתיבת הספר: רוב המקורות אומרים בסביבות 75 לספירה, ויש הטוענים לתקופה 75–79.
 - מחלוקת שנרשמה במחקר: השפה: לפי חלק מהמקורות נכתב קודם בארמית או בעברית ואחר כך תורגם ליוונית, והגרסה הזו לא שרדה.

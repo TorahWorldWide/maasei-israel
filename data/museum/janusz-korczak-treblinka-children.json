@@ -214,8 +214,7 @@
    ],
    "disagreements": [
     "d3",
-    "d9001",
-    "d9002"
+    "d9001"
    ]
   },
   {
@@ -794,24 +793,6 @@
      "says": "יד ושם (חומר לימוד): ב-1910",
      "claims": [
       "c-aud-20261127-4"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9002",
-   "question": "באיזו שנה פגש קורצ'אק את סטפה וילצ'ינסקה?",
-   "versions": [
-    {
-     "says": "יד ושם (הודעה לעיתונות): ב-1909",
-     "claims": [
-      "c-aud-20261127-2"
-     ]
-    },
-    {
-     "says": "יד ושם (חומר לימוד): ב-1910",
-     "claims": [
-      "c-aud-20261127-3"
      ]
     }
    ]
@@ -1420,15 +1401,6 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261127-2",
-   "text": "יד ושם (הודעה לעיתונות): ב-1909",
-   "source": "src5",
-   "quote": "In 1909, she met Korczak and the two began working together.",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   },
   {
    "id": "c-aud-20261127-3",

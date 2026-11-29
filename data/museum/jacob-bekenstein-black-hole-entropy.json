@@ -7,10 +7,11 @@
  "title": "יעקב בקנשטיין, פיזיקאי ישראלי, הראה שלחורים שחורים יש אנטרופיה, ושינה את הפיזיקה",
  "trailer": [
   {
-   "text": "לפי המכלול, הקהילה המדעית קיבלה את הרעיון בתחילה בביטול, וגם סטיבן הוקינג ביטל אותו.",
+   "text": "לפי קיפ תורן, רוב הפיזיקאים המובילים בחקר החורים השחורים, ובהם סטיבן הוקינג, דחו בתחילה את הרעיון כשטות.",
    "claims": [
     "c75",
-    "c76"
+    "c76",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -292,9 +293,10 @@
     ],
     [
      {
-      "text": "הגבול הזה ידוע כחסם בקנשטיין.",
+      "text": "לפי פוסט בבלוג של Scientific American, בקנשטיין גם הוכיח שיש כמות מרבית של מידע שאפשר לאחסן באזור סופי של המרחב, ומושג זה ידוע היום כחסם בקנשטיין.",
       "claims": [
-       "c19"
+       "c19",
+       "c-aud-20261129-3"
       ]
      }
     ],
@@ -450,10 +452,11 @@
       ]
      },
      {
-      "text": "לפי המכלול, הוא היה יהודי מאמין שראה קשר בין אמונתו לעבודתו המדעית.",
+      "text": "לפי הידברות, הוא היה יהודי דתי שראה בעולם תוצר של עבודת הקדוש ברוך הוא, ואמר שהחוקים שקבע הם מה שהמדענים נהנים לגלות בעבודה מדעית.",
       "claims": [
        "c91",
-       "c92"
+       "c92",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1094,6 +1097,33 @@
    "quote": "Bekenstein (1972) only argues for the proportionality of entropy and area.",
    "status": "confirmed",
    "locator": "שורה 36"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי קיפ תורן, רוב הפיזיקאים המובילים בחקר החורים השחורים, ובהם סטיבן הוקינג, דחו בתחילה את הרעיון כשטות.",
+   "source": "src10",
+   "quote": "Nonsense, responded most of the leading black-hole physicists, including Hawking and me.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי הידברות, הוא היה יהודי דתי שראה בעולם תוצר של עבודת הקדוש ברוך הוא, ואמר שהחוקים שקבע הם מה שהמדענים נהנים לגלות בעבודה מדעית.",
+   "source": "src15",
+   "quote": "ואנחנו נהנים מאוד לגלות אותם בעבודה מדעית",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי פוסט בבלוג של Scientific American, בקנשטיין גם הוכיח שיש כמות מרבית של מידע שאפשר לאחסן באזור סופי של המרחב, ומושג זה ידוע היום כחסם בקנשטיין.",
+   "source": "src2",
+   "quote": "there is a maximum amount of information that can be stored in a finite region of space",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

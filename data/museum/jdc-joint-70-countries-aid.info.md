@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (85)
+## עובדות (88)
 
 - **c10** הג'וינט נוסד ב-27 בנובמבר 1914 בניו יורק.
   - ציטוט: „On November 27, 1914, they founded the American Jewish Joint Distribution Committee“
@@ -261,6 +261,15 @@
 - **c-aud-20261127-8** ב-2007 קיבל ג'וינט ישראל את פרס ישראל על מפעל חיים ותרומה מיוחדת לחברה ולמדינת ישראל.
   - ציטוט: „The American Jewish Joint Distribution Committee-Israel was one of four to receive an Israel Prize for life achievement, special contribution to society and state“
   - [JTA: Israel Prizes awarded (26 March 2007)](https://jta.org/2007/03/26/default/israel-prizes-awarded) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי נועם-אלון, יותר מ-13 מיליון בני אדם נפגעו. לפי דיילי סבאח, אזור הרעידות השתרע על כ-120,000 קילומטרים רבועים.
+  - ציטוט: „over 13 million people were affected“
+  - [JDC Voices, ראיון עם מומחה סיוע באסונות](https://www.jdc.org/voice/nonsectarian-aid-jewish-values-this-disaster-relief-expert-reflects-on-jdcs-global-work/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** חקי אורהאן, שישן לצד יסמין כשהרעידה פגעה, סיפר שבזכות דיור בתמיכת הג'וינט היה למשפחה מקום בטוח ויבש להיות בו יחד.
+  - ציטוט: „Hakki and Yasemin Orhan were sleeping when they suddenly awoke“
+  - [JDC, Stories: In Turkey, Leveraging Partners for a Robust Nonsectarian Response](https://www.jdc.org/stories/in-turkey-leveraging-partners-for-a-robust-nonsectarian-response/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי לאורה ויין, שהייתה אז מנהלת תגובת האסונות של הג'וינט, זה דבר מצוין שארגון יהודי עוזר לבני אדם אחרים בשטח.
+  - ציטוט: „Leora Wine, director of disaster response for the American Jewish Joint Distribution Committee (JDC)“
+  - [Algemeiner, 16.2.2023](https://www.algemeiner.com/2023/02/16/jdc-works-with-turkeys-local-community-global-jewry-to-bring-relief-to-quake-victims/) · audit 2026-11-29 · confirmed
 
 ## מקורות (19)
 
@@ -388,6 +397,6 @@
 
 ## הערות מהדרך
 
-- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 11 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: מספר המדינות משתנה לפי המקור: רוב המקורות מציינים 70 ומעלה, Jewish Virtual Library מציין יותר מ-85, ו-Encyclopedia.com מציין מעל 60 ב-2004.
 - מחלוקת שנרשמה במחקר: הטענה על סיוע לא-עדתי מבוססת בעיקר על חומרי הג'וינט עצמו; לא נמצאה הערכה עצמאית של חלוקת הסיוע בין יהודים ללא-יהודים.

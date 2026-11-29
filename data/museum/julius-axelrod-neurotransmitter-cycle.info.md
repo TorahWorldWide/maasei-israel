@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (76)
+## עובדות (77)
 
 - **c51** פרס נובל לפיזיולוגיה או לרפואה 1970 הוענק במשותף לברנרד כץ, אולף פון אוילר ויוליוס אקסלרוד על גילויים בנוגע למוליכים ההומורליים בקצות העצבים ומנגנון אגירתם, שחרורם והשבתתם.
   - ציטוט: „The Nobel Prize in Physiology or Medicine 1970 was awarded jointly to Sir Bernard Katz, Ulf von Euler and Julius Axelrod“
@@ -234,6 +234,9 @@
 - **c-aud-20261127-5** ב-1993 הזריקו לו צורה סינתטית של נוראדרנלין כדי להעלות את לחץ הדם שלו לפני ניתוח מעקפים.
   - ציטוט: „the physicians injected a synthetic form of noradrenaline to stimulate the contractions of his heart“
   - [Encyclopedia.com, Axelrod, Julius (Complete Dictionary of Scientific Biography)](https://www.encyclopedia.com/people/medicine/biochemistry-biographies/julius-axelrod) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** אקסלרוד קיבל עצה לפנות לד"ר ברנרד ברודי מבית החולים גולדווטר, שהשתייך לאוניברסיטת ניו יורק, מומחה לחילוף החומרים של תרופות; בפגישה הראשונה שלהם, בפברואר 1946, שוחחו השניים שעות על דרכים לפתור את הבעיה.
+  - ציטוט: „It was recommended to Julie that he seek advice from Dr. Bernard Brodie, then at the Goldwater Memorial Hospital, a New York University division, who was an authority on drug metabolism.“
+  - [National Academy of Sciences, Biographical Memoirs vol. 87, Julius Axelrod, 2005](https://www.nationalacademies.org/read/11522/chapter/5) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -314,7 +317,7 @@
 
 ## הערות מהדרך
 
-- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.thecatecholaminesociety.org/PDF/Remembrances-By-JT-Coyle-in-Molecular-Psychiat
 - המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20090131001605/http:/nihrecord.od.nih.gov/newsl
 - מחלוקת שנרשמה במחקר: אקסלרוד היה אמריקאי יהודי ולא ישראלי. ההכללה באתר נשענת על היותו יהודי (נולד להורים מהגרים יהודים מגליציה הפולנית, ידע יידיש, חילוני וזיהה את עצמו עם התרבות היהודית).

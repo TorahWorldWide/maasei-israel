@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (75)
+## עובדות (76)
 
 - **c52** לפי בריטניקה, לנדשטיינר היה אימונולוג ופתולוג אוסטרי־אמריקאי שזכה בנובל ב-1930 על גילוי קבוצות הדם העיקריות ופיתוח מערכת ה-ABO.
   - ציטוט: „was an Austrian American immunologist and pathologist who received the 1930 Nobel Prize for Physiology or Medicine for his discovery of the major blood groups“
@@ -231,8 +231,11 @@
 - **c-aud-20261127-2** ניסויי עירוי הדם הראשונים נעשו בשנות ה-60 של המאה ה-17, ומיד אחר כך נאסרה הפרקטיקה המסוכנת בצרפת ובאנגליה.
   - ציטוט: „the transfusion of blood from animals into humans was prohibited“
   - [Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** ניסויי עירוי הדם הראשונים נעשו בשנות ה-60 של המאה ה-17. ב-1668 נאסר בצרפת עירוי דם מבעלי חיים לבני אדם, וכעבור כמה שנים אסר גם הפרלמנט הבריטי את עירויי הדם.
+  - ציטוט: „In 1668, the Chamber of Deputies declared that the transfusion of blood from animals into humans was prohibited“
+  - [Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion) · audit 2026-11-29 · confirmed
 
-## מקורות (11)
+## מקורות (12)
 
 - **src1** Encyclopaedia Britannica, Karl Landsteiner · reference · https://britannica.com/biography/Karl-Landsteiner · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
 - **src2** NobelPrize.org, Karl Landsteiner – Biographical · official · https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/?print=1
@@ -245,6 +248,7 @@
 - **src9** Jewish Telegraphic Agency, 'Landsteiner, Eminent Scientist, Awarded Nobel Prize', ארכיון 1930 · press · https://www.jta.org/archive/landsteiner-eminent-scientist-awarded-nobel-prize
 - **src9001** Lasker Foundation, 1946 Lasker Award winners · official · https://laskerfoundation.org/winners/1946-winners/
 - **src9002** Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion · reference · https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion
+- **src9003** Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion · reference · https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion
 
 ## תמונות (29)
 
@@ -344,7 +348,7 @@
 
 - הערת האתר בדף: קרל לנדשטיינר נולד לאב ולאם יהודים וגדל בבית יהודי בווינה. בשנת 1889 או 1890, כשהיה בן 21 בערך, התנצר לקתוליות יחד עם אמו, שנים לפני שגילה את סוגי הדם. השארנו אותו באתר כי שני הוריו היו יהודים והוא גדל ביניהם. לפי התורה מי שנולד יהודי נשאר מעם ישראל גם כשחטא, כמו שלמה המלך, שגם אחרי שעבד אלוהים אחרים נשפט כאחד מישראל.
 - מחלוקת d5 יושבה (settle 24.11): באיזו שנה עבר למכון רוקפלר? · https://www.rockefeller.edu/our-scientists/karl-landsteiner/2554-nobel-prize/
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://www.nasonline.org/wp-content/uploads/2024/06/landsteiner-karl.pdf
 - המקור לא נפתח בהורדה: https://civilrights.ku.edu/karl-landsteiner-md

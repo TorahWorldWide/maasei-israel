@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (77)
+## עובדות (79)
 
 - **c18** ב-1971 פרסם פולקמן ב-New England Journal of Medicine מאמר מכונן שהציע שכל גדילת גידול תלויה באנגיוגנזה.
   - ציטוט: „In 1971 Folkman published a seminal paper in the New England Journal of Medicine, proposing the hypothesis that all tumor growth is angiogenesis-dependent.“
@@ -237,6 +237,12 @@
 - **c-aud-20261127-4** פולקמן שכנע רופא של חולה במיאלומה נפוצה לנסות אותו, ובניסוי שנערך בשלושה חולים הגיבו שניים מהם לטיפול בצורה דרמטית.
   - ציטוט: „That request led to a three-patient clinical trial, in which two of the three patients had a dramatic response to the drug.“
   - [D'Amato Lab (Harvard/Boston Children's): From thalidomide to Pomalyst](https://www.damatolab.com/from-thalidomide-to-pomalyst) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** יהודה פולקמן נולד ב-1933 בקליבלנד שבאוהיו, וליווה את אביו, שהיה רב, בביקורים אצל חולים בבתי חולים.
+  - ציטוט: „Folkman accompanied his father, a rabbi, on visits to hospital patients.“
+  - [Harvard Gazette, הספד, 2008](https://news.harvard.edu/gazette/story/2008/01/m-judah-folkman-biomedical-pioneer-dies-at-74) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון, ולפי ScienceWriters של איגוד כותבי המדע האמריקאי, דוברת העיתון אמרה שהוא עומד מאחורי דיוק הכתבה
+  - ציטוט: „We stand by the accuracy of the story.“
+  - [National Association of Science Writers, ScienceWriters, Spring-Summer 1998, on the Kolata story](https://www.nasw.org/sites/default/files/sciencewriters/html/sprsu98tex/kolata.htm) · audit 2026-11-29 · confirmed
 
 ## מקורות (17)
 
@@ -297,7 +303,7 @@
   - הארווארד גזט: ביותר מ-30 מדינות נוספות ‹c49›
   - WBUR, על בסיס ביוגרפיה של בית החולים: ב-27 מדינות נוספות ‹c50›
 - האם ג'יימס ווטסון אמר לניו יורק טיימס שפולקמן ירפא את הסרטן בתוך שנתיים?
-  - ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון ועמד מאחורי הכתבה ‹c-aud-20261127-2›
+  - ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון, ולפי ScienceWriters של איגוד כותבי המדע האמריקאי, דוברת העיתון אמרה שהוא עומד מאחורי דיוק הכתבה ‹c-aud-20261127-2, c-aud-20261129-2›
   - ג'יימס ווטסון, במכתב לטיימס: לא. הוא אמר רק שאנדוסטטין ואנגיוסטטין ייכנסו לניסויים קליניים עד סוף השנה ‹c-aud-20261127-3›
 
 ## מה לא נמצא
@@ -306,7 +312,7 @@
 
 ## הערות מהדרך
 
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://pubmed.ncbi.nlm.nih.gov/4938153/
 - המקור לא נפתח בהורדה: https://fi.edu/en/awards/laureates/judah-folkman
 - המקור לא נפתח בהורדה: https://webarchive.library.unt.edu/eot2008/20090509090251/http://www.cancer.gov/ncicancerb

@@ -85,9 +85,10 @@
    "paragraphs": [
     [
      {
-      "text": "הבן ליווה אותו בביקורים אצל חולים בבתי חולים.",
+      "text": "יהודה פולקמן נולד ב-1933 בקליבלנד שבאוהיו, וליווה את אביו, שהיה רב, בביקורים אצל חולים בבתי חולים.",
       "claims": [
-       "c90"
+       "c90",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -670,9 +671,10 @@
    "question": "האם ג'יימס ווטסון אמר לניו יורק טיימס שפולקמן ירפא את הסרטן בתוך שנתיים?",
    "versions": [
     {
-     "says": "ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון ועמד מאחורי הכתבה",
+     "says": "ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון, ולפי ScienceWriters של איגוד כותבי המדע האמריקאי, דוברת העיתון אמרה שהוא עומד מאחורי דיוק הכתבה",
      "claims": [
-      "c-aud-20261127-2"
+      "c-aud-20261127-2",
+      "c-aud-20261129-2"
      ]
     },
     {
@@ -1311,6 +1313,24 @@
    "source": "src14",
    "quote": "That request led to a three-patient clinical trial, in which two of the three patients had a dramatic response to the drug.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "יהודה פולקמן נולד ב-1933 בקליבלנד שבאוהיו, וליווה את אביו, שהיה רב, בביקורים אצל חולים בבתי חולים.",
+   "source": "src5",
+   "quote": "Folkman accompanied his father, a rabbi, on visits to hospital patients.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון, ולפי ScienceWriters של איגוד כותבי המדע האמריקאי, דוברת העיתון אמרה שהוא עומד מאחורי דיוק הכתבה",
+   "source": "src9001",
+   "quote": "We stand by the accuracy of the story.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -176,10 +176,11 @@
     ],
     [
      {
-      "text": "The first blood transfusion experiments were carried out in the 1660s, and soon afterwards the dangerous practice was banned in France and England.",
+      "text": "The first blood transfusion experiments were carried out in the 1660s. In 1668 France banned transfusing blood from animals into humans, and some years later the British Parliament also banned blood transfusion.",
       "claims": [
        "c9",
-       "c-aud-20261127-2"
+       "c-aud-20261127-2",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1405,6 +1406,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ניסויי עירוי הדם הראשונים נעשו בשנות ה-60 של המאה ה-17. ב-1668 נאסר בצרפת עירוי דם מבעלי חיים לבני אדם, וכעבור כמה שנים אסר גם הפרלמנט הבריטי את עירויי הדם.",
+   "source": "src9003",
+   "quote": "In 1668, the Chamber of Deputies declared that the transfusion of blood from animals into humans was prohibited",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1475,6 +1485,13 @@
    "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion",
    "kind": "reference",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9003",
+   "label": "Encyclopedia.com (Gale, Science and Its Times), The Beginnings of Blood Transfusion",
+   "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/beginnings-blood-transfusion",
+   "kind": "reference",
+   "date": "2026-11-29"
   }
  ],
  "media": [

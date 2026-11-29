@@ -85,9 +85,10 @@
    "paragraphs": [
     [
      {
-      "text": "The son accompanied him on visits to hospital patients.",
+      "text": "Judah Folkman was born in 1933 in Cleveland, Ohio, and accompanied his father, a rabbi, on visits to hospital patients.",
       "claims": [
-       "c90"
+       "c90",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -670,9 +671,10 @@
    "question": "Did James Watson tell The New York Times that Folkman would cure cancer within two years?",
    "versions": [
     {
-     "says": "The New York Times and Scientific American: yes. The Times quoted Watson and stood by its story",
+     "says": "The New York Times and Scientific American: yes. The Times quoted Watson, and according to ScienceWriters of the National Association of Science Writers, a Times spokeswoman said the paper stood by the accuracy of the story",
      "claims": [
-      "c-aud-20261127-2"
+      "c-aud-20261127-2",
+      "c-aud-20261129-2"
      ]
     },
     {
@@ -1311,6 +1313,24 @@
    "source": "src14",
    "quote": "That request led to a three-patient clinical trial, in which two of the three patients had a dramatic response to the drug.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "יהודה פולקמן נולד ב-1933 בקליבלנד שבאוהיו, וליווה את אביו, שהיה רב, בביקורים אצל חולים בבתי חולים.",
+   "source": "src5",
+   "quote": "Folkman accompanied his father, a rabbi, on visits to hospital patients.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "ניו יורק טיימס ו-Scientific American: כן. הטיימס ציטט את ווטסון, ולפי ScienceWriters של איגוד כותבי המדע האמריקאי, דוברת העיתון אמרה שהוא עומד מאחורי דיוק הכתבה",
+   "source": "src9001",
+   "quote": "We stand by the accuracy of the story.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

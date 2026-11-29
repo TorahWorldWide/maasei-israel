@@ -245,9 +245,10 @@
       ]
      },
      {
-      "text": "In their first meeting, in February 1946, Axelrod and Brodie spoke for hours about ways to solve the problem.",
+      "text": "Axelrod was advised to seek help from Dr. Bernard Brodie of the Goldwater Memorial Hospital, a New York University division, an authority on drug metabolism; in their first meeting, in February 1946, the two spoke for hours about ways to solve the problem.",
       "claims": [
-       "c22"
+       "c22",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1385,6 +1386,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "אקסלרוד קיבל עצה לפנות לד\"ר ברנרד ברודי מבית החולים גולדווטר, שהשתייך לאוניברסיטת ניו יורק, מומחה לחילוף החומרים של תרופות; בפגישה הראשונה שלהם, בפברואר 1946, שוחחו השניים שעות על דרכים לפתור את הבעיה.",
+   "source": "src3",
+   "quote": "It was recommended to Julie that he seek advice from Dr. Bernard Brodie, then at the Goldwater Memorial Hospital, a New York University division, who was an authority on drug metabolism.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

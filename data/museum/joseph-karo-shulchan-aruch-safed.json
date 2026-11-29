@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "joseph-karo-shulchan-aruch-safed",
- "deed": "יוסף קארו חיבר את השולחן ערוך בצפת — ספר ההלכה שמאות שנים מנחה יהודים בכל העולם",
+ "deed": "יוסף קארו, הרב המוביל של צפת, חיבר את השולחן ערוך — ספר ההלכה שמאות שנים מנחה יהודים בכל העולם",
  "canonical_type": "cultural-creation",
  "year": "1522",
  "title": "יוסף קארו והשולחן ערוך",
@@ -698,9 +698,10 @@
      ]
     },
     {
-     "says": "כשלושים ושתיים שנה",
+     "says": "Winner's Auctions, לפי הקולופון בסוף הספר: כשלושים ושתיים שנה, אם מחשבים גם את ההגהות למהדורה השנייה, שהושלמו ב-1554 (הספר עצמו הושלם ב-1542)",
      "claims": [
-      "c97"
+      "c97",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1380,6 +1381,15 @@
    "quote": "was occupied with his magnum opus , Beit Yosef , for 32 years!",
    "status": "confirmed",
    "locator": "שורה 21"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "Winner's Auctions, לפי הקולופון בסוף הספר: כשלושים ושתיים שנה, אם מחשבים גם את ההגהות למהדורה השנייה, שהושלמו ב-1554 (הספר עצמו הושלם ב-1542)",
+   "source": "src12",
+   "quote": "I worked on its glosses further for the second edition, completing that in 1554.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

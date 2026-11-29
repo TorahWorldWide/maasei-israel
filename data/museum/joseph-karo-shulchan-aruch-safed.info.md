@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (78)
+## עובדות (79)
 
 - **c68** לפי New World Encyclopedia, קארו היה מהכותבים החשובים ביותר ביהדות הרבנית, מחבר השולחן ערוך.
   - ציטוט: „was one of the most significant writers in rabbinic Judaism, being the author of the Shulchan Aruch, an authoritative work on Halakhah (Jewish law)“
@@ -240,6 +240,9 @@
 - **c97** כשלושים ושתיים שנה
   - ציטוט: „was occupied with his magnum opus , Beit Yosef , for 32 years!“
   - [Winner's Auctions: Beit Yosef, Rabbi Yosef Karo (item description citing the colophon on the book's final leaf)](https://winners-auctions.com/en/?p=158054) · שורה 21 · confirmed
+- **c-aud-20261129-1** Winner's Auctions, לפי הקולופון בסוף הספר: כשלושים ושתיים שנה, אם מחשבים גם את ההגהות למהדורה השנייה, שהושלמו ב-1554 (הספר עצמו הושלם ב-1542)
+  - ציטוט: „I worked on its glosses further for the second edition, completing that in 1554.“
+  - [Winner's Auctions: Beit Yosef, Rabbi Yosef Karo (item description citing the colophon on the book's final leaf)](https://winners-auctions.com/en/?p=158054) · audit 2026-11-29 · confirmed
 
 ## מקורות (10)
 
@@ -296,7 +299,7 @@
 - כמה זמן נמשכה כתיבת הבית יוסף?
   - האנציקלופדיה היהודית: מ-1522 עד 1542 ‹c19›
   - EBSCO: כעשרים שנה ‹c21›
-  - כשלושים ושתיים שנה ‹c97›
+  - Winner's Auctions, לפי הקולופון בסוף הספר: כשלושים ושתיים שנה, אם מחשבים גם את ההגהות למהדורה השנייה, שהושלמו ב-1554 (הספר עצמו הושלם ב-1542) ‹c97, c-aud-20261129-1›
 - באיזו שנה הגיע קארו לארץ ישראל?
   - האנציקלופדיה היהודית: בסביבות 1535 ‹c11›
   - EBSCO: ב-1536 עזב את טורקיה והגיע בסופו של דבר לצפת ‹c12›
@@ -312,6 +315,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: only 0 official/court/press/book sources
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Joseph-ben-Ephraim-Karo
 - המקור לא נפתח בהורדה: https://ou.org/judaism-101/bios/leaders-in-the-diaspora/rabbi-joseph-karo
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.hamichlol.org.il/שולחן_ערוך

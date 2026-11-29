@@ -641,9 +641,10 @@
       ]
      },
      {
-      "text": "According to historian Derek Penslar, Herzl claimed authority to act on behalf of the entire Jewish people, and created the Zionist Organization with himself as its guiding head, with no possibility of removing him.",
+      "text": "According to historian Derek Penslar, Herzl claimed authority to act on behalf of the entire Jewish people, and created the Zionist Organization with himself as its self-appointed head, not subject to recall.",
       "claims": [
-       "c40"
+       "c40",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1436,6 +1437,15 @@
    "source": "src2",
    "quote": "About one-third of the attendees were from eastern Europe.",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ההיסטוריון דרק פנסלר, הרצל טען שיש לו סמכות לפעול בשם העם היהודי כולו, והקים את ההסתדרות הציונית ומינה את עצמו לראשה, בלי אפשרות להדיח אותו.",
+   "source": "src2",
+   "quote": "created the Zionist Organization with himself as its self-appointed head, not subject to recall",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }

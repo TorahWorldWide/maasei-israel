@@ -514,9 +514,10 @@
     ],
     [
      {
-      "text": "המפלגה הייתה מוכנה להגביל עלייה יהודית גם בזמן השמדת יהודי אירופה, ונשארה שולית.",
+      "text": "בתחילת שנות הארבעים הקימה סאלד עם יהודה מאגנס ומרטין בובר את מפלגת איחוד, שתמכה במדינה דו-לאומית. המפלגה הייתה מוכנה להגביל עלייה יהודית גם בזמן השמדת יהודי אירופה, ונשארה שולית.",
       "claims": [
-       "c37"
+       "c37",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1030,6 +1031,15 @@
    "quote": "responsible for rescuing 30,000 Jewish children from Nazi Europe",
    "status": "confirmed",
    "locator": "שורה 10"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בתחילת שנות הארבעים הקימה סאלד עם יהודה מאגנס ומרטין בובר את מפלגת איחוד, שתמכה במדינה דו-לאומית. המפלגה הייתה מוכנה להגביל עלייה יהודית גם בזמן השמדת יהודי אירופה, ונשארה שולית.",
+   "source": "src1",
+   "quote": "and the philosopher Martin Buber to form the Ihud Party, which supported a binational state",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

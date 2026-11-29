@@ -1,15 +1,16 @@
 {
  "schema": "maasei-museum/1",
  "slug": "gil-shwed-check-point-cybersecurity",
- "deed": "גיל שוד ייסד את צ'ק פוינט — חברת אבטחת הסייבר הטהורה הגדולה בעולם",
+ "deed": "גיל שוד היה בין מייסדי צ'ק פוינט, חברת אבטחת המידע הישראלית",
  "canonical_type": "single-inventor",
  "year": "1993",
  "title": "גיל שוד מייסד צ'ק פוינט",
  "trailer": [
   {
-   "text": "צ'ק פוינט היא חברת הסייבר הטהורה הגדולה בעולם.",
+   "text": "בהודעה לעיתונות על נתוני 2014, צ'ק פוינט הציגה את עצמה כספקית האבטחה הטהורה הגדולה בעולם.",
    "claims": [
-    "c71"
+    "c71",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -163,9 +164,10 @@
       ]
      },
      {
-      "text": "השלושה הבינו שעסקים שיתחברו לאינטרנט יזדקקו להגנות, וכך נוצר שוק ליכולות חסימה ובקרת פרוטוקולים.",
+      "text": "שוד, נכט וחבר נוסף, שלמה קרמר, ששירת עם שוד בצה\"ל, הבינו שעסקים שיתחברו לאינטרנט יזדקקו להגנות, וכך נוצר שוק ליכולות חסימה ובקרת פרוטוקולים.",
       "claims": [
-       "c9"
+       "c9",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -196,9 +198,7 @@
    "media": [
     "m10"
    ],
-   "disagreements": [
-    "d3"
-   ]
+   "disagreements": []
   },
   {
    "id": "s4",
@@ -276,9 +276,10 @@
       ]
      },
      {
-      "text": "בשנתיים שלפני 1999 נאלץ שוד להתמודד עם הערכות של אנליסטים, ולפיהן שוק חומות האש עומד להיעלם.",
+      "text": "לפי גלובס בדצמבר 1999, בשנתיים האחרונות נאלץ שוד להתמודד עם הערכות של אנליסטים, ולפיהן שוק חומות האש עומד להיעלם.",
       "claims": [
-       "c20"
+       "c20",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -386,9 +387,10 @@
     ],
     [
      {
-      "text": "כלכליסט: מאז הקמת החברה",
+      "text": "לפי כלכליסט ב-2018, שוד כיהן כמנכ\"ל צ'ק פוינט מאז הקמתה.",
       "claims": [
-       "c35"
+       "c35",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -560,24 +562,6 @@
      "says": "CIO: הוצג ב-1993",
      "claims": [
       "c39"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d3",
-   "question": "בן כמה היה שוד כשהקים את צ'ק פוינט?",
-   "versions": [
-    {
-     "says": "הספר The Battle for the Cybersecurity Industry: ב-1991 היה בן 22, ישר אחרי הצבא",
-     "claims": [
-      "c36"
-     ]
-    },
-    {
-     "says": "CIO: היה כמעט בן 25 כשהקים את החברה עם שני עמיתים",
-     "claims": [
-      "c37"
      ]
     }
    ]
@@ -979,22 +963,6 @@
    "locator": "שורה 12"
   },
   {
-   "id": "c36",
-   "text": "לפי הספר, ב-1991 היה שוד בן 22 וישר אחרי הצבא.",
-   "source": "src7",
-   "quote": "Aged 22 and fresh out of the army, back in 1991, Shwed",
-   "status": "confirmed",
-   "locator": "שורה 27"
-  },
-  {
-   "id": "c37",
-   "text": "לפי CIO, שוד היה כמעט בן 25 כשהוא ושני עמיתים הקימו את צ'ק פוינט.",
-   "source": "src4",
-   "quote": "He was just shy of 25 when he and two colleagues started Check Point Software.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
    "id": "c35",
    "text": "לפי כלכליסט, שוויד מכהן כמנכ\"ל צ'ק פוינט מאז הקמתה.",
    "source": "src2",
@@ -1081,6 +1049,42 @@
    "quote": "As of December 31, 2022, we own our headquarters located in Tel Aviv, Israel",
    "status": "confirmed",
    "locator": "audit 27.11"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כלכליסט ב-2018, שוד כיהן כמנכ\"ל צ'ק פוינט מאז הקמתה.",
+   "source": "src2",
+   "quote": "שוויד מכהן כמנכ\"ל צ'ק פוינט מאז הקמתה",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "בהודעה לעיתונות על נתוני 2014, צ'ק פוינט הציגה את עצמה כספקית האבטחה הטהורה הגדולה בעולם.",
+   "source": "src8",
+   "quote": "the largest pure-play security vendor globally",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "שוד, נכט וחבר נוסף, שלמה קרמר, ששירת עם שוד בצה\"ל, הבינו שעסקים שיתחברו לאינטרנט יזדקקו להגנות, וכך נוצר שוק ליכולות חסימה ובקרת פרוטוקולים.",
+   "source": "src9",
+   "quote": "Shwed, Nacht and another friend, Shlomo Kramer, who had served with Shwed in the IDF,",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי גלובס בדצמבר 1999, בשנתיים האחרונות נאלץ שוד להתמודד עם הערכות של אנליסטים, ולפיהן שוק חומות האש עומד להיעלם.",
+   "source": "src6",
+   "quote": "In the past two years, Shwed has had to face analysts' estimates that the Firewall market is on the verge of disappearing",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1113,12 +1117,6 @@
    "label": "Globes, Gil Shwed - Check Point",
    "url": "https://en.globes.co.il/en/article-380714",
    "kind": "press"
-  },
-  {
-   "id": "src7",
-   "label": "The Battle for the Cybersecurity Industry, פרק 5: The Pioneer—The Story of Check Point",
-   "url": "https://www.oreilly.com/library/view/the-battle-for/9781394174157/c05.xhtml",
-   "kind": "book"
   },
   {
    "id": "src8",

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (59)
+## עובדות (61)
 
 - **c42** שוד יקבל את פרס ישראל למפעל חיים בתחום טכנולוגיה וחדשנות יישומית.
   - ציטוט: „יקבל את פרס ישראל למפעל חיים בתחום טכנולוגיה וחדשנות יישומית“
@@ -144,12 +144,6 @@
 - **c50** לפי סרוגים, הונו האישי של שויד נאמד בכ-2 מיליארד דולר.
   - ציטוט: „הונו האישי נאמד בכ-2 מיליארד דולרים, והוא מאנשי העסקים העשירים בישראל.“
   - [סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018](https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה) · שורה 12 · confirmed
-- **c36** לפי הספר, ב-1991 היה שוד בן 22 וישר אחרי הצבא.
-  - ציטוט: „Aged 22 and fresh out of the army, back in 1991, Shwed“
-  - [The Battle for the Cybersecurity Industry, פרק 5: The Pioneer—The Story of Check Point](https://www.oreilly.com/library/view/the-battle-for/9781394174157/c05.xhtml) · שורה 27 · confirmed
-- **c37** לפי CIO, שוד היה כמעט בן 25 כשהוא ושני עמיתים הקימו את צ'ק פוינט.
-  - ציטוט: „He was just shy of 25 when he and two colleagues started Check Point Software.“
-  - [CIO, פרופיל של גיל שוד](https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html) · שורה 4 · confirmed
 - **c35** לפי כלכליסט, שוויד מכהן כמנכ"ל צ'ק פוינט מאז הקמתה.
   - ציטוט: „שוויד מכהן כמנכ"ל צ'ק פוינט מאז הקמתה; כיום החברה נחשבת לחברה הישראלית“
   - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · שורה 84 · confirmed
@@ -183,15 +177,26 @@
 - **c-audit-1** לפי הדוח השנתי של צ'ק פוינט לרשות ניירות הערך האמריקאית, נכון ל-31 בדצמבר 2022 החברה מחזיקה במטה משלה בתל אביב.
   - ציטוט: „As of December 31, 2022, we own our headquarters located in Tel Aviv, Israel“
   - [Check Point Software, Form 20-F FY2022 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1015922/000119312523122355/d473301d20f.htm) · audit 27.11 · confirmed
+- **c-aud-20261129-1** לפי כלכליסט ב-2018, שוד כיהן כמנכ"ל צ'ק פוינט מאז הקמתה.
+  - ציטוט: „שוויד מכהן כמנכ"ל צ'ק פוינט מאז הקמתה“
+  - [כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018](https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** בהודעה לעיתונות על נתוני 2014, צ'ק פוינט הציגה את עצמה כספקית האבטחה הטהורה הגדולה בעולם.
+  - ציטוט: „the largest pure-play security vendor globally“
+  - [Check Point: IDC names Check Point leader in worldwide firewall and UTM appliance market (press release)](https://www.checkpoint.com/fr/press-releases/idc-names-check-point-leader-worldwide-firewall-utm-appliance-market/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** שוד, נכט וחבר נוסף, שלמה קרמר, ששירת עם שוד בצה"ל, הבינו שעסקים שיתחברו לאינטרנט יזדקקו להגנות, וכך נוצר שוק ליכולות חסימה ובקרת פרוטוקולים.
+  - ציטוט: „Shwed, Nacht and another friend, Shlomo Kramer, who had served with Shwed in the IDF,“
+  - [The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz](https://www.theregister.com/2013/04/23/check_point_profile/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי גלובס בדצמבר 1999, בשנתיים האחרונות נאלץ שוד להתמודד עם הערכות של אנליסטים, ולפיהן שוק חומות האש עומד להיעלם.
+  - ציטוט: „In the past two years, Shwed has had to face analysts' estimates that the Firewall market is on the verge of disappearing“
+  - [Globes, Gil Shwed - Check Point](https://en.globes.co.il/en/article-380714) · audit 2026-11-29 · confirmed
 
-## מקורות (12)
+## מקורות (11)
 
 - **src2** כלכליסט, פרס ישראל להייטק יוענק לגיל שוויד, 2018 · press · https://www.calcalist.co.il/articles/0,7340,L-3733208,00.html
 - **src3** The Register, פרופיל של גיל שוד, 23.4.2013 · press · https://www.theregister.co.uk/2013/04/23/check_point_profile/
 - **src4** CIO, פרופיל של גיל שוד · press · https://www.cio.com/article/270359/innovation-cio-20-20-honorees-innovator-s-profile-gil-schwed-of-check-point-software-technologies.html
 - **src5** סרוגים, חתן פרס ישראל בתחום טכנולוגיה, 2018 · press · https://www.srugim.co.il/242700-לראשונה-חתן-פרס-ישראל-בתחום-טכנולוגיה
 - **src6** Globes, Gil Shwed - Check Point · press · https://en.globes.co.il/en/article-380714
-- **src7** The Battle for the Cybersecurity Industry, פרק 5: The Pioneer—The Story of Check Point · book · https://www.oreilly.com/library/view/the-battle-for/9781394174157/c05.xhtml
 - **src8** Check Point: IDC names Check Point leader in worldwide firewall and UTM appliance market (press release) · official · https://www.checkpoint.com/fr/press-releases/idc-names-check-point-leader-worldwide-firewall-utm-appliance-market/
 - **src9** The Register: Firewall tech pioneer Gil Shwed: Former teen sysadmin on today's infosec biz · press · https://www.theregister.com/2013/04/23/check_point_profile/
 - **src10** Globes: "Globes" names Gil Shwed "Person of the Year" · press · https://en.globes.co.il/en/article-globes-names-gil-shwed-person-of-the-year-1000991417
@@ -274,7 +279,7 @@
 - **m13** ראיון של CNBC עם מנכ"ל צ'ק פוינט גיל שויד על איומי סייבר ועל שוק הפשע המקוון. · https://www.youtube.com/watch?v=VnmCu-2F_Xo · CNBC Television
 - **m14** ראיון עם גיל שויד על בניית צ'ק פוינט לחברת סייבר של 20 מיליארד דולר, החל מפגם אבטחה שזיהה כמתכנת. · https://www.youtube.com/watch?v=f0auHjT5s9g · Ilana Golan - Leap Academy | Career Reinvention
 
-## מחלוקות (4)
+## מחלוקות (3)
 
 - באיזה גיל התחיל שוד עם מחשבים?
   - The Register: בגיל 10 החל ללמוד מחשבים פעם בשבוע בירושלים ‹c23›
@@ -283,9 +288,6 @@
   - The Register: הוצג לראשונה לציבור בלאס וגאס ב-1994 ‹c12›
   - הגרסה הראשונה יצאה ב-1994 ‹c81›
   - CIO: הוצג ב-1993 ‹c39›
-- בן כמה היה שוד כשהקים את צ'ק פוינט?
-  - הספר The Battle for the Cybersecurity Industry: ב-1991 היה בן 22, ישר אחרי הצבא ‹c36›
-  - CIO: היה כמעט בן 25 כשהקים את החברה עם שני עמיתים ‹c37›
 - מה שווי ההון של שוד?
   - סרוגים: כ-2 מיליארד דולר ‹c50›
   - ב-2018 החזיק ב-19.1% ממניות צ'ק פוינט, בשווי משוער של 3.4 מיליארד דולר ‹c82›
@@ -296,6 +298,7 @@
 
 ## הערות מהדרך
 
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://innovationisrael.org.il/press_release/ברכתו-של-מנכל-רשות-החדשנות-אהרון-אהרון/
 - המקור לא נפתח בהורדה: https://www.israel21c.org/?p=3026
 - מחלוקת שנרשמה במחקר: תאריך הרעיון ל-FireWall-1: אפריל 1993 לפי מקור אחד, והקמת החברה ביולי 1993 לפי אחר.

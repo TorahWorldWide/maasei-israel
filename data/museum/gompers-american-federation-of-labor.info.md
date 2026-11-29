@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (77)
+## עובדות (79)
 
 - **c1** לפי משרד העבודה האמריקאי, סמואל גומפרס, יצרן סיגרים במקצועו, הפך ב-1886 לנשיאה הראשון של הפדרציה האמריקנית של העבודה שהוקמה זה עתה.
   - ציטוט: „Samuel Gompers was a cigarmaker who, in 1886, became the first president of the newly-formed American Federation of Labor.“
@@ -237,6 +237,12 @@
 - **c-aud-20261128-3** Dictionary of American History: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000
   - ציטוט: „In all, 42 delegates from 25 labor organizations assembled, claiming to represent over 315,000 members.“
   - [Dictionary of American History via Encyclopedia.com, American Federation of Labor](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-federation-labor) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי EBSCO, ועידת ה-FOTLU ב-1884 החליטה שאחרי 1 במאי 1886 שמונה שעות יהוו יום עבודה.
+  - ציטוט: „at its 1884 convention, had adopted a resolution asserting that after May 1, 1886, eight hours should constitute a working day“
+  - [EBSCO Research Starters, American Federation of Labor](https://ebsco.com/research-starters/history/american-federation-labor) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** St. James Encyclopedia of Labor History Worldwide: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000
+  - ציטוט: „The initial membership of the AFL was estimated at about 140,000 workers grouped in 25 national unions.“
+  - [Dictionary of American History via Encyclopedia.com, American Federation of Labor](https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-federation-labor) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -288,7 +294,7 @@
   - The Jewish Press: נבחר מחדש מדי שנה פרט ל-1894–95 ‹c17›
 - כמה חברים היו בפדרציה בשנת היסוד, 1886?
   - ארכיון הנשים היהודיות: 50,000 חברים ב-1886 ‹c-aud-20261128-2›
-  - Dictionary of American History: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000 ‹c-aud-20261128-3›
+  - St. James Encyclopedia of Labor History Worldwide: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000 ‹c-aud-20261128-3, c-aud-20261129-1›
 
 ## מה לא נמצא
 
@@ -299,7 +305,7 @@
 
 - מחלוקת d1 יושבה (settle 24.11): היכן נולד גומפרס? · https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/
 - מחלוקת d5 יושבה (settle 24.11): מתי נפטר גומפרס ב-1924? · https://blogs.loc.gov/inside_adams/2023/05/samuel-gompers-american-federation-of-labor/
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://gompers.umd.edu/index.htm
 - המקור לא נפתח בהורדה: https://www.govinfo.gov/content/pkg/CRI-1986/html/CRI-1986-AMERICAN-FEDERATION-OF-LABOR.ht
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Samuel-Gompers

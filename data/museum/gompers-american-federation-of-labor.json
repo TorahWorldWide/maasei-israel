@@ -272,9 +272,10 @@
       ]
      },
      {
-      "text": "לפי EBSCO, ועידת הפדרציה ב-1884 החליטה שאחרי 1 במאי 1886 שמונה שעות יהוו יום עבודה.",
+      "text": "לפי EBSCO, ועידת ה-FOTLU ב-1884 החליטה שאחרי 1 במאי 1886 שמונה שעות יהוו יום עבודה.",
       "claims": [
-       "c62"
+       "c62",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -731,9 +732,10 @@
      ]
     },
     {
-     "says": "Dictionary of American History: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000",
+     "says": "St. James Encyclopedia of Labor History Worldwide: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000",
      "claims": [
-      "c-aud-20261128-3"
+      "c-aud-20261128-3",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1371,6 +1373,24 @@
    "source": "src9002",
    "quote": "In all, 42 delegates from 25 labor organizations assembled, claiming to represent over 315,000 members.",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי EBSCO, ועידת ה-FOTLU ב-1884 החליטה שאחרי 1 במאי 1886 שמונה שעות יהוו יום עבודה.",
+   "source": "src6",
+   "quote": "at its 1884 convention, had adopted a resolution asserting that after May 1, 1886, eight hours should constitute a working day",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "St. James Encyclopedia of Labor History Worldwide: כ-140,000 עובדים ב-25 איגודים לאומיים; הצירים טענו שהם מייצגים יותר מ-315,000",
+   "source": "src9002",
+   "quote": "The initial membership of the AFL was estimated at about 140,000 workers grouped in 25 national unions.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

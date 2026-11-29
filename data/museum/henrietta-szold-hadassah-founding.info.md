@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (52)
+## עובדות (53)
 
 - **c31** סאלד, מנהיגת הדסה בשנותיה הראשונות, הייתה יהודייה אמריקנית שעלתה לפלסטין בגיל שישים.
   - ציטוט: „The leader of Hadassah in its early years, Henrietta Szold, was a Jewish American who immigrated to Palestine at the age of sixty.“
@@ -162,6 +162,9 @@
 - **c62** עליית הנוער הצילה 30,000 ילדים יהודים מאירופה הנאצית
   - ציטוט: „responsible for rescuing 30,000 Jewish children from Nazi Europe“
   - [Kenyon College Digital Collections: Bulmash Freier collection](https://digital.kenyon.edu/bulmash_freier/) · שורה 10 · confirmed
+- **c-aud-20261129-1** בתחילת שנות הארבעים הקימה סאלד עם יהודה מאגנס ומרטין בובר את מפלגת איחוד, שתמכה במדינה דו-לאומית. המפלגה הייתה מוכנה להגביל עלייה יהודית גם בזמן השמדת יהודי אירופה, ונשארה שולית.
+  - ציטוט: „and the philosopher Martin Buber to form the Ihud Party, which supported a binational state“
+  - [Dissent Magazine, The Late-Blooming Vision of Henrietta Szold](https://dissentmagazine.org/online_articles/the-late-blooming-vision-of-henrietta-szold/) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -231,6 +234,7 @@
 ## הערות מהדרך
 
 - מחלוקת d4 יושבה (settle 24.11): מתי עלתה סאלד לארץ? · https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/szold-henrietta-1860-1945
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.britannica.com/print/article/579365
 - המקור לא נפתח בהורדה: https://www.jewishencyclopedia.com/articles/14181-szold-henrietta
 - מחלוקת שנרשמה במחקר: המקורות חלוקים בשנת שינוי שם היחידה הרפואית: 1921 לפי Jewish Virtual Library, 1922 לפי Britannica, 1924 לפי ויקיפדיה.

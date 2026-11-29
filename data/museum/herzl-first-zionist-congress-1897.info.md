@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (82)
+## עובדות (83)
 
 - **c55** בנימין זאב (תיאודור) הרצל, איש וינה, הוא מי שהוביל את הקונגרס, לפי מקור ראשון.
   - ציטוט: „קשה למצוא אדם ראוי לשני הכתרים הללו כבנימין זאב (תיאודור) הרצל.“
@@ -252,6 +252,9 @@
 - **c-aud-20261128-3** ההיסטוריון דרק פנסלר: רק כשליש באו ממזרח אירופה, וגרמניה ושווייץ היו מיוצגות ביתר
   - ציטוט: „About one-third of the attendees were from eastern Europe.“
   - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי ההיסטוריון דרק פנסלר, הרצל טען שיש לו סמכות לפעול בשם העם היהודי כולו, והקים את ההסתדרות הציונית ומינה את עצמו לראשה, בלי אפשרות להדיח אותו.
+  - ציטוט: „created the Zionist Organization with himself as its self-appointed head, not subject to recall“
+  - [Times of Israel blogs, Bonnie K. Goodman, Theodor Herzl: Myth, Reality and the First Zionist Congress 125 Years Later](https://blogs.timesofisrael.com/theodor-herzl-myth-reality-and-the-first-zionist-congress-125-years-later/) · audit 2026-11-29 · confirmed
 
 ## מקורות (8)
 
@@ -311,7 +314,7 @@
 ## הערות מהדרך
 
 - מחלוקת d3 יושבה (settle 24.11): מתי פורסם "מדינת היהודים"? · https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/jewish-state
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://publish.iupress.indiana.edu/read/negotiating-arab-israeli-peace-third-edition-appe
 - המקור לא נפתח בהורדה: https://israeled.org/timeline/the-first-world-zionist-congress/
 - המקור לא נפתח בהורדה: https://historycentral.com/Israel/1887FirstZionistCong.html

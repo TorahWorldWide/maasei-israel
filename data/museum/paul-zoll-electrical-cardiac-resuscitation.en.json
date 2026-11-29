@@ -522,25 +522,28 @@
     ],
     [
      {
-      "text": "According to Encyclopedia.com, in 1994",
+      "text": "According to Encyclopedia.com, Zoll retired in 1994.",
       "claims": [
-       "c52"
+       "c52",
+       "c-aud-20261129-1"
       ]
      }
     ],
     [
      {
-      "text": "According to Encyclopedia.com, respiratory arrest",
+      "text": "According to Encyclopedia.com, the cause of his death was respiratory arrest.",
       "claims": [
-       "c52"
+       "c52",
+       "c-aud-20261129-2"
       ]
      }
     ],
     [
      {
-      "text": "According to the Harvard memorial minute, she is a science editor",
+      "text": "According to the Harvard memorial minute, his daughter Mary is a science editor.",
       "claims": [
-       "c67"
+       "c67",
+       "c-aud-20261129-3"
       ]
      }
     ]
@@ -1064,6 +1067,33 @@
    "source": "src1",
    "quote": "graduating summa cum laude in 1932, and went on to earn his M.D. at Harvard Medical School in 1936",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי Encyclopedia.com, זול פרש לגמלאות ב-1994.",
+   "source": "src1",
+   "quote": "He retired in 1994, and died of respiratory arrest",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי Encyclopedia.com, סיבת מותו הייתה דום נשימה.",
+   "source": "src1",
+   "quote": "died of respiratory arrest in Chestnut Hill, Massachusetts, on January 5, 1999",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי ההספד של הרווארד, בתו מרי היא עורכת מדעית.",
+   "source": "src3",
+   "quote": "His daughter Mary is a science editor.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

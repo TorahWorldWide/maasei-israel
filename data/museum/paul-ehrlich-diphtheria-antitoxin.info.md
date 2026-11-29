@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (68)
+## עובדות (71)
 
 - **c1** פאול ארליך נולד ב-14 במרץ 1854 בשטרלן שבשלזיה, גרמניה (המקור מציין שלזיה עילית).
   - ציטוט: „Paul Ehrlich was born on March 14, 1854 at Strehlen, in Upper Silesia*, Germany.“
@@ -210,8 +210,17 @@
 - **c-aud-20261127-2** פאול אוהלנהוט, מנהל המחלקה הבקטריולוגית במשרד הבריאות הקיסרי בברלין, ניהל עם ארליך מחלוקות ארוכות על השאלה מי גילה את הטיפול בארסן נגד עגבת.
   - ציטוט: „Dies führte zu ausgedehnten Prioritätsstreitigkeiten mit Paul Ehrlich (1854–1915)“
   - [Neue Deutsche Biographie 26 (2016), Hüntelmann, Uhlenhuth, Paul Theodor](https://www.deutsche-biographie.de/sfz48812.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי JewishGen, ב-1882 (אף שבהמשך אותו דף נכתב 1878)
+  - ציטוט: „After obtaining his doctorate in 1882“
+  - [JewishGen KehilaLinks, Paul Ehrlich](https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** מנהל המכון לחקר נסיובים ולבדיקת נסיובים, מ-1896
+  - ציטוט: „in 1896 the Institute for Serum Research and Serum Testing was established for him in a Berlin suburb“
+  - [Science History Institute, Paul Ehrlich](https://www.sciencehistory.org/education/scientific-biographies/paul-ehrlich/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית
+  - ציטוט: „Paul Ehrlich was born on March 14, 1854, at Strehlen, Upper Silesia.“
+  - [Encyclopedia.com, Paul Ehrlich](https://www.encyclopedia.com/people/medicine/medicine-biographies/paul-ehrlich) · audit 2026-11-29 · confirmed
 
-## מקורות (9)
+## מקורות (10)
 
 - **src1** NobelPrize.org, Paul Ehrlich – Biographical · official · https://www.nobelprize.org/prizes/medicine/1908/ehrlich/biographical/
 - **src2** Encyclopaedia Britannica, Paul Ehrlich · reference · https://www.britannica.com/biography/Paul-Ehrlich · ⚠ ויקי/בריטניקה: רק מפה, לא מקור (חוק מחקר 4)
@@ -222,6 +231,7 @@
 - **src7** The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian · press · https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/
 - **src9001** Paul-Ehrlich-Institut, 125 Years Paul-Ehrlich-Institut, 1 June 2021 · official · https://www.pei.de/EN/newsroom/hp-news/2021/210601-125-years-paul-ehrlich-institut-pei.html
 - **src9002** Neue Deutsche Biographie 26 (2016), Hüntelmann, Uhlenhuth, Paul Theodor · reference · https://www.deutsche-biographie.de/sfz48812.html
+- **src9003** Science History Institute, Paul Ehrlich · organisation · https://www.sciencehistory.org/education/scientific-biographies/paul-ehrlich/
 
 ## תמונות (38)
 
@@ -312,14 +322,14 @@
 ## מחלוקות (7)
 
 - באיזה חלק של שלזיה נולד ארליך?
-  - לפי מכון נובל, פאול ארליך נולד ב-14 במרץ 1854 בשטרלן שבשלזיה, גרמניה. ‹c1›
+  - לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית ‹c1, c-aud-20261129-3›
   - לפי JewishGen, שטרלן נמצאת בשלזיה התחתית ‹c2›
 - איזה ילד במשפחה היה ארליך?
   - לפי אנציקלופדיה.קום, הבן היחיד והילד הרביעי ‹c5›
   - לפי JewishGen, הילד השני של איסמר ורוזה ארליך ‹c6›
 - באיזו שנה קיבל ארליך את הדוקטורט?
   - לפי מכון נובל, ב-1878 ‹c11›
-  - לפי JewishGen, לאחר שקיבל את הדוקטורט עבד ארליך בשריטה בברלין כעוזר מנהל רפואי תחת תאודור פרריכס. ‹c12›
+  - לפי JewishGen, ב-1882 (אף שבהמשך אותו דף נכתב 1878) ‹c12, c-aud-20261129-1›
 - מי חילק 65,000 מנות חינם של סלברסן?
   - לפי המאמר בפרמקולוגיה, מכונו של ארליך, לניסויים קליניים ‹c50›
   - לפי בריטניקה, היצרן פארבוורקה-הואכסט, לרופאים ברחבי העולם ‹c51›
@@ -340,7 +350,7 @@
 
 ## הערות מהדרך
 
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://www.hu-berlin.de/en/about/history/nobel-laureates/ehrlich
 - מחלוקת שנרשמה במחקר: הנסיוב האנטי־דיפתרי נזקף בעיקר לאמיל פון בהרינג (פרס נובל ב־1901), וארליך תרם את התקינה. הנובל של ארליך ב־1908 ניתן על תורת החיסון ולא על הדיפתריה לבדה.

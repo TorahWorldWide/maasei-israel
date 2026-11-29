@@ -92,9 +92,10 @@
   },
   {
    "label": "תפקיד",
-   "value": "מנהל המכון לבקרת נסיובים טיפוליים, מסוף 1896",
+   "value": "מנהל המכון לחקר נסיובים ולבדיקת נסיובים, מ-1896",
    "claims": [
-    "c24"
+    "c24",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -620,9 +621,10 @@
    "question": "באיזה חלק של שלזיה נולד ארליך?",
    "versions": [
     {
-     "says": "לפי מכון נובל, פאול ארליך נולד ב-14 במרץ 1854 בשטרלן שבשלזיה, גרמניה.",
+     "says": "לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית",
      "claims": [
-      "c1"
+      "c1",
+      "c-aud-20261129-3"
      ]
     },
     {
@@ -662,9 +664,10 @@
      ]
     },
     {
-     "says": "לפי JewishGen, לאחר שקיבל את הדוקטורט עבד ארליך בשריטה בברלין כעוזר מנהל רפואי תחת תאודור פרריכס.",
+     "says": "לפי JewishGen, ב-1882 (אף שבהמשך אותו דף נכתב 1878)",
      "claims": [
-      "c12"
+      "c12",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1302,6 +1305,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי JewishGen, ב-1882 (אף שבהמשך אותו דף נכתב 1878)",
+   "source": "src3",
+   "quote": "After obtaining his doctorate in 1882",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "מנהל המכון לחקר נסיובים ולבדיקת נסיובים, מ-1896",
+   "source": "src9003",
+   "quote": "in 1896 the Institute for Serum Research and Serum Testing was established for him in a Berlin suburb",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית",
+   "source": "src4",
+   "quote": "Paul Ehrlich was born on March 14, 1854, at Strehlen, Upper Silesia.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1360,6 +1390,13 @@
    "url": "https://www.deutsche-biographie.de/sfz48812.html",
    "kind": "reference",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9003",
+   "label": "Science History Institute, Paul Ehrlich",
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/paul-ehrlich/",
+   "kind": "organisation",
+   "date": "2026-11-29"
   }
  ],
  "media": [

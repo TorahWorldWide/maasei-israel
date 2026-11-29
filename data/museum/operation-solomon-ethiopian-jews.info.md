@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (60)
+## עובדות (61)
 
 - **c46** לפי ישראל היום, מבצע שלמה היה מבצע העלייה השלישי מאתיופיה לישראל, אחרי מבצע משה ב-1984 ומבצע יהושע ב-1985.
   - ציטוט: „Operation Solomon was the third aliyah mission from Ethiopia to Israel. It was preceded by Operation Moses in 1984 and Operation Joshua in 1985.“
@@ -186,6 +186,9 @@
 - **c58** אבי מזרחי אמר בראיון ב-2021 ששוב יותר מ-14,000 יהודי אתיופיה הגיעו לישראל בתוך 24 שעות.
   - ציטוט: „More than 14,000 Ethiopian Jews were spared from decades of waiting, arriving in Israel via air shuttles within 24 hours“
   - [Jerusalem Post, היסטוריה](https://www.jpost.com/history/article-855393) · שורה 14 · confirmed
+- **c-aud-20261129-1** לפי הסוכנות היהודית, ההסכם מ-23 במאי אפשר ליהודים לצאת מאתיופיה בבת אחת, אחרי מכתבו של בוש לנשיא החדש טספיי גבר קידאן.
+  - ציטוט: „an agreement was reached on May 23, allowing Jews to leave Ethiopia all at once“
+  - [הסוכנות היהודית](https://jewishagency.org/?p=27604) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -289,6 +292,7 @@
 
 ## הערות מהדרך
 
+- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.idf.il/en/minisites/humanitarian-missions/today-in-history-idf-airlifts-14-500
 - המקור לא נפתח בהורדה: https://ejewishphilanthropy.com/operation-solomon-a-look-back-in-photos/
 - מחלוקת שנרשמה במחקר: מספר העולים: 14,325 (רוב המקורות), 14,500 (צה"ל) או מעל 14,000 (JDC).

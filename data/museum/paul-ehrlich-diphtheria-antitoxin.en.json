@@ -92,9 +92,10 @@
   },
   {
    "label": "Role",
-   "value": "Director of the Institute for the control of therapeutic sera, from the end of 1896",
+   "value": "Director of the Institute for Serum Research and Serum Testing, from 1896",
    "claims": [
-    "c24"
+    "c24",
+    "c-aud-20261129-2"
    ]
   },
   {
@@ -620,9 +621,10 @@
    "question": "In which part of Silesia was Ehrlich born?",
    "versions": [
     {
-     "says": "According to the Nobel Institute, Paul Ehrlich was born on March 14, 1854, in Strehlen, Silesia, Germany.",
+     "says": "According to Encyclopedia.com, Strehlen is in Upper Silesia",
      "claims": [
-      "c1"
+      "c1",
+      "c-aud-20261129-3"
      ]
     },
     {
@@ -662,9 +664,10 @@
      ]
     },
     {
-     "says": "According to JewishGen, after obtaining his doctorate, Ehrlich worked at the Charité in Berlin as an assistant medical director under Theodor Frerichs.",
+     "says": "According to JewishGen, in 1882 (though later on the same page it says 1878)",
      "claims": [
-      "c12"
+      "c12",
+      "c-aud-20261129-1"
      ]
     }
    ]
@@ -1302,6 +1305,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי JewishGen, ב-1882 (אף שבהמשך אותו דף נכתב 1878)",
+   "source": "src3",
+   "quote": "After obtaining his doctorate in 1882",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "מנהל המכון לחקר נסיובים ולבדיקת נסיובים, מ-1896",
+   "source": "src9003",
+   "quote": "in 1896 the Institute for Serum Research and Serum Testing was established for him in a Berlin suburb",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית",
+   "source": "src4",
+   "quote": "Paul Ehrlich was born on March 14, 1854, at Strehlen, Upper Silesia.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1360,6 +1390,13 @@
    "url": "https://www.deutsche-biographie.de/sfz48812.html",
    "kind": "reference",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9003",
+   "label": "Science History Institute, Paul Ehrlich",
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/paul-ehrlich/",
+   "kind": "organisation",
+   "date": "2026-11-29"
   }
  ],
  "media": [

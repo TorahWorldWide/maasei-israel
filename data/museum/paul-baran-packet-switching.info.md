@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (88)
+## עובדות (91)
 
 - **c2** ברן נולד כילד הצעיר במשפחה יהודית בגרודנו שבפולין ב-29 באפריל 1926.
   - ציטוט: „Paul Baran was born the youngest child of a Jewish family in Grodno, Poland (now part of Belarus), on April 29, 1926“
@@ -270,6 +270,15 @@
 - **c-aud-20261127-3** לפי ההיסטוריה, חיל האוויר השיב לו שההצעה אולי מתאימה לצורכי נשיא ארצות הברית, אבל לתקשורת עם כוחות בשטח נדרשת מערכת בעלת קיבולת גדולה בהרבה.
   - ציטוט: „may take care of the President issuing the orders at the start of a war“
   - [WIRED: Founding Father (Paul Baran interview, Tufts archive copy)](https://ethw.org/Oral-History:Paul_Baran) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי ההספד של האקדמיה הלאומית להנדסה, ברן הקים במשותף את Metricom ב-1986.
+  - ציטוט: „In 1986, Baran cofounded Metricom, Inc.“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** ברן היה בין מייסדי Metricom, שהובילה למערכת Ricochet.
+  - ציטוט: „which led to the Ricochet wireless data communications system“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** ברן ייסד את חברת Telebit. המודם שלה, TrailBlazer, הפיק קצבי נתונים של כ-18 קילובט לשנייה, בזמן שמודמים בני אותה תקופה סיפקו 2400 ביט לשנייה.
+  - ציטוט: „a new and radical idea of his led him to found Telebit Corporation“
+  - [National Academy of Engineering, Memorial Tributes vol. 16, 2012](https://www.nationalacademies.org/read/13338/chapter/4) · audit 2026-11-29 · confirmed
 
 ## מקורות (21)
 
@@ -348,7 +357,7 @@
 
 - מחלוקת d6 יושבה (settle 24.11): באיזו שנה קיבל ברן את מדליית הטכנולוגיה הלאומית? · https://www.uspto.gov/learning-and-resources/ip-programs-and-awards/national-medal-technology-and-innovation/recipients/2007
 - מחלוקת d7 יושבה (settle 24.11): באיזה תאריך מת ברן? · https://computerhistory.org/profile/paul-baran/
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - המקור לא נפתח בהורדה: https://conservancy.umn.edu/server/api/core/bitstreams/05a93835-336c-433b-bcab-d1dd1a97bde
 - מחלוקת שנרשמה במחקר: ברן ודונלד דייויס המציאו את מיתוג המנות במקביל ובאופן עצמאי; המונח 'packet' הוא של דייויס

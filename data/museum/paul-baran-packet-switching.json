@@ -469,27 +469,30 @@
       ]
      },
      {
-      "text": "מודם Telebit TrailBlazer הפיק קצבי נתונים של כ-18 קילובט לשנייה, בזמן שמודמים בני אותה תקופה סיפקו 2400 ביט לשנייה.",
+      "text": "ברן ייסד את חברת Telebit. המודם שלה, TrailBlazer, הפיק קצבי נתונים של כ-18 קילובט לשנייה, בזמן שמודמים בני אותה תקופה סיפקו 2400 ביט לשנייה.",
       "claims": [
-       "c52"
+       "c52",
+       "c-aud-20261129-3"
       ]
      }
     ],
     [
      {
-      "text": "ברן הקים את Metricom, שהובילה למערכת Ricochet.",
+      "text": "ברן היה בין מייסדי Metricom, שהובילה למערכת Ricochet.",
       "claims": [
        "c53",
        "c92",
-       "c93"
+       "c93",
+       "c-aud-20261129-2"
       ]
      }
     ],
     [
      {
-      "text": "לפי ההספד של האקדמיה הלאומית להנדסה, ב-1986, והקמתה הייתה משותפת",
+      "text": "לפי ההספד של האקדמיה הלאומית להנדסה, ברן הקים במשותף את Metricom ב-1986.",
       "claims": [
-       "c53"
+       "c53",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1455,6 +1458,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ההספד של האקדמיה הלאומית להנדסה, ברן הקים במשותף את Metricom ב-1986.",
+   "source": "src2",
+   "quote": "In 1986, Baran cofounded Metricom, Inc.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "ברן היה בין מייסדי Metricom, שהובילה למערכת Ricochet.",
+   "source": "src2",
+   "quote": "which led to the Ricochet wireless data communications system",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "ברן ייסד את חברת Telebit. המודם שלה, TrailBlazer, הפיק קצבי נתונים של כ-18 קילובט לשנייה, בזמן שמודמים בני אותה תקופה סיפקו 2400 ביט לשנייה.",
+   "source": "src2",
+   "quote": "a new and radical idea of his led him to found Telebit Corporation",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [

@@ -264,7 +264,7 @@
   - מקור: https://commons.wikimedia.org/wiki/File:O._Loewi_and_Hammilton_Wellcome_L0026804.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0
 - **m12** לוח זיכרון משיש על קיר בית ברחוב Johann-Fux-Gasse 35 בגראץ, המנציח את אוטו לוי.
   - מקור: https://commons.wikimedia.org/wiki/File:Stolpersteine_Johann-Fux-Gasse_35_%28Graz%29_Otto_Loewi.jpg · Wikimedia Commons · קרדיט: TheRunnerUp · רישיון: CC BY-SA 4.0
-- **m13** תעודת פרס נובל לשנת 1936 בכתב יד מעוטר, עם שמו של אוטו לוי ובחלקה העליון איור של קיימברידג'.
+- **m13** הצד הימני של תעודת פרס נובל של הנרי דייל לשנת 1936, בכתב יד מעוטר. דייל חלק את הפרס עם אוטו לוי.
   - מקור: https://commons.wikimedia.org/wiki/File:Henry_Dale%3B_Nobel_prize_awarded_in_1936_Wellcome_L0002373.jpg · Wikimedia Commons · קרדיט: sv:Jerk Werkmäster[1] · רישיון: CC BY 4.0
 - **m20** טקס פרסי נובל בשטוקהולם: חתני הפרס, ובהם אוטו לוי והנרי דייל, עומדים עם תעודות בידיהם
   - מקור: https://commons.wikimedia.org/wiki/File:King_of_Sweden_presents_Nobel_prize_Wellcome_L0002313.jpg · Wikimedia Commons · קרדיט: לא צוין · רישיון: CC BY 4.0

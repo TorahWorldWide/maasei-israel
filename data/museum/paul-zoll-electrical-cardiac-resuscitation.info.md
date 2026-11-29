@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (55)
+## עובדות (58)
 
 - **c46** לפי אנציקלופדיה, זול נולד בבוסטון ב-15 ביולי 1911 להוריו היימן ומולי.
   - ציטוט: „Zoll was born in Boston on July 15, 1911, to Hyman and Molly Homsky Zoll.“
@@ -171,6 +171,15 @@
 - **c-aud-20261127-1** ב-1932 הוא קיבל תואר ראשון בהצטיינות יתרה, ואז עבר ללימודי רפואה בהרווארד.
   - ציטוט: „graduating summa cum laude in 1932, and went on to earn his M.D. at Harvard Medical School in 1936“
   - [Encyclopedia.com, Paul Maurice Zoll](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/paul-maurice-zoll) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי Encyclopedia.com, זול פרש לגמלאות ב-1994.
+  - ציטוט: „He retired in 1994, and died of respiratory arrest“
+  - [Encyclopedia.com, Paul Maurice Zoll](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/paul-maurice-zoll) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי Encyclopedia.com, סיבת מותו הייתה דום נשימה.
+  - ציטוט: „died of respiratory arrest in Chestnut Hill, Massachusetts, on January 5, 1999“
+  - [Encyclopedia.com, Paul Maurice Zoll](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/paul-maurice-zoll) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי ההספד של הרווארד, בתו מרי היא עורכת מדעית.
+  - ציטוט: „His daughter Mary is a science editor.“
+  - [Harvard Gazette, Memorial Minute, 4.2001](https://news.harvard.edu/gazette/story/2001/04/harvard-gazette-paul-maurice-zoll) · audit 2026-11-29 · confirmed
 
 ## מקורות (9)
 
@@ -231,7 +240,7 @@
 
 ## הערות מהדרך
 
-- 1 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: המקורות חלוקים אם 1952 היה הקוצב הראשון או הדגמה ראשונה של גירוי חשמלי חיצוני שמחדש פעימות לב עצור
 - מחלוקת שנרשמה במחקר: סטפורד כהן וחברת ZOLL מציינים שזול לא פיתח את הקוצב המושתל לגמרי הראשון, ואילו הרווארד ומקורות אחרים מייחסים לו שיטת קוצב מושתל לטווח ארוך ב-1960–1964
 - מחלוקת שנרשמה במחקר: תואר 'אבי הטיפול הקרדיולוגי המודרני' מופיע בעיקר בביוגרפיות מחבבות. מקורות רבים מדברים על 'חלוץ' ולא על 'אבי'

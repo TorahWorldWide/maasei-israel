@@ -212,10 +212,11 @@
       ]
      },
      {
-      "text": "לפי הסוכנות היהודית ולפי Jewish Press, ההסכם מ-23 במאי אפשר ליהודים לצאת מאתיופיה בבת אחת, אחרי מכתבו של בוש לנשיא החדש טספיי גבר קידאן.",
+      "text": "לפי הסוכנות היהודית, ההסכם מ-23 במאי אפשר ליהודים לצאת מאתיופיה בבת אחת, אחרי מכתבו של בוש לנשיא החדש טספיי גבר קידאן.",
       "claims": [
        "c14",
-       "c16"
+       "c16",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1188,6 +1189,15 @@
    "quote": "More than 14,000 Ethiopian Jews were spared from decades of waiting, arriving in Israel via air shuttles within 24 hours",
    "status": "confirmed",
    "locator": "שורה 14"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הסוכנות היהודית, ההסכם מ-23 במאי אפשר ליהודים לצאת מאתיופיה בבת אחת, אחרי מכתבו של בוש לנשיא החדש טספיי גבר קידאן.",
+   "source": "src2",
+   "quote": "an agreement was reached on May 23, allowing Jews to leave Ethiopia all at once",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

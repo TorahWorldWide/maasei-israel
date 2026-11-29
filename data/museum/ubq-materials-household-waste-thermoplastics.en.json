@@ -106,9 +106,10 @@
       ]
      },
      {
-      "text": "According to the World Economic Forum, almost 70% of household waste is sent to landfill or dumped in the open.",
+      "text": "According to the World Economic Forum, about 2 billion tons of household waste are generated worldwide each year, and almost 70% of it is sent to landfill or dumped in the open.",
       "claims": [
-       "c56"
+       "c56",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -524,9 +525,10 @@
     ],
     [
      {
-      "text": "According to Globes, the two senior workers were murdered on October 7 at Kfar Azza.",
+      "text": "According to Globes, two of the company's senior workers were murdered on October 7 at Kfar Azza.",
       "claims": [
-       "c15"
+       "c15",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -601,9 +603,10 @@
       ]
      },
      {
-      "text": "According to Calcalist, Yehuda Pearl bought the intellectual property of Nova Arena.",
+      "text": "According to Calcalist, Tamir and his wife Tal founded a company called Nova Arena, which closed a few years later; after it closed, Yehuda Pearl bought its intellectual property.",
       "claims": [
-       "c31"
+       "c31",
+       "c-aud-20261129-3"
       ]
      }
     ]
@@ -1470,6 +1473,33 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי גלובס, שניים מהעובדים הבכירים בחברה נרצחו ב-7 באוקטובר בכפר עזה.",
+   "source": "src1",
+   "quote": "two of the senior workers",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי הפורום הכלכלי העולמי, בעולם כולו נוצרים כ-2 מיליארד טונות פסולת ביתית בשנה, וכמעט 70% מהן מוטמנות או מושלכות בשטח פתוח.",
+   "source": "src9004",
+   "quote": "About 2 billion tons of household waste is generated a year.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי כלכליסט, תמיר ורעייתו טל הקימו חברה בשם נובה ארנה, שנסגרה כעבור כמה שנים, ואחרי שנסגרה קנה יהודה פרל את הקניין הרוחני שלה.",
+   "source": "src3",
+   "quote": "תמיר ורעייתו טל פתחו חברה בשם נובה ארנה שנסגרה כעבור כמה שנים",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1607,6 +1637,13 @@
    "url": "https://carbonherald.com/ubq-materials-launches-carbon-credits-tied-to-waste-based-plastics/",
    "kind": "press",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9004",
+   "label": "World Economic Forum, How to turn nappies and other household trash into plastic, July 2021",
+   "url": "https://www.weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics/",
+   "kind": "organisation",
+   "date": "2026-11-29"
   }
  ],
  "media": [

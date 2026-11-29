@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (55)
+## עובדות (56)
 
 - **c24** מיכאל סלע היה מדען ישראלי שמחקרו הוביל לפיתוח תרופות לסרטן ולטרשת נפוצה.
   - ציטוט: „was an Israeli scientist whose research led to the development of new drugs to treat cancer and multiple sclerosis“
@@ -171,6 +171,9 @@
 - **c-aud-20261127-4** סקירת קוקרן (2010): התרופה יעילה חלקית בהפחתת התקפים, אבל בלי השפעה מובהקת על החמרה מתמשכת של הנכות.
   - ציטוט: „without any significant effect on clinical progression of disease measured as sustained disability“
   - [Cochrane, La Mantia et al., Glatiramer acetate for multiple sclerosis (CD004678), 2010](https://www.cochrane.org/CD004678) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי הטלגרף, מיכאל סלע נולד ב-28 בפברואר 1924 בעיירה טומשוב מזובייצקי שבפולין.
+  - ציטוט: „Michael Sela was born Mieczyslaw Salomonowicz on February 28 1924, in the Polish town of Tomaszow Mazowiecki.“
+  - [Telegraph (דרך Yahoo), הספד למיכאל סלע, 2022](https://uk.news.yahoo.com/michael-sela-immunologist-behind-development-100614148.html) · audit 2026-11-29 · confirmed
 
 ## מקורות (10)
 
@@ -242,7 +245,7 @@
 
 ## הערות מהדרך
 
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://weizmann.ac.il/dept/irb/prof-michael-sela
 - המקור לא נפתח בהורדה: https://finance.walla.co.il/item/186390
 - מחלוקת שנרשמה במחקר: תאריך פרס וולף: 1998 ברוב המקורות ו-1988 ב-Jewish Virtual Library (כנראה טעות)

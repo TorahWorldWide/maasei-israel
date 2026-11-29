@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (84)
+## עובדות (87)
 
 - **c6** ג'ק (טאטו) ביביו עלה לישראל מפרו ב-1984.
   - ציטוט: „Bigio, who immigrated to Israel from Peru in 1984“
@@ -258,8 +258,17 @@
 - **c-aud-20261127-6** Carbon Herald (2026): מקדם ההימנעות מפליטות שנקבע לקרדיטים הפחמניים הוא 2.155 טונות CO2 לכל טון UBQ
   - ציטוט: „emissions avoidance factor of 2.155 metric tons of carbon dioxide (CO2)“
   - [Carbon Herald, UBQ Materials launches carbon credits tied to waste-based plastics, 28 April 2026](https://carbonherald.com/ubq-materials-launches-carbon-credits-tied-to-waste-based-plastics/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי גלובס, שניים מהעובדים הבכירים בחברה נרצחו ב-7 באוקטובר בכפר עזה.
+  - ציטוט: „two of the senior workers“
+  - [Globes, UBQ turns household waste into organic plastic](https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי הפורום הכלכלי העולמי, בעולם כולו נוצרים כ-2 מיליארד טונות פסולת ביתית בשנה, וכמעט 70% מהן מוטמנות או מושלכות בשטח פתוח.
+  - ציטוט: „About 2 billion tons of household waste is generated a year.“
+  - [World Economic Forum, How to turn nappies and other household trash into plastic, July 2021](https://www.weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** לפי כלכליסט, תמיר ורעייתו טל הקימו חברה בשם נובה ארנה, שנסגרה כעבור כמה שנים, ואחרי שנסגרה קנה יהודה פרל את הקניין הרוחני שלה.
+  - ציטוט: „תמיר ורעייתו טל פתחו חברה בשם נובה ארנה שנסגרה כעבור כמה שנים“
+  - [כלכליסט, כתבה בעברית על UBQ ומפעל צאלים](https://www.calcalist.co.il/articles/0,7340,L-3890475,00.html) · audit 2026-11-29 · confirmed
 
-## מקורות (22)
+## מקורות (23)
 
 - **src1** Globes, UBQ turns household waste into organic plastic · press · https://en.globes.co.il/en/article-ubq-turns-household-waste-into-organic-plastic-1001481267
 - **src2** Jerusalem Post, Israeli recycling technology aims to revolutionize global waste · press · https://m.jpost.com/jpost-tech/environment/israeli-recycling-technology-aims-to-revolutionize-global-waste-597012
@@ -283,6 +292,7 @@
 - **src9001** The Jerusalem Post, Israel not on track to meet its climate ambitions, OECD warns, 31 May 2023 · press · https://www.jpost.com/environment-and-climate-change/article-744686
 - **src9002** Mercedes-Benz press release via Automotive World, Luxury of the future: Mercedes-Benz conserves resources and uses sustainable materials, 16 March 2022 · official · https://www.automotiveworld.com/news-releases/luxury-of-the-future-mercedes-benz-conserves-resources-and-uses-sustainable-materials/
 - **src9003** Carbon Herald, UBQ Materials launches carbon credits tied to waste-based plastics, 28 April 2026 · press · https://carbonherald.com/ubq-materials-launches-carbon-credits-tied-to-waste-based-plastics/
+- **src9004** World Economic Forum, How to turn nappies and other household trash into plastic, July 2021 · organisation · https://www.weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics/
 
 ## תמונות (20)
 
@@ -372,7 +382,7 @@
 
 ## הערות מהדרך
 
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 9 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: שנת פתיחת המפעל בהולנד: מקורות מציינים סוף 2023 ואחרים 2024
 - מחלוקת שנרשמה במחקר: מקורות שונים מתארים את התהליך כמיחזור או כהמרה: החברה מדגישה שאינו מיחזור, ולכן הטענות על ההשפעה הסביבתית מגיעות בעיקר מהחברה ומהערכות מחזור חיים שהיא הזמינה
 - מחלוקת שנרשמה במחקר: הטענה לחומר 'חיובי אקלימית' מבוססת על הערכות שהחברה הזמינה, ואין אישור חיצוני עצמאי נוסף

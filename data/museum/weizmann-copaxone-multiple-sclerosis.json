@@ -505,9 +505,10 @@
     ],
     [
      {
-      "text": "לפי הטלגרף, ב-28 בפברואר 1924",
+      "text": "לפי הטלגרף, מיכאל סלע נולד ב-28 בפברואר 1924 בעיירה טומשוב מזובייצקי שבפולין.",
       "claims": [
-       "c54"
+       "c54",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1023,6 +1024,15 @@
    "source": "src9002",
    "quote": "without any significant effect on clinical progression of disease measured as sustained disability",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הטלגרף, מיכאל סלע נולד ב-28 בפברואר 1924 בעיירה טומשוב מזובייצקי שבפולין.",
+   "source": "src1",
+   "quote": "Michael Sela was born Mieczyslaw Salomonowicz on February 28 1924, in the Polish town of Tomaszow Mazowiecki.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

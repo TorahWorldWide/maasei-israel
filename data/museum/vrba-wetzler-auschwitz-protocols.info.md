@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (77)
+## עובדות (79)
 
 - **c9** לפי ספריית FDR, שני אסירים יהודים סלובקים באושוויץ-בירקנאו, רודולף ורבה ואלפרד וצלר, נמלטו מהמחנה באפריל 1944.
   - ציטוט: „Two Slovakian Jewish prisoners of Auschwitz-Birkenau, Rudolf Vrba and Alfred Wetzler, escaped the camp in April 1944.“
@@ -237,6 +237,12 @@
 - **c-aud-20261128-1** לפי הניו יורק טיימס, רודולף ורבה נפטר ב-27 במרץ 2006 בגיל 81.
   - ציטוט: „died on March 27 at a hospital in Vancouver, British Columbia. He was 81.“
   - [The New York Times, obituary by Douglas Martin, 7 April 2006 (reproduced on rudolfvrba.com)](https://rudolfvrba.com/wp-content/uploads/2022/05/New-York-Times-Obituary.pdf) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** לפי מעריב, אחד הכפריים שעזרו להם בדרך, אונדריי צ'אנסצקי, מצא את ורבה ווצלר מותשים בשדה ליד ביתו, לקח אותם לביתו, טיפל בהם שלושה ימים והפגיש אותם עם רופא יהודי. לימים הוכר כחסיד אומות העולם.
+  - ציטוט: „הוא לקח אותם אל ביתו, טיפל בהם במשך שלושה ימים ולאחר מכן הפגיש אותם עם רופא יהודי“
+  - [Maariv, the story of the first to escape in order to testify about Auschwitz](https://www.maariv.co.il/news/israel/Article-761089) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי ה-USHMM, הדיפלומט הרומני פלוריאן מנוליו, שסייע לג'ורג' מנדל-מנטלו במאמצי הצלה, קיבל עותק של הפרוטוקול ומסר אותו מיד למנדל-מנטלו ביוני 1944. מנדל-מנטלו העתיק את הפרוטוקול, תרגם אותו, הפיץ אותו בין כמרים פרוטסטנטים בשווייץ והוביל קמפיין עיתונאי עולמי נגד זוועות הנאצים.
+  - ציטוט: „received a copy of the Protocol and immediately gave it to Mandel-Mantello in June“
+  - [USHMM Holocaust Encyclopedia, Auschwitz report](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/auschwitz-report) · audit 2026-11-29 · confirmed
 
 ## מקורות (11)
 
@@ -350,7 +356,7 @@
 
 ## הערות מהדרך
 
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_cb-003146
 - המקור לא נפתח בהורדה: https://www.pbs.org/wnet/secrets/the-vrba-wetzler-report/45
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Rudolf-Vrba

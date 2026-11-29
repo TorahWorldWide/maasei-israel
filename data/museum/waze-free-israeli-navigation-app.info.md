@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (75)
+## עובדות (76)
 
 - **c38** ווייז נולדה ב-2007 כפתרון לעומסי תנועה בתל אביב, עיר הולדתו של לוין, ויש לה 150 מיליון משתמשים חודשיים.
   - ציטוט: „Waze was born in 2007 as a solution to help deal with congestion issues in Tel Aviv, Levine’s home town.“
@@ -231,6 +231,9 @@
 - **c-aud-20261127-3** גלובס: גם אריק גילון היה ממייסדי ווייז; הוא הכיר בין השותפים והחזיק 0.3% מהמניות
   - ציטוט: „His involvement in Waze's founding team included introducing the other partners, which led to the founding of the company.“
   - [Globes, The Waze millionaires](https://en.globes.co.il/en/article-1000851150) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי The Next Web, ב-2011 גייסה ווייז עוד 30 מיליון דולר.
+  - ציטוט: „It went on to raise a further $30 million in 2011“
+  - [The Next Web, 6.4.2014](https://thenextweb.com/news/waze-ceo-confirms-google-paid-1-15b-for-the-company-hints-investor-pressure-forced-deal) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -335,7 +338,7 @@
 
 ## הערות מהדרך
 
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: מחיר הרכישה: כ-1.1 עד 1.3 מיליארד דולר; נועם ברדין אישר 1.15 מיליארד, ויקיפדיה מציינת 1.3 מיליארד
 - מחלוקת שנרשמה במחקר: זהות המייסדים והזכות לקרדיט: מקורות מציינים את שבתאי, שינר ולוין, ויש תביעה של מפתחים על קניין רוחני של FreeMap
 - מחלוקת שנרשמה במחקר: מועד היווסדות: כ-2006 (FreeMap Israel) לעומת 2008 (Waze)

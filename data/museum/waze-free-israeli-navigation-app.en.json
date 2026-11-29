@@ -318,9 +318,10 @@
     ],
     [
      {
-      "text": "According to The Next Web, $30 million in 2011",
+      "text": "According to The Next Web, Waze raised a further $30 million in 2011.",
       "claims": [
-       "c18"
+       "c18",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1419,6 +1420,15 @@
    "source": "src2",
    "quote": "His involvement in Waze's founding team included introducing the other partners, which led to the founding of the company.",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי The Next Web, ב-2011 גייסה ווייז עוד 30 מיליון דולר.",
+   "source": "src8",
+   "quote": "It went on to raise a further $30 million in 2011",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

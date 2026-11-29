@@ -263,9 +263,10 @@
     ],
     [
      {
-      "text": "According to Maariv, Čánecký was recognized as Righteous Among the Nations.",
+      "text": "According to Maariv, one of the villagers who helped them on the way, Ondrej Čanecký, found Vrba and Wetzler exhausted in a field near his home, took them into his house, cared for them for three days and put them in touch with a Jewish doctor. He was later recognized as Righteous Among the Nations.",
       "claims": [
-       "c68"
+       "c68",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -433,9 +434,10 @@
     ],
     [
      {
-      "text": "According to the USHMM, Mandel-Mantello recopied the Protocol, translated it, distributed it among Protestant clergy in Switzerland, and led a worldwide press campaign against Nazi atrocities.",
+      "text": "According to the USHMM, the Romanian diplomat Florian Manoliu, who was assisting George Mandel-Mantello in rescue efforts, received a copy of the Protocol and immediately gave it to Mandel-Mantello in June 1944. Mandel-Mantello recopied the Protocol, translated it, distributed it among Protestant clergy in Switzerland, and led a worldwide press campaign against Nazi atrocities.",
       "claims": [
-       "c25"
+       "c25",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1430,6 +1432,24 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי מעריב, אחד הכפריים שעזרו להם בדרך, אונדריי צ'אנסצקי, מצא את ורבה ווצלר מותשים בשדה ליד ביתו, לקח אותם לביתו, טיפל בהם שלושה ימים והפגיש אותם עם רופא יהודי. לימים הוכר כחסיד אומות העולם.",
+   "source": "src6",
+   "quote": "הוא לקח אותם אל ביתו, טיפל בהם במשך שלושה ימים ולאחר מכן הפגיש אותם עם רופא יהודי",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי ה-USHMM, הדיפלומט הרומני פלוריאן מנוליו, שסייע לג'ורג' מנדל-מנטלו במאמצי הצלה, קיבל עותק של הפרוטוקול ומסר אותו מיד למנדל-מנטלו ביוני 1944. מנדל-מנטלו העתיק את הפרוטוקול, תרגם אותו, הפיץ אותו בין כמרים פרוטסטנטים בשווייץ והוביל קמפיין עיתונאי עולמי נגד זוועות הנאצים.",
+   "source": "src4",
+   "quote": "received a copy of the Protocol and immediately gave it to Mandel-Mantello in June",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

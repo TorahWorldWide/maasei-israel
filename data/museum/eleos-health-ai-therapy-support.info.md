@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (73)
+## עובדות (74)
 
 - **c9** Eleos Health היא חברה ישראלית שנוסדה ב-2020 על ידי אלון יפה, אלון רבינוביץ' ודרור זייד.
   - ציטוט: „Eleos Health is an Israeli company founded in 2020 by Alon Joffe, Alon Rabinovich, and Dror Zaide“
@@ -225,6 +225,9 @@
 - **c-aud-20261127-7** עד סוף 2021 הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.
   - ציטוט: „To date, Eleos has already deployed its solution with over a dozen leading provider organizations“
   - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי כתבה ב-Calcalist מדצמבר 2021, עד אז הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.
+  - ציטוט: „To date, Eleos has already deployed its solution with over a dozen leading provider organizations“
+  - [Calcalist, Unlocking mental health therapy with AI, 2021](https://www.calcalistech.com/articles/0,7340,L-3924591,00.html) · audit 2026-11-29 · confirmed
 
 ## מקורות (9)
 
@@ -280,7 +283,7 @@
 ## הערות מהדרך
 
 - מחלוקת d3 יושבה (settle 24.11): באיזה היקף פועלת הפלטפורמה? · https://eleos.health/press-releases/eleos-health-series-b-funding-announcement/
-- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: תוצאות המחקר מבוססות על 47 משתתפים בלבד, ללא מיסוך, ובשיתוף עובדי החברה; לא נמצאה שחזור בלתי תלוי גדול.
 - מחלוקת שנרשמה במחקר: המדד הראשי במחקר היה היתכנות וקבילות; דיכאון וחרדה היו מדדים משניים.
 - מחלוקת שנרשמה במחקר: לא נמצא הבדל בשביעות הרצון של המטופלים בין הקבוצות.

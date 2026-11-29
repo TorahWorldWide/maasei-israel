@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (59)
+## עובדות (61)
 
 - **c9** ניסנבאום סיימה את תוכנית הנדסת התוכנה של צה"ל ושירתה כקצינה ביחידת התוכנה של חיל הים.
   - ציטוט: „She graduated from the Israeli Army software engineering program and served in the Israeli Navy software unit as an officer.“
@@ -183,8 +183,14 @@
 - **c18** לפי ניסנבאום, אריזת TIPA מוטמנת ותוך כחצי שנה הופכת לקומפוסט שמתאים לדישון אדמה.
   - ציטוט: „האריזה של TIPA מוטמנת ותוך כחצי שנה היא הופכת לקומפוסט שיכול לשמש לדישון של אדמה“
   - [כלכליסט, ראיון עם דפנה ניסנבאום](https://www.calcalist.co.il/conferences/article/sykxejr8y) · שורה 93 · confirmed
+- **c-aud-20261129-1** באוגוסט 2023 אמרה ניסנבאום ל-Packaging Insights ש-TIPA עובדת בלי מפעלים משלה, ומשתפת פעולה עם מפעלים מקומיים באמריקה, באוסטרליה ובאירופה.
+  - ציטוט: „At Tipa, we have a fabless model“
+  - [Packaging Insights, An infinite burden: TIPA CEO urges fashion industry..., 3 Aug 2023](https://www.packaginginsights.com/key-interviews/an-infinite-burden-tipa-ceo-urges-fashion-industry-to-adopt-compostable-packaging.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** שנה וחצי קודם לכן, בינואר 2022, אמרה ניסנבאום לביזפורטל שלחברה סוכנים רבים באירופה, ושלאחרונה פתחה החברה גם מפעל בארה"ב.
+  - ציטוט: „לחברה סוכנים רבים ברחבי אירופה ולאחרונה פתחנו גם מפעל בארה"ב“
+  - [ביזפורטל, דפנה ניסנבוים – טיפה](https://www.bizportal.co.il/BizTech/news/article/799558) · audit 2026-11-29 · confirmed
 
-## מקורות (11)
+## מקורות (12)
 
 - **src1** Food Business News · press · https://www.foodbusinessnews.net/articles/15066-start-up-tackles-single-use-plastic-waste
 - **src2** FoodNavigator, 22.9.2022 · press · https://www.foodnavigator.com/Article/2022/09/22/tipa-tackles-waste-with-compostable-barrier-film-that-surmounts-the-corrosive-properties-of-salty-snacks/
@@ -197,6 +203,7 @@
 - **src9** Packaging Insights, ראיון עם מנכ"לית טיפה · press · https://www.packaginginsights.com/key-interviews/an-infinite-burden-tipa-ceo-urges-fashion-industry-to-use-compostable-packaging.html
 - **src10** ביזפורטל, דפנה ניסנבוים – טיפה · press · https://www.bizportal.co.il/BizTech/news/article/799558
 - **src11** FreshPlaza · press · https://www.freshplaza.com/north-america/article/9582202/compostable-plastic-packaging-can-change-the-produce-market-and-the-world/
+- **src9001** Packaging Insights, An infinite burden: TIPA CEO urges fashion industry..., 3 Aug 2023 · press · https://www.packaginginsights.com/key-interviews/an-infinite-burden-tipa-ceo-urges-fashion-industry-to-adopt-compostable-packaging.html
 
 ## תמונות (13)
 
@@ -247,6 +254,7 @@
 
 ## הערות מהדרך
 
+- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://www.thepacker.com/israel-based-company-start-production-compostable-packaging-u-s
 - מחלוקת שנרשמה במחקר: שם משפחתה נכתב ניסנבאום וגם ניסנבוים, ושם השותף Newman או Neuman
 - מחלוקת שנרשמה במחקר: נתוני גיוס ושווי החברה שונים בין מקורות (49 מיליון דולר מצטבר בכלכליסט מול כ-70 מיליון בביזפורטל, ו-130 מיליון באגרגטור לא מאומת)

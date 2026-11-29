@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "eleos-health-ai-therapy-support",
- "deed": "חברת אלאוס מפעילה בינה מלאכותית שמפחיתה דיכאון וחרדה בטיפול נפשי",
+ "deed": "חברת אלאוס בנתה בינה מלאכותית למטפלים, ובניסוי קטן אחד הדיכאון והחרדה ירדו יותר",
  "canonical_type": "team-invention",
  "year": "2020",
  "title": "Eleos הישראלית בנתה בינה מלאכותית למטפלים, ובניסוי הדיכאון והחרדה ירדו יותר",
@@ -382,10 +382,11 @@
    "paragraphs": [
     [
      {
-      "text": "עד סוף 2021 הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.",
+      "text": "לפי כתבה ב-Calcalist מדצמבר 2021, עד אז הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.",
       "claims": [
        "c60",
-       "c-aud-20261127-7"
+       "c-aud-20261127-7",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1246,6 +1247,15 @@
    "source": "src2",
    "quote": "To date, Eleos has already deployed its solution with over a dozen leading provider organizations",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי כתבה ב-Calcalist מדצמבר 2021, עד אז הטמיעה Eleos את הפתרון שלה אצל יותר מתריסר ארגוני ספקים מובילים, ובהם Solvista Health, Achieve, אוניברסיטת ישיבה ו-ReachLink.",
+   "source": "src2",
+   "quote": "To date, Eleos has already deployed its solution with over a dozen leading provider organizations",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

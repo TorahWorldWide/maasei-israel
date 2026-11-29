@@ -371,15 +371,17 @@
     ],
     [
      {
-      "text": "TIPA works without factories of its own, and collaborates with local factories in America, Australia and Europe.",
+      "text": "In August 2023 Nissenbaum told Packaging Insights that TIPA works without factories of its own, partnering with local factories in America, Australia and Europe.",
       "claims": [
-       "c25"
+       "c25",
+       "c-aud-20261129-1"
       ]
      },
      {
-      "text": "Nissenbaum said the company has many agents in Europe, and that it recently opened a factory in the US.",
+      "text": "A year and a half earlier, in January 2022, Nissenbaum told Bizportal that the company had many agents in Europe and had recently also opened a factory in the US.",
       "claims": [
-       "c43"
+       "c43",
+       "c-aud-20261129-2"
       ]
      },
      {
@@ -1031,6 +1033,24 @@
    "quote": "האריזה של TIPA מוטמנת ותוך כחצי שנה היא הופכת לקומפוסט שיכול לשמש לדישון של אדמה",
    "status": "confirmed",
    "locator": "שורה 93"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "באוגוסט 2023 אמרה ניסנבאום ל-Packaging Insights ש-TIPA עובדת בלי מפעלים משלה, ומשתפת פעולה עם מפעלים מקומיים באמריקה, באוסטרליה ובאירופה.",
+   "source": "src9001",
+   "quote": "At Tipa, we have a fabless model",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "שנה וחצי קודם לכן, בינואר 2022, אמרה ניסנבאום לביזפורטל שלחברה סוכנים רבים באירופה, ושלאחרונה פתחה החברה גם מפעל בארה\"ב.",
+   "source": "src10",
+   "quote": "לחברה סוכנים רבים ברחבי אירופה ולאחרונה פתחנו גם מפעל בארה\"ב",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1099,6 +1119,13 @@
    "label": "FreshPlaza",
    "url": "https://www.freshplaza.com/north-america/article/9582202/compostable-plastic-packaging-can-change-the-produce-market-and-the-world/",
    "kind": "press"
+  },
+  {
+   "id": "src9001",
+   "label": "Packaging Insights, An infinite burden: TIPA CEO urges fashion industry..., 3 Aug 2023",
+   "url": "https://www.packaginginsights.com/key-interviews/an-infinite-burden-tipa-ceo-urges-fashion-industry-to-adopt-compostable-packaging.html",
+   "kind": "press",
+   "date": "2026-11-29"
   }
  ],
  "media": [

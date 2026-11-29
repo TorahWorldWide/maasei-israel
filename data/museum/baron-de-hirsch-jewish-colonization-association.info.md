@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (83)
+## עובדות (85)
 
 - **c21** לפי העיתון Christian Science Monitor, היהודים הרוסים נזקקו למקלט מפני הפוגרומים שהחלו ב-1881 לאחר רצח הצאר אלכסנדר השני.
   - ציטוט: „Russian Jews needed a refuge from the pogroms that began in 1881 following the assassination of Czar Alexander II.“
@@ -255,6 +255,12 @@
 - **c-aud-20261127-8** האנציקלופדיה היהודית: עם מות הירש קיבלה החברה קרן של 6,000,000 לירות
   - ציטוט: „came into possession of a fund amounting to“
   - [Jewish Encyclopedia, Jewish Colonization Association](https://www.jewishencyclopedia.com/articles/8633-jewish-colonization-association) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי ספריית פוזן, הארגון עדיין פעיל בישראל, בשם Jewish Charitable Association.
+  - ציטוט: „It is still active in Israel as the Jewish Charitable Association.“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** לפי ספריית פוזן, הארגון עדיין פעיל בישראל, בשם Jewish Charitable Association.
+  - ציטוט: „It is still active in Israel as the Jewish Charitable Association.“
+  - [Posen Library, Jewish Colonization Association](https://www.posenlibrary.com/node/8125) · audit 2026-11-29 · confirmed
 
 ## מקורות (16)
 
@@ -351,7 +357,7 @@
 ## הערות מהדרך
 
 - מחלוקת d1 יושבה (settle 24.11): באיזה יום נולד הירש? · https://www.jewishencyclopedia.com/articles/7739-hirsch-baron-maurice-de-moritz-hirsch-freiherr-auf-gereuth
-- 8 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 10 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: תאריך ההקמה: 10 או 11 בספטמבר 1891
 - מחלוקת שנרשמה במחקר: מושבת מאוריסיו: האם נוסדה ב-1889–1890 ויק"א רק ארגנה אותה מחדש ב-1891
 - מחלוקת שנרשמה במחקר: המטרה המקורית: הגירה לארגנטינה או חינוך יהודים ברוסיה (לפי UCEMA)

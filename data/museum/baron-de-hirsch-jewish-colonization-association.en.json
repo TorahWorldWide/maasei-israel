@@ -25,10 +25,11 @@
    ]
   },
   {
-   "text": "The organization is still active in Israel, as ICA in Israel.",
+   "text": "According to the Posen Library, the organization is still active in Israel as the Jewish Charitable Association.",
    "claims": [
     "c6",
-    "c-aud-20261127-1"
+    "c-aud-20261127-1",
+    "c-aud-20261129-1"
    ]
   }
  ],
@@ -487,10 +488,11 @@
       ]
      },
      {
-      "text": "The organization is still active in Israel, as ICA in Israel.",
+      "text": "According to the Posen Library, the organization is still active in Israel as the Jewish Charitable Association.",
       "claims": [
        "c6",
-       "c-aud-20261127-2"
+       "c-aud-20261127-2",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -1444,6 +1446,24 @@
    "source": "src4",
    "quote": "came into possession of a fund amounting to",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ספריית פוזן, הארגון עדיין פעיל בישראל, בשם Jewish Charitable Association.",
+   "source": "src3",
+   "quote": "It is still active in Israel as the Jewish Charitable Association.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי ספריית פוזן, הארגון עדיין פעיל בישראל, בשם Jewish Charitable Association.",
+   "source": "src3",
+   "quote": "It is still active in Israel as the Jewish Charitable Association.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

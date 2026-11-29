@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (57)
+## עובדות (58)
 
 - **c1** בנאסראף נולד ב-29 באוקטובר 1920 בקראקס, ונפטר ב-2 באוגוסט 2011 בבוסטון; לפי בריטניקה הוא פתולוג ואימונולוג אמריקני יליד ונצואלה.
   - ציטוט: „Baruj Benacerraf, (born October 29, 1920, Caracas, Venezuela—died August 2, 2011, Boston, Massachusetts, U.S.), Venezuelan-born American pathologist and immunologist“
@@ -177,6 +177,9 @@
 - **c-aud-20261127-2** לפי אתר פרס נובל, גני ה-MHC הם מערכת זיהוי עצמי שמאפשרת למערכת החיסון לא לפגוע בתאי הגוף עצמו.
   - ציטוט: „Achieving this requires a sophisticated self-identification system“
   - [NobelPrize.org, Speed read: Seeking signs of compatibility (Physiology or Medicine 1980)](https://www.nobelprize.org/prizes/medicine/1980/speedread/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** באמצע 1949 עברו הוא ואשתו לפריז, והוא התחיל לעבוד במעבדה של ברנרד הלפרן בבית החולים ברוסה; לדבריו, אחרי שש שנים בפריז הבין שכזר בצרפת יתקשה לפתח קריירה מדעית ולהקים מעבדה עצמאית.
+  - ציטוט: „Accordingly, we moved to Paris in mid-1949“
+  - [NobelPrize.org, האוטוביוגרפיה של בנאסראף](https://www.nobelprize.org/prizes/medicine/1980/benacerraf/auto-biography/) · audit 2026-11-29 · confirmed
 
 ## מקורות (13)
 
@@ -252,7 +255,7 @@
 ## הערות מהדרך
 
 - מחלוקת d2 יושבה (settle 24.11): באיזו שנה פרש בנאסראף מנשיאות דנה-פארבר? · https://www.dana-farber.org/newsroom/news-releases/2011/baruj-benacerraf-remembered-as-visionary-immunologist-and-dana-farber-leader
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - בחילוץ: 1 מתוך 58 עובדות נזרקו כי הציטוט שלהן לא נמצא מילה במילה
 - מחלוקת שנרשמה במחקר: כתיב השם בעברית משתנה (בנאסרף או בנאסראף)

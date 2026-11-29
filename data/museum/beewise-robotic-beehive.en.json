@@ -495,7 +495,6 @@
    "media": [],
    "disagreements": [
     "d5",
-    "d6",
     "d7"
    ]
   },
@@ -655,37 +654,6 @@
    ]
   },
   {
-   "id": "d6",
-   "question": "How many BeeHome units are in operation?",
-   "versions": [
-    {
-     "says": "Beewise, in The Robot Report (2025): 1,240 BeeHome units in operation",
-     "claims": [
-      "c56",
-      "c-aud-20261127-1"
-     ]
-    },
-    {
-     "says": "AgriFutures, in 2023: more than 1,000 units in the US",
-     "claims": [
-      "c58"
-     ]
-    },
-    {
-     "says": "Ynetnews: more than 100 systems in Israel and the US",
-     "claims": [
-      "c43"
-     ]
-    },
-    {
-     "says": "Al-Monitor, in 2022: about a hundred hives in Israel, and a dozen sent to the US",
-     "claims": [
-      "c59"
-     ]
-    }
-   ]
-  },
-  {
    "id": "d7",
    "question": "Is Beewise an Israeli or an American company?",
    "versions": [
@@ -705,6 +673,42 @@
      "says": "Australia's AgriFutures: a US-based company",
      "claims": [
       "c54"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9001",
+   "question": "How many BeeHome units are in operation?",
+   "versions": [
+    {
+     "says": "Beewise, in The Robot Report (2025): 1,240 BeeHome units in operation",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "Bloomberg (2025): roughly 300,000 units in use across the US",
+     "claims": [
+      "c-aud-20261129-2"
+     ]
+    },
+    {
+     "says": "AgriFutures, in 2023: more than 1,000 units in the US",
+     "claims": [
+      "c-aud-20261129-3"
+     ]
+    },
+    {
+     "says": "Ynetnews: more than 100 systems in Israel and the US",
+     "claims": [
+      "c-aud-20261129-4"
+     ]
+    },
+    {
+     "says": "Al-Monitor, in 2022: about a hundred hives in Israel, and a dozen sent to the US",
+     "claims": [
+      "c-aud-20261129-5"
      ]
     }
    ]
@@ -1192,30 +1196,6 @@
    "locator": "שורה 61"
   },
   {
-   "id": "c56",
-   "text": "לפי בלומברג, כ-300,000 יחידות כאלה בשימוש ברחבי ארה\"ב.",
-   "source": "src3",
-   "quote": "Roughly 300,000 of these units are in use across the US",
-   "status": "confirmed",
-   "locator": "שורה 150"
-  },
-  {
-   "id": "c58",
-   "text": "לפי AgriFutures ב-2023, ל-BeeHome יש כבר יותר מ-1000 יחידות בארה\"ב.",
-   "source": "src9",
-   "quote": "BeeHome, which already has more than 1000 units deployed across the United States.",
-   "status": "confirmed",
-   "locator": "שורה 22"
-  },
-  {
-   "id": "c59",
-   "text": "לפי אל-מוניטור ב-2022, כמאה כוורות היי-טק פועלות בישראל ותריסר נשלחו לארה\"ב.",
-   "source": "src7",
-   "quote": "About a hundred of these high-tech hives are already functional in Israel, with a dozen others sent to the United States.",
-   "status": "confirmed",
-   "locator": "שורה 18"
-  },
-  {
    "id": "c54",
    "text": "AgriFutures האוסטרלית תיארה את ביווייז כחברה מבוססת בארה\"ב שהציגה את הכוורת הרובוטית באוסטרליה.",
    "source": "src9",
@@ -1232,20 +1212,56 @@
    "locator": "שורה 16"
   },
   {
-   "id": "c-aud-20261127-1",
-   "text": "ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה",
-   "source": "src9001",
-   "quote": "All 1,240 BeeHomes currently in operation",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
    "id": "c-aud-20261127-2",
    "text": "כשהמערכת מזהה קרדית, היא מעבירה את המסגרת לתא חימום.",
    "source": "src5",
    "quote": "it moves the affected frame to a warming compartment",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה",
+   "source": "src9001",
+   "quote": "All 1,240 BeeHomes currently in operation",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "בלומברג (2025): כ-300,000 יחידות בשימוש ברחבי ארה\"ב",
+   "source": "src3",
+   "quote": "Roughly 300,000 of these units are in use across the US",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "AgriFutures, ב-2023: יותר מ-1,000 יחידות בארה\"ב",
+   "source": "src9",
+   "quote": "more than 1000 units deployed across the United States",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "Ynetnews: יותר מ-100 מערכות בישראל ובארה\"ב",
+   "source": "src4",
+   "quote": "over 100 of its systems are in use in Israel and the United States",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-5",
+   "text": "אל-מוניטור, ב-2022: כמאה כוורות בישראל, ותריסר שנשלחו לארה\"ב",
+   "source": "src7",
+   "quote": "About a hundred of these high-tech hives are already functional in Israel",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

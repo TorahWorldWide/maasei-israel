@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (66)
+## עובדות (67)
 
 - **c1** בוויז טכנולוג'יס היא סטארטאפ ישראלי שמשתמש בבינה מלאכותית, ראיית מחשב, חיישנים ורובוטיקה מתקדמת כדי להציל דבורי דבש.
   - ציטוט: „The box is the creation of Beewise Technologies, an Israeli startup using artificial intelligence, computer vision, sensors, and advanced robotics to save honeybees“
@@ -183,27 +183,30 @@
 - **c43** לפי ידיעה מוקדמת, ביווייז גייסה 40 מיליון דולר ויותר מ-100 מערכות שלה פועלות בישראל ובארה"ב.
   - ציטוט: „Beewise has already raised $40 million of funding from private investors and over 100 of its systems are in use in Israel and the United States.“
   - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · שורה 61 · confirmed
-- **c56** לפי בלומברג, כ-300,000 יחידות כאלה בשימוש ברחבי ארה"ב.
-  - ציטוט: „Roughly 300,000 of these units are in use across the US“
-  - [Bloomberg, 21.6.2025](https://www.bloomberg.com/news/features/2025-06-21/beehives-equipped-with-ai-and-robotics-support-california-almond-crop) · שורה 150 · confirmed
-- **c58** לפי AgriFutures ב-2023, ל-BeeHome יש כבר יותר מ-1000 יחידות בארה"ב.
-  - ציטוט: „BeeHome, which already has more than 1000 units deployed across the United States.“
-  - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · שורה 22 · confirmed
-- **c59** לפי אל-מוניטור ב-2022, כמאה כוורות היי-טק פועלות בישראל ותריסר נשלחו לארה"ב.
-  - ציטוט: „About a hundred of these high-tech hives are already functional in Israel, with a dozen others sent to the United States.“
-  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 18 · confirmed
 - **c54** AgriFutures האוסטרלית תיארה את ביווייז כחברה מבוססת בארה"ב שהציגה את הכוורת הרובוטית באוסטרליה.
   - ציטוט: „US-based company, Beewise brought the world’s first robotic beehive to Australia for the first time, unveiling it at evokeAG. 2023.“
   - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · שורה 11 · confirmed
 - **c62** מגדל הדבורים שלומקי פרנקין אמר שהרובוט הוא כלי למגדלים ואינו מחליף אותם.
   - ציטוט: „the robot is a tool for beekeepers, but doesn't replace them“
   - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · שורה 16 · confirmed
-- **c-aud-20261127-1** ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה
-  - ציטוט: „All 1,240 BeeHomes currently in operation“
-  - [The Robot Report, Beewise brings in $50M to expand access to its robotic BeeHome, June 2025](https://www.therobotreport.com/beewise-brings-50m-expands-access-robotic-beehome/) · audit 2026-11-27 · confirmed
 - **c-aud-20261127-2** כשהמערכת מזהה קרדית, היא מעבירה את המסגרת לתא חימום.
   - ציטוט: „it moves the affected frame to a warming compartment“
   - [DeepLearning.AI, The Batch](https://www.deeplearning.ai/the-batch/beewises-robotic-beehive-uses-ai-to-save-pollinators) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה
+  - ציטוט: „All 1,240 BeeHomes currently in operation“
+  - [The Robot Report, Beewise brings in $50M to expand access to its robotic BeeHome, June 2025](https://www.therobotreport.com/beewise-brings-50m-expands-access-robotic-beehome/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** בלומברג (2025): כ-300,000 יחידות בשימוש ברחבי ארה"ב
+  - ציטוט: „Roughly 300,000 of these units are in use across the US“
+  - [Bloomberg, 21.6.2025](https://www.bloomberg.com/news/features/2025-06-21/beehives-equipped-with-ai-and-robotics-support-california-almond-crop) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** AgriFutures, ב-2023: יותר מ-1,000 יחידות בארה"ב
+  - ציטוט: „more than 1000 units deployed across the United States“
+  - [AgriFutures Australia, 2023](https://agrifutures.com.au/news/littlest-livestock-biggest-impact-beewise-shares-worlds-first-robotic-beehive-at-evokeag-2023/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-4** Ynetnews: יותר מ-100 מערכות בישראל ובארה"ב
+  - ציטוט: „over 100 of its systems are in use in Israel and the United States“
+  - [Ynetnews](https://www.ynetnews.com/business/article/sjsygo0jt) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-5** אל-מוניטור, ב-2022: כמאה כוורות בישראל, ותריסר שנשלחו לארה"ב
+  - ציטוט: „About a hundred of these high-tech hives are already functional in Israel“
+  - [Al-Monitor, מאי 2022](https://www.al-monitor.com/originals/2022/05/robot-hives-israel-kibbutz-hope-keep-bees-buzzing) · audit 2026-11-29 · confirmed
 
 ## מקורות (12)
 
@@ -327,15 +330,16 @@
   - Farm Progress: כמעט 170 מיליון דולר, כולל סבב D של 50 מיליון דולר ‹c41›
   - פורצ'ן, ב-2022: 119 מיליון דולר, ממשקיעים בהם Insight Partners ו-Sanad Abu Dhabi ‹c42›
   - ידיעה מוקדמת ב-Ynetnews: 40 מיליון דולר ‹c43›
-- כמה יחידות BeeHome פועלות?
-  - ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה ‹c56, c-aud-20261127-1›
-  - AgriFutures, ב-2023: יותר מ-1,000 יחידות בארה"ב ‹c58›
-  - Ynetnews: יותר מ-100 מערכות בישראל ובארה"ב ‹c43›
-  - אל-מוניטור, ב-2022: כמאה כוורות בישראל, ותריסר שנשלחו לארה"ב ‹c59›
 - ביווייז היא חברה ישראלית או אמריקאית?
   - פורצ'ן: סטארטאפ ישראלי ‹c1›
   - Pictet: הוקמה בישראל והתרחבה לארה"ב ‹c3›
   - AgriFutures האוסטרלית: חברה מבוססת בארה"ב ‹c54›
+- כמה יחידות BeeHome פועלות?
+  - ביווייז, ב-The Robot Report (2025): 1,240 יחידות BeeHome בפעולה ‹c-aud-20261129-1›
+  - בלומברג (2025): כ-300,000 יחידות בשימוש ברחבי ארה"ב ‹c-aud-20261129-2›
+  - AgriFutures, ב-2023: יותר מ-1,000 יחידות בארה"ב ‹c-aud-20261129-3›
+  - Ynetnews: יותר מ-100 מערכות בישראל ובארה"ב ‹c-aud-20261129-4›
+  - אל-מוניטור, ב-2022: כמאה כוורות בישראל, ותריסר שנשלחו לארה"ב ‹c-aud-20261129-5›
 
 ## מה לא נמצא
 
@@ -343,7 +347,7 @@
 
 ## הערות מהדרך
 
-- 2 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: קיבולת היחידה: מקורות שונים מדווחים על 8, 10 או 24 מושבות
 - מחלוקת שנרשמה במחקר: שיעור ההפסד של כ-8% לעומת מעל 40% בענף הוא נתון שדווח על ידי החברה, ללא אימות עצמאי או מחקר עמיתים שנמצא
 - מחלוקת שנרשמה במחקר: היקף הפריסה (כ-300,000 יחידות לפי דיווח אחד) סותר כנראה את היקף היחידות הקטן יותר המדווח במקורות אחרים; נדרשת בדיקה

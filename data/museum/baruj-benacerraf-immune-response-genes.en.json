@@ -201,9 +201,10 @@
       ]
      },
      {
-      "text": "According to him, after six years in Paris he realized that as a foreigner in France he would have difficulty developing a scientific career and establishing an independent laboratory.",
+      "text": "In mid-1949 he and his wife moved to Paris, where he took a position in Bernard Halpern's laboratory at the Broussais Hospital; according to him, after six years in Paris he realized that as a foreigner in France he would have difficulty developing a scientific career and establishing an independent laboratory.",
       "claims": [
-       "c13"
+       "c13",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1031,6 +1032,15 @@
    "source": "src9002",
    "quote": "Achieving this requires a sophisticated self-identification system",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "באמצע 1949 עברו הוא ואשתו לפריז, והוא התחיל לעבוד במעבדה של ברנרד הלפרן בבית החולים ברוסה; לדבריו, אחרי שש שנים בפריז הבין שכזר בצרפת יתקשה לפתח קריירה מדעית ולהקים מעבדה עצמאית.",
+   "source": "src2",
+   "quote": "Accordingly, we moved to Paris in mid-1949",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (78)
+## עובדות (82)
 
 - **c47** פרס נובל לפיזיולוגיה או רפואה לשנת 1964 הוענק במשותף לקונרד בלוך ולפיודור לינן.
   - ציטוט: „The Nobel Prize in Physiology or Medicine 1964 was awarded jointly to Konrad Bloch and Feodor Lynen“
@@ -240,6 +240,18 @@
 - **c-aud-20261127-3** ב-1934, אחרי שקיבל במינכן תואר דיפלום-מהנדס בכימיה, נקטעו לימודיו מסיבות גזעיות, והוא נאלץ לעזוב את גרמניה.
   - ציטוט: „his studies in Munich ended in 1934 after he had obtained the degree of Diplom-Ingenieur in Chemistry“
   - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** בלוך גילה שחומצות מרה ואחד מהורמוני המין הנשיים נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.
+  - ציטוט: „showing that cholesterol is the precursor of bile acids and of one of the female sex hormones“
+  - [Encyclopedia.com: Konrad Emil Bloch](https://sandwalk.blogspot.com/2007/11/nobel-laureates-konrad-bloch-and-feodor.html) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-2** בלוך מת ביום ראשון, 15 באוקטובר 2000, בגיל 88, בקליניקת להיי בברלינגטון, מסצ'וסטס.
+  - ציטוט: „Konrad Bloch died on October 15, 2000.“
+  - [NobelPrize.org, אוטוביוגרפיה של קונרד בלוך, 1964](https://www.nobelprize.org/prizes/medicine/1964/bloch/biographical/) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-3** בתקווה קלושה כתב בלוך לג'ון אנדרסון, עמית ופרופסור לביוכימיה בייל, וביקש עזרה. אז הגיעו שני מכתבים.
+  - ציטוט: „he wrote to John Anderson, a colleague and a biochemistry professor at Yale, asking for help“
+  - [Harvard Gazette, הספד לקונרד בלוך, 26.10.2000](https://news.harvard.edu/gazette/story/2000/10/konrad-bloch-nobel-winner-dies-at-88) · audit 2026-11-29 · confirmed
+- **c-aud-20261129-1** בתקווה קלושה כתב בלוך לרודולף ג'ון אנדרסון, פרופסור באוניברסיטת ייל, וביקש עזרה. אז הגיעו שני מכתבים.
+  - ציטוט: „Rudolf Anderson, a professor at Yale University“
+  - [Harvard Gazette: Konrad Emil Bloch, 88](https://news.harvard.edu/gazette/story/2018/05/konrad-emil-bloch-88/) · audit 2026-11-29 · confirmed
 
 ## מקורות (15)
 
@@ -295,7 +307,7 @@
 
 - מחלוקת d2 יושבה (settle 24.11): באיזו שנה קיבל בלוך את הדוקטורט מקולומביה? · https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
 - מחלוקת d3 יושבה (settle 24.11): מתי נעשה בלוך פרופסור באוניברסיטת שיקגו? · https://encyclopedia.com/people/medicine/medicine-biographies/konrad-emil-bloch
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - 1 מקורות הם ויקי או בריטניקה, שהם רק מפה (חוק מחקר 4); צריך למצוא את המקור שהם מפנים אליו
 - מחלוקת שנרשמה במחקר: מועד היציאה מגרמניה: ויקיפדיה מציינת בריחה ב-1934 לדאבוס שבשווייץ והגירה לארה"ב ב-1936, ואילו אתר נובל וההספד של הרווארד מדגישים בעיקר את ההגירה ב-1936 לאחר שאישור השהייה בשווייץ עמד לפוג
 - מחלוקת שנרשמה במחקר: פרט כמו 36 שלבי ההפיכה של אצטט לכולסטרול מופיע בערך אנציקלופדי אחד בלבד ויש לוודא אותו במקור ראשוני

@@ -356,9 +356,10 @@
     ],
     [
      {
-      "text": "According to II Kings, King Uzziah was a leper until the day of his death, and lived in an isolated house.",
+      "text": "According to II Chronicles 26, King Uzziah was a leper until the day of his death, and lived in an isolated house.",
       "claims": [
-       "c35"
+       "c35",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -827,6 +828,15 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי דברי הימים ב' כ\"ו, המלך עוזיהו היה מצורע עד יום מותו, וישב בבית מבודד.",
+   "source": "src1",
+   "quote": "King Uzziah was a leper until the day of his death. He lived in isolated quarters",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [

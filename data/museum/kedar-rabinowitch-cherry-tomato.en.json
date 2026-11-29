@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "kedar-rabinowitch-cherry-tomato",
- "deed": "Professors Kedar and Rabinowitch of the Hebrew University developed the commercial cherry tomato",
+ "deed": "Professors Kedar and Rabinowitch of the Hebrew University bred cherry tomatoes that ripened slowly and shipped better",
  "canonical_type": "team-invention",
  "year": "שנות ה-70",
  "title": "Prof. Kedar and Rabinowitch of the Hebrew University bred a cherry tomato that could be shipped and sold around the world",
@@ -160,9 +160,10 @@
       ]
      },
      {
-      "text": "According to HaMichlol, this work led to new onion varieties and to tomatoes that can be picked and stored before they ripen.",
+      "text": "According to the Hebrew University Faculty of Agriculture website, this work led to new onion varieties and to tomatoes that can be picked and stored before they ripen.",
       "claims": [
-       "c61"
+       "c61",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -243,9 +244,10 @@
       ]
      },
      {
-      "text": "According to HaMichlol, the development was carried out by a development team that Kedar established at the faculty.",
+      "text": "According to the Hebrew University Faculty of Agriculture website, the development was carried out by a development team that Kedar established at the faculty.",
       "claims": [
-       "c62"
+       "c62",
+       "c-aud-20261129-2"
       ]
      }
     ],
@@ -322,9 +324,10 @@
     ],
     [
      {
-      "text": "According to HaMichlol, the work was a research and commercial success.",
+      "text": "According to the Hebrew University Faculty of Agriculture website, the work was a research and commercial success.",
       "claims": [
-       "c63"
+       "c63",
+       "c-aud-20261129-3"
       ]
      },
      {
@@ -414,10 +417,11 @@
       ]
      },
      {
-      "text": "According to HaMichlol, Kedar received the Israel Prize for Agriculture in 2006.",
+      "text": "According to JTA, Kedar received the Israel Prize for Agriculture in 2006.",
       "claims": [
        "c67",
-       "c68"
+       "c68",
+       "c-aud-20261129-4"
       ]
      },
      {
@@ -444,9 +448,10 @@
    "paragraphs": [
     [
      {
-      "text": "According to HaMichlol, Kedar died in 2015.",
+      "text": "According to the Hebrew University Faculty of Agriculture website, Kedar died in 2015.",
       "claims": [
-       "c69"
+       "c69",
+       "c-aud-20261129-5"
       ]
      },
      {
@@ -604,15 +609,17 @@
    "question": "How old was Nachum Kedar when he died?",
    "versions": [
     {
-     "says": "According to HaMichlol, Kedar lived from 1920 to 2015",
+     "says": "According to the Hebrew University Faculty of Agriculture website, Kedar lived from 1920 to 2015",
      "claims": [
-      "c71"
+      "c71",
+      "c-aud-20261129-6"
      ]
     },
     {
-     "says": "According to Hamichlol, he died in 2015.",
+     "says": "According to the death notice on avelim.co.il, he died in 2015, and the funeral was held on 15 April 2015.",
      "claims": [
-      "c72"
+      "c72",
+      "c-aud-20261129-7"
      ]
     }
    ]
@@ -1069,6 +1076,69 @@
    "source": "src11",
    "quote": "לאורך השנים נשלח קידר על ידי משרד החוץ לסיוע בגידול ירקות במדינות מתפתחות",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, העבודה הזו הובילה לזני בצל חדשים ולעגבניות שאפשר לקטוף ולאחסן לפני שהן מבשילות.",
+   "source": "src11",
+   "quote": "עבודתו זו ההביאה לפיתוח זני בצל חדשים ופיתוח זן עגבניות שניתנות לקטיפה ואחסון טרם הבשלתן",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, הפיתוח נעשה בידי צוות פיתוח שקידר הקים בפקולטה.",
+   "source": "src11",
+   "quote": "עבודה זו נעשתה על ידי צוות פיתוח שהקים בפקולטה",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, העבודה הייתה הצלחה מחקרית ומסחרית.",
+   "source": "src11",
+   "quote": "והיוותה הצלחה מחקרית ומסחרית",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-4",
+   "text": "לפי JTA, קידר קיבל ב-2006 את פרס ישראל לחקלאות.",
+   "source": "src13",
+   "quote": "The 2006 Israel Prize for Agriculture Research will go to Nahum Keidar",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-5",
+   "text": "לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, קידר נפטר ב-2015.",
+   "source": "src11",
+   "quote": "1920 - 2015",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-6",
+   "text": "לפי אתר הפקולטה לחקלאות של האוניברסיטה העברית, קידר חי בשנים 1920–2015",
+   "source": "src16",
+   "quote": "1920 - 2015",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-7",
+   "text": "לפי מודעת האבל באתר אבלים, הוא נפטר ב-2015, וההלוויה נערכה ב-15 באפריל 2015.",
+   "source": "src15",
+   "quote": "ההלוויה תתקיים ביום ד' ה- 15.04.15",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (74)
+## עובדות (75)
 
 - **c6** לפי ה-Forward, הירשפלד היה מיקרוביולוג וסרולוג פולני יהודי.
   - ציטוט: „Ludwik Hirszfeld, a Polish Jewish microbiologist and serologist (expert in blood serum) who died in 1954“
@@ -228,6 +228,9 @@
 - **c-aud-20261127-6** לפי ולדימיר קריבושייב (Vojnoistorijski glasnik, 2023): כ-100,000 אזרחים ו-13,000 עד 35,000 חיילים
   - ציטוט: „around 100,000 civilian inhabitants of Serbia“
   - [Krivošejev, The Epidemics of Typhus and Spanish Flu and Their Consequences on the Population of Serbia, Vojnoistorijski glasnik, 2023](https://ceeol.com/search/article-detail?id=1224390) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** לפי הסקירה ב-Vox Sanguinis, בשלב מסוים הסתתרו בני הזוג בכפר קמיינה שבמחוז קיילצה. בתם היחידה, מריה, מתה בכפר השכן קוצינה ונקברה בבית קברות קטן בשם בדוי, מריה האלצקה.
+  - ציטוט: „Their only daughter Maria died in the neighbouring village of Kocina and was buried at a small cemetery under the false name of Maria Halecka.“
+  - [Vox Sanguinis review (PMC9297968)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9297968/) · audit 2026-11-29 · confirmed
 
 ## מקורות (18)
 
@@ -342,7 +345,7 @@
 - הערת האתר בדף: לודוויק הירשפלד נולד למשפחה יהודית בוורשה, ויחד עם אשתו חנה התנצר לקתוליות. המקורות חלוקים מתי: לפני 1911 או ב-1918. למרות זאת הגרמנים ראו בו יהודי וכלאו אותו בגטו ורשה. השארנו אותו באתר כי גם אחרי ההתנצרות גורלו נשאר גורל של יהודי: הוא נכלא בגטו יחד עם שאר היהודים, ושם, בתוך הגטו, נלחם במגפה כדי להציל אותם.
 - מחלוקת d1 יושבה (settle 24.11): היכן נולד הירשפלד? · https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hirszfeld-ludwik
 - מחלוקת d5 יושבה (settle 24.11): מתי הוקם המכון לאימונולוגיה בוורוצלב? · https://pan.pl/en/facility/hirszfeld-institute-of-immunology-and-experimental-therapy/
-- 6 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 7 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://portal.ehri-project.eu/authorities/ehri_pers-001396
 - המקור לא נפתח בהורדה: https://hirszfeld.pl/en/blog/2026/08/05/the-142nd-anniversary-of-ludwik-hirszfelds-birth/
 - מחלוקת שנרשמה במחקר: הירשפלד מוגדר כמגלה שותף של תורשת ABO יחד עם אמיל פון דונגרן, לא כמגלה יחיד

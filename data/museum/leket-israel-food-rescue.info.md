@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (64)
+## עובדות (65)
 
 - **c1** ג'וזף גיטלר עלה לישראל מניו יורק בשנת 2000 ועד מהרה התוודע לנתוני העוני במדינה.
   - ציטוט: „Joseph Gitler immigrated to Israel from New York in 2000 and soon became acquainted with the statistics of poverty in the State of Israel.“
@@ -198,6 +198,9 @@
 - **c-aud-20261127-4** מנכ"ל לקט, גידי כרוך, כינה את ממצאי הדו"ח השנתי העשירי של לקט ו-BDO, על נתוני 2024, "כישלון לאומי", בלי הצדקה מוסרית, סביבתית, חברתית או כלכלית.
   - ציטוט: „10th Annual Food Waste and Rescue Report by Leket Israel and BDO“
   - [Ynetnews, One-third of Israel's food is wasted as 1.5 million go hungry](https://www.ynetnews.com/article/hkua2hfzzx) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** גיטלר סיפר שבזבוז המזון היה נושא שאנשים דיברו עליו תמיד באירועים ובמסעדות.
+  - ציטוט: „It was something people always spoke about at events and restaurants.“
+  - [Aish: Rescuing Israel's Wasted Food](https://aish.com/rescuing-israels-wasted-food/) · audit 2026-11-29 · confirmed
 
 ## מקורות (18)
 
@@ -292,7 +295,7 @@
 
 ## הערות מהדרך
 
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מחלוקת שנרשמה במחקר: שנת עלייתו של גיטלר לישראל: 1999, 2000 או 2001, לפי המקור
 - מחלוקת שנרשמה במחקר: מספרי העובדים, הרכבים והמתנדבים משתנים בין פרופילים משנים שונות
 - מחלוקת שנרשמה במחקר: דוחות בזבוז המזון הם של לקט עצמה, בהכנת BDO, והנתונים הם הערכות

@@ -194,9 +194,11 @@
       ]
      },
      {
-      "text": "אז הגיעו שני מכתבים.",
+      "text": "בתקווה קלושה כתב בלוך לרודולף ג'ון אנדרסון, פרופסור באוניברסיטת ייל, וביקש עזרה. אז הגיעו שני מכתבים.",
       "claims": [
-       "c10"
+       "c10",
+       "c-aud-20261129-3",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -425,11 +427,12 @@
     ],
     [
      {
-      "text": "בלוך גילה שמרה והורמון מין נשי נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.",
+      "text": "בלוך גילה שחומצות מרה ואחד מהורמוני המין הנשיים נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.",
       "claims": [
        "c39",
        "c86",
-       "c87"
+       "c87",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -657,9 +660,10 @@
       ]
      },
      {
-      "text": "בלוך מת ביום ראשון, 15 באוקטובר, בגיל 88, בקליניקת להיי בברלינגטון, מסצ'וסטס.",
+      "text": "בלוך מת ביום ראשון, 15 באוקטובר 2000, בגיל 88, בקליניקת להיי בברלינגטון, מסצ'וסטס.",
       "claims": [
-       "c70"
+       "c70",
+       "c-aud-20261129-2"
       ]
      }
     ]
@@ -1323,6 +1327,42 @@
    "source": "src4",
    "quote": "his studies in Munich ended in 1934 after he had obtained the degree of Diplom-Ingenieur in Chemistry",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בלוך גילה שחומצות מרה ואחד מהורמוני המין הנשיים נוצרים מכולסטרול, וכך התברר שכל הסטרואידים נוצרים ממנו.",
+   "source": "src14",
+   "quote": "showing that cholesterol is the precursor of bile acids and of one of the female sex hormones",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-2",
+   "text": "בלוך מת ביום ראשון, 15 באוקטובר 2000, בגיל 88, בקליניקת להיי בברלינגטון, מסצ'וסטס.",
+   "source": "src4",
+   "quote": "Konrad Bloch died on October 15, 2000.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-3",
+   "text": "בתקווה קלושה כתב בלוך לג'ון אנדרסון, עמית ופרופסור לביוכימיה בייל, וביקש עזרה. אז הגיעו שני מכתבים.",
+   "source": "src3",
+   "quote": "he wrote to John Anderson, a colleague and a biochemistry professor at Yale, asking for help",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "בתקווה קלושה כתב בלוך לרודולף ג'ון אנדרסון, פרופסור באוניברסיטת ייל, וביקש עזרה. אז הגיעו שני מכתבים.",
+   "source": "src12",
+   "quote": "Rudolf Anderson, a professor at Yale University",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

@@ -479,9 +479,10 @@
     ],
     [
      {
-      "text": "Their only daughter, Maria, died in the neighbouring village of Kocina and was buried in a small cemetery under a false name, Maria Halecka.",
+      "text": "According to the Vox Sanguinis review, at one point the couple hid in the village of Kamienna in Kielce voivodeship. Their only daughter, Maria, died in the neighbouring village of Kocina and was buried in a small cemetery under a false name, Maria Halecka.",
       "claims": [
-       "c45"
+       "c45",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1353,6 +1354,15 @@
    "source": "src9003",
    "quote": "around 100,000 civilian inhabitants of Serbia",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי הסקירה ב-Vox Sanguinis, בשלב מסוים הסתתרו בני הזוג בכפר קמיינה שבמחוז קיילצה. בתם היחידה, מריה, מתה בכפר השכן קוצינה ונקברה בבית קברות קטן בשם בדוי, מריה האלצקה.",
+   "source": "src9002",
+   "quote": "Their only daughter Maria died in the neighbouring village of Kocina and was buried at a small cemetery under the false name of Maria Halecka.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

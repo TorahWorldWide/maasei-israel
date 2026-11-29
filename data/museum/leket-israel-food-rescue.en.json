@@ -107,9 +107,10 @@
     ],
     [
      {
-      "text": "Catering companies were throwing out huge amounts of food at the end of events.",
+      "text": "Gitler recalled that food waste was something people always spoke about at events and restaurants.",
       "claims": [
-       "c66"
+       "c66",
+       "c-aud-20261129-1"
       ]
      },
      {
@@ -1188,6 +1189,15 @@
    "source": "src5",
    "quote": "10th Annual Food Waste and Rescue Report by Leket Israel and BDO",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "גיטלר סיפר שבזבוז המזון היה נושא שאנשים דיברו עליו תמיד באירועים ובמסעדות.",
+   "source": "src17",
+   "quote": "It was something people always spoke about at events and restaurants.",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

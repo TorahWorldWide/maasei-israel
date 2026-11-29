@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (85)
+## עובדות (86)
 
 - **c29** ב-1981 יצא גבריאל אידן לשבתון מתפקידו כמהנדס בכיר במדור התכן האלקטרו-אופטי של רפאל, זרוע המו"פ של משרד הביטחון הישראלי.
   - ציטוט: „In 1981, Gavriel Iddan took a sabbatical from his regular position as a senior engineer at the electro optical design section of Rafael, the research and development (R&D) branch of the Israeli Ministry of Defense.“
@@ -261,8 +261,11 @@
 - **c-aud-20261127-4** המכון האירופי לפטנטים (2011): כמעט 1.5 מיליון שימושים
   - ציטוט: „used close to 1.5 million times by more than 5,000 medical facilities“
   - [European Patent Office, European Inventor Award 2011, Gavriel Iddan](https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan) · audit 2026-11-27 · confirmed
+- **c-aud-20261129-1** הקפסולה לא יצאה מהקיבה של סוויין יותר משלוש שעות, ולכן סקפה הכניס לו אנדוסקופ בלי הרדמה, והזיז בעזרת לולאה את הקפסולה אל התריסריון.
+  - ציטוט: „The capsule did not leave Paul Swain’s stomach for over three hours.“
+  - [Samuel N. Adler, The history of time for capsule endoscopy (PMC), May 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796/) · audit 2026-11-29 · confirmed
 
-## מקורות (15)
+## מקורות (16)
 
 - **src2** PMC, מאמר סקירה על היסטוריית האנדוסקופיה בקפסולה · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796
 - **src3** European Patent Office, European Inventor Award 2011, Gavriel Iddan · official · https://www.epo.org/en/news-events/european-inventor-award/meet-the-finalists/gavriel-iddan
@@ -279,6 +282,7 @@
 - **src9001** Medtronic newsroom, Covidien Completes Acquisition of Given Imaging, 27 Feb 2014 · organisation · https://news.medtronic.com/2014-02-27-Covidien-Completes-Acquisition-of-Given-Imaging
 - **src9002** Medtronic newsroom, PillCam SB3 HOME 510(k) clearance, 15 Nov 2021 · organisation · https://news.medtronic.com/2021-11-15-Medtronic-announces-510-k-clearance-for-PillCam-TM-Small-Bowel-3-HOME-endoscopy-procedure
 - **src9003** Medtronic, Capsule endoscopy product page (South Africa) · organisation · https://www.medtronic.com/covidien/en-za/products/capsule-endoscopy.html
+- **src9004** Samuel N. Adler, The history of time for capsule endoscopy (PMC), May 2017 · reference · https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796/
 
 ## תמונות (13)
 
@@ -362,7 +366,7 @@
 ## הערות מהדרך
 
 - אזהרת מקורות: 2 Wikipedia pages among the sources
-- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 5 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - המקור לא נפתח בהורדה: https://technionuk.org/?p=21925
 - מחלוקת שנרשמה במחקר: שנת ההמצאה: Forward מציין 1994, ואילו EPO וויקיפדיה מציינים אב-טיפוס ב-1998 (ייתכן שהכוונה לרעיון לעומת אב-טיפוס)
 - מחלוקת שנרשמה במחקר: מי הקים את Given Imaging: מקורות מציינים שאידן היה שותף להקמה ב-1998, ואחרים מציינים שהחברה נוסדה על ידי גבריאל מרון וחברת Rafael Development Corporation על בסיס פטנט שנרכש מרפאל

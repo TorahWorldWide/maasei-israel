@@ -527,9 +527,10 @@
     ],
     [
      {
-      "text": "Arutz 7: following an official request by the Government of Israel",
+      "text": "According to Arutz 7, the Hungarian army's supreme court convened in July 1993 following an official request by the Government of Israel, and cleared Hannah of all charges.",
       "claims": [
-       "c44"
+       "c44",
+       "c-aud-20261129-1"
       ]
      }
     ]
@@ -1403,6 +1404,15 @@
    "source": "src9005",
    "quote": "ממשלת הונגריה הנחתה את בית המשפט העליון של הצבא ההונגרי לפעול בעניין",
    "locator": "audit 2026-11-27",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "לפי ערוץ 7, בית הדין העליון של צבא הונגריה התכנס ביולי 1993 בעקבות בקשה רשמית של ממשלת ישראל, וזיכה את חנה מכל אשמה.",
+   "source": "src6",
+   "quote": "בעקבות בקשה רשמית של ממשלת ישראל, התכנס בית-הדין העליון של צבא הונגריה וזיכה את חנה סנש מכל אשמה",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

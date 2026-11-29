@@ -20,10 +20,11 @@
    ]
   },
   {
-   "text": "His instrument was a long rod with a sliding plate, and it was used to measure the heights of stars above the horizon.",
+   "text": "His instrument was a long rod with plates that slid along it, and it was used to measure the heights of stars above the horizon.",
    "claims": [
     "c24",
-    "c25"
+    "c25",
+    "c-aud-20261129-1"
    ]
   },
   {
@@ -1276,6 +1277,15 @@
    "source": "src9001",
    "quote": "In 1343, Levi composed a second book on arithmetic for Philip of Vitry, bishop of Meaux.",
    "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "המכשיר שלו היה מוט ארוך שלאורכו החליקו לוחיות, והוא שימש למדידת גובה הכוכבים מעל האופק.",
+   "source": "src3",
+   "quote": "perforated tablets which could slide along the staff",
+   "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }

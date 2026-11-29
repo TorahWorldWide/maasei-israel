@@ -324,9 +324,10 @@
       ]
      },
      {
-      "text": "סקפה הכניס לסוויין אנדוסקופ בלי הרדמה, והזיז בעזרת לולאה את הקפסולה אל התריסריון.",
+      "text": "הקפסולה לא יצאה מהקיבה של סוויין יותר משלוש שעות, ולכן סקפה הכניס לו אנדוסקופ בלי הרדמה, והזיז בעזרת לולאה את הקפסולה אל התריסריון.",
       "claims": [
-       "c44"
+       "c44",
+       "c-aud-20261129-1"
       ]
      }
     ],
@@ -1562,6 +1563,15 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261129-1",
+   "text": "הקפסולה לא יצאה מהקיבה של סוויין יותר משלוש שעות, ולכן סקפה הכניס לו אנדוסקופ בלי הרדמה, והזיז בעזרת לולאה את הקפסולה אל התריסריון.",
+   "source": "src9004",
+   "quote": "The capsule did not leave Paul Swain’s stomach for over three hours.",
+   "locator": "audit 2026-11-29",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
   }
  ],
  "sources": [
@@ -1657,6 +1667,13 @@
    "url": "https://www.medtronic.com/covidien/en-za/products/capsule-endoscopy.html",
    "kind": "organisation",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src9004",
+   "label": "Samuel N. Adler, The history of time for capsule endoscopy (PMC), May 2017",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5438796/",
+   "kind": "reference",
+   "date": "2026-11-29"
   }
  ],
  "media": [

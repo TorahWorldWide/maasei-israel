@@ -4,7 +4,7 @@
 
 דף המידע של המעשה (חוק מחקר 9): הכותב כותב רק ממנו, והבודק בודק מולו.
 
-## עובדות (68)
+## עובדות (69)
 
 - **c2** לפי מאמר ב-Stanford Encyclopedia of Philosophy, לוי בן גרשום (ראשי תיבות: רלב"ג) היה פילוסוף יהודי מימי הביניים.
   - ציטוט: „Perhaps no other medieval Jewish philosopher has been so maligned over the centuries as Gersonides (Levi ben Gerson, acronym Ralbag).“
@@ -210,6 +210,9 @@
 - **c-aud-20261128-2** האנציקלופדיה יודאיקה: ב-1343
   - ציטוט: „In 1343, Levi composed a second book on arithmetic for Philip of Vitry, bishop of Meaux.“
   - [Encyclopaedia Judaica, 'Levi ben Gershom', via Encyclopedia.com](https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/levi-ben-gershom) · audit 2026-11-28 · confirmed
+- **c-aud-20261129-1** המכשיר שלו היה מוט ארוך שלאורכו החליקו לוחיות, והוא שימש למדידת גובה הכוכבים מעל האופק.
+  - ציטוט: „perforated tablets which could slide along the staff“
+  - [MacTutor, University of St Andrews, ביוגרפיה של Levi ben Gerson](https://mathshistory.st-andrews.ac.uk/Biographies/Levi/) · audit 2026-11-29 · confirmed
 
 ## מקורות (4)
 
@@ -275,7 +278,7 @@
 
 - אזהרת מקורות: only 3 sources used
 - אזהרת מקורות: only 0 official/court/press/book sources
-- 3 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
+- 4 עובדות נוספו או תוקנו בביקורת (מזהה c-aud-...), כל אחת עם ציטוט מהמקור
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Levi-ben-Gershom
 - מקור חסום (ויקי/בריטניקה) לא נלקח: https://www.britannica.com/biography/Clement-VI
 - מחלוקת שנרשמה במחקר: שנת התרגום הלטיני: MacTutor נוקב ב-1340, ואילו McGill/BEA ומאמר ב-Project MUSE נוקבים ב-1342, אחרי בחירת קלמנס השישי לאפיפיור.

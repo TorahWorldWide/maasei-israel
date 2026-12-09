@@ -80,6 +80,17 @@ function personalOrder(pool: Entry[]): Entry[] {
   return [...fresh, ...old];
 }
 
+// 9.12: YouTube thumbnail fallback chain. maxres (1280) is missing for some videos and YouTube then
+// sends a 120px grey stand-in (or an error); sd (640) and hq (480) are 4:3 with black bars that
+// object-cover crops away exactly.
+const THUMBS = ["maxresdefault", "sddefault", "hqdefault"];
+function nextThumb(im: HTMLImageElement, id: string) {
+  const i = Number(im.dataset.fb || 0) + 1;
+  if (i >= THUMBS.length) return;
+  im.dataset.fb = String(i);
+  im.src = `https://i.ytimg.com/vi/${id}/${THUMBS[i]}.jpg`;
+}
+
 export default function Theater({ entries }: TheaterProps) {
   const { lang } = useLang();
   // Pool = anything with playable video; fall back to any media; then all.
@@ -482,7 +493,24 @@ export default function Theater({ entries }: TheaterProps) {
           <div className="relative" ref={screenBoxRef}>
             {needsTap && (
               <>
-                {/* the unstarted video shows through, dimmed, behind the button */}
+                {/* 9.12 (Tomer): before the tap only the video's own picture shows, not YouTube's
+                    title bar and buttons. Its thumbnail covers the player; a tap on it starts the
+                    video like the button. See nextThumb for the fallback chain. */}
+                {currentYtId && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    key={currentYtId}
+                    src={`https://i.ytimg.com/vi/${currentYtId}/maxresdefault.jpg`}
+                    alt=""
+                    aria-hidden="true"
+                    onClick={startWatching}
+                    onLoad={(e) => { if (e.currentTarget.naturalWidth <= 120) nextThumb(e.currentTarget, currentYtId); }}
+                    onError={(e) => nextThumb(e.currentTarget, currentYtId)}
+                    className="absolute inset-0 w-full h-full object-cover rounded-none sm:rounded-2xl cursor-pointer bg-black"
+                    style={{ zIndex: 24 }}
+                  />
+                )}
+                {/* the unstarted video (or its thumbnail) shows through, dimmed, behind the button */}
                 <div
                   aria-hidden="true"
                   className="lights-down absolute inset-0 rounded-none sm:rounded-2xl pointer-events-none"

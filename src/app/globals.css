@@ -407,46 +407,42 @@ html.lang-fade body { opacity: 0; }
 }
 .night-exit {
   position: absolute; z-index: -1; pointer-events: none;
-  top: calc(100% + 24px); height: 360px; left: -100vw; right: -100vw; /* height: see EXIT in Theater.tsx */
+  top: calc(100% + 24px); height: 220px; left: -100vw; right: -100vw; /* height: see EXIT in Theater.tsx */
   background: linear-gradient(to bottom,
     #1a130c 0%, rgba(26, 19, 12, 0.86) 18%, rgba(26, 19, 12, 0.55) 45%,
     rgba(26, 19, 12, 0.22) 72%, rgba(26, 19, 12, 0) 100%);
 }
-/* the stage light: a warm pool on the title and the story, with a faint beam falling onto it */
+/* the stage light: a faint warm pool on the floor where the title and story stand.
+   The light is mostly in the TEXT (cream on dark); this pool only hints at the lamp. */
 .stage-pool {
   position: absolute; z-index: -1; pointer-events: none;
-  inset: -34px -24% -46px;
-  background: radial-gradient(ellipse 50% 56% at 50% 44%,
-    rgba(247, 239, 223, 0.98) 0%, rgba(247, 239, 223, 0.93) 40%,
-    rgba(247, 239, 223, 0.42) 66%, rgba(247, 239, 223, 0) 84%);
-  filter: blur(2px);
+  inset: -60px -30% -70px;
+  background: radial-gradient(ellipse 50% 50% at 50% 46%,
+    rgba(255, 222, 176, 0.17) 0%, rgba(255, 222, 176, 0.08) 45%, rgba(255, 222, 176, 0) 100%);
 }
-.stage-pool::before {
-  content: ""; position: absolute; left: 50%; top: -150px; width: 64%; height: 190px;
-  transform: translateX(-50%);
-  background: linear-gradient(to bottom, rgba(255, 236, 204, 0) 0%, rgba(255, 236, 204, 0.2) 100%);
-  clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
-  filter: blur(8px);
+/* in the dark room the screen is the light source: no paper mat, just a soft spill */
+.night-room .screen-glow {
+  border: 0 !important;
+  outline: none;
+  border-radius: 6px !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 236, 210, 0.1),
+    0 30px 80px -24px rgba(0, 0, 0, 0.9),
+    0 0 160px -20px rgba(255, 214, 160, 0.2) !important;
 }
-/* side lamps for the two poetic rails on wide screens */
-.rail-lamp {
-  position: absolute; z-index: -1; pointer-events: none;
-  inset: -40px -46px;
-  background: radial-gradient(ellipse 55% 55% at 50% 50%,
-    rgba(240, 230, 210, 0.9) 0%, rgba(240, 230, 210, 0.55) 55%, rgba(240, 230, 210, 0) 100%);
-  filter: blur(3px);
+/* the sticky header takes on the room under it. --room: 1 inside the dark, 0 outside
+   (set by Theater.tsx; absent on other pages, so they keep the paper header) */
+.site-header {
+  background-color: color-mix(in srgb, #1a130c calc(var(--room, 0) * 100%), rgb(224 215 196 / 0.95));
+  border-color: color-mix(in srgb, rgb(239 229 210 / 0.08) calc(var(--room, 0) * 100%), #cbbfa8);
+  color: color-mix(in srgb, #efe5d2 calc(var(--room, 0) * 100%), #221b14);
 }
-/* the sticky header's share of the darkness; opacity follows the room under it */
-.night-header {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 41; pointer-events: none;
-  background: rgba(14, 9, 5, 0.8);
+.site-header .hdr-mark { color: color-mix(in srgb, #c4a27a calc(var(--room, 0) * 100%), #6b4426); }
+.site-header .hdr-dim {
+  color: color-mix(in srgb, rgb(239 229 210 / 0.6) calc(var(--room, 0) * 100%), #63554a);
+  border-color: color-mix(in srgb, rgb(239 229 210 / 0.22) calc(var(--room, 0) * 100%), #cbbfa8);
 }
-/* small lamps for the music button and the "all deeds" arrow, which sit in the exit gradient */
-.step-lamp {
-  position: absolute; z-index: -1; pointer-events: none;
-  left: 50%; top: 50%; width: 360px; height: 130px; transform: translate(-50%, -50%);
-  background: radial-gradient(ellipse 50% 50% at 50% 50%,
-    rgba(240, 230, 210, 0.5) 0%, rgba(240, 230, 210, 0.2) 55%, rgba(240, 230, 210, 0) 100%);
-  filter: blur(10px);
+.site-header .hdr-cta {
+  background-color: color-mix(in srgb, #efe5d2 calc(var(--room, 0) * 100%), #6b4426);
+  color: color-mix(in srgb, #221b14 calc(var(--room, 0) * 100%), #f6f1e6);
 }
-.step-lamp-sm { width: 200px; height: 90px; }

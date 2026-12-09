@@ -163,10 +163,8 @@ export default function Theater({ entries }: TheaterProps) {
   // scrolls with the content and you walk out of it through a soft gradient. Only the sticky
   // header needs help: it floats, so it is shaded by how dark the room is right under it.
   const nightRef = useRef<HTMLDivElement>(null);
-  const [headerShade, setHeaderShade] = useState(1);
-  const [headerH, setHeaderH] = useState(72);
   useEffect(() => {
-    const EXIT = 360; // must match .night-exit height in globals.css
+    const EXIT = 220; // must match .night-exit height in globals.css
     const update = () => {
       const room = nightRef.current;
       const hd = document.querySelector("header");
@@ -174,8 +172,7 @@ export default function Theater({ entries }: TheaterProps) {
       const h = hd?.getBoundingClientRect().height ?? 72;
       const darkEnd = room.getBoundingClientRect().bottom + 24; // viewport coords
       const f = Math.min(1, Math.max(0, (h - darkEnd) / EXIT)); // 0 = inside the room
-      setHeaderH(h);
-      setHeaderShade(1 - f * f * (3 - 2 * f));
+      document.documentElement.style.setProperty("--room", String(1 - f * f * (3 - 2 * f)));
     };
     update();
     const ro = new ResizeObserver(update);
@@ -186,6 +183,7 @@ export default function Theater({ entries }: TheaterProps) {
       ro.disconnect();
       window.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
+      document.documentElement.style.removeProperty("--room");
     };
   }, []);
 
@@ -447,29 +445,22 @@ export default function Theater({ entries }: TheaterProps) {
       <div className="stage-beam stage-beam-l" aria-hidden="true" />
       <div className="stage-haze" aria-hidden="true" />
       <div className="stage-vignette" aria-hidden="true" />
-      {/* the sticky header gets the room's darkness while it floats over the dark area */}
-      <div
-        aria-hidden="true"
-        className="night-header"
-        style={{ height: headerH, opacity: headerShade }}
-      />
 
-      <div className="relative z-10 mx-auto px-0 sm:px-6 pt-3 sm:pt-4 pb-[12rem]">
+      <div className="relative z-10 mx-auto px-0 sm:px-6 pt-3 sm:pt-4 pb-[15rem]">
         {/* THE STAGE — title crowns it, the screen is the show, story sits below.
             On wide desktops the poetic spark/light flank the screen in the margins. */}
-        <div ref={nightRef} className="relative">
+        <div ref={nightRef} className="night-room relative">
         <div className="night-sky" aria-hidden="true" />
         <div className="night-exit" aria-hidden="true" />
         <div className="mx-auto xl:grid xl:items-center xl:gap-8 xl:max-w-[1640px] xl:[grid-template-columns:minmax(0,1fr)_auto_minmax(0,1fr)]">
           {/* SPARK — reading-start side; flips automatically with dir (rtl/ltr) */}
           <aside key={`spark-${current.id}`} className="hidden xl:block relative justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>
-            <div className="rail-lamp" aria-hidden="true" />
             {spark && (
-              <div className="pe-6" style={{ borderInlineEnd: "1px solid rgba(107,68,38,0.22)" }}>
-                <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: GOLD }}>
+              <div className="pe-6" style={{ borderInlineEnd: "1px solid rgba(239,229,210,0.16)" }}>
+                <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: "#c4a27a" }}>
                   {t(lang, "actLabel")}
                 </p>
-                <p className="text-[13.5px] leading-relaxed text-[#43382c]" style={CLAMP}>{spark}</p>
+                <p className="text-[13.5px] leading-relaxed" style={{ ...CLAMP, color: "rgba(239,229,210,0.7)" }}>{spark}</p>
               </div>
             )}
           </aside>
@@ -516,7 +507,7 @@ export default function Theater({ entries }: TheaterProps) {
                   onClick={() => go(1)}
                   aria-label={t(lang, "ariaPrev")}
                   className="absolute z-30 right-1 sm:right-2 md:-right-6 top-1/2 -translate-y-1/2 rounded-full p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
-                  style={{ background: "rgba(107,68,38,0.16)", color: GOLD_BRIGHT, border: "1px solid rgba(107,68,38,0.4)" }}
+                  style={{ background: "rgba(239,229,210,0.06)", color: "#efe5d2", border: "1px solid rgba(239,229,210,0.22)" }}
                 >
                   <svg className="w-7 h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -526,7 +517,7 @@ export default function Theater({ entries }: TheaterProps) {
                   onClick={() => go(-1)}
                   aria-label={t(lang, "ariaNext")}
                   className="absolute z-30 left-1 sm:left-2 md:-left-6 top-1/2 -translate-y-1/2 rounded-full p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
-                  style={{ background: "rgba(107,68,38,0.16)", color: GOLD_BRIGHT, border: "1px solid rgba(107,68,38,0.4)" }}
+                  style={{ background: "rgba(239,229,210,0.06)", color: "#efe5d2", border: "1px solid rgba(239,229,210,0.22)" }}
                 >
                   <svg className="w-7 h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -624,13 +615,12 @@ export default function Theater({ entries }: TheaterProps) {
 
           {/* LIGHT — reading-end side */}
           <aside key={`light-${current.id}`} className="hidden xl:block relative justify-self-start max-w-[17rem] panel-rise" style={{ textAlign: "start" }}>
-            <div className="rail-lamp" aria-hidden="true" />
             {light && (
-              <div className="ps-6" style={{ borderInlineStart: "1px solid rgba(107,68,38,0.22)" }}>
-                <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: GOLD }}>
+              <div className="ps-6" style={{ borderInlineStart: "1px solid rgba(239,229,210,0.16)" }}>
+                <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: "#c4a27a" }}>
                   {t(lang, "rippleLabel")}
                 </p>
-                <p className="text-[13.5px] leading-relaxed text-[#43382c]" style={CLAMP}>{light}</p>
+                <p className="text-[13.5px] leading-relaxed" style={{ ...CLAMP, color: "rgba(239,229,210,0.7)" }}>{light}</p>
               </div>
             )}
           </aside>
@@ -650,24 +640,24 @@ export default function Theater({ entries }: TheaterProps) {
                 <span
                   key={cat}
                   className="text-[11px] px-2.5 py-0.5 rounded-full flex-shrink-0"
-                  style={{ color: GOLD_BRIGHT, background: "rgba(107,68,38,0.12)", border: "1px solid rgba(107,68,38,0.3)" }}
+                  style={{ color: "#e2cfae", background: "rgba(239,229,210,0.05)", border: "1px solid rgba(239,229,210,0.22)" }}
                 >
                   {categoryLabel(lang, cat)}
                 </span>
               ))}
               <h2
                 className="text-lg md:text-3xl font-bold leading-tight"
-                style={{ fontFamily: "var(--font-david), serif", color: "#221b14" }}
+                style={{ fontFamily: "var(--font-david), serif", color: "#f6eddc" }}
                 title={pick(lang, current.title, current.title_en)}
               >
                 {pick(lang, current.title, current.title_en)}
               </h2>
-              {current.year && <span className="text-[#63554a] text-xs flex-shrink-0">{current.year}</span>}
+              {current.year && <span className="text-xs flex-shrink-0" style={{ color: "rgba(239,229,210,0.5)" }}>{current.year}</span>}
             </div>
           </div>
 
           {current.description && (
-            <p className="text-[15px] sm:text-base leading-relaxed text-[#43382c]">
+            <p className="text-[15px] sm:text-base leading-relaxed" style={{ color: "rgba(239,229,210,0.8)" }}>
               {pick(lang, current.description, current.description_en)}
             </p>
           )}
@@ -697,12 +687,9 @@ export default function Theater({ entries }: TheaterProps) {
           )}
         </div>
 
-        </div>
-        {/* /night room */}
 
         {/* music */}
         <div className="relative mt-7 flex flex-col items-center gap-4">
-          <div className="step-lamp" aria-hidden="true" />
           {/* Music control — main button + 4-mood picker */}
           <div
             className="relative flex flex-col items-center"
@@ -745,7 +732,7 @@ export default function Theater({ entries }: TheaterProps) {
               style={
                 musicOn
                   ? { background: `linear-gradient(to bottom, ${GOLD_BRIGHT}, ${GOLD})`, color: "#f6f1e6", boxShadow: "0 10px 30px -8px rgba(107,68,38,0.5)" }
-                  : { background: "rgba(107,68,38,0.14)", color: GOLD_BRIGHT, border: `1px solid ${GOLD}` }
+                  : { background: "rgba(239,229,210,0.06)", color: "#efe5d2", border: "1px solid rgba(239,229,210,0.3)" }
               }
             >
               {musicOn ? (
@@ -771,14 +758,15 @@ export default function Theater({ entries }: TheaterProps) {
 
         {/* scroll hint — minimal */}
         <div className="relative mt-6 text-center">
-          <div className="step-lamp step-lamp-sm" aria-hidden="true" />
-          <a href="#catalog" className="inline-flex flex-col items-center transition-colors" style={{ color: "rgba(107,68,38,0.6)" }}>
+          <a href="#catalog" className="inline-flex flex-col items-center transition-colors" style={{ color: "rgba(239,229,210,0.5)" }}>
             <span className="text-xs mb-0.5">{t(lang, "allDeeds")}</span>
             <svg className="w-5 h-5 arrow-nudge" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
             </svg>
           </a>
         </div>
+        </div>
+        {/* /night room */}
       </div>
 
       {/* depth modal — the "separate window" for going deep (media + description + citations) */}

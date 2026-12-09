@@ -164,7 +164,17 @@ export default function Theater({ entries }: TheaterProps) {
     };
     const evs = ["pointerdown", "keydown", "touchstart"] as const;
     evs.forEach((e) => window.addEventListener(e, on, { passive: true }));
-    return () => evs.forEach((e) => window.removeEventListener(e, on));
+    // 9.12 (Tomer: "the first video is soundless"): a tap ON the video lands inside YouTube's
+    // iframe and never reaches window, so the page stayed muted. The iframe taking focus fires
+    // window "blur"; the iframe itself now holds the tap, so unMute() is allowed there.
+    const onBlur = () => setTimeout(() => {
+      if (document.activeElement?.tagName === "IFRAME") on();
+    }, 0);
+    window.addEventListener("blur", onBlur);
+    return () => {
+      evs.forEach((e) => window.removeEventListener(e, on));
+      window.removeEventListener("blur", onBlur);
+    };
   }, []);
 
   // YouTube embeds: build a real Player so we know when the video ENDS, and only
@@ -202,7 +212,10 @@ export default function Theater({ entries }: TheaterProps) {
         playerVars: {
           ...(current?.href ? { start: 8 } : {}),
           autoplay: 1,
-          mute: soundOkRef.current ? 0 : 1,
+          // 9.12: always TRY with sound first. Returning visitors, or anyone the browser
+          // already trusts, get sound right away; if the browser blocks it, onReady falls back
+          // to muted and the first tap anywhere (including on the video) turns sound on.
+          mute: 0,
           controls: 1,
           rel: 0,
           modestbranding: 1,
@@ -211,10 +224,24 @@ export default function Theater({ entries }: TheaterProps) {
         events: {
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           onReady: (e: { target: any }) => {
+            const pl = e.target;
             try {
-              e.target.setVolume(VOL);
-              if (soundOkRef.current) e.target.unMute();
+              pl.setVolume(VOL);
+              pl.unMute();
+              pl.playVideo();
             } catch {}
+            if (soundOkRef.current) return;
+            // Sound blocked → the video sits unstarted. Then play it muted instead.
+            setTimeout(() => {
+              try {
+                if (soundOkRef.current || ytPlayerRef.current !== pl) return;
+                const st = pl.getPlayerState(); // 1 playing, 3 buffering
+                if (st !== 1 && st !== 3) {
+                  pl.mute();
+                  pl.playVideo();
+                }
+              } catch {}
+            }, 1500);
           },
           onStateChange: (e: { data: number }) => {
             // 0 === YT.PlayerState.ENDED → advance to the next video
@@ -402,9 +429,19 @@ export default function Theater({ entries }: TheaterProps) {
                   key={current.id}
                   src={current.media_url}
                   autoPlay
-                  muted={!soundOkRef.current}
                   data-reel=""
-                  ref={(v) => { if (v) v.volume = VOL / 100; }}
+                  ref={(v) => {
+                    if (!v || v.dataset.tried) return;
+                    v.dataset.tried = "1";
+                    v.volume = VOL / 100;
+                    // 9.12: try with sound; if the browser refuses, play muted until the first tap.
+                    v.muted = false;
+                    v.play().catch(() => {
+                      if (soundOkRef.current) return;
+                      v.muted = true;
+                      v.play().catch(() => {});
+                    });
+                  }}
                   playsInline
                   controls
                   onEnded={() => go(1)}

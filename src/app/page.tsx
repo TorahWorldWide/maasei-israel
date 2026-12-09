@@ -27,13 +27,15 @@ export default async function Home({
     <div className="min-h-screen flex flex-col">
       <SiteHeader />
 
-      {/* 26.11: a short crown, then the cinema reel of the written museum deeds
-          (videos play one after another), then the deeds as a scroll feed */}
-      <MuseumEntrance deeds={reel.cards.length} sources={reel.sources} />
-
+      {/* 26.11: the cinema reel of the written museum deeds (videos play one after
+          another), then the deeds as a scroll feed.
+          9.12 (Tomer): the one-line crown moved BELOW the reel, so the screen and the
+          deed's title under it sit higher and the whole title is always in view. */}
       <div id="theater" className="scroll-mt-16">
         <Theater entries={reel.entries.length ? reel.entries : entries} />
       </div>
+
+      <MuseumEntrance deeds={reel.cards.length} sources={reel.sources} />
 
       {/* Catalog — stays navy, no white break */}
       <main id="catalog" className="flex-1 w-full scroll-mt-20 relative">

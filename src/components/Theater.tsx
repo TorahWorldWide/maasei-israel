@@ -154,13 +154,21 @@ export default function Theater({ entries }: TheaterProps) {
   // anywhere turns the sound on at 40%; every later video then starts with sound.
   const soundOkRef = useRef(false);
   const VOL = 40;
+  // 9.12 (Tomer): no silent first video. When the browser refuses sound, the video waits and a
+  // dimmed curtain with one big "start watching" button appears; that tap starts it WITH sound.
+  const [needsTap, setNeedsTap] = useState(false);
   useEffect(() => {
     const on = () => {
       if (soundOkRef.current) return;
       soundOkRef.current = true;
       const p = ytPlayerRef.current;
-      try { p?.setVolume?.(VOL); p?.unMute?.(); } catch {}
-      document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => { v.volume = VOL / 100; v.muted = false; });
+      try { p?.setVolume?.(VOL); p?.unMute?.(); p?.playVideo?.(); } catch {}
+      document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => {
+        v.volume = VOL / 100;
+        v.muted = false;
+        v.play().catch(() => {});
+      });
+      setNeedsTap(false);
     };
     const evs = ["pointerdown", "keydown", "touchstart"] as const;
     evs.forEach((e) => window.addEventListener(e, on, { passive: true }));
@@ -231,14 +239,15 @@ export default function Theater({ entries }: TheaterProps) {
               pl.playVideo();
             } catch {}
             if (soundOkRef.current) return;
-            // Sound blocked → the video sits unstarted. Then play it muted instead.
+            // Sound blocked → the video sits unstarted (or the player muted itself).
+            // Then hold it and raise the curtain; the visitor's tap starts it with sound.
             setTimeout(() => {
               try {
                 if (soundOkRef.current || ytPlayerRef.current !== pl) return;
                 const st = pl.getPlayerState(); // 1 playing, 3 buffering
-                if (st !== 1 && st !== 3) {
-                  pl.mute();
-                  pl.playVideo();
+                if ((st !== 1 && st !== 3) || pl.isMuted()) {
+                  if (st === 1 || st === 3) pl.pauseVideo();
+                  setNeedsTap(true);
                 }
               } catch {}
             }, 1500);
@@ -369,6 +378,30 @@ export default function Theater({ entries }: TheaterProps) {
 
   return (
     <section className="stage relative overflow-hidden">
+      {needsTap && (
+        <div
+          className="fixed inset-0 z-[60] flex items-center justify-center panel-rise"
+          style={{ background: "radial-gradient(ellipse at center, rgba(10,6,3,0.62) 0%, rgba(10,6,3,0.88) 70%)" }}
+          onClick={() => setNeedsTap(false)}
+        >
+          <button
+            type="button"
+            autoFocus
+            className="group flex items-center gap-4 rounded-full px-10 py-5 sm:px-14 sm:py-6 text-2xl sm:text-3xl tracking-wide transition-transform duration-200 hover:scale-[1.04] active:scale-[0.98]"
+            style={{
+              fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
+              color: "#fbf3e4",
+              background: `linear-gradient(180deg, ${GOLD_BRIGHT} 0%, ${GOLD} 100%)`,
+              boxShadow: "0 0 0 1px rgba(251,243,228,0.25), 0 18px 60px rgba(0,0,0,0.6), 0 0 80px rgba(138,90,52,0.45)",
+            }}
+          >
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" className="shrink-0">
+              <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+            </svg>
+            {t(lang, "startWatching")}
+          </button>
+        </div>
+      )}
       {/* stage lighting — dimmed house */}
       <div className="stage-beam stage-beam-r" aria-hidden="true" />
       <div className="stage-beam stage-beam-l" aria-hidden="true" />
@@ -437,9 +470,7 @@ export default function Theater({ entries }: TheaterProps) {
                     // 9.12: try with sound; if the browser refuses, play muted until the first tap.
                     v.muted = false;
                     v.play().catch(() => {
-                      if (soundOkRef.current) return;
-                      v.muted = true;
-                      v.play().catch(() => {});
+                      if (!soundOkRef.current) setNeedsTap(true);
                     });
                   }}
                   playsInline

@@ -79,6 +79,8 @@ type Strings = {
   // video fallback (embedding disabled by the owner)
   videoUnavailable: string;
   watchOnYoutube: string;
+  // 9.12: dimmed curtain shown only when the browser blocks sound on the first visit
+  startWatching: string;
   // deed media gallery (video carousel + image collage)
   galleryLabel: string;
   ariaOpenImage: string;
@@ -244,6 +246,7 @@ const dict: Record<Lang, Strings> = {
     overviewKicker: "התמונה הגדולה",
     videoUnavailable: "הסרטון הזה מוגבל לצפייה ביוטיוב בלבד",
     watchOnYoutube: "צפייה ביוטיוב",
+    startWatching: "התחילו לצפות",
     galleryLabel: "גלריית תמונות",
     ariaOpenImage: "פתיחת תמונה בגודל מלא",
     back: "חזרה",
@@ -403,6 +406,7 @@ const dict: Record<Lang, Strings> = {
     overviewKicker: "The Big Picture",
     videoUnavailable: "This video can only be watched on YouTube",
     watchOnYoutube: "Watch on YouTube",
+    startWatching: "Start watching",
     galleryLabel: "Image gallery",
     ariaOpenImage: "Open image full size",
     back: "Back",

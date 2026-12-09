@@ -165,3 +165,12 @@ html[data-look="12"] .nx-d { background: radial-gradient(ellipse 60px 140px at 5
   .look-switcher { bottom: 10px; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; width: auto; }
   .look-switcher a { font-size: 14px; padding: 6px 9px; }
 }
+/* phones: a shorter curtain band (the room is short) and closer footlights */
+@media (max-width: 640px) {
+  html[data-look="12"] .nx-b { top: calc(100% + 24px - 130px); height: 130px; }
+  html[data-look="11"] .nx-c, html[data-look="12"] .nx-c { background-size: 78px 26px; background-position: 39px 0; }
+  html[data-look="11"] .nx-d, html[data-look="12"] .nx-d { background-size: 78px 150px; background-position: 39px 0; }
+  html[data-look="11"] .nx-t1, html[data-look="12"] .nx-t1 {
+    -webkit-mask: linear-gradient(to right, #000 0 4%, transparent 9% 91%, #000 96%);
+            mask: linear-gradient(to right, #000 0 4%, transparent 9% 91%, #000 96%); }
+}

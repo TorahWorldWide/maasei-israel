@@ -507,7 +507,7 @@ export default function Theater({ entries }: TheaterProps) {
                   className="lights-down absolute inset-0 rounded-none sm:rounded-2xl pointer-events-none"
                   style={{
                     zIndex: 25,
-                    background: "radial-gradient(ellipse at center, rgba(14,9,5,0.28) 0%, rgba(14,9,5,0.6) 100%)",
+                    background: "radial-gradient(ellipse at center, rgba(14,9,5,0.66) 0%, rgba(14,9,5,0.85) 100%)", // 9.12: clearly dim until "start watching"
                   }}
                 />
                 {/* 9.12: the streaming-service play button (Netflix / Apple TV+ / Disney+ all use

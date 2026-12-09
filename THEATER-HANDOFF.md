@@ -140,3 +140,16 @@ whole thing to look much more professional.
 - The dev server was stopped and `.env.local` deleted at the end of 9.12; follow "How to run it locally" to start again.
 - Remote test branch `sound-fix-2026-12-09` can be deleted once merged.
 - Pre-existing lint errors in Theater.tsx (~lines 101, 102, 134) are not from this work.
+
+## 5. 9.12 evening — what was done after this handoff
+- Research written to `THEATER-RESEARCH.md` (big brands cut dark→light hard; our 220px fade is mud because both
+  colours are near-grey).
+- `?look=0..12` on the home page switches the border design, with a floating switcher bar (only when `?look=` is in
+  the address; `src/components/LookSwitcher.tsx` + `src/components/theater-looks.css`, marked "9.12 DIRECTIONS
+  (temporary)"). Boards in `theater-directions/`.
+- Tomer asked to mix 3 + 4 → look 11 (valance on top, side curtains, stage front with footlights) and look 12 (the
+  curtain falls to the stage, gold hem, footlights). He said "this will do for now" — NOT yet made the default.
+- The unstarted video is now clearly dimmed (overlay .66→.85) until "התחילו לצפות" / "Start watching" is pressed.
+- Checked on a 390px phone (looks 11/12 tuned for phones) and the HE↔EN switch, live and after reload.
+- Next: when Tomer picks 11 or 12, make it the default (move its CSS out of `html[data-look]`, delete the other
+  looks + LookSwitcher), then his OK → merge to main + no-cache redeploy.

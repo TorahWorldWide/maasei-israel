@@ -1,0 +1,113 @@
+/* 9.12 DIRECTIONS (temporary) — ten ways out of the dark theater room.
+   Switched by ?look=1..10 (html[data-look]); without it the page is unchanged.
+   Shared facts: the room is #1a130c, the page is paper #ebe4d5, the border sits 24px under
+   .night-room (night-sky bottom:-24px). JS sets --edge (border position, 0 top..1 bottom of
+   the window), --cw (window width without scrollbar) and, for look 10, --tw (0 dark..1 paper). */
+
+.nx { display: none; position: absolute; z-index: -1; pointer-events: none; }
+html[data-look] .night-exit { display: none; }
+/* full-width helpers: span the window, not the 1640px stage */
+html[data-look] .nx { left: calc(50% - var(--cw, 100vw) / 2); width: var(--cw, 100vw); }
+/* the old 220px fade needed 15rem under the room; a cut does not. And the stats band's own
+   lit crown drew a faint seam on the paper, so the paper runs on unbroken. */
+html[data-look] .stage > .z-10 { padding-bottom: 4.5rem; }
+html[data-look] .ent { background: transparent; }
+
+/* ============ 1 · APPLE CUT — one clean edge, nothing in between ============ */
+html[data-look="1"] .night-sky { background: #120d08; }
+html[data-look="1"] .stage-pool { opacity: .6; }
+
+/* ============ 2 · LIT HORIZON — the edge is a line of light ============ */
+html[data-look="2"] .nx-a { display: block; z-index: 1; top: calc(100% + 23px); height: 2px; box-shadow: 0 0 14px 1px rgba(255,216,160,.55);
+  background: linear-gradient(to right, rgba(255,236,205,0) 4%, rgba(255,236,205,.55) 22%, #fff6e4 50%, rgba(255,236,205,.55) 78%, rgba(255,236,205,0) 96%); }
+html[data-look="2"] .nx-b { display: block; top: calc(100% + 24px - 170px); height: 170px;
+  background: radial-gradient(ellipse 46% 100% at 50% 100%, rgba(255,206,150,.30), rgba(255,206,150,.08) 45%, transparent 72%); }
+html[data-look="2"] .nx-c { display: block; z-index: 0; top: calc(100% + 25px); height: 200px;
+  background: radial-gradient(ellipse 42% 100% at 50% 0%, rgba(255,252,244,.95), rgba(255,252,244,0) 70%); }
+
+/* ============ 3 · CURTAIN HEM — a velvet valance with a scalloped hem and gold piping ============ */
+html[data-look="3"] .night-sky { background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.34), transparent 70%), #1b110b; }
+html[data-look="3"] .nx-t1 { display: block; top: -120px; bottom: -24px;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.42) 0, rgba(120,52,34,.20) 26px, rgba(0,0,0,.42) 72px), #2a130c;
+  -webkit-mask: linear-gradient(to right, #000 0 5.5%, transparent 11% 89%, #000 94.5%);
+          mask: linear-gradient(to right, #000 0 5.5%, transparent 11% 89%, #000 94.5%); }
+html[data-look="3"] .nx-c { display: block; top: calc(100% + 24px - 190px); height: 190px;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.36) 0, rgba(140,62,40,.16) 36px, rgba(0,0,0,.36) 72px), #2a130c;
+  -webkit-mask: linear-gradient(to bottom, transparent, #000 75%); mask: linear-gradient(to bottom, transparent, #000 75%); }
+html[data-look="3"] .nx-a { display: block; z-index: 0; top: calc(100% + 23px); height: 30px;
+  background: radial-gradient(ellipse 50% 100% at 50% 0, #2a130c 97%, transparent 100%) 0 0 / 72px 30px repeat-x;
+  filter: drop-shadow(0 8px 9px rgba(40,22,10,.35)); }
+html[data-look="3"] .nx-b { display: block; z-index: 1; top: calc(100% + 20px); height: 3px;
+  background: linear-gradient(to right, #8a6a3a, #e2c48a 30%, #f3dfae 50%, #e2c48a 70%, #8a6a3a); box-shadow: 0 1px 0 rgba(0,0,0,.5); }
+
+/* ============ 4 · STAGE LIP — the room ends at the front of a stage, footlights on its rim ============ */
+html[data-look="4"] .nx-t1 { display: block; top: -120px; height: 900px;
+  background: radial-gradient(ellipse 26% 70% at 50% 0%, rgba(255,220,160,.13), rgba(255,220,160,.04) 55%, transparent 75%); }
+html[data-look="4"] .nx-d { display: block; top: calc(100% + 24px - 150px); height: 150px;
+  background: radial-gradient(ellipse 60px 120px at 50% 100%, rgba(255,198,120,.20), transparent 75%) 0 0 / 160px 150px repeat-x; }
+html[data-look="4"] .nx-a { display: block; z-index: 0; top: calc(100% + 24px); height: 26px;
+  background: linear-gradient(to bottom, #6a4a2e 0, #4a321e 2px, #3a2716 60%, #24170c 100%);
+  box-shadow: 0 1px 0 rgba(255,226,180,.25) inset, 0 10px 18px -8px rgba(40,24,10,.30); }
+html[data-look="4"] .nx-c { display: block; z-index: 1; top: calc(100% + 24px); height: 26px;
+  background: radial-gradient(circle at 50% 42%, #fff6dc 0 2.5px, rgba(255,214,140,.75) 3.5px, rgba(255,190,110,0) 12px) 0 0 / 160px 26px repeat-x; }
+
+/* ============ 5 · PAPER RISES — the page slides up over the room like a sheet ============ */
+html[data-look="5"] .night-sky { bottom: -140px; }
+html[data-look="5"] .nx-a { display: block; z-index: 0; top: calc(100% + 24px); height: 600px;
+  background: #ebe4d5; border-radius: 34px 34px 0 0;
+  box-shadow: inset 0 1px 0 #fbf6ea, 0 -18px 50px -10px rgba(0,0,0,.55);
+  transform: translateY(calc(clamp(0, (var(--edge, 1) - 0.35) * 1.6, 1) * 46px)); }
+html[data-look="5"] .nx-b { display: block; z-index: 1; top: calc(100% + 38px); height: 4px;
+  left: calc(50% - 22px); width: 44px; border-radius: 4px; background: #cbbfa8;
+  transform: translateY(calc(clamp(0, (var(--edge, 1) - 0.35) * 1.6, 1) * 46px)); }
+
+/* ============ 6 · DUSK TO DAWN — the night sky lightens through amber into day ============ */
+html[data-look="6"] .night-sky { background: radial-gradient(ellipse 46% 60% at 50% 30%, rgba(92,64,38,.30), transparent 70%), linear-gradient(to bottom, #100b07, #1a130c 60%, #22160d); }
+html[data-look="6"] .night-room { margin-bottom: 290px; }
+html[data-look="6"] .stage > .z-10, html[data-look="7"] .stage > .z-10 { padding-bottom: 15rem; }
+html[data-look="6"] .nx-a { display: block; top: calc(100% + 24px); height: 520px;
+  background: linear-gradient(in oklab to bottom,
+    #22160d 0%, #3b2312 16%, #6b3f1e 33%, #a8693a 48%, #d6a571 63%, #e9cfa6 77%, #efe2c9 89%, #ebe4d5 100%); }
+html[data-look="6"] .nx-b { display: block; top: calc(100% + 24px - 60px); height: 580px; opacity: .14; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22220%22%20height%3D%22220%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.85%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22/%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20.55%200%22/%3E%3C/filter%3E%3Crect%20width%3D%22220%22%20height%3D%22220%22%20filter%3D%22url%28%23n%29%22/%3E%3C/svg%3E") 0 0 / 220px; }
+
+/* ============ 7 · PROJECTOR BEAM — light falls from the booth and lands as a lit dome ============ */
+html[data-look="7"] .night-sky { bottom: -220px; background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.30), transparent 70%), #160f0a; }
+html[data-look="7"] .nx-t1 { display: block; top: -120px; bottom: -200px;
+  background: conic-gradient(from 152deg at 50% 0%, transparent 0deg, rgba(255,228,186,.075) 14deg, rgba(255,228,186,.05) 28deg, rgba(255,228,186,.075) 42deg, transparent 56deg, transparent 360deg); }
+html[data-look="7"] .nx-a { display: block; z-index: 0; top: calc(100% + 24px); height: 560px;
+  left: calc(50% - var(--cw, 100vw) * .6); width: calc(var(--cw, 100vw) * 1.2);
+  background: #ebe4d5; border-radius: 50% 50% 0 0 / 260px 260px 0 0;
+  box-shadow: 0 -2px 0 rgba(255,246,226,.9), 0 -16px 70px rgba(255,214,160,.30); }
+html[data-look="7"] .nx-b { display: block; z-index: 1; top: calc(100% + 24px); height: 260px;
+  left: calc(50% - var(--cw, 100vw) * .6); width: calc(var(--cw, 100vw) * 1.2);
+  background: radial-gradient(ellipse 34% 70% at 50% 0, rgba(255,253,246,.85), transparent 75%); }
+
+/* ============ 8 · FILM EDGE — the reel ends in a strip of film, then the page ============ */
+html[data-look="8"] .night-sky { background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.32), transparent 70%), #140e09; }
+html[data-look="8"] .nx-t1 { display: block; top: -14px; height: 29px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2258%22%3E%3Crect%20width%3D%2230%22%20height%3D%2258%22%20fill%3D%22%230c0805%22/%3E%3Crect%20x%3D%229%22%20y%3D%228%22%20width%3D%2213%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23ebe4d5%22%20opacity%3D%22.9%22/%3E%3Crect%20x%3D%229%22%20y%3D%2241%22%20width%3D%2213%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23ebe4d5%22%20opacity%3D%22.9%22/%3E%3C/svg%3E") 0 -29px / 30px 58px repeat-x; opacity: .55; }
+html[data-look="8"] .nx-a { display: block; z-index: 0; top: calc(100% + 24px); height: 58px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2230%22%20height%3D%2258%22%3E%3Crect%20width%3D%2230%22%20height%3D%2258%22%20fill%3D%22%230c0805%22/%3E%3Crect%20x%3D%229%22%20y%3D%228%22%20width%3D%2213%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23ebe4d5%22%20opacity%3D%22.9%22/%3E%3Crect%20x%3D%229%22%20y%3D%2241%22%20width%3D%2213%22%20height%3D%229%22%20rx%3D%222%22%20fill%3D%22%23ebe4d5%22%20opacity%3D%22.9%22/%3E%3C/svg%3E") 0 0 / 30px 58px repeat-x; box-shadow: 0 12px 26px -8px rgba(30,18,8,.45); }
+html[data-look="8"] .nx-b { display: block; z-index: 1; top: calc(100% + 24px + 23px); height: 12px;
+  background: linear-gradient(to right, transparent 6%, rgba(196,162,122,.0) 6%), repeating-linear-gradient(90deg, rgba(196,162,122,.55) 0 1px, transparent 1px 180px);
+  -webkit-mask: linear-gradient(to right, transparent, #000 15% 85%, transparent); mask: linear-gradient(to right, transparent, #000 15% 85%, transparent); }
+
+/* ============ 9 · DECKLE EDGE — a sheet of handmade album paper laid over the dark ============ */
+html[data-look="9"] .night-sky { bottom: -50px; background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.34), transparent 70%), #1a130c; }
+html[data-look="9"] .nx-t1 { display: block; top: -120px; bottom: -60px; opacity: .10; mix-blend-mode: screen;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22220%22%20height%3D%22220%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.85%22%20numOctaves%3D%223%22%20stitchTiles%3D%22stitch%22/%3E%3CfeColorMatrix%20values%3D%220%200%200%200%200%20%200%200%200%200%200%20%200%200%200%200%200%20%200%200%200%20.55%200%22/%3E%3C/filter%3E%3Crect%20width%3D%22220%22%20height%3D%22220%22%20filter%3D%22url%28%23n%29%22/%3E%3C/svg%3E") 0 0 / 220px; }
+html[data-look="9"] .nx-a { display: block; z-index: 0; top: calc(100% + 24px - 30px); height: 64px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%2264%22%20viewBox%3D%220%200%20600%2064%22%3E%3Cdefs%3E%3Cfilter%20id%3D%22s%22%20x%3D%22-5%25%22%20y%3D%22-50%25%22%20width%3D%22110%25%22%20height%3D%22200%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%224%22/%3E%3C/filter%3E%3C/defs%3E%3Cpath%20d%3D%22M0%2C64%20L0%2C35.8%20L3%2C36.0%20L6%2C34.4%20L9%2C35.8%20L12%2C34.4%20L15%2C34.3%20L18%2C35.3%20L21%2C36.5%20L24%2C33.7%20L27%2C33.7%20L30%2C34.8%20L33%2C35.6%20L36%2C33.9%20L39%2C32.9%20L42%2C34.6%20L45%2C31.0%20L48%2C33.7%20L51%2C31.4%20L54%2C30.7%20L57%2C30.5%20L60%2C31.1%20L63%2C33.0%20L66%2C30.7%20L69%2C32.3%20L72%2C32.6%20L75%2C31.8%20L78%2C32.7%20L81%2C31.2%20L84%2C31.4%20L87%2C32.2%20L90%2C34.1%20L93%2C33.4%20L96%2C33.1%20L99%2C34.3%20L102%2C33.9%20L105%2C33.3%20L108%2C35.1%20L111%2C34.6%20L114%2C32.8%20L117%2C33.7%20L120%2C33.2%20L123%2C34.1%20L126%2C33.0%20L129%2C30.9%20L132%2C32.8%20L135%2C29.0%20L138%2C29.4%20L141%2C29.9%20L144%2C27.0%20L147%2C27.5%20L150%2C25.1%20L153%2C26.7%20L156%2C26.3%20L159%2C25.0%20L162%2C25.5%20L165%2C23.0%20L168%2C23.9%20L171%2C23.2%20L174%2C22.9%20L177%2C22.2%20L180%2C23.5%20L183%2C23.9%20L186%2C22.3%20L189%2C23.2%20L192%2C21.3%20L195%2C23.9%20L198%2C24.1%20L201%2C25.8%20L204%2C25.7%20L207%2C24.3%20L210%2C25.2%20L213%2C26.8%20L216%2C25.0%20L219%2C27.1%20L222%2C26.6%20L225%2C26.9%20L228%2C27.1%20L231%2C30.1%20L234%2C28.1%20L237%2C28.8%20L240%2C29.5%20L243%2C31.4%20L246%2C28.7%20L249%2C30.0%20L252%2C30.4%20L255%2C31.5%20L258%2C31.2%20L261%2C31.2%20L264%2C29.0%20L267%2C29.3%20L270%2C29.0%20L273%2C30.7%20L276%2C30.8%20L279%2C27.8%20L282%2C27.9%20L285%2C28.1%20L288%2C28.1%20L291%2C29.1%20L294%2C29.7%20L297%2C28.7%20L300%2C28.1%20L303%2C29.9%20L306%2C30.1%20L309%2C31.3%20L312%2C33.2%20L315%2C32.8%20L318%2C32.8%20L321%2C33.7%20L324%2C34.5%20L327%2C32.9%20L330%2C36.5%20L333%2C36.7%20L336%2C37.5%20L339%2C37.7%20L342%2C36.7%20L345%2C37.0%20L348%2C36.2%20L351%2C38.3%20L354%2C36.3%20L357%2C36.3%20L360%2C36.7%20L363%2C36.4%20L366%2C36.7%20L369%2C35.3%20L372%2C34.7%20L375%2C34.7%20L378%2C33.9%20L381%2C34.3%20L384%2C32.4%20L387%2C34.7%20L390%2C33.1%20L393%2C30.7%20L396%2C30.4%20L399%2C30.0%20L402%2C29.4%20L405%2C27.9%20L408%2C30.0%20L411%2C30.0%20L414%2C27.7%20L417%2C27.4%20L420%2C25.7%20L423%2C25.5%20L426%2C26.2%20L429%2C25.9%20L432%2C27.9%20L435%2C25.5%20L438%2C25.1%20L441%2C28.6%20L444%2C27.3%20L447%2C26.1%20L450%2C27.7%20L453%2C26.1%20L456%2C28.1%20L459%2C29.9%20L462%2C29.6%20L465%2C29.1%20L468%2C27.6%20L471%2C28.0%20L474%2C27.3%20L477%2C29.4%20L480%2C28.4%20L483%2C29.1%20L486%2C27.2%20L489%2C26.5%20L492%2C28.3%20L495%2C28.6%20L498%2C27.7%20L501%2C27.1%20L504%2C26.8%20L507%2C26.1%20L510%2C23.8%20L513%2C24.5%20L516%2C23.6%20L519%2C22.2%20L522%2C21.9%20L525%2C22.7%20L528%2C22.6%20L531%2C24.1%20L534%2C25.2%20L537%2C23.5%20L540%2C25.5%20L543%2C26.1%20L546%2C26.4%20L549%2C24.8%20L552%2C24.8%20L555%2C25.5%20L558%2C26.1%20L561%2C26.9%20L564%2C29.1%20L567%2C30.9%20L570%2C31.5%20L573%2C30.9%20L576%2C32.3%20L579%2C33.6%20L582%2C31.7%20L585%2C34.4%20L588%2C35.8%20L591%2C35.8%20L594%2C36.1%20L597%2C35.5%20L600%2C35.8%20L600%2C64%20Z%22%20fill%3D%22%23000%22%20opacity%3D%22.55%22%20filter%3D%22url%28%23s%29%22%20transform%3D%22translate%280%2C-4%29%22/%3E%3Cpath%20d%3D%22M0%2C64%20L0%2C35.8%20L3%2C36.0%20L6%2C34.4%20L9%2C35.8%20L12%2C34.4%20L15%2C34.3%20L18%2C35.3%20L21%2C36.5%20L24%2C33.7%20L27%2C33.7%20L30%2C34.8%20L33%2C35.6%20L36%2C33.9%20L39%2C32.9%20L42%2C34.6%20L45%2C31.0%20L48%2C33.7%20L51%2C31.4%20L54%2C30.7%20L57%2C30.5%20L60%2C31.1%20L63%2C33.0%20L66%2C30.7%20L69%2C32.3%20L72%2C32.6%20L75%2C31.8%20L78%2C32.7%20L81%2C31.2%20L84%2C31.4%20L87%2C32.2%20L90%2C34.1%20L93%2C33.4%20L96%2C33.1%20L99%2C34.3%20L102%2C33.9%20L105%2C33.3%20L108%2C35.1%20L111%2C34.6%20L114%2C32.8%20L117%2C33.7%20L120%2C33.2%20L123%2C34.1%20L126%2C33.0%20L129%2C30.9%20L132%2C32.8%20L135%2C29.0%20L138%2C29.4%20L141%2C29.9%20L144%2C27.0%20L147%2C27.5%20L150%2C25.1%20L153%2C26.7%20L156%2C26.3%20L159%2C25.0%20L162%2C25.5%20L165%2C23.0%20L168%2C23.9%20L171%2C23.2%20L174%2C22.9%20L177%2C22.2%20L180%2C23.5%20L183%2C23.9%20L186%2C22.3%20L189%2C23.2%20L192%2C21.3%20L195%2C23.9%20L198%2C24.1%20L201%2C25.8%20L204%2C25.7%20L207%2C24.3%20L210%2C25.2%20L213%2C26.8%20L216%2C25.0%20L219%2C27.1%20L222%2C26.6%20L225%2C26.9%20L228%2C27.1%20L231%2C30.1%20L234%2C28.1%20L237%2C28.8%20L240%2C29.5%20L243%2C31.4%20L246%2C28.7%20L249%2C30.0%20L252%2C30.4%20L255%2C31.5%20L258%2C31.2%20L261%2C31.2%20L264%2C29.0%20L267%2C29.3%20L270%2C29.0%20L273%2C30.7%20L276%2C30.8%20L279%2C27.8%20L282%2C27.9%20L285%2C28.1%20L288%2C28.1%20L291%2C29.1%20L294%2C29.7%20L297%2C28.7%20L300%2C28.1%20L303%2C29.9%20L306%2C30.1%20L309%2C31.3%20L312%2C33.2%20L315%2C32.8%20L318%2C32.8%20L321%2C33.7%20L324%2C34.5%20L327%2C32.9%20L330%2C36.5%20L333%2C36.7%20L336%2C37.5%20L339%2C37.7%20L342%2C36.7%20L345%2C37.0%20L348%2C36.2%20L351%2C38.3%20L354%2C36.3%20L357%2C36.3%20L360%2C36.7%20L363%2C36.4%20L366%2C36.7%20L369%2C35.3%20L372%2C34.7%20L375%2C34.7%20L378%2C33.9%20L381%2C34.3%20L384%2C32.4%20L387%2C34.7%20L390%2C33.1%20L393%2C30.7%20L396%2C30.4%20L399%2C30.0%20L402%2C29.4%20L405%2C27.9%20L408%2C30.0%20L411%2C30.0%20L414%2C27.7%20L417%2C27.4%20L420%2C25.7%20L423%2C25.5%20L426%2C26.2%20L429%2C25.9%20L432%2C27.9%20L435%2C25.5%20L438%2C25.1%20L441%2C28.6%20L444%2C27.3%20L447%2C26.1%20L450%2C27.7%20L453%2C26.1%20L456%2C28.1%20L459%2C29.9%20L462%2C29.6%20L465%2C29.1%20L468%2C27.6%20L471%2C28.0%20L474%2C27.3%20L477%2C29.4%20L480%2C28.4%20L483%2C29.1%20L486%2C27.2%20L489%2C26.5%20L492%2C28.3%20L495%2C28.6%20L498%2C27.7%20L501%2C27.1%20L504%2C26.8%20L507%2C26.1%20L510%2C23.8%20L513%2C24.5%20L516%2C23.6%20L519%2C22.2%20L522%2C21.9%20L525%2C22.7%20L528%2C22.6%20L531%2C24.1%20L534%2C25.2%20L537%2C23.5%20L540%2C25.5%20L543%2C26.1%20L546%2C26.4%20L549%2C24.8%20L552%2C24.8%20L555%2C25.5%20L558%2C26.1%20L561%2C26.9%20L564%2C29.1%20L567%2C30.9%20L570%2C31.5%20L573%2C30.9%20L576%2C32.3%20L579%2C33.6%20L582%2C31.7%20L585%2C34.4%20L588%2C35.8%20L591%2C35.8%20L594%2C36.1%20L597%2C35.5%20L600%2C35.8%20L600%2C64%20Z%22%20fill%3D%22%23f6f0e2%22/%3E%3Cpath%20d%3D%22M0%2C64%20L0%2C35.8%20L3%2C36.0%20L6%2C34.4%20L9%2C35.8%20L12%2C34.4%20L15%2C34.3%20L18%2C35.3%20L21%2C36.5%20L24%2C33.7%20L27%2C33.7%20L30%2C34.8%20L33%2C35.6%20L36%2C33.9%20L39%2C32.9%20L42%2C34.6%20L45%2C31.0%20L48%2C33.7%20L51%2C31.4%20L54%2C30.7%20L57%2C30.5%20L60%2C31.1%20L63%2C33.0%20L66%2C30.7%20L69%2C32.3%20L72%2C32.6%20L75%2C31.8%20L78%2C32.7%20L81%2C31.2%20L84%2C31.4%20L87%2C32.2%20L90%2C34.1%20L93%2C33.4%20L96%2C33.1%20L99%2C34.3%20L102%2C33.9%20L105%2C33.3%20L108%2C35.1%20L111%2C34.6%20L114%2C32.8%20L117%2C33.7%20L120%2C33.2%20L123%2C34.1%20L126%2C33.0%20L129%2C30.9%20L132%2C32.8%20L135%2C29.0%20L138%2C29.4%20L141%2C29.9%20L144%2C27.0%20L147%2C27.5%20L150%2C25.1%20L153%2C26.7%20L156%2C26.3%20L159%2C25.0%20L162%2C25.5%20L165%2C23.0%20L168%2C23.9%20L171%2C23.2%20L174%2C22.9%20L177%2C22.2%20L180%2C23.5%20L183%2C23.9%20L186%2C22.3%20L189%2C23.2%20L192%2C21.3%20L195%2C23.9%20L198%2C24.1%20L201%2C25.8%20L204%2C25.7%20L207%2C24.3%20L210%2C25.2%20L213%2C26.8%20L216%2C25.0%20L219%2C27.1%20L222%2C26.6%20L225%2C26.9%20L228%2C27.1%20L231%2C30.1%20L234%2C28.1%20L237%2C28.8%20L240%2C29.5%20L243%2C31.4%20L246%2C28.7%20L249%2C30.0%20L252%2C30.4%20L255%2C31.5%20L258%2C31.2%20L261%2C31.2%20L264%2C29.0%20L267%2C29.3%20L270%2C29.0%20L273%2C30.7%20L276%2C30.8%20L279%2C27.8%20L282%2C27.9%20L285%2C28.1%20L288%2C28.1%20L291%2C29.1%20L294%2C29.7%20L297%2C28.7%20L300%2C28.1%20L303%2C29.9%20L306%2C30.1%20L309%2C31.3%20L312%2C33.2%20L315%2C32.8%20L318%2C32.8%20L321%2C33.7%20L324%2C34.5%20L327%2C32.9%20L330%2C36.5%20L333%2C36.7%20L336%2C37.5%20L339%2C37.7%20L342%2C36.7%20L345%2C37.0%20L348%2C36.2%20L351%2C38.3%20L354%2C36.3%20L357%2C36.3%20L360%2C36.7%20L363%2C36.4%20L366%2C36.7%20L369%2C35.3%20L372%2C34.7%20L375%2C34.7%20L378%2C33.9%20L381%2C34.3%20L384%2C32.4%20L387%2C34.7%20L390%2C33.1%20L393%2C30.7%20L396%2C30.4%20L399%2C30.0%20L402%2C29.4%20L405%2C27.9%20L408%2C30.0%20L411%2C30.0%20L414%2C27.7%20L417%2C27.4%20L420%2C25.7%20L423%2C25.5%20L426%2C26.2%20L429%2C25.9%20L432%2C27.9%20L435%2C25.5%20L438%2C25.1%20L441%2C28.6%20L444%2C27.3%20L447%2C26.1%20L450%2C27.7%20L453%2C26.1%20L456%2C28.1%20L459%2C29.9%20L462%2C29.6%20L465%2C29.1%20L468%2C27.6%20L471%2C28.0%20L474%2C27.3%20L477%2C29.4%20L480%2C28.4%20L483%2C29.1%20L486%2C27.2%20L489%2C26.5%20L492%2C28.3%20L495%2C28.6%20L498%2C27.7%20L501%2C27.1%20L504%2C26.8%20L507%2C26.1%20L510%2C23.8%20L513%2C24.5%20L516%2C23.6%20L519%2C22.2%20L522%2C21.9%20L525%2C22.7%20L528%2C22.6%20L531%2C24.1%20L534%2C25.2%20L537%2C23.5%20L540%2C25.5%20L543%2C26.1%20L546%2C26.4%20L549%2C24.8%20L552%2C24.8%20L555%2C25.5%20L558%2C26.1%20L561%2C26.9%20L564%2C29.1%20L567%2C30.9%20L570%2C31.5%20L573%2C30.9%20L576%2C32.3%20L579%2C33.6%20L582%2C31.7%20L585%2C34.4%20L588%2C35.8%20L591%2C35.8%20L594%2C36.1%20L597%2C35.5%20L600%2C35.8%20L600%2C64%20Z%22%20fill%3D%22%23ebe4d5%22%20transform%3D%22translate%280%2C2.2%29%22/%3E%3C/svg%3E") 0 0 / 600px 64px repeat-x; }
+
+/* ============ 10 · ROOM LIGHTS UP — no line at all: the whole room turns to paper as you leave ============ */
+html[data-look="10"] .stage, html[data-look="10"] .ent { background: transparent !important; }
+html[data-look="10"] .night-sky { background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,calc(.38 * (1 - var(--tw, 0)))), transparent 70%); }
+/* never through grey: dark -> warm sepia lamp-light -> paper (two hops in OKLab) */
+html[data-look="10"] body { background-color: color-mix(in oklab,
+  #ebe4d5 calc(max(0, var(--tw, 0) * 2 - 1) * 100%),
+  color-mix(in oklab, #8a5a34 calc(min(1, var(--tw, 0) * 2) * 100%), #1a130c)); }
+/* the header rides the same route (its own --room mix would pass through grey) */
+html[data-look="10"] .site-header { background-color: color-mix(in oklab,
+  rgb(224 215 196 / .95) calc(max(0, var(--tw, 0) * 2 - 1) * 100%),
+  color-mix(in oklab, #8a5a34 calc(min(1, var(--tw, 0) * 2) * 100%), #1a130c)); }

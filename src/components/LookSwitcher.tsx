@@ -18,6 +18,7 @@ const LOOKS = [
   { n: 10, he: "החדר מואר" },
   { n: 11, he: "קלעים + במה" },
   { n: 12, he: "וילון יורד לבמה" },
+  { n: 13, he: "★ במה מלאה" },
 ];
 
 export default function LookSwitcher() {

@@ -151,6 +151,49 @@ html[data-look="12"] .nx-f { display: block; z-index: 1; top: calc(100% + 19px);
   box-shadow: 0 -1px 0 rgba(0,0,0,.4); }
 html[data-look="12"] .nx-d { background: radial-gradient(ellipse 60px 140px at 50% 100%, rgba(255,198,120,.28), transparent 75%) 0 0 / 160px 150px repeat-x; z-index: 0; }
 
+/* ============ 13 · THE FULL STAGE — 12 rebuilt with rendered materials (public/theater/*.webp,
+   made by scripts/render-theater.py): real velvet folds lit by hidden footlights, a gold rope
+   and bullion fringe resting on polished boards, a brass nosing, the apron, and a soft contact
+   shadow on the paper. No visible lamps: only their light. ============ */
+html[data-look="13"] { --sg: 150px; --dark-end: 217px; }
+html[data-look="13"] .night-sky { bottom: calc(-1 * var(--dark-end));
+  background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.30), transparent 70%), #1b110b; }
+html[data-look="13"] .stage > .z-10 { padding-bottom: calc(var(--dark-end) + 40px); }
+/* side drapes, full height of the room, ending on the boards */
+html[data-look="13"] .nx-t1 { display: block; z-index: 2; top: -120px; bottom: calc(-1 * var(--sg) - 12px);
+  background:
+    url("/theater/drape-l.webp") left bottom / clamp(26px, 9vw, 190px) 100% no-repeat,
+    url("/theater/drape-r.webp") right bottom / clamp(26px, 9vw, 190px) 100% no-repeat;
+  filter: drop-shadow(0 0 26px rgba(0,0,0,.7)); }
+/* the front curtain: its lit hem sits below the content, its dark top melts into the room */
+html[data-look="13"] .nx-b { display: block; top: calc(100% + var(--sg) - 400px); height: 400px;
+  background: url("/theater/curtain.webp") center bottom / max(2560px, 100%) 400px no-repeat; }
+/* warm air above the boards, breathing very slowly */
+html[data-look="13"] .nx-d { display: block; z-index: 0; top: calc(100% + var(--sg) - 120px); height: 120px;
+  background: linear-gradient(to top, rgba(255,186,110,.10), rgba(255,186,110,0));
+  animation: stage-breath 7s ease-in-out infinite alternate; }
+@keyframes stage-breath { from { opacity: .55; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { html[data-look="13"] .nx-d { animation: none; } }
+/* the boards */
+html[data-look="13"] .nx-a { display: block; z-index: 1; top: calc(100% + var(--sg)); height: 46px;
+  background: url("/theater/floor.webp") center top / max(2560px, 100%) 46px no-repeat;
+  box-shadow: inset 0 7px 9px -5px rgba(0,0,0,.65); }
+/* brass nosing on the front edge */
+html[data-look="13"] .nx-f { display: block; z-index: 1; top: calc(100% + var(--sg) + 46px); height: 3px;
+  background: linear-gradient(to bottom, #f0d79f 0, #b8925a 45%, #5a3e20 100%);
+  box-shadow: 0 1px 0 rgba(0,0,0,.55); }
+/* the apron (front face of the stage) and its shadow on the paper */
+html[data-look="13"] .nx-c { display: block; z-index: 1; top: calc(100% + var(--sg) + 49px); height: 18px;
+  background: linear-gradient(to bottom, #2b1a0e, #150c06);
+  box-shadow: 0 12px 22px -10px rgba(34,20,8,.5), 0 2px 3px rgba(0,0,0,.28); }
+@media (max-width: 640px) {
+  html[data-look="13"] { --sg: 110px; --dark-end: 165px; }
+  html[data-look="13"] .nx-b { top: calc(100% + var(--sg) - 300px); height: 300px; background-size: 1920px 300px; }
+  html[data-look="13"] .nx-a { height: 38px; background-size: 2133px 38px; }
+  html[data-look="13"] .nx-f { top: calc(100% + var(--sg) + 38px); }
+  html[data-look="13"] .nx-c { top: calc(100% + var(--sg) + 41px); height: 14px; }
+}
+
 /* the floating switcher (only with ?look=) */
 .look-switcher { position: fixed; z-index: 60; bottom: 16px; left: 12px; right: 12px; margin: 0 auto; width: max-content;
   display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: calc(100vw - 24px);

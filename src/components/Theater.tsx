@@ -169,7 +169,7 @@ export default function Theater({ entries }: TheaterProps) {
     // 9.12 DIRECTIONS (temporary): ?look=1..10 switches the border treatment so Tomer can
     // compare ten designs on the real page.
     const qs = new URLSearchParams(window.location.search);
-    const look = Math.max(0, Math.min(12, Number(qs.get("look")) || 0));
+    const look = Math.max(0, Math.min(13, Number(qs.get("look")) || 0));
     const de = document.documentElement;
     if (look) de.dataset.look = String(look);
     // how far below the dark edge the header keeps darkening (must match each look's fade)
@@ -179,7 +179,9 @@ export default function Theater({ entries }: TheaterProps) {
       const hd = document.querySelector("header");
       if (!room) return;
       const h = hd?.getBoundingClientRect().height ?? 72;
-      const darkEnd = room.getBoundingClientRect().bottom + 24; // viewport coords
+      // where the dark ends under the room (24px, or a look's own --dark-end, e.g. a stage floor)
+      const below = parseFloat(getComputedStyle(room).getPropertyValue("--dark-end")) || 24;
+      const darkEnd = room.getBoundingClientRect().bottom + below; // viewport coords
       const vh = window.innerHeight || 1;
       const edge = darkEnd / vh; // where the border is: 0 top of the window, 1 bottom
       de.style.setProperty("--edge", edge.toFixed(4));

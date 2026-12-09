@@ -420,7 +420,8 @@ export default function Theater({ entries }: TheaterProps) {
       {needsTap && spot && typeof document !== "undefined" &&
         createPortal(
           <div aria-live="polite" style={{ opacity: 1 - fade, transition: "opacity 120ms linear" }}>
-            {/* the lights go down everywhere except on the screen */}
+            {/* the lights go down everywhere; the screen itself is only dimmed, so the
+                unstarted video still shows through behind the button */}
             <div
               aria-hidden="true"
               className="panel-rise"
@@ -433,38 +434,29 @@ export default function Theater({ entries }: TheaterProps) {
                 borderRadius: 16,
                 pointerEvents: "none",
                 zIndex: 50,
+                background: "radial-gradient(ellipse at center, rgba(14,9,5,0.28) 0%, rgba(14,9,5,0.6) 100%)",
                 boxShadow:
                   "0 0 0 1px rgba(230,198,110,0.35), 0 0 70px 26px rgba(14,9,5,0.55), 0 0 0 200vmax rgba(14,9,5,0.8)",
               }}
             />
-            {/* the ticket: a square plate hanging from the screen's lower edge */}
+            {/* 9.12: the streaming-service play button (Netflix / Apple TV+ / Disney+ all
+                use one solid light plate with a dark glyph), in the museum's paper and sepia */}
             <button
               type="button"
-              autoFocus
               onClick={() => setNeedsTap(false)}
-              className="flex items-center justify-center gap-3 transition-[filter,transform] duration-200 hover:brightness-110 active:translate-y-px"
+              className="start-plate flex items-center gap-3"
               style={{
                 position: "absolute",
-                top: spot.top + spot.height,
+                top: spot.top + spot.height / 2,
                 left: spot.left + spot.width / 2,
-                transform: "translateX(-50%)",
                 zIndex: 51,
-                minWidth: Math.min(360, spot.width * 0.6),
-                padding: "16px 34px 18px",
-                borderRadius: "0 0 6px 6px",
                 fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
-                fontSize: "clamp(20px, 2.2vw, 28px)",
-                letterSpacing: "0.02em",
-                color: "#fbf3e4",
-                background: `linear-gradient(180deg, ${GOLD} 0%, ${GOLD_BRIGHT} 100%)`,
-                borderTop: "1px solid rgba(230,198,110,0.55)",
-                boxShadow: "0 16px 40px rgba(0,0,0,0.55), 0 0 40px rgba(138,90,52,0.35)",
               }}
             >
-              <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" className="shrink-0">
-                <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+              <svg viewBox="0 0 24 24" aria-hidden="true" className="start-plate-icon">
+                <path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.4 0-1.8L8.6 3.7C7.9 3.3 7 3.8 7 4.6z" fill="currentColor" />
               </svg>
-              {t(lang, "startWatching")}
+              <span>{t(lang, "startWatching")}</span>
             </button>
           </div>,
           document.body

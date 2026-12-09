@@ -2,7 +2,6 @@
 
 import { useState, useRef, useEffect, useLayoutEffect, useMemo, useCallback } from "react";
 import type { CSSProperties } from "react";
-import { createPortal } from "react-dom";
 import type { Entry } from "@/lib/data";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
@@ -160,11 +159,35 @@ export default function Theater({ entries }: TheaterProps) {
   // WITH sound. The curtain stays until the video really plays with sound.
   const [needsTap, setNeedsTap] = useState(false);
   const screenBoxRef = useRef<HTMLDivElement>(null);
-  const [spot, setSpot] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
-  // 0 = lights fully down (at the top of the page) .. 1 = no dimming (one screen scrolled down).
-  // It follows the scroll both ways, so scrolling back up dims the room again.
-  const [lift, setLift] = useState(0);
-  const [headerH, setHeaderH] = useState(0);
+  // 9.12 (Tomer): the dark theater room is part of the PAGE, not a layer on the screen. It
+  // scrolls with the content and you walk out of it through a soft gradient. Only the sticky
+  // header needs help: it floats, so it is shaded by how dark the room is right under it.
+  const nightRef = useRef<HTMLDivElement>(null);
+  const [headerShade, setHeaderShade] = useState(1);
+  const [headerH, setHeaderH] = useState(72);
+  useEffect(() => {
+    const EXIT = 360; // must match .night-exit height in globals.css
+    const update = () => {
+      const room = nightRef.current;
+      const hd = document.querySelector("header");
+      if (!room) return;
+      const h = hd?.getBoundingClientRect().height ?? 72;
+      const darkEnd = room.getBoundingClientRect().bottom + 24; // viewport coords
+      const f = Math.min(1, Math.max(0, (h - darkEnd) / EXIT)); // 0 = inside the room
+      setHeaderH(h);
+      setHeaderShade(1 - f * f * (3 - 2 * f));
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    if (nightRef.current) ro.observe(nightRef.current);
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
 
   // Decide at once, not after YouTube loads (Tomer: "it is bright for 2 seconds"). A fresh
   // AudioContext starts "suspended" exactly when the browser would block sound, so it answers
@@ -182,32 +205,6 @@ export default function Theater({ entries }: TheaterProps) {
       return () => clearTimeout(id);
     } catch {}
   }, []);
-
-  useEffect(() => {
-    if (!needsTap) return;
-    const el = screenBoxRef.current;
-    if (!el) return;
-    const measure = () => {
-      const r = el.getBoundingClientRect();
-      setSpot({ top: r.top + window.scrollY, left: r.left + window.scrollX, width: r.width, height: r.height });
-      setHeaderH(document.querySelector("header")?.getBoundingClientRect().height ?? 0);
-    };
-    const onScroll = () => {
-      const f = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight || 800)));
-      setLift(f * f * (3 - 2 * f)); // smoothstep: soft at both ends
-    };
-    measure();
-    onScroll();
-    const ro = new ResizeObserver(measure);
-    ro.observe(el);
-    window.addEventListener("resize", measure);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => {
-      ro.disconnect();
-      window.removeEventListener("resize", measure);
-      window.removeEventListener("scroll", onScroll);
-    };
-  }, [needsTap]);
 
   // Any touch of the page lets the browser allow sound. It only UNLOCKS sound here; it never
   // starts the video behind the visitor's back. Starting is the button's job (or a tap on the
@@ -445,64 +442,28 @@ export default function Theater({ entries }: TheaterProps) {
 
   return (
     <section className="stage relative overflow-hidden">
-      {needsTap && spot && typeof document !== "undefined" &&
-        createPortal(
-          // the wrapper must sit in its own top layer: its fade-in animation makes it a
-          // stacking context, and without a z-index it would sink under the screen and header
-          <>
-            {/* the sticky header (z-40) sits above the room's shadow, so it gets its own even
-                shade; otherwise the spotlight's hole shows a bright strip where the screen
-                slides under it while scrolling */}
-            <div
-              aria-hidden="true"
-              className="lights-down"
-              style={{
-                position: "fixed",
-                top: 0,
-                left: 0,
-                right: 0,
-                height: headerH,
-                zIndex: 41,
-                pointerEvents: "none",
-                background: "rgba(14,9,5,0.8)",
-                opacity: 1 - lift,
-              }}
-            />
-          <div aria-live="polite" className="lights-down" style={{ position: "absolute", top: 0, left: 0, zIndex: 39 }}>
-            {/* the lights go down everywhere; the screen itself is only dimmed, so the
-                unstarted video still shows through behind the button */}
-            <div
-              aria-hidden="true"
-              style={{
-                opacity: 1 - lift,
-                position: "absolute",
-                top: spot.top,
-                left: spot.left,
-                width: spot.width,
-                height: spot.height,
-                borderRadius: 16,
-                pointerEvents: "none",
-                zIndex: 50,
-                boxShadow:
-                  "0 0 0 1px rgba(230,198,110,0.35), 0 0 70px 26px rgba(14,9,5,0.55), 0 0 0 200vmax rgba(14,9,5,0.8)",
-              }}
-            />
-          </div>
-          </>,
-          document.body
-        )}
       {/* stage lighting — dimmed house */}
       <div className="stage-beam stage-beam-r" aria-hidden="true" />
       <div className="stage-beam stage-beam-l" aria-hidden="true" />
       <div className="stage-haze" aria-hidden="true" />
       <div className="stage-vignette" aria-hidden="true" />
+      {/* the sticky header gets the room's darkness while it floats over the dark area */}
+      <div
+        aria-hidden="true"
+        className="night-header"
+        style={{ height: headerH, opacity: headerShade }}
+      />
 
-      <div className="relative z-10 mx-auto px-0 sm:px-6 pt-3 sm:pt-4 pb-10">
+      <div className="relative z-10 mx-auto px-0 sm:px-6 pt-3 sm:pt-4 pb-[12rem]">
         {/* THE STAGE — title crowns it, the screen is the show, story sits below.
             On wide desktops the poetic spark/light flank the screen in the margins. */}
+        <div ref={nightRef} className="relative">
+        <div className="night-sky" aria-hidden="true" />
+        <div className="night-exit" aria-hidden="true" />
         <div className="mx-auto xl:grid xl:items-center xl:gap-8 xl:max-w-[1640px] xl:[grid-template-columns:minmax(0,1fr)_auto_minmax(0,1fr)]">
           {/* SPARK — reading-start side; flips automatically with dir (rtl/ltr) */}
-          <aside key={`spark-${current.id}`} className="hidden xl:block justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>
+          <aside key={`spark-${current.id}`} className="hidden xl:block relative justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>
+            <div className="rail-lamp" aria-hidden="true" />
             {spark && (
               <div className="pe-6" style={{ borderInlineEnd: "1px solid rgba(107,68,38,0.22)" }}>
                 <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: GOLD }}>
@@ -524,7 +485,6 @@ export default function Theater({ entries }: TheaterProps) {
                   className="lights-down absolute inset-0 rounded-none sm:rounded-2xl pointer-events-none"
                   style={{
                     zIndex: 25,
-                    opacity: 1 - lift,
                     background: "radial-gradient(ellipse at center, rgba(14,9,5,0.28) 0%, rgba(14,9,5,0.6) 100%)",
                   }}
                 />
@@ -663,7 +623,8 @@ export default function Theater({ entries }: TheaterProps) {
         </div>
 
           {/* LIGHT — reading-end side */}
-          <aside key={`light-${current.id}`} className="hidden xl:block justify-self-start max-w-[17rem] panel-rise" style={{ textAlign: "start" }}>
+          <aside key={`light-${current.id}`} className="hidden xl:block relative justify-self-start max-w-[17rem] panel-rise" style={{ textAlign: "start" }}>
+            <div className="rail-lamp" aria-hidden="true" />
             {light && (
               <div className="ps-6" style={{ borderInlineStart: "1px solid rgba(107,68,38,0.22)" }}>
                 <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: GOLD }}>
@@ -678,8 +639,10 @@ export default function Theater({ entries }: TheaterProps) {
         {/* STORY — the full explanation, right under the screen */}
         <div
           key={`desc-${current.id}`}
-          className="panel-rise mt-5 sm:mt-6 mx-auto max-w-2xl px-5 text-center"
+          className="panel-rise relative mt-5 sm:mt-6 mx-auto max-w-2xl px-5 text-center"
         >
+          {/* the stage light: a warm pool on the title and story, falling from above */}
+          <div className="stage-pool" aria-hidden="true" />
           {/* TITLE — 27.11: under the screen, so the video is seen first */}
           <div key={`ttl-${current.id}`} className="mb-3 text-center">
             <div className="flex items-center justify-center gap-x-2.5 gap-y-1 flex-wrap">
@@ -734,8 +697,12 @@ export default function Theater({ entries }: TheaterProps) {
           )}
         </div>
 
+        </div>
+        {/* /night room */}
+
         {/* music */}
-        <div className="mt-7 flex flex-col items-center gap-4">
+        <div className="relative mt-7 flex flex-col items-center gap-4">
+          <div className="step-lamp" aria-hidden="true" />
           {/* Music control — main button + 4-mood picker */}
           <div
             className="relative flex flex-col items-center"
@@ -803,7 +770,8 @@ export default function Theater({ entries }: TheaterProps) {
         </div>
 
         {/* scroll hint — minimal */}
-        <div className="mt-6 text-center">
+        <div className="relative mt-6 text-center">
+          <div className="step-lamp step-lamp-sm" aria-hidden="true" />
           <a href="#catalog" className="inline-flex flex-col items-center transition-colors" style={{ color: "rgba(107,68,38,0.6)" }}>
             <span className="text-xs mb-0.5">{t(lang, "allDeeds")}</span>
             <svg className="w-5 h-5 arrow-nudge" fill="none" viewBox="0 0 24 24" stroke="currentColor">

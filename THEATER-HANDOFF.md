@@ -161,3 +161,4 @@ whole thing to look much more professional.
 - Textures: `public/theater/*.webp`; re-render with `scripts/render-theater.py`.
 - The boards in `theater-directions/` still show all the directions for reference.
 - NEXT, only with Tomer's OK: merge `sound-fix-2026-12-09` into main and do a no-cache Vercel redeploy.
+- DONE 9.12 night (Tomer: "Yes, deploy it"): main fast-forwarded to 2fed847; the production build passed WITH the cache, so no no-cache redeploy was needed. The stage is live at https://maasei-israel.vercel.app (checked silently). Dev server stopped, .env.local deleted.

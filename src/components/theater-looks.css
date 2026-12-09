@@ -112,6 +112,45 @@ html[data-look="10"] .site-header { background-color: color-mix(in oklab,
   rgb(224 215 196 / .95) calc(max(0, var(--tw, 0) * 2 - 1) * 100%),
   color-mix(in oklab, #8a5a34 calc(min(1, var(--tw, 0) * 2) * 100%), #1a130c)); }
 
+/* ============ 11 · PROSCENIUM — 3 + 4: a velvet valance hangs at the top, side curtains frame
+   the screen, and the room ends at the lit front edge of the stage ============ */
+html[data-look="11"] .night-sky, html[data-look="12"] .night-sky {
+  background: radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92,64,38,.34), transparent 70%), #1b110b; }
+/* side curtains (both looks) */
+html[data-look="11"] .nx-t1, html[data-look="12"] .nx-t1 { display: block; top: -120px; bottom: -24px;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.42) 0, rgba(120,52,34,.20) 26px, rgba(0,0,0,.42) 72px), #2a130c;
+  -webkit-mask: linear-gradient(to right, #000 0 5.5%, transparent 11% 89%, #000 94.5%);
+          mask: linear-gradient(to right, #000 0 5.5%, transparent 11% 89%, #000 94.5%); }
+/* top valance: a velvet band with a scalloped hem and gold piping, just under the header */
+html[data-look="11"] .stage > .z-10 { padding-top: 40px; }
+html[data-look="11"] .nx-e { display: block; z-index: 0; top: -40px; height: 36px;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,.25), transparent) 0 0 / 100% 12px no-repeat,
+    linear-gradient(#3d1b11, #3d1b11) 0 0 / 100% 12px no-repeat,
+    radial-gradient(ellipse 50% 100% at 50% 0, #3d1b11 97%, transparent 100%) 0 12px / 72px 22px repeat-x;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.55)); }
+html[data-look="11"] .nx-f { display: block; z-index: 1; top: -29px; height: 2px;
+  background: linear-gradient(to right, #8a6a3a, #e2c48a 30%, #f3dfae 50%, #e2c48a 70%, #8a6a3a); }
+
+/* the stage front with footlights (both looks) */
+html[data-look="11"] .nx-a, html[data-look="12"] .nx-a { display: block; z-index: 1; top: calc(100% + 24px); height: 26px;
+  background: linear-gradient(to bottom, #6a4a2e 0, #4a321e 2px, #3a2716 60%, #24170c 100%);
+  box-shadow: 0 1px 0 rgba(255,226,180,.25) inset, 0 10px 18px -8px rgba(40,24,10,.30); }
+html[data-look="11"] .nx-c, html[data-look="12"] .nx-c { display: block; z-index: 2; top: calc(100% + 24px); height: 26px;
+  background: radial-gradient(circle at 50% 42%, #fff6dc 0 2.5px, rgba(255,214,140,.75) 3.5px, rgba(255,190,110,0) 12px) 0 0 / 160px 26px repeat-x; }
+html[data-look="11"] .nx-d, html[data-look="12"] .nx-d { display: block; top: calc(100% + 24px - 150px); height: 150px;
+  background: radial-gradient(ellipse 60px 120px at 50% 100%, rgba(255,198,120,.20), transparent 75%) 0 0 / 160px 150px repeat-x; }
+
+/* ============ 12 · CURTAIN DOWN TO THE STAGE — 3 + 4: the front curtain falls to the stage floor,
+   gold hem on the boards, footlights lighting its folds from below ============ */
+html[data-look="12"] .nx-b { display: block; top: calc(100% + 24px - 230px); height: 230px;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.36) 0, rgba(140,62,40,.16) 36px, rgba(0,0,0,.36) 72px), #2a130c;
+  -webkit-mask: linear-gradient(to bottom, transparent, #000 70%); mask: linear-gradient(to bottom, transparent, #000 70%); }
+html[data-look="12"] .nx-f { display: block; z-index: 1; top: calc(100% + 19px); height: 5px;
+  background: linear-gradient(to right, #8a6a3a, #e2c48a 30%, #f3dfae 50%, #e2c48a 70%, #8a6a3a);
+  box-shadow: 0 -1px 0 rgba(0,0,0,.4); }
+html[data-look="12"] .nx-d { background: radial-gradient(ellipse 60px 140px at 50% 100%, rgba(255,198,120,.28), transparent 75%) 0 0 / 160px 150px repeat-x; z-index: 0; }
+
 /* the floating switcher (only with ?look=) */
 .look-switcher { position: fixed; z-index: 60; bottom: 16px; left: 12px; right: 12px; margin: 0 auto; width: max-content;
   display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: calc(100vw - 24px);

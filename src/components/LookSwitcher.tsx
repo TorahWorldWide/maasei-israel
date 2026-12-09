@@ -16,6 +16,8 @@ const LOOKS = [
   { n: 8, he: "סרט צילום" },
   { n: 9, he: "נייר קרוע" },
   { n: 10, he: "החדר מואר" },
+  { n: 11, he: "קלעים + במה" },
+  { n: 12, he: "וילון יורד לבמה" },
 ];
 
 export default function LookSwitcher() {

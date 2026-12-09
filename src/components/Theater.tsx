@@ -169,7 +169,7 @@ export default function Theater({ entries }: TheaterProps) {
     // 9.12 DIRECTIONS (temporary): ?look=1..10 switches the border treatment so Tomer can
     // compare ten designs on the real page.
     const qs = new URLSearchParams(window.location.search);
-    const look = Math.max(0, Math.min(10, Number(qs.get("look")) || 0));
+    const look = Math.max(0, Math.min(12, Number(qs.get("look")) || 0));
     const de = document.documentElement;
     if (look) de.dataset.look = String(look);
     // how far below the dark edge the header keeps darkening (must match each look's fade)
@@ -481,6 +481,8 @@ export default function Theater({ entries }: TheaterProps) {
         <div className="nx nx-b" aria-hidden="true" />
         <div className="nx nx-c" aria-hidden="true" />
         <div className="nx nx-d" aria-hidden="true" />
+        <div className="nx nx-e" aria-hidden="true" />
+        <div className="nx nx-f" aria-hidden="true" />
         <div className="mx-auto xl:grid xl:items-center xl:gap-8 xl:max-w-[1640px] xl:[grid-template-columns:minmax(0,1fr)_auto_minmax(0,1fr)]">
           {/* SPARK — reading-start side; flips automatically with dir (rtl/ltr) */}
           <aside key={`spark-${current.id}`} className="hidden xl:block relative justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>

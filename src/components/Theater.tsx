@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useLayoutEffect, useMemo, useCallback } from "react";
 import type { CSSProperties } from "react";
+import { createPortal } from "react-dom";
 import type { Entry } from "@/lib/data";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
@@ -157,16 +158,54 @@ export default function Theater({ entries }: TheaterProps) {
   // 9.12 (Tomer): no silent first video. When the browser refuses sound, the video waits and a
   // dimmed curtain with one big "start watching" button appears; that tap starts it WITH sound.
   const [needsTap, setNeedsTap] = useState(false);
+  // 9.12 (Tomer): the curtain is a spotlight on the screen, not a flat sheet, and scrolling
+  // down fades it away. A visitor who scrolls past it chose not to watch: then a later click
+  // elsewhere still allows sound but does NOT start the video behind his back.
+  const dismissedRef = useRef(false);
+  const screenBoxRef = useRef<HTMLDivElement>(null);
+  const [spot, setSpot] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
+  const [fade, setFade] = useState(0);
+  useEffect(() => {
+    if (!needsTap) return;
+    const el = screenBoxRef.current;
+    if (!el) return;
+    const y0 = window.scrollY;
+    const measure = () => {
+      const r = el.getBoundingClientRect();
+      setSpot({ top: r.top + window.scrollY, left: r.left + window.scrollX, width: r.width, height: r.height });
+    };
+    const onScroll = () => {
+      const h = el.getBoundingClientRect().height || 400;
+      const f = Math.min(1, Math.max(0, (window.scrollY - y0) / (h * 0.55)));
+      setFade(f);
+      if (f >= 1) {
+        dismissedRef.current = true;
+        setNeedsTap(false);
+      }
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    window.addEventListener("resize", measure);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", measure);
+      window.removeEventListener("scroll", onScroll);
+      setFade(0);
+    };
+  }, [needsTap]);
   useEffect(() => {
     const on = () => {
       if (soundOkRef.current) return;
       soundOkRef.current = true;
       const p = ytPlayerRef.current;
-      try { p?.setVolume?.(VOL); p?.unMute?.(); p?.playVideo?.(); } catch {}
+      const start = !dismissedRef.current;
+      try { p?.setVolume?.(VOL); p?.unMute?.(); if (start) p?.playVideo?.(); } catch {}
       document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => {
         v.volume = VOL / 100;
         v.muted = false;
-        v.play().catch(() => {});
+        if (start) v.play().catch(() => {});
       });
       setNeedsTap(false);
     };
@@ -378,30 +417,58 @@ export default function Theater({ entries }: TheaterProps) {
 
   return (
     <section className="stage relative overflow-hidden">
-      {needsTap && (
-        <div
-          className="fixed inset-0 z-[60] flex items-center justify-center panel-rise"
-          style={{ background: "radial-gradient(ellipse at center, rgba(10,6,3,0.62) 0%, rgba(10,6,3,0.88) 70%)" }}
-          onClick={() => setNeedsTap(false)}
-        >
-          <button
-            type="button"
-            autoFocus
-            className="group flex items-center gap-4 rounded-full px-10 py-5 sm:px-14 sm:py-6 text-2xl sm:text-3xl tracking-wide transition-transform duration-200 hover:scale-[1.04] active:scale-[0.98]"
-            style={{
-              fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
-              color: "#fbf3e4",
-              background: `linear-gradient(180deg, ${GOLD_BRIGHT} 0%, ${GOLD} 100%)`,
-              boxShadow: "0 0 0 1px rgba(251,243,228,0.25), 0 18px 60px rgba(0,0,0,0.6), 0 0 80px rgba(138,90,52,0.45)",
-            }}
-          >
-            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" className="shrink-0">
-              <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
-            </svg>
-            {t(lang, "startWatching")}
-          </button>
-        </div>
-      )}
+      {needsTap && spot && typeof document !== "undefined" &&
+        createPortal(
+          <div aria-live="polite" style={{ opacity: 1 - fade, transition: "opacity 120ms linear" }}>
+            {/* the lights go down everywhere except on the screen */}
+            <div
+              aria-hidden="true"
+              className="panel-rise"
+              style={{
+                position: "absolute",
+                top: spot.top,
+                left: spot.left,
+                width: spot.width,
+                height: spot.height,
+                borderRadius: 16,
+                pointerEvents: "none",
+                zIndex: 50,
+                boxShadow:
+                  "0 0 0 1px rgba(230,198,110,0.35), 0 0 70px 26px rgba(14,9,5,0.55), 0 0 0 200vmax rgba(14,9,5,0.8)",
+              }}
+            />
+            {/* the ticket: a square plate hanging from the screen's lower edge */}
+            <button
+              type="button"
+              autoFocus
+              onClick={() => setNeedsTap(false)}
+              className="flex items-center justify-center gap-3 transition-[filter,transform] duration-200 hover:brightness-110 active:translate-y-px"
+              style={{
+                position: "absolute",
+                top: spot.top + spot.height,
+                left: spot.left + spot.width / 2,
+                transform: "translateX(-50%)",
+                zIndex: 51,
+                minWidth: Math.min(360, spot.width * 0.6),
+                padding: "16px 34px 18px",
+                borderRadius: "0 0 6px 6px",
+                fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
+                fontSize: "clamp(20px, 2.2vw, 28px)",
+                letterSpacing: "0.02em",
+                color: "#fbf3e4",
+                background: `linear-gradient(180deg, ${GOLD} 0%, ${GOLD_BRIGHT} 100%)`,
+                borderTop: "1px solid rgba(230,198,110,0.55)",
+                boxShadow: "0 16px 40px rgba(0,0,0,0.55), 0 0 40px rgba(138,90,52,0.35)",
+              }}
+            >
+              <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" className="shrink-0">
+                <path d="M8 5.5v13l11-6.5z" fill="currentColor" />
+              </svg>
+              {t(lang, "startWatching")}
+            </button>
+          </div>,
+          document.body
+        )}
       {/* stage lighting — dimmed house */}
       <div className="stage-beam stage-beam-r" aria-hidden="true" />
       <div className="stage-beam stage-beam-l" aria-hidden="true" />
@@ -426,7 +493,7 @@ export default function Theater({ entries }: TheaterProps) {
 
         <div className="relative mx-auto w-[min(100vw,1240px,calc((100vh_-_12rem)*16/9))] xl:w-[min(100vw_-_40rem,1240px,calc((100vh_-_12rem)*16/9))]">
           {/* the screen + arrows (arrows centered on the screen itself) */}
-          <div className="relative">
+          <div className="relative" ref={screenBoxRef}>
             {featured.length > 1 && (
               <>
                 <button

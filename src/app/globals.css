@@ -405,13 +405,6 @@ html.lang-fade body { opacity: 0; }
     radial-gradient(ellipse 46% 60% at 50% 34%, rgba(92, 64, 38, 0.38) 0%, rgba(92, 64, 38, 0) 70%),
     #1a130c;
 }
-.night-exit {
-  position: absolute; z-index: -1; pointer-events: none;
-  top: calc(100% + 24px); height: 220px; left: -100vw; right: -100vw; /* height: see EXIT in Theater.tsx */
-  background: linear-gradient(to bottom,
-    #1a130c 0%, rgba(26, 19, 12, 0.86) 18%, rgba(26, 19, 12, 0.55) 45%,
-    rgba(26, 19, 12, 0.22) 72%, rgba(26, 19, 12, 0) 100%);
-}
 /* the stage light: a faint warm pool on the floor where the title and story stand.
    The light is mostly in the TEXT (cream on dark); this pool only hints at the lamp. */
 .stage-pool {

@@ -9,8 +9,7 @@ import { t, pick, categoryLabel } from "@/lib/i18n";
 import type { Lang } from "@/lib/i18n";
 import { ytId, loadYouTubeApi, YT_UNPLAYABLE_ERRORS } from "@/lib/youtube";
 import Slideshow from "./Slideshow";
-import "./theater-looks.css"; // 9.12 DIRECTIONS (temporary)
-import LookSwitcher from "./LookSwitcher"; // 9.12 DIRECTIONS (temporary)
+import "./theater-stage.css"; // 9.12: the room ends on a stage (Tomer picked look 13)
 
 interface TheaterProps {
   entries: Entry[];
@@ -166,34 +165,18 @@ export default function Theater({ entries }: TheaterProps) {
   // header needs help: it floats, so it is shaded by how dark the room is right under it.
   const nightRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    // 9.12 DIRECTIONS (temporary): ?look=1..10 switches the border treatment so Tomer can
-    // compare ten designs on the real page.
-    const qs = new URLSearchParams(window.location.search);
-    const look = Math.max(0, Math.min(13, Number(qs.get("look")) || 0));
     const de = document.documentElement;
-    if (look) de.dataset.look = String(look);
-    // how far below the dark edge the header keeps darkening (must match each look's fade)
-    const EXIT = look === 0 ? 220 : look === 6 ? 520 : 48;
+    // how far below the stage edge the header keeps darkening
+    const EXIT = 48;
     const update = () => {
       const room = nightRef.current;
       const hd = document.querySelector("header");
       if (!room) return;
       const h = hd?.getBoundingClientRect().height ?? 72;
-      // where the dark ends under the room (24px, or a look's own --dark-end, e.g. a stage floor)
+      // where the dark ends under the room: the front of the stage (--dark-end, theater-stage.css)
       const below = parseFloat(getComputedStyle(room).getPropertyValue("--dark-end")) || 24;
       const darkEnd = room.getBoundingClientRect().bottom + below; // viewport coords
-      const vh = window.innerHeight || 1;
-      const edge = darkEnd / vh; // where the border is: 0 top of the window, 1 bottom
-      de.style.setProperty("--edge", edge.toFixed(4));
       de.style.setProperty("--cw", `${de.clientWidth}px`);
-      if (look === 10) {
-        // the whole room changes colour while the border crosses the middle of the window
-        const tw = Math.min(1, Math.max(0, (0.75 - edge) / 0.3));
-        const s = tw * tw * (3 - 2 * tw);
-        de.style.setProperty("--tw", s.toFixed(4));
-        de.style.setProperty("--room", (1 - s).toFixed(4));
-        return;
-      }
       const f = Math.min(1, Math.max(0, (h - darkEnd) / EXIT)); // 0 = inside the room
       de.style.setProperty("--room", String(1 - f * f * (3 - 2 * f)));
     };
@@ -206,8 +189,7 @@ export default function Theater({ entries }: TheaterProps) {
       ro.disconnect();
       window.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
-      ["--room", "--edge", "--cw", "--tw"].forEach((p) => de.style.removeProperty(p));
-      delete de.dataset.look;
+      ["--room", "--cw"].forEach((p) => de.style.removeProperty(p));
     };
   }, []);
 
@@ -464,7 +446,6 @@ export default function Theater({ entries }: TheaterProps) {
 
   return (
     <section className="stage relative overflow-hidden">
-      <LookSwitcher />
       {/* stage lighting — dimmed house */}
       <div className="stage-beam stage-beam-r" aria-hidden="true" />
       <div className="stage-beam stage-beam-l" aria-hidden="true" />
@@ -476,14 +457,12 @@ export default function Theater({ entries }: TheaterProps) {
             On wide desktops the poetic spark/light flank the screen in the margins. */}
         <div ref={nightRef} className="night-room relative">
         <div className="night-sky" aria-hidden="true" />
-        <div className="night-exit" aria-hidden="true" />
-        {/* 9.12 DIRECTIONS (temporary): free layers each look styles (top of room, border) */}
+        {/* 9.12: the stage the room ends on (theater-stage.css): drapes, curtain, boards, edge */}
         <div className="nx nx-t1" aria-hidden="true" />
         <div className="nx nx-a" aria-hidden="true" />
         <div className="nx nx-b" aria-hidden="true" />
         <div className="nx nx-c" aria-hidden="true" />
         <div className="nx nx-d" aria-hidden="true" />
-        <div className="nx nx-e" aria-hidden="true" />
         <div className="nx nx-f" aria-hidden="true" />
         <div className="mx-auto xl:grid xl:items-center xl:gap-8 xl:max-w-[1640px] xl:[grid-template-columns:minmax(0,1fr)_auto_minmax(0,1fr)]">
           {/* SPARK — reading-start side; flips automatically with dir (rtl/ltr) */}

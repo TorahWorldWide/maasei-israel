@@ -153,3 +153,11 @@ whole thing to look much more professional.
 - Checked on a 390px phone (looks 11/12 tuned for phones) and the HE↔EN switch, live and after reload.
 - Next: when Tomer picks 11 or 12, make it the default (move its CSS out of `html[data-look]`, delete the other
   looks + LookSwitcher), then his OK → merge to main + no-cache redeploy.
+
+## 6. 9.12 night — look 13 is the default
+- Tomer picked look 13 ("the full stage") and said "Yes, make 13 default".
+- `src/components/theater-stage.css` replaces `theater-looks.css`; `LookSwitcher.tsx` and looks 0–12 are deleted, and `?look=` does nothing on the home page now. The museum page's own `?look=` is separate and untouched.
+- The old `.night-exit` gradient is gone from globals.css; the header shading reads `--dark-end` (EXIT 48px).
+- Textures: `public/theater/*.webp`; re-render with `scripts/render-theater.py`.
+- The boards in `theater-directions/` still show all the directions for reference.
+- NEXT, only with Tomer's OK: merge `sound-fix-2026-12-09` into main and do a no-cache Vercel redeploy.

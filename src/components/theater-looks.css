@@ -111,3 +111,18 @@ html[data-look="10"] body { background-color: color-mix(in oklab,
 html[data-look="10"] .site-header { background-color: color-mix(in oklab,
   rgb(224 215 196 / .95) calc(max(0, var(--tw, 0) * 2 - 1) * 100%),
   color-mix(in oklab, #8a5a34 calc(min(1, var(--tw, 0) * 2) * 100%), #1a130c)); }
+
+/* the floating switcher (only with ?look=) */
+.look-switcher { position: fixed; z-index: 60; bottom: 16px; left: 12px; right: 12px; margin: 0 auto; width: max-content;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: calc(100vw - 24px);
+  padding: 6px; border-radius: 14px; background: rgba(20, 14, 9, .88); backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.45), 0 0 0 1px rgba(239,229,210,.14); font-family: var(--font-david), serif; }
+.look-switcher a { color: #efe5d2; text-decoration: none; font-size: 15px; padding: 6px 11px; border-radius: 9px; white-space: nowrap; }
+.look-switcher a b { color: #c4a27a; margin-inline-end: 3px; }
+.look-switcher a:hover { background: rgba(239,229,210,.1); }
+.look-switcher a.on { background: #efe5d2; color: #221b14; }
+.look-switcher a.on b { color: #6b4426; }
+@media (max-width: 640px) {
+  .look-switcher { bottom: 10px; flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; width: auto; }
+  .look-switcher a { font-size: 14px; padding: 6px 9px; }
+}

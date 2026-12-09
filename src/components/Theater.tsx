@@ -10,6 +10,7 @@ import type { Lang } from "@/lib/i18n";
 import { ytId, loadYouTubeApi, YT_UNPLAYABLE_ERRORS } from "@/lib/youtube";
 import Slideshow from "./Slideshow";
 import "./theater-looks.css"; // 9.12 DIRECTIONS (temporary)
+import LookSwitcher from "./LookSwitcher"; // 9.12 DIRECTIONS (temporary)
 
 interface TheaterProps {
   entries: Entry[];
@@ -461,6 +462,7 @@ export default function Theater({ entries }: TheaterProps) {
 
   return (
     <section className="stage relative overflow-hidden">
+      <LookSwitcher />
       {/* stage lighting — dimmed house */}
       <div className="stage-beam stage-beam-r" aria-hidden="true" />
       <div className="stage-beam stage-beam-l" aria-hidden="true" />

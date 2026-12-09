@@ -155,35 +155,49 @@ export default function Theater({ entries }: TheaterProps) {
   // anywhere turns the sound on at 40%; every later video then starts with sound.
   const soundOkRef = useRef(false);
   const VOL = 40;
-  // 9.12 (Tomer): no silent first video. When the browser refuses sound, the video waits and a
-  // dimmed curtain with one big "start watching" button appears; that tap starts it WITH sound.
+  // 9.12 (Tomer): no silent first video. When the browser refuses sound, the video waits and the
+  // lights go down around the screen with one "start watching" button on it; that tap starts it
+  // WITH sound. The curtain stays until the video really plays with sound.
   const [needsTap, setNeedsTap] = useState(false);
-  // 9.12 (Tomer): the curtain is a spotlight on the screen, not a flat sheet, and scrolling
-  // down fades it away. A visitor who scrolls past it chose not to watch: then a later click
-  // elsewhere still allows sound but does NOT start the video behind his back.
-  const dismissedRef = useRef(false);
   const screenBoxRef = useRef<HTMLDivElement>(null);
   const [spot, setSpot] = useState<{ top: number; left: number; width: number; height: number } | null>(null);
-  const [fade, setFade] = useState(0);
+  // 0 = lights fully down (at the top of the page) .. 1 = no dimming (one screen scrolled down).
+  // It follows the scroll both ways, so scrolling back up dims the room again.
+  const [lift, setLift] = useState(0);
+  const [headerH, setHeaderH] = useState(0);
+
+  // Decide at once, not after YouTube loads (Tomer: "it is bright for 2 seconds"). A fresh
+  // AudioContext starts "suspended" exactly when the browser would block sound, so it answers
+  // right away; YouTube's own result below still confirms or clears it.
+  useEffect(() => {
+    if (navigator.userActivation?.hasBeenActive) return;
+    try {
+      const AC = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AC) return;
+      const ac = new AC();
+      const blocked = ac.state === "suspended";
+      ac.close().catch(() => {});
+      if (!blocked) return;
+      const id = setTimeout(() => { if (!soundOkRef.current) setNeedsTap(true); }, 0);
+      return () => clearTimeout(id);
+    } catch {}
+  }, []);
+
   useEffect(() => {
     if (!needsTap) return;
     const el = screenBoxRef.current;
     if (!el) return;
-    const y0 = window.scrollY;
     const measure = () => {
       const r = el.getBoundingClientRect();
       setSpot({ top: r.top + window.scrollY, left: r.left + window.scrollX, width: r.width, height: r.height });
+      setHeaderH(document.querySelector("header")?.getBoundingClientRect().height ?? 0);
     };
     const onScroll = () => {
-      const h = el.getBoundingClientRect().height || 400;
-      const f = Math.min(1, Math.max(0, (window.scrollY - y0) / (h * 0.55)));
-      setFade(f);
-      if (f >= 1) {
-        dismissedRef.current = true;
-        setNeedsTap(false);
-      }
+      const f = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight || 800)));
+      setLift(f * f * (3 - 2 * f)); // smoothstep: soft at both ends
     };
     measure();
+    onScroll();
     const ro = new ResizeObserver(measure);
     ro.observe(el);
     window.addEventListener("resize", measure);
@@ -192,37 +206,46 @@ export default function Theater({ entries }: TheaterProps) {
       ro.disconnect();
       window.removeEventListener("resize", measure);
       window.removeEventListener("scroll", onScroll);
-      setFade(0);
     };
   }, [needsTap]);
+
+  // Any touch of the page lets the browser allow sound. It only UNLOCKS sound here; it never
+  // starts the video behind the visitor's back. Starting is the button's job (or a tap on the
+  // video itself, which YouTube turns into play).
+  const unlockSound = useCallback(() => {
+    if (soundOkRef.current) return;
+    soundOkRef.current = true;
+    const p = ytPlayerRef.current;
+    try { p?.setVolume?.(VOL); p?.unMute?.(); } catch {}
+    document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => {
+      v.volume = VOL / 100;
+      v.muted = false;
+    });
+  }, []);
+  const startWatching = useCallback(() => {
+    unlockSound();
+    const p = ytPlayerRef.current;
+    try { p?.setVolume?.(VOL); p?.unMute?.(); p?.playVideo?.(); } catch {}
+    document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => {
+      v.muted = false;
+      v.play().catch(() => {});
+    });
+    setNeedsTap(false);
+  }, [unlockSound]);
   useEffect(() => {
-    const on = () => {
-      if (soundOkRef.current) return;
-      soundOkRef.current = true;
-      const p = ytPlayerRef.current;
-      const start = !dismissedRef.current;
-      try { p?.setVolume?.(VOL); p?.unMute?.(); if (start) p?.playVideo?.(); } catch {}
-      document.querySelectorAll<HTMLVideoElement>("video[data-reel]").forEach((v) => {
-        v.volume = VOL / 100;
-        v.muted = false;
-        if (start) v.play().catch(() => {});
-      });
-      setNeedsTap(false);
-    };
     const evs = ["pointerdown", "keydown", "touchstart"] as const;
-    evs.forEach((e) => window.addEventListener(e, on, { passive: true }));
-    // 9.12 (Tomer: "the first video is soundless"): a tap ON the video lands inside YouTube's
-    // iframe and never reaches window, so the page stayed muted. The iframe taking focus fires
-    // window "blur"; the iframe itself now holds the tap, so unMute() is allowed there.
+    evs.forEach((e) => window.addEventListener(e, unlockSound, { passive: true }));
+    // A tap ON the video lands inside YouTube's iframe and never reaches window. The iframe
+    // taking focus fires window "blur"; the iframe now holds the tap, so unMute() is allowed.
     const onBlur = () => setTimeout(() => {
-      if (document.activeElement?.tagName === "IFRAME") on();
+      if (document.activeElement?.tagName === "IFRAME") unlockSound();
     }, 0);
     window.addEventListener("blur", onBlur);
     return () => {
-      evs.forEach((e) => window.removeEventListener(e, on));
+      evs.forEach((e) => window.removeEventListener(e, unlockSound));
       window.removeEventListener("blur", onBlur);
     };
-  }, []);
+  }, [unlockSound]);
 
   // YouTube embeds: build a real Player so we know when the video ENDS, and only
   // then advance. No timer — videos play to their natural end. Manual arrows/dots
@@ -291,7 +314,12 @@ export default function Theater({ entries }: TheaterProps) {
               } catch {}
             }, 1500);
           },
-          onStateChange: (e: { data: number }) => {
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          onStateChange: (e: { data: number; target: any }) => {
+            // playing WITH sound → the show has started, raise the lights
+            if (e.data === 1) {
+              try { if (!e.target.isMuted()) setNeedsTap(false); } catch {}
+            }
             // 0 === YT.PlayerState.ENDED → advance to the next video
             if (e.data === 0) goRef.current(1);
           },
@@ -419,13 +447,34 @@ export default function Theater({ entries }: TheaterProps) {
     <section className="stage relative overflow-hidden">
       {needsTap && spot && typeof document !== "undefined" &&
         createPortal(
-          <div aria-live="polite" style={{ opacity: 1 - fade, transition: "opacity 120ms linear" }}>
+          // the wrapper must sit in its own top layer: its fade-in animation makes it a
+          // stacking context, and without a z-index it would sink under the screen and header
+          <>
+            {/* the sticky header (z-40) sits above the room's shadow, so it gets its own even
+                shade; otherwise the spotlight's hole shows a bright strip where the screen
+                slides under it while scrolling */}
+            <div
+              aria-hidden="true"
+              className="lights-down"
+              style={{
+                position: "fixed",
+                top: 0,
+                left: 0,
+                right: 0,
+                height: headerH,
+                zIndex: 41,
+                pointerEvents: "none",
+                background: "rgba(14,9,5,0.8)",
+                opacity: 1 - lift,
+              }}
+            />
+          <div aria-live="polite" className="lights-down" style={{ position: "absolute", top: 0, left: 0, zIndex: 39 }}>
             {/* the lights go down everywhere; the screen itself is only dimmed, so the
                 unstarted video still shows through behind the button */}
             <div
               aria-hidden="true"
-              className="panel-rise"
               style={{
+                opacity: 1 - lift,
                 position: "absolute",
                 top: spot.top,
                 left: spot.left,
@@ -434,31 +483,12 @@ export default function Theater({ entries }: TheaterProps) {
                 borderRadius: 16,
                 pointerEvents: "none",
                 zIndex: 50,
-                background: "radial-gradient(ellipse at center, rgba(14,9,5,0.28) 0%, rgba(14,9,5,0.6) 100%)",
                 boxShadow:
                   "0 0 0 1px rgba(230,198,110,0.35), 0 0 70px 26px rgba(14,9,5,0.55), 0 0 0 200vmax rgba(14,9,5,0.8)",
               }}
             />
-            {/* 9.12: the streaming-service play button (Netflix / Apple TV+ / Disney+ all
-                use one solid light plate with a dark glyph), in the museum's paper and sepia */}
-            <button
-              type="button"
-              onClick={() => setNeedsTap(false)}
-              className="start-plate flex items-center gap-3"
-              style={{
-                position: "absolute",
-                top: spot.top + spot.height / 2,
-                left: spot.left + spot.width / 2,
-                zIndex: 51,
-                fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
-              }}
-            >
-              <svg viewBox="0 0 24 24" aria-hidden="true" className="start-plate-icon">
-                <path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.4 0-1.8L8.6 3.7C7.9 3.3 7 3.8 7 4.6z" fill="currentColor" />
-              </svg>
-              <span>{t(lang, "startWatching")}</span>
-            </button>
-          </div>,
+          </div>
+          </>,
           document.body
         )}
       {/* stage lighting — dimmed house */}
@@ -486,6 +516,40 @@ export default function Theater({ entries }: TheaterProps) {
         <div className="relative mx-auto w-[min(100vw,1240px,calc((100vh_-_12rem)*16/9))] xl:w-[min(100vw_-_40rem,1240px,calc((100vh_-_12rem)*16/9))]">
           {/* the screen + arrows (arrows centered on the screen itself) */}
           <div className="relative" ref={screenBoxRef}>
+            {needsTap && (
+              <>
+                {/* the unstarted video shows through, dimmed, behind the button */}
+                <div
+                  aria-hidden="true"
+                  className="lights-down absolute inset-0 rounded-none sm:rounded-2xl pointer-events-none"
+                  style={{
+                    zIndex: 25,
+                    opacity: 1 - lift,
+                    background: "radial-gradient(ellipse at center, rgba(14,9,5,0.28) 0%, rgba(14,9,5,0.6) 100%)",
+                  }}
+                />
+                {/* 9.12: the streaming-service play button (Netflix / Apple TV+ / Disney+ all use
+                    one solid light plate with a dark glyph), in the museum's paper and sepia.
+                    It lives INSIDE the screen box so the sticky header covers it like the video. */}
+                <button
+                  type="button"
+                  onClick={startWatching}
+                  className="start-plate flex items-center gap-3"
+                  style={{
+                    position: "absolute",
+                    top: "50%",
+                    left: "50%",
+                    zIndex: 30,
+                    fontFamily: 'var(--font-david), "David Libre", Georgia, serif',
+                  }}
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true" className="start-plate-icon">
+                    <path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.4 0-1.8L8.6 3.7C7.9 3.3 7 3.8 7 4.6z" fill="currentColor" />
+                  </svg>
+                  <span>{t(lang, "startWatching")}</span>
+                </button>
+              </>
+            )}
             {featured.length > 1 && (
               <>
                 <button
@@ -531,6 +595,9 @@ export default function Theater({ entries }: TheaterProps) {
                     v.play().catch(() => {
                       if (!soundOkRef.current) setNeedsTap(true);
                     });
+                  }}
+                  onPlaying={(e) => {
+                    if (!e.currentTarget.muted) setNeedsTap(false);
                   }}
                   playsInline
                   controls

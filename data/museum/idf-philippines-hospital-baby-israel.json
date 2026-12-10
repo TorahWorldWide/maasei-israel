@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m10"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -131,7 +133,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7",
+    "m11"
+   ],
    "disagreements": [
     "d1",
     "d2"
@@ -305,7 +310,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m8",
+    "m9"
    ],
    "disagreements": [
     "d6",
@@ -1678,6 +1685,91 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13.11.17%20%ED%95%84%EB%A6%AC%ED%95%80%20%EC%9E%AC%EB%82%9C%EA%B5%AC%ED%98%B8%20Republic%20Of%20korea%20Air%20Force%20%2810956019914%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13.11.17_%ED%95%84%EB%A6%AC%ED%95%80_%EC%9E%AC%EB%82%9C%EA%B5%AC%ED%98%B8_Republic_Of_korea_Air_Force_%2810956019914%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "대한민국 국군 Republic of Korea Armed Forces",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "caption": "מטוס הרקולס ומשטחי ציוד סיוע בשדה תעופה שניזוק בטייפון, ואנשים ממתינים בקרבת מקום.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-01-01",
+   "width": 4724,
+   "height": 2738,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AusMAT%20at%20work%2016%20Nov%20%28Charles%20TP%29%20%2810916870883%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AusMAT_at_work_16_Nov_%28Charles_TP%29_%2810916870883%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Foreign Affairs and Trade",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "אוהל בית חולים שדה של משלחת רפואית אחרת (אוסטרלית) בטאקלובן אחרי הטייפון, עם מיטות מטופלים וצוות רפואי.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-11-16",
+   "width": 5472,
+   "height": 3648,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AusMAT%20team%20members%20performing%20surgery%20%2810952568284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AusMAT_team_members_performing_surgery_%2810952568284%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Foreign Affairs and Trade",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "צוות רפואי מנתח מטופל באוהל חדר ניתוח של בית חולים שדה (משלחת אוסטרלית) בטאקלובן.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-11-19",
+   "width": 3456,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basey%20after%20Yolanda.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basey_after_Yolanda.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lawrence Ruiz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "הריסות ופסולת ברחוב בבייסי שבסמאר אחרי הטייפון האיאן (יולנדה).",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-17",
+   "width": 2592,
+   "height": 1944,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basey%20after%20Yolanda2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basey_after_Yolanda2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lawrence Ruiz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "מבט על עיירת חוף בפיליפינים אחרי הטייפון, עם גגות פגועים ועצים שבורים.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-18",
+   "width": 2592,
+   "height": 1944,
+   "role": "related"
   }
  ],
  "check": {

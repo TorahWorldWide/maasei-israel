@@ -27,7 +27,13 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m5",
+  "m7",
+  "m8",
+  "m10",
+  "m11"
+ ],
  "glance": [
   {
    "label": "מתי",
@@ -159,7 +165,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m6",
+    "m9",
+    "m12"
+   ],
    "disagreements": []
   },
   {
@@ -902,6 +912,140 @@
    "hosting": "embed",
    "caption": "סרטון מערוץ של תפילות והדלקות נרות בקברי צדיקים, המציג את מקום קבורתו של הלל האמורא במושב דלתון, שלפי התיאור החל בקביעת לוח השנה העברי.",
    "illustrates": []
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1943%E2%80%9344%20Jewish%20calendar%20for%20the%20Canadian%20Armed%20Forces.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:1943%E2%80%9344_Jewish_calendar_for_the_Canadian_Armed_Forces.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Canadian Jewish Congress in Montreal, Quebec",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "כריכת לוח שנה יהודי לשנת תש\"ד (1943–44) שהופץ לחיילים יהודים בצבא הקנדי.",
+   "illustrates": [],
+   "date": "1943",
+   "width": 1680,
+   "height": 2744,
+   "role": "related"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calendarios%20Egipcio%2C%20Juliano%2C%20Gregoriano%2C%20Hebreo%20y%20Musulm%C3%A1n.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Calendarios_Egipcio%2C_Juliano%2C_Gregoriano%2C_Hebreo_y_Musulm%C3%A1n.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando de Gorocica",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "טבלה שמשווה בין הלוח העברי, שמבוסס על מחזור מטוני של 19 שנה, ללוחות אחרים.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-05-18",
+   "width": 889,
+   "height": 454,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20Calendar%20%28Luach%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_Calendar_%28Luach%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "LGLou",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "לוח שנה עברי קטן לשנת 1840/41 שנדפס ברדלהיים, פתוח בעמוד של ארבע תקופות השנה.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-06-13",
+   "width": 1000,
+   "height": 667,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20calendar%20Tunisia.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_calendar_Tunisia.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "I HQ",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "caption": "לוח עברי תלוי על קיר, שהוציא הרבנות הראשית של תוניסיה לשנת 5769 (2008–2009).",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-11-27",
+   "width": 1536,
+   "height": 2048,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20Jewish%20calendar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_Jewish_calendar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eden Aviv",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "caption": "תרשים עגול שמראה את החודשים העבריים לצד החודשים הלועזיים.",
+   "illustrates": [],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2023-01-27",
+   "width": 768,
+   "height": 768,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hungarian%20Jewish%20Museum%2C%20Combined%20Jewish%20and%20Christian%20calendar.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hungarian_Jewish_Museum%2C_Combined_Jewish_and_Christian_calendar.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Szilas",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "לוח שנה שמשלב תאריכים יהודיים ונוצריים, מוצג במוזיאון היהודי בהונגריה.",
+   "illustrates": [],
+   "date": "1848",
+   "width": 3970,
+   "height": 2226,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JMF%20-%20Taschenkalender.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:JMF_-_Taschenkalender.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Wolfgang Sauber",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "לוח כיס עברי לשנת 1869/70 שמשווה בין התאריכים היהודיים לנוצריים, במוזיאון היהודי של פרנקוניה.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-04-11",
+   "width": 3348,
+   "height": 2192,
+   "role": "related"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciclo%20Met%C3%B3nico.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ciclo_Met%C3%B3nico.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Fernando de Gorocica",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "טבלה של מחזור מטוני: 19 שנות שמש ו-235 חודשי ירח.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-05-16",
+   "width": 3137,
+   "height": 1654,
+   "role": "related"
   }
  ],
  "check": {

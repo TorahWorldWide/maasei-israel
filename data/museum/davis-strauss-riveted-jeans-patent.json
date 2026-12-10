@@ -344,7 +344,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m9"
+   ],
    "disagreements": [
     "d3"
    ]
@@ -414,7 +416,8 @@
    "media": [
     "m1",
     "m4",
-    "m5"
+    "m5",
+    "m6"
    ],
    "disagreements": []
   },
@@ -491,7 +494,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m7",
+    "m8"
    ],
    "disagreements": [
     "d5"
@@ -1318,6 +1323,71 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Advertising%20for%20Levi%20Strauss--It%27s%20no%20use%20they%20can%27t%20be%20ripped.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Advertising_for_Levi_Strauss--It%27s_no_use_they_can%27t_be_ripped.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Levi Strauss",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מודעה ישנה של לוי שטראוס ושות' למכנסיים \"Patent Riveted\": שני סוסים מושכים מכנסיים ולא קורעים אותם.",
+   "illustrates": [],
+   "date": "1900",
+   "width": 1800,
+   "height": 1785,
+   "role": "deed"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levi%20Strauss%20sign.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_sign.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Cullen328 photo by Jim Heaphy",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "מודעת קיר ישנה מצוירת על לבנים: \"Levi Strauss & Co's Overalls\".",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-02-20",
+   "width": 3072,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levi%27s%20Electric%20Rodeo%2C%20The%20Talk%20Of%20Treasure%20Island%3B%20Golden%20Gate%20International%20Exposition%20%2851659416718%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Levi%27s_Electric_Rodeo%2C_The_Talk_Of_Treasure_Island%3B_Golden_Gate_International_Exposition_%2851659416718%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "SwellMap",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "גלויה ישנה של לוי שטראוס: \"Copper Riveted Overalls\" ובה רודיאו חשמלי עם בובות בבגדי בוקרים.",
+   "illustrates": [],
+   "date": "2021-10-31",
+   "width": 3365,
+   "height": 2047,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Levi%20Strauss%201.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown authorUnknown author",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "דיוקן שחור-לבן של לוי שטראוס, השותף של דייויס בפטנט.",
+   "illustrates": [],
+   "date": "1902",
+   "width": 1327,
+   "height": 1514,
+   "role": "deed"
   }
  ],
  "check": {

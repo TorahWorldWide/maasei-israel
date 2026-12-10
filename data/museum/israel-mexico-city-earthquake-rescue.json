@@ -39,7 +39,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m6"
+ ],
  "glance": [
   {
    "label": "מי",
@@ -151,7 +153,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7",
+    "m9"
+   ],
    "disagreements": [
     "d2",
     "d3",
@@ -332,7 +337,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ],
    "disagreements": []
   },
@@ -1490,6 +1496,72 @@
    "hosting": "embed",
    "caption": "סרטון של הקונגרס היהודי העולמי על סיוע ישראלי למקסיקו אחרי רעידות האדמה.",
    "illustrates": []
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017%20Puebla%20earthquake%20montage.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2017_Puebla_earthquake_montage.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Montage created by me, JoleBruh",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "קולאז' מרעידת האדמה של 2017: מתנדבים ואנשי הצלה על הריסות בניין בעיר מקסיקו ובניין שקרס חלקית.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-02-19",
+   "width": 2000,
+   "height": 1600,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017-09-19%20Puebla%2C%20Mexico%20M7.1%20earthquake%20shakemap%20%28USGS%29.jpg%20%28Datei%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2017-09-19_Puebla%2C_Mexico_M7.1_earthquake_shakemap_%28USGS%29.jpg_%28Datei%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מפת עוצמות הרעידה של ה-USGS מ-19 בספטמבר 2017, עם מוקד הרעידה ליד פואבלה ומקסיקו סיטי.",
+   "illustrates": [],
+   "width": 787,
+   "height": 989,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edificio%20da%C3%B1ado%20por%20el%20terremoto%20de%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edificio_da%C3%B1ado_por_el_terremoto_de_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Esequeandaahí",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "בניין דירות בשכונת דל ווייה במקסיקו סיטי שנפגע ברעידה, עם קיר חיצוני שנקרע והריסות ברחוב.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-19",
+   "width": 3024,
+   "height": 4032,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Coapa%20Terremoto%202017%20-%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Coapa_Terremoto_2017_-_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Muñoz LC",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "חנויות בקניון בוויה קואפה במקסיקו סיטי שקרס ברעידת האדמה.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-28",
+   "width": 3264,
+   "height": 2448,
+   "role": "related"
   }
  ],
  "check": {

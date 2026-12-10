@@ -40,7 +40,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m5"
+ ],
  "glance": [
   {
    "label": "המדפיס",
@@ -145,10 +147,9 @@
    "paragraphs": [
     [
      {
-      "text": "לפי הלר, בקושטא נכנס אליעזר לשותפות עם דוד בן אליהו קשטי, כי לא היה לו כסף לקנות נייר.",
+      "text": "לפי הלר, אליעזר נכנס לשותפות עם קשטי כי לא היה לו כסף לקנות נייר.",
       "claims": [
-       "c38",
-       "c-aud-20261129-1"
+       "c38"
       ]
      },
      {
@@ -175,10 +176,9 @@
     ],
     [
      {
-      "text": "לפי הלר, קשטי מימן סידור תפילה בנוסח רומניא בשני כרכים, שהדפסתו התחילה בבית הדפוס של האחים שלמה ויוסף יבץ, המדפיסים הוותיקים בקושטא; קשטי לא היה מרוצה מהם, ולכן מסר לאליעזר להדפיס את הכרך השני.",
+      "text": "לפי הלר, קשטי, שלא היה מרוצה מהאחים יבץ, מסר לאליעזר להדפיס את הכרך השני של המחזור.",
       "claims": [
-       "c41",
-       "c-aud-20261129-2"
+       "c41"
       ]
      },
      {
@@ -247,7 +247,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m2",
+    "m3",
+    "m4"
+   ],
    "disagreements": [
     "d1",
     "d2"
@@ -1061,24 +1065,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "לפי הלר, בקושטא נכנס אליעזר לשותפות עם דוד בן אליהו קשטי, כי לא היה לו כסף לקנות נייר.",
-   "source": "src2",
-   "quote": "both alone and with David ben Elijah Kashti",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261129-2",
-   "text": "לפי הלר, קשטי מימן סידור תפילה בנוסח רומניא בשני כרכים, שהדפסתו התחילה בבית הדפוס של האחים שלמה ויוסף יבץ, המדפיסים הוותיקים בקושטא; קשטי לא היה מרוצה מהם, ולכן מסר לאליעזר להדפיס את הכרך השני.",
-   "source": "src2",
-   "quote": "of the Jabez brothers, Solomon and Joseph, active from 1559 to 1593.",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1168,6 +1154,70 @@
     "te",
     "uk"
    ]
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/114107%20a%20general%20view%20PikiWiki%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:114107_a_general_view_PikiWiki_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "משה מילנר לעמ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מבט אווירי בשחור-לבן על העיר העתיקה של צפת, עם בתיה הצפופים על הגבעה.",
+   "illustrates": [],
+   "date": "1970",
+   "width": 2000,
+   "height": 1333,
+   "role": "related"
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/114116%20safed%20-%20on%20the%20street%20PikiWiki%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:114116_safed_-_on_the_street_PikiWiki_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "זולטן קלוגר - לעמ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "סמטה מרוצפת באבן בצפת העתיקה, עם דוכני ירקות ואנשים עומדים ליד הבתים.",
+   "illustrates": [],
+   "date": "1946",
+   "width": 2000,
+   "height": 1473,
+   "role": "related"
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/118614%20safed%20PikiWiki%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:118614_safed_PikiWiki_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לשכת העיתונות",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מדרגות וסמטה לבנה בצפת, עם עוברי אורח והרי הגליל ברקע.",
+   "illustrates": [],
+   "date": "1970",
+   "width": 1028,
+   "height": 752,
+   "role": "related"
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/118757%20safed%20PikiWiki%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:118757_safed_PikiWiki_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ז.קוטלר",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מבט ישן בשחור-לבן על צפת ועל בתיה בראש הגבעה.",
+   "illustrates": [],
+   "date": "1927-07",
+   "width": 1652,
+   "height": 1196,
+   "role": "related"
   }
  ],
  "check": {

@@ -42,7 +42,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m10"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -131,7 +133,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7",
+    "m11"
+   ],
    "disagreements": [
     "d1",
     "d2"
@@ -208,7 +213,7 @@
       ]
      },
      {
-      "text": "Lt. Col. Dr. Ofer Merin, the medical manager of the field hospital, was at the time a cardiac surgeon and deputy director of Shaare Zedek.",
+      "text": "Lt. Col. Dr. Ofer Merin, the medical manager of the field hospital, was then a cardiac surgeon and deputy director of Shaare Tzedek.",
       "claims": [
        "c21",
        "c28",
@@ -305,7 +310,9 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m8",
+    "m9"
    ],
    "disagreements": [
     "d6",
@@ -554,7 +561,7 @@
       ]
      },
      {
-      "text": "According to him, the Israelis are ready to leave everything and come to help anywhere in the world where they are needed.",
+      "text": "He said the Israelis are ready to drop everything and come to help anywhere in the world where they are needed.",
       "claims": [
        "c67"
       ]
@@ -785,7 +792,7 @@
    "question": "What is the mother's name?",
    "versions": [
     {
-     "says": "According to AP, Audrin Antigua was rushed from the line of patients, and according to Dr. Reuven Keidar, quoted by the Israeli Embassy, Antigua gave birth to a healthy boy and named him Israel.",
+     "says": "According to AP, Audrine Antigua was rushed from the line of patients, and according to Dr. Reuven Keidar, as quoted by the Israeli Embassy, Antigua gave birth to a healthy boy and named him Israel.",
      "claims": [
       "c12"
      ]
@@ -882,13 +889,13 @@
    "question": "When did the field hospital begin operating?",
    "versions": [
     {
-     "says": "JTA: on Friday morning, about seven hours after the team arrived on the island",
+     "says": "JTA: On Friday morning, about seven hours after the team arrived on the island",
      "claims": [
       "c-aud-20261128-6"
      ]
     },
     {
-     "says": "Rappler, citing Adam Levin of the embassy: at 12:00 noon on Friday",
+     "says": "Rappler, citing Adam Levin of the embassy: At 12:00 noon on Friday",
      "claims": [
       "c-aud-20261128-7"
      ]
@@ -897,16 +904,16 @@
   },
   {
    "id": "d9002",
-   "question": "When did the field hospital start operating?",
+   "question": "When did the field hospital begin operating?",
    "versions": [
     {
-     "says": "JTA: on Friday morning, about seven hours after the team arrived on the island",
+     "says": "JTA: On Friday morning, about seven hours after the team arrived on the island",
      "claims": [
       "c-aud-20261128-2"
      ]
     },
     {
-     "says": "Rappler, quoting Adam Levene of the embassy: at 12 pm on Friday",
+     "says": "Rappler, citing Adam Levin of the embassy: At 12:00 noon on Friday",
      "claims": [
       "c-aud-20261128-3"
      ]
@@ -1678,6 +1685,91 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/13.11.17%20%ED%95%84%EB%A6%AC%ED%95%80%20%EC%9E%AC%EB%82%9C%EA%B5%AC%ED%98%B8%20Republic%20Of%20korea%20Air%20Force%20%2810956019914%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:13.11.17_%ED%95%84%EB%A6%AC%ED%95%80_%EC%9E%AC%EB%82%9C%EA%B5%AC%ED%98%B8_Republic_Of_korea_Air_Force_%2810956019914%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "대한민국 국군 Republic of Korea Armed Forces",
+   "licence": "CC BY-SA 2.0",
+   "hosting": "hotlink",
+   "caption": "A Hercules aircraft and pallets of aid equipment at an airport damaged by the typhoon, with people waiting nearby.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2012-01-01",
+   "width": 4724,
+   "height": 2738,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AusMAT%20at%20work%2016%20Nov%20%28Charles%20TP%29%20%2810916870883%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AusMAT_at_work_16_Nov_%28Charles_TP%29_%2810916870883%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Foreign Affairs and Trade",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "A field hospital tent of another medical delegation (Australian) in Tacloban after the typhoon, with patient beds and medical staff.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-11-16",
+   "width": 5472,
+   "height": 3648,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AusMAT%20team%20members%20performing%20surgery%20%2810952568284%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:AusMAT_team_members_performing_surgery_%2810952568284%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Department of Foreign Affairs and Trade",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "A medical team operates on a patient in the operating room tent of a field hospital (Australian delegation) in Tacloban.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2013-11-19",
+   "width": 3456,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basey%20after%20Yolanda.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basey_after_Yolanda.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lawrence Ruiz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "Ruins and debris on a street in Basey, Samar, after Typhoon Haiyan (Yolanda).",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-17",
+   "width": 2592,
+   "height": 1944,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basey%20after%20Yolanda2.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Basey_after_Yolanda2.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lawrence Ruiz",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "A view of a coastal town in the Philippines after the typhoon, with damaged roofs and broken trees.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-11-18",
+   "width": 2592,
+   "height": 1944,
+   "role": "related"
   }
  ],
  "check": {
@@ -1718,10 +1810,10 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T02:11:35Z",
+  "checked_at": "2026-12-10T16:32:16Z",
   "passed": true,
-  "items": 145,
-  "pairs_checked": 11,
+  "items": 153,
+  "pairs_checked": 19,
   "reused": 134,
   "first_round_flagged": 0,
   "still_flagged": 0,

@@ -39,7 +39,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m6"
+ ],
  "glance": [
   {
    "label": "Who",
@@ -151,7 +153,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7",
+    "m9"
+   ],
    "disagreements": [
     "d2",
     "d3",
@@ -332,7 +337,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ],
    "disagreements": []
   },
@@ -1490,6 +1496,72 @@
    "hosting": "embed",
    "caption": "A World Jewish Congress video on Israeli aid to Mexico after the earthquakes.",
    "illustrates": []
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017%20Puebla%20earthquake%20montage.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2017_Puebla_earthquake_montage.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Montage created by me, JoleBruh",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "Collage from the 2017 earthquake: volunteers and rescue workers on the ruins of a building in Mexico City, and a partially collapsed building.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-02-19",
+   "width": 2000,
+   "height": 1600,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017-09-19%20Puebla%2C%20Mexico%20M7.1%20earthquake%20shakemap%20%28USGS%29.jpg%20%28Datei%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:2017-09-19_Puebla%2C_Mexico_M7.1_earthquake_shakemap_%28USGS%29.jpg_%28Datei%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "United States Geological Survey",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "USGS shaking-intensity map from September 19, 2017, with the earthquake's epicenter near Puebla and Mexico City.",
+   "illustrates": [],
+   "width": 787,
+   "height": 989,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edificio%20da%C3%B1ado%20por%20el%20terremoto%20de%202017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Edificio_da%C3%B1ado_por_el_terremoto_de_2017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Esequeandaahí",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "An apartment building in the Del Valle neighborhood of Mexico City damaged in the earthquake, with a torn-away outer wall and debris in the street.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-19",
+   "width": 3024,
+   "height": 4032,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Coapa%20Terremoto%202017%20-%204.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Villa_Coapa_Terremoto_2017_-_4.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Muñoz LC",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "Stores at a shopping mall in Villa Coapa, Mexico City, that collapsed in the earthquake.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-28",
+   "width": 3264,
+   "height": 2448,
+   "role": "related"
   }
  ],
  "check": {
@@ -1530,11 +1602,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T04:06:23Z",
+  "checked_at": "2026-12-10T16:58:34Z",
   "passed": true,
-  "items": 138,
-  "pairs_checked": 2,
-  "reused": 136,
+  "items": 142,
+  "pairs_checked": 4,
+  "reused": 138,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
@@ -1557,8 +1629,8 @@
    "c67": "The Israeli swimming delegation, numbering six swimmers (among them Olympic medalist Inbal Pezaro), a coach and three escorts, will return",
    "c68": "The team, with six swimmers, a coach and two escorts, arrived in Mexico City a few days ago",
    "c-aud-20261128-5": "arrived with two Hercules aircraft - one for equipment and the other for the rescue personnel",
-   "c-aud-20261128-3": "arrived with two Hercules aircraft - one for equipment and the other for the rescue personnel",
-   "c-aud-20261128-2": "An Israeli Air Force Boeing aircraft eventually took off"
+   "c-aud-20261128-2": "An Israeli Air Force Boeing aircraft eventually took off",
+   "c-aud-20261128-3": "arrived with two Hercules aircraft - one for equipment and the other for the rescue personnel"
   }
  }
 }

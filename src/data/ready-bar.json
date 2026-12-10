@@ -1,6 +1,9 @@
 {
-  "note": "27.11.2026, Tomer's rule: only finished, full pages are on the public site. A deed below this bar is hidden from the catalog, the reel and its own page (open it with ?draft=1). Read by src/lib/ready.ts and scripts/not_ready_report.py. The list of hidden deeds: C:/Users/tomer/Shaked-Work/maasei-not-ready.md 10.12.2026: lowered 40 -> 35 by Tomer (the Karchi page has 35 and he said that is fine).",
+  "note": "27.11.2026, Tomer's rule: only finished, full pages are on the public site. A deed below this bar is hidden from the catalog, the reel and its own page (open it with ?draft=1). Read by src/lib/ready.ts and scripts/not_ready_report.py. The list of hidden deeds: C:/Users/tomer/Shaked-Work/maasei-not-ready.md",
   "catalog_min_sentences": 20,
-  "museum_min_confirmed": 35,
-  "museum_needs_english": true
+  "museum_min_confirmed": 40,
+  "museum_needs_english": true,
+  "museum_approved_below_bar": {
+    "zvi-karchi-galia-melon": "10.12.2026: Tomer approved this page by name after seeing it (35 confirmed sentences). The bar stays 40 for every other page."
+  }
 }

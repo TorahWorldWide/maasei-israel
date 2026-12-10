@@ -28,11 +28,14 @@ export function isReadyEntry(e: Entry): boolean {
   return entrySentences(e) >= bar.catalog_min_sentences;
 }
 
-type MuseumCheck = { check?: { passed?: unknown; counts?: { confirmed?: unknown } } };
+type MuseumCheck = { slug?: unknown; check?: { passed?: unknown; counts?: { confirmed?: unknown } } };
+
+// pages Tomer approved by name although they are below the bar (10.12: Karchi, 35 sentences)
+const APPROVED: Record<string, string> = (bar as { museum_approved_below_bar?: Record<string, string> }).museum_approved_below_bar ?? {};
 
 export function isReadyMuseum(he: MuseumCheck, hasEnglish: boolean): boolean {
   const confirmed = Number(he.check?.counts?.confirmed ?? 0);
   return String(he.check?.passed) === "true" || he.check?.passed === true
-    ? confirmed >= bar.museum_min_confirmed && (hasEnglish || !bar.museum_needs_english)
+    ? (confirmed >= bar.museum_min_confirmed || String(he.slug ?? "") in APPROVED) && (hasEnglish || !bar.museum_needs_english)
     : false;
 }

@@ -45,7 +45,8 @@ def museum_ready(doc, has_en):
     c = doc.get("check") or {}
     confirmed = int((c.get("counts") or {}).get("confirmed") or 0)
     passed = c.get("passed") is True or str(c.get("passed")).lower() == "true"
-    return passed and confirmed >= BAR["museum_min_confirmed"] and (has_en or not BAR["museum_needs_english"]), confirmed, passed
+    approved = str(doc.get("slug") or "") in (BAR.get("museum_approved_below_bar") or {})  # Tomer approved by name
+    return passed and (confirmed >= BAR["museum_min_confirmed"] or approved) and (has_en or not BAR["museum_needs_english"]), confirmed, passed
 
 
 def env():

@@ -39,15 +39,17 @@ async function readJson<T>(file: string): Promise<T | undefined> {
 }
 
 export async function getMuseumReel(): Promise<{ entries: Entry[]; cards: ReelCard[]; sources: number }> {
-  const reel = (await readJson<{ reel: { slug: string; video: string }[] }>("reel.json"))?.reel ?? [];
+  const reel = (await readJson<{ reel: { slug: string; video?: string; image?: string }[] }>("reel.json"))?.reel ?? [];
   const entries: Entry[] = [];
   const cards: ReelCard[] = [];
   let sources = 0;
-  for (const { slug, video } of reel) {
+  for (const { slug, video = "", image } of reel) {
     if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) continue;
     const [he, en] = await Promise.all([readJson<MuseumDoc & { sources?: unknown[] }>(`${slug}.json`), readJson<MuseumDoc>(`${slug}.en.json`)]);
     const id = ytId(video);
-    if (!he || he.schema !== "maasei-museum/1" || !id) continue;
+    // 10.12: a deed with no video at all may show one of its photos instead (Tomer)
+    const photo = !id && image && /^https:\/\//.test(image) ? image : undefined;
+    if (!he || he.schema !== "maasei-museum/1" || (!id && !photo)) continue;
     // 27.11: an unfinished page (src/lib/ready.ts) stays off the reel until it is done
     if (!isReadyMuseum(he, !!en)) continue;
     sources += Array.isArray(he.sources) ? he.sources.length : 0;
@@ -65,8 +67,8 @@ export async function getMuseumReel(): Promise<{ entries: Entry[]; cards: ReelCa
       description_en: trEn.length ? trEn.slice(0, 2).join(" ") : undefined,
       category: "תרומה לעולם",
       year: Number.isFinite(yearNum) ? yearNum : null,
-      media_type: "video_embed",
-      media_url: video,
+      media_type: photo ? "image" : "video_embed",
+      media_url: photo ?? video,
       source_url: "",
       source_label: "",
     } as Entry);
@@ -77,7 +79,7 @@ export async function getMuseumReel(): Promise<{ entries: Entry[]; cards: ReelCa
       year: he.year,
       line: tr[0] ?? "",
       lineEn: trEn[0],
-      thumb: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+      thumb: photo ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
     });
   }
   return { entries, cards, sources };

@@ -1,0 +1,56 @@
+{
+ "schema": "maasei-backdrop/1",
+ "slug": "zvi-karchi-galia-melon",
+ "media": "m3",
+ "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mel%C3%B3n%20Galia.jpg?width=1920",
+ "img_small": "https://commons.wikimedia.org/wiki/Special:FilePath/Mel%C3%B3n%20Galia.jpg?width=1080",
+ "why": "A market crate full of yellow, netted Galia melons that fills the whole frame.",
+ "chosen_by": "opus picker",
+ "alternates": [
+  "m4"
+ ],
+ "from": {
+  "average": "#73705f",
+  "picked": "#968664",
+  "coloured_share": 0.282,
+  "lightness": 0.412
+ },
+ "palette": {
+  "paper": "#f4f0e9",
+  "surface": "#faf9f6",
+  "band": "#ece5d7",
+  "tint": "#eae1cc",
+  "header": "#efeadf",
+  "rule": "#d5c9af",
+  "text": "#2a2418",
+  "text2": "#4c4433",
+  "accent": "#715d33",
+  "meta": "#655e4c",
+  "tone": "#22211b",
+  "shadow": "33, 28, 18"
+ },
+ "checks": {
+  "text_on_paper": 13.55,
+  "text_on_surface": 14.62,
+  "text_on_band": 12.28,
+  "text_on_tint": 11.83,
+  "text_on_header": 12.83,
+  "text2_on_paper": 8.47,
+  "text2_on_surface": 9.14,
+  "text2_on_band": 7.68,
+  "text2_on_tint": 7.4,
+  "text2_on_header": 8.02,
+  "accent_on_paper": 5.58,
+  "accent_on_surface": 6.02,
+  "accent_on_band": 5.05,
+  "accent_on_tint": 4.87,
+  "accent_on_header": 5.28,
+  "meta_on_paper": 5.67,
+  "meta_on_surface": 6.12,
+  "meta_on_band": 5.14,
+  "meta_on_tint": 4.95,
+  "meta_on_header": 5.37,
+  "paper_on_accent": 5.58
+ },
+ "passed": true
+}

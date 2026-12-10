@@ -174,7 +174,9 @@
     "m6",
     "m2",
     "m5",
-    "m9"
+    "m9",
+    "m17",
+    "m19"
    ],
    "disagreements": []
   },
@@ -423,7 +425,8 @@
     "m1",
     "m12",
     "m13",
-    "m15"
+    "m15",
+    "m18"
    ],
    "disagreements": []
   },
@@ -1409,6 +1412,48 @@
    "width": 904,
    "height": 645,
    "role": "related"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XgFdFzrsBRs",
+   "youtube_id": "XgFdFzrsBRs",
+   "source_page": "https://www.youtube.com/watch?v=XgFdFzrsBRs",
+   "source_name": "YouTube",
+   "credit": "Bar-Ilan University - אוניברסיטת בר-אילן",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של אמיר באן, שלפי התיאור הביא לעולם את ה-Disk-On-Key, באוניברסיטת בר-אילן במסגרת הסדרה \"נפגשים עם התעשייה\" של המחלקה למדעי המחשב.",
+   "illustrates": []
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zcO5ztOALpE",
+   "youtube_id": "zcO5ztOALpE",
+   "source_page": "https://www.youtube.com/watch?v=zcO5ztOALpE",
+   "source_name": "YouTube",
+   "credit": "TEDx Talks",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאת TEDxBGU של דב מורן, שבה הוא מציג את M-Systems, שנמכרה ל-SanDisk, כדוגמה לחדשנות.",
+   "illustrates": []
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fUn8T2nC8f8",
+   "youtube_id": "fUn8T2nC8f8",
+   "source_page": "https://www.youtube.com/watch?v=fUn8T2nC8f8",
+   "source_name": "YouTube",
+   "credit": "ערוץ 10",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ערוץ 10 מציג את דב מורן, מחלוצי ההייטק בישראל וממציא ה-DiskOnKey, בראיון שמתאר את דרכו.",
+   "illustrates": []
   }
  ],
  "check": {

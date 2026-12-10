@@ -124,7 +124,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m4"
    ],
    "disagreements": [
     "d1"
@@ -398,16 +399,16 @@
   },
   {
    "id": "d9001",
-   "question": "Is the calendar used today the one Hillel set?",
+   "question": "Is the calendar in use today the calendar that Hillel set?",
    "versions": [
     {
-     "says": "The tradition, according to Dickman: the calendar was created in the Land of Israel under the leadership of Hillel II in 358/9",
+     "says": "The tradition, according to Dickman: the calendar was created in Eretz Yisrael under the leadership of Hillel II in 358/9",
      "claims": [
       "c-aud-20261128-1"
      ]
     },
     {
-     "says": "Belenkiy and Kuzenkov: in Hillel's calendar year 9, not year 8, was intercalated, and the transition to today's Tishri-based calendar was probably in 823–836",
+     "says": "Belenkiy and Kuzenkov: in Hillel's calendar, year 9 was a leap year and not year 8, and the transition to today's calendar, which is based on Tishri, was probably in the years 823–836",
      "claims": [
       "c-aud-20261128-2"
      ]
@@ -416,16 +417,16 @@
   },
   {
    "id": "d9002",
-   "question": "Did Hillel II publish the calendar rules, or were they published only around 840?",
+   "question": "Did Hillel II publish the rules of the calendar, or were they published only around 840?",
    "versions": [
     {
-     "says": "WikiYeshiva, following the tradition: Hillel II published the rules of the Hebrew calendar",
+     "says": "WikiYeshiva, according to the tradition: Hillel II published the rules of the Hebrew calendar",
      "claims": [
       "c-aud-20261128-3"
      ]
     },
     {
-     "says": "WikiYeshiva, based on Cairo Genizah documents: the rules were known to a small group of sages and were published only around 840",
+     "says": "WikiYeshiva, according to documents from the Cairo Genizah: the rules were known to a small group of sages, and were published only around the year 840",
      "claims": [
       "c-aud-20261128-4"
      ]
@@ -887,6 +888,20 @@
    "audio_tracks": [
     "uk"
    ]
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=UYorxy924xU",
+   "youtube_id": "UYorxy924xU",
+   "source_page": "https://www.youtube.com/watch?v=UYorxy924xU",
+   "source_name": "YouTube",
+   "credit": "Lightings & prayers in the tombs of the Righteous",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video from a channel of prayers and candle lightings at the graves of righteous people, showing the burial place of Hillel the Amora in Moshav Dalton, who, according to the description, began the setting of the Hebrew calendar.",
+   "illustrates": []
   }
  ],
  "check": {
@@ -936,17 +951,19 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T05:15:57Z",
+  "checked_at": "2026-12-10T15:02:17Z",
   "passed": true,
-  "items": 67,
-  "pairs_checked": 0,
+  "items": 76,
+  "pairs_checked": 9,
   "reused": 67,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {
    "c202611291": "The sanctification of the moon depended on the crescent of the new moon actually being seen by two witnesses.",
-   "c202611294": "Hillel's calendar runs in cycles of nineteen years, with each cycle containing seven leap years"
+   "c202611294": "Hillel's calendar runs in cycles of nineteen years, with each cycle containing seven leap years",
+   "c-aud-20261128-3": "Since Hillel II published the rules of the Hebrew calendar",
+   "c-aud-20261128-4": "It seems that only around the year 840 were the rules of the calendar published and made accessible to every person"
   }
  }
 }

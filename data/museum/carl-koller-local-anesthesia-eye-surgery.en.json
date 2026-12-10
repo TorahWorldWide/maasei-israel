@@ -1,0 +1,1084 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "carl-koller-local-anesthesia-eye-surgery",
+ "deed": "Carl Koller's local anesthesia for eye surgery",
+ "canonical_type": "scientific-discovery",
+ "year": "1884",
+ "title": "Carl Koller and the drops that numbed the eye: local anesthesia in eye surgery, 1884",
+ "trailer": [
+  {
+   "text": "Carl Koller was the son of a Jewish businessman, and in later years he headed the ophthalmology department at Mount Sinai Hospital in New York.",
+   "claims": [
+    "c7",
+    "c19"
+   ]
+  },
+  {
+   "text": "In September 1884, Carl Koller showed that a few drops of cocaine on the eye take away its sensation.",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "text": "This made it possible to operate on eyes without full anesthesia.",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "text": "According to the NDB, the discovery was immediately welcomed as a great blessing, and thanks to it local anesthesia in surgery began.",
+   "claims": [
+    "c11"
+   ]
+  }
+ ],
+ "hero_media": [
+  "m1",
+  "m3",
+  "m4",
+  "m5",
+  "m2"
+ ],
+ "glance": [
+  {
+   "label": "Who",
+   "value": "Carl Koller, son of a Jewish businessman",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "label": "When",
+   "value": "September 1884",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "What",
+   "value": "Cocaine drops that numbed the surface of the eye for surgery",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "label": "How it became known",
+   "value": "Presented at a conference of eye doctors in Heidelberg",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "label": "Later",
+   "value": "Head of the ophthalmology department at Mount Sinai Hospital in New York",
+   "claims": [
+    "c19"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "The idea and the laboratory experiment",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Carl Koller was the only son of Leopold Koller, a Jewish businessman, and of Wilhelmina (Rosenblum) Koller.",
+      "claims": [
+       "c7"
+      ]
+     },
+     {
+      "text": "He had four sisters, and he was the third of five children.",
+      "claims": [
+       "c7",
+       "c-aud-20261210-2"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to Prabook, Koller immediately tested his idea in the laboratory.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "The sources mention several different animals on which the substance was tested.",
+      "claims": [
+       "c8",
+       "c9",
+       "c-aud-20261210-1"
+      ]
+     },
+     {
+      "text": "According to Prabook, he dropped a few drops of cocaine solution into the eye of a guinea pig, and the area stopped feeling pain.",
+      "claims": [
+       "c8"
+      ]
+     },
+     {
+      "text": "According to Austria-Forum, he dropped a 2% cocaine solution that he had prepared himself into the eye of a frog.",
+      "claims": [
+       "c9"
+      ]
+     },
+     {
+      "text": "According to this source, the numbed eye did not react to touch, heat, chemicals or electricity.",
+      "claims": [
+       "c9"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to McGill University's Office for Science and Society, Koller demonstrated in 1884 that dropping a cocaine solution into the eyes of frogs and guinea pigs (cavies) produced a local anesthetic effect.",
+      "claims": [
+       "c25"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m9"
+   ],
+   "disagreements": []
+  },
+  {
+   "id": "s2",
+   "title": "The eye that did not hurt",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In early September 1884, Koller showed that a few drops of a 2% cocaine solution completely numb the cornea and the conjunctiva.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "Sensation returned afterwards, meaning the anesthesia was reversible.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "This made it possible to perform eye operations without pain and without full anesthesia.",
+      "claims": [
+       "c1"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "On September 11, 1884, a cataract operation was performed on an eye numbed with cocaine.",
+      "claims": [
+       "c3",
+       "c4"
+      ]
+     },
+     {
+      "text": "The sources disagree on who operated.",
+      "claims": [
+       "c3",
+       "c4"
+      ]
+     },
+     {
+      "text": "According to LITFL, the operation was performed by von Reuss, and this was the transition from the laboratory to treating patients.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "According to Austria-Forum, Koller himself performed the first cataract operation in which the patient did not scream and groan as usual.",
+      "claims": [
+       "c4"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m8",
+    "m6"
+   ],
+   "disagreements": [
+    "d1"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The conference in Heidelberg",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Koller did not attend the conference of eye doctors in Heidelberg himself.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "He arranged for Josef Brettauer to present his work as a preliminary communication.",
+      "claims": [
+       "c5"
+      ]
+     },
+     {
+      "text": "According to Prabook, Koller did not attend because of poverty, and a friend read his paper on September 15, 1884.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "According to the same source, he had become estranged from his family and lived on the meager pay of an intern.",
+      "claims": [
+       "c6"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Koller's report was quickly translated and republished in many places around the world, for example in the journal Lancet.",
+      "claims": [
+       "c15"
+      ]
+     },
+     {
+      "text": "According to the NDB, the discovery was immediately welcomed as a great blessing and opened local anesthesia in surgery.",
+      "claims": [
+       "c11"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m7"
+   ],
+   "disagreements": []
+  },
+  {
+   "id": "s4",
+   "title": "What exactly was Koller's innovation",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1941, Koller himself wrote that neither he nor Sigmund Freud, who studied the effects of cocaine in 1884 and worked closely with him, discovered that cocaine is a local anesthetic.",
+      "claims": [
+       "c10",
+       "c-aud-20261210-3"
+      ]
+     },
+     {
+      "text": "In his words, this was discovered by Dr. Albert Niemann, who extracted the active substance from coca leaves in 1860.",
+      "claims": [
+       "c10"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Encyclopaedia Judaica, Koller's most important contribution to medicine was introducing cocaine as a local anesthetic in the treatment of eyes and in eye surgery.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "According to DOTmed, Koller is still considered the founder of local anesthesia in ophthalmology.",
+      "claims": [
+       "c12"
+      ]
+     },
+     {
+      "text": "Today cocaine is almost never used for anesthesia, because it is addictive and damages the cornea.",
+      "claims": [
+       "c13"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m10"
+   ],
+   "disagreements": []
+  },
+  {
+   "id": "s5",
+   "title": "An insult and a duel",
+   "kind": "hard",
+   "paragraphs": [
+    [
+     {
+      "text": "According to the NDB, in January 1885 a colleague insulted Koller for being a Jew, and Koller stood his ground.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "According to Prabook, it began with a dispute over the treatment of a patient in the hospital clinic.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "The dispute led to a sword duel.",
+      "claims": [
+       "c16",
+       "c18"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "The sources disagree on the dates.",
+      "claims": [
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "text": "According to Prabook, the duel took place on January 4, 1885, and Koller severely wounded his opponent.",
+      "claims": [
+       "c16"
+      ]
+     },
+     {
+      "text": "According to LITFL, legal documents in the archive show that on January 6, 1885, Friedrich Zinner challenged Koller to a duel, and Koller accepted.",
+      "claims": [
+       "c17"
+      ]
+     },
+     {
+      "text": "According to the NDB, after some time Koller left Vienna.",
+      "claims": [
+       "c18"
+      ]
+     }
+    ]
+   ],
+   "media": [],
+   "disagreements": [
+    "d3"
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "A new life in America",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Koller left Vienna to study ophthalmology in the Netherlands, under Herman Snellen.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "In 1888 he moved to the United States.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "Later he was appointed head of the ophthalmology department at Mount Sinai Hospital in New York.",
+      "claims": [
+       "c19"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1922 he was the first to receive the Lucien Howe Medal of the American Ophthalmological Society.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "According to Austria-Forum, he was nominated several times for the Nobel Prize in Physiology or Medicine.",
+      "claims": [
+       "c23"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Koller died in New York in March 1944.",
+      "claims": [
+       "c20",
+       "c21"
+      ]
+     },
+     {
+      "text": "According to LITFL, he died on March 21, and according to Austria-Forum on March 22.",
+      "claims": [
+       "c20",
+       "c21"
+      ]
+     }
+    ]
+   ],
+   "media": [
+    "m11",
+    "m12",
+    "m13",
+    "m14"
+   ],
+   "disagreements": [
+    "d4"
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "Who performed the cataract operation on September 11, 1884?",
+   "versions": [
+    {
+     "says": "According to LITFL, von Reuss operated on an eye numbed with cocaine, and this was the transition from the laboratory to treating patients",
+     "claims": [
+      "c3"
+     ]
+    },
+    {
+     "says": "According to Austria-Forum, Koller himself performed the first cataract operation without the patient's usual screaming and groaning",
+     "claims": [
+      "c4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "When did the duel take place?",
+   "versions": [
+    {
+     "says": "According to Prabook, the duel took place on January 4, 1885, and Koller severely wounded his opponent",
+     "claims": [
+      "c16"
+     ]
+    },
+    {
+     "says": "According to LITFL, legal documents in the archive show that on January 6, 1885, Friedrich Zinner challenged Koller to a duel and Koller accepted",
+     "claims": [
+      "c17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "On what date did Koller die?",
+   "versions": [
+    {
+     "says": "According to LITFL, on March 21, 1944, in New York",
+     "claims": [
+      "c20"
+     ]
+    },
+    {
+     "says": "According to Austria-Forum, on March 22, 1944, in New York",
+     "claims": [
+      "c21"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "No primary source was found that explicitly states that Koller's mother, Wilhelmina, was Jewish",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "text": "No full description of the discovery in Koller's own words was found, for example from his original paper",
+   "claims": [
+    "c1"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "בספטמבר 1884 הדגים קולר שקוקאין מקומי יכול לגרום חוסר תחושה מלא וללא כאב בקרנית וברלחמית, ולאפשר ניתוחי עיניים בלי הרדמת מלאה.",
+   "source": "src1",
+   "quote": "In September 1884, Koller demonstrated that topical cocaine could produce complete, painless insensibility of the cornea and conjunctiva, allowing ophthalmic procedures to be performed without narcosis.",
+   "status": "confirmed",
+   "locator": "שורה 3"
+  },
+  {
+   "id": "c2",
+   "text": "לפי LITFL, כמה טיפות של תמיסת קוקאין בריכוז 2% יצרו הרדמה הפיכה ומלאה של הקרנית והרלחמית.",
+   "source": "src1",
+   "quote": "In early September 1884, Koller demonstrated that a few drops of 2% cocaine solution could produce complete, reversible corneal and conjunctival anaesthesia.",
+   "status": "confirmed",
+   "locator": "שורה 14"
+  },
+  {
+   "id": "c11",
+   "text": "לפי ה-NDB, גילוי ההרדמה השטחית של העין התקבל מיד כברכה גדולה ופתח את תחום ההרדמה המקומית בכירורגיה.",
+   "source": "src2",
+   "quote": "wurde sogleich als große Wohltat begrüßt und bildete den Auftakt zur chirurgischen Lokalanästhesie.",
+   "status": "confirmed",
+   "locator": "שורה 75"
+  },
+  {
+   "id": "c7",
+   "text": "קולר היה בנו היחיד של לאופולד קולר, איש עסקים יהודי, ושל וילהלמינה (רוזנבלום) קולר.",
+   "source": "src3",
+   "quote": "He was the third of five children and only son of Leopold Koller, a Jewish businessman, and Wilhelmina (Rosenblum) Koller.",
+   "status": "confirmed",
+   "locator": "שורה 4"
+  },
+  {
+   "id": "c5",
+   "text": "קולר לא השתתף באופן אישי בכנס האופתלמולוגי בהיידלברג, והסדיר שיוזף ברטאואר יציג את עבודתו כהודעה ראשונית.",
+   "source": "src1",
+   "quote": "arranged for Josef Brettauer to present his work as a preliminary communication",
+   "status": "confirmed",
+   "locator": "שורה 17"
+  },
+  {
+   "id": "c19",
+   "text": "קולר עבר לארצות הברית ב-1888, ובהמשך מונה לראש מחלקת העיניים בבית החולים הר סיני בניו יורק.",
+   "source": "src4",
+   "quote": "There he was eventually made Chief of the ophthalmology department at Mount Sinai Hospital in New York City.",
+   "status": "confirmed",
+   "locator": "שורה 36"
+  },
+  {
+   "id": "c8",
+   "text": "לפי Prabook, קולר בדק את הרעיון מיד במעבדה, וכמה טיפות תמיסת קוקאין בעין של שרקן ים (חזרזיר ים) הפכו את האזור לחסר תחושת כאב.",
+   "source": "src3",
+   "quote": "He immediately tested his idea in the laboratory and found that a few drops of a cocaine solution placed in the eye of a guinea pig rendered the area insensitive to pain.",
+   "status": "confirmed",
+   "locator": "שורה 8"
+  },
+  {
+   "id": "c9",
+   "text": "לפי Austria-Forum, קולר טפטף תמיסת קוקאין של 2% שהכין בעצמו לעין של צפרדע, והעין המורדמת לא הגיבה למגע ולגירויים תרמיים, כימיים וחשמליים.",
+   "source": "src5",
+   "quote": "wo er einem Frosch eine selbst hergestellte zweiprozentige Kokainlösung ins Auge träufelte.",
+   "status": "confirmed",
+   "locator": "שורה 8"
+  },
+  {
+   "id": "c3",
+   "text": "לפי LITFL, ב-11 בספטמבר 1884 ביצע פון רויס ניתוח cataract בעין שהורדמה בקוקאין, והמעבר הזה סימן את המעבר מהמעבדה לפרקטיקה הקלינית.",
+   "source": "src1",
+   "quote": "On September 11, 1884, von Reuss performed a cataract operation on a cocaine-anaesthetised eye, marking the transition from laboratory experimentation to clinical practice.",
+   "status": "confirmed",
+   "locator": "שורה 16"
+  },
+  {
+   "id": "c4",
+   "text": "לפי Austria-Forum, ב-11 בספטמבר 1884 קולר עצמו ביצע את ניתוח הקטרקט הראשון בלי הצעקות והגניחות הרגילות של החולה.",
+   "source": "src5",
+   "quote": "Am 11. September 1884 konnte er die erste Staroperation ohne das gewohnte Schreien und Stöhnen des Patienten durchführen.",
+   "status": "confirmed",
+   "locator": "שורה 9"
+  },
+  {
+   "id": "c6",
+   "text": "לפי Prabook, קולר לא יכול היה להגיע לכנס בגלל עוני, וחבר הקריא את המאמר שלו ב-15 בספטמבר 1884.",
+   "source": "src3",
+   "quote": "Poverty prevented Koller himself from attending--having become estranged from his family, he was living on his meager pay as an intern--but a friend read the paper for him on September 15, 1884.",
+   "status": "confirmed",
+   "locator": "שורה 8"
+  },
+  {
+   "id": "c15",
+   "text": "הדוח של קולר תורגם ופורסם מחדש במהירות בעולם, למשל ב-Lancet.",
+   "source": "src1",
+   "quote": "The report was rapidly translated and republished internationally (e.g., Lancet)",
+   "status": "confirmed",
+   "locator": "שורה 19"
+  },
+  {
+   "id": "c10",
+   "text": "קולר כתב ב-1941 שלא הוא ולא פרויד גילו שקוקאין הוא חומר הרדמה מקומי, ושאלברט נימן בודד את החומר הפעיל מעלי קוקה ב-1860.",
+   "source": "src1",
+   "quote": "The facts are that neither Freud nor I discovered that cocaine is a local anesthetic. This was discovered by Dr. Albert Niemann, who extracted the potent principle from coca leaves in 1860.",
+   "status": "confirmed",
+   "locator": "שורה 24"
+  },
+  {
+   "id": "c14",
+   "text": "לפי אנציקלופדיה יודאיקה, תרומתו החשובה ביותר של קולר לרפואה הייתה הכנסת הקוקאין כחומר הרדמה מקומי בטיפול ובניתוחי עיניים.",
+   "source": "src6",
+   "quote": "His most significant contribution to medicine was his introduction of cocaine as a local anesthetic in the treatment and surgery of eye afflictions.",
+   "status": "confirmed",
+   "locator": "שורה 6"
+  },
+  {
+   "id": "c12",
+   "text": "לפי DOTmed, קולר נחשב עד היום מייסד ההרדמה המקומית באופתלמולוגיה.",
+   "source": "src7",
+   "quote": "Koller is still considered the founder of local anesthesia in ophthalmology.",
+   "status": "confirmed",
+   "locator": "שורה 22"
+  },
+  {
+   "id": "c13",
+   "text": "השימוש בקוקאין כחומר הרדמה נדיר מאוד כיום בגלל תכונותיו ממכרות וההשפעה המזיקה על הקרנית.",
+   "source": "src7",
+   "quote": "Although it is now extremely rare for cocaine to be utilized as an anesthetic, due to its addictive qualities and damaging effects on the cornea",
+   "status": "confirmed",
+   "locator": "שורה 22"
+  },
+  {
+   "id": "c18",
+   "text": "לפי ה-NDB, בינואר 1885 עמית גידף את קולר כיהודי, קולר התגונן, נאלץ להתדוור ועזב את וינה לאחר זמן מה.",
+   "source": "src2",
+   "quote": "Im Januar 1885 wurde K. als Jude von einem Kollegen beschimpft, wehrte sich, mußte sich duellieren und verließ nach einiger Zeit Wien.",
+   "status": "confirmed",
+   "locator": "שורה 75"
+  },
+  {
+   "id": "c16",
+   "text": "לפי Prabook, ריב סביב טיפול בחולה, שבו עמית העליב את קולר כיהודי, הוביל לדו-קרב סיפות ב-4 בינואר 1885, ובו פצע קולר קשה את יריבו.",
+   "source": "src3",
+   "quote": "A dispute over the treatment of a patient in the hospital clinic, in which a colleague insulted Koller as a Jew, led to a saber duel on January 4, 1885, in which he severely wounded his opponent.",
+   "status": "confirmed",
+   "locator": "שורה 8"
+  },
+  {
+   "id": "c17",
+   "text": "לפי LITFL, חומר ארכיוני משפטי מראה שב-6 בינואר 1885 פרידריך צינר אתגר את קולר לדו-קרב וקולר הסכים.",
+   "source": "src1",
+   "quote": "January 6, 1885: Archival legal material records that Friedrich Zinner challenged Koller to a duel and that Koller accepted.",
+   "status": "confirmed",
+   "locator": "שורה 20"
+  },
+  {
+   "id": "c24",
+   "text": "לפי DOTmed ו-Austria-Forum, קולר לא התקבל לעוזר באוניברסיטה בווינה והמשיך ללימודים בהולנד אצל סנלן.",
+   "source": "src4",
+   "quote": "Koller did indeed leave Vienna to study ophthalmology in the Netherlands under Herman Snellen (1834-1908).",
+   "status": "confirmed",
+   "locator": "שורה 34"
+  },
+  {
+   "id": "c22",
+   "text": "קולר היה הראשון שקיבל את מדליית לוסיין האו של האגודה האופתלמולוגית האמריקאית ב-1922.",
+   "source": "src4",
+   "quote": "Most notably he was the first to receive the Lucien Howe Medal, awarded by the American Ophthalmological Society in 1922.",
+   "status": "confirmed",
+   "locator": "שורה 39"
+  },
+  {
+   "id": "c23",
+   "text": "לפי Austria-Forum, קולר הועמד כמה פעמים כמועמד לפרס נובל בפיזיולוגיה או ברפואה.",
+   "source": "src5",
+   "quote": "Koller war mehrere Male für den Nobelpreis für Physiologie und Medizin nominiert",
+   "status": "confirmed",
+   "locator": "שורה 10"
+  },
+  {
+   "id": "c20",
+   "text": "לפי LITFL, קולר מת ב-21 במרץ 1944 בניו יורק.",
+   "source": "src1",
+   "quote": "Died on March 21, 1944 in New York City",
+   "status": "confirmed",
+   "locator": "שורה 13"
+  },
+  {
+   "id": "c21",
+   "text": "לפי Austria-Forum, קולר מת ב-22 במרץ 1944 בניו יורק.",
+   "source": "src5",
+   "quote": "Am 22. März 1944 starb Carl Koller in New York.",
+   "status": "confirmed",
+   "locator": "שורה 12"
+  },
+  {
+   "id": "c25",
+   "text": "לפי המשרד למדע וחברה של אוניברסיטת מקגיל, קולר הדגים ב-1884 שטפטוף תמיסת קוקאין לעיני צפרדעים ולעיני שרקני ים (חזירי ים) יצר אפקט הרדמה מקומית.",
+   "source": "src8",
+   "quote": "dropping a solution of cocaine into the eyes of frogs and guinea pigs produced a local anesthetic effect",
+   "status": "confirmed",
+   "locator": "שורה 5"
+  },
+  {
+   "id": "c-aud-20261210-1",
+   "text": "המקורות מזכירים כמה חיות שונות שעליהן נוסה החומר.",
+   "source": "src8",
+   "quote": "dropping a solution of cocaine into the eyes of frogs and guinea pigs produced a local anesthetic effect",
+   "locator": "audit 2026-12-10",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261210-2",
+   "text": "היו לו ארבע אחיות, והוא היה השלישי מתוך חמישה ילדים.",
+   "source": "src3",
+   "quote": "He was the third of five children and only son of Leopold Koller",
+   "locator": "audit 2026-12-10",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261210-3",
+   "text": "ב-1941 כתב קולר עצמו שלא הוא ולא זיגמונד פרויד, שחקר ב-1884 את השפעות הקוקאין ועבד איתו מקרוב, גילו שקוקאין הוא חומר הרדמה מקומי.",
+   "source": "src1",
+   "quote": "and worked closely with Koller",
+   "locator": "audit 2026-12-10",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "LITFL, Carl Koller",
+   "url": "https://litfl.com/carl-koller/",
+   "kind": "reference"
+  },
+  {
+   "id": "src2",
+   "label": "Neue Deutsche Biographie / Deutsche Biographie, Koller, Carl",
+   "url": "https://www.deutsche-biographie.de/sfz44235.html",
+   "kind": "reference"
+  },
+  {
+   "id": "src3",
+   "label": "Prabook, Carl Koller",
+   "url": "https://prabook.com/web/carl.koller/1111035",
+   "kind": "press"
+  },
+  {
+   "id": "src4",
+   "label": "American Academy of Ophthalmology, biography of Carl Koller",
+   "url": "https://www.aao.org/biographies-detail/carl-koller-md",
+   "kind": "organisation"
+  },
+  {
+   "id": "src5",
+   "label": "Austria-Forum, Koller, Carl",
+   "url": "https://austria-forum.org/af/Biographien/Koller%2C_Carl",
+   "kind": "reference"
+  },
+  {
+   "id": "src6",
+   "label": "Encyclopedia.com, Koller, Carl",
+   "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/koller-carl",
+   "kind": "reference"
+  },
+  {
+   "id": "src7",
+   "label": "DOTmed, Coca-Koller and the discovery of local anesthesia",
+   "url": "https://www.dotmed.com/news/story/18209?lang=en",
+   "kind": "press"
+  },
+  {
+   "id": "src8",
+   "label": "McGill Office for Science and Society, Koller",
+   "url": "https://mcgill.ca/oss/node/1933",
+   "kind": "organisation"
+  }
+ ],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Koller.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Koller.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alman Co., New York.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Black-and-white photographic portrait of the physician Carl (Karl) Koller, discoverer of local anesthesia in the eye.",
+   "illustrates": [],
+   "date": "Unknown da",
+   "width": 1122,
+   "height": 1458
+  },
+  {
+   "id": "m2",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20Koller%20%28cropped%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Karl_Koller_%28cropped%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Alman Co., New York.",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Close-up portrait of Carl Koller, a crop of the same photograph.",
+   "illustrates": [],
+   "date": "Unknown da",
+   "width": 694,
+   "height": 1002
+  },
+  {
+   "id": "m3",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Koller.%20Wellcome%20M0009637.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Koller._Wellcome_M0009637.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "Portrait of Carl Koller at an older age, wearing glasses, from the Wellcome Collection.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2789,
+   "height": 3940
+  },
+  {
+   "id": "m4",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Koller.%20Photograph%2C%201909.%20Wellcome%20M0005140.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Koller._Photograph%2C_1909._Wellcome_M0005140.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "Carl Koller in a portrait photograph from 1909, from the Wellcome Collection.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1212,
+   "height": 1761
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Koller.%20Photograph%2C%201909.%20Wellcome%20V0026652.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Carl_Koller._Photograph%2C_1909._Wellcome_V0026652.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "Carl Koller in a portrait photograph from 1909, from the Wellcome iconography collection.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 2173,
+   "height": 3262
+  },
+  {
+   "id": "m6",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=yln3E-tZZ8w",
+   "youtube_id": "yln3E-tZZ8w",
+   "source_page": "https://www.youtube.com/watch?v=yln3E-tZZ8w",
+   "source_name": "YouTube",
+   "credit": "Anesthesia, Illuminated",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about Koller's discovery in Vienna in 1884 that cocaine numbs the eye during operations.",
+   "illustrates": [
+    "c1"
+   ],
+   "spoken": "en",
+   "audio_tracks": [
+    "en"
+   ]
+  },
+  {
+   "id": "m7",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=rj4UI4Q3-Co",
+   "youtube_id": "rj4UI4Q3-Co",
+   "source_page": "https://www.youtube.com/watch?v=rj4UI4Q3-Co",
+   "source_name": "YouTube",
+   "credit": "Dose Stories",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about Koller's discovery in 1884 that a cocaine solution numbs the eye, and about the question of who deserves the credit.",
+   "illustrates": [
+    "c1"
+   ],
+   "spoken": "en",
+   "audio_tracks": [
+    "en"
+   ]
+  },
+  {
+   "id": "m8",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=Boxx72uodjk",
+   "youtube_id": "Boxx72uodjk",
+   "source_page": "https://www.youtube.com/watch?v=Boxx72uodjk",
+   "source_name": "YouTube",
+   "credit": "Doctissimo",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about Koller's demonstration in Vienna in 1884 that the surface of the eye can be made temporarily insensitive.",
+   "illustrates": [
+    "c1"
+   ],
+   "spoken": "fr",
+   "audio_tracks": [
+    "fr",
+    "en"
+   ]
+  },
+  {
+   "id": "m9",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=hut5SWMp41M",
+   "youtube_id": "hut5SWMp41M",
+   "source_page": "https://www.youtube.com/watch?v=hut5SWMp41M",
+   "source_name": "YouTube",
+   "credit": "Medical Archives",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about Freud's cocaine experiments and about Koller, who continued them and brought about local anesthesia in the eye.",
+   "illustrates": [
+    "c1"
+   ],
+   "spoken": "en",
+   "audio_tracks": [
+    "en"
+   ]
+  },
+  {
+   "id": "m10",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fypGQ3trfbs",
+   "youtube_id": "fypGQ3trfbs",
+   "source_page": "https://www.youtube.com/watch?v=fypGQ3trfbs",
+   "source_name": "YouTube",
+   "credit": "지식은 날리지 [Jisik is Knowledge]",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about cocaine and local anesthesia, and about the roles of Freud and Carl Koller.",
+   "illustrates": [],
+   "spoken": "ko",
+   "audio_tracks": [
+    "ko",
+    "en"
+   ]
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/H.%20Snellen%20Sr.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:H._Snellen_Sr.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johan Heinrich Neuman",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Oil portrait of Herman Snellen, the Dutch ophthalmologist under whom Koller studied, wearing an academic gown and decorations.",
+   "illustrates": [],
+   "date": "05-11-2008",
+   "width": 787,
+   "height": 1181,
+   "role": "related"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermansnellen.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Hermansnellen.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Published in Munich by J.F. Lehmann",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Photographic portrait within an oval of an elderly Herman Snellen, with a white mustache and decorations on his lapel.",
+   "illustrates": [],
+   "date": "Unknown da",
+   "width": 948,
+   "height": 1317,
+   "role": "related"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HUA-106487-Portret%20van%20professor%20Herman%20Snellen%20geboren%201834%20hoogleraar%20in%20de%20oogheelkunde%20aan%20de%20Utrechtse%20hogeschool%201877%201899%20overleden%201908%20Borstbeeld%20links%20.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:HUA-106487-Portret_van_professor_Herman_Snellen_geboren_1834_hoogleraar_in_de_oogheelkunde_aan_de_Utrechtse_hogeschool_1877_1899_overleden_1908_Borstbeeld_links_.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tilly, E.A., graficus",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Engraved portrait of Prof. H. Snellen, an ophthalmologist from Utrecht, within an elliptical frame.",
+   "illustrates": [],
+   "date": "between 1 ",
+   "width": 3157,
+   "height": 3917,
+   "role": "related"
+  },
+  {
+   "id": "m14",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret%20H.%20Snellen%2C%20hoogleraar%20Geneeskunde%20Utrecht%20en%20Rector%20Magnificus%2C%20RP-F-F25321.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Portret_H._Snellen%2C_hoogleraar_Geneeskunde_Utrecht_en_Rector_Magnificus%2C_RP-F-F25321.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Rijksmuseum",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "caption": "Old photograph of Herman Snellen standing in a suit, in the Utrecht students' almanac from 1892, with his signature.",
+   "illustrates": [],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "ca. 1891 -",
+   "width": 4204,
+   "height": 3240,
+   "role": "related"
+  }
+ ],
+ "check": {
+  "passed": true,
+  "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
+  "checked_at": "2026-12-09T21:40:22Z",
+  "counts": {
+   "confirmed": 59,
+   "not_confirmed": 0,
+   "deleted_sentences": 0,
+   "first_round_confirmed": 58,
+   "first_round_contradicted": 0,
+   "first_round_unverifiable": 0
+  },
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+ },
+ "meta": {
+  "run": "carl-koller-local-anesthesia-eye-surgery",
+  "pipeline": "scripts/museum/museum_line.py",
+  "models": {
+   "research": "sonnet-5-5",
+   "extract": "sonnet-5-5",
+   "media": "sonnet-5-5",
+   "write": "opus-5-5 medium",
+   "check": "opus-5-5 medium",
+   "fix": "opus-5-5 medium"
+  },
+  "source_quality": {
+   "sources": 7,
+   "wikipedia": 0,
+   "strong": 2,
+   "ok": false,
+   "warnings": [
+    "only 2 official/court/press/book sources"
+   ]
+  },
+  "settled": [
+   {
+    "box": "d2",
+    "question": "על איזו חיה נוסה הקוקאין?",
+    "url": "https://mcgill.ca/oss/node/1933",
+    "by": "settle 24.11"
+   }
+  ]
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "claude-opus-5-5",
+  "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
+  "checked_at": "2026-12-09T21:59:34Z",
+  "passed": true,
+  "items": 87,
+  "pairs_checked": 81,
+  "reused": 0,
+  "first_round_flagged": 0,
+  "still_flagged": 0,
+  "flagged": [],
+  "quote_translations": {}
+ }
+}

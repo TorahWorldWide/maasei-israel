@@ -174,7 +174,9 @@
     "m6",
     "m2",
     "m5",
-    "m9"
+    "m9",
+    "m17",
+    "m19"
    ],
    "disagreements": []
   },
@@ -423,7 +425,8 @@
     "m1",
     "m12",
     "m13",
-    "m15"
+    "m15",
+    "m18"
    ],
    "disagreements": []
   },
@@ -473,7 +476,7 @@
       ]
      },
      {
-      "text": "Trek, led by Henn Tan, filed a Singapore patent application on 21 February 2000, about a week before the German technology fair where it introduced the device.",
+      "text": "Trek, headed by Henn Tan, filed a patent application in Singapore on 21 February 2000, about a week before the tech fair in Germany where it introduced the device.",
       "claims": [
        "c55",
        "c-aud-20261127-1"
@@ -501,7 +504,7 @@
       ]
      },
      {
-      "text": "In the United Kingdom the argument failed: in 2006 the UK Patent Office revoked Trek's patent, and in 2008 the High Court dismissed its appeal.",
+      "text": "In Britain they were not persuaded: in 2006 the UK Patent Office revoked Trek's patent, and in 2008 the High Court dismissed its appeal.",
       "claims": [
        "c57",
        "c-aud-20261127-2"
@@ -1409,6 +1412,48 @@
    "width": 904,
    "height": 645,
    "role": "related"
+  },
+  {
+   "id": "m17",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=XgFdFzrsBRs",
+   "youtube_id": "XgFdFzrsBRs",
+   "source_page": "https://www.youtube.com/watch?v=XgFdFzrsBRs",
+   "source_name": "YouTube",
+   "credit": "Bar-Ilan University",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A lecture by Amir Ban, who according to the description brought the Disk-On-Key to the world, at Bar-Ilan University as part of the Department of Computer Science's \"Meeting the Industry\" series.",
+   "illustrates": []
+  },
+  {
+   "id": "m18",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=zcO5ztOALpE",
+   "youtube_id": "zcO5ztOALpE",
+   "source_page": "https://www.youtube.com/watch?v=zcO5ztOALpE",
+   "source_name": "YouTube",
+   "credit": "TEDx Talks",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A TEDxBGU talk by Dov Moran, in which he presents M-Systems, which was sold to SanDisk, as an example of innovation.",
+   "illustrates": []
+  },
+  {
+   "id": "m19",
+   "kind": "video",
+   "url": "https://www.youtube.com/watch?v=fUn8T2nC8f8",
+   "youtube_id": "fUn8T2nC8f8",
+   "source_page": "https://www.youtube.com/watch?v=fUn8T2nC8f8",
+   "source_name": "YouTube",
+   "credit": "Channel 10",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Channel 10 presents Dov Moran, one of Israel's high-tech pioneers and the inventor of the DiskOnKey, in an interview describing his path.",
+   "illustrates": []
   }
  ],
  "check": {
@@ -1456,10 +1501,10 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-27T14:54:36Z",
+  "checked_at": "2026-12-10T15:02:36Z",
   "passed": true,
-  "items": 108,
-  "pairs_checked": 2,
+  "items": 113,
+  "pairs_checked": 6,
   "reused": 105,
   "first_round_flagged": 0,
   "still_flagged": 0,

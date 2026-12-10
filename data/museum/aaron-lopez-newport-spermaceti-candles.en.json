@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "aaron-lopez-newport-spermaceti-candles",
- "deed": "Aaron Lopez founded a spermaceti candle factory in Newport and became the city's wealthiest resident",
+ "deed": "אהרן לופז הקים בניופורט מפעל נרות ספרמצטי והיה לתושב העשיר בעיר",
  "canonical_type": "single-inventor",
  "year": "1756",
  "title": "Aaron Lopez, a Jewish merchant in Newport, opened a spermaceti candle factory in 1756 and became the city's wealthiest man",
@@ -38,7 +38,8 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m6"
  ],
  "glance": [
   {
@@ -166,7 +167,7 @@
       ]
      },
      {
-      "text": "According to an article by Dr. Yitzchak Levine, quoting an archival reference page on the cjh.org website, one of Lopez's early ventures was participation in a consortium of Newport merchants for the manufacture of spermaceti candles.",
+      "text": "According to an article by Dr. Yitzhak Levine, which cites an archival finding aid on the cjh.org website, one of Lopez's early ventures was taking part in a consortium that several Newport merchants set up to manufacture spermaceti candles.",
       "claims": [
        "c3"
       ]
@@ -410,7 +411,11 @@
     ]
    ],
    "media": [
-    "m4"
+    "m4",
+    "m7",
+    "m8",
+    "m9",
+    "m10"
    ],
    "disagreements": [
     "d7",
@@ -1483,6 +1488,87 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Touro%20Synagogue%20and%20gardens.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Touro_Synagogue_and_gardens.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Zellner55",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "Touro Synagogue in Newport, whose construction in the early 1760s was supported by Lopez's funding, and the garden in front of it.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-05-09",
+   "width": 5344,
+   "height": 4008,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Touro%20Synagogue%2C%20Newport%2C%20Rhode%20Island.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Touro_Synagogue%2C_Newport%2C_Rhode_Island.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Kenneth C. Zirkel",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "The facade of Touro Synagogue in Newport, the synagogue whose construction was supported by Lopez.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-03",
+   "width": 3000,
+   "height": 2084,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%2C%20Arthur%20W.%20LeBoeuf%2C%20Photographer%2C%201937%20PULPIT%20AND%20GALLERY.%20-%20Touro%20Synagogue%2C%20Congregation%20Jeshuat%20Israel%2C%2085%20Touro%20Street%2C%20Newport%2C%20Newport%20HABS%20RI%2C3-NEWP%2C29-10.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey%2C_Arthur_W._LeBoeuf%2C_Photographer%2C_1937_PULPIT_AND_GALLERY._-_Touro_Synagogue%2C_Congregation_Jeshuat_Israel%2C_85_Touro_Street%2C_Newport%2C_Newport_HABS_RI%2C3-NEWP%2C29-10.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "The prayer hall of Touro Synagogue in an archival photograph from 1937: bimah, Torah ark and lamps.",
+   "illustrates": [],
+   "width": 4013,
+   "height": 5000,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Historic%20American%20Buildings%20Survey%2C%20June%2C%201971%20VIEW%20OF%20INTERIOR%20FROM%20WEST.%20-%20Touro%20Synagogue%2C%20Congregation%20Jeshuat%20Israel%2C%2085%20Touro%20Street%2C%20Newport%2C%20Newport%20County%2C%20RI%20HABS%20RI%2C3-NEWP%2C29-9.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey%2C_June%2C_1971_VIEW_OF_INTERIOR_FROM_WEST._-_Touro_Synagogue%2C_Congregation_Jeshuat_Israel%2C_85_Touro_Street%2C_Newport%2C_Newport_County%2C_RI_HABS_RI%2C3-NEWP%2C29-9.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jack Boucher",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "The interior of the synagogue in a photograph from 1971: columns, chandeliers and the Tablets of the Covenant above the Torah ark.",
+   "illustrates": [],
+   "width": 3631,
+   "height": 5000,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnificant%20Touro%20Synagogue%20large.6%2017%2015.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Magnificant_Touro_Synagogue_large.6_17_15.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "S.d.touro",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "A view from the gallery into the hall of Touro Synagogue: bimah, Torah ark and columns.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-05-14",
+   "width": 3600,
+   "height": 2962,
+   "role": "related"
   }
  ],
  "check": {
@@ -1531,12 +1617,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T03:32:03Z",
+  "checked_at": "2026-12-10T18:12:01Z",
   "passed": true,
-  "items": 124,
-  "pairs_checked": 7,
-  "reused": 117,
-  "first_round_flagged": 0,
+  "items": 129,
+  "pairs_checked": 6,
+  "reused": 123,
+  "first_round_flagged": 1,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {}

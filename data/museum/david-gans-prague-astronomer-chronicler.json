@@ -310,7 +310,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m10",
+    "m11",
+    "m13"
+   ],
    "disagreements": [
     "d1",
     "d2"
@@ -379,7 +383,9 @@
     ]
    ],
    "media": [
-    "m5"
+    "m5",
+    "m7",
+    "m8"
    ],
    "disagreements": []
   },
@@ -450,7 +456,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m12"
    ],
    "disagreements": []
   },
@@ -483,7 +490,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6"
    ],
    "disagreements": []
   },
@@ -1101,7 +1109,7 @@
     "c1"
    ],
    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "date": "9 May 2007",
+   "date": "2007-05-09",
    "width": 2048,
    "height": 1536
   },
@@ -1175,6 +1183,120 @@
    "illustrates": [
     "c15"
    ]
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsemakh%20David%20Frankfurt%201698.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tsemakh_David_Frankfurt_1698.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Gans, published 1698. David ben Shelomoh Gans, צמח דוד: דיזיז ספר צמח דוד איזט פון דעם לשון הקודש צום טייטשן איבר ",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "עמוד השער של \"צמח דוד\" בתרגום ליידיש-גרמנית, פרנקפורט 1698.",
+   "illustrates": [],
+   "date": "2021-08-25",
+   "width": 2000,
+   "height": 2575,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Astronom%20Tixo%20Brage%20%C2%ABosmon%20saroyi%C2%BBda.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Astronom_Tixo_Brage_%C2%ABosmon_saroyi%C2%BBda.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Mrjavokh1r",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "תחריט של המצפה של טיכו ברהה: אסטרונום מצביע בכיוון השמיים לצד רביע ענק, ומסביבו עוזרים.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-07",
+   "width": 1364,
+   "height": 1902,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brahe%20Stellaeburgi%20Orthographia%201598.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Brahe_Stellaeburgi_Orthographia_1598.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tycho Brahe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "תכנית ואיור צבעוני של מצפה הכוכבים \"שטיירנבורג\" של ברהה, מתוך ספרו משנת 1598.",
+   "illustrates": [],
+   "date": "1598",
+   "width": 2643,
+   "height": 3609,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragmenty%20domu%20Tychona%20Brahe.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Fragmenty_domu_Tychona_Brahe.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "ZSimonova",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "שרידי הבית של טיכו ברהה בגן בית ספר בפראג.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-11-16",
+   "width": 1180,
+   "height": 885,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20de%20Gheyn%20Ii%20-%20Portrait%20of%20Tycho%20Brahe%2C%20astronomer%20%28without%20a%20hat%29%20-%20Google%20Art%20Project.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Jacques_de_Gheyn_Ii_-_Portrait_of_Tycho_Brahe%2C_astronomer_%28without_a_hat%29_-_Google_Art_Project.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Jacques de Gheyn II",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "תחריט דיוקן של טיכו ברהה בגיל 40, מוקף סמלי משפחות אצולה.",
+   "illustrates": [],
+   "date": "1585",
+   "width": 1727,
+   "height": 2401,
+   "role": "related"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Johannes-kepler-tabulae-rudolphinae-google-arts-culture.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Johannes Kepler",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "עמוד השער של \"לוחות רודולף\" של קפלר: טיכו ברהה, קופרניקוס ואסטרונומים נוספים תחת כיפה.",
+   "illustrates": [],
+   "date": "1627",
+   "width": 3992,
+   "height": 5880,
+   "role": "related"
+  },
+  {
+   "id": "m13",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thorald%20L%C3%A6ss%C3%B8e%2C%20Udsigt%20ved%20Tycho%20Brahes%20observatorium%20i%20Prag%2C%20%2C%20KMS4365%2C%20Statens%20Museum%20for%20Kunst.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Thorald_L%C3%A6ss%C3%B8e%2C_Udsigt_ved_Tycho_Brahes_observatorium_i_Prag%2C_%2C_KMS4365%2C_Statens_Museum_for_Kunst.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Thorald Læssøe",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "ציור של נוף מהמקום שבו פעל המצפה של טיכו ברהה בפראג, עם מגדל הטירה ומרפסת עמודים.",
+   "illustrates": [],
+   "date": "1831",
+   "width": 1600,
+   "height": 1154,
+   "role": "related"
   }
  ],
  "check": {

@@ -7,11 +7,10 @@
  "title": "פרופ' מרסל מכלוף מהטכניון פיתחה \"ננו-גוסטס\" שמובילים טיפול ישירות אל תאי הסרטן",
  "trailer": [
   {
-   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
+   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי, ולפי טיימס אוף ישראל היא דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
    "claims": [
     "c7",
-    "c9",
-    "c-aud-20261129-1"
+    "c9"
    ]
   },
   {
@@ -41,7 +40,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m6"
+ ],
  "glance": [
   {
    "label": "ממציאה",
@@ -195,10 +196,9 @@
    "paragraphs": [
     [
      {
-      "text": "לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
+      "text": "לפי הכתבה, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
       "claims": [
-       "c36",
-       "c-aud-20261129-1"
+       "c36"
       ]
      },
      {
@@ -390,7 +390,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ],
    "disagreements": [
     "d1"
@@ -488,7 +489,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7"
+   ],
    "disagreements": []
   },
   {
@@ -1096,24 +1099,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
-   "source": "src4",
-   "quote": "Machluf began the research that led to NanoGhost in 2010 in her Technion lab",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
-   "source": "src2",
-   "quote": "one of the leading bioengineers in Israel and the faculty dean of Biotechnology & Food Engineering at the Technion-Israel Institute of Technology",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1286,6 +1271,57 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcelle%20Machluf%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcelle_Machluf_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "פרופ' מרסל מכלוף במשרדה, ברקע מדפי ספרים על הנדסה ביוכימית.",
+   "illustrates": [],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-12",
+   "width": 3264,
+   "height": 2448,
+   "role": "deed"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A2%D7%A0%D7%A7%D7%AA%20%D7%90%D7%95%D7%AA%20%D7%90%D7%99%D7%99%D7%A1%D7%A3%20%D7%A4%D7%A8%D7%95%D7%A4%27%20%D7%9E%D7%97%D7%9C%D7%95%D7%A3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A2%D7%A0%D7%A7%D7%AA_%D7%90%D7%95%D7%AA_%D7%90%D7%99%D7%99%D7%A1%D7%A3_%D7%A4%D7%A8%D7%95%D7%A4%27_%D7%9E%D7%97%D7%9C%D7%95%D7%A3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ofer Amram (עופר עמרם)",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "פרופ' מרסל מכלוף מקבלת אות הוקרה בערב התרמה של קרן אייסף.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-05",
+   "width": 3960,
+   "height": 2640,
+   "role": "deed"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Institute%20of%20Technology.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Institute_of_Technology.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Taodao111",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "חוקרת במעבדה בטכניון מעבירה נוזל בפיפטה, ליד מערך אופטי.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2016-08-01",
+   "width": 3456,
+   "height": 5184,
+   "role": "related"
   }
  ],
  "check": {

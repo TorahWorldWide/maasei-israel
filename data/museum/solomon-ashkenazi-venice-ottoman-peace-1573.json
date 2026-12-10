@@ -38,7 +38,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m7"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -231,7 +233,8 @@
    "media": [
     "m2",
     "m3",
-    "m5"
+    "m5",
+    "m8"
    ],
    "disagreements": []
   },
@@ -1283,6 +1286,38 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmed%20Sokolovi%C4%87%20%28ca%201505-1579%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mehmed_Sokolovi%C4%87_%28ca_1505-1579%29.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganzfigur mit Turban u. Stab. Kupferstich von Dominicus Custos n. Giovanni Battista Fontana aus: Jacob Schrenck von Notz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "תחריט של הווזיר הגדול מהמט סוקולו, שאליו הועברה בקשת השלום של ונציה.",
+   "illustrates": [],
+   "date": "1603",
+   "width": 1273,
+   "height": 1881,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sokollu%20Mehmed%20Pasha%20%28detail%29%20exploring%20the%20surroundings%20of%20Szigetv%C3%A1r%3B%20N%C3%BCzhet%2C%20fol.%2022a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sokollu_Mehmed_Pasha_%28detail%29_exploring_the_surroundings_of_Szigetv%C3%A1r%3B_N%C3%BCzhet%2C_fol._22a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "1568-69 artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מהמט סוקולו על סוס בציור עות'מאני מהמאה ה-16.",
+   "illustrates": [],
+   "date": "1568",
+   "width": 976,
+   "height": 1360,
+   "role": "related"
   }
  ],
  "check": {

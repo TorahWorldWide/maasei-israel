@@ -121,7 +121,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m5"
+   ],
    "disagreements": [
     "d2"
    ]
@@ -1032,10 +1034,10 @@
    "source_page": "https://www.youtube.com/watch?v=prN8e8lnYmQ",
    "source_name": "YouTube",
    "credit": "Tête en l'air",
-   "licence": "YouTube, embed only (standard YouTube licence)",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
    "licence_url": "https://www.youtube.com/static?template=terms",
    "hosting": "embed",
-   "caption": "A French demonstration, on a computer model, of how to use an astrolabe-quadrant. The opening explains that it was invented by Profatius, a man of Montpellier, in the 13th century.",
+   "caption": "A demonstration in French, on a computer model, of using a quadrant-astrolabe. The opening explains that it was invented by Profatius, a man of Montpellier, in the 13th century.",
    "illustrates": [],
    "spoken": "fr",
    "audio_tracks": [
@@ -1050,15 +1052,32 @@
    "source_page": "https://www.youtube.com/watch?v=NWGfXS2fOMQ",
    "source_name": "YouTube",
    "credit": "Voces de Sefarad",
-   "licence": "YouTube, embed only (standard YouTube licence)",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
    "licence_url": "https://www.youtube.com/static?template=terms",
    "hosting": "embed",
-   "caption": "A short Spanish video about the Jewish sages of Provence and Catalonia that mentions Jacob ben Machir's quadrant.",
+   "caption": "A short video in Spanish about the Jewish sages of Provence and Catalonia, which mentions the quadrant of Jacob ben Makhir.",
    "illustrates": [],
    "spoken": "es",
    "audio_tracks": [
     "es"
    ]
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yehuda%20ibn%20Tibon%20-%20DSC%202488.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Yehuda_ibn_Tibon_-_DSC_2488.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Juanje 2712",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "The bronze statue of Judah ibn Tibbon in Granada, and the inscription \"Patriarch of the Translators\" on the pedestal.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-06-08",
+   "width": 1665,
+   "height": 2501,
+   "role": "related"
   }
  ],
  "check": {
@@ -1102,12 +1121,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T04:28:13Z",
+  "checked_at": "2026-12-10T20:04:56Z",
   "passed": true,
-  "items": 83,
-  "pairs_checked": 9,
-  "reused": 74,
-  "first_round_flagged": 1,
+  "items": 86,
+  "pairs_checked": 3,
+  "reused": 83,
+  "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {}

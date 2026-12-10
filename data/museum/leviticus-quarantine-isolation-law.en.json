@@ -3,7 +3,7 @@
  "slug": "leviticus-quarantine-isolation-law",
  "deed": "ספר ויקרא קבע בידוד של חולה נגע — הסגר של שבעה ימים ומושב בדד מחוץ למחנה",
  "canonical_type": "idea-that-changed",
- "year": "ימי המקרא",
+ "year": "Biblical times",
  "title": "Leviticus ruled: the priest examines a suspected affliction, isolates for seven days, and the afflicted person lives outside the camp",
  "trailer": [
   {
@@ -116,7 +116,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ],
    "disagreements": []
   },
@@ -356,7 +357,7 @@
     ],
     [
      {
-      "text": "According to II Chronicles 26, King Uzziah was a leper until the day of his death, and lived in an isolated house.",
+      "text": "According to Second Chronicles, chapter twenty-six, King Uzziah was a leper until the day of his death, and lived in isolated quarters.",
       "claims": [
        "c35",
        "c-aud-20261129-1"
@@ -434,7 +435,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m10"
+   ],
    "disagreements": []
   }
  ],
@@ -977,6 +980,38 @@
     "pl",
     "ja"
    ]
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J.%20L.%20M.%20Alibert%2C%20Description%20des%20maladies%20Wellcome%20L0020972.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J._L._M._Alibert%2C_Description_des_maladies_Wellcome_L0020972.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "A colored drawing of the face of a person with leprosy, from a French medical book from the early 19th century.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1130,
+   "height": 1678,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lepers%20Begging%20in%20Old%20Cairo%20%28n.d.%29%20-%20front%20-%20TIMEA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lepers_Begging_in_Old_Cairo_%28n.d.%29_-_front_-_TIMEA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown authorUnknown author",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "caption": "A colored stereoscopic photograph of people with leprosy begging in Old Cairo.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 1024,
+   "height": 554,
+   "role": "related"
   }
  ],
  "check": {
@@ -1020,12 +1055,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T04:36:04Z",
+  "checked_at": "2026-12-10T21:51:38Z",
   "passed": true,
-  "items": 111,
-  "pairs_checked": 3,
-  "reused": 108,
-  "first_round_flagged": 0,
+  "items": 114,
+  "pairs_checked": 4,
+  "reused": 110,
+  "first_round_flagged": 1,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {

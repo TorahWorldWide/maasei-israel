@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-zacuto-almanach-perpetuum",
- "deed": "Abraham Zacuto's astronomical tables, which guided the Portuguese explorers, were published in Leiria in a Latin translation.",
+ "deed": "אברהם זכות פרסם בליריה את לוחות הכוכבים שהדריכו את מגלי הארצות הפורטוגזים",
  "canonical_type": "scientific-discovery",
  "year": "1473",
  "title": "Abraham Zacuto wrote astronomical tables in Hebrew, and the navigation tables for Vasco da Gama's voyage were computed with them",
@@ -49,7 +49,8 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m7"
  ],
  "glance": [
   {
@@ -147,7 +148,8 @@
    ],
    "media": [
     "m2",
-    "m4"
+    "m4",
+    "m8"
    ],
    "disagreements": [
     "d1",
@@ -355,7 +357,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m11"
    ],
    "disagreements": [
     "d4"
@@ -368,11 +371,9 @@
    "paragraphs": [
     [
      {
-      "text": "According to the Cervantes catalogue, the book was printed by Abraham ben Samuel d'Ortas.",
+      "text": "The book was printed by Abraham ben Samuel d'Ortas.",
       "claims": [
-       "c2",
-       "c-aud-20261129-1",
-       "c-aud-20261129-2"
+       "c2"
       ]
      },
      {
@@ -415,8 +416,7 @@
     "m1"
    ],
    "disagreements": [
-    "d5",
-    "d9001"
+    "d5"
    ]
   },
   {
@@ -544,7 +544,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m9",
+    "m10"
+   ],
    "disagreements": []
   },
   {
@@ -705,24 +708,6 @@
      "says": "The Spanish Biographical Dictionary: three versions, two with the rules in Latin and one in Castilian",
      "claims": [
       "c56"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9001",
-   "question": "Who printed the book in Leiria?",
-   "versions": [
-    {
-     "says": "Cervantes catalogue: Abraham ben Samuel d'Ortas",
-     "claims": [
-      "c-aud-20261129-1"
-     ]
-    },
-    {
-     "says": "Spanish Biographical Dictionary: S. d'Ortas",
-     "claims": [
-      "c-aud-20261129-2"
      ]
     }
    ]
@@ -1210,24 +1195,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס",
-   "source": "src5",
-   "quote": "Ortas, Abraham ben Samuel d', activo 1492-1496 (impresor)",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261129-2",
-   "text": "המילון הביוגרפי הספרדי: S. d'Ortas",
-   "source": "src4",
-   "quote": "una en castellano en Leiría por S. d’Ortas",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1385,6 +1352,87 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Zacut%20%28MUNCYT%2C%20Eulogia%20Merle%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Zacut_%28MUNCYT%2C_Eulogia_Merle%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eulogia Merle",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "A modern painted portrait of Abraham Zacuto.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-09-05",
+   "width": 4062,
+   "height": 4724,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/68332-Salamanca%20%2848559328117%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:68332-Salamanca_%2848559328117%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "xiquinhosilva from Cacau",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "The Abraham Zacuto Library building in Salamanca, his birthplace.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-11-17",
+   "width": 3000,
+   "height": 1882,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/47%20-%20Viajes%20de%20Vasco%20da%20Gama.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:47_-_Viajes_de_Vasco_da_Gama.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Editorial Miguel A. Salvatella",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "A map of Vasco da Gama's voyages around Africa to India.",
+   "illustrates": [],
+   "date": "1943",
+   "width": 1919,
+   "height": 1306,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D.%20Vasco%20da%20Gama%20%28Livro%20de%20Lisuarte%20de%20Abreu%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D._Vasco_da_Gama_%28Livro_de_Lisuarte_de_Abreu%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lisuarte de Abreu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "A portrait of Vasco da Gama from a 16th-century manuscript.",
+   "illustrates": [],
+   "date": "1560",
+   "width": 1512,
+   "height": 2242,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Portugiesenzeit%20%28Strandes%29%20017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Portugiesenzeit_%28Strandes%29_017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Justus Strandes (1859–1930)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "An illustration of the ships of Vasco da Gama's expedition.",
+   "illustrates": [],
+   "width": 1800,
+   "height": 1179,
+   "role": "related"
   }
  ],
  "check": {
@@ -1425,11 +1473,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T02:45:41Z",
+  "checked_at": "2026-12-10T18:56:50Z",
   "passed": true,
-  "items": 113,
-  "pairs_checked": 2,
-  "reused": 111,
+  "items": 118,
+  "pairs_checked": 5,
+  "reused": 113,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],

@@ -152,7 +152,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m5",
+    "m6",
+    "m7"
+   ],
    "disagreements": []
   },
   {
@@ -860,7 +864,7 @@
    "hosting": "hotlink",
    "caption": "דף מכתב יד עברי שכותרתו \"מאמר ערך החלוף\" ושורתו הראשונה פותחת במילים \"אמר עמנואל בן יעקב\".",
    "illustrates": [],
-   "date": "between 14",
+   "date": "1401",
    "width": 3476,
    "height": 5043
   },
@@ -924,6 +928,55 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarascon%20Church34.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarascon_Church34.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gortyna",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "כנסיית סנטה־מרת ומרכז העיר טרסקון, מבט מגג הטירה.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-14",
+   "width": 3072,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarascon%20fromRoof%20of%20the%20Castle.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarascon_fromRoof_of_the_Castle.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gortyna",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "גגות העיר העתיקה של טרסקון שבדרום צרפת, העיר שבה חי בונפיל.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-14",
+   "width": 3072,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChateauTerasconProv.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChateauTerasconProv.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "K.Weise",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "טירת המלך רנה בטרסקון, מעוז מימי הביניים בעיר שבה חי בונפיל.",
+   "illustrates": [],
+   "width": 3488,
+   "height": 2616,
+   "role": "related"
   }
  ],
  "check": {

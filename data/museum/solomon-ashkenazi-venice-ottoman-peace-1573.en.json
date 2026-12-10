@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "solomon-ashkenazi-venice-ottoman-peace-1573",
- "deed": "Solomon Ashkenazi, a Jewish physician, conducted the peace negotiations between the Ottomans and Venice",
+ "deed": "שלמה אשכנזי, רופא יהודי, תיווך במשא ומתן לשלום בין העות'מאנים לוונציה",
  "canonical_type": "individual-heroism",
  "year": "1570",
  "title": "Solomon Ashkenazi, a Jewish physician from Udine, secretly mediated the peace between the Ottomans and Venice in 1573",
@@ -38,7 +38,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m7"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -194,7 +196,7 @@
       ]
      },
      {
-      "text": "On 18 December 1571 the Venetian Senate decided to expel the Jews from the city after two years, but in 1573 the expulsion decree was revoked.",
+      "text": "On December 18, 1571, the Venetian Senate decided to expel the Jews from the city at the end of two years, but in 1573 the expulsion order was revoked.",
       "claims": [
        "c53",
        "c-aud-20261128-1"
@@ -231,7 +233,8 @@
    "media": [
     "m2",
     "m3",
-    "m5"
+    "m5",
+    "m8"
    ],
    "disagreements": []
   },
@@ -1283,6 +1286,38 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehmed%20Sokolovi%C4%87%20%28ca%201505-1579%29.png?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Mehmed_Sokolovi%C4%87_%28ca_1505-1579%29.png",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ganzfigur mit Turban u. Stab. Kupferstich von Dominicus Custos n. Giovanni Battista Fontana aus: Jacob Schrenck von Notz",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "An engraving of the Grand Vizier Mehmed Sokollu, to whom Venice's request for peace was passed on.",
+   "illustrates": [],
+   "date": "1603",
+   "width": 1273,
+   "height": 1881,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sokollu%20Mehmed%20Pasha%20%28detail%29%20exploring%20the%20surroundings%20of%20Szigetv%C3%A1r%3B%20N%C3%BCzhet%2C%20fol.%2022a.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sokollu_Mehmed_Pasha_%28detail%29_exploring_the_surroundings_of_Szigetv%C3%A1r%3B_N%C3%BCzhet%2C_fol._22a.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "1568-69 artist",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Mehmed Sokollu on a horse in a 16th-century Ottoman painting.",
+   "illustrates": [],
+   "date": "1568",
+   "width": 976,
+   "height": 1360,
+   "role": "related"
   }
  ],
  "check": {
@@ -1325,12 +1360,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T04:26:01Z",
+  "checked_at": "2026-12-10T18:06:01Z",
   "passed": true,
-  "items": 110,
-  "pairs_checked": 2,
-  "reused": 108,
-  "first_round_flagged": 1,
+  "items": 112,
+  "pairs_checked": 3,
+  "reused": 109,
+  "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {}

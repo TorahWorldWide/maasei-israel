@@ -116,7 +116,8 @@
     ]
    ],
    "media": [
-    "m1"
+    "m1",
+    "m8"
    ],
    "disagreements": []
   },
@@ -434,7 +435,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m10"
+   ],
    "disagreements": []
   }
  ],
@@ -977,6 +980,38 @@
     "pl",
     "ja"
    ]
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/J.%20L.%20M.%20Alibert%2C%20Description%20des%20maladies%20Wellcome%20L0020972.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:J._L._M._Alibert%2C_Description_des_maladies_Wellcome_L0020972.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "לא צוין",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "ציור צבוע של פני חולה בצרעת מתוך ספר רפואי צרפתי מראשית המאה ה-19.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "width": 1130,
+   "height": 1678,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lepers%20Begging%20in%20Old%20Cairo%20%28n.d.%29%20-%20front%20-%20TIMEA.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lepers_Begging_in_Old_Cairo_%28n.d.%29_-_front_-_TIMEA.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown authorUnknown author",
+   "licence": "CC BY-SA 2.5",
+   "hosting": "hotlink",
+   "caption": "צילום סטריאוסקופי צבוע של חולי צרעת מקבצים נדבות בקהיר העתיקה.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "width": 1024,
+   "height": 554,
+   "role": "related"
   }
  ],
  "check": {

@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-zacuto-almanach-perpetuum",
- "deed": "לוחות הכוכבים של אברהם זקות, שהדריכו את מגלי הארצות הפורטוגזים, יצאו לאור בליריה בתרגום ללטינית",
+ "deed": "אברהם זכות פרסם בליריה את לוחות הכוכבים שהדריכו את מגלי הארצות הפורטוגזים",
  "canonical_type": "scientific-discovery",
  "year": "1473",
  "title": "אברהם זקות כתב לוחות כוכבים בעברית, ובעזרתם חושבו לוחות הניווט למסע ואסקו דה גמה",
@@ -49,7 +49,8 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m7"
  ],
  "glance": [
   {
@@ -147,7 +148,8 @@
    ],
    "media": [
     "m2",
-    "m4"
+    "m4",
+    "m8"
    ],
    "disagreements": [
     "d1",
@@ -355,7 +357,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m11"
    ],
    "disagreements": [
     "d4"
@@ -368,11 +371,9 @@
    "paragraphs": [
     [
      {
-      "text": "לפי קטלוג סרוונטס, את הספר הדפיס אברהם בן שמואל ד'אורטאס.",
+      "text": "את הספר הדפיס אברהם בן שמואל ד'אורטאס.",
       "claims": [
-       "c2",
-       "c-aud-20261129-1",
-       "c-aud-20261129-2"
+       "c2"
       ]
      },
      {
@@ -415,8 +416,7 @@
     "m1"
    ],
    "disagreements": [
-    "d5",
-    "d9001"
+    "d5"
    ]
   },
   {
@@ -544,7 +544,10 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m9",
+    "m10"
+   ],
    "disagreements": []
   },
   {
@@ -705,24 +708,6 @@
      "says": "המילון הביוגרפי הספרדי: שלוש גרסאות, שתיים עם הכללים בלטינית ואחת בקסטיליאנית",
      "claims": [
       "c56"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9001",
-   "question": "מי הדפיס את הספר בליריה?",
-   "versions": [
-    {
-     "says": "קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס",
-     "claims": [
-      "c-aud-20261129-1"
-     ]
-    },
-    {
-     "says": "המילון הביוגרפי הספרדי: S. d'Ortas",
-     "claims": [
-      "c-aud-20261129-2"
      ]
     }
    ]
@@ -1210,24 +1195,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "קטלוג סרוונטס: אברהם בן שמואל ד'אורטאס",
-   "source": "src5",
-   "quote": "Ortas, Abraham ben Samuel d', activo 1492-1496 (impresor)",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261129-2",
-   "text": "המילון הביוגרפי הספרדי: S. d'Ortas",
-   "source": "src4",
-   "quote": "una en castellano en Leiría por S. d’Ortas",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1385,6 +1352,87 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Zacut%20%28MUNCYT%2C%20Eulogia%20Merle%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Abraham_Zacut_%28MUNCYT%2C_Eulogia_Merle%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Eulogia Merle",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "דיוקן מצויר מודרני של אברהם זקות.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2011-09-05",
+   "width": 4062,
+   "height": 4724,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/68332-Salamanca%20%2848559328117%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:68332-Salamanca_%2848559328117%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "xiquinhosilva from Cacau",
+   "licence": "CC BY 2.0",
+   "hosting": "hotlink",
+   "caption": "בניין ספריית אברהם זקות בסלמנקה, עיר הולדתו.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2018-11-17",
+   "width": 3000,
+   "height": 1882,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/47%20-%20Viajes%20de%20Vasco%20da%20Gama.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:47_-_Viajes_de_Vasco_da_Gama.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Editorial Miguel A. Salvatella",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מפה של מסעות ואסקו דה גמה סביב אפריקה להודו.",
+   "illustrates": [],
+   "date": "1943",
+   "width": 1919,
+   "height": 1306,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/D.%20Vasco%20da%20Gama%20%28Livro%20de%20Lisuarte%20de%20Abreu%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:D._Vasco_da_Gama_%28Livro_de_Lisuarte_de_Abreu%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Lisuarte de Abreu",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "דיוקן ואסקו דה גמה מכתב יד מהמאה ה-16.",
+   "illustrates": [],
+   "date": "1560",
+   "width": 1512,
+   "height": 2242,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Die%20Portugiesenzeit%20%28Strandes%29%20017.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Die_Portugiesenzeit_%28Strandes%29_017.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Justus Strandes (1859–1930)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "איור של ספינות המשלחת של ואסקו דה גמה.",
+   "illustrates": [],
+   "width": 1800,
+   "height": 1179,
+   "role": "related"
   }
  ],
  "check": {

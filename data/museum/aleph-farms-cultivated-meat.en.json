@@ -238,7 +238,7 @@
     ],
     [
      {
-      "text": "According to a Ministry of Health guideline, the product that the applicants chose to call \"a thin cut from bovine cell culture\" is a new food product containing a plant component derived from soy together with cells derived from cattle, grown under cell culture conditions.",
+      "text": "According to the Ministry of Health's guidance, the product that the applicants chose to call \"thin cut from bovine cell culture\" is a novel food product containing a plant component derived from soy together with cells derived from cattle, grown under cell culture conditions.",
       "claims": [
        "c1"
       ]
@@ -250,7 +250,7 @@
       ]
      },
      {
-      "text": "Toubia told Globes that the product is unique among the approved products, because it is a beef product with the texture of a steak, made from cells that were not genetically modified.",
+      "text": "Toubia told Globes that the product is unique among the approved products, because it is a beef product with the texture of a steak, from cells that were not genetically modified.",
       "claims": [
        "c20"
       ]
@@ -362,14 +362,14 @@
       ]
      },
      {
-      "text": "According to Rabbi Lau, if cultivated meat is marketed as meat or as meat products, and particularly if it resembles meat in its taste and smell, there is reason to be stringent and to define it as kosher but not as pareve with regard to mixing it, cooking it and eating it with dairy products.",
+      "text": "According to Rabbi Lau, if the cultivated meat is marketed as meat or as meat products, and especially if it is similar to meat in its taste and smell, there is room to be stringent and define it as kosher but not as pareve with regard to mixing it, cooking it and eating it with dairy products.",
       "claims": [
        "c41",
        "c-aud-20261129-2"
       ]
      },
      {
-      "text": "But the core of his ruling, according to ynet, was that cultivated meat not produced from the flesh of an existing animal is \"kosher pareve\" and is not considered meat, and should be treated like a plant-based product.",
+      "text": "But the main point of his ruling, according to ynet, was that cultivated meat that was not produced from the meat of an existing animal is \"kosher pareve\" and is not considered meat, and should be treated like a plant-based product.",
       "claims": [
        "c41",
        "c-aud-20261129-1"
@@ -484,7 +484,7 @@
       ]
      },
      {
-      "text": "According to GFI Israel, in 2022, 454 million dollars were invested in Israeli companies in the alternative protein field, about 15% of investments worldwide.",
+      "text": "According to GFI Israel, in 2022 $454 million were invested in Israeli companies in the alternative protein field, about 15% of investments worldwide.",
       "claims": [
        "c38"
       ]
@@ -616,7 +616,7 @@
       ]
      },
      {
-      "text": "According to Toubia, an independent techno-economic analysis projects a production cost of $6.45 per pound and a 47% gross margin, at a price identical to conventional beef.",
+      "text": "According to Toubia, an independent techno-economic analysis projects a production cost of $6.45 per pound and a gross margin of 47%, at a price equal to conventional beef.",
       "claims": [
        "c77",
        "c-aud-20261128-1"
@@ -1522,12 +1522,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T02:23:07Z",
+  "checked_at": "2026-12-10T18:45:48Z",
   "passed": true,
-  "items": 136,
-  "pairs_checked": 2,
-  "reused": 134,
-  "first_round_flagged": 1,
+  "items": 138,
+  "pairs_checked": 8,
+  "reused": 130,
+  "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {
@@ -1546,7 +1546,9 @@
    "c54": "The cultured meat in the final product usually does not reach half the amount of the material",
    "c55": "For at least the coming decade we will not be able to consume a cut that is 100% cultured meat",
    "c51": "We recently published here in \"Israel Hayom\" that Italy banned the use of cultured food",
-   "c44": "The Israeli food-tech company Aleph Farms announced yesterday (Wednesday) that it had received a first-of-its-kind regulatory approval from the Health Ministry"
+   "c44": "The Israeli food-tech company Aleph Farms announced yesterday (Wednesday) that it had received a first-of-its-kind regulatory approval from the Health Ministry",
+   "c-aud-20261129-2": "There is room to be stringent and to define it as kosher but not as a pareve product with regard to mixing it, cooking it and eating it with dairy products",
+   "c-aud-20261129-1": "and is not considered meat, so it should be treated like a plant-based product"
   }
  }
 }

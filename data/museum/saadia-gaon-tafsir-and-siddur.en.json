@@ -1,13 +1,13 @@
 {
  "schema": "maasei-museum/1",
  "slug": "saadia-gaon-tafsir-and-siddur",
- "deed": "Saadia Gaon translated the Torah into Arabic and composed a prayer book",
+ "deed": "רב סעדיה גאון תרגם את התורה לערבית וחיבר סידור תפילה",
  "canonical_type": "historical-figure",
- "year": "בקירוב 918",
+ "year": "c. 918",
  "title": "Saadia Gaon translated the Torah into Arabic and composed a prayer book, and his translation spread among the Jewish communities of the East",
  "trailer": [
   {
-   "text": "According to the Jewish Encyclopedia, he was born in Egypt and in his twenty-third year left it to settle in the Land of Israel; he later came to Babylonia, in Eliezer Schlossberg's words the center of Jewish creativity in those days.",
+   "text": "According to the Jewish Encyclopedia, he was born in Egypt, and in his twenty-third year he left it to settle in the Land of Israel; later he reached Babylonia, the center of Jewish creativity in those days, in the words of Eliezer Schlossberg.",
    "claims": [
     "c1",
     "c10",
@@ -100,7 +100,7 @@
     ],
     [
      {
-      "text": "According to Eliezer Schlossberg, he left Egypt for unknown reasons and turned to Babylonia; according to the Jewish Encyclopedia, he first went to settle in the Land of Israel.",
+      "text": "According to Eliezer Schlossberg, he left Egypt for unknown reasons and headed for Babylonia; according to the Jewish Encyclopedia, he first went to settle in the Land of Israel.",
       "claims": [
        "c10",
        "c-aud-20261129-3"
@@ -395,7 +395,7 @@
     ],
     [
      {
-      "text": "According to the Jewish Encyclopedia, Saadia himself declared that within a century and a half Karaism had become deeply rooted, and that Rabbinic Judaism, whose heads, the academies of Babylonia, had begun to lose their importance, was in danger of being overwhelmed by Karaite propaganda.",
+      "text": "According to the Jewish Encyclopedia, Saadia himself said that within a hundred and fifty years Karaism had become deeply rooted, and that rabbinical Judaism, whose heads, the academies of Babylonia, had begun to lose their standing, was in danger of being overwhelmed by Karaite propaganda.",
       "claims": [
        "c52",
        "c-aud-20261129-1"
@@ -555,7 +555,7 @@
      ]
     },
     {
-     "says": "Stanford Encyclopedia of Philosophy: he was probably born in 882, so he was about sixty when he died",
+     "says": "Stanford Encyclopedia of Philosophy: he was probably born in 882, and so died at about sixty",
      "claims": [
       "c-aud-20261128-2"
      ]
@@ -564,7 +564,7 @@
   },
   {
    "id": "d9005",
-   "question": "In what year did Saadia compose the Egron?",
+   "question": "In what year did Saadia Gaon compose the \"Egron\"?",
    "versions": [
     {
      "says": "Jewish Encyclopedia: in 913, in his twentieth year",
@@ -582,7 +582,7 @@
   },
   {
    "id": "d9006",
-   "question": "When was Saadia's Torah translation composed?",
+   "question": "When was Rasag's translation of the Torah composed?",
    "versions": [
     {
      "says": "Sefaria: approximately between 918 and 942",
@@ -1260,7 +1260,7 @@
    "credit": "Francesco Bini",
    "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
-   "caption": "An open Arabic manuscript, with psalm headings in prominent Arabic script: an Arabic Bible of 1584–1585 from the collections of the Bibliothèque nationale de France, which lists Saadia Gaon among its translators.",
+   "caption": "An open Arabic manuscript, with psalm headings in prominent Arabic script: a Bible in Arabic from 1584–1585 in the collections of the National Library of France, which the library counts Saadia Gaon among its translators.",
    "illustrates": [
     "c26"
    ],
@@ -1427,11 +1427,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T05:24:50Z",
+  "checked_at": "2026-12-10T21:49:02Z",
   "passed": true,
-  "items": 104,
-  "pairs_checked": 1,
-  "reused": 102,
+  "items": 115,
+  "pairs_checked": 11,
+  "reused": 104,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
@@ -1441,7 +1441,8 @@
    "c30": "We know of translations made before his time, and fragments of them have even been published in recent years",
    "c60": "By this act Rav Saadia gave legitimacy to the use of Arabic within Jewish poetry and liturgy",
    "c-aud-20261128-6": "918 – 942 CE, approximately",
-   "c202611291": "In 928 he was appointed head of the Sura yeshiva"
+   "c202611291": "In 928 he was appointed head of the Sura yeshiva",
+   "c-aud-20261128-5": "918 – 942 CE, approximately"
   }
  }
 }

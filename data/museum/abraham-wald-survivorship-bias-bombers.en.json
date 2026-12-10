@@ -1,7 +1,7 @@
 {
  "schema": "maasei-museum/1",
  "slug": "abraham-wald-survivorship-bias-bombers",
- "deed": "The mathematician Abraham Wald develops a method for estimating the vulnerability of bombers from the damage to the aircraft that survived",
+ "deed": "המתמטיקאי אברהם וולד מפתח שיטה להערכת פגיעוּת המפציצים מתוך הנזק במטוסים ששרדו",
  "canonical_type": "idea-that-changed",
  "year": "1943",
  "title": "Abraham Wald concluded the most damaged planes don't return; per Vintage Aviation News, the army began increasing armor on vulnerable areas",
@@ -207,7 +207,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m9"
    ],
    "disagreements": [
     "d1"
@@ -276,7 +277,8 @@
    ],
    "media": [
     "m6",
-    "m5"
+    "m5",
+    "m8"
    ],
    "disagreements": []
   },
@@ -458,7 +460,12 @@
     "m4"
    ],
    "disagreements": [
-    "d9001"
+    "d9001",
+    "d9002",
+    "d9003",
+    "d9004",
+    "d9005",
+    "d9006"
    ]
   },
   {
@@ -694,10 +701,99 @@
      ]
     },
     {
-     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and military decisions were made by the military; he says there is very little evidence for the best bits of the story",
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and there is almost no evidence for this part of the story",
      "claims": [
-      "c-aud-20261128-2",
-      "c-aud-20261129-1"
+      "c-aud-20261128-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "Did the military actually act on Wald's work and add armor to the areas he identified as vulnerable?",
+   "versions": [
+    {
+     "says": "Vintage Aviation News: the military accepted Wald's advice and began increasing the armor on the more vulnerable areas",
+     "claims": [
+      "c-aud-20261128-3"
+     ]
+    },
+    {
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and military decisions were made by the military",
+     "claims": [
+      "c-aud-20261128-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9003",
+   "question": "Did the military actually act on Wald's work and add armor to the areas he identified as vulnerable?",
+   "versions": [
+    {
+     "says": "Vintage Aviation News: the military accepted Wald's advice and began increasing the armor on the more vulnerable areas",
+     "claims": [
+      "c-aud-20261128-7"
+     ]
+    },
+    {
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and there is almost no evidence for this part of the story",
+     "claims": [
+      "c-aud-20261128-8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9004",
+   "question": "Did the military actually act on Wald's work and add armor to the areas he identified as vulnerable?",
+   "versions": [
+    {
+     "says": "Vintage Aviation News: the military accepted Wald's advice and began increasing the armor on the more vulnerable areas",
+     "claims": [
+      "c-aud-20261128-1"
+     ]
+    },
+    {
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and there is almost no evidence for this part of the story",
+     "claims": [
+      "c-aud-20261128-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9005",
+   "question": "Did the military actually act on Wald's work and add armor to the areas he identified as vulnerable?",
+   "versions": [
+    {
+     "says": "Vintage Aviation News: the military accepted Wald's advice and began increasing the armor on the more vulnerable areas",
+     "claims": [
+      "c-aud-20261128-3"
+     ]
+    },
+    {
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and military decisions were made by the military",
+     "claims": [
+      "c-aud-20261128-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9006",
+   "question": "Did the military actually act on Wald's work and add armor to the areas he identified as vulnerable?",
+   "versions": [
+    {
+     "says": "Vintage Aviation News: the military accepted Wald's advice and began increasing the armor on the more vulnerable areas",
+     "claims": [
+      "c-aud-20261128-5"
+     ]
+    },
+    {
+     "says": "Bill Casselman (AMS): Wald's memoranda contain no advice to the military, and there is almost no evidence for this part of the story",
+     "claims": [
+      "c-aud-20261128-6"
      ]
     }
    ]
@@ -1274,10 +1370,46 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
+   "id": "c-aud-20261128-3",
+   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
+   "source": "src5",
+   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-4",
+   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
+   "source": "src4",
+   "quote": "Military decisions were made by the military.",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
    "id": "c-aud-20261128-5",
    "text": "לפי קסלמן, וולד, כיהודי, היה בר מזל שהצליח לעבור לארצות הברית, כמו אחרים במצבו.",
    "source": "src4",
    "quote": "like others in his situation was lucky to be able to move to the United States",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-7",
+   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
+   "source": "src5",
+   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-8",
+   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
+   "source": "src4",
+   "quote": "Wald says nothing about what the military should do to improve things",
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
@@ -1310,6 +1442,24 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
+   "id": "c-aud-20261128-3",
+   "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
+   "source": "src5",
+   "quote": "began increasing armor protection over these more vulnerable areas of aircraft",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-aud-20261128-4",
+   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא",
+   "source": "src4",
+   "quote": "Military decisions were made by the military.",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: quote found on the fetched page"
+  },
+  {
    "id": "c-aud-20261128-5",
    "text": "Vintage Aviation News: הצבא קיבל את עצת וולד והחל להגדיל את השריון באזורים הפגיעים יותר",
    "source": "src5",
@@ -1319,11 +1469,11 @@
    "checker_note": "audit: quote found on the fetched page"
   },
   {
-   "id": "c-aud-20261129-1",
-   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואת ההחלטות הצבאיות קיבל הצבא; לדבריו, יש מעט מאוד ראיות לחלקים הטובים ביותר בסיפור",
-   "source": "src9001",
-   "quote": "Military decisions were made by the military.",
-   "locator": "audit 2026-11-29",
+   "id": "c-aud-20261128-6",
+   "text": "ביל קסלמן (AMS): בתזכירים של וולד אין שום עצה לצבא, ואין כמעט ראיות לחלק הזה בסיפור",
+   "source": "src4",
+   "quote": "Wald says nothing about what the military should do to improve things",
+   "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
   }
@@ -1376,13 +1526,6 @@
    "label": "War History Online, 'Statistician Abraham Wald’s Counterintuitive Insight Saved Lives'",
    "url": "https://www.warhistoryonline.com/war-articles/abraham-wald.html",
    "kind": "press"
-  },
-  {
-   "id": "src9001",
-   "label": "American Mathematical Society, Bill Casselman, Feature Column: The Legend of Abraham Wald, June 2016",
-   "url": "https://www.ams.org/publicoutreach/feature-column/fc-2016-06",
-   "kind": "organisation",
-   "date": "2026-11-29"
   }
  ],
  "media": [
@@ -1495,6 +1638,38 @@
    "illustrates": [
     "c52"
    ]
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Columbia%20University%2C%20New%20York%20City%20LCCN2007661253.tif?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Columbia_University%2C_New_York_City_LCCN2007661253.tif",
+   "source_name": "Wikimedia Commons",
+   "credit": "not stated",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "A panoramic view of the Columbia University campus in New York, with the main library building and the entrance steps.",
+   "illustrates": [],
+   "date": "1909",
+   "width": 4096,
+   "height": 3320,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B-17%20bombing%20raid%20over%20Bra%C8%99ov%20on%204%20July%201944.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:B-17_bombing_raid_over_Bra%C8%99ov_on_4_July_1944.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "National Archives at College Park",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "A squadron of B-17 bombers leaves the target after bombing a refinery, as smoke rises from the ground.",
+   "illustrates": [],
+   "date": "1944",
+   "width": 4512,
+   "height": 3526,
+   "role": "related"
   }
  ],
  "check": {
@@ -1535,11 +1710,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T03:01:58Z",
+  "checked_at": "2026-12-10T21:14:37Z",
   "passed": true,
-  "items": 120,
-  "pairs_checked": 4,
-  "reused": 116,
+  "items": 131,
+  "pairs_checked": 2,
+  "reused": 129,
   "first_round_flagged": 1,
   "still_flagged": 0,
   "flagged": [],

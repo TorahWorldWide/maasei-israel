@@ -152,7 +152,11 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m5",
+    "m6",
+    "m7"
+   ],
    "disagreements": []
   },
   {
@@ -860,7 +864,7 @@
    "hosting": "hotlink",
    "caption": "A page from a Hebrew manuscript titled \"Ma'amar Erekh ha-Ḥiluf\", whose first line opens with the words \"Said Immanuel ben Jacob\".",
    "illustrates": [],
-   "date": "between 14",
+   "date": "1401",
    "width": 3476,
    "height": 5043
   },
@@ -924,6 +928,55 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m5",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarascon%20Church34.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarascon_Church34.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gortyna",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The Church of Sainte-Marthe and the center of the town of Tarascon, viewed from the roof of the castle.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-14",
+   "width": 3072,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tarascon%20fromRoof%20of%20the%20Castle.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tarascon_fromRoof_of_the_Castle.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gortyna",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The roofs of the old town of Tarascon in southern France, the town where Bonfils lived.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-09-14",
+   "width": 3072,
+   "height": 2304,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChateauTerasconProv.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:ChateauTerasconProv.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "K.Weise",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "The Castle of King René in Tarascon, a medieval stronghold in the town where Bonfils lived.",
+   "illustrates": [],
+   "width": 3488,
+   "height": 2616,
+   "role": "related"
   }
  ],
  "check": {
@@ -966,11 +1019,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T04:18:12Z",
+  "checked_at": "2026-12-10T19:23:30Z",
   "passed": true,
-  "items": 75,
-  "pairs_checked": 2,
-  "reused": 73,
+  "items": 78,
+  "pairs_checked": 3,
+  "reused": 75,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],

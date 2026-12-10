@@ -3,7 +3,7 @@
  "slug": "mar-samuel-dina-demalkhuta-dina",
  "deed": "שמואל מנהרדעא קבע את הכלל \"דינא דמלכותא דינא\"",
  "canonical_type": "idea-that-changed",
- "year": "המאה השלישית, בלי שנה מדויקת",
+ "year": "3rd century, no exact year",
  "title": "Samuel of Nehardea ruled: \"dina de-malkhuta dina,\" and the law of the state became binding on Jews",
  "trailer": [
   {
@@ -189,7 +189,12 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m6",
+    "m7",
+    "m8",
+    "m9"
+   ],
    "disagreements": []
   },
   {
@@ -1219,6 +1224,73 @@
    "hosting": "embed",
    "caption": "A lesson by Rabbi Ben Zion Algazi on the laws of dina de-malkhuta.",
    "illustrates": []
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Map%20of%20Ardashir%20%26%20shapur%27s%20campaign.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Map_of_Ardashir_%26_shapur%27s_campaign.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Gire 3pich2005 This image was created with Adobe Photoshop.",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "Map of the conquest campaigns of Ardashir I and of his son Shapur I in the Sasanian Empire.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-12-07",
+   "width": 1172,
+   "height": 723,
+   "role": "related"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardashir%20captures%20Ardawan-1336.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ardashir_captures_Ardawan-1336.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Unknown",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "Medieval Persian painting: Ardashir captures Artabanus, the last Parthian king.",
+   "illustrates": [],
+   "date": "1330",
+   "width": 700,
+   "height": 486,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardashir%20I%20coin%20-%20Arthur%20M.%20Sackler%20Gallery%20-%20DSC05889.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ardashir_I_coin_-_Arthur_M._Sackler_Gallery_-_DSC05889.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Daderot",
+   "licence": "CC0",
+   "hosting": "hotlink",
+   "caption": "Silver coin of Ardashir I, founder of the Sasanian dynasty, on museum display.",
+   "illustrates": [],
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "2013-02-12",
+   "width": 1091,
+   "height": 1029,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ardashir%20I%20Coin.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Ardashir_I_Coin.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "درفش کاویانی",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The two sides of a silver coin of Ardashir I: his portrait and the fire altar.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-10-15",
+   "width": 3307,
+   "height": 2034,
+   "role": "related"
   }
  ],
  "check": {
@@ -1268,12 +1340,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T05:20:35Z",
+  "checked_at": "2026-12-10T17:32:10Z",
   "passed": true,
-  "items": 103,
-  "pairs_checked": 1,
-  "reused": 101,
-  "first_round_flagged": 1,
+  "items": 107,
+  "pairs_checked": 4,
+  "reused": 103,
+  "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {

@@ -3,7 +3,7 @@
  "slug": "queen-helena-adiabene-famine-relief",
  "deed": "המלכה הלני מאדיאבנה קנתה תבואה ותאנים והאכילה את ירושלים הרעבה",
  "canonical_type": "individual-heroism",
- "year": "46–47 לספירה, ולפי גרסה אחרת בסביבות 45 לספירה",
+ "year": "46–47 CE, and according to another version around 45 CE",
  "title": "Queen Helene of Adiabene bought grain and figs and fed hungry Jerusalem",
  "trailer": [
   {
@@ -40,7 +40,8 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m10"
  ],
  "glance": [
   {
@@ -269,7 +270,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7"
+   ],
    "disagreements": []
   },
   {
@@ -469,7 +472,11 @@
    ],
    "media": [
     "m1",
-    "m6"
+    "m6",
+    "m8",
+    "m9",
+    "m11",
+    "m12"
    ],
    "disagreements": [
     "d4",
@@ -1076,7 +1083,7 @@
    "illustrates": [
     "c36"
    ],
-   "date": "17 January",
+   "date": "2007-01-17",
    "width": 500,
    "height": 360
   },
@@ -1172,6 +1179,107 @@
    "audio_tracks": [
     "he"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heleni22.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Heleni22.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Tamar Hayardeni",
+   "licence": "Attribution",
+   "hosting": "hotlink",
+   "caption": "Excavation remains in the City of David in Jerusalem, at the site identified as the palace of Queen Helena.",
+   "illustrates": [],
+   "date": "2008",
+   "width": 769,
+   "height": 900,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helena%20of%20Adiabene%20Sarcophagus%201.JPG?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Helena_of_Adiabene_Sarcophagus_1.JPG",
+   "source_name": "Wikimedia Commons",
+   "credit": "Hanay",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The sarcophagus of Queen Helena, on display in the exhibition.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2011-01-17",
+   "width": 2592,
+   "height": 1944,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarcophagus%20Louvre%20AO5029%20n01.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Sarcophagus_Louvre_AO5029_n01.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Coyau",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The sarcophagus of Queen Helena, found in the Tomb of the Kings in Jerusalem, on display at the Louvre.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-02-02",
+   "width": 4915,
+   "height": 3275,
+   "role": "related"
+  },
+  {
+   "id": "m10",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tumba%20de%20los%20Reyes%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tumba_de_los_Reyes_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "The sarcophagus of Queen Helena, a side view with the gabled lid.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-30",
+   "width": 4000,
+   "height": 3000,
+   "role": "related"
+  },
+  {
+   "id": "m11",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tumba%20de%20los%20Reyes%203.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Tumba_de_los_Reyes_3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Chamberi",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "An inscription in Aramaic script on the side of the queen's sarcophagus.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2012-04-30",
+   "width": 4000,
+   "height": 3000,
+   "role": "related"
+  },
+  {
+   "id": "m12",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/93075%20jerusalem%20-%20tombs%20of%20the%20kings%20PikiWiki%20Israel.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:93075_jerusalem_-_tombs_of_the_kings_PikiWiki_Israel.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Roni Konigsberg",
+   "licence": "CC BY 2.5",
+   "hosting": "hotlink",
+   "caption": "The facade of the Tomb of the Kings in Jerusalem, with carvings above the entrance.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/2.5",
+   "date": "1967",
+   "width": 3040,
+   "height": 2048,
+   "role": "related"
   }
  ],
  "check": {
@@ -1212,12 +1320,12 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T05:37:23Z",
+  "checked_at": "2026-12-10T21:07:40Z",
   "passed": true,
-  "items": 99,
-  "pairs_checked": 1,
-  "reused": 98,
-  "first_round_flagged": 1,
+  "items": 108,
+  "pairs_checked": 7,
+  "reused": 99,
+  "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],
   "quote_translations": {

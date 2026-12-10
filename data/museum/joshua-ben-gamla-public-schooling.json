@@ -39,7 +39,9 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m7",
+  "m8"
  ],
  "glance": [
   {
@@ -496,7 +498,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m9"
    ],
    "disagreements": [
     "d3"
@@ -1403,6 +1406,55 @@
    "audio_tracks": [
     "he"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19%20Shrine%20of%20the%20Book%20005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:19_Shrine_of_the_Book_005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTLbill",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "בית המקדש השני במרכז הר הבית, בדגם ירושלים של ימי בית שני במוזיאון ישראל.",
+   "illustrates": [],
+   "date": "2007-12-31",
+   "width": 3255,
+   "height": 1601,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beuterelief%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beuterelief_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andreas Werle",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "caption": "תבליט על שער טיטוס ברומא: חיילים רומאים נושאים מנורה ושלל מבית המקדש שחרב.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2022-11-18",
+   "width": 2738,
+   "height": 1825,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central%20%26%20Southern%20Palestine%20%2850-70%20A.D.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Central_%26_Southern_Palestine_%2850-70_A.D.%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry St. John Thackeray (translator)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "מפת יהודה והסביבה בשנים 50–70 לספירה, התקופה שבה כיהן יהושע בן גמלא ככהן גדול.",
+   "illustrates": [],
+   "date": "1927-12-31",
+   "width": 2542,
+   "height": 1945,
+   "role": "related"
   }
  ],
  "check": {

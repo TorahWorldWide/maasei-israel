@@ -3,7 +3,7 @@
  "slug": "joshua-ben-gamla-public-schooling",
  "deed": "יהושע בן גמלא תיקן שימנו מלמדי ילדים קטנים בכל מחוז ובכל עיר, מגיל שש או שבע",
  "canonical_type": "idea-that-changed",
- "year": "בסביבות 64 לספירה, שנת כהונתו ככהן גדול",
+ "year": "Around 64 CE, the year of his term as High Priest",
  "title": "The Ordinance of Joshua ben Gamla: Teachers of Children in Every Town",
  "trailer": [
   {
@@ -39,7 +39,9 @@
   }
  ],
  "hero_media": [
-  "m1"
+  "m1",
+  "m7",
+  "m8"
  ],
  "glance": [
   {
@@ -65,7 +67,7 @@
   },
   {
    "label": "Scale",
-   "value": "According to Rava in the Talmud, one teacher for every 25 pupils",
+   "value": "According to Raba in the Talmud, one teacher for every 25 pupils",
    "claims": [
     "c11",
     "c-aud-20261128-2",
@@ -496,7 +498,8 @@
     ]
    ],
    "media": [
-    "m6"
+    "m6",
+    "m9"
    ],
    "disagreements": [
     "d3"
@@ -1403,6 +1406,55 @@
    "audio_tracks": [
     "he"
    ]
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/19%20Shrine%20of%20the%20Book%20005.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:19_Shrine_of_the_Book_005.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "FOTLbill",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "The Second Temple at the center of the Temple Mount, in the Model of Jerusalem in the Second Temple Period at the Israel Museum.",
+   "illustrates": [],
+   "date": "2007-12-31",
+   "width": 3255,
+   "height": 1601,
+   "role": "related"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beuterelief%202.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Beuterelief_2.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Andreas Werle",
+   "licence": "CC BY 3.0",
+   "hosting": "hotlink",
+   "caption": "A relief on the Arch of Titus in Rome: Roman soldiers carrying a menorah and spoils from the destroyed Temple.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2022-11-18",
+   "width": 2738,
+   "height": 1825,
+   "role": "related"
+  },
+  {
+   "id": "m9",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Central%20%26%20Southern%20Palestine%20%2850-70%20A.D.%29.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Central_%26_Southern_Palestine_%2850-70_A.D.%29.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Henry St. John Thackeray (translator)",
+   "licence": "Public domain",
+   "hosting": "hotlink",
+   "caption": "A map of Judea and its surroundings in the years 50–70 CE, the period in which Joshua ben Gamla served as High Priest.",
+   "illustrates": [],
+   "date": "1927-12-31",
+   "width": 2542,
+   "height": 1945,
+   "role": "related"
   }
  ],
  "check": {
@@ -1443,11 +1495,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T03:04:50Z",
+  "checked_at": "2026-12-10T21:07:44Z",
   "passed": true,
-  "items": 116,
-  "pairs_checked": 1,
-  "reused": 115,
+  "items": 120,
+  "pairs_checked": 4,
+  "reused": 116,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],

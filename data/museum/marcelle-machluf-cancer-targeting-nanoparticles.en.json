@@ -1,17 +1,16 @@
 {
  "schema": "maasei-museum/1",
  "slug": "marcelle-machluf-cancer-targeting-nanoparticles",
- "deed": "Prof. Marcelle Machluf of the Technion developed nanoparticles that direct a drug straight to cancer cells",
+ "deed": "פרופ' מרסל מכלוף מהטכניון פיתחה ננו-חלקיקים שמכוונים תרופה ישירות לתאי הסרטן",
  "canonical_type": "scientific-discovery",
  "year": "2010",
  "title": "Prof. Marcelle Machluf of the Technion developed \"Nano-Ghosts\" that carry treatment directly to cancer cells",
  "trailer": [
   {
-   "text": "Prof. Marcelle Machluf is a researcher at the Technion, an Israeli institution. According to the Times of Israel, in 2019 she was the dean of the Faculty of Biotechnology and Food Engineering and one of the leading bioengineers in Israel.",
+   "text": "Prof. Marcelle Machluf is a researcher at the Technion, an Israeli institution, and according to the Times of Israel she is the dean of the Faculty of Biotechnology and Food Engineering and one of the leading bioengineers in Israel.",
    "claims": [
     "c7",
-    "c9",
-    "c-aud-20261129-1"
+    "c9"
    ]
   },
   {
@@ -41,7 +40,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m6"
+ ],
  "glance": [
   {
    "label": "Inventor",
@@ -195,10 +196,9 @@
    "paragraphs": [
     [
      {
-      "text": "According to a 2021 Calcalist CTech article, Machluf began the research that led to NanoGhost in 2010 in her Technion lab.",
+      "text": "According to the article, Machluf began the research that led to NanoGhost in 2010 in her Technion lab.",
       "claims": [
-       "c36",
-       "c-aud-20261129-1"
+       "c36"
       ]
      },
      {
@@ -390,7 +390,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m8"
    ],
    "disagreements": [
     "d1"
@@ -488,7 +489,9 @@
      }
     ]
    ],
-   "media": [],
+   "media": [
+    "m7"
+   ],
    "disagreements": []
   },
   {
@@ -590,7 +593,7 @@
   },
   {
    "id": "d9001",
-   "question": "When did the research that led to the Nano-Ghosts begin?",
+   "question": "When did the research that led to NanoGhosts begin?",
    "versions": [
     {
      "says": "Machluf in Calcalist CTech, 2021: in 2010",
@@ -599,7 +602,7 @@
      ]
     },
     {
-     "says": "The patent on cell-membrane liposomes (Machluf and Bronshtein): priority date 27 August 2009",
+     "says": "The patent on liposomes from cell membranes (Machluf and Bronshtein): priority date August 27, 2009",
      "claims": [
       "c-aud-20261128-2"
      ]
@@ -1096,24 +1099,6 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "לפי כתבה בכלכליסט CTech מ-2021, מכלוף החלה בשנת 2010 במעבדתה בטכניון את המחקר שהוביל ל-NanoGhost.",
-   "source": "src4",
-   "quote": "Machluf began the research that led to NanoGhost in 2010 in her Technion lab",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261129-1",
-   "text": "פרופ' מרסל מכלוף היא חוקרת בטכניון, מוסד ישראלי. לפי טיימס אוף ישראל, ב-2019 היא הייתה דיקנית הפקולטה להנדסת ביוטכנולוגיה ומזון ואחת מהביו-מהנדסים המובילים בישראל.",
-   "source": "src2",
-   "quote": "one of the leading bioengineers in Israel and the faculty dean of Biotechnology & Food Engineering at the Technion-Israel Institute of Technology",
-   "locator": "audit 2026-11-29",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   }
  ],
  "sources": [
@@ -1286,6 +1271,57 @@
    "audio_tracks": [
     "en"
    ]
+  },
+  {
+   "id": "m6",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcelle%20Machluf%20by%20David%20Shankbone.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Marcelle_Machluf_by_David_Shankbone.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "David Shankbone",
+   "licence": "CC BY-SA 3.0",
+   "hosting": "hotlink",
+   "caption": "Prof. Marcelle Machluf in her office, with shelves of books on biochemical engineering in the background.",
+   "illustrates": [],
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2007-12",
+   "width": 3264,
+   "height": 2448,
+   "role": "deed"
+  },
+  {
+   "id": "m7",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%94%D7%A2%D7%A0%D7%A7%D7%AA%20%D7%90%D7%95%D7%AA%20%D7%90%D7%99%D7%99%D7%A1%D7%A3%20%D7%A4%D7%A8%D7%95%D7%A4%27%20%D7%9E%D7%97%D7%9C%D7%95%D7%A3.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A2%D7%A0%D7%A7%D7%AA_%D7%90%D7%95%D7%AA_%D7%90%D7%99%D7%99%D7%A1%D7%A3_%D7%A4%D7%A8%D7%95%D7%A4%27_%D7%9E%D7%97%D7%9C%D7%95%D7%A3.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Ofer Amram",
+   "licence": "CC BY-SA 4.0",
+   "hosting": "hotlink",
+   "caption": "Prof. Marcelle Machluf receives a token of appreciation at an ISEF Foundation fundraising evening.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-05",
+   "width": 3960,
+   "height": 2640,
+   "role": "deed"
+  },
+  {
+   "id": "m8",
+   "kind": "image",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel%20Institute%20of%20Technology.jpg?width=1280",
+   "source_page": "https://commons.wikimedia.org/wiki/File:Israel_Institute_of_Technology.jpg",
+   "source_name": "Wikimedia Commons",
+   "credit": "Taodao111",
+   "licence": "CC BY 4.0",
+   "hosting": "hotlink",
+   "caption": "A researcher in a lab at the Technion transfers liquid with a pipette, next to an optical setup.",
+   "illustrates": [],
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2016-08-01",
+   "width": 3456,
+   "height": 5184,
+   "role": "related"
   }
  ],
  "check": {
@@ -1326,10 +1362,10 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-28T02:54:43Z",
+  "checked_at": "2026-12-10T18:08:30Z",
   "passed": true,
-  "items": 113,
-  "pairs_checked": 0,
+  "items": 120,
+  "pairs_checked": 6,
   "reused": 113,
   "first_round_flagged": 0,
   "still_flagged": 0,

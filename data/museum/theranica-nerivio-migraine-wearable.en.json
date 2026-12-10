@@ -29,7 +29,7 @@
    ]
   },
   {
-   "text": "The FDA expanded the clearance to ages 12 and up in January 2021, and in October 2024 also to children from age eight.",
+   "text": "The FDA expanded the approval to ages 12 and up in January 2021, and in October 2024 also to children from age eight.",
    "claims": [
     "c39",
     "c46",
@@ -169,7 +169,7 @@
    "paragraphs": [
     [
      {
-      "text": "At the time of the study, Prof. David Yarnitsky directed the Department of Neurology at Rambam and headed a laboratory at the Technion.",
+      "text": "At the time of the research, Prof. David Yarnitsky directed the neurology department at Rambam and headed a laboratory at the Technion.",
       "claims": [
        "c25",
        "c-aud-20261127-3"
@@ -483,7 +483,7 @@
    "paragraphs": [
     [
      {
-      "text": "In October 2024 the FDA expanded the clearance to children aged eight and up.",
+      "text": "In October 2024, the FDA expanded the approval to children aged eight and up.",
       "claims": [
        "c46",
        "c-aud-20261127-1"
@@ -1501,11 +1501,11 @@
   "from": "he",
   "translator": "claude-opus-5-5",
   "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-22T05:58:36Z",
+  "checked_at": "2026-12-10T22:22:46Z",
   "passed": true,
-  "items": 117,
-  "pairs_checked": 5,
-  "reused": 112,
+  "items": 114,
+  "pairs_checked": 3,
+  "reused": 111,
   "first_round_flagged": 0,
   "still_flagged": 0,
   "flagged": [],

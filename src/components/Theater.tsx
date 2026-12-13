@@ -541,18 +541,19 @@ export default function Theater({ entries, stats }: TheaterProps) {
           />
 
           <div className="reel-body">
-            {/* the top band says what the site is, in the first second (Tomer 13.12, idea 1) */}
+            {/* round 5 (Tomer): one title only. The header says the name; this thin line, in the
+                header's own colour, only adds what the site is and how big it is */}
             <div className="reel-intro">
-              <div className="reel-intro-text">
-                <p className="reel-intro-title">{en ? "What the people of Israel gave the world" : "מה עם ישראל נתן לעולם"}</p>
+              <p className="reel-intro-line">
+                <span className="reel-intro-tag">{en ? "What the people of Israel gave the world" : "מה עם ישראל נתן לעולם"}</span>
                 {stats && stats.deeds > 0 && (
-                  <p className="reel-intro-stats">
+                  <span>
                     {stats.deeds.toLocaleString(en ? "en-US" : "he-IL")} {en ? "deeds" : "מעשים"}
-                    <span aria-hidden="true"> · </span>
+                    {" · "}
                     {stats.sources.toLocaleString(en ? "en-US" : "he-IL")} {en ? "sources" : "מקורות"}
-                  </p>
+                  </span>
                 )}
-              </div>
+              </p>
               <button
                 onClick={toggleMusic}
                 className={`reel-music${musicOn ? " is-on" : ""}`}
@@ -641,23 +642,31 @@ export default function Theater({ entries, stats }: TheaterProps) {
 
             {/* under the video: the title (a tap opens the story) and the way to the next deed */}
             <div key={`info-${current.id}`} className="reel-info panel-rise">
-              <button type="button" className="reel-title-btn" onClick={() => setSheetOpen(true)} aria-expanded={sheetOpen}>
-                <span className="reel-title">{title}</span>
-                <span className="reel-meta">
-                  {current.year && <span>{current.year}</span>}
-                  {current.year && <span aria-hidden="true">·</span>}
-                  <span className="reel-more">{en ? "The full story" : "לסיפור המלא"}</span>
-                </span>
-                {story && <span className="reel-preview">{story}</span>}
-              </button>
-              {featured.length > 1 && (
-                <div className="reel-nav">
-                  <button onClick={() => go(-1)} aria-label={t(lang, "ariaPrev")} className="reel-circle">
-                    {chevron(en ? "M15 19l-7-7 7-7" : "M9 5l7 7-7 7")}
-                  </button>
-                  <button onClick={() => go(1)} aria-label={t(lang, "ariaNext")} className="reel-circle">
-                    {chevron(en ? "M9 5l7 7-7 7" : "M15 19l-7-7 7-7")}
-                  </button>
+              <div className="reel-info-top">
+                <button type="button" className="reel-title-btn" onClick={() => setSheetOpen(true)} aria-expanded={sheetOpen}>
+                  <span className="reel-title">{title}</span>
+                  <span className="reel-meta">
+                    {current.year && <span>{current.year}</span>}
+                    {current.year && <span aria-hidden="true">·</span>}
+                    <span className="reel-more">{en ? "The full story" : "לסיפור המלא"}</span>
+                  </span>
+                </button>
+                {featured.length > 1 && (
+                  <div className="reel-nav">
+                    <button onClick={() => go(-1)} aria-label={t(lang, "ariaPrev")} className="reel-circle">
+                      {chevron(en ? "M15 19l-7-7 7-7" : "M9 5l7 7-7 7")}
+                    </button>
+                    <button onClick={() => go(1)} aria-label={t(lang, "ariaNext")} className="reel-circle">
+                      {chevron(en ? "M9 5l7 7-7 7" : "M15 19l-7-7 7-7")}
+                    </button>
+                  </div>
+                )}
+              </div>
+              {/* round 5 (Tomer): as much of the story as the screen holds, fading out at the
+                  bottom when it runs longer; a tap opens all of it */}
+              {story && (
+                <div className="reel-preview" onClick={() => setSheetOpen(true)}>
+                  {story}
                 </div>
               )}
             </div>

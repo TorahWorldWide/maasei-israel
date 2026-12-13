@@ -1,4 +1,5 @@
 /* 13.12 phones: the stage fills the screen (Tomer picked design 2 of 4).
+   Round 5: one title (the intro is a thin header row), as much of the story as fits.
    Round 4: an intro band on top, the start of the story under the title, a first-visit card.
    Round 2, after his notes: the whole video is shown at its own shape (never cropped), nothing
    on the page moves by itself, and only a few quiet controls remain.
@@ -26,14 +27,16 @@
 
 /* top to bottom: the intro band, the video, its title and the start of its story */
 .reel-body { position: absolute; inset: 0; z-index: 2; pointer-events: none;
-  display: flex; flex-direction: column; padding-bottom: 48px; }
+  display: flex; flex-direction: column; padding-bottom: 44px; }
 
-/* the intro band (round 4): what the site is, said in the first second */
-.reel-intro { display: flex; align-items: center; gap: 12px; padding: 16px 20px; }
-.reel-intro-text { flex: 1; min-width: 0; }
-.reel-intro-title { font-size: 19px; line-height: 1.21; font-weight: 600; letter-spacing: -0.2px; color: #fff; margin: 0; }
-.reel-intro-stats { font-size: 13px; line-height: 1.4; color: rgba(255,255,255,.6); margin: 4px 0 0; }
-.reel-music { flex-shrink: 0; width: 40px; height: 40px; pointer-events: auto;
+/* the intro line (round 5): a thin second row of the header, in its colour, not a second title */
+.reel-intro { display: flex; align-items: center; gap: 12px; padding: 6px 20px 8px; background: #1a130c;
+  border-bottom: 1px solid rgba(239,229,210,.06); }
+.reel-intro-line { flex: 1; min-width: 0; margin: 0; display: flex; flex-wrap: wrap; column-gap: 8px; row-gap: 2px;
+  font-size: 13px; line-height: 1.4; color: rgba(239,229,210,.6); }
+.reel-intro-tag { color: rgba(239,229,210,.9); font-weight: 500; }
+.reel-intro-tag::after { content: "·"; margin-inline-start: 8px; color: rgba(239,229,210,.4); }
+.reel-music { flex-shrink: 0; width: 32px; height: 32px; pointer-events: auto;
   border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff;
   background: rgba(39,39,41,.72); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
   transition: background-color .2s ease, color .2s ease, transform .2s ease; }
@@ -44,14 +47,17 @@
   box-shadow: 0 24px 48px -24px rgba(0,0,0,.8); }
 .reel-screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
 
-.reel-info { display: flex; align-items: flex-start; gap: 16px; padding: 20px 20px 0; }
+.reel-info { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 16px 20px 0; }
+.reel-info-top { display: flex; align-items: flex-start; gap: 16px; }
 .reel-title-btn { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; text-align: start; pointer-events: auto; }
 .reel-title { font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.2px; color: #fff;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .reel-meta { display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 1.4; color: rgba(255,255,255,.6); }
 .reel-more { color: #2997ff; font-weight: 500; }
-.reel-preview { font-size: 15px; line-height: 1.47; color: rgba(255,255,255,.72); margin-top: 2px;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.reel-preview { flex: 1; min-height: 0; overflow: hidden; pointer-events: auto; cursor: pointer;
+  font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.78); white-space: pre-line;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 40px), transparent); }
 .reel-nav { display: flex; gap: 8px; flex-shrink: 0; pointer-events: auto; padding-top: 2px; }
 .reel-circle { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
   color: #fff; background: rgba(39,39,41,.72); transition: background-color .2s ease, transform .2s ease; }

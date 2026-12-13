@@ -55,4 +55,8 @@ html .nx-c { display: block; z-index: 1; top: calc(100% + var(--sg) + 49px); hei
   html .nx-a { height: 38px; background-size: 2133px 38px; }
   html .nx-f { top: calc(100% + var(--sg) + 38px); }
   html .nx-c { top: calc(100% + var(--sg) + 41px); height: 14px; }
+  /* phones (13.12): the side drapes covered the deed's title and story. On a narrow screen they
+     shrink to a thin strip of velvet, and the story keeps clear of them and sits above them. */
+  :root { --dw: clamp(10px, 3.5vw, 22px); }
+  html .stage-story { padding-inline: calc(var(--dw) + 14px); z-index: 3; }
 }

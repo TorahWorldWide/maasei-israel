@@ -546,20 +546,20 @@ export default function Theater({ entries }: TheaterProps) {
                 <button
                   onClick={() => go(1)}
                   aria-label={t(lang, "ariaPrev")}
-                  className="absolute z-30 right-1 sm:right-2 md:-right-6 top-1/2 -translate-y-1/2 rounded-full p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
+                  className="absolute z-30 right-1 sm:right-2 md:-right-6 top-1/2 -translate-y-1/2 rounded-full p-2 sm:p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
                   style={{ background: "rgba(239,229,210,0.06)", color: "#efe5d2", border: "1px solid rgba(239,229,210,0.22)" }}
                 >
-                  <svg className="w-7 h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg className="w-5 h-5 sm:w-7 sm:h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
                 </button>
                 <button
                   onClick={() => go(-1)}
                   aria-label={t(lang, "ariaNext")}
-                  className="absolute z-30 left-1 sm:left-2 md:-left-6 top-1/2 -translate-y-1/2 rounded-full p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
+                  className="absolute z-30 left-1 sm:left-2 md:-left-6 top-1/2 -translate-y-1/2 rounded-full p-2 sm:p-3 md:p-4 backdrop-blur-sm transition-all hover:scale-110"
                   style={{ background: "rgba(239,229,210,0.06)", color: "#efe5d2", border: "1px solid rgba(239,229,210,0.22)" }}
                 >
-                  <svg className="w-7 h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg className="w-5 h-5 sm:w-7 sm:h-7 md:w-9 md:h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                   </svg>
                 </button>
@@ -669,7 +669,7 @@ export default function Theater({ entries }: TheaterProps) {
         {/* STORY — the full explanation, right under the screen */}
         <div
           key={`desc-${current.id}`}
-          className="panel-rise relative mt-5 sm:mt-6 mx-auto max-w-2xl px-5 text-center"
+          className="stage-story panel-rise relative mt-5 sm:mt-6 mx-auto max-w-2xl px-5 text-center"
         >
           {/* the stage light: a warm pool on the title and story, falling from above */}
           <div className="stage-pool" aria-hidden="true" />

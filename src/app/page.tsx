@@ -32,7 +32,7 @@ export default async function Home({
           9.12 (Tomer): the one-line crown moved BELOW the reel, so the screen and the
           deed's title under it sit higher and the whole title is always in view. */}
       <div id="theater" className="scroll-mt-16">
-        <Theater entries={reel.entries.length ? reel.entries : entries} />
+        <Theater entries={reel.entries.length ? reel.entries : entries} stats={{ deeds: reel.cards.length, sources: reel.sources }} />
       </div>
 
       <MuseumEntrance deeds={reel.cards.length} sources={reel.sources} />

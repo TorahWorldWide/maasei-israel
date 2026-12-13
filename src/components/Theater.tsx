@@ -14,7 +14,11 @@ import "./reel-phone.css"; // 13.12: phones get a full-screen reel (Tomer picked
 
 interface TheaterProps {
   entries: Entry[];
+  // 13.12: phones show the site's one-line intro above the reel, so it needs the counts
+  stats?: { deeds: number; sources: number };
 }
+
+const HINT_KEY = "maasei-reel-hint-seen";
 
 // Four moods — totally different feels. Mood 1 is the default (the one Tomer liked).
 const MOODS = [
@@ -92,7 +96,7 @@ function nextThumb(im: HTMLImageElement, id: string) {
   im.src = `https://i.ytimg.com/vi/${id}/${THUMBS[i]}.jpg`;
 }
 
-export default function Theater({ entries }: TheaterProps) {
+export default function Theater({ entries, stats }: TheaterProps) {
   const { lang } = useLang();
   // Pool = anything with playable video; fall back to any media; then all.
   const pool = useMemo(() => {
@@ -135,13 +139,23 @@ export default function Theater({ entries }: TheaterProps) {
   // 13.12 (Tomer picked design 2): on phones the stage fills the screen. No count of videos
   // (there are hundreds and more keep coming); the title under the video opens the story.
   const [isPhone, setIsPhone] = useState(false);
+  const [hint, setHint] = useState(false);
   useLayoutEffect(() => {
     const mq = window.matchMedia("(max-width: 640px)");
     const on = () => setIsPhone(mq.matches);
+    // first visit on this device: a short card explains how the reel works (Tomer 13.12)
+    const firstVisit = () => {
+      try { setHint(!localStorage.getItem(HINT_KEY)); } catch {}
+    };
     on();
+    firstVisit();
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
+  const closeHint = () => {
+    setHint(false);
+    try { localStorage.setItem(HINT_KEY, "1"); } catch {}
+  };
   // the story sheet belongs to one deed: moving on closes it
   const [sheetFor, setSheetFor] = useState<string | null>(null);
   const sheetOpen = !!current && sheetFor === current.id;
@@ -526,20 +540,32 @@ export default function Theater({ entries }: TheaterProps) {
             }}
           />
 
-          <button
-            onClick={toggleMusic}
-            className={`reel-music${musicOn ? " is-on" : ""}`}
-            aria-label={musicOn ? `${t(lang, "nowPlaying")} · ${moodLabel(lang, trackIdx)}` : t(lang, "playMusic")}
-            aria-pressed={musicOn}
-          >
-            <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 18V6l11-2v12" />
-              <circle cx="6.5" cy="18" r="2.5" />
-              <circle cx="17.5" cy="16" r="2.5" />
-            </svg>
-          </button>
-
           <div className="reel-body">
+            {/* the top band says what the site is, in the first second (Tomer 13.12, idea 1) */}
+            <div className="reel-intro">
+              <div className="reel-intro-text">
+                <p className="reel-intro-title">{en ? "What the people of Israel gave the world" : "מה עם ישראל נתן לעולם"}</p>
+                {stats && stats.deeds > 0 && (
+                  <p className="reel-intro-stats">
+                    {stats.deeds.toLocaleString(en ? "en-US" : "he-IL")} {en ? "deeds" : "מעשים"}
+                    <span aria-hidden="true"> · </span>
+                    {stats.sources.toLocaleString(en ? "en-US" : "he-IL")} {en ? "sources" : "מקורות"}
+                  </p>
+                )}
+              </div>
+              <button
+                onClick={toggleMusic}
+                className={`reel-music${musicOn ? " is-on" : ""}`}
+                aria-label={musicOn ? `${t(lang, "nowPlaying")} · ${moodLabel(lang, trackIdx)}` : t(lang, "playMusic")}
+                aria-pressed={musicOn}
+              >
+                <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 18V6l11-2v12" />
+                  <circle cx="6.5" cy="18" r="2.5" />
+                  <circle cx="17.5" cy="16" r="2.5" />
+                </svg>
+              </button>
+            </div>
             {/* the whole video, at its own shape, with its own controls */}
             <div className="reel-screen">
               {currentYtId ? (
@@ -622,6 +648,7 @@ export default function Theater({ entries }: TheaterProps) {
                   {current.year && <span aria-hidden="true">·</span>}
                   <span className="reel-more">{en ? "The full story" : "לסיפור המלא"}</span>
                 </span>
+                {story && <span className="reel-preview">{story}</span>}
               </button>
               {featured.length > 1 && (
                 <div className="reel-nav">
@@ -641,6 +668,41 @@ export default function Theater({ entries }: TheaterProps) {
             <span>{en ? "More of the site below" : "עוד באתר למטה"}</span>
             {chevron("M19 9l-7 7-7-7", "w-4 h-4")}
           </a>
+
+          {/* first visit only: how the reel works; any tap closes it for good (Tomer 13.12, idea 3) */}
+          {hint && (
+            <div className="reel-hint" role="dialog" aria-modal="true" onClick={closeHint}>
+              <div className="reel-hint-card">
+                <p className="reel-hint-title">{en ? "Welcome to Maasei Israel" : "ברוכים הבאים למעשי ישראל"}</p>
+                <p className="reel-hint-sub">
+                  {en ? "Short videos of good deeds by Jews and Israelis." : "סרטונים קצרים על מעשים טובים של יהודים וישראלים."}
+                </p>
+                <ul className="reel-hint-list">
+                  <li>
+                    <span className="reel-hint-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7l-4 5 4 5M16 7l4 5-4 5M4 12h16" /></svg>
+                    </span>
+                    {en ? "Swipe sideways for the next deed" : "החליקו הצידה למעשה הבא"}
+                  </li>
+                  <li>
+                    <span className="reel-hint-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}><path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 11h16M4 16h10" /></svg>
+                    </span>
+                    {en ? "Tap the title for the full story" : "לחצו על הכותרת לסיפור המלא"}
+                  </li>
+                  <li>
+                    <span className="reel-hint-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}><path strokeLinecap="round" strokeLinejoin="round" d="M12 4v16m0 0l-6-6m6 6l6-6" /></svg>
+                    </span>
+                    {en ? "Scroll down for all the deeds" : "גללו למטה לכל המעשים"}
+                  </li>
+                </ul>
+                <button type="button" className="reel-cta" onClick={(e) => { e.stopPropagation(); closeHint(); }}>
+                  {en ? "Got it" : "הבנתי"}
+                </button>
+              </div>
+            </div>
+          )}
 
           {sheetOpen && (
             <>

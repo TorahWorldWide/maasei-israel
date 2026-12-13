@@ -1,0 +1,93 @@
+/* 13.12 phones: the stage becomes a full-screen reel (Tomer picked design 2 of 4).
+   Style from the OpenDesign library (nexu-io/open-design), system "luxury": a black surface,
+   white text and white primary action, one 8pt grid, consistent round radii, 150-250ms motion,
+   no colors off that palette. Its display font (Oswald) has no Hebrew, so the site keeps its
+   own David Libre and Heebo. Desktop and tablet keep the theater stage unchanged. */
+
+/* until the script knows it is a phone, the desktop stage stays out of sight on phones */
+@media (max-width: 640px) {
+  .stage { height: calc(100svh - 112px); background: #000; }
+  .stage > * { visibility: hidden; }
+}
+
+.reel { --peek: 56px; --fh: max(440px, calc(100svh - var(--hdr, 56px) - var(--peek)));
+  position: relative; padding-bottom: 24px; background: #ebe4d5; }
+.reel-frame { position: relative; height: var(--fh); overflow: hidden; isolation: isolate;
+  background: #000; color: #fff; border-radius: 0 0 24px 24px;
+  box-shadow: 0 16px 32px -16px rgba(0,0,0,.55); }
+.reel-media { position: absolute; inset: 0; overflow: hidden; }
+/* a wide video, scaled to cover the tall screen */
+.reel-cover { position: absolute; top: 50%; left: 50%; height: 100%;
+  width: max(100%, calc(var(--fh) * 16 / 9)); transform: translate(-50%, -50%); }
+.reel-cover iframe { width: 100%; height: 100%; pointer-events: none; }
+.reel-shade-top { position: absolute; inset: 0 0 auto; height: 96px; z-index: 1; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,0)); }
+.reel-shade { position: absolute; inset: auto 0 0; height: 48%; z-index: 1; pointer-events: none;
+  background: linear-gradient(to top, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 45%, rgba(0,0,0,0) 100%); }
+.reel-touch { position: absolute; inset: 0; z-index: 2; touch-action: pan-y; }
+.reel-paused { position: absolute; top: 50%; left: 50%; z-index: 3; width: 72px; height: 72px;
+  margin: -36px 0 0 -36px; border-radius: 999px; display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,.45); color: #fafafa; pointer-events: none; animation: reel-fade .2s ease-out both; }
+
+.reel-arrow { position: absolute; top: 40%; z-index: 4; width: 40px; height: 40px; display: flex;
+  align-items: center; justify-content: center; color: rgba(255,255,255,.8);
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,.6)); transition: color .2s ease, transform .2s ease; }
+.reel-arrow:active { transform: scale(.92); color: #fff; }
+.reel-arrow-r { right: 0; }
+.reel-arrow-l { left: 0; }
+
+.reel-rail { position: absolute; z-index: 4; inset-inline-end: 8px; bottom: 144px;
+  display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.reel-rail-item { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.reel-round { width: 48px; height: 48px; border-radius: 999px; display: flex; align-items: center; justify-content: center;
+  color: #fff; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); transition: background .2s ease, color .2s ease, transform .2s ease; }
+.reel-round:active { transform: scale(.94); }
+.reel-round.is-on { background: #fafafa; color: #000; border-color: #fafafa; }
+.reel-rail-label { font-size: 12px; line-height: 16px; color: rgba(255,255,255,.85); text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.reel-rail-label.is-link { text-decoration: underline; text-underline-offset: 3px; }
+
+.reel-info { position: absolute; z-index: 4; bottom: 40px; inset-inline-start: 16px; inset-inline-end: 72px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: start; color: #fff; }
+.reel-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.reel-chip { font-size: 12px; line-height: 16px; padding: 4px 8px; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.35); color: rgba(255,255,255,.9); }
+.reel-title { font-family: var(--font-david), "David Libre", Georgia, serif; font-weight: 700;
+  font-size: 28px; line-height: 32px; text-shadow: 0 2px 12px rgba(0,0,0,.5);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.reel-meta { display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; color: rgba(255,255,255,.72); }
+.reel-more { display: inline-flex; align-items: center; gap: 4px; color: #fff; font-weight: 600; }
+
+.reel-blocked { position: absolute; inset: 0; z-index: 6; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 16px; padding: 24px; text-align: center; background: #000; color: rgba(255,255,255,.8); }
+
+.reel-cta { display: flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px; width: 100%;
+  border-radius: 999px; background: #fafafa; color: #000; font-size: 16px; font-weight: 600; transition: transform .2s ease; }
+.reel-blocked .reel-cta { width: auto; }
+.reel-cta:active { transform: scale(.98); }
+
+.reel-sheet-back { position: absolute; inset: 0; z-index: 40; background: rgba(0,0,0,.4); animation: reel-fade .2s ease-out both; }
+.reel-sheet { position: absolute; inset: auto 0 0; z-index: 41; max-height: 76%; display: flex; flex-direction: column;
+  padding: 8px 24px 32px; border-radius: 24px 24px 0 0; color: #fff; text-align: start;
+  background: rgba(12,12,12,.94); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  animation: reel-up .24s cubic-bezier(.2,.8,.2,1) both; }
+.reel-sheet-handle { align-self: center; width: 40px; height: 4px; border-radius: 999px; background: rgba(255,255,255,.3); margin-bottom: 16px; }
+.reel-sheet-close { position: absolute; top: 12px; inset-inline-end: 12px; width: 40px; height: 40px; border-radius: 999px;
+  display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.8); background: rgba(255,255,255,.08); }
+.reel-sheet-title { font-family: var(--font-david), "David Libre", Georgia, serif; font-weight: 700; font-size: 24px; line-height: 32px; padding-inline-end: 48px; }
+.reel-sheet-year { font-size: 14px; line-height: 20px; color: rgba(255,255,255,.6); margin-top: 4px; }
+.reel-sheet-body { overflow-y: auto; margin: 16px 0 24px; font-size: 16px; line-height: 26px; color: rgba(255,255,255,.86); }
+
+/* the tab on the reel's edge that leads down to the rest of the site */
+.reel-cue { position: absolute; z-index: 5; top: calc(var(--fh) - 20px); left: 0; right: 0; margin: 0 auto; width: max-content;
+  display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px;
+  background: #fafafa; color: #000; font-size: 14px; font-weight: 600;
+  box-shadow: 0 8px 24px -8px rgba(0,0,0,.45); }
+/* a visitor who has not scrolled: the reel lifts twice to show the page underneath */
+.reel-nudge .reel-frame, .reel-nudge .reel-cue { animation: reel-nudge 1.2s cubic-bezier(.3,.7,.4,1) 2; }
+@keyframes reel-nudge { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-32px); } }
+@keyframes reel-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes reel-up { from { transform: translateY(100%); } to { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .reel-nudge .reel-frame, .reel-nudge .reel-cue, .reel-sheet, .reel-paused, .reel-sheet-back { animation: none; }
+}

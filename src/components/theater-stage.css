@@ -55,8 +55,11 @@ html .nx-c { display: block; z-index: 1; top: calc(100% + var(--sg) + 49px); hei
   html .nx-a { height: 38px; background-size: 2133px 38px; }
   html .nx-f { top: calc(100% + var(--sg) + 38px); }
   html .nx-c { top: calc(100% + var(--sg) + 41px); height: 14px; }
-  /* phones (13.12): the side drapes covered the deed's title and story. On a narrow screen they
-     shrink to a thin strip of velvet, and the story keeps clear of them and sits above them. */
+  /* phones (13.12): the side drapes covered the deed's title and story; on a narrow screen
+     they shrink to a thin strip of velvet */
   :root { --dw: clamp(10px, 3.5vw, 22px); }
-  html .stage-story { padding-inline: calc(var(--dw) + 14px); z-index: 3; }
 }
+/* the story never runs under a side drape, at any width (tablets too): its side padding grows
+   only when the drape reaches past the story's own margin */
+html .stage-story { z-index: 3;
+  padding-inline: max(1.25rem, calc(var(--dw) + 14px - max(0px, (100vw - 42rem) / 2))); }

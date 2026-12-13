@@ -132,9 +132,8 @@ export default function Theater({ entries }: TheaterProps) {
 
   const current = featured[idx];
 
-  // 13.12 (Tomer picked design 2): on phones the stage is a full-screen reel. No count of
-  // videos (there are hundreds and more keep coming), the title sits at the bottom and opens
-  // the story, and the page below peeks up so visitors see there is more to scroll to.
+  // 13.12 (Tomer picked design 2): on phones the stage fills the screen. No count of videos
+  // (there are hundreds and more keep coming); the title under the video opens the story.
   const [isPhone, setIsPhone] = useState(false);
   useLayoutEffect(() => {
     const mq = window.matchMedia("(max-width: 640px)");
@@ -143,14 +142,11 @@ export default function Theater({ entries }: TheaterProps) {
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
-  // both belong to one deed: moving on closes the story and clears the pause sign
+  // the story sheet belongs to one deed: moving on closes it
   const [sheetFor, setSheetFor] = useState<string | null>(null);
-  const [pausedFor, setPausedFor] = useState<string | null>(null);
   const sheetOpen = !!current && sheetFor === current.id;
-  const paused = !!current && pausedFor === current.id;
   const setSheetOpen = (open: boolean) => setSheetFor(open && current ? current.id : null);
-  const setPaused = (p: boolean) => setPausedFor(p && current ? current.id : null);
-  // the reel fills the screen under the sticky header, minus a strip of the page below
+  // the reel fills the screen under the sticky header
   const [hdrH, setHdrH] = useState(56);
   useEffect(() => {
     if (!isPhone) return;
@@ -161,25 +157,6 @@ export default function Theater({ entries }: TheaterProps) {
     const ro = new ResizeObserver(up);
     ro.observe(hd);
     return () => ro.disconnect();
-  }, [isPhone]);
-  // a visitor who has not scrolled after a few seconds sees the reel lift once, twice, to show
-  // the site waiting underneath; any scroll ends it for good
-  const [nudge, setNudge] = useState(false);
-  useEffect(() => {
-    if (!isPhone) return;
-    let moved = window.scrollY > 24;
-    const onScroll = () => {
-      if (window.scrollY > 24) {
-        moved = true;
-        setNudge(false);
-      }
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    const tid = setTimeout(() => { if (!moved) setNudge(true); }, 4500);
-    return () => {
-      clearTimeout(tid);
-      window.removeEventListener("scroll", onScroll);
-    };
   }, [isPhone]);
   const touchRef = useRef<{ x: number; y: number; t: number; unlocked: boolean } | null>(null);
 
@@ -350,8 +327,7 @@ export default function Theater({ entries }: TheaterProps) {
           // already trusts, get sound right away; if the browser blocks it, onReady falls back
           // to muted and the first tap anywhere (including on the video) turns sound on.
           mute: 0,
-          // phones: the reel draws its own controls (tap to pause, swipe for the next deed)
-          controls: isPhone ? 0 : 1,
+          controls: 1,
           rel: 0,
           modestbranding: 1,
           playsinline: 1,
@@ -382,8 +358,6 @@ export default function Theater({ entries }: TheaterProps) {
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           onStateChange: (e: { data: number; target: any }) => {
             // playing WITH sound → the show has started, raise the lights
-            if (e.data === 1) setPaused(false);
-            if (e.data === 2) setPaused(true);
             if (e.data === 1) {
               try { if (!e.target.isMuted()) setNeedsTap(false); } catch {}
             }
@@ -511,80 +485,36 @@ export default function Theater({ entries }: TheaterProps) {
   const light = pick(lang, current.ripple, current.ripple_en);
 
   // ---------------------------------------------------------------- 13.12 phones: the reel
+  // Round 2 (Tomer): the whole video, never cropped; no jumping; far fewer things on screen.
+  // Style: OpenDesign "apple" system: a black stage, the picture carries the drama, thin quiet
+  // controls in circles and capsules, blue only for actions.
   if (isPhone) {
     const en = lang === "en";
     const title = pick(lang, current.title, current.title_en);
     const story = current.description ? pick(lang, current.description, current.description_en) : "";
-    const togglePlay = () => {
-      const p = ytPlayerRef.current;
-      if (currentYtId && p) {
-        try {
-          const st = p.getPlayerState();
-          if (st === 1 || st === 3) p.pauseVideo();
-          else p.playVideo();
-        } catch {}
-        return;
-      }
-      const v = document.querySelector<HTMLVideoElement>("video[data-reel]");
-      if (v) {
-        if (v.paused) v.play().catch(() => {});
-        else v.pause();
-      }
-    };
+    const backdrop = currentYtId
+      ? `https://i.ytimg.com/vi/${currentYtId}/hqdefault.jpg`
+      : current.media_type === "image" ? current.media_url : null;
     const chevron = (d: string, cls = "w-5 h-5") => (
       <svg className={cls} fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={d} />
       </svg>
     );
     return (
-      <section className={`reel${nudge ? " reel-nudge" : ""}`} style={{ "--hdr": `${hdrH}px` } as CSSProperties}>
+      <section className="reel" style={{ "--hdr": `${hdrH}px` } as CSSProperties}>
         <div ref={nightRef} className="reel-frame" style={{ "--dark-end": "0px" } as CSSProperties}>
-          {/* the video, cut to fill the whole screen */}
-          <div className="reel-media">
-            {currentYtId ? (
-              <div key={current.id} className="reel-cover">
-                <div ref={ytMountRef} className="w-full h-full" />
-              </div>
-            ) : current.media_type === "video_upload" && current.media_url ? (
-              <video
-                key={current.id}
-                src={current.media_url}
-                autoPlay
-                playsInline
-                data-reel=""
-                ref={(v) => {
-                  if (!v || v.dataset.tried) return;
-                  v.dataset.tried = "1";
-                  v.volume = VOL / 100;
-                  v.muted = false;
-                  v.play().catch(() => {
-                    if (!soundOkRef.current) setNeedsTap(true);
-                  });
-                }}
-                onPlaying={(e) => {
-                  setPaused(false);
-                  if (!e.currentTarget.muted) setNeedsTap(false);
-                }}
-                onPause={() => setPaused(true)}
-                onEnded={() => go(1)}
-                className="absolute inset-0 w-full h-full object-cover"
-              />
-            ) : current.media_url && current.media_type === "image" ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={current.media_url} alt={title} className="absolute inset-0 w-full h-full object-cover" />
-            ) : null}
-          </div>
-          <div className="reel-shade-top" aria-hidden="true" />
-          <div className="reel-shade" aria-hidden="true" />
+          {/* the same picture, blurred, fills the screen behind the whole video */}
+          {backdrop && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img key={`bd-${current.id}`} src={backdrop} alt="" aria-hidden="true" className="reel-backdrop" />
+          )}
+          <div className="reel-veil" aria-hidden="true" />
 
-          {/* touch layer: tap pauses or plays, a sideways swipe moves to another deed, an
-              up-or-down swipe scrolls the page as usual */}
+          {/* a sideways swipe anywhere off the video moves to another deed */}
           <div
             className="reel-touch"
             aria-hidden="true"
-            onPointerDown={(e) => {
-              touchRef.current = { x: e.clientX, y: e.clientY, t: Date.now(), unlocked: soundOkRef.current };
-            }}
+            onPointerDown={(e) => { touchRef.current = { x: e.clientX, y: e.clientY, t: Date.now(), unlocked: soundOkRef.current }; }}
             onPointerCancel={() => { touchRef.current = null; }}
             onPointerUp={(e) => {
               const s = touchRef.current;
@@ -592,146 +522,134 @@ export default function Theater({ entries }: TheaterProps) {
               if (!s) return;
               const dx = e.clientX - s.x;
               const dy = e.clientY - s.y;
-              if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-                const forward = en ? dx < 0 : dx > 0;
-                go(forward ? 1 : -1);
-                return;
-              }
-              if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && Date.now() - s.t < 450) {
-                // the first touch only turns the sound on; it never pauses the show
-                if (!s.unlocked) return;
-                togglePlay();
-              }
+              if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) go((en ? dx < 0 : dx > 0) ? 1 : -1);
             }}
           />
-          {paused && !needsTap && !isBlocked && (
-            <div className="reel-paused" aria-hidden="true">
-              <svg viewBox="0 0 24 24" className="w-9 h-9"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
-            </div>
-          )}
 
-          {isBlocked && (
-            <div className="reel-blocked">
-              <p>{t(lang, "videoUnavailable")}</p>
-              <a href={current.media_url} target="_blank" rel="noopener noreferrer" className="reel-cta">
-                {t(lang, "watchOnYoutube")}
-              </a>
-            </div>
-          )}
-
-          {needsTap && (
-            <>
-              {currentYtId && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={currentYtId}
-                  src={`https://i.ytimg.com/vi/${currentYtId}/maxresdefault.jpg`}
-                  alt=""
-                  aria-hidden="true"
-                  onClick={startWatching}
-                  onLoad={(e) => { if (e.currentTarget.naturalWidth <= 120) nextThumb(e.currentTarget, currentYtId); }}
-                  onError={(e) => nextThumb(e.currentTarget, currentYtId)}
-                  className="absolute inset-0 w-full h-full object-cover bg-black"
-                  style={{ zIndex: 24 }}
-                />
-              )}
-              <div aria-hidden="true" className="absolute inset-0 pointer-events-none" style={{ zIndex: 25, background: "rgba(0,0,0,0.55)" }} />
-              <button
-                type="button"
-                onClick={startWatching}
-                className="start-plate flex items-center gap-3"
-                style={{ position: "absolute", top: "50%", left: "50%", zIndex: 30, fontFamily: 'var(--font-david), "David Libre", Georgia, serif' }}
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true" className="start-plate-icon">
-                  <path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.4 0-1.8L8.6 3.7C7.9 3.3 7 3.8 7 4.6z" fill="currentColor" />
-                </svg>
-                <span>{t(lang, "startWatching")}</span>
-              </button>
-            </>
-          )}
-
-          {/* quiet side arrows, for anyone who does not swipe */}
-          {featured.length > 1 && (
-            <>
-              <button onClick={() => go(1)} aria-label={t(lang, "ariaPrev")} className="reel-arrow reel-arrow-r">
-                {chevron("M9 5l7 7-7 7", "w-6 h-6")}
-              </button>
-              <button onClick={() => go(-1)} aria-label={t(lang, "ariaNext")} className="reel-arrow reel-arrow-l">
-                {chevron("M15 19l-7-7 7-7", "w-6 h-6")}
-              </button>
-            </>
-          )}
-
-          {/* the side rail: music and the deed's sources */}
-          <div className="reel-rail">
-            <div className="reel-rail-item">
-              <button
-                onClick={toggleMusic}
-                className={`reel-round${musicOn ? " is-on" : ""}`}
-                aria-label={musicOn ? `${t(lang, "nowPlaying")} · ${moodLabel(lang, trackIdx)}` : t(lang, "playMusic")}
-                aria-pressed={musicOn}
-              >
-                <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 18V6l11-2v12" />
-                  <circle cx="6.5" cy="18" r="2.5" />
-                  <circle cx="17.5" cy="16" r="2.5" />
-                </svg>
-              </button>
-              {musicOn ? (
-                <button className="reel-rail-label is-link" onClick={() => playMood((trackIdx + 1) % MOODS.length)}>
-                  {moodLabel(lang, trackIdx)}
-                </button>
-              ) : (
-                <span className="reel-rail-label">{en ? "Music" : "מוזיקה"}</span>
-              )}
-            </div>
-            {!current.href && (
-              <div className="reel-rail-item">
-                <button onClick={openModal} className="reel-round" aria-label={t(lang, "proofAndSources")}>
-                  <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.5C10.3 5.3 8 4.8 4 5v13c4-.2 6.3.3 8 1.5m0-13c1.7-1.2 4-1.7 8-1.5v13c-4-.2-6.3.3-8 1.5m0-13v13" />
-                  </svg>
-                </button>
-                <span className="reel-rail-label">{en ? "Sources" : "מקורות"}</span>
-              </div>
-            )}
-          </div>
-
-          {/* the title at the bottom; a tap opens the whole story */}
           <button
-            key={`info-${current.id}`}
-            type="button"
-            className="reel-info panel-rise"
-            onClick={() => setSheetOpen(true)}
-            aria-expanded={sheetOpen}
+            onClick={toggleMusic}
+            className={`reel-music${musicOn ? " is-on" : ""}`}
+            aria-label={musicOn ? `${t(lang, "nowPlaying")} · ${moodLabel(lang, trackIdx)}` : t(lang, "playMusic")}
+            aria-pressed={musicOn}
           >
-            {!current.href && entryCategories(current).length > 0 && (
-              <span className="reel-chips">
-                {entryCategories(current).slice(0, 2).map((cat) => (
-                  <span key={cat} className="reel-chip">{categoryLabel(lang, cat)}</span>
-                ))}
-              </span>
-            )}
-            <span className="reel-title">{title}</span>
-            <span className="reel-meta">
-              {current.year && <span>{current.year}</span>}
-              {current.year && <span aria-hidden="true">·</span>}
-              <span className="reel-more">
-                {en ? "The full story" : "לסיפור המלא"}
-                {chevron("M5 15l7-7 7 7", "w-4 h-4")}
-              </span>
-            </span>
+            <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M9 18V6l11-2v12" />
+              <circle cx="6.5" cy="18" r="2.5" />
+              <circle cx="17.5" cy="16" r="2.5" />
+            </svg>
           </button>
 
-          {/* the story sheet */}
+          <div className="reel-body">
+            {/* the whole video, at its own shape, with its own controls */}
+            <div className="reel-screen">
+              {currentYtId ? (
+                <div key={current.id} className="absolute inset-0">
+                  <div ref={ytMountRef} className="w-full h-full" />
+                </div>
+              ) : current.media_type === "video_upload" && current.media_url ? (
+                <video
+                  key={current.id}
+                  src={current.media_url}
+                  autoPlay
+                  playsInline
+                  controls
+                  data-reel=""
+                  ref={(v) => {
+                    if (!v || v.dataset.tried) return;
+                    v.dataset.tried = "1";
+                    v.volume = VOL / 100;
+                    v.muted = false;
+                    v.play().catch(() => {
+                      if (!soundOkRef.current) setNeedsTap(true);
+                    });
+                  }}
+                  onPlaying={(e) => { if (!e.currentTarget.muted) setNeedsTap(false); }}
+                  onEnded={() => go(1)}
+                  className="absolute inset-0 w-full h-full object-contain bg-black"
+                />
+              ) : current.media_url && current.media_type === "image" ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={current.media_url} alt={title} className="absolute inset-0 w-full h-full object-contain" />
+              ) : null}
+
+              {isBlocked && (
+                <div className="reel-blocked">
+                  <p>{t(lang, "videoUnavailable")}</p>
+                  <a href={current.media_url} target="_blank" rel="noopener noreferrer" className="reel-cta">
+                    {t(lang, "watchOnYoutube")}
+                  </a>
+                </div>
+              )}
+
+              {needsTap && (
+                <>
+                  {currentYtId && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={currentYtId}
+                      src={`https://i.ytimg.com/vi/${currentYtId}/maxresdefault.jpg`}
+                      alt=""
+                      aria-hidden="true"
+                      onClick={startWatching}
+                      onLoad={(e) => { if (e.currentTarget.naturalWidth <= 120) nextThumb(e.currentTarget, currentYtId); }}
+                      onError={(e) => nextThumb(e.currentTarget, currentYtId)}
+                      className="absolute inset-0 w-full h-full object-cover bg-black"
+                      style={{ zIndex: 24 }}
+                    />
+                  )}
+                  <div aria-hidden="true" className="absolute inset-0 pointer-events-none" style={{ zIndex: 25, background: "rgba(0,0,0,0.35)" }} />
+                  <button
+                    type="button"
+                    onClick={startWatching}
+                    className="start-plate flex items-center gap-2"
+                    style={{ position: "absolute", top: "50%", left: "50%", zIndex: 30 }}
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" className="start-plate-icon">
+                      <path d="M7 4.6v14.8c0 .8.9 1.3 1.6.9l11.6-7.4c.6-.4.6-1.4 0-1.8L8.6 3.7C7.9 3.3 7 3.8 7 4.6z" fill="currentColor" />
+                    </svg>
+                    <span>{t(lang, "startWatching")}</span>
+                  </button>
+                </>
+              )}
+            </div>
+
+            {/* under the video: the title (a tap opens the story) and the way to the next deed */}
+            <div key={`info-${current.id}`} className="reel-info panel-rise">
+              <button type="button" className="reel-title-btn" onClick={() => setSheetOpen(true)} aria-expanded={sheetOpen}>
+                <span className="reel-title">{title}</span>
+                <span className="reel-meta">
+                  {current.year && <span>{current.year}</span>}
+                  {current.year && <span aria-hidden="true">·</span>}
+                  <span className="reel-more">{en ? "The full story" : "לסיפור המלא"}</span>
+                </span>
+              </button>
+              {featured.length > 1 && (
+                <div className="reel-nav">
+                  <button onClick={() => go(-1)} aria-label={t(lang, "ariaPrev")} className="reel-circle">
+                    {chevron(en ? "M15 19l-7-7 7-7" : "M9 5l7 7-7 7")}
+                  </button>
+                  <button onClick={() => go(1)} aria-label={t(lang, "ariaNext")} className="reel-circle">
+                    {chevron(en ? "M9 5l7 7-7 7" : "M15 19l-7-7 7-7")}
+                  </button>
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* the way down to the rest of the site: one quiet line, nothing moves on its own */}
+          <a href="#catalog" className="reel-cue">
+            <span>{en ? "More of the site below" : "עוד באתר למטה"}</span>
+            {chevron("M19 9l-7 7-7-7", "w-4 h-4")}
+          </a>
+
           {sheetOpen && (
             <>
               <div className="reel-sheet-back" onClick={() => setSheetOpen(false)} aria-hidden="true" />
               <div className="reel-sheet" role="dialog" aria-modal="true" aria-label={title}>
                 <span className="reel-sheet-handle" aria-hidden="true" />
                 <button className="reel-sheet-close" onClick={() => setSheetOpen(false)} aria-label={en ? "Close" : "סגירה"}>
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                    <path strokeLinecap="round" strokeWidth={2} d="M6 6l12 12M18 6L6 18" />
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path strokeLinecap="round" strokeWidth={2.2} d="M6 6l12 12M18 6L6 18" />
                   </svg>
                 </button>
                 <h2 className="reel-sheet-title">{title}</h2>
@@ -748,12 +666,6 @@ export default function Theater({ entries }: TheaterProps) {
             </>
           )}
         </div>
-
-        {/* the way down: a light tab on the reel's edge, half on the show and half on the page */}
-        <a href="#catalog" className="reel-cue">
-          <span>{en ? "Scroll down for the whole site" : "גללו למטה לכל האתר"}</span>
-          {chevron("M19 14l-7 7m0 0l-7-7m7 7V3", "w-4 h-4 arrow-nudge")}
-        </a>
 
         {modalOpen && <Slideshow entries={featured} initialIndex={idx} onClose={() => setModalOpen(false)} />}
         <audio ref={audioRef} src={MOODS[0].file} loop preload="none" />

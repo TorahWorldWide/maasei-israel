@@ -156,5 +156,140 @@ def main():
         print("added", added, file=sys.stderr)
 
 
+# ---------------------------------------------------------------------------
+# Exact check (14.12, Tomer: "the check must be exact"). The script does not
+# decide anything any more. It lists, for every lead, the pages and list entries
+# that could be the same deed, searching the full text of each page (Hebrew and
+# English: slug, title, deed, every sentence, every quote). The matcher then
+# reads each listed page and decides same deed / different deed / unsure.
+# ---------------------------------------------------------------------------
+
+def _strings(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from _strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from _strings(v)
+
+
+def full_pages():
+    pages = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "museum", "*.json"))):
+        b = os.path.basename(f)
+        if b.count(".") > 1 or b == "reel.json":
+            continue
+        try:
+            he = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        en = {}
+        if os.path.exists(f[:-5] + ".en.json"):
+            try:
+                en = json.load(open(f[:-5] + ".en.json", encoding="utf-8"))
+            except Exception:
+                pass
+        slug = he.get("slug") or b[:-5]
+        head = norm(" ".join([slug.replace("-", " "), he.get("title", ""), he.get("deed", ""), en.get("title", "")]))
+        body = norm(" ".join(list(_strings(he)) + list(_strings(en))))
+        pages.append({"where": "site:" + slug, "title": he.get("title", ""), "deed": he.get("deed", ""),
+                      "head": " " + head + " ", "body": " " + body + " "})
+    cat = os.path.join(ROOT, "data", "leads", "live-catalog.json")
+    if os.path.exists(cat):
+        for dd in json.load(open(cat, encoding="utf-8"))["deeds"]:
+            t = " " + norm(dd["title_en"]) + " "
+            pages.append({"where": "catalog-live:" + dd["id"], "title": dd["title_en"], "deed": "", "head": t, "body": t})
+    reg = os.path.join(ROOT, "docs", "deed-registry.md")
+    if os.path.exists(reg):
+        for line in open(reg, encoding="utf-8"):
+            if line.startswith("| 1") or line.startswith("| 2") or line.startswith("| -"):
+                cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                t = " " + norm(" ".join(cells[1:])) + " "
+                pages.append({"where": "old-catalog(hidden unless also catalog-live)", "title": cells[-1], "deed": "", "head": t, "body": t})
+    for l in load_leads()["leads"]:
+        if l["status"] in ("researched", "rejected", "ask-tomer", "on-hold", "in-research", "new"):
+            t = " ".join([l.get("name_he", ""), l.get("name_en", ""), l.get("deed", ""), l.get("deed_en", ""), l.get("slug", "")])
+            pages.append({"where": "lead:%s:%s" % (l["id"], l["status"]), "title": l.get("name_he", ""), "deed": l.get("deed", ""),
+                          "head": " " + norm(t) + " ", "body": " " + norm(t) + " "})
+    return pages
+
+
+def candidates_for(c, pages):
+    names = [c.get("name_en", ""), c.get("name_he", "")] + list(c.get("aliases", []))
+    phrases = [norm(n) for n in names if len(norm(n)) > 3]
+    surnames = set()
+    for n in names:
+        w = [x for x in norm(n).split() if len(x) > 2 and x not in STOP]
+        if len(w) > 1:
+            surnames.add(w[-1])
+        elif w:
+            surnames.add(w[0])
+    topics = [norm(k) for k in c.get("keywords_en", []) + c.get("keywords_he", []) if len(norm(k)) > 3]
+    out = []
+    for p in pages:
+        score, why = 0, []
+        for ph in phrases:
+            if " " + ph + " " in p["head"]:
+                score += 10; why.append("name in title: " + ph)
+            elif " " + ph + " " in p["body"]:
+                score += 6; why.append("name in text: " + ph)
+        for sn in surnames:
+            if any(sn in w for w in why):
+                continue
+            if " " + sn + " " in p["head"]:
+                score += 4; why.append("surname in title: " + sn)
+            elif " " + sn + " " in p["body"]:
+                score += 2; why.append("surname in text: " + sn)
+        for t in topics:
+            if " " + t + " " in p["head"]:
+                score += 3; why.append("topic in title: " + t)
+            elif " " + t + " " in p["body"]:
+                score += 1; why.append("topic in text: " + t)
+        if score:
+            out.append({"where": p["where"], "score": score, "title": p["title"], "deed": p["deed"], "why": why})
+    out.sort(key=lambda x: -x["score"])
+    return out[:8]
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--apply":
+    # --apply <candidates.json> <matcher-results.json>: the matcher's decisions
+    # (same order). new -> status "new"; unsure -> "ask-tomer" with the closest
+    # page; on-site / in-list are not added. Every decision is kept in data/leads/runs/.
+    cands = json.load(open(sys.argv[2], encoding="utf-8"))
+    res = json.load(open(sys.argv[3], encoding="utf-8"))
+    assert len(cands) == len(res), "candidates and results differ in length"
+    data = load_leads()
+    today = datetime.date.today().isoformat()
+    added = 0
+    for c, r in zip(cands, res):
+        assert c.get("name_en") == r.get("name_en"), "order mismatch at %s" % c.get("name_en")
+        if r["verdict"] not in ("new", "unsure"):
+            continue
+        n = len(data["leads"]) + 1
+        data["leads"].append({
+            "id": "L%04d" % n, "name_he": c.get("name_he", ""), "name_en": c.get("name_en", ""),
+            "deed": c.get("deed", ""), "deed_en": c.get("deed_en", ""), "source": c.get("source", ""),
+            "found_in": c.get("found_in", ""),
+            "status": "new" if r["verdict"] == "new" else "ask-tomer",
+            "reason": r.get("reason_he", ""), "closest": r.get("match", ""), "found": today})
+        added += 1
+    with open(LEADS, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print("added", added)
+    sys.exit(0)
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "--candidates":
+    pages = full_pages()
+    res = []
+    for c in json.load(open(sys.argv[2], encoding="utf-8")):
+        res.append({"lead": {k: c.get(k) for k in ("name_he", "name_en", "deed", "deed_en", "source")},
+                    "possible_matches": candidates_for(c, pages)})
+    print(json.dumps(res, ensure_ascii=False, indent=1))
+    sys.exit(0)
+
+
 if __name__ == "__main__":
     main()

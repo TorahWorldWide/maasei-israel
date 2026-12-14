@@ -69,11 +69,16 @@ html .stage-story { z-index: 3;
    (before, at 768-1279px it took 100vw and slid under the left drape). */
 @media (min-width: 641px) and (max-width: 1279px) { :root { --dw: clamp(26px, 5vw, 60px); } }
 .stage-screen { width: min(100% - 2 * max(var(--dw), 2.75rem), max(1240px, 60vw), calc((100vh - 12rem) * 16 / 9)); }
+/* computers: the screen keeps the same share of the window (about 60 to 70 percent wide)
+   and always leaves room under it for the title, on short laptop screens too */
+@media (min-width: 1280px) and (max-width: 2499px) {
+  .stage-screen { width: min(1240px, 70vw, calc((100vh - 17rem) * 16 / 9)); }
+}
 @media (max-width: 767px) { .stage-screen { width: min(100% - 2 * var(--dw), calc((100vh - 12rem) * 16 / 9)); } }
 /* the side notes (spark, light) only where a full-size screen and both notes fit between the drapes */
 .stage-side { display: none; }
 @media (min-width: 2500px) {
   .stage-row { display: grid; align-items: center; gap: 2rem; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
   .stage-side { display: block; }
-  .stage-screen { width: min(max(1240px, 60vw), calc((100vh - 12rem) * 16 / 9)); }
+  .stage-screen { width: min(max(1240px, 60vw), calc((100vh - 17rem) * 16 / 9)); }
 }

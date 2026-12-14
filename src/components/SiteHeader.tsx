@@ -27,17 +27,17 @@ export default function SiteHeader() {
             />
           </svg>
           <span
-            className="text-xl font-bold tracking-tight"
+            className="text-lg min-[400px]:text-xl font-bold tracking-tight whitespace-nowrap"
             style={{ fontFamily: "var(--font-david), serif" }}
           >
             {t(lang, "siteTitle")}
           </span>
         </Link>
-        <nav className="flex items-center gap-3 text-sm">
+        <nav className="flex items-center gap-2 min-[400px]:gap-3 text-sm">
           <LangToggle />
           <Link
             href="/submit"
-            className="hdr-cta bg-[#6b4426] text-[#f6f1e6] font-semibold px-4 py-2 rounded-full hover:bg-[#553419] transition-colors shadow-sm"
+            className="hdr-cta bg-[#6b4426] text-[#f6f1e6] font-semibold whitespace-nowrap px-3 min-[400px]:px-4 py-2 rounded-full hover:bg-[#553419] transition-colors shadow-sm"
           >
             {t(lang, "submit")}
           </Link>

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 
 // 14.12 test-branch only: the home page in many screen sizes at once, for screenshots.
-// Remove before this branch goes live.
+// Remove before this branch goes live. Also hidden on the live site: returns 404 in production.
 export const metadata: Metadata = { title: "device check", robots: { index: false, follow: false } };
 
 const SETS: Record<string, [number, number, string][]> = {
@@ -12,7 +13,9 @@ const SETS: Record<string, [number, number, string][]> = {
 };
 
 export default async function DeviceCheck({ searchParams }: { searchParams: Promise<{ set?: string; scale?: string }> }) {
+  if (process.env.VERCEL_ENV === "production") notFound();
   const sp = await searchParams;
+  const touch = sp.set === "phones" || sp.set === "tablets" || !sp.set;
   const list = SETS[sp.set ?? "phones"] ?? SETS.phones;
   const scale = Number(sp.scale) || 1;
   return (
@@ -21,7 +24,7 @@ export default async function DeviceCheck({ searchParams }: { searchParams: Prom
         <figure key={`${w}x${h}`} id={`d-${w}x${h}`} style={{ margin: 0 }}>
           <figcaption style={{ font: "600 14px system-ui", marginBottom: 6, color: "#222" }}>{name} {w}x{h}</figcaption>
           <div style={{ width: w * scale, height: h * scale, overflow: "hidden", border: "1px solid #999", background: "#000" }}>
-            <iframe src="/" title={`${w}x${h}`} width={w} height={h} style={{ border: 0, transform: `scale(${scale})`, transformOrigin: "0 0" }} />
+            <iframe src="/" title={`${w}x${h}`} width={w} height={h} scrolling={touch ? "no" : undefined} style={{ border: 0, transform: `scale(${scale})`, transformOrigin: "0 0" }} />
           </div>
         </figure>
       ))}

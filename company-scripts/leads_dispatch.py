@@ -23,9 +23,11 @@ USAGE
 
 RULE 2 (one parent Jewish)
   The researcher's input from --next points to docs/jewish-parent-method.md.
-  A --reject or --ask whose reason mentions rule 2 fails unless the lead has a
-  log at data/leads/rule2/<lead>.md with a filled line for each of the ten
-  directions in the method (template: data/leads/rule2/TEMPLATE.md).
+  The ten directions there are tips, used only until the researcher is
+  reasonably sure either way. A --reject or --ask whose reason mentions rule 2
+  fails unless the lead has a log at data/leads/rule2/<lead>.md with a filled
+  decision line and a filled evidence line (source and quote, or for "not
+  sure", what was tried). Template: data/leads/rule2/TEMPLATE.md.
 """
 import datetime, json, os, re, sys
 
@@ -38,22 +40,22 @@ RULE2_WORDS = re.compile(r"rule\s*2|rule2|\u05db\u05dc\u05dc\s*2", re.I)
 
 
 def check_rule2_log(lid, why):
-    """A rule 2 reject/ask needs a log that tried all ten directions."""
+    """A rule 2 reject/ask needs a logged decision with its evidence."""
     if not RULE2_WORDS.search(why):
         return
     p = os.path.join(RULE2_DIR, lid + ".md")
     if not os.path.exists(p):
-        sys.exit("RULE 2 LOG MISSING: write data/leads/rule2/%s.md from TEMPLATE.md, "
-                 "trying every direction in %s, then run this again." % (lid, RULE2_METHOD))
+        sys.exit("RULE 2 LOG MISSING: write data/leads/rule2/%s.md from TEMPLATE.md "
+                 "(decision + evidence; tips in %s), then run this again." % (lid, RULE2_METHOD))
     lines = open(p, encoding="utf-8").read().splitlines()
-    empty = []
-    for n in range(1, 11):
-        row = [x for x in lines if x.strip().startswith("%d." % n)]
-        if not row or not row[0].split(":", 1)[-1].strip():
-            empty.append(n)
-    if empty:
-        sys.exit("RULE 2 LOG INCOMPLETE: data/leads/rule2/%s.md has no answer for direction(s) %s. "
-                 "Write what was found, or why it could not be checked." % (lid, ", ".join(map(str, empty))))
+
+    def filled(label):
+        row = [x for x in lines if x.strip().startswith(label)]
+        return bool(row) and bool(row[0].split(":", 1)[-1].strip())
+    missing = [lab for lab in ("\u05d4\u05d7\u05dc\u05d8\u05d4", "\u05e8\u05d0\u05d9\u05d4") if not filled(lab)]
+    if missing:
+        sys.exit("RULE 2 LOG INCOMPLETE: data/leads/rule2/%s.md needs a filled decision line and evidence line "
+                 "(source and exact quote, or what was tried if still not sure)." % lid)
 
 
 def now():
@@ -106,8 +108,8 @@ def main(a):
         print(json.dumps({"lead_id": l["id"], "name_he": l["name_he"], "name_en": l["name_en"],
                           "deed": l["deed"], "deed_en": l.get("deed_en", ""), "source": l["source"],
                           "note": "Research only this deed. Put \"lead_id\": \"%s\" in the page's meta." % l["id"],
-                          "rule2": "If no source shows that one parent is Jewish, follow %s (ten directions) "
-                                   "and keep the log in data/leads/rule2/%s.md before any reject or ask." % (RULE2_METHOD, l["id"])},
+                          "rule2": "If no source shows that one parent is Jewish, use the tips in %s until you are reasonably sure "
+                                   "either way, and log the decision and its evidence in data/leads/rule2/%s.md before any reject or ask." % (RULE2_METHOD, l["id"])},
                          ensure_ascii=False, indent=1))
     elif cmd == "--gate":
         slug = a[1]

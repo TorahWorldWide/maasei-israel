@@ -624,7 +624,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
                       style={{ zIndex: 24 }}
                     />
                   )}
-                  <div aria-hidden="true" className="absolute inset-0 pointer-events-none" style={{ zIndex: 25, background: "rgba(0,0,0,0.35)" }} />
+                  <div aria-hidden="true" className="absolute inset-0 pointer-events-none" style={{ zIndex: 25, background: "rgba(0,0,0,0.62)" }} />
                   <button
                     type="button"
                     onClick={startWatching}

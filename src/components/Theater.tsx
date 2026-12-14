@@ -547,7 +547,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
               <p className="reel-intro-line">
                 <span className="reel-intro-tag">{en ? "What the people of Israel gave the world" : "מה עם ישראל נתן לעולם"}</span>
                 {stats && stats.deeds > 0 && (
-                  <span>
+                  <span className="reel-intro-count">
                     {stats.deeds.toLocaleString(en ? "en-US" : "he-IL")} {en ? "deeds" : "מעשים"}
                     {" · "}
                     {stats.sources.toLocaleString(en ? "en-US" : "he-IL")} {en ? "sources" : "מקורות"}
@@ -764,9 +764,11 @@ export default function Theater({ entries, stats }: TheaterProps) {
         <div className="nx nx-c" aria-hidden="true" />
         <div className="nx nx-d" aria-hidden="true" />
         <div className="nx nx-f" aria-hidden="true" />
-        <div className="mx-auto xl:grid xl:items-center xl:gap-8 xl:max-w-[1640px] xl:[grid-template-columns:minmax(0,1fr)_auto_minmax(0,1fr)]">
+        {/* 14.12 (Tomer): every computer gets the same stage; the screen scales with the window
+            (theater-stage.css). The side notes only show where they fit beside it. */}
+        <div className="stage-row mx-auto">
           {/* SPARK — reading-start side; flips automatically with dir (rtl/ltr) */}
-          <aside key={`spark-${current.id}`} className="hidden xl:block relative justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>
+          <aside key={`spark-${current.id}`} className="stage-side relative justify-self-end max-w-[17rem] panel-rise" style={{ textAlign: "end" }}>
             {spark && (
               <div className="pe-6" style={{ borderInlineEnd: "1px solid rgba(239,229,210,0.16)" }}>
                 <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: "#c4a27a" }}>
@@ -777,7 +779,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
             )}
           </aside>
 
-        <div className="relative mx-auto w-[min(100vw,1240px,calc((100vh_-_12rem)*16/9))] xl:w-[min(100vw_-_40rem,1240px,calc((100vh_-_12rem)*16/9))]">
+        <div className="stage-screen relative mx-auto">
           {/* the screen + arrows (arrows centered on the screen itself) */}
           <div className="relative" ref={screenBoxRef}>
             {needsTap && (
@@ -943,7 +945,7 @@ export default function Theater({ entries, stats }: TheaterProps) {
         </div>
 
           {/* LIGHT — reading-end side */}
-          <aside key={`light-${current.id}`} className="hidden xl:block relative justify-self-start max-w-[17rem] panel-rise" style={{ textAlign: "start" }}>
+          <aside key={`light-${current.id}`} className="stage-side relative justify-self-start max-w-[17rem] panel-rise" style={{ textAlign: "start" }}>
             {light && (
               <div className="ps-6" style={{ borderInlineStart: "1px solid rgba(239,229,210,0.16)" }}>
                 <p className="text-[11px] tracking-[0.14em] uppercase mb-2.5" style={{ color: "#c4a27a" }}>

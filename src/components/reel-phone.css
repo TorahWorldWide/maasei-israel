@@ -104,6 +104,26 @@
   background: #272729; color: #2997ff; }
 .reel-hint-icon svg { width: 20px; height: 20px; }
 
+/* 14.12 (Tomer): about the same on every phone. Narrow phones (360-400px) get slightly
+   smaller type and margins, so the title keeps its full width and the top line stays one row;
+   short phones (iPhone SE) keep room for the story under the title. */
+@media (max-width: 400px) {
+  .reel-intro { gap: 8px; padding-inline: 16px; }
+  .reel-intro-line { font-size: 12px; column-gap: 6px; }
+  .reel-intro-tag::after { margin-inline-start: 6px; }
+  .reel-info { gap: 10px; padding-inline: 16px; }
+  .reel-info-top { gap: 12px; }
+  .reel-title { font-size: 21px; }
+  .reel-meta { font-size: 13px; }
+  .reel-preview { font-size: 15px; }
+  .reel-circle { width: 34px; height: 34px; }
+}
+@media (max-width: 365px) { .reel-intro-count { display: none; } }
+@media (max-height: 700px) {
+  .reel-info { padding-top: 12px; gap: 8px; }
+  .reel-title { font-size: 20px; -webkit-line-clamp: 4; }
+}
+
 /* the cream line under the reel says the same as the intro band, so phones skip it */
 @media (max-width: 640px) {
   .ent.ent-slim { padding: 0; }

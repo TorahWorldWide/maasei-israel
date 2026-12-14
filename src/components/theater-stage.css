@@ -63,3 +63,17 @@ html .nx-c { display: block; z-index: 1; top: calc(100% + var(--sg) + 49px); hei
    only when the drape reaches past the story's own margin */
 html .stage-story { z-index: 3;
   padding-inline: max(1.25rem, calc(var(--dw) + 14px - max(0px, (100vw - 42rem) / 2))); }
+
+/* 14.12 (Tomer): the stage looks the same on every computer. The screen grows with the window,
+   stays clear of the side drapes, leaves room for its arrows and never runs off the edge
+   (before, at 768-1279px it took 100vw and slid under the left drape). */
+@media (min-width: 641px) and (max-width: 1279px) { :root { --dw: clamp(26px, 5vw, 60px); } }
+.stage-screen { width: min(100% - 2 * max(var(--dw), 2.75rem), max(1240px, 60vw), calc((100vh - 12rem) * 16 / 9)); }
+@media (max-width: 767px) { .stage-screen { width: min(100% - 2 * var(--dw), calc((100vh - 12rem) * 16 / 9)); } }
+/* the side notes (spark, light) only where a full-size screen and both notes fit between the drapes */
+.stage-side { display: none; }
+@media (min-width: 2500px) {
+  .stage-row { display: grid; align-items: center; gap: 2rem; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .stage-side { display: block; }
+  .stage-screen { width: min(max(1240px, 60vw), calc((100vh - 12rem) * 16 / 9)); }
+}

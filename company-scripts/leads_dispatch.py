@@ -20,12 +20,40 @@ USAGE
   --reject <lead> <why>  the researcher threw it out (e.g. rule 2): lead -> "rejected".
   --ask <lead> <why>     needs Tomer (rule 2 grandparent, rule 3): lead -> "ask-tomer".
   --release <lead>       research stopped without a result: lead -> "new" again.
+
+RULE 2 (one parent Jewish)
+  The researcher's input from --next points to docs/jewish-parent-method.md.
+  A --reject or --ask whose reason mentions rule 2 fails unless the lead has a
+  log at data/leads/rule2/<lead>.md with a filled line for each of the ten
+  directions in the method (template: data/leads/rule2/TEMPLATE.md).
 """
-import datetime, json, os, sys
+import datetime, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEADS = os.path.join(ROOT, "data", "leads", "leads.json")
 MUSEUM = os.path.join(ROOT, "data", "museum")
+RULE2_DIR = os.path.join(ROOT, "data", "leads", "rule2")
+RULE2_METHOD = "docs/jewish-parent-method.md"
+RULE2_WORDS = re.compile(r"rule\s*2|rule2|\u05db\u05dc\u05dc\s*2", re.I)
+
+
+def check_rule2_log(lid, why):
+    """A rule 2 reject/ask needs a log that tried all ten directions."""
+    if not RULE2_WORDS.search(why):
+        return
+    p = os.path.join(RULE2_DIR, lid + ".md")
+    if not os.path.exists(p):
+        sys.exit("RULE 2 LOG MISSING: write data/leads/rule2/%s.md from TEMPLATE.md, "
+                 "trying every direction in %s, then run this again." % (lid, RULE2_METHOD))
+    lines = open(p, encoding="utf-8").read().splitlines()
+    empty = []
+    for n in range(1, 11):
+        row = [x for x in lines if x.strip().startswith("%d." % n)]
+        if not row or not row[0].split(":", 1)[-1].strip():
+            empty.append(n)
+    if empty:
+        sys.exit("RULE 2 LOG INCOMPLETE: data/leads/rule2/%s.md has no answer for direction(s) %s. "
+                 "Write what was found, or why it could not be checked." % (lid, ", ".join(map(str, empty))))
 
 
 def now():
@@ -77,7 +105,9 @@ def main(a):
         save(d)
         print(json.dumps({"lead_id": l["id"], "name_he": l["name_he"], "name_en": l["name_en"],
                           "deed": l["deed"], "deed_en": l.get("deed_en", ""), "source": l["source"],
-                          "note": "Research only this deed. Put \"lead_id\": \"%s\" in the page's meta." % l["id"]},
+                          "note": "Research only this deed. Put \"lead_id\": \"%s\" in the page's meta." % l["id"],
+                          "rule2": "If no source shows that one parent is Jewish, follow %s (ten directions) "
+                                   "and keep the log in data/leads/rule2/%s.md before any reject or ask." % (RULE2_METHOD, l["id"])},
                          ensure_ascii=False, indent=1))
     elif cmd == "--gate":
         slug = a[1]
@@ -101,8 +131,10 @@ def main(a):
     elif cmd == "--done":
         set_status(a[1], "researched", slug=a[2])
     elif cmd == "--reject":
+        check_rule2_log(a[1], " ".join(a[2:]))
         set_status(a[1], "rejected", reason=" ".join(a[2:]))
     elif cmd == "--ask":
+        check_rule2_log(a[1], " ".join(a[2:]))
         set_status(a[1], "ask-tomer", reason=" ".join(a[2:]))
     elif cmd == "--release":
         set_status(a[1], "new")

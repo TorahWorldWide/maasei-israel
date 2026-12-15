@@ -94,6 +94,12 @@
             ]
           },
           {
+            "text": "According to the recollections of his colleague Robert Baldwin, Kornberg came from a Jewish immigrant working-class family.",
+            "claims": [
+              "c-held-1"
+            ]
+          },
+          {
             "text": "He was the youngest of Joseph and Lena Kornberg's three children.",
             "claims": [
               "c4"
@@ -1001,6 +1007,14 @@
       "quote": "contributed significantly to his studies of DNA replication during the 1950s.",
       "status": "confirmed",
       "locator": "שורה 29"
+    },
+    {
+      "id": "c-held-1",
+      "text": "לפי זיכרונותיו של עמיתו רוברט בולדווין, קורנברג בא ממשפחת מהגרים יהודית ממעמד הפועלים.",
+      "source": "src-held-1",
+      "quote": "He came from a Jewish immigrant working-class family.",
+      "status": "confirmed",
+      "locator": "read directly on the source page 2026-12-15"
     }
   ],
   "sources": [
@@ -1063,6 +1077,13 @@
       "label": "Stanford Medicine News Center: Nobel laureate Arthur Kornberg dies at 89 (2007)",
       "url": "https://med.stanford.edu/news/all-news/2007/10/nobel-laureate-arthur-kornberg-dies-at-89.html",
       "kind": "press"
+    },
+    {
+      "id": "src-held-1",
+      "label": "Robert L. Baldwin, Recollections of Arthur Kornberg (1918-2007), Protein Science, 2008 (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2248304/",
+      "kind": "academic",
+      "date": "2026-12-15"
     }
   ],
   "media": [

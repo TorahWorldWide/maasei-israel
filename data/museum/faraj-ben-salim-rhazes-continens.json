@@ -106,6 +106,12 @@
             ]
           },
           {
+            "text": "לפי האנציקלופדיה איראניקה, פרג' בן סאלם היה רופא יהודי מג'ירג'נטי, היא אגריג'נטו שבסיציליה.",
+            "claims": [
+              "c-held-1"
+            ]
+          },
+          {
             "text": "הוא פעל במחצית השנייה של המאה ה-13.",
             "claims": [
               "c2026112815"
@@ -667,6 +673,14 @@
       "locator": "audit 2026-11-29",
       "status": "confirmed",
       "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-held-1",
+      "text": "לפי האנציקלופדיה איראניקה, פרג' בן סאלם היה רופא יהודי מג'ירג'נטי, היא אגריג'נטו שבסיציליה.",
+      "source": "src-held-1",
+      "quote": "by Faraj b. Sālem, a Jewish physician from Girgenti (i.e., Agrigento, Sicily)",
+      "status": "confirmed",
+      "locator": "read directly on the source page 2026-12-15"
     }
   ],
   "sources": [
@@ -700,6 +714,13 @@
       "label": "Jewish Encyclopedia: Faraj ben Salim",
       "url": "https://www.jewishencyclopedia.com/articles/6015-faraj-ben-salim.html",
       "kind": "reference"
+    },
+    {
+      "id": "src-held-1",
+      "label": "Encyclopaedia Iranica, ערך Ḥāwi, al- (לוץ ריכטר-ברנבורג)",
+      "url": "https://www.iranicaonline.org/articles/hawi-medical-book/",
+      "kind": "reference",
+      "date": "2026-12-15"
     }
   ],
   "media": [

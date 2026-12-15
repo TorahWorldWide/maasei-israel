@@ -214,13 +214,13 @@
      {
       "text": "Arnon and Sela succeeded in synthesizing in the laboratory a substance that aroused the immune system, the first synthetic antigen.",
       "claims": [
-       "c26"
+       "c-fix-1"
       ]
      },
      {
       "text": "Together with Dvora Teitelbaum, they discovered that such a synthetic substance could suppress in animals a disease that serves as a model for multiple sclerosis.",
       "claims": [
-       "c27"
+       "c-fix-2"
       ]
      }
     ],
@@ -249,7 +249,7 @@
    "paragraphs": [
     [
      {
-      "text": "The drug was first investigated in humans at Hadassah-Hebrew University in Jerusalem and at the Albert Einstein College of Medicine in New York.",
+      "text": "According to the Weizmann Institute's press release, the drug was first investigated in humans at Hadassah-Hebrew University in Jerusalem and at the Albert Einstein College of Medicine in New York.",
       "claims": [
        "c7"
       ]
@@ -275,13 +275,13 @@
       ]
      },
      {
-      "text": "In a decisive double-blind trial, between 1991 and 1994, the drug was tested on several hundred patients in eleven hospitals in the US.",
+      "text": "The release adds that in a decisive double-blind trial, between 1991 and 1994, the drug was tested on several hundred patients in eleven hospitals in the US.",
       "claims": [
        "c8"
       ]
      },
      {
-      "text": "A request for marketing approval was filed with the FDA in the year before the approval.",
+      "text": "It also says that a request for marketing approval was filed with the FDA in the year before the approval.",
       "claims": [
        "c9"
       ]
@@ -291,7 +291,7 @@
      {
       "text": "Almost thirty years of research and experimentation passed between the discovery and the approval.",
       "claims": [
-       "c28"
+       "c-fix-3"
       ]
      }
     ]
@@ -346,7 +346,7 @@
      {
       "text": "According to the Jewish Women's Archive, Copaxone allows patients to lead near-normal lives.",
       "claims": [
-       "c29"
+       "c-fix-4"
       ]
      }
     ]
@@ -385,7 +385,7 @@
       ]
      },
      {
-      "text": "According to reports, Yeda received 8%-9% of the sales, around $2 billion.",
+      "text": "According to 2013 reports, Yeda had received 8%-9% of the sales, around $2 billion up to then.",
       "claims": [
        "c45"
       ]
@@ -393,7 +393,7 @@
      {
       "text": "Copaxone is considered one of the great successes of the Israeli pharmaceutical industry.",
       "claims": [
-       "c30"
+       "c-fix-5"
       ]
      }
     ]
@@ -451,7 +451,7 @@
    "paragraphs": [
     [
      {
-      "text": "Rising antisemitism drove his family to Romania and then to Palestine, where he arrived at age 17.",
+      "text": "Rising antisemitism drove Michael Sela's family to Romania and then to Palestine, where he arrived at age 17.",
       "claims": [
        "c52"
       ]
@@ -479,19 +479,19 @@
      {
       "text": "She was born in Tel Aviv on June 1, 1933.",
       "claims": [
-       "c32"
+       "c-fix-6"
       ]
      },
      {
       "text": "In 1957 she became Sela's first doctoral student.",
       "claims": [
-       "c33"
+       "c-fix-7"
       ]
      }
     ],
     [
      {
-      "text": "Arnon holds the Paul Ehrlich Chair of Immunology, and Sela held the W. Garfield Weston Chair.",
+      "text": "According to the Weizmann Institute's 1996 press release, Arnon then held the Paul Ehrlich Chair of Immunology, and Sela the W. Garfield Weston Chair.",
       "claims": [
        "c14"
       ]
@@ -566,7 +566,7 @@
      ]
     },
     {
-     "says": "Cochrane review (2010): partly effective against relapses, but with no significant effect on sustained disability progression.",
+     "says": "Cochrane review (2021): partly effective against relapses, but with no significant effect on sustained disability progression.",
      "claims": [
       "c-aud-20261127-4"
      ]
@@ -740,7 +740,7 @@
    "text": "ארנון וסלע הצליחו לסנתז במעבדה לראשונה חומר שעורר את מערכת החיסון, האנטיגן הסינתטי הראשון.",
    "source": "src6",
    "quote": "They succeeded in synthesizing, for the first time in the laboratory, a substance that aroused the body’s immune system, the first synthetic antigen.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 12"
   },
   {
@@ -748,7 +748,7 @@
    "text": "יחד עם דבורה טייטלבוים גילו שחומר סינתטי מהמעבדה יכול לדכא בבעלי חיים מחלה שמשמשת מודל לטרשת נפוצה.",
    "source": "src6",
    "quote": "Together with another doctoral student, Devorah Teitelbaum, they discovered that a synthetic material produced in their laboratory could suppress a disease in animals that serves as a model for multiple sclerosis.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 12"
   },
   {
@@ -804,7 +804,7 @@
    "text": "עברו כמעט שלושים שנות מחקר וניסוי בין הגילוי לבין אישור קופקסון לשימוש רפואי.",
    "source": "src6",
    "quote": "Almost thirty years of research and experimentation elapsed between this pioneering discovery and the approval for medical use of Copaxone®",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 12"
   },
   {
@@ -844,7 +844,7 @@
    "text": "לפי המאמר, קופקסון מאפשרת לחולים לנהל חיים כמעט רגילים.",
    "source": "src6",
    "quote": "allows sufferers to lead near-normal lives",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 12"
   },
   {
@@ -876,7 +876,7 @@
    "text": "קופקסון נחשבת לאחת ההצלחות הגדולות של תעשיית התרופות הישראלית.",
    "source": "src6",
    "quote": "Copaxone is considered one of the great successes of the Israeli pharmaceutical industry.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 12"
   },
   {
@@ -932,7 +932,7 @@
    "text": "רות ארנון נולדה בתל אביב ב-1 ביוני 1933.",
    "source": "src6",
    "quote": "She was born in Tel Aviv on June 1, 1933.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 7"
   },
   {
@@ -940,7 +940,7 @@
    "text": "ארנון הפכה ב-1957 לתלמידת הדוקטורט הראשונה של מיכאל סלע במכון ויצמן.",
    "source": "src6",
    "quote": "became Sela’s first doctoral student in 1957",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 11"
   },
   {
@@ -1020,7 +1020,7 @@
   },
   {
    "id": "c-aud-20261127-4",
-   "text": "סקירת קוקרן (2010): התרופה יעילה חלקית בהפחתת התקפים, אבל בלי השפעה מובהקת על החמרה מתמשכת של הנכות.",
+   "text": "סקירת קוקרן (2021): התרופה יעילה חלקית בהפחתת התקפים, אבל בלי השפעה מובהקת על החמרה מתמשכת של הנכות.",
    "source": "src9002",
    "quote": "without any significant effect on clinical progression of disease measured as sustained disability",
    "locator": "audit 2026-11-27",
@@ -1035,6 +1035,55 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "Arnon and Sela succeeded in synthesizing in the laboratory a substance that aroused the immune system, the first synthetic antigen.",
+   "source": "src-fix-1",
+   "quote": "They succeeded in synthesizing, for the first time in the laboratory, a substance that aroused the body’s immune system, the first synthetic antigen.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "Together with Dvora Teitelbaum, they discovered that such a synthetic substance could suppress in animals a disease that serves as a model for multiple sclerosis.",
+   "source": "src-fix-1",
+   "quote": "Together with another doctoral student, Devorah Teitelbaum, they discovered that a synthetic material produced in their laboratory could suppress a disease in animals that serves as a model for multiple sclerosis.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "Almost thirty years of research and experimentation passed between the discovery and the approval.",
+   "source": "src-fix-1",
+   "quote": "Almost thirty years of research and experimentation elapsed between this pioneering discovery and the approval for medical use of Copaxone®",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "According to the Jewish Women's Archive, Copaxone allows patients to lead near-normal lives.",
+   "source": "src-fix-1",
+   "quote": "allows sufferers to lead near-normal lives",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-5",
+   "text": "Copaxone is considered one of the great successes of the Israeli pharmaceutical industry.",
+   "source": "src-fix-1",
+   "quote": "Copaxone is considered one of the great successes of the Israeli pharmaceutical industry.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-6",
+   "text": "She was born in Tel Aviv on June 1, 1933.",
+   "source": "src-fix-1",
+   "quote": "She was born in Tel Aviv on June 1, 1933.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-7",
+   "text": "In 1957 she became Sela's first doctoral student.",
+   "source": "src-fix-1",
+   "quote": "became Sela’s first doctoral student in 1957",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1046,7 +1095,7 @@
   },
   {
    "id": "src2",
-   "label": "EurekAlert, Weizmann Institute press release, 27.12.1996",
+   "label": "Weizmann Institute press release (via EurekAlert), 23.12.1996",
    "url": "https://www.eurekalert.org/pub_releases/1996-12/WI-CGFA-271296.php",
    "kind": "press"
   },
@@ -1095,10 +1144,16 @@
   },
   {
    "id": "src9002",
-   "label": "Cochrane, La Mantia et al., Glatiramer acetate for multiple sclerosis (CD004678), 2010",
+   "label": "Cochrane, La Mantia et al., Glatiramer acetate for multiple sclerosis (CD004678), 2021",
    "url": "https://www.cochrane.org/CD004678",
    "kind": "reference",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Jewish Women's Archive, encyclopedia article 'Ruth Arnon' by Alice Shalvi",
+   "url": "https://jwa.org/encyclopedia/article/arnon-ruth",
+   "kind": "reference"
   }
  ],
  "media": [
@@ -1185,7 +1240,7 @@
    "hosting": "embed",
    "caption": "A segment in the \"Israeli Minute\" series about Copaxone, with scientific advice by Dr. Eitan Krein.",
    "illustrates": [
-    "c30"
+    "c-fix-5"
    ],
    "spoken": "he",
    "audio_tracks": [
@@ -1493,9 +1548,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 66,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 13
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 13,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "weizmann-copaxone-multiple-sclerosis.try2",

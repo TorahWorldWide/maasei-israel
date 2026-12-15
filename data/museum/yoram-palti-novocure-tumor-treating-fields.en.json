@@ -7,7 +7,7 @@
  "title": "Prof. Yoram Palti of the Technion developed electric fields against brain tumors in a basement in Haifa, and the FDA approved",
  "trailer": [
   {
-   "text": "Prof. Yoram Palti, a physician born in Haifa and a professor of physiology and biophysics at the Technion, is the Israeli scientist who, according to ynet, turned electricity into a new weapon against cancer.",
+   "text": "Prof. Yoram Palti, a physician born in Haifa who was a professor of physiology and biophysics at the Technion, was the Israeli scientist who, according to ynet, turned electricity into a new weapon against cancer.",
    "claims": [
     "c5",
     "c8",
@@ -44,9 +44,10 @@
  "glance": [
   {
    "label": "Founder",
-   "value": "Prof. Yoram Palti",
+   "value": "Prof. Yoram Palti, with a team of three",
    "claims": [
-    "c11"
+    "c11",
+    "c-fix-1"
    ]
   },
   {
@@ -58,7 +59,7 @@
   },
   {
    "label": "Where",
-   "value": "Haifa: a basement laboratory, and today the development center",
+   "value": "Haifa: a basement laboratory, and the development center (2021)",
    "claims": [
     "c2",
     "c76"
@@ -135,6 +136,7 @@
      {
       "text": "Globes wrote in 2016 that two of the first ten participants in Novocure's trial, conducted eight years earlier, were still alive, while the average life expectancy for the disease was six months.",
       "claims": [
+       "c-fix-2",
        "c25"
       ]
      }
@@ -228,9 +230,10 @@
     ],
     [
      {
-      "text": "According to Nature, on the basis of the idea and preliminary in vitro experiments, Palti founded Novocure in 2000.",
+      "text": "According to Nature, on the basis of the idea and preliminary in vitro experiments, Palti founded Novocure in 2000, and according to Globes he did so with a team of three.",
       "claims": [
-       "c11"
+       "c11",
+       "c-fix-1"
       ]
      },
      {
@@ -343,7 +346,7 @@
       ]
      },
      {
-      "text": "Novocure CEO Asaf Danziger said that in meetings people told Palti to his face that he did not understand the field and that it was a big craziness.",
+      "text": "Asaf Danziger, then Novocure's CEO, said in 2021 that in meetings people told Palti to his face that he did not understand the field and that it was a big craziness.",
       "claims": [
        "c17"
       ]
@@ -451,7 +454,7 @@
       ]
      },
      {
-      "text": "According to Novocure, this was its first commercial approval in the US for treating cancer.",
+      "text": "According to Novocure, the approval was granted under the FDA's Premarket Approval pathway.",
       "claims": [
        "c44"
       ]
@@ -679,10 +682,15 @@
       ]
      },
      {
-      "text": "According to the AACR, Palti died on January 11, 2026, at the age of 88, and according to ynet, until his death he was a professor emeritus at the faculty.",
+      "text": "According to the AACR, Palti died on January 11, 2026, at the age of 88.",
       "claims": [
-       "c7",
        "c-aud-20261128-1"
+      ]
+     },
+     {
+      "text": "ynet wrote that he died at 89, and that until his death he was a professor emeritus at the faculty.",
+      "claims": [
+       "c7"
       ]
      }
     ]
@@ -767,7 +775,7 @@
    "question": "When did the first clinical trials in glioblastoma begin?",
    "versions": [
     {
-     "says": "Novocure: in 2003 a phase 1/2 trial began in glioblastoma",
+     "says": "Novocure: in 2004 a phase 1/2 trial began in glioblastoma",
      "claims": [
       "c47"
      ]
@@ -1266,7 +1274,7 @@
   },
   {
    "id": "c44",
-   "text": "לפי נובוקיור, ב-2011 אישר ה-FDA את הטיפול בגליובלסטומה חוזרת, האישור המסחרי האמריקאי הראשון של החברה לאינדיקציה בסרטן.",
+   "text": "לפי נובוקיור, ב-2011 אישר ה-FDA את הטיפול בגליובלסטומה חוזרת, במסלול Premarket Approval.",
    "source": "src3",
    "quote": "The U.S. Food and Drug Administration approves Tumor Treating Fields therapy for treatment of recurrent glioblastoma under the Premarket Approval pathway.",
    "status": "confirmed",
@@ -1474,7 +1482,7 @@
   },
   {
    "id": "c47",
-   "text": "לפי נובוקיור, ב-2003 החל ניסוי פאזה 1/2 בגליובלסטומה מולטיפורמה.",
+   "text": "לפי נובוקיור, ב-2004 החל ניסוי פאזה 1/2 בגליובלסטומה מולטיפורמה.",
    "source": "src3",
    "quote": "A phase 1 / phase 2 trial investigating the safety and efficacy of Tumor Treating Fields therapy begins in glioblastoma multiforme, a form of advanced brain cancer.",
    "status": "confirmed",
@@ -1598,6 +1606,20 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to Globes (2016), Palti founded the firm with a team of three.",
+   "source": "src8",
+   "quote": "Palti founded the firm with a team of three.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "According to Globes (2016), two of the first ten trial participants, from a trial conducted eight years earlier, are still alive.",
+   "source": "src8",
+   "quote": "Two of the first ten trial participants -- conducted eight years ago -- are still alive",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1633,9 +1655,9 @@
   },
   {
    "id": "src6",
-   "label": "EurekAlert news release",
+   "label": "Novocure press release (via Edelman Public Relations), distributed on EurekAlert!, April 2011",
    "url": "https://www.eurekalert.org/news-releases/896775",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src7",
@@ -1657,7 +1679,7 @@
   },
   {
    "id": "src10",
-   "label": "FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011",
+   "label": "FDA, PMA approval order letter for P100034, NovoTTF-100A System, April 8, 2011",
    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf",
    "kind": "official"
   },
@@ -1747,7 +1769,7 @@
    "licence": "YouTube, embedded only (standard YouTube licence)",
    "licence_url": "https://www.youtube.com/static?template=terms",
    "hosting": "embed",
-   "caption": "A video in Hebrew about the innovative treatments being developed at Novocure.",
+   "caption": "A Hebrew video from the ScienceAbroad channel, titled \"The innovative treatments developed at Novocure\".",
    "illustrates": []
   },
   {
@@ -1842,9 +1864,17 @@
    "deleted_sentences": 6,
    "first_round_confirmed": 110,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 11
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 11,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "yoram-palti-novocure-tumor-treating-fields",

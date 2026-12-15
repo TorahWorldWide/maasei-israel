@@ -104,7 +104,7 @@
       ]
      },
      {
-      "text": "בריאיון שנתן ב-2021 סיפר שמשפחתו הגיעה לירושלים בחורף קשה.",
+      "text": "בריאיון שעלה ליוטיוב ב-2021 סיפר שמשפחתו הגיעה לירושלים בחורף קשה.",
       "claims": [
        "c1110"
       ]
@@ -183,7 +183,7 @@
    "paragraphs": [
     [
      {
-      "text": "יותר מ-150 סוגי ציוד רפואי זמינים להשאלה לטווח קצר, לפי ארגון הידידים של יד שרה.",
+      "text": "נכון ל-2026, לפי אתר ארגון הידידים של יד שרה, יותר מ-150 סוגי ציוד רפואי זמינים להשאלה לטווח קצר.",
       "claims": [
        "c331"
       ]
@@ -297,7 +297,7 @@
     ],
     [
      {
-      "text": "מפתח התקציב מדרג את יד שרה שלישית במספר המתנדבים בין הארגונים הפעילים בתחום הבריאות והצלת חיים.",
+      "text": "לפי נתוני מפתח התקציב, שהאחרונים בהם מ-2024, יד שרה היא השלישית במספר המתנדבים בין הארגונים הפעילים בתחום הבריאות והצלת חיים.",
       "claims": [
        "c317"
       ]
@@ -414,7 +414,7 @@
       ]
      },
      {
-      "text": "ביוני 2003 ניצח את ניר ברקת ונבחר לראש העיר.",
+      "text": "ביוני 2003 ניצח את ניר ברקת ונבחר לקדנציה מלאה כראש העיר.",
       "claims": [
        "c013"
       ]
@@ -1255,7 +1255,7 @@
   },
   {
    "id": "src8",
-   "label": "לב פתוח יד מושטת, יעקב ויטנברג (עמוד באתר pai-net), 17.11.2025",
+   "label": "פוסט בבלוג באתר pai-net, מאת יעקב ויטנברג, על ספרו 'לב פתוח יד מושטת', 17.11.2025",
    "url": "https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92",
    "kind": "press"
   },
@@ -1285,7 +1285,7 @@
   },
   {
    "id": "src13",
-   "label": "Arizona Jewish Post, Phyllis Braun, 5.4.2013",
+   "label": "Arizona Jewish Post, Sheila Wilensky, 5.4.2013",
    "url": "https://azjewishpost.com/2013/israel-at-65-yad-sarah-provides-lifeline-to-elderly-disabled",
    "kind": "press"
   },
@@ -1861,9 +1861,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 77,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "yad-sarah",

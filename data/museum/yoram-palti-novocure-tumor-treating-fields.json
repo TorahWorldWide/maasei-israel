@@ -7,7 +7,7 @@
  "title": "פרופ' יורם פלטי מהטכניון פיתח במרתף בחיפה שדות חשמליים נגד גידולי מוח, וה-FDA אישר",
  "trailer": [
   {
-   "text": "פרופ' יורם פלטי, רופא שנולד בחיפה ופרופסור לפיזיולוגיה וביופיזיקה בטכניון, הוא המדען הישראלי שלפי ynet הפך חשמל לנשק חדש נגד סרטן.",
+   "text": "פרופ' יורם פלטי, רופא שנולד בחיפה והיה פרופסור לפיזיולוגיה וביופיזיקה בטכניון, היה המדען הישראלי שלפי ynet הפך חשמל לנשק חדש נגד סרטן.",
    "claims": [
     "c5",
     "c8",
@@ -44,9 +44,10 @@
  "glance": [
   {
    "label": "מייסד",
-   "value": "פרופ' יורם פלטי",
+   "value": "פרופ' יורם פלטי, עם צוות של שלושה",
    "claims": [
-    "c11"
+    "c11",
+    "c-fix-1"
    ]
   },
   {
@@ -58,7 +59,7 @@
   },
   {
    "label": "איפה",
-   "value": "חיפה: מעבדה במרתף, והיום מרכז הפיתוח",
+   "value": "חיפה: מעבדה במרתף, ומרכז הפיתוח (2021)",
    "claims": [
     "c2",
     "c76"
@@ -135,6 +136,7 @@
      {
       "text": "גלובס כתב ב-2016 ששניים מעשרת המשתתפים הראשונים בניסוי של נובוקיור, שנערך שמונה שנים קודם, עדיין בחיים, בעוד שתוחלת החיים הממוצעת במחלה הייתה שישה חודשים.",
       "claims": [
+       "c-fix-2",
        "c25"
       ]
      }
@@ -228,9 +230,10 @@
     ],
     [
      {
-      "text": "לפי Nature, על בסיס הרעיון וניסויי מבחנה ראשונים ייסד פלטי את נובוקיור ב-2000.",
+      "text": "לפי Nature, על בסיס הרעיון וניסויי מבחנה ראשונים ייסד פלטי את נובוקיור ב-2000, ולפי גלובס עשה זאת עם צוות של שלושה.",
       "claims": [
-       "c11"
+       "c11",
+       "c-fix-1"
       ]
      },
      {
@@ -343,7 +346,7 @@
       ]
      },
      {
-      "text": "מנכ\"ל נובוקיור, אסף דנציגר, סיפר שבפגישות אמרו לפלטי בפנים שהוא לא מבין בתחום ושמדובר בטרלול גדול.",
+      "text": "אסף דנציגר, שהיה אז מנכ\"ל נובוקיור, סיפר ב-2021 שבפגישות אמרו לפלטי בפנים שהוא לא מבין בתחום ושמדובר בטרלול גדול.",
       "claims": [
        "c17"
       ]
@@ -451,7 +454,7 @@
       ]
      },
      {
-      "text": "לפי נובוקיור, זה היה האישור המסחרי הראשון שלה בארה\"ב לטיפול בסרטן.",
+      "text": "לפי נובוקיור, האישור ניתן במסלול האישור שלפני שיווק של ה-FDA (Premarket Approval).",
       "claims": [
        "c44"
       ]
@@ -679,10 +682,15 @@
       ]
      },
      {
-      "text": "לפי AACR, פלטי מת ב-11 בינואר 2026 בגיל 88, ולפי ynet עד מותו היה פרופסור אמריטוס בפקולטה.",
+      "text": "לפי AACR, פלטי מת ב-11 בינואר 2026 בגיל 88.",
       "claims": [
-       "c7",
        "c-aud-20261128-1"
+      ]
+     },
+     {
+      "text": "ynet כתב שמת בגיל 89, ושעד מותו היה פרופסור אמריטוס בפקולטה.",
+      "claims": [
+       "c7"
       ]
      }
     ]
@@ -767,7 +775,7 @@
    "question": "מתי החלו הניסויים הקליניים הראשונים בגליובלסטומה?",
    "versions": [
     {
-     "says": "נובוקיור: ב-2003 החל ניסוי פאזה 1/2 בגליובלסטומה",
+     "says": "נובוקיור: ב-2004 החל ניסוי פאזה 1/2 בגליובלסטומה",
      "claims": [
       "c47"
      ]
@@ -1266,7 +1274,7 @@
   },
   {
    "id": "c44",
-   "text": "לפי נובוקיור, ב-2011 אישר ה-FDA את הטיפול בגליובלסטומה חוזרת, האישור המסחרי האמריקאי הראשון של החברה לאינדיקציה בסרטן.",
+   "text": "לפי נובוקיור, ב-2011 אישר ה-FDA את הטיפול בגליובלסטומה חוזרת, במסלול Premarket Approval.",
    "source": "src3",
    "quote": "The U.S. Food and Drug Administration approves Tumor Treating Fields therapy for treatment of recurrent glioblastoma under the Premarket Approval pathway.",
    "status": "confirmed",
@@ -1474,7 +1482,7 @@
   },
   {
    "id": "c47",
-   "text": "לפי נובוקיור, ב-2003 החל ניסוי פאזה 1/2 בגליובלסטומה מולטיפורמה.",
+   "text": "לפי נובוקיור, ב-2004 החל ניסוי פאזה 1/2 בגליובלסטומה מולטיפורמה.",
    "source": "src3",
    "quote": "A phase 1 / phase 2 trial investigating the safety and efficacy of Tumor Treating Fields therapy begins in glioblastoma multiforme, a form of advanced brain cancer.",
    "status": "confirmed",
@@ -1598,6 +1606,20 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי גלובס (2016), פלטי ייסד את החברה עם צוות של שלושה.",
+   "source": "src8",
+   "quote": "Palti founded the firm with a team of three.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי גלובס (2016), שניים מעשרת המשתתפים הראשונים בניסוי, שנערך שמונה שנים קודם, עדיין בחיים.",
+   "source": "src8",
+   "quote": "Two of the first ten trial participants -- conducted eight years ago -- are still alive",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1633,9 +1655,9 @@
   },
   {
    "id": "src6",
-   "label": "EurekAlert news release",
+   "label": "הודעה לעיתונות של נובוקיור (באמצעות Edelman PR), שהופצה ב-EurekAlert!, אפריל 2011",
    "url": "https://www.eurekalert.org/news-releases/896775",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src7",
@@ -1657,7 +1679,7 @@
   },
   {
    "id": "src10",
-   "label": "FDA, Summary of Safety and Effectiveness Data, P100034 (NovoTTF-100A), 2011",
+   "label": "FDA, מכתב אישור PMA (צו אישור) ל-P100034, מערכת NovoTTF-100A, 8 באפריל 2011",
    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100034a.pdf",
    "kind": "official"
   },
@@ -1747,7 +1769,7 @@
    "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
    "licence_url": "https://www.youtube.com/static?template=terms",
    "hosting": "embed",
-   "caption": "סרטון בעברית על הטיפולים החדשניים שמפותחים בנובוקיור.",
+   "caption": "סרטון בעברית מערוץ ScienceAbroad, בשם \"הטיפולים החדשניים המפותחים בנובוקיור\".",
    "illustrates": []
   },
   {
@@ -1842,9 +1864,17 @@
    "deleted_sentences": 6,
    "first_round_confirmed": 110,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 11
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 11,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "yoram-palti-novocure-tumor-treating-fields",

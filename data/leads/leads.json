@@ -1470,7 +1470,7 @@
    "deed_en": "Hebrew University's Oded Shoseyov produced a replica of human collagen in tobacco plants, and CollPlant was founded on it to make collagen for regenerative medicine.",
    "source": "https://www.sciencedaily.com/releases/2010/06/100610104549.htm",
    "found_in": "Yissum / Hebrew University tech transfer",
-   "status": "in-research",
+   "status": "researched",
    "reason": "קולפלנט וקולגן מטבק לא מופיעים באתר; שוסיוב מוזכר רק כיועץ בדף ubq-materials-household-waste-thermoplastics, שהוא מעשה אחר.",
    "closest": "",
    "found": "2026-12-15",
@@ -1478,8 +1478,13 @@
     {
      "at": "2026-12-15T10:10:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T12:15:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "oded-shoseyov-collplant-plant-grown-human-collagen"
   },
   {
    "id": "L0076",
@@ -1489,7 +1494,7 @@
    "deed_en": "Giora Livne and Oded Ben Dov founded Sesame Enable, a smartphone controlled by head movements and voice so paralysed people can call and message hands-free.",
    "source": "https://www.timesofisrael.com/hands-free-phone-opens-worlds-for-paralyzed-users/",
    "found_in": "Times of Israel; Israel MFA 'Touch is overrated' campaign",
-   "status": "in-research",
+   "status": "researched",
    "reason": "הטלפון לאנשים משותקים לא מופיע באתר או ברשימה; ווייסאיט וריווק הם מוצרים אחרים.",
    "closest": "",
    "found": "2026-12-15",
@@ -1497,8 +1502,13 @@
     {
      "at": "2026-12-15T10:10:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T12:15:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "sesame-enable-head-controlled-smartphone"
   },
   {
    "id": "L0077",
@@ -1508,7 +1518,7 @@
    "deed_en": "Israeli company HomeBiogas built a household digester that turns organic waste into cooking gas and fertiliser, and supplied it to UN refugee camps in Africa.",
    "source": "https://www.israelhayom.com/2022/01/28/from-waste-to-green-energy-israeli-firm-saving-lives-in-un-refugee-camps-in-africa",
    "found_in": "Peres Center Israeli Innovation Center startup showcase (via Israel21c); Israel Hayom",
-   "status": "in-research",
+   "status": "researched",
    "reason": "הום ביוגז לא מופיעה באתר או ברשימה; ההתאמות הן דפים אחרים על סיוע לפליטים.",
    "closest": "",
    "found": "2026-12-15",
@@ -1516,8 +1526,13 @@
     {
      "at": "2026-12-15T10:10:13Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T12:15:42Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "homebiogas-household-biogas-digester"
   },
   {
    "id": "L0078",
@@ -1755,10 +1770,16 @@
    "deed_en": "Or Retzkin and Itai Kornberg developed EyeControl, a wearable device that lets ALS and ventilated patients communicate with eye gestures.",
    "source": "https://jpost.com/israel-news/article-808112",
    "found_in": "Jerusalem Post; Israel Innovation Authority",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; ווייסאיט (אפליקציה לדיבור לקוי) היא חברה ומעשה אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T11:57:27Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0091",
@@ -1768,10 +1789,16 @@
    "deed_en": "Israel's IceCure developed ProSense, a probe that freezes breast tumours with liquid nitrogen in a short office procedure instead of surgery.",
    "source": "https://www.jpost.com/israel-news/israeli-company-develops-new-innovation-that-can-destroy-cancerous-tumors-666871",
    "found_in": "Israel21c 'top 12 Israeli medical advances'",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג או ברשימה; ההתאמות היו רק בגלל המילה 'מדיקל'.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T11:57:27Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0092",
@@ -1781,10 +1808,16 @@
    "deed_en": "Nir Altschuler's CartiHeal of Kfar Saba developed Agili-C, an aragonite scaffold implant that lets knee cartilage and bone regrow as it degrades.",
    "source": "https://www.timesofisrael.com/us-orthobiologics-firm-to-buy-israeli-medical-tech-company-cartiheal/",
    "found_in": "Israel21c 'top 12 Israeli medical advances'",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא שום אזכור באתר, בקטלוג או ברשימה.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T11:57:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0093",
@@ -1794,10 +1827,16 @@
    "deed_en": "Haifa's BreezoMeter built a system forecasting air pollution, pollen and wildfire smoke street by street, later acquired by Google.",
    "source": "https://archive.israel21c.org/?p=123042",
    "found_in": "Peres Center Israeli Innovation Center startup showcase (via Israel21c)",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; ההתאמות שהוצעו הן רעש טקסטואלי בלבד.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T11:57:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0094",
@@ -1807,10 +1846,16 @@
    "deed_en": "Israel's HiSense developed Babysense, an under-mattress sensor that alerts parents when an infant stops breathing.",
    "source": "https://archive.israel21c.org/?p=57270",
    "found_in": "Israel21c '18 Israeli inventions that could save your life'",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; באתר יש את ארלי-סנס (חיישן מתחת למזרן לחולים מבוגרים) — חברה ומעשה אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T11:57:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0095",

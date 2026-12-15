@@ -1,0 +1,1632 @@
+{
+ "schema": "maasei-museum/1",
+ "slug": "leonid-kantorovich-linear-programming",
+ "deed": "לאוניד קנטורוביץ' ניסח ופתר ב-1939 בעיות של תכנות לינארי, שיטה מתמטית לניצול יעיל של משאבים מוגבלים, והיה מהראשונים בעולם שעסקו בה.",
+ "canonical_type": "idea-that-changed",
+ "year": "1939",
+ "title": "Leonid Kantorovich solved a plywood trust's problem, and the West read his booklet in 1960",
+ "trailer": [
+  {
+   "text": "In 1938 engineers from the Plywood Trust's laboratory asked a university professor named Leonid Kantorovich to solve a maximization problem.",
+   "claims": [
+    "c14",
+    "c13"
+   ]
+  },
+  {
+   "text": "He saw that it was a mathematical problem: to maximize a linear function subject to many constraints.",
+   "claims": [
+    "c19"
+   ]
+  },
+  {
+   "text": "In July 1939 his booklet came out, in only one thousand copies.",
+   "claims": [
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "text": "At home economists received it with hostility, and critics accused him of revising Marx.",
+   "claims": [
+    "c35",
+    "c40"
+   ]
+  },
+  {
+   "text": "In the United States George Dantzig developed a method of his own in 1947, independently.",
+   "claims": [
+    "c54",
+    "c55"
+   ]
+  },
+  {
+   "text": "In 1981 Dantzig himself wrote that Kantorovich had made an extensive proposal back in 1939, which the USSR neglected.",
+   "claims": [
+    "c59"
+   ]
+  },
+  {
+   "text": "In 1975 he shared the Nobel Prize in economics with Tjalling Koopmans.",
+   "claims": [
+    "c76",
+    "c57"
+   ]
+  }
+ ],
+ "hero_media": [],
+ "glance": [
+  {
+   "label": "Born",
+   "value": "Petersburg, 19 January 1912",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "label": "The problem",
+   "value": "Plywood Trust laboratory, 1938",
+   "claims": [
+    "c13",
+    "c14"
+   ]
+  },
+  {
+   "label": "The booklet",
+   "value": "July 1939, one thousand copies",
+   "claims": [
+    "c22",
+    "c23"
+   ]
+  },
+  {
+   "label": "In the West",
+   "value": "George Dantzig, independently, summer 1947",
+   "claims": [
+    "c54",
+    "c55"
+   ]
+  },
+  {
+   "label": "Nobel Prize",
+   "value": "1975, shared with Tjalling Koopmans",
+   "claims": [
+    "c76",
+    "c57"
+   ]
+  },
+  {
+   "label": "Died",
+   "value": "Moscow, 7 April 1986",
+   "claims": [
+    "c86",
+    "c87"
+   ]
+  }
+ ],
+ "stations": [
+  {
+   "id": "s1",
+   "title": "Son of two doctors from Vilna",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Leonid Kantorovich was born on 19 January 1912 in Petersburg (Leningrad).",
+      "claims": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His parents, both doctors, had moved from Vilna to St Petersburg shortly before he was born.",
+      "claims": [
+       "c2"
+      ]
+     },
+     {
+      "text": "His father, Vitaliy Moiseevich Kantorovich, was a popular doctor who specialised in sexually transmitted diseases.",
+      "claims": [
+       "c3"
+      ]
+     },
+     {
+      "text": "The father died in 1922, and the boy was brought up by his mother, Paulina Grigoryevna.",
+      "claims": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "An article by Ivan Boldyrev and Till Düppe in the British Journal for the History of Science (2020) states plainly that Kantorovich had a Jewish background.",
+      "claims": [
+       "c6"
+      ]
+     },
+     {
+      "text": "The Russian-language Shorter Jewish Encyclopedia has an entry on him, describing him as a Soviet mathematician and economist who won the Nobel Prize in economics in 1975.",
+      "claims": [
+       "c7"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "As a child he lived through the February and October Revolutions of 1917, and during the Civil War he spent a year in Byelorussia.",
+      "claims": [
+       "c8",
+       "c9"
+      ]
+     },
+     {
+      "text": "In 1926, when he was only 14, he entered the Mathematics Faculty of Leningrad University, and he graduated in 1930.",
+      "claims": [
+       "c10",
+       "c11"
+      ]
+     },
+     {
+      "text": "In the autobiography he wrote for the Nobel yearbook he noted that he was confirmed as a full professor in 1934.",
+      "claims": [
+       "c12"
+      ]
+     }
+    ]
+   ],
+   "disagreements": [
+    "d1",
+    "d2"
+   ],
+   "media": []
+  },
+  {
+   "id": "s2",
+   "title": "The Plywood Trust's problem",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1938, already a professor at the university, Kantorovich was working as a consultant to the laboratory of the Plywood Trust.",
+      "claims": [
+       "c13"
+      ]
+     },
+     {
+      "text": "Engineers from the laboratory asked him to solve a maximization problem.",
+      "claims": [
+       "c14"
+      ]
+     },
+     {
+      "text": "His biography on the University of St Andrews MacTutor site describes it as a production problem that seemed trivial but was puzzling.",
+      "claims": [
+       "c15"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Ragnar Bentzel of the Royal Swedish Academy of Sciences described it in 1975 as a concrete planning problem: how to combine the productive resources a factory has so that production is as large as possible.",
+      "claims": [
+       "c16",
+       "c17"
+      ]
+     },
+     {
+      "text": "David Henderson writes in The Concise Encyclopedia of Economics that Kantorovich was asked to devise a technique for distributing raw materials so as to maximize output.",
+      "claims": [
+       "c18"
+      ]
+     },
+     {
+      "text": "Kantorovich saw that the problem was a mathematical one: to maximize a linear function subject to many constraints.",
+      "claims": [
+       "c19"
+      ]
+     },
+     {
+      "text": "In his own words, he found the method under the influence of ideas from functional analysis.",
+      "claims": [
+       "c20"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Vershik, who wrote an article about him in 2007, calls it the veneer trust problem and tells how it led to the theory of optimal resource allocation.",
+      "claims": [
+       "c21"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s3",
+   "title": "A booklet of one thousand copies",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In July 1939 Kantorovich published his results in a booklet printed by the Leningrad University Press.",
+      "claims": [
+       "c22"
+      ]
+     },
+     {
+      "text": "The booklet was distributed in the Soviet Union in an edition of only one thousand copies.",
+      "claims": [
+       "c23"
+      ]
+     },
+     {
+      "text": "Kantorovich wrote that in essence it contained the main ideas of the theories and algorithms of linear programming.",
+      "claims": [
+       "c24"
+      ]
+     },
+     {
+      "text": "According to Henderson, the booklet showed that all problems of economic allocation can be seen as maximizing a function subject to constraints.",
+      "claims": [
+       "c25"
+      ]
+     },
+     {
+      "text": "He adds that John Hicks in Britain and Paul Samuelson in the United States were reaching the same conclusion at around the same time.",
+      "claims": [
+       "c38"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Henderson writes that the technique Kantorovich developed is now known as linear programming.",
+      "claims": [
+       "c26"
+      ]
+     },
+     {
+      "text": "The Shorter Jewish Encyclopedia writes that he laid the foundation of linear programming, and that in 1939 he was one of the first in world science to develop problems of mathematical economics.",
+      "claims": [
+       "c27",
+       "c28"
+      ]
+     },
+     {
+      "text": "The economist Valery Makarov wrote that the booklet may be considered a historic document containing the facts about the discovery of linear programming.",
+      "claims": [
+       "c29"
+      ]
+     },
+     {
+      "text": "The Swedish Academy described his work as an essay on the meaning and significance of an efficient use of resources in individual enterprises.",
+      "claims": [
+       "c30"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s4",
+   "title": "Numbers that behaved like prices",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "Kantorovich's calculation held something more: according to Henderson, he showed, like Samuelson, that certain coefficients in the equations could be regarded as the price of each input.",
+      "claims": [
+       "c31"
+      ]
+     },
+     {
+      "text": "Bentzel said at the Nobel ceremony that the calculations give, as by-products, expressions called shadow prices.",
+      "claims": [
+       "c32"
+      ]
+     },
+     {
+      "text": "In Vershik's article they are called objectively determined valuations.",
+      "claims": [
+       "c33"
+      ]
+     },
+     {
+      "text": "According to the British article, Kantorovich made efforts to explain the role and meaning of these factors, the Lagrange multipliers or shadow prices.",
+      "claims": [
+       "c34",
+       "c35"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Swedish Academy, important conclusions about optimum price systems can be drawn directly from this analysis.",
+      "claims": [
+       "c36"
+      ]
+     },
+     {
+      "text": "Henderson writes that in a later book, in which he developed some of the booklet's points, Kantorovich showed that even centrally planned economies have to be concerned with using prices to allocate resources.",
+      "claims": [
+       "c69",
+       "c37"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s5",
+   "title": "Accused of revising Marx",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In his own country, despite his efforts to explain his work, economists received it with hostility.",
+      "claims": [
+       "c35"
+      ]
+     },
+     {
+      "text": "Vershik writes that soon after he published the booklet, the ideological bosses unleashed a persecution of his ideas.",
+      "claims": [
+       "c39"
+      ]
+     },
+     {
+      "text": "They accused him of revising Marx's labour theory of value.",
+      "claims": [
+       "c40"
+      ]
+     },
+     {
+      "text": "According to Vershik, this turn of events threatened to bury the whole research direction.",
+      "claims": [
+       "c41"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "Other papers of his also waited: one was written before the war and published only in 1949, and another long remained unknown to the mathematical world.",
+      "claims": [
+       "c42",
+       "c43"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s6",
+   "title": "War and a Stalin Prize",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "The war interrupted his research.",
+      "claims": [
+       "c44"
+      ]
+     },
+     {
+      "text": "During the war Kantorovich was a professor at the Higher School for Naval Engineers.",
+      "claims": [
+       "c45"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1949 he received the USSR State Prize, also called the Stalin Prize.",
+      "claims": [
+       "c46"
+      ]
+     },
+     {
+      "text": "Formally the prize was given for the whole of his work, with specific mention of the applications of functional analysis in calculation.",
+      "claims": [
+       "c47",
+       "c48"
+      ]
+     },
+     {
+      "text": "According to the British article, it was clear informally that he received it for his work for the military, and despite the anti-Semitic campaigns of those days.",
+      "claims": [
+       "c49",
+       "c50"
+      ]
+     },
+     {
+      "text": "This recognition was an important factor in the prominence he gained in the period known as the Thaw.",
+      "claims": [
+       "c51"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s7",
+   "title": "In America, without knowing",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In the United States, George Dantzig was working as Mathematical Advisor to the US Air Force Comptroller.",
+      "claims": [
+       "c52"
+      ]
+     },
+     {
+      "text": "By mid-1947 he decided that the objective had to be made explicit, and that summer he proposed his method, and by good luck, as he wrote, it worked.",
+      "claims": [
+       "c53",
+       "c54"
+      ]
+     },
+     {
+      "text": "According to INFORMS, the professional society of operations researchers, Dantzig developed his own algorithm independently, before Kantorovich's work reached the United States.",
+      "claims": [
+       "c55"
+      ]
+     },
+     {
+      "text": "Tjalling Koopmans, who would later share the Nobel Prize with Kantorovich, worked during the Second World War on a transportation model for the Allied Shipping Board.",
+      "claims": [
+       "c56",
+       "c57"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the British article, Kantorovich is not mentioned in Dantzig's account of the origins of linear programming.",
+      "claims": [
+       "c58"
+      ]
+     },
+     {
+      "text": "In 1981, in his reminiscences about the origins of linear programming, Dantzig wrote that two or three individuals may have been aware of its potential earlier, for example Fourier in 1823 and de la Vallée Poussin in 1911, but that their works were soon forgotten.",
+      "claims": [
+       "c-fix-1",
+       "c60"
+      ]
+     },
+     {
+      "text": "In the same text he added that Kantorovich made an extensive proposal in 1939 which the USSR neglected.",
+      "claims": [
+       "c59"
+      ]
+     },
+     {
+      "text": "INFORMS writes that to this day there remains controversy as to whether Dantzig or Kantorovich was its originator.",
+      "claims": [
+       "c61"
+      ]
+     }
+    ]
+   ],
+   "disagreements": [
+    "d3"
+   ],
+   "media": []
+  },
+  {
+   "id": "s8",
+   "title": "A request from Koopmans",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "In 1956 Koopmans asked Kantorovich to send him his journal article on the translocation of masses.",
+      "claims": [
+       "c62"
+      ]
+     },
+     {
+      "text": "According to INFORMS, Kantorovich additionally sent him his 1939 piece on linear programming, and Koopmans was intrigued and oversaw the translation of that piece and its publication in the American journal Management Science.",
+      "claims": [
+       "c-fix-2",
+       "c63"
+      ]
+     },
+     {
+      "text": "In 1960 the 1939 paper was reprinted there, and a note attached to it said that all the problems in it are what would now be called linear programming problems.",
+      "claims": [
+       "c64"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "In 1958 he was elected a corresponding member of the Academy of Sciences.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "According to the British article, the election succeeded despite his Jewish background, and it was made easier because he was first nominated in economics, not mathematics.",
+      "claims": [
+       "c6",
+       "c66",
+       "c67"
+      ]
+     },
+     {
+      "text": "In 1959 his book The Best Use of Economic Resources appeared, developing some of the points made in his 1939 book.",
+      "claims": [
+       "c68",
+       "c69"
+      ]
+     },
+     {
+      "text": "In 1960 he moved to Novosibirsk.",
+      "claims": [
+       "c65"
+      ]
+     },
+     {
+      "text": "In 1962 Sobolev, Lyapunov and Vainshtein nominated him for full membership in economics, and the attempt failed.",
+      "claims": [
+       "c70"
+      ]
+     },
+     {
+      "text": "In 1965 he received the Lenin Prize, together with Novozhilov and Nemchinov.",
+      "claims": [
+       "c71",
+       "c-fix-3"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the Swedish Academy, Kantorovich applied the analytical technique of linear programming and proposed a uniform accounting interest rate as a foundation for investment decisions.",
+      "claims": [
+       "c72",
+       "c73"
+      ]
+     },
+     {
+      "text": "Bentzel said in 1975 that through his research Kantorovich had strongly influenced the economic debate in the Soviet Union.",
+      "claims": [
+       "c74"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s9",
+   "title": "One prize, two scholars",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "On 14 October 1975 the Royal Swedish Academy of Sciences announced that Kantorovich and Koopmans would share the Nobel Prize in economics, for their contributions to the theory of optimum allocation of resources.",
+      "claims": [
+       "c75",
+       "c76",
+       "c57"
+      ]
+     },
+     {
+      "text": "The Academy explained that the question is how available productive resources can be used to the greatest advantage in producing goods and services.",
+      "claims": [
+       "c77"
+      ]
+     },
+     {
+      "text": "Koopmans developed what is called activity analysis, and according to the Academy the two worked largely independently of one another.",
+      "claims": [
+       "c78",
+       "c79"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "At the ceremony Bentzel said that the basic economic problems are the same in all societies, and that the two scholars show a striking similarity in their choice of problems and methods.",
+      "claims": [
+       "c80",
+       "c81"
+      ]
+     },
+     {
+      "text": "At the end of the speech he turned to them and asked them, on behalf of the Royal Academy of Sciences, to receive their prizes from the hands of His Majesty the King.",
+      "claims": [
+       "c82"
+      ]
+     }
+    ],
+    [
+     {
+      "text": "According to the British article, Koopmans insisted that the prize should be given equally to Dantzig.",
+      "claims": [
+       "c83"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  },
+  {
+   "id": "s10",
+   "title": "The last years",
+   "kind": "story",
+   "paragraphs": [
+    [
+     {
+      "text": "According to Vershik, the Nobel Prize put Kantorovich in a unique position in the USSR.",
+      "claims": [
+       "c84"
+      ]
+     },
+     {
+      "text": "That year he headed the research laboratory at the Institute of National Economy Control in Moscow.",
+      "claims": [
+       "c85"
+      ]
+     },
+     {
+      "text": "He died of cancer on 7 April 1986 and was buried at Novodevichy Cemetery in Moscow.",
+      "claims": [
+       "c86",
+       "c87"
+      ]
+     },
+     {
+      "text": "In 2003 he was inducted into the Hall of Fame of the International Federation of Operational Research Societies.",
+      "claims": [
+       "c88"
+      ]
+     }
+    ]
+   ],
+   "media": []
+  }
+ ],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "When did he become a full professor?",
+   "versions": [
+    {
+     "says": "INFORMS: by age twenty he was a full professor",
+     "claims": [
+      "c89"
+     ]
+    },
+    {
+     "says": "His autobiography: he was confirmed in this rank in 1934",
+     "claims": [
+      "c12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "How is his mother's maiden name spelled?",
+   "versions": [
+    {
+     "says": "His autobiography: Paulina Saks",
+     "claims": [
+      "c4"
+     ]
+    },
+    {
+     "says": "MacTutor: Paulina Grigoryevna Zaks",
+     "claims": [
+      "c5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "question": "Whose is linear programming?",
+   "versions": [
+    {
+     "says": "George Dantzig, 1981: Kantorovich made an extensive proposal in 1939 that the USSR neglected",
+     "claims": [
+      "c59"
+     ]
+    },
+    {
+     "says": "INFORMS: Dantzig developed his own algorithm independently, and to this day there is controversy over which of the two was its originator",
+     "claims": [
+      "c55",
+      "c61"
+     ]
+    },
+    {
+     "says": "The Swedish Academy: Kantorovich and Koopmans worked largely independently of one another",
+     "claims": [
+      "c79"
+     ]
+    }
+   ]
+  }
+ ],
+ "unknowns": [
+  {
+   "text": "We found no source that details which machines and materials the Plywood Trust problem involved.",
+   "claims": [
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "text": "We found no source that explains why the prize committee did not include Dantzig.",
+   "claims": [
+    "c83"
+   ]
+  },
+  {
+   "text": "The sources we read do not describe what linear programming is used for today.",
+   "claims": [
+    "c26"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "text": "קנטורוביץ' נולד בפטרבורג (לנינגרד) ב-19 בינואר 1912.",
+   "source": "src4",
+   "quote": "I was born in Petersburg (Leningrad) on 19th January 1912.",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c2",
+   "text": "הוריו של קנטורוביץ', שניהם רופאים, עברו מווילנה לסנקט פטרבורג זמן קצר לפני לידת בנם.",
+   "source": "src3",
+   "quote": "Родители Канторовича, оба врачи, незадолго до рождения сына переехали из Вильны в Санкт-Петербург.",
+   "locator": "משפט 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c3",
+   "text": "אביו היה ויטלי מויסייביץ' קנטורוביץ', רופא פופולרי שהתמחה במחלות מין.",
+   "source": "src2",
+   "quote": "father was Vitaliy Moiseevich Kantorovich, a popular medical doctor specialising in sexually transmitted diseases",
+   "locator": "ביוגרפיה, פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c4",
+   "text": "אביו ויטלי מת ב-1922, ואמו פאולינה (סאקס) גידלה אותו.",
+   "source": "src4",
+   "quote": "My father, Vitalij Kantorovich, died in 1922 and it was my mother, Paulina (Saks), who brought me up.",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c5",
+   "text": "אמו הייתה פאולינה גריגורייבנה זקס.",
+   "source": "src2",
+   "quote": "his mother was Paulina Grigoryevna Zaks.",
+   "locator": "ביוגרפיה, פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c6",
+   "text": "לפי המאמר בכתב העת הבריטי לתולדות המדע, קנטורוביץ' השיג את בחירתו לחבר מתכתב באקדמיה למרות רקעו היהודי.",
+   "source": "src1",
+   "quote": "This is how, despite his Jewish background, Kantorovich secured election as corresponding member",
+   "locator": "עמ' 268",
+   "status": "confirmed"
+  },
+  {
+   "id": "c7",
+   "text": "האנציקלופדיה היהודית הקצרה מתארת אותו כמתמטיקאי וכלכלן סובייטי, זוכה פרס נובל לכלכלה (1975).",
+   "source": "src3",
+   "quote": "советский математик и экономист, лауреат Нобелевской премии по экономике (1975).",
+   "locator": "משפט הפתיחה",
+   "status": "confirmed"
+  },
+  {
+   "id": "c8",
+   "text": "בילדותו עברו עליו מהפכות פברואר ואוקטובר של 1917.",
+   "source": "src4",
+   "quote": "the February and the October Revolutions of 1917",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c9",
+   "text": "בימי מלחמת האזרחים היה מסע של שנה לבלארוס.",
+   "source": "src4",
+   "quote": "a one-year trip to Byelorussia during the Civil War.",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c10",
+   "text": "ב-1926, כשהיה בן 14 בלבד, נכנס לפקולטה למתמטיקה של אוניברסיטת לנינגרד.",
+   "source": "src2",
+   "quote": "He entered the Mathematics Faculty of Leningrad State University in 1926, when he was only 14 years old.",
+   "locator": "פרק החיים המוקדמים",
+   "status": "confirmed"
+  },
+  {
+   "id": "c11",
+   "text": "הוא סיים את לימודיו באוניברסיטת לנינגרד ב-1930.",
+   "source": "src3",
+   "quote": "Ленинградского государственного университета, которое окончил в 1930 г.",
+   "locator": "משפט 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c12",
+   "text": "קנטורוביץ' כתב שאושר בדרגת פרופסור מן המניין ב-1934.",
+   "source": "src4",
+   "quote": "By that time I was a full professor confirmed in this rank in 1934",
+   "locator": "פסקה 6",
+   "status": "confirmed"
+  },
+  {
+   "id": "c13",
+   "text": "ב-1938, כפרופסור באוניברסיטה, שימש יועץ למעבדה של טרסט הדיקט.",
+   "source": "src4",
+   "quote": "In 1938, as professor of the university, I acted as a consultant for the Laboratory of the Plywood Trust",
+   "locator": "פסקה 10",
+   "status": "confirmed"
+  },
+  {
+   "id": "c14",
+   "text": "ב-1938 ביקשו ממנו מהנדסים ממעבדת טרסט הדיקט לפתור בעיית מקסימום.",
+   "source": "src1",
+   "quote": "In 1938, engineers from the lab of the Plywood Trust asked him to solve a maximization problem",
+   "locator": "עמ' 261",
+   "status": "confirmed"
+  },
+  {
+   "id": "c15",
+   "text": "ב-1938 פנה אליו טרסט הדיקט המקומי בבקשה לעזור בבעיית ייצור שנראתה פשוטה אבל הייתה מעוררת תהייה.",
+   "source": "src2",
+   "quote": "was approached by the local plywood trust in 1938 to help with a seemingly trivial but puzzling production problem",
+   "locator": "אמצע הביוגרפיה",
+   "status": "confirmed"
+  },
+  {
+   "id": "c16",
+   "text": "בסוף שנות ה-30 עמד קנטורוביץ' מול בעיית תכנון מוחשית.",
+   "source": "src10",
+   "quote": "At the end of the 1930's Kantorovich was faced by a concrete planning problem",
+   "locator": "פסקה 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c17",
+   "text": "הבעיה הייתה איך לשלב את משאבי הייצור שיש במפעל כך שהייצור יהיה מרבי.",
+   "source": "src10",
+   "quote": "how to combine the available productive resources in factory in such a way that production was maximized",
+   "locator": "פסקה 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c18",
+   "text": "הוא התבקש לתכנן שיטה לחלוקת חומרי גלם שתביא את התפוקה למקסימום.",
+   "source": "src6",
+   "quote": "Asked to devise a technique for distributing raw materials to maximize output",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c19",
+   "text": "קנטורוביץ' ראה שזו בעיה מתמטית: להביא פונקציה לינארית למקסימום תחת אילוצים רבים.",
+   "source": "src6",
+   "quote": "Kantorovich saw that the problem was a mathematical one: to maximize a linear function subject to many constraints.",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c20",
+   "text": "השיטה נמצאה בהשפעת רעיונות של אנליזה פונקציונלית.",
+   "source": "src4",
+   "quote": "The method was found under influence of ideas of functional analysis",
+   "locator": "פסקה 11",
+   "status": "confirmed"
+  },
+  {
+   "id": "c21",
+   "text": "ורשיק כותב על הסיפור של בעיית טרסט הפורניר שקנטורוביץ' עסק בה ב-1938, ואיך הובילה לתורת ההקצאה המיטבית של משאבים.",
+   "source": "src8",
+   "quote": "the story of how the veneer trust problem considered by L.V. in 1938 led to the theory of optimal resource allocation",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c22",
+   "text": "ביולי 1939 פרסם את תוצאותיו בחוברת שיצאה מטעם אוניברסיטת לנינגרד.",
+   "source": "src2",
+   "quote": "In July 1939, he published his results in a pamphlet issued by the Leningrad State University",
+   "locator": "מצטט את מונטיאס, Econometrica 1961",
+   "status": "confirmed"
+  },
+  {
+   "id": "c23",
+   "text": "החוברת הופצה בברית המועצות במהדורה של אלף עותקים בלבד.",
+   "source": "src1",
+   "quote": "The booklet was distributed in the Soviet Union in an edition of one thousand copies only.",
+   "locator": "עמ' 261",
+   "status": "confirmed"
+  },
+  {
+   "id": "c24",
+   "text": "לדברי קנטורוביץ', בעיקרה הכילה החוברת את הרעיונות המרכזיים של התאוריות והאלגוריתמים של התכנות הלינארי.",
+   "source": "src4",
+   "quote": "In essence, it contained the main ideas of the theories and algorithms of linear programming.",
+   "locator": "פסקה 12",
+   "status": "confirmed"
+  },
+  {
+   "id": "c25",
+   "text": "לפי הנדרסון, החוברת הראתה שאפשר לראות את כל בעיות ההקצאה הכלכלית כמציאת מקסימום של פונקציה תחת אילוצים.",
+   "source": "src6",
+   "quote": "all problems of economic allocation can be seen as maximizing a function subject to constraints",
+   "locator": "רשימת חיבורים",
+   "status": "confirmed"
+  },
+  {
+   "id": "c26",
+   "text": "השיטה שפיתח ידועה היום בשם תכנות לינארי.",
+   "source": "src6",
+   "quote": "The technique he developed is now known as linear programming.",
+   "locator": "פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c27",
+   "text": "האנציקלופדיה היהודית הקצרה כותבת שהניח את היסוד לתכנות הלינארי.",
+   "source": "src3",
+   "quote": "(например, метод наискорейшего спуска) и положил начало линейному программированию",
+   "locator": "פסקת המדע",
+   "status": "confirmed"
+  },
+  {
+   "id": "c28",
+   "text": "ב-1939 היה קנטורוביץ' מהראשונים במדע העולמי שהחלו לפתח בעיות של מתמטיקה כלכלית.",
+   "source": "src3",
+   "quote": "В 1939 г. Канторович одним из первых в мировой науке стал разрабатывать проблемы экономической математики",
+   "locator": "פסקת 1939",
+   "status": "confirmed"
+  },
+  {
+   "id": "c29",
+   "text": "ולרי מקרוב כתב שאפשר לראות בחוברת מסמך היסטורי, שמכיל את העובדות על גילוי התכנות הלינארי.",
+   "source": "src2",
+   "quote": "This may be considered a historic document, containing the facts about discovery of the linear programming.",
+   "locator": "מצטט את מקרוב, New Palgrave 1987",
+   "status": "confirmed"
+  },
+  {
+   "id": "c30",
+   "text": "האקדמיה השוודית כותבת שהוא כתב מסה על המשמעות והחשיבות של שימוש יעיל במשאבים במפעלים בודדים.",
+   "source": "src5",
+   "quote": "he wrote an essay on the meaning and significance of an efficient use of resources in individual enterprises",
+   "locator": "סעיף Leading Soviet Economist",
+   "status": "confirmed"
+  },
+  {
+   "id": "c31",
+   "text": "קנטורוביץ', כמו סמואלסון, הראה שאפשר לראות בכמה מהמקדמים במשוואות את המחיר של כל אחד מגורמי הייצור.",
+   "source": "src6",
+   "quote": "Kantorovich, like Samuelson, showed that certain coefficients in the equations could be regarded as the prices of each input.",
+   "locator": "פסקה 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c32",
+   "text": "החישובים נותנים כתוצרי לוואי ביטויים שנקראים מחירי צל.",
+   "source": "src10",
+   "quote": "the calculations give as by-products some expressions, called shadow prices",
+   "locator": "פסקה 3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c33",
+   "text": "ורשיק משתמש למשתנים האלה בשם הערכות שנקבעו באופן אובייקטיבי.",
+   "source": "src8",
+   "quote": "objectively determined valuations",
+   "locator": "סעיף 1; סעיף 2.1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c34",
+   "text": "המאמר הבריטי עוסק בתפקידם ובמשמעותם של הגורמים האלה, כופלי לגרנז' או מחירי צל.",
+   "source": "src1",
+   "quote": "the role and meaning of the pivor factors [Lagrange multipliers or 'shadow prices']",
+   "locator": "עמ' 269",
+   "status": "confirmed"
+  },
+  {
+   "id": "c35",
+   "text": "בארצו, למרות מאמציו להסביר את עבודתו, קבלת הפנים של הכלכלנים הייתה עוינת.",
+   "source": "src1",
+   "quote": "In his own country, despite his interpretive efforts, the overall reception among economists was hostile.",
+   "locator": "עמ' 269",
+   "status": "confirmed"
+  },
+  {
+   "id": "c36",
+   "text": "לפי האקדמיה השוודית, אפשר להסיק מהניתוח ישירות מסקנות חשובות על מערכות מחירים מיטביות.",
+   "source": "src5",
+   "quote": "it is possible directly to make important deductions concerning optimum price systems",
+   "locator": "סעיף Improved Economic Planning",
+   "status": "confirmed"
+  },
+  {
+   "id": "c37",
+   "text": "גם כלכלות בתכנון מרכזי צריכות לדאוג להשתמש במחירים כדי להקצות משאבים.",
+   "source": "src6",
+   "quote": "even centrally planned economies have to be concerned with using prices to allocate resources.",
+   "locator": "פסקה 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c38",
+   "text": "ג'ון היקס בבריטניה ופול סמואלסון בארצות הברית הגיעו לאותה מסקנה בערך באותו זמן.",
+   "source": "src6",
+   "quote": "John Hicks in Britain and Paul Samuelson in the United States were reaching the same conclusion at around the same time.",
+   "locator": "פסקה 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c39",
+   "text": "זמן קצר אחרי שפרסם את החוברת פתחו בכירי האידיאולוגיה ברדיפה של רעיונותיו.",
+   "source": "src8",
+   "quote": "the persecution of his ideas unleashed by the ideological bonzes soon after he had published the brilliant booklet",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c40",
+   "text": "הוא הואשם ברוויזיה של תורת ערך העבודה של מרקס.",
+   "source": "src8",
+   "quote": "accused him of revising Marx's \"labor\" theory of value",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c41",
+   "text": "המהלך הזה איים לקבור את כל כיוון המחקר.",
+   "source": "src8",
+   "quote": "This turn of events threatened to bury the whole research direction",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c42",
+   "text": "אחת מעבודותיו נכתבה לפני המלחמה ופורסמה רק ב-1949.",
+   "source": "src8",
+   "quote": "written before the war, but published only in 1949",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c43",
+   "text": "עבודה אחרת שלו נשארה זמן רב לא ידועה לעולם המתמטי.",
+   "source": "src8",
+   "quote": "for a long time remained unknown to the mathematical world.",
+   "locator": "סעיף 2.3",
+   "status": "confirmed"
+  },
+  {
+   "id": "c44",
+   "text": "המלחמה קטעה את המחקר.",
+   "source": "src4",
+   "quote": "The studies were interrupted by the war.",
+   "locator": "פסקה 15",
+   "status": "confirmed"
+  },
+  {
+   "id": "c45",
+   "text": "בזמן המלחמה עבד כפרופסור בבית הספר הגבוה למהנדסי ימיה.",
+   "source": "src4",
+   "quote": "During the war, I worked as Professor of the Higher School for Naval Engineers.",
+   "locator": "פסקה 15",
+   "status": "confirmed"
+  },
+  {
+   "id": "c46",
+   "text": "ב-1949 זכתה העבודה בפרס המדינה.",
+   "source": "src4",
+   "quote": "In 1949, the work was awarded the State Prize",
+   "locator": "פסקה 9",
+   "status": "confirmed"
+  },
+  {
+   "id": "c47",
+   "text": "באופן רשמי קיבל את הפרס על מכלול עבודתו, עם ציון מיוחד של השימושים.",
+   "source": "src1",
+   "quote": "Formally, he received it for the totality of his work, with specific mention of the applications",
+   "locator": "עמ' 264, הערה 32",
+   "status": "confirmed"
+  },
+  {
+   "id": "c48",
+   "text": "השימושים שצוינו הם של אנליזה פונקציונלית בחישוב.",
+   "source": "src1",
+   "quote": "of functional analysis in calculation.",
+   "locator": "עמ' 264, הערה 32",
+   "status": "confirmed"
+  },
+  {
+   "id": "c49",
+   "text": "באופן לא רשמי היה ברור שקיבל את הפרס על עבודתו למען הצבא, ולמרות נסיבות שלא היו לטובתו.",
+   "source": "src1",
+   "quote": "Informally, it was clear that he received it for his work for the military and despite the unfavorable",
+   "locator": "עמ' 264, הערה 33",
+   "status": "confirmed"
+  },
+  {
+   "id": "c50",
+   "text": "הנסיבות שלא היו לטובתו היו המסעות האנטישמיים של אותם ימים.",
+   "source": "src1",
+   "quote": "anti-Semitic campaigns of those days.",
+   "locator": "עמ' 264, הערה 33",
+   "status": "confirmed"
+  },
+  {
+   "id": "c51",
+   "text": "ההכרה הזאת הייתה גורם חשוב בבולטות שזכה לה בתקופה שנקראת ההפשרה.",
+   "source": "src1",
+   "quote": "This recognition was an important factor for the prominence he gained during the so-called Thaw.",
+   "locator": "עמ' 264",
+   "status": "confirmed"
+  },
+  {
+   "id": "c52",
+   "text": "דנציג היה היועץ המתמטי של המבקר של חיל האוויר האמריקאי.",
+   "source": "src7",
+   "quote": "I was the Mathematical Advisor to the U.S. Air Force Comptroller.",
+   "locator": "עמ' 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c53",
+   "text": "באמצע 1947 החליט דנציג שאת המטרה צריך לנסח במפורש.",
+   "source": "src7",
+   "quote": "By mid-1947 I decided that the objective had to be made explicit.",
+   "locator": "עמ' 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c54",
+   "text": "דנציג כתב שהציע את שיטתו בקיץ 1947, ובמזל היא עבדה.",
+   "source": "src7",
+   "quote": "This I proposed In the summer of 1947 and by good luck It worked!",
+   "locator": "עמ' 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c55",
+   "text": "לפני שעבודתו של קנטורוביץ' הגיעה לארצות הברית, פיתח ג'ורג' דנציג באופן עצמאי אלגוריתם משלו.",
+   "source": "src9",
+   "quote": "Prior to Kantorovich's work reaching the United States, George B. Dantzig independently developed his own algorithm",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c56",
+   "text": "במלחמת העולם השנייה עבד קופמנס על מודל תובלה בשביל ועדת הספנות של בעלות הברית.",
+   "source": "src7",
+   "quote": "During World War II he worked for the Allied Shipping Board on a transportation model",
+   "locator": "עמ' 4",
+   "status": "confirmed"
+  },
+  {
+   "id": "c57",
+   "text": "ב-1975 קיבל במשותף עם טיאלינג קופמנס את פרס נובל למדעי הכלכלה.",
+   "source": "src9",
+   "quote": "he was jointly awarded the Nobel Prize in Economic Sciences with Tjalling C. Koopmans in 1975.",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c58",
+   "text": "בתיאור של דנציג על ראשית התכנות הלינארי קנטורוביץ' אינו מוזכר.",
+   "source": "src1",
+   "quote": "In Dantzig's account of the origins of linear programming Kantorovich is not mentioned",
+   "locator": "עמ' 266",
+   "status": "confirmed"
+  },
+  {
+   "id": "c59",
+   "text": "דנציג כתב שקנטורוביץ' הציע ב-1939 הצעה מקיפה, וברית המועצות הזניחה אותה.",
+   "source": "src7",
+   "quote": "Kantorovich in 1939 made an extensive proposal that was neglected by U.S.S.R.",
+   "locator": "עמ' 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c60",
+   "text": "העבודות המוקדמות האלה נשכחו מהר.",
+   "source": "src7",
+   "quote": "Their works were soon forgotten.",
+   "locator": "עמ' 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c61",
+   "text": "עד היום נשארה מחלוקת בשאלה אם דנציג או קנטורוביץ' הוא מקור השיטה.",
+   "source": "src9",
+   "quote": "To this day, however, there remains controversy as to whether Dantzig or Kantorovich",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c62",
+   "text": "ב-1956 ביקש הכלכלן טיאלינג קופמנס מקנטורוביץ' לשלוח לו את מאמרו על העתקת מסות.",
+   "source": "src9",
+   "quote": "In 1956, the economist Tjalling Koopmans asked Kantorovich to send his journal article on the translocation of masses",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c63",
+   "text": "קופמנס הסתקרן, ופיקח על תרגום המאמר ועל פרסומו בכתב העת Management Science.",
+   "source": "src9",
+   "quote": "Koopmans was intrigued and oversaw the piece’s translation and publication in Management Science.",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c64",
+   "text": "כל הבעיות בעבודה מ-1939, שהודפסה מחדש בגיליון, הן מה שנקרא היום בעיות של תכנות לינארי.",
+   "source": "src11",
+   "quote": "All problems considered in the 1939 paper reprinted in this issue are what would now be called linear programming problems.",
+   "locator": "תקציר",
+   "status": "confirmed"
+  },
+  {
+   "id": "c65",
+   "text": "ב-1958 נבחר לחבר מתכתב באקדמיה, וב-1960 הגיע לנובוסיבירסק.",
+   "source": "src4",
+   "quote": "I was elected Corresponding-Member of the Academy in 1958 and came to Novosibirsk in 1960.",
+   "locator": "פסקה 21",
+   "status": "confirmed"
+  },
+  {
+   "id": "c66",
+   "text": "את המינוי הקלה גם העובדה שהוצע לא במתמטיקה אלא, בתחילה, בתחום אחר.",
+   "source": "src1",
+   "quote": "The nomination was also facilitated by the fact that he was nominated not in mathematics but, at first,",
+   "locator": "עמ' 268, הערה 47",
+   "status": "confirmed"
+  },
+  {
+   "id": "c67",
+   "text": "התחום שבו הוצע בתחילה היה כלכלה, כחבר מתכתב.",
+   "source": "src1",
+   "quote": "as corresponding member in economics.",
+   "locator": "עמ' 268",
+   "status": "confirmed"
+  },
+  {
+   "id": "c68",
+   "text": "הספר יצא ב-1959 בשם השימוש הטוב ביותר במשאבים כלכליים.",
+   "source": "src4",
+   "quote": "It appeared in 1959 under the title, The Best Use of Economic Resources",
+   "locator": "פסקה 18",
+   "status": "confirmed"
+  },
+  {
+   "id": "c69",
+   "text": "הספר פיתח כמה מהנקודות שהעלה בספרו מ-1939.",
+   "source": "src6",
+   "quote": "developed some of the points made in his 1939 book",
+   "locator": "ביוגרפיה",
+   "status": "confirmed"
+  },
+  {
+   "id": "c70",
+   "text": "ב-1962 הציעו סובולב, ליאפונוב ווינשטיין את קנטורוביץ' לחברות מלאה בכלכלה, והניסיון נכשל.",
+   "source": "src1",
+   "quote": "When Sobolev, Lyapunov and Vainshtein nominated Kantorovich in 1962 for full membership in economics, their attempt failed.",
+   "locator": "עמ' 268, הערה 47",
+   "status": "confirmed"
+  },
+  {
+   "id": "c71",
+   "text": "אות ההכרה הזאת היה פרס לנין, שקיבל ב-1965.",
+   "source": "src4",
+   "quote": "The token of this recognition was the Lenin Prize which I was awarded in 1965.",
+   "locator": "פסקה 22",
+   "status": "confirmed"
+  },
+  {
+   "id": "c72",
+   "text": "קנטורוביץ' יישם את הטכניקה האנליטית של התכנות הלינארי.",
+   "source": "src5",
+   "quote": "applied the analytical technique of linear programming",
+   "locator": "סעיף Improved Economic Planning",
+   "status": "confirmed"
+  },
+  {
+   "id": "c73",
+   "text": "הוא הציע ריבית חשבונאית אחידה שתהיה בסיס להחלטות על השקעות.",
+   "source": "src5",
+   "quote": "a uniform accounting interest rate to form a foundation for investment decision",
+   "locator": "סעיף Leading Soviet Economist",
+   "status": "confirmed"
+  },
+  {
+   "id": "c74",
+   "text": "במחקריו השפיע קנטורוביץ' מאוד על הוויכוח הכלכלי בברית המועצות.",
+   "source": "src10",
+   "quote": "By his research Kantorovich has strongly influenced the economic debate in the Soviet Union.",
+   "locator": "פסקה 5",
+   "status": "confirmed"
+  },
+  {
+   "id": "c75",
+   "text": "ההודעה פורסמה ב-14 באוקטובר 1975.",
+   "source": "src5",
+   "quote": "14 October 1975",
+   "locator": "שורת התאריך",
+   "status": "confirmed"
+  },
+  {
+   "id": "c76",
+   "text": "הפרס ניתן להם על תרומתם לתורת ההקצאה המיטבית של משאבים.",
+   "source": "src5",
+   "quote": "for their contributions to the theory of optimum allocation of resources.",
+   "locator": "פסקת הפרס",
+   "status": "confirmed"
+  },
+  {
+   "id": "c77",
+   "text": "השאלה היא איך אפשר להשתמש במשאבי הייצור הזמינים בדרך המועילה ביותר בייצור סחורות ושירותים.",
+   "source": "src5",
+   "quote": "how available productive resources can be used to the greatest advantage in the production of goods and services",
+   "locator": "סעיף Optimum Allocation of Resources",
+   "status": "confirmed"
+  },
+  {
+   "id": "c78",
+   "text": "קופמנס פיתח את מה שנקרא ניתוח פעילויות.",
+   "source": "src5",
+   "quote": "developed the so-called activity analysis",
+   "locator": "סעיף Activity Analysis",
+   "status": "confirmed"
+  },
+  {
+   "id": "c79",
+   "text": "לפי האקדמיה השוודית, שני הזוכים חידשו, הכלילו ופיתחו שיטות במידה רבה בנפרד זה מזה.",
+   "source": "src5",
+   "quote": "largely independent of one another, have renewed, generalized, and developed methods",
+   "locator": "סעיף Activity Analysis",
+   "status": "confirmed"
+  },
+  {
+   "id": "c80",
+   "text": "הבעיות הכלכליות הבסיסיות זהות בכל החברות.",
+   "source": "src10",
+   "quote": "The basic economic problems are the same in all societies",
+   "locator": "פסקה 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c81",
+   "text": "בין שני החוקרים יש דמיון בולט בבחירת הבעיות והשיטות.",
+   "source": "src10",
+   "quote": "these two scholars show a striking similarity in their choice of problems and methods",
+   "locator": "פסקה 2",
+   "status": "confirmed"
+  },
+  {
+   "id": "c82",
+   "text": "בשם האקדמיה המלכותית למדעים ביקש בנצל מהזוכים לקבל את פרסיהם מידי הוד מלכותו המלך.",
+   "source": "src10",
+   "quote": "On behalf of the Royal Academy of Sciences I ask you to receive your prizes from the hands of His Majesty the King.",
+   "locator": "פסקה 10",
+   "status": "confirmed"
+  },
+  {
+   "id": "c83",
+   "text": "קופמנס עמד על כך שהפרס יינתן באופן שווה גם לדנציג.",
+   "source": "src1",
+   "quote": "Koopmans insisted that the prize should be equally given to Dantzig",
+   "locator": "עמ' 275",
+   "status": "confirmed"
+  },
+  {
+   "id": "c84",
+   "text": "פרס נובל העמיד את קנטורוביץ' במעמד מיוחד במינו בברית המועצות.",
+   "source": "src8",
+   "quote": "the awarding of the Nobel Prize put L.V. in a unique position in the USSR",
+   "locator": "סעיף 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c85",
+   "text": "בזמן כתיבת האוטוביוגרפיה עמד בראש מעבדת המחקר במכון לניהול המשק הלאומי במוסקבה.",
+   "source": "src4",
+   "quote": "Now I head the Research Laboratory at the Institute of National Economy Control, Moscow,",
+   "locator": "פסקה 23",
+   "status": "confirmed"
+  },
+  {
+   "id": "c86",
+   "text": "לאוניד קנטורוביץ' מת ב-7 באפריל 1986.",
+   "source": "src4",
+   "quote": "Leonid Kantorovich died on April 7, 1986.",
+   "locator": "נספח, שורה אחרונה",
+   "status": "confirmed"
+  },
+  {
+   "id": "c87",
+   "text": "אחרי מותו מסרטן באפריל 1986 נקבר בבית הקברות נובודביצ'י במוסקבה.",
+   "source": "src2",
+   "quote": "Following his death from cancer in April 1986, he was buried at Novodevichy Cemetery in Moscow.",
+   "locator": "הפרק האחרון",
+   "status": "confirmed"
+  },
+  {
+   "id": "c88",
+   "text": "היכל התהילה של הפדרציה הבינלאומית של אגודות חקר הביצועים, 2003.",
+   "source": "src9",
+   "quote": "International Federation of Operational Research Societies' Hall of Fame 2003",
+   "locator": "רשימת הפרסים",
+   "status": "confirmed"
+  },
+  {
+   "id": "c89",
+   "text": "לפי אינפורמס, בגיל עשרים כבר היה פרופסור מן המניין באוניברסיטה.",
+   "source": "src9",
+   "quote": "By age twenty, he was a full professor at the university",
+   "locator": "Brief Biography, פסקה 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "דנציג כתב ששניים או שלושה אנשים אולי הבינו את הפוטנציאל של התכנות הלינארי, למשל פורייה ב-1823 ודה לה ואלה פוסן ב-1911.",
+   "source": "src7",
+   "quote": "two or three individuals may have been aware of its potential -- for example Fourier in 1823 and de la Vdallee Poussin in 1911.",
+   "locator": "עמ' 1",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "קנטורוביץ' שלח לקופמנס בנוסף את עבודתו מ-1939 על תכנות לינארי.",
+   "source": "src9",
+   "quote": "Kantorovich complied and additionally sent Koopmans his 1939 piece on linear programming.",
+   "locator": "Brief Biography",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ב-1965 קיבל קנטורוביץ' את פרס לנין יחד עם נובוז'ילוב ונמצ'ינוב.",
+   "source": "src8",
+   "quote": "in 1965, L.V. (together with V. V. Novozhilov and V. S. Nemchinov) was awarded the Lenin Prize.",
+   "status": "confirmed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "src1",
+   "label": "Cambridge University Press, British Journal for the History of Science vol. 53: Ivan Boldyrev and Till Düppe, Programming the USSR: Leonid V. Kantorovich in context (peer-reviewed article)",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4BF0F0D89079DD94AF595EA25A991299/S0007087420000059a.pdf/programming-the-ussr-leonid-v-kantorovich-in-context.pdf",
+   "kind": "academic",
+   "date": "2020"
+  },
+  {
+   "id": "src2",
+   "label": "University of St Andrews, MacTutor History of Mathematics: Leonid Vitalyevich Kantorovich (biography)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Kantorovich/",
+   "kind": "academic"
+  },
+  {
+   "id": "src3",
+   "label": "World ORT, Electronic Jewish Encyclopedia (from the Shorter Jewish Encyclopedia, vol. 4, 1988): entry Kantorovich Leonid",
+   "url": "https://eleven.co.il/jews-of-russia/in-culture-science-economy/11958/",
+   "kind": "encyclopedia",
+   "date": "1988"
+  },
+  {
+   "id": "src4",
+   "label": "Nobel Foundation, nobelprize.org: Leonid Vitaliyevich Kantorovich, Biographical (autobiography from Les Prix Nobel 1975)",
+   "url": "https://nobelprize.org/prizes/economic-sciences/1975/kantorovich/biographical",
+   "kind": "official",
+   "date": "1975"
+  },
+  {
+   "id": "src5",
+   "label": "Royal Swedish Academy of Sciences, nobelprize.org: The Prize in Economics 1975 (press release)",
+   "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/press-release/",
+   "kind": "press-release",
+   "date": "1975-10-14"
+  },
+  {
+   "id": "src6",
+   "label": "Liberty Fund, Econlib, The Concise Encyclopedia of Economics: David R. Henderson, Leonid Vitalievich Kantorovich (entry)",
+   "url": "https://www.econlib.org/library/Enc/bios/Kantorovich.html",
+   "kind": "encyclopedia"
+  },
+  {
+   "id": "src7",
+   "label": "Stanford University Systems Optimization Laboratory, via DTIC: George B. Dantzig, Reminiscences About the Origins of Linear Programming, Technical Report SOL 81-5 (scan)",
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA112060.pdf",
+   "kind": "academic",
+   "date": "1981-04"
+  },
+  {
+   "id": "src8",
+   "label": "arXiv: A. M. Vershik, L. V. Kantorovich and linear programming (preprint)",
+   "url": "https://arxiv.org/pdf/0707.0491",
+   "kind": "academic",
+   "date": "2007-06"
+  },
+  {
+   "id": "src9",
+   "label": "INFORMS, Institute for Operations Research and the Management Sciences: Kantorovich, Leonid V., Brief Biography (professional society profile page)",
+   "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/Biographical-Profiles/Kantorovich-Leonid-V",
+   "kind": "official"
+  },
+  {
+   "id": "src10",
+   "label": "Nobel Foundation, nobelprize.org: Award Ceremony Speech 1975, Professor Ragnar Bentzel of the Royal Swedish Academy of Sciences",
+   "url": "https://www.nobelprize.org/prizes/economic-sciences/1975/ceremony-speech/",
+   "kind": "official",
+   "date": "1975"
+  },
+  {
+   "id": "src11",
+   "label": "INFORMS PubsOnline, Management Science vol. 6 no. 4: A Note About Kantorovich's Paper (abstract; the page does not name the author)",
+   "url": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.6.4.363",
+   "kind": "academic",
+   "date": "1960"
+  }
+ ],
+ "media": [],
+ "check": {
+  "passed": true,
+  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+  "checked_at": "2026-12-15",
+  "counts": {
+   "confirmed": 89,
+   "w1_fixed": 4
+  },
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
+ },
+ "meta": {
+  "run": "leonid-kantorovich-linear-programming",
+  "lead_id": "L0044",
+  "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+  "authorship": {
+   "researcher": "researcher agent",
+   "writer": "writer agent"
+  },
+  "identity": {
+   "quote": "This is how, despite his Jewish background, Kantorovich secured election as corresponding member of the Academy of Sciences in 1958.",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4BF0F0D89079DD94AF595EA25A991299/S0007087420000059a.pdf/programming-the-ussr-leonid-v-kantorovich-in-context.pdf"
+  }
+ },
+ "lang": "en",
+ "translation": {
+  "from": "he",
+  "translator": "writer agent (new-pages line)",
+  "passed": true,
+  "quote_translations": {}
+ }
+}

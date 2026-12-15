@@ -1,0 +1,1643 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "martin-hellman-public-key-cryptography",
+  "deed": "מרטין הלמן המציא יחד עם ויטפילד דיפי וראלף מרקל את ההצפנה במפתח ציבורי, ועם דיפי פרסם את שיטת החלפת המפתחות שנושאת את שמם, שלדעת הלמן צריך לקרוא לה דיפי-הלמן-מרקל.",
+  "canonical_type": "team-invention",
+  "year": "1976",
+  "title": "Martin Hellman, with Whitfield Diffie and Ralph Merkle, invented public-key cryptography, which secures the Internet",
+  "trailer": [
+    {
+      "text": "In the fall of 1974, a half-hour meeting was set at Stanford between Martin Hellman and Whitfield Diffie, and it ended at 11 or 11:30 at night.",
+      "claims": [
+        "c20",
+        "c22"
+      ]
+    },
+    {
+      "text": "Hellman's colleagues told him he was crazy to work in cryptography.",
+      "claims": [
+        "c15"
+      ]
+    },
+    {
+      "text": "In 1976 the two published a paper that opened with the sentence: We stand today on the brink of a revolution in cryptography.",
+      "claims": [
+        "c39",
+        "c41"
+      ]
+    },
+    {
+      "text": "They showed how to encrypt without first sending a secret key by courier, and Ralph Merkle reached a similar idea on his own.",
+      "claims": [
+        "c29",
+        "c42",
+        "c47",
+        "c48"
+      ]
+    },
+    {
+      "text": "A letter to the publishers warned that the authors could go to prison, and Hellman presented his students' papers himself, with each of them standing beside him.",
+      "claims": [
+        "c55",
+        "c61",
+        "c62",
+        "c63"
+      ]
+    },
+    {
+      "text": "According to Stanford University, in 2016 billions of people used the Diffie-Hellman protocol every day.",
+      "claims": [
+        "c74"
+      ]
+    },
+    {
+      "text": "Hellman himself argues it should be called Diffie-Hellman-Merkle.",
+      "claims": [
+        "c49"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "Born",
+      "value": "October 1945, New York",
+      "claims": [
+        "c1"
+      ]
+    },
+    {
+      "label": "Partners",
+      "value": "Whitfield Diffie; Ralph Merkle reached the idea independently",
+      "claims": [
+        "c26",
+        "c47"
+      ]
+    },
+    {
+      "label": "The paper",
+      "value": "New Directions in Cryptography, November 1976",
+      "claims": [
+        "c38",
+        "c39"
+      ]
+    },
+    {
+      "label": "The patent",
+      "value": "April 1980, with Diffie and Merkle",
+      "claims": [
+        "c51"
+      ]
+    },
+    {
+      "label": "Turing Award",
+      "value": "Shared with Diffie, $1 million",
+      "claims": [
+        "c-fix-2",
+        "c81"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "A Jewish boy in an Irish neighborhood",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Martin Hellman was born in October 1945 in New York.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "A 1995 Stanford University release describes him as a Jewish boy who grew up in an Irish Catholic neighborhood in the Bronx.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "In a 2017 interview for ACM, Hellman said of his father's family's origins: when the czar's in charge and you're Jewish, it's Russia.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "His father was born in the United States in 1908, and his mother's family came a little later, around 1910, before World War I.",
+            "claims": [
+              "c4",
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Of his mother he said it was hard, and harder for Jews, to get a teaching position.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "The Stanford release adds that he is culturally Jewish and that he distances himself from orthodox Jewish religion.",
+            "claims": [
+              "c7"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "An engineer working alone",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1966 Hellman earned a bachelor's degree in electrical engineering from New York University, and at Stanford he earned a master's degree in 1967 and a doctorate in 1969.",
+            "claims": [
+              "c8",
+              "c9"
+            ]
+          },
+          {
+            "text": "After his doctorate he worked at IBM's Thomas J. Watson Research Center in Yorktown Heights.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "In 1971, after a period at MIT, he joined the electrical engineering faculty at Stanford.",
+            "claims": [
+              "c11"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He learned more about cryptography at a talk by David Kahn, and Peter Elias gave him a copy of a little-known 1949 paper by Claude Shannon.",
+            "claims": [
+              "c12",
+              "c13"
+            ]
+          },
+          {
+            "text": "In his words, he worked on cryptography in a vacuum, with discouragement from all his colleagues.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "In a 2011 interview for the Computer History Museum he said his colleagues uniformly told him he was crazy to work in cryptography.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "They asked how he could come up with something the NSA, the US National Security Agency, did not already know, and warned that if he did anything good, it would be classified.",
+            "claims": [
+              "c16",
+              "c17"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "Half an hour that lasted into the night",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Whitfield Diffie was born in 1944 in Washington, D.C.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "In 1973 and 1974 he traveled often to meet with other scientists.",
+            "claims": [
+              "c19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the fall of 1974 a half-hour meeting was set at Stanford, in the early afternoon, between Diffie and Hellman.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "It turned into an afternoon-long discussion, followed by dinner.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "Hellman recalls that the meeting ended at 11 or 11:30 that night.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "He described it as a meeting of the minds, and as a mild epiphany of finding an intellectual soul mate.",
+            "claims": [
+              "c23",
+              "c24"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Diffie secured a Stanford job that supported his cryptography research, and a 2016 Stanford article describes him as a part-time researcher at the university at the time of the invention.",
+            "claims": [
+              "c25",
+              "c26"
+            ]
+          },
+          {
+            "text": "He never finished his degree at Stanford.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "Two keys instead of one",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In traditional cryptography the same key is used both to encrypt and to decrypt a message.",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "In the new method only the public key needs to be exchanged, so couriers are no longer needed.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Hellman, the idea came in 1975, but he no longer remembers the exact date.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "In his words, in hindsight the step from a trapdoor cipher to public-key cryptography is a very small one.",
+            "claims": [
+              "c31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In a public-key system, encryption and decryption are done with two separate keys.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "Each person holds a key pair of their own, a public key and a private key.",
+            "claims": [
+              "c33"
+            ]
+          },
+          {
+            "text": "The method rests on functions that are much easier to compute in one direction than to reverse.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "The paper also proposed digital signatures, which authenticate that a message has not been faked or tampered with.",
+            "claims": [
+              "c35"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "On the brink of a revolution",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The manuscript of the paper New Directions in Cryptography was received on June 3, 1976, and that month it was presented at an IEEE Information Theory Symposium.",
+            "claims": [
+              "c36",
+              "c37",
+              "c38"
+            ]
+          },
+          {
+            "text": "In November 1976 it was published as an invited paper in IEEE Transactions on Information Theory.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "The work was partly supported by the US National Science Foundation.",
+            "claims": [
+              "c40"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The paper's first sentence was: We stand today on the brink of a revolution in cryptography.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "In the abstract they wrote that the new systems minimize the need for secure key distribution channels and supply the equivalent of a written signature.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "According to the Turing Award site, in the paper Diffie and Hellman conceived and explained a full public-key cryptosystem, with message authentication.",
+            "claims": [
+              "c43"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "They also developed a practical method of public-key distribution, now known as Diffie-Hellman key exchange.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "The method relies on the apparent difficulty of computing logarithms over a finite field.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "In the paper itself they wrote that Merkle had independently studied the problem of distributing keys over an insecure channel.",
+            "claims": [
+              "c46"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Ralph Merkle, the third name",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the Turing Award site, Ralph Merkle independently developed the concept of public-key distribution.",
+            "claims": [
+              "c47"
+            ]
+          },
+          {
+            "text": "Hellman said in 2011 that Merkle came to the idea independently of them, in a slightly different way.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "He has also argued that if names are put on it, the method should be called Diffie-Hellman-Merkle key exchange.",
+            "claims": [
+              "c49"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Merkle completed his doctorate under Hellman's direction in 1979.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "The April 1980 public-key cryptography patent is in the names of Hellman, Diffie and Merkle.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "According to the patent abstract, the system transmits a computationally secure cryptogram over an insecure communication channel.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "Hellman writes that Whit Diffie, Ralph Merkle and he, followed by Ron Rivest, Adi Shamir and Len Adleman at MIT, began to publish papers that the NSA would have classified top secret.",
+            "claims": [
+              "c53"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "A threatening letter, and a symposium at Cornell",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the Stanford article, the paper stunned the academic and intelligence communities.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "Under the US International Traffic in Arms Regulations, ITAR, technical literature on cryptography was then considered an implement of war.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "According to the same article, an NSA employee sent a letter to the publishers warning that the authors could be subject to prison time.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "Hellman says the writer sent the letter to the IEEE from his home address in Maryland, warning that one could be jailed for five or ten years.",
+            "claims": [
+              "c56",
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "At Stanford, Hellman was told that the university could not go to jail for him, and could not even pay a fine.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "He told the students what John Schwartz had told him, and their parents, who were very worried, prevailed on them.",
+            "claims": [
+              "c59",
+              "c60"
+            ]
+          },
+          {
+            "text": "In 1977 Hellman himself presented two papers at a symposium at Cornell University, in place of the students, Ralph Merkle and Steve Pohlig.",
+            "claims": [
+              "c61",
+              "c62"
+            ]
+          },
+          {
+            "text": "Each student stood right next to him, and everybody knew what was going on.",
+            "claims": [
+              "c63"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hellman strongly advocated cryptographic researchers' right to publish their work openly.",
+            "claims": [
+              "c64"
+            ]
+          },
+          {
+            "text": "In the end, according to the Stanford article, the NSA failed to limit the spread of their ideas.",
+            "claims": [
+              "c65"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "In Britain, behind a classified door",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the British GCHQ's page on James Ellis, he conceived the possibility of non-secret encryption, now known as public-key cryptography.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "According to the same page, Ellis, working closely with his GCHQ colleague Clifford Cocks, developed what became known as the RSA algorithm, and GCHQ mathematician Malcolm Williamson pioneered a process of key exchange.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "This GCHQ discovery, from 1973, remained classified for a long time.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "Ellis died a month before the public announcement of GCHQ's achievement.",
+            "claims": [
+              "c69"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hellman writes that GCHQ claimed it had invented public-key cryptography several years before Diffie and he did.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "His position is that credit goes to the first to publish, not the first to discover and keep the work secret.",
+            "claims": [
+              "c71"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "Billions, every day",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1977 the RSA algorithm of Ron Rivest, Adi Shamir and Len Adleman was first released.",
+            "claims": [
+              "c72",
+              "c53"
+            ]
+          },
+          {
+            "text": "According to the US National Inventors Hall of Fame, public-key cryptography provides security on the otherwise highly insecure Internet, which makes it vital to areas such as e-commerce.",
+            "claims": [
+              "c73"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the 2016 Stanford article, billions of people around the world use the Diffie-Hellman protocol every day (as of 2016).",
+            "claims": [
+              "c74"
+            ]
+          },
+          {
+            "text": "According to the same article, this work is what lets a browser know that a bank is really who it claims to be.",
+            "claims": [
+              "c75"
+            ]
+          },
+          {
+            "text": "The same article says the 1976 invention is widely viewed as the birth of modern cryptography.",
+            "claims": [
+              "c76"
+            ]
+          },
+          {
+            "text": "Diffie said there that cryptography is the one indispensable security technique.",
+            "claims": [
+              "c77"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s10",
+      "title": "The Turing Award, and after",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Diffie and Hellman jointly won the 2015 ACM A.M. Turing Award, often referred to as the Nobel Prize of computing.",
+            "claims": [
+              "c-fix-2",
+              "c79"
+            ]
+          },
+          {
+            "text": "It was given for inventing and promulgating asymmetric public-key cryptography, including its application to digital signatures, and a practical cryptographic key-exchange method.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "According to Stanford's 2016 announcement, the award came with a $1 million prize funded by Google.",
+            "claims": [
+              "c81"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Earlier, in 2002, Hellman was elected to the US National Academy of Engineering for contributions to the theory and practice of cryptography.",
+            "claims": [
+              "c82",
+              "c83"
+            ]
+          },
+          {
+            "text": "In 2010 he received the IEEE Hamming Medal, together with Diffie and Merkle, for the invention of public-key cryptography and its application to secure communications.",
+            "claims": [
+              "c84",
+              "c-fix-1"
+            ]
+          },
+          {
+            "text": "The National Inventors Hall of Fame describes public-key cryptography, developed in 1976 by Whitfield Diffie, Martin Hellman and Ralph Merkle, as an innovative new method for securing electronic communications.",
+            "claims": [
+              "c85"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to his Stanford profile page, Hellman is Professor Emeritus of Electrical Engineering.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "In later years he worked on bringing a risk-informed framework to nuclear deterrence.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "With his wife he wrote a book on relationships, A New Map for Relationships: Creating True Love at Home & Peace on the Planet.",
+            "claims": [
+              "c88"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "When did the idea arise, and when was it first presented?",
+      "versions": [
+        {
+          "says": "Hellman, 2011 interview: the idea came in 1975, with no exact date",
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "says": "The paper and the Turing Award site on Hellman: the manuscript was received on June 3, 1976 and presented at a symposium in June 1976",
+          "claims": [
+            "c36",
+            "c37"
+          ]
+        },
+        {
+          "says": "The Turing Award site on Diffie: mentions a paper presented in 1975 and published the next year, without its title in the passage we quoted",
+          "claims": [
+            "c89"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "Who sent the warning letter?",
+      "versions": [
+        {
+          "says": "The 2016 Stanford article: an NSA employee, who wrote to the publishers",
+          "claims": [
+            "c55"
+          ]
+        },
+        {
+          "says": "Hellman, 2011: a man who wrote to the IEEE from his home address in Maryland",
+          "claims": [
+            "c56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "Who first invented public-key cryptography?",
+      "versions": [
+        {
+          "says": "GCHQ: James Ellis conceived non-secret encryption and, with Clifford Cocks, developed what became known as RSA; the 1973 discovery remained classified for a long time",
+          "claims": [
+            "c66",
+            "c68",
+            "c67"
+          ]
+        },
+        {
+          "says": "Hellman: GCHQ claimed it was several years ahead of them, but credit goes to the first to publish",
+          "claims": [
+            "c70",
+            "c71"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We did not find the exact date the idea arose; Hellman himself says he lost track of it and remembers only that it was in 1975.",
+      "claims": [
+        "c30"
+      ]
+    },
+    {
+      "text": "We did not find the name of the writer of the warning letter in the sources we read.",
+      "claims": [
+        "c56"
+      ]
+    },
+    {
+      "text": "We did not find what Hellman did with his share of the $1 million prize.",
+      "claims": [
+        "c81"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "הלמן נולד באוקטובר 1945 בניו יורק.",
+      "source": "src3",
+      "quote": "October 1945 in New York, New York, USA",
+      "locator": "header, birth line",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "הלמן נולד ב-1945, ילד יהודי בשכונה אירית קתולית בברונקס.",
+      "source": "src1",
+      "quote": "Hellman was born in 1945, a Jewish boy in an Irish Catholic neighborhood in the Bronx.",
+      "locator": "body, biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "הלמן על מוצא משפחת אביו: כשהצאר שולט ואתה יהודי, זו רוסיה.",
+      "source": "src2",
+      "quote": "But when the czar's in charge and you're Jewish, it's \"Russia.\"",
+      "locator": "early section on family background",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "אביו של הלמן נולד בארצות הברית ב-1908.",
+      "source": "src2",
+      "quote": "My father was born in this country in 1908.",
+      "locator": "family background section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "משפחת אמו הגיעה מעט אחר כך, אולי ב-1910, לפני מלחמת העולם הראשונה.",
+      "source": "src2",
+      "quote": "My mother's family came a little bit later, maybe 1910, something like that, before World War I",
+      "locator": "family background section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "על אמו: היה קשה, קשה יותר ליהודים, לקבל משרות הוראה.",
+      "source": "src2",
+      "quote": "It was hard, harder for Jews to get teaching positions.",
+      "locator": "section on his mother",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "הלמן יהודי מבחינה תרבותית, ואמר שהוא מתרחק מהדת היהודית האורתודוקסית.",
+      "source": "src1",
+      "quote": "Although he is culturally Jewish, Hellman said he distances himself from orthodox Jewish religion.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "הלמן קיבל תואר ראשון בהנדסת חשמל מאוניברסיטת ניו יורק ב-1966.",
+      "source": "src3",
+      "quote": "earned a Bachelor's degree in Electrical Engineering from New York University in 1966.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "בסטנפורד קיבל תואר שני ב-1967 ודוקטורט ב-1969.",
+      "source": "src3",
+      "quote": "where he earned his Master's degree in 1967 and his Ph.D. in 1969.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "אחרי הדוקטורט התחיל לעבוד במרכז המחקר תומס ג'. ווטסון של IBM ביורקטאון הייטס.",
+      "source": "src3",
+      "quote": "he began work at IBM's Thomas J. Watson Research Center in Yorktown Heights, New York",
+      "locator": "biography, para 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "ב-1971 עזב את MIT והצטרף לסגל הנדסת החשמל בסטנפורד.",
+      "source": "src3",
+      "quote": "Hellman left MIT in 1971 to join the faculty in Electrical Engineering at Stanford.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "הלמן למד עוד על הצפנה בהרצאה של דייוויד קאהן.",
+      "source": "src3",
+      "quote": "Hellman learned more about cryptography during a talk by David Kahn",
+      "locator": "biography, early crypto interest",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "פיטר אליאס נתן להלמן עותק של מאמר לא מוכר של קלוד שאנון מ-1949.",
+      "source": "src7",
+      "quote": "Peter Elias gave me a copy of Claude Shannon's little-known 1949 paper",
+      "locator": "influences paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "הלמן עבד על הצפנה בוואקום, עם ריפוי ידיים מכל עמיתיו.",
+      "source": "src3",
+      "quote": "working in a vacuum with discouragement from all my colleagues.",
+      "locator": "biography, crypto section (Hellman quoted)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "עמיתיו של הלמן אמרו לו פה אחד שהוא משוגע לעסוק בהצפנה.",
+      "source": "src6",
+      "quote": "My colleagues uniformly told me I was crazy to work in cryptography.",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "עמיתים שאלו את הלמן איך ימציא משהו שה-NSA לא יודע כבר.",
+      "source": "src4",
+      "quote": "How are you going to come up with something they don’t already know?",
+      "locator": "body (Hellman recalling colleagues' discouragement)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "עמיתים הזהירו שאם יעשה משהו טוב, יסווגו אותו.",
+      "source": "src7",
+      "quote": "if I did anything good, they would classify it.",
+      "locator": "colleagues' warnings paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "ויטפילד דיפי נולד ב-1944 בוושינגטון.",
+      "source": "src12",
+      "quote": "was born in 1944 in Washington, D.C.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "דיפי נסע הרבה ב-1973 וב-1974 כדי להיפגש עם מדענים אחרים.",
+      "source": "src12",
+      "quote": "his frequent travels in 1973 and 1974 to meet with other scientists",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "בסתיו 1974 נקבעה בסטנפורד פגישה של חצי שעה, בשעות אחר הצהריים המוקדמות, בין דיפי להלמן.",
+      "source": "src3",
+      "quote": "A planned half-hour early afternoon meeting in the fall of 1974 at Stanford between Diffie and Hellman",
+      "locator": "biography, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "הפגישה הפכה לשיחה של אחר צהריים שלם ואחריה ארוחת ערב.",
+      "source": "src3",
+      "quote": "an afternoon-long discussion followed by dinner",
+      "locator": "biography, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "הלמן קבע עם דיפי פגישה של חצי שעה, שנגמרה ב-11 או ב-11:30 בלילה.",
+      "source": "src6",
+      "quote": "I set up a half hour meeting with him that ended up ending at 11:00 or 11:30 that night.",
+      "locator": "transcript, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "הלמן תיאר את הפגישה כמפגש מוחות.",
+      "source": "src6",
+      "quote": "it was really a meeting of the minds",
+      "locator": "transcript, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "הלמן: זו הייתה התגלות קלה, מציאת נפש תאומה אינטלקטואלית.",
+      "source": "src3",
+      "quote": "it was a mild epiphany, finding an intellectual soul mate.",
+      "locator": "biography, meeting Diffie (Hellman quoted)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "דיפי השיג משרה באוניברסיטת סטנפורד שתמכה במחקר ההצפנה שלו.",
+      "source": "src3",
+      "quote": "Diffie secured a Stanford University job in support of his cryptography research.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "דיפי היה חוקר במשרה חלקית בסטנפורד בזמן שהוא והלמן המציאו את ההצפנה במפתח ציבורי.",
+      "source": "src4",
+      "quote": "who was a part-time researcher at Stanford at the time he and Hellman invented public-key cryptography.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "דיפי לא סיים את התואר שלו בסטנפורד.",
+      "source": "src3",
+      "quote": "Diffie never finished his degree at Stanford",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "בהצפנה המסורתית אותו מפתח משמש להצפנת ההודעה ולפענוחה.",
+      "source": "src10",
+      "quote": "In traditional cryptography, the same key is used both to encrypt and decrypt a message.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "בהצפנה במפתח ציבורי רק המפתח הציבורי צריך לעבור בין הצדדים, ואין צורך בשליחים.",
+      "source": "src10",
+      "quote": "Only the public key needs to be exchanged, eliminating the need for couriers.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "הלמן איבד את התאריך המדויק שבו הגיעו לרעיון, אבל זה היה ב-1975.",
+      "source": "src6",
+      "quote": "I've lost track of the exact date when we came up with it, but it was in 1975",
+      "locator": "transcript, origin of the idea",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "לדברי הלמן, בדיעבד המעבר מצופן עם דלת סתרים להצפנה במפתח ציבורי הוא צעד קטן מאוד.",
+      "source": "src6",
+      "quote": "It's a very small step in hindsight from a trapdoor cipher to public-key cryptography.",
+      "locator": "transcript, origin of the idea",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "במערכת הצפנה במפתח ציבורי ההצפנה והפענוח נשלטים בידי מפתחות נפרדים, E ו-D.",
+      "source": "src5",
+      "quote": "In a public key cryptosystem enciphering and deciphering are governed by distinct keys, E and D,",
+      "locator": "Section III",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "בהצפנה במפתח ציבורי לכל אדם יש זוג מפתחות משלו, מפתח ציבורי ומפתח פרטי.",
+      "source": "src10",
+      "quote": "With PKC, each individual has his own unique key pair consisting of a public key and a private key.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "הפונקציות שעליהן נשענת השיטה קלות הרבה יותר לחישוב בכיוון אחד מאשר להיפוך.",
+      "source": "src3",
+      "quote": "they are much easier to compute in one direction than to reverse.",
+      "locator": "biography, technical explanation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "המאמר הציע חתימות דיגיטליות, שמאמתות שהודעות לא זויפו ולא שונו.",
+      "source": "src3",
+      "quote": "digital signatures to authenticate that messages have not been faked or tampered with.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "כתב היד של המאמר התקבל ב-3 ביוני 1976.",
+      "source": "src5",
+      "quote": "Manuscript received June 3,1976.",
+      "locator": "first page footnote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "המאמר הוצג בכנס של IEEE לתורת האינפורמציה ביוני 1976.",
+      "source": "src3",
+      "quote": "presented at an IEEE Information Theory Symposium in June 1976",
+      "locator": "biography, New Directions section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "המאמר של דיפי והלמן מ-1976, כיוונים חדשים בהצפנה, הדהים את הקהילה האקדמית ואת קהילת המודיעין.",
+      "source": "src4",
+      "quote": "Diffie and Hellman’s 1976 paper, “New Directions in Cryptography,” stunned the academic and intelligence communities",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "המאמר פורסם כמאמר מוזמן בגיליון נובמבר 1976 של IEEE Transactions on Information Theory.",
+      "source": "src3",
+      "quote": "published as an invited paper in the November 1976 issue of IEEE Transactions on Information Theory.",
+      "locator": "biography, New Directions section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "העבודה נתמכה בחלקה בידי הקרן הלאומית למדע של ארצות הברית.",
+      "source": "src5",
+      "quote": "This work was partially supported by the National Science Foundation under NSF Grant ENG 10173.",
+      "locator": "first page footnote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "המשפט הראשון במאמר: אנו עומדים היום על סף מהפכה בהצפנה.",
+      "source": "src5",
+      "quote": "W E STAND TODAY on the brink of a revolution in cryptography.",
+      "locator": "p. 644, Section I, first line",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "לפי התקציר, המערכות החדשות מצמצמות את הצורך בערוצים מאובטחים להפצת מפתחות ומספקות מקבילה לחתימה בכתב.",
+      "source": "src5",
+      "quote": "which minimize the need for secure key distribution channels and supply the equivalent of a written signature.",
+      "locator": "abstract",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "במאמר הגו דיפי והלמן והסבירו מערכת שלמה של הצפנה במפתח ציבורי עם אימות הודעות.",
+      "source": "src12",
+      "quote": "In this paper Diffie and Hellman conceptualized and explained a full public-key cryptosystem with message authentication.",
+      "locator": "biography, public-key section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "דיפי והלמן פיתחו גם שיטה מעשית להפצת מפתחות ציבוריים, שנקראת היום החלפת מפתחות דיפי-הלמן.",
+      "source": "src3",
+      "quote": "They also developed a practical method of public-key distribution, now known as Diffie-Hellman Key Exchange.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "שיטת הפצת המפתחות נשענת על הקושי הנראה של חישוב לוגריתמים מעל שדה סופי.",
+      "source": "src5",
+      "quote": "makes use of the apparent difficulty of computing logarithms over a finite field GF(q)",
+      "locator": "Section III, public key distribution",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "המאמר עצמו מציין שמרקל חקר באופן עצמאי את בעיית הפצת המפתחות בערוץ לא מאובטח.",
+      "source": "src5",
+      "quote": "Merkle [1] has independently studied the problem of distributiug keys over an insecure channel.",
+      "locator": "Section III",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "ראלף מרקל פיתח באופן עצמאי את רעיון הפצת המפתח הציבורי.",
+      "source": "src3",
+      "quote": "Merkle independently developed the concept of public-key distribution",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "הלמן: ראלף הגיע לזה בנפרד מאיתנו, בדרך מעט שונה.",
+      "source": "src6",
+      "quote": "Now, Ralph came to it independently of us in a slightly different way.",
+      "locator": "transcript, Merkle",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "הלמן טען שאם שמים שמות, צריך לקרוא לשיטה החלפת מפתחות דיפי-הלמן-מרקל.",
+      "source": "src6",
+      "quote": "although I've argued it should be called Diffie-Hellman-Merkle Key Exchange if you put names on it",
+      "locator": "transcript, naming",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "מרקל השלים את הדוקטורט שלו בהנחיית הלמן ב-1979.",
+      "source": "src3",
+      "quote": "Working under Hellman's direction, Merkle completed his Ph.D in 1979.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "הפטנט על הצפנה במפתח ציבורי מאפריל 1980 הוא של הלמן עם דיפי ומרקל.",
+      "source": "src3",
+      "quote": "including the April 1980 public-key cryptography patent with Diffie and Merkle",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "לפי תקציר הפטנט, המערכת משדרת הודעה מוצפנת שבטוחה מבחינה חישובית דרך ערוץ תקשורת לא מאובטח.",
+      "source": "src9",
+      "quote": "A cryptographic system transmits a computationally secure cryptogram over an insecure communication channel",
+      "locator": "bibliographic data and abstract (first words)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "הלמן כותב שהוא, ויט דיפי וראלף מרקל, ואחריהם רון ריבסט, עדי שמיר ולן אדלמן (RSA) מ-MIT, התחילו לפרסם מאמרים שה-NSA הייתה מסווגת כסודיים ביותר.",
+      "source": "src7",
+      "quote": "As Whit Diffie, Ralph Merkle and I, followed by Ron Rivest, Adi Shamir and Len Adleman (RSA) at MIT, and then others began to publish papers that NSA would have classified top secret",
+      "locator": "GCHQ paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "לפי תקנות ITAR, ספרות טכנית על הצפנה נחשבה כלי מלחמה.",
+      "source": "src7",
+      "quote": "technical literature on cryptography was considered an implement of war by the ITAR.",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "עובד של ה-NSA שלח מכתב למוציאים לאור והזהיר שהמחברים עלולים להיענש במאסר.",
+      "source": "src4",
+      "quote": "An NSA employee even sent a letter to the publishers warning that the authors could be subject to prison time",
+      "locator": "body, NSA section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "הלמן: אדם כתב מכתב מאיים ל-IEEE מכתובת ביתו במרילנד.",
+      "source": "src6",
+      "quote": "who wrote a threatening letter from his home address in Maryland to the IEEE",
+      "locator": "transcript, NSA letter",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "המכתב הזהיר שאפשר להיכנס לכלא לחמש או עשר שנים.",
+      "source": "src6",
+      "quote": "pointing out that you could be thrown in jail for five or ten years",
+      "locator": "transcript, NSA letter",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "סטנפורד הבהירה להלמן שהיא לא יכולה ללכת לכלא במקומו ואפילו לא לשלם קנס.",
+      "source": "src6",
+      "quote": "We obviously can't go to jail for you and we can't even pay a fine",
+      "locator": "transcript, Stanford counsel",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "הלמן סיפר לסטודנטים את מה שאמר לו ג'ון שוורץ.",
+      "source": "src6",
+      "quote": "So, I went to the students and I told them what John Schwartz told me",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "הורי הסטודנטים דאגו מאוד, וגברו עליהם.",
+      "source": "src6",
+      "quote": "their parents were really worried and so, their parents prevailed on them",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "הלמן הציג שני מאמרים בכנס ב-1977 באוניברסיטת קורנל.",
+      "source": "src7",
+      "quote": "I presented two papers at a 1977 symposium at Cornell University",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "הסטודנטים שבהם מדובר היו ראלף מרקל וסטיב פוליג.",
+      "source": "src7",
+      "quote": "Ralph Merkle and Steve Pohlig, the students in question",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "הלמן העמיד כל סטודנט ממש לידו, וכולם ידעו מה קורה.",
+      "source": "src6",
+      "quote": "I had each student stand right next to me, everybody knew what was going on",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "הלמן תמך בתוקף בזכותם של חוקרי הצפנה לפרסם את עבודתם בגלוי.",
+      "source": "src3",
+      "quote": "where he strongly advocated for cryptographic researchers' right to openly publish their work",
+      "locator": "biography, NSA conflict",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "בסופו של דבר ה-NSA לא הצליח להגביל את התפשטות רעיונותיהם.",
+      "source": "src4",
+      "quote": "Ultimately, the NSA failed to limit the spread of their ideas,",
+      "locator": "body, NSA section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "לפי GCHQ, ג'יימס אליס הגה את האפשרות של הצפנה לא סודית, שנקראת היום הצפנה במפתח ציבורי.",
+      "source": "src8",
+      "quote": "Conceived of the possibility of \"non-secret encryption\", now more commonly known as public-key cryptography.",
+      "locator": "profile summary",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "התגלית ב-1973 נשארה מסווגת זמן רב.",
+      "source": "src8",
+      "quote": "The discovery in 1973 remained classified for a long time",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "אליס, בשיתוף פעולה הדוק עם עמיתו ב-GCHQ קליפורד קוקס, פיתח את מה שנודע כאלגוריתם RSA, והמתמטיקאי של GCHQ מלקולם ויליאמסון קידם אותו כחלוץ של תהליך להחלפת מפתחות.",
+      "source": "src8",
+      "quote": "Ellis, working closely with his GCHQ colleague Clifford Cocks, developed what became known as the RSA (Rivest-Shamir-Adleman) asymmetric key encryption algorithm, which was further taken forward by GCHQ mathematician Malcolm Williamson pioneering a process of key exchanges.",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "אליס מת חודש לפני ההכרזה הפומבית על ההישג של GCHQ.",
+      "source": "src8",
+      "quote": "ironically just a month before the public announcement of the GCHQ achievement was made",
+      "locator": "profile end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "לפי הלמן, GCHQ טענה שהמציאה את ההצפנה במפתח ציבורי כמה שנים לפני דיפי והלמן.",
+      "source": "src7",
+      "quote": "claiming that they had invented public key cryptography several years before we did.",
+      "locator": "GCHQ paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "לפי הלמן, הקרדיט הולך למי שמפרסם ראשון, לא למי שמגלה ראשון ושומר את העבודה בסוד.",
+      "source": "src7",
+      "quote": "credit went to the first to publish, not the first to discover and keep the work secret.",
+      "locator": "colleagues' warnings paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "אלגוריתם RSA שוחרר לראשונה ב-1977.",
+      "source": "src3",
+      "quote": "with their RSA algorithm (first released in 1977)",
+      "locator": "biography, aftermath",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "לפי היכל התהילה של הממציאים, הצפנה במפתח ציבורי מספקת אבטחה באינטרנט הלא מאובטח, ולכן היא חיונית לתחומים כמו מסחר אלקטרוני.",
+      "source": "src10",
+      "quote": "PKC provides security on the otherwise highly insecure Internet, making it vital to such areas as e-commerce.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "מיליארדי בני אדם בכל העולם משתמשים בפרוטוקול דיפי-הלמן מדי יום (כתבת סטנפורד, 2016).",
+      "source": "src4",
+      "quote": "Billions of people all over the planet use the Diffie-Hellman protocol on a daily basis",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "עבודתם מאפשרת לדפדפן לדעת שהבנק הוא באמת מי שהוא טוען שהוא.",
+      "source": "src4",
+      "quote": "They allow your browser to know that your bank is really who it claims to be,",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "ההמצאה שלהם מ-1976 נחשבת בעיני רבים להולדת ההצפנה המודרנית.",
+      "source": "src4",
+      "quote": "Their 1976 invention is widely viewed as the birth of modern cryptography,",
+      "locator": "body, Boneh quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "דיפי: ההצפנה היא טכניקת האבטחה היחידה שאי אפשר בלעדיה.",
+      "source": "src4",
+      "quote": "Cryptography is the one indispensable security technique,",
+      "locator": "body, Diffie quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "דיפי והלמן, חלוצי ההצפנה מסטנפורד, זכו בפרס טיורינג של ACM.",
+      "source": "src4",
+      "quote": "Stanford cryptography pioneers Whitfield Diffie and Martin Hellman win ACM A.M. Turing Award",
+      "locator": "page title (headline)",
+      "status": "removed-2026-12-15"
+    },
+    {
+      "id": "c79",
+      "text": "פרס טיורינג מכונה לעיתים קרובות פרס נובל של המחשוב.",
+      "source": "src4",
+      "quote": "The award is often referred to as the “Nobel Prize of computing”",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "פרס טיורינג ניתן על המצאה והפצה של הצפנה אסימטרית במפתח ציבורי, כולל חתימות דיגיטליות, ושל שיטה מעשית להחלפת מפתחות.",
+      "source": "src3",
+      "quote": "For inventing and promulgating both asymmetric public-key cryptography, including its application to digital signatures, and a practical cryptographic key-exchange method.",
+      "locator": "award citation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "הפרס כולל פרס כספי של מיליון דולר במימון גוגל.",
+      "source": "src4",
+      "quote": "comes with a $1 million prize funded by Google.",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "הלמן נבחר לאקדמיה הלאומית להנדסה ב-2002.",
+      "source": "src3",
+      "quote": "Among many other honors, he was elected to the National Academy of Engineering (2002).",
+      "locator": "biography, honors",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "ב-2002 נבחר הלמן לאקדמיה הלאומית להנדסה על תרומתו לתיאוריה ולמעשה של ההצפנה.",
+      "source": "src11",
+      "quote": "2002: Elected to the National Academy of Engineering \"for contributions to the theory and practice of cryptography\"",
+      "locator": "awards list",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "ב-2010 קיבל הלמן את מדליית המינג של IEEE על המצאת ההצפנה במפתח ציבורי ועל השימוש בה לתקשורת מאובטחת.",
+      "source": "src11",
+      "quote": "2010: IEEE Hamming Medal \"For the invention of public key cryptography and its application to secure communications.\"",
+      "locator": "awards list",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "היכל התהילה הלאומי של הממציאים: ב-1976 פיתחו דיפי, הלמן ומרקל את ההצפנה במפתח ציבורי, שיטה חדשה וחדשנית לאבטחת תקשורת אלקטרונית.",
+      "source": "src10",
+      "quote": "In 1976, Whitfield Diffie, Martin Hellman, and Ralph Merkle developed public key cryptography (PKC), an innovative new method for securing electronic communications.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "הלמן הוא פרופסור אמריטוס להנדסת חשמל.",
+      "source": "src13",
+      "quote": "Professor (Emeritus) of Electrical Engineering",
+      "locator": "profile header",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "בשנים המאוחרות עסק הלמן בהכנסת מסגרת של הערכת סיכונים להרתעה הגרעינית.",
+      "source": "src13",
+      "quote": "bringing a risk-informed framework to nuclear deterrence",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "הלמן כתב עם אשתו את הספר A New Map for Relationships: Creating True Love at Home & Peace on the Planet.",
+      "source": "src13",
+      "quote": "A New Map for Relationships: Creating True Love at Home & Peace on the Planet",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "באתר פרס טיורינג על דיפי מוזכר מאמר שהוצג ב-1975 ופורסם בשנה שאחריה.",
+      "source": "src12",
+      "quote": "paper (presented in 1975 and published the next year)",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "דיפי קיבל ב-2010 יחד עם הלמן ומרקל את מדליית ריצ'רד המינג של IEEE.",
+      "source": "src12",
+      "quote": "co-recipient (with Hellman and Merkle) of the IEEE Richard W. Hamming Medal in 2010.",
+      "locator": "biography, honors paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "הלמן זכה בפרס טיורינג של ACM יחד עם דיפי, ב-2015.",
+      "source": "src3",
+      "quote": "ACM Turing Award, with W. Diffie (2015).",
+      "locator": "honors list",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Stanford University News Service, press release: Universities should restore spiritual side, says Professor Martin Hellman",
+      "url": "https://news.stanford.edu/pr/95/951128Arc5022.html",
+      "kind": "official",
+      "date": "1995-11-28"
+    },
+    {
+      "id": "src2",
+      "label": "ACM, A.M. Turing Award oral history: An Interview with Martin Hellman, interviewer Hugh Williams",
+      "url": "https://amturing.acm.org/pdf/HellmanTuringTranscript.pdf",
+      "kind": "academic",
+      "date": "2017-05-19"
+    },
+    {
+      "id": "src3",
+      "label": "ACM, A.M. Turing Award site: Martin E Hellman, biography by Jeffrey R. Yost",
+      "url": "https://amturing.acm.org/award_recipient/hellman_4055781",
+      "kind": "official"
+    },
+    {
+      "id": "src4",
+      "label": "Stanford University News Service, press release (2016) on Diffie and Hellman winning the A.M. Turing Award",
+      "url": "https://news.stanford.edu/stories/2016/03/turing-hellman-diffie-030116",
+      "kind": "press-release",
+      "date": "2016-03"
+    },
+    {
+      "id": "src5",
+      "label": "Diffie and Hellman, New Directions in Cryptography, IEEE Transactions on Information Theory, November 1976 (copy on Hellman's Stanford site)",
+      "url": "https://www-ee.stanford.edu/~hellman/publications/24.pdf",
+      "kind": "academic",
+      "date": "1976-11"
+    },
+    {
+      "id": "src6",
+      "label": "Computer History Museum, interview transcript: Martin Hellman, 2011 Fellows Interview",
+      "url": "https://archive.computerhistory.org/resources/access/text/2011/10/102743050-05-01-acc.pdf",
+      "kind": "museum",
+      "date": "2011-03-11"
+    },
+    {
+      "id": "src7",
+      "label": "Martin E. Hellman, personal essay on his Stanford site: Work on Cryptography",
+      "url": "https://ee.stanford.edu/~hellman/crypto.html",
+      "kind": "other"
+    },
+    {
+      "id": "src8",
+      "label": "GCHQ, the agency's page on James Ellis",
+      "url": "https://www.gchq.gov.uk/person/james-ellis",
+      "kind": "official"
+    },
+    {
+      "id": "src9",
+      "label": "Google Patents: US4200770A, Cryptographic apparatus and method",
+      "url": "https://patents.google.com/patent/US4200770A/en",
+      "kind": "official",
+      "date": "1980-04-29"
+    },
+    {
+      "id": "src10",
+      "label": "National Inventors Hall of Fame: Martin Hellman",
+      "url": "https://www.invent.org/inductees/martin-hellman",
+      "kind": "official"
+    },
+    {
+      "id": "src11",
+      "label": "Martin E. Hellman, awards list he maintains on his Stanford site: Awards",
+      "url": "https://ee.stanford.edu/~hellman/awards.html",
+      "kind": "other"
+    },
+    {
+      "id": "src12",
+      "label": "ACM, A.M. Turing Award site: Whitfield Diffie",
+      "url": "https://amturing.acm.org/award_recipient/diffie_8371646",
+      "kind": "official"
+    },
+    {
+      "id": "src13",
+      "label": "Freeman Spogli Institute, Stanford, profile page: Martin Hellman",
+      "url": "https://fsi.stanford.edu/people/martin_hellman",
+      "kind": "official"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 89,
+      "w1_fixed": 8
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 8,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "martin-hellman-public-key-cryptography",
+    "lead_id": "L0062",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Hellman was born in 1945, a Jewish boy in an Irish Catholic neighborhood in the Bronx.",
+      "url": "https://news.stanford.edu/pr/95/951128Arc5022.html"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

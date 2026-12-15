@@ -1,0 +1,1634 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "judea-pearl-bayesian-networks",
+  "deed": "יהודה פרל, שגדל בבני ברק, המציא את הרשתות הבייסיאניות ואת חשבון ההסקה הסיבתית, וזכה עליהם בפרס טיורינג לשנת 2011.",
+  "canonical_type": "single-inventor",
+  "year": "1988",
+  "title": "יהודה פרל, נכדו של ממייסדי בני ברק, לימד מכונות להסיק בהסתברויות",
+  "trailer": [
+    {
+      "text": "סבו של יהודה פרל, חסיד גור מפולין, היה בין 26 המשפחות שייסדו ב-1924 את בני ברק, ושם עברה ילדותו.",
+      "claims": [
+        "c8",
+        "c9",
+        "c10",
+        "c5"
+      ]
+    },
+    {
+      "text": "ב-1960 נסע לארצות הברית כדי לעשות דוקטורט, לעשות מיליון ולחזור לישראל.",
+      "claims": [
+        "c28",
+        "c29"
+      ]
+    },
+    {
+      "text": "בשנות ה-80 הוביל את המאמצים שאפשרו למכונות להסיק בהסתברויות, ולו מיוחסת המצאת הרשתות הבייסיאניות.",
+      "claims": [
+        "c39",
+        "c40"
+      ]
+    },
+    {
+      "text": "לפי הודעת ACM מ-2012, הרשתות האלה עמדו אז בבסיס רוב המערכות לזיהוי דיבור ולתרגום מכונה.",
+      "claims": [
+        "c49"
+      ]
+    },
+    {
+      "text": "אחרי שבנה כלים חזקים לחיזוי ולאבחון הרגיש, כדבריו, כופר, והרחיב את התאוריה אל מעבר לקשרים סטטיסטיים.",
+      "claims": [
+        "c55",
+        "c57"
+      ]
+    },
+    {
+      "text": "על העבודה הזו קיבל את פרס טיורינג לשנת 2011, וחלק גדול מכספו ייועד לקרן על שם בנו דניאל, שנרצח בפקיסטן ב-2002.",
+      "claims": [
+        "c68",
+        "c69",
+        "c86",
+        "c14",
+        "c12"
+      ]
+    },
+    {
+      "text": "ב-2024 אמר שהוא רואה את בני ברק בחלומותיו כל יום.",
+      "claims": [
+        "c88"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "נולד",
+      "value": "4 בספטמבר 1936, בתל אביב או בבני ברק (המקורות חלוקים)",
+      "claims": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "label": "המעבדה",
+      "value": "המעבדה למערכות קוגניטיביות, UCLA, 1978",
+      "claims": [
+        "c35"
+      ]
+    },
+    {
+      "label": "הרשתות הבייסיאניות",
+      "value": "הספר הסקה הסתברותית במערכות נבונות, 1988",
+      "claims": [
+        "c46"
+      ]
+    },
+    {
+      "label": "הסיבתיות",
+      "value": "הספר סיבתיות, 2000",
+      "claims": [
+        "c61"
+      ]
+    },
+    {
+      "label": "פרס טיורינג",
+      "value": "לשנת 2011, 250,000 דולר",
+      "claims": [
+        "c68",
+        "c70"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "סבא ממייסדי בני ברק",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "יהודה פרל נולד ב-4 בספטמבר 1936.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "לפי אתר פרס טיורינג ולפי הג'ואיש ג'ורנל נולד בתל אביב, ולפי קרן קרנגי ועיתון גלובס נולד בבני ברק.",
+            "claims": [
+              "c1",
+              "c2",
+              "c3",
+              "c4"
+            ]
+          },
+          {
+            "text": "את ילדותו כולה עשה בבני ברק.",
+            "claims": [
+              "c5",
+              "c6"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי קרן קרנגי, הוא נולד למשפחה יהודית מפולין.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "המשפחה עזבה את ורשה בשנות ה-20, וסבו, חיים פרל, גדל בפולין.",
+            "claims": [
+              "c7",
+              "c8",
+              "c10"
+            ]
+          },
+          {
+            "text": "חיים פרל ואשתו היו אחת מ-26 משפחות, כולן חסידי גור, שייסדו ב-1924 את בני ברק.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "הג'ואיש ג'ורנל מתאר אותו כחסיד ציוני שעזר לבנות מחדש את העיר המקראית.",
+            "claims": [
+              "c10"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ליהודה ולרות פרל היו שלושה ילדים: תמרה, מישל ודניאל.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "לפי סוכנות הידיעות היהודית JTA, דניאל אמר: אבי יהודי, אמי יהודייה, אני יהודי.",
+            "claims": [
+              "c11",
+              "c12"
+            ]
+          },
+          {
+            "text": "ב-2002 נחטף דניאל ונרצח בפקיסטן.",
+            "claims": [
+              "c14",
+              "c84"
+            ]
+          },
+          {
+            "text": "חיים פרל הוא סבא רבא שהוזכר בקלטת של חוטפיו, ודניאל אמר שבבני ברק יש רחוב על שם סבא רבא שלו, שהיה ממייסדי העיר.",
+            "claims": [
+              "c8",
+              "c13"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "גג, פרדס ושבת",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "הוריו, טובה ואליעזר, סיימו בפולין בית ספר יסודי בלבד.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "ערך החינוך, כך אמר, היה יקר מאוד לאמו.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "אמו איבדה בשואה את שני הוריה, אח ואחות, ורק אחות אחת שלה שרדה.",
+            "claims": [
+              "c17"
+            ]
+          },
+          {
+            "text": "אביו איבד את כל קרובי משפחתו המורחבת.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "פרל עצמו אמר שגדל כצבר, ולכן היה מוגן מכל פגעי החיים.",
+            "claims": [
+              "c19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הוא זוכר שעמד על גג בית סבו בבני ברק והביט למטה אל הרחוב.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "בכל פעם שחילל שבת, היה הסב אומר לו: אתה לא עושה את זה.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "ילדים ערבים מוסלמים באו עם חמוריהם, והם רכבו יחד בפרדסים של כפר הסמוך לבני ברק.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "הוא בא, כדבריו, ממשפחה ציונית.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "בכל הזדמנות, כך אמר, הוא מודה למוריו בתיכון צייטלין בתל אביב.",
+            "claims": [
+              "c24"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "נח\"ל, קיבוץ וטכניון",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "לפי הג'ואיש ג'ורנל, בשנים 1952 עד 1956 שירת פרל בנח\"ל.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "ב-1956, אחרי השירות בצבא והצטרפות לקיבוץ, החליט ללמוד הנדסה.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "הוא למד בטכניון, שם הכיר את אשתו רות, וב-1960 קיבל תואר ראשון בהנדסת חשמל.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "באותה שנה, 1960, עבר לארצות הברית, ובכיסו רק 56 דולר.",
+            "claims": [
+              "c28",
+              "c-fix-4"
+            ]
+          },
+          {
+            "text": "הוא בא לשם, כך אמר, כדי לעשות דוקטורט, לעשות מיליון ולחזור לישראל.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "מהנדס חשמל באמריקה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-1961 קיבל תואר שני באלקטרוניקה ממכללת ניוארק להנדסה, וב-1965 תואר שני בפיזיקה מאוניברסיטת ראטגרס.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "באותה שנה קיבל גם דוקטורט בהנדסת חשמל מהמכון הפוליטכני של ברוקלין.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "הוא עבד במעבדות המחקר של RCA בפרינסטון שבניו ג'רזי, על מגברים פרמטריים על-מוליכים.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "הוא עבד גם בחברת אלקטרוניק ממוריז בהות'ורן שבקליפורניה, על מערכות זיכרון מתקדמות.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי אתר פרס טיורינג, ב-1969 הצטרף לסגל אוניברסיטת קליפורניה בלוס אנג'לס, תחילה בהנדסת מערכות.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "ב-1978 ייסד שם את המעבדה למערכות קוגניטיביות, שם שביטא את רצונו להבין את החשיבה האנושית.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "עבודתו הראשונה בבינה מלאכותית הגיעה לשיאה בספר היוריסטיקות: אסטרטגיות חיפוש נבונות לפתרון בעיות במחשב, שיצא ב-1984.",
+            "claims": [
+              "c36",
+              "c37"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "רשת של הסתברויות",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "לפני פרל, כך אמר אלפרד ספקטור מגוגל, רוב מערכות הבינה המלאכותית הסיקו מסקנות בלוגיקה בוליאנית.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "בשנות ה-80 הוביל פרל את המאמצים שאפשרו למכונות להסיק בצורה הסתברותית.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "לו מיוחסת המצאת הרשתות הבייסיאניות, שיטה מתמטית להגדרת מודלים מורכבים של הסתברות.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "הרשתות האלה מאפשרות למחשבים להסיק מסקנות בתנאי אי ודאות.",
+            "claims": [
+              "c41"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "במאמר שפרסם ב-1985 בכתבי הכנס של החברה למדע קוגניטיבי דיווח על תוצאות חדשות מתורת הרשתות הבייסיאניות.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "הוא הראה שבמבנה כזה ראיות מתפשטות מעצמן ובכמה כיוונים.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "הודעת ACM מ-2012 תיארה זאת כך: רשת בייסיאנית מחקה את הפעילות העצבית של המוח האנושי.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "לפי הביוגרפיה שכתב סטיוארט ראסל, פרל פיתח אלגוריתם שנקרא היום התפשטות אמונה, והוא הבסיס לקודי טורבו.",
+            "claims": [
+              "c45",
+              "c47"
+            ]
+          },
+          {
+            "text": "העבודה הובילה לספרו הסקה הסתברותית במערכות נבונות, שיצא ב-1988.",
+            "claims": [
+              "c46"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "זיהוי דיבור, תרגום ואבחון",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "בתוך שנים ספורות אימצו את גישתו חוקרים מובילים משני המחנות של הבינה המלאכותית, המחנה הלוגי ומחנה הרשתות העצביות.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "לפי הודעת ACM מ-2012, הרשתות הבייסיאניות עומדות בבסיס רוב המערכות לזיהוי דיבור, לאבחון תקלות ולתרגום מכונה.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "ההודעה מנתה גם יישומים מאבחון רפואי ועד ביטחון פנים וייעוץ גנטי.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "לפי ההודעה, פרל יצר בסיס חישובי לעיבוד מידע בתנאי אי ודאות.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "ב-2024 כתב גלובס שהרשתות מאפשרות לתחומי ידע רבים לארגן את הנתונים ואת הידע שלהם.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לימור פיקס מאינטל אמרה שעבודתו סיפקה את מקרה המופת המקורי לאופן שבו עושים בינה מלאכותית סטטיסטית.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "ספקטור אמר שפרל היה התומך הבולט ביותר בשימוש במודלים הסתברותיים בבינה מלאכותית.",
+            "claims": [
+              "c54"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "השאלה למה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "פרל אמר שהרגיש כופר כשפיתח כלים חזקים לחיזוי ולאבחון.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "רשת בייסיאנית כמו עישון שמוביל לסרטן, מסבירה הביוגרפיה באתר פרס טיורינג, אינה לוכדת מידע סיבתי.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "פרל הרחיב את התאוריה כך שלא תניח רק קשרים סטטיסטיים.",
+            "claims": [
+              "c57"
+            ]
+          },
+          {
+            "text": "ניתוח פשוט, שפרל קורא לו חשבון ה-do, מוביל למסגרת מתמטית שלמה.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "הוא זיהה גם את המשפטים הקונטרפקטואליים, משפטי תנאי שהנחת היסוד שלהם מנוגדת לתצפיות בעולם האמיתי.",
+            "claims": [
+              "c59"
+            ]
+          },
+          {
+            "text": "כאן, אמר, גילה שטח בתולי.",
+            "claims": [
+              "c60"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "את המסגרת הציג בספרו סיבתיות: מודלים, הסקה והיסק, שיצא ב-2000, והודעת ACM מנתה אותו עם היצירות המשפיעות ביותר.",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "לפי אותה הודעה, עבודתו שינתה לחלוטין את הדרך שבה המדעים האמפיריים מטפלים בסיבתיות.",
+            "claims": [
+              "c62"
+            ]
+          },
+          {
+            "text": "השיטות הגיעו בעיקר לפילוסופיה, לפסיכולוגיה, לסטטיסטיקה, לאקונומטריקה, לאפידמיולוגיה ולמדעי החברה.",
+            "claims": [
+              "c63"
+            ]
+          },
+          {
+            "text": "חבר השופטים של פרס קרן BBVA ציין שאפיין בדיוק משתנים מבלבלים והציע שיטות לגזור אותם מנתונים.",
+            "claims": [
+              "c64"
+            ]
+          },
+          {
+            "text": "לפי קרן קרנגי, עבודתו על הסתברות וסיבתיות השפיעה על תחומים שונים כמו רפואה ומדע המדינה.",
+            "claims": [
+              "c65"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ב-2018 אמר למגזין קוונטה שכל ההישגים המרשימים של הלמידה העמוקה מסתכמים בהתאמת עקומות.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "המגזין סיכם את הצעתו כך: ללמד מכונות להבין את השאלה למה.",
+            "claims": [
+              "c67"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "פרס טיורינג",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "במרץ 2012 הודיעה ACM שפרל זכה בפרס טיורינג לשנת 2011, על חידושים שאפשרו התקדמות מרשימה.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "הנימוק באתר הפרס נפתח במילים: על תרומות יסודיות לבינה מלאכותית באמצעות פיתוח של חשבון.",
+            "claims": [
+              "c69"
+            ]
+          },
+          {
+            "text": "הפרס כלל 250,000 דולר, במימון אינטל וגוגל.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "לפי ההודעה, הוא יוענק בנשף הפרסים השנתי של ACM ב-16 ביוני, בסן פרנסיסקו.",
+            "claims": [
+              "c71"
+            ]
+          },
+          {
+            "text": "וינט סרף אמר שהישגיו הגדירו מחדש את המונח מכונה חושבת.",
+            "claims": [
+              "c72"
+            ]
+          },
+          {
+            "text": "באותה עת היה פרופסור למדעי המחשב בבית הספר להנדסה ולמדעים יישומיים על שם הנרי סמואלי ב-UCLA.",
+            "claims": [
+              "c73"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ב-2008 קיבל את מדליית בנג'מין פרנקלין במחשבים ובמדע קוגניטיבי ממכון פרנקלין.",
+            "claims": [
+              "c74"
+            ]
+          },
+          {
+            "text": "ב-2011 קיבל את פרס רומלהארט מהחברה למדע קוגניטיבי, וב-2012 את פרס הארווי במדע וטכנולוגיה מהטכניון.",
+            "claims": [
+              "c75",
+              "c76"
+            ]
+          },
+          {
+            "text": "הוא חבר באקדמיה הלאומית להנדסה.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "בפברואר 2022 הודיעה UCLA שקיבל את פרס גבולות הידע של קרן BBVA, על הנחת היסודות לבינה המלאכותית המודרנית.",
+            "claims": [
+              "c78"
+            ]
+          },
+          {
+            "text": "הפרס כלל 400,000 אירו, כ-457,000 דולר, ובאותה עת היה פרל פרופסור קנצלר למדעי המחשב ב-UCLA.",
+            "claims": [
+              "c79",
+              "c80"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "קרן על שם דניאל",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "אחרי שדניאל נחטף ונרצח בידי טרוריסטים בפקיסטן ב-2002, הקימו יהודה ורות את קרן דניאל פרל.",
+            "claims": [
+              "c14",
+              "c81"
+            ]
+          },
+          {
+            "text": "הם ייסדו אותה כדי לקדם את ערכיו של דניאל.",
+            "claims": [
+              "c81"
+            ]
+          },
+          {
+            "text": "הקרן משתמשת בעיתונות, במוזיקה ובדיאלוג כדי לקדם הבנה וסובלנות ברחבי העולם.",
+            "claims": [
+              "c82"
+            ]
+          },
+          {
+            "text": "קרן קרנגי מתארת את מטרתה כקידום דיאלוג והבנה בין תרבויות.",
+            "claims": [
+              "c83"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "מאז 2002 מקדיש פרל חלק ניכר מזמנו לקרן, וב-2012 עמד בראשה כנשיא.",
+            "claims": [
+              "c84",
+              "c85"
+            ]
+          },
+          {
+            "text": "לפי הביוגרפיה באתר פרס טיורינג, חלק גדול מכספי פרס טיורינג ייועד לפרויקטים של הקרן.",
+            "claims": [
+              "c86"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s10",
+      "title": "בני ברק בחלומות",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "הוא בא לארצות הברית כדי לחזור לישראל, ונשאר.",
+            "claims": [
+              "c29",
+              "c73",
+              "c80"
+            ]
+          },
+          {
+            "text": "בראיון לגלובס ב-2024 הסביר שבינתיים נולדו לו ילדים בארצות הברית, ושהמשפחה די נתקעה שם.",
+            "claims": [
+              "c-fix-3"
+            ]
+          },
+          {
+            "text": "הוא אמר שבמובנים מסוימים הוא מצטער שעזב את ישראל.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "הוא אמר גם שהוא רואה את בני ברק בחלומותיו כל יום.",
+            "claims": [
+              "c88"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "איפה נולד יהודה פרל?",
+      "versions": [
+        {
+          "says": "אתר פרס טיורינג של ACM והג'ואיש ג'ורנל: בתל אביב",
+          "claims": [
+            "c1",
+            "c2"
+          ]
+        },
+        {
+          "says": "קרן קרנגי וגלובס: בבני ברק",
+          "claims": [
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "באיזו שנה הצטרף פרל לסגל UCLA?",
+      "versions": [
+        {
+          "says": "אתר פרס טיורינג של ACM: ב-1969",
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "says": "קרן קרנגי והודעת ACM באתר UCLA: ב-1970",
+          "claims": [
+            "c-fix-1",
+            "c-fix-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "לא מצאנו במקורות שנקראו את שמות שותפיו למחקר על הרשתות הבייסיאניות ועל חשבון ה-do.",
+      "claims": [
+        "c40",
+        "c58"
+      ]
+    },
+    {
+      "text": "לא מצאנו מה הניע אותו לעבור מעבודה על רכיבי זיכרון ועל-מוליכות אל הבינה המלאכותית.",
+      "claims": [
+        "c32",
+        "c33",
+        "c35"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "יהודה פרל נולד ב-4 בספטמבר 1936 בתל אביב.",
+      "source": "src1",
+      "quote": "September 4, 1936, Tel Aviv.",
+      "locator": "שורת הלידה בראש הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "פרל נולד בתל אביב ב-1936, והוא שייך לדור של יהודים שחיו בארץ ישראל המנדטורית.",
+      "source": "src4",
+      "quote": "born in Tel Aviv in 1936, he belongs to a generation of Jews who lived in what was formerly known as Mandatory Palestine",
+      "locator": "פסקה 17",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "פרל נולד ב-1936 למשפחה יהודית מפולין, בעיר בני ברק הסמוכה לתל אביב.",
+      "source": "src6",
+      "quote": "Judea Pearl was born in 1936 into a Jewish family from Poland in the town of Bnei Brak, near Tel Aviv,",
+      "locator": "פרופיל, פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "פרל נולד וגדל בבני ברק.",
+      "source": "src5",
+      "quote": "He was born and raised in Bnei Brak (we'll get to that later)",
+      "locator": "פסקה 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "בבני ברק עברה על פרל ילדותו כולה.",
+      "source": "src4",
+      "quote": "where Pearl spent his entire childhood",
+      "locator": "פסקה 22",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "פרל גדל בבני ברק, עיר מקראית שסבו יצא להקים מחדש ב-1924.",
+      "source": "src1",
+      "quote": "He grew up in Bnei Brak, a Biblical town his grandfather went to reestablish in 1924.",
+      "locator": "ביוגרפיה, פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "משפחתו של פרל עזבה את ורשה שבפולין בשנות ה-20.",
+      "source": "src4",
+      "quote": "Pearl's family left Warsaw, Poland, for Israel in the 1920s.",
+      "locator": "פסקה 20",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "סבא רבא של דניאל שהוזכר בקלטת של החוטפים היה חיים פרל, שגדל בפולין.",
+      "source": "src3",
+      "quote": "The great-grandfather mentioned on the abductors’ tape was Chaim Pearl, who grew up in Poland.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "חיים פרל ואשתו היו אחת מ-26 משפחות, כולן חסידי גור, שייסדו ב-1924 את בני ברק החרדית.",
+      "source": "src3",
+      "quote": "The couple was one of 26 families, all Gur Chasidim, who in 1924 founded the fervently Orthodox enclave of Bnei Brak, ...",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "סבו של פרל, חיים פרל, היה חסיד ציוני שעזר לבנות מחדש את העיר המקראית בני ברק.",
+      "source": "src4",
+      "quote": "his grandfather, Chaim Pearl, was a Chasidic Zionist who helped rebuild the Biblical city of Bnei Brak,",
+      "locator": "פסקה 22",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "דניאל פרל אמר: אבי יהודי, אמי יהודייה, אני יהודי.",
+      "source": "src3",
+      "quote": "My father is Jewish, my mother is Jewish, I am Jewish.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "ליהודה ולרות פרל היו שלושה ילדים: תמרה, מישל ודניאל.",
+      "source": "src1",
+      "quote": "Judea and Ruth Pearl had three children, Tamara, Michelle, and Daniel.",
+      "locator": "ביוגרפיה, הפרק האחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "דניאל אמר שבעיר בני ברק יש רחוב על שם סבא רבא שלו, שהיה ממייסדי העיר.",
+      "source": "src3",
+      "quote": "Back in the town of Bnei Brak there is a street named after my great-grandfather, who was one of the founders of the town, ...",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "דניאל נחטף ונרצח בידי טרוריסטים בפקיסטן ב-2002, וזה הניע את בני הזוג להקים את קרן דניאל פרל.",
+      "source": "src4",
+      "quote": "was kidnapped and murdered by terrorists in Pakistan in 2002, motivating the couple to create The Daniel Pearl Foundation.",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "אמו של פרל, טובה, ואביו, אליעזר, סיימו בפולין בית ספר יסודי בלבד.",
+      "source": "src4",
+      "quote": "his mother, Tova, and his father, Eliezer, completed only grade school in Poland",
+      "locator": "פסקה 20",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "פרל אמר שערך החינוך היה יקר מאוד לאמו.",
+      "source": "src4",
+      "quote": "But the value of education was very dear to my mother,\" he said.",
+      "locator": "פסקה 21",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "אמו של פרל איבדה בשואה את שני הוריה, אח ואחות, ורק אחות אחת שרדה.",
+      "source": "src4",
+      "quote": "His mother lost both parents, a brother and a sister, in the Holocaust (only one sister survived);",
+      "locator": "פסקה 28",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "אביו של פרל איבד את כל קרובי משפחתו המורחבת.",
+      "source": "src4",
+      "quote": "his father lost all of his extended relatives.",
+      "locator": "פסקה 28",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "פרל אמר שגדל כצבר, ולכן היה מוגן מכל פגעי החיים.",
+      "source": "src4",
+      "quote": "I grew up as a sabra, which means that I was shielded from all travesties of life,",
+      "locator": "פסקה 19",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "פרל נזכר שעמד על גג בית סבו בבני ברק והביט למטה אל הרחוב.",
+      "source": "src4",
+      "quote": "I stood up on the roof of my grandfather's house [in Bnei Brak] and looked down at the street.",
+      "locator": "שאלה ותשובה, תשובה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "סבו של פרל היה אומר לו אתה לא עושה את זה, בכל פעם שחילל שבת.",
+      "source": "src4",
+      "quote": "My grandfather would say, \"You don't do that\" every time I violated Shabbat.",
+      "locator": "שאלה ותשובה, תשובה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "ילדים ערבים מוסלמים באו עם חמוריהם, ופרל וחבריו רכבו איתם בפרדסים של כפר הסמוך לבני ברק.",
+      "source": "src4",
+      "quote": "The Muslim Arab kids came with their donkeys and we shared rides in orchard groves in a village next to Bnei Brak,",
+      "locator": "פסקה 24",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "פרל אמר שהוא בא ממשפחה ציונית.",
+      "source": "src5",
+      "quote": "I come from a Zionist family.",
+      "locator": "פסקה 45",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "פרל אמר שבכל הזדמנות הוא מודה למוריו בתיכון צייטלין בתל אביב.",
+      "source": "src5",
+      "quote": "Every chance I get, I say thank you to my teachers at Zeitlin High School in Tel Aviv.",
+      "locator": "פסקה 48",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "פרל שירת בנח\"ל, בצבא ההגנה לישראל, בשנים 1952 עד 1956.",
+      "source": "src4",
+      "quote": "Pearl served in the Nachal division of the Israel Defense Forces from 1952-1956",
+      "locator": "פסקה 46",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "ב-1956, אחרי שירות בצבא הישראלי והצטרפות לקיבוץ, החליט פרל ללמוד הנדסה.",
+      "source": "src1",
+      "quote": "In 1956, after serving in the Israeli army and joining a Kibbutz, Judea decided to study engineering.",
+      "locator": "ביוגרפיה, פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "פרל למד בטכניון, שם הכיר את אשתו רות, וב-1960 קיבל תואר ראשון בהנדסת חשמל.",
+      "source": "src1",
+      "quote": "He attended the Technion, where he met his wife, Ruth, and received a B.S. degree in Electrical Engineering in 1960.",
+      "locator": "ביוגרפיה, פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "פרל עבר לארצות הברית ב-1960.",
+      "source": "src6",
+      "quote": "Pearl moved to the United States in 1960.",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "פרל אמר שבא לארצות הברית כדי לעשות דוקטורט, לעשות מיליון ואז לחזור לישראל.",
+      "source": "src5",
+      "quote": "I came here to do a doctorate, make a million, and then return to Israel.",
+      "locator": "פסקה 52",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "פרל קיבל ב-1961 תואר שני באלקטרוניקה ממכללת ניוארק להנדסה, וב-1965 תואר שני בפיזיקה מאוניברסיטת ראטגרס.",
+      "source": "src1",
+      "quote": "receiving an M.S. in Electronics from Newark College of Engineering in 1961, ... an M.S. in Physics from Rutgers University in 1965,",
+      "locator": "ביוגרפיה, פסקה 2, שתי פסוקיות של משפט אחד",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "באותה שנה קיבל פרל דוקטורט בהנדסת חשמל מהמכון הפוליטכני של ברוקלין.",
+      "source": "src1",
+      "quote": "a Ph.D. in electrical engineering from the Polytechnic Institute of Brooklyn in the same year.",
+      "locator": "ביוגרפיה, פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "פרל עבד במעבדות המחקר של RCA בפרינסטון שבניו ג'רזי, על מגברים פרמטריים על-מוליכים.",
+      "source": "src1",
+      "quote": "He worked at RCA Research Laboratories in Princeton, New Jersey on superconductive parametric amplifiers ...",
+      "locator": "ביוגרפיה, פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "פרל עבד בחברת אלקטרוניק ממוריז בהות'ורן שבקליפורניה, על מערכות זיכרון מתקדמות.",
+      "source": "src1",
+      "quote": "and at Electronic Memories, Inc. in Hawthorne, California on advanced memory systems.",
+      "locator": "ביוגרפיה, פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "ב-1969 הצטרף פרל לסגל אוניברסיטת קליפורניה בלוס אנג'לס, תחילה בהנדסת מערכות.",
+      "source": "src1",
+      "quote": "In 1969, he joined the faculty of the University of California, Los Angeles, initially in Engineering Systems, ...",
+      "locator": "ביוגרפיה, פסקה 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "ב-1978 ייסד פרל את המעבדה למערכות קוגניטיביות, שם שביטא את רצונו להבין את החשיבה האנושית.",
+      "source": "src1",
+      "quote": "In 1978 he founded the Cognitive Systems Laboratory – a title that emphasized his desire to understand human cognition.",
+      "locator": "ביוגרפיה, פסקה 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "עבודתו של פרל הגיעה לשיאה בפרסום הספר Heuristics: Intelligent Search Strategies for Computer Problem Solving.",
+      "source": "src1",
+      "quote": "culminated in the publication of the book, Heuristics: Intelligent Search Strategies for Computer Problem Solving, ...",
+      "locator": "ביוגרפיה, פסקה 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "ספריו של פרל הם Heuristics משנת 1984, Probabilistic Reasoning in Intelligent Systems משנת 1988 ו-Causality משנת 2000 ו-2009.",
+      "source": "src6",
+      "quote": "landmark books Heuristics (1984), Probabilistic Reasoning in Intelligent Systems (1988), and Causality (2000; 2009)",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "לפני פרל, רוב מערכות הבינה המלאכותית הסיקו בלוגיקה בוליאנית.",
+      "source": "src2",
+      "quote": "Before Pearl, most AI systems reasoned with Boolean logic",
+      "locator": "דברי נותני החסות (ספקטור)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "בשנות ה-80 הוביל פרל מאמצים שאפשרו למכונות להסיק בצורה הסתברותית.",
+      "source": "src9",
+      "quote": "In the 1980s he led efforts that allowed machines to reason probabilistically.",
+      "locator": "פתיחת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "לפרל מיוחסת המצאת הרשתות הבייסיאניות, פורמליזם מתמטי להגדרת מודלים מורכבים של הסתברות.",
+      "source": "src1",
+      "quote": "He is credited with the invention of Bayesian networks, a mathematical formalism for defining complex probability models, ...",
+      "locator": "ביוגרפיה, פרק הרשתות הבייסיאניות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "הרשתות הבייסיאניות מאפשרות למחשבים להסיק בתנאי אי ודאות.",
+      "source": "src8",
+      "quote": "which enables computers to reason with uncertainty",
+      "locator": "פסקת התיאור",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "המאמר מדווח על תוצאות חדשות מתורת הרשתות הבייסיאניות, שמציעות פורמליזם בר ביצוע למימוש היעדים החישוביים.",
+      "source": "src7",
+      "quote": "The paper reports recent results from the theory of Bayesian networks, which offer a viable formalizsm for realizing the computational objectives ...",
+      "locator": "תקציר, משפט 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "המאמר מראה שפורמליזם הרשת הבייסיאנית תומך בהתפשטות ראיות שמופעלת מעצמה ונעה בכמה כיוונים.",
+      "source": "src7",
+      "quote": "In particular, we show that the Bayseian network formalism is supportive of self-activated, multidirectional proagation of evidence that ...",
+      "locator": "תקציר, משפט 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "רשת בייסיאנית מחקה את הפעילות העצבית של המוח האנושי.",
+      "source": "src2",
+      "quote": "a Bayesian network mimics the neural activities of the human brain",
+      "locator": "תיאור הרשת הבייסיאנית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "פרל פיתח אלגוריתם שנקרא היום התפשטות אמונה, והוא הבסיס לקודי טורבו.",
+      "source": "src1",
+      "quote": "an algorithm we now call belief propagation, the basis for turbocodes.",
+      "locator": "ביוגרפיה, פרק הרשתות הבייסיאניות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "העבודה הובילה לפרסום הספר Probabilistic Reasoning in Intelligent Systems ב-1988.",
+      "source": "src1",
+      "quote": "leading up to the publication of Probabilistic Reasoning in Intelligent Systems[15] in 1988.",
+      "locator": "ביוגרפיה, פרק הרשתות הבייסיאניות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "מחבר הביוגרפיה של פרל באתר פרס טיורינג הוא סטיוארט ראסל.",
+      "source": "src1",
+      "quote": "Author: Stuart J. Russell",
+      "locator": "סוף הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "בתוך שנים ספורות אימצו חוקרים מובילים משני המחנות של הבינה המלאכותית, הלוגי ומחנה הרשתות העצביות, את גישתו.",
+      "source": "src1",
+      "quote": "Within just a few years, leading researchers from both the logical and the neural-network camps within AI had adopted ...",
+      "locator": "ביוגרפיה, פרק הרשתות הבייסיאניות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "הרשתות הבייסיאניות עומדות גם בבסיס רוב המערכות לזיהוי דיבור, לאבחון תקלות ולתרגום מכונה.",
+      "source": "src2",
+      "quote": "They also underlie most systems for speech recognition, fault diagnosis, and machine translation.",
+      "locator": "פסקת היישומים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "לעבודתו של פרל יש יישומים מאבחון רפואי ועד ביטחון פנים וייעוץ גנטי.",
+      "source": "src2",
+      "quote": "with applications ranging from medical diagnosis, homeland security and genetic counseling",
+      "locator": "פסקת היישומים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "פרל יצר בסיס חישובי לעיבוד מידע בתנאי אי ודאות.",
+      "source": "src2",
+      "quote": "He created a computational foundation for processing information under uncertainty, ...",
+      "locator": "התיאור המרכזי",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "הרשתות הבייסיאניות מאפשרות לתחומי ידע רבים לארגן את הנתונים ואת הידע שלהם.",
+      "source": "src5",
+      "quote": "Bayesian Networks allow many disciplines to structure their data and knowledge.",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "לימור פיקס מאינטל אמרה שעבודתו של פרל סיפקה את מקרה המופת המקורי לאופן שבו עושים בינה מלאכותית סטטיסטית.",
+      "source": "src2",
+      "quote": "Dr. Pearl's work provided the original paradigm case for how to do statistical AI,",
+      "locator": "דברי נותני החסות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "אלפרד ספקטור מגוגל אמר שיהודה פרל היה התומך הבולט ביותר בשימוש במודלים הסתברותיים בבינה מלאכותית.",
+      "source": "src2",
+      "quote": "Judea Pearl has been the most prominent advocate for the use of probabilistic models within artificial intelligence.",
+      "locator": "דברי נותני החסות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "פרל אמר שהרגיש כופר כשפיתח כלים חזקים לחיזוי ולאבחון.",
+      "source": "src9",
+      "quote": "I felt an apostate when I developed powerful tools for prediction and diagnosis",
+      "locator": "הראיון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "רשת בייסיאנית כמו עישון שמוביל לסרטן אינה לוכדת מידע סיבתי.",
+      "source": "src1",
+      "quote": "A Bayesian network such as Smoking --> Cancer fails to capture causal information;",
+      "locator": "ביוגרפיה, פרק הסיבתיות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "פרל הרחיב את התאוריה כך שלא תניח רק קשרים סטטיסטיים.",
+      "source": "src5",
+      "quote": "he generalized the theory so that it would not only assume statistical relationships",
+      "locator": "פסקה 10",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "הניתוח הפשוט שפרל קורא לו חשבון ה-do מוביל למסגרת מתמטית שלמה.",
+      "source": "src1",
+      "quote": "This simple analysis, which Pearl calls the do-calculus, leads to a complete mathematical framework ...",
+      "locator": "ביוגרפיה, פרק הסיבתיות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "פרל זיהה את המשפטים הקונטרפקטואליים, משפטי תנאי שהנחת היסוד שלהם מנוגדת לתצפיות בעולם האמיתי.",
+      "source": "src2",
+      "quote": "Pearl identified counterfactual sentences ‒ conditional statements whose antecedents are contrary to real-world observations ...",
+      "locator": "פסקת הסיבתיות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "פרל אמר שגילה כאן שטח בתולי.",
+      "source": "src5",
+      "quote": "I discovered virgin territory here,\" he says.",
+      "locator": "פסקה 10",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "ספרו של פרל משנת 2000, Causality: Models, Reasoning, and Inference, נמנה עם היצירות המשפיעות ביותר.",
+      "source": "src2",
+      "quote": "His 2000 book Causality: Models, Reasoning, and Inference is among the single most influential works ...",
+      "locator": "פסקת הספרים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "עבודתו של פרל שינתה לחלוטין את הדרך שבה המדעים האמפיריים מטפלים בסיבתיות.",
+      "source": "src2",
+      "quote": "completely changed the way causality is treated in the empirical sciences",
+      "locator": "פסקת הסיבתיות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "בעיקר פילוסופיה, פסיכולוגיה, סטטיסטיקה, אקונומטריקה, אפידמיולוגיה ומדעי החברה.",
+      "source": "src2",
+      "quote": "most notably philosophy, psychology, statistics, econometrics, epidemiology and social science.",
+      "locator": "פסקת הסיבתיות, סוף משפט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "חבר השופטים ציין שפרל אפיין בדיוק משתנים מבלבלים והציע שיטות לגזור אותם מנתונים.",
+      "source": "src8",
+      "quote": "by precisely characterizing confounding variables, and proposing methods for their derivation from data,",
+      "locator": "נימוק השופטים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "לעבודתו של פרל על הסתברות וסיבתיות הייתה השפעה על תחומים שונים כמו רפואה ומדע המדינה.",
+      "source": "src6",
+      "quote": "His work on probability and causality has had an impact on fields as varied as medicine and political science",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "פרל אמר שכל ההישגים המרשימים של הלמידה העמוקה מסתכמים בהתאמת עקומות.",
+      "source": "src9",
+      "quote": "All the impressive achievements of deep learning amount to just curve fitting,",
+      "locator": "הראיון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "למדו מכונות להבין את השאלה למה.",
+      "source": "src9",
+      "quote": "Teach machines to understand the question why.",
+      "locator": "כותרת המשנה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "פרל הוא זוכה פרס טיורינג של ACM לשנת 2011, על חידושים שאפשרו התקדמות מרשימה.",
+      "source": "src2",
+      "quote": "the winner of the 2011 ACM A.M. Turing Award for innovations that enabled remarkable advances ...",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "נימוק הפרס: על תרומות יסודיות לבינה מלאכותית באמצעות פיתוח של חשבון.",
+      "source": "src1",
+      "quote": "For fundamental contributions to artificial intelligence through the development of a calculus ...",
+      "locator": "הנימוק בראש הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "הפרס כולל 250,000 דולר, במימון חברות אינטל וגוגל.",
+      "source": "src2",
+      "quote": "carries a $250,000 prize, with financial support provided by Intel Corporation and Google Inc.",
+      "locator": "פסקת תיאור הפרס",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "ACM תעניק את פרס טיורינג לשנת 2011 בנשף הפרסים השנתי שלה ב-16 ביוני, בסן פרנסיסקו.",
+      "source": "src2",
+      "quote": "ACM will present the 2011 A.M. Turing Award at its annual Awards Banquet on June 16, in San Francisco, CA.",
+      "locator": "הפסקה האחרונה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "וינט סרף אמר שהישגיו של פרל הגדירו מחדש את המונח מכונה חושבת.",
+      "source": "src2",
+      "quote": "...and they have redefined the term 'thinking machine.'",
+      "locator": "דברי סרף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "פרל הוא פרופסור למדעי המחשב בבית הספר להנדסה ולמדעים יישומיים על שם הנרי סמואלי ב-UCLA.",
+      "source": "src2",
+      "quote": "professor of computer science at the UCLA Henry Samueli School of Engineering and Applied Science",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "פרל קיבל את מדליית בנג'מין פרנקלין לשנת 2008 במחשבים ובמדע קוגניטיבי, ממכון פרנקלין.",
+      "source": "src2",
+      "quote": "the 2008 Benjamin Franklin Medal in Computers and Cognitive Science from the Franklin Institute",
+      "locator": "פסקת הפרסים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "פרל קיבל את פרס רומלהארט לשנת 2011 מהחברה למדע קוגניטיבי.",
+      "source": "src2",
+      "quote": "the 2011 Rumelhart Prize from the Cognitive Science Society",
+      "locator": "פסקת הפרסים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "פרל קיבל את פרס הארווי לשנת 2012 במדע וטכנולוגיה מהטכניון.",
+      "source": "src2",
+      "quote": "the 2012 Harvey Prize in Science and Technology from the Technion, Israel",
+      "locator": "פסקת הפרסים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "פרל חבר באקדמיה הלאומית להנדסה.",
+      "source": "src6",
+      "quote": "A member of the National Academy of Engineering,",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "פרל קיבל את פרס גבולות הידע של קרן BBVA על הנחת היסודות לבינה המלאכותית המודרנית.",
+      "source": "src8",
+      "quote": "for laying the foundations of modern artificial intelligence.",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "הפרס כולל 400,000 אירו, כ-457,000 דולר.",
+      "source": "src8",
+      "quote": "a prize of €400,000 (about $457,000).",
+      "locator": "פסקת הפרס",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "פרל הוא פרופסור קנצלר למדעי המחשב.",
+      "source": "src8",
+      "quote": "chancellor’s professor of computer science",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "את קרן דניאל פרל ייסדו פרל ואשתו כדי לקדם את ערכיו של דניאל.",
+      "source": "src1",
+      "quote": "the Daniel Pearl Foundation, which he and his wife founded to promote Daniel’s values of ...",
+      "locator": "ביוגרפיה, הפרק האחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "הקרן משתמשת בעיתונות, במוזיקה ובדיאלוג כדי לקדם הבנה וסובלנות ברחבי העולם.",
+      "source": "src4",
+      "quote": "The non-profit uses journalism, music and dialogue to promote understanding and tolerance worldwide",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "מטרת הקרן היא לקדם דיאלוג והבנה בין תרבויות.",
+      "source": "src6",
+      "quote": "The foundation aims to promote cross-cultural dialogue and understanding",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "מאז שדניאל נחטף ונרצח בפקיסטן ב-2002, פרופסור פרל מקדיש חלק ניכר מזמנו לקרן.",
+      "source": "src1",
+      "quote": "Since Daniel’s kidnap and murder in Pakistan in 2002, Professor Pearl has devoted a significant fraction of his time ...",
+      "locator": "ביוגרפיה, הפרק האחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "פרל הוא נשיא קרן דניאל פרל.",
+      "source": "src2",
+      "quote": "He is President of the Daniel Pearl Foundation",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "פרל יתרום חלק גדול מכספי פרס טיורינג לפרויקטים של קרן דניאל פרל.",
+      "source": "src1",
+      "quote": "Pearl will donate a major portion of the Turing Prize money to support the projects of the Daniel Pearl Foundation ...",
+      "locator": "ביוגרפיה, הפרק האחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "פרל אמר שבמובנים מסוימים הוא מצטער שעזב את ישראל.",
+      "source": "src5",
+      "quote": "In some ways, I regret leaving Israel.",
+      "locator": "פסקה 52",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "פרל אמר שהוא רואה את בני ברק בחלומותיו כל יום.",
+      "source": "src5",
+      "quote": "I see Bnei Brak in my dreams every day.",
+      "locator": "פסקה 50",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "פרל הצטרף לסגל אוניברסיטת קליפורניה בלוס אנג'לס ב-1970.",
+      "source": "src6",
+      "quote": "He joined the faculty of the University of California at Los Angeles (UCLA) in 1970.",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "פרל הצטרף ל-UCLA ב-1970.",
+      "source": "src2",
+      "quote": "Before joining UCLA in 1970",
+      "locator": "פסקת הרקע",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-3",
+      "text": "פרל אמר שבינתיים נולדו לו ילדים בארצות הברית, ושהם די נתקעו שם.",
+      "source": "src5",
+      "quote": "In the meantime, I had children here, and we pretty much got stuck.",
+      "locator": "פסקה 52",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-4",
+      "text": "פרל הגיע לארצות הברית ובכיסו רק 56 דולר.",
+      "source": "src6",
+      "quote": "Arriving with just $56 in his pocket, he was determined to pursue his graduate school studies.",
+      "locator": "פרופיל",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "ACM, אתר פרס טיורינג, ביוגרפיה מאת סטיוארט ראסל: Judea Pearl",
+      "url": "https://amturing.acm.org/award_recipient/pearl_2658896",
+      "kind": "official"
+    },
+    {
+      "id": "src2",
+      "label": "בית הספר להנדסה סמואלי של UCLA, הודעה לעיתונות (נוסח ACM): Judea Pearl Wins ACM Turing Award for Contributions that Transformed Artificial Intelligence",
+      "url": "https://samueli.ucla.edu/judea-pearl-wins-acm-turing-award-for-contributions-that-transformed-artificial-intelligence/",
+      "kind": "press-release",
+      "date": "2012-03-15"
+    },
+    {
+      "id": "src3",
+      "label": "JTA, סוכנות הידיעות היהודית, כתבה מאת טום טוגנד: Daniel Pearl's Polish Chasidic roots",
+      "url": "https://www.jta.org/2002/09/19/lifestyle/daniel-pearls-polish-chasidic-roots",
+      "kind": "news",
+      "date": "2002-09-19"
+    },
+    {
+      "id": "src4",
+      "label": "ג'ואיש ג'ורנל, כתבת שער מאת טבי רפאל: Judea Pearl: Reflections on Loss, Artificial Intelligence and Zionophobia",
+      "url": "https://jewishjournal.com/cover_story/341299/judea-pearl-reflections-on-loss-artificial-intelligence-and-zionophobia/",
+      "kind": "news",
+      "date": "2021-10-13"
+    },
+    {
+      "id": "src5",
+      "label": "גלובס (אנגלית), כתבה מאת אסף גלעד ואלון פרל: At 88, the father of AI worries about his grandchildren",
+      "url": "https://en.globes.co.il/en/article-1001488789",
+      "kind": "news",
+      "date": "2024-09-09"
+    },
+    {
+      "id": "src6",
+      "label": "קרן קרנגי של ניו יורק, דף מקבלי ההוקרה מהגרים גדולים: Judea Pearl",
+      "url": "https://www.carnegie.org/awards/honoree/judea-pearl/",
+      "kind": "official",
+      "date": "2020"
+    },
+    {
+      "id": "src7",
+      "label": "eScholarship של אוניברסיטת קליפורניה, כתבי הכנס השנתי של החברה למדע קוגניטיבי כרך 7, מאמר: Bayesian Networks: A Model of Self-Activated Memory for Evidential Reasoning",
+      "url": "https://escholarship.org/uc/item/0vr7830n",
+      "kind": "academic",
+      "date": "1985"
+    },
+    {
+      "id": "src8",
+      "label": "בית הספר להנדסה סמואלי של UCLA, הודעה לעיתונות: AI Pioneer Judea Pearl Receives BBVA Foundation Frontiers of Knowledge Award",
+      "url": "https://samueli.ucla.edu/ai-pioneer-judea-pearl-receives-bbva-foundation-frontiers-of-knowledge-award/",
+      "kind": "press-release",
+      "date": "2022-02-11"
+    },
+    {
+      "id": "src9",
+      "label": "מגזין קוונטה, ראיון מאת קווין הרטנט: To Build Truly Intelligent Machines, Teach Them Cause and Effect",
+      "url": "https://www.quantamagazine.org/to-build-truly-intelligent-machines-teach-them-cause-and-effect-20180515/",
+      "kind": "news",
+      "date": "2018-05-15"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 88,
+      "w1_fixed": 4
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 4,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "judea-pearl-bayesian-networks",
+    "lead_id": "L0061",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "My father is Jewish, my mother is Jewish, I am Jewish.",
+      "url": "https://www.jta.org/2002/09/19/lifestyle/daniel-pearls-polish-chasidic-roots"
+    }
+  }
+}

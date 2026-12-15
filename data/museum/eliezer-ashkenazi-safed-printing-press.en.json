@@ -327,6 +327,12 @@
               "c52",
               "c53"
             ]
+          },
+          {
+            "text": "According to a Sotheby's auction catalogue, the book 'Sar Shalom' by Shmuel Arepol was printed in Safed in 1578–1579 by Abraham and Eliezer Ashkenazi.",
+            "claims": [
+              "c-fix-1"
+            ]
           }
         ],
         [
@@ -1060,6 +1066,13 @@
       "locator": "audit 2026-11-28",
       "status": "confirmed",
       "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "According to a Sotheby's auction catalogue, the book 'Sar Shalom' by Shmuel Arepol was printed in Safed in 1578–1579 by Abraham and Eliezer Ashkenazi.",
+      "source": "src-fix-1",
+      "quote": "SEFER SAR SHALOM (COMMENTARY ON THE SONG OF SONGS), RABBI SAMUEL ARIPUL ... SAFED: ABRAHAM ASHKENAZI AND ELIEZER ASHKENAZI, 1578-1579",
+      "status": "confirmed"
     }
   ],
   "sources": [
@@ -1106,6 +1119,12 @@
       "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zahalon",
       "kind": "reference",
       "date": "2026-11-28"
+    },
+    {
+      "id": "src-fix-1",
+      "label": "Sotheby's, auction catalogue (Sacred Splendor sale), lot 253: Sefer Sar Shalom, Safed, 1578–1579",
+      "url": "https://www.sothebys.com/buy/99f6f64d-84ef-4f2f-a025-7dc0e80a3b5c/lots/a0f17111-b865-46ef-bd30-afa52e8dbdf1",
+      "kind": "other"
     }
   ],
   "media": [
@@ -1220,7 +1239,7 @@
     "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
     "checked_at": "2026-11-28T02:18:32Z",
     "counts": {
-      "confirmed": 62,
+      "confirmed": 63,
       "not_confirmed": 0,
       "deleted_sentences": 7,
       "first_round_confirmed": 64,

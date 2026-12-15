@@ -255,6 +255,12 @@
             "claims": [
               "c59"
             ]
+          },
+          {
+            "text": "גליקל וחיים ברחו עם שלושת ילדיהם הצעירים, ובהם תינוקת בת שמונה שבועות.",
+            "claims": [
+              "c-fix-1"
+            ]
           }
         ],
         [
@@ -1371,6 +1377,13 @@
       "locator": "audit 2026-11-28",
       "status": "confirmed",
       "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "גליקל וחיים ברחו עם שלושת ילדיהם הצעירים, ובהם תינוקת בת שמונה שבועות.",
+      "source": "src-fix-1",
+      "quote": "Among them were Glikl of Hameln and her husband Hayyim, successful Jewish merchants who left with their three young children, including an 8-week-old daughter.",
+      "status": "confirmed"
     }
   ],
   "sources": [
@@ -1415,6 +1428,12 @@
       "label": "Yiddish Book Center, רשומת קטלוג של מהדורת יידיש מ-1967 (בואנוס איירס, בהוצאת קרן יוסף ליפשיץ של אגודת הספרות שליד ייוו\"א)",
       "url": "https://www.yiddishbookcenter.org/collections/yiddish-books/spb-nybc212500",
       "kind": "book"
+    },
+    {
+      "id": "src-fix-1",
+      "label": "J. The Jewish News of Northern California, פרסום חוזר של כתבת JTA מאת פני שוורץ (27 ביולי 2020) על זיכרונות גליקל ומגפה במאה ה-17",
+      "url": "https://jweekly.com/2020/07/27/how-did-german-jews-cope-with-a-17th-century-plague-this-womans-350-year-old-memoir-offers-a-glimpse/",
+      "kind": "press"
     }
   ],
   "media": [
@@ -1692,7 +1711,7 @@
     "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
     "checked_at": "2026-11-28T03:46:17Z",
     "counts": {
-      "confirmed": 96,
+      "confirmed": 97,
       "not_confirmed": 0,
       "deleted_sentences": 6,
       "first_round_confirmed": 95,

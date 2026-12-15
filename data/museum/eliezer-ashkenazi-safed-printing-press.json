@@ -327,6 +327,12 @@
               "c52",
               "c53"
             ]
+          },
+          {
+            "text": "לפי קטלוג של בית המכירות סותביס, הספר 'שר שלום' של שמואל ארפול נדפס בצפת בשנים 1578 עד 1579 על ידי אברהם ואליעזר אשכנזי.",
+            "claims": [
+              "c-fix-1"
+            ]
           }
         ],
         [
@@ -1060,6 +1066,13 @@
       "locator": "audit 2026-11-28",
       "status": "confirmed",
       "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "לפי קטלוג של בית המכירות סותביס, הספר 'שר שלום' של שמואל ארפול נדפס בצפת בשנים 1578 עד 1579 על ידי אברהם ואליעזר אשכנזי.",
+      "source": "src-fix-1",
+      "quote": "SEFER SAR SHALOM (COMMENTARY ON THE SONG OF SONGS), RABBI SAMUEL ARIPUL ... SAFED: ABRAHAM ASHKENAZI AND ELIEZER ASHKENAZI, 1578-1579",
+      "status": "confirmed"
     }
   ],
   "sources": [
@@ -1106,6 +1119,12 @@
       "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/zahalon",
       "kind": "reference",
       "date": "2026-11-28"
+    },
+    {
+      "id": "src-fix-1",
+      "label": "סותביס, קטלוג מכירה פומבית, פריט 253: ספר שר שלום, צפת, 1578 עד 1579",
+      "url": "https://www.sothebys.com/buy/99f6f64d-84ef-4f2f-a025-7dc0e80a3b5c/lots/a0f17111-b865-46ef-bd30-afa52e8dbdf1",
+      "kind": "other"
     }
   ],
   "media": [
@@ -1220,7 +1239,7 @@
     "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
     "checked_at": "2026-11-28T02:18:32Z",
     "counts": {
-      "confirmed": 62,
+      "confirmed": 63,
       "not_confirmed": 0,
       "deleted_sentences": 7,
       "first_round_confirmed": 64,

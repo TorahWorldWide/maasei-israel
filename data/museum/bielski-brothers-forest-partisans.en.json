@@ -344,6 +344,12 @@
             ]
           },
           {
+            "text": "According to NPR, the goods made in the workshops supplied not only the Bielski detachment but also Soviet partisans in the area.",
+            "claims": [
+              "c-fix-1"
+            ]
+          },
+          {
             "text": "According to USHMM, the forest also had a soap factory, a Turkish bath and butchers.",
             "claims": [
               "c32"
@@ -418,6 +424,12 @@
             "text": "According to USHMM, more than 70 percent of the group's members at liberation were women, elderly people and children, who without the group would have perished under the German occupation.",
             "claims": [
               "c44"
+            ]
+          },
+          {
+            "text": "According to Yad Vashem, the brothers took in not only those who could fight, but every Jewish woman or man, young or old.",
+            "claims": [
+              "c-fix-2"
             ]
           }
         ],
@@ -500,6 +512,12 @@
         ],
         [
           {
+            "text": "According to Facing History, when Tuvia died in 1987 he was buried on Long Island.",
+            "claims": [
+              "c-fix-3"
+            ]
+          },
+          {
             "text": "According to Srugim, a year after Tuvia's death his body was brought to Israel, and he was buried at Har Hamenuchot in a full military ceremony.",
             "claims": [
               "c50"
@@ -525,6 +543,12 @@
             "claims": [
               "c62"
             ]
+          },
+          {
+            "text": "According to the historian Timothy Snyder, the film gave rise to two uneasy reactions, one in America and one in Poland.",
+            "claims": [
+              "c-fix-4"
+            ]
           }
         ]
       ],
@@ -545,6 +569,12 @@
       "paragraphs": [
         [
           {
+            "text": "According to NPR, to survive, the partisans plundered food from surrounding farms.",
+            "claims": [
+              "c-fix-5"
+            ]
+          },
+          {
             "text": "According to USHMM, the partisans sometimes robbed peasants at gunpoint, and a few times they killed people who had collaborated with the Germans against them.",
             "claims": [
               "c56"
@@ -559,9 +589,35 @@
         ],
         [
           {
+            "text": "According to NPR, Bielski fighters were accused of taking part in a massacre of 128 Poles in the village of Naliboki in May 1943.",
+            "claims": [
+              "c-fix-6"
+            ]
+          },
+          {
+            "text": "According to the Forward, some historians dispute this, and believe that the partisans did not arrive in the area until August of that year.",
+            "claims": [
+              "c-fix-7"
+            ]
+          },
+          {
+            "text": "According to the Forward, the Polish Institute of National Remembrance began investigating the massacre in 2001.",
+            "claims": [
+              "c-fix-8"
+            ]
+          }
+        ],
+        [
+          {
             "text": "According to USHMM, some partisans thought the brothers were overbearing, but Tuvia saw discipline as a condition for the group's survival.",
             "claims": [
               "c69"
+            ]
+          },
+          {
+            "text": "According to Yad Vashem, fighters in the camp were often preferred and privileged.",
+            "claims": [
+              "c-fix-9"
             ]
           }
         ]
@@ -1516,6 +1572,69 @@
       "locator": "audit 2026-11-28",
       "status": "confirmed",
       "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "According to NPR, the goods made in the workshops supplied not only the Bielski detachment but also Soviet partisans in the area.",
+      "source": "src-fix-2",
+      "quote": "The goods they produced supplied not only the Bielski detachment, but also Soviet partisans in the area.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "According to Yad Vashem, the brothers took in not only those who could fight, but every Jewish woman or man, young or old.",
+      "source": "src-fix-4",
+      "quote": "The brothers did not only admit those who were able to fight, but every Jewish woman or man, no matter whether the person was young or old",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-3",
+      "text": "According to Facing History, when Tuvia died in 1987 he was buried on Long Island.",
+      "source": "src-fix-1",
+      "quote": "When he died in 1987, he was buried on Long Island.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-4",
+      "text": "According to the historian Timothy Snyder, the film gave rise to two uneasy reactions, one in America and one in Poland.",
+      "source": "src-fix-5",
+      "quote": "Defiance has given rise to two uneasy reactions, one in America and one in Poland",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-5",
+      "text": "According to NPR, to survive, the partisans plundered food from surrounding farms.",
+      "source": "src-fix-2",
+      "quote": "To survive, the partisans plundered food from surrounding farms.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-6",
+      "text": "According to NPR, Bielski fighters were accused of taking part in a massacre of 128 Poles in the village of Naliboki in May 1943.",
+      "source": "src-fix-2",
+      "quote": "charges that Bielski fighters took part in a massacre of 128 Poles in the village of Naliboki in May 1943",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-7",
+      "text": "According to the Forward, some historians dispute this, and believe that the partisans did not arrive in the area until August of that year.",
+      "source": "src-fix-3",
+      "quote": "historians who believe that the partisans did not arrive in the area until August of that year.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-8",
+      "text": "According to the Forward, the Polish Institute of National Remembrance began investigating the massacre in 2001.",
+      "source": "src-fix-3",
+      "quote": "began in 2001, when the massacre was first being studied by the Institute of National Remembrance",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-9",
+      "text": "According to Yad Vashem, fighters in the camp were often preferred and privileged.",
+      "source": "src-fix-4",
+      "quote": "Nevertheless, fighters were often preferred and privileged.",
+      "status": "confirmed"
     }
   ],
   "sources": [
@@ -1593,6 +1712,41 @@
       "url": "https://www.jta.org/archive/founder-of-brigade-that-saved-jews-during-world-war-ii-is-dead",
       "kind": "press",
       "date": "2026-11-28"
+    },
+    {
+      "id": "src-fix-1",
+      "label": "Facing History & Ourselves, Bielski Brothers’ Biography (adapted from a JPEF study guide)",
+      "url": "https://www.facinghistory.org/resource-library/bielski-brothers-biography",
+      "kind": "organisation",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-2",
+      "label": "NPR, Jewish Brothers’ Resistance Inspired ‘Defiance’, 2008",
+      "url": "https://www.npr.org/2008/12/27/98759355/jewish-brothers-resistance-inspired-defiance",
+      "kind": "press",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-3",
+      "label": "The Forward, Polish Investigators Tie Partisans to Massacre, by Marissa Brostoff, 2008",
+      "url": "https://forward.com/articles/13935/polish-investigators-tie-partisans-to-massacre-",
+      "kind": "press",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-4",
+      "label": "Yad Vashem website, article on the solidarity of the Bielski brothers",
+      "url": "https://www.yadvashem.org/articles/general/solidarity-bielski-brothers",
+      "kind": "organisation",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-5",
+      "label": "Timothy Snyder, Caught Between Hitler and Stalin, The New York Review of Books, 2009",
+      "url": "https://www.nybooks.com/articles/2009/04/30/caught-between-hitler-stalin/",
+      "kind": "press",
+      "date": "2026-12-15"
     }
   ],
   "media": [
@@ -1803,7 +1957,7 @@
     "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
     "checked_at": "2026-11-27T22:54:53Z",
     "counts": {
-      "confirmed": 90,
+      "confirmed": 99,
       "not_confirmed": 0,
       "deleted_sentences": 2,
       "first_round_confirmed": 98,

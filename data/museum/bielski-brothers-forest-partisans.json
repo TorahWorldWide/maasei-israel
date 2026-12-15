@@ -344,6 +344,12 @@
             ]
           },
           {
+            "text": "לפי NPR, הסחורות שיוצרו בסדנאות סיפקו לא רק את יחידת ביילסקי אלא גם פרטיזנים סובייטים באזור.",
+            "claims": [
+              "c-fix-1"
+            ]
+          },
+          {
             "text": "לפי USHMM, ביער פעלו גם מפעל סבון, מרחץ טורקי וקצבים.",
             "claims": [
               "c32"
@@ -418,6 +424,12 @@
             "text": "לפי USHMM, יותר מ-70 אחוז מחברי הקבוצה בשחרור היו נשים, קשישים וילדים, שבלי הקבוצה היו אובדים תחת הכיבוש הגרמני.",
             "claims": [
               "c44"
+            ]
+          },
+          {
+            "text": "לפי יד ושם, האחים קיבלו לא רק את מי שיכול להילחם, אלא כל אישה או גבר יהודים, צעירים או זקנים.",
+            "claims": [
+              "c-fix-2"
             ]
           }
         ],
@@ -500,6 +512,12 @@
         ],
         [
           {
+            "text": "לפי Facing History, כשטוביה מת ב-1987 הוא נקבר בלונג איילנד.",
+            "claims": [
+              "c-fix-3"
+            ]
+          },
+          {
             "text": "לפי סרוגים, שנה לאחר פטירתו של טוביה הועלתה גופתו ארצה, והוא נקבר בהר המנוחות בטקס צבאי מלא.",
             "claims": [
               "c50"
@@ -525,6 +543,12 @@
             "claims": [
               "c62"
             ]
+          },
+          {
+            "text": "לפי ההיסטוריון טימותי סניידר, הסרט עורר שתי תגובות לא נוחות, אחת באמריקה ואחת בפולין.",
+            "claims": [
+              "c-fix-4"
+            ]
           }
         ]
       ],
@@ -545,6 +569,12 @@
       "paragraphs": [
         [
           {
+            "text": "לפי NPR, כדי לשרוד בזזו הפרטיזנים מזון מהחוות שבסביבה.",
+            "claims": [
+              "c-fix-5"
+            ]
+          },
+          {
             "text": "לפי USHMM, הפרטיזנים שדדו לעיתים איכרים באיום נשק, ופעמים אחדות הרגו מי ששיתפו פעולה עם הגרמנים נגדם.",
             "claims": [
               "c56"
@@ -559,9 +589,35 @@
         ],
         [
           {
+            "text": "לפי NPR, לוחמי ביילסקי הואשמו בהשתתפות בטבח של 128 פולנים בכפר נליבוקי במאי 1943.",
+            "claims": [
+              "c-fix-6"
+            ]
+          },
+          {
+            "text": "לפי הפורוורד, יש היסטוריונים שחולקים על כך, וסבורים שהפרטיזנים הגיעו לאזור רק באוגוסט באותה שנה.",
+            "claims": [
+              "c-fix-7"
+            ]
+          },
+          {
+            "text": "לפי הפורוורד, המכון הפולני לזיכרון לאומי החל לחקור את הטבח ב-2001.",
+            "claims": [
+              "c-fix-8"
+            ]
+          }
+        ],
+        [
+          {
             "text": "לפי USHMM, היו פרטיזנים שחשבו שהאחים שתלטנים, אבל טוביה ראה במשמעת תנאי להישרדות הקבוצה.",
             "claims": [
               "c69"
+            ]
+          },
+          {
+            "text": "לפי יד ושם, הלוחמים במחנה זכו לעיתים קרובות להעדפה ולהטבות.",
+            "claims": [
+              "c-fix-9"
             ]
           }
         ]
@@ -1516,6 +1572,69 @@
       "locator": "audit 2026-11-28",
       "status": "confirmed",
       "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "לפי NPR, הסחורות שיוצרו בסדנאות סיפקו לא רק את יחידת ביילסקי אלא גם פרטיזנים סובייטים באזור.",
+      "source": "src-fix-2",
+      "quote": "The goods they produced supplied not only the Bielski detachment, but also Soviet partisans in the area.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "לפי יד ושם, האחים קיבלו לא רק את מי שיכול להילחם, אלא כל אישה או גבר יהודים, צעירים או זקנים.",
+      "source": "src-fix-4",
+      "quote": "The brothers did not only admit those who were able to fight, but every Jewish woman or man, no matter whether the person was young or old",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-3",
+      "text": "לפי Facing History, כשטוביה מת ב-1987 הוא נקבר בלונג איילנד.",
+      "source": "src-fix-1",
+      "quote": "When he died in 1987, he was buried on Long Island.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-4",
+      "text": "לפי ההיסטוריון טימותי סניידר, הסרט עורר שתי תגובות לא נוחות, אחת באמריקה ואחת בפולין.",
+      "source": "src-fix-5",
+      "quote": "Defiance has given rise to two uneasy reactions, one in America and one in Poland",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-5",
+      "text": "לפי NPR, כדי לשרוד בזזו הפרטיזנים מזון מהחוות שבסביבה.",
+      "source": "src-fix-2",
+      "quote": "To survive, the partisans plundered food from surrounding farms.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-6",
+      "text": "לפי NPR, לוחמי ביילסקי הואשמו בהשתתפות בטבח של 128 פולנים בכפר נליבוקי במאי 1943.",
+      "source": "src-fix-2",
+      "quote": "charges that Bielski fighters took part in a massacre of 128 Poles in the village of Naliboki in May 1943",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-7",
+      "text": "לפי הפורוורד, יש היסטוריונים שחולקים על כך, וסבורים שהפרטיזנים הגיעו לאזור רק באוגוסט באותה שנה.",
+      "source": "src-fix-3",
+      "quote": "historians who believe that the partisans did not arrive in the area until August of that year.",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-8",
+      "text": "לפי הפורוורד, המכון הפולני לזיכרון לאומי החל לחקור את הטבח ב-2001.",
+      "source": "src-fix-3",
+      "quote": "began in 2001, when the massacre was first being studied by the Institute of National Remembrance",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-9",
+      "text": "לפי יד ושם, הלוחמים במחנה זכו לעיתים קרובות להעדפה ולהטבות.",
+      "source": "src-fix-4",
+      "quote": "Nevertheless, fighters were often preferred and privileged.",
+      "status": "confirmed"
     }
   ],
   "sources": [
@@ -1593,6 +1712,41 @@
       "url": "https://www.jta.org/archive/founder-of-brigade-that-saved-jews-during-world-war-ii-is-dead",
       "kind": "press",
       "date": "2026-11-28"
+    },
+    {
+      "id": "src-fix-1",
+      "label": "Facing History & Ourselves, ביוגרפיה של האחים ביילסקי (מעובד ממדריך הלימוד של JPEF)",
+      "url": "https://www.facinghistory.org/resource-library/bielski-brothers-biography",
+      "kind": "organisation",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-2",
+      "label": "NPR, כתבה: Jewish Brothers’ Resistance Inspired ‘Defiance’, 2008",
+      "url": "https://www.npr.org/2008/12/27/98759355/jewish-brothers-resistance-inspired-defiance",
+      "kind": "press",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-3",
+      "label": "הפורוורד, כתבה של מריסה ברוסטוף על חקירת טבח נליבוקי, 2008",
+      "url": "https://forward.com/articles/13935/polish-investigators-tie-partisans-to-massacre-",
+      "kind": "press",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-4",
+      "label": "אתר יד ושם, מאמר על הסולידריות של האחים ביילסקי",
+      "url": "https://www.yadvashem.org/articles/general/solidarity-bielski-brothers",
+      "kind": "organisation",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "src-fix-5",
+      "label": "טימותי סניידר, Caught Between Hitler and Stalin, ניו יורק ריוויו אוף בוקס, 2009",
+      "url": "https://www.nybooks.com/articles/2009/04/30/caught-between-hitler-stalin/",
+      "kind": "press",
+      "date": "2026-12-15"
     }
   ],
   "media": [
@@ -1803,7 +1957,7 @@
     "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
     "checked_at": "2026-11-27T22:54:53Z",
     "counts": {
-      "confirmed": 90,
+      "confirmed": 99,
       "not_confirmed": 0,
       "deleted_sentences": 2,
       "first_round_confirmed": 98,

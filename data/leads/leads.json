@@ -1566,7 +1566,7 @@
    "deed_en": "Dedi Gilad and Ofer Tzadik founded TytoCare, a handheld home device that lets a doctor examine throat, ears, lungs and heart remotely.",
    "source": "https://innovationisrael.org.il/en/article/doctor-iot/",
    "found_in": "Israel21c 'top 12 Israeli medical advances'; Israel Innovation Authority",
-   "status": "in-research",
+   "status": "researched",
    "reason": "טייטוקר לא מופיעה באתר או ברשימה; רפואה מרחוק מוזכרת רק בדף בית החולים השדה באוקראינה, מעשה אחר.",
    "closest": "",
    "found": "2026-12-15",
@@ -1574,8 +1574,13 @@
     {
      "at": "2026-12-15T10:30:28Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T13:31:44Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "tytocare-home-remote-medical-exam"
   },
   {
    "id": "L0080",
@@ -1714,7 +1719,7 @@
    "deed_en": "Israeli company Bonus BioGroup grew human bone in the lab from patients' own fat cells and transplanted it into the jaws of 11 people.",
    "source": "https://www.timesofisrael.com/israeli-company-performs-first-transplant-of-lab-grown-bones/",
    "found_in": "Israel21c / Israel MFA",
-   "status": "in-research",
+   "status": "researched",
    "reason": "בונוס ביוגרופ ועצם מגודלת במעבדה לא מופיעות באתר או ברשימה.",
    "closest": "",
    "found": "2026-12-15",
@@ -1722,8 +1727,13 @@
     {
      "at": "2026-12-15T10:30:29Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T13:31:44Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "bonus-biogroup-lab-grown-jaw-bone"
   },
   {
    "id": "L0087",
@@ -1890,10 +1900,16 @@
    "deed_en": "Israeli company Gamida Cell developed Omisirge, an expanded cord-blood therapy that speeds recovery and cuts infections in stem cell transplants for blood cancers, FDA-approved in 2023.",
    "source": "https://en.globes.co.il/en/article-1001444052",
    "found_in": "Globes; FDA",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; מאגר מח העצם של עזר מציון הוא מעשה אחר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:15Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0096",
@@ -1903,10 +1919,16 @@
    "deed_en": "Prof. Moshe Phillip's Schneider Children's team ran the world's first out-of-hospital trial of the MD-Logic artificial pancreas, automatic overnight insulin delivery, at a diabetes camp.",
    "source": "https://www.news-medical.net/news/20111027/Innovative-trial-project-of-MD-Logic-Artificial-Pancreas-takes-place-in-Israel.aspx",
    "found_in": "Globes; News-Medical",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; שניידר מופיע באתר רק בבית החולים השדה באוקראינה, שאינו קשור.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:15Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0097",
@@ -1916,10 +1938,16 @@
    "deed_en": "Amir Peleg's TaKaDu built software that reads water-network data to detect when, where and how big a leak is, used by utilities in Australia and Europe.",
    "source": "https://archive.israel21c.org/?p=2555",
    "found_in": "Israel21c water technology",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא שום אזכור באתר, בקטלוג או ברשימה.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:15Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0098",
@@ -1929,10 +1957,16 @@
    "deed_en": "Weizmann's Michael Sela with Esther Aboud-Pirak and Esther Hurwitz found that EGFR-blocking antibodies work synergistically with chemotherapy; one patent led to three cancer drugs including Erbitux.",
    "source": "https://wis-wander.weizmann.ac.il/node/7947",
    "found_in": "Weizmann Institute / Yeda tech transfer",
-   "status": "new",
+   "status": "in-research",
    "reason": "מעשה חדש: לסלע יש באתר את דף קופקסון, שמזכיר את פטנט ארביטוקס במשפט אגבי אחד בלבד; אותו אדם, מעשה אחר.",
    "closest": "weizmann-copaxone-multiple-sclerosis",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:15Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0099",
@@ -1942,10 +1976,16 @@
    "deed_en": "Technology from Ben-Gurion University became WoundClot, Core Scientific Creations' cellulose gauze that stops severe bleeding within minutes.",
    "source": "https://archive.israel21c.org/a-new-gauze-that-stops-bleeding-in-minutes/",
    "found_in": "Israel21c life-saving inventions",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; התחבושת של ברנרד בר-נתן (באתר ובקטלוג החי) היא מוצר וממציא אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0100",
@@ -1955,10 +1995,16 @@
    "deed_en": "Ran Poliakine's Israeli Nanox developed the Nanox.ARC, a low-cost digital X-ray at a fraction of big machines' price, aiming to bring imaging worldwide.",
    "source": "https://nocamels.com/2021/04/nanox-fda-single-source-clearance-x-ray/",
    "found_in": "Israel21c 'top 12 Israeli medical advances' (Nanox AI); NoCamels",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; זברה (שורה מוסתרת), איידוק וגלולת המצלמה הם מעשים אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0101",
@@ -1968,10 +2014,16 @@
    "deed_en": "Yokneam-based Rapid Medical designed the Tigertriever, an adjustable stent retriever that removes clots from delicate brain vessels during ischemic stroke.",
    "source": "https://www.massdevice.com/fda-rapid-medical-thrombectomy-device/",
    "found_in": "MassDevice; FDA",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא; ההתאמה למד\"א היא רק בגלל הצירוף 'rapid medical response' ואיידוק הוא מעשה אחר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0102",
@@ -1981,10 +2033,16 @@
    "deed_en": "The IDF sent a search-and-rescue team with 22 doctors and tons of medical supplies to Mexico City after the September 1985 earthquake.",
    "source": "https://www.idf.il/33488/",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "הדף israel-mexico-city-earthquake-rescue עוסק במשלחת פיקוד העורף ב-2017, ורעידת 1985 והמשלחת אליה מוזכרות רק כרקע (גם בדף ניירובי), לכן זה מעשה חדש.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0103",
@@ -1994,10 +2052,16 @@
    "deed_en": "IDF search-and-rescue teams flew to Buenos Aires and searched the rubble of the AMIA Jewish community building after the 1994 bombing.",
    "source": "https://www.timesofisrael.com/idf-rescuers-honored-for-role-after-amia-jewish-center-attack/",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין דף על החילוץ בבניין אמי\"א; הוא מוזכר רק כרקע בביוגרפיה של מחלץ בדף טורקיה 1999 ובדף ניירובי (שגם מזכיר את שגרירות ישראל 1992).",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0104",
@@ -2007,10 +2071,16 @@
    "deed_en": "About 100 Home Front Command soldiers flew to Nairobi after a five-story building collapsed in January 2006 and pulled out four survivors.",
    "source": "https://archive.israel21c.org/israeli-rescue-team-saves-survivors-of-kenya-building-collapse/",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "דף ניירובי באתר עוסק בפיגוע בשגרירות ארה\"ב ב-1998, ואין שום דף או שורה על קריסת הבניין בניירובי ב-2006.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:02:16Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0105",

@@ -4,7 +4,7 @@
  "deed": "Sidney Farber develops chemotherapy against childhood leukemia and founds the Jimmy Fund",
  "canonical_type": "scientific-discovery",
  "year": "1947",
- "title": "Sidney Farber gave children with leukemia their first remissions and founded the Jimmy Fund",
+ "title": "Sidney Farber and his team gave children with leukemia their first remissions, and with the Variety Club of New England he founded the fund that became the Jimmy Fund",
  "trailer": [
   {
    "text": "Sidney Farber was a pathologist and a researcher of childhood cancer, and the Dana-Farber Cancer Institute is now named after him.",
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "text": "According to a research article, today about 85% of children diagnosed with the once fatal disease are cured.",
+   "text": "According to a research article, as of 2012 about 85% of children diagnosed with the once fatal disease are cured.",
    "claims": [
     "c32"
    ]
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "label": "Today",
+   "label": "As of 2012",
    "value": "About 85% of children are cured, according to an article",
    "claims": [
     "c32"
@@ -521,7 +521,7 @@
       ]
      },
      {
-      "text": "According to another article, today about 85% of children diagnosed with the disease are cured.",
+      "text": "According to another article, as of 2012 about 85% of children diagnosed with the disease are cured.",
       "claims": [
        "c32"
       ]
@@ -566,7 +566,7 @@
       ]
      },
      {
-      "text": "According to the Institute, Dana-Farber researchers contributed to the development of 35 of 75 cancer drugs recently approved by the FDA.",
+      "text": "According to the Institute's website, which gives no date for the figure, Dana-Farber researchers contributed to the development of 35 of 75 cancer drugs recently approved by the FDA.",
       "claims": [
        "c69"
       ]
@@ -599,7 +599,7 @@
       ]
      },
      {
-      "text": "Farber also received the Gold-Headed Cane Award.",
+      "text": "In 1972 Farber also received the Gold-Headed Cane Award.",
       "claims": [
        "c62",
        "c89"
@@ -630,14 +630,6 @@
       "text": "According to the authors of an article in PMC, Farber's contributions received less recognition than he deserved.",
       "claims": [
        "c70"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to an article in PMC, in 1972",
-      "claims": [
-       "c62"
       ]
      }
     ]
@@ -734,7 +726,7 @@
      ]
     },
     {
-     "says": "According to LITFL, in 1948",
+     "says": "According to LITFL, in 1947–1948, when Farber helped establish it together with the Variety Club of New England",
      "claims": [
       "c50"
      ]
@@ -1290,9 +1282,9 @@
   },
   {
    "id": "c50",
-   "text": "לפי LITFL, ב-1948 נוסדה קרן המחקר לסרטן ילדים.",
+   "text": "לפי LITFL, בשנים 1947–1948 עזר פרבר להקים את קרן המחקר לסרטן ילדים, יחד עם מועדון ה-Variety של ניו אינגלנד.",
    "source": "src11",
-   "quote": "1948 – Founded the Children's Cancer Research Foundation (CCRF)",
+   "quote": "1947–1948 – Helped establish the Children's Cancer Research Foundation with the Variety Club of New England",
    "status": "confirmed",
    "locator": "שורה 7"
   },
@@ -1444,7 +1436,7 @@
   },
   {
    "id": "src7",
-   "label": "Blood Cancer UK",
+   "label": "Blood Cancer UK (charity), post in its News and blogs section: Sidney Farber - The Father of Modern Chemotherapy, 30 Sep 2022",
    "url": "https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/",
    "kind": "organisation"
   },
@@ -1462,9 +1454,9 @@
   },
   {
    "id": "src10",
-   "label": "OncoDaily, Mel Mann on Sidney Farber",
+   "label": "OncoDaily Voices: republished social-media post by patient advocate Mel Mann on Sidney Farber (personal opinion, not reporting)",
    "url": "https://oncodaily.com/voices/mel-mann-629431",
-   "kind": "press"
+   "kind": "other"
   },
   {
    "id": "src11",
@@ -1486,7 +1478,7 @@
   },
   {
    "id": "src14",
-   "label": "New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill",
+   "label": "Society for American Baseball Research (SABR) Games Project, Saul Wisnia: May 23, 1948: Boston Braves win two for Jimmy Fund",
    "url": "https://sabr.org/gamesproj/game/may-23-1948-boston-braves-win-two-jimmy-fund",
    "kind": "organisation"
   },
@@ -1802,14 +1794,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-21T06:15:15Z",
   "counts": {
-   "confirmed": 91,
+   "confirmed": 90,
    "not_confirmed": 0,
    "deleted_sentences": 2,
    "first_round_confirmed": 95,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "sidney-farber-childhood-leukemia-chemotherapy",

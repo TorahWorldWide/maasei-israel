@@ -48,15 +48,16 @@
   },
   {
    "label": "בעלים",
-   "value": "מיכאל מירילשוילי",
+   "value": "מיכאל מירילשוילי (נכון ל-2023)",
    "claims": [
     "c8",
-    "c87"
+    "c87",
+    "cm49"
    ]
   },
   {
    "label": "היקף",
-   "value": "למעלה מ-60 או למעלה מ-80 מדינות, לפי המקור",
+   "value": "למעלה מ-60 או למעלה מ-80 מדינות, לפי המקור, נכון ל-2021",
    "claims": [
     "c19",
     "c20",
@@ -79,7 +80,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי Dezeen, בשירותו בצה\"ל ראה אריה כוהבי שחיילים בקו החזית נשארים לפעמים בלי מים, כשהשיירות נהרסות.",
+      "text": "לפי Dezeen, בשירותו בצה\"ל ראה אריה כוהבי שחיילים בקו החזית נשארים לעיתים קרובות בלי מים, כשהשיירות נהרסות.",
       "claims": [
        "c16"
       ]
@@ -141,14 +142,6 @@
        "c74"
       ]
      }
-    ],
-    [
-     {
-      "text": "AFP: אחרי שעבר לישראל ב-2009, בלי שנה מדויקת",
-      "claims": [
-       "c18"
-      ]
-     }
     ]
    ],
    "media": [
@@ -170,7 +163,7 @@
       ]
      },
      {
-      "text": "לפי AP, הוא שולט באימפריה עסקית שכללה קזינו, מלונות, נפט, נדל\"ן ואת הרשת החברתית הגדולה ברוסיה.",
+      "text": "לפי AP, הוא שולט באימפריה עסקית שכללה בתי קזינו, מלונות, נפט, נדל\"ן ואת הרשת החברתית הגדולה ברוסיה.",
       "claims": [
        "cm75"
       ]
@@ -839,7 +832,7 @@
       ]
      },
      {
-      "text": "לפי אתר ווטרגן, בקרלה שבהודו, אחרי שיטפונות 2018, מחולל שהגיע דרך קרן טאטא מספק מים ל-200 עד 300 איש בכל יום.",
+      "text": "לפי אתר ווטרגן, בקרלה שבהודו, אחרי שיטפונות 2018, מחולל שהגיע דרך קרן טאטא סיפק מאז מים ל-200 עד 300 איש בכל יום.",
       "claims": [
        "c70"
       ]
@@ -933,7 +926,7 @@
       ]
      },
      {
-      "text": "לפי AP, Watergen פרסה את מכונותיה ביותר מ-60 מדינות, הן במדינות מתפתחות שחסרה בהן תשתית מים, כמו הודו ואוזבקיסטן, והן באזורים מוכי בצורת במדינות מפותחות, כמו קליפורניה.",
+      "text": "לפי AP, עד מאי 2020 פרסה Watergen את מכונותיה ביותר מ-60 מדינות, הן במדינות מתפתחות שחסרה בהן תשתית מים, כמו הודו ואוזבקיסטן, והן באזורים מוכי בצורת במדינות מפותחות, כמו קליפורניה.",
       "claims": [
        "cm79"
       ]
@@ -950,7 +943,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי AFP, בעזה פועלות רק מכונות מעטות, וווטרגן רחוקה מלענות על הצורך של שני מיליון תושבים.",
+      "text": "לפי AFP, בינואר 2021 פעלו בעזה רק מכונות מעטות, וווטרגן הייתה רחוקה מלענות על הצורך של שני מיליון תושבים.",
       "claims": [
        "c40"
       ]
@@ -983,12 +976,6 @@
     [
      {
       "text": "לפי AFP, מנכ\"ל ונשיא ווטרגן, מירילשוילי, ישב בכלא ברוסיה אחרי הרשעה בחטיפה, במשפט שבית דין אירופי מצא אחר כך שהיה פגום.",
-      "claims": [
-       "c22"
-      ]
-     },
-     {
-      "text": "לפי AFP, בית דין אירופי מצא בהמשך שהמשפט שבו הורשע בחטיפה היה פגום.",
       "claims": [
        "c22"
       ]
@@ -1167,6 +1154,24 @@
      ]
     }
    ]
+  },
+  {
+   "id": "d8",
+   "question": "מתי רכש מירילשוילי את ווטרגן?",
+   "versions": [
+    {
+     "says": "AP: ב-2017",
+     "claims": [
+      "cm76"
+     ]
+    },
+    {
+     "says": "Hadassah Magazine: ב-2016",
+     "claims": [
+      "c87"
+     ]
+    }
+   ]
   }
  ],
  "unknowns": [
@@ -1244,7 +1249,7 @@
   },
   {
    "id": "c39",
-   "text": "לדברי חאלד, חלק מהמים נשתים בידי עובדי העירייה וחלק מועבר לבית חולים מקומי לחולי כליות.",
+   "text": "לדברי ח'ליל, חלק מהמים נשתים בידי עובדי העירייה וחלק מועבר לבית חולים מקומי לחולי כליות.",
    "source": "src2",
    "quote": "Some of the water is consumed by city hall employees and some transported to a local hospital for patients with kidney problems, Khalil said.",
    "status": "confirmed",
@@ -1404,7 +1409,7 @@
   },
   {
    "id": "c3",
-   "text": "לפי הערכת אונר\"ף (UNICEF), שני שלישים מהמים הללו כבר מזוהמים עד שהם מגיעים לצרכן.",
+   "text": "לפי הערכת יוניסף (UNICEF), שני שלישים מהמים הללו כבר מזוהמים עד שהם מגיעים לצרכן.",
    "source": "src6",
    "quote": "However, UNICEF estimates two-thirds of this water is already contaminated by the time it is delivered.",
    "status": "confirmed",
@@ -1500,7 +1505,7 @@
   },
   {
    "id": "c42",
-   "text": "כשנשאל על עבודה עם חברה ישראלית, אמר חאלד שהם מקבלים עזרה מכל מי שרוצה לעזור.",
+   "text": "כשנשאל על עבודה עם חברה ישראלית, אמר ח'ליל שהם מקבלים עזרה מכל מי שרוצה לעזור.",
    "source": "src2",
    "quote": "Asked about working with a company based in Israel, which has fought three wars with Hamas since 2008, Khalil said",
    "status": "confirmed",
@@ -1652,7 +1657,7 @@
   },
   {
    "id": "c41",
-   "text": "חאלד אמר ל-AFP שמכונה או שתיים לא ישנו דבר, אך הן מראות שיש פתרון.",
+   "text": "ח'ליל אמר ל-AFP שמכונה או שתיים לא ישנו דבר, אך הן מראות שיש פתרון.",
    "source": "src2",
    "quote": "One or two machines won’t change anything,” he told AFP. But “it shows there is a solution”.",
    "status": "confirmed",
@@ -2196,7 +2201,7 @@
   },
   {
    "id": "src9002",
-   "label": "Ynetnews, מתוך דיווח ה-New York Times",
+   "label": "Ynetnews, כתבה של סוכנות הידיעות AP",
    "url": "https://www.ynetnews.com/magazine/article/Bk4OzWgcL",
    "kind": "press"
   },
@@ -2220,13 +2225,13 @@
   },
   {
    "id": "src9006",
-   "label": "The Water Network, נובמבר 2023",
+   "label": "The Water Network, פרסום חוזר מדצמבר 2023 של כתבה מ-The Times of Israel (נובמבר 2023)",
    "url": "https://thewaternetwork.com/water-news-post-TFp/goZXLgYI1LGdmEwanZ0V0A",
    "kind": "press"
   },
   {
    "id": "src9007",
-   "label": "Asharq Al-Awsat (AFP)",
+   "label": "Asharq Al-Awsat, כתבה של סוכנות הידיעות AP",
    "url": "https://english.aawsat.com/home/article/2271786/israeli-billionaire-hopes-bring-water-parched-gaza",
    "kind": "press"
   }
@@ -2638,14 +2643,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-14T00:24:15Z",
   "counts": {
-   "confirmed": 135,
+   "confirmed": 133,
    "not_confirmed": 0,
    "deleted_sentences": 5,
    "first_round_confirmed": 87,
    "first_round_contradicted": 8,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 15
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 15,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "watergen-water-from-air",

@@ -322,7 +322,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר Israel Science and Technology, המצוטט בדף של אוניברסיטת טקסס, נאמן היה הראשון שהציע שחלקיקים כמו פרוטונים וניוטרונים מורכבים משלוש \"לבנים\" יסודיות.",
+      "text": "לפי אתר Israel Science and Technology, המצוטט באתר UTPhysicsHistory, נאמן היה הראשון שהציע שחלקיקים כמו פרוטונים וניוטרונים מורכבים משלוש \"לבנים\" יסודיות.",
       "claims": [
        "c27"
       ]
@@ -377,12 +377,7 @@
      {
       "text": "אחרי שחזר לישראל ב-1962 החל נאמן סדרת הרצאות שמשכה לפיזיקת חלקיקים פיזיקאים בכירים וסטודנטים צעירים.",
       "claims": [
-       "c38"
-      ]
-     },
-     {
-      "text": "ההרצאות משכו לפיזיקת חלקיקים פיזיקאים בכירים וסטודנטים צעירים.",
-      "claims": [
+       "c-fix-1",
        "c38"
       ]
      }
@@ -587,7 +582,7 @@
     ],
     [
      {
-      "text": "לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.",
+      "text": "לפי אתר UTPhysicsHistory, נאמן קיבל את מדליית ויגנר ב-1982.",
       "claims": [
        "c60",
        "c-aud-20261129-1"
@@ -647,7 +642,7 @@
     ],
     [
      {
-      "text": "נאמן ייסד את התחייה, מפלגה שפרשה מהליכוד.",
+      "text": "ב-1979 ייסד נאמן יחד עם גאולה כהן את התחייה, מפלגה שהקימו חברי כנסת שפרשו מהליכוד.",
       "claims": [
        "c82",
        "c83"
@@ -734,7 +729,7 @@
    "question": "כמה מאמרים וספרים פרסם נאמן?",
    "versions": [
     {
-     "says": "לפי אתר אוניברסיטת טקסס, יותר מ-300 מאמרים ו-15 ספרים",
+     "says": "לפי אתר UTPhysicsHistory, יותר מ-300 מאמרים ו-15 ספרים",
      "claims": [
       "c63"
      ]
@@ -832,7 +827,7 @@
   },
   {
    "id": "c23",
-   "text": "זמן קצר אחרי פרסום נאמן פרסם מארי גל-מן באופן עצמאי את אותו גילוי SU(3) וטבע את השם 'הדרך המשולשת'.",
+   "text": "זמן קצר אחרי פרסום נאמן פרסם מארי גל-מן באופן עצמאי את אותו גילוי SU(3) וטבע את השם 'הדרך השמונתית'.",
    "source": "src2",
    "quote": "independently published the same SU(3) discovery, coining the term The Eightfold Way.",
    "status": "confirmed",
@@ -872,7 +867,7 @@
   },
   {
    "id": "c19",
-   "text": "לפי CERN Courier, עד אוקטובר 1960 השיג נאמן את הישגו הגדול הראשון: גילוי \"הדרך המשולשת\" ('אייטפולד ווי'), בעזרת חבורת SU(3) כסימטריית מיון להדרונים.",
+   "text": "לפי CERN Courier, עד אוקטובר 1960 השיג נאמן את הישגו הגדול הראשון: גילוי \"הדרך השמונתית\" ('אייטפולד ווי'), בעזרת חבורת SU(3) כסימטריית מיון להדרונים.",
    "source": "src2",
    "quote": "By October he had achieved his first major result: the discovery of the \"eightfold way\", utilizing the adjoint representation of the SU(3) group as a classifying symmetry of hadrons.",
    "status": "confirmed",
@@ -976,7 +971,7 @@
   },
   {
    "id": "c27",
-   "text": "לפי אתר אוניברסיטת טקסס, נאמן היה הראשון שהציע שחלקיקים כמו פרוטונים וניוטרונים מורכבים משלושה 'לבנים' יסודיים.",
+   "text": "לפי אתר UTPhysicsHistory, נאמן היה הראשון שהציע שחלקיקים כמו פרוטונים וניוטרונים מורכבים משלושה 'לבנים' יסודיים.",
    "source": "src3",
    "quote": "Ne'eman was also the first to suggest that particles experiencing the Strong Nuclear Force, such as protons or neutrons, are composite and are made of three fundamental",
    "status": "confirmed",
@@ -1120,7 +1115,7 @@
   },
   {
    "id": "c60",
-   "text": "לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.",
+   "text": "לפי אתר UTPhysicsHistory, נאמן קיבל את מדליית ויגנר ב-1982.",
    "source": "src3",
    "quote": "the Wigner Medal (Istanbul-Austin, 1982), the Birla Science Award (Hyderabad, 1998), the EMET Science Prize (Jerusalem, 2003)",
    "status": "confirmed",
@@ -1128,7 +1123,7 @@
   },
   {
    "id": "c63",
-   "text": "לפי אתר אוניברסיטת טקסס, נאמן פרסם מעל 300 מאמרים ו-15 ספרים.",
+   "text": "לפי אתר UTPhysicsHistory, נאמן פרסם מעל 300 מאמרים ו-15 ספרים.",
    "source": "src3",
    "quote": "he published over 300 papers and 15 books. He was a Foreign Associate of the U.S. National Academy of Sciences",
    "status": "confirmed",
@@ -1272,7 +1267,7 @@
   },
   {
    "id": "c82",
-   "text": "נאמן ייסד את התחייה, מפלגה שפרשה מהליכוד.",
+   "text": "התחייה הוקמה ב-1979 על ידי חברי כנסת שפרשו מהליכוד.",
    "source": "src13",
    "quote": "established in 1979 by Knesset members who had broken away from the Likud",
    "status": "confirmed",
@@ -1280,7 +1275,7 @@
   },
   {
    "id": "c83",
-   "text": "נאמן ייסד את התחייה, מפלגה שפרשה מהליכוד.",
+   "text": "ב-1979 ייסד נאמן יחד עם גאולה כהן את התחייה ונבחר לעמוד בראשה.",
    "source": "src14",
    "quote": "ב-1979 הקים יחד עם גאולה כהן את תנועת \"התחייה\" ונבחר לעמוד בראשה.",
    "status": "confirmed",
@@ -1322,12 +1317,19 @@
   },
   {
    "id": "c-aud-20261129-1",
-   "text": "לפי אתר אוניברסיטת טקסס, נאמן קיבל את מדליית ויגנר ב-1982.",
+   "text": "לפי אתר UTPhysicsHistory, נאמן קיבל את מדליית ויגנר ב-1982.",
    "source": "src3",
    "quote": "the Wigner Medal (Istanbul-Austin, 1982)",
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי פיזיקס טודיי, נאמן חזר לישראל ב-1962 והחל סדרת הרצאות.",
+   "source": "src1",
+   "quote": "returned to Israel in 1962, he began a series of lectures",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1345,9 +1347,9 @@
   },
   {
    "id": "src3",
-   "label": "University of Texas, Physics History, Yuval Ne'eman",
+   "label": "UTPhysicsHistory, אתר היסטוריה של הפיזיקה (לא אתר רשמי של אוניברסיטת טקסס), דף על יובל נאמן",
    "url": "https://utphysicshistory.net/YuvalNeeman.html",
-   "kind": "organisation"
+   "kind": "archive"
   },
   {
    "id": "src4",
@@ -1363,9 +1365,9 @@
   },
   {
    "id": "src7",
-   "label": "Web of Stories, Yuval Ne'eman (ראיון)",
+   "label": "Web of Stories, מארי גל-מן מספר על יובל נאמן (ראיון וידאו עם גל-מן, קטע 96)",
    "url": "https://www.webofstories.com/play/10650",
-   "kind": "press"
+   "kind": "video"
   },
   {
    "id": "src8",
@@ -1399,9 +1401,9 @@
   },
   {
    "id": "src14",
-   "label": "Israel Democracy Institute: Tehiya",
+   "label": "וואלה! חדשות, השר לשעבר יובל נאמן הלך לעולמו, 26.4.2006",
    "url": "https://www.walla.co.il/news/israel/896711",
-   "kind": "organisation"
+   "kind": "press"
   },
   {
    "id": "src15",
@@ -1664,14 +1666,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-14T05:54:02Z",
   "counts": {
-   "confirmed": 92,
+   "confirmed": 91,
    "not_confirmed": 0,
    "deleted_sentences": 3,
    "first_round_confirmed": 104,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "yuval-neeman-eightfold-way.try2",

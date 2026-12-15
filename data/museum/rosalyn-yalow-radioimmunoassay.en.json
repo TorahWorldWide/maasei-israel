@@ -7,7 +7,7 @@
  "title": "Rosalyn Yalow and the Radioimmunoassay",
  "trailer": [
   {
-   "text": "Rosalyn Yalow (1921–2011) was an American medical physicist, and on October 13, 1977, she learned that she had won the Nobel Prize.",
+   "text": "Rosalyn Yalow (1921–2011) was an American medical physicist, and in October 1977 she learned that she had won the Nobel Prize.",
    "claims": [
     "c2",
     "c60",
@@ -107,7 +107,7 @@
       ]
      },
      {
-      "text": "Her mother was an immigrant and her father came from New York's Lower East Side, and they wanted her to have the education that had been denied them.",
+      "text": "Her mother was an immigrant, and her parents wanted her to have the education that had been denied them.",
       "claims": [
        "c7",
        "c-aud-20261127-4"
@@ -500,7 +500,7 @@
     ],
     [
      {
-      "text": "On October 13, 1977, Yalow learned that she had won the Nobel Prize.",
+      "text": "In October 1977, Yalow learned that she had won the Nobel Prize.",
       "claims": [
        "c60",
        "c-aud-20261127-2"
@@ -667,7 +667,44 @@
    "disagreements": []
   }
  ],
- "disagreements": [],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "On what day did Yalow learn she had won the Nobel Prize?",
+   "versions": [
+    {
+     "says": "PBS NewsHour, in a photo caption: October 13, 1977",
+     "claims": [
+      "c-aud-20261127-2"
+     ]
+    },
+    {
+     "says": "Encyclopedia.com: the morning of October 14, 1977",
+     "claims": [
+      "c60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "Where did her father come from?",
+   "versions": [
+    {
+     "says": "PBS NewsHour: New York's Lower East Side",
+     "claims": [
+      "c-aud-20261127-4"
+     ]
+    },
+    {
+     "says": "Jewish Women's Archive, in a blog post: both her parents were immigrants from Eastern Europe",
+     "claims": [
+      "c7"
+     ]
+    }
+   ]
+  }
+ ],
  "unknowns": [],
  "claims": [
   {
@@ -1338,9 +1375,9 @@
   },
   {
    "id": "src7",
-   "label": "Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011",
+   "label": "Jewish Women's Archive, blog post: Remembering Dr. Rosalyn S. Yalow, 2011",
    "url": "https://jwa.org/blog/remembering-rosalyn-s-yalow",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src8",
@@ -1362,7 +1399,7 @@
   },
   {
    "id": "src11",
-   "label": "Physics Today, obituary of Rosalyn Sussman Yalow, 2011",
+   "label": "Physics Today, obituary of Rosalyn Sussman Yalow, May 2012",
    "url": "https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow",
    "kind": "press"
   },
@@ -1695,9 +1732,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 91,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 5
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 5,
+   "false": 1,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "rosalyn-yalow-radioimmunoassay",

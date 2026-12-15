@@ -119,7 +119,7 @@
       ]
      },
      {
-      "text": "Shalva provides services and programs for thousands of people with disabilities, from infancy to adulthood, and their families.",
+      "text": "As of 2019, Shalva provided services and programs for thousands of people with disabilities, from infancy to adulthood, and their families.",
       "claims": [
        "c52"
       ]
@@ -259,16 +259,10 @@
       ]
      },
      {
-      "text": "KAN and Culture Minister Miri Regev tried to convince the Union to allow the band a pre-recorded performance instead of the rehearsals.",
+      "text": "KAN and Culture Minister Miri Regev tried to convince the Union to let the band skip the rehearsals in favour of a pre-recorded performance, but Regev's appeal was reportedly rebuffed.",
       "claims": [
        "c56",
        "c48"
-      ]
-     },
-     {
-      "text": "KAN and even the Minister of Culture tried to convince the European Broadcasting Union to allow the band to skip the rehearsals in favour of a pre-recorded performance, and according to reports the union insisted that all Eurovision artists take part in all the rehearsals.",
-      "claims": [
-       "c56"
       ]
      }
     ],
@@ -513,7 +507,7 @@
     ],
     [
      {
-      "text": "In December 2019 the band performed \"God Bless America\" at the Israeli American Council summit in Hollywood, Florida, and at the end of the song its members rushed to hug President Donald Trump.",
+      "text": "According to an opinion column on RedState, in December 2019 the band performed \"God Bless America\" at the Israeli American Council summit in Hollywood, Florida, and at the end of the song its members rushed to hug President Donald Trump.",
       "claims": [
        "c86",
        "c87",
@@ -529,7 +523,7 @@
     ],
     [
      {
-      "text": "According to him, today people in the street want to embrace its members, not because of a gimmick, but because they are good at what they do.",
+      "text": "In 2019 Ben Shushan said that people in the street wanted to embrace its members, not because of a gimmick, but because they are good at what they do.",
       "claims": [
        "c25"
       ]
@@ -1204,7 +1198,7 @@
    "id": "c80",
    "text": "מייסד: שי בן שושן",
    "source": "src15",
-   "quote": "The Shalva Band was started by drummer Shai Ben Shushan.",
+   "quote": "The Shalva Band was started by drummer Shai Ben Shushan, an IDF veteran who became disabled after sustaining a head injury",
    "status": "confirmed",
    "locator": "שורה 9"
   },
@@ -1275,13 +1269,13 @@
   },
   {
    "id": "src3",
-   "label": "Jerusalem Post, 16.5.2019",
+   "label": "Jerusalem Post, 20.5.2019",
    "url": "https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994",
    "kind": "press"
   },
   {
    "id": "src4",
-   "label": "Jerusalem Post, February 2019",
+   "label": "Jerusalem Post, 30.1.2019",
    "url": "https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198",
    "kind": "press"
   },
@@ -1329,7 +1323,7 @@
   },
   {
    "id": "src12",
-   "label": "Jerusalem Post, 2020",
+   "label": "Jerusalem Post, 15.3.2021",
    "url": "https://www.jpost.com/middle-east/shalva-band-performs-with-uae-musicians-in-unity-concert-662035",
    "kind": "press"
   },
@@ -1341,7 +1335,7 @@
   },
   {
    "id": "src14",
-   "label": "Shalva (the Shalva Band's press page): The Shalva Band, Music That Changes Lives",
+   "label": "Trinity Primrose United Church, post on the church's website: The Shalva Band, Music That Changes Lives",
    "url": "https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives",
    "kind": "organisation"
   },
@@ -1359,9 +1353,9 @@
   },
   {
    "id": "src17",
-   "label": "RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump",
+   "label": "RedState, opinion column on a political website: Special needs band members at Israeli American Council summit rush stage to hug President Trump",
    "url": "https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video",
-   "kind": "press"
+   "kind": "other"
   }
  ],
  "media": [
@@ -1868,14 +1862,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-20T22:35:27Z",
   "counts": {
-   "confirmed": 76,
+   "confirmed": 75,
    "not_confirmed": 0,
    "deleted_sentences": 6,
    "first_round_confirmed": 80,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 10
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 10,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "shalva-band-eurovision-tel-aviv",

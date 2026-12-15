@@ -3,7 +3,7 @@
  "slug": "mordecai-maisel-prague-ghetto-philanthropy",
  "deed": "מרדכי מייזל מימן ברחובות הגטו של פראג ריצוף, בית חולים ובית כנסת",
  "canonical_type": "ongoing-charity",
- "year": "1577",
+ "year": "1592",
  "title": "מרדכי מייזל ריצף את רחובות הגטו של פראג ובנה בה בית חולים ובית כנסת",
  "trailer": [
   {
@@ -403,12 +403,6 @@
       "text": "לפי המוזיאון היהודי בפראג, היא קיצרה את הבניין בשליש.",
       "claims": [
        "c7"
-      ]
-     },
-     {
-      "text": "לפי Living Prague, בית הכנסת המקורי נהרס עם חורבן הגטו היהודי, ומה שרואים היום הוא העתק משנת 1905.",
-      "claims": [
-       "c42"
       ]
      }
     ],
@@ -1119,13 +1113,13 @@
   },
   {
    "id": "src4",
-   "label": "Living Prague, Famous Czechs – Mordecai Maisel",
+   "label": "Living Prague, בלוג אישי של מדריך טיולים בפראג, דף על מרדכי מייזל",
    "url": "https://livingprague.com/famous-czechs/mordecai-maisel/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src5",
-   "label": "Leo Baeck Institute, biographical/historical record",
+   "label": "מכון ליאו בק, רשומת קטלוג בארכיון לגלויה מצולמת של בית הכנסת מייזל",
    "url": "https://www.lbi.org/griffinger/record/211695",
    "kind": "organisation"
   },
@@ -1475,14 +1469,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-28T03:36:23Z",
   "counts": {
-   "confirmed": 78,
+   "confirmed": 77,
    "not_confirmed": 0,
    "deleted_sentences": 1,
    "first_round_confirmed": 76,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 1
+   "first_round_unverifiable": 1,
+   "w1_fixed": 4
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "mordecai-maisel-prague-ghetto-philanthropy",

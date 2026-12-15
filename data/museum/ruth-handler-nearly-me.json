@@ -7,9 +7,10 @@
  "title": "רות הנדלר, יוצרת ברבי, חלתה בסרטן שד ופיתחה תותב סיליקון לנשים אחרי כריתה",
  "trailer": [
   {
-   "text": "רות הנדלר, שהקימה עם בעלה את חברת הצעצועים מאטל, ידועה בעיקר כיוצרת בובת ברבי.",
+   "text": "רות הנדלר, שהקימה את חברת הצעצועים מאטל עם בעלה ועם הרולד מאטסון, ידועה בעיקר כיוצרת בובת ברבי.",
    "claims": [
     "c62",
+    "c63",
     "c65"
    ]
   },
@@ -33,7 +34,7 @@
    ]
   },
   {
-   "text": "עד 1980 חגגה חברתה Ruthton מכירות של מיליוני דולרים, ו-Nearly Me ממשיכה לייצר תותבי שד.",
+   "text": "עד 1980 חגגה חברתה Ruthton מכירות של מיליוני דולרים, ונכון ל-2023 Nearly Me עדיין מייצרת תותבי שד.",
    "claims": [
     "c25",
     "c55"
@@ -55,10 +56,11 @@
    ]
   },
   {
-   "label": "מאז",
-   "value": "1976, חברת Ruthton Corp",
+   "label": "החברה",
+   "value": "Ruthton Corp, מ-1976 עד 1991",
    "claims": [
-    "c17"
+    "c17",
+    "c27"
    ]
   },
   {
@@ -210,12 +212,6 @@
       "claims": [
        "c17"
       ]
-     },
-     {
-      "text": "דרך החברה הזאת ייצרה גרסה מציאותית יותר של שד אישה.",
-      "claims": [
-       "c68"
-      ]
      }
     ]
    ],
@@ -344,13 +340,13 @@
     ],
     [
      {
-      "text": "הנדלר מתה ב-2002, אבל Nearly Me ממשיכה לייצר תותבי שד.",
+      "text": "הנדלר מתה ב-2002, אבל נכון ל-2023 Nearly Me עדיין מייצרת תותבי שד.",
       "claims": [
        "c55"
       ]
      },
      {
-      "text": "לפי SurvivorNet, קו המוצרים קיים עד היום לצד מוצרים דומים כמו חזיות לאחר כריתה.",
+      "text": "לפי SurvivorNet, ב-2024 קו המוצרים עדיין היה קיים לצד מוצרים דומים כמו חזיות לאחר כריתה.",
       "claims": [
        "c56"
       ]
@@ -1175,9 +1171,9 @@
   },
   {
    "id": "src2",
-   "label": "MediaBurn, Ruth Handler beyond Barbie",
+   "label": "Media Burn Archive, פוסט בבלוג של הארכיון: Ruth Handler, Beyond Barbie",
    "url": "https://mediaburn.org/blog/ruth-handler-beyond-barbie/",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src4",
@@ -1193,7 +1189,7 @@
   },
   {
    "id": "src6",
-   "label": "Harvard Schlesinger Library, מדריך Ruth Handler",
+   "label": "Harvard Library, ספריית שלזינגר: מדריך המחקר Women in Advertising",
    "url": "https://guides.library.harvard.edu/schlesinger_women_in_advertising",
    "kind": "reference"
   },
@@ -1229,7 +1225,7 @@
   },
   {
    "id": "src12",
-   "label": "Jewish Virtual Library: Ruth Mosko Handler (Encyclopaedia Judaica)",
+   "label": "Encyclopedia.com: הערך Handler, Ruth מתוך Business Leader Profiles for Students (הוצאת Gale)",
    "url": "https://www.encyclopedia.com/education/economics-magazines/handler-ruth",
    "kind": "reference"
   }
@@ -1358,7 +1354,7 @@
    "credit": "Enric",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
-   "caption": "vitrina עם בובות ברבי משנות ה-70 עד ה-90 בתערוכה במוזיאון הטקסטיל בטרסה",
+   "caption": "ויטרינה עם בובות ברבי משנות ה-70 עד ה-90 בתערוכה במוזיאון הטקסטיל בטרסה",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "date": "2024-10-20",
@@ -1542,14 +1538,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-12T15:38:30Z",
   "counts": {
-   "confirmed": 76,
+   "confirmed": 75,
    "not_confirmed": 0,
    "deleted_sentences": 3,
    "first_round_confirmed": 82,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ruth-handler-nearly-me",

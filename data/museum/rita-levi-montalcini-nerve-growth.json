@@ -473,7 +473,7 @@
       ]
      },
      {
-      "text": "לפי מאמר ב-Blue Stocking Society, הקרן תמכה ביותר מ-12,000 נשים וילדים.",
+      "text": "לפי רשומה מ-2018 בבלוג Bluestocking Oxford, עד אז תמכה הקרן ביותר מ-12,000 נשים וילדים.",
       "claims": [
        "c54"
       ]
@@ -582,7 +582,7 @@
      ]
     },
     {
-     "says": "Blue Stocking Society: משפחה יהודית ספרדית בטורינו",
+     "says": "הבלוג Bluestocking Oxford: משפחה יהודית ספרדית בטורינו",
      "claims": [
       "c37"
      ]
@@ -985,7 +985,7 @@
   },
   {
    "id": "c54",
-   "text": "היא ייסדה ב-1992 קרן חינוך, ולפי המאמר הקרן תמכה ביותר מ-12,000 נשים וילדים.",
+   "text": "היא ייסדה ב-1992 קרן חינוך, ולפי הבלוג, נכון ל-2018 תמכה הקרן ביותר מ-12,000 נשים וילדים.",
    "source": "src14",
    "quote": "to this day her charity has supported more than 12,000 women and children.",
    "status": "confirmed",
@@ -1231,9 +1231,9 @@
   },
   {
    "id": "src10",
-   "label": "JTA, The Nobel-winning scientist who wouldn't let the Nazis keep her down, 2015",
+   "label": "JTA, בלוג הכתבות Jewniverse (ללא שם כותב): The Nobel-winning scientist who wouldn't let the Nazis keep her down, 2015",
    "url": "https://jta.org/jewniverse/2015/the-nobel-winning-scientist-who-wouldnt-let-the-nazis-keep-her-down",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src11",
@@ -1255,9 +1255,9 @@
   },
   {
    "id": "src14",
-   "label": "Blue Stocking Society, Nobel Laureate Rita Levi-Montalcini: the discovery of Nerve Growth Factor, 22.9.2018",
+   "label": "בלוג (מגזין מקוון של סטודנטים ב-WordPress.com) Bluestocking Oxford, רשומה של פנדורה דיוואן: Nobel Laureate Rita Levi-Montalcini: the discovery of Nerve Growth Factor, 22.9.2018",
    "url": "https://blue-stocking.org.uk/2018/09/22/nobel-laureate-rita-levi-montalcini-the-discovery-of-nerve-growth-factor/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src15",
@@ -1273,7 +1273,7 @@
   },
   {
    "id": "src17",
-   "label": "Il Post: È morta Rita Levi-Montalcini",
+   "label": "MEDIA INAF, אתר החדשות של המכון הלאומי לאסטרופיזיקה של איטליה: E’ morta Rita Levi Montalcini, 30.12.2012",
    "url": "https://www.media.inaf.it/2012/12/30/e-morta-rita-levi-montalcini/",
    "kind": "press"
   },
@@ -1607,9 +1607,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 88,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 4
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "rita-levi-montalcini-nerve-growth",

@@ -17,6 +17,8 @@
   {
    "text": "He translated the Torah into Arabic in Hebrew letters, in a book called \"Tafsir\".",
    "claims": [
+    "c26",
+    "c43",
     "c27"
    ]
   },
@@ -53,7 +55,8 @@
    "label": "The translation",
    "value": "The Torah in Arabic, written in Hebrew letters; according to the Sefaria website, it was composed approximately between 918 and 942 CE.",
    "claims": [
-    "c27"
+    "c27",
+    "c43"
    ]
   },
   {
@@ -241,7 +244,8 @@
      {
       "text": "According to Sefaria, the book \"Tafsir\", the translation of the Torah into Arabic in Hebrew letters, was composed approximately between 918 and 942.",
       "claims": [
-       "c27"
+       "c27",
+       "c43"
       ]
      }
     ]
@@ -579,24 +583,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "d9006",
-   "question": "When was Rasag's translation of the Torah composed?",
-   "versions": [
-    {
-     "says": "Sefaria: approximately between 918 and 942",
-     "claims": [
-      "c-aud-20261128-5"
-     ]
-    },
-    {
-     "says": "Vollandt: in the first third of the tenth century",
-     "claims": [
-      "c-aud-20261128-6"
-     ]
-    }
-   ]
   }
  ],
  "unknowns": [
@@ -640,7 +626,7 @@
    "id": "c27",
    "text": "ספר \"תפסיר\" של רס\"ג, תרגום התורה לערבית באותיות עבריות, חובר בקירוב בין 918 ל-942 לספירה, לפי אתר ספריא.",
    "source": "src5",
-   "quote": "תרגום רב-השפעה של התורה לערבית באותיות עבריות שחיבר הרב סעדיה גאון במאה ה-10.",
+   "quote": "Composed:  c.918 – c.942 CE",
    "status": "confirmed",
    "locator": "שורה 142"
   },
@@ -1137,21 +1123,21 @@
   },
   {
    "id": "c-aud-20261128-5",
+   "text": "לפי פולנדט, הישיבה כבר עברה עד אז לבגדאד, המרכז המדיני של הח'ליפות העבאסית.",
+   "source": "src2",
+   "quote": "which had by this time moved to Baghdad, the political centre of the Abbasid caliphate",
+   "locator": "audit 2026-11-28",
+   "status": "confirmed",
+   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-aud-20261128-6",
    "text": "ספריא: בקירוב בין 918 ל-942",
    "source": "src5",
    "quote": "918 – 942 לספירה בקירוב",
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261128-6",
-   "text": "פולנדט: בשליש הראשון של המאה העשירית",
-   "source": "src2",
-   "quote": "which was produced in the first third of the tenth century initially as part of a commentary",
-   "locator": "audit 2026-11-28",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   },
   {
    "id": "c-aud-20261129-1",
@@ -1245,7 +1231,7 @@
   },
   {
    "id": "src9003",
-   "label": "Jewish Encyclopedia: Saadia b. Joseph (Sa'id al-Fayyumi)",
+   "label": "Encyclopaedia Judaica entry on Encyclopedia.com (Gale): Saadiah (ben Joseph) Gaon",
    "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/saadiah-ben-joseph-gaon",
    "kind": "reference"
   }
@@ -1384,9 +1370,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 71,
    "first_round_contradicted": 4,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "saadia-gaon-tafsir-and-siddur",
@@ -1437,12 +1431,12 @@
   "flagged": [],
   "quote_translations": {
    "c10": "For unknown reasons he left his homeland and set out for Babylonia, the center of Jewish creativity in those days.",
-   "c27": "An influential translation of the Torah into Arabic in Hebrew letters, composed by Rabbi Saadia Gaon in the 10th century.",
+   "c27": "Composed:  c.918 – c.942 CE",
    "c30": "We know of translations made before his time, and fragments of them have even been published in recent years",
    "c60": "By this act Rav Saadia gave legitimacy to the use of Arabic within Jewish poetry and liturgy",
    "c-aud-20261128-6": "918 – 942 CE, approximately",
    "c202611291": "In 928 he was appointed head of the Sura yeshiva",
-   "c-aud-20261128-5": "918 – 942 CE, approximately"
+   "c-aud-20261128-5": "which had by this time moved to Baghdad, the political centre of the Abbasid caliphate"
   }
  }
 }

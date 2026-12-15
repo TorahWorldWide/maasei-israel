@@ -13,7 +13,7 @@
    ]
   },
   {
-   "text": "According to the article, at the time of writing ZAKA had 48 international forces, and it still sent volunteers from Israel around the world.",
+   "text": "According to a 2018 article, ZAKA then had 48 international forces, and it still sent volunteers from Israel around the world.",
    "claims": [
     "c7"
    ]
@@ -51,7 +51,7 @@
   },
   {
    "label": "International forces",
-   "value": "48",
+   "value": "48 (as of 2018)",
    "claims": [
     "c7"
    ]
@@ -222,7 +222,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to a letter by ZAKA founder and chairman Yehuda Meshi Zahav on the organization's website, ZAKA has over 3,000 volunteers deployed throughout Israel, on call 24 hours a day, 7 days a week.",
+      "text": "In an undated letter on the organization's website, ZAKA founder and chairman Yehuda Meshi Zahav wrote that at the time ZAKA had over 3,000 volunteers deployed throughout Israel, on call 24 hours a day, 7 days a week.",
       "claims": [
        "c8"
       ]
@@ -279,7 +279,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to the Times of Israel, ZAKA volunteers are usually at the scenes of terror attacks and deadly road accidents, collecting body remains and blood for Jewish burial according to Jewish law.",
+      "text": "According to the Times of Israel, ZAKA volunteers are often at the scenes of terror attacks and deadly road accidents, collecting body remains and blood for Jewish burial according to Jewish law.",
       "claims": [
        "cm90"
       ]
@@ -372,7 +372,7 @@
     ],
     [
      {
-      "text": "According to an earlier article in the Forward, from the time of the interfaith declaration signed on January 4 in Zichron Yaakov (during the tenure of Chief Rabbi Yona Metzger), ZAKA then had 350 volunteers from religious minorities, alongside 1,150 Haredi volunteers and 350 non-Haredi Jews.",
+      "text": "According to a February 2012 article in the Forward, from the time of the interfaith declaration signed on January 4 in Zichron Yaakov (during the tenure of Chief Rabbi Yona Metzger), ZAKA then had 350 volunteers from religious minorities, alongside 1,150 Haredi volunteers and 350 non-Haredi Jews.",
       "claims": [
        "cm102"
       ]
@@ -554,7 +554,7 @@
   },
   {
    "id": "s4",
-   "title": "Nepal: two and a half weeks of searching",
+   "title": "Nepal: searching after the earthquake",
    "kind": "story",
    "paragraphs": [
     [
@@ -2090,7 +2090,7 @@
   },
   {
    "id": "src17",
-   "label": "The Jerusalem Post: ZAKA, over 4,000 trained volunteers",
+   "label": "The Jerusalem Post: news item relaying a ZAKA press release on its 2025 annual report, over 4,000 trained volunteers",
    "url": "https://jpost.com/israel-news/article-882135",
    "kind": "press"
   },
@@ -2905,9 +2905,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 81,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "zaka-volunteers-global-rescue-missions",

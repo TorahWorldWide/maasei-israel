@@ -37,7 +37,7 @@
    ]
   },
   {
-   "text": "According to the company, Nerivio has been used in more than one million migraine treatments in the U.S.",
+   "text": "According to the company, as of 2024 Nerivio had been used in more than one million migraine treatments in the U.S.",
    "claims": [
     "c53"
    ]
@@ -71,14 +71,14 @@
   },
   {
    "label": "Scale",
-   "value": "More than one million treatments in the U.S., according to the company",
+   "value": "More than one million treatments in the U.S., according to the company, as of 2024",
    "claims": [
     "c53"
    ]
   },
   {
    "label": "Recognition",
-   "value": "On TIME's list of the 100 best inventions",
+   "value": "On TIME's list of the 100 best inventions of 2019",
    "claims": [
     "c45"
    ]
@@ -119,7 +119,7 @@
       ]
      },
      {
-      "text": "The chairman, Dr. Shimon Eckhouse, says that more than half of the 40 million Americans living with migraine are not satisfied with existing treatments.",
+      "text": "In 2022 the chairman, Dr. Shimon Eckhouse, said that more than half of the 40 million Americans living with migraine were not satisfied with existing treatments.",
       "claims": [
        "c2",
        "c31"
@@ -128,7 +128,7 @@
     ],
     [
      {
-      "text": "Prof. Stephen Silberstein of Jefferson in Philadelphia is a member of Theranica's medical advisory board.",
+      "text": "In 2019, Prof. Stephen Silberstein of Jefferson in Philadelphia was a member of Theranica's medical advisory board.",
       "claims": [
        "c28"
       ]
@@ -140,7 +140,7 @@
       ]
      },
      {
-      "text": "He adds that most migraine medications, including over-the-counter drugs, are associated with medication-overuse headache.",
+      "text": "He adds that most current acute migraine medications, including over-the-counter drugs, are associated with medication-overuse headache.",
       "claims": [
        "c23"
       ]
@@ -342,7 +342,7 @@
    "paragraphs": [
     [
      {
-      "text": "On May 28 the company announced that the U.S. FDA had cleared Nerivio Migra.",
+      "text": "On May 28, 2019 the company announced that the U.S. FDA had cleared Nerivio Migra.",
       "claims": [
        "c3"
       ]
@@ -426,7 +426,7 @@
       ]
      },
      {
-      "text": "Those who used the device every other day had on average 4.0 fewer migraine days per month, compared with 1.3 in the placebo group.",
+      "text": "According to the company, those who used the device every other day had on average 4.0 fewer migraine days per month, compared with 1.3 in the placebo group.",
       "claims": [
        "c55"
       ]
@@ -464,7 +464,7 @@
       ]
      },
      {
-      "text": "According to Globes, trials and real-world studies have shown Nerivio to be comparable to standard pharmacological treatments.",
+      "text": "According to the company's announcement as reported by Globes, trials and real-world studies have shown Nerivio to be comparable to standard pharmacological treatments.",
       "claims": [
        "c71"
       ]
@@ -530,7 +530,7 @@
     ],
     [
      {
-      "text": "According to Theranica, at one point the device served more than 35,000 people in the U.S., including adolescents and veterans.",
+      "text": "According to Theranica, in October 2022 the device was serving more than 35,000 people in the U.S., including adolescents and veterans.",
       "claims": [
        "c57"
       ]
@@ -542,7 +542,7 @@
       ]
      },
      {
-      "text": "TIME magazine chose Nerivio for its list of the 100 best inventions.",
+      "text": "In 2019, TIME magazine chose Nerivio for its list of the 100 best inventions.",
       "claims": [
        "c45"
       ]
@@ -603,7 +603,7 @@
       ]
      },
      {
-      "text": "Prof. Yarnitsky, the first author, serves on the company's medical advisory board.",
+      "text": "Prof. Yarnitsky, the first author, served on the company's medical advisory board at the time of the study.",
       "claims": [
        "c25",
        "c67"
@@ -746,7 +746,7 @@
    "id": "c45",
    "text": "Nerivio נבחר לרשימת 100 ההמצאות הטובות ביותר השנתית של מגזין TIME.",
    "source": "src5",
-   "quote": "after it was named to TIME Magazine’s annual list of top 100 best inventions",
+   "quote": "It gained national recognition in November 2019 after it was named to TIME Magazine’s annual list of top 100 best inventions.",
    "status": "confirmed",
    "locator": "שורה 26"
   },
@@ -1293,7 +1293,7 @@
   },
   {
    "id": "src9",
-   "label": "BioSpace / Theranica, prevention trial",
+   "label": "BioSpace, Theranica press release (via PRNewswire), prevention trial, 2022",
    "url": "https://www.biospace.com/theranica-achieves-positive-results-in-placebo-controlled-pivotal-trial-of-nerivio-for-preventive-treatment-of-migraine",
    "kind": "organisation"
   },
@@ -1473,9 +1473,17 @@
    "deleted_sentences": 3,
    "first_round_confirmed": 83,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 12
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 12,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "theranica-nerivio-migraine-wearable",

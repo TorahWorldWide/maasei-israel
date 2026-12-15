@@ -25,6 +25,7 @@
    "text": "In 2023 the company received a first-of-its-kind approval from the Israeli Ministry of Health to market non-animal dairy products in Israel, after approvals in the US and Singapore.",
    "claims": [
     "c23",
+    "c-fix-1",
     "c54"
    ]
   },
@@ -154,7 +155,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to Green Queen, Americans today drink about 40% less milk than in the 1970s.",
+      "text": "According to Green Queen, in 2022 Americans drank about 40% less milk than in the 1970s.",
       "claims": [
        "c40"
       ]
@@ -534,7 +535,7 @@
     ],
     [
      {
-      "text": "The company is in talks to begin selling in the US.",
+      "text": "In November 2025 the company was in talks to begin selling in the US.",
       "claims": [
        "c56"
       ]
@@ -546,7 +547,7 @@
       ]
      },
      {
-      "text": "According to Wolf, even before reaching large-scale production the company is seeing high positive margins (\"growth margins\", in his words) and very competitive prices because of the efficiency of its process.",
+      "text": "According to Wolff, even before reaching large-scale production the company is seeing high positive margins (\"growth margins\", in his words) and very competitive prices because of the efficiency of its process.",
       "claims": [
        "c62"
       ]
@@ -829,7 +830,7 @@
   },
   {
    "id": "c40",
-   "text": "לפי Green Queen, האמריקאים שותים כיום כ-40% פחות חלב מאשר בשנות ה-70.",
+   "text": "לפי Green Queen, ב-2022 האמריקאים שתו כ-40% פחות חלב מאשר בשנות ה-70.",
    "source": "src8",
    "quote": "Americans drink nearly 40 percent less milk today than they did in the 1970s.",
    "status": "confirmed",
@@ -1109,7 +1110,7 @@
   },
   {
    "id": "c56",
-   "text": "החברה מנהלת מגעים להתחיל למכור בארה\"ב.",
+   "text": "בנובמבר 2025 ניהלה החברה מגעים כדי להתחיל למכור בארה\"ב.",
    "source": "src4",
    "quote": "The company is also in talks to begin selling in the US.",
    "status": "confirmed",
@@ -1350,6 +1351,13 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to The Times of Israel, in 2023 Remilk received the first regulatory permit in Israel to sell cow-free milk.",
+   "source": "src7",
+   "quote": "Remilk gets first regulatory permit in Israel to sell cow-free milk",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1403,7 +1411,7 @@
   },
   {
    "id": "src10",
-   "label": "Globes, FDA approval for Remilk, 2023",
+   "label": "Globes, FDA approval for Remilk, 2022",
    "url": "https://en.globes.co.il/en/article-israeli-cultivated-dairy-co-remilk-wins-fda-approval-1001414484",
    "kind": "press"
   },
@@ -1427,7 +1435,7 @@
   },
   {
    "id": "src14",
-   "label": "The Times of Israel: Israel's Remilk to open 'world's largest facility for cow-free milk' in Denmark",
+   "label": "The Times of Israel: Don’t have a cow: Israel’s Remilk serves up dairy products made without animals",
    "url": "https://www.timesofisrael.com/dont-have-a-cow-israels-remilk-serves-up-dairy-products-made-without-animals/",
    "kind": "press"
   },
@@ -1439,9 +1447,9 @@
   },
   {
    "id": "src16",
-   "label": "The Times of Israel: Israel's Remilk secures regulatory nod for sale of cow-free dairy in Canada",
+   "label": "Health Canada (Government of Canada), official page, Novel Food Information: β-Lactoglobulin protein from yeast strain Komagataella phaffii yRMK-66",
    "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/b-lactoglobulin-protein-komagataella-phaffii-yrmk-66/document.html",
-   "kind": "press"
+   "kind": "official"
   },
   {
    "id": "src17",
@@ -1742,9 +1750,17 @@
    "deleted_sentences": 3,
    "first_round_confirmed": 90,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "remilk-precision-fermentation-dairy-protein",

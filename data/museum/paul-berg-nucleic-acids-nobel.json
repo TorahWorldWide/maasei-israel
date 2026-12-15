@@ -1410,7 +1410,7 @@
   },
   {
    "id": "src3",
-   "label": "Stanford Medicine, obituary of Paul Berg, 2023",
+   "label": "מרכז החדשות של סטנפורד מדיסין: הודעה לעיתונות של המוסד שבו עבד ברג, על מותו, 2023",
    "url": "https://med.stanford.edu/news/all-news/2023/02/nobel-paul-berg-obit.html",
    "kind": "organisation"
   },
@@ -1733,9 +1733,17 @@
    "deleted_sentences": 1,
    "first_round_confirmed": 93,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 1
+   "first_round_unverifiable": 1,
+   "w1_fixed": 1
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 1,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 2
+  }
  },
  "meta": {
   "run": "paul-berg-nucleic-acids-nobel",

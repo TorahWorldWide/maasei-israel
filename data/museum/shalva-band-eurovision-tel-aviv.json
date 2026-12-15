@@ -119,7 +119,7 @@
       ]
      },
      {
-      "text": "שלווה מספקת שירותים ותוכניות לאלפי אנשים עם מוגבלויות, מינקות ועד בגרות, ולמשפחותיהם.",
+      "text": "נכון ל-2019, שלווה סיפקה שירותים ותוכניות לאלפי אנשים עם מוגבלויות, מינקות ועד בגרות, ולמשפחותיהם.",
       "claims": [
        "c52"
       ]
@@ -259,16 +259,10 @@
       ]
      },
      {
-      "text": "כאן ושרת התרבות מירי רגב ניסו לשכנע את האיגוד לאפשר ללהקה הופעה מוקלטת במקום החזרות.",
+      "text": "כאן ושרת התרבות מירי רגב ניסו לשכנע את האיגוד לאפשר ללהקה לדלג על החזרות לטובת הופעה מוקלטת, אך לפי הדיווחים פנייתה של רגב נדחתה.",
       "claims": [
        "c56",
        "c48"
-      ]
-     },
-     {
-      "text": "כאן ואף שרת התרבות ניסו לשכנע את איגוד השידור האירופאי לאפשר ללהקה לדלג על החזרות לטובת הופעה מוקלטת, ולפי הדיווחים האיגוד התעקש שכל אמני האירוויזיון ישתתפו בכל החזרות.",
-      "claims": [
-       "c56"
       ]
      }
     ],
@@ -513,7 +507,7 @@
     ],
     [
      {
-      "text": "בדצמבר 2019 ביצעה הלהקה את \"God Bless America\" בכנס המועצה הישראלית-אמריקאית בהוליווד שבפלורידה, ובסוף השיר רצו חבריה לחבק את הנשיא דונלד טראמפ.",
+      "text": "לפי טור דעה ב-RedState, בדצמבר 2019 ביצעה הלהקה את \"God Bless America\" בכנס המועצה הישראלית-אמריקאית בהוליווד שבפלורידה, ובסוף השיר רצו חבריה לחבק את הנשיא דונלד טראמפ.",
       "claims": [
        "c86",
        "c87",
@@ -529,7 +523,7 @@
     ],
     [
      {
-      "text": "לדבריו, היום אנשים ברחוב רוצים לחבק את חבריה, לא בגלל גימיק, אלא כי הם טובים במה שהם עושים.",
+      "text": "ב-2019 אמר בן שושן שאנשים ברחוב רוצים לחבק את חבריה, לא בגלל גימיק, אלא כי הם טובים במה שהם עושים.",
       "claims": [
        "c25"
       ]
@@ -1204,7 +1198,7 @@
    "id": "c80",
    "text": "מייסד: שי בן שושן",
    "source": "src15",
-   "quote": "The Shalva Band was started by drummer Shai Ben Shushan.",
+   "quote": "The Shalva Band was started by drummer Shai Ben Shushan, an IDF veteran who became disabled after sustaining a head injury",
    "status": "confirmed",
    "locator": "שורה 9"
   },
@@ -1275,13 +1269,13 @@
   },
   {
    "id": "src3",
-   "label": "Jerusalem Post, 16.5.2019",
+   "label": "Jerusalem Post, 20.5.2019",
    "url": "https://www.jpost.com/Israel-News/Shalva-Band-comprised-of-disabled-musicians-wins-hearts-at-Eurovision-589994",
    "kind": "press"
   },
   {
    "id": "src4",
-   "label": "Jerusalem Post, פברואר 2019",
+   "label": "Jerusalem Post, 30.1.2019",
    "url": "https://www.jpost.com/Israel-News/Culture/Fan-favorite-Shalva-Band-faces-Eurovision-Shabbat-conundrum-may-back-out-579198",
    "kind": "press"
   },
@@ -1329,7 +1323,7 @@
   },
   {
    "id": "src12",
-   "label": "Jerusalem Post, 2020",
+   "label": "Jerusalem Post, 15.3.2021",
    "url": "https://www.jpost.com/middle-east/shalva-band-performs-with-uae-musicians-in-unity-concert-662035",
    "kind": "press"
   },
@@ -1341,7 +1335,7 @@
   },
   {
    "id": "src14",
-   "label": "Shalva (דף העיתונות של להקת שלווה): The Shalva Band, Music That Changes Lives",
+   "label": "Trinity Primrose United Church, פוסט באתר הכנסייה: The Shalva Band, Music That Changes Lives",
    "url": "https://shelburne-primrose.squarespace.com/resources/the-shalva-band-music-that-changes-lives",
    "kind": "organisation"
   },
@@ -1359,9 +1353,9 @@
   },
   {
    "id": "src17",
-   "label": "RedState: Special needs band members at Israeli American Council summit rush stage to hug President Trump",
+   "label": "RedState, טור דעה באתר פוליטי: Special needs band members at Israeli American Council summit rush stage to hug President Trump",
    "url": "https://redstate.com/alexparker/2019/12/09/national-treasure-special-needs-band-members-israeli-american-council-summit-rush-stage-hug-president-trump-video",
-   "kind": "press"
+   "kind": "other"
   }
  ],
  "media": [
@@ -1868,14 +1862,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-20T22:35:27Z",
   "counts": {
-   "confirmed": 76,
+   "confirmed": 75,
    "not_confirmed": 0,
    "deleted_sentences": 6,
    "first_round_confirmed": 80,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 10
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 10,
+   "false": 1,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "shalva-band-eurovision-tel-aviv",

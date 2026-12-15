@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "According to BGR, restaurants in London, Berlin and Amsterdam serve the printed steaks, among them restaurants of chef Marco Pierre White.",
+   "text": "According to BGR, in December 2021 restaurants in London, Berlin and Amsterdam were serving the printed steaks, and restaurants of chef Marco Pierre White were set to offer them.",
    "claims": [
     "c46",
     "c48"
@@ -72,7 +72,7 @@
   },
   {
    "label": "In stores",
-   "value": "Ocado in the UK, Coop in Switzerland",
+   "value": "Ocado in the UK, Coop in Switzerland (from July 2024)",
    "claims": [
     "c60"
    ]
@@ -249,9 +249,9 @@
       ]
      },
      {
-      "text": "A patent application was filed for the technology.",
+      "text": "According to the company, a patent application has been filed for the technology.",
       "claims": [
-       "c1"
+       "c-fix-1"
       ]
      }
     ],
@@ -453,9 +453,10 @@
       ]
      },
      {
-      "text": "According to Tech Brew, the Israeli startup reached more than 30 restaurants in London, Berlin and Amsterdam.",
+      "text": "According to Tech Brew, by November 2021 the Israeli startup had reached more than 30 restaurants in London, Berlin and Amsterdam.",
       "claims": [
-       "c47"
+       "c47",
+       "c46"
       ]
      },
      {
@@ -465,7 +466,7 @@
       ]
      },
      {
-      "text": "According to 3DPrint.com, the products are served in 86 restaurants, hotels and bars in Israel.",
+      "text": "According to 3DPrint.com, as of January 2022 the products were served in 86 restaurants, hotels and bars in Israel.",
       "claims": [
        "c55"
       ]
@@ -560,7 +561,7 @@
     ],
     [
      {
-      "text": "According to 3DPrint.com, the company grew to 140 employees, including a new team in Europe.",
+      "text": "According to 3DPrint.com, by January 2022 the company had grown to 140 employees, including a new team in Europe.",
       "claims": [
        "c75"
       ]
@@ -1197,7 +1198,7 @@
   },
   {
    "id": "c55",
-   "text": "לפי 3DPrint.com, מוצרי החברה מוגשים ב-86 מסעדות, מלונות ובארים בישראל.",
+   "text": "לפי 3DPrint.com, נכון לינואר 2022 מוצרי החברה הוגשו ב-86 מסעדות, מלונות ובארים בישראל.",
    "source": "src11",
    "quote": "Today, New-Meat products thrive in 86 Israeli restaurants, hotels, and bars",
    "status": "confirmed",
@@ -1415,6 +1416,13 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to the company's press release, Redefine Meat makes Alt-Steak with 3D meat printing technology for which a patent application has been filed.",
+   "source": "src13",
+   "quote": "Created using Redefine Meat's patent-pending 3D meat printing technology,",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1432,7 +1440,7 @@
   },
   {
    "id": "src3",
-   "label": "BGR, 11.2021",
+   "label": "BGR, 12.2021",
    "url": "https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/",
    "kind": "press"
   },
@@ -1492,7 +1500,7 @@
   },
   {
    "id": "src13",
-   "label": "Refrigerated & Frozen Foods, 2020",
+   "label": "Refrigerated & Frozen Foods, Redefine Meat company press release, 2020",
    "url": "https://www.refrigeratedfrozenfood.com/articles/99379-redefine-meat-unveils-worlds-first-plant-based-steaks-using-industrial-3d-printing",
    "kind": "press"
   },
@@ -2013,9 +2021,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 88,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "redefine-meat-3d-printed-steak",

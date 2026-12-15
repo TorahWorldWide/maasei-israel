@@ -314,7 +314,7 @@
       ]
      },
      {
-      "text": "In 1909 he opened a tuberculosis preventorium for children in Lakewood, New Jersey; the facility was later moved to Farmingdale.",
+      "text": "He also provided a refuge for children near Farmingdale, New Jersey.",
       "claims": [
        "c77"
       ]
@@ -386,7 +386,7 @@
       ]
      },
      {
-      "text": "The city's founders hoped he would contribute to its development, but Straus no longer had anything left to give.",
+      "text": "According to a real-estate column in The Jewish Link, the city's founders hoped he would contribute to its development, but Straus had no money left to give.",
       "claims": [
        "c79",
        "c80"
@@ -817,9 +817,9 @@
    "question": "Why was Straus not on the Titanic?",
    "versions": [
     {
-     "says": "He broke his leg during a visit to Palestine in 1912",
+     "says": "According to Fisher, a broken leg on a later trip kept him from returning to New York on the Titanic's maiden voyage",
      "claims": [
-      "c83"
+      "c-fix-1"
      ]
     },
     {
@@ -1426,7 +1426,7 @@
   },
   {
    "id": "c77",
-   "text": "ב-1909 פתח פרוונטוריום לילדים נגד שחפת בלייקווד, ניו ג'רזי, ואחר כך הועבר המקום לפארמינגדייל.",
+   "text": "הוא גם דאג למקלט לילדים ליד פארמינגדייל, ניו ג'רזי.",
    "source": "src13",
    "quote": "a refuge was provided for the children near Farmingdale, N. J., and they were cared for in the farm house until permanent",
    "status": "confirmed",
@@ -1477,7 +1477,7 @@
    "text": "הוא שבר רגל בביקור בפלשתינה ב-1912",
    "source": "src17",
    "quote": "He broke his leg during a 1912 visit to Palestine and was therefore unable to join his brother Isidor",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 5"
   },
   {
@@ -1497,6 +1497,13 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to Fisher, a broken leg on a later trip kept Straus from returning to New York on the Titanic's maiden voyage.",
+   "source": "src5",
+   "quote": "On a subsequent trip, a broken leg kept Straus from returning to New York on the maiden voyage of the Titanic",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1550,9 +1557,9 @@
   },
   {
    "id": "src9",
-   "label": "Postcard History, 2021",
+   "label": "Postcard History, a postcard collectors' site: article by George Miller, 2021",
    "url": "https://postcardhistory.net/2021/12/the-crusade-for-pure-milk/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src10",
@@ -1562,13 +1569,13 @@
   },
   {
    "id": "src12",
-   "label": "My Jewish Learning / The Nosher",
+   "label": "My Jewish Learning, The Nosher, the site's food and culture blog",
    "url": "https://www.myjewishlearning.com/the-nosher/you-can-thank-this-jewish-american-philanthropist-for-pasteurized-milk/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src13",
-   "label": "Nathan Straus, Disease in Milk, the Remedy Pasteurization (1917), full text on Internet Archive",
+   "label": "Lina Gutherz Straus (Nathan Straus's wife), Disease in Milk, the Remedy Pasteurization: The Life Work of Nathan Straus (1917), full text on Internet Archive",
    "url": "https://archive.org/stream/diseaseinmilkrem00strarich/diseaseinmilkrem00strarich_djvu.txt",
    "kind": "book"
   },
@@ -1580,9 +1587,9 @@
   },
   {
    "id": "src15",
-   "label": "The Jewish Link: Seaside Living",
+   "label": "The Jewish Link: Seaside Living, a real-estate column by the founder of the My Israel Home real-estate agency",
    "url": "https://jewishlink.news/seaside-living/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src16",
@@ -1592,7 +1599,7 @@
   },
   {
    "id": "src17",
-   "label": "San Diego Jewish World: Today's Jewish Birthday: Nathan Straus",
+   "label": "San Diego Jewish World: Today's Jewish Birthday: Nathan Straus, a condensation of a Wikipedia article",
    "url": "https://www.sdjewishworld.com/2024/01/31/todays-jewish-birthday-nathan-straus/",
    "kind": "press"
   }
@@ -1937,9 +1944,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 104,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "nathan-straus-pasteurized-milk",

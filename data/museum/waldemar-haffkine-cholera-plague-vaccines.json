@@ -282,9 +282,10 @@
       ]
      },
      {
-      "text": "בשכונת קטאל באגאן בקלקוטה חיסן 116 מתוך כ-200 תושבים.",
+      "text": "בשכונת קטאל באגאן בקלקוטה ערכו האפקין וסימפסון את החיסונים הראשונים, ו-116 מתוך כ-200 התושבים חוסנו.",
       "claims": [
-       "c20"
+       "c20",
+       "c-fix-1"
       ]
      },
      {
@@ -476,7 +477,8 @@
      {
       "text": "ב-1900 קיבל מאוניברסיטת אדינבורו את פרס קמרון בתרפיה מעשית.",
       "claims": [
-       "c45"
+       "c45",
+       "c-fix-3"
       ]
      },
      {
@@ -487,7 +489,7 @@
       ]
      },
      {
-      "text": "ב-16 במרץ 1964 הודיע משרד הדואר של הודו על בול לזכרו.",
+      "text": "לפי פוסט בבלוגים של טיימס אוף ישראל, ב-16 במרץ 1964 הודיע משרד הדואר והטלגרף של ממשלת הודו שזו זכות גדולה לכבד את זכרו.",
       "claims": [
        "c72"
       ]
@@ -579,8 +581,8 @@
      {
       "text": "במולקוואל שבפונג'אב מתו 19 איש מטטנוס אחרי שחוסנו נגד הדבר ב-30 באוקטובר 1902.",
       "claims": [
-       "c48",
-       "c-aud-20261127-4"
+       "c-aud-20261127-4",
+       "c-fix-2"
       ]
      },
      {
@@ -623,7 +625,7 @@
       ]
      },
      {
-      "text": "בצד השני נמצא שעוזר המזריק במולקוואל הפיל את המלקחיים על הקרקע ולא עיקר אותם כהלכה לפני שפתח את הבקבוק.",
+      "text": "בצד השני, עוזר המזריק במולקוואל, שפתח את בקבוקי החיסון, הפיל את המלקחיים על הקרקע כשהפקק זז בבקבוק.",
       "claims": [
        "c56"
       ]
@@ -671,7 +673,6 @@
      {
       "text": "במרץ 1915, כשהגיע לגיל הפרישה, 55, עזב את השירות האזרחי ההודי ואת הודו.",
       "claims": [
-       "c65",
        "c66",
        "c-aud-20261127-5"
       ]
@@ -831,6 +832,44 @@
      "says": "לפי מאמרה של הוגוד: הוא גדל כמעט בלי חינוך דתי, ורק במרוצת השנים התמסר יותר ויותר לדת היהודית",
      "claims": [
       "c-aud-20261127-12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-1",
+   "question": "מתי חוסנו 19 האנשים שמתו במולקוואל?",
+   "versions": [
+    {
+     "says": "לפי הוגוד ולפי מכתב של רונלד רוס ב'נייצ'ר', ב-30 באוקטובר 1902",
+     "claims": [
+      "c-fix-2",
+      "c-aud-20261127-4"
+     ]
+    },
+    {
+     "says": "לפי ה-BBC, במרץ 1902",
+     "claims": [
+      "c48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-2",
+   "question": "באיזו שנה פרש האפקין ועזב את הודו?",
+   "versions": [
+    {
+     "says": "לפי הוגוד, במרץ 1915, ולפי מילון הביוגרפיה המדעית, ב-1915",
+     "claims": [
+      "c-aud-20261127-5",
+      "c66"
+     ]
+    },
+    {
+     "says": "לפי ה-BBC, ב-1914",
+     "claims": [
+      "c65"
      ]
     }
    ]
@@ -1224,7 +1263,7 @@
   },
   {
    "id": "c72",
-   "text": "ב-16 במרץ 1964 הודיע משרד הדואר של ממשלת הודו על הוצאת בול הנצחה לזכר האפקין.",
+   "text": "לפי פוסט בבלוגים של טיימס אוף ישראל, ב-16 במרץ 1964 הודיע משרד הדואר והטלגרף של ממשלת הודו שזו זכות גדולה לכבד את זכרו של האפקין.",
    "source": "src5",
    "quote": "On Mar 16, 1964 The Posts & Telegraphs Department of the Government of India announced that it is a great privilege to honour the memory of this great bacteriologist",
    "status": "confirmed",
@@ -1569,6 +1608,27 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "האפקין וסימפסון ערכו את החיסונים הראשונים בשכונת קטאל באגאן בקלקוטה.",
+   "source": "src1",
+   "quote": "Haffkine and Simpson made the first inoculations at the Kattal Bagan bustee",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "במולקוואל הופיעו תסמיני טטנוס אצל 19 המחוסנים הראשונים, וכולם מתו בתוך ימים ספורים.",
+   "source": "src1",
+   "quote": "symptoms of tetanus were observed in the first 19 inoculated; all died within the next few days.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ב-1900 קיבל האפקין מאוניברסיטת אדינבורו את פרס קמרון בתרפיה מעשית.",
+   "source": "src1",
+   "quote": "In 1900 the University of Edinburgh, in their award of the prestigious Cameron Prize in Practical Therapeutics",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1592,7 +1652,7 @@
   },
   {
    "id": "src4",
-   "label": "Wellcome Collection / Internet Archive, כתב עת או ספר מן התקופה על האפקין",
+   "label": "W. M. Haffkine, Protective Inoculation against Cholera (Thacker, Spink & Co., כלכותה, 1913), דוח שכתב האפקין עצמו, סריקה של Wellcome Collection ב-Internet Archive",
    "url": "https://archive.org/download/b3134995x/b3134995x.pdf",
    "kind": "book"
   },
@@ -1947,9 +2007,17 @@
    "deleted_sentences": 1,
    "first_round_confirmed": 103,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 1,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "waldemar-haffkine-cholera-plague-vaccines",

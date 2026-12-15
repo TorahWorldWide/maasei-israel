@@ -49,21 +49,21 @@
   },
   {
    "label": "With whom",
-   "value": "Yehiel Gaoni and Haviv Edery",
+   "value": "Yehiel Gaoni and Haviv Edery, according to the World of Cannabis Museum",
    "claims": [
     "c22"
    ]
   },
   {
    "label": "When",
-   "value": "April 1, 1964, publication of the findings",
+   "value": "April 1, 1964, publication of the findings, according to the World of Cannabis Museum",
    "claims": [
     "c25"
    ]
   },
   {
    "label": "Where published",
-   "value": "Journal of the American Chemical Society",
+   "value": "Journal of the American Chemical Society, according to the World of Cannabis Museum",
    "claims": [
     "c25"
    ]
@@ -233,7 +233,7 @@
       ]
      },
      {
-      "text": "Mechoulam and his colleagues, Yehiel Gaoni and Haviv Edery, began an in-depth study of the compounds in hashish.",
+      "text": "According to the World of Cannabis Museum, Mechoulam and his colleagues, Yehiel Gaoni and Haviv Edery, began an in-depth study of the compounds in hashish.",
       "claims": [
        "c22"
       ]
@@ -241,16 +241,17 @@
     ],
     [
      {
-      "text": "According to the World of Cannabis Museum, in 1963 the team isolated CBD and mapped its molecular structure, and the following year it succeeded for the first time in isolating THC and mapping its structure, using a nuclear magnetic resonance spectrometer.",
+      "text": "According to the museum, in 1963 the team isolated CBD and mapped its molecular structure, and the following year it succeeded for the first time in isolating THC and mapping its structure, using a nuclear magnetic resonance spectrometer.",
       "claims": [
        "c23",
        "c-aud-20261129-1"
       ]
      },
      {
-      "text": "According to Tablet, Mechoulam was the first in the world to isolate THC, the component of cannabis that causes the \"high.\"",
+      "text": "According to Tablet, Mechoulam was the first in the world to isolate THC, the component of cannabis that causes the \"high.\" He did so together with his colleagues Yehiel Gaoni and Haviv Edery.",
       "claims": [
-       "c24"
+       "c24",
+       "c22"
       ]
      },
      {
@@ -262,13 +263,13 @@
     ],
     [
      {
-      "text": "On April 1, 1964, the team published its findings in a paper in the Journal of the American Chemical Society.",
+      "text": "According to the museum, on April 1, 1964, the team published its findings in a paper in the Journal of the American Chemical Society.",
       "claims": [
        "c25"
       ]
      },
      {
-      "text": "Before publishing the findings, to confirm in humans that they had identified the right substance, Mechoulam took pure THC powder home and invited friends over for cake.",
+      "text": "The museum also tells that before publishing the findings, to confirm in humans that they had identified the right substance, Mechoulam took pure THC powder home and invited friends over for cake.",
       "claims": [
        "c26"
       ]
@@ -276,7 +277,7 @@
     ],
     [
      {
-      "text": "According to a scientific review published in PMC, Adams isolated CBD as a crystalline solid and also determined its molecular formula.",
+      "text": "By contrast, according to a scientific review published in PMC, it was Adams who isolated CBD, as a crystalline solid, and he also determined its molecular formula.",
       "claims": [
        "c71"
       ]
@@ -290,7 +291,9 @@
     "m7",
     "m16"
    ],
-   "disagreements": []
+   "disagreements": [
+    "d4"
+   ]
   },
   {
    "id": "s5",
@@ -325,7 +328,7 @@
       ]
      },
      {
-      "text": "GW Pharmaceuticals developed Epidiolex, the first plant-based cannabis drug, which was approved in the U.S. in 2018.",
+      "text": "GW Pharmaceuticals developed Epidiolex, the first plant-based cannabis prescription drug, which was approved in the U.S. in 2018.",
       "claims": [
        "c40"
       ]
@@ -339,7 +342,7 @@
       ]
      },
      {
-      "text": "According to the Jerusalem Post, in an article on Meshulam's death, there were at that time more than 110,000 medical cannabis license holders in Israel, according to data from the medical cannabis unit operating within the Ministry of Health.",
+      "text": "According to the Jerusalem Post, in an article on Mechoulam's death, there were at that time more than 110,000 medical cannabis license holders in Israel, according to data from the medical cannabis unit operating within the Ministry of Health.",
       "claims": [
        "c49"
       ]
@@ -384,7 +387,7 @@
     ],
     [
      {
-      "text": "According to Tablet, in 2019 Mechoulam was researching compounds of the body related to anandamide, which he had discovered more than 20 years earlier.",
+      "text": "According to Tablet, in 2019 Mechoulam was researching compounds of the body related to anandamide, which he and his colleagues had discovered more than 20 years earlier.",
       "claims": [
        "c69"
       ]
@@ -410,7 +413,7 @@
       ]
      },
      {
-      "text": "In 1998, Mechoulam was the first to propose the concept of the so-called entourage effect.",
+      "text": "The museum adds that in 1998, Mechoulam was the first to propose the concept of the so-called entourage effect.",
       "claims": [
        "c43"
       ]
@@ -599,6 +602,24 @@
      "says": "Mechoulam told JNS that the team received Lebanese hashish from the police",
      "claims": [
       "c64"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "question": "Who isolated CBD?",
+   "versions": [
+    {
+     "says": "According to the World of Cannabis Museum, Mechoulam and his colleagues isolated it in 1963 and mapped its molecular structure",
+     "claims": [
+      "c-aud-20261129-1"
+     ]
+    },
+    {
+     "says": "According to a scientific review published in PMC, Adams isolated it as a crystalline solid and determined its molecular formula",
+     "claims": [
+      "c71"
      ]
     }
    ]
@@ -847,7 +868,7 @@
   },
   {
    "id": "c40",
-   "text": "חברת GW Pharmaceuticals פיתחה את אפידיולקס, התרופה הצמחית הראשונה מקנאביס, שאושרה בארה\"ב ב-2018.",
+   "text": "חברת GW Pharmaceuticals פיתחה את אפידיולקס, תרופת המרשם הצמחית הראשונה מקנאביס, שאושרה בארה\"ב ב-2018.",
    "source": "src8",
    "quote": "GW Pharmaceuticals took notice and developed Epidiolex, the first plant-based cannabis prescription drug, which was approved for sale in the U.S. in 2018",
    "status": "confirmed",
@@ -1103,7 +1124,7 @@
   },
   {
    "id": "c69",
-   "text": "לפי טאבלט, ב-2019 משולם חקר תרכובות אנדוגניות הקשורות לאנאנדמיד, שגילה לפני יותר מ-20 שנה.",
+   "text": "לפי טאבלט, ב-2019 משולם חקר תרכובות אנדוגניות הקשורות לאנאנדמיד, שגילה עם עמיתיו לפני יותר מ-20 שנה.",
    "source": "src6",
    "quote": "Mechoulam is currently investigating other endogenous compounds related to anandamide, the endocannabinoid he discovered more than 20 years ago",
    "status": "confirmed",
@@ -1151,9 +1172,9 @@
   },
   {
    "id": "src3",
-   "label": "World of Cannabis Museum, Chemistry of Cannabinoids",
+   "label": "World of Cannabis Museum (blog post on the museum website, by Bobby Black): The Chemistry of Cannabinoids",
    "url": "https://worldofcannabis.museum/post/chemistry-of-cannabinoids",
-   "kind": "reference"
+   "kind": "other"
   },
   {
    "id": "src5",
@@ -1495,9 +1516,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 72,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "raphael-mechoulam-thc-isolation",

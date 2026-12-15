@@ -34,7 +34,7 @@
    ]
   },
   {
-   "text": "According to a CNBC article, what was once a small Israeli startup had, at the time of writing, more than 140 million monthly users worldwide.",
+   "text": "According to a CNBC article from December 2022, what was once a small Israeli startup then had more than 140 million monthly users worldwide.",
    "claims": [
     "c29"
    ]
@@ -66,7 +66,7 @@
   },
   {
    "label": "Map of Israel",
-   "value": "35,126 km, about three years of work",
+   "value": "35,126 km in the completed map, after about three years of work",
    "claims": [
     "c66"
    ]
@@ -80,7 +80,7 @@
   },
   {
    "label": "Users",
-   "value": "More than 140 million a month, according to CNBC",
+   "value": "More than 140 million a month, according to CNBC, as of December 2022",
    "claims": [
     "c29"
    ]
@@ -298,7 +298,7 @@
     ],
     [
      {
-      "text": "From 2009, Waze expanded to 4.5 million users in more than 45 countries.",
+      "text": "According to the Jerusalem Post, since 2009 Waze had expanded to 4.5 million users in more than 45 countries (the article does not say when).",
       "claims": [
        "c67"
       ]
@@ -813,6 +813,24 @@
      "says": "Globes: Arik Gillon was also a Waze co-founder; he introduced the partners and held a 0.3% stake",
      "claims": [
       "c-aud-20261127-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "When did Noam Bardin leave Waze?",
+   "versions": [
+    {
+     "says": "According to Globes, in 2020",
+     "claims": [
+      "c60"
+     ]
+    },
+    {
+     "says": "According to TechCrunch, in November 2020 he said he would stay on through January 2021",
+     "claims": [
+      "c-aud-20261127-1"
      ]
     }
    ]
@@ -1514,7 +1532,7 @@
   },
   {
    "id": "src15",
-   "label": "Globes: Google to buy Waze for $1.3b",
+   "label": "Global Venturing, article in the site's blog section: Qualcomm Ventures nets 10x on Waze, 13 June 2013",
    "url": "https://globalventuring.com/blog/2013/06/13/qualcomm-ventures-nets-10x-on-waze/?format=md",
    "kind": "press"
   },
@@ -1909,9 +1927,17 @@
    "deleted_sentences": 10,
    "first_round_confirmed": 97,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 10
+   "first_round_unverifiable": 10,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 1,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "waze-free-israeli-navigation-app",

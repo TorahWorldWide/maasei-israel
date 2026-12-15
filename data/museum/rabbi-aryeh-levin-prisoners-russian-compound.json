@@ -31,9 +31,10 @@
    ]
   },
   {
-   "text": "הוא התפלל עם האסירים בחדר שהוסב לבית כנסת, ולפי המוזיאון הוא אהב אותם כבנים והם ראו בו אב.",
+   "text": "הוא התפלל עם האסירים בכלא, ולפי המוזיאון הוא אהב אותם כבנים והם ראו בו אב.",
    "claims": [
     "c29",
+    "c27",
     "c22"
    ]
   },
@@ -266,7 +267,7 @@
       ]
      },
      {
-      "text": "בשנות הארבעים נערך המפגש איתו בתוך הכלא, בחדר שהוסב לבית כנסת.",
+      "text": "בשנות הארבעים נערך המפגש איתו בתוך הכלא.",
       "claims": [
        "c29"
       ]
@@ -308,7 +309,7 @@
     ],
     [
      {
-      "text": "JTA: שלושים שנה",
+      "text": "לפי JTA, הוא הקדיש שלושים שנה מחייו לביקור האסירים ולנחמתם, ולא 25 כמו במקורות האחרים.",
       "claims": [
        "c15"
       ]
@@ -398,10 +399,11 @@
    "paragraphs": [
     [
      {
-      "text": "לפי Jewishmag, בשבת אחת, כשקרא בתורה עם האסירים, קראו לו לצאת, ובשער הכלא חיכה לו חתנו. הם הלכו ברגל לשכונת שערי חסד, שבה גרה בתו הנשואה, ושם נודע לו שהיא משותקת.",
+      "text": "לפי Jewishmag, בשבת אחת, כשיצא מהכלא, ראה את חתנו מחכה לו בשער. לפי המוזיאון, חייה של בתו היו בסכנה, ואסירי המחתרות בכלא בירושלים התעניינו בכל יום בשלומה.",
       "claims": [
+       "c-aud-20261127-1",
        "c44",
-       "c-aud-20261127-1"
+       "c45"
       ]
      },
      {
@@ -451,7 +453,7 @@
       ]
      },
      {
-      "text": "בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
+      "text": "לפי מגזין הרשת Vision, בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
       "claims": [
        "c90",
        "c91"
@@ -772,9 +774,9 @@
   },
   {
    "id": "c29",
-   "text": "בשנות הארבעים נערך המפגש עם הרב בתוך הכלא בחדר שהוסב לבית כנסת.",
+   "text": "בשנות הארבעים נערך המפגש עם הרב בתוך הכלא.",
    "source": "src3",
-   "quote": "בשנות הארבעים של המאה הקודמת נערך המפגש עם הרב בתוך הכלא בחדר כנסת",
+   "quote": "בשנות הארבעים של המאה הקודמת נערך המפגש עם הרב בתוך הכלא",
    "status": "confirmed",
    "locator": "שורה 10"
   },
@@ -1020,7 +1022,7 @@
   },
   {
    "id": "c44",
-   "text": "לפי הביוגרפיה של המוזיאון, חותנו של ר' אריה הזעיק אותו בשבת מהכלא לבית החולים שערי חסד, שם מצא את בתו משותקת.",
+   "text": "לפי הביוגרפיה של המוזיאון, אסירי המחתרות בכלא בירושלים התעניינו בכל יום בשלומה של בתו של ר' אריה.",
    "source": "src3",
    "quote": "אסירי המחתרות בכלא בירושלים התעניינו בכל יום לשלומה, ובשבת שלאחר מכן",
    "status": "confirmed",
@@ -1316,7 +1318,7 @@
   },
   {
    "id": "c90",
-   "text": "בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
+   "text": "לפי מגזין הרשת Vision, בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
    "source": "src16",
    "quote": "The night before their scheduled execution, Rav Yaakov Goldman came to comfort the young fighters.",
    "status": "confirmed",
@@ -1324,7 +1326,7 @@
   },
   {
    "id": "c91",
-   "text": "בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
+   "text": "לפי מגזין הרשת Vision, בערב שלפני ההוצאה להורג ביקר בתאם הרב יעקב גולדמן, והחליט ללוות אותם.",
    "source": "src16",
    "quote": "After many hours together, Rav Goldman insisted that he return the following day to be present at their execution.",
    "status": "confirmed",
@@ -1332,7 +1334,7 @@
   },
   {
    "id": "c-aud-20261127-1",
-   "text": "לפי Jewishmag, בשבת אחת, כשקרא בתורה עם האסירים, קראו לו לצאת, ובשער הכלא חיכה לו חתנו. הם הלכו ברגל לשכונת שערי חסד, שבה גרה בתו הנשואה, ושם נודע לו שהיא משותקת.",
+   "text": "לפי Jewishmag, כשיצא מהכלא ראה את חתנו מחכה לו בשער הכלא.",
    "source": "src2",
    "quote": "he saw his son-in-law waiting for him at the prison entrance",
    "locator": "audit 2026-11-27",
@@ -1477,7 +1479,7 @@
   },
   {
    "id": "src10",
-   "label": "כיפה – 57 שנים לפטירתו: על דמותו של הרב אריה לוין",
+   "label": "כיפה, מדור דעות – טור דעה של נכדו, הרב אריה לוין: 57 שנים לפטירתו, על דמותו של הרב אריה לוין",
    "url": "https://www.kipa.co.il/1221902-0",
    "kind": "press"
   },
@@ -1489,15 +1491,15 @@
   },
   {
    "id": "src12",
-   "label": "Melava Malka Stories: All About Rabbi Aryeh Levin",
+   "label": "Melava Malka Stories (בלוג ב-WordPress.com, ליקוט ממקורות שונים): All About Rabbi Aryeh Levin",
    "url": "https://melavamalkastories.com/2020/07/26/all-about-rabbi-aryeh-levin/",
    "kind": "other"
   },
   {
    "id": "src13",
-   "label": "Melava Malka Stories: All About Rabbi Aryeh Levin",
+   "label": "הידברות – Remembering Rabbi Aryeh Levin: The Beloved 'Father of Prisoners' (נעמה גרין, 2024)",
    "url": "https://www.hidabroot.com/article/9684",
-   "kind": "other"
+   "kind": "press"
   },
   {
    "id": "src14",
@@ -1513,7 +1515,7 @@
   },
   {
    "id": "src16",
-   "label": "Vision Magazine: A Grenade Between Two Hearts",
+   "label": "Vision Magazine (מגזין רשת מבוסס בלוג של ברית חזון): A Grenade Between Two Hearts",
    "url": "https://visionmag.org/?p=8453",
    "kind": "press"
   }
@@ -1961,9 +1963,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 93,
    "first_round_contradicted": 4,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "rabbi-aryeh-levin-prisoners-russian-compound",

@@ -34,7 +34,7 @@
    ]
   },
   {
-   "text": "לפי כתבה של CNBC, מה שהיה פעם סטארטאפ ישראלי קטן מנה בזמן כתיבתה יותר מ-140 מיליון משתמשים חודשיים בעולם.",
+   "text": "לפי כתבה של CNBC מדצמבר 2022, מה שהיה פעם סטארטאפ ישראלי קטן מנה אז יותר מ-140 מיליון משתמשים חודשיים בעולם.",
    "claims": [
     "c29"
    ]
@@ -66,7 +66,7 @@
   },
   {
    "label": "מפת ישראל",
-   "value": "35,126 ק\"מ, כשלוש שנות עבודה",
+   "value": "35,126 ק\"מ במפה שהושלמה אחרי כשלוש שנות עבודה",
    "claims": [
     "c66"
    ]
@@ -80,7 +80,7 @@
   },
   {
    "label": "משתמשים",
-   "value": "יותר מ-140 מיליון בחודש, לפי CNBC",
+   "value": "יותר מ-140 מיליון בחודש, לפי CNBC, נכון לדצמבר 2022",
    "claims": [
     "c29"
    ]
@@ -298,7 +298,7 @@
     ],
     [
      {
-      "text": "מ-2009 התרחבה ווייז ל-4.5 מיליון משתמשים ביותר מ-45 מדינות.",
+      "text": "לפי ג'רוזלם פוסט, מאז 2009 התרחבה ווייז ל-4.5 מיליון משתמשים ביותר מ-45 מדינות (הכתבה אינה מציינת מתי).",
       "claims": [
        "c67"
       ]
@@ -813,6 +813,24 @@
      "says": "גלובס: גם אריק גילון היה ממייסדי ווייז; הוא הכיר בין השותפים והחזיק 0.3% מהמניות",
      "claims": [
       "c-aud-20261127-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "מתי עזב נועם ברדין את ווייז?",
+   "versions": [
+    {
+     "says": "לפי גלובס, ב-2020",
+     "claims": [
+      "c60"
+     ]
+    },
+    {
+     "says": "לפי TechCrunch, בנובמבר 2020 אמר שיישאר עד ינואר 2021",
+     "claims": [
+      "c-aud-20261127-1"
      ]
     }
    ]
@@ -1514,7 +1532,7 @@
   },
   {
    "id": "src15",
-   "label": "Globes: Google to buy Waze for $1.3b",
+   "label": "Global Venturing, כתבה במדור הבלוג של האתר: Qualcomm Ventures nets 10x on Waze, 13.6.2013",
    "url": "https://globalventuring.com/blog/2013/06/13/qualcomm-ventures-nets-10x-on-waze/?format=md",
    "kind": "press"
   },
@@ -1909,9 +1927,17 @@
    "deleted_sentences": 10,
    "first_round_confirmed": 97,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 10
+   "first_round_unverifiable": 10,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 1,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "waze-free-israeli-navigation-app",

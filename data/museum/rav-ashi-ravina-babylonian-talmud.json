@@ -13,7 +13,7 @@
    ]
   },
   {
-   "text": "לפי חב\"ד, רב אשי היה מנהיג העם היהודי, ולפי האנציקלופדיה היהודית הוא הפך את סורא למרכז הרוחני של יהודי בבל.",
+   "text": "לפי חב\"ד, רב אשי היה מנהיג העם היהודי, ולפי האנציקלופדיה היהודית הוא הפך את סורא למרכז האינטלקטואלי של יהודי בבל.",
    "claims": [
     "c33",
     "c13"
@@ -707,7 +707,7 @@
   },
   {
    "id": "c13",
-   "text": "לפי האנציקלופדיה היהודית, רב אשי הפך את סורא למרכז הרוחני של יהודי בבל.",
+   "text": "לפי האנציקלופדיה היהודית, רב אשי הפך את סורא למרכז האינטלקטואלי של יהודי בבל.",
    "source": "src1",
    "quote": "Ashi not only elevated Sura till it became the intellectual center of the Babylonian Jews, but contributed to its material grandeur also.",
    "status": "confirmed",
@@ -1196,7 +1196,7 @@
   },
   {
    "id": "src2",
-   "label": "Chabad.org, What Is the Babylonian Talmud?",
+   "label": "Chabad.org, The Babylonian Talmud",
    "url": "https://www.chabad.org/library/article_cdo/aid/2652565/jewish/The-Babylonian-Talmud.htm",
    "kind": "organisation"
   },
@@ -1534,9 +1534,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 83,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 2
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 2,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "rav-ashi-ravina-babylonian-talmud",

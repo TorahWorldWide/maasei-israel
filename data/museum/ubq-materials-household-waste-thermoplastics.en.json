@@ -28,7 +28,6 @@
   {
    "text": "According to Mercedes-Benz, in 2022 the company announced that, as a pilot series, its EQS and EQE electric cars would be fitted with cable ducts made from this material.",
    "claims": [
-    "c21",
     "c-aud-20261127-2"
    ]
   },
@@ -78,14 +77,14 @@
   },
   {
    "label": "Funds raised",
-   "value": "$250 million, according to Globes",
+   "value": "$250 million as of 2024, according to Globes",
    "claims": [
     "c11"
    ]
   },
   {
    "label": "Recognition",
-   "value": "Time’s List of Best Inventions, 2023",
+   "value": "Time’s List of Best Inventions, 2023, according to UBQ",
    "claims": [
     "c88"
    ]
@@ -99,7 +98,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to the OECD, in Israel about 80% of municipal waste goes to landfill, and only about 20% is recovered.",
+      "text": "According to the OECD, as of 2023 about 80% of municipal waste in Israel goes to landfill and only about 20% is recovered, though Globes wrote in 2024 that more than 90% of the garbage is landfilled rather than recycled.",
       "claims": [
        "c1",
        "c-aud-20261127-1"
@@ -312,16 +311,17 @@
      {
       "text": "According to Mercedes-Benz, in 2022 the company announced that, as a pilot series, its EQS and EQE electric cars would be fitted with cable ducts made from UBQ's material.",
       "claims": [
-       "c21",
        "c-aud-20261127-3"
       ]
      }
     ],
     [
      {
-      "text": "According to the Jerusalem Post, UBQ contracted with Arcos Dorados, the world's largest McDonald's franchisee, which has 2,200 restaurants.",
+      "text": "According to Recycling Today, UBQ began a partnership with Arcos Dorados, which UBQ calls the world's largest independent McDonald's franchisee and which, as of the article's publication, ran more than 2,200 restaurants.",
       "claims": [
-       "c59"
+       "c-fix-1",
+       "c-fix-2",
+       "c-fix-3"
       ]
      },
      {
@@ -339,7 +339,7 @@
       ]
      },
      {
-      "text": "According to the Jerusalem Post, as of the article's publication, the Central Virginia Waste Management Authority was to distribute to residents \"next month\", in the company's first collaboration with authorities in the US, an initial order of 2,000 recycling bins made from UBQ's material.",
+      "text": "According to the Jerusalem Post, as of the article's publication, the Central Virginia Waste Management Authority was to distribute to residents an initial order of 2,000 recycling bins made from UBQ's material.",
       "claims": [
        "c40"
       ]
@@ -365,7 +365,7 @@
       ]
      },
      {
-      "text": "According to Globes, UBQ has raised $250 million to date, and it has well-known clients in Israel and worldwide.",
+      "text": "According to Globes, by June 2024 UBQ had raised $250 million, and it had well-known clients in Israel and worldwide.",
       "claims": [
        "c11"
       ]
@@ -395,9 +395,10 @@
       ]
      },
      {
-      "text": "According to Jewish Independent, the company opened a second, much bigger plant in the Netherlands.",
+      "text": "According to Jewish Independent, as early as January 2021 the company had opened a second, much bigger plant in the Netherlands, but in fact the plant was inaugurated only later.",
       "claims": [
-       "c52"
+       "c52",
+       "c74"
       ]
      },
      {
@@ -442,7 +443,7 @@
    "paragraphs": [
     [
      {
-      "text": "The Swiss firm Quantis conducted a life cycle assessment for UBQ, and it points to a benefit for the climate.",
+      "text": "According to UBQ, the Swiss firm Quantis conducted a life cycle assessment for it, and it points to a benefit for the climate.",
       "claims": [
        "c71"
       ]
@@ -454,7 +455,7 @@
       ]
      },
      {
-      "text": "According to the ERM summary, the cradle-to-gate carbon footprint (from raw materials to the factory gate) of UBQ pellets produced in Bergen op Zoom is minus 1.02 kg CO2eq per kg. The figure is based on projected design data, and the negative value results from temporary storage of biogenic carbon (minus 1.17 kg), which is released at the end of the product's life.",
+      "text": "According to the ERM summary, the cradle-to-gate carbon footprint (from raw materials to the factory gate) of UBQ tablets produced in Bergen op Zoom is minus 1.02 kg CO2eq per kg. The figure is based on projected design data, and the negative value results from temporary storage of biogenic carbon (minus 1.17 kg), which is released at the end of the product's life.",
       "claims": [
        "c73"
       ]
@@ -480,7 +481,7 @@
       ]
      },
      {
-      "text": "In 2023 UBQ was included in Time magazine's list of the best inventions.",
+      "text": "According to a UBQ announcement, in 2023 the company was included in Time magazine's list of the best inventions.",
       "claims": [
        "c90"
       ]
@@ -671,7 +672,7 @@
      ]
     },
     {
-     "says": "Every kilogram of UBQ pellets produced in Bergen op Zoom diverts 1.5 kilograms of waste from landfill and incineration.",
+     "says": "Every kilogram of UBQ tablets produced in Bergen op Zoom diverts 1.5 kilograms of waste from landfill and incineration.",
      "claims": [
       "c92"
      ]
@@ -773,7 +774,7 @@
      ]
     },
     {
-     "says": "UBQ (based on the ERM study): up to 7.6 kg CO2eq avoided per kg of material, over 20 years",
+     "says": "UBQ (the company's own estimate): up to 7.6 kg CO2eq avoided per kg of material, over 20 years",
      "claims": [
       "c-aud-20261127-5"
      ]
@@ -1033,7 +1034,7 @@
    "text": "לפי ג'רוזלם פוסט, UBQ התקשרה עם ארקוס דוראדוס, זכיינית מקדונלד'ס הגדולה בעולם עם 2,200 מסעדות.",
    "source": "src11",
    "quote": "UBQ, the cleantech company, teamed up with Arcos Dorados, the world's largest McDonald's franchise, which runs 2,200 restaurants.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 26"
   },
   {
@@ -1336,7 +1337,7 @@
    "id": "c68",
    "text": "לפי ג'רוזלם פוסט, המתקן בברחן אופ זום בהולנד אמור לפעול ב-2023.",
    "source": "src13",
-   "quote": "is located in the Dutch city of Bergen op Zoom, in the Brabant province. It is expected to produce up to 80,000 tons of UBQ per year, diverting 104,600 metric tons of annual waste.",
+   "quote": "The new facility, which will become operational in 2023, is located in the Dutch city of Bergen op Zoom",
    "status": "confirmed",
    "locator": "שורה 7"
   },
@@ -1458,7 +1459,7 @@
   },
   {
    "id": "c-aud-20261127-5",
-   "text": "UBQ (לפי מחקר ERM): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
+   "text": "UBQ (הערכה של החברה עצמה): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
    "source": "src20",
    "quote": "as much as 7.6kg of CO2 equivalent emissions per kg of UBQ used in a 20-year horizon",
    "locator": "audit 2026-11-27",
@@ -1500,6 +1501,27 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to Recycling Today, UBQ began a partnership with Arcos Dorados, which UBQ calls the world's largest independent McDonald's franchisee and which, as of the article's publication, ran more than 2,200 restaurants.",
+   "source": "src-fix-1",
+   "quote": "The new trays represent what UBQ calls the first step in a partnership between Arcos Dorados and UBQ Materials.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "According to Recycling Today, UBQ began a partnership with Arcos Dorados, which UBQ calls the world's largest independent McDonald's franchisee and which, as of the article's publication, ran more than 2,200 restaurants.",
+   "source": "src-fix-1",
+   "quote": "UBQ says São Paulo-based Arcos Dorados, which it calls the largest independent McDonald's franchise in the world",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "According to Recycling Today, UBQ began a partnership with Arcos Dorados, which UBQ calls the world's largest independent McDonald's franchisee and which, as of the article's publication, ran more than 2,200 restaurants.",
+   "source": "src-fix-1",
+   "quote": "Overall, Arcos Dorados has more than 2,200 locations in some 20 countries and territories.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1601,19 +1623,19 @@
   },
   {
    "id": "src18",
-   "label": "UBQ Materials: UBQ Materials Named to Time’s List of The Best Inventions Of 2023",
+   "label": "UBQ Materials, company press release on its own site: UBQ Materials Named to Time’s List of The Best Inventions Of 2023",
    "url": "https://www.ubqmaterials.com/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023/",
    "kind": "official"
   },
   {
    "id": "src19",
-   "label": "UBQ Materials: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials",
+   "label": "UBQ Materials, company blog post: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials",
    "url": "https://www.ubqmaterials.com/iso-14001/",
    "kind": "official"
   },
   {
    "id": "src20",
-   "label": "UBQ Materials: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025",
+   "label": "UBQ Materials, company blog post: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025",
    "url": "https://www.ubqmaterials.com/how-ubq-is-reshaping-sustainability-and-whats-next-for-2025/",
    "kind": "official"
   },
@@ -1644,6 +1666,12 @@
    "url": "https://www.weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics/",
    "kind": "organisation",
    "date": "2026-11-29"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Recycling Today, article on UBQ-material McDonald's trays in Brazil",
+   "url": "https://www.recyclingtoday.com/news/ubq-recycled-plastic-trays-mcdonalds-brazil",
+   "kind": "press"
   }
  ],
  "media": [
@@ -2081,9 +2109,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 95,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 17
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 17,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ubq-materials-household-waste-thermoplastics",

@@ -14,7 +14,7 @@
    ]
   },
   {
-   "text": "הוא הכליא שני זנים קיימים של מלון מושק וקרא לפרי על שם בתו, גליה.",
+   "text": "לפי אוניברסיטת פלורידה, הוא הכליא שני זנים קיימים של מלון מושק וקרא לפרי על שם בתו, גליה.",
    "claims": [
     "c1"
    ]
@@ -33,9 +33,10 @@
  "glance": [
   {
    "label": "מי",
-   "value": "צבי כרכי, ראש תוכנית ההשבחה של הדלועיים בארגון המחקר החקלאי (בדימוס)",
+   "value": "צבי כרכי ז\"ל, לשעבר ראש תוכנית ההשבחה של הדלועיים בארגון המחקר החקלאי",
    "claims": [
-    "c4"
+    "c4",
+    "c2"
    ]
   },
   {
@@ -464,9 +465,9 @@
  "sources": [
   {
    "id": "src1",
-   "label": "University of Florida IFAS, 20.2.2002",
+   "label": "אוניברסיטת פלורידה (IFAS): הודעה לעיתונות של האוניברסיטה מ-20.2.2002, שפורסמה מחדש בבלוג החדשות שלה",
    "url": "https://blogs.ifas.ufl.edu/news/2002/02/20/uf-develops-method-to-grow-exotic-galia-muskmelons",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src2",
@@ -634,9 +635,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 34,
    "first_round_contradicted": 0,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "zvi-karchi-galia-melon",

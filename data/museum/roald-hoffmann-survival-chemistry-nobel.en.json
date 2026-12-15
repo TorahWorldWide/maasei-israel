@@ -501,7 +501,7 @@
       ]
      },
      {
-      "text": "According to the Institute, he has published more than 450 scientific articles and holds more than 25 honorary degrees.",
+      "text": "According to the Institute, as of 2026 he had published more than 450 scientific articles and held more than 25 honorary degrees.",
       "claims": [
        "c52",
        "c51"
@@ -772,6 +772,24 @@
      "says": "Encyclopaedia Judaica: Soviet forces re-entered Złoczów on 13 July 1944",
      "claims": [
       "c-aud-20261127-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "How many Jews were killed in the July 1941 pogrom in Złoczów?",
+   "versions": [
+    {
+     "says": "The question in the interview with Hoffmann: 3,000 local Jews",
+     "claims": [
+      "c74"
+     ]
+    },
+    {
+     "says": "Encyclopaedia Judaica: 3,500 Jews in the city's fortress",
+     "claims": [
+      "c-fix-1"
      ]
     }
    ]
@@ -1397,6 +1415,14 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי האנציקלופדיה יודאיקה, בפוגרום ביולי 1941 נהרגו 3,500 יהודים במצודת העיר זלוצ'וב.",
+   "source": "src9002",
+   "quote": "Two days later, in a pogrom perpetrated by Ukrainians, with the sanction of the German authorities, 3,500 Jews were killed in the city's fortress.",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
   }
  ],
  "sources": [
@@ -1925,7 +1951,7 @@
    "credit": "Tomwsulcer",
    "licence": "CC0",
    "hosting": "hotlink",
-   "caption": "Avenues of Cornell University's agricultural campus in Ithaca, photographed in April 2012.",
+   "caption": "Avenues of Cornell University's agricultural campus in Ithaca.",
    "illustrates": [],
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "date": "2011-04-10",
@@ -1993,9 +2019,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 90,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "roald-hoffmann-survival-chemistry-nobel",

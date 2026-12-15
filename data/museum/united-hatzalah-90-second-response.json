@@ -37,7 +37,7 @@
    ]
   },
   {
-   "text": "לפי הארגון, מענה החירום ניתן בחינם לכל תושבי ישראל: יהודים, נוצרים, מוסלמים ודרוזים.",
+   "text": "לפי הארגון, מענה החירום ניתן תמיד בחינם, והשירות פתוח לכל אדם בלי הבדל דת, מוצא או לאום.",
    "claims": [
     "c9",
     "c13"
@@ -74,12 +74,12 @@
    "label": "איפה",
    "value": "בכל ישראל",
    "claims": [
-    "c9"
+    "c4"
    ]
   },
   {
    "label": "מתנדבים",
-   "value": "יותר מ-8,600, לפי האתר",
+   "value": "יותר מ-8,600 נכון ל-2026, לפי האתר",
    "claims": [
     "c2"
    ]
@@ -93,9 +93,9 @@
   },
   {
    "label": "הכרה",
-   "value": "פרס הנשיא מידי שמעון פרס",
+   "value": "פרס הנשיא להתנדבות, לפי Jewish Press",
    "claims": [
-    "c37"
+    "c77"
    ]
   }
  ],
@@ -107,7 +107,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, ביר היה עד לפיגוע הטרור הראשון שלו כשהיה עדיין ילד.",
+      "text": "לפי אתר הארגון, ביר היה עד לפיגוע טרור כשהיה עדיין ילד.",
       "claims": [
        "c16"
       ]
@@ -141,13 +141,13 @@
     ],
     [
      {
-      "text": "לפי אשוקה, הפקקים בישראל כמעט לא מאפשרים לרכב חירום לנסוע מהר.",
+      "text": "לפי פרופיל של אשוקה מ-2013, הפקקים בישראל כמעט לא אפשרו לרכב חירום לנסוע מהר.",
       "claims": [
        "c40"
       ]
      },
      {
-      "text": "עוד לפי אשוקה, אין בישראל מערכת מרכזית לקריאות חירום.",
+      "text": "עוד לפי אותו פרופיל, באותה עת לא הייתה בישראל מערכת מרכזית לקריאות חירום.",
       "claims": [
        "c38"
       ]
@@ -167,12 +167,6 @@
    "kind": "story",
    "paragraphs": [
     [
-     {
-      "text": "לפי אתר הארגון, ביר הוא אחד מ-15 מייסדי \"הצלה ירושלים\", ששמה הוחלף לימים ל\"הצלה ישראל\".",
-      "claims": [
-       "c17"
-      ]
-     },
      {
       "text": "ביר סיפר שהכול התחיל מ-15 מתנדבים ורעיון אחד: להגיב לקריאות חירום.",
       "claims": [
@@ -234,21 +228,15 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, ברגע שמגיעה קריאה, מערכת הזימון מזהה את המתנדבים הקרובים ביותר ומזניקה אותם.",
+      "text": "לפי אתר הארגון, ברגע שמגיעה קריאה, מערכת זימון מבוססת GPS מזהה מיד את המתנדב המיומן הקרוב ביותר ומתריעה לו.",
       "claims": [
        "c8"
-      ]
-     },
-     {
-      "text": "כל מי שמוזנק הוא מתנדב שלא מקבל על כך תשלום.",
-      "claims": [
-       "c33"
       ]
      }
     ],
     [
      {
-      "text": "לפי אתר הארגון, ביר הכניס לשימוש את ה\"אמבוסייקל\" (ambucycle), אופנוע מצויד בציוד רפואי, שמתנדבים הפזורים ברחבי הארץ יכולים להשתמש בו גם לצרכיהם היומיומיים.",
+      "text": "לפי אתר הארגון, ביר הכניס לשימוש את ה\"אמבוסייקל\" (ambucycle), אופנוע שמשמש כאמבולנס.",
       "claims": [
        "c35"
       ]
@@ -268,13 +256,13 @@
       ]
      },
      {
-      "text": "לפי אתר הארגון, הארגון רשום ומוסמך במשרד הבריאות כגוף מענה רפואי לשעת חירום.",
+      "text": "לפי אתר הארגון, איחוד הצלה מוסמך על ידי משרד הבריאות.",
       "claims": [
        "c29"
       ]
      },
      {
-      "text": "עוד לפי האתר, ביר הקים יחידת פסיכוטראומה, שנותנת מענה נפשי מיידי אחרי אירועים טראומטיים.",
+      "text": "עוד לפי האתר, ביר היה חלוץ של עזרה ראשונה נפשית כחלק ממענה החירום.",
       "claims": [
        "c36"
       ]
@@ -295,7 +283,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, היעד הוא להגיע לכל מטופל תוך 90 שניות כשכל רגע חשוב: בהתקף לב, בשבץ, בהלם אנפילקטי, בחנק או בדימום.",
+      "text": "לפי אתר הארגון, היעד הוא להגיע לכל מטופל תוך 90 שניות במקרי חירום שבהם הזמן קריטי, כמו התקף לב, שבץ וחנק.",
       "claims": [
        "c5"
       ]
@@ -315,7 +303,7 @@
     ],
     [
      {
-      "text": "לפי עמוד האודות של הארגון, הוא מגיב ל-2,000 מקרי חירום רפואיים ביום, ולעיתים קרובות מגיע בתוך דקות, עם יעד של 90 שניות.",
+      "text": "לפי עמוד האודות של הארגון, נכון ל-2026 הוא מגיב ל-2,000 מקרי חירום רפואיים ביום, ולעיתים קרובות מגיע בתוך דקות, עם יעד של 90 שניות.",
       "claims": [
        "c3"
       ]
@@ -358,7 +346,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, איחוד הצלה נותן טיפול רפואי חירום לכל אדם בישראל, בלי תשלום.",
+      "text": "לפי אתר הארגון, מענה החירום הרפואי של איחוד הצלה ניתן תמיד בחינם למטופלים.",
       "claims": [
        "c9"
       ]
@@ -384,14 +372,13 @@
       ]
      },
      {
-      "text": "לפי אתר הארגון, ב-2023 רשם הארגון תמיכה של 144 מיליון דולר (533 מיליון ש\"ח), ומתוכה 2.6 מיליון דולר (9.5 מיליון ש\"ח) מהממשלה ומהרשויות.",
+      "text": "לפי אתר הארגון, ב-2023 רשם הארגון תמיכה כוללת של 144 מיליון דולר (533 מיליון ש\"ח).",
       "claims": [
-       "c23",
-       "c24"
+       "c23"
       ]
      },
      {
-      "text": "לפי אתר הארגון, המסתמך על Charity Navigator ועל טופסי 990 שהגישה Friends of United Hatzalah עד סוף 2024, מעל 85% מההוצאות של Friends of United Hatzalah בשלוש השנים האחרונות הלכו לפעילות של הצלת חיים.",
+      "text": "לפי אתר הארגון בדצמבר 2026, יותר מ-85% מההוצאות בשלוש השנים האחרונות הלכו ישירות לפעילות של הצלת חיים.",
       "claims": [
        "c26"
       ]
@@ -410,21 +397,15 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, ב-7 באוקטובר עזבו יותר מ-1,500 מתנדבים את משפחותיהם ומיהרו לאזורים שהותקפו.",
+      "text": "לפי אתר הארגון, ב-7 באוקטובר נכנסו יותר מ-1,500 מתנדבים של איחוד הצלה לעוטף עזה ולקהילות שנפגעו, תחת אש.",
       "claims": [
        "c19"
-      ]
-     },
-     {
-      "text": "נהלים רשמיים הגבילו את הכניסה למקומות מסוימים, ובכל זאת המתנדבים נכנסו כדי להציל חיים.",
-      "claims": [
-       "c22"
       ]
      }
     ],
     [
      {
-      "text": "לפי האתר, ביום הזה ובימים שאחריו טיפלו המתנדבים ביותר מ-3,000 נפגעים.",
+      "text": "לפי האתר, המתנדבים טיפלו באלפי נפגעים, לצד כוחות חירום אחרים.",
       "claims": [
        "c20"
       ]
@@ -438,7 +419,7 @@
     ],
     [
      {
-      "text": "לפי אתר הארגון, צוותי מתנדבים יצאו גם לאסונות בחו\"ל: למלחמה באוקראינה, לרעידות האדמה בטורקיה ובמרוקו, לנפאל ולפוארטו ריקו.",
+      "text": "לפי אתר הארגון, צוותי מתנדבים יצאו גם למשברים בחו\"ל: למלחמה באוקראינה ולרעידות האדמה בטורקיה ובמרוקו.",
       "claims": [
        "c34"
       ]
@@ -471,13 +452,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי אתר הארגון, ביר זכה בפרסים רבים, ובהם יזם חברתי השנה בישראל ופרס הנשיא מידי הנשיא שמעון פרס.",
-      "claims": [
-       "c37"
-      ]
-     },
-     {
-      "text": "לפי Jewish Press, הוא נבחר גם למנהיג גלובלי צעיר של הפורום הכלכלי העולמי.",
+      "text": "לפי Jewish Press, ביר זכה בפרסים רבים, ובהם מנהיג גלובלי צעיר של הפורום הכלכלי העולמי ופרס הנשיא להתנדבות בישראל.",
       "claims": [
        "c77"
       ]
@@ -517,7 +492,7 @@
       ]
      },
      {
-      "text": "לפי אתר הארגון, המנכ\"ל היום הוא פרופ' אהוד דוידסון.",
+      "text": "לפי אתר הארגון, פרופ' אהוד דוידסון מכהן כמנכ\"ל מאז אוגוסט 2024.",
       "claims": [
        "c28"
       ]
@@ -538,7 +513,7 @@
    "paragraphs": [
     [
      {
-      "text": "הארגון כותב באתר שלו שעדיין לא הגיע ל-90 שניות בכל מקום, ושבחלק מהאזורים הוא קרוב ליעד.",
+      "text": "הארגון כותב באתר שלו שעדיין לא הגיע ל-90 שניות בכל מקום: יש אזורים שקרובים ליעד, ואחרים עדיין רחוקים ממנו.",
       "claims": [
        "c6"
       ]
@@ -550,7 +525,7 @@
       ]
      },
      {
-      "text": "לפי אשוקה, מד\"א זמין ברוב הערים, אבל באזורים כפריים נשארים פערים בשירות.",
+      "text": "לפי אשוקה, ב-2013 היה מד\"א זמין ברוב הערים, אבל באזורים כפריים נשארו פערים בשירות.",
       "claims": [
        "c39"
       ]
@@ -558,25 +533,25 @@
     ],
     [
      {
-      "text": "לפי אתר הארגון, כשביר איחד את קבוצות ההצלה ב-2006, חלק מהן בחרו לא להצטרף.",
+      "text": "לפי אתר הארגון, כשאיחוד הצלה נוסד ב-2006 הוא איחד את רוב קבוצות ההצלה המקומיות בישראל, אבל לא את כולן.",
       "claims": [
        "c18"
       ]
      },
      {
-      "text": "איחוד הצלה ביקש מהממשלה לאפשר שיתוף מלא ומיידי של כל קריאות החירום בין כל ארגוני ההצלה.",
+      "text": "עוד לפי האתר, איחוד הצלה הציע חקיקה שתאפשר שיתוף מיידי של כל קריאת חירום בישראל.",
       "claims": [
        "c31"
       ]
      },
      {
-      "text": "הארגון גם הציע חוק למספר חירום ארצי אחד, כמו 911 בארה\"ב.",
+      "text": "הארגון גם הציע מספר חירום ארצי אחד, כמו 911 בארה\"ב, שיתאם בין כל כוחות ההצלה.",
       "claims": [
        "c32"
       ]
      },
      {
-      "text": "לפי האתר, איחוד הצלה ומד\"א בדרך כלל משלימים זה את זה.",
+      "text": "לפי האתר, איחוד הצלה ומד\"א עובדים יחד כל הזמן בשטח, ורבים מחובשי מד\"א הם גם מתנדבי איחוד הצלה.",
       "claims": [
        "c30"
       ]
@@ -632,12 +607,6 @@
      "claims": [
       "c49"
      ]
-    },
-    {
-     "says": "אתר הארגון: הארגון נבנה על מודל \"הצלה\" המוכר מקהילות יהודיות בעולם",
-     "claims": [
-      "c14"
-     ]
     }
    ]
   },
@@ -669,7 +638,7 @@
    ]
   },
   {
-   "text": "לפי אתר הארגון, איחוד הצלה ביקש מממשלת ישראל לאפשר שיתוף מיידי ומלא של כל קריאות החירום, ולא נמסר אם הבקשה התקבלה; הארגון גם הציע חקיקה להקמת מספר חירום ארצי אחד, ולפי האתר מערכת אחידה כזו עדיין לא הוקמה.",
+   "text": "לפי אתר הארגון, איחוד הצלה הציע חקיקה לשיתוף מיידי של כל קריאות החירום, וגם מספר חירום ארצי אחד; לפי האתר, מערכת כזו עדיין לא קיימת, ולא נמסר אם ההצעות יתקבלו.",
    "claims": [
     "c31",
     "c32"
@@ -679,9 +648,9 @@
  "claims": [
   {
    "id": "c16",
-   "text": "לפי אתר הארגון, אלי ביר נולד בישראל להורים אמריקנים, ובגיל צעיר היה עד לפיגוע הטרור הראשון שלו.",
+   "text": "לפי אתר הארגון, ביר היה עד לפיגוע טרור כשהיה עדיין ילד.",
    "source": "src1",
-   "quote": "Eli was born in Israel to American parents, and at a young age, he witnessed his first terror attack.",
+   "quote": "Born in Israel to American parents, Eli witnessed a terror attack as a child",
    "status": "confirmed",
    "locator": "שורה 55"
   },
@@ -689,7 +658,7 @@
    "id": "c15",
    "text": "לפי אתר הארגון, אלי ביר הקים את איחוד הצלה ישראל ב-2006 והוא משמש כיום מייסד הארגון.",
    "source": "src1",
-   "quote": "Eli founded United Hatzalah Israel in 2006 and currently serves as Founder",
+   "quote": "Eli Beer founded United Hatzalah of Israel in 2006 by uniting the country's separate local Hatzalah organizations.",
    "status": "confirmed",
    "locator": "שורה 54"
   },
@@ -697,7 +666,7 @@
    "id": "c1",
    "text": "לפי האתר הרשמי של איחוד הצלה, הארגון הוא שירות הרפואה החירום ההתנדבותי העצמאי והלא-רווחי הגדול ביותר בישראל, המטפל בכל נזקק בחינם.",
    "source": "src1",
-   "quote": "United Hatzalah is Israel’s largest independent, non-profit volunteer emergency medical service that serves anyone in need of care, entirely for free.",
+   "quote": "United Hatzalah is Israel's largest independent, nonprofit volunteer emergency medical service",
    "status": "confirmed",
    "locator": "שורה 5"
   },
@@ -711,9 +680,9 @@
   },
   {
    "id": "c18",
-   "text": "לפי אתר הארגון, כשביר הקים ב-2006 את איחוד הצלה באיחוד קבוצות הצלה מקומיות, חלקן בחרו שלא להצטרף לארגון הארצי החדש.",
+   "text": "לפי אתר הארגון, כשאיחוד הצלה נוסד ב-2006 הוא איחד את רוב קבוצות ההצלה המקומיות בישראל, אבל לא את כולן.",
    "source": "src1",
-   "quote": "When Eli Beer founded United Hatzalah of Israel in 2006 by uniting the local Hatzalah groups across Israel, some chose not to join the new national organization.",
+   "quote": "United Hatzalah of Israel, founded in 2006, united most of the country's independent local Hatzalah groups",
    "status": "confirmed",
    "locator": "שורה 86"
   },
@@ -721,47 +690,47 @@
    "id": "c14",
    "text": "לפי אתר הארגון, איחוד הצלה הוקם על בסיס הערך היהודי של קדושת החיים ועל מודל \"הצלה\" המוכר הפועל בקהילות יהודיות בעולם.",
    "source": "src1",
-   "quote": "United Hatzalah was established based on the Jewish value of the sanctity of life and on the well-known Hatzalah model, working within larger Jewish communities around the world.",
+   "quote": "United Hatzalah was founded on the Jewish value of the sanctity of life",
    "status": "confirmed",
    "locator": "שורה 89"
   },
   {
    "id": "c8",
-   "text": "לפי אתר הארגון, מערכת הזימון מזהה מיד את המתנדבים הקרובים ביותר לאירוע ומזניקה אותם.",
+   "text": "לפי אתר הארגון, ברגע שמגיעה קריאה, מערכת זימון מבוססת GPS מזהה מיד את המתנדב המיומן הקרוב ביותר ומתריעה לו.",
    "source": "src1",
-   "quote": "our dispatch system immediately identifies the volunteers closest to the incident and dispatches them to respond.",
+   "quote": "A GPS-based dispatch system instantly identifies and alerts the nearest trained responder the moment a call comes in.",
    "status": "confirmed",
    "locator": "שורה 9"
   },
   {
    "id": "c35",
-   "text": "לפי אתר הארגון, ביר הנהיג את ה\"אמבולייק\", אופנוע עם ציוד רפואי, שמתנדבים פזורים ברחבי הארץ משתמשים בו גם לצרכיהם היומיומיים.",
+   "text": "לפי אתר הארגון, ביר הכניס לשימוש את ה\"אמבוסייקל\" (ambucycle), אופנוע שמשמש כאמבולנס.",
    "source": "src1",
-   "quote": "These are used by volunteers who are dispersed throughout the country and can use the ambucycles for their daily needs",
+   "quote": "A volunteer medic since age 15, he introduced the \"ambucycle\" – a motorcycle ambulance",
    "status": "confirmed",
    "locator": "שורה 57"
   },
   {
    "id": "c5",
-   "text": "לפי אתר הארגון, מטרת איחוד הצלה היא להגיע לכל מטופל תוך 90 שניות מהקריאה במקרים שבהם הזמן קריטי, כמו התקף לב, שבץ, הלם אנפילקטי, חנק או דימום.",
+   "text": "לפי אתר הארגון, היעד הוא להגיע לכל מטופל תוך 90 שניות במקרי חירום שבהם הזמן קריטי, כמו התקף לב, שבץ וחנק.",
    "source": "src1",
-   "quote": "Our goal is to reach every patient within 90 seconds of a call where time is of the essence to save lives from a heart attack, stroke, anaphylactic shock, choking or bleeding.",
+   "quote": "United Hatzalah's goal is to reach every patient within 90 seconds for time-critical emergencies like heart attacks",
    "status": "confirmed",
    "locator": "שורה 10"
   },
   {
    "id": "c9",
-   "text": "לפי אתר הארגון, איחוד הצלה מעניק טיפול רפואי חירום לכל אדם בישראל, ללא תשלום.",
+   "text": "לפי אתר הארגון, מענה החירום הרפואי של איחוד הצלה ניתן תמיד בחינם למטופלים.",
    "source": "src1",
-   "quote": "United Hatzalah provides emergency medical care to everyone and anyone in Israel, entirely free of charge.",
+   "quote": "United Hatzalah's emergency medical response is always free of charge to patients.",
    "status": "confirmed",
    "locator": "שורה 17"
   },
   {
    "id": "c13",
-   "text": "לפי אתר הארגון, איחוד הצלה משרת את כל תושבי ישראל, ובהם יהודים, נוצרים, מוסלמים ודרוזים.",
+   "text": "לפי הארגון, מענה החירום ניתן תמיד בחינם, והשירות פתוח לכל אדם בלי הבדל דת, מוצא או לאום.",
    "source": "src1",
-   "quote": "We proudly serve all people in Israel, including Jews, Christians, Muslims, Druze, and others.",
+   "quote": "Services are open to everyone regardless of religion, ethnicity, or nationality.",
    "status": "confirmed",
    "locator": "שורה 7"
   },
@@ -769,7 +738,7 @@
    "id": "c2",
    "text": "לפי אתר הארגון (בגרסתו העדכנית), לאיחוד הצלה יותר מ-8,600 מתנדבים מוכשרים ברחבי ישראל ורשת של למעלה מ-1,800 כלי רכב לשעת חירום.",
    "source": "src1",
-   "quote": "United Hatzalah has more than 8,600 trained volunteers across Israel, supported by a national network of over 1,800 emergency vehicles",
+   "quote": "United Hatzalah operates with more than 8,600 trained volunteers",
    "status": "confirmed",
    "locator": "שורה 13"
   },
@@ -778,7 +747,7 @@
    "text": "לפי אתר הארגון, ביר זכה בפרסים רבים, ובהם יזם חברתי השנה בישראל ופרס הנשיא מידי הנשיא שמעון פרס.",
    "source": "src1",
    "quote": "He has received numerous awards, including Social Entrepreneur of the Year in Israel and the Israel President’s Prize from President Shimon Peres",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 59"
   },
   {
@@ -826,7 +795,7 @@
    "text": "לפי אתר הארגון, ביר הוא אחד מ-15 מייסדי \"הצלה ירושלים\", שהוחלפה לימים לשם \"הצלה ישראל\".",
    "source": "src1",
    "quote": "Eli Beer is one of the 15 founders of Hatzalah Jerusalem, which was later renamed Hatzalah Israel.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 53"
   },
   {
@@ -874,7 +843,7 @@
    "text": "לפי אתר הארגון, כל מגיב שמוזנק לחירום מטעם איחוד הצלה הוא מתנדב שאינו מקבל תגמול.",
    "source": "src1",
    "quote": "Every United Hatzalah responder who is dispatched to respond to an emergency is a volunteer who is trained by United Hatzalah and does not receive any compensation",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 69"
   },
   {
@@ -895,17 +864,17 @@
   },
   {
    "id": "c29",
-   "text": "לפי אתר הארגון, איחוד הצלה רשום ומוסמך על ידי משרד הבריאות כגוף מענה רפואי חירום.",
+   "text": "לפי אתר הארגון, איחוד הצלה מוסמך על ידי משרד הבריאות.",
    "source": "src1",
-   "quote": "United Hatzalah is registered and certified by the Ministry of Health as an emergency medical response agency",
+   "quote": "Magen David Adom (MDA) is Israel's national ambulance service; United Hatzalah is a Ministry of Health-certified",
    "status": "confirmed",
    "locator": "שורה 72"
   },
   {
    "id": "c36",
-   "text": "לפי אתר הארגון, ביר היה הראשון ליישם מענה נפשי מיידי של מגיבים ראשונים אחרי אירועים טראומטיים, והקים את יחידת הפסיכוטראומה.",
+   "text": "עוד לפי האתר, ביר היה חלוץ של עזרה ראשונה נפשית כחלק ממענה החירום.",
    "source": "src1",
-   "quote": "He was also the first to implement the concept of first responders providing immediate psychological support after traumatic incidents, founding the Psychotrauma Unit.",
+   "quote": "and pioneered psychological first aid as part of emergency response.",
    "status": "confirmed",
    "locator": "שורה 58"
   },
@@ -991,9 +960,9 @@
   },
   {
    "id": "c23",
-   "text": "לפי אתר הארגון, ב-2023 רשם איחוד הצלה ישראל תמיכה בסך 144 מיליון דולר (533 מיליון ש\"ח) לפי תקני חשבונאות ישראליים.",
+   "text": "לפי אתר הארגון, ב-2023 רשם הארגון תמיכה כוללת של 144 מיליון דולר (533 מיליון ש\"ח).",
    "source": "src1",
-   "quote": "In 2023, United Hatzalah Israel (the operating organization on the ground) recorded $144M (533M ILS) of support under Israeli accounting standards.",
+   "quote": "In 2023, United Hatzalah Israel recorded $144M (533M ILS) in total support under Israeli accounting standards",
    "status": "confirmed",
    "locator": "שורה 26"
   },
@@ -1002,22 +971,22 @@
    "text": "לפי אתר הארגון, התמיכה הממשלתית והעירונית בארגון ב-2023 הסתכמה ב-2.6 מיליון דולר (9.5 מיליון ש\"ח).",
    "source": "src1",
    "quote": "government and municipal support ($2.6M / 9.5M ILS in 2023)",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 28"
   },
   {
    "id": "c26",
-   "text": "לפי אתר הארגון ודיווחי Charity Navigator, מעל 85% מההוצאות של Friends of United Hatzalah בשלוש השנים עד סוף 2024 הוקדשו לפעילות מצילת חיים.",
+   "text": "לפי אתר הארגון בדצמבר 2026, יותר מ-85% מההוצאות בשלוש השנים האחרונות הלכו ישירות לפעילות של הצלת חיים.",
    "source": "src1",
-   "quote": "our program expense ratio shows that over 85% of our spending over the past three years has supported supported lifesaving operations",
+   "quote": "Over the past three years, more than 85% of spending has gone directly to lifesaving operations.",
    "status": "confirmed",
    "locator": "שורה 32"
   },
   {
    "id": "c19",
-   "text": "לפי אתר הארגון, ב-7 באוקטובר יותר מ-1,500 מתנדבי איחוד הצלה עזבו את משפחותיהם ומיהרו לאזורים שהותקפו.",
+   "text": "לפי אתר הארגון, ב-7 באוקטובר נכנסו יותר מ-1,500 מתנדבים של איחוד הצלה לעוטף עזה ולקהילות שנפגעו, תחת אש.",
    "source": "src1",
-   "quote": "On October 7th, over 1,500 United Hatzalah volunteers left their families and rushed to the areas under attack.",
+   "quote": "Over 1,500 United Hatzalah volunteers entered the Gaza envelope and affected communities under fire on October 7th",
    "status": "confirmed",
    "locator": "שורה 75"
   },
@@ -1026,14 +995,14 @@
    "text": "לפי אתר הארגון, נהלים רשמיים הגבילו כניסה למקומות מסוימים ב-7 באוקטובר, ובכל זאת מתנדבי איחוד הצלה נכנסו כדי להציל חיים.",
    "source": "src1",
    "quote": "While official protocols restricted entry into certain locations, UH volunteers felt compelled to act and selflessly went in to save lives.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 76"
   },
   {
    "id": "c20",
-   "text": "לפי אתר הארגון, מתנדבי איחוד הצלה טיפלו ביותר מ-3,000 נפגעים ב-7 באוקטובר ובימים שאחריו.",
+   "text": "לפי האתר, המתנדבים טיפלו באלפי נפגעים, לצד כוחות חירום אחרים.",
    "source": "src1",
-   "quote": "treating over 3,000 victims on that day and in the days that followed",
+   "quote": "treating thousands of victims alongside other emergency responders.",
    "status": "confirmed",
    "locator": "שורה 56"
   },
@@ -1041,15 +1010,15 @@
    "id": "c21",
    "text": "לפי אתר הארגון, שני מתנדבי איחוד הצלה נהרגו בעת שטיפלו בנפגעים ב-7 באוקטובר.",
    "source": "src1",
-   "quote": "2 United Hatzalah volunteers were killed while treating victims",
+   "quote": "Two volunteers, Awad Darawshy and Dolev Yehoud, were killed while treating patients that day.",
    "status": "confirmed",
    "locator": "שורה 77"
   },
   {
    "id": "c34",
-   "text": "לפי אתר הארגון, איחוד הצלה שלח צוותי מתנדבים לחו\"ל באסונות גדולים, ובהם המלחמה באוקראינה, רעידות האדמה בטורקיה ובמרוקו ואסונות בנפאל ובפוארטו ריקו.",
+   "text": "לפי אתר הארגון, צוותי מתנדבים יצאו גם למשברים בחו\"ל: למלחמה באוקראינה ולרעידות האדמה בטורקיה ובמרוקו.",
    "source": "src1",
-   "quote": "it has sent volunteer teams abroad during major crises, including the war in Ukraine, the earthquakes in Turkey and Morocco, and disasters in Nepal and Puerto Rico",
+   "quote": "it has sent volunteer teams abroad during major crises – including the war in Ukraine and earthquakes in Turkey",
    "status": "confirmed",
    "locator": "שורה 79"
   },
@@ -1105,7 +1074,7 @@
    "id": "c27",
    "text": "לפי אתר הארגון, קבוצת SFI העניקה לאיחוד הצלה את חותם מידות להצלחה בכל אחת משלוש השנים האחרונות.",
    "source": "src1",
-   "quote": "has given UH its Midot Seal of Effectiveness each of the last three years",
+   "quote": "The Midot Seal of Effectiveness, awarded by the SFI Group, has recognized United Hatzalah each of the last three years.",
    "status": "confirmed",
    "locator": "שורה 49"
   },
@@ -1119,17 +1088,17 @@
   },
   {
    "id": "c28",
-   "text": "לפי אתר הארגון, מנכ\"ל איחוד הצלה ישראל הוא פרופ' אהוד דוידסון.",
+   "text": "לפי אתר הארגון, פרופ' אהוד דוידסון מכהן כמנכ\"ל מאז אוגוסט 2024.",
    "source": "src1",
-   "quote": "The CEO of United Hatzalah Israel is Prof. Ehud Davidson.",
+   "quote": "Eli Beer is the Founder of United Hatzalah, and Prof. Ehud Davidson has served as CEO since August 2024.",
    "status": "confirmed",
    "locator": "שורה 52"
   },
   {
    "id": "c6",
-   "text": "הארגון מודה באתר שלו שהוא עדיין לא השיג זמן תגובה של 90 שניות בכל מקום, ושיש אזורים שבהם הוא קרוב ליעד.",
+   "text": "הארגון כותב באתר שלו שעדיין לא הגיע ל-90 שניות בכל מקום: יש אזורים שקרובים ליעד, ואחרים עדיין רחוקים ממנו.",
    "source": "src1",
-   "quote": "There are some areas where we are near to achieving our goal of consistent 90 second response time coverage.",
+   "quote": "Some areas are close to the 90-second goal, while others still lag well behind.",
    "status": "confirmed",
    "locator": "שורה 11"
   },
@@ -1137,7 +1106,7 @@
    "id": "c7",
    "text": "לפי אתר הארגון, זמני התגובה בפועל משתנים לפי מיקום, תנועה, צפיפות המתנדבים ליד המטופל וסוג החירום.",
    "source": "src1",
-   "quote": "Actual response times vary depending on location, traffic, density of a volunteer(s) near the patient and the type of emergency.",
+   "quote": "Actual response times vary by location, traffic, volunteer density, and emergency type.",
    "status": "confirmed",
    "locator": "שורה 10"
   },
@@ -1151,25 +1120,25 @@
   },
   {
    "id": "c31",
-   "text": "לפי אתר הארגון, איחוד הצלה ביקש מממשלת ישראל לאפשר שיתוף מיידי ומלא של כל קריאת חירום בין כל ארגוני ההצלה.",
+   "text": "עוד לפי האתר, איחוד הצלה הציע חקיקה שתאפשר שיתוף מיידי של כל קריאת חירום בישראל.",
    "source": "src1",
-   "quote": "United Hatzalah has requested that the Government of Israel allow every emergency call to be immediately and fully shared among every life-saving organization",
+   "quote": "United Hatzalah has proposed legislation allowing every emergency call to be shared instantly across all of Israel's",
    "status": "confirmed",
    "locator": "שורה 74"
   },
   {
    "id": "c32",
-   "text": "לפי אתר הארגון, איחוד הצלה הציע חקיקה להקמת מספר חירום ארצי יחיד, בדומה ל-911 בארה\"ב.",
+   "text": "הארגון גם הציע מספר חירום ארצי אחד, כמו 911 בארה\"ב, שיתאם בין כל כוחות ההצלה.",
    "source": "src1",
-   "quote": "United Hatzalah has proposed legislation to create a single national emergency number, similar to 911 in the United States",
+   "quote": "United Hatzalah has proposed a single national number, similar to 911 in the U.S., to coordinate all responders",
    "status": "confirmed",
    "locator": "שורה 87"
   },
   {
    "id": "c30",
-   "text": "לפי אתר הארגון, איחוד הצלה ומד\"א משלימים זה את זה בדרך כלל, ואיחוד הצלה מנצל את רשת המתנדבים, הצי והטכנולוגיה כדי להגיע ראשון לאירועים.",
+   "text": "לפי האתר, איחוד הצלה ומד\"א עובדים יחד כל הזמן בשטח, ורבים מחובשי מד\"א הם גם מתנדבי איחוד הצלה.",
    "source": "src1",
-   "quote": "The two organizations are generally complementary, as UH leverages its volunteer network, its fleet of vehicles and its proprietary technology to arrive at emergencies first.",
+   "quote": "The two organizations work together constantly in the field, and many MDA medics are also United Hatzalah volunteers.",
    "status": "confirmed",
    "locator": "שורה 73"
   },
@@ -1209,7 +1178,7 @@
    "id": "c-aud-20261128-1",
    "text": "אלי ביר נולד בישראל להורים אמריקנים, ולפי אתר הארגון הוא מייסד איחוד הצלה, שירות הרפואה החירום ההתנדבותי העצמאי הגדול בישראל.",
    "source": "src1",
-   "quote": "United Hatzalah is Israel’s largest independent, non-profit volunteer emergency medical service",
+   "quote": "United Hatzalah is Israel's largest independent, nonprofit volunteer emergency medical service",
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
@@ -1269,9 +1238,9 @@
   },
   {
    "id": "src8",
-   "label": "Jewish Link, הביוגרפיה הרשמית של אלי ביר",
+   "label": "Jewish Link, ידיעה של המערכת על צאת הביוגרפיה הרשמית של אלי ביר (באדיבות איחוד הצלה)",
    "url": "https://jewishlink.news/official-biography-of-eli-beer-founder-of-united-hatzalah-of-israel-to-be-released-march-16/",
-   "kind": "book"
+   "kind": "press"
   },
   {
    "id": "src9",
@@ -1780,14 +1749,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-27T21:28:30Z",
   "counts": {
-   "confirmed": 79,
+   "confirmed": 75,
    "not_confirmed": 0,
    "deleted_sentences": 13,
    "first_round_confirmed": 79,
    "first_round_contradicted": 4,
-   "first_round_unverifiable": 13
+   "first_round_unverifiable": 13,
+   "w1_fixed": 20
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 20,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "united-hatzalah-90-second-response",

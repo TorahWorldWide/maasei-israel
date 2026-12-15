@@ -1,1528 +1,1536 @@
 {
- "schema": "maasei-museum/1",
- "slug": "benjamini-hochberg-false-discovery-rate",
- "deed": "יואב בנימיני ויוסף הוכברג פיתחו שיטה שמסננת תגליות שווא במדע",
- "canonical_type": "idea-that-changed",
- "year": "1989",
- "title": "Yoav Benjamini and Yosef Hochberg presented the FDR, a method that filters out false discoveries in science",
- "trailer": [
-  {
-   "text": "Yoav Benjamini, who was born in Israel, is a professor emeritus in the Department of Statistics at Tel Aviv University and a recipient of the Israel Prize.",
-   "claims": [
-    "c55",
-    "c70",
-    "c71"
-   ]
-  },
-  {
-   "text": "Together with the late Prof. Yosef Hochberg, he first presented the false discovery rate (FDR), a new way to find as many true discoveries as possible while keeping the rate of errors among them in check.",
-   "claims": [
-    "c3"
-   ]
-  },
-  {
-   "text": "The paper was written at Tel Aviv University. At the time, it conflicted with the accepted criteria, and consequently its publication was delayed for years.",
-   "claims": [
-    "c21",
-    "c4"
-   ]
-  },
-  {
-   "text": "Today it is one of the most highly cited papers in the scientific world.",
-   "claims": [
-    "c5"
-   ]
-  },
-  {
-   "text": "In 2024 Benjamini and his former students, Daniel Yekutieli and Ruth Heller, won the Rousseeuw Prize for Statistics, worth one million dollars.",
-   "claims": [
-    "c1",
-    "c2",
-    "c52"
-   ]
-  }
- ],
- "hero_media": [
-  "m2",
-  "m1",
-  "m26"
- ],
- "glance": [
-  {
-   "label": "Developers",
-   "value": "Yoav Benjamini and Yosef Hochberg",
-   "claims": [
-    "c3"
-   ]
-  },
-  {
-   "label": "Where",
-   "value": "Tel Aviv University",
-   "claims": [
-    "c21"
-   ]
-  },
-  {
-   "label": "Published",
-   "value": "1995",
-   "claims": [
-    "c72",
-    "c73"
-   ]
-  },
-  {
-   "label": "Impact",
-   "value": "Among the most cited papers in science",
-   "claims": [
-    "c5"
-   ]
-  },
-  {
-   "label": "Recognition",
-   "value": "Israel Prize 2012, Rousseeuw Prize 2024",
-   "claims": [
-    "c74",
-    "c75",
-    "c76"
-   ]
-  }
- ],
- "stations": [
-  {
-   "id": "s1",
-   "title": "The problem: too many tests, too many \"discoveries\"",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to Benjamini, the idea was born from a need in medical research, in studies that examine large numbers of success parameters to evaluate new treatments.",
+  "schema": "maasei-museum/1",
+  "slug": "benjamini-hochberg-false-discovery-rate",
+  "deed": "יואב בנימיני ויוסף הוכברג פיתחו שיטה שמסננת תגליות שווא במדע",
+  "canonical_type": "idea-that-changed",
+  "year": "1989",
+  "title": "Yoav Benjamini and Yosef Hochberg presented the FDR, a method that filters out false discoveries in science",
+  "trailer": [
+    {
+      "text": "Yoav Benjamini, who was born in Israel, is a professor emeritus in the Department of Statistics at Tel Aviv University and a recipient of the Israel Prize.",
       "claims": [
-       "c8"
+        "c55",
+        "c70",
+        "c71"
       ]
-     },
-     {
-      "text": "According to the paper, studies that examined reports of comparative studies in major medical journals found that researchers overlook various kinds of multiplicity.",
+    },
+    {
+      "text": "Together with the late Prof. Yosef Hochberg, he first presented the false discovery rate (FDR), a new way to find as many true discoveries as possible while keeping the rate of errors among them in check.",
       "claims": [
-       "c24",
-       "c25"
+        "c3"
       ]
-     },
-     {
-      "text": "As a result, according to the paper, reporting tends to exaggerate differences between treatments.",
+    },
+    {
+      "text": "The paper was written at Tel Aviv University. At the time, it conflicted with the accepted criteria, and consequently its publication was delayed for years.",
       "claims": [
-       "c24"
+        "c21",
+        "c4"
       ]
-     }
-    ],
-    [
-     {
-      "text": "According to the paper, the common approach to the problem called for controlling the familywise error rate (FWER), and this approach has faults.",
+    },
+    {
+      "text": "As of 2024, it is one of the most highly cited papers in the scientific world.",
       "claims": [
-       "c22"
+        "c5"
       ]
-     },
-     {
-      "text": "The paper also gives an example from the world of medicines: screening of various chemicals for drug development.",
+    },
+    {
+      "text": "In 2024 Benjamini and his former students, Daniel Yekutieli and Ruth Heller, won the Rousseeuw Prize for Statistics, worth one million dollars.",
       "claims": [
-       "c29"
+        "c1",
+        "c2",
+        "c52"
       ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": []
-  },
-  {
-   "id": "s2",
-   "title": "The idea: controlling the rate of errors among the discoveries",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Benjamini and Hochberg first presented a new criterion, the false discovery rate (FDR).",
-      "claims": [
-       "c3"
-      ]
-     },
-     {
-      "text": "The idea is to control the expected proportion of errors among the rejected hypotheses.",
-      "claims": [
-       "c27",
-       "c23"
-      ]
-     },
-     {
-      "text": "They expressed the criterion mathematically and proposed a method for finding a maximum number of discoveries while maintaining a desirable FDR.",
-      "claims": [
-       "c3"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "They adopted the term after Soric (1989), who identified a rejected hypothesis with a \"statistical discovery\".",
-      "claims": [
-       "c28"
-      ]
-     },
-     {
-      "text": "The paper was written at Tel Aviv University in Israel.",
-      "claims": [
-       "c21"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m3"
-   ],
-   "disagreements": [
-    "d1"
-   ]
-  },
-  {
-   "id": "s3",
-   "title": "Years of waiting",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "The paper clashed with the criteria that prevailed at the time, and consequently its publication was delayed for years.",
-      "claims": [
-       "c4",
-       "c20"
-      ]
-     },
-     {
-      "text": "According to the Israel Prize committee's citation, the new approach met with suspicion in its early days.",
-      "claims": [
-       "c77"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "The paper reached the journal's editorial office in January 1993, and a revised version of it was submitted in March 1994.",
-      "claims": [
-       "c21"
-      ]
-     },
-     {
-      "text": "It was published in 1995.",
-      "claims": [
-       "c78"
-      ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": []
-  },
-  {
-   "id": "s4",
-   "title": "The test: heart patients and a simulation",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "As an example, the paper examines a randomized multicentre trial in 421 patients with acute myocardial infarction.",
-      "claims": [
-       "c30"
-      ]
-     },
-     {
-      "text": "The classic Bonferroni method, at level 0.05, rejected only three hypotheses.",
-      "claims": [
-       "c31"
-      ]
-     },
-     {
-      "text": "According to the paper, from the classical point of view it would not have been justified to declare a significant reduction in mortality.",
-      "claims": [
-       "c32"
-      ]
-     },
-     {
-      "text": "With the FDR method four hypotheses were rejected, among them the hypothesis about a reduction in mortality.",
-      "claims": [
-       "c33"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "The authors also tested the method in a large simulation.",
-      "claims": [
-       "c34"
-      ]
-     },
-     {
-      "text": "According to the results, the power of the method was uniformly larger than that of the other methods.",
-      "claims": [
-       "c35"
-      ]
-     },
-     {
-      "text": "As an example of a situation in which the advantage is especially large, the paper gives a test of 32 hypotheses, none of which is true, spread equally in four clusters between 1.25 and 5. In this configuration the power of Bonferroni was 0.42, and the new method raised it to 0.65.",
-      "claims": [
-       "c36"
-      ]
-     },
-     {
-      "text": "In some situations, up to half of the non-null hypotheses that Bonferroni did not reject were rejected by the FDR method.",
-      "claims": [
-       "c37"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Their conclusion: the cost of controlling multiplicity need not be large.",
-      "claims": [
-       "c38"
-      ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": []
-  },
-  {
-   "id": "s5",
-   "title": "What came of it",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Today the paper is one of the most highly cited papers in the scientific world.",
-      "claims": [
-       "c5"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to Benjamini, many fields share a need to scan enormous quantities of possible results and find real discoveries in mountains of data.",
-      "claims": [
-       "c10"
-      ]
-     },
-     {
-      "text": "The technology of microarrays, for example, enabled thousands of genes to be tested simultaneously.",
-      "claims": [
-       "c80"
-      ]
-     },
-     {
-      "text": "According to him, FDR methods are applied today in diverse fields, among them genomics.",
-      "claims": [
-       "c9",
-       "c69"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Benjamini writes that the results of studies gaining headlines often cannot be replicated by other researchers.",
-      "claims": [
-       "c53"
-      ]
-     },
-     {
-      "text": "According to him, part of the problem is statistical tools that fail to address the challenge of selective inference.",
-      "claims": [
-       "c54"
-      ]
-     },
-     {
-      "text": "His former students, Yekutieli and Heller, extended the method to genomics and neuroscience, and proposed ways to assess the reproducibility of findings.",
-      "claims": [
-       "c6",
-       "c7",
-       "c19"
-      ]
-     },
-     {
-      "text": "The Benjamini–Yekutieli procedure controls the false discovery rate even under arbitrary dependence assumptions.",
-      "claims": [
-       "c81"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m4"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s6",
-   "title": "Recognition: from the Israel Prize to the Rousseeuw Prize",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "In 2012 Benjamini won the Israel Prize in Economics and Statistics research.",
-      "claims": [
-       "c82",
-       "c83"
-      ]
-     },
-     {
-      "text": "He is also a recipient of the Karl Pearson Prize of the International Statistical Institute.",
-      "claims": [
-       "c55"
-      ]
-     },
-     {
-      "text": "In 2015 he was elected to the Israel Academy of Sciences and Humanities, and in 2020 to the National Academy of Sciences of the United States.",
-      "claims": [
-       "c84",
-       "c85"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In 2024 Benjamini, Yekutieli and Heller won the Rousseeuw Prize for Statistics.",
-      "claims": [
-       "c86",
-       "c87"
-      ]
-     },
-     {
-      "text": "The prize is awarded by the King Baudouin Foundation in Belgium, which appoints the international jury.",
-      "claims": [
-       "c1",
-       "c67"
-      ]
-     },
-     {
-      "text": "The prize was established in 2022 as an equivalent of the Nobel Prize, which does not include mathematical disciplines.",
-      "claims": [
-       "c2",
-       "c14"
-      ]
-     },
-     {
-      "text": "It includes a medal, a certificate and one million dollars.",
-      "claims": [
-       "c66"
-      ]
-     },
-     {
-      "text": "According to Benjamini, the prize was given for introducing the FDR with the late Hochberg and for the expansions with Yekutieli and Heller.",
-      "claims": [
-       "c52"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "The ceremony was held at the Catholic University of Leuven, where protests by students and faculty members called for a full academic boycott of Israeli universities.",
-      "claims": [
-       "c15"
-      ]
-     },
-     {
-      "text": "Outside the building, students distributed flyers calling for a comprehensive boycott.",
-      "claims": [
-       "c16"
-      ]
-     },
-     {
-      "text": "In his speech Benjamini called for preserving scientific collaborations, avoiding boycotts and protecting science from political interference.",
-      "claims": [
-       "c17"
-      ]
-     },
-     {
-      "text": "He also told of the brutal kidnapping and murder of Carmel Gat, a family friend.",
-      "claims": [
-       "c18"
-      ]
-     }
-    ]
-   ],
-   "media": [
+    }
+  ],
+  "hero_media": [
     "m2",
-    "m5",
-    "m16",
-    "m17"
-   ],
-   "disagreements": [
-    "d2"
-   ]
-  },
-  {
-   "id": "s7",
-   "title": "The people",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Yoav Benjamini was born in Israel on 5 January 1949, to Yosef and Tova.",
-      "claims": [
-       "c88",
-       "c89"
-      ]
-     },
-     {
-      "text": "He studied at the Hebrew Reali School in Haifa, and completed a bachelor's degree in physics and mathematics and a master's degree in mathematics at the Hebrew University.",
-      "claims": [
-       "c90",
-       "c91",
-       "c92"
-      ]
-     },
-     {
-      "text": "In 1981 he joined the Department of Statistics and Operations Research at Tel Aviv University, and in 2000 he was promoted to full professor.",
-      "claims": [
-       "c93"
-      ]
-     },
-     {
-      "text": "His partner in the idea was the late Prof. Yosef Hochberg.",
-      "claims": [
-       "c3"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Benjamini said that winning the Rousseeuw Prize is the outcome of a long process, planted and cultivated in Israel for many years.",
-      "claims": [
-       "c11"
-      ]
-     },
-     {
-      "text": "He said that he hopes that even in the difficult times for Israel and the region, societies will allow academia to sustain an open and healthy environment.",
-      "claims": [
-       "c12"
-      ]
-     }
-    ]
-   ],
-   "media": [
     "m1",
-    "m6",
-    "m7",
-    "m21",
-    "m25"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s8",
-   "title": "What the method does not guarantee",
-   "kind": "hard",
-   "paragraphs": [
-    [
-     {
-      "text": "FDR procedures control Type I errors less stringently than FWER procedures.",
+    "m26"
+  ],
+  "glance": [
+    {
+      "label": "Developers",
+      "value": "Yoav Benjamini and Yosef Hochberg",
       "claims": [
-       "c94"
+        "c3"
       ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": []
-  }
- ],
- "disagreements": [
-  {
-   "id": "d1",
-   "question": "When was the method born?",
-   "versions": [
-    {
-     "says": "According to Benjamini, the paper was first submitted in 1989 and went through three journals over almost five years before it was published",
-     "claims": [
-      "c96",
-      "c-aud-20261127-1"
-     ]
     },
     {
-     "says": "According to the paper itself, it reached the journal's editorial office in January 1993, and a revised version of it was submitted in March 1994.",
-     "claims": [
-      "c21"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d2",
-   "question": "When was the 2024 Rousseeuw Prize awarded?",
-   "versions": [
-    {
-     "says": "According to Tel Aviv University, the prize was awarded on 3 December",
-     "claims": [
-      "c13"
-     ]
+      "label": "Where",
+      "value": "Tel Aviv University",
+      "claims": [
+        "c21"
+      ]
     },
     {
-     "says": "The Edmond J. Safra Center reported the win as early as August 2024",
-     "claims": [
-      "c68"
-     ]
+      "label": "Published",
+      "value": "1995",
+      "claims": [
+        "c72",
+        "c73"
+      ]
+    },
+    {
+      "label": "Impact",
+      "value": "As of 2024, among the most cited papers in science",
+      "claims": [
+        "c5"
+      ]
+    },
+    {
+      "label": "Recognition",
+      "value": "Israel Prize 2012, Rousseeuw Prize 2024",
+      "claims": [
+        "c74",
+        "c75",
+        "c76"
+      ]
     }
-   ]
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "The problem: too many tests, too many \"discoveries\"",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to Benjamini, the idea was born from a need in medical research, in studies that examine large numbers of success parameters to evaluate new treatments.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "According to the paper, studies that examined reports of comparative studies in major medical journals found that researchers overlook various kinds of multiplicity.",
+            "claims": [
+              "c24",
+              "c25"
+            ]
+          },
+          {
+            "text": "As a result, according to the paper, reporting tends to exaggerate differences between treatments.",
+            "claims": [
+              "c24"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the paper, the common approach to the problem called for controlling the familywise error rate (FWER), and this approach has faults.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "The paper also gives an example from the world of medicines: screening of various chemicals for drug development.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": []
+    },
+    {
+      "id": "s2",
+      "title": "The idea: controlling the rate of errors among the discoveries",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Benjamini and Hochberg first presented a new criterion, the false discovery rate (FDR).",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "The idea is to control the expected proportion of errors among the rejected hypotheses.",
+            "claims": [
+              "c27",
+              "c23"
+            ]
+          },
+          {
+            "text": "They expressed the criterion mathematically and proposed a method for finding a maximum number of discoveries while maintaining a desirable FDR.",
+            "claims": [
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "They adopted the term after Soric (1989), who identified a rejected hypothesis with a \"statistical discovery\".",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "The paper was written at Tel Aviv University in Israel.",
+            "claims": [
+              "c21"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m3"
+      ],
+      "disagreements": [
+        "d1"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Years of waiting",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The paper clashed with the criteria that prevailed at the time, and consequently its publication was delayed for years.",
+            "claims": [
+              "c4",
+              "c20"
+            ]
+          },
+          {
+            "text": "According to the Israel Prize committee's citation, the new approach met with suspicion in its early days.",
+            "claims": [
+              "c77"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The paper reached the journal's editorial office in January 1993, and a revised version of it was submitted in March 1994.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "It was published in 1995.",
+            "claims": [
+              "c78"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": []
+    },
+    {
+      "id": "s4",
+      "title": "The test: heart patients and a simulation",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "As an example, the paper examines a randomized multicentre trial in 421 patients with acute myocardial infarction.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "The classic Bonferroni method, at level 0.05, rejected only three hypotheses.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "According to the paper, from the classical point of view it would not have been justified to declare a significant reduction in mortality.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "With the FDR method four hypotheses were rejected, among them the hypothesis about a reduction in mortality.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The authors also tested the method in a large simulation.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "According to the results, the power of the method was uniformly larger than that of the other methods.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "As an example of a situation in which the advantage is especially large, the paper gives a test of 32 hypotheses, none of which is true, spread equally in four clusters between 1.25 and 5. In this configuration the power of Bonferroni was 0.42, and the new method raised it to 0.65.",
+            "claims": [
+              "c36"
+            ]
+          },
+          {
+            "text": "In some situations, up to half of the non-null hypotheses that Bonferroni did not reject were rejected by the FDR method.",
+            "claims": [
+              "c37"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Their conclusion: the cost of controlling multiplicity need not be large.",
+            "claims": [
+              "c38"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": []
+    },
+    {
+      "id": "s5",
+      "title": "What came of it",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "As of 2024, the paper is one of the most highly cited papers in the scientific world.",
+            "claims": [
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Benjamini, many fields share a need to scan enormous quantities of possible results and find real discoveries in mountains of data.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "The technology of microarrays, for example, enabled thousands of genes to be tested simultaneously.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "According to him, FDR methods are applied today in diverse fields, among them genomics.",
+            "claims": [
+              "c9",
+              "c69"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Benjamini writes that the results of studies gaining headlines often cannot be replicated by other researchers.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "According to him, part of the problem is statistical tools that fail to address the challenge of selective inference.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "His former students, Yekutieli and Heller, extended the method to genomics and neuroscience, and proposed ways to assess the reproducibility of findings.",
+            "claims": [
+              "c6",
+              "c7",
+              "c19"
+            ]
+          },
+          {
+            "text": "The Benjamini–Yekutieli procedure controls the false discovery rate even under arbitrary dependence assumptions.",
+            "claims": [
+              "c81"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m4"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s6",
+      "title": "Recognition: from the Israel Prize to the Rousseeuw Prize",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2012 Benjamini won the Israel Prize in Economics and Statistics research.",
+            "claims": [
+              "c82",
+              "c83"
+            ]
+          },
+          {
+            "text": "He is also a recipient of the Karl Pearson Prize of the International Statistical Institute.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "In 2015 he was elected to the Israel Academy of Sciences and Humanities, and in 2020 to the National Academy of Sciences of the United States.",
+            "claims": [
+              "c84",
+              "c85"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2024 Benjamini, Yekutieli and Heller won the Rousseeuw Prize for Statistics.",
+            "claims": [
+              "c86",
+              "c87"
+            ]
+          },
+          {
+            "text": "The prize is awarded by the King Baudouin Foundation in Belgium, which appoints the international jury.",
+            "claims": [
+              "c1",
+              "c67"
+            ]
+          },
+          {
+            "text": "The prize was established in 2022 as an equivalent of the Nobel Prize, which does not include mathematical disciplines.",
+            "claims": [
+              "c2",
+              "c14"
+            ]
+          },
+          {
+            "text": "It includes a medal, a certificate and one million dollars.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "According to Benjamini, the prize was given for introducing the FDR with the late Hochberg and for the expansions with Yekutieli and Heller.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The ceremony was held at the Catholic University of Leuven, where protests by students and faculty members called for a full academic boycott of Israeli universities.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "Outside the building, students distributed flyers calling for a comprehensive boycott.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "In his speech Benjamini called for preserving scientific collaborations, avoiding boycotts and protecting science from political interference.",
+            "claims": [
+              "c17"
+            ]
+          },
+          {
+            "text": "He also told of the brutal kidnapping and murder of Carmel Gat, a family friend.",
+            "claims": [
+              "c18"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2",
+        "m5",
+        "m16",
+        "m17"
+      ],
+      "disagreements": [
+        "d2"
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "The people",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Yoav Benjamini was born in Israel on 5 January 1949, to Yosef and Tova.",
+            "claims": [
+              "c88",
+              "c89"
+            ]
+          },
+          {
+            "text": "He studied at the Hebrew Reali School in Haifa, and completed a bachelor's degree in physics and mathematics and a master's degree in mathematics at the Hebrew University.",
+            "claims": [
+              "c90",
+              "c91",
+              "c92"
+            ]
+          },
+          {
+            "text": "In 1981 he joined the Department of Statistics and Operations Research at Tel Aviv University, and in 2000 he was promoted to full professor.",
+            "claims": [
+              "c93"
+            ]
+          },
+          {
+            "text": "His partner in the idea was the late Prof. Yosef Hochberg.",
+            "claims": [
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Benjamini said that winning the Rousseeuw Prize is the outcome of a long process, planted and cultivated in Israel for many years.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "He said that he hopes that even in the difficult times for Israel and the region, societies will allow academia to sustain an open and healthy environment.",
+            "claims": [
+              "c12"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m6",
+        "m7",
+        "m21",
+        "m25"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s8",
+      "title": "What the method does not guarantee",
+      "kind": "hard",
+      "paragraphs": [
+        [
+          {
+            "text": "FDR procedures control Type I errors less stringently than FWER procedures.",
+            "claims": [
+              "c94"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "When was the method born?",
+      "versions": [
+        {
+          "says": "According to Benjamini, the paper was first submitted in 1989 and went through three journals over almost five years before it was published",
+          "claims": [
+            "c96",
+            "c-aud-20261127-1"
+          ]
+        },
+        {
+          "says": "According to the paper itself, it reached the journal's editorial office in January 1993, and a revised version of it was submitted in March 1994.",
+          "claims": [
+            "c21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "When was the 2024 Rousseeuw Prize awarded?",
+      "versions": [
+        {
+          "says": "According to Tel Aviv University, the prize was awarded on 3 December",
+          "claims": [
+            "c13"
+          ]
+        },
+        {
+          "says": "The Edmond J. Safra Center reported the win as early as August 2024",
+          "claims": [
+            "c68"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [],
+  "claims": [
+    {
+      "id": "c55",
+      "text": "בנימיני הוא חתן פרס ישראל בכלכלה וסטטיסטיקה ופרס קרל פירסון של המכון הבינלאומי לסטטיסטיקה.",
+      "source": "src2",
+      "quote": "Recipient of The Israel Prize in Economics & Statistics and The Karl Pearson Prize of the International Statistical Inst.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c3",
+      "text": "בנימיני והמנוח פרופ' יוסף הוכברג הציגו לראשונה את קריטריון שיעור התגליות השגויות (FDR), ביטאו אותו מתמטית והציעו שיטה לזיהוי מספר מרבי של תגליות תוך שמירה על FDR רצוי.",
+      "source": "src3",
+      "quote": "Prof. Yoav Benjamini and the late Prof. Yosef Hochberg first presented the FDR criterion, expressed it mathematically, and proposed a method for identifying a maximum number of discoveries while maintaining a desirable FDR.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c21",
+      "text": "המאמר של בנימיני והוכברג מ-1995 נכתב באוניברסיטת תל אביב בישראל; הוא התקבל בינואר 1993 ותוקן במרץ 1994.",
+      "source": "src4",
+      "quote": "By YOAV BENJAMINIt and YOSEF HOCHBERG Tel Aviv University, Israel [Received January 1993. Revised March 1994]",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c4",
+      "text": "בזמנו המאמר עמד בסתירה לקריטריונים מקובלים, ולכן פרסומו נדחה במשך שנים.",
+      "source": "src3",
+      "quote": "At the time, this paper conflicted with widely accepted criteria, and consequently, its publication was delayed for years.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c5",
+      "text": "כיום המאמר הוא אחד המאמרים המצוטטים ביותר בעולם המדע.",
+      "source": "src3",
+      "quote": "Today, however, it is one of the most highly cited papers in the scientific world.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c1",
+      "text": "קרן המלך בודואן העניקה את פרס רוסו היוקרתי לסטטיסטיקה לפרופ' יואב בנימיני, פרופ' דניאל יקותיאלי ופרופ' רות הלר.",
+      "source": "src3",
+      "quote": "The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini, Prof. Daniel Yekutieli, and Prof. Ruth Heller",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c2",
+      "text": "הפרס, בסך מיליון דולר, נוסד ב-2022, ניתן אחת לשנתיים בשנים זוגיות ומוענק על חידושים בולטים במחקר סטטיסטי בעלי השפעה עמוקה על החברה.",
+      "source": "src3",
+      "quote": "The biennial $1m prize, inaugurated in 2022 and awarded in even years, honors outstanding innovations in statistical research that profoundly impact society.",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c52",
+      "text": "לפי בנימיני, הפרס ניתן על הצגת ה-FDR עם הוכברג המנוח ועל הרחבות נוספות עם תלמידיו לשעבר יקותיאלי והלר.",
+      "source": "src2",
+      "quote": "Recipient of the The Rausseeuw Prize in Statistics for introducing the FDR with the late Prof. Hochberg and for further expansions of surrounding work together with my ex-students Prof. Daniel Yekutieli and Prof. Ruth Heller.",
+      "status": "confirmed",
+      "locator": "שורה 13"
+    },
+    {
+      "id": "c8",
+      "text": "לדברי בנימיני, רעיון ה-FDR נולד מצורך במחקר רפואי, במחקרים שבוחנים מספר רב של מדדי הצלחה להערכת טיפולים חדשים.",
+      "source": "src3",
+      "quote": "The concept of FDR was born from a need in medical research, specifically studies examining large numbers of success parameters to evaluate new treatments.",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c24",
+      "text": "לפי המאמר, מחקרים שבדקו דוחות מחקר במגזינים רפואיים מובילים מצאו שחוקרים מתעלמים מסוגי ריבוי שונים, ולכן הדיווח נוטה להפריז בהבדלי טיפול.",
+      "source": "src4",
+      "quote": "They found that researchers overlook various kinds of multiplicity, and as a result reporting tends to exaggerate treatment differences",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c25",
+      "text": "המאמר מציין שנבדקו דוחות של מחקרים השוואתיים בכתבי עת רפואיים מרכזיים.",
+      "source": "src4",
+      "quote": "In medical research, for example, Godfrey (1985), Pocock et al. (1987) and Smith et al. (1987) examined samples of reports of comparative studies from major medical journals.",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c22",
+      "text": "לפי המאמר, הגישה הנפוצה לבעיית הריבוי דורשת לשלוט בשיעור השגיאה המשפחתי (FWER), וגישה זו לוקה בפגמים.",
+      "source": "src4",
+      "quote": "The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few.",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c29",
+      "text": "המאמר נותן כדוגמה לבעיית סינון את סינון של חומרים כימיים שונים לפיתוח תרופות.",
+      "source": "src4",
+      "quote": "One example is screening of various chemicals for potential drug development.",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c27",
+      "text": "המחברים הציעו כקריטריון רצוי לשלוט בשיעור הצפוי של טעויות בקרב ההשערות שנדחו, ואותו כינו שיעור התגליות השגויות (FDR).",
+      "source": "src4",
+      "quote": "From this point of view, a desirable error rate to control may be the expected proportion of errors among the rejected hypotheses, which we term the false discovery rate (FDR).",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c23",
+      "text": "המאמר מציג גישה שונה, המבקשת לשלוט בשיעור הצפוי של השערות שנדחו בטעות, הוא שיעור התגליות השגויות.",
+      "source": "src4",
+      "quote": "It calls for controlling the expected proportion of falsely rejected hypotheses—the false discovery rate.",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c28",
+      "text": "המחברים אימצו את המונח FDR בעקבות Soric (1989), שזיהה השערה שנדחתה עם 'תגלית סטטיסטית'.",
+      "source": "src4",
+      "quote": "We use the term FDR after Soric (1989), who identified a rejected hypothesis with a 'statistical discovery'.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c20",
+      "text": "המאמר המקורי התנגש בקריטריונים השלטים ונותר ללא פרסום שנים, אך כיום הוא בין המצוטטים ביותר במדע.",
+      "source": "src6",
+      "quote": "Initially clashing with prevailing criteria, their paper remained unpublished for years, but today it is among the most cited papers in science.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c30",
+      "text": "כדוגמה יישומית נבחן מחקר רב-מרכזי אקראי בקרב 421 חולי אוטם חריף בשריר הלב.",
+      "source": "src4",
+      "quote": "in a randomized multicentre trial in 421 patients with acute myocardial infarction.",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c31",
+      "text": "בדוגמה זו גישת בונפרוני ברמת 0.05 דוחה רק שלוש השערות עם ערכי p הקטנים ביותר.",
+      "source": "src4",
+      "quote": "Controlling the FWER at 0.05, the Bonferroni approach, using 0.05/15 = 0.0033, rejects the three hypotheses corresponding to the smallest p-values.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c32",
+      "text": "לפי המאמר, מנקודת המבט הקלאסית ההצהרה על הפחתה מובהקת בתמותה אינה מוצדקת.",
+      "source": "src4",
+      "quote": "Thus the statement about a significant reduction in mortality is unjustified from the classical point of view.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c33",
+      "text": "בעזרת נוהל ה-FDR נדחו ארבע השערות, ובכללן ההשערה על ירידה בתמותה.",
+      "source": "src4",
+      "quote": "Thus we reject the four hypotheses having p-values which are less than or equal to 0.013.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c34",
+      "text": "המחברים בדקו את העוצמה בסימולציה גדולה של m משתנים נורמליים בלתי תלויים.",
+      "source": "src4",
+      "quote": "We studied this question by using a large simulation study, where the family of hypotheses is the expectations of m independent normally distributed random variables being equal to 0.",
+      "status": "confirmed",
+      "locator": "שורה 16"
+    },
+    {
+      "id": "c35",
+      "text": "לפי תוצאות הסימולציה, עוצמת שיטת השליטה ב-FDR גדולה באופן אחיד מזו של שאר השיטות.",
+      "source": "src4",
+      "quote": "(c) The power of the FDR controlling method is uniformly larger than that of the other methods.",
+      "status": "confirmed",
+      "locator": "שורה 18"
+    },
+    {
+      "id": "c36",
+      "text": "בבדיקת 32 השערות העוצמה של בונפרוני הייתה 0.42 ואילו השיטה המוצעת העלתה אותה ל-0.65.",
+      "source": "src4",
+      "quote": "the power of the Bonferroni method is 0.42. The procedure suggested increases the power to 0.65",
+      "status": "confirmed",
+      "locator": "שורה 20"
+    },
+    {
+      "id": "c37",
+      "text": "לפי המאמר, בחלק מההגדרות עד מחצית ההשערות הלא-אפסיות שבונפרוני לא דחה נדחות בשיטת ה-FDR.",
+      "source": "src4",
+      "quote": "up to half the non-null hypotheses which were not rejected by the Bonferroni procedure are now rejected by the FDR controlling method",
+      "status": "confirmed",
+      "locator": "שורה 20"
+    },
+    {
+      "id": "c38",
+      "text": "המחברים מסיקים שהמחיר של שליטה בריבוי אינו חייב להיות גדול.",
+      "source": "src4",
+      "quote": "Thus the cost paid for the control of multiplicity need not be large.",
+      "status": "confirmed",
+      "locator": "שורה 20"
+    },
+    {
+      "id": "c10",
+      "text": "לדברי בנימיני, בתחומים רבים משותף הצורך לסרוק כמויות עצומות של תוצאות אפשריות ולמצוא תגליות אמיתיות בהרי נתונים.",
+      "source": "src3",
+      "quote": "All these fields share a need to scan enormous quantities of possible results and ultimately find real discoveries in mountains of data",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c9",
+      "text": "לדברי בנימיני, שיטות FDR מיושמות כיום בשלל תחומים, ובהם גנומיקה.",
+      "source": "src3",
+      "quote": "Today FDR methods are applied in a wide variety of fields, such as genomics",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c69",
+      "text": "לדברי בנימיני, שיטות FDR מיושמות כיום בתחומים מגוונים, ובהם גנומיקה.",
+      "source": "src6",
+      "quote": "Indeed, FDR methods are now widely applied in diverse fields such as genomics",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c53",
+      "text": "בנימיני כותב שתוצאות של מחקרים שזוכים לכותרות לא פעם אינן ניתנות לשחזור בידי חוקרים אחרים.",
+      "source": "src2",
+      "quote": "Often, the results of studies gaining headlines cannot be replicated by other experimenters.",
+      "status": "confirmed",
+      "locator": "שורה 10"
+    },
+    {
+      "id": "c54",
+      "text": "לדברי בנימיני, חלק מהבעיה הוא שימוש בכלים סטטיסטיים שאינם מתמודדים עם האתגר של הסקה סלקטיבית.",
+      "source": "src2",
+      "quote": "Part of the problem is the use of statistical tools that fail to address the challenge of selective inference.",
+      "status": "confirmed",
+      "locator": "שורה 10"
+    },
+    {
+      "id": "c6",
+      "text": "תלמידיו של בנימיני, יקותיאלי והלר, המשיכו בדרכו, ביחד ולחוד, והוסיפו חידושים לתיאוריית ה-FDR.",
+      "source": "src3",
+      "quote": "Prof. Benjamini was joined by his students Profs. Yekutieli and Heller who continued in his footsteps both together and separately, adding further innovations to the theory of FDR.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c7",
+      "text": "עבודתם הרחיבה את השימושים בשיטת בנימיני-הוכברג לאתגרים בגנומיקה ובמדעי המוח, והציעה שיטות להערכת יכולת השחזור של ממצאים מדעיים.",
+      "source": "src3",
+      "quote": "applying it to challenges in genomics and neuroscience and proposing methods for assessing the reproducibility of scientific findings.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c19",
+      "text": "יקותיאלי והלר, תלמידיו לשעבר של בנימיני, המשיכו לחדש ולהרחיב את שיטת ה-FDR, לחוד וביחד.",
+      "source": "src6",
+      "quote": "Prof. Yekutieli and Prof. Heller, former students of Prof. Benjamini, have continued to innovate and expand the FDR methodology independently and collaboratively.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c67",
+      "text": "מוסד הבית של הפרס הוא קרן המלך בודואן בבלגיה, שממנה את חבר השופטים הבינלאומי ומבצעת את הליך הבחירה.",
+      "source": "src7",
+      "quote": "The home institution of the prize, initiated two years ago, is the King Baudouin Foundation in Belgium, which appoints the international jury and carries out the selection procedure.",
+      "status": "confirmed",
+      "locator": "שורה 72"
+    },
+    {
+      "id": "c14",
+      "text": "הפרס, בסך מיליון דולר, נוסד כמקבילה לפרס נובל, שאינו כולל תחומים מתמטיים.",
+      "source": "src6",
+      "quote": "The $1 million prize, established as an equivalent of the Nobel Prize which does not include mathematical disciplines",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c66",
+      "text": "פרס רוסו ניתן אחת לשנתיים בשנים זוגיות וכולל מדליה, תעודה ופרס כספי של מיליון דולר.",
+      "source": "src7",
+      "quote": "This prize is awarded in even years, and includes a medal, a certificate, and a monetary reward of $1,000,000, similar to the Nobel Prize in other disciplines.",
+      "status": "confirmed",
+      "locator": "שורה 72"
+    },
+    {
+      "id": "c15",
+      "text": "הטקס נערך באוניברסיטה הקתולית של לבן, שבה מחאות של סטודנטים וחברי סגל קראו לחרם אקדמי מלא על אוניברסיטאות ישראליות.",
+      "source": "src6",
+      "quote": "The ceremony was held at the Catholic University of Leuven, where protests by students and faculty members have called for a full academic boycott of Israeli universities.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c16",
+      "text": "מחוץ לבניין הטקס חילקו סטודנטים עלונים הקוראים לחרם מקיף.",
+      "source": "src6",
+      "quote": "Outside the building where the ceremony took place, students distributed flyers advocating for a comprehensive boycott",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c17",
+      "text": "בנאומו בטקס קרא בנימיני לשמור על שיתופי פעולה מדעיים, להימנע מחרמות ולהגן על המדע מהתערבות פוליטית.",
+      "source": "src6",
+      "quote": "He called for the preservation of scientific collaborations, avoidance of boycotts, and protection of science from political interference.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c18",
+      "text": "בנאומו סיפר בנימיני על החטיפה והרצח האכזריים של כרמל גת, ידידת המשפחה.",
+      "source": "src6",
+      "quote": "He also shared the story of the brutal kidnapping and murder of family friend Carmel Gat",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c11",
+      "text": "בנימיני אמר שהזכייה בפרס רוסו היא פרי תהליך ארוך שנזרע וטופח בישראל שנים רבות.",
+      "source": "src3",
+      "quote": "Winning the Rousseeuw Prize is the outcome of a long process, planted and cultivated in Israel for many years, in a fertile academic substrate",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c12",
+      "text": "בנימיני אמר שהוא מקווה שגם בימים הקשים לישראל ולאזור החברות יאפשרו לאקדמיה לשמור על סביבה פתוחה ובריאה.",
+      "source": "src3",
+      "quote": "I hope that even in these difficult times for Israel and the region, our societies will allow academia to sustain an open and healthy environment",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c13",
+      "text": "ב-3 בדצמבר העניקה קרן המלך בודואן בבלגיה את פרס רוסו לבנימיני ולעמיתיו.",
+      "source": "src6",
+      "quote": "On Dec. 3 the King Baudouin Foundation in Belgium awarded the prestigious Rousseeuw Prize in Statistics to Prof. Yoav Benjamini",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c68",
+      "text": "מרכז אדמונד י. ספרא בדיווח באוגוסט 2024 מסר שבנימיני, יקותיאלי והלר זכו בפרס רוסו 2024 לסטטיסטיקה.",
+      "source": "src7",
+      "quote": "Prof. Yoav Benjamini, Edmond J. Safra member, Prof. Daniel Yekutieli, and Prof. Ruth Heller (Statistics) won the prestigious 2024 Rousseeuw Prize for Statistics",
+      "status": "confirmed",
+      "locator": "שורה 71"
+    },
+    {
+      "id": "c70",
+      "text": "יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.",
+      "source": "src8",
+      "quote": "יואב בנימיני נולד בישראל, בן ליוסף וטובה.",
+      "status": "confirmed",
+      "locator": "שורה 35"
+    },
+    {
+      "id": "c71",
+      "text": "יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.",
+      "source": "src2",
+      "quote": "Professor of Applied Statistics (Emeritus)",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c72",
+      "text": "פורסם: 1995",
+      "source": "src9",
+      "quote": "מדובר באחד המאמרים הצעירים ביותר ברשימה (פורסם ב-1995)",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c73",
+      "text": "פורסם: 1995",
+      "source": "src10",
+      "quote": "In 1995, Benjamini and Hochberg published a mathematical formulation of the False Discovery Rate (FDR) criterion",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c74",
+      "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
+      "source": "src8",
+      "quote": "מקבל פרס ישראל לשנת תשע\"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c75",
+      "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
+      "source": "src11",
+      "quote": "has won the 2024 Rousseeuw Prize",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c76",
+      "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
+      "source": "src10",
+      "quote": "The laureates of the prize are Yoav Benjamini, Daniel Yekutieli, and Ruth Heller from Tel Aviv University.",
+      "status": "confirmed",
+      "locator": "שורה 1"
+    },
+    {
+      "id": "c77",
+      "text": "לפי נימוקי ועדת פרס ישראל, הגישה החדשה נתקלה בחשדנות בתחילת דרכה.",
+      "source": "src12",
+      "quote": "ואף שהיא נתקלה בחשדנות בתחילת דרכה, השיטה הפכה למקובלת ביותר לניתוח השערות מורכבות בתחומי מדע נרחבים.",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c78",
+      "text": "הוא פורסם ב-1995.",
+      "source": "src13",
+      "quote": "Journal of the Royal Statistical Society: Series B (Methodological), Volume 57, Issue 1, January 1995, Pages 289–300",
+      "status": "confirmed",
+      "locator": "שורה 17"
+    },
+    {
+      "id": "c80",
+      "text": "טכנולוגיית המיקרו-מערכים, למשל, אפשרה לבדוק בו-זמנית אלפי גנים.",
+      "source": "src14",
+      "quote": "monitoring expression levels of thousands of genes simultaneously",
+      "status": "confirmed",
+      "locator": "שורה 141"
+    },
+    {
+      "id": "c81",
+      "text": "נוהל בנימיני-יקותיאלי שולט בשיעור התגליות השגויות גם תחת הנחות תלות שרירותיות.",
+      "source": "src15",
+      "quote": "which guarantees FDR control under any type of dependence among the p-values.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c82",
+      "text": "ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.",
+      "source": "src8",
+      "quote": "מקבל פרס ישראל לשנת תשע\"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c83",
+      "text": "ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.",
+      "source": "src16",
+      "quote": "2012 Recipient of the Israel Prize for Research in Statistics and Economics.",
+      "status": "confirmed",
+      "locator": "שורה 15"
+    },
+    {
+      "id": "c84",
+      "text": "ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.",
+      "source": "src16",
+      "quote": "2015 Elected member of the Israeli Academy of Sciences and Humanities.",
+      "status": "confirmed",
+      "locator": "שורה 15"
+    },
+    {
+      "id": "c85",
+      "text": "ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.",
+      "source": "src16",
+      "quote": "2020 Elected International Member of the US National Academy of Science.",
+      "status": "confirmed",
+      "locator": "שורה 15"
+    },
+    {
+      "id": "c86",
+      "text": "ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.",
+      "source": "src3",
+      "quote": "The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini,",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c87",
+      "text": "ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.",
+      "source": "src3",
+      "quote": "Prof. Daniel Yekutieli, and Prof. Ruth Heller from the Department of Statistics and Operations Research at Tel Aviv University.",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c88",
+      "text": "יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.",
+      "source": "src8",
+      "quote": "יואב בנימיני נולד בישראל, בן ליוסף וטובה.",
+      "status": "confirmed",
+      "locator": "שורה 35"
+    },
+    {
+      "id": "c89",
+      "text": "יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.",
+      "source": "src16",
+      "quote": "Born on 5.1.1949 in Israel.",
+      "status": "confirmed",
+      "locator": "שורה 9"
+    },
+    {
+      "id": "c90",
+      "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
+      "source": "src8",
+      "quote": "1973 תואר בוגר בפיסיקה ובמתמטיקה (בהצטיינות), האוניברסיטה העברית בירושלים",
+      "status": "confirmed",
+      "locator": "שורה 25"
+    },
+    {
+      "id": "c91",
+      "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
+      "source": "src8",
+      "quote": "לאחר שסיים את בית הספר הריאלי בחיפה",
+      "status": "confirmed",
+      "locator": "שורה 35"
+    },
+    {
+      "id": "c92",
+      "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
+      "source": "src8",
+      "quote": "1976 תואר מוסמך במתמטיקה, האוניברסיטה העברית בירושלים",
+      "status": "confirmed",
+      "locator": "שורה 25"
+    },
+    {
+      "id": "c93",
+      "text": "ב-1981 הצטרף לחוג לסטטיסטיקה וחקר ביצועים באוניברסיטת תל אביב, וב-2000 קודם לפרופסור מן המניין.",
+      "source": "src8",
+      "quote": "1981– חבר בסגל החוג לסטטיסטיקה וחקר ביצועים, אוניברסיטת תל אביב (מ-2000 פרופסור מן המניין)",
+      "status": "confirmed",
+      "locator": "שורה 27"
+    },
+    {
+      "id": "c94",
+      "text": "נהלי FDR שולטים בשגיאות מסוג I באופן פחות מחמיר מנהלי FWER.",
+      "source": "src13",
+      "quote": "This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise.",
+      "status": "confirmed",
+      "locator": "שורה 75"
+    },
+    {
+      "id": "c96",
+      "text": "לפי המכלול, השיטה פותחה ב-1989",
+      "source": "src17",
+      "quote": "So, a month later we submitted the paper that was 1989.",
+      "status": "confirmed",
+      "locator": "שורה 16"
+    },
+    {
+      "id": "c-aud-20261127-1",
+      "text": "לדברי בנימיני, המאמר הוגש לראשונה ב-1989, ועבר שלושה כתבי עת במשך כמעט חמש שנים עד שפורסם",
+      "source": "src17",
+      "quote": "So, a month later we submitted the paper that was 1989. And as you mentioned it took us three journals and almost five years",
+      "locator": "audit 2026-11-27",
+      "status": "confirmed",
+      "checker_note": "audit: quote found on the fetched page"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src2",
+      "label": "Yoav Benjamini's personal page, Tel Aviv University",
+      "url": "https://www.math.tau.ac.il/~ybenja/",
+      "kind": "organisation"
+    },
+    {
+      "id": "src3",
+      "label": "Tel Aviv University, 2024",
+      "url": "https://english.tau.ac.il/node/3629",
+      "kind": "organisation"
+    },
+    {
+      "id": "src4",
+      "label": "Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995: scanned copy of the article on a private site (dcscience.net)",
+      "url": "https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf",
+      "kind": "academic"
+    },
+    {
+      "id": "src6",
+      "label": "Tel Aviv University, 2024",
+      "url": "https://english.tau.ac.il/node/3697",
+      "kind": "organisation"
+    },
+    {
+      "id": "src7",
+      "label": "Tel Aviv University Safra Center, 8.2024",
+      "url": "https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics",
+      "kind": "organisation"
+    },
+    {
+      "id": "src8",
+      "label": "Israel Prize (Ministry of Education): Prof. Yoav Benjamini",
+      "url": "https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/",
+      "kind": "official"
+    },
+    {
+      "id": "src9",
+      "label": "Tel Aviv University: Article by Professors Benjamini and Hochberg ranked among the 100 most cited scientific articles of all time",
+      "url": "https://goodtoknow.tau.ac.il/news_benjamini_hochberg",
+      "kind": "official"
+    },
+    {
+      "id": "src10",
+      "label": "King Baudouin Foundation, press release from the prize-giver: The second Rousseeuw Prize for Statistics awarded",
+      "url": "https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded",
+      "kind": "organisation"
+    },
+    {
+      "id": "src11",
+      "label": "UC Berkeley Department of Statistics, news item: Former Visiting Professor Benjamini wins Rousseeuw Prize",
+      "url": "https://statistics.berkeley.edu/about/news/former-visiting-professor-benjamini-wins-rousseeuw-prize",
+      "kind": "press"
+    },
+    {
+      "id": "src12",
+      "label": "ynet: Israel Prize in Economics and Statistics Research to be awarded to Yoav Benjamini",
+      "url": "https://www.ynet.co.il/articles/0,7340,L-4187746,00.html",
+      "kind": "press"
+    },
+    {
+      "id": "src13",
+      "label": "Oxford Academic (JRSS-B): Benjamini & Hochberg, Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "url": "https://academic.oup.com/jrsssb/article/57/1/289/7035855",
+      "kind": "reference"
+    },
+    {
+      "id": "src14",
+      "label": "Reiner, Yekutieli & Benjamini, Bioinformatics 2003 (abstract, via Ben-Gurion University): Identifying differentially expressed genes using false discovery rate controlling procedures",
+      "url": "https://www.bgu.ac.il/en/researcher/anat-reiner-benaim/publications/327279644/",
+      "kind": "reference"
+    },
+    {
+      "id": "src15",
+      "label": "arXiv (Döhler): A discrete modification of the Benjamini-Yekutieli procedure",
+      "url": "https://ar5iv.labs.arxiv.org/html/1612.04838",
+      "kind": "reference"
+    },
+    {
+      "id": "src16",
+      "label": "Prof. Yoav Benjamini's long CV on his personal Tel Aviv University site (self-published)",
+      "url": "https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html",
+      "kind": "other"
+    },
+    {
+      "id": "src17",
+      "label": "Stats + Stories podcast, Episode 108: The False Discovery Rate (interview with Yoav Benjamini)",
+      "url": "https://statsandstories.net/methods/the-false-discovery-rate",
+      "kind": "press"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav%20Benjamini.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Yoav_Benjamini.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "ayeletb",
+      "licence": "CC BY-SA 1.0",
+      "hosting": "hotlink",
+      "caption": "Portrait of Yoav Benjamini, outdoors, in an open area with vegetation in the background.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "date": "2011-02-05",
+      "width": 968,
+      "height": 1080
+    },
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav%20Benjamini%20Prize.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Yoav_Benjamini_Prize.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Joebande123",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "caption": "Five people stand in front of a Rousseeuw Prize for Statistics sign, and one of them holds a framed prize certificate.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2024-12-05",
+      "width": 1600,
+      "height": 1204
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZGU4SlE9Pu8",
+      "youtube_id": "ZGU4SlE9Pu8",
+      "source_page": "https://www.youtube.com/watch?v=ZGU4SlE9Pu8",
+      "source_name": "YouTube",
+      "credit": "Leda Liang",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Trevor Hastie and Rob Tibshirani interview Yoav Benjamini about his work on multiple hypothesis testing and the false discovery rate.",
+      "illustrates": [
+        "c3",
+        "c8",
+        "c9",
+        "c10"
+      ],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=bV4OIv7hUWI",
+      "youtube_id": "bV4OIv7hUWI",
+      "source_page": "https://www.youtube.com/watch?v=bV4OIv7hUWI",
+      "source_name": "YouTube",
+      "credit": "Rousseeuw Prize for Statistics",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Rousseeuw Prize winners Benjamini, Heller and Yekutieli present an in-depth overview of their research on the false discovery rate.",
+      "illustrates": [
+        "c6",
+        "c7",
+        "c19"
+      ],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m5",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=q4CYEqr5md4",
+      "youtube_id": "q4CYEqr5md4",
+      "source_page": "https://www.youtube.com/watch?v=q4CYEqr5md4",
+      "source_name": "YouTube",
+      "credit": "Rousseeuw Prize for Statistics",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Footage of the 2024 Rousseeuw Prize for Statistics ceremony in Leuven, Belgium.",
+      "illustrates": [
+        "c1",
+        "c13",
+        "c17"
+      ],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m6",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ACGjlREqHPc",
+      "youtube_id": "ACGjlREqHPc",
+      "source_page": "https://www.youtube.com/watch?v=ACGjlREqHPc",
+      "source_name": "YouTube",
+      "credit": "Ayelet Benjamini",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Benjamini speaks at a ceremony in honor of receiving the Rousseeuw Prize at Tel Aviv University on 1.1.2025.",
+      "illustrates": [
+        "c11",
+        "c12"
+      ],
+      "spoken": "he",
+      "audio_tracks": [
+        "he"
+      ]
+    },
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=8EWnB_ZKRc4",
+      "youtube_id": "8EWnB_ZKRc4",
+      "source_page": "https://www.youtube.com/watch?v=8EWnB_ZKRc4",
+      "source_name": "YouTube",
+      "credit": "RoyalStatSoc",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Interview with Yoav Benjamini at the Royal Statistical Society conference in Edinburgh in 2009.",
+      "illustrates": [],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m16",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1971%20ISRAEL%20PRIZE%20AWARD%20CEREMONY%20D508-069.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1971_ISRAEL_PRIZE_AWARD_CEREMONY_D508-069.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "COHEN FRITZ",
+      "licence": "Public domain",
+      "hosting": "hotlink",
+      "caption": "Minister of Education Yigal Allon opens the Israel Prize ceremony at Wise Auditorium at the Hebrew University of Jerusalem, 1971",
+      "illustrates": [],
+      "date": "1971-04-29",
+      "width": 3072,
+      "height": 2048,
+      "role": "related"
+    },
+    {
+      "id": "m17",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gideon%20Saar%20giving%20Israel%20Prize%20to%20Pnina%20Klein%20D1139-119.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gideon_Saar_giving_Israel_Prize_to_Pnina_Klein_D1139-119.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Moshe Milner",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "caption": "Minister of Education Gideon Sa'ar presents the Israel Prize to Prof. Pnina Klein at the ceremony, 2011",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2011-05-10",
+      "width": 3511,
+      "height": 2709,
+      "role": "related"
+    },
+    {
+      "id": "m21",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/151122%20tel%20aviv%20-%20university%20PikiWiki%20Israel.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:151122_tel_aviv_-_university_PikiWiki_Israel.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Israel Parker",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "caption": "An Israeli flag on the wall of a building at Tel Aviv University, at night",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2026-10-17",
+      "width": 1370,
+      "height": 1912,
+      "role": "related"
+    },
+    {
+      "id": "m25",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conference%20of%20Former%20Ministers%20of%20Justice%20in%20Memory%20of%20Shmuel%20Tamir.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Conference_of_Former_Ministers_of_Justice_in_Memory_of_Shmuel_Tamir.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "GurevichItay",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "caption": "The Bar-Shira Auditorium at Tel Aviv University during a conference, with a panel on the stage and an audience in the hall",
+      "illustrates": [],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2017-06-11",
+      "width": 1936,
+      "height": 1296,
+      "role": "related"
+    },
+    {
+      "id": "m26",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Hadani%20collection%20%28990048235530205171%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_%28990048235530205171%29.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "caption": "Side portrait of a female student at Tel Aviv University, black-and-white photograph",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "1969",
+      "width": 2015,
+      "height": 3296,
+      "role": "related"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
+    "checked_at": "2026-11-20T23:09:42Z",
+    "counts": {
+      "confirmed": 65,
+      "not_confirmed": 0,
+      "deleted_sentences": 4,
+      "first_round_confirmed": 70,
+      "first_round_contradicted": 1,
+      "first_round_unverifiable": 4,
+      "w1_fixed": 5
+    },
+    "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+    "w1": {
+      "date": "2026-12-15",
+      "real": 5,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "benjamini-hochberg-false-discovery-rate",
+    "pipeline": "scripts/museum/museum_line.py",
+    "models": {
+      "research": "sonnet-5-5",
+      "extract": "sonnet-5-5",
+      "media": "sonnet-5-5",
+      "write": "opus-5-5 medium",
+      "check": "opus-5-5 medium",
+      "fix": "opus-5-5 medium"
+    },
+    "source_quality": {
+      "sources": 15,
+      "wikipedia": 0,
+      "strong": 1,
+      "ok": false,
+      "warnings": [
+        "only 1 official/court/press/book sources"
+      ]
+    },
+    "wiki_cleanup": {
+      "at": "2026-11-27T14:24:00Z",
+      "targets": 21,
+      "resourced": 15,
+      "kept_on_other_sources": 0,
+      "deleted": 6
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "claude-opus-5-5",
+    "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
+    "checked_at": "2026-11-27T14:24:37Z",
+    "passed": true,
+    "items": 110,
+    "pairs_checked": 10,
+    "reused": 94,
+    "first_round_flagged": 2,
+    "still_flagged": 0,
+    "flagged": [],
+    "quote_translations": {
+      "c70": "Yoav Benjamini was born in Israel, the son of Yosef and Tova.",
+      "c72": "It is one of the youngest articles on the list (published in 1995)",
+      "c74": "Recipient of the Israel Prize for the year Tasha\"b in the field of economics research and statistics research.",
+      "c77": "And although it met with suspicion at the start of its path, the method became the most accepted for analyzing complex hypotheses in broad fields of science.",
+      "c82": "Recipient of the Israel Prize for the year Tasha\"b in the field of economics research and statistics research.",
+      "c88": "Yoav Benjamini was born in Israel, the son of Yosef and Tova.",
+      "c90": "1973 Bachelor's degree in physics and mathematics (with honors), the Hebrew University of Jerusalem",
+      "c91": "After he finished the Reali School in Haifa",
+      "c92": "1976 Master's degree in mathematics, the Hebrew University of Jerusalem",
+      "c93": "1981– Member of the faculty of the Department of Statistics and Operations Research, Tel Aviv University (from 2000 full professor)"
+    }
   }
- ],
- "unknowns": [],
- "claims": [
-  {
-   "id": "c55",
-   "text": "בנימיני הוא חתן פרס ישראל בכלכלה וסטטיסטיקה ופרס קרל פירסון של המכון הבינלאומי לסטטיסטיקה.",
-   "source": "src2",
-   "quote": "Recipient of The Israel Prize in Economics & Statistics and The Karl Pearson Prize of the International Statistical Inst.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c3",
-   "text": "בנימיני והמנוח פרופ' יוסף הוכברג הציגו לראשונה את קריטריון שיעור התגליות השגויות (FDR), ביטאו אותו מתמטית והציעו שיטה לזיהוי מספר מרבי של תגליות תוך שמירה על FDR רצוי.",
-   "source": "src3",
-   "quote": "Prof. Yoav Benjamini and the late Prof. Yosef Hochberg first presented the FDR criterion, expressed it mathematically, and proposed a method for identifying a maximum number of discoveries while maintaining a desirable FDR.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c21",
-   "text": "המאמר של בנימיני והוכברג מ-1995 נכתב באוניברסיטת תל אביב בישראל; הוא התקבל בינואר 1993 ותוקן במרץ 1994.",
-   "source": "src4",
-   "quote": "By YOAV BENJAMINIt and YOSEF HOCHBERG Tel Aviv University, Israel [Received January 1993. Revised March 1994]",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c4",
-   "text": "בזמנו המאמר עמד בסתירה לקריטריונים מקובלים, ולכן פרסומו נדחה במשך שנים.",
-   "source": "src3",
-   "quote": "At the time, this paper conflicted with widely accepted criteria, and consequently, its publication was delayed for years.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c5",
-   "text": "כיום המאמר הוא אחד המאמרים המצוטטים ביותר בעולם המדע.",
-   "source": "src3",
-   "quote": "Today, however, it is one of the most highly cited papers in the scientific world.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c1",
-   "text": "קרן המלך בודואן העניקה את פרס רוסו היוקרתי לסטטיסטיקה לפרופ' יואב בנימיני, פרופ' דניאל יקותיאלי ופרופ' רות הלר.",
-   "source": "src3",
-   "quote": "The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini, Prof. Daniel Yekutieli, and Prof. Ruth Heller",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c2",
-   "text": "הפרס, בסך מיליון דולר, נוסד ב-2022, ניתן אחת לשנתיים בשנים זוגיות ומוענק על חידושים בולטים במחקר סטטיסטי בעלי השפעה עמוקה על החברה.",
-   "source": "src3",
-   "quote": "The biennial $1m prize, inaugurated in 2022 and awarded in even years, honors outstanding innovations in statistical research that profoundly impact society.",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c52",
-   "text": "לפי בנימיני, הפרס ניתן על הצגת ה-FDR עם הוכברג המנוח ועל הרחבות נוספות עם תלמידיו לשעבר יקותיאלי והלר.",
-   "source": "src2",
-   "quote": "Recipient of the The Rausseeuw Prize in Statistics for introducing the FDR with the late Prof. Hochberg and for further expansions of surrounding work together with my ex-students Prof. Daniel Yekutieli and Prof. Ruth Heller.",
-   "status": "confirmed",
-   "locator": "שורה 13"
-  },
-  {
-   "id": "c8",
-   "text": "לדברי בנימיני, רעיון ה-FDR נולד מצורך במחקר רפואי, במחקרים שבוחנים מספר רב של מדדי הצלחה להערכת טיפולים חדשים.",
-   "source": "src3",
-   "quote": "The concept of FDR was born from a need in medical research, specifically studies examining large numbers of success parameters to evaluate new treatments.",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c24",
-   "text": "לפי המאמר, מחקרים שבדקו דוחות מחקר במגזינים רפואיים מובילים מצאו שחוקרים מתעלמים מסוגי ריבוי שונים, ולכן הדיווח נוטה להפריז בהבדלי טיפול.",
-   "source": "src4",
-   "quote": "They found that researchers overlook various kinds of multiplicity, and as a result reporting tends to exaggerate treatment differences",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c25",
-   "text": "המאמר מציין שנבדקו דוחות של מחקרים השוואתיים בכתבי עת רפואיים מרכזיים.",
-   "source": "src4",
-   "quote": "In medical research, for example, Godfrey (1985), Pocock et al. (1987) and Smith et al. (1987) examined samples of reports of comparative studies from major medical journals.",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c22",
-   "text": "לפי המאמר, הגישה הנפוצה לבעיית הריבוי דורשת לשלוט בשיעור השגיאה המשפחתי (FWER), וגישה זו לוקה בפגמים.",
-   "source": "src4",
-   "quote": "The common approach to the multiplicity problem calls for controlling the familywise error rate (FWER). This approach, though, has faults, and we point out a few.",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c29",
-   "text": "המאמר נותן כדוגמה לבעיית סינון את סינון של חומרים כימיים שונים לפיתוח תרופות.",
-   "source": "src4",
-   "quote": "One example is screening of various chemicals for potential drug development.",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c27",
-   "text": "המחברים הציעו כקריטריון רצוי לשלוט בשיעור הצפוי של טעויות בקרב ההשערות שנדחו, ואותו כינו שיעור התגליות השגויות (FDR).",
-   "source": "src4",
-   "quote": "From this point of view, a desirable error rate to control may be the expected proportion of errors among the rejected hypotheses, which we term the false discovery rate (FDR).",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c23",
-   "text": "המאמר מציג גישה שונה, המבקשת לשלוט בשיעור הצפוי של השערות שנדחו בטעות, הוא שיעור התגליות השגויות.",
-   "source": "src4",
-   "quote": "It calls for controlling the expected proportion of falsely rejected hypotheses—the false discovery rate.",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c28",
-   "text": "המחברים אימצו את המונח FDR בעקבות Soric (1989), שזיהה השערה שנדחתה עם 'תגלית סטטיסטית'.",
-   "source": "src4",
-   "quote": "We use the term FDR after Soric (1989), who identified a rejected hypothesis with a 'statistical discovery'.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c20",
-   "text": "המאמר המקורי התנגש בקריטריונים השלטים ונותר ללא פרסום שנים, אך כיום הוא בין המצוטטים ביותר במדע.",
-   "source": "src6",
-   "quote": "Initially clashing with prevailing criteria, their paper remained unpublished for years, but today it is among the most cited papers in science.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c30",
-   "text": "כדוגמה יישומית נבחן מחקר רב-מרכזי אקראי בקרב 421 חולי אוטם חריף בשריר הלב.",
-   "source": "src4",
-   "quote": "in a randomized multicentre trial in 421 patients with acute myocardial infarction.",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c31",
-   "text": "בדוגמה זו גישת בונפרוני ברמת 0.05 דוחה רק שלוש השערות עם ערכי p הקטנים ביותר.",
-   "source": "src4",
-   "quote": "Controlling the FWER at 0.05, the Bonferroni approach, using 0.05/15 = 0.0033, rejects the three hypotheses corresponding to the smallest p-values.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c32",
-   "text": "לפי המאמר, מנקודת המבט הקלאסית ההצהרה על הפחתה מובהקת בתמותה אינה מוצדקת.",
-   "source": "src4",
-   "quote": "Thus the statement about a significant reduction in mortality is unjustified from the classical point of view.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c33",
-   "text": "בעזרת נוהל ה-FDR נדחו ארבע השערות, ובכללן ההשערה על ירידה בתמותה.",
-   "source": "src4",
-   "quote": "Thus we reject the four hypotheses having p-values which are less than or equal to 0.013.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c34",
-   "text": "המחברים בדקו את העוצמה בסימולציה גדולה של m משתנים נורמליים בלתי תלויים.",
-   "source": "src4",
-   "quote": "We studied this question by using a large simulation study, where the family of hypotheses is the expectations of m independent normally distributed random variables being equal to 0.",
-   "status": "confirmed",
-   "locator": "שורה 16"
-  },
-  {
-   "id": "c35",
-   "text": "לפי תוצאות הסימולציה, עוצמת שיטת השליטה ב-FDR גדולה באופן אחיד מזו של שאר השיטות.",
-   "source": "src4",
-   "quote": "(c) The power of the FDR controlling method is uniformly larger than that of the other methods.",
-   "status": "confirmed",
-   "locator": "שורה 18"
-  },
-  {
-   "id": "c36",
-   "text": "בבדיקת 32 השערות העוצמה של בונפרוני הייתה 0.42 ואילו השיטה המוצעת העלתה אותה ל-0.65.",
-   "source": "src4",
-   "quote": "the power of the Bonferroni method is 0.42. The procedure suggested increases the power to 0.65",
-   "status": "confirmed",
-   "locator": "שורה 20"
-  },
-  {
-   "id": "c37",
-   "text": "לפי המאמר, בחלק מההגדרות עד מחצית ההשערות הלא-אפסיות שבונפרוני לא דחה נדחות בשיטת ה-FDR.",
-   "source": "src4",
-   "quote": "up to half the non-null hypotheses which were not rejected by the Bonferroni procedure are now rejected by the FDR controlling method",
-   "status": "confirmed",
-   "locator": "שורה 20"
-  },
-  {
-   "id": "c38",
-   "text": "המחברים מסיקים שהמחיר של שליטה בריבוי אינו חייב להיות גדול.",
-   "source": "src4",
-   "quote": "Thus the cost paid for the control of multiplicity need not be large.",
-   "status": "confirmed",
-   "locator": "שורה 20"
-  },
-  {
-   "id": "c10",
-   "text": "לדברי בנימיני, בתחומים רבים משותף הצורך לסרוק כמויות עצומות של תוצאות אפשריות ולמצוא תגליות אמיתיות בהרי נתונים.",
-   "source": "src3",
-   "quote": "All these fields share a need to scan enormous quantities of possible results and ultimately find real discoveries in mountains of data",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c9",
-   "text": "לדברי בנימיני, שיטות FDR מיושמות כיום בשלל תחומים, ובהם גנומיקה.",
-   "source": "src3",
-   "quote": "Today FDR methods are applied in a wide variety of fields, such as genomics",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c69",
-   "text": "לדברי בנימיני, שיטות FDR מיושמות כיום בתחומים מגוונים, ובהם גנומיקה.",
-   "source": "src6",
-   "quote": "Indeed, FDR methods are now widely applied in diverse fields such as genomics",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c53",
-   "text": "בנימיני כותב שתוצאות של מחקרים שזוכים לכותרות לא פעם אינן ניתנות לשחזור בידי חוקרים אחרים.",
-   "source": "src2",
-   "quote": "Often, the results of studies gaining headlines cannot be replicated by other experimenters.",
-   "status": "confirmed",
-   "locator": "שורה 10"
-  },
-  {
-   "id": "c54",
-   "text": "לדברי בנימיני, חלק מהבעיה הוא שימוש בכלים סטטיסטיים שאינם מתמודדים עם האתגר של הסקה סלקטיבית.",
-   "source": "src2",
-   "quote": "Part of the problem is the use of statistical tools that fail to address the challenge of selective inference.",
-   "status": "confirmed",
-   "locator": "שורה 10"
-  },
-  {
-   "id": "c6",
-   "text": "תלמידיו של בנימיני, יקותיאלי והלר, המשיכו בדרכו, ביחד ולחוד, והוסיפו חידושים לתיאוריית ה-FDR.",
-   "source": "src3",
-   "quote": "Prof. Benjamini was joined by his students Profs. Yekutieli and Heller who continued in his footsteps both together and separately, adding further innovations to the theory of FDR.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c7",
-   "text": "עבודתם הרחיבה את השימושים בשיטת בנימיני-הוכברג לאתגרים בגנומיקה ובמדעי המוח, והציעה שיטות להערכת יכולת השחזור של ממצאים מדעיים.",
-   "source": "src3",
-   "quote": "applying it to challenges in genomics and neuroscience and proposing methods for assessing the reproducibility of scientific findings.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c19",
-   "text": "יקותיאלי והלר, תלמידיו לשעבר של בנימיני, המשיכו לחדש ולהרחיב את שיטת ה-FDR, לחוד וביחד.",
-   "source": "src6",
-   "quote": "Prof. Yekutieli and Prof. Heller, former students of Prof. Benjamini, have continued to innovate and expand the FDR methodology independently and collaboratively.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c67",
-   "text": "מוסד הבית של הפרס הוא קרן המלך בודואן בבלגיה, שממנה את חבר השופטים הבינלאומי ומבצעת את הליך הבחירה.",
-   "source": "src7",
-   "quote": "The home institution of the prize, initiated two years ago, is the King Baudouin Foundation in Belgium, which appoints the international jury and carries out the selection procedure.",
-   "status": "confirmed",
-   "locator": "שורה 72"
-  },
-  {
-   "id": "c14",
-   "text": "הפרס, בסך מיליון דולר, נוסד כמקבילה לפרס נובל, שאינו כולל תחומים מתמטיים.",
-   "source": "src6",
-   "quote": "The $1 million prize, established as an equivalent of the Nobel Prize which does not include mathematical disciplines",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c66",
-   "text": "פרס רוסו ניתן אחת לשנתיים בשנים זוגיות וכולל מדליה, תעודה ופרס כספי של מיליון דולר.",
-   "source": "src7",
-   "quote": "This prize is awarded in even years, and includes a medal, a certificate, and a monetary reward of $1,000,000, similar to the Nobel Prize in other disciplines.",
-   "status": "confirmed",
-   "locator": "שורה 72"
-  },
-  {
-   "id": "c15",
-   "text": "הטקס נערך באוניברסיטה הקתולית של לבן, שבה מחאות של סטודנטים וחברי סגל קראו לחרם אקדמי מלא על אוניברסיטאות ישראליות.",
-   "source": "src6",
-   "quote": "The ceremony was held at the Catholic University of Leuven, where protests by students and faculty members have called for a full academic boycott of Israeli universities.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c16",
-   "text": "מחוץ לבניין הטקס חילקו סטודנטים עלונים הקוראים לחרם מקיף.",
-   "source": "src6",
-   "quote": "Outside the building where the ceremony took place, students distributed flyers advocating for a comprehensive boycott",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c17",
-   "text": "בנאומו בטקס קרא בנימיני לשמור על שיתופי פעולה מדעיים, להימנע מחרמות ולהגן על המדע מהתערבות פוליטית.",
-   "source": "src6",
-   "quote": "He called for the preservation of scientific collaborations, avoidance of boycotts, and protection of science from political interference.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c18",
-   "text": "בנאומו סיפר בנימיני על החטיפה והרצח האכזריים של כרמל גת, ידידת המשפחה.",
-   "source": "src6",
-   "quote": "He also shared the story of the brutal kidnapping and murder of family friend Carmel Gat",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c11",
-   "text": "בנימיני אמר שהזכייה בפרס רוסו היא פרי תהליך ארוך שנזרע וטופח בישראל שנים רבות.",
-   "source": "src3",
-   "quote": "Winning the Rousseeuw Prize is the outcome of a long process, planted and cultivated in Israel for many years, in a fertile academic substrate",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c12",
-   "text": "בנימיני אמר שהוא מקווה שגם בימים הקשים לישראל ולאזור החברות יאפשרו לאקדמיה לשמור על סביבה פתוחה ובריאה.",
-   "source": "src3",
-   "quote": "I hope that even in these difficult times for Israel and the region, our societies will allow academia to sustain an open and healthy environment",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c13",
-   "text": "ב-3 בדצמבר העניקה קרן המלך בודואן בבלגיה את פרס רוסו לבנימיני ולעמיתיו.",
-   "source": "src6",
-   "quote": "On Dec. 3 the King Baudouin Foundation in Belgium awarded the prestigious Rousseeuw Prize in Statistics to Prof. Yoav Benjamini",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c68",
-   "text": "מרכז אדמונד י. ספרא בדיווח באוגוסט 2024 מסר שבנימיני, יקותיאלי והלר זכו בפרס רוסו 2024 לסטטיסטיקה.",
-   "source": "src7",
-   "quote": "Prof. Yoav Benjamini, Edmond J. Safra member, Prof. Daniel Yekutieli, and Prof. Ruth Heller (Statistics) won the prestigious 2024 Rousseeuw Prize for Statistics",
-   "status": "confirmed",
-   "locator": "שורה 71"
-  },
-  {
-   "id": "c70",
-   "text": "יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.",
-   "source": "src8",
-   "quote": "יואב בנימיני נולד בישראל, בן ליוסף וטובה.",
-   "status": "confirmed",
-   "locator": "שורה 35"
-  },
-  {
-   "id": "c71",
-   "text": "יואב בנימיני, שנולד בישראל, הוא פרופסור אמריטוס בחוג לסטטיסטיקה באוניברסיטת תל אביב וחתן פרס ישראל.",
-   "source": "src2",
-   "quote": "Professor of Applied Statistics (Emeritus)",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c72",
-   "text": "פורסם: 1995",
-   "source": "src9",
-   "quote": "מדובר באחד המאמרים הצעירים ביותר ברשימה (פורסם ב-1995)",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c73",
-   "text": "פורסם: 1995",
-   "source": "src10",
-   "quote": "In 1995, Benjamini and Hochberg published a mathematical formulation of the False Discovery Rate (FDR) criterion",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c74",
-   "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
-   "source": "src8",
-   "quote": "מקבל פרס ישראל לשנת תשע\"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c75",
-   "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
-   "source": "src11",
-   "quote": "has won the 2024 Rousseeuw Prize",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c76",
-   "text": "הכרה: פרס ישראל 2012, פרס רוסו 2024",
-   "source": "src10",
-   "quote": "The laureates of the prize are Yoav Benjamini, Daniel Yekutieli, and Ruth Heller from Tel Aviv University.",
-   "status": "confirmed",
-   "locator": "שורה 1"
-  },
-  {
-   "id": "c77",
-   "text": "לפי נימוקי ועדת פרס ישראל, הגישה החדשה נתקלה בחשדנות בתחילת דרכה.",
-   "source": "src12",
-   "quote": "ואף שהיא נתקלה בחשדנות בתחילת דרכה, השיטה הפכה למקובלת ביותר לניתוח השערות מורכבות בתחומי מדע נרחבים.",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c78",
-   "text": "הוא פורסם ב-1995.",
-   "source": "src13",
-   "quote": "Journal of the Royal Statistical Society: Series B (Methodological), Volume 57, Issue 1, January 1995, Pages 289–300",
-   "status": "confirmed",
-   "locator": "שורה 17"
-  },
-  {
-   "id": "c80",
-   "text": "טכנולוגיית המיקרו-מערכים, למשל, אפשרה לבדוק בו-זמנית אלפי גנים.",
-   "source": "src14",
-   "quote": "monitoring expression levels of thousands of genes simultaneously",
-   "status": "confirmed",
-   "locator": "שורה 141"
-  },
-  {
-   "id": "c81",
-   "text": "נוהל בנימיני-יקותיאלי שולט בשיעור התגליות השגויות גם תחת הנחות תלות שרירותיות.",
-   "source": "src15",
-   "quote": "which guarantees FDR control under any type of dependence among the p-values.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c82",
-   "text": "ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.",
-   "source": "src8",
-   "quote": "מקבל פרס ישראל לשנת תשע\"ב בתחום חקר הכלכלה וחקר הסטטיסטיקה.",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c83",
-   "text": "ב-2012 זכה בנימיני בפרס ישראל לחקר הכלכלה והסטטיסטיקה.",
-   "source": "src16",
-   "quote": "2012 Recipient of the Israel Prize for Research in Statistics and Economics.",
-   "status": "confirmed",
-   "locator": "שורה 15"
-  },
-  {
-   "id": "c84",
-   "text": "ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.",
-   "source": "src16",
-   "quote": "2015 Elected member of the Israeli Academy of Sciences and Humanities.",
-   "status": "confirmed",
-   "locator": "שורה 15"
-  },
-  {
-   "id": "c85",
-   "text": "ב-2015 נבחר לאקדמיה הלאומית הישראלית למדעים, וב-2020 לאקדמיה הלאומית למדעים של ארצות הברית.",
-   "source": "src16",
-   "quote": "2020 Elected International Member of the US National Academy of Science.",
-   "status": "confirmed",
-   "locator": "שורה 15"
-  },
-  {
-   "id": "c86",
-   "text": "ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.",
-   "source": "src3",
-   "quote": "The King Baudouin Foundation has awarded the prestigious Rousseeuw Prize for Statistics to Prof. Yoav Benjamini,",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c87",
-   "text": "ב-2024 זכו בנימיני, יקותיאלי והלר בפרס רוסו לסטטיסטיקה.",
-   "source": "src3",
-   "quote": "Prof. Daniel Yekutieli, and Prof. Ruth Heller from the Department of Statistics and Operations Research at Tel Aviv University.",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c88",
-   "text": "יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.",
-   "source": "src8",
-   "quote": "יואב בנימיני נולד בישראל, בן ליוסף וטובה.",
-   "status": "confirmed",
-   "locator": "שורה 35"
-  },
-  {
-   "id": "c89",
-   "text": "יואב בנימיני נולד בישראל ב-5 בינואר 1949, ליוסף וטובה.",
-   "source": "src16",
-   "quote": "Born on 5.1.1949 in Israel.",
-   "status": "confirmed",
-   "locator": "שורה 9"
-  },
-  {
-   "id": "c90",
-   "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
-   "source": "src8",
-   "quote": "1973 תואר בוגר בפיסיקה ובמתמטיקה (בהצטיינות), האוניברסיטה העברית בירושלים",
-   "status": "confirmed",
-   "locator": "שורה 25"
-  },
-  {
-   "id": "c91",
-   "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
-   "source": "src8",
-   "quote": "לאחר שסיים את בית הספר הריאלי בחיפה",
-   "status": "confirmed",
-   "locator": "שורה 35"
-  },
-  {
-   "id": "c92",
-   "text": "הוא למד בבית הספר הריאלי בחיפה, וסיים תואר ראשון בפיזיקה ומתמטיקה ותואר שני במתמטיקה באוניברסיטה העברית.",
-   "source": "src8",
-   "quote": "1976 תואר מוסמך במתמטיקה, האוניברסיטה העברית בירושלים",
-   "status": "confirmed",
-   "locator": "שורה 25"
-  },
-  {
-   "id": "c93",
-   "text": "ב-1981 הצטרף לחוג לסטטיסטיקה וחקר ביצועים באוניברסיטת תל אביב, וב-2000 קודם לפרופסור מן המניין.",
-   "source": "src8",
-   "quote": "1981– חבר בסגל החוג לסטטיסטיקה וחקר ביצועים, אוניברסיטת תל אביב (מ-2000 פרופסור מן המניין)",
-   "status": "confirmed",
-   "locator": "שורה 27"
-  },
-  {
-   "id": "c94",
-   "text": "נהלי FDR שולטים בשגיאות מסוג I באופן פחות מחמיר מנהלי FWER.",
-   "source": "src13",
-   "quote": "This error rate is equivalent to the FWER when all hypotheses are true but is smaller otherwise.",
-   "status": "confirmed",
-   "locator": "שורה 75"
-  },
-  {
-   "id": "c96",
-   "text": "לפי המכלול, השיטה פותחה ב-1989",
-   "source": "src17",
-   "quote": "So, a month later we submitted the paper that was 1989.",
-   "status": "confirmed",
-   "locator": "שורה 16"
-  },
-  {
-   "id": "c-aud-20261127-1",
-   "text": "לדברי בנימיני, המאמר הוגש לראשונה ב-1989, ועבר שלושה כתבי עת במשך כמעט חמש שנים עד שפורסם",
-   "source": "src17",
-   "quote": "So, a month later we submitted the paper that was 1989. And as you mentioned it took us three journals and almost five years",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  }
- ],
- "sources": [
-  {
-   "id": "src2",
-   "label": "Yoav Benjamini's personal page, Tel Aviv University",
-   "url": "https://www.math.tau.ac.il/~ybenja/",
-   "kind": "organisation"
-  },
-  {
-   "id": "src3",
-   "label": "Tel Aviv University, 2024",
-   "url": "https://english.tau.ac.il/node/3629",
-   "kind": "organisation"
-  },
-  {
-   "id": "src4",
-   "label": "Benjamini & Hochberg, J. Royal Statistical Society B 57(1), 1995",
-   "url": "https://www.dcscience.net/Benjamini-Hochberg-1995-FDR.pdf",
-   "kind": "press"
-  },
-  {
-   "id": "src6",
-   "label": "Tel Aviv University, 2024",
-   "url": "https://english.tau.ac.il/node/3697",
-   "kind": "organisation"
-  },
-  {
-   "id": "src7",
-   "label": "Tel Aviv University Safra Center, 8.2024",
-   "url": "https://safrabio.cs.tau.ac.il/benjamini_heller_yekutieli_win_rousseeuw_prize_for_statistics",
-   "kind": "organisation"
-  },
-  {
-   "id": "src8",
-   "label": "Israel Prize (Ministry of Education): Prof. Yoav Benjamini",
-   "url": "https://israel-prize.education.gov.il/israel-prize-recipients/pras-israel-catalog/yoav-benjamini/",
-   "kind": "official"
-  },
-  {
-   "id": "src9",
-   "label": "Tel Aviv University: Article by Professors Benjamini and Hochberg ranked among the 100 most cited scientific articles of all time",
-   "url": "https://goodtoknow.tau.ac.il/news_benjamini_hochberg",
-   "kind": "official"
-  },
-  {
-   "id": "src10",
-   "label": "Tel Aviv University: Article by Professors Benjamini and Hochberg ranked among the 100 most cited scientific articles of all time",
-   "url": "https://kbs-frb.be/en/second-rousseeuw-prize-statistics-awarded",
-   "kind": "official"
-  },
-  {
-   "id": "src11",
-   "label": "Israel Prize (Ministry of Education): Prof. Yoav Benjamini",
-   "url": "https://statistics.berkeley.edu/about/news/former-visiting-professor-benjamini-wins-rousseeuw-prize",
-   "kind": "official"
-  },
-  {
-   "id": "src12",
-   "label": "ynet: Israel Prize in Economics and Statistics Research to be awarded to Yoav Benjamini",
-   "url": "https://www.ynet.co.il/articles/0,7340,L-4187746,00.html",
-   "kind": "press"
-  },
-  {
-   "id": "src13",
-   "label": "Oxford Academic (JRSS-B): Benjamini & Hochberg, Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
-   "url": "https://academic.oup.com/jrsssb/article/57/1/289/7035855",
-   "kind": "reference"
-  },
-  {
-   "id": "src14",
-   "label": "Reiner, Yekutieli & Benjamini, Bioinformatics 2003 (abstract, via Ben-Gurion University): Identifying differentially expressed genes using false discovery rate controlling procedures",
-   "url": "https://www.bgu.ac.il/en/researcher/anat-reiner-benaim/publications/327279644/",
-   "kind": "reference"
-  },
-  {
-   "id": "src15",
-   "label": "arXiv (Döhler): A discrete modification of the Benjamini-Yekutieli procedure",
-   "url": "https://ar5iv.labs.arxiv.org/html/1612.04838",
-   "kind": "reference"
-  },
-  {
-   "id": "src16",
-   "label": "Ministry of Education, Israel Prize: Prof. Yoav Benjamini",
-   "url": "https://www.math.tau.ac.il/%7Eybenja/YoavBenjaminiLongCV.html",
-   "kind": "official"
-  },
-  {
-   "id": "src17",
-   "label": "Stats + Stories podcast, Episode 108: The False Discovery Rate (interview with Yoav Benjamini)",
-   "url": "https://statsandstories.net/methods/the-false-discovery-rate",
-   "kind": "press"
-  }
- ],
- "media": [
-  {
-   "id": "m1",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav%20Benjamini.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Yoav_Benjamini.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "ayeletb",
-   "licence": "CC BY-SA 1.0",
-   "hosting": "hotlink",
-   "caption": "Portrait of Yoav Benjamini, outdoors, in an open area with vegetation in the background.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
-   "date": "2011-02-05",
-   "width": 968,
-   "height": 1080
-  },
-  {
-   "id": "m2",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoav%20Benjamini%20Prize.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Yoav_Benjamini_Prize.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Joebande123",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "caption": "Five people stand in front of a Rousseeuw Prize for Statistics sign, and one of them holds a framed prize certificate.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2024-12-05",
-   "width": 1600,
-   "height": 1204
-  },
-  {
-   "id": "m3",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ZGU4SlE9Pu8",
-   "youtube_id": "ZGU4SlE9Pu8",
-   "source_page": "https://www.youtube.com/watch?v=ZGU4SlE9Pu8",
-   "source_name": "YouTube",
-   "credit": "Leda Liang",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Trevor Hastie and Rob Tibshirani interview Yoav Benjamini about his work on multiple hypothesis testing and the false discovery rate.",
-   "illustrates": [
-    "c3",
-    "c8",
-    "c9",
-    "c10"
-   ],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m4",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=bV4OIv7hUWI",
-   "youtube_id": "bV4OIv7hUWI",
-   "source_page": "https://www.youtube.com/watch?v=bV4OIv7hUWI",
-   "source_name": "YouTube",
-   "credit": "Rousseeuw Prize for Statistics",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Rousseeuw Prize winners Benjamini, Heller and Yekutieli present an in-depth overview of their research on the false discovery rate.",
-   "illustrates": [
-    "c6",
-    "c7",
-    "c19"
-   ],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m5",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=q4CYEqr5md4",
-   "youtube_id": "q4CYEqr5md4",
-   "source_page": "https://www.youtube.com/watch?v=q4CYEqr5md4",
-   "source_name": "YouTube",
-   "credit": "Rousseeuw Prize for Statistics",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Footage of the 2024 Rousseeuw Prize for Statistics ceremony in Leuven, Belgium.",
-   "illustrates": [
-    "c1",
-    "c13",
-    "c17"
-   ],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m6",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=ACGjlREqHPc",
-   "youtube_id": "ACGjlREqHPc",
-   "source_page": "https://www.youtube.com/watch?v=ACGjlREqHPc",
-   "source_name": "YouTube",
-   "credit": "Ayelet Benjamini",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Benjamini speaks at a ceremony in honor of receiving the Rousseeuw Prize at Tel Aviv University on 1.1.2025.",
-   "illustrates": [
-    "c11",
-    "c12"
-   ],
-   "spoken": "he",
-   "audio_tracks": [
-    "he"
-   ]
-  },
-  {
-   "id": "m7",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=8EWnB_ZKRc4",
-   "youtube_id": "8EWnB_ZKRc4",
-   "source_page": "https://www.youtube.com/watch?v=8EWnB_ZKRc4",
-   "source_name": "YouTube",
-   "credit": "RoyalStatSoc",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Interview with Yoav Benjamini at the Royal Statistical Society conference in Edinburgh in 2009.",
-   "illustrates": [],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m16",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1971%20ISRAEL%20PRIZE%20AWARD%20CEREMONY%20D508-069.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:1971_ISRAEL_PRIZE_AWARD_CEREMONY_D508-069.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "COHEN FRITZ",
-   "licence": "Public domain",
-   "hosting": "hotlink",
-   "caption": "Minister of Education Yigal Allon opens the Israel Prize ceremony at Wise Auditorium at the Hebrew University of Jerusalem, 1971",
-   "illustrates": [],
-   "date": "1971-04-29",
-   "width": 3072,
-   "height": 2048,
-   "role": "related"
-  },
-  {
-   "id": "m17",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gideon%20Saar%20giving%20Israel%20Prize%20to%20Pnina%20Klein%20D1139-119.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Gideon_Saar_giving_Israel_Prize_to_Pnina_Klein_D1139-119.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Moshe Milner",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "caption": "Minister of Education Gideon Sa'ar presents the Israel Prize to Prof. Pnina Klein at the ceremony, 2011",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2011-05-10",
-   "width": 3511,
-   "height": 2709,
-   "role": "related"
-  },
-  {
-   "id": "m21",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/151122%20tel%20aviv%20-%20university%20PikiWiki%20Israel.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:151122_tel_aviv_-_university_PikiWiki_Israel.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Israel Parker",
-   "licence": "CC BY 2.5",
-   "hosting": "hotlink",
-   "caption": "An Israeli flag on the wall of a building at Tel Aviv University, at night",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by/2.5",
-   "date": "2026-10-17",
-   "width": 1370,
-   "height": 1912,
-   "role": "related"
-  },
-  {
-   "id": "m25",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conference%20of%20Former%20Ministers%20of%20Justice%20in%20Memory%20of%20Shmuel%20Tamir.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Conference_of_Former_Ministers_of_Justice_in_Memory_of_Shmuel_Tamir.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "GurevichItay",
-   "licence": "CC0",
-   "hosting": "hotlink",
-   "caption": "The Bar-Shira Auditorium at Tel Aviv University during a conference, with a panel on the stage and an audience in the hall",
-   "illustrates": [],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2017-06-11",
-   "width": 1936,
-   "height": 1296,
-   "role": "related"
-  },
-  {
-   "id": "m26",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Hadani%20collection%20%28990048235530205171%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_%28990048235530205171%29.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer",
-   "licence": "CC BY 4.0",
-   "hosting": "hotlink",
-   "caption": "Side portrait of a female student at Tel Aviv University, black-and-white photograph",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "date": "1969",
-   "width": 2015,
-   "height": 3296,
-   "role": "related"
-  }
- ],
- "check": {
-  "passed": true,
-  "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
-  "checked_at": "2026-11-20T23:09:42Z",
-  "counts": {
-   "confirmed": 65,
-   "not_confirmed": 0,
-   "deleted_sentences": 4,
-   "first_round_confirmed": 70,
-   "first_round_contradicted": 1,
-   "first_round_unverifiable": 4
-  },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
- },
- "meta": {
-  "run": "benjamini-hochberg-false-discovery-rate",
-  "pipeline": "scripts/museum/museum_line.py",
-  "models": {
-   "research": "sonnet-5-5",
-   "extract": "sonnet-5-5",
-   "media": "sonnet-5-5",
-   "write": "opus-5-5 medium",
-   "check": "opus-5-5 medium",
-   "fix": "opus-5-5 medium"
-  },
-  "source_quality": {
-   "sources": 15,
-   "wikipedia": 0,
-   "strong": 1,
-   "ok": false,
-   "warnings": [
-    "only 1 official/court/press/book sources"
-   ]
-  },
-  "wiki_cleanup": {
-   "at": "2026-11-27T14:24:00Z",
-   "targets": 21,
-   "resourced": 15,
-   "kept_on_other_sources": 0,
-   "deleted": 6
-  }
- },
- "lang": "en",
- "translation": {
-  "from": "he",
-  "translator": "claude-opus-5-5",
-  "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-27T14:24:37Z",
-  "passed": true,
-  "items": 110,
-  "pairs_checked": 10,
-  "reused": 94,
-  "first_round_flagged": 2,
-  "still_flagged": 0,
-  "flagged": [],
-  "quote_translations": {
-   "c70": "Yoav Benjamini was born in Israel, the son of Yosef and Tova.",
-   "c72": "It is one of the youngest articles on the list (published in 1995)",
-   "c74": "Recipient of the Israel Prize for the year Tasha\"b in the field of economics research and statistics research.",
-   "c77": "And although it met with suspicion at the start of its path, the method became the most accepted for analyzing complex hypotheses in broad fields of science.",
-   "c82": "Recipient of the Israel Prize for the year Tasha\"b in the field of economics research and statistics research.",
-   "c88": "Yoav Benjamini was born in Israel, the son of Yosef and Tova.",
-   "c90": "1973 Bachelor's degree in physics and mathematics (with honors), the Hebrew University of Jerusalem",
-   "c91": "After he finished the Reali School in Haifa",
-   "c92": "1976 Master's degree in mathematics, the Hebrew University of Jerusalem",
-   "c93": "1981– Member of the faculty of the Department of Statistics and Operations Research, Tel Aviv University (from 2000 full professor)"
-  }
- }
 }

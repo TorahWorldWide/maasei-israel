@@ -26,7 +26,7 @@
    ]
   },
   {
-   "text": "In 1887 he published the first pamphlet of the new language under the pen name Doktoro Esperanto,",
+   "text": "In 1887 he published the first pamphlet of the new language under the pen name Doktoro Esperanto.",
    "claims": [
     "c18"
    ]
@@ -114,7 +114,9 @@
    "label": "Recognition",
    "value": "UNESCO resolution in Montevideo, 1954",
    "claims": [
-    "c116"
+    "c116",
+    "c130",
+    "c131"
    ]
   }
  ],
@@ -138,7 +140,7 @@
       ]
      },
      {
-      "text": "According to a Ministry of Education booklet, he was the eldest of nine children.",
+      "text": "According to a guide by the memorial site for Białystok Jewry, he was the eldest of nine children.",
       "claims": [
        "c4"
       ]
@@ -238,7 +240,7 @@
       ]
      },
      {
-      "text": "At an early stage he also proposed a Jewish colony in the Mississippi River valley.",
+      "text": "In his first published article on Zionism, he proposed a Jewish colony on fertile land along the Mississippi River instead of in the Land of Israel.",
       "claims": [
        "c44"
       ]
@@ -287,7 +289,7 @@
       ]
      },
      {
-      "text": "In the end he found a publisher in Warsaw, Chaim Kelter.",
+      "text": "In the end the book was printed in Warsaw, at Chaim Kelter's printing house.",
       "claims": [
        "c117",
        "c118"
@@ -309,7 +311,7 @@
       ]
      },
      {
-      "text": "According to the Ministry of Education booklet, he published the foundations of the language after ten years of work.",
+      "text": "According to the guide by the memorial site for Białystok Jewry, he published the foundations of the language after ten years of work.",
       "claims": [
        "c22"
       ]
@@ -323,7 +325,7 @@
     ],
     [
      {
-      "text": "The name Esperanto for the language itself became established only in 1889, when people began using Zamenhof's pen name as the name of the language.",
+      "text": "In 1889 the early speakers began calling the language itself Esperanto, after Zamenhof's pen name.",
       "claims": [
        "c122"
       ]
@@ -657,13 +659,13 @@
       ]
      },
      {
-      "text": "As of December 2020, 3.38 million learners had taken Duolingo's Esperanto courses.",
+      "text": "According to figures Duolingo gave Davar, as of December 2020, 3.38 million learners had taken the company's Esperanto courses.",
       "claims": [
        "c132"
       ]
      },
      {
-      "text": "The PAP agency reported that about thirty students complete an Esperanto course every day.",
+      "text": "In 2017, marking 100 years since Zamenhof's death, the PAP agency wrote that about thirty students were reportedly completing an Esperanto course every day.",
       "claims": [
        "c102"
       ]
@@ -788,7 +790,7 @@
      ]
     },
     {
-     "says": "According to the Ministry of Education booklet, the language has about 100 thousand roots",
+     "says": "According to the guide by the memorial site for Białystok Jewry, the language has about 100 thousand roots",
      "claims": [
       "c28"
      ]
@@ -836,7 +838,7 @@
      ]
     },
     {
-     "says": "According to the Ministry of Education booklet, about 1.5 million",
+     "says": "According to the guide by the memorial site for Białystok Jewry, about 1.5 million",
      "claims": [
       "c99"
      ]
@@ -1760,9 +1762,9 @@
   },
   {
    "id": "src3",
-   "label": "Книга еврейской мудрости (Jewage), biography of Zamenhof",
+   "label": "JewAge, a user-contributed wiki (text derived from Wikipedia): biography of Zamenhof",
    "url": "https://www.jewage.org/wiki/ru/Article:Ludwig_Lazarus_Zamenhof_-_biography",
-   "kind": "reference"
+   "kind": "other"
   },
   {
    "id": "src4",
@@ -1772,9 +1774,9 @@
   },
   {
    "id": "src7",
-   "label": "Ministry of Education, booklet on the Jews of Białystok",
+   "label": "Memorial site for Białystok Jewry in Yehud: a tour guide to Białystok by Amir HaSechel (file hosted on the Ministry of Education server)",
    "url": "https://meyda.education.gov.il/files/noar/bialistok1.pdf",
-   "kind": "official"
+   "kind": "other"
   },
   {
    "id": "src8",
@@ -1814,7 +1816,7 @@
   },
   {
    "id": "src14",
-   "label": "La Ondo de Esperanto (sezonoj.ru): La Unua Libro",
+   "label": "Esperantopedia: History of Esperanto, from 1887 to today (anonymous reference site)",
    "url": "https://esperantopedia.org/about/history/",
    "kind": "other"
   },
@@ -1862,9 +1864,9 @@
   },
   {
    "id": "src22",
-   "label": "Universala Esperanto-Asocio (uea.facila.org): La Unua Libro",
+   "label": "Blog: unsigned Spanish-language article on bibliotekoj.org (esperantajbitoj section) about the First Book of Esperanto",
    "url": "https://bibliotekoj.org/esperantajbitoj/pongamos-que-hablo-de-madrid.html",
-   "kind": "organisation"
+   "kind": "other"
   },
   {
    "id": "src9001",
@@ -1999,7 +2001,7 @@
    "credit": "Chabe01",
    "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
-   "caption": "A bronze fur statue of Zamenhof, with glasses, a beard and a bow tie, and a star on the jacket lapel. The inscription on the base: L. Zamenhof. The statue is in Esperanto Square in Choisy-le-Roi.",
+   "caption": "A bronze bust of Zamenhof, with glasses, a beard and a bow tie, and a star on the jacket lapel. The inscription on the base: L. Zamenhof. The bust is in Esperanto Square in Choisy-le-Roi.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2022-04-07",
@@ -2879,9 +2881,17 @@
    "deleted_sentences": 6,
    "first_round_confirmed": 113,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 12
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 12,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "zamenhof-esperanto",

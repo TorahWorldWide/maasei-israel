@@ -4,7 +4,7 @@
  "deed": "רוברט לפקוביץ והקולטנים המצומדים לחלבון G",
  "canonical_type": "scientific-discovery",
  "year": "1968",
- "title": "רוברט לפקוביץ חשף את הקולטנים שדרכם פועלות תרופות רבות, וזכה בנובל לכימיה",
+ "title": "רוברט לפקוביץ חשף עם צוותו את הקולטנים שדרכם פועלות תרופות רבות, וזכה בנובל לכימיה יחד עם בריאן קובילקה",
  "trailer": [
   {
    "text": "רוברט לפקוביץ הוא רופא אמריקאי, שב-1972 גויס למרכז הרפואי של אוניברסיטת דיוק כדי לפתח בו תוכנית בקרדיולוגיה מולקולרית.",
@@ -97,9 +97,10 @@
   },
   {
    "label": "תלמידים",
-   "value": "יותר מ-200 מתמחים",
+   "value": "יותר מ-200 מתמחים, נכון ל-2012",
    "claims": [
-    "c48"
+    "c48",
+    "c61"
    ]
   }
  ],
@@ -465,10 +466,9 @@
     ],
     [
      {
-      "text": "לפי סניידרמן, לפקוביץ הגה את רעיון הליגנד ה\"מוטה\" כשקרא על ליגנד לקולטן אנגיוטנסין, וביום שלמחרת השיג 12 ליגנדים לקולטן; הממצאים הראשונים פורסמו ב-2003.",
+      "text": "לפי סניידרמן, לפקוביץ הגה את רעיון הליגנד ה\"מוטה\" כשקרא על ליגנד לקולטן אנגיוטנסין, וביום שלמחרת השיג 12 ליגנדים לקולטן.",
       "claims": [
-       "c65",
-       "c-aud-20261127-1"
+       "c65"
       ]
      },
      {
@@ -566,7 +566,7 @@
       ]
      },
      {
-      "text": "לפי סניידרמן, הוא זכה ביותר מ-60 פרסים חשובים.",
+      "text": "לפי סניידרמן, עד 2011 זכה ביותר מ-60 פרסים חשובים.",
       "claims": [
        "c62"
       ]
@@ -594,13 +594,7 @@
       ]
      },
      {
-      "text": "לפקוביץ הדריך יותר מ-200 מתמחים.",
-      "claims": [
-       "c48"
-      ]
-     },
-     {
-      "text": "דיקן בית הספר לרפואה של דיוק אמרה שהוא השפיע השפעה עמוקה על הקריירות של יותר מ-200 סטודנטים ועמיתי פוסט-דוקטורט.",
+      "text": "באותה שנה אמרה דיקן בית הספר לרפואה של דיוק שהוא השפיע השפעה עמוקה על הקריירות של יותר מ-200 סטודנטים ועמיתי פוסט-דוקטורט.",
       "claims": [
        "c61"
       ]
@@ -608,9 +602,10 @@
     ],
     [
      {
-      "text": "ב-2021 פרסם לפקוביץ ספר זכרונות.",
+      "text": "ב-2021 פרסם לפקוביץ ספר זכרונות, שכתב יחד עם רנדי הול.",
       "claims": [
-       "c90"
+       "c90",
+       "c-fix-1"
       ]
      },
      {
@@ -1294,7 +1289,7 @@
   },
   {
    "id": "c72",
-   "text": "לפי הבלוגר, ב-12 השנים האחרונות פוענחו יותר מttuzin מבנים גבישיים של קולטנים מצומדי חלבון G.",
+   "text": "לפי הבלוגר, ב-12 השנים האחרונות פוענחו יותר מתריסר מבנים גבישיים של קולטנים מצומדי חלבון G.",
    "source": "src8",
    "quote": "In the last 12 years more than a dozen GPCR crystal structures have been resolved.",
    "status": "confirmed",
@@ -1378,7 +1373,7 @@
    "source": "src9001",
    "quote": "Contributed by Robert J. Lefkowitz, July 18, 2003",
    "locator": "audit 2026-11-27",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "checker_note": "audit: quote found on the fetched page"
   },
   {
@@ -1407,6 +1402,13 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ב-2021 פרסם לפקוביץ ספר זכרונות, שכתב יחד עם רנדי הול.",
+   "source": "src12",
+   "quote": "Randy Hall, (left) co-author of Lekfowitz’ memoir and his wife Liberty",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1430,7 +1432,7 @@
   },
   {
    "id": "src5",
-   "label": "Duke Health, לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012",
+   "label": "Duke Health, הודעה לעיתונות: לפקוביץ חולק את פרס נובל בכימיה, 10.10.2012",
    "url": "https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize",
    "kind": "organisation"
   },
@@ -1442,13 +1444,13 @@
   },
   {
    "id": "src7",
-   "label": "Journal of Clinical Investigation, מאמר על לפקוביץ ופרס נובל, 2012",
+   "label": "Journal of Clinical Investigation, ראלף סניידרמן, דברי הצגה של רוברט לפקוביץ לקראת מדליית קובר, 3.10.2011",
    "url": "https://www.jci.org/articles/view/60816",
-   "kind": "press"
+   "kind": "academic"
   },
   {
    "id": "src8",
-   "label": "Scientific American, The Curious Wavefunction, 10.10.2012",
+   "label": "Scientific American, הבלוג The Curious Wavefunction, פוסט דעה של כותב חיצוני, אשוטוש ג'וגלקר",
    "url": "https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/",
    "kind": "press"
   },
@@ -1466,7 +1468,7 @@
   },
   {
    "id": "src11",
-   "label": "Royal Swedish Academy of Sciences: Nobelpriset i kemi 2012",
+   "label": "האקדמיה המלכותית השוודית למדעים, הודעה לעיתונות: פרס נובל בכימיה 2012, 10.10.2012",
    "url": "https://kva.se/en/news/nobelpriset-i-kemi-2012-2",
    "kind": "official"
   },
@@ -1884,14 +1886,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-22T02:03:39Z",
   "counts": {
-   "confirmed": 94,
+   "confirmed": 93,
    "not_confirmed": 0,
    "deleted_sentences": 2,
    "first_round_confirmed": 97,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 11
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 11,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "robert-lefkowitz-g-protein-receptors",

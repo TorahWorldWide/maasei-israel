@@ -104,7 +104,7 @@
       ]
      },
      {
-      "text": "In an interview he gave in 2021, he said that his family came to Jerusalem in a harsh winter.",
+      "text": "In an interview posted on YouTube in 2021, he said that his family came to Jerusalem in a harsh winter.",
       "claims": [
        "c1110"
       ]
@@ -183,7 +183,7 @@
    "paragraphs": [
     [
      {
-      "text": "More than 150 kinds of medical equipment are available for short-term loan, according to Friends of Yad Sarah.",
+      "text": "As of 2026, according to the Friends of Yad Sarah website, more than 150 kinds of medical equipment are available for short-term loan.",
       "claims": [
        "c331"
       ]
@@ -297,7 +297,7 @@
     ],
     [
      {
-      "text": "Budget Key ranks Yad Sarah third by number of volunteers among organizations active in the field of health and life-saving.",
+      "text": "According to Budget Key, whose latest data are from 2024, Yad Sarah ranks third by number of volunteers among organizations active in the field of health and life-saving.",
       "claims": [
        "c317"
       ]
@@ -414,7 +414,7 @@
       ]
      },
      {
-      "text": "In June 2003 he defeated Nir Barkat and was elected mayor.",
+      "text": "In June 2003 he defeated Nir Barkat and was elected mayor for a full term.",
       "claims": [
        "c013"
       ]
@@ -1255,7 +1255,7 @@
   },
   {
    "id": "src8",
-   "label": "Lev Patuach Yad Mushetet (An Open Heart, an Outstretched Hand), Yaakov Wittenberg (page on pai-net), 17.11.2025",
+   "label": "Blog post on pai-net by Yaakov Wittenberg, from his book Lev Patuach Yad Mushetet (An Open Heart, an Outstretched Hand), 17.11.2025",
    "url": "https://www.pai-net.org.il/post/%D7%9C%D7%91-%D7%A4%D7%AA%D7%95%D7%97-%D7%99%D7%93-%D7%9E%D7%95%D7%A9%D7%98%D7%AA-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%94-%D7%A9%D7%9C-%D7%99%D7%93-%D7%A9%D7%A8%D7%94-%D7%A1%D7%A4%D7%A8-%D7%9E%D7%90%D7%AA-%D7%99%D7%A2%D7%A7%D7%91-%D7%95%D7%99%D7%98%D7%A0%D7%91%D7%A8%D7%92",
    "kind": "press"
   },
@@ -1285,7 +1285,7 @@
   },
   {
    "id": "src13",
-   "label": "Arizona Jewish Post, Phyllis Braun, 5.4.2013",
+   "label": "Arizona Jewish Post, Sheila Wilensky, 5.4.2013",
    "url": "https://azjewishpost.com/2013/israel-at-65-yad-sarah-provides-lifeline-to-elderly-disabled",
    "kind": "press"
   },
@@ -1861,9 +1861,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 77,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "yad-sarah",

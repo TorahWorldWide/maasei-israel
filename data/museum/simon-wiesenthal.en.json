@@ -411,12 +411,6 @@
    "paragraphs": [
     [
      {
-      "text": "In 1963 Wiesenthal located Karl Silberbauer, then a police inspector in Austria.",
-      "claims": [
-       "c27"
-      ]
-     },
-     {
       "text": "Dutch neo-Nazi propagandists were fairly successful in their attempts to discredit the authenticity of Anne Frank's diary, until in 1963 Wiesenthal located Karl Silberbauer, then a police inspector in Austria.",
       "claims": [
        "c27"
@@ -461,7 +455,7 @@
     ],
     [
      {
-      "text": "According to the encyclopedia, he helped bring approximately eleven hundred war criminals to justice",
+      "text": "According to the encyclopedia, he helped bring approximately eleven hundred war criminals to justice.",
       "claims": [
        "c39"
       ]
@@ -585,7 +579,7 @@
     ],
     [
      {
-      "text": "According to the EBSCO encyclopedia, Holocaust survivors and Nazi hunters, among them Elie Wiesel, accused Wiesenthal of gross exaggeration in some of his claims.",
+      "text": "According to the EBSCO encyclopedia, some fellow Holocaust survivors and Nazi hunters, among them Elie Wiesel, accused Wiesenthal of gross exaggeration in some of his claims.",
       "claims": [
        "c54"
       ]
@@ -628,7 +622,7 @@
     ],
     [
      {
-      "text": "According to the EBSCO encyclopedia, Wiesenthal brought a libel suit against Kreisky, and eventually reached an out-of-court settlement",
+      "text": "According to the EBSCO encyclopedia, Wiesenthal brought a libel suit against Kreisky, and eventually reached an out-of-court settlement.",
       "claims": [
        "c52"
       ]
@@ -746,6 +740,24 @@
      "says": "According to the EBSCO encyclopedia, the West German government's files held more than 160,000 names, most of them never tried",
      "claims": [
       "c42"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9",
+   "question": "When was Eichmann executed?",
+   "versions": [
+    {
+     "says": "According to the Wiesenthal Center, on May 31, 1961",
+     "claims": [
+      "c19"
+     ]
+    },
+    {
+     "says": "According to the news site JNS, a few minutes past midnight on 1 June 1962",
+     "claims": [
+      "c900"
      ]
     }
    ]
@@ -1106,7 +1118,7 @@
   },
   {
    "id": "c54",
-   "text": "לפי אנציקלופדיית אבסקו, ניצולי שואה וציידי נאצים, ובהם אלי ויזל, האשימו את ויזנטל בהגזמה חמורה בחלק מטענותיו.",
+   "text": "לפי אנציקלופדיית אבסקו, חלק מעמיתיו ניצולי השואה וציידי הנאצים, ובהם אלי ויזל, האשימו את ויזנטל בהגזמה חמורה בחלק מטענותיו.",
    "source": "src3",
    "quote": "some fellow Holocaust survivors and Nazi hunters, including Nobel laureate Elie Wiesel, accused Wiesenthal of gross exaggeration in some of his claims",
    "status": "confirmed",
@@ -1278,7 +1290,7 @@
   },
   {
    "id": "src5",
-   "label": "History Hit / History.co.uk, Simon Wiesenthal: The Real Nazi Hunter",
+   "label": "Sky HISTORY (UK TV channel), article tied to its own programming and partly promotional: Simon Wiesenthal: The Real Nazi Hunter",
    "url": "https://www.history.co.uk/articles/simon-wiesenthal-the-real-nazi-hunter",
    "kind": "press"
   },
@@ -1314,15 +1326,15 @@
   },
   {
    "id": "src11",
-   "label": "Ynetnews: Wiesenthal buried in Herzliya",
+   "label": "JTA archive, news brief: Simon Wiesenthal was buried in Israel",
    "url": "https://www.jta.org/archive/simon-wiesenthal-was-buried-in-israel-dignitaries-from",
    "kind": "press"
   },
   {
    "id": "src12",
-   "label": "Jewish Telegraphic Agency: Simon Wiesenthal was buried in Israel",
+   "label": "EBSCO Research Starters, Simon Wiesenthal (biography reference entry)",
    "url": "https://www.ebsco.com/research-starters/biography/simon-wiesenthal/",
-   "kind": "press"
+   "kind": "reference"
   },
   {
    "id": "src13",
@@ -2216,14 +2228,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-13T20:44:14Z",
   "counts": {
-   "confirmed": 83,
+   "confirmed": 82,
    "not_confirmed": 0,
    "deleted_sentences": 3,
    "first_round_confirmed": 100,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "simon-wiesenthal",

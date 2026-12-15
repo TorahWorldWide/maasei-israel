@@ -4,7 +4,7 @@
  "deed": "רוברט לפקוביץ והקולטנים המצומדים לחלבון G",
  "canonical_type": "scientific-discovery",
  "year": "1968",
- "title": "Robert Lefkowitz uncovered the receptors through which many drugs act, and won the Nobel Prize in Chemistry",
+ "title": "Robert Lefkowitz and his team uncovered the receptors through which many drugs act, and he won the Nobel Prize in Chemistry together with Brian Kobilka",
  "trailer": [
   {
    "text": "Robert Lefkowitz is an American physician who in 1972 was recruited by Duke University Medical Center to develop a program in molecular cardiology there.",
@@ -97,9 +97,10 @@
   },
   {
    "label": "Students",
-   "value": "More than 200 trainees",
+   "value": "More than 200 trainees, as of 2012",
    "claims": [
-    "c48"
+    "c48",
+    "c61"
    ]
   }
  ],
@@ -465,10 +466,9 @@
     ],
     [
      {
-      "text": "According to Snyderman, Lefkowitz conceived the idea of the \"biased\" ligand while reading about a ligand for the angiotensin receptor, and by the next day he had secured 12 ligands to the receptor; the first findings were published in 2003.",
+      "text": "According to Snyderman, Lefkowitz conceived the idea of the \"biased\" ligand while reading about a ligand for the angiotensin receptor, and by the next day he had secured 12 ligands to the receptor.",
       "claims": [
-       "c65",
-       "c-aud-20261127-1"
+       "c65"
       ]
      },
      {
@@ -566,7 +566,7 @@
       ]
      },
      {
-      "text": "According to Snyderman, he has won more than 60 important awards.",
+      "text": "According to Snyderman, by 2011 he had won more than 60 important awards.",
       "claims": [
        "c62"
       ]
@@ -594,13 +594,7 @@
       ]
      },
      {
-      "text": "Lefkowitz has mentored more than 200 trainees.",
-      "claims": [
-       "c48"
-      ]
-     },
-     {
-      "text": "The dean of Duke's School of Medicine said that he has had a profound influence on the careers of more than 200 students and postdoctoral fellows.",
+      "text": "That year, the dean of Duke's School of Medicine said that he had had a profound influence on the careers of more than 200 students and postdoctoral fellows.",
       "claims": [
        "c61"
       ]
@@ -608,9 +602,10 @@
     ],
     [
      {
-      "text": "In 2021 Lefkowitz published a memoir.",
+      "text": "In 2021 Lefkowitz published a memoir, which he wrote together with Randy Hall.",
       "claims": [
-       "c90"
+       "c90",
+       "c-fix-1"
       ]
      },
      {
@@ -1294,7 +1289,7 @@
   },
   {
    "id": "c72",
-   "text": "לפי הבלוגר, ב-12 השנים האחרונות פוענחו יותר מttuzin מבנים גבישיים של קולטנים מצומדי חלבון G.",
+   "text": "לפי הבלוגר, ב-12 השנים האחרונות פוענחו יותר מתריסר מבנים גבישיים של קולטנים מצומדי חלבון G.",
    "source": "src8",
    "quote": "In the last 12 years more than a dozen GPCR crystal structures have been resolved.",
    "status": "confirmed",
@@ -1378,7 +1373,7 @@
    "source": "src9001",
    "quote": "Contributed by Robert J. Lefkowitz, July 18, 2003",
    "locator": "audit 2026-11-27",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "checker_note": "audit: quote found on the fetched page"
   },
   {
@@ -1407,6 +1402,13 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "In 2021 Lefkowitz published a memoir, which he wrote together with Randy Hall.",
+   "source": "src12",
+   "quote": "Randy Hall, (left) co-author of Lekfowitz’ memoir and his wife Liberty",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1430,7 +1432,7 @@
   },
   {
    "id": "src5",
-   "label": "Duke Health, Lefkowitz shares Nobel Prize in Chemistry, 10.10.2012",
+   "label": "Duke Health, press release: Lefkowitz shares Nobel Prize in Chemistry, 10.10.2012",
    "url": "https://corporate.dukehealth.org/news/lefkowitz-shares-chemistry-nobel-prize",
    "kind": "organisation"
   },
@@ -1442,13 +1444,13 @@
   },
   {
    "id": "src7",
-   "label": "Journal of Clinical Investigation, article on Lefkowitz and the Nobel Prize, 2012",
+   "label": "Journal of Clinical Investigation, Ralph Snyderman, Introduction of Robert J. Lefkowitz for the Kober Medal, 3.10.2011",
    "url": "https://www.jci.org/articles/view/60816",
-   "kind": "press"
+   "kind": "academic"
   },
   {
    "id": "src8",
-   "label": "Scientific American, The Curious Wavefunction, 10.10.2012",
+   "label": "Scientific American, The Curious Wavefunction blog, opinion post by outside contributor Ashutosh Jogalekar",
    "url": "https://www.scientificamerican.com/blog/the-curious-wavefunction/g-protein-coupled-receptors-gpcrs-win-2012-nobel-prize-in-chemistry/",
    "kind": "press"
   },
@@ -1466,7 +1468,7 @@
   },
   {
    "id": "src11",
-   "label": "Royal Swedish Academy of Sciences: Nobelpriset i kemi 2012",
+   "label": "Royal Swedish Academy of Sciences, press release: The Nobel Prize in Chemistry 2012, 10.10.2012",
    "url": "https://kva.se/en/news/nobelpriset-i-kemi-2012-2",
    "kind": "official"
   },
@@ -1884,14 +1886,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-22T02:03:39Z",
   "counts": {
-   "confirmed": 94,
+   "confirmed": 93,
    "not_confirmed": 0,
    "deleted_sentences": 2,
    "first_round_confirmed": 97,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 11
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 11,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "robert-lefkowitz-g-protein-receptors",

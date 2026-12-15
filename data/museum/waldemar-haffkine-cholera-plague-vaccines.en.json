@@ -282,9 +282,10 @@
       ]
      },
      {
-      "text": "In the Katal Bagan neighbourhood in Calcutta he vaccinated 116 of about 200 residents.",
+      "text": "In the Katal Bagan neighbourhood in Calcutta, Haffkine and Simpson made the first inoculations, and 116 of about 200 residents were vaccinated.",
       "claims": [
-       "c20"
+       "c20",
+       "c-fix-1"
       ]
      },
      {
@@ -320,7 +321,7 @@
       ]
      },
      {
-      "text": "In 1915 the statisticians Greenwood and Yule examined eight results and found that in three of them the reduction in the number of attacks in the inoculated relative to the uninoculated created a strong presumption in favour of Haffkine's vaccine, while in the other results the reduction could have arisen by chance from sampling errors.",
+      "text": "In 1915 the statisticians Greenwood and Yule examined eight results and found that in three of them the reduction in the number of attacks in the inoculated relative to the uninoculated established a presumption in favour of Haffkine's vaccine, while in the other results the reduction could have arisen by chance from sampling errors.",
       "claims": [
        "c28"
       ]
@@ -476,7 +477,8 @@
      {
       "text": "In 1900 he received the Cameron Prize in Practical Therapeutics from the University of Edinburgh.",
       "claims": [
-       "c45"
+       "c45",
+       "c-fix-3"
       ]
      },
      {
@@ -487,7 +489,7 @@
       ]
      },
      {
-      "text": "On 16 March 1964 India's postal department announced a stamp in his memory.",
+      "text": "According to a post on The Times of Israel's blogs, on 16 March 1964 the Posts and Telegraphs Department of the Government of India announced that it was a great privilege to honour his memory.",
       "claims": [
        "c72"
       ]
@@ -579,8 +581,8 @@
      {
       "text": "In Mulkowal in Punjab, 19 people died of tetanus after being vaccinated against plague on 30 October 1902.",
       "claims": [
-       "c48",
-       "c-aud-20261127-4"
+       "c-aud-20261127-4",
+       "c-fix-2"
       ]
      },
      {
@@ -623,7 +625,7 @@
       ]
      },
      {
-      "text": "On the other hand, it was found that the vaccinator's assistant at Mulkowal had dropped the forceps on the ground and had not properly sterilized them before opening the bottle.",
+      "text": "On the other hand, the vaccinator's assistant at Mulkowal, who opened the vaccine bottles, dropped the forceps on the ground as the stopper moved in the bottle.",
       "claims": [
        "c56"
       ]
@@ -671,7 +673,6 @@
      {
       "text": "In March 1915, on reaching the retirement age of 55, he left the Indian Civil Service and India.",
       "claims": [
-       "c65",
        "c66",
        "c-aud-20261127-5"
       ]
@@ -831,6 +832,44 @@
      "says": "According to Hawgood's article: his upbringing had little religious training, and only over the years did he become increasingly devoted to the Jewish religion",
      "claims": [
       "c-aud-20261127-12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-1",
+   "question": "When were the 19 people who died at Mulkowal inoculated?",
+   "versions": [
+    {
+     "says": "According to Hawgood and to a letter by Ronald Ross in Nature, on 30 October 1902",
+     "claims": [
+      "c-fix-2",
+      "c-aud-20261127-4"
+     ]
+    },
+    {
+     "says": "According to the BBC, in March 1902",
+     "claims": [
+      "c48"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-2",
+   "question": "In what year did Haffkine retire and leave India?",
+   "versions": [
+    {
+     "says": "According to Hawgood, in March 1915, and according to the Dictionary of Scientific Biography, in 1915",
+     "claims": [
+      "c-aud-20261127-5",
+      "c66"
+     ]
+    },
+    {
+     "says": "According to the BBC, in 1914",
+     "claims": [
+      "c65"
      ]
     }
    ]
@@ -1224,7 +1263,7 @@
   },
   {
    "id": "c72",
-   "text": "ב-16 במרץ 1964 הודיע משרד הדואר של ממשלת הודו על הוצאת בול הנצחה לזכר האפקין.",
+   "text": "לפי פוסט בבלוגים של טיימס אוף ישראל, ב-16 במרץ 1964 הודיע משרד הדואר והטלגרף של ממשלת הודו שזו זכות גדולה לכבד את זכרו של האפקין.",
    "source": "src5",
    "quote": "On Mar 16, 1964 The Posts & Telegraphs Department of the Government of India announced that it is a great privilege to honour the memory of this great bacteriologist",
    "status": "confirmed",
@@ -1569,6 +1608,27 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "האפקין וסימפסון ערכו את החיסונים הראשונים בשכונת קטאל באגאן בקלקוטה.",
+   "source": "src1",
+   "quote": "Haffkine and Simpson made the first inoculations at the Kattal Bagan bustee",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "במולקוואל הופיעו תסמיני טטנוס אצל 19 המחוסנים הראשונים, וכולם מתו בתוך ימים ספורים.",
+   "source": "src1",
+   "quote": "symptoms of tetanus were observed in the first 19 inoculated; all died within the next few days.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "ב-1900 קיבל האפקין מאוניברסיטת אדינבורו את פרס קמרון בתרפיה מעשית.",
+   "source": "src1",
+   "quote": "In 1900 the University of Edinburgh, in their award of the prestigious Cameron Prize in Practical Therapeutics",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1592,7 +1652,7 @@
   },
   {
    "id": "src4",
-   "label": "Wellcome Collection / Internet Archive, a period journal or book on Haffkine",
+   "label": "W. M. Haffkine, Protective Inoculation against Cholera (Thacker, Spink & Co., Calcutta, 1913), Haffkine's own report, scan from the Wellcome Collection on the Internet Archive",
    "url": "https://archive.org/download/b3134995x/b3134995x.pdf",
    "kind": "book"
   },
@@ -1947,9 +2007,17 @@
    "deleted_sentences": 1,
    "first_round_confirmed": 103,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 1,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "waldemar-haffkine-cholera-plague-vaccines",

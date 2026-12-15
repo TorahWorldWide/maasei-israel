@@ -14,7 +14,7 @@
    ]
   },
   {
-   "text": "He crossed two existing strains of muskmelon and named the fruit after his daughter, Galia.",
+   "text": "According to the University of Florida, he crossed two existing strains of muskmelon and named the fruit after his daughter, Galia.",
    "claims": [
     "c1"
    ]
@@ -33,9 +33,10 @@
  "glance": [
   {
    "label": "Who",
-   "value": "Zvi Karchi, head of the cucurbit breeding program at the Agricultural Research Organization (retired)",
+   "value": "The late Zvi Karchi, former head of the cucurbit breeding program at the Agricultural Research Organization",
    "claims": [
-    "c4"
+    "c4",
+    "c2"
    ]
   },
   {
@@ -464,9 +465,9 @@
  "sources": [
   {
    "id": "src1",
-   "label": "University of Florida IFAS, 20.2.2002",
+   "label": "University of Florida IFAS: university press release of 20.2.2002, republished on its news blog",
    "url": "https://blogs.ifas.ufl.edu/news/2002/02/20/uf-develops-method-to-grow-exotic-galia-muskmelons",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src2",
@@ -634,9 +635,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 34,
    "first_round_contradicted": 0,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "zvi-karchi-galia-melon",

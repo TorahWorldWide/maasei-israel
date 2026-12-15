@@ -7,7 +7,7 @@
  "title": "Arieh Warshel and Michael Levitt taught the computer to simulate chemical reactions, and won the Nobel Prize in Chemistry",
  "trailer": [
   {
-   "text": "Arieh Warshel and Michael Levitt are 'true pioneers of modern computational chemistry', in the words of scientist Alán Aspuru-Guzik; Warshel is a professor at the University of Southern California, Los Angeles.",
+   "text": "Martin Karplus, Michael Levitt and Arieh Warshel are 'true pioneers of modern computational chemistry', in the words of scientist Alán Aspuru-Guzik; in 2013 Warshel was a professor at the University of Southern California, Los Angeles.",
    "claims": [
     "c77",
     "c14"
@@ -431,7 +431,7 @@
       ]
      },
      {
-      "text": "The three received their medals at a ceremony in Stockholm on 10 December 2013.",
+      "text": "According to Physics World, the three were to receive their medals at a ceremony in Stockholm on 10 December 2013.",
       "claims": [
        "c59",
        "c-aud-20261127-3"
@@ -452,7 +452,7 @@
       ]
      },
      {
-      "text": "According to USC, since 1976 Warshel has been elected to the National Academy of Sciences and the Royal Society of Chemistry, and has published more than 350 papers.",
+      "text": "According to USC, since 1976 Warshel has been elected to the National Academy of Sciences and the Royal Society of Chemistry, and by 2013 he had published more than 350 papers.",
       "claims": [
        "c48"
       ]
@@ -502,7 +502,7 @@
    "paragraphs": [
     [
      {
-      "text": "Arieh Warshel is a citizen of the United States and Israel, and a professor at the University of Southern California, Los Angeles.",
+      "text": "Arieh Warshel is a citizen of the United States and Israel, and in 2013 he was a professor at the University of Southern California, Los Angeles.",
       "claims": [
        "c14"
       ]
@@ -757,6 +757,25 @@
      "says": "According to the Stanford Report, the prize is $1.2 million",
      "claims": [
       "c69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-1",
+   "question": "When did Warshel move to the University of Southern California?",
+   "versions": [
+    {
+     "says": "Warshel himself, in his autobiography on the Nobel Prize site, and Encyclopedia.com: in 1976",
+     "claims": [
+      "c35",
+      "c79"
+     ]
+    },
+    {
+     "says": "According to the Technion, he was an associate professor at Weizmann until 1978, when he moved",
+     "claims": [
+      "c43"
      ]
     }
    ]
@@ -1384,7 +1403,7 @@
   },
   {
    "id": "c-aud-20261127-3",
-   "text": "השלושה קיבלו את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.",
+   "text": "According to Physics World, the three were to receive their medals at a ceremony in Stockholm on 10 December 2013.",
    "source": "src5",
    "quote": "will receive their medals at a ceremony in Stockholm on 10 December",
    "locator": "audit 2026-11-27",
@@ -1413,7 +1432,7 @@
   },
   {
    "id": "src4",
-   "label": "Stanford Report, Krista Conger, 9.10.2013",
+   "label": "Stanford Report (Stanford University news), Krista Conger, 9.10.2013, reposted by Stanford Bio-X",
    "url": "https://biox.stanford.edu/node/163",
    "kind": "press"
   },
@@ -1449,9 +1468,9 @@
   },
   {
    "id": "src10",
-   "label": "Lindau Nobel Laureate Meetings, Michael Levitt: a pioneer of computational biology",
+   "label": "Lindau Nobel Laureate Meetings blog, Susanne Dambeck: Michael Levitt: a pioneer of computational biology, 2017",
    "url": "https://www.lindau-nobel.org/michael-levitt-a-pioneer-of-computational-biology/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src11",
@@ -1928,9 +1947,17 @@
    "deleted_sentences": 1,
    "first_round_confirmed": 89,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 1
+   "first_round_unverifiable": 1,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 1,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "warshel-levitt-chemistry-nobel",

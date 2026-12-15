@@ -517,9 +517,10 @@
       ]
      },
      {
-      "text": "ב-1996 קיבל את פרס לסקר למחקר רפואי בסיסי.",
+      "text": "ב-1996 קיבל, יחד עם פריד מוראד, את פרס לסקר למחקר רפואי בסיסי.",
       "claims": [
-       "c33"
+       "c33",
+       "c-fix-1"
       ]
      },
      {
@@ -584,7 +585,7 @@
       ]
      },
      {
-      "text": "לפי העיתון, בתו סוזן פורצגוט אישרה את מותו.",
+      "text": "לפי הניו יורק טיימס, בתו סוזן פורצגוט אישרה את מותו.",
       "claims": [
        "c42"
       ]
@@ -729,7 +730,7 @@
   {
    "id": "c4",
    "text": "לדברי פורצגוט, חנות הכלבו של המשפחה בצ'רלסטון, שהקים סבו וניהלו אביו ושני אחיו, לא שרדה בימי השפל הגדול.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "the Furchgott department store in Charleston, which had been started by my grandfather and was being run by my father and his two brothers, was unable to survive in the midst of the Depression",
    "status": "confirmed",
    "locator": "שורה 1"
@@ -737,7 +738,7 @@
   {
    "id": "c6",
    "text": "בילדותו הוא הפך לאספן צדפים נלהב ולצופה בציפורים, לפי סיפורו.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "I became an avid shell collector and bird watcher",
    "status": "confirmed",
    "locator": "שורה 1"
@@ -761,7 +762,7 @@
   {
    "id": "c10",
    "text": "פורצגוט סיפר שכישלונות בניסיוני הבדיקה של VEM ו-VDM ריסנו את התלהבותו ואת זו של צוויפך מחשיבותם לוויסות הזרימה.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "These failures tempered my enthusiasm, and I think that of Zweifach, for the significance of VEM and VDM in the regulation of circulation.",
    "status": "confirmed",
    "locator": "שורה 14"
@@ -769,7 +770,7 @@
   {
    "id": "c49",
    "text": "פורצגוט העלה בדיעבד שהחומר VDM אולי קשור לתחמוצת חנקן.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "(Ferritin or not, we might now wonder whether VDM could somehow be related to nitric oxide!)",
    "status": "confirmed",
    "locator": "שורה 13"
@@ -777,7 +778,7 @@
   {
    "id": "c13",
    "text": "פורצגוט סיפר שרצועה סלילית של אבי העורקים של ארנב, שנחתכה והותקנה כראוי, נתנה כיווצים הניתנים לשחזור לאפינפרין ולנוראפינפרין.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "I had found that the helical (spiral) strip of that vessel, properly cut and mounted in organ chambers for isotonic recording",
    "status": "confirmed",
    "locator": "שורה 20"
@@ -785,7 +786,7 @@
   {
    "id": "c11",
    "text": "בשנות ה-50 תגובת רצועות אבי העורקים לאצטילכולין הייתה כיווץ בלבד, תגובה פרדוקסלית, כי אצטילכולין ידוע כמרחיב כלי דם חזק בגוף החי.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "That was a paradoxical response since acetylcholine was known to be a very potent vasodilator in vivo.",
    "status": "confirmed",
    "locator": "שורה 21"
@@ -793,7 +794,7 @@
   {
    "id": "c12",
    "text": "פורצגוט סיפר שרק שנים אחר כך הראה שהרפיית עורקים על ידי אצטילכולין תלויה באנדותל, ושדרך הכנת הרצועות שלו הסירה בטעות את כל תאי האנדותל.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "relaxation of arteries by acetylcholine is strictly endothelium-dependent, and that my method of preparing the strips inadvertently resulted in the mechanical removal of all the endothelial cells.",
    "status": "confirmed",
    "locator": "שורה 21"
@@ -817,7 +818,7 @@
   {
    "id": "c50",
    "text": "פורצגוט תיאר את הרפיית האור של רצועות אבי העורקים כגילוי מקרי שנבע מתצפית בניסוי אחד.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "This photorelaxation was an accidental discovery that came from the observation that in one experiment active contractile tone of two strips in one pair of organ chambers fluctuated with time",
    "status": "confirmed",
    "locator": "שורה 23"
@@ -825,7 +826,7 @@
   {
    "id": "c46",
    "text": "לפי פורצגוט, מצוניגה הראה שההגברה של הרפיית האור נבעה משחרור NO מניטריט בהפעלת אור.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "Matsunaga clearly demonstrated that the potentiation was due to the photoactivated release of NO from nitrite.",
    "status": "confirmed",
    "locator": "שורה 27"
@@ -833,7 +834,7 @@
   {
    "id": "c47",
    "text": "כ-23 שנה אחרי המעבר לברוקלין עבר מחקרו של פורצגוט בעיקר להרפיית כלי דם התלויה באנדותל.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "Then, about twenty-three years after moving to Brooklyn, the research in my laboratory largely shifted to endothelium-dependent relaxation of blood vessels.",
    "status": "confirmed",
    "locator": "שורה 25"
@@ -881,7 +882,7 @@
   {
    "id": "c18",
    "text": "לפי פורצגוט, EDRF זוהה ב-1986 כתחמוצת החנקן.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "after EDRF was identified in 1986 as nitric oxide",
    "status": "confirmed",
    "locator": "שורה 27"
@@ -1032,7 +1033,7 @@
   },
   {
    "id": "c42",
-   "text": "לפי העיתון, בתו סוזן פורצגוט אישרה את המוות שאירע ביום שלישי בסיאטל.",
+   "text": "לפי הניו יורק טיימס, בתו סוזן פורצגוט אישרה את המוות שאירע ביום שלישי בסיאטל.",
    "source": "src2",
    "quote": "The newspaper said his daughter Susan Furchgott had confirmed the death, which occurred on Tuesday in Seattle.",
    "status": "confirmed",
@@ -1110,11 +1111,19 @@
   {
    "id": "c-aud-20261129-1",
    "text": "כבר ב-1955, לפני המעבר לברוקלין, דיווח פורצגוט על הרפיה של רצועות אבי העורקים באור, גילוי מקרי שנולד מתצפית בניסוי אחד.",
-   "source": "src6",
+   "source": "src9001",
    "quote": "In the review of 1955, I also briefly reported on a newly discovered phenomenon",
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ב-1996 חלק פורצגוט את פרס לסקר למחקר רפואי בסיסי עם פריד מוראד.",
+   "source": "src9",
+   "quote": "In 1996, Furchgott shared the Albert Lasker Basic Medical Research Award with Ferid Murad.",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
   }
  ],
  "sources": [
@@ -1162,7 +1171,7 @@
   },
   {
    "id": "src8",
-   "label": "HeraldNet/AP, הספד לפורצגוט, 5.2009",
+   "label": "וושינגטון פוסט, הספד לפורצגוט מאת מרטין וייל, כפי שפורסם מחדש ב-HeraldNet, 27.5.2009",
    "url": "https://www.heraldnet.com/news/nobel-scientist-robert-furchgott-92-dies",
    "kind": "press"
   },
@@ -1436,7 +1445,7 @@
    "credit": "Atul Varma",
    "licence": "CC BY 2.0",
    "hosting": "hotlink",
-   "caption": "חוקר עורך ניסויים בבעלי חיים ב-SUNY Downstate בברוקלין, סוף שנות ה-70.",
+   "caption": "חוקר עורך ניסויים בבעלי חיים.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
    "date": "1970",
@@ -1488,9 +1497,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 70,
    "first_round_contradicted": 7,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 5
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 5,
+   "false": 0,
+   "deferred": 2,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "robert-furchgott-nitric-oxide-signal",

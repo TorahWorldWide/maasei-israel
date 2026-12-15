@@ -3,14 +3,15 @@
  "slug": "protalix-elelyso",
  "deed": "Protalix grows a drug for Gaucher patients in carrot cells — the first made in genetically engineered plant cells to be approved by the FDA",
  "canonical_type": "team-invention",
- "year": "2009",
+ "year": "2012",
  "title": "Israel's Protalix grew an enzyme for Gaucher patients in carrot cells, and the FDA approved it",
  "trailer": [
   {
-   "text": "Protalix is an Israeli biotechnology company based in Carmiel.",
+   "text": "Protalix is an Israeli biotechnology company, which at the time of the drug's approval in 2012 was based in Carmiel.",
    "claims": [
     "c19",
-    "c40"
+    "c40",
+    "c-aud-20261127-1"
    ]
   },
   {
@@ -34,10 +35,11 @@
    ]
   },
   {
-   "text": "The disease disproportionately affects Ashkenazi Jews, and Protalix partnered with Pfizer for the exclusive commercialization of the drug worldwide except in Israel, where Protalix retained the exclusive rights.",
+   "text": "The disease disproportionately affects Ashkenazi Jews, and Protalix partnered with Pfizer for the exclusive commercialization of the drug in most of the world, keeping the rights in Israel for itself.",
    "claims": [
     "c30",
-    "c59"
+    "c59",
+    "c-fix-1"
    ]
   }
  ],
@@ -89,10 +91,10 @@
   },
   {
    "label": "Marketing",
-   "value": "Pfizer, worldwide except Brazil (since 2015; before that, except Israel)",
+   "value": "Pfizer, worldwide except Brazil (from 2015, as of 2020)",
    "claims": [
-    "c59",
-    "c-aud-20261127-6"
+    "c-aud-20261127-6",
+    "c-aud-20261127-7"
    ]
   }
  ],
@@ -136,7 +138,7 @@
       ]
      },
      {
-      "text": "According to the FDA, type 1 Gaucher affects about 6,000 people in the United States.",
+      "text": "According to the FDA in 2012, type 1 Gaucher affects about 6,000 people in the United States.",
       "claims": [
        "c46"
       ]
@@ -239,7 +241,7 @@
     ],
     [
      {
-      "text": "The engineered carrot cells are grown in disposable 800-liter plastic bags.",
+      "text": "According to GlobalData, the engineered carrot cells are grown in disposable 800-liter plastic bags.",
       "claims": [
        "c55"
       ]
@@ -270,7 +272,7 @@
    "paragraphs": [
     [
      {
-      "text": "A pivotal Phase III clinical trial, on which the application for approval was based, was completed in September 2009.",
+      "text": "According to GlobalData, a pivotal Phase III clinical trial, on which the application for approval was based, was completed in September 2009.",
       "claims": [
        "c53"
       ]
@@ -282,13 +284,13 @@
       ]
      },
      {
-      "text": "In a switchover study that lasted nine months, patients who switched from Cerezyme to Elelyso remained stable.",
+      "text": "According to GlobalData, in a switchover study that lasted nine months, patients who switched from Cerezyme to Elelyso remained stable.",
       "claims": [
        "c58"
       ]
      },
      {
-      "text": "According to GlobalData, there were no concerns regarding the drug's efficacy or safety.",
+      "text": "According to the same release, there were no concerns regarding the drug's efficacy or safety.",
       "claims": [
        "c57"
       ]
@@ -316,7 +318,7 @@
     ],
     [
      {
-      "text": "The FDA and the EMA granted Elelyso orphan drug status.",
+      "text": "According to GlobalData, the FDA and the EMA granted Elelyso orphan drug status.",
       "claims": [
        "c54"
       ]
@@ -357,9 +359,10 @@
       ]
      },
      {
-      "text": "Pfizer received exclusivity worldwide except in Israel, and in Israel Protalix retained the exclusive rights.",
+      "text": "According to GlobalData, Pfizer received exclusivity worldwide except in Israel, where Protalix retained the exclusive rights, but according to BioSpace the original deal also excluded Brazil.",
       "claims": [
-       "c59"
+       "c59",
+       "c-fix-1"
       ]
      },
      {
@@ -375,7 +378,7 @@
       ]
      },
      {
-      "text": "The agreement was signed in 2009, and under it sixty percent of the profits from US sales went to Pfizer; in 2015 the agreement was amended, and since then Pfizer receives all revenue and bears all expenses outside Brazil.",
+      "text": "The agreement was signed in 2009, and under it sixty percent of the profits from US sales went to Pfizer; in 2015 the agreement was amended, and under the amendment Pfizer receives all revenue and bears all expenses outside Brazil.",
       "claims": [
        "c29",
        "c-aud-20261127-7"
@@ -398,7 +401,7 @@
       ]
      },
      {
-      "text": "Pfizer will cover the entire co-pay for the drug for eligible patients who have commercial health insurance.",
+      "text": "According to the companies' joint release, Pfizer will cover the entire co-pay for the drug for eligible patients who have commercial health insurance.",
       "claims": [
        "c14"
       ]
@@ -418,7 +421,7 @@
       ]
      },
      {
-      "text": "A new drug could ease worries about a shortage in the Gaucher market, which is worth $2 billion.",
+      "text": "A new drug could ease worries about a shortage in the Gaucher market, which in 2012 was worth $2 billion.",
       "claims": [
        "c51"
       ]
@@ -604,8 +607,13 @@
     {
      "says": "According to the joint Pfizer–Protalix release filed with the SEC, the approval was announced on May 1, 2012, a Tuesday",
      "claims": [
-      "c64",
       "c-aud-20261127-1"
+     ]
+    },
+    {
+     "says": "According to Drug Store News, Pfizer and Protalix announced the approval on Wednesday",
+     "claims": [
+      "c64"
      ]
     }
    ]
@@ -642,30 +650,6 @@
      "says": "According to GlobalData, Cerezyme is produced in Chinese hamster ovary cells, and Vpriv in a human fibroblast cell line",
      "claims": [
       "c66"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9001",
-   "question": "On which day was the FDA approval announced?",
-   "versions": [
-    {
-     "says": "According to Fox News, U.S. regulators approved the drug on Tuesday",
-     "claims": [
-      "c-aud-20261129-1"
-     ]
-    },
-    {
-     "says": "According to the joint Pfizer–Protalix release filed with the SEC, the approval was announced on 1 May 2012, a Tuesday",
-     "claims": [
-      "c-aud-20261129-2"
-     ]
-    },
-    {
-     "says": "According to Drug Store News, Pfizer and Protalix announced the approval on Wednesday",
-     "claims": [
-      "c-aud-20261129-3"
      ]
     }
    ]
@@ -1269,6 +1253,13 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "According to BioSpace, under the original deal Pfizer took 60 percent and Protalix 40 percent of revenues and expenses, except in Israel and Brazil.",
+   "source": "src9004",
+   "quote": "Under the original deal, Pfizer took 60 percent and Protalix took 40 percent of revenues and expenses for the development and commercialization of ELELYSO, except in Israel and Brazil.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1292,15 +1283,15 @@
   },
   {
    "id": "src4",
-   "label": "News-Medical, 2.5.2012",
+   "label": "News-Medical: joint Pfizer and Protalix press release, republished, 2.5.2012",
    "url": "https://www.news-medical.net/news/20120502/FDA-approves-Protalix-Pfizers-ELELYSO-for-treatment-of-type-1-Gaucher-disease.aspx",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src5",
-   "label": "BioSpace, GlobalData",
+   "label": "BioSpace: GlobalData promotional release, reposted, 8.5.2012",
    "url": "https://www.biospace.com/b-globaldata-b-release-elelyso-a-new-therapeutic-option-for-patients-with-gaucher-disease",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src6",
@@ -1322,16 +1313,16 @@
   },
   {
    "id": "src9001",
-   "label": "SEC, Protalix 8-K Exhibit 99.1, 1 May 2012",
+   "label": "SEC filing: joint Pfizer and Protalix press release, Exhibit 99.1 to Protalix's 8-K, 1 May 2012",
    "url": "https://sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm",
-   "kind": "official",
+   "kind": "organisation",
    "date": "2026-11-27"
   },
   {
    "id": "src9002",
-   "label": "BioSpace, Protalix appoints Moshe Manor as President and CEO, Sept 2014",
+   "label": "BioSpace: Protalix press release (GlobeNewswire), Protalix appoints Moshe Manor as President and CEO, Sept 2014",
    "url": "https://www.biospace.com/protalix-biotherapeutics-inc-appoints-b-moshe-manor-b-as-president-and-ceo",
-   "kind": "press",
+   "kind": "organisation",
    "date": "2026-11-27"
   },
   {
@@ -1350,9 +1341,9 @@
   },
   {
    "id": "src9005",
-   "label": "SEC, Protalix 8-K Exhibit 99.1, 1 May 2012",
+   "label": "SEC filing: joint Pfizer and Protalix press release, Exhibit 99.1 to Protalix's 8-K, 1 May 2012",
    "url": "https://www.sec.gov/Archives/edgar/data/1006281/000114420412025455/v311443_ex99-1.htm",
-   "kind": "official",
+   "kind": "organisation",
    "date": "2026-11-29"
   }
  ],
@@ -1718,9 +1709,17 @@
    "deleted_sentences": 6,
    "first_round_confirmed": 75,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 13
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 13,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "protalix-elelyso",

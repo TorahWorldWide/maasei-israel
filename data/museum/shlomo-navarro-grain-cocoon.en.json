@@ -4,7 +4,7 @@
  "deed": "Scientist Shlomo Navarro developed an airtight bag that saves grain harvests",
  "canonical_type": "team-invention",
  "year": "1968",
- "title": "Israeli scientist Shlomo Navarro developed an airtight bag that protects grain without pesticides",
+ "title": "Israeli scientist Shlomo Navarro, together with Jonathan Donahaye, developed an airtight bag that protects grain without pesticides",
  "trailer": [
   {
    "text": "Prof. Shlomo Navarro, an Israeli food and environment expert, was formerly a researcher at the rank of principal scientist in the Department of Food Science at the Volcani Center of the Agricultural Research Organization in Beit Dagan.",
@@ -51,11 +51,12 @@
  ],
  "glance": [
   {
-   "label": "Inventor",
+   "label": "Principal inventor",
    "value": "Prof. Shlomo Navarro, an Israeli scientist from the Volcani Center",
    "claims": [
     "c2",
-    "c21"
+    "c21",
+    "c20"
    ]
   },
   {
@@ -76,7 +77,7 @@
   },
   {
    "label": "Scale",
-   "value": "Millions of units, according to Navarro's estimate",
+   "value": "Millions of units, according to Navarro's 2011 estimate",
    "claims": [
     "c13"
    ]
@@ -99,12 +100,11 @@
      {
       "text": "According to the UN report on the state of food security and nutrition in the world, published in July 2026, around 645 million people were affected by hunger in 2025.",
       "claims": [
-       "c24",
        "c-aud-20261127-4"
       ]
      },
      {
-      "text": "According to the GrainPro website, nearly 45 million people live on the brink of famine.",
+      "text": "According to the GrainPro website, which gives no year for the figure, nearly 45 million people live on the brink of famine.",
       "claims": [
        "c25",
        "c-aud-20261127-5"
@@ -205,13 +205,13 @@
    "paragraphs": [
     [
      {
-      "text": "The idea is simple: seal the grain so that oxygen, water, sunlight and pests do not get in or out.",
+      "text": "According to the article about Navarro, the idea is simple: seal the grain so that oxygen, water, sunlight and pests do not get in or out.",
       "claims": [
        "c4"
       ]
      },
      {
-      "text": "According to the article, when air does not get in or out, the carbon dioxide level eventually rises and kills the insects.",
+      "text": "It also explains that when air does not get in or out, the carbon dioxide level eventually rises and kills the insects.",
       "claims": [
        "c5"
       ]
@@ -225,7 +225,7 @@
     ],
     [
      {
-      "text": "The secret is in the material.",
+      "text": "According to the article, the secret is in the material.",
       "claims": [
        "c7"
       ]
@@ -237,7 +237,7 @@
       ]
      },
      {
-      "text": "The cocoon is essentially a large plastic bag, resistant to tears and sun damage.",
+      "text": "The article describes the cocoon as essentially a large plastic bag, resistant to tears and sun damage.",
       "claims": [
        "c9"
       ]
@@ -245,13 +245,13 @@
     ],
     [
      {
-      "text": "The material was designed for open desert conditions, as in Africa and South America, in places where storage facilities are poor or do not exist at all.",
+      "text": "According to the article, the material was designed for open desert conditions, as in Africa and South America, in places where storage facilities are poor or do not exist at all.",
       "claims": [
        "c7"
       ]
      },
      {
-      "text": "The cocoons can be used again and again for many years, even in a harsh climate.",
+      "text": "It also says that the cocoons can be used again and again for many years, even in a harsh climate.",
       "claims": [
        "c8"
       ]
@@ -343,13 +343,13 @@
       ]
      },
      {
-      "text": "It helps people in Africa, South America and Asia survive famine and save grain.",
+      "text": "It was helping people in Africa, South America and Asia survive famine and save grain.",
       "claims": [
        "c6"
       ]
      },
      {
-      "text": "Navarro estimates that millions of units have been sold since the method went commercial.",
+      "text": "In the same article, Navarro estimated that millions of units had been sold since the method went commercial.",
       "claims": [
        "c13"
       ]
@@ -365,27 +365,25 @@
      {
       "text": "According to a 2011 Sri Lankan newspaper report on GrainPro's arrival in the country, Sri Lanka produces about 4.3 million tons of paddy a year.",
       "claims": [
-       "c17",
        "c-aud-20261127-1"
       ]
      },
      {
       "text": "According to the same report, 15 to 20 percent of this paddy perishes every year because of poor storage facilities.",
       "claims": [
-       "c18",
        "c-aud-20261127-2"
       ]
      }
     ],
     [
      {
-      "text": "There is a GrainPro demonstration site in Rwanda.",
+      "text": "In 2011 GrainPro had a demonstration site in Rwanda.",
       "claims": [
        "c19"
       ]
      },
      {
-      "text": "According to a 2011 article, Africans came from far away to GrainPro's demonstration site in Rwanda to see how the product could help them save grain, money, the environment and even human lives.",
+      "text": "According to an article from that year, Africans came from far away to the demonstration site to see how the product could help them save grain, money, the environment and even human lives.",
       "claims": [
        "c19"
       ]
@@ -399,7 +397,7 @@
     ],
     [
      {
-      "text": "According to the GrainPro website, it has partnerships in 115 locations around the world, and it has committed to helping seven million smallholder farmers by 2024.",
+      "text": "The GrainPro website, which gives no date, says the company has partnerships in 115 locations around the world and had committed to helping seven million smallholder farmers by 2024.",
       "claims": [
        "c34"
       ]
@@ -426,7 +424,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to the article, Navarro is today a worldwide authority on durable commodities storage, with an emphasis on insect control in a way that is safe for the environment.",
+      "text": "According to a 2011 article, Navarro was then a worldwide authority on durable commodities storage, with an emphasis on insect control in a way that is safe for the environment.",
       "claims": [
        "c16"
       ]
@@ -472,6 +470,26 @@
      "says": "The GrainPro website: the company that sells the method was born as early as 1992",
      "claims": [
       "c33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "What do the sources say about the 4.3 million tons of rice in Sri Lanka?",
+   "versions": [
+    {
+     "says": "A 2011 article about Navarro: 4.3 million tons of rice were recently put into storage in a new facility in Colombo using the GrainPro Cocoon, and in the past 15 to 20 percent of such an amount would be lost",
+     "claims": [
+      "c17",
+      "c18"
+     ]
+    },
+    {
+     "says": "Daily FT, Sri Lanka, 2011: Sri Lanka produces about 4.3 million tons of paddy a year, and 15 to 20 percent of it perishes every year because of poor storage",
+     "claims": [
+      "c-aud-20261127-1",
+      "c-aud-20261127-2"
      ]
     }
    ]
@@ -877,9 +895,9 @@
  "sources": [
   {
    "id": "src1",
-   "label": "Israel Trade (Australia), 27.11.2011, Saving grain in a cocoon",
+   "label": "Blog post (WordPress) of the Israel Trade Commission Australia, 27.11.2011, Saving Grain in a Cocoon",
    "url": "https://israeltrade.org.au/2011/11/27/saving-grain-in-a-cocoon/",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src2",
@@ -914,7 +932,7 @@
   },
   {
    "id": "src9002",
-   "label": "ISRAEL21c, Karin Kloosterman, Saving grain in a cocoon, 27 Nov 2011",
+   "label": "ISRAEL21c, Karin Kloosterman, Giant storage bags save crops from mold, pests, 27 Nov 2011",
    "url": "https://archive.israel21c.org/?p=4643",
    "kind": "press",
    "date": "2026-11-27"
@@ -1248,9 +1266,17 @@
    "deleted_sentences": 3,
    "first_round_confirmed": 58,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 12
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 12,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "shlomo-navarro-grain-cocoon",

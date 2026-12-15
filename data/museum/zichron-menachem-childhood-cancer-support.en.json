@@ -7,7 +7,7 @@
  "title": "Zichron Menachem – Association for Children with Cancer and Their Families",
  "trailer": [
   {
-   "text": "Miri and Haim Arenthal, residents of Jerusalem, are the founders of the Zichron Menachem association and winners of the Israel Prize for Lifetime Achievement for the Hebrew year Tashat.",
+   "text": "Miri and Chaim Ehrental, residents of Jerusalem, are the founders of the Zichron Menachem association and winners of the Israel Prize for Lifetime Achievement for the Hebrew year Tashat.",
    "claims": [
     "c1",
     "c3"
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "text": "According to the description of the winners at the Israel Prize ceremony, since its founding in 1990 the association has helped 47,753 sick children and their families.",
+   "text": "According to the description of the winners at the 2019 Israel Prize ceremony, since its founding in 1990 the association has helped 47,753 sick children and their families.",
    "claims": [
     "c26"
    ]
@@ -64,12 +64,12 @@
    "label": "Where",
    "value": "The association's center is in Jerusalem",
    "claims": [
-    "c68"
+    "c-fix-1"
    ]
   },
   {
    "label": "Scope",
-   "value": "47,753 children and their families, according to the description of the winners at the ceremony",
+   "value": "47,753 children and their families, according to the description of the winners at the 2019 ceremony",
    "claims": [
     "c26"
    ]
@@ -256,8 +256,7 @@
     "m27"
    ],
    "disagreements": [
-    "d9001",
-    "d9002"
+    "d9001"
    ]
   },
   {
@@ -280,7 +279,7 @@
       ]
      },
      {
-      "text": "According to Aish.com, the association brings hundreds of children each day by bus to the \"House of Dreams\", a center full of activities.",
+      "text": "According to Aish.com, in 2019 the association brought hundreds of children each day by bus to the \"House of Dreams\", a center full of activities.",
       "claims": [
        "c66"
       ]
@@ -329,7 +328,7 @@
     ],
     [
      {
-      "text": "According to Aish.com, in 2011 the association launched its first nationwide hair donation campaign, so that every woman with cancer in Israel would have a wig.",
+      "text": "According to Aish.com, in 2011 the association launched its first nationwide hair donation campaign, so that every cancer patient in Israel would have a wig.",
       "claims": [
        "c39"
       ]
@@ -385,7 +384,7 @@
       ]
      },
      {
-      "text": "On a separate trip in summer 2019, the association flew children with cancer to London for a week-long vacation. According to the Jerusalem Post, the El Al flight carried 130 Israeli children fighting cancer and another 110 accompanying volunteers.",
+      "text": "On a separate trip in summer 2019, the association flew children with cancer to London for a week-long vacation. According to the Jerusalem Post, the flight carried 130 Israeli children fighting cancer and another 110 accompanying volunteers.",
       "claims": [
        "c35",
        "c-aud-20261129-1"
@@ -406,7 +405,7 @@
       ]
      },
      {
-      "text": "According to the Jerusalem Post, it is registered as a nonprofit organization in four countries and operates in at least six.",
+      "text": "According to the Jerusalem Post, in 2019 it was registered as a nonprofit organization in four countries and operated in at least six.",
       "claims": [
        "c38"
       ]
@@ -418,12 +417,12 @@
   },
   {
    "id": "s7",
-   "title": "Jerusalem Prize, beacon and Israel Prize",
+   "title": "Jerusalem Prize and Israel Prize",
    "kind": "story",
    "paragraphs": [
     [
      {
-      "text": "In 2015, when the association marked 25 years since its founding, Miri Ehrenthal and the organization 'Zichron Menachem' were chosen to receive a special Jerusalem Prize marking 25 years of kindness, awarded by the Jerusalem Conference of the newspaper 'Besheva'.",
+      "text": "In 2015, when the association marked 25 years since its founding, Miri Ehrental and the organization 'Zichron Menachem' were chosen to receive a special Jerusalem Prize marking 25 years of kindness, awarded by the Jerusalem Conference of the newspaper 'Besheva'.",
       "claims": [
        "c43"
       ]
@@ -605,30 +604,6 @@
     },
     {
      "says": "The Jewish Chronicle: four months after the death, the couple founded the association",
-     "claims": [
-      "c-aud-20261128-3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9002",
-   "question": "What happened four months after Menachem's death: was it only the idea, or was the association already founded?",
-   "versions": [
-    {
-     "says": "ynet: four months after the death the couple came up with the idea of a blood-donation body",
-     "claims": [
-      "c-aud-20261128-1"
-     ]
-    },
-    {
-     "says": "Israel Hayom: on Tu B'Av, four months after the death, the association was founded",
-     "claims": [
-      "c-aud-20261128-2"
-     ]
-    },
-    {
-     "says": "The Jewish Chronicle: four months after the death the couple founded the charity",
      "claims": [
       "c-aud-20261128-3"
      ]
@@ -872,7 +847,7 @@
   },
   {
    "id": "c39",
-   "text": "לפי Aish.com, ב-2011 השיקה זכרון מנחם את קמפיין תרומות השיער הארצי הראשון שלה, כדי שלכל חולת סרטן בישראל תהיה פאה.",
+   "text": "לפי Aish.com, ב-2011 השיקה זכרון מנחם את קמפיין תרומות השיער הארצי הראשון שלה, כדי שלכל חולה סרטן בישראל תהיה פאה.",
    "source": "src10",
    "quote": "In 2011, Zichron Menachem launched its first nationwide hair donation campaign, ensuring every cancer patient in Israel has a wig.",
    "status": "confirmed",
@@ -1118,12 +1093,19 @@
   },
   {
    "id": "c-aud-20261129-1",
-   "text": "בנסיעה נפרדת, בקיץ 2019, הטיסה העמותה ללונדון ילדים חולי סרטן לחופשה בת שבוע. לפי ג'רוזלם פוסט, בטיסת אל על היו 130 ילדים ישראלים שנלחמים בסרטן ועוד 110 מתנדבים מלווים.",
+   "text": "בנסיעה נפרדת, בקיץ 2019, הטיסה העמותה ללונדון ילדים חולי סרטן לחופשה בת שבוע. לפי ג'רוזלם פוסט, בטיסה היו 130 ילדים ישראלים שנלחמים בסרטן ועוד 110 מתנדבים מלווים.",
    "source": "src11",
    "quote": "this summer will bring from Israel 130 children and young people with cancer",
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "The Zichron Menachem headquarters is in Jerusalem.",
+   "source": "src11",
+   "quote": "said Miri from the Zichron Menachem headquarters in Jerusalem",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1610,9 +1592,17 @@
    "deleted_sentences": 10,
    "first_round_confirmed": 66,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 11
+   "first_round_unverifiable": 11,
+   "w1_fixed": 9
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 9,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "zichron-menachem-childhood-cancer-support",

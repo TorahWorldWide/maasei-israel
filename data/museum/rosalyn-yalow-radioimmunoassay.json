@@ -7,7 +7,7 @@
  "title": "רוזלין ילו והרדיואימונואסיי",
  "trailer": [
   {
-   "text": "רוזלין ילו (1921–2011) הייתה פיזיקאית רפואית אמריקאית, וב-13 באוקטובר 1977 נודע לה על זכייתה בפרס נובל.",
+   "text": "רוזלין ילו (1921–2011) הייתה פיזיקאית רפואית אמריקאית, ובאוקטובר 1977 נודע לה על זכייתה בפרס נובל.",
    "claims": [
     "c2",
     "c60",
@@ -107,7 +107,7 @@
       ]
      },
      {
-      "text": "אמה הייתה מהגרת ואביה בא מהלואר איסט סייד שבניו יורק, והם רצו שתקבל את ההשכלה שנמנעה מהם.",
+      "text": "אמה הייתה מהגרת, והוריה רצו שתקבל את ההשכלה שנמנעה מהם.",
       "claims": [
        "c7",
        "c-aud-20261127-4"
@@ -500,7 +500,7 @@
     ],
     [
      {
-      "text": "ב-13 באוקטובר 1977 נודע לילו על זכייתה בפרס נובל.",
+      "text": "באוקטובר 1977 נודע לילו על זכייתה בפרס נובל.",
       "claims": [
        "c60",
        "c-aud-20261127-2"
@@ -667,7 +667,44 @@
    "disagreements": []
   }
  ],
- "disagreements": [],
+ "disagreements": [
+  {
+   "id": "d1",
+   "question": "באיזה יום נודע לילו על זכייתה בפרס נובל?",
+   "versions": [
+    {
+     "says": "PBS NewsHour, לפי כיתוב תמונה: 13 באוקטובר 1977",
+     "claims": [
+      "c-aud-20261127-2"
+     ]
+    },
+    {
+     "says": "Encyclopedia.com: בבוקר 14 באוקטובר 1977",
+     "claims": [
+      "c60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "question": "מאין בא אביה?",
+   "versions": [
+    {
+     "says": "PBS NewsHour: מהלואר איסט סייד שבניו יורק",
+     "claims": [
+      "c-aud-20261127-4"
+     ]
+    },
+    {
+     "says": "ארכיון הנשים היהודיות, בבלוג: שני הוריה היו מהגרים ממזרח אירופה",
+     "claims": [
+      "c7"
+     ]
+    }
+   ]
+  }
+ ],
  "unknowns": [],
  "claims": [
   {
@@ -1338,9 +1375,9 @@
   },
   {
    "id": "src7",
-   "label": "Jewish Women's Archive, Remembering Dr. Rosalyn S. Yalow, 2011",
+   "label": "Jewish Women's Archive, פוסט בבלוג: Remembering Dr. Rosalyn S. Yalow, 2011",
    "url": "https://jwa.org/blog/remembering-rosalyn-s-yalow",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src8",
@@ -1362,7 +1399,7 @@
   },
   {
    "id": "src11",
-   "label": "Physics Today, הספד לרוזלין סוסמן ילו, 2011",
+   "label": "Physics Today, הספד לרוזלין סוסמן ילו, מאי 2012",
    "url": "https://physicstoday.aip.org/obituaries/rosalyn-sussman-yalow",
    "kind": "press"
   },
@@ -1695,9 +1732,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 91,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 5
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 5,
+   "false": 1,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "rosalyn-yalow-radioimmunoassay",

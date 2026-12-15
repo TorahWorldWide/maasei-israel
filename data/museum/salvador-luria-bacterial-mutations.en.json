@@ -196,10 +196,15 @@
      {
       "text": "In December 1940, at the annual meeting of the American Physical Society in Philadelphia, Luria met Max Delbrück.",
       "claims": [
-       "c11",
        "c12",
        "c13",
        "c-aud-20261127-3"
+      ]
+     },
+     {
+      "text": "According to Live Science, they met instead at Cold Spring Harbor Laboratory in New York.",
+      "claims": [
+       "c11"
       ]
      },
      {
@@ -237,7 +242,7 @@
       ]
      },
      {
-      "text": "According to the Genetics article, a mutation in an early generation, in a culture of 10 doublings, would yield up to 1,024 resistant cells at the end of the culture, and this effect is called a \"jackpot\".",
+      "text": "According to a 2024 article in the journal Pathogens and Immunity, a mutation in an early generation, in a culture of 10 doublings, would yield up to 1,024 resistant cells at the end of the culture, and this effect is called a \"jackpot\".",
       "claims": [
        "c27"
       ]
@@ -312,7 +317,7 @@
     ],
     [
      {
-      "text": "According to the Genetics article, the study helped develop the concept of random mutation.",
+      "text": "According to the Pathogens and Immunity article, the study helped develop the concept of random mutation.",
       "claims": [
        "c32"
       ]
@@ -503,7 +508,7 @@
     ],
     [
      {
-      "text": "In 1945 Luria married Zella Hurwitz. Their son Daniel was born in 1948 according to the Discovery Encyclopedia, and in 1949 according to the National Library of Medicine.",
+      "text": "In 1945 Luria married Zella Hurwitz. Their son Daniel was born in 1948 according to the Complete Dictionary of Scientific Biography, and in 1949 according to the National Library of Medicine.",
       "claims": [
        "c48",
        "c49"
@@ -521,7 +526,6 @@
     "m13"
    ],
    "disagreements": [
-    "d3",
     "d9001"
    ]
   },
@@ -535,15 +539,14 @@
       "text": "According to the Complete Dictionary of Scientific Biography, a two-year FBI investigation found no evidence of Communist or subversive activity by Luria, yet in 1952 he was denied a passport.",
       "claims": [
        "c56",
-       "c57",
-       "c58",
        "c-aud-20261127-4"
       ]
      },
      {
-      "text": "According to the American Association of Immunologists, the passport was denied when he sought to travel to give a paper at a scientific meeting in Oxford.",
+      "text": "The sources differ on the year: according to the American Association of Immunologists, the passport was denied in 1953, when he sought to travel to give a paper at a scientific meeting in Oxford, and according to the Scribner Encyclopedia of American Lives, in 1951.",
       "claims": [
-       "c58"
+       "c58",
+       "c57"
       ]
      },
      {
@@ -563,7 +566,7 @@
     ],
     [
      {
-      "text": "According to the Genetics article, the E. coli strain chosen by Luria and Delbrück lacked an operative CRISPR-Cas mechanism, probably by chance.",
+      "text": "According to the Pathogens and Immunity article, the E. coli strain chosen by Luria and Delbrück lacked an operative CRISPR-Cas mechanism, probably by chance.",
       "claims": [
        "c68"
       ]
@@ -602,24 +605,6 @@
  ],
  "disagreements": [
   {
-   "id": "d3",
-   "question": "When did Luria become director of the MIT cancer center?",
-   "versions": [
-    {
-     "says": "According to MIT Technology Review, from the center's opening in 1973, until 1985",
-     "claims": [
-      "c53"
-     ]
-    },
-    {
-     "says": "According to Britannica, in 1974",
-     "claims": [
-      "c54"
-     ]
-    }
-   ]
-  },
-  {
    "id": "d9001",
    "question": "When did Luria become director of the MIT cancer center?",
    "versions": [
@@ -636,9 +621,15 @@
      ]
     },
     {
-     "says": "According to Encyclopedia.com, from 1974 to 1985",
+     "says": "According to the Scribner Encyclopedia of American Lives, from 1974 to 1985",
      "claims": [
       "c-aud-20261129-4"
+     ]
+    },
+    {
+     "says": "According to Britannica, in 1974",
+     "claims": [
+      "c54"
      ]
     }
    ]
@@ -776,7 +767,7 @@
   },
   {
    "id": "c12",
-   "text": "לפי אנציקלופדיה דיסקברי הביוגרפית, לוריה פגש את דלבריק בכנס בפילדלפיה בדצמבר 1940.",
+   "text": "לפי אנציקלופדיה סקריבנר לחיים אמריקאיים, לוריה פגש את דלבריק בכנס בפילדלפיה בדצמבר 1940.",
    "source": "src5",
    "quote": "In December 1940 he met Delbrüiick at a conference in Philadelphia, Pennsylvania, and began a collaboration that was to last many years.",
    "status": "confirmed",
@@ -816,7 +807,7 @@
   },
   {
    "id": "c27",
-   "text": "לפי מאמר Genetics, מוטציה בדור מוקדם בתרבית של 10 הכפלות הייתה מניבה עד 1,024 תאים עמידים בסוף הגידול, אפקט שנקרא \"ג'קפוט\".",
+   "text": "לפי המאמר ב-Pathogens and Immunity, מוטציה בדור מוקדם בתרבית של 10 הכפלות הייתה מניבה עד 1,024 תאים עמידים בסוף הגידול, אפקט שנקרא \"ג'קפוט\".",
    "source": "src4",
    "quote": "if the culture were to involve 10 cell doublings, a mutation in the first such doubling would yield up to 1,024 resistant cells at the end of the culture",
    "status": "confirmed",
@@ -872,7 +863,7 @@
   },
   {
    "id": "c32",
-   "text": "לפי מאמר Genetics, המחקר סייע לפתח את מושג המוטציה האקראית.",
+   "text": "לפי המאמר ב-Pathogens and Immunity, המחקר סייע לפתח את מושג המוטציה האקראית.",
    "source": "src4",
    "quote": "This study facilitated the development of the concept of random mutation, meaning that the mutation occurs through chemical mechanisms not directly influenced by the functional consequences of the mutation.",
    "status": "confirmed",
@@ -1024,7 +1015,7 @@
   },
   {
    "id": "c51",
-   "text": "לפי אנציקלופדיה דיסקברי, ב-1966 מונה לוריה לפרופסור הראשון ע\"ש וויליאם תומפסון סדג'וויק לביולוגיה.",
+   "text": "לפי המילון השלם לביוגרפיות מדעיות, ב-1966 מונה לוריה לפרופסור הראשון ע\"ש וויליאם תומפסון סדג'וויק לביולוגיה.",
    "source": "src5",
    "quote": "In 1966, he was named the first William Thompson Sedgwick Professor of Biology",
    "status": "confirmed",
@@ -1048,7 +1039,7 @@
   },
   {
    "id": "c55",
-   "text": "לפי אנציקלופדיה דיסקברי, לוריה שימש מנהל מרכז הסרטן של MIT מ-1972 עד פרישתו ב-1985.",
+   "text": "לפי המילון השלם לביוגרפיות מדעיות, לוריה שימש מנהל מרכז הסרטן של MIT מ-1972 עד פרישתו ב-1985.",
    "source": "src5",
    "quote": "Luria served as the director of MIT’s Center for Cancer Research from 1972 until he retired in 1985.",
    "status": "confirmed",
@@ -1056,7 +1047,7 @@
   },
   {
    "id": "c48",
-   "text": "לפי אנציקלופדיה דיסקברי, לוריה נישא ב-1945 לזלה הורוויץ ובנם דניאל נולד ב-1948.",
+   "text": "לפי המילון השלם לביוגרפיות מדעיות, לוריה נישא ב-1945 לזלה הורוויץ ובנם דניאל נולד ב-1948.",
    "source": "src5",
    "quote": "In 1945, Luria married Zella Hurwitz, the only female graduate student in the Department of Psychology. Their son Daniel was born in 1948.",
    "status": "confirmed",
@@ -1080,7 +1071,7 @@
   },
   {
    "id": "c56",
-   "text": "לפי אנציקלופדיה דיסקברי, חקירה בת שנתיים של ה-FBI לא מצאה פעילות קומוניסטית או חתרנית, אך לוריה נשלל ממנו דרכון ב-1952.",
+   "text": "לפי המילון השלם לביוגרפיות מדעיות, חקירה בת שנתיים של ה-FBI לא מצאה פעילות קומוניסטית או חתרנית, אך לוריה נשלל ממנו דרכון ב-1952.",
    "source": "src5",
    "quote": "A two-year investigation yielded no evidence of Communist or other subversive activity, but Luria was nevertheless denied a passport in 1952.",
    "status": "confirmed",
@@ -1088,7 +1079,7 @@
   },
   {
    "id": "c57",
-   "text": "לפי אנציקלופדיה דיסקברי, ב-1951 סורב ללוריה דרכון בגלל אקטיביזם פוליטי.",
+   "text": "לפי אנציקלופדיה סקריבנר לחיים אמריקאיים, ב-1951 סורב ללוריה דרכון בגלל אקטיביזם פוליטי.",
    "source": "src5",
    "quote": "In 1951 Luria was refused a passport as a result of his outspoken political activism.",
    "status": "confirmed",
@@ -1120,7 +1111,7 @@
   },
   {
    "id": "c68",
-   "text": "לפי מאמר Genetics, זן ה-E. coli שבחרו לוריה ודלבריק חסר מנגנון CRISPR-Cas פעיל, כנראה במקרה.",
+   "text": "לפי המאמר ב-Pathogens and Immunity, זן ה-E. coli שבחרו לוריה ודלבריק חסר מנגנון CRISPR-Cas פעיל, כנראה במקרה.",
    "source": "src4",
    "quote": "the E. coli strain selected by Luria and Delbrück for their experiments lacked an operative CRISPR-Cas mechanism",
    "status": "confirmed",
@@ -1195,7 +1186,7 @@
   },
   {
    "id": "c-aud-20261127-4",
-   "text": "לפי אנציקלופדיה דיסקברי, חקירה בת שנתיים של ה-FBI לא מצאה נגד לוריה ראיות לפעילות קומוניסטית או חתרנית, ובכל זאת ב-1952 סורב לו דרכון.",
+   "text": "לפי המילון השלם לביוגרפיות מדעיות, חקירה בת שנתיים של ה-FBI לא מצאה נגד לוריה ראיות לפעילות קומוניסטית או חתרנית, ובכל זאת ב-1952 סורב לו דרכון.",
    "source": "src5",
    "quote": "but Luria was nevertheless denied a passport in 1952",
    "locator": "audit 2026-11-27",
@@ -1249,7 +1240,7 @@
   },
   {
    "id": "c-aud-20261129-4",
-   "text": "לפי אנציקלופדיה דיסקברי, מ-1974 עד 1985",
+   "text": "לפי אנציקלופדיה סקריבנר לחיים אמריקאיים, מ-1974 עד 1985",
    "source": "src5",
    "quote": "Luria was director of the Center for Cancer Research at MIT from 1974 to 1985",
    "locator": "audit 2026-11-29",
@@ -1278,9 +1269,9 @@
   },
   {
    "id": "src4",
-   "label": "Historical Highlight: The Luria-Delbrück Fluctuation Test, Genetics (PMC)",
+   "label": "Pathogens and Immunity journal, 2024 (via PubMed Central): Historical Highlight: The Luria-Delbrück Fluctuation Test",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11495157/",
-   "kind": "reference"
+   "kind": "academic"
   },
   {
    "id": "src5",
@@ -1700,9 +1691,17 @@
    "deleted_sentences": 17,
    "first_round_confirmed": 81,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 15
+   "first_round_unverifiable": 15,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "salvador-luria-bacterial-mutations",

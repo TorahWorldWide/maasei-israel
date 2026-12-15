@@ -254,8 +254,7 @@
    ],
    "media": [],
    "disagreements": [
-    "d9001",
-    "d9002"
+    "d9001"
    ]
   },
   {
@@ -438,7 +437,7 @@
       ]
      },
      {
-      "text": "לפי הניו יורק טיימס, כ-1,500 מדענים מכ-100 מוסדות ב-18 מדינות עובדים על פרויקטי LIGO ו-Virgo.",
+      "text": "לפי הניו יורק טיימס, נכון ל-2025 עבדו כ-1,500 מדענים מכ-100 מוסדות ב-18 מדינות על פרויקטי LIGO ו-Virgo.",
       "claims": [
        "c56"
       ]
@@ -554,7 +553,7 @@
       ]
      },
      {
-      "text": "במסיבת עיתונאים ב-MIT אמר וייס שהגילוי הוא עבודתם של אנשים רבים רבים שמילאו תפקידים מכריעים.",
+      "text": "במסיבת עיתונאים ב-MIT אמר וייס שהגילוי הוא עבודתם של מספר גדול של אנשים, ורבים מהם מילאו תפקידים מכריעים.",
       "claims": [
        "c43"
       ]
@@ -720,24 +719,6 @@
      "says": "וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT",
      "claims": [
       "c-aud-20261128-7"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9002",
-   "question": "באיזו שנה חזר וייס ל-MIT כחבר סגל?",
-   "versions": [
-    {
-     "says": "המחלקה לפיזיקה ב-MIT: ב-1964, כפרופסור עוזר",
-     "claims": [
-      "c-aud-20261128-1"
-     ]
-    },
-    {
-     "says": "וייס עצמו, באוטוביוגרפיה באתר נובל: ב-1965 הזמין אותו זכריאס לחזור ל-MIT",
-     "claims": [
-      "c-aud-20261128-2"
      ]
     }
    ]
@@ -1131,7 +1112,7 @@
   },
   {
    "id": "c56",
-   "text": "לפי הניו יורק טיימס, כ-1,500 מדענים מכ-100 מוסדות ב-18 מדינות עובדים על פרויקטי LIGO ו-Virgo.",
+   "text": "לפי הניו יורק טיימס, נכון ל-2025 עבדו כ-1,500 מדענים מכ-100 מוסדות ב-18 מדינות על פרויקטי LIGO ו-Virgo.",
    "source": "src6",
    "quote": "Altogether, about 1,500 scientists from about 100 institutions in 18 countries work on the LIGO and Virgo projects.",
    "status": "confirmed",
@@ -1219,7 +1200,7 @@
   },
   {
    "id": "c43",
-   "text": "לפי MIT News, וייס אמר במסיבת עיתונאים ב-MIT שהגילוי הוא עבודתם של אנשים רבים רבים שמילאו תפקידים מכריעים.",
+   "text": "לפי MIT News, וייס אמר במסיבת עיתונאים ב-MIT שהגילוי הוא עבודתם של מספר גדול של אנשים, ורבים מהם מילאו תפקידים מכריעים.",
    "source": "src1",
    "quote": "The discovery has been the work of a large number of people, many of whom played crucial roles",
    "status": "confirmed",
@@ -1243,7 +1224,7 @@
   },
   {
    "id": "c47",
-   "text": "לפי MIT News, פרופ' פיטר פישר אמר שוייס היה יוצר שני תחומים: מדידות קרינת הרקע הקוסמית וגלי כבידה.",
+   "text": "לפי Space.com, פרופ' פיטר פישר אמר שוייס היה יוצר שני תחומים: מדידות קרינת הרקע הקוסמית וגלי כבידה.",
    "source": "src7",
    "quote": "Rai held a singular position in science: He was the creator of two fields",
    "status": "confirmed",
@@ -1393,9 +1374,9 @@
   },
   {
    "id": "src5",
-   "label": "Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, PRL 116, 061102, 11.2.2016",
+   "label": "arXiv: Abbott et al. (LIGO/Virgo), Observation of Gravitational Waves from a Binary Black Hole Merger, 11.2.2016 (פורסם ב-PRL 116, 061102)",
    "url": "https://arxiv.org/abs/1602.03837",
-   "kind": "official"
+   "kind": "academic"
   },
   {
    "id": "src6",
@@ -1776,9 +1757,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 86,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 5
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 5,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 2
+  }
  },
  "meta": {
   "run": "rainer-weiss-ligo-gravitational-waves",

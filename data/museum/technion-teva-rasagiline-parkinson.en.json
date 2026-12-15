@@ -121,7 +121,7 @@
     ],
     [
      {
-      "text": "The patient Paul Knopf said in 2006 that he sometimes forgets to take his medications and runs out of them, so he carries pills with him.",
+      "text": "The patient Paul Knopf said in 2006 that he often forgets to take his medications and runs out of them, so he carries pills with him.",
       "claims": [
        "c21"
       ]
@@ -440,8 +440,7 @@
       "text": "According to the Jerusalem Post in 2008, the results showed a slowing of the disease's progression, a first of its kind.",
       "claims": [
        "c40",
-       "c-aud-20261127-5",
-       "c-aud-20261127-6"
+       "c-aud-20261127-4"
       ]
      },
      {
@@ -520,7 +519,7 @@
     ],
     [
      {
-      "text": "The chairman of the Israel Parkinson Association, Daniel Neumann, said in 2008 that as Israelis they are proud that the hope for the world's Parkinson's patients comes from Israel.",
+      "text": "The chairman of the Israel Parkinson Association, Daniel Neuman, said in 2008 that as Israelis they are proud that the hope for the world's Parkinson's patients comes from Israel.",
       "claims": [
        "c46"
       ]
@@ -585,7 +584,7 @@
       ]
      },
      {
-      "text": "Neumann said in 2008 that the previous year the association had failed to persuade the Health Ministry's drug basket committee to include Azilect.",
+      "text": "Neuman said in 2008 that the previous year the association had failed to persuade the Health Ministry's drug basket committee to include Azilect.",
       "claims": [
        "c47"
       ]
@@ -593,7 +592,7 @@
     ],
     [
      {
-      "text": "According to the Jerusalem Post, the rights to the drug are held by Teva.",
+      "text": "According to the Jerusalem Post in 2008, the rights to the drug were held by Teva.",
       "claims": [
        "c43"
       ]
@@ -625,7 +624,7 @@
      {
       "text": "An article on the drug states that Finberg is a co-discoverer of it and benefits financially from its sales.",
       "claims": [
-       "c39"
+       "c-fix-1"
       ]
      }
     ],
@@ -749,24 +748,6 @@
      "says": "Youdim in Calcalist: unlike other drugs, Azilect has almost no side effects",
      "claims": [
       "c61"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d9001",
-   "question": "When and where did the research on the molecule begin?",
-   "versions": [
-    {
-     "says": "Youdim in Calcalist (2008): in 1978, while he was in England",
-     "claims": [
-      "c-aud-20261127-2"
-     ]
-    },
-    {
-     "says": "Globes (2026): Youdim immigrated to Israel in 1977 and brought the molecule with him from Oxford",
-     "claims": [
-      "c-aud-20261127-4"
      ]
     }
    ]
@@ -945,7 +926,7 @@
   },
   {
    "id": "c21",
-   "text": "חולה הפרקינסון פול קנופף סיפר ב-2006 שהוא שוכח לעיתים ליטול את התרופות ונגמרות לו, ולכן הוא נושא כדורים איתו.",
+   "text": "חולה הפרקינסון פול קנופף סיפר ב-2006 שהוא שוכח לעיתים קרובות ליטול את התרופות ונגמרות לו, ולכן הוא נושא כדורים איתו.",
    "source": "src2",
    "quote": "I often forget and run out. I carry pills with me.",
    "status": "confirmed",
@@ -1388,7 +1369,7 @@
    "text": "במאמר מצוין שג'ון פינברג הוא מגלה שותף של רסגילין ומרוויח כספית ממכירות התרופה.",
    "source": "src1",
    "quote": "Conflict of interest: John Finberg is a co-discoverer of rasagiline and benefits financially from sales of the drug.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 98"
   },
   {
@@ -1446,33 +1427,6 @@
    "quote": "בניגוד לתרופות אחרות, לאזילקט כמעט ואין תופעות לוואי",
    "status": "confirmed",
    "locator": "שורה 129"
-  },
-  {
-   "id": "c-aud-20261127-2",
-   "text": "יודעים בכלכליסט (2008): ב-1978, כשהיה באנגליה",
-   "source": "src3",
-   "quote": "בשנת 1978 בזמן שהייתי באנגליה",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
-  },
-  {
-   "id": "c-aud-20261127-4",
-   "text": "גלובס (2026): יודעים עלה ב-1977 והביא איתו את המולקולה מאוקספורד",
-   "source": "src7",
-   "quote": "המולקולה שהגיע איתה מאוקספורד",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261127-5",
-   "text": "הג'רוזלם פוסט ב-2008: כן, התרופה הראשונה שהוכחה כמאטה את המחלה",
-   "source": "src8",
-   "quote": "a first for any drug",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: page could not be fetched by script; verifier quoted it"
   },
   {
    "id": "c-aud-20261127-6",
@@ -1536,6 +1490,13 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "An article on the drug states that Finberg is a co-discoverer of it and benefits financially from its sales.",
+   "source": "src-fix-1",
+   "quote": "Conflict of interest: John Finberg is a co-discoverer of rasagiline and benefits financially from sales of the drug.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1571,7 +1532,7 @@
   },
   {
    "id": "src6",
-   "label": "Technion, Technion Board Celebrates Azilect, 2016",
+   "label": "Technion, post on the Technion's own blog about its own achievement, Technion Board Celebrates Azilect, 2016",
    "url": "https://www.technion.ac.il/en/blog/2016/06/technion-board-celebrates-azilect/",
    "kind": "organisation"
   },
@@ -1606,6 +1567,12 @@
    "url": "https://meyda.education.gov.il/files/prasisrael/2022/musa.pdf",
    "kind": "official",
    "date": "2026-11-27"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Rambam Maimonides Medical Journal (RMMJ), Finberg, Pharmacology of Rasagiline, 2010, article PDF",
+   "url": "https://www.rmmj.org.il/userimages/4/0/PublishFiles/4Article.pdf",
+   "kind": "reference"
   }
  ],
  "media": [
@@ -1872,9 +1839,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 90,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 3,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "technion-teva-rasagiline-parkinson",
@@ -1940,9 +1915,10 @@
    "c82": "Teva decided to give up developing the drug, and so I am continuing to develop the drug alone",
    "c81": "We published 900 articles with 80 thousand citations and won prizes, but they decided that a scientist has to retire",
    "c61": "Unlike other drugs, Azilect has almost no side effects",
-   "c-aud-20261127-2": "In 1978, while I was in England",
-   "c-aud-20261127-4": "the molecule he came with from Oxford",
-   "c-aud-20261127-7": "that they commercialized it again to the company Avraham Pharma, but it did not succeed there"
+   "c-aud-20261127-2": "Professor Youdim immigrated to Israel and founded the new department",
+   "c-aud-20261127-7": "that they commercialized it again to the company Avraham Pharma, but it did not succeed there",
+   "c-aud-20261127-1": "In 1978, while I was in England",
+   "c-aud-20261127-3": "the molecule he came with from Oxford"
   }
  }
 }

@@ -996,7 +996,7 @@
    "id": "c73",
    "text": "לפי עדי יפת פוקס, בימי האימאם יחיא נהנו יהודי תימן מביטחון יחסי בזכות הגנתו הנחרצת.",
    "source": "src7",
-   "quote": "בימי שלטונו של האימאם יחיא נהנו היהודים מביטחון יחסי בזכות הגנתו הנחרצת.",
+   "quote": "בימי שלטונו של האימאם יחיא [...] נהנו היהודים מביטחון יחסי בזכות הגנתו הנחרצת.",
    "status": "confirmed",
    "locator": "שורה 18"
   },
@@ -1444,7 +1444,7 @@
    "id": "c10",
    "text": "לפי ג'רוזלם פוסט (2016), המבצע החל בדצמבר 1948 ונמשך עד דצמבר 1949, עם גלי עלייה קטנים גם בשנות ה-50.",
    "source": "src8",
-   "quote": "Operation Wings of Eagles, also known as Operation Magic Carpet, began in December 1948 and lasted until December 1949, with minor waves of aliya taking place in the 1950s as well.",
+   "quote": "Operation Wings of Eagles, also known as Operation Magic Carpet, began in December 1948 and lasted until December 1949, with minor waves of aliya taking place in the 1950s.",
    "status": "confirmed",
    "locator": "שורה 25"
   },
@@ -1544,7 +1544,7 @@
   },
   {
    "id": "src4",
-   "label": "Encyclopedia Judaica, ערך Magic Carpet Operation, באתר encyclopedia.com",
+   "label": "Encyclopedia of the Modern Middle East and North Africa, ערך Magic Carpet Operation מאת נורמן סטילמן, באתר encyclopedia.com",
    "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/magic-carpet-operation",
    "kind": "reference"
   },
@@ -2419,9 +2419,17 @@
    "deleted_sentences": 3,
    "first_round_confirmed": 108,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "operation-magic-carpet-yemen-jews",

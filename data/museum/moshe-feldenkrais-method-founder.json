@@ -42,7 +42,7 @@
    ]
   },
   {
-   "text": "הוא לימד את שיטתו בתל אביב, ולפי האתר הרשמי פועלת היום ברחבי העולם קהילה של למעלה מ-10,000 מתרגלי פלדנקרייז.",
+   "text": "הוא לימד את שיטתו בתל אביב, ולפי דף לא מתוארך באתר הרשמי, יש בעולם למעלה מ-10,000 מתרגלי פלדנקרייז.",
    "claims": [
     "c72",
     "c7"
@@ -94,7 +94,7 @@
   },
   {
    "label": "היקף",
-   "value": "למעלה מ-10,000 מתרגלים בעולם, לפי האתר הרשמי",
+   "value": "למעלה מ-10,000 מתרגלים בעולם, לפי דף לא מתוארך באתר הרשמי",
    "claims": [
     "c7"
    ]
@@ -472,7 +472,7 @@
       ]
      },
      {
-      "text": "פלדנקרייז היה חולה מכדי להשלים את הקורס, ותלמידיו סיימו אותו.",
+      "text": "לפי זואי בירץ', מתרגלת השיטה, פלדנקרייז היה חולה מכדי להשלים את הקורס.",
       "claims": [
        "c86"
       ]
@@ -593,7 +593,7 @@
     ],
     [
      {
-      "text": "סקירה של ממשלת אוסטרליה מ-2015 מצאה שאין ראיות ברורות ליעילות השיטה.",
+      "text": "סקירה של ממשלת אוסטרליה מ-2015 מצאה שאין ראיות ברורות ליעילות השיטה, אחת מ-17 שיטות שנבחנו.",
       "claims": [
        "c76"
       ]
@@ -626,14 +626,6 @@
        "c52"
       ]
      }
-    ],
-    [
-     {
-      "text": "האנציקלופדיה: השיטה הייתה אחת מ-17 שיטות שנבחנו",
-      "claims": [
-       "c76"
-      ]
-     }
     ]
    ],
    "media": [],
@@ -660,7 +652,7 @@
      ]
     },
     {
-     "says": "האנציקלופדיה ומחבר הביוגרפיה: בשנת 1918",
+     "says": "הערך ב-Encyclopedia.pub ומחבר הביוגרפיה: בשנת 1918",
      "claims": [
       "c67",
       "c84"
@@ -685,7 +677,7 @@
      ]
     },
     {
-     "says": "האנציקלופדיה: בסלבוטה שבאימפריה הרוסית, למשפחה יהודית אוקראינית",
+     "says": "הערך ב-Encyclopedia.pub: בסלבוטה שבאימפריה הרוסית, למשפחה יהודית אוקראינית",
      "claims": [
       "c66"
      ]
@@ -763,7 +755,7 @@
    "question": "כמה מורים הוכשרו?",
    "versions": [
     {
-     "says": "לפי ynet, פלדנקרייז הסמיך 13 מורים לשיטתו, ולפי האנציקלופדיה, 13 המורים האלה היו קבוצת ההכשרה הראשונה, שנערכה בתל אביב בשנים 1969–1971.",
+     "says": "לפי ynet, פלדנקרייז הסמיך 13 מורים לשיטתו, ולפי הערך ב-Encyclopedia.pub, 13 המורים האלה היו קבוצת ההכשרה הראשונה, שנערכה בתל אביב בשנים 1969–1971.",
      "claims": [
       "c48",
       "c74"
@@ -779,16 +771,16 @@
   },
   {
    "id": "d7",
-   "question": "כמה מלמדים את השיטה היום?",
+   "question": "כמה מלמדים את השיטה?",
    "versions": [
     {
-     "says": "האתר הרשמי: קהילה של למעלה מ-10,000 מתרגלים ברחבי העולם",
+     "says": "האתר הרשמי, בדף לא מתוארך: קהילה של למעלה מ-10,000 מתרגלים ברחבי העולם",
      "claims": [
       "c7"
      ]
     },
     {
-     "says": "ynet: כ-1,000 מורים ברחבי העולם",
+     "says": "ynet ב-2004: כ-1,000 מורים ברחבי העולם",
      "claims": [
       "c50"
      ]
@@ -1477,9 +1469,9 @@
   },
   {
    "id": "src3",
-   "label": "Encyclopedia.pub, Moshé Feldenkrais",
+   "label": "Encyclopedia.pub של MDPI, ערך שכתבו משתמשים על בסיס HandWiki: Moshé Feldenkrais",
    "url": "https://encyclopedia.pub/entry/35676",
-   "kind": "reference"
+   "kind": "other"
   },
   {
    "id": "src4",
@@ -1501,9 +1493,9 @@
   },
   {
    "id": "src7",
-   "label": "Zoe Birch, Brief biography of Dr. Moshe Feldenkrais, 2.5.2017",
+   "label": "Zoe Birch, בלוג עסקי של מתרגלת פלדנקרייז: Brief biography of Dr. Moshe Feldenkrais, 2.5.2017",
    "url": "https://zoebirch.squarespace.com/blog/2017/5/2/brief-biography-of-dr-moshe-feldenkrais",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src8",
@@ -1513,21 +1505,21 @@
   },
   {
    "id": "src10",
-   "label": "Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017)",
+   "label": "Science-Based Medicine, בלוג קבוצתי של אנשי רפואה: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017)",
    "url": "https://sciencebasedmedicine.org/australia-ends-insurance-subsidies-for-naturopathy-homeopathy-and-more/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src11",
-   "label": "Science-Based Medicine: Australia ends insurance subsidies for naturopathy, homeopathy and more (פורסם 19.10.2017)",
+   "label": "מכון NICM לחקר בריאות, אוניברסיטת מערב סידני: ידיעה על הכרזת הממשלה על רפורמות בביטוח הבריאות הפרטי (פורסם 13.10.2017)",
    "url": "https://www.westernsydney.edu.au/nicm/news/private_health_insurance_reforms_announced",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src12",
-   "label": "Respectful Insolence (David Gorski): M.D. Anderson enters the blogosphere--and goes woo",
+   "label": "Respectful Insolence, הבלוג האישי של דיוויד גורסקי: M.D. Anderson enters the blogosphere--and goes woo",
    "url": "https://www.respectfulinsolence.com/2009/08/05/md-anderson-enters-the-blogosphere-and-g/",
-   "kind": "other"
+   "kind": "blog"
   }
  ],
  "media": [
@@ -1540,7 +1532,7 @@
    "credit": "Boris Carmi",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
-   "caption": "צילום בשחור-לבן של גבר יושב בחדר ליד שולחן עם ספרים ומאפרה, ומדבר.",
+   "caption": "משה פלדנקרייז יושב בחדר ליד שולחן עם ספרים ומאפרה, ומדבר. 1965.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "date": "1965",
@@ -1556,7 +1548,7 @@
    "credit": "Boris Carmi",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
-   "caption": "גבר יושב בחדר ומרים את זרועותיו בתנועה, ליד שולחן עם מפה וספרים.",
+   "caption": "משה פלדנקרייז יושב בחדר ומרים את זרועותיו בתנועה, ליד שולחן עם מפה וספרים. 1965.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "date": "1965",
@@ -1572,7 +1564,7 @@
    "credit": "Boris Carmi",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
-   "caption": "דיוקן בשחור-לבן של גבר בחולצה לבנה, יושב ליד שולחן עם מאפרה.",
+   "caption": "דיוקן בשחור-לבן של משה פלדנקרייז בחולצה לבנה, יושב ליד שולחן עם מאפרה. 1965.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "date": "1965",
@@ -1588,7 +1580,7 @@
    "credit": "Boris Carmi",
    "licence": "CC BY 4.0",
    "hosting": "hotlink",
-   "caption": "גבר מדבר ומחזיק סיגריה, ובצד החדר מיטה עם גלגל בד.",
+   "caption": "משה פלדנקרייז מדבר ומחזיק סיגריה, ובצד החדר מיטה עם גלגל בד. 1965.",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "date": "1965",
@@ -2071,14 +2063,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-21T04:08:38Z",
   "counts": {
-   "confirmed": 93,
+   "confirmed": 92,
    "not_confirmed": 0,
    "deleted_sentences": 2,
    "first_round_confirmed": 93,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 11
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 11,
+   "false": 1,
+   "deferred": 0,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "moshe-feldenkrais-method-founder",

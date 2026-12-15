@@ -13,7 +13,7 @@
    ]
   },
   {
-   "text": "בשנים שאחר כך הוא פיתח שוק חשמלי חיצוני, מוניטור לב עם אזעקה וקוצב מושתל.",
+   "text": "בשנים שאחר כך פיתחו הוא ושותפיו שוק חשמלי חיצוני, מוניטור לב עם אזעקה וקוצב מושתל.",
    "claims": [
     "c19",
     "c22",
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "label": "מה פיתח",
+   "label": "מה פיתח עם שותפיו",
    "value": "קוצב חיצוני, שוק חשמלי, מוניטור לב, קוצב מושתל",
    "claims": [
     "c12",
@@ -63,7 +63,7 @@
  "stations": [
   {
    "id": "s1",
-   "title": "ילד מרוקסברי, רופא במלחמה",
+   "title": "ילד מבוסטון, רופא במלחמה",
    "kind": "story",
    "paragraphs": [
     [
@@ -76,7 +76,7 @@
     ],
     [
      {
-      "text": "ב-1932 הוא קיבל תואר ראשון בהצטיינות יתרה, ואז עבר ללימודי רפואה בהרווארד.",
+      "text": "הוא קיבל תואר ראשון בהצטיינות יתרה, ואז עבר ללימודי רפואה בהרווארד.",
       "claims": [
        "c2",
        "c-aud-20261127-1"
@@ -117,7 +117,7 @@
     ],
     [
      {
-      "text": "לפי Encyclopedia.com, מ-1941 עד 1945",
+      "text": "הוא שירת בצבא ארצות הברית מ-1941, כשהצטרף בדרגת סגן ראשון, ועד 1945, כשסיים את שירותו בדרגת רב סרן.",
       "claims": [
        "c49"
       ]
@@ -170,6 +170,7 @@
      {
       "text": "לפני שפיתח ב-1956 טכניקה בטוחה ומעשית של שוק חשמלי חיצוני לעצירת לב מפרפור חדרים, הדרכים היחידות היו פתיחת בית החזה בחירום ולחיצה ידנית על הלב.",
       "claims": [
+       "c19",
        "c20"
       ]
      }
@@ -352,7 +353,7 @@
       ]
      },
      {
-      "text": "לפי TIME, זול וחוקר נוסף נבחרו לפרס על טכניקות ומכשירים שמצילים או מאריכים יותר מ-150,000 חיים בשנה.",
+      "text": "לפי TIME ב-1973, זול וחוקר נוסף נבחרו לפרס על טכניקות ומכשירים שהצילו או האריכו אז יותר מ-150,000 חיים בשנה.",
       "claims": [
        "c45"
       ]
@@ -374,7 +375,7 @@
       ]
      },
      {
-      "text": "לפי SCA Aware, הפרעות קצב חשמליות עדיין גובות כ-1,000 חיים ביום בארצות הברית.",
+      "text": "לפי SCA Aware ב-2014, הפרעות קצב חשמליות עדיין גבו אז 1,000 חיים ביום בארצות הברית.",
       "claims": [
        "c71"
       ]
@@ -483,7 +484,8 @@
      {
       "text": "ההספד מתאר את זול כאדם בעל חזות חמורה שדרש הרבה מעצמו.",
       "claims": [
-       "c68"
+       "c-fix-1",
+       "c-fix-2"
       ]
      },
      {
@@ -540,7 +542,7 @@
     ],
     [
      {
-      "text": "לפי ההספד של הרווארד, בתו מרי היא עורכת מדעית.",
+      "text": "לפי ההספד של הרווארד מ-2001, בתו מרי הייתה אז עורכת מדעית.",
       "claims": [
        "c67",
        "c-aud-20261129-3"
@@ -589,7 +591,7 @@
      ]
     },
     {
-     "says": "ב-1953",
+     "says": "לפי הבלוג Pharmaceutical Intelligence, ב-1953",
      "claims": [
       "c78"
      ]
@@ -607,7 +609,7 @@
    "question": "כמה אמריקאים חיים עם קוצב לב?",
    "versions": [
     {
-     "says": "לפי קרן לסקר, יותר מ-60,000, ועוד כ-12,000 עד 15,000 קוצבים חדשים מושתלים בכל שנה",
+     "says": "לפי נימוקי פרס לסקר מ-1973, יותר מ-60,000, ועוד כ-12,000 עד 15,000 קוצבים חדשים מושתלים בכל שנה",
      "claims": [
       "c35"
      ]
@@ -665,7 +667,7 @@
    "id": "c19",
    "text": "ב-1956 פיתח זול טכניקה בטוחה ומעשית של שוק חשמלי חיצוני שיושמה בהצלחה בבני אדם.",
    "source": "src3",
-   "quote": "In 1956, Zoll developed a safe and clinically practicable technique which was applied successfully in man.",
+   "quote": "In his 1952 paper on external electrical stimulation, Zoll suggested that it should be possible to interrupt ventricular fibrillation and resuscitate a patient from cardiac arrest by applying externally a strong countershock. In 1956, Zoll developed a safe and clinically practicable technique which was applied successfully in man.",
    "status": "confirmed",
    "locator": "שורה 8"
   },
@@ -705,7 +707,7 @@
    "id": "c12",
    "text": "ב-1952 קיבל זול הזדמנות ליישם את הטיפול קלינית בגבר בן 65 עם מחלת לב כלילית סופנית, חסם לב מלא ועצירות לב חוזרות. הגירוי החיצוני הצליח במשך 52 שעות והחולה שרד שישה חודשים.",
    "source": "src3",
-   "quote": "In a 65-year-old man with end-stage coronary disease, complete heart block, and recurrent cardiac arrest, external stimulation was successful for 52 hours, and the patient survived for six months.",
+   "quote": "It was not until 1952, however, that he had the opportunity to apply this treatment clinically. In a 65-year-old man with end-stage coronary disease, complete heart block, and recurrent cardiac arrest, external stimulation was successful for 52 hours, and the patient survived for six months.",
    "status": "confirmed",
    "locator": "שורה 5"
   },
@@ -713,7 +715,7 @@
    "id": "c15",
    "text": "זול הודה על מאמר בעיתון הקתולי The Pilot, שבו עורך אמר למאמיניו לא לדאוג מהטיפול המוזר בבית החולים בית ישראל.",
    "source": "src3",
-   "quote": "A very favorably minded editor told his parishioners not to worry about this outlandish treatment going on at the Beth Israel Hospital",
+   "quote": "Years later, Paul Zoll was to record his gratitude for an article which appeared in the Catholic newspaper The Pilot: “A very favorably minded editor told his parishioners not to worry about this outlandish treatment going on at the Beth Israel Hospital",
    "status": "confirmed",
    "locator": "שורה 5"
   },
@@ -761,7 +763,7 @@
    "id": "c49",
    "text": "לפי Encyclopedia.com, זול שירת בצבא ארצות הברית מ-1941 עד 1945, וקיבל במהלכו את עיטור Legion of Merit.",
    "source": "src1",
-   "quote": "Zoll served in the U.S. Army, joining in 1941 as a first lieutenant and ending his term of service in 1945 as a major.",
+   "quote": "Zoll served in the U.S. Army, joining in 1941 as a first lieutenant and ending his term of service in 1945 as a major. During that time, he received the Legion of Merit medal.",
    "status": "confirmed",
    "locator": "שורה 9"
   },
@@ -777,7 +779,7 @@
    "id": "c9",
    "text": "כשהחולה מתה, זול היה מוטרד מאוד ואמר שלב תקין פרט לחסם הולכה לא אמור למות, ושצריך להיות אפשר לגרות אותו.",
    "source": "src3",
-   "quote": "This should not happen to a heart perfectly normal except for a block of conduction. It should be possible to stimulate the heart.",
+   "quote": "When the patient died, Zoll was deeply upset: “This should not happen to a heart perfectly normal except for a block of conduction. It should be possible to stimulate the heart.”",
    "status": "confirmed",
    "locator": "שורה 5"
   },
@@ -825,7 +827,7 @@
    "id": "c14",
    "text": "הניסויים הקליניים של זול פורסמו ב-1952 בכתב עת רפואי נחשב, אך חלק מעמיתיו לא קיבלו אותם יפה.",
    "source": "src3",
-   "quote": "not well received by some of his colleagues, who considered this work",
+   "quote": "Although his clinical experiments were published by the prestigious New England Medical Journal in 1952 and were praised in an accompanying editorial, they were not well received by some of his colleagues, who considered this work “against the will of God.”",
    "status": "confirmed",
    "locator": "שורה 5"
   },
@@ -953,7 +955,7 @@
    "id": "c70",
    "text": "לפי SCA Aware, זול קיבל את פרס לסקר המכונה שווה ערך לנובל האמריקאי.",
    "source": "src6",
-   "quote": "In recognition of his discoveries, Zoll received the prestigious Albert Lasker Award",
+   "quote": "In recognition of his discoveries, Zoll received the prestigious Albert Lasker Award—America's equivalent of the Nobel Prize.",
    "status": "confirmed",
    "locator": "שורה 10"
   },
@@ -1096,6 +1098,20 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי ההספד, זול הציג חזות חמורה.",
+   "source": "src3",
+   "quote": "Zoll presented a stern exterior.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי ההספד, זול דרש הרבה מעצמו.",
+   "source": "src3",
+   "quote": "He demanded much of himself.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1149,7 +1165,7 @@
   },
   {
    "id": "src11",
-   "label": "Pharmaceutical Intelligence: Paul Zoll, MD: Originator of Modern Electrocardiac Therapy – A Biography by Stafford Cohen, MD, BIDMC",
+   "label": "בלוג קבוצתי Pharmaceutical Intelligence, פוסט שפורסם מחדש: Paul Zoll, MD: Originator of Modern Electrocardiac Therapy, ביוגרפיה מאת סטאפורד כהן, 2014",
    "url": "https://pharmaceuticalintelligence.com/2014/10/16/paul-zoll-md-originator-of-modern-electrocardiac-therapy-a-biography-by-stafford-cohen-md-bidmc",
    "kind": "other"
   }
@@ -1447,9 +1463,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 93,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 1
+   "first_round_unverifiable": 1,
+   "w1_fixed": 13
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 13,
+   "false": 0,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "paul-zoll-electrical-cardiac-resuscitation.try2",

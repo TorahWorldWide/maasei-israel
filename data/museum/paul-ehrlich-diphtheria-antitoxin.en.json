@@ -92,10 +92,11 @@
   },
   {
    "label": "Role",
-   "value": "Director of the Institute for Serum Research and Serum Testing, from 1896",
+   "value": "Director of the Institute for Serum Research and Serum Testing, 1896 to 1899",
    "claims": [
     "c24",
-    "c-aud-20261129-2"
+    "c-aud-20261129-2",
+    "c-fix-1"
    ]
   },
   {
@@ -308,7 +309,7 @@
       ]
      },
      {
-      "text": "On 1 June 1896 the Institute for Serum Research and Serum Testing was founded in Steglitz near Berlin, and Ehrlich was appointed its Director.",
+      "text": "In 1896 the Institute for Serum Research and Serum Testing was founded in Steglitz near Berlin, and Ehrlich was appointed its Director.",
       "claims": [
        "c24",
        "c-aud-20261127-1"
@@ -413,13 +414,13 @@
     ],
     [
      {
-      "text": "In 1907 Ehrlich and Bertheim synthesized and tested several hundred compounds derived from atoxyl.",
+      "text": "Ehrlich and Bertheim synthesized and tested several hundred compounds derived from atoxyl.",
       "claims": [
        "c43"
       ]
      },
      {
-      "text": "Compound number 606 was set aside that year as ineffective.",
+      "text": "Compound number 606 was set aside in 1907 as ineffective.",
       "claims": [
        "c44"
       ]
@@ -540,7 +541,7 @@
     ],
     [
      {
-      "text": "In 1901 Max von Gruber launched a two-year polemic against the side-chain theory, and the polemic soon became insulting.",
+      "text": "In 1901 Max von Gruber launched a two-year polemic against the side-chain theory, and the polemic became inexcusably insulting.",
       "claims": [
        "c36"
       ]
@@ -570,7 +571,7 @@
       ]
      },
      {
-      "text": "Paul Uhlenhuth, head of the bacteriology department of the Imperial Health Office in Berlin, waged long disputes with Ehrlich over who had discovered arsenic therapy against syphilis.",
+      "text": "Paul Uhlenhuth, Ehrlich's associate, claimed priority in discovering the drug and waged long priority disputes with Ehrlich.",
       "claims": [
        "c68",
        "c-aud-20261127-2"
@@ -623,7 +624,6 @@
     {
      "says": "According to Encyclopedia.com, Strehlen is in Upper Silesia",
      "claims": [
-      "c1",
       "c-aud-20261129-3"
      ]
     },
@@ -1332,6 +1332,13 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "In 1899 the institute moved to Frankfurt and was renamed the Royal Prussian Institute for Experimental Therapy.",
+   "source": "src9003",
+   "quote": "In 1899 the institute moved to Frankfurt to more suitable quarters and was renamed the Royal Prussian Institute for Experimental Therapy.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1349,9 +1356,9 @@
   },
   {
    "id": "src3",
-   "label": "JewishGen KehilaLinks, Paul Ehrlich",
+   "label": "JewishGen KehilaLinks: community page compiled by Eli Rabinowitz, reproducing Wikipedia text",
    "url": "https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html",
-   "kind": "press"
+   "kind": "other"
   },
   {
    "id": "src4",
@@ -1373,7 +1380,7 @@
   },
   {
    "id": "src7",
-   "label": "The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian",
+   "label": "The Forward, 'The Schmooze' blog column: Paul Ehrlich, a 'Markedly Jewish' Humanitarian, 2011",
    "url": "https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/",
    "kind": "press"
   },
@@ -2128,9 +2135,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 82,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 2,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "paul-ehrlich-diphtheria-antitoxin",

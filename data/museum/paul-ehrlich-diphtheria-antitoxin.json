@@ -92,10 +92,11 @@
   },
   {
    "label": "תפקיד",
-   "value": "מנהל המכון לחקר נסיובים ולבדיקת נסיובים, מ-1896",
+   "value": "מנהל המכון לחקר נסיובים ולבדיקת נסיובים, 1896 עד 1899",
    "claims": [
     "c24",
-    "c-aud-20261129-2"
+    "c-aud-20261129-2",
+    "c-fix-1"
    ]
   },
   {
@@ -308,7 +309,7 @@
       ]
      },
      {
-      "text": "ב-1 ביוני 1896 נוסד בשטגליץ שליד ברלין המכון לחקר נסיובים ולבדיקת נסיובים, וארליך מונה למנהלו.",
+      "text": "ב-1896 נוסד בשטגליץ שליד ברלין המכון לחקר נסיובים ולבדיקת נסיובים, וארליך מונה למנהלו.",
       "claims": [
        "c24",
        "c-aud-20261127-1"
@@ -413,13 +414,13 @@
     ],
     [
      {
-      "text": "ב-1907 סינתזו ארליך ובֶּרטהיים ובדקו כמה מאות תרכובות שנגזרו מאטוקסיל.",
+      "text": "ארליך ובֶּרטהיים סינתזו ובדקו כמה מאות תרכובות שנגזרו מאטוקסיל.",
       "claims": [
        "c43"
       ]
      },
      {
-      "text": "תרכובת מספר 606 נדחתה באותה שנה כבלתי יעילה.",
+      "text": "תרכובת מספר 606 נדחתה ב-1907 כבלתי יעילה.",
       "claims": [
        "c44"
       ]
@@ -540,7 +541,7 @@
     ],
     [
      {
-      "text": "ב-1901 פתח מקס פון גרובר ויכוח של שנתיים נגד תורת שרשראות הצד, והוויכוח הפך עד מהרה למעליב.",
+      "text": "ב-1901 פתח מקס פון גרובר ויכוח של שנתיים נגד תורת שרשראות הצד, והוויכוח הפך למעליב ללא הצדקה.",
       "claims": [
        "c36"
       ]
@@ -570,7 +571,7 @@
       ]
      },
      {
-      "text": "פאול אוהלנהוט, מנהל המחלקה הבקטריולוגית במשרד הבריאות הקיסרי בברלין, ניהל עם ארליך מחלוקות ארוכות על השאלה מי גילה את הטיפול בארסן נגד עגבת.",
+      "text": "פאול אוהלנהוט, מקורבו של ארליך, טען לבכורה בגילוי התרופה, וניהל עם ארליך מחלוקות ארוכות על הבכורה.",
       "claims": [
        "c68",
        "c-aud-20261127-2"
@@ -623,7 +624,6 @@
     {
      "says": "לפי אנציקלופדיה.קום, שטרלן נמצאת בשלזיה העילית",
      "claims": [
-      "c1",
       "c-aud-20261129-3"
      ]
     },
@@ -1332,6 +1332,13 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "ב-1899 עבר המכון לפרנקפורט ושמו שונה למכון המלכותי הפרוסי לתרפיה ניסויית.",
+   "source": "src9003",
+   "quote": "In 1899 the institute moved to Frankfurt to more suitable quarters and was renamed the Royal Prussian Institute for Experimental Therapy.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1349,9 +1356,9 @@
   },
   {
    "id": "src3",
-   "label": "JewishGen KehilaLinks, Paul Ehrlich",
+   "label": "JewishGen KehilaLinks: דף קהילתי שליקט אלי רבינוביץ, ובו טקסט שהועתק מוויקיפדיה",
    "url": "https://kehilalinks.jewishgen.org/wroclaw/Paul_Ehrlich.html",
-   "kind": "press"
+   "kind": "other"
   },
   {
    "id": "src4",
@@ -1373,7 +1380,7 @@
   },
   {
    "id": "src7",
-   "label": "The Forward, Paul Ehrlich, a 'Markedly Jewish' Humanitarian",
+   "label": "פורוורד, מדור הבלוג \"השמוז\": פאול ארליך, הומניטר \"יהודי במובהק\", 2011",
    "url": "https://forward.com/schmooze/148647/paul-ehrlich-a-markedly-jewish-humanitarian/",
    "kind": "press"
   },
@@ -2128,9 +2135,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 82,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 2,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "paul-ehrlich-diphtheria-antitoxin",

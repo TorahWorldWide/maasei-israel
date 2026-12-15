@@ -15,6 +15,8 @@ tsconfig.tsbuildinfo
 !/data/preview/
 # museum pages (scripts/museum) are rendered by /museum/<slug>, so they ship with the site
 !/data/museum/
+# the leads list and its gate files (14.12): read by src/lib/ready.ts at build time
+!/data/leads/
 
 # python caches
 __pycache__/

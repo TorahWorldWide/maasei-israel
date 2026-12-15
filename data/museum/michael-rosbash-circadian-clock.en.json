@@ -1,0 +1,1670 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "michael-rosbash-circadian-clock",
+  "deed": "מייקל רוסבאש, בנו של חזן, פענח יחד עם ג'פרי הול ועמיתים את המנגנון המולקולרי של השעון הביולוגי היומי.",
+  "canonical_type": "scientific-discovery",
+  "year": "1990",
+  "title": "A Baden-Baden cantor's son, Jeffrey Hall and colleagues found out how the body clock ticks",
+  "trailer": [
+    {
+      "text": "On Yom Kippur eve in 1954, Cantor Alfred Rosbash sang Kol Nidre and died in the synagogue, when his son Michael was ten.",
+      "claims": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "text": "His parents had fled Nazi Germany in 1938, after Jews were no longer allowed to pursue the law and medicine they had studied.",
+      "claims": [
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    {
+      "text": "In the story told by Brandeis University's magazine, in 1982, in the locker room after a basketball game, people were tired of hearing Michael and his friend Jeffrey Hall argue about a fly gene.",
+      "claims": [
+        "c9",
+        "c10",
+        "c11"
+      ]
+    },
+    {
+      "text": "\"Why don't you go and figure it out already?\"",
+      "claims": [
+        "c12"
+      ]
+    },
+    {
+      "text": "In 1984 they cloned the gene, period.",
+      "claims": [
+        "c11",
+        "c13"
+      ]
+    },
+    {
+      "text": "In 1990, with Paul Hardin, they showed that the gene's protein builds up at night and silences its own gene, a loop that makes the clock tick.",
+      "claims": [
+        "c14",
+        "c15",
+        "c16",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "text": "In 2017 Hall, Rosbash and Michael Young won the Nobel Prize in Physiology or Medicine.",
+      "claims": [
+        "c19"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "Born",
+      "value": "7 March 1944, Kansas City, Missouri",
+      "claims": [
+        "c20"
+      ]
+    },
+    {
+      "label": "Father",
+      "value": "Alfred Rosbash, a cantor, born 1912",
+      "claims": [
+        "c21",
+        "c1"
+      ]
+    },
+    {
+      "label": "Cloning of period",
+      "value": "1984, with Jeffrey Hall",
+      "claims": [
+        "c11",
+        "c13"
+      ]
+    },
+    {
+      "label": "The feedback loop",
+      "value": "Nature, 1990, with Paul Hardin and Hall",
+      "claims": [
+        "c14",
+        "c22"
+      ]
+    },
+    {
+      "label": "Nobel Prize",
+      "value": "2017, one third of the prize, with Hall and Michael Young",
+      "claims": [
+        "c19",
+        "c23"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "A cantor's son from Baden-Baden",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Michael Rosbash's parents were born and raised in Germany.",
+            "claims": [
+              "c24"
+            ]
+          },
+          {
+            "text": "His father, Alfred, was born in 1912 and raised in Baden-Baden, and his mother, Hilda, was born in 1914 into a secular, quite comfortable family in Berlin.",
+            "claims": [
+              "c21",
+              "c25"
+            ]
+          },
+          {
+            "text": "Both studied at university, he law and she medicine, until Jews were no longer allowed to pursue these professions.",
+            "claims": [
+              "c7",
+              "c8"
+            ]
+          },
+          {
+            "text": "They married in 1937, and that same year Alfred got his first real job as a cantor.",
+            "claims": [
+              "c1"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "On the morning after a night Rosbash calls \"this wicked night\" in his autobiography, the local Baden-Baden Gestapo came to his grandmother's home for his father.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "According to The Forward and The Times of Israel, his parents fled Nazi Germany in 1938.",
+            "claims": [
+              "c5",
+              "c6"
+            ]
+          },
+          {
+            "text": "They arrived in New York with few resources and no job, and according to The Forward they settled in Kansas City, Missouri.",
+            "claims": [
+              "c27",
+              "c28"
+            ]
+          },
+          {
+            "text": "Michael was born there on 7 March 1944.",
+            "claims": [
+              "c20"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "Yom Kippur eve, 1954",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In the summer of 1946, when Michael was two and a half, the family moved to Boston.",
+            "claims": [
+              "c29"
+            ]
+          },
+          {
+            "text": "They lived in an apartment in Brookline until 1950, and then moved to their own home in Newton.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "According to The Forward, his father was a cantor at Temple Ohabei Shalom, a prominent Reform congregation in Brookline, Massachusetts.",
+            "claims": [
+              "c31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the fall of 1954 Alfred Rosbash died of a heart attack, at the age of 42.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "He died in the synagogue on Yom Kippur eve, shortly after singing Kol Nidre.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "Michael was ten.",
+            "claims": [
+              "c4"
+            ]
+          },
+          {
+            "text": "\"Our small nuclear family was destroyed by my father's death,\" he later wrote.",
+            "claims": [
+              "c32"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He describes himself as a rather indifferent high school student who went to Caltech to escape an unhappy home life.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "From chemistry to genes",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1965 he graduated from Caltech with a degree in chemistry.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "He did his graduate studies at MIT, which he says was a great place for him, and in 1970 he received a doctorate in biophysics.",
+            "claims": [
+              "c35",
+              "c36"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He then went on a three-year research fellowship in genetics at the University of Edinburgh.",
+            "claims": [
+              "c37"
+            ]
+          },
+          {
+            "text": "Only about 15 months into his postdoc, Brandeis University called him and asked him to apply for a faculty position.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "The Gruber Foundation writes that he joined the Brandeis faculty in 1973, while the university's magazine says he arrived there eight years before 1982, that is, in 1974.",
+            "claims": [
+              "c39",
+              "c40",
+              "c9"
+            ]
+          },
+          {
+            "text": "He ends the autobiography he wrote for the Nobel Prize site at his arrival at Brandeis, \"when the Brandeis circadian rhythm story began.\"",
+            "claims": [
+              "c41"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "Two young professors",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "At Brandeis, Rosbash teamed up with another new scientist, Jeffrey Hall.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "According to Brandeis Magazine, the two had been fast friends since arriving at the university.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "In an interview with the radio station WBUR, Hall listed what they shared: pop music, beer drinking, profanity, misbehavior.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "Rosbash said of himself: \"I had a big mouth, was rowdy and, most importantly, really disliked authority.\"",
+            "claims": [
+              "c44"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "At a 1976 faculty meeting, when Hall stood up to deliver a speech, Rosbash fired a seltzer bottle at him.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "The practical joke had been arranged in advance, but Rosbash misfired and doused himself.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "They also played pickup basketball, with other professors, with graduate students and with a group of workers from the phone company.",
+            "claims": [
+              "c47"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "An argument in the locker room",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The story Brandeis Magazine tells opens in 1982, in the locker room after a basketball game, as Rosbash and Hall dry off.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "According to the magazine, people were growing tired of listening to the two professors debate what the per gene did or did not do.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "\"Why don't you go and figure it out already?\" came the call.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "\"OK,\" Rosbash said. \"It's time. Let's do it.\"",
+            "claims": [
+              "c48"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hall, speaking to WBUR, attributed this version to his friend: \"Michael has told the story about how the reason we got into research was via pickup basketball games.\"",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "Rosbash himself writes in his scientific memoir that his joint work with Hall on circadian rhythms began in the early fall of 1982.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "According to WBUR, he remembers proposing: \"We should really clone this gene, Jeff.\"",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "Looking back, he wrote that as luck would have it, both gene expression and genetics turned out to matter for circadian timekeeping.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Flies with a broken clock",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Circadian rhythms are the biological clock that governs functions such as sleep and wakefulness, metabolism and hormone levels.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "In the late 1960s and early 1970s, Benzer and graduate student Ronald Konopka ran a series of experiments on fruit flies.",
+            "claims": [
+              "c54",
+              "c55"
+            ]
+          },
+          {
+            "text": "They doused thousands of flies in toxic chemicals that induced genetic mutations.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "Hall and his colleague Kyriacou obtained the per gene mutants that Benzer and Konopka had used.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "But the period gene itself was not molecularly cloned and sequenced until the mid-1980s.",
+            "claims": [
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1984 Rosbash and Hall reported in the journal Cell that they had successfully cloned the per gene.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "According to the Gruber Foundation, it was the first fruit fly circadian clock gene to be cloned.",
+            "claims": [
+              "c13"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "They were not alone: according to the Nobel Assembly's scientific background, period was cloned by Hall and Rosbash, working together at Brandeis, and by Michael Young at Rockefeller University.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "Rosbash writes that the cloning and rescue of period were done independently in both places.",
+            "claims": [
+              "c59"
+            ]
+          },
+          {
+            "text": "\"Although unpleasant,\" he writes, \"the competition contributed to a fast-paced focus.\"",
+            "claims": [
+              "c60"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "The Pit",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Rosbash's postdoc Paul Hardin moved his experiments to the windowless basement of the Bassine building, known as \"The Pit.\"",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "In the soup of molecules taken from the cells, Hardin found what he was looking for.",
+            "claims": [
+              "c62"
+            ]
+          },
+          {
+            "text": "Rosbash writes that Paul gets full credit for this important finding.",
+            "claims": [
+              "c63"
+            ]
+          },
+          {
+            "text": "Kathy Siwicki, a postdoc in Hall's lab, worked to identify the protein connected to per.",
+            "claims": [
+              "c64"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The picture that emerged: the levels of period messenger RNA peak early in the night.",
+            "claims": [
+              "c65"
+            ]
+          },
+          {
+            "text": "The protein that period encodes, PER, builds up during the night and is broken down during the day.",
+            "claims": [
+              "c15",
+              "c16"
+            ]
+          },
+          {
+            "text": "The accumulation of PER protein weakened the expression of period messenger RNA.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "PER molecules travel back into the cell nucleus and turn off the activity of the per gene.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "The whole process, from the per gene to messenger RNA to PER and back to the gene, is a feedback loop.",
+            "claims": [
+              "c17"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1990 Hardin, Hall and Rosbash published the finding in the journal Nature, in a paper on the feedback of the period gene product on the circadian cycling of its own messenger RNA levels.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "The Gruber Foundation describes what Rosbash and Hall proposed as the clock's mechanism: a transcriptional negative feedback loop.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "Hardin would later say they had found what makes the clock go ticktock.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "\"We had the circadian clock on its knees,\" Hall said.",
+            "claims": [
+              "c67"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "What it means for the body",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to Rockefeller University, Young's lab discovered the majority of the genes that regulate the fly's circadian clock.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "One of them, timeless, behaves like period: the levels of its messenger RNA also rise and fall on a 24-hour cycle.",
+            "claims": [
+              "c69",
+              "c65"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The internal clock is what causes jet lag, when our internal clock and the outside environment fall out of sync.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "According to the Nobel Assembly's scientific background, the discoveries have important implications for human health and disease.",
+            "claims": [
+              "c71"
+            ]
+          },
+          {
+            "text": "Circadian dysfunction has been linked to sleep disorders, depression and bipolar disorder.",
+            "claims": [
+              "c72"
+            ]
+          },
+          {
+            "text": "Circadian misalignment may also be associated with an increased risk of various diseases, including cancer.",
+            "claims": [
+              "c73"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "Prizes along the way",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1997 Rosbash was elected to the American Academy of Arts and Sciences, and in 2003 to the National Academy of Sciences.",
+            "claims": [
+              "c74",
+              "c75"
+            ]
+          },
+          {
+            "text": "In 2009 he received the Gruber Neuroscience Prize.",
+            "claims": [
+              "c76"
+            ]
+          },
+          {
+            "text": "In 2012 he won the Canada Gairdner International Award, \"for his pioneering discoveries concerning the biological clock responsible for circadian rhythms.\"",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "In 2013 Rosbash, Hall and Young won the Shaw Prize, a $1 million prize.",
+            "claims": [
+              "c78",
+              "c-fix-1"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the National Institutes of Health, Young and Rosbash had received continuous NIH funding since 1975: Young $17 million and Rosbash $8 million, as of 2017.",
+            "claims": [
+              "c79",
+              "c80"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s10",
+      "title": "5:10 in the morning",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "On Monday, 2 October 2017, the National Institutes of Health announced that researchers it had funded had won the Nobel Prize in Physiology or Medicine.",
+            "claims": [
+              "c80",
+              "c79"
+            ]
+          },
+          {
+            "text": "According to WBUR, the phone rang at 5:10 a.m. Eastern time, mid-day in Sweden.",
+            "claims": [
+              "c81"
+            ]
+          },
+          {
+            "text": "\"I was absolutely thunderstruck,\" Rosbash said.",
+            "claims": [
+              "c82"
+            ]
+          },
+          {
+            "text": "The prize went to Jeffrey Hall, Michael Rosbash and Michael Young \"for their discoveries of molecular mechanisms controlling the circadian rhythm.\"",
+            "claims": [
+              "c19",
+              "c83"
+            ]
+          },
+          {
+            "text": "Rosbash's share was one third of the prize, which was worth 9 million Swedish kronor, $1.1 million that year.",
+            "claims": [
+              "c23",
+              "c84"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The Forward quoted the joke that Rosbash \"must have atoned really well on Yom Kippur.\"",
+            "claims": [
+              "c85"
+            ]
+          },
+          {
+            "text": "Sweden's king, Carl XVI Gustaf, handed Rosbash and Hall their Nobel medals.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "\"We have been blessed with good fortune at almost every turn,\" Rosbash said.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "As of 2018 he researches sleep, in his second-floor lab in the Shapiro Science Center at Brandeis.",
+            "claims": [
+              "c88"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "In which year did Rosbash arrive at Brandeis University?",
+      "versions": [
+        {
+          "says": "Gruber Foundation: he joined the Brandeis faculty in 1973",
+          "claims": [
+            "c39"
+          ]
+        },
+        {
+          "says": "Brandeis Magazine: he and Hall arrived at Brandeis eight years before the 1982 basketball game, that is, in 1974",
+          "claims": [
+            "c40",
+            "c9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "When did the scientific collaboration of Rosbash and Hall begin?",
+      "versions": [
+        {
+          "says": "Gairdner Foundation: in 1974 Rosbash began working with Hall",
+          "claims": [
+            "c89"
+          ]
+        },
+        {
+          "says": "Rosbash in his scientific memoir: the joint work on circadian rhythms began in the early fall of 1982",
+          "claims": [
+            "c50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "Was a basketball game what led the two into their joint research?",
+      "versions": [
+        {
+          "says": "Brandeis Magazine: describes a call in the locker room in 1982, \"Why don't you go and figure it out already?\", and Rosbash's answer, \"It's time. Let's do it.\"",
+          "claims": [
+            "c9",
+            "c12",
+            "c48"
+          ]
+        },
+        {
+          "says": "Jeffrey Hall to WBUR: this is the story Michael has told about how they got into research",
+          "claims": [
+            "c49"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We do not have the rest of Hall's words to WBUR verbatim, so we have no quote showing how far he disputes the basketball story.",
+      "claims": [
+        "c49"
+      ]
+    },
+    {
+      "text": "We did not read the 1984 Cell paper itself; the cloning date rests on Brandeis Magazine and the Gruber Foundation.",
+      "claims": [
+        "c11",
+        "c13"
+      ]
+    },
+    {
+      "text": "Rosbash's Nobel banquet speech was not read in the original; the sentence quoted here comes via Brandeis Magazine.",
+      "claims": [
+        "c87"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "הוריו נישאו ב-1937, ובאותה שנה קיבל אביו את משרתו הממשית הראשונה כחזן.",
+      "source": "src1",
+      "quote": "My parents were married in 1937 and in that same year my father got his first real job as a cantor",
+      "locator": "family background",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "אביו מת מהתקף לב בסתיו 1954, בגיל 42.",
+      "source": "src1",
+      "quote": "My dad died of a heart attack in the fall of 1954 at the age of 42.",
+      "locator": "childhood",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "האב מת בבית הכנסת בערב יום כיפור, זמן קצר אחרי ששר את כל נדרי.",
+      "source": "src1",
+      "quote": "He died in the synagogue on Yom Kippur eve, shortly after singing Kol Nidre",
+      "locator": "childhood",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי פורוורד, אביו של רוסבאש מת כשהיה בן עשר.",
+      "source": "src9",
+      "quote": "Rosbash's father, however, died when he was ten.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "לפי פורוורד, רוסבאש הוא בן למהגרים יהודים שברחו מגרמניה הנאצית ב-1938.",
+      "source": "src9",
+      "quote": "is the son of Jewish immigrants who fled Nazi Germany in 1938",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "לפי טיימס אוף ישראל, רוסבאש הוא בן למהגרים שברחו מגרמניה הנאצית ב-1938, ואביו היה חזן בבית כנסת.",
+      "source": "src10",
+      "quote": "Rosbash is the son of immigrants who fled Nazi Germany in 1938. His father was a synagogue cantor.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "שני הוריו למדו באוניברסיטה, האב משפטים והאם רפואה.",
+      "source": "src1",
+      "quote": "Both of my parents were in university, my father studying law and my mother medicine",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "הם למדו עד שליהודים כבר לא הותר לעסוק במקצועות האלה.",
+      "source": "src1",
+      "quote": "until Jews were no longer allowed to pursue these professions",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "לפי מגזין ברנדייס, ב-1982 התנגבו הביולוגים מייקל רוסבאש וג'ף הול בחדר ההלבשה אחרי משחק כדורסל.",
+      "source": "src4",
+      "quote": "Drying off in the locker room after a basketball game in 1982, biologists Michael Rosbash and Jeff Hall",
+      "locator": "opening",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "לפי המגזין, נלאו מלשמוע את הפרופסורים מתווכחים מה per עושה ומה אינו עושה.",
+      "source": "src4",
+      "quote": "They were growing tired of listening to the professors debate what per did or did not do.",
+      "locator": "opening",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "ב-1984 דיווחו רוסבאש והול בכתב העת Cell ששיבטו בהצלחה את הגן per.",
+      "source": "src4",
+      "quote": "In 1984, Rosbash and Hall reported in Cell that they had successfully cloned the per gene.",
+      "locator": "cloning section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "בחדר ההלבשה נשמעה הקריאה: \"למה שלא תלכו ותפענחו את זה כבר?\"",
+      "source": "src4",
+      "quote": "Why don't you go and figure it out already?",
+      "locator": "opening",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "לפי קרן גרובר, ב-1984 שיבטו רוסבאש והול את הגן הראשון של השעון היממתי של הדרוזופילה, period.",
+      "source": "src6",
+      "quote": "together they successfully cloned the first Drosophila circadian clock gene, period, in 1984",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "ב-1990 פרסמו הארדין, הול ורוסבאש ב-Nature מאמר על המשוב של תוצר הגן period על המחזוריות היממתית של רמות ה-RNA השליח שלו.",
+      "source": "src14",
+      "quote": "Feedback of the Drosophila period gene product on circadian cycling of its messenger RNA levels",
+      "locator": "citation (Nature 343:536–540, published 1990)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "החלבון ש-period מקודד מצטבר במהלך הלילה ומתפרק במהלך היום.",
+      "source": "src3",
+      "quote": "the protein encoded by period, accumulated during the night and was degraded during the day.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "הצטברות החלבון PER גרמה להחלשת הביטוי של ה-RNA השליח של period.",
+      "source": "src5",
+      "quote": "the accumulation of PER protein resulted in the attenuation of period mRNA expression",
+      "locator": "1990 feedback section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "התהליך כולו, מהגן per ל-RNA שליח, ל-PER ובחזרה לגן per, הוא לולאת משוב.",
+      "source": "src4",
+      "quote": "The whole process — the per gene to mRNA to PER and then back to the per gene — is a feedback loop.",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "הארדין אמר לימים שהם מצאו את מה שגורם לשעון לתקתק.",
+      "source": "src4",
+      "quote": "Hardin would later say they’d found what causes the clock to go ticktock.",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "פרס נובל לפיזיולוגיה או לרפואה לשנת 2017 הוענק לג'פרי הול, למייקל רוסבאש ולמייקל יאנג.",
+      "source": "src5",
+      "quote": "The 2017 Nobel Prize in Physiology or Medicine is awarded to Jeffrey C. Hall, Michael Rosbash and Michael W. Young",
+      "locator": "first sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "רוסבאש נולד ב-7 במרץ 1944 בקנזס סיטי, מיזורי.",
+      "source": "src2",
+      "quote": "7 March 1944, Kansas City, MO, USA",
+      "locator": "Born field",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "אביו אלפרד נולד ב-1912 וגדל בבאדן־באדן.",
+      "source": "src1",
+      "quote": "My father Alfred was born in 1912 and raised in Baden-Baden.",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "לפי קרן גרובר, רוסבאש והול הציעו את המנגנון: לולאת משוב שלילית ברמת התעתוק.",
+      "source": "src6",
+      "quote": "proposed the mechanism—a transcriptional negative feedback loop",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "חלקו של רוסבאש בפרס היה שליש.",
+      "source": "src2",
+      "quote": "1/3",
+      "locator": "Prize share",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "הוריו של רוסבאש נולדו וגדלו בגרמניה.",
+      "source": "src1",
+      "quote": "My parents were born and raised in Germany.",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "אמו הילדה נולדה ב-1914 למשפחה חילונית ואמידה למדי בברלין.",
+      "source": "src1",
+      "quote": "My mother Hilda was born in 1914 and came from a secular, quite comfortable family in Berlin.",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "בבוקר שאחרי \"הלילה המרושע הזה\" הגיע הגסטפו המקומי של באדן־באדן לבית סבתו כדי לקחת את אביו.",
+      "source": "src1",
+      "quote": "The next morning after this wicked night, the local Baden-Baden Gestapo came to my grandmother's home for my father",
+      "locator": "emigration paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "הוריו הגיעו לניו יורק עם מעט אמצעים ובלי עבודה.",
+      "source": "src1",
+      "quote": "My parents arrived in New York with few resources and no job.",
+      "locator": "emigration paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "לפי פורוורד, המשפחה השתקעה בקנזס סיטי שבמיזורי.",
+      "source": "src9",
+      "quote": "settled in Kansas City, Missouri.",
+      "locator": "body (same sentence as the 1938 flight)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "בקיץ 1946, כשהיה בן שנתיים וחצי, עברו הוריו לבוסטון.",
+      "source": "src1",
+      "quote": "My parents moved to Boston in the summer of 1946 when I was two and a half years old.",
+      "locator": "childhood",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "המשפחה גרה בדירה בברוקליין עד 1950, ואז עברה לבית משלה בניוטון.",
+      "source": "src1",
+      "quote": "We lived in an apartment in Brookline until 1950 at which point we moved to our own home in Newton",
+      "locator": "childhood",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "לפי פורוורד, אביו היה חזן בטמפל אוהבי שלום, קהילה רפורמית בולטת בברוקליין שבמסצ'וסטס.",
+      "source": "src9",
+      "quote": "was a cantor at Temple Ohabei Shalom, a prominent Reform congregation in Brookline, Massachusetts.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "רוסבאש כותב שהמשפחה הגרעינית הקטנה שלהם נהרסה במות אביו.",
+      "source": "src1",
+      "quote": "Our small nuclear family was destroyed by my father's death.",
+      "locator": "childhood",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "רוסבאש כותב שהיה תלמיד תיכון אדיש למדי, ושהלך לקלטק כדי לברוח מחיי הבית האומללים.",
+      "source": "src1",
+      "quote": "I was a rather indifferent high school student and went to Caltech to escape the unhappy home life briefly described above.",
+      "locator": "education",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "רוסבאש סיים את קלטק ב-1965 בתואר בכימיה.",
+      "source": "src6",
+      "quote": "After graduating from Caltech in 1965 with a degree in chemistry",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "רוסבאש למד לתואר מתקדם ב-MIT, ולדבריו זה היה מקום נהדר בשבילו.",
+      "source": "src1",
+      "quote": "I went to graduate school at MIT, which was a great place for me.",
+      "locator": "education",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "הוא קיבל דוקטורט בביופיזיקה ב-1970.",
+      "source": "src6",
+      "quote": "a doctoral degree in biophysics in 1970",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "הוא החזיק במלגת מחקר בת שלוש שנים בגנטיקה באוניברסיטת אדינבורו.",
+      "source": "src6",
+      "quote": "a three-year fellowship in genetics at the University of Edinburgh",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "כ-15 חודשים בלבד אחרי תחילת הפוסט־דוקטורט התקשרו אליו מברנדייס וביקשו שיגיש מועמדות למשרת סגל.",
+      "source": "src1",
+      "quote": "I was only about 15 months into my post-doc when Brandeis called me up and asked me to apply for a faculty position.",
+      "locator": "Brandeis",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "לפי קרן גרובר, רוסבאש הצטרף לסגל אוניברסיטת ברנדייס ב-1973.",
+      "source": "src6",
+      "quote": "joined the faculty of Brandeis University in 1973",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "לפי מגזין ברנדייס, רוסבאש והול היו חברים קרובים מאז שהגיעו לברנדייס שמונה שנים לפני משחק הכדורסל של 1982.",
+      "source": "src4",
+      "quote": "Rosbash and Hall had been fast friends since arriving at Brandeis eight years earlier",
+      "locator": "background section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "רוסבאש חותם את האוטוביוגרפיה שלו ברגע הגעתו לברנדייס, כשהתחיל סיפור מקצבי היממה של ברנדייס.",
+      "source": "src1",
+      "quote": "I am ending this brief biography to coincide with my arrival at Brandeis, when the Brandeis circadian rhythm story began.",
+      "locator": "last paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "בברנדייס חבר רוסבאש למדען חדש נוסף שם, ג'פרי הול.",
+      "source": "src6",
+      "quote": "teamed up with another new scientist there, Jeffrey Hall.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "הול מנה את מה שהיה משותף לו ולרוסבאש: מוזיקת פופ, שתיית בירה, קללות והתנהגות רעה.",
+      "source": "src13",
+      "quote": "Pop music, beer drinking, profanity, misbehavior,",
+      "locator": "friendship section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "רוסבאש אמר על עצמו שהיה לו פה גדול, שהיה פרוע, ובעיקר שמאוד לא אהב סמכות.",
+      "source": "src4",
+      "quote": "I had a big mouth, was rowdy and, most importantly, really disliked authority,",
+      "locator": "Rosbash profile",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "בישיבת סגל ב-1976, כשהול קם לנאום, ירה בו רוסבאש מבקבוק סודה.",
+      "source": "src4",
+      "quote": "At a 1976 faculty meeting, when Hall stood up to deliver a speech, Rosbash fired a seltzer bottle at him.",
+      "locator": "block on the 1976 faculty meeting",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "התעלול תוכנן מראש, אבל רוסבאש החטיא והרטיב את עצמו.",
+      "source": "src4",
+      "quote": "The prearranged practical joke went awry when Rosbash misfired and doused himself.",
+      "locator": "block on the 1976 faculty meeting, second sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "רוסבאש והול שיחקו עם פרופסורים אחרים, עם סטודנטים לתארים מתקדמים ועם קבוצת עובדים מחברת הטלפון.",
+      "source": "src13",
+      "quote": "They'd play with other professors and grad students and with a group of workers from the phone company.",
+      "locator": "early in the piece",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "רוסבאש ענה: \"בסדר. הגיע הזמן. בואו נעשה את זה.\"",
+      "source": "src4",
+      "quote": "\"OK,\" Rosbash said. \"It's time. Let's do it.\"",
+      "locator": "opening",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "הול אמר ל-WBUR שמייקל סיפר את הסיפור שלפיו הם נכנסו למחקר דרך משחקי כדורסל מזדמנים.",
+      "source": "src13",
+      "quote": "Michael has told the story about how the reason we got into research was via pickup basketball games",
+      "locator": "middle",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "רוסבאש כותב שעבודתו המשותפת עם ג'ף הול על מקצבי היממה התחילה בתחילת הסתיו של 1982.",
+      "source": "src8",
+      "quote": "this is how my collaborative work with Jeff Hall on circadian rhythms began in the early fall of 1982.",
+      "locator": "circadian section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "רוסבאש נזכר שהציע: \"אנחנו באמת צריכים לשבט את הגן הזה, ג'ף.\"",
+      "source": "src13",
+      "quote": "We should really clone this gene, Jeff,",
+      "locator": "middle",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "רוסבאש כותב שלמזלם, גם ביטוי גנים וגם גנטיקה התבררו כחשובים לשמירת הזמן היממתית.",
+      "source": "src8",
+      "quote": "As luck would have it, gene expression as well as genetics turned out to be important for circadian timekeeping.",
+      "locator": "memoir",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "מקצבי היממה הם השעון הביולוגי שמווסת תפקודים כמו שינה וערות, חילוף חומרים ורמות הורמונים.",
+      "source": "src11",
+      "quote": "the biological clock which governs functions such as sleep and wakefulness, metabolism and hormone levels.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "בסוף שנות ה-60 ובתחילת שנות ה-70 ערכו בנזר והסטודנט לתואר מתקדם רונלד קונופקה סדרת ניסויים.",
+      "source": "src4",
+      "quote": "In the late 1960s and early '70s, Benzer and graduate student Ronald Konopka conducted a series of experiments",
+      "locator": "Benzer/Konopka section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "בנזר וקונופקה טבלו אלפי זבובי פירות בכימיקלים רעילים שגרמו למוטציות גנטיות.",
+      "source": "src4",
+      "quote": "Benzer and Konopka doused thousands of fruit flies in toxic chemicals that induced genetic mutations.",
+      "locator": "Benzer/Konopka section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "הול וקיריאקו השיגו את המוטנטים של הגן per שבהם השתמשו בנזר וקונופקה בניסוייהם.",
+      "source": "src4",
+      "quote": "Hall and Kyriacou obtained the per gene mutants Benzer and Konopka used in their experiments.",
+      "locator": "Hall background",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "הגן period לא שובט ולא רוצף ברמה המולקולרית עד אמצע שנות ה-80.",
+      "source": "src5",
+      "quote": "molecularly cloned and sequenced until the mid- 1980s",
+      "locator": "section on cloning of period",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "לפי הרקע המדעי של אספת נובל, הול ורוסבאש, שעבדו יחד בברנדייס, ויאנג, באוניברסיטת רוקפלר, הם ששיבטו את period.",
+      "source": "src5",
+      "quote": "Hall and Rosbash, collaborating at Brandeis University, and Young, at Rockefeller University",
+      "locator": "section on cloning of period",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "רוסבאש כותב שהשיבוט וניסוי ההשלמה של period נעשו באופן עצמאי בשני המקומות.",
+      "source": "src8",
+      "quote": "the cloning and rescue of period was performed independently in both places",
+      "locator": "cloning section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "רוסבאש כותב שהתחרות לא הייתה נעימה, אבל תרמה למיקוד ולקצב עבודה מהיר.",
+      "source": "src8",
+      "quote": "Although unpleasant, the competition contributed to a fast-paced focus",
+      "locator": "cloning section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "הפוסט־דוקטורנט של רוסבאש, פול הארדין, העביר את ניסוייו למרתף חסר החלונות של בניין בסין, שכונה \"הבור\".",
+      "source": "src4",
+      "quote": "Rosbash's postdoc Paul Hardin, now at Texas A&M University, relocated his experiments to Bassine’s windowless basement, known as “The Pit.”",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "במרק המולקולות שהופק מן התאים מצא הארדין את מה שחיפש.",
+      "source": "src4",
+      "quote": "In the soup made up of molecules from these cells, Hardin found what he was looking for",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "רוסבאש כותב שהקרדיט המלא על הממצא החשוב הזה שייך לפול הארדין.",
+      "source": "src8",
+      "quote": "Paul gets full credit for making this important finding",
+      "locator": "1990 section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "הפוסט־דוקטורנטית של הול, קתי סיוויקי, עבדה על זיהוי החלבון הקשור ל-per.",
+      "source": "src4",
+      "quote": "Hall's postdoc Kathy Siwicki worked to identify the protein connected to per.",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "רמות ה-RNA השליח של period מגיעות לשיאן בתחילת הלילה.",
+      "source": "src5",
+      "quote": "the peak of period mRNA levels occurred early in the night",
+      "locator": "1990 feedback section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "מולקולות PER חזרו לגרעין התא וכיבו את פעילות הגן per.",
+      "source": "src4",
+      "quote": "Third, PER molecules traveled back into the cell nucleus and turned off the activity of the per gene.",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "הול אמר: \"השעון היממתי היה אצלנו על הברכיים.\"",
+      "source": "src4",
+      "quote": "We had the circadian clock on its knees,",
+      "locator": "feedback-loop section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "לפי אוניברסיטת רוקפלר, המעבדה של יאנג גילתה את רוב הגנים שמווסתים את השעון היממתי של הזבוב.",
+      "source": "src12",
+      "quote": "Young's lab discovered the majority of the genes that regulate the fly's circadian clock",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "גם רמות ה-RNA השליח של הגן timeless עולות ויורדות במחזור של 24 שעות.",
+      "source": "src5",
+      "quote": "the levels of timeless mRNA also cycled with a 24h period",
+      "locator": "timeless section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "השעון הפנימי הוא מה שגורם ליעפת, כשהשעון הפנימי והסביבה החיצונית יוצאים מסנכרון.",
+      "source": "src10",
+      "quote": "It is what causes jetlag — when our internal clock and external environment become out of sync.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "לפי אספת נובל, לתגליות יש השלכות חשובות על בריאות האדם ועל מחלות.",
+      "source": "src5",
+      "quote": "important implications for human health and disease",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "שיבוש בתפקוד השעון היממתי נקשר להפרעות שינה, לדיכאון ולהפרעה דו־קוטבית.",
+      "source": "src5",
+      "quote": "circadian dysfunction has been linked to sleep disorders, as well as depression, bipolar disorder",
+      "locator": "health section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "חוסר תיאום של השעון היממתי עשוי להיות קשור לסיכון מוגבר למחלות שונות, ובהן סרטן.",
+      "source": "src5",
+      "quote": "may be associated with increased risk for various diseases including cancer",
+      "locator": "health section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "רוסבאש נבחר לאקדמיה האמריקאית לאמנויות ולמדעים ב-1997.",
+      "source": "src6",
+      "quote": "elected to the American Academy of Arts and Sciences in 1997",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "רוסבאש נבחר לאקדמיה הלאומית למדעים ב-2003.",
+      "source": "src6",
+      "quote": "the National Academy of Sciences in 2003",
+      "locator": "biography (same sentence)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "רוסבאש קיבל את פרס גרובר למדעי המוח לשנת 2009.",
+      "source": "src6",
+      "quote": "2009 Gruber Neuroscience Prize",
+      "locator": "title",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "רוסבאש זכה בפרס גארדנר הקנדי הבינלאומי לשנת 2012 על תגליותיו החלוציות בנוגע לשעון הביולוגי שאחראי למקצבי היממה.",
+      "source": "src7",
+      "quote": "For his pioneering discoveries concerning the biological clock responsible for circadian rhythms.",
+      "locator": "citation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "ב-2013 זכו רוסבאש, הול ויאנג בפרס שו למדעי החיים והרפואה.",
+      "source": "src11",
+      "quote": "The 2013 Shaw Prize in Life Science and Medicine has been awarded to Brandeis biology professors Michael Rosbash and Jeffrey Hall and their colleague Michael Young of Rockefeller University for their discovery of the molecular mechanisms governing circadian rhythms.",
+      "locator": "first sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "יאנג ורוסבאש קיבלו מימון רציף מ-NIH מאז 1975, יאנג 17 מיליון דולר ורוסבאש 8 מיליון דולר.",
+      "source": "src3",
+      "quote": "Drs. Young and Rosbash have received continuous funding from NIH since 1975 ($17 million and $8 million respectively)",
+      "locator": "funding paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "הודעת NIH על הזכייה פורסמה ביום שני, 2 באוקטובר 2017.",
+      "source": "src3",
+      "quote": "Monday, October 2, 2017",
+      "locator": "dateline",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "הטלפון צלצל ב-5:10 לפנות בוקר לפי שעון החוף המזרחי, באמצע היום בשוודיה.",
+      "source": "src13",
+      "quote": "The phone rang at 5:10 a.m. Eastern time — mid-day in Sweden.",
+      "locator": "end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "רוסבאש אמר על שיחת הנובל: \"הייתי המום לגמרי.\"",
+      "source": "src13",
+      "quote": "I was absolutely thunderstruck,",
+      "locator": "end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "נימוק הפרס: על תגליותיהם של מנגנונים מולקולריים ששולטים במקצב היממה.",
+      "source": "src2",
+      "quote": "for their discoveries of molecular mechanisms controlling the circadian rhythm",
+      "locator": "Prize motivation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "סכום הפרס היה 9 מיליון כתר שוודי, 1.1 מיליון דולר.",
+      "source": "src10",
+      "quote": "9-million-kronor ($1.1 million) prize",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "פורוורד הביא את הבדיחה שרוסבאש כנראה כיפר היטב מאוד ביום כיפור.",
+      "source": "src9",
+      "quote": "must have atoned really well on Yom Kippur",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "מלך שוודיה, קרל ה-16 גוסטף, העניק לרוסבאש ולהול את מדליות הנובל.",
+      "source": "src4",
+      "quote": "Sweden's king, Carl XVI Gustaf, handed Rosbash and Hall their Nobel medallions.",
+      "locator": "ceremony section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "רוסבאש אמר: \"התברכנו במזל טוב כמעט בכל צומת.\"",
+      "source": "src4",
+      "quote": "We have been blessed with good fortune at almost every turn,",
+      "locator": "block on the Nobel banquet",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "נכון ל-2018, רוסבאש חוקר שינה במעבדה שלו בקומה השנייה של מרכז שפירו למדעים.",
+      "source": "src4",
+      "quote": "In his second-story lab in the Shapiro Science Center, Rosbash now researches sleep",
+      "locator": "after the prize",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "לפי קרן גארדנר, ב-1974 החל רוסבאש לעבוד עם ג'פרי הול, וב-1984 הם שיבטו את הגן period.",
+      "source": "src7",
+      "quote": "In 1974 he began working with Jeffrey Hall, and in 1984 they cloned the period gene.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "השלושה חולקים פרס של מיליון דולר.",
+      "source": "src11",
+      "quote": "The researchers will share a $1 million prize to be awarded by the Shaw Foundation at a ceremony in September in Hong Kong.",
+      "locator": "body",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Nobel Prize Outreach: Michael Rosbash, Biographical (autobiography written by the laureate)",
+      "url": "https://nobelprize.org/prizes/medicine/2017/rosbash/biographical",
+      "kind": "official",
+      "date": "2017"
+    },
+    {
+      "id": "src2",
+      "label": "Nobel Prize Outreach: Michael Rosbash, Facts",
+      "url": "https://nobelprize.org/prizes/medicine/2017/rosbash/facts",
+      "kind": "official",
+      "date": "2017"
+    },
+    {
+      "id": "src3",
+      "label": "National Institutes of Health (NIH), press release: NIH grantees win 2017 Nobel Prize in Physiology or Medicine",
+      "url": "https://www.nih.gov/news-events/news-releases/nih-grantees-win-2017-nobel-prize-physiology-or-medicine",
+      "kind": "official",
+      "date": "2017-10-02"
+    },
+    {
+      "id": "src4",
+      "label": "Brandeis Magazine (the university's own magazine), Spring 2018: The Discovery of Nature’s Master Timekeeper",
+      "url": "https://www.brandeis.edu/magazine/2018/spring/featured-stories/circadian.html",
+      "kind": "university",
+      "date": "2018"
+    },
+    {
+      "id": "src5",
+      "label": "Nobel Assembly at Karolinska Institutet: Scientific Background 2017, Discoveries of Molecular Mechanisms Controlling the Circadian Rhythm",
+      "url": "https://nobelprize.org/prizes/medicine/2017/advanced-information",
+      "kind": "official",
+      "date": "2017-10"
+    },
+    {
+      "id": "src6",
+      "label": "Gruber Foundation, Yale University: Michael Rosbash, 2009 Gruber Neuroscience Prize (recipient page)",
+      "url": "https://gruber.yale.edu/recipient/michael-rosbash",
+      "kind": "official",
+      "date": "2009"
+    },
+    {
+      "id": "src7",
+      "label": "Gairdner Foundation: Michael Rosbash, 2012 Canada Gairdner International Award (winner page)",
+      "url": "https://gairdner.org/winner/michael-rosbash",
+      "kind": "official",
+      "date": "2012"
+    },
+    {
+      "id": "src8",
+      "label": "Cold Spring Harbor Perspectives in Biology, via PubMed Central: Michael Rosbash, A 50-Year Personal Journey (personal scientific memoir)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5710103",
+      "kind": "academic",
+      "date": "2017-12"
+    },
+    {
+      "id": "src9",
+      "label": "The Forward: Michael Rosbash Is A Nobel Prizewinner From Straight Outta The Borscht Belt, by Ari Feldman",
+      "url": "https://forward.com/news/384104/michael-rosbash-is-a-nobel-prizewinner-from-straight-outta-the-borscht-belt",
+      "kind": "news",
+      "date": "2017-10-02"
+    },
+    {
+      "id": "src10",
+      "label": "The Times of Israel: Americans win Nobel medicine prize for circadian rhythm work (agencies and ToI staff)",
+      "url": "https://www.timesofisrael.com/americans-win-nobel-medicine-prize-for-circadian-rhythm-work/",
+      "kind": "news",
+      "date": "2017-10-02"
+    },
+    {
+      "id": "src11",
+      "label": "BrandeisNOW, Brandeis University's news site: Rosbash, Hall and Young awarded Shaw Prize",
+      "url": "https://www.brandeis.edu/now/2013/may/rosbash.html",
+      "kind": "university",
+      "date": "2013-05"
+    },
+    {
+      "id": "src12",
+      "label": "The Rockefeller University, the university's news site: Mike Young to receive Shaw Prize",
+      "url": "https://www.rockefeller.edu/news/6984-mike-young-to-receive-shaw-prize/",
+      "kind": "university",
+      "date": "2013-05-30"
+    },
+    {
+      "id": "src13",
+      "label": "WBUR, Boston NPR station, Only A Game: The Pickup Basketball Game That Led To A Nobel Prize, by Karen Given",
+      "url": "https://www.wbur.org/onlyagame/2018/03/16/rosbash-hall-basketball-nobel-prize",
+      "kind": "news",
+      "date": "2018-03-16"
+    },
+    {
+      "id": "src14",
+      "label": "Nature, via doi.org: Hardin, Hall and Rosbash, Feedback of the Drosophila period gene product on circadian cycling of its messenger RNA levels, vol. 343",
+      "url": "https://www.doi.org/10.1038/343536A0",
+      "kind": "academic",
+      "date": "1990"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 89,
+      "w1_fixed": 3
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 3,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "michael-rosbash-circadian-clock",
+    "lead_id": "L0060",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Both of my parents were in university, my father studying law and my mother medicine ... until Jews were no longer allowed to pursue these professions ... My parents were married in 1937 and in that same year my father got his first real job as a cantor",
+      "url": "https://nobelprize.org/prizes/medicine/2017/rosbash/biographical"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

@@ -52,7 +52,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -249,7 +251,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -291,7 +296,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s5",
@@ -1331,7 +1339,63 @@
       "date": "2017"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=XFcPCJdbUYM",
+      "youtube_id": "XFcPCJdbUYM",
+      "source_page": "https://www.youtube.com/watch?v=XFcPCJdbUYM",
+      "source_name": "YouTube",
+      "credit": "Ohio State Wexner Medical Center",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"אג'ילי-סי (Agili-C): אלמוג עוזר לשקם סחוס בברך\", מתוך ערוץ היוטיוב של המרכז הרפואי וקסנר של אוניברסיטת אוהיו.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=pB1srRQudnA",
+      "youtube_id": "pB1srRQudnA",
+      "source_page": "https://www.youtube.com/watch?v=pB1srRQudnA",
+      "source_name": "YouTube",
+      "credit": "Smith+Nephew",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"שתל קרטיהיל (CARTIHEAL Implant): איך הוא עובד\", מתוך ערוץ היוטיוב של חברת סמית' אנד נפיו (Smith+Nephew).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=qLXVoNWL9AU",
+      "youtube_id": "qLXVoNWL9AU",
+      "source_page": "https://www.youtube.com/watch?v=qLXVoNWL9AU",
+      "source_name": "YouTube",
+      "credit": "Smith+Nephew",
+      "hosting": "embed",
+      "illustrates": [
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "הדגמה של הטכניקה הניתוחית להשתלת שתל קרטיהיל (CARTIHEAL Implant), מתוך ערוץ היוטיוב של חברת סמית' אנד נפיו (Smith+Nephew).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -53,7 +53,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -142,7 +144,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s2",
@@ -308,7 +312,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -412,7 +418,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s6",
@@ -479,7 +488,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s7",
@@ -583,7 +594,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s8",
@@ -1705,7 +1718,65 @@
       "date": "2023-09-29"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=_a-CwYy7KZE",
+      "youtube_id": "_a-CwYy7KZE",
+      "source_page": "https://www.youtube.com/watch?v=_a-CwYy7KZE",
+      "source_name": "YouTube",
+      "credit": "ASTERRA",
+      "hosting": "embed",
+      "illustrates": [
+        "s5",
+        "s6"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"טכנולוגיית איתור הדליפות של יוטיליס מהחלל\", מתוך ערוץ היוטיוב של החברה, שנקראת היום אסטרה (ASTERRA).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=qdVZy87_nxU",
+      "youtube_id": "qdVZy87_nxU",
+      "source_page": "https://www.youtube.com/watch?v=qdVZy87_nxU",
+      "source_name": "YouTube",
+      "credit": "ASTERRA",
+      "hosting": "embed",
+      "illustrates": [
+        "s1",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "קטע על יוטיליס מערוץ החדשות i24News, כפי שמציינת כותרתו, שהועלה לערוץ היוטיוב של החברה, אסטרה (ASTERRA).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=dFAyGoLpPdI",
+      "youtube_id": "dFAyGoLpPdI",
+      "source_page": "https://www.youtube.com/watch?v=dFAyGoLpPdI",
+      "source_name": "YouTube",
+      "credit": "World Geospatial Industry Council",
+      "hosting": "embed",
+      "illustrates": [
+        "s5",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "לורן גיא, מייסד אסטרה (ASTERRA) ומנהל הטכנולוגיה שלה, מדבר על השימוש של החברה במכ\"ם לוויין (SAR) נגד אובדן אנרגיה, מתוך ערוץ היוטיוב של המועצה העולמית לתעשיית הגיאו-מרחב (World Geospatial Industry Council).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

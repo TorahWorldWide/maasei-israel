@@ -60,7 +60,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Headquarters",
@@ -162,7 +164,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s2",
@@ -230,7 +234,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s3",
@@ -267,7 +274,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -375,7 +384,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s5",
@@ -1507,7 +1518,64 @@
       "date": "2026-10-27"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=U0e47LcffRk",
+      "youtube_id": "U0e47LcffRk",
+      "source_page": "https://www.youtube.com/watch?v=U0e47LcffRk",
+      "source_name": "YouTube",
+      "credit": "IceCure Medical",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A company video on cryoablation for the local treatment of low-risk breast cancer, from the company's own YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=TMFCem1EfRQ",
+      "youtube_id": "TMFCem1EfRQ",
+      "source_page": "https://www.youtube.com/watch?v=TMFCem1EfRQ",
+      "source_name": "YouTube",
+      "credit": "IceCure Medical",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video on the ProSense cryoablation system, from the company's own YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=JxhMmQiwKEo",
+      "youtube_id": "JxhMmQiwKEo",
+      "source_page": "https://www.youtube.com/watch?v=JxhMmQiwKEo",
+      "source_name": "YouTube",
+      "credit": "IceCure Medical",
+      "hosting": "embed",
+      "illustrates": [
+        "s1",
+        "s2"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video titled \"Israeli Company Successfully 'Freezes' Breast Cancer Tumors\", from the company's own YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Discovery",
@@ -293,7 +295,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s3",
@@ -450,7 +454,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s5",
@@ -543,7 +550,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s6",
@@ -680,7 +689,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s8",
@@ -735,7 +746,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     }
   ],
   "disagreements": [
@@ -1592,7 +1605,82 @@
       "kind": "news"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=HRTiVtvvt2E",
+      "youtube_id": "HRTiVtvvt2E",
+      "source_page": "https://www.youtube.com/watch?v=HRTiVtvvt2E",
+      "source_name": "YouTube",
+      "credit": "The Rockefeller University",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Jeffrey Friedman discusses his research on leptin and obesity; a video from The Rockefeller University's channel.",
+      "illustrates": [
+        "s4",
+        "s5"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=Fv2INjIyXrY",
+      "youtube_id": "Fv2INjIyXrY",
+      "source_page": "https://www.youtube.com/watch?v=Fv2INjIyXrY",
+      "source_name": "YouTube",
+      "credit": "Journal of Clinical Investigation",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "An interview with Jeffrey Friedman in the \"Conversations with Giants in Medicine\" series of the Journal of Clinical Investigation, from the journal's channel.",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=xcTNNThGsB8",
+      "youtube_id": "xcTNNThGsB8",
+      "source_page": "https://www.youtube.com/watch?v=xcTNNThGsB8",
+      "source_name": "YouTube",
+      "credit": "Gustavus Adolphus College",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A lecture by Jeffrey Friedman titled \"Obesity: Leptin and the Biologic Basis of Obesity\", from the Gustavus Adolphus College channel.",
+      "illustrates": [
+        "s4",
+        "s7"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=58MB--tXQTQ",
+      "youtube_id": "58MB--tXQTQ",
+      "source_page": "https://www.youtube.com/watch?v=58MB--tXQTQ",
+      "source_name": "YouTube",
+      "credit": "Albert and Mary Lasker Foundation",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "The Lasker Foundation's 2013 public lecture, given by Dr. Jeffrey Friedman, from the Albert and Mary Lasker Foundation's channel.",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": null
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

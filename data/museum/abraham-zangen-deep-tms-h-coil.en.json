@@ -1,0 +1,1410 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "abraham-zangen-deep-tms-h-coil",
+  "deed": "פרופ' אברהם זנגן ושותפיו תכננו סליל מגנטי שמגיע לעומק המוח, וחברת ברייןסוויי מירושלים הביאה אותו לטיפול בדיכאון.",
+  "canonical_type": "team-invention",
+  "year": "2000",
+  "title": "Abraham Zangen and his partners designed a magnetic coil that reaches deep into the brain and treats depression",
+  "trailer": [
+    {
+      "text": "Ordinary magnetic stimulation coils barely penetrated two centimeters into the brain.",
+      "claims": [
+        "c6"
+      ]
+    },
+    {
+      "text": "Abraham Zangen, a religiously observant Jew from Jerusalem, arrived in 1999 as a postdoctoral fellow at the US National Institute on Drug Abuse.",
+      "claims": [
+        "c1",
+        "c19"
+      ]
+    },
+    {
+      "text": "With physicist Yiftach Roth and two more researchers, he designed a coil that fires the field in the same direction at several points.",
+      "claims": [
+        "c21",
+        "c8"
+      ]
+    },
+    {
+      "text": "According to Haaretz, the new coil reaches a depth of six or even seven centimeters.",
+      "claims": [
+        "c11"
+      ]
+    },
+    {
+      "text": "NIH patented the invention, and an entrepreneur named Uzi Sofer saw the technology advertised by NIH and contacted Zangen.",
+      "claims": [
+        "c23",
+        "c33"
+      ]
+    },
+    {
+      "text": "Zangen, Roth and Sofer founded BrainsWay, and in 2013 the company received its first FDA clearance, for treating depression.",
+      "claims": [
+        "c34",
+        "c48"
+      ]
+    },
+    {
+      "text": "In 2015 the US Navy ordered several of its helmets.",
+      "claims": [
+        "c52"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "Developers",
+      "value": "Abraham Zangen, with the help of Yiftach Roth, Dr. Hallett and Pedro Miranda, per NIH",
+      "claims": [
+        "c21"
+      ]
+    },
+    {
+      "label": "First patent application",
+      "value": "2000, filed by NIH",
+      "claims": [
+        "c28"
+      ]
+    },
+    {
+      "label": "Depth",
+      "value": "six or even seven cm per Haaretz, against barely two in ordinary coils",
+      "claims": [
+        "c11",
+        "c6"
+      ]
+    },
+    {
+      "label": "BrainsWay",
+      "value": "founded in 2003, headquarters in Jerusalem",
+      "claims": [
+        "c35",
+        "c38"
+      ]
+    },
+    {
+      "label": "FDA clearances",
+      "value": "depression in 2013, per NIH; smoking cessation in 2020, the third indication, per the company's press release",
+      "claims": [
+        "c48",
+        "c58",
+        "c59"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "From Jerusalem to an NIH lab",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Professor Abraham Zangen is described by the newspaper Haaretz as a religiously observant Jew from Jerusalem.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "The company he founded with his partners, BrainsWay, was established in 2003, and according to The Times of Israel its headquarters are in Jerusalem.",
+            "claims": [
+              "c34",
+              "c35",
+              "c38"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Zangen received a B.Sc. in pharmacology from the Hebrew University of Jerusalem in 1991.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "The Times of Israel describes him as an Israeli scientist and a Bar-Ilan University alumnus.",
+            "claims": [
+              "c17"
+            ]
+          },
+          {
+            "text": "For his postdoctoral research he traveled to the United States on Fulbright and Fogarty scholarships.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "In 1999 he joined the US National Institute on Drug Abuse (NIDA) as part of a postdoctoral fellowship.",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "There he researched treating drug addiction with electrical stimulation, in experiments on animals.",
+            "claims": [
+              "c20"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "Two centimeters",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In magnetic stimulation of the brain, according to The Times of Israel, magnetic pulses create small electrical currents that stimulate nerve cells in the targeted brain region.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "In the ordinary device, as Haaretz described it, a cable is attached with a wire coil at its end, shaped like the number eight or like a rectangle.",
+            "claims": [
+              "c7"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Zangen told Haaretz that a study by his group showed the existing instruments penetrate barely two centimeters into the brain.",
+            "claims": [
+              "c6"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "One field, several points",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Zangen's solution, as he explained it to Haaretz: instead of activating the magnetic field at one point, a field is activated in the same direction at several points.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "The principle is to heighten the field so that it penetrates deep into the brain.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "Seven years later Zangen described the same idea to IEEE Spectrum as slowing the rate at which the field weakens with distance.",
+            "claims": [
+              "c10"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Haaretz, the new device reaches a depth of six or even seven centimeters.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "The Weizmann Institute page gives a depth of up to 6 cm.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "Mark S. George, quoted in IEEE Spectrum, said the BrainsWay coil is more like a shotgun than a rifle.",
+            "claims": [
+              "c13"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the treatment itself the patient wears a helmet in which powerful, specially designed electromagnets have been carefully positioned.",
+            "claims": [
+              "c14"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "Four names on one coil",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the NIH Office of Technology Transfer, Zangen developed the coil with the help of physicist Dr. Yiftach Roth, Dr. Hallett and Pedro Miranda, a visiting scholar at the National Institute of Neurological Disorders and Stroke (NINDS).",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "The Weizmann Institute page describes Roth in that work as a graduate student at Tel Aviv University, and calls the pair's final design the H-coil.",
+            "claims": [
+              "c22",
+              "c23"
+            ]
+          },
+          {
+            "text": "In 2005 Haaretz presented Roth as a member of the MRI unit at Sheba Medical Center who was involved in the development.",
+            "claims": [
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The Times of Israel credits the development to Zangen together with Israeli physicist Yiftach Roth.",
+            "claims": [
+              "c17",
+              "c24"
+            ]
+          },
+          {
+            "text": "IEEE Spectrum called Zangen a coinventor of the technology.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "BrainsWay's company page also says Zangen developed the deep stimulation coils with Dr. Yiftach Roth.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "In 2023 the two wrote in a scientific paper that they are the inventors of the Deep TMS coils.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "The NIH patent",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The invention was made at NIH, and the patent on it was owned by NIH.",
+            "claims": [
+              "c21",
+              "c4",
+              "c30"
+            ]
+          },
+          {
+            "text": "According to the NIH Office of Technology Transfer, the office moved quickly to protect the intellectual property of the invention.",
+            "claims": [
+              "c29"
+            ]
+          },
+          {
+            "text": "In 2000 a provisional patent application was filed under the title \"Coil for Magnetic Stimulation\".",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "The Weizmann Institute page says the H-coil was patented by NIH in 2002.",
+            "claims": [
+              "c23"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2003 BrainsWay applied to NIH for an exclusive license to the patents on the H-coil.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel in 2015, BrainsWay is the exclusive licensee of the patent owned by NIH.",
+            "claims": [
+              "c30"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "A call from Uzi Sofer",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2003 Zangen returned to Israel and joined the Weizmann Institute to continue his research on magnetic stimulation.",
+            "claims": [
+              "c32",
+              "c4"
+            ]
+          },
+          {
+            "text": "According to Haaretz, by the time he returned from his studies at NIH he had developed a device.",
+            "claims": [
+              "c4"
+            ]
+          },
+          {
+            "text": "Shortly afterwards he was contacted by Uzi Sofer, a well-known entrepreneur who had seen the technology advertised by NIH.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Zangen, Roth and Sofer founded BrainsWay together, drew up a plan for commercial development and attracted investors.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, the company was established in 2003 as a marketing and research platform.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "The company page says Zangen's early work led to its founding, and that it commercializes the technologies he developed with his colleagues.",
+            "claims": [
+              "c36",
+              "c37"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, initial development of the BrainsWay device was done in Israel, at the company's Jerusalem headquarters.",
+            "claims": [
+              "c38"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "The magnetic holy grail",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In a 2005 Haaretz article Zangen was presented as a 35-year-old scientist from the Institute for Brain Research.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "According to the article, Zangen and his partners had already tested the device in the United States on healthy people.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "Zangen was still apprehensive about revealing its exact details.",
+            "claims": [
+              "c40"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The article stated that the \"magnetic holy grail\" had already been found, or invented.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "The same article remarked that it was unlikely that Zangen, a religiously observant Jew from Jerusalem, would choose the Holy Grail as a symbol for his quest and his invention.",
+            "claims": [
+              "c1",
+              "c2"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The article listed possible uses: treating addictions, autism, Parkinson's and Alzheimer's, and \"of course\" depression.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "Zangen himself was then also studying the \"brain reward system\".",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "The article presented BrainsWay as \"the American company\" behind the development of the H-coil.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "IEEE Spectrum in 2012 and The Times of Israel in 2015 described it as a Jerusalem-based company.",
+            "claims": [
+              "c45",
+              "c52"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "A helmet for depression",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2012 IEEE Spectrum described the depression trial of Jerusalem-based BrainsWay.",
+            "claims": [
+              "c45",
+              "c46"
+            ]
+          },
+          {
+            "text": "According to the article, 30.4 percent of treated patients went into remission and 36.7 percent showed significant improvement.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "Uzi Sofer, then the company's CEO, said that compared with some antidepressant studies, an improvement of three points is above average.",
+            "claims": [
+              "c47"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2013 BrainsWay received its first FDA clearance, for treating patients with major depressive disorder.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, the approval was for treating depression in patients whom drug treatment had failed.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "According to a 2023 paper, the clearance for H1 coil protocols came after large multicenter randomized trials.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "A session in the helmet lasts about 20 minutes, according to The Times of Israel in 2015.",
+            "claims": [
+              "c51"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "From the US Navy to cigarettes",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2015 the US Navy ordered several treatment helmets made by Jerusalem-based BrainsWay.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "They were meant for treating post-traumatic stress disorder, stress, major depressive disorder and other conditions.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "The company's CEO at the time, Guy Ezekiel, said that its validation as a supplier to the Navy was an important stepping stone into the US market.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "According to the same article, a BrainsWay deal opened the treatment to tens of millions of customers of United Health Technologies.",
+            "claims": [
+              "c55"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "As of 2015 the system was in use at 15 sites around the world to help smokers quit.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "It was then also being tested as a treatment for schizophrenia and obsessive-compulsive disorder.",
+            "claims": [
+              "c57"
+            ]
+          },
+          {
+            "text": "According to a BrainsWay press release, in 2020 the FDA cleared the treatment as an aid in short-term smoking cessation in adults.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "The release says this was BrainsWay's third FDA-cleared indication.",
+            "claims": [
+              "c59"
+            ]
+          },
+          {
+            "text": "Another of the company's coils, the H7, is used mainly to treat obsessive-compulsive disorder, according to a 2023 paper.",
+            "claims": [
+              "c60"
+            ]
+          },
+          {
+            "text": "According to the same company release, no seizures were reported in the smoking trial.",
+            "claims": [
+              "c61"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s10",
+      "title": "Twenty years on",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2023 JCI Insight published a randomized multicenter trial by Zangen, Roth and colleagues that enrolled 169 patients with major depressive disorder.",
+            "claims": [
+              "c62",
+              "c27"
+            ]
+          },
+          {
+            "text": "Its response rates were 60.9 percent with the H1 coil and 64.2 percent with the H7 coil.",
+            "claims": [
+              "c63"
+            ]
+          },
+          {
+            "text": "The paper states explicitly that Zangen and Roth are the inventors of the coils and have a financial interest in BrainsWay.",
+            "claims": [
+              "c27"
+            ]
+          },
+          {
+            "text": "It also states that the trial was supported by BrainsWay.",
+            "claims": [
+              "c64"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the company page, as of 2023 Zangen headed the Brain Stimulation and Behavior Lab and chaired the PsychoBiology Brain Program at Ben-Gurion University.",
+            "claims": [
+              "c65",
+              "c66"
+            ]
+          },
+          {
+            "text": "His research is aimed at identifying and understanding altered neuroplasticity in psychiatric disorders.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "By then, according to the same page, he had published over 150 peer-reviewed articles, reviews and book chapters.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "Among the prizes the page lists are the Medical Futures Innovation Award in London, the Sieratzki Prize for Advances in Neuroscience and the Juludan Prize at the Technion.",
+            "claims": [
+              "c69",
+              "c70"
+            ]
+          },
+          {
+            "text": "He has received research grants from NIH, H2020 and ISF.",
+            "claims": [
+              "c71"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "Is BrainsWay an American company or a Jerusalem company?",
+      "versions": [
+        {
+          "says": "Haaretz, 2005: \"the American company Brainsway\", which is behind the development of the H-coil",
+          "claims": [
+            "c44"
+          ]
+        },
+        {
+          "says": "IEEE Spectrum, 2012, and The Times of Israel, 2015: a Jerusalem-based company",
+          "claims": [
+            "c45",
+            "c52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "When was the H-coil patented?",
+      "versions": [
+        {
+          "says": "NIH Office of Technology Transfer: a provisional patent application was filed in 2000",
+          "claims": [
+            "c28"
+          ]
+        },
+        {
+          "says": "Weizmann Institute page: patented by NIH in 2002",
+          "claims": [
+            "c23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "How deep does the H-coil reach?",
+      "versions": [
+        {
+          "says": "Haaretz, 2005: six or even seven centimeters",
+          "claims": [
+            "c11"
+          ]
+        },
+        {
+          "says": "Weizmann Institute page: up to 6 cm",
+          "claims": [
+            "c12"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We did not find the patent number or its exact grant date; NIH mentions a provisional application from 2000, and the Weizmann Institute page says 2002.",
+      "claims": [
+        "c28",
+        "c23"
+      ]
+    },
+    {
+      "text": "We did not find safety data from an independent source; the only figure read, that no seizures were reported in the smoking trial, comes from the company's release.",
+      "claims": [
+        "c61"
+      ]
+    },
+    {
+      "text": "We did not find how many patients worldwide have been treated with the method; the only figure on the scale of use that was read is 15 sites around the world for smoking cessation, as of 2015.",
+      "claims": [
+        "c56"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "הארץ מתאר את אברהם זנגן כיהודי שומר מצוות מירושלים.",
+      "source": "src1",
+      "quote": "Zangen, a religiously observant Jew from Jerusalem,",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "לפי הארץ, לא סביר שזנגן, יהודי שומר מצוות מירושלים, היה בוחר בגביע הקדוש כסמל למסע שלו ולהמצאה שלו.",
+      "source": "src1",
+      "quote": "It's unlikely that Zangen, a religiously observant Jew from Jerusalem, would choose the Holy Grail as a symbol for his quest and invention.",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "בכתבת הארץ זנגן מוצג כמדען בן 35 מהמכון לחקר המוח.",
+      "source": "src1",
+      "quote": "Dr. Abraham Zangen, a 35-year-old scientist from the Institute for Brain Research",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי הארץ, זנגן חזר ב-2003 מלימודים מתקדמים ב-NIH ופיתח מכשיר.",
+      "source": "src1",
+      "quote": "Zangen, who in 2003 returned from postgraduate studies at NIH, developed a device",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "הארץ מציג את יפתח רות' כאיש יחידת ה-MRI במרכז הרפואי שיבא, ומעורב בפיתוח המערכת.",
+      "source": "src1",
+      "quote": "Yiftach Roth, from the MRI unit at Sheba Medical Center,",
+      "locator": "פרק \"Magnetic holy grail\"; המשפט נפתח ב-\"Also involved in developing the new system was Yiftach Roth,\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "זנגן אמר להארץ שמחקר של קבוצתו הראה שהמכשור הקיים חודר בקושי שני סנטימטרים לתוך המוח.",
+      "source": "src1",
+      "quote": "Our latest study showed that the existing instrumentation can penetrate barely two centimeters into the brain,",
+      "locator": "פרק \"The coming revolution\", דברי זנגן",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "לפי הארץ, במכשיר הרגיל מחובר כבל שבקצהו סליל תיל בצורת הספרה שמונה או בצורת מלבן.",
+      "source": "src1",
+      "quote": "Attached to it is a cable at whose end is a wire coil, either in the form of the number eight or in a rectangular shape.",
+      "locator": "הפרק שמתאר את ה-TMS הרגיל",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "לדברי זנגן, במקום להפעיל את השדה המגנטי בנקודה אחת, מפעילים שדה באותו כיוון בכמה נקודות.",
+      "source": "src1",
+      "quote": "Instead of activating the magnetic field at just one point, a field is activated in the same direction at several points",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "לדברי זנגן, העיקרון הוא להגביר את השדה כך שיחדור עמוק לתוך המוח.",
+      "source": "src1",
+      "quote": "The principle is to heighten the field so that it will penetrate deep into the brain",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "זנגן אמר ל-IEEE Spectrum שהרעיון היה להאט את קצב הירידה של השדה המגנטי ככל שהמרחק גדל.",
+      "source": "src6",
+      "quote": "The concept was to reduce the rate of reduction of the magnetic field as a function of distance.",
+      "locator": "פסקת הטכנולוגיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "לפי הארץ, המכשיר החדש מגיע לעומק של שישה ואפילו שבעה סנטימטרים.",
+      "source": "src1",
+      "quote": "at a depth of six or even seven centimeters",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "לפי דף מכון ויצמן, סליל H מגיע לעומק של עד 6 ס\"מ.",
+      "source": "src3",
+      "quote": "up to 6 cm",
+      "locator": "פסקת סליל H (ביומן המחקר הנוסח הזה נרשם מתוך סיכום של כלי המשיכה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "מרק ס' ג'ורג' אמר ל-IEEE Spectrum שהסליל של ברייןסוויי דומה יותר לרובה ציד מאשר לרובה רגיל.",
+      "source": "src6",
+      "quote": "The Brainsway coil is more like a shotgun than a rifle,",
+      "locator": "פסקת המומחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "המטופל חובש קסדה שבתוכה הוצבו בקפידה אלקטרומגנטים חזקים שתוכננו במיוחד.",
+      "source": "src6",
+      "quote": "The patient wears a helmet in which powerful, specially designed electromagnets have been carefully positioned.",
+      "locator": "פסקת הטכנולוגיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "לפי טיימס אוף ישראל, הפולסים יוצרים זרמים חשמליים קטנים שמגרים תאי עצב באזור המוח שאליו מכוונים.",
+      "source": "src2",
+      "quote": "The pulses cause small electrical currents that stimulate nerve cells in the targeted brain region",
+      "locator": "פסקת ההסבר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "זנגן קיבל ב-1991 תואר ראשון בפרמקולוגיה מהאוניברסיטה העברית בירושלים.",
+      "source": "src3",
+      "quote": "received a B.Sc. in pharmacology from the Hebrew University of Jerusalem in 1991",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "טיימס אוף ישראל כותב שהטכנולוגיה פותחה בידי אברהם זנגן, מדען ישראלי ובוגר אוניברסיטת בר-אילן.",
+      "source": "src2",
+      "quote": "was developed by Avraham Zangen, an Israeli scientist and Bar-Ilan University alumnus",
+      "locator": "הפסקה על מקור סליל H",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "זנגן נסע לארצות הברית במלגות פולברייט ופוגרטי.",
+      "source": "src3",
+      "quote": "travled to the US on fulbright and Fogarty scholarships",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "זנגן הצטרף ב-1999 למכון הלאומי האמריקאי לחקר השימוש בסמים (NIDA) במסגרת מלגת בתר-דוקטורט.",
+      "source": "src4",
+      "quote": "Dr. Abraham Zangen joined the National Institute on Drug Abuse in 1999 as part of a postdoctoral fellowship.",
+      "locator": "פרק \"Role and Impact of Tech Transfer\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "באותה תקופה חקר זנגן טיפול בהתמכרות לסמים באמצעות גירוי חשמלי בבעלי חיים.",
+      "source": "src4",
+      "quote": "At the time, his research focused on treating drug abuse via electrostimulation on animals.",
+      "locator": "פרק \"Role and Impact of Tech Transfer\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "לפי NIH, זנגן פיתח את הסליל בעזרת הפיזיקאי ד\"ר יפתח רות', ד\"ר האלט ופדרו מירנדה, חוקר אורח ב-NINDS.",
+      "source": "src4",
+      "quote": "Dr. Zangen, with the help of physicist Dr. Yiftac Roth, Dr. Hallett, and NINDS visiting scholar Pedro Miranda,",
+      "locator": "פרק \"Role and Impact of Tech Transfer\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "לפי דף מכון ויצמן, זנגן עבד בשיתוף עם יפתח רות', סטודנט לתארים מתקדמים באוניברסיטת תל אביב.",
+      "source": "src3",
+      "quote": "In collaboration with Yiftach Roth, a graduate student at Tel Aviv University",
+      "locator": "פסקת סליל H",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "לפי דף מכון ויצמן, התכנון הסופי של השניים, סליל H, נרשם כפטנט ב-2002 בידי המכונים הלאומיים לבריאות של ארצות הברית.",
+      "source": "src3",
+      "quote": "Their final design, the 'H-coil,' was patented in 2002 by the National Institutes of Health, USA.",
+      "locator": "פסקת סליל H",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "טיימס אוף ישראל מתאר את יפתח רות' כפיזיקאי ישראלי ששותף לפיתוח.",
+      "source": "src2",
+      "quote": "along with Israeli physicist Yiftach Roth",
+      "locator": "הפסקה על מקור סליל H",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "IEEE Spectrum מכנה את אברהם זנגן ממציא שותף של הטכנולוגיה.",
+      "source": "src6",
+      "quote": "Abraham Zangen, coinventor of the technology,",
+      "locator": "פסקת הטכנולוגיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "לפי דף החברה, זנגן פיתח עם ד\"ר יפתח רות' סלילים ייחודיים לגירוי מגנטי עמוק.",
+      "source": "src5",
+      "quote": "He has developed with Dr. Yiftach Roth unique deep transcranial magnetic stimulation coils",
+      "locator": "ביוגרפיה, משפט 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "במאמר ב-JCI Insight נכתב שזנגן ורות' הם ממציאי סלילי ה-Deep TMS ויש להם עניין כספי בברייןסוויי.",
+      "source": "src8",
+      "quote": "AZ and YR are inventors of Deep TMS coils and have financial interest in BrainsWay Ltd.",
+      "locator": "הצהרת ניגוד עניינים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "NIH הגיש ב-2000 בקשת פטנט זמנית בשם \"Coil for Magnetic Stimulation\".",
+      "source": "src4",
+      "quote": "a provisional patent application in 2000 titled \"Coil for Magnetic Stimulation.\"",
+      "locator": "פרק \"Discovery\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "משרד העברת הטכנולוגיה של NIH פעל מהר כדי להגן על הקניין הרוחני של ההמצאה.",
+      "source": "src4",
+      "quote": "OTT quickly moved to protect the intellectual property of the invention,",
+      "locator": "פרק \"Discovery\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "לפי טיימס אוף ישראל, ברייןסוויי היא בעלת הרישיון הבלעדי לפטנט שבבעלות NIH.",
+      "source": "src2",
+      "quote": "the exclusive licensee of the the patent owned by the NIH",
+      "locator": "פסקת סליל H",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "באותה שנה, 2003, ביקשה ברייןסוויי מ-NIH רישיון בלעדי לפטנטים על סליל H.",
+      "source": "src4",
+      "quote": "Later the same year, BrainsWay applied for an exclusive license from NIH",
+      "locator": "פרק \"Discovery\"; ההמשך: \"to the patent estate covering the H-coil invention.\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "זנגן הצטרף ב-2003 למכון ויצמן בישראל כדי להמשיך במחקר על TMS.",
+      "source": "src4",
+      "quote": "To continue his research on TMS, Dr. Zangen joined the Weizmann Institute in Israel in 2003.",
+      "locator": "פרק \"Discovery\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "זמן קצר אחר כך פנה לזנגן אוזי סופר, יזם מוכר, שראה את הטכנולוגיה בפרסום של NIH.",
+      "source": "src4",
+      "quote": "Shortly thereafter, he was contacted by Uzi Sofer, a well-known entrepreneur who had seen the technology advertised by NIH.",
+      "locator": "פרק \"Discovery\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "זנגן, רות' וסופר ייסדו את ברייןסוויי, כתבו תוכנית לפיתוח מסחרי וגייסו משקיעים.",
+      "source": "src4",
+      "quote": "Dr Zangen, Dr. Roth, and Uzi co-founded BrainsWay, developed a plan for commercial development, and attracted investors.",
+      "locator": "פרק \"Discovery\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "לפי טיימס אוף ישראל, ברייןסוויי נוסדה ב-2003 כפלטפורמה לשיווק ולמחקר.",
+      "source": "src2",
+      "quote": "Brainsway was established in 2003 as the marketing and research platform",
+      "locator": "אמצע הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "לפי דף החברה, העבודה המוקדמת של זנגן בתחום הובילה להקמת ברייןסוויי.",
+      "source": "src5",
+      "quote": "His early work in this field led to the establishment of BrainsWay,",
+      "locator": "ביוגרפיה, משפט 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "לפי דף החברה, ברייןסוויי מסחרת את הטכנולוגיות שזנגן פיתח עם עמיתיו.",
+      "source": "src5",
+      "quote": "a company that commercializes the technologies he developed with his colleagues.",
+      "locator": "ביוגרפיה, המשך משפט 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "לפי טיימס אוף ישראל, הפיתוח הראשוני של המכשיר של ברייןסוויי נעשה בישראל, במטה החברה בירושלים.",
+      "source": "src2",
+      "quote": "Initial development of the Brainsway device, were done in Israel at Brainsway’s Jerusalem headquarters",
+      "locator": "פסקת הפיתוח",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "לפי הארץ, זנגן ושותפיו ניסו את המכשיר בארצות הברית על אנשים בריאים.",
+      "source": "src1",
+      "quote": "Zangen and his partners tested the device in the U.S. on healthy individuals",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "לפי הארץ, זנגן עדיין חשש לחשוף את הפרטים המדויקים של המכשיר.",
+      "source": "src1",
+      "quote": "Zangen is still apprehensive about revealing exact details about it,",
+      "locator": "פרק \"The coming revolution\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "הארץ כתב ש\"הגביע הקדוש המגנטי\" כבר נמצא, או הומצא.",
+      "source": "src1",
+      "quote": "However, the \"magnetic holy grail\" has already been found, or invented.",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "לפי הארץ, זנגן חקר אז גם את \"מערכת התגמול של המוח\".",
+      "source": "src1",
+      "quote": "Zangen himself is also studying the \"brain reward system,",
+      "locator": "פרק \"Magnetic holy grail\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "הארץ מנה שימושים אפשריים: טיפול בהתמכרויות, באוטיזם, בפרקינסון ובאלצהיימר, ו\"כמובן\" בדיכאון.",
+      "source": "src1",
+      "quote": "for dealing with various addictions, autism, Parkinson's and Alzheimer's and, of course, for treating depression",
+      "locator": "פרק \"The coming revolution\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "הארץ כינה את ברייןסוויי \"החברה האמריקאית\" שעומדת מאחורי פיתוח סליל H.",
+      "source": "src1",
+      "quote": "The owners of the American company Brainsway (www.brainsway.com), which is behind the development of the H-Coil",
+      "locator": "פרק \"The coming revolution\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "IEEE Spectrum מתאר את יצרנית המכשיר, ברייןסוויי, כחברה שמבוססת בירושלים.",
+      "source": "src6",
+      "quote": "Its maker, Jerusalem-based Brainsway",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "לפי IEEE Spectrum, בניסוי 30.4 אחוזים מהמטופלים שקיבלו טיפול הגיעו להפוגה, ו-36.7 אחוזים הראו שיפור משמעותי.",
+      "source": "src6",
+      "quote": "in which 30.4 percent of treated patients went into remission and 36.7 percent showed significant improvement.",
+      "locator": "פסקת הניסוי",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "אוזי סופר, מנכ\"ל ברייןסוויי ב-2012, אמר שבהשוואה לחלק ממחקרי התרופות נוגדות הדיכאון, שיפור של שלוש נקודות הוא מעל הממוצע.",
+      "source": "src6",
+      "quote": "If you compared the three points to some antidepressant studies, it's above average",
+      "locator": "פסקת המשמעות הקלינית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "ברייןסוויי קיבלה ב-2013 את אישור ה-FDA הראשון שלה, לטיפול בחולי דיכאון מז'ורי.",
+      "source": "src4",
+      "quote": "BrainsWay went on to receive their first FDA clearance in 2013 for the treatment of patients with MDD",
+      "locator": "פסקה שלישית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "לפי טיימס אוף ישראל, המערכת קיבלה אישור FDA לטיפול בדיכאון אצל מטופלים שטיפול תרופתי נכשל אצלם.",
+      "source": "src2",
+      "quote": "received FDA approval for the treatment of depression in patients who have failed",
+      "locator": "פסקת ה-FDA (המשפט נקטע בכלי המשיכה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "לפי המאמר ב-JCI Insight, טיפול Deep TMS בפרוטוקולים של סליל H1 קיבל אישור FDA אחרי ניסויים אקראיים גדולים ורב-מרכזיים.",
+      "source": "src8",
+      "quote": "Deep TMS that uses H1 coil protocols granted FDA clearance following large multicenter RCTs",
+      "locator": "מבוא",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "לפי טיימס אוף ישראל, טיפול נמשך כ-20 דקות.",
+      "source": "src2",
+      "quote": "about 20 minutes",
+      "locator": "פסקת הטיפול (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "הצי האמריקאי הזמין כמה קסדות טיפול Deep TMS מתוצרת ברייןסוויי הירושלמית.",
+      "source": "src2",
+      "quote": "The Navy has ordered several Deep TMS therapy helmets made by Jerusalem-based Brainsway",
+      "locator": "פתיחת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "הקסדות נועדו לטיפול בהפרעת דחק פוסט-טראומטית, בלחץ, בדיכאון מז'ורי ובהפרעות נוספות.",
+      "source": "src2",
+      "quote": "post-traumatic stress disorder (PTSD), stress, major depressive disorder, and others.",
+      "locator": "פסקאות הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "מנכ\"ל ברייןסוויי, גיא אזקיאל, אמר שההכרה בחברה כספקית של הצי היא אבן דרך חשובה לכניסה לשוק האמריקאי.",
+      "source": "src2",
+      "quote": "Our validation as a supplier to the US Navy is an important stepping stone for our company into the US market,",
+      "locator": "פסקת הציטוט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "לפי טיימס אוף ישראל, עסקה של ברייןסוויי פתחה את הטיפול לעשרות מיליוני לקוחות של יונייטד הלת' טכנולוגיז.",
+      "source": "src2",
+      "quote": "tens of millions of customers of United Health Technologies",
+      "locator": "הפסקה העסקית, דרך פלטפורמת Optum",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "לפי טיימס אוף ישראל, ב-2015 שימשה המערכת ב-15 אתרים בעולם לסיוע בגמילה מעישון.",
+      "source": "src2",
+      "quote": "15 sites around the world",
+      "locator": "פסקת העישון (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "לפי טיימס אוף ישראל, הטיפול נבדק גם לסכיזופרניה ולהפרעה טורדנית-כפייתית.",
+      "source": "src2",
+      "quote": "is being tested as a treatment for additional conditions, including schizophrenia and obsessive-compulsive disorder.",
+      "locator": "פסקת המחקר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "ב-2020 אישר ה-FDA את הטיפול כעזר לגמילה קצרת טווח מעישון אצל מבוגרים.",
+      "source": "src7",
+      "quote": "as an aid in short-term smoking cessation in adults.",
+      "locator": "פסקה ראשונה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "לפי הודעת ברייןסוויי, זו ההתוויה השלישית שלה שקיבלה אישור FDA.",
+      "source": "src7",
+      "quote": "third FDA-cleared indication",
+      "locator": "כותרת המשנה באותיות נטויות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "לפי המאמר ב-JCI Insight, סליל H7 משמש בעיקר לטיפול בהפרעה טורדנית-כפייתית (OCD).",
+      "source": "src8",
+      "quote": "While the H7 coil is used primarily for the treatment of obsessive-compulsive disorder (OCD)",
+      "locator": "מבוא",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "לפי הודעת ברייןסוויי, בניסוי העישון לא דווח על פרכוסים.",
+      "source": "src7",
+      "quote": "No seizures were reported",
+      "locator": "פסקת הבטיחות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "הניסוי שפורסם ב-JCI Insight ב-2023 היה ניסוי אקראי ורב-מרכזי, וגייס 169 חולי דיכאון מז'ורי.",
+      "source": "src8",
+      "quote": "The present prospective, multicenter, randomized study enrolled 169 patients with MDD",
+      "locator": "תוצאות ושיטות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "בניסוי שיעורי התגובה היו 60.9 אחוזים בסליל H1 ו-64.2 אחוזים בסליל H7.",
+      "source": "src8",
+      "quote": "response rates of 60.9% for the H1 coil and 64.2% for the H7 coil",
+      "locator": "תוצאות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "לפי המאמר, הניסוי מומן בידי התעשייה, ברייןסוויי.",
+      "source": "src8",
+      "quote": "The trial was supported by industry (BrainsWay Ltd.).",
+      "locator": "הצהרת ניגוד עניינים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "לפי דף החברה, זנגן עומד בראש המעבדה לגירוי מוחי והתנהגות.",
+      "source": "src5",
+      "quote": "Professor Abraham Zangen, PhD is the Head of the Brain Stimulation and Behavior Lab",
+      "locator": "ביוגרפיה, משפט 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "לפי דף החברה, זנגן הוא יו\"ר התוכנית לפסיכוביולוגיה של המוח באוניברסיטת בן-גוריון בישראל.",
+      "source": "src5",
+      "quote": "the Chair of the PsychoBiology Brain Program at Ben-Gurion University in Israel.",
+      "locator": "ביוגרפיה, המשך משפט 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "לפי דף החברה, מחקרו של זנגן עוסק בזיהוי ובהבנה של שינויים בנוירופלסטיות בהפרעות פסיכיאטריות.",
+      "source": "src5",
+      "quote": "His research is directed at identifying and understanding altered neuroplasticity in psychiatric disorders",
+      "locator": "ביוגרפיה, משפט 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "לפי דף החברה, זנגן פרסם יותר מ-150 מאמרים שעברו ביקורת עמיתים, סקירות ופרקים בספרים.",
+      "source": "src5",
+      "quote": "Prof. Zangen has published over 150 peer reviewed articles, reviews and book chapters.",
+      "locator": "ביוגרפיה, משפט 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "לפי דף החברה, בין הפרסים של זנגן פרס החדשנות של Medical Futures בלונדון.",
+      "source": "src5",
+      "quote": "including the Medical Futures Innovation Award in London",
+      "locator": "ביוגרפיה, משפט אחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "לפי דף החברה, בין הפרסים של זנגן פרס סירצקי להתקדמות במדעי המוח ופרס ג'ולודן בטכניון.",
+      "source": "src5",
+      "quote": "the Sieratzki Prize for Advances in Neuroscience and the Juludan Prize at the Technion",
+      "locator": "ביוגרפיה, המשך המשפט האחרון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "לפי דף החברה, זנגן קיבל מענקי מחקר של NIH, H2020 ו-ISF.",
+      "source": "src5",
+      "quote": "and he has received several distinguished research grants including NIH, H2020 and ISF funding.",
+      "locator": "ביוגרפיה, משפט אחרון",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Haaretz (English edition): Field of Dreams, 2005 article",
+      "url": "https://www.haaretz.com/field-of-dreams-1.150597",
+      "kind": "news",
+      "date": "2005-02-17"
+    },
+    {
+      "id": "src2",
+      "label": "The Times of Israel: US Navy buys Israeli 'brain zapper' to treat vets",
+      "url": "https://www.timesofisrael.com/us-navy-buys-israeli-brain-zapper-to-treat-vets/",
+      "kind": "news",
+      "date": "2015-09-20"
+    },
+    {
+      "id": "src3",
+      "label": "Weizmann Institute of Science, Weizmann Wonder Wander: A Beautiful Magnetic Mind (institute page)",
+      "url": "https://wis-wander.weizmann.ac.il/life-sciences/beautiful-magnetic-mind",
+      "kind": "official"
+    },
+    {
+      "id": "src4",
+      "label": "NIH Office of Technology Transfer: Deep TMS, one-page success story (institution page)",
+      "url": "https://www.techtransfer.nih.gov/sites/default/files/files/files/DeepTMS%201%20Pager%20v2.pdf",
+      "kind": "official"
+    },
+    {
+      "id": "src5",
+      "label": "BrainsWay: Abraham Zangen, PhD (company page)",
+      "url": "https://www.brainsway.com/company/abraham-zangen-3/",
+      "kind": "company"
+    },
+    {
+      "id": "src6",
+      "label": "IEEE Spectrum: Electromagnetic Depression Treatment Nears Approval",
+      "url": "https://spectrum.ieee.org/biomedical/devices/electromagnetic-depression-treatment-nears-approval",
+      "kind": "news",
+      "date": "2012-05-25"
+    },
+    {
+      "id": "src7",
+      "label": "BrainsWay: BrainsWay Receives FDA Clearance for Smoking Addiction in Adults (company press release)",
+      "url": "https://www.brainsway.com/news_events/brainsway-receives-fda-clearance-for-smoking-addiction-in-adults/",
+      "kind": "press-release",
+      "date": "2020-08-24"
+    },
+    {
+      "id": "src8",
+      "label": "JCI Insight (via PMC): Pursuing personalized medicine for depression by targeting the lateral or medial prefrontal cortex with Deep TMS, research article",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977507/",
+      "kind": "academic",
+      "date": "2023-02-22"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 71,
+      "w1_fixed": 11
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 11,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 1
+    }
+  },
+  "meta": {
+    "run": "abraham-zangen-deep-tms-h-coil",
+    "lead_id": "L0082",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Zangen, a religiously observant Jew from Jerusalem,",
+      "url": "https://www.haaretz.com/field-of-dreams-1.150597"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

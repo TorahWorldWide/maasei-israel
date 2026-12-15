@@ -1,1712 +1,1786 @@
 {
- "schema": "maasei-museum/1",
- "slug": "george-de-hevesy-radioactive-tracers",
- "deed": "גאורג דה הבשי פיתח את השימוש באיזוטופים רדיואקטיביים כנותבים, שיטה שהפכה לבסיס של הרפואה הגרעינית.",
- "canonical_type": "scientific-discovery",
- "year": "1913",
- "title": "George de Hevesy failed at a task Rutherford set him, and the failure became the tracer method",
- "trailer": [
-  {
-   "text": "Rutherford gave Hevesy a task: separate radium D from a heap of lead chloride.",
-   "claims": [
-    "c16",
-    "c19",
-    "c17"
-   ]
-  },
-  {
-   "text": "Hevesy tried for a year, and failed.",
-   "claims": [
-    "c21",
-    "c22"
-   ]
-  },
-  {
-   "text": "Then he turned the failure into an idea: if radium D cannot be separated from lead, it can be used to mark the lead.",
-   "claims": [
-    "c27",
-    "c28"
-   ]
-  },
-  {
-   "text": "In 1913 he and Fritz Paneth carried out the first radioactive-tracer experiment, and in 1923 he used the same approach to follow lead in bean seedlings.",
-   "claims": [
-    "c30",
-    "c43"
-   ]
-  },
-  {
-   "text": "In Germany he had to give up his post because of his Jewish origins, and in occupied Copenhagen he dissolved two gold Nobel medals in acid so the Germans could not confiscate them.",
-   "claims": [
-    "c50",
-    "c51",
-    "c67",
-    "c66",
-    "c70",
-    "c71"
-   ]
-  },
-  {
-   "text": "His method is today the basis of nuclear medicine and of PET-CT scans.",
-   "claims": [
-    "c90",
-    "c91"
-   ]
-  }
- ],
- "hero_media": [],
- "glance": [
-  {
-   "label": "Born",
-   "value": "Budapest, 1 August 1885",
-   "claims": [
-    "c3",
-    "c2"
-   ]
-  },
-  {
-   "label": "First experiment",
-   "value": "1913, with Fritz Paneth",
-   "claims": [
-    "c30",
-    "c35"
-   ]
-  },
-  {
-   "label": "Tracer in a living plant",
-   "value": "1923, bean seedlings",
-   "claims": [
-    "c43"
-   ]
-  },
-  {
-   "label": "Nobel Prize in Chemistry",
-   "value": "For 1943, awarded in 1944",
-   "claims": [
-    "c76",
-    "c77"
-   ]
-  },
-  {
-   "label": "Element 72, hafnium",
-   "value": "1922 or 1923, with Dirk Coster",
-   "claims": [
-    "c40",
-    "c41",
-    "c-fix-1"
-   ]
-  }
- ],
- "stations": [
-  {
-   "id": "s1",
-   "title": "A Home in Budapest",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "George de Hevesy, Hevesy György in Hungarian, was born in Budapest on 1 August 1885.",
-      "claims": [
-       "c3",
-       "c2",
-       "c1"
-      ]
-     },
-     {
-      "text": "According to the Hungarian National Museum, he was the fifth child of a wealthy Jewish family.",
-      "claims": [
-       "c1"
-      ]
-     },
-     {
-      "text": "A memorial article in the Hungarian physics journal Fizikai Szemle is more precise: the family was of Jewish origin and had converted to Christianity.",
-      "claims": [
-       "c2"
-      ]
-     },
-     {
-      "text": "The Nobel Prize website describes it as a wealthy Christian family with Jewish heritage, and ANU, the Museum of the Jewish People, as a Roman Catholic family of Hungarian Jewish descent.",
-      "claims": [
-       "c4",
-       "c5"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "His father, Lajos Bischitz (1851 to 1920), was general manager of the Upper Hungarian Mining and Smelting Company, based in Szomolnok.",
-      "claims": [
-       "c6"
-      ]
-     },
-     {
-      "text": "His mother, Baroness Eugénia (Jenny) Schossberger, came from one of the richest families of big capital.",
-      "claims": [
-       "c7"
-      ]
-     },
-     {
-      "text": "His ancestors were large landowners and merchants.",
-      "claims": [
-       "c8"
-      ]
-     },
-     {
-      "text": "When the father was ennobled, he changed the family name to Hevesy.",
-      "claims": [
-       "c9"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "There were eight children in the family, five boys and three girls.",
-      "claims": [
-       "c10"
-      ]
-     },
-     {
-      "text": "They did not go to an ordinary elementary school but were taught privately, often for 10 to 12 hours, because they learned several languages: German, English and French.",
-      "claims": [
-       "c11",
-       "c12"
-      ]
-     },
-     {
-      "text": "His mother's family owned a large, grand castle at Tura, near Hatvan, designed by Miklós Ybl.",
-      "claims": [
-       "c13"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s2",
-   "title": "A Heap of Lead in Manchester",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to the CV published by the German academy of sciences Leopoldina, in 1911 Hevesy went to Manchester for three years.",
-      "claims": [
-       "c14"
-      ]
-     },
-     {
-      "text": "There he worked with Rutherford, and he later wrote that he had the unique privilege to stay with him.",
-      "claims": [
-       "c15"
-      ]
-     },
-     {
-      "text": "According to Fizikai Szemle, it was Rutherford who gave him the task that eventually led to the discovery that won him the Nobel Prize, isotopic tracing.",
-      "claims": [
-       "c16"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Rutherford had hundreds of kilograms of lead chloride extracted from pitchblende ore, which, according to Hevesy, had been given to him by the owner of the Joachimsthal mines.",
-      "claims": [
-       "c17",
-       "c18"
-      ]
-     },
-     {
-      "text": "According to Hevesy's memoir, Rutherford told him: \"If you are worth your salt, you separate radium D from all that nuisance of lead.\"",
-      "claims": [
-       "c19"
-      ]
-     },
-     {
-      "text": "In the 1944 award speech, Professor Westgren explained the problem: radium D and radium G are isotopes, that is, different species of lead.",
-      "claims": [
-       "c20"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "For a year Hevesy tried all sorts of separation methods, with the greatest efforts.",
-      "claims": [
-       "c21"
-      ]
-     },
-     {
-      "text": "According to the Nobel Prize website, in 1913 the attempt to separate the isotope of radium from the lead failed.",
-      "claims": [
-       "c22"
-      ]
-     },
-     {
-      "text": "Fritz Paneth tried too, and according to Hevesy his great efforts were as fruitless as his own.",
-      "claims": [
-       "c23",
-       "c36"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to the Journal of Nuclear Medicine, after he began working with radium D in 1912 Hevesy visited Madame Curie in her laboratory many times.",
-      "claims": [
-       "c24"
-      ]
-     },
-     {
-      "text": "Curie gave him a specimen of actinium concentrate, which he always considered one of his most precious belongings.",
-      "claims": [
-       "c25",
-       "c26"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s3",
-   "title": "The Failure Becomes a Method",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Then Hevesy turned the question around. In his words, he thought to make use of the fact that radium D is inseparable from lead.",
-      "claims": [
-       "c27"
-      ]
-     },
-     {
-      "text": "The Nobel Prize website explains what this meant: lead could be marked using the isotope.",
-      "claims": [
-       "c28"
-      ]
-     },
-     {
-      "text": "In a 1913 paper by Hevesy and Paneth, the principle was put in one sentence: radium D is an indicator of the lead.",
-      "claims": [
-       "c29"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to Hevesy's biography on the Nobel Prize website, the experiment the two carried out in Vienna in 1913 was the first radioactive-tracer experiment.",
-      "claims": [
-       "c30"
-      ]
-     },
-     {
-      "text": "The Journal of Nuclear Medicine describes what they did: they added pure radium D to a known amount of lead salt.",
-      "claims": [
-       "c31"
-      ]
-     },
-     {
-      "text": "The first use was to determine how much of sparingly soluble lead salts, such as lead sulphide and lead chromate, dissolves in water.",
-      "claims": [
-       "c32"
-      ]
-     },
-     {
-      "text": "With radium D as a tracer, the two wrote, these solubilities can easily be determined directly.",
-      "claims": [
-       "c33"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Westgren described the principle this way: the active atoms are recognized by their radiation.",
-      "claims": [
-       "c34"
-      ]
-     },
-     {
-      "text": "The Leopoldina writes that Hevesy developed the method of radioactive indicators together with Fritz Paneth.",
-      "claims": [
-       "c35"
-      ]
-     },
-     {
-      "text": "The Hungarian National Museum quotes a letter Hevesy wrote to Paneth, and calls Paneth his friend and collaborator.",
-      "claims": [
-       "c36"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s4",
-   "title": "Bean Seedlings in Copenhagen",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to the Hungarian Academy of Sciences, Hevesy became professor of physical chemistry at the University of Budapest, but in 1920 he moved to Copenhagen.",
-      "claims": [
-       "c37"
-      ]
-     },
-     {
-      "text": "According to the Danish encyclopedia, from 1920 to 1926 he was at the Niels Bohr Institute, and in 1920 he and J. N. Brønsted developed a method for separating isotopes.",
-      "claims": [
-       "c38",
-       "c39"
-      ]
-     },
-     {
-      "text": "In 1922 he and the Dutch physicist Dirk Coster discovered element 72, hafnium, though the Nobel Prize biography dates the discovery to 1923.",
-      "claims": [
-       "c40",
-       "c41",
-       "c-fix-1"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Hevesy began to use radioactive isotopes to study plant and animal metabolism.",
-      "claims": [
-       "c42"
-      ]
-     },
-     {
-      "text": "In 1923 he used radium D and thorium B as tracers to study how bean seedlings take up lead.",
-      "claims": [
-       "c43"
-      ]
-     },
-     {
-      "text": "The paper appeared that year in the Biochemical Journal, and its subtitle speaks of applying the method of radioactive indicators to the study of the change of substance in plants.",
-      "claims": [
-       "c44"
-      ]
-     },
-     {
-      "text": "According to Hevesy, this was the first application of radioactive tracers in biological studies, and the Journal of Nuclear Medicine said the same in 1961.",
-      "claims": [
-       "c45",
-       "c46"
-      ]
-     },
-     {
-      "text": "This is how the two dates fit together: 1913 was the first chemical experiment, and 1923 the first use in biological research.",
-      "claims": [
-       "c30",
-       "c32",
-       "c45",
-       "c47"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "From there he moved on to animals, studying the distribution of lead and bismuth in the animal body.",
-      "claims": [
-       "c48"
-      ]
-     },
-     {
-      "text": "The Danish encyclopedia sums up that he followed chemical processes in plants and animals with small amounts of radioactive lead salts.",
-      "claims": [
-       "c49"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s5",
-   "title": "A Forced Resignation in Freiburg, and Radioactive Phosphorus",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to ANU, Hevesy was forced to resign from his position at Freiburg, in Germany, because of his Jewish origins.",
-      "claims": [
-       "c50"
-      ]
-     },
-     {
-      "text": "The Danish encyclopedia says the same: because of his Jewish background he had to give up his post in Germany.",
-      "claims": [
-       "c51"
-      ]
-     },
-     {
-      "text": "According to the Hungarian National Museum he fled Nazism to Copenhagen, and according to the Danish encyclopedia he was there again from 1934 to 1943.",
-      "claims": [
-       "c52",
-       "c53"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to the Danish encyclopedia, after artificial radioactivity was discovered in 1934 Hevesy developed the tracer method further.",
-      "claims": [
-       "c54"
-      ]
-     },
-     {
-      "text": "Hevesy credited the Joliots with this fundamental discovery, and wrote that the possibility of obtaining artificial radioactive isotopes made him abandon an earlier plan.",
-      "claims": [
-       "c55",
-       "c56"
-      ]
-     },
-     {
-      "text": "In the new experiments, rats were given labelled phosphate.",
-      "claims": [
-       "c57"
-      ]
-     },
-     {
-      "text": "The comparison showed a 30 per cent renewal in the first 24 hours, and according to Hevesy the result demonstrated that phosphorus metabolism is dynamic.",
-      "claims": [
-       "c58",
-       "c59"
-      ]
-     },
-     {
-      "text": "For later experiments the material was prepared by Martin Kamen and, as Hevesy put it, put at their disposal by the great kindness of Ernest Lawrence.",
-      "claims": [
-       "c60"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Hevesy also used deuterium as a tracer, to determine the water content of the human body.",
-      "claims": [
-       "c61"
-      ]
-     },
-     {
-      "text": "According to the Journal of Nuclear Medicine, he was the first to use stable isotopes in clinical isotope dilution studies, and in 1936 he described the principles of neutron activation analysis.",
-      "claims": [
-       "c62",
-       "c63"
-      ]
-     },
-     {
-      "text": "He did this analysis with Hilde Levi: they exposed samples to a flux of slow neutrons.",
-      "claims": [
-       "c64"
-      ]
-     },
-     {
-      "text": "According to the Danish encyclopedia, he later used his method for medical purposes as well.",
-      "claims": [
-       "c65"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s6",
-   "title": "Gold Medals in Aqua Regia",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "The gold Nobel medals of Max von Laue and James Franck had been deposited at Bohr's institute in Copenhagen, to keep them from being confiscated by the German authorities.",
-      "claims": [
-       "c66"
-      ]
-     },
-     {
-      "text": "According to the Nobel Prize website, after the occupation of Denmark in April 1940 the medals were Bohr's first concern.",
-      "claims": [
-       "c67"
-      ]
-     },
-     {
-      "text": "Hevesy explained why: in Hitler's empire it was almost a capital offence to send gold out of the country.",
-      "claims": [
-       "c68"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "He wrote: \"I decided to dissolve it.\" And then: \"I was busy dissolving Laue's and also James Frank's medals.\"",
-      "claims": [
-       "c69",
-       "c70"
-      ]
-     },
-     {
-      "text": "The medals quietly waited out the war in a solution of aqua regia.",
-      "claims": [
-       "c71"
-      ]
-     },
-     {
-      "text": "After the war the gold was recovered, and the Nobel Foundation presented Laue and Franck with new Nobel medals.",
-      "claims": [
-       "c72"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Hevesy himself did not stay in Copenhagen to the end. According to the Hungarian Academy of Sciences, by 1943 the city was no longer a safe place for a Jewish scientist, and he fled to Sweden.",
-      "claims": [
-       "c73"
-      ]
-     },
-     {
-      "text": "From 1943 he lived in Stockholm, and in 1944 he became a Swedish citizen.",
-      "claims": [
-       "c74",
-       "c75"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s7",
-   "title": "The 1943 Prize, Awarded in 1944",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Hevesy received the 1943 Nobel Prize in Chemistry in 1944.",
-      "claims": [
-       "c76",
-       "c77"
-      ]
-     },
-     {
-      "text": "The prize motivation: for his work on the use of isotopes as tracers in the study of chemical processes.",
-      "claims": [
-       "c78"
-      ]
-     },
-     {
-      "text": "According to the Hungarian National Museum, because of the war he could receive the prize only a year later, and the medal bears the year 1944.",
-      "claims": [
-       "c79",
-       "c80"
-      ]
-     },
-     {
-      "text": "Before that he had been nominated for the prize seven times, between 1924 and 1936.",
-      "claims": [
-       "c81"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In the award speech Westgren said that the new method had also made it possible to study biological processes, and that de Hevesy had remained the prime mover in this new field.",
-      "claims": [
-       "c82",
-       "c83"
-      ]
-     },
-     {
-      "text": "Hevesy titled his Nobel lecture, given on 12 December 1944, Some Applications of Isotopic Indicators.",
-      "claims": [
-       "c84"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Hevesy's medal, 66 millimetres across and weighing 207.59 grams, surfaced together with the diploma at a Morton & Eden auction in London in November 2017.",
-      "claims": [
-       "c86",
-       "c85"
-      ]
-     },
-     {
-      "text": "Today they are held by the Hungarian National Museum.",
-      "claims": [
-       "c85"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  },
-  {
-   "id": "s8",
-   "title": "From the Bean to the Scanner",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "The Hungarian Academy of Sciences calls Hevesy the father of the isotope tracer principle.",
-      "claims": [
-       "c87"
-      ]
-     },
-     {
-      "text": "The Journal of Nuclear Medicine wrote in 1961 that he created the tracer concept and established the classical principles of its use.",
-      "claims": [
-       "c88"
-      ]
-     },
-     {
-      "text": "The Leopoldina writes that he is regarded as one of the founders of nuclear medicine, and the Danish encyclopedia writes that his methods are its basis today.",
-      "claims": [
-       "c89",
-       "c90"
-      ]
-     },
-     {
-      "text": "The Hungarian National Museum credits his method with laying the foundations of nuclear medicine as a science, and with PET-CT scans, which are common today.",
-      "claims": [
-       "c92",
-       "c91"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to the Norwegian encyclopedia, in 1958 he received the Atoms for Peace award.",
-      "claims": [
-       "c93"
-      ]
-     },
-     {
-      "text": "Hevesy worked in Stockholm until 1961, and died in 1966.",
-      "claims": [
-       "c94",
-       "c1"
-      ]
-     },
-     {
-      "text": "In 2009 the International Astronomical Union named a lunar crater after him.",
-      "claims": [
-       "c95"
-      ]
-     },
-     {
-      "text": "The elementary school in Tura, where his mother's family had its castle, bears his name.",
-      "claims": [
-       "c96",
-       "c13"
-      ]
-     }
-    ]
-   ],
-   "media": []
-  }
- ],
- "disagreements": [
-  {
-   "id": "d1",
-   "question": "Was Hevesy's family Jewish?",
-   "versions": [
+  "schema": "maasei-museum/1",
+  "slug": "george-de-hevesy-radioactive-tracers",
+  "deed": "גאורג דה הבשי פיתח את השימוש באיזוטופים רדיואקטיביים כנותבים, שיטה שהפכה לבסיס של הרפואה הגרעינית.",
+  "canonical_type": "scientific-discovery",
+  "year": "1913",
+  "title": "George de Hevesy failed at a task Rutherford set him, and the failure became the tracer method",
+  "trailer": [
     {
-     "says": "Hungarian National Museum: a wealthy Jewish family",
-     "claims": [
-      "c1"
-     ]
+      "text": "Rutherford gave Hevesy a task: separate radium D from a heap of lead chloride.",
+      "claims": [
+        "c16",
+        "c19",
+        "c17"
+      ]
     },
     {
-     "says": "Fizikai Szemle: a family of Jewish origin that had converted",
-     "claims": [
-      "c2"
-     ]
+      "text": "Hevesy tried for a year, and failed.",
+      "claims": [
+        "c21",
+        "c22"
+      ]
     },
     {
-     "says": "Nobel Prize website: a wealthy Christian family with Jewish heritage",
-     "claims": [
-      "c4"
-     ]
+      "text": "Then he turned the failure into an idea: if radium D cannot be separated from lead, it can be used to mark the lead.",
+      "claims": [
+        "c27",
+        "c28"
+      ]
+    },
+    {
+      "text": "In 1913 he and Fritz Paneth carried out the first radioactive-tracer experiment, and in 1923 he used the same approach to follow lead in bean seedlings.",
+      "claims": [
+        "c30",
+        "c43"
+      ]
+    },
+    {
+      "text": "In Germany he had to give up his post because of his Jewish origins, and in occupied Copenhagen he dissolved two gold Nobel medals in acid so the Germans could not confiscate them.",
+      "claims": [
+        "c50",
+        "c51",
+        "c67",
+        "c66",
+        "c70",
+        "c71"
+      ]
+    },
+    {
+      "text": "His method is today the basis of nuclear medicine and of PET-CT scans.",
+      "claims": [
+        "c90",
+        "c91"
+      ]
     }
-   ]
-  },
-  {
-   "id": "d2",
-   "question": "When was the tracer method first used?",
-   "versions": [
+  ],
+  "hero_media": [
+    "m3",
+    "m1"
+  ],
+  "glance": [
     {
-     "says": "Nobel Prize website biography: in 1913, in the experiment with Paneth in Vienna",
-     "claims": [
-      "c30"
-     ]
+      "label": "Born",
+      "value": "Budapest, 1 August 1885",
+      "claims": [
+        "c3",
+        "c2"
+      ]
     },
     {
-     "says": "Nobel Prize website facts page: the first studies using the method were published in 1923",
-     "claims": [
-      "c47"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "d3",
-   "question": "In which year was hafnium discovered?",
-   "versions": [
-    {
-     "says": "Neue Deutsche Biographie: in 1922",
-     "claims": [
-      "c40"
-     ]
+      "label": "First experiment",
+      "value": "1913, with Fritz Paneth",
+      "claims": [
+        "c30",
+        "c35"
+      ]
     },
     {
-     "says": "Nobel Prize website biography: in 1923",
-     "claims": [
-      "c-fix-1"
-     ]
+      "label": "Tracer in a living plant",
+      "value": "1923, bean seedlings",
+      "claims": [
+        "c43"
+      ]
+    },
+    {
+      "label": "Nobel Prize in Chemistry",
+      "value": "For 1943, awarded in 1944",
+      "claims": [
+        "c76",
+        "c77"
+      ]
+    },
+    {
+      "label": "Element 72, hafnium",
+      "value": "1922 or 1923, with Dirk Coster",
+      "claims": [
+        "c40",
+        "c41",
+        "c-fix-1"
+      ]
     }
-   ]
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "A Home in Budapest",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "George de Hevesy, Hevesy György in Hungarian, was born in Budapest on 1 August 1885.",
+            "claims": [
+              "c3",
+              "c2",
+              "c1"
+            ]
+          },
+          {
+            "text": "According to the Hungarian National Museum, he was the fifth child of a wealthy Jewish family.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "A memorial article in the Hungarian physics journal Fizikai Szemle is more precise: the family was of Jewish origin and had converted to Christianity.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "The Nobel Prize website describes it as a wealthy Christian family with Jewish heritage, and ANU, the Museum of the Jewish People, as a Roman Catholic family of Hungarian Jewish descent.",
+            "claims": [
+              "c4",
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "His father, Lajos Bischitz (1851 to 1920), was general manager of the Upper Hungarian Mining and Smelting Company, based in Szomolnok.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "His mother, Baroness Eugénia (Jenny) Schossberger, came from one of the richest families of big capital.",
+            "claims": [
+              "c7"
+            ]
+          },
+          {
+            "text": "His ancestors were large landowners and merchants.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "When the father was ennobled, he changed the family name to Hevesy.",
+            "claims": [
+              "c9"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "There were eight children in the family, five boys and three girls.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "They did not go to an ordinary elementary school but were taught privately, often for 10 to 12 hours, because they learned several languages: German, English and French.",
+            "claims": [
+              "c11",
+              "c12"
+            ]
+          },
+          {
+            "text": "His mother's family owned a large, grand castle at Tura, near Hatvan, designed by Miklós Ybl.",
+            "claims": [
+              "c13"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "A Heap of Lead in Manchester",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the CV published by the German academy of sciences Leopoldina, in 1911 Hevesy went to Manchester for three years.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "There he worked with Rutherford, and he later wrote that he had the unique privilege to stay with him.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "According to Fizikai Szemle, it was Rutherford who gave him the task that eventually led to the discovery that won him the Nobel Prize, isotopic tracing.",
+            "claims": [
+              "c16"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Rutherford had hundreds of kilograms of lead chloride extracted from pitchblende ore, which, according to Hevesy, had been given to him by the owner of the Joachimsthal mines.",
+            "claims": [
+              "c17",
+              "c18"
+            ]
+          },
+          {
+            "text": "According to Hevesy's memoir, Rutherford told him: \"If you are worth your salt, you separate radium D from all that nuisance of lead.\"",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "In the 1944 award speech, Professor Westgren explained the problem: radium D and radium G are isotopes, that is, different species of lead.",
+            "claims": [
+              "c20"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "For a year Hevesy tried all sorts of separation methods, with the greatest efforts.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "According to the Nobel Prize website, in 1913 the attempt to separate the isotope of radium from the lead failed.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "Fritz Paneth tried too, and according to Hevesy his great efforts were as fruitless as his own.",
+            "claims": [
+              "c23",
+              "c36"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the Journal of Nuclear Medicine, after he began working with radium D in 1912 Hevesy visited Madame Curie in her laboratory many times.",
+            "claims": [
+              "c24"
+            ]
+          },
+          {
+            "text": "Curie gave him a specimen of actinium concentrate, which he always considered one of his most precious belongings.",
+            "claims": [
+              "c25",
+              "c26"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1"
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "The Failure Becomes a Method",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Then Hevesy turned the question around. In his words, he thought to make use of the fact that radium D is inseparable from lead.",
+            "claims": [
+              "c27"
+            ]
+          },
+          {
+            "text": "The Nobel Prize website explains what this meant: lead could be marked using the isotope.",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "In a 1913 paper by Hevesy and Paneth, the principle was put in one sentence: radium D is an indicator of the lead.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Hevesy's biography on the Nobel Prize website, the experiment the two carried out in Vienna in 1913 was the first radioactive-tracer experiment.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "The Journal of Nuclear Medicine describes what they did: they added pure radium D to a known amount of lead salt.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "The first use was to determine how much of sparingly soluble lead salts, such as lead sulphide and lead chromate, dissolves in water.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "With radium D as a tracer, the two wrote, these solubilities can easily be determined directly.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Westgren described the principle this way: the active atoms are recognized by their radiation.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "The Leopoldina writes that Hevesy developed the method of radioactive indicators together with Fritz Paneth.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "The Hungarian National Museum quotes a letter Hevesy wrote to Paneth, and calls Paneth his friend and collaborator.",
+            "claims": [
+              "c36"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Bean Seedlings in Copenhagen",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the Hungarian Academy of Sciences, Hevesy became professor of physical chemistry at the University of Budapest, but in 1920 he moved to Copenhagen.",
+            "claims": [
+              "c37"
+            ]
+          },
+          {
+            "text": "According to the Danish encyclopedia, from 1920 to 1926 he was at the Niels Bohr Institute, and in 1920 he and J. N. Brønsted developed a method for separating isotopes.",
+            "claims": [
+              "c38",
+              "c39"
+            ]
+          },
+          {
+            "text": "In 1922 he and the Dutch physicist Dirk Coster discovered element 72, hafnium, though the Nobel Prize biography dates the discovery to 1923.",
+            "claims": [
+              "c40",
+              "c41",
+              "c-fix-1"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hevesy began to use radioactive isotopes to study plant and animal metabolism.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "In 1923 he used radium D and thorium B as tracers to study how bean seedlings take up lead.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "The paper appeared that year in the Biochemical Journal, and its subtitle speaks of applying the method of radioactive indicators to the study of the change of substance in plants.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "According to Hevesy, this was the first application of radioactive tracers in biological studies, and the Journal of Nuclear Medicine said the same in 1961.",
+            "claims": [
+              "c45",
+              "c46"
+            ]
+          },
+          {
+            "text": "This is how the two dates fit together: 1913 was the first chemical experiment, and 1923 the first use in biological research.",
+            "claims": [
+              "c30",
+              "c32",
+              "c45",
+              "c47"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "From there he moved on to animals, studying the distribution of lead and bismuth in the animal body.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "The Danish encyclopedia sums up that he followed chemical processes in plants and animals with small amounts of radioactive lead salts.",
+            "claims": [
+              "c49"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "A Forced Resignation in Freiburg, and Radioactive Phosphorus",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to ANU, Hevesy was forced to resign from his position at Freiburg, in Germany, because of his Jewish origins.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "The Danish encyclopedia says the same: because of his Jewish background he had to give up his post in Germany.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "According to the Hungarian National Museum he fled Nazism to Copenhagen, and according to the Danish encyclopedia he was there again from 1934 to 1943.",
+            "claims": [
+              "c52",
+              "c53"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the Danish encyclopedia, after artificial radioactivity was discovered in 1934 Hevesy developed the tracer method further.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "Hevesy credited the Joliots with this fundamental discovery, and wrote that the possibility of obtaining artificial radioactive isotopes made him abandon an earlier plan.",
+            "claims": [
+              "c55",
+              "c56"
+            ]
+          },
+          {
+            "text": "In the new experiments, rats were given labelled phosphate.",
+            "claims": [
+              "c57"
+            ]
+          },
+          {
+            "text": "The comparison showed a 30 per cent renewal in the first 24 hours, and according to Hevesy the result demonstrated that phosphorus metabolism is dynamic.",
+            "claims": [
+              "c58",
+              "c59"
+            ]
+          },
+          {
+            "text": "For later experiments the material was prepared by Martin Kamen and, as Hevesy put it, put at their disposal by the great kindness of Ernest Lawrence.",
+            "claims": [
+              "c60"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hevesy also used deuterium as a tracer, to determine the water content of the human body.",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "According to the Journal of Nuclear Medicine, he was the first to use stable isotopes in clinical isotope dilution studies, and in 1936 he described the principles of neutron activation analysis.",
+            "claims": [
+              "c62",
+              "c63"
+            ]
+          },
+          {
+            "text": "He did this analysis with Hilde Levi: they exposed samples to a flux of slow neutrons.",
+            "claims": [
+              "c64"
+            ]
+          },
+          {
+            "text": "According to the Danish encyclopedia, he later used his method for medical purposes as well.",
+            "claims": [
+              "c65"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Gold Medals in Aqua Regia",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The gold Nobel medals of Max von Laue and James Franck had been deposited at Bohr's institute in Copenhagen, to keep them from being confiscated by the German authorities.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "According to the Nobel Prize website, after the occupation of Denmark in April 1940 the medals were Bohr's first concern.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "Hevesy explained why: in Hitler's empire it was almost a capital offence to send gold out of the country.",
+            "claims": [
+              "c68"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He wrote: \"I decided to dissolve it.\" And then: \"I was busy dissolving Laue's and also James Frank's medals.\"",
+            "claims": [
+              "c69",
+              "c70"
+            ]
+          },
+          {
+            "text": "The medals quietly waited out the war in a solution of aqua regia.",
+            "claims": [
+              "c71"
+            ]
+          },
+          {
+            "text": "After the war the gold was recovered, and the Nobel Foundation presented Laue and Franck with new Nobel medals.",
+            "claims": [
+              "c72"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hevesy himself did not stay in Copenhagen to the end. According to the Hungarian Academy of Sciences, by 1943 the city was no longer a safe place for a Jewish scientist, and he fled to Sweden.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "From 1943 he lived in Stockholm, and in 1944 he became a Swedish citizen.",
+            "claims": [
+              "c74",
+              "c75"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m3"
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "The 1943 Prize, Awarded in 1944",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Hevesy received the 1943 Nobel Prize in Chemistry in 1944.",
+            "claims": [
+              "c76",
+              "c77"
+            ]
+          },
+          {
+            "text": "The prize motivation: for his work on the use of isotopes as tracers in the study of chemical processes.",
+            "claims": [
+              "c78"
+            ]
+          },
+          {
+            "text": "According to the Hungarian National Museum, because of the war he could receive the prize only a year later, and the medal bears the year 1944.",
+            "claims": [
+              "c79",
+              "c80"
+            ]
+          },
+          {
+            "text": "Before that he had been nominated for the prize seven times, between 1924 and 1936.",
+            "claims": [
+              "c81"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the award speech Westgren said that the new method had also made it possible to study biological processes, and that de Hevesy had remained the prime mover in this new field.",
+            "claims": [
+              "c82",
+              "c83"
+            ]
+          },
+          {
+            "text": "Hevesy titled his Nobel lecture, given on 12 December 1944, Some Applications of Isotopic Indicators.",
+            "claims": [
+              "c84"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Hevesy's medal, 66 millimetres across and weighing 207.59 grams, surfaced together with the diploma at a Morton & Eden auction in London in November 2017.",
+            "claims": [
+              "c86",
+              "c85"
+            ]
+          },
+          {
+            "text": "Today they are held by the Hungarian National Museum.",
+            "claims": [
+              "c85"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "From the Bean to the Scanner",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The Hungarian Academy of Sciences calls Hevesy the father of the isotope tracer principle.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "The Journal of Nuclear Medicine wrote in 1961 that he created the tracer concept and established the classical principles of its use.",
+            "claims": [
+              "c88"
+            ]
+          },
+          {
+            "text": "The Leopoldina writes that he is regarded as one of the founders of nuclear medicine, and the Danish encyclopedia writes that his methods are its basis today.",
+            "claims": [
+              "c89",
+              "c90"
+            ]
+          },
+          {
+            "text": "The Hungarian National Museum credits his method with laying the foundations of nuclear medicine as a science, and with PET-CT scans, which are common today.",
+            "claims": [
+              "c92",
+              "c91"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the Norwegian encyclopedia, in 1958 he received the Atoms for Peace award.",
+            "claims": [
+              "c93"
+            ]
+          },
+          {
+            "text": "Hevesy worked in Stockholm until 1961, and died in 1966.",
+            "claims": [
+              "c94",
+              "c1"
+            ]
+          },
+          {
+            "text": "In 2009 the International Astronomical Union named a lunar crater after him.",
+            "claims": [
+              "c95"
+            ]
+          },
+          {
+            "text": "The elementary school in Tura, where his mother's family had its castle, bears his name.",
+            "claims": [
+              "c96",
+              "c13"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2",
+        "m3"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "Was Hevesy's family Jewish?",
+      "versions": [
+        {
+          "says": "Hungarian National Museum: a wealthy Jewish family",
+          "claims": [
+            "c1"
+          ]
+        },
+        {
+          "says": "Fizikai Szemle: a family of Jewish origin that had converted",
+          "claims": [
+            "c2"
+          ]
+        },
+        {
+          "says": "Nobel Prize website: a wealthy Christian family with Jewish heritage",
+          "claims": [
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "When was the tracer method first used?",
+      "versions": [
+        {
+          "says": "Nobel Prize website biography: in 1913, in the experiment with Paneth in Vienna",
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "says": "Nobel Prize website facts page: the first studies using the method were published in 1923",
+          "claims": [
+            "c47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "In which year was hafnium discovered?",
+      "versions": [
+        {
+          "says": "Neue Deutsche Biographie: in 1922",
+          "claims": [
+            "c40"
+          ]
+        },
+        {
+          "says": "Nobel Prize website biography: in 1923",
+          "claims": [
+            "c-fix-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We found no source explaining why he did not receive the prize on any of the seven occasions he was nominated between 1924 and 1936.",
+      "claims": [
+        "c81"
+      ]
+    },
+    {
+      "text": "We did not find how the medal and diploma got from the London auction to the Hungarian National Museum.",
+      "claims": [
+        "c85"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "הבשי גיירגי (1885 עד 1966) נולד בבודפשט כילד החמישי של משפחה יהודית אמידה.",
+      "source": "src1",
+      "quote": "Hevesy György (1885–1966) Budapesten született jómódú zsidó család ötödik gyermekeként.",
+      "locator": "opening biographical paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "הבשי גיירגי נולד ב-1 באוגוסט 1885 במשפחה ממוצא יהודי שהתנצרה.",
+      "source": "src2",
+      "quote": "Hevesy György 1885. augusztus 1-jén zsidó származású kikeresztelkedett családban született.",
+      "locator": "opening of the biographical section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "הבשי כתב בזיכרונותיו שנולד בבודפשט ב-1 באוגוסט 1885.",
+      "source": "src7",
+      "quote": "I was born in Budapest the 1st of August, 1885.",
+      "locator": "chapter \"A Scientific Career\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי אתר פרס נובל, הוא נולד בבודפשט למשפחה נוצרית אמידה עם מורשת יהודית.",
+      "source": "src3",
+      "quote": "was born in Budapest to a wealthy Christian family with Jewish heritage.",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "לפי מוזיאון אנו, הוא נולד למשפחה רומית־קתולית ממוצא יהודי הונגרי.",
+      "source": "src4",
+      "quote": "to a Roman Catholic family of Hungarian Jewish descent",
+      "locator": "first paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "אביו, לאיוש בישיץ (1851 עד 1920), היה המנהל הכללי של חברת המכרות וההיתוך של צפון הונגריה, שמרכזה בסומולנוק.",
+      "source": "src1",
+      "quote": "Apja, Bischitz Lajos (1851–1920) a szomolnoki központú Felső-magyarországi Bánya- és Kohómű Rt. vezérigazgatója volt,",
+      "locator": "biographical paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "אמו, הברונית אוז'ניה (ז'ני) שוסברגר, באה מאחת המשפחות העשירות ביותר של בעלי ההון הגדול.",
+      "source": "src1",
+      "quote": "édesanyja, Schossberger Eugénia (Jenny) bárónő pedig az egyik leggazdagabb nagytőkés családjából származott.",
+      "locator": "biographical paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "אבותיו היו בעלי אחוזות גדולות וסוחרים.",
+      "source": "src1",
+      "quote": "Felmenői nagybirtokosok, kereskedők voltak.",
+      "locator": "biographical paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "אביו שינה את שם המשפחה להבשי כשקיבל תואר אצולה.",
+      "source": "src2",
+      "quote": "A család nevét édesapja változtatta Hevesyre, amikor nemességet kapott.",
+      "locator": "family section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "במשפחה היו שמונה אחים ואחיות, חמישה בנים ושלוש בנות.",
+      "source": "src2",
+      "quote": "Nyolcan voltak testvérek, öt fiú és három leány.",
+      "locator": "family section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "הילדים לא הלכו לבית ספר יסודי רגיל, אלא למדו באופן פרטי.",
+      "source": "src2",
+      "quote": "A gyerekek nem jártak „úgynevezett” elemi iskolába, hanem magánúton tanultak.",
+      "locator": "childhood section (sentence before the 10-12 hours)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "הלימודים נמשכו לעתים קרובות 10 עד 12 שעות, כי הילדים למדו כמה שפות: גרמנית, אנגלית וצרפתית.",
+      "source": "src2",
+      "quote": "Ez gyakran 10-12 óra tanulást is jelentett, hiszen több nyelvet is tanultak: németet, angolt és franciát.",
+      "locator": "childhood section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "למשפחת אמו הייתה טירה גדולה ומפוארת בטורה, ליד הטוון, שתכנן מיקלוש איבל.",
+      "source": "src2",
+      "quote": "Édesanyja családjának Hatvan közelében, Turán – egy Ybl Miklós által tervezett – nagystílû, hatalmas kastélya volt, …",
+      "locator": "childhood section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "לפי לאופולדינה, ב-1911 נסע הבשי למנצ'סטר לשלוש שנים.",
+      "source": "src11",
+      "quote": "ging er 1911 für drei Jahre nach Manchester",
+      "locator": "Zur Person",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "הבשי כתב שהייתה לו הזכות הנדירה לשהות אצל רתרפורד.",
+      "source": "src16",
+      "quote": "I had the unique privilege to stay with Rutherford.",
+      "locator": "lecture body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "את המשימה שהובילה לגילוי שזיכה אותו לימים בפרס נובל, הסימון האיזוטופי, נתן לו רתרפורד.",
+      "source": "src2",
+      "quote": "Rutherfordtól származott az a feladat, amely késôbbi Nobel-díjas felfedezéséhez, az izotópos nyomjelzéshez, elvezette.",
+      "locator": "Manchester section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "לרשות רתרפורד עמדו מאות קילוגרמים של כלוריד עופרת שהופק מפיצ'בלנד.",
+      "source": "src7",
+      "quote": "hundreds of kilograms of lead chloride extracted from pitchblende",
+      "locator": "section \"Years with Rutherford\" / \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "את כלוריד העופרת שהופק מפיצ'בלנד נתן לרתרפורד בעל המכרות ביואכימסטל.",
+      "source": "src7",
+      "quote": "lead chloride extracted from pitchblende and presented to him by the owner of the Joachimsthal mines",
+      "locator": "section \"Years with Rutherford\" / \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "רתרפורד אמר להבשי: אם אתה שווה משהו, תפריד את רדיום D מכל מטרד העופרת הזה.",
+      "source": "src7",
+      "quote": "If you are worth your salt, you separate radium D from all that nuisance of lead.",
+      "locator": "chapter \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "וסטגרן הסביר בנאום הפרס שרדיום D ורדיום G הם איזוטופים, והם סוגים שונים של עופרת.",
+      "source": "src14",
+      "quote": "Radium D and radium G are isotopes and constitute different species of lead.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "הבשי ניסה במשך שנה כל מיני שיטות הפרדה, במאמצים גדולים מאוד.",
+      "source": "src7",
+      "quote": "Trying during a year all sorts of separation methods and making the greatest efforts",
+      "locator": "chapter \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "ב-1913 נכשל הבשי בניסיון להפריד מן העופרת איזוטופ של רדיום.",
+      "source": "src3",
+      "quote": "After failing to separate an isotope of radium from lead in 1913",
+      "locator": "science paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "המאמצים הגדולים של פאנת עלו בתוהו כמו המאמצים של הבשי.",
+      "source": "src7",
+      "quote": "His great efforts were as abortive aS mine.",
+      "locator": "chapter \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "אחרי שהתחיל לעבוד עם רדיום D ב-1912, ביקר הבשי פעמים רבות אצל מדאם קירי במעבדתה.",
+      "source": "src16",
+      "quote": "He visited Madame Curie in her laboratory many times after he began work with Radium D in 1912.",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "מדאם קירי נתנה להבשי דגימה של תרכיז אקטיניום.",
+      "source": "src16",
+      "quote": "Madame Curie presented me with a specimen of actinium concentrate.",
+      "locator": "lecture body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "הבשי ראה תמיד בדגימה הזו את אחד מחפציו היקרים ביותר.",
+      "source": "src16",
+      "quote": "I always considered this specimen as one of my most precious belongings.",
+      "locator": "lecture body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "הבשי חשב לנצל את העובדה שאי אפשר להפריד את רדיום D מן העופרת.",
+      "source": "src7",
+      "quote": "I thought to avail myself of the fact that radium D is inseparable from lead.",
+      "locator": "chapter \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "אפשר לסמן את העופרת בעזרת האיזוטופ.",
+      "source": "src3",
+      "quote": "lead could be \"marked\" using the isotope.",
+      "locator": "science paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "במאמר של הבשי ופאנת מ-1913 נכתב שרדיום D הוא מחוון של העופרת.",
+      "source": "src7",
+      "quote": "The RaD is an indicator of the lead.",
+      "locator": "chapter \"Radioactive Tracers\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "לפי הביוגרפיה באתר פרס נובל, ב-1913 ערך הבשי עם פאנת בווינה את ניסוי הנותב הרדיואקטיבי הראשון.",
+      "source": "src6",
+      "quote": "the first radioactive-tracer experiment",
+      "locator": "paragraph 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "יחד עם פ. א. פאנת הוסיף הבשי רדיום D טהור לכמות ידועה של מלח עופרת.",
+      "source": "src16",
+      "quote": "along with F. A. Paneth, he added pure Radium D to a known amount of lead salt",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "השימוש היה קביעת המסיסות במים של מלחים שכמעט אינם מתמוססים, כמו גופרת עופרת וכרומט עופרת.",
+      "source": "src7",
+      "quote": "the determination of the solubility in water of sparingly soluble salts such as lead sulphide and lead chromate.",
+      "locator": "chapter \"A Scientific Career\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "בעזרת רדיום D כנותב אפשר לקבוע את המסיסויות האלה ישירות ובקלות.",
+      "source": "src7",
+      "quote": "With the aid of RaD as a tracer these solubilities can easily be determined directly.",
+      "locator": "reprinted 1913 paper \"The Solubility of Lead Sulphide and Lead Chromate\" by Hevesy and Paneth",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "וסטגרן אמר שהאטומים הפעילים מזוהים לפי הקרינה שלהם.",
+      "source": "src14",
+      "quote": "The active atoms are recognized by their radiation",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "לפי לאופולדינה, יחד עם פריץ פאנת פיתח הבשי את שיטת המחוונים הרדיואקטיביים.",
+      "source": "src11",
+      "quote": "entwickelte von Hevesy die Methode der radioaktiven Indikatoren",
+      "locator": "Zur Person",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "המוזיאון הלאומי ההונגרי מביא מכתב שכתב הבשי לחברו ולשותפו לעבודה, פריץ פאנת.",
+      "source": "src1",
+      "quote": "Barátjának és munkatársának, Fritz Panethnek ekkor így írt levelében",
+      "locator": "section \"A tudomány struktúrái\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "הבשי היה לפרופסור לכימיה פיזיקלית באוניברסיטת בודפשט, אבל ב-1920 עבר לקופנהגן.",
+      "source": "src10",
+      "quote": "He became a professor of physical chemistry at the University of Budapest, but in 1920 he moved to Copenhagen.",
+      "locator": "Hevesy section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "בשנים 1920 עד 1926 שהה הבשי במכון נילס בוהר בקופנהגן.",
+      "source": "src12",
+      "quote": "tilbragte 1920-1926 ved Niels Bohr Institutet i København",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "ב-1920 פיתח הבשי יחד עם י. נ. ברונסטד שיטה להפרדת איזוטופים.",
+      "source": "src12",
+      "quote": "Sammen med J.N. Brønsted udviklede han i 1920 en metode til adskillelse af isotoper",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "ב-1922 גילה הבשי יחד עם ד. קוסטר את היסוד 72, הפניום.",
+      "source": "src5",
+      "quote": "1922 gelang H. zusammen mit D. Coster die Entdeckung des Elementes 72 Hafnium.",
+      "locator": "Leben",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "הבשי גילה את היסוד הפניום יחד עם הפיזיקאי ההולנדי דירק קוסטר.",
+      "source": "src13",
+      "quote": "oppdaget han grunnstoffet hafnium sammen med den hollandske fysiker Dirk Coster",
+      "locator": "main text",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "הבשי התחיל להשתמש באיזוטופים רדיואקטיביים כדי לחקור את חילוף החומרים בצמחים ובבעלי חיים.",
+      "source": "src10",
+      "quote": "It was here he began to use radioactive isotopes to study plant and animal metabolism.",
+      "locator": "Hevesy section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "ב-1923 השתמש הבשי ברדיום D ובתוריום B כנותבים בחקר קליטת העופרת בשתילי שעועית.",
+      "source": "src7",
+      "quote": "in 1923 applied radium D and thorium B as tracers in the study of the uptake of lead by bean seedlings.",
+      "locator": "chapter \"Tracers in Biology\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "כותרת המשנה של המאמר מ-1923: תרומה ליישום שיטת המחוונים הרדיואקטיביים בחקר חילוף החומרים בצמחים.",
+      "source": "src8",
+      "quote": "A Contribution to the Application of the Method of Radioactive Indicators in the Investigation of the Change of Substance in Plants",
+      "locator": "title / subtitle",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "לדברי הבשי, זה היה השימוש הראשון בנותבים רדיואקטיביים במחקר ביולוגי.",
+      "source": "src7",
+      "quote": "This was the first application of radioactive tracers in biological studies.",
+      "locator": "chapter \"Tracers in Biology\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "ב-1923 השתמש הבשי לראשונה בעקרונות הנותב בבעיה ביולוגית.",
+      "source": "src16",
+      "quote": "In 1923, he used the tracer principles for the first time in a biological problem",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "לפי אתר פרס נובל, הבשי פרסם את המחקרים הראשונים שהשתמשו בשיטה ב-1923.",
+      "source": "src3",
+      "quote": "published the first studies to use the method in 1923.",
+      "locator": "science paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "הבשי חקר את פיזור העופרת והביסמוט בגוף בעלי חיים.",
+      "source": "src7",
+      "quote": "the distribution of lead and bismuth in the animal organism",
+      "locator": "chapter \"Tracers in Biology\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "הבשי עקב אחר תהליכים כימיים בצמחים ובבעלי חיים בעזרת כמויות קטנות של מלחי עופרת רדיואקטיביים.",
+      "source": "src12",
+      "quote": "ved hjælp af små mængder radioaktive blysalte",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "לפי מוזיאון אנו, הבשי נאלץ להתפטר ממשרתו בפרייבורג בגלל מוצאו היהודי.",
+      "source": "src4",
+      "quote": "forced to resign from his position at Freiburg on account of his Jewish origins",
+      "locator": "career paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "בגלל מוצאו היהודי נאלץ הבשי לוותר על משרתו בגרמניה.",
+      "source": "src12",
+      "quote": "på grund af sin jødiske herkomst måtte han opgive sin stilling i Tyskland",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "מאוחר יותר ברח הבשי מפני הנאציזם לקופנהגן.",
+      "source": "src1",
+      "quote": "később a nácizmus elől Koppenhágába menekült",
+      "locator": "section \"A tudomány struktúrái\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "בשנים 1934 עד 1943 היה הבשי שוב בקופנהגן.",
+      "source": "src12",
+      "quote": "var 1934-1943 igen i København",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "אחרי גילוי הרדיואקטיביות המלאכותית ב-1934 פיתח הבשי את שיטת הנותבים הלאה.",
+      "source": "src12",
+      "quote": "Efter opdagelsen af kunstig radioaktivitet i 1934 udviklede han denne tracermetode",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "הבשי ייחס לבני הזוג ז'וליו את התגלית היסודית של הרדיואקטיביות המלאכותית.",
+      "source": "src7",
+      "quote": "for their fundamental discovery of artificial radioactivity",
+      "locator": "chapter \"The Nobel Prize\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "האפשרות להשיג איזוטופים רדיואקטיביים מלאכותיים גרמה להבשי לנטוש תוכנית קודמת.",
+      "source": "src7",
+      "quote": "The possibility of obtaining artificial radioactive isotopes, however, induced me to abandon this plan.",
+      "locator": "chapter \"The Nobel Prize\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "חולדות קיבלו פוספט מסומן.",
+      "source": "src7",
+      "quote": "Labelled phosphate was administered to rats.",
+      "locator": "chapter \"Radioactive Phosphorus\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "ההשוואה הראתה התחדשות של 30 אחוז במהלך 24 השעות הראשונות.",
+      "source": "src7",
+      "quote": "The comparison indicated a 30 per cent renewal in the course of the first 24 hours.",
+      "locator": "chapter \"Radioactive Phosphorus\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "התוצאה הראתה שחילוף החומרים של הזרחן הוא דינמי.",
+      "source": "src7",
+      "quote": "This result demonstrated the dynamicity of phosphorus metabolism.",
+      "locator": "chapter \"Radioactive Phosphorus\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "מרטין קיימן הכין את החומר, וארנסט לורנס העמיד אותו לרשות הבשי ועמיתיו מתוך טוב לב רב.",
+      "source": "src7",
+      "quote": "These were prepared by Martin Kamen, put at our disposal by the great kindness of Ernest Lawrence.",
+      "locator": "chapter \"Radioactive Phosphorus\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "הבשי השתמש בדאוטריום כנותב כדי לקבוע את כמות המים בגוף האדם.",
+      "source": "src7",
+      "quote": "determine the water content of the human body",
+      "locator": "chapter \"Deuterium as a Tracer\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "הבשי היה הראשון שהשתמש באיזוטופים יציבים במחקרים קליניים של מיהול איזוטופי.",
+      "source": "src16",
+      "quote": "He was the first to use stable isotopes in clinical isotope dilution studies",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "ב-1936 תיאר הבשי את העקרונות של אנליזת הפעלה בנייטרונים.",
+      "source": "src16",
+      "quote": "In 1936 he described the principles of neutron activation analysis",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "הבשי והילדה לוי ניסו לנתח דגימות בכך שחשפו אותן לשטף של נייטרונים איטיים.",
+      "source": "src7",
+      "quote": "we tried together with Miss Hilde Levi to analyze the samples by exposing them to a flux of slow neutrons",
+      "locator": "chapter \"Activation Analysis\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "מאוחר יותר השתמש הבשי בשיטה שלו למטרות רפואיות.",
+      "source": "src12",
+      "quote": "Hevesy anvendte senere sin metode til medicinske formål",
+      "locator": "biography paragraph, end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "מדליות הנובל של מקס פון לאואה ושל ג'יימס פרנק הופקדו במכון של בוהר כדי שהשלטונות הגרמניים לא יחרימו אותן.",
+      "source": "src9",
+      "quote": "to keep them from being confiscated by the German authorities.",
+      "locator": "section on Laue's and Franck's medals",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "אחרי כיבוש דנמרק באפריל 1940 היו המדליות הדאגה הראשונה של בוהר.",
+      "source": "src9",
+      "quote": "After the occupation of Denmark in April 1940, the medals were Bohr's first concern",
+      "locator": "section on Laue's and Franck's medals",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "באימפריה של היטלר היה כמעט פשע שדינו מוות להוציא זהב מהמדינה.",
+      "source": "src7",
+      "quote": "In Hitler's empire it was almost a capital offence to send gold out of the country",
+      "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "הבשי החליט להמיס את המדליה.",
+      "source": "src7",
+      "quote": "I decided to dissolve it.",
+      "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "הבשי היה עסוק בהמסת המדליות של לאואה וגם של ג'יימס פרנק.",
+      "source": "src7",
+      "quote": "I was busy dissolving Laue's and also James Frank's medals.",
+      "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "המדליות חיכו בשקט לסוף המלחמה בתמיסה של מי מלכים.",
+      "source": "src9",
+      "quote": "The medals quietly waited out the war in a solution of aqua regia.",
+      "locator": "Laue/Franck section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "הזהב הופק מחדש, וקרן נובל העניקה ללאואה ולפרנק מדליות נובל חדשות.",
+      "source": "src7",
+      "quote": "the gold was recovered and the Nobel Foundation generously presented Laue and Franck with new Nobel medals.",
+      "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "ב-1943 קופנהגן כבר לא הייתה מקום בטוח למדען יהודי, ולכן ברח הבשי לשוודיה.",
+      "source": "src10",
+      "quote": "By 1943, Copenhagen was no longer a safe place for a Jewish scientist, so Hevesy fled to Sweden.",
+      "locator": "Hevesy section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "הבשי גר בשטוקהולם מ-1943.",
+      "source": "src6",
+      "quote": "domiciled in Stockholm since 1943",
+      "locator": "paragraph 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "ב-1944 נעשה הבשי אזרח שוודיה.",
+      "source": "src12",
+      "quote": "blev i 1944 svensk statsborger",
+      "locator": "biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "את פרס נובל לכימיה לשנת 1943 קיבל הבשי ב-1944.",
+      "source": "src2",
+      "quote": "Az 1943-as kémiai Nobeldíjat Hevesy 1944-ben kapta meg",
+      "locator": "Nobel section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "ג'ורג' דה הבשי קיבל את פרס הנובל שלו שנה מאוחר יותר, ב-1944.",
+      "source": "src3",
+      "quote": "George de Hevesy received his Nobel Prize one year later, in 1944.",
+      "locator": "prize-year note",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "נימוק הפרס: על עבודתו בשימוש באיזוטופים כנותבים בחקר תהליכים כימיים.",
+      "source": "src3",
+      "quote": "for his work on the use of isotopes as tracers in the study of chemical processes.",
+      "locator": "facts box, prize motivation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "בגלל המלחמה יכול היה הבשי לקבל את הפרס רק שנה מאוחר יותר.",
+      "source": "src1",
+      "quote": "a háború miatt Hevesy végül egy évvel később vehette át a díjat",
+      "locator": "section on the medal and diploma",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "על המדליה כתובה השנה 1944.",
+      "source": "src1",
+      "quote": "az 1944-es évszám olvasható az érmen",
+      "locator": "section on the medal and diploma",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "בין 1924 ל-1936 הוצע הבשי לפרס נובל שבע פעמים.",
+      "source": "src1",
+      "quote": "1924 és 1936 között hét alkalommal javasolták Nobel-díjra",
+      "locator": "section \"A tudomány struktúrái\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "וסטגרן אמר שהשיטה החדשה אפשרה לחקור גם תהליכים ביולוגיים.",
+      "source": "src14",
+      "quote": "The new method has also enabled biological processes to be studied.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "וסטגרן אמר שדה הבשי נשאר הכוח המניע בתחום הפעילות החדש הזה.",
+      "source": "src14",
+      "quote": "De Hevesy has remained the prime mover in this new field of activity",
+      "locator": "near end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "הרצאת הנובל של הבשי, מ-12 בדצמבר 1944, נקראה: כמה שימושים במחוונים איזוטופיים.",
+      "source": "src15",
+      "quote": "Some Applications of Isotopic Indicators",
+      "locator": "title",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "מדליית הנובל והתעודה של הבשי הופיעו במכירה הפומבית של בית המכירות מורטון אנד אידן בלונדון בנובמבר 2017, והן נמצאות היום במוזיאון הלאומי ההונגרי.",
+      "source": "src1",
+      "quote": "a londoni Morton & Eden aukciósház 2017. novemberi árverésén tűnt fel",
+      "locator": "section on the medal and diploma",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "קוטר המדליה 66 מילימטר ומשקלה 207.59 גרם.",
+      "source": "src1",
+      "quote": "Az érem 66 mm átmérőjű, 207,59 gramm súlyú",
+      "locator": "section on the medal and diploma",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "האקדמיה ההונגרית למדעים: הבשי הוא אבי עקרון הנותב האיזוטופי.",
+      "source": "src10",
+      "quote": "He is the father of the isotope tracer principle.",
+      "locator": "Hevesy section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "הבשי יצר את מושג הנותב וקבע את העקרונות הקלאסיים של השימוש בו.",
+      "source": "src16",
+      "quote": "Professor de Hevesy created the tracer concept, established the classical principles of its use,",
+      "locator": "introduction",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "הבשי נחשב לאחד ממייסדי הרפואה הגרעינית.",
+      "source": "src11",
+      "quote": "Er gilt als einer der Begründer der Nuklearmedizin.",
+      "locator": "Zur Person",
+      "status": "confirmed"
+    },
+    {
+      "id": "c90",
+      "text": "השיטות של הבשי הן היום הבסיס של הרפואה הגרעינית.",
+      "source": "src12",
+      "quote": "danner i dag grundlag for nuklearmedicin",
+      "locator": "biography paragraph, end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c91",
+      "text": "לשיטה הזו אנו חייבים, למשל, את בדיקות ה-PET-CT, שהן היום בדיקה נפוצה.",
+      "source": "src1",
+      "quote": "Ennek a módszernek köszönhetjük például a napjainkban már gyakran alkalmazott PET CT-vizsgálatokat",
+      "locator": "section \"A tudomány struktúrái\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c92",
+      "text": "המוזיאון מייחס לשיטה את הנחת היסודות של הרפואה הגרעינית כתחום מדעי.",
+      "source": "src1",
+      "quote": "a „nukleáris medicina” mint tudományág alapjainak lefektetése",
+      "locator": "section \"A tudomány struktúrái\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c93",
+      "text": "לפי האנציקלופדיה הנורווגית, ב-1958 קיבל הבשי את פרס אטומים לשלום.",
+      "source": "src13",
+      "quote": "tildelt «Atoms for Peace»-prisen i 1958",
+      "locator": "main text",
+      "status": "confirmed"
+    },
+    {
+      "id": "c94",
+      "text": "עד 1961 עבד הבשי בבירת שוודיה.",
+      "source": "src11",
+      "quote": "Bis 1961 war von Hevesy in der schwedischen Hauptstadt tätig,",
+      "locator": "Zur Person",
+      "status": "confirmed"
+    },
+    {
+      "id": "c95",
+      "text": "ב-2009 קרא האיגוד האסטרונומי הבינלאומי מכתש על הירח על שם גאורג פון הבשי.",
+      "source": "src11",
+      "quote": "Im Jahr 2009 benannte die International Astronomical Union (IAU) einen Mondkrater nach Georg von Hevesy.",
+      "locator": "honours",
+      "status": "confirmed"
+    },
+    {
+      "id": "c96",
+      "text": "בית הספר היסודי בטורה נקרא על שם הבשי גיירגי.",
+      "source": "src2",
+      "quote": "A turai általános iskola felvette Hevesy György nevét.",
+      "locator": "childhood section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "לפי הביוגרפיה באתר פרס נובל, ב-1923 גילה הבשי יחד עם קוסטר את היסוד הפניום.",
+      "source": "src6",
+      "quote": "in 1923, together with Coster, he discovered the element hafnium.",
+      "locator": "biography",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Hungarian National Museum, \"Treasure of the Month\" booklet (October 2025): The Structures of Science, György Hevesy's Nobel Prize in Chemistry, by Márta Pallag",
+      "url": "https://mnm.hu/sites/default/files/honap_kincse_oktober_fuzet_0.pdf",
+      "kind": "museum",
+      "date": "2025-10"
+    },
+    {
+      "id": "src2",
+      "label": "Fizikai Szemle, journal of the Eötvös Loránd Physical Society: Katalin Radnóti, In memory of György Hevesy on the 50th anniversary of his death",
+      "url": "https://fizikaiszemle.elft.hu/old/archivum/fsz160708/FizSzem-20160708_09RadnotiKatalin.pdf",
+      "kind": "academic",
+      "date": "2016"
+    },
+    {
+      "id": "src3",
+      "label": "NobelPrize.org: George de Hevesy, Facts",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/facts/",
+      "kind": "official"
+    },
+    {
+      "id": "src4",
+      "label": "ANU, Museum of the Jewish People, database entry: George de Hevesy",
+      "url": "https://dbs.anumuseum.org.il/skn/e162175",
+      "kind": "museum"
+    },
+    {
+      "id": "src5",
+      "label": "Neue Deutsche Biographie, vol. 9 (1972): Hevesy, Georg von, by Alfred Faessler",
+      "url": "https://www.deutsche-biographie.de/sfz32031.html",
+      "kind": "encyclopedia",
+      "date": "1972"
+    },
+    {
+      "id": "src6",
+      "label": "NobelPrize.org: George de Hevesy, Biographical (from Nobel Lectures, Chemistry 1942-1962, 1964)",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/biographical/",
+      "kind": "official",
+      "date": "1964"
+    },
+    {
+      "id": "src7",
+      "label": "George Hevesy, Adventures in Radioisotope Research, vol. 1 (Pergamon Press, 1962), full text at the Internet Archive",
+      "url": "https://archive.org/stream/adventuresinradi01heve/adventuresinradi01heve_djvu.txt",
+      "kind": "academic",
+      "date": "1962"
+    },
+    {
+      "id": "src8",
+      "label": "Biochemical Journal (via PubMed Central): George Hevesy, The Absorption and Translocation of Lead by Plants, 1923",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1263906",
+      "kind": "academic",
+      "date": "1923"
+    },
+    {
+      "id": "src9",
+      "label": "NobelPrize.org: The Nobel Prize medals",
+      "url": "https://www.nobelprize.org/nobel_prizes/about/medals/",
+      "kind": "official",
+      "date": "1998-03-11"
+    },
+    {
+      "id": "src10",
+      "label": "Hungarian Academy of Sciences: Hungary's Nobel Prize Winners",
+      "url": "https://mta.hu/english/hungarys-nobel-prize-winners-106018",
+      "kind": "official",
+      "date": "2016-02-17"
+    },
+    {
+      "id": "src11",
+      "label": "German National Academy of Sciences Leopoldina: CV of Georg Karl von Hevesy",
+      "url": "https://leopoldina.org/fileadmin/redaktion/Mitglieder/CV_von_Hevesy__Georg_Karl_D.pdf",
+      "kind": "official"
+    },
+    {
+      "id": "src12",
+      "label": "Den Store Danske (lex.dk), the Danish national encyclopedia: George de Hevesy, by Helge Kragh",
+      "url": "https://lex.dk/George_de_Hevesy",
+      "kind": "encyclopedia",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "src13",
+      "label": "Store norske leksikon, the Norwegian encyclopedia: George de Hevesy, by Bjørn Pedersen",
+      "url": "https://snl.no/George_de_Hevesy",
+      "kind": "encyclopedia",
+      "date": "2025-02-24"
+    },
+    {
+      "id": "src14",
+      "label": "NobelPrize.org: Award ceremony speech, Nobel Prize in Chemistry 1943, by Prof. A. Westgren",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1943/ceremony-speech/",
+      "kind": "official",
+      "date": "1944-12-10"
+    },
+    {
+      "id": "src15",
+      "label": "NobelPrize.org: George de Hevesy, Nobel Lecture",
+      "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/lecture/",
+      "kind": "official",
+      "date": "1944-12-12"
+    },
+    {
+      "id": "src16",
+      "label": "Journal of Nuclear Medicine (Society of Nuclear Medicine): G. C. de Hevesy, Marie Curie and Her Contemporaries, with its introduction, 1961",
+      "url": "https://jnm.snmjournals.org/content/25/1/116.full.pdf",
+      "kind": "academic",
+      "date": "1961"
+    }
+  ],
+  "media": [
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=QjpKl4z5O2A",
+      "youtube_id": "QjpKl4z5O2A",
+      "source_page": "https://www.youtube.com/watch?v=QjpKl4z5O2A",
+      "source_name": "YouTube",
+      "credit": "Reactions",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A video titled \"Tricking the Nazis and Transforming Medicine: George de Hevesy\", from Reactions, the American Chemical Society's channel.",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=oJ0a8PE87LM",
+      "youtube_id": "oJ0a8PE87LM",
+      "source_page": "https://www.youtube.com/watch?v=oJ0a8PE87LM",
+      "source_name": "YouTube",
+      "credit": "The University of Manchester",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A University of Manchester video about Nobel Prize winner George de Hevesy, from the university's channel.",
+      "illustrates": [
+        "s2",
+        "s3"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=grhxrE_zoBo",
+      "youtube_id": "grhxrE_zoBo",
+      "source_page": "https://www.youtube.com/watch?v=grhxrE_zoBo",
+      "source_name": "YouTube",
+      "credit": "Videnskabernes Selskab",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A talk in Danish by Liselotte Højgaard titled \"Hevesy and the isotopes\" (Hevesy og isotoperne), from the channel of the Royal Danish Academy of Sciences and Letters (Videnskabernes Selskab).",
+      "illustrates": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "spoken": "da"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 96,
+      "w1_fixed": 4
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 4,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "george-de-hevesy-radioactive-tracers",
+    "lead_id": "L0045",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Hevesy György (1885–1966) Budapesten született jómódú zsidó család ötödik gyermekeként.",
+      "url": "https://mnm.hu/sites/default/files/honap_kincse_oktober_fuzet_0.pdf"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
   }
- ],
- "unknowns": [
-  {
-   "text": "We found no source explaining why he did not receive the prize on any of the seven occasions he was nominated between 1924 and 1936.",
-   "claims": [
-    "c81"
-   ]
-  },
-  {
-   "text": "We did not find how the medal and diploma got from the London auction to the Hungarian National Museum.",
-   "claims": [
-    "c85"
-   ]
-  }
- ],
- "claims": [
-  {
-   "id": "c1",
-   "text": "הבשי גיירגי (1885 עד 1966) נולד בבודפשט כילד החמישי של משפחה יהודית אמידה.",
-   "source": "src1",
-   "quote": "Hevesy György (1885–1966) Budapesten született jómódú zsidó család ötödik gyermekeként.",
-   "locator": "opening biographical paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c2",
-   "text": "הבשי גיירגי נולד ב-1 באוגוסט 1885 במשפחה ממוצא יהודי שהתנצרה.",
-   "source": "src2",
-   "quote": "Hevesy György 1885. augusztus 1-jén zsidó származású kikeresztelkedett családban született.",
-   "locator": "opening of the biographical section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c3",
-   "text": "הבשי כתב בזיכרונותיו שנולד בבודפשט ב-1 באוגוסט 1885.",
-   "source": "src7",
-   "quote": "I was born in Budapest the 1st of August, 1885.",
-   "locator": "chapter \"A Scientific Career\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c4",
-   "text": "לפי אתר פרס נובל, הוא נולד בבודפשט למשפחה נוצרית אמידה עם מורשת יהודית.",
-   "source": "src3",
-   "quote": "was born in Budapest to a wealthy Christian family with Jewish heritage.",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c5",
-   "text": "לפי מוזיאון אנו, הוא נולד למשפחה רומית־קתולית ממוצא יהודי הונגרי.",
-   "source": "src4",
-   "quote": "to a Roman Catholic family of Hungarian Jewish descent",
-   "locator": "first paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c6",
-   "text": "אביו, לאיוש בישיץ (1851 עד 1920), היה המנהל הכללי של חברת המכרות וההיתוך של צפון הונגריה, שמרכזה בסומולנוק.",
-   "source": "src1",
-   "quote": "Apja, Bischitz Lajos (1851–1920) a szomolnoki központú Felső-magyarországi Bánya- és Kohómű Rt. vezérigazgatója volt,",
-   "locator": "biographical paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c7",
-   "text": "אמו, הברונית אוז'ניה (ז'ני) שוסברגר, באה מאחת המשפחות העשירות ביותר של בעלי ההון הגדול.",
-   "source": "src1",
-   "quote": "édesanyja, Schossberger Eugénia (Jenny) bárónő pedig az egyik leggazdagabb nagytőkés családjából származott.",
-   "locator": "biographical paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c8",
-   "text": "אבותיו היו בעלי אחוזות גדולות וסוחרים.",
-   "source": "src1",
-   "quote": "Felmenői nagybirtokosok, kereskedők voltak.",
-   "locator": "biographical paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c9",
-   "text": "אביו שינה את שם המשפחה להבשי כשקיבל תואר אצולה.",
-   "source": "src2",
-   "quote": "A család nevét édesapja változtatta Hevesyre, amikor nemességet kapott.",
-   "locator": "family section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c10",
-   "text": "במשפחה היו שמונה אחים ואחיות, חמישה בנים ושלוש בנות.",
-   "source": "src2",
-   "quote": "Nyolcan voltak testvérek, öt fiú és három leány.",
-   "locator": "family section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c11",
-   "text": "הילדים לא הלכו לבית ספר יסודי רגיל, אלא למדו באופן פרטי.",
-   "source": "src2",
-   "quote": "A gyerekek nem jártak „úgynevezett” elemi iskolába, hanem magánúton tanultak.",
-   "locator": "childhood section (sentence before the 10-12 hours)",
-   "status": "confirmed"
-  },
-  {
-   "id": "c12",
-   "text": "הלימודים נמשכו לעתים קרובות 10 עד 12 שעות, כי הילדים למדו כמה שפות: גרמנית, אנגלית וצרפתית.",
-   "source": "src2",
-   "quote": "Ez gyakran 10-12 óra tanulást is jelentett, hiszen több nyelvet is tanultak: németet, angolt és franciát.",
-   "locator": "childhood section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c13",
-   "text": "למשפחת אמו הייתה טירה גדולה ומפוארת בטורה, ליד הטוון, שתכנן מיקלוש איבל.",
-   "source": "src2",
-   "quote": "Édesanyja családjának Hatvan közelében, Turán – egy Ybl Miklós által tervezett – nagystílû, hatalmas kastélya volt, …",
-   "locator": "childhood section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c14",
-   "text": "לפי לאופולדינה, ב-1911 נסע הבשי למנצ'סטר לשלוש שנים.",
-   "source": "src11",
-   "quote": "ging er 1911 für drei Jahre nach Manchester",
-   "locator": "Zur Person",
-   "status": "confirmed"
-  },
-  {
-   "id": "c15",
-   "text": "הבשי כתב שהייתה לו הזכות הנדירה לשהות אצל רתרפורד.",
-   "source": "src16",
-   "quote": "I had the unique privilege to stay with Rutherford.",
-   "locator": "lecture body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c16",
-   "text": "את המשימה שהובילה לגילוי שזיכה אותו לימים בפרס נובל, הסימון האיזוטופי, נתן לו רתרפורד.",
-   "source": "src2",
-   "quote": "Rutherfordtól származott az a feladat, amely késôbbi Nobel-díjas felfedezéséhez, az izotópos nyomjelzéshez, elvezette.",
-   "locator": "Manchester section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c17",
-   "text": "לרשות רתרפורד עמדו מאות קילוגרמים של כלוריד עופרת שהופק מפיצ'בלנד.",
-   "source": "src7",
-   "quote": "hundreds of kilograms of lead chloride extracted from pitchblende",
-   "locator": "section \"Years with Rutherford\" / \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c18",
-   "text": "את כלוריד העופרת שהופק מפיצ'בלנד נתן לרתרפורד בעל המכרות ביואכימסטל.",
-   "source": "src7",
-   "quote": "lead chloride extracted from pitchblende and presented to him by the owner of the Joachimsthal mines",
-   "locator": "section \"Years with Rutherford\" / \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c19",
-   "text": "רתרפורד אמר להבשי: אם אתה שווה משהו, תפריד את רדיום D מכל מטרד העופרת הזה.",
-   "source": "src7",
-   "quote": "If you are worth your salt, you separate radium D from all that nuisance of lead.",
-   "locator": "chapter \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c20",
-   "text": "וסטגרן הסביר בנאום הפרס שרדיום D ורדיום G הם איזוטופים, והם סוגים שונים של עופרת.",
-   "source": "src14",
-   "quote": "Radium D and radium G are isotopes and constitute different species of lead.",
-   "locator": "body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c21",
-   "text": "הבשי ניסה במשך שנה כל מיני שיטות הפרדה, במאמצים גדולים מאוד.",
-   "source": "src7",
-   "quote": "Trying during a year all sorts of separation methods and making the greatest efforts",
-   "locator": "chapter \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c22",
-   "text": "ב-1913 נכשל הבשי בניסיון להפריד מן העופרת איזוטופ של רדיום.",
-   "source": "src3",
-   "quote": "After failing to separate an isotope of radium from lead in 1913",
-   "locator": "science paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c23",
-   "text": "המאמצים הגדולים של פאנת עלו בתוהו כמו המאמצים של הבשי.",
-   "source": "src7",
-   "quote": "His great efforts were as abortive aS mine.",
-   "locator": "chapter \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c24",
-   "text": "אחרי שהתחיל לעבוד עם רדיום D ב-1912, ביקר הבשי פעמים רבות אצל מדאם קירי במעבדתה.",
-   "source": "src16",
-   "quote": "He visited Madame Curie in her laboratory many times after he began work with Radium D in 1912.",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c25",
-   "text": "מדאם קירי נתנה להבשי דגימה של תרכיז אקטיניום.",
-   "source": "src16",
-   "quote": "Madame Curie presented me with a specimen of actinium concentrate.",
-   "locator": "lecture body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c26",
-   "text": "הבשי ראה תמיד בדגימה הזו את אחד מחפציו היקרים ביותר.",
-   "source": "src16",
-   "quote": "I always considered this specimen as one of my most precious belongings.",
-   "locator": "lecture body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c27",
-   "text": "הבשי חשב לנצל את העובדה שאי אפשר להפריד את רדיום D מן העופרת.",
-   "source": "src7",
-   "quote": "I thought to avail myself of the fact that radium D is inseparable from lead.",
-   "locator": "chapter \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c28",
-   "text": "אפשר לסמן את העופרת בעזרת האיזוטופ.",
-   "source": "src3",
-   "quote": "lead could be \"marked\" using the isotope.",
-   "locator": "science paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c29",
-   "text": "במאמר של הבשי ופאנת מ-1913 נכתב שרדיום D הוא מחוון של העופרת.",
-   "source": "src7",
-   "quote": "The RaD is an indicator of the lead.",
-   "locator": "chapter \"Radioactive Tracers\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c30",
-   "text": "לפי הביוגרפיה באתר פרס נובל, ב-1913 ערך הבשי עם פאנת בווינה את ניסוי הנותב הרדיואקטיבי הראשון.",
-   "source": "src6",
-   "quote": "the first radioactive-tracer experiment",
-   "locator": "paragraph 2",
-   "status": "confirmed"
-  },
-  {
-   "id": "c31",
-   "text": "יחד עם פ. א. פאנת הוסיף הבשי רדיום D טהור לכמות ידועה של מלח עופרת.",
-   "source": "src16",
-   "quote": "along with F. A. Paneth, he added pure Radium D to a known amount of lead salt",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c32",
-   "text": "השימוש היה קביעת המסיסות במים של מלחים שכמעט אינם מתמוססים, כמו גופרת עופרת וכרומט עופרת.",
-   "source": "src7",
-   "quote": "the determination of the solubility in water of sparingly soluble salts such as lead sulphide and lead chromate.",
-   "locator": "chapter \"A Scientific Career\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c33",
-   "text": "בעזרת רדיום D כנותב אפשר לקבוע את המסיסויות האלה ישירות ובקלות.",
-   "source": "src7",
-   "quote": "With the aid of RaD as a tracer these solubilities can easily be determined directly.",
-   "locator": "reprinted 1913 paper \"The Solubility of Lead Sulphide and Lead Chromate\" by Hevesy and Paneth",
-   "status": "confirmed"
-  },
-  {
-   "id": "c34",
-   "text": "וסטגרן אמר שהאטומים הפעילים מזוהים לפי הקרינה שלהם.",
-   "source": "src14",
-   "quote": "The active atoms are recognized by their radiation",
-   "locator": "body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c35",
-   "text": "לפי לאופולדינה, יחד עם פריץ פאנת פיתח הבשי את שיטת המחוונים הרדיואקטיביים.",
-   "source": "src11",
-   "quote": "entwickelte von Hevesy die Methode der radioaktiven Indikatoren",
-   "locator": "Zur Person",
-   "status": "confirmed"
-  },
-  {
-   "id": "c36",
-   "text": "המוזיאון הלאומי ההונגרי מביא מכתב שכתב הבשי לחברו ולשותפו לעבודה, פריץ פאנת.",
-   "source": "src1",
-   "quote": "Barátjának és munkatársának, Fritz Panethnek ekkor így írt levelében",
-   "locator": "section \"A tudomány struktúrái\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c37",
-   "text": "הבשי היה לפרופסור לכימיה פיזיקלית באוניברסיטת בודפשט, אבל ב-1920 עבר לקופנהגן.",
-   "source": "src10",
-   "quote": "He became a professor of physical chemistry at the University of Budapest, but in 1920 he moved to Copenhagen.",
-   "locator": "Hevesy section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c38",
-   "text": "בשנים 1920 עד 1926 שהה הבשי במכון נילס בוהר בקופנהגן.",
-   "source": "src12",
-   "quote": "tilbragte 1920-1926 ved Niels Bohr Institutet i København",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c39",
-   "text": "ב-1920 פיתח הבשי יחד עם י. נ. ברונסטד שיטה להפרדת איזוטופים.",
-   "source": "src12",
-   "quote": "Sammen med J.N. Brønsted udviklede han i 1920 en metode til adskillelse af isotoper",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c40",
-   "text": "ב-1922 גילה הבשי יחד עם ד. קוסטר את היסוד 72, הפניום.",
-   "source": "src5",
-   "quote": "1922 gelang H. zusammen mit D. Coster die Entdeckung des Elementes 72 Hafnium.",
-   "locator": "Leben",
-   "status": "confirmed"
-  },
-  {
-   "id": "c41",
-   "text": "הבשי גילה את היסוד הפניום יחד עם הפיזיקאי ההולנדי דירק קוסטר.",
-   "source": "src13",
-   "quote": "oppdaget han grunnstoffet hafnium sammen med den hollandske fysiker Dirk Coster",
-   "locator": "main text",
-   "status": "confirmed"
-  },
-  {
-   "id": "c42",
-   "text": "הבשי התחיל להשתמש באיזוטופים רדיואקטיביים כדי לחקור את חילוף החומרים בצמחים ובבעלי חיים.",
-   "source": "src10",
-   "quote": "It was here he began to use radioactive isotopes to study plant and animal metabolism.",
-   "locator": "Hevesy section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c43",
-   "text": "ב-1923 השתמש הבשי ברדיום D ובתוריום B כנותבים בחקר קליטת העופרת בשתילי שעועית.",
-   "source": "src7",
-   "quote": "in 1923 applied radium D and thorium B as tracers in the study of the uptake of lead by bean seedlings.",
-   "locator": "chapter \"Tracers in Biology\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c44",
-   "text": "כותרת המשנה של המאמר מ-1923: תרומה ליישום שיטת המחוונים הרדיואקטיביים בחקר חילוף החומרים בצמחים.",
-   "source": "src8",
-   "quote": "A Contribution to the Application of the Method of Radioactive Indicators in the Investigation of the Change of Substance in Plants",
-   "locator": "title / subtitle",
-   "status": "confirmed"
-  },
-  {
-   "id": "c45",
-   "text": "לדברי הבשי, זה היה השימוש הראשון בנותבים רדיואקטיביים במחקר ביולוגי.",
-   "source": "src7",
-   "quote": "This was the first application of radioactive tracers in biological studies.",
-   "locator": "chapter \"Tracers in Biology\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c46",
-   "text": "ב-1923 השתמש הבשי לראשונה בעקרונות הנותב בבעיה ביולוגית.",
-   "source": "src16",
-   "quote": "In 1923, he used the tracer principles for the first time in a biological problem",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c47",
-   "text": "לפי אתר פרס נובל, הבשי פרסם את המחקרים הראשונים שהשתמשו בשיטה ב-1923.",
-   "source": "src3",
-   "quote": "published the first studies to use the method in 1923.",
-   "locator": "science paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c48",
-   "text": "הבשי חקר את פיזור העופרת והביסמוט בגוף בעלי חיים.",
-   "source": "src7",
-   "quote": "the distribution of lead and bismuth in the animal organism",
-   "locator": "chapter \"Tracers in Biology\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c49",
-   "text": "הבשי עקב אחר תהליכים כימיים בצמחים ובבעלי חיים בעזרת כמויות קטנות של מלחי עופרת רדיואקטיביים.",
-   "source": "src12",
-   "quote": "ved hjælp af små mængder radioaktive blysalte",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c50",
-   "text": "לפי מוזיאון אנו, הבשי נאלץ להתפטר ממשרתו בפרייבורג בגלל מוצאו היהודי.",
-   "source": "src4",
-   "quote": "forced to resign from his position at Freiburg on account of his Jewish origins",
-   "locator": "career paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c51",
-   "text": "בגלל מוצאו היהודי נאלץ הבשי לוותר על משרתו בגרמניה.",
-   "source": "src12",
-   "quote": "på grund af sin jødiske herkomst måtte han opgive sin stilling i Tyskland",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c52",
-   "text": "מאוחר יותר ברח הבשי מפני הנאציזם לקופנהגן.",
-   "source": "src1",
-   "quote": "később a nácizmus elől Koppenhágába menekült",
-   "locator": "section \"A tudomány struktúrái\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c53",
-   "text": "בשנים 1934 עד 1943 היה הבשי שוב בקופנהגן.",
-   "source": "src12",
-   "quote": "var 1934-1943 igen i København",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c54",
-   "text": "אחרי גילוי הרדיואקטיביות המלאכותית ב-1934 פיתח הבשי את שיטת הנותבים הלאה.",
-   "source": "src12",
-   "quote": "Efter opdagelsen af kunstig radioaktivitet i 1934 udviklede han denne tracermetode",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c55",
-   "text": "הבשי ייחס לבני הזוג ז'וליו את התגלית היסודית של הרדיואקטיביות המלאכותית.",
-   "source": "src7",
-   "quote": "for their fundamental discovery of artificial radioactivity",
-   "locator": "chapter \"The Nobel Prize\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c56",
-   "text": "האפשרות להשיג איזוטופים רדיואקטיביים מלאכותיים גרמה להבשי לנטוש תוכנית קודמת.",
-   "source": "src7",
-   "quote": "The possibility of obtaining artificial radioactive isotopes, however, induced me to abandon this plan.",
-   "locator": "chapter \"The Nobel Prize\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c57",
-   "text": "חולדות קיבלו פוספט מסומן.",
-   "source": "src7",
-   "quote": "Labelled phosphate was administered to rats.",
-   "locator": "chapter \"Radioactive Phosphorus\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c58",
-   "text": "ההשוואה הראתה התחדשות של 30 אחוז במהלך 24 השעות הראשונות.",
-   "source": "src7",
-   "quote": "The comparison indicated a 30 per cent renewal in the course of the first 24 hours.",
-   "locator": "chapter \"Radioactive Phosphorus\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c59",
-   "text": "התוצאה הראתה שחילוף החומרים של הזרחן הוא דינמי.",
-   "source": "src7",
-   "quote": "This result demonstrated the dynamicity of phosphorus metabolism.",
-   "locator": "chapter \"Radioactive Phosphorus\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c60",
-   "text": "מרטין קיימן הכין את החומר, וארנסט לורנס העמיד אותו לרשות הבשי ועמיתיו מתוך טוב לב רב.",
-   "source": "src7",
-   "quote": "These were prepared by Martin Kamen, put at our disposal by the great kindness of Ernest Lawrence.",
-   "locator": "chapter \"Radioactive Phosphorus\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c61",
-   "text": "הבשי השתמש בדאוטריום כנותב כדי לקבוע את כמות המים בגוף האדם.",
-   "source": "src7",
-   "quote": "determine the water content of the human body",
-   "locator": "chapter \"Deuterium as a Tracer\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c62",
-   "text": "הבשי היה הראשון שהשתמש באיזוטופים יציבים במחקרים קליניים של מיהול איזוטופי.",
-   "source": "src16",
-   "quote": "He was the first to use stable isotopes in clinical isotope dilution studies",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c63",
-   "text": "ב-1936 תיאר הבשי את העקרונות של אנליזת הפעלה בנייטרונים.",
-   "source": "src16",
-   "quote": "In 1936 he described the principles of neutron activation analysis",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c64",
-   "text": "הבשי והילדה לוי ניסו לנתח דגימות בכך שחשפו אותן לשטף של נייטרונים איטיים.",
-   "source": "src7",
-   "quote": "we tried together with Miss Hilde Levi to analyze the samples by exposing them to a flux of slow neutrons",
-   "locator": "chapter \"Activation Analysis\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c65",
-   "text": "מאוחר יותר השתמש הבשי בשיטה שלו למטרות רפואיות.",
-   "source": "src12",
-   "quote": "Hevesy anvendte senere sin metode til medicinske formål",
-   "locator": "biography paragraph, end",
-   "status": "confirmed"
-  },
-  {
-   "id": "c66",
-   "text": "מדליות הנובל של מקס פון לאואה ושל ג'יימס פרנק הופקדו במכון של בוהר כדי שהשלטונות הגרמניים לא יחרימו אותן.",
-   "source": "src9",
-   "quote": "to keep them from being confiscated by the German authorities.",
-   "locator": "section on Laue's and Franck's medals",
-   "status": "confirmed"
-  },
-  {
-   "id": "c67",
-   "text": "אחרי כיבוש דנמרק באפריל 1940 היו המדליות הדאגה הראשונה של בוהר.",
-   "source": "src9",
-   "quote": "After the occupation of Denmark in April 1940, the medals were Bohr's first concern",
-   "locator": "section on Laue's and Franck's medals",
-   "status": "confirmed"
-  },
-  {
-   "id": "c68",
-   "text": "באימפריה של היטלר היה כמעט פשע שדינו מוות להוציא זהב מהמדינה.",
-   "source": "src7",
-   "quote": "In Hitler's empire it was almost a capital offence to send gold out of the country",
-   "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c69",
-   "text": "הבשי החליט להמיס את המדליה.",
-   "source": "src7",
-   "quote": "I decided to dissolve it.",
-   "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c70",
-   "text": "הבשי היה עסוק בהמסת המדליות של לאואה וגם של ג'יימס פרנק.",
-   "source": "src7",
-   "quote": "I was busy dissolving Laue's and also James Frank's medals.",
-   "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c71",
-   "text": "המדליות חיכו בשקט לסוף המלחמה בתמיסה של מי מלכים.",
-   "source": "src9",
-   "quote": "The medals quietly waited out the war in a solution of aqua regia.",
-   "locator": "Laue/Franck section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c72",
-   "text": "הזהב הופק מחדש, וקרן נובל העניקה ללאואה ולפרנק מדליות נובל חדשות.",
-   "source": "src7",
-   "quote": "the gold was recovered and the Nobel Foundation generously presented Laue and Franck with new Nobel medals.",
-   "locator": "chapter \"Max von Laue's and James Frank's Nobel Medals\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c73",
-   "text": "ב-1943 קופנהגן כבר לא הייתה מקום בטוח למדען יהודי, ולכן ברח הבשי לשוודיה.",
-   "source": "src10",
-   "quote": "By 1943, Copenhagen was no longer a safe place for a Jewish scientist, so Hevesy fled to Sweden.",
-   "locator": "Hevesy section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c74",
-   "text": "הבשי גר בשטוקהולם מ-1943.",
-   "source": "src6",
-   "quote": "domiciled in Stockholm since 1943",
-   "locator": "paragraph 4",
-   "status": "confirmed"
-  },
-  {
-   "id": "c75",
-   "text": "ב-1944 נעשה הבשי אזרח שוודיה.",
-   "source": "src12",
-   "quote": "blev i 1944 svensk statsborger",
-   "locator": "biography paragraph",
-   "status": "confirmed"
-  },
-  {
-   "id": "c76",
-   "text": "את פרס נובל לכימיה לשנת 1943 קיבל הבשי ב-1944.",
-   "source": "src2",
-   "quote": "Az 1943-as kémiai Nobeldíjat Hevesy 1944-ben kapta meg",
-   "locator": "Nobel section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c77",
-   "text": "ג'ורג' דה הבשי קיבל את פרס הנובל שלו שנה מאוחר יותר, ב-1944.",
-   "source": "src3",
-   "quote": "George de Hevesy received his Nobel Prize one year later, in 1944.",
-   "locator": "prize-year note",
-   "status": "confirmed"
-  },
-  {
-   "id": "c78",
-   "text": "נימוק הפרס: על עבודתו בשימוש באיזוטופים כנותבים בחקר תהליכים כימיים.",
-   "source": "src3",
-   "quote": "for his work on the use of isotopes as tracers in the study of chemical processes.",
-   "locator": "facts box, prize motivation",
-   "status": "confirmed"
-  },
-  {
-   "id": "c79",
-   "text": "בגלל המלחמה יכול היה הבשי לקבל את הפרס רק שנה מאוחר יותר.",
-   "source": "src1",
-   "quote": "a háború miatt Hevesy végül egy évvel később vehette át a díjat",
-   "locator": "section on the medal and diploma",
-   "status": "confirmed"
-  },
-  {
-   "id": "c80",
-   "text": "על המדליה כתובה השנה 1944.",
-   "source": "src1",
-   "quote": "az 1944-es évszám olvasható az érmen",
-   "locator": "section on the medal and diploma",
-   "status": "confirmed"
-  },
-  {
-   "id": "c81",
-   "text": "בין 1924 ל-1936 הוצע הבשי לפרס נובל שבע פעמים.",
-   "source": "src1",
-   "quote": "1924 és 1936 között hét alkalommal javasolták Nobel-díjra",
-   "locator": "section \"A tudomány struktúrái\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c82",
-   "text": "וסטגרן אמר שהשיטה החדשה אפשרה לחקור גם תהליכים ביולוגיים.",
-   "source": "src14",
-   "quote": "The new method has also enabled biological processes to be studied.",
-   "locator": "body",
-   "status": "confirmed"
-  },
-  {
-   "id": "c83",
-   "text": "וסטגרן אמר שדה הבשי נשאר הכוח המניע בתחום הפעילות החדש הזה.",
-   "source": "src14",
-   "quote": "De Hevesy has remained the prime mover in this new field of activity",
-   "locator": "near end",
-   "status": "confirmed"
-  },
-  {
-   "id": "c84",
-   "text": "הרצאת הנובל של הבשי, מ-12 בדצמבר 1944, נקראה: כמה שימושים במחוונים איזוטופיים.",
-   "source": "src15",
-   "quote": "Some Applications of Isotopic Indicators",
-   "locator": "title",
-   "status": "confirmed"
-  },
-  {
-   "id": "c85",
-   "text": "מדליית הנובל והתעודה של הבשי הופיעו במכירה הפומבית של בית המכירות מורטון אנד אידן בלונדון בנובמבר 2017, והן נמצאות היום במוזיאון הלאומי ההונגרי.",
-   "source": "src1",
-   "quote": "a londoni Morton & Eden aukciósház 2017. novemberi árverésén tűnt fel",
-   "locator": "section on the medal and diploma",
-   "status": "confirmed"
-  },
-  {
-   "id": "c86",
-   "text": "קוטר המדליה 66 מילימטר ומשקלה 207.59 גרם.",
-   "source": "src1",
-   "quote": "Az érem 66 mm átmérőjű, 207,59 gramm súlyú",
-   "locator": "section on the medal and diploma",
-   "status": "confirmed"
-  },
-  {
-   "id": "c87",
-   "text": "האקדמיה ההונגרית למדעים: הבשי הוא אבי עקרון הנותב האיזוטופי.",
-   "source": "src10",
-   "quote": "He is the father of the isotope tracer principle.",
-   "locator": "Hevesy section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c88",
-   "text": "הבשי יצר את מושג הנותב וקבע את העקרונות הקלאסיים של השימוש בו.",
-   "source": "src16",
-   "quote": "Professor de Hevesy created the tracer concept, established the classical principles of its use,",
-   "locator": "introduction",
-   "status": "confirmed"
-  },
-  {
-   "id": "c89",
-   "text": "הבשי נחשב לאחד ממייסדי הרפואה הגרעינית.",
-   "source": "src11",
-   "quote": "Er gilt als einer der Begründer der Nuklearmedizin.",
-   "locator": "Zur Person",
-   "status": "confirmed"
-  },
-  {
-   "id": "c90",
-   "text": "השיטות של הבשי הן היום הבסיס של הרפואה הגרעינית.",
-   "source": "src12",
-   "quote": "danner i dag grundlag for nuklearmedicin",
-   "locator": "biography paragraph, end",
-   "status": "confirmed"
-  },
-  {
-   "id": "c91",
-   "text": "לשיטה הזו אנו חייבים, למשל, את בדיקות ה-PET-CT, שהן היום בדיקה נפוצה.",
-   "source": "src1",
-   "quote": "Ennek a módszernek köszönhetjük például a napjainkban már gyakran alkalmazott PET CT-vizsgálatokat",
-   "locator": "section \"A tudomány struktúrái\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c92",
-   "text": "המוזיאון מייחס לשיטה את הנחת היסודות של הרפואה הגרעינית כתחום מדעי.",
-   "source": "src1",
-   "quote": "a „nukleáris medicina” mint tudományág alapjainak lefektetése",
-   "locator": "section \"A tudomány struktúrái\"",
-   "status": "confirmed"
-  },
-  {
-   "id": "c93",
-   "text": "לפי האנציקלופדיה הנורווגית, ב-1958 קיבל הבשי את פרס אטומים לשלום.",
-   "source": "src13",
-   "quote": "tildelt «Atoms for Peace»-prisen i 1958",
-   "locator": "main text",
-   "status": "confirmed"
-  },
-  {
-   "id": "c94",
-   "text": "עד 1961 עבד הבשי בבירת שוודיה.",
-   "source": "src11",
-   "quote": "Bis 1961 war von Hevesy in der schwedischen Hauptstadt tätig,",
-   "locator": "Zur Person",
-   "status": "confirmed"
-  },
-  {
-   "id": "c95",
-   "text": "ב-2009 קרא האיגוד האסטרונומי הבינלאומי מכתש על הירח על שם גאורג פון הבשי.",
-   "source": "src11",
-   "quote": "Im Jahr 2009 benannte die International Astronomical Union (IAU) einen Mondkrater nach Georg von Hevesy.",
-   "locator": "honours",
-   "status": "confirmed"
-  },
-  {
-   "id": "c96",
-   "text": "בית הספר היסודי בטורה נקרא על שם הבשי גיירגי.",
-   "source": "src2",
-   "quote": "A turai általános iskola felvette Hevesy György nevét.",
-   "locator": "childhood section",
-   "status": "confirmed"
-  },
-  {
-   "id": "c-fix-1",
-   "text": "לפי הביוגרפיה באתר פרס נובל, ב-1923 גילה הבשי יחד עם קוסטר את היסוד הפניום.",
-   "source": "src6",
-   "quote": "in 1923, together with Coster, he discovered the element hafnium.",
-   "locator": "biography",
-   "status": "confirmed"
-  }
- ],
- "sources": [
-  {
-   "id": "src1",
-   "label": "Hungarian National Museum, \"Treasure of the Month\" booklet (October 2025): The Structures of Science, György Hevesy's Nobel Prize in Chemistry, by Márta Pallag",
-   "url": "https://mnm.hu/sites/default/files/honap_kincse_oktober_fuzet_0.pdf",
-   "kind": "museum",
-   "date": "2025-10"
-  },
-  {
-   "id": "src2",
-   "label": "Fizikai Szemle, journal of the Eötvös Loránd Physical Society: Katalin Radnóti, In memory of György Hevesy on the 50th anniversary of his death",
-   "url": "https://fizikaiszemle.elft.hu/old/archivum/fsz160708/FizSzem-20160708_09RadnotiKatalin.pdf",
-   "kind": "academic",
-   "date": "2016"
-  },
-  {
-   "id": "src3",
-   "label": "NobelPrize.org: George de Hevesy, Facts",
-   "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/facts/",
-   "kind": "official"
-  },
-  {
-   "id": "src4",
-   "label": "ANU, Museum of the Jewish People, database entry: George de Hevesy",
-   "url": "https://dbs.anumuseum.org.il/skn/e162175",
-   "kind": "museum"
-  },
-  {
-   "id": "src5",
-   "label": "Neue Deutsche Biographie, vol. 9 (1972): Hevesy, Georg von, by Alfred Faessler",
-   "url": "https://www.deutsche-biographie.de/sfz32031.html",
-   "kind": "encyclopedia",
-   "date": "1972"
-  },
-  {
-   "id": "src6",
-   "label": "NobelPrize.org: George de Hevesy, Biographical (from Nobel Lectures, Chemistry 1942-1962, 1964)",
-   "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/biographical/",
-   "kind": "official",
-   "date": "1964"
-  },
-  {
-   "id": "src7",
-   "label": "George Hevesy, Adventures in Radioisotope Research, vol. 1 (Pergamon Press, 1962), full text at the Internet Archive",
-   "url": "https://archive.org/stream/adventuresinradi01heve/adventuresinradi01heve_djvu.txt",
-   "kind": "academic",
-   "date": "1962"
-  },
-  {
-   "id": "src8",
-   "label": "Biochemical Journal (via PubMed Central): George Hevesy, The Absorption and Translocation of Lead by Plants, 1923",
-   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1263906",
-   "kind": "academic",
-   "date": "1923"
-  },
-  {
-   "id": "src9",
-   "label": "NobelPrize.org: The Nobel Prize medals",
-   "url": "https://www.nobelprize.org/nobel_prizes/about/medals/",
-   "kind": "official",
-   "date": "1998-03-11"
-  },
-  {
-   "id": "src10",
-   "label": "Hungarian Academy of Sciences: Hungary's Nobel Prize Winners",
-   "url": "https://mta.hu/english/hungarys-nobel-prize-winners-106018",
-   "kind": "official",
-   "date": "2016-02-17"
-  },
-  {
-   "id": "src11",
-   "label": "German National Academy of Sciences Leopoldina: CV of Georg Karl von Hevesy",
-   "url": "https://leopoldina.org/fileadmin/redaktion/Mitglieder/CV_von_Hevesy__Georg_Karl_D.pdf",
-   "kind": "official"
-  },
-  {
-   "id": "src12",
-   "label": "Den Store Danske (lex.dk), the Danish national encyclopedia: George de Hevesy, by Helge Kragh",
-   "url": "https://lex.dk/George_de_Hevesy",
-   "kind": "encyclopedia",
-   "date": "2026-08-24"
-  },
-  {
-   "id": "src13",
-   "label": "Store norske leksikon, the Norwegian encyclopedia: George de Hevesy, by Bjørn Pedersen",
-   "url": "https://snl.no/George_de_Hevesy",
-   "kind": "encyclopedia",
-   "date": "2025-02-24"
-  },
-  {
-   "id": "src14",
-   "label": "NobelPrize.org: Award ceremony speech, Nobel Prize in Chemistry 1943, by Prof. A. Westgren",
-   "url": "https://www.nobelprize.org/prizes/chemistry/1943/ceremony-speech/",
-   "kind": "official",
-   "date": "1944-12-10"
-  },
-  {
-   "id": "src15",
-   "label": "NobelPrize.org: George de Hevesy, Nobel Lecture",
-   "url": "https://www.nobelprize.org/prizes/chemistry/1943/hevesy/lecture/",
-   "kind": "official",
-   "date": "1944-12-12"
-  },
-  {
-   "id": "src16",
-   "label": "Journal of Nuclear Medicine (Society of Nuclear Medicine): G. C. de Hevesy, Marie Curie and Her Contemporaries, with its introduction, 1961",
-   "url": "https://jnm.snmjournals.org/content/25/1/116.full.pdf",
-   "kind": "academic",
-   "date": "1961"
-  }
- ],
- "media": [],
- "check": {
-  "passed": true,
-  "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
-  "checked_at": "2026-12-15",
-  "counts": {
-   "confirmed": 96,
-   "w1_fixed": 4
-  },
-  "w1": {
-   "date": "2026-12-15",
-   "real": 4,
-   "false": 0,
-   "deferred": 1,
-   "unsettled": 0
-  }
- },
- "meta": {
-  "run": "george-de-hevesy-radioactive-tracers",
-  "lead_id": "L0045",
-  "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
-  "authorship": {
-   "researcher": "researcher agent",
-   "writer": "writer agent"
-  },
-  "identity": {
-   "quote": "Hevesy György (1885–1966) Budapesten született jómódú zsidó család ötödik gyermekeként.",
-   "url": "https://mnm.hu/sites/default/files/honap_kincse_oktober_fuzet_0.pdf"
-  }
- },
- "lang": "en",
- "translation": {
-  "from": "he",
-  "translator": "writer agent (new-pages line)",
-  "passed": true,
-  "quote_translations": {}
- }
 }

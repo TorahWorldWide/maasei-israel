@@ -59,7 +59,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -452,7 +454,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s7",
@@ -554,7 +559,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s9",
@@ -1640,7 +1648,46 @@
       "date": "2024-01-31"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=6O3OSYscma4",
+      "youtube_id": "6O3OSYscma4",
+      "source_page": "https://www.youtube.com/watch?v=6O3OSYscma4",
+      "source_name": "YouTube",
+      "credit": "Nokia Bell Labs",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "caption": "סרטון בשם \"גילוי המפץ הגדול\", בערוץ מעבדות בל של נוקיה."
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=X9tV2lRedwo",
+      "youtube_id": "X9tV2lRedwo",
+      "source_page": "https://www.youtube.com/watch?v=X9tV2lRedwo",
+      "source_name": "YouTube",
+      "credit": "Harvard University",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "caption": "סרטון בשם \"גילוי קרינת הרקע הקוסמית עם רוברט וילסון\" של המרכז לאסטרופיזיקה של הרווארד וסמיתסוניאן, בערוץ אוניברסיטת הרווארד."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

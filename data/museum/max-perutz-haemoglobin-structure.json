@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -589,7 +591,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -761,7 +765,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -2025,7 +2031,27 @@
    "date": "2004"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=m0R8oldmFys",
+   "youtube_id": "m0R8oldmFys",
+   "source_page": "https://www.youtube.com/watch?v=m0R8oldmFys",
+   "source_name": "YouTube",
+   "credit": "The Royal Institution",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "\"המוגלובין: המולקולה הנושמת, עם מקס פרוץ\", ההרצאה החמישית מתוך שש בהרצאות חג המולד של דייוויד פיליפס ב-1980, מתוך ערוץ המוסד המלכותי הבריטי.",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

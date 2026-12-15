@@ -53,7 +53,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -704,7 +706,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1652,7 +1656,26 @@
       "kind": "official"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=bO5twcSzC8s",
+      "youtube_id": "bO5twcSzC8s",
+      "source_page": "https://www.youtube.com/watch?v=bO5twcSzC8s",
+      "source_name": "YouTube",
+      "credit": "The Picower Institute for Learning and Memory",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "ד\"ר ריצ'רד אקסל בכנס הסתיו של 2012, מתוך ערוץ מכון פיקאוור ללמידה וזיכרון ב־MIT.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -52,7 +52,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -439,7 +441,10 @@
           }
         ]
       ],
-      "media": [],
+      "media": [
+        "m1",
+        "m2"
+      ],
       "disagreements": [
         "d1"
       ]
@@ -617,7 +622,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3",
+        "m4"
+      ]
     },
     {
       "id": "s9",
@@ -700,7 +709,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m5"
+      ]
     }
   ],
   "disagreements": [
@@ -1622,7 +1634,100 @@
       "date": "2011-11-14"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=kk0vT6xJQdg",
+      "youtube_id": "kk0vT6xJQdg",
+      "source_page": "https://www.youtube.com/watch?v=kk0vT6xJQdg",
+      "source_name": "YouTube",
+      "credit": "UChicago Physical Sciences Division",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s9"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "The 2025 Brinson Lecture by Saul Perlmutter, \"What we Learn When we Learn that the Universe is Accelerating\", on the University of Chicago Physical Sciences Division channel."
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=z31rTvGyBh0",
+      "youtube_id": "z31rTvGyBh0",
+      "source_page": "https://www.youtube.com/watch?v=z31rTvGyBh0",
+      "source_name": "YouTube",
+      "credit": "Uppsala universitet",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "Nobel laureate in physics Saul Perlmutter at the Nobel Lectures in Uppsala 2011, on the Uppsala University channel."
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=QcP1qzvNCBA",
+      "youtube_id": "QcP1qzvNCBA",
+      "source_page": "https://www.youtube.com/watch?v=QcP1qzvNCBA",
+      "source_name": "YouTube",
+      "credit": "Berkeley Lab",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "Saul Perlmutter's Nobel Prize press conference at Berkeley Lab, 4 October 2011, on the Berkeley Lab channel."
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=aR9G_XdGE4w",
+      "youtube_id": "aR9G_XdGE4w",
+      "source_page": "https://www.youtube.com/watch?v=aR9G_XdGE4w",
+      "source_name": "YouTube",
+      "credit": "UC Berkeley",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "A video titled \"Berkeley Prof. Saul Perlmutter's Nobel Morning\", on the UC Berkeley channel."
+    },
+    {
+      "id": "m5",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=4auxi5MypMs",
+      "youtube_id": "4auxi5MypMs",
+      "source_page": "https://www.youtube.com/watch?v=4auxi5MypMs",
+      "source_name": "YouTube",
+      "credit": "Breakthrough",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "A video titled \"What does it mean for the Universe to expand? Saul Perlmutter on dark energy\", on the Breakthrough Prize channel."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

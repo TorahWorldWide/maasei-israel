@@ -54,7 +54,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -273,7 +275,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s5",
@@ -342,7 +346,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -398,7 +405,9 @@
           }
         ]
       ],
-      "media": [],
+      "media": [
+        "m1"
+      ],
       "disagreements": [
         "d1",
         "d2"
@@ -477,7 +486,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s8",
@@ -532,7 +543,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s9",
@@ -597,7 +610,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s10",
@@ -680,7 +695,9 @@
           }
         ]
       ],
-      "media": [],
+      "media": [
+        "m4"
+      ],
       "disagreements": [
         "d3"
       ]
@@ -1484,7 +1501,84 @@
       "date": "2017-06-26"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=AjGLvdst5sY",
+      "youtube_id": "AjGLvdst5sY",
+      "source_page": "https://www.youtube.com/watch?v=AjGLvdst5sY",
+      "source_name": "YouTube",
+      "credit": "CTIA Everything Wireless",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "פול מילגרום בסרטון לציון 30 שנה למכרזי התדרים, מתוך הערוץ CTIA Everything Wireless.",
+      "illustrates": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=V-94y4aj_WY",
+      "youtube_id": "V-94y4aj_WY",
+      "source_page": "https://www.youtube.com/watch?v=V-94y4aj_WY",
+      "source_name": "YouTube",
+      "credit": "CTIA Everything Wireless",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "החלק השלישי בסדרה לציון 30 שנה למכרזי התדרים, בשם \"התכנון שהפך את המכרזים למציאות\", מתוך הערוץ CTIA Everything Wireless.",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=2QLDoqe-Pag",
+      "youtube_id": "2QLDoqe-Pag",
+      "source_page": "https://www.youtube.com/watch?v=2QLDoqe-Pag",
+      "source_name": "YouTube",
+      "credit": "CERGE-EI",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאה של פול מילגרום על \"מכרזי התמריצים בארצות הברית\", 11 באוקטובר 2012, במכון CERGE-EI, מתוך ערוץ המכון.",
+      "illustrates": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=AYabwHsKgLU",
+      "youtube_id": "AYabwHsKgLU",
+      "source_page": "https://www.youtube.com/watch?v=AYabwHsKgLU",
+      "source_name": "YouTube",
+      "credit": "Stanford",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הכלכלנים פול מילגרום ורוברט וילסון מסטנפורד מגיבים לזכייתם בפרס נובל לכלכלה, מתוך ערוץ אוניברסיטת סטנפורד.",
+      "illustrates": [
+        "s10"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

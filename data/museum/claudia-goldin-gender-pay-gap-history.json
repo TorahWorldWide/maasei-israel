@@ -50,7 +50,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולדה",
@@ -649,7 +651,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s10",
@@ -1466,7 +1472,62 @@
       "date": "2014"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=124xdAJGzU4",
+      "youtube_id": "124xdAJGzU4",
+      "source_page": "https://www.youtube.com/watch?v=124xdAJGzU4",
+      "source_name": "YouTube",
+      "credit": "DW News",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "כתבה של דויטשה ולה בשם \"קלודיה גולדין זוכה בפרס נובל לכלכלה על מחקרה על פער השכר המגדרי\", מתוך ערוץ החדשות של דויטשה ולה.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=fBcvnzcaE34",
+      "youtube_id": "fBcvnzcaE34",
+      "source_page": "https://www.youtube.com/watch?v=fBcvnzcaE34",
+      "source_name": "YouTube",
+      "credit": "WCVB Channel 5 Boston",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "כתבת חדשות מקומית מבוסטון בשם \"פרופסורית מהרווארד זוכה בפרס נובל על מחקר פער המגדר\", מתוך ערוץ ערוץ 5 של בוסטון.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=BuwnH-SKEPs",
+      "youtube_id": "BuwnH-SKEPs",
+      "source_page": "https://www.youtube.com/watch?v=BuwnH-SKEPs",
+      "source_name": "YouTube",
+      "credit": "WGN News",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "כתבת חדשות בשם \"פרס נובל לכלכלה לקלודיה גולדין מהרווארד על מחקר פער המגדר במקום העבודה\", מתוך ערוץ החדשות של תחנת הטלוויזיה משיקגו, חדשות דבליו-ג'י-אן.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -62,7 +62,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -334,7 +336,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -469,7 +473,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s7",
@@ -611,7 +618,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s9",
@@ -656,7 +665,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s10",
@@ -725,7 +737,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     }
   ],
   "disagreements": [
@@ -1630,7 +1644,83 @@
       "date": "1990"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=0X2jY8isna8",
+      "youtube_id": "0X2jY8isna8",
+      "source_page": "https://www.youtube.com/watch?v=0X2jY8isna8",
+      "source_name": "YouTube",
+      "credit": "Nobel Prize",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאת הנובל של מייקל רוסבאש, חתן פרס נובל לפיזיולוגיה או לרפואה לשנת 2017, מתוך ערוץ פרס נובל.",
+      "illustrates": [
+        "s6",
+        "s9"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=OMRHxvt_mrQ",
+      "youtube_id": "OMRHxvt_mrQ",
+      "source_page": "https://www.youtube.com/watch?v=OMRHxvt_mrQ",
+      "source_name": "YouTube",
+      "credit": "CanadaGairdnerAwards",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון על מייקל רוסבאש וג'פרי הול כזוכי פרס גרדנר הבינלאומי הקנדי לשנת 2012, מתוך ערוץ פרסי גרדנר.",
+      "illustrates": [
+        "s4",
+        "s9"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=lsEWfCvdVUg",
+      "youtube_id": "lsEWfCvdVUg",
+      "source_page": "https://www.youtube.com/watch?v=lsEWfCvdVUg",
+      "source_name": "YouTube",
+      "credit": "Institute for Advanced Study",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאה של מייקל רוסבאש בשם \"מקצבים יממתיים: עבר, הווה ועתיד\", מתוך ערוץ המכון למחקר מתקדם.",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=1y7c9tWTs9I",
+      "youtube_id": "1y7c9tWTs9I",
+      "source_page": "https://www.youtube.com/watch?v=1y7c9tWTs9I",
+      "source_name": "YouTube",
+      "credit": "Brandeis University",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון של אוניברסיטת ברנדייס על זכייתו של מייקל רוסבאש בפרס נובל לפיזיולוגיה או לרפואה, מתוך ערוץ האוניברסיטה.",
+      "illustrates": [
+        "s10"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -56,7 +56,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -405,7 +407,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -568,7 +573,13 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ]
     },
     {
       "id": "s8",
@@ -1716,7 +1727,100 @@
       "date": "2012"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=i7RQboWYQDk",
+      "youtube_id": "i7RQboWYQDk",
+      "source_page": "https://www.youtube.com/watch?v=i7RQboWYQDk",
+      "source_name": "YouTube",
+      "credit": "Israel Institute for Advanced Studies",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Alvin E. Roth of Stanford University on kidney exchange, from the channel of the Israel Institute for Advanced Studies in Jerusalem.",
+      "illustrates": [
+        "s5",
+        "s7"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=neJ03qxifO4",
+      "youtube_id": "neJ03qxifO4",
+      "source_page": "https://www.youtube.com/watch?v=neJ03qxifO4",
+      "source_name": "YouTube",
+      "credit": "NKDO",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A video titled \"Alvin Roth: Nobel laureate in economics, founder and designer of kidney exchange\", from the NKDO channel.",
+      "illustrates": [
+        "s5",
+        "s7"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=4NbJTcfN6UA",
+      "youtube_id": "4NbJTcfN6UA",
+      "source_page": "https://www.youtube.com/watch?v=4NbJTcfN6UA",
+      "source_name": "YouTube",
+      "credit": "INFORMS",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A webinar with Al Roth titled \"Kidney Exchange: An Operations Perspective\", from the INFORMS channel.",
+      "illustrates": [
+        "s7"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=jwww6d2BwPU",
+      "youtube_id": "jwww6d2BwPU",
+      "source_page": "https://www.youtube.com/watch?v=jwww6d2BwPU",
+      "source_name": "YouTube",
+      "credit": "Stanford Surgery",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Dr. Alvin Roth in a talk titled \"Medical Matching\", from the Stanford Surgery channel.",
+      "illustrates": [
+        "s7"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m5",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=exB1O3pTf7E",
+      "youtube_id": "exB1O3pTf7E",
+      "source_page": "https://www.youtube.com/watch?v=exB1O3pTf7E",
+      "source_name": "YouTube",
+      "credit": "Simons Institute for the Theory of Computing",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A talk titled \"Kidney Exchange: Algorithms and Incentives\", from the Simons Institute for the Theory of Computing channel. The speaker is not named in the title.",
+      "illustrates": [
+        "s7"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

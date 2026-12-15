@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מאמר היסוד",
@@ -201,7 +203,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s3",
@@ -1722,7 +1727,44 @@
       "date": "2026-12-02"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=lAzQWtkPzbI",
+      "youtube_id": "lAzQWtkPzbI",
+      "source_page": "https://www.youtube.com/watch?v=lAzQWtkPzbI",
+      "source_name": "YouTube",
+      "credit": "TED",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": null,
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "caption": "הרצאת טד של עודד שוסיוב בשם \"איך אנחנו רותמים את כוחות העל החבויים של הטבע\", בערוץ טד."
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=kNR_vI0ImDs",
+      "youtube_id": "kNR_vI0ImDs",
+      "source_page": "https://www.youtube.com/watch?v=kNR_vI0ImDs",
+      "source_name": "YouTube",
+      "credit": "TEDx Talks",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": null,
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "caption": "הרצאה של עודד שוסיוב בכנס טדאקס גייטוויי בשם \"חומרים לעתיד: עידן הצמחים\", בערוץ הרצאות טדאקס."
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

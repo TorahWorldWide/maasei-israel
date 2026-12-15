@@ -59,7 +59,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -144,7 +146,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s2",
@@ -344,7 +348,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -522,7 +529,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s7",
@@ -1633,7 +1643,64 @@
    "kind": "blog"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=5-czodld7os",
+   "youtube_id": "5-czodld7os",
+   "source_page": "https://www.youtube.com/watch?v=5-czodld7os",
+   "source_name": "YouTube",
+   "credit": "Hungarikumok Gyűjteménye",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "spoken": null,
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "caption": "An episode titled \"Safe floating\" about David Schwarz from the Hungarian series \"MI, MAGYAROK\" (We, Hungarians), on the Hungarikumok Gyűjteménye (Collection of Hungarikums) channel."
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=R_lebqeoQTo",
+   "youtube_id": "R_lebqeoQTo",
+   "source_page": "https://www.youtube.com/watch?v=R_lebqeoQTo",
+   "source_name": "YouTube",
+   "credit": "Albensis University Press – Nyolcezer",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s4",
+    "s6"
+   ],
+   "spoken": null,
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "caption": "A Hungarian video titled \"Schwarz and the airship\", on the channel of Albensis University Press (Nyolcezer)."
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "role": "related",
+   "url": "https://www.youtube.com/watch?v=DW9eFYgUqCI",
+   "youtube_id": "DW9eFYgUqCI",
+   "source_page": "https://www.youtube.com/watch?v=DW9eFYgUqCI",
+   "source_name": "YouTube",
+   "credit": "TV kalendar | HRT",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s1"
+   ],
+   "spoken": null,
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "caption": "A segment titled \"David Schwarz is born\" from the programme \"TV kalendar\" of Croatian public television (HRT)."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

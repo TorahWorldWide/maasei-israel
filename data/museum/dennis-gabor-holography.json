@@ -51,7 +51,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -627,7 +629,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -1637,7 +1641,26 @@
    "kind": "encyclopedia"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=q3EqpBMmF3Q",
+   "youtube_id": "q3EqpBMmF3Q",
+   "source_page": "https://www.youtube.com/watch?v=q3EqpBMmF3Q",
+   "source_name": "YouTube",
+   "credit": "Imperial College London",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בשם \"רטרוספקטיבה על גאבור: 2000\", מתוך ערוץ אימפריאל קולג' לונדון, המוסד שבו עבד גאבור.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

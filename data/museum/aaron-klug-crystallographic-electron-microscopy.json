@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -674,7 +676,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s9",
@@ -730,7 +734,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s10",
@@ -787,7 +793,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1872,7 +1880,62 @@
    "date": "2018-12-19"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=GlWgoISNgWI",
+   "youtube_id": "GlWgoISNgWI",
+   "source_page": "https://www.youtube.com/watch?v=GlWgoISNgWI",
+   "source_name": "YouTube",
+   "credit": "Nobel Prize",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ראיון עם אהרון קלוג, חתן פרס נובל לכימיה 1982, מתוך ערוץ פרס נובל.",
+   "illustrates": [
+    "s8"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=cgPYdwcH09I",
+   "youtube_id": "cgPYdwcH09I",
+   "source_page": "https://www.youtube.com/watch?v=cgPYdwcH09I",
+   "source_name": "YouTube",
+   "credit": "MRC Laboratory of Molecular Biology",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון בשם \"דייוויד קלוג: אהרון קלוג\", מתוך ערוץ המעבדה לביולוגיה מולקולרית של המועצה הבריטית למחקר רפואי בקיימברידג'.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=oHY_HyjdJIU",
+   "youtube_id": "oHY_HyjdJIU",
+   "source_page": "https://www.youtube.com/watch?v=oHY_HyjdJIU",
+   "source_name": "YouTube",
+   "credit": "Web of Stories - Life Stories of Remarkable People",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "קטע 58 מתוך 120 בסדרת סיפור החיים של אהרון קלוג, בנושא עבודה נוספת ומאמרים על החלבון TF3A, מתוך ערוץ ארכיון העדויות Web of Stories.",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

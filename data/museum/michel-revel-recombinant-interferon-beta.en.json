@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -151,7 +153,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s2",
@@ -434,7 +438,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -586,7 +592,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s10",
@@ -658,7 +666,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   }
  ],
  "disagreements": [
@@ -1591,7 +1601,46 @@
    "date": "2007"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=TzdyrxSybrI",
+   "youtube_id": "TzdyrxSybrI",
+   "source_page": "https://www.youtube.com/watch?v=TzdyrxSybrI",
+   "source_name": "YouTube",
+   "credit": "Weizmann Canada",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s6",
+    "s9"
+   ],
+   "spoken": null,
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "caption": "A video titled \"ReBIF® A New Multiple Sclerosis Treatment\", on the Weizmann Canada channel."
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "related",
+   "url": "https://www.youtube.com/watch?v=pNULRbSWQQ0",
+   "youtube_id": "pNULRbSWQQ0",
+   "source_page": "https://www.youtube.com/watch?v=pNULRbSWQQ0",
+   "source_name": "YouTube",
+   "credit": "The Israel Academy of Sciences and Humanities",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s1",
+    "s10"
+   ],
+   "spoken": null,
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "caption": "An interview with Prof. Michel Revel, a member of the Academy, on the channel of the Israel Academy of Sciences and Humanities."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

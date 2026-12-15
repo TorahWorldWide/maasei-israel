@@ -57,7 +57,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -267,7 +269,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -329,7 +333,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -399,7 +406,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -627,7 +636,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s10",
@@ -1603,7 +1614,64 @@
       "kind": "official"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "youtube_id": "caoDRvR2Jo8",
+      "source_page": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "source_name": "YouTube",
+      "credit": "Stanford University School of Engineering",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Stanford Engineering Hero Martin Hellman on inventing cryptography, from the Stanford University School of Engineering channel.",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "youtube_id": "zTGqP0nxX08",
+      "source_page": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "source_name": "YouTube",
+      "credit": "UPM",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A talk titled \"A Fool's Errand: Inventing Public Key Cryptography\" at DISI 2007, from the UPM channel. The speaker is not named in the title.",
+      "illustrates": [
+        "s4",
+        "s5"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "youtube_id": "Tev3tVzH91s",
+      "source_page": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "source_name": "YouTube",
+      "credit": "Stanford Online",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A Stanford seminar titled \"The Evolution of Public Key Cryptography\", from the Stanford Online channel. The speaker is not named in the title.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

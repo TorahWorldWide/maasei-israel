@@ -57,7 +57,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נוסדה",
@@ -161,7 +163,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -477,7 +481,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s8",
@@ -533,7 +540,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -619,7 +628,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s10",
@@ -654,7 +665,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4",
+    "m5"
+   ]
   }
  ],
  "disagreements": [
@@ -1760,7 +1774,100 @@
    "date": "2018-09-28"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=m3pY9q3yMTI",
+   "youtube_id": "m3pY9q3yMTI",
+   "source_page": "https://www.youtube.com/watch?v=m3pY9q3yMTI",
+   "source_name": "YouTube",
+   "credit": "הטכניון - מכון טכנולוגי לישראל",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של הטכניון בשם \"ניתוחי עמוד שדרה ומוח רובוטיים – מזור רנסנס, טכנולוגיה שנולדה בטכניון\", מתוך ערוץ הטכניון.",
+   "illustrates": [
+    "s1",
+    "s7"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=oQ9XIlZekq0",
+   "youtube_id": "oQ9XIlZekq0",
+   "source_page": "https://www.youtube.com/watch?v=oQ9XIlZekq0",
+   "source_name": "YouTube",
+   "credit": "MazorRobotics",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של חברת מזור רובוטיקה בשם \"ניתוח עמוד שדרה עם מערכת רנסנס של מזור רובוטיקה\", מתוך ערוץ החברה.",
+   "illustrates": [
+    "s7"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=YE3eq3szmxs",
+   "youtube_id": "YE3eq3szmxs",
+   "source_page": "https://www.youtube.com/watch?v=YE3eq3szmxs",
+   "source_name": "YouTube",
+   "credit": "MazorRobotics",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון ההצגה של מערכת מזור X, בשם \"היכרות עם מזור X: פלטפורמה לבטיחות כירורגית\", מתוך ערוץ חברת מזור רובוטיקה.",
+   "illustrates": [
+    "s8"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=R4FmFd2fp3Q",
+   "youtube_id": "R4FmFd2fp3Q",
+   "source_page": "https://www.youtube.com/watch?v=R4FmFd2fp3Q",
+   "source_name": "YouTube",
+   "credit": "Medtronic Neurosurgery",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מדטרוניק נוירוכירורגיה בשם \"מערכת מזור X: תנועת זרוע ההכוונה הרובוטית\", מתוך ערוץ מדטרוניק.",
+   "illustrates": [
+    "s9",
+    "s10"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m5",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=n4-Cxe9m4w0",
+   "youtube_id": "n4-Cxe9m4w0",
+   "source_page": "https://www.youtube.com/watch?v=n4-Cxe9m4w0",
+   "source_name": "YouTube",
+   "credit": "Corewell Health in Southeast Michigan",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של מערכת הבריאות האמריקנית קורוול הלת' (מישיגן) בשם \"ניתוח עמוד שדרה רובוטי עם מזור X\", מתוך ערוץ בית החולים.",
+   "illustrates": [
+    "s10"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

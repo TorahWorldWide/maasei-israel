@@ -56,7 +56,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Founders",
@@ -414,7 +416,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s5",
@@ -480,7 +486,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s6",
@@ -537,7 +545,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s7",
@@ -593,7 +603,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s8",
@@ -657,7 +669,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1581,7 +1595,83 @@
       "kind": "official"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=vmdtBVroGII",
+      "youtube_id": "vmdtBVroGII",
+      "source_page": "https://www.youtube.com/watch?v=vmdtBVroGII",
+      "source_name": "YouTube",
+      "credit": "רשות החדשנות",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A video titled \"Open Sesame\" about Sesame Enable's phone, from the Israel Innovation Authority channel.",
+      "illustrates": [
+        "s4",
+        "s7",
+        "s8"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=XR2JZFVqBto",
+      "youtube_id": "XR2JZFVqBto",
+      "source_page": "https://www.youtube.com/watch?v=XR2JZFVqBto",
+      "source_name": "YouTube",
+      "credit": "euronews (deutsch)",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A German-language euronews report on controlling a smartphone without touch using the Sesame software, from the euronews German channel.",
+      "illustrates": [
+        "s4"
+      ],
+      "spoken": "de"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=wpUWB9iEHSY",
+      "youtube_id": "wpUWB9iEHSY",
+      "source_page": "https://www.youtube.com/watch?v=wpUWB9iEHSY",
+      "source_name": "YouTube",
+      "credit": "The Wall Street Journal",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A Wall Street Journal video titled \"Touch-Free Smartphone Gives Freedom to Disabled\", from the newspaper's channel.",
+      "illustrates": [
+        "s4",
+        "s6"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=WOToodYURS8",
+      "youtube_id": "WOToodYURS8",
+      "source_page": "https://www.youtube.com/watch?v=WOToodYURS8",
+      "source_name": "YouTube",
+      "credit": "Sesame Enable",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A preview of Sesame's Indiegogo campaign video, from the Sesame Enable company channel.",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -50,7 +50,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Born",
@@ -649,7 +651,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s10",
@@ -1466,7 +1472,62 @@
       "date": "2014"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=124xdAJGzU4",
+      "youtube_id": "124xdAJGzU4",
+      "source_page": "https://www.youtube.com/watch?v=124xdAJGzU4",
+      "source_name": "YouTube",
+      "credit": "DW News",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A DW report titled \"Claudia Goldin wins Nobel economics prize for work on gender pay gap | DW Business\", from the DW News channel.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=fBcvnzcaE34",
+      "youtube_id": "fBcvnzcaE34",
+      "source_page": "https://www.youtube.com/watch?v=fBcvnzcaE34",
+      "source_name": "YouTube",
+      "credit": "WCVB Channel 5 Boston",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A Boston local news report titled \"Harvard professor wins Nobel Prize for gender gap research\", from the WCVB Channel 5 Boston channel.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=BuwnH-SKEPs",
+      "youtube_id": "BuwnH-SKEPs",
+      "source_page": "https://www.youtube.com/watch?v=BuwnH-SKEPs",
+      "source_name": "YouTube",
+      "credit": "WGN News",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A news report titled \"Nobel economics prize goes to Harvard's Claudia Goldin for research on the workplace gender gap\", from the WGN News channel.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

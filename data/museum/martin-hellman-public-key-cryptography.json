@@ -57,7 +57,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נולד",
@@ -267,7 +269,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -329,7 +333,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -399,7 +406,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -627,7 +636,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s10",
@@ -1603,7 +1614,64 @@
       "kind": "official"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "youtube_id": "caoDRvR2Jo8",
+      "source_page": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "source_name": "YouTube",
+      "credit": "Stanford University School of Engineering",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "מרטין הלמן, מ\"גיבורי ההנדסה\" של סטנפורד, מספר על המצאת ההצפנה, מתוך ערוץ בית הספר להנדסה של אוניברסיטת סטנפורד.",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "youtube_id": "zTGqP0nxX08",
+      "source_page": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "source_name": "YouTube",
+      "credit": "UPM",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאה בשם \"משימת שוטים: המצאת ההצפנה במפתח ציבורי\" בכנס DISI 2007, מתוך ערוץ UPM. שם המרצה אינו מופיע בכותרת.",
+      "illustrates": [
+        "s4",
+        "s5"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "youtube_id": "Tev3tVzH91s",
+      "source_page": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "source_name": "YouTube",
+      "credit": "Stanford Online",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סמינר של סטנפורד בשם \"התפתחות ההצפנה במפתח ציבורי\", מתוך ערוץ Stanford Online. שם המרצה אינו מופיע בכותרת.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": "en"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

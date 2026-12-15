@@ -48,7 +48,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מייסדים",
@@ -311,7 +313,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -657,7 +661,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1618,7 +1624,27 @@
       "date": ""
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=7FjRkk2ade0",
+      "youtube_id": "7FjRkk2ade0",
+      "source_page": "https://www.youtube.com/watch?v=7FjRkk2ade0",
+      "source_name": "YouTube",
+      "credit": "HomeBiogas",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סרטון הסבר של חברת הום ביוגז בשם \"שיעור קצר: איך הום ביוגז עובדת\", מתוך ערוץ החברה.",
+      "illustrates": [
+        "s3",
+        "s8"
+      ],
+      "spoken": null
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

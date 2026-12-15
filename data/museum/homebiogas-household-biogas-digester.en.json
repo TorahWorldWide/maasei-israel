@@ -48,7 +48,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Founders",
@@ -311,7 +313,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -657,7 +661,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     }
   ],
   "disagreements": [
@@ -1618,7 +1624,27 @@
       "date": ""
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=7FjRkk2ade0",
+      "youtube_id": "7FjRkk2ade0",
+      "source_page": "https://www.youtube.com/watch?v=7FjRkk2ade0",
+      "source_name": "YouTube",
+      "credit": "HomeBiogas",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A HomeBiogas explainer titled \"A Quick Lesson: How HomeBiogas Works\", from the company's channel.",
+      "illustrates": [
+        "s3",
+        "s8"
+      ],
+      "spoken": null
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

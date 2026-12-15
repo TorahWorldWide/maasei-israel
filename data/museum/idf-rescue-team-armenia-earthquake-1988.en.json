@@ -49,7 +49,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Quake",
@@ -226,7 +228,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s3",
@@ -281,7 +285,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s4",
@@ -1603,7 +1609,27 @@
    "date": "1988-12-19"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=DYwGWIiq6nY",
+   "youtube_id": "DYwGWIiq6nY",
+   "source_page": "https://www.youtube.com/watch?v=DYwGWIiq6nY",
+   "source_name": "YouTube",
+   "credit": "Israel Defense Forces",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about the 1988 IDF humanitarian aid delegation to Armenia, from the official Israel Defense Forces channel.",
+   "illustrates": [
+    "s2",
+    "s3"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

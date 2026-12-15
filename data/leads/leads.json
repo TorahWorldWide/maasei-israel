@@ -996,7 +996,7 @@
    "deed_en": "Richard Axel, with Linda Buck, discovered the large gene family of odorant receptors and how the sense of smell is organized, sharing the 2004 Nobel Prize in Medicine.",
    "source": "https://nobelprize.org/prizes/medicine/2004/axel/biographical",
    "found_in": "Jewish/top-prize laureates (nobelprize.org, Lasker, Wolf, Turing)",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין דף על ריצ'רד אקסל או על קולטני הריח; לינדה באק מוזכרת רק בכיתוב תמונה בדף צ'חנובר-הרשקו.",
    "closest": "",
    "found": "2026-12-15",
@@ -1004,8 +1004,13 @@
     {
      "at": "2026-12-15T08:49:32Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T11:07:07Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "richard-axel-odorant-receptor-genes"
   },
   {
    "id": "L0055",
@@ -1492,10 +1497,16 @@
    "deed_en": "Ariel Beery and David Levitz founded MobileODT, a smartphone colposcope with light and AI to screen for cervical cancer, used in 29 countries including Kenya, India and Cambodia.",
    "source": "https://www.timesofisrael.com/beyond-the-pap-smear-startup-uses-phone-light-and-ai-to-detect-cervical-cancer/",
    "found_in": "Israel21c 'top 12 Israeli medical advances'",
-   "status": "new",
+   "status": "in-research",
    "reason": "מובייל או-די-טי לא מופיעה באתר או ברשימה; ההתאמות הן מילים כלליות כמו מערכת או סריקה.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0079",
@@ -1505,10 +1516,16 @@
    "deed_en": "Dedi Gilad and Ofer Tzadik founded TytoCare, a handheld home device that lets a doctor examine throat, ears, lungs and heart remotely.",
    "source": "https://innovationisrael.org.il/en/article/doctor-iot/",
    "found_in": "Israel21c 'top 12 Israeli medical advances'; Israel Innovation Authority",
-   "status": "new",
+   "status": "in-research",
    "reason": "טייטוקר לא מופיעה באתר או ברשימה; רפואה מרחוק מוזכרת רק בדף בית החולים השדה באוקראינה, מעשה אחר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0080",
@@ -1518,10 +1535,16 @@
    "deed_en": "StemRad, founded after Fukushima by Oren Milstein, co-developed with Lockheed Martin AstroRad, a vest shielding vital organs from radiation, flown on NASA's Artemis I.",
    "source": "https://www.timesofisrael.com/israels-stemrad-gears-up-for-major-demo-of-anti-radiation-suit-on-nasas-artemis-i/",
    "found_in": "Peres Center Israeli Innovation Center startup showcase (via Israel21c)",
-   "status": "new",
+   "status": "in-research",
    "reason": "סטמרד ואפוד הקרינה לא מופיעים באתר; ססר מילשטיין באתר הוא אדם אחר עם מעשה אחר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:28Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0081",
@@ -1531,10 +1554,16 @@
    "deed_en": "BioBee of Kibbutz Sde Eliyahu breeds predatory insects and pollinators so farmers can control pests without chemical pesticides.",
    "source": "https://www.timesofisrael.com/got-a-pest-problem-buy-some-more-bugs-instead-of-poison/",
    "found_in": "Israel MFA Innovative Israel / Israel21c agriculture",
-   "status": "new",
+   "status": "in-research",
    "reason": "ביו-בי לא מופיעה באתר או ברשימה; ביווייז ושק הדגן של נברו הם מעשים אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0082",
@@ -1544,10 +1573,16 @@
    "deed_en": "Abraham Zangen co-invented deep transcranial magnetic stimulation, an electromagnet helmet reaching deep brain regions, and Jerusalem's Brainsway brought it to treat resistant depression.",
    "source": "https://spectrum.ieee.org/biomedical/devices/electromagnetic-depression-treatment-nears-approval",
    "found_in": "IEEE Spectrum; NIH tech-transfer case study",
-   "status": "new",
+   "status": "in-research",
    "reason": "ברייןסוויי וגירוי מגנטי עמוק לא מופיעים באתר; אלאוס וטיפול CBT של בק הם מעשים אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0083",
@@ -1557,10 +1592,16 @@
    "deed_en": "Lauren Guy, who studied detecting water on other planets, co-founded Utilis, which pinpoints underground water-main leaks from satellite microwave images.",
    "source": "https://archive.israel21c.org/spotting-water-leaks-by-satellite/",
    "found_in": "Israel21c water technology",
-   "status": "new",
+   "status": "in-research",
    "reason": "יוטיליס ואיתור דליפות מלוויין לא מופיעים באתר או ברשימה; ההתאמות הן דפי סיוע אסונות לא קשורים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0084",
@@ -1570,10 +1611,16 @@
    "deed_en": "The Reut Institute and ROI Community launched Tikkun Olam Makers, make-a-thons where makers build free open-source assistive solutions for people with disabilities.",
    "source": "https://archive.israel21c.org/make-a-thon-harnesses-technology-for-people-with-disabilities/",
    "found_in": "Israel21c accessibility",
-   "status": "new",
+   "status": "in-research",
    "reason": "תיקון עולם מייקרס לא מופיע באתר או ברשימה; בית איזי שפירא וווייסאיט הם ארגונים ומעשים אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0085",
@@ -1583,10 +1630,16 @@
    "deed_en": "Former Israeli water commissioner Uri Shani invented N-Drip, gravity-powered micro-irrigation needing no energy or filtration that cuts water use by half in field crops.",
    "source": "https://archive.israel21c.org/?p=115144",
    "found_in": "Israel21c agriculture/water",
-   "status": "new",
+   "status": "in-research",
    "reason": "אן-דריפ של אורי שני לא מופיעה באתר או ברשימה; נטפים, קרופ-אקס ודניאל הלל (L0008) הם מעשים אחרים.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0086",
@@ -1596,10 +1649,16 @@
    "deed_en": "Israeli company Bonus BioGroup grew human bone in the lab from patients' own fat cells and transplanted it into the jaws of 11 people.",
    "source": "https://www.timesofisrael.com/israeli-company-performs-first-transplant-of-lab-grown-bones/",
    "found_in": "Israel21c / Israel MFA",
-   "status": "new",
+   "status": "in-research",
    "reason": "בונוס ביוגרופ ועצם מגודלת במעבדה לא מופיעות באתר או ברשימה.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0087",
@@ -1609,10 +1668,16 @@
    "deed_en": "Oren Ezer's Electreon built roads that wirelessly charge electric vehicles while driving using coils under the asphalt, installed on a Tel Aviv bus route.",
    "source": "https://www.scientificamerican.com/article/israel-tests-wireless-charging-roads-for-electric-vehicles/",
    "found_in": "Peres Center Israeli Innovation Center startup showcase (via Israel21c)",
-   "status": "new",
+   "status": "in-research",
    "reason": "לא נמצא באתר, בקטלוג או ברשימה; ההתאמה לעזר מציון היא רק בגלל המילה 'עזר' ואין קשר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T10:30:29Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0088",

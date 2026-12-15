@@ -9,7 +9,8 @@
   {
    "text": "Syqe Medical is an Israeli company whose development center is in Jaffa and whose inhaler is manufactured in Tiberias.",
    "claims": [
-    "c11"
+    "c12",
+    "c13"
    ]
   },
   {
@@ -20,7 +21,7 @@
    ]
   },
   {
-   "text": "Syqe developed an inhaler that precisely turns small doses of the cannabis plant into an aerosol, with automatic thermal and flow controllers.",
+   "text": "Syqe developed an inhaler that precisely turns multiple doses of the cannabis plant into an aerosol, with automatic thermal and flow controllers.",
    "claims": [
     "c14",
     "c15"
@@ -35,7 +36,7 @@
    ]
   },
   {
-   "text": "According to Walla, the inhaler is approved for use by the Israeli Ministry of Health, and the company also received a medical device approval from the health authorities in Canada.",
+   "text": "According to Walla, in 2021 the inhaler was approved for use by the Israeli Ministry of Health, and the company had also received a medical device approval from the health authorities in Canada.",
    "claims": [
     "c72",
     "c12"
@@ -57,7 +58,7 @@
    "label": "The company",
    "value": "Syqe Medical, an Israeli company",
    "claims": [
-    "c11"
+    "c12"
    ]
   },
   {
@@ -71,7 +72,7 @@
    "label": "Where",
    "value": "Development in Jaffa, manufacturing in Tiberias",
    "claims": [
-    "c11"
+    "c13"
    ]
   },
   {
@@ -83,17 +84,18 @@
   },
   {
    "label": "Patients followed",
-   "value": "215",
+   "value": "215 in a follow-up study, as of October 2020",
    "claims": [
     "c42"
    ]
   },
   {
    "label": "Approvals",
-   "value": "Israeli Ministry of Health, Canada",
+   "value": "Israeli Ministry of Health, Canada, as of 2021",
    "claims": [
     "c57",
-    "c12"
+    "c12",
+    "c72"
    ]
   }
  ],
@@ -203,7 +205,7 @@
      {
       "text": "Its development center is in Jaffa, and the inhaler and cartridges are manufactured in Tiberias.",
       "claims": [
-       "c11"
+       "c13"
       ]
      }
     ],
@@ -452,7 +454,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to the pilot study article, a home version of the inhaler was approved by the Ministry of Health and is in use in Israel.",
+      "text": "According to the 2019 pilot study article, a home version of the inhaler had been approved by the Ministry of Health and was then in use in Israel.",
       "claims": [
        "c57"
       ]
@@ -501,7 +503,7 @@
    "paragraphs": [
     [
      {
-      "text": "Roni Goldenberg, a patient, said that before cannabis she consumed opiates at the highest level, until she had to stop.",
+      "text": "According to a sponsored article on behalf of Syqe on Ynet, Roni Goldenberg, a patient, said that before cannabis she consumed opiates at the highest level, until she had to stop.",
       "claims": [
        "c62"
       ]
@@ -742,7 +744,7 @@
   },
   {
    "id": "c14",
-   "text": "המשאף של סייקי מיועד להפיכת מנות מרובות של צמח גולמי גרוע לאירוסול בדיוק.",
+   "text": "המשאף של סייקי מיועד להפיכת מנות מרובות של צמח גולמי גרוס לאירוסול בדיוק.",
    "source": "src2",
    "quote": "designed to precisely aerosolize multiple doses of granulated raw plants",
    "status": "confirmed",
@@ -798,9 +800,9 @@
   },
   {
    "id": "c13",
-   "text": "לפי כלכליסט, סאיקי מדיקל נוסדה ב-2011 ומרכז המחקר והפיתוח שלה נמצא ביפו.",
+   "text": "לפי כלכליסט, סאיקי מדיקל נוסדה ב-2011, מרכז המחקר והפיתוח שלה נמצא ביפו והמשאף והמחסניות מיוצרים בטבריה.",
    "source": "src4",
-   "quote": "סאיקי מדיקל נוסדה ב- 2011, מרכז המחקר והפיתוח של החברה נמצא ביפו",
+   "quote": "סאיקי מדיקל נוסדה ב- 2011, מרכז המחקר והפיתוח של החברה נמצא ביפו וייצור המשאף והמחסניות נעשה בטבריה.",
    "status": "confirmed",
    "locator": "שורה 131"
   },
@@ -1353,9 +1355,9 @@
  "sources": [
   {
    "id": "src1",
-   "label": "Ynet, article on Syqe Medical and the inhaler",
+   "label": "Ynet, paid sponsored content on behalf of Syqe about the inhaler",
    "url": "https://www.ynet.co.il/article/hknmb0q0f",
-   "kind": "press"
+   "kind": "sponsored"
   },
   {
    "id": "src2",
@@ -1395,7 +1397,7 @@
   },
   {
    "id": "src8",
-   "label": "Calcalist, article on the inhaler and the Canadian regulator's approval",
+   "label": "Calcalist, Teva Israel to market Syqe Medical's cannabis inhalers, 2016",
    "url": "https://www.calcalist.co.il/articles/0,7340,L-3702713,00.html",
    "kind": "press"
   },
@@ -1783,9 +1785,17 @@
    "deleted_sentences": 7,
    "first_round_confirmed": 84,
    "first_round_contradicted": 4,
-   "first_round_unverifiable": 6
+   "first_round_unverifiable": 6,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 1
+  }
  },
  "meta": {
   "run": "syqe-medical-cannabis-inhaler",
@@ -1823,7 +1833,7 @@
    "c11": "Syqe is an Israeli company, whose development center is located in Jaffa and the manufacturing of the inhaler and cartridges is done in Tiberias.",
    "c72": "The inhaler is approved for use by the Ministry of Health in Israel",
    "c12": "Israel's Syqe Medical received a combined Medical Device License (MDL) approval from the Canadian health authorities",
-   "c13": "Syqe Medical was founded in 2011, the company's research and development center is located in Jaffa",
+   "c13": "Syqe Medical was founded in 2011, the company's research and development center is located in Jaffa and the manufacturing of the inhaler and cartridges is done in Tiberias.",
    "c10": "Today, there are close to 110 thousand medical cannabis license holders in Israel, more than 80% of them consume it through flowers by smoking or vaporizing.",
    "c4": "In the absence of precise dosing, it has not been possible until now to regard medical cannabis as a proper treatment",
    "c6": "The first thing that troubled us is that people take cannabis in the form of smoking. As physicians, it is hard for us to recommend that patients smoke",

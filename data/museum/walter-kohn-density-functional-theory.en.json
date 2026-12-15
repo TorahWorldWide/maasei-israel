@@ -71,7 +71,7 @@
   },
   {
    "label": "Institute",
-   "value": "Founding director, Institute for Theoretical Physics, Santa Barbara",
+   "value": "Founding director from 1979, Institute for Theoretical Physics, Santa Barbara",
    "claims": [
     "c49"
    ]
@@ -268,7 +268,6 @@
      {
       "text": "According to the National Academy of Sciences memoir, Carnegie Tech offered him a post starting in the fall of 1950, but he delayed the move to Pittsburgh and in January 1951 took his family to the Niels Bohr Institute in Copenhagen, staying until the summer of 1952.",
       "claims": [
-       "c52",
        "c-aud-20261127-1"
       ]
      },
@@ -479,13 +478,13 @@
     ],
     [
      {
-      "text": "According to the University of Toronto, Kohn was one of five Nobel laureates who studied there.",
+      "text": "According to the University of Toronto, as of 2016 Kohn was one of five Nobel laureates who studied there.",
       "claims": [
        "c69"
       ]
      },
      {
-      "text": "According to the University of California, Santa Barbara, he was the first of its six Nobel laureates since 1998.",
+      "text": "According to the University of California, Santa Barbara, that same year he was the first of its six Nobel laureates since 1998.",
       "claims": [
        "c70"
       ]
@@ -594,14 +593,6 @@
        "c3"
       ]
      }
-    ],
-    [
-     {
-      "text": "Physics Today: in 1979, as founding director of the Institute for Theoretical Physics",
-      "claims": [
-       "c49"
-      ]
-     }
     ]
    ],
    "media": [
@@ -630,7 +621,7 @@
       ]
      },
      {
-      "text": "According to Physics Today, this effort has so far been unsuccessful.",
+      "text": "According to Physics Today, as of 2016 this effort had not succeeded.",
       "claims": [
        "c60"
       ]
@@ -674,6 +665,24 @@
      "says": "Hohenberg, in Physics Today: the paper by him and Kohn is the second most cited",
      "claims": [
       "c72"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-1",
+   "question": "When was Kohn at the Niels Bohr Institute in Copenhagen?",
+   "versions": [
+    {
+     "says": "National Academy of Sciences biographical memoir: from January 1951 to the summer of 1952",
+     "claims": [
+      "c-aud-20261127-1"
+     ]
+    },
+    {
+     "says": "ChemistryViews: a postdoctoral fellowship at the institute in 1950",
+     "claims": [
+      "c52"
      ]
     }
    ]
@@ -1574,14 +1583,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-21T23:21:18Z",
   "counts": {
-   "confirmed": 86,
+   "confirmed": 85,
    "not_confirmed": 0,
    "deleted_sentences": 3,
    "first_round_confirmed": 87,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 7
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 7,
+   "false": 0,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "walter-kohn-density-functional-theory",

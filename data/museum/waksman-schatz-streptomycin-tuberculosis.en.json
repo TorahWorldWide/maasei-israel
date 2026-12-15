@@ -395,7 +395,8 @@
      {
       "text": "In the award presentation speech, Arvid Wallgren said that penicillin was discovered largely by chance, whereas streptomycin was developed through the systematic work of a large group of scientists.",
       "claims": [
-       "c56"
+       "c56",
+       "c-fix-1"
       ]
      }
     ],
@@ -421,7 +422,7 @@
       ]
      },
      {
-      "text": "According to the Odessa Journal, today more than 70% of antibiotics are produced from Actinomycetales.",
+      "text": "According to the Odessa Journal, as of 2021 more than 70% of antibiotics were produced from Actinomycetales.",
       "claims": [
        "c64"
       ]
@@ -978,7 +979,7 @@
   },
   {
    "id": "c64",
-   "text": "לפי יומן אודסה, היום יותר מ-70% מהאנטיביוטיקות מיוצרות מאקטינומיצטלס, חיידקים שואקסמן גילה באדמה.",
+   "text": "לפי יומן אודסה, נכון ל-2021 יותר מ-70% מהאנטיביוטיקות מיוצרות מאקטינומיצטלס, חיידקים שואקסמן גילה באדמה.",
    "source": "src8",
    "quote": "By the way, today more than 70% of antibiotics are produced just from Actinomycetales",
    "status": "confirmed",
@@ -1143,6 +1144,13 @@
    "quote": "Selman Abraham Waksman was born in Priluka, Russia, on July 22, 1888.",
    "status": "confirmed",
    "locator": "שורה 18"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "In the award presentation speech, Arvid Wallgren said that penicillin was discovered largely by chance, whereas streptomycin was developed through the systematic work of a large group of scientists.",
+   "source": "src-fix-1",
+   "quote": "In contrast to the discovery of penicillin by Professor Fleming which was largely due to a matter of chance, the isolation of streptomycin has been the result of a long-term, systematic and assiduous research by a large group of workers.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1178,9 +1186,9 @@
   },
   {
    "id": "src7",
-   "label": "San Diego Jewish World",
+   "label": "San Diego Jewish World, guest column by outside writer Alex Gordon (contributed, blog-style piece, not a news report)",
    "url": "https://www.sdjewishworld.com/?p=187039",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src8",
@@ -1198,6 +1206,12 @@
    "id": "src10",
    "label": "Rutgers University Libraries, Special Collections – Selman A. Waksman papers finding aid",
    "url": "https://archives.libraries.rutgers.edu/repositories/3/resources/610",
+   "kind": "official"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Nobel Prize Outreach, Award ceremony speech, Nobel Prize in Physiology or Medicine 1952, by Professor A. Wallgren",
+   "url": "https://www.nobelprize.org/prizes/medicine/1952/ceremony-speech/",
    "kind": "official"
   }
  ],
@@ -1694,9 +1708,17 @@
    "deleted_sentences": 3,
    "first_round_confirmed": 83,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "waksman-schatz-streptomycin-tuberculosis",

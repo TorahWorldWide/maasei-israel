@@ -62,7 +62,7 @@
   },
   {
    "label": "Where",
-   "value": "Israel, with a subsidiary in the United States",
+   "value": "Israel, with a subsidiary in the United States (as of 2021)",
    "claims": [
     "c29",
     "c30"
@@ -327,7 +327,7 @@
       ]
      },
      {
-      "text": "According to the company, the engine also recognizes syllables, cadence of speech, breathing pauses and non-verbal sounds, in any language.",
+      "text": "According to the company, the engine also recognizes utterances, cadence of speech, breathing pauses and non-verbal sounds, in any language.",
       "claims": [
        "c38"
       ]
@@ -496,7 +496,7 @@
       ]
      },
      {
-      "text": "The company's CEO, Allison Pace, said it was a milestone in the evolution of the technology and the business.",
+      "text": "The company's CEO, Alyson Pace, said it was a milestone in the evolution of the technology and the business.",
       "claims": [
        "c77"
       ]
@@ -974,7 +974,7 @@
   },
   {
    "id": "c38",
-   "text": "לפי החברה, המנוע מזהה גם דיבור לא טיפוסי וגם הברות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
+   "text": "לפי החברה, המנוע מזהה גם דיבור לא טיפוסי וגם אמירות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
    "source": "src5",
    "quote": "can recognize not only atypical speech, but also speech patterns including utterances, cadence of speech, breathing pauses and non-verbal sounds, in any language",
    "status": "confirmed",
@@ -1288,7 +1288,7 @@
   },
   {
    "id": "src2",
-   "label": "Technion UK, 30.7.2021",
+   "label": "Technion UK, Technion press release, 30.7.2021",
    "url": "https://technionuk.org/?p=6559",
    "kind": "organisation"
   },
@@ -1336,9 +1336,9 @@
   },
   {
    "id": "src10",
-   "label": "Assistive Technology Society",
+   "label": "American Technion Society, a Technion fundraising site, reprint of a NoCamels article, 2024",
    "url": "https://ats.org/ats-news/voice-tech-for-those-with-speech-disabilities/",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src11",
@@ -1523,9 +1523,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 80,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 4
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "voiceitt-speech-communication-app",

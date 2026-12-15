@@ -553,7 +553,7 @@
     ],
     [
      {
-      "text": "According to ISRAEL21c, Yael Alter is the CEO, and Dr. Shlomit Fedida-Metula is the chief scientist.",
+      "text": "A 2023 ISRAEL21c article names Yael Alter as CEO and Dr. Shlomit Fedida-Metula as chief scientist.",
       "claims": [
        "c28"
       ]
@@ -1456,9 +1456,9 @@
   },
   {
    "id": "src10",
-   "label": "Van Trump Report, 24.9.2024",
+   "label": "The Van Trump Report, subscription farm newsletter (unsigned blog-style post), 24.9.2024",
    "url": "https://www.vantrumpreport.com/2024/09/24/soos-technology-tackling-a-problem-many-dont-know-about/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src11",
@@ -1726,9 +1726,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 90,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 1,
+   "deferred": 2,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "soos-saving-male-chicks-egg-industry",

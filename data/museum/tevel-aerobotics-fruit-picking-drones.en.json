@@ -7,11 +7,12 @@
  "title": "Yaniv Maor and Tevel built flying robots that pick fruit in orchards that lack pickers",
  "trailer": [
   {
-   "text": "Yaniv Maor is a computer engineer and tech executive with experience in machine vision, and he is the founder and CEO of Tevel.",
+   "text": "Yaniv Maor is a computer engineer and tech executive with experience in machine vision, and he is a co-founder and CEO of Tevel.",
    "claims": [
     "c51",
     "c41",
-    "c18"
+    "c18",
+    "c20"
    ]
   },
   {
@@ -22,9 +23,11 @@
    ]
   },
   {
-   "text": "According to AgFunder News, engineer Yaniv Maor founded it in 2016 to solve the labor shortage in fruit farming.",
+   "text": "According to AgFunder News, engineer Yaniv Maor founded it in 2016 together with Oz Desheh, to solve the labor shortage in fruit farming.",
    "claims": [
-    "c51"
+    "c51",
+    "c57",
+    "c20"
    ]
   },
   {
@@ -60,10 +63,11 @@
  ],
  "glance": [
   {
-   "label": "Founder",
-   "value": "Yaniv Maor",
+   "label": "Founders",
+   "value": "Yaniv Maor and Oz Desheh",
    "claims": [
-    "c51"
+    "c51",
+    "c20"
    ]
   },
   {
@@ -91,7 +95,7 @@
   },
   {
    "label": "Collaborations",
-   "value": "About 20 in the US and Europe, according to ISRAEL21c",
+   "value": "About 20 in the US and Europe, according to ISRAEL21c, as of 2022",
    "claims": [
     "c38"
    ]
@@ -112,7 +116,7 @@
    "paragraphs": [
     [
      {
-      "text": "According to the World Bank, only about one percent of all workers in Israel are employed in agriculture.",
+      "text": "According to World Bank figures cited in 2019, only about one percent of all workers in Israel were employed in agriculture.",
       "claims": [
        "c1"
       ]
@@ -158,7 +162,7 @@
       ]
      },
      {
-      "text": "According to ISRAEL21c, more than 10% of the world's fruit is not harvested today.",
+      "text": "According to ISRAEL21c, as of 2022 more than 10% of the world's fruit was not harvested.",
       "claims": [
        "c27"
       ]
@@ -399,7 +403,7 @@
       ]
      },
      {
-      "text": "According to ISRAEL21c, the company has about 20 collaborations in the US and Europe, including in Italy and California.",
+      "text": "According to ISRAEL21c, in 2022 the company had about 20 collaborations in the US and Europe, including in Italy and California.",
       "claims": [
        "c38"
       ]
@@ -407,13 +411,13 @@
     ],
     [
      {
-      "text": "According to Calcalist, most of Tevel's orders come from customers in North America and Europe, and there are also orders from China, Japan, South Korea and Brazil.",
+      "text": "According to Calcalist, in 2020 most of Tevel's orders came from customers in North America and Europe, and there were also orders from China, Japan, South Korea and Brazil.",
       "claims": [
        "c19"
       ]
      },
      {
-      "text": "Maor said that in that year Tevel had about 20 robots, and that hundreds of units were planned for the following year.",
+      "text": "In a 2022 interview, Maor said that Tevel had about 20 robots that year, and that hundreds of units were planned for the following year.",
       "claims": [
        "c61"
       ]
@@ -481,7 +485,7 @@
    "paragraphs": [
     [
      {
-      "text": "The company is led by founder and CEO Yaniv Maor and chairman Eyal Desheh.",
+      "text": "In 2020 the company was led by founder and CEO Yaniv Maor and chairman Eyal Desheh.",
       "claims": [
        "c18"
       ]
@@ -1882,7 +1886,7 @@
    "credit": "Kgbo",
    "licence": "CC BY-SA 4.0",
    "hosting": "hotlink",
-   "caption": "British backpackers pick apples in an orchard with a tractor and a crate trailer, Plerba, Queensland, 2017",
+   "caption": "British backpackers pick apples in an orchard with a tractor and a crate trailer, Fleurbaix, Queensland, 2017",
    "illustrates": [],
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "date": "2017-04-25",
@@ -1917,9 +1921,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 93,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 10
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 10,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "tevel-aerobotics-fruit-picking-drones",

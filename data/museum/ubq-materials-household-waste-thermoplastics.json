@@ -28,7 +28,6 @@
   {
    "text": "לפי מרצדס-בנץ, ב-2022 הודיעה החברה שבסדרת פיילוט יותקנו במכוניות החשמליות EQS ו-EQE תעלות כבלים מהחומר הזה.",
    "claims": [
-    "c21",
     "c-aud-20261127-2"
    ]
   },
@@ -78,14 +77,14 @@
   },
   {
    "label": "גיוס",
-   "value": "250 מיליון דולר, לפי גלובס",
+   "value": "250 מיליון דולר נכון ל-2024, לפי גלובס",
    "claims": [
     "c11"
    ]
   },
   {
    "label": "הכרה",
-   "value": "רשימת ההמצאות הטובות של טיים, 2023",
+   "value": "רשימת ההמצאות הטובות של טיים, 2023, לפי UBQ",
    "claims": [
     "c88"
    ]
@@ -99,7 +98,7 @@
    "paragraphs": [
     [
      {
-      "text": "לפי ה-OECD, בישראל כ-80% מהפסולת העירונית מגיעים להטמנה, ורק כ-20% מושבים.",
+      "text": "לפי ה-OECD, נכון ל-2023 כ-80% מהפסולת העירונית בישראל מגיעים להטמנה ורק כ-20% מושבים, אך גלובס כתב ב-2024 שיותר מ-90% מהאשפה מוטמנים ולא ממוחזרים.",
       "claims": [
        "c1",
        "c-aud-20261127-1"
@@ -312,16 +311,17 @@
      {
       "text": "לפי מרצדס-בנץ, ב-2022 הודיעה החברה שבסדרת פיילוט יותקנו במכוניות החשמליות EQS ו-EQE תעלות כבלים מהחומר של UBQ.",
       "claims": [
-       "c21",
        "c-aud-20261127-3"
       ]
      }
     ],
     [
      {
-      "text": "לפי ג'רוזלם פוסט, UBQ התקשרה עם ארקוס דוראדוס, זכיינית מקדונלד'ס הגדולה בעולם, שיש לה 2,200 מסעדות.",
+      "text": "לפי Recycling Today, UBQ החלה שותפות עם ארקוס דוראדוס, ש-UBQ מכנה אותה זכיינית מקדונלד'ס העצמאית הגדולה בעולם, ושנכון למועד הכתבה הפעילה יותר מ-2,200 מסעדות.",
       "claims": [
-       "c59"
+       "c-fix-1",
+       "c-fix-2",
+       "c-fix-3"
       ]
      },
      {
@@ -339,7 +339,7 @@
       ]
      },
      {
-      "text": "לפי ג'רוזלם פוסט, נכון למועד הכתבה, רשות הפסולת של מרכז וירג'יניה הייתה אמורה לחלק לתושבים \"בחודש הבא\", בשיתוף פעולה ראשון של החברה עם רשויות בארה\"ב, הזמנה ראשונה של 2,000 פחי מיחזור מהחומר של UBQ.",
+      "text": "לפי ג'רוזלם פוסט, נכון למועד הכתבה, רשות הפסולת של מרכז וירג'יניה הייתה אמורה לחלק לתושבים הזמנה ראשונה של 2,000 פחי מיחזור מהחומר של UBQ.",
       "claims": [
        "c40"
       ]
@@ -365,7 +365,7 @@
       ]
      },
      {
-      "text": "לפי גלובס, UBQ גייסה עד כה 250 מיליון דולר, ויש לה לקוחות מוכרים בישראל ובעולם.",
+      "text": "לפי גלובס, עד יוני 2024 גייסה UBQ 250 מיליון דולר, והיו לה לקוחות מוכרים בישראל ובעולם.",
       "claims": [
        "c11"
       ]
@@ -395,9 +395,10 @@
       ]
      },
      {
-      "text": "לפי Jewish Independent, החברה פתחה בהולנד מפעל שני, גדול בהרבה.",
+      "text": "לפי Jewish Independent, כבר בינואר 2021 פתחה החברה בהולנד מפעל שני, גדול בהרבה, אך בפועל המפעל נחנך רק מאוחר יותר.",
       "claims": [
-       "c52"
+       "c52",
+       "c74"
       ]
      },
      {
@@ -442,7 +443,7 @@
    "paragraphs": [
     [
      {
-      "text": "חברת Quantis השוויצרית ערכה עבור UBQ ניתוח מחזור חיים, והוא מצביע על תועלת לאקלים.",
+      "text": "לפי UBQ, חברת Quantis השוויצרית ערכה עבורה ניתוח מחזור חיים, והוא מצביע על תועלת לאקלים.",
       "claims": [
        "c71"
       ]
@@ -454,7 +455,7 @@
       ]
      },
      {
-      "text": "לפי תקציר ERM, טביעת הרגל הפחמנית \"מהעריסה ועד השער\" (מחומרי הגלם ועד שער המפעל) של טבליות UBQ המיוצרות בברגן אופ זום היא מינוס 1.02 ק\"ג CO2eq לכל ק\"ג; הנתון מבוסס על נתוני תכנון חזויים, והערך השלילי נובע מאגירה זמנית של פחמן ביוגני (מינוס 1.17 ק\"ג), שמשתחרר בסוף חיי המוצר.",
+      "text": "לפי תקציר ERM, טביעת הרגל הפחמנית \"מהעריסה ועד השער\" (מחומרי הגלם ועד שער המפעל) של טבליות UBQ המיוצרות בברחן אופ זום היא מינוס 1.02 ק\"ג CO2eq לכל ק\"ג; הנתון מבוסס על נתוני תכנון חזויים, והערך השלילי נובע מאגירה זמנית של פחמן ביוגני (מינוס 1.17 ק\"ג), שמשתחרר בסוף חיי המוצר.",
       "claims": [
        "c73"
       ]
@@ -480,7 +481,7 @@
       ]
      },
      {
-      "text": "ב-2023 נכללה UBQ ברשימת ההמצאות הטובות של מגזין טיים.",
+      "text": "לפי הודעת UBQ, ב-2023 נכללה החברה ברשימת ההמצאות הטובות של מגזין טיים.",
       "claims": [
        "c90"
       ]
@@ -671,7 +672,7 @@
      ]
     },
     {
-     "says": "כל ק\"ג טבליות UBQ המיוצרות בברגן אופ זום מסיט 1.5 ק\"ג פסולת מהטמנה ומשריפה.",
+     "says": "כל ק\"ג טבליות UBQ המיוצרות בברחן אופ זום מסיט 1.5 ק\"ג פסולת מהטמנה ומשריפה.",
      "claims": [
       "c92"
      ]
@@ -773,7 +774,7 @@
      ]
     },
     {
-     "says": "UBQ (לפי מחקר ERM): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
+     "says": "UBQ (הערכה של החברה עצמה): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
      "claims": [
       "c-aud-20261127-5"
      ]
@@ -1033,7 +1034,7 @@
    "text": "לפי ג'רוזלם פוסט, UBQ התקשרה עם ארקוס דוראדוס, זכיינית מקדונלד'ס הגדולה בעולם עם 2,200 מסעדות.",
    "source": "src11",
    "quote": "UBQ, the cleantech company, teamed up with Arcos Dorados, the world's largest McDonald's franchise, which runs 2,200 restaurants.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 26"
   },
   {
@@ -1336,7 +1337,7 @@
    "id": "c68",
    "text": "לפי ג'רוזלם פוסט, המתקן בברחן אופ זום בהולנד אמור לפעול ב-2023.",
    "source": "src13",
-   "quote": "is located in the Dutch city of Bergen op Zoom, in the Brabant province. It is expected to produce up to 80,000 tons of UBQ per year, diverting 104,600 metric tons of annual waste.",
+   "quote": "The new facility, which will become operational in 2023, is located in the Dutch city of Bergen op Zoom",
    "status": "confirmed",
    "locator": "שורה 7"
   },
@@ -1458,7 +1459,7 @@
   },
   {
    "id": "c-aud-20261127-5",
-   "text": "UBQ (לפי מחקר ERM): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
+   "text": "UBQ (הערכה של החברה עצמה): עד 7.6 ק\"ג CO2eq שנחסכים לכל ק\"ג חומר, לאורך 20 שנה",
    "source": "src20",
    "quote": "as much as 7.6kg of CO2 equivalent emissions per kg of UBQ used in a 20-year horizon",
    "locator": "audit 2026-11-27",
@@ -1500,6 +1501,27 @@
    "locator": "audit 2026-11-29",
    "status": "confirmed",
    "checker_note": "audit: page could not be fetched by script; verifier quoted it"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי Recycling Today, UBQ החלה שותפות עם ארקוס דוראדוס, ש-UBQ מכנה אותה זכיינית מקדונלד'ס העצמאית הגדולה בעולם, ושנכון למועד הכתבה הפעילה יותר מ-2,200 מסעדות.",
+   "source": "src-fix-1",
+   "quote": "The new trays represent what UBQ calls the first step in a partnership between Arcos Dorados and UBQ Materials.",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "לפי Recycling Today, UBQ החלה שותפות עם ארקוס דוראדוס, ש-UBQ מכנה אותה זכיינית מקדונלד'ס העצמאית הגדולה בעולם, ושנכון למועד הכתבה הפעילה יותר מ-2,200 מסעדות.",
+   "source": "src-fix-1",
+   "quote": "UBQ says São Paulo-based Arcos Dorados, which it calls the largest independent McDonald's franchise in the world",
+   "status": "confirmed"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "לפי Recycling Today, UBQ החלה שותפות עם ארקוס דוראדוס, ש-UBQ מכנה אותה זכיינית מקדונלד'ס העצמאית הגדולה בעולם, ושנכון למועד הכתבה הפעילה יותר מ-2,200 מסעדות.",
+   "source": "src-fix-1",
+   "quote": "Overall, Arcos Dorados has more than 2,200 locations in some 20 countries and territories.",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1601,19 +1623,19 @@
   },
   {
    "id": "src18",
-   "label": "UBQ Materials: UBQ Materials Named to Time’s List of The Best Inventions Of 2023",
+   "label": "UBQ Materials, הודעה לעיתונות של החברה באתר שלה: UBQ Materials Named to Time’s List of The Best Inventions Of 2023",
    "url": "https://www.ubqmaterials.com/ubq-materials-named-to-times-list-of-the-best-inventions-of-2023/",
    "kind": "official"
   },
   {
    "id": "src19",
-   "label": "UBQ Materials: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials",
+   "label": "UBQ Materials, פוסט בבלוג של החברה: ISO 14001: A Step Toward Sustainable Innovation with UBQ Materials",
    "url": "https://www.ubqmaterials.com/iso-14001/",
    "kind": "official"
   },
   {
    "id": "src20",
-   "label": "UBQ Materials: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025",
+   "label": "UBQ Materials, פוסט בבלוג של החברה: UBQ’s 2024 Milestones: How We’re Reshaping Sustainability and What’s Next for 2025",
    "url": "https://www.ubqmaterials.com/how-ubq-is-reshaping-sustainability-and-whats-next-for-2025/",
    "kind": "official"
   },
@@ -1644,6 +1666,12 @@
    "url": "https://www.weforum.org/agenda/2021/07/ubq-nappies-trash-thermoplastics/",
    "kind": "organisation",
    "date": "2026-11-29"
+  },
+  {
+   "id": "src-fix-1",
+   "label": "Recycling Today, כתבה על מגשי מקדונלד'ס בברזיל מחומר UBQ",
+   "url": "https://www.recyclingtoday.com/news/ubq-recycled-plastic-trays-mcdonalds-brazil",
+   "kind": "press"
   }
  ],
  "media": [
@@ -2081,9 +2109,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 95,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 17
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 17,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ubq-materials-household-waste-thermoplastics",

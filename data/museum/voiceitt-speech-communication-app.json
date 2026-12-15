@@ -62,7 +62,7 @@
   },
   {
    "label": "היכן",
-   "value": "ישראל, עם חברת בת בארצות הברית",
+   "value": "ישראל, עם חברת בת בארצות הברית (נכון ל-2021)",
    "claims": [
     "c29",
     "c30"
@@ -327,7 +327,7 @@
       ]
      },
      {
-      "text": "לפי החברה, המנוע מזהה גם הברות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
+      "text": "לפי החברה, המנוע מזהה גם אמירות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
       "claims": [
        "c38"
       ]
@@ -974,7 +974,7 @@
   },
   {
    "id": "c38",
-   "text": "לפי החברה, המנוע מזהה גם דיבור לא טיפוסי וגם הברות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
+   "text": "לפי החברה, המנוע מזהה גם דיבור לא טיפוסי וגם אמירות, קצב דיבור, הפסקות נשימה וקולות לא מילוליים, בכל שפה.",
    "source": "src5",
    "quote": "can recognize not only atypical speech, but also speech patterns including utterances, cadence of speech, breathing pauses and non-verbal sounds, in any language",
    "status": "confirmed",
@@ -1288,7 +1288,7 @@
   },
   {
    "id": "src2",
-   "label": "Technion UK, 30.7.2021",
+   "label": "Technion UK, הודעה לעיתונות של הטכניון, 30.7.2021",
    "url": "https://technionuk.org/?p=6559",
    "kind": "organisation"
   },
@@ -1336,9 +1336,9 @@
   },
   {
    "id": "src10",
-   "label": "Assistive Technology Society",
+   "label": "American Technion Society, אתר גיוס תרומות של הטכניון, פרסום חוזר של כתבה מ-NoCamels, 2024",
    "url": "https://ats.org/ats-news/voice-tech-for-those-with-speech-disabilities/",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src11",
@@ -1523,9 +1523,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 80,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 4
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "voiceitt-speech-communication-app",

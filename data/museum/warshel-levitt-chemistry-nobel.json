@@ -7,7 +7,7 @@
  "title": "אריה ורשל ומייקל לויט לימדו את המחשב לדמות תגובות כימיות, וזכו בנובל לכימיה",
  "trailer": [
   {
-   "text": "אריה ורשל ומייקל לויט הם 'חלוצים אמיתיים של הכימיה החישובית המודרנית', כדברי המדען אלאן אספורו-גוזיק; ורשל הוא פרופסור באוניברסיטת דרום קליפורניה בלוס אנג'לס.",
+   "text": "מרטין קרפלוס, מייקל לויט ואריה ורשל הם 'חלוצים אמיתיים של הכימיה החישובית המודרנית', כדברי המדען אלאן אספורו-גוזיק; ב-2013 היה ורשל פרופסור באוניברסיטת דרום קליפורניה בלוס אנג'לס.",
    "claims": [
     "c77",
     "c14"
@@ -237,7 +237,7 @@
     ],
     [
      {
-      "text": "לפי USC, ורשל פיתח רעיון לכתוב תוכנה כזו באופן כללי, וב-1967 הצטרף אליו מייקל לויט, אז סטודנט לפני הדוקטורט..",
+      "text": "לפי USC, ורשל פיתח רעיון לכתוב תוכנה כזו באופן כללי, וב-1967 הצטרף אליו מייקל לויט, אז סטודנט לפני הדוקטורט.",
       "claims": [
        "c45"
       ]
@@ -431,7 +431,7 @@
       ]
      },
      {
-      "text": "השלושה קיבלו את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.",
+      "text": "לפי פיזיקס וורלד, השלושה היו אמורים לקבל את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.",
       "claims": [
        "c59",
        "c-aud-20261127-3"
@@ -452,7 +452,7 @@
       ]
      },
      {
-      "text": "לפי USC, מאז 1976 נבחר ורשל לאקדמיה הלאומית למדעים ולאגודה המלכותית לכימיה, ופרסם יותר מ-350 מאמרים.",
+      "text": "לפי USC, מאז 1976 נבחר ורשל לאקדמיה הלאומית למדעים ולאגודה המלכותית לכימיה, ועד 2013 פרסם יותר מ-350 מאמרים.",
       "claims": [
        "c48"
       ]
@@ -502,7 +502,7 @@
    "paragraphs": [
     [
      {
-      "text": "אריה ורשל הוא אזרח ארצות הברית וישראל, ופרופסור באוניברסיטת דרום קליפורניה בלוס אנג'לס.",
+      "text": "אריה ורשל הוא אזרח ארצות הברית וישראל, וב-2013 היה פרופסור באוניברסיטת דרום קליפורניה בלוס אנג'לס.",
       "claims": [
        "c14"
       ]
@@ -757,6 +757,25 @@
      "says": "לפי דוח סטנפורד, הפרס הוא 1.2 מיליון דולר",
      "claims": [
       "c69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d-fix-1",
+   "question": "מתי עבר ורשל לאוניברסיטת דרום קליפורניה?",
+   "versions": [
+    {
+     "says": "ורשל עצמו, באוטוביוגרפיה שלו באתר פרס נובל, ו-Encyclopedia.com: ב-1976",
+     "claims": [
+      "c35",
+      "c79"
+     ]
+    },
+    {
+     "says": "לפי הטכניון, הוא היה פרופסור חבר בוויצמן עד 1978, ואז עבר",
+     "claims": [
+      "c43"
      ]
     }
    ]
@@ -1384,7 +1403,7 @@
   },
   {
    "id": "c-aud-20261127-3",
-   "text": "השלושה קיבלו את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.",
+   "text": "לפי פיזיקס וורלד, השלושה היו אמורים לקבל את המדליות בטקס בשטוקהולם ב-10 בדצמבר 2013.",
    "source": "src5",
    "quote": "will receive their medals at a ceremony in Stockholm on 10 December",
    "locator": "audit 2026-11-27",
@@ -1413,7 +1432,7 @@
   },
   {
    "id": "src4",
-   "label": "Stanford Report, Krista Conger, 9.10.2013",
+   "label": "Stanford Report, חדשות אוניברסיטת סטנפורד, קריסטה קונגר, 9.10.2013, בפרסום חוזר באתר Stanford Bio-X",
    "url": "https://biox.stanford.edu/node/163",
    "kind": "press"
   },
@@ -1449,9 +1468,9 @@
   },
   {
    "id": "src10",
-   "label": "Lindau Nobel Laureate Meetings, Michael Levitt: a pioneer of computational biology",
+   "label": "בלוג של מפגשי חתני פרס נובל בלינדאו, סוזנה דמבק: Michael Levitt: a pioneer of computational biology, 2017",
    "url": "https://www.lindau-nobel.org/michael-levitt-a-pioneer-of-computational-biology/",
-   "kind": "press"
+   "kind": "blog"
   },
   {
    "id": "src11",
@@ -1928,9 +1947,17 @@
    "deleted_sentences": 1,
    "first_round_confirmed": 89,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 1
+   "first_round_unverifiable": 1,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 1,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "warshel-levitt-chemistry-nobel",

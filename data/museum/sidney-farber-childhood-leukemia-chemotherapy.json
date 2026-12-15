@@ -4,7 +4,7 @@
  "deed": "סידני פרבר מפתח את הכימותרפיה נגד לוקמיה בילדים ומקים את קרן ג'ימי",
  "canonical_type": "scientific-discovery",
  "year": "1947",
- "title": "סידני פרבר נתן לילדים חולי לוקמיה את ההפוגות הראשונות והקים את קרן ג'ימי",
+ "title": "סידני פרבר וצוותו נתנו לילדים חולי לוקמיה את ההפוגות הראשונות, ועם מועדון ה-Variety של ניו אינגלנד הוא הקים את הקרן שהפכה לקרן ג'ימי",
  "trailer": [
   {
    "text": "סידני פרבר היה פתולוג וחוקר סרטן ילדים, ועל שמו נקרא כיום מכון הסרטן דנה-פרבר.",
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "text": "לפי מאמר מחקר, כיום כ-85% מהילדים המאובחנים במחלה שהייתה קטלנית מחלימים.",
+   "text": "לפי מאמר מחקר, נכון ל-2012 כ-85% מהילדים המאובחנים במחלה שהייתה קטלנית מחלימים.",
    "claims": [
     "c32"
    ]
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "label": "כיום",
+   "label": "נכון ל-2012",
    "value": "כ-85% מהילדים מחלימים, לפי מאמר",
    "claims": [
     "c32"
@@ -521,7 +521,7 @@
       ]
      },
      {
-      "text": "לפי מאמר נוסף, כיום כ-85% מהילדים המאובחנים במחלה מחלימים.",
+      "text": "לפי מאמר נוסף, נכון ל-2012 כ-85% מהילדים המאובחנים במחלה מחלימים.",
       "claims": [
        "c32"
       ]
@@ -566,7 +566,7 @@
       ]
      },
      {
-      "text": "לפי המכון, חוקרי דנה-פרבר תרמו לפיתוח של 35 מתוך 75 תרופות לסרטן שאושרו לאחרונה על ידי ה-FDA.",
+      "text": "לפי אתר המכון, שאינו מציין לנתון תאריך, חוקרי דנה-פרבר תרמו לפיתוח של 35 מתוך 75 תרופות לסרטן שאושרו לאחרונה על ידי ה-FDA.",
       "claims": [
        "c69"
       ]
@@ -599,7 +599,7 @@
       ]
      },
      {
-      "text": "פרבר קיבל גם את פרס Gold-Headed Cane.",
+      "text": "ב-1972 קיבל פרבר גם את פרס Gold-Headed Cane.",
       "claims": [
        "c62",
        "c89"
@@ -630,14 +630,6 @@
       "text": "לפי מחברי מאמר ב-PMC, תרומותיו של פרבר זכו להכרה פחותה ממה שהגיע לו.",
       "claims": [
        "c70"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "לפי מאמר ב-PMC, ב-1972",
-      "claims": [
-       "c62"
       ]
      }
     ]
@@ -734,7 +726,7 @@
      ]
     },
     {
-     "says": "לפי LITFL, ב-1948",
+     "says": "לפי LITFL, בשנים 1947–1948, כשפרבר עזר להקים אותה יחד עם מועדון ה-Variety של ניו אינגלנד",
      "claims": [
       "c50"
      ]
@@ -1290,9 +1282,9 @@
   },
   {
    "id": "c50",
-   "text": "לפי LITFL, ב-1948 נוסדה קרן המחקר לסרטן ילדים.",
+   "text": "לפי LITFL, בשנים 1947–1948 עזר פרבר להקים את קרן המחקר לסרטן ילדים, יחד עם מועדון ה-Variety של ניו אינגלנד.",
    "source": "src11",
-   "quote": "1948 – Founded the Children's Cancer Research Foundation (CCRF)",
+   "quote": "1947–1948 – Helped establish the Children's Cancer Research Foundation with the Variety Club of New England",
    "status": "confirmed",
    "locator": "שורה 7"
   },
@@ -1444,7 +1436,7 @@
   },
   {
    "id": "src7",
-   "label": "Blood Cancer UK",
+   "label": "Blood Cancer UK (ארגון צדקה), פוסט במדור החדשות והבלוגים באתרו: Sidney Farber - The Father of Modern Chemotherapy, 30.9.2022",
    "url": "https://bloodcancer.org.uk/news/sidney-farber-the-father-of-modern-chemotherapy/",
    "kind": "organisation"
   },
@@ -1462,9 +1454,9 @@
   },
   {
    "id": "src10",
-   "label": "OncoDaily, Mel Mann on Sidney Farber",
+   "label": "OncoDaily, מדור Voices: פוסט מרשת חברתית של פעיל המטופלים מל מאן על סידני פרבר, בפרסום חוזר (דעה אישית, לא דיווח)",
    "url": "https://oncodaily.com/voices/mel-mann-629431",
-   "kind": "press"
+   "kind": "other"
   },
   {
    "id": "src11",
@@ -1486,7 +1478,7 @@
   },
   {
    "id": "src14",
-   "label": "New England Historical Society: Jimmy Fund Jimmy Survives, Gives Ted Williams a Thrill",
+   "label": "SABR (האגודה האמריקנית לחקר הבייסבול), פרויקט המשחקים, Saul Wisnia: May 23, 1948: Boston Braves win two for Jimmy Fund",
    "url": "https://sabr.org/gamesproj/game/may-23-1948-boston-braves-win-two-jimmy-fund",
    "kind": "organisation"
   },
@@ -1802,14 +1794,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-21T06:15:15Z",
   "counts": {
-   "confirmed": 91,
+   "confirmed": 90,
    "not_confirmed": 0,
    "deleted_sentences": 2,
    "first_round_confirmed": 95,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "sidney-farber-childhood-leukemia-chemotherapy",

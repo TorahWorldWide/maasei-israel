@@ -15,7 +15,7 @@
    ]
   },
   {
-   "text": "J. The Jewish News of Northern California wrote that he is Jewish, and Rabbi Martin Weiner said that he and his family are very committed members of the Sherith Israel synagogue.",
+   "text": "J. The Jewish News of Northern California wrote that he is Jewish, and in 1997 Rabbi Martin Weiner said that he and his family were very committed members of the Sherith Israel synagogue.",
    "claims": [
     "c57",
     "c49"
@@ -610,7 +610,7 @@
       ]
      },
      {
-      "text": "Rabbi Martin Weiner said that Prusiner and his family have been very committed members of the Sherith Israel synagogue for more than a dozen years.",
+      "text": "In 1997, Rabbi Martin Weiner said that Prusiner and his family had been very committed members of the Sherith Israel synagogue for more than a dozen years.",
       "claims": [
        "c49"
       ]
@@ -1455,7 +1455,7 @@
   },
   {
    "id": "src7",
-   "label": "Science, 'The Prion Skeptic', 2011",
+   "label": "Science, 'The Prion Heretic', 27 May 2011 (PDF copy of the article on a University of Maryland course site)",
    "url": "https://science.umd.edu/classroom/HONR299J/The%20Prion%20Skeptic%20Science%202011.pdf",
    "kind": "press"
   },
@@ -1898,9 +1898,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 88,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 4
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 4,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "stanley-prusiner-prions-nobel",

@@ -1,1466 +1,1532 @@
 {
- "schema": "maasei-museum/1",
- "slug": "daniel-kahneman-economics-nobel",
- "deed": "Israeli psychologist Daniel Kahneman won the Nobel Prize in Economics for his research on decision-making",
- "canonical_type": "scientific-discovery",
- "year": "2002",
- "title": "Daniel Kahneman, a psychologist born in Tel Aviv, showed how people make decisions and won the Nobel Prize in Economics",
- "trailer": [
-  {
-   "text": "He was born in 1934 in Tel Aviv and held Israeli and American citizenship.",
-   "claims": [
-    "c8"
-   ]
-  },
-  {
-   "text": "According to the Swedish Academy's announcement, Kahneman showed that human decisions may systematically depart from what economic theory predicts.",
-   "claims": [
-    "c4"
-   ]
-  },
-  {
-   "text": "Together with Amos Tversky, he formulated prospect theory, an alternative that better accounts for the behavior actually observed.",
-   "claims": [
-    "c5"
-   ]
-  },
-  {
-   "text": "According to JTA, this work helped change economists' approach and effectively launched the field of behavioral economics.",
-   "claims": [
-    "c30"
-   ]
-  }
- ],
- "hero_media": [
-  "m5",
-  "m3",
-  "m2",
-  "m11",
-  "m14"
- ],
- "glance": [
-  {
-   "label": "Born",
-   "value": "Tel Aviv, 1934",
-   "claims": [
-    "c8"
-   ]
-  },
-  {
-   "label": "The prize",
-   "value": "Nobel Prize in Economics, 2002",
-   "claims": [
-    "c1"
-   ]
-  },
-  {
-   "label": "Research partner",
-   "value": "Amos Tversky",
-   "claims": [
-    "c5"
-   ]
-  },
-  {
-   "label": "The discovery",
-   "value": "Prospect theory, published in 1979",
-   "claims": [
-    "c64",
-    "c65"
-   ]
-  },
-  {
-   "label": "The book",
-   "value": "Thinking, Fast and Slow, 2011",
-   "claims": [
-    "c31"
-   ]
-  },
-  {
-   "label": "University",
-   "value": "Princeton, from 1993",
-   "claims": [
-    "c9"
-   ]
-  }
- ],
- "stations": [
-  {
-   "id": "s1",
-   "title": "A Jewish boy in occupied Paris",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Kahneman was born in Tel Aviv while his mother was visiting her extended family there, but the family's permanent home was in Paris.",
-      "claims": [
-       "c11"
-      ]
-     },
-     {
-      "text": "His parents were Jews of Lithuanian origin, and he grew up in France, where his father was the chief of research in a large chemical factory.",
-      "claims": [
-       "c17",
-       "c-aud-20261127-4"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "During the Nazi occupation, the family was forced to move again and again.",
-      "claims": [
-       "c18"
-      ]
-     },
-     {
-      "text": "In an interview with The Guardian, he said he felt hunted, like rabbits.",
-      "claims": [
-       "c18"
-      ]
-     },
-     {
-      "text": "Kahneman also told of an SS soldier who picked him up and hugged him, while he was afraid the soldier would see the Star of David under his sweater.",
-      "claims": [
-       "c66",
-       "c67"
-      ]
-     },
-     {
-      "text": "He wrote that after the encounter he went home more certain than ever that his mother was right: people are endlessly complicated and interesting.",
-      "claims": [
-       "c20"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "His father, who had diabetes and could not get proper treatment during the war, died in 1944, six weeks before D-Day.",
-      "claims": [
-       "c21",
-       "c22",
-       "c-aud-20261127-3"
-      ]
-     },
-     {
-      "text": "Afterwards, Kahneman, his mother and his sister moved to Palestine.",
-      "claims": [
-       "c12"
-      ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": [
-    "d2"
-   ]
-  },
-  {
-   "id": "s2",
-   "title": "In the IDF Psychology Branch",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to JTA, Kahneman served in the Israeli army from 1954.",
-      "claims": [
-       "c23"
-      ]
-     },
-     {
-      "text": "According to the same source, when he was a professor of psychology at the Hebrew University of Jerusalem, he gave the Israeli military important insights into how to motivate soldiers and reduce mistakes in the heat of battle.",
-      "claims": [
-       "c23"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In the IDF Psychology Branch, he noticed the gap between assessments of officer candidates on an obstacle course and what they actually did.",
-      "claims": [
-       "c24"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Kahneman then wrote a doctoral dissertation, which was submitted in 1961.",
-      "claims": [
-       "c68"
-      ]
-     }
-    ]
-   ],
-   "media": [],
-   "disagreements": []
-  },
-  {
-   "id": "s3",
-   "title": "Two researchers in Jerusalem",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Their long collaboration began after Tversky gave a guest lecture in Kahneman's seminar.",
-      "claims": [
-       "c69",
-       "c70"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In 1974 the article Judgment under Uncertainty: Heuristics and Biases was published in Science, and it was widely read.",
-      "claims": [
-       "c29"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m19",
-    "m20",
-    "m21"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s4",
-   "title": "What they found",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to NPR, Kahneman wrote that some decisions are influenced by shortcuts that fall into predictable patterns.",
-      "claims": [
-       "c41"
-      ]
-     },
-     {
-      "text": "A gambler or an investor, for example, might take more risks after a loss.",
-      "claims": [
-       "c41"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to NPR, their research identified irrational decisions that can be understood.",
-      "claims": [
-       "c40"
-      ]
-     },
-     {
-      "text": "The peak-end rule holds that our impression of a past event is determined mainly by its peak moment and its final moment, and not by the total amount of pleasure and suffering.",
-      "claims": [
-       "c72"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In the 1977-78 academic year, when Kahneman was at Stanford as a fellow at the Center for Advanced Study in the Behavioral Sciences, the economist Richard Thaler met him and Tversky for the first time.",
-      "claims": [
-       "c60",
-       "c-aud-20261127-2"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m9",
-    "m15",
-    "m18"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s5",
-   "title": "The Nobel Prize, 2002",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "The Royal Swedish Academy of Sciences awarded Kahneman the 2002 Prize in Economics.",
-      "claims": [
-       "c1"
-      ]
-     },
-     {
-      "text": "He received it for integrating insights from psychological research into economic science, especially concerning judgment and decision-making under uncertainty.",
-      "claims": [
-       "c1"
-      ]
-     },
-     {
-      "text": "According to the announcement, economics was generally considered a science that looks at real economies rather than conducting controlled laboratory experiments.",
-      "claims": [
-       "c3"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Kahneman shared the prize with Vernon Smith, who won for establishing laboratory experiments as a tool for economic analysis.",
-      "claims": [
-       "c2"
-      ]
-     },
-     {
-      "text": "The prize amount, 10 million Swedish kronor, was shared equally between the two laureates.",
-      "claims": [
-       "c10"
-      ]
-     },
-     {
-      "text": "At the time, Kahneman was a professor of psychology and public affairs at Princeton University, a position he had held since 1993.",
-      "claims": [
-       "c9"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "He also said he had never taken even a single course in economics.",
-      "claims": [
-       "c73"
-      ]
-     },
-     {
-      "text": "According to the Hon website, this is what sets him apart among Nobel laureates in economics: his field of expertise is psychology.",
-      "claims": [
-       "c57"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m5",
-    "m7",
-    "m8"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s6",
-   "title": "A new field and a book for everyone",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to the Academy's announcement, Kahneman's work inspired a new generation of researchers in economics and finance, who enriched economic theory with insights from cognitive psychology.",
-      "claims": [
-       "c7"
-      ]
-     },
-     {
-      "text": "According to the Hon website, his insights created and established behavioral economics.",
-      "claims": [
-       "c56"
-      ]
-     },
-     {
-      "text": "Social Science Space called him \"The Grandfather of Behavioral Economics\".",
-      "claims": [
-       "c43"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "In 2011 his book Thinking, Fast and Slow was published, and according to JTA it sold more than a million copies around the world.",
-      "claims": [
-       "c31"
-      ]
-     },
-     {
-      "text": "In the book he described two kinds of thinking: fast thinking, intuitive and emotional, and slow thinking, more deliberate and logical.",
-      "claims": [
-       "c32"
-      ]
-     },
-     {
-      "text": "In 2021 he published, with Olivier Sibony and Cass Sunstein, the best-seller Noise: A Flaw in Human Judgment.",
-      "claims": [
-       "c33"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "At Princeton, Kahneman, together with Eldar Shafir, developed the first psychology for policy course at the School of Public and International Affairs.",
-      "claims": [
-       "c48"
-      ]
-     },
-     {
-      "text": "In 2015, a $10 million gift from an anonymous donor funded the establishment of the Kahneman-Treisman Center at the university.",
-      "claims": [
-       "c47"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m3",
-    "m2"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s7",
-   "title": "Recognition",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "Kahneman and Tversky jointly received the 2003 Grawemeyer Award in Psychology.",
-      "claims": [
-       "c35",
-       "c74",
-       "c-aud-20261127-1"
-      ]
-     },
-     {
-      "text": "In 2013, President Barack Obama awarded him the Presidential Medal of Freedom.",
-      "claims": [
-       "c34"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Princeton's president, Christopher Eisgruber, said that Kahneman changed our understanding of rationality and its limits.",
-      "claims": [
-       "c39"
-      ]
-     },
-     {
-      "text": "According to NPR, Kahneman himself credited much of his success to good luck.",
-      "claims": [
-       "c58"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m6"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s8",
-   "title": "Farewell",
-   "kind": "story",
-   "paragraphs": [
-    [
-     {
-      "text": "According to JTA, Kahneman told The Guardian that he was on the far left of the Israeli political spectrum.",
-      "claims": [
-       "c51"
-      ]
-     },
-     {
-      "text": "According to the same source, he was pessimistic about the prospects for peace between Israelis and Palestinians.",
-      "claims": [
-       "c52"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "According to Princeton University, Kahneman died on March 27, 2024, at the age of 90.",
-      "claims": [
-       "c54"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m10"
-   ],
-   "disagreements": []
-  },
-  {
-   "id": "s9",
-   "title": "Criticism and questions",
-   "kind": "hard",
-   "paragraphs": [
-    [
-     {
-      "text": "Social Science Space described Thinking, Fast and Slow as readable and erudite pop science, but perhaps a bit too facile.",
-      "claims": [
-       "c42"
-      ]
-     }
-    ],
-    [
-     {
-      "text": "Nathan Novemsky, whose doctoral advisor was Kahneman, said that the field Kahneman helped found learned decades later that a little more scientific self-doubt would be helpful for all of us.",
-      "claims": [
-       "c59"
-      ]
-     }
-    ]
-   ],
-   "media": [
-    "m12",
-    "m13"
-   ],
-   "disagreements": []
-  }
- ],
- "disagreements": [
-  {
-   "id": "d2",
-   "question": "When did the family move to Palestine?",
-   "versions": [
+  "schema": "maasei-museum/1",
+  "slug": "daniel-kahneman-economics-nobel",
+  "deed": "Israeli psychologist Daniel Kahneman won the Nobel Prize in Economics for his research on decision-making",
+  "canonical_type": "scientific-discovery",
+  "year": "2002",
+  "title": "Daniel Kahneman, a psychologist born in Tel Aviv, showed how people make decisions and won the Nobel Prize in Economics",
+  "trailer": [
     {
-     "says": "According to the Nobel Prize website, after the father's death in 1944",
-     "claims": [
-      "c12"
-     ]
+      "text": "He was born in 1934 in Tel Aviv and held Israeli and American citizenship.",
+      "claims": [
+        "c8"
+      ]
     },
     {
-     "says": "According to Princeton University, in early 1948, shortly before the founding of the state",
-     "claims": [
-      "c13"
-     ]
+      "text": "According to the Swedish Academy's announcement, Kahneman showed that human decisions may systematically depart from what economic theory predicts.",
+      "claims": [
+        "c4"
+      ]
+    },
+    {
+      "text": "Together with Amos Tversky, he formulated prospect theory, an alternative that better accounts for the behavior actually observed.",
+      "claims": [
+        "c5"
+      ]
+    },
+    {
+      "text": "According to JTA, this work helped change economists' approach and effectively launched the field of behavioral economics.",
+      "claims": [
+        "c30"
+      ]
     }
-   ]
-  }
- ],
- "unknowns": [],
- "claims": [
-  {
-   "id": "c8",
-   "text": "כהנמן נולד ב־1934 בתל אביב, והוא בעל אזרחות אמריקנית וישראלית.",
-   "source": "src2",
-   "quote": "Daniel Kahneman, born 1934 (68 years) in Tel Aviv, Israel (US and Israeli citizen).",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c4",
-   "text": "לפי הודעת האקדמיה, כהנמן הראה כיצד החלטות אנושיות עשויות לסטות באופן שיטתי ממה שחוזה התיאוריה הכלכלית הסטנדרטית.",
-   "source": "src2",
-   "quote": "where he has demonstrated how human decisions may systematically depart from those predicted by standard economic theory",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c5",
-   "text": "יחד עם עמוס טברסקי, שנפטר ב־1996, ניסח כהנמן את תורת הסיכוי כחלופה שמסבירה טוב יותר את ההתנהגות הנצפית.",
-   "source": "src2",
-   "quote": "Together with Amos Tversky (deceased in 1996), he has formulated prospect theory as an alternative, that better accounts for observed behavior.",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c30",
-   "text": "לפי JTA, עבודתו של כהנמן עם טברסקי על הטיות קוגניטיביות ועל תורת הסיכוי סייעה לשנות את גישת הכלכלנים והשיקה למעשה את תחום הכלכלה ההתנהגותית.",
-   "source": "src3",
-   "quote": "helped change that and effectively launched the field of behavioral economics — which in turn has influenced several other fields.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c1",
-   "text": "האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס 2002 לכלכלה לדניאל כהנמן על שילוב תובנות ממחקר פסיכולוגי במדע הכלכלה, במיוחד בנוגע לשיפוט ולקבלת החלטות בתנאי אי־ודאות.",
-   "source": "src2",
-   "quote": "for having integrated insights from psychological research into economic science, especially concerning human judgment and decision-making under uncertainty",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c31",
-   "text": "ספרו מ־2011 \"לחשוב מהר, לחשוב לאט\" נמכר במיליון עותקים ויותר ברחבי העולם, לפי JTA.",
-   "source": "src3",
-   "quote": "which summarized much of his research, sold over a million copies around the world.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c9",
-   "text": "מ־1993 כיהן כהנמן כפרופסור יוג'ין היגינס לפסיכולוגיה וכפרופסור לענייני ציבור באוניברסיטת פרינסטון.",
-   "source": "src2",
-   "quote": "Since 1993, Eugene Higgins Professor of Psychology and Professor of Public Affairs at Princeton University, NJ, USA.",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c11",
-   "text": "כהנמן נולד בתל אביב בשעה שאמו ביקרה את משפחתה המורחבת; מושב המשפחה הקבוע היה בפריז.",
-   "source": "src4",
-   "quote": "Daniel Kahneman was born in Tel Aviv, Israel, while his mother was visiting her extended family.",
-   "status": "confirmed",
-   "locator": "שורה 9"
-  },
-  {
-   "id": "c17",
-   "text": "לפי JTA, כהנמן נולד בתל אביב להורים יהודים ממוצא ליטאי וגדל בצרפת, שם עבד אביו כנציג חברת קוסמטיקה.",
-   "source": "src3",
-   "quote": "Kahneman, a Tel Aviv native born to Lithuanian Jewish parents, grew up in France, where his father worked as a representative of the cosmetics firm",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c18",
-   "text": "בתקופת הכיבוש הנאצי נאלצה משפחתו של כהנמן לנוד תכופות, והוא סיפר בראיון ל\"גרדיאן\" שהרגיש מצוד, כמו ארנבים.",
-   "source": "src3",
-   "quote": "It felt like being hunted. We had the mentality of rabbits",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c20",
-   "text": "כהנמן כתב שאחרי המפגש חזר הביתה משוכנע מתמיד שאמו צדקה: בני אדם מורכבים ומעניינים עד אין קץ.",
-   "source": "src5",
-   "quote": "I went home more certain than ever that my mother was right: people were endlessly complicated and interesting.",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c21",
-   "text": "לפי JTA, אביו של כהנמן מת משבץ שישה שבועות לפני D-Day.",
-   "source": "src3",
-   "quote": "His father died from a stroke just six weeks before D-Day",
-   "status": "confirmed",
-   "locator": "שורה 7"
-  },
-  {
-   "id": "c22",
-   "text": "לפי Social Science Space, אביו של כהנמן מת מסוכרת שישה שבועות לפני D-Day.",
-   "source": "src6",
-   "quote": "Daniel’s father would die of diabetes six weeks before D-Day",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c12",
-   "text": "לפי אתר פרס נובל, לאחר מות אביו ב־1944 עבר כהנמן עם אמו ואחותו לפלשתינה.",
-   "source": "src4",
-   "quote": "After his father’s death in 1944, he moved with his mother and sister to Palestine.",
-   "status": "confirmed",
-   "locator": "שורה 9"
-  },
-  {
-   "id": "c23",
-   "text": "לפי JTA, כהנמן שירת בצבא הישראלי מ־1954 והציע לצבא תובנות חשובות על האופן להניע חיילים ולהפחית טעויות בלהט הקרב.",
-   "source": "src3",
-   "quote": "where he offered the Israeli military crucial insights into how to motivate soldiers and reduce the number of mistakes made in the heat of battle.",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c24",
-   "text": "בענף הפסיכולוגיה של צה\"ל הבחין כהנמן בפער בין הערכות של מועמדי קצונה במסלול מכשולים לבין ביצועיהם בפועל.",
-   "source": "src6",
-   "quote": "There he noticed a disconnect between assessments of officer candidates made on an obstacle course and their actual performance.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c29",
-   "text": "המאמר \"שיפוט בתנאי אי־ודאות: היוריסטיקות והטיות\" פורסם ב־Science ב־1974 ונקרא רבות.",
-   "source": "src6",
-   "quote": "was published in Science in 1974, and its revelations about how heuristics are deployed under uncertainty were widely read.",
-   "status": "confirmed",
-   "locator": "שורה 20"
-  },
-  {
-   "id": "c41",
-   "text": "לפי NPR, כהנמן כתב שהחלטות מסוימות מושפעות מקיצורי דרך שנופלים בדפוסים צפויים; מהמר או משקיע, למשל, עשויים לקחת יותר סיכונים אחרי הפסד.",
-   "source": "src7",
-   "quote": "A gambler or an investor, for example, might take more risks after losing money in hopes of breaking even.",
-   "status": "confirmed",
-   "locator": "שורה 15"
-  },
-  {
-   "id": "c40",
-   "text": "לפי NPR, מחקרם של כהנמן וטברסקי זיהה החלטות לא רציונליות אך מובנות, כמו שופטים שמעניקים שחרור על תנאי יותר אחרי ארוחת צהריים מאשר כשהם רעבים.",
-   "source": "src7",
-   "quote": "such as judges who grant parole more often after lunch than when they're hungry.",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c60",
-   "text": "באמצע שנות ה־70 בסטנפורד החל כהנמן לעבוד עם הכלכלן ריצ'רד תיילר על אפקט ההקניה ועל חשבונאות מנטלית.",
-   "source": "src6",
-   "quote": "Kahneman started working with an actual economist, Richard Thaler on what was termed the",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c3",
-   "text": "לפי ההודעה, הכלכלה נחשבה בדרך כלל למדע לא־ניסויי, המתבסס על התבוננות בכלכלות אמיתיות ולא על ניסויי מעבדה מבוקרים.",
-   "source": "src2",
-   "quote": "Economics has also been widely considered a non-experimental science, relying on observation of real-world economies rather than controlled laboratory experiments.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c2",
-   "text": "את הפרס חלק כהנמן עם ורנון סמית', על ביסוס הניסויים במעבדה ככלי בניתוח כלכלי אמפירי.",
-   "source": "src2",
-   "quote": "for having established laboratory experiments as a tool in empirical economic analysis, especially in the study of alternative market mechanisms",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c10",
-   "text": "סכום הפרס, 10 מיליון כתר שוודי, חולק שווה בשווה בין שני הזוכים.",
-   "source": "src2",
-   "quote": "The Prize amount: SEK 10 million, will be shared equally among the Laureates",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c57",
-   "text": "לפי אתר הון, כהנמן הוא זוכה נובל לכלכלה ייחודי משום שתחום התמחותו הוא פסיכולוגיה ולא כלכלה.",
-   "source": "src8",
-   "quote": "דניאל כהנמן (1934) הוא זוכה פרס נובל לכלכלה ייחודי, כיוון שתחום התמחותו כלל לא כלכלה אלא פסיכולוגיה.",
-   "status": "confirmed",
-   "locator": "שורה 1"
-  },
-  {
-   "id": "c7",
-   "text": "לפי הודעת האקדמיה, עבודתו של כהנמן עוררה השראה בדור חדש של חוקרים בכלכלה ובמימון להעשיר את התיאוריה הכלכלית בתובנות מהפסיכולוגיה הקוגניטיבית.",
-   "source": "src2",
-   "quote": "His work has inspired a new generation of researchers in economics and finance to enrich economic theory using insights from cognitive psychology into intrinsic human motivation.",
-   "status": "confirmed",
-   "locator": "שורה 6"
-  },
-  {
-   "id": "c56",
-   "text": "לפי אתר הון, תובנותיו של כהנמן יצרו וביססו את הכלכלה ההתנהגותית.",
-   "source": "src8",
-   "quote": "התובנות של כהנמן יצרו וביססו את הכלכלה ההתנהגותית — כלכלה שמנסה להעריך",
-   "status": "confirmed",
-   "locator": "שורה 13"
-  },
-  {
-   "id": "c43",
-   "text": "Social Science Space כינה את כהנמן \"סבא של הכלכלה ההתנהגותית\".",
-   "source": "src6",
-   "quote": "Daniel Kahneman, 1934-2024: The Grandfather of Behavioral Economics",
-   "status": "confirmed",
-   "locator": "שורה 2"
-  },
-  {
-   "id": "c32",
-   "text": "בספר תיאר כהנמן חשיבה מהירה, אינטואיטיבית ורגשית, וחשיבה איטית, מושקלת והגיונית יותר.",
-   "source": "src9",
-   "quote": "He described a fast-thinking approach that is intuitive and emotional and a slower-thinking approach that is more deliberate and logical.",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c33",
-   "text": "ב־2021 פרסם כהנמן יחד עם אוליבייה סיבוני וקאס סאנסטיין את הרב־מכר \"רעש: פגם בשיפוט האנושי\".",
-   "source": "src9",
-   "quote": "In 2021, he co-authored, with Olivier Sibony and Cass R. Sunstein, the best-seller",
-   "status": "confirmed",
-   "locator": "שורה 14"
-  },
-  {
-   "id": "c48",
-   "text": "בפרינסטון פיתח כהנמן עם אלדר שפיר את קורס הפסיכולוגיה למדיניות הראשון בבית הספר לענייני ציבור ובינלאומיים.",
-   "source": "src9",
-   "quote": "developed the first psychology for policy course to be taught in the School of Public and International Affairs.",
-   "status": "confirmed",
-   "locator": "שורה 23"
-  },
-  {
-   "id": "c47",
-   "text": "ב־2015 מימנה מתנה של 10 מיליון דולר מתורם אנונימי את הקמת מרכז כהנמן־טרייסמן באוניברסיטת פרינסטון.",
-   "source": "src9",
-   "quote": "a $10 million gift from an anonymous donor who admired Kahneman and his wife",
-   "status": "confirmed",
-   "locator": "שורה 16"
-  },
-  {
-   "id": "c35",
-   "text": "לפי Social Science Space, כהנמן וטברסקי קיבלו במשותף את פרס גרוומאייר ב־2002.",
-   "source": "src6",
-   "quote": "two awarded jointly with Tversky: the Distinguished Scientific Contribution Award of the American Psychological Association in 1982 and the Grawemeyer Prize in 2002.",
-   "status": "confirmed",
-   "locator": "שורה 25"
-  },
-  {
-   "id": "c34",
-   "text": "הנשיא ברק אובמה העניק לכהנמן את מדליית החירות הנשיאותית ב־2013.",
-   "source": "src3",
-   "quote": "President Barack Obama awarded Kahneman the Presidential Medal of Freedom in 2013.",
-   "status": "confirmed",
-   "locator": "שורה 11"
-  },
-  {
-   "id": "c39",
-   "text": "נשיא פרינסטון, כריסטופר אייזגרובר, אמר שכהנמן שינה את הבנתנו לגבי הרציונליות וגבולותיה.",
-   "source": "src9",
-   "quote": "Danny Kahneman changed how we understand rationality and its limits",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c58",
-   "text": "לפי NPR, כהנמן ייחס חלק גדול מהצלחתו למזל טוב.",
-   "source": "src7",
-   "quote": "Kahneman, who also received the Presidential Medal of Freedom in 2013, credited much of his success to good fortune.",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c51",
-   "text": "לפי JTA, כהנמן אמר ל\"גרדיאן\" שהוא נמצא בקצה השמאלי של הקשת הפוליטית בישראל.",
-   "source": "src3",
-   "quote": "after acknowledging that he was on the far left of Israel",
-   "status": "confirmed",
-   "locator": "שורה 13"
-  },
-  {
-   "id": "c52",
-   "text": "לפי JTA, כהנמן היה פסימי לגבי סיכויי השלום בין ישראלים לפלסטינים.",
-   "source": "src3",
-   "quote": "he was a pessimist about the prospects for Israelis and Palestinians to make peace.",
-   "status": "confirmed",
-   "locator": "שורה 12"
-  },
-  {
-   "id": "c54",
-   "text": "כהנמן מת ב־27 במרץ בגיל 90, לפי אוניברסיטת פרינסטון.",
-   "source": "src9",
-   "quote": "a Nobel laureate in economics whose groundbreaking behavioral science research changed our understanding of how people think and make decisions, died on March 27. He was 90.",
-   "status": "confirmed",
-   "locator": "שורה 3"
-  },
-  {
-   "id": "c42",
-   "text": "Social Science Space מתאר את \"לחשוב מהר, לחשוב לאט\" כמדע פופולרי קריא ומלומד, אך אולי קצת פשטני מדי.",
-   "source": "src6",
-   "quote": "It was pop science at its most glorious – readable, erudite and perhaps a bit too facile.",
-   "status": "confirmed",
-   "locator": "שורה 10"
-  },
-  {
-   "id": "c59",
-   "text": "נתן נובמסקי, מי שכהנמן היה מנחה הדוקטורט שלו, אמר שהתחום שכהנמן עזר לייסד למד עשורים אחר כך שקצת יותר ספק מדעי עצמי היה מועיל לכולנו.",
-   "source": "src9",
-   "quote": "The field he helped found would come to see, decades later, that a little more scientific self-doubt would indeed be very helpful for all of us.",
-   "status": "confirmed",
-   "locator": "שורה 26"
-  },
-  {
-   "id": "c13",
-   "text": "לפי אוניברסיטת פרינסטון, כהנמן ומשפחתו היגרו בתחילת 1948 לפלשתינה הנתונה לשלטון בריטי, זמן קצר לפני הקמת מדינת ישראל.",
-   "source": "src9",
-   "quote": "immigrated in early 1948 to British-controlled Palestine shortly before the formation of the modern state of Israel",
-   "status": "confirmed",
-   "locator": "שורה 18"
-  },
-  {
-   "id": "c64",
-   "text": "התגלית: תורת הסיכוי, פורסמה ב־1979",
-   "source": "src10",
-   "quote": "These findings formed the basis of Prospect Theory, which they published in a landmark paper in 1979.",
-   "status": "confirmed",
-   "locator": "שורה 81"
-  },
-  {
-   "id": "c65",
-   "text": "התגלית: תורת הסיכוי, פורסמה ב־1979",
-   "source": "src11",
-   "quote": "Econometrica: Mar, 1979, Volume 47, Issue 2",
-   "status": "confirmed",
-   "locator": "שורה 150"
-  },
-  {
-   "id": "c66",
-   "text": "כהנמן סיפר גם על חייל אס־אס שהרים אותו וחיבק אותו, בזמן שהוא פחד שהחייל יראה את כוכב המגן דוד מתחת לסוודר.",
-   "source": "src10",
-   "quote": "I was terrified that he would notice the star inside my sweater.",
-   "status": "confirmed",
-   "locator": "שורה 51"
-  },
-  {
-   "id": "c67",
-   "text": "כהנמן סיפר גם על חייל אס־אס שהרים אותו וחיבק אותו, בזמן שהוא פחד שהחייל יראה את כוכב המגן דוד מתחת לסוודר.",
-   "source": "src10",
-   "quote": "Then he beckoned me over, picked me up, and hugged me.",
-   "status": "confirmed",
-   "locator": "שורה 51"
-  },
-  {
-   "id": "c68",
-   "text": "אחר כך כהנמן כתב עבודת דוקטורט, שהוגשה ב־1961.",
-   "source": "src12",
-   "quote": "in 1958 gained a scholarship to the University of California, Berkeley, where he received his PhD in 1961.",
-   "status": "confirmed",
-   "locator": "שורה 4"
-  },
-  {
-   "id": "c69",
-   "text": "שיתוף הפעולה הארוך שלהם התחיל אחרי שטברסקי נתן הרצאת אורח בסמינר של כהנמן.",
-   "source": "src13",
-   "quote": "And yet for some reason Danny had invited Amos to come to his seminar to talk about whatever he wanted to talk about.",
-   "status": "confirmed",
-   "locator": "שורה 63"
-  },
-  {
-   "id": "c70",
-   "text": "שיתוף הפעולה הארוך שלהם התחיל אחרי שטברסקי נתן הרצאת אורח בסמינר של כהנמן.",
-   "source": "src12",
-   "quote": "graduate seminar on the applications of psychology to real-world problems",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c72",
-   "text": "כלל השיא־סוף קובע שההתרשמות שלנו מאירוע שעבר נקבעת בעיקר לפי רגע השיא ורגע הסיום, ולא לפי סך ההנאה והסבל.",
-   "source": "src14",
-   "quote": "Second the \"peak end rule,\" recalled ratings depended only on the peak of pain and it's level at the end of the procedure.",
-   "status": "confirmed",
-   "locator": "שורה 8"
-  },
-  {
-   "id": "c73",
-   "text": "הוא גם אמר שמעולם לא למד אפילו קורס אחד בכלכלה.",
-   "source": "src15",
-   "quote": "he said he has never taken a course in economics.",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c74",
-   "text": "כהנמן וטברסקי קיבלו יחד את פרס גרוומאייר.",
-   "source": "src16",
-   "quote": "The Grawemeyer Award recognizes Kahneman and his former colleague Amos Tversky",
-   "status": "confirmed",
-   "locator": "שורה 5"
-  },
-  {
-   "id": "c-aud-20261127-1",
-   "text": "כהנמן וטברסקי קיבלו יחד את פרס גרוומאייר לפסיכולוגיה לשנת 2003.",
-   "source": "src9001",
-   "quote": "2003 Daniel Kahneman Amos Tversky",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261127-2",
-   "text": "בשנת הלימודים 1977–1978, כשכהנמן שהה בסטנפורד כעמית במרכז למחקר מתקדם במדעי ההתנהגות, הכלכלן ריצ'רד תיילר נפגש לראשונה איתו ועם טברסקי.",
-   "source": "src9002",
-   "quote": "Fuchs ultimately arranged the first meeting with Kahneman and Tversky",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261127-3",
-   "text": "אביו, שחלה בסוכרת ולא קיבל טיפול מתאים בזמן המלחמה, מת ב־1944, שישה שבועות לפני D-Day.",
-   "source": "src10",
-   "quote": "His father, who had diabetes, was unable to receive proper treatment during the war and died in 1944",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  },
-  {
-   "id": "c-aud-20261127-4",
-   "text": "הוריו היו יהודים ממוצא ליטאי, והוא גדל בצרפת, שם היה אביו ראש המחקר במפעל כימי גדול.",
-   "source": "src9003",
-   "quote": "My father was the chief of research in a large chemical factory.",
-   "locator": "audit 2026-11-27",
-   "status": "confirmed",
-   "checker_note": "audit: quote found on the fetched page"
-  }
- ],
- "sources": [
-  {
-   "id": "src2",
-   "label": "Nobel Foundation / Royal Swedish Academy of Sciences, press release, 9.10.2002",
-   "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
-   "kind": "official"
-  },
-  {
-   "id": "src3",
-   "label": "The Forward, 27.3.2024",
-   "url": "https://forward.com/fast-forward/597172/israeli-american-nobelist-daniel-kahneman-who-reframed-economic-decision-making-dies-at-90/",
-   "kind": "press"
-  },
-  {
-   "id": "src4",
-   "label": "NobelPrize.org, Daniel Kahneman – Facts",
-   "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
-   "kind": "official"
-  },
-  {
-   "id": "src5",
-   "label": "Econlib",
-   "url": "https://www.econlib.org/?p=72136",
-   "kind": "reference"
-  },
-  {
-   "id": "src6",
-   "label": "Social Science Space, 2024",
-   "url": "https://www.socialsciencespace.com/2024/03/daniel-kahneman-1934-2024-the-grandfather-of-behavioral-economics/",
-   "kind": "press"
-  },
-  {
-   "id": "src7",
-   "label": "NPR, 27.3.2024",
-   "url": "https://www.npr.org/2024/03/27/1241206604/thinking-fast-slow-psychology-behavioral-economics-daniel-kahneman-obit-nobel",
-   "kind": "press"
-  },
-  {
-   "id": "src8",
-   "label": "Hon (hon.co.il), Nobel Prize laureates",
-   "url": "https://www.hon.co.il/?p=113106",
-   "kind": "press"
-  },
-  {
-   "id": "src9",
-   "label": "Princeton University, 28.3.2024",
-   "url": "https://www.princeton.edu/news/2024/03/28/daniel-kahneman-pioneering-behavioral-psychologist-nobel-laureate-and-giant-field",
-   "kind": "organisation"
-  },
-  {
-   "id": "src10",
-   "label": "Ynetnews: The psychologist who transformed economic thinking",
-   "url": "https://www.ynetnews.com/health_science/article/rydgapa61l",
-   "kind": "press"
-  },
-  {
-   "id": "src11",
-   "label": "Ynetnews: The psychologist who transformed economic thinking",
-   "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk",
-   "kind": "press"
-  },
-  {
-   "id": "src12",
-   "label": "Lindau Nobel Laureate Meetings Mediatheque: Daniel Kahneman, CV",
-   "url": "https://www.mediatheque.lindau-nobel.org/laureates/kahneman/cv",
-   "kind": "organisation"
-  },
-  {
-   "id": "src13",
-   "label": "Association for Psychological Science (excerpt from Vanity Fair): the Kahneman–Tversky story",
-   "url": "https://psychologicalscience.org/?p=128691",
-   "kind": "press"
-  },
-  {
-   "id": "src14",
-   "label": "Scientific American: Colonoscopies Clarify Inner Workings of Minds",
-   "url": "https://www.scientificamerican.com/blog/mind-guest-blog/colonoscopies-clarify-inner-workings-of-minds/",
-   "kind": "press"
-  },
-  {
-   "id": "src15",
-   "label": "The Daily Princetonian: Kahneman wins Nobel Prize in economics for behavioral study",
-   "url": "https://www.dailyprincetonian.com/article/2002/10/kahneman-wins-nobel-prize-in-economics-for-behavioral-study",
-   "kind": "press"
-  },
-  {
-   "id": "src16",
-   "label": "The Daily Princetonian: Nobel winner Kahneman grabs $200K psych prize",
-   "url": "https://www.dailyprincetonian.com/article/2002/12/nobel-winner-kahneman-grabs-200k-psych-prize",
-   "kind": "press"
-  },
-  {
-   "id": "src9001",
-   "label": "University of Louisville, Grawemeyer Award Previous Recipients",
-   "url": "https://awards.louisville.edu/grawemeyer-award-previous-recipients",
-   "kind": "official",
-   "date": "2026-11-27"
-  },
-  {
-   "id": "src9002",
-   "label": "CASBS, Stanford University, CASBS and the history of behavioral economics",
-   "url": "https://casbs.stanford.edu/news/casbs-history-behavioral-economics",
-   "kind": "other",
-   "date": "2026-11-27"
-  },
-  {
-   "id": "src9003",
-   "label": "Kahneman, Nobel autobiography (Nobel Prize, 2002), via RePEc",
-   "url": "https://ideas.repec.org/p/ris/nobelp/2002_003.html",
-   "kind": "official",
-   "date": "2026-11-27"
-  }
- ],
- "media": [
-  {
-   "id": "m2",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Kahneman%20%283283955327%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_%283283955327%29.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "nrkbeta",
-   "licence": "CC BY-SA 2.0",
-   "hosting": "hotlink",
-   "caption": "An elderly man with glasses and a suit sits on a stage in front of a DLD sign.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2009-01-27",
-   "width": 1280,
-   "height": 853
-  },
-  {
-   "id": "m3",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Daniel%20Kahneman%20and%20Prof.%20Maya%20Bar%20Hillel%202.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Prof._Daniel_Kahneman_and_Prof._Maya_Bar_Hillel_2.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Ohadinbar",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "caption": "Prof. Daniel Kahneman and Prof. Maya Bar-Hillel sit on a stage and talk about Kahneman's research.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2014-06-12",
-   "width": 1392,
-   "height": 1032
-  },
-  {
-   "id": "m5",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki%20Israel%209695%20jewish%20laureates%20promenade%20in%20rishon%20lezion.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_9695_jewish_laureates_promenade_in_rishon_lezion.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Dr. Avishai Teicher",
-   "licence": "CC BY 2.5",
-   "hosting": "hotlink",
-   "caption": "A stone pillar with a bronze plaque bearing the name Kahneman, Daniel and the year 2002 in economics, on the Avenue of Nobel Laureates in Rishon LeZion.",
-   "illustrates": [
-    "c1"
-   ],
-   "licence_url": "https://creativecommons.org/licenses/by/2.5",
-   "date": "2010-10-13",
-   "width": 2048,
-   "height": 1536
-  },
-  {
-   "id": "m6",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=001RFLyijjw",
-   "youtube_id": "001RFLyijjw",
-   "source_page": "https://www.youtube.com/watch?v=001RFLyijjw",
-   "source_name": "YouTube",
-   "credit": "yes tv",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "An episode of yes's series 'The Nobelists' about Prof. Daniel Kahneman and Israeli Nobel laureates.",
-   "illustrates": [],
-   "spoken": "he",
-   "audio_tracks": [
-    "he"
-   ]
-  },
-  {
-   "id": "m7",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=7mxWE-34qCU",
-   "youtube_id": "7mxWE-34qCU",
-   "source_page": "https://www.youtube.com/watch?v=7mxWE-34qCU",
-   "source_name": "YouTube",
-   "credit": "YouTube",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "Kahneman's prize lecture, 'Maps of Bounded Rationality'.",
-   "illustrates": [
-    "c1",
-    "c4"
-   ],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m8",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=E5epSJmOois",
-   "youtube_id": "E5epSJmOois",
-   "source_page": "https://www.youtube.com/watch?v=E5epSJmOois",
-   "source_name": "YouTube",
-   "credit": "YouTube",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "An interview with Daniel Kahneman and Vernon Smith, who shared the Nobel Prize in Economics.",
-   "illustrates": [
-    "c2"
-   ],
-   "spoken": "en",
-   "audio_tracks": [
-    "en"
-   ]
-  },
-  {
-   "id": "m9",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=0HsOR3AYSq4",
-   "youtube_id": "0HsOR3AYSq4",
-   "source_page": "https://www.youtube.com/watch?v=0HsOR3AYSq4",
-   "source_name": "YouTube",
-   "credit": "Hila Weissberg",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "An interview with Kahneman by Hila Weisberg on decision-making, investments and happiness.",
-   "illustrates": [
-    "c40"
-   ],
-   "spoken": "he",
-   "audio_tracks": [
-    "he"
-   ]
-  },
-  {
-   "id": "m10",
-   "kind": "video",
-   "url": "https://www.youtube.com/watch?v=C0PWWkFgObk",
-   "youtube_id": "C0PWWkFgObk",
-   "source_page": "https://www.youtube.com/watch?v=C0PWWkFgObk",
-   "source_name": "YouTube",
-   "credit": "Kan | News - Israeli Public Broadcasting Corporation",
-   "licence": "YouTube, embedded only (standard YouTube licence)",
-   "licence_url": "https://www.youtube.com/static?template=terms",
-   "hosting": "embed",
-   "caption": "A Kan News report on the death of Kahneman at 90, Nobel laureate in economics and one of the leading figures in behavioral economics.",
-   "illustrates": [
-    "c54"
-   ],
-   "spoken": "he",
-   "audio_tracks": [
-    "he",
-    "en"
-   ]
-  },
-  {
-   "id": "m11",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kahneman-768x508-1.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Kahneman-768x508-1.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Unknown authorUnknown author",
-   "licence": "CC0",
-   "hosting": "hotlink",
-   "caption": "Daniel Kahneman, Anne Treisman and Rubén Ardila (left to right), date unknown.",
-   "illustrates": [],
-   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "date": "2016-06-15",
-   "width": 768,
-   "height": 508,
-   "role": "deed"
-  },
-  {
-   "id": "m12",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarcusGaryGenerativeVsSymbolicAI%20StarmusVII.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:MarcusGaryGenerativeVsSymbolicAI_StarmusVII.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Gary Marcus",
-   "licence": "CC BY 3.0",
-   "hosting": "hotlink",
-   "caption": "Gary Marcus lecturing at the Starmus Festival 2024, in front of a slide comparing artificial intelligence with Kahneman's two systems.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by/3.0",
-   "date": "2024-09-04",
-   "width": 1600,
-   "height": 900,
-   "role": "related"
-  },
-  {
-   "id": "m13",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Dual-Process%20Mind.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:The_Dual-Process_Mind.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "RobertJohnsonPhD",
-   "licence": "CC BY 4.0",
-   "hosting": "hotlink",
-   "caption": "A diagram of the two-systems model of thinking, attributed to Kahneman and Jonathan Haidt.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by/4.0",
-   "date": "2025",
-   "width": 720,
-   "height": 768,
-   "role": "related"
-  },
-  {
-   "id": "m14",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weaving%20a%20Wake%20of%20Memories.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Weaving_a_Wake_of_Memories.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Steve Jurvetson",
-   "licence": "CC BY 2.0",
-   "hosting": "hotlink",
-   "caption": "Daniel Kahneman lecturing on stage at a TED conference.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "date": "2010-02-10",
-   "width": 4731,
-   "height": 3744,
-   "role": "deed"
-  },
-  {
-   "id": "m15",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loss%20Aversion.png?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Loss_Aversion.png",
-   "source_name": "Wikimedia Commons",
-   "credit": "Laurenrosenberger",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "caption": "A graph of loss aversion: a loss hurts more than a gain of the same size.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2018-03-06",
-   "width": 1223,
-   "height": 1098,
-   "role": "related"
-  },
-  {
-   "id": "m18",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A4%D7%A7%D7%98%20%D7%94%D7%9E%D7%A1%D7%92%D7%95%D7%A8%20%D7%90%D7%99%D7%9C%D7%95%D7%A1%D7%98%D7%A8%D7%A6%D7%99%D7%94.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A4%D7%A7%D7%98_%D7%94%D7%9E%D7%A1%D7%92%D7%95%D7%A8_%D7%90%D7%99%D7%9C%D7%95%D7%A1%D7%98%D7%A8%D7%A6%D7%99%D7%94.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Mushki Brichta",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "caption": "An illustration of the framing effect: the same operation presented as 90 percent success or as 10 percent failure.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2019-03-24",
-   "width": 3508,
-   "height": 2480,
-   "role": "related"
-  },
-  {
-   "id": "m19",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/East-Jerusalem%20-%20Hosted%20by%20Yuval%20%282%29%20%285364649353%29.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:East-Jerusalem_-_Hosted_by_Yuval_%282%29_%285364649353%29.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "TijsB from Den Haag (The Hague), The Netherlands",
-   "licence": "CC BY-SA 2.0",
-   "hosting": "hotlink",
-   "caption": "Buildings in the Hebrew University student village in Jerusalem, and in the distance the Dome of the Rock.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "date": "2010-10-20",
-   "width": 3872,
-   "height": 2592,
-   "role": "related"
-  },
-  {
-   "id": "m20",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Har%20Hatsofim%20IMG%207694.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Har_Hatsofim_IMG_7694.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "Deror avi",
-   "licence": "CC BY-SA 3.0",
-   "hosting": "hotlink",
-   "caption": "A building at the Hebrew University on Mount Scopus in Jerusalem.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "date": "2009-10-16",
-   "width": 2736,
-   "height": 3648,
-   "role": "related"
-  },
-  {
-   "id": "m21",
-   "kind": "image",
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20University%20Opening%20Ceremony%201925.jpg?width=1280",
-   "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_University_Opening_Ceremony_1925.jpg",
-   "source_name": "Wikimedia Commons",
-   "credit": "The Hebrew University of Jerusalem",
-   "licence": "CC BY-SA 4.0",
-   "hosting": "hotlink",
-   "caption": "The opening ceremony of the Hebrew University of Jerusalem, 1925.",
-   "illustrates": [],
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "date": "2017-02-28",
-   "width": 960,
-   "height": 652,
-   "role": "related"
-  }
- ],
- "check": {
-  "passed": true,
-  "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
-  "checked_at": "2026-11-21T18:07:23Z",
-  "counts": {
-   "confirmed": 62,
-   "not_confirmed": 0,
-   "deleted_sentences": 3,
-   "first_round_confirmed": 74,
-   "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
-  },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
- },
- "meta": {
-  "run": "daniel-kahneman-economics-nobel",
-  "pipeline": "scripts/museum/museum_line.py",
-  "models": {
-   "research": "sonnet-5-5",
-   "extract": "sonnet-5-5",
-   "media": "sonnet-5-5",
-   "write": "opus-5-5 medium",
-   "check": "opus-5-5 medium",
-   "fix": "opus-5-5 medium"
-  },
-  "source_quality": {
-   "sources": 15,
-   "wikipedia": 0,
-   "strong": 6,
-   "ok": true,
-   "warnings": []
-  },
-  "media_dedupe": [
-   {
-    "drop": "m4",
-    "keep": "m3",
-    "by": "reviewed 24.11"
-   },
-   {
-    "drop": "m1",
-    "keep": "m2",
-    "by": "reviewed 24.11"
-   }
   ],
-  "wiki_cleanup": {
-   "at": "2026-11-27T14:32:36Z",
-   "targets": 20,
-   "resourced": 7,
-   "kept_on_other_sources": 0,
-   "deleted": 12
+  "hero_media": [
+    "m5",
+    "m3",
+    "m2",
+    "m11",
+    "m14"
+  ],
+  "glance": [
+    {
+      "label": "Born",
+      "value": "Tel Aviv, 1934",
+      "claims": [
+        "c8"
+      ]
+    },
+    {
+      "label": "The prize",
+      "value": "Nobel Prize in Economics, 2002",
+      "claims": [
+        "c1"
+      ]
+    },
+    {
+      "label": "Research partner",
+      "value": "Amos Tversky",
+      "claims": [
+        "c5"
+      ]
+    },
+    {
+      "label": "The discovery",
+      "value": "Prospect theory, published in 1979",
+      "claims": [
+        "c64",
+        "c65"
+      ]
+    },
+    {
+      "label": "The book",
+      "value": "Thinking, Fast and Slow, 2011",
+      "claims": [
+        "c31"
+      ]
+    },
+    {
+      "label": "University",
+      "value": "Princeton, from 1993",
+      "claims": [
+        "c9"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "A Jewish boy in occupied Paris",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Kahneman was born in Tel Aviv while his mother was visiting her extended family there, but the family's permanent home was in Paris.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "His parents were Jews of Lithuanian origin, and he grew up in France, where, according to Kahneman's autobiography, his father was the chief of research in a large chemical factory.",
+            "claims": [
+              "c17",
+              "c-aud-20261127-4"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "During the Nazi occupation, the family was forced to move again and again.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "In an interview with The Guardian, he said he felt hunted, like rabbits.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "Kahneman also told of an SS soldier who picked him up and hugged him, while he was afraid the soldier would see the Star of David under his sweater.",
+            "claims": [
+              "c66",
+              "c67"
+            ]
+          },
+          {
+            "text": "He wrote that after the encounter he went home more certain than ever that his mother was right: people are endlessly complicated and interesting.",
+            "claims": [
+              "c20"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "His father, who had diabetes and could not get proper treatment during the war, died in 1944, six weeks before D-Day.",
+            "claims": [
+              "c22",
+              "c-aud-20261127-3"
+            ]
+          },
+          {
+            "text": "Afterwards, Kahneman, his mother and his sister moved to Palestine.",
+            "claims": [
+              "c12"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": [
+        "d2",
+        "d4",
+        "d5"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "In the IDF Psychology Branch",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to JTA, Kahneman served in the Israeli army from 1954.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "According to the same source, when he was a professor of psychology at the Hebrew University of Jerusalem, he gave the Israeli military important insights into how to motivate soldiers and reduce mistakes in the heat of battle.",
+            "claims": [
+              "c23"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the IDF Psychology Branch, he noticed the gap between assessments of officer candidates on an obstacle course and what they actually did.",
+            "claims": [
+              "c24"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Kahneman then received his PhD in 1961.",
+            "claims": [
+              "c68"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": []
+    },
+    {
+      "id": "s3",
+      "title": "Two researchers in Jerusalem",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Their long collaboration began after Tversky gave a guest lecture in Kahneman's seminar.",
+            "claims": [
+              "c69",
+              "c70"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1974 the article Judgment under Uncertainty: Heuristics and Biases was published in Science, and it was widely read.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m19",
+        "m20",
+        "m21"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s4",
+      "title": "What they found",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to NPR, Kahneman wrote that some decisions are influenced by shortcuts that fall into predictable patterns.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "A gambler or an investor, for example, might take more risks after a loss.",
+            "claims": [
+              "c41"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to NPR, their research identified irrational decisions that can be understood.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "According to the peak-end rule, colonoscopy patients recalled their pain based only on its peak and on its level at the end of the procedure.",
+            "claims": [
+              "c72"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In the 1977-78 academic year, when Kahneman was at Stanford as a fellow at the Center for Advanced Study in the Behavioral Sciences, the economist Richard Thaler met him and Tversky for the first time.",
+            "claims": [
+              "c60",
+              "c-aud-20261127-2"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m9",
+        "m15",
+        "m18"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s5",
+      "title": "The Nobel Prize, 2002",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The Royal Swedish Academy of Sciences awarded Kahneman the 2002 Prize in Economics.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "He received it for integrating insights from psychological research into economic science, especially concerning judgment and decision-making under uncertainty.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "According to the announcement, economics was generally considered a science that looks at real economies rather than conducting controlled laboratory experiments.",
+            "claims": [
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Kahneman shared the prize with Vernon Smith, who won for establishing laboratory experiments as a tool for economic analysis.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "The prize amount, 10 million Swedish kronor, was shared equally between the two laureates.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "At the time, Kahneman was a professor of psychology and public affairs at Princeton University, a position he had held since 1993.",
+            "claims": [
+              "c9"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He also said he had never taken even a single course in economics.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "According to the Hon website, this is what sets him apart among Nobel laureates in economics: his field of expertise is psychology.",
+            "claims": [
+              "c57"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m5",
+        "m7",
+        "m8"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s6",
+      "title": "A new field and a book for everyone",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the Academy's announcement, Kahneman's work inspired a new generation of researchers in economics and finance, who enriched economic theory with insights from cognitive psychology.",
+            "claims": [
+              "c7"
+            ]
+          },
+          {
+            "text": "According to the Hon website, his insights created and established behavioral economics.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "Social Science Space called him \"The Grandfather of Behavioral Economics\".",
+            "claims": [
+              "c43"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2011 his book Thinking, Fast and Slow was published, and according to JTA it sold more than a million copies around the world.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "In the book he described two kinds of thinking: fast thinking, intuitive and emotional, and slow thinking, more deliberate and logical.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "In 2021 he published, with Olivier Sibony and Cass Sunstein, the best-seller Noise: A Flaw in Human Judgment.",
+            "claims": [
+              "c33"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "At Princeton, Kahneman, together with Eldar Shafir, developed the first psychology for policy course at the School of Public and International Affairs.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "In 2015, a $10 million gift from an anonymous donor funded the establishment of the Kahneman-Treisman Center at the university.",
+            "claims": [
+              "c47"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m3",
+        "m2"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s7",
+      "title": "Recognition",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Kahneman and Tversky jointly received the Grawemeyer Award in Psychology.",
+            "claims": [
+              "c35",
+              "c74",
+              "c-aud-20261127-1"
+            ]
+          },
+          {
+            "text": "In 2013, President Barack Obama awarded him the Presidential Medal of Freedom.",
+            "claims": [
+              "c34"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Princeton's president, Christopher Eisgruber, said that Kahneman changed our understanding of rationality and its limits.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "According to NPR, Kahneman himself credited much of his success to good luck.",
+            "claims": [
+              "c58"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m6"
+      ],
+      "disagreements": [
+        "d3"
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Farewell",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to JTA, Kahneman told The Guardian that he was on the far left of the Israeli political spectrum.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "According to the same source, he was pessimistic about the prospects for peace between Israelis and Palestinians.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Princeton University, Kahneman died on March 27, 2024, at the age of 90.",
+            "claims": [
+              "c54"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m10"
+      ],
+      "disagreements": []
+    },
+    {
+      "id": "s9",
+      "title": "Criticism and questions",
+      "kind": "hard",
+      "paragraphs": [
+        [
+          {
+            "text": "Social Science Space described Thinking, Fast and Slow as readable and erudite pop science, but perhaps a bit too facile.",
+            "claims": [
+              "c42"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Nathan Novemsky, whose doctoral advisor was Kahneman, said that the field Kahneman helped found learned decades later that a little more scientific self-doubt would be helpful for all of us.",
+            "claims": [
+              "c59"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m12",
+        "m13"
+      ],
+      "disagreements": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d2",
+      "question": "When did the family move to Palestine?",
+      "versions": [
+        {
+          "says": "According to the Nobel Prize website, after the father's death in 1944",
+          "claims": [
+            "c12"
+          ]
+        },
+        {
+          "says": "According to Princeton University, in early 1948, shortly before the founding of the state",
+          "claims": [
+            "c13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "Which year was the Grawemeyer Award for?",
+      "versions": [
+        {
+          "says": "According to Social Science Space, 2002",
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "says": "According to the University of Louisville list of recipients, 2003",
+          "claims": [
+            "c-aud-20261127-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "question": "What did Kahneman's father die of?",
+      "versions": [
+        {
+          "says": "According to Social Science Space and Ynetnews, diabetes that was not properly treated during the war",
+          "claims": [
+            "c22",
+            "c-aud-20261127-3"
+          ]
+        },
+        {
+          "says": "According to JTA, a stroke",
+          "claims": [
+            "c21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "question": "What was Kahneman's father's job in France?",
+      "versions": [
+        {
+          "says": "According to Kahneman's autobiography, chief of research in a large chemical factory",
+          "claims": [
+            "c-aud-20261127-4"
+          ]
+        },
+        {
+          "says": "According to JTA, a representative of a cosmetics firm",
+          "claims": [
+            "c17"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [],
+  "claims": [
+    {
+      "id": "c8",
+      "text": "כהנמן נולד ב־1934 בתל אביב, והוא בעל אזרחות אמריקנית וישראלית.",
+      "source": "src2",
+      "quote": "Daniel Kahneman, born 1934 (68 years) in Tel Aviv, Israel (US and Israeli citizen).",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c4",
+      "text": "לפי הודעת האקדמיה, כהנמן הראה כיצד החלטות אנושיות עשויות לסטות באופן שיטתי ממה שחוזה התיאוריה הכלכלית הסטנדרטית.",
+      "source": "src2",
+      "quote": "where he has demonstrated how human decisions may systematically depart from those predicted by standard economic theory",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c5",
+      "text": "יחד עם עמוס טברסקי, שנפטר ב־1996, ניסח כהנמן את תורת הסיכוי כחלופה שמסבירה טוב יותר את ההתנהגות הנצפית.",
+      "source": "src2",
+      "quote": "Together with Amos Tversky (deceased in 1996), he has formulated prospect theory as an alternative, that better accounts for observed behavior.",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c30",
+      "text": "לפי JTA, עבודתו של כהנמן עם טברסקי על הטיות קוגניטיביות ועל תורת הסיכוי סייעה לשנות את גישת הכלכלנים והשיקה למעשה את תחום הכלכלה ההתנהגותית.",
+      "source": "src3",
+      "quote": "helped change that and effectively launched the field of behavioral economics — which in turn has influenced several other fields.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c1",
+      "text": "האקדמיה המלכותית השוודית למדעים החליטה להעניק את פרס 2002 לכלכלה לדניאל כהנמן על שילוב תובנות ממחקר פסיכולוגי במדע הכלכלה, במיוחד בנוגע לשיפוט ולקבלת החלטות בתנאי אי־ודאות.",
+      "source": "src2",
+      "quote": "for having integrated insights from psychological research into economic science, especially concerning human judgment and decision-making under uncertainty",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c31",
+      "text": "ספרו מ־2011 \"לחשוב מהר, לחשוב לאט\" נמכר במיליון עותקים ויותר ברחבי העולם, לפי JTA.",
+      "source": "src3",
+      "quote": "which summarized much of his research, sold over a million copies around the world.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c9",
+      "text": "מ־1993 כיהן כהנמן כפרופסור יוג'ין היגינס לפסיכולוגיה וכפרופסור לענייני ציבור באוניברסיטת פרינסטון.",
+      "source": "src2",
+      "quote": "Since 1993, Eugene Higgins Professor of Psychology and Professor of Public Affairs at Princeton University, NJ, USA.",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c11",
+      "text": "כהנמן נולד בתל אביב בשעה שאמו ביקרה את משפחתה המורחבת; מושב המשפחה הקבוע היה בפריז.",
+      "source": "src4",
+      "quote": "Daniel Kahneman was born in Tel Aviv, Israel, while his mother was visiting her extended family.",
+      "status": "confirmed",
+      "locator": "שורה 9"
+    },
+    {
+      "id": "c17",
+      "text": "לפי JTA, כהנמן נולד בתל אביב להורים יהודים ממוצא ליטאי וגדל בצרפת, שם עבד אביו כנציג חברת קוסמטיקה.",
+      "source": "src3",
+      "quote": "Kahneman, a Tel Aviv native born to Lithuanian Jewish parents, grew up in France, where his father worked as a representative of the cosmetics firm",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c18",
+      "text": "בתקופת הכיבוש הנאצי נאלצה משפחתו של כהנמן לנוד תכופות, והוא סיפר בראיון ל\"גרדיאן\" שהרגיש מצוד, כמו ארנבים.",
+      "source": "src3",
+      "quote": "It felt like being hunted. We had the mentality of rabbits",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c20",
+      "text": "כהנמן כתב שאחרי המפגש חזר הביתה משוכנע מתמיד שאמו צדקה: בני אדם מורכבים ומעניינים עד אין קץ.",
+      "source": "src5",
+      "quote": "I went home more certain than ever that my mother was right: people were endlessly complicated and interesting.",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c21",
+      "text": "לפי JTA, אביו של כהנמן מת משבץ שישה שבועות לפני D-Day.",
+      "source": "src3",
+      "quote": "His father died from a stroke just six weeks before D-Day",
+      "status": "confirmed",
+      "locator": "שורה 7"
+    },
+    {
+      "id": "c22",
+      "text": "לפי Social Science Space, אביו של כהנמן מת מסוכרת שישה שבועות לפני D-Day.",
+      "source": "src6",
+      "quote": "Daniel’s father would die of diabetes six weeks before D-Day",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c12",
+      "text": "לפי אתר פרס נובל, לאחר מות אביו ב־1944 עבר כהנמן עם אמו ואחותו לפלשתינה.",
+      "source": "src4",
+      "quote": "After his father’s death in 1944, he moved with his mother and sister to Palestine.",
+      "status": "confirmed",
+      "locator": "שורה 9"
+    },
+    {
+      "id": "c23",
+      "text": "לפי JTA, כהנמן שירת בצבא הישראלי מ־1954 והציע לצבא תובנות חשובות על האופן להניע חיילים ולהפחית טעויות בלהט הקרב.",
+      "source": "src3",
+      "quote": "where he offered the Israeli military crucial insights into how to motivate soldiers and reduce the number of mistakes made in the heat of battle.",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c24",
+      "text": "בענף הפסיכולוגיה של צה\"ל הבחין כהנמן בפער בין הערכות של מועמדי קצונה במסלול מכשולים לבין ביצועיהם בפועל.",
+      "source": "src6",
+      "quote": "There he noticed a disconnect between assessments of officer candidates made on an obstacle course and their actual performance.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c29",
+      "text": "המאמר \"שיפוט בתנאי אי־ודאות: היוריסטיקות והטיות\" פורסם ב־Science ב־1974 ונקרא רבות.",
+      "source": "src6",
+      "quote": "was published in Science in 1974, and its revelations about how heuristics are deployed under uncertainty were widely read.",
+      "status": "confirmed",
+      "locator": "שורה 20"
+    },
+    {
+      "id": "c41",
+      "text": "לפי NPR, כהנמן כתב שהחלטות מסוימות מושפעות מקיצורי דרך שנופלים בדפוסים צפויים; מהמר או משקיע, למשל, עשויים לקחת יותר סיכונים אחרי הפסד.",
+      "source": "src7",
+      "quote": "A gambler or an investor, for example, might take more risks after losing money in hopes of breaking even.",
+      "status": "confirmed",
+      "locator": "שורה 15"
+    },
+    {
+      "id": "c40",
+      "text": "לפי NPR, מחקרם של כהנמן וטברסקי זיהה החלטות לא רציונליות אך מובנות, כמו שופטים שמעניקים שחרור על תנאי יותר אחרי ארוחת צהריים מאשר כשהם רעבים.",
+      "source": "src7",
+      "quote": "such as judges who grant parole more often after lunch than when they're hungry.",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c60",
+      "text": "באמצע שנות ה־70 בסטנפורד החל כהנמן לעבוד עם הכלכלן ריצ'רד תיילר על אפקט ההקניה ועל חשבונאות מנטלית.",
+      "source": "src6",
+      "quote": "Kahneman started working with an actual economist, Richard Thaler on what was termed the",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c3",
+      "text": "לפי ההודעה, הכלכלה נחשבה בדרך כלל למדע לא־ניסויי, המתבסס על התבוננות בכלכלות אמיתיות ולא על ניסויי מעבדה מבוקרים.",
+      "source": "src2",
+      "quote": "Economics has also been widely considered a non-experimental science, relying on observation of real-world economies rather than controlled laboratory experiments.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c2",
+      "text": "את הפרס חלק כהנמן עם ורנון סמית', על ביסוס הניסויים במעבדה ככלי בניתוח כלכלי אמפירי.",
+      "source": "src2",
+      "quote": "for having established laboratory experiments as a tool in empirical economic analysis, especially in the study of alternative market mechanisms",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c10",
+      "text": "סכום הפרס, 10 מיליון כתר שוודי, חולק שווה בשווה בין שני הזוכים.",
+      "source": "src2",
+      "quote": "The Prize amount: SEK 10 million, will be shared equally among the Laureates",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c57",
+      "text": "לפי אתר הון, כהנמן הוא זוכה נובל לכלכלה ייחודי משום שתחום התמחותו הוא פסיכולוגיה ולא כלכלה.",
+      "source": "src8",
+      "quote": "דניאל כהנמן (1934) הוא זוכה פרס נובל לכלכלה ייחודי, כיוון שתחום התמחותו כלל לא כלכלה אלא פסיכולוגיה.",
+      "status": "confirmed",
+      "locator": "שורה 1"
+    },
+    {
+      "id": "c7",
+      "text": "לפי הודעת האקדמיה, עבודתו של כהנמן עוררה השראה בדור חדש של חוקרים בכלכלה ובמימון להעשיר את התיאוריה הכלכלית בתובנות מהפסיכולוגיה הקוגניטיבית.",
+      "source": "src2",
+      "quote": "His work has inspired a new generation of researchers in economics and finance to enrich economic theory using insights from cognitive psychology into intrinsic human motivation.",
+      "status": "confirmed",
+      "locator": "שורה 6"
+    },
+    {
+      "id": "c56",
+      "text": "לפי אתר הון, תובנותיו של כהנמן יצרו וביססו את הכלכלה ההתנהגותית.",
+      "source": "src8",
+      "quote": "התובנות של כהנמן יצרו וביססו את הכלכלה ההתנהגותית — כלכלה שמנסה להעריך",
+      "status": "confirmed",
+      "locator": "שורה 13"
+    },
+    {
+      "id": "c43",
+      "text": "Social Science Space כינה את כהנמן \"סבא של הכלכלה ההתנהגותית\".",
+      "source": "src6",
+      "quote": "Daniel Kahneman, 1934-2024: The Grandfather of Behavioral Economics",
+      "status": "confirmed",
+      "locator": "שורה 2"
+    },
+    {
+      "id": "c32",
+      "text": "בספר תיאר כהנמן חשיבה מהירה, אינטואיטיבית ורגשית, וחשיבה איטית, מושקלת והגיונית יותר.",
+      "source": "src9",
+      "quote": "He described a fast-thinking approach that is intuitive and emotional and a slower-thinking approach that is more deliberate and logical.",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c33",
+      "text": "ב־2021 פרסם כהנמן יחד עם אוליבייה סיבוני וקאס סאנסטיין את הרב־מכר \"רעש: פגם בשיפוט האנושי\".",
+      "source": "src9",
+      "quote": "In 2021, he co-authored, with Olivier Sibony and Cass R. Sunstein, the best-seller",
+      "status": "confirmed",
+      "locator": "שורה 14"
+    },
+    {
+      "id": "c48",
+      "text": "בפרינסטון פיתח כהנמן עם אלדר שפיר את קורס הפסיכולוגיה למדיניות הראשון בבית הספר לענייני ציבור ובינלאומיים.",
+      "source": "src9",
+      "quote": "developed the first psychology for policy course to be taught in the School of Public and International Affairs.",
+      "status": "confirmed",
+      "locator": "שורה 23"
+    },
+    {
+      "id": "c47",
+      "text": "ב־2015 מימנה מתנה של 10 מיליון דולר מתורם אנונימי את הקמת מרכז כהנמן־טרייסמן באוניברסיטת פרינסטון.",
+      "source": "src9",
+      "quote": "a $10 million gift from an anonymous donor who admired Kahneman and his wife",
+      "status": "confirmed",
+      "locator": "שורה 16"
+    },
+    {
+      "id": "c35",
+      "text": "לפי Social Science Space, כהנמן וטברסקי קיבלו במשותף את פרס גרוומאייר ב־2002.",
+      "source": "src6",
+      "quote": "two awarded jointly with Tversky: the Distinguished Scientific Contribution Award of the American Psychological Association in 1982 and the Grawemeyer Prize in 2002.",
+      "status": "confirmed",
+      "locator": "שורה 25"
+    },
+    {
+      "id": "c34",
+      "text": "הנשיא ברק אובמה העניק לכהנמן את מדליית החירות הנשיאותית ב־2013.",
+      "source": "src3",
+      "quote": "President Barack Obama awarded Kahneman the Presidential Medal of Freedom in 2013.",
+      "status": "confirmed",
+      "locator": "שורה 11"
+    },
+    {
+      "id": "c39",
+      "text": "נשיא פרינסטון, כריסטופר אייזגרובר, אמר שכהנמן שינה את הבנתנו לגבי הרציונליות וגבולותיה.",
+      "source": "src9",
+      "quote": "Danny Kahneman changed how we understand rationality and its limits",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c58",
+      "text": "לפי NPR, כהנמן ייחס חלק גדול מהצלחתו למזל טוב.",
+      "source": "src7",
+      "quote": "Kahneman, who also received the Presidential Medal of Freedom in 2013, credited much of his success to good fortune.",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c51",
+      "text": "לפי JTA, כהנמן אמר ל\"גרדיאן\" שהוא נמצא בקצה השמאלי של הקשת הפוליטית בישראל.",
+      "source": "src3",
+      "quote": "after acknowledging that he was on the far left of Israel",
+      "status": "confirmed",
+      "locator": "שורה 13"
+    },
+    {
+      "id": "c52",
+      "text": "לפי JTA, כהנמן היה פסימי לגבי סיכויי השלום בין ישראלים לפלסטינים.",
+      "source": "src3",
+      "quote": "he was a pessimist about the prospects for Israelis and Palestinians to make peace.",
+      "status": "confirmed",
+      "locator": "שורה 12"
+    },
+    {
+      "id": "c54",
+      "text": "כהנמן מת ב־27 במרץ בגיל 90, לפי אוניברסיטת פרינסטון.",
+      "source": "src9",
+      "quote": "a Nobel laureate in economics whose groundbreaking behavioral science research changed our understanding of how people think and make decisions, died on March 27. He was 90.",
+      "status": "confirmed",
+      "locator": "שורה 3"
+    },
+    {
+      "id": "c42",
+      "text": "Social Science Space מתאר את \"לחשוב מהר, לחשוב לאט\" כמדע פופולרי קריא ומלומד, אך אולי קצת פשטני מדי.",
+      "source": "src6",
+      "quote": "It was pop science at its most glorious – readable, erudite and perhaps a bit too facile.",
+      "status": "confirmed",
+      "locator": "שורה 10"
+    },
+    {
+      "id": "c59",
+      "text": "נתן נובמסקי, מי שכהנמן היה מנחה הדוקטורט שלו, אמר שהתחום שכהנמן עזר לייסד למד עשורים אחר כך שקצת יותר ספק מדעי עצמי היה מועיל לכולנו.",
+      "source": "src9",
+      "quote": "The field he helped found would come to see, decades later, that a little more scientific self-doubt would indeed be very helpful for all of us.",
+      "status": "confirmed",
+      "locator": "שורה 26"
+    },
+    {
+      "id": "c13",
+      "text": "לפי אוניברסיטת פרינסטון, כהנמן ומשפחתו היגרו בתחילת 1948 לפלשתינה הנתונה לשלטון בריטי, זמן קצר לפני הקמת מדינת ישראל.",
+      "source": "src9",
+      "quote": "immigrated in early 1948 to British-controlled Palestine shortly before the formation of the modern state of Israel",
+      "status": "confirmed",
+      "locator": "שורה 18"
+    },
+    {
+      "id": "c64",
+      "text": "התגלית: תורת הסיכוי, פורסמה ב־1979",
+      "source": "src10",
+      "quote": "These findings formed the basis of Prospect Theory, which they published in a landmark paper in 1979.",
+      "status": "confirmed",
+      "locator": "שורה 81"
+    },
+    {
+      "id": "c65",
+      "text": "התגלית: תורת הסיכוי, פורסמה ב־1979",
+      "source": "src11",
+      "quote": "Econometrica: Mar, 1979, Volume 47, Issue 2",
+      "status": "confirmed",
+      "locator": "שורה 150"
+    },
+    {
+      "id": "c66",
+      "text": "כהנמן סיפר גם על חייל אס־אס שהרים אותו וחיבק אותו, בזמן שהוא פחד שהחייל יראה את כוכב המגן דוד מתחת לסוודר.",
+      "source": "src10",
+      "quote": "I was terrified that he would notice the star inside my sweater.",
+      "status": "confirmed",
+      "locator": "שורה 51"
+    },
+    {
+      "id": "c67",
+      "text": "כהנמן סיפר גם על חייל אס־אס שהרים אותו וחיבק אותו, בזמן שהוא פחד שהחייל יראה את כוכב המגן דוד מתחת לסוודר.",
+      "source": "src10",
+      "quote": "Then he beckoned me over, picked me up, and hugged me.",
+      "status": "confirmed",
+      "locator": "שורה 51"
+    },
+    {
+      "id": "c68",
+      "text": "אחר כך כהנמן כתב עבודת דוקטורט, שהוגשה ב־1961.",
+      "source": "src12",
+      "quote": "in 1958 gained a scholarship to the University of California, Berkeley, where he received his PhD in 1961.",
+      "status": "confirmed",
+      "locator": "שורה 4"
+    },
+    {
+      "id": "c69",
+      "text": "שיתוף הפעולה הארוך שלהם התחיל אחרי שטברסקי נתן הרצאת אורח בסמינר של כהנמן.",
+      "source": "src13",
+      "quote": "And yet for some reason Danny had invited Amos to come to his seminar to talk about whatever he wanted to talk about.",
+      "status": "confirmed",
+      "locator": "שורה 63"
+    },
+    {
+      "id": "c70",
+      "text": "שיתוף הפעולה הארוך שלהם התחיל אחרי שטברסקי נתן הרצאת אורח בסמינר של כהנמן.",
+      "source": "src12",
+      "quote": "graduate seminar on the applications of psychology to real-world problems",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c72",
+      "text": "כלל השיא־סוף קובע שההתרשמות שלנו מאירוע שעבר נקבעת בעיקר לפי רגע השיא ורגע הסיום, ולא לפי סך ההנאה והסבל.",
+      "source": "src14",
+      "quote": "Second the \"peak end rule,\" recalled ratings depended only on the peak of pain and it's level at the end of the procedure.",
+      "status": "confirmed",
+      "locator": "שורה 8"
+    },
+    {
+      "id": "c73",
+      "text": "הוא גם אמר שמעולם לא למד אפילו קורס אחד בכלכלה.",
+      "source": "src15",
+      "quote": "he said he has never taken a course in economics.",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c74",
+      "text": "כהנמן וטברסקי קיבלו יחד את פרס גרוומאייר.",
+      "source": "src16",
+      "quote": "The Grawemeyer Award recognizes Kahneman and his former colleague Amos Tversky",
+      "status": "confirmed",
+      "locator": "שורה 5"
+    },
+    {
+      "id": "c-aud-20261127-1",
+      "text": "כהנמן וטברסקי קיבלו יחד את פרס גרוומאייר לפסיכולוגיה לשנת 2003.",
+      "source": "src9001",
+      "quote": "2003 Daniel Kahneman Amos Tversky",
+      "locator": "audit 2026-11-27",
+      "status": "confirmed",
+      "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-aud-20261127-2",
+      "text": "בשנת הלימודים 1977–1978, כשכהנמן שהה בסטנפורד כעמית במרכז למחקר מתקדם במדעי ההתנהגות, הכלכלן ריצ'רד תיילר נפגש לראשונה איתו ועם טברסקי.",
+      "source": "src9002",
+      "quote": "Fuchs ultimately arranged the first meeting with Kahneman and Tversky",
+      "locator": "audit 2026-11-27",
+      "status": "confirmed",
+      "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-aud-20261127-3",
+      "text": "אביו, שחלה בסוכרת ולא קיבל טיפול מתאים בזמן המלחמה, מת ב־1944, שישה שבועות לפני D-Day.",
+      "source": "src10",
+      "quote": "His father, who had diabetes, was unable to receive proper treatment during the war and died in 1944",
+      "locator": "audit 2026-11-27",
+      "status": "confirmed",
+      "checker_note": "audit: quote found on the fetched page"
+    },
+    {
+      "id": "c-aud-20261127-4",
+      "text": "הוריו היו יהודים ממוצא ליטאי, והוא גדל בצרפת, שם היה אביו ראש המחקר במפעל כימי גדול.",
+      "source": "src9003",
+      "quote": "My father was the chief of research in a large chemical factory.",
+      "locator": "audit 2026-11-27",
+      "status": "confirmed",
+      "checker_note": "audit: quote found on the fetched page"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src2",
+      "label": "Nobel Foundation / Royal Swedish Academy of Sciences, press release, 9.10.2002",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/",
+      "kind": "official"
+    },
+    {
+      "id": "src3",
+      "label": "The Forward, 27.3.2024",
+      "url": "https://forward.com/fast-forward/597172/israeli-american-nobelist-daniel-kahneman-who-reframed-economic-decision-making-dies-at-90/",
+      "kind": "press"
+    },
+    {
+      "id": "src4",
+      "label": "NobelPrize.org, Daniel Kahneman – Facts",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/facts/",
+      "kind": "official"
+    },
+    {
+      "id": "src5",
+      "label": "Econlib, EconLog blog: post by David Henderson, 2024",
+      "url": "https://www.econlib.org/?p=72136",
+      "kind": "blog"
+    },
+    {
+      "id": "src6",
+      "label": "Social Science Space, 2024",
+      "url": "https://www.socialsciencespace.com/2024/03/daniel-kahneman-1934-2024-the-grandfather-of-behavioral-economics/",
+      "kind": "press"
+    },
+    {
+      "id": "src7",
+      "label": "NPR, 27.3.2024",
+      "url": "https://www.npr.org/2024/03/27/1241206604/thinking-fast-slow-psychology-behavioral-economics-daniel-kahneman-obit-nobel",
+      "kind": "press"
+    },
+    {
+      "id": "src8",
+      "label": "Hon (hon.co.il), Nobel Prize laureates",
+      "url": "https://www.hon.co.il/?p=113106",
+      "kind": "press"
+    },
+    {
+      "id": "src9",
+      "label": "Princeton University, 28.3.2024",
+      "url": "https://www.princeton.edu/news/2024/03/28/daniel-kahneman-pioneering-behavioral-psychologist-nobel-laureate-and-giant-field",
+      "kind": "organisation"
+    },
+    {
+      "id": "src10",
+      "label": "Ynetnews: The psychologist who transformed economic thinking",
+      "url": "https://www.ynetnews.com/health_science/article/rydgapa61l",
+      "kind": "press"
+    },
+    {
+      "id": "src11",
+      "label": "The Econometric Society: article page for \"Prospect Theory: An Analysis of Decision under Risk\" (Econometrica, 1979)",
+      "url": "https://www.econometricsociety.org/publications/econometrica/1979/03/01/prospect-theory-analysis-decision-under-risk",
+      "kind": "academic"
+    },
+    {
+      "id": "src12",
+      "label": "Lindau Nobel Laureate Meetings Mediatheque: Daniel Kahneman, CV",
+      "url": "https://www.mediatheque.lindau-nobel.org/laureates/kahneman/cv",
+      "kind": "organisation"
+    },
+    {
+      "id": "src13",
+      "label": "Association for Psychological Science (excerpt from Vanity Fair): the Kahneman–Tversky story",
+      "url": "https://psychologicalscience.org/?p=128691",
+      "kind": "press"
+    },
+    {
+      "id": "src14",
+      "label": "Scientific American guest blog (opinion post by Jag Bhalla): Colonoscopies Clarify Inner Workings of Minds",
+      "url": "https://www.scientificamerican.com/blog/mind-guest-blog/colonoscopies-clarify-inner-workings-of-minds/",
+      "kind": "blog"
+    },
+    {
+      "id": "src15",
+      "label": "The Daily Princetonian: Kahneman wins Nobel Prize in economics for behavioral study",
+      "url": "https://www.dailyprincetonian.com/article/2002/10/kahneman-wins-nobel-prize-in-economics-for-behavioral-study",
+      "kind": "press"
+    },
+    {
+      "id": "src16",
+      "label": "The Daily Princetonian: Nobel winner Kahneman grabs $200K psych prize",
+      "url": "https://www.dailyprincetonian.com/article/2002/12/nobel-winner-kahneman-grabs-200k-psych-prize",
+      "kind": "press"
+    },
+    {
+      "id": "src9001",
+      "label": "University of Louisville, Grawemeyer Award Previous Recipients",
+      "url": "https://awards.louisville.edu/grawemeyer-award-previous-recipients",
+      "kind": "official",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "src9002",
+      "label": "CASBS, Stanford University, CASBS and the history of behavioral economics",
+      "url": "https://casbs.stanford.edu/news/casbs-history-behavioral-economics",
+      "kind": "other",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "src9003",
+      "label": "Kahneman, Nobel autobiography (Nobel Prize, 2002), via RePEc",
+      "url": "https://ideas.repec.org/p/ris/nobelp/2002_003.html",
+      "kind": "official",
+      "date": "2026-11-27"
+    }
+  ],
+  "media": [
+    {
+      "id": "m2",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Kahneman%20%283283955327%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_%283283955327%29.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "nrkbeta",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "caption": "Daniel Kahneman, in glasses and a suit, sits on a stage in front of a DLD sign, 2009.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2009-01-27",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "id": "m3",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Prof.%20Daniel%20Kahneman%20and%20Prof.%20Maya%20Bar%20Hillel%202.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Prof._Daniel_Kahneman_and_Prof._Maya_Bar_Hillel_2.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Ohadinbar",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "caption": "Prof. Daniel Kahneman and Prof. Maya Bar-Hillel sit on a stage and talk about Kahneman's research.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2014-06-12",
+      "width": 1392,
+      "height": 1032
+    },
+    {
+      "id": "m5",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PikiWiki%20Israel%209695%20jewish%20laureates%20promenade%20in%20rishon%20lezion.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_9695_jewish_laureates_promenade_in_rishon_lezion.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Dr. Avishai Teicher",
+      "licence": "CC BY 2.5",
+      "hosting": "hotlink",
+      "caption": "A stone pillar with a bronze plaque bearing the name Kahneman, Daniel and the year 2002 in economics, on the Avenue of Nobel Laureates in Rishon LeZion.",
+      "illustrates": [
+        "c1"
+      ],
+      "licence_url": "https://creativecommons.org/licenses/by/2.5",
+      "date": "2010-10-13",
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "id": "m6",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=001RFLyijjw",
+      "youtube_id": "001RFLyijjw",
+      "source_page": "https://www.youtube.com/watch?v=001RFLyijjw",
+      "source_name": "YouTube",
+      "credit": "yes tv",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "An episode of yes's series 'The Nobelists' about Prof. Daniel Kahneman and Israeli Nobel laureates.",
+      "illustrates": [],
+      "spoken": "he",
+      "audio_tracks": [
+        "he"
+      ]
+    },
+    {
+      "id": "m7",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=7mxWE-34qCU",
+      "youtube_id": "7mxWE-34qCU",
+      "source_page": "https://www.youtube.com/watch?v=7mxWE-34qCU",
+      "source_name": "YouTube",
+      "credit": "YouTube",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "Kahneman's prize lecture, 'Maps of Bounded Rationality'.",
+      "illustrates": [
+        "c1",
+        "c4"
+      ],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m8",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=E5epSJmOois",
+      "youtube_id": "E5epSJmOois",
+      "source_page": "https://www.youtube.com/watch?v=E5epSJmOois",
+      "source_name": "YouTube",
+      "credit": "YouTube",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "An interview with Daniel Kahneman and Vernon Smith, who shared the Nobel Prize in Economics.",
+      "illustrates": [
+        "c2"
+      ],
+      "spoken": "en",
+      "audio_tracks": [
+        "en"
+      ]
+    },
+    {
+      "id": "m9",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=0HsOR3AYSq4",
+      "youtube_id": "0HsOR3AYSq4",
+      "source_page": "https://www.youtube.com/watch?v=0HsOR3AYSq4",
+      "source_name": "YouTube",
+      "credit": "Hila Weissberg",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "An interview with Kahneman by Hila Weisberg on decision-making, investments and happiness.",
+      "illustrates": [
+        "c40"
+      ],
+      "spoken": "he",
+      "audio_tracks": [
+        "he"
+      ]
+    },
+    {
+      "id": "m10",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=C0PWWkFgObk",
+      "youtube_id": "C0PWWkFgObk",
+      "source_page": "https://www.youtube.com/watch?v=C0PWWkFgObk",
+      "source_name": "YouTube",
+      "credit": "Kan | News - Israeli Public Broadcasting Corporation",
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "A Kan News report on the death of Kahneman at 90, Nobel laureate in economics and one of the leading figures in behavioral economics.",
+      "illustrates": [
+        "c54"
+      ],
+      "spoken": "he",
+      "audio_tracks": [
+        "he",
+        "en"
+      ]
+    },
+    {
+      "id": "m11",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kahneman-768x508-1.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kahneman-768x508-1.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Unknown authorUnknown author",
+      "licence": "CC0",
+      "hosting": "hotlink",
+      "caption": "Daniel Kahneman, Anne Treisman and Rubén Ardila (left to right), date unknown.",
+      "illustrates": [],
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "date": "2016-06-15",
+      "width": 768,
+      "height": 508,
+      "role": "deed"
+    },
+    {
+      "id": "m12",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MarcusGaryGenerativeVsSymbolicAI%20StarmusVII.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:MarcusGaryGenerativeVsSymbolicAI_StarmusVII.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Gary Marcus",
+      "licence": "CC BY 3.0",
+      "hosting": "hotlink",
+      "caption": "Gary Marcus lecturing at the Starmus Festival 2024, in front of a slide comparing artificial intelligence with Kahneman's two systems.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "2024-09-04",
+      "width": 1600,
+      "height": 900,
+      "role": "related"
+    },
+    {
+      "id": "m13",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Dual-Process%20Mind.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_Dual-Process_Mind.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "RobertJohnsonPhD",
+      "licence": "CC BY 4.0",
+      "hosting": "hotlink",
+      "caption": "A diagram of the two-systems model of thinking, attributed to Kahneman and Jonathan Haidt.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2025",
+      "width": 720,
+      "height": 768,
+      "role": "related"
+    },
+    {
+      "id": "m14",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weaving%20a%20Wake%20of%20Memories.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Weaving_a_Wake_of_Memories.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Steve Jurvetson",
+      "licence": "CC BY 2.0",
+      "hosting": "hotlink",
+      "caption": "Daniel Kahneman lecturing on stage at a TED conference.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-02-10",
+      "width": 4731,
+      "height": 3744,
+      "role": "deed"
+    },
+    {
+      "id": "m15",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Loss%20Aversion.png?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Loss_Aversion.png",
+      "source_name": "Wikimedia Commons",
+      "credit": "Laurenrosenberger",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "caption": "A graph of loss aversion: a loss hurts more than a gain of the same size.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2018-03-06",
+      "width": 1223,
+      "height": 1098,
+      "role": "related"
+    },
+    {
+      "id": "m18",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D7%90%D7%A4%D7%A7%D7%98%20%D7%94%D7%9E%D7%A1%D7%92%D7%95%D7%A8%20%D7%90%D7%99%D7%9C%D7%95%D7%A1%D7%98%D7%A8%D7%A6%D7%99%D7%94.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A4%D7%A7%D7%98_%D7%94%D7%9E%D7%A1%D7%92%D7%95%D7%A8_%D7%90%D7%99%D7%9C%D7%95%D7%A1%D7%98%D7%A8%D7%A6%D7%99%D7%94.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Mushki Brichta",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "caption": "An illustration of the framing effect: the same operation presented as 90 percent success or as 10 percent failure.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2019-03-24",
+      "width": 3508,
+      "height": 2480,
+      "role": "related"
+    },
+    {
+      "id": "m19",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/East-Jerusalem%20-%20Hosted%20by%20Yuval%20%282%29%20%285364649353%29.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:East-Jerusalem_-_Hosted_by_Yuval_%282%29_%285364649353%29.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "TijsB from Den Haag (The Hague), The Netherlands",
+      "licence": "CC BY-SA 2.0",
+      "hosting": "hotlink",
+      "caption": "Buildings in the Hebrew University student village in Jerusalem, and in the distance the Dome of the Rock.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2010-10-20",
+      "width": 3872,
+      "height": 2592,
+      "role": "related"
+    },
+    {
+      "id": "m20",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Har%20Hatsofim%20IMG%207694.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Har_Hatsofim_IMG_7694.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "Deror avi",
+      "licence": "CC BY-SA 3.0",
+      "hosting": "hotlink",
+      "caption": "A building at the Hebrew University on Mount Scopus in Jerusalem.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2009-10-16",
+      "width": 2736,
+      "height": 3648,
+      "role": "related"
+    },
+    {
+      "id": "m21",
+      "kind": "image",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hebrew%20University%20Opening%20Ceremony%201925.jpg?width=1280",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hebrew_University_Opening_Ceremony_1925.jpg",
+      "source_name": "Wikimedia Commons",
+      "credit": "The Hebrew University of Jerusalem",
+      "licence": "CC BY-SA 4.0",
+      "hosting": "hotlink",
+      "caption": "The opening ceremony of the Hebrew University of Jerusalem, 1925.",
+      "illustrates": [],
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-02-28",
+      "width": 960,
+      "height": 652,
+      "role": "related"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
+    "checked_at": "2026-11-21T18:07:23Z",
+    "counts": {
+      "confirmed": 62,
+      "not_confirmed": 0,
+      "deleted_sentences": 3,
+      "first_round_confirmed": 74,
+      "first_round_contradicted": 1,
+      "first_round_unverifiable": 3,
+      "w1_fixed": 9
+    },
+    "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+    "w1": {
+      "date": "2026-12-15",
+      "real": 9,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 1
+    }
+  },
+  "meta": {
+    "run": "daniel-kahneman-economics-nobel",
+    "pipeline": "scripts/museum/museum_line.py",
+    "models": {
+      "research": "sonnet-5-5",
+      "extract": "sonnet-5-5",
+      "media": "sonnet-5-5",
+      "write": "opus-5-5 medium",
+      "check": "opus-5-5 medium",
+      "fix": "opus-5-5 medium"
+    },
+    "source_quality": {
+      "sources": 15,
+      "wikipedia": 0,
+      "strong": 6,
+      "ok": true,
+      "warnings": []
+    },
+    "media_dedupe": [
+      {
+        "drop": "m4",
+        "keep": "m3",
+        "by": "reviewed 24.11"
+      },
+      {
+        "drop": "m1",
+        "keep": "m2",
+        "by": "reviewed 24.11"
+      }
+    ],
+    "wiki_cleanup": {
+      "at": "2026-11-27T14:32:36Z",
+      "targets": 20,
+      "resourced": 7,
+      "kept_on_other_sources": 0,
+      "deleted": 12
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "claude-opus-5-5",
+    "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
+    "checked_at": "2026-11-27T14:32:50Z",
+    "passed": true,
+    "items": 103,
+    "pairs_checked": 3,
+    "reused": 100,
+    "first_round_flagged": 0,
+    "still_flagged": 0,
+    "flagged": [],
+    "quote_translations": {
+      "c57": "Daniel Kahneman (1934) is a unique Nobel laureate in economics, since his field of expertise is not economics at all but psychology.",
+      "c56": "Kahneman's insights created and established behavioral economics — economics that tries to estimate"
+    }
   }
- },
- "lang": "en",
- "translation": {
-  "from": "he",
-  "translator": "claude-opus-5-5",
-  "checker": "claude-opus-5-5 (separate call, blind to the translation prompt)",
-  "checked_at": "2026-11-27T14:32:50Z",
-  "passed": true,
-  "items": 103,
-  "pairs_checked": 3,
-  "reused": 100,
-  "first_round_flagged": 0,
-  "still_flagged": 0,
-  "flagged": [],
-  "quote_translations": {
-   "c57": "Daniel Kahneman (1934) is a unique Nobel laureate in economics, since his field of expertise is not economics at all but psychology.",
-   "c56": "Kahneman's insights created and established behavioral economics — economics that tries to estimate"
-  }
- }
 }

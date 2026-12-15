@@ -297,15 +297,20 @@
    "deed_en": "rigid airship",
    "source": "",
    "found_in": "history 12.12-14.12",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אושר למחקר ב-12.12, עוד לא נחקר",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:58Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "david-schwarz-aluminium-rigid-airship"
   },
   {
    "id": "L0025",
@@ -315,15 +320,20 @@
    "deed_en": "",
    "source": "",
    "found_in": "history 12.12-14.12",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אושר למחקר ב-12.12, עוד לא נחקר",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:59Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "emanuel-goldberg-statistical-machine"
   },
   {
    "id": "L0026",
@@ -351,15 +361,20 @@
    "deed_en": "bacterial vs viral blood test",
    "source": "https://en.wikipedia.org/wiki/List_of_Israeli_inventions_and_discoveries",
    "found_in": "Wikipedia Israeli inventions list",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין באתר ובקטלוג הישן שום עמוד על בדיקת דם שמבחינה בין זיהום חיידקי לנגיפי; ברשימת הלידים מופיע רק הליד של הריצה הנוכחית (L0027).",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:59Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "memed-bacterial-viral-infection-blood-test"
   },
   {
    "id": "L0028",
@@ -369,15 +384,20 @@
    "deed_en": "recombinant interferon",
    "source": "https://en.wikipedia.org/wiki/List_of_Israeli_inventions_and_discoveries",
    "found_in": "Wikipedia Israeli inventions list",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין באתר ולא ברשימה שום אזכור של רבל או של אינטרפרון; דף קופקסון של מכון ויצמן הוא תרופה אחרת לטרשת נפוצה של חוקרים אחרים.",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:59Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "michel-revel-recombinant-interferon-beta"
   },
   {
    "id": "L0029",
@@ -423,15 +443,20 @@
    "deed_en": "Ukraine siren alert system",
    "source": "https://en.wikipedia.org/wiki/List_of_Israeli_inventions_and_discoveries",
    "found_in": "Wikipedia Israeli inventions list",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין באתר שום אזכור של מרדלר או של מערכת התרעה לאוקראינה; האזעקות שמוזכרות באתר שייכות לכיפת ברזל ולבית החולים השדה באוקראינה.",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:59Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "bernard-moerdler-ukraine-siren-alerts"
   },
   {
    "id": "L0032",
@@ -441,15 +466,20 @@
    "deed_en": "hybrid cucumber seeds",
    "source": "https://en.wikipedia.org/wiki/List_of_Israeli_inventions_and_discoveries",
    "found_in": "Wikipedia Israeli inventions list",
-   "status": "in-research",
+   "status": "researched",
    "reason": "אין באתר שום אזכור של גלון או של זרעי מלפפון היברידיים; בדפי עגבניית השרי והמלון גליה מדובר בחוקרים ובגידולים אחרים.",
    "found": "2026-12-14",
    "history": [
     {
      "at": "2026-12-15T06:09:59Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T07:37:04Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "esra-galun-hybrid-cucumber-seeds"
   },
   {
    "id": "L0033",
@@ -459,9 +489,15 @@
    "deed_en": "Accra 2012 collapse rescue",
    "source": "https://www.idf.il/en/mini-sites/humanitarian-missions/the-idf-s-humanitarian-aid-through-the-years/",
    "found_in": "IDF humanitarian aid through the years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין באתר ולא ברשימה דף על חילוץ בקריסת הכלבו באקרה; גאנה מוזכרת באתר רק בהקשרים אחרים.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:01:07Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0034",
@@ -471,9 +507,15 @@
    "deed_en": "Gujarat 2001 field hospital",
    "source": "https://www.idf.il/en/mini-sites/humanitarian-missions/the-idf-s-humanitarian-aid-through-the-years/",
    "found_in": "IDF humanitarian aid through the years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין באתר ולא ברשימה שום אזכור של רעידת האדמה בגוג'ראט או של בית חולים שדה בהודו ב-2001.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:01:07Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0035",
@@ -483,9 +525,15 @@
    "deed_en": "Armenia 1988 earthquake rescue",
    "source": "https://www.idf.il/en/mini-sites/humanitarian-missions/the-idf-s-humanitarian-aid-through-the-years/",
    "found_in": "IDF humanitarian aid through the years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין דף על המשלחת לארמניה; היא מוזכרת רק במשפט רקע בדף החילוץ בניירובי ובדף גומה, שעוסקים במעשים אחרים.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:23:52Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0036",
@@ -495,9 +543,15 @@
    "deed_en": "optical tweezers",
    "source": "https://en.wikipedia.org/wiki/List_of_Jewish_Nobel_laureates",
    "found_in": "Wikipedia Jewish Nobel laureates",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין שום דף מוזיאון, פריט קטלוג חי או שורה ברשימה הישנה על אשקין או על הפינצטה האופטית.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:23:52Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0037",
@@ -507,9 +561,15 @@
    "deed_en": "nuclear magnetic resonance",
    "source": "https://en.wikipedia.org/wiki/List_of_Jewish_Nobel_laureates",
    "found_in": "Wikipedia Jewish Nobel laureates",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין דף על פליקס בלוך; דף איזידור רבי (isidor-rabi-nuclear-magnetic-resonance) מזכיר את גילוי ה-NMR של בלוך ופרסל רק כתוצאה של שיטת רבי, אז זה מעשה נפרד של אדם אחר — חדש, אבל הדף החדש צריך להיבדל מדף רבי.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:23:52Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0038",
@@ -519,9 +579,15 @@
    "deed_en": "invention of holography",
    "source": "https://en.wikipedia.org/wiki/List_of_Jewish_Nobel_laureates",
    "found_in": "Wikipedia Jewish Nobel laureates",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין דף על גאבור או על המצאת ההולוגרפיה; האזכור היחיד של הולוגרפיה הוא בדף בקנשטיין על עיקרון הולוגרפי בפיזיקה, שאינו קשור.",
-   "found": "2026-12-14"
+   "found": "2026-12-14",
+   "history": [
+    {
+     "at": "2026-12-15T07:23:52Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0039",

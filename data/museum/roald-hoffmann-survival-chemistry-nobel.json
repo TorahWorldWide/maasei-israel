@@ -501,7 +501,7 @@
       ]
      },
      {
-      "text": "לפי המכון, הוא פרסם יותר מ-450 מאמרים מדעיים, ויש לו יותר מ-25 תארי כבוד.",
+      "text": "לפי המכון, נכון ל-2026 הוא פרסם יותר מ-450 מאמרים מדעיים, ויש לו יותר מ-25 תארי כבוד.",
       "claims": [
        "c52",
        "c51"
@@ -772,6 +772,24 @@
      "says": "האנציקלופדיה יודאיקה: הכוחות הסובייטיים נכנסו שוב לזלוצ'וב ב-13 ביולי 1944",
      "claims": [
       "c-aud-20261127-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d9002",
+   "question": "כמה יהודים נהרגו בפוגרום בזלוצ'וב ביולי 1941?",
+   "versions": [
+    {
+     "says": "השאלה בראיון עם הופמן: 3,000 יהודים מקומיים",
+     "claims": [
+      "c74"
+     ]
+    },
+    {
+     "says": "האנציקלופדיה יודאיקה: 3,500 יהודים במצודת העיר",
+     "claims": [
+      "c-fix-1"
      ]
     }
    ]
@@ -1397,6 +1415,14 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי האנציקלופדיה יודאיקה, בפוגרום ביולי 1941 נהרגו 3,500 יהודים במצודת העיר זלוצ'וב.",
+   "source": "src9002",
+   "quote": "Two days later, in a pogrom perpetrated by Ukrainians, with the sanction of the German authorities, 3,500 Jews were killed in the city's fortress.",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
   }
  ],
  "sources": [
@@ -1925,7 +1951,7 @@
    "credit": "Tomwsulcer",
    "licence": "CC0",
    "hosting": "hotlink",
-   "caption": "שדרות הקמפוס החקלאי של אוניברסיטת קורנל באיתקה, בצילום מאפריל 2012.",
+   "caption": "שדרות הקמפוס החקלאי של אוניברסיטת קורנל באיתקה.",
    "illustrates": [],
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "date": "2011-04-10",
@@ -1993,9 +2019,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 90,
    "first_round_contradicted": 2,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 3
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 3,
+   "false": 0,
+   "deferred": 0,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "roald-hoffmann-survival-chemistry-nobel",

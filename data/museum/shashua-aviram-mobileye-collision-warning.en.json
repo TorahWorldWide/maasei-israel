@@ -7,10 +7,12 @@
  "title": "Amnon Shashua and Ziv Aviram founded Mobileye: a single camera in the car that detects danger on the road",
  "trailer": [
   {
-   "text": "Prof. Amnon Shashua, a researcher at the Hebrew University, founded Mobileye, an Israeli company for driver-assistance systems, in 1999.",
+   "text": "Prof. Amnon Shashua, a researcher at the Hebrew University, founded Mobileye, an Israeli company for driver-assistance systems, in 1999 with a team that included his friends Ziv Aviram and Norio Ichihashi.",
    "claims": [
     "c1",
-    "c77"
+    "c77",
+    "c11",
+    "c-fix-1"
    ]
   },
   {
@@ -120,7 +122,7 @@
       ]
      },
      {
-      "text": "According to a 2016 article, 35,000 people have been killed in road accidents in Israel since the founding of the state, 50% more than those who fell in wars and terrorism.",
+      "text": "According to a 2017 article, 35,000 people had been killed in road accidents in Israel since the founding of the state, 50% more than those who fell in wars and terrorism.",
       "claims": [
        "c48"
       ]
@@ -333,7 +335,7 @@
       ]
      },
      {
-      "text": "Following that demonstration, as part of the company's first breakthrough, the clients stopped their bid for ADAS systems and began working with Mobileye.",
+      "text": "Following that demonstration, the clients stopped their bid for ADAS systems and began working with Mobileye.",
       "claims": [
        "c70"
       ]
@@ -345,7 +347,7 @@
       ]
      },
      {
-      "text": "According to the Weizmann Institute, the products cost about $100–150 for car manufacturers and $600–1,000 for private car owners.",
+      "text": "According to a Weizmann Institute article from around 2014, the products cost about $100–150 for car manufacturers and $600–1,000 for private car owners.",
       "claims": [
        "c71"
       ]
@@ -376,7 +378,7 @@
       ]
      },
      {
-      "text": "According to a 2016 article, a regulation of Israel's Ministry of Transportation requires the device to be installed in every heavy vehicle over 3.5 tons as of November 1, and the article does not state the year.",
+      "text": "According to a 2017 article, a regulation of Israel's Ministry of Transportation required the device to be installed in every heavy vehicle over 3.5 tons as of November 1, and the article does not state which year.",
       "claims": [
        "c47"
       ]
@@ -506,7 +508,7 @@
       ]
      },
      {
-      "text": "In March 2017 the company had over 750 employees, and later over 2,500 full-time employees.",
+      "text": "In March 2017 the company had over 750 employees, and according to an undated page on the company's website, it later had over 2,500 full-time employees.",
       "claims": [
        "c8"
       ]
@@ -584,7 +586,7 @@
       ]
      },
      {
-      "text": "On March 22, 2023, the Ministry of Education named Shashua the recipient of the Israel Prize for Lifetime Achievement.",
+      "text": "According to a Mobileye press release, on March 22, 2023, the Ministry of Education named Shashua the recipient of the Israel Prize for Lifetime Achievement.",
       "claims": [
        "c57"
       ]
@@ -598,13 +600,13 @@
     ],
     [
      {
-      "text": "Shashua and his family have donated about $60 million to philanthropic causes.",
+      "text": "As of 2023, Shashua and his family had donated about $60 million to philanthropic causes.",
       "claims": [
        "c68"
       ]
      },
      {
-      "text": "In 2010 Shashua and Aviram founded OrCam, a start-up that operates on the bottom floor of the Mobileye building in Har Hotzvim.",
+      "text": "In 2010 Shashua and Aviram founded OrCam, a start-up that in 2017 operated on the bottom floor of the Mobileye building in Har Hotzvim.",
       "claims": [
        "c56"
       ]
@@ -1397,6 +1399,14 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "Shashua formed a team with two of his close friends, Ziv Aviram and Norio Ichihashi.",
+   "source": "src1",
+   "quote": "Shashua formed a team with two of his close friends, Ziv Aviram and Norio Ichihashi.",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
   }
  ],
  "sources": [
@@ -1426,7 +1436,7 @@
   },
   {
    "id": "src6",
-   "label": "Mobileye, Israel Prize for Shashua",
+   "label": "Mobileye, company press release: Israel Prize for Shashua",
    "url": "https://www.mobileye.com/news/israel-prize-awarded-to-mobileye-founder-prof-amnon-shashua/",
    "kind": "organisation"
   },
@@ -2005,9 +2015,17 @@
    "deleted_sentences": 5,
    "first_round_confirmed": 95,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 5
+   "first_round_unverifiable": 5,
+   "w1_fixed": 10
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 10,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "shashua-aviram-mobileye-collision-warning",

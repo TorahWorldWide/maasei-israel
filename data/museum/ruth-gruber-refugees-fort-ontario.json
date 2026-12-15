@@ -383,7 +383,7 @@
       ]
      },
      {
-      "text": "לפי ה-Forward, רות גרובר סיפרה שדוריס שכטר נכנסה לגן ילדים אחרי סגר בן חודשיים.",
+      "text": "לפי ה-Forward, דוריס שכטר נכנסה לגן ילדים אחרי סגר בן חודשיים.",
       "claims": [
        "c42"
       ]
@@ -468,7 +468,7 @@
     ],
     [
      {
-      "text": "לפי ה-USHMM, ב-20 בספטמבר 1944",
+      "text": "לפי ה-USHMM, אלינור רוזוולט, אשת הנשיא, ערכה ביקור מתוקשר במחנה ב-20 בספטמבר 1944.",
       "claims": [
        "c49"
       ]
@@ -542,7 +542,6 @@
      {
       "text": "לפי JWA, השחקנית נטשה ריצ'רדסון גילמה את רות בסדרה.",
       "claims": [
-       "c66",
        "c-aud-20261127-1"
       ]
      }
@@ -700,7 +699,7 @@
      ]
     },
     {
-     "says": "לפי ה-Forward, רות גרובר סיפרה שדוריס שכטר עברה סגר בן חודשיים.",
+     "says": "לפי ה-Forward, דוריס שכטר עברה סגר בן חודשיים.",
      "claims": [
       "c42"
      ]
@@ -770,6 +769,25 @@
      "says": "לפי טיימס אוף ישראל, ה-New York Times דיווח ב-1932 שהיא בעלת הדוקטורט הגרמני הצעירה ביותר, ולא בעולם",
      "claims": [
       "c69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "question": "מתי ובאיזו מתכונת עובד הספר Haven לטלוויזיה?",
+   "versions": [
+    {
+     "says": "לפי JWA ו-The Jewish Press, ב-2001, כמיני-סדרה של CBS",
+     "claims": [
+      "c-aud-20261127-1",
+      "c78"
+     ]
+    },
+    {
+     "says": "לפי ה-Forward, ב-2011, כסרט טלוויזיה",
+     "claims": [
+      "c66"
      ]
     }
    ]
@@ -1059,7 +1077,7 @@
   },
   {
    "id": "c42",
-   "text": "לפי ה-Forward, דורית שכטר סיפרה שאחרי הסגר בן חודשיים נכנסה לגן ילדים.",
+   "text": "לפי ה-Forward, דוריס שכטר נכנסה לגן ילדים אחרי סגר בן חודשיים.",
    "source": "src12",
    "quote": "After a two months’ long quarantine, she entered kindergarten",
    "status": "confirmed",
@@ -1479,13 +1497,13 @@
   },
   {
    "id": "src14",
-   "label": "The Jewish Press: Holding Their Hands",
+   "label": "The Jewish Press, מאמר אישי של לינדה לוין: Holding Their Hands, 2017",
    "url": "https://jewishpress.com/holding-their-hands/",
    "kind": "press"
   },
   {
    "id": "src15",
-   "label": "Aish: Barbed Wire Haven",
+   "label": "History News Network, רפאל מדוף: FDR's Token Jewish Refugee Shelter, 2019",
    "url": "https://www.hnn.us/article/fdrs-token-jewish-refugee-shelter",
    "kind": "press"
   },
@@ -1844,9 +1862,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 95,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ruth-gruber-refugees-fort-ontario",

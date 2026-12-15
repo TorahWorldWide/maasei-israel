@@ -7,7 +7,7 @@
  "title": "Robert Aumann of Jerusalem analyzed conflict and cooperation through game theory, and won the Nobel Prize in Economics",
  "trailer": [
   {
-   "text": "Robert Aumann is a professor emeritus in the Institute of Mathematics at the Hebrew University and a member of the interdisciplinary Center for the Study of Rationality.",
+   "text": "Robert Aumann is a professor emeritus in the Institute of Mathematics at the Hebrew University, and in 2005 he was a member of the interdisciplinary Center for the Study of Rationality.",
    "claims": [
     "c42"
    ]
@@ -23,7 +23,8 @@
    "text": "In 1938 his family emigrated to New York due to the Nazi persecution of Jews, and in 1956 he moved to Israel and began teaching mathematics at the Hebrew University.",
    "claims": [
     "c14",
-    "c15",
+    "c67",
+    "c49",
     "c27"
    ]
   },
@@ -190,7 +191,8 @@
      {
       "text": "After his doctorate, he said, he worked at an operations research consulting firm associated with Princeton University.",
       "claims": [
-       "c24"
+       "c24",
+       "c-fix-3"
       ]
      },
      {
@@ -229,7 +231,6 @@
      {
       "text": "In 1956 he immigrated to Israel.",
       "claims": [
-       "c15",
        "c49"
       ]
      },
@@ -255,7 +256,7 @@
       ]
      },
      {
-      "text": "He is a member of the interdisciplinary Center for the Study of Rationality.",
+      "text": "In 2005 he was a member of the interdisciplinary Center for the Study of Rationality.",
       "claims": [
        "c42"
       ]
@@ -367,9 +368,10 @@
     ],
     [
      {
-      "text": "According to him, his work on repeated games with incomplete information began in the mid-sixties, in a project of the United States Arms Control and Disarmament Agency.",
+      "text": "According to him, his joint work with Michael Maschler on repeated games with incomplete information began in the mid-sixties, in a project of the United States Arms Control and Disarmament Agency that also involved John Harsanyi, Reinhard Selten and Gerard Debreu.",
       "claims": [
-       "c36"
+       "c36",
+       "c-fix-1"
       ]
      },
      {
@@ -387,9 +389,10 @@
     ],
     [
      {
-      "text": "According to him, a question that Michael Maschler asked him after a lecture at the Hebrew University led to a lifelong scientific partnership.",
+      "text": "According to him, a question that Maschler asked him after a lecture at the Hebrew University led to a lifelong scientific partnership.",
       "claims": [
-       "c33"
+       "c33",
+       "c-fix-2"
       ]
      },
      {
@@ -450,7 +453,7 @@
       ]
      },
      {
-      "text": "According to MIT, the prize is worth $1.3 million.",
+      "text": "According to MIT, in 2005 the prize was worth $1.3 million.",
       "claims": [
        "c64"
       ]
@@ -517,7 +520,8 @@
      {
       "text": "He described the win as a fairy-tale experience, but one that is not conducive to research, writing, teaching or any ordinary academic work, and stressed that this is not a complaint.",
       "claims": [
-       "c16"
+       "c16",
+       "c-fix-4"
       ]
      }
     ]
@@ -609,7 +613,7 @@
     ],
     [
      {
-      "text": "According to the Forward, he is a veteran member of the right-wing think tank \"Professors for a Strong Israel\" and opposed the disengagement from Gaza.",
+      "text": "According to the Forward, in 2005 he was a veteran member of the right-wing think tank \"Professors for a Strong Israel\" and opposed the disengagement from Gaza.",
       "claims": [
        "c61"
       ]
@@ -701,16 +705,16 @@
   {
    "id": "c13",
    "text": "אומן נולד בפרנקפורט שבגרמניה למשפחה יהודית אורתודוקסית.",
-   "source": "src3",
-   "quote": "Robert Aumann was born in Frankfurt-am-Main, Germany, to an orthodox Jewish family.",
+   "source": "src4",
+   "quote": "I was born in June of 1930 in Frankfurt-am-Main, Germany, to an orthodox Jewish family.",
    "status": "confirmed",
    "locator": "שורה 31"
   },
   {
    "id": "c14",
    "text": "ב-1938 היגרה משפחתו לניו יורק בגלל רדיפת היהודים בידי הנאצים.",
-   "source": "src3",
-   "quote": "In 1938, the family emigrated to New York, USA, due to the Nazi persecution of Jews.",
+   "source": "src4",
+   "quote": "In 1938 we obtained American visas with some difficulty, and emigrated from Frankfurt to New York.",
    "status": "confirmed",
    "locator": "שורה 31"
   },
@@ -719,7 +723,7 @@
    "text": "לאחר שעלה לישראל ב-1956 היה אומן חבר בפקולטה למתמטיקה באוניברסיטה העברית בירושלים.",
    "source": "src3",
    "quote": "After moving to Israel in 1956, he was a member of the mathematics faculty at the Hebrew University of Jerusalem.",
-   "status": "confirmed",
+   "status": "removed-2026-12-15",
    "locator": "שורה 33"
   },
   {
@@ -988,9 +992,9 @@
   },
   {
    "id": "c36",
-   "text": "אומן סיפר שעבודתו על משחקים חוזרים עם מידע חסר החלה כחלק מפרויקט של סוכנות הפיקוח על נשק והפירוק שלו בארה\"ב באמצע שנות השישים, כדי לסייע בעיצוב מדיניות בשיחות על בקרת נשק עם ברית המועצות.",
+   "text": "אומן סיפר שעבודתו המשותפת עם משלר על משחקים חוזרים עם מידע חסר החלה כחלק מפרויקט של סוכנות הפיקוח על נשק והפירוק שלו בארה\"ב באמצע שנות השישים, כדי לסייע בעיצוב מדיניות בשיחות על בקרת נשק עם ברית המועצות.",
    "source": "src4",
-   "quote": "This began as part of a project initiated by the United States Arms Control and Disarmament Agency (ACDA) in the mid1960s, to help shape United States policy in the arms control negotiations",
+   "quote": "Another important joint work with Maschler is that on repeated games of incomplete information. This began as part of a project initiated by the United States Arms Control and Disarmament Agency (ACDA) in the mid1960s, to help shape United States policy in the arms control negotiations that were taking place with the Soviet Union at that time.",
    "status": "confirmed",
    "locator": "שורה 13"
   },
@@ -1006,7 +1010,7 @@
    "id": "c33",
    "text": "אומן סיפר ששאלה ששאל אותו מיכאל משלר אחרי הרצאה באוניברסיטה העברית הובילה לשותפות מדעית לכל החיים.",
    "source": "src4",
-   "quote": "This question led to a lifelong scientific partnership with Maschler.",
+   "quote": "Michael Maschler, an expert in the theory of functions of a complex variable, was in the audience; after the talk he asked a question. This question led to a lifelong scientific partnership with Maschler.",
    "status": "confirmed",
    "locator": "שורה 11"
   },
@@ -1044,7 +1048,7 @@
   },
   {
    "id": "c64",
-   "text": "לפי MIT, הפרס שווה 1.3 מיליון דולר, ואומן הוא הזוכה השלישי בנובל הקשור ל-MIT בתחום תורת המשחקים.",
+   "text": "לפי MIT, ב-2005 היה הפרס שווה 1.3 מיליון דולר, ואומן הוא הזוכה השלישי בנובל הקשור ל-MIT בתחום תורת המשחקים.",
    "source": "src5",
    "quote": "whose models for understanding conflict and decision-making -- known as game theory -- have been recognized with the famed $1.3 million prize.",
    "status": "confirmed",
@@ -1110,7 +1114,7 @@
    "id": "c16",
    "text": "אומן תיאר את הזכייה בפרס נובל כחוויה אגדית, אך כזו שאינה מאפשרת מחקר, כתיבה או הוראה רגילים.",
    "source": "src4",
-   "quote": "Being awarded the Prize in Economic Sciences in Memory of Alfred Nobel is a beautiful, fairy-tale experience, from beginning to end.",
+   "quote": "Being awarded the Prize in Economic Sciences in Memory of Alfred Nobel is a beautiful, fairy-tale experience, from beginning to end. It is not, however, conducive to research, writing, teaching, or indeed to any ordinary academic work.",
    "status": "confirmed",
    "locator": "שורה 1"
   },
@@ -1253,6 +1257,38 @@
    "locator": "audit 2026-11-28",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "בפרויקט של סוכנות הפיקוח על נשק והפירוק שלו בארה\"ב השתתפו, מלבד אומן ומשלר, גם ג'ון הרסאני, ריינהרד זלטן וז'ראר דברו.",
+   "source": "src4",
+   "quote": "Involved in this project, in addition to Maschler and me, were John Harsanyi, Reinhard Selten, and Gerard Debreu",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
+  },
+  {
+   "id": "c-fix-2",
+   "text": "אומן סיפר שבשנת הלימודים 1959–60 נתן הרצאת קולוקוויום במחלקה למתמטיקה של האוניברסיטה העברית.",
+   "source": "src4",
+   "quote": "At some point during the academic year 1959–60 I gave a colloquium lecture at the mathematics department of the Hebrew University;",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
+  },
+  {
+   "id": "c-fix-3",
+   "text": "אומן סיפר שאחרי הדוקטורט עבד בחברת ייעוץ לחקר ביצועים הקשורה למחלקה למתמטיקה של אוניברסיטת פרינסטון.",
+   "source": "src4",
+   "quote": "After completing the Ph.D., I went to work for an Operations Research consulting outfit – the “Analytical Research Group” (ARG) – affiliated with Princeton University ‘s mathematics department,",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
+  },
+  {
+   "id": "c-fix-4",
+   "text": "אומן הדגיש שאין זו תלונה.",
+   "source": "src4",
+   "quote": "This is not a complaint",
+   "status": "confirmed",
+   "locator": "fix 2026-12-15"
   }
  ],
  "sources": [
@@ -1583,9 +1619,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 83,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 10
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 10,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "robert-aumann-game-theory-nobel",

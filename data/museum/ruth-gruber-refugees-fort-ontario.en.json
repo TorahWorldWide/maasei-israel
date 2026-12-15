@@ -383,7 +383,7 @@
       ]
      },
      {
-      "text": "According to the Forward, Ruth Gruber said that Doris Schechter entered kindergarten after a two-month quarantine.",
+      "text": "According to the Forward, Doris Schechter entered kindergarten after a two-month quarantine.",
       "claims": [
        "c42"
       ]
@@ -468,7 +468,7 @@
     ],
     [
      {
-      "text": "According to the USHMM, on September 20, 1944",
+      "text": "According to the USHMM, First Lady Eleanor Roosevelt made a well-publicized visit to the camp on September 20, 1944.",
       "claims": [
        "c49"
       ]
@@ -542,7 +542,6 @@
      {
       "text": "According to JWA, the actress Natasha Richardson played Ruth in the miniseries.",
       "claims": [
-       "c66",
        "c-aud-20261127-1"
       ]
      }
@@ -584,7 +583,7 @@
       ]
      },
      {
-      "text": "According to Aish, Dr. Shum of the Safe Haven Museum says that historians view the operation as an embarrassing chapter in American history.",
+      "text": "According to Aish, Dr. Schum of the Safe Haven Museum says that historians view the operation as an embarrassing chapter in American history.",
       "claims": [
        "c63"
       ]
@@ -700,7 +699,7 @@
      ]
     },
     {
-     "says": "According to the Forward, Ruth Gruber said that Doris Schechter went through a two-month quarantine.",
+     "says": "According to the Forward, Doris Schechter went through a two-month quarantine.",
      "claims": [
       "c42"
      ]
@@ -770,6 +769,25 @@
      "says": "According to the Times of Israel, the New York Times reported in 1932 that she was the youngest German Doctor of Philosophy, not the youngest in the world",
      "claims": [
       "c69"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "question": "When and in what format was the book Haven adapted for television?",
+   "versions": [
+    {
+     "says": "According to JWA and The Jewish Press, in 2001, as a CBS miniseries",
+     "claims": [
+      "c-aud-20261127-1",
+      "c78"
+     ]
+    },
+    {
+     "says": "According to the Forward, in 2011, as a TV movie",
+     "claims": [
+      "c66"
      ]
     }
    ]
@@ -1059,7 +1077,7 @@
   },
   {
    "id": "c42",
-   "text": "לפי ה-Forward, דורית שכטר סיפרה שאחרי הסגר בן חודשיים נכנסה לגן ילדים.",
+   "text": "לפי ה-Forward, דוריס שכטר נכנסה לגן ילדים אחרי סגר בן חודשיים.",
    "source": "src12",
    "quote": "After a two months’ long quarantine, she entered kindergarten",
    "status": "confirmed",
@@ -1479,13 +1497,13 @@
   },
   {
    "id": "src14",
-   "label": "The Jewish Press: Holding Their Hands",
+   "label": "The Jewish Press, personal essay by Linda Levin: Holding Their Hands, 2017",
    "url": "https://jewishpress.com/holding-their-hands/",
    "kind": "press"
   },
   {
    "id": "src15",
-   "label": "Aish: Barbed Wire Haven",
+   "label": "History News Network, Rafael Medoff: FDR's Token Jewish Refugee Shelter, 2019",
    "url": "https://www.hnn.us/article/fdrs-token-jewish-refugee-shelter",
    "kind": "press"
   },
@@ -1844,9 +1862,17 @@
    "deleted_sentences": 4,
    "first_round_confirmed": 95,
    "first_round_contradicted": 3,
-   "first_round_unverifiable": 4
+   "first_round_unverifiable": 4,
+   "w1_fixed": 6
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 6,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ruth-gruber-refugees-fort-ontario",

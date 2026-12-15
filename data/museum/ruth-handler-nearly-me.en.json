@@ -7,9 +7,10 @@
  "title": "Ruth Handler, creator of Barbie, had breast cancer and developed a silicone prosthesis for women after mastectomy",
  "trailer": [
   {
-   "text": "Ruth Handler, who started the toy company Mattel with her husband, is known mainly as the creator of the Barbie doll.",
+   "text": "Ruth Handler, who started the toy company Mattel with her husband and Harold Mattson, is known mainly as the creator of the Barbie doll.",
    "claims": [
     "c62",
+    "c63",
     "c65"
    ]
   },
@@ -33,7 +34,7 @@
    ]
   },
   {
-   "text": "By 1980 her company, Ruthton, was celebrating millions of dollars in sales, and Nearly Me continues to make breast prostheses.",
+   "text": "By 1980 her company, Ruthton, was celebrating millions of dollars in sales, and as of 2023 Nearly Me was still making breast prostheses.",
    "claims": [
     "c25",
     "c55"
@@ -55,10 +56,11 @@
    ]
   },
   {
-   "label": "Since",
-   "value": "1976, Ruthton Corp",
+   "label": "The company",
+   "value": "Ruthton Corp, from 1976 to 1991",
    "claims": [
-    "c17"
+    "c17",
+    "c27"
    ]
   },
   {
@@ -210,12 +212,6 @@
       "claims": [
        "c17"
       ]
-     },
-     {
-      "text": "Through this company she manufactured a more realistic version of a woman's breast.",
-      "claims": [
-       "c68"
-      ]
      }
     ]
    ],
@@ -344,13 +340,13 @@
     ],
     [
      {
-      "text": "Handler died in 2002, but Nearly Me continues to make breast prostheses.",
+      "text": "Handler died in 2002, but as of 2023 Nearly Me was still making breast prostheses.",
       "claims": [
        "c55"
       ]
      },
      {
-      "text": "According to SurvivorNet, the product line still exists today alongside similar products such as mastectomy bras.",
+      "text": "According to SurvivorNet, in 2024 the product line still existed alongside similar products such as mastectomy bras.",
       "claims": [
        "c56"
       ]
@@ -1175,9 +1171,9 @@
   },
   {
    "id": "src2",
-   "label": "MediaBurn, Ruth Handler beyond Barbie",
+   "label": "Media Burn Archive, blog post on the archive's site: Ruth Handler, Beyond Barbie",
    "url": "https://mediaburn.org/blog/ruth-handler-beyond-barbie/",
-   "kind": "press"
+   "kind": "organisation"
   },
   {
    "id": "src4",
@@ -1193,7 +1189,7 @@
   },
   {
    "id": "src6",
-   "label": "Harvard Schlesinger Library, Ruth Handler guide",
+   "label": "Harvard Library, Schlesinger Library: Women in Advertising research guide",
    "url": "https://guides.library.harvard.edu/schlesinger_women_in_advertising",
    "kind": "reference"
   },
@@ -1229,7 +1225,7 @@
   },
   {
    "id": "src12",
-   "label": "Jewish Virtual Library: Ruth Mosko Handler (Encyclopaedia Judaica)",
+   "label": "Encyclopedia.com: Handler, Ruth, entry from Business Leader Profiles for Students (Gale)",
    "url": "https://www.encyclopedia.com/education/economics-magazines/handler-ruth",
    "kind": "reference"
   }
@@ -1542,14 +1538,22 @@
   "checker": "claude-opus-5-5 (separate claude -p call, blind to the writing prompt)",
   "checked_at": "2026-11-12T15:38:30Z",
   "counts": {
-   "confirmed": 76,
+   "confirmed": 75,
    "not_confirmed": 0,
    "deleted_sentences": 3,
    "first_round_confirmed": 82,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 3
+   "first_round_unverifiable": 3,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "ruth-handler-nearly-me",

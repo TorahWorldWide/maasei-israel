@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "לפי BGR, מסעדות בלונדון, ברלין ואמסטרדם מגישות את הסטייקים המודפסים, וביניהן מסעדות של השף מרקו פיירו ווייט.",
+   "text": "לפי BGR, בדצמבר 2021 הוגשו הסטייקים המודפסים במסעדות בלונדון, ברלין ואמסטרדם, ומסעדות של השף מרקו פיירו ווייט עמדו להציע אותם.",
    "claims": [
     "c46",
     "c48"
@@ -72,7 +72,7 @@
   },
   {
    "label": "בחנויות",
-   "value": "Ocado בבריטניה, Coop בשווייץ",
+   "value": "Ocado בבריטניה, Coop בשווייץ (מיולי 2024)",
    "claims": [
     "c60"
    ]
@@ -249,9 +249,9 @@
       ]
      },
      {
-      "text": "על הטכנולוגיה הוגשה בקשת פטנט.",
+      "text": "לדברי החברה, על הטכנולוגיה הוגשה בקשת פטנט.",
       "claims": [
-       "c1"
+       "c-fix-1"
       ]
      }
     ],
@@ -453,9 +453,10 @@
       ]
      },
      {
-      "text": "לפי Tech Brew, הסטארט-אפ הישראלי הגיע ליותר מ-30 מסעדות בלונדון, בברלין ובאמסטרדם.",
+      "text": "לפי Tech Brew, עד נובמבר 2021 הסטארט-אפ הישראלי הגיע ליותר מ-30 מסעדות בלונדון, בברלין ובאמסטרדם.",
       "claims": [
-       "c47"
+       "c47",
+       "c46"
       ]
      },
      {
@@ -465,7 +466,7 @@
       ]
      },
      {
-      "text": "לפי 3DPrint.com, המוצרים מוגשים ב-86 מסעדות, מלונות וברים בישראל.",
+      "text": "לפי 3DPrint.com, נכון לינואר 2022 המוצרים הוגשו ב-86 מסעדות, מלונות וברים בישראל.",
       "claims": [
        "c55"
       ]
@@ -560,7 +561,7 @@
     ],
     [
      {
-      "text": "לפי 3DPrint.com, החברה גדלה ל-140 עובדים, כולל צוות חדש באירופה.",
+      "text": "לפי 3DPrint.com, עד ינואר 2022 החברה גדלה ל-140 עובדים, כולל צוות חדש באירופה.",
       "claims": [
        "c75"
       ]
@@ -1197,7 +1198,7 @@
   },
   {
    "id": "c55",
-   "text": "לפי 3DPrint.com, מוצרי החברה מוגשים ב-86 מסעדות, מלונות ובארים בישראל.",
+   "text": "לפי 3DPrint.com, נכון לינואר 2022 מוצרי החברה הוגשו ב-86 מסעדות, מלונות ובארים בישראל.",
    "source": "src11",
    "quote": "Today, New-Meat products thrive in 86 Israeli restaurants, hotels, and bars",
    "status": "confirmed",
@@ -1415,6 +1416,13 @@
    "locator": "audit 2026-11-27",
    "status": "confirmed",
    "checker_note": "audit: quote found on the fetched page"
+  },
+  {
+   "id": "c-fix-1",
+   "text": "לפי הודעת החברה, רדיפיין מיט מייצרת את האלט-סטייק בטכנולוגיית הדפסת בשר תלת-ממדית שהוגשה עליה בקשת פטנט.",
+   "source": "src13",
+   "quote": "Created using Redefine Meat's patent-pending 3D meat printing technology,",
+   "status": "confirmed"
   }
  ],
  "sources": [
@@ -1432,7 +1440,7 @@
   },
   {
    "id": "src3",
-   "label": "BGR, 11.2021",
+   "label": "BGR, 12.2021",
    "url": "https://bgr.com/science/actual-3d-printed-steaks-are-now-being-served-in-restaurants-heres-where/",
    "kind": "press"
   },
@@ -1492,7 +1500,7 @@
   },
   {
    "id": "src13",
-   "label": "Refrigerated & Frozen Foods, 2020",
+   "label": "Refrigerated & Frozen Foods, הודעה לעיתונות של רדיפיין מיט, 2020",
    "url": "https://www.refrigeratedfrozenfood.com/articles/99379-redefine-meat-unveils-worlds-first-plant-based-steaks-using-industrial-3d-printing",
    "kind": "press"
   },
@@ -2013,9 +2021,17 @@
    "deleted_sentences": 2,
    "first_round_confirmed": 88,
    "first_round_contradicted": 1,
-   "first_round_unverifiable": 2
+   "first_round_unverifiable": 2,
+   "w1_fixed": 8
   },
-  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again"
+  "note": "unverifiable sentences were deleted, contradicted ones fixed from the source and checked again",
+  "w1": {
+   "date": "2026-12-15",
+   "real": 8,
+   "false": 0,
+   "deferred": 1,
+   "unsettled": 0
+  }
  },
  "meta": {
   "run": "redefine-meat-3d-printed-steak",

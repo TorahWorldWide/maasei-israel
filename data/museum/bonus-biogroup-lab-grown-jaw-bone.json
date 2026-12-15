@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "איפה",
@@ -160,7 +162,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s2",
@@ -270,7 +275,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -1480,7 +1488,63 @@
       "date": "2025-11-05"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=A4qH9EzoY7I",
+      "youtube_id": "A4qH9EzoY7I",
+      "source_page": "https://www.youtube.com/watch?v=A4qH9EzoY7I",
+      "source_name": "YouTube",
+      "credit": "Bonus BioGroup",
+      "hosting": "embed",
+      "illustrates": [
+        "s1",
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"The Israeli Lab That Grows Bones for Transplant\", סרטון על המעבדה של החברה שמגדלת עצם להשתלה, מתוך ערוץ היוטיוב של Bonus BioGroup.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=avNQK9IEgt0",
+      "youtube_id": "avNQK9IEgt0",
+      "source_page": "https://www.youtube.com/watch?v=avNQK9IEgt0",
+      "source_name": "YouTube",
+      "credit": "Bonus BioGroup",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "he",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"פיתוח ישראלי, ייצור עצם טבעית\", כתבה בעברית מתוך ערוץ היוטיוב של Bonus BioGroup.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=5QMHImj2VTw",
+      "youtube_id": "5QMHImj2VTw",
+      "source_page": "https://www.youtube.com/watch?v=5QMHImj2VTw",
+      "source_name": "YouTube",
+      "credit": "Bonus BioGroup",
+      "hosting": "embed",
+      "illustrates": [
+        "s1"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"BONUS BIOGROUP LTD\", מתוך ערוץ היוטיוב של החברה עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

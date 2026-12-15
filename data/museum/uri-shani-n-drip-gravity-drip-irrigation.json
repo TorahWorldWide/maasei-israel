@@ -51,7 +51,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מייסד",
@@ -231,7 +233,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s3",
@@ -359,7 +363,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -614,7 +621,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s9",
@@ -1635,7 +1644,63 @@
       "date": "2019"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=TLRaPa4VUF4",
+      "youtube_id": "TLRaPa4VUF4",
+      "source_page": "https://www.youtube.com/watch?v=TLRaPa4VUF4",
+      "source_name": "YouTube",
+      "credit": "N-Drip Gravity Micro-Irrigation",
+      "hosting": "embed",
+      "illustrates": [
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"N-Drip\", מתוך ערוץ היוטיוב של חברת N-Drip עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=87dOyt2AIeo",
+      "youtube_id": "87dOyt2AIeo",
+      "source_page": "https://www.youtube.com/watch?v=87dOyt2AIeo",
+      "source_name": "YouTube",
+      "credit": "N-Drip Gravity Micro-Irrigation",
+      "hosting": "embed",
+      "illustrates": [
+        "s2",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"Enabling Farmers to Optimize Water Use\", סרטון מתוך ערוץ היוטיוב של חברת N-Drip.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=0T4Cgsq0604",
+      "youtube_id": "0T4Cgsq0604",
+      "source_page": "https://www.youtube.com/watch?v=0T4Cgsq0604",
+      "source_name": "YouTube",
+      "credit": "GilaHeraldJon",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "חבר הקונגרס חואן סיסקומאני מבקר בשדה של N-Drip ליד פימה שבאריזונה, מתוך ערוץ היוטיוב של העיתון המקומי Gila Herald.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -52,7 +52,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -308,7 +310,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -614,7 +618,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s8",
@@ -689,7 +695,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     }
   ],
   "disagreements": [
@@ -1480,7 +1488,45 @@
       "date": "2016-03-16"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=CDrx55W-2_c",
+      "youtube_id": "CDrx55W-2_c",
+      "source_page": "https://www.youtube.com/watch?v=CDrx55W-2_c",
+      "source_name": "YouTube",
+      "credit": "BioBee Israel",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון התדמית \"BIOBEE English 2022\", מתוך ערוץ היוטיוב של BioBee Israel.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=JWr2_7AksTQ",
+      "youtube_id": "JWr2_7AksTQ",
+      "source_page": "https://www.youtube.com/watch?v=JWr2_7AksTQ",
+      "source_name": "YouTube",
+      "credit": "BioBee Israel",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "הצגת המוצר וקבלת פרס ברנרד בלום בכנס ABIM 2021, מתוך ערוץ היוטיוב של BioBee Israel.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

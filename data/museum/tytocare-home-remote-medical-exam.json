@@ -56,7 +56,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -258,7 +260,11 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s4",
@@ -353,7 +359,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s6",
@@ -1480,7 +1489,64 @@
       "date": "2025-04-29"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=dgU8ySLDK9s",
+      "youtube_id": "dgU8ySLDK9s",
+      "source_page": "https://www.youtube.com/watch?v=dgU8ySLDK9s",
+      "source_name": "YouTube",
+      "credit": "TytoCare",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון ההיכרות \"Welcome to TytoCare\", מתוך ערוץ היוטיוב של חברת TytoCare עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=QDHn99lsgys",
+      "youtube_id": "QDHn99lsgys",
+      "source_page": "https://www.youtube.com/watch?v=QDHn99lsgys",
+      "source_name": "YouTube",
+      "credit": "Henry Ford Health",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "ערכת הבדיקה הווירטואלית של מערכת הבריאות האמריקנית Henry Ford Health, הפועלת על טכנולוגיית TytoCare, מתוך ערוץ היוטיוב של Henry Ford Health.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=pP4kTcjCn48",
+      "youtube_id": "pP4kTcjCn48",
+      "source_page": "https://www.youtube.com/watch?v=pP4kTcjCn48",
+      "source_name": "YouTube",
+      "credit": "Prisma Health",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "פינת \"Medical Minute\" על ערכת הבדיקה הרפואית של TytoCare, מתוך ערוץ היוטיוב של מערכת הבריאות האמריקנית Prisma Health.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

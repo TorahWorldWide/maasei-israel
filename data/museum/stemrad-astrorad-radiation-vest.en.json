@@ -51,7 +51,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Founders",
@@ -472,7 +474,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -562,7 +566,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s7",
@@ -617,7 +623,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s8",
@@ -1663,7 +1671,45 @@
       "date": "2014-04-28"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=7IlO7Kcstuc",
+      "youtube_id": "7IlO7Kcstuc",
+      "source_page": "https://www.youtube.com/watch?v=7IlO7Kcstuc",
+      "source_name": "YouTube",
+      "credit": "Oren Milstein",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "The NASA chief highlights the AstroRad vest and the international radiation study on Artemis I, from Oren Milstein's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=fuRwd4N_FgE",
+      "youtube_id": "fuRwd4N_FgE",
+      "source_page": "https://www.youtube.com/watch?v=fuRwd4N_FgE",
+      "source_name": "YouTube",
+      "credit": "ISS National Lab",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A research overview of the AstroRad vest, from the ISS National Lab's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

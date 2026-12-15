@@ -1662,7 +1662,7 @@
    "deed_en": "Lauren Guy, who studied detecting water on other planets, co-founded Utilis, which pinpoints underground water-main leaks from satellite microwave images.",
    "source": "https://archive.israel21c.org/spotting-water-leaks-by-satellite/",
    "found_in": "Israel21c water technology",
-   "status": "in-research",
+   "status": "researched",
    "reason": "יוטיליס ואיתור דליפות מלוויין לא מופיעים באתר או ברשימה; ההתאמות הן דפי סיוע אסונות לא קשורים.",
    "closest": "",
    "found": "2026-12-15",
@@ -1670,8 +1670,13 @@
     {
      "at": "2026-12-15T10:30:29Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T14:46:14Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "lauren-guy-utilis-satellite-leak-detection"
   },
   {
    "id": "L0084",
@@ -1844,7 +1849,7 @@
    "deed_en": "Israel's IceCure developed ProSense, a probe that freezes breast tumours with liquid nitrogen in a short office procedure instead of surgery.",
    "source": "https://www.jpost.com/israel-news/israeli-company-develops-new-innovation-that-can-destroy-cancerous-tumors-666871",
    "found_in": "Israel21c 'top 12 Israeli medical advances'",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא באתר, בקטלוג או ברשימה; ההתאמות היו רק בגלל המילה 'מדיקל'.",
    "closest": "",
    "found": "2026-12-15",
@@ -1852,8 +1857,13 @@
     {
      "at": "2026-12-15T11:57:27Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T14:46:14Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "icecure-prosense-breast-cancer-cryoablation"
   },
   {
    "id": "L0092",
@@ -1863,7 +1873,7 @@
    "deed_en": "Nir Altschuler's CartiHeal of Kfar Saba developed Agili-C, an aragonite scaffold implant that lets knee cartilage and bone regrow as it degrades.",
    "source": "https://www.timesofisrael.com/us-orthobiologics-firm-to-buy-israeli-medical-tech-company-cartiheal/",
    "found_in": "Israel21c 'top 12 Israeli medical advances'",
-   "status": "in-research",
+   "status": "researched",
    "reason": "לא נמצא שום אזכור באתר, בקטלוג או ברשימה.",
    "closest": "",
    "found": "2026-12-15",
@@ -1871,8 +1881,13 @@
     {
      "at": "2026-12-15T11:57:28Z",
      "status": "in-research"
+    },
+    {
+     "at": "2026-12-15T14:46:14Z",
+     "status": "researched"
     }
-   ]
+   ],
+   "slug": "cartiheal-agili-c-cartilage-implant"
   },
   {
    "id": "L0093",
@@ -2110,10 +2125,16 @@
    "deed_en": "A 67-member IDF and Health Ministry medical delegation flew to Bata after the March 2021 munitions blasts and treated the wounded in its hospitals (725 patients, 92 surgeries per the IDF).",
    "source": "https://www.timesofisrael.com/idf-team-lands-in-equatorial-guinea-to-help-after-deadly-munitions-blasts/",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין באתר, ברשימה הישנה או ברשימת ההצעות שום אזכור של המשלחת לגינאה המשוונית או של פיצוצי התחמושת בבאטה.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:57:47Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0106",
@@ -2123,10 +2144,16 @@
    "deed_en": "Home Front Command engineers assessed and repaired homes, schools and hospitals after the November 2019 Albania earthquake; about 1,600 families returned home.",
    "source": "https://www.timesofisrael.com/albania-hails-israeli-engineers-helping-rebuild-after-devastating-quake/",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אלבניה מוזכרת באתר רק בהקשר פינוי האפגנים ופליטי קוסובו; אין דף על מהנדסי פיקוד העורף אחרי רעידת האדמה ב-2019.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:57:47Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0107",
@@ -2136,10 +2163,16 @@
    "deed_en": "After a public campaign started by Abie Nathan raised 1.2 million dollars, Israel sent five medical teams to Cambodian refugee camps on the Thai border in 1979-1980.",
    "source": "https://www.cambridge.org/core/journals/prehospital-and-disaster-medicine/article/medical-mission-to-a-refugee-camp-in-thailand/06A6C186194FF413309637E5C607B613",
    "found_in": "IDF page: The IDF's Humanitarian Aid Throughout the Years",
-   "status": "new",
+   "status": "in-research",
    "reason": "אין דף על המשלחות לפליטי קמבודיה (מוזכרות רק כרקע בדף קוסובו); יש שורה מוסתרת ברשימה הישנה על אבי נתן שסייע באסונות בחמש מדינות, שאינה מוצגת באתר.",
    "closest": "",
-   "found": "2026-12-15"
+   "found": "2026-12-15",
+   "history": [
+    {
+     "at": "2026-12-15T13:57:47Z",
+     "status": "in-research"
+    }
+   ]
   },
   {
    "id": "L0108",

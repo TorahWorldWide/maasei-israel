@@ -56,7 +56,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -349,7 +351,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s5",
@@ -425,7 +429,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s6",
@@ -613,7 +619,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s9",
@@ -1648,7 +1656,45 @@
       "date": "2021-2023"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=m2E8J15onAc",
+      "youtube_id": "m2E8J15onAc",
+      "source_page": "https://www.youtube.com/watch?v=m2E8J15onAc",
+      "source_name": "YouTube",
+      "credit": "Ecoppia",
+      "hosting": "embed",
+      "illustrates": [
+        "s4",
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון של חברת Ecoppia על הרובוט E4 לניקוי פאנלים סולאריים ללא מים, מתוך ערוץ היוטיוב של החברה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=VIH-C29N82o",
+      "youtube_id": "VIH-C29N82o",
+      "source_page": "https://www.youtube.com/watch?v=VIH-C29N82o",
+      "source_name": "YouTube",
+      "credit": "Ecoppia",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "רובוטי E4 של Ecoppia בפארק הסולארי בדלה שבראג'סטאן, הודו, מתוך ערוץ היוטיוב של החברה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

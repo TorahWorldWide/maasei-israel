@@ -53,7 +53,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Developers",
@@ -236,7 +238,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -292,7 +297,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s5",
@@ -523,7 +530,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s9",
@@ -1370,7 +1379,46 @@
       "date": "2023-02-22"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=9S5jZFznRwQ",
+      "youtube_id": "9S5jZFznRwQ",
+      "source_page": "https://www.youtube.com/watch?v=9S5jZFznRwQ",
+      "source_name": "YouTube",
+      "credit": "BrainsWay Deep TMS",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "Professor Abraham Zangen talks about Deep TMS technology, from BrainsWay's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=d5JSwBYu-vA",
+      "youtube_id": "d5JSwBYu-vA",
+      "source_page": "https://www.youtube.com/watch?v=d5JSwBYu-vA",
+      "source_name": "YouTube",
+      "credit": "BrainsWay Deep TMS",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "An animated video by BrainsWay on Deep TMS, from the company's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

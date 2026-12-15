@@ -47,7 +47,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Founded",
@@ -272,7 +274,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -408,7 +412,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -1687,7 +1694,45 @@
       "date": "2021-12-13"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=jJ4ON3ETHRA",
+      "youtube_id": "jJ4ON3ETHRA",
+      "source_page": "https://www.youtube.com/watch?v=jJ4ON3ETHRA",
+      "source_name": "YouTube",
+      "credit": "Electreon",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"Meet the e-bus that can wirelessly charge as it drives\", a video on the 2021 Tel Aviv-Yafo pilot, from Electreon's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=n00Cw40FQv0",
+      "youtube_id": "n00Cw40FQv0",
+      "source_page": "https://www.youtube.com/watch?v=n00Cw40FQv0",
+      "source_name": "YouTube",
+      "credit": "Electreon",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "Electreon deploys 700 metres of electric road in one night, from the Tel Aviv-Yafo project, in a video from the company's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

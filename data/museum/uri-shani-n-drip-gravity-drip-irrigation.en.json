@@ -51,7 +51,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Founder",
@@ -231,7 +233,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s3",
@@ -359,7 +363,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -614,7 +621,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s9",
@@ -1635,7 +1644,63 @@
       "date": "2019"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=TLRaPa4VUF4",
+      "youtube_id": "TLRaPa4VUF4",
+      "source_page": "https://www.youtube.com/watch?v=TLRaPa4VUF4",
+      "source_name": "YouTube",
+      "credit": "N-Drip Gravity Micro-Irrigation",
+      "hosting": "embed",
+      "illustrates": [
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video titled \"N-Drip\", from N-Drip's own YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=87dOyt2AIeo",
+      "youtube_id": "87dOyt2AIeo",
+      "source_page": "https://www.youtube.com/watch?v=87dOyt2AIeo",
+      "source_name": "YouTube",
+      "credit": "N-Drip Gravity Micro-Irrigation",
+      "hosting": "embed",
+      "illustrates": [
+        "s2",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"Enabling Farmers to Optimize Water Use\", a video from N-Drip's YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=0T4Cgsq0604",
+      "youtube_id": "0T4Cgsq0604",
+      "source_page": "https://www.youtube.com/watch?v=0T4Cgsq0604",
+      "source_name": "YouTube",
+      "credit": "GilaHeraldJon",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "Rep. Juan Ciscomani visits an N-Drip field outside Pima, Arizona, from the YouTube channel of the local newspaper the Gila Herald.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -49,7 +49,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -150,7 +152,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s2",
@@ -255,7 +259,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -1276,7 +1283,45 @@
       "date": "checked 2026-12-15"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=j-cjxoLKc-4",
+      "youtube_id": "j-cjxoLKc-4",
+      "source_page": "https://www.youtube.com/watch?v=j-cjxoLKc-4",
+      "source_name": "YouTube",
+      "credit": "MobileODT",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון המוצר של מערכת EVA, מתוך ערוץ היוטיוב של חברת MobileODT עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=SIYXa_xH2Xg",
+      "youtube_id": "SIYXa_xH2Xg",
+      "source_page": "https://www.youtube.com/watch?v=SIYXa_xH2Xg",
+      "source_name": "YouTube",
+      "credit": "MobileODT",
+      "hosting": "embed",
+      "illustrates": [
+        "s1",
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "כתבה על MobileODT מתוך הסדרה Innovation Stories של ערוץ החדשות i24, כפי שהועלתה לערוץ היוטיוב של החברה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

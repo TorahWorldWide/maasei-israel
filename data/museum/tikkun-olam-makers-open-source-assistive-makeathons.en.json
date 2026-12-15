@@ -52,7 +52,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "Launched",
@@ -279,7 +281,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s4",
@@ -330,7 +335,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s5",
@@ -1601,7 +1608,62 @@
       "kind": "company"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=gKJQ2B0QW1s",
+      "youtube_id": "gKJQ2B0QW1s",
+      "source_page": "https://www.youtube.com/watch?v=gKJQ2B0QW1s",
+      "source_name": "YouTube",
+      "credit": "TOM: Tikkun Olam Makers",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "\"TOM: Makers for People with Disabilities - How it works\", a video on how TOM works, from the TOM: Tikkun Olam Makers YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=595ftt4aCug",
+      "youtube_id": "595ftt4aCug",
+      "source_page": "https://www.youtube.com/watch?v=595ftt4aCug",
+      "source_name": "YouTube",
+      "credit": "TOM: Tikkun Olam Makers",
+      "hosting": "embed",
+      "illustrates": [
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video on the TOM:TLV make-a-thon in Tel Aviv, March 2015, from the TOM: Tikkun Olam Makers YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=tfT3zuexXJY",
+      "youtube_id": "tfT3zuexXJY",
+      "source_page": "https://www.youtube.com/watch?v=tfT3zuexXJY",
+      "source_name": "YouTube",
+      "credit": "TOM: Tikkun Olam Makers",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video titled \"TOM: Tikkun Olam Makers\", from the organisation's own YouTube channel.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

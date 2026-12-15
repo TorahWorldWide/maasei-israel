@@ -13,8 +13,12 @@ for name, a, b in (('he', he0, he), ('en', en0, en)):
     for k in ('slug', 'deed', 'canonical_type', 'meta'):
         if a.get(k) != b.get(k): P.append(f"{name}: {k} changed")
     if [s['id'] for s in a['stations']] != [s['id'] for s in b['stations']]: P.append(f"{name}: station ids changed")
-    if [c['id'] for c in a['claims']] != [c['id'] for c in b['claims']]: P.append(f"{name}: claim ids changed")
-    if [s['id'] for s in a['sources']] != [s['id'] for s in b['sources']]: P.append(f"{name}: source ids changed")
+    def _ok(old, new, pre):
+        return new[:len(old)] == old and all(x.startswith(pre) for x in new[len(old):])
+    if not _ok([c['id'] for c in a['claims']], [c['id'] for c in b['claims']], 'c-fix-'): P.append(f"{name}: claim ids changed (only appended c-fix-N allowed)")
+    if not _ok([s['id'] for s in a['sources']], [s['id'] for s in b['sources']], 'src-fix-'): P.append(f"{name}: source ids changed (only appended src-fix-N allowed)")
+    for s_ in b['sources'][len(a['sources']):]:
+        if 'wikipedia.org' in s_.get('url', ''): P.append(f"{name}: new source {s_['id']} is Wikipedia")
     if [m['id'] for m in a.get('media', [])] != [m['id'] for m in b.get('media', [])]: P.append(f"{name}: media ids changed")
     if not b['check'].get('passed'): P.append(f"{name}: check.passed not true")
     ids = {c['id'] for c in b['claims']}

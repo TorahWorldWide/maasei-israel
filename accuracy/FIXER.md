@@ -29,6 +29,13 @@ change nothing, unless the finding is that a sentence has no support at all, in 
   fact, replace the claim's quote with it (verbatim, from the info sheet only) and keep the sentence if it still fits.
   Otherwise remove the claim id from every sentence that cites it; if a sentence is left with no claim, remove that
   sentence (or the clause it adds). Set that claim's status to "removed-2026-12-15" (keep the claim object).
+- Before you remove a sentence that is true-sounding but unsupported, try to re-source it: look for one reliable source
+  that is not Wikipedia, not a copy of Wikipedia and not the page's own source that failed (a museum, archive, encyclopedia
+  such as USHMM or Yad Vashem, a university, a major newspaper), with up to 3 extra fetches. If its page holds the fact
+  verbatim, append a new source {"id":"src-fix-N","label":...,"url":...,"kind":...} and a new claim
+  {"id":"c-fix-N","text":<the sentence>,"source":"src-fix-N","quote":<verbatim text you read>,"status":"confirmed"}
+  (same ids and same quote in both languages, label and text in the page's language), cite it from the sentence, keep
+  the sentence, and log the verdict REAL with basis "re-sourced: <url>". Remove the sentence only if no such source holds it.
 - Source label wrong: rewrite the label to name the real publisher and what the page is, and say plainly when it is a
   blog, a press release, a company page, sponsored or promoted content (Hebrew page in Hebrew, English page in English).
   If a source's "kind" is wrong, fix it too.
@@ -44,6 +51,9 @@ change nothing, unless the finding is that a sentence has no support at all, in 
 - Never change: slug, deed, canonical_type, meta, check.passed, ids of stations, claims, sources or media, the order of
   stations, the number of stations. You may remove a sentence object from a paragraph; never leave a paragraph empty
   (remove the paragraph instead, in both languages).
+- Readability: after your edits, read each changed paragraph whole, in both languages. It must read as natural,
+  flowing prose, like the rest of the page. Do not say the same fact twice with two attributions; merge them into one
+  sentence with the better source. Do not stack dates and attributions where one is enough. Keep the page's tone.
 - If you removed sentences, lower check.counts.confirmed by the number of sentences you removed, in both files.
   Add check.counts.w1_fixed (number of REAL findings fixed) and set check.w1 = {"date":"2026-12-15","real":N,"false":N,
   "deferred":N,"unsettled":N}. Do this in both files.

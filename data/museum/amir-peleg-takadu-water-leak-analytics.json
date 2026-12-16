@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -155,7 +157,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s2",
@@ -1630,7 +1634,26 @@
       "date": "2011-06-13"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=6O43wSWeu9E",
+      "youtube_id": "6O43wSWeu9E",
+      "source_page": "https://www.youtube.com/watch?v=6O43wSWeu9E",
+      "source_name": "YouTube",
+      "credit": "TaKaDu",
+      "hosting": "embed",
+      "illustrates": [
+        "s1"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"TaKaDu\", מתוך ערוץ היוטיוב של החברה טקאדו (TaKaDu).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

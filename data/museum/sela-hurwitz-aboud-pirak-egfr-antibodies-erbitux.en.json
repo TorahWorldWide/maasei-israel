@@ -62,7 +62,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "The scientists",
@@ -235,7 +237,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s3",
@@ -1692,7 +1696,26 @@
       "date": "2015-11-24"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=2mssk7PgXe8",
+      "youtube_id": "2mssk7PgXe8",
+      "source_page": "https://www.youtube.com/watch?v=2mssk7PgXe8",
+      "source_name": "YouTube",
+      "credit": "Casina Pio IV",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video titled \"37. Michael Sela\", about Prof. Michael Sela, from the YouTube channel Casina Pio IV.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

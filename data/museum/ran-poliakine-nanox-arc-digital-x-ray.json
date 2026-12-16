@@ -58,7 +58,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מקור הטכנולוגיה",
@@ -265,7 +267,9 @@
       "disagreements": [
         "d4"
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     },
     {
       "id": "s4",
@@ -436,7 +440,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s7",
@@ -523,7 +529,10 @@
         "d5",
         "d7"
       ],
-      "media": []
+      "media": [
+        "m2",
+        "m3"
+      ]
     },
     {
       "id": "s8",
@@ -1878,7 +1887,63 @@
       "kind": "company"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=UZETn3Cajio",
+      "youtube_id": "UZETn3Cajio",
+      "source_page": "https://www.youtube.com/watch?v=UZETn3Cajio",
+      "source_name": "YouTube",
+      "credit": "Nano-X Imaging (Nanox)",
+      "hosting": "embed",
+      "illustrates": [
+        "s6"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"הדגמה חיה של ננוקס, RSNA 2020\", מתוך ערוץ היוטיוב של החברה, ננו-אקס אימג'ינג (Nanox).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=8XUBvX_kWns",
+      "youtube_id": "8XUBvX_kWns",
+      "source_page": "https://www.youtube.com/watch?v=8XUBvX_kWns",
+      "source_name": "YouTube",
+      "credit": "Nano-X Imaging (Nanox)",
+      "hosting": "embed",
+      "illustrates": [
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"Nanox.ARC קיבל אישור 510(k) של ה-FDA\", מתוך ערוץ היוטיוב של החברה, ננו-אקס אימג'ינג (Nanox).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=X_11bdp130I",
+      "youtube_id": "X_11bdp130I",
+      "source_page": "https://www.youtube.com/watch?v=X_11bdp130I",
+      "source_name": "YouTube",
+      "credit": "Nano-X Imaging (Nanox)",
+      "hosting": "embed",
+      "illustrates": [
+        "s3",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"אפקט ה-ARC: לראות יותר בפחות\", מתוך ערוץ היוטיוב של החברה, ננו-אקס אימג'ינג (Nanox).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

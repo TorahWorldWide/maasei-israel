@@ -60,7 +60,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "החברה",
@@ -245,7 +247,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m4"
+      ]
     },
     {
       "id": "s3",
@@ -306,7 +310,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s4",
@@ -477,7 +483,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m3"
+      ]
     },
     {
       "id": "s6",
@@ -1659,7 +1668,80 @@
       "date": "2025-10-16"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=OsiS4IZUP1o",
+      "youtube_id": "OsiS4IZUP1o",
+      "source_page": "https://www.youtube.com/watch?v=OsiS4IZUP1o",
+      "source_name": "YouTube",
+      "credit": "VJHemOnc – Video Journal of Hematology & HemOnc",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"אומידוביסל מול השתלת דם טבורי רגילה\", מתוך ערוץ היוטיוב של כתב העת הווידאו להמטולוגיה VJHemOnc.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=bnCrMaVP1aA",
+      "youtube_id": "bnCrMaVP1aA",
+      "source_page": "https://www.youtube.com/watch?v=bnCrMaVP1aA",
+      "source_name": "YouTube",
+      "credit": "CheckRare",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"טכנולוגיית NAM של גמידה סל\", מתוך ערוץ היוטיוב של אתר החדשות למחלות נדירות CheckRare.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=O8whmdxw5i0",
+      "youtube_id": "O8whmdxw5i0",
+      "source_page": "https://www.youtube.com/watch?v=O8whmdxw5i0",
+      "source_name": "YouTube",
+      "credit": "VJHemOnc – Video Journal of Hematology & HemOnc",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"מעקב ארוך טווח אחרי השתלת תאי גזע מתורם עם אומידוביסל\", מתוך ערוץ היוטיוב של כתב העת הווידאו להמטולוגיה VJHemOnc.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=uQH85OJE_50",
+      "youtube_id": "uQH85OJE_50",
+      "source_page": "https://www.youtube.com/watch?v=uQH85OJE_50",
+      "source_name": "YouTube",
+      "credit": "VJHemOnc – Video Journal of Hematology & HemOnc",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון בשם \"השימוש האפשרי באומידוביסל בהשתלת תאי גזע\", מתוך ערוץ היוטיוב של כתב העת הווידאו להמטולוגיה VJHemOnc.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

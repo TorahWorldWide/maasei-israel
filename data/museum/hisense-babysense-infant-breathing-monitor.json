@@ -49,7 +49,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -228,7 +230,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s3",
@@ -476,7 +481,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m2"
+      ]
     },
     {
       "id": "s8",
@@ -526,7 +533,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m3"
+      ]
     }
   ],
   "disagreements": [
@@ -1177,7 +1186,63 @@
       "date": "2021-02-10"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=LB6yUAbT7uo",
+      "youtube_id": "LB6yUAbT7uo",
+      "source_page": "https://www.youtube.com/watch?v=LB6yUAbT7uo",
+      "source_name": "YouTube",
+      "credit": "Babysense",
+      "hosting": "embed",
+      "illustrates": [
+        "s2"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון מוצר על מוניטור הנשימה לתינוקות של בייביסנס, מתוך ערוץ היוטיוב של המותג.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=VXeuGlG6HR0",
+      "youtube_id": "VXeuGlG6HR0",
+      "source_page": "https://www.youtube.com/watch?v=VXeuGlG6HR0",
+      "source_name": "YouTube",
+      "credit": "Babysense",
+      "hosting": "embed",
+      "illustrates": [
+        "s2",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון מוצר שמציג את דגם בייביסנס 5, מתוך ערוץ היוטיוב של המותג.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=5teehWZAe5Q",
+      "youtube_id": "5teehWZAe5Q",
+      "source_page": "https://www.youtube.com/watch?v=5teehWZAe5Q",
+      "source_name": "YouTube",
+      "credit": "Babysense",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון מוצר שמציג את דגם בייביסנס 7, מתוך ערוץ היוטיוב של המותג.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

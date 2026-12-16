@@ -59,7 +59,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "מייסדים",
@@ -274,7 +276,9 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1"
+      ]
     },
     {
       "id": "s4",
@@ -1581,7 +1585,26 @@
       "kind": "other"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=_VaPBIViS7o",
+      "youtube_id": "_VaPBIViS7o",
+      "source_page": "https://www.youtube.com/watch?v=_VaPBIViS7o",
+      "source_name": "YouTube",
+      "credit": "State of Israel",
+      "hosting": "embed",
+      "illustrates": [
+        "s3"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון של משרד החוץ על מכשיר איי-קונטרול כטכנולוגיה ישראלית משנת חיים, מתוך ערוץ היוטיוב הרשמי של מדינת ישראל (יולי 2017).",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

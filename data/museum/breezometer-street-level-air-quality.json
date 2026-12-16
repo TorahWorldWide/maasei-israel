@@ -49,7 +49,9 @@
       ]
     }
   ],
-  "hero_media": [],
+  "hero_media": [
+    "m1"
+  ],
   "glance": [
     {
       "label": "נוסדה",
@@ -436,7 +438,10 @@
           }
         ]
       ],
-      "media": []
+      "media": [
+        "m1",
+        "m2"
+      ]
     },
     {
       "id": "s6",
@@ -1608,7 +1613,44 @@
       "date": "2015-06-01"
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=DJX-cnQZZKI",
+      "youtube_id": "DJX-cnQZZKI",
+      "source_page": "https://www.youtube.com/watch?v=DJX-cnQZZKI",
+      "source_name": "YouTube",
+      "credit": "BreezoMeter | Now part of Google",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון הסבר של בריזומטר על טכנולוגיית איכות האוויר הייחודית של החברה, מתוך ערוץ היוטיוב של החברה עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=fjjoKluoOXU",
+      "youtube_id": "fjjoKluoOXU",
+      "source_page": "https://www.youtube.com/watch?v=fjjoKluoOXU",
+      "source_name": "YouTube",
+      "credit": "BreezoMeter | Now part of Google",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון של בריזומטר על השאלה עד כמה מדויק מדד איכות האוויר של החברה, מתוך ערוץ היוטיוב של החברה עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
   "check": {
     "passed": true,
     "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

@@ -1,0 +1,1670 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "amir-peleg-takadu-water-leak-analytics",
+  "deed": "אמיר פלג וטקאדו פיתחו תוכנה שקוראת את נתוני רשת המים ומגלה מתי, איפה וכמה גדולה דליפה, ותאגידי מים באירופה ובאוסטרליה השתמשו בה.",
+  "canonical_type": "team-invention",
+  "year": "2009",
+  "title": "TaKaDu of Yehud finds water leaks in data utilities already collected",
+  "trailer": [
+    {
+      "text": "In 2008 Amir Peleg sold his software company, YaData, to Microsoft.",
+      "claims": [
+        "c1"
+      ]
+    },
+    {
+      "text": "Around the summer of that year he heard that the local water utilities were losing 15 to 20 percent of the water they pumped into the network, and that the data they collected was hardly used.",
+      "claims": [
+        "c2",
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "text": "From this came TaKaDu, an Israeli company from Yehud that reads the data the network already produces and adds nothing physical to it.",
+      "claims": [
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "text": "\"We can tell them when, where and how big the leak is,\" Peleg said in 2010.",
+      "claims": [
+        "c10"
+      ]
+    },
+    {
+      "text": "In 2012 WaterWorld reported that at Thames Water it found small leaks up to nine days before the utility's own systems did.",
+      "claims": [
+        "c11"
+      ]
+    },
+    {
+      "text": "In Queensland, Australia, the utility Unitywater estimated that almost a billion litres of water were saved in the first year.",
+      "claims": [
+        "c12",
+        "c13",
+        "c14"
+      ]
+    },
+    {
+      "text": "In 2023 Unitywater credited its leak detection programme, of which the software is one part, with saving 11 billion litres over ten years.",
+      "claims": [
+        "c15",
+        "c16"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "Founded",
+      "value": "2008 or 2009 (sources differ)",
+      "claims": [
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "label": "Founder",
+      "value": "Amir Peleg, founder and CEO (as of 2023)",
+      "claims": [
+        "c19",
+        "c-fix-1"
+      ]
+    },
+    {
+      "label": "Based in",
+      "value": "Yehud, Israel",
+      "claims": [
+        "c7"
+      ]
+    },
+    {
+      "label": "How",
+      "value": "Software that reads data the network already has",
+      "claims": [
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "label": "Customers",
+      "value": "Among them Thames Water (2012), Águas de Cascais (2012), Apa Nova (2016), Udal Sareak (2017) and Unitywater (2023)",
+      "claims": [
+        "c11",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c77"
+      ]
+    },
+    {
+      "label": "Recognition",
+      "value": "World Economic Forum Technology Pioneer, 2011",
+      "claims": [
+        "c24"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "An Israeli company from Yehud",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "TaKaDu is an Israeli company based in Yehud.",
+            "claims": [
+              "c6",
+              "c7"
+            ]
+          },
+          {
+            "text": "Amir Peleg founded the company, and according to NoCamels he was its chief executive at the end of 2023 too.",
+            "claims": [
+              "c19",
+              "c-fix-1"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The company built software that reads the data a water network already produces and looks in it for leaks and other faults.",
+            "claims": [
+              "c8",
+              "c25"
+            ]
+          },
+          {
+            "text": "\"We can tell them when, where and how big the leak is,\" Peleg told ISRAEL21c in 2010.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "In 2012 WaterWorld described TaKaDu as an Israeli start-up that claims cloud-based mathematical software is the answer to the leakage problem.",
+            "claims": [
+              "c26"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "A Talpiot graduate",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Peleg studied mathematics, physics and computer science at the Hebrew University of Jerusalem, in the Talpiot programme.",
+            "claims": [
+              "c27"
+            ]
+          },
+          {
+            "text": "As a teenager he won a prize for young inventors from the Weizmann Institute.",
+            "claims": [
+              "c28"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1991 he co-founded EVS, a textile inspection company, and set up its US subsidiary.",
+            "claims": [
+              "c29"
+            ]
+          },
+          {
+            "text": "In 2005 he co-founded YaData, a behavioural targeting company that Microsoft acquired.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "According to ISRAEL21c, Peleg sold YaData to Microsoft in 2008.",
+            "claims": [
+              "c1"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "Summer 2008",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to ABB Review, the journal of the company ABB, what brought Peleg into the water industry happened around the summer of 2008.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "He learned then that the local water utilities were losing 15 to 20 percent of the water they pumped into the network.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "Utilities collect a great deal of data, but according to the journal very little use is made of it to understand the state of the network or to make decisions.",
+            "claims": [
+              "c4"
+            ]
+          },
+          {
+            "text": "\"From this epiphany, TaKaDu was born,\" the journal wrote.",
+            "claims": [
+              "c5"
+            ]
+          },
+          {
+            "text": "In 2018 ABB Review cited a World Bank estimate that 25 to 30 percent of the world's water is lost to leaks and bursts.",
+            "claims": [
+              "c31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Peleg told NoCamels in 2013 that after recognising the problem and the potential, he had founded the company with small resources.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "In 2023 the same site wrote that Peleg, exploring new ideas, realised the importance of sustainability and decided to focus on the water sector.",
+            "claims": [
+              "c33"
+            ]
+          },
+          {
+            "text": "According to NoCamels, he started the company with his own money.",
+            "claims": [
+              "c34"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The sources differ on the year of founding.",
+            "claims": [
+              "c17",
+              "c18"
+            ]
+          },
+          {
+            "text": "Peleg's page on the World Economic Forum site says he founded TaKaDu in 2008, while NoCamels wrote in 2013 and in 2023 that the company was founded in 2009.",
+            "claims": [
+              "c17",
+              "c18",
+              "c34"
+            ]
+          },
+          {
+            "text": "In 2012 WaterWorld wrote that Peleg's team was applying methods that had not existed in water before but existed in security, IT and telecommunications.",
+            "claims": [
+              "c35"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "When, where and how big",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "\"Our solution involves nothing physical,\" NoCamels quoted Rotem Shemesh of TaKaDu as saying in 2013.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "It uses data that already comes from sensors and meters installed on the network.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "Information from flow and pressure meters, from geographic information systems and from SCADA control systems, for example, is collated.",
+            "claims": [
+              "c36"
+            ]
+          },
+          {
+            "text": "According to ISRAEL21c, the software examines among other things the flow, pressure, quality and turbidity of the water.",
+            "claims": [
+              "c37"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The system compares real-time data with corresponding data from days, weeks and even years before.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "The comparison runs through a mathematical model the company developed.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "In this way it looks for anomalies, among them leaks, open valves and faulty equipment.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "It also detects faulty meters, so that water companies know when their equipment is not performing well.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "According to a story the World Economic Forum published in 2014, traditional systems may identify a burst pipe but overlook information about a small leak.",
+            "claims": [
+              "c41"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "An alert by text message",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "When the system finds an anomaly, it sends an online alarm to the water utility.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "The alert can arrive through the web, by email or by SMS to a mobile phone.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "In a web interface the utility sees where the leaks are taking place.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "To get started, according to Peleg, a utility only needs to connect the company's remote web service to its SCADA system.",
+            "claims": [
+              "c45"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2010 the price ranged from 10,000 dollars a month for a small city to 150,000 dollars for cities like Los Angeles or New York.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "The big cities were named as examples of size, not as customers.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "There was no one-time fee, only a monthly fee.",
+            "claims": [
+              "c47"
+            ]
+          },
+          {
+            "text": "In 2012 TaKaDu charged 7.80 euros per kilometre per month.",
+            "claims": [
+              "c48"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "By 2010 the Israeli funds Gemini and Giza had invested 3.5 million dollars in it.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "By 2013, according to NoCamels, it had raised 15.5 million dollars from Giza and Gemini, from ABB and from the international clean-tech fund Emerald.",
+            "claims": [
+              "c50",
+              "c51"
+            ]
+          },
+          {
+            "text": "Already in 2010 the company had partnerships with IBM and with Schneider Electric of France.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Nine days ahead at Thames Water",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "By 2010 the system was already hooked up to water data from Australia, Europe and the UK.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "Thames Water tested it on 3,000 km of mains.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "Thames Water then extended the detection engine over the whole 10,400 km length.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "According to WaterWorld, the detection engine was reported to have found minor leaks up to nine days before Thames Water's existing systems, and major bursts up to 3.5 hours sooner.",
+            "claims": [
+              "c11",
+              "c55"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to NoCamels, in 2013 the company's customers included Britain's largest water utility and Jerusalem's water utility.",
+            "claims": [
+              "c57"
+            ]
+          },
+          {
+            "text": "As of 2012 Jerusalem's utility, Hagihon, served 800,000 people with 1,200 km of mains.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "That year its non-revenue water was estimated at 12 percent.",
+            "claims": [
+              "c59"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "From Cascais to Antofagasta",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to an announcement of the rollout published by WaterWorld in 2012, Águas de Cascais was the first water utility in Portugal to adopt such a solution.",
+            "claims": [
+              "c60"
+            ]
+          },
+          {
+            "text": "According to Cristina Martinho, a managing partner of the consultancy AcquaWise, the deployment was quick because the service needs only a web connection, with no new meters or sensors installed.",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "As of March 2012, the entire network in the municipality of Cascais was monitored through the remote service.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "Moshe Tamir of TaKaDu told the Algemeiner in 2013 that an unnamed Portuguese client had saved 1 million euros the year before by reducing water lost to leakage.",
+            "claims": [
+              "c62"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to a TaKaDu press release from 2017, Udal Sareak then managed the water distribution network of 70 municipalities and localities in the Bilbao area of Spain.",
+            "claims": [
+              "c63"
+            ]
+          },
+          {
+            "text": "According to the release, the company's event management solution was first deployed there in 2012.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "The release quotes operations director Juan Luis Mozo: \"We have achieved a 50% decrease in repair time of invisible leaks that would otherwise go undetected.\"",
+            "claims": [
+              "c64"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2016 Apa Nova Bucharest, Romania's largest water utility, signed a five-year contract.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "The contract followed a one-year trial.",
+            "claims": [
+              "c65"
+            ]
+          },
+          {
+            "text": "\"TaKaDu has become an intrinsic part of our operations,\" said Valentin Zaharia of Apa Nova.",
+            "claims": [
+              "c66"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to WaterWorld, in 2012 Aguas de Antofagasta in Chile supplied five cities through 1,100 km of mains.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "The utility was then recording a non-revenue water rate of 23 percent, against a Chilean annual average of 35 percent.",
+            "claims": [
+              "c68",
+              "c69"
+            ]
+          },
+          {
+            "text": "That year Peleg claimed that among the company's customers non-revenue water could be cut by 20 to 40 percent.",
+            "claims": [
+              "c70"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "A billion litres in Queensland",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Unitywater serves the Sunshine Coast and Moreton Bay regions of south-east Queensland, Australia.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "As of 2014 it maintained 285,927 water connections along 5,665 km of mains.",
+            "claims": [
+              "c71"
+            ]
+          },
+          {
+            "text": "The length of the mains in its network would reach from Brisbane to Darwin.",
+            "claims": [
+              "c72"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "An initial 12-month trial gave Unitywater a smart water network monitoring service.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "According to the utility's estimate, almost a billion litres of water were saved in the first year, equal to about 2 million Australian dollars.",
+            "claims": [
+              "c12",
+              "c13",
+              "c73"
+            ]
+          },
+          {
+            "text": "The utility also reported a 66 percent cut in the time taken to detect and repair network events.",
+            "claims": [
+              "c74"
+            ]
+          },
+          {
+            "text": "In 2014 the service was extended for another three years.",
+            "claims": [
+              "c75"
+            ]
+          },
+          {
+            "text": "\"TaKaDu alerts us to potential problems which we then investigate and fix,\" said Glen Babington of Unitywater.",
+            "claims": [
+              "c76"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the Australian Water Association, Unitywater has used the software since 2013.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "In 2023 the association wrote that Unitywater's leak detection programme, of which the software is one part, had saved the utility 35 million dollars and 11 billion litres of water over the past 10 years.",
+            "claims": [
+              "c15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "That year Unitywater, Southern Downs Regional Council and TaKaDu began working together on leak detection in the town of Stanthorpe.",
+            "claims": [
+              "c77",
+              "c78"
+            ]
+          },
+          {
+            "text": "The town network's sole source of water is Storm King Dam, and there is an ever-present risk that the storage will run dry in a drought.",
+            "claims": [
+              "c78",
+              "c79"
+            ]
+          },
+          {
+            "text": "Data from the network is sent in real time to TaKaDu's central event management system.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "The target set is to cut water loss from an estimated 25 percent to 18 percent.",
+            "claims": [
+              "c81"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "From Davos onward",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2011 TaKaDu was named a Technology Pioneer by the World Economic Forum.",
+            "claims": [
+              "c24"
+            ]
+          },
+          {
+            "text": "According to Tashtiot, it was one of 31 technology companies the Forum chose that year as expected to affect humanity.",
+            "claims": [
+              "c82"
+            ]
+          },
+          {
+            "text": "According to the same journal, the work with Thames Water won a \"sustainable solution\" award from the International Water Association.",
+            "claims": [
+              "c83"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2011 the company was active in only a couple of countries, and according to the Forum it was expected to be in ten by the end of 2014.",
+            "claims": [
+              "c84"
+            ]
+          },
+          {
+            "text": "By 2014 the software had grown from leak detection into an integrated water network management solution.",
+            "claims": [
+              "c85"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2023 NoCamels described a system in which sensor data goes by cloud to a central dashboard and is analysed with AI.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "That year the software was in place in many locations, including Australia and Latin America.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "At the end of 2023 TaKaDu was due to be featured at the COP28 summit in Dubai as an example of Israeli environmental innovation, but had to cancel because of the security situation in Israel.",
+            "claims": [
+              "c88",
+              "c-fix-2"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "In which year was TaKaDu founded?",
+      "versions": [
+        {
+          "says": "Peleg's World Economic Forum profile: in 2008.",
+          "claims": [
+            "c17"
+          ]
+        },
+        {
+          "says": "NoCamels, in 2013 and in 2023: in 2009.",
+          "claims": [
+            "c18",
+            "c34"
+          ]
+        },
+        {
+          "says": "ABB Review (2018): the idea was born around summer 2008, with no explicit founding year.",
+          "claims": [
+            "c2",
+            "c5"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The source speaks of the local water utilities; we did not find which utilities exactly stood behind the 15 to 20 percent figure Peleg heard in 2008.",
+      "claims": [
+        "c3"
+      ]
+    },
+    {
+      "text": "The Portuguese client that saved 1 million euros is not named in the source.",
+      "claims": [
+        "c62"
+      ]
+    },
+    {
+      "text": "The International Water Association award appears only in the Tashtiot article and was not checked against the association itself.",
+      "claims": [
+        "c83"
+      ]
+    },
+    {
+      "text": "The Forum page does not name Peleg's co-founders at EVS and YaData.",
+      "claims": [
+        "c29",
+        "c30"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "לפי ISRAEL21c, ב-2008 מכר פלג למיקרוסופט את חברת המחשוב האחרונה שלו, YaData.",
+      "source": "src1",
+      "quote": "Peleg, who sold his latest IT company, YaData, to Microsoft in 2008",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "לפי ABB Review, הגורם שהביא את פלג לענף המים הגיע בסביבות קיץ 2008.",
+      "source": "src3",
+      "quote": "The trigger for Amir Peleg’s venture into the water industry came around the time in summer 2008",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "לפי ABB Review, באותה עת נודע לו שתאגידי המים המקומיים מאבדים 15 עד 20 אחוז מהמים שהם מזרימים לרשת.",
+      "source": "src3",
+      "quote": "the local utilities were losing 15 to 20 percent of the water they were pumping into the network",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי ABB Review, נעשה שימוש מועט מאוד בנתונים שהתאגידים אוספים כדי להבין את מצב מערכת המים או כדי לתמוך בקבלת החלטות.",
+      "source": "src3",
+      "quote": "very little use is made of this data to provide insight into the state of the water system or to support decision making",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "לפי ABB Review, מן ההארה הזאת נולדה טקאדו.",
+      "source": "src3",
+      "quote": "From this epiphany, TaKaDu was born.",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "לפי ABB Review, טקאדו היא חברה ישראלית שזרוע ATV של ABB נכנסה איתה לשותפות.",
+      "source": "src3",
+      "quote": "an Israeli company with which ABB’s ATV has gone into partnership: TaKaDu",
+      "locator": "פסקה 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "לפי NoCamels, החברה יושבת ביהוד ופיתחה מערכת משלה שמבוססת על תוכנה.",
+      "source": "src4",
+      "quote": "The Yehud-based company devised its own software-driven system",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "טקאדו משתמשת בנתונים קיימים מחיישנים וממונים שכבר מותקנים ברשת.",
+      "source": "src5",
+      "quote": "TaKaDu uses existing data from already available sensors and meters on the network,",
+      "locator": "פסקה 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "ב-2013 ציטט NoCamels את רותם שמש מטקאדו: הפתרון של החברה אינו כולל שום דבר פיזי.",
+      "source": "src5",
+      "quote": "Our solution involves nothing physical,",
+      "locator": "פסקה 16 (דברי רותם שמש, אנליסט השוק של טקאדו, ולא של פלג)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "פלג אמר ב-2010 שהחברה יכולה לומר לתאגידים מתי, איפה וכמה גדולה הדליפה.",
+      "source": "src1",
+      "quote": "We can tell them when, where and how big the leak is,",
+      "locator": "פסקה 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "דווח שמנוע הזיהוי זיהה דליפות קטנות עד תשעה ימים לפני המערכות הקיימות של טיימס ווטר.",
+      "source": "src2",
+      "quote": "identified minor leaks up to nine days earlier than Thames Water's existing systems",
+      "locator": "פסקה 13",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "לפי ההערכה, הניסוי חסך כמעט מיליארד ליטר מים.",
+      "source": "src8",
+      "quote": "This is estimated to have saved almost a billion litres of water",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "לפי הפורום הכלכלי העולמי, בשנה הראשונה שבה השתמש בטקאדו חסך יוניטיווטר מקווינסלנד כמיליארד ליטר מים, לפי הערכה.",
+      "source": "src7",
+      "quote": "In its first year of using TaKaDu, Unitywater of Queensland saved an estimated 1 billion litres of water",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "יוניטיווטר משרת את אזורי חוף השמש ומפרץ מורטון בדרום-מזרח קווינסלנד.",
+      "source": "src9",
+      "quote": "Unitywater services the Sunshine Coast and Moreton Bay regions of south-east Queensland",
+      "locator": "פסקה 10 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "תוכנית איתור הדליפות של יוניטיווטר חסכה לו בעשר השנים האחרונות 35 מיליון דולר ו-11 מיליארד ליטר מים.",
+      "source": "src10",
+      "quote": "saved Unitywater $35 million and 11 billion litres of water in the past 10 years",
+      "locator": "פסקה 1 (על תוכנית איתור הדליפות של יוניטיווטר, שטקאדו היא חלק ממנה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "יוניטיווטר משתמש בתוכנה מאז 2013.",
+      "source": "src10",
+      "quote": "Unitywater has been using this software since 2013",
+      "locator": "פסקה 4 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "לפי דף הפורום הכלכלי העולמי, פלג ייסד את טקאדו ב-2008.",
+      "source": "src6",
+      "quote": "2008, founded TaKaDu, leader in smart water networks.",
+      "locator": "רשימת הקריירה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "לפי NoCamels (2013), טקאדו נוסדה ב-2009 בידי המנכ\"ל אמיר פלג.",
+      "source": "src5",
+      "quote": "TaKaDu was founded in 2009 by CEO Amir Peleg",
+      "locator": "פסקה 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "לפי דף הפורום הכלכלי העולמי (ללא תאריך), אמיר פלג הוא מייסד טקאדו והמנכ\"ל שלה.",
+      "source": "src6",
+      "quote": "Founder and Chief Executive Officer, TaKaDu",
+      "locator": "שורת התואר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "ניסוי ראשון של 12 חודשים סיפק ליוניטיווטר שירות ניטור חכם של רשת המים.",
+      "source": "src8",
+      "quote": "An initial 12-month trial provided Unitywater with a smart water network monitoring service",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "כל הרשת בעיריית קשקאיש מנוטרת בשירות המרוחק הזה.",
+      "source": "src13",
+      "quote": "the entire network in the Municipality of Cascais is now monitored via this remote service",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "לפי הודעת טקאדו, פתרון ניהול האירועים שלה הוטמע לראשונה אצל אודל סריאק ב-2012.",
+      "source": "src11",
+      "quote": "Initially deployed in 2012, TaKaDu’s Event Management solution",
+      "locator": "כותרת המשנה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "תאגיד המים הגדול ברומניה, אפה נובה בוקרשט, חתם על חוזה לחמש שנים.",
+      "source": "src12",
+      "quote": "Romania’s largest water utility Apa Nova Bucharest has signed a five-year contract",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "ב-2011 נבחרה טקאדו לחלוצת טכנולוגיה של הפורום הכלכלי העולמי.",
+      "source": "src7",
+      "quote": "Being named as a Tech Pioneer in 2011",
+      "locator": "פסקה 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "החברה מחפשת חריגות, ובהן תקלות ברשת כמו דליפות, מגופים פתוחים וציוד תקול.",
+      "source": "src2",
+      "quote": "The firm then looks for anomalies, including network flaws such as leaks, open valves and faulty equipment.",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "לפי WaterWorld (2012), הסטארט-אפ הישראלי טקאדו טוען שפתרון התוכנה המתמטי שלו, שרץ בענן, הוא התשובה לבעיית הדליפות.",
+      "source": "src2",
+      "quote": "Israeli start-up TaKaDu claims its cloud-based, mathematical led software solution holds the answer.",
+      "locator": "כותרת המשנה / פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "פלג למד לתואר ראשון במתמטיקה, פיזיקה ומדעי המחשב באוניברסיטה העברית בירושלים, במסגרת תוכנית תלפיות.",
+      "source": "src6",
+      "quote": "BSc in Mathematics, Physics and Computer Science, (TALPIOT program), Hebrew University, Jerusalem;",
+      "locator": "שורת ההשכלה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "כנער זכה פלג בפרס לממציאים צעירים של מכון ויצמן.",
+      "source": "src6",
+      "quote": "As teenager, recipient of prize for young inventors, Weizmann Institute, Israel.",
+      "locator": "השורה האחרונה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "ב-1991 היה פלג בין מייסדי EVS, חברה בתחום בדיקת הטקסטיל, והקים את החברה הבת שלה בארצות הברית.",
+      "source": "src6",
+      "quote": "1991, co-founded EVS in the textile inspection space, including setting up its US subsidiary;",
+      "locator": "רשימת הקריירה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "ב-2005 היה פלג בין מייסדי YaData, חברה למיקוד התנהגותי שנרכשה בידי מיקרוסופט.",
+      "source": "src6",
+      "quote": "2005, co-founded YaData, a behavioural targeting company acquired by Microsoft;",
+      "locator": "רשימת הקריירה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "לפי ABB Review (2018), הבנק העולמי מעריך את אובדן המים בעולם בגלל דליפות ופיצוצים ב-25 עד 30 אחוז.",
+      "source": "src3",
+      "quote": "the World Bank estimates global water loss due to leaks and bursts at 25 to 30 percent",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "פלג סיפר שאחרי שזיהה את הבעיה ואת הפוטנציאל, הקים את החברה במשאבים קטנים.",
+      "source": "src5",
+      "quote": "after recognizing the problem and the potential, I founded the company with small resources.",
+      "locator": "פסקה 14",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "לפי NoCamels (2023), כשחיפש רעיונות חדשים הבין פלג את חשיבות הקיימות והחליט להתמקד בענף המים.",
+      "source": "src4",
+      "quote": "Exploring new ideas, he realized the importance of sustainability and decided to focus on the water sector",
+      "locator": "פסקה 23",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "לפי NoCamels (2023), פלג הקים את החברה ב-2009 בכסף שלו.",
+      "source": "src4",
+      "quote": "Using his own money, Peleg started the company in 2009",
+      "locator": "פסקה 22",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "לפי WaterWorld (2012), הצוות של טקאדו מיישם בענף המים שיטות שלא היו בו קודם, אבל היו קיימות באבטחה, במחשוב ובתקשורת.",
+      "source": "src2",
+      "quote": "applying methods that didn't exist before in water, but existed in security, IT and telecommunications",
+      "locator": "פסקה 18",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "מידע ממדי ספיקה ולחץ, ממערכות מידע גאוגרפי ומערכות SCADA, למשל, נאסף יחד.",
+      "source": "src2",
+      "quote": "Information from flow and pressure meters, GIS and SCADA systems, for example, is collated",
+      "locator": "פסקה 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "התוכנה בוחנת פרמטרים כמו ספיקת המים, הלחץ, האיכות והעכירות.",
+      "source": "src1",
+      "quote": "examines parameters such as the flow, pressure, quality and turbidity of water and more",
+      "locator": "בגוף הכתבה המקורית ב-ISRAEL21c (archive.israel21c.org/?p=2555)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "המערכת משווה נתונים בזמן אמת לנתונים מקבילים מימים, משבוע ואפילו משנים קודמות.",
+      "source": "src5",
+      "quote": "uses real-time data and compares it with corresponding data from days, week and even years before",
+      "locator": "פסקה 6",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "ההשוואה נעשית במודל מתמטי שהחברה פיתחה.",
+      "source": "src5",
+      "quote": "through a unique mathematical model that the company developed",
+      "locator": "פסקה 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "טקאדו מזהה גם מונים תקולים, כדי שחברות המים יידעו מתי הציוד שלהן אינו מתפקד כראוי.",
+      "source": "src1",
+      "quote": "TaKaDu can also detect faulty meters so that water companies know when their assets aren’t performing well.",
+      "locator": "פסקה 16",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "מערכות מסורתיות עשויות לזהות צינורות מתפוצצים אבל לפספס מידע על דליפה קטנה.",
+      "source": "src7",
+      "quote": "Traditional systems may, for example, identify burst pipes but overlook information about a small leak",
+      "locator": "פסקה 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "כשהמערכת מוצאת חריגה היא שולחת התראה מקוונת לתאגיד המים.",
+      "source": "src5",
+      "quote": "it sends an online alarm to the water utility company",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "התאגיד יכול לקבל את ההודעה בכמה ממשקים, ובהם אתר, דואר אלקטרוני ומסרון לטלפון הנייד.",
+      "source": "src2",
+      "quote": "The utility can then be notified by multiple interfaces, including web, email, or SMS on mobile phones.",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "התאגידים יכולים לראות בממשק אינטרנטי איפה מתרחשות הדליפות.",
+      "source": "src2",
+      "quote": "utilities can use a web interface to effectively see where leaks take place.",
+      "locator": "פסקה 8",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "לפי פלג, צריך רק לחבר את שירות הרשת המרוחק של החברה למערכת ה-SCADA של התאגיד.",
+      "source": "src2",
+      "quote": "You just need to connect our remote web service to your SCADA system",
+      "locator": "פסקה 22",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "ב-2010 נע המחיר בין 10,000 דולר לחודש לעיר קטנה לבין 150,000 דולר לערים כמו לוס אנג'לס או ניו יורק.",
+      "source": "src1",
+      "quote": "Ranging in price from $10,000 a month for a small city to $150,000 for cities like LA or New York,",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "לא היה תשלום חד פעמי אלא רק תשלום חודשי, והערים יכלו לראות תוצאות מיד.",
+      "source": "src1",
+      "quote": "There’s no one-time fee, just a monthly fee, and cities can see results instantly.",
+      "locator": "פסקה 16",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "ב-2012 גבתה טקאדו 7.80 אירו לקילומטר לחודש.",
+      "source": "src2",
+      "quote": "TaKaDu charges €7.80 per km/per month.",
+      "locator": "פסקה 10",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "עד 2010 השקיעו קרנות ג'מיני וגיזה הישראליות 3.5 מיליון דולר בטקאדו.",
+      "source": "src1",
+      "quote": "Since Israel’s Gemini Funds and Giza Ventures have invested $3.5 million in TaKaDu,",
+      "locator": "פסקה 13",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "עד 2013 גייסה החברה 15.5 מיליון דולר מקרנות ההון סיכון הישראליות גיזה וג'מיני.",
+      "source": "src5",
+      "quote": "so far has successfully raised $15.5 million from leading Israeli VCs Giza and Gemini",
+      "locator": "פסקה 15",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "בין המשקיעים היו גם ABB וקרן ההון סיכון הבינלאומית Emerald.",
+      "source": "src5",
+      "quote": "as well as ABB and Emerald, an international clean-tech VC",
+      "locator": "פסקה 15 (המשך המשפט)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "ב-2010 היו לחברה שותפויות עם IBM ועם שניידר אלקטריק הצרפתית.",
+      "source": "src1",
+      "quote": "the company has partnerships with IBM and Schneider Electric of France.",
+      "locator": "פסקה 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "ב-2010 כבר היתה מערכת טקאדו מחוברת לנתוני מים מאוסטרליה, מאירופה ומבריטניה.",
+      "source": "src1",
+      "quote": "The TaKaDu system is already hooked up to Australian, European and UK water data",
+      "locator": "בגוף הכתבה המקורית ב-ISRAEL21c (archive.israel21c.org/?p=2555), המשפט שאחרי הציטוט של פלג",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "טיימס ווטר בחנה את המערכת על 3,000 ק\"מ של צינורות ראשיים.",
+      "source": "src2",
+      "quote": "tested the system on 3,000 km of mains",
+      "locator": "פסקה 12 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "דווח שמנוע הזיהוי קלט פיצוצים גדולים עד 3.5 שעות מהר יותר.",
+      "source": "src2",
+      "quote": "picked up major bursts as much as 3.5 hours more quickly",
+      "locator": "פסקה 13 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "טיימס ווטר הרחיבה את מנוע הזיהוי של החברה לכל אורך 10,400 הק\"מ.",
+      "source": "src2",
+      "quote": "extended the company's detection engine's reach over the whole 10,400 km length",
+      "locator": "פסקה 12",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "לפי NoCamels (2013), בין לקוחות טקאדו תאגיד המים הגדול בבריטניה ותאגיד המים של ירושלים.",
+      "source": "src5",
+      "quote": "include Britain's largest water utility company, Jerusalem's water utility company",
+      "locator": "פסקה 12",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "נכון ל-2012, תאגיד המים של ירושלים, הגיחון, שירת 800,000 איש עם 1,200 ק\"מ של צינורות ראשיים.",
+      "source": "src2",
+      "quote": "Serving 800,000 people with 1,200 km of water mains",
+      "locator": "פסקה 19 (על הגיחון, ירושלים)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "ב-2012 הוערך שיעור המים שאינם מניבים הכנסה בהגיחון ב-12 אחוז.",
+      "source": "src2",
+      "quote": "non-revenue water is now estimated at 12%",
+      "locator": "פסקה 20 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "לפי הידיעה, אגואס דה קשקאיש הוא תאגיד המים הראשון בפורטוגל שאימץ פתרון כזה.",
+      "source": "src13",
+      "quote": "is the first water utility in Portugal to adopt such a solution",
+      "locator": "פסקה 1 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "לפי כריסטינה מרטיניו מ-AcquaWise, ההטמעה בקשקאיש היתה מהירה, כי השירות דורש רק חיבור לאינטרנט, בלי להתקין מונים או חיישנים חדשים.",
+      "source": "src13",
+      "quote": "The deployment was quick as the service requires only a web connection, without installing any new meters or sensors",
+      "locator": "פסקה 5 (דברי כריסטינה מרטיניו, שותפה מנהלת ב-AcquaWise)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "לפי משה תמיר מטקאדו, לקוח פורטוגלי חסך בשנה הקודמת מיליון אירו בזכות הקטנת אובדן המים בדליפות.",
+      "source": "src14",
+      "quote": "a Portuguese client saved 1 million euros last year by reducing water lost through leakage",
+      "locator": "פסקה 5 (משה תמיר מטקאדו מצוטט)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "נכון ל-2017, אודל סריאק היה אחראי על ניהול רשת חלוקת המים של 70 רשויות ויישובים באזור בילבאו.",
+      "source": "src11",
+      "quote": "responsible for managing the water distribution network of 70 municipalities and localities in the Bilbao area",
+      "locator": "פסקה 1 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "מנהל התפעול של אודל סריאק אמר שהתאגיד השיג ירידה של 50 אחוז בזמן התיקון של דליפות סמויות שאחרת לא היו מתגלות.",
+      "source": "src11",
+      "quote": "We have achieved a 50% decrease in repair time of invisible leaks that would otherwise go undetected.",
+      "locator": "פסקה 3 (חואן לואיס מוסו, מנהל התפעול של אודל סריאק)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "ההסכם עם אפה נובה בא אחרי ניסוי של שנה.",
+      "source": "src12",
+      "quote": "The agreement follows a one-year trial at the",
+      "locator": "פסקה 2 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "ולנטין זהריה מאפה נובה אמר שטקאדו הפכה לחלק מהותי מהפעילות של התאגיד.",
+      "source": "src12",
+      "quote": "TaKaDu has become an intrinsic part of our operations.",
+      "locator": "פסקה 5 (ולנטין זהריה, אפה נובה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "נכון ל-2012, אגואס דה אנטופגסטה סיפק מים לחמש ערים דרך 1,100 ק\"מ של צינורות ראשיים.",
+      "source": "src2",
+      "quote": "supplies five cities water through 1,100 km of water mains",
+      "locator": "פסקה 24 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "אגואס דה אנטופגסטה רושם שיעור של 23 אחוז מים שאינם מניבים הכנסה.",
+      "source": "src2",
+      "quote": "the utility is now recording a NRW rate of 23%",
+      "locator": "פסקה 25",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "השיעור השנתי הממוצע של מים שאינם מניבים הכנסה בצ'ילה הוא 35 אחוז.",
+      "source": "src2",
+      "quote": "the annual NRW rate in Chile averaging 35%",
+      "locator": "פסקה 24 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "פלג טען שאצל לקוחות החברה אפשר להשיג הפחתה של 20 עד 40 אחוז במים שאינם מניבים הכנסה.",
+      "source": "src2",
+      "quote": "I say that among our customers we can achieve a reduction of NRW between 20% and 40%,",
+      "locator": "פסקה 27",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "יוניטיווטר מתחזק 285,927 חיבורי מים לאורך 5,665 ק\"מ של צינורות ראשיים.",
+      "source": "src9",
+      "quote": "It maintains 285,927 water connections along 5,665 kilometres of water mains",
+      "locator": "פסקה 10",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "אורך הצינורות הראשיים ברשת של יוניטיווטר היה מגיע מבריסביין עד דרווין.",
+      "source": "src9",
+      "quote": "The length of water mains in Unitywater’s network would reach from Brisbane to Darwin",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "החיסכון שווה בערך ל-2 מיליון דולר אוסטרלי.",
+      "source": "src7",
+      "quote": "equalling approximately $2 AU million.",
+      "locator": "פסקה 5 (המשך)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "יוניטיווטר דיווח גם על קיצור של 66 אחוז בזמן שלוקח לזהות ולתקן אירועים ברשת.",
+      "source": "src7",
+      "quote": "They also reported a 66% reduction in the time taken to detect and repair network events.",
+      "locator": "פסקה 5 (המשך)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "השירות הוארך בשלוש שנים נוספות.",
+      "source": "src8",
+      "quote": "the service will now be extended for another three years",
+      "locator": "פסקה 1 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "גלן בבינגטון מיוניטיווטר אמר שטקאדו מתריעה בפני התאגיד על בעיות אפשריות, והתאגיד בודק ומתקן אותן.",
+      "source": "src9",
+      "quote": "TaKaDu alerts us to potential problems which we then investigate and fix.",
+      "locator": "פסקה 4 (גלן בבינגטון, יוניטיווטר)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "יוניטיווטר שיתף פעולה עם המועצה האזורית סאות'רן דאונס ועם ספקית התוכנה טקאדו.",
+      "source": "src10",
+      "quote": "partnered with Southern Downs Regional Council and software provider TaKaDu",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "סכר סטורם קינג הוא המקור היחיד של מים גולמיים לרשת החלוקה של סטנת'ורפ.",
+      "source": "src10",
+      "quote": "Storm King Dam is the sole source of bulk raw water supply for Stanthorpe’s reticulation network",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "תמיד קיים סיכון שהמאגר יתרוקן בגלל בצורת.",
+      "source": "src10",
+      "quote": "there is an ever-present risk of the storage becoming depleted as a result of drought",
+      "locator": "פסקה 14 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "הנתונים נשלחים בזמן אמת למערכת ניהול האירועים המרכזית של טקאדו.",
+      "source": "src10",
+      "quote": "This data is then sent back in real time to the Takadu CEM",
+      "locator": "פסקה 18 (קטע מתוך הפסקה)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "היעד הוא להוריד את אובדן המים ל-18 אחוז מאובדן נוכחי מוערך של 25 אחוז.",
+      "source": "src10",
+      "quote": "We are currently targeting a reduction of water loss down to 18% from an estimated 25% current loss.",
+      "locator": "פסקה 23",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "לפי תשתיות, הפורום הכלכלי העולמי בחר בטקאדו לרשימת 31 חברות הטכנולוגיה שצפויות להשפיע על האנושות ב-2011.",
+      "source": "src15",
+      "quote": "טקדו נבחרה על ידי הפורום הכלכלי העולמי בדאבוס (WEF) לרשימת 31 חברות הטכנולוגיה שצפויות להשפיע על האנושות ב-2011.",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "לפי תשתיות, העבודה עם טיימס ווטר זכתה בפרס \"פתרון בר-קיימא\" מטעם איגוד המים העולמי.",
+      "source": "src15",
+      "quote": "העבודה עם טיימס ווטר זכתה בפרס \"פתרון בר-קיימא\" מטעם איגוד המים העולמי.",
+      "locator": "פסקה 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "ב-2011 פעלה טקאדו רק במדינות ספורות, ועד סוף 2014 היא צפויה היתה לפעול בעשר.",
+      "source": "src7",
+      "quote": "In 2011, TaKaDu was active in only a couple of countries; by the end of this year, it will be ten.",
+      "locator": "פסקה 7",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "התוכנה התחילה באיתור דליפות, וב-2014 היא כבר פתרון משולב לניהול רשת המים.",
+      "source": "src7",
+      "quote": "From an original focus on leak detection, now the software is an integrated water network management solution.",
+      "locator": "פסקה 9",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "הנתונים שהחיישנים אוספים עוברים בענן ללוח בקרה מרכזי, ושם הם מנותחים בבינה מלאכותית.",
+      "source": "src4",
+      "quote": "The data gathered by the sensors is delivered via cloud to a central dashboard where it is analyzed using AI",
+      "locator": "פסקה 11",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "ב-2023 פעלה התוכנה במקומות רבים, ובהם אוסטרליה ואמריקה הלטינית.",
+      "source": "src4",
+      "quote": "With the software now in place in multiple locations, including Australia and Latin America",
+      "locator": "פסקה 26",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "טקאדו היתה אמורה להיות מוצגת בפסגת COP28 בדובאי כדוגמה לחדשנות סביבתית ישראלית.",
+      "source": "src4",
+      "quote": "due to feature as an example of Israeli environmental innovation at the COP28 summit in Dubai",
+      "locator": "פסקה 21",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "ב-2023 כתב NoCamels שאמיר פלג הוא המנכ\"ל והמייסד של טקאדו.",
+      "source": "src4",
+      "quote": "TaKaDu CEO and founder Amir Peleg",
+      "locator": "בגוף הכתבה (\"TaKaDu CEO and founder Amir Peleg tells NoCamels\")",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "טקאדו נאלצה לבטל את ההופעה בפסגת COP28 בגלל המצב הביטחוני בישראל.",
+      "source": "src4",
+      "quote": "but had to cancel due to the security situation in Israel",
+      "locator": "פסקה 21, אחרי הציטוט על COP28",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "ISRAEL21c: Adding brains to the water grid, by Karin Kloosterman (article)",
+      "url": "https://archive.israel21c.org/?p=2555",
+      "kind": "news",
+      "date": "2010-05-24"
+    },
+    {
+      "id": "src2",
+      "label": "WaterWorld: Water Leakage? Look to the Clouds, by Tom Freyberg (trade press)",
+      "url": "https://waterworld.com/home/article/16201494/water-leakage-look-to-the-clouds",
+      "kind": "news",
+      "date": "2012-05-01"
+    },
+    {
+      "id": "src3",
+      "label": "ABB Review 02/2018: The smart water revolution (publication of ABB, a TaKaDu partner and investor)",
+      "url": "https://new.abb.com/news/detail/4864/the-smart-water-revolution",
+      "kind": "company",
+      "date": "2018-07-18"
+    },
+    {
+      "id": "src4",
+      "label": "NoCamels: Israeli AI platform spots leaks, saves water worldwide (article)",
+      "url": "https://nocamels.com/2023/12/israeli-ai-platform-spots-leaks-saves-water-worldwide/",
+      "kind": "news",
+      "date": "2023-12"
+    },
+    {
+      "id": "src5",
+      "label": "NoCamels: TaKaDu, using the power of maths to solve the world's water leaks (article)",
+      "url": "https://nocamels.com/2013/02/takadu-using-the-power-of-maths-to-solve-the-worlds-water-leaks",
+      "kind": "news",
+      "date": "2013-02"
+    },
+    {
+      "id": "src6",
+      "label": "World Economic Forum: profile page of Amir Peleg",
+      "url": "https://weforum.org/people/amir-peleg",
+      "kind": "official"
+    },
+    {
+      "id": "src7",
+      "label": "World Economic Forum: How data can help to save water, by Andrew Wright (story on the Forum's site)",
+      "url": "https://www.weforum.org/stories/business/secret-saving-water/",
+      "kind": "official",
+      "date": "2014-08-25"
+    },
+    {
+      "id": "src8",
+      "label": "Sustainability Matters: Unitywater extends network monitoring contract with TaKaDu (trade press)",
+      "url": "https://www.sustainabilitymatters.net.au/content/water/news/unitywater-extends-network-monitoring-contract-with-takadu-1067816228",
+      "kind": "news",
+      "date": "2014-06-16"
+    },
+    {
+      "id": "src9",
+      "label": "Utility Magazine: Utility extends network management contract (trade press)",
+      "url": "https://utilitymagazine.com.au/utility-extends-network-management-contract/",
+      "kind": "news",
+      "date": "2014-06-25"
+    },
+    {
+      "id": "src10",
+      "label": "Australian Water Association (Water Source): Leak detection partnership brings savings to regional Queensland town",
+      "url": "https://www.awa.asn.au/resources/latest-news/leak-detection-partnership-brings-savings-to-regional-queensland-town",
+      "kind": "news",
+      "date": "2023-11-13"
+    },
+    {
+      "id": "src11",
+      "label": "Water Online: Udal Sareak And TaKaDu Announce Contract Extension (TaKaDu press release)",
+      "url": "https://www.wateronline.com/doc/udal-sareak-and-takadu-announce-contract-extension-0001",
+      "kind": "press-release",
+      "date": "2017-12-13"
+    },
+    {
+      "id": "src12",
+      "label": "WaterWorld: Romanian water utility tackles leaks with Israeli cloud-based tech (trade press)",
+      "url": "https://www.waterworld.com/drinking-water-treatment/distribution/article/16202742/romanian-water-utility-tackles-leaks-with-israeli-cloud-based-tech",
+      "kind": "news",
+      "date": "2016-09-30"
+    },
+    {
+      "id": "src13",
+      "label": "WaterWorld: Portugal water utility rolls out water network monitoring, water loss reduction solution (item written like a press release)",
+      "url": "https://www.waterworld.com/water-utility-management/asset-management/article/16215772/portugal-water-utility-rolls-out-water-network-monitoring-water-loss-reduction-solution",
+      "kind": "news",
+      "date": "2012-03-20"
+    },
+    {
+      "id": "src14",
+      "label": "The Algemeiner: Start-Up Nation: TaKaDu and Netafim Apply Israeli Ingenuity to Improve Global Water Use, by Joshua Levitt (article)",
+      "url": "https://www.algemeiner.com/?p=126512",
+      "kind": "news",
+      "date": "2013-07-30"
+    },
+    {
+      "id": "src15",
+      "label": "Tashtiot: The smart network of the water world: an Israeli solution to water loss in urban networks (Hebrew trade press)",
+      "url": "https://tashtiot.co.il/2011/06/13/מים-12",
+      "kind": "news",
+      "date": "2011-06-13"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 88,
+      "w1_fixed": 12
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 12,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "amir-peleg-takadu-water-leak-analytics",
+    "lead_id": "L0097",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Israeli start-up TaKaDu claims its cloud-based, mathematical led software solution holds the answer.",
+      "url": "https://waterworld.com/home/article/16201494/water-leakage-look-to-the-clouds"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

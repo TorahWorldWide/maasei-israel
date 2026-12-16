@@ -63,7 +63,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -582,7 +584,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -666,7 +671,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s8",
@@ -772,7 +779,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s9",
@@ -897,7 +907,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s10",
@@ -2292,7 +2304,65 @@
    "date": "2011-07-18"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=JsEfNvMX4Pw",
+   "youtube_id": "JsEfNvMX4Pw",
+   "source_page": "https://www.youtube.com/watch?v=JsEfNvMX4Pw",
+   "source_name": "YouTube",
+   "credit": "Nobel Prize",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ההרצאה \"GFP: מאירים את החיים\" של מרטין צ'לפי, חתן פרס נובל לכימיה 2008, מתוך ערוץ פרס נובל.",
+   "illustrates": [
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=NkhrvPPz49g",
+   "youtube_id": "NkhrvPPz49g",
+   "source_page": "https://www.youtube.com/watch?v=NkhrvPPz49g",
+   "source_name": "YouTube",
+   "credit": "Nobel Prize",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון של ערוץ פרס נובל עם מרטין צ'לפי, בשם \"אנחנו בונים על התגליות של אחרים\".",
+   "illustrates": [
+    "s9"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=FMc-0mDF6e4",
+   "youtube_id": "FMc-0mDF6e4",
+   "source_page": "https://www.youtube.com/watch?v=FMc-0mDF6e4",
+   "source_name": "YouTube",
+   "credit": "1623 Studios",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "ד\"ר מרטין צ'לפי בהרצאה \"חלבונים פלואורסצנטיים ירוקים: מאירים את החיים\" בסדרת \"שעת המדע\" של מכון GMGI, מתוך ערוץ 1623 Studios.",
+   "illustrates": [
+    "s6",
+    "s8"
+   ],
+   "spoken": "en"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

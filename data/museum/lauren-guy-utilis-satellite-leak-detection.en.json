@@ -1,0 +1,1816 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "lauren-guy-utilis-satellite-leak-detection",
+  "deed": "לורן גיא, שחיפש מים בכוכבי לכת אחרים בצילומי לוויין, ייסד יחד עם ערן נבו את יוטיליס הישראלית, שמאתרת דליפות מים תת-קרקעיות בצנרת מתוך נתוני לוויין.",
+  "canonical_type": "team-invention",
+  "year": "2013",
+  "title": "Lauren Guy turned a method for finding water on Mars toward the pipes beneath the city",
+  "trailer": [
+    {
+      "text": "Lauren Guy searched satellite images for water on other planets.",
+      "claims": [
+        "c5"
+      ]
+    },
+    {
+      "text": "He realised that if the method could work so far away, it could be even more effective here on Earth.",
+      "claims": [
+        "c21",
+        "c22"
+      ]
+    },
+    {
+      "text": "In 2013 he and Eran Nevo founded Utilis, based in Rosh Ha'ayin, which detects leaks in underground drinking-water pipes with radar signals from a satellite.",
+      "claims": [
+        "c7",
+        "c14",
+        "c41"
+      ]
+    },
+    {
+      "text": "The Israeli utility that took the first project said it was impossible.",
+      "claims": [
+        "c71",
+        "c72"
+      ]
+    },
+    {
+      "text": "On the first day in the field, at the very first location, an enormous leak was found.",
+      "claims": [
+        "c73"
+      ]
+    },
+    {
+      "text": "According to the company, by January 2026 it had helped find 191,000 leaks.",
+      "claims": [
+        "c57"
+      ]
+    },
+    {
+      "text": "Guy's dream: that water will be considered priceless, like petroleum.",
+      "claims": [
+        "c76"
+      ]
+    }
+  ],
+  "hero_media": [
+    "m1"
+  ],
+  "glance": [
+    {
+      "label": "Founded",
+      "value": "2013, by Lauren Guy and Eran Nevo",
+      "claims": [
+        "c7"
+      ]
+    },
+    {
+      "label": "Headquarters",
+      "value": "Rosh Ha'ayin, Israel (as of 2019)",
+      "claims": [
+        "c80",
+        "c45"
+      ]
+    },
+    {
+      "label": "The method",
+      "value": "L-band satellite radar that detects soil moisture",
+      "claims": [
+        "c60",
+        "c41"
+      ]
+    },
+    {
+      "label": "Name today",
+      "value": "ASTERRA (formerly Utilis)",
+      "claims": [
+        "c19"
+      ]
+    },
+    {
+      "label": "Leaks found",
+      "value": "191,000, according to the company (as of January 2026)",
+      "claims": [
+        "c57"
+      ]
+    },
+    {
+      "label": "First prize",
+      "value": "Imagine H2O, March 2017",
+      "claims": [
+        "c35"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "A company from Rosh Ha'ayin",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Utilis is a company that detects leaks in underground drinking-water systems by analysing satellite images, and in 2015 it was based in Rosh Ha'ayin.",
+            "claims": [
+              "c14",
+              "c35"
+            ]
+          },
+          {
+            "text": "The Times of Israel wrote in 2019 that it was registered as a company in 2013, and TechCrunch called it an Israeli startup in 2017.",
+            "claims": [
+              "c80",
+              "c35"
+            ]
+          },
+          {
+            "text": "The company was founded by Lauren Guy and Eran Nevo.",
+            "claims": [
+              "c7",
+              "c23"
+            ]
+          },
+          {
+            "text": "Today it is called ASTERRA, and its website says it was formerly known as Utilis.",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "As of 2024 its headquarters are in Israel, with offices in the United States, the United Kingdom and Japan.",
+            "claims": [
+              "c45"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2"
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Water no one can hear",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2015 ISRAEL21c opened its article on Utilis by saying that leaks in water systems are a costly headache for utilities everywhere.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "According to the World Bank estimate the site cited, on average 30 percent of a utility's drinking water brings it no revenue, and it is lost mainly to leakage.",
+            "claims": [
+              "c2",
+              "c3"
+            ]
+          },
+          {
+            "text": "The same article cited an estimated 46 billion liters of drinking water lost every day.",
+            "claims": [
+              "c4"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "A cubic meter of water costs a utility between 80 cents and a dollar, so even a small leak costs money.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "Utilities start actively looking for the source of a leak when it reaches three gallons an hour.",
+            "claims": [
+              "c17"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, the most common method since the 1970s has been to listen to pipes with headsets.",
+            "claims": [
+              "c84"
+            ]
+          },
+          {
+            "text": "With this blind search a utility finds only one or two leaks a week.",
+            "claims": [
+              "c84"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "Water on Mars and Venus",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Lauren Guy studied at the Hebrew University and Ben-Gurion University from 2007 to 2012.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "During his studies he used satellite images to look for water on other planets.",
+            "claims": [
+              "c5"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel he worked on such projects during his master's degree at Ben-Gurion University, and the technology was originally developed to look for water on Mars and Venus.",
+            "claims": [
+              "c78",
+              "c77"
+            ]
+          },
+          {
+            "text": "ASTERRA also writes that the technology it is based on was first used in the search for underground water on Mars and other planets.",
+            "claims": [
+              "c20"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The company history page describes Guy as the geophysicist and entrepreneur who developed the approach.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "According to the same page, Guy quickly recognized that if the method could work so far away, it could be even more effective here on Earth.",
+            "claims": [
+              "c21",
+              "c22"
+            ]
+          },
+          {
+            "text": "In a 2015 article, written when Guy was 29, ISRAEL21c wrote that the idea of using readily available satellite images to detect underground leaks came from him.",
+            "claims": [
+              "c5"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "Two founders and a lab",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2013 Guy and Eran Nevo founded Utilis.",
+            "claims": [
+              "c7",
+              "c23"
+            ]
+          },
+          {
+            "text": "Nevo had been VP of R&D at the email marketing firm Truvle, and in 2015 he was CEO of Utilis.",
+            "claims": [
+              "c7"
+            ]
+          },
+          {
+            "text": "According to ASTERRA's history page, the company was set up to develop applications for the new technology.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "Guy wrote the algorithms, and Nevo led the company to its launch in international markets.",
+            "claims": [
+              "c8"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to a 2021 Geospatial World profile, Guy led the idea generation and the creation of the algorithms, and carried out the first field tests and the build of the first product.",
+            "claims": [
+              "c64"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, he developed the technology in his lab until mid-2015.",
+            "claims": [
+              "c79"
+            ]
+          },
+          {
+            "text": "In 2021 Guy listed among his accomplishments applying for seven patents in five years.",
+            "claims": [
+              "c69"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "A radar that looks for wet soil",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the New Mexico Environment Department, satellite-guided leak detection uses L-band synthetic aperture radar to detect anomalies in soil moisture.",
+            "claims": [
+              "c60"
+            ]
+          },
+          {
+            "text": "ASTERRA explains that it uses signals reflected from a satellite to detect the presence of drinking water underground.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "Its history page puts it this way: from an orbiting satellite, a band of the radio spectrum penetrated beneath the Earth's surface.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "The company's blog says the longer wavelength of the L-band interacts differently with vegetation, and that this subsurface interaction is critical for buried pipes, because a leak does not need to reach the surface to waste water.",
+            "claims": [
+              "c46"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2019 Utilis used satellite sensors of the Japan Aerospace Exploration Agency and Argentina's SAOCOM.",
+            "claims": [
+              "c81"
+            ]
+          },
+          {
+            "text": "The raw images are not optical, and they can cover 3,500 square kilometers at once.",
+            "claims": [
+              "c82"
+            ]
+          },
+          {
+            "text": "According to the New Mexico Environment Department, the technology penetrates concrete and vegetation and works in any weather and at any time of day.",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "Patented algorithms search the images for the unique \"signature\" of drinking water, and the utility receives the result on a map with streets, pipes and information on the size of each leak.",
+            "claims": [
+              "c11",
+              "c12"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Wet soil near a pipe is not necessarily a leak, the company writes, because rain, irrigation and groundwater also make it wet.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "It adds that it does not measure water chemistry from space, and that field confirmation by repair teams is still a must.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "In New Mexico too, the areas the satellite flags are then checked by traditional leak-detection crews on the ground.",
+            "claims": [
+              "c60"
+            ]
+          },
+          {
+            "text": "According to the company, under the right conditions the method detects leaks up to 10 feet underground, and it has revealed leaks as small as half a liter per minute.",
+            "claims": [
+              "c47",
+              "c26"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Elly Perets, the company's chief operating officer in 2015, compared the method to the difference between a doctor diagnosing a problem by symptoms and an MRI that sees where the problem actually is.",
+            "claims": [
+              "c9",
+              "c10"
+            ]
+          },
+          {
+            "text": "According to the figures The Times of Israel reported in 2019, Utilis's diagnostic system lets investigation teams find five to twelve leaks a day, against one or two a week by listening with headsets.",
+            "claims": [
+              "c85",
+              "c84"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m3"
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "The first day in the field",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In a 2021 Water & Wastes Digest profile, Guy said Utilis's first project was with a local utility in Israel that was highly skeptical of the technology.",
+            "claims": [
+              "c71"
+            ]
+          },
+          {
+            "text": "During the presentation and the sales process, the partner said that what they were doing was impossible.",
+            "claims": [
+              "c72"
+            ]
+          },
+          {
+            "text": "On the first day in the field, at the very first location they went to, they found an enormous leak.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "\"The look on their faces was priceless,\" Guy wrote.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "Asked for his most memorable moment, he answered: the first leak Utilis found.",
+            "claims": [
+              "c74"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The company formally debuted in October 2015 at the WATEC expo in Tel Aviv, and it had signed its first deals even before that.",
+            "claims": [
+              "c13",
+              "c14"
+            ]
+          },
+          {
+            "text": "The expo brought more interest from utilities in North America, South America, Australia and other countries.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "According to The Times of Israel, once research and development met the company's standards it entered the market, and pilot trials began in 2016.",
+            "claims": [
+              "c79"
+            ]
+          },
+          {
+            "text": "The periodic reports the company sold can catch leaks early and also check whether a repair worked.",
+            "claims": [
+              "c16"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1"
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "From 288 leaks to 191,000",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to ASTERRA's Impact page, in the first year its Recover leak-detection product was used to locate and verify 288 leaks, saving 73 million gallons of drinking water.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "By the fourth year, according to the same page, 16,893 leaks had been verified.",
+            "claims": [
+              "c33"
+            ]
+          },
+          {
+            "text": "In 2021 Guy listed among his accomplishments more than 40,000 leaks found in five years.",
+            "claims": [
+              "c69"
+            ]
+          },
+          {
+            "text": "In May 2024 the company announced it had passed 1,000,000 MWh of energy savings, a few months after locating its 100,000th leak.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "According to the company's figures, as of 2025 151,000 leaks had been located and verified and 557 billion gallons of drinking water saved.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "In January 2026 the company wrote that it had helped more than 600 customers worldwide find 191,000 leaks and save 840 billion gallons of water.",
+            "claims": [
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2019 Perets told The Times of Israel that Utilis was working in 31 countries with more than 120 utilities, including in the UK, Italy, and Arizona and California in the United States.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "That year the company had 32 employees.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "In 2021 it had 40 employees in three countries, having opened an office in the United States in 2017 and in the UK in 2020.",
+            "claims": [
+              "c65"
+            ]
+          },
+          {
+            "text": "That year, according to Geospatial World, it had customers and projects in 55 countries and more than 450 clients.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "Guy wrote then that he arrives at the office every day to see that this crazy dream is now a workplace for 40 people.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "In a 2024 release the company wrote that its solutions had been used by more than 600 customers in more than 64 countries.",
+            "claims": [
+              "c44"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Utilis kept refining the technology and added pipeline monitoring, deficiency analysis and property assessment.",
+            "claims": [
+              "c27"
+            ]
+          },
+          {
+            "text": "In 2021 the company named its family of products ASTERRA, a name that joins Astra, Latin for stars, Asterion, a Greek river deity, and Terra, the Earth.",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "In 2023, at the PERUMIN mining convention in Peru, \"the Israeli company Asterra\" was recognized for a satellite technology project to inspect tailings dams.",
+            "claims": [
+              "c88"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m3"
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "From New Mexico to the West Concession",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to an ASTERRA release from January 2026, the first phase of its work with the utilities of five New Mexico communities, including Truth or Consequences, uncovered 82 leaks and cut water loss by 240 gallons per minute.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "According to the same release, 31 leaks were pinpointed in the field in just two days.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "The company received a four-year contract to extend the technology to more utilities across New Mexico.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "The state Environment Department runs a program called LeakTracer, which funds satellite-guided leak detection for water systems serving communities of fewer than 20,000 residents.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "The utilities pay only for the repairs, and detection is fully covered by a state grant.",
+            "claims": [
+              "c59"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the company blog, in Garland, Texas, two satellite scans led to 186 verified leaks.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "141 of them, 76 percent, had not reached the surface and would likely have stayed hidden.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "In May 2024 the water company Maynilad announced a year-long pilot in which it is examining 1,000 kilometers of its primary lines in the West Concession area with ASTERRA's technology.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "In the announcement Maynilad wrote that ASTERRA's patented algorithms were originally developed to detect water on other planets.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "According to Maynilad, the technology cuts the time and effort its field personnel need to pinpoint the source of a leak.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "TechCrunch wrote as early as 2017 that the technology finds leaks in large urban systems, so that utilities can repair them before the waste harms people living nearby.",
+            "claims": [
+              "c37"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "Prizes, and what Guy learned",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In March 2017 Utilis took top honors at Imagine H2O, according to TechCrunch.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "According to ASTERRA, Guy and the company CEO traveled to Imagine H2O Week in San Francisco, where they were presented with the competition's very first Data Challenge award.",
+            "claims": [
+              "c29"
+            ]
+          },
+          {
+            "text": "The company also received a cash prize of $25,000 and the option of free business services and mentorship.",
+            "claims": [
+              "c36"
+            ]
+          },
+          {
+            "text": "In 2018 it was among the 61 companies the World Economic Forum named technology pioneers, according to The Times of Israel.",
+            "claims": [
+              "c87"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2021 the American Water Works Association (AWWA) announced that ASTERRA was the recipient of its first Innovation Award, for its leak detection technology, according to the company's release.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "\"This technology is a real game changer,\" said Charlie Anderson, a past president of the association and a member of the committee that chose the winners.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "In his words, it can save upfront leak detection costs and find remote subsurface leaks, especially in natural disasters, when the utility is trying to restore system pressure.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "That year Water & Wastes Digest named Guy, then 34, CTO and founder of Utilis, one of its Young Pros.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "Geospatial World described him in 2021 as a pioneer connecting microwave remote sensing with the problem of non-revenue water.",
+            "claims": [
+              "c63"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "His biggest lesson, Guy wrote, was overconfidence.",
+            "claims": [
+              "c75"
+            ]
+          },
+          {
+            "text": "No matter what technology you bring, you still have to work your way into the utility's daily routine and show it the actual return.",
+            "claims": [
+              "c75"
+            ]
+          },
+          {
+            "text": "His biggest dream is that water will be considered priceless, like petroleum products and rare earth metals.",
+            "claims": [
+              "c76"
+            ]
+          },
+          {
+            "text": "Today he is listed on ASTERRA's leadership page as Founder, among the advisors, and the company is run by CEO James Perry.",
+            "claims": [
+              "c30",
+              "c31"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "In which year did commercial use of the method begin?",
+      "versions": [
+        {
+          "says": "ASTERRA's history page: in 2016 leak detection became the first commercial application",
+          "claims": [
+            "c24"
+          ]
+        },
+        {
+          "says": "The Times of Israel (2019): the company entered the market and pilot trials began in 2016",
+          "claims": [
+            "c79"
+          ]
+        },
+        {
+          "says": "The company's 2024 release: its solutions have been in use since 2017",
+          "claims": [
+            "c44"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "Is the saving reported in 2021 annual or cumulative?",
+      "versions": [
+        {
+          "says": "The company's AWWA award release (2021): more than 7,000 million gallons of drinking water and 17,000 MWh per year",
+          "claims": [
+            "c42"
+          ]
+        },
+        {
+          "says": "Geospatial World profile (2021): 7,200 million gallons saved so far, in total",
+          "claims": [
+            "c67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "How does the method tell leaking drinking water from rainwater?",
+      "versions": [
+        {
+          "says": "The Times of Israel (2019): by the water's salinity level, as detected by the radar",
+          "claims": [
+            "c83"
+          ]
+        },
+        {
+          "says": "The company blog (2026): moisture near a pipe is not necessarily a leak, the method does not measure water chemistry from space, and field confirmation is a must",
+          "claims": [
+            "c48",
+            "c49"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "question": "Did Guy found the company alone?",
+      "versions": [
+        {
+          "says": "ISRAEL21c (2015) and ASTERRA's history page: Guy co-founded it, and according to ISRAEL21c his partner was Eran Nevo",
+          "claims": [
+            "c7",
+            "c23"
+          ]
+        },
+        {
+          "says": "Geospatial World profile (2021): Guy founded Utilis in 2013 with one goal, to find water leaks from space, without mentioning partners",
+          "claims": [
+            "c62"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "The name of the Israeli utility where the first project took place, and the date of the first day in the field, were not found in the sources.",
+      "claims": [
+        "c71",
+        "c73"
+      ]
+    },
+    {
+      "text": "The figures for leaks found and water saved come from the company itself; no utility or regulator source summarising them was found.",
+      "claims": [
+        "c34",
+        "c57"
+      ]
+    },
+    {
+      "text": "The company's Impact page does not say which calendar year was \"the first year\".",
+      "claims": [
+        "c32"
+      ]
+    },
+    {
+      "text": "The results of Maynilad's pilot were not found, nor the year in which the Garland scans took place.",
+      "claims": [
+        "c51",
+        "c50"
+      ]
+    },
+    {
+      "text": "What Eran Nevo did after 2015, and who was the CEO who traveled with Guy to San Francisco in 2017, was not found.",
+      "claims": [
+        "c7",
+        "c29"
+      ]
+    },
+    {
+      "text": "The patent documents themselves were not read.",
+      "claims": [
+        "c69",
+        "c11"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "לפי ISRAEL21c, דליפות במערכות מים הן כאב ראש יקר לחברות המים בכל מקום.",
+      "source": "src1",
+      "quote": "Leaks in water systems are a costly headache for utilities everywhere.",
+      "locator": "first sentence of article",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "לפי ISRAEL21c, הבנק העולמי מעריך שבממוצע 30 אחוז ממי השתייה של חברת מים הם מים שאינם מניבים הכנסה (המשך המשפט בטענה הבאה).",
+      "source": "src1",
+      "quote": "The World Bank estimates that, on average, 30 percent of a utility's drinking water",
+      "locator": "early paragraph (sentence cut by tool); continues '...is \"non-revenue,\" lost mainly to leakage.'",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "המים שאינם מניבים הכנסה אובדים בעיקר בדליפות.",
+      "source": "src1",
+      "quote": "…is “non-revenue,” lost mainly to leakage.",
+      "locator": "same sentence, second part",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי ההערכה שמביא ISRAEL21c, 46 מיליארד ליטר מי שתייה אובדים בכל יום.",
+      "source": "src1",
+      "quote": "the estimated 46 billion liters of drinking water lost every day",
+      "locator": "excerpt, problem section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "הרעיון להשתמש בצילומי לוויין זמינים כדי לאתר דליפות תת-קרקעיות בא מלורן גיא, בן 29 בזמן הכתבה, שבזמן לימודיו באוניברסיטה העברית השתמש בצילומים כאלה כדי לחפש מים בכוכבי לכת אחרים.",
+      "source": "src1",
+      "quote": "The idea of using readily available satellite images to detect underground leaks originated with Lauren Guy, now 29, who used these images to look for water on other planets during his studies at Hebrew University",
+      "locator": "founders paragraph (cut by tool)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "גיא למד באוניברסיטה העברית ובאוניברסיטת בן-גוריון בין 2007 ל-2012.",
+      "source": "src1",
+      "quote": "…at Hebrew University and Ben-Gurion University from 2007 to 2012.",
+      "locator": "founders paragraph, end of same sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "גיא וערן נבו, לשעבר סמנכ\"ל מחקר ופיתוח בחברת שיווק הדוא\"ל Truvle ובזמן הכתבה מנכ\"ל יוטיליס, ייסדו את יוטיליס ב-2013.",
+      "source": "src1",
+      "quote": "He and Eran Nevo, formerly VP R&D at email marketing firm Truvle and now Utilis CEO, founded Utilis in 2013.",
+      "locator": "founders paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "גיא כתב את האלגוריתמים, ונבו הוביל את החברה להשקה מוצלחת בשווקים בינלאומיים.",
+      "source": "src1",
+      "quote": "Guy wrote the algorithms and Nevo led the company to a successful launching in international markets.",
+      "locator": "founders paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "אלי פרץ היה סמנכ\"ל התפעול של יוטיליס (נכון ל-2015).",
+      "source": "src1",
+      "quote": "…says Chief Operating Officer Elly Perets.",
+      "locator": "quote attribution, technology section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "פרץ השווה את השיטה להבדל בין רופא שמאבחן בעיה לפי תסמינים לבין MRI שרואה איפה הבעיה נמצאת באמת.",
+      "source": "src1",
+      "quote": "It's like the difference between a doctor diagnosing a problem by symptoms and an MRI seeing where the problem actually is.",
+      "locator": "technology section, quote by Elly Perets",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "יוטיליס משתמשת בסדרת אלגוריתמים מוגנת בפטנט, שמזהה את ה\"חתימה\" הייחודית של מי שתייה.",
+      "source": "src1",
+      "quote": "…a patented set of algorithms that detect the unique “signature” of drinking water",
+      "locator": "technology section (excerpt)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "תוצאות האיתור מוצגות על מפה עם רחובות, צינורות ומידע על גודל הדליפה.",
+      "source": "src1",
+      "quote": "…overlaid on a map with streets, pipes and information on the size of the leak.",
+      "locator": "technology section (excerpt)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "ההשקה הרשמית של יוטיליס הייתה בתערוכת WATEC 2015 בתל אביב, באוקטובר.",
+      "source": "src1",
+      "quote": "Even before formally debuting at the 2015 WATEC expo in Tel Aviv in October,",
+      "locator": "business section (cut); continues '...the Rosh Ha'ayin-based company was signing its first deals.'",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "עוד לפני ההשקה הרשמית חתמה החברה, שיושבת בראש העין, על עסקאותיה הראשונות.",
+      "source": "src1",
+      "quote": "the Rosh Ha'ayin-based company was signing its first deals.",
+      "locator": "business section (excerpt)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "התערוכה הביאה עניין נוסף מצד חברות מים בצפון אמריקה, בדרום אמריקה, באוסטרליה ובמדינות אחרות.",
+      "source": "src1",
+      "quote": "The expo brought additional interest from utilities in North and South America, Australia and other countries.",
+      "locator": "business section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "הדוחות התקופתיים יכולים לגלות דליפות מוקדם וגם לבדוק אם התיקונים הצליחו.",
+      "source": "src1",
+      "quote": "The periodic leakage reports can detect early leaks and also verify the effectiveness of repairs.",
+      "locator": "business section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "שלושה גלונים בשעה הם הרף שבו חברות מים מתחילות לחפש באופן פעיל את מקור הדליפה.",
+      "source": "src1",
+      "quote": "Three gallons an hour is the benchmark when utilities start actively looking for the source of the leak.",
+      "locator": "economics paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "קוב מים עולה לחברת מים בין 80 סנט לדולר, ולכן גם דליפות קטנות יקרות.",
+      "source": "src1",
+      "quote": "Considering that a cubic meter of water costs a utility between 80 cents and a dollar, even those small leaks are costly.",
+      "locator": "economics paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "אתר החברה מציג אותה כאסטרה, שנקראה בעבר יוטיליס.",
+      "source": "src2",
+      "quote": "ASTERRA (FKA Utilis)",
+      "locator": "home page; utiliscorp.com now redirects (302) to asterra.io",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "לפי דף ההיסטוריה של אסטרה, הטכנולוגיה שעליה היא מבוססת שימשה לראשונה בחיפוש מים תת-קרקעיים על מאדים ועל כוכבי לכת אחרים.",
+      "source": "src3",
+      "quote": "\"The core technology on which ASTERRA is based was first applied in the search for underground water on Mars\" ... \"and other planets.\"",
+      "locator": "\"Our History\" section, first sentence (two cut pieces of the same sentence)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "דף ההיסטוריה של אסטרה מתאר את לורן גיא כגאופיזיקאי ויזם שפיתח את הגישה, והבין מהר (המשך בטענה הבאה).",
+      "source": "src3",
+      "quote": "Lauren Guy, the geophysicist and entrepreneur who developed the approach, quickly recognized",
+      "locator": "\"Our History\", second sentence (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "גיא הבין שאם השיטה יכולה לעבוד כל כך רחוק, היא יכולה להיות יעילה עוד יותר כאן על כדור הארץ.",
+      "source": "src3",
+      "quote": "that if it could work so far away, it could be even more effective here on Earth.",
+      "locator": "\"Our History\", continuation of the sentence beginning \"Lauren Guy, the geophysicist...\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "גיא היה ממייסדי יוטיליס (היום אסטרה) ב-2013, כדי לפתח יישומים לטכנולוגיה החדשה.",
+      "source": "src3",
+      "quote": "Mr. Guy co-founded Utilis (now known as ASTERRA) in 2013 to develop applications for the new technology.",
+      "locator": "\"Our History\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "לפי דף ההיסטוריה של אסטרה, ב-2016 הפך איתור דליפות במערכות מים תת-קרקעיות ליישום המסחרי הראשון של הטכנולוגיה.",
+      "source": "src3",
+      "quote": "In 2016, leak detection in underground water systems became the first commercially used application.",
+      "locator": "\"Our History\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "לפי דף ההיסטוריה, מלוויין שבמסלול חדר תחום של ספקטרום הרדיו אל מתחת לפני הקרקע.",
+      "source": "src3",
+      "quote": "From an orbiting satellite, a band of the radio spectrum penetrated the Earth's surface;",
+      "locator": "\"Our History\" (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "לפי החברה, השיטה חשפה דליפות תת-קרקעיות קטנות עד חצי ליטר לדקה.",
+      "source": "src3",
+      "quote": "revealed underground leaks as small as 0.5 liters per minute.",
+      "locator": "\"Our History\" (cut piece of same passage)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "יוטיליס המשיכה לשכלל את הטכנולוגיה והרחיבה את יישומיה מעבר לאיתור דליפות: ניטור צנרת, ניתוח ליקויים והערכת נכסים.",
+      "source": "src3",
+      "quote": "\"Utilis continued to refine the technology and expand its applications beyond leak detection\" ... \", adding pipeline monitoring and deficiency analysis as well as property assessment to its growing capabilities.\"",
+      "locator": "\"Our History\" (cut pieces of one sentence)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "ב-2021 קראה יוטיליס למשפחת המוצרים שלה אסטרה, מ-Astra (כוכבים בלטינית), מאסטריון, אל הנהר היווני, ומ-Terra, הארץ שעליה אנו חיים.",
+      "source": "src3",
+      "quote": "\"In 2021, Utilis named this family of products ASTERRA, from Astra, Latin for stars;\" \"Asterion, the Greek river deity, and Terra, on which we live.\"",
+      "locator": "\"Our History\" (two cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "ב-2017 נסעו לורן גיא, ממייסדי החברה, ומנכ\"ל אסטרה לשבוע Imagine H2O בסן פרנסיסקו, ושם הוענק להם פרס אתגר הנתונים הראשון של Imagine H2O.",
+      "source": "src3",
+      "quote": "\"In 2017, co-founder Lauren Guy and the CEO of ASTERRA traveled to Imagine H2O Week in San Francisco\" \", where they were presented with the very first Imagine H2O Data Challenge award\"",
+      "locator": "\"Our Awards\" section (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "בדף ההנהלה של אסטרה לורן גיא רשום כמייסד, ברשימת היועצים.",
+      "source": "src4",
+      "quote": "Lauren Guy, Founder",
+      "locator": "\"Advisors\" list",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "מנכ\"ל אסטרה הוא ג'יימס פרי.",
+      "source": "src4",
+      "quote": "James Perry, CEO",
+      "locator": "\"Leadership\" list, first entry",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "לפי דף ההשפעה של אסטרה, בשנה הראשונה שימש מוצר איתור הדליפות Recover לאיתור ואימות של 288 דליפות, וחסך 73 מיליון גלון מי שתייה ו-174 מגה-וואט-שעה.",
+      "source": "src5",
+      "quote": "\"In our first year, Recover water leak detection was used to locate and verify 288 leaks,\" \"saving 73 million gallons of drinkable water and 174 MWH of energy.\"",
+      "locator": "Impact page, growth narrative",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "לפי דף ההשפעה, בשנה הרביעית כבר אומתו 16,893 דליפות.",
+      "source": "src5",
+      "quote": "And by our fourth, 16,893 leaks had been verified.",
+      "locator": "Impact page, growth narrative",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "לפי דף ההשפעה, נכון ל-2025 אותרו ואומתו 151,000 דליפות, ונחסכו 557 מיליארד גלון מי שתייה ו-1.3 מיליון מגה-וואט-שעה.",
+      "source": "src5",
+      "quote": "As of 2025, 151,000 leaks located and verified, saving 557 billion gallons of drinkable water and 1.3M MWH of energy.",
+      "locator": "Impact page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "לפי טקקראנץ' (מרץ 2017), הסטארט-אפ הישראלי יוטיליס זכה במקום הראשון ב-Imagine H2O באותה שנה, על טכנולוגיה שמאתרת דליפות במערכות מי שתייה תת-קרקעיות באמצעות ניתוח צילומי לוויין.",
+      "source": "src6",
+      "quote": "\"An Israeli tech startup called Utilis has taken top honors at Imagine H2O this year\" \"for technology that can detect underground leaks in underground, potable water supply systems\" \"through analysis of satellite imagery.\"",
+      "locator": "opening sentence (three cut pieces of one sentence)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "יוטיליס זכתה גם בפרס כספי של 25,000 דולר, ובאפשרות לשירותים עסקיים וליווי חינם מצד שותפי Imagine H2O.",
+      "source": "src6",
+      "quote": "\"But Utilis also scored a cash prize of $25,000\" / \"will have the option of free business services and mentorship provided by partners of IH2O.\"",
+      "locator": "prize paragraph (two separate cut sentences)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "לפי טקקראנץ', הטכנולוגיה של יוטיליס מוצאת דליפות במערכות גדולות בהרבה, שמשרתות ערים, ועוזרת לחברות המים לתקן אותן לפני שהבזבוז פוגע באנשים שגרים בסביבה.",
+      "source": "src6",
+      "quote": "\"Utilis' tech can find leaks to systems that are much bigger, serving urban markets\" ... \"help utilities to repair them before the waste has a detrimental effect on people living nearby.\"",
+      "locator": "middle of article (cut pieces, not adjacent)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "איגוד מפעלי המים האמריקאי (AWWA) הודיע שאסטרה (לשעבר יוטיליס) היא הזוכה בפרס החדשנות הראשון שלו, על טכנולוגיית איתור הדליפות שלה.",
+      "source": "src7",
+      "quote": "\"announced today that ASTERRA (FKA Utilis) is the recipient of its inaugural Innovation Award\" \"for their innovative leak detection technology.\"",
+      "locator": "opening paragraph (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "צ'רלי אנדרסון, נשיא לשעבר של האיגוד, מחברת CDM Smith וחבר בוועדה שבחרה את הזוכים, אמר: \"הטכנולוגיה הזאת היא באמת משנה משחק\".",
+      "source": "src7",
+      "quote": "\"This technology is a real game changer,\" / \"said AWWA Past President Charlie Anderson, of CDM Smith, and a member of the committee deciding the winners.\"",
+      "locator": "quote paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "אנדרסון אמר שהטכנולוגיה יכולה לחסוך עלויות איתור מראש ולמצוא דליפות מרוחקות מתחת לקרקע, במיוחד באסונות טבע, כשחברת המים מנסה להחזיר את הלחץ במערכת.",
+      "source": "src7",
+      "quote": "\"It can save upfront leak detection costs, find remote subsurface leaks,\" \"especially during natural disaster situations where the utility is trying to restore system pressure.\"",
+      "locator": "quote paragraph (two cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "לפי הודעת החברה מ-2021, אסטרה משתמשת בטכנולוגיית מכ\"ם מפתח סינתטי (SAR) ובאותות שמוחזרים מלוויין כדי לזהות נוכחות של מי שתייה מתחת לקרקע.",
+      "source": "src7",
+      "quote": "\"with its synthetic aperture radar (SAR) technology.\" / \"ASTERRA uses reflected signals from a satellite to detect the underground presence of potable water.\"",
+      "locator": "technology paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "לפי הודעת החברה מ-2021, פרויקטים של יוטיליס הביאו לחיסכון של יותר מ-7,000 מיליון גלון מי שתייה ו-17,000 מגה-וואט-שעה בשנה.",
+      "source": "src7",
+      "quote": "\"Utilis projects have resulted in saving more than 7000 million gallons of potable water\" \"and 17,000 MWH of energy per year, in support of the United Nations Sustainable Development Goals (SDG).\"",
+      "locator": "numbers paragraph; the same release elsewhere says \"7200M gallons ... saved every year\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "במאי 2024 הודיעה אסטרה שעברה מיליון מגה-וואט-שעה של חיסכון באנרגיה בעולם, חודשים אחדים אחרי שאיתרה את הדליפה ה-100,000.",
+      "source": "src8",
+      "quote": "\"Today, ASTERRA announced that they surpassed 1,000,000 MWH of global energy savings\" / \"just months after ASTERRA solutions located its 100,000th water leak\"",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "לפי הודעת החברה מ-2024, מאז 2017 שימשו פתרונות אסטרה יותר מ-600 לקוחות ביותר מ-64 מדינות, אימתו יותר מ-118,000 דליפות וחסכו יותר מ-1.98 מיליארד קוב (434 מיליארד גלון) מי שתייה.",
+      "source": "src8",
+      "quote": "\"Since 2017, ASTERRA solutions have been used in over 64 countries to over 600 customers\" \"verifying over 118,000 leaks, saving over 1.98 billion m3 (434 billion gallons) of potable water\"",
+      "locator": "boilerplate/results paragraph (two cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "מטה אסטרה נמצא בישראל, ויש לה משרדים בארצות הברית, בבריטניה וביפן (נכון ל-2024).",
+      "source": "src8",
+      "quote": "ASTERRA is headquartered in Israel with offices in the United States, United Kingdom, and Japan",
+      "locator": "\"About ASTERRA\" boilerplate",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "לפי בלוג החברה, אורך הגל הארוך של תחום L מגיב אחרת לצמחייה, ובצנרת קבורה התגובה מתחת לפני הקרקע קריטית, כי דליפה לא צריכה להגיע לפני השטח כדי לבזבז מים.",
+      "source": "src9",
+      "quote": "\"L-band’s longer wavelength interacts differently with vegetation\" / \"For buried infrastructure, that subsurface interaction is critical, because a leak does not need to surface to waste water.\"",
+      "locator": "radar bands section (two separate sentences)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "לפי בלוג החברה, בתנאים הנכונים מכ\"ם PolSAR בתחום L מזהה דליפות עד עומק של 10 רגל.",
+      "source": "src9",
+      "quote": "Under the right conditions, L-band PolSAR technology detects leaks up to 10 feet underground.",
+      "locator": "depth paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "לפי בלוג החברה, לחות ליד צינור מים אינה אומרת בהכרח שהצינור דולף, כי גשם, השקיה, מי תהום ומקורות אחרים יוצרים גם הם קרקע רטובה.",
+      "source": "src9",
+      "quote": "\"Moisture near a water main does not automatically mean a water-main leak.\" / \"Rainfall, irrigation, groundwater, and other environmental sources all produce wet soil.\"",
+      "locator": "signature section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "לפי בלוג החברה, השיטה אינה מודדת את הכימיה של המים מהחלל, ואישור בשטח בידי צוותי תיקון עדיין הכרחי.",
+      "source": "src9",
+      "quote": "It does not measure water chemistry from space, and field confirmation from repair teams is still a must.",
+      "locator": "signature section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "לפי בלוג החברה, בגרלנד שבטקסס הובילו שתי סריקות לוויין ל-186 דליפות מאומתות, ו-141 מהן (76 אחוז) לא הגיעו לפני השטח וכנראה היו נשארות נסתרות.",
+      "source": "src9",
+      "quote": "\"to 186 verified leaks after two satellite scans.\" / \"141 (76%) were non-surfacing leaks that would likely have stayed hidden.\"",
+      "locator": "performance section (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "בפיילוט של שנה עם הטכנולוגיה של אסטרה בודקת מיינילאד 1,000 קילומטר מהקווים הראשיים שלה באזור הזיכיון המערבי ומחפשת בהם דליפות.",
+      "source": "src10",
+      "quote": "\"During its year-long pilot use of Asterra’s technology, Maynilad is examining 1,000 kilometers of its primary lines\" \"across the West Concession area and actively looking for possible leaks.\"",
+      "locator": "pilot paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "מיינילאד כתבה שהאלגוריתמים של אסטרה, המוגנים בפטנט, פותחו במקור לאיתור מים בכוכבי לכת אחרים.",
+      "source": "src10",
+      "quote": "particularly its patented algorithms that were originally developed to detect water on other planets.",
+      "locator": "technology paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "לפי הודעת מיינילאד, הטכנולוגיה מאפשרת לה לאתר דליפות בצנרת תת-קרקעית ביעילות רבה יותר, כי היא מקצרת את הזמן והמאמץ שעובדי השטח צריכים כדי לאתר את מקור הדליפה.",
+      "source": "src10",
+      "quote": "\"By leveraging on this cutting-edge technology, Maynilad can locate underground pipe leaks in a more efficient way,\" \"as it reduces the time and effort needed for our field personnel to pin-point leak sources\"",
+      "locator": "quote of Ramoncito S. Fernandez, President and CEO",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "לפי הודעת אסטרה, בשלב הראשון של העבודה עם חברות המים של חמישה יישובים בניו מקסיקו, ובהם טרות' אור קונסקוונסס, נחשפו 82 דליפות, ואובדן המים פחת ב-240 גלון לדקה.",
+      "source": "src11",
+      "quote": "\"ASTERRA worked with utilities in Truth or Consequences,\" / \"Bernalillo, Cloudcroft, Timberon, and Tranquillo Pines\" / \"The first phase, completed in May 2025, uncovered 82 leaks and reduced water loss by 240 gallons per minute (GPM)\"",
+      "locator": "opening and results paragraphs (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "לפי הודעת אסטרה, בטרות' אור קונסקוונסס אותרו במדויק 31 דליפות ביומיים בלבד.",
+      "source": "src11",
+      "quote": "pinpointed 31 leaks in just two days",
+      "locator": "results paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "לפי הודעת אסטרה, היא קיבלה חוזה לארבע שנים להרחבת הטכנולוגיה שלה לחברות מים נוספות ברחבי ניו מקסיקו.",
+      "source": "src11",
+      "quote": "a four-year contract to extend its technology to additional utilities statewide",
+      "locator": "program paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "בינואר 2026 כתבה אסטרה שעזרה ליותר מ-600 לקוחות בעולם למצוא 191,000 דליפות ולחסוך 840 מיליארד גלון מים ומיליוני דולרים בשנה.",
+      "source": "src11",
+      "quote": "\"has helped more than 600 customers worldwide find 191,000 leaks\" / \"save 840 billion gallons of water and millions of dollars annually\"",
+      "locator": "\"About ASTERRA\" boilerplate (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "תוכנית LeakTracer של ניו מקסיקו נותנת סיוע כספי למערכות מים של יישובים עם פחות מ-20,000 תושבים, ועוזרת לחברות מים קטנות למצוא אובדן מים במימון איתור דליפות בהנחיית לוויין.",
+      "source": "src12",
+      "quote": "\"offers financial assistance to water systems serving communities of fewer than 20,000 residents across the state.\" / \"helps small utilities identify and address water loss by funding advanced, satellite-guided leak\"",
+      "locator": "program overview",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "בתוכנית LeakTracer חברות המים משלמות רק על התיקונים; האיתור ממומן במלואו במענק, ומדינת ניו מקסיקו מסבסדת את המענק ב-100 אחוז.",
+      "source": "src12",
+      "quote": "\"Utilities are only responsible for the cost of repairs; detection is fully covered by the grant.\" / \"The grant is 100% subsidized by the State of New Mexico.\"",
+      "locator": "overview and funding FAQ",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "לפי דף משרד הסביבה של ניו מקסיקו, איתור דליפות בהנחיית לוויין משתמש במכ\"ם מפתח סינתטי בתחום L כדי לזהות חריגות בלחות הקרקע, והאזורים שסומנו נבדקים אחר כך בידי צוותי איתור מסורתיים בשטח.",
+      "source": "src12",
+      "quote": "\"Satellite-guided leak detection uses L-Band synthetic aperture radar (SAR) to detect soil moisture anomalies\" / \"These areas of interest (AOIs) are then confirmed by traditional boots-on-the-ground (BOTG) leak detection crews.\"",
+      "locator": "satellite technology section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "לפי דף משרד הסביבה של ניו מקסיקו, הטכנולוגיה אינה פולשנית, חודרת בטון וצמחייה ומוצאת דליפות אפשריות בכל מזג אוויר ובכל שעה.",
+      "source": "src12",
+      "quote": "\"The technology is non-invasive, penetrating concrete and vegetation to find potential water leaks\" \"regardless of weather conditions or time of day.\"",
+      "locator": "satellite technology section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "לפי פרופיל Geospatial World מ-2021, גיא ייסד את יוטיליס ב-2013 עם מטרה אחת: למצוא דליפות מים מהחלל.",
+      "source": "src13",
+      "quote": "He founded Utilis Corp in 2013 with one goal – to find water leaks from space.",
+      "locator": "Lauren Guy profile, sentence 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "פרופיל Geospatial World מ-2021 מתאר את גיא כחלוץ שמחבר בין חישה מרחוק במיקרוגל לבין בעיית המים שאינם מניבים הכנסה.",
+      "source": "src13",
+      "quote": "a pioneer connecting the spheres of microwave remote sensing and non-revenue water issues,",
+      "locator": "Lauren Guy profile, sentences 2-3 (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "לפי פרופיל Geospatial World, גיא הוביל את פיתוח הרעיון ויצירת האלגוריתמים, וביצע את ניסויי השדה הראשונים ואת בניית המוצר הראשון.",
+      "source": "src13",
+      "quote": "\"He led the idea generation, algorithm creation, and executed the initial field tests\" \"and construction of the initial product.\"",
+      "locator": "Lauren Guy profile, sentence 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "לפי פרופיל Geospatial World מ-2021, יוטיליס גדלה ל-40 עובדים בשלוש מדינות, ופתחה משרד בארצות הברית ב-2017 ובבריטניה ב-2020.",
+      "source": "src13",
+      "quote": "\"Since inception, Utilis Corp has expanded to 40 employees in three countries,\" \"with Utilis Corp opening an office in the United States in 2017 and an office in the UK in 2020.\"",
+      "locator": "Lauren Guy profile",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "לפי פרופיל Geospatial World מ-2021, ליוטיליס היו לקוחות ופרויקטים ב-55 מדינות ויותר מ-450 לקוחות.",
+      "source": "src13",
+      "quote": "Utilis has customers and projects in 55 countries and counting, with over 450 clients,",
+      "locator": "Lauren Guy profile",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "לפי פרופיל Geospatial World מ-2021, ההערכה היא שעד אז חסכה יוטיליס 7,200 מיליון גלון מים, 17,000 יחידות אנרגיה (בכתיב הדף MGW) ו-11,300 טון פחמן דו-חמצני בזכות הדליפות שנמצאו.",
+      "source": "src13",
+      "quote": "\"So far it is estimated that Utilis Corp has saved 7,200 Million gallons of water,\" \"17,000 MGW of Energy, and 11,300 Metric Tons of CO2 through the leaks found.\"",
+      "locator": "Lauren Guy profile, last sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "Water & Wastes Digest כלל ברשימת אנשי המקצוע הצעירים של 2021 את לורן גיא, בן 34, מנהל הטכנולוגיה הראשי ומייסד יוטיליס.",
+      "source": "src14",
+      "quote": "Lauren Guy, 34, CTO & Founder of Utilis",
+      "locator": "Lauren Guy profile header",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "גיא מנה בין הישגיו הגשת בקשות לשבעה פטנטים בחמש שנים ומציאת יותר מ-40,000 דליפות בחמש שנים.",
+      "source": "src14",
+      "quote": "\"Applying for seven patents in five years.\" / \"Finding more than 40,000 leaks in five years.\"",
+      "locator": "Lauren Guy profile, \"Professional accomplishments\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "גיא כתב שהוא מגיע למשרד כל יום ורואה שהחלום המטורף הזה הוא היום מקום עבודה ל-40 איש.",
+      "source": "src14",
+      "quote": "Arriving to the office every day to see that this crazy dream is now a workplace for 40 people",
+      "locator": "Lauren Guy profile, accomplishments",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "לדברי גיא, הפרויקט הראשון של יוטיליס היה עם חברת מים מקומית בישראל, שהייתה ספקנית מאוד לגבי הטכנולוגיה.",
+      "source": "src14",
+      "quote": "Our first project was with a local utility in Israel that was highly skeptical regarding our technology.",
+      "locator": "Lauren Guy profile, \"Most memorable project\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "בזמן המצגת ותהליך המכירה הביע השותף ספקנות, ואמר שמה שהם עושים בלתי אפשרי.",
+      "source": "src14",
+      "quote": "During our presentation and sales process, the partner expressed skepticism that what we were doing is impossible.",
+      "locator": "Lauren Guy profile, \"Most memorable project\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "ביום הראשון בשטח, במקום הראשון שאליו הגיעו, מצאו דליפה עצומה, ולדברי גיא המבט על פניהם (של אנשי חברת המים) היה שווה הכול.",
+      "source": "src14",
+      "quote": "\"On our first day in the field, on the very first location we went to, we found an enormous leak...\" \"The look on their faces was priceless.\"",
+      "locator": "Lauren Guy profile, \"Most memorable project\" (the \"...\" was in the fetched text; whether the page has more words there is unclear)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "גיא ציין את הדליפה הראשונה שיוטיליס מצאה כרגע הזכור לו ביותר.",
+      "source": "src14",
+      "quote": "The first leak Utilis found.",
+      "locator": "Lauren Guy profile (heading-level answer)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "השיעור הגדול של גיא היה ביטחון יתר: לא משנה איזו טכנולוגיה מביאים, צריך להיכנס לשגרת העבודה של חברת המים ולהראות לה את התשואה בפועל.",
+      "source": "src14",
+      "quote": "\"Overconfidence.\" / \"I learned that no matter the technology you come with, you still need to work your way into the day-to-day process of the utility.\" / \"show them the actual ROI.\"",
+      "locator": "Lauren Guy profile, \"Biggest lesson\" (separate pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "החלום הגדול של גיא הוא שמים ייחשבו לדבר שלא יסולא בפז, כמו מוצרי נפט ומתכות נדירות.",
+      "source": "src14",
+      "quote": "My biggest dream is that water will be considered priceless, as are petroleum products and rare earth metals.",
+      "locator": "Lauren Guy profile, \"Industry aspirations\"",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "לפי טיימס אוף ישראל (2019), יוטיליס אימצה טכנולוגיה שפותחה במקור כדי לחפש מים על מאדים ועל נוגה.",
+      "source": "src15",
+      "quote": "adopting a technology that was originally developed to look for water on Mars and Venus",
+      "locator": "opening paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "לפי טיימס אוף ישראל, לורן גיא עבד על פרויקטים דומים בזמן לימודי התואר השני באוניברסיטת בן-גוריון.",
+      "source": "src15",
+      "quote": "who worked on similar projects while pursuing his masters degree at Ben Gurion University",
+      "locator": "origin paragraph (cut; follows \"Utilis' founder and CTO Lauren Guy\")",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "לפי טיימס אוף ישראל, גיא פיתח את הטכנולוגיה במעבדה שלו עד אמצע 2015, וכשהמחקר והפיתוח עמדו בסטנדרטים, החברה נכנסה לשוק והתחילה ניסויי פיילוט ב-2016.",
+      "source": "src15",
+      "quote": "\"with Guy developing the technology in his lab through mid-2015.\" / \"When research and development met its standards, the company entered the market, launching pilot trials in 2016.\"",
+      "locator": "company history paragraph (two sentences)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "לפי טיימס אוף ישראל (2019), ביוטיליס, שיושבת בראש העין, יש 32 עובדים, והיא נרשמה כחברה ב-2013.",
+      "source": "src15",
+      "quote": "Rosh Ha'ayin-based Utilis, which has 32 employees, was registered as a company in 2013",
+      "locator": "company paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "לפי טיימס אוף ישראל, יוטיליס השתמשה בחיישני לוויין של סוכנות חקר החלל היפנית ושל SAOCOM הארגנטיני.",
+      "source": "src15",
+      "quote": "satellite sensors of the Japan Aerospace Exploration Agency and Argentina's SAOCOM",
+      "locator": "technology paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "לפי טיימס אוף ישראל, התמונות הגולמיות, שאינן אופטיות, יכולות לכסות 3,500 קמ\"ר בבת אחת.",
+      "source": "src15",
+      "quote": "The raw non-optical images can cover 3,500 square kilometers at once",
+      "locator": "technology paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "לפי טיימס אוף ישראל, מי השתייה מובחנים ממי גשמים בזכות רמת המליחות שלהם, כפי שהמכ\"ם מזהה אותה.",
+      "source": "src15",
+      "quote": "distinguished from rainwater thanks to its salinity level, as detected by the radar",
+      "locator": "technology paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "לפי טיימס אוף ישראל, השיטה הנפוצה ביותר מאז שנות ה-70 היא להאזין לצינורות באוזניות, וחיפוש עיוור כזה מאפשר לחברות מים לגלות רק דליפה אחת עד שתיים בשבוע.",
+      "source": "src15",
+      "quote": "\"The most common method since the 1970s is to listen to pipes with headsets\" / \"This blind search allows water utilities to detect only one to two leaks per week,\"",
+      "locator": "traditional methods paragraph (two cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "לפי טיימס אוף ישראל, מערכת האבחון של יוטיליס מאפשרת לצוותי בדיקה למצוא חמש עד שתים-עשרה דליפות ביום.",
+      "source": "src15",
+      "quote": "Utilis’ diagnostic detection system allows investigation teams to find five to twelve leaks in a day",
+      "locator": "comparison paragraph (cut)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "לפי טיימס אוף ישראל, אמר פרץ ב-2019 שיוטיליס עובדת ב-31 מדינות עם יותר מ-120 חברות מים, ובהן בבריטניה, באיטליה ובמדינות אמריקאיות כמו אריזונה וקליפורניה.",
+      "source": "src15",
+      "quote": "\"Utilis today works in 31 countries with over 120 water utilities, Perets said,\" / \"including the UK, Italy and some American states like Arizona and California\"",
+      "locator": "markets paragraph (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "לפי טיימס אוף ישראל (2018), יוטיליס, חברה מראש העין שמשתמשת בטכנולוגיית לוויין לאיתור דליפות מים, הייתה בין 61 החברות שהפורום הכלכלי העולמי בחר כחלוצות טכנולוגיה.",
+      "source": "src16",
+      "quote": "\"Utilis, a Rosh Ha’ayin-based firm that uses satellite technology to detect water leaks;\" / \"were among the 61 companies listed as technology pioneers by the World Economic Forum.\"",
+      "locator": "list of Israeli companies (cut pieces)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "בכנס PERUMIN בפרו (2023) הוכרה החברה הישראלית אסטרה על פרויקט טכנולוגיית לוויין לבדיקת סכרי שיירי כרייה.",
+      "source": "src17",
+      "quote": "the Israeli company Asterra was recognized for its satellite technology project to inspect tailings dams.",
+      "locator": "winners paragraph",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "ISRAEL21c, article: Spotting water leaks by satellite, by Abigail Klein Leichman, 23 December 2015",
+      "url": "https://archive.israel21c.org/spotting-water-leaks-by-satellite/",
+      "kind": "news",
+      "date": "2015-12-23"
+    },
+    {
+      "id": "src2",
+      "label": "ASTERRA, company page: home page",
+      "url": "https://asterra.io/",
+      "kind": "company"
+    },
+    {
+      "id": "src3",
+      "label": "ASTERRA, company page: About (company history and awards)",
+      "url": "https://asterra.io/about/",
+      "kind": "company"
+    },
+    {
+      "id": "src4",
+      "label": "ASTERRA, company page: Leadership",
+      "url": "https://asterra.io/about/leadership/",
+      "kind": "company"
+    },
+    {
+      "id": "src5",
+      "label": "ASTERRA, company page: Impact",
+      "url": "https://asterra.io/about/impact/",
+      "kind": "company"
+    },
+    {
+      "id": "src6",
+      "label": "TechCrunch, article: Utilis takes top water innovation prize at Imagine H2O, by Lora Kolodny, 16 March 2017",
+      "url": "https://techcrunch.com/2017/03/16/utilis-takes-top-water-innovation-prize-at-imagine-h2o/",
+      "kind": "news",
+      "date": "2017-03-16"
+    },
+    {
+      "id": "src7",
+      "label": "ASTERRA, press release: Satellite-based leak detection company wins inaugural AWWA Innovation Award, 2 June 2021",
+      "url": "https://asterra.io/resources/satellite-based-leak-detection-company-wins-inaugural-awwa-innovation-award/",
+      "kind": "press-release",
+      "date": "2021-06-02"
+    },
+    {
+      "id": "src8",
+      "label": "ASTERRA, press release: ASTERRA surpasses 1,000,000 MWH of global energy savings, 28 May 2024",
+      "url": "https://asterra.io/resources/asterra-surpasses-1000000-mwh-of-global-energy-savings/",
+      "kind": "press-release",
+      "date": "2024-05-28"
+    },
+    {
+      "id": "src9",
+      "label": "ASTERRA, company blog: Not All Satellite Leak Detection Is Created Equal, 3 November 2026",
+      "url": "https://asterra.io/blog/not-all-satellite-leak-detection-is-created-equal/",
+      "kind": "blog",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "src10",
+      "label": "Maynilad Water Services, press release: Maynilad taps satellite and AI technology for leak detection, 6 May 2024",
+      "url": "https://www.mayniladwater.com.ph/maynilad-taps-satellite-and-ai-technology-for-leak-detection/",
+      "kind": "press-release",
+      "date": "2024-05-06"
+    },
+    {
+      "id": "src11",
+      "label": "ASTERRA, press release: New Mexico expands state-funded satellite leak detection program following breakthrough success in Truth or Consequences, 28 January 2026",
+      "url": "https://asterra.io/resources/new-mexico-expands-state-funded-satellite-leak-detection-program-following-breakthrough-success-in-truth-or-consequences/",
+      "kind": "press-release",
+      "date": "2026-01-28"
+    },
+    {
+      "id": "src12",
+      "label": "New Mexico Environment Department, government page: LeakTracer",
+      "url": "https://www.env.nm.gov/leaktracer/",
+      "kind": "official",
+      "date": "2026"
+    },
+    {
+      "id": "src13",
+      "label": "Geospatial World, profile: Geospatial World 50 Rising Stars 2021, Lauren Guy",
+      "url": "https://geospatialworld.net/rising-stars/2021/bio.html",
+      "kind": "news",
+      "date": "2021"
+    },
+    {
+      "id": "src14",
+      "label": "Water & Wastes Digest, profile: 2021 WWD Young Pros: Let's Make Water Systems Visible",
+      "url": "https://www.wwdmag.com/young-pros/article/10939719/gf-piping-systems-2021-wwd-young-pros-lets-make-water-systems-visible",
+      "kind": "news",
+      "date": "2021-05-14"
+    },
+    {
+      "id": "src15",
+      "label": "The Times of Israel, article: Outer space tech used by Israeli startup to find water leaks on Earth, by Federico Maccioni, 24 February 2019",
+      "url": "https://www.timesofisrael.com/outer-space-tech-used-by-israeli-startup-to-find-water-leaks-on-earth/",
+      "kind": "news",
+      "date": "2019-02-24"
+    },
+    {
+      "id": "src16",
+      "label": "The Times of Israel, article: 8 Israeli startups make World Economic Forum tech pioneers list, by Shoshanna Solomon, 24 June 2018",
+      "url": "https://www.timesofisrael.com/8-israeli-startups-make-world-economic-forum-tech-pioneers-list/",
+      "kind": "news",
+      "date": "2018-06-24"
+    },
+    {
+      "id": "src17",
+      "label": "PERUMIN, convention news: Keybotic, Asterra, and Uayki Are the Winning Ventures of PERUMIN Hub, 29 September 2023",
+      "url": "https://perumin.com/perumin36/public/en/prensa/notas/keybotic-asterra-y-uayki-son-las-innovaciones-ganadoras-de-perumin-hub",
+      "kind": "news",
+      "date": "2023-09-29"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=_a-CwYy7KZE",
+      "youtube_id": "_a-CwYy7KZE",
+      "source_page": "https://www.youtube.com/watch?v=_a-CwYy7KZE",
+      "source_name": "YouTube",
+      "credit": "ASTERRA",
+      "hosting": "embed",
+      "illustrates": [
+        "s5",
+        "s6"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A video titled \"Utilis leak detection technology from space\", from the YouTube channel of the company, now called ASTERRA.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=qdVZy87_nxU",
+      "youtube_id": "qdVZy87_nxU",
+      "source_page": "https://www.youtube.com/watch?v=qdVZy87_nxU",
+      "source_name": "YouTube",
+      "credit": "ASTERRA",
+      "hosting": "embed",
+      "illustrates": [
+        "s1",
+        "s4"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "A segment about Utilis from the news channel i24News, as its title states, uploaded to the YouTube channel of the company, ASTERRA.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=dFAyGoLpPdI",
+      "youtube_id": "dFAyGoLpPdI",
+      "source_page": "https://www.youtube.com/watch?v=dFAyGoLpPdI",
+      "source_name": "YouTube",
+      "credit": "World Geospatial Industry Council",
+      "hosting": "embed",
+      "illustrates": [
+        "s5",
+        "s7"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "Lauren Guy, ASTERRA's founder and CTO, on how the company's satellite radar (SAR) tackles energy loss, from the YouTube channel of the World Geospatial Industry Council.",
+      "licence": "YouTube, embedded only (standard YouTube licence)"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 88,
+      "w1_fixed": 2
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 2,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "lauren-guy-utilis-satellite-leak-detection",
+    "lead_id": "L0083",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "the Rosh Ha'ayin-based company was signing its first deals. | He and Eran Nevo, formerly VP R&D at email marketing firm Truvle and now Utilis CEO, founded Utilis in 2013.",
+      "url": "https://archive.israel21c.org/spotting-water-leaks-by-satellite/"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

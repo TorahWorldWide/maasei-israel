@@ -58,7 +58,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m4"
+ ],
  "glance": [
   {
    "label": "Founders",
@@ -272,7 +274,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -450,7 +453,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -616,7 +621,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -785,7 +792,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m5"
    ]
   },
   {
@@ -2096,6 +2104,61 @@
    ],
    "caption": "SARS-CoV-2 particles (red) on a dying cell from a patient sample, in an electron micrograph",
    "licence": "Public domain (Public Domain Mark 1.0)"
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=EQKCSMA7quE",
+   "youtube_id": "EQKCSMA7quE",
+   "source_page": "https://www.youtube.com/watch?v=EQKCSMA7quE",
+   "source_name": "YouTube",
+   "credit": "MeMed Diagnostics",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A lecture by Dr. Eran Eden, MeMed's CEO and co-founder, at ECCMID 2021, from the company's own MeMed Diagnostics channel.",
+   "illustrates": [
+    "s5"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m5",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=17MDKGZx34U",
+   "youtube_id": "17MDKGZx34U",
+   "source_page": "https://www.youtube.com/watch?v=17MDKGZx34U",
+   "source_name": "YouTube",
+   "credit": "EU Science & Innovation",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video about MeMed Diagnostics in the series \"EU innovation against COVID-19\", from the EU Science & Innovation channel.",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m6",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=_Tht7Pfx2V4",
+   "youtube_id": "_Tht7Pfx2V4",
+   "source_page": "https://www.youtube.com/watch?v=_Tht7Pfx2V4",
+   "source_name": "YouTube",
+   "credit": "DLD Conference",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A talk by Eran Eden, CEO of MeMed, titled \"When the Drugs Don't Work\", at DLDsummer 2016, from the DLD Conference channel.",
+   "illustrates": [
+    "s3"
+   ],
+   "spoken": "en"
   }
  ],
  "check": {

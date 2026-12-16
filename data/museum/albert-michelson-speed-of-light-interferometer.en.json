@@ -1,0 +1,1414 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "albert-michelson-speed-of-light-interferometer",
+  "deed": "אלברט מייקלסון, בן להורים שנולדו להורים יהודים, מדד את מהירות האור ובנה את האינטרפרומטר, וב-1907 היה למדען האמריקאי הראשון שזכה בפרס נובל.",
+  "canonical_type": "scientific-discovery",
+  "year": "1881",
+  "title": "Albert Michelson measured the speed of light with a ten-dollar mirror, and later won the Nobel Prize",
+  "trailer": [
+    {
+      "text": "Michelson liked to say that his career began with an illegal act: President Grant had already used up his ten at-large appointments to the Naval Academy, and he received the eleventh.",
+      "claims": [
+        "c13",
+        "c14",
+        "c50"
+      ]
+    },
+    {
+      "text": "He was born in Prussia to parents who were born of Jewish parents, and his father sold goods to the gold miners of California.",
+      "claims": [
+        "c4",
+        "c1",
+        "c38"
+      ]
+    },
+    {
+      "text": "For ten dollars he built a rotating mirror, and in 1879 he measured the speed of light by methods of his own.",
+      "claims": [
+        "c15",
+        "c79"
+      ]
+    },
+    {
+      "text": "In July 1887, in the basement of a student dormitory, he and Morley turned a stone slab floating on mercury and searched for the Earth's motion through the ether.",
+      "claims": [
+        "c71",
+        "c73",
+        "c24",
+        "c59",
+        "c66"
+      ]
+    },
+    {
+      "text": "They found no evidence of such motion, and it seemed impossible to detect it at all.",
+      "claims": [
+        "c66",
+        "c55"
+      ]
+    },
+    {
+      "text": "In 1907 he became the first American scientist to win a Nobel Prize, and the prize was his alone.",
+      "claims": [
+        "c82",
+        "c57",
+        "c41"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "Born",
+      "value": "Strelno, Prussia, 19 December 1852",
+      "claims": [
+        "c4",
+        "c37"
+      ]
+    },
+    {
+      "label": "The apparatus he built",
+      "value": "A rotating mirror for ten dollars",
+      "claims": [
+        "c15"
+      ]
+    },
+    {
+      "label": "First measurement of the speed of light",
+      "value": "1879",
+      "claims": [
+        "c79"
+      ]
+    },
+    {
+      "label": "The interferometer",
+      "value": "1881",
+      "claims": [
+        "c59"
+      ]
+    },
+    {
+      "label": "Michelson-Morley experiment",
+      "value": "July 1887, basement of Adelbert Dormitory",
+      "claims": [
+        "c71",
+        "c72"
+      ]
+    },
+    {
+      "label": "Nobel Prize in Physics",
+      "value": "1907, sole laureate",
+      "claims": [
+        "c82",
+        "c41"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "From Prussia to a mountain town in California",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Albert Abraham Michelson was born on 19 December 1852 in Strelno, then a small town in Germany near the border of Poland, and today Strzelno in Poland.",
+            "claims": [
+              "c4",
+              "c43"
+            ]
+          },
+          {
+            "text": "His mother, Rosalie Przlubska, was the daughter of a well-known physician, and lost her own mother in early youth.",
+            "claims": [
+              "c5"
+            ]
+          },
+          {
+            "text": "At eighteen she married Samuel Michelson, the forty-year-old owner of a dry goods shop.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "Albert's sister, the author Miriam Michelson, wrote in a letter that Millikan quotes in his biographical memoir of him that both his parents were born of Jewish parents.",
+            "claims": [
+              "c35",
+              "c1"
+            ]
+          },
+          {
+            "text": "The American Institute of Physics describes him as the son of a Jewish merchant.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "Miriam added that the family was not religious and that she herself had no religious training at all, and Millikan wrote that the whole family broke away from the religion of their people early and completely.",
+            "claims": [
+              "c2",
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Because of the troubled times in Poland the couple decided to emigrate to America, where Samuel's sister was living, in California.",
+            "claims": [
+              "c7"
+            ]
+          },
+          {
+            "text": "They sailed by way of Panama to San Francisco, and Albert was then a small child.",
+            "claims": [
+              "c8",
+              "c49"
+            ]
+          },
+          {
+            "text": "The family settled first in Murphy's Camp, a lovely little mountain town in Calaveras County.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "Samuel Michelson sold goods to the gold-rush miners of California, and later moved his dry goods business to Virginia City, Nevada.",
+            "claims": [
+              "c38",
+              "c10"
+            ]
+          },
+          {
+            "text": "A fine violinist taught little Albert to play the violin.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "After the sixth grade he was sent to board with relatives in San Francisco.",
+            "claims": [
+              "c39"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "The eleventh appointment",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In the competition for a place at the United States Naval Academy, Michelson tied with another boy, and the other boy got the appointment through influence.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "President Ulysses Grant told him that he had already used up the ten at-large appointments he had to give.",
+            "claims": [
+              "c13",
+              "c50"
+            ]
+          },
+          {
+            "text": "Michelson received an appointment all the same, the eleventh of its kind, and from then on he liked to say that his career began with an illegal act.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "According to the American Institute of Physics, in 1869 he arrived at Annapolis as an appointee of President Grant.",
+            "claims": [
+              "c50"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He graduated from the Naval Academy in 1873 and served two years in the West Indies.",
+            "claims": [
+              "c77"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "A ten-dollar mirror",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to the United States Department of Veterans Affairs, Michelson's first experiment on the speed of light was done during a class demonstration.",
+            "claims": [
+              "c78"
+            ]
+          },
+          {
+            "text": "The apparatus he built was a rotating mirror, and the whole expense came to ten dollars.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "In 1879 he made his first measurement of the speed of light by methods of his own.",
+            "claims": [
+              "c79"
+            ]
+          },
+          {
+            "text": "The press of the time, quoted by Millikan, wrote that the measurement had aroused the attention of the scientific minds of the country.",
+            "claims": [
+              "c17",
+              "c79"
+            ]
+          },
+          {
+            "text": "According to Millikan, one of his early results was 299,895 kilometres per second.",
+            "claims": [
+              "c16"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The American Institute of Physics writes that his most sustained efforts went into surpassing his own classic measurements of the speed of light.",
+            "claims": [
+              "c51"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "One beam, two directions",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1881 Michelson invented his interferometer, with the aim of discovering the effect of the Earth's motion.",
+            "claims": [
+              "c59"
+            ]
+          },
+          {
+            "text": "According to the American Institute of Physics, he had in mind a new sort of interferometer, sensitive enough to measure the second-order effects.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "In this instrument a beam of light is split in two, and its two parts are sent off in directions at right angles to each other.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "According to the Nobel Prize website, the instrument is used to measure lengths and velocities of light with great precision.",
+            "claims": [
+              "c44"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Alexander Graham Bell supplied the funds for the investigation, and Michelson thanked him for it.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "Michelson first tried the experiment in Berlin, and then moved it elsewhere.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "Michelson got a null result; he was disappointed and considered the experiment a failure.",
+            "claims": [
+              "c54",
+              "c67"
+            ]
+          },
+          {
+            "text": "In the paper he published in 1881 he wrote that the hypothesis of a stationary ether was thus shown to be incorrect.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "According to the Department of Veterans Affairs, a leave of absence eventually led to his resignation from the Navy.",
+            "claims": [
+              "c80"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "The basement of Adelbert Dormitory, July 1887",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Michelson and Morley repeated the experiment at the Case School of Applied Science, with great care and refinement.",
+            "claims": [
+              "c24"
+            ]
+          },
+          {
+            "text": "According to the American Physical Society, Morley helped make improvements in the experiments Michelson had begun in Berlin.",
+            "claims": [
+              "c62"
+            ]
+          },
+          {
+            "text": "The two worked in a basement lab, and in July 1887 the experiment was carried out in the basement of Adelbert Dormitory of Western Reserve University, later renamed Pierce Hall.",
+            "claims": [
+              "c63",
+              "c71",
+              "c72"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The interferometer rested on a huge stone block, a slab of sandstone, which rotated while floating in a pool of mercury.",
+            "claims": [
+              "c64",
+              "c73"
+            ]
+          },
+          {
+            "text": "Extra mirrors bounced the light beams back and forth, creating a much longer path.",
+            "claims": [
+              "c65"
+            ]
+          },
+          {
+            "text": "The experiment again failed to detect any motion of the expected size.",
+            "claims": [
+              "c74"
+            ]
+          },
+          {
+            "text": "Michelson and Morley could not detect any evidence of motion through the ether, and it seemed impossible to detect such motion at all.",
+            "claims": [
+              "c66",
+              "c55"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "What others made of the result",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "After the experiment, George FitzGerald and Hendrik Lorentz independently proposed that moving objects contract along their direction of motion.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "Albert Einstein abandoned the ether in his special theory of relativity.",
+            "claims": [
+              "c69"
+            ]
+          },
+          {
+            "text": "Millikan wrote that the special theory of relativity may be seen as essentially a generalization from the experiment, and the Encyclopedia of Cleveland History writes that the result provided experimental confirmation of Einstein's theory.",
+            "claims": [
+              "c25",
+              "c75"
+            ]
+          },
+          {
+            "text": "Optica sums up that the experiment with Morley showed that light travels at a constant speed in all inertial frames of reference.",
+            "claims": [
+              "c60"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Michelson and Morley themselves both went on believing that light must be a vibration in the ether.",
+            "claims": [
+              "c70"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "Light as a ruler",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Michelson and his collaborator, Professor Morley, devoted the year 1892 to a very exacting task: measuring the International Meter in Paris against the wavelength of cadmium light.",
+            "claims": [
+              "c27",
+              "c56"
+            ]
+          },
+          {
+            "text": "They determined that this standard contains 1,555,165.5 wavelengths.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "Michelson also ruled diffraction gratings, among them a six-inch grating with 110,000 lines.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "Of the ruling engine he said that one comes to regard the machine as having a personality.",
+            "claims": [
+              "c31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "When the United States entered the First World War in 1917, Michelson chose to rejoin the Navy.",
+            "claims": [
+              "c81"
+            ]
+          },
+          {
+            "text": "Between 1920 and 1925 he worked with F. G. Pease at the Mount Wilson Observatory, and their measurement fixed the diameter of the star Betelgeuse at 240 million miles.",
+            "claims": [
+              "c28",
+              "c29"
+            ]
+          },
+          {
+            "text": "He also kept measuring the speed of light, sending a beam of light from Mount Wilson to Mount San Antonio in California and back, a distance of 35 kilometres.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "According to the American Institute of Physics, in 1926 he did this on a 22-mile baseline, with an uncertainty of plus or minus 4 kilometres per second.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "Nobel, 1907",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1907 Michelson received the Nobel Prize in Physics, and became the first American scientist to win a Nobel Prize.",
+            "claims": [
+              "c82",
+              "c57"
+            ]
+          },
+          {
+            "text": "The prize was his alone, for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid.",
+            "claims": [
+              "c41",
+              "c40"
+            ]
+          },
+          {
+            "text": "According to the Nobel Prize website, at the time of the award he was affiliated with the University of Chicago.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "His Nobel lecture, at the Royal Academy of Sciences in Stockholm, was titled Recent Advances in Spectroscopy.",
+            "claims": [
+              "c32"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The presentation speech, published on the Nobel Prize website, states that Michelson's measurement of the length of the prototype metre must be accurate to within at least 0.0001 mm.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "The speech cites an accuracy of up to 1/50 of a wavelength, and mentions the echelon grating Michelson invented, an even finer means of research than the interferometer.",
+            "claims": [
+              "c46",
+              "c47"
+            ]
+          },
+          {
+            "text": "Count K. A. H. Mörner, president of the Academy, told him that his interferometer had made it possible to obtain a non-material standard of length.",
+            "claims": [
+              "c48"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1922 he and S. W. Stratton were named Honorary Members of the Optical Society, and he also served as president of the American Physical Society.",
+            "claims": [
+              "c61"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "A mile-long empty pipe",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "He made his last experiment on the speed of light near Santa Ana, California, by means of multiple reflections.",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "According to the American Institute of Physics, five years after the 1926 measurement he tried another one, this time in an evacuated pipe a mile long.",
+            "claims": [
+              "c58",
+              "c52"
+            ]
+          },
+          {
+            "text": "He died while he was writing up the results, on 9 May 1931, in Pasadena, California.",
+            "claims": [
+              "c58",
+              "c36",
+              "c37"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Robert Millikan, who wrote his biographical memoir for the National Academy of Sciences, described him as a pure experimentalist, designer of instruments, refiner of techniques.",
+            "claims": [
+              "c33"
+            ]
+          },
+          {
+            "text": "In his free time he went on painting expeditions to the beaches, the arroyos and the High Sierras.",
+            "claims": [
+              "c34"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The basement where the 1887 experiment took place no longer exists: the dormitory building, later called Pierce Hall, was demolished in 1962.",
+            "claims": [
+              "c72"
+            ]
+          },
+          {
+            "text": "Two historic markers on the south campus of Case Western Reserve University note the experiment, and surviving pieces of the apparatus are part of an exhibit in the Physics Department.",
+            "claims": [
+              "c76"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [],
+  "unknowns": [
+    {
+      "text": "We did not find, in the sources we read, the reason Michelson moved the experiment out of Berlin.",
+      "claims": [
+        "c21"
+      ]
+    },
+    {
+      "text": "We did not find, in the sources we read, anything Einstein said about Michelson or the experiment.",
+      "claims": [
+        "c69"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "אחותו מרים כתבה ששני הוריו של אלברט מייקלסון נולדו להורים יהודים.",
+      "source": "src1",
+      "quote": "Both Albert Michelson's father and mother were born of Jewish parents",
+      "locator": "עמ' 128, מכתבה של מרים מייקלסון שמיליקן מצטט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "מרים כתבה שמשפחתם לא הייתה דתית ושהיא לא קיבלה שום חינוך דתי.",
+      "source": "src1",
+      "quote": "yet I should not say that ours was a religious family.\" ... \"I had no religious training whatever.",
+      "locator": "עמ' 128, מכתבה של מרים מייקלסון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "מיליקן כתב שמשפחת מייקלסון כולה התרחקה מוקדם ובאופן מוחלט מדת בני עמה.",
+      "source": "src1",
+      "quote": "how early and how completely the whole Michelson family had broken away from the religion of their race.",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "אלברט אברהם מייקלסון נולד ב-19 בדצמבר 1852 בשטרלנו, אז בגרמניה, עיירה קטנה סמוך לגבול פולין.",
+      "source": "src1",
+      "quote": "Albert Abraham Michelson was born at Strelno, then in Germany, a small town near the frontier of Poland,\" ... \"on December 19, 1852.",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "אמו רוזלי פשילובסקה הייתה בתו של רופא ידוע ואיבדה את אמה בצעירותה.",
+      "source": "src1",
+      "quote": "His mother, Rosalie Przlubska, was the daughter of a well known physician, and was left motherless in early youth.",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "היא נישאה לשמואל מייקלסון, בעל חנות בדים בן 40, כשהייתה בת 18.",
+      "source": "src1",
+      "quote": "married the proprietor of a dry goods shop,\" ... \"a man of forty years, Samuel Michelson.\" ... \"She was then but eighteen years of age.",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "בגלל הזמנים הסוערים בפולין החליטו לבוא לאמריקה, למקום שבו גרה אחותו של שמואל בקליפורניה.",
+      "source": "src1",
+      "quote": "Because of the troublous times existing in that year in Poland, they decided to come to America\" ... \"where Samuel Michelson had a sister living in California.",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "הם הפליגו דרך פנמה לסן פרנסיסקו.",
+      "source": "src1",
+      "quote": "They took passage via Panama to San Francisco",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "המשפחה גרה בעיירת ההרים הקטנה מרפיז קמפ שבמחוז קלאוורס.",
+      "source": "src1",
+      "quote": "the lovely little mountain town in Calaveras County called Murphy's Camp",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "האב העביר את עסק הבדים שלו לווירג'יניה סיטי שבנבדה.",
+      "source": "src1",
+      "quote": "moved his drygoods business to Virginia City, Nevada",
+      "locator": "עמ' 129",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "כנר מוכשר לימד את אלברט הקטן לנגן בכינור.",
+      "source": "src1",
+      "quote": "a fine violinist who taught little Albert the violin",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "בתחרות על המינוי לאקדמיה הימית סיים בתיקו עם נער אחר, שקיבל את המינוי בזכות קשרים.",
+      "source": "src1",
+      "quote": "He tied with another boy, who through influence got the appointment.",
+      "locator": "עמ' 129",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "הנשיא גרנט הודיע לו שכבר מיצה את עשרת המינויים הכלליים שלו.",
+      "source": "src1",
+      "quote": "informed him that he had already exhausted his ten appointments at large",
+      "locator": "עמ' 129",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "המינוי שקיבל היה האחד-עשר מסוגו, ומייקלסון נהג לומר שהקריירה שלו התחילה במעשה לא חוקי.",
+      "source": "src1",
+      "quote": "Since this was the eleventh such appointment Michelson always maintained that his career was started by an illegal act.",
+      "locator": "עמ' 130",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "הוא בנה מראה מסתובבת בהוצאה של עשרה דולר.",
+      "source": "src1",
+      "quote": "he built at an expense of ten dollars, a rotating mirror",
+      "locator": "עמ' 132",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "אחת התוצאות המוקדמות שלו למהירות האור הייתה 299,895 קילומטרים בשנייה.",
+      "source": "src1",
+      "quote": "299,895 km. per second",
+      "locator": "עמ' 132",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "עיתונות בת הזמן כתבה שהמדידה עוררה את תשומת לבם של אנשי המדע במדינה.",
+      "source": "src1",
+      "quote": "has aroused the attention of the scientific minds of the country",
+      "locator": "עמ' 133, עיתונות בת הזמן שמיליקן מצטט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "הוא שלח קרן אור מהר וילסון אל הר סן אנטוניו בקליפורניה וחזרה, מרחק של 35 קילומטרים.",
+      "source": "src1",
+      "quote": "sending a beam from Mt. Wilson to Mt. San Antonio, California, and back, 35 km. distant.",
+      "locator": "עמ' 132",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "את הניסוי האחרון שלו במהירות האור ערך ליד סנטה אנה שבקליפורניה, בשיטה של החזרות מרובות.",
+      "source": "src1",
+      "quote": "near Santa Ana, California, this velocity by means of multiple reflections",
+      "locator": "עמ' 133",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "באינטרפרומטר שני חלקיה של קרן אור מפוצלת נשלחים בכיוונים שניצבים זה לזה.",
+      "source": "src1",
+      "quote": "the two components of the split beam of light are sent off in directions at right angles to each other.",
+      "locator": "עמ' 135",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "הוא ניסה את הניסוי תחילה בברלין ואחר כך עבר למקום אחר.",
+      "source": "src1",
+      "quote": "He had tried it first in Berlin, then moved to the",
+      "locator": "עמ' 136",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "מייקלסון הודה לאלכסנדר גרהם בל על כך שסיפק את המימון למחקר.",
+      "source": "src1",
+      "quote": "thanks Alexander Graham Bell for supplying the funds for the investigation",
+      "locator": "עמ' 136",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "מייקלסון כתב שההשערה של אתר נייח הוכחה בכך כשגויה.",
+      "source": "src1",
+      "quote": "The hypothesis of a stationary ether is thus shown to be incorrect.",
+      "locator": "עמ' 136, מצוטט מהמאמר של 1881",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "מייקלסון ומורלי חזרו על הניסוי בבית הספר למדע שימושי קייס בזהירות ובשכלול רב.",
+      "source": "src1",
+      "quote": "repeated at Case School of Applied Science with great care and refinement by Michelson and Morley",
+      "locator": "עמ' 136",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "מיליקן כתב שאפשר לראות בתורת היחסות הפרטית בעיקרה הכללה מתוך הניסוי.",
+      "source": "src1",
+      "quote": "The special theory of relativity may be looked upon as essentially a generalization from it.",
+      "locator": "עמ' 136",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "מספר אורכי הגל במטר התקני נקבע ל-1,555,165.5.",
+      "source": "src1",
+      "quote": "the number of the foregoing wave lengths in this standard was determined as 1,555,165.5.",
+      "locator": "עמ' 136-137",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "מייקלסון ושותפו, פרופסור מורלי, הקדישו את שנת 1892 למשימה התובענית הזאת.",
+      "source": "src1",
+      "quote": "Professor Michelson, with his collaborator, Professor Morley, spent the year 1892 carrying through this very exacting undertaking",
+      "locator": "עמ' 136",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "העבודה נעשתה בשיתוף עם פ. ג. פיז במצפה הר וילסון בין 1920 ל-1925.",
+      "source": "src1",
+      "quote": "in collaboration with F. G. Pease at the Mount Wilson Observatory between 1920 and 1925",
+      "locator": "עמ' 137",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "המדידה קבעה את קוטרו של בטלגז ב-240 מיליון מייל.",
+      "source": "src1",
+      "quote": "fixed the diameter of Betelgeuse at 240,000,000 miles",
+      "locator": "עמ' 137",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "הוא חרט סריג עקיפה טוב של שישה אינץ' שיש בו 110,000 קווים.",
+      "source": "src1",
+      "quote": "a good sixinch grating containing 110,000 lines",
+      "locator": "עמ' 138",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "מייקלסון אמר שבסופו של דבר מתחילים לראות במכונת החריטה בעלת אישיות.",
+      "source": "src1",
+      "quote": "One comes to regard the machine as having a personality",
+      "locator": "עמ' 138, דברי מייקלסון על מכונת החריטה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "הרצאת הנובל שלו באקדמיה המלכותית למדעים בשטוקהולם ב-1907 נקראה התקדמות חדשה בספקטרוסקופיה.",
+      "source": "src1",
+      "quote": "Recent Advances in Spectroscopy,\" Nobel Address, Roy. Acad. Sci., Stockholm (1907)",
+      "locator": "עמ' 145, רשימת הפרסומים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "מיליקן תיאר אותו כנסיין טהור, מתכנן מכשירים ומשכלל שיטות.",
+      "source": "src1",
+      "quote": "pure experimentalist, designer of instruments, refiner of techniques",
+      "locator": "עמ' 121",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "הוא יצא למסעות ציור לחופים, לערוצים ולהרי הסיירה הגבוהה.",
+      "source": "src1",
+      "quote": "painting expeditions to the beaches, arroyos, and the High Sierras",
+      "locator": "עמ' 140",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "אחותו מרים מייקלסון הייתה סופרת ידועה.",
+      "source": "src1",
+      "quote": "famous author sister, Miriam Michelson",
+      "locator": "עמ' 128",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "מייקלסון מת ב-9 במאי 1931.",
+      "source": "src1",
+      "quote": "Died May 9, 1931.",
+      "locator": "עמ' 130",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "מייקלסון נולד בשטרלנו שבפרוסיה ב-19 בדצמבר 1852 ומת בפסדינה שבקליפורניה ב-9 במאי 1931.",
+      "source": "src2",
+      "quote": "(b. Strelno, Prussia [now Poland], 19 December 1852; d . Pasadena, California, 9 May 1931)",
+      "locator": "כותרת הערך",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "האב היה לסוחר שמכר לכורי הבהלה לזהב בקליפורניה ואחר כך בווירג'יניה סיטי שבנבדה.",
+      "source": "src2",
+      "quote": "The elder Michelson became a merchant to gold-rush miners in California and later in Virginia City, Nevada",
+      "locator": "חיים מוקדמים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "אחרי כיתה ו' נשלח להתגורר אצל קרובי משפחה בסן פרנסיסקו.",
+      "source": "src2",
+      "quote": "was sent after the sixth grade to board first with relatives in San Francisco",
+      "locator": "חיים מוקדמים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "הפרס ניתן על מכשירי הדיוק האופטיים שלו ועל המחקרים הספקטרוסקופיים והמטרולוגיים שנעשו בעזרתם.",
+      "source": "src3",
+      "quote": "for his optical precision instruments and the spectroscopic and metrological investigations carried out with their aid",
+      "locator": "נימוקי הפרס",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "מייקלסון קיבל את הפרס לבדו.",
+      "source": "src3",
+      "quote": "1/1",
+      "locator": "חלקו בפרס (Prize share)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "בזמן הפרס היה משויך לאוניברסיטת שיקגו.",
+      "source": "src3",
+      "quote": "University of Chicago, Chicago, IL, USA",
+      "locator": "שיוך בזמן הפרס",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "שטרלנו שבפרוסיה היא היום שטשלנו שבפולין, ומייקלסון מת בפסדינה.",
+      "source": "src3",
+      "quote": "19 December 1852, Strelno, Prussia (now Strzelno, Poland)\" ... \"9 May 1931, Pasadena, CA, USA",
+      "locator": "שדות הלידה והפטירה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "האינטרפרומטר משמש למדידת אורכים ומהירויות של אור בדיוק רב.",
+      "source": "src3",
+      "quote": "The instrument is used to measure lengths as well as velocities of light with great precision.",
+      "locator": "פרק העבודה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "נאום ההענקה קובע שמדידת אורכו של אב הטיפוס של המטר בידי מייקלסון מדויקת לפחות עד 0.0001 מילימטר.",
+      "source": "src4",
+      "quote": "Michelson’s measurement of the length of the prototype metre must be accurate to within at least 0.0001 mm",
+      "locator": "גוף הנאום",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "נאום ההענקה מציין דיוק של עד 1/50 מאורך גל.",
+      "source": "src4",
+      "quote": "An accuracy of up to 1/50 of a wavelength",
+      "locator": "גוף הנאום",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "נאום ההענקה מזכיר את סריג המדרגות שמייקלסון המציא, כלי מחקר עדין עוד יותר מהאינטרפרומטר.",
+      "source": "src4",
+      "quote": "the echelon grating invented by him, an even finer means of research than the interferometer",
+      "locator": "גוף הנאום",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "מרנר אמר למייקלסון שהאינטרפרומטר שלו אפשר לקבל תקן אורך שאינו חומרי.",
+      "source": "src4",
+      "quote": "Your interferometer has rendered it possible to obtain a non-material standard of length",
+      "locator": "דבריו של הרוזן ק. א. ה. מרנר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "מייקלסון, בנו של סוחר יהודי, הובא לאמריקה כילד קטן.",
+      "source": "src5",
+      "quote": "son of a Jewish merchant, Michelson was brought to America as a small child.",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "ב-1869 הגיע לאנאפוליס כמי שמונה בידי הנשיא יוליסס גרנט.",
+      "source": "src5",
+      "quote": "In 1869 he went to Annapolis as an appointee of President U. S. Grant.",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "המאמץ המתמשך ביותר שלו הוקדש לעקיפת המדידות הקלאסיות שלו עצמו של מהירות האור.",
+      "source": "src5",
+      "quote": "His most sustained efforts went into surpassing his own classic measurements of the velocity of light.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "ב-1926 מדד על קו בסיס של 22 מייל באי ודאות של פלוס מינוס 4 קילומטרים בשנייה.",
+      "source": "src5",
+      "quote": "In 1926 he did this on a 22-mile baseline, within an uncertainty of +/-4 km sec-l.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "הוא חשב על סוג חדש של אינטרפרומטר, רגיש מספיק כדי למדוד את האפקטים מהסדר השני.",
+      "source": "src5",
+      "quote": "He had in mind a new sort of interferometer, sensitive enough to measure the second-order effects",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "מייקלסון קיבל תוצאה אפסית והתאכזב.",
+      "source": "src5",
+      "quote": "Michelson got a null result, and was disappointed.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "נראה היה שאי אפשר לזהות שום תנועה דרך האתר.",
+      "source": "src5",
+      "quote": "it seemed impossible to detect any motion through the ether.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "מייקלסון מדד את המטר הבינלאומי בפריז מול אורך הגל של אור קדמיום.",
+      "source": "src5",
+      "quote": "the man who measured the International Meter in Paris against the wavelength of cadmium light",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "מייקלסון היה המדען האמריקאי הראשון שזכה בפרס נובל, ב-1907.",
+      "source": "src5",
+      "quote": "as the first American scientist to win a Nobel Prize (1907)",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "חמש שנים אחר כך ניסה מדידה נוספת בצינור באורך מייל שהאוויר נשאב ממנו, ומת בזמן שכתב את התוצאות.",
+      "source": "src5",
+      "quote": "Five years later he tried another measurement, now in an evacuated pipe a mile long\" ... \"and died as he was writing up his results.",
+      "locator": "סוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "ב-1881 המציא את האינטרפרומטר שלו כדי לגלות את השפעת התנועה של כדור הארץ.",
+      "source": "src6",
+      "quote": "in 1881 he invented his interferometer for the purpose of discovering the effect of the Earth's motion.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "הוכח שהאור נע במהירות קבועה בכל מערכות הייחוס האינרציאליות.",
+      "source": "src6",
+      "quote": "it was shown that light travels at a constant speed in all inertial systems of reference.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "ב-1922 נבחרו הוא וס. ו. סטרטון לחברי כבוד באגודה האופטית, והוא היה נשיא האגודה האמריקאית לפיזיקה.",
+      "source": "src6",
+      "quote": "In 1922, he, along with S. W, Stratton, was named an OSA Honorary Member.\" ... \"president of the American Physical Society.",
+      "locator": "פרק ההוקרה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "מורלי עזר להכניס שיפורים בניסויים שמייקלסון התחיל בברלין.",
+      "source": "src7",
+      "quote": "who helped make some improvements in the experiments Michelson had begun in Berlin.",
+      "locator": "גוף הכתבה, על מורלי",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "מייקלסון ומורלי ערכו את הניסויים במעבדת מרתף.",
+      "source": "src7",
+      "quote": "Michelson and Morley conducted the experiments in a basement lab,",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "המערך הונח על גוש אבן ענקי שצף בבריכה של כספית.",
+      "source": "src7",
+      "quote": "the setup rested atop a huge stone block, which floated in a pool of mercury",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "מראות נוספות החזירו את קרני האור הלוך וחזור ויצרו מסלול ארוך הרבה יותר.",
+      "source": "src7",
+      "quote": "It used extra mirrors to allow the light beams to bounce back and forth, creating a much longer path length.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "מייקלסון ומורלי לא הצליחו לזהות עדות לתנועה דרך האתר.",
+      "source": "src7",
+      "quote": "Michelson and Morley couldn't detect evidence of motion through the ether.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "מייקלסון התאכזב מהתוצאה וראה בניסוי כישלון.",
+      "source": "src7",
+      "quote": "Michelson was disappointed by the result and considered the experiment a failure.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "ג'ורג' פיצג'רלד והנדריק לורנץ הציעו כל אחד בנפרד שעצמים בתנועה מתכווצים בכיוון תנועתם.",
+      "source": "src7",
+      "quote": "George FitzGerald and Hendrik Lorentz independently proposed that moving objects contract along their direction of motion,",
+      "locator": "מה קרה אחר כך",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "אלברט איינשטיין ויתר על האתר בתורת היחסות הפרטית שלו.",
+      "source": "src7",
+      "quote": "Albert Einstein, with his groundbreaking theory of special relativity, abandoned the ether",
+      "locator": "מה קרה אחר כך",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "מייקלסון ומורלי המשיכו שניהם להאמין שהאור חייב להיות תנודה באתר.",
+      "source": "src7",
+      "quote": "Michelson and Morley nonetheless both continued to believe that light must be a vibration in the ether,",
+      "locator": "מה קרה אחר כך",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "הניסוי נערך ביולי 1887 במרתף של מעונות סטודנטים של אוניברסיטת וסטרן ריזרב.",
+      "source": "src8",
+      "quote": "performed in the basement of a WESTERN RESERVE UNIV. dormitory in July 1887",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "המעונות היו מעונות אדלברט, שנקראו אחר כך פירס הול ונהרסו ב-1962.",
+      "source": "src8",
+      "quote": "in the basement of Adelbert Dormitory of WRU (later renamed Pierce Hall and then demolished in 1962)",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "האינטרפרומטר הונח על לוח גדול של אבן חול שהסתובב בעודו צף בבריכה של כספית.",
+      "source": "src8",
+      "quote": "the interferometer rested on a large sandstone slab which rotated while floating in a pool of mercury",
+      "locator": "תיאור המכשיר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "הניסוי שוב לא גילה תנועה בגודל שציפו לו.",
+      "source": "src8",
+      "quote": "the experiment again failed to detect any motion of the expected magnitude",
+      "locator": "התוצאה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "התוצאה סיפקה אישור ניסויי לתורתו של איינשטיין.",
+      "source": "src8",
+      "quote": "provided experimental confirmation of Einstein's theory",
+      "locator": "המשמעות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "שני שלטים היסטוריים בקמפוס הדרומי של קייס וסטרן ריזרב מציינים את הניסוי, וחלקים מהמכשיר ששרדו מוצגים בתערוכה במחלקה לפיזיקה.",
+      "source": "src8",
+      "quote": "The experiment is noted by two historic markers on the south campus of Case Western Reserve University\" ... \"pieces of the surviving apparatus are part of an exhibit in the Physics Department of CWRU",
+      "locator": "פסקה אחרונה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "הוא סיים את האקדמיה הימית ב-1873 ושירת שנתיים באיי הודו המערבית.",
+      "source": "src9",
+      "quote": "He graduated from the Naval Academy in 1873 and went on to complete two years of service in the West Indies",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "את הניסוי הראשון שלו במהירות האור ערך במהלך הדגמה בכיתה.",
+      "source": "src9",
+      "quote": "Michelson performed his first experiment related to the speed of light during a class demonstration",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "ב-1879 ביצע את המדידה הראשונה שלו של מהירות האור בשיטות משלו.",
+      "source": "src9",
+      "quote": "Eventually, in 1879, he took his first measurement of the speed of light using his own methods.",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "חופשה מהשירות הובילה בסופו של דבר להתפטרותו מהצי.",
+      "source": "src9",
+      "quote": "This leave of absence eventually led to his resignation from the Navy.",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "כשארצות הברית נכנסה למלחמת העולם הראשונה ב-1917, בחר מייקלסון לחזור לצי.",
+      "source": "src9",
+      "quote": "When the United States entered World War I in 1917, Michelson chose to rejoin the Navy.",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "ב-1907 קיבל מייקלסון את פרס נובל בפיזיקה והיה למדען האמריקאי הראשון שזכה בו.",
+      "source": "src9",
+      "quote": "In 1907, Michelson received a Nobel Prize in physics, becoming the first American scientist",
+      "locator": "גוף הרשומה",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "National Academy of Sciences, Biographical Memoirs vol. XIX: Albert Abraham Michelson 1852–1931, by Robert A. Millikan",
+      "url": "https://www.nasonline.org/wp-content/uploads/2024/06/michelson-a-a.pdf",
+      "kind": "academic",
+      "date": "1938"
+    },
+    {
+      "id": "src2",
+      "label": "Gale / Encyclopedia.com, Complete Dictionary of Scientific Biography: Michelson, Albert Abraham, by Loyd S. Swenson, Jr.",
+      "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/michelson-albert-abraham",
+      "kind": "encyclopedia"
+    },
+    {
+      "id": "src3",
+      "label": "NobelPrize.org: Albert A. Michelson, Facts",
+      "url": "https://www.nobelprize.org/prizes/physics/1907/michelson/facts/",
+      "kind": "official"
+    },
+    {
+      "id": "src4",
+      "label": "NobelPrize.org: Award ceremony speech, Nobel Prize in Physics 1907",
+      "url": "https://nobelprize.org/prizes/physics/1907/ceremony-speech",
+      "kind": "official",
+      "date": "1907"
+    },
+    {
+      "id": "src5",
+      "label": "American Institute of Physics, Papers of Great American Physicists exhibit: Albert Abraham Michelson 1852–1931",
+      "url": "https://history.aip.org/exhibits/gap/Michelson/Michelson.html",
+      "kind": "academic"
+    },
+    {
+      "id": "src6",
+      "label": "Optica (formerly The Optical Society), society biography page: Albert Michelson",
+      "url": "https://optica.org/history/biographies/bios/albert-michelson",
+      "kind": "official",
+      "date": "2023-07-26"
+    },
+    {
+      "id": "src7",
+      "label": "American Physical Society, APS News (the society's newspaper), This Month in Physics History: November 1887, Michelson and Morley report their failure to detect the luminiferous ether",
+      "url": "https://www.aps.org/apsnews/2007/11/november-1887-michelson-uminiferous-ether",
+      "kind": "academic",
+      "date": "2007-11-01"
+    },
+    {
+      "id": "src8",
+      "label": "Case Western Reserve University, Encyclopedia of Cleveland History: Michelson-Morley Experiment",
+      "url": "https://case.edu/ech/articles/m/michelson-morley-experiment",
+      "kind": "encyclopedia"
+    },
+    {
+      "id": "src9",
+      "label": "U.S. Department of Veterans Affairs, VAntage Point, the department's official blog: Navy Veteran Albert A. Michelson, by Kimberly Kassis",
+      "url": "https://news.va.gov/96980/america250-navy-veteran-albert-a-michelson/",
+      "kind": "official",
+      "date": "2022-01-27"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 82,
+      "w1_fixed": 6
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 6,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "albert-michelson-speed-of-light-interferometer",
+    "lead_id": "L0056",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Both Albert Michelson's father and mother were born of Jewish parents",
+      "url": "https://www.nasonline.org/wp-content/uploads/2024/06/michelson-a-a.pdf"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

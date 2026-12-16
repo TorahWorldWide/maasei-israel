@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "First version",
@@ -244,7 +246,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +429,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -1545,7 +1553,46 @@
    "date": "2023-07-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=yeusUpg6v1k",
+   "youtube_id": "yeusUpg6v1k",
+   "source_page": "https://www.youtube.com/watch?v=yeusUpg6v1k",
+   "source_name": "YouTube",
+   "credit": "The France 24 Observers",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A report from France 24's The Observers on Ukraine Siren Alerts, an online notification system for air raid sirens, from The France 24 Observers channel.",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=-0S9hhlrrpk",
+   "youtube_id": "-0S9hhlrrpk",
+   "source_page": "https://www.youtube.com/watch?v=-0S9hhlrrpk",
+   "source_name": "YouTube",
+   "credit": "Les Observateurs France 24",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "The French version of France 24's Observers report on Ukraine Siren Alerts, an online system that informs Ukrainians of air raids, from the Les Observateurs France 24 channel.",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "spoken": "fr"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

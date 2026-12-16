@@ -1,0 +1,1683 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "breezometer-street-level-air-quality",
+  "deed": "בריזומטר מחיפה פיתחה מערכת שחוזה זיהום אוויר, אבקנים ועשן שריפות ברמת הרחוב, וגוגל רכשה אותה.",
+  "canonical_type": "team-invention",
+  "year": "2014",
+  "title": "חיפוש אוויר נקי לאישה בהיריון הוליד את בריזומטר, שגוגל רכשה",
+  "trailer": [
+    {
+      "text": "ב-2012 חיפשו רן קורבר ואשתו, שהייתה בהיריון וסובלת מאסתמה, את המקום הבריא ביותר לגור בו.",
+      "claims": [
+        "c9",
+        "c8"
+      ]
+    },
+    {
+      "text": "קורבר, מהנדס סביבה, גילה שהדיווחים המקומיים אינם מדויקים.",
+      "claims": [
+        "c10"
+      ]
+    },
+    {
+      "text": "עם חבריו הקים את בריזומטר, שבסיסה בחיפה, ובפברואר 2014 יצאה האפליקציה לציבור.",
+      "claims": [
+        "c12",
+        "c13",
+        "c2",
+        "c76"
+      ]
+    },
+    {
+      "text": "בינואר 2021 כבר הופיעו הנתונים שלה בסירי ובמפות של אפל, עד חמישה מטרים ממיקום המשתמש.",
+      "claims": [
+        "c45",
+        "c48"
+      ]
+    },
+    {
+      "text": "בספטמבר 2022 אישרה גוגל לכלכליסט שרכשה את החברה.",
+      "claims": [
+        "c57"
+      ]
+    },
+    {
+      "text": "העובדים עברו למרכז הפיתוח של גוגל בחיפה, ושניים מהמייסדים חתמו ב-2023 כמנהלים בגוגל על השקת ממשק איכות האוויר שלה.",
+      "claims": [
+        "c67",
+        "c49"
+      ]
+    }
+  ],
+  "hero_media": [
+    "m1"
+  ],
+  "glance": [
+    {
+      "label": "נוסדה",
+      "value": "2014, בסיסה בחיפה",
+      "claims": [
+        "c2"
+      ]
+    },
+    {
+      "label": "ההשקה",
+      "value": "אפליקציה לאנדרואיד, פברואר 2014",
+      "claims": [
+        "c75",
+        "c76"
+      ]
+    },
+    {
+      "label": "דיוק מיקום",
+      "value": "עד 5 מטרים מהמשתמש, נכון ל-2020",
+      "claims": [
+        "c40"
+      ]
+    },
+    {
+      "label": "הרכישה",
+      "value": "גוגל, אושרה לכלכליסט ב-20 בספטמבר 2022",
+      "claims": [
+        "c57"
+      ]
+    },
+    {
+      "label": "המחיר",
+      "value": "לא פורסם; הערכות בין 200 ל-250 מיליון דולר",
+      "claims": [
+        "c58",
+        "c64"
+      ]
+    },
+    {
+      "label": "אחרי הרכישה",
+      "value": "העובדים עברו למרכז הפיתוח של גוגל בחיפה",
+      "claims": [
+        "c67"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "אוויר נקי לילד הראשון",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-2012 חיפשו רן קורבר ואשתו את המקום הבריא ביותר לגור בו, כשהייתה בהיריון עם ילדם הראשון.",
+            "claims": [
+              "c9"
+            ]
+          },
+          {
+            "text": "גם אשתו של קורבר סובלת מאסתמה.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "קורבר, מהנדס סביבה, גילה לתדהמתו שהדיווחים המקומיים אינם מדויקים, ושיחידות החיישנים לזיהום אינן נותנות מספיק מידע.",
+            "claims": [
+              "c10",
+              "c11"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "בפברואר 2014 סיפר קורבר לטיימס אוף ישראל שפיתחו את האפליקציה כדי לברר איפה יהיה המקום הבטוח ביותר לאשתו ההרה.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "דף של משרד החוץ מ-2015 מספר אותו דבר: אשתו הייתה בהיריון וסבלה מאסתמה, ולכן היה חשוב למצוא מקום שבו האוויר נקי.",
+            "claims": [
+              "c90"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ב-2004, לפני לימודיו בטכניון, עבד קורבר כמאבטח במפעל כימיקלים.",
+            "claims": [
+              "c16",
+              "c17"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "חברה ישראלית מחיפה, ומי הקים אותה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "בריזומטר הייתה חברה ישראלית לניטור ולחיזוי של איכות האוויר, שבסיסה בחיפה ונוסדה ב-2014.",
+            "claims": [
+              "c1",
+              "c2"
+            ]
+          },
+          {
+            "text": "ב-2021 ישבו משרדיה באזור נמל חיפה.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "קורבר ביקש עזרה מחברו הטוב אמיל פישר, מהנדס תוכנה שאהב לפתור בעיות, ומזיו לאוטמן, שלפי הכתבה עבד בסוכנות להגנת הסביבה.",
+            "claims": [
+              "c12",
+              "c13"
+            ]
+          },
+          {
+            "text": "המשימה הראשונה של השלושה הייתה לפתח אלגוריתם שמחשב גורמים סביבתיים בכמה מקומות.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "כדי להקים את בריזומטר עזבו קורבר ופישר את עבודתם.",
+            "claims": [
+              "c15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "כתבה של ISRAEL21c מ-2015 מונה ארבעה מייסדים: צבי לאוטמן, רן קורבר, רויטל הנדלר ואמיל פישר.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "גלובס וארגון הידידים של הטכניון בארצות הברית מונים שלושה, קורבר, פישר ולאוטמן, וכלכליסט מזכיר את קורבר ואת פישר.",
+            "claims": [
+              "c68",
+              "c72",
+              "c59"
+            ]
+          },
+          {
+            "text": "לפי ארגון הידידים, שלושתם בוגרי הטכניון, ובזמן הרכישה ב-2022 היה קורבר המנכ\"ל, לאוטמן סמנכ\"ל השיווק ופישר סמנכ\"ל הטכנולוגיות.",
+            "claims": [
+              "c72"
+            ]
+          },
+          {
+            "text": "הפקולטה למדעי המחשב בטכניון ציינה שפישר סיים אצלה את לימודיו ב-2009.",
+            "claims": [
+              "c73"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי דף של משרד החוץ, החברה התחילה את דרכה במאיץ SifTech בירושלים.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "עד פברואר 2014 זכתה בכמה תחרויות טכנולוגיה בישראל, ובהן תחרות בטכניון בנובמבר 2013, וקיבלה כמה השקעות מאנג׳לים.",
+            "claims": [
+              "c83",
+              "c84"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "פברואר 2014: שלוש תחנות ורוח",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-25 בפברואר 2014 דיווח הטיימס אוף ישראל שהאפליקציה, אחרי כמה חודשים בגרסת בטא פרטית, פתוחה לציבור וזמינה בחינם למשתמשי אנדרואיד.",
+            "claims": [
+              "c75",
+              "c76"
+            ]
+          },
+          {
+            "text": "העיתון הציג את קורבר ואת שותפו זיו לאוטמן כמפתחי האפליקציה.",
+            "claims": [
+              "c74"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לדברי קורבר, האלגוריתמים לקחו מידע מתחנות ניטור זיהום והסיקו ממנו על מקומות אחרים, לפי כיוון הרוח, מהירותה וגורמים נוספים.",
+            "claims": [
+              "c78",
+              "c79"
+            ]
+          },
+          {
+            "text": "האפליקציה יכלה לקחת נתונים משלוש או ארבע תחנות קרובות, שהמשרד להגנת הסביבה התקין ברחבי הארץ.",
+            "claims": [
+              "c80",
+              "c81"
+            ]
+          },
+          {
+            "text": "קורבר טען שהקריאה המקומית מדויקת ב-99 אחוזים; זו טענה של המייסד, ולא מצאנו גוף עצמאי שבדק אותה.",
+            "claims": [
+              "c82"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "קורבר אמר אז שהצעד הראשון מחוץ לישראל יהיה בקליפורניה.",
+            "claims": [
+              "c85"
+            ]
+          },
+          {
+            "text": "ב-2015 תיאר דף של משרד החוץ איך האפליקציה הופכת את הנתונים המסובכים לתמונה של חדק פיל.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "בהתחלה עבדה רק בישראל, שבה היו אז 300 תחנות ניטור, ולא מכבר הושקה גם בארצות הברית.",
+            "claims": [
+              "c88"
+            ]
+          },
+          {
+            "text": "באותה שנה עבדו בחברה ארבעה מהנדסים, ולצידם המייסדים לאוטמן, קורבר ופישר.",
+            "claims": [
+              "c89"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "מאי 2015: הזמנה לבית הלבן",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-11 במאי 2015 הוזמנו מייסדי בריזומטר לפגוש את נשיא ארצות הברית ברק אובמה בבית הלבן.",
+            "claims": [
+              "c31",
+              "c33"
+            ]
+          },
+          {
+            "text": "ההזמנה הייתה לאירוע בשם Global Emerging Entrepreneurs, יחד עם כ-100 יזמים צעירים נוספים.",
+            "claims": [
+              "c33",
+              "c32"
+            ]
+          },
+          {
+            "text": "לפי הודעת החברה, ההזמנה הגיעה ארבעה שבועות בלבד אחרי שהאו\"ם הכיר בבריזומטר.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "כתבה מ-2021 מוסיפה שהאו\"ם מנה את החברה כאחת משש חברות היי-טק שמשנות את העולם לטובה.",
+            "claims": [
+              "c28"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "באותה כתבה מ-2015 תוארה השיטה: ניתוח נתוני עתק שאוסף נתוני איכות אוויר ומזג אוויר מאלפי מקורות.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "בעזרת אלגוריתמים ייחודיים עקבה בריזומטר אחר רמת איכות האוויר ופירשה אותה, עד רמת הרחוב.",
+            "claims": [
+              "c36",
+              "c37"
+            ]
+          },
+          {
+            "text": "באותה שנה נבחרה החברה לאחד מעשרת הסטארט-אפים המבטיחים של גלובס.",
+            "claims": [
+              "c69"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "מרמת הרחוב לחמישה מטרים",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-2020 כתב ISRAEL21c שבריזומטר נותנת את המידע עד 5 מטרים מהמיקום הנוכחי של המשתמש.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "ב-2021 תיאר האתר אלגוריתמים ולמידת מכונה שמנתחים נתונים מלוויינים ומאלפי חיישנים.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "הניתוח כלל עשרות סוגים של אבקנים ומזהמים, שריפות יער ופקקי תנועה.",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "ב-2022 כתב האתר שהאלגוריתמים חוזים זיהום, אבקנים ושריפות, ושהמערכת אוספת נתונים מ-11 מיליון מקורות; את המספר הזה לא בדק גוף עצמאי שמצאנו.",
+            "claims": [
+              "c4",
+              "c2"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "בריזומטר בנתה מדד משלה לאיכות האוויר, BAQI, שבו אפס הוא הגרוע ביותר ו-100 הטוב ביותר.",
+            "claims": [
+              "c21",
+              "c22"
+            ]
+          },
+          {
+            "text": "לפי כתבה מ-2021, עד אז לא היה תקן עולמי למדידת איכות האוויר.",
+            "claims": [
+              "c21"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "בנובמבר 2021 כתב ISRAEL21c שהחברה השיקה לא מכבר מעקב חי אחרי שריפות יער, לאנשים פרטיים ולעסקים.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "בחדר הישיבות בחיפה פתח קורבר מול הכתבת מפה של קליפורניה, שבה בערו לפחות שתי שריפות.",
+            "claims": [
+              "c30",
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ב-2020 קיבלה החברה מענק מתוכנית Horizon 2020 של האיחוד האירופי, למחקר על איכות האוויר בשיתוף מכון מקס פלנק למטאורולוגיה בהמבורג.",
+            "claims": [
+              "c41",
+              "c42"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "סירי, דייסון וולוו",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-2016 דיווח ISRAEL21c שנתוני בריזומטר ישמשו את דייסון כדי לתת למשתמשים גישה חיה לאיכות האוויר בחוץ, במכשירים הניידים שלהם.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "בינואר 2021 דיווח האתר שנתוני בריזומטר זמינים במפות של אפל ובסירי, אחרי עדכון iOS 14.3.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "המידע כלל מפת איכות אוויר, רמות מזהמים, רמות אבקנים ותחזית סביבתית, עד חמישה מטרים ממיקום המשתמש.",
+            "claims": [
+              "c47",
+              "c48"
+            ]
+          },
+          {
+            "text": "בהשקה הוא היה זמין למקומות בארצות הברית, בבריטניה, בגרמניה, בהודו ובמקסיקו.",
+            "claims": [
+              "c46"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי כתבה מנובמבר 2021, בריזומטר היא מקור המידע הקבוע של סירי על איכות האוויר.",
+            "claims": [
+              "c23"
+            ]
+          },
+          {
+            "text": "באותה כתבה נכתב שבוש, דייסון ואסטרהזניקה משתמשות בתחזיות שלה כדי להתריע לאנשים על החמרה באיכות האוויר, ושהחברה חתמה לא מכבר על עסקה עם וולוו.",
+            "claims": [
+              "c24",
+              "c25"
+            ]
+          },
+          {
+            "text": "לפי כלכליסט, ב-2022 השתמשו בממשקי זיהום האוויר, האבקנים והשריפות של בריזומטר חברות כמו אסטרהזניקה, בוש, דייסון, וריזון מדיה ולוריאל, ועוד מאות.",
+            "claims": [
+              "c63"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הכתבה מ-2021 מוסיפה שמחקרים הראו שתחזיות כאלה עזרו להפחית ב-57 אחוזים את הביקורים הדחופים בבתי חולים, אבל אינה מציינת אילו מחקרים.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "ב-2022 כתב ISRAEL21c שלבריזומטר כ-400 מיליון משתמשים ברחבי העולם; זה נתון שלא מצאנו גוף עצמאי שבדק אותו.",
+            "claims": [
+              "c5"
+            ]
+          },
+          {
+            "text": "בנובמבר 2021 העסיקה החברה 80 עובדים.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "גיוסים ורשימות",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "עד יוני 2020 גייסה בריזומטר 12.5 מיליון דולר בסך הכול.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "ביוני 2021 גייסה 30 מיליון דולר בסבב C, בהובלת פורטיסימו קפיטל.",
+            "claims": [
+              "c60",
+              "c61"
+            ]
+          },
+          {
+            "text": "לפי כלכליסט, הסבב העלה את סך הגיוסים ל-45 מיליון דולר, ו-ISRAEL21c מסר אותו סכום בנובמבר 2021.",
+            "claims": [
+              "c60",
+              "c27"
+            ]
+          },
+          {
+            "text": "קרן אנטרה קפיטל השקיעה בחברה מאז הקמתה, וגלובס מונה בין המשקיעים גם את אקסס ונצ׳רס ואת ג׳אמפספיד ונצ׳רס.",
+            "claims": [
+              "c62",
+              "c71"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "ב-2020 נכנסה בריזומטר לרשימת 100 החברות האירופיות של Red Herring, בפעם השנייה ברציפות.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "ב-2022 הייתה אחת מ-21 חברות משבע מדינות שצוינו בקטגוריית המשאבים והסביבה של רשימת Cleantech Global Top 100.",
+            "claims": [
+              "c7"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "ספטמבר 2022: גוגל קונה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ביום שלישי, 20 בספטמבר 2022, אישרה גוגל לאתר CTech של כלכליסט שרכשה את בריזומטר.",
+            "claims": [
+              "c57"
+            ]
+          },
+          {
+            "text": "המחיר לא פורסם, וכלכליסט העריך אותו ב-200 עד 250 מיליון דולר.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "יומיים אחר כך כתב ISRAEL21c שהחברה הישראלית נרכשה לפי הדיווחים בסכום שהוערך במאות מיליונים בודדות.",
+            "claims": [
+              "c1",
+              "c3"
+            ]
+          },
+          {
+            "text": "בכתבה מאוגוסט 2023 כתב גלובס שגוגל רכשה את בריזומטר בספטמבר 2022 תמורת 225 מיליון דולר, לפי IVC.",
+            "claims": [
+              "c64"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי ISRAEL21c, גוגל הייתה צפויה לשלב את הנתונים במוצרים כמו Environmental Insights Explorer ו-Google Earth Engine.",
+            "claims": [
+              "c6"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "אחרי הרכישה: הצוות נשאר בחיפה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "אחרי הרכישה הפכו עובדי בריזומטר לחלק ממרכז הפיתוח של גוגל בחיפה.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "בסוף אוגוסט 2023 הציגה גוגל חבילה של ממשקי סביבה: אנרגיה סולארית, איכות אוויר ואבקנים.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "לפי גלובס, שלושת הממשקים מבוססים על פיתוחים של בריזומטר, ובין השאר נותנים מידע על איכות האוויר וחוזים את האבקנים הנפוצים לאנשים שרגישים להם.",
+            "claims": [
+              "c65",
+              "c66"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "את פוסט ההשקה של ממשק איכות האוויר בבלוג של גוגל מאפס פלטפורם כתבו רן קורבר, מנהל ניהול מוצר, ואמיל פישר, מנהל מחקר ופיתוח, שניהם בגוגל מאפס פלטפורם.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "לפי הפוסט, הממשק משלב נתונים מתחנות ניטור ממשלתיות, חיישנים, מודלים, נתונים מטאורולוגיים ולוויינים, וגם כיסוי קרקע ומידע על תנועה בזמן אמת.",
+            "claims": [
+              "c50",
+              "c51"
+            ]
+          },
+          {
+            "text": "גוגל מסרה ב-2023 שהנתונים מכסים 100 מדינות ברזולוציה של עד 500 מטר.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "מפני שאיכות האוויר נמדדת בעולם בסולמות שונים, הממשק נותן מדד אוניברסלי להשוואה בין מקומות, ולצידו יותר מ-70 מדדים מקומיים.",
+            "claims": [
+              "c53",
+              "c54"
+            ]
+          },
+          {
+            "text": "ממשק האבקנים פעל ב-2023, לפי גוגל, ביותר מ-65 מדינות, עם תחזית של עד 5 ימים ו-15 מיני צמחים.",
+            "claims": [
+              "c56"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "מי ייסד את בריזומטר?",
+      "versions": [
+        {
+          "says": "ISRAEL21c ב-2015: ארבעה, צבי לאוטמן, רן קורבר, רויטל הנדלר ואמיל פישר",
+          "claims": [
+            "c34"
+          ]
+        },
+        {
+          "says": "גלובס ב-2023 וארגון הידידים של הטכניון ב-2022: שלושה, רן קורבר, אמיל פישר וזיו לאוטמן",
+          "claims": [
+            "c68",
+            "c72"
+          ]
+        },
+        {
+          "says": "כלכליסט ב-2022: רן קורבר ואמיל פישר",
+          "claims": [
+            "c59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "כמה שילמה גוגל?",
+      "versions": [
+        {
+          "says": "כלכליסט: הערכה של 200 עד 250 מיליון דולר",
+          "claims": [
+            "c58"
+          ]
+        },
+        {
+          "says": "גלובס, לפי IVC: 225 מיליון דולר",
+          "claims": [
+            "c64"
+          ]
+        },
+        {
+          "says": "ISRAEL21c: הערכה של מאות מיליונים בודדות",
+          "claims": [
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "כמה גייסה החברה לפני הרכישה?",
+      "versions": [
+        {
+          "says": "כלכליסט: 45 מיליון דולר בסך הכול, אחרי סבב C ביוני 2021",
+          "claims": [
+            "c60"
+          ]
+        },
+        {
+          "says": "גלובס: 42.55 מיליון דולר",
+          "claims": [
+            "c70"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "לא מצאנו מה היה תפקידה של רויטל הנדלר בחברה, ולמה המקורות המאוחרים אינם מזכירים אותה.",
+      "claims": [
+        "c34",
+        "c68",
+        "c72",
+        "c59"
+      ]
+    },
+    {
+      "text": "לא מצאנו את שם התוכנית של האו\"ם שהכירה בבריזומטר.",
+      "claims": [
+        "c38",
+        "c28"
+      ]
+    },
+    {
+      "text": "לא מצאנו הודעה של גוגל עצמה על הרכישה; האישור שלה ידוע מכלכליסט.",
+      "claims": [
+        "c57"
+      ]
+    },
+    {
+      "text": "לא מצאנו את המחקרים שעליהם נשען הנתון של 57 אחוזים.",
+      "claims": [
+        "c26"
+      ]
+    },
+    {
+      "text": "לא מצאנו גוף עצמאי שבדק את נתוני המשתמשים, המקורות והדיוק שמסרו החברה ומייסדיה.",
+      "claims": [
+        "c5",
+        "c2",
+        "c82"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "לפי ISRAEL21c, בריזומטר היא חברה ישראלית לניטור ולחיזוי של איכות האוויר, ולפי הדיווחים נרכשה בידי גוגל בסכום שלא נמסר.",
+      "source": "src1",
+      "quote": "Israeli air quality monitoring and forecasting company BreezoMeter reportedly has been acquired by Google for an undisclosed",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "בריזומטר, שבסיסה בחיפה, נוסדה ב-2014 ופיתחה מערכת שאוספת נתונים סביבתיים מ-11 מיליון מקורות.",
+      "source": "src1",
+      "quote": "Haifa-based BreezoMeter, founded in 2014, developed a system that collects environmental data from 11 million sources around",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "סכום הרכישה לא נמסר, והוא הוערך במאות מיליונים בודדות.",
+      "source": "src1",
+      "quote": "for an undisclosed sum estimated to be in the low hundreds of millions.",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "בריזומטר מפעילה אלגוריתמים שחוזים סכנות הקשורות לאיכות האוויר, כמו זיהום, אבקנים ושריפות.",
+      "source": "src1",
+      "quote": "applies algorithms to predict hazards related to air quality, such as pollution, pollen and wildfires.",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "לבריזומטר כ-400 מיליון משתמשים ברחבי העולם (2022).",
+      "source": "src1",
+      "quote": "BreezoMeter has about 400 million users worldwide.",
+      "locator": "פסקאות 2-3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "גוגל צפויה לשלב את הנתונים במוצרים כמו Environmental Insights Explorer ו-Google Earth Engine.",
+      "source": "src1",
+      "quote": "Google is expected to incorporate the data in applications such as Environmental Insights Explorer, Google Earth Engine and",
+      "locator": "פסקה 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "בריזומטר הייתה אחת מ-21 חברות משבע מדינות שצוינו בקטגוריית המשאבים והסביבה של רשימת Cleantech Global Top 100 לשנת 2022.",
+      "source": "src2",
+      "quote": "BreezoMeter was one of 21 companies in seven countries cited in the resources and environment category.",
+      "locator": "פסקה 2; שם הרשימה בכותרת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "גם אשתו של קורבר סובלת מאסתמה.",
+      "source": "src3",
+      "quote": "It turns out that Korber’s wife also has asthma.",
+      "locator": "פסקה 8 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "ב-2012, כשהייתה בהיריון עם ילדם הראשון, רצו בני הזוג למצוא את המקום הבריא ביותר לגור בו.",
+      "source": "src3",
+      "quote": "In 2012, when she was pregnant with their first child, they wanted to find the healthiest place to live.",
+      "locator": "פסקה 8 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "קורבר, מהנדס סביבה, גילה לתדהמתו שהדיווחים המקומיים אינם מדויקים.",
+      "source": "src3",
+      "quote": "Korber, an environmental engineer, was shocked to learn that local reports weren’t accurate",
+      "locator": "פסקה 8 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "יחידות החיישנים לזיהום לא נתנו מספיק מידע.",
+      "source": "src3",
+      "quote": "and pollution sensor units didn’t provide enough information.",
+      "locator": "פסקה 8 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "קורבר ביקש עזרה מחברו הטוב, אמיל פישר, מהנדס תוכנה שאהב לפתור בעיות.",
+      "source": "src3",
+      "quote": "Korber asked for help from his best friend, Emil Fisher, a software engineer who loved solving problems,",
+      "locator": "פסקה 9 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "קורבר ביקש עזרה גם מזיו לאוטמן, שעבד בסוכנות להגנת הסביבה (כך בכתבה).",
+      "source": "src3",
+      "quote": "and Ziv Lautman, who worked at the Environmental Protection Agency.",
+      "locator": "פסקה 9 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "המשימה הראשונה של השלושה הייתה לפתח אלגוריתם שמחשב גורמים סביבתיים בכמה מקומות.",
+      "source": "src3",
+      "quote": "The three men’s first assignment was developing an algorithm to calculate environmental factors in several locations.",
+      "locator": "פסקה 9 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "כדי להקים את בריזומטר עזבו קורבר ופישר את עבודתם.",
+      "source": "src3",
+      "quote": "To start BreezoMeter, Korber and Fisher (who also suffers from asthma) quit their day jobs",
+      "locator": "פסקה 27 בגוף הכתבה (בספירה אחרת 37)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "ב-2004, לפני לימודיו בטכניון.",
+      "source": "src3",
+      "quote": "In 2004, before attending the Technion-Israel Institute of Technology,",
+      "locator": "פסקה 25 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "קורבר עבד כמאבטח במפעל כימיקלים.",
+      "source": "src3",
+      "quote": "he worked as a security guard at a chemical plant.",
+      "locator": "פסקה 25 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "האלגוריתמים ולמידת המכונה של בריזומטר מנתחים נתונים מלוויינים ומאלפי חיישנים (2021).",
+      "source": "src3",
+      "quote": "Today, BreezoMeter’s advanced algorithms and machine learning can analyze data from satellites and thousands of sensors,",
+      "locator": "פסקה 11 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "הניתוח כולל מידע על עשרות סוגי אבקנים ומזהמים, שריפות יער ופקקי תנועה.",
+      "source": "src3",
+      "quote": "incorporating information on dozens of different pollens and pollutants, wildfires, traffic jams",
+      "locator": "פסקה 11 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "בריזומטר השיקה לא מכבר מעקב חי אחרי שריפות יער, שנותן מידע לאנשים פרטיים ולעסקים.",
+      "source": "src3",
+      "quote": "BreezoMeter’s recently launched live wildfire tracker provides vital information for individuals and businesses.",
+      "locator": "פסקה 12 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "לפי הכתבה, עד שבריזומטר המציאה את מדד איכות האוויר שלה, BAQI, לא היה תקן עולמי למדידת איכות האוויר.",
+      "source": "src3",
+      "quote": "But until BreezoMeter invented its Air Quality Index, BAQI, there was no worldwide standard for measuring air quality.",
+      "locator": "פסקה 18 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "במדד BAQI אפס הוא הגרוע ביותר ו-100 הטוב ביותר.",
+      "source": "src3",
+      "quote": "The BAQI shows zero being the worst and 100 being the best.",
+      "locator": "פסקה 19 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "בריזומטר היא מקור המידע הקבוע של סירי על איכות האוויר.",
+      "source": "src3",
+      "quote": "Siri’s go-to source for information on air quality is BreezoMeter.",
+      "locator": "פסקה 6 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "חברות כמו בוש, דייסון ואסטרהזניקה משתמשות בתחזיות של בריזומטר כדי להתריע לאנשים על החמרה באיכות האוויר.",
+      "source": "src3",
+      "quote": "Companies like Bosch, Dyson and AstraZeneca now use BreezoMeter’s forecasts to alert people to worsening air quality.",
+      "locator": "פסקה 21 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "החברה חתמה לא מכבר על עסקה עם וולוו.",
+      "source": "src3",
+      "quote": "The company recently signed a deal with Volvo, known for its emphasis on car safety,",
+      "locator": "פסקה 23 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "לפי הכתבה, מחקרים מראים שתחזיות כאלה עזרו להפחית ב-57 אחוזים את מספר הביקורים הדחופים בבתי חולים.",
+      "source": "src3",
+      "quote": "Studies show that this forecasting has helped decrease the number of emergency hospital visits by 57 percent,",
+      "locator": "פסקה 22 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "עד נובמבר 2021 גייסה החברה 45 מיליון דולר והעסיקה 80 עובדים.",
+      "source": "src3",
+      "quote": "The company has raised $45 million to date and has 80 employees",
+      "locator": "פסקה 30 בגוף הכתבה (בספירה אחרת 40)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "האו\"ם מנה את החברה כאחת משש חברות היי-טק שמשנות את העולם לטובה.",
+      "source": "src3",
+      "quote": "The United Nations named the company one of six high-tech companies changing the world for the better.",
+      "locator": "פסקה 6 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "משרדי החברה נמצאים באזור נמל חיפה (2021).",
+      "source": "src3",
+      "quote": "Haifa Port area",
+      "locator": "פסקה 2 בגוף הכתבה (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "בחדר הישיבות של בריזומטר פותח קורבר מפה של קליפורניה, שבה בוערות לפחות שתי שריפות.",
+      "source": "src3",
+      "quote": "In BreezoMeter’s conference room, Korber opens a map of California where at least two wildfires are raging,",
+      "locator": "פסקה 16 בגוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "מייסדי בריזומטר הוזמנו לפגוש את נשיא ארצות הברית ברק אובמה בבית הלבן.",
+      "source": "src4",
+      "quote": "were invited to meet US President Barack Obama at the White House today,",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "הם הוזמנו יחד עם כ-100 יזמים צעירים נוספים.",
+      "source": "src4",
+      "quote": "along with about 100 other forward-thinking young entrepreneurs,",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "האירוע היה Global Emerging Entrepreneurs Event בבית הלבן, ביום שני, 11 במאי (2015).",
+      "source": "src4",
+      "quote": "Global Emerging Entrepreneurs Event at the White House on Monday, May 11th,",
+      "locator": "הודעת החברה המצוטטת בכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "בריזומטר הושקה בפברואר 2014 בידי צבי לאוטמן, רן קורבר, רויטל הנדלר ואמיל פישר.",
+      "source": "src4",
+      "quote": "BreezoMeter, launched by Zvi Lautman, Ran Korber, Revital Hendler and Emil Fisher in February last year,",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "בריזומטר משתמשת בניתוח נתוני עתק שאוסף נתוני איכות אוויר ומזג אוויר מאלפי מקורות (2015).",
+      "source": "src4",
+      "quote": "Using big-data analytics that allow for gathering air quality and weather data from thousands of sources",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "בעזרת אלגוריתמים ייחודיים בריזומטר עוקבת אחר רמת איכות האוויר ומפרשת אותה.",
+      "source": "src4",
+      "quote": "together with unique algorithms, BreezoMeter tracks and interprets the level of air quality,",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "המעקב מגיע עד רמת הרחוב.",
+      "source": "src4",
+      "quote": "right down to street level.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "לפי הודעת החברה, ההזמנה הגיעה ארבעה שבועות בלבד אחרי שהאו\"ם הכיר בבריזומטר.",
+      "source": "src4",
+      "quote": "We are very excited to tell you that only four weeks after the United Nations recognized BreezoMeter as a company that",
+      "locator": "הודעת החברה המצוטטת בכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "נתוני בריזומטר ישמשו את דייסון כדי לתת למשתמשים גישה חיה לנתוני איכות האוויר בחוץ, במכשירים הניידים שלהם (2016).",
+      "source": "src5",
+      "quote": "BreezoMeter’s data will be used to provide users with live access to outdoor air quality data on their mobile devices.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "בריזומטר נותנת את המידע עד 5 מטרים מהמיקום הנוכחי של המשתמש (2020).",
+      "source": "src6",
+      "quote": "BreezoMeter provides that info to within 5 meters of your current location.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "בריזומטר קיבלה מענק מתוכנית Horizon 2020 של האיחוד האירופי (2020).",
+      "source": "src6",
+      "quote": "The Red Herring award comes on the heels of BreezoMeter receiving an EU Horizon 2020 grant",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "המענק נועד לקדם מחקר על איכות האוויר בשיתוף מכון מקס פלנק למטאורולוגיה בהמבורג שבגרמניה.",
+      "source": "src6",
+      "quote": "to advance research into air quality in collaboration with Max Planck Institute for Meteorology in Hamburg, Germany.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "הסטארט-אפ הישראלי בריזומטר נכנס לרשימת 100 החברות האירופיות של Red Herring בפעם השנייה ברציפות (2020).",
+      "source": "src6",
+      "quote": "Israeli startup BreezoMeter has placed in Red Herring’s European Top 100 for the second year in a row",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "עד יוני 2020 גייסה החברה 12.5 מיליון דולר בסך הכול.",
+      "source": "src6",
+      "quote": "The company has raised a total of $12.5 million.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "נתוני איכות האוויר של בריזומטר זמינים במפות של אפל ובסירי אחרי עדכון iOS 14.3.",
+      "source": "src7",
+      "quote": "will be accessible both through Apple Maps and Siri following the recent iOS 14.3 update.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "הנתונים זמינים למקומות בארצות הברית, בבריטניה, בגרמניה, בהודו ובמקסיקו (ינואר 2021).",
+      "source": "src7",
+      "quote": "The hyperlocal air quality data is available for locations in the United States, Britain, Germany, India and Mexico,",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "המידע כולל מפת איכות אוויר, רמות מזהמים, רמות אבקנים ותחזית סביבתית.",
+      "source": "src7",
+      "quote": "The information includes an air quality map, pollutant levels, pollen levels, environmental forecast",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "כל המידע מדויק עד חמישה מטרים ממיקום המשתמש.",
+      "source": "src7",
+      "quote": "all whittled down to within five meters of users’ location.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "את הפוסט כתבו רן קורבר, מנהל ניהול מוצר בגוגל מאפס פלטפורם, ואמיל פישר, מנהל מחקר ופיתוח בגוגל מאפס פלטפורם.",
+      "source": "src8",
+      "quote": "Ran Korber (Product Management Director, Google Maps Platform) and Emil Fisher (Research & Development Director, Google Maps Platform)",
+      "locator": "שורת הכותבים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "מקורות הנתונים כוללים תחנות ניטור ממשלתיות, חיישנים, מודלים, נתונים מטאורולוגיים ולוויינים.",
+      "source": "src8",
+      "quote": "which include government monitoring stations, sensors, models, meteorological data, satellites,",
+      "locator": "גוף הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "מקורות הנתונים כוללים גם כיסוי קרקע ומידע על תנועה בזמן אמת.",
+      "source": "src8",
+      "quote": "land cover, and live traffic information.",
+      "locator": "גוף הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "הנתונים מכסים 100 מדינות ברזולוציה של עד 500 מטר (2023).",
+      "source": "src8",
+      "quote": "covering 100 countries up to a 500 meter (or 1650 feet) resolution.",
+      "locator": "גוף הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "מפני שאיכות האוויר נמדדת בעולם בסולמות שונים, גוגל מספקת מדד איכות אוויר אוניברסלי.",
+      "source": "src8",
+      "quote": "As air quality is often measured on different scales around the world, we provide a universal air quality index",
+      "locator": "גוף הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "המדד האוניברסלי נועד להשוואות גלובליות, ונכללים גם יותר מ-70 מדדים מקומיים.",
+      "source": "src8",
+      "quote": "to easily make global comparisons; additionally, over 70 local indexes are also included.",
+      "locator": "גוף הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "לקראת Google Cloud Next 2023 הציגה גוגל חבילה חדשה של ממשקי סביבה: אנרגיה סולארית, איכות אוויר ואבקנים.",
+      "source": "src9",
+      "quote": "Today ahead of Google Cloud Next '23, we introduced a new suite of Environment APIs: Solar, Air Quality, and Pollen.",
+      "locator": "פתיחת הפוסט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "ממשק האבקנים פועל ביותר מ-65 מדינות, עם תחזית של עד 5 ימים, 3 סוגי צמחים ו-15 מיני צמחים (2023).",
+      "source": "src9",
+      "quote": "in over 65 countries worldwide, supporting an up to 5-day forecast, 3 plant types, and 15 different plant species.",
+      "locator": "פרק ממשק האבקנים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "גוגל רכשה את הסטארט-אפ הישראלי בריזומטר, כפי שאישרה ל-CTech ביום שלישי, 20 בספטמבר 2022.",
+      "source": "src11",
+      "quote": "Google has acquired Israeli startup BreezoMeter, the tech giant confirmed to CTech on Tuesday.",
+      "locator": "פסקה 1; הכתבה מתוארכת 20.09.22",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "מחיר הרכישה לא פורסם, וכלכליסט מעריך אותו ב-200 עד 250 מיליון דולר.",
+      "source": "src11",
+      "quote": "The cost of the acquisition wasn't revealed but Calcalist estimates it to be between $200-250 million.",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "החברה נוסדה ב-2014 בידי מהנדס הסביבה רן קורבר, המנכ\"ל, ואמיל פישר, סמנכ\"ל הטכנולוגיות.",
+      "source": "src11",
+      "quote": "The company was co-founded in 2014 by environmental engineer CEO Ran Korber and CTO Emil Fisher.",
+      "locator": "פסקת המייסדים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "ביוני 2021 גייסה בריזומטר 30 מיליון דולר בסבב C, וסך הגיוסים שלה הגיע ל-45 מיליון דולר.",
+      "source": "src11",
+      "quote": "BreezoMeter raised a $30 million Series C funding round in June of 2021, taking its total funding to $45 million.",
+      "locator": "פסקת הגיוסים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "את הסבב הובילה פורטיסימו קפיטל.",
+      "source": "src11",
+      "quote": "The round was led by Fortissimo Capital.",
+      "locator": "פסקת הגיוסים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "אנטרה קפיטל תומכת בבריזומטר מאז הקמתה.",
+      "source": "src11",
+      "quote": "Entrée Capital, which has backed BreezoMeter since its founding together with existing investors",
+      "locator": "פסקת הגיוסים (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "חברות כמו אסטרהזניקה, בוש, דייסון, וריזון מדיה ולוריאל, ועוד מאות, משתמשות בממשקי זיהום האוויר, האבקנים והשריפות של בריזומטר (2022).",
+      "source": "src11",
+      "quote": "Companies, including AstraZeneca, Bosch, Dyson, Verizon Media, L'Oréal and hundreds of others, currently use BreezoMeter's Air Pollution, Pollen and Fire APIs",
+      "locator": "פסקת המוצרים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "גוגל רכשה את בריזומטר בספטמבר 2022 תמורת 225 מיליון דולר, לפי IVC.",
+      "source": "src12",
+      "quote": "which it acquired in September 2022 for $225 million, according to IVC.",
+      "locator": "פסקה 1 (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "גוגל השיקה שלושה ממשקי תכנות שמבוססים על פיתוחים של הסטארט-אפ הישראלי בריזומטר (29 באוגוסט 2023).",
+      "source": "src12",
+      "quote": "Google today launched three application programming interfaces (APIs) based on developments by Israeli startup BreezoMeter",
+      "locator": "פסקה 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "הממשקים נותנים מידע על איכות האוויר וחוזים את האבקנים הנפוצים לקבוצות שרגישות לאבקנים.",
+      "source": "src12",
+      "quote": "providing information on air quality, and predicting the most common pollens for pollen-sensitive groups.",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "אחרי הרכישה הפכו עובדי בריזומטר לחלק ממרכז הפיתוח של גוגל בחיפה.",
+      "source": "src12",
+      "quote": "After the acquisition, BreezoMeter's employees became part of Google's Haifa development center",
+      "locator": "פסקה 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "בריזומטר נוסדה ב-2014 בידי רן קורבר, אמיל פישר וזיו לאוטמן.",
+      "source": "src12",
+      "quote": "BreezoMeter was founded in 2014 by Ran Korber, Emil Fisher and Ziv Lautman.",
+      "locator": "פסקת הרקע",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "ב-2015 נבחרה החברה לאחד מעשרת הסטארט-אפים המבטיחים של גלובס.",
+      "source": "src12",
+      "quote": "In 2015, the company was chosen as one of \"Globes\" ten most promising startups.",
+      "locator": "פסקת הרקע",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "לפני הרכישה גייסה בריזומטר 42.55 מיליון דולר.",
+      "source": "src12",
+      "quote": "Prior to its acquisition, BrezoMeter raised $42.55 million",
+      "locator": "פסקת הרקע (השם מאוית כך בדף)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "המשקיעים היו אנטרה קפיטל, אקסס ונצ׳רס, פורטיסימו, ג׳אמפספיד ונצ׳רס ומשקיעים נוספים.",
+      "source": "src12",
+      "quote": "from Entrée Capital, Access Ventures, Fortissimo, Jumpspeed Ventures and other investors.",
+      "locator": "פסקת הרקע",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "החברה נוסדה ב-2014 בידי בוגרי הטכניון: המנכ\"ל רן קורבר, סמנכ\"ל השיווק זיו לאוטמן וסמנכ\"ל הטכנולוגיות אמיל פישר.",
+      "source": "src13",
+      "quote": "Cofounded in 2014 by Technion alumni CEO Ran Korber, CMO Ziv Lautman, and CTO Emil Fisher.",
+      "locator": "פסקה 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "אמיל פישר, ממייסדי בריזומטר, הוא בוגר מדעי המחשב בטכניון (2009), והחברה חוזה סכנות סביבתיות כמו זיהום אוויר.",
+      "source": "src14",
+      "quote": "Breezometer, founded by Emil Fisher, a CS graduate (2009), predicts environmental hazards such as air pollution,",
+      "locator": "גוף הידיעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "היזם הישראלי רן קורבר, יחד עם שותפו זיו לאוטמן, הוא מפתח בריזומטר.",
+      "source": "src15",
+      "quote": "Israeli entrepreneur Ran Korber, who along with partner Ziv Lautman is the developer of Breezometer.",
+      "locator": "פסקאות הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "האפליקציה הייתה בגרסת בטא פרטית בחודשים שקדמו לכתבה.",
+      "source": "src15",
+      "quote": "has been in private beta for the past several months",
+      "locator": "פסקאות הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "האפליקציה פתוחה עכשיו לציבור וזמינה בחינם למשתמשי אנדרואיד (25 בפברואר 2014).",
+      "source": "src15",
+      "quote": "now public and available for free for Android users.",
+      "locator": "פסקאות הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "קורבר: פיתחנו אותה כדי לברר איפה יהיה המקום הבטוח ביותר לאשתי ההרה.",
+      "source": "src15",
+      "quote": "We actually developed it in order figure out where the safest place would be for my pregnant wife.",
+      "locator": "ציטוט של קורבר בתחילת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "האלגוריתמים לוקחים מידע מתחנות ניטור זיהום ומסיקים ממנו על מקומות אחרים.",
+      "source": "src15",
+      "quote": "Our algorithms take information from pollution stations and extrapolate it",
+      "locator": "פרק אופן הפעולה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "ההסקה נעשית לפי כיוון הרוח, מהירותה וגורמים נוספים.",
+      "source": "src15",
+      "quote": "based on wind direction, speed, and other factors",
+      "locator": "פרק אופן הפעולה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "האפליקציה עשויה לקחת נתונים משלוש או ארבע תחנות קרובות.",
+      "source": "src15",
+      "quote": "the app may take data from three or four nearby stations",
+      "locator": "פרק אופן הפעולה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "התחנות הותקנו ברחבי הארץ בידי המשרד להגנת הסביבה.",
+      "source": "src15",
+      "quote": "installed throughout the country by the Ministry of Environmental Protection.",
+      "locator": "פסקת מקורות הנתונים (קטע)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "לטענת קורבר, הקריאה המקומית מדויקת ב-99 אחוזים.",
+      "source": "src15",
+      "quote": "is 99% accurate.",
+      "locator": "פרק אופן הפעולה (קטע מטענת קורבר)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "החברה זכתה בכמה תחרויות טכנולוגיה בישראל, ובהן תחרות שנערכה בטכניון בנובמבר הקודם (נובמבר 2013).",
+      "source": "src15",
+      "quote": "won several technology contests in Israel, including one held last November at the Technion.",
+      "locator": "פסקת המימון וההכרה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "בריזומטר קיבלה כמה השקעות מאנג׳לים (עד פברואר 2014).",
+      "source": "src15",
+      "quote": "Breezometer has gotten several angel investments.",
+      "locator": "פסקת המימון וההכרה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "קורבר: הצעד הראשון שלנו מחוץ לישראל יהיה בקליפורניה.",
+      "source": "src15",
+      "quote": "Our first foray out of Israel will be in California",
+      "locator": "פסקת התוכניות העסקיות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "בריזומטר התחילה את דרכה במאיץ SifTech בירושלים.",
+      "source": "src16",
+      "quote": "BreezoMeter got its start as part of Jerusalem’s SifTech accelerator, which has been receiving a big push",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "בריזומטר הופכת את הנתונים המסובכים לתמונה ידידותית של חדק פיל.",
+      "source": "src16",
+      "quote": "BreezoMeter converts the complex figures into a user-friendly visual of an elephant’s trunk,",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "בהתחלה עבדה האפליקציה רק בישראל, שבה 300 תחנות ניטור, ולא מכבר הושקה גם בארצות הברית (2015).",
+      "source": "src16",
+      "quote": "The app initially worked only in Israel, where there are 300 monitoring stations, but has recently been launched in the US",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "בסטארט-אפ הקטן עובדים ארבעה מהנדסים, ולצידם המייסדים לאוטמן, קורבר וסמנכ\"ל הטכנולוגיות אמיל פישר (2015).",
+      "source": "src16",
+      "quote": "This small startup – with four engineers plus founders Lautman, Korber and CTO Emil Fisher – has big plans.",
+      "locator": "גוף הדף",
+      "status": "confirmed"
+    },
+    {
+      "id": "c90",
+      "text": "אשתו של קורבר הייתה בהיריון וסבלה מאסתמה, ולכן היה חשוב למצוא מקום שבו האוויר נקי.",
+      "source": "src16",
+      "quote": "His wife was pregnant and suffered from asthma, so it was a priority to find a place where the air was clear.",
+      "locator": "פסקת המקור",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "ISRAEL21c, כתבה: Google acquires air quality insights company BreezoMeter",
+      "url": "https://archive.israel21c.org/?p=123042",
+      "kind": "news",
+      "date": "2022-09-22"
+    },
+    {
+      "id": "src2",
+      "label": "ISRAEL21c, כתבה: 3 Israeli companies make the Cleantech Global Top 100",
+      "url": "https://archive.israel21c.org/3-israeli-companies-make-the-cleantech-global-top-100/",
+      "kind": "news",
+      "date": "2022-02-24"
+    },
+    {
+      "id": "src3",
+      "label": "ISRAEL21c, כתבת פרופיל: How a search for clean air turned into the world’s favorite pollution app",
+      "url": "https://archive.israel21c.org/how-a-search-for-clean-air-turned-into-the-worlds-favorite-pollution-app/",
+      "kind": "news",
+      "date": "2021-11-01"
+    },
+    {
+      "id": "src4",
+      "label": "ISRAEL21c, כתבה: Israel’s BreezoMeter invited to White House",
+      "url": "https://archive.israel21c.org/israels-breezometer-invited-to-white-house/",
+      "kind": "news",
+      "date": "2015-05-11"
+    },
+    {
+      "id": "src5",
+      "label": "ISRAEL21c, כתבה: BreezoMeter partners with Dyson",
+      "url": "https://archive.israel21c.org/breezometer-partners-with-dyson/",
+      "kind": "news",
+      "date": "2016-04-05"
+    },
+    {
+      "id": "src6",
+      "label": "ISRAEL21c, כתבה: BreezoMeter wins Red Herring Award, EU research grant",
+      "url": "https://archive.israel21c.org/breezometer-wins-red-herring-award-eu-research-grant/",
+      "kind": "news",
+      "date": "2020-06-23"
+    },
+    {
+      "id": "src7",
+      "label": "ISRAEL21c, כתבה: You can now check your phone for hyperlocal air quality",
+      "url": "https://archive.israel21c.org/you-can-now-check-your-phone-for-hyperlocal-air-quality/",
+      "kind": "news",
+      "date": "2021-01-03"
+    },
+    {
+      "id": "src8",
+      "label": "Google Maps Platform, בלוג החברה: Introducing the Air Quality API: Promoting resilience to a changing climate",
+      "url": "https://mapsplatform.google.com/resources/blog/introducing-air-quality-api-promoting-resilience-changing-climate/",
+      "kind": "company",
+      "date": "2023"
+    },
+    {
+      "id": "src9",
+      "label": "Google Maps Platform, בלוג החברה: Going beyond the map: Introducing Environment APIs",
+      "url": "https://mapsplatform.google.com/resources/blog/going-beyond-map-introducing-environment-apis/",
+      "kind": "company",
+      "date": "2023-08-28"
+    },
+    {
+      "id": "src11",
+      "label": "כלכליסט (CTech), כתבה: Google acquires Israeli climatech startup BreezoMeter for over $200 million",
+      "url": "https://www.calcalistech.com/ctechnews/article/sycbrdpbi",
+      "kind": "news",
+      "date": "2022-09-20"
+    },
+    {
+      "id": "src12",
+      "label": "גלובס, כתבה: Google launches applications based on BreezoMeter acquisition",
+      "url": "https://en.globes.co.il/en/article-google-launches-applications-based-on-breezometer-acquisition-1001456420",
+      "kind": "news",
+      "date": "2023-08-29"
+    },
+    {
+      "id": "src13",
+      "label": "American Technion Society, ארגון הידידים של הטכניון בארצות הברית, דף באתר הארגון: Google Acquires Israeli Startup BreezoMeter",
+      "url": "https://ats.org/our-impact/google-acquires-israeli-startup-breezometer/",
+      "kind": "official",
+      "date": "2022-10-06"
+    },
+    {
+      "id": "src14",
+      "label": "הטכניון, הפקולטה למדעי המחשב, ידיעה באתר הפקולטה: Google Acquires the Israeli Climate Company Brizometer",
+      "url": "https://cs.technion.ac.il/news/view-new.php?nwid=1335",
+      "kind": "academic",
+      "date": "2022-09-20"
+    },
+    {
+      "id": "src15",
+      "label": "The Times of Israel, כתבה: Breezometer gives you the personal dirt on dirty air",
+      "url": "https://www.timesofisrael.com/breezometer-gives-you-the-dirt-on-dirty-air/",
+      "kind": "news",
+      "date": "2014-02-25"
+    },
+    {
+      "id": "src16",
+      "label": "משרד החוץ, אתר Innovative Israel: New app monitors air pollution",
+      "url": "https://embassies.gov.il/MFA/InnovativeIsrael/ScienceTech/Pages/New-app-monitors-air-pollution-1-June-2015.aspx",
+      "kind": "official",
+      "date": "2015-06-01"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=DJX-cnQZZKI",
+      "youtube_id": "DJX-cnQZZKI",
+      "source_page": "https://www.youtube.com/watch?v=DJX-cnQZZKI",
+      "source_name": "YouTube",
+      "credit": "BreezoMeter | Now part of Google",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון הסבר של בריזומטר על טכנולוגיית איכות האוויר הייחודית של החברה, מתוך ערוץ היוטיוב של החברה עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=fjjoKluoOXU",
+      "youtube_id": "fjjoKluoOXU",
+      "source_page": "https://www.youtube.com/watch?v=fjjoKluoOXU",
+      "source_name": "YouTube",
+      "credit": "BreezoMeter | Now part of Google",
+      "hosting": "embed",
+      "illustrates": [
+        "s5"
+      ],
+      "spoken": "en",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "caption": "סרטון של בריזומטר על השאלה עד כמה מדויק מדד איכות האוויר של החברה, מתוך ערוץ היוטיוב של החברה עצמה.",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 90,
+      "w1_fixed": 3
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 3,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "breezometer-street-level-air-quality",
+    "lead_id": "L0093",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Haifa-based BreezoMeter, founded in 2014, developed a system that collects environmental data from 11 million sources around ...",
+      "url": "https://archive.israel21c.org/?p=123042"
+    }
+  }
+}

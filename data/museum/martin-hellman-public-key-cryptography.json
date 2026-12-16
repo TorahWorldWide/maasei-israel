@@ -1,0 +1,1704 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "martin-hellman-public-key-cryptography",
+  "deed": "מרטין הלמן המציא יחד עם ויטפילד דיפי וראלף מרקל את ההצפנה במפתח ציבורי, ועם דיפי פרסם את שיטת החלפת המפתחות שנושאת את שמם, שלדעת הלמן צריך לקרוא לה דיפי-הלמן-מרקל.",
+  "canonical_type": "team-invention",
+  "year": "1976",
+  "title": "מרטין הלמן המציא עם ויטפילד דיפי וראלף מרקל את ההצפנה במפתח ציבורי, שמאבטחת את האינטרנט",
+  "trailer": [
+    {
+      "text": "בסתיו 1974 נקבעה בסטנפורד פגישה של חצי שעה בין מרטין הלמן לוויטפילד דיפי, והיא נגמרה ב-11 או ב-11:30 בלילה.",
+      "claims": [
+        "c20",
+        "c22"
+      ]
+    },
+    {
+      "text": "עמיתיו של הלמן אמרו לו שהוא משוגע לעסוק בהצפנה.",
+      "claims": [
+        "c15"
+      ]
+    },
+    {
+      "text": "ב-1976 פרסמו השניים מאמר שנפתח במשפט: אנו עומדים היום על סף מהפכה בהצפנה.",
+      "claims": [
+        "c39",
+        "c41"
+      ]
+    },
+    {
+      "text": "הם הראו איך להצפין בלי לשלוח קודם מפתח סודי בשליח, וראלף מרקל הגיע לרעיון דומה בנפרד.",
+      "claims": [
+        "c29",
+        "c42",
+        "c47",
+        "c48"
+      ]
+    },
+    {
+      "text": "מכתב למוציאים לאור הזהיר שהמחברים עלולים לשבת בכלא, והלמן הציג בעצמו את מאמרי תלמידיו כשכל אחד מהם עומד לצידו.",
+      "claims": [
+        "c55",
+        "c61",
+        "c62",
+        "c63"
+      ]
+    },
+    {
+      "text": "לפי אוניברסיטת סטנפורד, ב-2016 השתמשו מיליארדי בני אדם בפרוטוקול דיפי-הלמן מדי יום.",
+      "claims": [
+        "c74"
+      ]
+    },
+    {
+      "text": "הלמן עצמו טוען שצריך לקרוא לו דיפי-הלמן-מרקל.",
+      "claims": [
+        "c49"
+      ]
+    }
+  ],
+  "hero_media": [
+    "m1"
+  ],
+  "glance": [
+    {
+      "label": "נולד",
+      "value": "אוקטובר 1945, ניו יורק",
+      "claims": [
+        "c1"
+      ]
+    },
+    {
+      "label": "השותפים",
+      "value": "ויטפילד דיפי; ראלף מרקל הגיע לרעיון בנפרד",
+      "claims": [
+        "c26",
+        "c47"
+      ]
+    },
+    {
+      "label": "המאמר",
+      "value": "כיוונים חדשים בהצפנה, נובמבר 1976",
+      "claims": [
+        "c38",
+        "c39"
+      ]
+    },
+    {
+      "label": "הפטנט",
+      "value": "אפריל 1980, עם דיפי ומרקל",
+      "claims": [
+        "c51"
+      ]
+    },
+    {
+      "label": "פרס טיורינג",
+      "value": "יחד עם דיפי, מיליון דולר",
+      "claims": [
+        "c-fix-2",
+        "c81"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "ילד יהודי בשכונה אירית",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "מרטין הלמן נולד באוקטובר 1945 בניו יורק.",
+            "claims": [
+              "c1"
+            ]
+          },
+          {
+            "text": "הודעה של אוניברסיטת סטנפורד מ-1995 מתארת אותו כילד יהודי שגדל בשכונה אירית קתולית בברונקס.",
+            "claims": [
+              "c2"
+            ]
+          },
+          {
+            "text": "בריאיון ל-ACM ב-2017 אמר הלמן על מוצא משפחת אביו: כשהצאר שולט ואתה יהודי, זו רוסיה.",
+            "claims": [
+              "c3"
+            ]
+          },
+          {
+            "text": "אביו נולד בארצות הברית ב-1908, ומשפחת אמו הגיעה מעט אחר כך, בערך ב-1910, לפני מלחמת העולם הראשונה.",
+            "claims": [
+              "c4",
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "על אמו סיפר שהיה לה קשה, וליהודים קשה יותר, לקבל משרת הוראה.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "הודעת סטנפורד מוסיפה שהוא יהודי מבחינה תרבותית, ושהוא מתרחק מהדת היהודית האורתודוקסית.",
+            "claims": [
+              "c7"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "מהנדס שעבד לבד",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-1966 קיבל הלמן תואר ראשון בהנדסת חשמל מאוניברסיטת ניו יורק, ובסטנפורד קיבל תואר שני ב-1967 ודוקטורט ב-1969.",
+            "claims": [
+              "c8",
+              "c9"
+            ]
+          },
+          {
+            "text": "אחרי הדוקטורט עבד במרכז המחקר תומס ג'. ווטסון של IBM ביורקטאון הייטס.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "ב-1971, אחרי תקופה ב-MIT, הצטרף לסגל הנדסת החשמל בסטנפורד.",
+            "claims": [
+              "c11"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הוא למד עוד על הצפנה בהרצאה של דייוויד קאהן, ופיטר אליאס נתן לו עותק של מאמר לא מוכר של קלוד שאנון מ-1949.",
+            "claims": [
+              "c12",
+              "c13"
+            ]
+          },
+          {
+            "text": "לדבריו, הוא עבד על הצפנה בוואקום, כשכל עמיתיו מנסים להניא אותו.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "בריאיון למוזיאון להיסטוריה של המחשב ב-2011 אמר שעמיתיו אמרו לו פה אחד שהוא משוגע לעסוק בהצפנה.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "הם שאלו איך ימציא משהו שה-NSA, הסוכנות האמריקאית לביטחון לאומי, לא יודע כבר, והזהירו שאם יגיע למשהו טוב, יסווגו אותו.",
+            "claims": [
+              "c16",
+              "c17"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "חצי שעה שנמשכה עד הלילה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ויטפילד דיפי נולד ב-1944 בוושינגטון.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "ב-1973 וב-1974 הוא נסע הרבה כדי להיפגש עם מדענים אחרים.",
+            "claims": [
+              "c19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "בסתיו 1974 נקבעה בסטנפורד פגישה של חצי שעה, בשעות אחר הצהריים המוקדמות, בין דיפי להלמן.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "היא הפכה לשיחה של אחר צהריים שלם, ואחריה ארוחת ערב.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "הלמן זוכר שהפגישה נגמרה ב-11 או ב-11:30 בלילה.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "הוא תיאר אותה כמפגש מוחות, וכהתגלות קלה של מציאת נפש תאומה אינטלקטואלית.",
+            "claims": [
+              "c23",
+              "c24"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "דיפי השיג משרה בסטנפורד שתמכה במחקר ההצפנה שלו, וכתבה של סטנפורד מ-2016 מתארת אותו כחוקר במשרה חלקית באוניברסיטה בזמן ההמצאה.",
+            "claims": [
+              "c25",
+              "c26"
+            ]
+          },
+          {
+            "text": "את התואר בסטנפורד הוא לא סיים.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1"
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "שני מפתחות במקום אחד",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "בהצפנה המסורתית אותו מפתח משמש גם להצפנת ההודעה וגם לפענוחה.",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "בשיטה החדשה רק המפתח הציבורי צריך לעבור בין הצדדים, ולכן אין עוד צורך בשליחים.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי הלמן, הרעיון נולד ב-1975, אבל הוא כבר אינו זוכר את התאריך המדויק.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "לדבריו, בדיעבד המעבר מצופן עם דלת סתרים להצפנה במפתח ציבורי הוא צעד קטן מאוד.",
+            "claims": [
+              "c31"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "במערכת מפתח ציבורי ההצפנה והפענוח נעשים בשני מפתחות נפרדים.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "כל אדם מחזיק זוג מפתחות משלו, מפתח ציבורי ומפתח פרטי.",
+            "claims": [
+              "c33"
+            ]
+          },
+          {
+            "text": "השיטה נשענת על פונקציות שקל הרבה יותר לחשב בכיוון אחד מאשר להפוך.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "המאמר הציע גם חתימות דיגיטליות, שמאמתות שהודעה לא זויפה ולא שונתה.",
+            "claims": [
+              "c35"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m2"
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "על סף מהפכה",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "כתב היד של המאמר כיוונים חדשים בהצפנה התקבל ב-3 ביוני 1976, ובאותו חודש הוצג בכנס של IEEE לתורת האינפורמציה.",
+            "claims": [
+              "c36",
+              "c37",
+              "c38"
+            ]
+          },
+          {
+            "text": "בנובמבר 1976 פורסם כמאמר מוזמן בכתב העת של IEEE לתורת האינפורמציה.",
+            "claims": [
+              "c39"
+            ]
+          },
+          {
+            "text": "העבודה נתמכה בחלקה בידי הקרן הלאומית למדע של ארצות הברית.",
+            "claims": [
+              "c40"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "המשפט הראשון במאמר היה: אנו עומדים היום על סף מהפכה בהצפנה.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "בתקציר כתבו שהמערכות החדשות מצמצמות את הצורך בערוצים מאובטחים להפצת מפתחות, ומספקות מקבילה לחתימה בכתב.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "לפי אתר פרס טיורינג, דיפי והלמן הגו והסבירו במאמר מערכת שלמה של הצפנה במפתח ציבורי, עם אימות הודעות.",
+            "claims": [
+              "c43"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הם פיתחו גם שיטה מעשית להפצת מפתחות ציבוריים, שנקראת היום החלפת מפתחות דיפי-הלמן.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "השיטה נשענת על הקושי, כפי שהוא נראה, לחשב לוגריתמים מעל שדה סופי.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "במאמר עצמו כתבו שמרקל חקר באופן עצמאי את בעיית הפצת המפתחות בערוץ לא מאובטח.",
+            "claims": [
+              "c46"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2"
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "ראלף מרקל, השם השלישי",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "לפי אתר פרס טיורינג, ראלף מרקל פיתח באופן עצמאי את רעיון הפצת המפתח הציבורי.",
+            "claims": [
+              "c47"
+            ]
+          },
+          {
+            "text": "הלמן אמר ב-2011 שמרקל הגיע לרעיון בנפרד מהם, בדרך מעט שונה.",
+            "claims": [
+              "c48"
+            ]
+          },
+          {
+            "text": "הוא גם טען שאם כבר שמים שמות, צריך לקרוא לשיטה החלפת מפתחות דיפי-הלמן-מרקל.",
+            "claims": [
+              "c49"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "מרקל השלים את הדוקטורט שלו בהנחיית הלמן ב-1979.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "בפטנט על הצפנה במפתח ציבורי, מאפריל 1980, רשומים הלמן, דיפי ומרקל.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "לפי תקציר הפטנט, המערכת משדרת הודעה מוצפנת שבטוחה מבחינה חישובית דרך ערוץ תקשורת לא מאובטח.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "הלמן כותב שהוא, ויט דיפי וראלף מרקל, ואחריהם רון ריבסט, עדי שמיר ולן אדלמן מ-MIT, התחילו לפרסם מאמרים שה-NSA הייתה מסווגת כסודיים ביותר.",
+            "claims": [
+              "c53"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "מכתב מאיים, וכנס בקורנל",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "לפי כתבת סטנפורד, המאמר הדהים את הקהילה האקדמית ואת קהילת המודיעין.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "לפי תקנות הסחר הבינלאומי בנשק של ארצות הברית, ITAR, ספרות טכנית על הצפנה נחשבה אז כלי מלחמה.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "לפי אותה כתבה, עובד של ה-NSA שלח מכתב למוציאים לאור והזהיר שהמחברים עלולים להיענש במאסר.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "הלמן מספר שהכותב שלח את המכתב ל-IEEE מכתובת ביתו במרילנד, והזהיר שאפשר להיכנס לכלא לחמש או עשר שנים.",
+            "claims": [
+              "c56",
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "בסטנפורד אמרו להלמן שהאוניברסיטה לא יכולה ללכת לכלא במקומו, ואפילו לא לשלם קנס.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "הוא סיפר לסטודנטים את מה שאמר לו ג'ון שוורץ, והוריהם דאגו מאוד וגברו עליהם.",
+            "claims": [
+              "c59",
+              "c60"
+            ]
+          },
+          {
+            "text": "ב-1977 הציג הלמן בעצמו שני מאמרים בכנס באוניברסיטת קורנל, במקום הסטודנטים, ראלף מרקל וסטיב פוליג.",
+            "claims": [
+              "c61",
+              "c62"
+            ]
+          },
+          {
+            "text": "כל סטודנט עמד ממש לידו, וכולם ידעו מה קורה.",
+            "claims": [
+              "c63"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הלמן תמך בתוקף בזכותם של חוקרי הצפנה לפרסם את עבודתם בגלוי.",
+            "claims": [
+              "c64"
+            ]
+          },
+          {
+            "text": "בסופו של דבר, לפי כתבת סטנפורד, ה-NSA לא הצליח להגביל את התפשטות רעיונותיהם.",
+            "claims": [
+              "c65"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "בבריטניה, מאחורי דלת מסווגת",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "לפי הדף של GCHQ הבריטית על ג'יימס אליס, הוא הגה את האפשרות של הצפנה לא סודית, שנקראת היום הצפנה במפתח ציבורי.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "לפי אותו דף, אליס פיתח יחד עם עמיתו ב-GCHQ קליפורד קוקס את מה שנודע כאלגוריתם RSA, והמתמטיקאי של GCHQ מלקולם ויליאמסון היה חלוץ של תהליך להחלפת מפתחות.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "התגלית הזאת של GCHQ, מ-1973, נשארה מסווגת זמן רב.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "אליס מת חודש לפני ההכרזה הפומבית על ההישג של GCHQ.",
+            "claims": [
+              "c69"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "הלמן כותב ש-GCHQ טענה שהמציאה את ההצפנה במפתח ציבורי כמה שנים לפני דיפי ולפניו.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "עמדתו היא שהקרדיט הולך למי שמפרסם ראשון, ולא למי שמגלה ראשון ושומר את העבודה בסוד.",
+            "claims": [
+              "c71"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "מיליארדים, בכל יום",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "ב-1977 שוחרר לראשונה אלגוריתם RSA, של רון ריבסט, עדי שמיר ולן אדלמן.",
+            "claims": [
+              "c72",
+              "c53"
+            ]
+          },
+          {
+            "text": "לפי היכל התהילה הלאומי של הממציאים בארצות הברית, ההצפנה במפתח ציבורי מספקת אבטחה באינטרנט, שבלעדיה אינו מאובטח כמעט כלל, ולכן היא חיונית לתחומים כמו מסחר אלקטרוני.",
+            "claims": [
+              "c73"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי כתבת סטנפורד מ-2016, מיליארדי בני אדם בכל העולם משתמשים בפרוטוקול דיפי-הלמן מדי יום (נכון ל-2016).",
+            "claims": [
+              "c74"
+            ]
+          },
+          {
+            "text": "לפי אותה כתבה, העבודה הזאת היא מה שמאפשר לדפדפן לדעת שהבנק הוא באמת מי שהוא טוען שהוא.",
+            "claims": [
+              "c75"
+            ]
+          },
+          {
+            "text": "באותה כתבה נכתב שההמצאה מ-1976 נחשבת בעיני רבים להולדת ההצפנה המודרנית.",
+            "claims": [
+              "c76"
+            ]
+          },
+          {
+            "text": "דיפי אמר שם שההצפנה היא טכניקת האבטחה היחידה שאי אפשר בלעדיה.",
+            "claims": [
+              "c77"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m3"
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "פרס טיורינג, ומה שבא אחריו",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "דיפי והלמן זכו יחד בפרס טיורינג של ACM לשנת 2015, שמכונה לעיתים קרובות פרס נובל של המחשוב.",
+            "claims": [
+              "c-fix-2",
+              "c79"
+            ]
+          },
+          {
+            "text": "הפרס ניתן להם על המצאה והפצה של הצפנה אסימטרית במפתח ציבורי, כולל השימוש בה לחתימות דיגיטליות, ושל שיטה מעשית להחלפת מפתחות.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "לפי הודעת סטנפורד מ-2016, הפרס כלל פרס כספי של מיליון דולר במימון גוגל.",
+            "claims": [
+              "c81"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "קודם לכן, ב-2002, נבחר הלמן לאקדמיה הלאומית להנדסה של ארצות הברית, על תרומתו לתיאוריה ולמעשה של ההצפנה.",
+            "claims": [
+              "c82",
+              "c83"
+            ]
+          },
+          {
+            "text": "ב-2010 קיבל, יחד עם דיפי ומרקל, את מדליית המינג של IEEE על המצאת ההצפנה במפתח ציבורי ועל השימוש בה לתקשורת מאובטחת.",
+            "claims": [
+              "c84",
+              "c-fix-1"
+            ]
+          },
+          {
+            "text": "היכל התהילה הלאומי של הממציאים מתאר את ההצפנה במפתח ציבורי, שפיתחו ב-1976 דיפי, הלמן ומרקל, כשיטה חדשה וחדשנית לאבטחת תקשורת אלקטרונית.",
+            "claims": [
+              "c85"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "לפי דף הפרופיל שלו בסטנפורד, הלמן הוא פרופסור אמריטוס להנדסת חשמל.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "בשנים המאוחרות עסק בהכנסת מסגרת של הערכת סיכונים להרתעה הגרעינית.",
+            "claims": [
+              "c87"
+            ]
+          },
+          {
+            "text": "עם אשתו כתב ספר על זוגיות, ששמו מפה חדשה לזוגיות: יצירת אהבה אמיתית בבית ושלום על פני כדור הארץ.",
+            "claims": [
+              "c88"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "מתי נולד הרעיון, ומתי הוצג לראשונה?",
+      "versions": [
+        {
+          "says": "הלמן, בריאיון 2011: הרעיון נולד ב-1975, בלי תאריך מדויק",
+          "claims": [
+            "c30"
+          ]
+        },
+        {
+          "says": "המאמר ואתר פרס טיורינג על הלמן: כתב היד התקבל ב-3 ביוני 1976 והוצג בכנס ביוני 1976",
+          "claims": [
+            "c36",
+            "c37"
+          ]
+        },
+        {
+          "says": "אתר פרס טיורינג על דיפי: מזכיר מאמר שהוצג ב-1975 ופורסם בשנה שאחריה, בלי ששמו מופיע בקטע שציטטנו",
+          "claims": [
+            "c89"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "מי שלח את מכתב האזהרה?",
+      "versions": [
+        {
+          "says": "כתבת סטנפורד מ-2016: עובד של ה-NSA, שכתב למוציאים לאור",
+          "claims": [
+            "c55"
+          ]
+        },
+        {
+          "says": "הלמן, 2011: אדם שכתב ל-IEEE מכתובת ביתו במרילנד",
+          "claims": [
+            "c56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "מי המציא ראשון את ההצפנה במפתח ציבורי?",
+      "versions": [
+        {
+          "says": "GCHQ: ג'יימס אליס הגה הצפנה לא סודית ופיתח עם קליפורד קוקס את מה שנודע כ-RSA, והתגלית מ-1973 נשארה מסווגת זמן רב",
+          "claims": [
+            "c66",
+            "c68",
+            "c67"
+          ]
+        },
+        {
+          "says": "הלמן: GCHQ טענה שקדמה להם בכמה שנים, אבל הקרדיט הולך למי שמפרסם ראשון",
+          "claims": [
+            "c70",
+            "c71"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "לא מצאנו את התאריך המדויק שבו נולד הרעיון; הלמן עצמו אומר שאיבד אותו וזוכר רק שזה היה ב-1975.",
+      "claims": [
+        "c30"
+      ]
+    },
+    {
+      "text": "לא מצאנו במקורות שקראנו את שמו של כותב מכתב האזהרה.",
+      "claims": [
+        "c56"
+      ]
+    },
+    {
+      "text": "לא מצאנו מה עשה הלמן בחלקו בפרס של מיליון הדולר.",
+      "claims": [
+        "c81"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "הלמן נולד באוקטובר 1945 בניו יורק.",
+      "source": "src3",
+      "quote": "October 1945 in New York, New York, USA",
+      "locator": "header, birth line",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "הלמן נולד ב-1945, ילד יהודי בשכונה אירית קתולית בברונקס.",
+      "source": "src1",
+      "quote": "Hellman was born in 1945, a Jewish boy in an Irish Catholic neighborhood in the Bronx.",
+      "locator": "body, biography paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "הלמן על מוצא משפחת אביו: כשהצאר שולט ואתה יהודי, זו רוסיה.",
+      "source": "src2",
+      "quote": "But when the czar's in charge and you're Jewish, it's \"Russia.\"",
+      "locator": "early section on family background",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "אביו של הלמן נולד בארצות הברית ב-1908.",
+      "source": "src2",
+      "quote": "My father was born in this country in 1908.",
+      "locator": "family background section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "משפחת אמו הגיעה מעט אחר כך, אולי ב-1910, לפני מלחמת העולם הראשונה.",
+      "source": "src2",
+      "quote": "My mother's family came a little bit later, maybe 1910, something like that, before World War I",
+      "locator": "family background section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "על אמו: היה קשה, קשה יותר ליהודים, לקבל משרות הוראה.",
+      "source": "src2",
+      "quote": "It was hard, harder for Jews to get teaching positions.",
+      "locator": "section on his mother",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "הלמן יהודי מבחינה תרבותית, ואמר שהוא מתרחק מהדת היהודית האורתודוקסית.",
+      "source": "src1",
+      "quote": "Although he is culturally Jewish, Hellman said he distances himself from orthodox Jewish religion.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "הלמן קיבל תואר ראשון בהנדסת חשמל מאוניברסיטת ניו יורק ב-1966.",
+      "source": "src3",
+      "quote": "earned a Bachelor's degree in Electrical Engineering from New York University in 1966.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "בסטנפורד קיבל תואר שני ב-1967 ודוקטורט ב-1969.",
+      "source": "src3",
+      "quote": "where he earned his Master's degree in 1967 and his Ph.D. in 1969.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "אחרי הדוקטורט התחיל לעבוד במרכז המחקר תומס ג'. ווטסון של IBM ביורקטאון הייטס.",
+      "source": "src3",
+      "quote": "he began work at IBM's Thomas J. Watson Research Center in Yorktown Heights, New York",
+      "locator": "biography, para 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "ב-1971 עזב את MIT והצטרף לסגל הנדסת החשמל בסטנפורד.",
+      "source": "src3",
+      "quote": "Hellman left MIT in 1971 to join the faculty in Electrical Engineering at Stanford.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "הלמן למד עוד על הצפנה בהרצאה של דייוויד קאהן.",
+      "source": "src3",
+      "quote": "Hellman learned more about cryptography during a talk by David Kahn",
+      "locator": "biography, early crypto interest",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "פיטר אליאס נתן להלמן עותק של מאמר לא מוכר של קלוד שאנון מ-1949.",
+      "source": "src7",
+      "quote": "Peter Elias gave me a copy of Claude Shannon's little-known 1949 paper",
+      "locator": "influences paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "הלמן עבד על הצפנה בוואקום, עם ריפוי ידיים מכל עמיתיו.",
+      "source": "src3",
+      "quote": "working in a vacuum with discouragement from all my colleagues.",
+      "locator": "biography, crypto section (Hellman quoted)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "עמיתיו של הלמן אמרו לו פה אחד שהוא משוגע לעסוק בהצפנה.",
+      "source": "src6",
+      "quote": "My colleagues uniformly told me I was crazy to work in cryptography.",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "עמיתים שאלו את הלמן איך ימציא משהו שה-NSA לא יודע כבר.",
+      "source": "src4",
+      "quote": "How are you going to come up with something they don’t already know?",
+      "locator": "body (Hellman recalling colleagues' discouragement)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "עמיתים הזהירו שאם יעשה משהו טוב, יסווגו אותו.",
+      "source": "src7",
+      "quote": "if I did anything good, they would classify it.",
+      "locator": "colleagues' warnings paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "ויטפילד דיפי נולד ב-1944 בוושינגטון.",
+      "source": "src12",
+      "quote": "was born in 1944 in Washington, D.C.",
+      "locator": "biography, para 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "דיפי נסע הרבה ב-1973 וב-1974 כדי להיפגש עם מדענים אחרים.",
+      "source": "src12",
+      "quote": "his frequent travels in 1973 and 1974 to meet with other scientists",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "בסתיו 1974 נקבעה בסטנפורד פגישה של חצי שעה, בשעות אחר הצהריים המוקדמות, בין דיפי להלמן.",
+      "source": "src3",
+      "quote": "A planned half-hour early afternoon meeting in the fall of 1974 at Stanford between Diffie and Hellman",
+      "locator": "biography, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "הפגישה הפכה לשיחה של אחר צהריים שלם ואחריה ארוחת ערב.",
+      "source": "src3",
+      "quote": "an afternoon-long discussion followed by dinner",
+      "locator": "biography, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "הלמן קבע עם דיפי פגישה של חצי שעה, שנגמרה ב-11 או ב-11:30 בלילה.",
+      "source": "src6",
+      "quote": "I set up a half hour meeting with him that ended up ending at 11:00 or 11:30 that night.",
+      "locator": "transcript, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "הלמן תיאר את הפגישה כמפגש מוחות.",
+      "source": "src6",
+      "quote": "it was really a meeting of the minds",
+      "locator": "transcript, meeting Diffie",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "הלמן: זו הייתה התגלות קלה, מציאת נפש תאומה אינטלקטואלית.",
+      "source": "src3",
+      "quote": "it was a mild epiphany, finding an intellectual soul mate.",
+      "locator": "biography, meeting Diffie (Hellman quoted)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "דיפי השיג משרה באוניברסיטת סטנפורד שתמכה במחקר ההצפנה שלו.",
+      "source": "src3",
+      "quote": "Diffie secured a Stanford University job in support of his cryptography research.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "דיפי היה חוקר במשרה חלקית בסטנפורד בזמן שהוא והלמן המציאו את ההצפנה במפתח ציבורי.",
+      "source": "src4",
+      "quote": "who was a part-time researcher at Stanford at the time he and Hellman invented public-key cryptography.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "דיפי לא סיים את התואר שלו בסטנפורד.",
+      "source": "src3",
+      "quote": "Diffie never finished his degree at Stanford",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "בהצפנה המסורתית אותו מפתח משמש להצפנת ההודעה ולפענוחה.",
+      "source": "src10",
+      "quote": "In traditional cryptography, the same key is used both to encrypt and decrypt a message.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "בהצפנה במפתח ציבורי רק המפתח הציבורי צריך לעבור בין הצדדים, ואין צורך בשליחים.",
+      "source": "src10",
+      "quote": "Only the public key needs to be exchanged, eliminating the need for couriers.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "הלמן איבד את התאריך המדויק שבו הגיעו לרעיון, אבל זה היה ב-1975.",
+      "source": "src6",
+      "quote": "I've lost track of the exact date when we came up with it, but it was in 1975",
+      "locator": "transcript, origin of the idea",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "לדברי הלמן, בדיעבד המעבר מצופן עם דלת סתרים להצפנה במפתח ציבורי הוא צעד קטן מאוד.",
+      "source": "src6",
+      "quote": "It's a very small step in hindsight from a trapdoor cipher to public-key cryptography.",
+      "locator": "transcript, origin of the idea",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "במערכת הצפנה במפתח ציבורי ההצפנה והפענוח נשלטים בידי מפתחות נפרדים, E ו-D.",
+      "source": "src5",
+      "quote": "In a public key cryptosystem enciphering and deciphering are governed by distinct keys, E and D,",
+      "locator": "Section III",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "בהצפנה במפתח ציבורי לכל אדם יש זוג מפתחות משלו, מפתח ציבורי ומפתח פרטי.",
+      "source": "src10",
+      "quote": "With PKC, each individual has his own unique key pair consisting of a public key and a private key.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "הפונקציות שעליהן נשענת השיטה קלות הרבה יותר לחישוב בכיוון אחד מאשר להיפוך.",
+      "source": "src3",
+      "quote": "they are much easier to compute in one direction than to reverse.",
+      "locator": "biography, technical explanation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "המאמר הציע חתימות דיגיטליות, שמאמתות שהודעות לא זויפו ולא שונו.",
+      "source": "src3",
+      "quote": "digital signatures to authenticate that messages have not been faked or tampered with.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "כתב היד של המאמר התקבל ב-3 ביוני 1976.",
+      "source": "src5",
+      "quote": "Manuscript received June 3,1976.",
+      "locator": "first page footnote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "המאמר הוצג בכנס של IEEE לתורת האינפורמציה ביוני 1976.",
+      "source": "src3",
+      "quote": "presented at an IEEE Information Theory Symposium in June 1976",
+      "locator": "biography, New Directions section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "המאמר של דיפי והלמן מ-1976, כיוונים חדשים בהצפנה, הדהים את הקהילה האקדמית ואת קהילת המודיעין.",
+      "source": "src4",
+      "quote": "Diffie and Hellman’s 1976 paper, “New Directions in Cryptography,” stunned the academic and intelligence communities",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "המאמר פורסם כמאמר מוזמן בגיליון נובמבר 1976 של IEEE Transactions on Information Theory.",
+      "source": "src3",
+      "quote": "published as an invited paper in the November 1976 issue of IEEE Transactions on Information Theory.",
+      "locator": "biography, New Directions section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "העבודה נתמכה בחלקה בידי הקרן הלאומית למדע של ארצות הברית.",
+      "source": "src5",
+      "quote": "This work was partially supported by the National Science Foundation under NSF Grant ENG 10173.",
+      "locator": "first page footnote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "המשפט הראשון במאמר: אנו עומדים היום על סף מהפכה בהצפנה.",
+      "source": "src5",
+      "quote": "W E STAND TODAY on the brink of a revolution in cryptography.",
+      "locator": "p. 644, Section I, first line",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "לפי התקציר, המערכות החדשות מצמצמות את הצורך בערוצים מאובטחים להפצת מפתחות ומספקות מקבילה לחתימה בכתב.",
+      "source": "src5",
+      "quote": "which minimize the need for secure key distribution channels and supply the equivalent of a written signature.",
+      "locator": "abstract",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "במאמר הגו דיפי והלמן והסבירו מערכת שלמה של הצפנה במפתח ציבורי עם אימות הודעות.",
+      "source": "src12",
+      "quote": "In this paper Diffie and Hellman conceptualized and explained a full public-key cryptosystem with message authentication.",
+      "locator": "biography, public-key section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "דיפי והלמן פיתחו גם שיטה מעשית להפצת מפתחות ציבוריים, שנקראת היום החלפת מפתחות דיפי-הלמן.",
+      "source": "src3",
+      "quote": "They also developed a practical method of public-key distribution, now known as Diffie-Hellman Key Exchange.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "שיטת הפצת המפתחות נשענת על הקושי הנראה של חישוב לוגריתמים מעל שדה סופי.",
+      "source": "src5",
+      "quote": "makes use of the apparent difficulty of computing logarithms over a finite field GF(q)",
+      "locator": "Section III, public key distribution",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "המאמר עצמו מציין שמרקל חקר באופן עצמאי את בעיית הפצת המפתחות בערוץ לא מאובטח.",
+      "source": "src5",
+      "quote": "Merkle [1] has independently studied the problem of distributiug keys over an insecure channel.",
+      "locator": "Section III",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "ראלף מרקל פיתח באופן עצמאי את רעיון הפצת המפתח הציבורי.",
+      "source": "src3",
+      "quote": "Merkle independently developed the concept of public-key distribution",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "הלמן: ראלף הגיע לזה בנפרד מאיתנו, בדרך מעט שונה.",
+      "source": "src6",
+      "quote": "Now, Ralph came to it independently of us in a slightly different way.",
+      "locator": "transcript, Merkle",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "הלמן טען שאם שמים שמות, צריך לקרוא לשיטה החלפת מפתחות דיפי-הלמן-מרקל.",
+      "source": "src6",
+      "quote": "although I've argued it should be called Diffie-Hellman-Merkle Key Exchange if you put names on it",
+      "locator": "transcript, naming",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "מרקל השלים את הדוקטורט שלו בהנחיית הלמן ב-1979.",
+      "source": "src3",
+      "quote": "Working under Hellman's direction, Merkle completed his Ph.D in 1979.",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "הפטנט על הצפנה במפתח ציבורי מאפריל 1980 הוא של הלמן עם דיפי ומרקל.",
+      "source": "src3",
+      "quote": "including the April 1980 public-key cryptography patent with Diffie and Merkle",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "לפי תקציר הפטנט, המערכת משדרת הודעה מוצפנת שבטוחה מבחינה חישובית דרך ערוץ תקשורת לא מאובטח.",
+      "source": "src9",
+      "quote": "A cryptographic system transmits a computationally secure cryptogram over an insecure communication channel",
+      "locator": "bibliographic data and abstract (first words)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "הלמן כותב שהוא, ויט דיפי וראלף מרקל, ואחריהם רון ריבסט, עדי שמיר ולן אדלמן (RSA) מ-MIT, התחילו לפרסם מאמרים שה-NSA הייתה מסווגת כסודיים ביותר.",
+      "source": "src7",
+      "quote": "As Whit Diffie, Ralph Merkle and I, followed by Ron Rivest, Adi Shamir and Len Adleman (RSA) at MIT, and then others began to publish papers that NSA would have classified top secret",
+      "locator": "GCHQ paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "לפי תקנות ITAR, ספרות טכנית על הצפנה נחשבה כלי מלחמה.",
+      "source": "src7",
+      "quote": "technical literature on cryptography was considered an implement of war by the ITAR.",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "עובד של ה-NSA שלח מכתב למוציאים לאור והזהיר שהמחברים עלולים להיענש במאסר.",
+      "source": "src4",
+      "quote": "An NSA employee even sent a letter to the publishers warning that the authors could be subject to prison time",
+      "locator": "body, NSA section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "הלמן: אדם כתב מכתב מאיים ל-IEEE מכתובת ביתו במרילנד.",
+      "source": "src6",
+      "quote": "who wrote a threatening letter from his home address in Maryland to the IEEE",
+      "locator": "transcript, NSA letter",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "המכתב הזהיר שאפשר להיכנס לכלא לחמש או עשר שנים.",
+      "source": "src6",
+      "quote": "pointing out that you could be thrown in jail for five or ten years",
+      "locator": "transcript, NSA letter",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "סטנפורד הבהירה להלמן שהיא לא יכולה ללכת לכלא במקומו ואפילו לא לשלם קנס.",
+      "source": "src6",
+      "quote": "We obviously can't go to jail for you and we can't even pay a fine",
+      "locator": "transcript, Stanford counsel",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "הלמן סיפר לסטודנטים את מה שאמר לו ג'ון שוורץ.",
+      "source": "src6",
+      "quote": "So, I went to the students and I told them what John Schwartz told me",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "הורי הסטודנטים דאגו מאוד, וגברו עליהם.",
+      "source": "src6",
+      "quote": "their parents were really worried and so, their parents prevailed on them",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "הלמן הציג שני מאמרים בכנס ב-1977 באוניברסיטת קורנל.",
+      "source": "src7",
+      "quote": "I presented two papers at a 1977 symposium at Cornell University",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "הסטודנטים שבהם מדובר היו ראלף מרקל וסטיב פוליג.",
+      "source": "src7",
+      "quote": "Ralph Merkle and Steve Pohlig, the students in question",
+      "locator": "ITAR paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "הלמן העמיד כל סטודנט ממש לידו, וכולם ידעו מה קורה.",
+      "source": "src6",
+      "quote": "I had each student stand right next to me, everybody knew what was going on",
+      "locator": "transcript",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "הלמן תמך בתוקף בזכותם של חוקרי הצפנה לפרסם את עבודתם בגלוי.",
+      "source": "src3",
+      "quote": "where he strongly advocated for cryptographic researchers' right to openly publish their work",
+      "locator": "biography, NSA conflict",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "בסופו של דבר ה-NSA לא הצליח להגביל את התפשטות רעיונותיהם.",
+      "source": "src4",
+      "quote": "Ultimately, the NSA failed to limit the spread of their ideas,",
+      "locator": "body, NSA section",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "לפי GCHQ, ג'יימס אליס הגה את האפשרות של הצפנה לא סודית, שנקראת היום הצפנה במפתח ציבורי.",
+      "source": "src8",
+      "quote": "Conceived of the possibility of \"non-secret encryption\", now more commonly known as public-key cryptography.",
+      "locator": "profile summary",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "התגלית ב-1973 נשארה מסווגת זמן רב.",
+      "source": "src8",
+      "quote": "The discovery in 1973 remained classified for a long time",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "אליס, בשיתוף פעולה הדוק עם עמיתו ב-GCHQ קליפורד קוקס, פיתח את מה שנודע כאלגוריתם RSA, והמתמטיקאי של GCHQ מלקולם ויליאמסון קידם אותו כחלוץ של תהליך להחלפת מפתחות.",
+      "source": "src8",
+      "quote": "Ellis, working closely with his GCHQ colleague Clifford Cocks, developed what became known as the RSA (Rivest-Shamir-Adleman) asymmetric key encryption algorithm, which was further taken forward by GCHQ mathematician Malcolm Williamson pioneering a process of key exchanges.",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "אליס מת חודש לפני ההכרזה הפומבית על ההישג של GCHQ.",
+      "source": "src8",
+      "quote": "ironically just a month before the public announcement of the GCHQ achievement was made",
+      "locator": "profile end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "לפי הלמן, GCHQ טענה שהמציאה את ההצפנה במפתח ציבורי כמה שנים לפני דיפי והלמן.",
+      "source": "src7",
+      "quote": "claiming that they had invented public key cryptography several years before we did.",
+      "locator": "GCHQ paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "לפי הלמן, הקרדיט הולך למי שמפרסם ראשון, לא למי שמגלה ראשון ושומר את העבודה בסוד.",
+      "source": "src7",
+      "quote": "credit went to the first to publish, not the first to discover and keep the work secret.",
+      "locator": "colleagues' warnings paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "אלגוריתם RSA שוחרר לראשונה ב-1977.",
+      "source": "src3",
+      "quote": "with their RSA algorithm (first released in 1977)",
+      "locator": "biography, aftermath",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "לפי היכל התהילה של הממציאים, הצפנה במפתח ציבורי מספקת אבטחה באינטרנט הלא מאובטח, ולכן היא חיונית לתחומים כמו מסחר אלקטרוני.",
+      "source": "src10",
+      "quote": "PKC provides security on the otherwise highly insecure Internet, making it vital to such areas as e-commerce.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "מיליארדי בני אדם בכל העולם משתמשים בפרוטוקול דיפי-הלמן מדי יום (כתבת סטנפורד, 2016).",
+      "source": "src4",
+      "quote": "Billions of people all over the planet use the Diffie-Hellman protocol on a daily basis",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "עבודתם מאפשרת לדפדפן לדעת שהבנק הוא באמת מי שהוא טוען שהוא.",
+      "source": "src4",
+      "quote": "They allow your browser to know that your bank is really who it claims to be,",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "ההמצאה שלהם מ-1976 נחשבת בעיני רבים להולדת ההצפנה המודרנית.",
+      "source": "src4",
+      "quote": "Their 1976 invention is widely viewed as the birth of modern cryptography,",
+      "locator": "body, Boneh quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "דיפי: ההצפנה היא טכניקת האבטחה היחידה שאי אפשר בלעדיה.",
+      "source": "src4",
+      "quote": "Cryptography is the one indispensable security technique,",
+      "locator": "body, Diffie quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "דיפי והלמן, חלוצי ההצפנה מסטנפורד, זכו בפרס טיורינג של ACM.",
+      "source": "src4",
+      "quote": "Stanford cryptography pioneers Whitfield Diffie and Martin Hellman win ACM A.M. Turing Award",
+      "locator": "page title (headline)",
+      "status": "removed-2026-12-15"
+    },
+    {
+      "id": "c79",
+      "text": "פרס טיורינג מכונה לעיתים קרובות פרס נובל של המחשוב.",
+      "source": "src4",
+      "quote": "The award is often referred to as the “Nobel Prize of computing”",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "פרס טיורינג ניתן על המצאה והפצה של הצפנה אסימטרית במפתח ציבורי, כולל חתימות דיגיטליות, ושל שיטה מעשית להחלפת מפתחות.",
+      "source": "src3",
+      "quote": "For inventing and promulgating both asymmetric public-key cryptography, including its application to digital signatures, and a practical cryptographic key-exchange method.",
+      "locator": "award citation",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "הפרס כולל פרס כספי של מיליון דולר במימון גוגל.",
+      "source": "src4",
+      "quote": "comes with a $1 million prize funded by Google.",
+      "locator": "opening paragraphs",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "הלמן נבחר לאקדמיה הלאומית להנדסה ב-2002.",
+      "source": "src3",
+      "quote": "Among many other honors, he was elected to the National Academy of Engineering (2002).",
+      "locator": "biography, honors",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "ב-2002 נבחר הלמן לאקדמיה הלאומית להנדסה על תרומתו לתיאוריה ולמעשה של ההצפנה.",
+      "source": "src11",
+      "quote": "2002: Elected to the National Academy of Engineering \"for contributions to the theory and practice of cryptography\"",
+      "locator": "awards list",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "ב-2010 קיבל הלמן את מדליית המינג של IEEE על המצאת ההצפנה במפתח ציבורי ועל השימוש בה לתקשורת מאובטחת.",
+      "source": "src11",
+      "quote": "2010: IEEE Hamming Medal \"For the invention of public key cryptography and its application to secure communications.\"",
+      "locator": "awards list",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "היכל התהילה הלאומי של הממציאים: ב-1976 פיתחו דיפי, הלמן ומרקל את ההצפנה במפתח ציבורי, שיטה חדשה וחדשנית לאבטחת תקשורת אלקטרונית.",
+      "source": "src10",
+      "quote": "In 1976, Whitfield Diffie, Martin Hellman, and Ralph Merkle developed public key cryptography (PKC), an innovative new method for securing electronic communications.",
+      "locator": "inductee page",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "הלמן הוא פרופסור אמריטוס להנדסת חשמל.",
+      "source": "src13",
+      "quote": "Professor (Emeritus) of Electrical Engineering",
+      "locator": "profile header",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "בשנים המאוחרות עסק הלמן בהכנסת מסגרת של הערכת סיכונים להרתעה הגרעינית.",
+      "source": "src13",
+      "quote": "bringing a risk-informed framework to nuclear deterrence",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "הלמן כתב עם אשתו את הספר A New Map for Relationships: Creating True Love at Home & Peace on the Planet.",
+      "source": "src13",
+      "quote": "A New Map for Relationships: Creating True Love at Home & Peace on the Planet",
+      "locator": "profile body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "באתר פרס טיורינג על דיפי מוזכר מאמר שהוצג ב-1975 ופורסם בשנה שאחריה.",
+      "source": "src12",
+      "quote": "paper (presented in 1975 and published the next year)",
+      "locator": "biography",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "דיפי קיבל ב-2010 יחד עם הלמן ומרקל את מדליית ריצ'רד המינג של IEEE.",
+      "source": "src12",
+      "quote": "co-recipient (with Hellman and Merkle) of the IEEE Richard W. Hamming Medal in 2010.",
+      "locator": "biography, honors paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-2",
+      "text": "הלמן זכה בפרס טיורינג של ACM יחד עם דיפי, ב-2015.",
+      "source": "src3",
+      "quote": "ACM Turing Award, with W. Diffie (2015).",
+      "locator": "honors list",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "שירות החדשות של אוניברסיטת סטנפורד, הודעה לעיתונות: Universities should restore spiritual side, says Professor Martin Hellman",
+      "url": "https://news.stanford.edu/pr/95/951128Arc5022.html",
+      "kind": "official",
+      "date": "1995-11-28"
+    },
+    {
+      "id": "src2",
+      "label": "ACM, ריאיון היסטוריה בעל פה של פרס טיורינג: An Interview with Martin Hellman, מראיין יו ויליאמס",
+      "url": "https://amturing.acm.org/pdf/HellmanTuringTranscript.pdf",
+      "kind": "academic",
+      "date": "2017-05-19"
+    },
+    {
+      "id": "src3",
+      "label": "ACM, אתר פרס טיורינג: Martin E Hellman, ביוגרפיה מאת ג'פרי יוסט",
+      "url": "https://amturing.acm.org/award_recipient/hellman_4055781",
+      "kind": "official"
+    },
+    {
+      "id": "src4",
+      "label": "שירות החדשות של אוניברסיטת סטנפורד, הודעה לעיתונות מ-2016 על זכייתם של דיפי והלמן בפרס טיורינג",
+      "url": "https://news.stanford.edu/stories/2016/03/turing-hellman-diffie-030116",
+      "kind": "press-release",
+      "date": "2016-03"
+    },
+    {
+      "id": "src5",
+      "label": "דיפי והלמן, New Directions in Cryptography, IEEE Transactions on Information Theory, נובמבר 1976 (עותק באתר של הלמן בסטנפורד)",
+      "url": "https://www-ee.stanford.edu/~hellman/publications/24.pdf",
+      "kind": "academic",
+      "date": "1976-11"
+    },
+    {
+      "id": "src6",
+      "label": "המוזיאון להיסטוריה של המחשב, תמליל ריאיון: Martin Hellman, 2011 Fellows Interview",
+      "url": "https://archive.computerhistory.org/resources/access/text/2011/10/102743050-05-01-acc.pdf",
+      "kind": "museum",
+      "date": "2011-03-11"
+    },
+    {
+      "id": "src7",
+      "label": "מרטין הלמן, מאמר אישי באתר שלו בסטנפורד: Work on Cryptography",
+      "url": "https://ee.stanford.edu/~hellman/crypto.html",
+      "kind": "other"
+    },
+    {
+      "id": "src8",
+      "label": "GCHQ, דף הסוכנות על ג'יימס אליס",
+      "url": "https://www.gchq.gov.uk/person/james-ellis",
+      "kind": "official"
+    },
+    {
+      "id": "src9",
+      "label": "Google Patents: US4200770A, Cryptographic apparatus and method",
+      "url": "https://patents.google.com/patent/US4200770A/en",
+      "kind": "official",
+      "date": "1980-04-29"
+    },
+    {
+      "id": "src10",
+      "label": "היכל התהילה הלאומי של הממציאים בארצות הברית: Martin Hellman",
+      "url": "https://www.invent.org/inductees/martin-hellman",
+      "kind": "official"
+    },
+    {
+      "id": "src11",
+      "label": "מרטין הלמן, רשימת פרסים שהוא מתחזק באתר שלו בסטנפורד: Awards",
+      "url": "https://ee.stanford.edu/~hellman/awards.html",
+      "kind": "other"
+    },
+    {
+      "id": "src12",
+      "label": "ACM, אתר פרס טיורינג: Whitfield Diffie",
+      "url": "https://amturing.acm.org/award_recipient/diffie_8371646",
+      "kind": "official"
+    },
+    {
+      "id": "src13",
+      "label": "מכון פרימן ספוגלי בסטנפורד, דף הפרופיל: Martin Hellman",
+      "url": "https://fsi.stanford.edu/people/martin_hellman",
+      "kind": "official"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "youtube_id": "caoDRvR2Jo8",
+      "source_page": "https://www.youtube.com/watch?v=caoDRvR2Jo8",
+      "source_name": "YouTube",
+      "credit": "Stanford University School of Engineering",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "מרטין הלמן, מ\"גיבורי ההנדסה\" של סטנפורד, מספר על המצאת ההצפנה, מתוך ערוץ בית הספר להנדסה של אוניברסיטת סטנפורד.",
+      "illustrates": [
+        "s3",
+        "s4"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "youtube_id": "zTGqP0nxX08",
+      "source_page": "https://www.youtube.com/watch?v=zTGqP0nxX08",
+      "source_name": "YouTube",
+      "credit": "UPM",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "הרצאה בשם \"משימת שוטים: המצאת ההצפנה במפתח ציבורי\" בכנס DISI 2007, מתוך ערוץ UPM. שם המרצה אינו מופיע בכותרת.",
+      "illustrates": [
+        "s4",
+        "s5"
+      ],
+      "spoken": "en"
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "youtube_id": "Tev3tVzH91s",
+      "source_page": "https://www.youtube.com/watch?v=Tev3tVzH91s",
+      "source_name": "YouTube",
+      "credit": "Stanford Online",
+      "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "caption": "סמינר של סטנפורד בשם \"התפתחות ההצפנה במפתח ציבורי\", מתוך ערוץ Stanford Online. שם המרצה אינו מופיע בכותרת.",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": "en"
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 89,
+      "w1_fixed": 8
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 8,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "martin-hellman-public-key-cryptography",
+    "lead_id": "L0062",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Hellman was born in 1945, a Jewish boy in an Irish Catholic neighborhood in the Bronx.",
+      "url": "https://news.stanford.edu/pr/95/951128Arc5022.html"
+    }
+  }
+}

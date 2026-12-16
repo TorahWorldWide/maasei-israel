@@ -58,7 +58,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m4"
+ ],
  "glance": [
   {
    "label": "מייסדים",
@@ -272,7 +274,8 @@
     ]
    ],
    "media": [
-    "m2"
+    "m2",
+    "m6"
    ]
   },
   {
@@ -450,7 +453,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s6",
@@ -616,7 +621,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m5"
+   ]
   },
   {
    "id": "s8",
@@ -785,7 +792,8 @@
     ]
    ],
    "media": [
-    "m3"
+    "m3",
+    "m5"
    ]
   },
   {
@@ -2096,6 +2104,61 @@
    ],
    "caption": "נגיף SARS-CoV-2 (אדום) על תא גוסס מדגימת חולה, במיקרוסקופ אלקטרונים סורק",
    "licence": "נחלת הכלל (Public Domain Mark 1.0)"
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=EQKCSMA7quE",
+   "youtube_id": "EQKCSMA7quE",
+   "source_page": "https://www.youtube.com/watch?v=EQKCSMA7quE",
+   "source_name": "YouTube",
+   "credit": "MeMed Diagnostics",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של ד\"ר ערן עדן, מנכ\"ל מימד ואחד ממייסדיה, בכנס ECCMID 2021, מתוך ערוץ החברה מימד.",
+   "illustrates": [
+    "s5"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m5",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=17MDKGZx34U",
+   "youtube_id": "17MDKGZx34U",
+   "source_page": "https://www.youtube.com/watch?v=17MDKGZx34U",
+   "source_name": "YouTube",
+   "credit": "EU Science & Innovation",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "סרטון על מימד מתוך סדרת \"חדשנות אירופית נגד קוביד-19\", מתוך ערוץ המדע והחדשנות של האיחוד האירופי.",
+   "illustrates": [
+    "s7",
+    "s9"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m6",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=_Tht7Pfx2V4",
+   "youtube_id": "_Tht7Pfx2V4",
+   "source_page": "https://www.youtube.com/watch?v=_Tht7Pfx2V4",
+   "source_name": "YouTube",
+   "credit": "DLD Conference",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הרצאה של ערן עדן, מנכ\"ל מימד, בשם \"כשהתרופות לא עובדות\", בכנס DLDsummer 2016, מתוך ערוץ כנס DLD.",
+   "illustrates": [
+    "s3"
+   ],
+   "spoken": "en"
   }
  ],
  "check": {

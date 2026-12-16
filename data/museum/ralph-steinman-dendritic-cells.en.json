@@ -50,7 +50,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Born",
@@ -283,7 +285,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -331,7 +335,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s5",
@@ -474,7 +480,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m3"
+   ]
   },
   {
    "id": "s7",
@@ -664,7 +673,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m4"
+   ]
   },
   {
    "id": "s9",
@@ -1732,7 +1743,81 @@
    "kind": "other"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=xAm3Z5Iy85w",
+   "youtube_id": "xAm3Z5Iy85w",
+   "source_page": "https://www.youtube.com/watch?v=xAm3Z5Iy85w",
+   "source_name": "YouTube",
+   "credit": "The Rockefeller University",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "Ralph Steinman, Nobel Prize winner, speaks about dendritic cells and immune-based vaccines; a video from The Rockefeller University's channel.",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=ZORKDFY_9cM",
+   "youtube_id": "ZORKDFY_9cM",
+   "source_page": "https://www.youtube.com/watch?v=ZORKDFY_9cM",
+   "source_name": "YouTube",
+   "credit": "Albert and Mary Lasker Foundation",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A video titled \"How to Discover Dendritic Cells, With Ralph Steinman\", from the Albert and Mary Lasker Foundation's channel.",
+   "illustrates": [
+    "s3",
+    "s4"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m3",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=PPdAunE4awg",
+   "youtube_id": "PPdAunE4awg",
+   "source_page": "https://www.youtube.com/watch?v=PPdAunE4awg",
+   "source_name": "YouTube",
+   "credit": "Albert and Mary Lasker Foundation",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A 2007 Albert Lasker Basic Medical Research Award video titled \"The Cell that Works For and Against Us\", from the Albert and Mary Lasker Foundation's channel.",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": null
+  },
+  {
+   "id": "m4",
+   "kind": "video",
+   "role": "related",
+   "url": "https://www.youtube.com/watch?v=ACfl5aiCmbM",
+   "youtube_id": "ACfl5aiCmbM",
+   "source_page": "https://www.youtube.com/watch?v=ACfl5aiCmbM",
+   "source_name": "YouTube",
+   "credit": "ABC News (Australia)",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "A news report titled \"Steinman awarded Nobel Prize posthumously\", from the ABC News (Australia) channel.",
+   "illustrates": [
+    "s8"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

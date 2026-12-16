@@ -56,7 +56,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "הגרסה הראשונה",
@@ -244,7 +246,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s4",
@@ -424,7 +429,10 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1",
+    "m2"
+   ]
   },
   {
    "id": "s6",
@@ -1545,7 +1553,46 @@
    "date": "2023-07-14"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=yeusUpg6v1k",
+   "youtube_id": "yeusUpg6v1k",
+   "source_page": "https://www.youtube.com/watch?v=yeusUpg6v1k",
+   "source_name": "YouTube",
+   "credit": "The France 24 Observers",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "כתבה של תוכנית \"המשקיפים\" של פראנס 24 על Ukraine Siren Alerts, מערכת מקוונת להתרעה על צפירות אזעקה, מתוך ערוץ המשקיפים של פראנס 24.",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "spoken": "en"
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=-0S9hhlrrpk",
+   "youtube_id": "-0S9hhlrrpk",
+   "source_page": "https://www.youtube.com/watch?v=-0S9hhlrrpk",
+   "source_name": "YouTube",
+   "credit": "Les Observateurs France 24",
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "הגרסה הצרפתית של כתבת \"המשקיפים\" של פראנס 24 על Ukraine Siren Alerts, מערכת מקוונת שמודיעה לאוקראינים על התקפות אוויר, מתוך ערוץ המשקיפים בצרפתית.",
+   "illustrates": [
+    "s3",
+    "s5"
+   ],
+   "spoken": "fr"
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

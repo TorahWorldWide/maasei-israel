@@ -53,7 +53,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "נולד",
@@ -480,7 +482,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s7",
@@ -614,7 +618,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m2"
+   ]
   },
   {
    "id": "s9",
@@ -1583,7 +1589,44 @@
    "date": "2020"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=_atdJmegjXc",
+   "youtube_id": "_atdJmegjXc",
+   "source_page": "https://www.youtube.com/watch?v=_atdJmegjXc",
+   "source_name": "YouTube",
+   "credit": "Nobel Prize",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s6"
+   ],
+   "spoken": null,
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "caption": "סרטון של ערוץ פרס נובל בשם \"כשתיארתי לכידת יצורים חיים באור, אמרו לי: אל תגזים, אשקין\"."
+  },
+  {
+   "id": "m2",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=0Kl4Tms2XAA",
+   "youtube_id": "0Kl4Tms2XAA",
+   "source_page": "https://www.youtube.com/watch?v=0Kl4Tms2XAA",
+   "source_name": "YouTube",
+   "credit": "The Royal Swedish Academy of Sciences",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "illustrates": [
+    "s8"
+   ],
+   "spoken": null,
+   "licence": "YouTube, הטמעה בלבד (רישיון YouTube הרגיל)",
+   "caption": "הרצאת הנובל \"פינצטה אופטית ויישומה במערכות ביולוגיות\", מתוך ערוץ האקדמיה המלכותית השוודית למדעים."
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

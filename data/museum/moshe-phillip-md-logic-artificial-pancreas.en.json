@@ -1,0 +1,1717 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "moshe-phillip-md-logic-artificial-pancreas",
+  "deed": "פרופ' משה פיליפ וצוות מרכז שניידר לרפואת ילדים הריצו ב-2011 לבלב מלאכותי, מערכת אוטומטית למתן אינסולין בלילה, מחוץ לבית החולים, במחנה לבני נוער עם סוכרת, בניסוי שלפי ערוץ 7 והפורוורד היה הראשון מסוגו בעולם.",
+  "canonical_type": "team-invention",
+  "year": "2011",
+  "title": "Schneider's team took the artificial pancreas out of the hospital to a teen camp",
+  "trailer": [
+    {
+      "text": "Eighteen teenagers with diabetes spent three days at a hotel at Kibbutz Ma'ale HaHamisha, in the pool, at sports and watching movies.",
+      "claims": [
+        "c20",
+        "c19",
+        "c23"
+      ]
+    },
+    {
+      "text": "According to the hospital, on the first night nine of them were connected to a system in which a computer reads a glucose sensor and controls insulin in real time.",
+      "claims": [
+        "c24",
+        "c17",
+        "c18"
+      ]
+    },
+    {
+      "text": "Engineers and medical staff, the hospital said, sat in a control room at the hotel.",
+      "claims": [
+        "c25"
+      ]
+    },
+    {
+      "text": "The system, MD-Logic, was developed by the Schneider Children's Medical Center team led by Prof. Moshe Phillip, with Dr. Revital Nimri and Eran Atlas.",
+      "claims": [
+        "c1",
+        "c8",
+        "c9"
+      ]
+    },
+    {
+      "text": "According to Arutz Sheva and the Forward, it was the world's first artificial pancreas trial outside the hospital.",
+      "claims": [
+        "c32",
+        "c33"
+      ]
+    },
+    {
+      "text": "In a study published in 2013, at three camps in three countries, artificial-pancreas nights had 7 low-glucose episodes against 22.",
+      "claims": [
+        "c42",
+        "c46"
+      ]
+    },
+    {
+      "text": "In 2020 Medtronic won European approval for a pump whose algorithm, it says, includes technology from DreaMed, the company that grew out of the work at Schneider.",
+      "claims": [
+        "c67",
+        "c68",
+        "c74"
+      ]
+    }
+  ],
+  "hero_media": [],
+  "glance": [
+    {
+      "label": "When and where",
+      "value": "2011, a hotel at Kibbutz Ma'ale HaHamisha",
+      "claims": [
+        "c19",
+        "c20"
+      ]
+    },
+    {
+      "label": "Participants",
+      "value": "18 teenagers aged 12 to 15",
+      "claims": [
+        "c20",
+        "c21"
+      ]
+    },
+    {
+      "label": "Chief researchers",
+      "value": "Prof. Moshe Phillip and Dr. Revital Nimri, Schneider Children's",
+      "claims": [
+        "c8"
+      ]
+    },
+    {
+      "label": "Partners",
+      "value": "Children's hospitals in Hanover and Ljubljana",
+      "claims": [
+        "c40",
+        "c41"
+      ]
+    },
+    {
+      "label": "Result in 2013",
+      "value": "7 night-time low-glucose episodes versus 22",
+      "claims": [
+        "c46"
+      ]
+    },
+    {
+      "label": "What followed",
+      "value": "Exclusive license to Medtronic, 2015",
+      "claims": [
+        "c55"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "The institute at Schneider",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to his 2023 speaker bio, Prof. Moshe Phillip has directed the Institute for Endocrinology and Diabetes at Schneider Children's Medical Center since 1997.",
+            "claims": [
+              "c1",
+              "c2"
+            ]
+          },
+          {
+            "text": "Schneider is in Petah Tikva and belongs to the Clalit group.",
+            "claims": [
+              "c3",
+              "c4"
+            ]
+          },
+          {
+            "text": "When the News-Medical.net site reported the study's results in 2013, it credited Moshe Phillip of Schneider Children's Medical Center in Israel and his colleagues.",
+            "claims": [
+              "c5"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Phillip earned his medical degree at Ben-Gurion University in 1983.",
+            "claims": [
+              "c6"
+            ]
+          },
+          {
+            "text": "From 2006 until August 2022 he was also Vice Dean for Research and Development at the Sackler Faculty of Medicine.",
+            "claims": [
+              "c7"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He did not build the artificial pancreas alone.",
+            "claims": [
+              "c8",
+              "c9"
+            ]
+          },
+          {
+            "text": "According to Globes, the chief researchers in the 2011 trial were Phillip and Dr. Revital Nimri.",
+            "claims": [
+              "c8"
+            ]
+          },
+          {
+            "text": "The ISRAEL21c site wrote in early 2012 that the system was developed by Eran Atlas together with Phillip, Nimri and Shahar Miller.",
+            "claims": [
+              "c9"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "A computer that reasons like a doctor",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to a 2020 release from the company DreaMed Diabetes, development of the algorithm, called MD-Logic, began in 2007 at the institute Phillip headed.",
+            "claims": [
+              "c10"
+            ]
+          },
+          {
+            "text": "In 2010 the researchers described the system's principles and performance in the journal Diabetes Care, in a pilot study in adults.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "Seven adults with type 1 diabetes took part.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "In their conclusion they called the system a promising tool for individualised glucose control.",
+            "claims": [
+              "c13"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The system applies the principles of fuzzy logic to imitate the reasoning of diabetes caregivers.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "Eran Atlas told ISRAEL21c that they had automated the way physicians think and the way people are taught to treat their own diabetes.",
+            "claims": [
+              "c15"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The sensor itself was not new.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "According to Globes, the artificial pancreas used an off-the-shelf subcutaneous glucose sensor that monitors the glucose level, and a pump, both connected to a computer that processes the information.",
+            "claims": [
+              "c16",
+              "c17"
+            ]
+          },
+          {
+            "text": "This, the Forward wrote, allows real-time control of blood glucose based on the readings of a continuous glucose sensor.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "What was new was the software: the 2010 paper presents it as a novel system that imitates the reasoning of caregivers.",
+            "claims": [
+              "c11",
+              "c14"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "Three days at Ma'ale HaHamisha",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "On 26 October 2011 Arutz Sheva reported that the artificial pancreas trial outside the hospital had recently taken place, at a camp for children with diabetes.",
+            "claims": [
+              "c19"
+            ]
+          },
+          {
+            "text": "Eighteen children and teenagers aged 12 to 15 stayed at the camp for three days, in a hotel at Kibbutz Ma'ale HaHamisha.",
+            "claims": [
+              "c20",
+              "c21"
+            ]
+          },
+          {
+            "text": "Globes wrote that the hospital had completed a trial there of the MD-Logic Artificial Pancreas.",
+            "claims": [
+              "c22"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "By day it was an ordinary camp: the children swam in the pool, played sports and watched movies.",
+            "claims": [
+              "c23"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to the hospital's release, nine of them were connected to the artificial pancreas system on the first night.",
+            "claims": [
+              "c24"
+            ]
+          },
+          {
+            "text": "Engineers and medical staff, the release said, sat through both nights in a control room set up at the hotel.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "The system was still a prototype, and according to ISRAEL21c it required a connection to a laptop computer.",
+            "claims": [
+              "c26",
+              "c27"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "Why at night, and why a camp",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The hospital's release said that monitoring night-time glucose levels is extremely important, and tied the reason to most cases of severe hypoglycaemia, that is, a severe drop in blood sugar.",
+            "claims": [
+              "c28"
+            ]
+          },
+          {
+            "text": "Eran Atlas added another side of the night: in his words, the bigger problem is not just for the seven-year-old with diabetes but for the parents.",
+            "claims": [
+              "c29"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2013 the researchers explained that they chose a diabetes camp because it represents a transitional phase.",
+            "claims": [
+              "c30"
+            ]
+          },
+          {
+            "text": "Earlier studies, they wrote, had already shown that an artificial pancreas can improve glucose control and reduce nocturnal hypoglycaemia.",
+            "claims": [
+              "c31"
+            ]
+          },
+          {
+            "text": "At the camp the trial moved from the hospital to children who spent the day in the pool and at sports.",
+            "claims": [
+              "c19",
+              "c23"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "The world's first, according to whom",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Arutz Sheva wrote that this was the first time in the world the trial had left the hospital walls.",
+            "claims": [
+              "c32"
+            ]
+          },
+          {
+            "text": "The Forward called it the world's first out-of-hospital artificial pancreas trial, and Globes wrote that this was the first time such a trial took place outside a hospital.",
+            "claims": [
+              "c33",
+              "c34"
+            ]
+          },
+          {
+            "text": "In the Jerusalem Post the words came from Phillip: it was the first time in the world that such a trial project had been taken outside the hospital.",
+            "claims": [
+              "c35"
+            ]
+          },
+          {
+            "text": "In the hospital's own release, as published on News-Medical.net, the same claim is qualified with the words to the best of our knowledge.",
+            "claims": [
+              "c36"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Phillip said he was proud to head and be part of the pioneering team, which had been working on the system for a number of years.",
+            "claims": [
+              "c37"
+            ]
+          },
+          {
+            "text": "Globes wrote that the device has the potential to significantly improve the quality of life of people with diabetes.",
+            "claims": [
+              "c38"
+            ]
+          },
+          {
+            "text": "The Forward cited at the time the view of A Sweet Life, a website about living with diabetes, that the artificial pancreas was not quite ready for prime time.",
+            "claims": [
+              "c39"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Three countries, 54 children",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "The artificial pancreas was a joint project of Schneider Children's Medical Center, the Kinderkrankenhaus auf der Bult in Hanover, Germany, and the University Children's Hospital in Ljubljana, Slovenia.",
+            "claims": [
+              "c40",
+              "c41"
+            ]
+          },
+          {
+            "text": "The hospital's release described it as an international research collaboration of teams, among them the Schneider team in Petah Tikva.",
+            "claims": [
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The full study was held at three diabetes youth camps, in Israel, Slovenia and Germany.",
+            "claims": [
+              "c42"
+            ]
+          },
+          {
+            "text": "The paper on the study appeared in the New England Journal of Medicine, and according to its record on the Bar-Ilan University research portal, it was a multicentre, multinational, randomised crossover trial of short-term safety and efficacy.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "Participants were aged 10 to 18 with type 1 diabetes, and an intention-to-treat analysis covered 54 children.",
+            "claims": [
+              "c44",
+              "c45"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "On artificial-pancreas nights there were fewer episodes of glucose below 63 mg per decilitre, 7 versus 22.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "The median of the mean overnight glucose levels was 126.4 mg per decilitre, against 140.4 in the comparison.",
+            "claims": [
+              "c47",
+              "c48"
+            ]
+          },
+          {
+            "text": "No serious adverse events were reported.",
+            "claims": [
+              "c49"
+            ]
+          },
+          {
+            "text": "The researchers concluded that patients at a diabetes camp treated with an artificial-pancreas system had less nocturnal hypoglycaemia.",
+            "claims": [
+              "c50"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The paper has eleven authors: Moshe Phillip, Tadej Battelino, Eran Atlas, Olga Kordonouri, Natasa Bratina, Shahar Miller, Torben Biester, Magdalena Avbelj Stefanija, Ido Muller, Revital Nimri and Thomas Danne.",
+            "claims": [
+              "c51"
+            ]
+          },
+          {
+            "text": "The study was funded by Sanofi and others and registered with ClinicalTrials.gov.",
+            "claims": [
+              "c52"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s7",
+      "title": "From the camp to the pump",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 2014 the company DreaMed Diabetes was established, and its first commercial product was the MD-Logic artificial pancreas.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "Its founders included Phillip and Nimri, and Globes wrote that the technology was first developed at Clalit Group's Schneider Children's Medical Center.",
+            "claims": [
+              "c54",
+              "c4"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In April 2015 DreaMed signed an exclusive worldwide development and license agreement with Medtronic.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "Medtronic invested $2 million in DreaMed, and DreaMed was to receive undisclosed royalties on each device using MD-Logic.",
+            "claims": [
+              "c56",
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Phillip was then the company's chairman and chief scientific officer.",
+            "claims": [
+              "c58"
+            ]
+          },
+          {
+            "text": "He said the company had signed the agreement only one year after its inception, and called it an extremely gratifying validation of the technology and a major milestone.",
+            "claims": [
+              "c59",
+              "c60"
+            ]
+          },
+          {
+            "text": "According to the Times of Israel, as of 2015 the system had been tested in randomised, multicentre, multinational clinical trials on more than 220 patients, with more than 15,000 hours of day-and-night use.",
+            "claims": [
+              "c61"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In February 2017 Schneider and the International Diabetes Center received a $6.94 million grant from the National Institute of Diabetes and Digestive and Kidney Diseases, part of the U.S. National Institutes of Health.",
+            "claims": [
+              "c62",
+              "c63",
+              "c64"
+            ]
+          },
+          {
+            "text": "The grant was to study the next generation of hybrid closed-loop systems in adolescents and young adults with type 1 diabetes, and the advanced system's algorithm was developed by DreaMed Diabetes of Israel.",
+            "claims": [
+              "c65",
+              "c66"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In June 2020 Medtronic received the European CE mark for its MiniMed 780G system, a next-generation closed-loop insulin pump.",
+            "claims": [
+              "c67"
+            ]
+          },
+          {
+            "text": "According to Medtronic itself, the pump's algorithm includes technology from DreaMed Diabetes.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "The pump automates both basal insulin and correction boluses every five minutes.",
+            "claims": [
+              "c69"
+            ]
+          },
+          {
+            "text": "According to DreaMed, the technology's uniqueness is its ability to alter basal insulin and also give automatic correction boluses in real time.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "Phillip said the automatic boluses were especially important for adolescents, the same age group that slept in the hotel at Ma'ale HaHamisha in 2011.",
+            "claims": [
+              "c71",
+              "c20"
+            ]
+          },
+          {
+            "text": "An October 2020 piece on Ynet, sponsored content in partnership with Medtronic, described DreaMed as a partner in developing the pump's algorithm, and Phillip as its chief scientist.",
+            "claims": [
+              "c72"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In January 2022 Arutz Sheva reported that the artificial pancreas system had entered Israel's health basket.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "According to the report, it was a development that began at Schneider, was completed at DreaMed and was embedded in Medtronic's insulin pump.",
+            "claims": [
+              "c74",
+              "c75"
+            ]
+          },
+          {
+            "text": "According to the same report, as of 2022, 50,000 people with type 1 diabetes lived in Israel, among them 5,000 children.",
+            "claims": [
+              "c76"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s8",
+      "title": "An adviser for doctors, cleared in America",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "DreaMed also had another product, software called DreaMed Advisor Pro.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "In September 2019 the Jerusalem Post described it as cloud software that generates insulin delivery recommendations by analysing data from continuous glucose sensors, home glucose meters and insulin pumps.",
+            "claims": [
+              "c78"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "On 17 August 2017 DreaMed asked the U.S. Food and Drug Administration to classify the software under a new (De Novo) classification.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "On 12 June 2018 the agency issued an order classifying the device into class II.",
+            "claims": [
+              "c79"
+            ]
+          },
+          {
+            "text": "The official publication of the decision defined a new device type, an insulin therapy adjustment device, which incorporates biological inputs.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "The agency's record gives the company's address in Petah Tikva and documents a further decision on the software dated 18 July 2019.",
+            "claims": [
+              "c81",
+              "c82"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s9",
+      "title": "Prizes",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "According to Tel Aviv University, in 2020 the European Society of Paediatric Endocrinology gave Phillip the Andrea Prader Lifetime Achievement Prize for Teaching and Research.",
+            "claims": [
+              "c83",
+              "c84"
+            ]
+          },
+          {
+            "text": "The prize was for his contribution to paediatric endocrinology, and the university listed among his achievements the artificial pancreas project, which aimed to provide a real solution for people with diabetes treated with insulin.",
+            "claims": [
+              "c85",
+              "c86"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Breakthrough T1D, formerly JDRF, named him a co-recipient of the 2023 George Eisenbarth Award for Type 1 Diabetes Prevention.",
+            "claims": [
+              "c87"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "When was the system developed?",
+      "versions": [
+        {
+          "says": "Times of Israel, 2015: the algorithm was developed at Schneider in 2011",
+          "claims": [
+            "c88"
+          ]
+        },
+        {
+          "says": "DreaMed release, 2020: development began in 2007",
+          "claims": [
+            "c10"
+          ]
+        },
+        {
+          "says": "Diabetes Care, 2010: the system was already described and tested in adults",
+          "claims": [
+            "c11",
+            "c12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "Was it the world's first trial outside the hospital?",
+      "versions": [
+        {
+          "says": "Arutz Sheva and the Forward: yes, the first in the world",
+          "claims": [
+            "c32",
+            "c33"
+          ]
+        },
+        {
+          "says": "Prof. Phillip, as quoted in the Jerusalem Post: yes, the first in the world",
+          "claims": [
+            "c35"
+          ]
+        },
+        {
+          "says": "The hospital's release: the first in the world to the best of the team's knowledge",
+          "claims": [
+            "c36"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "How many people with type 1 diabetes live in Israel?",
+      "versions": [
+        {
+          "says": "Ynet, sponsored content with Medtronic, October 2020: about 35,000",
+          "claims": [
+            "c89"
+          ]
+        },
+        {
+          "says": "Arutz Sheva, January 2022: 50,000, among them 5,000 children",
+          "claims": [
+            "c76"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We found no source that explains the meaning of the name MD-Logic; the closest are the description of the system as imitating caregivers' reasoning and Atlas's words about automating the way physicians think.",
+      "claims": [
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "text": "We could not read the trials' entries in the ClinicalTrials.gov registry, so their registration dates are not on this page.",
+      "claims": [
+        "c52"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "את הפרויקט מובילים פרופ' משה פיליפ, מנהל המכון לאנדוקרינולוגיה וסוכרת במרכז שניידר לרפואת ילדים, ואחרים.",
+      "source": "src1",
+      "quote": "את הפרויקט מובילים פרופ' משה פיליפ, מנהל המכון לאנדוקרינולוגיה וסוכרת במרכז שניידר לרפואת ילדים",
+      "locator": "article body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "מאז 1997 פיליפ הוא מנהל המכון לאנדוקרינולוגיה וסוכרת.",
+      "source": "src11",
+      "quote": "Since 1997 he is the director of the Institute for Endocrinology and Diabetes",
+      "locator": "bio, paragraph 1",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "העבודה הייתה שיתוף מחקר בינלאומי של צוותים, ובהם צוות שניידר בפתח תקווה.",
+      "source": "src5",
+      "quote": "an international collaborating research consisting of teams from Schneider Children's in Petah Tikva...",
+      "locator": "body (sentence continues naming Hannover and Ljubljana teams)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "לפי גלובס, הטכנולוגיה פותחה לראשונה במרכז שניידר לרפואת ילדים של קבוצת כללית.",
+      "source": "src14",
+      "quote": "The technology was first developed at Clalit Group's Schneider Children's Medical Center.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "ניוז-מדיקל ייחס את המחקר למשה פיליפ ממרכז שניידר לרפואת ילדים בישראל ולעמיתיו.",
+      "source": "src6",
+      "quote": "Moshe Phillip (Schneider Children's Medical Center, Israel) and colleagues.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "פיליפ סיים לימודי רפואה באוניברסיטת בן-גוריון ב-1983.",
+      "source": "src11",
+      "quote": "Prof. Moshe Phillip graduated (MD) from Ben Gurion University, Israel, in 1983",
+      "locator": "bio, education",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "מ-2006 ועד אוגוסט 2022 היה פיליפ סגן הדיקן למחקר ופיתוח בפקולטה לרפואה סאקלר.",
+      "source": "src11",
+      "quote": "From 2006 until August 2022 he served as Vice Dean for Research and Development at Sackler Faculty of Medicine",
+      "locator": "bio",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "החוקרים הראשיים הם פרופ' משה פיליפ, מנהל המכון לאנדוקרינולוגיה וסוכרת, וד\"ר רויטל נמרי.",
+      "source": "src2",
+      "quote": "The chief researchers are Prof. Moshe Phillip Director of the Institute for Endocrinology and Diabetes and Dr. Revital Nimri.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "המערכת פותחה בידי ערן אטלס יחד עם פרופ' משה פיליפ, ד\"ר רויטל נמרי ושחר מילר.",
+      "source": "src10",
+      "quote": "Developed by Atlas along with Prof. Moshe Phillip, Dr. Revital Nimri and Shahar Miller",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "לפי דרימד, פיתוח האלגוריתם אם-די לוג'יק החל ב-2007 במכון שבראשו פרופ' משה פיליפ.",
+      "source": "src19",
+      "quote": "The development of the MD-Logic algorithm was initiated at the Institute ... headed by Prof. Moshe Phillip in 2007.",
+      "locator": "\"About\" / history paragraph (trimmed in the middle)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "מטרת המחקר של 2010 הייתה לתאר את העקרונות ואת הביצועים הקליניים של הלבלב המלאכותי החדש אם-די לוג'יק.",
+      "source": "src9",
+      "quote": "The aim of this study was to describe the principles and clinical performance of the novel MD-Logic Artificial Pancreas...",
+      "locator": "abstract, Objective",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "במחקר השתתפו שבעה מבוגרים עם סוכרת סוג 1.",
+      "source": "src9",
+      "quote": "...seven adults with type 1 diabetes",
+      "locator": "abstract, Research design and methods (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "המסקנה ב-2010: המערכת היא כלי מבטיח לאיזון סוכר מותאם אישית בחולי סוכרת סוג 1.",
+      "source": "src9",
+      "quote": "The MDLAP system is a promising tool for individualized glucose control in patients with type 1 diabetes.",
+      "locator": "abstract, Conclusions",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "המערכת מפעילה עקרונות של תורת הלוגיקה העמומה כדי לחקות את דרך החשיבה של המטפלים בחולי סוכרת.",
+      "source": "src9",
+      "quote": "The MDLAP applies the principles of fuzzy logic theory to imitate the line of reasoning of diabetes caregivers.",
+      "locator": "abstract",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "אטלס אמר שהם הפכו לאוטומטית את הדרך שבה רופאים חושבים ואת הדרך שבה מלמדים אנשים לטפל בסוכרת של עצמם.",
+      "source": "src10",
+      "quote": "We have automated the way physicians think and the way people are taught for treating their own diabetes,",
+      "locator": "Atlas quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "הלבלב המלאכותי משתמש בחיישן סוכר תת-עורי מסחרי (מן המדף) שמנטר את רמת הסוכר.",
+      "source": "src2",
+      "quote": "The artificial pancreas uses an off-the-shelf subcutaneous glucose sensor that monitors the glucose level...",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "החיישן והמשאבה מחוברים למחשב שמעבד את המידע.",
+      "source": "src2",
+      "quote": "...which are connected to a computer that programs the information...",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "המערכת מאפשרת שליטה ברמת הסוכר בזמן אמת, לפי קריאות של חיישן סוכר רציף.",
+      "source": "src3",
+      "quote": "allows real-time control of blood glucose levels based on readings from a continuous glucose sensor.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "ניסוי הלבלב המלאכותי מחוץ לבית החולים התקיים במסגרת מחנה לילדים עם סוכרת.",
+      "source": "src1",
+      "quote": "ניסוי פרויקט הלבלב המלאכותי מחוץ לבית החולים התקיים לאחרונה במסגרת מחנה Dream Camp לילדים החולים בסוכרת",
+      "locator": "article body, opening",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "18 ילדים ובני נוער בגילאי 12 עד 15 שהו שלושה ימים במלון בקיבוץ מעלה החמישה.",
+      "source": "src1",
+      "quote": "במהלכו שהו 18 ילדים ובני נוער בגילאי 12 – 15 במשך שלושה ימים במלון בקיבוץ מעלה החמישה.",
+      "locator": "article body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "הניסוי במלון בקיבוץ מעלה החמישה כלל 18 ילדים בגילאי 12 עד 15.",
+      "source": "src2",
+      "quote": "The artificial pancreas trial at the Kibbutz Maale Hachamisha Hotel included 18 children aged 12-15",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "בית החולים השלים ניסוי של הלבלב המלאכותי אם-די לוג'יק במחנה סוכרת לילדים.",
+      "source": "src2",
+      "quote": "The hospital has completed a trial of the MD-Logic Artificial Pancreas (MDLAP) at a diabetes camp for children.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "הילדים נהנו משחייה בבריכה, מספורט, מצפייה בסרטים ומפעילויות כיף אחרות.",
+      "source": "src4",
+      "quote": "the children enjoyed swimming in the pool, sports, watching movies and other fun activities.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "בלילה הראשון של המחנה חוברו תשעה ילדים למערכת הלבלב המלאכותי.",
+      "source": "src5",
+      "quote": "Nine children were connected to the artificial pancreas system on the first night of the camp...",
+      "locator": "body, trial-description paragraph (sentence continues with eight on the second night)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "צוות המהנדסים ואנשי הצוות הרפואי שהו בשני הלילות בחדר בקרה שהוקם במלון.",
+      "source": "src5",
+      "quote": "The team of engineers and medical staff stayed in the control room set up at the hotel on both nights...",
+      "locator": "body (sentence continues on remote supervision)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "בתחילת 2012 עוד הייתה המערכת בשלב אב-טיפוס.",
+      "source": "src10",
+      "quote": "still in the prototype stage",
+      "locator": "body (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "המערכת דרשה חיבור למחשב נייד.",
+      "source": "src10",
+      "quote": "requires connection to a laptop computer",
+      "locator": "body (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "ניטור רמות הסוכר בלילה חשוב מאוד, וההודעה קושרת אותו לרוב המקרים של היפוגליקמיה חמורה.",
+      "source": "src5",
+      "quote": "Monitoring the night-time glucose levels is extremely important since most cases of severe hypoglycemia occur...",
+      "locator": "body (sentence continues on glucose during sleep)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "אטלס אמר שהבעיה הגדולה יותר אינה רק של הילד בן השבע עם הסוכרת, אלא של ההורים.",
+      "source": "src10",
+      "quote": "A bigger problem is not just for the seven-year-old with diabetes but for the parents,",
+      "locator": "Atlas quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "מחנה סוכרת נבחר כמקום המחקר מפני שהוא מייצג שלב מעבר.",
+      "source": "src6",
+      "quote": "The setting of a diabetes camp was chosen for the study because it represents a transitional phase",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "מחקרים קודמים הראו שמערכת לבלב מלאכותי יכולה לשפר את איזון הסוכר ולהפחית היפוגליקמיה לילית.",
+      "source": "src8",
+      "quote": "Recent studies have shown that an artificial-pancreas system can improve glucose control and reduce nocturnal hypoglycemia.",
+      "locator": "abstract, Background, first sentence",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "לפי ערוץ 7, זו הפעם הראשונה בעולם שהניסוי יוצא מכותלי בית החולים.",
+      "source": "src1",
+      "quote": "זוהי הפעם הראשונה בעולם בה יוצא הניסוי מחוץ לכתלי בית החולים",
+      "locator": "article body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "הפורוורד קרא לו הניסוי הראשון בעולם של לבלב מלאכותי מחוץ לבית החולים.",
+      "source": "src3",
+      "quote": "the world's first out-of-hospital artificial pancreas trial.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "לפי גלובס, זו הפעם הראשונה שניסוי כזה נערך מחוץ לבית חולים.",
+      "source": "src2",
+      "quote": "This is the first time that such a trial took place outside a hospital...",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "לפי דברי פרופ' פיליפ שהובאו בג'רוזלם פוסט, זו הפעם הראשונה בעולם שפרויקט ניסוי כזה יוצא מבית החולים.",
+      "source": "src4",
+      "quote": "the first time in the world that such a trial project has been taken outside the hospital",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "בהודעת בית החולים נכתב שלמיטב ידיעת הצוות זו הפעם הראשונה בעולם שפרויקט ניסוי כזה יוצא מבית החולים.",
+      "source": "src5",
+      "quote": "...to the best of our knowledge the first time in the world that such a trial project has been taken outside the hospital",
+      "locator": "body (trimmed at the start)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "פיליפ אמר שהוא גאה לעמוד בראש הצוות החלוצי ולהיות חלק ממנו, צוות שעובד על המערכת כבר כמה שנים.",
+      "source": "src5",
+      "quote": "I am proud to head and be a part of the pioneering team who have been working for a number of years...",
+      "locator": "body, Phillip quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "לפי גלובס, יש למכשיר פוטנציאל לשפר מאוד את איכות החיים של חולי סוכרת.",
+      "source": "src2",
+      "quote": "has the potential to significantly improve the quality of life of patients with diabetes.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "לפי האתר א סוויט לייף, כפי שהביא הפורוורד, הלבלב המלאכותי עדיין לא לגמרי מוכן לשימוש רחב.",
+      "source": "src3",
+      "quote": "the artificial pancreas is not quite ready for prime time.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "הלבלב המלאכותי הוא פרויקט משותף של מרכז שניידר לרפואת ילדים ושל בתי חולים לילדים בחו\"ל.",
+      "source": "src2",
+      "quote": "The artificial pancreas is a joint project of the Schneider Children's Medical Center, the Kinderkrankenhaus...",
+      "locator": "body (one sentence, tool-trimmed in the middle)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "השותפים הם בית החולים לילדים אוף דר בולט בהנובר שבגרמניה ובית החולים האוניברסיטאי לילדים בלובליאנה שבסלובניה.",
+      "source": "src2",
+      "quote": "...auf der Bult in Hanover, Germany, and the University Children's Hospital in Ljubljana, Slovenia.",
+      "locator": "body (one sentence, tool-trimmed in the middle)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "המחקר נערך בשלושה מחנות סוכרת לבני נוער, בישראל, בסלובניה ובגרמניה.",
+      "source": "src6",
+      "quote": "conducted at three diabetes youth camps in Israel, Slovenia, and Germany",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "זה היה ניסוי רב-מרכזי, רב-לאומי, אקראי ומוצלב, שבדק בטיחות ויעילות לטווח קצר.",
+      "source": "src8",
+      "quote": "In this multicenter, multinational, randomized, crossover trial, we assessed the short-term safety and efficacy ...",
+      "locator": "abstract, Methods, first sentence (trimmed)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "במחקר השתתפו מטופלים בני 10 עד 18 עם סוכרת סוג 1, במחנה סוכרת.",
+      "source": "src7",
+      "quote": "patients (10 to 18 years of age) with type 1 diabetes at a diabetes camp.",
+      "locator": "abstract, Methods",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "ניתוח לפי כוונת טיפול כלל 54 ילדים.",
+      "source": "src6",
+      "quote": "In an intention-to-treat analysis of 54 children",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "היו פחות אירועים ליליים של רמת סוכר מתחת ל-63 מיליגרם לדציליטר, 7 מול 22.",
+      "source": "src7",
+      "quote": "significantly fewer episodes of nighttime glucose levels below 63 mg per deciliter (7 vs. 22)",
+      "locator": "abstract, Results",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "חציון ממוצע הסוכר הלילי של המשתתפים היה 126.4 מיליגרם לדציליטר.",
+      "source": "src7",
+      "quote": "Median values for the individual mean overnight glucose levels were 126.4 mg per deciliter",
+      "locator": "abstract, Results",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "בהשוואה נמדד חציון של 140.4 מיליגרם לדציליטר.",
+      "source": "src7",
+      "quote": "140.4 mg per deciliter (interquartile range, 105.7 to 167.4",
+      "locator": "abstract, Results",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "לא דווח על תופעות לוואי חמורות.",
+      "source": "src8",
+      "quote": "No serious adverse events were reported.",
+      "locator": "abstract, Results",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "מטופלים במחנה סוכרת שטופלו במערכת לבלב מלאכותי סבלו פחות מהיפוגליקמיה לילית.",
+      "source": "src7",
+      "quote": "Patients at a diabetes camp who were treated with an artificial-pancreas system had less nocturnal hypoglycemia [...] and tighter glucose control than when they were treated with a sensor-augmented insulin pump.",
+      "locator": "abstract, Conclusions",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "כותבי המאמר: משה פיליפ, טדיי בטלינו, ערן אטלס, אולגה קורדונורי, נטשה ברטינה, שחר מילר, טורבן ביסטר, מגדלנה אבבלי סטפניה, עידו מולר, רויטל נמרי ותומס דנה.",
+      "source": "src8",
+      "quote": "Moshe Phillip, Tadej Battelino, Eran Atlas, Olga Kordonouri, Natasa Bratina, Shahar Miller, Torben Biester, Magdalena Avbelj Stefanija, Ido Muller, Revital Nimri, Thomas Danne",
+      "locator": "Authors field",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "המחקר מומן בידי סנופי וגופים נוספים, ונרשם במרשם הניסויים הקליניים.",
+      "source": "src8",
+      "quote": "(Funded by Sanofi and others; ClinicalTrials.gov number, NCT01238406.)",
+      "locator": "abstract, end",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "דרימד הוקמה ב-2014, ומוצרה המסחרי הראשון היה הלבלב המלאכותי אם-די לוג'יק.",
+      "source": "src19",
+      "quote": "The company was established in 2014 and commercialized its first product, MD-Logic artificial ...",
+      "locator": "About DreaMed (trimmed)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "בין מייסדי דרימד שהיו מעורבים בפיתוח הטכנולוגיה נמנים פרופ' משה פיליפ וד\"ר רויטל נמרי.",
+      "source": "src19",
+      "quote": "Involved in the development of the technology are DreaMed founders Prof. Moshe Phillip, Dr. Revital Nimri, ...",
+      "locator": "development-team paragraph (trimmed)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "דרימד דיאבטיס חתמה עם מדטרוניק על הסכם פיתוח ורישיון בלעדי וכלל-עולמי.",
+      "source": "src12",
+      "quote": "signed an exclusive worldwide development and license agreement with Medtronic",
+      "locator": "body, deal paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "מדטרוניק השקיעה בדרימד 2 מיליון דולר בהשקעת מיעוט.",
+      "source": "src12",
+      "quote": "Medtronic has made a minority investment in DreaMed Diabetes of $2 million.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "דרימד תקבל תמלוגים, בסכום שלא פורסם, ממכירות כל מכשיר שישתמש באם-די לוג'יק.",
+      "source": "src12",
+      "quote": "DreaMed Diabetes will receive undisclosed royalties from future sales of each device utilizing MD-Logic.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "ב-2015 היה משה פיליפ יושב ראש דרימד דיאבטיס והמדען הראשי שלה.",
+      "source": "src12",
+      "quote": "Moshe Phillip, MD, Chairman and Chief Scientific Officer of DreaMed Diabetes...",
+      "locator": "body, Phillip quote attribution",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "פיליפ אמר שהחברה חתמה על הסכם שיתוף הפעולה שנה אחת בלבד אחרי שהוקמה.",
+      "source": "src12",
+      "quote": "We are very excited that only one year since inception, we have signed a strategic collaboration agreement...",
+      "locator": "body, Phillip quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "פיליפ כינה את העסקה אישור משמח מאוד לטכנולוגיה ואבן דרך גדולה לחברה.",
+      "source": "src13",
+      "quote": "This is an extremely gratifying validation of our technology and a major milestone for our company,",
+      "locator": "body, Phillip quote",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "נכון ל-2015 נבדקה המערכת בניסויים קליניים אקראיים, רב-מרכזיים ורב-לאומיים, ביותר מ-220 מטופלים וביותר מ-15,000 שעות פעולה ביום ובלילה.",
+      "source": "src13",
+      "quote": "...tested in randomized, multi-center, multinational, controlled clinical trials... on more than 220 patients, with more than 15,000 hours of day-and-night operational use.",
+      "locator": "body (the \"...\" are the tool's trims)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "בפברואר 2017 התקבל מענק של 6.94 מיליון דולר.",
+      "source": "src15",
+      "quote": "received a grant of $6.94 million",
+      "locator": "body (fragment)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "שותף למענק היה המרכז הבינלאומי לסוכרת.",
+      "source": "src15",
+      "quote": "along with the International Diabetes Center (IDC),",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "המממן היה המכון הלאומי לסוכרת ולמחלות עיכול וכליות, שהוא חלק מהמכונים הלאומיים לבריאות של ארצות הברית.",
+      "source": "src15",
+      "quote": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK), part of the U.S. National Institutes of Health.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "המחקר נועד לבדוק את הדור הבא של מערכות לולאה סגורה היברידיות בבני נוער ובצעירים עם סוכרת סוג 1.",
+      "source": "src15",
+      "quote": "to study the next generation of hybrid closed loop systems in adolescents and young adults with type 1 diabetes.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "האלגוריתם של המערכת המתקדמת פותח בידי דרימד דיאבטיס הישראלית.",
+      "source": "src15",
+      "quote": "developed by DreaMed Diabetes of Israel,",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "מדטרוניק קיבלה סימון אירופי למערכת מינימד 780 ג'י, משאבת אינסולין בלולאה סגורה מהדור הבא.",
+      "source": "src20",
+      "quote": "CE (Conformité Européenne) Marking of its MiniMed™ 780G system, a next generation closed loop insulin pump...",
+      "locator": "lead paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "לפי מדטרוניק, האלגוריתם של מינימד 780 ג'י כולל טכנולוגיה של דרימד דיאבטיס.",
+      "source": "src20",
+      "quote": "which includes technology from DreaMed Diabetes",
+      "locator": "body, algorithm sentence (fragment)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "המערכת מזרימה באופן אוטומטי גם אינסולין בסיסי וגם מנות תיקון, כל חמש דקות.",
+      "source": "src20",
+      "quote": "automates the delivery of both basal insulin and correction boluses every five minutes",
+      "locator": "body (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "לפי דרימד, ייחודה של הטכנולוגיה ביכולת לשנות את האינסולין הבסיסי וגם לתת מנות תיקון אוטומטיות בזמן אמת.",
+      "source": "src19",
+      "quote": "Its uniqueness is in its ability to alter both basal insulin and provide automatic correction boluses in real time...",
+      "locator": "technology paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "פיליפ אמר שמנות התיקון האוטומטיות חשובות במיוחד לקבוצת הגיל של בני הנוער.",
+      "source": "src19",
+      "quote": "As we expected, the automatic boluses ... but especially important for the adolescent age group.",
+      "locator": "Phillip quote (trimmed in the middle)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "לפי כתבה ממומנת בשיתוף מדטרוניק בוויינט, פיליפ הוא המדען הראשי של דרימד דיאבטיס, השותפה לפיתוח האלגוריתם של מינימד 780 ג'י.",
+      "source": "src21",
+      "quote": "מדען ראשי של חברת DreaMed Diabetes, השותפה לפיתוח האלגוריתם הייחודי של מינימד G780",
+      "locator": "body, Phillip's description",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "ערוץ 7 דיווח שמערכת הלבלב המלאכותי נכנסה לסל הבריאות.",
+      "source": "src22",
+      "quote": "בשורה: מערכת 'הלבלב המלאכותי' - בסל הבריאות",
+      "locator": "headline",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "זהו פיתוח שהחל במרכז שניידר והסתיים בחברת דרימד דיאבטיס.",
+      "source": "src22",
+      "quote": "פיתוח שהחל במרכז שניידר והסתיים בחברת DreaMed Diabetes",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "הפתרון הטכנולוגי הוטמע במשאבת האינסולין של מדטרוניק.",
+      "source": "src22",
+      "quote": "הפתרון הטכנולוגי אשר הוטמע במשאבת האינסולין של חברת Medtronic",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "לפי ערוץ 7, ב-2022 חיו בישראל 50 אלף חולי סוכרת סוג 1, ובהם 5,000 ילדים.",
+      "source": "src22",
+      "quote": "מדובר על בשורה משנת חיים עבור 50 אלף סוכרתיים מסוג 1 החיים בישראל כיום, ובפרט עבור 5,000 הילדים מתוכם.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "ב-17 באוגוסט 2017 הגישה דרימד דיאבטיס בקשה לסיווג חדש (דה נובו) של דרימד אדווייזר פרו.",
+      "source": "src16",
+      "quote": "On August 17, 2017, DreaMed Diabetes, Ltd., submitted a request for De Novo classification of the DreaMed Advisor Pro.",
+      "locator": "Background / De Novo request paragraph",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "תוכנת הענן אדווייזר פרו מפיקה המלצות למתן אינסולין מניתוח נתונים של חיישני סוכר רציפים, מדי סוכר ביתיים ומשאבות אינסולין.",
+      "source": "src18",
+      "quote": "The cloud-based Advisor Pro software generates insulin delivery recommendations by analyzing information from continuous glucose sensors, self-monitoring blood glucose meters and insulin pump data.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "ב-12 ביוני 2018 הוציא מנהל המזון והתרופות צו שסיווג את המכשיר בדרגה 2.",
+      "source": "src16",
+      "quote": "Therefore, on June 12, 2018, FDA issued an order to the requester classifying the device into class II.",
+      "locator": "Background",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "מכשיר להתאמת טיפול באינסולין מוגדר כמכשיר שמשלב נתונים ביולוגיים.",
+      "source": "src16",
+      "quote": "An insulin therapy adjustment device is a device intended to incorporate biological inputs, ...",
+      "locator": "§ 862.1358(a) Identification (trimmed)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "המבקשת ברשומה היא דרימד דיאבטיס בע\"מ, ברחוב מוטה גור 5 בפתח תקווה.",
+      "source": "src17",
+      "quote": "DreaMed Diabetes, Ltd., 5 Mota Gur St., Petah Tikva, IL 4952701",
+      "locator": "database record fields Device Name / Applicant / Decision Date",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "תאריך ההחלטה ברשומה K191370 הוא 18 ביולי 2019.",
+      "source": "src17",
+      "quote": "Decision Date: 07/18/2019",
+      "locator": "database record fields Device Name / Applicant / Decision Date",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "פיליפ קיבל את פרס אנדראה פראדר על מפעל חיים בהוראה ובמחקר.",
+      "source": "src23",
+      "quote": "Andrea Prader Lifetime Achievement Prize for Teaching and Research",
+      "locator": "headline / body (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "הפרס הוענק בידי האגודה האירופית לאנדוקרינולוגיה של ילדים.",
+      "source": "src23",
+      "quote": "by the European Society of Pediatric Endocrinology (ESPE)",
+      "locator": "headline / body (two fragments)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "הפרס ניתן על תרומתו לאנדוקרינולוגיה של ילדים.",
+      "source": "src23",
+      "quote": "for his outstanding contribution towards pediatric endocrinology",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "לפי אוניברסיטת תל אביב, פרויקט הלבלב המלאכותי נועד לתת פתרון אמיתי לחולי סוכרת שמטופלים באינסולין.",
+      "source": "src23",
+      "quote": "the Artificial Pancreas project aimed to provide a real solution to diabetics treated with insulin",
+      "locator": "body, achievements",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "פיליפ היה אחד הזוכים בפרס ג'ורג' אייזנבארת' למניעת סוכרת סוג 1 לשנת 2023.",
+      "source": "src24",
+      "quote": "proudly announces Dr. Moshe Phillip as co-recipient of the 2023 George Eisenbarth Award for Type 1 Diabetes Prevention",
+      "locator": "headline/body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "לפי טיימס אוף ישראל, האלגוריתם פותח בשניידר ב-2011.",
+      "source": "src13",
+      "quote": "The MD-Logic Artificial Pancreas algorithm was developed at Schneider in 2011.",
+      "locator": "body",
+      "status": "confirmed"
+    },
+    {
+      "id": "c89",
+      "text": "לפי כתבה ממומנת בשיתוף מדטרוניק בוויינט, באוקטובר 2020 חיו בישראל כ-35 אלף חולי סוכרת סוג 1.",
+      "source": "src21",
+      "quote": "כ-35 אלף",
+      "locator": "body",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Arutz Sheva: Israeli achievement, the artificial pancreas leaves the hospital (Hebrew)",
+      "url": "https://www.inn.co.il/news/227703",
+      "kind": "news",
+      "date": "2011-10-26"
+    },
+    {
+      "id": "src2",
+      "label": "Globes: Schneider Children's Hospital reports positive artificial pancreas trial",
+      "url": "https://en.globes.co.il/en/article-1000692620",
+      "kind": "news",
+      "date": "2011-10-26"
+    },
+    {
+      "id": "src3",
+      "label": "The Forward: Diabetic Israeli Children Test Artificial Pancreas",
+      "url": "https://forward.com/schmooze/144954/diabetic-israeli-children-test-artificial-pancreas/",
+      "kind": "news",
+      "date": "2011-10-26"
+    },
+    {
+      "id": "src4",
+      "label": "The Jerusalem Post, Health Scan: study of children with type 1 diabetes in a hotel rather than a hospital",
+      "url": "https://jpost.com/Health-and-Science/Israeli-developed-artificial-pancreas-tested",
+      "kind": "news",
+      "date": "2011"
+    },
+    {
+      "id": "src5",
+      "label": "News-Medical.net: Innovative trial project of MD-Logic Artificial Pancreas takes place in Israel (press release from Schneider Children's Medical Center)",
+      "url": "https://www.news-medical.net/news/20111027/Innovative-trial-project-of-MD-Logic-Artificial-Pancreas-takes-place-in-Israel.aspx",
+      "kind": "press-release",
+      "date": "2011-10-27"
+    },
+    {
+      "id": "src6",
+      "label": "News-Medical.net: Artificial pancreas outperforms insulin pump in diabetes camp",
+      "url": "https://www.news-medical.net/news/20130308/Artificial-pancreas-outperforms-insulin-pump-in-diabetes-camp.aspx",
+      "kind": "news",
+      "date": "2013-03-08"
+    },
+    {
+      "id": "src7",
+      "label": "BVS portal, MEDLINE record: Nocturnal glucose control with an artificial pancreas at a diabetes camp (N Engl J Med 2013;368(9):824-33)",
+      "url": "https://pesquisa.bvsalud.org/ses/resource/es/mdl-23445093",
+      "kind": "academic",
+      "date": "2013-02-28"
+    },
+    {
+      "id": "src8",
+      "label": "Bar-Ilan University research portal, record of the paper Nocturnal glucose control with an artificial pancreas at a diabetes camp (N Engl J Med 2013;368(9):824-833)",
+      "url": "https://cris.biu.ac.il/en/publications/nocturnal-glucose-control-with-an-artificial-pancreas-at-a-diabet-9/",
+      "kind": "academic",
+      "date": "2013-02-28"
+    },
+    {
+      "id": "src9",
+      "label": "PubMed Central: MD-Logic Artificial Pancreas System, A pilot study in adults with type 1 diabetes (Diabetes Care 2010;33(5):1072-1076)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2858178",
+      "kind": "academic",
+      "date": "2010"
+    },
+    {
+      "id": "src10",
+      "label": "ISRAEL21c (Israel-advocacy news site): Artificial pancreas could revolutionize diabetic care",
+      "url": "https://archive.israel21c.org/artificial-pancreas-could-revolutionize-diabetic-care/",
+      "kind": "news",
+      "date": "2012-01-01"
+    },
+    {
+      "id": "src11",
+      "label": "Diabetes Technology Society: Diabetes Technology Meeting 2023 speaker bio, Moshe Phillip",
+      "url": "https://www.diabetestechnology.org/dtm/bios/2023/phillip.html",
+      "kind": "other",
+      "date": "2023"
+    },
+    {
+      "id": "src12",
+      "label": "News-Medical.net: DreaMed Diabetes and Medtronic enter strategic collaboration (company press release)",
+      "url": "https://www.news-medical.net/news/20150407/DreaMed-Diabetes-and-Medtronic-enter-strategic-collaboration.aspx",
+      "kind": "press-release",
+      "date": "2015-04-07"
+    },
+    {
+      "id": "src13",
+      "label": "The Times of Israel: Diabetics worldwide to benefit from artificial pancreas",
+      "url": "https://www.timesofisrael.com/diabetics-worldwide-to-benefit-from-artificial-pancreas/",
+      "kind": "news",
+      "date": "2015-04-07"
+    },
+    {
+      "id": "src14",
+      "label": "Globes: Medtronic teams with DreaMed Diabetes on artificial pancreas",
+      "url": "https://en.globes.co.il/en/article-medtronic-teams-with-dreamed-diabetes-on-artificial-pancreas-1001026536",
+      "kind": "news",
+      "date": "2015-04-06"
+    },
+    {
+      "id": "src15",
+      "label": "PR Newswire: National Institutes of Health funds Schneider Children's Medical Center and International Diabetes Center closed loop system research (press release)",
+      "url": "https://prnewswire.com/news-releases/national-institutes-of-health-funds-schneider-childrens-medical-center-and-international-diabetes-center-closed-loop-system-research-613585403.html",
+      "kind": "press-release",
+      "date": "2017-02-13"
+    },
+    {
+      "id": "src16",
+      "label": "Federal Register, Vol. 83 No. 212: Classification of the Insulin Therapy Adjustment Device",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2018-11-01/html/2018-23912.htm",
+      "kind": "official",
+      "date": "2018-11-01"
+    },
+    {
+      "id": "src17",
+      "label": "U.S. FDA, 510(k) database: record K191370",
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K191370",
+      "kind": "official",
+      "date": "2019-07-18"
+    },
+    {
+      "id": "src18",
+      "label": "The Jerusalem Post: DreaMed wins FDA clearance for AI insulin recommendation technology",
+      "url": "https://jpost.com/Israel-News/DreaMed-wins-FDA-clearance-for-AI-insulin-recommendation-technology-601846",
+      "kind": "news",
+      "date": "2019-09-17"
+    },
+    {
+      "id": "src19",
+      "label": "Business Wire: DreaMed Diabetes press release on its technology in Medtronic's new system",
+      "url": "https://www.businesswire.com/news/home/20200617005294/en",
+      "kind": "press-release",
+      "date": "2020-06-17"
+    },
+    {
+      "id": "src20",
+      "label": "Medtronic, company press release: Medtronic Secures CE Mark for MiniMed 780G Advanced Hybrid Closed Loop System",
+      "url": "https://news.medtronic.com/2020-06-11-Medtronic-Secures-CE-Mark-for-MiniMed-TM-780G-Advanced-Hybrid-Closed-Loop-System-Designed-to-Further-Simplify-Type-1-Diabetes-Management?asPDF=1",
+      "kind": "company",
+      "date": "2020-06-11"
+    },
+    {
+      "id": "src21",
+      "label": "Ynet, sponsored content in partnership with Medtronic: The next generation of the artificial pancreas is on its way to Israel (Hebrew)",
+      "url": "https://www.ynet.co.il/health/article/HyskaRL00D",
+      "kind": "sponsored",
+      "date": "2020-10-29"
+    },
+    {
+      "id": "src22",
+      "label": "Arutz Sheva: Good news, the artificial pancreas system enters the health basket (Hebrew)",
+      "url": "https://www.inn.co.il/news/539340",
+      "kind": "news",
+      "date": "2022-01-27"
+    },
+    {
+      "id": "src23",
+      "label": "Tel Aviv University, Institute for Advanced Studies: news item on the Andrea Prader Prize to Prof. Moshe Phillip",
+      "url": "https://ias.tau.ac.il/node/3348",
+      "kind": "academic",
+      "date": "2020"
+    },
+    {
+      "id": "src24",
+      "label": "Breakthrough T1D (formerly JDRF), press release: JDRF Presents Dr. Moshe Phillip with the 2023 George Eisenbarth Award",
+      "url": "https://www.breakthrought1d.org/for-the-media/press-releases/jdrf-presents-dr-moshe-phillip-with-the-2023-george-eisenbarth-award-for-prevention-research/",
+      "kind": "press-release",
+      "date": "2024-04-18"
+    }
+  ],
+  "media": [],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 89,
+      "w1_fixed": 8
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 8,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "moshe-phillip-md-logic-artificial-pancreas",
+    "lead_id": "L0096",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Moshe Phillip (Schneider Children's Medical Center, Israel) and colleagues.",
+      "url": "https://www.news-medical.net/news/20130308/Artificial-pancreas-outperforms-insulin-pump-in-diabetes-camp.aspx"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

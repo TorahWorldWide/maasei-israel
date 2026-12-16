@@ -1,0 +1,1767 @@
+{
+  "schema": "maasei-museum/1",
+  "slug": "saul-perlmutter-accelerating-universe",
+  "deed": "סול פרלמוטר הוביל את פרויקט הקוסמולוגיה של סופרנובות, שמדד סופרנובות רחוקות וגילה שהתפשטות היקום מואצת, וזכה במחצית פרס נובל לפיזיקה ב-2011.",
+  "canonical_type": "scientific-discovery",
+  "year": "1998",
+  "title": "Saul Perlmutter and his team set out to measure the universe slowing down, and found it speeding up",
+  "trailer": [
+    {
+      "text": "Two teams of scientists expected to find that the expansion of the universe was slowing down.",
+      "claims": [
+        "c24"
+      ]
+    },
+    {
+      "text": "One of them was led by Saul Perlmutter, a grandson of immigrants from Eastern European Jewish towns.",
+      "claims": [
+        "c22",
+        "c1"
+      ]
+    },
+    {
+      "text": "In 1997 his team analyzed 42 distant supernovae, and it turned out that the expansion was actually speeding up.",
+      "claims": [
+        "c40"
+      ]
+    },
+    {
+      "text": "They were reluctant to believe the result, but the more they analyzed it, the more it would not go away.",
+      "claims": [
+        "c41"
+      ]
+    },
+    {
+      "text": "The rival team announced the same basic results within six weeks.",
+      "claims": [
+        "c53"
+      ]
+    },
+    {
+      "text": "In 2011 Perlmutter received half of the Nobel Prize in Physics, and Brian Schmidt and Adam Riess of the rival team shared the other half.",
+      "claims": [
+        "c66",
+        "c50"
+      ]
+    },
+    {
+      "text": "What makes the universe accelerate, dark energy, is still unknown.",
+      "claims": [
+        "c77",
+        "c78"
+      ]
+    }
+  ],
+  "hero_media": [
+    "m1"
+  ],
+  "glance": [
+    {
+      "label": "Born",
+      "value": "Champaign-Urbana, Illinois, 1959",
+      "claims": [
+        "c7"
+      ]
+    },
+    {
+      "label": "The project",
+      "value": "Proposed in 1987, founded in 1988",
+      "claims": [
+        "c15",
+        "c16"
+      ]
+    },
+    {
+      "label": "First announcement",
+      "value": "8 January 1998",
+      "claims": [
+        "c44",
+        "c46"
+      ]
+    },
+    {
+      "label": "In the paper",
+      "value": "42 Type Ia supernovae",
+      "claims": [
+        "c60"
+      ]
+    },
+    {
+      "label": "Nobel Prize in Physics",
+      "value": "2011, half of the prize",
+      "claims": [
+        "c65",
+        "c66"
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "s1",
+      "title": "Grandson of a welder who taught Yiddish",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Saul Perlmutter was born in 1959 in Champaign-Urbana, Illinois, in the United States.",
+            "claims": [
+              "c7"
+            ]
+          },
+          {
+            "text": "All four of his grandparents immigrated to the United States as young adults from Jewish towns and villages in Eastern Europe, and he describes them as a generation of poor but optimistic intellectuals.",
+            "claims": [
+              "c1",
+              "c2"
+            ]
+          },
+          {
+            "text": "One of his grandfathers earned a living welding in the shipyards during the Second World War and later ran a sandwich stand, and in his spare time was a self-taught scholar and teacher of Yiddish literature and history.",
+            "claims": [
+              "c3"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "His parents, the only children of their parents, both became professors: his mother, Felice Davidson Perlmutter, in social work and social administration, and his father, Daniel D. Perlmutter, in chemical engineering.",
+            "claims": [
+              "c4"
+            ]
+          },
+          {
+            "text": "His mother's obituary, published in The Philadelphia Inquirer in 2019, says that shivah would be observed at the family home, and it mentions her work on the Black-Jewish Relations Task Force of the Jewish Community Relations Council.",
+            "claims": [
+              "c5",
+              "c6"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Perlmutter grew up in West Mt. Airy, and he is a graduate of Greene Street Friends School and Germantown Friends School.",
+            "claims": [
+              "c8",
+              "c9"
+            ]
+          },
+          {
+            "text": "He says that he and his two sisters, Shira and Tova, attended schools that encouraged creativity, critical thought and social concerns.",
+            "claims": [
+              "c10"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s2",
+      "title": "From Harvard to a robotic telescope",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "When he started at Harvard in 1977, he considered a double major in philosophy and physics.",
+            "claims": [
+              "c11"
+            ]
+          },
+          {
+            "text": "In 1981 he graduated magna cum laude in physics.",
+            "claims": [
+              "c12"
+            ]
+          },
+          {
+            "text": "In his second year of graduate school he joined a research group led by Professor Richard Muller, a group he describes as unusual, dynamic and eclectic.",
+            "claims": [
+              "c13"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He focused on a project that searched for supernovae with a robotic telescope.",
+            "claims": [
+              "c14"
+            ]
+          },
+          {
+            "text": "In 1986 he completed his PhD with Muller at Berkeley, and by then the automated supernova search was already up and running.",
+            "claims": [
+              "c12",
+              "c14"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s3",
+      "title": "An explosion that measures distance",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Supernovae, that is, exploding stars, became astronomy's new standard candles: the dimmer the light of such a star, the farther away it is.",
+            "claims": [
+              "c25"
+            ]
+          },
+          {
+            "text": "A Type Ia supernova is the explosion of a very compact old star, as heavy as the Sun and as small as the Earth.",
+            "claims": [
+              "c26"
+            ]
+          },
+          {
+            "text": "For a few weeks a single such supernova can emit as much light as an entire galaxy.",
+            "claims": [
+              "c27"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The difficulty is that in a typical galaxy only one or two supernova explosions occur in a thousand years, and a supernova fades quickly.",
+            "claims": [
+              "c28",
+              "c31"
+            ]
+          },
+          {
+            "text": "The method was to compare two images of the same small piece of sky, and digital CCD imaging sensors were crucial to it.",
+            "claims": [
+              "c29",
+              "c30"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s4",
+      "title": "The proposal of late 1987",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Late in 1987 Perlmutter and Dr. Carl Pennypacker proposed a new project.",
+            "claims": [
+              "c15"
+            ]
+          },
+          {
+            "text": "According to Lawrence Berkeley National Laboratory, Perlmutter cofounded the Supernova Cosmology Project in 1988, and its aim was to devise methods of measuring the expansion rate of the universe with distant supernovae.",
+            "claims": [
+              "c16"
+            ]
+          },
+          {
+            "text": "The project was one of the founding projects of Berkeley's new Center for Particle Astrophysics.",
+            "claims": [
+              "c17"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Many astronomers were then convinced that Type Ia supernovae would be very difficult, if not impossible, to use as cosmological tools.",
+            "claims": [
+              "c20"
+            ]
+          },
+          {
+            "text": "Pennypacker recalled that the most striking part of the project was the huge skepticism, and that nobody believed they could do it.",
+            "claims": [
+              "c19"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 1992 the team found a Type Ia supernova at a redshift of 0.45, doubling the world's sample of high-redshift supernovae.",
+            "claims": [
+              "c21"
+            ]
+          },
+          {
+            "text": "That same year Perlmutter was asked to take over from Muller as leader of the research group.",
+            "claims": [
+              "c22"
+            ]
+          },
+          {
+            "text": "In 2011 Muller said that Perlmutter had two great qualities: optimism and persistence.",
+            "claims": [
+              "c23"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s5",
+      "title": "Supernovae on demand",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "By 1994 the team could guarantee entire batches of several distant supernovae and, according to the NERSC computing center, discover supernovae on demand.",
+            "claims": [
+              "c32",
+              "c33"
+            ]
+          },
+          {
+            "text": "The new digital images were compared with earlier images using subtraction software.",
+            "claims": [
+              "c34"
+            ]
+          },
+          {
+            "text": "Perlmutter confirmed his observational conclusions by running thousands of simulations.",
+            "claims": [
+              "c39"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The team used a wide-field imager on the 3.9-meter Anglo-Australian Telescope in Australia, the 4-meter telescope at the Cerro Tololo observatory in Chile and the 10-meter Keck telescope in Hawaii, as well as NASA's Hubble Space Telescope.",
+            "claims": [
+              "c35",
+              "c36"
+            ]
+          },
+          {
+            "text": "He says the team, which had by then become international, worked together round the clock.",
+            "claims": [
+              "c37"
+            ]
+          },
+          {
+            "text": "The project included scientists from the United States, France, Sweden, the United Kingdom, Chile, Japan, Spain and other countries.",
+            "claims": [
+              "c38"
+            ]
+          }
+        ]
+      ],
+      "media": []
+    },
+    {
+      "id": "s6",
+      "title": "Forty-two supernovae that were too faint",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "In 1997 the team analyzed the 42 Type Ia supernovae it had collected, and it turned out that the expansion was actually speeding up.",
+            "claims": [
+              "c40"
+            ]
+          },
+          {
+            "text": "Perlmutter said the chain of analysis was so long that at first they were reluctant to believe the result, but the more they analyzed it, the more it would not go away.",
+            "claims": [
+              "c41"
+            ]
+          },
+          {
+            "text": "He called it probably the slowest \"Aha!\" in the history of science, and said that the more they calibrated the data, the more the surprise sharpened.",
+            "claims": [
+              "c42"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "On the radio program Fresh Air he explained the finding with the image of an apple thrown up in the air, which you expect gravity to pull back down.",
+            "claims": [
+              "c86"
+            ]
+          },
+          {
+            "text": "He said the finding was a pretty big shock.",
+            "claims": [
+              "c87"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "He said the team wanted its results presented in the press as thoroughly considered and sober-minded.",
+            "claims": [
+              "c43"
+            ]
+          },
+          {
+            "text": "On 8 January 1998, at the annual meeting of the American Astronomical Society, the team presented new studies of exploding stars in the farthest reaches of space indicating that the universe will expand forever.",
+            "claims": [
+              "c44"
+            ]
+          },
+          {
+            "text": "The result rested on an analysis of 40 of the roughly 65 supernovae discovered by then.",
+            "claims": [
+              "c45"
+            ]
+          },
+          {
+            "text": "Perlmutter said then that if the data held up, we would know we live in a universe that will exist forever, and that they seemed to be seeing, for the first time, direct evidence that the cosmological constant is real.",
+            "claims": [
+              "c47",
+              "c48"
+            ]
+          },
+          {
+            "text": "According to Berkeley Lab, this was the first public announcement of evidence for the accelerating expansion of the universe.",
+            "claims": [
+              "c46"
+            ]
+          },
+          {
+            "text": "The journal Science reported the finding under the headline \"Exploding stars point to a universal repulsive force\".",
+            "claims": [
+              "c88"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The cosmological constant was a constant Einstein had added to his equations, and he later considered its insertion a big mistake.",
+            "claims": [
+              "c49"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m2"
+      ],
+      "disagreements": [
+        "d1"
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Rivals who reached the same answer",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "A new, competing team of experienced supernova researchers, organized by Brian Schmidt and including Adam Riess, was working on the same question.",
+            "claims": [
+              "c50"
+            ]
+          },
+          {
+            "text": "According to the American Institute of Physics, Perlmutter's team began its work in 1988 and Schmidt's in 1994, and Riess joined it later.",
+            "claims": [
+              "c18"
+            ]
+          },
+          {
+            "text": "Riess was a postdoctoral fellow at UC Berkeley working with the astronomer Alex Filippenko.",
+            "claims": [
+              "c56"
+            ]
+          },
+          {
+            "text": "Both teams expected to find signs that the expansion of the universe was slowing down, and they raced each other to find the most distant supernovae.",
+            "claims": [
+              "c24",
+              "c51"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "According to Perlmutter, the two teams were fierce rivals and would have been very glad to prove each other wrong if it had been possible.",
+            "claims": [
+              "c52"
+            ]
+          },
+          {
+            "text": "Within six weeks the other team had also announced the same basic results.",
+            "claims": [
+              "c53"
+            ]
+          },
+          {
+            "text": "In February 1998, at a UCLA symposium on dark matter held at Marina del Rey, it was clear that both groups had reached the same conclusion: the expansion of the universe is accelerating.",
+            "claims": [
+              "c54"
+            ]
+          },
+          {
+            "text": "Riess said there was no hint of this when they started the project.",
+            "claims": [
+              "c55"
+            ]
+          },
+          {
+            "text": "According to the Nobel press release, the two teams found over 50 distant supernovae whose light was weaker than expected, and the discovery came as a complete surprise even to the laureates themselves.",
+            "claims": [
+              "c58",
+              "c57"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The results of the two teams were jointly named the journal Science's breakthrough of the year for 1998, and a University of Washington release from that December names the Supernova Cosmology Project, headed by Perlmutter.",
+            "claims": [
+              "c64",
+              "c63"
+            ]
+          },
+          {
+            "text": "In December 1998 the team's paper was submitted, based on the analysis of 42 Type Ia supernovae discovered by the project.",
+            "claims": [
+              "c60"
+            ]
+          },
+          {
+            "text": "According to the paper, the data indicate that the cosmological constant is non-zero and positive, with a probability of 99% including the identified systematic uncertainties.",
+            "claims": [
+              "c61"
+            ]
+          },
+          {
+            "text": "Perlmutter stressed that the discovery was very much a team effort.",
+            "claims": [
+              "c62"
+            ]
+          }
+        ]
+      ],
+      "media": [],
+      "disagreements": [
+        "d2"
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "A phone call at 2:45 in the morning",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "On 4 October 2011 the Royal Swedish Academy of Sciences announced that the Nobel Prize in Physics would be awarded for the discovery of the accelerating expansion of the universe through observations of distant supernovae.",
+            "claims": [
+              "c65"
+            ]
+          },
+          {
+            "text": "Half of the prize went to Perlmutter, and the other half was shared equally between Schmidt and Riess.",
+            "claims": [
+              "c66"
+            ]
+          },
+          {
+            "text": "The prize was worth 10 million Swedish kronor, about 1.5 million dollars.",
+            "claims": [
+              "c67"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Perlmutter and his wife, Laura Nelson, were sound asleep when the phone rang at around 2:45 a.m.",
+            "claims": [
+              "c69",
+              "c71",
+              "c68"
+            ]
+          },
+          {
+            "text": "On the line was a Swedish reporter asking for an interview, because the Nobel Academy had first called a wrong number.",
+            "claims": [
+              "c68"
+            ]
+          },
+          {
+            "text": "The reporter asked him how he felt, and he answered with a question: how do I feel about what?",
+            "claims": [
+              "c69"
+            ]
+          },
+          {
+            "text": "His wife rushed to the computer to check whether it was a hoax.",
+            "claims": [
+              "c70"
+            ]
+          },
+          {
+            "text": "Their eight-year-old daughter, Noa, told him: I heard you won the Nobel Prize.",
+            "claims": [
+              "c72",
+              "c71"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "At the 10 a.m. press conference he said that to go into this field you have to enjoy having your mind boggled.",
+            "claims": [
+              "c73"
+            ]
+          },
+          {
+            "text": "US Energy Secretary Steven Chu said that his work showed the expansion of the universe is speeding up rather than slowing down.",
+            "claims": [
+              "c74"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m2",
+        "m3",
+        "m4"
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "A force no one yet understands",
+      "kind": "story",
+      "paragraphs": [
+        [
+          {
+            "text": "Berkeley Lab describes dark energy as a mysterious force that acts to oppose gravity and increase the distance among galaxies.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "According to the 2011 Nobel press release, dark energy makes up about three quarters of the universe, and according to UC Berkeley that same year, 73 percent of the matter and energy of the universe.",
+            "claims": [
+              "c75",
+              "c76"
+            ]
+          },
+          {
+            "text": "Its nature is unknown, and it has been called the most important problem facing 21st-century physics.",
+            "claims": [
+              "c77"
+            ]
+          },
+          {
+            "text": "Perlmutter wrote that they now have the fun of trying to figure out what causes the universe to accelerate.",
+            "claims": [
+              "c78"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "In 2006 Perlmutter shared the 1 million dollar Shaw Prize in Astronomy with Riess and Schmidt, and each winner received a medal and a check for 333,400 dollars.",
+            "claims": [
+              "c79"
+            ]
+          },
+          {
+            "text": "He said that having three co-winners underscores how much such work depends on the teams' efforts.",
+            "claims": [
+              "c80"
+            ]
+          },
+          {
+            "text": "That year he was principal investigator of the SNAP project, the SuperNova/Acceleration Probe.",
+            "claims": [
+              "c83"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "The 2015 Breakthrough Prize in Fundamental Physics was awarded jointly to the two teams, with Perlmutter, Riess and Schmidt named as project leaders.",
+            "claims": [
+              "c81"
+            ]
+          },
+          {
+            "text": "The 3 million dollar prize was split among 51 collaborators.",
+            "claims": [
+              "c82"
+            ]
+          }
+        ],
+        [
+          {
+            "text": "Perlmutter and his colleagues put together 23 concepts that became a course called Sense and Sensibility and Science.",
+            "claims": [
+              "c84"
+            ]
+          },
+          {
+            "text": "In his words, science is designed to help us think, often by trying to figure out where we are making our mistakes.",
+            "claims": [
+              "c85"
+            ]
+          }
+        ]
+      ],
+      "media": [
+        "m1",
+        "m5"
+      ]
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "d1",
+      "question": "What was announced on 8 January 1998?",
+      "versions": [
+        {
+          "says": "The Berkeley Lab press release of that day: studies indicating that the universe will expand forever",
+          "claims": [
+            "c44"
+          ]
+        },
+        {
+          "says": "Berkeley Lab's 2007 retrospective: the first public announcement of evidence for the accelerating expansion of the universe",
+          "claims": [
+            "c46"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "question": "How many distant supernovae with weaker than expected light did the two teams find?",
+      "versions": [
+        {
+          "says": "Nobel press release: over 50",
+          "claims": [
+            "c58"
+          ]
+        },
+        {
+          "says": "Nobel popular science background: some 50",
+          "claims": [
+            "c59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "question": "In what year did Brian Schmidt's team begin its work?",
+      "versions": [
+        {
+          "says": "American Institute of Physics, 2011: in 1994",
+          "claims": [
+            "c18"
+          ]
+        },
+        {
+          "says": "University of Washington release, December 1998: in 1995",
+          "claims": [
+            "c-fix-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "text": "We did not find what Carl Pennypacker's role in the project was after 1992.",
+      "claims": [
+        "c15",
+        "c22"
+      ]
+    },
+    {
+      "text": "We did not find how many members the Supernova Cosmology Project had in 1998; the 2015 Breakthrough Prize was split among 51 collaborators from the two teams.",
+      "claims": [
+        "c81",
+        "c82"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "ארבעת סביו וסבותיו של פרלמוטר היגרו לארצות הברית בבגרותם הצעירה מעיירות וכפרים יהודיים במזרח אירופה.",
+      "source": "src1",
+      "quote": "My four grandparents all immigrated as young adults to the United States from Eastern European Jewish towns and villages",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c2",
+      "text": "פרלמוטר מתאר את דור סביו כדור של אינטלקטואלים עניים אך אופטימיים.",
+      "source": "src1",
+      "quote": "This was a generation of poor but optimistic intellectuals",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c3",
+      "text": "סבו של פרלמוטר התפרנס מריתוך במספנות במלחמת העולם השנייה ואחר כך ממזנון כריכים, ובשעות הפנאי היה חוקר ומורה אוטודידקט לספרות יידיש ולהיסטוריה.",
+      "source": "src1",
+      "quote": "although he earned a living welding in the shipyards during the Second World War and later ran a sandwich stand ... was by avocation a self-educated scholar and teacher of Yiddish literature and history.",
+      "locator": "פסקאות הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c4",
+      "text": "הוריו של פרלמוטר, ילדיהם היחידים של הסבים, נעשו שניהם פרופסורים: אמו פליס דיווידסון פרלמוטר בעבודה סוציאלית ובמנהל חברתי, ואביו דניאל ד. פרלמוטר בהנדסה כימית.",
+      "source": "src1",
+      "quote": "their only children, my parents, both became professors, ... my mother, Felice Davidson Perlmutter, in Social Work and Social Administration ... my father, Daniel D. Perlmutter, in Chemical Engineering.",
+      "locator": "הפסקה השנייה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c5",
+      "text": "בהספד על אמו של פרלמוטר, פליס פרלמוטר, נכתב שהשבעה תתקיים בבית המשפחה.",
+      "source": "src5",
+      "quote": "Shivah will be observed at the family home from 3 to 8 p.m. Thursday, Friday, and Saturday, Aug. 1, 2, and 3.",
+      "locator": "הפסקה האחרונה (סידורי האבל)",
+      "status": "confirmed"
+    },
+    {
+      "id": "c6",
+      "text": "ההספד על אמו מזכיר את פעילותה בצוות לקשרי שחורים ויהודים של המועצה היהודית ליחסי קהילה.",
+      "source": "src5",
+      "quote": "Black-Jewish Relations Task Force of the Jewish Community Relations Council",
+      "locator": "גוף ההספד, פסקת הפעילות הקהילתית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c7",
+      "text": "פרלמוטר נולד ב-1959 בשמפיין-אורבנה שבאילינוי, ארצות הברית.",
+      "source": "src2",
+      "quote": "Born 1959 in Champaign-Urbana, IL, USA.",
+      "locator": "תיבת חתני הפרס",
+      "status": "confirmed"
+    },
+    {
+      "id": "c8",
+      "text": "פרלמוטר גדל בשכונת ווסט מאונט איירי.",
+      "source": "src19",
+      "quote": "who grew up in West Mt. Airy",
+      "locator": "פתיחת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c9",
+      "text": "פרלמוטר הוא בוגר בית הספר גרין סטריט פרנדס ובית הספר ג'רמנטאון פרנדס.",
+      "source": "src19",
+      "quote": "a graduate of graduate of Greene Street Friends School, Germantown Friends School",
+      "locator": "פתיחת הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c10",
+      "text": "פרלמוטר ושתי אחיותיו, שירה וטובה, למדו בבתי ספר שעודדו יצירתיות, חשיבה ביקורתית ומעורבות חברתית.",
+      "source": "src1",
+      "quote": "my two sisters, Shira and Tova, and I attended ... encouraged creativity, critical thought, and social concerns;",
+      "locator": "פסקת הילדות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c11",
+      "text": "כשהתחיל ללמוד בהרווארד ב-1977, שקל פרלמוטר לימודים כפולים בפילוסופיה ובפיזיקה.",
+      "source": "src1",
+      "quote": "So starting Harvard, in 1977, I considered double majoring in Philosophy and Physics",
+      "locator": "פסקת הרווארד",
+      "status": "confirmed"
+    },
+    {
+      "id": "c12",
+      "text": "פרלמוטר סיים את התואר בפיזיקה בהרווארד ב-1981 בהצטיינות יתרה, וב-1986 השלים דוקטורט אצל ריצ'רד מולר, פרופסור לפיזיקה בברקלי.",
+      "source": "src7",
+      "quote": "Perlmutter graduated magna cum laude in physics from Harvard University in 1981 ... He completed his Ph.D. with Richard Muller, UC Berkeley professor of physics, in 1986.",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c13",
+      "text": "בשנתו השנייה בלימודים המתקדמים מצא פרלמוטר קבוצת מחקר לא שגרתית, תוססת ואקלקטית בהובלת פרופסור ריצ'רד מולר.",
+      "source": "src1",
+      "quote": "In my second year was lucky enough to find an unusual, dynamic, eclectic research group led by Professor Richard Muller.",
+      "locator": "פסקת הלימודים המתקדמים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c14",
+      "text": "פרלמוטר התמקד בפרויקט חיפוש סופרנובות בטלסקופ רובוטי, ועד שקיבל את הדוקטורט ב-1986 החיפוש האוטומטי כבר פעל בהצלחה.",
+      "source": "src1",
+      "quote": "I soon focused on the robotic-telescope supernova project ... By the time I graduated with my PhD in 1986 the automated supernova search was successfully up and running",
+      "locator": "פסקת הלימודים המתקדמים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c15",
+      "text": "בסוף 1987 הציעו פרלמוטר וד״ר קרל פניפאקר פרויקט חדש.",
+      "source": "src1",
+      "quote": "Dr. Carl Pennypacker ... Late in 1987 Carl and I thus proposed a new project",
+      "locator": "פסקת הפרויקט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c16",
+      "text": "לפי מעבדת ברקלי, פרלמוטר היה ממייסדי פרויקט הקוסמולוגיה של סופרנובות ב-1988, שמטרתו לפתח שיטות למדידת קצב התפשטות היקום בעזרת סופרנובות רחוקות.",
+      "source": "src6",
+      "quote": "The Supernova Cosmology Project was cofounded by Perlmutter in 1988 ... to devise methods of using distant supernovae to measure the expansion rate of the universe",
+      "locator": "פרק ההיסטוריה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c17",
+      "text": "פרויקט הסופרנובות היה אחד מפרויקטי היסוד של המרכז החדש לאסטרופיזיקה של חלקיקים בברקלי.",
+      "source": "src1",
+      "quote": "was one of the founding projects of Berkeley's new Center for Particle Astrophysics.",
+      "locator": "פסקת הפרויקט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c18",
+      "text": "לפי המכון האמריקאי לפיזיקה, התגלית הוכרזה ב-1998 בידי שתי קבוצות: האחת בראשות פרלמוטר, שהחלה לעבוד ב-1988, והשנייה בראשות בריאן שמידט, שהחלה ב-1994 ואדם ריס הצטרף אליה מאוחר יותר.",
+      "source": "src9",
+      "quote": "Announced in 1998 by two research teams — one headed by Saul Perlmutter, which began its work in 1988 ... the other by Brian Schmidt, which began its work in 1994 and was later joined by Adam Riess",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c19",
+      "text": "קרל פניפאקר סיפר שהדבר הבולט ביותר בפרויקט היה הספקנות העצומה, ושאיש לא האמין שיצליחו.",
+      "source": "src7",
+      "quote": "The most striking part of the project was the huge skepticism, ... Nobody believed we could do it,",
+      "locator": "פרק תולדות הצוות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c20",
+      "text": "אסטרונומים רבים השתכנעו שיהיה קשה מאוד, אם לא בלתי אפשרי, להשתמש בסופרנובות מסוג Ia ככלי קוסמולוגי.",
+      "source": "src12",
+      "quote": "convinced many astronomers that Type Ia supernovae would be very difficult if not impossible to use as cosmological tools",
+      "locator": "פרק ההיסטוריה המוקדמת",
+      "status": "confirmed"
+    },
+    {
+      "id": "c21",
+      "text": "ב-1992 מצאה הקבוצה סופרנובה מסוג Ia בהסטה לאדום של 0.45, וכך הכפילה את המדגם העולמי של סופרנובות בהסטה לאדום גבוהה.",
+      "source": "src1",
+      "quote": "we had found a Type Ia supernova at z = 0.45 – doubling the world's high-redshift sample.",
+      "locator": "פסקת הפרויקט, 1992",
+      "status": "confirmed"
+    },
+    {
+      "id": "c22",
+      "text": "ב-1992 התבקש פרלמוטר להחליף את ריצ'רד מולר בהובלת קבוצת המחקר על סופרנובות.",
+      "source": "src1",
+      "quote": "when I was asked to take over from Rich as leader of the supernova research group",
+      "locator": "פסקת הפרויקט, 1992",
+      "status": "confirmed"
+    },
+    {
+      "id": "c23",
+      "text": "ריצ'רד מולר, המנחה לשעבר של פרלמוטר, ייחס לו שתי תכונות גדולות: אופטימיות והתמדה.",
+      "source": "src8",
+      "quote": "two great qualities: his optimism and his persistence.",
+      "locator": "פרק העמיתים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c24",
+      "text": "שתי הקבוצות ציפו למצוא סימנים לכך שהתפשטות היקום מאטה.",
+      "source": "src3",
+      "quote": "They expected to find signs that the expansion of the Universe was slowing down",
+      "locator": "עמ' 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c25",
+      "text": "סופרנובות, כלומר פיצוצי כוכבים, הפכו לנרות התקניים החדשים: ככל שאורו של כוכב עמום יותר, כך הוא רחוק יותר.",
+      "source": "src3",
+      "quote": "Supernovae – star explosions – became the new standard candles. ... the dimmer its light, the farther away the star.",
+      "locator": "עמ' 3; עמ' 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c26",
+      "text": "סופרנובה מסוג Ia היא פיצוץ של כוכב זקן ודחוס מאוד, כבד כמו השמש וקטן כמו כדור הארץ.",
+      "source": "src3",
+      "quote": "the explosion of an extremely compact old star that is as heavy as the Sun but as small as the Earth",
+      "locator": "עמ' 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c27",
+      "text": "במשך כמה שבועות סופרנובה אחת כזאת יכולה לפלוט אור כמו גלקסיה שלמה.",
+      "source": "src3",
+      "quote": "During a few weeks, a single such supernova can emit as much light as an entire galaxy.",
+      "locator": "עמ' 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c28",
+      "text": "בגלקסיה טיפוסית מתרחשים רק פיצוץ סופרנובה אחד או שניים באלף שנה.",
+      "source": "src3",
+      "quote": "In a typical galaxy only one or two supernova explosions occur in a thousand years.",
+      "locator": "עמ' 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c29",
+      "text": "הטריק היה להשוות שתי תמונות של אותה פיסת שמיים קטנה.",
+      "source": "src3",
+      "quote": "The trick was to compare two images of the same small piece of the sky",
+      "locator": "עמ' 4",
+      "status": "confirmed"
+    },
+    {
+      "id": "c30",
+      "text": "חיישני הדמיה דיגיטליים רגישים לאור מסוג CCD היו חיוניים לחיפוש.",
+      "source": "src3",
+      "quote": "Crucial were the light-sensitive digital imaging sensors – charged-coupled devices or CCD",
+      "locator": "עמ' 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c31",
+      "text": "החוקרים היו צריכים לפעול מהר, כי סופרנובה דועכת במהירות.",
+      "source": "src3",
+      "quote": "They needed to act fast because a supernova fades quickly.",
+      "locator": "עמ' 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c32",
+      "text": "הקבוצה הצליחה להבטיח אצוות שלמות של כמה סופרנובות רחוקות.",
+      "source": "src1",
+      "quote": "we were able to guarantee entire \"batches\" of multiple high-redshift supernovae",
+      "locator": "פסקת הפרויקט, 1994",
+      "status": "confirmed"
+    },
+    {
+      "id": "c33",
+      "text": "עד 1994 יכלה קבוצת הפרויקט לגלות סופרנובות לפי דרישה.",
+      "source": "src15",
+      "quote": "By 1994, the SCP team could discover supernovae “on demand,”",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c34",
+      "text": "התמונות הדיגיטליות הושוו לתמונות קודמות בעזרת תוכנת חיסור.",
+      "source": "src15",
+      "quote": "Its digital images were compared with earlier images using “subtraction” software.",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c35",
+      "text": "הקבוצה השתמשה במצלמה רחבת שדה לטלסקופ האנגלו-אוסטרלי בקוטר 3.9 מטר בסיידינג ספרינג שבאוסטרליה, בטלסקופ בקוטר 4 מטר במצפה סרו טולולו בצ'ילה ובטלסקופ קק בקוטר 10 מטר על מאונה קיאה בהוואי.",
+      "source": "src12",
+      "quote": "a wide-field imager for the 3.9-meter Anglo-Australian Telescope at Siding Spring in Australia ... the 4-meter telescope at the Cerro Tololo Inter-American Observatory (CTIO) in Chile ... the Keck 10-meter telescope on Mauna Kea in Hawaii",
+      "locator": "פרק הטלסקופים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c36",
+      "text": "בין הטלסקופים של הקבוצה היה גם טלסקופ החלל האבל של נאס״א.",
+      "source": "src11",
+      "quote": "NASA's Hubble Space Telescope",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c37",
+      "text": "הצוות, שהפך לבינלאומי, עבד יחד מסביב לשעון.",
+      "source": "src1",
+      "quote": "our now-international team of scientists was working together round-the-clock",
+      "locator": "פסקת הפרויקט",
+      "status": "confirmed"
+    },
+    {
+      "id": "c38",
+      "text": "בפרויקט השתתפו מדענים מארצות הברית, צרפת, שוודיה, בריטניה, צ'ילה, יפן, ספרד ומדינות נוספות.",
+      "source": "src6",
+      "quote": "the United States, France, Sweden, the United Kingdom, Chile, Japan, Spain, and other countries",
+      "locator": "פרק הצוות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c39",
+      "text": "פרלמוטר אישש את מסקנות התצפית שלו באלפי סימולציות.",
+      "source": "src15",
+      "quote": "He confirmed his observational conclusions by running thousands of simulations",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c40",
+      "text": "ב-1997 ניתחה הקבוצה את 42 הסופרנובות מסוג Ia שאספה, והתברר שההתפשטות דווקא מואצת.",
+      "source": "src1",
+      "quote": "Finally, in 1997, we were analyzing our haul of 42 Type Ia supernovae ... so it was actually speeding up",
+      "locator": "פסקת התגלית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c41",
+      "text": "פרלמוטר סיפר ששרשרת הניתוח הייתה ארוכה כל כך שבהתחלה הם היססו להאמין לתוצאה, אבל ככל שניתחו אותה יותר, היא סירבה להיעלם.",
+      "source": "src7",
+      "quote": "The chain of analysis was so long that at first we were reluctant to believe our result, ... But the more we analyzed it, the more it wouldn't go away.",
+      "locator": "פרק התגלית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c42",
+      "text": "פרלמוטר אמר שזה כנראה ה\"אהה\" האיטי ביותר בתולדות המדע, וככל שכיילו את הנתונים, ההפתעה התחדדה.",
+      "source": "src4",
+      "quote": "I think this has to be the slowest \"Aha!\" in the history of science ... the more we calibrated it, the more the surprise sharpened up",
+      "locator": "תמליל הראיון, אוקטובר 2011",
+      "status": "confirmed"
+    },
+    {
+      "id": "c43",
+      "text": "פרלמוטר אמר שהקבוצה רצתה שהתוצאות יוצגו בעיתונות כשקולות לעומק ומפוכחות.",
+      "source": "src12",
+      "quote": "We wanted the results to be presented in the press as thoroughly considered, sober-minded",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c44",
+      "text": "ב-8 בינואר 1998, בכנס השנתי של האגודה האסטרונומית האמריקאית, הוצגו מחקרים חדשים על כוכבים מתפוצצים בקצות החלל, שלפיהם היקום יתפשט לעד.",
+      "source": "src11",
+      "quote": "New studies of exploding stars in the farthest reaches of deep space indicate that the universe will expand forever ... Jan. 8 at the annual meeting of the American Astronomical Society.",
+      "locator": "פסקת הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c45",
+      "text": "התוצאה נשענה על ניתוח 40 מתוך כ-65 הסופרנובות שהתגלו עד אז.",
+      "source": "src11",
+      "quote": "This result rests on analysis of 40 of the roughly 65 supernovae so far discovered",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c46",
+      "text": "לפי מעבדת ברקלי, פרויקט הקוסמולוגיה של סופרנובות פרסם ב-8 בינואר 1998 את ההודעה הפומבית הראשונה על ראיות להתפשטות מואצת של היקום.",
+      "source": "src12",
+      "quote": "made the first public announcement of evidence for the accelerating expansion of the universe on January 8, 1998",
+      "locator": "גוף הכתבה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c47",
+      "text": "ב-1998 אמר פרלמוטר שאם הנתונים יחזיקו מעמד, נדע שאנחנו חיים ביקום שיתקיים לעד.",
+      "source": "src12",
+      "quote": "If these data hold up, then we can know we are in a universe that will exist forever,",
+      "locator": "ציטוטים מ-1998",
+      "status": "confirmed"
+    },
+    {
+      "id": "c48",
+      "text": "פרלמוטר אמר אז שנראה שלראשונה רואים ראיה ישירה לכך שהקבוע הקוסמולוגי אמיתי, ושהגלקסיות הרחוקות נראות כמאיצות החוצה.",
+      "source": "src12",
+      "quote": "And we seem to be seeing, for the first time, direct evidence that the cosmological constant is real. ... No big crunch. The galaxies out there seem to be accelerating outward.",
+      "locator": "ציטוטים מ-1998",
+      "status": "confirmed"
+    },
+    {
+      "id": "c49",
+      "text": "איינשטיין הוסיף למשוואותיו קבוע שקרא לו הקבוע הקוסמולוגי, ומאוחר יותר ראה בהכנסתו טעות גדולה.",
+      "source": "src3",
+      "quote": "Einstein added a constant to his equations that he called the cosmological constant. ... Later, Einstein would consider the insertion of the cosmological constant a big mistake.",
+      "locator": "עמ' 3",
+      "status": "confirmed"
+    },
+    {
+      "id": "c50",
+      "text": "באותה שאלה עסקה גם קבוצה חדשה ומתחרה של חוקרי סופרנובות מנוסים, שאורגנה בידי בריאן שמידט, ובה גם אדם ריס.",
+      "source": "src1",
+      "quote": "And so was a new, competing team of experienced supernova researchers, organized by co-Laureate Brian Schmidt. ... including co-Laureate Adam Riess",
+      "locator": "פסקת התגלית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c51",
+      "text": "שתי קבוצות המחקר התחרו זו בזו במיפוי היקום בעזרת מציאת הסופרנובות הרחוקות ביותר.",
+      "source": "src3",
+      "quote": "The two research teams raced each other to map the Universe by finding the most distant supernovae",
+      "locator": "עמ' 2",
+      "status": "confirmed"
+    },
+    {
+      "id": "c52",
+      "text": "לדברי פרלמוטר, שתי הקבוצות היו יריבות עזות, והיו שמחות מאוד להוכיח זו את טעותה של זו אילו היה אפשר.",
+      "source": "src4",
+      "quote": "the two teams were fierce rivals and would have been very glad to prove each other wrong if it had been possible!",
+      "locator": "תמליל הראיון, אוקטובר 2011",
+      "status": "confirmed"
+    },
+    {
+      "id": "c53",
+      "text": "בתוך שישה שבועות הודיעה גם הקבוצה השנייה על אותן תוצאות בסיסיות.",
+      "source": "src4",
+      "quote": "within 6 weeks the other team had also announced the same basic results.",
+      "locator": "תמליל הראיון, אוקטובר 2011",
+      "status": "confirmed"
+    },
+    {
+      "id": "c54",
+      "text": "בפברואר 1998, בכנס של אוניברסיטת קליפורניה בלוס אנג'לס על חומר אפל שנערך במרינה דל ריי, היה ברור ששתי הקבוצות הגיעו לאותה מסקנה: התפשטות היקום מואצת.",
+      "source": "src12",
+      "quote": "It was clear that both groups had reached the same conclusion: the expansion of the universe is accelerating. ... In February, at a UCLA symposium on dark matter held at Marina Del Rey in California",
+      "locator": "פרק פברואר 1998",
+      "status": "confirmed"
+    },
+    {
+      "id": "c55",
+      "text": "אדם ריס אמר שכשהתחילו את הפרויקט לא היה שום רמז לכך.",
+      "source": "src7",
+      "quote": "There was no hint of this when we started the project,",
+      "locator": "פרק התגלית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c56",
+      "text": "ריס היה חוקר בתר-דוקטורט באוניברסיטת ברקלי ועבד עם האסטרונום אלכס פיליפנקו.",
+      "source": "src7",
+      "quote": "Riess was a postdoctoral fellow at UC Berkeley working with astronomer Alex Filippenko",
+      "locator": "פרק התגלית",
+      "status": "confirmed"
+    },
+    {
+      "id": "c57",
+      "text": "התגלית הפתיעה לגמרי אפילו את חתני הפרס עצמם.",
+      "source": "src2",
+      "quote": "The discovery came as a complete surprise even to the Laureates themselves.",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c58",
+      "text": "שתי קבוצות המחקר מצאו יותר מ-50 סופרנובות רחוקות שאורן היה חלש מהצפוי.",
+      "source": "src2",
+      "quote": "the two research teams found over 50 distant supernovae whose light was weaker than expected",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c59",
+      "text": "הקבוצות מצאו כ-50 סופרנובות רחוקות שאורן נראה חלש מהצפוי.",
+      "source": "src3",
+      "quote": "they found some 50 distant supernovae whose light seemed weaker than expected",
+      "locator": "עמ' 5",
+      "status": "confirmed"
+    },
+    {
+      "id": "c60",
+      "text": "מאמר הקבוצה מבוסס על ניתוח 42 סופרנובות מסוג Ia שגילה פרויקט הקוסמולוגיה של סופרנובות.",
+      "source": "src10",
+      "quote": "based on the analysis of 42 Type Ia supernovae discovered by the Supernova Cosmology Project.",
+      "locator": "תקציר; תאריך הגשה 8.12.1998",
+      "status": "confirmed"
+    },
+    {
+      "id": "c61",
+      "text": "לפי המאמר, הנתונים מראים שהקבוע הקוסמולוגי שונה מאפס וחיובי, בהסתברות של 99% כולל אי-הוודאויות השיטתיות שזוהו.",
+      "source": "src10",
+      "quote": "the data indicate that the cosmological constant is non-zero and positive ... P(Lambda > 0) = 99%, including the identified systematic uncertainties",
+      "locator": "תקציר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c62",
+      "text": "פרלמוטר הדגיש שהתגלית הייתה במידה רבה מאמץ קבוצתי.",
+      "source": "src7",
+      "quote": "This discovery was very much a team effort,",
+      "locator": "פרק הצוות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c63",
+      "text": "הודעת אוניברסיטת וושינגטון על פריצת הדרך של השנה בכתב העת סיינס מציינת את פרויקט הקוסמולוגיה של סופרנובות בראשות סול פרלמוטר ממעבדת לורנס ברקלי.",
+      "source": "src14",
+      "quote": "the Supernova Cosmology Project, headed by Saul Perlmutter of the Lawrence Berkeley National Laboratory",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c64",
+      "text": "תוצאות שתי הקבוצות נבחרו יחד לפריצת הדרך של השנה של כתב העת סיינס ב-1998.",
+      "source": "src13",
+      "quote": "were jointly named the \"breakthrough of the year\" by the journal Science in 1998.",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c65",
+      "text": "פרס נובל לפיזיקה 2011 הוענק על גילוי ההתפשטות המואצת של היקום באמצעות תצפיות בסופרנובות רחוקות.",
+      "source": "src2",
+      "quote": "for the discovery of the accelerating expansion of the Universe through observations of distant supernovae",
+      "locator": "פתיחת ההודעה, 4.10.2011",
+      "status": "confirmed"
+    },
+    {
+      "id": "c66",
+      "text": "מחצית הפרס הוענקה לסול פרלמוטר, והמחצית השנייה חולקה שווה בשווה בין בריאן שמידט לאדם ריס.",
+      "source": "src2",
+      "quote": "with one half to Saul Perlmutter and the other half to be shared equally between Brian Schmidt and Adam Riess.",
+      "locator": "פתיחת ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c67",
+      "text": "סכום הפרס היה 10 מיליון כתר שוודי, כ-1.5 מיליון דולר אמריקאי.",
+      "source": "src6",
+      "quote": "10 million Swedish kroner (about 1.5 million U.S. dollars)",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c68",
+      "text": "פרלמוטר שמע על הפרס לראשונה מכתב שוודי שהתקשר בסביבות 2:45 לפנות בוקר לבקש ראיון, כי האקדמיה של נובל התקשרה תחילה למספר שגוי.",
+      "source": "src8",
+      "quote": "from a Swedish reporter calling around 2:45 a.m. for an interview. ... The Nobel Academy had originally called a wrong number,",
+      "locator": "פרק הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c69",
+      "text": "פרלמוטר ואשתו ישנו שינה עמוקה כשהגיעה השיחה הראשונה, מכתב משוודיה ששאל אותו מה הוא מרגיש, והוא השיב: מרגיש לגבי מה?",
+      "source": "src4",
+      "quote": "We were sound asleep! And we got the first call from a reporter from Sweden, actually, who asked me how I felt. ... How do I feel about what?",
+      "locator": "תמליל הראיון, פתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c70",
+      "text": "אשתו של פרלמוטר מיהרה למחשב לבדוק אם זו מתיחה.",
+      "source": "src4",
+      "quote": "my wife, of course, rushed to the computer to check to see whether this was a hoax!",
+      "locator": "תמליל הראיון, אוקטובר 2011",
+      "status": "confirmed"
+    },
+    {
+      "id": "c71",
+      "text": "אשתו של פרלמוטר היא לורה נלסון, ובתם נועה הייתה אז בת שמונה.",
+      "source": "src1",
+      "quote": "Perhaps when my wife, Laura Nelson, and I send our now eight-year-old daughter, Noa, to college",
+      "locator": "הפסקה האחרונה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c72",
+      "text": "בתו נועה, בת שמונה, אמרה לו: שמעתי שזכית בפרס נובל.",
+      "source": "src8",
+      "quote": "I heard you won the Nobel Prize,",
+      "locator": "פרק הפתיחה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c73",
+      "text": "במסיבת העיתונאים בעשר בבוקר אמר פרלמוטר שכדי להיכנס לתחום הזה צריך ליהנות מכך שהמוח מסתחרר.",
+      "source": "src8",
+      "quote": "I think you have to enjoy having your mind boggled to go into this field,",
+      "locator": "פרק מסיבת העיתונאים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c74",
+      "text": "שר האנרגיה של ארצות הברית, סטיבן צ'ו, אמר שעבודתו של פרלמוטר הראתה שהתפשטות היקום מואצת ולא מאטה.",
+      "source": "src6",
+      "quote": "His groundbreaking work showed us that the expansion of the universe is actually speeding up rather than slowing down.",
+      "locator": "ציטוט צ'ו",
+      "status": "confirmed"
+    },
+    {
+      "id": "c75",
+      "text": "לפי הודעת פרס נובל, האנרגיה האפלה מהווה כשלושה רבעים מהיקום.",
+      "source": "src2",
+      "quote": "dark energy constitutes about three quarters of the Universe.",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c76",
+      "text": "לפי אוניברסיטת ברקלי, האנרגיה האפלה מהווה באופן תיאורטי 73 אחוז מהחומר והאנרגיה ביקום.",
+      "source": "src7",
+      "quote": "Though dark energy theoretically makes up 73 percent of the matter and energy of the universe,",
+      "locator": "פרק האנרגיה האפלה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c77",
+      "text": "מעבדת ברקלי מתארת את האנרגיה האפלה ככוח מסתורי שפועל נגד הכבידה ומגדיל את המרחק בין הגלקסיות, וכותבת שטבעה אינו ידוע ושהוא כונה הבעיה החשובה ביותר שעומדת בפני הפיזיקה של המאה ה-21.",
+      "source": "src6",
+      "quote": "a mysterious force that acts to oppose gravity and increase the distance among galaxies ... The nature of dark energy is unknown and has been termed the most important problem facing 21st century physics.",
+      "locator": "פרק האנרגיה האפלה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c78",
+      "text": "פרלמוטר כתב שעכשיו נותר להם התענוג לנסות להבין מה גורם ליקום להאיץ.",
+      "source": "src1",
+      "quote": "We now have the fun of trying to figure out what it is that causes the universe to accelerate.",
+      "locator": "הפרק המסכם",
+      "status": "confirmed"
+    },
+    {
+      "id": "c79",
+      "text": "ב-2006 חלק פרלמוטר את פרס שאו באסטרונומיה, בסך מיליון דולר, עם אדם ריס ועם בריאן שמידט, וכל זוכה קיבל מדליה והמחאה על 333,400 דולר.",
+      "source": "src13",
+      "quote": "Perlmutter shares the $1 million prize with Adam Riess of Johns Hopkins University ... Each winner of the 2006 Shaw Prize in Astronomy will receive a medal and a check for $333,400. ... the High-Z Supernova Search Team, led by co-prize-winner Schmidt",
+      "locator": "פתיחת ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c80",
+      "text": "פרלמוטר אמר שעצם העובדה שיש שלושה זוכים מדגישה עד כמה עבודה כזאת תלויה במאמצי הצוותים.",
+      "source": "src13",
+      "quote": "That there are three co-winners also underscores how such work is dependent on the teams' efforts",
+      "locator": "ציטוט פרלמוטר",
+      "status": "confirmed"
+    },
+    {
+      "id": "c81",
+      "text": "פרס פריצת הדרך בפיזיקה יסודית לשנת 2015 הוענק במשותף לפרויקט הקוסמולוגיה של סופרנובות ולקבוצת החיפוש אחר סופרנובות בהסטה לאדום גבוהה, ופרלמוטר, ריס ושמידט צוינו כראשי הפרויקטים.",
+      "source": "src16",
+      "quote": "was awarded jointly to the Supernova Cosmology Project and the High-z Supernova Search Team ... with Saul Perlmutter, Adam Riess and Brian P. Schmidt serving as project leaders",
+      "locator": "דף הזוכים",
+      "status": "confirmed"
+    },
+    {
+      "id": "c82",
+      "text": "פרס פריצת הדרך בפיזיקה יסודית, בסך 3 מיליון דולר, חולק בין 51 משתתפים.",
+      "source": "src17",
+      "quote": "The $3 million prize in Fundamental Physics will be split among a total of 51 collaborators.",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c83",
+      "text": "פרלמוטר היה החוקר הראשי של פרויקט SNAP, גשושית סופרנובה והאצה.",
+      "source": "src13",
+      "quote": "principal investigator of the SuperNova/Acceleration Probe (SNAP) project",
+      "locator": "פסקת הביוגרפיה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c84",
+      "text": "פרלמוטר ועמיתיו גיבשו 23 מושגים שהפכו לקורס בשם Sense and Sensibility and Science.",
+      "source": "src18",
+      "quote": "We ended up with 23 concepts that went on to become a course called “Sense and Sensibility and Science.”",
+      "locator": "פרק ההוראה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c85",
+      "text": "לדברי פרלמוטר, המדע נועד לעזור לנו לחשוב, ולרוב הוא מבוסס על הניסיון להבין איפה אנחנו טועים.",
+      "source": "src18",
+      "quote": "Science is really designed to help us think, often based on trying to figure out where we’re making our mistakes.",
+      "locator": "פרק ההוראה",
+      "status": "confirmed"
+    },
+    {
+      "id": "c86",
+      "text": "בתוכנית הרדיו Fresh Air הסביר פרלמוטר את הממצא בדימוי של תפוח שזורקים באוויר ומצפים שהכבידה תמשוך אותו בחזרה למטה.",
+      "source": "src19",
+      "quote": "throwing an apple up in the air and you would expect that it would be pulled back down due to gravity",
+      "locator": "קטעים מהראיון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c87",
+      "text": "פרלמוטר אמר שהממצא היה הלם די גדול.",
+      "source": "src19",
+      "quote": "it was a pretty big shock",
+      "locator": "קטעים מהראיון",
+      "status": "confirmed"
+    },
+    {
+      "id": "c88",
+      "text": "כתב העת סיינס דיווח על הממצא בכותרת \"כוכבים מתפוצצים מצביעים על כוח דחייה אוניברסלי\".",
+      "source": "src12",
+      "quote": "Exploding stars point to a universal repulsive force",
+      "locator": "פרק הסיקור בעיתונות",
+      "status": "confirmed"
+    },
+    {
+      "id": "c-fix-1",
+      "text": "לפי הודעת אוניברסיטת וושינגטון מדצמבר 1998, הקבוצה של בריאן שמידט נוסדה ב-1995.",
+      "source": "src14",
+      "quote": "The loosely organized team was started in 1995 by Brian Schmidt of the Mount Stromlo and Siding Spring observatories",
+      "locator": "גוף ההודעה",
+      "status": "confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src1",
+      "label": "Nobel Prize website: Saul Perlmutter, Biographical",
+      "url": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/biographical/",
+      "kind": "official",
+      "date": "2011"
+    },
+    {
+      "id": "src2",
+      "label": "Nobel Prize website: Press release, The Nobel Prize in Physics 2011",
+      "url": "https://nobelprize.org/prizes/physics/2011/press-release",
+      "kind": "press-release",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src3",
+      "label": "Nobel Prize website and Royal Swedish Academy of Sciences: Popular science background, Written in the stars",
+      "url": "https://www.nobelprize.org/uploads/2019/05/popular-physicsprize2011.pdf",
+      "kind": "official",
+      "date": "2011-10"
+    },
+    {
+      "id": "src4",
+      "label": "Nobel Prize website: Telephone interview with Saul Perlmutter (interviewer Adam Smith)",
+      "url": "https://www.nobelprize.org/prizes/physics/2011/perlmutter/interview/",
+      "kind": "official",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src5",
+      "label": "The Philadelphia Inquirer: Felice D. Perlmutter obituary, by Bonnie L. Cook",
+      "url": "https://www.inquirer.com/obituaries/professor-felice-perlmutter-social-work-temple-university-20190731.html",
+      "kind": "news",
+      "date": "2019-07-31"
+    },
+    {
+      "id": "src6",
+      "label": "Lawrence Berkeley National Laboratory News Center: Saul Perlmutter Nobel announcement",
+      "url": "https://newscenter.lbl.gov/2011/10/04/perlmutter-nobel/",
+      "kind": "official",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src7",
+      "label": "UC Berkeley press release: Saul Perlmutter Awarded 2011 Nobel Prize in Physics (Robert Sanders)",
+      "url": "https://vcresearch.berkeley.edu/news/saul-perlmutter-awarded-2011-nobel-prize-physics",
+      "kind": "official",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src8",
+      "label": "UC Berkeley: For Berkeley Physicist, Worldwide Fame and Campus Parking",
+      "url": "https://vcresearch.berkeley.edu/node/19126",
+      "kind": "official",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src9",
+      "label": "American Institute of Physics press release: 2011 Nobel Prize in Physics, Accelerating Expansion of the Universe",
+      "url": "https://www.aip.org/news/2011-nobel-prize-physics-accelerating-expansion-universe",
+      "kind": "press-release",
+      "date": "2011-10-04"
+    },
+    {
+      "id": "src10",
+      "label": "arXiv: Measurements of Omega and Lambda from 42 High-Redshift Supernovae, Perlmutter et al.",
+      "url": "https://arxiv.org/abs/astro-ph/9812133",
+      "kind": "academic",
+      "date": "1998-12-08"
+    },
+    {
+      "id": "src11",
+      "label": "Lawrence Berkeley National Laboratory 1998 press release (hosted by the Isaac Newton Group of Telescopes): Distant Exploding Stars Foretell Fate Of The Universe",
+      "url": "https://www.ing.iac.es/PR/press/berkeley.html",
+      "kind": "press-release",
+      "date": "1998-01-08"
+    },
+    {
+      "id": "src12",
+      "label": "Lawrence Berkeley National Laboratory News Center: Dark Energy's 10th Anniversary (Dan Krotz)",
+      "url": "https://newscenter.lbl.gov/2007/12/12/dark-energys-10th-anniversary-2/",
+      "kind": "official",
+      "date": "2007-12-12"
+    },
+    {
+      "id": "src13",
+      "label": "Lawrence Berkeley National Laboratory press release: Berkeley Lab's Saul Perlmutter Wins Shaw Prize in Astronomy",
+      "url": "https://newscenter.lbl.gov/2006/06/21/berkeley-labs-saul-perlmutter-wins-shaw-prize-in-astronomy/",
+      "kind": "press-release",
+      "date": "2006-06-21"
+    },
+    {
+      "id": "src14",
+      "label": "University of Washington press release: UW astronomers have a hand in Science Breakthrough of the Year",
+      "url": "https://www.washington.edu/news/1998/12/17/uw-astronomers-have-a-hand-in-science-breakthrough-of-the-year/",
+      "kind": "press-release",
+      "date": "1998-12-17"
+    },
+    {
+      "id": "src15",
+      "label": "NERSC, Lawrence Berkeley National Laboratory: NERSC Played Key Role in Nobel Laureate's Discovery (Jon Bashor)",
+      "url": "https://www.nersc.gov/news-and-events/news/nobel-laureate-blazed-new-trails-in-computational-cosmology",
+      "kind": "official"
+    },
+    {
+      "id": "src16",
+      "label": "Breakthrough Prize Foundation: Fundamental Physics Breakthrough Prize 2015",
+      "url": "https://breakthroughprize.org/Laureates/1/P1/Y2015",
+      "kind": "official",
+      "date": "2014-11"
+    },
+    {
+      "id": "src17",
+      "label": "Lawrence Berkeley National Laboratory press release: Berkeley Lab Scientists Recipients of 2015 Breakthrough Prizes",
+      "url": "https://newscenter.lbl.gov/2014/11/10/berkeley-lab-scientists-recipients-of-2015-breakthrough-prizes/",
+      "kind": "press-release",
+      "date": "2014-11-10"
+    },
+    {
+      "id": "src18",
+      "label": "Harvard Alumni Association: Surprise, You Won a Nobel (alumni feature)",
+      "url": "https://alumni.harvard.edu/community/stories/surprise-you-won-nobel",
+      "kind": "other"
+    },
+    {
+      "id": "src19",
+      "label": "WHYY: Former Mt. Airy native and Nobel Prize winner Saul Perlmutter featured on Fresh Air",
+      "url": "https://whyy.org/articles/former-mt-airy-native-saul-perlmutter/",
+      "kind": "news",
+      "date": "2011-11-14"
+    }
+  ],
+  "media": [
+    {
+      "id": "m1",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=kk0vT6xJQdg",
+      "youtube_id": "kk0vT6xJQdg",
+      "source_page": "https://www.youtube.com/watch?v=kk0vT6xJQdg",
+      "source_name": "YouTube",
+      "credit": "UChicago Physical Sciences Division",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s9"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "The 2025 Brinson Lecture by Saul Perlmutter, \"What we Learn When we Learn that the Universe is Accelerating\", on the University of Chicago Physical Sciences Division channel."
+    },
+    {
+      "id": "m2",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=z31rTvGyBh0",
+      "youtube_id": "z31rTvGyBh0",
+      "source_page": "https://www.youtube.com/watch?v=z31rTvGyBh0",
+      "source_name": "YouTube",
+      "credit": "Uppsala universitet",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s6",
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "Nobel laureate in physics Saul Perlmutter at the Nobel Lectures in Uppsala 2011, on the Uppsala University channel."
+    },
+    {
+      "id": "m3",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=QcP1qzvNCBA",
+      "youtube_id": "QcP1qzvNCBA",
+      "source_page": "https://www.youtube.com/watch?v=QcP1qzvNCBA",
+      "source_name": "YouTube",
+      "credit": "Berkeley Lab",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "Saul Perlmutter's Nobel Prize press conference at Berkeley Lab, 4 October 2011, on the Berkeley Lab channel."
+    },
+    {
+      "id": "m4",
+      "kind": "video",
+      "role": "deed",
+      "url": "https://www.youtube.com/watch?v=aR9G_XdGE4w",
+      "youtube_id": "aR9G_XdGE4w",
+      "source_page": "https://www.youtube.com/watch?v=aR9G_XdGE4w",
+      "source_name": "YouTube",
+      "credit": "UC Berkeley",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s8"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "A video titled \"Berkeley Prof. Saul Perlmutter's Nobel Morning\", on the UC Berkeley channel."
+    },
+    {
+      "id": "m5",
+      "kind": "video",
+      "role": "related",
+      "url": "https://www.youtube.com/watch?v=4auxi5MypMs",
+      "youtube_id": "4auxi5MypMs",
+      "source_page": "https://www.youtube.com/watch?v=4auxi5MypMs",
+      "source_name": "YouTube",
+      "credit": "Breakthrough",
+      "licence_url": "https://www.youtube.com/static?template=terms",
+      "hosting": "embed",
+      "illustrates": [
+        "s9"
+      ],
+      "spoken": null,
+      "licence": "YouTube, embedded only (standard YouTube licence)",
+      "caption": "A video titled \"What does it mean for the Universe to expand? Saul Perlmutter on dark energy\", on the Breakthrough Prize channel."
+    }
+  ],
+  "check": {
+    "passed": true,
+    "checker": "W1 + fixer (new-pages line, Claude Duet thread)",
+    "checked_at": "2026-12-15",
+    "counts": {
+      "confirmed": 88,
+      "w1_fixed": 4
+    },
+    "w1": {
+      "date": "2026-12-15",
+      "real": 4,
+      "false": 0,
+      "deferred": 1,
+      "unsettled": 0
+    }
+  },
+  "meta": {
+    "run": "saul-perlmutter-accelerating-universe",
+    "lead_id": "L0059",
+    "pipeline": "new-pages line (Claude Duet thread, 15.12.2026)",
+    "authorship": {
+      "researcher": "researcher agent",
+      "writer": "writer agent"
+    },
+    "identity": {
+      "quote": "Shivah will be observed at the family home from 3 to 8 p.m. Thursday, Friday, and Saturday, Aug. 1, 2, and 3.",
+      "url": "https://www.inquirer.com/obituaries/professor-felice-perlmutter-social-work-temple-university-20190731.html"
+    }
+  },
+  "lang": "en",
+  "translation": {
+    "from": "he",
+    "translator": "writer agent (new-pages line)",
+    "passed": true,
+    "quote_translations": {}
+  }
+}

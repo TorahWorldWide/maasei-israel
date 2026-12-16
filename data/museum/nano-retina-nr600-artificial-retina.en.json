@@ -55,7 +55,9 @@
    ]
   }
  ],
- "hero_media": [],
+ "hero_media": [
+  "m1"
+ ],
  "glance": [
   {
    "label": "Company",
@@ -187,7 +189,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s2",
@@ -431,7 +435,9 @@
      }
     ]
    ],
-   "media": []
+   "media": [
+    "m1"
+   ]
   },
   {
    "id": "s5",
@@ -2031,7 +2037,27 @@
    "date": "2021"
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "m1",
+   "kind": "video",
+   "role": "deed",
+   "url": "https://www.youtube.com/watch?v=A_UrZjn5ikg",
+   "youtube_id": "A_UrZjn5ikg",
+   "source_page": "https://www.youtube.com/watch?v=A_UrZjn5ikg",
+   "source_name": "YouTube",
+   "credit": "רשות החדשנות",
+   "licence": "YouTube, embedded only (standard YouTube licence)",
+   "licence_url": "https://www.youtube.com/static?template=terms",
+   "hosting": "embed",
+   "caption": "An Israel Innovation Authority video about Nano-Retina, titled \"Bio-Convergence - Nano-Retina - Making the blind see!\", from the Innovation Authority's channel.",
+   "illustrates": [
+    "s1",
+    "s4"
+   ],
+   "spoken": null
+  }
+ ],
  "check": {
   "passed": true,
   "checker": "W1 + fixer (new-pages line, Claude Duet thread)",

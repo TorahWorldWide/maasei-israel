@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { Entry } from "@/lib/data";
+import type { CardEntry } from "@/lib/card";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
 import { t, pick, categoryLabel } from "@/lib/i18n";
@@ -42,7 +42,7 @@ function StarPlaceholder({ label }: { label: string }) {
 }
 
 interface EntryCardProps {
-  entry: Entry;
+  entry: CardEntry;
   onClick?: () => void;
   onEraClick?: (eraKey: string) => void;
 }
@@ -51,6 +51,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
   const { lang } = useLang();
   const cats = entryCategories(entry);
   const era = eraOf(entry.year);
+  const sourceCount = entry.citations?.length || entry.source_count || 0;
   const embedUrl =
     entry.media_type === "video_embed" && entry.media_url
       ? normalizeVideoUrl(entry.media_url)
@@ -130,7 +131,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
         </div>
 
         <Link
-          href={`/deed/${entry.id}`}
+          href={entry.href ?? `/deed/${entry.id}`}
           onClick={(e) => e.stopPropagation()}
           className="hover:text-[#e6c66e] transition-colors"
         >
@@ -143,14 +144,14 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
           {pick(lang, entry.description, entry.description_en)}
         </p>
 
-        {entry.citations && entry.citations.length > 0 && (
+        {sourceCount > 0 && (
           <div className="flex items-center gap-1.5 text-[11px] font-medium" style={{ color: "#e6c66e" }}>
             <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            {entry.citations.length === 1
+            {sourceCount === 1
               ? t(lang, "backedBySingle")
-              : `${entry.citations.length} ${t(lang, "sourcesVerified")}`}
+              : `${sourceCount} ${t(lang, "sourcesVerified")}`}
           </div>
         )}
 
@@ -161,7 +162,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
           <ShareProof entry={entry} size="sm" />
         </div>
 
-        <a
+        {entry.source_url && <a
           href={entry.source_url}
           target="_blank"
           rel="noopener noreferrer"
@@ -183,7 +184,7 @@ export default function EntryCard({ entry, onClick, onEraClick }: EntryCardProps
             />
           </svg>
           {t(lang, "source")}: {pick(lang, entry.source_label, entry.source_label_en) || entry.source_url}
-        </a>
+        </a>}
       </div>
     </div>
   );

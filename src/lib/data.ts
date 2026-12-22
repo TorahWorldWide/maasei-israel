@@ -235,7 +235,7 @@ export function visibleInfoboxRows(
 
 // The tags to filter/badge an entry by: the explicit `categories` array when
 // present, otherwise the single `category`.
-export function entryCategories(e: Entry): Category[] {
+export function entryCategories(e: Pick<Entry, "category" | "categories">): Category[] {
   return e.categories && e.categories.length ? e.categories : [e.category];
 }
 

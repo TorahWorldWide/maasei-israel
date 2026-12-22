@@ -9,6 +9,7 @@ interface Props {
   entry: Pick<
     Entry,
     | "id"
+    | "href"
     | "title"
     | "title_en"
     | "source_url"
@@ -30,8 +31,8 @@ export default function ShareProof({ entry, size = "md" }: Props) {
   const text = [
     pick(lang, entry.title, entry.title_en),
     firstQuote ? `"${firstQuote}"` : "",
-    `${t(lang, "source")}: ${pick(lang, entry.source_label, entry.source_label_en)} ${entry.source_url}`,
-    `${t(lang, "shareMore")}: https://maasei-israel.vercel.app/deed/${entry.id}`,
+    entry.source_url ? `${t(lang, "source")}: ${pick(lang, entry.source_label, entry.source_label_en)} ${entry.source_url}` : "",
+    `${t(lang, "shareMore")}: https://maasei-israel.vercel.app${entry.href ?? `/deed/${entry.id}`}`,
   ]
     .filter(Boolean)
     .join("\n");

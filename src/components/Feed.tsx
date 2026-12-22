@@ -3,10 +3,12 @@
 import { useState, useMemo, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import type { Entry } from "@/lib/data";
+import type { CardEntry } from "@/lib/card";
 import { entryCategories } from "@/lib/data";
 import { useLang } from "@/components/LangProvider";
 import { t, categoryLabel } from "@/lib/i18n";
-import { eraOf, erasPresent, eraDisplay } from "@/lib/era";
+import { eraOf, eraFromKey, erasPresent, eraDisplay } from "@/lib/era";
+import { field, normalize, search as searchDocs } from "@/lib/searchText";
 import EntryCard from "./EntryCard";
 
 const CATEGORIES = ["הכל", "חסד", "המצאה מדעית", "תרומה לעולם", "היסטורי"] as const;
@@ -21,19 +23,33 @@ const CAT_BY_KEY: Record<string, string> = Object.fromEntries(
   Object.entries(KEY_BY_CAT).map(([cat, key]) => [key, cat]),
 );
 
+// 22.12: results already fetched in this visit, so Back from a deed page shows them
+// at once and the page keeps its scroll position
+const fetched = new Map<string, CardEntry[]>();
+
+// The search as the server runs it, on the catalog cards alone: only for when the
+// server cannot be reached.
+function searchCards(cards: CardEntry[], query: string): CardEntry[] {
+  const docs = cards.map((c) => ({
+    titles: [c.title, c.title_en ?? ""].map(normalize),
+    fields: [field(100, [c.title, c.title_en], true), field(40, [c.description, c.description_en], true)],
+  }));
+  return searchDocs(docs, query).map((i) => cards[i]);
+}
+
 interface FeedProps {
-  entries: Entry[];
+  entries: CardEntry[];
   // From ?era=1800-1900,2000-2100 — parsed on the server so a shared link renders
   // already filtered instead of flashing the full catalog first.
   initialEras?: string[];
   initialCat?: string;
   initialQuery?: string;
+  // the server's answer to initialQuery, over every deed on the site
+  initialResults?: CardEntry[];
 }
 
-export default function Feed({ entries, initialEras = [], initialCat, initialQuery = "" }: FeedProps) {
+export default function Feed({ entries, initialEras = [], initialCat, initialQuery = "", initialResults }: FeedProps) {
   const { lang } = useLang();
-  const allEras = useMemo(() => erasPresent(entries), [entries]);
-
   // 27.11: category, era and search live in the address (?cat=&era=&q=), so Back
   // from a deed page returns to the exact same filtered catalog. On the client the
   // current address wins (a Back navigation remounts this with the old props).
@@ -44,13 +60,65 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
     return CAT_BY_KEY[key ?? ""] ?? "הכל";
   });
   const [eras, setEras] = useState<string[]>(() => {
+    // a search reaches deeds from centuries the catalog alone does not have
+    const searching = !!(urlParams()?.get("q") ?? initialQuery).trim();
     const valid = new Set(erasPresent(entries).map((e) => e.key));
     const fromUrl = urlParams()?.get("era")?.split(",").filter(Boolean);
-    return (fromUrl ?? initialEras).filter((k) => valid.has(k));
+    return (fromUrl ?? initialEras).filter((k) => valid.has(k) || (searching && eraFromKey(k)));
   });
   const [search, setSearch] = useState<string>(() => urlParams()?.get("q") ?? initialQuery);
   // 27.11: a card (photo included) opens the full deed page, never the old in-between modal
   const router = useRouter();
+
+  // The list below the search box: the catalog, or the deeds the server found for the
+  // query. While an answer is on its way the previous list stays in place.
+  const query = search.trim();
+  const [answer, setAnswer] = useState<{ query: string; results: CardEntry[] } | null>(() => {
+    const q = search.trim();
+    const results = fetched.get(q) ?? (q === initialQuery.trim() ? initialResults : undefined);
+    return q && results ? { query: q, results } : null;
+  });
+  const type = (text: string) => {
+    setSearch(text);
+    if (!text.trim()) setAnswer(null); // back to the catalog
+  };
+  const waiting = !!query && answer?.query !== query;
+  const pool = query && answer ? answer.results : entries;
+
+  useEffect(() => {
+    if (!waiting) return;
+    const abort = new AbortController();
+    const known = fetched.get(query);
+    const timer = setTimeout(
+      async () => {
+        let results = known;
+        if (!results) {
+          try {
+            const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`, { signal: abort.signal });
+            if (!res.ok) throw new Error(`search answered ${res.status}`);
+            results = (await res.json()).results as CardEntry[];
+            fetched.set(query, results);
+          } catch (e) {
+            if (abort.signal.aborted) return;
+            console.error("[search]", e);
+            results = searchCards(entries, query);
+          }
+        }
+        if (!abort.signal.aborted) setAnswer({ query, results });
+      },
+      known ? 0 : 200,
+    );
+    return () => {
+      clearTimeout(timer);
+      abort.abort();
+    };
+  }, [waiting, query, entries]);
+
+  const allEras = useMemo(() => {
+    const chosen = eras.map(eraFromKey).filter((e) => e !== null);
+    const byKey = new Map([...erasPresent(entries), ...erasPresent(pool), ...chosen].map((e) => [e.key, e]));
+    return [...byKey.values()].sort((a, b) => a.from - b.from);
+  }, [entries, pool, eras]);
 
   const skipUrlWrite = useRef(true);
 
@@ -78,20 +146,9 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
   // Everything except the era filter — the era counters are computed off this so
   // they stay truthful under an active category/search.
   const beforeEra = useMemo(() => {
-    return entries.filter((e) => {
-      if (category !== "הכל" && !entryCategories(e).includes(category as Entry["category"]))
-        return false;
-      if (search.trim()) {
-        const q = search.trim().toLowerCase();
-        const haystack = [e.title, e.description, e.title_en, e.description_en]
-          .filter(Boolean)
-          .join(" ")
-          .toLowerCase();
-        if (!haystack.includes(q)) return false;
-      }
-      return true;
-    });
-  }, [entries, category, search]);
+    if (category === "הכל") return pool;
+    return pool.filter((e) => entryCategories(e).includes(category as Entry["category"]));
+  }, [pool, category]);
 
   const eraCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -117,7 +174,7 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
             type="search"
             placeholder={t(lang, "searchPlaceholder")}
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => type(e.target.value)}
             className="w-full pr-10 pl-4 py-2.5 rounded-full border border-[rgba(201,168,74,0.25)] bg-[#0f234d]/70 text-sm text-white placeholder:text-blue-200/40 focus:outline-none focus:ring-2 focus:ring-[#c9a84a]/40 focus:border-[#c9a84a]/60 transition-shadow"
             aria-label={t(lang, "searchAria")}
           />
@@ -189,23 +246,29 @@ export default function Feed({ entries, initialEras = [], initialCat, initialQue
       </div>
 
       {/* Results count */}
-      {search.trim() && (
-        <p className="text-sm text-blue-200/60 mb-5">
-          {filtered.length} {t(lang, "resultsWord")} &ldquo;{search}&rdquo;
+      {query && (
+        <p className="text-sm text-[#5a4a3a] mb-5" role="status">
+          {waiting ? (
+            t(lang, "searching")
+          ) : (
+            <>
+              {filtered.length} {t(lang, "resultsWord")} &ldquo;<bdi>{query}</bdi>&rdquo;
+            </>
+          )}
         </p>
       )}
 
       {/* Grid */}
-      {filtered.length === 0 ? (
-        <div className="text-center py-20 text-blue-200/40">
+      {filtered.length === 0 && !waiting ? (
+        <div className="text-center py-20 text-[#5a4a3a]">
           <p className="text-lg">{t(lang, "noItems")}</p>
           <button
             onClick={() => {
               setCategory("הכל");
               setEras([]);
-              setSearch("");
+              type("");
             }}
-            className="mt-3 text-[#e6c66e] hover:text-[#f0d585] text-sm underline"
+            className="mt-3 text-[#6b4426] hover:text-[#1f1a14] text-sm underline"
           >
             {t(lang, "clearFilter")}
           </button>

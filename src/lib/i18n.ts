@@ -23,6 +23,7 @@ type Strings = {
   filterByCategory: string;
   filterByEra: string;
   resultsWord: string; // "<n> results for"
+  searching: string; // shown while results are on their way
   noItems: string;
   clearFilter: string;
   // footer
@@ -199,6 +200,7 @@ const dict: Record<Lang, Strings> = {
     filterByCategory: "סינון לפי קטגוריה",
     filterByEra: "סינון לפי תקופה",
     resultsWord: "תוצאות עבור",
+    searching: "מחפשים...",
     noItems: "לא נמצאו פריטים.",
     clearFilter: "נקה סינון",
     documentedItems: "פריטים מתועדים",
@@ -358,6 +360,7 @@ const dict: Record<Lang, Strings> = {
     filterByCategory: "Filter by category",
     filterByEra: "Filter by era",
     resultsWord: "results for",
+    searching: "Searching...",
     noItems: "No items found.",
     clearFilter: "Clear filters",
     documentedItems: "documented items",

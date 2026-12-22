@@ -7,6 +7,8 @@ import SiteFooter from "@/components/SiteFooter";
 import CatalogHeading from "@/components/CatalogHeading";
 import MuseumEntrance from "@/components/MuseumEntrance";
 import { getMuseumReel } from "@/lib/museumReel";
+import { toCardEntry } from "@/lib/card";
+import { searchDeeds } from "@/lib/search";
 
 export const dynamic = "force-dynamic";
 
@@ -21,6 +23,9 @@ export default async function Home({
     searchParams,
     getMuseumReel(),
   ]);
+  // a shared or reloaded ?q= link arrives with its results; if that fails, the browser asks again
+  const query = typeof params.q === "string" ? params.q : "";
+  const initialResults = query.trim() ? await searchDeeds(query).catch(() => undefined) : undefined;
   const initialEras = params.era?.split(",").filter(Boolean) ?? [];
 
   return (
@@ -41,7 +46,13 @@ export default async function Home({
       <main id="catalog" className="flex-1 w-full scroll-mt-20 relative">
         <div className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-14">
           <CatalogHeading />
-          <Feed entries={entries} initialEras={initialEras} initialCat={params.cat} initialQuery={params.q ?? ""} />
+          <Feed
+            entries={entries.map(toCardEntry)}
+            initialEras={initialEras}
+            initialCat={params.cat}
+            initialQuery={query}
+            initialResults={initialResults}
+          />
         </div>
       </main>
 

@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
     // 26.11: the museum pages and the main page's cinema reel read data/museum/*.json the same way
     "/museum/[slug]": ["./data/museum/*.json"],
     "/": ["./data/museum/*.json"],
+    "/api/search": ["./data/museum/*.json"],
   },
   // 10.12: two pages told the same IsraAID Haiti story; they were merged into one (Tomer)
   async redirects() {

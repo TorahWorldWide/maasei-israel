@@ -21,7 +21,7 @@ export function eraFromKey(key: string): Era | null {
   return { key, from, to };
 }
 
-export function erasPresent(entries: Entry[]): Era[] {
+export function erasPresent(entries: Pick<Entry, "year">[]): Era[] {
   const byKey = new Map<string, Era>();
   for (const entry of entries) {
     const era = eraOf(entry.year);
